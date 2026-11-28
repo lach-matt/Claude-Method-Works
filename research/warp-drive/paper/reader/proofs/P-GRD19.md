@@ -5,23 +5,23 @@ through which the steps of zeroth and first order bound Ψ_B(p) and D̂Ψ_B(p). 
 2⟨B, ℒ_(∂_γ)B⟩₀ of |B|₀² is bounded in [[lem:tl5-hfe-face]] by 𝔲 |B|₀² + 𝔲⁻¹ |ℒ_(∂_γ)B|₀², and |ℒ_(∂_γ)B|² then by
 2|∂_γ|² |D̂B|² + 2r² |D̂∂_γ|² |B|². We bound it by 2|B|₀ |ℒ_(∂_γ)B|₀ and use |ℒ_(∂_γ)B| ≤ |∂_γ| |D̂B| + r |D̂∂_γ| |B|
 before the weight, which then acts only on the product of |B| and |∂_γ| |D̂B|; this gives (𝔲 + 2r |D̂∂_γ|) |B|² +
-𝔲⁻¹ |∂_γ|² |D̂B|² ([[lem:tl5-hfa-face]] (a), (b)). That is at most the old form with the weight 2𝔲, and the factor 2 of
-the term with D̂B, which carries the second derivatives and the recovery, becomes 1. Second, the density e_o + κ′ e_i of
-the face energy is the sum of a part with the first derivatives and the part 2Ω̂² (z̲ + κ′ z) |Ψ|²
-([[lem:tl5-hf-densities]]), and the bounds of |D̂Ψ|² by 𝔨₂′ (e_o + κ′ e_i), of |D̂_(∂_γ)Ψ|² by 𝔨₁ (e_o + κ′ e_i) and
-of |Ψ|² by (e_o + κ′ e_i)/(2Ω̂² z̲) use only the first part or only the second; so a combination of the terms of the two
-kinds of one word is bounded by the larger of their coefficients, not by their sum ([[lem:tl5-hfa-face]] (c)). In
-particular |Ψ|² + |D̂Ψ|² ≤ 𝔨₂^a (e_o + κ′ e_i) with 𝔨₂^a := max(1/(2Ω̂² z̲), 𝔨₂′), where [[lem:tl5-hf-linfty]] has 𝔨₂ =
-1/(2Ω̂² z̲) + 𝔨₂′. In the first-order constant the terms through 𝒟_g then take 𝔨₂′ and the others 𝔨₂^a, in one integrand
-at each point of the face, whose constant is at most both C₁^(U,l) and C₁^(D,l) + C₁^(J,l) formed with twice the weight
-([[lem:tl5-hfa-c1]]); in the zeroth-order steps each word takes the larger of the coefficients of its two parts, in
-either way of bounding them ([[lem:tl5-hfa-zero]]). The changes enter every first-order constant, among them C₁^υ(ΓB)
-and the constant of one word, the part with ϱ of the first-order step and the zeroth-order constants C_S^l, C_S^f and
-C_S^h, so 𝔨_rec^r at level four, 𝔐_r^(m) at the levels N ≥ 6 and C_P⁰ at both, and through them both 𝔰_* and the closing
-condition ([[def:tl5-hfa-constants]], [[thm:tl5-hfa4]], [[thm:tl5-hfa]]). The closing conditions are
-[[eq:tl5-hfa-closing4]] and [[eq:tl5-hfa-closing]]; with the weights 𝔲₀ and 𝔲₁ half those of [[sec:tl5-hfr]] every new
-constant is at most the one it replaces, and the earlier closing conditions remain valid. The notation is that of
-[[sec:tl5-hfr]].
+𝔲⁻¹ |∂_γ|² |D̂B|² ([[lem:tl5-hfa-face]] (a); for symmetric 2-tensors (b) has (𝔲 + 4|D̂∂_γ|) |B|² + 𝔲⁻¹ |D̂_(∂_γ)B|²).
+Each is at most the old form with the weight 2𝔲, and the factor 2 of the term with D̂B, which carries the second
+derivatives and the recovery, becomes 1. Second, the density e_o + κ′ e_i of the face energy is the sum of a part with
+the first derivatives and the part 2Ω̂² (z̲ + κ′ z) |Ψ|² ([[lem:tl5-hf-densities]]), and the bounds of |D̂Ψ|² by 𝔨₂′
+(e_o + κ′ e_i), of |D̂_(∂_γ)Ψ|² by 𝔨₁ (e_o + κ′ e_i) and of |Ψ|² by (e_o + κ′ e_i)/(2Ω̂² z̲) use only the first part or
+only the second; so a combination of the terms of the two kinds of one word is bounded by the larger of their
+coefficients, not by their sum ([[lem:tl5-hfa-face]] (c)). In particular |Ψ|² + |D̂Ψ|² ≤ 𝔨₂^a (e_o + κ′ e_i) with 𝔨₂^a
+:= max(1/(2Ω̂² z̲), 𝔨₂′), where [[lem:tl5-hf-linfty]] has 𝔨₂ = 1/(2Ω̂² z̲) + 𝔨₂′. In the first-order constant the terms
+through 𝒟_g then take 𝔨₂′ and the others 𝔨₂^a, in one integrand at each point of the face, whose constant is at most
+both C₁^(U,l) and C₁^(D,l) + C₁^(J,l) formed with twice the weight ([[lem:tl5-hfa-c1]]); in the zeroth-order steps each
+word takes the larger of the coefficients of its two parts, in either way of bounding them ([[lem:tl5-hfa-zero]]). The
+changes enter every first-order constant, among them C₁^υ(ΓB) and the constant of one word, the part with ϱ of the
+first-order step and the zeroth-order constants C_S^l, C_S^f and C_S^h, so 𝔨_rec^r at level four, 𝔐_r^(m) at the levels
+N ≥ 6 and C_P⁰ at both, and through them both 𝔰_* and the closing condition ([[def:tl5-hfa-constants]],
+[[thm:tl5-hfa4]], [[thm:tl5-hfa]]). The closing conditions are [[eq:tl5-hfa-closing4]] and [[eq:tl5-hfa-closing]]; with
+the weights 𝔲₀ and 𝔲₁ half those of [[sec:tl5-hfr]] every new constant is at most the one it replaces, and the earlier
+closing conditions remain valid. The notation is that of [[sec:tl5-hfr]].
 
 **Lemma {#lem:tl5-hfa-face}** (The transport along the curves through the product, and the two parts of the densities.)
 Let 𝔲 be a positive continuous function on D̄, and let p, a, b, S_a, the curves γ_ω, ∂_γ, h₀, 𝔳₀, 𝔴₀, the weights 𝔶 and
@@ -184,13 +184,13 @@ words J with |J| = 1 at most max(6μ 𝔷² 𝔲₀^a 𝔨₀, 𝔲₀⁻¹ 𝔨
 of its word. In the first way every word carries at most max(𝔲₀^a 𝔨₀, 𝔲₀⁻¹ 𝔨₁), as 𝔶₁ μ ≤ 1 and 𝔶₀^h μ² ≤ 1. Choosing at
 each point as above gives C_S^(h,a), and the terms on S_a give C_(0,0)^h as in that proof.
 
-For the last claim let 𝔲 := 2𝔲₀ and d := |D̂∂_γ|, so that the old constants carry 𝔲₀^♯ = 𝔲 + 8𝔲⁻¹ d² and 2𝔲⁻¹ 𝔨₁ = 𝔲₀⁻¹
-𝔨₁. Then 𝔲₀^♯ − 𝔲₀^a = 𝔲₀ − 4d + 4𝔲₀⁻¹ d² = (𝔲₀ − 2d)²/𝔲₀ ≥ 0, and 𝔨₀ = 1/(2Ω̂² z̲), while 𝔨₂′ and 𝔨₂^a are at most 𝔨₂.
-The larger of two nonnegative numbers being at most their sum, max(𝔲₀^a 𝔨₀, 𝔲₀⁻¹ 𝔨₁) ≤ 𝔲₀^♯/(2Ω̂² z̲) + 2𝔲⁻¹ 𝔨₁; 𝔲₀⁻¹
-𝔨₁ + 6μ 𝔷² 𝔨₂′ 𝔲₀^a ≤ 6μ 𝔷² 𝔨₂ 𝔲₀^♯ + 2𝔲⁻¹ 𝔨₁ and 7μ 𝔷² 𝔨₂^a 𝔲₀^a ≤ 7μ 𝔷² 𝔨₂ 𝔲₀^♯; and 6μ 𝔷² 𝔨₂^a 𝔲₀^a + 𝔶₀^h μ²
-max(𝔲₀^a 𝔨₀, 𝔲₀⁻¹ 𝔨₁) ≤ 6μ 𝔷² 𝔨₂ 𝔲₀^♯ + 𝔶₀^h μ² (𝔲₀^♯/(2Ω̂² z̲) + 2𝔲⁻¹ 𝔨₁). So the functions under the suprema in
-[[eq:tl5-hfa-cs]] are at most those of C_S^l, of [[eq:tl5-hff-cs]] and of C_S^h there, entry by entry, which gives the
-three inequalities. ∎
+For the last claim let 𝔲 := 2𝔲₀ and d := |D̂∂_γ|, so that the old constants, formed with 𝔲, carry 𝔲^♯ := 𝔲 + 8𝔲⁻¹ d² as
+their 𝔲₀^♯, and 2𝔲⁻¹ 𝔨₁ = 𝔲₀⁻¹ 𝔨₁. Then 𝔲^♯ − 𝔲₀^a = 𝔲₀ − 4d + 4𝔲₀⁻¹ d² = (𝔲₀ − 2d)²/𝔲₀ ≥ 0, and 𝔨₀ = 1/(2Ω̂² z̲), while
+𝔨₂′ and 𝔨₂^a are at most 𝔨₂. The larger of two nonnegative numbers being at most their sum, max(𝔲₀^a 𝔨₀, 𝔲₀⁻¹ 𝔨₁) ≤
+𝔲^♯/(2Ω̂² z̲) + 2𝔲⁻¹ 𝔨₁; 𝔲₀⁻¹ 𝔨₁ + 6μ 𝔷² 𝔨₂′ 𝔲₀^a ≤ 6μ 𝔷² 𝔨₂ 𝔲^♯ + 2𝔲⁻¹ 𝔨₁ and 7μ 𝔷² 𝔨₂^a 𝔲₀^a ≤ 7μ 𝔷² 𝔨₂ 𝔲^♯; and 6μ 𝔷²
+𝔨₂^a 𝔲₀^a + 𝔶₀^h μ² max(𝔲₀^a 𝔨₀, 𝔲₀⁻¹ 𝔨₁) ≤ 6μ 𝔷² 𝔨₂ 𝔲^♯ + 𝔶₀^h μ² (𝔲^♯/(2Ω̂² z̲) + 2𝔲⁻¹ 𝔨₁). So the functions under the
+suprema in [[eq:tl5-hfa-cs]] are at most those of C_S^l, of [[eq:tl5-hff-cs]] and of C_S^h there, entry by entry, which
+gives the three inequalities. ∎
 
 **Definition {#def:tl5-hfa-constants}** (The constants with index a.) Let N = 4 or N ≥ 6, let υ, the setting and the
 constants with index r be as in [[def:tl5-hfr-constants]], and let 𝔲₀ and 𝔲₁ be positive continuous functions on D̄, the
@@ -299,16 +299,17 @@ the derivatives cΩ̂² |w₊|² + κ′Ω̂² |w₋|² + (c + κ′) Ω̂² |�
 derivatives through the first part, 1/(2Ω̂² z̲) bounds |Ψ|² through the second; so the coefficients of the two kinds of
 terms of one word combine by their maximum. In 𝒥_g, 𝔨₂ = 1/(2Ω̂² z̲) + 𝔨₂′ becomes 𝔨₂^a = max(1/(2Ω̂² z̲), 𝔨₂′), between
 𝔨₂/2 and 𝔨₂, and the terms through 𝒟_g take 𝔨₂′, so the minimum of C₁^(U,l) and C₁^(D,l) + C₁^(J,l) is replaced by one
-integrand at each point of the face, which is at most both. In the zeroth-order step the first way gives max(𝔲₀^a/(2Ω̂²
-z̲), 𝔲₀⁻¹ 𝔨₁) in place of 𝔲₀^♯/(2Ω̂² z̲) + 2𝔲₀⁻¹ 𝔨₁; at a point where d = 0 its least value over the values of 𝔲₀ there
-is (𝔨₁/(2Ω̂² z̲))^(1/2), against 2(2𝔨₁/(2Ω̂² z̲))^(1/2) for the old form. With the weights 𝔲₀ and 𝔲₁ half those of
-[[sec:tl5-hfr]] every new constant is at most the one it replaces ([[lem:tl5-hfa-c1]] (c), [[lem:tl5-hfa-zero]]). Each
-weight is one function for all the faces and all the families of words of its steps, as before. The recovery, at p and
-on the faces, with K_rec^r, 𝔨_T(υ), 𝔨_R(υ) and the constants k₁^(j,·,r), the counts, the leaf constant C_(E,0)(𝔶), 𝔨₁,
-𝔨₂′ and 𝔵^z, the constants C_(0,0)^h, C_(0,0), C_(1,0)^p and the parts with η₀, the weights 𝔲_M, 𝔶₀, 𝔶₁ and 𝔶₀^h, the
-products with no factor at a point at level four, where [[lem:tl5-hfe-face]] (c) is kept, the routes, the thresholds 𝔰₀
-and 𝔰₁^v and the rates are unchanged; ε^a = ε^r. As for [[thm:tl5-hf]] and [[thm:tl5-hf4]], the hypotheses of
-[[thm:tl5-hfa4]] and [[thm:tl5-hfa]] are established in this paper for no background at 10 l5.
+integrand at each point of the face, which, with the transport through the product, is at most both formed with twice
+the weight. In the zeroth-order step the first way gives max(𝔲₀^a/(2Ω̂² z̲), 𝔲₀⁻¹ 𝔨₁) in place of 𝔲₀^♯/(2Ω̂² z̲) + 2𝔲₀⁻¹
+𝔨₁; at a point where d = 0 its least value over the values of 𝔲₀ there is (𝔨₁/(2Ω̂² z̲))^(1/2), against 2(2𝔨₁/(2Ω̂²
+z̲))^(1/2) for the old form. With the weights 𝔲₀ and 𝔲₁ half those of [[sec:tl5-hfr]] every new constant is at most the
+one it replaces ([[lem:tl5-hfa-c1]] (c), [[lem:tl5-hfa-zero]]). Each weight is one function for all the faces and all
+the families of words of its steps, as before. The recovery, at p and on the faces, with K_rec^r, 𝔨_T(υ), 𝔨_R(υ) and the
+constants k₁^(j,·,r), the counts, the leaf constant C_(E,0)(𝔶), 𝔨₁, 𝔨₂′ and 𝔵^z, the constants C_(0,0)^h, C_(0,0),
+C_(1,0)^p and the parts with η₀, the weights 𝔲_M, 𝔶₀, 𝔶₁ and 𝔶₀^h, the products with no factor at a point at level four,
+where [[lem:tl5-hfe-face]] (c) is kept, the routes, the thresholds 𝔰₀ and 𝔰₁^v and the rates are unchanged; ε^a = ε^r.
+As for [[thm:tl5-hf]] and [[thm:tl5-hf4]], the hypotheses of [[thm:tl5-hfa4]] and [[thm:tl5-hfa]] are established in
+this paper for no background at 10 l5.
 
 ### Placement
 
@@ -419,12 +420,12 @@ place of 𝔲₁ is 2^(−1/4) times C_(1,ϱ)^l (deduced from the definitions).
      over the 43n pairs of a bound of the nonlinear part uniform in the pair (proof of lem:tl5-hfp-words, 87:6748–6754);
      for ΓB, sec:tl5-hfk and sec:tl5-hfr already replace (43 · 7)^½ by 43^½𝔨_Γ^υ/K_♯^υ. Keeping the factor
      (𝔶_(|J|)μ^(2−|J|))^½ of 𝔬_J in place of 𝔬_J ≤ μ^((|C|+1)/2) gives (𝔶₀μ² + 6𝔶₁μ + 36)^½ in place of 43^½ (deduced,
-     not drafted), which is 43^½ at the largest weights 𝔶₀ = μ⁻², 𝔶₁ = μ⁻¹, those of the evaluations (𝔶 at s = 1, G0t
-     §G0t.0 "Unchanged"); smaller weights raise C_(E,0)(𝔶). What would be needed for a smaller count: a bound of the
-     nonlinear part of the second derivatives in ℓ² over the words, that is lem:tl5-hfg-products in ℓ² form, in place of
-     the bound uniform in the word. The seven face energies of ZB are not summed apart: the face inequality bounds them
-     through 𝒟_g and 𝒥_g, sums over all words, and ℰ_g(p) is the only face quantity; a weighted sum over the seven would
-     need the bootstrap to carry energies weighted by the last letter (rem:tl5-hfk-what, 87:8023–8025).
+     not drafted), which is 43^½ at the largest weights 𝔶₀ = μ⁻², 𝔶₁ = μ⁻¹, those of the evaluations (𝔶 at s = 1, G0t,
+     "Unchanged", before §G0t.0); smaller weights raise C_(E,0)(𝔶). What would be needed for a smaller count: a bound of
+     the nonlinear part of the second derivatives in ℓ² over the words, that is lem:tl5-hfg-products in ℓ² form, in
+     place of the bound uniform in the word. The seven face energies of ZB are not summed apart: the face inequality
+     bounds them through 𝒟_g and 𝒥_g, sums over all words, and ℰ_g(p) is the only face quantity; a weighted sum over the
+     seven would need the bootstrap to carry energies weighted by the last letter (rem:tl5-hfk-what, 87:8023–8025).
    - (d) Found on the way: the density split of (a), which acts also in the zeroth-order steps, where both coefficients
      of a word are bounded through one density (proof of lem:tl5-hff-zero, 87:7713–7740) — lem:tl5-hfa-zero; and the
      large factor 1/κ′ of 𝔨₂′ (κ′ = 0.01 in the evaluations, the programs' default), which multiplies only the component
@@ -460,11 +461,12 @@ What it gives. Assumptions:
 - the spot checks are computed with a patched copy of the evaluation program of G0t (the face constants only, at one μ
   and x each, the main grid, the weights chosen as there; nice 19), at the level-six optima of G0t §G0t.0 (μ; x = 10⁻⁵,
   0.17 / 3 × 10⁻⁵, 0.17 / 10⁻⁶, 0.10 / 3 × 10⁻⁶, 0.14) and at the level-four optimum of seed 1 D_A (3 × 10⁻⁶, 0.05), the
-  family ΓB at G0t's grid value of ω^υ at the operative point (0.68 in D_A, 1 in D*, §G0t.3 item 1; 0.7 at level four).
-  Order: seed 1 D_A / seed 2 D_A / seed 1 D* / seed 2 D*.
+  family ΓB at G0t's grid value of ω^υ at the operative point (0.68 in D_A, 1 in D*, §G0t.3 item 1; 0.8 at level four,
+  where ω^υ = 0.457 · 1.159/0.670 = 0.79 by the same table, rounded up to the grid as there). Order: seed 1 D_A / seed 2
+  D_A / seed 1 D* / seed 2 D*.
 - The transport alone (lem:tl5-hfa-face (a), the density constants as before), weight 2^(−½)𝔲₁: every first-order
   constant — the one word, Γ, 𝔚₂ and the family ΓB — falls by 0.075 at every point (0.0751–0.0752 / 0.075 / 0.075 /
-  0.075, the least and the largest pointwise falls agreeing to 3 × 10⁻⁴; computed). This is the factor 2^(−¼) of
+  0.075, the pointwise falls lying in 0.0746–0.0753 in all four cases; computed). This is the factor 2^(−¼) of
   rem:tl5-hfa-what: |D̂∂_γ| (median 0.13 / 0.13 / 0.29 / 0.28, largest 0.43 in D_A) makes 6|D̂∂_γ| small against 𝔲₁
   (median 5.6 × 10³ / 3.2 × 10³ / 1.0 × 10⁴ / 8.1 × 10³; computed).
 - Both changes, lem:tl5-hfa-c1, weight 2^(−½)𝔲₁: the supremum over the points of each first-order constant falls by
@@ -473,25 +475,28 @@ What it gives. Assumptions:
   balanced for the bracket of Γ in the new integrand instead: ΓB 0.126 / 0.120 / 0.085 / 0.087, the one word 0.142 /
   0.135 / 0.098 / 0.113, 𝔚₂ 0.072 / 0.061 / 0.073 / 0.052 (computed); so the choice of 𝔲₁ moves the figures by up to
   0.05, and the rule for it is the evaluator's.
-- Level four, seed 1 D_A: the same pattern, 0.075 for the transport alone, and 0.098 / 0.105 / 0.098 (one word / Γ / ΓB)
-  at the supremum with both, pointwise 0.093–0.158 for ΓB (computed).
+- Level four, seed 1 D_A: the same pattern, 0.075 for the transport alone (pointwise up to 0.078 for Γ), and 0.098 /
+  0.105 / 0.100 (one word / Γ / ΓB) at the supremum with both, pointwise 0.093–0.163 for ΓB (computed; at ω^υ = 0.7,
+  0.098 and 0.093–0.158).
 - The zeroth order: the first way of C_S falls by 0.095 / 0.095 / 0.099 / 0.101 at the median point and 0.106 / 0.106 /
-  0.112 / 0.112 at the point of its largest integrand; the second way of C_S^f by 0.133 / 0.125 / 0.084 / 0.081 at the
-  median and 0.058 / 0.048 / 0.062 / 0.056 at its largest integrand (computed, pointwise, each at its own best 𝔲₀; level
-  four, seed 1 D_A: 0.095 and 0.140 / 0.069). So C_P⁰ falls by about 0.05–0.11 where the second way gives it; C_S^h is
-  not checked apart.
+  0.112 / 0.112 at the point of its largest integrand; C_S^f, the smaller of its two ways at each point, by 0.133 /
+  0.125 / 0.084 / 0.081 at the median and 0.058 / 0.048 / 0.062 / 0.056 at its largest integrand (computed, pointwise,
+  each at its own best 𝔲₀; level four, seed 1 D_A: 0.095 and 0.140 / 0.069). So C_P⁰ falls by about 0.05–0.11 (deduced:
+  0.05–0.07 where C_S^f gives it, about 0.11 where the first way gives C_S^h; C_S^h is not checked apart).
 - Through the theorems. Level six: the gain answers one to one to the fall of the leading entry 𝔐^(2) (G0t §G0t.0),
   whose parts are C₁^υ(ΓB) at 95.8–97.1 %, the term with C₁^r({B}) and the couplings (G0t §G0t.2), all of which fall; so
-  it is at most the largest pointwise fall of C₁^(υ,a)(ΓB) above, 0.178 / 0.211 / 0.183 / 0.191, and about 0.105 / 0.099
-  / 0.084 / 0.082 if the operative point falls as the supremum does. The caps move with it: the one-word C₁ (0.271 /
-  0.262 / 0.371 / 0.342 below the entry, G0t §G0t.2) falls by about as much at its supremum, and C_P⁰ (0.493 / 0.693 /
-  0.501 / 0.790 below) by 0.05–0.11; 𝔰₁^v and the closing (2.65–4.91 decades away) do not cap it. For comparison, G0t
-  §G0t.4 prices C₁^υ(ΓB) ÷ 2 with C₁ ÷ 2 at +0.296 / +0.300 / +0.294 / +0.296; a uniform fall of all first-order
-  constants by 0.084–0.105 is about 28–36 % of that halving in decades.
-- Level four, through both 𝔰_* and the closing: 𝔨_rec^a is 95.7–98.6 % C₁^(υ,a) (G0t §G0t.2), so 𝔰_* falls by up to the
-  fall of C₁^(υ,a) at the operative point (0.098 at the supremum, 0.158 at most, seed 1 D_A); the closing moves through
-  the same constants in C_P^v, 𝔎 and 𝔎^D, and C_P⁰ (the next entry at seed 1, 0.198 below in D_A) falls with C_S. Upper
-  figure about 0.1–0.16; in the other three cases not checked.
+  it is at most about the largest pointwise fall of C₁^(υ,a)(ΓB) above, 0.178 / 0.211 / 0.183 / 0.191 (the other parts,
+  2.9–4.2 % of the entry at the operative point, fall pointwise by at most 0.195 / 0.212 / 0.191 / 0.191 where checked,
+  the one word, Γ and 𝔚₂, which adds at most 0.001), and about 0.105 / 0.099 / 0.084 / 0.082 if the operative point
+  falls as the supremum does (deduced). The caps move with it: the one-word C₁ (0.271 / 0.262 / 0.371 / 0.342 below the
+  entry, G0t §G0t.2) falls by about as much at its supremum, and C_P⁰ (0.493 / 0.693 / 0.501 / 0.790 below) by
+  0.05–0.11; 𝔰₁^v and the closing (2.65–4.91 decades away) do not cap it. For comparison, G0t §G0t.4 prices C₁^υ(ΓB) ÷ 2
+  with C₁ ÷ 2 at +0.296 / +0.300 / +0.294 / +0.296; a uniform fall of all first-order constants by 0.084–0.105 is about
+  28–36 % of that halving in decades.
+- Level four, through both 𝔰_* and the closing: 𝔨_rec^r is 95.7–98.6 % C₁^υ (G0t §G0t.2), so 𝔰_* falls by up to the fall
+  of C₁^(υ,a) at the operative point (0.100 at the supremum, 0.163 at most, seed 1 D_A); the closing moves through the
+  same constants in C_P^v, 𝔎 and 𝔎^D, and C_P⁰ (the next entry at seed 1, 0.198 below in D_A) falls with C_S. Upper
+  figure about 0.1–0.16 (deduced); in the other three cases not checked.
 - Unchanged: ε, the thresholds, the rates; the recovery and its factors; at level four the products with no factor at a
   point.
 
@@ -500,7 +505,7 @@ Not done.
   (d)), and a bound of the nonlinear part in ℓ² over the words (item 1 (c)).
 - The transport through the product in the products with no factor at a point at level four (lem:tl5-hfe-face (c)), and
   the density split in the other uses of 𝔨₂ (the products, 87:4772 and sec:tl5-hfu): the same steps apply, not taken, as
-  they lead nowhere in G0t.
+  they lead nowhere (S_M lies 1.09–1.88 decades below S_F in G0q §G0q.0; G0t does not report S_M).
 - The second-way bound of a word through 𝒥_g with |Ψ_C|² and |D̂Ψ_C|² kept apart (the coefficient 𝔷²(|D̂Ψ_C|² + |Ψ_C|²)
   is split here only through the density).
 
