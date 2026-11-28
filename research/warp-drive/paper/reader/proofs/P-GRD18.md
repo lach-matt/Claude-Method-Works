@@ -1,6 +1,6 @@
 ### The factor of the recovery split between the field T and the rotations {#sec:tl5-hfr}
 
-This section makes two changes, at level four and at the levels N ≥ 6. In the recovery of [[lem:tl5-hfz-rec]] the
+This section makes two changes, each at level four and at the levels N ≥ 6. In the recovery of [[lem:tl5-hfz-rec]] the
 squared norms of the components D̂²Ψ(A, B) with B ≠ 1 have the sum X, and the entry (1, 1) is recovered through the
 trace from the four diagonal entries D̂²Ψ(0, 0) and D̂²Ψ(j, j), the sum of whose norms that proof bounds by 2X₀^(1/2);
 this gives the factor 𝔨_♯(𝔥) of K_rec. By the proof of [[lem:tl5-hf-recovery]] the entry (0, 0) lies in the part X_T of
@@ -34,8 +34,8 @@ family y = (y_Z)_(Z∈Γ) of numbers put |y|_υ := (𝔨_T(υ)² |T|⁻² y_T² 
     𝔷₁^υ := 3 |(|D̂Z|)_(Z∈Γ)|_υ,      𝔷₂^υ := 2 |(|D̂²Z|)_(Z∈Γ)|_υ.
 
 (a) For υ = 1, 𝔨_T(υ) = 𝔨_R(υ) = 𝔨_♯, so that 𝒳_p^υ = 𝔨_♯ 𝒳_p, |·|_υ = 𝔨_♯ |·|_Γ, K_♯^υ = 𝔨_♯ K_rec, 𝔷₁^υ = 𝔨_♯ 𝔷₁^k and
-𝔷₂^υ = 𝔨_♯ 𝔷₂^k. For every family x, |𝒳_p^υ x| ≤ |(|x_Z|)_Z|_υ ≤ K_♯^υ (Σ_Z |x_Z|²)^(1/2). The infimum K_rec^r is
-attained, K_rec^r ≤ 𝔨_♯ K_rec, and
+𝔷₂^υ = 𝔨_♯ 𝔷₂^k. For every υ > 0 and every family x, |𝒳_p^υ x| ≤ |(|x_Z|)_Z|_υ ≤ K_♯^υ (Σ_Z |x_Z|²)^(1/2). The infimum
+K_rec^r is attained, K_rec^r ≤ 𝔨_♯ K_rec, and
 
     K_rec^r² = ((𝔨_♯² − 3𝔨_tr²) |T|⁻² + (𝔨_♯² − 𝔨_tr²) λ_M⁻¹)/2
                + (((𝔨_♯² − 3𝔨_tr²) |T|⁻² − (𝔨_♯² − 𝔨_tr²) λ_M⁻¹)²/4 + 3𝔨_tr⁴ |T|⁻² λ_M⁻¹)^(1/2).
@@ -87,8 +87,9 @@ inequality, and, as |w_Z| ≤ 𝔷_Z, (a) and Minkowski's inequality in the norm
 3 |(|D̂Z|)_Z|_υ |D̂Ψ| + 2 |(|D̂²Z|)_Z|_υ |Ψ| = 𝔷₁^υ |D̂Ψ| + 𝔷₂^υ |Ψ|. This is [[eq:tl5-hfr-rec]]; for υ = 1 it is
 [[eq:tl5-hfk-rec]], by (a).
 
-(c) With υ = υ₀, (a) gives |𝒳_p^υ₀ u| ≤ K_rec^r (Σ_Z |u_Z|²)^(1/2) and |𝒳_p^υ₀ w| ≤ K_rec^r (Σ_Z 𝔷_Z²)^(1/2), and the
-bound G^(1/2) ≤ |𝒳_p^υ₀ u| + |𝒳_p^υ₀ w| of (b) gives the claim. ∎
+(c) With υ = υ₀, the υ of the proof of (a) at which the infimum is attained, (a) gives |𝒳_p^υ₀ u| ≤ K_rec^r
+(Σ_Z |u_Z|²)^(1/2) and |𝒳_p^υ₀ w| ≤ K_rec^r (Σ_Z 𝔷_Z²)^(1/2), and the bound G^(1/2) ≤ |𝒳_p^υ₀ u| + |𝒳_p^υ₀ w| of (b)
+gives the claim. ∎
 
 **Lemma {#lem:tl5-hfr-face}** (The recovery at the points of the faces with the factor split.) In the setting of
 [[lem:tl5-hfp-words]], with the constants with index l of [[def:tl5-hfe-constants]], let K_rec^r be formed at each point
@@ -112,7 +113,8 @@ k₁^(D,r) 𝒟_g + (k₁^(j,μ,r) − k₁^(D,r) + 2𝔵^z) 𝒥_g in place of 
 [[eq:tl5-hfp-family]] for the families, in the forms that the proof of [[thm:tl5-hfe]] gives them, with C₁^r and C₁^r(𝔚)
 in place of C₁^l and C₁^l(𝔚), their parts with ϱ(p) and η₀ being unchanged;
 
-(d) k₁^(D,r) ≤ k₁^D, k₁^(j,ν′,r) ≤ k₁^(j,ν′,p), C₁^r(𝔚) ≤ C₁^l(𝔚), C₁^r ≤ C₁^l and, for N = 4, C₁^(Γ,r) ≤ C₁^(Γ,l).
+(d) k₁^(D,r) ≤ k₁^D, k₁^(j,ν′,r) ≤ k₁^(j,ν′,p), k₁^r − k₁^(D,r) ≤ k₁^p − k₁^D, C₁^r(𝔚) ≤ C₁^l(𝔚), C₁^r ≤ C₁^l and, for
+N = 4, C₁^(Γ,r) ≤ C₁^(Γ,l).
 
 *Proof.* (a) In the proof of [[lem:tl5-hfp-abs]] (b) the second derivatives are recovered at the points of Q(a, b)
 through [[eq:tl5-hfz-rec]] with 𝔥 = 𝔰₁^v, as |H| ≤ 𝔰 ≤ 𝔰₁^v there, and its factor 𝔨_♯ K_rec multiplies only
@@ -132,11 +134,11 @@ only through its two bounds at each point of the face, and forms C₁^(U,l)(𝔚
 and 𝔩_J(𝔚) in the same way for all values of these functions; its parts with ϱ(p) and η₀ do not involve them. By (b) it
 gives [[eq:tl5-hfp-family]] with C₁^r(𝔚), and for n = 1 the bound of the step with C₁^r({B}) ≤ C₁^r.
 
-(d) By [[lem:tl5-hfr-rec]] (a), K_rec^r ≤ 𝔨_♯ K_rec at every point, which gives the first two inequalities and k₁^r −
-k₁^(D,r) ≤ k₁^p − k₁^D. The functions 𝔩_D(𝔚) and 𝔩_J(𝔚) are nondecreasing in k₁^D and in k₁^p − k₁^D, with the
-nonnegative coefficients 1 + (43n)^(1/2) 𝔵^z/(1 − 𝔵^z), μ^(1/2) 𝔷′ and (43n)^(1/2) 𝔵^z/(1 − 𝔵^z); the integrands of
-C₁^(U,l)(𝔚), C₁^(D,l)(𝔚) and C₁^(J,l)(𝔚) are nondecreasing in 𝔩_D(𝔚) and 𝔩_J(𝔚); and the minimum of nondecreasing
-functions is nondecreasing. So C₁^r(𝔚) ≤ C₁^l(𝔚), which gives the last two inequalities. ∎
+(d) By [[lem:tl5-hfr-rec]] (a), K_rec^r ≤ 𝔨_♯ K_rec at every point, which gives the first three inequalities. The
+functions 𝔩_D(𝔚) and 𝔩_J(𝔚) are nondecreasing in k₁^D and in k₁^p − k₁^D, with the nonnegative coefficients 1 +
+(43n)^(1/2) 𝔵^z/(1 − 𝔵^z), μ^(1/2) 𝔷′ and (43n)^(1/2) 𝔵^z/(1 − 𝔵^z); the integrands of C₁^(U,l)(𝔚), C₁^(D,l)(𝔚) and
+C₁^(J,l)(𝔚) are nondecreasing in 𝔩_D(𝔚) and 𝔩_J(𝔚); and the minimum of nondecreasing functions is nondecreasing. So
+C₁^r(𝔚) ≤ C₁^l(𝔚), which gives the last two inequalities. ∎
 
 **Lemma {#lem:tl5-hfr-fam}** (The seven fields and the seven words ZB through the map with its factor split.) Let N = 4
 or N ≥ 6, let B be a word with |B| ≤ N − 4, and let the setting be that of [[lem:tl5-hfk-fam]] for N = 4 and that of
@@ -333,28 +335,28 @@ treats the four entries alike; but one of them lies in the column of E₀ and th
 most X_T^(1/2) + √3 X_R^(1/2), X_T and X_R being the parts of X through T and through the rotations. In the bound of
 [[lem:tl5-hfr-rec]] the factor 𝔨_♯ then splits into 𝔨_T(υ) on the part X_T and 𝔨_R(υ) on the part X_R, one υ serving
 both; at 𝔥 = 0, 𝔨_T(υ)² = 2 + 3υ, 𝔨_R(υ)² = 4 + υ⁻¹ and 𝔨_♯² = 5. On a family bounded only in the Euclidean norm the
-least factor is K_rec^r; at 𝔥 = 0, K_rec^r² = |T|⁻² + 2λ_M⁻¹ + (|T|⁻⁴ − |T|⁻² λ_M⁻¹ + 4λ_M⁻²)^(1/2), which is 5K_rec²
-at |T|⁻¹ = λ_M^(−1/2). Where |T|⁻¹ ≥ λ_M^(−1/2) it lies between 2|T|⁻² and 5|T|⁻², and tends to 2|T|⁻² as λ_M^(−1/2) |T|
-tends to 0; where λ_M^(−1/2) ≥ |T|⁻¹ it lies between 4λ_M⁻¹ and 5λ_M⁻¹. These follow from (|T|⁻² − 2λ_M⁻¹)² ≤ |T|⁻⁴
-− |T|⁻² λ_M⁻¹ + 4λ_M⁻², which holds always, and from |T|⁻⁴ − |T|⁻² λ_M⁻¹ + 4λ_M⁻² ≤ (4|T|⁻² − 2λ_M⁻¹)² in the first case
-and ≤ (3λ_M⁻¹ − |T|⁻²)² in the second. At the points of the faces the recovery acts on such families: its leading term
-runs over the words Z′C, which begin with every field, and its terms 𝔷_Z over all seven fields. So K_rec^r takes the
-place of 𝔨_♯ K_rec in k₁^D, in k₁^p and in the bounds of the second derivatives that the first-order step uses, and
-every first-order constant C₁^r(𝔚), the constant C₁^r of one word among them, is at most C₁^l(𝔚). [[rem:tl5-hfk-what]]
-left this recovery as it was, as there the map 𝒳_p would give its leading term only as a term of the first kind; K_rec^r
-sharpens it without weights. At p the leading term is the image under 𝒳_p of the family of the seven fields, or of the
-seven words ZB, and the Sobolev inequality of the face bounds it through combinations with constant coefficients, which
-take the weights 𝔨_T(υ) |T(p)|⁻¹ and 𝔨_R(υ) λ_M(p)^(−1/2) as they take |T(p)|⁻¹ and λ_M(p)^(−1/2). In the bound that
-results the terms of the first kind take K_♯^υ ≥ K_rec^r, those of the second kind 𝔨_Γ^υ and the couplings 𝔞_𝔄^υ; the
-three kinds are parts of one bound of the image, not parts of the family, so one υ serves all three. The parts with ϱ
-and η₀ of the leading term take 𝔨_Γ^υ at level four; at the levels N ≥ 6 the new ones are at most those of the step for
-υ ∈ [1/7, 7], and those of the step are kept. For υ ≡ 1 the constants with index r at p are those of [[sec:tl5-hfk]] and
-[[sec:tl5-hfn]], with the first-order constants of the face formed with K_rec^r. The counts of the products, the Sobolev
-and leaf constants, the zeroth-order constants C_S^f and C_S^h, the parts with ϱ and η₀ of the first-order constants,
-the constants k₁^(j,·,p) wherever they enter other than through the first-order constants, among them the products and
-the parts with ϱ and η₀ of the bounds at a point, the weights 𝔲₀, 𝔲₁, 𝔲_M, 𝔶₀, 𝔶₁ and 𝔶₀^h, the routes, the thresholds
-𝔰₀ and 𝔰₁^v and the rates are unchanged. As for [[thm:tl5-hf]] and [[thm:tl5-hf4]], the hypotheses of [[thm:tl5-hfr4]]
-and [[thm:tl5-hfr]] are established in this paper for no background at 10 l5.
+least of the factors K_♯^υ is K_rec^r; at 𝔥 = 0, K_rec^r² = |T|⁻² + 2λ_M⁻¹ + (|T|⁻⁴ − |T|⁻² λ_M⁻¹ + 4λ_M⁻²)^(1/2), which
+is 5K_rec² at |T|⁻¹ = λ_M^(−1/2). Where |T|⁻¹ ≥ λ_M^(−1/2) it lies between 2|T|⁻² and 5|T|⁻², and tends to 2|T|⁻² as
+λ_M^(−1/2) |T| tends to 0; where λ_M^(−1/2) ≥ |T|⁻¹ it lies between 4λ_M⁻¹ and 5λ_M⁻¹. These follow from (|T|⁻² −
+2λ_M⁻¹)² ≤ |T|⁻⁴ − |T|⁻² λ_M⁻¹ + 4λ_M⁻², which holds always, and from |T|⁻⁴ − |T|⁻² λ_M⁻¹ + 4λ_M⁻² ≤ (4|T|⁻² − 2λ_M⁻¹)²
+in the first case and ≤ (3λ_M⁻¹ − |T|⁻²)² in the second. At the points of the faces the recovery acts on such families:
+its leading term runs over the words Z′C, which begin with every field, and its terms 𝔷_Z over all seven fields. So
+K_rec^r takes the place of 𝔨_♯ K_rec in k₁^D, in k₁^p and in the bounds of the second derivatives that the first-order
+step uses, and every first-order constant C₁^r(𝔚), the constant C₁^r of one word among them, is at most C₁^l(𝔚).
+[[rem:tl5-hfk-what]] left this recovery as it was, as there the map 𝒳_p would give its leading term only as a term of
+the first kind; K_rec^r sharpens it without weights. At p the leading term is the image under 𝒳_p of the family of the
+seven fields, or of the seven words ZB, and the Sobolev inequality of the face bounds it through combinations with
+constant coefficients, which take the weights 𝔨_T(υ) |T(p)|⁻¹ and 𝔨_R(υ) λ_M(p)^(−1/2) as they take |T(p)|⁻¹ and
+λ_M(p)^(−1/2). In the bound that results the terms of the first kind take K_♯^υ ≥ K_rec^r, those of the second kind
+𝔨_Γ^υ and the couplings 𝔞_𝔄^υ; the three kinds are parts of one bound of the image, not parts of the family, so one υ
+serves all three. The parts with ϱ and η₀ of the leading term take 𝔨_Γ^υ at level four; at the levels N ≥ 6 the new ones
+are at most those of the step for υ ∈ [1/7, 7], and those of the step are kept. For υ ≡ 1 the constants with index r at
+p are those of [[sec:tl5-hfk]] and [[sec:tl5-hfn]], with the first-order constants of the face formed with K_rec^r. The
+counts of the products, the Sobolev and leaf constants, the zeroth-order constants C_S^f and C_S^h, the parts with ϱ and
+η₀ of the first-order constants, the constants k₁^(j,·,p) wherever they enter other than through the first-order
+constants, among them the products and the parts with ϱ and η₀ of the bounds at a point, the weights 𝔲₀, 𝔲₁, 𝔲_M, 𝔶₀, 𝔶₁
+and 𝔶₀^h, the routes, the thresholds 𝔰₀ and 𝔰₁^v and the rates are unchanged. As for [[thm:tl5-hf]] and [[thm:tl5-hf4]],
+the hypotheses of [[thm:tl5-hfr4]] and [[thm:tl5-hfr]] are established in this paper for no background at 10 l5.
 
 ### Placement
 
@@ -378,7 +380,8 @@ hypotheses of [[thm:tl5-hfn]] are established in this paper for no background at
 [[sec:tl5-hfr]] splits the factor of the recovery between T and the rotations ([[thm:tl5-hfr4]], [[thm:tl5-hfr]]).
 
 *3. Nothing else changes.* No earlier text is edited: the sites listed in the Comparison keep their texts, and the new
-constants are defined in lem:tl5-hfr-face, lem:tl5-hfr-low and def:tl5-hfr-constants by reference to them.
+constants are defined in lem:tl5-hfr-rec, lem:tl5-hfr-face, lem:tl5-hfr-fam, lem:tl5-hfr-low and def:tl5-hfr-constants
+by reference to them.
 
 ### Comparison and the factors for the evaluation
 
@@ -433,15 +436,16 @@ enters ε (ε^r = ε^k or ε^n); at level four 𝔨_rec^(ϱ,r) and 𝔨_rec^(0,r
      and the form with 3λ_M⁻¹ is at least K_rec^r(0)²: (|T|⁻² + λ_M⁻¹)² − (|T|⁻⁴ − |T|⁻²λ_M⁻¹ + 4λ_M⁻²) = 3λ_M⁻¹(|T|⁻² −
      λ_M⁻¹) where |T|⁻¹ leads, and 4λ_M⁻² − (…) = |T|⁻²(λ_M⁻¹ − |T|⁻²) where λ_M^(−½) leads. The correction: given |T|
      and λ_M alone the exact value is K_rec^r(0)² = |T|⁻² + 2λ_M⁻¹ + (|T|⁻⁴ − |T|⁻²λ_M⁻¹ + 4λ_M⁻²)^½ ≈ 2|T|⁻² +
-     (3/2)λ_M⁻¹ where |T|⁻¹ leads, not 2|T|⁻² + 3λ_M⁻¹; at λ_M^(−½)|T| = 0.278 it is 2.127|T|⁻² against 2.231|T|⁻²
+     (3/2)λ_M⁻¹ where |T|⁻¹ leads, not 2|T|⁻² + 3λ_M⁻¹; at λ_M^(−½)|T| = 0.278 it is 2.127|T|⁻² against 2.232|T|⁻²
      (deduced). The extra information in λ₂, λ₃ is worth at most ½log₁₀(K_rec^r(0)²/2K_rec²), about 0.01 decades there,
      and is not used: the face inequality gives the T part and the rotation part, not the three rotation rows apart,
      without restating its proof per row.
    - With 𝔥, H^11, 𝒞_(·1) and 𝓡̂ handled as in lem:tl5-hfz-rec (87:6408–6438): lem:tl5-hfr-rec. The bound through X is
      (𝔨_T(υ)²X_T + 𝔨_R(υ)²X_R)^½ for every υ > 0, with 𝔨_tr² = (1 + 𝔥/√2)/(1 − 𝔥)², 𝔨_T(υ)² = 𝔨_♯² − 3(1 − υ)𝔨_tr²,
      𝔨_R(υ)² = 𝔨_♯² + (υ⁻¹ − 1)𝔨_tr² (at 𝔥 = 0: 2 + 3υ, 4 + υ⁻¹); the H terms keep their form, 𝒞 and 𝓡̂ go into (1 −
-     𝔥)⁻¹(|𝔣| + 𝔯_♯|Ψ|) as there. On an unweighted vector the norm is K_rec^r(𝔥), the explicit larger root in
-     lem:tl5-hfr-rec (a), a function of |T|, λ_M and 𝔥 only, with K_rec^r ≤ 𝔨_♯K_rec. As a function of K_rec:
+     𝔥)⁻¹(|𝔣| + 𝔯_♯|Ψ|) as there. On an unweighted vector the factor is K_rec^r(𝔥), the explicit larger root in
+     lem:tl5-hfr-rec (a), a function of |T|, λ_M and 𝔥 only, with K_rec^r ≤ 𝔨_♯K_rec; it bounds the norm and is not
+     claimed to equal it (at 𝔥 = 0, ‖𝒲_p‖ ≤ K_rec^r(0), with equality iff λ₁ = λ₂ = λ₃, above). As a function of K_rec:
      K_rec^r/(𝔨_♯K_rec) lies in [(2/5)^½, 1] where |T|⁻¹ leads and in [(4/5)^½, 1] where λ_M^(−½) leads (𝔥 = 0,
      rem:tl5-hfr-what). Computed: the bound of lem:tl5-hfr-rec (b) holds on 20,000 random frames, data and υ with |H| ≤
      𝔥 up to 𝔥 = 1/2 (largest ratio 0.90), and at 𝔥 = 0 it is attained (adversarial ratio 1 − 3 × 10⁻¹⁴).
@@ -455,7 +459,7 @@ enters ε (ε^r = ε^k or ε^n); at level four 𝔨_rec^(ϱ,r) and 𝔨_rec^(0,r
      family (𝔨_T(υ), 𝔨_R(υ)) is exactly that set of pairs (their product condition (𝔨_T² − 𝔨_♯² + 3𝔨_tr²)(𝔨_R² − 𝔨_♯² +
      𝔨_tr²) = 3𝔨_tr⁴). One υ then serves all three kinds: kind 1 takes K_♯^υ ≥ K_rec^r, kind 2 𝔨_Γ^υ, kind 3 𝔞_𝔄^υ. A υ
      per kind would need the face bounds of Ã₀ and of (Ã_j) apart with the joint bound of kind 1 kept; with them apart
-     and the joint bound dropped, kind 1 takes (2 + 4r² + 2√3r)^½/√5 (r = λ_M^(−½)|T|; 0.81 at r = 0.278), worse than
+     and the joint bound dropped, kind 1 takes (2 + 4t² + 2√3t)^½/√5 (t = λ_M^(−½)|T|; 0.81 at t = 0.278), worse than
      K_rec^r/(𝔨_♯K_rec) = 0.65 there, so that route loses (deduced).
    - The sites where 𝔨_♯ or 𝔨_♯K_rec acts, and on what:
      - at p, level four: 𝔨_rec^k, 𝔨_rec^(ϱ,k), 𝔨_rec^(0,k) (87:7959–7962), on the weighted image |𝒳_p(D̂Ψ_Z(p))| (kinds
@@ -472,13 +476,14 @@ enters ε (ε^r = ε^k or ε^n); at level four 𝔨_rec^(ϱ,r) and 𝔨_rec^(0,r
        this recovery as it was, the weights giving its leading term only as a term of the first kind; K_rec^r needs
        none.
      - k₁^(j,·,p) in the products (𝔨_A, λ_t^μ, λ_t^(μ,2) through M_g, 87:6362–6363) and in the level-four products with
-       no factor at a point (𝔩(𝔙₂) in 𝔜^l_(1,t)): unweighted, could take K_rec^r; not taken (they lead nowhere in G0s).
+       no factor at a point (𝔩(𝔙₂) in 𝔜^l_(1,t)): unweighted, could take K_rec^r; not taken (𝔨_A leads 𝔎 at no point, 𝔎
+       being led by C_P^v𝔨_B everywhere, G0s §G0s.1; the others are not measured in G0s).
      - 𝔩₀ of def:tl5-hfz-constants (87:6459–6460) is the index-z form of 𝔩_D + 𝔩_J and is superseded by them since
        sec:tl5-hfp; nothing to do there.
      - C_S (zeroth order) and C_P⁰ carry no recovery: no site.
 2. What was proved (the chapter text above).
    - lem:tl5-hfr-rec: the recovery with the factor split, for every υ > 0, and its form on unweighted families with
-     K_rec^r, the explicit norm; at υ = 1 it is eq:tl5-hfk-rec.
+     K_rec^r, the explicit factor; at υ = 1 it is eq:tl5-hfk-rec.
    - lem:tl5-hfr-face: K_rec^r in the recovery at the points of Q(a, b): the bounds of M_g, eq:tl5-hfp-words and the
      first-order step with 𝔩_D^r, 𝔩_J^r, C₁^r(𝔚) ≤ C₁^l(𝔚).
    - lem:tl5-hfr-fam: lem:tl5-hfk-fam (N = 4) and lem:tl5-hfn-fam (N ≥ 6) with the weights 𝔨_T(υ)|T(p)|⁻¹ and
@@ -498,20 +503,23 @@ What it gives, deduced, not evaluated. Assumptions:
   item 2, the point holding sup 𝔨_rec^p on the P-GRD14 optimum) for |T| and λ_M and of G0s (round 16) for the rest; 𝔥 =
   𝔰₁^v ≤ 4 × 10⁻⁵ at the level-six optima (G0s §G0s.0), and 𝔥 = 0 is used in the factors at both levels (𝔨_♯, 𝔨_T and
   𝔨_R move by O(𝔥)). Order: seed 1 D_A / seed 2 D_A / seed 1 D* / seed 2 D*.
-- The ratio r := λ_M^(−½)/|T|⁻¹ at p. Level six: from ω(p) = 0.457 / 0.456 / 0.684 / 0.611 (G0s §G0s.2 item 3) and ω =
-  𝔨_Γ/(√7K_rec), if the T part leads there as at level four, r = ((7ω² − 1)/6)^½ = 0.277 / 0.276 / 0.616 / 0.519
-  (deduced). Level four: r = 0.380/1.098, … = 0.346 / 0.367 / 0.549 / 0.552 (G0q §G0q.2 item 2).
-- Site at p, kind 1 at its best υ: K_rec^r/(𝔨_♯K_rec) = 0.652 / 0.652 / 0.755 / 0.714 at level six (falls 0.186 / 0.186
-  / 0.122 / 0.146) and 0.665 / 0.669 / 0.726 / 0.727 at level four (0.178 / 0.175 / 0.139 / 0.138). These are upper
+- The ratio t := λ_M^(−½)/|T|⁻¹ at p. Level six: from ω(p) = 0.457 / 0.456 / 0.684 / 0.611 (G0s §G0s.2 item 3) and ω =
+  𝔨_Γ/(√7K_rec), the T part leading there as ω < (6/7)^½ (rem:tl5-hfk-what), t = ((7ω² − 1)/6)^½ = 0.277 / 0.276 / 0.616
+  / 0.519 (deduced). Level four: t = 0.380/1.098, … = 0.346 / 0.367 / 0.549 / 0.552 (G0q §G0q.2 item 2).
+- Site at p, kind 1 at its best admissible υ: K_♯^υ/(𝔨_♯K_rec) = 0.697 / 0.697 / 0.755 / 0.714 at level six (falls 0.157
+  / 0.157 / 0.122 / 0.146; in D_A the υ₀ of K_rec^r, 0.042, lies below the bound 1/7 of thm:tl5-hfr, so υ = 1/7 there,
+  where K_rec^r/(𝔨_♯K_rec) = 0.652 would need υ₀; in D* υ₀ = 0.28 / 0.18 is admissible and K_♯^υ₀ = K_rec^r), and
+  K_rec^r/(𝔨_♯K_rec) = 0.665 / 0.669 / 0.726 / 0.727 at level four (0.178 / 0.175 / 0.139 / 0.138). These are upper
   figures for the fall of the leading term at p if kinds 2 and 3 fall no more than kind 1 (kind 2's least factor over υ
   is 0.921 / 0.920 / 0.999 / 0.992 at level six, and G0s's code scales kinds 2 and 3 by the same ω, G0s, "Interpretation
-  choices"); in general the fall at p is at most ½log₁₀(5/2) = 0.199 (every weight's factor is at least (2/5)^½).
+  choices"); in general the fall at p is at most ½log₁₀(5/2) = 0.199 at level four and ½log₁₀(35/17) = 0.157 at level
+  six (every weight's factor is at least (2/5)^½, and at least (17/35)^½ for υ ≥ 1/7).
 - Site at p with one υ for the three kinds (an estimate, not a bound): with kind 1 at 0.70 of K_rec C₁^l (68.8–71.2 % of
   C₁^(Γ,l) at level four, G0r §G0r.4 item 1, as cited in P-GRD17's Comparison item 2; taken at both levels), so at
   0.70/0.802, 0.70/0.802, 0.70/0.890, 0.70/0.860 of C₁^k(ΓB) at level six and 0.70/0.850, … /0.866, /0.901, /0.902 of
   C₁^k at level four (C₁^k/(K_rec C₁^l), G0s §G0s.2 item 3), and kinds 2 and 3 taking 𝔨_Γ^υ/(𝔨_♯𝔨_Γ), additively: best υ
   ≈ 0.14 (the bound 1/7) / 0.14 / 0.28 / 0.18 at level six, falls 0.132 / 0.133 / 0.081 / 0.098; best υ ≈ 0.13 / 0.14 /
-  0.21 / 0.22 at level four, falls 0.115 / 0.109 / 0.087 / 0.086. At those υ kind 1 falls by 0.157 / 0.157 / 0.122 /
+  0.21 / 0.21 at level four, falls 0.115 / 0.109 / 0.087 / 0.086. At those υ kind 1 falls by 0.157 / 0.157 / 0.122 /
   0.146 and 0.160 / 0.157 / 0.139 / 0.138, and kinds 2 and 3 rise by 0.006 / 0.005 / 0.043 / 0.067 and 0.049 / 0.049 /
   0.059 / 0.058.
 - Site at the faces: K_rec^r(q)/(𝔨_♯K_rec(q)) over the face points, from G0q §G0q.2 item 2 (the T part leads at 100 % of
@@ -524,11 +532,11 @@ What it gives, deduced, not evaluated. Assumptions:
   0.199 in general. At level six the faces have not been measured; the level-four figures are a guide only.
 - Through the theorems. Level six, through the term of 𝔰_* with A: the gain answers one to one to the fall of the entry
   (G0s §G0s.0; the price of 𝔨_♯K_rec ÷ 2 in 𝔨_rec^n is +0.297 / +0.300 / +0.295 / +0.297, §G0s.3), so it is at most the
-  fall at p plus the fall at the faces, 0.186 + 0.199, 0.186 + 0.199, 0.122 + 0.199, 0.146 + 0.199 = 0.385 / 0.385 /
-  0.321 / 0.345 (under the kind-3 condition above). The caps: C_P⁰, unchanged, at 0.637 / 0.837 / 0.587 / 0.908 below
-  the entry (G0s §G0s.1); the one-word C₁, 0.399 / 0.390 / 0.447 / 0.444 below, falls itself at the faces, by the face
-  factor on its own k₁ parts; 𝔰₁^v does not move. The estimate from the site at p alone, 0.132 / 0.133 / 0.081 / 0.098,
-  is below every cap.
+  fall at p plus the fall at the faces, 0.157 + 0.199, 0.157 + 0.199, 0.122 + 0.199, 0.146 + 0.199 = 0.356 / 0.356 /
+  0.321 / 0.345 (in D* under the kind-3 condition above; 0.356 in general). The caps: C_P⁰, unchanged, at 0.637 / 0.837
+  / 0.587 / 0.908 below the entry (G0s §G0s.1); the one-word C₁, 0.399 / 0.390 / 0.447 / 0.444 below, falls itself at
+  the faces, by the face factor on its own k₁ parts; 𝔰₁^v does not move. The estimate from the site at p alone, 0.132 /
+  0.133 / 0.081 / 0.098, is below every cap.
 - Level four, through both 𝔰_* and the closing (the closing binds at seed 1 and seed 2 D_A with 𝔰_* 0.21 and 0.29 spare,
   𝔰_* at seed 1 and seed 2 D* with the closing 0.37 and 0.01 spare; 𝔨_rec^k leads 𝔰_*'s supremum by +0.393 / +0.387 /
   +0.416 / +0.439 over the next entry and by +0.45 / +0.63 / +0.42 / +0.89 over C_P⁰, and C_P^v𝔨_B leads 𝔎, G0s §G0s.1):
@@ -536,10 +544,12 @@ What it gives, deduced, not evaluated. Assumptions:
   capped by C_P⁰ at 0.45 / 0.63 / 0.42 / 0.89; the estimate from p alone is 0.115 / 0.109 / 0.087 / 0.086. For
   comparison, kind 1 at ω was priced at +0.255 / +0.221 / +0.120 / +0.131 (G0s §G0s.3), a fall of kind 1 by −log₁₀ω,
   deeper than K_rec^r gives.
-- Unchanged: ε, the thresholds, the rates; at level six the parts with ϱ and η₀; at level four 𝔨_rec^(ϱ,r) and
-  𝔨_rec^(0,r) move with υ (where |T|⁻¹ leads, 𝔨_Γ^υ ≤ 𝔨_♯𝔨_Γ for υ ∈ [2r², 1] at 𝔥 = 0, and it exceeds it below 2r²,
-  which the best υ above are at level four), so a υ chosen for the part with ℰ_g should be checked against ϱ at level
-  four (ϱ is 0.05–0.44 above f there, bound by ε, G0s §G0s.1).
+- Unchanged: ε, the thresholds, the rates; at level six the parts with ϱ and η₀.
+- Moving with υ: at level four 𝔨_rec^(ϱ,r) and 𝔨_rec^(0,r). Where |T|⁻¹ leads, 𝔨_Γ^υ ≤ 𝔨_♯𝔨_Γ at 𝔥 = 0 exactly for υ
+  between 2t² and 1; the best υ above lie below 2t² = 0.24 / 0.27 / 0.60 / 0.61 at level four, where 𝔨_Γ^υ rises by the
+  0.049 / 0.049 / 0.059 / 0.058 of kinds 2 and 3 above. So a υ chosen for the part with ℰ_g should be checked against ϱ
+  at level four: ϱ is 0.05–0.44 above f there and bound by ε, which does not move (G0s §G0s.1), and its bounds through 𝔯
+  and through 𝔰_*, which move, lie 2.39–4.10 and 5.65–8.76 decades above that of ε (G0s §G0s.4; deduced).
 
 Not done.
 - A υ per kind, and the exact ‖𝒲_p‖ with λ₂ and λ₃ (both need the face inequality restated in more components).
@@ -565,16 +575,16 @@ are those of this file:
     sec:tl5-hfr	paper/reader/proofs/P-GRD18.md@PENDING:1	P-GRD18, section	new; at the end of ch:ten-l5, after rem:tl5-hfn-what; the factor k_sharp of the recovery split between the field T and the rotations: k_T(u) on the part X_T of X, k_R(u) on X_R, k_T(1) = k_R(1) = k_sharp; K_rec^r = min over u of max(k_T |T|^-1, k_R lambda_M^(-1/2)) <= k_sharp K_rec for unweighted families (at the points of the faces: k_1^D, k_1^p, C_1^r(W)); the weighted map at p (k_rec^r at N = 4, M_r^(m) at N >= 6)
     lem:tl5-hfr-rec	paper/reader/proofs/P-GRD18.md@PENDING:23	P-GRD18, Lemma	k_tr^2 = (1 + h/sqrt2)/(1 - h)^2, k_T(u)^2 = k_sharp^2 - 3(1 - u) k_tr^2, k_R(u)^2 = k_sharp^2 + (1/u - 1) k_tr^2; X_p^u = (k_T |T|^-1 x_T, k_R sum c^ab_j x_ab); |D^2 Psi| <= |X_p^u (D L_Z Psi)| + z_1^u |D Psi| + z_2^u |Psi| + (1 - h)^-1 (|f| + r_sharp |Psi|) for every u > 0 (u = 1: eq:tl5-hfk-rec); K_rec^r closed form; eq:tl5-hfz-rec with K_rec^r for k_sharp K_rec
     eq:tl5-hfr-rec	paper/reader/proofs/P-GRD18.md@PENDING:45	P-GRD18, display	new
-    lem:tl5-hfr-face	paper/reader/proofs/P-GRD18.md@PENDING:93	P-GRD18, Lemma	the recovery at the points of Q(a,b) with K_rec^r: k_1^(j,nu,r) = K_rec^r (1 + nu^(1/2) z') + (1 - s_1^v)^-1 (nu^(1/2) r_sharp + alpha_A^(j,nu)), k_1^(D,r) = K_rec^r; the bounds of M_g, eq:tl5-hfp-words and the first-order step with l_D^r, l_J^r and C_1^r(W) <= C_1^l(W)
-    lem:tl5-hfr-fam	paper/reader/proofs/P-GRD18.md@PENDING:141	P-GRD18, Lemma	N = 4 (B empty) or N >= 6, |B| <= N - 4: |X_p^u (D Psi_(ZB)(p))_Z| <= mu^(-(|B|+4)/2) C_1^u(GammaB) E_g(p)^(1/2) + k_Gamma^u (w C_(1,rho)^l rho(p) + E_0); the proofs of lem:tl5-hfk-fam and lem:tl5-hfn-fam with the weights k_T |T(p)|^-1 and k_R lambda_M(p)^(-1/2); u = 1: C_1^u(GammaB) <= k_sharp C_1^k(GammaB)
-    eq:tl5-hfr-fam	paper/reader/proofs/P-GRD18.md@PENDING:153	P-GRD18, display	new
-    lem:tl5-hfr-low	paper/reader/proofs/P-GRD18.md@PENDING:183	P-GRD18, Lemma	N >= 6, u in [1/7, 7]: the step on second derivatives at low levels with M_r^(m) in place of k_1^(m,mu,p) M_p^(m) in its part with E_g, its parts with rho and eta_0 as they are; u = 1: M_r^(m) <= M_n^(m)
-    eq:tl5-hfr-low	paper/reader/proofs/P-GRD18.md@PENDING:189	P-GRD18, display	k_rec^r(B) = C_1^u(GammaB) + z_1^u mu^(1/2) C_1^r({B}) + z_2^u mu C_S^f + (1 - s_1^v)^-1 mu r_sharp C_S^f (C_S^h for B empty); M_r^(m) = max_(|B|<=m) k_rec^r(B) + (1 - s_1^v)^-1 alpha_A^(m,mu) M_p^(m) (with C_1^r(W_b))
-    def:tl5-hfr-constants	paper/reader/proofs/P-GRD18.md@PENDING:227	P-GRD18, Definition	constants with index r: u continuous, in (0, inf) at N = 4 and in [1/7, 7] at N >= 6; N = 4: index k with k_rec^(.,r) for k_rec^(.,k) and C_1^r(W), C_1^r for C_1^l(W), C_1^l; N >= 6: index n with M_r^(m) for M_n^(m) and C_1^r(W), C_1^r; eps^r = eps^k or eps^n; eta_r, A_r, B_r, Y_r, s_*^r
-    eq:tl5-hfr-krec	paper/reader/proofs/P-GRD18.md@PENDING:238	P-GRD18, display	N = 4: k_rec^r = C_1^u + z_1^u mu^(1/2) C_1^r + z_2^u mu C_S^h + (1 - s_1^v)^-1 mu r_sharp C_S^h; k_rec^(rho,r) = (k_Gamma^u + z_1^u mu^(1/2)) C_(1,rho)^l; k_rec^(0,r) = (k_Gamma^u + z_1^u mu^(1/2)) C_(1,0)^p + z_2^u mu C_(0,0)^h + (1 - s_1^v)^-1 mu r_sharp C_(0,0)^h
-    eq:tl5-hfr-constants	paper/reader/proofs/P-GRD18.md@PENDING:258	P-GRD18, display	new
-    thm:tl5-hfr4	paper/reader/proofs/P-GRD18.md@PENDING:260	P-GRD18, Theorem	N = 4: thm:tl5-hfk (route s) with the constants with index r; Y_sigma <= Y_r; for u = 1 its hypotheses are implied by those of thm:tl5-hfk
-    eq:tl5-hfr-closing4	paper/reader/proofs/P-GRD18.md@PENDING:265	P-GRD18, display	closing condition at N = 4: 4 eta_r^(-3/2)(delta_w + eta_r^(-1/2)(eps^r + eps_M^r))(S_F^r + S_M^r) < 1
-    thm:tl5-hfr	paper/reader/proofs/P-GRD18.md@PENDING:299	P-GRD18, Theorem	N >= 6: thm:tl5-hfn (either route) with the constants with index r; Y_sigma <= Y_r; for u = 1 its hypotheses are implied by those of thm:tl5-hfn
-    eq:tl5-hfr-closing	paper/reader/proofs/P-GRD18.md@PENDING:304	P-GRD18, display	closing condition at N >= 6: 4 eta_r^(-3/2)(delta_w + eta_r^(-1/2) eps^r) S_F^r < 1
-    rem:tl5-hfr-what	paper/reader/proofs/P-GRD18.md@PENDING:327	P-GRD18, Remark	what changes
+    lem:tl5-hfr-face	paper/reader/proofs/P-GRD18.md@PENDING:94	P-GRD18, Lemma	the recovery at the points of Q(a,b) with K_rec^r: k_1^(j,nu,r) = K_rec^r (1 + nu^(1/2) z') + (1 - s_1^v)^-1 (nu^(1/2) r_sharp + alpha_A^(j,nu)), k_1^(D,r) = K_rec^r; the bounds of M_g, eq:tl5-hfp-words and the first-order step with l_D^r, l_J^r and C_1^r(W) <= C_1^l(W)
+    lem:tl5-hfr-fam	paper/reader/proofs/P-GRD18.md@PENDING:143	P-GRD18, Lemma	N = 4 (B empty) or N >= 6, |B| <= N - 4: |X_p^u (D Psi_(ZB)(p))_Z| <= mu^(-(|B|+4)/2) C_1^u(GammaB) E_g(p)^(1/2) + k_Gamma^u (w C_(1,rho)^l rho(p) + E_0); the proofs of lem:tl5-hfk-fam and lem:tl5-hfn-fam with the weights k_T |T(p)|^-1 and k_R lambda_M(p)^(-1/2); u = 1: C_1^u(GammaB) <= k_sharp C_1^k(GammaB)
+    eq:tl5-hfr-fam	paper/reader/proofs/P-GRD18.md@PENDING:155	P-GRD18, display	new
+    lem:tl5-hfr-low	paper/reader/proofs/P-GRD18.md@PENDING:185	P-GRD18, Lemma	N >= 6, u in [1/7, 7]: the step on second derivatives at low levels with M_r^(m) in place of k_1^(m,mu,p) M_p^(m) in its part with E_g, its parts with rho and eta_0 as they are; u = 1: M_r^(m) <= M_n^(m)
+    eq:tl5-hfr-low	paper/reader/proofs/P-GRD18.md@PENDING:191	P-GRD18, display	k_rec^r(B) = C_1^u(GammaB) + z_1^u mu^(1/2) C_1^r({B}) + z_2^u mu C_S^f + (1 - s_1^v)^-1 mu r_sharp C_S^f (C_S^h for B empty); M_r^(m) = max_(|B|<=m) k_rec^r(B) + (1 - s_1^v)^-1 alpha_A^(m,mu) M_p^(m) (with C_1^r(W_b))
+    def:tl5-hfr-constants	paper/reader/proofs/P-GRD18.md@PENDING:229	P-GRD18, Definition	constants with index r: u continuous, in (0, inf) at N = 4 and in [1/7, 7] at N >= 6; N = 4: index k with k_rec^(.,r) for k_rec^(.,k) and C_1^r(W), C_1^r for C_1^l(W), C_1^l; N >= 6: index n with M_r^(m) for M_n^(m) and C_1^r(W), C_1^r; eps^r = eps^k or eps^n; eta_r, A_r, B_r, Y_r, s_*^r
+    eq:tl5-hfr-krec	paper/reader/proofs/P-GRD18.md@PENDING:240	P-GRD18, display	N = 4: k_rec^r = C_1^u + z_1^u mu^(1/2) C_1^r + z_2^u mu C_S^h + (1 - s_1^v)^-1 mu r_sharp C_S^h; k_rec^(rho,r) = (k_Gamma^u + z_1^u mu^(1/2)) C_(1,rho)^l; k_rec^(0,r) = (k_Gamma^u + z_1^u mu^(1/2)) C_(1,0)^p + z_2^u mu C_(0,0)^h + (1 - s_1^v)^-1 mu r_sharp C_(0,0)^h
+    eq:tl5-hfr-constants	paper/reader/proofs/P-GRD18.md@PENDING:260	P-GRD18, display	new
+    thm:tl5-hfr4	paper/reader/proofs/P-GRD18.md@PENDING:262	P-GRD18, Theorem	N = 4: thm:tl5-hfk (route s) with the constants with index r; Y_sigma <= Y_r; for u = 1 its hypotheses are implied by those of thm:tl5-hfk
+    eq:tl5-hfr-closing4	paper/reader/proofs/P-GRD18.md@PENDING:267	P-GRD18, display	closing condition at N = 4: 4 eta_r^(-3/2)(delta_w + eta_r^(-1/2)(eps^r + eps_M^r))(S_F^r + S_M^r) < 1
+    thm:tl5-hfr	paper/reader/proofs/P-GRD18.md@PENDING:301	P-GRD18, Theorem	N >= 6: thm:tl5-hfn (either route) with the constants with index r; Y_sigma <= Y_r; for u = 1 its hypotheses are implied by those of thm:tl5-hfn
+    eq:tl5-hfr-closing	paper/reader/proofs/P-GRD18.md@PENDING:306	P-GRD18, display	closing condition at N >= 6: 4 eta_r^(-3/2)(delta_w + eta_r^(-1/2) eps^r) S_F^r < 1
+    rem:tl5-hfr-what	paper/reader/proofs/P-GRD18.md@PENDING:329	P-GRD18, Remark	what changes
