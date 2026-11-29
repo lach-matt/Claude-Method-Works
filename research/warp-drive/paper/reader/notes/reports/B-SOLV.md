@@ -426,3 +426,67 @@ mismatch on the strip):
    (p_ξ ≈ 37 at Δξ = 0.075 by the measured 1.25 decades per degree; p_v by v's ≥ 1.4 decades per degree) and x-modes
    to ≈ 1e-58 at M ≈ 180 (ρ_x ≈ 2.1 near u = −2). Alternatively the certificate's overlap bound changes (it multiplies
    the mismatch by fifth x-derivative weights ≈ n^10/945 of the printed degree).
+
+## 12. Against the current level-4 targets (interim: layout A; layout B and the p_ξ question pending on s1B_r)
+
+**Targets** (notes/reports/G0t.md §G0t.5, thm:tl5-hfr4, "f/10; ϱ/10"; round 19 moves them up by ≈ 0.1, so these are
+conservative): (1, D_A) ϱ_t = 10^−22.38 = 4.2e-23 (unweighted, orders ≤ 3), f = 10^−22.49 = 3.2e-23 (weighted by μ^(k/2),
+orders ≤ 4, μ = 3e-6); (2, D*) 10^−26.10 / 10^−26.54 (μ 3e-6); (1, D*) 10^−29.17 / 10^−29.38 (μ 1e-6). §11's verdict was
+measured against P-APPC2's stale 10^−32.3 (thm:tl5-hfv).
+
+**Correction.** §11 item 3 said the reference sampled layout B's elements; the resized run did not (it sampled layout A
+only, and its final checkpoint had been deleted). Layout B is being computed by a rerun (`s1B_r/`, below).
+
+**1–2. The smallest p (layout A, certified overlaps; the binding target is ϱ).** The interior ξ-strip (1,2)/(2,2):
+
+| p | 46 | 50 | 52 | 56 |
+|---|---|---|---|---|
+| Λ₃ | 5.4e-20 | 9.1e-24 | **1.16e-25** | 2.1e-28 (mismatch floored at ≈ 1e-48) |
+| margin to ϱ_t = 4.2e-23 (decades) | −3.1 | 0.66 | **2.56** | 5.3 |
+
+- The coordinator's arithmetic is right: 9.1e26 × 1e-50 = 9.1e-24 meets ϱ_t at p = 50, by 0.66 decades; the v-strip
+  next to (2,1) (floor 1.65e-19 for every p ≥ 46) misses it by log₁₀(1.65e-19/4.2e-23) = 3.6 decades.
+- **p = 52** is the smallest quantum with a margin of more than one decade after allowing a factor 10 for the passage
+  from the (t, σ, x)-derivatives of the certificate to the Lie derivatives of ϱ (the chart factors alone are ≤ 1.56 per
+  order at u = −2: ∂_u = ∂_t/(|u + 1| h_i), h_i = 0.64; ≤ 3.8 at order 3). At p = 52 the corner strip gives
+  Λ₃ = 1.2e-27.
+- **The element's own part at p = 52** (sized, not yet certified): the majorant is unchanged from p = 37 ((2,2):
+  M = 1.85e11 at ρ = (2.5, 1.6, 1.4), 7.8e11 at (2.5, 1.6, 1.45)): it is set by the seed and the low degrees, not by the
+  printed tail. Its tail₃ ≤ 1e-24 needs N ≈ (126, 256, 326), 10.5M nodes per element (≈ 2.5 h on a free core, ≈ 10 GB at
+  the p = 37 runs' memory per node); the interpolant part at p = 52 is ≈ 1e-30 (it scales with the table's residual).
+  So B₃ ≈ 1e-24 + 1.2e-25 at p = 52, margin ≈ 1.6 decades.
+
+**4. The weighted order-≤ 4 certificate (certified overlaps at p = 52, (2,2)).** Λ₄ = 1.37e-22 on the interior ξ-strip,
+1.5e-24 on the corner, 1.84e-16 on the v-strip next to (2,1). With μ = 3e-6 the weights are μ^(k/2) = 1, 1.7e-3, 3e-6,
+5.2e-9, 9e-12: the weighted terms are μ²Λ₄ = 1.2e-33 (interior), 1.7e-27 (the A-layout floor strip), and the order-0 term
+Λ₀ = 2.4e-35. All are ≥ 4 decades below f = 3.2e-23 (even the floor strip), and f_ij = f e^(φ_ij/2) ≥ f. **The weighted
+target does not bind; ϱ does, by ≥ 6 decades in the comparison.** The own part at order 4 needs tail₄ ≤ 3e-12, which the
+order-3 sizing above (N ≈ (126, 256, 326)) more than covers (5.8M nodes suffice; at that N the own order-4 tail is
+≈ 1e-19, weighted 1e-30, deduced), so one cert3 run at K = 4 certifies both.
+
+**3. Layout B (pending on s1B_r).** The rerun: PID 15912 from 01:59 UTC, `scratchpad/bsolv/s1B_r/`, nice 5, two threads;
+M = 124, p 28/30, Q1 and the Q2 strip to ξ = −9.106; outer floor 1e-53 (s1A_r: 1e-47). ≈ 55 CPU-h, ETA about 08:00 UTC
+2026-11-30 at the present share (1.3–1.9 cores). Layout B as certified: P-APPC's layout A except that the boxes of the
+first ξ-elements start at ξ(−10) rounded down to 3 decimals (−9.105, u = −10.0002) and those of the first v-elements at
+v = ½ (no part in u < −10 or v < ½); the partition (ξ cut −8.01 ± 0.055, v cut 2 ± 0.0375), the use intervals and all
+other box ends unchanged. For printing and certification it is the case `s1AB` of the scratchpad copy
+`scratchpad/bsolv/napp1B/rep.py` (layout(case) = layout A with those two ends moved). What def:appc-layouts would have to
+say: "the box of each first element in ξ starts at ξ̂₀ rounded down to 1/1000, and the box of each first element in v
+starts at 1/2; every other box end is the end of the use interval moved outward by one ninth of the use interval's
+half-width, rounded outward to 1/1000 (ξ) and 1/10000 (v)". Early evidence will come at column 16 (≈ 16 h): element
+(1,2)B is then complete in the checkpoint, and its t-tail (4.9e-48 at t-degree 80 in layout A, where its box reaches
+u = −10.6) shows whether the left side-quadrant extension raises it.
+
+**5. Parameters (interim).** For (1, D_A): **p = 52**, **layout B** (pending its certificate), p_ξ/p_v and M as the
+reference (28/30, 124) or the rule's provisional values (26/39, 184) — the rule's p_ξ = 26 gives ≈ 3 decades less (ξ-)
+accuracy than the reference by the measured 1.25 decades per degree, which matters only through the inter-element
+floor (below) — margins ≈ 1.6 decades to ϱ_t and ≈ 7 to f (deduced: at the order-3 sizing the own order-4 tail is
+≈ 1e-19, weighted 1e-30). Expected for the stricter cases (deduced from the (1, D_A)
+measurements; seed 2's x-rate ≥ 2.3 is better): (2, D*) ϱ_t = 7.9e-27 needs Λ₃/q ≈ 1e27–2e28 × q ≤ 7.9e-28, p ≈ 55–56,
+and an interior floor below ≈ 1e-28 — met by the layout-A interior floor (2e-28) only to within a factor 2–3; (1, D*)
+ϱ_t = 6.8e-30 needs p ≈ 58–59 and the floor lowered by ≥ 2.5 decades. **Whether that floor is set by p_ξ** is pending
+on s1B_r: element (2,2) is identical in both layouts, and its σ-plateau (5e-50 at σ-degrees 130–152 in s1A_r) equals the
+iteration floor of s1A_r (relative updates 1e-47 × max|G| ≈ 5e-3), while its t-tail (the ξ-direction, p_ξ's) is far
+lower (3.9e-56 at t-degree 104). The interim reading is that the floor is the outer-iteration floor, not p_ξ; s1B_r
+(floor 1e-53) tests it directly. If confirmed, the rule's floor is its N_o (its cell (0,0) reached 2e-77 in nine
+steps), and p_ξ lowers the floor only below the iteration level, at ≈ 1.25 decades per degree.
