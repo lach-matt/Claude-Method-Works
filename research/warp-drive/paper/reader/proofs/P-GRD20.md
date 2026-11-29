@@ -20,8 +20,8 @@ different parts of the densities; so for every continuous function 𝔫 with val
 e_o + max(1, (1 − 𝔫)/z) e_i, and the Cauchy–Schwarz inequality gives factors 𝔣₂^(o,j) of e_o and 𝔣₂^(i,j) of e_i, taken
 at the points where both are at most those of [[lem:tl5-hfv-conv]] ([[lem:tl5-hfj-conv]]). They replace 𝔣₂^o and 𝔣₂^i in
 the products of S_F and in their parts with ϱ and η₀ in 𝔯. The first two changes enter the first-order constants, among
-them C₁^(υ,a)(ΓB) and the constant of one word, the part with ϱ of the first-order step and the zeroth-order constants,
-so 𝔨_rec^a at level four, 𝔐_a^(m) at the levels N ≥ 6 and C_P⁰ at both, and through them both 𝔰_* and the closing
+them C₁^(υ,a)(ΓB) and the constant of one word, the parts with ϱ and η₀ of the steps and the zeroth-order constants, so
+𝔨_rec^a at level four, 𝔐_a^(m) at the levels N ≥ 6 and C_P⁰ at both, and through them both 𝔰_* and the closing
 condition; the third enters S_F and 𝔯, so the closing condition ([[def:tl5-hfj-constants]], [[thm:tl5-hfj4]],
 [[thm:tl5-hfj]]). The closing conditions are [[eq:tl5-hfj-closing4]] and [[eq:tl5-hfj-closing]]; with the forms constant
 along the curves and the weights of [[sec:tl5-hfa]] every new constant is at most the one it replaces, for every 𝔫, and
@@ -48,21 +48,21 @@ leaf. On the leaf of p the form has the numbers α(v_p), β(v_p) and ρ(v_p), so
 weights 𝔶_(|J|), and with |A| ≤ 𝔴₀^r |A|₀ at p ([[lem:tl5-hft-face]]) it gives |A(p)|² ≤ 𝔴₀(p)^(2r) C_(E,0)(𝔶)²
 Σ_(|J|≤2) 𝔶_(|J|) g_J(v_p), as in the proof of [[lem:tl5-hfe-face]] (a). Let X₁, X₂, X₃ be a γ₀-orthonormal frame of S³,
 which is parallelizable, taken as fields on the product that have no components along ∂_u and ∂_v and do not depend on
-(u, v), and put V := (∂_u, ∂_v, X₁, X₂, X₃) and c := (α, β, ρ, ρ, ρ). Then the fields e_k := V_k/c_k are orthonormal for
+(u, v), and put V := (∂_u, ∂_v, X₁, X₂, X₃) and ξ := (α, β, ρ, ρ, ρ). Then the fields e_k := V_k/ξ_k are orthonormal for
 h₀, and [∂_γ, V_k] = 0, as ∂_γ = ∂_v − κ′ ∂_u has constant coefficients. So along γ_ω the function B(V_(k₁), …, V_(k_r))
 has the derivative (ℒ_(∂_γ)B)(V_(k₁), …, V_(k_r)), and as ∂_γ v = 1, with the sums over the multi-indices k = (k₁, …,
-k_r) and the derivatives c′ in v,
+k_r) and the derivatives ξ′ in v,
 
-    |B|₀² = Σ_k Π_(i=1)^r c_(k_i)⁻² B(V_(k₁), …, V_(k_r))²,
-    (d/dv) |B|₀² = 2⟨B, ℒ_(∂_γ)B⟩₀ − 2 Σ_k (Σ_(i=1)^r c′_(k_i)/c_(k_i)) B(e_(k₁), …, e_(k_r))².
+    |B|₀² = Σ_k Π_(i=1)^r ξ_(k_i)⁻² B(V_(k₁), …, V_(k_r))²,
+    (d/dv) |B|₀² = 2⟨B, ℒ_(∂_γ)B⟩₀ − 2 Σ_k (Σ_(i=1)^r ξ′_(k_i)/ξ_(k_i)) B(e_(k₁), …, e_(k_r))².
 
-As −c′_k/c_k ≤ ℓ_γ for every k, the last term is at most 2r ℓ_γ |B|₀², and 2r ℓ_γ |B|₀² ≤ 2r ℓ_γ 𝔳₀^(2r) |B|², 𝔳₀ being
+As −ξ′_k/ξ_k ≤ ℓ_γ for every k, the last term is at most 2r ℓ_γ |B|₀², and 2r ℓ_γ |B|₀² ≤ 2r ℓ_γ 𝔳₀^(2r) |B|², 𝔳₀ being
 that of the point. The first term is at most 𝔳₀^(2r) ((𝔲 + 2r |D̂∂_γ|) |B|² + 𝔲⁻¹ |∂_γ|² |D̂B|²), as in the proof of
 [[lem:tl5-hfa-face]] (a). The function g_J is C¹ on [1/2, v_p], B and α, β, ρ being C¹, with g_J′(v) = ∫_(S³)
 (d/dv) |B|₀² dω. Integrating from 1/2 to v_p, with dω dv = R⁻³ dμ dτ₂/(1 − κκ′) on the face, and using g_J(1/2) ≤
 sup_(S_a) 𝔳₀^(2r) ∫_(S_a) |ℒ^J A|² dω, with the form of S_a, and adding over J with the weights gives (a). (b) As in (a)
 with r = 2, and with |ℒ_(∂_γ)B| ≤ |D̂_(∂_γ)B| + 2|D̂∂_γ| |B| in place of the bound through |D̂B|, as in the proof of
-[[lem:tl5-hfa-face]] (b). If α, β and ρ are constant, c′ = 0 and ℓ_γ = 0, and the proofs are those of
+[[lem:tl5-hfa-face]] (b). If α, β and ρ are constant, ξ′ = 0 and ℓ_γ = 0, and the proofs are those of
 [[lem:tl5-hfa-face]] (a) and (b). ∎
 
 **Lemma {#lem:tl5-hfj-face}** (The steps with the forms along the curves and the whole part with |Ψ|² of the face
@@ -146,14 +146,14 @@ the constants with index a be as in [[def:tl5-hfa-constants]], let two families 
 each face, as in [[lem:tl5-hfj-face]] (b), and let 𝔫 be a continuous function on D̄ with values in [0, 1]. The constants
 with index j are the constants with index a formed with C₁^j(𝔚), C₁^j, C₁^(Γ,j), C_(1,ϱ)^j, C₁^(υ,j)(ΓB), C₁^(υ,j),
 C_S^j, C_S^(f,j) and C_S^(h,j) of [[lem:tl5-hfj-face]] in place of C₁^a(𝔚), C₁^a, C₁^(Γ,a), C_(1,ϱ)^a, C₁^(υ,a)(ΓB),
-C₁^(υ,a), C_S^a, C_S^(f,a) and C_S^(h,a), with the parts with η₀ of the steps formed with the families, with 𝔣₂^(o,j)
-and 𝔣₂^(i,j) of [[lem:tl5-hfj-conv]] in place of 𝔣₂^o in 𝔞_(o,s) and 𝔟_(o,s) and of 𝔣₂^i in 𝔞_(i,s) and 𝔟_(i,s), in
-their forms with index a, wherever these enter, and in every constant formed from these: for N = 4 among them 𝔨_rec^a,
-𝔨_rec^(ϱ,a), 𝔨_rec^(0,r), C_P^(0,a), C_P^v, C_(P,ϱ)^v, 𝔎, 𝔎^D, S_F, 𝔯 and 𝔰_*, and for N ≥ 6 the 𝔨_rec^a(B) and 𝔐_a^(m)
-with their 𝔐_p^(m), C_P^(0,a), C_(∞,μ)^(m), C_P^♮, 𝔎, 𝔎^D, S_F, 𝔯 and 𝔰_*. Let 𝔨_rec^j, 𝔨_rec^(ϱ,j), 𝔨_rec^(0,j),
-𝔨_rec^j(B), 𝔐_j^(m) and C_P^(0,j) = max(𝔤₁ C_S^(h,j), C_S^(f,j)) be 𝔨_rec^a, 𝔨_rec^(ϱ,a), 𝔨_rec^(0,r), 𝔨_rec^a(B),
-𝔐_a^(m) and C_P^(0,a) so formed, let S_F^j, S_M^j, ε_M^j and 𝔯^j be S_F^a, S_M^a, ε_M^a and 𝔯^a formed with them, let
-ε^j be ε^a so formed, and put
+C₁^(υ,a), C_S^a, C_S^(f,a) and C_S^(h,a), with the parts with η₀ of the steps formed with the families of forms, with
+𝔣₂^(o,j) and 𝔣₂^(i,j) of [[lem:tl5-hfj-conv]] in place of 𝔣₂^o in 𝔞_(o,s) and 𝔟_(o,s) and of 𝔣₂^i in 𝔞_(i,s) and
+𝔟_(i,s), in their forms with index a, wherever these enter, and in every constant formed from these: for N = 4 among
+them 𝔨_rec^a, 𝔨_rec^(ϱ,a), 𝔨_rec^(0,r), C_P^(0,a), C_P^v, C_(P,ϱ)^v, 𝔎, 𝔎^D, S_F, 𝔯 and 𝔰_*, and for N ≥ 6 the
+𝔨_rec^a(B) and 𝔐_a^(m) with their 𝔐_p^(m), C_P^(0,a), C_(∞,μ)^(m), C_P^♮, 𝔎, 𝔎^D, S_F, 𝔯 and 𝔰_*. Let 𝔨_rec^j,
+𝔨_rec^(ϱ,j), 𝔨_rec^(0,j), 𝔨_rec^j(B), 𝔐_j^(m) and C_P^(0,j) = max(𝔤₁ C_S^(h,j), C_S^(f,j)) be 𝔨_rec^a, 𝔨_rec^(ϱ,a),
+𝔨_rec^(0,r), 𝔨_rec^a(B), 𝔐_a^(m) and C_P^(0,a) so formed, let S_F^j, S_M^j, ε_M^j and 𝔯^j be S_F^a, S_M^a, ε_M^a and 𝔯^a
+formed with them, let ε^j be ε^a so formed, and put
 
     η_j := 1 − max(ϑ₁, ϑ₂) − 𝔯^j,      A_j := η_j^(−1/2) δ_w + η_j⁻¹ (ε^j + ε_M^j),      B_j := η_j⁻¹ (S_F^j + S_M^j).
 
@@ -180,11 +180,11 @@ and [[eq:tl5-hfj-closing4]] in place of those with index a, with two changes.
 
 *The steps of zeroth and first order.* By [[lem:tl5-hfj-face]] (b) these steps give their bounds of Ψ_B(p), of h(p), of
 D̂Ψ_B(p) and of the families with C_S^j, C_S^(f,j), C_S^(h,j), C₁^j, C₁^j(𝔚) and C_(1,ϱ)^j in place of C_S^a, C_S^(f,a),
-C_S^(h,a), C₁^a, C₁^a(𝔚) and C_(1,ϱ)^a, with their parts with η₀ formed with the families, and [[eq:tl5-hfr-fam]] holds
-with C₁^(υ,j)(ΓB) and C_(1,ϱ)^j. The bounds at a point and on the faces that are formed from these steps, the bound of
-𝔰_P at a point among them, are formed in the same way for all values of their constants, as in the proof of
-[[thm:tl5-hfa4]]; so they hold with the constants with index j, and 𝔰_P is bounded with 𝔨_rec^j, 𝔨_rec^(ϱ,j) and
-𝔨_rec^(0,j).
+C_S^(h,a), C₁^a, C₁^a(𝔚) and C_(1,ϱ)^a, with their parts with η₀ formed with the families of forms, and
+[[eq:tl5-hfr-fam]] holds with C₁^(υ,j)(ΓB) and C_(1,ϱ)^j. The bounds at a point and on the faces that are formed from
+these steps, the bound of 𝔰_P at a point among them, are formed in the same way for all values of their constants, as in
+the proof of [[thm:tl5-hfa4]]; so they hold with the constants with index j, and 𝔰_P is bounded with 𝔨_rec^j,
+𝔨_rec^(ϱ,j) and 𝔨_rec^(0,j).
 
 *The conversion in the bulk.* In Step 2 of the proof of [[thm:tl5-hfv]], which the proofs of the later theorems apply,
 the terms with 𝒥_g are converted into the densities by [[lem:tl5-hfv-conv]]. Use [[lem:tl5-hfj-conv]] in its place: then
@@ -238,14 +238,14 @@ sup 𝔳₀^(2r) then compares, through one form, the metric at p with that at e
 [[lem:tl5-hfj-forms]] only the inequality on the leaf of p needs the form of [[lem:tl5-hft-leaf]] there; the other
 leaves enter through the comparison |·|₀ ≤ 𝔳₀^r |·| at their own points, and the form may change from leaf to leaf at
 the cost 2r ℓ_γ |B|₀², where it decreases towards p. The supremum over the face still contains the leaf of p, so no
-family gives a constant below the one formed with the supremum over that leaf alone, with the form of that leaf and
-ℓ_γ = 0; and a fixed form times λ(v)², λ ≥ 1 decreasing to 1 at p, is a weight λ^(−2r) along the curves under the
-supremum, which lowers the contributions of the earlier leaves at the cost −2r λ′/λ in 𝔲₁^a + 6ℓ_γ, small where 𝔲₁ is
-large, and in 𝔲₀^a + 4ℓ_γ; the two steps may take different families, and constant forms give the constants of
-[[lem:tl5-hfa-c1]] and [[lem:tl5-hfa-zero]] with 𝔨₀^j and 𝔨₂^j. The densities e_o and e_i each hold a part with |Ψ|²,
-2Ω̂² z̲ |Ψ|² and 2Ω̂² z |Ψ|², beside their parts with the derivatives. On the faces Σ₁, [[lem:tl5-hfa-face]] (c)
-bounds |Ψ|² through the part of e_o; the part of κ′ e_i adds κ′ z to z̲, so that 𝔨₀^j/𝔨₀ = z̲/(z̲ + κ′ z), and 𝔨₂^j <
-𝔨₂^a at the points where 𝔨₀ > 𝔨₂′. In the bulk, [[lem:tl5-hfv-conv]] bounds 2Ω̂² 𝒥_g² by (1/z̲ + 1/c) e_o + e_i, the
+family gives a constant with a supremum over the face below the one formed with the supremum over that leaf alone, with
+the form of that leaf and ℓ_γ = 0; and a fixed form times λ(v)², λ ≥ 1 decreasing to 1 at p, is a weight λ^(−2r) along
+the curves under the supremum, which lowers the contributions of the earlier leaves at the cost −2r λ′/λ in 𝔲₁^a + 6ℓ_γ,
+small where 𝔲₁ is large, and in 𝔲₀^a + 4ℓ_γ; the two steps may take different families, and constant forms give the
+constants of [[lem:tl5-hfa-c1]] and [[lem:tl5-hfa-zero]] with 𝔨₀^j and 𝔨₂^j. The densities e_o and e_i each hold a part
+with |Ψ|², 2Ω̂² z̲ |Ψ|² and 2Ω̂² z |Ψ|², beside their parts with the derivatives. On the faces Σ₁, [[lem:tl5-hfa-face]]
+(c) bounds |Ψ|² through the part of e_o; the part of κ′ e_i adds κ′ z to z̲, so that 𝔨₀^j/𝔨₀ = z̲/(z̲ + κ′ z), and 𝔨₂^j
+< 𝔨₂^a at the points where 𝔨₀ > 𝔨₂′. In the bulk, [[lem:tl5-hfv-conv]] bounds 2Ω̂² 𝒥_g² by (1/z̲ + 1/c) e_o + e_i, the
 constant 1/z̲ of |Ψ|² and the constant 1/c of the derivatives added; [[lem:tl5-hfj-conv]] takes a share 𝔫 of |Ψ|² from
 e_o and the rest from e_i, and combines each constant of |Ψ|² with that of the derivatives through the same density by
 their maximum. With 𝔫 = 0, at a point where z ≤ 1, 𝔨_o = 1/c and 𝔨_i = 1/z, so 𝔣^o = √2 Ω̂ ((1 + z)/c)^(1/2) and 𝔣^i =
@@ -294,7 +294,7 @@ the bulk; and one change with no choice, the whole part with |Ψ|² of the face 
 the one it extends, and through it every earlier theorem at its levels in the range where that one contains it. Exactly
 where:
 - the last claims of thm:tl5-hfj4 and thm:tl5-hfj and the last paragraphs of their proofs;
-- the forms: constant α, β, ρ give c′ = 0 and ℓ_γ = 0, and lem:tl5-hfj-forms (a), (b) are lem:tl5-hfa-face (a), (b) (the
+- the forms: constant α, β, ρ give ξ′ = 0 and ℓ_γ = 0, and lem:tl5-hfj-forms (a), (b) are lem:tl5-hfa-face (a), (b) (the
   last sentence of lem:tl5-hfj-forms); so C_(1,ϱ)^j = C_(1,ϱ)^a and the parts with η₀ are those of sec:tl5-hfa
   (lem:tl5-hfj-face (b));
 - the face density: 𝔨₀^j = 1/(2Ω̂²(z̲ + κ′z)) ≤ 𝔨₀, as z > 0 and κ′ > 0, so 𝔨₂′ ≤ 𝔨₂^j ≤ 𝔨₂^a, and the functions under
@@ -331,8 +331,8 @@ C_P^(0,j) enter wherever their counterparts did, among them the entries of C_P^v
 enter S_F, through its products 𝔣₂^o𝔎^D and 𝔣₂^i𝔎^D, and 𝔯, through their parts with ϱ and η₀, so the closing condition
 and η. Levels N ≥ 6: 𝔐_j^(m) (through C₁^(υ,j)(ΓB), C₁^j({B}), C_S^(f,j), C_S^(h,j) and 𝔐_p^(m) with the C₁^j(𝔚_b))
 enters C_(∞,μ)^(m), so C_P^♮, 𝔎, 𝔎^D, S_F and the term of 𝔰_* with A; C_P^(0,j) enters every C_(∞,μ)^(m) and, with route
-(𝔯), 𝔯_ϱ^f; the new factors enter S_F and 𝔯 as at level four. The forms enter the parts with ϱ (C_(1,ϱ)^j) and η₀ as
-well; the face density and the conversion enter neither.
+(𝔯), 𝔯_ϱ^f; the new factors enter S_F and 𝔯 as at level four. The forms enter the parts with ϱ and η₀ of the steps as
+well (C_(1,ϱ)^j and the terms on S_a); the face density and the conversion enter neither of these.
 
 1. Scoped first as mathematics (sites at HEAD 8d202f97).
    - Lever 1, the per-leaf condition factor (P-GRD19's open route (a); its report §1 (a), the item on 𝔴₀(p)⁶ sup 𝔳₀⁶).
@@ -344,9 +344,9 @@ well; the face density and the conversion enter neither.
      constants: 𝔴₀(p)⁶ sup 𝔳₀⁶ in C₁^a[𝔩_D, 𝔩_J] and C_(1,ϱ)^a (eq:tl5-hfa-c1, 87:8664–8667), 𝔴₀(p)⁴ sup 𝔳₀⁴ in C_S^a,
      C_S^(f,a), C_S^(h,a) (eq:tl5-hfa-cs, 87:8740–8746), and 𝔴₀(p)^(2r) sup_(S_a)𝔳₀^(2r) in the parts with η₀ (E₀,
      C_(1,0)^p, C_(0,0)^p of def:tl5-hfp-constants, 87:6671, and C_(0,0)^h, 87:7707).
-     - The route holds, with three changes from P-GRD19's sketch. (i) The cost: in an h₀-orthonormal frame e_k = V_k/c_k
+     - The route holds, with three changes from P-GRD19's sketch. (i) The cost: in an h₀-orthonormal frame e_k = V_k/ξ_k
        with V = (∂_u, ∂_v, X₁, X₂, X₃) commuting with ∂_γ, (d/dv)|B|₀² = 2⟨B, ℒ_(∂_γ)B⟩₀ − 2Σ_k(Σ_i
-       c′_(k_i)/c_(k_i))B(e_k)², so the cost is 2rℓ_γ|B|₀² with ℓ_γ := max(0, −α′/α, −β′/β, −ρ′/ρ): only a form that
+       ξ′_(k_i)/ξ_(k_i))B(e_k)², so the cost is 2rℓ_γ|B|₀² with ℓ_γ := max(0, −α′/α, −β′/β, −ρ′/ρ): only a form that
        decreases towards p costs, and P-GRD19's ℓ with absolute values is a bound for it. (ii) The Sobolev step on each
        leaf: none changes. The leaf inequality is applied once, on the leaf of p, with the numbers of its form
        (lem:tl5-hfd-leaf holds for every α, β, ρ > 0 with one C_(E,0)(𝔶)); the other leaves enter only through the
@@ -359,29 +359,30 @@ well; the face density and the conversion enter neither.
        for each order of step, as each step is one application of the inequality, its parts with ϱ and η₀ included; at
        constant forms everything is that of sec:tl5-hfa.
      - What the route can reach (proved, rem:tl5-hfj-what): the face contains the leaf of p and ℓ_γ ≥ 0, so no family
-       gives a constant below the one with the supremum over the leaf of p alone, with its form. The per-point record of
-       G0t (1.008 median, 1.16 largest, seed 1 D_A) takes each point's own form, which varies over S³ along the leaf;
-       that is not a form of lem:tl5-hft-leaf, whose proof needs SO(4) to preserve h₀ (87:5785–5786). G0u's price of the
-       factor (§G0u.4, +0.150 / +0.147 / +0.206 / +0.203 at level six and +0.133 / +0.125 / +0.206 / +0.196 at level
-       four, medians) scales by (κ_leaf/κ_face)³ with that record, so it is not a bound for this route, either way: the
-       route cannot reach the per-point condition, and it also moves the other factors of the integrand (R⁻³, |∂_γ|, the
-       𝔩), which the price does not.
+       gives a constant with a supremum over the face below the one with the supremum over the leaf of p alone, with its
+       form. The per-point record of G0t (1.008 median, 1.16 largest, seed 1 D_A) takes each point's own form, which
+       varies over S³ along the leaf; that is not a form of lem:tl5-hft-leaf, whose proof needs SO(4) to preserve h₀
+       (87:5785–5786). G0u's price of the factor (§G0u.4, +0.150 / +0.147 / +0.206 / +0.203 at level six and +0.133 /
+       +0.125 / +0.206 / +0.196 at level four, medians) scales C₁ by (κ_leaf/κ_face)³ and C_S^f, C_S^h by its square
+       with that record, so it is not a bound for this route, either way: the route cannot reach the per-point
+       condition, and it also moves the other factors of the integrand (R⁻³, |∂_γ|, the 𝔩), which the price does not.
      - Measured (§3 below): the condition factor alone does not move, and the weight along the curves does. What would
        be needed for the per-point factor: a leaf inequality for forms that vary over S³, without ℒ_K h₀ = 0, whose
        constant would carry derivatives of the form along the rotations; not attempted.
    - Lever 2, S_F at level four. S_F's products are 𝔣₂^o𝔎^D and 𝔣₂^i𝔎^D in 𝔞_(o,s) and 𝔞_(i,s) (def:tl5-hfs-constants,
      87:5655–5658, in the forms with index d, 87:7193–7200, and v, 87:6216–6217).
      - P-GRD19's route A in lem:tl5-hfe-face (c) (87:7303–7305) acts in 𝔜^l_(1,t) (eq:tl5-hfe-constants, 87:7408), so in
-       S_M^u and 𝔯_M^u (87:6980–6983); its route B in the other uses of 𝔨₂ acts in [𝔨₂]_t of the same S_M^u, 𝔯_M^u,
-       ε_M^u and in 𝔍_g ≤ [𝔨₂]_t^(1/2)Y_s (87:5709, 87:7053). Neither enters S_F, 𝔎 or 𝔎^D: what would be needed for
-       them to pay is S_M to bind, and S_M lies 1.09–1.88 decades below S_F (G0q §G0q.0, as P-GRD19's Comparison cites
-       it). So neither lowers S_F's products nor 𝔎's leader. Not taken.
+       S_M^u and 𝔯_M^u (87:6980–6983); its route B in the other uses of 𝔨₂ acts in [𝔨₂]_t of the same S_M^u and 𝔯_M^u
+       (ε_M^u has none) and in 𝔍_g ≤ [𝔨₂]_t^(1/2)Y_s (87:5709, 87:7053). Neither enters S_F, 𝔎 or 𝔎^D: what would be
+       needed for them to pay is S_M to bind, and S_M lies 1.09–1.88 decades below S_F (G0q §G0q.0, as P-GRD19's
+       Comparison cites it). So neither lowers S_F's products nor 𝔎's leader. Not taken.
      - What does lower S_F's products is route B's mechanism at the conversion 2Ω̂²𝒥_g(√e_o + √c√e_i) ≤ 𝔣₂^o e_o + 𝔣₂^i
        e_i (lem:tl5-hfv-conv, 87:6178–6191, from 2Ω̂²𝒥_g² ≤ (1/z̲ + 1/c)e_o + e_i, 87:5330 and 87:6187): there |Ψ|² is
        bounded through the part 2Ω̂²z̲|Ψ|² of e_o alone and its constant is added to that of the derivatives, while
-       lem:tl5-hf-densities gives |Ψ|² ≤ e_i/(2Ω̂²z) as well (87:3707–3711), unused since the first bootstrap (87:4493).
-       Proved: lem:tl5-hfj-conv, with a free share 𝔫 and the new pair taken only where it is at most the old one in both
-       entries.
+       lem:tl5-hf-densities gives |Ψ|² ≤ e_i/(2Ω̂²z) as well (87:3707–3711), which no conversion uses: the first
+       bootstrap also bounds |Ψ|² through e_o alone (87:4492–4493), and the part 2Ω̂²z|Ψ|² of e_i enters only the
+       explicit rates (87:3849–3850). Proved: lem:tl5-hfj-conv, with a free share 𝔫 and the new pair taken only where it
+       is at most the old one in both entries.
      - 𝔎's leader C_P^v𝔨_B. C_P^v = 2 max(2C_S, C₁, 𝔨_rec) (lem:tl5-hfv-rec, 87:6193 onward) is led by 𝔨_rec^a, which
        lever 1 and the face density lower. 𝔨_B = max(𝔷, 𝔤₁) (87:5594, 87:6217) bounds a factor of the energies by 𝒥_g
        (87:5606); it is not a density constant, and route B does not reach it. What would be needed: the monomials of
@@ -413,7 +414,10 @@ well; the face density and the conversion enter neither.
    - the forms: G0u's forms of the faces (chosen per constant, as there) times λ(v)², λ = exp(L(v_p − v)/6) for the
      first-order steps, so that the weight under the supremum is e^(−L(v_p − v)) and ℓ_γ = L/6, with L the same number
      on every face (L = 30 unless named); the zeroth-order steps keep constant forms (their weight 𝔲₀ is of order one,
-     against which 4ℓ_γ is not small), and the terms on S_a are kept as before, which is conservative;
+     against which 4ℓ_γ is not small), and the terms on S_a are kept as before, which is conservative; the theorems take
+     one family for all the steps of one order on a face, their parts with ϱ and η₀ included, while the program, as
+     G0u's, takes for each constant the best of its candidate forms of the face, so that its constants may lie below
+     those of any one family, by an amount not measured;
    - the share 𝔫 = 0 everywhere, the new pair of lem:tl5-hfj-conv being taken where it is at most the old one in both
      entries (at every point in all four cases; computed);
    - order: seed 1 D_A / seed 2 D_A / seed 1 D* / seed 2 D*.
@@ -425,23 +429,24 @@ well; the face density and the conversion enter neither.
      (median 0.94) in D_A and 0.06–1.26 (median 0.48) in D*; 𝔣^i/𝔣₂ by 0.58–0.85 (median 0.74) and 0.64–1.09 (median
      0.90).
    - The condition factor alone (computed; G0t's search of the forms, per face, with the face replaced by the leaf of p
-     and the form searched again): 𝔴₀(p)⁶ sup 𝔳₀⁶ falls by 0.000 at the 5 / 25 / 50 / 75 % quantiles of the points in
-     all four cases and at 95 % in three (0.012 at seed 1 D*), by at most 0.012 / 0.000 / 0.041 / 0.013 at a point, and
+     and the form searched again): (𝔴₀(p)⁶ sup 𝔳₀⁶)^(1/2), as it enters C₁, falls by 0.000 at the 5 / 25 / 50 / 75 %
+     quantiles of the points in all four cases and at 95 % in three (0.012 at seed 1 D*), by at most 0.012 / 0.000 /
+     0.041 / 0.013 and at least −0.004 / 0.000 / −0.019 / 0.000 at a point (the search of the forms being finite), and
      its supremum over the points by 0.000. So the condition of each face is that of its last leaf, and the forms along
-     the curves gain nothing in that factor; the per-point record is out of their reach. The integrand of C_S, the same
-     way: median 0.006 / 0.013 / 0.004 / 0.009, 95 % 0.051 / 0.087 / 0.099 / 0.086, largest 0.095 / 0.116 / 0.155 /
-     0.103, the supremum over the points 0.000.
+     the curves gain nothing in that factor; the per-point record is out of their reach. C_S with its integrand, the
+     same way: median 0.006 / 0.013 / 0.004 / 0.009, 95 % 0.051 / 0.087 / 0.099 / 0.086, largest 0.095 / 0.116 / 0.155 /
+     0.103, least 0.000 / 0.000 / −0.007 / −0.038, the supremum over the points 0.000.
    - The bound for the forms (every face replaced by the leaf of p, its form searched again, ℓ_γ = 0, which no family
      passes, rem:tl5-hfj-what; the zeroth-order faces too; computed): seed 1 D_A, +0.197 at level six and +0.185 at
-     level four. The family λ(v)² times G0u's forms reaches +0.196 at L = 30 and +0.192 at L = 100 at level six, the
-     cost 6ℓ_γ = L being small against 𝔲₁ (at the operative μ, median 1,064 and least 708 at x_D, G0u's rule); so the
-     gain of the forms comes from the integrand's other factors near the leaf of p (R⁻³, |∂_γ|, the 𝔩), not from the
-     condition factor.
+     level four, an upper figure to the resolution of the search of the forms (above). The family λ(v)² times G0u's
+     forms reaches +0.196 at L = 30 and +0.192 at L = 100 at level six, the cost 6ℓ_γ = L being small against 𝔲₁ (at the
+     operative μ, median 1,064 and least 708 at x_D, G0u's rule); so the gain of the forms comes from the integrand's
+     other factors near the leaf of p (R⁻³, |∂_γ|, the 𝔩), not from the condition factor (deduced).
    - Through the theorems, all three changes (L = 30, 𝔫 = 0; computed), against G0u's targets of P-GRD19 at the same
      grids (§G0u.0, reproduced):
      - level six: −28.007 / −25.766 / −36.849 / −32.346, gains +0.196 / +0.421 / +0.122 / +0.390. 𝔰_* binds in all four,
        the closing 3.85 / 3.07 / 5.93 / 5.34 away; the entry still leads 𝔰_*'s θ-weighted supremum, now by 0.233 / 0.194
-       / 0.358 / 0.386 over C_P⁰ (C₁ was next, 0.285 / 0.275 / 0.382 / 0.367 below, §G0u.4), as the zeroth-order
+       / 0.358 / 0.386 over C_P⁰ (C₁ was next, 0.285 / 0.275 / 0.382 / 0.367 below, §G0u.2), as the zeroth-order
        constants keep constant forms. The optimum (μ, pair, x) is G0u's in all four. The forms alone give the whole gain
        at seed 1 D_A (+0.196) and at seed 2 D_A (+0.421); the conversion with the face density gives 0.000 at level six
        (seed 1 D_A, S_F falling by 0.66 while the closing is 3 decades away), and so does the face density alone.
@@ -450,16 +455,20 @@ well; the face density and the conversion enter neither.
        leads 𝔰_*'s supremum by 0.035), 𝔰_* at seed 1 D* (closing 0.85 away; the entry leads C_P⁰ by 0.158), and 𝔰_* at
        seed 2 D* (closing 0.37 away; the entry leads C_P⁰ by 0.402), where the target is now the bound on ϱ, −25.012, f
        being −24.954. The optimum moves to μ = 10⁻⁵, x = 0.06 at seed 1 D_A, to 𝔰_♭ = 0.01 at seed 1 D* and to μ = 10⁻⁵,
-       x = 0.10, θ = 1 and the split 0.7 at seed 2 D*; it is G0u's at seed 2 D_A.
+       x = 0.10, θ = 1 and the split 0.7 at seed 2 D*; it is G0u's at seed 2 D_A. The μ = 10⁻⁵ of seed 2 D* and the
+       𝔰_♭ = 0.01 of seed 1 D* are the ends of their grids (10⁻⁵ … 10⁻⁶ and 0.01 … 10⁻⁶), so the gains there may be
+       larger on wider grids.
      - the parts at level four, seed 1 D_A / seed 2 D_A: the conversion alone +0.210 / +0.314 (𝔰_* binds afterwards, the
        closing 0.22 / 0.17 away; S_F 15.56 → 14.99 and 14.60 → 13.96); the forms alone +0.118 / +0.232 (C_P⁰ comes to
        lead 𝔰_*'s supremum, by 0.060 / 0.127, and the closing is 0.10 / 0.03 away; at L = 100, seed 1, +0.118 as well);
-       the two together +0.405 / +0.571, more than their sum, as each frees the other's ceiling; the face density adds
-       0.000 to the conversion and to the pair (seed 1 D_A, C_P⁰ binding nowhere).
+       the two together +0.405 at seed 1 (and +0.571 at seed 2 with the face density as well, the pair alone not run
+       there), more than their sum, as each frees the other's ceiling (deduced); the face density adds 0.000 to the
+       conversion and to the pair (seed 1 D_A, C_P⁰ binding nowhere).
      - For comparison: G0u §G0u.4 prices the per-leaf condition factor at the medians +0.150 / +0.147 / +0.206 / +0.203
        (level six) and +0.133 / +0.125 / +0.206 / +0.196 (level four), S_F ÷ 2 at +0.201 / +0.248 / 0.000 / +0.003 at
        level four, and C₁^(υ,a) ÷ 2 with S_F ÷ 2 at +0.361 / +0.436 / +0.286 / +0.297. Those prices are scalings; the
-       gains above are the theorems' own constants at the parameters named.
+       gains above are formed with the theorems' constants at the parameters named, the forms chosen per constant as in
+       G0u (above).
    - Unchanged: ε, the thresholds, the rates, the recovery and its factors, the weights; at level four the products with
      no factor at a point.
 
@@ -473,10 +482,11 @@ Not done.
   other open items of P-GRD19.
 
 For the evaluator to measure.
-- The targets of thm:tl5-hfj4 and thm:tl5-hfj with the forms λ(v)² h₀ on the first-order faces, L per face or per point
-  (the code's weight on the face suprema is e^(−L(v_p − v)) and the cost + L in the coefficient of the part with |B|² of
-  every first-order integrand), and with 𝔲₁ rebalanced for the cost; 𝔫 per point; what binds afterwards (at level four
-  C_P⁰ is next to the entry in 𝔰_*'s supremum, or leads it, in all four cases, and the closing binds at seed 2 D_A).
+- The targets of thm:tl5-hfj4 and thm:tl5-hfj with the forms λ(v)² h₀ on the first-order faces, one family for all the
+  first-order constants of a face, C_(1,ϱ)^j included, L per face or per point (the code's weight on the face suprema is
+  e^(−L(v_p − v)) and the cost + L in the coefficient of the part with |B|² of every first-order integrand), and with 𝔲₁
+  rebalanced for the cost; 𝔫 per point; what binds afterwards (at level four C_P⁰ is next to the entry in 𝔰_*'s
+  supremum, or leads it, in all four cases, and the closing binds at seed 2 D_A).
 - Check: with constant forms (L = 0) every new constant must be at most G0u's at the same weights (here the targets with
   L = 0 are no worse than G0u's in the cases run: seed 1 D_A at both levels and seed 2 D_A at level four).
 
