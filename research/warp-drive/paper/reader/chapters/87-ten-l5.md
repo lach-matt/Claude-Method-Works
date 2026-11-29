@@ -9161,3 +9161,308 @@ no factor rises, whatever 𝔫 is. The weights 𝔲₀, 𝔲₁, 𝔲_M, 𝔶₀
 the products with no factor at a point at level four, where [[lem:tl5-hfe-face]] (c) is kept with its forms, the routes,
 the thresholds 𝔰₀ and 𝔰₁^v and the rates are unchanged. As for [[thm:tl5-hf]] and [[thm:tl5-hf4]], the hypotheses of
 [[thm:tl5-hfj4]] and [[thm:tl5-hfj]] are established in this paper for no background at 10 l5.
+[[sec:tl5-hfpsi]] bounds the nonlinear terms at the orders of their factors ([[thm:tl5-hfpsi4]], [[thm:tl5-hfpsi]]).
+
+### The nonlinear terms of the recovery at the orders of their factors {#sec:tl5-hfpsi}
+
+This section bounds the nonlinear terms of the recovery of second derivatives at the orders of their factors, at level
+four and at the levels N ≥ 6, and uses the bound in two places. In the bounds of the second derivatives over a family of
+words through the recovery ([[lem:tl5-hfp-words]], [[lem:tl5-hfu-fam]] and the lemmas that repeat their proofs), the
+nonlinear terms 𝔑′_C of a word C, |C| ≤ N − 1, are bounded as in the proof of [[lem:tl5-hfz-words]] (b): each monomial
+by its background norm, by 𝔰 for its low factors and, for its remaining factor, by 2μ^(−(|C|+1)/2) 𝒥_g or by the bound 𝔐
+of the second derivatives of the words of length at most |C|. This gives 𝔵^z (2μ^(−(|C|+1)/2) 𝒥_g + 𝔐) for every pair
+(J, B), C = JB, and the count (43n)^(1/2) of the pairs in the nonlinear parts of 𝔩_D(𝔚) and 𝔩_J(𝔚). The remaining factor
+carries a word K of the letters of C that the background factors leave, |K| ≤ |C| − b if b letters are on the
+background, and it needs only the weight of its own words: μ^(−|K|/2) 𝒥_g bounds it if it is Ψ_K or D̂Ψ_K, and if it is
+D̂²Ψ_K the bound of the words of length |K| < |C|, with |K| ≤ |C| − b − 1 unless K carries every letter that the
+background factors leave. So its bound carries the factor μ^((b+1)/2) against μ^(−(|C|+1)/2), except in the monomials
+where it is a second derivative carrying all those letters, which have b ≥ 1 ([[lem:tl5-hfpsi-nl]]). These monomials
+belong to the terms H₁^(λσ) D̂_λD̂_σ h and H₂^(λσ) D̂_λD̂_σ h of the second expansion, their other factors carrying no
+letter, and their part of the count 𝔠^♮_n(ν′) is an explicit number 𝔠^(H)_n(ν′) ([[lem:tl5-hfpsi-count]]). With 𝔠^ψ_n :=
+μ^(1/2) 𝔠^♮_n(μ) + (1 − μ^(1/2)) 𝔠^(H)_n(μ) in place of 𝔠^♮_n(μ) in the constant of the absorption, the nonlinear terms
+are at most 𝔵^ψ μ^(−(|C|+1)/2) (2𝒥_g + X) + 𝔵^z P, where X and P are the parts with 𝒟_g and 𝒥_g and with ϱ of the bounds
+of the shorter words and 𝔵^ψ ≤ 𝔵^z; the part with ϱ keeps 𝔵^z. So the numerators k₁^D 𝔵^z and 𝔵^z (k₁^p − k₁^D + 2) of
+the nonlinear parts of 𝔩_D(𝔚) and 𝔩_J(𝔚), in all their forms, and 𝔵^z (k₁^(j,μ,p) + 2) in 𝔩(𝔙), take 𝔵^ψ in place of
+𝔵^z, while the denominators 1 − 𝔵^z and the counts of the pairs stay. The same orders give the same gain in the
+nonlinear terms of the bounds at a point, where the second derivatives at low levels are absorbed into 𝔰_g^(m): with
+option (b) of [[def:tl5-hft-constants]] the factor (1 − 𝔵^z)⁻¹ in front of the maxima of these bounds becomes (1 −
+𝔵^ψ)⁻¹, and at level four (1 − 𝔵^ψ_q)⁻¹, 𝔵^ψ_q formed with ν = μ^θ ([[lem:tl5-hfpsi-point]];
+[[def:tl5-hfpsi-constants]], [[thm:tl5-hfpsi4]], [[thm:tl5-hfpsi]]). The closing conditions are
+[[eq:tl5-hfpsi-closing4]] and [[eq:tl5-hfpsi-closing]]; every new constant is at most the one it replaces, and the
+earlier closing conditions remain valid. The notation is that of [[sec:tl5-hfj]].
+
+**Lemma {#lem:tl5-hfpsi-count}** (The monomials whose second derivative carries the letters.) Let h be as in
+[[def:tl5-hfg-graded]], p a point with 𝔰(p) ≤ 𝔰_♭ and I a word with n := |I| ≤ N, and consider the monomials of ℒ^I N(h)
+− H^(αβ) D̂_αD̂_β Ψ_I in the second expansion, with ν, b and q as in [[lem:tl5-hfs-quadratic]] (b). Call a monomial
+exceptional if one of its solution factors is D̂²Ψ_K with |K| = n − b. Put b̄^♮_g(0) := 𝔤₀ and, for 1 ≤ k ≤ N, with A(k)
+as in [[def:tl5-hfs-bounds]],
+
+    b̄^♮_g(k) := Σ_(a∈A(k)) (k!/(a₁! ⋯ a_r!)) 𝔤₁^(r+1) Λ_(a₁) ⋯ Λ_(a_r),
+    𝔠^(H)_n := Σ³_n λ^♮_(k₁) λ^♮_(k₂) − 1 + 𝔰_♭ (Σ⁴_n b̄^♮_g(k₁) λ^♮_(k₂) λ^♮_(k₃) − 𝔤₀),          {#eq:tl5-hfpsi-count}
+
+the functions summed not depending on the last of their arguments, and for ν′ ∈ (0, 1] let 𝔠^(H)_n(ν′) be 𝔠^(H)_n formed
+with ν′^(a/2) Λ_a in place of Λ_a for every a, as 𝔠^♮_n(ν′) is formed in [[def:tl5-hfs-bounds]]. Then every exceptional
+monomial has b ≥ 1, its other solution factors carry no letter, and it is a monomial of H₁^(λσ) D̂_λD̂_σ h or of H₂^(λσ)
+D̂_λD̂_σ h, with H₁ and H₂ as in the proof of [[lem:tl5-hfg-quadratic]]. For every ν′ ∈ (0, 1], the first sum over the
+exceptional monomials and the second over the others,
+
+    Σ ν ν′^(b/2) 𝔰(p)^(q−2) ≤ 𝔠^(H)_n(ν′),      Σ ν ν′^(b/2) 𝔰(p)^(q−2) ≤ 𝔠^♮_n(ν′) − 𝔠^(H)_n(ν′);
+
+and 0 ≤ 𝔠^(H)_n(ν′) ≤ ν′^(1/2) 𝔠^(H)_n.
+
+*Proof.* By (i)–(iv) of the proof of [[lem:tl5-hf-quadratic]] and by [[lem:tl5-hfs-quadratic]] (a), the expansions of
+ℒ^K h, ℒ^K D̂h, ℒ^K g⁻¹ and ℒ^K ĝ⁻¹ have no solution factor that is a second derivative, and that of ℒ^K D̂²h has one
+only in its term D̂²Ψ_K, its other monomials having one solution factor D̂Ψ_C or Ψ_C; and D̂²h occurs in N(h) only in
+H^(λσ) D̂_λD̂_σ h, which the second expansion writes as H₁^(λσ) D̂_λD̂_σ h + H₂^(λσ) D̂_λD̂_σ h, with H₁ = −ĝ⁻¹ h ĝ⁻¹
+and H₂ = g⁻¹ h ĝ⁻¹ h ĝ⁻¹. The solution factors of a monomial carry the n − b letters not on its background factors,
+disjointly; so in an exceptional monomial the other solution factors carry no letter: the factors h of H₁ and H₂ are not
+differentiated, and in the expansion of ℒ^(K₁) g⁻¹ of [[lem:tl5-hfs-quadratic]] (a) each block ℒ^(B_i) g contributes its
+part ℒ^(B_i) ĝ. If b = 0 the monomial is H₁^(αβ) D̂_αD̂_β Ψ_I or H₂^(αβ) D̂_αD̂_β Ψ_I, which are subtracted; so b ≥ 1.
+The proof of [[lem:tl5-hfs-quadratic]] (b) bounds the sum of [[eq:tl5-hfs-sum]] term by term: for each term of Q and of
+R₃ and each distribution of the letters of I over its factors, by the product of the bounds of (a) for the expansions of
+the factors, formed with ν′^(a/2) Λ_a and ν′^(a/2) Λ^R_a. Each of these bounds is a sum of nonnegative parts, one for
+each kind of monomial of the expansion, so the product, multiplied out, is a sum of nonnegative parts, each bounding the
+monomials of one choice of kinds, and 𝔠^♮_n(ν′) is the sum of all these parts, those of the subtracted monomials being
+removed by the terms −1 and −𝔤₀. For H₁^(λσ) D̂_λD̂_σ h, with k₁, k₂, k₃ and k₄ letters on ĝ⁻¹, h, ĝ⁻¹ and D̂²h, the
+product is (n!/(k₁! k₂! k₃! k₄!)) λ^♮_(k₁) λ^♮_(k₃) β₂^♮(k₄), in which the part 1 of β₂^♮(k₄) bounds D̂²Ψ_(K₄) and
+β₂^♮(k₄) − 1 the other monomials of ℒ^(K₄) D̂²h. The exceptional monomials of this term are those with k₂ = 0 and the
+factor D̂²Ψ_(K₄), the subtracted one apart, and their parts add up to Σ³_n λ^♮_(k₁) λ^♮_(k₂) − 1, the letters of ĝ⁻¹,
+ĝ⁻¹ and D̂²h being counted by k₁, k₂ and k₃. The monomials of H₂^(λσ) D̂_λD̂_σ h have q ≥ 3 and their parts carry the
+factor 𝔰_♭; with k₁, …, k₆ letters on g⁻¹, h, ĝ⁻¹, h, ĝ⁻¹ and D̂²h, the product is (n!/(k₁! ⋯ k₆!)) b^♮_g(k₁) λ^♮_(k₃)
+λ^♮_(k₅) β₂^♮(k₆). For k₁ ≥ 1, b^♮_g(k₁) is the sum over a ∈ A(k₁) of (k₁!/(a₁! ⋯ a_r!)) 𝔤₁^(r+1) (Λ_(a₁) + 1) ⋯
+(Λ_(a_r) + 1), and, multiplying out, the part Λ_(a₁) ⋯ Λ_(a_r) bounds the monomials in which every block is ℒ^(B_i) ĝ,
+the other parts those with a block Ψ_(B_i); for k₁ = 0 the factor g⁻¹ carries no letter and its bound is b^♮_g(0) = 𝔤₀ =
+b̄^♮_g(0). So the exceptional monomials of this term are those of the parts 𝔰_♭ (n!/(k₁! ⋯ k₆!)) b̄^♮_g(k₁) λ^♮_(k₃)
+λ^♮_(k₅) with k₂ = k₄ = 0 and the part 1 of β₂^♮(k₆), the subtracted one apart, which add up to 𝔰_♭ (Σ⁴_n b̄^♮_g(k₁)
+λ^♮_(k₂) λ^♮_(k₃) − 𝔤₀). As every part is nonnegative, the parts of the exceptional monomials add up to 𝔠^(H)_n(ν′) and
+those of the others to 𝔠^♮_n(ν′) − 𝔠^(H)_n(ν′), which gives both inequalities. For the last claim, the terms that remain
+in 𝔠^(H)_n(ν′) after the subtractions have k₁ + k₂ ≥ 1, respectively k₁ + k₂ + k₃ ≥ 1, and λ^♮_k(ν′) = ν′^(k/2) λ^♮_k
+and b̄^♮_g(k) formed with ν′ is ν′^(k/2) b̄^♮_g(k) for k ≥ 1, as the a of their factors Λ_a add up to k; so each carries
+a factor at most ν′^(1/2). ∎
+
+**Lemma {#lem:tl5-hfpsi-nl}** (The nonlinear terms of the recovery at the orders of their factors.) In the setting of
+[[lem:tl5-hfz-abs]], with 𝔰 ≤ 𝔰₁^v on Q(a, b), put, with 𝔠^(H)_n(μ) of [[lem:tl5-hfpsi-count]] and the maps 𝔔_CJ of
+[[def:tl5-hf-coupling]],
+
+    𝔠^ψ_n := μ^(1/2) 𝔠^♮_n(μ) + (1 − μ^(1/2)) 𝔠^(H)_n(μ),
+    k₃^ψ := (8/5) max_(|C|≤N−1) (𝔠^ψ_(|C|) + Σ_(J≠C) μ^((|C|−|J|)/2) ‖𝔔_CJ‖ (𝔠^ψ_(|J|) + 1)),
+    𝔵^ψ := 𝔰₁^v sup_(D^κ) (5/8) (1 − 𝔰₁^v)⁻¹ k₃^ψ,                                                     {#eq:tl5-hfpsi-x}
+
+and let ω := 1 for the steps of [[lem:tl5-hfs-linfty]] and [[lem:tl5-hft-small]] (a), ω := μ for those of
+[[lem:tl5-hft-small]] (b) and ω := ν for those of [[lem:tl5-hfq-theta]], so that the constant k₃ of the absorption in
+the chosen set, of [[lem:tl5-hfy-abs]], is k₃^♮(ω) of [[lem:tl5-hft-small]] (b), with k₃^♮(1) = k₃^♮. Let q be a point
+of Q(a, b), C a word with |C| ≤ N − 1, 𝔑′_C as in the proof of [[lem:tl5-hfz-words]] (b), and X, P ≥ 0 numbers such that
+at q, for every word C′ with |C′| < |C|,
+
+    |D̂²Ψ_(C′)| ≤ μ^(−(|C′|+1)/2) X + ω^((|C|−|C′|)/2) P.
+
+Then at q
+
+    (1 − 𝔰₁^v)⁻¹ |𝔑′_C| ≤ 𝔵^ψ μ^(−(|C|+1)/2) (2𝒥_g + X) + 𝔵^z P.                                      {#eq:tl5-hfpsi-nl}
+
+Moreover 𝔠^ψ_n ≤ 𝔠^♮_n(μ), k₃^ψ ≤ k₃^♮(μ) ≤ k₃^♮(ω) and 𝔵^ψ ≤ 𝔵^z.
+
+*Proof.* By [[def:tl5-hf-coupling]], 𝔑′_C = 𝔑_C + Σ_(J≠C) 𝔔_CJ (𝔑_J + H^(αβ) D̂_αD̂_βΨ_J), with 𝔑_J := ℒ^J N(h) − H^(αβ)
+D̂_αD̂_βΨ_J and |J| < |C| for J ≠ C. At q, 𝔰 ≤ 𝔰₁^v ≤ 𝔰₀/2 ≤ 𝔰_♭. Take a monomial of some 𝔑_J, J = C or |J| < |C|, in
+the second expansion, with background norm ν_m (with its coefficient, ν of [[eq:tl5-hfs-sum]]), b letters on its
+background factors and q′ solution factors. As |J| ≤ N − 1, it has at most one high factor, by
+[[lem:tl5-hfg-quadratic]]; let Φ be that factor if there is one and any solution factor otherwise. The other solution
+factors are low quantities, so at q the monomial is at most ν_m 𝔰^(q′−1) |Φ|, as in the proof of
+[[lem:tl5-hf-quadratic]]. The factor Φ carries a word K of letters with |K| ≤ |J| − b. If Φ is Ψ_K or D̂Ψ_K, then
+μ^(|K|/2) |Φ| ≤ 𝒥_g, so |Φ| ≤ μ^((|C|−|J|+b+1)/2) μ^(−(|C|+1)/2) 𝒥_g. If Φ = D̂²Ψ_K with |K| < |J| − b, the hypothesis
+applies, as |K| < |C|, and gives |Φ| ≤ μ^((|C|−|J|+b+1)/2) μ^(−(|C|+1)/2) X + ω^((|C|−|J|+b+1)/2) P. If Φ = D̂²Ψ_K
+with |K| = |J| − b, the monomial is exceptional in the sense of [[lem:tl5-hfpsi-count]], so b ≥ 1 if J = C, and |K|
+< |C| in either case; the hypothesis gives |Φ| ≤ μ^((|C|−|J|+b)/2) μ^(−(|C|+1)/2) X + ω^((|C|−|J|+b)/2) P. As μ ≤ ω ≤ 1,
+in every case
+
+    |Φ| ≤ μ^((|C|−|J|)/2) e μ^(b/2) μ^(−(|C|+1)/2) (2𝒥_g + X) + ω^((|C|−|J|)/2) ω^(b/2) P,
+
+with e := μ^(1/2) for the monomials that are not exceptional and e := 1 for the exceptional ones. By
+[[lem:tl5-hfpsi-count]] with ν′ = μ, the sum of ν_m 𝔰^(q′−2) e μ^(b/2) over the monomials of 𝔑_J is at most μ^(1/2)
+(𝔠^♮_(|J|)(μ) − 𝔠^(H)_(|J|)(μ)) + 𝔠^(H)_(|J|)(μ) = 𝔠^ψ_(|J|), and by [[eq:tl5-hfs-sum]] with ν′ = ω that of ν_m 𝔰^(q′−2)
+ω^(b/2) is at most 𝔠^♮_(|J|)(ω). For J ≠ C, |H| ≤ 𝔰 and the hypothesis bound |H^(αβ) D̂_αD̂_βΨ_J| by 𝔰 (μ^((|C|−|J|)/2)
+μ^(−(|C|+1)/2) X + ω^((|C|−|J|)/2) P). Adding, with the norms ‖𝔔_CJ‖ and μ^((|C|−|J|)/2) ≤ ω^((|C|−|J|)/2), gives at q
+
+    |𝔑′_C| ≤ 𝔰 (5/8) k₃^ψ μ^(−(|C|+1)/2) (2𝒥_g + X) + 𝔰 (5/8) k₃^♮(ω) P,
+
+and 𝔰(q) ≤ 𝔰₁^v gives [[eq:tl5-hfpsi-nl]], as 𝔵^z = 𝔰₁^v sup (5/8) (1 − 𝔰₁^v)⁻¹ k₃^♮(ω) by [[def:tl5-hfz-constants]].
+For the last claims, 𝔠^(H)_n(μ) ≤ 𝔠^♮_n(μ) by [[lem:tl5-hfpsi-count]], so 𝔠^ψ_n ≤ 𝔠^♮_n(μ) and k₃^ψ ≤ k₃^♮(μ); k₃^♮(·)
+is nondecreasing and μ ≤ ω; and 𝔵^ψ ≤ 𝔵^z follows. ∎
+
+**Lemma {#lem:tl5-hfpsi-point}** (The nonlinear terms of the bounds at a point.) In the setting of [[lem:tl5-hfpsi-nl]],
+for ν′ ∈ (0, 1] let 𝔠^ψ_n(ν′), k₃^ψ(ν′) and 𝔵^ψ(ν′) be 𝔠^ψ_n, k₃^ψ and 𝔵^ψ of [[eq:tl5-hfpsi-x]] formed with ν′ in place
+of μ, so that 𝔵^ψ(μ) = 𝔵^ψ, and at level four put 𝔵^ψ_q := 𝔵^ψ(ν), ν = μ^θ. Let p be a point with 𝔰 ≤ 𝔰₁^v on Q(τ₁(p),
+τ₂(p)).
+
+(a) In the step on second derivatives at low levels of [[lem:tl5-hft-small]] (b), in the forms that the later lemmas
+give it, (1 − 𝔰₁^v)⁻¹ times the nonlinear terms of the bound of μ^((|B|+4)/2) |D̂²Ψ_B(p)| is at most 𝔵^ψ 𝔰_g^(m)(p),
+for |B| ≤ m ≤ N − 4.
+
+(b) At level four, in the argument with t of [[lem:tl5-hfq-theta]], the nonlinear part 𝔫_Φ of the bound of Φ =
+D̂²Ψ_B, |B| ≤ N − 4, in its form with the factor (1 − 𝔰₁^v)⁻¹ of [[lem:tl5-hfz-abs]], satisfies 𝔫_Φ ≤ t 𝔵^ψ_q (a_Φ 𝔈 +
+r_Φ ℜ).
+
+Consequently the bounds at p of 𝔰_g^(m), 0 ≤ m ≤ N − 4, that [[lem:tl5-hft-small]] (b) gives, that of 𝔰_P through
+[[lem:tl5-hfv-rec]] among them, hold with (1 − 𝔵^ψ)⁻¹ in place of the factor (1 − 𝔵^z)⁻¹ in front of their maxima, and
+at level four [[eq:tl5-hfq-small]] holds with (1 − 𝔵^ψ_q)⁻¹ in place of (1 − 𝔵^z)⁻¹. Moreover 𝔵^ψ ≤ 𝔵^ψ_q ≤ 𝔵^z.
+
+*Proof.* (a) In that step the bound of [[lem:tl5-hfz-rec]] for Ψ_B at p, multiplied by μ^((|B|+4)/2), has the nonlinear
+terms (1 − 𝔰₁^v)⁻¹ μ^((|B|+4)/2) |𝔑′_B|, with 𝔑′_B = 𝔑_B + Σ_(J≠B) 𝔔_BJ (𝔑_J + H^(αβ) D̂_αD̂_βΨ_J) as in the proof of
+[[lem:tl5-hfpsi-nl]]; the later forms of the step change only its linear terms. Take a monomial of 𝔑_J, J = B or |J|
+< |B|, with ν_m, b and q′ as there, and let Φ be a solution factor of largest order o; the others are low quantities, at
+most 𝔰. Its solution factors carry words K with |K| ≤ |J| − b, a second derivative among them with |K| ≤ |J| − b − 1
+unless the monomial is exceptional; so if it is not, every solution factor has order at most |J| − b + 1, and if it is,
+Φ is its factor D̂²Ψ_K with |K| = |J| − b, of order |J| − b + 2, its other solution factors carrying no letter and
+having order at most 1; and b ≥ 1 if J = B. In both cases o ≤ |B| + 1 ≤ N − 3, so Φ is a quantity of 𝔰_g^(m) (a second
+derivative D̂²Ψ_K having |K| ≤ |B| − 1 ≤ m), which enters 𝔰_g^(m) with the weight μ^((o+2)/2); hence μ^((|B|+4)/2) |Φ| ≤
+μ^((|B|+2−o)/2) 𝔰_g^(m)(p) ≤ μ^((|B|−|J|)/2) e μ^(b/2) 𝔰_g^(m)(p), with e as in that proof. For J ≠ B, D̂²Ψ_J is a
+quantity of 𝔰_g^(m) with the weight μ^((|J|+4)/2), and |H| ≤ 𝔰, so μ^((|B|+4)/2) |H^(αβ) D̂_αD̂_βΨ_J| ≤ 𝔰
+μ^((|B|−|J|)/2) 𝔰_g^(m)(p). Adding as there, with [[lem:tl5-hfpsi-count]] for ν′ = μ, gives μ^((|B|+4)/2) |𝔑′_B| ≤ 𝔰
+(5/8) k₃^ψ 𝔰_g^(m)(p), and 𝔰(p) ≤ 𝔰₁^v gives (a).
+
+(b) In the proof of [[lem:tl5-hfq-theta]], a_Φ = μ^(−(|B|+4)/2) and r_Φ = ν^(−(|B|+4)/2), and the factor Φ′ of largest
+order of a monomial of 𝔑′_B is a low quantity with |Φ′(p)| ≤ t (a_(Φ′) 𝔈 + r_(Φ′) ℜ), a_(Φ′) = μ^(−(o+2)/2) and r_(Φ′) =
+ν^(−(o+2)/2), o its order. By the orders of (a), a_(Φ′) ≤ μ^((|B|−|J|)/2) e μ^(b/2) a_Φ and r_(Φ′) ≤ ν^((|B|−|J|)/2) e_ν
+ν^(b/2) r_Φ, with e_ν := ν^(1/2) for the monomials that are not exceptional and e_ν := 1 for the others, and for the
+terms H^(αβ) D̂_αD̂_βΨ_J the same holds with b = 0 and e = e_ν = 1. Adding with [[lem:tl5-hfpsi-count]] for ν′ = μ and
+for ν′ = ν gives 𝔫_Φ ≤ t (1 − 𝔰₁^v)⁻¹ 𝔰 (5/8) (k₃^ψ a_Φ 𝔈 + k₃^ψ(ν) r_Φ ℜ), and k₃^ψ ≤ k₃^ψ(ν), as below, and 𝔰 ≤ 𝔰₁^v
+give (b).
+
+For the consequences: in the bound of 𝔰_g^(m)(p), the largest of the four bounds of that proof, only that of the second
+derivatives at low levels has nonlinear terms, so by (a) 𝔰_g^(m)(p) ≤ M + 𝔵^ψ 𝔰_g^(m)(p), M the largest of the linear
+bounds, and 𝔰_g^(m)(p) ≤ M/(1 − 𝔵^ψ), where [[lem:tl5-hfy-abs]] and [[lem:tl5-hfz-abs]] give (1 − 𝔵^z)⁻¹; and by (b), t
+≤ 1 + 𝔵^ψ_q t, so t ≤ (1 − 𝔵^ψ_q)⁻¹ in place of (1 − 𝔵^z)⁻¹. Finally 𝔠^ψ_n(ν′) = 𝔠^(H)_n(ν′) + ν′^(1/2) (𝔠^♮_n(ν′) −
+𝔠^(H)_n(ν′)) is nondecreasing in ν′, each term being a sum of nonnegative parts that carry factors ν′^(b/2), by
+[[lem:tl5-hfpsi-count]]; so k₃^ψ(·) is nondecreasing, which with μ ≤ ν gives 𝔵^ψ ≤ 𝔵^ψ_q, and k₃^ψ(ν) ≤ k₃^♮(ν), the
+constant of the absorption at level four, gives 𝔵^ψ_q ≤ 𝔵^z. ∎
+
+**Definition {#def:tl5-hfpsi-constants}** (The constants with index ψ.) Let N = 4 or N ≥ 6, let υ, 𝔲₀, 𝔲₁, the families
+of forms, 𝔫, the setting and the constants with index j be as in [[def:tl5-hfj-constants]], and 𝔵^ψ as in
+[[eq:tl5-hfpsi-x]]. For a family 𝔚 of n distinct words of one length b ≤ N − 3 let 𝔩_D^ψ(𝔚) and 𝔩_J^ψ(𝔚) be 𝔩_D(𝔚) and
+𝔩_J(𝔚) of [[def:tl5-hfp-constants]] with 𝔵^ψ in place of 𝔵^z in the numerators of their nonlinear parts,
+
+    𝔩_D^ψ(𝔚) := k₁^D (1 + (43n)^(1/2) 𝔵^ψ/(1 − 𝔵^z)),
+    𝔩_J^ψ(𝔚) := μ^(1/2) (k₁^D 𝔷′ + (1 − 𝔰₁^v)⁻¹ 𝔯_♯) + (1 − 𝔰₁^v)⁻¹ 𝔞_𝔄(𝔚)
+                + (43n)^(1/2) 𝔵^ψ (k₁^p − k₁^D + 2)/(1 − 𝔵^z),
+
+and for a family 𝔙 as in [[lem:tl5-hfu-fam]] let 𝔩^ψ(𝔙) be 𝔩(𝔙) there with n^(1/2) 𝔵^ψ (k₁^(j,μ,p) + 2)/(1 − 𝔵^z) as its
+last term. The constants with index ψ are the constants with index j formed with 𝔩_D^ψ(𝔚), 𝔩_J^ψ(𝔚) and 𝔩^ψ(𝔙) in place
+of 𝔩_D(𝔚), 𝔩_J(𝔚) and 𝔩(𝔙), and with the factors of [[lem:tl5-hfpsi-point]]: for N = 4 with (1 − 𝔵^ψ_q)⁻¹ in place of (1
+− 𝔵^z)⁻¹ in front of the maxima of the bounds at a point, those defining C_P^v, C_(P,ϱ)^v and C_(P,0)^v and those of
+[[eq:tl5-hfq-small]], as (1 − 𝔵^ψ)⁻¹ ≤ (1 − 𝔵^ψ_q)⁻¹, and for N ≥ 6 with option (b) of [[def:tl5-hft-constants]] with (1
+− 𝔵^ψ)⁻¹ in place of (1 − 𝔵^z)⁻¹ in front of the maxima defining C_(∞,μ)^(m), C_((∞,ϱ),μ)^(m) and C_((∞,0),μ)^(m),
+C_P^♮, C_(P,ϱ)^♮ and C_(P,0)^♮ among them (with option (a) these are unchanged); the functions 𝔩_D^ψ, 𝔩_J^ψ and 𝔩^ψ
+enter in all the forms in which 𝔩_D, 𝔩_J and 𝔩 enter: with k₁^(D,r) and k₁^r in place of k₁^D and k₁^p
+([[lem:tl5-hfr-face]]), with 43^(1/2) 𝔨_Γ/K_rec(p) or 43^(1/2) 𝔨_Γ^υ/K_♯^υ(p) in place of (43n)^(1/2) and with the norms
+of their maps in place of 𝔞_𝔄(𝔚) ([[lem:tl5-hfk-fam]], [[lem:tl5-hfn-fam]], [[lem:tl5-hfr-fam]], [[lem:tl5-hfa-c1]],
+[[lem:tl5-hfj-face]]), and in every constant formed from these: the first-order constants C₁^j(𝔚), C₁^j, C₁^(Γ,j),
+C₁^(υ,j)(ΓB) and C₁^(υ,j), for N = 4 the numbers [𝔩(𝔙_Γ)]_t and [𝔩(𝔙₂)]_t of 𝔛^u_(2,t) and 𝔜^l_(1,t)
+([[def:tl5-hfu-constants]], [[def:tl5-hfe-constants]]), and through them, for N = 4, 𝔨_rec^j, C_P^v, 𝔎, 𝔎^D, S_F, S_M, 𝔯
+and 𝔰_*, and, for N ≥ 6, the 𝔨_rec^j(B) and 𝔐_j^(m), C_(∞,μ)^(m), C_P^♮, 𝔎, 𝔎^D, S_F, 𝔯 and 𝔰_*. Let C₁^ψ(𝔚), C₁^ψ,
+C₁^(Γ,ψ), C₁^(υ,ψ)(ΓB), C₁^(υ,ψ), 𝔨_rec^ψ, 𝔨_rec^ψ(B) and 𝔐_ψ^(m) be C₁^j(𝔚), C₁^j, C₁^(Γ,j), C₁^(υ,j)(ΓB), C₁^(υ,j),
+𝔨_rec^j, 𝔨_rec^j(B) and 𝔐_j^(m) so formed, let S_F^ψ, S_M^ψ, ε_M^ψ, 𝔯^ψ and ε^ψ be S_F^j, S_M^j, ε_M^j, 𝔯^j and ε^j so
+formed, and put
+
+    η_ψ := 1 − max(ϑ₁, ϑ₂) − 𝔯^ψ,      A_ψ := η_ψ^(−1/2) δ_w + η_ψ⁻¹ (ε^ψ + ε_M^ψ),      B_ψ := η_ψ⁻¹ (S_F^ψ + S_M^ψ).
+
+For a number 𝔜 ≥ 0 let 𝔰_*^ψ[𝔜] be 𝔰_*^j[𝔜] formed with the constants with index ψ, and, when 4A_ψ B_ψ < 1, put
+
+    Y_ψ := 2A_ψ/(1 + (1 − 4A_ψ B_ψ)^(1/2)),      𝔰_*^ψ := 𝔰_*^ψ[Y_ψ].                          {#eq:tl5-hfpsi-constants}
+
+**Theorem {#thm:tl5-hfpsi4}** (Level four, with the nonlinear terms of the recovery at the orders of their factors.) Let
+N = 4. In the setting of [[thm:tl5-hfj4]], with route (𝔰), a continuous function υ > 0 on D̄, positive continuous
+functions 𝔲₀ and 𝔲₁ on D̄, two families of forms along the curves for each face, a continuous function 𝔫 on D̄ with
+values in [0, 1] and the constants with index ψ of [[def:tl5-hfpsi-constants]], suppose: (a) η₀ < 𝔰₁^v; (b) the rates (1
+− ϑ₁) a_o, (1 − ϑ₂) a_i are admissible for (𝔅_N, E_o^N, E_i^N); (c) η_ψ > 0, the closing condition
+
+    4 A_ψ B_ψ = 4 η_ψ^(−3/2) (δ_w + η_ψ^(−1/2) (ε^ψ + ε_M^ψ)) (S_F^ψ + S_M^ψ) < 1,              {#eq:tl5-hfpsi-closing4}
+
+and 𝔰_*^ψ < 𝔰₁^v. Then there is a solution g of the reduced problem on D^κ with Y_σ(g) ≤ Y_ψ for every σ ∈ [1/2, v*],
+and the other conclusions of [[thm:tl5-hf4]] hold with 𝔰_*^ψ in place of 𝔰_*. Each constant with index ψ is at most the
+one with index j it replaces, η_ψ ≥ η_j, A_ψ ≤ A_j, B_ψ ≤ B_j, Y_ψ ≤ Y_j and 𝔰_*^ψ ≤ 𝔰_*^j, and with 𝔵^z in place of 𝔵^ψ
+and of 𝔵^ψ_q the constants with index ψ are those with index j; so the hypotheses of [[thm:tl5-hfj4]] imply these.
+
+*Proof.* The proof of [[thm:tl5-hfj4]] applies with the constants with index ψ, ε^ψ, 𝔯^ψ, η_ψ, A_ψ, B_ψ, Y_ψ, 𝔰_*^ψ[𝔜]
+and [[eq:tl5-hfpsi-closing4]] in place of those with index j, with two changes.
+
+*The second derivatives over a family of words.* In the proof of [[lem:tl5-hfp-words]], at a point q of the face and for
+a pair (J, B), C := JB, the nonlinear terms are bounded by (1 − 𝔰₁^v)⁻¹ |𝔑′_C| ≤ 𝔵^z (2μ^(−(|C|+1)/2) 𝒥_g + 𝔐), where
+𝔐 = μ^(−(|C|+1)/2) X + P_C is the bound of the step for the second derivatives of the words of length at most |C|, with
+X := (k₁^D 𝒟_g + (k₁^p − k₁^D + 2𝔵^z) 𝒥_g)/(1 − 𝔵^z) and its part with ϱ P_C = w_C k₂^z ϱ(p)/(1 − 𝔵^z), w_C the weight
+of [[lem:tl5-hfu-fam]]. For a word C′ with |C′| < |C| the step gives, by [[lem:tl5-hfp-abs]] (b) with j = N −
+1, |D̂²Ψ_(C′)| ≤ μ^(−(|C′|+1)/2) X + w_(C′) k₂^z ϱ(p)/(1 − 𝔵^z), and w_(C′) = ω^((|C|−|C′|)/2) w_C. So
+[[lem:tl5-hfpsi-nl]] applies with X and P := P_C and gives (1 − 𝔰₁^v)⁻¹ |𝔑′_C| ≤ 𝔵^ψ μ^(−(|C|+1)/2) (2𝒥_g + X) + 𝔵^z
+P_C. As 𝔬_J ≤ μ^((|C|+1)/2) and 2(1 − 𝔵^z) + 2𝔵^z = 2, 𝔬_J times the nonlinear terms and the residual is then at most
+𝔵^ψ (k₁^D 𝒟_g + (k₁^p − k₁^D + 2) 𝒥_g)/(1 − 𝔵^z) + 𝔬_J P_C, the bound of that proof with 𝔵^ψ in place of 𝔵^z in its
+first term; the rest of that proof holds as written and gives [[eq:tl5-hfp-words]] with 𝔩_D^ψ(𝔚) and 𝔩_J^ψ(𝔚). In the
+same way, in the proof of [[lem:tl5-hfu-fam]] the bound 𝔐_C there, with its part X := (k₁^(j,μ,p) + 2𝔵^z) 𝒥_g/(1 − 𝔵^z),
+gives [[eq:tl5-hfu-fam]] with 𝔩^ψ(𝔙). The proofs of [[lem:tl5-hfk-fam]] and [[lem:tl5-hfn-fam]] take these bounds for
+one pair, which do not depend on Z, and multiply them by 43^(1/2) 𝔨_Γ in place of (43n)^(1/2); that of
+[[lem:tl5-hfr-face]] (b) forms them in the same way from the bounds of (a) there, with k₁^(D,r) and k₁^r in place of
+k₁^D and k₁^p, which have the form of the hypothesis of [[lem:tl5-hfpsi-nl]] with X formed with k₁^(D,r) and k₁^r; and
+[[lem:tl5-hfr-fam]], [[lem:tl5-hfa-c1]], [[lem:tl5-hfj-face]], the products with no factor at a point and the steps of
+the theorems form their constants from these functions in the same way for all their values. So every bound into which
+𝔩_D(𝔚), 𝔩_J(𝔚), 𝔩(𝔙) or one of their forms enters holds with its form with index ψ.
+
+*The bounds at a point.* By [[lem:tl5-hfpsi-point]], the bounds at p of 𝔰_g^(m), 𝔰_P among them, and of 𝔰 that the proof
+of [[thm:tl5-hfj4]] forms through [[lem:tl5-hft-small]] (b), [[lem:tl5-hfq-theta]], [[lem:tl5-hfv-rec]] and their later
+forms hold with (1 − 𝔵^ψ_q)⁻¹ in place of (1 − 𝔵^z)⁻¹ in front of their maxima, as (1 − 𝔵^ψ)⁻¹ ≤ (1 − 𝔵^ψ_q)⁻¹; the
+constants formed from these bounds, among them 𝔰_* and, through the bound of 𝔰_P, 𝔎, 𝔎^D and S_F, are formed in the same
+way for all values of this factor. With these two changes the proof of [[thm:tl5-hfj4]] gives the conclusions.
+
+For the last claims, 𝔵^ψ ≤ 𝔵^ψ_q ≤ 𝔵^z by [[lem:tl5-hfpsi-nl]] and [[lem:tl5-hfpsi-point]], so (1 − 𝔵^ψ_q)⁻¹ ≤ (1 −
+𝔵^z)⁻¹; the numerators enter 𝔩_D^ψ, 𝔩_J^ψ and 𝔩^ψ, in all their forms, with the nonnegative coefficients (43n)^(1/2)
+k₁^D/(1 − 𝔵^z), (43n)^(1/2) (k₁^p − k₁^D + 2)/(1 − 𝔵^z) and n^(1/2) (k₁^(j,μ,p) + 2)/(1 − 𝔵^z), or these with k₁^(D,r),
+k₁^r and the other counts, as k₁^p ≥ k₁^D and k₁^r ≥ k₁^(D,r); so each of these functions with index ψ is at most its
+form with index j, and equal to it with 𝔵^z in place of 𝔵^ψ and of 𝔵^ψ_q. Every constant with index j is nondecreasing
+in these functions and in the factors in front of the maxima, through maxima, minima, sums, products, integrals and
+suprema with nonnegative coefficients; so each constant with index ψ is at most the one it replaces, η_ψ ≥ η_j, A_ψ ≤
+A_j and B_ψ ≤ B_j, and Y_ψ ≤ Y_j and 𝔰_*^ψ ≤ 𝔰_*^j follow as in the proof of [[thm:tl5-hfj4]]. ∎
+
+**Theorem {#thm:tl5-hfpsi}** (The levels N ≥ 6, with the nonlinear terms of the recovery at the orders of their
+factors.) Let N ≥ 6. In the setting of [[thm:tl5-hfj]], with either route of [[eq:tl5-hff-routes]], a continuous
+function υ on D̄ with values in [1/7, 7], positive continuous functions 𝔲₀ and 𝔲₁ on D̄, two families of forms along the
+curves for each face, a continuous function 𝔫 on D̄ with values in [0, 1] and the constants with index ψ of
+[[def:tl5-hfpsi-constants]], suppose: (a) η₀ < 𝔰₁^v; (b) the rates (1 − ϑ₁) a_o, (1 − ϑ₂) a_i are admissible for (𝔅_N,
+E_o^N, E_i^N); (c) η_ψ > 0, the closing condition
+
+    4 A_ψ B_ψ = 4 η_ψ^(−3/2) (δ_w + η_ψ^(−1/2) ε^ψ) S_F^ψ < 1,                                   {#eq:tl5-hfpsi-closing}
+
+and 𝔰_*^ψ < 𝔰₁^v. Then there is a solution g of the reduced problem on D^κ with Y_σ(g) ≤ Y_ψ for every σ ∈ [1/2, v*],
+and the other conclusions of [[thm:tl5-hf]] hold with 𝔰_*^ψ in place of 𝔰_*. Each constant with index ψ is at most the
+one with index j it replaces, η_ψ ≥ η_j, A_ψ ≤ A_j, B_ψ ≤ B_j, Y_ψ ≤ Y_j and 𝔰_*^ψ ≤ 𝔰_*^j, and with 𝔵^z in place of 𝔵^ψ
+the constants with index ψ are those with index j; so the hypotheses of [[thm:tl5-hfj]] imply these.
+
+*Proof.* The proof of [[thm:tl5-hfj]] with the chosen route applies with the constants with index ψ, ε^ψ, 𝔯^ψ, η_ψ, A_ψ,
+B_ψ, Y_ψ, 𝔰_*^ψ[𝔜] and [[eq:tl5-hfpsi-closing]] in place of those with index j, S_M and ε_M being 0 at N ≥ 6, with the
+two changes of the proof of [[thm:tl5-hfpsi4]]. First, in the proofs of [[lem:tl5-hfp-words]], of [[lem:tl5-hfn-fam]]
+and of [[lem:tl5-hfr-face]] (b), at every level and for each option, [[lem:tl5-hfpsi-nl]] gives the bound of the
+nonlinear terms for one pair with 𝔵^ψ in place of 𝔵^z in its first term, so that the bounds over a family hold with
+𝔩_D^ψ(𝔚), 𝔩_J^ψ(𝔚) and their forms, and the bounds at a point and on the faces formed from them, through
+[[lem:tl5-hfr-low]] and 𝔐_j^(m), are formed in the same way for all values of these functions. Second, with option (b),
+by [[lem:tl5-hfpsi-point]] (a) the bounds at p of 𝔰_g^(m), 0 ≤ m ≤ N − 4, formed through [[lem:tl5-hft-small]] (b) and
+[[lem:tl5-hfr-low]], hold with (1 − 𝔵^ψ)⁻¹ in place of (1 − 𝔵^z)⁻¹ in front of their maxima, and so does the bound 𝔰 ≤
+μ^(−N/2) 𝔰_g^(N−4) of 𝔰; with option (a) they are as there. The last claims follow as in the proof of
+[[thm:tl5-hfpsi4]]. ∎
+
+**Remark {#rem:tl5-hfpsi-what}** (What changes.) In the proof of [[lem:tl5-hfs-linfty]], and in the forms of it that the
+later lemmas use, the factor of a nonlinear monomial that is not bounded by 𝔰 is H, Ψ_(C′) or D̂Ψ_(C′) with |C′| ≤ |C|,
+bounded by 2μ^(−(|C|+1)/2) 𝒥_g, or a second derivative, bounded through the words of length |C|; the weights of the
+background letters and of the couplings, μ^(b/2) and μ^((|C|−|J|)/2), are kept in k₃^♮(μ) and k₃^♮(ν). The factor
+carries at most the |J| − b letters that the background factors leave, and a second derivative that does not carry all
+of them at most |J| − b − 1; a jet Ψ_(C′) or D̂Ψ_(C′) needs only μ^(−|C′|/2) 𝒥_g, and a second derivative only the bound
+of its own word; so every factor except the exceptional second derivatives gains the factor μ^(1/2) against the bound
+used, in addition to μ^(b/2) and μ^((|C|−|J|)/2). The exceptional ones occur only with b ≥ 1, through the factors ℒ^K
+ĝ⁻¹ of H₁ and H₂ and the background blocks of ℒ^K g⁻¹, and 𝔠^(H)_n(μ) ≤ μ^(1/2) 𝔠^(H)_n; the couplings 𝔔_CJ keep their
+weights and the terms H^(αβ) D̂_αD̂_βΨ_J their count 1. So k₃^ψ is k₃^♮(μ) with the parts of the monomials that are not
+exceptional multiplied by μ^(1/2), and 𝔵^ψ is formed from it as 𝔵^z from k₃^♮(ω). The count (43n)^(1/2) of the pairs is
+kept: the bound of one pair does not depend on the pair, and its Euclidean norm over the 43n pairs is (43n)^(1/2) times
+it. In the bounds at a point the step on second derivatives at low levels has the same monomials, and a factor of order
+o enters 𝔰_g^(m) with the weight μ^((o+2)/2) against μ^((|B|+4)/2), with o ≤ |J| − b + 1 except in the exceptional
+monomials, where o = |J| − b + 2; so the absorption of 𝔰_g^(m) carries 𝔵^ψ, and at level four the argument with t, whose
+parts with ϱ and η₀ have the weights of ν, carries 𝔵^ψ_q. With option (a) the bound of 𝔰 at a point is formed without
+weights ([[lem:tl5-hft-small]] (a)), and the factors are kept, also in front of C_P^♮, C_(P,ϱ)^♮ and C_(P,0)^♮. The
+denominators 1 − 𝔵^z, which come from the bound (k₁ + 2𝔵^z)/(1 − 𝔵^z) of the second derivatives of the words of length
+at most |C|, that bound itself, the parts with ϱ, the thresholds 𝔰₀ and 𝔰₁^v, the weights, the forms and the rates are
+unchanged. As for [[thm:tl5-hf]] and [[thm:tl5-hf4]], the hypotheses of [[thm:tl5-hfpsi4]] and [[thm:tl5-hfpsi]] are
+established in this paper for no background at 10 l5.
