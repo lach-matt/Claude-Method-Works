@@ -490,3 +490,29 @@ iteration floor of s1A_r (relative updates 1e-47 × max|G| ≈ 5e-3), while its 
 lower (3.9e-56 at t-degree 104). The interim reading is that the floor is the outer-iteration floor, not p_ξ; s1B_r
 (floor 1e-53) tests it directly. If confirmed, the rule's floor is its N_o (its cell (0,0) reached 2e-77 in nine
 steps), and p_ξ lowers the floor only below the iteration level, at ≈ 1.25 decades per degree.
+
+**Targets updated** (notes/reports/G0u.md §G0u.6, thm:tl5-hfa4, 0.1 looser than G0t's): (1, D_A) ϱ_t = 10^−22.26 =
+5.5e-23, f = 10^−22.37 = 4.3e-23; (2, D*) 10^−26.02 / 10^−26.46; (1, D*) 10^−29.09 / 10^−29.29. p = 52 stands.
+
+**Element (2,2) at p = 52, certified (own part, orders ≤ 4)** — (2,2) is the same element in both layouts. The exact
+derivative arrays of the p = 52 table, re-expanded to the 9/10 use box, needed > 11 GB (≈ 50M integers of ≈ 280 digits),
+so the certificate is on the element box itself (t ∈ [−1, 1], no re-expansion in t) in two σ-halves (σ ∈ [0, 1] and
+[−1, 0]); their union contains U₂₂ and the bound is the larger of the two (`ana/cert3split.py`; N = (140, 136, 328),
+ρ = (2.3, 2.4, 1.45), M = 2.7e12 and 1.5e12, 192-bit balls, 6.36M nodes and ≈ 55 min each, ≤ 8 GB):
+
+| |α| | 0 | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|---|
+| σ ∈ [0, 1] (v ∈ [2.73, 3.59]) | 1.40e-35 | 2.08e-31 | 1.08e-27 | 3.58e-24 | 1.19e-20 |
+| σ ∈ [−1, 0] (v ∈ [1.88, 2.73]) | 4.56e-35 | 6.95e-31 | 3.57e-27 | **1.12e-23** | **2.68e-20** |
+| interpolant part (lower half) | 4.53e-35 | 6.95e-31 | 3.57e-27 | 1.10e-23 | 2.42e-20 |
+
+- **B₃(2,2) = 1.12e-23 (own) + 1.2e-25 (overlaps, interior ξ-strip and corner) = 1.13e-23**, against ϱ_t = 5.5e-23:
+  **met, margin 0.69 decades** (on the whole element box, a superset of U₂₂). The v-strip with (2,1) is excluded here:
+  layout A's floor there (1.65e-19) is what layout B is for (pending on s1B_r).
+- **The own part is the reference's own residual, not the quantum or the tail**: the interpolant part is 98 % of it, and
+  B₀ = 4.6e-35 matches the unquantized reference's sampled residual (4e-36 at u = −2, and larger beyond u = −2 inside
+  the box). Its third derivatives are ≈ 2e11 × B₀, the endpoint growth T_k‴(1) ≈ k⁶/15 of the top x-modes (k ≈ 124):
+  it is the x-truncation of the reference at M = 124 near u = −2. With the rule's M = 184 this part falls by
+  ≈ 2.1^(−60), ≈ 19 decades (deduced), and the rule's own part is then set by the tail, ≈ 1e-24 at this N.
+- **Weighted (f)**: μ^(k/2)B_k = 4.6e-35, 1.2e-33, 1.1e-32, 5.8e-32, 2.4e-31 (μ = 3e-6) against f = 4.3e-23: margin
+  8.3 decades. f does not bind; ϱ does.
