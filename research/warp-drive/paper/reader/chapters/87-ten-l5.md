@@ -8901,3 +8901,263 @@ C_(1,0)^p and the parts with η₀, the weights 𝔲_M, 𝔶₀, 𝔶₁ and �
 where [[lem:tl5-hfe-face]] (c) is kept, the routes, the thresholds 𝔰₀ and 𝔰₁^v and the rates are unchanged; ε^a = ε^r.
 As for [[thm:tl5-hf]] and [[thm:tl5-hf4]], the hypotheses of [[thm:tl5-hfa4]] and [[thm:tl5-hfa]] are established in
 this paper for no background at 10 l5.
+[[sec:tl5-hfj]] varies the forms of the leaves and takes |Ψ|² from both densities ([[thm:tl5-hfj4]], [[thm:tl5-hfj]]).
+
+### The forms of the leaves along the curves, and the parts with |Ψ|² of both densities {#sec:tl5-hfj}
+
+This section makes three changes, each at level four and at the levels N ≥ 6. First, in the Sobolev inequalities of the
+faces through which the steps of zeroth and first order bound Ψ_B(p) and D̂Ψ_B(p), the form h₀ of [[lem:tl5-hft-face]]
+has numbers α, β, ρ fixed for each face, and the factor 𝔴₀(p)^(2r) sup 𝔳₀^(2r) compares the metric at p with that at
+every point of the face through one form. We let the numbers depend on v along the curves γ_ω, each leaf keeping a form
+of [[lem:tl5-hft-leaf]]. The inequality on the leaf of p is that lemma with the form of that leaf, and along the curves
+the derivative of |B|₀² gains the term of the derivative of the form, which is at most 2r ℓ_γ |B|₀², ℓ_γ := max(0,
+−α′/α, −β′/β, −ρ′/ρ) being the rate at which the form decreases towards p; so 𝔴₀(p) is formed with the form of the leaf
+of p, 𝔳₀ at each point of the face with the form of its own leaf, and the cost is 2r ℓ_γ in the coefficient of |B|²
+([[lem:tl5-hfj-forms]]). In particular a fixed form times λ(v)², λ ≥ 1 decreasing to 1 at p, divides 𝔳₀^(2r) by λ^(2r),
+a weight along the curves, at the cost −2r λ′/λ. Second, the density e_o + κ′ e_i of the faces Σ₁ holds the part 2Ω̂²
+(z̲ + κ′ z) |Ψ|², and [[lem:tl5-hfa-face]] (c) bounds |Ψ|² through its part 2Ω̂² z̲ |Ψ|² alone; through the whole part,
+𝔨₀ = 1/(2Ω̂² z̲) becomes 𝔨₀^j := 1/(2Ω̂² (z̲ + κ′ z)) and 𝔨₂^a becomes 𝔨₂^j := max(𝔨₀^j, 𝔨₂′), in the first-order
+constants C₁^a[𝔩_D, 𝔩_J] and in both ways of the zeroth-order steps ([[lem:tl5-hfj-face]]). Third, in the bulk the terms
+with 𝒥_g of the products are converted into the densities through 2Ω̂² 𝒥_g² ≤ (1/z̲ + 1/c) e_o + e_i
+([[lem:tl5-hfv-conv]]), which bounds |Ψ|² through the part of e_o alone and adds its constant 1/z̲ to the constant 1/c
+of the derivatives. The part 2Ω̂² z |Ψ|² of e_i bounds |Ψ|² as well, and the derivatives and |Ψ|² are bounded through
+different parts of the densities; so for every continuous function 𝔫 with values in [0, 1], 2Ω̂² 𝒥_g² ≤ max(1/c, 𝔫/z̲)
+e_o + max(1, (1 − 𝔫)/z) e_i, and the Cauchy–Schwarz inequality gives factors 𝔣₂^(o,j) of e_o and 𝔣₂^(i,j) of e_i, taken
+at the points where both are at most those of [[lem:tl5-hfv-conv]] ([[lem:tl5-hfj-conv]]). They replace 𝔣₂^o and 𝔣₂^i in
+the products of S_F and in their parts with ϱ and η₀ in 𝔯. The first two changes enter the first-order constants, among
+them C₁^(υ,a)(ΓB) and the constant of one word, the parts with ϱ and η₀ of the steps and the zeroth-order constants, so
+𝔨_rec^a at level four, 𝔐_a^(m) at the levels N ≥ 6 and C_P⁰ at both, and through them both 𝔰_* and the closing
+condition; the third enters S_F and 𝔯, so the closing condition ([[def:tl5-hfj-constants]], [[thm:tl5-hfj4]],
+[[thm:tl5-hfj]]). The closing conditions are [[eq:tl5-hfj-closing4]] and [[eq:tl5-hfj-closing]]; with the forms constant
+along the curves and the weights of [[sec:tl5-hfa]] every new constant is at most the one it replaces, for every 𝔫, and
+the earlier closing conditions remain valid. The notation is that of [[sec:tl5-hfa]].
+
+**Lemma {#lem:tl5-hfj-forms}** (The transport along the curves with the forms of the leaves.) Let 𝔲, p, a, b, S_a, the
+curves γ_ω, ∂_γ, the weights 𝔶 and C_(E,0)(𝔶) be as in [[lem:tl5-hfe-face]], let v_p be the value of v at p, and let α,
+β and ρ be positive C¹ functions on [1/2, v_p]. At each point of Σ₁(a, b), with v its value of v, let h₀ := α(v)² du² +
+β(v)² dv² + ρ(v)² γ₀, a form of [[lem:tl5-hft-leaf]] on each leaf, let |·|₀, 𝔳₀ and 𝔴₀ be the norm and the numbers of
+[[lem:tl5-hft-face]] formed with it there, and put ℓ_γ := max(0, −α′/α, −β′/β, −ρ′/ρ), a continuous function of v.
+
+(a) For every tensor field A of rank r on Q(a, b) of the regularity of [[lem:tl5-hf-sobolev]], [[eq:tl5-hfe-face]] holds
+with these 𝔳₀ and 𝔴₀, 𝔴₀(p) and 𝔳₀ on S_a being those of the forms of the leaf of p and of S_a, and with (𝔲 +
+2r |D̂∂_γ| + 2r ℓ_γ) |ℒ^J A|² + 𝔲⁻¹ |∂_γ|² |D̂ℒ^J A|² in place of (𝔲 + 2r² 𝔲⁻¹ |D̂∂_γ|²) |ℒ^J A|² + 2𝔲⁻¹ |∂_γ|² |D̂ℒ^J
+A|².
+
+(b) For every symmetric 2-tensor field A as in [[lem:tl5-hf-sobolev]], [[eq:tl5-hfa-face]] holds with these 𝔳₀ and 𝔴₀,
+taken as in (a), and with 𝔲 + 4|D̂∂_γ| + 4ℓ_γ in place of 𝔲 + 4|D̂∂_γ|.
+
+If α, β and ρ are constant, ℓ_γ = 0 and (a) and (b) are (a) and (b) of [[lem:tl5-hfa-face]].
+
+*Proof.* (a) Let B := ℒ^J A and g_J(v) := ∫_(S³) |B|₀²(γ_ω(v)) dω, the norm at γ_ω(v) being that of the form of its
+leaf. On the leaf of p the form has the numbers α(v_p), β(v_p) and ρ(v_p), so [[eq:tl5-hfd-leaf]] holds there with the
+weights 𝔶_(|J|), and with |A| ≤ 𝔴₀^r |A|₀ at p ([[lem:tl5-hft-face]]) it gives |A(p)|² ≤ 𝔴₀(p)^(2r) C_(E,0)(𝔶)²
+Σ_(|J|≤2) 𝔶_(|J|) g_J(v_p), as in the proof of [[lem:tl5-hfe-face]] (a). Let X₁, X₂, X₃ be a γ₀-orthonormal frame of S³,
+which is parallelizable, taken as fields on the product that have no components along ∂_u and ∂_v and do not depend on
+(u, v), and put V := (∂_u, ∂_v, X₁, X₂, X₃) and ξ := (α, β, ρ, ρ, ρ). Then the fields e_k := V_k/ξ_k are orthonormal for
+h₀, and [∂_γ, V_k] = 0, as ∂_γ = ∂_v − κ′ ∂_u has constant coefficients. So along γ_ω the function B(V_(k₁), …, V_(k_r))
+has the derivative (ℒ_(∂_γ)B)(V_(k₁), …, V_(k_r)), and as ∂_γ v = 1, with the sums over the multi-indices k = (k₁, …,
+k_r) and the derivatives ξ′ in v,
+
+    |B|₀² = Σ_k Π_(i=1)^r ξ_(k_i)⁻² B(V_(k₁), …, V_(k_r))²,
+    (d/dv) |B|₀² = 2⟨B, ℒ_(∂_γ)B⟩₀ − 2 Σ_k (Σ_(i=1)^r ξ′_(k_i)/ξ_(k_i)) B(e_(k₁), …, e_(k_r))².
+
+As −ξ′_k/ξ_k ≤ ℓ_γ for every k, the last term is at most 2r ℓ_γ |B|₀², and 2r ℓ_γ |B|₀² ≤ 2r ℓ_γ 𝔳₀^(2r) |B|², 𝔳₀ being
+that of the point. The first term is at most 𝔳₀^(2r) ((𝔲 + 2r |D̂∂_γ|) |B|² + 𝔲⁻¹ |∂_γ|² |D̂B|²), as in the proof of
+[[lem:tl5-hfa-face]] (a). The function g_J is C¹ on [1/2, v_p], B and α, β, ρ being C¹, with g_J′(v) = ∫_(S³)
+(d/dv) |B|₀² dω. Integrating from 1/2 to v_p, with dω dv = R⁻³ dμ dτ₂/(1 − κκ′) on the face, and using g_J(1/2) ≤
+sup_(S_a) 𝔳₀^(2r) ∫_(S_a) |ℒ^J A|² dω, with the form of S_a, and adding over J with the weights gives (a). (b) As in (a)
+with r = 2, and with |ℒ_(∂_γ)B| ≤ |D̂_(∂_γ)B| + 2|D̂∂_γ| |B| in place of the bound through |D̂B|, as in the proof of
+[[lem:tl5-hfa-face]] (b). If α, β and ρ are constant, ξ′ = 0 and ℓ_γ = 0, and the proofs are those of
+[[lem:tl5-hfa-face]] (a) and (b). ∎
+
+**Lemma {#lem:tl5-hfj-face}** (The steps with the forms along the curves and the whole part with |Ψ|² of the face
+density.) Let 𝔨₀^j := 1/(2Ω̂² (z̲ + κ′ z)) and 𝔨₂^j := max(𝔨₀^j, 𝔨₂′), with 𝔨₂′ as in [[def:tl5-hfp-constants]] and 𝔨₁
+as in [[lem:tl5-hf-sobolev]].
+
+(a) For every C¹ symmetric 2-tensor field Ψ and all numbers α, β, β′ ≥ 0, at every point,
+
+    α |Ψ|² + β |D̂Ψ|² + β′ |D̂_(∂_γ)Ψ|² ≤ max(α 𝔨₀^j, β 𝔨₂′ + β′ 𝔨₁) (e_o[Ψ] + κ′ e_i[Ψ]);
+
+in particular |Ψ|² + |D̂Ψ|² ≤ 𝔨₂^j (e_o[Ψ] + κ′ e_i[Ψ]), and 𝔨₀^j ≤ 𝔨₀ and 𝔨₂′ ≤ 𝔨₂^j ≤ 𝔨₂^a, with 𝔨₀ and 𝔨₂^a as in
+[[lem:tl5-hfa-face]] (c).
+
+(b) In the settings of [[lem:tl5-hfa-c1]] and [[lem:tl5-hfa-zero]], let two families of forms as in
+[[lem:tl5-hfj-forms]] be given for each face Σ₁(a, b), one for the steps of first order and one for those of zeroth
+order, and let 𝔳₀, 𝔴₀ and ℓ_γ be formed with each. Let C₁^j[𝔩_D, 𝔩_J] and C_(1,ϱ)^j be C₁^a[𝔩_D, 𝔩_J] and C_(1,ϱ)^a of
+[[eq:tl5-hfa-c1]] formed with the 𝔳₀ and 𝔴₀ of the first family, with 𝔲₁^a + 6ℓ_γ in place of 𝔲₁^a and with 𝔨₂^j in
+place of 𝔨₂^a, and let C_S^j, C_S^(f,j) and C_S^(h,j) be C_S^a, C_S^(f,a) and C_S^(h,a) of [[eq:tl5-hfa-cs]] formed with
+the 𝔳₀ and 𝔴₀ of the second family, with 𝔲₀^a + 4ℓ_γ in place of 𝔲₀^a and with 𝔨₀^j and 𝔨₂^j in place of 𝔨₀ and 𝔨₂^a.
+Let C₁^j(𝔚), C₁^j, C₁^(Γ,j), C₁^(υ,j)(ΓB) and C₁^(υ,j) be formed from C₁^j[·] as C₁^a(𝔚), C₁^a, C₁^(Γ,a), C₁^(υ,a)(ΓB)
+and C₁^(υ,a) are formed from C₁^a[·] in [[lem:tl5-hfa-c1]], and let V and S of [[lem:tl5-hfa-c1]] (a) and the parts with
+η₀ of the steps, C_(0,0)^h among them, be formed as there with the 𝔳₀ and 𝔴₀ of the family of the step, on the face, on
+S_a and at p. Then (a) and (b) of [[lem:tl5-hfa-c1]] and the conclusions of [[lem:tl5-hfa-zero]] hold with these
+constants in place of those with index a. If the forms of both families are constant along the curves and the constants
+with index a are formed with the same forms and the same weights 𝔲₀ and 𝔲₁, then C_(1,ϱ)^j = C_(1,ϱ)^a, the parts with
+η₀ are those of [[lem:tl5-hfa-c1]] and [[lem:tl5-hfa-zero]], and each other constant of (b) is at most the one with
+index a it replaces.
+
+*Proof.* (a) In the proof of [[lem:tl5-hfa-face]] (c), P₀ = 2Ω̂² (z̲ + κ′ z) |Ψ|², so |Ψ|² = 𝔨₀^j P₀; with this in place
+of |Ψ|² ≤ 𝔨₀ P₀ the rest of that proof holds as written, the left side being at most (β 𝔨₂′ + β′ 𝔨₁) P₁ + α 𝔨₀^j P₀, and
+α = β = 1, β′ = 0 give the bound with 𝔨₂^j. As z > 0 and κ′ > 0, 𝔨₀^j ≤ 𝔨₀, so 𝔨₂^j ≤ 𝔨₂^a.
+
+(b) The proof of [[lem:tl5-hfa-c1]] (a) applies [[lem:tl5-hfa-face]] (a) with r = 3 and 𝔲 = 𝔲₁ to each field. Apply
+[[lem:tl5-hfj-forms]] (a) with the first family in its place: then f := 𝔳₀⁶ R⁻³ (𝔲₁^a + 6ℓ_γ) and W := 𝔳₀⁶ R⁻³
+𝔲₁⁻¹ |∂_γ|², with the 𝔳₀ of the family, are nonnegative continuous functions on the face, which is all that proof uses
+of them, and V and S are formed with the 𝔳₀ of the family on the face and on S_a; with (a) in place of
+[[lem:tl5-hfa-face]] (c), which that proof uses only through the bounds of 𝒟_g² and 𝒥_g² by (1 − κκ′) 𝔨₂′ ε_g and (1 −
+κκ′) 𝔨₂^a ε_g, the rest of it holds as written, with 𝔨₂^j, and gives (a) of [[lem:tl5-hfa-c1]] with C₁^j[𝔩_D, 𝔩_J] and
+with the 𝔴₀(p) of the family. The proof of [[lem:tl5-hfa-c1]] (b) uses only (a) of that lemma and the bounds of V and S,
+which give C_(1,ϱ)^j and the parts with η₀ formed with the family; so (b) holds with the constants with index j. The
+proof of [[lem:tl5-hfa-zero]] applies [[eq:tl5-hfa-face]] with 𝔲 = 𝔲₀ to each Ψ_B; with [[lem:tl5-hfj-forms]] (b) and
+the second family in its place its face term carries 𝔲₀^a + 4ℓ_γ in place of 𝔲₀^a and the 𝔳₀ of the family, and its
+terms on S_a the 𝔳₀ of S_a; with (a) in place of [[lem:tl5-hfa-face]] (c), and the inequality 6𝔨₀^j ≤ 7𝔨₂^j in place of
+6𝔨₀ ≤ 7𝔨₂^a, the rest of it holds as written, with 𝔨₀^j and 𝔨₂^j, which gives its conclusions with C_S^j, C_S^(f,j) and
+C_S^(h,j). If the forms are constant along the curves, ℓ_γ = 0 and 𝔳₀ and 𝔴₀ are those of [[lem:tl5-hfa-face]], so
+C_(1,ϱ)^j = C_(1,ϱ)^a, the parts with η₀ are unchanged, and the functions under the suprema of the other constants
+differ from those of [[eq:tl5-hfa-c1]] and [[eq:tl5-hfa-cs]] only by 𝔨₀^j and 𝔨₂^j in place of 𝔨₀ and 𝔨₂^a, in which
+they are nondecreasing, their coefficients being nonnegative; so each is at most its counterpart with index a for the
+same weights and the same 𝔩_D, 𝔩_J, and C₁^(υ,j)(ΓB) = K_♯^υ(p) C₁^j[𝔩̃_D, 𝔩̃_J] and the largest of the C₁^j({B}) are at
+most C₁^(υ,a)(ΓB) and C₁^a. ∎
+
+**Lemma {#lem:tl5-hfj-conv}** (The conversion into the densities through their parts.) Let 𝔫 be a continuous function on
+D̄ with values in [0, 1], put 𝔨_o := max(1/c, 𝔫/z̲) and 𝔨_i := max(1, (1 − 𝔫)/z), and
+
+    𝔣^o := √2 Ω̂ 𝔨_o (1/𝔨_o + c/𝔨_i)^(1/2),      𝔣^i := √2 Ω̂ 𝔨_i (1/𝔨_o + c/𝔨_i)^(1/2).
+
+At the points where 𝔣^o ≤ 𝔣₂^o and 𝔣^i ≤ 𝔣₂^i, with 𝔣₂^o and 𝔣₂^i as in [[lem:tl5-hfv-conv]], put 𝔣₂^(o,j) := 𝔣^o and
+𝔣₂^(i,j) := 𝔣^i, and at the other points 𝔣₂^(o,j) := 𝔣₂^o and 𝔣₂^(i,j) := 𝔣₂^i. Then 𝔣₂^(o,j) ≤ 𝔣₂^o and 𝔣₂^(i,j) ≤ 𝔣₂^i
+everywhere, and for every family of fields as in [[prop:tl5-hf-linear-n]], with 𝒥_g and the weighted sums e_o, e_i of
+it,
+
+    2Ω̂² 𝒥_g² ≤ 𝔨_o e_o + 𝔨_i e_i,      2Ω̂² 𝒥_g (√e_o + √c √e_i) ≤ 𝔣₂^(o,j) e_o + 𝔣₂^(i,j) e_i.      {#eq:tl5-hfj-conv}
+
+*Proof.* For one field Ψ put P_o := c Ω̂² (|w₊|² + |∇̸Ψ|²) and P_i := Ω̂² (|w₋|² + |∇̸Ψ|²), with w_± and ∇̸Ψ as in
+[[def:tl5-hf-current]]. By [[lem:tl5-hf-densities]], e_o[Ψ] = P_o + 2Ω̂² z̲ |Ψ|² and e_i[Ψ] = P_i + 2Ω̂² z |Ψ|², and by
+[[eq:tl5-hf-coercive]], 2Ω̂² |D̂Ψ|² = Ω̂² (|w₊|² + |w₋|²) + 2Ω̂² |∇̸Ψ|² = P_o/c + P_i. Writing 2Ω̂² |Ψ|² = (𝔫/z̲) 2Ω̂²
+z̲ |Ψ|² + ((1 − 𝔫)/z) 2Ω̂² z |Ψ|²,
+
+    2Ω̂² (|Ψ|² + |D̂Ψ|²) = (1/c) P_o + (𝔫/z̲) 2Ω̂² z̲ |Ψ|² + P_i + ((1 − 𝔫)/z) 2Ω̂² z |Ψ|² ≤ 𝔨_o e_o[Ψ] + 𝔨_i e_i[Ψ],
+
+each of the four terms being nonnegative and their coefficients at most 𝔨_o, 𝔨_o, 𝔨_i and 𝔨_i. Multiplying by the
+weights μ^|C| and adding over the family gives the first inequality of [[eq:tl5-hfj-conv]]. By the Cauchy–Schwarz
+inequality, √e_o + √c √e_i = 𝔨_o^(−1/2) (𝔨_o e_o)^(1/2) + (c/𝔨_i)^(1/2) (𝔨_i e_i)^(1/2) ≤ (1/𝔨_o + c/𝔨_i)^(1/2) (𝔨_o
+e_o + 𝔨_i e_i)^(1/2), and 2Ω̂² 𝒥_g ≤ √2 Ω̂ (𝔨_o e_o + 𝔨_i e_i)^(1/2) by the first inequality; so 2Ω̂² 𝒥_g (√e_o + √c
+√e_i) ≤ √2 Ω̂ (1/𝔨_o + c/𝔨_i)^(1/2) (𝔨_o e_o + 𝔨_i e_i) = 𝔣^o e_o + 𝔣^i e_i. This is the second inequality at the points
+where 𝔣₂^(o,j) = 𝔣^o and 𝔣₂^(i,j) = 𝔣^i; at the other points it is that of [[lem:tl5-hfv-conv]]. The comparison holds by
+the definition. ∎
+
+**Definition {#def:tl5-hfj-constants}** (The constants with index j.) Let N = 4 or N ≥ 6, let υ, 𝔲₀, 𝔲₁, the setting and
+the constants with index a be as in [[def:tl5-hfa-constants]], let two families of forms along the curves be given for
+each face, as in [[lem:tl5-hfj-face]] (b), and let 𝔫 be a continuous function on D̄ with values in [0, 1]. The constants
+with index j are the constants with index a formed with C₁^j(𝔚), C₁^j, C₁^(Γ,j), C_(1,ϱ)^j, C₁^(υ,j)(ΓB), C₁^(υ,j),
+C_S^j, C_S^(f,j) and C_S^(h,j) of [[lem:tl5-hfj-face]] in place of C₁^a(𝔚), C₁^a, C₁^(Γ,a), C_(1,ϱ)^a, C₁^(υ,a)(ΓB),
+C₁^(υ,a), C_S^a, C_S^(f,a) and C_S^(h,a), with the parts with η₀ of the steps formed with the families of forms, with
+𝔣₂^(o,j) and 𝔣₂^(i,j) of [[lem:tl5-hfj-conv]] in place of 𝔣₂^o in 𝔞_(o,s) and 𝔟_(o,s) and of 𝔣₂^i in 𝔞_(i,s) and
+𝔟_(i,s), in their forms with index a, wherever these enter, and in every constant formed from these: for N = 4 among
+them 𝔨_rec^a, 𝔨_rec^(ϱ,a), 𝔨_rec^(0,r), C_P^(0,a), C_P^v, C_(P,ϱ)^v, 𝔎, 𝔎^D, S_F, 𝔯 and 𝔰_*, and for N ≥ 6 the
+𝔨_rec^a(B) and 𝔐_a^(m) with their 𝔐_p^(m), C_P^(0,a), C_(∞,μ)^(m), C_P^♮, 𝔎, 𝔎^D, S_F, 𝔯 and 𝔰_*. Let 𝔨_rec^j,
+𝔨_rec^(ϱ,j), 𝔨_rec^(0,j), 𝔨_rec^j(B), 𝔐_j^(m) and C_P^(0,j) = max(𝔤₁ C_S^(h,j), C_S^(f,j)) be 𝔨_rec^a, 𝔨_rec^(ϱ,a),
+𝔨_rec^(0,r), 𝔨_rec^a(B), 𝔐_a^(m) and C_P^(0,a) so formed, let S_F^j, S_M^j, ε_M^j and 𝔯^j be S_F^a, S_M^a, ε_M^a and 𝔯^a
+formed with them, let ε^j be ε^a so formed, and put
+
+    η_j := 1 − max(ϑ₁, ϑ₂) − 𝔯^j,      A_j := η_j^(−1/2) δ_w + η_j⁻¹ (ε^j + ε_M^j),      B_j := η_j⁻¹ (S_F^j + S_M^j).
+
+For a number 𝔜 ≥ 0 let 𝔰_*^j[𝔜] be 𝔰_*^a[𝔜] formed with the constants with index j, and, when 4A_j B_j < 1, put
+
+    Y_j := 2A_j/(1 + (1 − 4A_j B_j)^(1/2)),      𝔰_*^j := 𝔰_*^j[Y_j].                            {#eq:tl5-hfj-constants}
+
+**Theorem {#thm:tl5-hfj4}** (Level four, with the forms along the curves and the parts with |Ψ|² of both densities.) Let
+N = 4. In the setting of [[thm:tl5-hfa4]], with route (𝔰), a continuous function υ > 0 on D̄, positive continuous
+functions 𝔲₀ and 𝔲₁ on D̄, two families of forms along the curves for each face, a continuous function 𝔫 on D̄ with
+values in [0, 1] and the constants with index j of [[def:tl5-hfj-constants]], suppose: (a) η₀ < 𝔰₁^v; (b) the rates (1 −
+ϑ₁) a_o, (1 − ϑ₂) a_i are admissible for (𝔅_N, E_o^N, E_i^N); (c) η_j > 0, the closing condition
+
+    4 A_j B_j = 4 η_j^(−3/2) (δ_w + η_j^(−1/2) (ε^j + ε_M^j)) (S_F^j + S_M^j) < 1,                {#eq:tl5-hfj-closing4}
+
+and 𝔰_*^j < 𝔰₁^v. Then there is a solution g of the reduced problem on D^κ with Y_σ(g) ≤ Y_j for every σ ∈ [1/2, v*],
+and the other conclusions of [[thm:tl5-hf4]] hold with 𝔰_*^j in place of 𝔰_*. If the forms of both families are constant
+along the curves and the constants with index a are formed with them and with the same υ, 𝔲₀ and 𝔲₁, each constant with
+index j is at most the one with index a it replaces, ε^j = ε^a, η_j ≥ η_a, A_j ≤ A_a, B_j ≤ B_a, Y_j ≤ Y_a and 𝔰_*^j ≤
+𝔰_*^a; so the hypotheses of [[thm:tl5-hfa4]] imply these, for every 𝔫.
+
+*Proof.* The proof of [[thm:tl5-hfa4]] applies with the constants with index j, ε^j, 𝔯^j, η_j, A_j, B_j, Y_j, 𝔰_*^j[𝔜]
+and [[eq:tl5-hfj-closing4]] in place of those with index a, with two changes.
+
+*The steps of zeroth and first order.* By [[lem:tl5-hfj-face]] (b) these steps give their bounds of Ψ_B(p), of h(p), of
+D̂Ψ_B(p) and of the families with C_S^j, C_S^(f,j), C_S^(h,j), C₁^j, C₁^j(𝔚) and C_(1,ϱ)^j in place of C_S^a, C_S^(f,a),
+C_S^(h,a), C₁^a, C₁^a(𝔚) and C_(1,ϱ)^a, with their parts with η₀ formed with the families of forms, and
+[[eq:tl5-hfr-fam]] holds with C₁^(υ,j)(ΓB) and C_(1,ϱ)^j. The bounds at a point and on the faces that are formed from
+these steps, the bound of 𝔰_P at a point among them, are formed in the same way for all values of their constants, as in
+the proof of [[thm:tl5-hfa4]]; so they hold with the constants with index j, and 𝔰_P is bounded with 𝔨_rec^j,
+𝔨_rec^(ϱ,j) and 𝔨_rec^(0,j).
+
+*The conversion in the bulk.* In Step 2 of the proof of [[thm:tl5-hfv]], which the proofs of the later theorems apply,
+the terms with 𝒥_g are converted into the densities by [[lem:tl5-hfv-conv]]. Use [[lem:tl5-hfj-conv]] in its place: then
+𝔣₂^(o,j) multiplies the densities e_o and 𝔣₂^(i,j) the densities e_i, pointwise, in place of 𝔣₂^o and 𝔣₂^i. The products
+in S_F and their parts with ϱ and η₀ in 𝔯 are formed from this bound in the same way for every pair of nonnegative
+functions that satisfies the second inequality of [[eq:tl5-hfj-conv]], the factors of e_o entering 𝔞_(o,s) and 𝔟_(o,s)
+and those of e_i entering 𝔞_(i,s) and 𝔟_(i,s); so Step 3 and the rest of the proof hold with S_F^j and 𝔯^j.
+
+For the last claim let the forms be constant along the curves. By [[lem:tl5-hfj-face]] (b) and [[lem:tl5-hfj-conv]] each
+replaced number is then at most the one it replaces, C_(1,ϱ)^j = C_(1,ϱ)^a and the parts with η₀ are unchanged. Every
+constant with index a is nondecreasing in these numbers, through maxima, sums, products, integrals and suprema with
+nonnegative coefficients; so each constant with index j is at most the one it replaces, and ε^j = ε^a, the only replaced
+numbers in ε^a being parts with η₀, which are unchanged. Then η_j ≥ η_a, A_j ≤ A_a and B_j ≤ B_a; Y = 2A/(1 + (1 −
+4AB)^(1/2)) is nondecreasing in A and in B, so Y_j ≤ Y_a; and 𝔰_*^j = 𝔰_*^j[Y_j] ≤ 𝔰_*^j[Y_a] ≤ 𝔰_*^a[Y_a] = 𝔰_*^a, as
+𝔰_*^a[𝔜] is nondecreasing in 𝔜 and in the constants. ∎
+
+**Theorem {#thm:tl5-hfj}** (The levels N ≥ 6, with the forms along the curves and the parts with |Ψ|² of both
+densities.) Let N ≥ 6. In the setting of [[thm:tl5-hfa]], with either route of [[eq:tl5-hff-routes]], a continuous
+function υ on D̄ with values in [1/7, 7], positive continuous functions 𝔲₀ and 𝔲₁ on D̄, two families of forms along the
+curves for each face, a continuous function 𝔫 on D̄ with values in [0, 1] and the constants with index j of
+[[def:tl5-hfj-constants]], suppose: (a) η₀ < 𝔰₁^v; (b) the rates (1 − ϑ₁) a_o, (1 − ϑ₂) a_i are admissible for (𝔅_N,
+E_o^N, E_i^N); (c) η_j > 0, the closing condition
+
+    4 A_j B_j = 4 η_j^(−3/2) (δ_w + η_j^(−1/2) ε^j) S_F^j < 1,                                     {#eq:tl5-hfj-closing}
+
+and 𝔰_*^j < 𝔰₁^v. Then there is a solution g of the reduced problem on D^κ with Y_σ(g) ≤ Y_j for every σ ∈ [1/2, v*],
+and the other conclusions of [[thm:tl5-hf]] hold with 𝔰_*^j in place of 𝔰_*. If the forms of both families are constant
+along the curves and the constants with index a are formed with them and with the same υ, 𝔲₀ and 𝔲₁, each constant with
+index j is at most the one with index a it replaces, ε^j = ε^a, η_j ≥ η_a, A_j ≤ A_a, B_j ≤ B_a, Y_j ≤ Y_a and 𝔰_*^j ≤
+𝔰_*^a; so the hypotheses of [[thm:tl5-hfa]] imply these, for every 𝔫.
+
+*Proof.* The proof of [[thm:tl5-hfa]] with the chosen route applies with the constants with index j, ε^j, 𝔯^j, η_j, A_j,
+B_j, Y_j, 𝔰_*^j[𝔜] and [[eq:tl5-hfj-closing]] in place of those with index a, S_M and ε_M being 0 at N ≥ 6, with two
+changes. First, the steps of zeroth and first order give their bounds with the constants with index j, by
+[[lem:tl5-hfj-face]] (b), and the bounds formed from them hold with the constants with index j, as in the proof of
+[[thm:tl5-hfj4]]; route (𝔯) takes C_P^(0,j) in 𝔯_ϱ^f, through the bound of 𝔰_P⁰. At each point p at which a bound of
+𝔰_g^(m), 0 ≤ m ≤ N − 4, or of 𝔰 is formed, [[lem:tl5-hfr-low]] applies with υ = υ(p) as in the proof of [[thm:tl5-hfa]]:
+its leading term by [[eq:tl5-hfr-fam]] with C₁^(υ,j)(ΓB) and C_(1,ϱ)^j, the jets μ^((|B|+4)/2) |D̂Ψ_B| and
+μ^((|B|+4)/2) |Ψ_B| with C₁^j({B}), C_S^(f,j) and C_S^(h,j), and the couplings through L_g with 𝔐_p^(m) formed with
+C_S^(h,j), C_S^(f,j) and the C₁^j(𝔚_b); so the step holds with 𝔐_j^(m) in place of 𝔐_a^(m), its parts with ϱ and η₀
+being formed as in the proof of [[thm:tl5-hfa]], which shows that they are at most those of the step for every value of
+the parts with ϱ and η₀ of the bounds of one jet. Second, the conversion of the terms with 𝒥_g in the bulk uses
+[[lem:tl5-hfj-conv]], as in the proof of [[thm:tl5-hfj4]], so S_F and 𝔯 hold with S_F^j and 𝔯^j. The bounds at a point
+of 𝔰_g^(m) and of 𝔰 are formed in the same way for all values of their constants; so the proof holds with the constants
+with index j. The last claim follows from [[lem:tl5-hfj-face]] (b) and [[lem:tl5-hfj-conv]] as in the proof of
+[[thm:tl5-hfj4]], with C₁^(υ,j)(ΓB) ≤ C₁^(υ,a)(ΓB) for every B. ∎
+
+**Remark {#rem:tl5-hfj-what}** (What changes.) In [[lem:tl5-hfe-face]] and [[lem:tl5-hfa-face]] the form h₀ has constant
+coefficients, so ℒ_(∂_γ) h₀ = 0 and the derivative of |B|₀² along the curves is 2⟨B, ℒ_(∂_γ)B⟩₀; the factor 𝔴₀(p)^(2r)
+sup 𝔳₀^(2r) then compares, through one form, the metric at p with that at every point of the face. In
+[[lem:tl5-hfj-forms]] only the inequality on the leaf of p needs the form of [[lem:tl5-hft-leaf]] there; the other
+leaves enter through the comparison |·|₀ ≤ 𝔳₀^r |·| at their own points, and the form may change from leaf to leaf at
+the cost 2r ℓ_γ |B|₀², where it decreases towards p. The supremum over the face still contains the leaf of p, so no
+family gives a constant with a supremum over the face below the one formed with the supremum over that leaf alone, with
+the form of that leaf and ℓ_γ = 0; and a fixed form times λ(v)², λ ≥ 1 decreasing to 1 at p, is a weight λ^(−2r) along
+the curves under the supremum, which lowers the contributions of the earlier leaves at the cost −2r λ′/λ in 𝔲₁^a + 6ℓ_γ,
+small where 𝔲₁ is large, and in 𝔲₀^a + 4ℓ_γ; the two steps may take different families, and constant forms give the
+constants of [[lem:tl5-hfa-c1]] and [[lem:tl5-hfa-zero]] with 𝔨₀^j and 𝔨₂^j. The densities e_o and e_i each hold a part
+with |Ψ|², 2Ω̂² z̲ |Ψ|² and 2Ω̂² z |Ψ|², beside their parts with the derivatives. On the faces Σ₁, [[lem:tl5-hfa-face]]
+(c) bounds |Ψ|² through the part of e_o; the part of κ′ e_i adds κ′ z to z̲, so that 𝔨₀^j/𝔨₀ = z̲/(z̲ + κ′ z), and 𝔨₂^j
+< 𝔨₂^a at the points where 𝔨₀ > 𝔨₂′. In the bulk, [[lem:tl5-hfv-conv]] bounds 2Ω̂² 𝒥_g² by (1/z̲ + 1/c) e_o + e_i, the
+constant 1/z̲ of |Ψ|² and the constant 1/c of the derivatives added; [[lem:tl5-hfj-conv]] takes a share 𝔫 of |Ψ|² from
+e_o and the rest from e_i, and combines each constant of |Ψ|² with that of the derivatives through the same density by
+their maximum. With 𝔫 = 0, at a point where z ≤ 1, 𝔨_o = 1/c and 𝔨_i = 1/z, so 𝔣^o = √2 Ω̂ ((1 + z)/c)^(1/2) and 𝔣^i =
+√2 Ω̂ (c (1 + z))^(1/2)/z; at a point where c/z̲² + 1/z̲ > 2, where 𝔣₂^o = 𝔣₂^i = 𝔣₂ = 2Ω̂ (1 + 1/z̲ + 1/c)^(1/2), the
+ratios are 𝔣^o/𝔣₂ = ((1 + z)/(2c (1 + 1/z̲ + 1/c)))^(1/2) < ((1 + z) z̲/(2c))^(1/2) and 𝔣^i/𝔣₂ = (c (1 + z)/(2z² (1 +
+1/z̲ + 1/c)))^(1/2) < (c (1 + z) z̲/2)^(1/2)/z. The new factors are taken only where both are at most the old ones, so
+no factor rises, whatever 𝔫 is. The weights 𝔲₀, 𝔲₁, 𝔲_M, 𝔶₀, 𝔶₁ and 𝔶₀^h, the recovery with its constants, 𝔣₀ and 𝔣₁,
+the products with no factor at a point at level four, where [[lem:tl5-hfe-face]] (c) is kept with its forms, the routes,
+the thresholds 𝔰₀ and 𝔰₁^v and the rates are unchanged. As for [[thm:tl5-hf]] and [[thm:tl5-hf4]], the hypotheses of
+[[thm:tl5-hfj4]] and [[thm:tl5-hfj]] are established in this paper for no background at 10 l5.
