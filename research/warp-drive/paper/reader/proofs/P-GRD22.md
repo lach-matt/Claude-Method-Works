@@ -15,16 +15,16 @@ where it is a second derivative carrying all those letters, which have b ≥ 1 (
 belong to the terms H₁^(λσ) D̂_λD̂_σ h and H₂^(λσ) D̂_λD̂_σ h of the second expansion, their other factors carrying no
 letter, and their part of the count 𝔠^♮_n(ν′) is an explicit number 𝔠^(H)_n(ν′) ([[lem:tl5-hfpsi-count]]). With 𝔠^ψ_n :=
 μ^(1/2) 𝔠^♮_n(μ) + (1 − μ^(1/2)) 𝔠^(H)_n(μ) in place of 𝔠^♮_n(μ) in the constant of the absorption, the nonlinear terms
-are at most 𝔵^ψ μ^(−(|C|+1)/2) (2𝒥_g + X) + 𝔵^z P, where X and P are the parts with 𝒥_g and with ϱ of the bounds of the
-shorter words and 𝔵^ψ ≤ 𝔵^z; the part with ϱ keeps 𝔵^z. So the numerators k₁^D 𝔵^z and 𝔵^z (k₁^p − k₁^D + 2) of the
-nonlinear parts of 𝔩_D(𝔚) and 𝔩_J(𝔚), in all their forms, and 𝔵^z (k₁^(j,μ,p) + 2) in 𝔩(𝔙), take 𝔵^ψ in place of 𝔵^z,
-while the denominators 1 − 𝔵^z and the counts of the pairs stay. The same orders give the same gain in the nonlinear
-terms of the bounds at a point, where the second derivatives at low levels are absorbed into 𝔰_g^(m): with option (b) of
-[[def:tl5-hft-constants]] the factor (1 − 𝔵^z)⁻¹ in front of the maxima of these bounds becomes (1 − 𝔵^ψ)⁻¹, and at
-level four (1 − 𝔵^ψ_q)⁻¹, 𝔵^ψ_q formed with ν = μ^θ ([[lem:tl5-hfpsi-point]]; [[def:tl5-hfpsi-constants]],
-[[thm:tl5-hfpsi4]], [[thm:tl5-hfpsi]]). The closing conditions are [[eq:tl5-hfpsi-closing4]] and
-[[eq:tl5-hfpsi-closing]]; every new constant is at most the one it replaces, and the earlier closing conditions remain
-valid. The notation is that of [[sec:tl5-hfj]].
+are at most 𝔵^ψ μ^(−(|C|+1)/2) (2𝒥_g + X) + 𝔵^z P, where X and P are the parts with 𝒟_g and 𝒥_g and with ϱ of the bounds
+of the shorter words and 𝔵^ψ ≤ 𝔵^z; the part with ϱ keeps 𝔵^z. So the numerators k₁^D 𝔵^z and 𝔵^z (k₁^p − k₁^D + 2) of
+the nonlinear parts of 𝔩_D(𝔚) and 𝔩_J(𝔚), in all their forms, and 𝔵^z (k₁^(j,μ,p) + 2) in 𝔩(𝔙), take 𝔵^ψ in place of
+𝔵^z, while the denominators 1 − 𝔵^z and the counts of the pairs stay. The same orders give the same gain in the
+nonlinear terms of the bounds at a point, where the second derivatives at low levels are absorbed into 𝔰_g^(m): with
+option (b) of [[def:tl5-hft-constants]] the factor (1 − 𝔵^z)⁻¹ in front of the maxima of these bounds becomes (1 −
+𝔵^ψ)⁻¹, and at level four (1 − 𝔵^ψ_q)⁻¹, 𝔵^ψ_q formed with ν = μ^θ ([[lem:tl5-hfpsi-point]];
+[[def:tl5-hfpsi-constants]], [[thm:tl5-hfpsi4]], [[thm:tl5-hfpsi]]). The closing conditions are
+[[eq:tl5-hfpsi-closing4]] and [[eq:tl5-hfpsi-closing]]; every new constant is at most the one it replaces, and the
+earlier closing conditions remain valid. The notation is that of [[sec:tl5-hfj]].
 
 **Lemma {#lem:tl5-hfpsi-count}** (The monomials whose second derivative carries the letters.) Let h be as in
 [[def:tl5-hfg-graded]], p a point with 𝔰(p) ≤ 𝔰_♭ and I a word with n := |I| ≤ N, and consider the monomials of ℒ^I N(h)
@@ -192,11 +192,11 @@ enter in all the forms in which 𝔩_D, 𝔩_J and 𝔩 enter: with k₁^(D,r) a
 of their maps in place of 𝔞_𝔄(𝔚) ([[lem:tl5-hfk-fam]], [[lem:tl5-hfn-fam]], [[lem:tl5-hfr-fam]], [[lem:tl5-hfa-c1]],
 [[lem:tl5-hfj-face]]), and in every constant formed from these: the first-order constants C₁^j(𝔚), C₁^j, C₁^(Γ,j),
 C₁^(υ,j)(ΓB) and C₁^(υ,j), for N = 4 the numbers [𝔩(𝔙_Γ)]_t and [𝔩(𝔙₂)]_t of 𝔛^u_(2,t) and 𝔜^l_(1,t)
-([[def:tl5-hfu-constants]], [[def:tl5-hfe-constants]]), and through them, for N = 4, 𝔨_rec^j, C_P^v, 𝔎, 𝔎^D, S_F, S_M,
-ε_M, 𝔯 and 𝔰_*, and, for N ≥ 6, the 𝔨_rec^j(B) and 𝔐_j^(m), C_(∞,μ)^(m), C_P^♮, 𝔎, 𝔎^D, S_F, 𝔯 and 𝔰_*. Let C₁^ψ(𝔚),
-C₁^ψ, C₁^(Γ,ψ), C₁^(υ,ψ)(ΓB), C₁^(υ,ψ), 𝔨_rec^ψ, 𝔨_rec^ψ(B) and 𝔐_ψ^(m) be C₁^j(𝔚), C₁^j, C₁^(Γ,j), C₁^(υ,j)(ΓB),
-C₁^(υ,j), 𝔨_rec^j, 𝔨_rec^j(B) and 𝔐_j^(m) so formed, let S_F^ψ, S_M^ψ, ε_M^ψ, 𝔯^ψ and ε^ψ be S_F^j, S_M^j, ε_M^j, 𝔯^j
-and ε^j so formed, and put
+([[def:tl5-hfu-constants]], [[def:tl5-hfe-constants]]), and through them, for N = 4, 𝔨_rec^j, C_P^v, 𝔎, 𝔎^D, S_F, S_M, 𝔯
+and 𝔰_*, and, for N ≥ 6, the 𝔨_rec^j(B) and 𝔐_j^(m), C_(∞,μ)^(m), C_P^♮, 𝔎, 𝔎^D, S_F, 𝔯 and 𝔰_*. Let C₁^ψ(𝔚), C₁^ψ,
+C₁^(Γ,ψ), C₁^(υ,ψ)(ΓB), C₁^(υ,ψ), 𝔨_rec^ψ, 𝔨_rec^ψ(B) and 𝔐_ψ^(m) be C₁^j(𝔚), C₁^j, C₁^(Γ,j), C₁^(υ,j)(ΓB), C₁^(υ,j),
+𝔨_rec^j, 𝔨_rec^j(B) and 𝔐_j^(m) so formed, let S_F^ψ, S_M^ψ, ε_M^ψ, 𝔯^ψ and ε^ψ be S_F^j, S_M^j, ε_M^j, 𝔯^j and ε^j so
+formed, and put
 
     η_ψ := 1 − max(ϑ₁, ϑ₂) − 𝔯^ψ,      A_ψ := η_ψ^(−1/2) δ_w + η_ψ⁻¹ (ε^ψ + ε_M^ψ),      B_ψ := η_ψ⁻¹ (S_F^ψ + S_M^ψ).
 
@@ -283,21 +283,24 @@ by [[lem:tl5-hfpsi-point]] (a) the bounds at p of 𝔰_g^(m), 0 ≤ m ≤ N − 
 **Remark {#rem:tl5-hfpsi-what}** (What changes.) In the proof of [[lem:tl5-hfs-linfty]], and in the forms of it that the
 later lemmas use, the factor of a nonlinear monomial that is not bounded by 𝔰 is H, Ψ_(C′) or D̂Ψ_(C′) with |C′| ≤ |C|,
 bounded by 2μ^(−(|C|+1)/2) 𝒥_g, or a second derivative, bounded through the words of length |C|; the weights of the
-background letters and of the couplings, μ^(b/2) and μ^((|C|−|J|)/2), are kept in k₃^♮(μ) and k₃^♮(ν). A jet Ψ_(C′) or
-D̂Ψ_(C′) needs only μ^(−|C′|/2) 𝒥_g, and a second derivative of a word shorter than C only the bound of that word; so
-every factor except the exceptional second derivatives gains the factor μ^(1/2) against the bound used, in addition to
-μ^(b/2) and μ^((|C|−|J|)/2). The exceptional ones occur only with b ≥ 1, through the factors ℒ^K ĝ⁻¹ of H₁ and H₂ and
-the background blocks of ℒ^K g⁻¹, and 𝔠^(H)_n(μ) ≤ μ^(1/2) 𝔠^(H)_n; the couplings 𝔔_CJ keep their weights and the terms
-H^(αβ) D̂_αD̂_βΨ_J their count 1. So k₃^ψ is k₃^♮(μ) with the parts of the monomials that are not exceptional multiplied
-by μ^(1/2), and 𝔵^ψ is formed from it as 𝔵^z from k₃^♮(ω). The count (43n)^(1/2) of the pairs is kept: the bound of one
-pair does not depend on the pair, and its Euclidean norm over the 43n pairs is (43n)^(1/2) times it. In the bounds at a
-point the step on second derivatives at low levels has the same monomials, and a factor of order o enters 𝔰_g^(m) with
-the weight μ^((o+2)/2), o ≤ |B| + 1, against μ^((|B|+4)/2); so the absorption of 𝔰_g^(m) carries 𝔵^ψ, and at level four
-the argument with t, whose parts with ϱ and η₀ have the weights of ν, carries 𝔵^ψ_q. With option (a) the low quantities
-are bounded without weights, and that absorption is kept. The denominators 1 − 𝔵^z, which come from the bound (k₁ +
-2𝔵^z)/(1 − 𝔵^z) of the second derivatives of the words of length at most |C|, that bound itself, the parts with ϱ, the
-thresholds 𝔰₀ and 𝔰₁^v, the weights, the forms and the rates are unchanged. As for [[thm:tl5-hf]] and [[thm:tl5-hf4]],
-the hypotheses of [[thm:tl5-hfpsi4]] and [[thm:tl5-hfpsi]] are established in this paper for no background at 10 l5.
+background letters and of the couplings, μ^(b/2) and μ^((|C|−|J|)/2), are kept in k₃^♮(μ) and k₃^♮(ν). The factor
+carries at most the |J| − b letters that the background factors leave, and a second derivative that does not carry all
+of them at most |J| − b − 1; a jet Ψ_(C′) or D̂Ψ_(C′) needs only μ^(−|C′|/2) 𝒥_g, and a second derivative only the bound
+of its own word; so every factor except the exceptional second derivatives gains the factor μ^(1/2) against the bound
+used, in addition to μ^(b/2) and μ^((|C|−|J|)/2). The exceptional ones occur only with b ≥ 1, through the factors ℒ^K
+ĝ⁻¹ of H₁ and H₂ and the background blocks of ℒ^K g⁻¹, and 𝔠^(H)_n(μ) ≤ μ^(1/2) 𝔠^(H)_n; the couplings 𝔔_CJ keep their
+weights and the terms H^(αβ) D̂_αD̂_βΨ_J their count 1. So k₃^ψ is k₃^♮(μ) with the parts of the monomials that are not
+exceptional multiplied by μ^(1/2), and 𝔵^ψ is formed from it as 𝔵^z from k₃^♮(ω). The count (43n)^(1/2) of the pairs is
+kept: the bound of one pair does not depend on the pair, and its Euclidean norm over the 43n pairs is (43n)^(1/2) times
+it. In the bounds at a point the step on second derivatives at low levels has the same monomials, and a factor of order
+o enters 𝔰_g^(m) with the weight μ^((o+2)/2) against μ^((|B|+4)/2), with o ≤ |J| − b + 1 except in the exceptional
+monomials, where o = |J| − b + 2; so the absorption of 𝔰_g^(m) carries 𝔵^ψ, and at level four the argument with t, whose
+parts with ϱ and η₀ have the weights of ν, carries 𝔵^ψ_q. With option (a) the bound of 𝔰 at a point is formed without
+weights ([[lem:tl5-hft-small]] (a)), and the factors are kept, also in front of C_P^♮, C_(P,ϱ)^♮ and C_(P,0)^♮. The
+denominators 1 − 𝔵^z, which come from the bound (k₁ + 2𝔵^z)/(1 − 𝔵^z) of the second derivatives of the words of length
+at most |C|, that bound itself, the parts with ϱ, the thresholds 𝔰₀ and 𝔰₁^v, the weights, the forms and the rates are
+unchanged. As for [[thm:tl5-hf]] and [[thm:tl5-hf4]], the hypotheses of [[thm:tl5-hfpsi4]] and [[thm:tl5-hfpsi]] are
+established in this paper for no background at 10 l5.
 
 ### Placement
 
@@ -324,9 +327,10 @@ the thresholds 𝔰₀ and 𝔰₁^v and the rates are unchanged. As for [[thm:t
 *3. Nothing else changes.* No earlier text is edited: the sites listed in the Comparison keep their texts, and the new
 constants are defined in lem:tl5-hfpsi-count, lem:tl5-hfpsi-nl, lem:tl5-hfpsi-point and def:tl5-hfpsi-constants by
 reference to them. Merged at HEAD d07578ff the section is Section 57.36, with Lemmas 57.282–57.284, Definition 57.285,
-Theorems 57.286 and 57.287, Remark 57.288 and the displays (57.201)–(57.206), and the chapter has 9,465 lines, the
-section at 87:9166–9465. If P-GRD21 is merged first, its section comes before this one and these numbers shift by its
-count; nothing in either section refers to the other.
+Theorems 57.286 and 57.287, Remark 57.288 and the displays (57.201)–(57.206), and the chapter has 9,468 lines, the
+section at 87:9166–9468. If P-GRD21 is merged first, its section comes before this one: the pointer line of item 2 then
+goes after P-GRD21's pointer line and the section after the last line of rem:tl5-hfchi-what, and these numbers shift by
+its count; nothing in either section refers to the other.
 
 ### Comparison and the factors for the evaluation
 
@@ -358,22 +362,25 @@ reserved by P-GRD21 (unmerged); l, h and ♯ are constant indices; b, i, m and o
 indices (b the length of the words of a family, i and o the indices of e_i, e_o, 𝔣₂^(i,j), 𝔣₂^(o,j), m the order in
 𝔐^(m)); and ♭ and ♮ are taken (𝔰_♭, 𝔠^♮_n). Of the Greek letters, ψ is the only lowercase one, apart from the reserved χ
 and omicron, that does not occur after the heading of sec:tl5-hf (87:3596): in 87 it occurs only at 87:207–3427 (the
-angle of the Chebyshev nodes, T_k(cos ψ), and the maps ψ_t of lem:tl5-dn-family), before that heading and more than
+angle of the Chebyshev nodes, T_k(cos ψ); the warp functions ψ ∈ {A, B}, with h_ψ and M_ψ, of prop:tl5-components,
+87:866–915; ψ₁, ψ₂ at 87:1274–1286; the flow ψ_u at 87:1687–1696; the one-form ψ := div h − (1/2) d tr h at
+87:2044–2047; and ψ(t), ψ̂_t and the maps ψ_t of lem:tl5-dn-family, 87:3265–3427), before that heading and more than
 5,700 lines before this section. No 𝔠^ψ, k₃^ψ, 𝔵^ψ, 𝔩_D^ψ, 𝔩_J^ψ, 𝔩^ψ, η_ψ, A_ψ, B_ψ, Y_ψ, S_F^ψ, 𝔯^ψ, ε^ψ or 𝔰_*^ψ
 occurs, and no b̄^♮_g or 𝔠^(H) (checked by grep). The labels are ASCII (prefix tl5-hfpsi, as tl5-hfchi for χ).
 Near-clashes a reader may flag: the solution field Ψ (upper case) everywhere, beside the index; ψ_t of the earlier
-sections; and P-GRD21's proof-local ψ_t (unmerged, inside its own proofs). The exceptional count is 𝔠^(H)_n, named after
-the terms H₁^(λσ) D̂_λD̂_σ h and H₂^(λσ) D̂_λD̂_σ h to which its monomials belong; the existing counts are 𝔠_n, 𝔠^g,
-𝔠^Q, 𝔠^(3), 𝔠^⋆, 𝔠^♮, 𝔠^(2♮), 𝔠^(3♮), 𝔠^ϱ, 𝔠^M, 𝔠^Mq and 𝔠^D_n, 𝔠^(D,7)_n of sec:tl5-hfd (87:7144, the products of two
-first derivatives), and no 𝔠^(H) occurs; b̄^♮_g is the part of b^♮_g of the monomials with background blocks only.
+sections; P-GRD21's proof-local ψ_t (unmerged, inside its own proofs); and A_ψ, B_ψ beside M_ψ, h_ψ with ψ ∈ {A, B} at
+87:866. The exceptional count is 𝔠^(H)_n, named after the terms H₁^(λσ) D̂_λD̂_σ h and H₂^(λσ) D̂_λD̂_σ h to which its
+monomials belong; the existing counts are 𝔠_n, 𝔠^g, 𝔠^Q, 𝔠^(3), 𝔠^⋆, 𝔠^♮, 𝔠^(2♮), 𝔠^(3♮), 𝔠^ϱ, 𝔠^M, 𝔠^Mq and 𝔠^D_n,
+𝔠^(D,7)_n of sec:tl5-hfd (87:7144, the products of two first derivatives), and no 𝔠^(H) occurs; b̄^♮_g is the part of
+b^♮_g of the monomials with background blocks only.
 
 **Both constraints.** Level four: 𝔩_D^ψ, 𝔩_J^ψ enter C₁^ψ(𝔚), C₁^ψ, C₁^(Γ,ψ), C₁^(υ,ψ) and through them 𝔨_rec^ψ, so
-C_P^v, the entries of 𝔰_* and 𝔎, 𝔎^D, S_F (the closing); 𝔩^ψ(𝔙_Γ), 𝔩^ψ(𝔙₂) enter 𝔛^u_(2,t) and 𝔜^l_(1,t), so S_M, 𝔯_M
-and ε_M. Levels N ≥ 6: the C₁^ψ(𝔚_b) and C₁^(υ,ψ)(ΓB) enter 𝔐_ψ^(m) and 𝔨_rec^ψ(B), so C_(∞,μ)^(m), C_P^♮ and 𝔰_*, and
-𝔎, 𝔎^D and S_F. The factors of lem:tl5-hfpsi-point, (1 − 𝔵^ψ)⁻¹ with option (b) at N ≥ 6 and (1 − 𝔵^ψ_q)⁻¹ at N = 4,
-stand in front of every entry of the bounds at a point, C_P⁰ among them, so they enter 𝔰_* (its parts with A, ϱ and η₀)
-and, through C_P^v and C_P^♮, 𝔎, 𝔎^D and S_F, and 𝔯. The parts with ϱ and η₀ of the recovery, the zeroth-order constants
-themselves (C_S^(f,j), C_S^(h,j)) and the thresholds are unchanged.
+C_P^v, the entries of 𝔰_* and 𝔎, 𝔎^D, S_F (the closing); 𝔩^ψ(𝔙_Γ), 𝔩^ψ(𝔙₂) enter 𝔛^u_(2,t) and 𝔜^l_(1,t), so S_M and 𝔯_M
+(ε_M^u holds neither). Levels N ≥ 6: the C₁^ψ(𝔚_b) and C₁^(υ,ψ)(ΓB) enter 𝔐_ψ^(m) and 𝔨_rec^ψ(B), so C_(∞,μ)^(m), C_P^♮
+and 𝔰_*, and 𝔎, 𝔎^D and S_F. The factors of lem:tl5-hfpsi-point, (1 − 𝔵^ψ)⁻¹ with option (b) at N ≥ 6 and (1 − 𝔵^ψ_q)⁻¹
+at N = 4, stand in front of every entry of the bounds at a point, C_P⁰ among them, so they enter 𝔰_* (its parts with A,
+ϱ and η₀) and, through C_P^v and C_P^♮, 𝔎, 𝔎^D and S_F, and 𝔯. The parts with ϱ and η₀ of the recovery, the zeroth-order
+constants themselves (C_S^(f,j), C_S^(h,j)) and the thresholds are unchanged.
 
 1. Scoped first as mathematics (sites at HEAD d07578ff).
    - What 𝔑′_C is, monomial by monomial. For a pair (J, B), C := JB, |C| ≤ N − 1, 𝔑′_C = 𝔑_C + Σ_(K≠C) 𝔔_CK (𝔑_K +
@@ -402,8 +409,10 @@ themselves (C_S^(f,j), C_S^(h,j)) and the thresholds are unchanged.
    - The same loss in the bounds at a point. In the step on second derivatives at low levels each factor of largest
      order o ≤ |B| + 1 "enters 𝔰_g^(m) with a weight at least μ^((|B|+4)/2)" (lem:tl5-hfg-linfty, 87:5190–5192; the same
      count in lem:tl5-hft-small (b), 87:5888, and a_(Φ′) ≤ μ^(b/2) a_Φ in lem:tl5-hfq-theta, 87:6055), while its weight
-     is μ^((o+2)/2) ≥ μ^((|B|+3)/2), with the same exception. This is lem:tl5-hfpsi-point; it acts on the factor 1/(1 −
-     𝔵^z) that lem:tl5-hfy-abs and lem:tl5-hfz-abs put in front of every entry of 𝔰_* (87:6365–6366, 87:6484–6486).
+     is μ^((o+2)/2) ≥ μ^((|B|+3)/2); with μ^(b/2) and μ^((|B|−|J|)/2) kept, as at 87:5888 and 87:6055, the bound used is
+     o ≤ |J| − b + 1, except in the exceptional monomials, where o = |J| − b + 2. This is lem:tl5-hfpsi-point; it acts
+     on the factor 1/(1 − 𝔵^z) that lem:tl5-hfy-abs and lem:tl5-hfz-abs put in front of every entry of 𝔰_*
+     (87:6365–6366, 87:6484–6486).
    - The question of the brief: Σ_(J,B) 𝔬_J² |𝔑′_(JB)|² against 43n times the square of the uniform bound. Materially
      smaller, by the square of 𝔵^ψ/𝔵^z in its part with 𝒥_g and 𝒟_g: 𝔵^ψ/𝔵^z = k₃^ψ/k₃^♮(ω) is 0.0032 / 0.0058 / 0.0011
      / 0.0020 at the level-six optima (μ = 10⁻⁵, 3 × 10⁻⁵, 10⁻⁶, 3 × 10⁻⁶; computed), that is 2 %, 5 %, 5 % and 18 %
@@ -470,11 +479,13 @@ themselves (C_S^(f,j), C_S^(h,j)) and the thresholds are unchanged.
        0.329 below).
      - level four: −20.897 / −19.597 / −27.812 / −24.632, gains +0.066 / +0.148 / +0.351 / +0.376; the first change
        alone +0.037 / +0.112 / +0.288 / +0.314. In D_A C_P⁰ leads 𝔰_*'s θ-weighted supremum after the first change, by
-       0.210 / 0.240 over 𝔨_rec, and the factors then lift every entry; the closing is 0.21 / 0.02 away. At seed 2 D_A
-       the optimum moves (x 0.12, θ = 3/4, the pair 0.0019 / 0.01). In D* 𝔨_rec leads 𝔰_*'s supremum, by 0.005 / 0.001
-       over C_P⁰, the closing 0.60 / 0.48 away; the optimum moves at seed 1 D* (x 0.17, θ = 3/4, the pair 0.0044 / 0.1,
-       the split 0.99), and at seed 2 D* it is at the end of its μ grid (3 × 10⁻⁶), as in G0v; on a μ grid widened to
-       10⁻⁶ the first change gives the same target at the interior point 3 × 10⁻⁶ (−24.695; computed).
+       0.210 / 0.240 over 𝔨_rec, and the factors then lift every entry; the closing is 0.21 / 0.02 away. The optimum
+       moves from G0v's at seed 1 D_A (θ = 3/4, x 0.07, the split 0.99; with the first change alone too) and at seed 2
+       D_A (x 0.12, θ = 3/4, the split 0.99; the pair 0.0019 / 0.01 is G0v's). In D* 𝔨_rec leads 𝔰_*'s supremum, by
+       0.005 / 0.001 over C_P⁰, the closing 0.60 / 0.48 away; the optimum moves at seed 1 D* (x 0.17, θ = 3/4, the pair
+       0.0044 / 0.1, 𝔰_♭ = 10⁻⁴, the split 0.99), and at seed 2 D* to the end of its μ grid (3 × 10⁻⁶, G0u's μ; G0v's is
+       10⁻⁵, inside the same grid), with 𝔰_♭ = 0.01, θ = 7/8 and the split 0.95; on a μ grid widened to 10⁻⁶ the first
+       change gives the same target at the interior point 3 × 10⁻⁶ (−24.695; computed).
    - Upper figures at these parameters. For the first change, no 𝔵^ψ ≥ 0 does better than the numerators × 0 (computed,
      the first switch at R = 0): +0.231 / +0.191 / +0.331 / +0.378 at level six and +0.037 / +0.112 / +0.289 / +0.315 at
      level four, so the first change reaches it to 0.002 and 0.001. P-GRD21's prices of the parts of 𝔩_D and 𝔩_J × 0
@@ -488,9 +499,10 @@ themselves (C_S^(f,j), C_S^(h,j)) and the thresholds are unchanged.
      +0.062 at level four, where at seed 2 D_A and seed 1 D* the optimum moves to a larger 𝔵^z (0.101 and 0.156), which
      the smaller factor makes cheaper, so that the figure at a fixed optimum is not a bound for a re-optimised one.
    - With the zeroth-order forms of sec:tl5-hfj as well (L₀ = 0.3 on every face, a choice that thm:tl5-hfj already
-     allows and that G0v §G0v.1 found worth 0.000 / +0.001 on its headline; computed, level six, D_A): both changes
-     +0.462 / +0.450 (−27.544 / −25.312), the first change with them +0.381 / +0.369; C_P⁰ then leads the entry by only
-     0.025 / 0.021, the closing 3.90 / 3.11 away.
+     allows and that G0v §G0v.1 found worth 0.000 / +0.001 on its headline at level four, and 0.000 / 0.000 at level
+     six, where it ran L₀ = 0.1 only (its records); computed, level six, D_A): both changes +0.462 / +0.450 (−27.544 /
+     −25.312), the first change with them +0.381 / +0.369; C_P⁰ then leads the entry by only 0.025 / 0.021, the closing
+     3.90 / 3.11 away.
 
 4. Found on the way, not drafted (what would be needed).
    - The recovery's own absorption. The bound of the second derivatives of one word, (k₁^D 𝒟_g + (k₁ − k₁^D + 2𝔵^z)
@@ -500,7 +512,7 @@ themselves (C_S^(f,j), C_S^(h,j)) and the thresholds are unchanged.
      denominators 1 − 𝔵^z of the 𝔩, so the change would have to be followed through every site that lem:tl5-hfy-abs
      lists (87:6361–6366) and their later forms; not attempted. Priced (computed, a scaling, not a bound: 𝔵^ψ for 𝔵^z in
      𝔨_A, λ_t^μ and λ_t^(μ,2) on top of both changes): +0.000 at level six seed 1 D_A and at level four seed 2 D_A,
-     where the closing binds.
+     where 𝔰_* binds, the closing 3.98 and 0.02 away.
    - The thresholds. 𝔰₁^v ≤ 𝔰₀/2 with 𝔰₀ := min(𝔰_♭, 1/(2 sup k₃)), so 𝔵 ≤ 1/4 (87:6357), and at the level-six optima in
      D_A 𝔰₁^v is 𝔰₀/2 (3.98 × 10⁻⁵ and 1.73 × 10⁻⁵; 𝔵^z = 0.156 at the cap 5/32 (1 − 𝔰₁^v)⁻¹; computed), the cap 𝔰_θ of
      the chosen pair (ϑ₁, ϑ₂) being 5.9 × 10⁻⁵ at seed 1; in D* the cap 𝔰_θ binds. As 𝔰_* < 𝔰₁^v binds at level six with
@@ -508,9 +520,11 @@ themselves (C_S^(f,j), C_S^(h,j)) and the thresholds are unchanged.
      the thresholds serve (the recovery, its parts with ϱ, the bounds at a point, the steps of lem:tl5-hfs-linfty,
      lem:tl5-hft-small and lem:tl5-hfq-theta) at the orders of its factors, the parts with ϱ and η₀ included, which
      carry ω-weights with option (b) and at level four and gain ω^(1/2) there too, and with option (a) count only the
-     monomials with a second-derivative factor; then a threshold formed with these counts. Its next caps are 𝔰_θ, c_*
-     κ_m/2 = 1.9 × 10⁻³ and 𝔰_♭/2, the pair (ϑ₁, ϑ₂) costing η and the rates; deduced, at seed 1 D_A at the pair of the
-     optimum, at most log₁₀(5.9/3.98) = +0.17. Not priced (the program ties x to 𝔰₁^v k₃ and caps it at 1/4).
+     monomials with a second-derivative factor; then a threshold formed with these counts. Its next caps are 𝔰_♭/2 (5.0
+     × 10⁻⁵ at the optimum's 𝔰_♭ = 10⁻⁴), 𝔰_θ and c_* κ_m/2 = 1.9 × 10⁻³ (computed), the pair (ϑ₁, ϑ₂) costing η and the
+     rates and 𝔰_♭ the counts; deduced, at seed 1 D_A at the pair of the optimum, at most log₁₀(5.0/3.98) = +0.10 at
+     that 𝔰_♭, and log₁₀(5.9/3.98) = +0.17 with 𝔰_♭ ≥ 1.18 × 10⁻⁴, above the level-six grid of 𝔰_♭ (10⁻⁴, 10⁻⁶, 10⁻⁸).
+     Not priced (the program ties x to 𝔰₁^v k₃ and caps it at 1/4).
    - The count of the pairs and the direction-resolved step: §1 above.
 
 ### Crosswalk rows
