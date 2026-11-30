@@ -26,6 +26,9 @@ Then a reader, segment 0 of (1, D_A) on the checkpoint branch, and the Zeno prod
 1e-48 and caused the interior overlap floor of about 2e-28). The references for (2, D*) and (1, D*) may need a rerun with
 it (about 28 h on two cores).
 
+**N_Ray (notes/reports/NRAY.md).** The rule's 40 sweeps on N₁ reach the exact 320-bit fixed point by sweep 20 (seeds 1
+and 2, M = 16 and 184, a 30 × 30 grid at (26, 39)); to be rechecked on each production grid before its segment 0.
+
 **Saved state.** The session's working files (evaluator programs and records, B-SOLV's notes and certificates, the
 reference line for segment 0, the agent briefs) are on the never-merged branch ccr-af9edcf6-checkpoint (5de4ed47).
 
