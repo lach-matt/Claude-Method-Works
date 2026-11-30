@@ -1,0 +1,10 @@
+START config x1.cfg, M = 120, pxi = 10, pv = 12, threads 2
+Q1 column 1/60: 104.6 s, max sweeps 97, worst last update 9.1e-29; total 30 cells, 105 s
+Q1 column 2/60: 106.1 s, max sweeps 98, worst last update 6.9e-29; total 60 cells, 211 s
+Q1 column 3/60: 124.7 s, max sweeps 99, worst last update 8.3e-29; total 90 cells, 335 s
+Q1 column 4/60: 449.3 s, max sweeps 99, worst last update 1.1e-28; total 120 cells, 785 s
+Q1 column 5/60: 397.2 s, max sweeps 101, worst last update 1.3e-28; total 150 cells, 1182 s
+Q1 column 6/60: 363.3 s, max sweeps 106, worst last update 1.3e-28; total 180 cells, 1545 s
+Q1 column 7/60: 390.5 s, max sweeps 104, worst last update 1.3e-28; total 210 cells, 1936 s
+  checkpoint written
+Q1 column 8/60: 265.0 s, max sweeps 105, worst last update 1.5e-28; total 240 cells, 2201 s

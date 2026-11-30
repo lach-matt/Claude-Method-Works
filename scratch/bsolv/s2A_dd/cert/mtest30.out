@@ -1,0 +1,12 @@
+  majorant M = 4.065e+21 (Re R_seed >= 2.056) in 6 s
+ValueError: list of entries has the wrong length
+  majorant M = 1.033e+09 (Re R_seed >= 2.690) in 13 s
+ValueError: list of entries has the wrong length
+    M, minfo = majorant_from(Q, case, i, j, sub, rho)
+  File "/home/user/Claude-Method-Works/research/warp-drive/paper/reader/solver/cert3.py", line 103, in majorant_from
+    if not rmin - QR > 0: raise RuntimeError('Re R not bounded below: %g - %g' % (rmin, QR))
+RuntimeError: Re R not bounded below: 3.43105 - 298.318
+    M, minfo = majorant_from(Q, case, i, j, sub, rho)
+  File "/home/user/Claude-Method-Works/research/warp-drive/paper/reader/solver/cert3.py", line 97, in majorant_from
+    raise RuntimeError('interval Newton for the seed did not contract')
+RuntimeError: interval Newton for the seed did not contract

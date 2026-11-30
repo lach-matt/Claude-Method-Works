@@ -1,0 +1,19 @@
+00:28:12 started 1 6 -2.0 p_x1 3e-05,1e-05,3e-06 G0V_NWD=0.5 G0V_SUF=_w5tip G0W_PX=P20TIP=1
+00:30:37 started 1 4 -2.0 p_x1 3e-05,1e-05,3e-06 G0V_NWD=0.5 G0V_SUF=_w5tip G0W_PX=P20TIP=1
+00:31:42 started 1 6 -2.0 ZL 3e-05,1e-05,3e-06 G0V_NWD=0.5 G0V_SUF=_w5
+00:33:48 started 2 6 -2.0 ZL 0.0001,3e-05,1e-05 G0V_NWD=0.5 G0V_SUF=_w5
+00:35:13 started 1 6 -1.1 ZL 3e-06,1e-06,3e-07 G0V_NWD=0.5 G0V_SUF=_w5
+00:37:18 started 2 6 -1.1 ZL 1e-05,3e-06,1e-06 G0V_NWD=0.5 G0V_SUF=_w5
+00:42:13 started 1 4 -2.0 ZL 3e-05,1e-05,3e-06 G0V_NWD=0.5 G0V_SUF=_w5
+00:43:49 started 2 4 -2.0 ZL 0.0001,3e-05,1e-05 G0V_NWD=0.5 G0V_SUF=_w5
+00:45:24 started 1 4 -1.1 ZL 3e-06,1e-06,3e-07 G0V_NWD=0.5 G0V_SUF=_w5
+00:46:59 started 2 4 -1.1 ZL 3e-05,1e-05,3e-06,1e-06 G0V_NWD=0.5 G0V_SUF=_w5
+00:51:24 started 1 6 -2.0 TL 3e-05,1e-05,3e-06 G0V_NWD=0.5 G0V_SUF=_w5
+00:54:20 started 2 6 -2.0 TL 0.0001,3e-05,1e-05 G0V_NWD=0.5 G0V_SUF=_w5
+00:54:55 started 1 6 -1.1 TL 3e-06,1e-06,3e-07 G0V_NWD=0.5 G0V_SUF=_w5
+00:57:50 started 2 6 -1.1 TL 1e-05,3e-06,1e-06 G0V_NWD=0.5 G0V_SUF=_w5
+01:01:25 started 1 4 -2.0 TL 3e-05,1e-05,3e-06 G0V_NWD=0.5 G0V_SUF=_w5
+01:04:31 started 2 4 -2.0 TL 0.0001,3e-05,1e-05 G0V_NWD=0.5 G0V_SUF=_w5
+01:04:46 started 1 4 -1.1 TL 3e-06,1e-06,3e-07 G0V_NWD=0.5 G0V_SUF=_w5
+01:07:51 started 2 4 -1.1 TL 3e-05,1e-05,3e-06,1e-06 G0V_NWD=0.5 G0V_SUF=_w5
+01:15:15 qC2.txt done

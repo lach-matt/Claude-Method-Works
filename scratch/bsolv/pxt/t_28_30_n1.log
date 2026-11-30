@@ -1,0 +1,11 @@
+START config t_28_30_n1.cfg, M = 124, pxi = 28, pv = 30, threads 2
+Q1 column 1/6: 928.2 s, max sweeps 254, worst last update 2.0e-56; total 7 cells, 928 s
+Q1 column 2/6: 943.0 s, max sweeps 262, worst last update 1.6e-56; total 14 cells, 1871 s
+  checkpoint written
+Q1 column 3/6: 960.6 s, max sweeps 263, worst last update 3.0e-56; total 21 cells, 2832 s
+Q1 column 4/6: 963.3 s, max sweeps 261, worst last update 1.2e-56; total 28 cells, 3795 s
+  checkpoint written
+Q1 column 5/6: 950.5 s, max sweeps 265, worst last update 1.8e-56; total 35 cells, 4746 s
+Q1 column 6/6: 951.4 s, max sweeps 265, worst last update 1.2e-56; total 42 cells, 5697 s
+  checkpoint written
+stopped at column 6

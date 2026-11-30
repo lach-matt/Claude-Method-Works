@@ -1,0 +1,4 @@
+  prepared (exact re-expansion, derivatives) in 25 s
+    M, minfo = majorant_from(Q, case, i, j, sub, rho)
+  File "/home/user/Claude-Method-Works/research/warp-drive/paper/reader/solver/cert3.py", line 133, in majorant_from
+OverflowError: math range error

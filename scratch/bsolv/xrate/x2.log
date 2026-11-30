@@ -1,0 +1,4 @@
+START config x2.cfg, M = 120, pxi = 10, pv = 12, threads 2
+Q1 column 1/60: 104.9 s, max sweeps 99, worst last update 8.8e-29; total 30 cells, 105 s
+Q1 column 2/60: 106.8 s, max sweeps 96, worst last update 1.0e-28; total 60 cells, 212 s
+Q1 column 3/60: 122.7 s, max sweeps 96, worst last update 8.8e-29; total 90 cells, 334 s

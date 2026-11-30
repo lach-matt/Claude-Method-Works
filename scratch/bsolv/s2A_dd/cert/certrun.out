@@ -1,0 +1,2 @@
+./certrun.sh: line 4: 24955 Killed                  nice -n 3 python3 $S s2A ../tab_30_z.pkl $1 $2 $3 $4 $5 $6 $7 $8 192 4 c30_$1$2.json > c30_$1$2.log 2>&1
+./certrun.sh: line 4: 24954 Killed                  nice -n 3 python3 $S s2A ../tab_30_z.pkl $1 $2 $3 $4 $5 $6 $7 $8 192 4 c30_$1$2.json > c30_$1$2.log 2>&1

@@ -1,0 +1,2 @@
+START config qt.cfg, M = 152, pxi = 22, pv = 35, threads 4
+stopcells reached

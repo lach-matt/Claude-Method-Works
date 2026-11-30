@@ -1,0 +1,3 @@
+killed: 12 cell files, checkpoints: 0
+0
+PASS tR3: killed mid-batch and resumed with 2 threads == uninterrupted

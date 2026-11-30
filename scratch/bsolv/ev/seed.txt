@@ -1,0 +1,27 @@
+kappa 4
+pou_xi 2 -8.01 0.055
+pou_v 2 2 0.0375
+elem 1 1 -9.169 -7.891 0.4145 2.1231
+field 0 0 0 0 0 0
+field 1 0 0 0 0 0
+field 2 0 0 0 0 0
+field 3 0 0 0 0 0
+field 4 0 0 0 0 0
+elem 1 2 -9.169 -7.891 1.8769 3.5855
+field 0 0 0 0 0 0
+field 1 0 0 0 0 0
+field 2 0 0 0 0 0
+field 3 0 0 0 0 0
+field 4 0 0 0 0 0
+elem 2 1 -8.13 -6.842 0.4145 2.1231
+field 0 0 0 0 0 0
+field 1 0 0 0 0 0
+field 2 0 0 0 0 0
+field 3 0 0 0 0 0
+field 4 0 0 0 0 0
+elem 2 2 -8.13 -6.842 1.8769 3.5855
+field 0 0 0 0 0 0
+field 1 0 0 0 0 0
+field 2 0 0 0 0 0
+field 3 0 0 0 0 0
+field 4 0 0 0 0 0

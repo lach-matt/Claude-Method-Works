@@ -1,0 +1,2 @@
+START config t2.cfg, M = 80, pxi = 12, pv = 16, threads 4
+stopcells reached

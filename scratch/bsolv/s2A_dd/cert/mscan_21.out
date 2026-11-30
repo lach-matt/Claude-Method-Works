@@ -1,0 +1,5 @@
+rho (2.0, 1.5, 1.4) M = 1.024e+06
+rho (2.5, 1.6, 1.4) M = 5.031e+11
+rho (2.5, 1.7, 1.5) failed: Re R not bounded below: 1.56841 - 4.46539
+rho (3.0, 1.7, 1.5) failed: interval Newton for the seed did not contract
+rho (2.5, 1.5, 1.35) M = 2.990e+06

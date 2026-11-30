@@ -1,0 +1,28 @@
+04:31:48 min MemAvailable 13639 MB; cert3 RSS  6604 kB
+04:31:53 min MemAvailable 12399 MB; cert3 RSS 1308364 kB
+04:31:58 min MemAvailable 12217 MB; cert3 RSS 1520144 kB
+04:32:03 min MemAvailable 11163 MB; cert3 RSS 2518712 kB
+04:32:08 min MemAvailable 10972 MB; cert3 RSS 2786144 kB
+04:32:13 min MemAvailable 10812 MB; cert3 RSS 2938352 kB
+04:32:18 min MemAvailable 9676 MB; cert3 RSS 4063756 kB
+04:32:23 min MemAvailable 9530 MB; cert3 RSS 4241780 kB
+04:32:28 min MemAvailable 9420 MB; cert3 RSS 4375280 kB
+04:32:33 min MemAvailable 8557 MB; cert3 RSS 5188724 kB
+04:32:38 min MemAvailable 8207 MB; cert3 RSS 5535056 kB
+04:32:43 min MemAvailable 8185 MB; cert3 RSS 5636940 kB
+04:32:48 min MemAvailable 7900 MB; cert3 RSS 5968264 kB
+04:32:53 min MemAvailable 7257 MB; cert3 RSS 6656748 kB
+04:32:58 min MemAvailable 7012 MB; cert3 RSS 6788512 kB
+04:33:03 min MemAvailable 6855 MB; cert3 RSS 6947052 kB
+04:33:08 min MemAvailable 6313 MB; cert3 RSS 7503604 kB
+04:33:13 min MemAvailable 5856 MB; cert3 RSS 7976936 kB
+04:33:18 min MemAvailable 5799 MB; cert3 RSS 7890992 kB
+04:33:23 min MemAvailable 5779 MB; cert3 RSS 7999992 kB
+04:34:03 min MemAvailable 5738 MB; cert3 RSS 8331476 kB
+04:34:08 min MemAvailable 4837 MB; cert3 RSS 9260204 kB
+04:34:13 min MemAvailable 3915 MB; cert3 RSS 10084752 kB
+04:34:18 min MemAvailable 3103 MB; cert3 RSS 10907452 kB
+04:34:23 min MemAvailable 2473 MB; cert3 RSS 11572124 kB
+Sun Nov 29 04:34:23 UTC 2026 KILLED cert3 26096: MemAvailable 2473 MB
+Sun Nov 29 04:46:03 UTC 2026 KILLED 26951: MemAvailable 2154 MB
+Sun Nov 29 04:48:49 UTC 2026 KILLED 27229: MemAvailable 2023 MB

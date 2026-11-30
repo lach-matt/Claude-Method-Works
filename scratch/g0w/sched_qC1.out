@@ -1,0 +1,19 @@
+22:54:31 started 1 6 -2.0 T 3e-05,1e-05,3e-06 G0V_NWD=0.5 G0V_SUF=_w5
+22:54:46 started 2 6 -2.0 T 0.0001,3e-05,1e-05 G0V_NWD=0.5 G0V_SUF=_w5
+22:58:11 started 1 6 -1.1 T 3e-06,1e-06,3e-07 G0V_NWD=0.5 G0V_SUF=_w5
+22:58:26 started 2 6 -1.1 T 1e-05,3e-06,1e-06 G0V_NWD=0.5 G0V_SUF=_w5
+23:04:52 started 1 4 -2.0 T 3e-05,1e-05,3e-06 G0V_NWD=0.5 G0V_SUF=_w5
+23:05:07 started 2 4 -2.0 T 0.0001,3e-05,1e-05 G0V_NWD=0.5 G0V_SUF=_w5
+23:08:03 started 1 4 -1.1 T 3e-06,1e-06,3e-07 G0V_NWD=0.5 G0V_SUF=_w5
+23:08:18 started 2 4 -1.1 T 3e-05,1e-05,3e-06,1e-06 G0V_NWD=0.5 G0V_SUF=_w5
+23:13:53 started 1 6 -2.0 FL 3e-05,1e-05,3e-06 G0V_NWD=0.5 G0V_SUF=_w5
+23:15:29 started 2 6 -2.0 FL 0.0001,3e-05,1e-05 G0V_NWD=0.5 G0V_SUF=_w5
+23:18:14 started 1 6 -1.1 FL 3e-06,1e-06,3e-07 G0V_NWD=0.5 G0V_SUF=_w5
+23:19:49 started 2 6 -1.1 FL 1e-05,3e-06,1e-06 G0V_NWD=0.5 G0V_SUF=_w5
+23:26:25 started 1 4 -2.0 FL 3e-05,1e-05,3e-06 G0V_NWD=0.5 G0V_SUF=_w5
+23:28:00 started 2 4 -2.0 FL 0.0001,3e-05,1e-05 G0V_NWD=0.5 G0V_SUF=_w5
+23:30:36 started 1 4 -1.1 FL 3e-06,1e-06,3e-07 G0V_NWD=0.5 G0V_SUF=_w5
+23:32:01 started 2 4 -1.1 FL 3e-05,1e-05,3e-06,1e-06 G0V_NWD=0.5 G0V_SUF=_w5
+23:37:47 started 1 4 -2.0 Z3z 3e-05,1e-05,3e-06 G0V_NWD=0.5 G0V_SUF=_w5
+23:40:42 started 2 4 -2.0 Z3z 0.0001,3e-05,1e-05 G0V_NWD=0.5 G0V_SUF=_w5
+23:43:06 qC1.txt done

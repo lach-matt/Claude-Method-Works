@@ -1,0 +1,16 @@
+01:10:55 started 1 6 -2.0 p_k3sb 3e-05,1e-05,3e-06 G0V_NWD=0.5 G0V_SUF=_w5
+01:14:30 started 2 6 -2.0 p_k3sb 0.0001,3e-05,1e-05 G0V_NWD=0.5 G0V_SUF=_w5
+01:15:15 started 1 6 -1.1 p_k3sb 3e-06,1e-06,3e-07 G0V_NWD=0.5 G0V_SUF=_w5
+01:18:11 started 2 6 -1.1 p_k3sb 1e-05,3e-06,1e-06 G0V_NWD=0.5 G0V_SUF=_w5
+01:22:16 started 1 6 -2.0 p_capf 3e-05,1e-05,3e-06 G0V_NWD=0.5 G0V_SUF=_w5
+01:25:11 started 2 6 -2.0 p_capf 0.0001,3e-05,1e-05 G0V_NWD=0.5 G0V_SUF=_w5
+01:25:46 started 1 6 -1.1 p_capf 3e-06,1e-06,3e-07 G0V_NWD=0.5 G0V_SUF=_w5
+01:28:42 started 2 6 -1.1 p_capf 1e-05,3e-06,1e-06 G0V_NWD=0.5 G0V_SUF=_w5
+01:32:27 started 1 6 -2.0 p_c1e 3e-05,1e-05,3e-06 G0V_NWD=0.5 G0V_SUF=_w5
+01:35:22 started 2 6 -2.0 p_c1e 0.0001,3e-05,1e-05 G0V_NWD=0.5 G0V_SUF=_w5
+01:36:08 started 1 6 -1.1 p_c1e 3e-06,1e-06,3e-07 G0V_NWD=0.5 G0V_SUF=_w5
+01:39:03 started 2 6 -1.1 p_c1e 1e-05,3e-06,1e-06 G0V_NWD=0.5 G0V_SUF=_w5
+01:42:58 started 1 6 -2.0 p_csh 3e-05,1e-05,3e-06 G0V_NWD=0.5 G0V_SUF=_w5
+01:46:14 started 1 6 -2.0 p_sb 3e-05,1e-05,3e-06 G0V_NWD=0.5 G0V_SUF=_w5
+01:46:39 started 2 6 -2.0 p_sb 0.0001,3e-05,1e-05 G0V_NWD=0.5 G0V_SUF=_w5
+01:50:09 qP6b.txt done

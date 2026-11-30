@@ -1,0 +1,32 @@
+  prepared (exact re-expansion, derivatives) in 30 s
+  majorant M = 1.490e+12 (Re R_seed >= 2.167) in 26 s
+  slabs 0..5 of 141, 203 s
+  slabs 6..11 of 141, 340 s
+  slabs 12..17 of 141, 476 s
+  slabs 18..23 of 141, 614 s
+  slabs 24..29 of 141, 756 s
+  slabs 30..35 of 141, 885 s
+  slabs 36..41 of 141, 1012 s
+  slabs 42..47 of 141, 1138 s
+  slabs 48..53 of 141, 1268 s
+  slabs 54..59 of 141, 1395 s
+  slabs 60..65 of 141, 1525 s
+  slabs 66..71 of 141, 1651 s
+  slabs 72..77 of 141, 1779 s
+  slabs 78..83 of 141, 1912 s
+  slabs 84..89 of 141, 2042 s
+  slabs 90..95 of 141, 2172 s
+  slabs 96..101 of 141, 2300 s
+  slabs 102..107 of 141, 2425 s
+  slabs 108..113 of 141, 2552 s
+  slabs 114..119 of 141, 2678 s
+  slabs 120..125 of 141, 2808 s
+  slabs 126..131 of 141, 2944 s
+  slabs 132..137 of 141, 3084 s
+  slabs 138..140 of 141, 3152 s
+  |alpha| = 0: sup_box max_ab |d^alpha f~_ab| <= 4.558e-35  (interpolant part 4.533e-35)
+  |alpha| = 1: sup_box max_ab |d^alpha f~_ab| <= 6.952e-31  (interpolant part 6.950e-31)
+  |alpha| = 2: sup_box max_ab |d^alpha f~_ab| <= 3.574e-27  (interpolant part 3.567e-27)
+  |alpha| = 3: sup_box max_ab |d^alpha f~_ab| <= 1.116e-23  (interpolant part 1.099e-23)
+  |alpha| = 4: sup_box max_ab |d^alpha f~_ab| <= 2.684e-20  (interpolant part 2.422e-20)
+s1A element (2,2): N = (140, 136, 328), rho = (2.3, 2.4, 1.45), M = 1.490e+12, 6355293 nodes; times {'prepare': 30, 'majorant': 26, 'nodes': 3096, 'bounds': 177}

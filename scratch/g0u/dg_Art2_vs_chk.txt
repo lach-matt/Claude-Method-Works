@@ -1,0 +1,48 @@
+L6 s1 D_A: new mu 1e-05 pair [0.005702164181904148, 0.03] x 0.17 | ref mu 1e-05 pair [0.005702164181904148, 0.03] x 0.17 | same params True
+   at the ref op point (13319, the same point): C1u -0.0751 C1_1 -0.0751 C1_7 -0.0752 C1_49 -0.0752 CSh -0.0410 CSf -0.0484 CP0 -0.0410 entry -0.0751 | ups 0.143 -> 0.143 om 0.666 -> 0.666
+   sup over the points: C1u -0.0752 C1_1 -0.0751 C1_7 -0.0752 C1_49 -0.0752 CSh -0.0451 CSf -0.0522 CP0 -0.0451 entry -0.0752
+   pointwise C1u fall: min -0.0751 med -0.0752 max -0.0752
+   pointwise largest log10 new/ref (containment: <= 0): C1u -7.51e-02 C1_1 -7.51e-02 C1_7 -7.52e-02 C1_49 -7.52e-02 CSh -1.46e-02 CSf -4.83e-02 CP0 -1.46e-02 entry -7.51e-02
+   theta-weighted sups (log10): ref C_P0 19.599 C_1 19.821 entry 20.092 | new 19.558 19.746 20.017
+L6 s2 D_A: new mu 3e-05 pair [0.0019007213939680491, 0.01] x 0.17 | ref mu 3e-05 pair [0.0019007213939680491, 0.01] x 0.17 | same params True
+   at the ref op point (13305, the same point): C1u -0.0748 C1_1 -0.0747 C1_7 -0.0749 C1_49 -0.0751 CSh -0.0282 CSf -0.0413 CP0 -0.0282 entry -0.0748 | ups 0.143 -> 0.143 om 0.662 -> 0.662
+   sup over the points: C1u -0.0748 C1_1 -0.0747 C1_7 -0.0749 C1_49 -0.0751 CSh -0.0282 CSf -0.0413 CP0 -0.0282 entry -0.0748
+   pointwise C1u fall: min -0.0748 med -0.0752 max -0.0752
+   pointwise largest log10 new/ref (containment: <= 0): C1u -7.48e-02 C1_1 -7.47e-02 C1_7 -7.49e-02 C1_49 -7.51e-02 CSh -2.20e-02 CSf -4.13e-02 CP0 -2.20e-02 entry -7.48e-02
+   theta-weighted sups (log10): ref C_P0 16.921 C_1 17.352 entry 17.614 | new 16.893 17.277 17.540
+L6 s1 D*: new mu 1e-06 pair [0.001313529581767888, 0.03] x 0.1 | ref mu 1e-06 pair [0.001313529581767888, 0.03] x 0.1 | same params True
+   at the ref op point (26639, the same point): C1u -0.0752 C1_1 -0.0751 C1_7 -0.0752 C1_49 -0.0752 CSh -0.0529 CSf -0.0600 CP0 -0.0529 entry -0.0752 | ups 0.296 -> 0.296 om 0.987 -> 0.987
+   sup over the points: C1u -0.0751 C1_1 -0.0751 C1_7 -0.0752 C1_49 -0.0752 CSh -0.0660 CSf -0.0660 CP0 -0.0660 entry -0.0751
+   pointwise C1u fall: min -0.0750 med -0.0752 max -0.0754
+   pointwise largest log10 new/ref (containment: <= 0): C1u -7.50e-02 C1_1 -7.49e-02 C1_7 -7.50e-02 C1_49 -7.52e-02 CSh -8.27e-03 CSf -2.29e-02 CP0 -8.27e-03 entry -7.50e-02
+   theta-weighted sups (log10): ref C_P0 27.582 C_1 27.712 entry 28.083 | new 27.529 27.637 28.008
+L6 s2 D*: new mu 3e-06 pair [0.00043784319392262935, 0.01] x 0.14 | ref mu 3e-06 pair [0.00043784319392262935, 0.01] x 0.14 | same params True
+   at the ref op point (26639, the same point): C1u -0.0748 C1_1 -0.0746 C1_7 -0.0748 C1_49 -0.0751 CSh -0.0567 CSf -0.0791 CP0 -0.0567 entry -0.0748 | ups 0.182 -> 0.182 om 1.000 -> 1.000
+   sup over the points: C1u -0.0748 C1_1 -0.0746 C1_7 -0.0748 C1_49 -0.0751 CSh -0.0533 CSf -0.0606 CP0 -0.0533 entry -0.0748
+   pointwise C1u fall: min -0.0748 med -0.0752 max -0.0754
+   pointwise largest log10 new/ref (containment: <= 0): C1u -7.48e-02 C1_1 -7.46e-02 C1_7 -7.48e-02 C1_49 -7.51e-02 CSh -4.63e-02 CSf -6.01e-02 CP0 -4.63e-02 entry -7.48e-02
+   theta-weighted sups (log10): ref C_P0 22.508 C_1 22.956 entry 23.298 | new 22.451 22.881 23.223
+L4 s1 D_A: new mu 3e-06 pair [0.005702164181904148, 0.03] x 0.05 | ref mu 3e-06 pair [0.005702164181904148, 0.03] x 0.05 | same params True
+   at the ref op point (13319, the same point): C1u -0.0751 C1_1 -0.0751 C1_7 -0.0751 CSh -0.0589 CSf -0.0589 CP0 -0.0589 entry -0.0751 | ups 0.081 -> 0.081 om 0.791 -> 0.791
+   sup over the points: C1u -0.0751 C1_1 -0.0751 C1_7 -0.0751 CSh -0.0589 CSf -0.0589 CP0 -0.0589 entry -0.0751
+   pointwise C1u fall: min -0.0751 med -0.0752 max -0.0753
+   pointwise largest log10 new/ref (containment: <= 0): C1u -7.51e-02 C1_1 -7.51e-02 C1_7 -7.51e-02 CSh -3.03e-02 CSf -3.03e-02 CP0 -3.03e-02 entry -7.51e-02
+   theta-weighted sups (log10): ref C_P0 14.114 C_1 14.064 entry 14.312 | new 14.055 13.989 14.237
+L4 s2 D_A: new mu 3e-05 pair [0.0019007213939680491, 0.01] x 0.05 | ref mu 3e-05 pair [0.0019007213939680491, 0.01] x 0.05 | same params True
+   at the ref op point (13305, the same point): C1u -0.0740 C1_1 -0.0738 C1_7 -0.0742 CSh -0.0282 CSf -0.0282 CP0 -0.0282 entry -0.0740 | ups 0.121 -> 0.121 om 0.692 -> 0.692
+   sup over the points: C1u -0.0741 C1_1 -0.0738 C1_7 -0.0742 CSh -0.0282 CSf -0.0282 CP0 -0.0282 entry -0.0741
+   pointwise C1u fall: min -0.0740 med -0.0751 max -0.0770
+   pointwise largest log10 new/ref (containment: <= 0): C1u -7.40e-02 C1_1 -7.38e-02 C1_7 -7.42e-02 CSh -2.20e-02 CSf -2.20e-02 CP0 -2.20e-02 entry -7.40e-02
+   theta-weighted sups (log10): ref C_P0 11.861 C_1 12.077 entry 12.328 | new 11.833 12.003 12.254
+L4 s1 D*: new mu 1e-06 pair [0.001313529581767888, 0.03] x 0.03 | ref mu 1e-06 pair [0.001313529581767888, 0.03] x 0.03 | same params True
+   at the ref op point (26639, the same point): C1u -0.0751 C1_1 -0.0750 C1_7 -0.0751 CSh -0.0529 CSf -0.0529 CP0 -0.0529 entry -0.0751 | ups 0.296 -> 0.296 om 0.987 -> 0.987
+   sup over the points: C1u -0.0750 C1_1 -0.0750 C1_7 -0.0751 CSh -0.0660 CSf -0.0660 CP0 -0.0660 entry -0.0750
+   pointwise C1u fall: min -0.0748 med -0.0752 max -0.0867
+   pointwise largest log10 new/ref (containment: <= 0): C1u -7.48e-02 C1_1 -7.47e-02 C1_7 -7.48e-02 CSh -8.27e-03 CSf -8.27e-03 CP0 -8.27e-03 entry -7.48e-02
+   theta-weighted sups (log10): ref C_P0 19.920 C_1 19.891 entry 20.228 | new 19.867 19.816 20.153
+L4 s2 D*: new mu 3e-06 pair [0.001313529581767888, 0.03] x 0.14 | ref mu 3e-06 pair [0.001313529581767888, 0.03] x 0.14 | same params True
+   at the ref op point (26639, the same point): C1u -0.0748 C1_1 -0.0746 C1_7 -0.0748 CSh -0.0567 CSf -0.0567 CP0 -0.0567 entry -0.0748 | ups 0.182 -> 0.182 om 1.000 -> 1.000
+   sup over the points: C1u -0.0748 C1_1 -0.0746 C1_7 -0.0748 CSh -0.0533 CSf -0.0533 CP0 -0.0533 entry -0.0748
+   pointwise C1u fall: min -0.0748 med -0.0752 max -0.0759
+   pointwise largest log10 new/ref (containment: <= 0): C1u -7.48e-02 C1_1 -7.46e-02 C1_7 -7.48e-02 CSh -4.63e-02 CSf -4.63e-02 CP0 -4.63e-02 entry -7.48e-02
+   theta-weighted sups (log10): ref C_P0 16.536 C_1 16.974 entry 17.311 | new 16.479 16.899 17.236

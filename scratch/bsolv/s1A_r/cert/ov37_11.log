@@ -1,0 +1,3 @@
+s1A element (1,1) strip xi xi [-8.0650, -7.9550] v [0.4999, 1.9625]: max|dF| 1.52e-32; Lambda by order (t, sigma, x): 0: 2.96e-22 1: 6.41e-19 2: 1.14e-15 3: 1.96e-12 (R >= 4.07, 106 s)
+s1A element (1,1) strip v xi [-9.1051, -8.0650] v [1.9625, 2.0375]: max|dF| 8.93e-33; Lambda by order (t, sigma, x): 0: 4.47e-22 1: 6.99e-19 2: 8.86e-16 3: 9.47e-13 (R >= 5.06, 82 s)
+s1A element (1,1) strip corner xi [-8.0650, -7.9550] v [1.9625, 2.0375]: max|dF| 1.30e-32; Lambda by order (t, sigma, x): 0: 4.75e-23 1: 9.03e-20 2: 1.41e-16 3: 1.86e-13 (R >= 4.77, 294 s)

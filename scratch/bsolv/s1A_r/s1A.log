@@ -1,0 +1,103 @@
+START config s1A.cfg, M = 124, pxi = 28, pv = 30, threads 4
+Q1 column 1/30: 3613.2 s, max sweeps 244, worst last update 8.8e-48; total 30 cells, 3613 s
+  checkpoint written
+Q1 column 2/30: 3280.1 s, max sweeps 235, worst last update 6.8e-48; total 60 cells, 6893 s
+  checkpoint written
+Q1 column 3/30: 2735.2 s, max sweeps 255, worst last update 7.9e-48; total 90 cells, 9629 s
+  checkpoint written
+Q1 column 4/30: 1706.2 s, max sweeps 253, worst last update 7.8e-48; total 120 cells, 11335 s
+  checkpoint written
+Q1 column 5/30: 1361.8 s, max sweeps 270, worst last update 9.9e-48; total 150 cells, 12697 s
+  checkpoint written
+Q1 column 6/30: 1618.0 s, max sweeps 272, worst last update 9.8e-48; total 180 cells, 14314 s
+  checkpoint written
+Q1 column 7/30: 2963.3 s, max sweeps 274, worst last update 9.4e-48; total 210 cells, 17278 s
+  checkpoint written
+Q1 column 8/30: 1471.4 s, max sweeps 273, worst last update 9.3e-48; total 240 cells, 18749 s
+  checkpoint written
+Q1 column 9/30: 1578.8 s, max sweeps 293, worst last update 8.3e-48; total 270 cells, 20328 s
+  checkpoint written
+Q1 column 10/30: 2507.0 s, max sweeps 279, worst last update 8.4e-48; total 300 cells, 22835 s
+  checkpoint written
+Q1 column 11/30: 2520.7 s, max sweeps 283, worst last update 8.6e-48; total 330 cells, 25356 s
+  checkpoint written
+Q1 column 12/30: 1448.6 s, max sweeps 295, worst last update 1.9e-48; total 360 cells, 26804 s
+  checkpoint written
+Q1 column 13/30: 2320.4 s, max sweeps 287, worst last update 5.8e-49; total 390 cells, 29125 s
+  checkpoint written
+Q1 column 14/30: 1665.4 s, max sweeps 292, worst last update 8.9e-48; total 420 cells, 30790 s
+  checkpoint written
+Q1 column 15/30: 2472.8 s, max sweeps 298, worst last update 7.4e-48; total 450 cells, 33263 s
+  checkpoint written
+  cell Q1 (15,9): 1 inner growth stop(s), best iterate kept
+Q1 column 16/30: 1406.8 s, max sweeps 300, worst last update 6.5e-48; total 480 cells, 34670 s
+  checkpoint written
+Q1 column 17/30: 2449.7 s, max sweeps 295, worst last update 1.4e-48; total 510 cells, 37119 s
+  checkpoint written
+Q1 column 18/30: 3121.7 s, max sweeps 303, worst last update 3.5e-48; total 540 cells, 40241 s
+  checkpoint written
+Q1 column 19/30: 3054.3 s, max sweeps 305, worst last update 4.9e-48; total 570 cells, 43295 s
+  checkpoint written
+  cell Q1 (19,17): 1 inner growth stop(s), best iterate kept
+Q1 column 20/30: 3227.1 s, max sweeps 307, worst last update 7.0e-48; total 600 cells, 46522 s
+  checkpoint written
+  cell Q1 (20,27): 1 inner growth stop(s), best iterate kept
+Q1 column 21/30: 2374.7 s, max sweeps 318, worst last update 1.9e-48; total 630 cells, 48897 s
+  checkpoint written
+Q1 column 22/30: 2829.3 s, max sweeps 308, worst last update 5.0e-48; total 660 cells, 51726 s
+  checkpoint written
+Q1 column 23/30: 3269.1 s, max sweeps 319, worst last update 4.2e-55; total 690 cells, 54995 s
+  checkpoint written
+Q1 column 24/30: 2696.8 s, max sweeps 335, worst last update 4.1e-56; total 720 cells, 57692 s
+  checkpoint written
+Q1 column 25/30: 1802.4 s, max sweeps 312, worst last update 8.8e-48; total 750 cells, 59495 s
+  checkpoint written
+  cell Q1 (25,13): 1 inner growth stop(s), best iterate kept
+Q1 column 26/30: 2451.3 s, max sweeps 324, worst last update 2.9e-48; total 780 cells, 61946 s
+  checkpoint written
+  cell Q1 (26,12): 1 inner growth stop(s), best iterate kept
+Q1 column 27/30: 3130.4 s, max sweeps 345, worst last update 6.0e-48; total 810 cells, 65076 s
+  checkpoint written
+Q1 column 28/30: 3207.2 s, max sweeps 364, worst last update 2.9e-48; total 840 cells, 68284 s
+  checkpoint written
+Q1 column 29/30: 1871.4 s, max sweeps 389, worst last update 8.4e-48; total 870 cells, 70155 s
+  checkpoint written
+  cell Q1 (29,25): 1 inner growth stop(s), best iterate kept
+Q1 column 30/30: 1779.1 s, max sweeps 329, worst last update 1.4e-55; total 900 cells, 71934 s
+  checkpoint written
+Q2 column 1/1: 1344.1 s, max sweeps 215, worst last update 9.4e-48; total 930 cells, 73278 s
+  checkpoint written
+Q3 column 1/30: 42.4 s, max sweeps 154, worst last update 1.3e-49; total 931 cells, 73321 s
+Q3 column 2/30: 57.8 s, max sweeps 195, worst last update 5.6e-50; total 932 cells, 73378 s
+Q3 column 3/30: 51.6 s, max sweeps 191, worst last update 9.6e-50; total 933 cells, 73430 s
+Q3 column 4/30: 48.7 s, max sweeps 194, worst last update 2.8e-49; total 934 cells, 73479 s
+Q3 column 5/30: 50.1 s, max sweeps 199, worst last update 2.8e-49; total 935 cells, 73529 s
+Q3 column 6/30: 53.3 s, max sweeps 205, worst last update 1.5e-49; total 936 cells, 73582 s
+Q3 column 7/30: 49.4 s, max sweeps 197, worst last update 1.9e-48; total 937 cells, 73631 s
+Q3 column 8/30: 52.1 s, max sweeps 199, worst last update 4.4e-49; total 938 cells, 73684 s
+Q3 column 9/30: 53.6 s, max sweeps 207, worst last update 1.2e-48; total 939 cells, 73737 s
+Q3 column 10/30: 55.5 s, max sweeps 209, worst last update 7.7e-49; total 940 cells, 73793 s
+Q3 column 11/30: 56.4 s, max sweeps 213, worst last update 3.3e-48; total 941 cells, 73849 s
+Q3 column 12/30: 51.3 s, max sweeps 211, worst last update 7.7e-48; total 942 cells, 73900 s
+Q3 column 13/30: 56.2 s, max sweeps 214, worst last update 2.0e-48; total 943 cells, 73957 s
+Q3 column 14/30: 55.6 s, max sweeps 221, worst last update 3.7e-48; total 944 cells, 74012 s
+Q3 column 15/30: 58.9 s, max sweeps 236, worst last update 6.3e-48; total 945 cells, 74071 s
+Q3 column 16/30: 57.9 s, max sweeps 224, worst last update 5.8e-48; total 946 cells, 74129 s
+Q3 column 17/30: 108.4 s, max sweeps 264, worst last update 1.1e-55; total 947 cells, 74237 s
+Q3 column 18/30: 55.5 s, max sweeps 248, worst last update 4.7e-56; total 948 cells, 74293 s
+  checkpoint written
+Q3 column 19/30: 95.3 s, max sweeps 231, worst last update 9.3e-48; total 949 cells, 74388 s
+Q3 column 20/30: 69.8 s, max sweeps 244, worst last update 3.9e-56; total 950 cells, 74458 s
+Q3 column 21/30: 108.6 s, max sweeps 266, worst last update 1.1e-55; total 951 cells, 74567 s
+Q3 column 22/30: 113.0 s, max sweeps 271, worst last update 7.6e-56; total 952 cells, 74680 s
+Q3 column 23/30: 107.9 s, max sweeps 280, worst last update 1.0e-55; total 953 cells, 74788 s
+Q3 column 24/30: 109.3 s, max sweeps 271, worst last update 7.6e-56; total 954 cells, 74897 s
+Q3 column 25/30: 113.4 s, max sweeps 275, worst last update 6.7e-56; total 955 cells, 75010 s
+Q3 column 26/30: 109.1 s, max sweeps 263, worst last update 9.5e-56; total 956 cells, 75119 s
+Q3 column 27/30: 106.6 s, max sweeps 278, worst last update 9.9e-56; total 957 cells, 75226 s
+Q3 column 28/30: 108.0 s, max sweeps 269, worst last update 2.7e-55; total 958 cells, 75334 s
+Q3 column 29/30: 110.6 s, max sweeps 272, worst last update 9.8e-56; total 959 cells, 75445 s
+  checkpoint written
+Q3 column 30/30: 112.1 s, max sweeps 281, worst last update 5.8e-56; total 960 cells, 75557 s
+Q4 column 1/1: 77.0 s, max sweeps 144, worst last update 1.7e-50; total 961 cells, 75634 s
+DONE: 961 cells, 75634 s, mean sweeps 256.6; element nodes filled 64260 of 64260

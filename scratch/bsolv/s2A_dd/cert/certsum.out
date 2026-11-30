@@ -1,0 +1,32 @@
+element (1,1): N = [68, 152, 205], rho = [2.5, 1.5, 1.35], M = 3.93e+05, nodes 2174742, 1023 s
+  |alpha| = 0: own 6.41e-19 (sum|c| 2.88e-19, tail 3.52e-19)  overlap 5.51e-16  B 5.51e-16
+  |alpha| = 1: own 7.84e-15 (sum|c| 3.46e-16, tail 7.49e-15)  overlap 4.56e-13  B 4.64e-13
+  |alpha| = 2: own 1.09e-10 (sum|c| 3.23e-13, tail 1.09e-10)  overlap 3.05e-10  B 4.14e-10
+  |alpha| = 3: own 9.54e-07 (sum|c| 2.34e-10, tail 9.53e-07)  overlap 1.7e-07  B 1.12e-06
+  |alpha| = 4: own 0.00596 (sum|c| 1.38e-07, tail 0.00596)  overlap 8.84e-05  B 0.00605
+  mu = 0.001: max_k mu^(k/2) B_k = 6.05e-09 (at |alpha| = 4); level 0..3 only: 3.55e-11
+  mu = 0.0001: max_k mu^(k/2) B_k = 6.05e-11 (at |alpha| = 4); level 0..3 only: 1.12e-12
+element (1,2): N = [85, 144, 173], rho = [2.0, 1.5, 1.4], M = 7.74e+05, nodes 2169780, 946 s
+  |alpha| = 0: own 2.45e-17 (sum|c| 3.78e-18, tail 2.07e-17)  overlap 9.91e-16  B 1.02e-15
+  |alpha| = 1: own 3.06e-13 (sum|c| 2.27e-15, tail 3.04e-13)  overlap 6.61e-13  B 9.67e-13
+  |alpha| = 2: own 3.16e-09 (sum|c| 1.21e-12, tail 3.16e-09)  overlap 3.79e-10  B 3.54e-09
+  |alpha| = 3: own 1.97e-05 (sum|c| 5.86e-10, tail 1.97e-05)  overlap 1.9e-07  B 1.99e-05
+  |alpha| = 4: own 0.0881 (sum|c| 2.6e-07, tail 0.0881)  overlap 8.41e-05  B 0.0882
+  mu = 0.001: max_k mu^(k/2) B_k = 8.82e-08 (at |alpha| = 4); level 0..3 only: 6.3e-10
+  mu = 0.0001: max_k mu^(k/2) B_k = 8.82e-10 (at |alpha| = 4); level 0..3 only: 1.99e-11
+element (2,1): N = [88, 151, 182], rho = [2.0, 1.5, 1.4], M = 1.02e+06, nodes 2475624, 1077 s
+  |alpha| = 0: own 1.82e-18 (sum|c| 4.9e-20, tail 1.77e-18)  overlap 1.46e-16  B 1.48e-16
+  |alpha| = 1: own 2.16e-14 (sum|c| 8.73e-17, tail 2.15e-14)  overlap 1.49e-13  B 1.7e-13
+  |alpha| = 2: own 2.47e-10 (sum|c| 1.01e-13, tail 2.47e-10)  overlap 1.44e-10  B 3.91e-10
+  |alpha| = 3: own 1.7e-06 (sum|c| 1.02e-10, tail 1.7e-06)  overlap 1.19e-07  B 1.82e-06
+  |alpha| = 4: own 0.00839 (sum|c| 8.63e-08, tail 0.00839)  overlap 8.84e-05  B 0.00848
+  mu = 0.001: max_k mu^(k/2) B_k = 8.48e-09 (at |alpha| = 4); level 0..3 only: 5.76e-11
+  mu = 0.0001: max_k mu^(k/2) B_k = 8.48e-11 (at |alpha| = 4); level 0..3 only: 1.82e-12
+element (2,2): N = [72, 141, 194], rho = [2.5, 1.6, 1.4], M = 2.61e+08, nodes 2021370, 887 s
+  |alpha| = 0: own 3.58e-18 (sum|c| 2.56e-19, tail 3.33e-18)  overlap 9.91e-16  B 9.95e-16
+  |alpha| = 1: own 8.12e-14 (sum|c| 1.77e-16, tail 8.1e-14)  overlap 6.61e-13  B 7.42e-13
+  |alpha| = 2: own 1.05e-09 (sum|c| 9.67e-14, tail 1.05e-09)  overlap 3.79e-10  B 1.43e-09
+  |alpha| = 3: own 8.24e-06 (sum|c| 4.42e-11, tail 8.24e-06)  overlap 1.9e-07  B 8.43e-06
+  |alpha| = 4: own 0.0461 (sum|c| 1.74e-08, tail 0.0461)  overlap 8.41e-05  B 0.0462
+  mu = 0.001: max_k mu^(k/2) B_k = 4.62e-08 (at |alpha| = 4); level 0..3 only: 2.67e-10
+  mu = 0.0001: max_k mu^(k/2) B_k = 4.62e-10 (at |alpha| = 4); level 0..3 only: 8.43e-12

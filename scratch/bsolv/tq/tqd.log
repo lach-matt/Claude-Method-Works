@@ -1,0 +1,3 @@
+START config tqd.cfg, M = 24, pxi = 10, pv = 12, threads 4
+Q1 column 1/30: 81.6 s, max sweeps 46, worst last update 4.1e-31; total 30 cells, 82 s
+stopped at column 1

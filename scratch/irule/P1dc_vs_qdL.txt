@@ -1,0 +1,6 @@
+R: max|difference| 1.33e-49, max|G| 5.74e-08, relative 2.33e-42
+m: max|difference| 6.11e-54, max|G| 2.93e-03, relative 2.08e-51
+n: max|difference| 5.52e-54, max|G| 9.05e-03, relative 6.10e-52
+W: max|difference| 2.47e-51, max|G| 3.30e-06, relative 7.49e-46
+s: max|difference| 1.28e-53, max|G| 1.65e-05, relative 7.77e-49
+largest absolute difference 1.33e-49; values equal: 2025 of 172125

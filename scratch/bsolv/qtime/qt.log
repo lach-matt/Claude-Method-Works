@@ -1,0 +1,3 @@
+START config qt2.cfg, M = 92, pxi = 18, pv = 26, threads 4
+  cell Q1 (0,0): not converged, last update 7.94e-30 after 115 sweeps
+stopcells reached

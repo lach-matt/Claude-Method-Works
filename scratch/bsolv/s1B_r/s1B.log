@@ -1,0 +1,59 @@
+START config s1B.cfg, M = 124, pxi = 28, pv = 30, threads 2
+Q1 column 1/30: 3193.2 s, max sweeps 254, worst last update 6.1e-56; total 30 cells, 3193 s
+  checkpoint written
+Q1 column 2/30: 2653.4 s, max sweeps 255, worst last update 4.1e-56; total 60 cells, 5847 s
+  checkpoint written
+Q1 column 3/30: 2667.9 s, max sweeps 271, worst last update 3.0e-56; total 90 cells, 8515 s
+  checkpoint written
+Q1 column 4/30: 2808.2 s, max sweeps 264, worst last update 3.3e-56; total 120 cells, 11323 s
+  checkpoint written
+Q1 column 5/30: 2721.8 s, max sweeps 268, worst last update 4.1e-56; total 150 cells, 14045 s
+  checkpoint written
+Q1 column 6/30: 2702.7 s, max sweeps 269, worst last update 1.2e-55; total 180 cells, 16747 s
+  checkpoint written
+Q1 column 7/30: 2835.6 s, max sweeps 279, worst last update 6.1e-56; total 210 cells, 19583 s
+  checkpoint written
+Q1 column 8/30: 2835.6 s, max sweeps 277, worst last update 2.7e-56; total 240 cells, 22418 s
+  checkpoint written
+Q1 column 9/30: 2872.1 s, max sweeps 281, worst last update 1.2e-55; total 270 cells, 25291 s
+  checkpoint written
+Q1 column 10/30: 2920.7 s, max sweeps 279, worst last update 5.8e-56; total 300 cells, 28211 s
+  checkpoint written
+Q1 column 11/30: 2882.3 s, max sweeps 287, worst last update 9.6e-56; total 330 cells, 31094 s
+  checkpoint written
+  cell Q1 (11,21): 1 inner growth stop(s), best iterate kept
+Q1 column 12/30: 2948.9 s, max sweeps 289, worst last update 5.3e-56; total 360 cells, 34042 s
+  checkpoint written
+Q1 column 13/30: 2971.2 s, max sweeps 293, worst last update 3.4e-56; total 390 cells, 37014 s
+  checkpoint written
+  cell Q1 (13,24): 1 inner growth stop(s), best iterate kept
+Q1 column 14/30: 3101.4 s, max sweeps 294, worst last update 3.5e-56; total 420 cells, 40115 s
+  checkpoint written
+Q1 column 15/30: 3075.1 s, max sweeps 295, worst last update 7.5e-56; total 450 cells, 43190 s
+  checkpoint written
+  cell Q1 (15,20): 1 inner growth stop(s), best iterate kept
+Q1 column 16/30: 2997.8 s, max sweeps 298, worst last update 6.3e-56; total 480 cells, 46188 s
+  checkpoint written
+Q1 column 17/30: 3055.5 s, max sweeps 302, worst last update 5.0e-56; total 510 cells, 49243 s
+  checkpoint written
+Q1 column 18/30: 4582.7 s, max sweeps 312, worst last update 6.8e-56; total 540 cells, 53826 s
+  checkpoint written
+Q1 column 19/30: 3914.3 s, max sweeps 308, worst last update 4.0e-56; total 570 cells, 57741 s
+  checkpoint written
+  cell Q1 (19,17): 1 inner growth stop(s), best iterate kept
+Q1 column 20/30: 4252.6 s, max sweeps 311, worst last update 5.5e-56; total 600 cells, 61993 s
+  checkpoint written
+  cell Q1 (20,27): 1 inner growth stop(s), best iterate kept
+Q1 column 21/30: 3122.2 s, max sweeps 309, worst last update 5.0e-56; total 630 cells, 65115 s
+  checkpoint written
+Q1 column 22/30: 4681.1 s, max sweeps 308, worst last update 7.9e-56; total 660 cells, 69796 s
+  checkpoint written
+Q1 column 23/30: 4515.6 s, max sweeps 320, worst last update 3.5e-56; total 690 cells, 74312 s
+  checkpoint written
+Q1 column 24/30: 3454.4 s, max sweeps 317, worst last update 4.6e-56; total 720 cells, 77766 s
+  checkpoint written
+Q1 column 25/30: 2889.6 s, max sweeps 338, worst last update 7.7e-56; total 750 cells, 80656 s
+  checkpoint written
+  cell Q1 (25,13): 1 inner growth stop(s), best iterate kept
+Q1 column 26/30: 2972.6 s, max sweeps 318, worst last update 5.3e-56; total 780 cells, 83629 s
+  checkpoint written

@@ -1,0 +1,22 @@
+01:50:16 started 2 4 -2.0 p_cp0 0.0001,3e-05,1e-05 G0V_NWD=0.5 G0V_SUF=_w5
+01:53:02 started 1 4 -2.0 p_k3 3e-05,1e-05,3e-06 G0V_NWD=0.5 G0V_SUF=_w5
+01:53:37 started 2 4 -2.0 p_k3 0.0001,3e-05,1e-05 G0V_NWD=0.5 G0V_SUF=_w5
+01:56:32 started 1 4 -1.1 p_k3 3e-06,1e-06,3e-07 G0V_NWD=0.5 G0V_SUF=_w5
+01:57:07 started 2 4 -1.1 p_k3 1e-05,3e-06,1e-06 G0V_NWD=0.5 G0V_SUF=_w5
+02:02:53 started 1 4 -2.0 p_k3sb 3e-05,1e-05,3e-06 G0V_NWD=0.5 G0V_SUF=_w5
+02:03:28 started 2 4 -2.0 p_k3sb 0.0001,3e-05,1e-05 G0V_NWD=0.5 G0V_SUF=_w5
+02:06:13 started 1 4 -1.1 p_k3sb 3e-06,1e-06,3e-07 G0V_NWD=0.5 G0V_SUF=_w5
+02:06:58 started 2 4 -1.1 p_k3sb 1e-05,3e-06,1e-06 G0V_NWD=0.5 G0V_SUF=_w5
+02:12:34 started 1 4 -2.0 p_capf 3e-05,1e-05,3e-06 G0V_NWD=0.5 G0V_SUF=_w5
+02:13:19 started 2 4 -2.0 p_capf 0.0001,3e-05,1e-05 G0V_NWD=0.5 G0V_SUF=_w5
+02:15:54 started 1 4 -1.1 p_capf 3e-06,1e-06,3e-07 G0V_NWD=0.5 G0V_SUF=_w5
+02:16:39 started 2 4 -1.1 p_capf 1e-05,3e-06,1e-06 G0V_NWD=0.5 G0V_SUF=_w5
+02:21:55 started 1 4 -2.0 p_c1k 3e-05,1e-05,3e-06 G0V_NWD=0.5 G0V_SUF=_w5
+02:22:40 started 2 4 -2.0 p_c1k 0.0001,3e-05,1e-05 G0V_NWD=0.5 G0V_SUF=_w5
+02:25:05 started 1 4 -1.1 p_c1k 3e-06,1e-06,3e-07 G0V_NWD=0.5 G0V_SUF=_w5
+02:26:00 started 2 4 -1.1 p_c1k 1e-05,3e-06,1e-06 G0V_NWD=0.5 G0V_SUF=_w5
+02:31:16 started 1 4 -2.0 p_sf 3e-05,1e-05,3e-06 G0V_NWD=0.5 G0V_SUF=_w5
+02:32:01 started 2 4 -2.0 p_sf 0.0001,3e-05,1e-05 G0V_NWD=0.5 G0V_SUF=_w5
+02:34:26 started 1 4 -1.1 p_ks 3e-06,1e-06,3e-07 G0V_NWD=0.5 G0V_SUF=_w5
+02:35:11 started 2 4 -1.1 p_ks 1e-05,3e-06,1e-06 G0V_NWD=0.5 G0V_SUF=_w5
+02:41:04 qP4r.txt done

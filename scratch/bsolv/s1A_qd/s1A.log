@@ -1,0 +1,26 @@
+START config s1A.cfg, M = 92, pxi = 16, pv = 24, threads 4
+  cell Q1 (0,0): not converged, last update 1.44e-40 after 106 sweeps
+  cell Q1 (0,1): not converged, last update 9.21e-40 after 118 sweeps
+  cell Q1 (0,2): not converged, last update 7.65e-40 after 127 sweeps
+  cell Q1 (0,24): not converged, last update 8.18e-40 after 121 sweeps
+  cell Q1 (0,26): not converged, last update 6.18e-40 after 127 sweeps
+  cell Q1 (0,27): not converged, last update 8.69e-40 after 120 sweeps
+Q1 column 1/30: 825.7 s, max sweeps 163, worst last update 9.2e-40; total 30 cells, 826 s
+  cell Q1 (1,0): not converged, last update 2.11e-40 after 117 sweeps
+  cell Q1 (1,1): not converged, last update 3.30e-40 after 125 sweeps
+  cell Q1 (1,26): not converged, last update 5.59e-40 after 124 sweeps
+Q1 column 2/30: 1578.9 s, max sweeps 160, worst last update 5.6e-40; total 60 cells, 2405 s
+  checkpoint written
+  cell Q1 (2,0): not converged, last update 2.24e-40 after 113 sweeps
+Q1 column 3/30: 1354.6 s, max sweeps 191, worst last update 2.2e-40; total 90 cells, 3759 s
+  checkpoint written
+  cell Q1 (3,0): not converged, last update 1.72e-40 after 114 sweeps
+  cell Q1 (3,1): not converged, last update 9.42e-40 after 130 sweeps
+Q1 column 4/30: 907.8 s, max sweeps 202, worst last update 9.4e-40; total 120 cells, 4667 s
+  cell Q1 (4,0): not converged, last update 3.96e-40 after 117 sweeps
+  cell Q1 (4,1): not converged, last update 8.32e-40 after 164 sweeps
+Q1 column 5/30: 1494.7 s, max sweeps 173, worst last update 8.3e-40; total 150 cells, 6162 s
+  checkpoint written
+  cell Q1 (5,0): not converged, last update 5.08e-40 after 116 sweeps
+  cell Q1 (5,25): 1 inner growth stop(s), best iterate kept
+Q1 column 6/30: 1083.7 s, max sweeps 201, worst last update 5.1e-40; total 180 cells, 7245 s

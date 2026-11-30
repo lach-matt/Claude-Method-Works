@@ -1,0 +1,5 @@
+field R: max |rule - reference| = 9.124e-47 at (a, b, k, G, rel) = (26, 39, 184, -1.0461321877004334e-07, 8.721239628225731e-40)  [4 s]
+field m: max |rule - reference| = 3.162e-51 at (a, b, k, G, rel) = (26, 39, 138, 0.018834140034354564, 1.6789365884317275e-49)  [4 s]
+field n: max |rule - reference| = 8.526e-51 at (a, b, k, G, rel) = (26, 39, 0, 0.01122804441151271, 7.593690987961534e-49)  [3 s]
+field W: max |rule - reference| = 1.504e-48 at (a, b, k, G, rel) = (26, 39, 184, -4.020491857505539e-06, 3.740542191392169e-43)  [3 s]
+field s: max |rule - reference| = 5.070e-51 at (a, b, k, G, rel) = (26, 39, 92, 1.1527996979671427e-05, 4.398085520669946e-46)  [3 s]

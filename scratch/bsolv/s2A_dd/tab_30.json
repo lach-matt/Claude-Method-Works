@@ -1,0 +1,375 @@
+{
+ "case": "s2A",
+ "quanta": [
+  "element",
+  30,
+  30,
+  30,
+  30
+ ],
+ "entries": 1747576,
+ "lines": 152593,
+ "pages79": 1931.5569620253164,
+ "blocks": [
+  {
+   "el": [
+    1,
+    1
+   ],
+   "field": "R",
+   "p": 30,
+   "rows": 1319,
+   "entries": 74012,
+   "nonzero": 70352,
+   "digits": 455594,
+   "degrees": [
+    33,
+    62,
+    80
+   ],
+   "lines": 6319
+  },
+  {
+   "el": [
+    1,
+    1
+   ],
+   "field": "m",
+   "p": 30,
+   "rows": 1407,
+   "entries": 87570,
+   "nonzero": 83201,
+   "digits": 551979,
+   "degrees": [
+    36,
+    62,
+    80
+   ],
+   "lines": 7546
+  },
+  {
+   "el": [
+    1,
+    1
+   ],
+   "field": "n",
+   "p": 30,
+   "rows": 1423,
+   "entries": 89854,
+   "nonzero": 85229,
+   "digits": 576167,
+   "degrees": [
+    36,
+    62,
+    80
+   ],
+   "lines": 7827
+  },
+  {
+   "el": [
+    1,
+    1
+   ],
+   "field": "W",
+   "p": 30,
+   "rows": 1353,
+   "entries": 85542,
+   "nonzero": 80434,
+   "digits": 536326,
+   "degrees": [
+    35,
+    60,
+    80
+   ],
+   "lines": 7320
+  },
+  {
+   "el": [
+    1,
+    1
+   ],
+   "field": "s",
+   "p": 30,
+   "rows": 1303,
+   "entries": 73779,
+   "nonzero": 70603,
+   "digits": 457530,
+   "degrees": [
+    33,
+    61,
+    80
+   ],
+   "lines": 6309
+  },
+  {
+   "el": [
+    1,
+    2
+   ],
+   "field": "R",
+   "p": 30,
+   "rows": 1393,
+   "entries": 71110,
+   "nonzero": 65869,
+   "digits": 429798,
+   "degrees": [
+    41,
+    59,
+    80
+   ],
+   "lines": 6059
+  },
+  {
+   "el": [
+    1,
+    2
+   ],
+   "field": "m",
+   "p": 30,
+   "rows": 1485,
+   "entries": 76862,
+   "nonzero": 74311,
+   "digits": 492321,
+   "degrees": [
+    45,
+    58,
+    80
+   ],
+   "lines": 6810
+  },
+  {
+   "el": [
+    1,
+    2
+   ],
+   "field": "n",
+   "p": 30,
+   "rows": 1483,
+   "entries": 76216,
+   "nonzero": 73416,
+   "digits": 489716,
+   "degrees": [
+    45,
+    59,
+    80
+   ],
+   "lines": 6761
+  },
+  {
+   "el": [
+    1,
+    2
+   ],
+   "field": "W",
+   "p": 30,
+   "rows": 1396,
+   "entries": 73759,
+   "nonzero": 68358,
+   "digits": 447749,
+   "degrees": [
+    43,
+    57,
+    80
+   ],
+   "lines": 6274
+  },
+  {
+   "el": [
+    1,
+    2
+   ],
+   "field": "s",
+   "p": 30,
+   "rows": 1344,
+   "entries": 65902,
+   "nonzero": 62717,
+   "digits": 403467,
+   "degrees": [
+    40,
+    57,
+    80
+   ],
+   "lines": 5670
+  },
+  {
+   "el": [
+    2,
+    1
+   ],
+   "field": "R",
+   "p": 30,
+   "rows": 1507,
+   "entries": 102261,
+   "nonzero": 93637,
+   "digits": 622832,
+   "degrees": [
+    32,
+    68,
+    80
+   ],
+   "lines": 8483
+  },
+  {
+   "el": [
+    2,
+    1
+   ],
+   "field": "m",
+   "p": 30,
+   "rows": 2009,
+   "entries": 141984,
+   "nonzero": 140843,
+   "digits": 939649,
+   "degrees": [
+    36,
+    85,
+    80
+   ],
+   "lines": 12424
+  },
+  {
+   "el": [
+    2,
+    1
+   ],
+   "field": "n",
+   "p": 30,
+   "rows": 2006,
+   "entries": 141614,
+   "nonzero": 138849,
+   "digits": 957865,
+   "degrees": [
+    37,
+    84,
+    80
+   ],
+   "lines": 12688
+  },
+  {
+   "el": [
+    2,
+    1
+   ],
+   "field": "W",
+   "p": 30,
+   "rows": 1745,
+   "entries": 124887,
+   "nonzero": 111137,
+   "digits": 799622,
+   "degrees": [
+    34,
+    76,
+    80
+   ],
+   "lines": 10771
+  },
+  {
+   "el": [
+    2,
+    1
+   ],
+   "field": "s",
+   "p": 30,
+   "rows": 1644,
+   "entries": 115587,
+   "nonzero": 106646,
+   "digits": 727657,
+   "degrees": [
+    33,
+    74,
+    80
+   ],
+   "lines": 9798
+  },
+  {
+   "el": [
+    2,
+    2
+   ],
+   "field": "R",
+   "p": 30,
+   "rows": 1397,
+   "entries": 61956,
+   "nonzero": 60243,
+   "digits": 398901,
+   "degrees": [
+    36,
+    63,
+    69
+   ],
+   "lines": 5571
+  },
+  {
+   "el": [
+    2,
+    2
+   ],
+   "field": "m",
+   "p": 30,
+   "rows": 1619,
+   "entries": 73405,
+   "nonzero": 72620,
+   "digits": 490640,
+   "degrees": [
+    41,
+    64,
+    76
+   ],
+   "lines": 6779
+  },
+  {
+   "el": [
+    2,
+    2
+   ],
+   "field": "n",
+   "p": 30,
+   "rows": 1638,
+   "entries": 74345,
+   "nonzero": 73636,
+   "digits": 494989,
+   "degrees": [
+    41,
+    63,
+    72
+   ],
+   "lines": 6838
+  },
+  {
+   "el": [
+    2,
+    2
+   ],
+   "field": "W",
+   "p": 30,
+   "rows": 1430,
+   "entries": 68754,
+   "nonzero": 67040,
+   "digits": 445831,
+   "degrees": [
+    37,
+    64,
+    71
+   ],
+   "lines": 6172
+  },
+  {
+   "el": [
+    2,
+    2
+   ],
+   "field": "s",
+   "p": 30,
+   "rows": 1472,
+   "entries": 68177,
+   "nonzero": 66860,
+   "digits": 444731,
+   "degrees": [
+    37,
+    64,
+    74
+   ],
+   "lines": 6174
+  }
+ ]
+}

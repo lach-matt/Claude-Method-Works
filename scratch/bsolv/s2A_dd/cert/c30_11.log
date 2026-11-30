@@ -1,0 +1,20 @@
+  prepared (exact re-expansion, derivatives) in 4 s
+  majorant M = 3.927e+05 (Re R_seed >= 3.095) in 6 s
+  slabs 0..5 of 69, 80 s
+  slabs 6..11 of 69, 153 s
+  slabs 12..17 of 69, 227 s
+  slabs 18..23 of 69, 305 s
+  slabs 24..29 of 69, 399 s
+  slabs 30..35 of 69, 502 s
+  slabs 36..41 of 69, 602 s
+  slabs 42..47 of 69, 685 s
+  slabs 48..53 of 69, 765 s
+  slabs 54..59 of 69, 845 s
+  slabs 60..65 of 69, 925 s
+  slabs 66..68 of 69, 968 s
+  |alpha| = 0: sup_box max_ab |d^alpha f~_ab| <= 6.405e-19  (interpolant part 2.882e-19)
+  |alpha| = 1: sup_box max_ab |d^alpha f~_ab| <= 7.839e-15  (interpolant part 3.461e-16)
+  |alpha| = 2: sup_box max_ab |d^alpha f~_ab| <= 1.094e-10  (interpolant part 3.231e-13)
+  |alpha| = 3: sup_box max_ab |d^alpha f~_ab| <= 9.537e-07  (interpolant part 2.337e-10)
+  |alpha| = 4: sup_box max_ab |d^alpha f~_ab| <= 5.962e-03  (interpolant part 1.378e-07)
+s2A element (1,1): N = (68, 152, 205), rho = (2.5, 1.5, 1.35), M = 3.927e+05, 2174742 nodes; times {'prepare': 4, 'majorant': 6, 'nodes': 957, 'bounds': 56}

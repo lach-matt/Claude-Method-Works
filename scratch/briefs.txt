@@ -1,0 +1,1156 @@
+## R-P-APPC2: read Appendix C (rule)
+You are the independent line-by-line reader of one proof file of a mathematics paper: the reader's edition of "Five-Dimensional Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes". The working tree is /home/user/Claude-Method-Works/research/warp-drive/paper/reader, on branch ccr-af9edcf6-9a60sz, at HEAD 1789660d.
+
+**Rules.**
+- Do not commit, and edit no repository file.
+- Do not read method/, drive/, extracted/ or recovered/.
+- Never run plain `assemble.py`; use `--check` only.
+- Run any computation under `nice -n 19` on one core. Kill only your own processes, by exact PID. Another agent's long run (PID 11454) and another agent's implementation work must not be touched.
+
+**The file.** proofs/P-APPC2.md (md5 17ddd6468c288a0af34a64bac0e52ab7, 1,412 lines). It is Appendix C of the paper, "The certified approximant", rewritten so that the approximant of each seed is defined by an exactly specified rule instead of printed coefficient tables (the author's decision, notes/DECISIONS.md, 2026-11-27).
+- **The rule:** defect correction, with outer residuals in 320-bit fixed point (floor rounding, exact dot products rounded once) and inner sweeps in binary64 (round to nearest, ties to even, fixed summation order). It runs on the cell discretisation of a characteristic solver, with Zeno segments and hand-off states.
+- **The output:** z = ⌊10^p C + ½⌋, fixed in the paper by its SHA-256 digest, block sums and spot values.
+- **What it replaces:** the earlier draft is proofs/P-APPC.md. The writer's summary is notes/reports/P-APPC2.md, and the design brief is notes/reports/S-RULE.md.
+
+The certificate in the paper is a theorem about the rule's exact output, so **the text must determine that output uniquely, bit for bit.** Any two correct implementations of the text must agree on every integer. This is the first thing to check, everywhere.
+
+**Check, line by line:**
+1. **Uniqueness of the definition.** For every operation, decide whether its result is determined uniquely:
+   - rounding, operation order, tie rules;
+   - node definitions and endpoint handling;
+   - which values feed which step;
+   - the fixed iteration counts and the stopping rule, which must not depend on data in a way that changes the output;
+   - the segment boundaries and the resampling between segments;
+   - the canonical text form and the digest.
+
+   List every ambiguity, with an exact replacement text.
+2. **The binary64 part as mathematics.** Is binary64 arithmetic defined completely enough to be implementation-independent: rounding, overflow and underflow, subnormals, signed zero, the order of every sum? Are the inner sweeps' results only ever used through a fixed-point outer step, so that the certificate is unaffected?
+3. **The right-hand side (eq:appc-rhs, 236 definitions).** Check it against the solver's generated program, solver/rhs_gen.h (with solver/gen.py), definition by definition, as far as you can mechanically. A script that parses both and compares them symbol by symbol is the right tool. Then check against the evolution system of eq:appc-regular as far as feasible, noting the pending remark appc-evolution-identity.
+4. **The elementary functions and constants:** exp, log, sin, cos, π, sinh, cosh, √ and ĉ(j, n).
+   - Check that each algorithm is fully specified and well defined, with error bounds that hold if the text states any.
+   - Check the case-independent spot values the text prints (π̂, L̂₂, ξ̂₀, â, λ̂, exp 1, log 3, sin 1, R_s(ξ̂₀, ½) = 10.24756039016…) by implementing those algorithms yourself in Python with exact integers.
+5. **The certification sections.** "The rule gives" in place of "the tables give". The inner-nine-tenths condition relaxed at u = −10 and v = ½. Check that every proposition still holds as stated: the element bound, the overlap and the certificate.
+6. **Layouts, elements and the partition of unity.** Check the new layout-B boxes, including "about one twentieth" and the 5.1 % extension, and the element-node ownership rule.
+7. **Every claim stated as proved is proved, and nothing is claimed beyond it.** Pending markers (13) are allowed for values still to be computed; check that each is labelled honestly.
+
+**Paper rules.**
+- Lines ≤ 121 characters.
+- Labels lowercase.
+- No wrapped line starting with "+ ", "- ", "* ", "> ", "#", "=" or "|".
+- No file or program names and no code in the chapter text. Mathematical definitions of algorithms are fine.
+
+**Mechanical checks.** Build a scratch tree from `git archive 1789660d` under /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/reader/rpappc2/, with the appendix placed as its Placement section says, and run:
+- lint.py --chapters (the 13 pending markers are expected);
+- assemble.py --check;
+- the in-memory check `python3 -c "import sys; sys.path.insert(0,'.'); import assemble as a, lint; n,l,p1=a.number(a.load()); f,c,o,p2=a.resolve(n,l); print(p1+p2, lint.report('PAPER.md', lint.scan_text('PAPER.md','\n'.join(f),assembled=True)))"`;
+- the crosswalk rows.
+
+**Output.**
+- Write the review to /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/reader/reviews/R-P-APPC2.md.
+- Classify findings as Major (the output not uniquely determined, or a false claim), minor, or nit, and end with exactly "Verdict: CONFIRMED" or "Verdict: NOT CONFIRMED".
+- With findings, write a tested fixed copy at /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/reader/rpappc2/P-APPC2.fixed.md, with every replacement applied.
+- Your final message: a short report.
+
+=========
+
+## P-GRD9: l2 recovery over the words
+You are the writer of one new proof file for a mathematics paper: the reader's edition of "Five-Dimensional Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes". The working tree is /home/user/Claude-Method-Works/research/warp-drive/paper/reader, on branch ccr-af9edcf6-9a60sz, at HEAD fa3fa0f0.
+
+**Rules.**
+- Do not commit. Draft in your scratchpad, /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/reader/pgrd9/, and copy the finished, checked file to proofs/P-GRD9.md once. A commit hook snapshots any file written in the repository.
+- Do not read method/, drive/, extracted/ or recovered/.
+- Never run plain `assemble.py`; use `--check` only.
+- Kill only your own processes, by exact PID.
+
+**Background.** Chapter 87 (chapters/87-ten-l5.md) proves a continuation theorem whose closing condition needs explicit constants. Its a priori estimates are:
+- sec:tl5-hf at level 6 (line 3596) and sec:tl5-hf4 at level 4 (line 4614);
+- eight rounds of sharpened constants beside them, each a section proved and merged after an independent reader and a confirming reader:
+  - sec:tl5-hfg (5010);
+  - -hfs (5426);
+  - -hft (5761: intrinsic Sobolev constants, smallness options (a) and (b));
+  - -hfq (5980: level-4 coefficients counted exactly, the θ-family);
+  - -hfv (6143: ϑ₁, ϑ₂ and η);
+  - -hfw (6257: the ϱ coefficient by 8𝔰₁^v);
+  - -hfx (6299: C₁^x, the first-derivative terms counted once over the words, C₁^x = min(C₁^♮, new));
+  - -hfy (6346: the absorptions with k₃𝔰 ≤ 𝔵 := 𝔰₁^v sup k₃ ≤ 1/4, replacing 2(k₁+1) by (k₁+2𝔵)/(1−𝔵), 2k₂ by k₂/(1−𝔵), and the outer factor 2 by 1/(1−𝔵)).
+
+Read these sections; sec:tl5-hfs through sec:tl5-hfy are where the constants you will touch are defined. The reviews of the last rounds are in notes/reviews/ (R-P-GRD7.md, C-P-GRD7.md, R-P-GRD8.md, C-P-GRD8.md); read them for the conventions and the pitfalls the readers caught.
+
+**Why this matters.** The certified approximant is computed by an exactly specified rule whose cost grows like the 4.5th power of the number of decades it must reach. Each decade gained in the closing condition saves about 7 % of a computation of over a thousand core-hours. The evaluation G0k (notes/reports/G0k.md, at fa3fa0f0) measured round 8:
+- **The targets.** At level 4, max min(f, ϱ) is 10^−28.5 (seed 1 D_A), −26.9 (seed 2 D_A), −35.3 (seed 1 D*) and −32.1 (seed 2 D*). f binds everywhere, through the closing condition and 𝔰_\*, and 𝔵 is 0.07–0.15 at the optima.
+- **Where f comes from.** It moves 1:1 with C₁^x, which enters both binding conditions: S_F through 𝔎, and the A-term of 𝔰_\* through C_P^v, whose 𝔨_rec ∝ C₁. C₁ still sits about 2.6 decades above C_S.
+- **The anatomy of C₁^x at its supremum.** The recovery (k₁) part is the whole bracket: √43 (the count of rotation words kept with k₁) is 0.82 decades, k₁^μ + 1 is about 0.8, and √𝔨₂ is 1.3–1.4 (1/z̲ is about 75 % of its numerator, 1/κ′ the rest). The rank-3 Sobolev constant is 0.3.
+
+**Your targets, in order of worth (G0k's ranking):**
+1. **The ℓ² recovery over the words (+0.73–0.78).**
+   - In C₁^x the term √43(k₁^μ + 2𝔵)/(1 − 𝔵) arises because each second derivative D̂²Ψ_(JB) is bounded only through its own maximum, by the recovery bound with the whole energy 𝒥 on the right, and summing over the 43 words then gives √43 times the maximum.
+   - The readers observed:
+     - (R-P-GRD7, point 2) the *leading* recovery term counts once, because the words ZJB are distinct;
+     - (P-GRD8 writer) after round 8 the nonlinear terms carry 𝔵 per word, so they can be summed;
+     - what is still missing is an ℓ² bound on the 𝔄 couplings counted over the words, for example a Schur bound: the largest row sum times the largest column sum, under the square root.
+   - G0k priced this as C₁^x's term becoming (k₁ + 2√43𝔵)/(1 − 𝔵), assuming the couplings' Schur norm equals their row norm, which may be optimistic.
+   - Prove what can be proved, with the coupling family's ℓ² operator norm bounded explicitly, and say exactly what it gives. Note C-P-GRD8's remark that "could be summed" needs more than 𝔵 ≤ 1/4, since √43/4 > 1. Handle that honestly, for example by keeping the per-word bound for the part where summing does not pay.
+2. **The recovery constant k₁^μ itself (about +0.8).** Find what sets it at the supremum (its definition is in the sections above) and whether it can be sharpened.
+3. **The optimised split (+0.15).**
+   - In C₁, use (x + y)² ≤ (1 + δ)x² + (1 + 1/δ)y² with δ free, instead of 2x² + 2y².
+   - G0k found δ = 0.01 gives C₁ ÷ √2 at the cost of C_(1,ϱ) × 7.1, which ϱ can pay at level 4.
+   - State δ as a free parameter of the theorem, with C₁ and C_(1,ϱ) as functions of it.
+4. **If they fall out:** the word count 7² in 𝔤_(𝒥,s) and 𝔠^♮₄(μ) against 9·2⁴ (up to +0.55–0.6 on D_A, capped by the 𝔰_\* slack).
+
+**Standard.**
+- Proved in full; every constant explicit; nothing claimed beyond what is proved.
+- Every earlier closing condition stays valid. Where a new constant could exceed the old one, use the minimum of the two, the device the readers accepted in rounds 5 and 7.
+- The new section goes beside sec:tl5-hfy, as sec:tl5-hfz or similar, and its theorem states the closing condition with the new constants.
+
+**Paper rules for chapter text.**
+- Lines ≤ 121 characters.
+- Labels lowercase ({#kind:key} to define, [[kind:key]] to cite).
+- No wrapped line starting with "+ ", "- ", "* ", "> ", "#", "=" or "|".
+- No file or program names, no code, no AI language.
+
+**File format.** Follow a recent file as the template: `git show bcf07954:research/warp-drive/paper/reader/proofs/P-GRD8.md`.
+- The chapter text first.
+- Then "### Placement":
+  1. insert after the last line of rem:tl5-hfy-what;
+  2. append one pointer sentence to that remark's last sentence, quoting the old text exactly from chapter 87 at HEAD.
+- Then a "Comparison" section giving every new factor as a formula, for the evaluation.
+- Then "### Crosswalk rows" (4 fields, tab-separated, indented 4 spaces, `paper/reader/proofs/P-GRD9.md@PENDING:<line>`).
+
+**Checks.** In a scratch tree from `git archive HEAD` with your placement applied, run:
+- `python3 lint.py --chapters` (0 hits);
+- `python3 assemble.py --check` (0 problems);
+- `python3 -c "import sys; sys.path.insert(0,'.'); import assemble as a, lint; n,l,p1=a.number(a.load()); f,c,o,p2=a.resolve(n,l); print(p1+p2, lint.report('PAPER.md', lint.scan_text('PAPER.md','\n'.join(f),assembled=True)))"`, which must print `[] 0`.
+
+**Output.** proofs/P-GRD9.md, and a report at /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/reader/reports/P-GRD9.md. Your final message: what is proved, the new constants and closing condition, what is not done and why, the checks, and the md5 and line count.
+
+=========
+
+## P-GRD13: C_P^v factors and rho count
+You are the writer of one new proof file for a mathematics paper: the reader's edition of "Five-Dimensional Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes". The working tree is /home/user/Claude-Method-Works/research/warp-drive/paper/reader, on branch ccr-af9edcf6-9a60sz, at HEAD 16fb423f.
+
+**Rules.**
+- Do not commit.
+- Draft in /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/reader/pgrd13/. Copy the finished, checked file to proofs/P-GRD13.md once; a commit hook snapshots any repository file.
+- Do not read method/, drive/, extracted/ or recovered/.
+- Never run plain `assemble.py` (only `--check`).
+- Kill only your own processes, by exact PID.
+
+**Background.**
+- Chapter 87 (chapters/87-ten-l5.md, 7,265 lines) proves a continuation theorem whose closing condition needs explicit constants. Its level-6 and level-4 a priori estimates (sec:tl5-hf, sec:tl5-hf4) have been sharpened in twelve merged rounds. Each is a section beside the others, proved, then passed by an independent reader and a confirming reader:
+  - sec:tl5-hfg, -hfs, -hft (intrinsic Sobolev constants; smallness options (a) and (b));
+  - -hfq (level-4 coefficients; the θ family);
+  - -hfv (ϑ₁, ϑ₂, η);
+  - -hfw (the ϱ coefficient by 8𝔰₁^v);
+  - -hfx (C₁ counted over the words);
+  - -hfy (absorptions with 𝔵);
+  - -hfz (the recovery with 𝔨_♯ → √5; the 43 words by a Schur bound; Minkowski splits);
+  - -hfp (the short-word weights 𝔶; the seven fields as one family; the sharp leaf constant);
+  - -hfu (S_M with the weights and the word families);
+  - -hfd, Section 57.27, the last (one leaf constant C_(E,0)(𝔶) for every rank; the D̂Ψ·D̂Ψ products summed over the words).
+- Read sec:tl5-hfz through sec:tl5-hfd, where the constants you will touch are defined, and follow their citations back as needed. The reviews of the last rounds (notes/reviews/R-P-GRD10–12.md and C-P-GRD12.md) show the conventions and the pitfalls the readers caught.
+- **Read first:** the handoff notes from the previous writer, notes/reports/P-GRD13-handoff.md. Its scratch tools are in /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/reader/pgrd12/tools/ (wrap.py, pad.py, merge.py, check.sh, numcheck.py, build.py). Copy and adapt them, and re-extract the scratch tree from the new HEAD.
+
+**Why it matters.** The certified approximant is computed by an exactly specified rule whose cost grows like the 4.5th power of the decades it must reach. Each decade saves about 7 % of a computation of hundreds of core-hours.
+
+The latest evaluation, G0o (notes/reports/G0o.md), at level 4:
+- **The targets** max min(f, ϱ) are 10^−23.46 (seed 1 D_A), −22.19 (seed 2 D_A), −30.60 (seed 1 D*) and −27.61 (seed 2 D*).
+- **What binds:** 𝔰_\* binds in all four cases; its A-term carries C_P^v, which 𝔨_rec^p leads.
+- **The rate:** C_P^v leads 2C_S by 1.29–1.55 decades, and its levers transfer 1:1 (C₁ ÷ 2 gives +0.30) until C_S leads.
+- **ϱ** sits 0.03–0.11 above f at level 4. At level 6 ϱ binds, and its coefficient is the first lever there (× 0.1 gives +0.85–1.0).
+
+**Targets, in order:**
+1. **The remaining factors of C₁ and 𝔨_rec^p.** k₁^D ≈ √5 is sharp in the present argument. Per the handoff, look at:
+   - the 2|∂_γ|² and 1 + 2r²|D̂∂_γ|² terms, which come from (x + y)² ≤ 2x² + 2y² in the transport step along the curves. Could they take a Minkowski or weighted split, as sec:tl5-hfz did for C₁?
+   - 𝔨₂ from the coercive inequality. The 1/z̲ split was worth nothing at the supremum, so do not redo it.
+   - the face weights 𝔴₀ and 𝔳₀, which depend on a per-face choice of h₀. Check whether the evaluation already optimises them before claiming a lever.
+
+   The √7 on 𝔞_𝔄(Γ) is worth at most 0.03, so skip it.
+2. **The ϱ coefficient, a possibly cheap lead from the handoff.** The D̂Ψ·D̂Ψ monomials of lem:tl5-hfd-words have no ϱ part. So the count in 𝔤_ϱ might use 𝔠^♮ − 𝔠^D in place of 𝔠^♮: at Λ = 0 that is 15 against 1295 at n = 4. It would act at level 6, where ϱ binds, and slightly at level 4. **Verify it before relying on it.**
+3. **Word sums for the other monomials** (an upper bound of +0.21 at seed 2 D_A and +0.34 at seed 2 D*). Do this only if the family costs (𝔩(𝔙_k) ≤ 7^(k/2)𝔨_A, and (Σ_Z 𝔷_Z²)^½ ≤ √7𝔷) can be kept below the gain.
+
+**Standard.**
+- Proved in full, every constant explicit, nothing claimed beyond what is proved.
+- Every earlier closing condition stays valid. Where a new constant could exceed the old one, use the minimum.
+- The new section goes beside sec:tl5-hfd, with its theorem stating the closing condition with the new constants.
+
+**Paper rules for chapter text.**
+- Lines ≤ 121 characters.
+- Labels lowercase ({#kind:key} defines, [[kind:key]] cites).
+- No wrapped line starting with "+ ", "- ", "* ", "> ", "#", "=" or "|".
+- No file or program names, no code, no AI language.
+
+**File format.** Use a recent file as the template: `git show bb003245:research/warp-drive/paper/reader/proofs/P-GRD12.md`.
+- The chapter text first.
+- Then "### Placement": (1) insert after the last line of rem:tl5-hfd-what; (2) add one pointer line after that remark's last line, quoting the old text exactly from chapter 87 at HEAD.
+- Then a "Comparison" section with every factor as a formula.
+- Then "### Crosswalk rows": 4 tab-separated fields, indented 4 spaces, `paper/reader/proofs/P-GRD13.md@PENDING:<line>`. No "points to" notes on existing rows.
+
+**Checks.** In a scratch tree from `git archive HEAD` with the placement applied:
+- `python3 lint.py --chapters` must give 0 hits;
+- `python3 assemble.py --check` must give 0 problems;
+- the in-memory check `python3 -c "import sys; sys.path.insert(0,'.'); import assemble as a, lint; n,l,p1=a.number(a.load()); f,c,o,p2=a.resolve(n,l); print(p1+p2, lint.report('PAPER.md', lint.scan_text('PAPER.md','\n'.join(f),assembled=True)))"` must print `[] 0`.
+
+**Output.** proofs/P-GRD13.md, and a report at /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/reader/reports/P-GRD13.md. Your final message should cover:
+- what is proved;
+- the new constants and the closing condition;
+- what is not done, and why;
+- the checks;
+- the file's md5 and line count.
+
+=========
+
+## P-GRD15: draft the fifteenth sharpening
+You are the writer of P-GRD15. It is the fifteenth sharpening of the constants of the continuation theorem, in chapter 87 of the reader's edition of a mathematics paper: "Five-Dimensional Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes". You take over from the writer of rounds 13 and 14, whose context ran out before drafting.
+
+**Read first.**
+- research/warp-drive/paper/reader/notes/reports/P-GRD15-handoff.md (committed at bea115c4). This is the plan. It covers placement, the tools to reuse, the conventions the last three readers enforced, the three levers with their exact sites, and the checks still open.
+- research/warp-drive/paper/reader/notes/reports/G0p.md: the measurement the plan rests on, §G0p.1 and §G0p.3.
+- notes/reports/P-GRD14.md and notes/reviews/R-P-GRD14.md: the previous round's report and its reader.
+- chapters/87-ten-l5.md, from sec:tl5-hfp onward, as needed. The previous round is sec:tl5-hfc, 87:7507–7642. Do not read the whole chapter at once; it has 7,643 lines.
+
+The working directory is research/warp-drive/paper/reader/. The repository is at HEAD bea115c4 on branch ccr-af9edcf6-9a60sz.
+
+**Goal.** Write proofs/P-GRD15.md: one new section, placed after rem:tl5-hfc-what, with a pointer line appended to that remark as the handoff note gives it. In it, prove in full, with explicit constants, sharper statements for as many of these three levers as hold up:
+
+1. **Lever 4 first, the level-6 ϱ term into 𝔯** (handoff §"Lever 4").
+   - Before relying on the route, check that the forcing norm 𝒮 (eq:tl5-hf-source, prop:tl5-hf-linear) carries the factor e^(φ/2).
+   - The ε route and the 𝔯 route put the term in different places. So the theorem states an explicit option, not a minimum of constants.
+   - G0p prices ε's coefficient of ϱ × 0.1 at +0.40 to +0.90 decades at level 6.
+2. **Lever 3a, C_S's zeroth order through the shorter words** (handoff §"Lever 3a").
+   - This includes the family and 𝔐_p versions.
+   - Treat the word h by one of the two options the note gives; say which and why.
+3. **The C₁ term of 𝔨_rec^p: a weighted family version of lem:tl5-hfp-c1 for the seven fields** (handoff §"𝔨_rec^p's C₁ term"). Scope it as mathematics first: does such a weighted bound hold, and with what constants? A separate evaluation (G0q) is measuring |T|⁻¹ against λ_M^(−½) and K_rec's split at the supremum, which decides whether it gains. The coordinator will forward those numbers when they land. Draft this lever in full only if (a) the bound holds and (b) the numbers show a gain, or if the numbers have not come by the time levers 4 and 3a are done and the bound clearly holds. If it does not hold, say so plainly in the report and leave it out.
+
+**Hard requirements.**
+- **Containment.** The new theorem must reduce to thm:tl5-hfc at the old choices; say exactly where. The present closing conditions stay valid beside the new ones.
+- **Both constraints.** Where they can, the new constants enter both 𝔰_* and the closing.
+- **Proofs.** Every proof is complete; state only what is proved. Gains in the Comparison are deduced, marked as upper figures, and carry the "every supremum at one point" assumption. Cite report figures exactly, with the report's name.
+- **The file's form.** Follow P-GRD14's form exactly:
+  - the section;
+  - "### Placement";
+  - a Comparison;
+  - "### Crosswalk rows", each row 4-space-indented and tab-separated, label then paper/reader/proofs/P-GRD15.md@PENDING:<line>, where the line holds that label's {#label}.
+- **Typography.**
+  - Lines ≤ 121 characters, also after labels resolve. Labels lowercase.
+  - No wrapped line may start with "+ ", "- ", "* ", "> ", "#", "=" or "|".
+  - No file or program names, no code, and no AI language in the section's text.
+  - Use the index letters the note lists as free.
+- **Checks.** Run them on a scratch copy of the tree with the section merged in the way the coordinator merges, using the reusable tools under scratchpad/reader/pgrd14/tools/ (copy them to scratchpad/reader/pgrd15/tools/). All three must pass:
+  - `python3 lint.py --chapters`: no hits;
+  - `python3 assemble.py --check`: 0 problems;
+  - the in-memory assembled lint must print `[] 0`: `python3 -c "import sys; sys.path.insert(0,'.'); import assemble as a, lint; n,l,p1=a.number(a.load()); f,c,o,p2=a.resolve(n,l); print(p1+p2, lint.report('PAPER.md', lint.scan_text('PAPER.md','\n'.join(f),assembled=True)))"`.
+  - Never run plain assemble.py, only --check.
+
+**Where you may write, and what you must not touch.**
+- Draft in /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/reader/pgrd15/. Copy the finished file to proofs/P-GRD15.md once, at the end.
+- Edit no other repository file, and commit nothing.
+- Never write in the repository root.
+- Do not read or cite method/, drive/, extracted/ or recovered/.
+- Any numerical check runs under nice 19, at most two at a time, from the scratchpad.
+- Kill processes only by exact PID.
+- Refer to the author as they/them.
+
+**Hand back.** Report through your final message, in the form of notes/reports/P-GRD14.md. Give:
+- the file's md5 and line count;
+- what each lever became: proved, dropped and why, or waiting on numbers;
+- the new labels, theorem, closing display and Remark;
+- the containment statement;
+- the checks and their output;
+- the number of crosswalk rows;
+- the deduced gains, as upper figures;
+- anything left open.
+
+If your context runs low before you finish, write a handoff note in the same form as the one you received. Save it to the scratchpad and to notes/reports/P-GRD15-handoff2.md, and say so in your report.
+
+=========
+
+## R-P-GRD15: independent line-by-line reading
+You are the independent reader of P-GRD15. It is a new section (sec:tl5-hff) drafted for chapter 87 of the reader's edition of a mathematics paper: "Five-Dimensional Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes". The section sharpens the constants of the continuation theorem once more. You did not write it. Your job is to check it line by line, and to try to break it.
+
+The working directory is research/warp-drive/paper/reader/, on branch ccr-af9edcf6-9a60sz at HEAD a38abede.
+
+**What to read.**
+- proofs/P-GRD15.md (md5 4e071f06170039c3cd07f3bec8db4994, 365 lines). This is the text under review: chapter text on lines 1–191, then Placement, Comparison and Crosswalk rows.
+- notes/reports/P-GRD15.md: the writer's report, saying what is claimed.
+- notes/reports/P-GRD15-handoff.md: the plan it was drafted from.
+- chapters/87-ten-l5.md, as needed. It has 7,642 lines; read the cited parts, not the whole file. The section builds on:
+  - sec:tl5-hfc, 87:7507–7642, the previous round;
+  - sec:tl5-hfe;
+  - sec:tl5-hfp, including def:tl5-hfp-constants, lem:tl5-hfp-abs, lem:tl5-hfp-c1 and lem:tl5-hfp-rec;
+  - lem:tl5-hft-products;
+  - lem:tl5-hfs-products;
+  - lem:tl5-hfg-products;
+  - sec:tl5-hfw, sec:tl5-hfy and sec:tl5-hfz;
+  - prop:tl5-hf-linear, eq:tl5-hf-source and eq:tl5-hf-coercive;
+  - the leaf inequality.
+- notes/reviews/R-P-GRD14.md: the previous reading. Use it as the form of your review, and as a list of what earlier readers enforced.
+- notes/reports/G0p.md, G0j.md and G0g.md: only to check the figures the Comparison cites.
+
+**Check every step, and in particular these claims.**
+1. lem:tl5-hff-rho (lever 4, the ϱ term moved into 𝔯).
+   - That ‖·‖_(1,t) and ‖·‖_(2,t) carry e^(−φ), so that 𝒮[e^(φ/2)f] = 𝒮₀[f] as stated.
+   - That 𝒮 is subadditive, positively homogeneous and monotone.
+   - That a term with ϱ(p) arises only when Φ₂ = D̂²Ψ_C, and that Φ₁ is then a quantity of 𝔰_P⁰.
+   - The exponent count ℓ_P + ℓ_E ≤ n − b + 3 and the resulting factor μ^(−3/2)μ^(b/2).
+   - That Step 3's bound for 𝔰_P⁰ really has no ϱ part.
+   - That the resulting split (a Y_s² term in 𝔯 and a ϱη₀ part in ε, no ϱ² term) is right.
+   - That restricting the route to N ≥ 6 with option (b) is both needed and sufficient.
+2. lem:tl5-hff-zero (lever 3a, C_S through the shorter words).
+   - The bound |Ψ_(ZC)|² ≤ 𝔷²𝔨₂(e_o + κ′e_i)[Ψ_C] and its source.
+   - The weight inequality 𝔶_(|J|)μ^(|B|+2) ≤ μμ^(|C|).
+   - The preimage counts: 6, and 7 for families with Z ∈ Γ, and 1 for a single word.
+   - The treatment of 8𝔲₀⁻¹|D̂∂_γ|² inside 𝔲₀^♯.
+   - The pointwise minimum, and that C_S^f ≤ C_S^l for all weights.
+   - The family and 𝔐_p versions.
+   - That the word h may take its own leaf weight 𝔶₀^h ≤ μ⁻²: does the leaf inequality allow per-application weights as claimed?
+3. def:tl5-hff-constants, thm:tl5-hff, eq:tl5-hff-closing and rem:tl5-hff-what.
+   - Every constant is defined before use.
+   - Every replaced site is named correctly.
+   - The hypotheses are complete, and the conclusion follows.
+   - The smaller-root formula and its monotonicity.
+   - **Containment:** at 𝔶₀^h = 𝔶₀ with route (𝔰), every index-f constant is at most its index-c version, so thm:tl5-hfc's hypotheses imply thm:tl5-hff's.
+   - The opening summary and the Remark state each mechanism exactly as proved, word by word.
+4. The Comparison.
+   - Every figure is cited exactly from the report it names.
+   - Gains are marked as upper figures and carry the "every supremum at one point" assumption.
+   - Nothing beyond what is proved is claimed.
+5. Form.
+   - Lines ≤ 121 characters, also after labels resolve. Labels lowercase.
+   - No wrapped line starts with "+ ", "- ", "* ", "> ", "#", "=" or "|".
+   - No file or program names, no code and no AI language in the chapter text.
+   - Index letters are not clashing; the handoff lists which are taken.
+   - Crosswalk rows: 4-space-indented, tab-separated, each @PENDING:<n> at the line holding its {#label}.
+
+**Run the checks yourself** on a scratch copy of the tree with the section merged:
+- the section goes after the last line of rem:tl5-hfc-what, with the pointer line the Placement gives;
+- `python3 lint.py --chapters` must give no hits;
+- `python3 assemble.py --check` must give 0 problems;
+- `python3 -c "import sys; sys.path.insert(0,'.'); import assemble as a, lint; n,l,p1=a.number(a.load()); f,c,o,p2=a.resolve(n,l); print(p1+p2, lint.report('PAPER.md', lint.scan_text('PAPER.md','\n'.join(f),assembled=True)))"` must print `[] 0`.
+
+Never run plain assemble.py, only --check. You may reuse the tools under /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/reader/pgrd15/tools/, or the earlier readers' under scratchpad/reader/rpgrd14/. Numerical spot checks of any algebra are welcome; run them under nice 19 from the scratchpad, at most two at a time.
+
+**Output.**
+- Write your review to /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/reader/reviews/R-P-GRD15.md, in R-P-GRD14's form:
+  - findings numbered and graded M (a mathematical error or gap), m (minor: wording, a mis-cited figure, a missing hypothesis that is easily supplied) or n (nit);
+  - each with its line, what is wrong, and the exact fix.
+- If any fix is needed, also produce a tested fixed copy at scratchpad/reader/rpgrd15/P-GRD15.fixed.md, with every fix applied. Rerun the three checks on it, and give its md5 and which crosswalk line numbers moved.
+- End the review with a verdict: CONFIRMED (no fix needed), CONFIRMED WITH THE FIXED COPY (only m/n fixes, all applied and checked), or NOT CONFIRMED (an M finding that needs the writer).
+
+**Rules.**
+- Edit no repository file and commit nothing. Never write in the repository root.
+- Do not read or cite method/, drive/, extracted/ or recovered/.
+- Kill processes only by exact PID.
+- Refer to the author as they/them.
+
+Hand back with the verdict, the counts of M, m and n findings, a one-line summary of each, and the fixed copy's md5 if there is one.
+
+=========
+
+## G0r: evaluate P-GRD15 on top of P-GRD14
+You are the evaluator for G0r. Measure numerically what the fifteenth sharpening of the continuation constants (P-GRD15, sec:tl5-hff, Section 57.30 of chapter 87) gains on top of the fourteenth (P-GRD14). This is in the reader's edition of the paper "Five-Dimensional Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes", at research/warp-drive/paper/reader/ on branch ccr-af9edcf6-9a60sz, HEAD 5d38849f.
+
+**Your plan is a handoff note** from the evaluator of G0p and G0q, whose context ran out:
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/g0r/HANDOFF-G0r.md
+(also committed as notes/reports/G0r-handoff.md). Read it first. It gives:
+- the task and what to report (items 1–4);
+- G0q's baseline figures;
+- the program, its parts and how they are built;
+- the exact code sites to patch for each change of P-GRD15;
+- the runner and scheduler;
+- the check to run first: P-GRD15 off must reproduce G0q;
+- the pitfalls met before.
+
+The text being evaluated is saved beside the note (P-GRD15.md, md5 21ef7990, and ch87_becf0eb0.md). Read notes/reports/G0q.md and G0p.md for the form of the report and the meaning of every row.
+
+**Rules.**
+- Every run goes under nice -n 19, at most two at a time, launched from the scratchpad.
+- A seed-1 reference solver (PID 11454) is running on this machine. Do not touch it, and kill processes only by exact PID.
+- **The background time limit is two hours.** G0q's scheduler was killed at it. Split the queues, or chain schedulers, so that no single background command runs past about 100 minutes.
+- Edit no repository file and commit nothing. Never write in the repository root.
+- Do not read method/, drive/, extracted/ or recovered/.
+- Label every figure: computed, deduced or record.
+
+**Output.** Write the report to /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/reader/reports/G0r.md, with a copy in scratchpad/g0r/. Use the form of G0q.md:
+- the headline table at levels 4 and 6;
+- the gain of each lever, switched off in turn: route (𝔯) versus route (𝔰) at level 6; C_S^f; h's own weight 𝔶₀^h;
+- what binds after it;
+- every quantity in item 3 of the note;
+- item 4: the updated price of the C₁ term of 𝔨_rec^p ÷ 2 and the K_rec split. These decide whether round 16 drafts a weighted family bound for that term.
+- At level 6, also give:
+  - the share of the points where k₁𝔐_p leads C_P^v;
+  - the price of 𝔐_p's C₁ part ÷ 2;
+  - the price of its C_S part ÷ 2.
+
+If your context runs low, write a handoff note in the same form before you stop, and say where it is. Hand back with the headline figures, what binds, and the prices.
+
+=========
+
+## P-GRD16: scope and draft the k_rec C1 lever
+You are the writer of P-GRD16. It is the sixteenth sharpening of the constants of the continuation theorem, in chapter 87 of the reader's edition of the mathematics paper "Five-Dimensional Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes". The working directory is research/warp-drive/paper/reader/, on branch ccr-af9edcf6-9a60sz, HEAD 5d38849f. The previous round, P-GRD15, is merged as sec:tl5-hff, Section 57.30: the heading {#sec:tl5-hff} near 87:7645, to the end of the chapter, which has 7,838 lines.
+
+**The lever.** At level 4, 𝔨_rec^p now holds the supremum of C_P^v in all four cases, and through C_P^v it also drives the closing condition. Its C₁ term, 𝔨_♯K_rec C₁^Γ, is 94–99 % of 𝔨_rec^p at the point holding the supremum. Where things stand:
+- **Where the constants are defined:**
+  - 𝔨_rec^p in def:tl5-hfp-constants (near 87:6675), used in lem:tl5-hfp-rec and lem:tl5-hfv-rec;
+  - C₁^Γ is lem:tl5-hfp-c1 with n = 7 and b = 1, formed with 𝔲₁ (sec:tl5-hfe);
+  - K_rec is the operator norm of (v_Z) ↦ (|T|⁻¹v_T, (Σc^ab_j v_(K_ab))_j);
+  - rem:tl5-hfp-what (87:6879–6882) says a smaller constant "would need bounds that separate the words beginning with T from those beginning with a rotation, which 𝒥_g and 𝒟_g do not give".
+- **The measurement, G0q** (notes/reports/G0q.md; read its section on the three round-15 additions):
+  - K_rec = max(|T|⁻¹, λ_M^(−½)).
+  - At the point of the supremum, |T|⁻¹ = 1.098 / 1.088 / 1.578 / 1.371 and λ_M^(−½) = 0.380 / 0.399 / 0.866 / 0.757 (seed 1 D_A, seed 2 D_A, seed 1 D*, seed 2 D*). So the T part leads.
+  - The prices on the P-GRD14 optimum, as hypothetical scalings:
+    - the C₁ term ÷ 2 alone: +0.09 / +0.24 / +0.06 / +0.29 decades;
+    - together with C_S ÷ 2: +0.26 / +0.25 / +0.30 / +0.29.
+  - A deduced bracket for a weighted family bound: 0.29–0.31 decades below K_rec times the family norm if the seven fields share the family norm equally, and up to 0.44–0.46 below if T carries none of it (D_A); 0.20 and 0.26 in D*.
+- **The previous writer's scoping**, in proofs/P-GRD15.md at commit 7cad931e (the Comparison's "Not done" item; read it with `git show 7cad931e:research/warp-drive/paper/reader/proofs/P-GRD15.md`):
+  - a weighted family bound needs the face energies split by the last letter of the words, which no lemma of the chapter gives;
+  - and in the worst case the parts that do split gain nothing: max(|T|⁻², λ_M⁻¹) times their coefficient squared is K_rec² times the present one;
+  - only the parts that do not split gain: the (43n)^½𝔵^z nonlinear part and 𝔞_𝔄, by a factor in (0.38, 1].
+
+**Your task: settle this honestly, then draft only what is proved.**
+1. **Scope it first, as mathematics.**
+   - Can the estimate be restructured so that the recovery step gets the weighted quantity it actually needs, (|T|⁻²|D̂Ψ_T|² + |Σc^ab D̂Ψ_(K_ab)|²)^½, bounded by something smaller than K_rec times the unweighted family bound?
+   - For example: do the energies or the bootstrap quantity control each word, or each class of words by last or first letter, separately? Does the family estimate of lem:tl5-hfp-c1 already carry per-word information that is thrown away? Is there another honest route to a smaller constant in front of C₁^Γ in 𝔨_rec^p?
+   - Find the exact obstruction or the exact route, with line references.
+2. **If a route holds**, write it as a new section with full proofs and explicit constants. If it does not, write nothing into proofs/. Report the obstruction precisely, in the form "what would be needed", so the author can decide.
+3. **Optional levers**, each only if cheap and fully proved. They are small, and G0r is now pricing the level-6 one:
+   - |H| ≤ |h|/(1 − |h|) in place of 𝔤₁;
+   - the 𝔨₁ Cauchy–Schwarz sharpening named in notes/reports/P-GRD15.md under "Left open";
+   - at level 6, the family term k₁𝔐_p, which leads C_P^v at every point there.
+   Do not let them delay the main lever.
+
+**Read.**
+- notes/reports/P-GRD15.md and notes/reviews/R-P-GRD15.md: the last round and its reader.
+- notes/reports/P-GRD15-handoff.md: its "Conventions learned" section on index letters, summaries, the Comparison and containment. Index letters f and c are now taken too.
+- notes/reports/G0q.md and G0p.md.
+- Chapter 87's sec:tl5-hfp, sec:tl5-hfe, sec:tl5-hfc and sec:tl5-hff, and whatever they cite. Read them in parts; the chapter is too large to read at once.
+
+**If you draft, the form is P-GRD15's exactly:**
+- the section, placed after rem:tl5-hff-what, with a pointer line appended to that remark;
+- "### Placement";
+- a Comparison whose deduced gains are upper figures, carry the "every supremum at one point" assumption, and cite report figures exactly;
+- "### Crosswalk rows": 4-space-indented, tab-separated, label then paper/reader/proofs/P-GRD16.md@PENDING:<line>, where the line holds that label's {#label}.
+
+**Containment.** The new theorem must reduce to thm:tl5-hff at the old choices, and the present closing conditions stay valid. The new constants enter both 𝔰_* and the closing condition.
+
+**Typography and form.**
+- Lines ≤ 121 characters, also after labels resolve. Labels lowercase.
+- No wrapped line may start with "+ ", "- ", "* ", "> ", "#", "=" or "|".
+- No file or program names, no code, and no AI language in the chapter text.
+- Every proof complete; state only what is proved.
+
+**Checks.** Run them on a scratch tree with the section merged. Reuse the tools under /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/reader/pgrd15/tools/, copied to scratchpad/reader/pgrd16/tools/.
+- `python3 lint.py --chapters`: no hits.
+- `python3 assemble.py --check`: 0 problems.
+- `python3 -c "import sys; sys.path.insert(0,'.'); import assemble as a, lint; n,l,p1=a.number(a.load()); f,c,o,p2=a.resolve(n,l); print(p1+p2, lint.report('PAPER.md', lint.scan_text('PAPER.md','\n'.join(f),assembled=True)))"` prints `[] 0`.
+- Never run plain assemble.py, only --check.
+
+**Rules.**
+- Draft in scratchpad/reader/pgrd16/ and copy the finished file to proofs/P-GRD16.md once.
+- Edit no other repository file and commit nothing. Never write in the repository root.
+- Do not read method/, drive/, extracted/ or recovered/.
+- Numerical spot checks run under nice 19 from the scratchpad, at most two at a time. Kill only by exact PID; a reference solver, PID 11454, is running and must not be touched.
+- Refer to the author as they/them.
+
+**Hand back** in the form of notes/reports/P-GRD15.md:
+- what each lever became: proved, or not, and why;
+- the file's md5 and line count, if a file was written;
+- the labels, the containment statement, the checks and the crosswalk rows;
+- the deduced gains as upper figures;
+- what is left open.
+
+If your context runs low, write a handoff note (scratchpad and notes/reports/P-GRD16-handoff.md) and say so.
+
+=========
+
+## R-P-GRD16: independent line-by-line reading
+You are the independent reader of P-GRD16. It is a new section, sec:tl5-hfk, drafted for chapter 87 of the reader's edition of the mathematics paper "Five-Dimensional Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes". The section sharpens the constant of the C₁ term of 𝔨_rec^p in the continuation theorem, at level 4. You did not write it. Check it line by line, and try to break it.
+
+The working directory is research/warp-drive/paper/reader/. The branch is ccr-af9edcf6-9a60sz, at HEAD 8776cb9a.
+
+**Read.**
+- proofs/P-GRD16.md (md5 31c985083f6805f0c092efaf5e76932d, 397 lines). This is the text under review. Chapter text is on lines 1–198, then come Placement, Comparison and Crosswalk rows.
+- notes/reports/P-GRD16.md: the writer's report of what is claimed.
+- chapters/87-ten-l5.md (7,838 lines). Read the cited parts in pieces, not the whole file:
+  - lem:tl5-hf-recovery (proof near 87:4060–4064);
+  - lem:tl5-hf-fields;
+  - lem:tl5-hf-system (87:4028–4031);
+  - lem:tl5-hfz-rec (87:6422–6423);
+  - def:tl5-hfp-constants, lem:tl5-hfp-words (87:6744–6758), lem:tl5-hfp-c1 (87:6772–6802), lem:tl5-hfp-rec (87:6816–6820) and eq:tl5-hfp-family;
+  - eq:tl5-hfe-face and sec:tl5-hfe;
+  - sec:tl5-hfc;
+  - sec:tl5-hff, the previous round, from its heading near 87:7645 to the end.
+- notes/reviews/R-P-GRD15.md: the previous reading. Use it as the form of your review.
+- notes/reports/P-GRD15-handoff.md ("Conventions learned"): what the earlier readers enforced.
+- notes/reports/G0q.md: only to check the figures the Comparison cites.
+
+**Check every step, in particular:**
+1. **lem:tl5-hfk-rec.**
+   - In the proof of lem:tl5-hf-recovery, the quantity bounded by K_rec times the family norm is exactly |𝒳_p(D̂ℒ_ZΨ − 𝔷_(Z,·))_Z|, with 𝒳_p : (v_Z) ↦ (|T|⁻¹v_T, (Σc^ab_j v_(K_ab))_j).
+   - (a) |𝒳_p x| ≤ |(|x_Z|)|_Γ ≤ K_rec|x|. Check the definition of |·|_Γ, and that 𝔨_Γ := (|T|⁻² + 6λ_M⁻¹)^½ ≤ √7K_rec. Is the factor 6, and λ_M on the rotation part, right for the map's rows?
+   - 𝔷₁^k ≤ K_rec𝔷₁′ and 𝔷₂^k ≤ K_rec𝔷₂′.
+   - Statement (b).
+2. **lem:tl5-hfk-fam (N = 4).**
+   - That eq:tl5-hfe-face applies to the fields Ã₀ = |T(p)|⁻¹D̂Ψ_T and Ã_j = Σc^ab_j(p)D̂Ψ_(K_ab), whose coefficients are frozen at the point p. Does the face estimate admit such fields, and do the ℒ^J and the transport along the curves commute with the frozen coefficients as used?
+   - lem:tl5-hf-fields (a) on the face.
+   - **The classification into three kinds.** Is every term of lem:tl5-hfp-c1 and lem:tl5-hfp-words placed, and placed rightly?
+     - The first kind keeps K_rec(p), with no gain and no loss.
+     - The second kind takes 𝔨_Γ in place of √7K_rec.
+     - The third kind takes 𝔞_𝔄^k ≤ K_rec𝔞_𝔄(Γ).
+   - The replacement of 301^½ by 43^½𝔨_Γ/K_rec.
+   - C₁^k ≤ K_rec C₁^(Γ,l).
+3. **def:tl5-hfk-constants, thm:tl5-hfk, eq:tl5-hfk-closing and rem:tl5-hfk-what.**
+   - Every site where a constant is replaced, including C_P^v, C_(P,ϱ)^v, C_(P,0)^v, 𝔎, 𝔎^D, 𝔯 and S_F.
+   - The restriction to N = 4: is it stated and needed, and what happens at level 6?
+   - Completeness of the hypotheses.
+   - **Containment**: for all admissible choices every index-k constant is ≤ its index-f counterpart, so thm:tl5-hff's hypotheses at N = 4 imply thm:tl5-hfk's; equality when |T|⁻¹ = λ_M^(−½).
+   - The opening summary and the Remark state each mechanism exactly as proved, word for word.
+   - The recorded obstruction for the first kind is stated accurately: no overclaim, no underclaim.
+4. **The Comparison.**
+   - Every figure is cited exactly from the report it names.
+   - Gains are marked as upper figures and carry the assumption that every supremum is at one point.
+   - Nothing beyond what is proved is claimed.
+5. **Form.**
+   - Lines ≤ 121 characters, also after labels resolve. Labels are lowercase.
+   - No wrapped line starts with "+ ", "- ", "* ", "> ", "#", "=" or "|".
+   - No file or program names, no code and no AI language in the chapter text.
+   - The index letter k: the writer flags a possible clash with the frame metric k̂ of def:tl5-hf-frame. Judge whether it confuses a reader, and if it does, give a fix.
+   - Crosswalk rows: 4-space-indented, tab-separated, each @PENDING:<n> at the line holding its {#label}.
+
+**Run the checks yourself.** Merge the section into a scratch copy of the tree after the last line of rem:tl5-hff-what, with the pointer line the Placement gives. Then:
+- `python3 lint.py --chapters`: no hits;
+- `python3 assemble.py --check`: 0 problems;
+- `python3 -c "import sys; sys.path.insert(0,'.'); import assemble as a, lint; n,l,p1=a.number(a.load()); f,c,o,p2=a.resolve(n,l); print(p1+p2, lint.report('PAPER.md', lint.scan_text('PAPER.md','\n'.join(f),assembled=True)))"`: prints `[] 0`.
+
+Never run plain assemble.py, only --check. You may reuse the tools under /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/reader/pgrd16/tools/ or rpgrd15/tools/. Numerical spot checks of the algebra are welcome: run them under nice 19 from the scratchpad, at most two at a time. Kill only by exact PID, and do not touch PID 11454 (a reference solver) or other agents' jobs.
+
+**Output.**
+- Write your review to /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/reader/reviews/R-P-GRD16.md, in the form of R-P-GRD15. Number each finding and grade it:
+  - M: a mathematical error or gap;
+  - m: minor, such as wording, a mis-cited figure, or a missing hypothesis that is easily supplied;
+  - n: a nit.
+  Give each finding's line, what is wrong, and the exact fix.
+- If fixes are needed, produce a tested fixed copy at scratchpad/reader/rpgrd16/P-GRD16.fixed.md, with every fix applied and the three checks rerun. Give its md5 and the crosswalk lines that moved.
+- End with a verdict: CONFIRMED, CONFIRMED WITH THE FIXED COPY (only m and n fixes, applied and checked), or NOT CONFIRMED (an M finding that needs the writer).
+
+**Rules.**
+- Edit no repository file and commit nothing. Never write in the repository root.
+- Do not read method/, drive/, extracted/ or recovered/.
+- Refer to the author as they/them.
+
+Hand back with the verdict, the counts of M, m and n findings, a one-line summary of each, and the fixed copy's md5 if there is one.
+=========
+
+## P-GRD19: scope and draft the C1(GammaB) lever
+You are the writer of P-GRD19. It is the nineteenth sharpening of the constants of the continuation theorem, in chapter 87 of the reader's edition of the mathematics paper "Five-Dimensional Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes". The working directory is research/warp-drive/paper/reader/, on branch ccr-af9edcf6-9a60sz, HEAD 10b69dc0. The previous round, P-GRD18, is merged as sec:tl5-hfr, Section 57.33: the heading {#sec:tl5-hfr} at 87:8231, to the end of the chapter, which has 8,589 lines. The chapter's last line is the end of rem:tl5-hfr-what.
+
+**The lever.** After round 18 one constant holds both levels: the first-order constant over the seven words ZB at the point p.
+- **Level 6:** in the leading entry 𝔐_r^(2) of 𝔰_*'s supremum, C₁^υ(ΓB) of lem:tl5-hfr-fam is 95.8–97.1 % of the entry at the operative point.
+- **Level 4:** in 𝔨_rec^r, C₁^υ is 95.7–98.6 %.
+- **Prices** (G0t, notes/reports/G0t.md §G0t.4; hypothetical ÷ 2 scalings on the round-18 optimum, cases seed 1 D_A / seed 2 D_A / seed 1 D* / seed 2 D*):
+  - level 6: C₁^υ(ΓB) ÷ 2 gives +0.271 / +0.262 / +0.289 / +0.288. Together with the one-word C₁ ÷ 2 it gives +0.296 / +0.300 / +0.294 / +0.296;
+  - level 4: C₁^υ ÷ 2 gives +0.209 / +0.224 / +0.295 / +0.285; with C₁ ÷ 2 too, +0.212 / +0.254 / +0.301 / +0.292.
+- **In D_A the one-word C₁ is the ceiling**, 0.27 below the entry. So a mechanism that lowers the common first-order integrand of every C₁(𝔚) (the one-word C₁, C₁(Γ), C₁(ΓB), the 𝔚_b) pays the whole factor. One that lowers only C₁(ΓB) pays up to that ceiling.
+- **What C₁^υ(ΓB) is made of** (G0t §G0t.3):
+  - kind 1 (the parts that keep K_♯^υ, among them the fixed parts of the integrand) is 0.64–0.85 of it at ω^υ; kind 2 0.20–0.34; kind 3 at most 0.028;
+  - at the face point holding its supremum, the bracket term 2𝔲₁⁻¹|∂_γ|²(𝔩_D + 𝔩_J + (2ϖ′)^½)² is 34–50 % of the integrand, the term (𝔲₁ + 18𝔲₁⁻¹|D̂∂_γ|²)(μ^½ + ϖ′^½)² the rest. For the one word the bracket is 18–32 %;
+  - **the operator-norm route is nearly exhausted** (deduced): the T part leads at every operative point (t = λ_M^(−½)|T| = 0.28–0.62). Widening υ's range to [7⁻³, 7³] is worth +0.002. K_♯^υ/(𝔨_♯K_rec) is 0.697 in D_A, against √(2/5) = 0.632 if the rotation part vanished. That is at most 0.04 decades more from the coefficients of 𝔨_T and 𝔨_R as they stand.
+
+**Your task: settle this honestly, then draft only what is proved.**
+1. **Scope it first, as mathematics.** Find where C₁^l(𝔚), and through it C₁^r(ΓB) and C₁^υ(ΓB), loses. Candidates to examine, with no presumption that any of them holds:
+   - (a) the integrand of def:tl5-hfe-constants (87:7393–7408): the 18 in 18𝔲₁⁻¹|D̂∂_γ|², the 2 in 2𝔲₁⁻¹|∂_γ|², the square (μ^½ + ϖ′^½)² against a weighted split, the factors C_(E,0)(𝔶), 𝔴₀(p)⁶, sup 𝔳₀⁶R⁻³ and 𝔨₂, 𝔨₂′; follow each back to the step of lem:tl5-hfe-face and the lemmas before it that produces it;
+   - (b) the constant 5 = 𝔨_♯² at 𝔥 = 0 and the 2 + 3υ of 𝔨_T²: where the recovery identity of lem:tl5-hf-recovery / lem:tl5-hfr-rec produces them, and whether a sharper identity for the T row holds;
+   - (c) the family over the seven words ZB: the 43^½ (that is, 1 + 42?) and the count 7, and whether the seven words' face energies are summed where a weighted sum would serve;
+   - (d) anything else you find on the way.
+   - For each, find the exact obstruction or the exact route, with line references.
+2. **If a route holds**, write it as a new section with full proofs and explicit constants. If none holds, write nothing into proofs/. Instead report the obstructions precisely, in the form "what would be needed", so the author can decide.
+3. **Optional, only if cheap and fully proved:**
+   - At level 4, after C₁^υ, the closing binds in three of the four cases. At seed 1 the next ceiling is C_P⁰.
+   - G0t measured +0.001 to +0.024 from forming 𝔲₁ with the brackets of index r. 𝔲₁ is a free positive function, so this may need no text at all. Say whether any sentence of rem:tl5-hfr-what or def:tl5-hfr-constants stops it.
+
+**Read.**
+- notes/reports/P-GRD18.md and notes/reviews/R-P-GRD18.md: the last round and its reader.
+- notes/reports/G0t.md: the measurement, in particular §G0t.2–§G0t.4 and §G0t.6.
+- notes/reports/P-GRD15-handoff.md: its "Conventions learned" on index letters, summaries, the Comparison and containment.
+  - Section letters taken: g, s, t, q, v, w, x, y, z, p, u, d, e, c, f, k, n, r.
+  - l, h and ♯ are in use as constant indices.
+  - Pick a letter free in both senses, and say which.
+- Chapter 87's sec:tl5-hfe (87:7268), sec:tl5-hfp (87:6601), sec:tl5-hfk (87:7840), sec:tl5-hfn (87:8041) and sec:tl5-hfr (87:8231), and whatever they cite. Read them in parts; the chapter is too large to read at once.
+
+**If you draft, the form is P-GRD18's exactly** (proofs/P-GRD18.md at commit 5b706dc5; read it with `git show 5b706dc5:research/warp-drive/paper/reader/proofs/P-GRD18.md`):
+- the section, placed after rem:tl5-hfr-what, with a pointer line appended to that remark;
+- "### Placement";
+- a Comparison whose deduced gains are upper figures, carry the "every supremum at one point" assumption, and cite report figures exactly;
+- "### Crosswalk rows": 4-space-indented, tab-separated, label then paper/reader/proofs/P-GRD19.md@PENDING:<line>, where the line holds that label's {#label}.
+
+**Containment.** The new theorems must reduce to thm:tl5-hfr4 and thm:tl5-hfr at the old choices, and the present closing conditions stay valid. The new constants enter both 𝔰_* and the closing condition. Keep both levels, N = 4 and N ≥ 6.
+
+**Typography and form.**
+- Lines ≤ 121 characters, also after labels resolve. Labels lowercase.
+- No wrapped line may start with "+ ", "- ", "* ", "> ", "#", "=" or "|".
+- No file or program names, no code and no AI language in the chapter text.
+- Every proof complete; state only what is proved.
+
+**Checks.** Run them on a scratch tree with the section merged. The tools of the last round are copied to /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/reader/pgrd19/tools/.
+- `python3 lint.py --chapters`: no hits.
+- `python3 assemble.py --check`: 0 problems.
+- `python3 -c "import sys; sys.path.insert(0,'.'); import assemble as a, lint; n,l,p1=a.number(a.load()); f,c,o,p2=a.resolve(n,l); print(p1+p2, lint.report('PAPER.md', lint.scan_text('PAPER.md','\n'.join(f),assembled=True)))"` prints `[] 0`.
+- Never run plain assemble.py, only --check.
+
+**Rules.**
+- Draft in scratchpad/reader/pgrd19/ and copy the finished file to proofs/P-GRD19.md once.
+- Edit no other repository file and commit nothing. Never write in the repository root.
+- Do not read method/, drive/, extracted/ or recovered/.
+- Numerical spot checks run under nice 19 from the scratchpad, at most two at a time.
+- Kill only by exact PID. Another agent's solver and certification jobs are running under scratchpad/bsolv/ and must not be touched.
+- Refer to the author as they/them.
+
+**Hand back** in the form of notes/reports/P-GRD18.md:
+- what each candidate became: proved, or not, and why;
+- the file's md5 and line count, if a file was written;
+- the labels, the containment statement, the checks and the crosswalk rows;
+- the deduced gains as upper figures;
+- what is left open.
+
+If your context runs low, write a handoff note (in the scratchpad and in notes/reports/P-GRD19-handoff.md) and say so.
+=========
+
+## P-GRD20: scope and draft the per-leaf condition factor (and S_F at level 4)
+You are the writer of P-GRD20. It is the twentieth sharpening of the constants of the continuation theorem, in chapter 87 of the reader's edition of the mathematics paper "Five-Dimensional Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes". The working directory is research/warp-drive/paper/reader/, on branch ccr-af9edcf6-9a60sz, HEAD 8d202f97. The previous round, P-GRD19, is merged as sec:tl5-hfa, Section 57.34: the heading {#sec:tl5-hfa} at 87:8592, to the end of the chapter, which has 8,903 lines. The chapter's last line is the end of rem:tl5-hfa-what: "this paper for no background at 10 l5."
+
+**The measurement (G0u, notes/reports/G0u.md; cases seed 1 D_A / seed 2 D_A / seed 1 D* / seed 2 D*).** Round 19 gained +0.116 / +0.123 / +0.085 / +0.088 at level 6 and +0.115 / +0.108 / +0.085 / +0.086 at level 4.
+- **Level 6:** f binds through 𝔰_*'s term with A. The entry 𝔐_a^(2) leads, and C₁^(υ,a)(ΓB) is 96–97 % of it. It leads C₁ by 0.285 / 0.275 / 0.382 / 0.367 and C_P⁰ by 0.429 / 0.614 / 0.480 / 0.776.
+- **Level 4:** 𝔰_* binds at seed 1 (D_A with the closing 0.02 away), the closing at seed 2. 𝔨_rec leads, and C_P⁰ = 𝔤₁C_S^(h,a) is only 0.152 below it at seed 1 D_A.
+- **Prices** (G0u §G0u.5, hypothetical, on the round-19 optimum):
+  - C₁^(υ,a)(ΓB) ÷ 2: L6 +0.284 / +0.275 / +0.289 / +0.289; L4 +0.157 / +0.220 / +0.286 / +0.283 (at L4 seed 1 D_A it runs into C_P⁰ at once).
+  - **The per-leaf condition factor** (P-GRD19's open route (a)), priced as every C₁ × (κ_leaf/κ_face)³ and C_S^f, C_S^h × (κ_leaf/κ_face)² with G0t's kappa records: at the median ratios L6 +0.150 / +0.147 / +0.206 / +0.203 and L4 +0.133 / +0.125 / +0.206 / +0.196; at the largest ratios up to +0.40–0.57 (an upper figure only).
+  - **S_F ÷ 2 in the level-4 closing:** +0.201 / +0.248 / 0.000 / +0.003; with C₁^(υ,a) ÷ 2 as well, +0.361 / +0.436 / +0.286 / +0.297. S_F is its products f₂𝔎^D, 4–5 decades above its linear part; 𝔎 is led by C_P^v𝔨_B.
+  - C_P⁰ ÷ 2 alone: 0 everywhere; it pays only together with C₁^(υ,a) at L4 seed 1 D_A (+0.124 more).
+
+**The levers, in order.**
+1. **The per-leaf condition factor (primary; it acts on C₁ and C_S at both levels).** P-GRD19's report (notes/reports/P-GRD19.md §(a), the item on 𝔴₀(p)⁶ sup 𝔳₀⁶) found a route, deduced and not proved: let the leaf form h₀ of lem:tl5-hft-leaf (87:5772) depend on v along the curves, each leaf keeping a form of that lemma. Then (d/dv)|B|₀² ≤ 2|B|₀|ℒ_∂γB|₀ + 2rℓ|B|₀² with ℓ := max(|α′/α|, |β′/β|, |ρ′/ρ|), and the face's condition number is replaced by the leaves' own at the cost 2rℓ in the |B|² coefficient. G0t's kappa records for seed 1 D_A: per face 1.13 median and 1.65 largest; per point 1.008 and 1.16.
+   - Decide, as mathematics, whether this holds. Find exactly where the face condition factor enters: lem:tl5-hfe-face (87:7287), lem:tl5-hfa-face and the constants through 𝔴₀(p)⁶ sup 𝔳₀⁶R⁻³ in C₁ and the matching factor in C_S. Then find what the variable form costs:
+     - the 2rℓ term;
+     - any change to the Sobolev step on each leaf;
+     - the regularity the forms need in v.
+   - State the new constants explicitly. The per-leaf factor must be a quantity a reader can evaluate from the data, as the face factor is now.
+2. **S_F at level 4 (secondary).** P-GRD19 left open route A in the level-4 products with no factor at a point (lem:tl5-hfe-face (c), 𝔜^l_(1,t)) and route B in the other uses of 𝔨₂ (sec:tl5-hfu, 87:6886). Say whether either lowers S_F's products f₂𝔎^D, or 𝔎's leader C_P^v𝔨_B, and prove what holds.
+3. **Optional, only if cheap and fully proved:** anything that lowers C_P⁰ = 𝔤₁C_S^(h,a) at level 4, which is next in line at seed 1 D_A.
+- The other open items of P-GRD19 stay open unless you find a route on the way: the direction-resolved first-order step, an ℓ² bound of the nonlinear part over the words, and the separation of the diagonal entries in the recovery.
+
+**Your task: settle this honestly, then draft only what is proved.**
+- For each lever, find the exact route or the exact obstruction, with line references.
+- If a route holds, write it as a new section with full proofs and explicit constants.
+- If none holds, write nothing into proofs/. Instead report the obstructions in the form "what would be needed", so the author can decide.
+
+**Read.**
+- notes/reports/P-GRD19.md and notes/reviews/R-P-GRD19.md: the last round and its reader.
+- notes/reports/G0u.md: the measurement, in particular §G0u.4–§G0u.6. G0t (notes/reports/G0t.md) holds the kappa records' description.
+- notes/reports/P-GRD15-handoff.md: its "Conventions learned" on index letters, summaries, the Comparison and containment.
+  - Section letters taken: none, 4, g, s, t, q, v, w, x, y, z, p, u, d, e, c, f, k, n, r, a.
+  - l, h and ♯ are in use as constant indices.
+  - Pick a letter free in both senses, and say which.
+- Chapter 87's sec:tl5-hft (87:5761, lem:tl5-hft-leaf), sec:tl5-hfu (87:6886), sec:tl5-hfe (lem:tl5-hfe-face at 87:7287) and sec:tl5-hfa (87:8592), and whatever they cite. Read them in parts; the chapter is too large to read at once.
+
+**If you draft, the form is P-GRD19's exactly** (read it with `git show 5fb82fee:research/warp-drive/paper/reader/proofs/P-GRD19.md`):
+- the section, placed after rem:tl5-hfa-what, with a pointer line appended to that remark;
+- "### Placement";
+- a Comparison whose deduced gains are upper figures, carry the "every supremum at one point" assumption, and cite report figures exactly;
+- "### Crosswalk rows": 4-space-indented, tab-separated, label then paper/reader/proofs/P-GRD20.md@PENDING:<line>, where the line holds that label's {#label}.
+
+**Containment.** The new theorems must reduce to thm:tl5-hfa4 and thm:tl5-hfa at the old choices (constant leaf forms along each curve), and the present closing conditions stay valid. Keep both levels, N = 4 and N ≥ 6.
+
+**Typography and form.**
+- Lines ≤ 121 characters, also after labels resolve. Labels lowercase.
+- No wrapped line may start with "+ ", "- ", "* ", "> ", "#", "=" or "|".
+- No file or program names, no code and no AI language in the chapter text.
+- Every proof complete; state only what is proved.
+
+**Checks.** Run them on a scratch tree with the section merged. Last round's tools are copied to /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/reader/pgrd20/tools/. They name P-GRD19 and its placement, so adapt them.
+- `python3 lint.py --chapters`: no hits.
+- `python3 assemble.py --check`: 0 problems.
+- `python3 -c "import sys; sys.path.insert(0,'.'); import assemble as a, lint; n,l,p1=a.number(a.load()); f,c,o,p2=a.resolve(n,l); print(p1+p2, lint.report('PAPER.md', lint.scan_text('PAPER.md','\n'.join(f),assembled=True)))"` prints `[] 0`.
+- Never run plain assemble.py, only --check.
+
+**Rules.**
+- Draft in scratchpad/reader/pgrd20/ and copy the finished file to proofs/P-GRD20.md once.
+- Edit no other repository file and commit nothing. Never write in the repository root.
+- Do not read method/, drive/, extracted/ or recovered/.
+- Numerical spot checks run under nice 19 from the scratchpad, at most one at a time. Two cores belong to another agent's solver run under scratchpad/bsolv/ (PID 15912), which must not be touched.
+- Kill only by exact PID.
+- Refer to the author as they/them.
+- The container restarts without warning. Keep notes as you go in scratchpad/reader/pgrd20/NOTES.md, and write drafts to disk early.
+
+**Hand back** in the form of notes/reports/P-GRD19.md:
+- what each lever became: proved, or not, and why;
+- the file's md5 and line count, if a file was written;
+- the labels, the containment statement, the checks and the crosswalk rows;
+- the deduced gains as upper figures;
+- what is left open.
+- Put the report itself in scratchpad/reader/reports/P-GRD20.md.
+
+If your context runs low, write a handoff note (in the scratchpad and in notes/reports/P-GRD20-handoff.md) and say so.
+=========
+
+## R-P-GRD20: independent line-by-line reading
+You are the independent reader of P-GRD20. It is a new section, sec:tl5-hfj, drafted for chapter 87 of the reader's edition of the mathematics paper "Five-Dimensional Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes". It is the twentieth sharpening of the constants of the continuation theorem, at both levels (N = 4 and N ≥ 6). You did not write it. Check it line by line, and try to break it. Its claimed gains are larger than any recent round's (the writer's own runs: up to +0.42 at level 6 and +0.57 at level 4), so be especially sceptical of where they come from.
+
+The working directory is /home/user/Claude-Method-Works/research/warp-drive/paper/reader/. The branch is ccr-af9edcf6-9a60sz, at HEAD bbbcf103. Use absolute paths; the shell's working directory can reset.
+
+**Read.**
+- proofs/P-GRD20.md (md5 51a10cd50d832faee8614af74dc7defd, 498 lines). This is the text under review: chapter text 1–258, Placement 260–283, Comparison 285–481, crosswalk rows 483–498.
+- notes/reports/P-GRD20.md: the writer's report of what is claimed.
+- chapters/87-ten-l5.md (8,903 lines). Read the cited parts in pieces, not the whole file:
+  - lem:tl5-hft-leaf (87:5772) and its use of a constant form over S³ (87:5785–5786);
+  - lem:tl5-hfv-conv (87:6178, the conversion at 87:6187) and where the |Ψ|² part of e_i was last used (87:4493);
+  - 𝔨_B (87:5594, 87:6217);
+  - sec:tl5-hfu (87:6886), lem:tl5-hfe-face (87:7287, the face form at 87:7312, 87:7316, 87:7319–7323);
+  - sec:tl5-hfa (87:8592 to the end): lem:tl5-hfa-face (87:8617), lem:tl5-hfa-c1 (87:8659), lem:tl5-hfa-zero (87:8736), def:tl5-hfa-constants, thm:tl5-hfa4 (87:8806), thm:tl5-hfa (87:8843), rem:tl5-hfa-what.
+- notes/reviews/R-P-GRD19.md: the previous reading. Use it as the form of your review.
+- notes/reports/P-GRD15-handoff.md ("Conventions learned"): what the earlier readers enforced.
+- notes/reports/G0u.md: only to check the figures the Comparison cites.
+
+**Check every step, in particular:**
+1. **lem:tl5-hfj-forms (forms varying along the curves).**
+   - Is the leaf form allowed to vary with v while lem:tl5-hft-leaf is applied only once, on the leaf of p? Check that every other use of the form (at the points of the face, in 𝔳₀ at each point's own leaf) is legitimate, and that nothing still needs one form over the whole face.
+   - The derivative of |B|₀² along the curves: the extra term 2rℓ_γ|B|₀², with ℓ_γ = max(0, −α′/α, −β′/β, −ρ′/ρ). Check the sign convention, the direction of the curves and "towards p", and the factor r for each rank (and for symmetric 2-tensors).
+   - The regularity needed (α, β, ρ of class C¹ in v), and whether it is stated as a hypothesis wherever needed.
+   - The new weights 𝔲₁^a + 6ℓ_γ and 𝔲₀^a + 4ℓ_γ: is the cost entered exactly where the proof puts it?
+   - **The source of the gain.** The writer says that what pays is the weight λ(v)² h₀ with λ = e^(L(v_p−v)/6), which localises the face suprema near the leaf of p, and that the condition factor itself does not move. Check that this weighting is a valid choice of the family in the lemma as stated, with its cost paid in full, and that no supremum is silently replaced by a value at the leaf of p.
+2. **lem:tl5-hfj-face.** The κ′z term kept in the face density: 𝔨₀^j = 1/(2Ω̂²(z̲ + κ′z)). Is z here pointwise or a bound, and is that consistent with where 𝔨₀^j is used? 𝔨₂^j = max(𝔨₀^j, 𝔨₂′).
+3. **lem:tl5-hfj-conv and eq:tl5-hfj-conv.** 2Ω̂²𝒥_g² ≤ max(1/c, 𝔫/z̲)e_o + max(1, (1 − 𝔫)/z)e_i for a share 𝔫 ∈ [0, 1].
+   - Derive it from the definitions of e_o and e_i yourself.
+   - Check the Cauchy–Schwarz step giving 𝔣^o, 𝔣^i, and the rule that they are used only where both are at most the old factors. Is that pointwise choice legitimate inside every bound that uses them (including suprema and integrals)?
+   - Every site where the conversion enters S_F, 𝔎, 𝔎^D at level 4, and that the closing at N ≥ 6 is treated consistently.
+4. **def:tl5-hfj-constants, thm:tl5-hfj4, thm:tl5-hfj, the closings eq:tl5-hfj-closing4 and eq:tl5-hfj-closing, rem:tl5-hfj-what.**
+   - Every site where a constant is replaced, and completeness of the hypotheses.
+   - **Containment.** At constant forms along each curve, with the same υ, 𝔲₀, 𝔲₁ and any 𝔫, every constant with index j is at most its index-a counterpart, so the hypotheses of thm:tl5-hfa4 and thm:tl5-hfa imply those of thm:tl5-hfj4 and thm:tl5-hfj. Check the claimed inequalities ε^j = ε^a, η_j ≥ η_a, A_j ≤ A_a, B_j ≤ B_a, Y_j ≤ Y_a, 𝔰_*^j ≤ 𝔰_*^a.
+   - The opening summary and the Remark state each mechanism exactly as proved: no overclaim, no underclaim. The recorded obstructions (the per-point factor needing a leaf inequality for forms varying over S³; the 𝔨_B split; routes A and B of P-GRD19 acting only in S_M, 𝔯_M, ε_M) are stated accurately.
+5. **The Comparison.**
+   - Every figure is cited exactly from the report it names.
+   - Computed figures are marked as computed, at the parameters named. Deduced gains are upper figures and carry the assumption that every supremum is at one point.
+   - Nothing beyond what is proved is claimed.
+6. **Form.**
+   - Lines ≤ 121 characters, also after labels resolve. Labels are lowercase.
+   - No wrapped line starts with "+ ", "- ", "* ", "> ", "#", "=" or "|".
+   - No file or program names, no code and no AI language in the chapter text.
+   - The index letter j and the share 𝔫: the writer flags near-clashes (A_j, B_j at 87:5699; the order index in k₁^(j,·,r); the spin j of the leaf lemmas; 𝔫_Φ at 87:6047–6056). Judge whether any confuses a reader, and if one does, give a fix.
+   - Placement: after the last line of rem:tl5-hfa-what ("this paper for no background at 10 l5."), with the pointer line the Placement gives.
+   - Crosswalk rows: 4-space-indented, tab-separated, each @PENDING:<n> at the line holding its {#label}.
+
+**Run the checks yourself.** Merge the section into a scratch copy of the tree as the Placement says. Then:
+- `python3 lint.py --chapters`: no hits;
+- `python3 assemble.py --check`: 0 problems;
+- `python3 -c "import sys; sys.path.insert(0,'.'); import assemble as a, lint; n,l,p1=a.number(a.load()); f,c,o,p2=a.resolve(n,l); print(p1+p2, lint.report('PAPER.md', lint.scan_text('PAPER.md','\n'.join(f),assembled=True)))"`: prints `[] 0`.
+
+Never run plain assemble.py, only --check. You may reuse the tools under /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/reader/rpgrd19/tools/ or reader/pgrd20/tools/. Numerical spot checks of the algebra are welcome; the writer's are in scratchpad/p20n/. Run yours under nice 19 from the scratchpad, one at a time: three cores are taken by another agent's solver (PID 15912) and certification job (cert3split.py), which must not be touched. Kill only by exact PID.
+
+**Output.**
+- Draft in /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/reader/rpgrd20/ and keep notes there as you go (NOTES.md), because the container restarts without warning.
+- Write your review to /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/reader/reviews/R-P-GRD20.md, in the form of R-P-GRD19. Number each finding and grade it:
+  - M: a mathematical error or gap;
+  - m: minor, such as wording, a mis-cited figure, or a missing hypothesis that is easily supplied;
+  - n: a nit.
+  Give each finding's line, what is wrong, and the exact fix.
+- If fixes are needed, produce a tested fixed copy at scratchpad/reader/rpgrd20/P-GRD20.fixed.md, with every fix applied and the three checks rerun. Give its md5 and the crosswalk lines that moved.
+- End with a verdict: CONFIRMED, CONFIRMED WITH THE FIXED COPY (only m and n fixes, applied and checked), or NOT CONFIRMED (an M finding that needs the writer).
+
+**Rules.**
+- Edit no repository file and commit nothing. Never write in the repository root.
+- Do not read method/, drive/, extracted/ or recovered/.
+- Never use the Workflow tool, and spawn no subagents.
+- Refer to the author as they/them.
+
+Hand back with the verdict, the counts of M, m and n findings, a one-line summary of each, and the fixed copy's md5 if there is one.
+=========
+
+## G0v: evaluate P-GRD20 on top of P-GRD19, at both levels
+You are the evaluator G0v. Measure numerically what the twentieth sharpening of the continuation constants gains on top of the nineteenth. P-GRD20 is sec:tl5-hfj, Section 57.35 of chapter 87; P-GRD19 is sec:tl5-hfa, Section 57.34. The paper is the reader's edition of "Five-Dimensional Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes", at /home/user/Claude-Method-Works/research/warp-drive/paper/reader/ on branch ccr-af9edcf6-9a60sz, HEAD 59758337, where sec:tl5-hfj is merged (87:8906–9163).
+
+**What is being measured.**
+- The text is saved beside this brief in /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/g0v/:
+  - P-GRD20_ff24220a.md (md5 dba0dcfa): the reader's fixed copy, with its Placement and Comparison;
+  - ch87_59758337.md: the chapter as merged.
+- The writer's report is notes/reports/P-GRD20.md, and the reader's review is notes/reviews/R-P-GRD20.md (CONFIRMED WITH THE FIXED COPY).
+- P-GRD20 has three changes:
+  1. **lem:tl5-hfj-forms.** The leaf forms may vary along the curves (C¹ in v). The cost is 2rℓ_γ in the |B|² coefficient, so the weights become 𝔲₁^a + 6ℓ_γ and 𝔲₀^a + 4ℓ_γ. 𝔴₀(p) is taken from p's leaf and 𝔳₀ from each point's own leaf. One family of forms per face for each order of step.
+  2. **lem:tl5-hfj-face.** κ′z is kept in the face density: 𝔨₀^j = 1/(2Ω̂²(z̲ + κ′z)) and 𝔨₂^j = max(𝔨₀^j, 𝔨₂′).
+  3. **lem:tl5-hfj-conv.** The bulk conversion takes |Ψ|² from both densities with a share 𝔫 ∈ [0, 1]. The new factors 𝔣^o, 𝔣^i are used where both are at most the old ones. This changes S_F and 𝔯.
+
+**Your plan is G0u's**, which reproduced G0t exactly and measured P-GRD19.
+- Read scratchpad/g0u/HANDOFF-G0u.md (final) and notes/reports/G0u.md for the program, the switches, the runner and scheduler, the pitfalls, and the form of the report.
+- The writer patched G0u's program as scratchpad/p20n/levelW.py, with run lists made by mk.py, and its records are in p20n/. Start from that patch if it is sound; the reader read it (R-P-GRD20 says it does exactly what the lemmas allow). Build your own copy in scratchpad/g0v/ and leave p20n/ untouched.
+- **The check first** (computed): with all three changes off, the program must reproduce G0u exactly in all eight cases:
+  - L6 −28.203 / −26.186 / −36.972 / −32.735;
+  - L4 −21.372 / −20.339 / −28.293 / −25.457.
+  Then, at L = 0 (constant forms), every new constant must be at most G0u's (the containment).
+
+**Report items** (case order s1 D_A / s2 D_A / s1 D* / s2 D*; label every figure computed, deduced or record):
+1. **The headline** at both levels, with all three changes, measured as the theorems allow.
+   - **One family of forms per face for each order of step** (the reader's m1): the writer's runs chose forms per constant, with separate searches for C_(1,ϱ) and the S_a terms, and the theorems do not allow that. Measure with one family, and give the writer's per-constant figures beside it for comparison.
+   - L chosen per face (from a grid), 𝔫 per point, and 𝔲₁ rebalanced for the cost 6ℓ_γ.
+2. **Each change alone, and the pairs.** In particular, the writer's level-4 finding that the forms and the conversion together gain more than their sum (+0.405 / +0.571 at D_A). Include the zeroth-order forms, which the writer kept constant: say whether varying them pays at all.
+3. **What binds afterwards** at both levels: the leader of 𝔰_*'s supremum, the closing's distance, and where C_P⁰ (𝔤₁C_S^(h,a)) and the part with ϱ now stand. The writer says C_P⁰ is next to the entry, or leads it, everywhere, and that at level four seed 2 D* the bound on ϱ now sets the target.
+4. **The writer's figures against the full run.** These include the upper figure for the forms (+0.197 / +0.185 at seed 1 D_A, holding only to the resolution of the form search) and their table of gains.
+5. **Prices for round 21** (hypothetical ÷ 2 scalings on the new optimum): C_P⁰ (and C_S^(h,a) within it), C₁^(υ,·)(ΓB), the one-word C₁, S_F, 𝔨_B, the part with ϱ, and anything else that now leads. Also price any open route you can price from the records:
+   - the per-point condition factor, which needs forms varying over S³;
+   - 𝔫 ≠ 0;
+   - zeroth-order forms;
+   - the 𝔨_B split of 𝔎^D.
+6. **f and ϱ at level 4 for the rule**, in G0u §G0u.6's form under thm:tl5-hfj4: f/10; ϱ/10 at the optima, the stricter one, what bounds each, and the split trade. Also give level 6 for comparison.
+
+**Rules.**
+- Every run goes under nice -n 19, at most two at a time, launched from the scratchpad.
+- Another agent's reference solver (PID 15912, nice 5, two threads) is running in scratchpad/bsolv/s1B_r and must not be touched. Kill processes only by exact PID.
+- **The background time limit is two hours.** Split the queues or chain schedulers, so that no single background command runs past about 100 minutes.
+- The container restarts without warning: keep HANDOFF-G0v.md in scratchpad/g0v/ up to date as you go, as G0u did.
+- Edit no repository file and commit nothing. Never write in the repository root.
+- Do not read method/, drive/, extracted/ or recovered/.
+- Never use the Workflow tool, and spawn no subagents.
+
+**Output.** Write the report to /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/reader/reports/G0v.md, with a copy in scratchpad/g0v/, in G0u.md's form. Hand back with the check, the headline figures, what binds, the prices and item 6. If your context runs low, finish HANDOFF-G0v.md so that a successor can continue, and say where it is.
+=========
+
+## P-GRD21: scope and draft a lever on the first-order constant C₁^(υ,j)(ΓB)
+You are the writer of P-GRD21. It is the twenty-first sharpening of the constants of the continuation theorem, in chapter 87 of the reader's edition of the mathematics paper "Five-Dimensional Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes". The working directory is /home/user/Claude-Method-Works/research/warp-drive/paper/reader/, on branch ccr-af9edcf6-9a60sz, HEAD cbceb504. Use absolute paths; the shell's working directory can reset.
+
+The previous round, P-GRD20, is merged as sec:tl5-hfj, Section 57.35: the heading {#sec:tl5-hfj} at 87:8906, to the end of the chapter, which has 9,163 lines. The chapter's last line is the end of rem:tl5-hfj-what: "[[thm:tl5-hfj4]] and [[thm:tl5-hfj]] are established in this paper for no background at 10 l5."
+
+**The measurement (G0v, notes/reports/G0v.md).** Cases are seed 1 D_A / seed 2 D_A / seed 1 D* / seed 2 D*.
+- **Round 20's gains:**
+  - level 6: +0.197 / +0.424 / +0.122 / +0.391;
+  - level 4: +0.408 / +0.594 / +0.129 / +0.448.
+  One family of forms per face, as the theorems allow, costs nothing.
+- **What binds now** (§G0v.2):
+  - **Level 6:** 𝔰_* binds with the closing 3.1–6.0 decades away. The entry 𝔐_j^(2) leads, and C₁^(υ,j)(ΓB) is nearly all of it. The next entry is now C_P^(0,j) = 𝔤₁C_S^(h,j), below by 0.231 / 0.191 / 0.358 / 0.385. The one-word C₁ fell with the entry and sits 0.023–0.101 below C_P⁰.
+  - **Level 4:** 𝔰_* binds in three cases and the closing at seed 2 D_A. C_P⁰ is next to the entry or leads it.
+- **Prices** (§G0v.4; hypothetical ÷ 2 scalings on the round-20 optimum):
+  - C₁^(υ,j)(ΓB) ÷ 2:
+    - L6: +0.231 / +0.191 / +0.288 / +0.285;
+    - L4: +0.037 / +0.087 / +0.239 / +0.287.
+    In D_A it pays only up to C_P⁰.
+  - **With the zeroth-order forms of sec:tl5-hfj (L₀ = 0.3)**, which the theorems already allow and the next evaluation will use, C₁^(υ,j)(ΓB) ÷ 2 pays:
+    - L6: +0.282 / +0.278 / +0.288 / +0.285;
+    - L4: +0.172 / +0.106 / +0.239 / +0.287.
+    With the one-word C₁ halved too, L6 reaches +0.295 / +0.294 / +0.294 / +0.293.
+  - So **a mechanism that lowers the common first-order integrand of every C₁(𝔚)** (C₁^(υ,j)(ΓB), the one-word C₁ and the 𝔚_b) pays nearly the whole factor at both levels. One that lowers only C₁^(υ,j)(ΓB) pays up to the next ceiling.
+  - **The per-point condition factor** (forms varying over S³), priced as every C₁ × (κ_point/κ_face)³ and C_S^f, C_S^h × the square at the median ratios:
+    - L6: +0.150 / +0.147 / +0.206 / +0.202;
+    - L4: +0.137 / +0.064 / +0.206 / +0.203.
+    It scales the entry, C₁ and C_S alike.
+  - **Smaller items at level 4:**
+    - S_F, and with it 𝔨_B, pays +0.112 at seed 2 D_A only; the 𝔨_B split as an upper figure is at most +0.033;
+    - the ϱ coefficient in ε pays +0.116 at seed 2 D* only, where ϱ now sets the target.
+
+**The candidates.** P-GRD19 (notes/reports/P-GRD19.md §(b)–(d) and §4) and P-GRD20 (notes/reports/P-GRD20.md, "Left open") recorded these, with no presumption that any holds:
+- (a) **A leaf inequality for forms that vary over S³**, giving the per-point condition factor.
+  - lem:tl5-hft-leaf (87:5772) uses a form constant on the leaf, and its SO(4)-invariance (87:5785–5786).
+  - Find whether an intrinsic Sobolev inequality on the leaves holds for a form whose coefficients vary over S³. Find what its constant costs: derivatives of the coefficients, a comparison with the constant form at the point, or a covering.
+  - Find whether the gain survives that cost. G0t's kappa records for seed 1 D_A are 1.008 median and 1.16 largest per point, against 1.13 and 1.65 per face.
+- (b) **An ℓ² bound of the nonlinear part over the words.** 43^½ is the ℓ² norm over 43n pairs of a bound uniform in the pair (lem:tl5-hfp-words, 87:6728; lem:tl5-hfg-products, 87:5197).
+- (c) **The diagonal entries in the recovery.** 𝔨_♯² = 5 is attained (lem:tl5-hfr-rec, 87:8253). What would be needed is face energies of D̂_(E₀)ℒ_TΨ and D̂_(f_j)ℒ_KΨ apart from the other directions.
+- (d) **A direction-resolved first-order face inequality and a recovery of D̂²Ψ(∂γ, ·).** In the first-order bracket only D̂_∂γD̂Ψ enters, and only its E₁ column needs the E₀/E₁ derivatives.
+- (e) Anything else you find on the way, including a new route through the structure that sec:tl5-hfj created: the forms now localise each face's suprema near the leaf of p.
+
+**Your task: settle this honestly, then draft only what is proved.**
+- **Scope first, as mathematics.** For each candidate find the exact route or the exact obstruction, with line references. Start where the gain is largest and most certain.
+- **If a route holds**, write it as a new section with full proofs and explicit constants.
+- **If none holds**, write nothing into proofs/. Instead report the obstructions precisely, in the form "what would be needed", so the author can decide.
+- **Optional, only if cheap and fully proved:** the level-4 items above (S_F or 𝔨_B at seed 2 D_A; the ϱ coefficient in ε at seed 2 D*).
+
+**Read.**
+- notes/reports/P-GRD20.md and notes/reviews/R-P-GRD20.md: the last round and its reader, whose finding m1 is that the theorems take one family of forms per face for each order of step.
+- notes/reports/G0v.md: the measurement, in particular §G0v.2–§G0v.5.
+- notes/reports/P-GRD19.md: candidates (b)–(d) as they were left.
+- notes/reports/P-GRD15-handoff.md: its "Conventions learned" on index letters, summaries, the Comparison and containment.
+  - Section letters taken: none, 4, g, s, t, q, v, w, x, y, z, p, u, d, e, c, f, k, n, r, a, j.
+  - l, h and ♯ are in use as constant indices.
+  - P-GRD20 found j to be the only free Latin letter. Choose your index with care and say why; a Greek or Fraktur letter, or a two-letter index, is acceptable if it is free in both senses.
+- Chapter 87's sec:tl5-hft (87:5761), lem:tl5-hf-recovery (87:4040), lem:tl5-hfp-words (87:6728), lem:tl5-hff-zero (87:7697), lem:tl5-hfr-rec (87:8253), sec:tl5-hfa (87:8592) and sec:tl5-hfj (87:8906), and whatever they cite. Read them in parts; the chapter is too large to read at once.
+
+**If you draft, the form is P-GRD20's exactly** (read it with `git show ff24220a:research/warp-drive/paper/reader/proofs/P-GRD20.md`):
+- the section, placed after rem:tl5-hfj-what, with a pointer line appended to that remark;
+- "### Placement";
+- a Comparison whose deduced gains are upper figures, carry the "every supremum at one point" assumption, and cite report figures exactly; computed figures marked as computed, at the parameters named;
+- "### Crosswalk rows": 4-space-indented, tab-separated, label then paper/reader/proofs/P-GRD21.md@PENDING:<line>, where the line holds that label's {#label}.
+
+**Containment.** The new theorems must reduce to thm:tl5-hfj4 and thm:tl5-hfj at the old choices, and the present closing conditions stay valid. Keep both levels, N = 4 and N ≥ 6.
+
+**Typography and form.**
+- Lines ≤ 121 characters, also after labels resolve. Labels lowercase.
+- No wrapped line may start with "+ ", "- ", "* ", "> ", "#", "=" or "|".
+- No file or program names, no code and no AI language in the chapter text.
+- Every proof complete; state only what is proved.
+
+**Checks.** Run them on a scratch tree with the section merged. Last round's tools are copied to /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/reader/pgrd21/tools/. They name P-GRD20 and its placement, so adapt them.
+- `python3 lint.py --chapters`: no hits.
+- `python3 assemble.py --check`: 0 problems.
+- `python3 -c "import sys; sys.path.insert(0,'.'); import assemble as a, lint; n,l,p1=a.number(a.load()); f,c,o,p2=a.resolve(n,l); print(p1+p2, lint.report('PAPER.md', lint.scan_text('PAPER.md','\n'.join(f),assembled=True)))"` prints `[] 0`.
+- Never run plain assemble.py, only --check.
+
+**Spot checks.** G0v's program is scratchpad/g0v/levelX.py (built by mkV.py), with its records in g0v/. You may copy it into your own scratchpad directory (scratchpad/p21n/) and patch the copy. Leave g0v/ and p20n/ untouched.
+
+**Rules.**
+- Draft in scratchpad/reader/pgrd21/ and copy the finished file to proofs/P-GRD21.md once.
+- Edit no other repository file and commit nothing. Never write in the repository root.
+- Do not read method/, drive/, extracted/ or recovered/.
+- Numerical spot checks run under nice 19 from the scratchpad, at most two at a time. Another agent's reference solver (PID 15912, nice 5) must not be touched.
+- Kill only by exact PID.
+- No background command may run past about 100 minutes.
+- Never use the Workflow tool, and spawn no subagents.
+- Refer to the author as they/them.
+- The container restarts without warning. Keep notes as you go in scratchpad/reader/pgrd21/NOTES.md, and write drafts to disk early.
+
+**Hand back** in the form of notes/reports/P-GRD20.md:
+- what each candidate became: proved, or not, and why;
+- the file's md5 and line count, if a file was written;
+- the labels, the containment statement, the checks and the crosswalk rows;
+- the deduced gains as upper figures, and any computed gains at the parameters named;
+- what is left open.
+- Put the report itself in scratchpad/reader/reports/P-GRD21.md.
+
+If your context runs low, write a handoff note (in the scratchpad and in notes/reports/P-GRD21-handoff.md) and say so.
+=========
+
+## P-GRD22: scope and draft an ℓ² bound of the nonlinear part over the words
+You are the writer of P-GRD22. It is the twenty-second sharpening of the constants of the continuation theorem, in chapter 87 of the reader's edition of the mathematics paper "Five-Dimensional Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes". The working directory is /home/user/Claude-Method-Works/research/warp-drive/paper/reader/, on branch ccr-af9edcf6-9a60sz, HEAD d07578ff. Use absolute paths; the shell's working directory can reset.
+
+**The chapter as it stands.** The last merged round is P-GRD20, sec:tl5-hfj, Section 57.35: the heading {#sec:tl5-hfj} at 87:8906, to the end of the chapter, which has 9,163 lines. The chapter's last line is the end of rem:tl5-hfj-what: "[[thm:tl5-hfj4]] and [[thm:tl5-hfj]] are established in this paper for no background at 10 l5."
+
+**P-GRD21 is not merged.** proofs/P-GRD21.md (sec:tl5-hfchi) proves a leaf inequality for forms varying over S³, but its computed upper figure is at most +0.025. It is held unmerged by decision. Do not build on it, and do not use the index χ or the prefix tl5-hfchi, so that it can still be merged later if the author wants. Your section goes after rem:tl5-hfj-what.
+
+**The lever.** P-GRD21's writer (notes/reports/P-GRD21.md §1 (b)) found this lever, and it is the one that pays.
+- **The factor.** The (43n)^½ in 𝔩_D and 𝔩_J (87:6659–6660), and for ΓB the 43^½𝔨_Γ^υ/K_♯^υ, is the Euclidean norm over the 43n pairs of a bound uniform in the pair (lem:tl5-hfp-words, 87:6728, the step at 87:6754).
+- **That bound** is (1 − 𝔰₁^v)⁻¹|𝔑′_C| ≤ 𝔵^z(2μ^(−(|C|+1)/2)𝒥_g + 𝔐) of lem:tl5-hfz-words (b) (87:6490, 87:6522). Behind it are:
+  - the one-word bound eq:tl5-hf-g (87:4259), |ℒ^I N(h) − H D̂²Ψ_I| ≤ 𝔠_(|I|)𝔰𝔧;
+  - 𝔧 ≤ 2𝒥₁ + M₂, formed over all words (87:4338);
+  - its graded forms (lem:tl5-hfg-products, 87:5197, and after).
+- **What would be needed** (the writer's statement): a bound of (Σ_(J,B) 𝔬_J²|𝔑′_(JB)|²)^½ by a constant times 𝒥_g and the ℓ² norm of the family's second derivatives, with the constant not growing with the count.
+  - That is, the products of 𝔑′_C written over the family: each monomial is a factor at the point times a subword, counted by how many pairs share that subword.
+  - The quasilinear H D̂²Ψ_C would be absorbed in ℓ² directly.
+- **Worth** (hypothetical scalings of the nonlinear parts (43n)^½𝔵^z/(1 − 𝔵^z) of the 𝔩, on G0v's optimum; computed, not bounds; cases seed 1 D_A / seed 2 D_A / seed 1 D* / seed 2 D*):
+  - level six: × ½ gives +0.121 / +0.118 / +0.107 / +0.116; × 0 gives +0.231 / +0.191 / +0.331 / +0.378. At × 0 the entry falls 0.33–0.41, and C_P⁰ then leads in D_A.
+  - level four: × ½ gives +0.037 / +0.039 / +0.063 / +0.100; × 0 gives +0.037 / +0.088 / +0.289 / +0.315.
+- **Prior finding** (P-GRD19, notes/reports/P-GRD19.md §(c)): keeping (𝔶_(|J|)μ^(2−|J|))^½ of 𝔬_J gives (𝔶₀μ² + 6𝔶₁μ + 36)^½, which is 43^½ at the weights evaluated (𝔶 at s = 1). So the weights alone do not give the gain. The gain must come from the products not all being large together across the pairs.
+
+**Your task: settle this honestly, then draft only what is proved.**
+1. **Scope it first, as mathematics.**
+   - Write out exactly what 𝔑′_C is for a pair (J, B) of the family, monomial by monomial, from eq:tl5-hf-g and its graded forms. Then decide whether Σ over pairs of 𝔬_J²|𝔑′_(JB)|² admits a bound whose constant is materially smaller than 43n times the square of the uniform bound.
+   - Note that a monomial with a factor at the point times a subword's second derivatives, summed over the pairs, is bounded by the ℓ² norm of the subwords times a count of how many pairs share that subword. Check whether that count is smaller than 43n for the dominant monomials.
+   - Give the exact constant you can prove, with line references for every step, and state what it replaces.
+2. **If a route holds**, write it as a new section with full proofs and explicit constants. If it holds only partly (for some monomials, or some orders), draft that part.
+3. **If none holds**, write nothing into proofs/. Instead report the obstruction precisely, in the form "what would be needed", so the author can decide.
+4. **Secondary, only if (1) is settled and cheap to add:** P-GRD21's candidate (d), the direction-resolved first-order step (notes/reports/P-GRD21.md §1 (d)). It has not been priced; a price from the records would already help.
+
+**Read.**
+- notes/reports/P-GRD21.md (the candidates as left) and notes/reports/G0v.md (the measurement, in particular §G0v.2–§G0v.4).
+- notes/reports/P-GRD20.md and notes/reviews/R-P-GRD20.md: the last merged round and its reader.
+- notes/reports/P-GRD15-handoff.md: its "Conventions learned" on index letters, summaries, the Comparison and containment.
+  - Section letters taken: none, 4, g, s, t, q, v, w, x, y, z, p, u, d, e, c, f, k, n, r, a, j; χ is reserved by P-GRD21.
+  - l, h and ♯ are in use as constant indices.
+  - Choose your index with care and say why; a Greek or Fraktur letter, or a two-letter index, is acceptable if it is free in both senses.
+- Chapter 87, read in parts (it is too large to read at once):
+  - eq:tl5-hf-g (87:4259) and what precedes it to 87:4338;
+  - lem:tl5-hfg-products (87:5197) and the graded lemmas after it;
+  - lem:tl5-hfz-words (87:6490);
+  - lem:tl5-hfp-words (87:6728) and lem:tl5-hfp-c1 (87:6760);
+  - sec:tl5-hfa (87:8592) and sec:tl5-hfj (87:8906);
+  - whatever these cite.
+
+**If you draft, the form is P-GRD20's exactly** (read it with `git show ff24220a:research/warp-drive/paper/reader/proofs/P-GRD20.md`):
+- the section, placed after rem:tl5-hfj-what, with a pointer line appended to that remark;
+- "### Placement";
+- a Comparison whose deduced gains are upper figures, carry the "every supremum at one point" assumption, and cite report figures exactly; computed figures marked as computed, at the parameters named;
+- "### Crosswalk rows": 4-space-indented, tab-separated, label then paper/reader/proofs/P-GRD22.md@PENDING:<line>, where the line holds that label's {#label}.
+
+**Containment.** The new theorems must reduce to thm:tl5-hfj4 and thm:tl5-hfj at the old choices, and the present closing conditions stay valid. Keep both levels, N = 4 and N ≥ 6.
+
+**Typography and form.**
+- Lines ≤ 121 characters, also after labels resolve. Labels lowercase.
+- No wrapped line may start with "+ ", "- ", "* ", "> ", "#", "=" or "|".
+- No file or program names, no code and no AI language in the chapter text.
+- Every proof complete; state only what is proved.
+
+**Checks.** Run them on a scratch tree with the section merged. Tools of an earlier round are copied to /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/reader/pgrd22/tools/. They name P-GRD20 and its placement, so adapt them.
+- `python3 lint.py --chapters`: no hits.
+- `python3 assemble.py --check`: 0 problems.
+- `python3 -c "import sys; sys.path.insert(0,'.'); import assemble as a, lint; n,l,p1=a.number(a.load()); f,c,o,p2=a.resolve(n,l); print(p1+p2, lint.report('PAPER.md', lint.scan_text('PAPER.md','\n'.join(f),assembled=True)))"` prints `[] 0`.
+- Never run plain assemble.py, only --check.
+
+**Spot checks.** P-GRD21's program is scratchpad/p21n/levelY.py (built by mkY.py from G0v's program; switched off it reproduces G0v exactly). Copy it into scratchpad/p22n/ and patch the copy. Leave g0v/, p20n/ and p21n/ untouched.
+
+**Rules.**
+- Draft in scratchpad/reader/pgrd22/ and copy the finished file to proofs/P-GRD22.md once.
+- Edit no other repository file and commit nothing. Never write in the repository root.
+- Do not read method/, drive/, extracted/ or recovered/.
+- Numerical spot checks run under nice 19 from the scratchpad, at most two at a time. Two of another agent's solver jobs are running under scratchpad/bsolv/ (PID 15912 at nice 5, and short test runs at nice 19); they must not be touched.
+- Kill only by exact PID.
+- No background command may run past about 100 minutes.
+- Never use the Workflow tool, and spawn no subagents.
+- Refer to the author as they/them.
+- The container restarts without warning. Keep notes as you go in scratchpad/reader/pgrd22/NOTES.md, and write drafts to disk early.
+
+**Hand back** in the form of notes/reports/P-GRD21.md:
+- what each part became: proved, or not, and why;
+- the file's md5 and line count, if a file was written;
+- the labels, the containment statement, the checks and the crosswalk rows;
+- the deduced gains as upper figures, and computed gains at the parameters named;
+- what is left open.
+- Put the report itself in scratchpad/reader/reports/P-GRD22.md.
+
+If your context runs low, write a handoff note (in the scratchpad and in notes/reports/P-GRD22-handoff.md) and say so.
+=========
+
+## R-P-GRD22: independent line-by-line reading
+You are the independent reader of P-GRD22. It is a new section, sec:tl5-hfpsi, drafted for chapter 87 of the reader's edition of the mathematics paper "Five-Dimensional Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes". It is a sharpening of the constants of the continuation theorem, at both levels (N = 4 and N ≥ 6). You did not write it. Check it line by line, and try to break it.
+
+**Be especially sceptical of the central claim.** The section says the uniform bound of one nonlinear monomial has been loose by a factor of about μ^½ at every site where it is used, so that the new constant 𝔵^ψ is only 0.001–0.006 of the old 𝔵^z. A loss that large and that systematic in a text that has had many readings is either a real find or a misclassification of some monomial class. Decide which, by checking every monomial class yourself.
+
+The working directory is /home/user/Claude-Method-Works/research/warp-drive/paper/reader/. The branch is ccr-af9edcf6-9a60sz, at HEAD 91d9a9ec. Use absolute paths; the shell's working directory can reset.
+
+**Read.**
+- proofs/P-GRD22.md (md5 fa6d82514526ab0514db324eb22f7be7, 531 lines). This is the text under review: chapter text 1–300 (14 labels), Placement from 302, Comparison from 331, crosswalk rows from 516.
+- notes/reports/P-GRD22.md: the writer's report of what is claimed.
+- chapters/87-ten-l5.md (9,163 lines). The last merged section is sec:tl5-hfj (87:8906 to the end). Read the cited parts in pieces, not the whole file:
+  - eq:tl5-hf-g (87:4259) and the formation of 𝔧 (to 87:4338);
+  - lem:tl5-hfg-products (87:5197) and the step at 87:5190–5192;
+  - the sites of the uniform bound: 87:5569–5572, 5882–5887, 5888, 6037–6041, 6055;
+  - where it is used: 87:6522 (lem:tl5-hfz-words, 87:6490), 6751–6754 (lem:tl5-hfp-words, 87:6728), 6659–6660 (𝔩_D, 𝔩_J), 6934 (𝔩(𝔙)), 6952–6956, 7144 (𝔠^D_n, 𝔠^(D,7)_n), 7928–7930, 8089–8091, 8358–8360;
+  - sec:tl5-hfj (87:8906–9163): lem:tl5-hfj-forms, lem:tl5-hfj-face, lem:tl5-hfj-conv, def:tl5-hfj-constants, thm:tl5-hfj4, thm:tl5-hfj, rem:tl5-hfj-what.
+- notes/reviews/R-P-GRD20.md: the previous reading. Use it as the form of your review.
+- notes/reports/P-GRD15-handoff.md ("Conventions learned"): what the earlier readers enforced.
+- notes/reports/G0v.md: only to check the figures the Comparison cites as G0v's.
+
+**Check every step, in particular:**
+1. **lem:tl5-hfpsi-count and eq:tl5-hfpsi-count.**
+   - The letter count: a factor of a monomial not bounded by 𝔰 carries at most the |C| − b letters the background leaves.
+   - μ^(|K|/2)|Ψ_K| ≤ 𝒥_g and μ^(|K|/2)|D̂Ψ_K| ≤ 𝒥_g.
+   - A second derivative D̂²Ψ_K has |K| ≤ |C| − b − 1 unless K carries every letter the background leaves.
+   - Hence every monomial gains μ^½ beyond the μ^(b/2) and μ^((|C|−|J|)/2) already kept in k₃^♮(μ). Check this for every monomial class of eq:tl5-hf-g and its graded forms, not only the ones the writer names.
+   - The exceptional monomials: they come only from H₁D̂²h and H₂D̂²h, with b ≥ 1 and the other factors carrying no letter. Is that list complete? Check 𝔠^(H)_n(ν′) ≤ ν′^½𝔠^(H)_n.
+2. **eq:tl5-hfpsi-x.**
+   - 𝔠^ψ_n := μ^½𝔠^♮_n(μ) + (1 − μ^½)𝔠^(H)_n(μ): check that it bounds the weighted count, given which monomials gain μ^½.
+   - k₃^ψ := (8/5)max(𝔠^ψ + Σμ^((|C|−|J|)/2)‖𝔔_CJ‖(𝔠^ψ + 1)).
+   - 𝔵^ψ := 𝔰₁^v sup(5/8)(1 − 𝔰₁^v)⁻¹k₃^ψ ≤ 𝔵^z.
+   - The writer's ratios 𝔵^ψ/𝔵^z = 0.001–0.006 at the optima. Spot-check that these follow from the definitions at the records' parameters.
+3. **lem:tl5-hfpsi-nl and eq:tl5-hfpsi-nl.**
+   - (1 − 𝔰₁^v)⁻¹|𝔑′_C| ≤ 𝔵^ψμ^(−(|C|+1)/2)(2𝒥_g + X) + 𝔵^zP. What X and P are, and that the part with ϱ correctly keeps 𝔵^z.
+   - The replacement of 𝔵^z by 𝔵^ψ in the numerators of the nonlinear parts of 𝔩_D(𝔚), 𝔩_J(𝔚) in all their forms, and of 𝔩(𝔙), while the denominators 1 − 𝔵^z and the counts (43n)^½ stay. Is the absorption that produces each denominator still valid when its numerator changes?
+4. **lem:tl5-hfpsi-point.**
+   - A factor of order o enters 𝔰_g^(m) with weight μ^((o+2)/2) ≥ μ^((|B|+3)/2), where the text uses "at least μ^((|B|+4)/2)" (87:5190–5192, 5888, 6055). Check both the claim and the old text's statement.
+   - The factor (1 − 𝔵^z)⁻¹ in front of every entry of 𝔰_*, C_P and their parts with ϱ and η₀ becomes:
+     - (1 − 𝔵^ψ)⁻¹ at N ≥ 6 with option (b);
+     - (1 − 𝔵^ψ_q)⁻¹ at N = 4, with ν = μ^θ, also covering the argument with t.
+   - With option (a) nothing changes: check why.
+5. **def:tl5-hfpsi-constants, thm:tl5-hfpsi4, thm:tl5-hfpsi, eq:tl5-hfpsi-closing4, eq:tl5-hfpsi-closing and rem:tl5-hfpsi-what.**
+   - Every site where a constant is replaced, and completeness of the hypotheses.
+   - **Containment.** 𝔵^ψ ≤ 𝔵^ψ_q ≤ 𝔵^z, and every index-j constant is nondecreasing in the numerators and the factors. Hence:
+     - each new constant is at most the old;
+     - η_ψ ≥ η_j, A_ψ ≤ A_j, B_ψ ≤ B_j, Y_ψ ≤ Y_j and 𝔰_*^ψ ≤ 𝔰_*^j;
+     - with 𝔵^z in place of 𝔵^ψ, 𝔵^ψ_q, the constants are exactly those with index j.
+     Check the monotonicity claims, including in the denominators.
+   - The opening summary and the Remark state each mechanism exactly as proved: no overclaim, no underclaim. The recorded open items (the thresholds 𝔰₀, the recovery's own absorption, the count over the pairs, P-GRD21's (c) and (d)) are stated accurately.
+6. **The Comparison.**
+   - Every figure is cited exactly from the report or record it names.
+   - Computed figures are marked as computed, at the parameters named. Deduced gains are upper figures and carry the assumption that every supremum is at one point.
+   - The writer records an incident: two level-six D* jobs re-ran without their settings after a script edit, and their logs were overwritten. Check that every figure the Comparison cites for those cases comes from a valid tagged record (scratchpad/p22n/, read only).
+   - Nothing beyond what is proved is claimed.
+7. **Form.**
+   - Lines ≤ 121 characters, also after labels resolve. Labels are lowercase.
+   - No wrapped line starts with "+ ", "- ", "* ", "> ", "#", "=" or "|".
+   - No file or program names, no code and no AI language in the chapter text.
+   - The index ψ against Ψ (upper case), the ψ_t maps of earlier sections, and the new 𝔠^(H) and b̄^♮_g. Judge whether any confuses a reader, and if one does, give a fix.
+   - Placement: after the last line of rem:tl5-hfj-what ("[[thm:tl5-hfj4]] and [[thm:tl5-hfj]] are established in this paper for no background at 10 l5."), with the pointer line the Placement gives.
+   - Crosswalk rows: 4-space-indented, tab-separated, each @PENDING:<n> at the line holding its {#label}.
+
+**Run the checks yourself.** Merge the section into a scratch copy of the tree as the Placement says. Then:
+- `python3 lint.py --chapters`: no hits;
+- `python3 assemble.py --check`: 0 problems;
+- `python3 -c "import sys; sys.path.insert(0,'.'); import assemble as a, lint; n,l,p1=a.number(a.load()); f,c,o,p2=a.resolve(n,l); print(p1+p2, lint.report('PAPER.md', lint.scan_text('PAPER.md','\n'.join(f),assembled=True)))"`: prints `[] 0`.
+
+Never run plain assemble.py, only --check. You may reuse the tools under scratchpad/reader/rpgrd20/tools/ or reader/pgrd22/tools/. Numerical spot checks of the algebra are welcome: the writer's program and records are in scratchpad/p22n/. Read them only, or copy them to your own directory. Run yours under nice 19 from the scratchpad, at most two at a time. Another agent's solver (PID 15912, nice 5) and its short test runs (nice 19, under scratchpad/bsolv/) must not be touched. Kill only by exact PID.
+
+**Output.**
+- Draft in /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/reader/rpgrd22/ and keep notes there as you go (NOTES.md), because the container restarts without warning.
+- Write your review to /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/reader/reviews/R-P-GRD22.md, in the form of R-P-GRD20. If the harness refuses the write, put the whole review in your hand-back text instead.
+- Number each finding and grade it:
+  - M: a mathematical error or gap;
+  - m: minor, such as wording, a mis-cited figure, or a missing hypothesis that is easily supplied;
+  - n: a nit.
+  Give each finding's line, what is wrong, and the exact fix.
+- If fixes are needed, produce a tested fixed copy at scratchpad/reader/rpgrd22/P-GRD22.fixed.md, with every fix applied and the three checks rerun. Give its md5 and the crosswalk lines that moved.
+- End with a verdict: CONFIRMED, CONFIRMED WITH THE FIXED COPY (only m and n fixes, applied and checked), or NOT CONFIRMED (an M finding that needs the writer).
+
+**Rules.**
+- Edit no repository file and commit nothing. Never write in the repository root.
+- Do not read method/, drive/, extracted/ or recovered/.
+- Never use the Workflow tool, and spawn no subagents.
+- Refer to the author as they/them.
+
+Hand back with the verdict, the counts of M, m and n findings, a one-line summary of each, and the fixed copy's md5 if there is one.
+=========
+
+## G0w: evaluate P-GRD22 on top of P-GRD20, at both levels
+You are the evaluator G0w. Measure numerically what the twenty-second sharpening of the continuation constants gains on top of the last merged one. The paper is the reader's edition of "Five-Dimensional Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes", at /home/user/Claude-Method-Works/research/warp-drive/paper/reader/ on branch ccr-af9edcf6-9a60sz, HEAD 7400a468.
+- P-GRD22 is sec:tl5-hfpsi, Section 57.36 of chapter 87, merged at 87:9166–9468.
+- The last merged round before it is P-GRD20, sec:tl5-hfj, Section 57.35.
+- P-GRD21 (sec:tl5-hfchi) is held unmerged and is not part of the baseline.
+
+**What is being measured.**
+- The text is saved beside this brief in /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/g0w/:
+  - P-GRD22_38d2b36d.md: the reader's fixed copy, with its Placement and Comparison;
+  - ch87_7400a468.md: the chapter as merged.
+- The writer's report is notes/reports/P-GRD22.md, and the reader's review is notes/reviews/R-P-GRD22.md (CONFIRMED WITH THE FIXED COPY).
+- P-GRD22 has two changes:
+  1. **lem:tl5-hfpsi-count and lem:tl5-hfpsi-nl.** Every monomial of the nonlinear part gains μ^½ beyond the weights kept, except the exceptional ones from H₁D̂²h and H₂D̂²h.
+     - 𝔠^ψ_n := μ^½𝔠^♮_n(μ) + (1 − μ^½)𝔠^(H)_n(μ);
+     - k₃^ψ and 𝔵^ψ ≤ 𝔵^z (eq:tl5-hfpsi-x);
+     - 𝔵^ψ replaces 𝔵^z in the numerators of the nonlinear parts of 𝔩_D(𝔚), 𝔩_J(𝔚) and 𝔩(𝔙). The denominators 1 − 𝔵^z, the counts (43n)^½ and the part with ϱ are unchanged.
+  2. **lem:tl5-hfpsi-point.** The factor (1 − 𝔵^z)⁻¹ in front of the entries of 𝔰_*, C_P and their parts with ϱ and η₀ becomes:
+     - (1 − 𝔵^ψ)⁻¹ at N ≥ 6 with option (b);
+     - (1 − 𝔵^ψ_q)⁻¹ at N = 4, with ν = μ^θ;
+     - no change with option (a).
+
+**Your plan is G0v's.**
+- Read scratchpad/g0v/HANDOFF-G0v.md (final) and notes/reports/G0v.md for the program, the switches, the runner and scheduler, the pitfalls, and the form of the report.
+- The writer built scratchpad/p22n/levelZ.py with mkZ.py from P-GRD21's p21n/levelY.py, which is G0v's program with P-GRD21's (unmerged) switches added.
+  - Build your own copy in scratchpad/g0w/ and leave p22n/, p21n/ and g0v/ untouched.
+  - **Make sure every P-GRD21 switch is off in every run.** P-GRD21 is not in the chapter.
+  - The reader checked the writer's records against the text. One writer incident: the two level-six D* jobs were re-run after a script edit; the tagged records are valid. Never edit a script while jobs that read it are running.
+- **The check first** (computed): with both P-GRD22 changes off (and P-GRD21's off), the program must reproduce G0v's headline exactly in all eight cases:
+  - L6 −28.006 / −25.762 / −36.850 / −32.345;
+  - L4 −20.963 / −19.744 / −28.164 / −25.009.
+  Then check the containment: with 𝔵^z in place of 𝔵^ψ, every constant equals G0v's.
+
+**Report items** (case order s1 D_A / s2 D_A / s1 D* / s2 D*; label every figure computed, deduced or record):
+1. **The headline** at both levels, with both changes, as the theorems allow:
+   - one family of forms per face for each order of step;
+   - L per face from G0v's grid;
+   - **the zeroth-order forms on** (L₀ per face from a grid including 0, 0.1, 0.3, 1), which thm:tl5-hfj already allows and which the writer found worth +0.15–0.18 more at level 6 D_A;
+   - 𝔫 per point by G0v's rule;
+   - 𝔲₁ rebalanced.
+   Give the writer's figures beside it.
+2. **Each change alone, and with and without the zeroth-order forms.**
+3. **What binds afterwards** at both levels: the leader of 𝔰_*'s supremum (the entry, C_P⁰, 𝔨_rec), the closing's distance, and the thresholds. The writer found 𝔰₀ = min(𝔰_♭, 1/(2 sup k₃)) binding 𝔰₁^v in D_A. Give 𝔰₀'s two terms and 𝔰_θ at each optimum.
+4. **The writer's figures against the full run**, including its deduced upper figures for the factor change (−log₁₀(1 − 𝔵^z)) and the reader's corrections (notes/reviews/R-P-GRD22.md, findings n6–n8).
+5. **Prices for round 23** (hypothetical scalings on the new optimum):
+   - the thresholds: 1/(2 sup k₃) × 2, and 𝔰_♭ freed. The writer deduced at most +0.17 at seed 1 D_A, and the reader corrected this to +0.10 at 𝔰_♭ = 10⁻⁴;
+   - C_P⁰ ÷ 2, and C_S^(h,·) within it;
+   - the entry's C₁^(υ,·)(ΓB) ÷ 2, and the one-word C₁;
+   - 𝔨_rec ÷ 2 at level 4;
+   - S_F at level 4;
+   - the part with ϱ, and anything else that now leads.
+6. **f and ϱ at level 4 for the rule**, in G0v §G0v.6's form under thm:tl5-hfpsi4: f/10; ϱ/10 at the optima, the stricter one, what bounds each, and the split trade, with the split refined where ϱ binds. Also give level 6 for comparison.
+
+**Rules.**
+- Every run goes under nice -n 19, at most two at a time, launched from the scratchpad.
+- Another agent's reference solver (PID 15912, nice 5) and its short test runs under scratchpad/bsolv/ must not be touched. Kill processes only by exact PID.
+- **The background time limit is two hours.** No single background command may run past about 100 minutes, including chain shells that only wait. Launch each scheduler yourself when the previous one ends, or keep chains short.
+- The container restarts without warning: keep HANDOFF-G0w.md in scratchpad/g0w/ up to date as you go.
+- Edit no repository file and commit nothing. Never write in the repository root.
+- Do not read method/, drive/, extracted/ or recovered/.
+- Never use the Workflow tool, and spawn no subagents.
+
+**Output.**
+- Write the report to /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/reader/reports/G0w.md, with a copy in scratchpad/g0w/, in G0v.md's form. If the harness refuses the write, write it in scratchpad/g0w/ only and say so.
+- Hand back with the check, the headline figures, what binds, the prices and item 6.
+- If your context runs low, finish HANDOFF-G0w.md so that a successor can continue, and say where it is.

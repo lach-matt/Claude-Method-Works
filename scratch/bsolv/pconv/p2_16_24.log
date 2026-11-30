@@ -1,0 +1,5 @@
+START config p2_16_24.cfg, M = 40, pxi = 16, pv = 24, threads 1
+Q1 column 1/30: 103.7 s, max sweeps 78, worst last update 9.9e-30; total 30 cells, 104 s
+Q1 column 2/30: 100.6 s, max sweeps 81, worst last update 9.7e-30; total 60 cells, 204 s
+Q1 column 3/30: 100.3 s, max sweeps 82, worst last update 8.3e-30; total 90 cells, 305 s
+stopped at column 3
