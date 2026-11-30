@@ -516,3 +516,64 @@ so the certificate is on the element box itself (t ∈ [−1, 1], no re-expansio
   ≈ 2.1^(−60), ≈ 19 decades (deduced), and the rule's own part is then set by the tail, ≈ 1e-24 at this N.
 - **Weighted (f)**: μ^(k/2)B_k = 4.6e-35, 1.2e-33, 1.1e-32, 5.8e-32, 2.4e-31 (μ = 3e-6) against f = 4.3e-23: margin
   8.3 decades. f does not bind; ϱ does.
+
+**5, revised: what sets the interior floor (computed).** Four short qd runs at the reference's cell size (first 6
+columns × 7 rows, M = 124, one test element ξ ∈ [−9.05, −8.70] × v ∈ [0.55, 1.15]); the element's coefficient tails at
+σ-degree 100 (absolute; t- and x-tails identical in all four):
+
+| run | R | m | s |
+|---|---|---|---|
+| p 28/30 (reference), N₁ Raychaudhuri tolerance 1e-34 | 6.5e-48 | 2.4e-52 | 3.9e-53 |
+| p 34/30 | same | same | same |
+| p 28/36 | same | same | same |
+| **p 28/30, N₁ tolerance 1e-62** | **1.2e-56** | **2.0e-57** | **4.8e-58** |
+
+With the column-17 comparison (identical σ-tails at outer floors 1e-47 and 1e-53), **the σ-plateau is neither p_ξ, nor
+p_v, nor the outer iteration: it is the N₁ data's Raychaudhuri sweeps**, which `solver.cpp` (n1_row) stops at a
+relative change of 1e-34 (a double-double setting kept in the qd build). The row-to-row error of G_R puts kinks at the
+row boundaries into every field. With the tolerance at 1e-62 the plateau falls by 5 decades (m, s) to 8 (R): the
+interior overlap floor of this reference (Λ₃ ≈ 2e-28 at p = 56) is an artifact, and the expected floor with the fix is
+≈ 1e-33 (deduced, Λ scaling with the plateau), which puts (1, D*)'s 10^−29.09 within reach at p ≈ 58–59. For the rule:
+its N_Ray = 40 sweeps must converge G_R on N₁ to the rule's own precision; the spot value "G_R after the N_Ray sweeps"
+is the check. The fix in solver.cpp (not made: no repository edits): the stopping tolerance of n1_row should follow
+the working precision (scratch build with key `n1tol`: `scratchpad/bsolv/srcn1/`, `solver_qd_n1`).
+
+### 12, state at 02:00 UTC 2026-11-30 (written down for the budget pause)
+
+**Targets in force** (the conservative set): G0v §G0v.6, thm:tl5-hfj4 — (1, D_A) ϱ_t = 10^−21.82 = 1.5e-22, f = 10^−21.96
+= 1.1e-22; (2, D*) 10^−26.01 / 10^−25.95; (1, D*) 10^−29.10 / 10^−29.16 (G0w, round 22, will be looser). Against them:
+- interior ξ-strip (layout A, certified overlaps): Λ₃ = 9.1e-24 at p = 50 (margin 1.2 decades), **1.16e-25 at p = 52
+  (3.1 decades)**; corner 1.2e-27 at p = 52;
+- element (2,2) at p = 52 (certified, own + overlaps): **B₃ = 1.13e-23, margin 1.1 decades**; weighted max μ²B₄ =
+  2.4e-31, **f met by 8.7 decades** (f does not bind; ϱ does);
+- layout A's v-strip next to (2,1): Λ₃ = 1.65e-19 for every p ≥ 46, **fails by 3.0 decades** — what layout B is for.
+- **p = 52 stands** for (1, D_A).
+
+**Layout B, early result (column-17 checkpoint of s1B_r, computed, 256-bit balls on σ × x slices).** Element (1,1)B,
+whose box no longer reaches v < ½: its top x-coefficients at ξ ≈ −8.0 fall from 1.0e-27 (degree 80) and 1.4e-39 (degree
+124) in layout A to 4.0e-34 and 9.8e-48 in layout B (8 decades at the top degree; at ξ ≈ −8.4 from 2.4e-43 to 1.9e-49),
+the level of the interior element (1,2). The side-quadrant content goes with the box extension. **The certificates of
+the (2,1)/(2,2) strip in layout B are pending on s1B_r** (its elements (2,·) need columns 14–30 and the Q2 strip).
+
+**The interior floor is an artifact of the solver's N₁ data, now fixed in the repository (9d0b8ae8).** The table of
+item 5, revised, above: the σ-plateau does not move with p_ξ (+6), p_v (+6) or the outer floor (1e-47 → 1e-53), and falls
+by 5–8 decades when the N₁ Raychaudhuri sweeps are converged to 1e-62 instead of 1e-34. Consequences:
+- **Item 5**: the floor is not set by p_ξ. Raising p_ξ does not lower it (measured: no change for +6). With the N₁ data
+  converged, the expected interior floor is ≈ 1e-33 (deduced: Λ scales with the plateau, 2e-28 × 10^−5), below
+  (1, D*)'s ϱ_t = 7.9e-30 by ≈ 3.5 decades and (2, D*)'s 9.8e-27 by ≈ 7.
+- **The rule's N_Ray** (P-APPC2 def:appc-rule-data, N_Ray = 40): the rule's G_R on N₁ must be converged to the
+  rule's own precision, or the rule's output carries the same kinks at row boundaries and the same floor. Check: the
+  change of G_R in the last of the N_Ray sweeps, per row, should be at the 2^−320 level (the spot value "G_R after the
+  N_Ray sweeps" against 41 or 50 sweeps); if not, raise N_Ray.
+- **The solver**: n1tol (9d0b8ae8; default 1e-62 in qd, 1e-34 in dd; `n1tol 1e-34` reproduces earlier qd runs). s1A_r and
+  s1B_r were computed with 1e-34: their residual away from u = −2 (≈ 2e-38 for u < −3) is probably this limit too
+  (plausible, not tested); their x-truncation residual at u = −2 (4e-36) is not.
+
+**How I would size (2, D*) and (1, D*).** A full-domain qd reference with the fixed tolerance would be a D* run, not the
+28 h D_A rerun (s1A/s1B cover D_A only), and costs ≈ 130 (2, D*) and ≈ 320 (1, D*) CPU-hours: not needed before
+production. What the sizing needs is (a) Λ₃/q at the rule's degrees and (b) the inter-element floor with converged N₁
+data; both can be measured on short qd pilots (6–8 columns at the case's cell size, the fixed solver, two layout-B
+elements that share a ξ-strip and a v-strip, tables at p = 55–60 and overlapK to order 4: a few hours each), and the
+rule's own certificates are the final check, since they bound its exact output. Expected (deduced from (1, D_A)):
+(2, D*) p ≈ 55–56, (1, D*) p ≈ 58–59, layout B in both; M from the x-rate near u* (seed 1 ≈ 1.6–1.9: M ≈ 250 at
+(1, D*), as estimated before).
