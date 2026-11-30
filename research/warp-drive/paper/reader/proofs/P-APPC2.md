@@ -54,12 +54,12 @@ So each element is used only on the inner nine tenths of its box in t and σ, ex
     (1, D*)     3     −761/100, −611/100  3/40     [−1821/200, −7447/1000], [−7777/1000, −5943/1000],
                                                    [−6273/1000, −4517/1000]
 
-The boxes are formed from the use intervals. For the ξ-interval [a, b] := [c_(i−1) − d, c_i + d] of the use intervals
-U_ij, let m be (a + b)/2 rounded to the nearest multiple of 1/1000, and h the least multiple of 1/1000 with
-(9/10)h ≥ max(b − m, m − a); in v let m and h be formed in the same way from [c′_(j−1) − d′, c′_j + d′] with 1/10000,
-a tie going to the even multiple. The box is [m − h, m + h], except that the box of each first element in ξ starts at
-ξ₀ rounded down to 1/1000, and that of each first element in v at 1/2, the other end being kept. So every other end
-lies outward of the end of the use interval by at least one ninth of the use interval's half-width.
+The boxes are formed from the use intervals. For the ξ-interval [y₁, y₂] := [c_(i−1) − d, c_i + d] of the use intervals
+U_ij, let m be (y₁ + y₂)/2 rounded to the nearest multiple of 1/1000, a tie going to the even multiple, and h the least
+multiple of 1/1000 with (9/10)h ≥ max(y₂ − m, m − y₁); in v let m and h be formed in the same way from
+[c′_(j−1) − d′, c′_j + d′] with 1/10000. The box is [m − h, m + h], except that the box of each first element in ξ starts
+at ξ₀ rounded down to 1/1000, and that of each first element in v at 1/2, the other end being kept. So each remaining
+end lies outward of the end of the use interval by at least one ninth of the use interval's half-width.
 
 The first ξ-box of every case begins at −1821/200, 2.01 × 10⁻⁵ below ξ₀ = −9.104979…. In u the ξ-boxes of D_A are
 [−10.000, −3.673] and [−4.395, −1.936] to three decimals; those of the second seed on D* are [−10.000, −1.747] and
@@ -1229,9 +1229,9 @@ target f. The allocated targets f_ij are [[eq:appc-target]], and B_ij is the lar
     (1, D*)     10^(−28.39)  10^(−28.81)  3 × 2      ⟨to be entered⟩ [[pending:computational-appc-1d]]
 
 The targets are those of the closing conditions of [[thm:tl5-hfpsi4]] at level four with the constants evaluated for the
-three cases; for the case (2, D_A) they are 10^(−20.46) and 10^(−20.57). For each element [[sec:appc-spot]] also gives
-the parameters of its certificate: the box 𝔅, ρ, N, the coverings of [[lem:appc-analytic]] (i) and (ii), the numbers
-r_s, q_R and M, and the numbers B^(ab)_(ij,α).
+three cases [[pending:computational-appc-targets]]; for the case (2, D_A) they are ϱ_t = 10^(−20.46) and f = 10^(−20.57).
+For each element [[sec:appc-spot]] also gives the parameters of its certificate: the box 𝔅, ρ, N, the coverings of
+[[lem:appc-analytic]] (i) and (ii), the numbers r_s, q_R and M, and the numbers B^(ab)_(ij,α).
 
 ### Digests and spot values {#sec:appc-spot}
 
@@ -1287,32 +1287,39 @@ item 2; assembler check: no problems).
   (exact divisions by 1 ± x and the solution of a 4 × 4 system of determinant −1/(Ω⁸R)), or the remark can be reduced
   to its last two sentences.
 - [[pending:computational-appc-parameters]]: the parameters of [[sec:appc-parameters]] are provisional. For (1, D_A) the
-  quantum is now p = 52 (B-SOLV §12): at p = 52 the certified overlap on the interior ξ-strip is Λ₃ = 1.16 × 10⁻²⁵, and
+  quantum is now p = 52 (B-SOLV §12), sized on the reference solution's tables ((p_ξ, p_v) = (28, 30), M = 124), not on
+  the rule's output: on those tables at p = 52 the certified overlap on the interior ξ-strip is Λ₃ = 1.16 × 10⁻²⁵, and
   element (2,2), the same in both layouts, has the certified order-3 bound B₃ = 1.13 × 10⁻²³ (its own part and the
   overlaps on that strip and the corner) against ϱ_t = 1.5 × 10⁻²², G0v's slightly stricter target (now
-  10^(−21.67) = 2.1 × 10⁻²²); its weighted bounds lie about eight decades below f, which does not bind. These overlaps
-  were certified in the draft's layout A, whose first boxes reached u < −10 and v < 1/2; there the side-quadrant parts
-  of the boxes carried the solution's continuation, whose growth floored the overlap on the v-strip next to (2,1) at
-  1.65 × 10⁻¹⁹ for every p ≥ 46 (B-SOLV §7.1, §12). Layout B, which def:appc-layouts states, removes that x-content: at
-  the column-17 checkpoint the top x-coefficients of element (1,1) at ξ ≈ −8.0 fall by eight decades at the top degree,
-  to the level of element (1,2) (B-SOLV §12). The certificate of the (2,1)/(2,2) strip in layout B is pending on the
-  reference run now finishing (B-SOLV §12). The cases (2, D*) and (1, D*) stay provisional: B-SOLV expects p ≈ 55–56 and
-  58–59, layout B in both, to be fixed on short pilots with the corrected reference solver (its N₁ data converged to the
-  working precision) by the ratio of the order-3 certificate to the quantum and the floor between elements, and checked
-  by the rule's own certificates. N_Ray = 40 was checked (NRAY): on a 30 × 30 grid of D_A at (p_ξ, p_v) = (26, 39) the
-  rule's N₁ data reach the exact fixed point of the sweep by sweep 20 and every later sweep reproduces them, for seed 1
-  at M = 16 and 184 and for seed 2 at M = 16; it is to be rechecked on each production grid before segment 0 (the spot
-  value "G_R after the N_Ray sweeps" records it). N_o, N_i are fixed once the iteration's convergence is measured at the
-  production M in every row; the remark [[rem:appc-rule-defined]] is then checked by the execution itself.
-- The targets (computational-appc-targets, resolved): those of [[sec:appc-outcomes]] are the level-four rule targets of
+  10^(−21.67) = 2.1 × 10⁻²²); its weighted bounds, formed at μ = 3 × 10⁻⁶, lie 8.7 decades below G0v's f, and by
+  deduction about eight below the present f at G0w's μ = 10⁻⁵, so f, though the smaller target, does not bind. These
+  overlaps were certified in the draft's layout A, whose first boxes reached u < −10 and v < 1/2; there the
+  side-quadrant parts of the boxes carried the solution's continuation, to whose growth B-SOLV (§7.1, §12) attributes
+  the floor of the overlap on the v-strip next to (2,1), 1.65 × 10⁻¹⁹ for every p ≥ 46. Layout B, which
+  [[def:appc-layouts]] states, removes that x-content: at the column-17 checkpoint the top x-coefficients of element
+  (1,1) at ξ ≈ −8.0 fall by eight decades at the top degree, to the level of element (1,2) (B-SOLV §12). Both strips and
+  the corner of (2,2) border a first element, whose box layout B changes, so all its overlaps are to be certified again
+  in layout B; that of the (2,1)/(2,2) strip is pending on the reference run now finishing (B-SOLV §12). The cases
+  (2, D*), (1, D*) and (2, D_A) stay provisional: B-SOLV expects, against G0v's targets, p ≈ 55–56 for (2, D*) and
+  58–59 for (1, D*), layout B in both, to be fixed on short pilots with the corrected reference solver (its N₁ data
+  converged to the working precision) by the ratio of the order-3 certificate to the quantum and the floor between
+  elements, and checked by the rule's own certificates. N_Ray = 40 was checked (NRAY): on a 30 × 30 grid of D_A at
+  (p_ξ, p_v) = (26, 39) the rule's N₁ data reach the exact fixed point of the sweep by sweep 20 and every later sweep
+  reproduces them, for seed 1 at M = 16 and 184 and for seed 2 at M = 16; it is to be rechecked on each production grid
+  before segment 0 (the spot value "G_R after the N_Ray sweeps" records it). N_o, N_i are fixed once the iteration's
+  convergence is measured at the production M in every row; the remark [[rem:appc-rule-defined]] is then checked by the
+  execution itself.
+- [[pending:computational-appc-targets]]: the targets of [[sec:appc-outcomes]] are the level-four rule targets of
   [[thm:tl5-hfpsi4]] (chapter 87, sec:tl5-hfpsi, Section 57.36), each the bound divided by ten, as G0w §2 evaluates
   them at the optimum μ = 10⁻⁵, 3 × 10⁻⁶, 10⁻⁶ and 3 × 10⁻⁵ for (1, D_A), (2, D*), (1, D*) and (2, D_A). f is the
-  stricter in all four cases, by 0.08, 0.29, 0.42 and 0.11 decades. Later sharpenings cannot invalidate them: each
-  later theorem of the chapter contains the earlier ones, its hypotheses following from theirs, so its targets are no
-  stricter and a residual within these meets its closing conditions too. For [[thm:tl5-hfpsi4]] against
+  smaller in all four cases, by 0.08, 0.29, 0.42 and 0.11 decades. Later sharpenings cannot invalidate them: each
+  later level-four theorem of the chapter contains the earlier ones, its hypotheses following from theirs, so its
+  targets are no stricter and a residual within these meets its closing conditions too. For [[thm:tl5-hfpsi4]] against
   [[thm:tl5-hfj4]] the theorem states it: each constant with index ψ is at most the one with index j it replaces, and
-  the hypotheses of [[thm:tl5-hfj4]] imply its own. Nothing on the targets is open; as for every earlier set, the
-  evaluation takes each constant as its supremum over the grid points of the evaluation (G0w §6).
+  the hypotheses of [[thm:tl5-hfj4]] imply its own. Which theorem and which figures are settled; what stays open is
+  the standing of the evaluation. As for every earlier set, it takes each constant as its supremum over the grid points
+  of the evaluation (G0w §6), which is not a bound over the whole domain, and the appendix text does not say so; the
+  coordinator decides whether the targets of a certificate may rest on it or the constants are bounded first.
 - [[pending:computational-appc-1a]], [[pending:computational-appc-2d]], [[pending:computational-appc-1d]] and
   [[pending:computational-appc-spot]]: the certified outcomes and every ⟨to be entered⟩ slot of [[sec:appc-spot]]
   (digests of the cases, blocks and hand-off states, block sums, spot coefficients, the intermediate values of the first
