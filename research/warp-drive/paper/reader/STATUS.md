@@ -29,6 +29,18 @@ M = 124, which the rule's M = 184 removes. Still pending: the own part of (2,1)B
 the reference; then segment 0 of (1, D_A) on the checkpoint branch, whose own certificates decide the strip, and the
 Zeno production.
 
+**Paused at the weekly usage limit (2026-11-30 ~16:30 UTC). To resume:**
+1. The layout B v-strip next to (2,1) was limited by the reference's x-resolution at M = 124 near u = −2 (B-SOLV
+   §12.M). The seed 1 D_A reference is being rerun as scratchpad/bsolv/s1C_r: layout B, M = 184, n1tol 1e-62. Resume it
+   with `cd scratchpad/bsolv/s1C_r && setsid nohup nice -n 5 ../solver_qd_fix s1C.cfg > run.out 2>&1 < /dev/null &`
+   (checkpoint s1C.ckpt) and keep a tracked background wait running, since the container is reclaimed when the session
+   is idle. If the scratchpad is gone, rebuild from the checkpoint branch ccr-af9edcf6-checkpoint: the binary from
+   solver/ (README build line, -DUSE_QD), the constants with `solver/consts.py 28 30 184`, and s1C.cfg from
+   scratch/bsolv/s1C_r/, then start from scratch (about 30 h on four cores, estimated).
+2. After DONE: the post-processing of B-SOLV's HANDOFF.md (coefficients, layout B tables at p = 52, overlaps of all four
+   elements, own parts), and the v-strip against ϱ_t = 2.14e-22.
+3. Then segment 0 of (1, D_A) by the rule, round 23 (the thresholds), and the D* pilots.
+
 **Solver.** 9d0b8ae8 ties the N₁ Raychaudhuri tolerance to the working precision (the old 1e-34 floored the σ-tails near
 1e-48 and caused the interior overlap floor of about 2e-28). The references for (2, D*) and (1, D*) may need a rerun with
 it (about 28 h on two cores).
