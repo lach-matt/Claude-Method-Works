@@ -102,3 +102,30 @@ When s1B_r ends: coef_qd s1B.elem s1B.coef; NAPP1=napp1B tables.py s1AB s1B.coef
 overlapK (NAPP1=napp1B) s1AB K=4 for (2,2) and (2,1) at p = 52 (the (2,1)/(2,2) v-strip is the question); then the
 own part of (2,1)B on σ-halves like c52split.sh if time; finish §12 (layout B, the N1 table, item 5, N_Ray, sizing of
 (2,D*)/(1,D*)), hand back.
+
+## SUCCESSOR STEPS (written 02:00 UTC 2026-11-30, budget pause). S = scratchpad dir, B = S/bsolv, SOL = repo solver/
+State: s1B_r (layout B qd reference of seed 1 D_A, PID 15912, detached, nice 5, 2 threads) at column 25/30; ETA DONE
+≈ 06:00–06:30 UTC (then 30 cheap Q2 cells; the log `B/s1B_r/s1B.log` ends "DONE: …"). Nothing else of mine runs; postB.sh
+and the monitor loops were stopped.
+0. **If the container restarted before DONE**: resume with the OLD binary (n1tol was 1e-34 then; the repository build
+   now defaults to 1e-62 and must not be used mid-run): `cd B/s1B_r && nohup nice -n 5 ../solver_qd s1B.cfg > run.out
+   2>&1 &` (B/solver_qd is the incref build from 2026-11-27). Check the log says RESUME. (Or the repository build with a
+   line `n1tol 1e-34` added to s1B.cfg.)
+1. **After DONE**: `cd B/s1B_r && nohup ./postB.sh > postB.log 2>&1 &` (resumable; each step skipped if done; nice 19):
+   - `s1B.coef` (coef_qd, 2 threads, ≈ 30 min);
+   - `tab/tab_52_z.pkl`: layout B tables at p = 52 (case `s1AB`, via NAPP1=B/napp1B: layout A with (1,·) from ξ = −9.105
+     and (·,1) from v = ½), text files deleted to save disk;
+   - `cert/ovB52K4_22.json/.log`, `cert/ovB52K4_21.json/.log`: overlapK to order 4 (320 bits) — **the (2,1)/(2,2)
+     v-strip is the question** (layout A: Λ₃ = 1.65e-19 for p ≥ 46; target ϱ_t = 10^−21.82 = 1.5e-22);
+   - `cert/msB52_21.out`: majorant scans for (2,1)B's σ-halves (box t ∈ [−1, 1], σ ∈ [0, 1] / [−1, 0]).
+   Then delete `s1B_r/s1B.ckpt` (1.45 GB, superseded). Disk was 8.9 GB free.
+2. **Own part of (2,1)B at p = 52** (cert3 K = 4 on the σ-halves, one at a time, nice 19, ≤ 8 GB each with a guard):
+   choose ρ from msB52_21.out (the smallest M), N from `python3 B/ana/nchoose2.py s1AB 2 1 M ρ1,ρ2,ρ3 1e-24 3 1.0 0.5`
+   (needs NAPP1=B/napp1B), then for h in 1/2, −1/2:
+   `NAPP1=B/napp1B nice -n 19 python3 B/ana/cert3split.py s1AB ../tab/tab_52_z.pkl 2 1 0 1 h 1/2 N1 N2 N3 ρ1 ρ2 ρ3 192 4 cB52_21_{hi,lo}.json`
+   in `B/s1B_r/cert/` (template with guard: `B/s1A_r/cert/c52split.sh`). Element (2,2)'s own part is certified already
+   (`B/s1A_r/cert/c52_22_{hi,lo}.json`: B₃ 1.12e-23, B₄ 2.68e-20).
+3. **Report**: B₃ = own + max Λ over the element's strips (orders ≤ 3, unweighted) against ϱ_t; weighted max over
+   orders ≤ 4 with μ^(k/2), μ = 3e-6, against f = 10^−21.96. Write it into §12 of S/reader/reports/B-SOLV.md (the
+   "pending on s1B_r" items) and hand back. Optional: (1,1)B/(1,2)B overlaps (same commands with i j = 1 1, 1 2).
+4. For (2, D*) and (1, D*): short pilots with the fixed solver (§12 "How I would size"), not a full reference.
