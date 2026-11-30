@@ -2,6 +2,33 @@
 
 **Final build (2026-11-20).** Every chapter CONFIRMED. PAPER.md assembled (4,579 labels, 0 problems; paper lint 0 hits; md5 ed137936047ddf5c5bd45a2fe9fe4fa3); PDF 1,948 A4 pages, no element over the measure, committed as research/warp-drive/paper/pdf/FIVE-DIMENSIONAL-VAIDYA-READERS-EDITION.pdf.
 
+## Work in progress (2026-11-30, paused for the usage budget)
+
+**Continuation constants, chapter 87 (rounds P-GRD19 to P-GRD22).** Each round: writer, independent reader, fixed copy
+adopted verbatim, merged, then measured (notes/reports/G0u.md, G0v.md, G0w.md).
+- Merged: sec:tl5-hfa (57.34, P-GRD19), sec:tl5-hfj (57.35, P-GRD20), sec:tl5-hfpsi (57.36, P-GRD22). Chapter 87 has
+  9,468 lines; lint 0 hits (5,408 labels), assemble --check 0 problems.
+- Held unmerged by decision: proofs/P-GRD21.md (sec:tl5-hfchi, forms over S³; proved, gain at most +0.025).
+- Latest targets (G0w, cases s1 D_A / s2 D_A / s1 D* / s2 D*): level 6 −27.544 / −25.312 / −36.473 / −31.904, level 4
+  −20.749 / −19.566 / −27.812 / −24.632.
+- Next (P-GRD23): the thresholds. 1/(4 sup k₃) binds 𝔰₁^v in D_A and 𝔰_θ in D*; doubling 1/(2 sup k₃) prices +0.10 to
+  +0.29 at level 6 (G0w §5). Some level-4 prices were not run.
+
+**Appendix C, the approximant by rule (P-APPC2, confirmed, unmerged).** Amendment pending:
+- the targets table: G0w item 6 under thm:tl5-hfpsi4 (f/10; ϱ/10): (1, D_A) −21.75; −21.67, (2, D*) −25.63; −25.34,
+  (1, D*) −28.81; −28.39;
+- the parameters: p = 52 for (1, D_A) (notes/reports/B-SOLV.md §12; element (2,2) certified, B₃ = 1.13e-23);
+- def:appc-layouts: layout B (wording in B-SOLV §12), pending the layout B certificates from the reference run s1B_r;
+- the h_ξ·h_v sentence.
+Then a reader, segment 0 of (1, D_A) on the checkpoint branch, and the Zeno production.
+
+**Solver.** 9d0b8ae8 ties the N₁ Raychaudhuri tolerance to the working precision (the old 1e-34 floored the σ-tails near
+1e-48 and caused the interior overlap floor of about 2e-28). The references for (2, D*) and (1, D*) may need a rerun with
+it (about 28 h on two cores).
+
+**Saved state.** The session's working files (evaluator programs and records, B-SOLV's notes and certificates, the
+reference line for segment 0, the agent briefs) are on the never-merged branch ccr-af9edcf6-checkpoint (5de4ed47).
+
 A chapter is **confirmed** when a second independent reading finds no Major and no minor finding left; nits left at
 that point go to the integration pass. "Depends on S4" marks chapters that use S4's tame estimates, which are being
 repaired (INTEGRATION.md, S4 Major 1) and must be re-checked when the repair lands.
