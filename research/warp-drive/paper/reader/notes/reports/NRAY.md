@@ -22,8 +22,10 @@ Only N_Ray and M were varied. Digests (first 16 hex digits):
 | seed 2, M = 16 | – | 196b8fc5… | 017bd267… | **46e33096…** | 46e33096… | – | 46e33096… | – |
 
 **Finding.**
-- The N₁ data reach the exact fixed point of the floored 320-bit sweep map between 16 and 20 sweeps, in both seeds and at both M. Every later sweep reproduces them bit for bit.
-- So N_Ray = 40 leaves at least 20 sweeps of margin. The rule's G_R on N₁ carries no iteration error, only the rounding of the arithmetic the rule defines.
+- The N₁ data reach the exact fixed point of the floored 320-bit sweep map between 16 and 20 sweeps, in both seeds and
+  at both M. Every later sweep reproduces them bit for bit.
+- So N_Ray = 40 leaves at least 20 sweeps of margin. The rule's G_R on N₁ carries no iteration error, only the rounding
+  of the arithmetic the rule defines.
 - The reference solver's fault does not recur in the rule: the rule fixes the count rather than stopping on a tolerance.
 
 **Not checked.** The D* domains and the production grids (ncol, nrow), which are still pending in sec:appc-parameters,
