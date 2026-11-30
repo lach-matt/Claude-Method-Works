@@ -577,3 +577,33 @@ elements that share a ξ-strip and a v-strip, tables at p = 55–60 and overlapK
 rule's own certificates are the final check, since they bound its exact output. Expected (deduced from (1, D_A)):
 (2, D*) p ≈ 55–56, (1, D*) p ≈ 58–59, layout B in both; M from the x-rate near u* (seed 1 ≈ 1.6–1.9: M ≈ 250 at
 (1, D*), as estimated before).
+
+### 12.L Layout B at p = 52: the certificates of the run s1B_r (2026-11-30, coordinator)
+
+The layout B reference run s1B_r finished (930 cells, DONE at 09:07 UTC, after six container restarts resumed from its
+column checkpoints, the last columns on four threads). The post-processing produced the coefficients, the layout B tables
+at p = 52 (case s1AB) and the overlap certificates to order 4 for (2,2) and (2,1) (`s1B_r/cert/ovB52K4_22.log`,
+`ovB52K4_21.log`). Certified Λ by order (t, σ, x), computed:
+
+| element, strip | max dF | Λ₀ | Λ₃ | Λ₄ |
+|---|---|---|---|---|
+| (2,2), interior ξ-strip | 4.81e-46 | 2.18e-35 | 9.86e-26 | 1.15e-22 |
+| (2,2), v-strip with (2,1) | 3.13e-41 | 1.10e-31 | **2.02e-22** | 1.66e-19 |
+| (2,2), corner | 8.99e-45 | 1.50e-36 | 7.87e-28 | 9.04e-25 |
+| (2,1), ξ-strip | 3.47e-47 | 8.37e-37 | 2.41e-26 | 5.55e-23 |
+| (2,1), v-strip with (2,2) | 3.13e-41 | 1.10e-31 | **1.76e-22** | 1.42e-19 |
+| (2,1), corner | 9.00e-45 | 1.51e-36 | 9.16e-28 | 1.04e-24 |
+
+- **Layout B removes the side-quadrant floor:** the v-strip next to (2,1) falls from Λ₃ = 1.65e-19 (layout A, every
+  p ≥ 46) to 1.76e-22 / 2.02e-22, three decades.
+- **It does not leave margin there.** Against the current target ϱ_t = 10^(−21.67) = 2.14e-22 (thm:tl5-hfpsi4, G0w) the
+  strip passes by 0.08 / 0.03 decades before the own parts; with (2,2)'s certified own part (B₃ own 1.12e-23) the total
+  is 2.13e-22, at the target. Against G0v's 1.5e-22 it fails. Any factor for converting the (t, σ, x)-derivatives into
+  the norm's derivatives (§12 allowed up to 10; the chart factors alone are at most 3.8 at order 3) puts it above.
+- **It is not the quantum.** max dF on the v-strip is 3.13e-41, eleven decades above q = 10⁻⁵², so raising p does not
+  lower it. Deduced: it is the elements' mismatch from the reference's own x-truncation at M = 124 near u = −2 (the
+  residual 4e-36 there, §11; (2,2)'s own part is 98 % the same cause). At the rule's M = 184 that part is expected to fall
+  by about 19 decades (§12, deduced), so the rule's own certificates, not this reference, decide the strip.
+- The weighted order-4 terms do not bind: μ²Λ₄ ≤ 1.7e-29 at μ = 10⁻⁵ against f = 10^(−21.75).
+- Not done: the own part of (2,1)B (the majorant scan `msB52_21.out` gives M = 6.1e16 at ρ = (2.3, 2.0, 1.4); the other
+  three ρ failed), and the overlaps of (1,1)B, (1,2)B.

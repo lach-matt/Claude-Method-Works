@@ -23,8 +23,11 @@ adopted verbatim, merged, then measured (notes/reports/G0u.md, G0v.md, G0w.md).
 - def:appc-layouts states the construction of the boxes (all 22 printed ends reproduced exactly; the boxes were
   already layout B's);
 - (iv) says how h_ξ ⊙ h_v and h_v ⊙ h_v are formed in I_𝔻.
-Still pending: the layout B certificates of every strip next to a first element (the reference run s1B_r finishing),
-then segment 0 of (1, D_A) on the checkpoint branch, and the Zeno production.
+Layout B on the reference (B-SOLV §12.L): the v-strip next to (2,1) falls from Λ₃ = 1.65e-19 to 2.02e-22, at the
+target 2.14e-22 with no margin; it is not the quantum (max dF 3.1e-41) but, deduced, the reference's x-truncation at
+M = 124, which the rule's M = 184 removes. Still pending: the own part of (2,1)B and the overlaps of (1,1)B, (1,2)B on
+the reference; then segment 0 of (1, D_A) on the checkpoint branch, whose own certificates decide the strip, and the
+Zeno production.
 
 **Solver.** 9d0b8ae8 ties the N₁ Raychaudhuri tolerance to the working precision (the old 1e-34 floored the σ-tails near
 1e-48 and caused the interior overlap floor of about 2e-28). The references for (2, D*) and (1, D*) may need a rerun with
