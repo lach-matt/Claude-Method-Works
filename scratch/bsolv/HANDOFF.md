@@ -129,3 +129,16 @@ and the monitor loops were stopped.
    orders ≤ 4 with μ^(k/2), μ = 3e-6, against f = 10^−21.96. Write it into §12 of S/reader/reports/B-SOLV.md (the
    "pending on s1B_r" items) and hand back. Optional: (1,1)B/(1,2)B overlaps (same commands with i j = 1 1, 1 2).
 4. For (2, D*) and (1, D*): short pilots with the fixed solver (§12 "How I would size"), not a full reference.
+
+## 2026-11-30 16:20 UTC (coordinator): s1C_r, the reference rerun at M = 184 with the fixed solver
+- Diagnosis of layout B's v-strip (2,1)/(2,2) at p = 52 (scratchpad/vdiag/diag.out): the elements' difference grows
+  4–5 decades from the strip's left end to ξ = −6.91 (u ≈ −2), peaks at x ≈ −0.25..0, is flat in v, and its
+  x-coefficients do not decay (≈ 2e-50 to the last degree): x under-resolved at M = 124 where ρ_x ≈ 2.1 (2.1^−124 ≈ 1e-40).
+- Rerun: `B/s1C_r/s1C.cfg` = s1B.cfg with M 184, consts c_28_30_184.bin, out s1C, n1tol 1e-62; binary `B/solver_qd_fix`
+  (the repository build of 9d0b8ae8). Resume after a restart: `cd B/s1C_r && setsid nohup nice -n 5 ../solver_qd_fix
+  s1C.cfg > run.out 2>&1 < /dev/null &` and check s1C.log for RESUME. The container is reclaimed when the session is
+  idle: keep a tracked background wait running while it computes.
+- After DONE: the same post-processing as postB.sh with s1C (coef_qd, tables.py s1AB at p = 52, overlapK (2,2), (2,1),
+  then (1,1), (1,2), and cert3split for the own parts), and compare the v-strip with 2.14e-22.
+- Deleted to free disk: s1A_r's .elem/.coef/.jets and its tables other than tab_52_z.pkl; s1B_r/s1B.ckpt. postB2 (M = 124
+  overlaps (1,1), (1,2) and (2,1)'s own part) stopped: superseded by s1C_r.

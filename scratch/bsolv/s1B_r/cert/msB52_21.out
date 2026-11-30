@@ -1,0 +1,8 @@
+rho (2.3, 2.4, 1.45) failed: Re R not bounded below: 1.89386 - 8.68602e+12
+rho (2.3, 2.2, 1.4) failed: Re R not bounded below: 1.91858 - 2.49867e+07
+rho (2.3, 2.0, 1.4) failed: Re R not bounded below: 1.93618 - 530.536
+rho (2.3, 2.4, 1.3) failed: Re R not bounded below: 1.89386 - 1.67151e+09
+rho (2.3, 2.4, 1.45) failed: interval Newton for the seed did not contract
+rho (2.3, 2.2, 1.4) failed: Re R not bounded below: 1.51624 - 14089.9
+rho (2.3, 2.0, 1.4) M = 6.132e+16
+rho (2.3, 2.4, 1.3) failed: interval Newton for the seed did not contract
