@@ -14,13 +14,17 @@ adopted verbatim, merged, then measured (notes/reports/G0u.md, G0v.md, G0w.md).
 - Next (P-GRD23): the thresholds. 1/(4 sup k₃) binds 𝔰₁^v in D_A and 𝔰_θ in D*; doubling 1/(2 sup k₃) prices +0.10 to
   +0.29 at level 6 (G0w §5). Some level-4 prices were not run.
 
-**Appendix C, the approximant by rule (P-APPC2, confirmed, unmerged).** Amendment pending:
-- the targets table: G0w item 6 under thm:tl5-hfpsi4 (f/10; ϱ/10): (1, D_A) −21.75; −21.67, (2, D*) −25.63; −25.34,
-  (1, D*) −28.81; −28.39;
-- the parameters: p = 52 for (1, D_A) (notes/reports/B-SOLV.md §12; element (2,2) certified, B₃ = 1.13e-23);
-- def:appc-layouts: layout B (wording in B-SOLV §12), pending the layout B certificates from the reference run s1B_r;
-- the h_ξ·h_v sentence.
-Then a reader, segment 0 of (1, D_A) on the checkpoint branch, and the Zeno production.
+**Appendix C, the approximant by rule (P-APPC2, confirmed, unmerged).** Amended and confirmed again on 2026-11-30
+(A-APPC2, notes/reviews/R-A-APPC2.md: 0 M, 3 m, 8 n, fixed copy b9a9c802):
+- the targets are thm:tl5-hfpsi4's (G0w): (1, D_A) 10^(−21.67) / 10^(−21.75), (2, D*) 10^(−25.34) / 10^(−25.63),
+  (1, D*) 10^(−28.39) / 10^(−28.81). The targets marker stays open on one question for the author: whether a certificate
+  may rest on constants evaluated as suprema over the evaluation's grid points;
+- p = 52 for (1, D_A); the D* rows stay provisional;
+- def:appc-layouts states the construction of the boxes (all 22 printed ends reproduced exactly; the boxes were
+  already layout B's);
+- (iv) says how h_ξ ⊙ h_v and h_v ⊙ h_v are formed in I_𝔻.
+Still pending: the layout B certificates of every strip next to a first element (the reference run s1B_r finishing),
+then segment 0 of (1, D_A) on the checkpoint branch, and the Zeno production.
 
 **Solver.** 9d0b8ae8 ties the N₁ Raychaudhuri tolerance to the working precision (the old 1e-34 floored the σ-tails near
 1e-48 and caused the interior overlap floor of about 2e-28). The references for (2, D*) and (1, D*) may need a rerun with
