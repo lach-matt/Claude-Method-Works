@@ -607,3 +607,17 @@ at p = 52 (case s1AB) and the overlap certificates to order 4 for (2,2) and (2,1
 - The weighted order-4 terms do not bind: μ²Λ₄ ≤ 1.7e-29 at μ = 10⁻⁵ against f = 10^(−21.75).
 - Not done: the own part of (2,1)B (the majorant scan `msB52_21.out` gives M = 6.1e16 at ρ = (2.3, 2.0, 1.4); the other
   three ρ failed), and the overlaps of (1,1)B, (1,2)B.
+
+### 12.M What limits the v-strip, and the rerun (2026-11-30, coordinator)
+
+The two elements' signed difference on the v-strip, evaluated exactly from the p = 52 tables on a 9 × 9 × 9 grid of the
+strip (`scratchpad/vdiag/diag.out`), computed, in the field m (the others alike):
+- it grows from 3.6e-49 at the strip's left end (ξ = −7.955) to 6.9e-43 at its right end (ξ = −6.908, near u = −2);
+- in x it peaks at x ≈ −0.25 to 0 (2.2e-43, 6.9e-43) and falls to 1e-48 at x = ±1;
+- in v it is flat within a factor of ten, with nothing at the row boundaries, so it is not the N₁ tolerance;
+- its x-coefficients do not decay: about 2e-50 at each of the last five degrees, against 1e-57 in ξ.
+
+So the strip is limited by the reference's x-resolution where the solution's x-analyticity is lowest: ρ_x ≈ 2.1 near
+u = −2 (§11) gives 2.1^−124 ≈ 1e-40 at M = 124, the size of the mismatch. The rule's M = 184 gives about 2e-60. The
+reference is being rerun as `s1C_r`: layout B, M = 184, n1tol 1e-62 (the repository solver of 9d0b8ae8), otherwise as
+s1B_r. Its certificates replace those of §12.L.
