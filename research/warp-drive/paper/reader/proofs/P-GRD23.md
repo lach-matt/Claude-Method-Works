@@ -86,7 +86,7 @@ number with 0 < 𝔰₁ ≤ 𝔰_♭, let 𝔨_♯, k₁^(j,·,z), k₂^z, 𝔵^
 [[sec:tl5-hfpsi]] that contains 𝔰₁^v be formed with 𝔰₁ in place of 𝔰₁^v, and suppose that 𝔵^z < 1. If 𝔰 ≤ 𝔰₁ on Q(a, b),
 or on Q(t, b) in the lemmas on the products of level four, then each lemma of [[sec:tl5-hfz]] to [[sec:tl5-hfpsi]] whose
 hypothesis is 𝔰 ≤ 𝔰₁^v on that set, directly or through the setting of another such lemma, holds with 𝔰₁ in place of
-𝔰₁^v.
+𝔰₁^v, its comparisons of constants with those they replace excepted.
 
 *Proof.* The hypothesis 𝔰 ≤ 𝔰₁^v enters these lemmas, and the lemmas of [[sec:tl5-hfs]] to [[sec:tl5-hfy]] whose proofs
 they repeat, in three ways only. (i) Through 𝔰 ≤ 𝔰_♭, |H| ≤ 1/8 and 𝔰 ≤ 1: in the proof of [[lem:tl5-hfy-abs]], which
@@ -103,7 +103,7 @@ or 𝔵^ψ, and the argument with t of [[lem:tl5-hfq-theta]] from t ≤ 1 + 𝔵
 numbers 𝔰_g(p) and t being finite; these steps need only 𝔵 < 1. No other property of 𝔵^z, 𝔵^ψ or 𝔵^ψ_q enters the proofs
 of the bounds. The further properties 𝔰₁^v ≤ 1/16, 𝔵 ≤ 1/4 and 𝔵^z ≤ 1/6 that the definition of 𝔰₁^v gives are used only
 in the comparisons of each set of constants with the one it replaces: in the last claims of [[lem:tl5-hfz-abs]] and
-[[lem:tl5-hfz-c1]] and of the theorems, never in a bound. So the proofs hold as written with 𝔰₁ in place of 𝔰₁^v. ∎
+[[lem:tl5-hfz-c1]] and of the theorems, never in a bound. So the bounds hold as written with 𝔰₁ in place of 𝔰₁^v. ∎
 
 **Lemma {#lem:tl5-hftheta-rec}** (The second derivatives at the orders of their factors.) In the setting of
 [[lem:tl5-hftheta-small]], with 𝔰 ≤ 𝔰₁ on Q(a, b), let 𝔵^ψ be formed with 𝔰₁ as there. Then the bound of the second
@@ -141,7 +141,7 @@ formed with 𝔰₁ in place of 𝔰₁^v wherever 𝔰₁^v enters them: in �
 ε, and in every constant formed from these; and with 1 − 𝔵^ψ and 2𝔵^ψ in place of 1 − 𝔵^z and 2𝔵^z in the parts with 𝒟_g
 and 𝒥_g of the bounds of the second derivatives, as in [[lem:tl5-hftheta-rec]], and so in every constant formed from
 these parts: in 𝔨_A, λ_t^μ and λ_t^(μ,2), and in the denominators of the nonlinear parts of 𝔩_D^ψ(𝔚), 𝔩_J^ψ(𝔚) and
-𝔩^ψ(𝔙) in all their forms, which become (43n)^(1/2) 𝔵^ψ/(1 − 𝔵^ψ), (43n)^(1/2) 𝔵^ψ (k₁^p − k₁^D + 2)/(1 − 𝔵^ψ) and
+𝔩^ψ(𝔙) in all their forms, which become k₁^D (43n)^(1/2) 𝔵^ψ/(1 − 𝔵^ψ), (43n)^(1/2) 𝔵^ψ (k₁^p − k₁^D + 2)/(1 − 𝔵^ψ) and
 n^(1/2) 𝔵^ψ (k₁^(j,μ,p) + 2)/(1 − 𝔵^ψ), the parts with ϱ keeping 𝔵^z. Let S_F^Θ, S_M^Θ, ε_M^Θ, 𝔯^Θ and ε^Θ be S_F^ψ,
 S_M^ψ, ε_M^ψ, 𝔯^ψ and ε^ψ so formed, and put
 
@@ -163,8 +163,8 @@ are admissible for (𝔅_N, E_o^N, E_i^N); (c) η_Θ > 0, the closing condition
 and 𝔰_*^Θ < 𝔰₁. Then there is a solution g of the reduced problem on D^κ with Y_σ(g) ≤ Y_Θ for every σ ∈ [1/2, v*], and
 the other conclusions of [[thm:tl5-hf4]] hold with 𝔰_*^Θ in place of 𝔰_*. The number 𝔰₁^v of [[def:tl5-hfv-constants]]
 satisfies [[eq:tl5-hftheta-s1]]; with 𝔰₁ = 𝔰₁^v each constant with index Θ is at most the one with index ψ it replaces,
-η_Θ ≥ η_ψ, A_Θ ≤ A_ψ, B_Θ ≤ B_ψ, Y_Θ ≤ Y_ψ and 𝔰_*^Θ ≤ 𝔰_*^ψ, with equality when 𝔵^z is taken for 𝔵^ψ in the parts with
-𝒟_g and 𝒥_g; so the hypotheses of [[thm:tl5-hfpsi4]] imply these.
+η_Θ ≥ η_ψ, A_Θ ≤ A_ψ, B_Θ ≤ B_ψ, Y_Θ ≤ Y_ψ and 𝔰_*^Θ ≤ 𝔰_*^ψ, with equality when 𝔵^z is taken for 𝔵^ψ in X^Θ
+([[eq:tl5-hftheta-rec]]); so the hypotheses of [[thm:tl5-hfpsi4]] imply these.
 
 *Proof.* The proof of [[thm:tl5-hfpsi4]] applies with 𝔰₁ in place of 𝔰₁^v and with the constants with index Θ, ε^Θ, 𝔯^Θ,
 η_Θ, A_Θ, B_Θ, Y_Θ, 𝔰_*^Θ[𝔜] and [[eq:tl5-hftheta-closing4]] in place of those with index ψ, the number 𝔜 being chosen
@@ -185,21 +185,21 @@ through 𝔨_A, on the faces through λ_t^μ and λ_t^(μ,2), and in the proofs 
 with index Θ.
 
 *Steps 2 and 3.* The face densities of J̃ and the linear bulk with the weight are bounded by [[lem:tl5-hfv-close]] in
-the form of [[lem:tl5-hftheta-quasi]] (c), with (b); the bounds at a point and on the faces hold under 𝔰 ≤ 𝔰₁ on D^κ_s
-by [[lem:tl5-hftheta-small]], with the constants with index Θ, and the rest of these steps is formed from them in the
-same way for all values of the constants.
+the form of [[lem:tl5-hftheta-quasi]] (c), with hypothesis (b); the bounds at a point and on the faces hold under 𝔰 ≤ 𝔰₁
+on D^κ_s by [[lem:tl5-hftheta-small]], with the constants with index Θ, and the rest of these steps is formed from them
+in the same way for all values of the constants.
 
 *The persistence of regularity.* The proofs of [[lem:tl5-hf-persistence]] and [[lem:tl5-hf4-persistence]] use the a
 priori estimate through |H| ≤ 1/8, which 𝔰 ≤ 𝔰₁ ≤ 𝔰_♭ ≤ 1/8 gives; through the bounds of the quasilinear term on each
-family of faces, for which θ̂₁ |H| ≤ ϑ₁ and θ̂₂ |H| ≤ ϑ₂ serve, by [[lem:tl5-hftheta-quasi]] (a), with the rates of (b);
-and at level four through a bound of |D̂²Ψ_B|, |B| ≤ 3, at every point by a constant times 𝒥₁ + ϱ, which
+family of faces, for which θ̂₁ |H| ≤ ϑ₁ and θ̂₂ |H| ≤ ϑ₂ serve, by [[lem:tl5-hftheta-quasi]] (a), with the rates of
+hypothesis (b); and at level four through a bound of |D̂²Ψ_B|, |B| ≤ 3, at every point by a constant times 𝒥₁ + ϱ, which
 [[lem:tl5-hfz-abs]] in the form of [[lem:tl5-hftheta-small]] gives, as 𝔰 ≤ 𝔰₁ on D^κ_s, μ ≤ 1 and 𝔵^z < 1. So (H2) holds
 as there.
 
 For the last claims, 𝔰₁^v ≤ 𝔰₀/2 ≤ 𝔰_♭, 𝔰₁^v ≤ c_* κ_m/2 and 𝔰₁^v ≤ 𝔰_(θ,v) ≤ 𝔰_(θ,Θ) by [[lem:tl5-hftheta-quasi]] (c),
 and 𝔵^z ≤ 1/6 by [[lem:tl5-hfz-abs]]; so 𝔰₁^v satisfies [[eq:tl5-hftheta-s1]]. The cap 𝔰_(θ,Θ) enters only
 [[eq:tl5-hftheta-s1]], so with 𝔰₁ = 𝔰₁^v the constants with index Θ differ from those with index ψ only by 𝔵^ψ in place
-of 𝔵^z in the parts with 𝒟_g and 𝒥_g. As 𝔵^ψ ≤ 𝔵^z, and (k + 2x)/(1 − x) and x/(1 − x) are increasing in x ∈ [0, 1),
+of 𝔵^z in the parts with 𝒟_g and 𝒥_g. As 𝔵^ψ ≤ 𝔵^z, and (k + 2x)/(1 − x) and 1/(1 − x) are increasing in x ∈ [0, 1),
 each replaced number is at most the one it replaces, and equal to it with 𝔵^z for 𝔵^ψ; every constant with index ψ is
 nondecreasing in these numbers, through maxima, minima, sums, products, integrals and suprema with nonnegative
 coefficients, so each constant with index Θ is at most the one it replaces. Then η_Θ ≥ η_ψ, A_Θ ≤ A_ψ, B_Θ ≤ B_ψ, Y_Θ ≤
@@ -239,15 +239,15 @@ formed under 𝔰 ≤ 𝔰₁^v and the absorptions cost 1/(1 − 𝔵), since [
 values below 1, so that term only kept 𝔵 ≤ 1/4 and 𝔵^z ≤ 1/6. Likewise the factor 1/2 of 𝔰₀/2 kept 𝔰 ≤ 𝔰_* < 𝔰₁ below
 the threshold 𝔰₀ of [[lem:tl5-hf-linfty]] in Step 1 of [[prop:tl5-hf-bootstrap]], whereas the set Σ_* of the proof of
 [[thm:tl5-hfy]] is formed with 𝔰₁^v itself, and the smallness enters the bounds through 𝔰 ≤ 𝔰_♭, |H| ≤ 1/8 and 𝔰 ≤ 1,
-which 𝔰₁ ≤ 𝔰_♭ keeps. A larger 𝔰₁ costs through 𝔵^z, 𝔵^ψ, 𝔵^ψ_q, 𝔨_♯, the factors (1 − 𝔰₁)⁻¹ and the term with ϱ of ε,
-all nondecreasing in 𝔰₁, which is why 𝔰₁ is left free in [[eq:tl5-hftheta-s1]]; the condition 𝔵^z < 1 takes the place of
-𝔵 ≤ 1/4. The denominators 1 − 𝔵^z of the bound of the second derivatives came from closing its induction with one bound
-for all the lengths; with [[lem:tl5-hfpsi-nl]] as the step only the parts with ϱ need 𝔵^z there, as the factors of their
-monomials keep it, and the larger 𝔵^z that a larger 𝔰₁ brings then enters only through the parts with ϱ (P_ϱ, C_(1,ϱ),
-ς_t and the terms with ϱ of the products and of ε) and, with option (a) at N ≥ 6, through the factor in front of the
-maxima of the bounds at a point. The counts, the recovery constants, the weights, the forms and the rates are unchanged.
-As for [[thm:tl5-hf]] and [[thm:tl5-hf4]], the hypotheses of [[thm:tl5-hftheta4]] and [[thm:tl5-hftheta]] are
-established in this paper for no background at 10 l5.
+which 𝔰₁ ≤ 𝔰_♭ keeps. A larger 𝔰₁ costs through 𝔵^z, 𝔵^ψ, 𝔵^ψ_q, 𝔨_♯, K_rec^r, the factors (1 − 𝔰₁)⁻¹ and the term with
+ϱ of ε, all nondecreasing in 𝔰₁, which is why 𝔰₁ is left free in [[eq:tl5-hftheta-s1]]; the condition 𝔵^z < 1 takes the
+place of 𝔵 ≤ 1/4. The denominators 1 − 𝔵^z of the bound of the second derivatives came from closing its induction with
+one bound for all the lengths; with [[lem:tl5-hfpsi-nl]] as the step only the parts with ϱ need 𝔵^z there, as the
+factors of their monomials keep it, and the larger 𝔵^z that a larger 𝔰₁ brings then enters only through the parts with ϱ
+(P_ϱ, C_(1,ϱ), ς_t and the terms with ϱ of the products and of ε) and, with option (a) at N ≥ 6, through the factor in
+front of the maxima of the bounds at a point. The counts, the weights, the forms and the rates are unchanged, and the
+recovery constants are formed with 𝔰₁. As for [[thm:tl5-hf]] and [[thm:tl5-hf4]], the hypotheses of [[thm:tl5-hftheta4]]
+and [[thm:tl5-hftheta]] are established in this paper for no background at 10 l5.
 
 ### Placement
 
@@ -275,8 +275,12 @@ established in this paper for no background at 10 l5.
 *3. Nothing else changes.* No earlier text is edited: the sites listed in the Comparison keep their texts, and the new
 statements refer to them. Merged at HEAD 56924576 the section is Section 57.37, with Lemmas 57.291–57.293, Definition
 57.294, Theorems 57.295 and 57.296, Remark 57.297 and the displays (57.209)–(57.215), and the chapter has 9,893 lines,
-the section at 87:9644–9893; 0 of the 5,412 numbers already printed change. Nothing in this section refers
-to P-GRD21; if that section is merged, only these numbers shift.
+the section at 87:9644–9893; 0 of the 5,412 numbers already printed change. Nothing in this section refers to P-GRD21;
+if that section is merged, only these numbers shift. P-RIG0 (sec:tl5-hfxi, adopted, not merged) is also placed after
+[[rem:tl5-hfpsi-what]], and its Placement item 4 proposes this section first; the numbers above assume that order. If
+P-RIG0 is merged first, this section goes between [[rem:tl5-hfpsi-what]] and sec:tl5-hfxi, item 2 applies as written,
+P-RIG0's pointer line moves to the end of [[rem:tl5-hftheta-what]] as its item 4 states, and the numbers of sec:tl5-hfxi
+shift by this section's counts.
 
 ### Comparison and the factors for the evaluation
 
@@ -293,11 +297,11 @@ every earlier theorem at its levels in the range where that one contains it. Exa
   lem:tl5-hftheta-quasi (c); and 𝔵^z ≤ 1/6 < 1 by lem:tl5-hfz-abs (87:6647–6648);
 - the cap 𝔰_(θ,Θ) enters only eq:tl5-hftheta-s1, so with 𝔰₁ = 𝔰₁^v the constants with index Θ differ from those with
   index ψ only by 𝔵^ψ in place of 𝔵^z in the parts with 𝒟_g and 𝒥_g of the bound of the second derivatives; 𝔵^ψ ≤ 𝔵^z
-  (lem:tl5-hfpsi-nl), (k + 2x)/(1 − x) and x/(1 − x) increase in x ∈ [0, 1), and every constant with index ψ is
+  (lem:tl5-hfpsi-nl), (k + 2x)/(1 − x) and 1/(1 − x) increase in x ∈ [0, 1), and every constant with index ψ is
   nondecreasing in 𝔨_A, λ_t^μ, λ_t^(μ,2) and the 𝔩 (through maxima, minima, sums, products, integrals and suprema with
   nonnegative coefficients, as P-GRD22's containment uses); so each constant with index Θ is at most the one it
-  replaces, η_Θ ≥ η_ψ, A_Θ ≤ A_ψ, B_Θ ≤ B_ψ, Y_Θ ≤ Y_ψ and 𝔰_*^Θ ≤ 𝔰_*^ψ, with equality when 𝔵^z is taken for 𝔵^ψ (the
-  last claims of the theorems and the last paragraph of the proof of thm:tl5-hftheta4).
+  replaces, η_Θ ≥ η_ψ, A_Θ ≤ A_ψ, B_Θ ≤ B_ψ, Y_Θ ≤ Y_ψ and 𝔰_*^Θ ≤ 𝔰_*^ψ, with equality when 𝔵^z is taken for 𝔵^ψ in X^Θ
+  (the last claim of thm:tl5-hftheta4 and the last paragraph of its proof).
 
 The reduction is by inequality at 𝔰₁ = 𝔰₁^v, with equality when 𝔵^z is taken for 𝔵^ψ, which lem:tl5-hfpsi-nl allows as
 an upper bound; the present closing conditions stay valid beside the new ones, as no earlier theorem is changed. Both
@@ -306,19 +310,21 @@ compared with the old: each is nondecreasing in 𝔰₁ (through 𝔵^z, 𝔵^ψ
 ε), while the condition 𝔰_*^Θ < 𝔰₁ gains with 𝔰₁; the theorem leaves 𝔰₁ free for that reason.
 
 **The letter Θ.** Section letters taken are none, 4, g, s, t, q, v, w, x, y, z, p, u, d, e, c, f, k, n, r, a, j and ψ; χ
-is reserved by P-GRD21 (unmerged); l, h and ♯ are constant indices; b, i, m and o are not free as indices (P-GRD22's
-note); ♭ and ♮ are taken. P-GRD22 found ψ the last lowercase Greek letter (χ and omicron aside) absent after the heading
-of sec:tl5-hf (87:3650). The upper-case Θ occurs in 87 only before that heading, at 87:969–3100: the numbers Θ_γ,
-Θ_n^(a) of the polynomial enclosure (87:969–1006), the maps Θ(c, λ, y) of the null geodesics (87:1841–1857, 2395–2401,
-2605–2633) and Θ := (A² + B²)^(1/2) (87:3077–3100), all more than 6,400 lines before this section; it recalls θ_H, the
-subject of the first change. No 𝔰_(θ,Θ), η_Θ, A_Θ, B_Θ, Y_Θ, S_F^Θ, S_M^Θ, ε_M^Θ, 𝔯^Θ, ε^Θ or 𝔰_*^Θ occurs, and no θ̂₁,
-θ̂₂, 𝒬₀, 𝒬₁, 𝔪₀, 𝔪₁, ℓ₊, ℓ₋ or t_M (checked by grep); 𝒫, 𝒬, ỹ and θ̂ occur only before 87:3650 (the set 𝒫 := 𝒪 ∖ D_s at
-87:1623, 𝒬 := ℝ² × S³ at 87:1175, the coordinates (u, ỹ) at 87:1742 and the coframe θ̂^A at 87:2027), and the new 𝒫, 𝒬₀,
-𝒬₁, ỹ are local to the proof of lem:tl5-hftheta-quasi. The labels are ASCII, prefix tl5-hftheta (as tl5-hfpsi for ψ).
-Near-clashes a reader may flag: θ (the option weight, ν = μ^θ) and θ_H, θ_H^(1), θ_H^(2) beside the index Θ; ϑ₁, ϑ₂; the
-proof-local names of lem:tl5-hftheta-quasi: ℓ₊, ℓ₋ (ℓ_P, ℓ_E and ℓ_γ elsewhere carry other subscripts), t_M (t is the
-face parameter elsewhere), y, ỹ, y_±, y′ and the basis (ξ_i) (ξ_K are families of jets in def:tl5-hfz-constants); 𝔪₀, 𝔪₁
-beside the function 𝔪(t) of lem:tl5-hfs-mixed; 𝒫 beside P_ϱ, P_C, P₁, P₂; θ̂₁, θ̂₂ beside the coframe θ̂^A of 87:2027.
+is reserved by P-GRD21 (unmerged) and Ξ by P-RIG0 (adopted, unmerged); l, h and ♯ are constant indices; b, i, m and o
+are not free as indices (P-GRD22's note); ♭ and ♮ are taken. P-GRD22 found ψ the last lowercase Greek letter (χ and
+omicron aside) absent after the heading of sec:tl5-hf (87:3650). The upper-case Θ occurs in 87 only before that heading,
+at 87:969–3100: the numbers Θ_γ, Θ_n^(a) of the polynomial enclosure (87:969–1006), the maps Θ(c, λ, y) of the null
+geodesics (87:1841–1857, 2395–2401, 2605–2633) and Θ := (A² + B²)^(1/2) (87:3077–3100), all more than 6,400 lines before
+this section; it recalls θ_H, the subject of the first change. No 𝔰_(θ,Θ), η_Θ, A_Θ, B_Θ, Y_Θ, S_F^Θ, S_M^Θ, ε_M^Θ, 𝔯^Θ,
+ε^Θ or 𝔰_*^Θ occurs, and no θ̂₁, θ̂₂, 𝒬₀, 𝒬₁, 𝔪₀, 𝔪₁, ℓ₊, ℓ₋ or t_M (checked by grep); 𝒫, 𝒬, ỹ and θ̂ occur only before
+87:3650 (the set 𝒫 := 𝒪 ∖ D_s at 87:1623, 𝒬 := ℝ² × S³ at 87:1175, the coordinates (u, ỹ) at 87:1742 and the coframe
+θ̂^A at 87:2027), and the new 𝒫, 𝒬₀, 𝒬₁, ỹ are local to the proof of lem:tl5-hftheta-quasi. The labels are ASCII, prefix
+tl5-hftheta (as tl5-hfpsi for ψ). Near-clashes a reader may flag: θ (the option weight, ν = μ^θ) and θ_H, θ_H^(1),
+θ_H^(2) beside the index Θ; ϑ₁, ϑ₂; the proof-local names of lem:tl5-hftheta-quasi: ℓ₊, ℓ₋ (ℓ_P, ℓ_E and ℓ_γ elsewhere
+carry other subscripts), t_M (t is the face parameter elsewhere), y, ỹ, y_±, y′ and the basis (ξ_i) (ξ_K are families of
+jets in def:tl5-hfz-constants); 𝔪₀, 𝔪₁ beside the function 𝔪(t) of lem:tl5-hfs-mixed; 𝒫 beside P_ϱ, P_C, P₁, P₂; θ̂₁,
+θ̂₂ beside the coframe θ̂^A of 87:2027; the matrix B and its norm |B| of that proof beside the words B, their
+lengths |B| (also in the proof of thm:tl5-hftheta4) and B_Θ.
 
 **Both constraints.** 𝔰₁ enters the smallness condition 𝔰_*^Θ < 𝔰₁ and (a), η₀ < 𝔰₁, directly; and every constant
 through 𝔵^z (the parts with ϱ of the bound of the second derivatives and their forms, P_ϱ, C_(1,ϱ), ς_t, the terms with
@@ -354,7 +360,7 @@ The cap 𝔰_(θ,Θ) enters only the range of 𝔰₁; ϑ₁ and ϑ₂ enter η 
      (lem:tl5-hfc-h, 87:7729–7731). The other consequences of the threshold, 𝔵 ≤ 1/4 (87:6530), 𝔵^z ≤ 2𝔵/3 ≤ 1/6
      (87:6647–6648), 𝔨_♯ ≤ 𝔨_♯(1/16) < 2.45 and (1 − 𝔰₁^v)⁻¹ ≤ 16/15 (87:6660–6661), and 𝔨 ≤ 2(k₁^μ + 1)
      (lem:tl5-hfz-c1, 87:6723–6729), serve only the comparisons "each constant is at most the one it replaces"; the uses
-     of 𝔰₁ ≤ 1/16 at 87:5545, 5567, 5903, 6123 and 6302 use only |H| ≤ 1/8, and those at 87:6468 and 87:6585–6588 are in
+     of 𝔰₁ ≤ 1/16 at 87:5545, 5567, 5903, 6123 and 6302 use only |H| ≤ 1/8, and those at 87:6468 and 87:6758 are in
      remarks. The persistence of regularity at level four uses, in P(4) (87:5064–5067), a pointwise bound
      of |D̂²Ψ_B|, |B| ≤ 3, by a constant times 𝒥₁ + ϱ, as the proof of thm:tl5-hfc records (87:7781–7784);
      lem:tl5-hfz-abs gives one under 𝔰 ≤ 𝔰₁ and 𝔵^z < 1. At N ≥ 6 the persistence absorbs nothing with k₃: the recovery
@@ -374,7 +380,7 @@ The cap 𝔰_(θ,Θ) enters only the range of 𝔰₁; ϑ₁ and ϑ₂ enter η 
      𝔵^z. With the threshold in place it pays nothing (P-GRD22's price, +0.000 at 𝔵^z = 0.156); without it 𝔵^z reaches
      0.85–0.95 and it pays (§3).
    - The factor 1/2 of 𝔰₀/2, and so the cap 𝔰_♭/2 of 𝔰₁^v (87:5220–5221: 𝔰_♭ ∈ (0, 1/8]). The counts use 𝔰^(q−2) ≤ 𝔰_♭
-     (87:5289, 87:7372) and 1 + |H| ≤ 𝔤₁ = 1 + 2𝔰_♭ (87:5620, 5691, 7725–7728), that is 𝔰 ≤ 𝔰_♭ at the points where they
+     (87:5289, 87:7545) and 1 + |H| ≤ 𝔤₁ = 1 + 2𝔰_♭ (87:5620, 5691, 7725–7728), that is 𝔰 ≤ 𝔰_♭ at the points where they
      are used; nothing in the chain after thm:tl5-hfy uses 𝔰₁^v ≤ 𝔰_♭/2, so the cap becomes 𝔰_♭. 𝔰_♭ itself stays a
      parameter of the counts (𝔠^♮_n = 𝔠^(2♮)_n + 𝔰_♭ 𝔠^(3♮)_n, 𝔤₁, b^♮_g), and 𝔰₁ ≤ 𝔰_♭ is kept.
    - Where ϑ and the factor (√2 + 1/2) sup max(…) come from. lem:tl5-hf-quasilinear (b) (87:4546–4548, proof
@@ -424,20 +430,21 @@ The cap 𝔰_(θ,Θ) enters only the range of 𝔰₁; ϑ₁ and ϑ₂ enter η 
      𝔵^z(𝔰₁) in every constant, and skips 𝔵^z ≥ 1; the x grid is G0w's extended by 0.2, 0.25, …, 0.95; the cap is
      min(𝔰_♭/2, c_* κ_m/2, the cap of the pair), and with the third switch (P23SB) 𝔰_♭ in place of 𝔰_♭/2; so the runs
      choose 𝔰₁ within eq:tl5-hftheta-s1, as the theorems allow;
-   - the fourth (P23REC) is a price, not a theorem (§4): 𝔵^ψ in place of 𝔵^z in the parts with 𝒥_g and 𝒟_g of the bound
-     of the second derivatives (𝔨_A, λ_t^μ, λ_t^(μ,2) and the denominators of the 𝔩), the parts with ϱ keeping 𝔵^z;
+   - the fourth (P23REC) is lem:tl5-hftheta-rec: 𝔵^ψ in place of 𝔵^z in the parts with 𝒥_g and 𝒟_g of the bound of the
+     second derivatives (𝔨_A, λ_t^μ, λ_t^(μ,2) and the denominators of the 𝔩), the parts with ϱ keeping 𝔵^z;
    - the 𝔰_♭ grid: G0w's (10⁻⁴, 10⁻⁶, 10⁻⁸ at level six; 0.01, 10⁻⁴, 10⁻⁶ at level four), and, in the runs marked "𝔰_♭
-     widened", with 10⁻³ and 3 × 10⁻⁴ added;
+     widened", with 10⁻³ and 3 × 10⁻⁴ added (and, at level six, 10⁻⁸ left out, where 𝔰₁ ≤ 𝔰_♭ = 10⁻⁸ cannot be optimal);
    - order: seed 1 D_A / seed 2 D_A / seed 1 D* / seed 2 D*; gains on G0w's headline (§G0w.0): level six −27.544 /
      −25.312 / −36.473 / −31.904, level four −20.749 / −19.566 / −27.812 / −24.632.
    - Each lever at level six seed 1 D_A, at G0w's 𝔰_♭ grid (computed): the term 1/(2 sup k₃) dropped alone (𝔰₁ ≤ 𝔰_♭/2,
      the old cap 𝔰_(θ,v)) −27.445, +0.099, 𝔰₁ = 𝔰_♭/2 = 5.0 × 10⁻⁵, 𝔵^z = 0.196; with the cap 𝔰_♭ in place of 𝔰_♭/2 as
      well −27.373, +0.171, 𝔰₁ = 𝔰_(θ,v) = 5.9 × 10⁻⁵, 𝔵^z = 0.232; with the cap 𝔰_(θ,Θ) as well −27.144, +0.400, 𝔰₁ =
      𝔰_♭ = 10⁻⁴, 𝔵^z = 0.393, and the same with lem:tl5-hftheta-rec (−27.144). These are G0w §G0w.3's "1/(2 sup k₃) × 2"
-     (+0.099) and "× 2 and 𝔰_♭ freed" (+0.171), which it flagged as needing 𝔵 ≤ 1/4 dropped; here they are theorem
-     figures, and each is the deduced log₁₀(𝔰₁/𝔰₁^v) at G0w's optimum (𝔰₁^v = 3.98 × 10⁻⁵): log₁₀(5.0/3.98) = 0.099,
-     log₁₀(5.9/3.98) = 0.171, log₁₀(10/3.98) = 0.400. So at level six the larger 𝔰₁ costs nothing measurable there: the
-     entries of 𝔰_* carry 𝔵^ψ, not 𝔵^z.
+     (+0.099) and "× 2 and 𝔰_♭ freed" (+0.171), prices there because they changed the threshold itself, at x ≤ 1/4
+     (0.196, 0.232; G0w flagged its figures elsewhere, where x reached 5/16, as needing 𝔵 ≤ 1/4 dropped); here they are
+     theorem figures, and each is the deduced log₁₀(𝔰₁/𝔰₁^v) at G0w's optimum (𝔰₁^v = 3.98 × 10⁻⁵): log₁₀(5.0/3.98) =
+     0.099, log₁₀(5.9/3.98) = 0.171, log₁₀(10/3.98) = 0.400. So at level six the larger 𝔰₁ costs nothing measurable
+     there: the entries of 𝔰_* carry 𝔵^ψ, not 𝔵^z.
    - Through the theorems, 𝔰_♭ widened (computed). Level six, thm:tl5-hftheta (route (𝔯), option (b), as G0w's level-six
      optima): −26.790 / −24.598 / −35.891 / −31.132, gains +0.754 / +0.714 / +0.582 / +0.772. The optimum takes 𝔰_♭ = 3
      × 10⁻⁴ / 3 × 10⁻⁴ / 3 × 10⁻⁴ / 10⁻⁴, μ = 10⁻⁵ / 3 × 10⁻⁵ / 10⁻⁶ / 3 × 10⁻⁶ (G0w's), the pair (ϑ₁, ϑ₂) = (0.0056,
@@ -446,7 +453,8 @@ The cap 𝔰_(θ,Θ) enters only the range of 𝔰₁; ϑ₁ and ϑ₂ enter η 
      𝔵^z (the cap there 2.27 × 10⁻⁴ / 1.74 × 10⁻⁴ / 5.21 × 10⁻⁵); against G0w the pair grows in three cases, the larger
      cap now paying for the larger η and rates. 𝔰_* binds in all four, the closing 2.86 / 2.17 / 4.86 / 4.52 decades
      away; the lead of 𝔰_*'s θ-weighted supremum is C_P⁰ by 0.012 / 0.002 over the entry 𝔐^(2) in D_A and 𝔐^(2) by 0.048
-     / 0.049 over C_P⁰ in D*.
+     / 0.049 over C_P⁰ in D*. At seed 2 D_A and seed 2 D* these gains exceed the deduced upper figures at G0w's pair
+     below (+0.640 and +0.583): the pair moves to (0.0056, 0.03) and (0.0013, 0.03), and 𝔰_♭ to 3 × 10⁻⁴ at seed 2 D_A.
    - lem:tl5-hftheta-rec priced (computed, the theorems without it, 𝔰_♭ widened): −26.884 / −24.711 / −35.894 / not run,
      so lem:tl5-hftheta-rec gives +0.094 / +0.113 / +0.003 / –. Without it the optimum takes 𝔰₁ = 2.08 × 10⁻⁴ (𝔵^z =
      0.85, below the cap: the free 𝔰₁ trades 𝔰_* < 𝔰₁ against the denominators 1 − 𝔵^z) / 7.56 × 10⁻⁵ (the cap of the
@@ -457,11 +465,11 @@ The cap 𝔰_(θ,Θ) enters only the range of 𝔰₁; ϑ₁ and ϑ₂ enter η 
      +0.536. The optimum takes 𝔰₁ = 7.0 × 10⁻⁵ (𝔵^z = 0.12) / 1.42 × 10⁻⁵ (𝔵^z = 0.12) / 1.74 × 10⁻⁴ (the cap 𝔰_(θ,Θ) of
      its pair, 𝔵^z = 0.61) / 4.92 × 10⁻⁵ (𝔵^z = 0.80), the pair (0.0019, 0.01) / (0.00056, 0.003) / (0.0043, 0.1) /
      (0.0013, 0.03), 𝔰_♭ = 10⁻⁴ / 10⁻⁴ / 3 × 10⁻⁴ / 10⁻⁴, θ = 11/16 / 11/16 / 3/4 / 13/16, the split 0.99 / 0.999 / 0.95
-     / 0.95 and μ = 10⁻⁵ / 3 × 10⁻⁵ / 10⁻⁶ / 3 × 10⁻⁶, inside each grid. In D_A the closing binds (𝔰_* 0.04 and 0.01
-     away; log₁₀ S_F = 14.57 and 13.55 against G0w's 14.62 and 13.57), and in D* 𝔰_* binds, the closing 0.01 and 0.16
-     away, 𝔨_rec leading its supremum by 0.025 / 0.047 over C_P⁰ (C_P⁰ leads in D_A, by 0.061 / 0.056 over 𝔨_rec). f is
-     the stricter in all four (ϱ −20.18 / −19.30 / −27.08 / −24.06). The level-four runs without lem:tl5-hftheta-rec
-     were not run, by time.
+     / 0.95 and μ = 10⁻⁵ / 3 × 10⁻⁵ / 10⁻⁶ / 3 × 10⁻⁶, μ inside each grid, the split 0.999 at the end of its grid as in
+     G0w. In D_A the closing binds (𝔰_* 0.04 and 0.01 away; log₁₀ S_F = 14.57 and 13.55 against G0w's 14.62 and 13.57),
+     and in D* 𝔰_* binds, the closing 0.01 and 0.16 away, 𝔨_rec leading its supremum by 0.025 / 0.047 over C_P⁰ (C_P⁰
+     leads in D_A, by 0.061 / 0.056 over 𝔨_rec). f is the stricter in all four (ϱ −20.18 / −19.30 / −27.08 / −24.06).
+     The level-four runs without lem:tl5-hftheta-rec were not run, by time.
    - Deduced upper figures for the change of 𝔰₁ alone, at G0w's optimum (§G0w.1's table of thresholds, every constant
      held): level six +0.756 / +0.640 / +0.583 / +0.583, being log₁₀ of min(𝔰_♭, 𝔰_(θ,Θ)) over 𝔰₁^v at G0w's pair with
      𝔰_♭ ≥ 𝔰_(θ,Θ): 2.27 × 10⁻⁴ / 7.56 × 10⁻⁵ / 5.21 × 10⁻⁵ / 1.74 × 10⁻⁵ against 3.98 × 10⁻⁵ / 1.73 × 10⁻⁵ / 1.36 ×
@@ -471,8 +479,9 @@ The cap 𝔰_(θ,Θ) enters only the range of 𝔰₁; ϑ₁ and ϑ₂ enter η 
      / 0 (to the old cap 𝔰_(θ,v)). At level four the closing is 0.10 / binding / 0.60 / 0.49 away at G0w's optimum,
      which bounds what any 𝔰₁ can give there (deduced): at most +0.10 / 0 / +0.59 / +0.49 from 𝔰₁ alone with every
      constant held (the closing's distance, or log₁₀(1.74/0.446) = 0.59 at seed 1 D*, the new cap of G0w's pair over
-     𝔰₁^v); the computed +0.161 and +0.536 at seed 1 D_A and seed 2 D* exceed it, the optimum moving (the pair, θ and
-     the split) and S_F with it (log₁₀ S_F = 14.57 / 17.52 against G0w's 14.62 / 17.83).
+     𝔰₁^v); the computed +0.161, +0.022 and +0.536 at seed 1 D_A, seed 2 D_A and seed 2 D* exceed it, the optimum moving
+     (the pair, θ and the split) and S_F with it (log₁₀ S_F = 14.57 / 13.55 / 17.52 against G0w's 14.62 / 13.57 /
+     17.83).
    - What binds afterwards: at level six 𝔰_* in all four, the closing 2.2–4.9 decades away; the next caps are the end
      0.95 of the program's grid of 𝔵^z at three cases (deduced: at most log₁₀(1/0.95) = +0.022 more as 𝔵^z → 1, 𝔰₁ being
      nearly proportional to 𝔵^z there), the cap 𝔰_(θ,Θ) through the pair, whose ϑ₁, ϑ₂ cost η and the rates, and the
