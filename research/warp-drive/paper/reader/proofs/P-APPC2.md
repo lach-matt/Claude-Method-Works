@@ -134,9 +134,9 @@ operations, exponentials and the seed's R_s from these numbers.
 *Proof.* (a) The fields are smooth on 𝒪, since the seed's are on {ξ < 0}, the polynomials are, and so
 are χ_i, ψ_j and the chart. The metric of the class with smooth fields and R > 0 is smooth on 𝒪 × S³, axes included,
 because 2P + Q = (1 + x)m and P + 2Q = (1 − x)n vanish at x = −1 and x = 1 and b = (1 − x²)s
-([[pending:lem-tl5-cip-axis]]); its form is the double-null form, and the invariances hold for every metric of the
-class. (b) Each correction is (v − 1/2)^κ times a smooth function, and m, n, s vanish for the seed. (c) is the
-definition. ∎
+([[lem:tl5-cip-fields]], in the coordinates (u, v)); its form is the double-null form, and the invariances hold for
+every metric of the class. (b) Each correction is (v − 1/2)^κ times a smooth function, and m, n, s vanish for the
+seed. (c) is the definition. ∎
 
 The form [[eq:appc-seedform]] makes the agreement with the seed's (κ − 1)-jet on N₀ exact, whatever the integers.
 
@@ -690,12 +690,10 @@ of Φ in v, in the form that divides nothing by (v − 1/2)⁴ near N₀, since 
 q ↦ σ⁻⁴ ∫_0^σ s³ q and φ ↦ σ⁻⁴ ∫_0^σ (σ − s) s² φ on the interpolating polynomials. A fixed point of P solves the
 collocation equations of the cell, and B carries the data of its left and lower edges.
 
-**Remark {#rem:appc-rhs-origin}** (What the sequence evaluates.) In exact arithmetic, with exact jets of a metric of the
-class, X_R, X_m, X_n, X_W and X_s are the values of ∂_u∂_vR, ∂_u∂_vm, ∂_u∂_vn, ∂_u∂_vW and ∂_v²s determined by the five
-equations f̃_11 − f̃_xx = 0, f̃_22 − f̃_xx = 0, f̃_xx = 0, f̃_ln = 0 and f̃_lx = 0 of [[eq:appc-regular]], the first two
-divided by 1 + x and 1 − x, which divide them as polynomials [[pending:appc-evolution-identity]]. This is why a fixed
-point of the cell maps approximates the solution of the characteristic problem. Neither the definition of ĝ nor its
-certificate uses it.
+**Remark {#rem:appc-rhs-origin}** (What the sequence evaluates.) The rule follows the characteristic problem through
+(c) of [[def:appc-cell]], whose outputs X_R, X_m, X_n, X_W and X_s stand for ∂_u∂_vR, ∂_u∂_vm, ∂_u∂_vn, ∂_u∂_vW and
+∂_v²s; this is why a fixed point of the cell maps approximates the solution of the characteristic problem. Neither the
+definition of ĝ nor its certificate uses it.
 
 #### The iteration in a cell {#sec:appc-iteration}
 
@@ -713,7 +711,7 @@ defined. For x, y ∈ 𝔻 and finite families a, g in 𝔻 of equal length n,
 
 the sum taken in increasing order of the index; A ⋆^𝔻_l g is formed from ⟨·,·⟩_𝔻 as A ⋆_l g from ⟨·,·⟩. Negation is
 exact. A sum of more than two terms written in the rule is formed from the left, in the order written. Where rd is
-defined these are the operations of the binary64 format of the IEEE standard [[pending:ref-ieee-754]], with rounding to
+defined these are the operations of the binary64 format of the IEEE standard [IEEE19], with rounding to
 nearest and ties to even, each operation rounded once, subnormal numbers kept, and a zero of either sign read as 0.
 
 **Definition {#def:appc-iteration}** (The iteration.) In a cell with the counts N_o and N_i of its segment, start from
@@ -868,7 +866,7 @@ canonical strings of its blocks, in increasing order of i, then of j, then F in 
 The canonical string carries the same information as the integers, and the integers can be read back from it.
 
 **Definition {#def:appc-digest}** (The digest.) The digest of a string of ASCII characters is the hash function SHA-256
-of the Secure Hash Standard [[pending:ref-fips-180-4]] applied to the sequence of its character numbers, one byte per
+of the Secure Hash Standard [NIST15] applied to the sequence of its character numbers, one byte per
 character, written as 64 hexadecimal digits 0–9, a–f (the 32 bytes of the hash, each as two digits). The digest of a
 case, of a block and of a hand-off state ([[def:appc-handoff]]) is the digest of its canonical string.
 
@@ -1205,16 +1203,19 @@ The certificate of an element is the family of numbers
 given by [[prop:appc-element-bound]] and [[prop:appc-overlap]], stated rounded upward, where K is the number of
 derivatives of the residual that the norm of the continuation argument contains (K = N for a level-N norm). They bound
 every quantity that argument uses: the derivatives in (u, v, x) follow by [[eq:tl5-chain]] with the element's chart, and
-the Lie derivatives of Ric(ĝ) along the commutation fields of the level-K estimate, weighted by μ^(|I|/2), are explicit
-combinations of these derivatives, of f_ab themselves and of the fields' jets, as [[pending:lem-tl5-f3-residual]] states.
-With the weight φ of the weighted norm, whose rates are those of [[pending:lem-tl5-l7-rates]], the target of element (i,
-j) is
+the Lie derivatives of Ric(ĝ) along the commutation fields of the level-K estimate, weighted by μ^(|I|/2), are bounded
+on U_ij by sums of products of the suprema over U_ij of these derivatives with suprema there of explicit functions of
+the fields' jets and of the point ([[lem:tl5-hf-residual]], whose hypothesis on the f̃_ab holds by
+[[lem:appc-regular]]). With the weight φ of the weighted norm, formed as in [[prop:tl5-hf-linear]] from its admissible
+rates a_o, a_i ([[def:tl5-hf-norm]]; at level four those of [[def:tl5-hf4-constants]] and (b) of [[thm:tl5-hfpsi4]]),
+the target of element (i, j) is
 
-    f_ij := f e^(φ_ij/2),   φ_ij := min over U_ij of φ,                                                 {#eq:appc-target}
+    f_ij := f e^(φ_ij/2),   φ_ij := min of φ over the points of U_ij in the tilted domain,              {#eq:appc-target}
 
-where f is the target of the case ([[sec:appc-outcomes]]); since e^(−φ/2) ≤ e^(−φ_ij/2) on U_ij, a pointwise bound f_ij
-on U_ij for every element gives the weighted norm of the residual at most the bound that f gives with φ ≡ 0 on the
-whole region.
+where f is the target of the case ([[sec:appc-outcomes]]) and the tilted domain is that of [[def:tl5-wg-domains]], on
+which φ is defined and the weighted norm is taken; an element with no point of U_ij in it needs no target f_ij. Since
+e^(−φ/2) ≤ e^(−φ_ij/2) at the points of U_ij in the tilted domain, a pointwise bound f_ij on U_ij for every element
+gives the weighted norm of the residual at most the bound that f gives with φ ≡ 0 on the whole region.
 
 ### Certified outcomes {#sec:appc-outcomes}
 
@@ -1280,12 +1281,11 @@ none defined elsewhere; it was checked in a scratch tree with this placement (li
 item 2; assembler check: no problems).
 
 *2. Pending items.*
-- [[pending:lem-tl5-cip-axis]], [[pending:lem-tl5-f3-residual]] and [[pending:lem-tl5-l7-rates]]: as in the draft.
-- [[pending:appc-evolution-identity]] (in [[rem:appc-rhs-origin]]): the identity that the sequence of (c) of
-  [[def:appc-cell]] evaluates, in exact arithmetic, the solution of the five equations named there for the five second
-  derivatives. Neither the definition nor the certificate uses it; it needs a written derivation from [[eq:appc-regular]]
-  (exact divisions by 1 ± x and the solution of a 4 × 4 system of determinant −1/(Ω⁸R)), or the remark can be reduced
-  to its last two sentences.
+- The axis lemma, the residual along the commutation fields and the rates are cited: [[lem:tl5-cip-fields]] and
+  [[lem:tl5-hf-residual]] are new lemmas of chapter 87 (proof file P-APPCPEND, merged with or before this appendix), and
+  the weight with its rates is that of [[prop:tl5-hf-linear]], [[def:tl5-hf-norm]], [[def:tl5-hf4-constants]] and (b) of
+  [[thm:tl5-hfpsi4]]. [[rem:appc-rhs-origin]] is reduced to its last two sentences: the identity it stated has no
+  written derivation of the sequence of (c) itself, and neither the definition nor the certificate uses it.
 - [[pending:computational-appc-parameters]]: the parameters of [[sec:appc-parameters]] are provisional. For (1, D_A) the
   quantum is now p = 52 (B-SOLV §12), sized on the reference solution's tables ((p_ξ, p_v) = (28, 30), M = 124), not on
   the rule's output: on those tables at p = 52 the certified overlap on the interior ξ-strip is Λ₃ = 1.16 × 10⁻²⁵, and
@@ -1324,12 +1324,7 @@ item 2; assembler check: no problems).
   [[pending:computational-appc-spot]]: the certified outcomes and every ⟨to be entered⟩ slot of [[sec:appc-spot]]
   (digests of the cases, blocks and hand-off states, block sums, spot coefficients, the intermediate values of the first
   cells, and the parameters of each element's certificate). The case-independent spot values are entered.
-- [[pending:ref-ieee-754]]: a bibliography entry for the IEEE standard, for example "[IEEE19] IEEE Standard for
-  Floating-Point Arithmetic, IEEE Std 754-2019", cited as [IEEE19]. (A title quoted in the references is exempt from the
-  word list of the lint; elsewhere the text says "binary64 format" and defines the arithmetic itself.)
-- [[pending:ref-fips-180-4]]: a bibliography entry for the Secure Hash Standard, for example "[NIST15] National Institute
-  of Standards and Technology, *Secure Hash Standard (SHS)*, Federal Information Processing Standards Publication 180-4
-  (2015)", added to the references and cited as [NIST15].
+- [IEEE19] and [NIST15] are cited; their entries are added to the references (item 3).
 
 *3a. The level and the contact order.* As in the draft: the bootstrap is at level N ≥ 6 or at level four, the
 certificate order K and the contact order κ are parameters, and hypothesis (a) of [[thm:tl5-hf]] on N₀ is either
@@ -1353,7 +1348,9 @@ exactly specified rule, with digests of its output, and bounds its residual.
 
 No chapter refers to the final part or to the tables of the approximant. [[rem:tl5-beyond]] and the closing remarks of
 [[sec:tl5-beyond]] will cite [[app:approximant]] when the continuation theorem is stated; that change belongs to the
-file that states it.
+file that states it. The appendix cites [[lem:tl5-cip-fields]] and [[lem:tl5-hf-residual]], so the proof file P-APPCPEND
+is merged with or before it, and the bibliography entries [IEEE19] and [NIST15] (report APPC-PEND, section 2.2) are added
+to the references.
 
 *4. What was dropped from the draft.* sec:appc-format, eq:appc-linecheck and lem:appc-checks (the printed format and
 its line checks) and sec:appc-specimen. eq:appc-sums is kept, in [[sec:appc-digest]].
@@ -1400,56 +1397,56 @@ draft; the draft's rows for sec:appc-format, eq:appc-linecheck, lem:appc-checks 
     eq:appc-rule-d	paper/reader/proofs/P-APPC2.md@PENDING:338	P-APPC2, display	the D-quantities
     eq:appc-rhs	paper/reader/proofs/P-APPC2.md@PENDING:664	P-APPC2, display	the right-hand side as a sequence of 236 definitions
     eq:appc-rule-int	paper/reader/proofs/P-APPC2.md@PENDING:676	P-APPC2, display	Goursat integration (row 0 with W, V; rows >= 1 with Q, QQ)
-    rem:appc-rhs-origin	paper/reader/proofs/P-APPC2.md@PENDING:693	P-APPC2, Remark	the sequence is the axis-regular evolution system (pending identity); not used
-    sec:appc-iteration	paper/reader/proofs/P-APPC2.md@PENDING:700	P-APPC2, section	new
-    def:appc-short	paper/reader/proofs/P-APPC2.md@PENDING:705	P-APPC2, Definition	binary64 arithmetic: rounding to nearest even (0 even), ordered sums
-    eq:appc-short	paper/reader/proofs/P-APPC2.md@PENDING:712	P-APPC2, display	the operations of the short arithmetic
-    def:appc-iteration	paper/reader/proofs/P-APPC2.md@PENDING:719	P-APPC2, Definition	defect correction: outer defect steps in B = 320, inner linearised sweeps in binary64; each reciprocal rounded once from its value in F, divisions in binary64 only by 3 and e4
-    sec:appc-segments	paper/reader/proofs/P-APPC2.md@PENDING:755	P-APPC2, section	new
-    def:appc-resample	paper/reader/proofs/P-APPC2.md@PENDING:757	P-APPC2, Definition	Chebyshev resampling in x between segments
-    def:appc-handoff	paper/reader/proofs/P-APPC2.md@PENDING:768	P-APPC2, Definition	hand-off state of a segment and its canonical string
-    rem:appc-segments	paper/reader/proofs/P-APPC2.md@PENDING:776	P-APPC2, Remark	why segments
-    sec:appc-rule-output	paper/reader/proofs/P-APPC2.md@PENDING:783	P-APPC2, section	new
-    def:appc-element-values	paper/reader/proofs/P-APPC2.md@PENDING:785	P-APPC2, Definition	element nodes, cell of a node, interpolation, DCT, z
-    eq:appc-rule-z	paper/reader/proofs/P-APPC2.md@PENDING:804	P-APPC2, display	coefficients and the integers z
-    sec:appc-parameters	paper/reader/proofs/P-APPC2.md@PENDING:810	P-APPC2, section	new; parameters provisional (pending)
-    sec:appc-rule-properties	paper/reader/proofs/P-APPC2.md@PENDING:825	P-APPC2, section	new
-    rem:appc-rule-defined	paper/reader/proofs/P-APPC2.md@PENDING:827	P-APPC2, Remark	where the rule is defined
-    rem:appc-rule	paper/reader/proofs/P-APPC2.md@PENDING:836	P-APPC2, Remark	order-free, integer-only; zero data give zero
-    rem:appc-picard	paper/reader/proofs/P-APPC2.md@PENDING:844	P-APPC2, Remark	plain Picard as an alternative rule
-    sec:appc-digest	paper/reader/proofs/P-APPC2.md@PENDING:850	P-APPC2, section	new; replaces sec:appc-format
-    def:appc-canonical	paper/reader/proofs/P-APPC2.md@PENDING:855	P-APPC2, Definition	canonical ASCII string of a block and a case
-    def:appc-digest	paper/reader/proofs/P-APPC2.md@PENDING:870	P-APPC2, Definition	SHA-256 digests; block sums
-    eq:appc-sums	paper/reader/proofs/P-APPC2.md@PENDING:878	P-APPC2, display	moved to sec:appc-digest: the exact block checks
-    rem:appc-digest	paper/reader/proofs/P-APPC2.md@PENDING:883	P-APPC2, Remark	what the digest and the sums check
-    sec:appc-regular	paper/reader/proofs/P-APPC2.md@PENDING:894	P-APPC2, section	kept from P-APPC
-    eq:appc-checked	paper/reader/proofs/P-APPC2.md@PENDING:908	P-APPC2, display	kept from P-APPC
-    eq:appc-hat	paper/reader/proofs/P-APPC2.md@PENDING:913	P-APPC2, display	kept from P-APPC
-    eq:appc-sigma	paper/reader/proofs/P-APPC2.md@PENDING:921	P-APPC2, display	kept from P-APPC
-    lem:appc-regular	paper/reader/proofs/P-APPC2.md@PENDING:923	P-APPC2, Lemma	kept from P-APPC
-    eq:appc-regular	paper/reader/proofs/P-APPC2.md@PENDING:930	P-APPC2, display	kept from P-APPC
-    eq:appc-sing	paper/reader/proofs/P-APPC2.md@PENDING:968	P-APPC2, display	kept from P-APPC
-    sec:appc-certification	paper/reader/proofs/P-APPC2.md@PENDING:1006	P-APPC2, section	kept from P-APPC
-    sec:appc-exact	paper/reader/proofs/P-APPC2.md@PENDING:1016	P-APPC2, section	retitled (no printed coefficients)
-    lem:appc-reexpand	paper/reader/proofs/P-APPC2.md@PENDING:1021	P-APPC2, Lemma	kept from P-APPC
-    sec:appc-seed	paper/reader/proofs/P-APPC2.md@PENDING:1031	P-APPC2, section	kept from P-APPC
-    eq:appc-seed-eq	paper/reader/proofs/P-APPC2.md@PENDING:1035	P-APPC2, display	kept from P-APPC
-    eq:appc-seed-jets	paper/reader/proofs/P-APPC2.md@PENDING:1042	P-APPC2, display	kept from P-APPC
-    lem:appc-seed-holo	paper/reader/proofs/P-APPC2.md@PENDING:1048	P-APPC2, Lemma	kept from P-APPC
-    lem:appc-newton	paper/reader/proofs/P-APPC2.md@PENDING:1056	P-APPC2, Lemma	kept from P-APPC
-    sec:appc-box	paper/reader/proofs/P-APPC2.md@PENDING:1069	P-APPC2, section	kept from P-APPC
-    lem:appc-analytic	paper/reader/proofs/P-APPC2.md@PENDING:1087	P-APPC2, Lemma	kept from P-APPC
-    lem:appc-majorant	paper/reader/proofs/P-APPC2.md@PENDING:1102	P-APPC2, Lemma	kept from P-APPC
-    lem:appc-coefficients	paper/reader/proofs/P-APPC2.md@PENDING:1116	P-APPC2, Lemma	kept from P-APPC
-    eq:appc-ealpha	paper/reader/proofs/P-APPC2.md@PENDING:1122	P-APPC2, display	kept from P-APPC
-    prop:appc-element-bound	paper/reader/proofs/P-APPC2.md@PENDING:1142	P-APPC2, Proposition	kept from P-APPC
-    eq:appc-element-bound	paper/reader/proofs/P-APPC2.md@PENDING:1148	P-APPC2, display	kept from P-APPC
-    sec:appc-overlaps	paper/reader/proofs/P-APPC2.md@PENDING:1163	P-APPC2, section	kept from P-APPC
-    eq:appc-delta	paper/reader/proofs/P-APPC2.md@PENDING:1167	P-APPC2, display	kept from P-APPC
-    lem:appc-lipschitz	paper/reader/proofs/P-APPC2.md@PENDING:1172	P-APPC2, Lemma	kept from P-APPC
-    prop:appc-overlap	paper/reader/proofs/P-APPC2.md@PENDING:1184	P-APPC2, Proposition	kept from P-APPC
-    sec:appc-norm	paper/reader/proofs/P-APPC2.md@PENDING:1199	P-APPC2, section	kept from P-APPC
-    eq:appc-certificate	paper/reader/proofs/P-APPC2.md@PENDING:1203	P-APPC2, display	unchanged; certificate numbers stated rounded upward
-    eq:appc-target	paper/reader/proofs/P-APPC2.md@PENDING:1213	P-APPC2, display	kept from P-APPC
-    sec:appc-outcomes	paper/reader/proofs/P-APPC2.md@PENDING:1219	P-APPC2, section	targets rho_t and f per case (G0w rule targets / 10, thm:tl5-hfpsi4); outcomes pending
-    sec:appc-spot	paper/reader/proofs/P-APPC2.md@PENDING:1236	P-APPC2, section	new; replaces sec:appc-specimen: constants entered, per-case slots pending
+    rem:appc-rhs-origin	paper/reader/proofs/P-APPC2.md@PENDING:693	P-APPC2, Remark	what the outputs of the sequence stand for; not used (the identity with the axis-regular evolution system not stated)
+    sec:appc-iteration	paper/reader/proofs/P-APPC2.md@PENDING:698	P-APPC2, section	new
+    def:appc-short	paper/reader/proofs/P-APPC2.md@PENDING:703	P-APPC2, Definition	binary64 arithmetic: rounding to nearest even (0 even), ordered sums
+    eq:appc-short	paper/reader/proofs/P-APPC2.md@PENDING:710	P-APPC2, display	the operations of the short arithmetic
+    def:appc-iteration	paper/reader/proofs/P-APPC2.md@PENDING:717	P-APPC2, Definition	defect correction: outer defect steps in B = 320, inner linearised sweeps in binary64; each reciprocal rounded once from its value in F, divisions in binary64 only by 3 and e4
+    sec:appc-segments	paper/reader/proofs/P-APPC2.md@PENDING:753	P-APPC2, section	new
+    def:appc-resample	paper/reader/proofs/P-APPC2.md@PENDING:755	P-APPC2, Definition	Chebyshev resampling in x between segments
+    def:appc-handoff	paper/reader/proofs/P-APPC2.md@PENDING:766	P-APPC2, Definition	hand-off state of a segment and its canonical string
+    rem:appc-segments	paper/reader/proofs/P-APPC2.md@PENDING:774	P-APPC2, Remark	why segments
+    sec:appc-rule-output	paper/reader/proofs/P-APPC2.md@PENDING:781	P-APPC2, section	new
+    def:appc-element-values	paper/reader/proofs/P-APPC2.md@PENDING:783	P-APPC2, Definition	element nodes, cell of a node, interpolation, DCT, z
+    eq:appc-rule-z	paper/reader/proofs/P-APPC2.md@PENDING:802	P-APPC2, display	coefficients and the integers z
+    sec:appc-parameters	paper/reader/proofs/P-APPC2.md@PENDING:808	P-APPC2, section	new; parameters provisional (pending)
+    sec:appc-rule-properties	paper/reader/proofs/P-APPC2.md@PENDING:823	P-APPC2, section	new
+    rem:appc-rule-defined	paper/reader/proofs/P-APPC2.md@PENDING:825	P-APPC2, Remark	where the rule is defined
+    rem:appc-rule	paper/reader/proofs/P-APPC2.md@PENDING:834	P-APPC2, Remark	order-free, integer-only; zero data give zero
+    rem:appc-picard	paper/reader/proofs/P-APPC2.md@PENDING:842	P-APPC2, Remark	plain Picard as an alternative rule
+    sec:appc-digest	paper/reader/proofs/P-APPC2.md@PENDING:848	P-APPC2, section	new; replaces sec:appc-format
+    def:appc-canonical	paper/reader/proofs/P-APPC2.md@PENDING:853	P-APPC2, Definition	canonical ASCII string of a block and a case
+    def:appc-digest	paper/reader/proofs/P-APPC2.md@PENDING:868	P-APPC2, Definition	SHA-256 digests; block sums
+    eq:appc-sums	paper/reader/proofs/P-APPC2.md@PENDING:876	P-APPC2, display	moved to sec:appc-digest: the exact block checks
+    rem:appc-digest	paper/reader/proofs/P-APPC2.md@PENDING:881	P-APPC2, Remark	what the digest and the sums check
+    sec:appc-regular	paper/reader/proofs/P-APPC2.md@PENDING:892	P-APPC2, section	kept from P-APPC
+    eq:appc-checked	paper/reader/proofs/P-APPC2.md@PENDING:906	P-APPC2, display	kept from P-APPC
+    eq:appc-hat	paper/reader/proofs/P-APPC2.md@PENDING:911	P-APPC2, display	kept from P-APPC
+    eq:appc-sigma	paper/reader/proofs/P-APPC2.md@PENDING:919	P-APPC2, display	kept from P-APPC
+    lem:appc-regular	paper/reader/proofs/P-APPC2.md@PENDING:921	P-APPC2, Lemma	kept from P-APPC
+    eq:appc-regular	paper/reader/proofs/P-APPC2.md@PENDING:928	P-APPC2, display	kept from P-APPC
+    eq:appc-sing	paper/reader/proofs/P-APPC2.md@PENDING:966	P-APPC2, display	kept from P-APPC
+    sec:appc-certification	paper/reader/proofs/P-APPC2.md@PENDING:1004	P-APPC2, section	kept from P-APPC
+    sec:appc-exact	paper/reader/proofs/P-APPC2.md@PENDING:1014	P-APPC2, section	retitled (no printed coefficients)
+    lem:appc-reexpand	paper/reader/proofs/P-APPC2.md@PENDING:1019	P-APPC2, Lemma	kept from P-APPC
+    sec:appc-seed	paper/reader/proofs/P-APPC2.md@PENDING:1029	P-APPC2, section	kept from P-APPC
+    eq:appc-seed-eq	paper/reader/proofs/P-APPC2.md@PENDING:1033	P-APPC2, display	kept from P-APPC
+    eq:appc-seed-jets	paper/reader/proofs/P-APPC2.md@PENDING:1040	P-APPC2, display	kept from P-APPC
+    lem:appc-seed-holo	paper/reader/proofs/P-APPC2.md@PENDING:1046	P-APPC2, Lemma	kept from P-APPC
+    lem:appc-newton	paper/reader/proofs/P-APPC2.md@PENDING:1054	P-APPC2, Lemma	kept from P-APPC
+    sec:appc-box	paper/reader/proofs/P-APPC2.md@PENDING:1067	P-APPC2, section	kept from P-APPC
+    lem:appc-analytic	paper/reader/proofs/P-APPC2.md@PENDING:1085	P-APPC2, Lemma	kept from P-APPC
+    lem:appc-majorant	paper/reader/proofs/P-APPC2.md@PENDING:1100	P-APPC2, Lemma	kept from P-APPC
+    lem:appc-coefficients	paper/reader/proofs/P-APPC2.md@PENDING:1114	P-APPC2, Lemma	kept from P-APPC
+    eq:appc-ealpha	paper/reader/proofs/P-APPC2.md@PENDING:1120	P-APPC2, display	kept from P-APPC
+    prop:appc-element-bound	paper/reader/proofs/P-APPC2.md@PENDING:1140	P-APPC2, Proposition	kept from P-APPC
+    eq:appc-element-bound	paper/reader/proofs/P-APPC2.md@PENDING:1146	P-APPC2, display	kept from P-APPC
+    sec:appc-overlaps	paper/reader/proofs/P-APPC2.md@PENDING:1161	P-APPC2, section	kept from P-APPC
+    eq:appc-delta	paper/reader/proofs/P-APPC2.md@PENDING:1165	P-APPC2, display	kept from P-APPC
+    lem:appc-lipschitz	paper/reader/proofs/P-APPC2.md@PENDING:1170	P-APPC2, Lemma	kept from P-APPC
+    prop:appc-overlap	paper/reader/proofs/P-APPC2.md@PENDING:1182	P-APPC2, Proposition	kept from P-APPC
+    sec:appc-norm	paper/reader/proofs/P-APPC2.md@PENDING:1197	P-APPC2, section	kept from P-APPC
+    eq:appc-certificate	paper/reader/proofs/P-APPC2.md@PENDING:1201	P-APPC2, display	unchanged; certificate numbers stated rounded upward
+    eq:appc-target	paper/reader/proofs/P-APPC2.md@PENDING:1213	P-APPC2, display	kept from P-APPC; the minimum taken over the points of U_ij in the tilted domain, where phi is defined
+    sec:appc-outcomes	paper/reader/proofs/P-APPC2.md@PENDING:1220	P-APPC2, section	targets rho_t and f per case (G0w rule targets / 10, thm:tl5-hfpsi4); outcomes pending
+    sec:appc-spot	paper/reader/proofs/P-APPC2.md@PENDING:1237	P-APPC2, section	new; replaces sec:appc-specimen: constants entered, per-case slots pending

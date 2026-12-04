@@ -120,6 +120,9 @@
   doi:10.1007/s40818-020-0077-0
 - [HV24] P. Hintz, A. Vasy, *Stability of the expanding region of Kerr–de Sitter spacetimes and smoothness at the
   conformal boundary*, preprint (2024). arXiv:2409.15460
+- [IEEE19] Microprocessor Standards Committee of the IEEE Computer Society, *IEEE Standard for Floating-Point
+  Arithmetic*, IEEE Std 754-2019 (revision of IEEE Std 754-2008), IEEE, Piscataway, NJ (2019).
+  doi:10.1109/IEEESTD.2019.8766229
 - [IK03] A. Ishibashi, H. Kodama, *Stability of higher-dimensional Schwarzschild black holes*, Prog. Theor. Phys. 110
   (2003), 901–919. doi:10.1143/PTP.110.901 arXiv:hep-th/0305185v3
 - [Isa68a] R. A. Isaacson, *Gravitational radiation in the limit of high frequency. I. The linear approximation and
@@ -154,6 +157,9 @@
   constant negative curvature*, J. Funct. Anal. 75 (1987), 260–310. doi:10.1016/0022-1236(87)90097-8
 - [MP86] R. C. Myers, M. J. Perry, *Black holes in higher dimensional space-times*, Ann. Physics 172 (1986), 304–347.
   doi:10.1016/0003-4916(86)90186-7
+- [NIST15] National Institute of Standards and Technology, *Secure Hash Standard (SHS)*, Federal Information
+  Processing Standards Publication 180-4, U.S. Department of Commerce, Washington, DC (2015).
+  doi:10.6028/NIST.FIPS.180-4
 - [Poi02] E. Poisson, *A reformulation of the Barrabès–Israel null-shell formalism*, preprint (2002).
   arXiv:gr-qc/0207101v1
 - [Rac16] I. Rácz, *Constraints as evolutionary systems*, Class. Quantum Grav. 33 (2016), 015014.
