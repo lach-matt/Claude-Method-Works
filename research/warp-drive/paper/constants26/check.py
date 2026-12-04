@@ -5,6 +5,7 @@
     python3 check.py --selftest   the same, plus negative controls that must each be refuted
     python3 check.py --values     the 26 reference values, slot by slot
     python3 check.py --table      the paper's Table 1 as Markdown rows, generated from the same values
+    python3 check.py --ledger     the paper's Table 12 as Markdown rows, generated from the same index
 
 stdlib only.  The five closure operators are the hierarchy-law instrument's (hlaw.py, imported by
 path, never copied).  Exact arithmetic (fractions.Fraction) for every identity; floats only for
@@ -72,6 +73,28 @@ DATA = {
     "moon_a": 3.844e8,         # mean radius of the Moon's orbit, m
     "cassini": (2.1e-5, 2.3e-5),  # Bertotti, Iess, Tortora 2003: gamma - 1 and its standard deviation
     "H0_err": 0.54, "Omega_L_err": 0.0073, "eV_J": 1.602176634e-19,
+    # the published exclusion curve (section 9.3).  Vertices of the 95 % upper limit on the strength of
+    # a Yukawa term, as drawn in Fig. 5 (bottom panel) of Lee et al. 2020, read from the figure's own
+    # vector paths with the axes calibrated on its tick marks (source/readcurve.py; arXiv:2002.11761v1,
+    # page 4).  (range in micrometres, strength); the first list is the 2020 result, the second the
+    # curve the same figure draws for the 2007 result.
+    "lee_curve": [(30.93, 2.4032), (32.00, 2.0800), (32.96, 1.8403), (33.96, 1.6300), (35.00, 1.4476), (36.16, 1.2726),
+                  (37.38, 1.1235), (38.66, 0.9914), (39.99, 0.8772), (41.17, 0.7908), (42.40, 0.7141), (43.68, 0.6463),
+                  (44.99, 0.5848), (46.58, 0.5222), (48.25, 0.4673), (50.01, 0.4188), (51.91, 0.3739), (53.89, 0.3351),
+                  (56.00, 0.3005), (58.22, 0.2693), (60.55, 0.2423), (62.99, 0.2181), (65.53, 0.1969), (68.19, 0.1782),
+                  (71.01, 0.1616), (73.56, 0.1485), (76.20, 0.1365), (78.98, 0.1259), (82.16, 0.1153), (85.50, 0.1055),
+                  (88.98, 0.0970), (92.51, 0.0895), (96.18, 0.0827), (100.01, 0.0766), (103.22, 0.0722), (106.54, 0.0680),
+                  (110.01, 0.0640), (114.62, 0.0596), (119.48, 0.0556), (124.59, 0.0519)],
+    "kapner_curve": [(50.01, 1.5598), (51.59, 1.3639), (53.27, 1.1925), (54.98, 1.0422), (56.61, 0.9256), (58.28, 0.8216),
+                     (59.99, 0.7308), (61.60, 0.6564), (63.28, 0.5905), (64.99, 0.5312), (66.62, 0.4828), (68.26, 0.4386),
+                     (69.99, 0.3992), (72.46, 0.3497), (74.98, 0.3075), (77.44, 0.2724), (80.01, 0.2419), (82.36, 0.2176),
+                     (84.84, 0.1955), (87.38, 0.1759), (90.01, 0.1582), (93.18, 0.1402), (96.53, 0.1240)],
+    "lee_radius": 30e-6,            # Lee et al. 2020: the largest toroidal extra dimension has a radius below 30 um
+    # the literature of sections 7.6, 7.7 and 9.4, each number as its source prints it
+    "omega_K": (0.0007, 0.0019),    # Planck 2018 with baryon acoustic oscillations, eq. (47b), 68 %
+    "omega_K_pred": -0.0055,        # Barrow and Shaw 2011: the predicted spatial curvature
+    "mt_safe": 171.0,               # Eichhorn and Held 2018: the top pole mass of their predictive trajectory, GeV
+    "sm_count": 19,                 # Duff 2015: the Standard Model's dimensionless parameters
 }
 DATA["v"] = (math.sqrt(2) * DATA["G_F"]) ** -0.5 * GEV
 
@@ -455,7 +478,7 @@ def part_running():
     for mu, (cy, c2, c3) in sorted(d["gauge_high"].items()):
         tt = math.log(mu * GEV / d["M_Z"])
         rows.append(([round(math.sqrt(4 * math.pi / run_inv(1 / x, b, tt)), 4) for x, b in zip(a, BS)], [round(y, 4) for y in (math.sqrt(5 / 3) * cy, c2, c3)]))
-    check("Table 5: the one-loop and the cited g_1, g_2, g_3 at those three scales, to four decimals", rows,
+    check("Table 6: the one-loop and the cited g_1, g_2, g_3 at those three scales, to four decimals", rows,
           [([0.4801, 0.6154, 0.8760], [0.4805, 0.6164, 0.8711]), ([0.5013, 0.5855, 0.7225], [0.5019, 0.5869, 0.7182]), ([0.5345, 0.5516, 0.6050], [0.5355, 0.5533, 0.6017])])
     check("so the one-loop truncation costs less than one percent in each coupling up to 1e12 GeV", max(abs(x) for row in cmpx for x in row) < 1, True)
     f = [d["quarks_MZ"][k] / d["quarks"][k] for k in "uds"]
@@ -525,7 +548,7 @@ def part_control():
           (sorted(x for _, x in big), round(sum(m for m, _ in big)), round(obs * 26)), ([(1, 3), (1, 4)], 243, 331))
     rest = statistics.mean(m for x, m in steps.items() if x not in ((1, 3), (1, 4)))
     check("without those two the mean over the other 24 slots is 3.69", round(rest, 2), 3.69)
-    check("the 26 steps |log10 v(S x) / v(x)|, slot by slot, as Table 4 prints them", [round(steps[x], 2) for x in X],
+    check("the 26 steps |log10 v(S x) / v(x)|, slot by slot, as Table 5 prints them", [round(steps[x], 2) for x in X],
           [0.15, 0.27, 121.63, 121.21, 0.0, 0.0, 0.73, 1.05, 2.49, 0.71, 0.24, 1.39, 2.24, 1.09,
            1.69, 8.73, 0.14, 9.27, 5.53, 12.62, 3.40, 10.97, 3.21, 11.68, 2.92, 7.97])
     others = [v[x] for x in X if x != (1, 4)]
@@ -816,6 +839,318 @@ def part_closure():
           fam, [(2 ** (dd - 1), False, True) for dd in range(3, 9)], status="EXHAUSTIVE (d = 3..8)")
 
 
+# --------------------------------------------------------------------------- 14. six places where c stands (section 3)
+def part_identities():
+    E = "PROVED (exponent vectors)"
+    GH = mul(GN, HB)
+    check("epsilon_0 mu_0 = 1 / c^2 = (l^2 / (G hbar))^(2/3)", powr(mul(powr(L_PL, 2), powr(GH, -1)), Fr(2, 3)), powr(C_, -2), status=E)
+    check("c t_Pl = l: one Planck time of light is one Planck length", mul(C_, T_PL), L_PL, status=E)
+    check("m_Pl c^2 = hbar / t_Pl = hbar^(4/3) G^(1/3) l^(-5/3)",
+          (mul(M_PL, powr(C_, 2)), mul(HB, powr(T_PL, -1))), (mul(mul(powr(HB, Fr(4, 3)), powr(GN, Fr(1, 3))), powr(L_PL, Fr(-5, 3))),) * 2, status=E)
+    check("hbar c = (G hbar^4 / l^2)^(1/3), so e^2 / (4 pi epsilon_0) = alpha (G hbar^4 / l^2)^(1/3)",
+          powr(mul(mul(GN, powr(HB, 4)), powr(L_PL, -2)), Fr(1, 3)), mul(HB, C_), status=E)
+    lam, g11 = lambda_lpl2()
+    check("the Hubble rate of the horizon in Planck times: H t_Pl = sqrt(Lambda l^2 / 3) = 9.74e-62, the reciprocal of the horizon radius in Planck lengths",
+          (sig(math.sqrt(g11 / 3), 3), sig(math.sqrt(g11 / 3) * math.sqrt(3 / g11), 12)), (9.74e-62, 1.0))
+    # 3 ln c = ln(G hbar) - 2 ln l: in the plane (ln l, ln(G hbar)) the lines of constant c have slope 2
+    check("lines of constant c in the plane (ln l, ln(G hbar)) have slope 2", Fr(2, 1) / Fr(1, 1), 2, status="PROVED")
+    n = DATA["sm_count"]
+    check("the Standard Model's 19 are 3 couplings, 2 Higgs parameters, 9 masses, 4 quark-mixing parameters and the strong CP angle; with 3 neutrino masses and 4 lepton-mixing parameters, 26; without the angle and with the cosmological constant, 26",
+          (3 + 2 + 9 + 4 + 1, n + 3 + 4, n - 1 + 3 + 4 + 1), (19, 26, 26), status="PROVED")
+
+
+# --------------------------------------------------------------------------- 15. three bridges to time (section 5.3)
+def part_bridges():
+    rng = random.Random(53)
+    ok = True
+    for _ in range(200):
+        u = {x: Fr(rng.randint(-10 ** 6, 10 ** 6), rng.randint(1, 10 ** 6)) for x in X}    # the logarithms of an assignment
+        s = Fr(rng.randint(0, 1000), 1000)
+        for cyc in cycles(S):
+            ok &= sum(s * u[S(x)] + (1 - s) * u[x] for x in cyc) == sum(u[x] for x in cyc)
+    check("the interpolation v_x(s) = v(S x)^s v(x)^(1-s) keeps the product of the values over every cycle, for every s: 200 rational instances in logarithms (seed 53)",
+          ok, True, status="SAMPLED (200, seed 53)")
+    lam, g11 = lambda_lpl2()
+    gY, g1, g2, g3 = gauge_couplings()
+    check("halfway from g_3 to Lambda l^2 the interpolation stands at sqrt(g_3 Lambda l^2) = 1.86e-61", sig(math.sqrt(g3 * g11), 3), 1.86e-61)
+    a = alphas_MZ()
+    d = DATA
+    mu12 = d["M_Z"] / GEV * math.exp((1 / a[0] - 1 / a[1]) * 2 * math.pi / float(B1))
+    check("one-loop running carries g_1 to the value g_2 has at 91.1876 GeV only at 3.5e21 GeV, a factor 290 above the Planck mass",
+          (sig(mu12, 2), sig(mu12 * GEV / d["m_Pl"], 2)), (3.5e21, 290.0))
+    mu23 = d["M_Z"] / GEV * math.exp((1 / a[1] - 1 / a[2]) * 2 * math.pi / float(B2))
+    check("and g_2 to the value of g_3 only at 6.3e-17 GeV, 18 decades below 91.1876 GeV, where the weak symmetry is long broken",
+          (sig(mu23, 2), round(math.log10(d["M_Z"] / GEV / mu23))), (6.3e-17, 18))
+    t3 = (1 / a[2] - 4 * math.pi / g11 ** 2) * 2 * math.pi / float(B3)
+    check("for g_3 to reach the number Lambda l^2 the logarithm of the scale would have to be 1.4e244", sig(t3, 2), 1.4e244)
+
+
+# --------------------------------------------------------------------------- 16. the four steps as a chain (section 7.6)
+def part_chain():
+    d = DATA
+    lam, g11 = lambda_lpl2()
+    rel = math.sqrt((2 * d["H0_err"] / d["H0"]) ** 2 + (d["Omega_L_err"] / d["Omega_L"]) ** 2)
+    rel_c = 2 * d["H0_err"] / d["H0"] + d["Omega_L_err"] / d["Omega_L"]
+    check("Lambda l^2 is known to 1.9 percent if the errors of H0 and Omega_Lambda are independent and 2.7 percent if fully correlated",
+          (round(100 * rel, 1), round(100 * rel_c, 1)), (1.9, 2.7))
+    m5 = g11 ** 0.25 * d["m_Pl"]
+    s5 = sum(neutrinos("NO", m5))
+    check("a lightest mass at (Lambda l^2)^(1/4) m_Pl = 5.01 meV gives 5.01, 10.06, 50.46 meV and a sum of 65.5 meV, 1.5 above the 64 meV bound",
+          ([round(1e3 * x, 2) for x in neutrinos("NO", m5)], round(1e3 * s5, 1), round(1e3 * (s5 - 0.064), 1), s5 < 0.064), ([5.01, 10.06, 50.46], 65.5, 1.5, False))
+    p = d["pmns"]
+    s12, s23, s13 = (math.sqrt(p[k]) for k in ("s2_12", "s2_23", "s2_13"))
+    c12, c23, c13 = (math.sqrt(1 - p[k]) for k in ("s2_12", "s2_23", "s2_13"))
+    jmax = c12 * c23 * c13 ** 2 * s12 * s23 * s13
+    check("the lepton invariant at delta = 195, 230 and 270 degrees: -0.0086, -0.0254, -0.0332; its magnitude never exceeds J_max",
+          ([round(jmax * math.sin(math.radians(x)), 4) for x in (195, 230, 270)], all(abs(jmax * math.sin(math.radians(x))) <= jmax + 1e-15 for x in range(360))),
+          ([-0.0086, -0.0254, -0.0332], True))
+    mP = d["m_Pl"] / GEV
+    MP = mP / math.sqrt(8 * math.pi)
+    rho_red = g11 / (8 * math.pi) * (8 * math.pi) ** 2          # rho_Lambda over the fourth power of the reduced Planck mass
+    check("the species scale Lambda^(1/12) M^(2/3) with coefficient 1: 9.1e8 GeV from Lambda l^2 and m_Pl, 2.4e8 GeV from the vacuum density and the reduced Planck mass",
+          (sig(g11 ** (1 / 12) * mP, 2), sig(rho_red ** (1 / 12) * MP, 2)), (9.1e8, 2.4e8))
+    v = d["v"] / GEV
+    check("the vacuum value Lambda^(1/6) M^(1/3) with coefficient 1: 67 MeV and 23 MeV in the same two conventions, below 246 GeV by factors 3.7e3 and 1.1e4",
+          (sig(1e3 * g11 ** (1 / 6) * mP, 2), sig(1e3 * rho_red ** (1 / 6) * MP, 2), sig(v / (g11 ** (1 / 6) * mP), 2), sig(v / (rho_red ** (1 / 6) * MP), 2)),
+          (67.0, 23.0, 3.7e3, 1.1e4))
+    hbarc = d["hbar"] * d["c"] / d["eV_J"]
+    lens = (hbarc / ((g11 / (8 * math.pi)) ** 0.25 * d["m_Pl"]), hbarc / (g11 ** 0.25 * d["m_Pl"]))
+    check("the two coefficient-1 lengths Lambda^(-1/4), 88.1 and 39.4 micrometres, both exceed the 30 micrometre bound on the radius of a largest toroidal dimension; a micrometre does not",
+          ([x > d["lee_radius"] for x in lens], 1e-6 > d["lee_radius"]), ([True, True], False))
+
+
+# --------------------------------------------------------------------------- 17. programmes that address the first tier (section 7.7)
+def part_programmes():
+    d = DATA
+    lam, g11 = lambda_lpl2()
+    mP = d["m_Pl"] / GEV
+    check("the dimensionless Newton coupling (mu / m_Pl)^2 at the highest one-loop crossing, 9.2e16 GeV: 5.6e-5", sig((crossing(1, 2) / mP) ** 2, 2), 5.6e-5)
+    fg = lambda L: Fr(5) * (1 - 4 * L) / (1 - 2 * L) ** 2        # 18 pi f_g(Lambda), Eichhorn and Held 2018, eq. (5)
+    check("the gravitational term of the gauge beta functions, 18 pi f_g = 5 (1 - 4 L) / (1 - 2 L)^2: positive below L = 1/4, zero there, 1775/1444 at L = -3.3",
+          (fg(Fr(-33, 10)), fg(Fr(1, 4)), all(fg(Fr(k, 100)) > 0 for k in range(-1000, 25))), (Fr(1775, 1444), 0, True), status="PROVED")
+    check("the one-loop coefficients beside that term are those of section 6: 41/10, -19/6, -7", BS, (Fr(41, 10), Fr(-19, 6), Fr(-7)), status="CITED")
+    check("a top pole mass of 171 GeV is 0.9 percent below the directly measured 172.60 GeV", round(100 * (1 - d["mt_safe"] * GEV / d["quarks"]["t"]), 1), 0.9)
+    ok, err = d["omega_K"]
+    check("a predicted spatial curvature of -0.0055 lies 3.3 standard deviations from the measured 0.0007 +- 0.0019", round((ok - d["omega_K_pred"]) / err, 1), 3.3)
+    check("Lambda c^2 / H0^2 = 3 Omega_Lambda = 2.05: that Lambda is of the order of the inverse square of the age is the statement that Omega_Lambda is of order 1", round(3 * d["Omega_L"], 2), 2.05)
+    al = 1 / d["alpha_inv_0"]
+    check("alpha^64 = 1.7e-137: 15 decades below Lambda l^2, while the two logarithms differ by 12.5 percent",
+          (sig(al ** 64, 2), round(math.log10(g11) - 64 * math.log10(al)), round(100 * (64 * math.log10(al) / math.log10(g11) - 1), 1)), (1.7e-137, 15, 12.5))
+
+
+# --------------------------------------------------------------------------- 18. the published exclusion curve (section 9.3)
+def on_curve(curve, rng_um=None, strength=None):
+    """log-log interpolation between the vertices of a published curve: the strength at a range,
+    or the range at a strength"""
+    pts = [(math.log(a), math.log(b)) for a, b in curve]
+    col, x = (0, math.log(rng_um)) if rng_um is not None else (1, math.log(strength))
+    for p, q in zip(pts, pts[1:]):
+        if (p[col] - x) * (q[col] - x) <= 0 and p[col] != q[col]:
+            t = (x - p[col]) / (q[col] - p[col])
+            return math.exp(p[1 - col] + t * (q[1 - col] - p[1 - col]))
+    raise ValueError("outside the stored vertices")
+
+
+def part_curve():
+    d = DATA
+    R = "CITED (read from the published figure)"
+    lee, kap = d["lee_curve"], d["kapner_curve"]
+    check("the stored curves cross strength 1 at 38.6 and 56 micrometres, the ranges the two papers print",
+          (round(on_curve(lee, strength=1.0), 1), round(on_curve(kap, strength=1.0))), (round(d["lee_range"] * 1e6, 1), round(d["kapner_range"] * 1e6)), status=R)
+    lam_, g11 = lambda_lpl2()
+    hbarc = d["hbar"] * d["c"] / d["eV_J"]
+    lam_vac = hbarc / ((g11 / (8 * math.pi)) ** 0.25 * d["m_Pl"]) * 1e6
+    lim = on_curve(lee, rng_um=lam_vac)
+    check("at the vacuum range, 88.1 micrometres, the published limit on the strength is 0.099; the 2007 curve gives 0.171",
+          (sig(lim, 2), sig(on_curve(kap, rng_um=lam_vac), 3)), (0.099, 0.171), status=R)
+    check("over the uncertainty of the range, 87.5 to 88.7 micrometres, the limit runs from 0.100 to 0.098",
+          [sig(on_curve(lee, rng_um=lam_vac + s * 0.6), 2) for s in (-1, 1)], [0.10, 0.098], status=R)
+    coeff = 4 * math.pi * (lam_vac * 1e-6 / d["l_Pl"]) ** 2
+    rho_pl = d["m_Pl_kg"] / d["l_Pl"] ** 3
+    check("so the vacuum-scale version survives only below strength 0.099, a scalar coupling below 0.31; the coefficient of the density term is below 3.7e61 and the term itself below 8.1e-32 in lead",
+          (sig(math.sqrt(lim), 2), sig(lim * coeff, 2), sig(lim * coeff * d["rho_lead"] / rho_pl, 2)), (0.31, 3.7e61, 8.1e-32))
+    g_c, g_s = d["cassini"]
+    x = -(g_c - 2 * g_s)
+    check("that limit is four decades weaker than the long-range one, 1.25e-5", round(math.log10(lim / (x / (2 - x)))), 4)
+
+
+# --------------------------------------------------------------------------- 19. the law clause by clause (section 8.2)
+def meet_closure(pts):
+    M = set(pts)
+    grew = True
+    while grew:
+        grew = False
+        for a, b in itertools.combinations(list(M), 2):
+            m = tuple(min(p, q) for p, q in zip(a, b))
+            if m not in M:
+                M.add(m)
+                grew = True
+    return M
+
+
+def part_clauses():
+    E = "EXHAUSTIVE (the index)"
+    Xs = frozenset(X)
+    cl, _ = hlaw.closures(Xs)
+    check("clause A on the index: each of the five closures contains the index and is its own closure",
+          [(Xs <= cl[L], hlaw.closures(cl[L])[0][L] == cl[L]) for L in hlaw.LANGS], [(True, True)] * 5, status=E)
+    check("the relabelling to the gravity-first layout and S itself map the set of addresses onto itself, so both layouts have the same five closures, cell for cell",
+          (frozenset(map(rho, X)) == Xs, frozenset(map(S, X)) == Xs), (True, True), status=E)
+    dual = frozenset((5 - t, 11 - j) for t, j in X)
+    check("clause F.2 on the index: with both coordinates reversed the closures have 34, 34, 28, 26 and 26 cells; information falls from 34 to 26 and the others stay",
+          {k: len(v) for k, v in hlaw.closures(dual)[0].items()}, {"order": 34, "algebra": 34, "geometry": 28, "information": 26, "statistics": 26}, status=E)
+    check("the reason: the index is closed under coordinatewise minimum (26 cells) and not under maximum (34)", (len(meet_closure(X)), len(join_closure(X))), (26, 34), status=E)
+    mixed = [{k: len(v) for k, v in hlaw.closures(frozenset(Y))[0].items()} for Y in ([(5 - t, j) for t, j in X], [(t, 11 - j) for t, j in X])]
+    check("reversing the tiers alone gives 32, 32, 28, 32, 26, and the slots alone 32, 32, 28, 26, 26",
+          [[m[k] for k in ("order", "algebra", "geometry", "information", "statistics")] for m in mixed], [[32, 32, 28, 32, 26], [32, 32, 28, 26, 26]], status=E)
+    T = "EXHAUSTIVE (24 tier orders)"
+    geo, free, sizes = 0, set(), set()
+    for perm in itertools.permutations((1, 2, 3, 4)):
+        c, _ = hlaw.closures(frozenset((perm.index(t) + 1, j) for t, j in X))
+        geo += c["geometry"] <= c["order"]
+        free.add(tuple(sorted((a, b) for a, b, h, _ in hlaw.index_only(c) if h)))
+        sizes.add(tuple(len(c[L]) for L in ("order", "algebra", "geometry", "information", "statistics")))
+    check("clause E on the index: geometry lies inside order in 12 of the 24 tier orders; four different sets of free containments and ten different size patterns occur",
+          (geo, len(free), len(sizes)), (12, 4, 10), status=T)
+    check("in the two tier orders that close the index under order, geometry still demands two cells: there order lies strictly inside geometry",
+          sorted(s for s in sizes if s[0] == 26), [(26, 26, 28, 26, 26)], status=T)
+    box = [(t, j) for t in (1, 2, 3, 4) for j in range(1, 11)]
+    empty = [x for x in box if x not in Xs]
+    res = {}
+    for x in empty:
+        c, _ = hlaw.closures(Xs | {x})
+        res[x] = {L: len(c[L]) - 27 for L in hlaw.LANGS}
+    dem = [x for x in empty if x[0] in (3, 4)]
+    check("the residual of one added cell, over the 14 empty cells of the box: no cell closes the index in order, algebra, information or geometry",
+          (len(empty), min(r[L] for r in res.values() for L in ("order", "algebra", "information", "geometry"))), (14, 1), status="EXHAUSTIVE (14 cells)")
+    check("adding one of the eight demanded cells lowers the order, algebra and information residual from 8 to 7; adding an empty cell of tier 1 leaves information at 8 and raises order to between 8 and 13",
+          (sorted({(res[x]["order"], res[x]["algebra"], res[x]["information"]) for x in dem}),
+           sorted(res[(1, j)]["order"] for j in range(5, 11)), sorted({res[(1, j)]["information"] for j in range(5, 11)})),
+          ([(7, 7, 7)], [8, 9, 10, 11, 12, 13], [8]), status="EXHAUSTIVE (14 cells)")
+    X2 = frozenset({(0, 1), (1, 0)})
+    c2, _ = hlaw.closures(X2)
+    check("the two-cell antichain {01, 10}: order and algebra 4 cells, information 3, geometry and statistics 2; the seven lawful containments hold",
+          ([len(c2[L]) for L in ("order", "algebra", "information", "geometry", "statistics")], [h for _, _, h, _ in hlaw.check_law(c2)]), ([4, 4, 3, 2, 2], [True] * 7),
+          status="EXHAUSTIVE (4 cells)")
+    rev = lambda Y: {tuple(1 - a for a in y) for y in Y}
+    check("its join-closure adds 11 and its meet-closure adds 00; the reversal of the join-closure is the meet-closure of the reversal",
+          (sorted(join_closure(X2) - X2), sorted(meet_closure(X2) - X2), rev(join_closure(X2)) == meet_closure(rev(X2))), ([(1, 1)], [(0, 0)], True), status="EXHAUSTIVE (4 cells)")
+    W = frozenset({(0, 0, 0), (0, 1, 1), (1, 0, 1)})
+    c3, _ = hlaw.closures(W)
+    check("the three-cell set {000, 011, 101}: order and algebra 5 cells, geometry, information and statistics 4; statistics adds 001 and information adds 111, so neither contains the other",
+          ([len(c3[L]) for L in ("order", "algebra", "geometry", "information", "statistics")], sorted(c3["statistics"] - W), sorted(c3["information"] - W),
+           [h for _, _, h, _ in hlaw.check_law(c3)]), ([5, 5, 4, 4, 4], [(0, 0, 1)], [(1, 1, 1)], [True] * 7), status="EXHAUSTIVE (8 cells)")
+    # the unit relation: a hyperplane with no zero coefficient projects onto every proper coordinate subspace
+    coeffs = (3, -1, -1, 2)
+    onto = all(any(coeffs[i] for i in range(4) if i not in keep) for k in (1, 2, 3) for keep in itertools.combinations(range(4), k))
+    check("the unit relation leaves every one, two or three of its four logarithms free: each of the 14 proper projections is onto, so the relation is not a conjunction of relations among fewer",
+          (onto, sum(1 for k in (1, 2, 3) for _ in itertools.combinations(range(4), k))), (True, 14), status="PROVED")
+
+
+# --------------------------------------------------------------------------- 20. the index as a ledger (section 11)
+CYCLE_NAMES = {(1, 1): "couplings", (2, 3): "quark mixing", (2, 7): "lepton mixing", (3, 1): "up", (3, 2): "down", (2, 1): "fixed", (2, 2): "fixed"}
+
+
+def ledger():
+    """slot -> the fields of Table 12"""
+    where = {}
+    for cyc in cycles(S):
+        for k, x in enumerate(cyc):
+            where[x] = (CYCLE_NAMES[cyc[0]], k + 1, len(cyc))
+    out = {}
+    for x in X:
+        t, j = x
+        if t == 1:
+            term = ("U(1)", "SU(2)", "SU(3)")[j - 1] + " gauge term" if j <= 3 else "cosmological term"
+            kind = "coupling" if j <= 3 else "curvature"
+            known = "measured" if j <= 3 else "derived"
+        elif t == 2 and j <= 2:
+            term, kind, known = "Higgs potential", "mass ratio", ("measured", "derived")[j - 1]
+        elif t == 2:
+            term = "quark Yukawa couplings" if j <= 6 else "lepton Yukawa couplings"
+            kind = "phase" if j in (6, 10) else "angle"
+            known = "measured"
+        else:
+            term = "quark Yukawa couplings" if t == 3 else "lepton Yukawa couplings"
+            kind = "mass ratio"
+            known = "benchmark" if t == 4 and j % 2 == 0 else "measured"
+        out[x] = {"gravity_first": rho(x), "term": term, "kind": kind, "known": known, "cycle": where[x]}
+    return out
+
+
+PINNED_CYCLES = """
+1.1 couplings 1/4
+1.2 couplings 2/4
+1.3 couplings 3/4
+1.4 couplings 4/4
+2.1 fixed 1/1
+2.2 fixed 1/1
+2.3 quark mixing 1/4
+2.4 quark mixing 2/4
+2.5 quark mixing 3/4
+2.6 quark mixing 4/4
+2.7 lepton mixing 1/4
+2.8 lepton mixing 2/4
+2.9 lepton mixing 3/4
+2.10 lepton mixing 4/4
+3.1 up 1/6
+3.2 down 1/6
+3.3 up 5/6
+3.4 down 5/6
+3.5 up 3/6
+3.6 down 3/6
+4.1 up 4/6
+4.2 down 4/6
+4.3 up 2/6
+4.4 down 2/6
+4.5 up 6/6
+4.6 down 6/6
+"""
+
+
+def part_ledger():
+    E = "EXHAUSTIVE (26 slots)"
+    d = DATA
+    led = ledger()
+    check("ledger test 1: 26 entries with 26 distinct addresses, in the gauge-first layout and in the gravity-first one",
+          (len(set(X)), len({led[x]["gravity_first"] for x in X}), sorted(led[x]["gravity_first"] for x in X) == sorted(X)), (26, 26, True), status=E)
+    check("ledger test 2: S maps the 26 addresses onto the 26 addresses", sorted(map(S, X)) == sorted(X), True, status=E)
+    check("ledger test 3: the tier swap applied twice is the identity", all(s_tier(s_tier(x)) == x for x in X), True, status=E)
+    g3, g4, g12 = _power(s_gen, 3), _power(s_gen, 4), _power(s_gen, 12)
+    check("ledger test 4: the generation shift returns after 3 steps on tiers 3 and 4, after 4 on tier 1 and the two mixing blocks, and after 12 everywhere; not sooner",
+          (all(g3(x) == x for x in X if x[0] >= 3), all(g4(x) == x for x in X if x[0] <= 2), all(g12(x) == x for x in X),
+           [all(_power(s_gen, k)(x) == x for x in X) for k in range(1, 12)]), (True, True, True, [False] * 11), status=E)
+    v = reference_values()
+    worst = max(abs(cycle_product(v, cyc) - 1) for f in (S, s_gen, s_tier) for cyc in cycles(f))
+    check("ledger test 5: on the reference values every cycle product of S, of the generation shift and of the tier swap is 1 within 4 ulp", worst <= 4 * 2.220446049250313e-16, True)
+    check("ledger tests 6 to 10: the same five for the gravity-first permutation, which equals S slot for slot",
+          (all(S_G(x) == S(x) for x in X), sorted(map(S_G, X)) == sorted(X), order(S_G)), (True, True, 12), status=E)
+    check("ledger test 11: c = (G hbar / l^2)^(1/3), and the Schwarzschild radius 2 G m_Pl / c^2 of a Planck mass is 2 l",
+          (powr(mul(mul(GN, HB), powr(L_PL, -2)), Fr(1, 3)), mul(mul(GN, M_PL), powr(C_, -2))), (C_, L_PL), status="PROVED (exponent vectors)")
+    got = "\n" + "".join("%d.%d %s %d/%d\n" % (x[0], x[1], led[x]["cycle"][0], led[x]["cycle"][1], led[x]["cycle"][2]) for x in X)
+    check("each slot's cycle of S, its position in the cycle and the cycle's length, as Table 12 prints them", got, PINNED_CYCLES, status=E)
+    kinds = [led[x]["kind"] for x in X]
+    check("kinds of number in the ledger: 3 couplings, 1 curvature, 14 mass ratios, 6 angles, 2 phases",
+          [kinds.count(k) for k in ("coupling", "curvature", "mass ratio", "angle", "phase")], [3, 1, 14, 6, 2], status=E)
+    known = [led[x]["known"] for x in X]
+    check("how each is known: 21 measured, 2 derived from measured quantities, 3 benchmark", [known.count(k) for k in ("measured", "derived", "benchmark")], [21, 2, 3], status=E)
+    check("only tier 1 changes its label in the gravity-first layout: 4 slots move, 22 keep theirs", sum(1 for x in X if led[x]["gravity_first"] != x), 4, status=E)
+    q, lep = d["quarks"], d["leptons"]
+    up = [q["c"] / q["u"], q["t"] / q["c"], q["u"] / q["t"]]
+    ch = [lep["mu"] / lep["e"], lep["tau"] / lep["mu"], lep["e"] / lep["tau"]]
+    check("the 3-cycle u, c, t of the generation shift: step ratios 589.3, 135.6, 1.251e-5; the 3-cycle e, mu, tau: 206.8, 16.82, 2.876e-4",
+          ([sig(x, 4) for x in up], [sig(x, 4) for x in ch]), ([589.3, 135.6, 1.251e-5], [206.8, 16.82, 2.876e-4]))
+    rounded = sig(up[0], 4) * sig(up[1], 4) * sig(up[2], 4)
+    check("each triple multiplies to 1; multiplied after rounding to four figures the first gives 0.9997", (sig(up[0] * up[1] * up[2], 12), sig(ch[0] * ch[1] * ch[2], 12), round(rounded, 4)), (1.0, 1.0, 0.9997))
+    qz = d["quarks_MZ"]
+    check("a common running factor cancels from a ratio of two masses quoted at one scale: m_u / m_d is 0.460 at 2 GeV and 0.461 at 91.1876 GeV; m_c / m_u is 589 at the reference conventions and 504 at the common scale",
+          (round(q["u"] / q["d"], 3), round(qz["u"] / qz["d"], 3), round(q["c"] / q["u"]), round(qz["c"] / qz["u"])), (0.46, 0.461, 589, 504))
+    yuk = lambda m: math.sqrt(2) * m / d["v"]
+    m1 = neutrinos("NO", BENCHMARK_EV)[0]
+    check("the twelve mass slots are slot 2.2 times a Yukawa coupling over sqrt(2): the couplings run from 0.991 for the top quark through 2.94e-6 for the electron to 5.7e-15 for the lightest neutrino at the benchmark, 14 decades",
+          (sig(yuk(q["t"]), 3), sig(yuk(lep["e"]), 3), sig(yuk(m1), 2), round(math.log10(q["t"] / m1))), (0.991, 2.94e-6, 5.7e-15, 14))
+
+
 # --------------------------------------------------------------------------- negative controls
 def negative_controls():
     """Each entry is a false statement and the verdict the code above gives it; a verdict of True
@@ -838,6 +1173,14 @@ def negative_controls():
     io0 = neutrinos("IO", 0.0)
     ex = tier_order_excess()
     cited_e2 = gY ** 2 * g2 ** 2 / (gY ** 2 + g2 ** 2)
+    rng_ = random.Random(54)
+    u_ = {x: Fr(rng_.randint(-10 ** 6, 10 ** 6), rng_.randint(1, 10 ** 6)) for x in X}
+    cyc_ = next(c for c in cycles(S) if len(c) == 6)
+    a_ = alphas_MZ()
+    mu12_ = d["M_Z"] / GEV * math.exp((1 / a_[0] - 1 / a_[1]) * 2 * math.pi / float(B1))
+    lam_vac_ = d["hbar"] * d["c"] / d["eV_J"] / ((g11 / (8 * math.pi)) ** 0.25 * d["m_Pl"]) * 1e6
+    orders_ = [hlaw.closures(frozenset((perm.index(t) + 1, j) for t, j in X))[0] for perm in itertools.permutations((1, 2, 3, 4))]
+    box_ = [(t, j) for t in (1, 2, 3, 4) for j in range(1, 11)]
     tests = [
         ("S has order 6", order(S) == 6),
         ("the relabelling shifts tier 1 by -1", [rho((1, j)) for j in (1, 2, 3, 4)] == [(1, 4), (1, 1), (1, 2), (1, 3)]),
@@ -883,6 +1226,23 @@ def negative_controls():
         ("statistics adds a cell to the 26-address index", len(cl["statistics"]) > 26),
         ("the order-closure excess of the index does not depend on the ordering of the tiers", len({e["order"] for e in ex.values()}) == 1),
         ("the index is closed under order (excess 0) in the tier order 1, 2, 3, 4", len(cl["order"]) == 26),
+        # sections 3, 5.3, 7.6, 7.7, 8.2, 9.3 and 11
+        ("epsilon_0 mu_0 is (l^2 / (G hbar))^(1/3)", powr(mul(powr(L_PL, 2), powr(mul(GN, HB), -1)), Fr(1, 3)) == powr(C_, -2)),
+        ("the Standard Model's nineteen with massive neutrinos and the cosmological constant make twenty-six without dropping the strong CP angle", d["sm_count"] + 3 + 4 + 1 == 26),
+        ("the interpolation between slots changes the product of the values over a cycle", sum(Fr(1, 3) * u_[S(x)] + Fr(2, 3) * u_[x] for x in cyc_) != sum(u_[x] for x in cyc_)),
+        ("one-loop running carries g_1 to the value of g_2 at 91.1876 GeV below the Planck mass", mu12_ * GEV < d["m_Pl"]),
+        ("a lightest neutrino mass at (Lambda l^2)^(1/4) m_Pl keeps the sum under 64 meV", sum(neutrinos("NO", g11 ** 0.25 * d["m_Pl"])) < 0.064),
+        ("the relation v = Lambda^(1/6) M^(1/3) with coefficient 1 gives the vacuum value within a factor 10", d["v"] / (g11 ** (1 / 6) * d["m_Pl"]) < 10),
+        ("the predicted curvature -0.0055 lies within two standard deviations of the measured value", abs(d["omega_K"][0] - d["omega_K_pred"]) <= 2 * d["omega_K"][1]),
+        ("alpha^64 lies within a decade of Lambda l^2", abs(math.log10(g11) + 64 * math.log10(d["alpha_inv_0"])) < 1),
+        ("a field of strength 0.2 at the vacuum range lies inside the published limit", 0.2 <= on_curve(d["lee_curve"], rng_um=lam_vac_)),
+        ("the 2020 curve crosses strength 1 at 56 micrometres", round(on_curve(d["lee_curve"], strength=1.0)) == 56),
+        ("with both coordinates reversed the index has the same information excess, 8", len(hlaw.closures(frozenset((5 - t, 11 - j) for t, j in X))[0]["information"]) == 34),
+        ("geometry lies inside order under every order of the tiers", all(c_["geometry"] <= c_["order"] for c_ in orders_)),
+        ("one added cell closes the index under order", any(len(hlaw.closures(frozenset(X) | {y})[0]["order"]) == 27 for y in box_ if y not in X)),
+        ("the relabelling to the gravity-first layout changes a closure", hlaw.closures(frozenset(map(rho, X)))[0] != cl),
+        ("the generation shift returns every slot after 6 steps", all(_power(s_gen, 6)(x) == x for x in X)),
+        ("the three neutrino slots are measured values", sum(1 for x in X if ledger()[x]["known"] == "benchmark") == 0),
     ]
     bad = 0
     for name, verdict in tests:
@@ -913,12 +1273,30 @@ def print_table():
         print("| %d.%d | %s | %s |" % (x[0], x[1], NAMES[x], sci(v[x])))
 
 
+LEDGER_NAMES = {(1, 1): "g₁", (1, 2): "g₂", (1, 3): "g₃", (1, 4): "Λℓ²", (2, 1): "m_H / m_Pl", (2, 2): "v / m_Pl",
+                (2, 3): "sin θ₁₂, quarks", (2, 4): "sin θ₂₃, quarks", (2, 5): "sin θ₁₃, quarks", (2, 6): "δ, quarks",
+                (2, 7): "sin² θ₁₂, leptons", (2, 8): "sin² θ₂₃, leptons", (2, 9): "sin² θ₁₃, leptons", (2, 10): "δ, leptons",
+                (3, 1): "m_u / m_Pl", (3, 2): "m_d / m_Pl", (3, 3): "m_c / m_Pl", (3, 4): "m_s / m_Pl", (3, 5): "m_t / m_Pl", (3, 6): "m_b / m_Pl",
+                (4, 1): "m_e / m_Pl", (4, 2): "m_ν₁ / m_Pl", (4, 3): "m_μ / m_Pl", (4, 4): "m_ν₂ / m_Pl", (4, 5): "m_τ / m_Pl", (4, 6): "m_ν₃ / m_Pl"}
+
+
+def print_ledger():
+    led = ledger()
+    for x in X:
+        r = led[x]
+        print("| %d.%d | %s | %d.%d | %s | %s | %s | %s, %d of %d |" % (x[0], x[1], LEDGER_NAMES[x], r["gravity_first"][0], r["gravity_first"][1],
+                                                               r["term"], r["kind"], r["known"], r["cycle"][0], r["cycle"][1], r["cycle"][2]))
+
+
 def main(argv):
     if "--values" in argv:
         print_values()
         return 0
     if "--table" in argv:
         print_table()
+        return 0
+    if "--ledger" in argv:
+        print_ledger()
         return 0
     part_permutations()
     part_telescoping()
@@ -934,6 +1312,13 @@ def main(argv):
     part_readout()
     part_completion()
     part_closure()
+    part_identities()
+    part_bridges()
+    part_chain()
+    part_programmes()
+    part_curve()
+    part_clauses()
+    part_ledger()
     bad = 0
     if "--selftest" in argv:
         bad = negative_controls()

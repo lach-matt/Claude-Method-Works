@@ -6,8 +6,12 @@ Audited 2026-12-04. Two things are audited here and they are kept apart.
   held as read in `source/V13.1-doc-as-read.md` (1,036 lines; line numbers below are that file's)
   and `source/V13.1-pdf-as-read.txt` (1,585 lines). Every finding names its source line, what the
   manuscript prints, what is measured, and what became of it in the repaired paper.
-- **Part B** is the audit of the repaired paper `PAPER.md` (543 lines, about 11,200 words, dated
+- **Part B** is the audit of the repaired paper `PAPER.md` (906 lines, about 22,100 words, dated
   4 December 2026) against `papers/method/PAPER-SPEC.md`, with its check, its figures and its render.
+- **Part C** records the author's five decisions of 4 December 2026 and what they changed, and
+  **Part D** his two further decisions of the same day: that the completion of §9 stays, and that
+  everything Part A.4 listed as not carried is restored in repaired form, the manifest appendix alone
+  excepted, with what it held given in the paper another way.
 
 **Who audited.** One hand, in one session, inline. The author asked that the work not be fanned out
 to workflows or sub-agents; two fan-out passes that had been started (a lookup of the references and
@@ -22,21 +26,23 @@ is not taken for one.
 
 | run | result |
 |---|---|
-| `python3 check.py` | **150 obligations — 39 EXHAUSTIVE, 90 MEASURED, 16 PROVED, 4 SAMPLED, 1 CITED — 0 failed**, exit 0, under 2 s |
-| `python3 check.py --selftest` | the same 150, and **41 negative controls, 0 not refuted**, exit 0 |
+| `python3 check.py` | **208 obligations — 60 EXHAUSTIVE, 113 MEASURED, 25 PROVED, 5 SAMPLED, 5 CITED — 0 failed**, exit 0, under 3 s |
+| `python3 check.py --selftest` | the same 208, and **57 negative controls, 0 not refuted**, exit 0 |
 | `python3 papers/method/lint.py research/warp-drive/paper/constants26` | 0 hits |
 | `python3 figures.py`, then md5 of the three figures against `FIGURES.tsv` | all three match; a second run reproduces the same three md5s |
-| `python3 papers/method/render.py research/warp-drive/paper/constants26` | 24 pages, 0.34 MB; the pages of §9 (15 to 20), Table 9 (21, 22) and the two figures that moved were read as images, and page 18 re-read after the three rendering repairs of C.4 |
+| `python3 papers/method/render.py research/warp-drive/paper/constants26` | 35 pages, 0.40 MB; pages 8, 12, 16, 17, 20, 26, 27, 28 and 30 were read as images (Table 3, the bridges, Table 8, §7.7, Table 10, §9.3 and §9.4, Tables 12 and 13), and page 17 re-read after the rendering repair of D.6 |
 
 These runs were made with the container's `python3`, which is 3.13.18. The check is stdlib-only,
-imports the hierarchy-law instrument `research/warp-drive/hlaw.py` by path, and returns the same 150
-and 41 under Python 3.11 and 3.12 (measured). `figures.py` needs matplotlib, which here is 3.11.2 and
+imports the hierarchy-law instrument `research/warp-drive/hlaw.py` by path, and returns the same 208
+and 57 under Python 3.11 and 3.12 (measured). `figures.py` needs matplotlib, which here is 3.11.2 and
 installed for Python 3.13 only; the md5s in `FIGURES.tsv` are of that version's output, and another
 version may write different bytes for the same figure.
 
-The table above is the state after the author's decisions of 4 December 2026 (Part C). Before them
-the check ran 127 obligations and 32 controls and the render had 19 pages; Parts A and B were written
-against that state, and Part C says what moved.
+The table above is the state after Part D. Parts A and B were written when the check ran 127
+obligations and 32 controls and the render had 19 pages; after Part C it ran 150 and 41 and the
+render had 24 pages; Part D added 58 obligations and 16 controls and the render has 35. Each part
+says what it moved. Section and table numbers in Parts A to C are those of the edition they were
+written against; D.5 maps them onto the present ones.
 
 ---
 
@@ -169,6 +175,11 @@ inequalities §7 evaluates, the running tables, and the four experimental result
 against. Three of the manuscript's entries survive: 2 as printed, 8 and 15 under their right
 identifiers; and entry 18's identifier survives under its right authors and title.
 
+**After Part D.** That disposition described the edition before the survey paragraphs were restored.
+The list now has 45 entries: the 24 it had after Part C and 21 added with the restored sections, each
+again verified at its record and each used in the text. Of the manuscript's 22 entries, 21 are now
+represented and one is not. D.4 gives the table, entry by entry.
+
 ### A.4 · What the manuscript has that the paper does not carry
 
 Stated so that nothing is dropped silently. Each is in the source witness and can be restored by the
@@ -186,6 +197,13 @@ author.
 - **The clause-by-clause application of the hierarchy law to the unit relation** (lines 772–809),
   replaced by Proposition 4 and by the witness family measured (M37, M39).
 
+**After Part D.** The author decided on 4 December 2026 that the last four of these are restored and
+the first is not. The chain is §7.6 with Table 8; the bridges are §5.3; the survey paragraphs are the
+closing paragraph of §3, §7.7 and §9.4; the clause-by-clause application is §8.2 with Table 10; the
+version history is the Edition paragraph of §12. Each is restored in repaired form: the findings of
+A.1 and A.2 that removed it are applied to it, not set aside. The manifest appendix stays out, nothing
+in the paper refers to it, and what it held is §11 with Tables 12 and 13. D.2 and D.3 give the detail.
+
 ---
 
 ## Part B — the repaired paper
@@ -199,6 +217,15 @@ Table 6's sums, Table 7's five sizes and the cells each language adds. Table 2 i
 decomposition the check asserts cycle by cycle. Table 8's last column is computed from its cited
 limits. Table 9's counts are the check's own (39 + 90 + 16 + 4 + 1 = 150; 41 controls). This pass was
 repeated on 4 December 2026 for every number that C.3 and C.4 changed or added.
+
+**After Part D.** The tables are now numbered 1 to 14 (D.5 gives the map) and the pass was repeated
+for every number of the restored sections: the abstract's new sentences, items 3 and 10 to 14 of §0,
+Tables 3, 8, 10, 12 and 13, §5.3, §7.6, §7.7, §8.2, §9.3's read limit, §9.4 and §11. Table 12 is
+pinned whole, slot by slot, against the check's `--ledger` output; Table 13's eleven tests are eleven
+lines of the check; Table 14's counts are the check's own (60 + 113 + 25 + 5 + 5 = 208; 57 controls).
+One kind of number is new: the limit 0.099 at 88.1 μm and the two crossings beside it are **read from
+a published figure**, which is neither computed nor quoted from a sentence. They are marked CITED
+with that said, in the paper and in the check, and D.1 records how the reading was made.
 
 Numbers the paper prints that are **cited and not computed**: the experimental results it compares
 against (the MICROSCOPE Eötvös parameter, the Galileo redshift coefficient 0.19 ± 2.48 × 10⁻⁵, the
@@ -424,7 +451,7 @@ of the instruction is recorded here so that the author can redirect it.
 | C4-7 | "the fourteen mass ratios differ between the surface and a distant point by less than 8.7 × 10⁻¹⁵" ignored the Sun | **repaired**: it is the Earth's own field that is bounded so |
 | C4-8 | the check's first formula for the experiments' 85 μm gave 165, and a lunar coefficient pinned as 1.0 × 10⁷⁷ computed as 1.05 | **repaired** in the check before any figure was printed |
 | C4-9 | Proposition 8's cases (a) to (c) rendered as a list numbered 1 to 3, so the proof's letters pointed at nothing; ρ with a combining macron lost its place in the PDF font | **repaired** as in B.4: bold labels; the average is written ρ_av |
-| C4-10 | does "refuted" overstate a 95 percent exclusion | **kept and qualified**: "refuted, at the confidence of those limits", and only for α² = 1; what survives at that range is said to depend on an exclusion curve not read off here |
+| C4-10 | does "refuted" overstate a 95 percent exclusion | **kept and qualified**: "refuted, at the confidence of those limits", and only for α² = 1; what survives at that range is said to depend on an exclusion curve not read off here. *[Read on the author's decision of the same day: D.1.]* |
 | C4-11 | the completion is one of many; a different potential or a different Γ_q gives a different model | **kept and stated**: §9.2 opens by saying so and marks each choice; the table above lists them |
 
 **What the completion does not do.** It fixes neither α² nor λ. It does not bound the logarithmic term
@@ -439,3 +466,330 @@ reports that one sharp version of it has.
 "Agreed" was read as agreement with the card as built: it opens "the paper as seated". If the author
 meant that he adopts the edition as his own wording, removing the `lead` key of this paper in
 `RESEARCH_PAPERS` (`tools/webindex.py`) restores "the paper as the author wrote it" at the next build.
+
+---
+
+## Part D — the author's two further decisions of 4 December 2026, and what they changed
+
+Two questions were put to the author one at a time, and this part records each answer and what
+followed. Like Parts A to C it was done by one hand, inline; nothing in it was fanned out. The three
+reader passes of D.6 are again the same hand reading three times.
+
+### D.1 · The completion stays, and the limit at the vacuum range is read
+
+**The question.** §9.2 and §9.3, the completion of the readout hypothesis as a scalar–tensor theory
+and its comparison with published limits, were written in answer to "address this" (C.4). Should they
+stay? **The answer:** *"Keep as written (Recommended)"*. The option as put to him included that the
+limit at the vacuum range would then be read from the published exclusion curve, which C4-10 had left
+unread.
+
+**What was read.** Lee et al. (2020) print their 95 percent upper limit on the strength of a Yukawa
+term as a curve, in the lower panel of their Figure 5, and beside it the curve of Kapner et al. (2007).
+The paper's text gives two points of those curves in words (strength 1 at 38.6 μm and at 56 μm); the
+strength excluded at 88.1 μm is given nowhere in words.
+
+| step | what was done |
+|---|---|
+| the file | arXiv:2002.11761v1, 856,030 bytes, md5 `ae249dcc6ea6fcc355e8851ed107b61d`, page 4 |
+| the page as vectors | `pdftocairo -svg -f 4 -l 4`; the figure is drawn as paths, not as a picture |
+| the axes | calibrated on the figure's own long tick marks: three on the range axis (10⁻⁵, 10⁻⁴, 10⁻³ m) and ten on the strength axis (10⁻³ to 10⁶); both are logarithmic and the ticks are evenly spaced to the fourth figure |
+| the curves | the paths drawn with the heavy stroke: three chains of vertices |
+| the test of the reading | the chain of the 2020 result crosses strength 1 at 38.57 μm, and that paper prints 38.6 μm; the chain of the 2007 result crosses at 55.55 μm, and that paper prints 56 μm. The third chain, an earlier result the figure also draws, crosses at 196.10 μm; it is not used and its printed range was not looked up |
+| the reading | interpolated between vertices on logarithmic axes: at 88.1 μm the 2020 curve stands at 0.0991 and the 2007 curve at 0.171; at 87.5 and 88.7 μm the 2020 curve stands at 0.100 and 0.098 |
+
+The instrument is `source/readcurve.py` (stdlib only; it reads the page's SVG and prints the
+calibration, the crossings and the vertices). The vertices between 30 and 130 μm for the 2020 curve
+and between 50 and 100 μm for the 2007 curve are stored in the check's input table under that source,
+and the check interpolates them itself.
+
+**What the paper now says.** §9.3 gains a row of Table 11 and a paragraph: the vacuum-scale version of
+the completed hypothesis survives only below a strength of 0.099, which is a scalar coupling below
+0.31; the coefficient of the density term is then below 3.7 × 10⁶¹ and the term itself below
+8.1 × 10⁻³² in lead; the limit is four decades weaker than the long-range one. The abstract, item 10
+of §0 and item 5 of §10 carry the same figure.
+
+**What kind of number this is.** It is a reading of a drawn curve. It is not the experimenters'
+tabulated limit, which the paper does not print and which was not obtained. The agreement of the two
+crossings with the two printed ranges, to 0.1 percent and 0.8 percent, is the evidence for the
+reading; the interpolation between vertices at 85.50 and 88.98 μm moves the result in its third
+figure at most. The status is CITED, with "read from the published figure" beside it in the
+paper, in Table 14 and on the four lines of the check. Two negative controls refute a strength of 0.2
+at that range as allowed and a crossing of the 2020 curve at 56 μm.
+
+### D.2 · The restoration
+
+**The question.** Part A.4 listed five things the manuscript has and the paper did not carry. Should
+any be restored? **The answer:** *"Restore all but the JSOM manifest appendix, which can be removed
+entirely along with any of its references in the body. Any information/data they represent, must be
+represented in another way in the paper"*.
+
+It was read as three instructions: restore the other four; leave the manifest appendix out and let
+nothing in the body refer to it; and carry in the paper, in another form, everything the manifest and
+the passages that referred to it held. "Restore" was read as restore in repaired form. The findings of
+Part A stand, and a passage they removed returns with the finding applied to it, stated in the paper
+as a result. Where the manuscript's sentence was false the paper prints the true one and this record
+says which finding made the difference.
+
+| what the manuscript has | lines | where it now is | the findings applied to it |
+|---|---|---|---|
+| the chain of four steps | 552–660 | §7.6 and Table 8 | M10, M11, M17, M28, M29 |
+| the bridges from a step to proper time | 542–550 | §5.3 | M21, M26 |
+| the survey paragraphs and their references | 445–519, 572, 596, 847–868 | the last two paragraphs of §3; §7.7; §9.4 | A.3, entry by entry (D.4) |
+| the hierarchy law applied clause by clause | 670–828 | §8.2 and Table 10; the last paragraphs of §3 | M14, M25, M36, M37, M38, M39, M40, M41 |
+| the version history of the byline | 3 | the Edition paragraph of §12 | M24, M25 |
+| the manifest appendix | 874–1030 | not restored; its content is §11 with Tables 12 and 13 (D.3) | M10, M15, M21, M22, M23, M26 |
+
+**The chain (§7.6).** The manuscript presents four "quests", each constraining the next: the vacuum as
+a horizon, the Planck length as a unit of resolution, an infrared floor on the neutrino masses, and
+the leptonic phase. The paper restores the chain as a chain and follows each link. Table 8 gives, for
+each step, what the arithmetic of scales yields, what it does not, and what decides. The links are
+then named for what they are: a restatement (one number written three ways, M10 and M11), a definition
+with a convention in it (the factor 8π moves the mass from 5.01 to 2.24 meV, M28), an assumption
+(nothing requires the lightest mass to equal that scale, and it selects no ordering, M29 and M17), and
+a juxtaposition (the leptonic invariant contains no mass). New numbers, each on a line of the check:
+the precision of Λℓ², 1.9 or 2.7 percent; the sums 61.5 and 65.5 meV against the 64 meV bound; the
+invariant at 195°, 230° and 270°. The experiments that decide are named without a claim about their
+state.
+
+**The bridges (§5.3).** The manuscript defines an interpolation between a slot and its image and stops
+(line 548). The paper carries three candidate bridges to their end. The interpolation
+v_x(s) = v(S(x))^s · v(x)^(1−s) keeps every cycle product for every s (SAMPLED, 200 rational
+instances), which is Theorem 1 again and nothing more: s has no unit and no equation selects the path
+(M26). The renormalisation flow is the one real parameter along which the values move, and it never
+performs a step of S: g₁ reaches the value of g₂ only a factor 290 above the Planck mass, g₂ that of
+g₃ only 18 decades below the weak scale, and for g₃ to reach Λℓ² the logarithm of the scale would be
+1.4 × 10²⁴⁴. And the control of §5.2 already measures the steps against chance. The section's finding
+is the paper's existing one, now shown on the constructions the manuscript names.
+
+**The survey (§3, §7.7, §9.4).** The manuscript's paragraphs on unit systems, asymptotic safety,
+unimodular gravity, the swampland, decoherence and quantum clocks return, each paper under its right
+identifier and each described from its own abstract or text, not from the manuscript's description of
+it. Where a cited paper gives a number that bears on a slot, the paper computes the comparison:
+
+| cited | what the paper sets beside it | status |
+|---|---|---|
+| Eichhorn and Held (2018) | the gravitational term of the gauge beta functions, exact at the edge of their range: 18π f_g = 1775/1444; their top pole mass of 171 GeV, 0.9 percent below 172.60 | PROVED; MEASURED |
+| the same programme | Newton's coupling at the highest one-loop crossing, 5.6 × 10⁻⁵: negligible wherever §6 quotes a number | MEASURED |
+| Montero, Vafa and Valenzuela (2023) | their three relations at coefficient 1, in two conventions: 9.1 × 10⁸ and 2.4 × 10⁸ GeV; 67 and 23 MeV against 246 GeV; 88.1 and 39.4 μm against the 30 μm limit | MEASURED |
+| Barrow and Shaw (2011) | their predicted curvature, −0.0055, against the Planck 2018 value: 3.3 standard deviations | MEASURED |
+| Page (2011) | α⁶⁴ against Λℓ²: 15 decades apart, the logarithms 12.5 percent apart | MEASURED |
+| Litim (2011), Christiansen and Eichhorn (2017), Vafa (2026), Ellis et al. (2011), Bousso (2000), Shaposhnikov and Zenhäusern (2009), Buttazzo et al. (2013) | described; nothing computed | CITED |
+| the five papers of §3 on systems of units: Duff (2015), Matsas et al. (2007), Sheykin and Manida (2020), Muntz (2026), Neslušan (2012) | described; the count beside them, 19 − 1 + 3 + 4 + 1 = 26, is the paper's own | CITED; PROVED |
+| the five papers of §9.4 on clocks and decoherence | described, with three points on which the hypothesis of §9 differs from them | CITED |
+
+Three quotations are printed and each was read in its source: Eichhorn and Held's statement that
+studies of such systems have not reached quantitative convergence (the text of arXiv:1707.01107v3,
+md5 `4ec488a6d75dde3da9cd0f6d97dc0264`); the sentence quoted from Ellis et al.; and the two phrases
+quoted from Khosla and Altamirano and from Bassi et al., which are in their abstracts. The Planck
+curvature is equation (47b) of arXiv:1807.06209v4 (md5 `dc68f185ade3f38366ab9e223629fd31`).
+
+**The law clause by clause (§8.2).** The manuscript applies the law to the unit relation
+c = (Għ/ℓ²)^(1/3) and reaches conclusions the law does not give (M36 to M40). The paper applies each
+clause to the object the law is about, the set of 26 addresses, and reports what each clause yields
+there. Table 10 has one row for each of A, B, C, D, E, F, F.2, G and H and for the law's three later
+sections. The measurements are new and each is a line of the check:
+
+- with both coordinates reversed the five closures have 34, 34, 28, 26 and 26 cells; reversing the
+  tiers alone gives 32, 32, 28, 32, 26 and the slots alone 32, 32, 28, 26, 26. Information falls
+  from 34 to 26 under the full reversal because the index is closed under coordinatewise minimum and
+  not under maximum;
+- over the 24 orders of the tiers, geometry lies inside order in 12; four different sets of free
+  containments and ten size patterns occur; in the two orders that close the index under order,
+  geometry still adds two cells;
+- over the 14 empty cells of the box, no single added cell closes the index in order, algebra,
+  information or geometry; a demanded cell lowers the residual from 8 to 7, and an empty cell of
+  tier 1 leaves the order residual at 8 at slot 5 and raises it by one for each slot skipped, to 13
+  at slot 10;
+- the two- and three-coordinate witnesses the law itself uses, recomputed (M14 and M37 are the
+  manuscript's errors on them).
+
+The section then says what the clauses do not do, which is where the manuscript's sentences were:
+they say nothing of the unit relation, for which the true statement is that each of its 14 proper
+projections is onto (PROVED; M39); a reversal exchanges joins with meets and does not turn an upper
+bound on a physical quantity into a lower bound (M40); and no clause prefers a value. The
+manuscript's "d = 3 and d = 4 closure diagnostics" are cycle lengths (M25); the cycles of length
+three and four are worked as cycles in §11 and Table 5, and the paper keeps "dimension" for the
+number of coordinates of an address.
+
+**The version history (§12, Edition).** The house format fixes the byline as author and date, so the
+history is a paragraph of §12. It says what versions 13.0 and 13.1 added and where each addition now
+is. The manuscript's own label for 13.1 names the manifest appendix; the paragraph calls that a
+consolidated ledger and points to §11.
+
+### D.3 · The manifest appendix: what it held and where each item now is
+
+The appendix printed two JSON schemas, each with a header and one illustrative entry (H1.1 and G1.1),
+and it stood for the 26-entry listings and the eleven unit tests of the manuscript's sections on its
+two layouts (lines 109–113 and 353–358). Nothing in the paper names a manifest, a schema or a file.
+Every item is carried as follows.
+
+| in the manifest | in the paper |
+|---|---|
+| `cardinality: 26` | Table 13, test 1; the header paragraph of §11 |
+| `ledger_excess: 0` | Table 13, test 2, with §2's paragraph that it is zero for every bijection (M21); the excess that is not zero is §8.1 |
+| `permutation_operator`: name, `order` 12, `tier_order` 2, `gen_order` 12 | Proposition 1; the header paragraph; tests 3 and 4 |
+| `cycle_dimensions_supported: [3, 4]` | the cycle lengths 3, 4 and 1 of the generation shift (header; test 4); the word dimension is not used of a cycle (M25) |
+| `hierarchy: H1-H4` and `G1-G4` | the two layouts of D2 and D3; Table 12's first and third columns |
+| entry `index` | the order of Table 12's rows |
+| entry `id` | Table 12, "slot" and "gravity-first slot" |
+| entry `address` {tier, interaction, family, slot} | Table 12, "slot" and "term of the Lagrangian", and the paragraph on reading an address in four parts |
+| entry `symbol` | Table 12, "constant"; Table 1 |
+| entry `value` | Table 1, 26 values to four figures (the manifest gave two, one of them the rounded 1.0 × 10⁻¹²² of M10) |
+| entry `value_type` | Table 12, "kind": 3 couplings, 1 curvature, 14 mass ratios, 6 angles, 2 phases |
+| entry `bound_type` | Table 12, "how known": 21 measured, 2 derived, 3 benchmark |
+| entry `renormalization_scale_gev`, `scheme` | Table 1, "convention", for every scale-dependent line |
+| entry `cycle_membership` {cycle, length, position} | Table 12's last column; Table 2 |
+| entry `notes` | the notes under Tables 1 and 12 |
+| `root_basis`, `derived_causal_velocity`, `derived_planck_mass` | Theorem 2; Table 3; the header paragraph; test 11 |
+| `conjugate_permutation_operator` S_G = π_R S π_R⁻¹, `order` 12 | Proposition 2 (it is S, M23); tests 6 to 10 |
+| `worldline_readout_config`: three formulas | the hypothesis of §9.1, where the same three are the ratio χ, the rate Γ and the factor Φ; the header paragraph says they add no line |
+| `schema_version`, `version_label`, `relocated_from_section` | the Edition paragraph of §12 carries the version; the other two describe the appendix itself |
+| unit tests UT-01 to UT-05 | Table 13, tests 1 to 5 |
+| unit tests UT-B01 to UT-B06 | Table 13, tests 6 to 11 |
+
+The paper's ledger carries more than the manifest did: all 26 lines where the manifest printed one of
+each layout; the count of how each value is known; the cycles of length three worked with their
+ratios; the caution that a step ratio is a physical statement only when both masses are quoted at one
+scale (m_c/m_u is 589 at the reference conventions and 504 with both at 91.1876 GeV); and the twelve
+masses written as Yukawa couplings, which the version history names as an addition of 13.0. The
+manuscript's remark on truncating sin θ₁₃ (M15) is replaced by the measurement it was reaching for:
+a cycle product multiplied after rounding its factors to four figures gives 0.9997, the departure
+being the rounding and nothing else.
+
+One substitution is a choice. The manifest's address used codes for an interaction channel and a
+family (for H1.1, "EM/EW" and "VAC_GAUGE"). The codes are defined nowhere in the manuscript beyond
+their use, so the ledger's column gives the term of the Lagrangian in which the constant enters,
+which is defined and is what the codes point at.
+
+The statement under Table 13 is the finding of Part A put where the tests are: none of the eleven
+tests a value, and a ledger in which every value is replaced by another positive number passes all of
+them (M21, M26).
+
+### D.4 · The references after the restoration
+
+The list has 45 entries: the 24 of the edition after Part C and 21 added. Each of the 21 was looked up
+at its record (INSPIRE or arXiv, by identifier) for authors, title, journal, volume, pages and year,
+and what the paper says of each was written from its abstract or its text.
+
+| manuscript entry | now |
+|---|---|
+| 1 Bousso | cited under hep-th/0010252 |
+| 2 Arkani-Hamed et al. | cited as printed (since Part B) |
+| 3 Duff | cited under 1412.2040; the paper the printed identifier resolves to (Matsas et al., 0711.4276) is cited too, since it is on the same question |
+| 4 Shaposhnikov, Zenhäusern | cited under 0809.3406 |
+| 5 Ellis et al. | cited under 1008.1196 |
+| 6 Litim | cited as printed |
+| 7 Barrow, Shaw | cited under 1105.3105; the paper the printed identifier resolves to (Page, 1108.0111) is cited too |
+| 8 Uzan | cited under 1009.5514 (since Part B); the paper the printed identifier resolves to (Neslušan, 1206.0405) is cited too |
+| 9 Buttazzo et al. | cited under 1307.3536 |
+| 10 printed as "Kiefer & Polarski" | the paper at that identifier, Altamirano et al. (1605.05980), is cited under its own authors and title |
+| 11 Pikovski et al. | cited under 1508.03296; the paper the printed identifier resolves to (Khosla and Altamirano, 1611.09919) is cited too |
+| 12 Bassi et al. | cited as printed |
+| 13 Christiansen, Eichhorn | cited under 1702.07724 |
+| 14 Eichhorn, Held | cited under 1707.01107 |
+| 15 Montero, Van Riet, Venken | cited under 1910.01648 (since Part B) |
+| 16 printed as "Matsas et al." | the paper at that identifier, Sheykin and Manida (2005.08196), is cited under its own authors |
+| 17 a description, 2009.05574 | **not cited** |
+| 18 printed as "Montero, Rudelius, Valenzuela" | the paper at that identifier, Montero, Vafa, Van Riet and Venken (2106.07650), is cited under its own authors (since Part B) |
+| 19 Montero, Vafa, Valenzuela | cited as printed |
+| 20 a description, 2607.21695 | cited as Muntz (2026) |
+| 21 a description, 2610.04909 | cited as Vafa (2026) |
+| 22 a description, 2610.33220 | cited as Saldanha and Yokomizo (2026) |
+
+Twenty-one of the 22 are represented. Entry 17 is not. The manuscript describes it as derivations of
+the twenty-six constants from Planck-scale granularity and gives no author or title; the paper at the
+identifier is T. P. Singh's "Trace dynamics and division algebras: towards quantum gravity and
+unification" (record read at INSPIRE), whose abstract proposes a unification at the Planck scale and
+does not speak of the twenty-six constants; and the paper has no sentence that would use it. Of the seven
+unrelated papers that wrong identifiers resolved to and that are not otherwise named above (rows 1, 4,
+5, 9, 13, 14 and 15 of A.3), none is cited: they have nothing to do with the argument.
+
+Five entries have no journal reference and are given as preprints, which is what their records show:
+Matsas et al. (2007), Neslušan (2012) and the three of 2026. Neslušan's record was read at arXiv; it
+is not indexed at INSPIRE.
+
+### D.5 · The numbering after the restoration
+
+Sections: §5.3, §7.6, §7.7, §8.2, §9.4 and §11 are new; the former §8 is §8.1; the former §11, the
+verification record, is §12. Propositions and theorems keep their numbers; none was added.
+
+| before | now | before | now |
+|---|---|---|---|
+| Table 1 | Table 1 | Table 6 | Table 7 |
+| Table 2 | Table 2 | — | Table 8, the chain |
+| — | Table 3, the speed of light | Table 7 | Table 9 |
+| Table 3 | Table 4 | — | Table 10, the clauses |
+| Table 4 | Table 5 | Table 8 | Table 11 |
+| Table 5 | Table 6 | — | Tables 12 and 13, the ledger and its tests |
+| | | Table 9 | Table 14 |
+
+The three figures are unchanged, in bytes and in number.
+
+### D.6 · The three readers again
+
+The restored sections were read three times with the three briefs of Part B.
+
+| # | finding | disposition |
+|---|---|---|
+| D6-1 | a draft sentence said μ₀ is fixed by the definition of the unit of current; since 2019 it is not | **repaired**: ε₀ and μ₀ both follow from the fine-structure constant and the defined e, h and c, and ε₀μ₀ = c⁻² holds identically |
+| D6-2 | Table 10's row for clause D named three languages as fixed by their pairs | **repaired** against the law's own statement: four of the five are, information is not |
+| D6-3 | the row for F.2 and the paragraph on reversal did not separate the law's full reversal from a reversal of one coordinate | **repaired**: the three cases are measured and printed separately |
+| D6-4 | "a fifth to a tenth entry of tier 1 raises the order excess to between 8 and 13" hid that the fifth leaves it at 8 | **repaired**: 8 at slot 5, rising by one for each slot skipped to 13 at slot 10; verified cell by cell |
+| D6-5 | the ordering and the phase "are being measured" at experiments of which two have not taken data | **repaired**: they are the targets of those experiments |
+| D6-6 | the paragraph on systems of units was first written from memory of four papers | **repaired**: each sentence rewritten from the paper's abstract, read at its record |
+| D6-7 | "between one and four decades" for the coefficients the dark-dimension relations leave open; the species-scale coefficient is under one decade | **repaired**: "as much as four decades" |
+| D6-8 | G and Λ with a combining tilde lost their place in the PDF font on the page of §7.7 | **repaired**: G_k and Λ_k, "in units of the running scale k"; the page was re-read |
+| D6-9 | §10's sentence on what a derivation would have to do repeated a clause after the new sections were named in it | **repaired** |
+| D6-10 | does §7.7 take a side between the programmes it describes | **kept and checked**: each is described by what it fixes and what it leaves open, in its authors' words where a judgement is made, and the paper's own statement is confined to numbers it computes |
+| D6-11 | the reading of the curve is a reading, not a tabulated limit | **kept and stated** in the paper and in D.1 |
+| D6-12 | §8.2 is long for what it concludes | **kept**: the author asked for the application clause by clause, and its conclusion (the clauses are statements about the set of addresses and none prefers a value) needs each clause shown |
+
+### D.7 · Decided here without asking, and what is still not checked
+
+Seven things were settled by the default the earlier decisions imply, and each can be reversed.
+(1) The neutrino masses stay Dirac masses, as D1 states; §7.6 now says which experiment tests that.
+(2) The byline and the date are unchanged. (3) The card's wording is unchanged (C.5). (4) The ledger's
+column is "term of the Lagrangian" (D.3). (5) Manuscript entry 17 is not cited (D.4). (6) The version
+history is the Edition paragraph of §12, not a line of the byline (D.2). (7) No figure was added; the
+six rows of Table 3 and the twenty-six of Table 12 are tables.
+
+Not checked, beyond what B.5 and C.4 list: the reading of the curve against the experimenters' own
+tabulated limit, which was not obtained; the asymptotic-safety formula against any source other than
+the paper it is quoted from; the descriptions of the seventeen papers for which nothing is computed,
+which rest on their abstracts and, for those quoted, on the passages named in D.2; and the render
+beyond the nine pages read as images.
+
+### D.8 · The second release
+
+The restoration changes the text, so the render is a new file and the release of C.2 no longer
+answers for the paper. The author's instruction for this round was to finish everything outstanding
+and then confirm that the repository, the Drive folder and the site carry the finalized draft, so the
+edition was released again once its text was final.
+
+| | first release (C.2) | second release |
+|---|---|---|
+| pages | 24 | 35 |
+| bytes | 360,011 | 423,454 |
+| md5 | `3b2f3c8a12fb0312a751b97de57df5e3` | `6633fc16144de1f00a02bad5698b8dd3` |
+| Drive id | `1JQiKoYHkjwUqIzAVs7vplXHAKQaoLzje` | `1sD9VUTU00sNvRp-2JrbI6OGJFiOGI87A` |
+| Drive modified | 2026-12-04T18:39:56.434Z | 2026-12-04T20:28:27.004Z |
+| mirror path | `The Method Prints & Proofs/HIERARCHY-OF-THE-26-CONSTANTS.pdf` | the same name with `__1sD9VUTU00sNvRp-2JrbI6OGJFiOGI87A` before the extension |
+
+The Drive connector cannot replace a file's content, so the second release is a second file of the
+same title in the same folder, uploaded from the repository's copy under a sha256 reference to it;
+Drive returned the local byte count. **The first file was left in place**: both are in the folder,
+and the newer one is the paper. `tools/drive_sync.py --adopt` refuses a path that another Drive id
+holds, so the second copy is seated under its id, as the one earlier case of a newer copy adopted
+beside an older one was; the next full sync applies the mirror's rule and gives the newest copy the
+plain name. Row `ok-adopted`, 834 → 835 rows; that tool's selftest and `tools/test_drive_sync.py`
+pass. As before the Drive copy was not downloaded again and Drive's own md5 was not compared, which
+is what the status says.
+
+The site's witness for a paper's PDF read the first mirror row of that name, which is now the older
+release. `tools/webindex.py` gained `_witness_row`: where the mirror holds a title more than once,
+the copy Drive modified last is the witness. It changes the answer for this paper alone (measured
+over every PDF the site carries). The repository's copy,
+`research/warp-drive/paper/pdf/HIERARCHY-OF-THE-26-CONSTANTS.pdf`, is byte-identical to the second
+release's mirror copy.
+
+As in C.2: the PDF must not be re-rendered without a new release.

@@ -10,11 +10,15 @@
 
 The Standard Model of particle physics with massive Dirac neutrinos, together with a cosmological constant, has twenty-six dimensionless parameters in Baez's count: three gauge couplings, the cosmological constant in Planck units, the Higgs mass and vacuum value, four quark-mixing and four lepton-mixing parameters, and twelve fermion masses, every mass divided by the Planck mass. This paper arranges them in an index of four tiers holding 4, 10, 6 and 6 slots and reports what can be established about the arrangement and about the values, each statement with its status.
 
-Four facts concern the arrangement alone. The index permutation S, a tier swap composed with a generation shift, has two 6-cycles, three 4-cycles and two fixed points, has order 12, and is unchanged by the relabelling that moves the cosmological constant to the first slot; 7.293 × 10²¹ permutations of 26 points share its cycle type. The product of the step ratios around any cycle of any permutation equals 1 for every assignment of positive numbers, so no cycle product tests a value. The unit basis (G, ℓ, ħ), with ℓ the Planck length, is related to (c, ħ, G) by an invertible change of exponents of determinant −3/2 and leaves every dimensionless number where it was. And the five closure operators of the hierarchy law return 34, 34, 28, 34 and 26 cells on the 26 addresses: the excess is produced by rows of unequal length, depends on the order in which the tiers are listed, and vanishes on each of the four blocks the index is made of.
+Four facts concern the arrangement alone. The index permutation S, a tier swap composed with a generation shift, has two 6-cycles, three 4-cycles and two fixed points, has order 12, and is unchanged by the relabelling that moves the cosmological constant to the first slot; 7.293 × 10²¹ permutations of 26 points share its cycle type. The product of the step ratios around any cycle of any permutation equals 1 for every assignment of positive numbers, so no cycle product tests a value. The unit basis (G, ℓ, ħ), with ℓ the Planck length, is related to (c, ħ, G) by an invertible change of exponents of determinant −3/2 and leaves every dimensionless number where it was. And the five closure operators of the hierarchy law return 34, 34, 28, 34 and 26 cells on the 26 addresses: the excess is produced by rows of unequal length, depends on the order in which the tiers are listed, and vanishes on each of the four blocks the index is made of. Taken clause by clause, the law adds that the index is closed under coordinatewise minimum and not under maximum, so that reading both coordinates in reverse removes the information excess, and that no single added cell closes it.
 
-Three measurements concern the values. The index pairs each quark with the lepton in the same slot; the variance of the six log-ratios is 20.43, and 129 of the 720 possible pairings have a smaller one. The mean step of the values under S is 12.74 decades against 10.76 ± 1.69 for a log-uniform control, and two steps, into and out of the cosmological constant, carry 243 of the 331 decades. At one loop the three gauge couplings cross pairwise at 1.0 × 10¹³, 2.4 × 10¹⁴ and 9.2 × 10¹⁶ GeV, four decades apart, and agree with published three-loop values to better than one percent up to 10¹² GeV.
+Three measurements concern the values. The index pairs each quark with the lepton in the same slot; the variance of the six log-ratios is 20.43, and 129 of the 720 possible pairings have a smaller one. The mean step of the values under S is 12.74 decades against 10.76 ± 1.69 for a log-uniform control, and two steps, into and out of the cosmological constant, carry 243 of the 331 decades. At one loop the three gauge couplings cross pairwise at 1.0 × 10¹³, 2.4 × 10¹⁴ and 9.2 × 10¹⁶ GeV, four decades apart, and agree with published three-loop values to better than one percent up to 10¹² GeV. Running never performs a step of S: it would carry g₁ to the value of g₂ only at 3.5 × 10²¹ GeV, above the Planck mass.
 
-Two conjectured consistency conditions are evaluated at the measured values. The Festina Lente inequality holds for the electron with a margin of 34 decades, and the magnetic weak-gravity cutoff lies at 7.4 × 10¹⁷ GeV, a factor 8 above the highest crossing. The de Sitter entropy is 3.31 × 10¹²². The fourth root of the vacuum energy density, 2.24 meV, lies a factor 3.9 below the square root of the smaller neutrino mass-squared splitting, a proximity that is recorded and not explained. A model in which a local readout factor multiplies a probe's rest energy is examined as a hypothesis: it is the geodesic motion of a conformally rescaled metric, and it turns fourteen of the twenty-six constants into fields. As stated it predicts nothing, because four things it needs are not given. Supplied in the most economical way, they make it a scalar–tensor theory of gravity with a Yukawa force of strength α² and range λ, in which the density is averaged over the range and the coefficient of the density term is −4πα²(λ/ℓ)². Published tests of the inverse-square law exclude gravitational strength at every range above 38.6 μm, and the one version with a fixed range, the Compton wavelength 88.1 μm of the vacuum energy scale, is refuted at gravitational strength.
+Two conjectured consistency conditions are evaluated at the measured values. The Festina Lente inequality holds for the electron with a margin of 34 decades, and the magnetic weak-gravity cutoff lies at 7.4 × 10¹⁷ GeV, a factor 8 above the highest crossing. The de Sitter entropy is 3.31 × 10¹²². The fourth root of the vacuum energy density, 2.24 meV, lies a factor 3.9 below the square root of the smaller neutrino mass-squared splitting, a proximity that is recorded and not explained. A chain that leads from the cosmological constant through the Planck length to the neutrino masses and the leptonic phase is followed link by link, and its links are a restatement, a convention, an assumption and a juxtaposition. Programmes that address the first tier, among them asymptotic safety, the dark dimension and the trace-free Einstein equations, are set against the same numbers; each takes the cosmological constant as given or misses it.
+
+A model in which a local readout factor multiplies a probe's rest energy is examined as a hypothesis: it is the geodesic motion of a conformally rescaled metric, and it turns fourteen of the twenty-six constants into fields. As stated it predicts nothing, because four things it needs are not given. Supplied in the most economical way, they make it a scalar–tensor theory of gravity with a Yukawa force of strength α² and range λ, in which the density is averaged over the range and the coefficient of the density term is −4πα²(λ/ℓ)². Published tests of the inverse-square law exclude gravitational strength at every range above 38.6 μm, and the one version with a fixed range, the Compton wavelength 88.1 μm of the vacuum energy scale, is refuted at gravitational strength and survives only below a strength of 0.099, read from the published exclusion curve.
+
+The index is given in full as a ledger of 26 lines with eleven tests, none of which tests a value.
 
 ---
 
@@ -24,7 +28,7 @@ Two conjectured consistency conditions are evaluated at the measured values. The
 
 A hierarchy of constants can mean two things. It can mean an arrangement: a table with rows and columns, a rule for moving between slots, a choice of units. Or it can mean an explanation: a reason the numbers are the numbers they are. The two are easy to confuse, because an arrangement produces identities, and an identity that holds on the measured values looks like a law they obey. The work of this paper is to separate the two for one arrangement of the twenty-six dimensionless parameters of known physics. Each instrument applied to the index is followed until it is clear which kind of statement it makes.
 
-The title names three instruments. The law is the hierarchy law of mathematical languages (Lach 2026), which fixes how five closure operators on a finite index contain one another; what it deduces here is the content of §8, and it deduces nothing about a value. The dynamics is the renormalisation-group running of §6, the one place in the paper where a value changes. The consistency bounds are the inequalities of §7.
+The title names three instruments. The law is the hierarchy law of mathematical languages (Lach 2026), which fixes how five closure operators on a finite index contain one another; what it deduces here is the content of §8, clause by clause in §8.2, and it deduces nothing about a value. The dynamics is the renormalisation-group running of §6, the one place in the paper where a value changes. The consistency bounds are the inequalities of §7.
 
 **What is established.**
 
@@ -32,7 +36,7 @@ The title names three instruments. The law is the hierarchy law of mathematical 
 
 2. **The telescoping identity.** Around every cycle of every permutation of a finite set, the product of the step ratios of any positive assignment is 1. PROVED (Theorem 1); SAMPLED on 200 random rational assignments.
 
-3. **The two unit bases.** In the basis (G, ℓ, ħ) the speed of light is (Għ/ℓ²)^(1/3), the Planck mass (ħ²/(Gℓ))^(1/3), and the change of basis is invertible. PROVED (Theorem 2), each identity verified on exact rational exponent vectors. A dimensionless number has the same value in both (Corollary 2), and the one relation among c, G, ħ and ℓ distinguishes no three of them (Proposition 4).
+3. **The two unit bases.** In the basis (G, ℓ, ħ) the speed of light is (Għ/ℓ²)^(1/3), the Planck mass (ħ²/(Gℓ))^(1/3), and the change of basis is invertible. PROVED (Theorem 2), each identity verified on exact rational exponent vectors. A dimensionless number has the same value in both (Corollary 2), and the one relation among c, G, ħ and ℓ distinguishes no three of them (Proposition 4). The six places where the speed of light stands are rewritten in the second basis (Table 3). PROVED. The Standard Model's count of 19 and Baez's 26 are one count: 19 − 1 + 3 + 4 + 1.
 
 4. **The reference values.** Table 1 gives the twenty-six at stated conventions, every input CITED. The cosmological constant in Planck units is Λℓ² = 2.85 × 10⁻¹²², MEASURED from the Planck 2018 parameters; the values span 122 decades.
 
@@ -46,9 +50,17 @@ The title names three instruments. The law is the hierarchy law of mathematical 
 
 9. **The five closures.** Sizes 34, 34, 28, 34, 26 on the 26 addresses; the seven lawful containments hold; the order excess is 8 in the stated tier order and 0 in exactly two of the 24 orders; no order closes the index in all five languages; each of the four blocks is closed in all five. EXHAUSTIVE. The order excess is the sum over tiers of the longest tier so far minus the present one. PROVED (Proposition 6).
 
-10. **The readout hypothesis.** The probe action with a readout factor Φ is the geodesic action of the metric Φ²g. PROVED (Proposition 7). It makes the fourteen mass slots position-dependent (Corollary 4). Completed by a field equation, Φ is a Yukawa field of strength α² and range λ, the density is averaged over λ, and the coefficient of the density term is −4πα²(λ/ℓ)². PROVED (Proposition 8). With the coherent rate at its quantum bound, the ratio χ is constant in matter and κ cannot exceed 2/π. PROVED (Proposition 9). Gravitational strength is excluded at every range above 38.6 μm, CITED, and the version whose range is 88.1 ± 0.6 μm, the Compton wavelength of the vacuum scale, is refuted at that strength. MEASURED.
+10. **The readout hypothesis.** The probe action with a readout factor Φ is the geodesic action of the metric Φ²g. PROVED (Proposition 7). It makes the fourteen mass slots position-dependent (Corollary 4). Completed by a field equation, Φ is a Yukawa field of strength α² and range λ, the density is averaged over λ, and the coefficient of the density term is −4πα²(λ/ℓ)². PROVED (Proposition 8). With the coherent rate at its quantum bound, the ratio χ is constant in matter and κ cannot exceed 2/π. PROVED (Proposition 9). Gravitational strength is excluded at every range above 38.6 μm, CITED, and the version whose range is 88.1 ± 0.6 μm, the Compton wavelength of the vacuum scale, is refuted at that strength. MEASURED. It survives only for α² below 0.099, a coupling below 0.31. CITED, as read from the published exclusion curve.
 
-**What is not established.** No relation in this paper fixes any of the twenty-six from the others or from fewer inputs. The slot pairing of quarks with leptons is not distinguished by the test applied to it. The three gauge couplings do not meet at one loop with the field content assumed. The proximity of the vacuum energy scale to the neutrino mass scale is a ratio of 3.9, with no mechanism offered. The readout hypothesis as stated makes no prediction; completed as in §9.2 it has two free parameters, and nothing in this paper fixes either. §10 says what a derivation would have to look like.
+11. **The bridges to time.** An interpolation between the two ends of a step of S keeps every cycle product for every value of its parameter and has no dynamics. SAMPLED, 200 instances, seed 53. One-loop running carries g₁ to the value of g₂ only at 3.5 × 10²¹ GeV and g₂ to the value of g₃ only at 6.3 × 10⁻¹⁷ GeV. MEASURED. No construction examined connects a step of S to an interval of proper time.
+
+12. **The chain and the programmes.** The chain from slot 1.4 to the neutrino masses and the leptonic phase consists of a restatement, a convention, an assumption and a juxtaposition; the two conventions for the vacuum scale give neutrino sums of 61.5 and 65.5 meV, on either side of the 64 meV bound. MEASURED. The relations of the dark dimension, at coefficient 1, give a vacuum value of 23 to 67 MeV against 246 GeV; a predicted spatial curvature of −0.0055 lies 3.3 standard deviations from the measured value. MEASURED from CITED statements.
+
+13. **The law clause by clause.** With both coordinates reversed the closures have 34, 34, 28, 26 and 26 cells; geometry lies inside order in 12 of the 24 tier orders; no one of the 14 empty cells closes the index. EXHAUSTIVE.
+
+14. **The ledger.** The index is given as 26 lines (Table 12) and passes eleven tests (Table 13), none of which depends on a value. EXHAUSTIVE over the 26 lines.
+
+**What is not established.** No relation in this paper fixes any of the twenty-six from the others or from fewer inputs. The slot pairing of quarks with leptons is not distinguished by the test applied to it. The three gauge couplings do not meet at one loop with the field content assumed. The proximity of the vacuum energy scale to the neutrino mass scale is a ratio of 3.9, with no mechanism offered. The chain of §7.6 contains no derivation, and the programmes of §7.7 do not fix an entry of the first tier. The readout hypothesis as stated makes no prediction; completed as in §9.2 it has two free parameters, and nothing in this paper fixes either. §10 says what a derivation would have to look like.
 
 **Status words.** PROVED: a proof is written out here; where the statement has an arithmetic instance, the paper's check computes that instance in exact integers or rationals. EXHAUSTIVE: a procedure visited every case of a named finite family (the 26 slots, the 720 bijections, the 24 tier orders). SAMPLED: a seeded pseudorandom sweep of a stated size. CITED: taken from the literature, with the source. MEASURED: a number computed from cited data by a stated procedure, at the precision printed. REFUTATION: a claim disproved by an explicit witness. A hypothesis is called a hypothesis in plain words and carries no status.
 
@@ -189,6 +201,25 @@ Each of (a) to (g) is also verified on exponent vectors in exact rational arithm
 
 The gravity-first basis therefore derives the speed of light in the sense in which the gauge-first basis derives the Planck length, and in no other. Each basis takes three of four quantities as given and computes the fourth from the one relation among them. The two presentations of the hierarchy are two labellings of one table, and by Proposition 2 they carry one permutation. This is what the dual basis of the title amounts to, and it is a complete statement: nothing further is hidden in the choice.
 
+**Where the speed of light stands.** The speed of light enters physics in six places. In the gravity-first basis each becomes a statement about G, ℓ and ħ, and Table 3 lists them.
+
+**Table 3. Six places where the speed of light stands, in both bases.**
+
+| where c stands | in (c, ħ, G) | in (G, ℓ, ħ) |
+|---|---|---|
+| the Planck length | ℓ² = ħG/c³ | c = (Għ/ℓ²)^(1/3) |
+| the interval and the null cone | ds² = −c² dt² + dx² | c t_Pl = ℓ: one Planck time of light is one Planck length |
+| the electromagnetic vacuum | ε₀μ₀ = c⁻² | ε₀μ₀ = (ℓ²/(Għ))^(2/3) |
+| the rest energy | E² = p²c² + m²c⁴ | m_Pl c² = ħ/t_Pl = ħ^(4/3) G^(1/3) ℓ^(−5/3) |
+| the Planck mass and time | m_Pl = (ħc/G)^(1/2), t_Pl = ℓ/c | m_Pl = (ħ²/(Gℓ))^(1/3), t_Pl = (ℓ⁵/(Għ))^(1/3) |
+| the horizon | H = c √(Λ/3) | H t_Pl = √(Λℓ²/3) = 9.74 × 10⁻⁶² |
+
+Each row is one identity read in two bases. PROVED on exponent vectors in exact rational arithmetic; the number in the last row is MEASURED. Three remarks keep the table from being read for more than it holds. In the electromagnetic row ε₀ and μ₀ are not independent constants: in the International System both follow from the fine-structure constant and the defined values of e, h and c, and ε₀μ₀ = c⁻² holds identically. The row constrains nothing. The physical content of electromagnetism in this table is the fine-structure constant, and e²/(4πε₀) = αħc = α (Għ⁴/ℓ²)^(1/3). In the last row H t_Pl is the reciprocal of the horizon radius of §7.1 in Planck lengths and is a function of slot 1.4 alone. And in the plane whose axes are ln ℓ and ln(Għ) the lines of constant c are straight lines of slope 2: a change of Għ is compensated by a change of ℓ² and leaves c where it was. Along such a line, as along any other change of units, each of the twenty-six stays fixed (Corollary 2).
+
+**How many constants a system of units needs.** Theorem 2 and Proposition 4 are instances of a question with a literature, and the answers given there differ only in what is counted. Duff (2015) argues that only dimensionless constants are fundamental and that the number and the values of the dimensional ones differ from one choice of units to the next; that is Corollary 2. Matsas, Pleitez, Saa and Vanzella (2007) conclude that the number of dimensional fundamental constants is two, so that one of G, c and ħ can be eliminated. Sheykin and Manida (2020) show that each of the known natural systems of units contains a constant that is not universal, and propose c, ħ and a length parameter; with the Planck length as that parameter it is a third choice of three among the four quantities of Proposition 4. Muntz (2026) argues that dimensional analysis is a gauge theory, in which counting the independent dimensionless products is a problem of invariant theory. Neslušan (2012), in an unrefereed note, writes the equation of motion in dimensionless form. None of these moves a dimensionless number, and none claims to.
+
+Duff's count of the dimensionless parameters of the Standard Model is 19, and it is the same count as Baez's 26. The Standard Model with massless neutrinos has 3 gauge couplings, 2 parameters of the Higgs potential, 9 charged-fermion masses, 4 quark-mixing parameters and the strong CP angle: 19. Three neutrino masses and four lepton-mixing parameters make 26 with the angle. Baez omits the angle and counts the cosmological constant: 19 − 1 + 3 + 4 + 1 = 26. The two lists of 26 differ in one entry.
+
 ---
 
 ## §4 · The reference values
@@ -221,13 +252,13 @@ The couplings, and as parameters of the Lagrangian the masses and mixing angles,
 
 ## §5 · Two tests on the values
 
-The index makes two choices that could carry information about the values: which lepton it sets beside which quark, and the order in which S steps through the slots. Each is tested against the alternatives.
+The index makes two choices that could carry information about the values: which lepton it sets beside which quark, and the order in which S steps through the slots. Each is tested against the alternatives. §5.3 then asks whether a step of S can be read as a step in time.
 
 ### 5.1 The pairing of quarks with leptons
 
 Tiers 3 and 4 pair u with e, d with ν₁, c with μ, s with ν₂, t with τ and b with ν₃. There are 6! = 720 bijections from the six quarks to the six leptons. For each, take the six values of log₁₀(m_lepton / m_quark) and their population variance. The sum of the six logarithms is the same for every bijection, so the variance measures one thing: how evenly a bijection spreads the lepton-to-quark ratio.
 
-**Table 3. The slot pairing: log₁₀ of lepton mass over quark mass.**
+**Table 4. The slot pairing: log₁₀ of lepton mass over quark mass.**
 
 | pair | reference conventions | common scale, 91.1876 GeV |
 |---|---|---|
@@ -255,15 +286,15 @@ Three variations leave that reading where it is.
 
 *The other natural pairing.* The slot pairing sets each charged lepton beside an up-type quark and each neutrino beside a down-type quark. Weak isospin does the opposite: the neutrino is the partner of the up-type quark. The isospin-aligned pairing, ν₁ with u, e with d, ν₂ with c, μ with s, ν₃ with t and τ with b, has variance 28.95, and 375 of the 720 lie below it.
 
-What the 20.43 consists of is visible in Table 3. The three ratios that involve a charged lepton average −1.23 and the three that involve a neutrino average −10.21. The gap between the two groups, 8.975 decades, contributes (8.975/2)² = 20.14 to the variance, and the spread inside the two groups contributes the remaining 0.30; before rounding the two parts are 20.135 and 0.298. All but 0.30 of the slot-pairing variance restates one fact: set against the quarks, neutrinos sit some nine decades below the charged leptons. The three generations contribute the 0.30.
+What the 20.43 consists of is visible in Table 4. The three ratios that involve a charged lepton average −1.23 and the three that involve a neutrino average −10.21. The gap between the two groups, 8.975 decades, contributes (8.975/2)² = 20.14 to the variance, and the spread inside the two groups contributes the remaining 0.30; before rounding the two parts are 20.135 and 0.298. All but 0.30 of the slot-pairing variance restates one fact: set against the quarks, neutrinos sit some nine decades below the charged leptons. The three generations contribute the 0.30.
 
 The test therefore finds no evidence that the slot pairing is distinguished. A rank of 129 in 720 is what an unremarkable pairing looks like, and the statistic was chosen after the pairing was.
 
 ### 5.2 The steps of S against a control
 
-Under S each slot x has a step ∣log₁₀ v(S(x)) / v(x)∣. Table 4 lists them by cycle.
+Under S each slot x has a step ∣log₁₀ v(S(x)) / v(x)∣. Table 5 lists them by cycle.
 
-**Table 4. The 26 steps of the reference values under S, in decades.**
+**Table 5. The 26 steps of the reference values under S, in decades.**
 
 | cycle | steps, in cycle order |
 |---|---|
@@ -283,6 +314,20 @@ The observed mean lies 1.18 control standard deviations above the control mean. 
 The comparison is weaker than that sentence makes it sound, in a direction that matters. Two of the 26 steps, the step from g₃ into Λℓ² and the step from Λℓ² out to g₁, carry 243 of the 331 decades. Without them the mean over the other 24 slots is 3.69. The control cannot produce such a step at all: its range is 35 decades, and it holds only 22 of the 26 reference values, since Λℓ² lies below it and three values lie above 1. The comparison says that the reference values are one extreme number and 25 others spread over 32 decades, which Figure 1 shows directly.
 
 Neither test supports reading S as a dynamical law. S is a permutation of labels of order 12, and applying it twelve times returns every label to its place. A step of S is not a step in time, and Theorem 1 shows that the one exact relation its steps satisfy holds for every assignment.
+
+### 5.3 Three bridges from a step to time
+
+Three constructions could be asked to carry a step of S into time. Each can be followed to its end.
+
+*An interpolation.* For s between 0 and 1 let v_x(s) = v(S(x))^s · v(x)^(1−s). At s = 0 this is the assignment v and at s = 1 it is v ∘ S, so it joins the two ends of every step by a path. The product of the values over each cycle of S is the same for every s, because each value of the cycle enters once with exponent s and once with exponent 1 − s. SAMPLED on 200 rational instances in logarithms, seed 53. The path is consistent with Theorem 1 and carries nothing more. The parameter s has no unit. No equation of motion selects the geometric mean over any other path with the same ends. And the intermediate values are values of nothing: halfway from g₃ to Λℓ² the interpolation stands at √(g₃ Λℓ²) = 1.86 × 10⁻⁶¹, which is not a coupling at any scale. MEASURED.
+
+The values do move along one real parameter, the renormalisation scale of §6, and that flow does not perform a step of S. At one loop g₁ reaches the value g₂ has at 91.1876 GeV only at 3.5 × 10²¹ GeV, a factor 290 above the Planck mass. g₂ reaches the value of g₃ only at 6.3 × 10⁻¹⁷ GeV, 18 decades below 91.1876 GeV, where the electroweak symmetry is long broken and the formula no longer describes anything. For g₃ to reach the number Λℓ², the natural logarithm of the ratio of scales would have to be 1.4 × 10²⁴⁴. MEASURED. Running moves each coupling along its own line and never into the next slot.
+
+*The control.* The second bridge is the comparison of §5.2. It asks whether the sizes of the steps betray a rule, and it finds a mean step 1.18 standard deviations above a control that draws the values at random. The steps are as large as the spread of the values makes them.
+
+*A clock.* The third bridge is the hypothesis of §9, in which a local factor multiplies the rate of a clock along its worldline. It is the only one of the three that mentions proper time, and nothing in it refers to S: the factor depends on a density and on two rates, and the measurements that bound it are those of §9.3.
+
+None of the three connects a step of S to an interval of proper time. The first is a path with no dynamics, the second a test that finds no rule, and the third a model of clocks that does not use the permutation. Proper time enters this paper through a metric, in §9, and the permutation through a table, in §2, and the two do not meet.
 
 ---
 
@@ -308,9 +353,9 @@ At M = 91.1876 GeV the cited couplings give α₁, α₂, α₃ = 0.01693, 0.033
 
 The three scales span four decades. The couplings do not meet at one point with this field content, which is the familiar result. Above 1.0 × 10¹³ GeV the ordering of Table 1 no longer holds, so the ordering of the first three slots is a property of the scale at which they are quoted. The highest crossing lies two decades below the Planck mass. The inverse of α₁ reaches zero, at one loop, at 10⁴¹ GeV, 22 decades above the Planck mass, where the one-loop formula has long ceased to mean anything.
 
-**How much the truncation costs.** Huang and Zhou (2021) tabulate the couplings at higher scales from three-loop running with matching. Table 5 sets the one-loop values beside them.
+**How much the truncation costs.** Huang and Zhou (2021) tabulate the couplings at higher scales from three-loop running with matching. Table 6 sets the one-loop values beside them.
 
-**Table 5. One-loop couplings against published three-loop values.**
+**Table 6. One-loop couplings against published three-loop values.**
 
 | scale, GeV | one loop: g₁, g₂, g₃ | three loops: g₁, g₂, g₃ | difference, percent |
 |---|---|---|---|
@@ -328,7 +373,7 @@ Running relates the value of a coupling at one scale to its value at another. It
 
 ## §7 · Consistency conditions at the two ends
 
-The smallest entry of Table 1 is a statement about the largest scales, and the couplings are statements about the smallest. Several proposed conditions tie the two ends together. Each is evaluated at the reference values. The conditions of §7.2 and §7.3 are conjectures in the literature; what is MEASURED here is whether the values satisfy them and by how much.
+The smallest entry of Table 1 is a statement about the largest scales, and the couplings are statements about the smallest. Several proposed conditions tie the two ends together. Each is evaluated at the reference values. The conditions of §7.2 and §7.3 are conjectures in the literature; what is MEASURED here is whether the values satisfy them and by how much. §7.6 follows a chain that can be drawn through these scales, and §7.7 sets the programmes that address the first tier against the same numbers.
 
 ### 7.1 The cosmological constant as a horizon
 
@@ -352,9 +397,9 @@ Arkani-Hamed, Motl, Nicolis and Vafa (2007) conjecture that a U(1) gauge theory 
 
 The energy density of the vacuum defines a mass: ρ_Λ^(1/4) = (Λℓ²/8π)^(1/4) m_Pl = 2.24 meV. Without the factor 8π the same combination is (Λℓ²)^(1/4) m_Pl = 5.01 meV. The threshold of §7.2 is 0.65 times the first.
 
-The neutrino splittings define two more: √Δm²₂₁ = 8.72 meV and √Δm²₃₂ = 49.4 meV, which are 3.9 and 22 times ρ_Λ^(1/4). The lightest neutrino mass is not measured. Table 6 lists what the splittings imply for several choices of it.
+The neutrino splittings define two more: √Δm²₂₁ = 8.72 meV and √Δm²₃₂ = 49.4 meV, which are 3.9 and 22 times ρ_Λ^(1/4). The lightest neutrino mass is not measured. Table 7 lists what the splittings imply for several choices of it.
 
-**Table 6. Neutrino mass sums for several values of the lightest mass.**
+**Table 7. Neutrino mass sums for several values of the lightest mass.**
 
 | ordering | lightest mass | sum of the three, meV | under 120 meV | under 64 meV |
 |---|---|---|---|---|
@@ -374,13 +419,64 @@ Two things follow for this paper. First, the benchmark of Table 1, a lightest ma
 
 The mixing blocks of tier 2 have the same shape, and S treats them alike. The values differ. The Jarlskog invariant (Jarlskog 1985) of the quark-mixing matrix, from the entries of Table 1, is 3.16 × 10⁻⁵, the value the Review prints. For the leptons the mixing angles are 33.65°, 46.89° and 8.47°, the largest value the invariant could take is J_max = 0.0332, and at δ = 1.21 π the invariant is −0.0203. The quark invariant is three decades below the leptonic maximum. The index places the two blocks in the same eight slots of one tier and records nothing of that difference.
 
+### 7.6 The four steps as a chain
+
+The cosmological constant, the Planck length, the neutrino masses and the leptonic phase can be arranged as a chain of four steps, each handing a scale to the next. Table 8 follows the chain.
+
+**Table 8. A chain of four steps.**
+
+| step | slots | what the arithmetic of scales gives | what it does not give | what decides |
+|---|---|---|---|---|
+| 1. the vacuum as a horizon | 1.4 | Λℓ² is 3π divided by the entropy of §7.1, and is known to 1.9 percent, or 2.7 percent if the two errors are fully correlated | why the entropy is 3.31 × 10¹²² | the expansion history |
+| 2. the Planck length as the unit | 1.4 | the horizon is 1.03 × 10⁶¹ Planck lengths; the vacuum defines a mass of 2.24 meV, or 5.01 meV without the factor 8π | the Planck length, which is a unit in either basis | nothing: no dimensionless number changes with the unit |
+| 3. the neutrino masses | 4.2, 4.4, 4.6 | a lightest mass of 2.24 meV gives a sum of 61.5 meV; one of 5.01 meV gives 5.01, 10.06 and 50.46 meV and a sum of 65.5 meV | the lightest mass; the ordering | the sum of the masses; the ordering |
+| 4. the leptonic phase | 2.10 | nothing: the invariant of §7.5 contains no mass | the phase | the phase |
+
+The links differ in kind, and none of them is a derivation.
+
+The first is a restatement. The entropy, the horizon radius in Planck lengths and Λℓ² are one number written three ways, so step 1 accounts for slot 1.4 by slot 1.4.
+
+The second is a definition with a convention in it. The fourth root of an energy density is a mass, and the factor 8π moves it from 5.01 meV to 2.24 meV.
+
+The third is an assumption. Nothing requires the lightest neutrino mass to equal that mass, and the two conventions fall on opposite sides of the tighter cosmological bound of §7.4: 61.5 meV lies under 64 meV and 65.5 meV lies 1.5 meV over it. MEASURED. The assumption selects no ordering. What disfavours the inverted ordering is the bound itself, which lies below the smallest sum that ordering allows, 99.64 meV. That is a measurement, and the vacuum scale has no part in it.
+
+The fourth is a juxtaposition. The leptonic invariant is J_max sin δ; the masses do not enter it, so no statement about a mass scale constrains it. Between 195° and 230°, an interval around the Review's 1.21 π = 218°, it runs from −0.0086 to −0.0254, and at 270° it reaches −J_max = −0.0332. MEASURED.
+
+Read as a chain, the four steps hold one measured quantity, slot 1.4, then a convention, an assumption and an unrelated block of four slots. The ordering and the phase are the targets of oscillation experiments, JUNO with reactor neutrinos and T2K, NOvA, DUNE and Hyper-Kamiokande with accelerator beams, and the sum of the masses is the target of cosmological surveys. Neutrinoless double-beta decay bears on a different point: it tests the convention of D1 that the neutrino masses are Dirac masses, on which the count of 26 rests.
+
+### 7.7 Programmes that address the first tier
+
+Tier 1 differs from the other three by one fact about the Lagrangian. The Einstein–Hilbert term with a cosmological constant, the kinetic terms of the three gauge fields and the gauge-covariant kinetic terms of the fermions contain, of the twenty-six, exactly the four of tier 1: Λℓ² and the three couplings. The other twenty-two enter through the Higgs field, which is Baez's remark in D2. Tier 1 is the theory with the Higgs field removed. Several programmes address its entries, and each can be set against the numbers of this paper.
+
+**Asymptotic safety.** In this programme, of which Litim (2011) gives an overview, gravity has a fixed point of the renormalisation group at high energy and its fluctuations enter the running of the other couplings. Christiansen and Eichhorn (2017) find that below a critical strength of gravity the Abelian gauge coupling becomes asymptotically free. Eichhorn and Held (2018) write the effect on each gauge coupling as
+
+β(gᵢ) = (the one-loop term of §6) − G_k gᵢ f_g(Λ_k), with f_g = 5 (1 − 4Λ_k) / (18π (1 − 2Λ_k)²),
+
+where G_k and Λ_k are Newton's constant and the cosmological constant in units of the running scale k. CITED. The function f_g is positive for Λ_k below 1/4 and vanishes there; at Λ_k = −3.3, the edge of the range those authors find viable, 18π f_g = 1775/1444. PROVED, in exact rationals. From trajectories that reach the fixed point they obtain a top pole mass of about 171 GeV, which is 0.9 percent below the measured 172.60 GeV, and they state that studies of such systems have not reached quantitative convergence on the fixed-point values of the gravitational couplings.
+
+For §6 the programme supplies the size of the term left out. In units of the running scale Newton's constant is (μ/m_Pl)², which is 5.6 × 10⁻⁵ at the highest crossing, 9.2 × 10¹⁶ GeV. MEASURED. The gravitational term is negligible wherever §6 quotes a number and matters only near the Planck mass and above. The programme has not produced the values of slots 1.1 to 1.3. Its fixed-point value of Λ_k is not slot 1.4, which is the product G_k Λ_k at low energy: the authors note that the microscopic value is not restricted by observations, and in the range they find viable it is negative. The electroweak scale is an input of their calculation.
+
+**Conditions from quantum gravity.** The Festina Lente bound of §7.2 and the magnetic cutoff of §7.3 belong to the swampland programme, which asks which low-energy theories can be completed with gravity. The same programme contains a proposal that ties slot 1.4 to other scales, the dark dimension of Montero, Vafa and Valenzuela (2023), reviewed by Vafa (2026). There the smallness of the vacuum energy density implies one extra dimension of length of order Λ^(−1/4), a species scale of order Λ^(1/12) M^(2/3) and a Higgs vacuum value of order Λ^(1/6) M^(1/3), with M the Planck mass and each relation holding up to a coefficient the argument does not fix. With every coefficient set to 1 the numbers are as follows. The species scale is 9.1 × 10⁸ GeV from Λℓ² and m_Pl, and 2.4 × 10⁸ GeV from the vacuum density and the reduced Planck mass; the authors quote 10⁹ to 10¹⁰ GeV. The vacuum value is 67 MeV or 23 MeV in the same two conventions, below the measured 246 GeV by factors 3.7 × 10³ and 1.1 × 10⁴. The length is 88.1 μm or 39.4 μm, the two lengths of §9.3, and both exceed the 30 μm that Lee et al. (2020) give as the largest radius allowed to an extra dimension curled into a circle; the micrometre the authors quote does not. MEASURED. The relations are parametric: the coefficients they leave open amount to as much as four decades here, and they determine neither slot 1.4 nor slot 2.2.
+
+**Trace-free Einstein equations.** Ellis, van Elst, Murugan and Uzan (2011) review the proposal to replace Einstein's equations by their trace-free part, with the conservation of the stress-energy of matter as a separate assumption. The cosmological constant then appears as a constant of integration, and the vacuum energy of quantum fields does not gravitate. In the authors' words this "does not solve the fundamental issue of why the cosmological constant has the value that is observed cosmologically". Slot 1.4 becomes an initial condition and keeps its value.
+
+**The entropy as a bound.** Bousso (2000) argues that the entropy observable in any universe with a positive cosmological constant is bounded by the inverse of that constant. The bound is the entropy of §7.1. It supports a description with a finite number of degrees of freedom, and it takes Λ as given.
+
+**Proposals for the value.** Barrow and Shaw (2011) make Λ a field and obtain Λ of the order of the inverse square of the age of the universe, with a predicted spatial curvature Ω_k = −0.0055. The first statement is that Ω_Λ is of order 1: Λc²/H₀² = 3 Ω_Λ = 2.05. The second lies 3.3 standard deviations from the Planck 2018 value with baryon acoustic oscillations, 0.0007 ± 0.0019 (Planck Collaboration 2020). MEASURED. Page (2011) combines multiverse and anthropic estimates into a cosmological constant of the order of the 64th power of the fine-structure constant, in Planck units. α⁶⁴ = 1.7 × 10⁻¹³⁷ lies 15 decades below Λℓ², and the two logarithms differ by 12.5 percent, inside the 17 percent that author claims for logarithms. MEASURED.
+
+**Scale invariance and criticality.** Shaposhnikov and Zenhäusern (2009) construct theories that are scale-invariant at the quantum level; in a subclass the symmetry is broken spontaneously and a massless dilaton appears, and the application to the stability of the electroweak scale and to the cosmological constant is discussed there. Buttazzo et al. (2013) extrapolate the parameters of the Standard Model to high energy at three loops and find the measured Higgs mass close to the boundary of vacuum metastability. That is an observation about slots 2.1 and 3.5 and the couplings taken together, with several interpretations discussed and none established.
+
+Asymptotic safety, the entropy bound and the dark dimension take the value of slot 1.4 as given. The trace-free equations make it an initial condition. Of the two proposals for the value, the sharp one is in tension with measurement and the other is good to a logarithm. None of these programmes derives an entry of tier 1, and none is used to derive one here.
+
 ---
 
 ## §8 · The five closure languages on the index
 
+### 8.1 The closures of the 26 addresses
+
 The hierarchy law (Lach 2026) concerns the five closures of D6 on an arbitrary finite index. It proves seven containments among them, the lawful ones: order and algebra coincide, information lies inside both, statistics lies inside order, algebra and geometry. It leaves the other thirteen ordered pairs free, to hold on one index and fail on another, and it proves that no total ranking of the five holds on every index. Applied to the 26 addresses, with tier and slot as the two coordinates and a box of 4 × 10 = 40 cells, it gives the following.
 
-**Table 7. The five closures of the 26 addresses.**
+**Table 9. The five closures of the 26 addresses.**
 
 | language | cells in the closure | excess | cells demanded |
 |---|---|---|---|
@@ -400,13 +496,13 @@ Three propositions say what these numbers do and do not carry.
 
 **Proof.** D6 refers to X, its projections and its box, and to nothing else. ∎
 
-No statement of this section can constrain a value, and none does. In two coordinates the statistics closure is moreover trivial: the only pair of coordinates is the pair itself, so St(X) = X for every X, and the zero in the last row of Table 7 is a property of the number of coordinates.
+No statement of this section can constrain a value, and none does. In two coordinates the statistics closure is moreover trivial: the only pair of coordinates is the pair itself, so St(X) = X for every X, and the zero in the last row of Table 9 is a property of the number of coordinates.
 
 **Proposition 6 (the order excess is a property of the listing).** Let an index consist of rows t = 1, …, T with row t holding slots 1 to nₜ. Its order closure is {(t, j) : j ≤ max of nₛ over s ≤ t}, and its order excess is the sum over t of (max of nₛ over s ≤ t) − nₜ. The index is closed under order exactly when the row lengths are non-decreasing.
 
 **Proof.** In D6 take the slot as coordinate i and the tier as coordinate j: φ(t) is the largest slot that occurs in any row s ≤ t, which is the maximum of nₛ over s ≤ t. In the other direction, every row holds slot 1, so the largest tier with a slot at most j is T for every j, and that constraint removes nothing. The closure is therefore the stated set; row t gains (max of nₛ over s ≤ t) − nₜ cells; and the sum vanishes exactly when each row is at least as long as every row before it. ∎
 
-For the lengths 4, 10, 6, 6 the excess is 0 + 0 + 4 + 4 = 8, as in Table 7. EXHAUSTIVE over the 24 orders of the four tiers: the order excess takes the values 0, 2, 4, 6, 8, 10 and 14 and agrees with the formula in every one; it is 0 in exactly the two orders in which the lengths read 4, 6, 6, 10; algebra and information have the same excess as order in every one of the 24; the geometry excess takes the values 1, 2, 4 and 5 and is never 0. No order of the tiers closes the index in all five languages.
+For the lengths 4, 10, 6, 6 the excess is 0 + 0 + 4 + 4 = 8, as in Table 9. EXHAUSTIVE over the 24 orders of the four tiers: the order excess takes the values 0, 2, 4, 6, 8, 10 and 14 and agrees with the formula in every one; it is 0 in exactly the two orders in which the lengths read 4, 6, 6, 10; algebra and information have the same excess as order in every one of the 24; the geometry excess takes the values 1, 2, 4 and 5 and is never 0. No order of the tiers closes the index in all five languages.
 
 The eight demanded cells are therefore produced by writing a row of ten above two rows of six. They are slots 7 to 10 of the quark and lepton tiers: a seventh to a tenth quark mass and lepton mass. A demanded cell is the nearest thing an index has to a prediction: an address its closure requires and it does not hold. This index demands eight particles that its own tier order invents and that another tier order removes.
 
@@ -416,11 +512,52 @@ That is the law's verdict on the hierarchy. The four-tier index is four closed b
 
 **What a projection cannot show.** In two coordinates a set is its own pairwise projection. From three coordinates on, the hierarchy law shows that the information closure is not determined by lower-dimensional projections, and the smallest witness has three cells. Let W = {000, 011, 101}. Its join-closure adds 111 and stops at four cells. The pairwise projections of the closure are {00, 01, 10, 11}, {00, 01, 11} and {00, 01, 11}. The cell 001 has every one of its pairwise projections in those sets and is not in the closure. REFUTATION of the claim that pairwise data determine the join-closure, with witness 001; EXHAUSTIVE over the 8 cells. The same construction works in every dimension: for X_d consisting of the origin and the points eᵢ + e_d for i < d, the join-closure has 2^(d−1) cells and omits e_d, although every projection of e_d onto fewer than d coordinates is a projection of a cell of the closure. CITED from the hierarchy law and re-verified here, EXHAUSTIVE for d from 3 to 8. A closure statement checked on the two-coordinate index cannot be carried to a refinement with more coordinates by inspecting projections; it has to be recomputed there, as it was for the fermion block.
 
+### 8.2 The law clause by clause
+
+The hierarchy law is stated in eight clauses, A to H, and three supplementary sections. Table 10 takes them one at a time: what the clause says, what it gives on the 26 addresses, and what it gives on the smallest set that shows it at work. The two small sets are the antichain {01, 10} in two coordinates and the set W = {000, 011, 101} of §8.1 in three.
+
+**Table 10. The hierarchy law, clause by clause.**
+
+| clause | what it states | on the 26 addresses | on a small set |
+|---|---|---|---|
+| A | each closure contains its set and is its own closure | holds for all five | holds |
+| B | order and algebra are one closure | 34 cells each, the same eight added; equal in all 24 tier orders | {01, 10}: 4 cells each |
+| C | information is the join-closure and lies inside algebra | 34 inside 34, equal as written; 26 inside 34 with both coordinates reversed | {01, 10}: 3 cells inside 4 |
+| D | four of the five are fixed by their two-coordinate projections; information is not | two coordinates, so nothing is projected away | W: the cell 001, as in §8.1 |
+| E | no ranking of the five holds on every index | geometry lies inside order in 12 of the 24 tier orders and not in the other 12 | none needed |
+| F | only statistics is unchanged by every relabelling of a coordinate | over the 24 tier orders the order excess runs from 0 to 14 and statistics stays at 26 | none needed |
+| F.2 | reversing every coordinate leaves order and algebra as they were and exchanges joins with meets, so information changes | 34, 34, 28, 26, 26 in place of 34, 34, 28, 34, 26 | {01, 10}: the join adds 11, the meet adds 00 |
+| G | statistics reads cells and lies inside geometry | 26 inside 28 | W: statistics adds 001, information adds 111 |
+| H | seven containments are lawful, thirteen free | 7 of 7 hold; 6 of the 13 | {01, 10}: 7 of 7 hold |
+| the residual of an added cell | what a closure still demands after one cell is added | no one of the 14 empty cells closes the index | none needed |
+| the adjudication between languages | a verdict among languages depends on stated tie-breaks | no clause reads a value | none needed |
+| the general theorem | the family X_d of §8.1 | two coordinates, so it does not apply | d = 3 to 8 |
+
+EXHAUSTIVE on the index, on the 24 tier orders, on the 14 empty cells of the box and on the 4 and 8 cells of the two small boxes.
+
+Four of the rows add something to §8.1.
+
+*Reversal.* Reverse both coordinates, so that tier 4 is read first and each row is read from its last slot. Order, algebra, geometry and statistics return the sizes they had, and information falls from 34 cells to 26. The reason is that the index is closed under coordinatewise minimum and not under maximum: the minimum of (2, 7) and (3, 1) is (2, 1), which the index holds, and their maximum (3, 7) is the witness of §8.1. Information is the one closure of the five that distinguishes a set from its mirror image, which is the content of clause F.2, and on the antichain {01, 10} the join-closure adds 11 where the meet-closure adds 00. Reversing one coordinate alone is no longer a mirror image, and there order and algebra change as well: with the tiers reversed the sizes are 32, 32, 28, 32, 26, and with the slots reversed 32, 32, 28, 26, 26. Geometry and statistics keep their sizes under all three reversals.
+
+*No ranking.* §8.1 found the five closures in a chain on the index as written and called that a property of the index. The 24 tier orders show it. Geometry lies inside order in 12 of them and fails to in the other 12; four different sets of free containments occur and ten different patterns of sizes. In the two orders that close the index under order, geometry still adds two cells, so there the sizes are 26, 26, 28, 26, 26 and order lies strictly inside geometry, the reverse of the chain of Table 9. Both directions of the one comparison that clause E leaves free are realised by relisting the same four tiers.
+
+*One added cell.* The law's first supplementary section measures a candidate cell by what the closures demand once it is added. For each of the 14 empty cells of the 40-cell box, add it to the index and recompute. No single cell closes the index in order, algebra, information or geometry; the smallest remainder anywhere is 1, in geometry. Adding one of the eight demanded cells lowers the order, algebra and information excess from 8 to 7, as it must. Adding an empty cell of tier 1 leaves the information excess at 8 and gives an order excess of 8 at slot 5, rising by one for each slot skipped to 13 at slot 10. The index cannot be completed by one new constant, and a new entry beside the couplings never brings it nearer to closed.
+
+*Two coordinates.* Clause D and the general theorem need three coordinates and are silent on the index. They speak on W, and in §8.1 that silence was the reason a statement about the index does not pass to a refinement.
+
+Three things the clauses do not do.
+
+They do not show that the relation among c, G, ħ and ℓ is irreducible in the sense of clause D. Clause D concerns sets of cells, and the unit relation is a linear equation. The equation has a property that resembles the clause and is proved by linear algebra: every one, two or three of its four logarithms can take any values, because all four coefficients are non-zero, so each of its 14 proper coordinate projections is onto and the relation is not a conjunction of relations among fewer of the four. PROVED. It is an analogy with clause D, not an instance of it, and it restates Proposition 4.
+
+They do not turn an upper bound into a lower bound under a change of unit basis. Reversal in clause F.2 reverses the order of a coordinate of the index. The change from (c, ħ, G) to (G, ℓ, ħ) reverses no coordinate and moves no dimensionless number (Corollary 2), so the inequality of §7.2 is the same inequality, in the same direction, in both bases.
+
+And they prefer no value. The second supplementary section of the law concerns how a choice among languages depends on tie-breaks that must be stated; it contains no physical principle. No clause refers to a value (Proposition 5), so no clause distinguishes the normal from the inverted ordering of the neutrino masses, or a lightest mass of 1 meV from one of 30 meV. Nor does the witness W show that a relation among several constants cannot be inferred from relations among fewer: it is a statement about join-closures of sets of addresses. The chain of §7.6 fails for the reasons given there.
+
 ---
 
 ## §9 · A readout model, as a hypothesis
 
-The following model is a hypothesis. It is included because it is the one place where the hierarchy has been proposed to act on something measurable, the rate of a clock, and because what it implies can be stated exactly. §9.1 states it and follows it as far as it goes unaided. It stops there for want of four things, and §9.2 supplies them, saying of each whether it is forced or chosen. §9.3 sets the completed model against published measurements.
+The following model is a hypothesis. It is included because it is the one place where the hierarchy has been proposed to act on something measurable, the rate of a clock, and because what it implies can be stated exactly. §9.1 states it and follows it as far as it goes unaided. It stops there for want of four things, and §9.2 supplies them, saying of each whether it is forced or chosen. §9.3 sets the completed model against published measurements, and §9.4 places the hypothesis beside the work it resembles.
 
 ### 9.1 The hypothesis and what follows from it
 
@@ -538,16 +675,17 @@ With L = 0 the completed model predicts five things, for any α² and λ.
 
 5. The fourteen mass ratios of Corollary 4 differ from place to place by the difference of ln Φ, which is α² times the Yukawa part of the difference in potential.
 
-**Table 8. Published bounds on the strength α², by range.**
+**Table 11. Published bounds on the strength α², by range.**
 
 | measurement | range λ | bound | 4π α² (λ/ℓ)² at the bound |
 |---|---|---|---|
 | torsion balance (Lee et al. 2020) | 38.6 μm and above | α² = 1 excluded | 7.2 × 10⁶¹ at 38.6 μm |
 | torsion balance (Kapner et al. 2007) | 56 μm and above | α² = 1 excluded | inside the row above |
+| torsion balance (Lee et al. 2020) | 88.1 μm | α² < 0.099 | 3.7 × 10⁶¹ |
 | lunar laser ranging (Merkowitz 2010) | 1.92 × 10⁸ m | α² < 5.9 × 10⁻¹¹ | 1.05 × 10⁷⁷ |
 | Cassini radio links (Bertotti, Iess and Tortora 2003) | longer than the solar system | α² < 1.25 × 10⁻⁵ | not defined |
 
-The torsion-balance limits are at 95 percent confidence. The lunar bound follows from an anomalous precession of the perigee below 1.6 × 10⁻¹¹ of the orbital frequency, through δω/ω = (α²/2)(a/λ)² e^(−a/λ) (Adelberger, Heckel and Nelson 2003) at λ = a/2, half the radius a = 3.844 × 10⁸ m of the Moon's orbit, where the test is most sensitive. The Cassini bound is the measured γ − 1 = (2.1 ± 2.3) × 10⁻⁵ taken at two standard deviations. All four are CITED, and the last column is MEASURED from them.
+The torsion-balance limits are at 95 percent confidence. Those experiments write the potential as the Newtonian one times 1 plus a strength times e^(−r/λ), and by Proposition 8(a) that strength is α². The third row is read from the published exclusion curve, as described below. The lunar bound follows from an anomalous precession of the perigee below 1.6 × 10⁻¹¹ of the orbital frequency, through δω/ω = (α²/2)(a/λ)² e^(−a/λ) (Adelberger, Heckel and Nelson 2003) at λ = a/2, half the radius a = 3.844 × 10⁸ m of the Moon's orbit, where the test is most sensitive. The Cassini bound is the measured γ − 1 = (2.1 ± 2.3) × 10⁻⁵ taken at two standard deviations. All five are CITED, and the last column is MEASURED from them.
 
 Three readings of the table. At gravitational strength the range is below 38.6 μm, and the coefficient of the density term is then below 7.2 × 10⁶¹ in magnitude: twenty decades inside the 4.3 × 10⁸¹ that a clock comparison could reach. The density term itself is at most 1.6 × 10⁻³¹ between vacuum and the interior of lead and 1.7 × 10⁻³⁵ in air at sea level, 20 and 24 decades below the redshift of §9.1. At long range the bound falls on α² alone: the Earth's potential at its surface is 6.96 × 10⁻¹⁰ in units of c², so the Earth's own field changes the fourteen mass ratios between its surface and a distant point by less than 8.7 × 10⁻¹⁵. And the product λ_Γ κ has no single bound: it is bounded range by range, most tightly where forces are measured best.
 
@@ -555,9 +693,17 @@ Three readings of the table. At gravitational strength the range is below 38.6 �
 
 λ = ħ/(ρ_Λ^(1/4) c) = 88.1 ± 0.6 μm,
 
-the uncertainty being that of the Planck 2018 values of the Hubble constant and Ω_Λ taken as fully correlated; taken as independent they give 0.4 μm. This is the length that the torsion-balance experiments call the dark-energy length; they quote 85 μm for a density of 3.8 keV cm⁻³, and the Planck 2018 values used here give 3.27 keV cm⁻³. At 88.1 μm a field of gravitational strength is excluded by both torsion-balance results of Table 8. The completed hypothesis with the vacuum-scale range and α² = 1 is refuted, at the confidence of those limits. With that range it survives only for α² below the published exclusion curve at 88 μm, which lies below 1 and is not read off here; the coefficient of the density term is then 3.7 × 10⁶² α². The number depends on a convention. With the mass taken as (Λℓ²)^(1/4) m_Pl = 5.01 meV, without the factor 8π, the range is 39.4 μm, which is 0.8 μm inside the excluded region. The experiments have reached both versions.
+the uncertainty being that of the Planck 2018 values of the Hubble constant and Ω_Λ taken as fully correlated; taken as independent they give 0.4 μm. This is the length that the torsion-balance experiments call the dark-energy length; they quote 85 μm for a density of 3.8 keV cm⁻³, and the Planck 2018 values used here give 3.27 keV cm⁻³. At 88.1 μm a field of gravitational strength is excluded by both torsion-balance results of Table 11. The completed hypothesis with the vacuum-scale range and α² = 1 is refuted, at the confidence of those limits. With that range it survives only below the published limit at that range. The exclusion curve of Lee et al. (2020), read from the vector outline of the published figure with the axes calibrated on its tick marks, crosses strength 1 at 38.6 μm, the range the authors print; the curve of Kapner et al. (2007), read the same way, crosses at 56 μm, which is theirs. At 88.1 μm the limit is α² < 0.099, and over the uncertainty of the range, from 87.5 to 88.7 μm, it runs from 0.100 to 0.098. The 2007 curve gives 0.171 at the same range. CITED, as read from the figure. The vacuum-scale version therefore survives only for a scalar coupling α below 0.31. The coefficient of the density term is 3.7 × 10⁶² α², so it is below 3.7 × 10⁶¹, and the density term itself is below 8.1 × 10⁻³² in lead. MEASURED. At this range the limit on α² is four decades weaker than the long-range limit of Table 11, and the experiment's own target, gravitational strength, is a factor 10 above it. The number depends on a convention. With the mass taken as (Λℓ²)^(1/4) m_Pl = 5.01 meV, without the factor 8π, the range is 39.4 μm, which is 0.8 μm inside the excluded region. The experiments have reached both versions.
 
 **What the completion leaves open.** Nothing in this paper fixes α² or λ. When L is not zero there are two more parameters, L and Γ_c, and their bounds are not derived. The evolution of the field over cosmic time, strong fields, and the stability of a small mass for a field coupled to all matter are not examined. The completion also has a cost. It keeps the kernel's dependence on density and gives up its vocabulary: Γ and χ are no longer independent quantities, the readout factor is a scalar field of a known kind, and the model predicts nothing that distinguishes it from a scalar–tensor theory with a Yukawa or a chameleon field. What the completion gains is that the model can now be wrong, and one version of it is.
+
+### 9.4 Where the hypothesis sits
+
+The hypothesis joins two ideas that have literatures of their own: that the rate of a clock is tied to a rate of quantum events, and that such events have a gravitational effect.
+
+Khosla and Altamirano (2017) begin from the operational statement that "time is simply the correlation between a system and a clock", model gravity as a classical information channel, and obtain a finite dephasing rate and a limit on the accuracy of each clock. Pikovski, Zych, Costa and Brukner (2017) review how time dilation couples the internal states of a composite particle to its position, so that a superposition of positions loses coherence. Saldanha and Yokomizo (2026) show that if proper time obeys the superposition principle, a post-selected measurement can return an effective elapsed proper time outside the range general relativity allows. Bassi, Großardt and Ulbricht (2017) review decoherence caused by or related to gravity and find that "a clear understanding of gravitational decoherence is still lacking". Altamirano, Corona-Ugalde, Khosla, Mann and Milburn (2017) apply the classical-channel idea to a quantised Friedmann universe. The decoherence appears there as a fluid whose equation of state oscillates around w = −1/3, the boundary between accelerating and decelerating expansion, where a cosmological constant has w = −1; and the authors class the model among theories that violate the conservation of energy and momentum.
+
+Three things separate the hypothesis of §9.1 from this work. There, a rate of decoherence is computed from a stated interaction; in the hypothesis the commitment rate Γ is posited as a function of the density. There, the clock is a quantum system and the effect is a loss of coherence; in the hypothesis the effect is a change of rate common to all clocks, which is why Proposition 7 can absorb it into a metric. And the one cosmological application gives up the conservation of energy and momentum, which is the gap §9.1 found in a prescribed Φ and which §9.2 closes by making Φ a field. The completion pays for the repair with the vocabulary: by Proposition 9 the ratio of rates is a constant, and what remains is a scalar field with a Yukawa force. The work on quantum clocks neither supports the hypothesis nor is contradicted by its completion. It concerns coherence, on which the completed model is silent.
 
 ---
 
@@ -565,7 +711,7 @@ the uncertainty being that of the Planck 2018 values of the Hubble constant and 
 
 Nothing in §2 to §9 derives a value. It is worth saying what would.
 
-A derivation of one of the twenty-six is a relation that fixes it from the others, or from fewer inputs, and that is stated before the value is used. It names the scheme and scale at which the relation holds, because most of the twenty-six run. It gives a number and an uncertainty that the measurement could contradict. By that standard the identities of §2 fail because they hold for every assignment; the basis change of §3 fails because it moves no dimensionless number; the tests of §5 fail because they find nothing distinguished; the running of §6 fails because its boundary values are inputs; the conditions of §7 fail because they are inequalities, satisfied with room to spare; the closures of §8 fail because they do not see the values; and the hypothesis of §9 fails because, even completed, its two parameters are free; the one version that fixes a range gives a number, 88.1 μm, and at gravitational strength the measurements contradict it.
+A derivation of one of the twenty-six is a relation that fixes it from the others, or from fewer inputs, and that is stated before the value is used. It names the scheme and scale at which the relation holds, because most of the twenty-six run. It gives a number and an uncertainty that the measurement could contradict. By that standard the identities of §2 fail because they hold for every assignment; the basis change of §3 fails because it moves no dimensionless number; the tests of §5 fail because they find nothing distinguished; the running of §6 fails because its boundary values are inputs; the conditions of §7 fail because they are inequalities, satisfied with room to spare; the chain of §7.6 fails because its links are a restatement, a convention, an assumption and a juxtaposition; the programmes of §7.7 fail because each takes the smallest of the twenty-six as given or misses it; the closures of §8 fail because they do not see the values; and the hypothesis of §9 fails because, even completed, its two parameters are free; the one version that fixes a range gives a number, 88.1 μm, and at gravitational strength the measurements contradict it.
 
 What remains open, in the order of how sharply it can be posed:
 
@@ -577,15 +723,78 @@ What remains open, in the order of how sharply it can be posed:
 
 4. **The natural index.** §8 shows that the four-tier index is four closed blocks. Whether some other coordinates on the twenty-six, with more structure than a full box, carry a closure with a non-trivial demand is not examined here.
 
-5. **The readout hypothesis.** The strength α² and the range λ of §9.2, which nothing here fixes; the logarithmic term, whose bounds are not derived when L is not zero; and the exclusion curve at 88 μm, which decides how much of the vacuum-scale version survives.
+5. **The readout hypothesis.** The strength α² and the range λ of §9.2, which nothing here fixes; the logarithmic term, whose bounds are not derived when L is not zero; and the vacuum-scale version, which survives only at a strength below 0.099 and has no lower limit.
 
 ---
 
-## §11 · Verification record
+## §11 · The index as a ledger
 
-Every number in this paper is recomputed by the check that accompanies it or is marked CITED. The check runs **150 obligations**, all of which pass: **39 EXHAUSTIVE**, **90 MEASURED**, **16 PROVED** in the sense of an exact-arithmetic instance of a statement proved above, **4 SAMPLED** and **1 CITED**. Its self-test adds **41 negative controls**, false statements each of which the same code must refute, and it refutes all 41. Nothing here is machine-checked by a solver: every finite claim is small enough to enumerate, and the largest family visited is the 720 bijections. The five closure operators are those of the hierarchy law's own instrument, imported and not re-implemented.
+The index can be kept as a ledger: one line for each constant, carrying what is needed to recompute §2 to §8, and a header of facts about the whole. Table 1 gives each line's value, scale and scheme. Table 12 gives the rest.
 
-**Table 9. The verification record, by object.**
+**Table 12. The ledger, one line for each of the twenty-six.**
+
+| slot | constant | gravity-first slot | term of the Lagrangian | kind | how known | cycle of S, and position |
+|---|---|---|---|---|---|---|
+| 1.1 | g₁ | 1.2 | U(1) gauge term | coupling | measured | couplings, 1 of 4 |
+| 1.2 | g₂ | 1.3 | SU(2) gauge term | coupling | measured | couplings, 2 of 4 |
+| 1.3 | g₃ | 1.4 | SU(3) gauge term | coupling | measured | couplings, 3 of 4 |
+| 1.4 | Λℓ² | 1.1 | cosmological term | curvature | derived | couplings, 4 of 4 |
+| 2.1 | m_H / m_Pl | 2.1 | Higgs potential | mass ratio | measured | fixed, 1 of 1 |
+| 2.2 | v / m_Pl | 2.2 | Higgs potential | mass ratio | derived | fixed, 1 of 1 |
+| 2.3 | sin θ₁₂, quarks | 2.3 | quark Yukawa couplings | angle | measured | quark mixing, 1 of 4 |
+| 2.4 | sin θ₂₃, quarks | 2.4 | quark Yukawa couplings | angle | measured | quark mixing, 2 of 4 |
+| 2.5 | sin θ₁₃, quarks | 2.5 | quark Yukawa couplings | angle | measured | quark mixing, 3 of 4 |
+| 2.6 | δ, quarks | 2.6 | quark Yukawa couplings | phase | measured | quark mixing, 4 of 4 |
+| 2.7 | sin² θ₁₂, leptons | 2.7 | lepton Yukawa couplings | angle | measured | lepton mixing, 1 of 4 |
+| 2.8 | sin² θ₂₃, leptons | 2.8 | lepton Yukawa couplings | angle | measured | lepton mixing, 2 of 4 |
+| 2.9 | sin² θ₁₃, leptons | 2.9 | lepton Yukawa couplings | angle | measured | lepton mixing, 3 of 4 |
+| 2.10 | δ, leptons | 2.10 | lepton Yukawa couplings | phase | measured | lepton mixing, 4 of 4 |
+| 3.1 | m_u / m_Pl | 3.1 | quark Yukawa couplings | mass ratio | measured | up, 1 of 6 |
+| 3.2 | m_d / m_Pl | 3.2 | quark Yukawa couplings | mass ratio | measured | down, 1 of 6 |
+| 3.3 | m_c / m_Pl | 3.3 | quark Yukawa couplings | mass ratio | measured | up, 5 of 6 |
+| 3.4 | m_s / m_Pl | 3.4 | quark Yukawa couplings | mass ratio | measured | down, 5 of 6 |
+| 3.5 | m_t / m_Pl | 3.5 | quark Yukawa couplings | mass ratio | measured | up, 3 of 6 |
+| 3.6 | m_b / m_Pl | 3.6 | quark Yukawa couplings | mass ratio | measured | down, 3 of 6 |
+| 4.1 | m_e / m_Pl | 4.1 | lepton Yukawa couplings | mass ratio | measured | up, 4 of 6 |
+| 4.2 | m_ν₁ / m_Pl | 4.2 | lepton Yukawa couplings | mass ratio | benchmark | down, 4 of 6 |
+| 4.3 | m_μ / m_Pl | 4.3 | lepton Yukawa couplings | mass ratio | measured | up, 2 of 6 |
+| 4.4 | m_ν₂ / m_Pl | 4.4 | lepton Yukawa couplings | mass ratio | benchmark | down, 2 of 6 |
+| 4.5 | m_τ / m_Pl | 4.5 | lepton Yukawa couplings | mass ratio | measured | up, 6 of 6 |
+| 4.6 | m_ν₃ / m_Pl | 4.6 | lepton Yukawa couplings | mass ratio | benchmark | down, 6 of 6 |
+
+The columns are these. The gravity-first slot is the address under the relabelling ρ of D3: the four lines of tier 1 move and the other 22 keep their address. The term of the Lagrangian is where the constant enters the action; the masses and mixing parameters of the fermions enter through their Yukawa couplings to the Higgs field. The kinds are 3 couplings, 1 curvature, 14 mass ratios, 6 angles and 2 phases. Of the twenty-six, 21 are measured; 2 are computed from measured quantities, Λℓ² from H₀ and Ω_Λ and the vacuum value from the Fermi constant; and 3, the neutrino masses, are the benchmark of §4. The last column names the cycle of S that holds the line, with its position counted from the cycle's first entry in Table 2 and the cycle's length: *up* is the cycle u → μ → t → e → c → τ and *down* the cycle d → ν₂ → b → ν₁ → s → ν₃. EXHAUSTIVE over the 26 lines.
+
+An address can be read in four parts where that is useful: the tier; the term of the Lagrangian; the generation, or the block for a line that has none; and the member of a pair. The last two are functions of the slot. In tiers 3 and 4 the generation is half the slot number, rounded up, and the member is its parity.
+
+**The header.** Each fact a ledger states about itself is a result above. It has 26 lines with 26 distinct addresses, in either layout. S maps the set of addresses onto itself and adds none (§2). S has order 12, the tier swap order 2 and the generation shift order 12; the cycles of the generation shift have lengths 3, 4 and 1, and those of S lengths 6, 4 and 1 (Proposition 1). The gravity-first ledger takes G, ℓ and ħ as given, computes c = (Għ/ℓ²)^(1/3) and m_Pl = (ħ²/(Gℓ))^(1/3) from them (Theorem 2), and carries the same permutation, S_G = S (Proposition 2); its lines are those of Table 12 read by the third column. The readout hypothesis adds no line. Its configuration is the three formulas of §9.1 and their parameters, none of which is one of the twenty-six.
+
+**The cycles of length three, worked.** Under the generation shift alone the twelve mass lines fall into four cycles of three: u → c → t, d → s → b, e → μ → τ and ν₁ → ν₂ → ν₃. Each 6-cycle of S is two of them interleaved. For the first the three step ratios are 589.3, 135.6 and 1.251 × 10⁻⁵, and for the third 206.8, 16.82 and 2.876 × 10⁻⁴. Each triple multiplies to 1, by Theorem 1. Multiplied after rounding to four figures, the first triple gives 0.9997: the departure of a computed cycle product from 1 measures the rounding of its factors. MEASURED. The cycles of length four are three of the rows of Table 5.
+
+A cycle product is 1 whatever its factors are. A single step ratio is a physical statement only when its two masses are quoted at one scale. The ratio m_u/m_d is 0.460 at 2 GeV and 0.461 at 91.1876 GeV, because one running factor multiplies both masses. The ratio m_c/m_u is 589 at the reference conventions, which quote the charm mass at its own scale and the up mass at 2 GeV, and 504 with both at 91.1876 GeV. MEASURED. The product around the cycle is 1 in both cases and does not say which convention is in use.
+
+**The masses as couplings.** Each of the twelve fermion mass lines is the vacuum value of slot 2.2 times a Yukawa coupling, divided by √2. The couplings run from 0.991 for the top quark through 2.94 × 10⁻⁶ for the electron to 5.7 × 10⁻¹⁵ for the lightest neutrino at the benchmark, a span of 14 decades. MEASURED. Written this way the ledger has one mass scale in tiers 2 to 4, the vacuum value, with the Higgs mass beside it, and twelve couplings in place of twelve mass ratios. The count is unchanged, and the hierarchy of masses is a hierarchy of couplings, each of which the Standard Model takes as an input.
+
+**Table 13. Eleven tests of the ledger.**
+
+| test | statement | layout | result |
+|---|---|---|---|
+| 1 | 26 lines with 26 distinct addresses | gauge-first | passes |
+| 2 | S maps the addresses onto the addresses | gauge-first | passes |
+| 3 | the tier swap applied twice is the identity | gauge-first | passes |
+| 4 | the generation shift returns after 3 steps on tiers 3 and 4, after 4 on tier 1 and the two mixing blocks, after 12 everywhere, and not sooner | gauge-first | passes |
+| 5 | every cycle product of S, of the generation shift and of the tier swap on the reference values is 1 | gauge-first | passes, to four units in the last place |
+| 6 to 10 | the same five | gravity-first | pass; the permutation is S, slot for slot |
+| 11 | c = (Għ/ℓ²)^(1/3), and the Schwarzschild radius of a Planck mass is 2ℓ | gravity-first | passes |
+
+Tests 1 to 4 and 6 to 9 are EXHAUSTIVE over the 26 lines. Tests 5 and 10 are MEASURED and, by Theorem 1, could not fail for any positive values. Test 11 is PROVED on exponent vectors. None of the eleven tests a value: a ledger in which every value is replaced by another positive number passes all of them.
+
+---
+
+## §12 · Verification record
+
+Every number in this paper is recomputed by the check that accompanies it or is marked CITED. The check runs **208 obligations**, all of which pass: **60 EXHAUSTIVE**, **113 MEASURED**, **25 PROVED** in the sense of an exact-arithmetic instance of a statement proved above, **5 SAMPLED** and **5 CITED**. Its self-test adds **57 negative controls**, false statements each of which the same code must refute, and it refutes all 57. Nothing here is machine-checked by a solver: every finite claim is small enough to enumerate, and the largest family visited is the 720 bijections. The five closure operators are those of the hierarchy law's own instrument, imported and not re-implemented.
+
+**Table 14. The verification record, by object.**
 
 | object | status | family, domain or witness |
 |---|---|---|
@@ -599,7 +808,7 @@ Every number in this paper is recomputed by the check that accompanies it or is 
 | gauge couplings at 91.1876 GeV | CITED | Huang and Zhou 2021 |
 | Table 1; Λℓ²; the span | MEASURED | CODATA 2022, Review 2026, Planck 2018 |
 | pairing variance and rank | MEASURED; EXHAUSTIVE | the 720 bijections; five neutrino cases; two scales |
-| step mean and its two largest terms; Table 4 | MEASURED | the 26 slots |
+| step mean and its two largest terms; Table 5 | MEASURED | the 26 slots |
 | control for the steps | SAMPLED | 20,000 draws, seed 2026 |
 | exact control mean | PROVED | (24/26)(35/3) |
 | one-loop values, crossings, pole | MEASURED | coefficients CITED |
@@ -607,7 +816,7 @@ Every number in this paper is recomputed by the check that accompanies it or is 
 | horizon, entropy, vacuum scale | MEASURED | formula CITED |
 | Festina Lente in Planck units | PROVED; MEASURED | 6 · 4 · (1/8) · (1/3) = 1; the electron |
 | magnetic cutoff | MEASURED | two couplings |
-| neutrino sums; Table 6; where the sum meets each bound | MEASURED | seven cases; bisection |
+| neutrino sums; Table 7; where the sum meets each bound | MEASURED | seven cases; bisection |
 | CP invariants | MEASURED | both sectors |
 | closure sizes and demanded cells | EXHAUSTIVE | the index, 40-cell box |
 | lawful and free containments | EXHAUSTIVE | 7 of 7; 6 of 13 |
@@ -623,37 +832,75 @@ Every number in this paper is recomputed by the check that accompanies it or is 
 | the vacuum-scale range and its uncertainty | MEASURED | Planck 2018; 85 μm at the experiments' density |
 | χ in matter; the bound on κ | MEASURED | three media, twelve figures |
 | the slope of the kernel (Corollary 5) | PROVED; MEASURED | an exact rational difference quotient; both limits |
-| the lunar and Cassini bounds on α²; Table 8 | MEASURED | limits CITED |
+| the lunar and Cassini bounds on α²; Table 11 | MEASURED | limits CITED |
+| the six places of c; lines of constant c (Table 3) | PROVED; MEASURED | exponent vectors in exact rationals; H t_Pl |
+| the counts 19 and 26 | PROVED | integer arithmetic |
+| the interpolation between the ends of a step | SAMPLED | 200 rational instances in logarithms, seed 53 |
+| what running would need to perform a step | MEASURED | three pairs of slots |
+| the chain of four steps; Table 8 | MEASURED | two conventions; three phases |
+| the dark-dimension relations at coefficient 1 | MEASURED | two conventions; the 30 μm bound CITED |
+| the gravitational term of the gauge running | PROVED; CITED | exact rationals at 1/4 and at −3.3 |
+| the curvature, the age and α⁶⁴ | MEASURED | Planck 2018 |
+| the exclusion curves at 38.6, 56 and 88.1 μm | CITED | 40 and 23 vertices read from the published figure |
+| what the limit at 88.1 μm implies | MEASURED | coupling, coefficient, density term |
+| the clauses on the index; Table 10 | EXHAUSTIVE | the index; the 24 tier orders; the 14 empty cells |
+| the clauses on the two small sets | EXHAUSTIVE | 4 cells and 8 cells |
+| the projections of the unit relation | PROVED | 14 proper projections |
+| the ledger; Tables 12 and 13 | EXHAUSTIVE; MEASURED; PROVED | the 26 lines; eleven tests |
+| the worked cycles; the Yukawa couplings | MEASURED | two cycles of three; twelve couplings |
 
-**The negative controls.** The 41 false statements fall in seven groups; the following are among them. On the permutation: that S has order 6, that the gravity-first permutation differs from S, that an open path telescopes, that fewer than a million permutations share the cycle type. On the cosmological constant: that Λℓ² is 1.0 × 10⁻¹²² to two figures, with the entropy, horizon and mass scale that would follow from it. On the couplings: that the cited g₃ is the five-flavour coupling, that the couplings meet within a factor 2, that the top Yukawa coupling is 0.995. On the pairing: that the slot pairing has the least variance of the 720, that it lies in the lowest tenth, that a common scale raises the variance by more than 1, that lowering the lightest neutrino mass from 10 meV to 1 meV leaves the rank and the mean step where they were. On the consistency conditions: a mis-stated right-hand side for Festina Lente, a margin of 35 decades, a sum under 64 meV at a lightest mass of 10 meV, a lightest neutrino mass at the vacuum scale excluded for inverted ordering by the splittings. On the readout: that Gρ_Pl/c² is one inverse Planck length, that κ = 1 respects the model's inequality, that the coefficient of the density term is of order 1 at a range of one metre, that a field of gravitational strength at 88.1 μm lies inside the published limit, that lunar ranging allows a strength of 10⁻⁹, that the Cassini result allows α² = 10⁻⁴, that the slope of the kernel is the same below and above the crossover. On the closures: that exactly four containments are lawful, that geometry inside order or inside algebra is among them, that the index is closed as written, that the order excess does not depend on the tier order, that the projection of the witness closure is {00, 11}. Each is refuted by the code that passes the obligations.
+**The negative controls.** The 57 false statements fall in eleven groups; the following are among them. On the permutation: that S has order 6, that the gravity-first permutation differs from S, that an open path telescopes, that fewer than a million permutations share the cycle type. On the cosmological constant: that Λℓ² is 1.0 × 10⁻¹²² to two figures, with the entropy, horizon and mass scale that would follow from it. On the couplings: that the cited g₃ is the five-flavour coupling, that the couplings meet within a factor 2, that the top Yukawa coupling is 0.995. On the pairing: that the slot pairing has the least variance of the 720, that it lies in the lowest tenth, that a common scale raises the variance by more than 1, that lowering the lightest neutrino mass from 10 meV to 1 meV leaves the rank and the mean step where they were. On the consistency conditions: a mis-stated right-hand side for Festina Lente, a margin of 35 decades, a sum under 64 meV at a lightest mass of 10 meV, a lightest neutrino mass at the vacuum scale excluded for inverted ordering by the splittings. On the readout: that Gρ_Pl/c² is one inverse Planck length, that κ = 1 respects the model's inequality, that the coefficient of the density term is of order 1 at a range of one metre, that a field of gravitational strength at 88.1 μm lies inside the published limit, that lunar ranging allows a strength of 10⁻⁹, that the Cassini result allows α² = 10⁻⁴, that the slope of the kernel is the same below and above the crossover. On the closures: that exactly four containments are lawful, that geometry inside order or inside algebra is among them, that the index is closed as written, that the order excess does not depend on the tier order, that the projection of the witness closure is {00, 11}. On the unit bases and the bridges: that ε₀μ₀ carries the exponent 1/3, that nineteen and eight make the twenty-six, that the interpolation changes a cycle product, that running carries g₁ to the value of g₂ below the Planck mass. On the chain and the programmes: that a lightest mass of 5.01 meV keeps the sum under 64 meV, that the vacuum value comes out within a factor 10 at coefficient 1, that the predicted curvature lies within two standard deviations of the measured one, that α⁶⁴ lies within a decade of Λℓ². On the exclusion curve: that a strength of 0.2 at the vacuum range is inside the limit, that the 2020 curve crosses strength 1 at 56 μm. On the clauses and the ledger: that the reversed index has the same information excess, that geometry lies inside order in every tier order, that one added cell closes the index, that the relabelling to the gravity-first layout changes a closure, that the generation shift returns after 6 steps, that the neutrino lines of the ledger are measured. Each is refuted by the code that passes the obligations.
 
-**What is not checked.** The cited inputs are taken as printed by their sources. The proofs of Theorem 1, Theorem 2 and Propositions 2 to 9 are on the page; the check computes instances of them and cannot replace them. The inequalities of §7.2 and §7.3 are conjectures, and the check evaluates them without supporting them. The one-loop coefficients are cited, not derived. The experimental limits of Table 8 are taken as their sources print them; the exclusion curves themselves are not re-read, and the variation of the field equation in §9.2 is done by hand, not by the check.
+**What is not checked.** The cited inputs are taken as printed by their sources. The proofs of Theorem 1, Theorem 2 and Propositions 2 to 9 are on the page; the check computes instances of them and cannot replace them. The inequalities of §7.2 and §7.3 are conjectures, and the check evaluates them without supporting them. The one-loop coefficients are cited, not derived. The experimental limits of Table 11 are taken as their sources print them, with one exception: the limit at 88.1 μm is a reading of the published figure, checked against the two crossings the authors print and good to the precision of the drawing; the authors print no number at that range. The variation of the field equation in §9.2 is done by hand, not by the check. What §7.7 and §9.4 report of other programmes is taken from those papers as written; the check evaluates the formulas and comparisons printed here and does not test the programmes.
+
+**Edition.** This is the published form of the manuscript circulated as version 13.1. Versions 13.0 and 13.1 added to the two-basis index the masses read as Yukawa couplings (§11), the one-loop running (§6), the foundation of the first tier (§7.7), the control for the steps (§5.2), the chain of four steps (§7.6), the hierarchy law applied to the identities of the speed of light with worked cycles of length three and four (§3, §8.2 and §11), and a consolidated ledger of the twenty-six, which is §11.
 
 ---
 
 ## References
 
 - Adelberger, E. G., Heckel, B. R. and Nelson, A. E. (2003). Tests of the gravitational inverse-square law. *Annual Review of Nuclear and Particle Science* **53**, 77–121. arXiv:hep-ph/0307284.
+- Altamirano, N., Corona-Ugalde, P., Khosla, K. E., Mann, R. B. and Milburn, G. (2017). Emergent dark energy via decoherence in quantum interactions. *Classical and Quantum Gravity* **34**, 115007. arXiv:1605.05980.
 - Arkani-Hamed, N., Motl, L., Nicolis, A. and Vafa, C. (2007). The string landscape, black holes and gravity as the weakest force. *Journal of High Energy Physics* 06, 060. arXiv:hep-th/0601001.
 - Baez, J. C. (2011). How many fundamental constants are there? 22 April 2011. https://math.ucr.edu/home/baez/constants.html
+- Barrow, J. D. and Shaw, D. J. (2011). The value of the cosmological constant. *General Relativity and Gravitation* **43**, 2555–2560. arXiv:1105.3105.
+- Bassi, A., Großardt, A. and Ulbricht, H. (2017). Gravitational decoherence. *Classical and Quantum Gravity* **34**, 193002. arXiv:1706.05677.
 - Bertotti, B., Iess, L. and Tortora, P. (2003). A test of general relativity using radio links with the Cassini spacecraft. *Nature* **425**, 374–376. 10.1038/nature01997
+- Bousso, R. (2000). Positive vacuum energy and the N-bound. *Journal of High Energy Physics* 11, 038. arXiv:hep-th/0010252.
+- Buttazzo, D., Degrassi, G., Giardino, P. P., Giudice, G. F., Sala, F., Salvio, A. and Strumia, A. (2013). Investigating the near-criticality of the Higgs boson. *Journal of High Energy Physics* 12, 089. arXiv:1307.3536.
+- Christiansen, N. and Eichhorn, A. (2017). An asymptotically safe solution to the U(1) triviality problem. *Physics Letters B* **770**, 154–160. arXiv:1702.07724.
 - Damour, T. and Esposito-Farèse, G. (1992). Tensor-multi-scalar theories of gravitation. *Classical and Quantum Gravity* **9**, 2093–2176. 10.1088/0264-9381/9/9/015
 - Delva, P. et al. (2018). A gravitational redshift test using eccentric Galileo satellites. *Physical Review Letters* **121**, 231101. arXiv:1812.03711.
 - DESI Collaboration (2025). DESI DR2 results II: measurements of baryon acoustic oscillations and cosmological constraints. *Physical Review D* **112**, 083515. arXiv:2503.14738.
+- Duff, M. J. (2015). How fundamental are fundamental constants? *Contemporary Physics* **56**(1), 35–47. arXiv:1412.2040.
+- Eichhorn, A. and Held, A. (2018). Top mass from asymptotic safety. *Physics Letters B* **777**, 217–221. arXiv:1707.01107.
+- Ellis, G. F. R., van Elst, H., Murugan, J. and Uzan, J.-P. (2011). On the trace-free Einstein equations as a viable alternative to general relativity. *Classical and Quantum Gravity* **28**, 225007. arXiv:1008.1196.
 - Gibbons, G. W. and Hawking, S. W. (1977). Cosmological event horizons, thermodynamics, and particle creation. *Physical Review D* **15**, 2738–2751. 10.1103/PhysRevD.15.2738
 - Huang, G.-y. and Zhou, S. (2021). Precise values of running quark and lepton masses in the Standard Model. *Physical Review D* **103**, 016010. arXiv:2009.04851.
 - Jarlskog, C. (1985). Commutator of the quark mass matrices in the standard electroweak model and a measure of maximal CP nonconservation. *Physical Review Letters* **55**, 1039.
 - Kapner, D. J., Cook, T. S., Adelberger, E. G., Gundlach, J. H., Heckel, B. R., Hoyle, C. D. and Swanson, H. E. (2007). Tests of the gravitational inverse-square law below the dark-energy length scale. *Physical Review Letters* **98**, 021101. arXiv:hep-ph/0611184.
+- Khosla, K. and Altamirano, N. (2017). Detecting gravitational decoherence with clocks: limits on temporal resolution from a classical channel model of gravity. *Physical Review A* **95**, 052116. arXiv:1611.09919.
 - Khoury, J. and Weltman, A. (2004). Chameleon fields: awaiting surprises for tests of gravity in space. *Physical Review Letters* **93**, 171104. arXiv:astro-ph/0309300.
 - Lach, M. (2026). *The Hierarchy Law of Mathematical Languages*. This collection.
 - Lee, J. G., Adelberger, E. G., Cook, T. S., Fleischer, S. M. and Heckel, B. R. (2020). New test of the gravitational 1/r² law at separations down to 52 μm. *Physical Review Letters* **124**, 101101. arXiv:2002.11761.
+- Litim, D. F. (2011). Renormalisation group and the Planck scale. *Philosophical Transactions of the Royal Society A* **369**, 2759–2778. arXiv:1102.4624.
 - Machacek, M. E. and Vaughn, M. T. (1983). Two-loop renormalization group equations in a general quantum field theory: (I). Wave function renormalization. *Nuclear Physics B* **222**(1), 83–103. 10.1016/0550-3213(83)90610-7
 - Margolus, N. and Levitin, L. B. (1998). The maximum speed of dynamical evolution. *Physica D* **120**, 188–195. arXiv:quant-ph/9710043.
+- Matsas, G. E. A., Pleitez, V., Saa, A. and Vanzella, D. A. T. (2007). The number of dimensional fundamental constants. arXiv:0711.4276.
 - Merkowitz, S. M. (2010). Tests of gravity using lunar laser ranging. *Living Reviews in Relativity* **13**, 7. 10.12942/lrr-2010-7
 - Mohr, P. J., Newell, D. B., Taylor, B. N. and Tiesinga, E. (2025). CODATA recommended values of the fundamental physical constants: 2022. *Reviews of Modern Physics* **97**, 025002. arXiv:2409.03787.
 - Montero, M., Van Riet, T. and Venken, G. (2020). Festina Lente: EFT constraints from charged black hole evaporation in de Sitter. *Journal of High Energy Physics* 01, 039. arXiv:1910.01648.
 - Montero, M., Vafa, C., Van Riet, T. and Venken, G. (2021). The FL bound and its phenomenological implications. *Journal of High Energy Physics* 10, 009. arXiv:2106.07650.
+- Montero, M., Vafa, C. and Valenzuela, I. (2023). The dark dimension and the Swampland. *Journal of High Energy Physics* 02, 022. arXiv:2205.12293.
+- Muntz, B. (2026). Dimensional analysis is a gauge theory. arXiv:2607.21695.
+- Neslušan, L. (2012). Toward unification: the dimensionless equation of motion. arXiv:1206.0405.
+- Page, D. N. (2011). Ab initio estimates of the size of the observable universe. *Journal of Cosmology and Astroparticle Physics* 09, 037. arXiv:1108.0111.
 - Particle Data Group (2026). Review of Particle Physics. *International Journal of Modern Physics A* **41**, 2630011.
+- Pikovski, I., Zych, M., Costa, F. and Brukner, Č. (2017). Time dilation in quantum systems and decoherence. *New Journal of Physics* **19**, 025011. arXiv:1508.03296.
 - Planck Collaboration (2020). Planck 2018 results. VI. Cosmological parameters. *Astronomy and Astrophysics* **641**, A6. arXiv:1807.06209.
+- Saldanha, P. L. and Yokomizo, N. (2026). Quantum-relativistic anomalous proper time. arXiv:2610.33220.
+- Shaposhnikov, M. and Zenhäusern, D. (2009). Quantum scale invariance, cosmological constant and hierarchy problem. *Physics Letters B* **671**, 162–166. arXiv:0809.3406.
+- Sheykin, A. A. and Manida, S. N. (2020). Universal constants and natural systems of units in a spacetime of arbitrary dimension. *Universe* **6**, 166. arXiv:2005.08196.
 - Touboul, P. et al. (2022). MICROSCOPE mission: final results of the test of the equivalence principle. *Physical Review Letters* **129**, 121102. arXiv:2209.15487.
 - Uzan, J.-P. (2011). Varying constants, gravitation and cosmology. *Living Reviews in Relativity* **14**, 2. arXiv:1009.5514.
+- Vafa, C. (2026). The phenomenology of the dark dimension and non-supersymmetric strings. arXiv:2610.04909.
