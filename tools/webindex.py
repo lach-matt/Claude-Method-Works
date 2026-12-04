@@ -1117,8 +1117,10 @@ RESEARCH_PAPERS = {
     # dimensionless constants, verified adversarially, repaired and set under the contract in
     # papers/method/PAPER-SPEC.md, in the research tree beside its check, figures, source map and
     # audit. Read from the repository's own tree (from_repo), its figures from its own directory
-    # (own_figures). Its PDF is the render of that text; no copy has been released to the witness
-    # folder, so the mirror holds no row for it and its plate carries no witness
+    # (own_figures). Its PDF is the render of that text. The author's five decisions were applied the
+    # same day (the title kept, a 1 meV benchmark, the readout hypothesis completed and set against
+    # published bounds) and the PDF of that edition released to the Prints & Proofs folder and seated
+    # in the mirror by drive_sync.py --adopt, so its plate carries the witness like the others
     "research/warp-drive/paper/constants26/PAPER.md": {
         "slug": "constants", "short": "the twenty-six constants paper",
         "pdf": "research/warp-drive/paper/pdf/HIERARCHY-OF-THE-26-CONSTANTS.pdf", "from_repo": True, "own_figures": True,
@@ -4798,10 +4800,11 @@ def selftest(warp_root=WARP_ROOT):
           (c26["title"], c26["subtitle"], c26["figures"], c26["figures_ok"], c26["masked"]),
           ("Dynamical and Law-Deduced Hierarchy of the 26 Dimensionless Fundamental Constants: Dual-Basis Closure, RG Evolution, and UV Consistency Bounds",
            "Matthew Lach · Independent Researcher · 4 December 2026", 3, True, []))
-    check("papers: its PDF is carried as the file beside it; no copy has been released to the witness folder, so it carries no witness",
-          (c26["pdf"]["md5"], c26["pdf"]["bytes"], "witness" in c26["pdf"]),
-          (hashlib.md5(open(c26_pdf, "rb").read()).hexdigest(), os.path.getsize(c26_pdf), False))
-    check("papers: it links 10 arXiv and 2 DOI identifiers", (c26["arxiv"], c26["doi"]), (10, 2))
+    c26_md5 = hashlib.md5(open(c26_pdf, "rb").read()).hexdigest()
+    check("papers: its PDF is carried as the file beside it and is byte-identical to the copy released to the witness folder, mirrored ok-adopted",
+          (c26["pdf"]["md5"], c26["pdf"]["bytes"], c26["pdf"].get("witness")),
+          (c26_md5, os.path.getsize(c26_pdf), {"status": "ok-adopted", "md5": c26_md5, "match": True}))
+    check("papers: it links 15 arXiv and 5 DOI identifiers", (c26["arxiv"], c26["doi"]), (15, 5))
     check("papers: the index of first-order indexes paper comes from the research tree with its commit, four citations of unpublished material masked and its PDF withheld",
           (pp[3]["tree"]["path"], bool(pp[3]["tree"]["commit"]), pp[3]["pdf"], bool(pp[3]["pdf_note"]), sum(m["count"] for m in pp[3]["masked"]), sorted({m["kind"] for m in pp[3]["masked"]})),
           ("research/paper/THE-INDEX-OF-FIRST-ORDER-INDEXES.md", True, None, True, 8, ["a citation of an unpublished record", "a member's file name", "a path into the unpublished store", "the research tree's directory"]))
@@ -4845,13 +4848,13 @@ def selftest(warp_root=WARP_ROOT):
             c26_figs = [(os.path.basename(r["file"]), r["md5"]) for r in csv.DictReader(fh, delimiter="\t")]
         check("papers: the twenty-six constants paper cites nothing from the books, measured by the guard with its own section marks excluded",
               (c26_full["book_citations"], c26_full["own_section_marks"], c26_full["own_terms"]), ([], [r"§\s?\d"], []))
-        check("papers: its render carries every heading of the source, its eight tables and its three figures",
+        check("papers: its render carries every heading of the source, its nine tables and its three figures",
               ([h["text"] for h in c26_full["headings"]], c26_full["html"].count("<table"), c26_full["html"].count("<img ")),
-              ([re.sub(r"[*_`]", "", ln.lstrip("#").strip()) for ln in c26_lines if ln.startswith("#")], 8, 3))
+              ([re.sub(r"[*_`]", "", ln.lstrip("#").strip()) for ln in c26_lines if ln.startswith("#")], 9, 3))
         check("papers: its figures are the three its own figure record names, md5 for md5",
               sorted((os.path.basename(f["file"]), f["md5"]) for f in c26_full["figures"]), sorted(c26_figs))
-        check("papers: its ten established results are one list numbered through, and its five open questions another",
-              [x.count("<li>") for x in re.findall(r"<ol>.*?</ol>", c26_full["html"], flags=re.S)], [10, 5])
+        check("papers: its ten established results are one list numbered through, the completed hypothesis's five consequences another, and its five open questions a third",
+              [x.count("<li>") for x in re.findall(r"<ol>.*?</ol>", c26_full["html"], flags=re.S)], [10, 5, 5])
         check("papers: its card says what the text is -- the paper as seated -- and not that the author wrote it so; every other research-tree paper keeps the author's lead",
               (c26_full["note"].startswith("the paper as seated, from the repository's research tree rather than the store"),
                "as the author wrote it" in c26_full["note"],

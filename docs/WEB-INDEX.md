@@ -1192,21 +1192,27 @@ a link of any other kind, and the selftest carries the case.
 **The twenty-six constants paper is the sixteenth** (`RESEARCH_PAPERS`:
 `research/warp-drive/paper/constants26/PAPER.md`, slug `constants`), seated 2026-12-04: the author's
 V13.1 manuscript read adversarially and repaired, and the first paper of the research tree in the
-house format of `papers/method/` — its directory carries the text, the check (`check.py`, 127
-obligations and 32 negative controls), the figures with their record, the source map and the audit.
+house format of `papers/method/` — its directory carries the text, the check (`check.py`, 150
+obligations and 41 negative controls), the figures with their record, the source map and the audit.
 It is read from this checkout (`from_repo`) and carries its own figures (`own_figures`): three, each
 md5 measured at build and equal to its row of `FIGURES.tsv`. The title is the manuscript's own and
 the byline is the bold line under the thesis. Its PDF,
-`research/warp-drive/paper/pdf/HIERARCHY-OF-THE-26-CONSTANTS.pdf`, is the review render of that text
-(`papers/method/render.py`) and **no released copy is claimed for it**: the mirror holds no file of
-that name, so the plate carries no `pdf.witness` and the reader prints no "matches the released
-copy". Releasing it is the author's — once a copy is in the Prints & Proofs folder,
-`drive_sync.py --adopt` seats it and the witness appears at the next build. The guard measures the
+`research/warp-drive/paper/pdf/HIERARCHY-OF-THE-26-CONSTANTS.pdf`, is the render of that text
+(`papers/method/render.py`). As first seated no released copy was claimed for it and the plate
+carried no `pdf.witness`. **The author's five decisions followed the same day** (the title kept; a
+neutrino benchmark of 1 meV; the readout hypothesis's four missing items supplied as a completion
+and set against published bounds, §9.2 and §9.3; the card's wording agreed; the release approved),
+and the PDF of that edition, 24 pages, was released to the Prints & Proofs folder — uploaded from
+this file through the Drive connector — and seated in the mirror by `drive_sync.py --adopt`, row
+`ok-adopted`, 833 → 834. The plate now carries the witness and the reader prints "matches the
+released copy". What that witness is: the mirror's copy is this file, and Drive returned its byte
+count; the Drive copy was not downloaded again. **A new render is a new file** (the render is not
+byte-deterministic), so the PDF is not re-rendered without a new release. The guard measures the
 paper's own section marks and nothing else, so it cites nothing from the books; `PUBLIC_NAMES`
 carries its path (`constants26/PAPER.md`), every house-format paper's file being `PAPER.md`. The
-selftest pins its source, commit, title, byline, the three figures against `FIGURES.tsv`, 8 tables,
-the PDF's md5 and bytes and the absence of a witness, 10 arXiv and 2 DOI identifiers, and every
-heading.
+selftest pins its source, commit, title, byline, the three figures against `FIGURES.tsv`, 9 tables,
+three numbered lists (10, 5, 5), the PDF's md5 and bytes and its witness, 15 arXiv and 5 DOI
+identifiers, and every heading.
 
 **What that paper exposed in the renderer, repaired for every paper.** A numbered list written with
 a blank line between its items — a loose list, as GitHub reads it — had been rendered as one list

@@ -79,9 +79,10 @@ a scenario that throws is reported as a failure and the run goes on.
   item, and in five papers no escape printed and no dead link, the index paper's `cl[L](X)` printed
   as written. The twenty-six constants paper, at desktop and phone width: it opens at its own
   address under the author's title with its byline, the contents carry every section heading, its
-  three figures are served whole at the sizes the paper records, its eight tables are drawn and its
-  two numbered lists are numbered through (ten results, five open questions — the loose-list
-  repair, where a reader meets it), the PDF is served whole and no released copy is claimed for it,
+  three figures are served whole at the sizes the paper records, its nine tables are drawn and its
+  three numbered lists are numbered through (ten results, five consequences, five open questions —
+  the loose-list repair, where a reader meets it), the PDF is served whole and matches the released
+  copy,
   every identifier it cites is linked, and there is no horizontal scroll. And its text fits the
   dialog, each table wider than the text scrolling in its own frame, as does the tower paper's:
   on a phone a paper's widest table had set the width of the whole article, and every line ran
