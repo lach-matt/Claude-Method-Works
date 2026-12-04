@@ -22,17 +22,21 @@ is not taken for one.
 
 | run | result |
 |---|---|
-| `python3 check.py` | **127 obligations — 39 EXHAUSTIVE, 70 MEASURED, 13 PROVED, 4 SAMPLED, 1 CITED — 0 failed**, exit 0, under 2 s |
-| `python3 check.py --selftest` | the same 127, and **32 negative controls, 0 not refuted**, exit 0 |
+| `python3 check.py` | **150 obligations — 39 EXHAUSTIVE, 90 MEASURED, 16 PROVED, 4 SAMPLED, 1 CITED — 0 failed**, exit 0, under 2 s |
+| `python3 check.py --selftest` | the same 150, and **41 negative controls, 0 not refuted**, exit 0 |
 | `python3 papers/method/lint.py research/warp-drive/paper/constants26` | 0 hits |
 | `python3 figures.py`, then md5 of the three figures against `FIGURES.tsv` | all three match; a second run reproduces the same three md5s |
-| `python3 papers/method/render.py research/warp-drive/paper/constants26` | 19 pages, 0.32 MB; all 19 read as images on the first render, pages 6, 15 and 16 re-read after the three rendering repairs of B.4 |
+| `python3 papers/method/render.py research/warp-drive/paper/constants26` | 24 pages, 0.34 MB; the pages of §9 (15 to 20), Table 9 (21, 22) and the two figures that moved were read as images, and page 18 re-read after the three rendering repairs of C.4 |
 
 These runs were made with the container's `python3`, which is 3.13.18. The check is stdlib-only,
-imports the hierarchy-law instrument `research/warp-drive/hlaw.py` by path, and returns the same 127
-and 32 under Python 3.11 and 3.12 (measured). `figures.py` needs matplotlib, which here is 3.11.2 and
+imports the hierarchy-law instrument `research/warp-drive/hlaw.py` by path, and returns the same 150
+and 41 under Python 3.11 and 3.12 (measured). `figures.py` needs matplotlib, which here is 3.11.2 and
 installed for Python 3.13 only; the md5s in `FIGURES.tsv` are of that version's output, and another
 version may write different bytes for the same figure.
+
+The table above is the state after the author's decisions of 4 December 2026 (Part C). Before them
+the check ran 127 obligations and 32 controls and the render had 19 pages; Parts A and B were written
+against that state, and Part C says what moved.
 
 ---
 
@@ -59,8 +63,10 @@ and the readout model stated as a hypothesis with its actual consequences derive
 ### A.1 · Numerical findings
 
 Each row: the finding, the source line, what is printed, what is measured, and the disposition.
-"Control" means the printed figure is one of the 32 negative controls of the check's selftest and is
-refuted there by the code that passes the obligations.
+"Control" means the printed figure is one of the negative controls of the check's selftest and is
+refuted there by the code that passes the obligations. **"At the cited inputs" in this part means at
+the manuscript's own neutrino benchmark, a lightest mass of 10 meV**; the paper's benchmark has since
+moved to 1 meV by the author's decision, and C.3 gives every figure at both.
 
 | id | line | printed | measured | disposition |
 |---|---|---|---|---|
@@ -186,16 +192,19 @@ author.
 
 ### B.0 · Every printed number against the check
 
-Each number in the abstract, §0, Tables 1 to 8, §2 to §9 and the three figure captions was located on
+Each number in the abstract, §0, Tables 1 to 9, §2 to §9 and the three figure captions was located on
 a line of the check's output. The printed tables are pinned whole: Table 1 as 26 four-figure strings,
 Table 4 as 26 two-decimal steps, Table 5 as eighteen four-decimal couplings, Table 3's six logs,
 Table 6's sums, Table 7's five sizes and the cells each language adds. Table 2 is the cycle
-decomposition the check asserts cycle by cycle. Table 8's counts are the check's own (39 + 70 + 13 +
-4 + 1 = 127; 32 controls).
+decomposition the check asserts cycle by cycle. Table 8's last column is computed from its cited
+limits. Table 9's counts are the check's own (39 + 90 + 16 + 4 + 1 = 150; 41 controls). This pass was
+repeated on 4 December 2026 for every number that C.3 and C.4 changed or added.
 
 Numbers the paper prints that are **cited and not computed**: the experimental results it compares
 against (the MICROSCOPE Eötvös parameter, the Galileo redshift coefficient 0.19 ± 2.48 × 10⁻⁵, the
-two cosmological bounds 120 meV and 64 meV, the Review's 0.23140 ± 0.00006 and 3.16 × 10⁻⁵), the
+two cosmological bounds 120 meV and 64 meV, the Review's 0.23140 ± 0.00006 and 3.16 × 10⁻⁵, the
+torsion-balance ranges 38.6 μm and 56 μm with the 85 μm and 3.8 keV cm⁻³ those papers quote, the lunar
+precession limit 1.6 × 10⁻¹¹ and the Cassini γ − 1 = (2.1 ± 2.3) × 10⁻⁵), the
 uncertainty 0.0051 on the cited g₃, and the three-loop couplings of Table 5's second rows. They are
 entries of the check's input table under their source and are compared, not derived.
 
@@ -216,12 +225,12 @@ entries of the check's input table under their source and are compared, not deri
 | # | finding | disposition |
 |---|---|---|
 | B2-1 | the first draft said the quark masses were "six conventions at five scales" | **repaired**: three at 2 GeV, two at their own mass, four pole or directly measured, as the sources give them |
-| B2-2 | Figure 1's caption gave the masses "14 decades … to the top quark" | **repaired**: 13 decades, lightest neutrino to the vacuum value; now pinned |
+| B2-2 | Figure 1's caption gave the masses "14 decades … to the top quark" | **repaired**: 13 decades, lightest neutrino to the vacuum value; now pinned. *[2026-12-04: 14 decades at the 1 meV benchmark, C.3]* |
 | B2-3 | "fifteen of the twenty-six run" miscounted which entries depend on the renormalisation scale | **repaired**: the sentence names the classes instead of a count |
 | B2-4 | Corollary 4's proof invoked Corollary 2, which is about unit bases, for a statement about conformal frames | **repaired**: both descriptions are written out; in the rescaled frame Newton's constant is GΦ², the ratios m/m_Pl are again ∝ Φ, and Λℓ² is unchanged |
 | B2-5 | the Galileo redshift precision was applied to a ground-to-400 km comparison it did not measure | **repaired**: qualified as the precision reached on a different orbit, giving what the bound "would be" |
 | B2-6 | "larger by seventeen decades" for nuclear against atomic density was loose | **repaired**: the three densities are printed (1.94 × 10⁻⁹⁴, 2.2 × 10⁻⁹³, 4.5 × 10⁻⁸⁰) and pinned |
-| B2-7 | the benchmark lightest mass of 10 meV gives a sum of 74.46 meV, over the tighter of the two cited cosmological bounds | **kept and stated**: Table 6 shows it against both bounds; the choice of benchmark is the author's (`SOURCES.md`) |
+| B2-7 | the benchmark lightest mass of 10 meV gives a sum of 74.46 meV, over the tighter of the two cited cosmological bounds | **kept and stated**: Table 6 shows it against both bounds; the choice of benchmark is the author's (`SOURCES.md`). *[2026-12-04: the author chose 1 meV; the sum is 59.99 meV, under both bounds, C.3]* |
 | B2-8 | the one-loop running is used up to 10¹⁹ GeV in Figure 3 | **kept and bounded**: Table 5 measures the truncation against published three-loop values to 10¹² GeV (under one percent in each coupling); §6 says what is left out above that and that the crossings are one-loop statements |
 | B2-9 | the sin²θ_W from the cited couplings is 0.23145 against the Review's 0.23140 ± 0.00006 | **kept and stated**: 5 × 10⁻⁵, inside the quoted uncertainty; pinned |
 
@@ -231,11 +240,11 @@ entries of the check's input table under their source and are compared, not deri
 |---|---|---|
 | B3-1 | the title promises a deduction and dynamics the paper does not contain | **kept, by the author's choice of title, and answered in the text**: the thesis line, the abstract's first paragraph and §0 say what is exact, what is measured and that no value is derived; §0 says what each word of the title refers to; §10 says what a derivation would be. An alternative title is proposed in `SOURCES.md` |
 | B3-2 | "three consistency inequalities" was a miscount of what §7 evaluates | **repaired** |
-| B3-3 | "to within three percent" for the within-group share of the variance (0.58 of 18.98 is 3.06 %) | **repaired**: "All but 0.58" |
+| B3-3 | "to within three percent" for the within-group share of the variance (0.58 of 18.98 is 3.06 %) | **repaired**: "All but 0.58". *[2026-12-04: "All but 0.30" of 20.43 at the 1 meV benchmark, C.3]* |
 | B3-4 | a sentence said a demanded cell "is what an index predicts" under the hierarchy law, which overstates the law | **repaired**: neutral wording; §8 says the four blocks demand nothing |
 | B3-5 | does the paper's negative result deserve publication | **the author's call.** The paper's positive content is Propositions 3, 4 and 6, the measured closures, Corollary 4 and the bound of §9; the rest is an honest account of why the visible regularities are properties of any list |
 | B3-6 | the paper names its own reference "This collection" for the hierarchy law | **kept**: it is the site's convention for a paper on the same shelf |
-| B3-7 | the readout model occupies a section although the paper concludes it predicts nothing observable until a density scale is fixed | **kept**: it is the one place the manuscript proposed a measurable effect, and the section's result (Corollary 4) is a finding about it |
+| B3-7 | the readout model occupies a section although the paper concludes it predicts nothing observable until a density scale is fixed | **kept**: it is the one place the manuscript proposed a measurable effect, and the section's result (Corollary 4) is a finding about it. *[2026-12-04: the author asked that the four missing items be addressed; §9 now has three parts, C.4]* |
 
 ### B.4 · The render
 
@@ -255,7 +264,8 @@ beside this one do; the site's own renderer prints them the same way.
 
 ### B.5 · What the check does not cover
 
-- **The proofs.** Theorems 1 and 2, Propositions 1 to 7 and Corollaries 1 to 4 are proved in the text.
+- **The proofs.** Theorems 1 and 2, Propositions 1 to 9 and Corollaries 1 to 5 are proved in the text
+  (Propositions 8 and 9 and Corollary 5 since 4 December 2026, C.4).
   The check verifies exact instances and, for Proposition 6, the formula against the instrument over
   all 24 orders; it proves nothing about arbitrary n. Proposition 7 and Corollaries 3 and 4 are
   derivations in the text and have no line in the check beyond the orders of magnitude they are
@@ -270,3 +280,162 @@ beside this one do; the site's own renderer prints them the same way.
 - **Two-loop and threshold effects** above 10¹² GeV, and everything about physics beyond the Standard
   Model. The crossings and the Landau pole are one-loop statements with the Standard Model's field
   content and are labelled so.
+
+---
+
+## Part C — the author's decisions of 4 December 2026, and what they changed
+
+`SOURCES.md` left eight items to the author. On 4 December 2026 the author answered five of them, in
+these words: **"1 - keep the title · 2 - yes, please do so after everything else is completed · 3 - 1
+meV · 4 - address this · 5 - agreed"**. This part records each and what followed. It was done by the
+same single hand, inline, as Parts A and B; nothing in it was fanned out.
+
+### C.1 · The title
+
+Kept exactly as written. Nothing changed.
+
+### C.2 · The release
+
+Made after the paper, its check, its figures and this record were final, and before the site was
+rebuilt, because the site's witness reads the mirror. The PDF of this edition (24 pages, 360,011 bytes,
+md5 `3b2f3c8a12fb0312a751b97de57df5e3`) was uploaded to the Prints & Proofs folder through the Drive
+connector, from the repository's copy under a sha256 reference to it, and Drive returned the same byte
+count (id `1JQiKoYHkjwUqIzAVs7vplXHAKQaoLzje`). `tools/drive_sync.py --adopt` seated it in the mirror:
+row `ok-adopted`, 833 → 834 rows; that tool's selftest and `tools/test_drive_sync.py` pass. The Drive
+copy was not downloaded again, so Drive's own md5 was not compared; the row's status says exactly that.
+The PDF must not be re-rendered without a new release: a new render is a new file.
+
+### C.3 · The neutrino benchmark: a lightest mass of 1 meV
+
+The benchmark of slots 4.2, 4.4 and 4.6 moved from the manuscript's 10 meV to 1 meV, normal ordering.
+It is one constant of the check (`BENCHMARK_EV`); the manuscript's value is kept beside it
+(`MANUSCRIPT_EV`) and stays a case of Table 6 and of §5.1. Every figure that moved:
+
+| quantity | at 10 meV (the manuscript; the paper until this date) | at 1 meV (the paper now) |
+|---|---|---|
+| the three masses, meV; their sum | 10, 13.27, 51.20; 74.46 | 1, 8.77, 50.22; 59.99 |
+| against the 120 and 64 meV bounds | under the first, over the second | under both, 4.0 meV under the tighter |
+| slots 4.2, 4.4, 4.6 of Table 1 | 8.191 × 10⁻³¹, 1.087 × 10⁻³⁰, 4.193 × 10⁻³⁰ | 8.191 × 10⁻³², 7.187 × 10⁻³¹, 4.113 × 10⁻³⁰ |
+| Table 3, the three neutrino logs | −8.67, −9.85, −10.91 | −9.67, −10.02, −10.92 |
+| the same at the common scale | −8.43, −9.60, −10.74 | −9.43, −9.78, −10.75 |
+| variance; bijections below; percentile | 18.98; 135; 18.8th | 20.43; 129; 17.9th |
+| over the 720: mean, least, greatest | 26.04, 10.57, 41.35 | 28.13, 11.84, 44.42 |
+| common scale: variance, below, mean, shift | 18.87, 132, 26.21, 0.11 | 20.31, 129, 28.29, 0.12 |
+| the weak-isospin pairing: variance, below | 27.54, 402 | 28.95, 375 |
+| neutrino-group mean; gap; gap share; within-group share | −9.81; 8.58; 18.40; 0.58 | −10.21; 8.975; 20.14; 0.30 |
+| mean step; total; distance from the control | 12.65; 329; 1.12 sd | 12.74; 331; 1.18 sd |
+| mean over the 24 steps other than the two largest | 3.59 | 3.69 |
+| Table 4, the cycle d → ν₂ → b → ν₁ → s → ν₃ | 8.55, 11.50, 11.62, 9.97, 9.26, 7.96 | 8.73, 11.68, 12.62, 10.97, 9.27, 7.97 |
+| decades of the masses; decades of the 25 values other than Λℓ² | 13; 31 | 14; 32 |
+| Figures 1 and 2 (md5) | `1cc99d9c…`, `24458d83…` | `c6cf6c60…`, `1fe951db…` |
+
+What did not move: every exact statement; the two steps into and out of Λℓ² (243 decades); the control
+(10.76 ± 1.69); Figure 3; and both readings. The slot pairing is still unremarkable (rank 129 of 720,
+between 129 and 164 across the five cases), and the mean step is still within 1.2 standard deviations
+of the control.
+
+Three things the change brought out.
+
+- **M1 is now explained, and stands.** The manuscript printed log₁₀(m_ν₂/m_s) = −10.03 beside a stated
+  benchmark of 10 meV, at which the figure is −9.85. At the author's 1 meV it is −10.02. The printed
+  figure is what the manuscript's own table entry for the second mass gives (8.7 meV, the lower bound
+  at a vanishing lightest mass: −10.03). The manuscript's pairing logs were therefore computed at a
+  lightest mass near zero while its benchmark was stated as 10 meV. The author's decision makes the
+  paper's figure agree with the manuscript's printed one to 0.01; M1 remains a finding about the
+  manuscript's internal consistency. M2 is unaffected: the manuscript's variance of 19.27 is
+  reproduced at neither benchmark (18.98 and 20.43).
+- **The controls were moved with care.** Three negative controls quote the manuscript's printed
+  pairing figures (−10.03, 19.27, 22.72). Evaluated at the new benchmark the first would differ from
+  the truth by 0.005 and no longer be a control worth the name, so all three are evaluated at the
+  manuscript's own benchmark, where M1 to M3 found them false. Two controls were added: that 10 meV
+  gives a sum under 64 meV, and that the change of benchmark leaves the rank and the mean step where
+  they were.
+- **Where the bounds bite.** The check now computes the lightest mass at which the sum meets each
+  bound: 4.03 meV for 64 meV and 30.1 meV for 120 meV, normal ordering. §7.4 had said "well below
+  10 meV".
+
+A rounding caught on the way: (8.97/2)² is 20.11, not 20.14. The gap is printed to three decimals
+(8.975) and the check asserts that the two shares sum to the variance exactly; the paper prints the
+unrounded shares (20.135 and 0.298) beside the rounded ones.
+
+### C.4 · The readout hypothesis: "address this"
+
+**What was asked and how it was read.** Item 4 said the hypothesis predicts nothing until four things
+are stated: the scale over which the density is averaged, a procedure that measures the ratio χ, the
+crossover Γ_c, and a field equation for Φ. "Address this" was read as: supply the four, say which
+parts are forced and which are chosen, derive what follows, and set it against measurement. The
+result is §9.2 and §9.3. **The completion is this paper's and not the manuscript's**, and the reading
+of the instruction is recorded here so that the author can redirect it.
+
+**What is forced and what is chosen.**
+
+| step | forced or chosen | why |
+|---|---|---|
+| Φ is a field with its own action | forced | otherwise a probe's recoil is taken up by nothing (the gap §9.1 states) |
+| every body sees the same Φ | forced | the bound on the Eötvös parameter; the manuscript itself requires a "universal (composition-blind)" readout |
+| g obeys Einstein's equations; σ = ln Φ has a two-derivative action and a quadratic potential | **chosen** | the simplest of each kind; it makes the field equation linear and the exponent a = 1 |
+| the coherent rate Γ_q is the Margolus–Levitin bound for the energy in a Planck volume | **chosen** | the manuscript defines Γ_b and not Γ_q; this is the one rate quantum mechanics supplies, in the normalisation Γ_b is written in |
+| the field's mass is the vacuum scale ρ_Λ^(1/4) | **chosen**, and only to obtain a number | the manuscript anchors its floor to Λℓ²; the same anchoring applied to the range |
+
+**What follows** (each on a line of the check).
+
+- *Proposition 8.* ln Φ = −4πα²(λ/ℓ)² ρ_av/ρ_Pl with the Yukawa weight: the averaging scale is the
+  range λ, the density term is the short-range case, and λ_Γκ = −4πα²(λ/ℓ)². Exact identities
+  Gρ_Pl/c² = ℓ⁻² by exponent vectors; the weight's unit integral by Simpson's rule to nine figures.
+- *Proposition 9.* With Γ_q at the bound, Γ_q = (2/π)ρ/ρ_Pl exactly (m_Pl c² t_Pl = ħ by exponent
+  vectors), χ = 2/(πκ) in matter (twelve figures, orbit to lead), and Γ ≤ Γ_q requires κ ≤ 2/π.
+- *Corollary 5.* The kernel's slope is the squared range of the field in a medium; the crossover is
+  the density at which the range begins to shorten. An exact rational difference quotient and both
+  limits.
+- *Table 8 and the one number.* Gravitational strength is excluded above 38.6 μm; the vacuum-scale
+  range is 88.1 ± 0.6 μm; that version is refuted at gravitational strength.
+
+**Findings against the manuscript that the completion produced.**
+
+| id | line of the PDF text | printed | measured | disposition |
+|---|---|---|---|---|
+| M43 | 780–790 | the benchmark κ_b = 1, with the requirement Γ_b ≤ Γ_q (χ ≥ 1) | with Γ_q at the quantum bound, χ = 2/(πκ) = 0.637 at κ = 1: the benchmark breaks the manuscript's own inequality. It holds only for κ ≤ 0.637 | **stands, under the choice of Γ_q made here.** §9.2 says so without naming a benchmark. Control |
+| M44 | 780–790 | a "crossover scale Γ* ≪ 1", otherwise free | once Φ is a field, a kernel that is not linear in the rate is a potential that is not quadratic, and Γ* is the density at which the range changes. With the floor following the law of matter the logarithmic term vanishes identically and Γ* drops out | **stands.** Corollary 5 |
+| M45 | 763–790 | the readout described in the vocabulary of rates and information | the completed model is a scalar–tensor theory with a Yukawa field (Damour and Esposito-Farèse 1992), or a chameleon field when the logarithmic term survives (Khoury and Weltman 2004). The vocabulary does no work in it: Γ and χ are functions of the density | **stands, and is the author's to weigh.** §9.3, last paragraph |
+
+**The eight references added**, each read at its record on this date:
+
+| reference | what was confirmed, and where |
+|---|---|
+| Lee, Adelberger, Cook, Fleischer, Heckel 2020, *PRL* 124, 101101, arXiv:2002.11761 | the arXiv record: gravitational-strength Yukawa interactions excluded at 95 % for ranges above 38.6 μm |
+| Kapner et al. 2007, *PRL* 98, 021101, arXiv:hep-ph/0611184 | the arXiv record: the same for ranges above 56 μm; the dark-energy length of about 85 μm |
+| Adelberger, Heckel, Nelson 2003, *Annu. Rev. Nucl. Part. Sci.* 53, 77–121, arXiv:hep-ph/0307284 | the review's text: δω/ω = (α/2)(a/λ)² e^(−a/λ); pages from the journal's running head |
+| Merkowitz 2010, *Living Rev. Relativ.* 13, 7, 10.12942/lrr-2010-7 | the article's text: δω/ω < 1.6 × 10⁻¹¹, α < 5.9 × 10⁻¹¹ at λ = a/2. The check recomputes 5.9 × 10⁻¹¹ from the first |
+| Bertotti, Iess, Tortora 2003, *Nature* 425, 374–376, 10.1038/nature01997 | the publisher's record for the reference; γ = 1 + (2.1 ± 2.3) × 10⁻⁵ as quoted from it by a later arXiv paper (gr-qc/0604060) |
+| Damour, Esposito-Farèse 1992, *Class. Quantum Grav.* 9, 2093–2176, 10.1088/0264-9381/9/9/015 | the publisher's record for the reference. The form of the action and γ − 1 = −2α²/(1 + α²) are stated from the standard theory and **were not re-read in the article** |
+| Khoury, Weltman 2004, *PRL* 93, 171104, arXiv:astro-ph/0309300 | the publisher's and the arXiv records |
+| Margolus, Levitin 1998, *Physica D* 120, 188–195, arXiv:quant-ph/9710043 | the arXiv record: the minimum time πħ/(2E) |
+
+**A reader pass over the new section**, same hand, read to break it.
+
+| # | finding | disposition |
+|---|---|---|
+| C4-1 | a first draft said that with the crossover at the vacuum density the logarithmic term is "invisible to every local experiment" because its slope is down by 3.8 × 10⁻³⁰ there | **withdrawn before it was written into the paper.** The slope is small relative to its own value below the crossover, which is enormous. For ∣L∣ = 1 it still gives a gravitational-strength field a range of 0.65 m in sea-level air, 70 μm in lead and 2.6 × 10¹¹ m at 400 km. The paper prints those and says the bounds on such a field are not derived |
+| C4-2 | the same illustration was labelled "∣L∣/κ = 1" | **repaired**: κ cancels when the crossover is given as a density; the condition is ∣L∣ = 1 |
+| C4-3 | "∣λ_Γκ∣ is below 7.2 × 10⁶¹" read as a bound on the product | **repaired**: it holds at gravitational strength only. The product is bounded range by range (1.05 × 10⁷⁷ at half the lunar orbit), and the paper says it has no single bound |
+| C4-4 | the lunar limit 1.6 × 10⁻¹¹ was attributed to the 2003 review alone | **repaired**: the figure and the 5.9 × 10⁻¹¹ were confirmed in Merkowitz 2010; the review is cited for the formula |
+| C4-5 | the uncertainty of the vacuum-scale range was given as ± 0.4 μm, combining H₀ and Ω_Λ as independent | **repaired**: in the fit they are correlated; fully correlated gives 0.6 μm, which is printed, with the 0.4 beside it |
+| C4-6 | "the one mass the cosmological constant supplies", two sentences before a second convention giving 39.4 μm | **repaired**: "the mass that the energy density of the vacuum defines"; the dependence on the factor 8π is stated and both versions are set against the limits |
+| C4-7 | "the fourteen mass ratios differ between the surface and a distant point by less than 8.7 × 10⁻¹⁵" ignored the Sun | **repaired**: it is the Earth's own field that is bounded so |
+| C4-8 | the check's first formula for the experiments' 85 μm gave 165, and a lunar coefficient pinned as 1.0 × 10⁷⁷ computed as 1.05 | **repaired** in the check before any figure was printed |
+| C4-9 | Proposition 8's cases (a) to (c) rendered as a list numbered 1 to 3, so the proof's letters pointed at nothing; ρ with a combining macron lost its place in the PDF font | **repaired** as in B.4: bold labels; the average is written ρ_av |
+| C4-10 | does "refuted" overstate a 95 percent exclusion | **kept and qualified**: "refuted, at the confidence of those limits", and only for α² = 1; what survives at that range is said to depend on an exclusion curve not read off here |
+| C4-11 | the completion is one of many; a different potential or a different Γ_q gives a different model | **kept and stated**: §9.2 opens by saying so and marks each choice; the table above lists them |
+
+**What the completion does not do.** It fixes neither α² nor λ. It does not bound the logarithmic term
+when L is not zero. It does not examine cosmology, strong fields, or whether a mass of 2 meV is stable
+for a field coupled to all matter. The variation of the action that gives the field equation is done
+by hand in the text and has no line in the check. And it does not establish that the readout
+hypothesis is true of anything: it turns a statement that could not fail into one that can, and
+reports that one sharp version of it has.
+
+### C.5 · The card's wording
+
+"Agreed" was read as agreement with the card as built: it opens "the paper as seated". If the author
+meant that he adopts the edition as his own wording, removing the `lead` key of this paper in
+`RESEARCH_PAPERS` (`tools/webindex.py`) restores "the paper as the author wrote it" at the next build.

@@ -57,10 +57,11 @@ read first by mistake and set aside on the author's correction; nothing in the p
 | §7.3 (magnetic cutoff) | C.1.2, line 518 onward | Arkani-Hamed, Motl, Nicolis and Vafa 2007 |
 | §7.4, Table 6 (the meV scale, neutrino sums) | C.3.2 (594–616), C.3.3 (618–634) | Review 2026 for the splittings; Planck 2018 and DESI 2025 for the two bounds on the sum |
 | §7.5 (CP invariants) | C.3.4 (636–660) | Jarlskog 1985; Review 2026 |
-| §9 (the readout model) | B.2.2 (277–320), B.5 item 7 (372–376) | Touboul et al. 2022; Delva et al. 2018; Uzan 2011 |
+| §9.1 (the readout model as stated) | B.2.2 (277–320), B.5 item 7 (372–376) | Touboul et al. 2022; Delva et al. 2018; Uzan 2011 |
+| §9.2, §9.3 (the completion and its confrontation with measurement) | **not in the manuscript**; written at the author's instruction of 4 December 2026 (AUDIT C.4) | Damour and Esposito-Farèse 1992; Margolus and Levitin 1998; Khoury and Weltman 2004; Lee et al. 2020; Kapner et al. 2007; Adelberger, Heckel and Nelson 2003; Merkowitz 2010; Bertotti, Iess and Tortora 2003 |
 | §10 (what a derivation would be) | the open questions A.7.4 (189–193), B.7.5 (450–454) | |
 | §11 (verification record) | — | the check's own output |
-| References | **none of the manuscript's 22 is used as printed** (AUDIT A.3) | each of the 16 verified at its record |
+| References | **none of the manuscript's 22 is used as printed** (AUDIT A.3) | each of the 24 verified at its record (16 at the first seating, 8 added with §9.2 and §9.3) |
 
 ## The inputs
 
@@ -78,10 +79,15 @@ source named, and are the `DATA` table of `check.py`.
 | Earth's GM and radius, standard gravity, air densities at sea level and 400 km, the densities of water, lead and nuclear matter | standard reference values, used for orders of magnitude only | potential difference taken as g h/c² (317) |
 | the Eötvös parameter; the redshift coefficient (0.19 ± 2.48) × 10⁻⁵ | Touboul et al. 2022; Delva et al. 2018 | not cited in the manuscript |
 | upper bounds on the sum of neutrino masses, 120 meV and 64 meV | Planck 2018; DESI 2025 | "0.07–0.12 eV" (158), unsourced |
+| ranges above which a Yukawa term of gravitational strength is excluded, 38.6 μm and 56 μm; the 85 μm and 3.8 keV cm⁻³ those papers quote | Lee et al. 2020; Kapner et al. 2007 | not in the manuscript |
+| anomalous lunar precession below 1.6 × 10⁻¹¹; the Moon's orbit, 3.844 × 10⁸ m | Merkowitz 2010, with the formula of Adelberger, Heckel and Nelson 2003 | not in the manuscript |
+| γ − 1 = (2.1 ± 2.3) × 10⁻⁵ | Bertotti, Iess and Tortora 2003 | not in the manuscript |
+| the uncertainties of H₀ and Ω_Λ, 0.54 and 0.0073 | Planck 2018 | not in the manuscript |
 
 The neutrino masses in slots 4.2, 4.4 and 4.6 are **a benchmark and not a measurement**, in the
-manuscript and in the paper alike: normal ordering with a lightest mass of 10 meV. The paper says so in
-D1 and §4 and varies it in §5 and §7.
+manuscript and in the paper alike. The manuscript's is normal ordering with a lightest mass of 10 meV.
+**The paper's is 1 meV, by the author's decision of 4 December 2026**; the manuscript's value stays a
+case of Table 6 and of §5.1. The paper says so in D1 and §4 and varies it in §5 and §7.
 
 ## What the paper has that the manuscript does not
 
@@ -91,10 +97,10 @@ D1 and §4 and varies it in §5 and §7.
   7,293,320,694,563,904,000,000.
 - **Proposition 4**: the one relation among c, G, ħ and ℓ has four nonzero coefficients and
   distinguishes no three of them.
-- **The variance decomposition of §5.1**: of 18.98, the gap between charged-lepton and neutrino ratios
-  carries 18.40; the weak-isospin pairing; five neutrino cases and two scales.
+- **The variance decomposition of §5.1**: of 20.43, the gap between charged-lepton and neutrino ratios
+  carries 20.14; the weak-isospin pairing; five neutrino cases and two scales.
 - **Table 4 and the two-step remark**: the 26 steps slot by slot, and that two of them carry 243 of
-  329 decades. The exact mean of the control, (24/26)(35/3).
+  331 decades. The exact mean of the control, (24/26)(35/3).
 - **Table 5**: the one-loop couplings against published three-loop values at three scales.
 - **Table 6**: neutrino sums at several lightest masses against two published bounds.
 - **§8 in its entirety as measurement**: the five closure sizes on the index (34, 34, 28, 34, 26), the
@@ -104,8 +110,14 @@ D1 and §4 and varies it in §5 and §7.
 - **Proposition 7 and Corollaries 3 and 4**: the readout model is the geodesic motion of the metric
   Φ²g; its weak-field limit; and that it turns the fourteen mass entries into fields. The bound
   ∣λ_Γ κ∣ < 1.73 × 10⁸⁶ ε, and the dependence of the prediction on which density is meant.
+- **§9.2 and §9.3, the readout hypothesis completed** (AUDIT C.4): a field equation for Φ, which makes
+  the model a scalar–tensor theory with a Yukawa field of strength α² and range λ; **Proposition 8**, the
+  averaging scale is the range and λ_Γκ = −4πα²(λ/ℓ)²; **Proposition 9**, with the coherent rate at the
+  Margolus–Levitin bound χ is constant in matter and κ cannot exceed 2/π; **Corollary 5**, the
+  crossover is the density at which the range changes; **Table 8**, published bounds by range; and the
+  one version with a fixed range, 88.1 ± 0.6 μm, refuted at gravitational strength.
 - **§10**: a statement of what a derivation of a value would have to be.
-- **The check, its 32 negative controls, the three figures, and a reference list with sources for the
+- **The check, its 41 negative controls, the three figures, and a reference list with sources for the
   numbers.**
 
 ## What could not be reproduced
@@ -119,14 +131,14 @@ reader comparing the two documents will meet first:
 | de Sitter entropy | 9.42 × 10¹²² "bits/nats" | 3.31 × 10¹²² nats |
 | horizon radius | 1.73 × 10⁶¹ ℓ | 1.03 × 10⁶¹ ℓ |
 | "IR floor" (Λℓ²)^(1/4) m_Pl | 3.861 meV | 5.01 meV; the vacuum energy scale ρ_Λ^(1/4) is 2.24 meV |
-| log₁₀(m_ν₂ / m_s) | −10.03 | −9.85 |
-| variance of the slot pairing | 19.27, 19.3rd percentile | 18.98, 18.8th percentile (135 of 720) |
-| the same at a common scale | 22.72 | 18.87 |
+| log₁₀(m_ν₂ / m_s) | −10.03 | −9.85 at the manuscript's 10 meV; −10.02 at the paper's 1 meV (AUDIT C.3) |
+| variance of the slot pairing | 19.27, 19.3rd percentile | 18.98, 18.8th percentile (135 of 720) at 10 meV; 20.43, 17.9th (129 of 720) at 1 meV |
+| the same at a common scale | 22.72 | 18.87 at 10 meV; 20.31 at 1 meV |
 | top Yukawa coupling | 0.995 | 0.991 |
 | 1/α from the printed couplings | 127.9 | 128.1 |
 | Festina Lente margin for the electron | 1.26 × 10³⁵ | 1.5 × 10³⁴ |
 | inverted ordering, m₃ = 0 | 47.98, 48.76 meV | 49.44, 50.20 meV |
-| mean step and control | 12.69; 10.75 ± 1.68 | 12.65; 10.76 ± 1.69 |
+| mean step and control | 12.69; 10.75 ± 1.68 | 12.65 at 10 meV, 12.74 at 1 meV; 10.76 ± 1.69 |
 | potential difference, ground to 400 km | 4.36–4.37 × 10⁻¹¹ | 4.11 × 10⁻¹¹ |
 | 2–3 projection of the witness closure | {00, 11} | {00, 01, 11} |
 | join-closure of the witness family X_d | X_d plus one cell | 2^(d−1) cells |
@@ -137,38 +149,53 @@ m_H/m_Pl = 1.025 × 10⁻¹⁷; m_e/m_Pl = 4.185 × 10⁻²³; the reading of th
 control's distribution); and the manuscript's own conclusion that the cycle products and the pairing
 are bookkeeping and not dynamics.
 
-## Left to the author
+## Decided by the author, 4 December 2026
 
-1. **The title.** It is kept exactly as written. Nothing in the paper is deduced from a law in the
-   sense a physicist will read into "law-deduced", and the only dynamics is one-loop running; §0 says
-   what each word refers to and that no value is derived. If the author would rather the title not
-   promise it, the smallest change is to drop the two adjectives: *Hierarchy of the 26 Dimensionless
-   Fundamental Constants: Dual-Basis Closure, RG Evolution, and UV Consistency Bounds*. A title that
-   states the result: *The Twenty-Six Dimensionless Constants as an Index: What an Arrangement
-   Establishes and What It Does Not*.
-2. **The Drive copy.** The PDF in the Drive folder is version 13.1, unrepaired. The repaired edition's
-   PDF is `research/warp-drive/paper/pdf/HIERARCHY-OF-THE-26-CONSTANTS.pdf`. Releasing it to the Prints & Proofs folder,
-   as the other papers were, is the author's act; `tools/drive_sync.py --adopt` then seats the released
-   copy in the mirror.
-3. **The neutrino benchmark.** A lightest mass of 10 meV gives a sum of 74.46 meV, under the 120 meV
-   bound and **over** the 64 meV one. A benchmark of 1 meV gives 60.0 meV and lies under both. The
-   paper keeps the manuscript's 10 meV and shows both bounds (Table 6). Changing it moves slots 4.2,
-   4.4 and 4.6 of Table 1 and the neutrino entries of Tables 3 and 4; it is one argument of
-   `reference_values()` and a re-pin.
-4. **The readout hypothesis.** It predicts nothing observable until four things are stated: the scale
-   over which the density is averaged, a procedure that measures the ratio χ, the crossover Γ_c, and a
-   field equation for Φ. §9 and §10 list them. Whether the section stays is the author's call; it is
-   kept because it is the one place the manuscript proposed a measurable effect, and Corollary 4 is a
-   result about it.
-5. **Dirac neutrinos.** Baez's count of 26 gives the neutrinos mass "just like the quarks", through
+The first seating left eight items to the author. Five were answered on 4 December 2026, in the words
+"1 - keep the title · 2 - yes, please do so after everything else is completed · 3 - 1 meV · 4 -
+address this · 5 - agreed". `AUDIT.md` Part C records what each changed.
+
+1. **The title: kept.** Exactly as written. §0 still says what each of its words refers to and that no
+   value is derived. The two alternatives offered at the first seating are withdrawn.
+2. **The release: yes, last.** The PDF of this edition, `research/warp-drive/paper/pdf/HIERARCHY-OF-THE-26-CONSTANTS.pdf`,
+   is to be released to the Prints & Proofs folder after everything else, and the released copy seated
+   in the mirror by `tools/drive_sync.py --adopt`. **Done the same day**: the file was uploaded to that
+   folder through the Drive connector from the repository's copy, under a sha256 reference to it
+   (Drive id `1JQiKoYHkjwUqIzAVs7vplXHAKQaoLzje`, 360,011 bytes, the local byte count), and adopted as
+   `drive/The Method Prints & Proofs/HIERARCHY-OF-THE-26-CONSTANTS.pdf`, row `ok-adopted`, md5
+   `3b2f3c8a12fb0312a751b97de57df5e3`, mirror 833 → 834. What is and is not witnessed: the upload was
+   made from this file and Drive reports its byte count; the Drive copy was **not downloaded again**
+   and Drive's own md5 was not compared, which is what `ok-adopted` says. The version 13.1 PDF in the
+   research folder of Drive is untouched.
+3. **The neutrino benchmark: 1 meV.** Normal ordering, lightest mass 1 meV: the three masses are 1,
+   8.77 and 50.22 meV, the sum 59.99 meV, under both cited bounds. Slots 4.2, 4.4 and 4.6 of Table 1,
+   Tables 3, 4 and 6, Figures 1 and 2 and every figure that depends on them were recomputed and
+   re-pinned (AUDIT C.3 lists each at both benchmarks). The manuscript's 10 meV is kept as a case.
+4. **The readout hypothesis: addressed.** The four missing items are supplied in §9.2 as a completion,
+   each step marked forced or chosen, and §9.3 sets the result against published measurements. **The
+   completion is this paper's reading of "address this"; it is not in the manuscript.** Three choices
+   were made that the author may wish to make differently: Einstein gravity with a quadratic potential
+   for the field; the coherent rate at the Margolus–Levitin bound; and, only to obtain a number, the
+   field's mass at the vacuum scale. What it found: the completed model is a scalar–tensor theory with
+   a Yukawa field; the manuscript's benchmark κ_b = 1 breaks its own inequality under that reading of
+   the coherent rate; and the version with the vacuum-scale range and gravitational strength is
+   excluded by published torsion-balance results (AUDIT C.4).
+5. **The card's wording: agreed.** Read as agreement with the card as built, which opens "the paper as
+   seated" (`RESEARCH_PAPERS` in `tools/webindex.py`, key `lead`). If the author meant that he adopts
+   the edition as his own wording, deleting that key restores "the paper as the author wrote it" at the
+   next build.
+
+## Still left to the author
+
+1. **Dirac neutrinos.** Baez's count of 26 gives the neutrinos mass "just like the quarks", through
    the Higgs, with a four-parameter lepton mixing matrix. Majorana masses would add two phases; the
    paper states the Dirac assumption in its first sentence and does not count them.
-6. **What was not carried over** (`AUDIT.md` A.4): the manifest appendix, the four-quest chain as a
+2. **What was not carried over** (`AUDIT.md` A.4): the manifest appendix, the four-quest chain as a
    chain, the interpolation between permutation steps and proper time, the survey paragraphs, and the
    clause-by-clause application of the hierarchy law to the unit relation.
-7. **The date and the byline.** 4 December 2026; "Independent Researcher", as the manuscript has it.
-8. **The card's wording on the site.** Every other paper's card opens "the paper as the author wrote
-   it". This text is an edition prepared from the author's manuscript, so its card opens "the paper as
-   seated" and says nothing about who wrote which sentence (`RESEARCH_PAPERS` in `tools/webindex.py`,
-   key `lead`). Once the author adopts the edition as his text, deleting that key restores the usual
-   wording at the next build.
+3. **The date and the byline.** 4 December 2026; "Independent Researcher", as the manuscript has it.
+4. **The readout completion's three choices** (item 4 above), and whether the section should carry the
+   completion at all or return to the hypothesis as stated.
+5. **The exclusion curve at 88 μm.** §9.3 says the vacuum-scale version survives only for α² below the
+   published curve at that range and does not read the value off the figure. Reading it would turn
+   "below 1" into a number.

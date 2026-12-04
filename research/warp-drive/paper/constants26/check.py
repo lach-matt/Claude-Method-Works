@@ -64,6 +64,14 @@ DATA = {
     "GM_earth": 3.986004418e14, "R_earth": 6.371e6, "g0": 9.80665,
     "rho_air_sea": 1.225, "rho_air_400km": 3.0e-12, "rho_lead": 11340.0, "rho_nuclear": 2.3e17,
     "eps_redshift": 2.48e-5,  # Delva et al. 2018: alpha = (0.19 +- 2.48) e-5
+    # the completion of the readout hypothesis (section 9.2-9.3): published limits on a Yukawa term
+    "lee_range": 38.6e-6,      # Lee et al. 2020: gravitational strength excluded at 95% for ranges above 38.6 um
+    "kapner_range": 56e-6,     # Kapner et al. 2007: the same, above 56 um
+    "rho_d_keV_cm3": 3.8,      # the dark-energy density those two papers quote; their length scale is 85 um
+    "llr_domega": 1.6e-11,     # Adelberger, Heckel, Nelson 2003: anomalous lunar precession, 95%
+    "moon_a": 3.844e8,         # mean radius of the Moon's orbit, m
+    "cassini": (2.1e-5, 2.3e-5),  # Bertotti, Iess, Tortora 2003: gamma - 1 and its standard deviation
+    "H0_err": 0.54, "Omega_L_err": 0.0073, "eV_J": 1.602176634e-19,
 }
 DATA["v"] = (math.sqrt(2) * DATA["G_F"]) ** -0.5 * GEV
 
@@ -296,6 +304,15 @@ def lambda_lpl2():
     return lam, lam * d["l_Pl"] ** 2
 
 
+# The lightest neutrino mass is not measured.  Slots 4.2, 4.4 and 4.6 hold a benchmark: normal
+# ordering with a lightest mass of 1 meV, the author's decision of 2026-12-04 (sum 59.99 meV, under
+# both cited cosmological bounds).  The manuscript's benchmark was 10 meV (sum 74.46 meV, over the
+# tighter bound); it is kept as a named case, and the controls that quote the manuscript's printed
+# pairing figures are evaluated at it.
+BENCHMARK_EV = 0.001
+MANUSCRIPT_EV = 0.010
+
+
 def neutrinos(ordering, lightest_eV):
     d = DATA
     if ordering == "NO":
@@ -309,7 +326,7 @@ def neutrinos(ordering, lightest_eV):
     return m1, m2, m3
 
 
-def reference_values(quarks="quarks", ordering="NO", lightest=0.010, leptons="leptons"):
+def reference_values(quarks="quarks", ordering="NO", lightest=BENCHMARK_EV, leptons="leptons"):
     """slot -> positive number.  Angles enter as the sines (CKM) and squared sines (PMNS) their
     tables print, the two phases in radians."""
     d = DATA
@@ -351,11 +368,11 @@ PINNED_TABLE = """
 3.5 1.414e-17
 3.6 3.429e-19
 4.1 4.185e-23
-4.2 8.191e-31
+4.2 8.191e-32
 4.3 8.654e-21
-4.4 1.087e-30
+4.4 7.187e-31
 4.5 1.455e-19
-4.6 4.193e-30
+4.6 4.113e-30
 """
 
 
@@ -381,8 +398,8 @@ def part_values():
     check("v = (sqrt(2) G_F)^(-1/2) = 246.22 GeV", round(d["v"] / GEV, 2), 246.22)
     vv = reference_values()
     near1 = [vv[x] for x in X if x[0] == 1 and x[1] <= 3 or x[0] == 2 and x[1] >= 3]
-    check("the masses run over 13 decades, lightest neutrino to vacuum value; couplings, mixing parameters and phases lie within 3 decades of 1",
-          (round(math.log10(vv[(2, 2)] / vv[(4, 2)])), len(near1), max(abs(math.log10(y)) for y in near1) < 3), (13, 11, True))
+    check("the masses run over 14 decades, lightest neutrino to vacuum value; couplings, mixing parameters and phases lie within 3 decades of 1",
+          (round(math.log10(vv[(2, 2)] / vv[(4, 2)])), len(near1), max(abs(math.log10(y)) for y in near1) < 3), (14, 11, True))
     check("top Yukawa sqrt(2) m_t / v = 0.991", sig(yt, 3), 0.991)
     check("decades from Lambda l^2 up to v/m_Pl: 105; up to (v/m_Pl)^2: 88", (round(math.log10(d["v"] / d["m_Pl"]) - math.log10(g11)), round(2 * math.log10(d["v"] / d["m_Pl"]) - math.log10(g11))), (105, 88))
     span = math.log10(max(v.values()) / min(v.values()))
@@ -449,7 +466,7 @@ def part_running():
 ISO = (1, 0, 3, 2, 5, 4)  # the weak-isospin pairing: u-nu1, d-e, c-nu2, s-mu, t-nu3, b-tau
 
 
-def pairing(quarks="quarks", ordering="NO", lightest=0.010, leptons="leptons"):
+def pairing(quarks="quarks", ordering="NO", lightest=BENCHMARK_EV, leptons="leptons"):
     v = reference_values(quarks, ordering, lightest, leptons)
     Q = [v[(3, j)] for j in range(1, 7)]
     Lp = [v[(4, j)] for j in range(1, 7)]
@@ -466,24 +483,25 @@ def pairing(quarks="quarks", ordering="NO", lightest=0.010, leptons="leptons"):
 def part_pairing():
     X720 = "EXHAUSTIVE (720 bijections)"
     p = pairing()
-    check("slot-pairing log10 ratios (e/u, nu1/d, mu/c, nu2/s, tau/t, nu3/b), reference scales", [round(x, 2) for x in p["logs"]], [-0.63, -8.67, -1.08, -9.85, -1.99, -10.91])
-    check("population variance of those six: 18.98", round(p["var"], 2), 18.98)
-    check("135 of the 720 bijections have a smaller variance: the 18.8th percentile", (p["below"], round(100 * p["below"] / 720, 1)), (135, 18.8), status=X720)
-    check("over the 720: mean 26.04, minimum 10.57, maximum 41.35", [round(p[k], 2) for k in ("mean", "min", "max")], [26.04, 10.57, 41.35], status=X720)
+    check("slot-pairing log10 ratios (e/u, nu1/d, mu/c, nu2/s, tau/t, nu3/b), reference scales", [round(x, 2) for x in p["logs"]], [-0.63, -9.67, -1.08, -10.02, -1.99, -10.92])
+    check("population variance of those six: 20.43", round(p["var"], 2), 20.43)
+    check("129 of the 720 bijections have a smaller variance: the 17.9th percentile", (p["below"], round(100 * p["below"] / 720, 1)), (129, 17.9), status=X720)
+    check("over the 720: mean 28.13, minimum 11.84, maximum 44.42", [round(p[k], 2) for k in ("mean", "min", "max")], [28.13, 11.84, 44.42], status=X720)
     ch, nu = [p["logs"][i] for i in (0, 2, 4)], [p["logs"][i] for i in (1, 3, 5)]
     gap = statistics.mean(ch) - statistics.mean(nu)
-    check("the three charged-lepton ratios average -1.23 and the three neutrino ratios -9.81: a gap of 8.58 decades",
-          [round(x, 2) for x in (statistics.mean(ch), statistics.mean(nu), gap)], [-1.23, -9.81, 8.58])
-    check("of the variance 18.98 the gap carries (gap / 2)^2 = 18.40 and the spread within the two groups 0.58",
-          [round(x, 2) for x in ((gap / 2) ** 2, (statistics.pvariance(ch) + statistics.pvariance(nu)) / 2)], [18.40, 0.58])
+    check("the three charged-lepton ratios average -1.23 and the three neutrino ratios -10.21: a gap of 8.975 decades",
+          [round(statistics.mean(ch), 2), round(statistics.mean(nu), 2), round(gap, 3)], [-1.23, -10.21, 8.975])
+    check("of the variance 20.43 the gap carries (gap / 2)^2 = 20.14 and the spread within the two groups 0.30; the two sum to the variance exactly",
+          ([round(x, 2) for x in ((gap / 2) ** 2, (statistics.pvariance(ch) + statistics.pvariance(nu)) / 2)],
+           abs((gap / 2) ** 2 + (statistics.pvariance(ch) + statistics.pvariance(nu)) / 2 - p["var"]) < 1e-12), ([20.14, 0.30], True))
     z = pairing("quarks_MZ", leptons="leptons_MZ")
-    check("the same with the nine charged-fermion masses at the common scale 91.1876 GeV: logs", [round(x, 2) for x in z["logs"]], [-0.41, -8.43, -0.78, -9.60, -1.99, -10.74])
-    check("common scale: variance 18.87, 132 of 720 below, mean of the 720 26.21", (round(z["var"], 2), z["below"], round(z["mean"], 2)), (18.87, 132, 26.21), status=X720)
-    check("the weak-isospin pairing (nu1/u, e/d, nu2/c, mu/s, nu3/t, tau/b) has variance 27.54: 402 of 720 below", (round(p["iso_var"], 2), p["iso_below"]), (27.54, 402), status=X720)
-    sens = [(o, l, round(q["var"], 2), q["below"]) for o, l in (("NO", 0.001), ("NO", 0.030), ("IO", 0.001), ("IO", 0.030)) for q in [pairing("quarks", o, l)]]
-    check("sensitivity to the unmeasured lightest neutrino mass: 1 and 30 meV, both orderings",
-          sens, [("NO", 0.001, 20.43, 129), ("NO", 0.030, 17.87, 138), ("IO", 0.001, 21.10, 164), ("IO", 0.030, 17.80, 150)], status=X720)
-    check("in every one of those cases between 129 and 164 of the 720 lie below: never the minimum", (min(s[3] for s in sens + [("", 0, 0, p["below"])]), max(s[3] for s in sens + [("", 0, 0, p["below"])])), (129, 164), status=X720)
+    check("the same with the nine charged-fermion masses at the common scale 91.1876 GeV: logs", [round(x, 2) for x in z["logs"]], [-0.41, -9.43, -0.78, -9.78, -1.99, -10.75])
+    check("common scale: variance 20.31, 129 of 720 below, mean of the 720 28.29; the variance moves by 0.12", (round(z["var"], 2), z["below"], round(z["mean"], 2), round(p["var"] - z["var"], 2)), (20.31, 129, 28.29, 0.12), status=X720)
+    check("the weak-isospin pairing (nu1/u, e/d, nu2/c, mu/s, nu3/t, tau/b) has variance 28.95: 375 of 720 below", (round(p["iso_var"], 2), p["iso_below"]), (28.95, 375), status=X720)
+    sens = [(o, l, round(q["var"], 2), q["below"]) for o, l in (("NO", 0.010), ("NO", 0.030), ("IO", 0.001), ("IO", 0.030)) for q in [pairing("quarks", o, l)]]
+    check("sensitivity to the unmeasured lightest neutrino mass: 10 and 30 meV in the normal ordering, 1 and 30 meV in the inverted",
+          sens, [("NO", 0.010, 18.98, 135), ("NO", 0.030, 17.87, 138), ("IO", 0.001, 21.10, 164), ("IO", 0.030, 17.80, 150)], status=X720)
+    check("in every one of the five cases, the benchmark among them, between 129 and 164 of the 720 lie below: never the minimum, never the lowest tenth", (min(s[3] for s in sens + [("", 0, 0, p["below"])]), max(s[3] for s in sens + [("", 0, 0, p["below"])])), (129, 164), status=X720)
     return p
 
 
@@ -492,7 +510,7 @@ def part_control():
     v = reference_values()
     steps = {x: abs(math.log10(v[S(x)] / v[x])) for x in X}
     obs = statistics.mean(steps.values())
-    check("mean |log10 step ratio| over the 26 slots under S: 12.65", round(obs, 2), 12.65)
+    check("mean |log10 step ratio| over the 26 slots under S: 12.74", round(obs, 2), 12.74)
     rng = random.Random(2026)
     draws = []
     for _ in range(20000):
@@ -501,18 +519,18 @@ def part_control():
     mu, sd = statistics.mean(draws), statistics.pstdev(draws)
     check("control: 20,000 assignments log-uniform on [1e-35, 1] give 10.76 +- 1.69", (round(mu, 2), round(sd, 2)), (10.76, 1.69), status="SAMPLED (20000, seed 2026)")
     check("exact mean of the control: 24 moving slots of 26, each E|U - U'| = 35/3: (24/26)(35/3) = 10.77", round(float(Fr(24, 26) * Fr(35, 3)), 2), 10.77, status="PROVED")
-    check("the observed mean sits 1.12 control standard deviations above the control mean", round((obs - mu) / sd, 2), 1.12, status="SAMPLED (20000, seed 2026)")
+    check("the observed mean sits 1.18 control standard deviations above the control mean", round((obs - mu) / sd, 2), 1.18, status="SAMPLED (20000, seed 2026)")
     big = sorted(((m, x) for x, m in steps.items()), reverse=True)[:2]
-    check("two steps carry 243 of the 329 decades: the step into Lambda l^2 and the step out of it",
-          (sorted(x for _, x in big), round(sum(m for m, _ in big)), round(obs * 26)), ([(1, 3), (1, 4)], 243, 329))
+    check("two steps carry 243 of the 331 decades: the step into Lambda l^2 and the step out of it",
+          (sorted(x for _, x in big), round(sum(m for m, _ in big)), round(obs * 26)), ([(1, 3), (1, 4)], 243, 331))
     rest = statistics.mean(m for x, m in steps.items() if x not in ((1, 3), (1, 4)))
-    check("without those two the mean over the other 24 slots is 3.59", round(rest, 2), 3.59)
+    check("without those two the mean over the other 24 slots is 3.69", round(rest, 2), 3.69)
     check("the 26 steps |log10 v(S x) / v(x)|, slot by slot, as Table 4 prints them", [round(steps[x], 2) for x in X],
           [0.15, 0.27, 121.63, 121.21, 0.0, 0.0, 0.73, 1.05, 2.49, 0.71, 0.24, 1.39, 2.24, 1.09,
-           1.69, 8.55, 0.14, 9.26, 5.53, 11.62, 3.40, 9.97, 3.21, 11.50, 2.92, 7.96])
+           1.69, 8.73, 0.14, 9.27, 5.53, 12.62, 3.40, 10.97, 3.21, 11.68, 2.92, 7.97])
     others = [v[x] for x in X if x != (1, 4)]
-    check("the 25 values other than Lambda l^2 span 31 decades; three of them exceed 1, so the control's range holds 22 of the 26",
-          (round(math.log10(max(others) / min(others))), sum(1 for y in others if y > 1), sum(1 for x in X if 1e-35 <= v[x] <= 1)), (31, 3, 22))
+    check("the 25 values other than Lambda l^2 span 32 decades; three of them exceed 1, so the control's range holds 22 of the 26",
+          (round(math.log10(max(others) / min(others))), sum(1 for y in others if y > 1), sum(1 for x in X if 1e-35 <= v[x] <= 1)), (32, 3, 22))
 
 
 # --------------------------------------------------------------------------- 8. de Sitter quantities and the meV scale
@@ -535,14 +553,25 @@ def part_neutrinos():
     meV = lambda t: [round(1e3 * x, 2) for x in t]
     no0 = neutrinos("NO", 0.0)
     check("normal ordering, m1 = 0: 0, 8.72, 50.21 meV, sum 58.93", (meV(no0), round(1e3 * sum(no0), 2)), ([0.0, 8.72, 50.21], 58.93))
-    no10 = neutrinos("NO", 0.010)
-    check("normal ordering, m1 = 10 meV: 10, 13.27, 51.20 meV, sum 74.46", (meV(no10), round(1e3 * sum(no10), 2)), ([10.0, 13.27, 51.20], 74.46))
+    no1 = neutrinos("NO", BENCHMARK_EV)
+    check("normal ordering, m1 = 1 meV, the benchmark: 1, 8.77, 50.22 meV, sum 59.99", (meV(no1), round(1e3 * sum(no1), 2)), ([1.0, 8.77, 50.22], 59.99))
+    no10 = neutrinos("NO", MANUSCRIPT_EV)
+    check("normal ordering, m1 = 10 meV, the manuscript's benchmark: 10, 13.27, 51.20 meV, sum 74.46", (meV(no10), round(1e3 * sum(no10), 2)), ([10.0, 13.27, 51.20], 74.46))
     io0 = neutrinos("IO", 0.0)
     check("inverted ordering, m3 = 0: 49.44, 50.20, 0 meV, sum 99.64", (meV(io0), round(1e3 * sum(io0), 2)), ([49.44, 50.20, 0.0], 99.64))
-    check("ratios to the Planck mass at m1 = 10 meV: 8.19e-31, 1.09e-30, 4.19e-30", [sig(x / d["m_Pl"], 3) for x in no10], [8.19e-31, 1.09e-30, 4.19e-30])
+    check("ratios to the Planck mass at m1 = 1 meV: 8.19e-32, 7.19e-31, 4.11e-30", [sig(x / d["m_Pl"], 3) for x in no1], [8.19e-32, 7.19e-31, 4.11e-30])
     check("normal ordering, sums at m1 = 1 meV and 30 meV: 60.0 and 119.7 meV", [round(1e3 * sum(neutrinos("NO", x)), 1) for x in (0.001, 0.030)], [60.0, 119.7])
-    check("so the 10 meV benchmark (74.46 meV) lies under an upper bound of 120 meV and over one of 64 meV; the 1 meV one lies under both",
-          (sum(no10) < 0.120, sum(no10) < 0.064, sum(neutrinos("NO", 0.001)) < 0.064), (True, False, True))
+    check("so the 1 meV benchmark (59.99 meV) lies under upper bounds of 120 meV and of 64 meV, 4.0 meV under the tighter; the manuscript's 10 meV (74.46 meV) lies under the first and over the second",
+          (sum(no1) < 0.120, sum(no1) < 0.064, round(1e3 * (0.064 - sum(no1)), 1), sum(no10) < 0.120, sum(no10) < 0.064), (True, True, 4.0, True, False))
+
+    def lightest_at(total, ordering="NO"):
+        lo, hi = 0.0, 0.2
+        for _ in range(100):
+            mid = (lo + hi) / 2
+            lo, hi = (mid, hi) if sum(neutrinos(ordering, mid)) < total else (lo, mid)
+        return lo
+    check("in the normal ordering the sum reaches 64 meV at a lightest mass of 4.03 meV and 120 meV at 30.1 meV",
+          (round(1e3 * lightest_at(0.064), 2), round(1e3 * lightest_at(0.120), 1)), (4.03, 30.1))
     lam, g11 = lambda_lpl2()
     rho4 = (g11 / (8 * math.pi)) ** 0.25 * d["m_Pl"]
     a, b = neutrinos("NO", rho4), neutrinos("IO", rho4)
@@ -605,6 +634,100 @@ def part_readout():
     bound = dphi / ((d["rho_air_sea"] - d["rho_air_400km"]) / rho_pl)
     check("a redshift comparison at fractional precision eps bounds |lambda_Gamma kappa_b| below 1.73e86 eps", sig(bound, 3), 1.73e86)
     check("at eps = 2.48e-5 that bound is 4.3e81", sig(bound * d["eps_redshift"], 2), 4.3e81)
+
+
+# --------------------------------------------------------------------------- 12b. the readout hypothesis completed
+def kernel(X, L, lam_G, Gc):
+    """the manuscript's kernel with a constant ratio chi: ln Phi = L X / (X + Gamma_c) + lambda_Gamma X"""
+    return L * X / (X + Gc) + lam_G * X
+
+
+def part_completion():
+    d = DATA
+    E = "PROVED (exponent vectors)"
+    RHO_PL = mul(M_PL, powr(L_PL, -3))
+    check("G rho_Pl / c^2 = 1 / l^2, so 4 pi G alpha^2 lambda^2 rho / c^2 = 4 pi alpha^2 (lambda / l)^2 rho / rho_Pl",
+          mul(mul(GN, RHO_PL), powr(C_, -2)), powr(L_PL, -2), status=E)
+    check("m_Pl c^2 t_Pl = hbar, so the rate 2 E / (pi hbar) of a density rho in one Planck four-volume is (2 / pi) rho / rho_Pl",
+          mul(mul(M_PL, powr(C_, 2)), T_PL), HB, status=E)
+    # the Yukawa weight: the radial integral of r e^(-r) is 1, so the weight over all space is 4 pi lambda^2
+    n, top = 200000, 60.0
+    h = top / n
+    radial = sum((4 if i % 2 else 2) * (i * h) * math.exp(-i * h) for i in range(1, n)) * h / 3
+    check("the integral of e^(-r/lambda) / r over all space is 4 pi lambda^2 and over a half-space 2 pi lambda^2 (radial integral 1, by Simpson's rule to nine figures)",
+          round(radial, 9), 1.0)
+    lam = 0.37
+    def yuk(r):
+        return math.exp(-r / lam) / r
+    def lap(r, e=1e-4):
+        return ((r + e) * yuk(r + e) - 2 * r * yuk(r) + (r - e) * yuk(r - e)) / (e * e) / r
+    check("e^(-r/lambda) / r solves (Laplacian - 1/lambda^2) f = 0 away from the source: three radii, to six figures",
+          [sig(lap(r) * lam * lam / yuk(r), 6) for r in (0.2, 1.0, 3.0)], [1.0, 1.0, 1.0])
+    lp = d["l_Pl"]
+    coeff = lambda rng: 4 * math.pi * (rng / lp) ** 2
+    check("4 pi (lambda / l)^2 for a range of 1 m: 4.8e70; the product lambda_Gamma kappa is -1 for alpha lambda = l / sqrt(4 pi) = 0.28 l",
+          (sig(coeff(1.0), 2), sig(1 / math.sqrt(4 * math.pi), 2)), (4.8e70, 0.28))
+    lam_, g11 = lambda_lpl2()
+    rho4_eV = (g11 / (8 * math.pi)) ** 0.25 * d["m_Pl"]
+    hbarc = d["hbar"] * d["c"] / d["eV_J"]                               # eV m
+    lam_vac = hbarc / rho4_eV
+    check("the Compton wavelength of the vacuum scale: hbar / (rho_Lambda^(1/4) c) = 88.1 micrometres; of (Lambda l^2)^(1/4) m_Pl, 39.4",
+          (sig(lam_vac * 1e6, 3), sig(hbarc / (g11 ** 0.25 * d["m_Pl"]) * 1e6, 3)), (88.1, 39.4))
+    rel = 0.25 * math.sqrt((2 * d["H0_err"] / d["H0"]) ** 2 + (d["Omega_L_err"] / d["Omega_L"]) ** 2)
+    rel_c = 0.25 * (2 * d["H0_err"] / d["H0"] + d["Omega_L_err"] / d["Omega_L"])
+    check("its uncertainty from H0 = 67.36 +- 0.54 and Omega_Lambda = 0.6847 +- 0.0073: 0.4 micrometres if the two are independent, 0.6 if fully correlated",
+          (round(lam_vac * 1e6 * rel, 1), round(lam_vac * 1e6 * rel_c, 1)), (0.4, 0.6))
+    rho_L_keV = (rho4_eV ** 4) / hbarc ** 3 * 1e-6 / 1e3                 # eV^4 / (eV m)^3 = eV / m^3 -> keV / cm^3
+    check("the vacuum energy density is 3.27 keV/cm^3; at the 3.8 keV/cm^3 the experiments quote the same length is 85 micrometres, as they print",
+          (sig(rho_L_keV, 3), round((hbarc / (d["rho_d_keV_cm3"] * 1e9)) ** 0.25 * 1e6)), (3.27, 85))
+    check("a gravitational-strength field at the vacuum range is excluded: 88.1 micrometres exceeds both published limits, 56 and 38.6; the 39.4 of the other convention lies 0.8 inside the second",
+          (lam_vac > d["kapner_range"], lam_vac > d["lee_range"],
+           round(hbarc / (g11 ** 0.25 * d["m_Pl"]) * 1e6 - d["lee_range"] * 1e6, 1)), (True, True, 0.8))
+    rho_pl = d["m_Pl_kg"] / d["l_Pl"] ** 3
+    top = coeff(d["lee_range"])
+    check("at gravitational strength the largest allowed range, 38.6 micrometres, gives |lambda_Gamma kappa| = 7.2e61; at the vacuum range the coefficient is 3.7e62 alpha^2",
+          (sig(top, 2), sig(coeff(lam_vac), 2)), (7.2e61, 3.7e62))
+    R, hh = d["R_earth"], 4.0e5
+    dphi = d["GM_earth"] * (1 / R - 1 / (R + hh)) / d["c"] ** 2
+    check("the density term is then at most 1.6e-31 between vacuum and lead and 1.7e-35 in sea-level air: 20 and 24 decades below the redshift over 400 km",
+          (sig(top * d["rho_lead"] / rho_pl, 2), sig(top * d["rho_air_sea"] / rho_pl, 2),
+           round(math.log10(dphi / (top * d["rho_lead"] / rho_pl))), round(math.log10(dphi / (top * d["rho_air_sea"] / rho_pl)))), (1.6e-31, 1.7e-35, 20, 24))
+    clock = dphi / ((d["rho_air_sea"] - d["rho_air_400km"]) / rho_pl) * d["eps_redshift"]
+    check("that is 20 decades inside the 4.3e81 a clock comparison could set", round(math.log10(clock / top)), 20)
+    a_llr = d["llr_domega"] / (0.5 * 4 * math.exp(-2))
+    check("lunar laser ranging: (alpha/2)(a/lambda)^2 e^(-a/lambda) < 1.6e-11 at lambda = a/2 = 1.92e8 m bounds the strength below 5.9e-11; 4 pi alpha^2 (lambda/l)^2 < 1.05e77",
+          (sig(d["moon_a"] / 2, 3), sig(a_llr, 2), sig(a_llr * coeff(d["moon_a"] / 2), 3)), (1.92e8, 5.9e-11, 1.05e77))
+    g_c, g_s = d["cassini"]
+    x = -(g_c - 2 * g_s)                                                 # gamma - 1 = -2 a2 / (1 + a2) at two standard deviations
+    a2_cassini = x / (2 - x)
+    check("Cassini: gamma - 1 = -2 alpha^2 / (1 + alpha^2) against (2.1 +- 2.3)e-5: within two standard deviations alpha^2 < 1.25e-5",
+          sig(a2_cassini, 3), 1.25e-5)
+    surf = d["GM_earth"] / (R * d["c"] ** 2)
+    check("the Earth's surface potential over c^2 is 6.96e-10, so a long-range field shifts the fourteen mass ratios there by less than 8.7e-15",
+          (sig(surf, 3), sig(a2_cassini * surf, 2)), (6.96e-10, 8.7e-15))
+    # the ratio chi with the quantum rate at its bound
+    k_max = 2 / math.pi
+    chi = lambda xx, kappa, floor: k_max * xx / (floor + kappa * xx)
+    xs = [d["rho_air_400km"] / rho_pl, d["rho_air_sea"] / rho_pl, d["rho_lead"] / rho_pl]
+    floor = k_max * g11 / (8 * math.pi)
+    check("with Gamma_q at the Margolus-Levitin rate and Gamma = floor + kappa rho / rho_Pl, chi = 2 / (pi kappa) to twelve figures at every density from orbit to lead (kappa = 0.3, floor 7.2e-124)",
+          ([sig(chi(xx, 0.3, floor), 12) for xx in xs], sig(floor, 2)), ([sig(k_max / 0.3, 12)] * 3, 7.2e-124))
+    check("chi >= 1 requires kappa <= 2 / pi = 0.637; the manuscript's benchmark kappa = 1 gives chi = 0.637, below 1",
+          (sig(k_max, 3), sig(chi(xs[1], 1.0, floor), 3), chi(xs[1], 1.0, floor) >= 1), (0.637, 0.637, False))
+    # the kernel's slope: an exact instance of F'(X) = L Gamma_c / (X + Gamma_c)^2 + lambda_Gamma
+    L, lG, Gc, X0, hstep = Fr(-3, 7), Fr(-5, 11), Fr(1, 1000), Fr(1, 250), Fr(1, 10 ** 6)
+    quot = (kernel(X0 + hstep, L, lG, Gc) - kernel(X0 - hstep, L, lG, Gc)) / (2 * hstep)
+    check("the kernel's symmetric difference quotient is lambda_Gamma + L Gamma_c / ((X + Gamma_c)^2 - h^2) exactly, so its slope is lambda_Gamma + L Gamma_c / (X + Gamma_c)^2",
+          quot, lG + L * Gc / ((X0 + Gc) ** 2 - hstep ** 2), status="PROVED")
+    slope = lambda X: lG + L * Gc / (X + Gc) ** 2
+    check("far below the crossover the slope is lambda_Gamma + L / Gamma_c and far above it lambda_Gamma + L Gamma_c / X^2: both limits to six figures",
+          (sig(float(slope(Gc / 10 ** 9) / (lG + L / Gc)), 6), sig(float((slope(Gc * 10 ** 9) - lG) / (L * Gc / (Gc * 10 ** 9) ** 2)), 6)), (1.0, 1.0))
+    x_c = g11 / (8 * math.pi)
+    rng = lambda xx: lp * math.sqrt(x_c / (4 * math.pi)) / (xx + x_c)     # 4 pi (lambda / l)^2 = x_c / (x + x_c)^2
+    check("for |L| = 1 and the crossover at the vacuum density (kappa cancels), the logarithmic term gives a field of gravitational strength a range of 0.65 m in sea-level air, 70 micrometres in lead and 2.6e11 m at 400 km",
+          (sig(rng(xs[1]), 2), sig(rng(xs[2]) * 1e6, 2), sig(rng(xs[0]), 2)), (0.65, 70.0, 2.6e11))
+    check("with the crossover at the vacuum density, 1.13e-123 Planck densities, the thinnest medium of any experiment (5.8e-109, the air at 400 km) lies 15 decades above it and the slope of the logarithmic term there is down by 3.8e-30",
+          (sig(x_c, 3), round(math.log10(xs[0] / x_c)), sig((x_c / xs[0]) ** 2, 2)), (1.13e-123, 15, 3.8e-30))
 
 
 # --------------------------------------------------------------------------- 13. the closure languages on the index
@@ -702,6 +825,9 @@ def negative_controls():
     v = reference_values()
     p = pairing()
     z = pairing("quarks_MZ", leptons="leptons_MZ")
+    pm = pairing(lightest=MANUSCRIPT_EV)                                    # the manuscript's own benchmark, 10 meV
+    zm = pairing("quarks_MZ", lightest=MANUSCRIPT_EV, leptons="leptons_MZ")
+    step_mean = statistics.mean(abs(math.log10(v[S(x)] / v[x])) for x in X)
     lam, g11 = lambda_lpl2()
     gY, g1, g2, g3 = gauge_couplings()
     cl, _ = hlaw.closures(frozenset(X))
@@ -726,17 +852,29 @@ def negative_controls():
         ("the cited g_Y and g_2 combine to the five-flavour 1/alpha = 127.9", sig(4 * math.pi / cited_e2, 4) == 127.9),
         ("the top Yukawa is 0.995", sig(math.sqrt(2) * d["quarks"]["t"] / d["v"], 3) == 0.995),
         ("the three gauge couplings meet at one scale at one loop (crossings within a factor 2)", max(cr) / min(cr) < 2),
-        ("the s-nu2 log ratio is -10.03", round(p["logs"][3], 2) == -10.03),
-        ("the slot-pairing variance is 19.27", round(p["var"], 2) == 19.27),
+        ("at the manuscript's 10 meV benchmark the s-nu2 log ratio is -10.03", round(pm["logs"][3], 2) == -10.03),
+        ("at the manuscript's 10 meV benchmark the slot-pairing variance is 19.27", round(pm["var"], 2) == 19.27),
         ("the slot pairing has the least variance of the 720", p["below"] == 0),
         ("the slot pairing lies in the lowest tenth of the 720", p["below"] < 72),
-        ("the common-scale population variance is 22.72", round(z["var"], 2) == 22.72),
+        ("at the manuscript's 10 meV benchmark the common-scale population variance is 22.72", round(zm["var"], 2) == 22.72),
+        ("the manuscript's 10 meV benchmark gives a sum under the 64 meV bound", sum(neutrinos("NO", MANUSCRIPT_EV)) < 0.064),
+        ("lowering the benchmark from 10 meV to 1 meV leaves the slot pairing's rank and the mean step where they were (135 below, 12.65)", (p["below"], round(step_mean, 2)) == (135, 12.65)),
         ("moving to a common scale raises the variance by more than 1", z["var"] - p["var"] > 1),
         ("the inverted-ordering minimal masses are 47.98 and 48.76 meV", [round(1e3 * x, 2) for x in io_double] == [round(1e3 * io0[0], 2), round(1e3 * io0[1], 2)]),
         ("a lightest neutrino mass at rho_Lambda^(1/4) is excluded for inverted ordering by the splittings", not all(x > 0 for x in neutrinos("IO", (g11 / (8 * math.pi)) ** 0.25 * d["m_Pl"]))),
         ("the Festina Lente right-hand side is (2 / 8 pi) e^2 Lambda l^2 / 3", abs((2 / (8 * math.pi)) * (4 * math.pi / d["alpha_inv_0"]) * g11 / 3 / (g11 / d["alpha_inv_0"]) - 1) < 1e-9),
         ("the Festina Lente margin for the electron is 35 decades or more", math.log10((d["leptons"]["e"] / d["m_Pl"]) ** 4 / (g11 / d["alpha_inv_0"])) >= 35),
         ("g h / c^2 equals the potential difference over 400 km to three figures", sig(d["g0"] * 4e5 / d["c"] ** 2, 3) == sig(d["GM_earth"] * (1 / d["R_earth"] - 1 / (d["R_earth"] + 4e5)) / d["c"] ** 2, 3)),
+        ("G rho_Pl / c^2 is one inverse Planck length", mul(mul(GN, mul(M_PL, powr(L_PL, -3))), powr(C_, -2)) == powr(L_PL, -1)),
+        ("the Margolus-Levitin rate of a density rho in a Planck four-volume is rho / rho_Pl, so kappa = 1 respects Gamma_b <= Gamma_q", 2 / math.pi >= 1),
+        ("a gravitational-strength field at the vacuum range, 88.1 micrometres, lies inside the published 38.6 micrometre limit",
+         d["hbar"] * d["c"] / d["eV_J"] / ((g11 / (8 * math.pi)) ** 0.25 * d["m_Pl"]) <= d["lee_range"]),
+        ("the uniform-medium coefficient 4 pi (lambda / l)^2 is of order 1 at a range of one metre", 4 * math.pi * (1.0 / d["l_Pl"]) ** 2 < 1e3),
+        ("the lunar-ranging limit at half the Moon's orbit allows a strength of 1e-9", 1e-9 < d["llr_domega"] / (2 * math.exp(-2))),
+        ("the Cassini result allows alpha^2 = 1e-4 within two standard deviations", 2e-4 / (1 + 1e-4) <= -(d["cassini"][0] - 2 * d["cassini"][1])),
+        ("the kernel's slope does not depend on the ambient rate: equal a decade below and a decade above the crossover",
+         kernel(Fr(1, 10 ** 4) + Fr(1, 10 ** 9), Fr(-1), Fr(-1), Fr(1, 1000)) - kernel(Fr(1, 10 ** 4), Fr(-1), Fr(-1), Fr(1, 1000))
+         == kernel(Fr(1, 100) + Fr(1, 10 ** 9), Fr(-1), Fr(-1), Fr(1, 1000)) - kernel(Fr(1, 100), Fr(-1), Fr(-1), Fr(1, 1000))),
         ("the 2-3 projection of the witness closure is {00, 11}", {(x[1], x[2]) for x in J} == {(0, 0), (1, 1)}),
         ("the join-closure of X_4 is X_4 with (1,1,1,1) added", join_closure(X4) == X4 | {(1, 1, 1, 1)}),
         ("geometry in order is one of the seven lawful containments", ("geometry", "order") in hlaw.LAWFUL),
@@ -794,6 +932,7 @@ def main(argv):
     part_jarlskog()
     part_swampland()
     part_readout()
+    part_completion()
     part_closure()
     bad = 0
     if "--selftest" in argv:
