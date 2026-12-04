@@ -546,6 +546,11 @@ dialog.dlg-wide { width: min(1080px, calc(100vw - 24px)); }
 .paper ul, .paper ol { padding-left: 22px; margin: 0 0 12px; }
 .paper li { margin: 3px 0; }
 .paper table { font-family: var(--font-sans); font-size: 12.5px; }
+/* a paper's table of sentences: the generator marks a column of prose, heading and cells, and it wraps at a
+   measure that stays readable in a narrow frame, where the table scrolls in its .tbl-wrap; a column of
+   figures or labels stays on one line */
+.paper table.t th.wrap { white-space: normal; }
+.paper table.t td.wrap { min-width: 15ch; line-height: 1.45; }
 .paper hr { border: 0; border-top: 1px solid var(--line); margin: 18px 0; }
 .paper a { color: var(--accent); }
 .fig-missing { color: var(--muted); font-style: italic; }

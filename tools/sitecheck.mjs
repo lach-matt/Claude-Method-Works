@@ -35,7 +35,8 @@ const ELSEWHERE = 'https://elsewhere.example/';
 const RAW = 'https://raw.githubusercontent.com/lach-matt/Claude-Method-Works/';
 // the files held against GitHub's copy before a commit's bytes are served
 const KEY_FILES = ['index.html', 'script.js', 'style.css', 'data/index.js', 'data/papers.js',
-  'data/papers/everything-is-relative/EVERYTHING-IS-RELATIVE.pdf', 'data/papers/constants/HIERARCHY-OF-THE-26-CONSTANTS.pdf'];
+  'data/papers/everything-is-relative/EVERYTHING-IS-RELATIVE.pdf', 'data/papers/constants/HIERARCHY-OF-THE-26-CONSTANTS.pdf',
+  'data/papers/pirm/THE-POSITIVITY-INVARIANT-RELATIONAL-MANIFOLD.pdf'];
 const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'application/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8',
   '.pdf': 'application/pdf', '.png': 'image/png', '.jpg': 'image/jpeg', '.svg': 'image/svg+xml', '.tsv': 'text/tab-separated-values; charset=utf-8',
   '.json': 'application/json', '.txt': 'text/plain; charset=utf-8' };
@@ -77,7 +78,7 @@ for (const vp of [DESK, PHONE]) scenario('papers', `the Papers dialog and Everyt
   await p.click('#btn-papers'); await W(p, 2500);
   const cards = await p.$$eval('.paper-card h3', (hs) => hs.map((h) => h.textContent));
   const held = await p.evaluate(() => (window.__mi.papers || []).filter((x) => x.held).length);
-  ok('every held paper has a card, Everything Is Relative the fifteenth and the twenty-six constants paper last', cards.length === held && held >= 16 && cards[14] === 'Everything Is Relative' && /^Dynamical and Law-Deduced Hierarchy of the 26 Dimensionless Fundamental Constants/.test(cards[cards.length - 1]), { cards: cards.length, held, fifteenth: cards[14], last: cards[cards.length - 1] });
+  ok('every held paper has a card, Everything Is Relative the fifteenth, the twenty-six constants paper the sixteenth and the positive-geometry index paper last', cards.length === held && held >= 17 && cards[14] === 'Everything Is Relative' && /^Dynamical and Law-Deduced Hierarchy of the 26 Dimensionless Fundamental Constants/.test(cards[15]) && /^The Positivity-Invariant Relational Manifold \(PIRM\)/.test(cards[cards.length - 1]), { cards: cards.length, held, fifteenth: cards[14], sixteenth: cards[15], last: cards[cards.length - 1] });
   await p.click('button[data-paper="everything-is-relative"]'); await W(p, 1500);
   const r = await p.evaluate(async () => {
     const a = document.querySelector('#paper-article'), pp = window.__mi.papers.find((x) => x.slug === 'everything-is-relative');
@@ -133,6 +134,46 @@ for (const vp of [DESK, PHONE]) scenario('papers', `the twenty-six constants pap
   await p.goto(B + '#paper=tower'); await W(p, 2500);
   const g = await fits();
   ok('so does the tower paper\'s, whose tables set the width before', /^The Tower/.test(g.h1) && g.body[0] <= g.body[1] + 1 && g.article <= g.edge && g.tables > 0, g);
+});
+// the seventeenth paper: a house-format text whose subscripts are written with an underscore where no glyph
+// exists (G_N, X_d), which the renderer must print as written and never as emphasis; seven tables, one numbered
+// list, three figures of its own, and a PDF the page calls released only where the data records a released copy
+for (const vp of [DESK, PHONE]) scenario('papers', `the positive-geometry index paper at ${vp.width} px`, async ({ open, ok, W }) => {
+  const p = await open(vp); await p.goto(B + '#paper=pirm'); await W(p, 3000);
+  const r = await p.evaluate(async () => {
+    const a = document.querySelector('#paper-article'), pp = window.__mi.papers.find((x) => x.slug === 'pirm');
+    const pdf = [...document.querySelectorAll('.paper-toc a')].find((x) => x.textContent === 'PDF');
+    const size = async (u) => fetch(u).then(async (x) => [x.status, (await x.arrayBuffer()).byteLength]);
+    const hrefs = new Set([...a.querySelectorAll('a[href]')].map((x) => x.getAttribute('href')));
+    return { hash: location.hash, h1: a.querySelector('h1') && a.querySelector('h1').textContent, by: a.querySelectorAll('p')[1].textContent,
+      toc: document.querySelectorAll('.paper-toc a[data-h]').length, heads: pp.headings.filter((h) => h.level >= 2 && h.level <= 3).length,
+      figs: await Promise.all([...a.querySelectorAll('img')].map((i) => size(i.getAttribute('src')))), figBytes: pp.figures.map((f) => f.bytes),
+      tables: a.querySelectorAll('table').length, lists: [...a.querySelectorAll('ol')].map((o) => o.children.length),
+      pdf: pdf ? await size(pdf.getAttribute('href')) : null, pdfBytes: pp.pdf && pp.pdf.bytes,
+      witness: /matches the released copy/.test(document.querySelector('.paper-toc').textContent), recorded: !!(pp.pdf && pp.pdf.witness && pp.pdf.witness.match),
+      unlinked: [...pp.arxiv.map((i) => 'https://arxiv.org/abs/' + i), ...pp.doi.map((i) => 'https://doi.org/' + i)].filter((u) => !hrefs.has(u)), arxiv: pp.arxiv.length,
+      escapes: (a.textContent.match(/\\[_|[\]*]/g) || []).length,
+      under: ['G_N', '1/X_d', 'w_T'].filter((t) => !a.textContent.includes(t)), slanted: [...a.querySelectorAll('i, em')].filter((x) => x.textContent.includes('_')).length,
+      ledger: (() => { const t = a.querySelectorAll('table')[5], w = t.querySelector('td.wrap'), l = t.querySelector('td:not(.wrap)'), cs = getComputedStyle(w);
+        return { prose: t.querySelectorAll('td.wrap').length, heads: t.querySelectorAll('th.wrap').length, wraps: cs.whiteSpace, label: getComputedStyle(l).whiteSpace,
+          lines: Math.round(w.getBoundingClientRect().height / parseFloat(cs.lineHeight)), frame: [t.parentElement.clientWidth, t.parentElement.scrollWidth] }; })(),
+      hscroll: document.documentElement.scrollWidth > document.documentElement.clientWidth };
+  });
+  const f = await p.evaluate(() => { const b = document.querySelector('#papers-body'), a = document.querySelector('#paper-article'), t = [...a.querySelectorAll('.tbl-wrap')];
+    return { body: [b.scrollWidth, b.clientWidth], article: Math.round(a.getBoundingClientRect().right), edge: Math.round(b.getBoundingClientRect().right),
+      tables: t.length, scrolling: t.filter((w) => w.scrollWidth > w.clientWidth + 1).length }; });
+  ok('it opens at its own address under the author\'s title, with its byline', r.hash === '#paper=pirm' && r.h1 === 'The Positivity-Invariant Relational Manifold (PIRM): A Structural Index and Consistency Ledger Across Positive Geometries, Dual-Basis Bookkeeping, and Multi-Language Closures' && r.by === 'Matthew Lach · Independent Researcher · 4 December 2026', { hash: r.hash, h1: r.h1, by: r.by });
+  ok('the contents carry every section heading', r.toc === r.heads && r.toc > 0, { toc: r.toc, heads: r.heads });
+  ok('its three figures are served whole, each at the size the paper records', r.figs.length === 3 && r.figs.every((f, k) => f[0] === 200 && f[1] === r.figBytes[k]), { figs: r.figs, figBytes: r.figBytes });
+  ok('its seven tables are drawn, and its six results are one list numbered through', r.tables === 7 && JSON.stringify(r.lists) === '[6]', { tables: r.tables, lists: r.lists });
+  ok('the PDF is served whole, and the page says it matches a released copy exactly where the data records one', r.pdf && r.pdf[0] === 200 && r.pdf[1] === r.pdfBytes && r.witness === r.recorded, { pdf: r.pdf, pdfBytes: r.pdfBytes, witness: r.witness, recorded: r.recorded });
+  ok('every arXiv identifier the paper cites is linked, and no backslash escape survives', r.arxiv === 19 && r.unlinked.length === 0 && r.escapes === 0, { arxiv: r.arxiv, unlinked: r.unlinked, escapes: r.escapes });
+  ok('a subscript written with an underscore is printed as written and never as emphasis', r.under.length === 0 && r.slanted === 0, { missing: r.under, slanted: r.slanted });
+  // a table of sentences: every cell of a paper's table was once set on one line, and this ledger was eight lines 4,143 px wide
+  ok('its ledger reads as a table of sentences: four columns of prose wrap under headings that wrap, the labels stay on one line, and at desktop width the table is no wider than its frame',
+    r.ledger.prose === 32 && r.ledger.heads === 4 && r.ledger.wraps === 'normal' && r.ledger.label === 'nowrap' && r.ledger.lines > 1 && (vp.width <= 720 || r.ledger.frame[1] <= r.ledger.frame[0] + 1), r.ledger);
+  ok('no horizontal scroll', !r.hscroll, r.hscroll);
+  ok('its text fits the dialog, and a table wider than the text scrolls in its own frame', f.body[0] <= f.body[1] + 1 && f.article <= f.edge && f.tables === 7 && (vp.width > 720 || f.scrolling > 0), f);
 });
 scenario('papers', 'what the renderer must get right in the papers', async ({ open, ok, W }) => {
   const p = await open(DESK); await p.goto(B + '#paper=everything-is-relative'); await W(p, 3000);

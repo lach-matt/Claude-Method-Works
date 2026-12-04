@@ -7,7 +7,7 @@ researchers and students as a research tool, not a brochure.
 
 ```sh
 python3 tools/webindex.py             # write public/data/ from the instruments
-python3 tools/webindex.py --selftest  # 388 fixtures, nothing written (about nine minutes)
+python3 tools/webindex.py --selftest  # 400 fixtures, nothing written (about nine minutes)
 python3 tools/webindex.py --verify    # public/data/ against its own manifest and the sources
 cd public && python3 -m http.server   # then open http://localhost:8000/ — or open public/index.html directly
 ```
@@ -1144,7 +1144,7 @@ the image handler resolves each against the paper's own directory, copies it to
 research-tree papers had every image replaced by a placeholder, and that branch of the handler
 still does so for a paper without `own_figures`. The PDF beside each, in `papers/method/pdf/`, is the
 review render and is offered as a download with its md5. The card's note names the papers directory
-as the origin (`origin`). The selftest asserts the sixteen in order, that every one of the ten
+as the origin (`origin`). The selftest asserts the seventeen in order, that every one of the ten
 carries every figure it cites and its PDF, and that the guard measures zero book citations in each;
 the guard's name map (`PUBLIC_NAMES`) carries each paper's path so that the path the site prints
 resolves to the paper's short name and not to a file name.
@@ -1220,6 +1220,43 @@ carries its path (`constants26/PAPER.md`), every house-format paper's file being
 selftest pins its source, commit, title, byline, the three figures against `FIGURES.tsv`, 14 tables,
 three numbered lists (14, 5, 5), the PDF's md5 and bytes and its witness, that the witness is the
 newer of the two releases, 36 arXiv and 5 DOI identifiers, and every heading.
+
+**The positive-geometry index paper is the seventeenth** (`RESEARCH_PAPERS`:
+`research/warp-drive/paper/pirm/PAPER.md`, slug `pirm`), seated 2026-12-04: the author's manuscript
+of 3 December 2026, *The Positivity-Invariant Relational Manifold (PIRM)*, read adversarially and
+repaired in the same house format — its directory carries the text, the check (`check.py`, 81
+obligations and 31 negative controls, importing the law's instrument and the constants paper's check
+by path), three figures with their record, the source map and the audit. The manuscript is an index
+of eight families of positive geometry set beside the constants index and the hierarchy law, with
+four checks it states and does not apply; the paper gives each check a definition a computation can
+decide, runs it on the smallest member of every family, and grades each of the sixteen pairings the
+index proposes. It is read from this checkout (`from_repo`) with its own figures (`own_figures`),
+each md5 measured at build and equal to its row of `FIGURES.tsv`; the title is the manuscript's own;
+`PUBLIC_NAMES` carries its path (`pirm/PAPER.md`). Its PDF,
+`research/warp-drive/paper/pdf/THE-POSITIVITY-INVARIANT-RELATIONAL-MANIFOLD.pdf`, 22 pages, is the
+render of that text. **No copy of it is released**: the Prints & Proofs folder holds none, the mirror
+has no row of that name, and the plate carries no `pdf.witness`, so the reader offers the PDF and
+does not print "matches the released copy". A release is the author's to approve. The selftest pins
+its source, commit, title, byline, the three figures against `FIGURES.tsv`, 7 tables, one numbered
+list of six, the PDF's md5 and bytes and that no witness is claimed, 19 arXiv identifiers and no
+DOI, every heading, and that a subscript written with an underscore where Unicode has no glyph
+(`G_N`, `1/X_d`) is printed as written and is inside no emphasis.
+
+**What this paper exposed in the reader, repaired for every paper.** The stylesheet sets every cell
+of a table on one line (`table.t td`: `white-space: nowrap`, the monospace face). That is right for
+the site's tables of figures and had been applied to the papers' tables of sentences too: this
+paper's ledger of eight rows was eight lines 4,143 px wide in a frame of 648, and the tower paper's
+verification record 5,347 px. `md_to_html` now marks a column as prose when any cell of its body,
+read as text, is longer than `PROSE_CELL` = 40 characters, and gives its heading and its cells the
+site's existing class for a cell that wraps (`wrap`); `style.css` lets a marked heading wrap and
+gives a marked cell a least measure of 15ch inside a paper, so that in a narrow frame the table
+scrolls in its `.tbl-wrap` instead of breaking at every word. A column of figures or labels is set as
+before. Measured over the sixteen papers already on the shelf: 1,734 cells and headings are marked,
+in fifteen papers (the Löwdin paper has no table), and with the class removed the render of each of
+the sixteen is byte for byte what it was. In the click-through's browser every table of this paper
+now fits its frame at 1400 px, and the tower paper's record does. The selftest carries four fixtures
+for the rule and pins this paper's ledger and the tower paper's record; `sitecheck.mjs` checks the
+ledger where a reader meets it.
 
 **What that paper exposed in the renderer, repaired for every paper.** A numbered list written with
 a blank line between its items — a loose list, as GitHub reads it — had been rendered as one list

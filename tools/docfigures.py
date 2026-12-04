@@ -280,7 +280,7 @@ def checks():
          len(_site_index()["references"]["doi"])),
         ("docs/WEB-INDEX.md", "site references: B.1 species mapped to a compilation", 26,
          len(_site_index()["references"]["spectra_sources"]["by_species"])),
-        ("docs/WEB-INDEX.md", "site papers: released papers held", 16,
+        ("docs/WEB-INDEX.md", "site papers: released papers held", 17,
          sum(1 for x in _site_index()["papers"]["papers"] if x["held"])),
         ("docs/WEB-INDEX.md", "site papers: slots not yet held", 0,
          sum(1 for x in _site_index()["papers"]["papers"] if not x["held"])),
