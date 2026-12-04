@@ -92,8 +92,8 @@ a scenario that throws is reported as a failure and the run goes on.
   opens at its own address under the author's title with its byline, the contents carry every
   section heading, its three figures are served whole, its seven tables are drawn and its six
   results are one list numbered through, the PDF is served whole and the page says "matches the
-  released copy" exactly where the data records a released copy (it records none until the author
-  releases one), all 19 arXiv identifiers are linked, a subscript written with an underscore
+  released copy", which the data records (the author released it on 2026-12-04; before that the
+  check asked only that page and data agree), all 19 arXiv identifiers are linked, a subscript written with an underscore
   (`G_N`, `1/X_d`, `w_T`) is printed as written and sits inside no emphasis, its ledger reads as a
   table of sentences (four columns of prose wrap under headings that wrap, the labels stay on one
   line, and at desktop width the table is no wider than its frame — every cell of a paper's table had

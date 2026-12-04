@@ -166,7 +166,7 @@ for (const vp of [DESK, PHONE]) scenario('papers', `the positive-geometry index 
   ok('the contents carry every section heading', r.toc === r.heads && r.toc > 0, { toc: r.toc, heads: r.heads });
   ok('its three figures are served whole, each at the size the paper records', r.figs.length === 3 && r.figs.every((f, k) => f[0] === 200 && f[1] === r.figBytes[k]), { figs: r.figs, figBytes: r.figBytes });
   ok('its seven tables are drawn, and its six results are one list numbered through', r.tables === 7 && JSON.stringify(r.lists) === '[6]', { tables: r.tables, lists: r.lists });
-  ok('the PDF is served whole, and the page says it matches a released copy exactly where the data records one', r.pdf && r.pdf[0] === 200 && r.pdf[1] === r.pdfBytes && r.witness === r.recorded, { pdf: r.pdf, pdfBytes: r.pdfBytes, witness: r.witness, recorded: r.recorded });
+  ok('the PDF is served whole and matches the released copy, as the data records', r.pdf && r.pdf[0] === 200 && r.pdf[1] === r.pdfBytes && r.witness && r.recorded, { pdf: r.pdf, pdfBytes: r.pdfBytes, witness: r.witness, recorded: r.recorded });
   ok('every arXiv identifier the paper cites is linked, and no backslash escape survives', r.arxiv === 19 && r.unlinked.length === 0 && r.escapes === 0, { arxiv: r.arxiv, unlinked: r.unlinked, escapes: r.escapes });
   ok('a subscript written with an underscore is printed as written and never as emphasis', r.under.length === 0 && r.slanted === 0, { missing: r.under, slanted: r.slanted });
   // a table of sentences: every cell of a paper's table was once set on one line, and this ledger was eight lines 4,143 px wide

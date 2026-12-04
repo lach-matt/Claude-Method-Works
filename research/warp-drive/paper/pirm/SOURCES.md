@@ -146,5 +146,12 @@ Stasheff, Bott and Taubes.
 - **The grades.** Each is argued in §7 and each is a judgement on a computed ground. Three analogies
   and three shared words are this reading's; a different reader could move an analogy to a word, or
   the reverse, without changing any computed entry.
-- **The release.** `../pdf/THE-POSITIVITY-INVARIANT-RELATIONAL-MANIFOLD.pdf` is the render of
-  `PAPER.md`. It is not in the Prints & Proofs folder; that is the author's to approve.
+
+## Settled by the author since
+
+- **The release** (4 December 2026). `../pdf/THE-POSITIVITY-INVARIANT-RELATIONAL-MANIFOLD.pdf`, the
+  render of `PAPER.md` (22 pages, 424,179 bytes, md5 `a04f25289e1352b5a132e19a2eb653f3`), was
+  released to the Prints & Proofs folder on the author's approval: uploaded from this repository's
+  copy through the Drive connector (Drive id `16rsWnQcNzOSoanUV1I3XPfAngw0Kbsip`), not read back,
+  and adopted in the mirror by `drive_sync.py --adopt` (`ok-adopted`). The PDF is therefore not
+  re-rendered without a new release.

@@ -2,8 +2,8 @@ window.__mi = window.__mi || {}; window.__mi.index = {
  "meta": {
   "title": "The Master Index",
   "subtitle": "Every element on every axis of every index, each value carrying the status the data gives it",
-  "built": "2026-12-04T23:09:06+00:00",
-  "commit": "8e6cd9e3afc3",
+  "built": "2026-12-04T23:39:44+00:00",
+  "commit": "a655b848faf6",
   "generator": "tools/webindex.py over tools/populate.py",
   "names_note": "Element names are IUPAC labels for search only; they are not a figure of the index, which carries symbols.",
   "url": "https://lach-matt.github.io/Claude-Method-Works/",
@@ -12,9 +12,9 @@ window.__mi = window.__mi || {}; window.__mi.index = {
    "title": "The Master Index",
    "year": 2026,
    "url": "https://lach-matt.github.io/Claude-Method-Works/",
-   "commit": "8e6cd9e3afc3",
-   "text": "Lach, M. (2026). The Master Index, edition 8e6cd9e3afc3. https://lach-matt.github.io/Claude-Method-Works/",
-   "bibtex": "@misc{lach2026_method_index,\n  author = {Lach, M.},\n  title = {The Master Index},\n  year = {2026},\n  howpublished = {\\url{https://lach-matt.github.io/Claude-Method-Works/}},\n  note = {edition 8e6cd9e3afc3}\n}"
+   "commit": "a655b848faf6",
+   "text": "Lach, M. (2026). The Master Index, edition a655b848faf6. https://lach-matt.github.io/Claude-Method-Works/",
+   "bibtex": "@misc{lach2026_method_index,\n  author = {Lach, M.},\n  title = {The Master Index},\n  year = {2026},\n  howpublished = {\\url{https://lach-matt.github.io/Claude-Method-Works/}},\n  note = {edition a655b848faf6}\n}"
   },
   "history": [
    {
@@ -485,13 +485,20 @@ window.__mi = window.__mi || {}; window.__mi.index = {
     "files": 4,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/5f65e0ef1d001f99a368b859cba121de48add05d",
     "note": null
+   },
+   {
+    "date": "2026-12-04",
+    "commit": "a655b848",
+    "files": 8,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/a655b848faf648d47a4cbb8481d39a64fafe4810",
+    "note": null
    }
   ]
  },
  "papers": {
   "file": "data/papers.js",
-  "bytes": 1567871,
-  "md5": "2a8923e48850787e901ef86bac6dc618",
+  "bytes": 1567966,
+  "md5": "edaee4702749ebc61595a0bf3980ade0",
   "protocol": "data/papers.js sets window.__mi.papers, loaded on demand",
   "papers": [
    {
@@ -1033,7 +1040,12 @@ window.__mi = window.__mi || {}; window.__mi.index = {
      "file": "papers/pirm/THE-POSITIVITY-INVARIANT-RELATIONAL-MANIFOLD.pdf",
      "bytes": 424179,
      "md5": "a04f25289e1352b5a132e19a2eb653f3",
-     "commit": "8e6cd9e3"
+     "commit": "8e6cd9e3",
+     "witness": {
+      "status": "ok-adopted",
+      "md5": "a04f25289e1352b5a132e19a2eb653f3",
+      "match": true
+     }
     },
     "pdf_note": null,
     "masked": [],
@@ -1056,8 +1068,8 @@ window.__mi = window.__mi || {}; window.__mi.index = {
   },
   {
    "file": "data/papers.js",
-   "bytes": 1567871,
-   "md5": "2a8923e48850787e901ef86bac6dc618",
+   "bytes": 1567966,
+   "md5": "edaee4702749ebc61595a0bf3980ade0",
    "what": "the released papers, rendered"
   },
   {
@@ -1142,7 +1154,7 @@ window.__mi = window.__mi || {}; window.__mi.index = {
    "file": "data/papers/pirm/THE-POSITIVITY-INVARIANT-RELATIONAL-MANIFOLD.pdf",
    "bytes": 424179,
    "md5": "a04f25289e1352b5a132e19a2eb653f3",
-   "what": "The Positivity-Invariant Relational Manifold (PIRM): A Structural Index and Consistency Ledger Across Positive Geometries, Dual-Basis Bookkeeping, and Multi-Language Closures, as a PDF; md5 measured at build, commit 8e6cd9e3"
+   "what": "The Positivity-Invariant Relational Manifold (PIRM): A Structural Index and Consistency Ledger Across Positive Geometries, Dual-Basis Bookkeeping, and Multi-Language Closures, as a PDF; md5 measured at build, commit 8e6cd9e3; byte-identical to the copy the author released to the witness folder"
   },
   {
    "file": "data/particles.js",

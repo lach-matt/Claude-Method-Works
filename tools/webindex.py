@@ -1153,8 +1153,9 @@ RESEARCH_PAPERS = {
     # windows of positive geometry beside the constants index and the hierarchy law, verified
     # adversarially, repaired and set under the same contract, in the research tree beside its check,
     # figures, source map and audit. Read from the repository's own tree (from_repo), its figures from
-    # its own directory (own_figures). Its PDF is the render of that text; until the author releases
-    # a copy to the Prints & Proofs folder the mirror holds none, so its plate carries no witness
+    # its own directory (own_figures). Its PDF is the render of that text, released to the Prints &
+    # Proofs folder on the author's approval the same day and adopted in the mirror (ok-adopted), so
+    # its plate carries that row as its witness and the PDF is not re-rendered without a new release
     "research/warp-drive/paper/pirm/PAPER.md": {
         "slug": "pirm", "short": "the positive-geometry index paper",
         "pdf": "research/warp-drive/paper/pdf/THE-POSITIVITY-INVARIANT-RELATIONAL-MANIFOLD.pdf", "from_repo": True, "own_figures": True,
@@ -4873,9 +4874,12 @@ def selftest(warp_root=WARP_ROOT):
           (pirm["title"], pirm["subtitle"], pirm["figures"], pirm["figures_ok"], pirm["masked"]),
           ("The Positivity-Invariant Relational Manifold (PIRM): A Structural Index and Consistency Ledger Across Positive Geometries, Dual-Basis Bookkeeping, and Multi-Language Closures",
            "Matthew Lach · Independent Researcher · 4 December 2026", 3, True, []))
-    check("papers: its PDF is carried as the file beside it; no copy of it is in the witness folder's mirror, so its plate claims no witness",
-          (pirm["pdf"]["md5"], pirm["pdf"]["bytes"], pirm["pdf"].get("witness"), _witness_row("THE-POSITIVITY-INVARIANT-RELATIONAL-MANIFOLD.pdf")),
-          (hashlib.md5(open(pirm_pdf, "rb").read()).hexdigest(), os.path.getsize(pirm_pdf), None, None))
+    pirm_md5 = hashlib.md5(open(pirm_pdf, "rb").read()).hexdigest()
+    wpirm = _witness_row("THE-POSITIVITY-INVARIANT-RELATIONAL-MANIFOLD.pdf")
+    check("papers: its PDF is carried as the file beside it and is byte-identical to the one copy released to the witness folder, mirrored ok-adopted",
+          (pirm["pdf"]["md5"], pirm["pdf"]["bytes"], pirm["pdf"].get("witness"),
+           wpirm == _manifest_row("/THE-POSITIVITY-INVARIANT-RELATIONAL-MANIFOLD.pdf"), wpirm and (wpirm["md5"], wpirm["status"])),
+          (pirm_md5, os.path.getsize(pirm_pdf), {"status": "ok-adopted", "md5": pirm_md5, "match": True}, True, (pirm_md5, "ok-adopted")))
     check("papers: it links 19 arXiv identifiers and prints no DOI", (pirm["arxiv"], pirm["doi"]), (19, 0))
     check("papers: the index of first-order indexes paper comes from the research tree with its commit, four citations of unpublished material masked and its PDF withheld",
           (pp[3]["tree"]["path"], bool(pp[3]["tree"]["commit"]), pp[3]["pdf"], bool(pp[3]["pdf_note"]), sum(m["count"] for m in pp[3]["masked"]), sorted({m["kind"] for m in pp[3]["masked"]})),

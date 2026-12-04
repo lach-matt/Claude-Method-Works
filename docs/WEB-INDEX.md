@@ -1234,11 +1234,16 @@ index proposes. It is read from this checkout (`from_repo`) with its own figures
 each md5 measured at build and equal to its row of `FIGURES.tsv`; the title is the manuscript's own;
 `PUBLIC_NAMES` carries its path (`pirm/PAPER.md`). Its PDF,
 `research/warp-drive/paper/pdf/THE-POSITIVITY-INVARIANT-RELATIONAL-MANIFOLD.pdf`, 22 pages, is the
-render of that text. **No copy of it is released**: the Prints & Proofs folder holds none, the mirror
-has no row of that name, and the plate carries no `pdf.witness`, so the reader offers the PDF and
-does not print "matches the released copy". A release is the author's to approve. The selftest pins
+render of that text. It was seated first with no copy released — no row in the mirror, no
+`pdf.witness` on the plate, the reader offering the PDF without "matches the released copy" — and
+**released the same day on the author's approval**: uploaded from the repository's copy to the
+Prints & Proofs folder through the Drive connector (Drive id `16rsWnQcNzOSoanUV1I3XPfAngw0Kbsip`,
+424,179 bytes, not read back) and adopted in the mirror by `drive_sync.py --adopt`, row
+`ok-adopted`, 835 → 836. The plate now carries that row as its witness, so **the PDF is not
+re-rendered without a new release**. The selftest pins
 its source, commit, title, byline, the three figures against `FIGURES.tsv`, 7 tables, one numbered
-list of six, the PDF's md5 and bytes and that no witness is claimed, 19 arXiv identifiers and no
+list of six, the PDF's md5 and bytes and its witness (the one row of that name, `ok-adopted`, the
+same md5), 19 arXiv identifiers and no
 DOI, every heading, and that a subscript written with an underscore where Unicode has no glyph
 (`G_N`, `1/X_d`) is printed as written and is inside no emphasis.
 
