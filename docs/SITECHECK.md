@@ -21,9 +21,9 @@ behaviour under test depends on them. What changes between targets is only where
 **`commit` holds the commit's key files against the copy GitHub serves** for that commit, from
 `raw.githubusercontent.com` (reachable through this environment's proxy, which refuses
 `lach-matt.github.io`), and stops if any differs: `index.html`, `script.js`, `style.css`,
-`data/index.js`, `data/papers.js` and the Everything Is Relative PDF. The Pages workflow uploads
-`public/` from the commit it deploys, so these are the bytes a reader receives; what the run does
-not exercise is GitHub's server sending them.
+`data/index.js`, `data/papers.js` and the Everything Is Relative and twenty-six constants PDFs. The
+Pages workflow uploads `public/` from the commit it deploys, so these are the bytes a reader
+receives; what the run does not exercise is GitHub's server sending them.
 
 **`live` needs the session's network access to allow `lach-matt.github.io`.** Where it does not, the
 run stops at once with exit status 2 and says why — the proxy refusing the host, or a certificate the
@@ -50,7 +50,7 @@ node tools/sitecheck.mjs --list                   # name the scenarios, run noth
 node tools/sitecheck.mjs --root /tmp/copy/public  # serve another directory (a built or a broken copy)
 ```
 
-About six minutes for all scenarios. It needs Node and Playwright with Chromium, which this
+About seven minutes for all scenarios. It needs Node and Playwright with Chromium, which this
 environment carries (`/opt/node22/lib/node_modules/playwright`, `/opt/pw-browsers/chromium`);
 `PLAYWRIGHT_MODULE` and `CHROMIUM` point it elsewhere. Exit status: **0** every check passed and the
 page reported no error, **1** a check failed or the page reported an error, **2** the run could not
@@ -64,20 +64,29 @@ boot or element load and reports it on the console only, so console errors count
 the harness itself turns away from another host (the fonts). Each scenario has three minutes; one
 that stops responding is reported as failed and the run goes on.
 
-## What it checks — 31 scenarios, 142 checks
+## What it checks — 33 scenarios, 160 checks
 
 Each scenario runs in fresh browser contexts, closed when it ends, so one cannot leak into the next;
 a scenario that throws is reported as a failure and the run goes on.
 
-- **`papers`** — the Papers dialog has a card for every held paper, Everything Is Relative last;
-  its reader shows the front matter's title block (title, standfirst, byline, no YAML), contents for
+- **`papers`** — the Papers dialog has a card for every held paper, Everything Is Relative the
+  fifteenth and the twenty-six constants paper last; Everything Is Relative's reader shows the front matter's title block (title, standfirst, byline, no YAML), contents for
   every section heading and a contents link that scrolls to its heading, the PDF served whole and
   "matches the released copy", at desktop and phone width with no horizontal scroll; and what the
   renderer must get right: escaped pipes in table cells, no backslash escape printed (`R^{tr}_{tr}`
   as written), every arXiv and DOI identifier the paper cites linked — the JHEP DOIs whole, the
   versioned old-style arXiv id as printed at both its sites — a lazy list continuation kept in its
   item, and in five papers no escape printed and no dead link, the index paper's `cl[L](X)` printed
-  as written.
+  as written. The twenty-six constants paper, at desktop and phone width: it opens at its own
+  address under the author's title with its byline, the contents carry every section heading, its
+  three figures are served whole at the sizes the paper records, its eight tables are drawn and its
+  two numbered lists are numbered through (ten results, five open questions — the loose-list
+  repair, where a reader meets it), the PDF is served whole and no released copy is claimed for it,
+  every identifier it cites is linked, and there is no horizontal scroll. And its text fits the
+  dialog, each table wider than the text scrolling in its own frame, as does the tower paper's:
+  on a phone a paper's widest table had set the width of the whole article, and every line ran
+  past the right edge. Run against the stylesheet before that repair, the two checks fail at
+  390 px and pass at 1400.
 - **`routing`** — a paper's cite address: opening it, Back and Forward, closing by Escape, ✕ and the
   list; reading another paper and reloading; every loose form a pasted citation takes; focus and the
   keyboard on every path, no key acting behind the dialog even with focus fallen to the page; the
@@ -131,7 +140,7 @@ isotopes and an excited level's energy included, which is how a suite that answe
 itself healthy. The reader checks are there so that cannot happen again.
 
 The checks name specific papers (Löwdin, Tower, Bracket, Lattice, the index paper, Everything Is
-Relative) and elements (Fe, Cu, U III), and pin some of their text, as `--selftest` pins figures: a
+Relative, the twenty-six constants paper) and elements (Fe, Cu, U III), and pin some of their text, as `--selftest` pins figures: a
 change to one of them is a reason to read the failure, not a fault in the site.
 
 ## Without the Navigation API

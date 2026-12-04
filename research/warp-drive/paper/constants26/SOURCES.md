@@ -167,3 +167,8 @@ are bookkeeping and not dynamics.
    chain, the interpolation between permutation steps and proper time, the survey paragraphs, and the
    clause-by-clause application of the hierarchy law to the unit relation.
 7. **The date and the byline.** 4 December 2026; "Independent Researcher", as the manuscript has it.
+8. **The card's wording on the site.** Every other paper's card opens "the paper as the author wrote
+   it". This text is an edition prepared from the author's manuscript, so its card opens "the paper as
+   seated" and says nothing about who wrote which sentence (`RESEARCH_PAPERS` in `tools/webindex.py`,
+   key `lead`). Once the author adopts the edition as his text, deleting that key restores the usual
+   wording at the next build.

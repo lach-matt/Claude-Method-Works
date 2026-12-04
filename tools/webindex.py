@@ -192,6 +192,7 @@ PUBLIC_NAMES = {"LOWDIN-WALK.tsv": "the walk table", "SCORE.tsv": "the scorer ta
                 "papers/method/09-occupation-hull/PAPER.md": "the occupation-law paper",
                 "papers/method/10-beyond-the-atom/PAPER.md": "the closure-beyond-the-atom paper",
                 "EVERYTHING-IS-RELATIVE.md": "the everything-is-relative paper",
+                "constants26/PAPER.md": "the twenty-six constants paper",
                 }
 
 
@@ -1112,6 +1113,17 @@ RESEARCH_PAPERS = {
         "pdf": "research/warp-drive/paper/pdf/EVERYTHING-IS-RELATIVE.pdf", "from_repo": True,
         "own_terms": {r"\bL\d{2,5}\b(?![.\d])"},
     },
+    # the twenty-six constants paper (2026-12-04): the author's manuscript on Baez's twenty-six
+    # dimensionless constants, verified adversarially, repaired and set under the contract in
+    # papers/method/PAPER-SPEC.md, in the research tree beside its check, figures, source map and
+    # audit. Read from the repository's own tree (from_repo), its figures from its own directory
+    # (own_figures). Its PDF is the render of that text; no copy has been released to the witness
+    # folder, so the mirror holds no row for it and its plate carries no witness
+    "research/warp-drive/paper/constants26/PAPER.md": {
+        "slug": "constants", "short": "the twenty-six constants paper",
+        "pdf": "research/warp-drive/paper/pdf/HIERARCHY-OF-THE-26-CONSTANTS.pdf", "from_repo": True, "own_figures": True,
+        "lead": "the paper as seated",
+    },
 }
 # the edition history the site shows: the commits that changed public/ or the
 # generator, each with a note written for the site (the commit subjects are
@@ -1299,6 +1311,19 @@ def md_to_html(text, ctx):
                 # does not open a block of its own (a heading, fence, quote, table or rule)
                 elif lines[i].strip() and items and (lines[i].startswith("  ") or not re.match(r"^(#{1,6}\s|```|>|\||(-{3,}|\*{3,}|_{3,})$)", lines[i].strip())):
                     items[-1] += " " + lines[i].strip(); i += 1
+                # a loose list, as GitHub reads it: blank lines between items do not end the list when
+                # the next line that is not blank is an item of the same kind. Without this every item
+                # of a numbered list written with a blank line between its items is a list of its own,
+                # and a browser numbers each of them 1
+                elif not lines[i].strip() and items:
+                    j = i
+                    while j < n and not lines[j].strip():
+                        j += 1
+                    nx = re.match(r"^(\s*)([-*]|\d+[.)])\s+(.*)$", lines[j]) if j < n else None
+                    if nx and nx.group(2)[0].isdigit() == ordered and not re.match(r"^(-{3,}|\*{3,}|_{3,})$", lines[j].strip()):
+                        i = j
+                    else:
+                        break
                 else:
                     break
             tag = "ol" if ordered else "ul"
@@ -1492,10 +1517,13 @@ def papers_block(out_dir=OUT, write=True, log=print, warp_root=None):
             "book_citations": [h for h in private_hits(text) if h not in _OWN_SECTION_MARKS and h not in spec.get("own_terms", set())],
             "own_section_marks": [h for h in private_hits(text) if h in _OWN_SECTION_MARKS],
             "own_terms": [h for h in private_hits(text) if h in spec.get("own_terms", set())],
-            "note": ("the paper as the author wrote it, from " + spec.get("origin", "the repository's research tree") + " rather than the store: "
+            # `lead` is what the text is: the author's own writing, except where a spec says otherwise --
+            # an edition prepared from the author's manuscript is not "as the author wrote it", and the
+            # card must not say it is
+            "note": (spec.get("lead", "the paper as the author wrote it") + ", from " + spec.get("origin", "the repository's research tree") + " rather than the store: "
                      "no ledger row records its md5, so the md5 is measured at build and the file's last commit "
                      "is recorded beside it; nothing in it is edited for the site" if not masked else
-                     "the paper as the author wrote it, from " + spec.get("origin", "the repository's research tree") + ", its md5 measured at build on the text "
+                     spec.get("lead", "the paper as the author wrote it") + ", from " + spec.get("origin", "the repository's research tree") + ", its md5 measured at build on the text "
                      "as written and its last commit recorded; %d citation%s of unpublished material %s masked at build, each with a "
                      "visible mark, because the site cites nothing from the books, and nothing else in it is edited" % (sum(m["count"] for m in masked), "s" if sum(m["count"] for m in masked) != 1 else "", "are" if sum(m["count"] for m in masked) != 1 else "is")),
         })
@@ -4734,9 +4762,9 @@ def selftest(warp_root=WARP_ROOT):
             check("quasiparticles: 230 space groups, 32 point groups, 73 arithmetic classes",
                   [pfull["quasiparticles"]["no_table"][k] for k in ("space_groups", "point_groups", "arithmetic_classes")], [230, 32, 73])
     pp = index["papers"]["papers"]
-    SITE_PAPERS = ["lowdin", "three-body", "languages", "indexes"] + ["closure-law", "lattice", "bracket", "polarisation-ratio", "tower", "order-recovery", "parent-term-wall", "chemical-index", "occupation-law", "closure-beyond"] + ["everything-is-relative"]
-    check("papers: the fifteen released papers, in order", [p["slug"] for p in pp], SITE_PAPERS)
-    check("papers: all fifteen are held", [p["held"] for p in pp], [True] * 15)
+    SITE_PAPERS = ["lowdin", "three-body", "languages", "indexes"] + ["closure-law", "lattice", "bracket", "polarisation-ratio", "tower", "order-recovery", "parent-term-wall", "chemical-index", "occupation-law", "closure-beyond"] + ["everything-is-relative"] + ["constants"]
+    check("papers: the sixteen released papers, in order", [p["slug"] for p in pp], SITE_PAPERS)
+    check("papers: all sixteen are held", [p["held"] for p in pp], [True] * 16)
     for q in pp[4:14]:
         check("papers: %s carries every figure it cites from its own directory, and its PDF with an md5" % q["slug"],
               (q["figures"] > 0, q["figures_ok"], bool(q["pdf"] and q["pdf"]["md5"]), q["masked"]), (True, True, True, []))
@@ -4759,6 +4787,21 @@ def selftest(warp_root=WARP_ROOT):
     check("papers: Everything Is Relative is read from this checkout whatever --warp-root holds (from_repo); the tree's own papers are not",
           (probe["everything-is-relative"]["held"], probe["everything-is-relative"]["tree"]["commit"], probe["everything-is-relative"]["md5"], probe["languages"]["held"], probe["indexes"]["held"]),
           (True, _git_last_commit(eir_src), eir["md5"], False, False))
+    # the sixteenth: the twenty-six constants paper, from the research tree beside its check, figures, source map and audit
+    c26 = pp[15]
+    c26_src = "research/warp-drive/paper/constants26/PAPER.md"
+    c26_pdf = os.path.join(REPO, "research/warp-drive/paper/pdf/HIERARCHY-OF-THE-26-CONSTANTS.pdf")
+    check("papers: the twenty-six constants paper is read from the repository's own research tree, with that file's last commit and its md5 measured",
+          (c26["tree"]["path"], c26["tree"]["commit"], c26["md5"], probe["constants"]["held"], probe["constants"]["md5"]),
+          ("research/paper/constants26/PAPER.md", _git_last_commit(c26_src), hashlib.md5(open(os.path.join(REPO, c26_src), "rb").read()).hexdigest(), True, c26["md5"]))
+    check("papers: its title is the author's and its byline its own; it carries three figures from its own directory and nothing masked",
+          (c26["title"], c26["subtitle"], c26["figures"], c26["figures_ok"], c26["masked"]),
+          ("Dynamical and Law-Deduced Hierarchy of the 26 Dimensionless Fundamental Constants: Dual-Basis Closure, RG Evolution, and UV Consistency Bounds",
+           "Matthew Lach · Independent Researcher · 4 December 2026", 3, True, []))
+    check("papers: its PDF is carried as the file beside it; no copy has been released to the witness folder, so it carries no witness",
+          (c26["pdf"]["md5"], c26["pdf"]["bytes"], "witness" in c26["pdf"]),
+          (hashlib.md5(open(c26_pdf, "rb").read()).hexdigest(), os.path.getsize(c26_pdf), False))
+    check("papers: it links 10 arXiv and 2 DOI identifiers", (c26["arxiv"], c26["doi"]), (10, 2))
     check("papers: the index of first-order indexes paper comes from the research tree with its commit, four citations of unpublished material masked and its PDF withheld",
           (pp[3]["tree"]["path"], bool(pp[3]["tree"]["commit"]), pp[3]["pdf"], bool(pp[3]["pdf_note"]), sum(m["count"] for m in pp[3]["masked"]), sorted({m["kind"] for m in pp[3]["masked"]})),
           ("research/paper/THE-INDEX-OF-FIRST-ORDER-INDEXES.md", True, None, True, 8, ["a citation of an unpublished record", "a member's file name", "a path into the unpublished store", "the research tree's directory"]))
@@ -4794,6 +4837,34 @@ def selftest(warp_root=WARP_ROOT):
                "gr-qc/0411023" in eir_full["arxiv"], 'href="https://arxiv.org/abs/gr-qc/0411023"' in eir_full["html"]), (True, True, True, True))
         check("papers: a list item's lazy continuation line stays in its item: the premises P1 to P4 are one list, P1 whole",
               ("anti-de Sitter radius ℓ) and no other scale.</li><li><b>P2.</b>" in eir_full["html"], "<p>anti-de Sitter radius" in eir_full["html"]), (True, False))
+    c26_full = next((p for p in full_papers if p["slug"] == "constants"), None)
+    if c26_full:
+        c26_dir = os.path.join(REPO, "research/warp-drive/paper/constants26")
+        c26_lines = open(os.path.join(c26_dir, "PAPER.md"), encoding="utf-8").read().split("\n")
+        with open(os.path.join(c26_dir, "FIGURES.tsv"), encoding="utf-8") as fh:
+            c26_figs = [(os.path.basename(r["file"]), r["md5"]) for r in csv.DictReader(fh, delimiter="\t")]
+        check("papers: the twenty-six constants paper cites nothing from the books, measured by the guard with its own section marks excluded",
+              (c26_full["book_citations"], c26_full["own_section_marks"], c26_full["own_terms"]), ([], [r"§\s?\d"], []))
+        check("papers: its render carries every heading of the source, its eight tables and its three figures",
+              ([h["text"] for h in c26_full["headings"]], c26_full["html"].count("<table"), c26_full["html"].count("<img ")),
+              ([re.sub(r"[*_`]", "", ln.lstrip("#").strip()) for ln in c26_lines if ln.startswith("#")], 8, 3))
+        check("papers: its figures are the three its own figure record names, md5 for md5",
+              sorted((os.path.basename(f["file"]), f["md5"]) for f in c26_full["figures"]), sorted(c26_figs))
+        check("papers: its ten established results are one list numbered through, and its five open questions another",
+              [x.count("<li>") for x in re.findall(r"<ol>.*?</ol>", c26_full["html"], flags=re.S)], [10, 5])
+        check("papers: its card says what the text is -- the paper as seated -- and not that the author wrote it so; every other research-tree paper keeps the author's lead",
+              (c26_full["note"].startswith("the paper as seated, from the repository's research tree rather than the store"),
+               "as the author wrote it" in c26_full["note"],
+               all(p["note"].startswith("the paper as the author wrote it") for p in full_papers if p["slug"] != "constants" and p.get("tree"))),
+              (True, False, True))
+    # a loose list: before this was read, each item of a numbered list written with blank lines between
+    # its items was a list of its own, and a browser numbered every one of them 1
+    check("papers: a list written with blank lines between its items is one list; a list of the other kind, a paragraph or a rule ends it",
+          [md_to_html(t, {"img": lambda a, b: ""})[0] for t in ("1. a\n\n2. b\n\n3. c\n", "1. a\n\n- b\n", "- a\n\n- b\n\ntext\n\n- c\n", "1. a\n\n---\n\n2. b\n")],
+          ["<ol><li>a</li><li>b</li><li>c</li></ol>", "<ol><li>a</li></ol>\n<ul><li>b</li></ul>", "<ul><li>a</li><li>b</li></ul>\n<p>text</p>\n<ul><li>c</li></ul>", "<ol><li>a</li></ol>\n<hr>\n<ol><li>b</li></ol>"])
+    check("papers: the tower paper's eight established results and the order-recovery paper's six are each one numbered list, as written",
+          [[x.count("<li>") for x in re.findall(r"<ol>.*?</ol>", q["html"], flags=re.S)] for slug in ("tower", "order-recovery") for q in full_papers if q["slug"] == slug],
+          [[8], [6, 2, 4, 3]])
     check("papers: an identifier inside a link's target is left to the link: one anchor, its URL whole",
           [_md_inline(t, {"img": lambda a, b: ""}).count("<a ") for t in ("[Deser](https://arxiv.org/abs/gr-qc/0411023v3)", "[Deser](https://arxiv.org/abs/gr-qc/0411023)", "see gr-qc/0411023v3", "doi:10.1007/JHEP02(2016)020.", "X ⊆ cl[L](X); cl[b](X) = X")], [1, 1, 1, 1, 0])
     check("papers: a header that is not flat key: value lines is not taken as front matter, and the text renders whole",

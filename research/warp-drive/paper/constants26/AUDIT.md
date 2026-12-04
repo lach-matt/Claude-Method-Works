@@ -28,8 +28,11 @@ is not taken for one.
 | `python3 figures.py`, then md5 of the three figures against `FIGURES.tsv` | all three match; a second run reproduces the same three md5s |
 | `python3 papers/method/render.py research/warp-drive/paper/constants26` | 19 pages, 0.32 MB; all 19 read as images on the first render, pages 6, 15 and 16 re-read after the three rendering repairs of B.4 |
 
-Python 3.11 runs all of it; the check is stdlib-only and imports the hierarchy-law instrument
-`research/warp-drive/hlaw.py` by path.
+These runs were made with the container's `python3`, which is 3.13.18. The check is stdlib-only,
+imports the hierarchy-law instrument `research/warp-drive/hlaw.py` by path, and returns the same 127
+and 32 under Python 3.11 and 3.12 (measured). `figures.py` needs matplotlib, which here is 3.11.2 and
+installed for Python 3.13 only; the md5s in `FIGURES.tsv` are of that version's output, and another
+version may write different bytes for the same figure.
 
 ---
 

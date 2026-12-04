@@ -2,8 +2,8 @@ window.__mi = window.__mi || {}; window.__mi.index = {
  "meta": {
   "title": "The Master Index",
   "subtitle": "Every element on every axis of every index, each value carrying the status the data gives it",
-  "built": "2026-10-18T01:08:30+00:00",
-  "commit": "023270b8eb2f",
+  "built": "2026-12-04T17:32:09+00:00",
+  "commit": "aa558b5f945a",
   "generator": "tools/webindex.py over tools/populate.py",
   "names_note": "Element names are IUPAC labels for search only; they are not a figure of the index, which carries symbols.",
   "url": "https://lach-matt.github.io/Claude-Method-Works/",
@@ -12,9 +12,9 @@ window.__mi = window.__mi || {}; window.__mi.index = {
    "title": "The Master Index",
    "year": 2026,
    "url": "https://lach-matt.github.io/Claude-Method-Works/",
-   "commit": "023270b8eb2f",
-   "text": "Lach, M. (2026). The Master Index, edition 023270b8eb2f. https://lach-matt.github.io/Claude-Method-Works/",
-   "bibtex": "@misc{lach2026_method_index,\n  author = {Lach, M.},\n  title = {The Master Index},\n  year = {2026},\n  howpublished = {\\url{https://lach-matt.github.io/Claude-Method-Works/}},\n  note = {edition 023270b8eb2f}\n}"
+   "commit": "aa558b5f945a",
+   "text": "Lach, M. (2026). The Master Index, edition aa558b5f945a. https://lach-matt.github.io/Claude-Method-Works/",
+   "bibtex": "@misc{lach2026_method_index,\n  author = {Lach, M.},\n  title = {The Master Index},\n  year = {2026},\n  howpublished = {\\url{https://lach-matt.github.io/Claude-Method-Works/}},\n  note = {edition aa558b5f945a}\n}"
   },
   "history": [
    {
@@ -457,13 +457,20 @@ window.__mi = window.__mi || {}; window.__mi.index = {
     "files": 3,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/023270b8eb2fdbb362816a96fc5455e01440044c",
     "note": null
+   },
+   {
+    "date": "2026-10-18",
+    "commit": "cd4cb75c",
+    "files": 121,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/cd4cb75c56a45d5936e8634e710807654db43338",
+    "note": null
    }
   ]
  },
  "papers": {
   "file": "data/papers.js",
-  "bytes": 1299845,
-  "md5": "a5821986d260ac7f51fd38b25f1f5dc8",
+  "bytes": 1376244,
+  "md5": "4ef9801d267e943e8360dd41b0ec05b1",
   "protocol": "data/papers.js sets window.__mi.papers, loaded on demand",
   "papers": [
    {
@@ -951,6 +958,35 @@ window.__mi = window.__mi || {}; window.__mi.index = {
     "figures_ok": true,
     "arxiv": 12,
     "doi": 12
+   },
+   {
+    "slug": "constants",
+    "title": "Dynamical and Law-Deduced Hierarchy of the 26 Dimensionless Fundamental Constants: Dual-Basis Closure, RG Evolution, and UV Consistency Bounds",
+    "subtitle": "Matthew Lach · Independent Researcher · 4 December 2026",
+    "author": "Lach, M.",
+    "held": true,
+    "bytes": 64783,
+    "md5": "0c27091e8344906fa56f9e8d4dc250f6",
+    "md5_recorded": null,
+    "words": 11653,
+    "note": "the paper as seated, from the repository's research tree rather than the store: no ledger row records its md5, so the md5 is measured at build and the file's last commit is recorded beside it; nothing in it is edited for the site",
+    "tree": {
+     "path": "research/paper/constants26/PAPER.md",
+     "commit": "aa558b5f"
+    },
+    "pdf": {
+     "file": "papers/constants/HIERARCHY-OF-THE-26-CONSTANTS.pdf",
+     "bytes": 333987,
+     "md5": "4bb5321324c612e488739a5d2b7fa40b",
+     "commit": "aa558b5f"
+    },
+    "pdf_note": null,
+    "masked": [],
+    "headings": 22,
+    "figures": 3,
+    "figures_ok": true,
+    "arxiv": 10,
+    "doi": 2
    }
   ]
  },
@@ -965,8 +1001,8 @@ window.__mi = window.__mi || {}; window.__mi.index = {
   },
   {
    "file": "data/papers.js",
-   "bytes": 1299845,
-   "md5": "a5821986d260ac7f51fd38b25f1f5dc8",
+   "bytes": 1376244,
+   "md5": "4ef9801d267e943e8360dd41b0ec05b1",
    "what": "the released papers, rendered"
   },
   {
@@ -1040,6 +1076,12 @@ window.__mi = window.__mi || {}; window.__mi.index = {
    "bytes": 182149,
    "md5": "b559a0c99193bef851c5f29d465f715f",
    "what": "Everything Is Relative, as a PDF; md5 measured at build, commit 6764ffaa; byte-identical to the copy the author released to the witness folder"
+  },
+  {
+   "file": "data/papers/constants/HIERARCHY-OF-THE-26-CONSTANTS.pdf",
+   "bytes": 333987,
+   "md5": "4bb5321324c612e488739a5d2b7fa40b",
+   "what": "Dynamical and Law-Deduced Hierarchy of the 26 Dimensionless Fundamental Constants: Dual-Basis Closure, RG Evolution, and UV Consistency Bounds, as a PDF; md5 measured at build, commit aa558b5f"
   },
   {
    "file": "data/particles.js",

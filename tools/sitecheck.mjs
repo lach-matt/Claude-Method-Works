@@ -35,7 +35,7 @@ const ELSEWHERE = 'https://elsewhere.example/';
 const RAW = 'https://raw.githubusercontent.com/lach-matt/Claude-Method-Works/';
 // the files held against GitHub's copy before a commit's bytes are served
 const KEY_FILES = ['index.html', 'script.js', 'style.css', 'data/index.js', 'data/papers.js',
-  'data/papers/everything-is-relative/EVERYTHING-IS-RELATIVE.pdf'];
+  'data/papers/everything-is-relative/EVERYTHING-IS-RELATIVE.pdf', 'data/papers/constants/HIERARCHY-OF-THE-26-CONSTANTS.pdf'];
 const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'application/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8',
   '.pdf': 'application/pdf', '.png': 'image/png', '.jpg': 'image/jpeg', '.svg': 'image/svg+xml', '.tsv': 'text/tab-separated-values; charset=utf-8',
   '.json': 'application/json', '.txt': 'text/plain; charset=utf-8' };
@@ -77,7 +77,7 @@ for (const vp of [DESK, PHONE]) scenario('papers', `the Papers dialog and Everyt
   await p.click('#btn-papers'); await W(p, 2500);
   const cards = await p.$$eval('.paper-card h3', (hs) => hs.map((h) => h.textContent));
   const held = await p.evaluate(() => (window.__mi.papers || []).filter((x) => x.held).length);
-  ok('every held paper has a card, Everything Is Relative last', cards.length === held && held >= 15 && cards[cards.length - 1] === 'Everything Is Relative', { cards: cards.length, held, last: cards[cards.length - 1] });
+  ok('every held paper has a card, Everything Is Relative the fifteenth and the twenty-six constants paper last', cards.length === held && held >= 16 && cards[14] === 'Everything Is Relative' && /^Dynamical and Law-Deduced Hierarchy of the 26 Dimensionless Fundamental Constants/.test(cards[cards.length - 1]), { cards: cards.length, held, fifteenth: cards[14], last: cards[cards.length - 1] });
   await p.click('button[data-paper="everything-is-relative"]'); await W(p, 1500);
   const r = await p.evaluate(async () => {
     const a = document.querySelector('#paper-article'), pp = window.__mi.papers.find((x) => x.slug === 'everything-is-relative');
@@ -97,6 +97,42 @@ for (const vp of [DESK, PHONE]) scenario('papers', `the Papers dialog and Everyt
   const j = await p.evaluate((h) => { const b = document.querySelector('#papers-body'), t = document.getElementById(h);
     return { open: document.querySelector('#dlg-papers').open, hash: location.hash, scroll: b.scrollTop, off: t ? Math.round(t.getBoundingClientRect().top - b.getBoundingClientRect().top) : null }; }, id);
   ok('a contents link scrolls to its heading, the paper and its address kept', j.open && j.hash === '#paper=everything-is-relative' && j.scroll > 0 && j.off !== null && Math.abs(j.off) < 40, j);
+});
+// the sixteenth paper: a house-format text from the research tree with its figures beside it, a title of
+// twenty words, eight tables and two numbered lists written with a blank line between their items
+for (const vp of [DESK, PHONE]) scenario('papers', `the twenty-six constants paper at ${vp.width} px`, async ({ open, ok, W }) => {
+  const p = await open(vp); await p.goto(B + '#paper=constants'); await W(p, 3000);
+  const r = await p.evaluate(async () => {
+    const a = document.querySelector('#paper-article'), pp = window.__mi.papers.find((x) => x.slug === 'constants');
+    const pdf = [...document.querySelectorAll('.paper-toc a')].find((x) => x.textContent === 'PDF');
+    const size = async (u) => fetch(u).then(async (x) => [x.status, (await x.arrayBuffer()).byteLength]);
+    const hrefs = new Set([...a.querySelectorAll('a[href]')].map((x) => x.getAttribute('href')));
+    return { hash: location.hash, h1: a.querySelector('h1') && a.querySelector('h1').textContent, by: a.querySelectorAll('p')[1].textContent,
+      toc: document.querySelectorAll('.paper-toc a[data-h]').length, heads: pp.headings.filter((h) => h.level >= 2 && h.level <= 3).length,
+      figs: await Promise.all([...a.querySelectorAll('img')].map((i) => size(i.getAttribute('src')))), figBytes: pp.figures.map((f) => f.bytes),
+      tables: a.querySelectorAll('table').length, lists: [...a.querySelectorAll('ol')].map((o) => o.children.length),
+      pdf: pdf ? await size(pdf.getAttribute('href')) : null, pdfBytes: pp.pdf && pp.pdf.bytes, witness: /matches the released copy/.test(document.querySelector('.paper-toc').textContent),
+      unlinked: [...pp.arxiv.map((i) => 'https://arxiv.org/abs/' + i), ...pp.doi.map((i) => 'https://doi.org/' + i)].filter((u) => !hrefs.has(u)),
+      escapes: (a.textContent.match(/\\[_|[\]*]/g) || []).length,
+      hscroll: document.documentElement.scrollWidth > document.documentElement.clientWidth };
+  });
+  // the text fits the dialog: a paper's widest table once set the width of the whole article (a 1fr grid track is
+  // never narrower than its content), so on a phone every line ran past the right edge
+  const fits = () => p.evaluate(() => { const b = document.querySelector('#papers-body'), a = document.querySelector('#paper-article'), t = [...a.querySelectorAll('.tbl-wrap')];
+    return { body: [b.scrollWidth, b.clientWidth], article: Math.round(a.getBoundingClientRect().right), edge: Math.round(b.getBoundingClientRect().right),
+      tables: t.length, scrolling: t.filter((w) => w.scrollWidth > w.clientWidth + 1).length, h1: a.querySelector('h1').textContent.slice(0, 24) }; });
+  const f = await fits();
+  ok('it opens at its own address under the author\'s title, with its byline', r.hash === '#paper=constants' && r.h1 === 'Dynamical and Law-Deduced Hierarchy of the 26 Dimensionless Fundamental Constants: Dual-Basis Closure, RG Evolution, and UV Consistency Bounds' && r.by === 'Matthew Lach · Independent Researcher · 4 December 2026', { hash: r.hash, h1: r.h1, by: r.by });
+  ok('the contents carry every section heading', r.toc === r.heads && r.toc > 0, { toc: r.toc, heads: r.heads });
+  ok('its three figures are served whole, each at the size the paper records', r.figs.length === 3 && r.figs.every((f, k) => f[0] === 200 && f[1] === r.figBytes[k]), { figs: r.figs, figBytes: r.figBytes });
+  ok('its eight tables are drawn, and its numbered lists are numbered through: ten results, five open questions', r.tables === 8 && JSON.stringify(r.lists) === '[10,5]', { tables: r.tables, lists: r.lists });
+  ok('the PDF is served whole, and no released copy is claimed for it', r.pdf && r.pdf[0] === 200 && r.pdf[1] === r.pdfBytes && !r.witness, { pdf: r.pdf, pdfBytes: r.pdfBytes, witness: r.witness });
+  ok('every arXiv and DOI identifier the paper cites is linked, and no backslash escape survives', r.unlinked.length === 0 && r.escapes === 0, { unlinked: r.unlinked, escapes: r.escapes });
+  ok('no horizontal scroll', !r.hscroll, r.hscroll);
+  ok('its text fits the dialog, and a table wider than the text scrolls in its own frame', f.body[0] <= f.body[1] + 1 && f.article <= f.edge && f.tables === 8 && (vp.width > 720 || f.scrolling > 0), f);
+  await p.goto(B + '#paper=tower'); await W(p, 2500);
+  const g = await fits();
+  ok('so does the tower paper\'s, whose tables set the width before', /^The Tower/.test(g.h1) && g.body[0] <= g.body[1] + 1 && g.article <= g.edge && g.tables > 0, g);
 });
 scenario('papers', 'what the renderer must get right in the papers', async ({ open, ok, W }) => {
   const p = await open(DESK); await p.goto(B + '#paper=everything-is-relative'); await W(p, 3000);
