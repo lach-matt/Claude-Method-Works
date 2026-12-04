@@ -9891,12 +9891,14 @@ factors of their monomials keep it, and the larger 𝔵^z that a larger 𝔰₁ 
 front of the maxima of the bounds at a point. The counts, the weights, the forms and the rates are unchanged, and the
 recovery constants are formed with 𝔰₁. As for [[thm:tl5-hf]] and [[thm:tl5-hf4]], the hypotheses of [[thm:tl5-hftheta4]]
 and [[thm:tl5-hftheta]] are established in this paper for no background at 10 l5.
-[[sec:tl5-hfxi]] states what an evaluation of the constants of [[thm:tl5-hfpsi4]] and [[thm:tl5-hfpsi]] by bounds needs.
+[[sec:tl5-hfxi]] states what an evaluation of the constants of [[thm:tl5-hfpsi4]] and [[thm:tl5-hfpsi]] by bounds
+needs, and [[lem:tl5-hfxi-theta]] states it for [[thm:tl5-hftheta4]] and [[thm:tl5-hftheta]].
 
 ### The constants evaluated from bounds {#sec:tl5-hfxi}
 
-This section states what an evaluation of the constants of [[thm:tl5-hfpsi4]] and [[thm:tl5-hfpsi]] by upper bounds
-needs. Such an evaluation encloses functions of the point over the cells of a covering of D^κ, so it obtains upper bounds
+This section states what an evaluation of the constants of [[thm:tl5-hfpsi4]] and [[thm:tl5-hfpsi]],
+and of [[thm:tl5-hftheta4]] and [[thm:tl5-hftheta]], by upper bounds needs. Such an evaluation
+encloses functions of the point over the cells of a covering of D^κ, so it obtains upper bounds
 of the suprema and integrals that define the constants, never their values, and it fixes the functions that the theorems
 leave free before it starts. Six facts make its numbers usable. The threshold 𝔰₁^v may be formed from an upper bound of
 sup k₃ and a lower bound of 𝔰_(θ,v), and in general replaced by any smaller positive number used in every constant and
@@ -9907,7 +9909,11 @@ derivatives of its regular components in a chart, with an explicit constant ([[l
 the rates is a condition at each point, which a verification on the cells of a covering establishes
 ([[lem:tl5-hfxi-rates]]). The flux δ_w of the data may be carried as a budget of its own, and it is bounded by the data
 on N ([[lem:tl5-hfxi-data]]). And of the functions υ, 𝔲₀, 𝔲₁, 𝔲_M and 𝔫 the theorems use their continuity and nothing
-more ([[lem:tl5-hfxi-choices]]). No earlier statement changes. The notation is that of [[sec:tl5-hfpsi]].
+more ([[lem:tl5-hfxi-choices]]). Of these, the first, the fifth, the sixth and part (c) of the fourth name
+[[thm:tl5-hfpsi4]] and [[thm:tl5-hfpsi]]; they hold for [[thm:tl5-hftheta4]] and [[thm:tl5-hftheta]] in the forms of
+[[lem:tl5-hfxi-theta]], where the number 𝔰₁ is free and its conditions may be verified from the same bounds, and the
+others concern objects common to all the theorems. No earlier statement changes. The notation is that of
+[[sec:tl5-hfpsi]] and, for the constants with index Θ, of [[sec:tl5-hftheta]].
 
 **Lemma {#lem:tl5-hfxi-thresholds}** (Thresholds and absorption numbers from bounds.) Let N = 4 or N ≥ 6, let the setting
 and the choices be those of [[thm:tl5-hfpsi4]] (N = 4) or of [[thm:tl5-hfpsi]] (N ≥ 6), and let k₃ be the constant of the
@@ -10272,6 +10278,169 @@ step uses their continuity. No step differentiates these functions or bounds the
 is multilinear on a cell takes at each point of the cell a convex combination of its values at the vertices, so it lies
 in every interval that contains these. ∎
 
+**Lemma {#lem:tl5-hfxi-theta}** (The theorems with index Θ evaluated from bounds.) Let N = 4 or N ≥ 6, let the setting
+and the choices other than 𝔰₁ be those of [[thm:tl5-hftheta4]] (N = 4) or of [[thm:tl5-hftheta]] (N ≥ 6), let k₃ and
+𝔰_(θ,Θ) be as in [[def:tl5-hftheta-constants]], and let k₃^ψ be as in [[eq:tl5-hfpsi-x]] and k₃^ψ(ν) as in
+[[lem:tl5-hfpsi-point]].
+
+(a) Let 𝔰₁ be a number with 0 < 𝔰₁ ≤ min(𝔰_♭, c_* κ_m/2, 𝔰_(θ,Θ)), and let 𝔵^(z,Ξ), 𝔵^(ψ,Ξ) and, for N = 4, 𝔵^(ψ,Ξ)_q be
+numbers in [0, 1) that satisfy [[eq:tl5-hfxi-x]] with 𝔰₁ in place of 𝔰₁^Ξ. Then 𝔰₁ satisfies [[eq:tl5-hftheta-s1]]. Form
+the constants with index Θ, η_Θ, A_Θ, B_Θ, Y_Θ and 𝔰_*^Θ[𝔜] with this 𝔰₁ and with 𝔵^(z,Ξ), 𝔵^(ψ,Ξ) and 𝔵^(ψ,Ξ)_q in
+place of 𝔵^z, 𝔵^ψ and 𝔵^ψ_q wherever these enter, among them the factors (1 − 𝔵^z)⁻¹, (1 − 𝔵^ψ)⁻¹ and (1 − 𝔵^ψ_q)⁻¹ of
+the absorptions, the parts with ϱ, and X^Θ of [[eq:tl5-hftheta-rec]], so 𝔨_A, λ_t^μ, λ_t^(μ,2) and the nonlinear parts
+of 𝔩_D^ψ(𝔚), 𝔩_J^ψ(𝔚) and 𝔩^ψ(𝔙). If the hypotheses of the theorem hold with these constants, then there is a solution g
+of the reduced problem on D^κ with Y_σ(g) ≤ Y_Θ for every σ ∈ [1/2, v*], and the other conclusions of [[thm:tl5-hf4]]
+(N = 4) or of [[thm:tl5-hf]] (N ≥ 6) hold with 𝔰_*^Θ in place of 𝔰_*.
+
+(b) For every k₃^Ξ ≥ sup_(D^κ) k₃ and every 𝔰_θ^Ξ ∈ (0, 𝔰_(θ,Θ)], each number 𝔰₁ with 0 < 𝔰₁ ≤ min(𝔰_♭, c_* κ_m/2,
+𝔰_θ^Ξ) and 𝔰₁ < 8/(8 + 5k₃^Ξ), equivalently (5/8) (1 − 𝔰₁)⁻¹ 𝔰₁ k₃^Ξ < 1, satisfies [[eq:tl5-hftheta-s1]]; and for such
+a number 𝔰₁, every k₃^(ψ,Ξ) ≥ sup_(D^κ) k₃^ψ and, for N = 4, every k₃^(ψ,Ξ)(ν) ≥ sup_(D^κ) k₃^ψ(ν), the numbers 𝔵^(z,Ξ),
+𝔵^(ψ,Ξ) and 𝔵^(ψ,Ξ)_q of [[lem:tl5-hfxi-thresholds]] (b) formed with 𝔰₁ in place of 𝔰₁^Ξ lie in [0, 1), satisfy
+[[eq:tl5-hfxi-x]] with 𝔰₁ in place of 𝔰₁^Ξ, and satisfy 𝔵^(ψ,Ξ) ≤ 𝔵^(z,Ξ) and 𝔵^(ψ,Ξ)_q ≤ 𝔵^(z,Ξ). For positive lower
+bounds m₁ and m₂ of inf_(D^κ) 2cκ′/(c² + κ′²) and inf_(D^κ) 2κc/(1 + κ²c²), the number min(ϑ₁ m₁, ϑ₂ m₂) is such a
+number 𝔰_θ^Ξ, and so is (2√2 + 1) 𝔰_θ′ for every 𝔰_θ′ ∈ (0, 𝔰_(θ,v)]. Every 𝔰₁^Ξ of [[lem:tl5-hfxi-thresholds]] (b) is
+such a number 𝔰₁, with the same k₃^Ξ and 𝔰_θ^Ξ.
+
+(c) Each number through which 𝔰₁ enters the constants of (a) is nondecreasing in 𝔰₁: these are the numbers of
+[[lem:tl5-hfxi-thresholds]] (c) other than the right sides of [[eq:tl5-hfxi-x]], formed with 𝔰₁ in place of 𝔰₁^Ξ, for
+each υ > 0. So are the right sides of [[eq:tl5-hfxi-x]] formed with 𝔰₁, which bound the numbers of (a) from below, and,
+for fixed k₃^Ξ, k₃^(ψ,Ξ) and k₃^(ψ,Ξ)(ν), the numbers 𝔵^(z,Ξ), 𝔵^(ψ,Ξ) and 𝔵^(ψ,Ξ)_q of (b).
+
+(d) Let 𝔰₁^Ξ, 𝔵^(z,Ξ), 𝔵^(ψ,Ξ) and 𝔵^(ψ,Ξ)_q be as in [[lem:tl5-hfxi-thresholds]] (a), with 𝔵^(ψ,Ξ) ≤ 𝔵^(z,Ξ). Then
+𝔰₁ := 𝔰₁^Ξ and these numbers are as in (a). Each constant with index Θ formed as in (a) is at most the one with index ψ
+formed with the same numbers as in [[lem:tl5-hfxi-thresholds]] (a) that it replaces, and η_Θ ≥ η_ψ; if η_ψ > 0 and
+4A_ψ B_ψ < 1, then A_Θ ≤ A_ψ, B_Θ ≤ B_ψ, Y_Θ ≤ Y_ψ and 𝔰_*^Θ ≤ 𝔰_*^ψ. So the hypotheses of [[lem:tl5-hfxi-thresholds]]
+(a) imply those of (a).
+
+(e) [[lem:tl5-hfxi-rates]] (c) holds with [[thm:tl5-hftheta4]] and [[thm:tl5-hftheta]] in place of [[thm:tl5-hfpsi4]]
+and [[thm:tl5-hfpsi]], as it stands.
+
+(f) [[lem:tl5-hfxi-data]] holds in the setting of [[thm:tl5-hftheta4]] or of [[thm:tl5-hftheta]], with or without the
+replacements of (a), with A_Θ, Y_Θ, 𝔰_*^Θ, the closing condition [[eq:tl5-hftheta-closing4]] or
+[[eq:tl5-hftheta-closing]] and the threshold 𝔰₁ in place of A_ψ, Y_ψ, 𝔰_*^ψ, the closing condition and the threshold
+there, and with A_Θ^Ξ, Y_Θ^Ξ and 𝔰_*^(Θ,Ξ) the numbers A_Θ, Y_Θ and 𝔰_*^Θ formed with δ^Ξ in place of δ_w; its part (b)
+holds as stated.
+
+(g) [[lem:tl5-hfxi-choices]] holds with [[thm:tl5-hftheta4]] and [[thm:tl5-hftheta]] in place of [[thm:tl5-hfpsi4]] and
+[[thm:tl5-hfpsi]], with the ranges these state, which are those of [[thm:tl5-hfpsi4]] and [[thm:tl5-hfpsi]].
+
+*Proof.* (a) As 𝔰₁ is a number, 𝔰₁ sup_(D^κ) (5/8) (1 − 𝔰₁)⁻¹ k₃ is the right side of the first inequality of
+[[eq:tl5-hfxi-x]] formed with 𝔰₁, so it is at most 𝔵^(z,Ξ) < 1, and 𝔰₁ satisfies [[eq:tl5-hftheta-s1]]. Let 𝔵^z, 𝔵^ψ and
+𝔵^ψ_q be formed with 𝔰₁, as in [[def:tl5-hftheta-constants]]: they are the right sides of [[eq:tl5-hfxi-x]] formed with
+𝔰₁, so 𝔵^z ≤ 𝔵^(z,Ξ), 𝔵^ψ ≤ 𝔵^(ψ,Ξ) and 𝔵^ψ_q ≤ 𝔵^(ψ,Ξ)_q. The proofs of [[thm:tl5-hftheta4]] and [[thm:tl5-hftheta]]
+are those of [[thm:tl5-hfpsi4]] and [[thm:tl5-hfpsi]] with 𝔰₁ in place of 𝔰₁^v and with the changes they state, the
+bounds at a point and on the faces being those of [[lem:tl5-hftheta-small]] and [[lem:tl5-hftheta-rec]] under 𝔰 ≤ 𝔰₁. In
+these proofs and in those of the lemmas they cite, 𝔵^z, 𝔵^ψ and 𝔵^ψ_q enter in six ways only.
+
+(i) Through the products of 𝔰 with the constants of absorption, the factor (5/8) (1 − 𝔰₁)⁻¹ included, which are at most
+𝔵^z, 𝔵^ψ or 𝔵^ψ_q at the points of Q(a, b) where 𝔰 ≤ 𝔰₁ (proof of [[lem:tl5-hftheta-small]], (iii)). Each of these
+products is at most the corresponding right side of [[eq:tl5-hfxi-x]] formed with 𝔰₁, so at most 𝔵^(z,Ξ), 𝔵^(ψ,Ξ) or
+𝔵^(ψ,Ξ)_q.
+
+(ii) Through the absorptions, each of which bounds a quantity m ≥ 0 from m ≤ ℓ + y m′, with y one of these products and
+m′ ≥ 0, by solving for m with the number that bounds y in place of y (proof of [[lem:tl5-hfxi-thresholds]] (a), (iii));
+among them are the inductions that close with R := (L + 2𝔵^z X)/(1 − 𝔵^z), as L + 𝔵^z (2X + R) = R, and the passages
+from 𝔰_g ≤ m + 𝔵 𝔰_g to 𝔰_g ≤ m/(1 − 𝔵) and from t ≤ 1 + 𝔵 t to t ≤ 1/(1 − 𝔵), with 𝔵 = 𝔵^z, 𝔵^ψ or 𝔵^ψ_q (proof of
+[[lem:tl5-hftheta-small]], (iii)). With 𝔵′ the one of 𝔵^(z,Ξ), 𝔵^(ψ,Ξ) and 𝔵^(ψ,Ξ)_q that bounds y by (i), m ≤ ℓ + y m′
+gives m ≤ ℓ + 𝔵′ m′, which is solved in the same way, as 𝔵′ < 1; so R^Ξ := (L + 2𝔵′ X)/(1 − 𝔵′) satisfies L + 𝔵′
+(2X + R^Ξ) = R^Ξ. At N = 4 also through (1 − 𝔵^ψ)⁻¹ ≤ (1 − 𝔵^ψ_q)⁻¹, by which [[def:tl5-hfpsi-constants]] replaces the
+factor of [[lem:tl5-hfpsi-point]] (a) by that of (b); here 𝔵^ψ ≤ 𝔵^ψ_q ≤ 𝔵^(ψ,Ξ)_q, the first inequality by the proof of
+[[lem:tl5-hfpsi-point]], which uses only k₃^ψ ≤ k₃^ψ(ν) at every point, so (1 − 𝔵^ψ)⁻¹ ≤ (1 − 𝔵^(ψ,Ξ)_q)⁻¹.
+
+(iii) In the induction of [[lem:tl5-hftheta-rec]]. Let X^(Θ,Ξ) be X^Θ of [[eq:tl5-hftheta-rec]] formed with 𝔵^(ψ,Ξ) in
+place of 𝔵^ψ, in its form with k₁^(j,μ,p) or with k₁^(D,r) and k₁^r, and P^Ξ := k₂^z ϱ(p)/(1 − 𝔵^(z,Ξ)); both are
+nonnegative. As in that proof, fix q, j and a word C with |C| ≤ j, and suppose that at q, for every word C′ with |C′|
+< |C|, |D̂²Ψ_(C′)| ≤ μ^(−(|C′|+1)/2) X^(Θ,Ξ) + w_(C′) P^Ξ, with the weights w_(C′) of that proof. Then
+[[eq:tl5-hfpsi-nl]], with X := X^(Θ,Ξ) and with w_C P^Ξ in place of its number P, gives (1 − 𝔰₁)⁻¹ |𝔑′_C| ≤ 𝔵^ψ
+μ^(−(|C|+1)/2) (2𝒥_g + X^(Θ,Ξ)) + 𝔵^z w_C P^Ξ, and so the same with 𝔵^(ψ,Ξ) and 𝔵^(z,Ξ) in place of 𝔵^ψ and 𝔵^z, the
+factors being nonnegative. As X^(Θ,Ξ) = k₁^D 𝒟_g + (k₁^(j,μ,p) − k₁^D + 2𝔵^(ψ,Ξ)) 𝒥_g + 𝔵^(ψ,Ξ) X^(Θ,Ξ) and P^Ξ = k₂^z
+ϱ(p) + 𝔵^(z,Ξ) P^Ξ, the induction closes as there, and the bound of the second derivatives holds with X^(Θ,Ξ) and P^Ξ in
+place of X^Θ and P; likewise in the form with k₁^(D,r) and k₁^r.
+
+(iv) In the second derivatives of the proof of [[thm:tl5-hftheta4]], through 𝔵^ψ (2𝒥_g + X^Θ) = 𝔵^ψ (k₁^D 𝒟_g +
+(k₁^p − k₁^D + 2) 𝒥_g)/(1 − 𝔵^ψ) for the nonlinear terms of one pair. By (iii) these terms are at most 𝔵^(ψ,Ξ) (2𝒥_g +
+X^(Θ,Ξ)), and the identity holds with 𝔵^(ψ,Ξ) and X^(Θ,Ξ), as 2(1 − 𝔵^(ψ,Ξ)) + 2𝔵^(ψ,Ξ) = 2.
+
+(v) In the persistence of regularity at level four, through 𝔵^z < 1, which holds as 𝔵^z ≤ 𝔵^(z,Ξ) < 1; the bound of the
+second derivatives used there is by a constant times 𝒥₁ + ϱ whose value enters no constant of the theorem.
+
+(vi) In the last claims of the theorems, which compare the constants formed with 𝔰₁ = 𝔰₁^v with those with index ψ; the
+existence does not use them.
+
+No other property of these numbers enters these proofs. For the bounds of [[sec:tl5-hfz]] to [[sec:tl5-hfpsi]] this is
+the proof of [[lem:tl5-hftheta-small]], by which the bounds 𝔰₁^v ≤ 1/16, 𝔵 ≤ 1/4 and 𝔵^z ≤ 1/6 enter only comparisons of
+constants, the last claims of [[lem:tl5-hfz-abs]] (𝔵^z ≤ 2𝔵/3 ≤ 1/6) and of [[lem:tl5-hfz-c1]] (C₁^z ≤ C₁^x and
+C_(1,ϱ)^z ≤ C_(1,ϱ)) among them, which that lemma excepts; and the changes in the proofs of [[thm:tl5-hftheta4]] and
+[[thm:tl5-hftheta]] use these numbers as in (iii)–(vi) only. So no comparison of constants is assumed of the numbers of
+(a), and 𝔵^(z,Ξ) may be any number of [𝔵^z, 1). In Step 1 the hypotheses η₀ < 𝔰₁ and 𝔰_*^Θ < 𝔰₁, with the constants of
+(a), make the set Σ_* of that proof contain 1/2 and be open, a number 𝔜 with 𝔰_*^Θ[𝔜] < 𝔰₁ being chosen as in the proof
+of [[thm:tl5-hfc]], and 𝔰₁ ≤ min(𝔰_♭, c_* κ_m/2, 𝔰_(θ,Θ)) gives the rest of that step. The bounds at a point and on the
+faces, and the constants, are formed from 𝔵^z, 𝔵^ψ and 𝔵^ψ_q in the same way for all their values in [0, 1); so the
+proofs give the conclusions with the constants of (a).
+
+(b) If 𝔰₁ ≤ min(𝔰_♭, c_* κ_m/2, 𝔰_θ^Ξ), then 𝔰₁ ≤ min(𝔰_♭, c_* κ_m/2, 𝔰_(θ,Θ)), as 𝔰_θ^Ξ ≤ 𝔰_(θ,Θ). As 0 < 𝔰₁ ≤
+𝔰_♭ ≤ 1/8, (5/8) (1 − 𝔰₁)⁻¹ 𝔰₁ k₃^Ξ < 1 is 5𝔰₁ k₃^Ξ < 8(1 − 𝔰₁), that is 𝔰₁ (8 + 5k₃^Ξ) < 8; and as 𝔰₁ is a number and
+k₃^Ξ ≥ sup k₃, 𝔰₁ sup_(D^κ) (5/8) (1 − 𝔰₁)⁻¹ k₃ ≤ (5/8) (1 − 𝔰₁)⁻¹ 𝔰₁ k₃^Ξ = 𝔵^(z,Ξ) < 1. So 𝔰₁ satisfies
+[[eq:tl5-hftheta-s1]]. At every point k₃^ψ ≤ k₃ ([[lem:tl5-hfpsi-nl]]) and, for N = 4, k₃^ψ(ν) ≤ k₃ (proof of
+[[lem:tl5-hfpsi-point]]); so min(k₃^(ψ,Ξ), k₃^Ξ) ≥ sup k₃^ψ and min(k₃^(ψ,Ξ)(ν), k₃^Ξ) ≥ sup k₃^ψ(ν), which gives
+[[eq:tl5-hfxi-x]] with 𝔰₁, and min(·, k₃^Ξ) ≤ k₃^Ξ gives the order, so that the three numbers lie in [0, 𝔵^(z,Ξ)] ⊂
+[0, 1). As ϑ₁, ϑ₂ > 0, 0 < min(ϑ₁ m₁, ϑ₂ m₂) ≤ min(ϑ₁ inf 2cκ′/(c² + κ′²), ϑ₂ inf 2κc/(1 + κ²c²)) = 𝔰_(θ,Θ); and
+(2√2 + 1) 𝔰_θ′ ≤ (2√2 + 1) 𝔰_(θ,v) ≤ 𝔰_(θ,Θ) by [[lem:tl5-hftheta-quasi]] (c). Last, a number 𝔰₁^Ξ of
+[[lem:tl5-hfxi-thresholds]] (b) satisfies 0 < 𝔰₁^Ξ ≤ 𝔰_♭/2 ≤ 𝔰_♭, 𝔰₁^Ξ ≤ c_* κ_m/2 and 𝔰₁^Ξ ≤ 𝔰_θ^Ξ with 𝔰_θ^Ξ ∈ (0,
+𝔰_(θ,v)] ⊂ (0, 𝔰_(θ,Θ)], and (5/8) (1 − 𝔰₁^Ξ)⁻¹ 𝔰₁^Ξ k₃^Ξ ≤ 1/6 < 1 by [[lem:tl5-hfxi-thresholds]] (b).
+
+(c) By [[def:tl5-hftheta-constants]], 𝔰₁ enters the constants with index Θ where 𝔰₁^v enters those with index ψ: in 𝔨_♯,
+in the numbers formed from 𝔥 = 𝔰₁ in [[lem:tl5-hfk-rec]], [[lem:tl5-hfr-rec]] and [[lem:tl5-hfr-fam]], in the factors
+(1 − 𝔰₁)⁻¹, in the factors 𝔰₁ of ϱ in the errors, and in 𝔵^z, 𝔵^ψ and 𝔵^ψ_q, which (a) replaces by numbers that do not
+depend on 𝔰₁ and that are at least the right sides of [[eq:tl5-hfxi-x]]. These are the numbers of
+[[lem:tl5-hfxi-thresholds]] (c) other than the right sides of [[eq:tl5-hfxi-x]], and the proof of that part, which
+treats these right sides too, holds for every 𝔥 ∈ [0, 1) and every s ∈ [0, 1); here 𝔰₁ ≤ 1/8. The numbers of (b) are
+(5/8) 𝔰₁ (1 − 𝔰₁)⁻¹ times nonnegative numbers that do not depend on 𝔰₁.
+
+(d) 𝔰₁^Ξ ≤ 𝔰₁^v = min(𝔰₀/2, c_* κ_m/2, 𝔰_(θ,v)), with 𝔰₀/2 ≤ 𝔰_♭ and 𝔰_(θ,v) ≤ 𝔰_(θ,Θ) by [[lem:tl5-hftheta-quasi]] (c);
+so 𝔰₁ := 𝔰₁^Ξ and the numbers, which lie in [0, 1) and satisfy [[eq:tl5-hfxi-x]] with 𝔰₁^Ξ, are as in (a). By
+[[def:tl5-hftheta-constants]] the constants with index Θ are those with index ψ formed with 𝔰₁ in place of 𝔰₁^v, which
+[[lem:tl5-hfxi-thresholds]] (a) also does, with 𝔰₁^Ξ = 𝔰₁, and with 1 − 𝔵^ψ and 2𝔵^ψ in place of 1 − 𝔵^z and 2𝔵^z in the
+parts with 𝒟_g and 𝒥_g; the cap 𝔰_(θ,Θ) enters only [[eq:tl5-hftheta-s1]]. So, formed with the same numbers, the two
+sets differ only by 𝔵^(ψ,Ξ) in place of 𝔵^(z,Ξ) in these parts. As 𝔵^(ψ,Ξ) ≤ 𝔵^(z,Ξ) < 1 and (k + 2x)/(1 − x) and
+1/(1 − x) are increasing in x ∈ [0, 1) for k ≥ 0, each replaced number is at most the one it replaces; and, as in the
+proof of the last claims of [[thm:tl5-hftheta4]], every constant is nondecreasing in these numbers, through maxima,
+minima, sums, products, integrals and suprema with nonnegative coefficients. So each constant with index Θ is at most
+the one it replaces, and 𝔯^Θ ≤ 𝔯^ψ gives η_Θ ≥ η_ψ. If η_ψ > 0, then A_Θ ≤ A_ψ and B_Θ ≤ B_ψ, as A = η^(−1/2) δ_w + η⁻¹
+(ε + ε_M) and B = η⁻¹ (S_F + S_M) are nonincreasing in η > 0 and nondecreasing in the constants; if also 4A_ψ B_ψ < 1,
+then 4A_Θ B_Θ < 1, Y_Θ ≤ Y_ψ, as Y = 2A/(1 + (1 − 4AB)^(1/2)) is nondecreasing in A and B, and 𝔰_*^Θ ≤ 𝔰_*^ψ, as
+𝔰_*^ψ[𝔜] is nondecreasing in 𝔜 and in the constants. If the hypotheses of [[lem:tl5-hfxi-thresholds]] (a) hold, then η₀
+< 𝔰₁^Ξ = 𝔰₁, hypothesis (b) is the same, η_Θ ≥ η_ψ > 0, 4A_Θ B_Θ ≤ 4A_ψ B_ψ < 1 and 𝔰_*^Θ ≤ 𝔰_*^ψ < 𝔰₁; these are the
+hypotheses of (a).
+
+(e) Hypothesis (b) of [[thm:tl5-hftheta4]] and [[thm:tl5-hftheta]] is that of [[thm:tl5-hfpsi4]] and [[thm:tl5-hfpsi]],
+with the same ϑ₁, ϑ₂, a_o and a_i; and 𝔅_N, E_o^N and E_i^N of [[def:tl5-hf-coupling]] are formed from 𝔅, E_o and E_i of
+[[def:tl5-hf-blocks]], √c Ω̂³, μ and the couplings ℭ_(jj′ϰ), which the recovery ℛ_p with H = 0 defines, so none of them
+involves 𝔰₁, the cap 𝔰_(θ,Θ) or the factors θ̂₁ and θ̂₂. So the statement and the proof of [[lem:tl5-hfxi-rates]] (c)
+apply as written.
+
+(f) δ_w enters the constants with index ψ only through A_ψ (proof of [[lem:tl5-hfxi-data]] (a)), and the replacements of
+[[def:tl5-hftheta-constants]] and of (a) concern only 𝔰₁ and the numbers 𝔵^z, 𝔵^ψ and 𝔵^ψ_q; so δ_w enters the constants
+with index Θ only through A_Θ = η_Θ^(−1/2) δ_w + η_Θ⁻¹ (ε^Θ + ε_M^Θ). The proof of [[lem:tl5-hfxi-data]] (a) therefore
+applies with index Θ: as η_Θ > 0, A_Θ is nondecreasing in δ_w, so 4A_Θ B_Θ ≤ 4A_Θ^Ξ B_Θ < 1 and Y_Θ ≤ Y_Θ^Ξ; as 𝔰_*^Θ[𝔜]
+is nondecreasing in 𝔜, as 𝔰_*^ψ[𝔜] is for all values of the constants, 𝔰_*^Θ ≤ 𝔰_*^(Θ,Ξ) < 𝔰₁. So the hypotheses hold,
+and the conclusions of the theorem, or of (a), give Y_σ(g) ≤ Y_Θ ≤ Y_Θ^Ξ and 𝔰 ≤ 𝔰_*^Θ ≤ 𝔰_*^(Θ,Ξ) on D^κ. Part (b) of
+[[lem:tl5-hfxi-data]] concerns δ_w of [[def:tl5-hf-constants]] and the data on N, which are the same for all the
+theorems, and its proof uses of the rates only a_o, a_i ≥ 0.
+
+(g) The proofs of [[thm:tl5-hftheta4]] and [[thm:tl5-hftheta]] are those of [[thm:tl5-hfpsi4]] and [[thm:tl5-hfpsi]]
+with the changes they state, and rest in addition on [[lem:tl5-hftheta-quasi]], [[lem:tl5-hftheta-small]],
+[[lem:tl5-hftheta-rec]] and [[def:tl5-hftheta-constants]]. The first bounds the flux of the quasilinear term at each
+point and forms the cap 𝔰_(θ,Θ) from c, κ, κ′, ϑ₁ and ϑ₂, and uses none of υ, 𝔲₀, 𝔲₁, 𝔲_M and 𝔫. The second and the
+third concern 𝔰₁, the numbers 𝔵^z, 𝔵^ψ and 𝔵^ψ_q and the recovery at each point, and use these functions only as do the
+lemmas of [[sec:tl5-hfz]] to [[sec:tl5-hfpsi]] that they apply, with 𝔥 = 𝔰₁: [[lem:tl5-hfr-rec]] and [[lem:tl5-hfr-fam]]
+hold for every υ > 0 and every 𝔥 ∈ [0, 1), and [[lem:tl5-hfr-low]] for every υ ∈ [1/7, 7] and every 𝔥 ∈ [0, 1), as its
+proof uses of 𝔥 only the numbers it forms from 𝔥 and 𝔨_♯² > 4𝔨_tr², which the identity
+𝔨_♯² = 1 + 2𝔥(𝔥 + √2)/(1 − 𝔥)² + 4𝔨_tr² gives for every 𝔥 ∈ [0, 1). The fourth forms the constants with index Θ from
+those with index ψ, which take these functions as the proof of [[lem:tl5-hfxi-choices]] states, by replacements that
+involve none of them. So that proof applies, with [[def:tl5-hftheta-constants]] among the constants it names, and the
+ranges stated by [[thm:tl5-hftheta4]] and [[thm:tl5-hftheta]] are those of [[thm:tl5-hfpsi4]] and [[thm:tl5-hfpsi]]. ∎
+
 **Remark {#rem:tl5-hfxi-what}** (What the evaluation may use.) The thresholds: 𝔰₁^Ξ enters the constants only through the
 numbers of [[lem:tl5-hfxi-thresholds]] (c), each nondecreasing in 𝔰₁^Ξ, and the constants are nondecreasing functions of
 these numbers, through maxima, minima, sums, products, suprema and integrals with nonnegative coefficients, as in the
@@ -10280,7 +10449,12 @@ K_♯^υ(p) times a constant formed with 43^(1/2) 𝔨_Γ^υ/K_♯^υ(p) and �
 in, as in the proof of [[lem:tl5-hfk-fam]], which leaves K_♯^υ(p), 𝔨_Γ^υ and 𝔞_𝔄^υ(ΓB) with nonnegative coefficients. So
 𝔰₁^Ξ enters in the other direction only through the hypotheses η₀ < 𝔰₁^Ξ and 𝔰_*^ψ < 𝔰₁^Ξ, which compare with 𝔰₁^Ξ
 quantities formed with 𝔰₁^Ξ itself; an evaluation may fix k₃^Ξ, 𝔰_θ^Ξ and 𝔰₁^Ξ of [[lem:tl5-hfxi-thresholds]] (b) first
-and form every constant with that 𝔰₁^Ξ. The couplings: the words of one level enter [[lem:tl5-hfxi-couplings]] (a)
+and form every constant with that 𝔰₁^Ξ. For [[thm:tl5-hftheta4]] and [[thm:tl5-hftheta]] the same holds with 𝔰₁ in place
+of 𝔰₁^Ξ and 𝔰_*^Θ in place of 𝔰_*^ψ ([[lem:tl5-hfxi-theta]] (c)), 𝔵^(ψ,Ξ) entering X^Θ through (k + 2x)/(1 − x) and
+1/(1 − x), increasing in x ∈ [0, 1); there 𝔰₁ may be any number with the conditions of [[lem:tl5-hfxi-theta]] (b), which
+put 𝔰_♭ in place of 𝔰_♭/2, 𝔰₁ < 8/(8 + 5k₃^Ξ) in place of 𝔰₁ ≤ 1/(4k₃^Ξ) and a cap up to 𝔰_(θ,Θ) ≥ (2√2 + 1) 𝔰_(θ,v) in
+place of 𝔰_(θ,v), and need not give 𝔵^(z,Ξ) ≤ 1/6.
+The couplings: the words of one level enter [[lem:tl5-hfxi-couplings]] (a)
 through the Euclidean norms of their families, so no count of words appears in ℭ^Ξ and 𝔮^Ξ; the count C(j, m + 1) is that
 of the terms of [[eq:tl5-hf-system]] with a commutator differentiated m times, and the inputs are norms at one point of
 maps built from the jets of ĝ and of the fields of order at most N + 3, as in [[def:tl5-hf-coupling]]. The residual: with
