@@ -1010,6 +1010,24 @@ def _manifest_row(suffix):
     return None
 
 
+def _witness_row(basename):
+    """The released copy of a paper's PDF, as the mirror holds it.
+
+    A title released twice is held twice: one copy under the plain name and one under
+    `<stem>__<driveId><ext>`. Which of the two is the newer depends on the route that seated it
+    (a full sync gives the newest copy the plain name; drive_sync.py --adopt refuses a path another
+    Drive id holds, so it seats a newer copy under its id). The witness is therefore the copy Drive
+    modified last, whichever name it has, and an older release never answers for a newer text."""
+    stem, ext = os.path.splitext(basename)
+    held = []
+    with open(DRIVE_MANIFEST, encoding="utf-8") as fh:
+        for r in csv.DictReader(fh, delimiter="\t"):
+            name = r["repo_path"].rsplit("/", 1)[-1]
+            if name == basename or name == "%s__%s%s" % (stem, r["drive_id"], ext):
+                held.append(r)
+    return max(held, key=lambda r: r["drive_modified"]) if held else None
+
+
 SITE_URL = "https://lach-matt.github.io/Claude-Method-Works/"
 SITE_AUTHOR = "Lach, M."
 PAPERS_JS = "papers.js"
@@ -1120,7 +1138,11 @@ RESEARCH_PAPERS = {
     # (own_figures). Its PDF is the render of that text. The author's five decisions were applied the
     # same day (the title kept, a 1 meV benchmark, the readout hypothesis completed and set against
     # published bounds) and the PDF of that edition released to the Prints & Proofs folder and seated
-    # in the mirror by drive_sync.py --adopt, so its plate carries the witness like the others
+    # in the mirror by drive_sync.py --adopt, so its plate carries the witness like the others. His two
+    # further decisions of that day (the completion kept with its limit read from the published curve;
+    # the chain, the bridges, the survey, the law clause by clause and the edition restored, the
+    # manifest appendix given as a ledger) made a second edition, released and adopted the same way
+    # beside the first: the mirror holds both and _witness_row answers with the newer
     "research/warp-drive/paper/constants26/PAPER.md": {
         "slug": "constants", "short": "the twenty-six constants paper",
         "pdf": "research/warp-drive/paper/pdf/HIERARCHY-OF-THE-26-CONSTANTS.pdf", "from_repo": True, "own_figures": True,
@@ -1493,8 +1515,9 @@ def papers_block(out_dir=OUT, write=True, log=print, warp_root=None):
                     fh.write(pblob)
             pdf = {"file": prel, "bytes": len(pblob), "md5": hashlib.md5(pblob).hexdigest(), "commit": research_commit(spec["pdf"], wr)}
             # the copy the author released to the Drive folder that is the original-input witness, where
-            # the mirror holds one under the same name (drive_sync.py --adopt): its manifest md5 against this file's
-            wrow = _manifest_row("/" + os.path.basename(spec["pdf"]))
+            # the mirror holds one under the same name (drive_sync.py --adopt): its manifest md5 against this
+            # file's. Where a title was released more than once the newest release is the witness
+            wrow = _witness_row(os.path.basename(spec["pdf"]))
             if wrow:
                 pdf["witness"] = {"status": wrow["status"], "md5": wrow["md5"], "match": wrow["md5"] == pdf["md5"]}
         papers.append({
@@ -4801,10 +4824,17 @@ def selftest(warp_root=WARP_ROOT):
           ("Dynamical and Law-Deduced Hierarchy of the 26 Dimensionless Fundamental Constants: Dual-Basis Closure, RG Evolution, and UV Consistency Bounds",
            "Matthew Lach · Independent Researcher · 4 December 2026", 3, True, []))
     c26_md5 = hashlib.md5(open(c26_pdf, "rb").read()).hexdigest()
-    check("papers: its PDF is carried as the file beside it and is byte-identical to the copy released to the witness folder, mirrored ok-adopted",
+    check("papers: its PDF is carried as the file beside it and is byte-identical to the newer of the two copies released to the witness folder, mirrored ok-adopted",
           (c26["pdf"]["md5"], c26["pdf"]["bytes"], c26["pdf"].get("witness")),
           (c26_md5, os.path.getsize(c26_pdf), {"status": "ok-adopted", "md5": c26_md5, "match": True}))
-    check("papers: it links 15 arXiv and 5 DOI identifiers", (c26["arxiv"], c26["doi"]), (15, 5))
+    with open(DRIVE_MANIFEST, encoding="utf-8") as fh:
+        held26 = [r for r in csv.DictReader(fh, delimiter="\t") if r["drive_title"] == "HIERARCHY-OF-THE-26-CONSTANTS.pdf"]
+    w26 = _witness_row("HIERARCHY-OF-THE-26-CONSTANTS.pdf")
+    check("papers: the mirror holds two releases of that PDF, and the witness is the one Drive modified last and not the first row of that name",
+          (len(held26), w26["drive_modified"] == max(r["drive_modified"] for r in held26), w26["md5"] == c26_md5,
+           _witness_row("EVERYTHING-IS-RELATIVE.pdf") == _manifest_row("/EVERYTHING-IS-RELATIVE.pdf"), _witness_row("no-such-paper.pdf")),
+          (2, True, True, True, None))
+    check("papers: it links 36 arXiv and 5 DOI identifiers", (c26["arxiv"], c26["doi"]), (36, 5))
     check("papers: the index of first-order indexes paper comes from the research tree with its commit, four citations of unpublished material masked and its PDF withheld",
           (pp[3]["tree"]["path"], bool(pp[3]["tree"]["commit"]), pp[3]["pdf"], bool(pp[3]["pdf_note"]), sum(m["count"] for m in pp[3]["masked"]), sorted({m["kind"] for m in pp[3]["masked"]})),
           ("research/paper/THE-INDEX-OF-FIRST-ORDER-INDEXES.md", True, None, True, 8, ["a citation of an unpublished record", "a member's file name", "a path into the unpublished store", "the research tree's directory"]))
@@ -4848,13 +4878,13 @@ def selftest(warp_root=WARP_ROOT):
             c26_figs = [(os.path.basename(r["file"]), r["md5"]) for r in csv.DictReader(fh, delimiter="\t")]
         check("papers: the twenty-six constants paper cites nothing from the books, measured by the guard with its own section marks excluded",
               (c26_full["book_citations"], c26_full["own_section_marks"], c26_full["own_terms"]), ([], [r"§\s?\d"], []))
-        check("papers: its render carries every heading of the source, its nine tables and its three figures",
+        check("papers: its render carries every heading of the source, its fourteen tables and its three figures",
               ([h["text"] for h in c26_full["headings"]], c26_full["html"].count("<table"), c26_full["html"].count("<img ")),
-              ([re.sub(r"[*_`]", "", ln.lstrip("#").strip()) for ln in c26_lines if ln.startswith("#")], 9, 3))
+              ([re.sub(r"[*_`]", "", ln.lstrip("#").strip()) for ln in c26_lines if ln.startswith("#")], 14, 3))
         check("papers: its figures are the three its own figure record names, md5 for md5",
               sorted((os.path.basename(f["file"]), f["md5"]) for f in c26_full["figures"]), sorted(c26_figs))
-        check("papers: its ten established results are one list numbered through, the completed hypothesis's five consequences another, and its five open questions a third",
-              [x.count("<li>") for x in re.findall(r"<ol>.*?</ol>", c26_full["html"], flags=re.S)], [10, 5, 5])
+        check("papers: its fourteen established results are one list numbered through, the completed hypothesis's five consequences another, and its five open questions a third",
+              [x.count("<li>") for x in re.findall(r"<ol>.*?</ol>", c26_full["html"], flags=re.S)], [14, 5, 5])
         check("papers: its card says what the text is -- the paper as seated -- and not that the author wrote it so; every other research-tree paper keeps the author's lead",
               (c26_full["note"].startswith("the paper as seated, from the repository's research tree rather than the store"),
                "as the author wrote it" in c26_full["note"],

@@ -14,12 +14,12 @@ The full walkthrough is [Route 2](#route-2--toolsdrive_syncpy-run-locally-recomm
 
 ## 1. What is already mirrored
 
-**834 Drive files across the two mirrored folders are in `drive/`: 819 verified by md5, 15 adopted
+**835 Drive files across the two mirrored folders are in `drive/`: 819 verified by md5, 16 adopted
 by another route (`ok-adopted`).** The 819 were downloaded by this tool and verified by md5 against
-the copy Drive served. The fifteen were seated by
+the copy Drive served. The sixteen were seated by
 [`--adopt`](#--adopt--recording-a-file-this-tool-did-not-download). Fourteen were each fetched by id
 through the Drive connector, the byte count checked against Drive's metadata and no Drive md5
-available to compare. The fifteenth went the other way: it was uploaded to Drive from the
+available to compare. The last two went the other way: each was uploaded to Drive from the
 repository's copy through the connector, Drive returned the same byte count, and the Drive copy was
 not read back:
 
@@ -30,8 +30,9 @@ not read back:
 | 2026-09-24 | the ten research papers' PDFs, `The Method Prints & Proofs/01-closure-law.pdf` to `10-beyond-the-atom.pdf` | each byte-identical to its copy in `papers/method/pdf/` |
 | 2026-10-16 | `The Method Prints & Proofs/EVERYTHING-IS-RELATIVE.pdf` | byte-identical to `research/warp-drive/paper/pdf/EVERYTHING-IS-RELATIVE.pdf` |
 | 2026-12-04 | `The Method Prints & Proofs/HIERARCHY-OF-THE-26-CONSTANTS.pdf` | it is the file the upload was made from, `research/warp-drive/paper/pdf/HIERARCHY-OF-THE-26-CONSTANTS.pdf`, sent under a sha256 reference to it; released on the author's approval, the Drive copy not downloaded again |
+| 2026-12-04 | `The Method Prints & Proofs/HIERARCHY-OF-THE-26-CONSTANTS__1sD9VUTU00sNvRp-2JrbI6OGJFiOGI87A.pdf` | the second edition of the same paper, 35 pages, released later that day after the author's two further decisions: a second Drive file of the same title, since the connector cannot replace a file's content. It is the **newer** copy and is seated under its id because `--adopt` refuses a path another Drive id holds; the next full sync applies the rule and swaps the names. Byte-identical to the repository's copy at the path in the row above, which the first edition's row therefore no longer matches |
 
-None of the fifteen came from a pass over both folders, so these figures count what `MANIFEST.tsv`
+None of the sixteen came from a pass over both folders, so these figures count what `MANIFEST.tsv`
 and `PENDING.tsv` hold: a file added to Drive and never fetched is in neither. Four remain outstanding.
 `tools/docfigures.py` reads the bold sentence above and holds it against the manifest.
 

@@ -7,7 +7,7 @@ researchers and students as a research tool, not a brochure.
 
 ```sh
 python3 tools/webindex.py             # write public/data/ from the instruments
-python3 tools/webindex.py --selftest  # 387 fixtures, nothing written (about nine minutes)
+python3 tools/webindex.py --selftest  # 388 fixtures, nothing written (about nine minutes)
 python3 tools/webindex.py --verify    # public/data/ against its own manifest and the sources
 cd public && python3 -m http.server   # then open http://localhost:8000/ — or open public/index.html directly
 ```
@@ -1192,8 +1192,8 @@ a link of any other kind, and the selftest carries the case.
 **The twenty-six constants paper is the sixteenth** (`RESEARCH_PAPERS`:
 `research/warp-drive/paper/constants26/PAPER.md`, slug `constants`), seated 2026-12-04: the author's
 V13.1 manuscript read adversarially and repaired, and the first paper of the research tree in the
-house format of `papers/method/` — its directory carries the text, the check (`check.py`, 150
-obligations and 41 negative controls), the figures with their record, the source map and the audit.
+house format of `papers/method/` — its directory carries the text, the check (`check.py`, 208
+obligations and 57 negative controls), the figures with their record, the source map and the audit.
 It is read from this checkout (`from_repo`) and carries its own figures (`own_figures`): three, each
 md5 measured at build and equal to its row of `FIGURES.tsv`. The title is the manuscript's own and
 the byline is the bold line under the thesis. Its PDF,
@@ -1207,12 +1207,19 @@ this file through the Drive connector — and seated in the mirror by `drive_syn
 `ok-adopted`, 833 → 834. The plate now carries the witness and the reader prints "matches the
 released copy". What that witness is: the mirror's copy is this file, and Drive returned its byte
 count; the Drive copy was not downloaded again. **A new render is a new file** (the render is not
-byte-deterministic), so the PDF is not re-rendered without a new release. The guard measures the
+byte-deterministic), so the PDF is not re-rendered without a new release. **His two further decisions
+came later that day and made a second edition** (the completion kept, with its limit at the vacuum
+range read from the published exclusion curve; the chain, the bridges, the survey, the law clause by
+clause and the edition history restored in repaired form; the manifest appendix not carried, its
+content given as the ledger of §11): 35 pages, released as a second Drive file of the same title
+and adopted beside the first under its Drive id, 834 → 835. The mirror therefore holds two rows of
+that title, and the witness is read by `_witness_row`, which takes the copy Drive modified last
+whichever name it holds; for every other paper it returns the row `_manifest_row` did. The guard measures the
 paper's own section marks and nothing else, so it cites nothing from the books; `PUBLIC_NAMES`
 carries its path (`constants26/PAPER.md`), every house-format paper's file being `PAPER.md`. The
-selftest pins its source, commit, title, byline, the three figures against `FIGURES.tsv`, 9 tables,
-three numbered lists (10, 5, 5), the PDF's md5 and bytes and its witness, 15 arXiv and 5 DOI
-identifiers, and every heading.
+selftest pins its source, commit, title, byline, the three figures against `FIGURES.tsv`, 14 tables,
+three numbered lists (14, 5, 5), the PDF's md5 and bytes and its witness, that the witness is the
+newer of the two releases, 36 arXiv and 5 DOI identifiers, and every heading.
 
 **What that paper exposed in the renderer, repaired for every paper.** A numbered list written with
 a blank line between its items — a loose list, as GitHub reads it — had been rendered as one list

@@ -125,11 +125,11 @@ for (const vp of [DESK, PHONE]) scenario('papers', `the twenty-six constants pap
   ok('it opens at its own address under the author\'s title, with its byline', r.hash === '#paper=constants' && r.h1 === 'Dynamical and Law-Deduced Hierarchy of the 26 Dimensionless Fundamental Constants: Dual-Basis Closure, RG Evolution, and UV Consistency Bounds' && r.by === 'Matthew Lach · Independent Researcher · 4 December 2026', { hash: r.hash, h1: r.h1, by: r.by });
   ok('the contents carry every section heading', r.toc === r.heads && r.toc > 0, { toc: r.toc, heads: r.heads });
   ok('its three figures are served whole, each at the size the paper records', r.figs.length === 3 && r.figs.every((f, k) => f[0] === 200 && f[1] === r.figBytes[k]), { figs: r.figs, figBytes: r.figBytes });
-  ok('its nine tables are drawn, and its numbered lists are numbered through: ten results, five consequences, five open questions', r.tables === 9 && JSON.stringify(r.lists) === '[10,5,5]', { tables: r.tables, lists: r.lists });
+  ok('its fourteen tables are drawn, and its numbered lists are numbered through: fourteen results, five consequences, five open questions', r.tables === 14 && JSON.stringify(r.lists) === '[14,5,5]', { tables: r.tables, lists: r.lists });
   ok('the PDF is served whole and matches the released copy', r.pdf && r.pdf[0] === 200 && r.pdf[1] === r.pdfBytes && r.witness, { pdf: r.pdf, pdfBytes: r.pdfBytes, witness: r.witness });
   ok('every arXiv and DOI identifier the paper cites is linked, and no backslash escape survives', r.unlinked.length === 0 && r.escapes === 0, { unlinked: r.unlinked, escapes: r.escapes });
   ok('no horizontal scroll', !r.hscroll, r.hscroll);
-  ok('its text fits the dialog, and a table wider than the text scrolls in its own frame', f.body[0] <= f.body[1] + 1 && f.article <= f.edge && f.tables === 9 && (vp.width > 720 || f.scrolling > 0), f);
+  ok('its text fits the dialog, and a table wider than the text scrolls in its own frame', f.body[0] <= f.body[1] + 1 && f.article <= f.edge && f.tables === 14 && (vp.width > 720 || f.scrolling > 0), f);
   await p.goto(B + '#paper=tower'); await W(p, 2500);
   const g = await fits();
   ok('so does the tower paper\'s, whose tables set the width before', /^The Tower/.test(g.h1) && g.body[0] <= g.body[1] + 1 && g.article <= g.edge && g.tables > 0, g);
