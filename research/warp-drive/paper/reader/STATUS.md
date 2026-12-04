@@ -29,6 +29,12 @@ M = 124, which the rule's M = 184 removes. Still pending: the own part of (2,1)B
 the reference; then segment 0 of (1, D_A) on the checkpoint branch, whose own certificates decide the strip, and the
 Zeno production.
 
+**Resumed 2026-12-04.** Running: the reference rerun s1C_r (restarted from scratch at 07:28 UTC); round 23 (P-GRD23,
+the thresholds); S-RIG (scoping the rigorous evaluation of the constants, by the author's decision of 2026-12-04);
+APPC-PEND (Appendix C's six non-computational markers); PROD-PREP (the production of (1, D_A) and the D* pilots);
+SCOPE-D (the direction-resolved first-order step, for round 24). Agent briefs: scratchpad briefs.txt (and on the
+checkpoint branch).
+
 **Paused at the weekly usage limit (2026-11-30 ~16:30 UTC). To resume:**
 1. The layout B v-strip next to (2,1) was limited by the reference's x-resolution at M = 124 near u = −2 (B-SOLV
    §12.M). The seed 1 D_A reference is being rerun as scratchpad/bsolv/s1C_r: layout B, M = 184, n1tol 1e-62. Resume it
