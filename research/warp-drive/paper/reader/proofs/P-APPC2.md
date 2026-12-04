@@ -1304,8 +1304,9 @@ item 2; assembler check: no problems).
   58–59 for (1, D*), layout B in both, to be fixed on short pilots with the corrected reference solver (its N₁ data
   converged to the working precision) by the ratio of the order-3 certificate to the quantum and the floor between
   elements, and checked by the rule's own certificates. N_Ray = 40 was checked (NRAY): on a 30 × 30 grid of D_A at
-  (p_ξ, p_v) = (26, 39) the rule's N₁ data reach the exact fixed point of the sweep by sweep 20 and every later sweep
-  reproduces them, for seed 1 at M = 16 and 184 and for seed 2 at M = 16; it is to be rechecked on each production grid
+  (p_ξ, p_v) = (26, 39) the rule's N₁ data settle by sweep 20: at M = 16, in seeds 1 and 2, every later sweep
+  reproduces them, and at M = 184 (seed 1, the production grid) the floored sweep alternates between two states that
+  differ in three integers of G_R by at most 16 units of 2⁻³²⁰ (PROD-PREP); it is to be rechecked on each production grid
   before segment 0 (the spot value "G_R after the N_Ray sweeps" records it). N_o, N_i are fixed once the iteration's
   convergence is measured at the production M in every row; the remark [[rem:appc-rule-defined]] is then checked by the
   execution itself.

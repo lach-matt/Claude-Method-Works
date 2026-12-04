@@ -51,8 +51,9 @@ checkpoint branch).
 1e-48 and caused the interior overlap floor of about 2e-28). The references for (2, D*) and (1, D*) may need a rerun with
 it (about 28 h on two cores).
 
-**N_Ray (notes/reports/NRAY.md).** The rule's 40 sweeps on N₁ reach the exact 320-bit fixed point by sweep 20 (seeds 1
-and 2, M = 16 and 184, a 30 × 30 grid at (26, 39)); to be rechecked on each production grid before its segment 0.
+**N_Ray (notes/reports/NRAY.md).** The rule's 40 sweeps on N₁ settle by sweep 20: a fixed point at M = 16, and at
+M = 184 a 2-cycle in three integers of G_R at the 2⁻³²⁰ level (PROD-PREP). Recheck with N_Ray 40 and 41 on each
+production grid.
 
 **Saved state.** The session's working files (evaluator programs and records, B-SOLV's notes and certificates, the
 reference line for segment 0, the agent briefs) are on the never-merged branch ccr-af9edcf6-checkpoint (5de4ed47).
