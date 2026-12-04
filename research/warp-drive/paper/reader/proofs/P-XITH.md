@@ -64,8 +64,8 @@ from 𝔰_g ≤ m + 𝔵 𝔰_g to 𝔰_g ≤ m/(1 − 𝔵) and from t ≤ 1 + 
 [[lem:tl5-hftheta-small]], (iii)). With 𝔵′ the one of 𝔵^(z,Ξ), 𝔵^(ψ,Ξ) and 𝔵^(ψ,Ξ)_q that bounds y by (i), m ≤ ℓ + y m′
 gives m ≤ ℓ + 𝔵′ m′, which is solved in the same way, as 𝔵′ < 1; so R^Ξ := (L + 2𝔵′ X)/(1 − 𝔵′) satisfies L + 𝔵′
 (2X + R^Ξ) = R^Ξ. At N = 4 also through (1 − 𝔵^ψ)⁻¹ ≤ (1 − 𝔵^ψ_q)⁻¹, by which [[def:tl5-hfpsi-constants]] replaces the
-factor of [[lem:tl5-hfpsi-point]] (a) by that of (b); as 𝔵^ψ ≤ 𝔵^ψ_q ≤ 𝔵^(ψ,Ξ)_q by [[lem:tl5-hfpsi-point]], (1 − 𝔵^ψ)⁻¹
-≤ (1 − 𝔵^(ψ,Ξ)_q)⁻¹.
+factor of [[lem:tl5-hfpsi-point]] (a) by that of (b); here 𝔵^ψ ≤ 𝔵^ψ_q ≤ 𝔵^(ψ,Ξ)_q, the first inequality by the proof of
+[[lem:tl5-hfpsi-point]], which uses only k₃^ψ ≤ k₃^ψ(ν) at every point, so (1 − 𝔵^ψ)⁻¹ ≤ (1 − 𝔵^(ψ,Ξ)_q)⁻¹.
 
 (iii) In the induction of [[lem:tl5-hftheta-rec]]. Let X^(Θ,Ξ) be X^Θ of [[eq:tl5-hftheta-rec]] formed with 𝔵^(ψ,Ξ) in
 place of 𝔵^ψ, in its form with k₁^(j,μ,p) or with k₁^(D,r) and k₁^r, and P^Ξ := k₂^z ϱ(p)/(1 − 𝔵^(z,Ξ)); both are
@@ -248,7 +248,8 @@ Remark 57.306. That is the only printed number that changes: the assembler's map
 before and after the merge, differs in that one entry and the new label (5,439 labels before, 5,440 after). The lemma
 has no labelled display, so no display number is taken or moved (the last display of the chapter stays (57.218)); no
 section number moves. The chapter grows from 10,292 to 10,466 lines: sec:tl5-hfxi at 87:9897–10466, the lemma at
-87:10281–10442, the remark at 87:10444–10466.
+87:10281–10442, the remark at 87:10444–10466. These positions and the count are with item 4; without it the chapter has
+10,465 lines and each position is one less.
 
 *6. The concurrent draft on the residual.* No line of [[lem:tl5-hfxi-residual]] or [[def:tl5-hfxi-terms]] is touched,
 nor the remark's sentence on the residual (lines 10286–10288); the nearest changed line of the remark is 10283. Of the
@@ -262,7 +263,7 @@ once in the chapter, at 87:4964, as counts of monomials local to that proof (che
 sec:tl5-hf).
 
 *8. Checked.* In a scratch copy of the reader tree at HEAD 50f7165b with items 1–4 merged (the chapter 10,466 lines, md5
-4f166a4b): the lint of the chapters reports 0 hits (5,440 labels); the assembler check reports 0 problems; the in-memory
+bc1425dd): the lint of the chapters reports 0 hits (5,440 labels); the assembler check reports 0 problems; the in-memory
 check of the assembled text prints [] 0. Every new or changed line has at most 120 characters, and at most 120 once its
 labels resolve; the one line of 121 characters in item 2's new text is the old line 9906, kept.
 
@@ -293,11 +294,11 @@ number 𝔰₁^Ξ of [[lem:tl5-hfxi-thresholds]] (b), 𝔵^(z,Ξ) ≤ 1/6 does h
 
 *[[lem:tl5-hfxi-thresholds]].* Carries over, as (a)–(d). What changes: 𝔰₁ is free, so no threshold has to be formed from
 bounds, only the conditions on 𝔰₁ verified; the cap is 𝔰_♭, not 𝔰_♭/2; 𝔰₁ ≤ 1/(4k₃^Ξ) becomes 𝔰₁ < 8/(8 + 5k₃^Ξ), that
-is 𝔵^(z,Ξ) < 1 in place of 𝔵^(z,Ξ) ≤ 1/6, larger by the factor 32k₃^Ξ/(8 + 5k₃^Ξ), which tends to 6.4 for large k₃^Ξ;
-the cap 𝔰_θ^Ξ may be as large as 𝔰_(θ,Θ) ≥ (2√2 + 1) 𝔰_(θ,v), a lower bound of which (2√2 + 1) times any 𝔰_θ^Ξ of
-[[lem:tl5-hfxi-thresholds]] (b) gives; X^Θ takes 𝔵^(ψ,Ξ), its induction closing with any upper bounds 𝔵^(ψ,Ξ), 𝔵^(z,Ξ) <
-1; the recovery numbers are formed with 𝔥 = 𝔰₁ ≤ 1/8, for which the monotonicity of [[lem:tl5-hfxi-thresholds]] (c)
-holds as its proof is on [0, 1).
+is 𝔵^(z,Ξ) < 1 in place of 𝔵^(z,Ξ) ≤ 1/6, larger by the factor 32k₃^Ξ/(8 + 5k₃^Ξ) when k₃^Ξ > 8/27, which tends to 6.4
+for large k₃^Ξ (for k₃^Ξ ≤ 8/27 both are at least 27/32 > 𝔰_♭ and neither binds); the cap 𝔰_θ^Ξ may be as large as
+𝔰_(θ,Θ) ≥ (2√2 + 1) 𝔰_(θ,v), a lower bound of which (2√2 + 1) times any 𝔰_θ^Ξ of [[lem:tl5-hfxi-thresholds]] (b) gives;
+X^Θ takes 𝔵^(ψ,Ξ), its induction closing with any upper bounds 𝔵^(ψ,Ξ), 𝔵^(z,Ξ) < 1; the recovery numbers are formed
+with 𝔥 = 𝔰₁ ≤ 1/8, for which the monotonicity of [[lem:tl5-hfxi-thresholds]] (c) holds as its proof is on [0, 1).
 
 *[[lem:tl5-hfxi-rates]] (c).* Carries over as it stands, (e): hypothesis (b) of the theorems with index Θ is that of
 those with index ψ, and 𝔅_N, E_o^N, E_i^N are formed from the background and the couplings at H = 0
