@@ -97,6 +97,14 @@ question, criterion and stop, its result deciding whether the next one runs.
 Asked whether seed 1 on D* should be computed and certified too (under the rule it is a question of cost, not of reach),
 the author: "Yes, include it". So all three cases are certified: seed 1 on D_A and on D*, seed 2 on D*.
 
+## 2026-12-04: the reference rerun and the production share the cores; element files pushed
+
+Asked, after PROD-PREP costed the production of (1, D_A) at about 31 hours on four cores (the same as the reference
+rerun s1C_r), whether production, the reference, or both should have the cores, the author chose **both, sharing the
+cores** (two threads each, equal priority). Asked whether the production's element files (1.14 GB for segment 0, 2.16 GB
+for the case) should be pushed to the never-merged checkpoint branch beside the hand-offs, the author chose **push them**
+(in 95 MB parts).
+
 ## 2026-12-04: the certificate targets are to be proved, not sampled
 
 Appendix C's targets come from the continuation theorem's constants, which the evaluations (G0…) compute as suprema
