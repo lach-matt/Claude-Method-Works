@@ -42,8 +42,8 @@ the numbers
 satisfy [[eq:tl5-hfxi-x]], 𝔵^(ψ,Ξ) ≤ 𝔵^(z,Ξ) and 𝔵^(ψ,Ξ)_q ≤ 𝔵^(z,Ξ), and 𝔵^(z,Ξ) ≤ 1/6.
 
 (c) Each number through which 𝔰₁^Ξ enters the constants of (a) is nondecreasing in 𝔰₁^Ξ: 𝔨_♯(𝔰₁^Ξ), (1 − 𝔰₁^Ξ)⁻¹, the
-factors 𝔰₁^Ξ, the numbers 𝔨_tr, 𝔨_T(υ), 𝔨_R(υ), K_♯^υ, K_rec^r, 𝔷₁^υ, 𝔷₂^υ and 𝔨_Γ^υ of [[lem:tl5-hfr-rec]] and
-[[lem:tl5-hfr-fam]] formed with 𝔥 = 𝔰₁^Ξ, for each υ > 0, and the right sides of [[eq:tl5-hfxi-x]].
+factors 𝔰₁^Ξ, the numbers 𝔨_tr, 𝔨_T(υ), 𝔨_R(υ), K_♯^υ, K_rec^r, 𝔷₁^υ, 𝔷₂^υ, 𝔨_Γ^υ and 𝔞_𝔄^υ(ΓB) of [[lem:tl5-hfr-rec]]
+and [[lem:tl5-hfr-fam]] formed with 𝔥 = 𝔰₁^Ξ, for each υ > 0, and the right sides of [[eq:tl5-hfxi-x]].
 
 *Proof.* (a) The proof of [[thm:tl5-hfpsi4]] is that of [[thm:tl5-hfj4]] with two changes, and each theorem from
 [[thm:tl5-hfv]] on is proved by the proof of the theorem it extends, with changes; the same holds for [[thm:tl5-hfpsi]]
@@ -100,8 +100,9 @@ on [0, 1). By the identity 𝔨_♯² = 1 + 2𝔥(𝔥 + √2)/(1 − 𝔥)² + 
 
     𝔨_T(υ)² = 1 + 2𝔥(𝔥 + √2)/(1 − 𝔥)² + (1 + 3υ) 𝔨_tr²,      𝔨_R(υ)² = 1 + 2𝔥(𝔥 + √2)/(1 − 𝔥)² + (3 + υ⁻¹) 𝔨_tr²,
 
-both increasing in 𝔥 for each υ > 0. K_♯^υ, 𝔷₁^υ, 𝔷₂^υ and 𝔨_Γ^υ are nondecreasing in 𝔨_T(υ) and 𝔨_R(υ), and K_rec^r =
-inf_(υ>0) K_♯^υ is nondecreasing as an infimum of nondecreasing functions. ∎
+both increasing in 𝔥 for each υ > 0. K_♯^υ, 𝔷₁^υ, 𝔷₂^υ, 𝔨_Γ^υ and 𝔞_𝔄^υ(ΓB), the norm of a map whose components are
+multiplied by 𝔨_T(υ) |T(p)|⁻¹ or 𝔨_R(υ) λ_M(p)^(−1/2), are nondecreasing in 𝔨_T(υ) and 𝔨_R(υ), and K_rec^r = inf_(υ>0)
+K_♯^υ is nondecreasing as an infimum of nondecreasing functions. ∎
 
 **Definition {#def:tl5-hfxi-terms}** (The terms of one commutator.) Let N ≥ 1 and p ∈ D̄. For a word K = (Z₁, …, Z_(m+1))
 in Γ, 0 ≤ m ≤ N − 1, let 𝔭_K := 𝔏_(Z₁) ⋯ 𝔏_(Z_m) 𝒦[π^(Z_(m+1))], a second-order operator as in [[def:tl5-hf-triples]],
@@ -113,7 +114,7 @@ linear in a family v = (v_Z)_(Z∈Γ) of covariant 3-tensors at p, symmetric in 
 (D̂ℒ_ZΨ)_Z, and in tensors D, Y and L of the types of D̂Ψ, Ψ and L̂Ψ. For such a 3-tensor D put ξ₊[D] := D(E₀, ·, ·) +
 D(E₁, ·, ·), ξ₋[D] := D(E₀, ·, ·) − D(E₁, ·, ·) and ξ_∥[D] := (D(f_j, ·, ·))_j, and for a jet (D, Y) also ξ₀ := Y, so
 that ξ_ϰ[(D̂Ψ, Ψ)] is the component ξ_ϰ of [[def:tl5-hf-blocks]]; a 3-tensor or a jet has only a ϰ-component if its other
-components vanish. For ϰ ∈ {+, −, ∥, 0} let ℳ_(m,ϰ), ℱ_(m,ϰ) and ℋ_m be the operator norms at p of the maps
+components vanish. For ϰ ∈ {+, −, ∥, 0} let ℳ_(m,ϰ), ℋ_m and ℱ_(m,ϰ) be the operator norms at p of the maps
 
     v ↦ (𝔭²_K · ℛ^V v)_K,      L ↦ (𝔭²_K · ℛ^L L)_K,
     (D, Y) ↦ (𝔭²_K · (ℛ^D D + ℛ^Y Y) + 𝔭¹_K · D + 𝔭⁰_K · Y)_K,
@@ -128,13 +129,13 @@ being 0 and v_Z normed by |v_Z|, of the norm of L ↦ 𝔭²_K · ℛ^L L, and o
 **Lemma {#lem:tl5-hfxi-couplings}** (The couplings through the terms of one commutator.) Let N ≥ 1 and p ∈ D̄, and let
 ℳ_(m,ϰ), ℱ_(m,ϰ), ℋ_m, ℳ′_m, ℱ′_m and ℋ′_m, 0 ≤ m ≤ N − 1, be the numbers of [[def:tl5-hfxi-terms]] at p, or any numbers
 at least as large. Define numbers for 0 ≤ j′ ≤ j ≤ N and ϰ ∈ {+, −, ∥, 0} by induction on j: ℭ^Ξ_(00ϰ) := 𝒜^Ξ_(00) := 0,
-𝔮^Ξ_(jj) := 𝒬^Ξ_(jj) := 1, all four are 0 when j′ > j, and for j ≥ 1, with the binomial coefficients C(j, m + 1) and
-Kronecker's δ,
+𝔮^Ξ_(jj) := 𝒬^Ξ_(jj) := 1, all four are 0 when j′ > j, and for j ≥ 1 and j′ ≤ j, for 𝔮^Ξ and 𝒬^Ξ only j′ < j, with the
+binomial coefficients C(j, m + 1) and Kronecker's δ,
 
     ℭ^Ξ_(jj′ϰ) := Σ_(m=0)^(j−1) C(j, m + 1) (δ_(j′,j−m) ℳ_(m,ϰ) + δ_(j′,j−1−m) ℱ_(m,ϰ) + ℋ_m ℭ^Ξ_(j−1−m,j′,ϰ)),
     𝒜^Ξ_(jj′) := Σ_(m=0)^(j−1) C(j, m + 1) (δ_(j′,j−m) ℳ′_m + δ_(j′,j−1−m) ℱ′_m + ℋ′_m 𝒜^Ξ_(j−1−m,j′)),
     𝔮^Ξ_(jj′) := Σ_(m=0)^(j−1) C(j, m + 1) ℋ_m 𝔮^Ξ_(j−1−m,j′),
-    𝒬^Ξ_(jj′) := Σ_(m=0)^(j−1) C(j, m + 1) ℋ′_m 𝒬^Ξ_(j−1−m,j′)      (j′ < j).          {#eq:tl5-hfxi-recursion}
+    𝒬^Ξ_(jj′) := Σ_(m=0)^(j−1) C(j, m + 1) ℋ′_m 𝒬^Ξ_(j−1−m,j′).                        {#eq:tl5-hfxi-recursion}
 
 Then at p, with the maps 𝔄_IJ and 𝔔_IJ and the numbers ℭ_(jj′ϰ) and 𝔮_(jj′) of [[def:tl5-hf-coupling]]:
 
@@ -247,11 +248,12 @@ where 𝒴_(q,U,α) := μ^((k−|α|)/2) sup |a^U_α ℒ^(J∖U) 𝒲_q| 𝒩_α
 
 so 𝒢_(j′)(V) ≤ 7^(j′/2) max_(|J|=j′) 𝒢_J(V). Then s_N[2R̂ic] ≤ 2B^Ξ 𝒢^q(V) at that point.
 
-(c) Let V₁, …, V_L be open sets of the kind above with closures in 𝒪 that cover the set of the (u, v) of D^κ, with
-numbers B^Ξ_ℓ for V_ℓ and k₀ ≥ N, and with numbers q_(jj′,ℓ) at least 𝔮_(jj′) on the closure of V_ℓ times S³; let 𝒢_ℓ be
-𝒢^q(V_ℓ) formed with them, and 𝒢(p) the largest 𝒢_ℓ with (u, v)(p) in the closure of V_ℓ. If f ≥ 0 and B^Ξ_ℓ ≤ f
-e^(φ_ℓ/2) for every ℓ, with φ_ℓ the infimum of φ over the points of D^κ whose (u, v) lies in the closure of V_ℓ, then
-𝒮[s_N[2R̂ic]] ≤ 2f 𝒮₀[𝒢], with 𝒮 of [[eq:tl5-hf-source]] for a = u*, b = v* and 𝒮₀ the same with φ replaced by 0.
+(c) Let V₁, …, V_L be open sets of the kind above whose closures lie in 𝒪 and cover the set of the (u, v) of D^κ (the
+sets themselves need not cover it), with numbers B^Ξ_ℓ for V_ℓ and k₀ ≥ N, and with numbers q_(jj′,ℓ) at least 𝔮_(jj′) on
+the closure of V_ℓ times S³; let 𝒢_ℓ be 𝒢^q(V_ℓ) formed with them, and 𝒢(p) the largest 𝒢_ℓ with (u, v)(p) in the closure
+of V_ℓ. If f ≥ 0 and B^Ξ_ℓ ≤ f e^(φ_ℓ/2) for every ℓ, with φ_ℓ the infimum of φ over the points of D^κ whose (u, v) lies
+in the closure of V_ℓ, then 𝒮[s_N[2R̂ic]] ≤ 2f 𝒮₀[𝒢], with 𝒮 of [[eq:tl5-hf-source]] for a = u*, b = v* and 𝒮₀ the same
+with φ replaced by 0.
 
 (d) With 1 in place of μ, k₀ ≥ N − 1 and the sets of (c), ϱ(p) ≤ 2 max_ℓ max_(|J|≤N−1) 𝒢_J(V_ℓ) B^Ξ_ℓ at every p ∈ D^κ,
 with ϱ of [[lem:tl5-hf-linfty]], at level four of [[lem:tl5-hf4-linfty]], and the numbers 𝒢_J(V_ℓ) and B^Ξ_ℓ formed with
@@ -302,10 +304,10 @@ for numbers θ_ϰ and t_ϰλ as in [[lem:tl5-hf-allocation]] for the constant ma
 are at least the numbers α_o and α_i of [[eq:tl5-hf-alpha]] formed with these matrices.
 
 (c) In [[thm:tl5-hfpsi4]] and [[thm:tl5-hfpsi]], hypothesis (b) holds if the hypothesis of (a) above holds with 𝔐 := 𝔅_N,
-ℰ_o := E_o^N, ℰ_i := E_i^N and the rates (1 − ϑ₁) a_o and (1 − ϑ₂) a_i in place of a_o and a_i; any matrix of upper
-bounds on 𝒰_ℓ ∩ D^κ of the entries of 𝔅_N serves as 𝔐̄_ℓ, among them that of [[eq:tl5-hf-bn]] formed with upper bounds of
-the entries of 𝔅 and of √c Ω̂³ and with the numbers ℭ^Ξ_(jj′ϰ) of [[lem:tl5-hfxi-couplings]], formed from upper bounds
-there of the numbers of [[def:tl5-hfxi-terms]], in place of the ℭ_(jj′ϰ).
+ℰ_o := E_o^N, ℰ_i := E_i^N and the rates (1 − ϑ₁) a_o and (1 − ϑ₂) a_i in place of a_o and a_i; any symmetric matrix of
+upper bounds on 𝒰_ℓ ∩ D^κ of the entries of 𝔅_N serves as 𝔐̄_ℓ, among them that of [[eq:tl5-hf-bn]] formed with upper
+bounds of the entries of 𝔅 and of √c Ω̂³ and with the numbers ℭ^Ξ_(jj′ϰ) of [[lem:tl5-hfxi-couplings]], formed from upper
+bounds there of the numbers of [[def:tl5-hfxi-terms]], in place of the ℭ_(jj′ϰ).
 
 *Proof.* (a) Let p ∈ D^κ, ℓ with p ∈ 𝒰_ℓ, and n with nonnegative entries. Then a_o(τ₁(p)) + κ a_i(τ₂(p)) ≥ α_ℓ + κ β_ℓ ≥
 0 and a_i(τ₂(p)) + κ′ a_o(τ₁(p)) ≥ β_ℓ + κ′ α_ℓ ≥ 0, nᵀ ℰ_o(p) n ≥ nᵀ Ē_(o,ℓ) n ≥ 0, nᵀ ℰ_i(p) n ≥ nᵀ Ē_(i,ℓ) n ≥ 0, and
@@ -348,16 +350,17 @@ e_i[Ψ] = Ω̂² (|w₋|² + |∇̸Ψ|²) + 2Ω̂² z |Ψ|², and |w_±|² is at
 
 **Lemma {#lem:tl5-hfxi-choices}** (What the theorems use of the free functions.) In the proofs of [[thm:tl5-hfpsi4]] and
 [[thm:tl5-hfpsi]] and of the results they rest on, the functions υ, 𝔲₀, 𝔲₁, 𝔲_M (for N = 4) and 𝔫 are used only through
-their values at single points and through the continuity of the functions of the point formed from them; no derivative
-and no modulus of continuity of them is used. So their hypotheses on these functions are continuity on D̄ and the ranges
-they state (υ > 0, or υ ∈ [1/7, 7] for N ≥ 6; 𝔲₀, 𝔲₁ and 𝔲_M positive; 𝔫 ∈ [0, 1]), and nothing more. In particular these
-hypotheses hold for functions fixed before the constants are evaluated that are continuous on D̄ and, on each of finitely
-many closed cells covering D̄, multilinear in coordinates of the cell, with values at the vertices of the cells in these
-ranges.
+their values at single points and through the continuity of the functions formed from them on the curves, the leaves and
+the faces; no derivative and no modulus of continuity of them is used. So their hypotheses on these functions are
+continuity on D̄ and the ranges they state (υ > 0, or υ ∈ [1/7, 7] for N ≥ 6; 𝔲₀, 𝔲₁ and 𝔲_M positive; 𝔫 ∈ [0, 1]), and
+nothing more. In particular these hypotheses hold for functions fixed before the constants are evaluated that are
+continuous on D̄ and, on each of finitely many closed cells covering D̄, multilinear in coordinates of the cell, with
+values at the vertices of the cells in these ranges.
 
 *Proof.* The function υ enters through [[lem:tl5-hfr-rec]], [[lem:tl5-hfr-fam]] and [[lem:tl5-hfr-low]]: at each point p
-at which a bound is formed they are applied with the number υ(p), and they hold for every number υ > 0; the constants
-formed with these bounds ([[def:tl5-hfr-constants]], [[lem:tl5-hfa-c1]], [[def:tl5-hfa-constants]], [[lem:tl5-hfj-face]],
+at which a bound is formed they are applied with the number υ(p), and they hold for every number υ > 0,
+[[lem:tl5-hfr-low]], used for N ≥ 6, for every υ ∈ [1/7, 7]; the constants formed with these bounds
+([[def:tl5-hfr-constants]], [[lem:tl5-hfa-c1]], [[def:tl5-hfa-constants]], [[lem:tl5-hfj-face]],
 [[def:tl5-hfj-constants]] and [[def:tl5-hfpsi-constants]]) take υ only through υ(p). The weights 𝔲₀, 𝔲₁ and 𝔲_M enter
 through [[lem:tl5-hfe-face]], [[lem:tl5-hfa-face]] and [[lem:tl5-hfj-forms]], where at each point of a curve 2⟨B,
 ℒ_(∂_γ)B⟩₀ ≤ 𝔲 |B|₀² + 𝔲⁻¹ |ℒ_(∂_γ)B|₀² for the value 𝔲 there, and the result is integrated along the curves and over the
@@ -368,27 +371,30 @@ smaller, the set where the first way is used being closed as the coefficients ar
 through [[lem:tl5-hfj-conv]], at each point. Of the continuity, the proofs use that the functions formed with these
 functions on the curves, the leaves and the faces are continuous, so that they are integrated and bounded by their
 suprema there (the proofs of [[lem:tl5-hfa-c1]] and [[lem:tl5-hfj-face]] use nothing else of them), and that the
-functions of the point formed with them are continuous, as the definitions of the constants, which take suprema and
-integrals of them, presuppose. No step differentiates these functions or bounds their differences. Finally, a function
-that is multilinear on a cell takes at each point of the cell a convex combination of its values at the vertices, so it
-lies in every interval that contains these. ∎
+functions of the point formed with them are bounded, as the suprema in the definitions of the constants need; these need
+not be continuous (𝔣₂^(o,j) and 𝔣₂^(i,j) of [[lem:tl5-hfj-conv]] are formed with 𝔫 by a choice at each point), and no
+step uses their continuity. No step differentiates these functions or bounds their differences. Finally, a function that
+is multilinear on a cell takes at each point of the cell a convex combination of its values at the vertices, so it lies
+in every interval that contains these. ∎
 
 **Remark {#rem:tl5-hfxi-what}** (What the evaluation may use.) The thresholds: 𝔰₁^Ξ enters the constants only through the
 numbers of [[lem:tl5-hfxi-thresholds]] (c), each nondecreasing in 𝔰₁^Ξ, and the constants are nondecreasing functions of
 these numbers, through maxima, minima, sums, products, suprema and integrals with nonnegative coefficients, as in the
-proofs of the last claims of [[thm:tl5-hfpsi4]] and of the theorems it extends. So 𝔰₁^Ξ enters in the other direction
-only through the hypotheses η₀ < 𝔰₁^Ξ and 𝔰_*^ψ < 𝔰₁^Ξ, which compare with 𝔰₁^Ξ quantities formed with 𝔰₁^Ξ itself; an
-evaluation may fix k₃^Ξ, 𝔰_θ^Ξ and 𝔰₁^Ξ of [[lem:tl5-hfxi-thresholds]] (b) first and form every constant with that 𝔰₁^Ξ.
-The couplings: the words of one level enter [[lem:tl5-hfxi-couplings]] (a) through the Euclidean norms of their families,
-so no count of words appears in ℭ^Ξ and 𝔮^Ξ; the count C(j, m + 1) is that of the terms of [[eq:tl5-hf-system]] with a
-commutator differentiated m times, and the inputs are norms at one point of maps built from the jets of ĝ and of the
-fields of order at most N + 3, as in [[def:tl5-hf-coupling]]. The residual: with the targets f e^(φ_ℓ/2) of the cells,
-[[lem:tl5-hfxi-residual]] (c) bounds the error 𝒮[s_N[2R̂ic]] by f times 2𝒮₀[𝒢], and (d) converts bounds of the unweighted
-derivatives of order at most N − 1 of the f̃_ab into a bound of ϱ. The rates: [[lem:tl5-hfxi-rates]] has no margin in its
-statement; rates that satisfy its hypothesis on the cells of a covering are admissible, whatever the size of the cells.
-The data: a closing condition verified with [[lem:tl5-hfxi-data]] (a) names its budget δ^Ξ, and δ_w ≤ δ^Ξ is then a
-condition on the data on N and on the background there, which (b) reduces to bounds of Ψ_I, D̂Ψ_I and H on N. None of
-these statements changes a constant or a closing condition.
+proofs of the last claims of [[thm:tl5-hfpsi4]] and of the theorems it extends; in C₁^υ(ΓB) of [[lem:tl5-hfr-fam]],
+K_♯^υ(p) times a constant formed with 43^(1/2) 𝔨_Γ^υ/K_♯^υ(p) and 𝔞_𝔄^υ(ΓB)/K_♯^υ(p), the factor K_♯^υ(p) is multiplied
+in, as in the proof of [[lem:tl5-hfk-fam]], which leaves K_♯^υ(p), 𝔨_Γ^υ and 𝔞_𝔄^υ(ΓB) with nonnegative coefficients. So
+𝔰₁^Ξ enters in the other direction only through the hypotheses η₀ < 𝔰₁^Ξ and 𝔰_*^ψ < 𝔰₁^Ξ, which compare with 𝔰₁^Ξ
+quantities formed with 𝔰₁^Ξ itself; an evaluation may fix k₃^Ξ, 𝔰_θ^Ξ and 𝔰₁^Ξ of [[lem:tl5-hfxi-thresholds]] (b) first
+and form every constant with that 𝔰₁^Ξ. The couplings: the words of one level enter [[lem:tl5-hfxi-couplings]] (a)
+through the Euclidean norms of their families, so no count of words appears in ℭ^Ξ and 𝔮^Ξ; the count C(j, m + 1) is that
+of the terms of [[eq:tl5-hf-system]] with a commutator differentiated m times, and the inputs are norms at one point of
+maps built from the jets of ĝ and of the fields of order at most N + 3, as in [[def:tl5-hf-coupling]]. The residual: with
+the targets f e^(φ_ℓ/2) of the cells, [[lem:tl5-hfxi-residual]] (c) bounds the error 𝒮[s_N[2R̂ic]] by f times 2𝒮₀[𝒢], and
+(d) converts bounds of the unweighted derivatives of order at most N − 1 of the f̃_ab into a bound of ϱ. The rates:
+[[lem:tl5-hfxi-rates]] has no margin in its statement; rates that satisfy its hypothesis on the cells of a covering are
+admissible, whatever the size of the cells. The data: a closing condition verified with [[lem:tl5-hfxi-data]] (a) names
+its budget δ^Ξ, and δ_w ≤ δ^Ξ is then a condition on the data on N and on the background there, which (b) reduces to
+bounds of Ψ_I, D̂Ψ_I and H on N. None of these statements changes a constant or a closing condition.
 
 ### Placement
 
@@ -412,34 +418,37 @@ unchanged. As for [[thm:tl5-hf]] and [[thm:tl5-hf4]], the hypotheses of [[thm:tl
 established in this paper for no background at 10 l5.
 [[sec:tl5-hfxi]] states what an evaluation of the constants of [[thm:tl5-hfpsi4]] and [[thm:tl5-hfpsi]] by bounds needs.
 
-*3. Numbers.* No number already printed changes. Merged at HEAD 56924576 the section is Section 57.37, with
-Lemma 57.291 (lem:tl5-hfxi-thresholds), Definition 57.292, Lemmas 57.293–57.297 (couplings, residual, rates, data,
-choices), Remark 57.298 and the displays (57.209)–(57.211); the chapter has 10,034 lines, the section at 87:9644–10034.
+*3. Numbers.* No number already printed changes. Merged at HEAD 56924576 the section is Section 57.37, with Lemma 57.291
+(lem:tl5-hfxi-thresholds), Definition 57.292, Lemmas 57.293–57.297 (couplings, residual, rates, data, choices), Remark
+57.298 and the displays (57.209)–(57.211); the chapter has 10,040 lines, the section at 87:9644–10040.
 
 *4. Order with P-GRD23.* P-GRD23 (the values of the thresholds; its draft, under way, has the section sec:tl5-hftheta
 with new theorems at both levels) is also placed after [[rem:tl5-hfpsi-what]]. The two files are independent: neither
-section cites the other or edits the other's text, and their labels, index letters (Ξ here, Θ there) and symbols do not
-meet. Proposed order: P-GRD23's section first and this one last in the chapter, as this section concerns the evaluation
-of the constants and is not a round of sharpening. If P-GRD23 is merged first, this section goes after the last line of
-P-GRD23's closing remark, and the pointer line of item 2, whose text names [[thm:tl5-hfpsi4]] and [[thm:tl5-hfpsi]]
-explicitly and so needs no change, is appended to that remark instead of to [[rem:tl5-hfpsi-what]]. If this section is
-merged first, P-GRD23's section is inserted between [[rem:tl5-hfpsi-what]] and this section, and the pointer line moves
-to P-GRD23's closing remark in the same way. In either order the numbers of item 3 shift by P-GRD23's counts. This
-section speaks of [[thm:tl5-hfpsi4]] and [[thm:tl5-hfpsi]] only. Of its statements, [[def:tl5-hfxi-terms]],
+section cites the other or edits the other's text, and their labels and index letters (Ξ here, Θ there) do not meet; of
+the symbols only 𝒫 and 𝒬 occur in both, in P-GRD23's draft proof-locally, in its lemma on the quasilinear term, and with
+other decorations. Proposed order: P-GRD23's section first and this one last in the chapter, as this section concerns the
+evaluation of the constants and is not a round of sharpening. If P-GRD23 is merged first, this section goes after the
+last line of P-GRD23's closing remark, and the pointer line of item 2, whose text names [[thm:tl5-hfpsi4]] and
+[[thm:tl5-hfpsi]] explicitly and so needs no change, is appended to that remark instead of to [[rem:tl5-hfpsi-what]]. If
+this section is merged first, P-GRD23's section is inserted between [[rem:tl5-hfpsi-what]] and this section, and the
+pointer line moves to P-GRD23's closing remark in the same way. In either order the numbers of item 3 shift by P-GRD23's
+counts. This section speaks of [[thm:tl5-hfpsi4]] and [[thm:tl5-hfpsi]] only. Of its statements, [[def:tl5-hfxi-terms]],
 [[lem:tl5-hfxi-couplings]], [[lem:tl5-hfxi-residual]] and [[lem:tl5-hfxi-rates]] (a), (b) concern objects common to all
 the theorems of the chapter (the couplings, the residual's error 𝒮[s_N[2R̂ic]] and ϱ, admissibility), and apply to
 P-GRD23's theorems as they stand; [[lem:tl5-hfxi-thresholds]], [[lem:tl5-hfxi-rates]] (c), [[lem:tl5-hfxi-data]] and
 [[lem:tl5-hfxi-choices]] are stated for [[thm:tl5-hfpsi4]] and [[thm:tl5-hfpsi]], and a sentence extending them to
-P-GRD23's theorems, if those are merged, is for that round or the coordinator (P-GRD23's draft takes its 𝔰₁ freely
-under conditions that contain sup k₃; the argument of [[lem:tl5-hfxi-thresholds]] (a) replaces such a supremum by an
-upper bound in the same way).
+P-GRD23's theorems, if those are merged, is for that round or the coordinator (P-GRD23's draft takes its 𝔰₁ freely under
+conditions that contain sup k₃; the argument of [[lem:tl5-hfxi-thresholds]] (a) replaces such a supremum by an upper
+bound in the same way).
 
 *5. Appendix C (notes only; proofs/P-APPC2.md, md5 9986b695, is not touched).*
    - The weighted certificate B_ij of its sec:appc-outcomes, compared with f_ij, is B^Ξ of [[lem:tl5-hfxi-residual]] for
-     the element's chart, k₀ = 4: the largest over the eight f̃_ab and |β| ≤ 4 of μ^(|β|/2) B^(ab)_(ij,β). Then
-     [[lem:tl5-hfxi-residual]] (c) gives 𝒮[s₄[2R̂ic]] ≤ 2f 𝒮₀[𝒢]: the conversion constant of f is 2𝒮₀[𝒢], with 𝒢 the
-     cell function of (c), whose words enter with 𝒢_J (the program's single factor 2√15 √72 R⁻⁴ per order is replaced by
-     𝒢_J, which [[lem:tl5-hf-residual]] (e) and the chain rule make explicit).
+     the element's chart, with V the interior of the use interval U_ij, k₀ = 4: the largest over the eight f̃_ab and |β|
+     ≤ 4 of μ^(|β|/2) B^(ab)_(ij,β). Its certificates bound suprema over U_ij, and the U_ij, the closures of these V,
+     cover the region, as (c) asks. The name B_ij is also that of the element's box in its def:appc-layout. Then
+     [[lem:tl5-hfxi-residual]] (c) gives 𝒮[s₄[2R̂ic]] ≤ 2f 𝒮₀[𝒢]: the conversion constant of f is 2𝒮₀[𝒢], with 𝒢 the cell
+     function of (c), whose words enter with 𝒢_J (the program's single factor 2√15 √72 R⁻⁴ per order is replaced by 𝒢_J,
+     which [[lem:tl5-hf-residual]] (e) and the chain rule make explicit).
    - Its target ϱ_t bounds the unweighted derivatives of order at most 3 of the f̃_ab, while the closing uses ϱ, a bound
      of |ℒ^J(2R̂ic)|, |J| ≤ 3. [[lem:tl5-hfxi-residual]] (d) converts the one into the other with the factor 2 max_J
      𝒢_J(V_ℓ) formed with μ = 1; the present evaluation takes the target ϱ/10 as ϱ_t without this factor. Which of the
@@ -448,14 +457,14 @@ upper bound in the same way).
      the statement by which rates fixed as functions are verified on cells, and could be cited there.
 
 *6. The index Ξ.* The labels have the prefix tl5-hfxi, and Ξ is the index of the bounds this section introduces (ℭ^Ξ,
-𝔮^Ξ, 𝒜^Ξ, 𝒬^Ξ, 𝔰₁^Ξ, 𝔰_θ^Ξ, 𝔵^(z,Ξ), 𝔵^(ψ,Ξ), 𝔵^(ψ,Ξ)_q, k₃^Ξ, k₃^(ψ,Ξ), B^Ξ, δ^Ξ). In chapter 87 at HEAD 56924576
-the capital Ξ occurs only at 87:1773–1794 (the map Ξ of sec:tl5-cip-existence), none after the heading of sec:tl5-hf;
-no label has the prefix tl5-hfxi and no constant carries the index Ξ (checked by grep). Section letters taken: none, 4,
-g, s, t, q, v, w, x, y, z, p, u, d, e, c, f, k, n, r, a, j, ψ; χ reserved by P-GRD21 (unmerged, which uses Ξ_K
-proof-locally); Θ in P-GRD23's draft. The lowercase ξ (the jets ξ_ϰ) is a different letter. The other new symbols, ℳ,
-ℱ, ℋ, 𝒜, 𝒬, 𝒢, 𝒩, 𝒫, 𝒴, 𝒰 and 𝔘, do not occur after the heading of sec:tl5-hf (𝒜, 𝒢, 𝒩, 𝒫 and 𝒰 occur only in
-proofs of sec:tl5-cip, far before), and t_(ab), k₀, α⁺ and B_(ab,β) are local to [[lem:tl5-hfxi-residual]], where t is
-the chart variable as in Appendix C. Near-clashes a reader may flag: K₁₃ etc. beside the bounds k₃^Ξ (lower case on
+𝔮^Ξ, 𝒜^Ξ, 𝒬^Ξ, 𝔰₁^Ξ, 𝔰_θ^Ξ, 𝔵^(z,Ξ), 𝔵^(ψ,Ξ), 𝔵^(ψ,Ξ)_q, k₃^Ξ, k₃^(ψ,Ξ), B^Ξ, δ^Ξ). In chapter 87 at HEAD 56924576 the
+capital Ξ occurs only at 87:1827–2619 (23 lines, the maps Ξ of sec:tl5-cip-existence and sec:tl5-wg-first-stage), none
+after the heading of sec:tl5-hf; no label has the prefix tl5-hfxi and no constant carries the index Ξ (checked by grep).
+Section letters taken: none, 4, g, s, t, q, v, w, x, y, z, p, u, d, e, c, f, k, n, r, a, j, ψ; χ reserved by P-GRD21
+(unmerged, which uses Ξ_K proof-locally); Θ in P-GRD23's draft. The lowercase ξ (the jets ξ_ϰ) is a different letter. The
+other new symbols, ℳ, ℱ, ℋ, 𝒜, 𝒬, 𝒢, 𝒩, 𝒫, 𝒴, 𝒰 and 𝔘, do not occur after the heading of sec:tl5-hf (𝒜, 𝒢, 𝒩, 𝒫, 𝒬 and 𝒰
+occur only before it, at 87:1175–3491), and t_(ab), k₀, α⁺ and B_(ab,β) are local to [[lem:tl5-hfxi-residual]], where t
+is the chart variable as in Appendix C. Near-clashes a reader may flag: K₁₃ etc. beside the bounds k₃^Ξ (lower case on
 purpose); 𝔐̄_ℓ, Ē_(o,ℓ) beside 𝔐, ℰ_o of [[def:tl5-hf-rates]]; 𝔅_N (the bulk matrix) beside B^Ξ (the certificate).
 
 *7. Checked.* In a scratch tree at HEAD 56924576 with the section and the pointer line merged as items 1 and 2: the lint
@@ -470,12 +479,12 @@ those of this file:
     sec:tl5-hfxi	paper/reader/proofs/P-RIG0.md@PENDING:1	P-RIG0, section	new; at the end of ch:ten-l5, after rem:tl5-hfpsi-what (after P-GRD23's section if that is merged); what an evaluation of the constants of thm:tl5-hfpsi4 and thm:tl5-hfpsi by upper bounds on cells needs; changes no constant
     lem:tl5-hfxi-thresholds	paper/reader/proofs/P-RIG0.md@PENDING:17	P-RIG0, Lemma	thm:tl5-hfpsi4 and thm:tl5-hfpsi hold with any s_1^Xi in (0, s_1^v] in place of s_1^v and any x^(z,Xi), x^(psi,Xi), x^(psi,Xi)_q in [0,1) above s_1^Xi sup (5/8)(1-s_1^Xi)^-1 k_3, k_3^psi, k_3^psi(nu), used in every constant and hypothesis; from upper bounds k_3^Xi of sup k_3 and lower bounds of s_(theta,v): s_1^Xi = min(min(s_flat, 1/(2k_3^Xi))/2, c_* kappa_m/2, s_theta^Xi), x <= 1/6; every number through which s_1^Xi enters is nondecreasing in it
     eq:tl5-hfxi-x	paper/reader/proofs/P-RIG0.md@PENDING:25	P-RIG0, display	new; the absorption numbers from bounds
-    def:tl5-hfxi-terms	paper/reader/proofs/P-RIG0.md@PENDING:106	P-RIG0, Definition	the terms of one commutator: p_K = L_(Z_1)...L_(Z_m) K[pi^(Z_(m+1))], R_p = R^V + R^D + R^Y + R^L; the stacked norms M_(m,kappa), F_(m,kappa), H_m over the words K of length m+1 and the per-word M'_m, F'_m, H'_m
-    lem:tl5-hfxi-couplings	paper/reader/proofs/P-RIG0.md@PENDING:128	P-RIG0, Lemma	C_(jj'kappa) <= C^Xi, q_(jj') <= q^Xi, sum_(|J|=j') ||A_IJ|| <= A^Xi_(jj'), sum ||Q_IJ|| <= Q^Xi_(jj') by the recursion over the levels with the binomial counts C(j, m+1); hence B_N, s_N, alpha_A, q_1, the sums in k_3 and the norms a_A (a_A^upsilon <= K_sharp^upsilon a_A); component weights 2^(-1/2), 1
-    eq:tl5-hfxi-recursion	paper/reader/proofs/P-RIG0.md@PENDING:137	P-RIG0, display	new; the recursion of the coupling bounds
-    lem:tl5-hfxi-residual	paper/reader/proofs/P-RIG0.md@PENDING:219	P-RIG0, Lemma	mu^(k/2)|L^J Ric| <= G_J(V) B^Xi from the derivatives of the eight f~_ab in a chart (t(u), (v-m')/h', x), by lem:tl5-hf-residual (e), the chain rule and the Leibniz rule; G_(j') <= 7^(j'/2) max G_J; s_N[2Ric] <= 2 B^Xi G^q; with cell targets f e^(phi_l/2), S[s_N[2Ric]] <= 2f S_0[G]; with mu = 1 the bound of rho
-    eq:tl5-hfxi-residual	paper/reader/proofs/P-RIG0.md@PENDING:236	P-RIG0, display	new; the conversion constant of one word
-    lem:tl5-hfxi-rates	paper/reader/proofs/P-RIG0.md@PENDING:290	P-RIG0, Lemma	admissibility is pointwise and monotone: entrywise upper bounds of M, lower bounds of E_o, E_i and lower bounds of the rates on the cells of a covering with the matrix condition (or the allocation of lem:tl5-hf-allocation) on each cell give admissible rates; for hypothesis (b) of thm:tl5-hfpsi4/thm:tl5-hfpsi with B_N bounded through C^Xi
-    lem:tl5-hfxi-data	paper/reader/proofs/P-RIG0.md@PENDING:324	P-RIG0, Lemma	delta_w as a budget: the hypotheses with delta^Xi >= delta_w in place of delta_w imply them as stated, Y_psi <= Y_psi^Xi, s_*^psi <= s_*^(psi,Xi); delta_w^2 bounded by integrals over N_1 and N_0 of |D Psi_I|^2, |Psi_I|^2 and |H| of the data
-    lem:tl5-hfxi-choices	paper/reader/proofs/P-RIG0.md@PENDING:349	P-RIG0, Lemma	upsilon, u_0, u_1, u_M and n enter only through their values at points and the continuity of what is formed from them; continuity and the ranges suffice; continuous piecewise multilinear functions fixed in advance satisfy them
-    rem:tl5-hfxi-what	paper/reader/proofs/P-RIG0.md@PENDING:376	P-RIG0, Remark	what the evaluation may use; s_1^Xi enters in the other direction only through eta_0 < s_1^Xi and s_*^psi < s_1^Xi
+    def:tl5-hfxi-terms	paper/reader/proofs/P-RIG0.md@PENDING:107	P-RIG0, Definition	the terms of one commutator: p_K = L_(Z_1)...L_(Z_m) K[pi^(Z_(m+1))], R_p = R^V + R^D + R^Y + R^L; the stacked norms M_(m,kappa), F_(m,kappa), H_m over the words K of length m+1 and the per-word M'_m, F'_m, H'_m
+    lem:tl5-hfxi-couplings	paper/reader/proofs/P-RIG0.md@PENDING:129	P-RIG0, Lemma	C_(jj'kappa) <= C^Xi, q_(jj') <= q^Xi, sum_(|J|=j') ||A_IJ|| <= A^Xi_(jj'), sum ||Q_IJ|| <= Q^Xi_(jj') by the recursion over the levels with the binomial counts C(j, m+1); hence B_N, s_N, alpha_A, q_1, the sums in k_3 and the norms a_A (a_A^upsilon <= K_sharp^upsilon a_A); component weights 2^(-1/2), 1
+    eq:tl5-hfxi-recursion	paper/reader/proofs/P-RIG0.md@PENDING:138	P-RIG0, display	new; the recursion of the coupling bounds
+    lem:tl5-hfxi-residual	paper/reader/proofs/P-RIG0.md@PENDING:220	P-RIG0, Lemma	mu^(k/2)|L^J Ric| <= G_J(V) B^Xi from the derivatives of the eight f~_ab in a chart (t(u), (v-m')/h', x), by lem:tl5-hf-residual (e), the chain rule and the Leibniz rule; G_(j') <= 7^(j'/2) max G_J; s_N[2Ric] <= 2 B^Xi G^q; with cell targets f e^(phi_l/2), S[s_N[2Ric]] <= 2f S_0[G]; with mu = 1 the bound of rho
+    eq:tl5-hfxi-residual	paper/reader/proofs/P-RIG0.md@PENDING:237	P-RIG0, display	new; the conversion constant of one word
+    lem:tl5-hfxi-rates	paper/reader/proofs/P-RIG0.md@PENDING:292	P-RIG0, Lemma	admissibility is pointwise and monotone: entrywise upper bounds of M, lower bounds of E_o, E_i and lower bounds of the rates on the cells of a covering with the matrix condition (or the allocation of lem:tl5-hf-allocation) on each cell give admissible rates; for hypothesis (b) of thm:tl5-hfpsi4/thm:tl5-hfpsi with B_N bounded through C^Xi
+    lem:tl5-hfxi-data	paper/reader/proofs/P-RIG0.md@PENDING:326	P-RIG0, Lemma	delta_w as a budget: the hypotheses with delta^Xi >= delta_w in place of delta_w imply them as stated, Y_psi <= Y_psi^Xi, s_*^psi <= s_*^(psi,Xi); delta_w^2 bounded by integrals over N_1 and N_0 of |D Psi_I|^2, |Psi_I|^2 and |H| of the data
+    lem:tl5-hfxi-choices	paper/reader/proofs/P-RIG0.md@PENDING:351	P-RIG0, Lemma	upsilon, u_0, u_1, u_M and n enter only through their values at points and the continuity of what is formed from them on curves, leaves and faces; continuity and the ranges suffice; continuous piecewise multilinear functions fixed in advance satisfy them
+    rem:tl5-hfxi-what	paper/reader/proofs/P-RIG0.md@PENDING:380	P-RIG0, Remark	what the evaluation may use; s_1^Xi enters in the other direction only through eta_0 < s_1^Xi and s_*^psi < s_1^Xi
