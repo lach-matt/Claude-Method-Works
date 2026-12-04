@@ -97,6 +97,14 @@ question, criterion and stop, its result deciding whether the next one runs.
 Asked whether seed 1 on D* should be computed and certified too (under the rule it is a question of cost, not of reach),
 the author: "Yes, include it". So all three cases are certified: seed 1 on D_A and on D*, seed 2 on D*.
 
+## 2026-12-04: the certificate targets are to be proved, not sampled
+
+Appendix C's targets come from the continuation theorem's constants, which the evaluations (G0…) compute as suprema
+over grids of sample points. Asked how the targets should be established (proved rigorously by interval evaluation of
+the constants over the whole domain, grid values with a stated margin, or later), the author chose: **prove them
+rigorously.** The targets marker of Appendix C ([[pending:computational-appc-targets]]) stays open until a rigorous
+evaluation bounds every constant the targets use.
+
 ## 2026-11-28: where the runs' hand-off files are kept
 
 Each Zeno segment of the production runs ends with a hand-off file (the exact solution on its last line, from which
