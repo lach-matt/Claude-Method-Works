@@ -2,6 +2,30 @@
 
 **Final build (2026-11-20).** Every chapter CONFIRMED. PAPER.md assembled (4,579 labels, 0 problems; paper lint 0 hits; md5 ed137936047ddf5c5bd45a2fe9fe4fa3); PDF 1,948 A4 pages, no element over the measure, committed as research/warp-drive/paper/pdf/FIVE-DIMENSIONAL-VAIDYA-READERS-EDITION.pdf.
 
+## Work in progress (2026-12-04, 18:45 UTC)
+
+**Merged since the resumption** (chapter 87: 10,466 lines, 5,440 labels; lint 0 hits; assemble --check 0 problems):
+- sec:tl5-hftheta (Section 57.37, round 23, P-GRD23): the thresholds, thm:tl5-hftheta4 and thm:tl5-hftheta;
+- sec:tl5-hfxi (Section 57.38, P-RIG0): the honest conversion of the residual and the constants, stated for a proved
+  evaluation;
+- lem:tl5-hfxi-theta (Lemma 57.305, P-XITH): sec:tl5-hfxi extended to the round-23 theorems.
+
+**Running.**
+- G0x: the evaluation of round 23 and the re-pinned targets (to notes/reports/G0x.md).
+- P-RES2: the residual conversion sharpened (writer); then a reader, then the merge.
+- P-GRD24: round 24, the direction-resolved first-order step (writer); merged after P-RES2.
+- The reference rerun s1C_r (layout B, M = 184): column 4 of 30, about 2 h per column on two threads.
+- Production segment 0 of (1, D_A) (rule run, two threads): 47 of 480 cells at 18:40 UTC, about 250 s per cell, so it
+  should end near 2026-12-06 00:00 UTC. Then seg_finish.sh 0 with the element file pushed to the checkpoint branch in
+  95 MB parts (the author's decision of 2026-12-04), and segments 1 to 5.
+
+**Next, in order.** Appendix C's targets re-pinned from G0x and its statement of ϱ_t with the factor 2 max 𝒢_J; the
+rigorous evaluation of the constants (stages S2 to S4 of S-RIG, by the author's decision that the targets are proved,
+not sampled); the post-processing of s1C_r and the v-strip against the target; the D* pilots; then the rebuild of
+PAPER.md and the PDF.
+
+## Earlier record (superseded by the section above)
+
 ## Work in progress (2026-11-30, paused for the usage budget)
 
 **Continuation constants, chapter 87 (rounds P-GRD19 to P-GRD22).** Each round: writer, independent reader, fixed copy
