@@ -24,8 +24,9 @@ on the leaf, and b the vector field β ∂_x, tangent to the leaves. In the char
 [[eq:tl5-cip-form]] with these W, γ and b, the term −4e^(2W) du dv standing for −2e^(2W) (du ⊗ dv + dv ⊗ du). We show
 that γ extends to a smooth field of positive definite metrics on the leaves of 𝒪 × S³ and b to a smooth vector field
 tangent to them. Then the right side of [[eq:tl5-cip-form]], formed with W and these extensions in any chart y of S³, is
-a smooth symmetric tensor field on 𝒪 × S³ that does not depend on the chart and equals g where |x| < 1; by
-[[lem:tl5-cip-form]] (a) it is Lorentzian and in double-null form.
+a smooth symmetric tensor field on 𝒪 × S³ that does not depend on the chart and equals g where |x| < 1. In the coframe
+(du, dv, dy^A − b^A du) it is block diagonal, with the block ((0, −2e^(2W)), (−2e^(2W), 0)) and the positive definite γ,
+so it is a metric; by [[lem:tl5-cip-form]] (a) it is Lorentzian and in double-null form.
 
 On {|x| < 1} both claims hold in the charts (x, φ1, φ2), as 1 + x and 1 − x are positive there. Near {x = 1}, where
 z₁ ≠ 0, take the chart (φ1, ξ¹, ξ²) with z₁ = (1 − |ξ|²)^(1/2) e^(iφ1) and z₂ = ξ¹ + iξ², for |ξ| < 1 and φ1 in an open
@@ -101,12 +102,12 @@ Leibniz rule; and at every point with |x| < 1
 and the same holds for Δ₂/(1 − x), with 1 − x in place of 1 + x and the suprema over x < y < 1 and x ≤ y < 1.
 
 (e) Let V ⊂ 𝒪 and let J have length k. The supremum of |ℒ^J R̂ic| over V × S³ is at most the sum, over the terms of
-[[eq:tl5-hf-residual-lie]], of the supremum of |a^U_α ℒ^(J∖U) 𝒲_q| over V × S³ times that of |∂^α r_q| over
-V × (−1, 1), with two changes for r_q = Δ₁/(1 + x): the latter supremum is replaced by the bound of the first inequality
-of (d), and each term with U = {1, …, k} and |α| = k by twice the supremum of |a^U_α ρ⁻¹ e^(−2P)| over V × S³ times that
-of |∂^αΔ₁| over V × (−1, 1); likewise for Δ₂/(1 − x), with e^(−2Q). Every derivative of the f̃_ab, Δ₁ and Δ₂ in this
-bound is of order at most k, and by the Leibniz rule ∂^αΔ₁ and ∂^αΔ₂ are sums of products of derivatives of order at
-most |α| of e^(2P), e^(2Q), e^(−2S), f̃_11, f̃_22 and f̃_xx.
+[[eq:tl5-hf-residual-lie]], of the supremum of |a^U_α ℒ^(J∖U) 𝒲_q| over V × S³ times that of |∂^α r_q| over V × (−1, 1),
+with two changes for r_q = Δ₁/(1 + x): the latter supremum is replaced by (α₃ + 1)⁻¹ times the supremum of |∂^α∂_xΔ₁|
+over V × (−1, 1), by the first inequality of (d), and each term with U = {1, …, k} and |α| = k by twice the supremum
+of |a^U_α ρ⁻¹ e^(−2P)| over V × S³ times that of |∂^αΔ₁| over V × (−1, 1); likewise for Δ₂/(1 − x), with e^(−2Q). Every
+derivative of the f̃_ab, Δ₁ and Δ₂ in this bound is of order at most k, and by the Leibniz rule ∂^αΔ₁ and ∂^αΔ₂ are sums
+of products of derivatives of order at most |α| of e^(2P), e^(2Q), e^(−2S), f̃_11, f̃_22 and f̃_xx.
 
 *Proof.* (b) The frame (l, n̂, e_x, e_1, e_2) of [[def:tl5-residual]] has the dual frame (dv, 2Ω² du, e^ζ (dx − b du),
 e^A dφ1, e^B dφ2), with ζ, A and B of [[eq:tl5-radii]], so R̂ic is the sum of the components R̂ic(e_a, e_b) times the
@@ -174,11 +175,11 @@ order |α| is at most k − 1, and the first inequality of (d) applies, with der
 with U = {1, …, k} and |α| = k, ℒ^(J∖U)𝒲_q = 𝒲_q has the norm ρ⁻¹ (1 + x) e^(−2P) of (b), and the second inequality
 applies. Likewise for Δ₂/(1 − x). The last claim is the Leibniz rule for Δ₁ and Δ₂. ∎
 
-So the quantities |ℒ^J(2R̂ic)|, |J| ≤ N, through which the residual enters ϱ ([[lem:tl5-hf-linfty]]) and s_N[2R̂ic]
-([[eq:tl5-hf-sn]]), are bounded on V × S³ by suprema over V × (−1, 1) of derivatives of order at most N of the eight
-functions f̃_ab, with coefficients built from c and its derivatives, the coordinates X of the points of S³ and the jets
-of the fields of order at most N; the components f_lx and f_nx enter through f_lx/√w and f_nx/√w, and f_11 and f_22
-through Δ₁ and Δ₂.
+So the quantities |ℒ^J(2R̂ic)|, |J| ≤ N, through which the residual enters ϱ ([[lem:tl5-hf-linfty]], and at level four
+[[lem:tl5-hf4-linfty]]) and s_N[2R̂ic] ([[eq:tl5-hf-sn]]), are bounded on V × S³ by suprema over V × (−1, 1) of
+derivatives of order at most N of the eight functions f̃_ab, with coefficients built from c and its derivatives, the
+coordinates X of the points of S³ and the jets of the fields of order at most N; the components f_lx and f_nx enter
+through f_lx/√w and f_nx/√w, and f_11 and f_22 through Δ₁ and Δ₂.
 
 ### Placement
 
@@ -201,8 +202,8 @@ changes. No text of the chapter is edited.
 
 *4. Appendix C.* The markers pending:lem-tl5-cip-axis and pending:lem-tl5-f3-residual of proofs/P-APPC2.md are
 replaced by citations of these two lemmas; the hypothesis of lem:tl5-hf-residual on the eight f̃_ab is given there by
-the expressions of [[lem:appc-regular]], polynomials in x and the jets of the approximant's fields, which are smooth on
-{ξ < 0} × ℝ.
+the expressions of [[lem:appc-regular]], polynomials in x and the jets of the approximant's fields divided by powers of
+R, Ω² and e^S, which are smooth on an open set that contains 𝒪 × [−1, 1], R being positive there.
 
 *5. Checked.* In a scratch tree with both blocks merged (there Lemma 57.46 and Lemma 57.126), Appendix C placed as its
 Placement says with the citing edits, and the two bibliography entries [IEEE19] and [NIST15] added: the lint of the
@@ -216,6 +217,6 @@ Rows for the crosswalk of [[ch:ten-l5]], in its four columns, separated by tabs,
 those of this file:
 
     lem:tl5-cip-fields	paper/reader/proofs/P-APPCPEND.md@PENDING:6	P-APPCPEND, Lemma	new; after lem:tl5-cip-axis; the metric of the class from fields R, P, Q, W, s smooth on an open set containing O x [-1, 1] with P + 2Q = 0 at x = 1, 2P + Q = 0 at x = -1 extends to a smooth G-invariant Lorentzian metric in double-null form on O x S^3 (Appendix C, pending lem-tl5-cip-axis)
-    lem:tl5-hf-residual	paper/reader/proofs/P-APPCPEND.md@PENDING:64	P-APPCPEND, Lemma	new; after lem:tl5-hf-fields; Ric of a metric of the class from the eight regular components f_ll, f_ln, f_nn, f_lx/sqrt(w), f_nx/sqrt(w), f_xx and Delta_1/(1 + x), Delta_2/(1 - x); Lie derivatives along Gamma bounded by derivatives of order at most |J| (Appendix C, pending lem-tl5-f3-residual)
-    eq:tl5-hf-residual	paper/reader/proofs/P-APPCPEND.md@PENDING:81	P-APPCPEND, display	new; rho Ric in regular components and smooth tensors
-    eq:tl5-hf-residual-lie	paper/reader/proofs/P-APPCPEND.md@PENDING:94	P-APPCPEND, display	new; the Lie derivatives of Ric along a word, by the Leibniz rule
+    lem:tl5-hf-residual	paper/reader/proofs/P-APPCPEND.md@PENDING:65	P-APPCPEND, Lemma	new; after lem:tl5-hf-fields; Ric of a metric of the class from the eight regular components f_ll, f_ln, f_nn, f_lx/sqrt(w), f_nx/sqrt(w), f_xx and Delta_1/(1 + x), Delta_2/(1 - x); Lie derivatives along Gamma bounded by derivatives of order at most |J| (Appendix C, pending lem-tl5-f3-residual)
+    eq:tl5-hf-residual	paper/reader/proofs/P-APPCPEND.md@PENDING:82	P-APPCPEND, display	new; rho Ric in regular components and smooth tensors
+    eq:tl5-hf-residual-lie	paper/reader/proofs/P-APPCPEND.md@PENDING:95	P-APPCPEND, display	new; the Lie derivatives of Ric along a word, by the Leibniz rule
