@@ -113,6 +113,15 @@ the constants over the whole domain, grid values with a stated margin, or later)
 rigorously.** The targets marker of Appendix C ([[pending:computational-appc-targets]]) stays open until a rigorous
 evaluation bounds every constant the targets use.
 
+## 2026-12-05: the cores after production segment 0: production, then the K₃ cover
+
+RIG-LIE2 (notes/reports/RIG-LIE2.md) costed the cover that proves K₃ below its threshold in every case at 26-130
+core-hours per seed: 25-55 hours for both seeds on four free cores, but hundreds of hours at the share a nice-19 job
+gets beside the two long runs. Asked how the four cores should be shared once production segment 0 ends, the author
+chose **production, then the cover**: the reference rerun s1C_r keeps its share; on the other cores production
+segments 1-5 run after segment 0, and then the cover. The alternatives offered were the cover first on all four cores
+(s1C_r frozen and production held) and the cover before production beside s1C_r.
+
 ## 2026-11-28: where the runs' hand-off files are kept
 
 Each Zeno segment of the production runs ends with a hand-off file (the exact solution on its last line, from which
