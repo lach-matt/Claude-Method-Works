@@ -1265,6 +1265,60 @@ With ρ² = (ξ¹)² + (ξ²)², the components in this chart have continuous de
 is positive definite, equal to B ((dξ¹)² + (dξ²)²) + C dφ1² at ρ = 0. Near {x = −1} the same holds with z₁ and z₂
 exchanged and 2P + Q = 0. Other charts differ from these by diffeomorphisms of S³. ∎
 
+**Lemma {#lem:tl5-cip-fields}** (Metrics of the class with smooth fields.) Let 𝒪 ⊂ ℝ² be open, and let R, P, Q, W and s
+be smooth functions of (u, v, x) on an open subset of ℝ³ that contains 𝒪 × [−1, 1], with R > 0 on 𝒪 × [−1, 1],
+P + 2Q = 0 at x = 1 and 2P + Q = 0 at x = −1. Then the metric
+
+    g := −4 e^(2W) du dv + R² e^(−2(P + Q)) (dx − (1 − x²) s du)²/(4(1 − x²))
+         + (1/2) R² (1 + x) e^(2P) dφ1² + (1/2) R² (1 − x) e^(2Q) dφ2²
+
+on 𝒪 × {|x| < 1} extends to a smooth metric on 𝒪 × S³. The extension is G-invariant, Lorentzian and in double-null
+form, and on {|x| < 1} it is the metric of the class in the gauge of [[sec:cone-constraint]] with these R, P, Q and W
+and with β = (1 − x²) s.
+
+*Proof.* A smooth function F on an open subset of ℝ³ that contains 𝒪 × [−1, 1] defines the function
+(u, v, z) ↦ F(u, v, x(z)) on 𝒪 × S³, which is smooth, as x = |z₁|² − |z₂|² is a polynomial in the coordinates of ℝ⁴;
+such functions are not distinguished below. Put β := (1 − x²) s, and on {|x| < 1} let γ be, for each (u, v), the metric
+
+    R² e^(−2(P + Q)) dx²/(4(1 − x²)) + (1/2) R² (1 + x) e^(2P) dφ1² + (1/2) R² (1 − x) e^(2Q) dφ2²
+
+on the leaf, and b the vector field β ∂_x, tangent to the leaves. In the chart (x, φ1, φ2), g is the right side of
+[[eq:tl5-cip-form]] with these W, γ and b, the term −4e^(2W) du dv standing for −2e^(2W) (du ⊗ dv + dv ⊗ du). We show
+that γ extends to a smooth field of positive definite metrics on the leaves of 𝒪 × S³ and b to a smooth vector field
+tangent to them. Then the right side of [[eq:tl5-cip-form]], formed with W and these extensions in any chart y of S³, is
+a smooth symmetric tensor field on 𝒪 × S³ that does not depend on the chart and equals g where |x| < 1. In the coframe
+(du, dv, dy^A − b^A du) it is block diagonal, with the block ((0, −2e^(2W)), (−2e^(2W), 0)) and the positive definite γ,
+so it is a metric; by [[lem:tl5-cip-form]] (a) it is Lorentzian and in double-null form.
+
+On {|x| < 1} both claims hold in the charts (x, φ1, φ2), as 1 + x and 1 − x are positive there. Near {x = 1}, where
+z₁ ≠ 0, take the chart (φ1, ξ¹, ξ²) with z₁ = (1 − |ξ|²)^(1/2) e^(iφ1) and z₂ = ξ¹ + iξ², for |ξ| < 1 and φ1 in an open
+interval of length 2π, and put ρ := |ξ|, so that x = 1 − 2ρ². Let
+
+    A := R² e^(−2(P + Q))/(1 − ρ²),      B := R² e^(2Q),      C := R² (1 − ρ²) e^(2P),
+
+taken at x = 1 − 2ρ², as functions of (u, v, ρ²). They are smooth on an open set that contains 𝒪 × [0, 1), and A = B at
+ρ² = 0, as P + 2Q = 0 at x = 1; so D := (A − B)/ρ² = ∫₀¹ ∂₃(A − B)(u, v, tρ²) dt, ∂₃ denoting the derivative in the
+third variable, is smooth on such a set as well. Since dx²/(4(1 − x²)) = dρ²/(1 − ρ²), dρ² + ρ² dφ2² = (dξ¹)² + (dξ²)²
+and ρ² dρ² = (ξ¹dξ¹ + ξ²dξ²)², on ρ > 0
+
+    γ = A dρ² + B ρ² dφ2² + C dφ1² = B ((dξ¹)² + (dξ²)²) + D (ξ¹dξ¹ + ξ²dξ²)² + C dφ1²,
+
+whose components are smooth on 𝒪 × {|ξ| < 1}; at ρ = 0 it is B ((dξ¹)² + (dξ²)²) + C dφ1², which is positive definite,
+as B, C > 0. At fixed φ1 and φ2 a change of x moves ξ along a ray from 0, and x = 1 − 2|ξ|²; so on ρ > 0,
+∂_x = −(4ρ²)⁻¹ (ξ¹∂_(ξ¹) + ξ²∂_(ξ²)), and since 1 − x² = 4ρ² (1 − ρ²),
+
+    b = −(1 − ρ²) s (ξ¹∂_(ξ¹) + ξ²∂_(ξ²)),
+
+s taken at x = 1 − 2|ξ|², a smooth vector field on 𝒪 × {|ξ| < 1}. Near {x = −1} the same holds with z₁ and z₂, φ1 and
+φ2, and P and Q exchanged, by 2P + Q = 0 at x = −1; there x = −1 + 2ρ² and b = (1 − ρ²) s (ξ¹∂_(ξ¹) + ξ²∂_(ξ²)). The
+charts of these two kinds cover S³, and in each of them the components of γ and b are smooth; on the overlaps the
+extensions agree, being continuous and equal on the dense set {|x| < 1}. This proves the two claims.
+
+In the chart (x, φ1, φ2) the rotations of G act by φ_i ↦ φ_i + c_i and the reflections by φ_i ↦ −φ_i; the components of
+g do not depend on φ1 and φ2, and no term of g contains exactly one dφ_i. So g is G-invariant on 𝒪 × {|x| < 1}, which is
+dense in 𝒪 × S³, and the extension is G-invariant by continuity. On {|x| < 1} the second term of g is G_x (dx − β du)²
+with the G_x of [[sec:cone-constraint]], so g is the metric of the class in the gauge with these fields. ∎
+
 **Lemma {#lem:tl5-cip-causal}** (Causal structure.) Let g be in double-null form on an open set 𝒪 ⊂ 𝒬, time-oriented
 so that e₃ and e₄ are future directed.
 
@@ -3970,6 +4024,125 @@ extensions, and [X, Y] is tangent to the leaves. ∎
 By (c), in π^(αβ) D̂_αD̂_βΨ the components D̂²Ψ(ê₃, ê₃) and D̂²Ψ(ê₄, ê₄) never occur, and for the rotations D̂²Ψ(ê₃, f_j)
 does not occur either: the coefficient of D̂²Ψ(ê₃, f_j) is a multiple of π(ê₄, f_j).
 
+**Lemma {#lem:tl5-hf-residual}** (The residual along the commutation fields.) Let 𝒪 ⊂ {u < −1} be open, ĝ the metric of
+[[lem:tl5-cip-fields]] on 𝒪 × S³ for fields R > 0, P, Q, W and s as there, R̂ic := Ric(ĝ), S := P + Q, w := 1 − x² and
+b := w s; let f_ab be the residual [[eq:tl5-residual]] of ĝ on 𝒪 × {|x| < 1}, and Γ, ℒ^J and |·| be formed with ĝ as in
+[[def:tl5-hf-frame]] and [[def:tl5-hf-fields]], with c(u) = f(−u)/2 for u < −1. Put f̃_lx := f_lx/√w,
+f̃_nx := f_nx/√w and f̃_ab := f_ab for the other six components, suppose that the eight functions f̃_ab extend, together
+with all their partial derivatives in (u, v, x), continuously to 𝒪 × [−1, 1], and put
+
+    Δ₁ := e^(2P) f̃_11 − e^(−2S) f̃_xx,      Δ₂ := e^(2Q) f̃_22 − e^(−2S) f̃_xx.
+
+(a) Δ₁ = 0 at x = −1 and Δ₂ = 0 at x = 1.
+
+(b) Let K₁₂^♭ := X₁dX₂ − X₂dX₁ and K₃₄^♭ := X₃dX₄ − X₄dX₃, smooth 1-forms on S³ that equal ((1 + x)/2) dφ1 and
+((1 − x)/2) dφ2 where |x| < 1, γ₀ the round metric of S³, and, as in [[eq:tl5-metric]], αβ := (α ⊗ β + β ⊗ α)/2 and
+α² := α ⊗ α for 1-forms α and β. At every point with |x| < 1,
+
+    ρ R̂ic = f̃_ll dv² + 4Ω² f̃_ln du dv + 4Ω⁴ f̃_nn du² + R e^(−S) (f̃_lx dv + 2Ω² f̃_nx du)(dx − b du)
+            + (R² e^(−2S)/4) f̃_xx (4γ₀ − 2s du dx + w s² du²)
+            + 2R² ((K₁₂^♭)² Δ₁/(1 + x) + (K₃₄^♭)² Δ₂/(1 − x)).                                      {#eq:tl5-hf-residual}
+
+So R̂ic = Σ_q r_q 𝒲_q, the sum over the eight functions r_q := f̃_ll, f̃_ln, f̃_nn, f̃_lx, f̃_nx, f̃_xx, Δ₁/(1 + x) and
+Δ₂/(1 − x), with 𝒲_q the tensor field that multiplies r_q in [[eq:tl5-hf-residual]], divided by ρ. Each 𝒲_q is smooth
+on 𝒪 × S³, and the last two have the norms ρ⁻¹ (1 + x) e^(−2P) and ρ⁻¹ (1 − x) e^(−2Q).
+
+(c) For a word J = (Z₁, …, Z_k) in Γ and U ⊂ {1, …, k} let Z_U be the product, as derivations of functions, of the Z_i
+with i ∈ U in their order, and J∖U the word of the other letters. On a function F of (u, v, x), T acts by
+F_v + c (F_u + b F_x) and K_ab by K_ab(x) F_x, where K₁₂(x) = K₃₄(x) = 0, K₁₃(x) = −4X₁X₃, K₁₄(x) = −4X₁X₄,
+K₂₃(x) = −4X₂X₃ and K₂₄(x) = −4X₂X₄. So, with ∂^α := ∂_u^(α₁) ∂_v^(α₂) ∂_x^(α₃) and |α| := α₁ + α₂ + α₃,
+Z_U F = Σ_(|α|≤|U|) a^U_α ∂^αF, with coefficients a^U_α that are smooth on 𝒪 × S³ and given by these two rules and the
+Leibniz rule; and at every point with |x| < 1
+
+    ℒ^J R̂ic = Σ_q Σ_(U⊂{1,…,k}) Σ_(|α|≤|U|) a^U_α (∂^α r_q) ℒ^(J∖U) 𝒲_q.                      {#eq:tl5-hf-residual-lie}
+
+(d) For (u, v) ∈ 𝒪, −1 < x < 1 and every α,
+
+    |∂^α(Δ₁/(1 + x))| ≤ (α₃ + 1)⁻¹ sup_(−1<y<x) |∂^α∂_xΔ₁(u, v, y)|,
+    (1 + x) |∂^α(Δ₁/(1 + x))| ≤ 2 sup_(−1<y≤x) |∂^αΔ₁(u, v, y)|,
+
+and the same holds for Δ₂/(1 − x), with 1 − x in place of 1 + x and the suprema over x < y < 1 and x ≤ y < 1.
+
+(e) Let V ⊂ 𝒪 and let J have length k. The supremum of |ℒ^J R̂ic| over V × S³ is at most the sum, over the terms of
+[[eq:tl5-hf-residual-lie]], of the supremum of |a^U_α ℒ^(J∖U) 𝒲_q| over V × S³ times that of |∂^α r_q| over V × (−1, 1),
+with two changes for r_q = Δ₁/(1 + x): the latter supremum is replaced by (α₃ + 1)⁻¹ times the supremum of |∂^α∂_xΔ₁|
+over V × (−1, 1), by the first inequality of (d), and each term with U = {1, …, k} and |α| = k by twice the supremum
+of |a^U_α ρ⁻¹ e^(−2P)| over V × S³ times that of |∂^αΔ₁| over V × (−1, 1); likewise for Δ₂/(1 − x), with e^(−2Q). Every
+derivative of the f̃_ab, Δ₁ and Δ₂ in this bound is of order at most k, and by the Leibniz rule ∂^αΔ₁ and ∂^αΔ₂ are sums
+of products of derivatives of order at most |α| of e^(2P), e^(2Q), e^(−2S), f̃_11, f̃_22 and f̃_xx.
+
+*Proof.* (b) The frame (l, n̂, e_x, e_1, e_2) of [[def:tl5-residual]] has the dual frame (dv, 2Ω² du, e^ζ (dx − b du),
+e^A dφ1, e^B dφ2), with ζ, A and B of [[eq:tl5-radii]], so R̂ic is the sum of the components R̂ic(e_a, e_b) times the
+products of the dual forms; by [[eq:tl5-residual]] and [[lem:warped-ricci]] these components are f_ab/ρ for the eight
+pairs ab and zero for the others. By [[eq:tl5-radii]], e^ζ = R e^(−S)/(2√w), e^(2A) = R² e^(2P) (1 + x)/2 and
+e^(2B) = R² e^(2Q) (1 − x)/2. Hence the terms with f_lx and f_nx are
+2f_lx e^ζ dv (dx − b du) = R e^(−S) f̃_lx dv (dx − b du) and
+4Ω² f_nx e^ζ du (dx − b du) = 2Ω² R e^(−S) f̃_nx du (dx − b du); the term f_xx e^(2ζ) (dx − b du)² is
+f_xx e^(2ζ) dx² + (R² e^(−2S)/4) f_xx (w s² du² − 2s du dx), as e^(2ζ) b = R² e^(−2S) s/4; and, with
+γ₀ = dx²/(4w) + ((1 + x)/2) dφ1² + ((1 − x)/2) dφ2²,
+
+    f_xx e^(2ζ) dx² + f_11 e^(2A) dφ1² + f_22 e^(2B) dφ2²
+        = R² e^(−2S) f_xx γ₀ + R² ((1 + x)/2) Δ₁ dφ1² + R² ((1 − x)/2) Δ₂ dφ2²,
+
+where ((1 + x)/2) dφ1² = 2(K₁₂^♭)²/(1 + x) and ((1 − x)/2) dφ2² = 2(K₃₄^♭)²/(1 − x). Summing gives
+[[eq:tl5-hf-residual]]. The forms du, dv, dx, K₁₂^♭, K₃₄^♭ and γ₀ are smooth on 𝒪 × S³, and so are the functions
+ρ⁻¹ = √72/R⁴, Ω² = e^(2W), R, e^(−S), s, w and b, in the sense of the proof of [[lem:tl5-cip-fields]]; so the 𝒲_q are
+smooth. The form K₁₂^♭ vanishes on E₀ and E₁, which lie in the span of ∂_v and ∂_u + b∂_x, and on the leaf its norm is
+that of ((1 + x)/2) dφ1 in the metric of the leaf, so |K₁₂^♭|² = ((1 + x)/2)² e^(−2A) = (1 + x) e^(−2P)/(2R²); hence
+the tensor 2R²(K₁₂^♭)²/ρ has the norm 2R² |K₁₂^♭|²/ρ = ρ⁻¹ (1 + x) e^(−2P). Likewise for K₃₄^♭.
+
+(a) Near {x = −1} take the chart (φ2, ξ¹, ξ²) with z₁ = ξ¹ + iξ², z₂ = (1 − |ξ|²)^(1/2) e^(iφ2) and |ξ| < 1, so that
+x = 2|ξ|² − 1, K₁₂^♭ = ξ¹dξ² − ξ²dξ¹, K₃₄^♭ = (1 − |ξ|²) dφ2 and γ₀(∂_(ξ¹), ∂_(ξ¹)) = 1 + (ξ¹)²/(1 − |ξ|²), the last as
+γ₀ is the Euclidean metric of ℝ⁴ restricted to S³. Every term of [[eq:tl5-hf-residual]] with a factor du, dv or dφ2
+vanishes on (∂_(ξ¹), ∂_(ξ¹)), so at the points with ξ ≠ 0
+
+    ρ R̂ic(∂_(ξ¹), ∂_(ξ¹)) = R² e^(−2S) f̃_xx (1 + (ξ¹)²/(1 − |ξ|²)) + 2R² (ξ²)² Δ₁/(1 + x).
+
+At ξ = (t, 0) this is R² e^(−2S) f̃_xx/(1 − t²), and at ξ = (0, t), where 1 + x = 2t², it is R² (e^(−2S) f̃_xx + Δ₁);
+both points have x = 2t² − 1 and the same u, v and φ2. As t → 0 both tend to the value of the continuous function
+ρ R̂ic(∂_(ξ¹), ∂_(ξ¹)) at ξ = 0, R̂ic being smooth ([[lem:tl5-cip-fields]]). So their difference
+R² (Δ₁ − e^(−2S) f̃_xx t²/(1 − t²)) tends to 0, and as R > 0, S and f̃_xx extend continuously to x = −1, Δ₁ → 0 as
+x → −1: the extension of Δ₁ vanishes at x = −1. Near {x = 1} the same argument, in the chart (φ1, ξ¹, ξ²) with
+z₂ = ξ¹ + iξ², gives Δ₂ = 0 at x = 1.
+
+(c) For a function r and a tensor field 𝒲, ℒ_Z(r𝒲) = Z(r) 𝒲 + r ℒ_Z𝒲; by induction on k,
+ℒ^J(r𝒲) = Σ_U (Z_U r) ℒ^(J∖U)𝒲, which applied to R̂ic = Σ_q r_q 𝒲_q gives [[eq:tl5-hf-residual-lie]] once Z_U r_q is
+expanded. On functions of (u, v, x), T = ê₄ + c ê₃ = ∂_v + c (∂_u + b∂_x) acts as stated, and K_ab = X_a∂_(X_b) −
+X_b∂_(X_a) has no component along ∂_u and ∂_v, so K_ab F = F_x K_ab(x), and K_ab(x) is found from
+x = X₁² + X₂² − X₃² − X₄². By induction on |U|, writing Z_U = Z_i Z_(U′) with i the least element of U,
+Z_i(Σ_α a^(U′)_α ∂^αF) = Σ_α (Z_i(a^(U′)_α) ∂^αF + a^(U′)_α Z_i(∂^αF)), and Z_i(∂^αF) is given by the two rules applied
+to the function ∂^αF; so the a^U_α are sums of products of c, cb, the K_ab(x) and their derivatives along the fields of
+Γ. These are smooth on 𝒪 × S³: c is a smooth function of u, b and the K_ab(x) are smooth, and T is smooth as b∂_x is the
+smooth field b of the proof of [[lem:tl5-cip-fields]].
+
+(d) Fix (u, v) ∈ 𝒪 and α, and put G(y) := ∂_u^(α₁)∂_v^(α₂)Δ₁(u, v, y). By the hypothesis, and as P and S are smooth,
+Δ₁ extends with all its partial derivatives continuously to 𝒪 × [−1, 1], and its extension vanishes on 𝒪 × {−1} by
+(a). Hence so do the extensions of its derivatives in u and v: for small h, Δ₁(u + h, v, y) − Δ₁(u, v, y) is the
+integral of ∂_uΔ₁(·, v, y) over [u, u + h], and letting y → −1 shows that the integral over [u, u + h] of the extension
+of ∂_uΔ₁(·, v, −1) vanishes for every small h, so that this extension vanishes at (u, v, −1); likewise in v and at
+higher orders. So G and its derivatives extend continuously to [−1, x], with G(−1) = 0, and G(y) = ∫_(−1)^y G′.
+Hence G(x)/(1 + x) = ∫₀¹ G′(−1 + t(1 + x)) dt, and differentiating under the integral,
+
+    ∂^α(Δ₁/(1 + x)) = ∂_x^(α₃)(G(x)/(1 + x)) = ∫₀¹ t^(α₃) G^(α₃+1)(−1 + t(1 + x)) dt,
+
+which gives the first inequality, as ∫₀¹ t^(α₃) dt = (α₃ + 1)⁻¹. For the second, the Leibniz rule applied to
+G = (1 + x) (G/(1 + x)) gives (1 + x) ∂_x^(α₃)(G/(1 + x)) = G^(α₃) − α₃ ∂_x^(α₃−1)(G/(1 + x)) for α₃ ≥ 1, and the
+first inequality with α₃ − 1 bounds the last term by the supremum of |G^(α₃)| over (−1, x); for α₃ = 0 the left side
+is |G(x)|. Near x = 1 the same holds with G(y) = −∫_y^1 G′ and G(x)/(1 − x) = −∫₀¹ G′(1 − t(1 − x)) dt.
+
+(e) The tensor field ℒ^J R̂ic is smooth, so |ℒ^J R̂ic| is continuous, and as V × {|x| < 1} is dense in V × S³ its
+supremum over V × S³ is that over V × {|x| < 1}. At such a point bound each term of [[eq:tl5-hf-residual-lie]] by the
+product of |a^U_α ℒ^(J∖U)𝒲_q| and |∂^α r_q|. For r_q = Δ₁/(1 + x), in a term with U ≠ {1, …, k} or |α| < k the
+order |α| is at most k − 1, and the first inequality of (d) applies, with derivatives of order |α| + 1 ≤ k; in a term
+with U = {1, …, k} and |α| = k, ℒ^(J∖U)𝒲_q = 𝒲_q has the norm ρ⁻¹ (1 + x) e^(−2P) of (b), and the second inequality
+applies. Likewise for Δ₂/(1 − x). The last claim is the Leibniz rule for Δ₁ and Δ₂. ∎
+
+So the quantities |ℒ^J(2R̂ic)|, |J| ≤ N, through which the residual enters ϱ ([[lem:tl5-hf-linfty]], and at level four
+[[lem:tl5-hf4-linfty]]) and s_N[2R̂ic] ([[eq:tl5-hf-sn]]), are bounded on V × S³ by suprema over V × (−1, 1) of
+derivatives of order at most N of the eight functions f̃_ab, with coefficients built from c and its derivatives, the
+coordinates X of the points of S³ and the jets of the fields of order at most N; the components f_lx and f_nx enter
+through f_lx/√w and f_nx/√w, and f_11 and f_22 through Δ₁ and Δ₂.
+
 **Lemma {#lem:tl5-hf-commutator}** (The commutator.) For a symmetric 2-tensor field δ let
 
     Γ′[δ]^ρ_αβ := (1/2) ĝ^(ρσ) (D̂_α δ_σβ + D̂_β δ_σα − D̂_σ δ_αβ),
@@ -6251,4 +6424,5290 @@ a_i. ∎
 the cap 𝔰_(θ,v) at the cost of η and of larger rates a_o = â_o/(1 − ϑ₁), a_i = â_i/(1 − ϑ₂). The cap on the faces Σ₂
 carries κc/(1 + κc), as the density e_i + κ e_o of these faces controls the derivative along ê₄ only through κ e_o; the
 numbers κ, κ′ of [[def:tl5-wg-domains]] are those of the setting. As for [[thm:tl5-hf]] and [[thm:tl5-hf4]], the
-hypotheses of [[thm:tl5-hfv]] are established in this paper for no background at 10 l5.
+hypotheses of [[thm:tl5-hfv]] are established in this paper for no background at 10 l5. [[sec:tl5-hfw]] sharpens the
+terms with ϱ ([[thm:tl5-hfw]]).
+
+### The terms with ϱ, sharpened {#sec:tl5-hfw}
+
+In the proofs of [[prop:tl5-hf-bootstrap]] and of all its sharpened forms, the part with ϱ of the nonlinear terms (at
+level four, of those other than the terms 𝔑^M_I, whose parts with ϱ go into 𝔯_M and ε_M) is a product of the residual
+with a solution factor bounded by 𝔰, and it is bounded there by (1/4) k₂ ϱ through 𝔰 ≤ 1/8. After Step 1 of the proof
+of [[thm:tl5-hfw]], 𝔰 is at most 𝔰_*^w < 𝔰₁^v on D^κ_s; this section uses that bound instead, at level four and at level
+N ≥ 6, which multiplies the coefficient of ϱ in the error ε by 8𝔰₁^v. The closing condition is [[eq:tl5-hfw-closing]];
+the earlier ones remain valid. The notation is that of [[sec:tl5-hfv]].
+
+**Definition {#def:tl5-hfw-constants}** (The constants with the terms with ϱ sharpened.) In the setting of
+[[def:tl5-hfv-constants]], let 𝔤_ϱ^v be the factor that multiplies (1/4) k₂ ϱ in ε^v: 𝔤_(ϱ,s) for N ≥ 6 with option (a)
+of [[def:tl5-hft-constants]], μ^(−1/2) 𝔤_(𝒥,s) with option (b), and min(𝔤_(ϱ,q), μ^(−1/2) 𝔤_(𝒥,s)) for N = 4. Put
+
+    ε^w := 𝒮[s_N[2R̂ic] + 2𝔰₁^v 𝔤_ϱ^v k₂ ϱ],      A_w^v := η^(−1/2) δ_w + η⁻¹ (ε^w + ε_M^v),            {#eq:tl5-hfw-eps}
+
+and let 𝔰_*^w be 𝔰_*^v with A_w^v in place of A_v.
+
+**Theorem {#thm:tl5-hfw}** (Existence close to an explicit background, with the terms with ϱ sharpened.) In the
+setting of [[thm:tl5-hfv]], suppose (a) and (b) of that theorem and (c) η > 0, 𝔰_*^w < 𝔰₁^v and the closing condition
+
+    4 A_w^v B_v = 4 η^(−3/2) (δ_w + η^(−1/2) (ε^w + ε_M^v)) (S_F^v + S_M^v) < 1.                    {#eq:tl5-hfw-closing}
+
+Then the conclusions of [[thm:tl5-hfv]] hold with A_w^v and 𝔰_*^w in place of A_v and 𝔰_*^v.
+
+*Proof.* The proof of [[thm:tl5-hfv]] applies with ε^w, A_w^v and 𝔰_*^w in place of ε^v, A_v and 𝔰_*^v, with one change
+in Step 2. Step 1 uses only 𝔰_*^w < 𝔰₁^v and gives 𝔰 ≤ 𝔰_*^w < 𝔰₁^v on D^κ_s. In Step 2, the nonlinear terms of level j
+other than 𝔑^M_I contribute to the bulk a part with 𝒥_g, bounded as there, and a part 2Ω̂² 𝔤_ϱ^v 2k₂ 𝔰 ϱ (√e_o + √c
+√e_i): in each monomial the factor bounded by its part with ϱ is multiplied by a factor Φ₁ with |Φ₁| ≤ 𝔰, or, in
+H^(αβ) D̂_αD̂_βΨ_J, by H with |H| ≤ 𝔰, as in the proofs of [[lem:tl5-hfs-products]], [[lem:tl5-hft-products]] and
+[[lem:tl5-hfq-theta]]; the constant 𝔤_ϱ^v is the one of those proofs, and the terms 𝔑^M_I are bounded as there. There
+the bound 2k₂ 𝔰 ϱ ≤ (1/4) k₂ ϱ was used; we use 2k₂ 𝔰 ϱ ≤ 2𝔰₁^v k₂ ϱ, by Step 1. As in the proof of
+[[prop:tl5-hf-linear]], this part together with the forcing term 2Ω̂² s_N[2R̂ic] (√e_o + √c √e_i) is bounded by
+Y_s ε^w, in place of Y_s ε^v. ∎
+
+**Remark {#rem:tl5-hfw-what}** (The split of the error.) The residual enters the hypotheses of [[thm:tl5-hfw]] through
+ε^w and ε_M^v, and through ϱ also in 𝔯^v, and so in η, and in 𝔰_*^w. As 𝒮 is subadditive and positively homogeneous,
+ε^w ≤ 𝒮[s_N[2R̂ic]] + 2𝔰₁^v ϱ 𝒮[𝔤_ϱ^v k₂], and the hypotheses hold whenever they hold with ε^w replaced by this sum; so
+any bounds of 𝒮[s_N[2R̂ic]] and of ϱ with which they hold are admissible, and the theorem does not fix their ratio. The
+coefficient 2𝔰₁^v 𝒮[𝔤_ϱ^v k₂] of ϱ there is 8𝔰₁^v times the one for ε^v, where 𝔰₁^v ≤ 𝔰_♭/2 ≤ 1/16. As for
+[[thm:tl5-hf]] and [[thm:tl5-hf4]], the hypotheses of [[thm:tl5-hfw]] are established in this paper for no background
+at 10 l5. [[sec:tl5-hfx]] counts the first-order constant over the words ([[thm:tl5-hfx]]).
+
+### The first-order constant, counted over the words {#sec:tl5-hfx}
+
+In the first-order step of the proof of [[lem:tl5-hf-linfty]], and in its weighted forms, each of the 43 words J of
+rotations with |J| ≤ 2 is bounded by the whole of 𝒥₁, which gives the factor 258 = 6 · 43 of C₁. This section counts
+the terms that are first derivatives over the words, as the words JB are distinct, and keeps the count 43 only for the
+second derivatives, which are bounded through their maximum; it applies to the constant C₁^♮ of [[lem:tl5-hfs-linfty]]
+with either choice of Sobolev constants, at every level N ≥ 4. The notation is that of [[sec:tl5-hfw]].
+
+**Lemma {#lem:tl5-hfx-c1}** (The first-order constant.) Let ρ′₁ := 2μΛ₁, ρ′₂ := 4μΛ₁ + 2μ^(3/2)Λ₂ and ϖ′ := 6ρ′₁² +
+36ρ′₂², and let C₁^x be the smaller of C₁^♮ and the number formed as C₁^♮ with (1 + ϖ′^(1/2))²/43 in place of
+(1 + 6Λ₂^μ)² and with (2(43)^(1/2)(k₁^μ + 1) + (2ϖ′)^(1/2))²/43 in place of 72(Λ₂^μ)² + 8(k₁^μ + 1)²:
+
+    C₁^x² = min(C₁^♮², 6 C² 𝔴(p)⁶ sup_(Σ₁(a,b)) 𝔳⁶ R⁻³ 𝔨₂ ((1 + 18|D̂∂_γ|²)(1 + ϖ′^(1/2))²
+            + 4|∂_γ|² (2(43)^(1/2) (k₁^μ + 1) + (2ϖ′)^(1/2))²)),                                        {#eq:tl5-hfx-c1}
+
+6C² 𝔴⁶ 𝔳⁶ standing for 6C_(S³)² 𝔭₃ 𝔴⁶ 𝔳⁶ or 6C_(E,3)² 𝔴₀⁶ 𝔳₀⁶. Then [[lem:tl5-hfs-linfty]], [[lem:tl5-hft-small]] and
+[[lem:tl5-hfq-theta]] hold with C₁^x in place of C₁^♮.
+
+*Proof.* In the first-order step for A := D̂Ψ_B, |B| ≤ N − 3, write ℒ^J A = D̂Ψ_(JB) + R′_J and D̂ℒ^J A = D̂²Ψ_(JB) +
+D̂R′_J. The words JB are distinct for distinct J, so Σ_J μ^(|B|+3) |D̂Ψ_(JB)|² ≤ 𝒥_g², as μ^(|B|+3) ≤ μ^(|JB|). By
+[[lem:tl5-hfs-quadratic]] (a) with Ψ_B in place of h, R′_J has 2 monomials whose coefficient carries one letter if |J| =
+1, and 4 with one letter and 2 with two letters if |J| = 2, each contracted with a Ψ_C, |C| = |JB| − a; with μ^(|B|+3)
+≤ μ^(1+a) μ^(|C|), μ^((|B|+3)/2) |R′_J| ≤ ρ′_(|J|) 𝒥_g and μ^((|B|+3)/2) |D̂R′_J| ≤ √2 ρ′_(|J|) 𝒥_g, so that, by
+Minkowski's inequality over the words, (Σ_J μ^(|B|+3) |ℒ^J A|²)^(1/2) ≤ (1 + ϖ′^(1/2)) 𝒥_g and (Σ_J μ^(|B|+3) |D̂ℒ^J
+A|²)^(1/2) ≤ 43^(1/2) max_J μ^((|B|+3)/2) |D̂²Ψ_(JB)| + (2ϖ′)^(1/2) 𝒥_g. By [[eq:tl5-hfs-m2]] (or [[eq:tl5-hfq-m2]], or
+the bound of M_g in [[lem:tl5-hft-small]] (b)), μ^((|B|+3)/2) |D̂²Ψ_(JB)| ≤ 2(k₁^μ + 1) 𝒥_g + (its part with ϱ). In the
+Sobolev inequality [[eq:tl5-hf-cs-r]] (or that of [[lem:tl5-hft-face]]) with r = 3, insert these bounds in place of
+the bounds of the 43 words by 𝒥 used in the proof of [[lem:tl5-hf-linfty]], separate the parts with 𝒥_g from those with
+ϱ by (x + y)² ≤ 2x² + 2y² as there, and use ∫ 𝒥_g² dμ dτ₂/(1 − κκ′) ≤ sup 𝔨₂ ℰ_g; this gives the part with ℰ_g of the
+bound with the second entry of [[eq:tl5-hfx-c1]], and parts with ϱ and η₀ at most those of that proof, the part with ϱ
+being 2^(−1/2) times it. The bound with C₁^♮ holds as well, with the same parts with ϱ and η₀; so it holds with C₁^x. ∎
+
+**Theorem {#thm:tl5-hfx}** (Existence with the first-order constant counted over the words.) The conclusions of
+[[thm:tl5-hfw]] hold under its hypotheses with every constant formed with C₁^x in place of C₁^♮, in particular in C_P^v
+(directly, and at level four also through 𝔨_rec), hence in 𝔎 and S_F^v, and in C_(∞,μ)^(N−4) of 𝔰_*^w.
+
+*Proof.* The proofs of [[thm:tl5-hfw]] and of the results it rests on use C₁^♮ only through the bounds of
+[[lem:tl5-hfs-linfty]], [[lem:tl5-hft-small]] and [[lem:tl5-hfq-theta]], which hold with C₁^x by [[lem:tl5-hfx-c1]]. ∎
+
+**Remark {#rem:tl5-hfx-what}** (What changes.) In the second entry of [[eq:tl5-hfx-c1]] the count 43 remains only with
+the recovery constant k₁^μ, whose coefficient is 4 · 43 · 4 against 4 · 43 · 8 in C₁^♮; the terms without k₁^μ carry
+(1 + ϖ′^(1/2))² and 4|∂_γ|² · 2ϖ′ against 43(1 + 6Λ₂^μ)² and 4|∂_γ|² · 43 · 72(Λ₂^μ)², and the cross term
+4|∂_γ|² · 4 · 43^(1/2)(k₁^μ + 1)(2ϖ′)^(1/2) has no counterpart. As ϖ′ ≤ 1320(Λ₂^μ)², the second entry is the smaller if
+8Λ₂^μ ≤ k₁^μ + 1 on Σ₁(a, b); otherwise the cross term can make it the larger, and the minimum keeps C₁^x ≤ C₁^♮. As
+for [[thm:tl5-hf]] and [[thm:tl5-hf4]], the hypotheses of [[thm:tl5-hfx]] are established in this paper for no
+background at 10 l5. [[sec:tl5-hfy]] absorbs the nonlinear terms with the bootstrap's smallness ([[thm:tl5-hfy]]).
+
+### The absorption with the bootstrap's smallness {#sec:tl5-hfy}
+
+In the recovery of second derivatives and in the bounds at a point of [[sec:tl5-hfs]], [[sec:tl5-hft]],
+[[sec:tl5-hfq]], [[sec:tl5-hfv]] and [[sec:tl5-hfx]], the nonlinear terms are absorbed with k₃𝔰 ≤ 1/2, which gives the
+factors 2 in 2(k₁ + 1), in 2k₂ and in front of the maxima of the constants C_∞. After Step 1 of the bootstrap, 𝔰 is at
+most 𝔰₁^v; this section runs the bootstrap with that smallness as the hypothesis of the bounds at a point, so that the
+absorption costs 1/(1 − 𝔵) with 𝔵 := 𝔰₁^v sup_(D^κ) k₃ ≤ 1/4 in place of 2, at every level N ≥ 4. The notation is that
+of [[sec:tl5-hfx]].
+
+**Lemma {#lem:tl5-hfy-abs}** (Absorption with the smallness of the bootstrap.) Let k₃ denote the constant of the
+absorption in the chosen set (k₃^♮ for option (a) of [[def:tl5-hft-constants]], k₃^♮(μ) for option (b), k₃^♮(ν) at
+level four), 𝔰₁^v as in [[def:tl5-hfv-constants]] and 𝔵 := 𝔰₁^v sup_(D^κ) k₃, so 𝔵 ≤ 1/4 as 𝔰₁^v ≤ 𝔰₀/2. If 𝔰 ≤ 𝔰₁^v on
+Q(a, b), then the lemmas that the chosen set uses hold with the replacements below: [[lem:tl5-hfs-linfty]],
+[[lem:tl5-hft-small]] (a) and [[lem:tl5-hfs-products]] for option (a); [[lem:tl5-hft-small]] (b) and
+[[lem:tl5-hft-products]] for option (b); these, [[lem:tl5-hfq-theta]], [[lem:tl5-hfs-mixed]] and [[lem:tl5-hfq-mixed]]
+at level four; and [[lem:tl5-hfv-rec]] and [[lem:tl5-hfx-c1]]. The replacements are 2(k₁^(j,·) + 1) by
+(k₁^(j,·) + 2𝔵)/(1 − 𝔵) and 2k₂ by k₂/(1 − 𝔵) in [[eq:tl5-hfs-m2]], [[eq:tl5-hfq-m2]] and the bounds of M_g^(j), and
+hence wherever these bounds enter: in 𝔨_A, λ_t^μ and λ_t^(μ,2); in C₁^x, where 2(43)^(1/2)(k₁^μ + 1) becomes
+(43)^(1/2)(k₁^μ + 2𝔵)/(1 − 𝔵); in ς_t, 2[k₂]_t by [k₂]_t/(1 − 𝔵); in C_(1,ϱ), 32k₂² by 8k₂²/(1 − 𝔵)²; and in the terms
+with ϱ of the products, 2k₂ 𝔰 ϱ by k₂ 𝔰 ϱ/(1 − 𝔵); and the factor 2 in front of the maxima defining C_∞^(m),
+C_(∞,ϱ)^(m), C_(∞,0)^(m), their weighted forms, C_P^v, C_(P,ϱ)^v and C_(P,0)^v by 1/(1 − 𝔵).
+
+*Proof.* In each of these proofs the smallness is used through 𝔰 ≤ 𝔰_♭, |H| ≤ 1/8 and 𝔰 ≤ 1, which 𝔰 ≤ 𝔰₁^v ≤ 𝔰₀/2
+keeps, and through k₃ 𝔰 ≤ 1/2 in the absorptions, the constant there being k₃ of the chosen set or, at level four,
+k₃^♮(μ) ≤ k₃^♮(ν); with 𝔰 ≤ 𝔰₁^v each of these products is at most 𝔵. In the bound of the second derivatives,
+M ≤ k₁ 𝒥 + k₂ ϱ + 𝔵 (2𝒥 + M) gives M ≤ ((k₁ + 2𝔵) 𝒥 + k₂ ϱ)/(1 − 𝔵), and in the inductions of [[eq:tl5-hfs-m2]] and
+[[eq:tl5-hfq-m2]] the same inequality for the parts with 𝒥_g and with ϱ closes with these coefficients; the bounds that
+use them (of the products, of ‖M_g‖_Σ and of the first-order step) follow with the replaced coefficients. In the bounds
+at a point, 𝔰_g ≤ m + 𝔵 𝔰_g, m the largest of the linear bounds, gives 𝔰_g ≤ m/(1 − 𝔵); in the argument with t of
+[[lem:tl5-hfq-theta]], t ≤ 1 + 𝔵 t gives t ≤ 1/(1 − 𝔵). The rest of each proof holds as written. ∎
+
+**Theorem {#thm:tl5-hfy}** (Existence with the absorption at the bootstrap's smallness.) The conclusions of
+[[thm:tl5-hfx]] hold under its hypotheses with every constant formed with the replacements of [[lem:tl5-hfy-abs]], and
+with 𝔰₁^v/(1 − 𝔵) in place of 2𝔰₁^v in ε^w.
+
+*Proof.* In Step 1 of the proof, let Σ_* be the set of σ with 𝔰 ≤ 𝔰₁^v on D^κ_σ. It contains 1/2, as 𝔰 ≤ η₀ < 𝔰₁^v on
+N₀, and it is closed. For σ ∈ Σ_* and p ∈ D^κ_σ, Q(τ₁(p), τ₂(p)) ⊂ D^κ_σ, so [[lem:tl5-hfy-abs]] applies at p and
+gives 𝔰(p) ≤ 𝔰_* < 𝔰₁^v, 𝔰_* formed with the replaced constants; by the uniform continuity of 𝔰, Σ_* is open in
+[1/2, s], so Σ_* = [1/2, s]. Steps 2 and 3 then use the bounds of [[lem:tl5-hfy-abs]] in place of those they replace; in
+the terms with ϱ of Step 2, k₂ 𝔰 ϱ/(1 − 𝔵) ≤ 𝔰₁^v k₂ ϱ/(1 − 𝔵) gives ε^w with 𝔰₁^v/(1 − 𝔵) in place of 2𝔰₁^v. The
+rest of the proof of [[thm:tl5-hfx]] holds as written. ∎
+
+**Remark {#rem:tl5-hfy-what}** (What changes.) With 𝔵 small the recovery constant 2(k₁^μ + 1) becomes nearly k₁^μ, 2k₂
+nearly k₂, and the maxima of the constants C_∞ and C_P lose their factor 2; at 𝔵 = 1/4 the replacements are
+(4/3)(k₁^μ + 1/2), (4/3)k₂ and 4/3; for every 𝔵 each new factor is at least 2(1 − 𝔵) times smaller than the one it
+replaces. As for [[thm:tl5-hf]] and [[thm:tl5-hf4]], the hypotheses of [[thm:tl5-hfy]] are established in this paper
+for no background at 10 l5. [[sec:tl5-hfz]] sharpens the recovery and counts it over the words ([[thm:tl5-hfz]]).
+
+### The recovery sharpened and counted over the words {#sec:tl5-hfz}
+
+In the recovery of second derivatives of [[lem:tl5-hf-recovery]] the coefficients (√3 + 8/3) K_rec, 4/3 and 𝔯₀ are
+divided by 1 − (4/3)|H| ≥ 5/6, which gives the factor (6/5)(√3 + 8/3) of K_rec in every recovery constant, the factor
+8/5 in k₂, in k₃ and in front of α_𝔄, and (6/5)𝔯₀. After Step 1 of the bootstrap |H| ≤ 𝔰 ≤ 𝔰₁^v; this section bounds the
+second derivatives with that smallness and with the entry (1, 1) kept apart ([[lem:tl5-hfz-rec]]), which replaces these
+factors by 𝔨_♯(𝔰₁^v) < 2.45, (1 − 𝔰₁^v)⁻¹ and (1 − 𝔰₁^v)⁻¹ 𝔯_♯. It then bounds the second derivatives of the words JB of
+the first-order step in the Euclidean norm over the 43 words J ([[lem:tl5-hfz-words]]): the leading term of the recovery
+counts once, the couplings 𝔄 count through the operator norm of their family over the words, and the count 43 remains
+only with the nonlinear part and in the bounds of that norm. Finally the parts with 𝒥_g and with ϱ of the first-order
+step are separated by the triangle inequality on the face, in place of (x + y)² ≤ 2x² + 2y² ([[lem:tl5-hfz-c1]]). The
+closing condition is [[eq:tl5-hfz-closing]]; every new constant is at most the one it replaces, and the earlier closing
+conditions remain valid. The notation is that of [[sec:tl5-hfy]].
+
+**Lemma {#lem:tl5-hfz-rec}** (The recovery with the entry (1, 1) apart.) Let p, H, Ψ, 𝔣, K_rec, 𝔷_Z, ‖𝓡̂‖ and ‖𝒞_(·1)‖
+be as in [[lem:tl5-hf-recovery]], except that |H| ≤ 𝔥 at p for a number 𝔥 ∈ [0, 1) in place of |H| ≤ 1/4, and put
+
+    𝔨_♯(𝔥) := (1 + (2 + √2 𝔥)²/(1 − 𝔥)²)^(1/2),      𝔯_♯ := 2‖𝓡̂‖ + ‖𝒞_(·1)‖.
+
+Then at p
+
+    |D̂²Ψ| ≤ 𝔨_♯(𝔥) K_rec ((Σ_(Z∈Γ) |D̂ ℒ_ZΨ|²)^(1/2) + (Σ_(Z∈Γ) 𝔷_Z²)^(1/2))
+             + (1 − 𝔥)⁻¹ (|𝔣| + 𝔯_♯ |Ψ|).                                                         {#eq:tl5-hfz-rec}
+
+The function 𝔨_♯ is increasing, 𝔨_♯(0) = √5 and 𝔨_♯(1/4) < 3.3; for 𝔥 ≤ 1/4 each coefficient of [[eq:tl5-hfz-rec]] is at
+most the corresponding one of [[eq:tl5-hf-recovery]] divided by 1 − (4/3)𝔥.
+
+*Proof.* Let X be as in the proof of [[lem:tl5-hf-recovery]], X₀ the sum of its terms |D̂²Ψ(A, B)|² with A ≠ 1, and
+X₁ := X − X₀, the sum of the |D̂²Ψ(1, B)|², B ≠ 1; that proof gives X^(1/2) ≤ K_rec ((Σ_Z |D̂ℒ_ZΨ|²)^(1/2) + (Σ_Z
+𝔷_Z²)^(1/2)) without using H. Let R² := |D̂²Ψ|² − |D̂²Ψ(1, 1)|², the sum of X and of the |D̂²Ψ(A, 1)|², A ≠ 1. As
+D̂²Ψ(A, 1) = D̂²Ψ(1, A) + 𝒞_(A1)Ψ, Minkowski's inequality gives (Σ_(A≠1) |D̂²Ψ(A, 1)|²)^(1/2) ≤ X₁^(1/2) + ‖𝒞_(·1)‖ |Ψ|,
+and so R ≤ (X₀ + 2X₁)^(1/2) + ‖𝒞_(·1)‖ |Ψ|. In the identity for (1 + H^11) D̂²Ψ(1, 1) of that proof the squared norms of
+the four diagonal terms D̂²Ψ(0, 0) and D̂²Ψ(j, j) are terms of X₀, so the sum of their norms is at most 2X₀^(1/2); by
+the Cauchy–Schwarz inequality |Σ_((M,N)≠(1,1)) H^MN D̂²Ψ(M, N)| ≤ |H| R; and |H^11| ≤ |H| ≤ 𝔥. With R ≤ (2X)^(1/2) +
+‖𝒞_(·1)‖ |Ψ| in the last term this gives
+
+    (1 − 𝔥) |D̂²Ψ(1, 1)| ≤ 2X₀^(1/2) + √2 𝔥 X^(1/2) + |𝔣| + (2‖𝓡̂‖ + 𝔥 ‖𝒞_(·1)‖) |Ψ|.
+
+Write X₀ = s² X with s ∈ [0, 1], so that X₀ + 2X₁ = (2 − s²) X. As |D̂²Ψ| = (R² + |D̂²Ψ(1, 1)|²)^(1/2), Minkowski's
+inequality in the plane gives |D̂²Ψ| ≤ g(s)^(1/2) X^(1/2) + ‖𝒞_(·1)‖ |Ψ| + (1 − 𝔥)⁻¹ (|𝔣| + (2‖𝓡̂‖ + 𝔥 ‖𝒞_(·1)‖) |Ψ|),
+with g(s) := 2 − s² + (2s + √2 𝔥)²/(1 − 𝔥)²; and ‖𝒞_(·1)‖ + 𝔥 ‖𝒞_(·1)‖/(1 − 𝔥) = ‖𝒞_(·1)‖/(1 − 𝔥). As 4/(1 − 𝔥)² > 1, g
+is convex, so its largest value on [0, 1] is g(1) = 𝔨_♯(𝔥)² or g(0) = 2 + 2𝔥²/(1 − 𝔥)², and g(1) ≥ g(0) since
+(2 + √2 𝔥)² − 2𝔥² − (1 − 𝔥)² = 3 + (4√2 + 2)𝔥 − 𝔥² > 0. With the bound of X this is [[eq:tl5-hfz-rec]]. For the last
+claim, 𝔨_♯(𝔥) ≤ 𝔨_♯(1/4) < √3 + 8/3, (4/3)(1 − 𝔥) ≥ 1 − (4/3)𝔥, (8/3)(1 − 𝔥) ≥ 2(1 − (4/3)𝔥) and √2 (1 − 𝔥) ≥ 1 − (4/3)𝔥
+for 𝔥 ≤ 1/4. ∎
+
+**Definition {#def:tl5-hfz-constants}** (The constants with index z.) In the setting of [[lem:tl5-hfy-abs]], with k₃,
+𝔰₁^v and 𝔵 as there, let 𝔨_♯ := 𝔨_♯(𝔰₁^v) and 𝔯_♯ be as in [[lem:tl5-hfz-rec]], q₁ as in [[lem:tl5-hf-linfty]], and
+α_𝔄^(j,ν′) and k₁^(j,ν′) the numbers α_𝔄^(j,μ) and k₁^(j,μ) of [[def:tl5-hfs-bounds]] with ν′ in place of μ. For 0 ≤ j ≤
+N − 1 and ν′ ∈ (0, 1] put
+
+    k₁^(j,ν′,z) := 𝔨_♯ K_rec (1 + ν′^(1/2) √7 (3 max_Z |D̂Z| + 2 max_Z |D̂²Z|))
+                   + (1 − 𝔰₁^v)⁻¹ (ν′^(1/2) 𝔯_♯ + α_𝔄^(j,ν′)),
+    k₁^z := k₁^(N−1,μ,z),   k₂^z := (1 − 𝔰₁^v)⁻¹ q₁,   k₃^z := (5/8)(1 − 𝔰₁^v)⁻¹ k₃,   𝔵^z := 𝔰₁^v sup_(D^κ) k₃^z,
+
+and let 𝔨_rec^z, 𝔨_rec^(ϱ,z) and 𝔨_rec^(0,z) be 𝔨_rec, 𝔨_rec^ϱ and 𝔨_rec^0 of [[lem:tl5-hfv-rec]] with 𝔨_♯ in place of
+(6/5)(√3 + 8/3) and (1 − 𝔰₁^v)⁻¹ 𝔯_♯ in place of (6/5)𝔯₀. For a word B with |B| ≤ N − 3 let 𝔞_𝔄(B) be, at each point,
+the operator norm of the map
+
+    (ξ_K)_(|K|≤|B|+2) ↦ (Σ_K μ^((|B|+3−|K|)/2) 𝔄_(JB,K) ξ_K)_J,
+
+J running over the 43 words of rotations with |J| ≤ 2 and 𝔄_(JB,K) := 0 for |K| > |JB|, from the families (ξ_K) of jets
+at the point, with the Euclidean norm of the family formed with the norm (|D̂Ψ|² + |Ψ|²)^(1/2) on the jets, to the
+families of tensors indexed by J, with their Euclidean norm. Let 𝔞_𝔄 be the largest of the 𝔞_𝔄(B), and put
+
+    𝔩₀ := 𝔨_♯ K_rec (1 + μ^(1/2) √7 (3 max_Z |D̂Z| + 2 max_Z |D̂²Z|)) + (1 − 𝔰₁^v)⁻¹ (μ^(1/2) 𝔯_♯ + 𝔞_𝔄),
+    𝔩 := 𝔩₀ + 43^(1/2) 𝔵^z (k₁^z + 2)/(1 − 𝔵^z),
+    C₁^z² := 6 C² 𝔴(p)⁶ sup_(Σ₁(a,b)) 𝔳⁶ R⁻³ 𝔨₂ ((1 + 18|D̂∂_γ|²)(1 + ϖ′^(1/2))² + 2|∂_γ|² (𝔩 + (2ϖ′)^(1/2))²),
+    C_(1,ϱ)^z² := 43 · 6 C² 𝔴(p)⁶ sup_(Σ₁(a,b)) (𝔳⁶ R⁻³ 2|∂_γ|² (k₂^z)²/(1 − 𝔵^z)²)
+                  · ∫_(Σ₁(a,b)) dμ dτ₂/(1 − κκ′),                                                  {#eq:tl5-hfz-c1}
+
+with ϖ′ and 6C²𝔴⁶𝔳⁶ as in [[lem:tl5-hfx-c1]]; so C_(1,ϱ)^z is C_(1,ϱ) with 2(k₂^z)²/(1 − 𝔵^z)² in place of 32k₂². The
+constants with index z are the constants of [[thm:tl5-hfy]] formed with k₁^(j,·,z), k₂^z, 𝔵^z, 𝔨_rec^z, 𝔨_rec^(ϱ,z),
+𝔨_rec^(0,z), C₁^z and C_(1,ϱ)^z in place of k₁^(j,·), k₂, 𝔵, 𝔨_rec, 𝔨_rec^ϱ, 𝔨_rec^0, C₁^x and C_(1,ϱ); the thresholds
+𝔰₀ and 𝔰₁^v keep k₃.
+
+**Lemma {#lem:tl5-hfz-abs}** (The bounds with index z.) In the setting of [[lem:tl5-hfy-abs]], if 𝔰 ≤ 𝔰₁^v on Q(a, b),
+then the lemmas named there hold with its replacements and with k₁^(j,·,z), k₂^z, 𝔵^z, 𝔨_rec^z, 𝔨_rec^(ϱ,z) and
+𝔨_rec^(0,z) in place of k₁^(j,·), k₂, 𝔵, 𝔨_rec, 𝔨_rec^ϱ and 𝔨_rec^0. In particular the bounds [[eq:tl5-hfs-m2]],
+[[eq:tl5-hfq-m2]] and those of M_g^(j), in the lemmas that state them, hold at every point of Q(a, b) with (k₁^(j,μ,z) +
+2𝔵^z)/(1 − 𝔵^z) and k₂^z/(1 − 𝔵^z) in place of 2(k₁^(j,μ) + 1) and 2k₂. Moreover k₁^(j,ν′,z) ≤ k₁^(j,ν′), k₂^z ≤ k₂, 𝔵^z
+≤ 2𝔵/3 ≤ 1/6, and 𝔨_rec^z, 𝔨_rec^(ϱ,z) and 𝔨_rec^(0,z) are at most 𝔨_rec, 𝔨_rec^ϱ and 𝔨_rec^0 formed with the same
+constants of first order.
+
+*Proof.* In each of these lemmas the second derivatives are recovered only through [[eq:tl5-hf-recovery]], at points of
+Q(a, b) (at p in [[lem:tl5-hfv-rec]]), for the tensor H of the solution, and divided by 1 − (4/3)|H| ≥ 5/6: this gives
+the factor (6/5)(√3 + 8/3) of K_rec, the factor (6/5)𝔯₀ with its weight, and the factor 8/5 of |𝔣|, which stands in
+front of the couplings 𝔄 in k₁^(j,·), of the residual in k₂ = (8/5)q₁ and of the nonlinear terms in every constant of
+absorption. At these points |H| ≤ 𝔰 ≤ 𝔰₁^v ≤ 𝔰₀/2 ≤ 1/16, so [[lem:tl5-hfz-rec]] with 𝔥 := 𝔰₁^v gives the same bound
+with 𝔨_♯, (1 − 𝔰₁^v)⁻¹ 𝔯_♯ and (1 − 𝔰₁^v)⁻¹ in place of these three factors. The constants named are formed from these
+factors as before; so the linear parts of the bounds hold with k₁^(j,·,z), k₂^z and the 𝔨_rec^(·,z), and the nonlinear
+parts with every constant of absorption multiplied by (5/8)(1 − 𝔰₁^v)⁻¹. With 𝔰 ≤ 𝔰₁^v each of these products with 𝔰 is
+at most 𝔵^z on Q(a, b), at level four as k₃^♮(μ) ≤ k₃^♮(ν); so the proof of [[lem:tl5-hfy-abs]] holds with 𝔵^z in place
+of 𝔵. Finally 𝔨_♯ ≤ 𝔨_♯(1/16) < 2.45 < (6/5)(√3 + 8/3), (1 − 𝔰₁^v)⁻¹ ≤ 16/15 < 8/5, 2(1 − 𝔰₁^v)⁻¹ ≤ (6/5)(8/3) and
+(1 − 𝔰₁^v)⁻¹ ≤ (6/5)√2, which give the inequalities, with 𝔵^z = (5/8)(1 − 𝔰₁^v)⁻¹ 𝔵 ≤ (2/3)𝔵 and 𝔵 ≤ 1/4. ∎
+
+**Lemma {#lem:tl5-hfz-words}** (The second derivatives counted over the words.) In the setting of [[lem:tl5-hfz-abs]],
+with 𝔰 ≤ 𝔰₁^v on Q(a, b), let |B| ≤ N − 3.
+
+(a) Let r_B and c_B be the largest of the sums of μ^((|B|+3−|K|)/2) ‖𝔄_(JB,K)‖ over K for fixed J and over J for fixed
+K, at a point. Then 𝔞_𝔄(B) ≤ (r_B c_B)^(1/2) ≤ 43^(1/2) r_B ≤ (43/2)^(1/2) α_𝔄^(N−1,μ) there; so 𝔩₀ ≤ 43^(1/2) k₁^z and
+𝔩 ≤ 43^(1/2) (k₁^z + 2𝔵^z)/(1 − 𝔵^z).
+
+(b) By [[lem:tl5-hfz-abs]], the first-order step of the lemma in use bounds |D̂²Ψ_(JB)| at the points of Σ₁(a, b), for
+every word J of rotations with |J| ≤ 2, by μ^(−(|B|+3)/2) 𝒥_g (k₁^z + 2𝔵^z)/(1 − 𝔵^z) + P_ϱ, where P_ϱ := w k₂^z
+ϱ(p)/(1 − 𝔵^z) with w = 1 in [[lem:tl5-hfs-linfty]] and [[lem:tl5-hft-small]] (a), w = μ^(−(|B|+3)/2) in
+[[lem:tl5-hft-small]] (b) and w = ν^(−(|B|+3)/2) in [[lem:tl5-hfq-theta]]. Then at those points, the sum being over the
+43 words J,
+
+    (Σ_J |D̂²Ψ_(JB)|²)^(1/2) ≤ μ^(−(|B|+3)/2) 𝔩 𝒥_g + 43^(1/2) P_ϱ.                                  {#eq:tl5-hfz-words}
+
+*Proof.* (a) Write a_JK := μ^((|B|+3−|K|)/2) 𝔄_(JB,K). For a family (ξ_K), the Cauchy–Schwarz inequality gives |Σ_K a_JK
+ξ_K|² ≤ (Σ_K ‖a_JK‖)(Σ_K ‖a_JK‖ |ξ_K|²) ≤ r_B Σ_K ‖a_JK‖ |ξ_K|², and summing over J gives Schur's bound (r_B c_B)^(1/2).
+Each term of a sum over J is at most r_B, so c_B ≤ 43 r_B. As |B| + 3 ≥ |JB| + 1, the sum over K for fixed J is at most
+Σ_K μ^((|JB|+1−|K|)/2) ‖𝔄_(JB,K)‖ ≤ 2^(−1/2) α_𝔄^(N−1,μ). Then 𝔩₀ = k₁^z + (1 − 𝔰₁^v)⁻¹ (𝔞_𝔄 − α_𝔄^(N−1,μ)) ≤ k₁^z +
+(43^(1/2) − 1)(1 − 𝔰₁^v)⁻¹ α_𝔄^(N−1,μ) ≤ 43^(1/2) k₁^z, and 43^(1/2) (k₁^z + 2𝔵^z) − (1 − 𝔵^z) 𝔩 = (1 −
+𝔵^z)(43^(1/2) k₁^z − 𝔩₀) ≥ 0.
+
+(b) Let q be a point of Σ₁(a, b) and C := JB. As |H(q)| ≤ 𝔰(q) ≤ 𝔰₁^v, [[lem:tl5-hfz-rec]] with 𝔥 = 𝔰₁^v applies to Ψ_C,
+with 𝔣 = Σ_K 𝔄_CK(D̂Ψ_K, Ψ_K) + Σ_K 𝔔_CK ℒ^K(2R̂ic) − 𝔑′_C, where 𝔑′_C := Σ_(K≠C) 𝔔_CK ℒ^K N(h) + ℒ^C N(h) −
+H^(αβ) D̂_αD̂_βΨ_C collects the nonlinear terms of the proof of [[lem:tl5-hf-linfty]]. Take the Euclidean norm over J
+and apply Minkowski's inequality to each kind of term. The words
+ZJB are distinct for distinct (Z, J) and have length at most |B| + 3 ≤ N, so (Σ_J Σ_Z |D̂Ψ_(ZJB)|²)^(1/2) ≤
+μ^(−(|B|+3)/2) 𝒥_g. The words JB are distinct and have length at most |B| + 2, and (Σ_Z 𝔷_Z²)^(1/2) ≤ √7
+(3 max_Z |D̂Z| + 2 max_Z |D̂²Z|)(|D̂Ψ_C|² + |Ψ_C|²)^(1/2); so the terms with 𝔷_Z and with 𝔯_♯ |Ψ_C| contribute at most
+μ^(1/2) μ^(−(|B|+3)/2) 𝒥_g times their coefficients. As Σ_K μ^|K| (|D̂Ψ_K|² + |Ψ_K|²) ≤ 𝒥_g², the definition of 𝔞_𝔄(B)
+bounds the terms with 𝔄 by (1 − 𝔰₁^v)⁻¹ μ^(−(|B|+3)/2) 𝔞_𝔄(B) 𝒥_g. Together these contribute at most μ^(−(|B|+3)/2) 𝔩₀
+𝒥_g. For each J, (1 − 𝔰₁^v)⁻¹ |Σ_K 𝔔_CK ℒ^K(2R̂ic)| ≤ k₂^z ϱ(p) ≤ (1 − 𝔵^z) P_ϱ, as w ≥ 1; and, as in the proof of the
+bound of |D̂²Ψ_C| that the step uses, (1 − 𝔰₁^v)⁻¹ |𝔑′_C| ≤ 𝔵^z (2μ^(−(|C|+1)/2) 𝒥_g + 𝔐), 𝔐 that bound for the second
+derivatives of the words of length at most |C|, whose weights are at most μ^(−(|B|+3)/2) and w as |C| + 1 ≤ |B| + 3; so
+𝔐 ≤ μ^(−(|B|+3)/2) 𝒥_g (k₁^z + 2𝔵^z)/(1 − 𝔵^z) + P_ϱ. For each J these two terms are thus at most P_ϱ + μ^(−(|B|+3)/2)
+𝒥_g 𝔵^z (k₁^z + 2)/(1 − 𝔵^z), which does not depend on J, so their Euclidean norm over the 43 words J is at most
+43^(1/2) times it. Adding the parts gives [[eq:tl5-hfz-words]]. ∎
+
+**Lemma {#lem:tl5-hfz-c1}** (The first-order constant with index z.) In the setting of [[lem:tl5-hfz-abs]], with 𝔰 ≤
+𝔰₁^v on Q(a, b), the first-order step of the lemma in use, [[lem:tl5-hfs-linfty]], [[lem:tl5-hft-small]] or
+[[lem:tl5-hfq-theta]], gives its bound of D̂Ψ_B(p), |B| ≤ N − 3, with C₁^z and C_(1,ϱ)^z of [[eq:tl5-hfz-c1]] in place
+of C₁^x and C_(1,ϱ), with the weights of that step and its part with η₀. Moreover C₁^z ≤ C₁^x and C_(1,ϱ)^z ≤ C_(1,ϱ),
+these being formed as in [[thm:tl5-hfy]].
+
+*Proof.* Let A := D̂Ψ_B. By Minkowski's inequality over the words and the bounds of R′_J and D̂R′_J in the proof of
+[[lem:tl5-hfx-c1]], at the points of Σ₁(a, b), (Σ_J |ℒ^J A|²)^(1/2) ≤ μ^(−(|B|+3)/2) (1 + ϖ′^(1/2)) 𝒥_g and (Σ_J |D̂ℒ^J
+A|²)^(1/2) ≤ (Σ_J |D̂²Ψ_(JB)|²)^(1/2) + μ^(−(|B|+3)/2) (2ϖ′)^(1/2) 𝒥_g; by [[eq:tl5-hfz-words]] the latter is at most
+μ^(−(|B|+3)/2) (𝔩 + (2ϖ′)^(1/2)) 𝒥_g + 43^(1/2) P_ϱ. Let ∫ denote the integral over Σ₁(a, b) with dμ dτ₂/(1 − κκ′), and
+put W := 2|∂_γ|² 𝔳⁶ R⁻³, F := ∫ 𝔳⁶ R⁻³ (1 + 18|D̂∂_γ|²) Σ_J |ℒ^J A|², P² := μ^(−(|B|+3)) ∫ W (𝔩 + (2ϖ′)^(1/2))² 𝒥_g² and
+V² := 43 ∫ W P_ϱ². By Minkowski's inequality in L² of the face, ∫ W Σ_J |D̂ℒ^J A|² ≤ (P + V)²; so the right side of
+[[eq:tl5-hf-cs-r]] with r = 3, or of its form in [[lem:tl5-hft-face]] (a), is at most 6C² 𝔴(p)⁶ (F + (P + V)² + S), S
+its term on S_a, and
+
+    (F + (P + V)² + S)^(1/2) ≤ (F + P²)^(1/2) + V + S^(1/2).
+
+As in the proof of [[lem:tl5-hf-linfty]], |Ψ_C|² + |D̂Ψ_C|² ≤ 𝔨₂ (e_o[Ψ_C] + κ′ e_i[Ψ_C]) on the face, so ∫ f 𝒥_g² ≤
+sup (f 𝔨₂) ℰ_g(p) for every function f ≥ 0, and 6C² 𝔴(p)⁶ (F + P²) ≤ μ^(−(|B|+3)) C₁^z² ℰ_g(p). Next 6C² 𝔴(p)⁶ V² ≤
+w² C_(1,ϱ)^z² ϱ(p)², as P_ϱ = w k₂^z ϱ(p)/(1 − 𝔵^z) with w and ϱ(p) numbers; and S is bounded as in the proof of
+[[lem:tl5-hfx-c1]]. This is the bound of the step with C₁^z and C_(1,ϱ)^z.
+
+For the comparison let 𝔨 := (k₁^z + 2𝔵^z)/(1 − 𝔵^z) and Λ := Λ₂^μ, so that ϖ′ ≤ 1320 Λ² as in [[rem:tl5-hfx-what]], 𝔩 ≤
+43^(1/2) 𝔨 by [[lem:tl5-hfz-words]] (a), and 𝔨 ≤ (k₁^μ + 2𝔵)/(1 − 𝔵) ≤ 2(k₁^μ + 1) by [[lem:tl5-hfz-abs]], as (k, x) ↦
+(k + 2x)/(1 − x) is increasing in each argument and 𝔵 ≤ 1/4. At each point of the face 2(𝔩 + (2ϖ′)^(1/2))² ≤
+4(43^(1/2) 𝔨 + (2ϖ′)^(1/2))², which compares C₁^z with the second entry of C₁^x. Also 2(𝔩 + (2ϖ′)^(1/2))² ≤ 4𝔩² + 8ϖ′ ≤
+43 · 4 (72Λ² + 2𝔨²) and (1 + ϖ′^(1/2))² ≤ (1 + 37Λ)² ≤ 43 (1 + 6Λ)², which compare it with C₁^♮, whose term with k₁^μ is
+4|∂_γ|² · 2(2(k₁^μ + 1))², or 4|∂_γ|² · 2((k₁^μ + 2𝔵)/(1 − 𝔵))² with the replacements of [[lem:tl5-hfy-abs]], both at
+least 4|∂_γ|² · 2𝔨². Finally 2(k₂^z)²/(1 − 𝔵^z)² ≤ 8k₂²/(1 − 𝔵)². ∎
+
+**Theorem {#thm:tl5-hfz}** (Existence with the recovery sharpened and counted over the words.) In the setting of
+[[thm:tl5-hfy]] let S_F^z, S_M^z, ε_M^z and 𝔯^z be S_F^v, S_M^v, ε_M^v and 𝔯^v formed with the constants with index z of
+[[def:tl5-hfz-constants]], and put
+
+    ε^z := 𝒮[s_N[2R̂ic] + 𝔰₁^v (1 − 𝔵^z)⁻¹ 𝔤_ϱ^v k₂^z ϱ],      η_z := 1 − max(ϑ₁, ϑ₂) − 𝔯^z,
+    A_z := η_z^(−1/2) δ_w + η_z⁻¹ (ε^z + ε_M^z),      B_z := η_z⁻¹ (S_F^z + S_M^z),
+
+and let 𝔰_*^z be 𝔰_*^w formed with the constants with index z and with A_z in place of A_w^v. Suppose: (a) η₀ < 𝔰₁^v;
+(b) the rates (1 − ϑ₁) a_o, (1 − ϑ₂) a_i are admissible for (𝔅_N, E_o^N, E_i^N); (c) η_z > 0, 𝔰_*^z < 𝔰₁^v and the
+closing condition
+
+    4 A_z B_z = 4 η_z^(−3/2) (δ_w + η_z^(−1/2) (ε^z + ε_M^z)) (S_F^z + S_M^z) < 1.                 {#eq:tl5-hfz-closing}
+
+Then the conclusions of [[thm:tl5-hf]] (N ≥ 6) or [[thm:tl5-hf4]] (N = 4) hold with A_z and 𝔰_*^z in place of A_w (or
+A_(w,4)) and 𝔰_*. Each constant with index z, and each of ε^z, A_z, B_z and 𝔰_*^z, is at most the one of [[thm:tl5-hfy]]
+it replaces, and η_z is at least η; so the hypotheses of [[thm:tl5-hfy]] imply these.
+
+*Proof.* The proof of [[thm:tl5-hfy]] applies with [[lem:tl5-hfz-abs]] and [[lem:tl5-hfz-c1]] in place of
+[[lem:tl5-hfy-abs]] and [[lem:tl5-hfx-c1]]. In Step 1, Σ_* is the set of σ with 𝔰 ≤ 𝔰₁^v on D^κ_σ, as there; for σ ∈ Σ_*
+and p ∈ D^κ_σ, Q(τ₁(p), τ₂(p)) ⊂ D^κ_σ, so the two lemmas apply at p and give 𝔰(p) ≤ 𝔰_*^z < 𝔰₁^v, and Σ_* = [1/2, s] as
+there. Steps 2 and 3 use their bounds in place of those they replace; in the terms with ϱ of Step 2, k₂^z 𝔰 ϱ/(1 − 𝔵^z)
+≤ 𝔰₁^v k₂^z ϱ/(1 − 𝔵^z) gives ε^z. The rest is the proof of [[thm:tl5-hfv]] with A_z, B_z and [[eq:tl5-hfz-closing]].
+For the last claim, k₁^(j,·,z), k₂^z, 𝔵^z, the 𝔨_rec^(·,z), C₁^z and C_(1,ϱ)^z are at most the numbers they replace, by
+[[lem:tl5-hfz-abs]] and [[lem:tl5-hfz-c1]]; every constant of [[thm:tl5-hfy]], ε^w and 𝔯^v are nondecreasing in these
+numbers, so η_z ≥ η, and A_w^v, B_v and 𝔰_*^w are nonincreasing in η and nondecreasing in the constants. ∎
+
+**Remark {#rem:tl5-hfz-what}** (What changes.) The recovery constant loses the factor 6/5 of 1 − (4/3)|H| ≥ 5/6, and its
+coefficient √3 + 8/3 of K_rec becomes 𝔨_♯, which lies between √5 and 𝔨_♯(1/16) < 2.45; so the factor (6/5)(√3 +
+8/3) > 5.27 becomes about √5 < 2.24 when 𝔰₁^v is small, in k₁^(j,·), in 𝔨_rec, and through the bounds of the second
+derivatives in 𝔨_A, λ_t^μ, λ_t^(μ,2) and C₁^z. The factor 8/5 in front of the residual and of the nonlinear terms
+becomes (1 − 𝔰₁^v)⁻¹ ≤ 16/15, which lowers k₂ and k₃, and with k₃ the number 𝔵, by the factor (5/8)(1 − 𝔰₁^v)⁻¹ ≤ 2/3.
+In the part of C₁^z with 𝒥_g the count 43 of the words remains in the nonlinear part 43^(1/2) 𝔵^z (k₁^z + 2)/(1 − 𝔵^z)
+and in the bounds of 𝔞_𝔄 below, against 43^(1/2) (k₁^μ + 2𝔵)/(1 − 𝔵) in [[eq:tl5-hfx-c1]] with the replacements of
+[[lem:tl5-hfy-abs]]: the nonlinear terms are bounded through the largest second derivative and are not absorbed over
+the words, so no condition on 43^(1/2) 𝔵^z is needed. The couplings 𝔄 enter through the norm 𝔞_𝔄 of their family over
+the words, which any bound of it may replace, Schur's (r_B c_B)^(1/2) among them, and which is at most (43/2)^(1/2)
+α_𝔄^(N−1,μ). The triangle
+inequality on the face halves the term with |∂_γ|² of the square of C₁^z against the split (x + y)² ≤ 2x² + 2y² of
+[[eq:tl5-hfx-c1]], and quarters the square of C_(1,ϱ)^z against the two splits of C_(1,ϱ); it is at least as good as
+(x + y)² ≤ (1 + δ)x² + (1 + 1/δ)y² for every δ > 0, which would move a factor between the two parts, so no such number
+is needed. As for [[thm:tl5-hf]] and [[thm:tl5-hf4]], the hypotheses of [[thm:tl5-hfz]] are established in this paper
+for no background at 10 l5. [[sec:tl5-hfp]] sharpens the Sobolev constants and the bound of D̂²h ([[thm:tl5-hfp]]).
+
+### The leaf constant, the weights of the words and the seven fields {#sec:tl5-hfp}
+
+This section sharpens the constants of [[sec:tl5-hfz]] in five ways, with the intrinsic Sobolev constants of
+[[lem:tl5-hft-face]]. First, the sum over the 43 words in [[eq:tl5-hft-leaf]] is diagonal on the representations of
+SO(4), so that inequality holds with its own constant C_(E,r)^♯ ≤ (2/9)^(1/2) (6C_(E,r)²)^(1/2), and also with weights
+𝔶₀, 𝔶₁ on the words of lengths zero and one ([[lem:tl5-hfp-leaf]]). Second, in the bounds of Ψ_B(p) and of D̂Ψ_B(p) the
+words J of length k ≤ 2 carry weights 𝔶_k ≤ μ^(k−2), which their energies allow, in place of the weight of the longest
+words. Third, the first-order bound is proved for a family of words B of one length at once, which counts the seven
+fields of the bound of D̂²h at level four together, and at the levels N ≥ 6 the words of each length in the second
+derivatives at low levels ([[lem:tl5-hfp-words]], [[lem:tl5-hfp-c1]], [[lem:tl5-hfp-rec]], [[lem:tl5-hfp-low]]). Fourth,
+the leading term of the recovery is bounded through the energy of the first derivatives alone, whose density carries 𝔨₂
+without its part 1/(2Ω̂²z̲). Fifth, the fields enter the terms 𝔷_Z through (Σ_Z |D̂Z|²)^(1/2) and (Σ_Z |D̂²Z|²)^(1/2).
+The closing condition is [[eq:tl5-hfp-closing]]; with 𝔶₀ = 𝔶₁ = 1 every new constant is at most the one it replaces, and
+the earlier closing conditions remain valid. The notation is that of [[sec:tl5-hfz]].
+
+**Lemma {#lem:tl5-hfp-leaf}** (The Sobolev inequality on the leaves, with its own constant and with weights.) In the
+setting of [[lem:tl5-hft-leaf]] let 𝔶₀, 𝔶₁ > 0, put 𝔶₂ := 1, c_(j₁j₂) := 2j₁(j₁ + 1) + 2j₂(j₂ + 1) and
+
+    C_(E,r)(𝔶)² := (1/(2π²)) Σ_(j₁,j₂) (2j₁ + 1)(2j₂ + 1) m_(j₁j₂)(r) / (𝔶₀ + 𝔶₁ c_(j₁j₂) + c_(j₁j₂)²).
+
+Then for every C² covariant tensor field A of rank r on S_(u,v) and every ω ∈ S³, with the sum over the words J of
+length at most two in the six rotations,
+
+    |A(ω)|₀² ≤ C_(E,r)(𝔶)² Σ_(|J|≤2) 𝔶_(|J|) ∫_(S³) |ℒ^J A|₀² dω.                                     {#eq:tl5-hfp-leaf}
+
+C_(E,r)(𝔶) is nonincreasing in 𝔶₀ and in 𝔶₁, and C_(E,r)^♯ := C_(E,r)(1, 1) satisfies C_(E,r)^♯² ≤ (4/3) C_(E,r)² =
+(2/9) · 6C_(E,r)². For r = 0, [[eq:tl5-hf-sphere]] holds with C_(E,0)^♯² in place of 6C_(S³)² = 1/2.
+
+*Proof.* In the proof of [[lem:tl5-hft-leaf]], the orthogonal projection of L²(S³, E) onto V_π commutes with the action
+of SO(4), hence with each ℒ_(K_ab), and Ω = c_π on V_π. As ℒ_(K_ab) is skew-adjoint, Σ_(a<b) ‖ℒ_(K_ab) B‖² = ⟨ΩB, B⟩ for
+B ∈ V_π; with B = A_π and with B = ℒ_(K_cd) A_π ∈ V_π this gives Σ_(|J|≤2) 𝔶_(|J|) ‖ℒ^J A_π‖² = (𝔶₀ + 𝔶₁ c_π + c_π²)
+‖A_π‖², the 36 words of length two being the ordered pairs of rotations. Summed over π, as the V_π are orthogonal, the
+left side is Σ_(|J|≤2) 𝔶_(|J|) ‖ℒ^J A‖². With |A_π(ω)|₀² ≤ (dim V_π/(2π²)) ‖A_π‖² as there, the Cauchy–Schwarz
+inequality over π gives
+
+    |A(ω)|₀ ≤ Σ_π |A_π(ω)|₀ ≤ C_(E,r)(𝔶) (Σ_π (𝔶₀ + 𝔶₁ c_π + c_π²) ‖A_π‖²)^(1/2),
+
+which is [[eq:tl5-hfp-leaf]]. The series converges, as 𝔶₀ + 𝔶₁ c + c² ≥ min(𝔶₀, 𝔶₁, 1)(1 + c)²/2 bounds its terms by
+2/min(𝔶₀, 𝔶₁, 1) times those of C_(E,r)²; and its terms do not increase with 𝔶₀ and 𝔶₁. Since (4/3)(1 + c + c²) − (1 +
+c)² = (1 − c)²/3 ≥ 0, C_(E,r)^♯² ≤ (4/3) C_(E,r)². For r = 0, E is the trivial bundle, |·|₀ is the absolute value and
+ℒ_K f = K f, so with 𝔶₀ = 𝔶₁ = 1 the right side of [[eq:tl5-hfp-leaf]] is C_(E,0)^♯² times the integral of
+[[eq:tl5-hf-sphere]]. ∎
+
+**Definition {#def:tl5-hfp-constants}** (The constants with index p.) In the setting of [[def:tl5-hfz-constants]], with
+the intrinsic Sobolev constants, fix 𝔶₀ ∈ (0, μ⁻²] and 𝔶₁ ∈ (0, μ⁻¹], put 𝔶₂ := 1, let C_(E,r)(𝔶) and C_(E,r)^♯ be as in
+[[lem:tl5-hfp-leaf]], and put, for 0 ≤ j ≤ N − 1 and ν′ ∈ (0, 1],
+
+    𝔷₁′ := 3 (Σ_(Z∈Γ) |D̂Z|²)^(1/2),   𝔷₂′ := 2 (Σ_(Z∈Γ) |D̂²Z|²)^(1/2),   𝔷′ := (𝔷₁′² + 𝔷₂′²)^(1/2),
+    k₁^(j,ν′,p) := 𝔨_♯ K_rec (1 + ν′^(1/2) 𝔷′) + (1 − 𝔰₁^v)⁻¹ (ν′^(1/2) 𝔯_♯ + α_𝔄^(j,ν′)),   k₁^p := k₁^(N−1,μ,p),
+    k₁^D := 𝔨_♯ K_rec,   𝔨₂′ := max(1/c, 1/κ′)/(2Ω̂²),   𝒟_g := (Σ_(|C|≤N) μ^|C| |D̂Ψ_C|²)^(1/2).
+
+For a family 𝔚 of n distinct words of one length b ≤ N − 3 let 𝔞_𝔄(𝔚) be, at each point, the operator norm of the map
+
+    (ξ_K)_(|K|≤b+2) ↦ (Σ_K (𝔶_(|J|) μ^(b+3−|K|))^(1/2) 𝔄_(JB,K) ξ_K)_((J,B)),
+
+the pairs (J, B) running over the words J of rotations with |J| ≤ 2 and the B ∈ 𝔚, 𝔄_(JB,K) := 0 for |K| > |JB|, normed
+as in [[def:tl5-hfz-constants]], and put
+
+    𝔩_D(𝔚) := k₁^D (1 + (43n)^(1/2) 𝔵^z/(1 − 𝔵^z)),
+    𝔩_J(𝔚) := μ^(1/2) (k₁^D 𝔷′ + (1 − 𝔰₁^v)⁻¹ 𝔯_♯) + (1 − 𝔰₁^v)⁻¹ 𝔞_𝔄(𝔚) + (43n)^(1/2) 𝔵^z (k₁^p − k₁^D + 2)/(1 − 𝔵^z),
+    C₁^U(𝔚)² := C_(E,3)(𝔶)² 𝔴₀(p)⁶ sup_(Σ₁(a,b)) 𝔳₀⁶ R⁻³ 𝔨₂ ((1 + 18|D̂∂_γ|²)(μ^(1/2) + ϖ′^(1/2))²
+                + 2|∂_γ|² (𝔩_D(𝔚) + 𝔩_J(𝔚) + (2ϖ′)^(1/2))²),
+    C₁^D(𝔚)² := C_(E,3)(𝔶)² 𝔴₀(p)⁶ sup_(Σ₁(a,b)) 𝔳₀⁶ R⁻³ 𝔨₂′ (μ (1 + 18|D̂∂_γ|²) + 2|∂_γ|² 𝔩_D(𝔚)²),
+    C₁^J(𝔚)² := C_(E,3)(𝔶)² 𝔴₀(p)⁶ sup_(Σ₁(a,b)) 𝔳₀⁶ R⁻³ 𝔨₂ ((1 + 18|D̂∂_γ|²) ϖ′ + 2|∂_γ|² (𝔩_J(𝔚) + (2ϖ′)^(1/2))²),
+    C₁(𝔚) := min(C₁^U(𝔚), C₁^D(𝔚) + C₁^J(𝔚)),                                                           {#eq:tl5-hfp-c1}
+
+with ϖ′ as in [[lem:tl5-hfx-c1]]. Let C₁^p be the largest of the C₁({B}), |B| ≤ N − 3, and for N = 4 put C₁^Γ := C₁(Γ),
+the seven fields being words of length one. Put 𝔗(𝔶)² := (𝔶₀ + 6𝔶₁ + 36)/43 for the steps of [[lem:tl5-hfs-linfty]] and
+[[lem:tl5-hft-small]] (a), 𝔗(𝔶)² := (μ²𝔶₀ + 6μ𝔶₁ + 36)/43 for those of [[lem:tl5-hft-small]] (b) and 𝔗(𝔶)² := (ν²𝔶₀ +
+6ν𝔶₁ + 36)/43 for those of [[lem:tl5-hfq-theta]]. Let C_S^p be C_S^E of [[eq:tl5-hft-cs]] with C_(E,2)(𝔶)² in place of
+6C_(E,2)², and C_(1,ϱ)^p, C_(1,0)^p and C_(0,0)^p the constants C_(1,ϱ)^z, C_(1,0) and C_(0,0) of the lemma in use
+formed with C_(E,r)(𝔶)² 𝔗(𝔶)² in place of 6C_(E,r)² (r = 3, 3 and 2). For 0 ≤ m ≤ N − 4 put 𝔐_p^(m) := (Σ_(b≤m+1)
+(C_S^p² + C₁(𝔚_b)²))^(1/2), 𝔚_b being the family of the 7^b words of length b, and for N = 4 put
+
+    𝔨_rec^p := 𝔨_♯ K_rec (C₁^Γ + 𝔷₁′ μ^(1/2) C₁^p + 𝔷₂′ μ C_S^p) + (1 − 𝔰₁^v)⁻¹ μ 𝔯_♯ C_S^p,
+    𝔨_rec^(ϱ,p) := 𝔨_♯ K_rec (√7 + 𝔷₁′ μ^(1/2)) C_(1,ϱ)^p,
+    𝔨_rec^(0,p) := 𝔨_♯ K_rec ((√7 + 𝔷₁′ μ^(1/2)) C_(1,0)^p + 𝔷₂′ μ C_(0,0)^p) + (1 − 𝔰₁^v)⁻¹ μ 𝔯_♯ C_(0,0)^p.
+
+The constants with index p are the constants with index z of [[thm:tl5-hfz]] formed with k₁^(j,·,p), C₁^p, C_S^p,
+C_(1,ϱ)^p, C_(1,0)^p, C_(0,0)^p and the 𝔨_rec^(·,p) in place of k₁^(j,·,z), C₁^z, C_S^E, C_(1,ϱ)^z, C_(1,0), C_(0,0) and
+the 𝔨_rec^(·,z), with 𝔐_p^(m) in place of (2𝔐^(m))^(1/2) max(C_S, C₁) in C_(∞,μ)^(m) and its forms, and with C_(E,r)^♯²
+in place of 6C_(E,r)² in every other constant formed with a Sobolev inequality on a face.
+
+**Lemma {#lem:tl5-hfp-abs}** (The bounds with index p.) (a) [[lem:tl5-hft-face]] holds with C_(E,r)^♯² in place of
+6C_(E,r)², and its parts (a) and (b) hold also with every sum over the words J weighted by 𝔶_(|J|) and with C_(E,r)(𝔶)²
+in place of 6C_(E,r)², for all 𝔶₀, 𝔶₁ > 0.
+
+(b) In the setting of [[lem:tl5-hfz-abs]], with 𝔰 ≤ 𝔰₁^v on Q(a, b), the lemmas named there hold with k₁^(j,·,p) in
+place of k₁^(j,·,z); and the bounds [[eq:tl5-hfs-m2]], [[eq:tl5-hfq-m2]] and those of M_g^(j), in the lemmas that state
+them, hold with k₁^D 𝒟_g + (k₁^(j,μ,p) − k₁^D + 2𝔵^z) 𝒥_g in place of (k₁^(j,μ,z) + 2𝔵^z) 𝒥_g.
+
+(c) In that setting, the zeroth-order step of the lemma in use gives its bound of Ψ_B(p), |B| ≤ N − 2, with C_S^p and
+C_(0,0)^p in place of C_S^E and C_(0,0); and for a family 𝔚 of n distinct words of one length b ≤ N − 2 it gives the
+same bound of (Σ_(B∈𝔚) |Ψ_B(p)|²)^(1/2), with n^(1/2) times its part with η₀.
+
+Moreover k₁^(j,ν′,p) ≤ k₁^(j,ν′,z), and for 𝔶₀ = 𝔶₁ = 1, 𝔗(𝔶) ≤ 1, C_S^p ≤ C_S^E and C_(0,0)^p ≤ C_(0,0).
+
+*Proof.* (a) The proof of [[lem:tl5-hft-face]] uses [[eq:tl5-hft-leaf]] only through its form, applied on the leaves
+through γ_ω(v) to A and to ℒ_(∂_γ)A; [[lem:tl5-hfp-leaf]] gives that form with C_(E,r)^♯² in place of 6C_(E,r)², and
+with the weights 𝔶_(|J|) and C_(E,r)(𝔶)². The weights pass through the proofs of (a) and (b) there, since (d/dv)|ℒ^J
+A|₀² ≤ |ℒ^J A|₀² + |ℒ_(∂_γ) ℒ^J A|₀² holds for each J and is multiplied by 𝔶_(|J|) > 0 before the sum over J, and every
+later step bounds the terms of each J separately.
+
+(b) By Minkowski's inequality over Z and the Cauchy–Schwarz inequality, (Σ_Z 𝔷_Z²)^(1/2) ≤ 𝔷₁′ |D̂Ψ| + 𝔷₂′ |Ψ| ≤ 𝔷′
+(|D̂Ψ|² + |Ψ|²)^(1/2), and 𝔷′ ≤ 𝔷₁′ + 𝔷₂′ ≤ √7 (3 max_Z |D̂Z| + 2 max_Z |D̂²Z|); in the proofs of these lemmas the jets
+of the terms 𝔷_Z are bounded through (|D̂Ψ_C|² + |Ψ_C|²)^(1/2), so k₁^(j,·,p) may replace k₁^(j,·,z). In the bound of
+the second derivatives the leading term of [[eq:tl5-hfz-rec]] for Ψ_C is 𝔨_♯ K_rec (Σ_Z |D̂Ψ_(ZC)|²)^(1/2) ≤ k₁^D
+μ^(−(|C|+1)/2) 𝒟_g, the words ZC having length |C| + 1. As 𝒟_g ≤ 𝒥_g, the inductions of the proofs of
+[[lem:tl5-hfy-abs]] and [[lem:tl5-hfz-abs]] then close with the stated coefficients: with X_𝒟 ≤ X the weighted 𝒟_g and
+𝒥_g of a word and ϱ′ its part with ϱ, R := (k₁^D X_𝒟 + (k₁ − k₁^D + 2𝔵^z) X + k₂^z ϱ′)/(1 − 𝔵^z) satisfies k₁^D X_𝒟 +
+(k₁ − k₁^D) X + k₂^z ϱ′ + 𝔵^z (2X + R) = R.
+
+(c) The step applies [[lem:tl5-hf-sobolev]], in the form of [[lem:tl5-hft-face]] (b), to A := Ψ_B; by (a) it holds with
+the weights 𝔶_(|J|) and C_(E,2)(𝔶)². As ℒ^J Ψ_B = Ψ_(JB), the words JB are distinct and 𝔶_(|J|) μ^(|B|+2) ≤ μ^(|JB|),
+the face term is at most μ^(−(|B|+2)) C_S^p² ℰ_g(p). On S_a, |Ψ_(JB)| ≤ η₀(p) for every J, and for |J| = k this bound,
+divided by the weight of the step, is at most 𝔢_k times the one the step uses for every J, with 𝔢_k := 1 in
+[[lem:tl5-hfs-linfty]] and [[lem:tl5-hft-small]] (a); 𝔢_k := μ^((2−k)/2) in [[lem:tl5-hft-small]] (b), where the step
+multiplies by μ^((|B|+2)/2) and uses μ^((|B|+2)/2) η₀(p) ≤ η₀(p), while η₀(p) ≤ μ^((2−k)/2) μ^(−(|B|+2)/2) η₀(p); and
+𝔢_k := ν^((2−k)/2) in [[lem:tl5-hfq-theta]], where the step uses r_Φ η₀(p) with r_Φ = ν^(−(|B|+2)/2), while η₀(p) ≤
+ν^((2−k)/2) r_Φ η₀(p). As 𝔶₀𝔢₀² + 6𝔶₁𝔢₁² + 36 = 43 𝔗(𝔶)², the sum over J of the squares, with the weights 𝔶_(|J|), is at
+most 43 𝔗(𝔶)² times the square of that bound, which gives C_(0,0)^p. For a family, sum the inequality over B ∈ 𝔚: the
+words JB are distinct for distinct pairs (J, B), as the B have one length, so the face terms still add up to at most
+μ^(−(b+2)) C_S^p² ℰ_g(p), and the terms on S_a to n times those of one word.
+
+Finally (b) gives k₁^(j,ν′,p) ≤ k₁^(j,ν′,z); for 𝔶₀ = 𝔶₁ = 1, 𝔗(𝔶)² ≤ 1 as μ, ν ≤ 1, C_(E,2)(𝔶) = C_(E,2)^♯ and
+C_(E,2)^♯² ≤ 6C_(E,2)² by [[lem:tl5-hfp-leaf]]. ∎
+
+**Lemma {#lem:tl5-hfp-words}** (The second derivatives over a family of words, with weights.) In the setting of
+[[lem:tl5-hfz-abs]] and [[def:tl5-hfp-constants]], with 𝔰 ≤ 𝔰₁^v on Q(a, b), let 𝔚 be a family of n distinct words of
+one length b ≤ N − 3, and let P_ϱ be as in [[lem:tl5-hfz-words]] (b). Then at the points of Σ₁(a, b), the sum being over
+the words J of rotations with |J| ≤ 2 and the B ∈ 𝔚,
+
+    (Σ_(J,B) 𝔶_(|J|) μ^(b+3) |D̂²Ψ_(JB)|²)^(1/2)
+        ≤ 𝔩_D(𝔚) 𝒟_g + 𝔩_J(𝔚) 𝒥_g + (43n)^(1/2) 𝔗(𝔶) μ^((b+3)/2) P_ϱ.                                {#eq:tl5-hfp-words}
+
+Moreover 𝔞_𝔄(𝔚) ≤ (43n/2)^(1/2) α_𝔄^(N−1,μ) and 𝔞_𝔄(𝔚) ≤ (Σ_(B∈𝔚) 𝔞_𝔄({B})²)^(1/2).
+
+*Proof.* By [[lem:tl5-hfp-abs]] (b) and the proof of [[lem:tl5-hfz-words]] (b), the step bounds |D̂²Ψ_C| at the points
+of the face, for every word C with |C| = b + k ≤ b + 2, by μ^(−(|C|+1)/2) (k₁^D 𝒟_g + (k₁^p − k₁^D + 2𝔵^z) 𝒥_g)/(1 −
+𝔵^z) + P_C, with P_C := 𝔢_k P_ϱ ≥ k₂^z ϱ(p)/(1 − 𝔵^z), where 𝔢_k is as in the proof of [[lem:tl5-hfp-abs]] (c): the
+bound of the part with ϱ is uniform in [[lem:tl5-hfs-linfty]] and [[lem:tl5-hft-small]] (a), and carries
+μ^(−(|C|+1)/2) = μ^((2−k)/2) μ^(−(b+3)/2) in [[lem:tl5-hft-small]] (b) and ν^(−(|C|+1)/2) in [[lem:tl5-hfq-theta]]. So
+𝔶₀𝔢₀² + 6𝔶₁𝔢₁² + 36 = 43 𝔗(𝔶)², the numbers of the words J of lengths 0, 1 and 2 being 1, 6 and 36. Let q be a point of
+Σ₁(a, b), (J, B) a pair and C := JB, and put 𝔬_J := (𝔶_(|J|) μ^(b+3))^(1/2), so that 𝔬_J ≤ μ^((|C|+1)/2), as 𝔶_k ≤
+μ^(k−2). Apply [[lem:tl5-hfz-rec]] with 𝔥 = 𝔰₁^v to Ψ_C at q, as there, with (Σ_Z 𝔷_Z²)^(1/2) ≤ 𝔷′
+(|D̂Ψ_C|² + |Ψ_C|²)^(1/2); multiply by 𝔬_J, take the Euclidean norm over the 43n pairs and apply Minkowski's inequality
+to each kind of term. The words ZJB are distinct for distinct (Z, J, B), as the B have one length, and 𝔬_J² ≤ μ^(|ZJB|);
+so the leading term contributes at most k₁^D 𝒟_g. The words JB are distinct and 𝔬_J² ≤ μ μ^(|JB|), so the terms with 𝔷_Z
+and with 𝔯_♯ |Ψ_C| contribute at most μ^(1/2) (k₁^D 𝔷′ + (1 − 𝔰₁^v)⁻¹ 𝔯_♯) 𝒥_g, and the terms with 𝔄 at most (1 −
+𝔰₁^v)⁻¹ 𝔞_𝔄(𝔚) 𝒥_g, by the definition of 𝔞_𝔄(𝔚) and Σ_K μ^|K| (|D̂Ψ_K|² + |Ψ_K|²) ≤ 𝒥_g². For each pair, (1 −
+𝔰₁^v)⁻¹ |Σ_K 𝔔_CK ℒ^K(2R̂ic)| ≤ k₂^z ϱ(p) ≤ (1 − 𝔵^z) P_C, and, as in the proof of the bound of |D̂²Ψ_C|, (1 −
+𝔰₁^v)⁻¹ |𝔑′_C| ≤ 𝔵^z (2μ^(−(|C|+1)/2) 𝒥_g + 𝔐), where 𝔐 is the bound above for the words of length |C|, which bounds the
+second derivatives of the words of length at most |C|. So 𝔬_J times these two terms is at most 𝔵^z (k₁^D 𝒟_g + (k₁^p −
+k₁^D + 2) 𝒥_g)/(1 − 𝔵^z) + 𝔬_J P_C. The Euclidean norm over the pairs of the first part is (43n)^(1/2) times it, and
+that of the second is (n (𝔶₀𝔢₀² + 6𝔶₁𝔢₁² + 36) μ^(b+3))^(1/2) P_ϱ. Adding the parts gives [[eq:tl5-hfp-words]]. The row
+of (J, B) of the map defining 𝔞_𝔄(𝔚) has the sum Σ_K (𝔶_(|J|) μ^(b+3−|K|))^(1/2) ‖𝔄_(JB,K)‖ ≤ Σ_K μ^((|JB|+1−|K|)/2)
+‖𝔄_(JB,K)‖ ≤ 2^(−1/2) α_𝔄^(N−1,μ), and the argument of [[lem:tl5-hfz-words]] (a) with 43n rows gives the first bound;
+the map is the family over B ∈ 𝔚 of the maps for {B}, which gives the second. ∎
+
+**Lemma {#lem:tl5-hfp-c1}** (The first-order bound over a family of words.) In the setting of [[lem:tl5-hfp-words]], at
+p
+
+    (Σ_(B∈𝔚) |D̂Ψ_B(p)|²)^(1/2)
+        ≤ μ^(−(b+3)/2) C₁(𝔚) ℰ_g(p)^(1/2) + n^(1/2) (w C_(1,ϱ)^p ϱ(p) + E₀),                        {#eq:tl5-hfp-family}
+
+w being the weight of P_ϱ in [[lem:tl5-hfz-words]] (b) and E₀ the part with η₀ of the bound of |D̂Ψ_B(p)| that the
+first-order step of the lemma in use gives, divided by its weight where the step bounds a weighted quantity, formed with
+C_(E,3)(𝔶)² 𝔗(𝔶)² in place of 6C_(E,3)². In particular that step gives its bound of D̂Ψ_B(p), |B| ≤ N − 3, with C₁^p,
+C_(1,ϱ)^p and C_(1,0)^p in place of C₁^z, C_(1,ϱ)^z and C_(1,0). Moreover C₁(𝔚) ≤ C₁^U(𝔚) ≤ n^(1/2) max_(B∈𝔚) C₁^U({B}),
+and for 𝔶₀ = 𝔶₁ = 1, C₁^U({B}) ≤ C₁^z.
+
+*Proof.* For B ∈ 𝔚 let A_B := D̂Ψ_B. By [[lem:tl5-hfp-abs]] (a), [[eq:tl5-hf-cs-r]] with r = 3, in its intrinsic form,
+holds with the weights 𝔶_(|J|) and C_(E,3)(𝔶)². Sum it over B ∈ 𝔚 and multiply by μ^(b+3). Let ∫ denote the integral
+over Σ₁(a, b) with dμ dτ₂/(1 − κκ′), f := 𝔳₀⁶ R⁻³ (1 + 18|D̂∂_γ|²) and W := 2|∂_γ|² 𝔳₀⁶ R⁻³. At the points of the face
+ℒ^J A_B = D̂Ψ_(JB) + R′_(J,B), as in the proof of [[lem:tl5-hfx-c1]]. The words JB are distinct and 𝔶_(|J|) μ^(b+3) ≤ μ
+μ^(|JB|), so (Σ_(J,B) 𝔶_(|J|) μ^(b+3) |D̂Ψ_(JB)|²)^(1/2) ≤ μ^(1/2) 𝒟_g. Each monomial of R′_(J,B) is a coefficient
+carrying a ≥ 1 letters of J, of norm at most Λ_a, contracted with Ψ_(σB), σ the subword of J left; B ↦ σB is injective,
+and 𝔶_(|J|) μ^(b+3) ≤ μ^(1+a) μ^(|σB|) for |J| ≥ 1; so Minkowski's inequality over the monomials and over the words
+gives (Σ_(J,B) 𝔶_(|J|) μ^(b+3) |R′_(J,B)|²)^(1/2) ≤ ϖ′^(1/2) 𝒥_g, as in the proof of [[lem:tl5-hfq-mixed]], and likewise
+(2ϖ′)^(1/2) 𝒥_g for the D̂R′_(J,B). With [[eq:tl5-hfp-words]], at each point of the face
+
+    (Σ_(J,B) 𝔶_(|J|) μ^(b+3) |ℒ^J A_B|²)^(1/2) ≤ μ^(1/2) 𝒟_g + ϖ′^(1/2) 𝒥_g,
+    (Σ_(J,B) 𝔶_(|J|) μ^(b+3) |D̂ℒ^J A_B|²)^(1/2) ≤ 𝔩_D(𝔚) 𝒟_g + (𝔩_J(𝔚) + (2ϖ′)^(1/2)) 𝒥_g + y,
+
+with y := (43n)^(1/2) 𝔗(𝔶) μ^((b+3)/2) P_ϱ. Put F_D² := ∫ f μ 𝒟_g², F_J² := ∫ f ϖ′ 𝒥_g², P_D² := ∫ W 𝔩_D(𝔚)² 𝒟_g², P_J²
+:= ∫ W (𝔩_J(𝔚) + (2ϖ′)^(1/2))² 𝒥_g², V² := ∫ W y² and S the sum over B of the terms on S_a, times μ^(b+3). By
+Minkowski's inequality in L² of the face and then in ℝ³, the square root of the right side is at most
+
+    C_(E,3)(𝔶) 𝔴₀(p)³ ((F_D² + P_D²)^(1/2) + (F_J² + P_J²)^(1/2) + V + S^(1/2)),
+
+and, as 𝒟_g ≤ 𝒥_g, also at most C_(E,3)(𝔶) 𝔴₀(p)³ ((F² + P²)^(1/2) + V + S^(1/2)), where F² := ∫ f (μ^(1/2) + ϖ′^(1/2))²
+𝒥_g² and P² := ∫ W (𝔩_D(𝔚) + 𝔩_J(𝔚) + (2ϖ′)^(1/2))² 𝒥_g². By [[eq:tl5-hf-coercive]], on the face |D̂Ψ_C|² ≤ 𝔨₂′
+(e_o[Ψ_C] + κ′ e_i[Ψ_C]), and |Ψ_C|² + |D̂Ψ_C|² ≤ 𝔨₂ (e_o[Ψ_C] + κ′ e_i[Ψ_C]) as in the proof of [[lem:tl5-hf-linfty]];
+so ∫ g 𝒟_g² ≤ sup (g 𝔨₂′) ℰ_g(p) and ∫ g 𝒥_g² ≤ sup (g 𝔨₂) ℰ_g(p) for every function g ≥ 0, and C_(E,3)(𝔶)² 𝔴₀(p)⁶ times
+F_D² + P_D², F_J² + P_J² and F² + P² is at most C₁^D(𝔚)², C₁^J(𝔚)² and C₁^U(𝔚)² times ℰ_g(p). As P_ϱ = w k₂^z ϱ(p)/(1 −
+𝔵^z), C_(E,3)(𝔶)² 𝔴₀(p)⁶ V² ≤ n μ^(b+3) w² C_(1,ϱ)^p² ϱ(p)². On S_a, for |J| = k, the bound of ℒ^J A_B that the step
+uses for every J, divided by its weight, may be replaced by 𝔢_k times it, 𝔢_k as in the proof of [[lem:tl5-hfp-abs]]
+(c): in [[lem:tl5-hft-small]] (b) the weight is μ^((b+3)/2) = μ^((2−k)/2) μ^((|JB|+1)/2), and μ^((|JB|+1)/2) |D̂Ψ_(JB)|
+≤ η₀(p) and μ^((|JB|+1)/2) Λ_a ≤ μ^((1+a)/2) Λ_a for the coefficients of R′_(J,B), as |JB| ≥ a; in [[lem:tl5-hfq-theta]]
+likewise with ν and the factor ν^(−(b+3)/2) of the step. So the terms on S_a, with the weights 𝔶_(|J|), give n^(1/2)
+μ^((b+3)/2) E₀, and dividing by μ^((b+3)/2) gives [[eq:tl5-hfp-family]]. For n = 1 the bound of the step follows, with
+C₁({B}) ≤ C₁^p.
+
+For the last claims, (43n)^(1/2) = n^(1/2) 43^(1/2) gives 𝔩_D(𝔚) ≤ n^(1/2) 𝔩_D({B}), and [[lem:tl5-hfp-words]] gives
+𝔞_𝔄(𝔚) ≤ n^(1/2) max_B 𝔞_𝔄({B}), so 𝔩_J(𝔚) ≤ n^(1/2) max_B 𝔩_J({B}); as 𝔩_D({B}) does not depend on B, the integrand of
+C₁^U(𝔚)² is at most n times the largest of those of the C₁^U({B})², and the supremum over the face of that largest one
+is the largest of the suprema. For 𝔶₀ = 𝔶₁ = 1, C_(E,3)(𝔶) = C_(E,3)^♯ and C_(E,3)^♯² ≤ 6C_(E,3)², μ^(1/2) ≤ 1, and
+𝔩_D({B}) + 𝔩_J({B}) is 𝔩 of [[eq:tl5-hfz-c1]] with 𝔷′, k₁^p and 𝔞_𝔄({B}) ≤ 𝔞_𝔄 in place of √7 (3 max_Z |D̂Z| + 2
+max_Z |D̂²Z|), k₁^z and 𝔞_𝔄, each at most the one it replaces by [[lem:tl5-hfp-abs]] (b); so C₁^U({B}) ≤ C₁^z. ∎
+
+**Lemma {#lem:tl5-hfp-rec}** (The recovery of D̂²h with the seven fields together.) Let N = 4 and, in the setting of
+[[lem:tl5-hfz-abs]], 𝔰 ≤ 𝔰₁^v on Q(a, b). Then [[lem:tl5-hfv-rec]], with the constants with index z, holds with 𝔨_rec^p,
+𝔨_rec^(ϱ,p) and 𝔨_rec^(0,p) in place of 𝔨_rec^z, 𝔨_rec^(ϱ,z) and 𝔨_rec^(0,z), and with C_S^p, C₁^p, C_(1,ϱ)^p, C_(1,0)^p
+and C_(0,0)^p in place of C_S^E, C₁^z, C_(1,ϱ)^z, C_(1,0) and C_(0,0) in C_P^v, C_(P,ϱ)^v and C_(P,0)^v.
+
+*Proof.* In the proof of [[lem:tl5-hfv-rec]], use [[lem:tl5-hfz-rec]] for h at p with 𝔥 = 𝔰₁^v, and bound (Σ_Z
+𝔷_Z²)^(1/2) by 𝔷₁′ |D̂h| + 𝔷₂′ |h|, by Minkowski's inequality over Z. Bound μ² (Σ_Z |D̂Ψ_Z|²)^(1/2) by
+[[eq:tl5-hfp-family]] with 𝔚 = Γ, b = 1 and n = 7, that is by C₁^Γ ℰ_g^(1/2) + √7 (C_(1,ϱ)^p ϱ(p) + C_(1,0)^p η₀(p))
+with the weights of the step, in place of √7 times the bound of one field; bound μ^(3/2) |D̂h| by [[lem:tl5-hfp-c1]]
+with B = ∅ and μ |h| by [[lem:tl5-hfp-abs]] (c). The rest is the proof of [[lem:tl5-hfv-rec]]. ∎
+
+**Lemma {#lem:tl5-hfp-low}** (The second derivatives at low levels, with the words of each length together.) In the
+setting of [[lem:tl5-hfp-abs]] (c), let 0 ≤ m ≤ N − 4. Then the step on second derivatives at low levels of the lemma in
+use holds with 𝔐_p^(m) in place of (2𝔐^(m))^(1/2) max(C_S, C₁) in its part with ℰ_g, its parts with ϱ and η₀ being
+formed with C_(1,ϱ)^p, C_(1,0)^p and C_(0,0)^p; and for 𝔶₀ = 𝔶₁ = 1, 𝔐_p^(m) ≤ (2𝔐^(m))^(1/2) max(C_S^E, C₁^z).
+
+*Proof.* In that step, L_g² is the sum over b ≤ m + 1 of Σ_(|C|=b) (μ^(b+2) |Ψ_C|² + μ^(b+3) |D̂Ψ_C|²), with the weights
+of the step, and there are 7^b words of length b. By [[lem:tl5-hfp-abs]] (c) and [[eq:tl5-hfp-family]] with 𝔚 = 𝔚_b and
+n = 7^b, the two sums over |C| = b are at most the squares of C_S^p ℰ_g(p)^(1/2) + 7^(b/2) e_b and of C₁(𝔚_b)
+ℰ_g(p)^(1/2) + 7^(b/2) e′_b, where e_b and e′_b are the parts with ϱ and η₀ of the bounds of one word. Minkowski's
+inequality in the Euclidean norm over b and the two kinds gives L_g ≤ 𝔐_p^(m) ℰ_g(p)^(1/2) + (Σ_b 7^b (e_b² +
+e′_b²))^(1/2), and Σ_(b≤m+1) 2 · 7^b = 2𝔐^(m), so the second term is at most (2𝔐^(m))^(1/2) times the largest of these
+parts, as there. For 𝔶₀ = 𝔶₁ = 1, C₁(𝔚_b) ≤ 7^(b/2) C₁^z by [[lem:tl5-hfp-c1]], and C_S^p ≤ C_S^E; so 𝔐_p^(m)² ≤ Σ_b 7^b
+(C_S^E² + C₁^z²) ≤ 2𝔐^(m) max(C_S^E, C₁^z)². ∎
+
+**Theorem {#thm:tl5-hfp}** (Existence with the leaf constant, the weights of the words and the seven fields.) In the
+setting of [[thm:tl5-hfz]], with the intrinsic Sobolev constants of [[lem:tl5-hft-face]], let 𝔶₀ ∈ (0, μ⁻²] and 𝔶₁ ∈ (0,
+μ⁻¹], let S_F^p, S_M^p, ε_M^p and 𝔯^p be S_F^z, S_M^z, ε_M^z and 𝔯^z formed with the constants with index p of
+[[def:tl5-hfp-constants]], and put
+
+    η_p := 1 − max(ϑ₁, ϑ₂) − 𝔯^p,      A_p := η_p^(−1/2) δ_w + η_p⁻¹ (ε^z + ε_M^p),      B_p := η_p⁻¹ (S_F^p + S_M^p),
+
+and let 𝔰_*^p be 𝔰_*^z formed with the constants with index p and with A_p in place of A_z. Suppose: (a) η₀ < 𝔰₁^v; (b)
+the rates (1 − ϑ₁) a_o, (1 − ϑ₂) a_i are admissible for (𝔅_N, E_o^N, E_i^N); (c) η_p > 0, 𝔰_*^p < 𝔰₁^v and the closing
+condition
+
+    4 A_p B_p = 4 η_p^(−3/2) (δ_w + η_p^(−1/2) (ε^z + ε_M^p)) (S_F^p + S_M^p) < 1.                 {#eq:tl5-hfp-closing}
+
+Then the conclusions of [[thm:tl5-hf]] (N ≥ 6) or [[thm:tl5-hf4]] (N = 4) hold with A_p and 𝔰_*^p in place of A_w (or
+A_(w,4)) and 𝔰_*. For 𝔶₀ = 𝔶₁ = 1 each constant with index p, and each of A_p, B_p and 𝔰_*^p, is at most the one of
+[[thm:tl5-hfz]] it replaces, and η_p ≥ η_z; so the hypotheses of [[thm:tl5-hfz]], with the intrinsic Sobolev constants,
+imply these.
+
+*Proof.* The proof of [[thm:tl5-hfz]] applies with [[lem:tl5-hfp-abs]], [[lem:tl5-hfp-c1]], [[lem:tl5-hfp-low]] and, for
+N = 4, [[lem:tl5-hfp-rec]] in place of [[lem:tl5-hfz-abs]], [[lem:tl5-hfz-c1]], the step at low levels and
+[[lem:tl5-hfv-rec]]. Step 1 is the same and gives 𝔰(p) ≤ 𝔰_*^p < 𝔰₁^v. The bounds at p and on the faces that Steps 2 and
+3 use hold with the constants with index p, by these lemmas and, for the constants of the products of level four with no
+factor at a point, by [[lem:tl5-hfp-abs]] (a); ε^z is unchanged, as its coefficient of ϱ contains no Sobolev constant.
+The rest is the proof of [[thm:tl5-hfv]] with A_p, B_p and [[eq:tl5-hfp-closing]]. For 𝔶₀ = 𝔶₁ = 1, [[lem:tl5-hfp-leaf]]
+gives C_(E,r)^♯² ≤ 6C_(E,r)², and [[lem:tl5-hfp-abs]] gives 𝔗(𝔶) ≤ 1, k₁^(j,·,p) ≤ k₁^(j,·,z) and C_S^p ≤ C_S^E; so
+C_(1,ϱ)^p ≤ C_(1,ϱ)^z, C_(1,0)^p ≤ C_(1,0) and C_(0,0)^p ≤ C_(0,0). By [[lem:tl5-hfp-c1]], C₁^p ≤ C₁^z and, at level
+four, C₁^Γ ≤ √7 max_Z C₁^U({Z}) ≤ √7 C₁^z; with 𝔷₁′ ≤ √7 𝔷₁, 𝔷₂′ ≤ √7 𝔷₂ and C_S^p ≤ C_S^E this gives 𝔨_rec^(·,p) ≤
+𝔨_rec^(·,z), and [[lem:tl5-hfp-low]] gives 𝔐_p^(m) ≤ (2𝔐^(m))^(1/2) max(C_S^E, C₁^z). Every constant of [[thm:tl5-hfz]]
+is nondecreasing in these numbers, which gives the last claim as there. ∎
+
+**Remark {#rem:tl5-hfp-what}** (What changes.) The constant of [[eq:tl5-hft-leaf]] comes from ‖(1 + Ω)A‖² ≤ 6 Σ_(|J|≤2)
+‖ℒ^J A‖², while on each V_π the sum over the 43 words is exactly (1 + c_π + c_π²) ‖A_π‖²; so C_(E,r)^♯ is at most
+(2/9)^(1/2) < 0.48 times (6C_(E,r)²)^(1/2), in every constant formed with a Sobolev inequality on a face. In the bounds
+at a point the words J of length k < 2 take the weights 𝔶_k ≤ μ^(k−2), which the energies of the words JB and ZJB allow,
+against the weight 1 of the words of length two; the terms of C_(E,r)(𝔶)² are divided by 𝔶₀ + 𝔶₁ c_π + c_π² in place of
+1 + c_π + c_π², so the representations with small c_π are bounded through the words of lengths zero and one. The parts
+with ϱ and η₀ carry 𝔗(𝔶), which is at most 1 for all admissible weights in [[lem:tl5-hft-small]] (b) and equals ((ν²𝔶₀ +
+6ν𝔶₁ + 36)/43)^(1/2) at level four; in [[lem:tl5-hfs-linfty]] and [[lem:tl5-hft-small]] (a) it grows with the weights,
+which then trade the part with ℰ_g against those with ϱ and η₀. In 𝔨_rec the seven fields are counted together: where √7
+C₁^z counts the leading term of the recovery √7 times, C₁^Γ counts it once over the 301 words JZ, the nonlinear part
+keeping the count 301^(1/2) = (7 · 43)^(1/2) and the parts with ϱ and η₀ the factor √7; at the levels N ≥ 6, 𝔐_p^(m)
+counts the words of each length in the same way, in place of (2𝔐^(m))^(1/2) times the bound of one word. The leading
+term of the recovery is the one term bounded through 𝒟_g, whose density carries 𝔨₂′ = 𝔨₂ − 1/(2Ω̂²z̲); the minimum in
+[[eq:tl5-hfp-c1]] keeps C₁(𝔚) ≤ C₁^U(𝔚). The number K_rec = max(|T|⁻¹, λ_M^(−1/2)) is the operator norm of the map
+(v_Z)_Z ↦ (|T|⁻¹ v_T, (Σ_(a<b) c^ab_j v_(K_ab))_j) of the proof of [[lem:tl5-hf-recovery]], by [[lem:tl5-hf-fields]]
+(a), so it is the best constant of that step for vectors v_Z of any size; a smaller one would need bounds that separate
+the words beginning with T from those beginning with a rotation, which 𝒥_g and 𝒟_g do not give. As for [[thm:tl5-hf]]
+and [[thm:tl5-hf4]], the hypotheses of [[thm:tl5-hfp]] are established in this paper for no background at 10 l5.
+[[sec:tl5-hfu]] carries the weights and the families of words into S_M, 𝔯_M and ε_M ([[thm:tl5-hfu]]).
+
+### The products with no factor at a point, with the weights and the families of words {#sec:tl5-hfu}
+
+This section carries the leaf constant, the weights of the words and the counting over families of words of
+[[sec:tl5-hfp]] into the products of level four with no factor at a point, that is into the numbers S_M, 𝔯_M and ε_M of
+[[def:tl5-hfq-constants]]. Four changes are made. First, the Sobolev inequality on the leaves in [[lem:tl5-hf4-face]]
+(b) takes the weights 𝔶 and the constant C_(E,r)(𝔶) of [[lem:tl5-hfp-leaf]], and the inequality along the curves γ_ω in
+(a) keeps the coefficients of |A|² and of |D̂A|² apart ([[lem:tl5-hfu-face]]). Second, the second derivatives of a
+family of words are bounded in the Euclidean norm over the family, the leading term of the recovery counting once
+([[lem:tl5-hfu-fam]]); this replaces the count 7 of the 49 words of length two in 𝔜_(1,t) and the count √602 of the
+second derivatives in 𝔛_(2,t). Third, the remainders are added to the leading terms by the triangle inequality over the
+words in place of (x + y)² ≤ 2x² + 2y², and those of the second derivatives gain a factor μ^(1/2) from the weights of
+the energies. Fourth, the terms with η₀ keep the factor μ^(3/2) of the step, and those with ϱ the weights of
+[[lem:tl5-hfq-theta]] ([[lem:tl5-hfu-mixed]]). The closing condition is [[eq:tl5-hfu-closing]]; for 𝔶₀, 𝔶₁ ≥ 1 every new
+constant is at most the one it replaces, and the earlier closing conditions remain valid. [[lem:tl5-hfu-fam]] holds for
+every N ≥ 4; the rest of the section is at level four, with the intrinsic Sobolev constants of [[lem:tl5-hft-face]], and
+the notation is that of [[sec:tl5-hfp]].
+
+**Lemma {#lem:tl5-hfu-face}** (The inequalities on a face, with weights and with the coefficients apart.) Let t, b, Σ,
+γ_ω, S_t and the norms be as in [[lem:tl5-hf4-face]], in the form of [[lem:tl5-hft-face]] (c), let 𝔶₀, 𝔶₁ > 0, 𝔶₂ := 1
+and C_(E,r)(𝔶) be as in [[lem:tl5-hfp-leaf]], and put
+
+    𝔱_(r,0)(t) := [𝔳₀^(2r) R⁻³ (1 + 2r² |D̂∂_γ|²)]_t,      𝔱_(r,1)(t) := [2 𝔳₀^(2r) R⁻³ |∂_γ|²]_t,
+
+both at most 𝔱_r(t). Then for every smooth covariant tensor field A of rank r with 1 ≤ r ≤ 4 on Q(t, b), the sum being
+over the words J of length at most two in the six rotations,
+
+    ⟦A⟧_(2,∞)² ≤ C_(E,r)(𝔶)² 𝔵_r(t) Σ_(|J|≤2) 𝔶_(|J|) ‖ℒ^J A‖_Σ²,
+    ⟦A⟧_(∞,2)² ≤ [𝔳₀^(2r)]_t ∫_(S_t) |A|² dω + 𝔱_(r,0)(t) ‖A‖_Σ² + 𝔱_(r,1)(t) ‖D̂A‖_Σ².               {#eq:tl5-hfu-face}
+
+*Proof.* For the first inequality fix v, as in the proof of [[lem:tl5-hf4-face]] (b) in the form of [[lem:tl5-hft-face]]
+(c). The points γ_ω(v), ω ∈ S³, fill one leaf, and [[eq:tl5-hfp-leaf]] applied to A on it gives sup_ω |A|₀²(γ_ω(v)) ≤
+C_(E,r)(𝔶)² Σ_J 𝔶_(|J|) ∫_(S³) |ℒ^J A|₀²(γ_ω(v)) dω. With |ℒ^J A|₀ ≤ 𝔳₀^r |ℒ^J A|, multiply by e^(−φ), which is constant
+on the leaf, integrate over v and use dω dv = R⁻³ dμ dτ₂/(1 − κκ′); the supremum of 𝔳₀^(2r) R⁻³ over Σ ⊂ Σ₁(t, v*) is at
+most 𝔵_r(t). For the second, the proof of [[lem:tl5-hf4-face]] (a) in that form bounds e^(−φ(v)) ∫_(S³) |A|₀²(γ_ω(v)) dω
+by ∫_(S_t) |A|₀² dω plus the integral over the part of Σ with v′ ≤ v, with e^(−φ) dω dv′, of |A|₀² + |ℒ_(∂_γ)A|₀² ≤
+𝔳₀^(2r) ((1 + 2r²|D̂∂_γ|²) |A|² + 2|∂_γ|² |D̂A|²). With dω dv′ = R⁻³ dμ dτ₂/(1 − κκ′), bounding the two coefficients
+times 𝔳₀^(2r) R⁻³ by their own suprema, in place of their largest, and |A|₀² by 𝔳₀^(2r) |A|² on S_t gives the second
+inequality. ∎
+
+**Lemma {#lem:tl5-hfu-fam}** (The second derivatives over a weighted family of words.) In the setting of
+[[lem:tl5-hfz-abs]] and [[def:tl5-hfp-constants]], with 𝔰 ≤ 𝔰₁^v on Q(a, b), let 𝔙 be a family of n distinct words C
+with |C| ≤ j ≤ N − 1, each with a number 𝔬_C > 0 such that 𝔬_C² ≤ μ^(|C|+1). Let 𝔞_𝔄(𝔙) be, at each point, the operator
+norm of the map
+
+    (ξ_K)_(|K|≤N) ↦ (Σ_K 𝔬_C μ^(−|K|/2) 𝔄_CK ξ_K)_(C∈𝔙),
+
+𝔄_CK := 0 for |K| > |C|, normed as in [[def:tl5-hfz-constants]], and put
+
+    𝔩(𝔙) := k₁^D + μ^(1/2) (k₁^D 𝔷′ + (1 − 𝔰₁^v)⁻¹ 𝔯_♯) + (1 − 𝔰₁^v)⁻¹ 𝔞_𝔄(𝔙) + n^(1/2) 𝔵^z (k₁^(j,μ,p) + 2)/(1 − 𝔵^z).
+
+Let w_C be the weight of the part with ϱ(p) of the bound of |D̂²Ψ_C| in the lemma in use: 1 in [[lem:tl5-hfs-linfty]]
+and [[lem:tl5-hft-small]] (a), μ^(−(|C|+1)/2) in [[lem:tl5-hft-small]] (b) and ν^(−(|C|+1)/2) in [[lem:tl5-hfq-theta]].
+Then at every point of Q(a, b)
+
+    (Σ_(C∈𝔙) 𝔬_C² |D̂²Ψ_C|²)^(1/2) ≤ 𝔩(𝔙) 𝒥_g + (Σ_(C∈𝔙) 𝔬_C² w_C²)^(1/2) k₂^z ϱ(p)/(1 − 𝔵^z).         {#eq:tl5-hfu-fam}
+
+Moreover 𝔞_𝔄(𝔙) ≤ (n/2)^(1/2) α_𝔄^(j,μ) and 𝔩(𝔙) ≤ n^(1/2) (k₁^(j,μ,p) + 2𝔵^z)/(1 − 𝔵^z).
+
+*Proof.* Let q be a point of Q(a, b) and C ∈ 𝔙. As |H(q)| ≤ 𝔰(q) ≤ 𝔰₁^v, [[lem:tl5-hfz-rec]] with 𝔥 = 𝔰₁^v applies to
+Ψ_C at q, with 𝔣 and 𝔑′_C as in the proof of [[lem:tl5-hfz-words]] (b), and (Σ_Z 𝔷_Z²)^(1/2) ≤ 𝔷′
+(|D̂Ψ_C|² + |Ψ_C|²)^(1/2) as in the proof of [[lem:tl5-hfp-abs]] (b). Multiply by 𝔬_C, take the Euclidean norm over 𝔙
+and apply Minkowski's inequality to each kind of term. A word determines its first letter and the word of its other
+letters, so the words ZC, Z ∈ Γ, C ∈ 𝔙, are distinct, and 𝔬_C² ≤ μ^(|ZC|); the leading term therefore contributes at
+most k₁^D 𝒥_g. The words C are distinct and 𝔬_C² ≤ μ μ^(|C|), so the terms with 𝔷_Z and with 𝔯_♯ |Ψ_C| contribute at
+most μ^(1/2) (k₁^D 𝔷′ + (1 − 𝔰₁^v)⁻¹ 𝔯_♯) 𝒥_g, and, as Σ_K μ^|K| (|D̂Ψ_K|² + |Ψ_K|²) ≤ 𝒥_g², the terms with 𝔄 at most
+(1 − 𝔰₁^v)⁻¹ 𝔞_𝔄(𝔙) 𝒥_g. For each C, (1 − 𝔰₁^v)⁻¹ |Σ_K 𝔔_CK ℒ^K(2R̂ic)| ≤ k₂^z ϱ(p) and, as in the proof of
+[[lem:tl5-hfz-words]] (b), (1 − 𝔰₁^v)⁻¹ |𝔑′_C| ≤ 𝔵^z (2μ^(−(|C|+1)/2) 𝒥_g + 𝔐_C), where 𝔐_C is the bound of the second
+derivatives of the words of length at most |C| that [[lem:tl5-hfp-abs]] (b) gives. The weights of that bound do not
+decrease with the length and 𝒟_g ≤ 𝒥_g, so 𝔐_C ≤ μ^(−(|C|+1)/2) (k₁^(j,μ,p) + 2𝔵^z) 𝒥_g/(1 − 𝔵^z) + w_C k₂^z
+ϱ(p)/(1 − 𝔵^z). As 𝔬_C μ^(−(|C|+1)/2) ≤ 1, w_C ≥ 1 and 2(1 − 𝔵^z) + k₁^(j,μ,p) + 2𝔵^z = k₁^(j,μ,p) + 2, 𝔬_C times these
+two terms is at most 𝔵^z (k₁^(j,μ,p) + 2) 𝒥_g/(1 − 𝔵^z) + 𝔬_C w_C k₂^z ϱ(p)/(1 − 𝔵^z), and the Euclidean norm over 𝔙 of
+the first part is n^(1/2) times it. Adding the parts gives [[eq:tl5-hfu-fam]]. For the last claims, the row of C of the
+map defining 𝔞_𝔄(𝔙) has the sum Σ_K 𝔬_C μ^(−|K|/2) ‖𝔄_CK‖ ≤ Σ_K μ^((|C|+1−|K|)/2) ‖𝔄_CK‖ ≤ 2^(−1/2) α_𝔄^(j,μ), so each
+of the n components of the image is at most 2^(−1/2) α_𝔄^(j,μ) times the norm of the family, which gives the first
+bound. With it, and with k₁^(j,μ,p) = k₁^D + μ^(1/2) (k₁^D 𝔷′ + (1 − 𝔰₁^v)⁻¹ 𝔯_♯) + (1 − 𝔰₁^v)⁻¹ α_𝔄^(j,μ), 𝔩(𝔙) ≤
+n^(1/2) (k₁^(j,μ,p) + 𝔵^z (k₁^(j,μ,p) + 2)/(1 − 𝔵^z)) = n^(1/2) (k₁^(j,μ,p) + 2𝔵^z)/(1 − 𝔵^z). ∎
+
+**Definition {#def:tl5-hfu-constants}** (The constants with index u.) Let N = 4 and the setting be that of
+[[thm:tl5-hfp]], at level four with θ, ν = μ^θ and the weights 𝔶₀, 𝔶₁ of [[def:tl5-hfp-constants]], and let 𝔗(𝔶)² :=
+(ν²𝔶₀ + 6ν𝔶₁ + 36)/43 be its number for [[lem:tl5-hfq-theta]]. Let 𝔙₂ be the family of the 49 words of length two, each
+with the number μ^(3/2), and 𝔙_Γ the family of the 301 words JZ, J a word of rotations with |J| ≤ 2 and Z ∈ Γ, the word
+JZ with the number (𝔶_(|J|) μ⁴)^(1/2); as 𝔶_k ≤ μ^(k−2), both satisfy the hypothesis of [[lem:tl5-hfu-fam]], with j = 2
+and j = 3. With the notation of [[lem:tl5-hfs-mixed]], [[lem:tl5-hfq-mixed]] and [[lem:tl5-hfu-face]], 𝔵_r(t), 𝔱_r(t),
+𝔪(t) and [𝔳₀^(2r)]_t formed as in [[lem:tl5-hft-face]] (c), and ς_t := [k₂^z]_t (1 − 𝔵^z)⁻¹ (∫_(Σ₁(t,v*)) dμ
+dτ₂/(1 − κκ′))^(1/2), put
+
+    𝔛^u_(1,t) := C_(E,3)(𝔶) 𝔵₃(t)^(1/2) (1 + [ϖ₁]_t^(1/2)),
+    𝔛^u_(2,t) := C_(E,4)(𝔶) 𝔵₄(t)^(1/2) ([𝔩(𝔙_Γ)]_t + μ^(1/2) [ϖ₂]_t^(1/2)),
+    𝔛′^u_(2,t) := 301^(1/2) 𝔗(𝔶) (μ/ν)² C_(E,4)(𝔶) 𝔵₄(t)^(1/2) ς_t,
+    𝔜^u_(1,t) := (μ 𝔱_(3,0)(t) + 𝔱_(3,1)(t) [𝔩(𝔙₂)]_t²)^(1/2),      𝔜′^u_(1,t) := 7 (μ/ν)^(3/2) 𝔱_(3,1)(t)^(1/2) ς_t,
+    𝔜″^u_(1,t) := μ^(3/2) π (98 [𝔳₀⁶]_t)^(1/2),      𝔜″^u_(2,t) := μ^(3/2) π (686 [𝔳₀⁴]_t)^(1/2),
+
+and, with w_t as in [[def:tl5-hfs-constants]], 𝔠^Mq₁, 𝔠^Mq₂ as in [[eq:tl5-hfq-m]] and 𝔜_(2,t) = 𝔱₂(t)^(1/2),
+
+    S_M^u := μ^(−3/2) ∫_(−10)^(u*) w_t (𝔠^Mq₁ 𝔛^u_(1,t) 𝔜^u_(1,t) + 𝔠^Mq₂ 𝔛^u_(2,t) 𝔜_(2,t)) [𝔨₂]_t dt,
+    𝔯_M^u := μ^(−3/2) ∫_(−10)^(u*) w_t [𝔨₂]_t^(1/2) (𝔠^Mq₁ 𝔛^u_(1,t) (𝔜′^u_(1,t) ϱ + 𝔜″^u_(1,t) η₀)
+             + 𝔠^Mq₂ (𝔛^u_(2,t) 𝔜″^u_(2,t) η₀ + 𝔛′^u_(2,t) 𝔜_(2,t) ϱ)) dt,
+    ε_M^u := μ^(−3/2) ϱ η₀ ∫_(−10)^(u*) w_t 𝔠^Mq₂ 𝔛′^u_(2,t) 𝔜″^u_(2,t) dt.                      {#eq:tl5-hfu-constants}
+
+**Lemma {#lem:tl5-hfu-mixed}** (The products with no factor at a point, with index u.) In the setting of
+[[lem:tl5-hfq-mixed]] and [[def:tl5-hfu-constants]], with 𝔰 ≤ 𝔰₁^v on Q(t, b) and the constants with index p,
+[[eq:tl5-hfs-mixed]] holds with 𝔛^u_(1,t), 𝔛^u_(2,t), 𝔛′^u_(2,t), 𝔜^u_(1,t), 𝔜′^u_(1,t), 𝔜″^u_(1,t) and 𝔜″^u_(2,t) in
+place of 𝔛^q_(1,t), 𝔛^q_(2,t), 𝔛′_(2,t), 𝔜^q_(1,t), 𝔜′_(1,t), 𝔜″_(1,t) and 𝔜″_(2,t). For 𝔶₀, 𝔶₁ ≥ 1 each of these is at
+most the one it replaces, formed with the constants with index p.
+
+*Proof.* The first line of [[eq:tl5-hfs-mixed]] is unchanged. In the steps below [[lem:tl5-hfu-fam]] is applied on
+Q(t, b), with ϱ in place of ϱ(p) as in the proof of [[lem:tl5-hfg-mixed]], and the bound of the lemma in use is that of
+[[lem:tl5-hfq-theta]], so w_C = ν^(−(|C|+1)/2).
+
+*μ² X₁.* By [[eq:tl5-hfu-face]] with r = 3, μ⁴ X₁² ≤ C_(E,3)(𝔶)² 𝔵₃(t) ‖(Σ_(J,B) 𝔶_(|J|) μ⁴ |ℒ^J D̂Ψ_B|²)^(1/2)‖_Σ², the
+sum being over the 43 words J and the 49 words B of length two. At each point ℒ^J D̂Ψ_B = D̂Ψ_(JB) + R′_(J,B), as in the
+proof of [[lem:tl5-hfs-mixed]]. The words JB are distinct, as the B have one length, and 𝔶_(|J|) μ⁴ ≤ μ^(|JB|), so
+(Σ_(J,B) 𝔶_(|J|) μ⁴ |D̂Ψ_(JB)|²)^(1/2) ≤ 𝒥_g. A monomial of R′_(J,B) whose coefficient carries a letters of J is at most
+Λ_a |Ψ_(σB)|, σ the subword of J left and |σB| = |JB| − a, and 𝔶_(|J|)^(1/2) μ² ≤ μ^(|JB|/2) = μ^(a/2) μ^(|σB|/2); as B
+↦ σB is injective, Minkowski's inequality over the monomials gives (Σ_B 𝔶_(|J|) μ⁴ |R′_(J,B)|²)^(1/2) ≤ ρ′_(|J|) 𝒥_g
+with ρ′_(|J|) as in the proof of [[lem:tl5-hfs-mixed]], and Σ_J ρ′_(|J|)² = ϖ₁. By Minkowski's inequality over the pairs
+(J, B), (Σ_(J,B) 𝔶_(|J|) μ⁴ |ℒ^J D̂Ψ_B|²)^(1/2) ≤ (1 + ϖ₁^(1/2)) 𝒥_g, and so μ² X₁ ≤ 𝔛^u_(1,t) 𝔍_g.
+
+*μ² X₂.* By [[eq:tl5-hfu-face]] with r = 4, μ⁴ X₂² ≤ C_(E,4)(𝔶)² 𝔵₄(t) ‖(Σ_(J,Z) 𝔶_(|J|) μ⁴ |ℒ^J D̂²Ψ_Z|²)^(1/2)‖_Σ²,
+the sum being over the 43 words J and the Z ∈ Γ. At each point ℒ^J D̂²Ψ_Z = D̂²Ψ_(JZ) + R_(J,Z), as in the proof of
+[[lem:tl5-hfs-mixed]]. By [[eq:tl5-hfu-fam]] for 𝔙_Γ the part with the D̂²Ψ_(JZ) is at most 𝔩(𝔙_Γ) 𝒥_g + 301^(1/2) 𝔗(𝔶)
+(μ/ν)² k₂^z ϱ/(1 − 𝔵^z), as Σ_(J,Z) 𝔶_(|J|) μ⁴ ν^(−(|J|+2)) = 7 (μ/ν)⁴ (ν²𝔶₀ + 6ν𝔶₁ + 36) = 301 (μ/ν)⁴ 𝔗(𝔶)². A monomial
+of R_(J,Z) whose coefficient carries a letters is contracted with Ψ_(σZ) or D̂Ψ_(σZ), |σZ| = |JZ| − a, and 𝔶_(|J|)^(1/2)
+μ² ≤ μ^((|JZ|+1)/2) = μ^(1/2) μ^(a/2) μ^(|σZ|/2); with the background norms of that proof and the injectivity of Z ↦ σZ,
+(Σ_(J,Z) 𝔶_(|J|) μ⁴ |R_(J,Z)|²)^(1/2) ≤ μ^(1/2) ϖ₂^(1/2) 𝒥_g. Minkowski's inequality over the pairs and in L² of the
+face, with e^(−φ) ≤ 1 and Σ ⊂ Σ₁(t, v*) in the part with ϱ, gives μ² X₂ ≤ 𝔛^u_(2,t) 𝔍_g + 𝔛′^u_(2,t) ϱ.
+
+*μ^(3/2) Y₁ and μ^(3/2) Y₂.* By [[eq:tl5-hfu-face]] with r = 3 for A := D̂Ψ_B, summed over the 49 words B of length two,
+μ³ Y₁² is at most μ³ [𝔳₀⁶]_t Σ_B ∫_(S_t) |D̂Ψ_B|² dω + 𝔱_(3,0)(t) ‖(μ³ Σ_B |D̂Ψ_B|²)^(1/2)‖_Σ² + 𝔱_(3,1)(t)
+‖(μ³ Σ_B |D̂²Ψ_B|²)^(1/2)‖_Σ². On S_t, |D̂Ψ_B| ≤ η₀ and ∫_(S_t) dω = 2π², so the first term is at most (𝔜″^u_(1,t) η₀)²;
+as μ³ = μ μ^(|B|), the second norm is at most μ^(1/2) 𝔍_g; and by [[eq:tl5-hfu-fam]] for 𝔙₂, whose sum of the 𝔬_C² w_C²
+is 49 (μ/ν)³, the third norm is at most [𝔩(𝔙₂)]_t 𝔍_g + 7 (μ/ν)^(3/2) ς_t ϱ. With (x + y + z)^(1/2) ≤ x^(1/2) +
+(y + z)^(1/2) and Minkowski's inequality in the plane this gives μ^(3/2) Y₁ ≤ 𝔜^u_(1,t) 𝔍_g + 𝔜′^u_(1,t) ϱ + 𝔜″^u_(1,t)
+η₀. Likewise for A := Ψ_B, summed over the 343 words B of length three, with r = 2, |Ψ_B| ≤ η₀ on S_t and μ³ Σ_B
+(|Ψ_B|² + |D̂Ψ_B|²) ≤ 𝒥_g², as 𝔱_(2,0)(t) and 𝔱_(2,1)(t) are at most 𝔱₂(t): μ^(3/2) Y₂ ≤ 𝔜_(2,t) 𝔍_g + 𝔜″^u_(2,t) η₀.
+
+*The comparison.* Let 𝔶₀, 𝔶₁ ≥ 1, so that C_(E,r)(𝔶) ≤ C_(E,r)^♯ by [[lem:tl5-hfp-leaf]]. With the constants with index
+p, 𝔭_r/2 is C_(E,r)^♯² in [[lem:tl5-hfq-mixed]] and [[lem:tl5-hfs-mixed]], and λ_t^μ and λ_t^(μ,2) are ([k₁^(3,μ,p)]_t +
+2𝔵^z)/(1 − 𝔵^z) and ([k₁^(2,μ,p)]_t + 2𝔵^z)/(1 − 𝔵^z), by [[lem:tl5-hfz-abs]] and [[lem:tl5-hfp-abs]] (b). Then
+𝔛^u_(1,t) ≤ 𝔛^q_(1,t), as (1 + x)² ≤ 2(1 + x²). By [[lem:tl5-hfu-fam]], [𝔩(𝔙_Γ)]_t ≤ 301^(1/2) λ_t^μ and [𝔩(𝔙₂)]_t ≤ 7
+λ_t^(μ,2); with μ^(1/2) ≤ 2^(1/2) this gives 𝔛^u_(2,t) ≤ 𝔛^q_(2,t), and 𝔜^u_(1,t) ≤ 𝔱₃(t)^(1/2) (μ + [𝔩(𝔙₂)]_t²)^(1/2) ≤
+𝔱₃(t)^(1/2) (1 + 7 λ_t^(μ,2)) = 𝔜^q_(1,t). As μ ≤ ν ≤ 1, 𝔶₀ ≤ μ⁻² and 𝔶₁ ≤ μ⁻¹, (μ/ν)⁴ 𝔗(𝔶)² ≤ ((μ/ν)² + 6(μ/ν)³ +
+36(μ/ν)⁴)/43 ≤ 1, so 𝔛′^u_(2,t) ≤ 𝔛′_(2,t); and (μ/ν)^(3/2) ≤ 1, 𝔱_(3,1)(t) ≤ 𝔱₃(t) and μ^(3/2) ≤ 1 give the other
+three. ∎
+
+**Theorem {#thm:tl5-hfu}** (Level four, with the weights and the families of words in the products with no factor at a
+point.) In the setting of [[thm:tl5-hfp]] with N = 4, let S_M^p, 𝔯_M^p and ε_M^p be S_(M,q), 𝔯_(M,q) and ε_(M,q) of
+[[eq:tl5-hfq-constants]] formed with the constants with index p, so that S_M^p and ε_M^p are those of [[thm:tl5-hfp]]
+and 𝔯_M^p is the part of 𝔯^p with the products with no factor at a point, let S_M^u, 𝔯_M^u and ε_M^u be as in
+[[def:tl5-hfu-constants]], 𝔯^u := 𝔯^p − 𝔯_M^p + 𝔯_M^u, and put
+
+    η_u := 1 − max(ϑ₁, ϑ₂) − 𝔯^u,      A_u := η_u^(−1/2) δ_w + η_u⁻¹ (ε^z + ε_M^u),      B_u := η_u⁻¹ (S_F^p + S_M^u),
+
+and let 𝔰_*^u be 𝔰_*^p with A_u in place of A_p. Suppose: (a) η₀ < 𝔰₁^v; (b) the rates (1 − ϑ₁) a_o, (1 − ϑ₂) a_i are
+admissible for (𝔅₄, E_o⁴, E_i⁴); (c) η_u > 0, 𝔰_*^u < 𝔰₁^v and the closing condition
+
+    4 A_u B_u = 4 η_u^(−3/2) (δ_w + η_u^(−1/2) (ε^z + ε_M^u)) (S_F^p + S_M^u) < 1.                 {#eq:tl5-hfu-closing}
+
+Then the conclusions of [[thm:tl5-hf4]] hold with A_u and 𝔰_*^u in place of A_(w,4) and 𝔰_*. For 𝔶₀, 𝔶₁ ≥ 1, S_M^u ≤
+S_M^p, 𝔯_M^u ≤ 𝔯_M^p and ε_M^u ≤ ε_M^p, so η_u ≥ η_p, A_u ≤ A_p, B_u ≤ B_p and 𝔰_*^u ≤ 𝔰_*^p, and the hypotheses of
+[[thm:tl5-hfp]] with N = 4 imply these.
+
+*Proof.* The proof of [[thm:tl5-hfp]] applies with N = 4 and with A_u, 𝔰_*^u, 𝔯^u and η_u in place of A_p, 𝔰_*^p, 𝔯^p
+and η_p. Step 1 is unchanged and gives 𝔰 ≤ 𝔰_*^u < 𝔰₁^v on D^κ_s. In Step 2 the terms 𝔑^M_I are bounded, as in the proof
+of [[prop:tl5-hfq-bootstrap]], by the argument of the proof of [[prop:tl5-hfs-bootstrap]] with [[eq:tl5-hfq-m]] and the
+bounds of μ² X₁, μ^(3/2) Y₁, μ² X₂ and μ^(3/2) Y₂ on the faces Σ₁(t, b′). By [[lem:tl5-hfu-mixed]], which applies there
+as 𝔰 ≤ 𝔰₁^v on D^κ_s, these bounds hold with the constants of [[def:tl5-hfu-constants]], and expanding with 𝔍_g ≤
+[𝔨₂]_t^(1/2) Y_s as there gives S_M^u Y_s³ + 𝔯_M^u Y_s² + ε_M^u Y_s in place of S_M^p Y_s³ + 𝔯_M^p Y_s² + ε_M^p Y_s. No
+other step uses S_M^p, 𝔯_M^p or ε_M^p, and the rest is the proof of [[thm:tl5-hfv]] with A_u, B_u and
+[[eq:tl5-hfu-closing]]. For the last claim, each constant of [[def:tl5-hfu-constants]] is at most the one it replaces,
+by [[lem:tl5-hfu-mixed]], and S_M, 𝔯_M and ε_M are nondecreasing in these constants; so 𝔯^u ≤ 𝔯^p and η_u ≥ η_p, and
+A_u, B_u and 𝔰_*^u, which are nonincreasing in η_u and nondecreasing in ε_M^u and S_M^u, are at most A_p, B_p and 𝔰_*^p.
+∎
+
+**Remark {#rem:tl5-hfu-what}** (What changes.) The products with no factor at a point are bounded through the Hölder
+inequality [[eq:tl5-hf4-holder]], one factor in ⟦·⟧_(2,∞), which the Sobolev inequality on the leaves bounds, and the
+other in ⟦·⟧_(∞,2), which the inequality along the curves γ_ω bounds. The first now carries C_(E,r)(𝔶) of
+[[sec:tl5-hfp]], at most (2/9)^(1/2) (6C_(E,r)²)^(1/2) for 𝔶₀, 𝔶₁ ≥ 1 and smaller for the weights 𝔶_k ≤ μ^(k−2), which
+the energies of the words JB and JZ allow, and the triangle inequality over the words: the factor (2(1 + ϖ₁))^(1/2) of
+𝔛_(1,t) becomes 1 + ϖ₁^(1/2). In 𝔛_(2,t) the second derivatives of the 301 words JZ are counted together, so that √602
+λ_t^μ becomes 𝔩(𝔙_Γ), in which the leading term of the recovery counts once and 301^(1/2) remains with the nonlinear
+part and in the bound of 𝔞_𝔄(𝔙_Γ); and the remainders of ℒ^J D̂²Ψ_Z, whose solution factors Ψ_C and D̂Ψ_C
+have |C| = |JZ| − a while the weight (𝔶_(|J|) μ⁴)^(1/2) of the step is at most μ^((|JZ|+1)/2), gain the factor μ^(1/2)
+in place of the factor 2 of their square. In 𝔜_(1,t) the second derivatives of the 49 words of length two are counted
+together, so that 7 λ_t^(μ,2) becomes 𝔩(𝔙₂), whose leading term counts once and whose nonlinear part carries 7 𝔵^z; the
+first derivatives D̂Ψ_B, |B| = 2, have the weight μ² of their own length against the weight μ³ of the step, which gives
+μ in place of 1 beside 𝔩(𝔙₂)², and the two coefficients of [[lem:tl5-hf4-face]] (a) are kept apart. The terms with η₀
+keep the factor μ^(3/2) of the step, and those with ϱ the weights of [[lem:tl5-hfq-theta]], which give (μ/ν)^(3/2) in
+𝔜′^u_(1,t) and (μ/ν)² 𝔗(𝔶) ≤ 1 in 𝔛′^u_(2,t). The coefficients 𝔠^Mq₁ and 𝔠^Mq₂, the factors w_t and [𝔨₂]_t and the
+factor 𝔜_(2,t) are unchanged: in 𝔜_(2,t) the words B of length three have the weight μ³ of the step, so neither a count
+nor a power is gained there. As for [[thm:tl5-hf]] and [[thm:tl5-hf4]], the hypotheses of [[thm:tl5-hfu]] are
+established in this paper for no background at 10 l5.
+[[sec:tl5-hfd]] gives the leaves one Sobolev constant for every rank and sums products over the words ([[thm:tl5-hfd]]).
+
+### One leaf constant for every rank, and the products over the words {#sec:tl5-hfd}
+
+This section makes two changes. First, the Sobolev inequality on the leaves of [[lem:tl5-hft-leaf]] and
+[[lem:tl5-hfp-leaf]] bounds |A(ω)|₀ through the functions Σ_k |s_k(ω)|₀² of the isotypic subspaces V_π, that is through
+the traces of their kernels at ω. The trace counts every copy of every representation of the isotropy group in the fibre
+at ω, whose dimension is 5^r. The kernel itself commutes with the isotropy group, so on each isotypic component of the
+fibre it is a multiple of the identity; summed over π with the weights, these multiples give one number for each spin,
+the largest being that of spin zero, the constant of the functions ([[lem:tl5-hfd-leaf]]). So the inequality holds for
+tensors of every rank with the constant C_(E,0)(𝔶) of the functions, which is also the best constant for each rank, and
+every constant formed with a Sobolev inequality on a face takes it. Second, in the products with a factor at a point,
+the monomials of 2𝔮̂ whose two factors are first derivatives D̂Ψ are summed over the words of each length before they
+are bounded: the factor in the energies is then counted by 𝒥_g once for all its words, and the factor at a point by the
+square root of the number of its own words, in place of 7^(j′/2), that of all the words of the level, and these
+monomials need no recovery constant ([[lem:tl5-hfd-words]]). Both changes enter the constants with index d
+([[def:tl5-hfd-constants]], [[thm:tl5-hfd]]). The closing condition is [[eq:tl5-hfd-closing]]; every new constant is at
+most the one it replaces, for all weights, and the earlier closing conditions remain valid. The notation is that of
+[[sec:tl5-hfp]] and, for N = 4, of [[sec:tl5-hfu]].
+
+**Lemma {#lem:tl5-hfd-leaf}** (One leaf constant for every rank.) In the setting of [[lem:tl5-hfp-leaf]] let 𝔶₀, 𝔶₁ > 0
+and 𝔶₂ := 1, and for j ∈ ℕ put
+
+    𝔖_j(𝔶) := (1/(2π²(2j + 1))) Σ_((j₁,j₂)) (2j₁ + 1)(2j₂ + 1)/(𝔶₀ + 𝔶₁ c_(j₁j₂) + c_(j₁j₂)²),
+
+the sum over the j₁, j₂ ∈ (1/2)ℕ with j₁ + j₂ − j ∈ ℕ and |j₁ − j₂| ≤ j ≤ j₁ + j₂. Then 𝔖_j(𝔶) ≤ 𝔖_0(𝔶) = C_(E,0)(𝔶)²,
+C_(E,r)(𝔶)² = Σ_j e_j(r) (2j + 1) 𝔖_j(𝔶), and for every r ≥ 0, every C² covariant tensor field A of rank r on S_(u,v)
+and every ω ∈ S³
+
+    |A(ω)|₀² ≤ C_(E,0)(𝔶)² Σ_(|J|≤2) 𝔶_(|J|) ∫_(S³) |ℒ^J A|₀² dω,                                     {#eq:tl5-hfd-leaf}
+
+where C_(E,0)(𝔶)² = (1/(2π²)) Σ_(n≥0) (n + 1)²/(𝔶₀ + 𝔶₁ n(n + 2) + n²(n + 2)²). In particular C_(E,0)(𝔶) ≤ C_(E,r)(𝔶)
+and C_(E,0)^♯ ≤ C_(E,r)^♯ for every r, and C_(E,r)(𝔶)² ≤ 5^r C_(E,0)(𝔶)².
+
+*Proof.* Let E, the action of SO(4), the point o, the V_π and c_π be as in the proof of [[lem:tl5-hft-leaf]],
+complexified, and put w_π := 𝔶₀ + 𝔶₁ c_π + c_π² and CG(π) := {|j₁ − j₂|, …, j₁ + j₂} for π = (j₁, j₂). Write the fibre
+E_o as an orthogonal sum of subspaces U on which the isotropy group SO(3) acts irreducibly, of spin j_U, and let E^U be
+the subbundle with fibre g·U at g·o, g ∈ SO(4). It is well defined, as U is invariant under the isotropy group; it is
+invariant under SO(4); and the E^U are orthogonal, as SO(4) preserves h₀. So L²(S³, E) is the orthogonal sum of the
+invariant subspaces L²(S³, E^U), and V_π the orthogonal sum of their π-isotypic parts V_π^U. By Frobenius reciprocity,
+as in that proof, dim V_π^U = dim π · dim Hom_(SO(3))(π, U), which is dim π if j_U ∈ CG(π) and 0 otherwise, as (j₁, j₂)
+restricted to the diagonal SU(2) contains each [j] at most once. For an orthonormal basis (s_k) of V_π^U the operator
+K_π^U(ω) := Σ_k s_k(ω) ⟨·, s_k(ω)⟩₀ on the fibre at ω does not depend on the basis, so K_π^U(g·ω) = g K_π^U(ω) g⁻¹ for
+g ∈ SO(4). At o it maps into U, vanishes on the orthogonal complement of U and commutes with the isotropy group, so by
+Schur's lemma it is a multiple of the orthogonal projection P_U onto U; its trace is Σ_k |s_k(o)|₀² = dim V_π^U/(2π²),
+as in that proof. Hence K_π^U(o) = dim π P_U/(2π²(2j_U + 1)) if j_U ∈ CG(π), and 0 otherwise.
+
+Let A = Σ_π A_π as in that proof, and expand each A_π in an orthonormal basis of V_π made of bases of the V_π^U. For a
+unit vector u in the fibre at ω, the Cauchy–Schwarz inequality over π and over these basis vectors gives |⟨A(ω), u⟩₀|² ≤
+Σ_π w_π ‖A_π‖² · Σ_π w_π⁻¹ Σ_U ⟨K_π^U(ω) u, u⟩₀. By the invariance it suffices to bound the second factor at ω = o,
+where Σ_π w_π⁻¹ Σ_U K_π^U(o) = Σ_U 𝔖_(j_U)(𝔶) P_U, an operator of norm at most the largest 𝔖_j(𝔶). In the proof of
+[[lem:tl5-hfp-leaf]], Σ_π w_π ‖A_π‖² = Σ_(|J|≤2) 𝔶_(|J|) ‖ℒ^J A‖², and taking the supremum over u gives
+[[eq:tl5-hfd-leaf]] with the largest 𝔖_j(𝔶) in place of C_(E,0)(𝔶)². It remains to compare the 𝔖_j(𝔶). The (j₁, j₂) of
+the sum defining 𝔖_j(𝔶) have d := j₁ − j₂ ∈ {−j, −j + 1, …, j}, as j₁ + j₂ − j ∈ ℕ, and for fixed d the number κ :=
+(j₁ + j₂)/2, with 2κ ∈ ℕ, determines (j₁, j₂). As (2j₁ + 1)(2j₂ + 1) ≤ (2κ + 1)², 2j₁(j₁ + 1) + 2j₂(j₂ + 1) ≥
+4κ(κ + 1) = c_(κκ) because j₁² + j₂² ≥ 2κ², and 𝔶₀ + 𝔶₁ c + c² is increasing in c ≥ 0, the terms with a fixed d add up
+to at most Σ_κ (2κ + 1)²/(𝔶₀ + 𝔶₁ c_(κκ) + c_(κκ)²) = 2π² 𝔖_0(𝔶); with the 2j + 1 values of d this gives 𝔖_j(𝔶) ≤
+𝔖_0(𝔶). The representations with 0 ∈ CG(π) are the (κ, κ), with c_(κκ) = n(n + 2) for n := 2κ, so 𝔖_0(𝔶) = C_(E,0)(𝔶)²,
+which is the value of the sum in [[eq:tl5-hfd-leaf]]. Finally m_(j₁j₂)(r) = Σ_(j∈CG(j₁,j₂)) e_j(r) gives C_(E,r)(𝔶)² =
+Σ_j e_j(r) (2j + 1) 𝔖_j(𝔶), which is at least 𝔖_0(𝔶) as e_0(r) ≥ 1 (the tensor du ⊗ ⋯ ⊗ du is invariant) and at most 5^r
+𝔖_0(𝔶) as Σ_j e_j(r) (2j + 1) = dim E_o = 5^r. ∎
+
+**Lemma {#lem:tl5-hfd-words}** (The products over the words of one length.) In the setting of [[lem:tl5-hfs-products]],
+with the notation of [[def:tl5-hfs-bounds]], put λ̂^♮₀(ν′) := √5 and λ̂^♮_k(ν′) := ν′^(k/2) λ^♮_k for k ≥ 1, and for
+0 ≤ n ≤ N and ν′ > 0
+
+    𝔠^D_n(ν′) := 16 Σ⁴_n λ̂^♮_(k₁)(ν′) λ̂^♮_(k₂)(ν′),
+    𝔠^(D,7)_n(ν′) := 16 Σ⁴_n λ̂^♮_(k₁)(7ν′) λ̂^♮_(k₂)(7ν′) 7^(min(k₃,k₄)/2) χ(k),
+
+with χ(k) := 0 if N = 4 and k = (0, 0, 2, 2), and χ(k) := 1 otherwise. Let 𝔡_n be the part with ϱ(p) of the right side
+of the first inequality of [[eq:tl5-hfs-products]] and 𝔡′_(j′) that of the second for |J| = j′, in the forms that the
+lemma in use gives them. Then at every point of Q(a, b), the sums being over the words of the lengths shown,
+
+    (Σ_(|I|=n) μ^n |𝔑^L_I|²)^(1/2) ≤ μ^(−3/2) (𝔠^(D,7)_n(μ) 𝔰_P + 7^(n/2) (𝔠^♮_n(μ) − 𝔠^D_n(μ)) 𝔓) 𝒥_g + 7^(n/2) 𝔡_n,
+    (Σ_(|J|=j′) μ^n |ℒ^J N(h)|²)^(1/2) ≤ μ^((n−j′−3)/2) (𝔠^(D,7)_(j′)(μ) 𝔰_P
+        + 7^(j′/2) (𝔠^♮_(j′)(μ) − 𝔠^D_(j′)(μ) + 1) 𝔓) 𝒥_g + 7^(j′/2) 𝔡′_(j′)      (j′ < n).          {#eq:tl5-hfd-words}
+
+Moreover 𝔠^D_n(ν′) ≤ 𝔠^(2♮)_n(ν′) and 𝔠^(D,7)_n(ν′) ≤ 7^(n/2) 𝔠^D_n(ν′).
+
+*Proof.* Use the second expansion of the proof of [[lem:tl5-hfg-quadratic]]. Call a monomial of ℒ^I(2𝔮̂) one of type D
+if both its factors D̂h give it the leading term D̂Ψ_K of their expansions ℒ^K D̂h = D̂Ψ_K + ⋯ of
+[[lem:tl5-hfs-quadratic]] (a). For a term c_m 𝒯_m of 2𝔮̂ and a decomposition of the positions of the letters of I into
+four sets, on ĝ⁻¹, ĝ⁻¹, D̂h, D̂h, carrying the subwords I₁, I₂, I₃, I₄ with k₁, …, k₄ letters, the monomial of type D is
+c_m 𝒯_m(X₁, X₂, D̂Ψ_(I₃), D̂Ψ_(I₄)), X_i := ℒ^(I_i) ĝ⁻¹ (ĝ⁻¹ if I_i is empty), its background factors carry b := k₁ + k₂
+letters, and |X_i| ≤ λ̂^♮_(k_i)(1) as counted there. In the count of [[lem:tl5-hfs-quadratic]] (b) the sum 16 Σ⁴_n λ̂^♮
+λ̂^♮ β₁^♮ β₁^♮ of 𝔠^(2♮)_n is that of 2𝔮̂, the norms of the terms of the expansion of each ℒ^K D̂h adding up to at most
+β₁^♮(|K|), whose term 1 is that of D̂Ψ_K. So the sum of ν ν′^(b/2) over the monomials of type D is at most 𝔠^D_n(ν′),
+and that of ν ν′^(b/2) 𝔰^(q−2) over the other monomials is at most 𝔠^♮_n(ν′) − 𝔠^D_n(ν′); and 𝔠^D_n ≤ 𝔠^(2♮)_n, as
+β₁^♮ ≥ 1 and the other sums of 𝔠^(2♮)_n are nonnegative. The other monomials are bounded word by word as in the proof of
+[[lem:tl5-hfs-products]], with 𝔠^♮_n(μ) − 𝔠^D_n(μ) in place of 𝔠^♮_n(μ) in the part with 𝒥_g and as there in the part
+with ϱ(p), and the Euclidean norm over the 7^n words I is at most 7^(n/2) times the largest; this gives the terms with 𝔓
+and with 𝔡_n.
+
+Let a monomial of type D belong to 𝔑^L_I. Its solution factors D̂Ψ_(I₃) and D̂Ψ_(I₄) have k₃ + k₄ = n − b letters; for
+N = 4 the decomposition with k = (0, 0, 2, 2) gives two high factors and belongs to 𝔑^M_I, and two factors D̂Ψ_C of
+order at least N − 1 would need 2N − 4 letters, more than N for N ≥ 5. So the one with fewer letters, Φ₁ := D̂Ψ_(I_P)
+with k_P := min(k₃, k₄), is low, as the other would then be high as well; let Φ₂ := D̂Ψ_(I_E) be the other, with k_E :=
+n − b − k_P letters. As in the proof of [[lem:tl5-hfs-products]], |Φ₁| ≤ μ^(−(k_P+3)/2) 𝔰_P and μ^(n/2) μ^(−(k_P+3)/2)
+μ^(−k_E/2) = μ^(−3/2) μ^(b/2). Fix m and the four sets of positions. As I runs over the words of length n, the four
+subwords run independently over all words of their lengths, so the Euclidean norm over I of the monomial, times μ^(n/2),
+is at most |c_m| μ^(−3/2) μ^(b/2) times the product of (Σ_(I₁) |X₁|²)^(1/2) ≤ 7^(k₁/2) λ̂^♮_(k₁)(1), the same for X₂,
+(Σ_(I_P) μ^(k_P+3) |Φ₁|²)^(1/2) ≤ 7^(k_P/2) 𝔰_P and (Σ_(I_E) μ^(k_E) |D̂Ψ_(I_E)|²)^(1/2) ≤ 𝒥_g, the words I_E being
+distinct. As 7^(k/2) μ^(k/2) λ̂^♮_k(1) = λ̂^♮_k(7μ), Minkowski's inequality over m, with Σ_m |c_m| = 16, and over the
+n!/(k₁! k₂! k₃! k₄!) decompositions for each k gives μ^(−3/2) 𝔠^(D,7)_n(μ) 𝔰_P 𝒥_g. These monomials carry no second
+derivative, so they have no part with ϱ(p); and k₁ + k₂ + min(k₃, k₄) ≤ n gives 𝔠^(D,7)_n(ν′) ≤ 7^(n/2) 𝔠^D_n(ν′).
+Minkowski's inequality over the two kinds of monomials gives the first inequality. For |J| = j′ < n, ℒ^J N(h) = 𝔑_J +
+H^(αβ) D̂_αD̂_βΨ_J with 𝔑_J = 𝔑^L_J, also for N = 4, as j′ ≤ 3; the first inequality for the words of length j′, times
+μ^((n−j′)/2), bounds the family of the 𝔑_J, and H^(αβ) D̂_αD̂_βΨ_J is bounded word by word as in the proof of
+[[lem:tl5-hfs-products]], which gives the second inequality. ∎
+
+**Definition {#def:tl5-hfd-constants}** (The constants with index d.) The constants with index d are the constants with
+index p of [[def:tl5-hfp-constants]] and, for N = 4, those with index u of [[def:tl5-hfu-constants]], formed, first,
+with C_(E,0)(𝔶) in place of C_(E,r)(𝔶) and with C_(E,0)^♯ in place of C_(E,r)^♯, for every rank r: in C_S^p (r = 2), in
+C₁(𝔚) and C₁^p (r = 3), in C_(1,ϱ)^p, C_(1,0)^p and C_(0,0)^p with their factors 𝔗(𝔶)², in 𝔛^u_(1,t), 𝔛^u_(2,t) and
+𝔛′^u_(2,t) (r = 3 and 4), and in every other constant formed with a Sobolev inequality on a face, and in the constants
+formed from these, 𝔨_rec^(·,p) and 𝔐_p^(m) among them. They are formed, second, with 𝔎^D, 𝔎^D_ϱ and 𝔎^D₀ in place of the
+products 𝔤_(𝒥,s) 𝔎, 𝔤_(𝒥,s) 𝔎_ϱ and 𝔤_(𝒥,s) 𝔎₀ in 𝔞_(o,s), 𝔞_(i,s), 𝔟_(o,s) and 𝔟_(i,s) of [[def:tl5-hfs-constants]], in
+their forms with index p, where, with 𝔠^D and 𝔠^(D,7) as in [[lem:tl5-hfd-words]],
+
+    𝔎^D := (Σ_(j≤N) (Σ_(j′≤j) μ^((j−j′)/2) 𝔮_(jj′) (𝔠^(D,7)_(j′)(μ) C_P
+           + 7^(j′/2) (𝔠^♮_(j′)(μ) − 𝔠^D_(j′)(μ) + 1) 𝔎))²)^(1/2),
+
+and 𝔎^D_ϱ and 𝔎^D₀ are formed in the same way with C_(P,ϱ), 𝔎_ϱ and with C_(P,0), 𝔎₀ in place of C_P, 𝔎; here C_P,
+C_(P,ϱ), C_(P,0), 𝔎, 𝔎_ϱ and 𝔎₀ are C_P^♮, C_(P,ϱ)^♮, C_(P,0)^♮ and the 𝔎 of [[def:tl5-hfs-constants]] in their forms
+with index d (for N = 4, C_P^v, C_(P,ϱ)^v and C_(P,0)^v of [[lem:tl5-hfv-rec]]). The number 𝔤_(𝒥,s) in the minimum of
+ε_(w,q) is kept. For N ≥ 6 let S_F^d and 𝔯^d be S_F^p and 𝔯^p of [[thm:tl5-hfp]] formed with the constants with index d,
+and S_M^d := ε_M^d := 0; for N = 4 let S_F^d, S_M^d, ε_M^d and 𝔯^d be S_F^p, S_M^u, ε_M^u and 𝔯^u of [[thm:tl5-hfu]] so
+formed. Put
+
+    η_d := 1 − max(ϑ₁, ϑ₂) − 𝔯^d,      A_d := η_d^(−1/2) δ_w + η_d⁻¹ (ε^z + ε_M^d),      B_d := η_d⁻¹ (S_F^d + S_M^d),
+
+and let 𝔰_*^d be 𝔰_*^p (N ≥ 6) or 𝔰_*^u (N = 4) formed with the constants with index d and with A_d in place of A_p or
+A_u.
+
+**Theorem {#thm:tl5-hfd}** (Existence with one leaf constant for every rank and the products over the words.) In the
+setting of [[thm:tl5-hfp]] (N ≥ 6) or of [[thm:tl5-hfu]] (N = 4), suppose: (a) η₀ < 𝔰₁^v; (b) the rates (1 − ϑ₁) a_o, (1
+− ϑ₂) a_i are admissible for (𝔅_N, E_o^N, E_i^N); (c) η_d > 0, 𝔰_*^d < 𝔰₁^v and the closing condition
+
+    4 A_d B_d = 4 η_d^(−3/2) (δ_w + η_d^(−1/2) (ε^z + ε_M^d)) (S_F^d + S_M^d) < 1.                 {#eq:tl5-hfd-closing}
+
+Then the conclusions of [[thm:tl5-hf]] (N ≥ 6) or [[thm:tl5-hf4]] (N = 4) hold with A_d and 𝔰_*^d in place of A_w (or
+A_(w,4)) and 𝔰_*. For all admissible weights each constant with index d is at most the one it replaces, η_d ≥ η_p (or
+η_u), and A_d, B_d and 𝔰_*^d are at most A_p, B_p and 𝔰_*^p (or A_u, B_u and 𝔰_*^u); so the hypotheses of
+[[thm:tl5-hfp]] (N ≥ 6) and of [[thm:tl5-hfu]] (N = 4) imply these, and for N = 4 and 𝔶₀, 𝔶₁ ≥ 1 so do those of
+[[thm:tl5-hfp]].
+
+*Proof.* By [[lem:tl5-hfd-leaf]], [[eq:tl5-hfp-leaf]] holds for every rank r and all weights with C_(E,0)(𝔶) in place of
+C_(E,r)(𝔶), and so with C_(E,0)^♯ in place of C_(E,r)^♯ for 𝔶₀ = 𝔶₁ = 1. The proofs of [[lem:tl5-hft-face]],
+[[lem:tl5-hfp-abs]] (a) and [[lem:tl5-hfu-face]] use [[eq:tl5-hfp-leaf]] only through its form, so these lemmas hold
+with C_(E,0)(𝔶) and C_(E,0)^♯ in place of C_(E,r)(𝔶) and C_(E,r)^♯; the lemmas of [[sec:tl5-hfp]] and [[sec:tl5-hfu]]
+use the Sobolev constants only through these, and so hold with the constants with index d. Then the proof of
+[[thm:tl5-hfp]] (N ≥ 6) or of [[thm:tl5-hfu]] (N = 4) applies with the constants with index d, η_d, A_d, B_d, 𝔰_*^d and
+[[eq:tl5-hfd-closing]], with one change in Step 2 of the proof of [[prop:tl5-hfs-bootstrap]], on which it rests. There
+the family over |I| = j of the nonlinear terms other than 𝔑^M_I, which are −Σ_(J≠I) 𝔔_IJ ℒ^J N(h) − 𝔑^L_I with |J| < |I|
+in the sum, is bounded by [[eq:tl5-hfd-words]] and the definition of 𝔮_(jj′), in place of [[eq:tl5-hfs-products]] and
+the Cauchy–Schwarz inequality over the 7^(j′) words: its norm is at most μ^(−j/2) Σ_(j′≤j) μ^((j−j′)/2) 𝔮_(jj′)
+(𝔠^(D,7)_(j′)(μ) 𝔰_P + 7^(j′/2) (𝔠^♮_(j′)(μ) − 𝔠^D_(j′)(μ) + 1) 𝔓) μ^(−3/2) 𝒥_g plus the part with ϱ that the proof
+uses. The rest of Step 2 holds as written, and in Step 3, at each point, 𝔰_P ≤ C_P e^(φ/2) Y_s + C_(P,ϱ) ϱ + C_(P,0) η₀
+and 𝔓 ≤ 𝔎 e^(φ/2) Y_s + 𝔎_ϱ ϱ + 𝔎₀ η₀; Minkowski's inequality in the Euclidean norm over j then gives the terms with
+𝔎^D, 𝔎^D_ϱ and 𝔎^D₀ in place of those with 𝔤_(𝒥,s) 𝔎, 𝔤_(𝒥,s) 𝔎_ϱ and 𝔤_(𝒥,s) 𝔎₀. For the last claim, C_(E,0)(𝔶) ≤
+C_(E,r)(𝔶) and C_(E,0)^♯ ≤ C_(E,r)^♯ by [[lem:tl5-hfd-leaf]], and every constant of [[thm:tl5-hfp]] and [[thm:tl5-hfu]]
+is nondecreasing in the Sobolev constants. By [[lem:tl5-hfd-words]], 𝔠^(D,7)_(j′)(μ) ≤ 7^(j′/2) 𝔠^D_(j′)(μ), and C_P ≤
+𝔎, C_(P,ϱ) ≤ 𝔎_ϱ and C_(P,0) ≤ 𝔎₀, as the number 𝔨_B in 𝔎, 𝔎_ϱ and 𝔎₀ is at least 1; so each term of the inner sum of
+𝔎^D is at most the corresponding term of 𝔤_(𝒥,s) 𝔎, and 𝔎^D ≤ 𝔤_(𝒥,s) 𝔎, 𝔎^D_ϱ ≤ 𝔤_(𝒥,s) 𝔎_ϱ and 𝔎^D₀ ≤ 𝔤_(𝒥,s) 𝔎₀. So
+𝔯^d ≤ 𝔯^p (or 𝔯^u) and S_F^d ≤ S_F^p, and the rest follows as in the proof of [[thm:tl5-hfu]]. ∎
+
+**Remark {#rem:tl5-hfd-what}** (What changes.) In [[lem:tl5-hft-leaf]] the bound |A_π(ω)|₀² ≤ (dim V_π/(2π²)) ‖A_π‖²
+takes the trace of the kernel at ω, the sum of its eigenvalues over the 5^r dimensions of the fibre, where the pointwise
+bound needs only the largest eigenvalue of the kernels summed over π with the weights, the Cauchy–Schwarz inequality
+being taken over π and the basis together for one direction in the fibre; each kernel is a multiple of the identity on
+each isotypic component of the fibre for the isotropy group, so that sum is 𝔖_j(𝔶) on the component of spin j, and
+𝔖_j(𝔶) ≤ 𝔖_0(𝔶). So C_(E,r)(𝔶)² = Σ_j e_j(r) (2j + 1) 𝔖_j(𝔶) becomes 𝔖_0(𝔶) = C_(E,0)(𝔶)², a factor between 1 and 5^r;
+the rank enters the Sobolev constants on the faces only through the comparison factors 𝔳₀^r and 𝔴₀^r and the coefficient
+1 + 2r²|D̂∂_γ|² of the step along the curves. No smaller constant holds for any rank with these weights: for A := f du ⊗
+⋯ ⊗ du, whose Lie derivatives along the rotations are (Kf) du ⊗ ⋯ ⊗ du, [[eq:tl5-hfd-leaf]] is the inequality for the
+function f, and for the functions f := Σ_(c_π≤M) (𝔶₀ + 𝔶₁ c_π + c_π²)⁻¹ K_π(·, o), K_π(·, o) the kernel at o of the
+π-isotypic functions, the left side divided by the sum on the right tends to C_(E,0)(𝔶)² as M → ∞. The split of the
+derivatives between the leaves and the curves is unchanged: the leaves need the words of length two in the six
+rotations, and the curves one derivative. In S_F the products with a factor at a point were counted word by word, each
+word I bounded through 𝒥_g, which already sums over all the words, and the family over the 7^(j′) words of a length then
+counted 7^(j′/2) times; in [[eq:tl5-hfd-words]] the monomials of type D, which give the term 16 λ̂₀² 2^n = 80 · 2^n of
+𝔠^♮_n at Λ = 0, are summed over the words first, so the factor in the energies is counted once, the factor at a point by
+the 7^(k_P) words of its own length, and the background factors by theirs, which the argument 7ν′ of λ̂^♮ carries. At
+Λ = 0 the coefficient 7^(n/2) 𝔠^D_n of these monomials, 7^(n/2) 80 · 2^n, becomes 80 Σ_(k₃+k₄=n) C(n, k₃)
+7^(min(k₃,k₄)/2) χ, for n = 4 and N = 4 80 (2 + 8 · 7^(1/2)) in place of 49 · 1280, and they enter with C_P in place of
+𝔎, as their factor in the energies is a first derivative, for which no recovery constant and no 𝔷 is needed. The other
+monomials keep the count 7^(j′/2), and the parts with ϱ keep 𝔤_(ϱ,s). As for [[thm:tl5-hf]] and [[thm:tl5-hf4]], the
+hypotheses of [[thm:tl5-hfd]] are established in this paper for no background at 10 l5.
+[[sec:tl5-hfe]] gives the transport along the curves a weight and the parts with ϱ their own count ([[thm:tl5-hfe]]).
+
+### A weight in the transport along the curves, and the parts with ϱ over the second derivatives {#sec:tl5-hfe}
+
+This section makes two changes. First, the Sobolev inequalities on the faces, and at level four the bound along the
+curves in the products with no factor at a point, carry integrals over the leaves from the initial leaf along the curves
+γ_ω; the derivative 2⟨B, ℒ_(∂_γ)B⟩₀ of |B|₀² along a curve is bounded there by |B|₀² + |ℒ_(∂_γ)B|₀². We bound it by
+𝔲 |B|₀² + 𝔲⁻¹ |ℒ_(∂_γ)B|₀² with a positive function 𝔲, one for the steps of zeroth order, one for those of first order
+and, at level four, one for the products with no factor at a point ([[lem:tl5-hfe-face]]). A bracket 𝔲X + 𝔲⁻¹Y with X,
+Y > 0 has the least value 2(XY)^(1/2), at 𝔲 = (Y/X)^(1/2), against X + Y for 𝔲 = 1. In the bracket of the first-order
+constant, X = (μ^(1/2) + ϖ′^(1/2))² comes from the first derivatives ℒ^J D̂Ψ_B, whose leading terms D̂Ψ_(JB) the weights
+of the step bound with the factor μ^(1/2) over their energies, and Y from their Lie derivatives along the curves, that
+is from their derivatives D̂ℒ^J D̂Ψ_B, which carry the recovery constant, and from the terms with D̂∂_γ. Second, in the
+products with a factor at a point the part with ϱ comes only from the monomials whose factor in the energies is a second
+derivative D̂²Ψ_C, through the residual of its recovery. These are among the monomials of H₁^(λσ) D̂_λD̂_σh and H₂^(λσ)
+D̂_λD̂_σh in which the factor D̂²h gives its leading term, and a number 𝔠^ϱ_n counts the latter in place of 𝔠^♮_n
+([[lem:tl5-hfe-rho]]); when all Λ_k and Λ^R_k vanish, 𝔠^ϱ_n + 1 = 2^n against 𝔠^♮_n + 1 = 81 · 2^n, up to terms with the
+factor 𝔰_♭. Both changes enter the constants with index l ([[def:tl5-hfe-constants]], [[thm:tl5-hfe]]). The closing
+condition is [[eq:tl5-hfe-closing]]; with the weights equal to 1 every new constant is at most the one it replaces, and
+the earlier closing conditions remain valid. The notation is that of [[sec:tl5-hfd]] and, for N = 4, of [[sec:tl5-hfu]].
+
+**Lemma {#lem:tl5-hfe-face}** (The transport along the curves with a weight.) Let 𝔲 be a positive continuous function on
+D̄, p ∈ D^κ, a := τ₁(p), b := τ₂(p), S_a, the curves γ_ω, ∂_γ and 𝔨₁ as in [[lem:tl5-hf-sobolev]], h₀, 𝔳₀ and 𝔴₀ as in
+[[lem:tl5-hft-face]], and 𝔶₀, 𝔶₁ > 0, 𝔶₂ := 1 and C_(E,0)(𝔶) as in [[lem:tl5-hfd-leaf]].
+
+(a) For every tensor field A of rank r on Q(a, b) of the regularity of [[lem:tl5-hf-sobolev]], the sums being over the
+words J of length at most two in the six rotations,
+
+    |A(p)|² ≤ C_(E,0)(𝔶)² 𝔴₀(p)^(2r) (Σ_(|J|≤2) 𝔶_(|J|) ∫_(Σ₁(a,b)) 𝔳₀^(2r) R⁻³ ((𝔲 + 2r² 𝔲⁻¹ |D̂∂_γ|²) |ℒ^J A|²
+              + 2𝔲⁻¹ |∂_γ|² |D̂ ℒ^J A|²) dμ dτ₂/(1 − κκ′)
+              + sup_(S_a) 𝔳₀^(2r) Σ_(|J|≤2) 𝔶_(|J|) ∫_(S_a) |ℒ^J A|² dω).                             {#eq:tl5-hfe-face}
+
+(b) For every symmetric 2-tensor field A as in [[lem:tl5-hf-sobolev]], the inequality of that lemma, in the form of
+[[lem:tl5-hft-face]] (b) with the weights 𝔶_(|J|) on its sums over J and with C_(E,0)(𝔶)² in place of 6C_(E,2)², holds
+with (𝔲 + 8𝔲⁻¹ |D̂∂_γ|²)/(2Ω̂² z̲) + 2𝔲⁻¹ 𝔨₁ in place of (1 + 8|D̂∂_γ|²)/(2Ω̂² z̲) + 2𝔨₁ in C_S^E, C_(S,0)^E being
+formed with C_(E,0)(𝔶)² in place of 6C_(E,2)² as well.
+
+(c) In the setting of [[lem:tl5-hfu-face]], with [·]_t the supremum over Σ₁(t, v*), the second inequality of
+[[eq:tl5-hfu-face]] holds with 𝔱_(r,0)(t; 𝔲) := [𝔳₀^(2r) R⁻³ (𝔲 + 2r² 𝔲⁻¹ |D̂∂_γ|²)]_t and 𝔱_(r,1)(t; 𝔲) := [2𝔲⁻¹
+𝔳₀^(2r) R⁻³ |∂_γ|²]_t in place of 𝔱_(r,0)(t) and 𝔱_(r,1)(t).
+
+For 𝔲 = 1 these are the forms of [[eq:tl5-hf-cs-r]], of [[lem:tl5-hf-sobolev]] and of [[eq:tl5-hfu-face]] that
+[[lem:tl5-hfp-abs]] (a), [[lem:tl5-hfu-face]] and [[lem:tl5-hfd-leaf]] give.
+
+*Proof.* (a) Let v_p be the value of v at p. The points γ_ω(v_p), ω ∈ S³, fill the leaf of p, and the points γ_ω(1/2)
+fill S_a. For a word J put g_J(v) := ∫_(S³) |ℒ^J A|₀²(γ_ω(v)) dω. By [[eq:tl5-hfd-leaf]] on the leaf of p, with the
+weights 𝔶_(|J|), and |A| ≤ 𝔴₀^r |A|₀ ([[lem:tl5-hft-face]]),
+
+    |A(p)|² ≤ 𝔴₀(p)^(2r) C_(E,0)(𝔶)² Σ_(|J|≤2) 𝔶_(|J|) g_J(v_p).
+
+As in the proof of [[lem:tl5-hft-face]], h₀ has constant coefficients, so ℒ_(∂_γ) h₀ = 0 and along each curve, with B :=
+ℒ^J A, (d/dv) |B|₀² = 2⟨B, ℒ_(∂_γ)B⟩₀, which is at most 𝔲 |B|₀² + 𝔲⁻¹ |ℒ_(∂_γ)B|₀² at each point, by 2xy ≤ 𝔲x² + 𝔲⁻¹y²
+for x, y ≥ 0. Integrating over ω ∈ S³ and over v from 1/2 to v_p, with dω dv = R⁻³ dμ dτ₂/(1 − κκ′) on the face, gives
+g_J(v_p) ≤ g_J(1/2) + ∫_(Σ₁(a,b)) R⁻³ (𝔲 |B|₀² + 𝔲⁻¹ |ℒ_(∂_γ)B|₀²) dμ dτ₂/(1 − κκ′), and g_J(1/2) ≤ sup_(S_a) 𝔳₀^(2r)
+∫_(S_a) |ℒ^J A|² dω, as |·|₀ ≤ 𝔳₀^r |·|. As D̂ is torsion free, ℒ_(∂_γ)B = D̂_(∂_γ)B + Σ_(i=1)^r B(…, D̂∂_γ ·, …),
+so |ℒ_(∂_γ)B| ≤ |∂_γ| |D̂B| + r |D̂∂_γ| |B| ([[lem:tl5-hf4-face]]), and with (x + y)² ≤ 2x² + 2y²
+
+    𝔲 |B|₀² + 𝔲⁻¹ |ℒ_(∂_γ)B|₀² ≤ 𝔳₀^(2r) ((𝔲 + 2r² 𝔲⁻¹ |D̂∂_γ|²) |B|² + 2𝔲⁻¹ |∂_γ|² |D̂B|²).
+
+Summing over J with the weights gives [[eq:tl5-hfe-face]]. (b) Let r = 2 and B := ℒ^J A. As in (a), the left side is at
+most 𝔴₀(p)⁴ C_(E,0)(𝔶)² Σ_J 𝔶_(|J|) g_J(v_p), and g_J(v_p) is at most g_J(1/2) plus the integral of R⁻³ 𝔳₀⁴ ((𝔲 +
+8𝔲⁻¹ |D̂∂_γ|²) |B|² + 2𝔲⁻¹ |D̂_(∂_γ)B|²) over the face with dμ dτ₂/(1 − κκ′), by |ℒ_(∂_γ)B| ≤ |D̂_(∂_γ)B| + 2|D̂∂_γ| |B|
+in place of the bound through |D̂B|. In the proof of [[lem:tl5-hf-sobolev]], |D̂_(∂_γ)B|² ≤ 𝔨₁ (e_o[B] + κ′ e_i[B])
+and |B|² ≤ (e_o[B] + κ′ e_i[B])/(2Ω̂² z̲) at the points of the face, and (e_o + κ′ e_i)/(1 − κκ′) = ε₁; bounding the
+coefficient of ε₁[B] by its supremum over the face gives (b). (c) In the proof of [[lem:tl5-hfu-face]], the second
+inequality comes from (d/dv)|A|₀² = 2⟨A, ℒ_(∂_γ)A⟩₀ ≤ |A|₀² + |ℒ_(∂_γ)A|₀² along the curves, integrated as in
+[[lem:tl5-hf4-face]] (a) with the factors e^(−φ). With 𝔲 |A|₀² + 𝔲⁻¹ |ℒ_(∂_γ)A|₀² in its place, the pointwise bound of
+the proof of (a) with B := A, and the suprema over Σ₁(t, v*) of the two coefficients times 𝔳₀^(2r) R⁻³, give 𝔱_(r,0)(t;
+𝔲) and 𝔱_(r,1)(t; 𝔲); the rest of that proof holds as written. For 𝔲 = 1 every step is that of the proofs cited. ∎
+
+**Lemma {#lem:tl5-hfe-rho}** (The parts with ϱ, counted over the second derivatives.) In the setting of
+[[lem:tl5-hfs-quadratic]], for ν′ ∈ (0, 1] let λ^♮_k(ν′) and b^♮_g(k, ν′) be λ^♮_k and b^♮_g(k) of
+[[def:tl5-hfs-bounds]] formed with ν′^(a/2) Λ_a in place of Λ_a for every a, so that λ^♮_k(ν′) = ν′^(k/2) λ^♮_k and
+b^♮_g(0, ν′) = 𝔤₀, and put, for 0 ≤ n ≤ N, with Σ^m_n as in [[def:tl5-hfg-graded]],
+
+    𝔠^ϱ_n(ν′) := Σ⁴_n λ^♮_(k₁)(ν′) λ^♮_(k₃)(ν′) − 1
+                 + 𝔰_♭ (Σ⁶_n b^♮_g(k₁, ν′) λ^♮_(k₃)(ν′) λ^♮_(k₅)(ν′) − 𝔤₀).                            {#eq:tl5-hfe-rho}
+
+(a) In the second expansion of [[lem:tl5-hfg-quadratic]], with n := |I|, every monomial of ℒ^I N(h) − H^(αβ) D̂_αD̂_βΨ_I
+with a solution factor D̂²Ψ_C is a monomial of ℒ^I (H₁^(λσ) D̂_λD̂_σh) or of ℒ^I (H₂^(λσ) D̂_λD̂_σh) in which the Lie
+derivative ℒ^K D̂²h of the factor D̂²h gives its term D̂²Ψ_K; and the sum of ν ν′^(b/2) 𝔰(p)^(q−2) over these monomials,
+with the notation of [[eq:tl5-hfs-sum]], is at most 𝔠^ϱ_n(ν′).
+
+(b) In [[lem:tl5-hfs-products]], [[lem:tl5-hft-products]] and [[lem:tl5-hfq-theta]], and so in the parts 𝔡_n and 𝔡′_(j′)
+of [[eq:tl5-hfd-words]], the terms with ϱ(p) hold with 𝔠^ϱ_n and 𝔠^ϱ_(|J|) in place of 𝔠^♮_n and 𝔠^♮_(|J|), at the same
+argument: 1 in [[lem:tl5-hfs-products]], μ in [[lem:tl5-hft-products]] and ν in [[lem:tl5-hfq-theta]].
+
+Moreover 0 ≤ 𝔠^ϱ_n(ν′) ≤ 𝔠^♮_n(ν′) − 𝔠^D_n(ν′), with 𝔠^D_n of [[lem:tl5-hfd-words]].
+
+*Proof.* (a) The second expansion writes ℒ^I N(h) − H^(αβ) D̂_αD̂_βΨ_I as the sum of ℒ^I Q − H₁^(αβ) D̂_αD̂_βΨ_I and ℒ^I
+R₃ − H₂^(αβ) D̂_αD̂_βΨ_I, and expands ℒ^I of each term of Q and R₃ by Leibniz's rule over its factors: ℒ^J h = Ψ_J; ℒ^J
+D̂h, ℒ^J D̂²h and ℒ^J g⁻¹ by (ii), (iii) and (iv) of the proof of [[lem:tl5-hf-quadratic]]; ℒ^J R̂ and ℒ^K ĝ⁻¹ as
+background factors. By (ii) the solution factors of the monomials of ℒ^J D̂h are D̂Ψ_J and factors Ψ_B; by (iv) and
+[[lem:tl5-hfs-quadratic]] (a) the monomials of ℒ^J g⁻¹ have, besides factors g⁻¹ and background factors, solution
+factors Ψ_B only; and by (iii), or [[lem:tl5-hfs-quadratic]] (a), ℒ^J D̂²h is D̂²Ψ_J, with the coefficient 1, plus
+monomials whose solution factor is D̂Ψ_B or Ψ_B. So a solution factor D̂²Ψ_C comes only from a factor D̂²h, as its term
+D̂²Ψ_K. The terms of Q and R₃ with a factor D̂²h are H₁^(λσ) D̂_λD̂_σh and H₂^(λσ) D̂_λD̂_σh; the others, 2𝔠(H₁)h,
+2𝔠(H₂)h, 2𝔮̂ and 2𝔮 − 2𝔮̂, have the factors h, R̂, D̂h, g⁻¹, ĝ⁻¹ and H = −g⁻¹ h ĝ⁻¹. This is the first claim. In H₁^(λσ)
+D̂_λD̂_σh, with the factors ĝ⁻¹, h, ĝ⁻¹, D̂²h carrying k₁, …, k₄ letters, the monomial with the term D̂²Ψ_(I₄) has q =
+2, its factors ℒ^(I₁) ĝ⁻¹ and ℒ^(I₃) ĝ⁻¹ are background factors of norms at most λ^♮_(k₁) and λ^♮_(k₃), carrying k₁ and
+k₃ letters, and the factors ĝ⁻¹ that carry no letter count λ^♮₀ = 1, as in the proof of [[lem:tl5-hfg-quadratic]]; so ν
+ν′^(b/2) ≤ λ^♮_(k₁)(ν′) λ^♮_(k₃)(ν′), b = k₁ + k₃. Summing over the n!/(k₁! ⋯ k₄!) distributions of the letters for each
+k, less the subtracted term H₁^(αβ) D̂_αD̂_βΨ_I, which is the one with k = (0, 0, 0, n) and the value 1, gives Σ⁴_n
+λ^♮_(k₁)(ν′) λ^♮_(k₃)(ν′) − 1. In H₂^(λσ) D̂_λD̂_σh, with the factors g⁻¹, h, ĝ⁻¹, h, ĝ⁻¹, D̂²h, the monomials of ℒ^(I₁)
+g⁻¹ have, by [[lem:tl5-hfs-quadratic]] (a), background norms of total at most b^♮_g(k₁), a product of bounds Λ_a, each
+for a factor carrying a letters, and of numbers that carry no letter, so at most b^♮_g(k₁, ν′) once each Λ_a is
+multiplied by ν′^(a/2); the monomials have q ≥ 3, so 𝔰(p)^(q−2) ≤ 𝔰_♭; the factors ℒ^(I₃) ĝ⁻¹ and ℒ^(I₅) ĝ⁻¹ count
+λ^♮_(k₃)(ν′) and λ^♮_(k₅)(ν′) as in H₁; and the subtracted term H₂^(αβ) D̂_αD̂_βΨ_I is the one with all letters on D̂²h,
+of value b^♮_g(0) = 𝔤₀. This gives 𝔰_♭ (Σ⁶_n b^♮_g(k₁, ν′) λ^♮_(k₃)(ν′) λ^♮_(k₅)(ν′) − 𝔤₀), and adding the two sums
+gives the bound.
+
+(b) In the proofs of these lemmas a monomial of 𝔑^L_I has a term with ϱ(p) only if its factor Φ₂ is a second derivative
+D̂²Ψ_C, bounded by [[eq:tl5-hfs-m2]], [[eq:tl5-hfq-m2]] or the bound of M_g^(j) of [[lem:tl5-hft-small]] (b); otherwise
+Φ₂ is bounded by 𝔨_B 𝒥_g, as in the proof of [[lem:tl5-hfs-products]]. In each proof the term with ϱ(p) of such a
+monomial is at most ν ν′^(b/2) 𝔰^(q−2) times a number that does not depend on the monomial, with ν′ = 1, μ or ν, namely
+μ^(n/2) 2k₂ 𝔰 ϱ(p), μ^(−1/2) 2k₂ 𝔰 ϱ(p) or μ^((1−θ)n/2) ν^(−1/2) 2k₂ 𝔰 ϱ(p), and those proofs sum ν ν′^(b/2) 𝔰^(q−2)
+over all the monomials by [[eq:tl5-hfs-sum]]. By (a) the sum over the monomials with a factor D̂²Ψ_C is at most
+𝔠^ϱ_n(ν′), which gives the first inequality of each lemma with 𝔠^ϱ_n in its term with ϱ(p); the second follows from the
+first for J and from the term H^(αβ) D̂_αD̂_βΨ_J, as there. The parts 𝔡_n and 𝔡′_(j′) of [[eq:tl5-hfd-words]] are those
+of the lemma in use, so they take these forms.
+
+For the last claim, the term with k = (0, 0, 0, n) of the first sum of [[eq:tl5-hfe-rho]] is 1 and that of the second
+with all letters on the sixth factor is 𝔤₀, the other terms being nonnegative, so 𝔠^ϱ_n(ν′) ≥ 0. In 𝔠^♮_n(ν′) the
+numbers β₁^♮ and β₂^♮ formed with the ν′^(a/2) Λ_a are at least 1 and the other sums of [[eq:tl5-hfs-cn]] are
+nonnegative, so 𝔠^(2♮)_n(ν′) ≥ Σ⁴_n λ^♮_(k₁)(ν′) λ^♮_(k₃)(ν′) − 1 + 𝔠^D_n(ν′) and 𝔠^(3♮)_n(ν′) ≥ Σ⁶_n b^♮_g(k₁, ν′)
+λ^♮_(k₃)(ν′) λ^♮_(k₅)(ν′) − 𝔤₀, which gives 𝔠^ϱ_n(ν′) ≤ 𝔠^♮_n(ν′) − 𝔠^D_n(ν′). ∎
+
+**Definition {#def:tl5-hfe-constants}** (The constants with index l.) Let 𝔲₀, 𝔲₁ and, for N = 4, 𝔲_M be positive
+continuous functions on D̄, and let the setting be that of [[def:tl5-hfd-constants]], with its constants with index d.
+For p ∈ D^κ, a := τ₁(p) and b := τ₂(p), with the suprema over Σ₁(a, b), a family 𝔚 and the numbers 𝔩_D(𝔚), 𝔩_J(𝔚), ϖ′,
+𝔨₂ and 𝔨₂′ as in [[def:tl5-hfp-constants]], 𝔗(𝔶) that of the lemma in use, and 𝔱_(3,0)(t; 𝔲) and 𝔱_(3,1)(t; 𝔲) as in
+[[lem:tl5-hfe-face]] (c), put
+
+    C_S^l(p)² := C_(E,0)(𝔶)² 𝔴₀(p)⁴ sup 𝔳₀⁴ R⁻³ ((𝔲₀ + 8𝔲₀⁻¹ |D̂∂_γ|²)/(2Ω̂² z̲) + 2𝔲₀⁻¹ 𝔨₁),
+    C₁^(U,l)(𝔚)² := C_(E,0)(𝔶)² 𝔴₀(p)⁶ sup 𝔳₀⁶ R⁻³ 𝔨₂ ((𝔲₁ + 18𝔲₁⁻¹ |D̂∂_γ|²) (μ^(1/2) + ϖ′^(1/2))²
+                    + 2𝔲₁⁻¹ |∂_γ|² (𝔩_D(𝔚) + 𝔩_J(𝔚) + (2ϖ′)^(1/2))²),
+    C₁^(D,l)(𝔚)² := C_(E,0)(𝔶)² 𝔴₀(p)⁶ sup 𝔳₀⁶ R⁻³ 𝔨₂′ (μ (𝔲₁ + 18𝔲₁⁻¹ |D̂∂_γ|²) + 2𝔲₁⁻¹ |∂_γ|² 𝔩_D(𝔚)²),
+    C₁^(J,l)(𝔚)² := C_(E,0)(𝔶)² 𝔴₀(p)⁶ sup 𝔳₀⁶ R⁻³ 𝔨₂ ((𝔲₁ + 18𝔲₁⁻¹ |D̂∂_γ|²) ϖ′
+                    + 2𝔲₁⁻¹ |∂_γ|² (𝔩_J(𝔚) + (2ϖ′)^(1/2))²),
+    C₁^l(𝔚) := min(C₁^(U,l)(𝔚), C₁^(D,l)(𝔚) + C₁^(J,l)(𝔚)),
+    C_(1,ϱ)^l(p)² := 43 C_(E,0)(𝔶)² 𝔗(𝔶)² 𝔴₀(p)⁶ sup (𝔳₀⁶ R⁻³ 2𝔲₁⁻¹ |∂_γ|² (k₂^z)²/(1 − 𝔵^z)²)
+                    · ∫_(Σ₁(a,b)) dμ dτ₂/(1 − κκ′),
+    𝔜^l_(1,t) := (μ 𝔱_(3,0)(t; 𝔲_M) + 𝔱_(3,1)(t; 𝔲_M) [𝔩(𝔙₂)]_t²)^(1/2),
+    𝔜′^l_(1,t) := 7 (μ/ν)^(3/2) 𝔱_(3,1)(t; 𝔲_M)^(1/2) ς_t,                                       {#eq:tl5-hfe-constants}
+
+and let C₁^l be the largest of the C₁^l({B}), |B| ≤ N − 3, and, for N = 4, C₁^(Γ,l) := C₁^l(Γ). The constants with index
+l are the constants with index d formed with C_S^l, C₁^l(𝔚), C₁^l, C₁^(Γ,l) and C_(1,ϱ)^l in place of C_S^p, C₁(𝔚),
+C₁^p, C₁^Γ and C_(1,ϱ)^p in their forms with index d, wherever these enter, among them 𝔐_p^(m), 𝔨_rec^p, 𝔨_rec^(ϱ,p),
+C_P^v, C_(P,ϱ)^v, C_(∞,μ)^(m) and C_((∞,ϱ),μ)^(m) with their forms, 𝔎, 𝔎_ϱ, 𝔎^D and 𝔎^D_ϱ; and, for N = 4, with
+𝔜^l_(1,t) and 𝔜′^l_(1,t) in place of 𝔜^u_(1,t) and 𝔜′^u_(1,t) in S_M^u and 𝔯_M^u. With 𝔠^ϱ as in [[lem:tl5-hfe-rho]] put
+
+    𝔤^l_(ϱ,s) := (Σ_(j≤N) μ^j (Σ_(j′≤j) 𝔮_(jj′) 7^(j′/2) (𝔠^ϱ_(j′)(1) + 1))²)^(1/2),
+    𝔤^l_(ϱ,t) := μ^(−1/2) (Σ_(j≤N) (Σ_(j′≤j) μ^((j−j′)/2) 𝔮_(jj′) 7^(j′/2) (𝔠^ϱ_(j′)(μ) + 1))²)^(1/2),
+    𝔤^l_(ϱ,q) := ν^(−1/2) (Σ_(j≤4) (Σ_(j′≤j) μ^((j−θj′)/2) 𝔮_(jj′) 7^(j′/2) (𝔠^ϱ_(j′)(ν) + 1))²)^(1/2),
+
+and let 𝔤_ϱ^l be 𝔤^l_(ϱ,s) for N ≥ 6 with option (a) of [[def:tl5-hft-constants]], 𝔤^l_(ϱ,t) with option (b), and
+min(𝔤^l_(ϱ,q), 𝔤^l_(ϱ,t)) for N = 4, with θ and ν = μ^θ of [[def:tl5-hfq-constants]]. Let S_F^l, S_M^l, ε_M^l and 𝔯^l be
+S_F^d, S_M^d, ε_M^d and 𝔯^d formed with the constants with index l (S_M^l = ε_M^l = 0 for N ≥ 6), and for N = 4 let
+𝔯_M^l be 𝔯_M^u so formed, the part of 𝔯^l with the products with no factor at a point; put
+
+    ε^l := 𝒮[s_N[2R̂ic] + 𝔰₁^v (1 − 𝔵^z)⁻¹ 𝔤_ϱ^l k₂^z ϱ],      η_l := 1 − max(ϑ₁, ϑ₂) − 𝔯^l,
+    A_l := η_l^(−1/2) δ_w + η_l⁻¹ (ε^l + ε_M^l),      B_l := η_l⁻¹ (S_F^l + S_M^l),
+
+and let 𝔰_*^l be 𝔰_*^d formed with the constants with index l and with A_l in place of A_d.
+
+**Theorem {#thm:tl5-hfe}** (Existence with a weight in the transport along the curves and the parts with ϱ over the
+second derivatives.) In the setting of [[thm:tl5-hfd]], let 𝔲₀, 𝔲₁ and, for N = 4, 𝔲_M be positive continuous functions
+on D̄, and the constants with index l be those of [[def:tl5-hfe-constants]]. Suppose: (a) η₀ < 𝔰₁^v; (b) the rates (1 −
+ϑ₁) a_o, (1 − ϑ₂) a_i are admissible for (𝔅_N, E_o^N, E_i^N); (c) η_l > 0, 𝔰_*^l < 𝔰₁^v and the closing condition
+
+    4 A_l B_l = 4 η_l^(−3/2) (δ_w + η_l^(−1/2) (ε^l + ε_M^l)) (S_F^l + S_M^l) < 1.                 {#eq:tl5-hfe-closing}
+
+Then the conclusions of [[thm:tl5-hf]] (N ≥ 6) or [[thm:tl5-hf4]] (N = 4) hold with A_l and 𝔰_*^l in place of A_w (or
+A_(w,4)) and 𝔰_*. For 𝔲₀ = 𝔲₁ = 𝔲_M = 1 each constant with index l is the one with index d it replaces, ε^l ≤ ε^z, η_l =
+η_d, A_l ≤ A_d, B_l = B_d and 𝔰_*^l ≤ 𝔰_*^d; so the hypotheses of [[thm:tl5-hfd]] imply these with 𝔲₀ = 𝔲₁ = 𝔲_M = 1.
+
+*Proof.* The proof of [[thm:tl5-hfd]] applies with the constants with index l, ε^l, η_l, A_l, B_l, 𝔰_*^l and
+[[eq:tl5-hfe-closing]], with four changes.
+
+*The steps of zeroth order.* In the proof of [[lem:tl5-hfp-abs]] (c), with the constants with index d, the step applies
+[[lem:tl5-hf-sobolev]] in the form of [[lem:tl5-hft-face]] (b) with the weights 𝔶_(|J|) and C_(E,0)(𝔶); by
+[[lem:tl5-hfe-face]] (b) with 𝔲 = 𝔲₀ this form holds with C_S^l(p) in place of C_S^p(p), the terms on S_a being the
+same, so the step gives its bounds of Ψ_B(p) and of the families with C_S^l in place of C_S^p.
+
+*The steps of first order.* In the proof of [[lem:tl5-hfp-c1]] use [[eq:tl5-hfe-face]] with r = 3 and 𝔲 = 𝔲₁ for each
+A_B in place of [[eq:tl5-hf-cs-r]] in its intrinsic form with the weights. This replaces the functions f and W of that
+proof by 𝔳₀⁶ R⁻³ (𝔲₁ + 18𝔲₁⁻¹ |D̂∂_γ|²) and 2𝔲₁⁻¹ |∂_γ|² 𝔳₀⁶ R⁻³, and leaves its terms on S_a unchanged. The rest of
+that proof uses f and W only as nonnegative continuous functions on the face, through Minkowski's inequalities and the
+bounds ∫ g 𝒟_g² ≤ sup (g 𝔨₂′) ℰ_g(p) and ∫ g 𝒥_g² ≤ sup (g 𝔨₂) ℰ_g(p) for functions g ≥ 0; so it gives
+[[eq:tl5-hfp-family]] with C₁^l(𝔚) and C_(1,ϱ)^l in place of C₁(𝔚) and C_(1,ϱ)^p, with the same E₀, and the first-order
+step of the lemma in use gives its bound of D̂Ψ_B(p) with C₁^l and C_(1,ϱ)^l. The bounds of [[lem:tl5-hfp-rec]],
+[[lem:tl5-hfp-low]] and [[lem:tl5-hfv-rec]], and the bounds at a point that the proofs of [[thm:tl5-hfp]] and
+[[thm:tl5-hfu]] take from the lemma in use, are formed from these two steps, the recovery and the absorption, in the
+same way for all values of these constants; so they hold with the constants with index l.
+
+*The products with no factor at a point.* For N = 4, the step for μ^(3/2) Y₁ in the proof of [[lem:tl5-hfu-mixed]] uses
+[[eq:tl5-hfu-face]] with r = 3. By [[lem:tl5-hfe-face]] (c) with 𝔲 = 𝔲_M it holds with 𝔱_(3,0)(t; 𝔲_M) and 𝔱_(3,1)(t;
+𝔲_M), and the rest of that step gives μ^(3/2) Y₁ ≤ 𝔜^l_(1,t) 𝔍_g + 𝔜′^l_(1,t) ϱ + 𝔜″^u_(1,t) η₀; the other bounds of
+that proof are unchanged. So the expansion in the proof of [[thm:tl5-hfu]] gives S_M^l Y_s³ + 𝔯_M^l Y_s² + ε_M^l Y_s in
+place of S_M^u Y_s³ + 𝔯_M^u Y_s² + ε_M^u Y_s.
+
+*The terms with ϱ.* By [[lem:tl5-hfe-rho]] (b), the parts with ϱ(p) of [[eq:tl5-hfd-words]] hold with 𝔠^ϱ in place of
+𝔠^♮. In Step 2 the terms with ϱ of the family of level j are then bounded as in Step 2 of the proofs of
+[[prop:tl5-hfs-bootstrap]] (option (a)), [[prop:tl5-hft-bootstrap]] (option (b)) and [[prop:tl5-hfq-bootstrap]] (N = 4),
+with 𝔠^ϱ_(j′)(·) + 1 in place of 𝔠^♮_(j′)(·) + 1, which gives 𝔤^l_(ϱ,s), 𝔤^l_(ϱ,t) and, for N = 4, either of 𝔤^l_(ϱ,q)
+and 𝔤^l_(ϱ,t), in place of 𝔤_(ϱ,s), μ^(−1/2) 𝔤_(𝒥,s) and 𝔤_(ϱ,q). With the bound 𝔰 ≤ 𝔰₁^v of Step 1 and the absorption,
+as in the proofs of [[thm:tl5-hfw]], [[thm:tl5-hfy]] and [[thm:tl5-hfz]], this part together with the forcing term is
+bounded by Y_s ε^l in place of Y_s ε^z. The rest of the proof holds as written.
+
+For the last claim, let 𝔲₀ = 𝔲₁ = 𝔲_M = 1. Then C_S^l, C₁^(U,l)(𝔚), C₁^(D,l)(𝔚), C₁^(J,l)(𝔚), C_(1,ϱ)^l, 𝔜^l_(1,t) and
+𝔜′^l_(1,t) are C_S^p, C₁^U(𝔚), C₁^D(𝔚), C₁^J(𝔚) and C_(1,ϱ)^p with index d and 𝔜^u_(1,t) and 𝔜′^u_(1,t), so every
+constant with index l other than ε^l is the one with index d, and S_F^l, S_M^l, ε_M^l, 𝔯^l, η_l and B_l are S_F^d,
+S_M^d, ε_M^d, 𝔯^d, η_d and B_d. By [[lem:tl5-hfe-rho]], 𝔠^ϱ_n(ν′) ≤ 𝔠^♮_n(ν′), so each term of 𝔤^l_(ϱ,s), 𝔤^l_(ϱ,t) and
+𝔤^l_(ϱ,q) is at most the corresponding one of 𝔤_(ϱ,s), μ^(−1/2) 𝔤_(𝒥,s) and 𝔤_(ϱ,q), and 𝔤_ϱ^l ≤ 𝔤_ϱ^v and ε^l ≤ ε^z. As
+A_d and 𝔰_*^d are nondecreasing in ε^z, A_l ≤ A_d and 𝔰_*^l ≤ 𝔰_*^d. ∎
+
+**Remark {#rem:tl5-hfe-what}** (What changes.) In [[lem:tl5-hft-face]], [[lem:tl5-hfp-abs]] (a) and [[lem:tl5-hfu-face]]
+the derivative 2⟨B, ℒ_(∂_γ)B⟩₀ of |B|₀² along the curves is bounded by |B|₀² + |ℒ_(∂_γ)B|₀², which fixes the balance
+between the two parts of each bracket; with 2xy ≤ 𝔲x² + 𝔲⁻¹y² it is free. A bracket 𝔲X + 𝔲⁻¹Y with X, Y > 0 has the
+least value 2(XY)^(1/2) at 𝔲 = (Y/X)^(1/2), and 2(XY)^(1/2) ≤ X + Y, its value for 𝔲 = 1, with a large gain where X and
+Y differ much. In the bracket of C₁^(U,l)(𝔚)², X = (μ^(1/2) + ϖ′^(1/2))²: its part μ comes from the leading terms
+D̂Ψ_(JB) of the first derivatives ℒ^J D̂Ψ_B, whose words JB have length at most |B| + 2, so that the weights 𝔶_(|J|)
+μ^(|B|+3) ≤ μ μ^(|JB|) of the step leave the factor μ over their energies, and its part ϖ′ from their remainders. And
+Y = 18|D̂∂_γ|² X + 2|∂_γ|² 𝔩′², 𝔩′ := 𝔩_D(𝔚) + 𝔩_J(𝔚) + (2ϖ′)^(1/2), carries the second derivatives, with the recovery
+constant k₁^D = 𝔨_♯ K_rec ≥ √5 K_rec in 𝔩_D(𝔚). The least value at a point is at most 2^(3/2) |∂_γ| 𝔩′ X^(1/2) +
+6√2 |D̂∂_γ| X, where the value for 𝔲₁ = 1 is at least 2|∂_γ|² 𝔩′²; the ratio of the leading parts is 2^(1/2)
+X^(1/2)/(|∂_γ| 𝔩′), with X^(1/2) = μ^(1/2) + ϖ′^(1/2). The same holds in 𝔜^l_(1,t), whose first part carries μ against
+𝔩(𝔙₂)² in its second. In C_S^l both parts are bounded through the densities of the same words, X = 1/(2Ω̂² z̲) and Y =
+8|D̂∂_γ|²/(2Ω̂² z̲) + 2𝔨₁, and 𝔲₀ gains as far as these differ. Each weight is one function for all the faces and all
+the families of words of its steps, and the parts of one step with ℰ_g, ϱ and η₀ share it; the part with ϱ of the
+first-order step lies in Y and carries 𝔲₁⁻¹ in C_(1,ϱ)^l², and the parts with η₀ come from the leaf S_a and do not carry
+the weight. In the products with a factor at a point the part with ϱ comes from the residual of the recovery of a second
+derivative, and only the monomials of H₁^(λσ) D̂_λD̂_σh and H₂^(λσ) D̂_λD̂_σh with the term D̂²Ψ_K of ℒ^K D̂²h have one:
+the monomials of 2𝔮̂ and 2𝔮 − 2𝔮̂ have first derivatives, those of 2𝔠(H₁)h and 2𝔠(H₂)h none, and the other monomials of
+the Lie derivatives of D̂²h first derivatives or none. When all Λ_k and Λ^R_k vanish, the first sum of 𝔠^ϱ_n is 2^n, so
+𝔠^ϱ_n + 1 = 2^n and 𝔠^♮_n + 1 = 81 · 2^n up to terms with the factor 𝔰_♭, and each term of 𝔤_ϱ^l is about 1/81 times the
+corresponding one of 𝔤_ϱ^v; in general 𝔠^ϱ_n ≤ 𝔠^♮_n − 𝔠^D_n. The counts 𝔠^Mq₁ and 𝔠^Mq₂ of the products with no factor
+at a point, the leaf constant C_(E,0)(𝔶), 𝔨₂, K_rec, 𝔨_♯, 𝔵^z and the thresholds are unchanged. As for [[thm:tl5-hf]]
+and [[thm:tl5-hf4]], the hypotheses of [[thm:tl5-hfe]] are established in this paper for no background at 10 l5.
+[[sec:tl5-hfc]] takes the threshold of the continuation at the smaller root and the factor 𝔤₁ for H ([[thm:tl5-hfc]]).
+
+### The threshold of the continuation, and the factor of H at a point {#sec:tl5-hfc}
+
+This section makes two changes. First, [[lem:tl5-continuation]] extends solutions under the a priori bound y_σ ≤ 2A, and
+every smallness condition of this chapter is formed with that bound: Step 1 of the a priori estimate applies the bounds
+at a point with ℰ_g(p) ≤ e^(φ(p)) Y_σ² ≤ 4e^(φ(p)) A², which gives the term with A of 𝔰_*. The argument needs only a
+number 𝔜 at which q(y) := By² − y + A is negative, and every 𝔜 between the two roots Y₋ < Y₊ of q serves; the solution
+then satisfies y_σ ≤ Y₋ = 2A/(1 + (1 − 4AB)^(1/2)), which lies between A and 2A and is close to A when 4AB is small
+([[lem:tl5-hfc-cont]]). So 𝔰_* may be formed with Y₋ in place of 2A. Second, the bounds at a point carry the factor 2
+of |H| ≤ 2|h| in the products 2C_S and 2C_(0,0). Under 𝔰 ≤ 𝔰_♭ the identity H = −g⁻¹ h ĝ⁻¹ gives |H| ≤ 𝔤₁ |h|, as it
+does in the constant 𝔨_B, so these products become 𝔤₁ C_S and 𝔤₁ C_(0,0) ([[lem:tl5-hfc-h]]). Both changes enter the
+constants with index c ([[def:tl5-hfc-constants]], [[thm:tl5-hfc]]). The closing condition is [[eq:tl5-hfc-closing]];
+every new constant is at most the one it replaces, and the earlier closing conditions remain valid. The notation is that
+of [[sec:tl5-hfe]].
+
+**Lemma {#lem:tl5-hfc-cont}** (Existence by continuity with a threshold below 2A.) In the setting of
+[[lem:tl5-continuation]] let A, B > 0 with 4AB < 1, and put
+
+    Y₋ := 2A/(1 + (1 − 4AB)^(1/2)),      Y₊ := (1 + (1 − 4AB)^(1/2))/(2B),                               {#eq:tl5-hfc-y}
+
+the roots of q(y) := By² − y + A, so that q < 0 on (Y₋, Y₊), q ≥ 0 on [0, Y₋], and A ≤ Y₋ < 2A < 1/(2B) ≤ Y₊. Let 𝔜 ∈
+(Y₋, Y₊), and suppose that every solution g on every D^κ_s with y_σ(g) ≤ 𝔜 for all σ ∈ [1/2, s] satisfies (H1), (H2) and
+(H4) of [[lem:tl5-continuation]], and that y_(1/2)(g) ≤ A for every solution g. Then there is a solution g on D^κ, and
+y_σ(g) ≤ Y₋ for every σ ∈ [1/2, v*]. For 𝔜 = 2A the hypotheses are those of [[lem:tl5-continuation]].
+
+*Proof.* With x := 4AB ∈ (0, 1), the roots of q are (1 ∓ (1 − x)^(1/2))/(2B), and (1 − (1 − x)^(1/2))/(2B) = x/(2B (1 +
+(1 − x)^(1/2))) = Y₋. As 1 < 1 + (1 − x)^(1/2) ≤ 2, A ≤ Y₋ < 2A; 2A < 1/(2B) as x < 1; and 1/(2B) ≤ Y₊. As q has
+positive leading coefficient and q(0) = A > 0, q < 0 exactly on (Y₋, Y₊), and q ≥ 0 on [0, Y₋]. So if y ≥ 0 satisfies y
+≤ A + By² and y ≤ 𝔜, then q(y) ≥ 0 and y ≤ 𝔜 < Y₊ give y ≤ Y₋ < 𝔜; this takes the place of the first paragraph of the
+proof of [[lem:tl5-continuation]], whose rest holds with 𝔜 in place of 2A. Let I be the set of s ∈ (1/2, v*] for which
+there is a solution g on D^κ_s with y_σ(g) ≤ 𝔜 for all σ ∈ [1/2, s]. It is not empty, as y_(1/2)(g) ≤ A ≤ Y₋ < 𝔜 and y_σ
+is continuous in σ. It is open: for s ∈ I, s < v*, and the solution g on D^κ_s, (H1) for the restrictions of g to the
+D^κ_σ, σ ∈ (1/2, s], and y_σ(g) ≤ 𝔜 give y_σ(g) ≤ Y₋ < 𝔜, so y_s(g) < 𝔜; (H4) and (F3_W) of [[thm:tl5-wg]] extend g to a
+solution g′ on some D^κ_(s′), s′ > s, and y_σ(g′) ≤ 𝔜 on [1/2, s″] for some s″ ∈ (s, s′] by continuity. It is closed, by
+the argument of that proof with (H2), the bound y_σ ≤ 𝔜 passing to the limit as the bound y_σ ≤ 2A does there. So v* ∈
+I. For the solution g on D^κ and σ ∈ (1/2, v*], the restriction of g to D^κ_σ is a solution with y_σ′ ≤ 𝔜 for σ′ ≤ σ, so
+(H1) gives y_σ(g) ≤ Y₋, and y_(1/2)(g) ≤ A ≤ Y₋. For 𝔜 = 2A, which lies in (Y₋, Y₊), the hypotheses are (H1), (H2), (H4)
+and (H3) of [[lem:tl5-continuation]]. ∎
+
+**Lemma {#lem:tl5-hfc-h}** (The factor of H at a point.) Let h be as in [[def:tl5-hfg-graded]] and q a point with 𝔰(q) ≤
+𝔰_♭. Then |H(q)| ≤ 𝔤₁ |h(q)|, with 𝔤₁ = 1 + 2𝔰_♭ of [[def:tl5-hfs-bounds]]. Consequently, under their hypotheses and in
+the forms that the later lemmas of this chapter give them, [[lem:tl5-hfg-linfty]], [[lem:tl5-hfs-linfty]],
+[[lem:tl5-hft-small]], [[lem:tl5-hfq-theta]] and [[lem:tl5-hfv-rec]] hold with 𝔤₁ C_S and 𝔤₁ C_(0,0) in place of 2C_S
+and 2C_(0,0): in the first inequality of [[eq:tl5-hfs-linfty]], in C_∞^(m) and C_(∞,0)^(m) of [[eq:tl5-hfg-cinf]] and
+their forms with μ and with ν, and in C_P^v and C_(P,0)^v of [[lem:tl5-hfv-rec]].
+
+*Proof.* By [[lem:tl5-wg-norms]] (a), |H(q)| ≤ 2|h(q)| ≤ 2𝔰(q) ≤ 2𝔰_♭, as |h| ≤ 𝔰 and 𝔰_♭ ≤ 1/8. As g⁻¹ − ĝ⁻¹ = −g⁻¹ h
+ĝ⁻¹, as in the proof of [[lem:tl5-hfg-quadratic]], H = −g⁻¹ h ĝ⁻¹. In the frame F, where ĝ^MN = η^MN, raising an index
+with ĝ⁻¹ does not change the norm and a contraction with H multiplies it by at most |H|, so a factor g⁻¹ = ĝ⁻¹ + H that
+raises an index costs at most 1 + |H| ≤ 1 + 2𝔰_♭ = 𝔤₁, as in the proofs of [[lem:tl5-hfs-quadratic]] (a) and
+[[thm:tl5-hfv]]; this gives |H(q)| ≤ 𝔤₁ |h(q)|. In each lemma named, the hypothesis on Q(a, b), 𝔰 ≤ 𝔰₀^⋆, 𝔰₀^♮, 𝔰₀^μ or
+𝔰₀^q, or 𝔰 ≤ 𝔰₁^v ≤ 𝔰₀/2 with the replacements of [[lem:tl5-hfy-abs]], each at most 𝔰_♭, gives 𝔰(p) ≤ 𝔰_♭ at the point p
+of the bound. There the factors 2 of 2C_S and 2C_(0,0) are those of |H(p)| ≤ 2|h(p)| in the step of zeroth order, which
+bounds μ |H(p)| by 2μ |h(p)| and μ |h(p)| by C_S ℰ_g(p)^(1/2) + C_(0,0) η₀(p), with the weights of the lemma in use (for
+H in [[lem:tl5-hfq-theta]] the factor 2 is taken up by 2C_S and 2C_(0,0), as stated there, and in [[lem:tl5-hft-small]]
+(a) the bound is that of |H(p)| by 2|h(p)|); each other quantity of 𝔰_P⁰, of 𝔰_g^(m) and of 𝔰 enters these maxima with
+its own constant. With |H(p)| ≤ 𝔤₁ |h(p)| in place of |H(p)| ≤ 2|h(p)| the bound of μ |H(p)| has the factor 𝔤₁, and as
+𝔤₁ ≥ 1 the entries 𝔤₁ C_S and 𝔤₁ C_(0,0) also bound the quantities Ψ_B that the entries 2C_S and 2C_(0,0) bounded; so
+the maxima hold with 𝔤₁ C_S and 𝔤₁ C_(0,0). ∎
+
+**Definition {#def:tl5-hfc-constants}** (The constants with index c.) In the setting of [[def:tl5-hfe-constants]], the
+constants with index c are the constants with index l formed with 𝔤₁ C_S^l and 𝔤₁ C_(0,0) in place of 2C_S^l and
+2C_(0,0), C_(0,0) in its form with index l: at the sites of [[lem:tl5-hfc-h]], in 𝔎 and 𝔎₀ of [[def:tl5-hfs-constants]],
+which Step 3 of the proof of [[prop:tl5-hfs-bootstrap]] forms from the bound of 𝔰_P⁰, and in every constant formed from
+these, among them 𝔎^D and 𝔎^D₀, C_P, C_(P,0), C_(∞,μ)^(m) and C_((∞,0),μ)^(m) with their forms with ν, S_F, 𝔯 and 𝔰_*.
+Let S_F^c, S_M^c, ε_M^c and 𝔯^c be S_F^l, S_M^l, ε_M^l and 𝔯^l formed with them, ε^c := ε^l, and
+
+    η_c := 1 − max(ϑ₁, ϑ₂) − 𝔯^c,      A_c := η_c^(−1/2) δ_w + η_c⁻¹ (ε^c + ε_M^c),      B_c := η_c⁻¹ (S_F^c + S_M^c).
+
+For a number 𝔜 ≥ 0 let 𝔰_*^c[𝔜] be 𝔰_*^l formed with the constants with index c and with 𝔜/2 in place of A_l, so that
+its term with A_l carries 𝔜 in place of 2A_l, and, when 4A_c B_c < 1, put
+
+    Y_c := 2A_c/(1 + (1 − 4A_c B_c)^(1/2)),      𝔰_*^c := 𝔰_*^c[Y_c].                            {#eq:tl5-hfc-constants}
+
+**Theorem {#thm:tl5-hfc}** (Existence with the threshold Y_c and the factor 𝔤₁.) In the setting of [[thm:tl5-hfe]], with
+the constants with index c of [[def:tl5-hfc-constants]], suppose: (a) η₀ < 𝔰₁^v; (b) the rates (1 − ϑ₁) a_o, (1 − ϑ₂)
+a_i are admissible for (𝔅_N, E_o^N, E_i^N); (c) η_c > 0, the closing condition
+
+    4 A_c B_c = 4 η_c^(−3/2) (δ_w + η_c^(−1/2) (ε^c + ε_M^c)) (S_F^c + S_M^c) < 1,                 {#eq:tl5-hfc-closing}
+
+and 𝔰_*^c < 𝔰₁^v. Then there is a solution g of the reduced problem on D^κ with Y_σ(g) ≤ Y_c for every σ ∈ [1/2, v*],
+and the other conclusions of [[thm:tl5-hf]] (N ≥ 6) or [[thm:tl5-hf4]] (N = 4) hold with 𝔰_*^c in place of 𝔰_*. Each
+constant with index c is at most the one with index l it replaces, η_c ≥ η_l, A_c ≤ A_l, B_c ≤ B_l, Y_c ≤ 2A_c ≤ 2A_l
+and 𝔰_*^c ≤ 𝔰_*^l; so the hypotheses of [[thm:tl5-hfe]] imply these.
+
+*Proof.* If A_c = 0, the proof of [[thm:tl5-hf]] gives ĝ as the solution, with Y_σ(ĝ) = 0 = Y_c. Otherwise A_c > 0 and
+B_c > 0, as S_F^c > 0, and Y_c < 2A_c by [[lem:tl5-hfc-cont]]. The term of 𝔰_*^c[𝔜] with A_l is a(p) 𝔜 with a(p) ≥ 0,
+and its other terms do not depend on 𝔜 and are nonnegative, so 𝔰_*^c[𝔜] ≤ (𝔜/Y_c) 𝔰_*^c for 𝔜 ≥ Y_c; fix 𝔜 with Y_c < 𝔜
+≤ 2A_c and 𝔜 𝔰_*^c < Y_c 𝔰₁^v, so that 𝔰_*^c[𝔜] < 𝔰₁^v.
+
+*The factor of H.* By [[lem:tl5-hfc-h]], the bounds at a point that the proof of [[thm:tl5-hfe]] uses hold with the
+constants with index c. The proofs on which it rests use the products 2C_S and 2C_(0,0) only through these bounds and
+through 𝔎 and 𝔎₀, which Step 3 of the proof of [[prop:tl5-hfs-bootstrap]] forms from 𝔰_P⁰ ≤ 2C_S e^(φ/2) Y_s + 2C_(0,0)
+η₀, with 𝔤₁ in place of 2 by [[lem:tl5-hfc-h]]. So that proof applies with the constants with index c, and gives (H1)
+with A_c and B_c, under the a priori bound it uses.
+
+*The threshold.* In the proof of [[thm:tl5-hfe]] and in the proofs on which it rests, the a priori bound Y_σ ≤ 2A, A the
+number of the theorem in use (A_w, A_(w,4), A_g, …, A_l), enters at three places, and we use Y_σ ≤ 𝔜 at each of them.
+(i) In the a priori estimate, [[prop:tl5-hf-bootstrap]] and its forms, it enters only Step 1, through ℰ_g(p) ≤ e^(φ(p))
+Y_σ(g)² ≤ 4e^(φ(p)) A² for p ∈ D^κ_σ, as φ ≤ φ(p) on Σ₁(τ₁(p), τ₂(p)). With ℰ_g(p) ≤ e^(φ(p)) 𝔜² in its place, the
+bounds at p and the argument with Σ_* of the proof of [[thm:tl5-hfy]] give 𝔰 ≤ 𝔰_*^c[𝔜] < 𝔰₁^v on D^κ_s; Steps 2 and 3
+use this smallness and Y_s itself, not the a priori bound, and so give Y_s ≤ A_c + B_c Y_s². (ii) In
+[[lem:tl5-hf-persistence]] and [[lem:tl5-hf4-persistence]], as in the proofs of [[thm:tl5-hfg]] and [[thm:tl5-hf4g]],
+the a priori estimate enters only through 𝔰 ≤ 𝔰_*, which gives |H| ≤ 1/8 and the bounds of θ_H, θ_H^(1) and θ_H^(2) (as
+in the proof of [[thm:tl5-hfv]]) and, at level four, the bound of |D̂²Ψ_B|, |B| ≤ 3, by a constant (as in the proof of
+[[thm:tl5-hf4t]]); and the a priori bound enters only P(N), through the bound μ^(−N) e^(Φ_o(u*) + Φ_i(v*)) 4A² of the
+energies of level N. Under Y_σ ≤ 𝔜, (i) gives the first, with 𝔰_*^c[𝔜] < 𝔰₁^v, and P(N) holds with 𝔜² in place of 4A²;
+so (H2) holds, and (H4) follows from |h|_k̂ < κ_m/2 as there. (iii) In the proof of [[thm:tl5-hf]] or of
+[[thm:tl5-hf4]], [[lem:tl5-continuation]] is applied with y_σ := Y_σ; apply [[lem:tl5-hfc-cont]] with A := A_c, B := B_c
+and 𝔜, which lies in (Y_c, Y₊) as 𝔜 ≤ 2A_c < Y₊. Its hypotheses are (H1), (H2) and (H4) for the solutions with Y_σ ≤ 𝔜,
+given by the factor of H and by (i) and (ii), 4A_c B_c < 1 and Y_(1/2) = 0 ≤ A_c. It gives a solution g on D^κ with
+Y_σ(g) ≤ Y_c for every σ ∈ [1/2, v*].
+
+As Y_σ(g) ≤ Y_c and 𝔰_*^c[Y_c] = 𝔰_*^c < 𝔰₁^v, (i) with Y_c in place of 𝔜 and s = v* gives 𝔰 ≤ 𝔰_*^c on D^κ, |h|_k̂ <
+κ_m/2 and the bounds of θ_H; the rest of the conclusions follows from these as in the proofs of [[thm:tl5-hf]] and
+[[thm:tl5-hf4]], the bound for ε being [[eq:tl5-hf-eps]] with 𝔰 ≤ 𝔰_*^c. For the last claim, 𝔤₁ ≤ 5/4 < 2 as 𝔰_♭ ≤ 1/8,
+and every constant with index l is nondecreasing in the products it contains, so each constant with index c is at most
+the one it replaces; then η_c ≥ η_l, A_c ≤ A_l, B_c ≤ B_l and 4A_c B_c ≤ 4A_l B_l, as in the proof of [[thm:tl5-hfe]].
+Y_c ≤ 2A_c as 1 + (1 − 4A_c B_c)^(1/2) ≥ 1, and 𝔰_*^c[𝔜] is nondecreasing in 𝔜 and in the constants, so 𝔰_*^c ≤
+𝔰_*^c[2A_c] ≤ 𝔰_*^l. ∎
+
+**Remark {#rem:tl5-hfc-what}** (What changes.) The continuation needs, for the solutions it extends, a bound y_σ ≤ 𝔜
+that (H1) makes strict, and q(𝔜) < 0 is what makes y ≤ A + By² and y ≤ 𝔜 give y ≤ Y₋ < 𝔜. The threshold 2A of
+[[lem:tl5-continuation]] is one such number, with q(2A) = A(4AB − 1); every number between the roots serves, and the
+bound of the solution is the smaller root Y₋ = 2A/(1 + (1 − 4AB)^(1/2)) = A + A²B + 2A³B² + ⋯, which tends to A as 4AB
+tends to 0 and to 2A as 4AB tends to 1. The term of 𝔰_* with A carries the a priori bound, so it takes the factor 2/(1 +
+(1 − 4A_c B_c)^(1/2)) in place of 2: when the closing condition holds with room this nearly halves that term, and when
+the closing condition is close to binding the gain is small. As 𝔰_*^c < 𝔰₁^v is strict, a number 𝔜 slightly above Y_c
+keeps 𝔰_*^c[𝔜] < 𝔰₁^v, and the solutions with Y_σ ≤ 𝔜 are those the continuation extends; Steps 2 and 3, the persistence
+of regularity and the conclusions use the a priori bound only through the smallness it gives and through a bound of the
+energies by a constant. The factor 2 of 2C_S and 2C_(0,0) is that of |H| ≤ 2|h|, which holds for |h| ≤ 1/2; at every
+point where a bound at a point is formed, 𝔰 ≤ 𝔰_♭ holds, and there |H| ≤ 𝔤₁ |h|, the bound already used for 𝔨_B. So the
+entry of C_P^v, of 𝔎 and of C_∞^(m) that bounds μ |H| loses its factor 2, the other entries keeping theirs; the factor 2
+of 2𝒥_g in the nonlinear parts of the absorption, which comes from |H| ≤ 2|h| as well and enters only with 𝔵^z, is kept.
+The counts, the recovery constants, the Sobolev constants, the weights 𝔲₀, 𝔲₁, 𝔲_M, the thresholds 𝔰₀ and 𝔰₁^v and the
+rates are unchanged. As for [[thm:tl5-hf]] and [[thm:tl5-hf4]], the hypotheses of [[thm:tl5-hfc]] are established in
+this paper for no background at 10 l5.
+[[sec:tl5-hff]] can put the parts with ϱ in 𝔯 and takes the zeroth order through the shorter words ([[thm:tl5-hff]]).
+
+### The parts with ϱ through the bound at a point, and the zeroth order through the shorter words {#sec:tl5-hff}
+
+This section makes two changes. First, in the products with a factor at a point the part with ϱ of a monomial is the
+residual of the recovery of its factor D̂²Ψ_C times its factor Φ₁, which is H, h or a Ψ_B, and Step 2 of the bootstrap
+bounds Φ₁ by 𝔰 ≤ 𝔰₁^v, which puts the part into ε. But Φ₁ is a quantity of 𝔰_P⁰, and at the levels N ≥ 6 with option (b)
+of [[def:tl5-hft-constants]], where the part with ϱ of the bound of D̂²Ψ_C carries the weight μ^(−(|C|+1)/2), |Φ₁| ≤
+μ^(−ℓ_P(Φ₁)/2) 𝔰_P⁰ leaves the factor μ^(−3/2) μ^(b/2) that the parts with 𝒥_g carry, so these parts hold with μ^(−1)
+𝔰_P⁰ in place of 𝔰 ([[lem:tl5-hff-rho]]). Step 3 bounds 𝔰_P⁰ by C_P⁰ e^(φ/2) Y_s + C_(P,0)⁰ η₀, which has no part with
+ϱ; the weight e^(−φ) of 𝒮 takes up the factor e^(φ/2), so the part with ϱ gives a term 𝔯_ϱ^f Y_s², which enters 𝔯, and a
+part of ε with ϱ η₀. The two routes put the part in different places, and the theorem takes either. Second, the
+zeroth-order step bounds the part |Ψ_(JB)|² of the density of each word JB through the energy of JB itself, whose weight
+𝔶_(|J|) μ^(|B|+2) is at most μ^(|JB|), with equality at the largest weights. For JB = ZC, Z its first letter, the
+bound |Ψ_(ZC)| ≤ 𝔷 (|D̂Ψ_C|² + |Ψ_C|²)^(1/2) in the proof of (∗) of [[lem:tl5-hfg-products]] passes it to the energy of
+the shorter word C, whose weight leaves a factor μ; its coefficient 1/(2Ω̂² z̲) becomes 6μ 𝔷² 𝔨₂, six words ZC sharing
+each C, or at most 7μ 𝔷² 𝔨₂ for the words that the first letters of a family share, and at each point of the face the
+smaller of the two bounds is taken ([[lem:tl5-hff-zero]]). The word h has no shorter word; its step takes its own leaf
+weight 𝔶₀^h, which multiplies its own part by 𝔶₀^h μ². Both changes enter the constants with index f
+([[def:tl5-hff-constants]], [[thm:tl5-hff]]). The closing condition is [[eq:tl5-hff-closing]]; with 𝔶₀^h = 𝔶₀ and the
+first route every new constant is at most the one it replaces, and the earlier closing conditions remain valid. The
+notation is that of [[sec:tl5-hfc]].
+
+**Lemma {#lem:tl5-hff-rho}** (The parts with ϱ through the bound of 𝔰_P⁰.) Let N ≥ 6, with option (b) of
+[[def:tl5-hft-constants]], and let the setting be that of [[lem:tl5-hft-products]] with 𝔰 ≤ 𝔰₁^v on Q(a, b) and the
+replacements of [[lem:tl5-hfy-abs]] and [[lem:tl5-hfz-abs]], so that the bounds of the second derivatives carry k₂^z
+ϱ(p)/(1 − 𝔵^z) in place of 2k₂ ϱ(p). Then at every point of Q(a, b), for every word I with n := |I| ≤ N and every word J
+with |J| < n, the two inequalities of [[lem:tl5-hft-products]], with 𝔠^ϱ in their terms with ϱ(p) as in
+[[lem:tl5-hfe-rho]] (b), hold with
+
+    μ^(−3/2) 𝔠^ϱ_n(μ) (1 − 𝔵^z)⁻¹ k₂^z 𝔰_P⁰ ϱ(p),
+    μ^((n−|J|−3)/2) (𝔠^ϱ_(|J|)(μ) + 1) (1 − 𝔵^z)⁻¹ k₂^z 𝔰_P⁰ ϱ(p)                                      {#eq:tl5-hff-rho}
+
+in place of their terms with ϱ(p), that is with μ^(−1) 𝔰_P⁰ in place of 𝔰 there; and the parts 𝔡_n and 𝔡′_(j′) of
+[[eq:tl5-hfd-words]] take these forms.
+
+*Proof.* By [[lem:tl5-hfe-rho]] (b) and the proofs of [[lem:tl5-hfs-products]] and [[lem:tl5-hft-products]], a monomial
+of 𝔑^L_I has a term with ϱ(p) only if its factor Φ₂ is a second derivative D̂²Ψ_C, and then Φ₁ carries no derivative D̂,
+as there are at most two in all, so it is H, h or Ψ_B with |B| ≤ N − 2, and |Φ₁| ≤ μ^(−ℓ_P(Φ₁)/2) 𝔰_P⁰, with ℓ_P as in
+the proof of [[lem:tl5-hfg-products]]. The part with ϱ(p) of the bound of Φ₂ is μ^(−ℓ_E(Φ₂)/2) k₂^z ϱ(p)/(1 − 𝔵^z), by
+[[lem:tl5-hft-small]] (b) with the replacements. With |Φ_i| ≤ 𝔰 for the other factors, the term with ϱ(p) of the
+monomial times μ^(n/2) is at most ν 𝔰^(q−2) μ^((n − ℓ_P(Φ₁) − ℓ_E(Φ₂))/2) 𝔰_P⁰ k₂^z ϱ(p)/(1 − 𝔵^z), with ν its
+background norm with the coefficient, q the number of its solution factors and b the number of letters on its background
+factors; and ℓ_P(Φ₁) + ℓ_E(Φ₂) ≤ n − b + 3, as in the proof of [[lem:tl5-hfs-products]], so μ^((n − ℓ_P(Φ₁) −
+ℓ_E(Φ₂))/2) ≤ μ^(−3/2) μ^(b/2). The proof of [[lem:tl5-hft-products]] bounds the same term by ν 𝔰^(q−2) 𝔰 μ^(−1/2)
+μ^(b/2) times the same factor k₂^z ϱ(p)/(1 − 𝔵^z), through |Φ₁| ≤ 𝔰; so the new bound is that one with μ^(−1) 𝔰_P⁰ in
+place of 𝔰, and the sum over the monomials with a factor D̂²Ψ_C, by [[lem:tl5-hfe-rho]] (a) with ν′ = μ, gives the first
+term of [[eq:tl5-hff-rho]]. For |J| < n, ℒ^J N(h) = 𝔑_J + H^(αβ) D̂_αD̂_βΨ_J. As there, μ^(n/2) |𝔑_J| = μ^((n−|J|)/2)
+μ^(|J|/2) |𝔑_J|, and the first term for J bounds the part with ϱ(p) of μ^(|J|/2) |𝔑_J|. In H^(αβ) D̂_αD̂_βΨ_J the factor
+Φ₁ is H, with ℓ_P(H) = 2 and |H| ≤ μ⁻¹ 𝔰_P⁰, and the part with ϱ(p) of the bound of D̂²Ψ_J is μ^(−(|J|+1)/2) k₂^z
+ϱ(p)/(1 − 𝔵^z); so μ^(n/2) times their product is at most μ^((n−|J|−3)/2) 𝔰_P⁰ k₂^z ϱ(p)/(1 − 𝔵^z), where the proof of
+[[lem:tl5-hft-products]] has μ^((n−|J|−1)/2) 𝔰. Adding the two gives the second term. The parts 𝔡_n and 𝔡′_(j′) are
+those of the lemma in use, so they take these forms. ∎
+
+**Lemma {#lem:tl5-hff-zero}** (The zeroth-order step through the shorter words.) In the setting of [[lem:tl5-hfp-abs]]
+(c), with the weights 𝔶₀, 𝔶₁ and 𝔲₀ and the constants with index l of [[def:tl5-hfe-constants]], let 𝔶₀^h ∈ (0, μ⁻²] and
+𝔶^h := (𝔶₀^h, 𝔶₁), let 𝔷 be as in [[def:tl5-hfg-graded]], 𝔨₁ as in [[lem:tl5-hf-sobolev]] and 𝔨₂ as in
+[[lem:tl5-hf-linfty]], put 𝔲₀^♯ := 𝔲₀ + 8𝔲₀⁻¹ |D̂∂_γ|², and, with the suprema over Σ₁(a, b),
+
+    C_S^f(p)² := C_(E,0)(𝔶)² 𝔴₀(p)⁴ sup 𝔳₀⁴ R⁻³ min(𝔲₀^♯/(2Ω̂² z̲) + 2𝔲₀⁻¹ 𝔨₁,
+                  max(6μ 𝔷² 𝔨₂ 𝔲₀^♯ + 2𝔲₀⁻¹ 𝔨₁, 7μ 𝔷² 𝔨₂ 𝔲₀^♯)),
+    C_S^h(p)² := C_(E,0)(𝔶^h)² 𝔴₀(p)⁴ sup 𝔳₀⁴ R⁻³ min(𝔲₀^♯/(2Ω̂² z̲) + 2𝔲₀⁻¹ 𝔨₁,
+                  6μ 𝔷² 𝔨₂ 𝔲₀^♯ + max(2𝔲₀⁻¹ 𝔨₁, 𝔶₀^h μ² (𝔲₀^♯/(2Ω̂² z̲) + 2𝔲₀⁻¹ 𝔨₁))),                  {#eq:tl5-hff-cs}
+
+and let C_(0,0)^h be the constant C_(0,0) of the lemma in use, in its form with index l, formed with 𝔶^h in place of
+(𝔶₀, 𝔶₁). Then the zeroth-order step of the lemma in use gives its bound of Ψ_B(p) for 1 ≤ |B| ≤ N − 2, and its bound of
+(Σ_(B∈𝔚) |Ψ_B(p)|²)^(1/2) for a family 𝔚 of n distinct such words of one length, with C_S^f in place of C_S^l and the
+same parts with η₀; and it gives its bound of h(p) with C_S^h and C_(0,0)^h in place of C_S^l and C_(0,0). Moreover
+C_S^f ≤ C_S^l, and for 𝔶₀^h = 𝔶₀, C_S^h ≤ C_S^l and C_(0,0)^h = C_(0,0).
+
+*Proof.* In the proof of [[lem:tl5-hfp-abs]] (c), in the form that the proof of [[thm:tl5-hfe]] gives it with
+[[lem:tl5-hfe-face]] (b) and 𝔲 = 𝔲₀, the step for a word B multiplies by μ^(|B|+2) the inequality of
+[[lem:tl5-hfe-face]] (b) for A := Ψ_B, and for a family it adds these over B ∈ 𝔚. As ℒ^J Ψ_B = Ψ_(JB), the face term of
+that inequality is, by its proof, Σ_(|J|≤2) 𝔶_(|J|) ∫_Σ 𝔳₀⁴ R⁻³ (𝔲₀^♯ |Ψ_(JB)|² + 2𝔲₀⁻¹ |D̂_(∂_γ)Ψ_(JB)|²) dμ dτ₂/(1 −
+κκ′), Σ := Σ₁(a, b). There, at each point, |D̂_(∂_γ)Ψ_(JB)|² ≤ 𝔨₁ (e_o + κ′ e_i)[Ψ_(JB)] and |Ψ_(JB)|² ≤ (e_o + κ′
+e_i)[Ψ_(JB)]/(2Ω̂² z̲), and (e_o + κ′ e_i)/(1 − κκ′) = ε₁; with 𝔶_(|J|) μ^(|B|+2) ≤ μ^(|JB|) every word JB, these words
+being distinct, carries at most 𝔳₀⁴ R⁻³ (𝔲₀^♯/(2Ω̂² z̲) + 2𝔲₀⁻¹ 𝔨₁) times μ^(|JB|) ε₁[Ψ_(JB)] dμ dτ₂, which gives C_S^l,
+as Σ_W μ^(|W|) ∫_Σ ε₁[Ψ_W] dμ dτ₂ ≤ ℰ_g(p) for distinct words W of length at most N. Call this the first way of bounding
+the parts with |Ψ_(JB)|².
+
+Let 1 ≤ |B| ≤ N − 2. Each word JB is ZC with Z its first letter: Z is the first letter of J and C = J′B if J = ZJ′, and
+Z ∈ Γ and C = B′ if J = ∅ and B = ZB′. As in the proof of (∗) of [[lem:tl5-hfg-products]], [[eq:tl5-hf-lie]] and the
+Cauchy–Schwarz inequality give |Ψ_(ZC)|² ≤ 𝔷² (|D̂Ψ_C|² + |Ψ_C|²), and |D̂Ψ_C|² + |Ψ_C|² ≤ 𝔨₂ (e_o + κ′ e_i)[Ψ_C], as in
+the proof of [[lem:tl5-hf-linfty]]. As 𝔶_k ≤ μ^(k−2) and 𝔶₂ = 1, 𝔶_(|J|) μ^(|B|+2) ≤ μ μ^(|C|) in each case. Bound the
+part with |Ψ_(JB)|² in this way for every pair (J, B), the second way, and the part with |D̂_(∂_γ)Ψ_(JB)|² as before.
+Then the word JB with |J| = 2 carries 2𝔲₀⁻¹ 𝔨₁ at most; the word JB with |J| ≤ 1 carries at most 2𝔲₀⁻¹ 𝔨₁ + 6μ 𝔷² 𝔨₂
+𝔲₀^♯, the words ZJB with Z a rotation being six; and the word B′ with |B′| = |B| − 1 carries at most 7μ 𝔷² 𝔨₂ 𝔲₀^♯, the
+words ZB′ in 𝔚 being at most seven, as Z ∈ Γ, and one for a single word; each times 𝔳₀⁴ R⁻³ and μ^(|W|) ε₁[Ψ_W] dμ dτ₂
+for the word W. These three classes have the lengths |B| + 2, |B| + 1 or |B|, and |B| − 1, so they are disjoint, and in
+each the words are distinct, as the B ∈ 𝔚 have one length. At each point of the face use, for all the pairs at once, the
+way for which the largest of the coefficients is the smaller; the set of the points where the first way is used is
+closed, as all the functions are continuous. Every word then carries at most 𝔳₀⁴ R⁻³ times the minimum in C_S^f(p)², so
+the face term, times μ^(|B|+2), is at most C_S^f(p)² ℰ_g(p) divided by C_(E,0)(𝔶)² 𝔴₀(p)⁴. The terms on S_a are those of
+the proof of [[lem:tl5-hfp-abs]] (c), and the rest of the step gives its bounds with C_S^f in place of C_S^l.
+
+For the word h, B = ∅, apply the step with the weights 𝔶^h: [[lem:tl5-hfe-face]] (b) holds with them and C_(E,0)(𝔶^h),
+its proof using [[lem:tl5-hfd-leaf]], which holds for all weights, and the step holds with them, as 𝔶₀^h μ² ≤ 1. The
+words of the step are the J with |J| ≤ 2. For J = ZJ′ put C := J′; then 𝔶_(|J|) μ² ≤ μ μ^(|J′|), as above. The word h
+itself has no shorter word, and its part with |h|² is bounded as before, with the weight 𝔶₀^h μ². In the second way the
+word J with |J| = 2 carries at most 2𝔲₀⁻¹ 𝔨₁, the word J with |J| = 1 at most 2𝔲₀⁻¹ 𝔨₁ + 6μ 𝔷² 𝔨₂ 𝔲₀^♯, and h at most
+𝔶₀^h μ² (𝔲₀^♯/(2Ω̂² z̲) + 2𝔲₀⁻¹ 𝔨₁) + 6μ (𝔶₁ μ) 𝔷² 𝔨₂ 𝔲₀^♯, with 𝔶₁ μ ≤ 1; each of these is at most the second entry of
+the minimum in C_S^h(p)². In the first way every word carries at most 𝔲₀^♯/(2Ω̂² z̲) + 2𝔲₀⁻¹ 𝔨₁, as 𝔶₁ μ ≤ 1 and 𝔶₀^h μ²
+≤ 1, each times 𝔳₀⁴ R⁻³. Choosing at each point as above gives C_S^h, and the terms on S_a, formed with 𝔶^h by the proof
+of [[lem:tl5-hfp-abs]] (c), give C_(0,0)^h.
+
+Finally, the first entry of the minimum in C_S^f(p)² is the function whose supremum gives C_S^l(p)², so C_S^f ≤ C_S^l.
+For 𝔶₀^h = 𝔶₀, C_(E,0)(𝔶^h) = C_(E,0)(𝔶), so C_S^h ≤ C_S^l for the same reason, and C_(0,0)^h = C_(0,0). ∎
+
+**Definition {#def:tl5-hff-constants}** (The constants with index f.) In the setting of [[def:tl5-hfc-constants]], let
+𝔶₀^h ∈ (0, μ⁻²], let C_S^f, C_S^h and C_(0,0)^h be as in [[lem:tl5-hff-zero]], and put C_P⁰ := max(𝔤₁ C_S^h, C_S^f) and
+C_(P,0)⁰ := max(𝔤₁ C_(0,0)^h, C_(0,0)). The constants with index f are the constants with index c formed with C_P⁰ and
+C_(P,0)⁰ in place of 𝔤₁ C_S^l and 𝔤₁ C_(0,0) at the sites of [[lem:tl5-hfc-h]] and in 𝔎 and 𝔎₀, with C_S^h and C_(0,0)^h
+in place of C_S^p and C_(0,0)^p in 𝔨_rec^p and 𝔨_rec^(0,p), with C_S^h for b = 0 and C_S^f for b ≥ 1 in place of C_S^p
+in 𝔐_p^(m), and with max(C_(0,0)^h, C_(0,0)) in place of C_(0,0)^p in the parts with η₀ of the step of
+[[lem:tl5-hfp-low]], each in its form with index l, and in every constant formed from these. Fix one of the two routes
+below for the parts with ϱ, the second only for N ≥ 6 with option (b) of [[def:tl5-hft-constants]]:
+
+    route (𝔰):  ε^f := ε^l,   𝔯_ϱ^f := 0;
+    route (𝔯):  ε^f := 𝒮[s_N[2R̂ic] + μ⁻¹ (1 − 𝔵^z)⁻¹ 𝔤^l_(ϱ,t) k₂^z C_(P,0)⁰ η₀ ϱ],
+                𝔯_ϱ^f := ϱ 𝒮[μ⁻¹ (1 − 𝔵^z)⁻¹ 𝔤^l_(ϱ,t) k₂^z C_P⁰ e^(φ/2)],                          {#eq:tl5-hff-routes}
+
+with 𝒮 of [[eq:tl5-hf-source]] for a = u*, b = v* and the functions of the point evaluated at it. Let S_F^f, S_M^f and
+ε_M^f be S_F^c, S_M^c and ε_M^c formed with the constants with index f, let 𝔯^f be 𝔯^c so formed plus 𝔯_ϱ^f, and put
+
+    η_f := 1 − max(ϑ₁, ϑ₂) − 𝔯^f,      A_f := η_f^(−1/2) δ_w + η_f⁻¹ (ε^f + ε_M^f),      B_f := η_f⁻¹ (S_F^f + S_M^f).
+
+For a number 𝔜 ≥ 0 let 𝔰_*^f[𝔜] be 𝔰_*^c[𝔜] formed with the constants with index f, and, when 4A_f B_f < 1, put
+
+    Y_f := 2A_f/(1 + (1 − 4A_f B_f)^(1/2)),      𝔰_*^f := 𝔰_*^f[Y_f].                            {#eq:tl5-hff-constants}
+
+**Theorem {#thm:tl5-hff}** (Existence with the parts with ϱ through the bound at a point and the zeroth order through
+the shorter words.) In the setting of [[thm:tl5-hfc]], with 𝔶₀^h ∈ (0, μ⁻²], one of the routes of [[eq:tl5-hff-routes]]
+and the constants with index f of [[def:tl5-hff-constants]], suppose: (a) η₀ < 𝔰₁^v; (b) the rates (1 − ϑ₁) a_o, (1 −
+ϑ₂) a_i are admissible for (𝔅_N, E_o^N, E_i^N); (c) η_f > 0, the closing condition
+
+    4 A_f B_f = 4 η_f^(−3/2) (δ_w + η_f^(−1/2) (ε^f + ε_M^f)) (S_F^f + S_M^f) < 1,                 {#eq:tl5-hff-closing}
+
+and 𝔰_*^f < 𝔰₁^v. Then there is a solution g of the reduced problem on D^κ with Y_σ(g) ≤ Y_f for every σ ∈ [1/2, v*],
+and the other conclusions of [[thm:tl5-hf]] (N ≥ 6) or [[thm:tl5-hf4]] (N = 4) hold with 𝔰_*^f in place of 𝔰_*. For
+𝔶₀^h = 𝔶₀ and route (𝔰) each constant with index f is at most the one with index c it replaces, ε^f = ε^c, η_f ≥ η_c,
+A_f ≤ A_c, B_f ≤ B_c, Y_f ≤ Y_c and 𝔰_*^f ≤ 𝔰_*^c; so the hypotheses of [[thm:tl5-hfc]] imply these.
+
+*Proof.* The proof of [[thm:tl5-hfc]] applies with the constants with index f, ε^f, 𝔯^f, η_f, A_f, B_f, Y_f, 𝔰_*^f[𝔜]
+and [[eq:tl5-hff-closing]] in place of those with index c, with two changes.
+
+*The zeroth order.* By [[lem:tl5-hff-zero]], the zeroth-order step of the lemma in use gives its bounds of h(p), of
+Ψ_B(p) with 1 ≤ |B| ≤ N − 2 and of the families of words of one length with C_S^h and C_(0,0)^h for h and with C_S^f and
+C_(0,0) for the others. With [[lem:tl5-hfc-h]], μ |H(p)| ≤ 𝔤₁ μ |h(p)|, so 𝔰_P⁰(p) ≤ C_P⁰(p) ℰ_g(p)^(1/2) + C_(P,0)⁰(p)
+η₀(p). The bounds at a point that the proof of [[thm:tl5-hfc]] uses take the zeroth-order step only through these
+bounds: through the quantities of 𝔰_P⁰, in the entries of [[lem:tl5-hfc-h]] and in 𝔎 and 𝔎₀, which Step 3 of the proof
+of [[prop:tl5-hfs-bootstrap]] forms from the bound of 𝔰_P⁰; through μ |h(p)| in [[lem:tl5-hfp-rec]]; and through the
+families of the words of each length in [[lem:tl5-hfp-low]]. Each is formed from the bounds of the step in the same way
+for all values of their constants, so they hold with the constants with index f.
+
+*The parts with ϱ.* With route (𝔰) the proof of [[thm:tl5-hfc]] bounds them as written, with ε^c = ε^f. With route (𝔯),
+after Step 1, 𝔰 ≤ 𝔰₁^v on D^κ_s, so [[lem:tl5-hff-rho]] applies at every point of D^κ_s, with ϱ(p) ≤ ϱ. In Step 2 the
+terms with ϱ of the family of level j are bounded as in the proof of [[thm:tl5-hfe]], through Step 2 of the proof of
+[[prop:tl5-hft-bootstrap]] with 𝔠^ϱ and the replacements, now with μ⁻¹ 𝔰_P⁰ in place of 𝔰 by [[lem:tl5-hff-rho]]. With
+the weights μ^|I| they contribute to the bulk at most 2Ω̂² μ⁻¹ (1 − 𝔵^z)⁻¹ 𝔤^l_(ϱ,t) k₂^z 𝔰_P⁰ ϱ (√e_o + √c √e_i) at
+each point, where that proof has 𝔰₁^v in place of μ⁻¹ 𝔰_P⁰. As ℰ_g(p) ≤ e^(φ(p)) Y_s² at every point p of D^κ_s, the
+bound of 𝔰_P⁰ gives 𝔰_P⁰ ≤ C_P⁰ e^(φ/2) Y_s + C_(P,0)⁰ η₀ there. So this part together with the forcing term is at most
+2Ω̂² s^f (√e_o + √c √e_i), with s^f := s_N[2R̂ic] + s₀^f + Y_s s₁^f, s₀^f := μ⁻¹ (1 − 𝔵^z)⁻¹ 𝔤^l_(ϱ,t) k₂^z C_(P,0)⁰ η₀
+ϱ and s₁^f := μ⁻¹ (1 − 𝔵^z)⁻¹ 𝔤^l_(ϱ,t) k₂^z C_P⁰ e^(φ/2) ϱ. As in the proof of [[prop:tl5-hf-linear]], its integral
+with the weight e^(−φ) over Q(a′, b′) is at most Y_s 𝒮[s^f]; and 𝒮 is subadditive and positively homogeneous, so Y_s
+𝒮[s^f] ≤ Y_s ε^f + 𝔯_ϱ^f Y_s². The inequality of Step 3 then holds with ε^f in place of ε^c and with 𝔯^f in place of
+𝔯^c, and gives (H1) with A_f and B_f.
+
+The rest of the proof of [[thm:tl5-hfc]], with A_f, B_f, Y_f and 𝔰_*^f[𝔜], holds as written. For the last claim, let
+𝔶₀^h = 𝔶₀ and take route (𝔰). By [[lem:tl5-hff-zero]], C_S^h ≤ C_S^l, C_S^f ≤ C_S^l and C_(0,0)^h = C_(0,0), so C_P⁰ ≤
+𝔤₁ C_S^l and C_(P,0)⁰ = 𝔤₁ C_(0,0), as 𝔤₁ ≥ 1; every constant with index c is nondecreasing in these numbers, so each
+constant with index f is at most the one it replaces; and 𝔯_ϱ^f = 0 and ε^f = ε^c. Then η_f ≥ η_c, A_f ≤ A_c, B_f ≤ B_c
+and 4A_f B_f ≤ 4A_c B_c. The smaller root 2A/(1 + (1 − 4AB)^(1/2)) is nondecreasing in A and in B, so Y_f ≤ Y_c, and
+𝔰_*^f ≤ 𝔰_*^f[Y_c] ≤ 𝔰_*^c[Y_c] = 𝔰_*^c, as 𝔰_*^c[𝔜] is nondecreasing in 𝔜 and in the constants. ∎
+
+**Remark {#rem:tl5-hff-what}** (What changes.) In the products with a factor at a point, the part with ϱ of a monomial
+is the residual of the recovery of its factor D̂²Ψ_C times its factor Φ₁, which is H, h or a Ψ_B. The bound |Φ₁| ≤ 𝔰 ≤
+𝔰₁^v makes it a forcing term with the factor 𝔰₁^v ϱ, which enters ε, and so A, the closing condition and the term of 𝔰_*
+with A, which carries μ^(−N/2). In route (𝔯), Φ₁ is bounded as a quantity of 𝔰_P⁰, at the cost of a factor μ⁻¹, the
+weights leaving μ^(−3/2) μ^(b/2) in place of μ^(−1/2) μ^(b/2), and 𝔰_P⁰ by its bound at the point, which comes from the
+energies and from η₀ alone. The factor e^(φ/2) of that bound is taken up by the weight e^(−φ) of 𝒮, as e^(φ/2) is in
+S_F, so the part gives the term 𝔯_ϱ^f Y_s², which enters 𝔯, and a part of ε with ϱ η₀: in the coefficient of ϱ in ε, μ⁻¹
+C_(P,0)⁰ η₀ takes the place of 𝔰₁^v, and 𝔯_ϱ^f carries μ⁻¹ C_P⁰ where ε^l carries 𝔰₁^v. The two routes put the part in
+different places, ε against 𝔯, so the theorem takes either; it takes route (𝔯) only for N ≥ 6 with option (b), where the
+bounds of the second derivatives carry the weight μ^(−(|C|+1)/2) on their parts with ϱ. In the zeroth-order step, the
+part |Ψ_(JB)|² of the density of a word JB is bounded through the energy of JB itself, with the weight 𝔶_(|J|)
+μ^(|B|+2), which is μ^(|JB|) at the largest weights 𝔶_k = μ^(k−2), so its coefficient 1/(2Ω̂² z̲) has no factor μ.
+Through the shorter word C with JB = ZC the weight leaves the factor μ, and the coefficient becomes 6μ 𝔷² 𝔨₂, or at most
+7μ 𝔷² 𝔨₂ for the words B′ that the first letters of a family share; the part with |D̂_(∂_γ)Ψ_(JB)|² stays with its own
+word. At each point the smaller bound is taken, so C_S^f ≤ C_S^l for all weights. The word h has no shorter word, and
+its own part keeps the coefficient 1/(2Ω̂² z̲) with the factor 𝔶₀^h μ²; a weight 𝔶₀^h < 𝔶₀ lowers it, at the cost of
+C_(E,0)(𝔶^h) ≥ C_(E,0)(𝔶), whose square has the term 1/(2π² 𝔶₀^h) with j₁ = j₂ = 0. The entry C_P⁰ that bounds μ |H| and
+the Ψ_B is the larger of 𝔤₁ C_S^h and C_S^f, so it falls only if both do, which is why the step for h takes its own
+weight. The counts, the recovery constants, the first-order constants, the weights 𝔲₀, 𝔲₁, 𝔲_M, the thresholds 𝔰₀ and
+𝔰₁^v and the rates are unchanged. As for [[thm:tl5-hf]] and [[thm:tl5-hf4]], the hypotheses of [[thm:tl5-hff]] are
+established in this paper for no background at 10 l5.
+[[sec:tl5-hfk]] bounds the recovery of D̂²h at a point at level four through the image under its map ([[thm:tl5-hfk]]).
+
+### The map of the recovery at a point, and the seven fields through it {#sec:tl5-hfk}
+
+This section makes one change, at level four. In the recovery of D̂²h at a point p ([[lem:tl5-hfp-rec]]) the components
+of D̂²h in the directions E₀ and f_j are, by the proof of [[lem:tl5-hf-recovery]], the image under the linear map 𝒳_p :
+(x_Z)_(Z∈Γ) ↦ (|T|⁻¹ x_T, (Σ_(a<b) c^ab_j x_(K_ab))_j) of the family of the derivatives D̂ℒ_Zh of the seven fields, up
+to the terms 𝔷_(Z,A) of that proof. That lemma bounds the image by the operator norm K_rec of 𝒳_p times the Euclidean
+norm of the family, and [[lem:tl5-hfp-c1]] bounds this norm for the family Γ. We bound the image itself
+([[lem:tl5-hfk-rec]]). The coefficients of 𝒳_p at p are numbers, so the Sobolev inequality of the face applies to the
+four fields that 𝒳_p makes of the D̂Ψ_Z, and at each point of the face the sum of the squares of their Lie derivatives
+along a word J is at most the sum of |T(p)|⁻² |ℒ^J D̂Ψ_T|² and of the λ_M(p)⁻¹ |ℒ^J D̂Ψ_Z|² of the six rotations, and
+likewise with D̂ℒ^J. In the bound of the family that results, three kinds of terms take different factors
+([[lem:tl5-hfk-fam]]). The terms whose bounds for the seven fields form a family bounded in the Euclidean norm through
+𝒟_g and 𝒥_g, that is the leading terms D̂Ψ_(JZ), the remainders, and the leading term and the terms with 𝔷 and 𝔯_♯ of
+the recovery of D̂²Ψ_(JZ), take the factor K_rec(p), as before. The terms with one bound for all seven fields, that is
+the nonlinear part and the part with ϱ of the bounds of the D̂²Ψ_(JZ), and the terms on the leaf S_a, take 𝔨_Γ :=
+(|T(p)|⁻² + 6λ_M(p)⁻¹)^(1/2) in place of √7 K_rec(p), which is smaller unless |T|⁻¹ = λ_M^(−1/2); and the couplings 𝔄
+take the operator norm of their map with its components so weighted. In the recovery at p the terms 𝔷_Z take the same
+weights. The change enters the recovery constants with index k, through them C_P^v, C_(P,ϱ)^v and C_(P,0)^v, and so both
+𝔰_* and the closing condition ([[def:tl5-hfk-constants]], [[thm:tl5-hfk]]). The closing condition is
+[[eq:tl5-hfk-closing]]; every new constant is at most the one it replaces, and the earlier closing conditions remain
+valid. The notation is that of [[sec:tl5-hff]].
+
+**Lemma {#lem:tl5-hfk-rec}** (The recovery through the map of the seven fields.) Let p, H, Ψ, 𝔣, K_rec, 𝔷_Z, ‖𝓡̂‖,
+‖𝒞_(·1)‖, 𝔥, 𝔨_♯(𝔥) and 𝔯_♯ be as in [[lem:tl5-hfz-rec]], and let |T|, λ_M and the coefficients c^ab_j (j = 2, 3, 4) be
+those of [[def:tl5-hf-frame]] and [[lem:tl5-hf-fields]] (a) at p. For a family x = (x_Z)_(Z∈Γ) of tensors at p of one
+type let 𝒳_p x be the family (|T|⁻¹ x_T, (Σ_(a<b) c^ab_j x_(K_ab))_(j=2,3,4)), and |𝒳_p x| its Euclidean norm, formed
+with the norm |·| of its four members; for a family y = (y_Z)_(Z∈Γ) of numbers put |y|_Γ := (|T|⁻² y_T² + λ_M⁻¹ Σ_(a<b)
+y_(K_ab)²)^(1/2); and put
+
+    𝔨_Γ := (|T|⁻² + 6λ_M⁻¹)^(1/2),      𝔷₁^k := 3 |(|D̂Z|)_(Z∈Γ)|_Γ,      𝔷₂^k := 2 |(|D̂²Z|)_(Z∈Γ)|_Γ.
+
+(a) For every family x, |𝒳_p x| ≤ |(|x_Z|)_Z|_Γ ≤ K_rec (Σ_Z |x_Z|²)^(1/2); and 𝔨_Γ ≤ √7 K_rec, 𝔷₁^k ≤ K_rec 𝔷₁′ and
+𝔷₂^k ≤ K_rec 𝔷₂′, with 𝔷₁′ and 𝔷₂′ as in [[def:tl5-hfp-constants]].
+
+(b) At p,
+
+    |D̂²Ψ| ≤ 𝔨_♯(𝔥) (|𝒳_p (D̂ℒ_ZΨ)_(Z∈Γ)| + 𝔷₁^k |D̂Ψ| + 𝔷₂^k |Ψ|) + (1 − 𝔥)⁻¹ (|𝔣| + 𝔯_♯ |Ψ|).        {#eq:tl5-hfk-rec}
+
+By (a), the right side of [[eq:tl5-hfk-rec]] is at most that of [[eq:tl5-hfz-rec]] with 𝔷₁′ |D̂Ψ| + 𝔷₂′ |Ψ| in place of
+(Σ_Z 𝔷_Z²)^(1/2), the form in which [[lem:tl5-hfp-rec]] uses it.
+
+*Proof.* (a) By [[lem:tl5-hf-fields]] (a), Σ_j |Σ_(a<b) c^ab_j x_(K_ab)|² ≤ λ_M⁻¹ Σ_(a<b) |x_(K_ab)|², the x_(K_ab)
+lying in a Euclidean space; this is the first inequality. The second holds as |T|⁻² and λ_M⁻¹ are at most K_rec², and so
+do the bounds of 𝔨_Γ, 𝔷₁^k and 𝔷₂^k, as 𝔷₁′ = 3 (Σ_Z |D̂Z|²)^(1/2) and 𝔷₂′ = 2 (Σ_Z |D̂²Z|²)^(1/2).
+
+(b) In the proof of [[lem:tl5-hf-recovery]] the frame directions F_B with B ≠ 1 are E₀ and the f_j, and for every A,
+D̂²Ψ(A, 0) = |T|⁻¹ (D̂_A ℒ_TΨ − 𝔷_(T,A)) and D̂²Ψ(A, j) = Σ_(a<b) c^ab_j (D̂_A ℒ_(K_ab)Ψ − 𝔷_(K_ab,A)). For Z ∈ Γ let
+u_Z := D̂ℒ_ZΨ and let w_Z be the tensor of rank three with w_Z(F_A, ·, ·) := 𝔷_(Z,A); so |w_Z| ≤ 𝔷_Z by that proof, and,
+as the squared norm of a tensor of rank three is the sum over A of those of its values at (F_A, ·, ·), the number X of
+that proof, the sum of the |D̂²Ψ(A, B)|² over all A and all B ≠ 1, is |𝒳_p (u − w)|². As 𝒳_p is linear, Minkowski's
+inequality gives X^(1/2) ≤ |𝒳_p u| + |𝒳_p w|, and by (a) and Minkowski's inequality in the weighted Euclidean
+norm |·|_Γ, |𝒳_p w| ≤ |(𝔷_Z)_Z|_Γ ≤ 3 |(|D̂Z|)_Z|_Γ |D̂Ψ| + 2 |(|D̂²Z|)_Z|_Γ |Ψ| = 𝔷₁^k |D̂Ψ| + 𝔷₂^k |Ψ|. The proof of
+[[lem:tl5-hfz-rec]] uses the bound of X only as a number 𝔟 with X^(1/2) ≤ 𝔟, there K_rec ((Σ_Z |D̂ℒ_ZΨ|²)^(1/2) + (Σ_Z
+𝔷_Z²)^(1/2)), and gives |D̂²Ψ| ≤ 𝔨_♯(𝔥) 𝔟 + (1 − 𝔥)⁻¹ (|𝔣| + 𝔯_♯ |Ψ|); with 𝔟 := |𝒳_p u| + 𝔷₁^k |D̂Ψ| + 𝔷₂^k |Ψ| this is
+[[eq:tl5-hfk-rec]]. The last claim follows from (a), as (Σ_Z 𝔷_Z²)^(1/2) ≤ 𝔷₁′ |D̂Ψ| + 𝔷₂′ |Ψ| by Minkowski's inequality
+over Z. ∎
+
+**Lemma {#lem:tl5-hfk-fam}** (The seven fields through the map of the recovery.) Let N = 4, let the setting be that of
+[[lem:tl5-hfp-rec]], with 𝔰 ≤ 𝔰₁^v on Q(a, b) and the constants with index l, and let 𝒳_p, |·|_Γ and 𝔨_Γ be as in
+[[lem:tl5-hfk-rec]], formed with the numbers |T(p)|, λ_M(p) and c^ab_j(p) of the point p. At each point of Σ₁(a, b) let
+𝔞_𝔄^k be the operator norm of the map that defines 𝔞_𝔄(Γ) in [[def:tl5-hfp-constants]], the words of Γ having length
+one, its components of the pairs (J, T) multiplied by |T(p)|⁻¹ and those of the pairs (J, K_ab) by λ_M(p)^(−1/2). Let
+C₁^k(p) be K_rec(p) times the constant C₁^(Γ,l)(p) = C₁^l(Γ)(p) of [[eq:tl5-hfe-constants]] formed with 43^(1/2)
+𝔨_Γ/K_rec(p) in place of (43n)^(1/2) = 301^(1/2) and with 𝔞_𝔄^k/K_rec(p) in place of 𝔞_𝔄(Γ), in 𝔩_D(Γ) and 𝔩_J(Γ) at
+every point of the face. Then
+
+    |𝒳_p (D̂Ψ_Z(p))_(Z∈Γ)| ≤ μ^(−2) C₁^k ℰ_g(p)^(1/2) + 𝔨_Γ (w C_(1,ϱ)^l ϱ(p) + E₀),                   {#eq:tl5-hfk-fam}
+
+with w and the part E₀ with η₀ as in [[lem:tl5-hfp-c1]] for 𝔚 = Γ. Moreover 𝔞_𝔄^k ≤ K_rec(p) 𝔞_𝔄(Γ) and C₁^k ≤ K_rec(p)
+C₁^(Γ,l).
+
+*Proof.* Let A_Z := D̂Ψ_Z for Z ∈ Γ, and let Ã₀ := |T(p)|⁻¹ A_T and Ã_j := Σ_(a<b) c^ab_j(p) A_(K_ab), j = 2, 3, 4,
+tensor fields of rank three on Q(a, b) that are combinations of the A_Z with constant coefficients; so
+Σ_i |Ã_i(p)|² = |𝒳_p (A_Z(p))_Z|². As the coefficients are numbers, ℒ^J Ã_i and D̂ℒ^J Ã_i are the same combinations of
+the ℒ^J A_Z and of the D̂ℒ^J A_Z, and so, by [[lem:tl5-hf-fields]] (a) at p, applied to the tensors at each point,
+Σ_i |ℒ^J Ã_i|² ≤ |(|ℒ^J A_Z|)_Z|_Γ² and Σ_i |D̂ℒ^J Ã_i|² ≤ |(|D̂ℒ^J A_Z|)_Z|_Γ² at every point of the face and of S_a,
+for every word J. In the proof of [[lem:tl5-hfp-c1]] with 𝔚 = Γ and b = 1, in the form that the proof of [[thm:tl5-hfe]]
+gives it, [[eq:tl5-hfe-face]] with r = 3 and 𝔲 = 𝔲₁ is applied to each A_B and added over B ∈ Γ; apply it to each Ã_i
+and add over i. By these inequalities the right side is at most that of the proof with every sum over Z ∈ Γ of squares
+weighted by |T(p)|⁻² for Z = T and by λ_M(p)⁻¹ for the rotations: with the weights 𝔶_(|J|) and the factor μ⁴, the
+Euclidean norm of a family y = (y_(J,Z)) of numbers over the 301 pairs is replaced by the weighted Euclidean norm |y|_Γ
+:= (Σ_J |(y_(J,Z))_Z|_Γ²)^(1/2).
+
+That proof bounds these norms at each point by Minkowski's inequality, over bounds for each pair of three kinds. (i)
+Bounds that form, over the pairs, a family whose Euclidean norm the proof bounds through 𝒟_g or 𝒥_g: those of the
+leading terms D̂Ψ_(JZ), of the remainders R′_(J,Z) and D̂R′_(J,Z), and, in the bound of D̂²Ψ_(JZ) by [[lem:tl5-hfz-rec]]
+at the point of the face, of its leading term through the words Z′JZ and of its terms with 𝔷_(Z′) and with 𝔯_♯ |Ψ_(JZ)|.
+As |y|_Γ ≤ K_rec(p) (Σ_(J,Z) y_(J,Z)²)^(1/2) by [[lem:tl5-hfk-rec]] (a), each of these parts is at most K_rec(p) times
+its bound there. (ii) Bounds u_J that do not depend on Z: the nonlinear part and the part with ϱ of the bound of
+D̂²Ψ_(JZ), which multiplied by 𝔬_J are at most 𝔵^z (k₁^D 𝒟_g + (k₁^p − k₁^D + 2) 𝒥_g)/(1 − 𝔵^z) and 𝔬_J P_C, by the
+proof of [[lem:tl5-hfp-words]]; and on S_a the bound of ℒ^J A_Z that the step uses for every J. For these |y|_Γ = 𝔨_Γ
+(Σ_J u_J²)^(1/2), where the Euclidean norm is √7 (Σ_J u_J²)^(1/2); so their parts are those of the proof with 𝔨_Γ in
+place of n^(1/2) = √7, that is with 43^(1/2) 𝔨_Γ in place of (43n)^(1/2) in the nonlinear parts of 𝔩_D(Γ) and 𝔩_J(Γ) and
+in the term y of that proof, and with 𝔨_Γ in place of n^(1/2) in the parts with ϱ(p) and η₀ of [[eq:tl5-hfp-family]].
+(iii) The terms with 𝔄, whose family over the pairs, multiplied by 𝔬_J and weighted, has the norm |·|_Γ at most (1 −
+𝔰₁^v)⁻¹ 𝔞_𝔄^k 𝒥_g, by the definition of 𝔞_𝔄^k and Σ_K μ^|K| (|D̂Ψ_K|² + |Ψ_K|²) ≤ 𝒥_g², as in that proof.
+
+So, with K := K_rec(p) and 𝔩_D^k and 𝔩_J^k the functions 𝔩_D(Γ) and 𝔩_J(Γ) formed with 43^(1/2) 𝔨_Γ/K and 𝔞_𝔄^k/K in
+place of 301^(1/2) and 𝔞_𝔄(Γ), at each point of the face
+
+    |(𝔶_(|J|)^(1/2) μ² |ℒ^J A_Z|)_(J,Z)|_Γ ≤ K (μ^(1/2) 𝒟_g + ϖ′^(1/2) 𝒥_g),
+    |(𝔶_(|J|)^(1/2) μ² |D̂ℒ^J A_Z|)_(J,Z)|_Γ ≤ K (𝔩_D^k 𝒟_g + (𝔩_J^k + (2ϖ′)^(1/2)) 𝒥_g) + 43^(1/2) 𝔨_Γ 𝔗(𝔶) μ² P_ϱ,
+
+in place of the two bounds of that proof, since K 𝔩_D^k = K k₁^D + 43^(1/2) 𝔨_Γ k₁^D 𝔵^z/(1 − 𝔵^z) and K 𝔩_J^k = K
+μ^(1/2) (k₁^D 𝔷′ + (1 − 𝔰₁^v)⁻¹ 𝔯_♯) + (1 − 𝔰₁^v)⁻¹ 𝔞_𝔄^k + 43^(1/2) 𝔨_Γ 𝔵^z (k₁^p − k₁^D + 2)/(1 − 𝔵^z). The rest of
+that proof uses these bounds only through Minkowski's inequality in L² of the face and the bounds ∫ g 𝒟_g² ≤ sup (g 𝔨₂′)
+ℰ_g(p) and ∫ g 𝒥_g² ≤ sup (g 𝔨₂) ℰ_g(p) for functions g ≥ 0, the number K² coming out of the integrals; so it gives its
+two bounds with K² times the functions of C₁^(U,l)(Γ)², C₁^(D,l)(Γ)² and C₁^(J,l)(Γ)² so formed, the smaller of which is
+C₁^k, and with 𝔨_Γ in place of n^(1/2) in the parts with ϱ(p) and η₀. This is [[eq:tl5-hfk-fam]].
+
+For the last claims, the map defining 𝔞_𝔄^k is that defining 𝔞_𝔄(Γ) followed by the multiplication of its components by
+numbers at most K, so 𝔞_𝔄^k ≤ K 𝔞_𝔄(Γ); and 43^(1/2) 𝔨_Γ/K ≤ 301^(1/2) by [[lem:tl5-hfk-rec]] (a). The functions in
+C₁^(U,l)(Γ), C₁^(D,l)(Γ) and C₁^(J,l)(Γ) are nondecreasing in (43n)^(1/2) and in 𝔞_𝔄(Γ), whose coefficients k₁^D 𝔵^z/(1
+− 𝔵^z), 𝔵^z (k₁^p − k₁^D + 2)/(1 − 𝔵^z) and (1 − 𝔰₁^v)⁻¹ are nonnegative, as k₁^p ≥ k₁^D; so C₁^k ≤ K C₁^(Γ,l). ∎
+
+**Definition {#def:tl5-hfk-constants}** (The constants with index k.) Let N = 4, let the setting be that of
+[[def:tl5-hff-constants]] with route (𝔰) of [[eq:tl5-hff-routes]], let 𝔨_Γ, 𝔷₁^k and 𝔷₂^k be as in [[lem:tl5-hfk-rec]]
+and C₁^k as in [[lem:tl5-hfk-fam]], at each point p, and put
+
+    𝔨_rec^k := 𝔨_♯ (C₁^k + 𝔷₁^k μ^(1/2) C₁^l + 𝔷₂^k μ C_S^h) + (1 − 𝔰₁^v)⁻¹ μ 𝔯_♯ C_S^h,
+    𝔨_rec^(ϱ,k) := 𝔨_♯ (𝔨_Γ + 𝔷₁^k μ^(1/2)) C_(1,ϱ)^l,
+    𝔨_rec^(0,k) := 𝔨_♯ ((𝔨_Γ + 𝔷₁^k μ^(1/2)) C_(1,0)^p + 𝔷₂^k μ C_(0,0)^h)
+                   + (1 − 𝔰₁^v)⁻¹ μ 𝔯_♯ C_(0,0)^h,                                                    {#eq:tl5-hfk-krec}
+
+with C_S^h and C_(0,0)^h as in [[lem:tl5-hff-zero]] and C_(1,0)^p in its form with index l. These are 𝔨_rec^p,
+𝔨_rec^(ϱ,p) and 𝔨_rec^(0,p) of [[def:tl5-hfp-constants]], in their forms with index f, with 𝔨_♯ C₁^k, 𝔨_♯ 𝔨_Γ, 𝔨_♯ 𝔷₁^k
+and 𝔨_♯ 𝔷₂^k in place of 𝔨_♯ K_rec C₁^(Γ,l), 𝔨_♯ K_rec √7, 𝔨_♯ K_rec 𝔷₁′ and 𝔨_♯ K_rec 𝔷₂′. The constants with index k
+are the constants with index f formed with 𝔨_rec^k, 𝔨_rec^(ϱ,k) and 𝔨_rec^(0,k) in place of 𝔨_rec^p, 𝔨_rec^(ϱ,p) and
+𝔨_rec^(0,p) in their forms with index f: in C_P^v, C_(P,ϱ)^v and C_(P,0)^v of [[lem:tl5-hfv-rec]], and in every constant
+formed from these, among them 𝔎, 𝔎_ϱ and 𝔎₀ of [[def:tl5-hfs-constants]], 𝔎^D, 𝔎^D_ϱ and 𝔎^D₀ of
+[[def:tl5-hfd-constants]], S_F, 𝔯 and 𝔰_*. Let S_F^k, S_M^k, ε_M^k and 𝔯^k be S_F^f, S_M^f, ε_M^f and 𝔯^f formed with
+them, ε^k := ε^f, and
+
+    η_k := 1 − max(ϑ₁, ϑ₂) − 𝔯^k,      A_k := η_k^(−1/2) δ_w + η_k⁻¹ (ε^k + ε_M^k),      B_k := η_k⁻¹ (S_F^k + S_M^k).
+
+For a number 𝔜 ≥ 0 let 𝔰_*^k[𝔜] be 𝔰_*^f[𝔜] formed with the constants with index k, and, when 4A_k B_k < 1, put
+
+    Y_k := 2A_k/(1 + (1 − 4A_k B_k)^(1/2)),      𝔰_*^k := 𝔰_*^k[Y_k].                            {#eq:tl5-hfk-constants}
+
+**Theorem {#thm:tl5-hfk}** (Existence with the seven fields through the map of the recovery.) Let N = 4. In the setting
+of [[thm:tl5-hff]], with route (𝔰) and the constants with index k of [[def:tl5-hfk-constants]], suppose: (a) η₀ < 𝔰₁^v;
+(b) the rates (1 − ϑ₁) a_o, (1 − ϑ₂) a_i are admissible for (𝔅_N, E_o^N, E_i^N); (c) η_k > 0, the closing condition
+
+    4 A_k B_k = 4 η_k^(−3/2) (δ_w + η_k^(−1/2) (ε^k + ε_M^k)) (S_F^k + S_M^k) < 1,                 {#eq:tl5-hfk-closing}
+
+and 𝔰_*^k < 𝔰₁^v. Then there is a solution g of the reduced problem on D^κ with Y_σ(g) ≤ Y_k for every σ ∈ [1/2, v*],
+and the other conclusions of [[thm:tl5-hf4]] hold with 𝔰_*^k in place of 𝔰_*. Each constant with index k is at most the
+one with index f it replaces, ε^k = ε^f, η_k ≥ η_f, A_k ≤ A_f, B_k ≤ B_f, Y_k ≤ Y_f and 𝔰_*^k ≤ 𝔰_*^f; so the hypotheses
+of [[thm:tl5-hff]] at N = 4 imply these.
+
+*Proof.* The proof of [[thm:tl5-hff]] with route (𝔰) applies with the constants with index k, ε^k, 𝔯^k, η_k, A_k, B_k,
+Y_k, 𝔰_*^k[𝔜] and [[eq:tl5-hfk-closing]] in place of those with index f, with one change: the bound of 𝔰_P at a point of
+[[lem:tl5-hfv-rec]], in the form of [[lem:tl5-hfp-rec]] with the constants with index f, holds with 𝔨_rec^k, 𝔨_rec^(ϱ,k)
+and 𝔨_rec^(0,k) in place of 𝔨_rec^p, 𝔨_rec^(ϱ,p) and 𝔨_rec^(0,p).
+
+To see this, let p be a point at which that bound is formed. Then 𝔰 ≤ 𝔰₁^v on Q(a, b), so |H(p)| ≤ 𝔰(p) ≤ 𝔰₁^v, and
+[[lem:tl5-hfk-rec]] (b) with 𝔥 = 𝔰₁^v applies to h at p, with 𝔣 as in the proof of [[lem:tl5-hfv-rec]]. In the proof of
+[[lem:tl5-hfp-rec]] use it in place of [[lem:tl5-hfz-rec]]: the leading term of the recovery is then 𝔨_♯ (|𝒳_p
+(D̂Ψ_Z(p))_Z| + 𝔷₁^k |D̂h| + 𝔷₂^k |h|), where that proof has 𝔨_♯ K_rec ((Σ_Z |D̂Ψ_Z|²)^(1/2) + 𝔷₁′ |D̂h| + 𝔷₂′ |h|).
+Multiply by μ². By [[lem:tl5-hfk-fam]], μ² |𝒳_p (D̂Ψ_Z(p))_Z| is at most C₁^k ℰ_g(p)^(1/2) + 𝔨_Γ (C_(1,ϱ)^l ϱ(p) +
+C_(1,0)^p η₀(p)), with the weights of the step, where that proof has K_rec times the bound C₁^(Γ,l) ℰ_g(p)^(1/2) + √7
+(C_(1,ϱ)^l ϱ(p) + C_(1,0)^p η₀(p)) of μ² (Σ_Z |D̂Ψ_Z|²)^(1/2). The jets μ^(3/2) |D̂h| and μ |h| are bounded as there, by
+the first-order step with B = ∅ and by the step for h of [[lem:tl5-hff-zero]], with C₁^l, C_(1,ϱ)^l, C_(1,0)^p, C_S^h
+and C_(0,0)^h; and the residual and the nonlinear terms are as there. Collecting the parts with ℰ_g(p)^(1/2), ϱ(p) and
+η₀(p) of the leading term and of (1 − 𝔰₁^v)⁻¹ 𝔯_♯ μ² |h| gives 𝔨_rec^k, 𝔨_rec^(ϱ,k) and 𝔨_rec^(0,k) where that proof
+gives the 𝔨_rec^(·,p), and the rest of the proof of [[lem:tl5-hfv-rec]] holds as written. The proofs on which that of
+[[thm:tl5-hff]] rests use the 𝔨_rec^(·,p) only through this bound, in C_P^v, C_(P,ϱ)^v and C_(P,0)^v, from which the
+other constants are formed in the same way for all values of these numbers; so they hold with the constants with index
+k.
+
+For the last claim, by [[lem:tl5-hfk-rec]] (a) and [[lem:tl5-hfk-fam]], 𝔨_Γ ≤ √7 K_rec, 𝔷₁^k ≤ K_rec 𝔷₁′, 𝔷₂^k ≤ K_rec
+𝔷₂′ and C₁^k ≤ K_rec C₁^(Γ,l), so 𝔨_rec^k, 𝔨_rec^(ϱ,k) and 𝔨_rec^(0,k) are at most the numbers they replace, term by
+term. Every constant with index f is nondecreasing in these numbers, so each constant with index k is at most the one it
+replaces, and ε^k = ε^f. Then η_k ≥ η_f, A_k ≤ A_f, B_k ≤ B_f and 4A_k B_k ≤ 4A_f B_f, as in the proof of
+[[thm:tl5-hff]]; the smaller root 2A/(1 + (1 − 4AB)^(1/2)) is nondecreasing in A and in B, so Y_k ≤ Y_f, and 𝔰_*^k ≤
+𝔰_*^k[Y_f] ≤ 𝔰_*^f[Y_f] = 𝔰_*^f, as 𝔰_*^k[𝔜] is nondecreasing in 𝔜 and in the constants. ∎
+
+**Remark {#rem:tl5-hfk-what}** (What changes.) In the proof of [[lem:tl5-hf-recovery]] the components of D̂²Ψ in the
+directions E₀ and f_j are the image under 𝒳_p of the family of the D̂ℒ_ZΨ − 𝔷_(Z,·), and [[eq:tl5-hfz-rec]] bounds the
+image by K_rec, the operator norm of 𝒳_p, times the norm of the family. [[eq:tl5-hfk-rec]] keeps the image of the family
+of the D̂ℒ_ZΨ, and at level four [[lem:tl5-hfk-fam]] bounds it at p through the Sobolev inequality of the face for the
+four fields that 𝒳_p makes of the D̂Ψ_Z, its coefficients at p being numbers. In the bound that results the map costs
+each kind of term its own factor. The terms of the first kind are bounded through 𝒟_g and 𝒥_g over the words JZ, Z′JZ
+and σZ, which end in the field Z, and take K_rec(p) = max(|T(p)|⁻¹, λ_M(p)^(−1/2)), the factor of [[lem:tl5-hfp-rec]]; a
+smaller factor for them would need bounds that separate the face energies of the words ending in T from those of the
+words ending in a rotation, which ℰ_g(p) does not give. The terms of the second kind have one bound u for the seven
+fields, and |𝒳_p y| ≤ 𝔨_Γ u for a family y with |y_Z| ≤ u, against √7 K_rec u in [[lem:tl5-hfp-rec]]. The ratio 𝔨_Γ/(√7
+K_rec) is 1 at |T|⁻¹ = λ_M^(−1/2); where |T|⁻¹ > λ_M^(−1/2) it lies between 7^(−1/2) and 1 and tends to 7^(−1/2) as
+λ_M^(−1/2)/|T|⁻¹ tends to 0, and where λ_M^(−1/2) > |T|⁻¹ it lies between (6/7)^(1/2) and 1. These terms are the
+nonlinear part of the bounds of the second derivatives on the face, whose count 301^(1/2) K_rec(p) becomes 43^(1/2) 𝔨_Γ,
+the parts with ϱ and the terms on S_a; so the parts with ϱ(p) and η₀(p) of the leading term of the recovery, in
+𝔨_rec^(ϱ,k) and 𝔨_rec^(0,k), take 𝔨_Γ in place of √7 K_rec whole. The couplings 𝔄 take the norm 𝔞_𝔄^k of their map with
+its components weighted, which is at most K_rec(p) 𝔞_𝔄(Γ). In the recovery at p the terms 𝔷_Z take the weights of their
+fields, with 𝔷₁^k ≤ K_rec 𝔷₁′ and 𝔷₂^k ≤ K_rec 𝔷₂′. The recovery at the points of the face, in 𝔩_D(Γ), in k₁ and in the
+bounds of the second derivatives, is left as it is; there [[lem:tl5-hfk-rec]] would give its leading term, through the
+words Z′JZ, which begin with each of the seven fields, only as a term of the first kind. The counts of the products, the
+Sobolev constants, the weights 𝔲₀, 𝔲₁, 𝔲_M, 𝔶₀, 𝔶₁ and 𝔶₀^h, the constants of one word, the thresholds 𝔰₀ and 𝔰₁^v and
+the rates are unchanged, and at the levels N ≥ 6 nothing changes. As for [[thm:tl5-hf]] and [[thm:tl5-hf4]], the
+hypotheses of [[thm:tl5-hfk]] are established in this paper for no background at 10 l5.
+[[sec:tl5-hfn]] bounds the second derivatives at low levels word by word, at the levels N ≥ 6 ([[thm:tl5-hfn]]).
+
+### The second derivatives at low levels word by word, through the map of the recovery {#sec:tl5-hfn}
+
+This section makes one change, at the levels N ≥ 6. In the step on second derivatives at low levels
+([[lem:tl5-hfp-low]]) the bound of D̂²Ψ_B(p), |B| ≤ m, is the recovery of Ψ_B at p. Its linear part consists of the
+leading term, through the first derivatives of the seven words ZB, Z ∈ Γ; the terms with 𝔷_Z and with 𝔯_♯, through D̂Ψ_B
+and Ψ_B; and the couplings 𝔄_BJ, through the jets of words J of length at most |B| that the substitutions of
+[[def:tl5-hf-coupling]] bring in. The step bounds all these jets together by the norm L_g of the jets of all the words
+of length at most m + 1, so that its constant k₁^(m,μ,p) 𝔐_p^(m) counts the families of all 7^b words of each length b ≤
+m + 1. But 𝔰_g^(m) is the largest of its quantities, and the bound of each D̂²Ψ_B needs only the jets of its own
+recovery. So we bound, for each word B, the leading term through the family of the seven words ZB alone, by the
+first-order bound of [[lem:tl5-hfp-c1]] for that family and through the image under the map 𝒳_p of [[lem:tl5-hfk-rec]],
+as [[lem:tl5-hfk-fam]] does at level four for the seven fields ([[lem:tl5-hfn-fam]]); the terms with 𝔷_Z, with the
+weights of their fields as in [[eq:tl5-hfk-rec]], and with 𝔯_♯ through the bounds of D̂Ψ_B and Ψ_B of the one word B;
+and only the couplings through L_g ([[lem:tl5-hfn-low]]). The constant 𝔐_n^(m) so formed takes the place of k₁^(m,μ,p)
+𝔐_p^(m) in the part with ℰ_g of the bounds at a point, the parts with ϱ and η₀ being kept, and so enters C_P^♮, through
+it the closing condition, and the term of 𝔰_* with A ([[def:tl5-hfn-constants]], [[thm:tl5-hfn]]). The closing condition
+is [[eq:tl5-hfn-closing]]; every new constant is at most the one it replaces, and the earlier closing conditions remain
+valid. The notation is that of [[sec:tl5-hfk]].
+
+**Lemma {#lem:tl5-hfn-fam}** (The seven words ZB through the map of the recovery.) Let N ≥ 6, let the setting be that of
+[[lem:tl5-hfp-low]], with 𝔰 ≤ 𝔰₁^v on Q(a, b) and the constants with index l, and let 𝒳_p, |·|_Γ and 𝔨_Γ be as in
+[[lem:tl5-hfk-rec]], formed with the numbers |T(p)|, λ_M(p) and c^ab_j(p) of the point p. For a word B with |B| ≤ N − 4
+let ΓB be the family of the seven words ZB, Z ∈ Γ, which are distinct and have the length |B| + 1 ≤ N − 3. At each point
+of Σ₁(a, b) let 𝔞_𝔄^k(ΓB) be the operator norm of the map that defines 𝔞_𝔄(ΓB) in [[def:tl5-hfp-constants]], its
+components of the pairs (J, TB) multiplied by |T(p)|⁻¹ and those of the pairs (J, K_ab B) by λ_M(p)^(−1/2). Let
+C₁^k(ΓB)(p) be K_rec(p) times the constant C₁^l(ΓB)(p) of [[eq:tl5-hfe-constants]] formed with 43^(1/2) 𝔨_Γ/K_rec(p) in
+place of 301^(1/2), the count (43 · 7)^(1/2) of the family, and with 𝔞_𝔄^k(ΓB)/K_rec(p) in place of 𝔞_𝔄(ΓB), in 𝔩_D(ΓB)
+and 𝔩_J(ΓB) at every point of the face. Then
+
+    |𝒳_p (D̂Ψ_(ZB)(p))_(Z∈Γ)| ≤ μ^(−(|B|+4)/2) C₁^k(ΓB) ℰ_g(p)^(1/2) + 𝔨_Γ (w C_(1,ϱ)^l ϱ(p) + E₀),    {#eq:tl5-hfn-fam}
+
+with w and the part E₀ with η₀ as in [[lem:tl5-hfp-c1]] for 𝔚 = ΓB. Moreover 𝔞_𝔄^k(ΓB) ≤ K_rec(p) 𝔞_𝔄(ΓB) and C₁^k(ΓB) ≤
+K_rec(p) C₁^l(ΓB).
+
+*Proof.* Let A_Z := D̂Ψ_(ZB) for Z ∈ Γ. The proof of [[lem:tl5-hfk-fam]] applies with these A_Z, with the family ΓB in
+place of Γ in [[lem:tl5-hfp-c1]] and [[lem:tl5-hfp-words]], with the pairs (J, ZB) and the words JZB, Z′JZB and σZB in
+place of the pairs (J, Z) and the words JZ, Z′JZ and σZ, σ being the subword of J that a monomial of a remainder leaves,
+and with the factors μ^(|B|+4) and μ^(−(|B|+4)/2) in place of μ⁴ and μ^(−2). That proof uses of the family Γ and of N =
+4 only the following, which hold here at every level N ≥ 6. The fields Ã₀ := |T(p)|⁻¹ A_T and Ã_j := Σ_(a<b) c^ab_j(p)
+A_(K_ab), j = 2, 3, 4, are combinations of the A_Z with constant coefficients, so Σ_i |Ã_i(p)|² = |𝒳_p (A_Z(p))_Z|², and
+by [[lem:tl5-hf-fields]] (a) at p, applied to the tensors at each point, Σ_i |ℒ^J Ã_i|² ≤ |(|ℒ^J A_Z|)_Z|_Γ² and
+Σ_i |D̂ℒ^J Ã_i|² ≤ |(|D̂ℒ^J A_Z|)_Z|_Γ² at every point of the face and of S_a, for every word J. [[lem:tl5-hfp-c1]]
+holds for the family ΓB, in the form that the proof of [[thm:tl5-hfe]] gives it, as its words are distinct and have one
+length at most N − 3. The bounds of its proof for each pair are of the three kinds of the proof of [[lem:tl5-hfk-fam]].
+(i) The bounds of the leading terms D̂Ψ_(JZB), of the remainders R′_(J,ZB) and D̂R′_(J,ZB), and, in the bound of
+D̂²Ψ_(JZB) by [[lem:tl5-hfz-rec]] at the point of the face, of its leading term through the words Z′JZB and of its terms
+with 𝔷_(Z′) and with 𝔯_♯ |Ψ_(JZB)|: they form over the pairs a family whose Euclidean norm the proof bounds through 𝒟_g
+or 𝒥_g, as the words JZB, the words Z′JZB and, for each σ, the words σZB are distinct for distinct indices; by
+[[lem:tl5-hfk-rec]] (a) each of these parts is at most K_rec(p) times its bound there. (ii) The bounds u_J that do not
+depend on Z: those of the nonlinear part and of the part with ϱ of the bound of D̂²Ψ_(JZB), which by the proof of
+[[lem:tl5-hfp-words]] depend only on J and on the length of JZB, and on S_a the bound of ℒ^J A_Z that the step uses for
+every J; for a family y of numbers over the pairs with y_(J,Z) = u_J, the weighted norm |y|_Γ :=
+(Σ_J |(y_(J,Z))_Z|_Γ²)^(1/2) of that proof is 𝔨_Γ (Σ_J u_J²)^(1/2), where the Euclidean norm is √7 (Σ_J u_J²)^(1/2).
+(iii) The terms with 𝔄, whose family over the pairs, multiplied by 𝔬_J and weighted, has the norm |·|_Γ at most (1 −
+𝔰₁^v)⁻¹ 𝔞_𝔄^k(ΓB) 𝒥_g, by the definition of 𝔞_𝔄^k(ΓB) and Σ_K μ^|K| (|D̂Ψ_K|² + |Ψ_K|²) ≤ 𝒥_g². So the rest of the proof
+of [[lem:tl5-hfk-fam]] gives [[eq:tl5-hfn-fam]], with C₁^k(ΓB) in its part with ℰ_g and with 𝔨_Γ in place of the factor
+√7 of the parts with ϱ(p) and η₀ of [[eq:tl5-hfp-family]]. The last claims follow as there: the map that defines
+𝔞_𝔄^k(ΓB) is that defining 𝔞_𝔄(ΓB) followed by the multiplication of its components by numbers at most K_rec(p), so
+𝔞_𝔄^k(ΓB) ≤ K_rec(p) 𝔞_𝔄(ΓB); 43^(1/2) 𝔨_Γ/K_rec(p) ≤ 301^(1/2) by [[lem:tl5-hfk-rec]] (a); and the functions in
+C₁^(U,l)(ΓB), C₁^(D,l)(ΓB) and C₁^(J,l)(ΓB) are nondecreasing in that count and in 𝔞_𝔄(ΓB), as k₁^p ≥ k₁^D, so
+C₁^k(ΓB) ≤ K_rec(p) C₁^l(ΓB). ∎
+
+**Lemma {#lem:tl5-hfn-low}** (The step at low levels, word by word.) Let N ≥ 6, let the setting be that of
+[[lem:tl5-hfp-low]], with 𝔰 ≤ 𝔰₁^v on Q(a, b) and the constants with index f, and let 0 ≤ m ≤ N − 4. For a word B
+with |B| ≤ m put, at p, with 𝔷₁^k and 𝔷₂^k as in [[lem:tl5-hfk-rec]], C₁^k(ΓB) as in [[lem:tl5-hfn-fam]], C₁^l({B}) as
+in [[eq:tl5-hfe-constants]], C_S^f as in [[lem:tl5-hff-zero]] and α_𝔄^(m,μ) as in [[def:tl5-hfs-bounds]],
+
+    𝔨_rec^n(B) := 𝔨_♯ (C₁^k(ΓB) + 𝔷₁^k μ^(1/2) C₁^l({B}) + 𝔷₂^k μ C_S^f) + (1 − 𝔰₁^v)⁻¹ μ 𝔯_♯ C_S^f,
+    𝔐_n^(m) := max_(|B|≤m) 𝔨_rec^n(B) + (1 − 𝔰₁^v)⁻¹ α_𝔄^(m,μ) 𝔐_p^(m),                                {#eq:tl5-hfn-low}
+
+for B = ∅ with C_S^h of [[lem:tl5-hff-zero]] in place of C_S^f, and with 𝔐_p^(m) in its form with index f. Then the step
+on second derivatives at low levels of the lemma in use holds with 𝔐_n^(m) in place of k₁^(m,μ,p) 𝔐_p^(m) in its part
+with ℰ_g, its parts with ϱ and η₀ being as they are. Moreover 𝔐_n^(m) ≤ k₁^(m,μ,p) 𝔐_p^(m), and C₁^l(𝔚′) ≤ C₁^l(𝔚) for
+families 𝔚′ ⊂ 𝔚 of words of one length.
+
+*Proof.* Let |B| ≤ m. In the step, the bound of D̂²Ψ_B(p) is the recovery of Ψ_B at p with 𝔥 = 𝔰₁^v, as |H(p)| ≤ 𝔰(p) ≤
+𝔰₁^v, with 𝔣 = Σ_J 𝔄_BJ(D̂Ψ_J, Ψ_J) + Σ_J 𝔔_BJ ℒ^J(2R̂ic) − 𝔑′_B as in the proof of [[lem:tl5-hfz-words]] (b). Use
+[[lem:tl5-hfk-rec]] (b) for it in place of [[lem:tl5-hfz-rec]]. Its linear part consists of the leading term 𝔨_♯ |𝒳_p
+(D̂Ψ_(ZB)(p))_Z|, as ℒ_ZΨ_B = Ψ_(ZB); the terms 𝔨_♯ (𝔷₁^k |D̂Ψ_B| + 𝔷₂^k |Ψ_B|) and (1 − 𝔰₁^v)⁻¹ 𝔯_♯ |Ψ_B|, which
+involve only the word B; and the couplings (1 − 𝔰₁^v)⁻¹ |Σ_J 𝔄_BJ(D̂Ψ_J, Ψ_J)|, |J| ≤ |B|. The residual and the
+nonlinear part are bounded as in the step, by k₂^z ϱ(p) and through the absorption. The step multiplies the bound by
+μ^((|B|+4)/2), bounds the jets of the linear part by L_g with the coefficients of k₁^(m,μ,p), and L_g by
+[[lem:tl5-hfp-low]]. Let ē_ϱ and ē₀ be the largest of the parts with ϱ(p) and with η₀(p) of the bounds of one jet that
+the zeroth- and first-order steps give, with the weights of the step in these parts, and let ν′ := μ, or ν′ := 1 in
+[[lem:tl5-hft-small]] (a), whose jets are not weighted in these parts. As in the proof of [[lem:tl5-hfp-low]], the step
+bounds the parts with ϱ(p) and η₀(p) of its linear part by k₁^(m,ν′,p) (2𝔐^(m))^(1/2) ē_ϱ and k₁^(m,ν′,p) (2𝔐^(m))^(1/2)
+ē₀, and these are its parts with ϱ(p) and η₀(p).
+
+Here we bound the four terms apart, with the weight μ^((|B|+4)/2). By [[eq:tl5-hfn-fam]], μ^((|B|+4)/2) |𝒳_p
+(D̂Ψ_(ZB)(p))_Z| is at most C₁^k(ΓB) ℰ_g(p)^(1/2) plus parts with ϱ(p) and η₀(p) at most 𝔨_Γ ē_ϱ and 𝔨_Γ ē₀, as w
+C_(1,ϱ)^l ϱ(p) + E₀ is the part with ϱ(p) and η₀(p) of the bound of |D̂Ψ_(ZB)(p)| that the first-order step gives for
+the one word ZB, whose weight in the step is μ^((|B|+4)/2). As μ^((|B|+4)/2) = μ^(1/2) μ^((|B|+3)/2) = μ μ^((|B|+2)/2),
+the first-order step, by [[lem:tl5-hfp-c1]] with 𝔚 = {B}, and the zeroth-order step, by [[lem:tl5-hff-zero]], bound
+μ^((|B|+4)/2) |D̂Ψ_B| by μ^(1/2) C₁^l({B}) ℰ_g(p)^(1/2) and μ^((|B|+4)/2) |Ψ_B| by μ C_S^f ℰ_g(p)^(1/2), with C_S^h for
+B = ∅, plus parts with ϱ(p) and η₀(p) at most ν′^(1/2) ē_ϱ and ν′^(1/2) ē₀, and ν′ ē₀. The couplings are bounded as in
+the step: their part with ℰ_g by (1 − 𝔰₁^v)⁻¹ α_𝔄^(m,μ) 𝔐_p^(m) ℰ_g(p)^(1/2), through L_g and [[lem:tl5-hfp-low]], and
+their parts with ϱ(p) and η₀(p) by (1 − 𝔰₁^v)⁻¹ α_𝔄^(m,ν′) (2𝔐^(m))^(1/2) times ē_ϱ and ē₀. So the part with ℰ_g of the
+linear part is at most (𝔨_rec^n(B) + (1 − 𝔰₁^v)⁻¹ α_𝔄^(m,μ) 𝔐_p^(m)) ℰ_g(p)^(1/2) ≤ 𝔐_n^(m) ℰ_g(p)^(1/2), and its parts
+with ϱ(p) and η₀(p) are at most
+
+    (𝔨_♯ 𝔨_Γ + 𝔨_♯ ν′^(1/2) 𝔷₁^k + (1 − 𝔰₁^v)⁻¹ α_𝔄^(m,ν′) (2𝔐^(m))^(1/2)) ē_ϱ,
+    (𝔨_♯ 𝔨_Γ + 𝔨_♯ (ν′^(1/2) 𝔷₁^k + ν′ 𝔷₂^k) + (1 − 𝔰₁^v)⁻¹ (ν′ 𝔯_♯ + α_𝔄^(m,ν′) (2𝔐^(m))^(1/2))) ē₀.
+
+As 𝔐^(m) ≥ 1 + 7, (2𝔐^(m))^(1/2) ≥ 4; by [[lem:tl5-hfk-rec]] (a), 𝔨_Γ ≤ √7 K_rec and 𝔷₁^k + 𝔷₂^k ≤ K_rec (𝔷₁′ + 𝔷₂′) ≤
+√2 K_rec 𝔷′; and ν′ ≤ ν′^(1/2) ≤ 1. So both coefficients are at most k₁^(m,ν′,p) (2𝔐^(m))^(1/2), and these parts are at
+most those of the step. In [[lem:tl5-hft-small]] (a), where the step bounds |D̂²Ψ_B(p)| without the weight, the same
+bounds, not multiplied by μ^((|B|+4)/2), give the part with ℰ_g with the factor μ^(−(|B|+4)/2) and the parts with ϱ(p)
+and η₀(p) with ν′ = 1. As 𝔰_g^(m) is the largest of its quantities, and 𝔐_n^(m) bounds the part with ℰ_g for every B
+with |B| ≤ m, this gives the claim.
+
+For the last claims, let 𝔚′ ⊂ 𝔚 be families of words of one length. The map that defines 𝔞_𝔄(𝔚′) is that defining 𝔞_𝔄(𝔚)
+followed by the restriction to the components of the pairs (J, C) with C ∈ 𝔚′, of norm at most 1, so 𝔞_𝔄(𝔚′) ≤ 𝔞_𝔄(𝔚);
+the functions in C₁^(U,l), C₁^(D,l) and C₁^(J,l) are nondecreasing in the number of the words of the family, through the
+counts of the nonlinear parts of 𝔩_D and 𝔩_J, and in 𝔞_𝔄, as k₁^p ≥ k₁^D; so C₁^l(𝔚′) ≤ C₁^l(𝔚). With 𝔚_b as in
+[[def:tl5-hfp-constants]], [[lem:tl5-hfn-fam]] and ΓB ⊂ 𝔚_(|B|+1) give C₁^k(ΓB) ≤ K_rec C₁^l(ΓB) ≤ K_rec C₁^l(𝔚_(|B|+1))
+≤ K_rec 𝔐_p^(m), as |B| + 1 ≤ m + 1. As {B} ⊂ 𝔚_(|B|), the Cauchy–Schwarz inequality, 𝔷₁^k² + 𝔷₂^k² ≤ K_rec² 𝔷′² by
+[[lem:tl5-hfk-rec]] (a), and μ ≤ μ^(1/2) give 𝔷₁^k μ^(1/2) C₁^l({B}) + 𝔷₂^k μ C_S^f ≤ μ^(1/2) K_rec 𝔷′ (C₁^l(𝔚_(|B|))² +
+C_S^f²)^(1/2) ≤ μ^(1/2) K_rec 𝔷′ 𝔐_p^(m), the two numbers in the root being terms of 𝔐_p^(m) with b = |B| (with C_S^h
+for B = ∅); and μ 𝔯_♯ C_S^f ≤ μ^(1/2) 𝔯_♯ 𝔐_p^(m). So 𝔨_rec^n(B) ≤ (𝔨_♯ K_rec (1 + μ^(1/2) 𝔷′) + (1 − 𝔰₁^v)⁻¹ μ^(1/2)
+𝔯_♯) 𝔐_p^(m) for every B, and 𝔐_n^(m) ≤ k₁^(m,μ,p) 𝔐_p^(m). ∎
+
+**Definition {#def:tl5-hfn-constants}** (The constants with index n.) Let N ≥ 6, let the setting be that of
+[[def:tl5-hff-constants]], with either route of [[eq:tl5-hff-routes]], and let 𝔐_n^(m), 0 ≤ m ≤ N − 4, be as in
+[[eq:tl5-hfn-low]], at each point p. The constants with index n are the constants with index f formed with 𝔐_n^(m) in
+place of the entry k₁^(m,μ,p) 𝔐_p^(m) of C_(∞,μ)^(m), in its form with index f, for 0 ≤ m ≤ N − 4, and in every constant
+formed from these, among them C_P^♮ = C_(∞,μ)^(m_P) and 𝔎 of [[def:tl5-hfs-constants]], 𝔎^D of
+[[def:tl5-hfd-constants]], S_F and 𝔰_*. Let S_F^n and 𝔯^n be S_F^f and 𝔯^f formed with them, ε^n := ε^f, and
+
+    η_n := 1 − max(ϑ₁, ϑ₂) − 𝔯^n,      A_n := η_n^(−1/2) δ_w + η_n⁻¹ ε^n,      B_n := η_n⁻¹ S_F^n.
+
+For a number 𝔜 ≥ 0 let 𝔰_*^n[𝔜] be 𝔰_*^f[𝔜] formed with the constants with index n, and, when 4A_n B_n < 1, put
+
+    Y_n := 2A_n/(1 + (1 − 4A_n B_n)^(1/2)),      𝔰_*^n := 𝔰_*^n[Y_n].                            {#eq:tl5-hfn-constants}
+
+**Theorem {#thm:tl5-hfn}** (Existence with the second derivatives at low levels word by word.) Let N ≥ 6. In the setting
+of [[thm:tl5-hff]], with either route of [[eq:tl5-hff-routes]] and the constants with index n of
+[[def:tl5-hfn-constants]], suppose: (a) η₀ < 𝔰₁^v; (b) the rates (1 − ϑ₁) a_o, (1 − ϑ₂) a_i are admissible for (𝔅_N,
+E_o^N, E_i^N); (c) η_n > 0, the closing condition
+
+    4 A_n B_n = 4 η_n^(−3/2) (δ_w + η_n^(−1/2) ε^n) S_F^n < 1,                                     {#eq:tl5-hfn-closing}
+
+and 𝔰_*^n < 𝔰₁^v. Then there is a solution g of the reduced problem on D^κ with Y_σ(g) ≤ Y_n for every σ ∈ [1/2, v*],
+and the other conclusions of [[thm:tl5-hf]] hold with 𝔰_*^n in place of 𝔰_*. Each constant with index n is at most the
+one with index f it replaces, ε^n = ε^f, η_n ≥ η_f, A_n ≤ A_f, B_n ≤ B_f, Y_n ≤ Y_f and 𝔰_*^n ≤ 𝔰_*^f; so the hypotheses
+of [[thm:tl5-hff]] at N ≥ 6 imply these.
+
+*Proof.* The proof of [[thm:tl5-hff]] with the chosen route applies with the constants with index n, ε^n, 𝔯^n, η_n, A_n,
+B_n, Y_n, 𝔰_*^n[𝔜] and [[eq:tl5-hfn-closing]] in place of those with index f, S_M and ε_M being 0 at N ≥ 6, with one
+change: the bounds at a point of 𝔰_g^(m), 0 ≤ m ≤ N − 4, and of 𝔰 that it uses hold with C_(∞,μ)^(m) formed with 𝔐_n^(m)
+in place of k₁^(m,μ,p) 𝔐_p^(m).
+
+To see this, let p be a point at which such a bound is formed. Then 𝔰 ≤ 𝔰₁^v on Q(a, b): in Step 1, for the σ of the set
+Σ_* of the proof of [[thm:tl5-hfy]] and p ∈ D^κ_σ, as Q(τ₁(p), τ₂(p)) ⊂ D^κ_σ, and in Steps 2 and 3, as 𝔰 ≤ 𝔰₁^v on
+D^κ_s. So [[lem:tl5-hfn-low]] applies at p: the step on second derivatives at low levels of the lemma in use holds with
+𝔐_n^(m) in place of k₁^(m,μ,p) 𝔐_p^(m) in its part with ℰ_g, and with its parts with ϱ(p) and η₀(p) as they are. The
+bounds at p of 𝔰_g^(m) and of 𝔰 are formed from the steps of zeroth, first and second order, the absorption and the
+largest of the bounds, in the same way for all values of their constants, as in the proof of [[thm:tl5-hfe]]; so they
+hold with C_(∞,μ)^(m) so formed, and with the constants of their parts with ϱ(p) and η₀(p) unchanged. The proofs on
+which that of [[thm:tl5-hff]] rests use the entry k₁^(m,μ,p) 𝔐_p^(m) only through these bounds: in Step 1 through the
+bound of 𝔰, in 𝔰_*, and in Step 3 through the bound of 𝔰_P = 𝔰_g^(m_P), in C_P^♮, from which 𝔎, 𝔎^D and S_F are formed
+in the same way for all values of these numbers. So they hold with the constants with index n.
+
+For the last claim, 𝔐_n^(m) ≤ k₁^(m,μ,p) 𝔐_p^(m) by [[lem:tl5-hfn-low]], and every constant with index f is
+nondecreasing in this entry, through maxima, sums, products and suprema with nonnegative coefficients; so each constant
+with index n is at most the one it replaces, and ε^n = ε^f. Then η_n ≥ η_f, A_n ≤ A_f, B_n ≤ B_f and 4A_n B_n ≤ 4A_f
+B_f, as in the proof of [[thm:tl5-hff]]; the smaller root 2A/(1 + (1 − 4AB)^(1/2)) is nondecreasing in A and in B, so
+Y_n ≤ Y_f, and 𝔰_*^n ≤ 𝔰_*^n[Y_f] ≤ 𝔰_*^f[Y_f] = 𝔰_*^f, 𝔰_*^n[𝔜] being nondecreasing in 𝔜 and in the constants. ∎
+
+**Remark {#rem:tl5-hfn-what}** (What changes.) The quantity 𝔰_g^(m) is the largest of its weighted quantities, so the
+step on second derivatives at low levels may bound each D̂²Ψ_B, |B| ≤ m, through its own recovery at p. Its leading term
+involves the first derivatives of the seven words ZB only, the terms with 𝔷_Z and 𝔯_♯ the jets of B only, and only the
+couplings 𝔄_BJ the jets of the words of length at most |B| that the substitutions bring in. The step bounded all of
+these by the one number L_g, and so by 𝔐_p^(m), the Euclidean norm over the lengths b ≤ m + 1 of C_S and of the
+constants C₁(𝔚_b) of the families of all 7^b words of length b, whose nonlinear parts carry the count (43 · 7^b)^(1/2),
+with the coefficient k₁^(m,μ,p) in front of all of it. In 𝔐_n^(m) the leading term carries the family of the seven words
+ZB at every length, through the map 𝒳_p, its nonlinear parts carrying 43^(1/2) 𝔨_Γ where those of the family of length b
+carried K_rec(p) (43 · 7^b)^(1/2), and the terms with 𝔷_Z and 𝔯_♯ carry the constants C₁^l({B}) and C_S^f, or C_S^h, of
+the one word B, with the weights of the fields in 𝔷₁^k and 𝔷₂^k; only the couplings keep 𝔐_p^(m), with the coefficient
+(1 − 𝔰₁^v)⁻¹ α_𝔄^(m,μ). The parts with ϱ(p) and η₀(p) that the new bound gives are at most those of the step, by
+(2𝔐^(m))^(1/2) ≥ 4 and the bounds of [[lem:tl5-hfk-rec]] (a), so those of the step are kept. In C₁^k(ΓB), as in
+[[rem:tl5-hfk-what]], the terms bounded through 𝒟_g and 𝒥_g over the pairs keep the factor K_rec(p), the terms with one
+bound for the seven words take 𝔨_Γ, and the couplings the norm 𝔞_𝔄^k(ΓB) of their weighted map. For B = ∅, 𝔨_rec^n(∅)
+has the form of 𝔨_rec^k of [[def:tl5-hfk-constants]], the constant of the same step for h at level four, with C₁^l({∅})
+in place of C₁^l. The entry 𝔐_n^(m) enters C_(∞,μ)^(m), so C_P^♮ for m = m_P, and through it 𝔎, 𝔎^D and S_F, and the
+term of 𝔰_* with A for m = N − 4. The counts of the products, the Sobolev and leaf constants, the constants of one word,
+the parts with ϱ and η₀ of the bounds at a point, the weights 𝔲₀, 𝔲₁, 𝔶₀, 𝔶₁ and 𝔶₀^h, the routes, the thresholds 𝔰₀ and
+𝔰₁^v and the rates are unchanged, and at level four nothing changes. As for [[thm:tl5-hf]] and [[thm:tl5-hf4]], the
+hypotheses of [[thm:tl5-hfn]] are established in this paper for no background at 10 l5.
+[[sec:tl5-hfr]] splits the factor of the recovery between T and the rotations ([[thm:tl5-hfr4]], [[thm:tl5-hfr]]).
+
+### The factor of the recovery split between the field T and the rotations {#sec:tl5-hfr}
+
+This section makes two changes, each at level four and at the levels N ≥ 6. In the recovery of [[lem:tl5-hfz-rec]] the
+squared norms of the components D̂²Ψ(A, B) with B ≠ 1 have the sum X, and the entry (1, 1) is recovered through the
+trace from the four diagonal entries D̂²Ψ(0, 0) and D̂²Ψ(j, j), the sum of whose norms that proof bounds by 2X₀^(1/2);
+this gives the factor 𝔨_♯(𝔥) of K_rec. By the proof of [[lem:tl5-hf-recovery]] the entry (0, 0) lies in the part X_T of
+X that comes through the field T, with the factor |T|⁻¹, and the entries (j, j) in the part X_R that comes through the
+rotations, with the coefficients c^ab_j. With these two parts apart the sum of the norms of the four entries is at most
+X_T^(1/2) + √3 X_R^(1/2), and the part through X of the bound of |D̂²Ψ| is at most (𝔨_T(υ)² X_T + 𝔨_R(υ)² X_R)^(1/2) for
+every υ > 0, with 𝔨_T(1) = 𝔨_R(1) = 𝔨_♯ ([[lem:tl5-hfr-rec]]). So the factor 𝔨_♯ of the map 𝒳_p of [[lem:tl5-hfk-rec]]
+splits into 𝔨_T(υ) on the field T and 𝔨_R(υ) on the rotations, and on a family bounded only in the Euclidean norm the
+recovery takes the factor K_rec^r, the least over υ of max(𝔨_T(υ) |T|⁻¹, 𝔨_R(υ) λ_M^(−1/2)), in place of 𝔨_♯ K_rec. At
+the points of the faces the recovery acts on such families, in k₁^D, in k₁^p and in the bounds of the second
+derivatives; with K_rec^r there the first-order constant of every family of words becomes C₁^r(𝔚) ≤ C₁^l(𝔚)
+([[lem:tl5-hfr-face]]). At p the leading term is the image of the family of the seven fields, or of the seven words ZB,
+and the first-order bound of [[lem:tl5-hfk-fam]] and [[lem:tl5-hfn-fam]] holds for the map with its weights so split,
+each kind of term taking its own factor ([[lem:tl5-hfr-fam]]). This rebuilds 𝔨_rec^k, 𝔨_rec^(ϱ,k) and 𝔨_rec^(0,k) at
+level four and 𝔨_rec^n(B) and 𝔐_n^(m) at the levels N ≥ 6 ([[lem:tl5-hfr-low]], [[def:tl5-hfr-constants]]), and the new
+constants enter both 𝔰_* and the closing condition ([[thm:tl5-hfr4]], [[thm:tl5-hfr]]). The closing conditions are
+[[eq:tl5-hfr-closing4]] and [[eq:tl5-hfr-closing]]; with υ ≡ 1 every new constant is at most the one it replaces, and
+the earlier closing conditions remain valid. The notation is that of [[sec:tl5-hfn]].
+
+**Lemma {#lem:tl5-hfr-rec}** (The recovery with its factor split between the field T and the rotations.) Let p, H, Ψ, 𝔣,
+K_rec, 𝔷_Z, ‖𝓡̂‖, ‖𝒞_(·1)‖, 𝔥, 𝔨_♯ = 𝔨_♯(𝔥), 𝔯_♯, |T|, λ_M, the coefficients c^ab_j and 𝒳_p be as in
+[[lem:tl5-hfk-rec]], and for υ > 0 put
+
+    𝔨_tr² := (1 + 𝔥/√2)/(1 − 𝔥)²,      𝔨_T(υ)² := 𝔨_♯² − 3(1 − υ) 𝔨_tr²,      𝔨_R(υ)² := 𝔨_♯² + (υ⁻¹ − 1) 𝔨_tr².
+
+For a family x = (x_Z)_(Z∈Γ) of tensors at p of one type let 𝒳_p^υ x be the family (𝔨_T(υ) |T|⁻¹ x_T, (𝔨_R(υ) Σ_(a<b)
+c^ab_j x_(K_ab))_(j=2,3,4)), and |𝒳_p^υ x| its Euclidean norm, formed with the norm |·| of its four members; for a
+family y = (y_Z)_(Z∈Γ) of numbers put |y|_υ := (𝔨_T(υ)² |T|⁻² y_T² + 𝔨_R(υ)² λ_M⁻¹ Σ_(a<b) y_(K_ab)²)^(1/2); and put
+
+    K_♯^υ := max(𝔨_T(υ) |T|⁻¹, 𝔨_R(υ) λ_M^(−1/2)),      K_rec^r := inf_(υ>0) K_♯^υ,
+    𝔷₁^υ := 3 |(|D̂Z|)_(Z∈Γ)|_υ,      𝔷₂^υ := 2 |(|D̂²Z|)_(Z∈Γ)|_υ.
+
+(a) For υ = 1, 𝔨_T(υ) = 𝔨_R(υ) = 𝔨_♯, so that 𝒳_p^υ = 𝔨_♯ 𝒳_p, |·|_υ = 𝔨_♯ |·|_Γ, K_♯^υ = 𝔨_♯ K_rec, 𝔷₁^υ = 𝔨_♯ 𝔷₁^k and
+𝔷₂^υ = 𝔨_♯ 𝔷₂^k. For every υ > 0 and every family x, |𝒳_p^υ x| ≤ |(|x_Z|)_Z|_υ ≤ K_♯^υ (Σ_Z |x_Z|²)^(1/2). The infimum
+K_rec^r is attained, K_rec^r ≤ 𝔨_♯ K_rec, and
+
+    K_rec^r² = ((𝔨_♯² − 3𝔨_tr²) |T|⁻² + (𝔨_♯² − 𝔨_tr²) λ_M⁻¹)/2
+               + (((𝔨_♯² − 3𝔨_tr²) |T|⁻² − (𝔨_♯² − 𝔨_tr²) λ_M⁻¹)²/4 + 3𝔨_tr⁴ |T|⁻² λ_M⁻¹)^(1/2).
+
+(b) For every υ > 0, at p,
+
+    |D̂²Ψ| ≤ |𝒳_p^υ (D̂ℒ_ZΨ)_(Z∈Γ)| + 𝔷₁^υ |D̂Ψ| + 𝔷₂^υ |Ψ| + (1 − 𝔥)⁻¹ (|𝔣| + 𝔯_♯ |Ψ|).               {#eq:tl5-hfr-rec}
+
+For υ = 1 this is [[eq:tl5-hfk-rec]].
+
+(c) At p, |D̂²Ψ| ≤ K_rec^r ((Σ_(Z∈Γ) |D̂ℒ_ZΨ|²)^(1/2) + (Σ_(Z∈Γ) 𝔷_Z²)^(1/2)) + (1 − 𝔥)⁻¹ (|𝔣| + 𝔯_♯ |Ψ|), which is
+[[eq:tl5-hfz-rec]] with K_rec^r in place of 𝔨_♯ K_rec.
+
+*Proof.* (a) As 𝔨_♯² = 1 + (2 + √2 𝔥)²/(1 − 𝔥)² = 1 + 2𝔥(𝔥 + √2)/(1 − 𝔥)² + 4𝔨_tr², the numbers 𝔨_T(υ)² ≥ 𝔨_♯² − 3𝔨_tr²
+and 𝔨_R(υ)² > 𝔨_♯² − 𝔨_tr² are positive, and at υ = 1 both are 𝔨_♯²; the identities at υ = 1 follow from the definitions
+of [[lem:tl5-hfk-rec]]. By [[lem:tl5-hf-fields]] (a), Σ_j |Σ_(a<b) c^ab_j x_(K_ab)|² ≤ λ_M⁻¹ Σ_(a<b) |x_(K_ab)|², the
+x_(K_ab) lying in a Euclidean space, which gives the first inequality; the second holds as 𝔨_T(υ)² |T|⁻² and 𝔨_R(υ)²
+λ_M⁻¹ are at most (K_♯^υ)². The function υ ↦ 𝔨_T(υ)² |T|⁻² is continuous and increasing on (0, ∞), with the limit (𝔨_♯²
+− 3𝔨_tr²) |T|⁻² at 0 and the limit ∞ at ∞, and υ ↦ 𝔨_R(υ)² λ_M⁻¹ is continuous and decreasing, with the limit ∞ at 0 and
+the limit (𝔨_♯² − 𝔨_tr²) λ_M⁻¹ at ∞. So the larger of the two has its least value at the one υ₀ at which they are equal,
+and there, with y₀ their common value, y₀ − (𝔨_♯² − 3𝔨_tr²) |T|⁻² = 3υ₀ 𝔨_tr² |T|⁻² and y₀ − (𝔨_♯² − 𝔨_tr²) λ_M⁻¹ = υ₀⁻¹
+𝔨_tr² λ_M⁻¹ are positive and have the product 3𝔨_tr⁴ |T|⁻² λ_M⁻¹. So y₀ exceeds both limits, and y₀ = K_rec^r² is the
+larger root of the quadratic equation that this product states, which is the displayed value. The choice υ = 1 gives
+K_rec^r ≤ 𝔨_♯ K_rec.
+
+(b) Let u_Z, w_Z and X be as in the proof of [[lem:tl5-hfk-rec]] (b), and put x_T := |T|⁻¹ (u_T − w_T) and x_j :=
+Σ_(a<b) c^ab_j (u_(K_ab) − w_(K_ab)), j = 2, 3, 4, tensors of rank three. By that proof D̂²Ψ(A, 0) = x_T(F_A, ·, ·) and
+D̂²Ψ(A, j) = x_j(F_A, ·, ·) for every A; so X_T := |x_T|² is the sum of the |D̂²Ψ(A, 0)|², X_R := Σ_j |x_j|² is the sum
+of the |D̂²Ψ(A, j)|², X = X_T + X_R, and |𝒳_p^υ (u − w)|² = 𝔨_T(υ)² X_T + 𝔨_R(υ)² X_R. Let X₁ be as in the proof of
+[[lem:tl5-hfz-rec]], the sum of the |D̂²Ψ(1, B)|², B ≠ 1, and R and the identity for (1 + H^11) D̂²Ψ(1, 1) as there.
+That proof gives R ≤ (X₀ + 2X₁)^(1/2) + ‖𝒞_(·1)‖ |Ψ|, with X₀ + 2X₁ = X + X₁ ≤ 2X, and |Σ_((M,N)≠(1,1)) H^MN D̂²Ψ(M, N)|
+≤ 𝔥 R ≤ √2 𝔥 X^(1/2) + 𝔥 ‖𝒞_(·1)‖ |Ψ|; keeping ℓ₀ := |D̂²Ψ(0, 0) − Σ_j D̂²Ψ(j, j)| as it is, the identity gives
+
+    (1 − 𝔥) |D̂²Ψ(1, 1)| ≤ ℓ₀ + √2 𝔥 X^(1/2) + |𝔣| + (2‖𝓡̂‖ + 𝔥 ‖𝒞_(·1)‖) |Ψ|.
+
+As |D̂²Ψ| = (R² + |D̂²Ψ(1, 1)|²)^(1/2), Minkowski's inequality in the plane gives |D̂²Ψ| ≤ G^(1/2) + ‖𝒞_(·1)‖ |Ψ| + (1 −
+𝔥)⁻¹ (|𝔣| + (2‖𝓡̂‖ + 𝔥 ‖𝒞_(·1)‖) |Ψ|) = G^(1/2) + (1 − 𝔥)⁻¹ (|𝔣| + 𝔯_♯ |Ψ|), with G := X + X₁ + (1 − 𝔥)⁻² (ℓ₀ + √2 𝔥
+X^(1/2))², as R ≤ (X + X₁)^(1/2) + ‖𝒞_(·1)‖ |Ψ|. Put ξ₀ := |D̂²Ψ(0, 0)| and ξ₁ := (Σ_j |D̂²Ψ(j, j)|²)^(1/2). The entries
+(0, 0) and (1, 0) are among the (A, 0), and the entries (j, j) and (1, j) among the (A, j), so ξ₀² ≤ X_T, ξ₁² ≤ X_R and
+X₁ ≤ X_T − ξ₀² + X_R − ξ₁²; and ℓ₀ ≤ ξ₀ + √3 ξ₁, by the Cauchy–Schwarz inequality over j. So G ≤ 2X − ξ₀² − ξ₁² + (1 −
+𝔥)⁻² (ξ₀ + √3 ξ₁ + √2 𝔥 X^(1/2))². With X fixed, the right side is nondecreasing in ξ₀ and in ξ₁, its derivatives in
+them being at least −2ξ₀ + 2ξ₀ and −2ξ₁ + 6ξ₁, as (1 − 𝔥)⁻² ≥ 1; at ξ₀ = X_T^(1/2) and ξ₁ = X_R^(1/2) it gives G ≤ X +
+(1 − 𝔥)⁻² (X_T^(1/2) + √3 X_R^(1/2) + √2 𝔥 X^(1/2))². For 𝔥 > 0, 2√2 𝔥 X^(1/2) (X_T^(1/2) + √3 X_R^(1/2)) ≤ (𝔥/√2)
+(X_T^(1/2) + √3 X_R^(1/2))² + 2√2 𝔥 X, so that (X_T^(1/2) + √3 X_R^(1/2) + √2 𝔥 X^(1/2))² ≤ (1 + 𝔥/√2) (X_T^(1/2) + √3
+X_R^(1/2))² + 2𝔥(𝔥 + √2) X, which holds also for 𝔥 = 0; and (X_T^(1/2) + √3 X_R^(1/2))² ≤ (1 + 3υ) X_T + (3 + υ⁻¹) X_R,
+as 2√3 (X_T X_R)^(1/2) ≤ 3υ X_T + υ⁻¹ X_R. With X = X_T + X_R and 1 + 2𝔥(𝔥 + √2)/(1 − 𝔥)² = 𝔨_♯² − 4𝔨_tr² this gives G ≤
+𝔨_T(υ)² X_T + 𝔨_R(υ)² X_R = |𝒳_p^υ (u − w)|². As 𝒳_p^υ is linear, G^(1/2) ≤ |𝒳_p^υ u| + |𝒳_p^υ w| by Minkowski's
+inequality, and, as |w_Z| ≤ 𝔷_Z, (a) and Minkowski's inequality in the norm |·|_υ give |𝒳_p^υ w| ≤ |(𝔷_Z)_Z|_υ ≤
+3 |(|D̂Z|)_Z|_υ |D̂Ψ| + 2 |(|D̂²Z|)_Z|_υ |Ψ| = 𝔷₁^υ |D̂Ψ| + 𝔷₂^υ |Ψ|. This is [[eq:tl5-hfr-rec]]; for υ = 1 it is
+[[eq:tl5-hfk-rec]], by (a).
+
+(c) With υ = υ₀, the υ of the proof of (a) at which the infimum is attained, (a) gives |𝒳_p^υ₀ u| ≤ K_rec^r
+(Σ_Z |u_Z|²)^(1/2) and |𝒳_p^υ₀ w| ≤ K_rec^r (Σ_Z 𝔷_Z²)^(1/2), and the bound G^(1/2) ≤ |𝒳_p^υ₀ u| + |𝒳_p^υ₀ w| of (b)
+gives the claim. ∎
+
+**Lemma {#lem:tl5-hfr-face}** (The recovery at the points of the faces with the factor split.) In the setting of
+[[lem:tl5-hfp-words]], with the constants with index l of [[def:tl5-hfe-constants]], let K_rec^r be formed at each point
+of Q(a, b) as in [[lem:tl5-hfr-rec]] with 𝔥 = 𝔰₁^v, and put, for 0 ≤ j ≤ N − 1 and ν′ ∈ (0, 1],
+
+    k₁^(j,ν′,r) := K_rec^r (1 + ν′^(1/2) 𝔷′) + (1 − 𝔰₁^v)⁻¹ (ν′^(1/2) 𝔯_♯ + α_𝔄^(j,ν′)),   k₁^r := k₁^(N−1,μ,r),
+    k₁^(D,r) := K_rec^r.
+
+For a family 𝔚 of n distinct words of one length b ≤ N − 3 let 𝔩_D^r(𝔚) and 𝔩_J^r(𝔚) be 𝔩_D(𝔚) and 𝔩_J(𝔚) of
+[[def:tl5-hfp-constants]] with k₁^(D,r) and k₁^r in place of k₁^D and k₁^p, and C₁^r(𝔚) the constant C₁^l(𝔚) of
+[[eq:tl5-hfe-constants]] formed with 𝔩_D^r(𝔚) and 𝔩_J^r(𝔚) in place of 𝔩_D(𝔚) and 𝔩_J(𝔚); let C₁^r be the largest of the
+C₁^r({B}), |B| ≤ N − 3, and for N = 4 put C₁^(Γ,r) := C₁^r(Γ). Then:
+
+(a) the bounds [[eq:tl5-hfs-m2]], [[eq:tl5-hfq-m2]] and those of M_g^(j), in the lemmas that state them, hold with
+k₁^(D,r) 𝒟_g + (k₁^(j,μ,r) − k₁^(D,r) + 2𝔵^z) 𝒥_g in place of k₁^D 𝒟_g + (k₁^(j,μ,p) − k₁^D + 2𝔵^z) 𝒥_g, the form of
+[[lem:tl5-hfp-abs]] (b);
+
+(b) [[eq:tl5-hfp-words]] holds with 𝔩_D^r(𝔚) and 𝔩_J^r(𝔚) in place of 𝔩_D(𝔚) and 𝔩_J(𝔚);
+
+(c) the first-order step of the lemma in use gives its bound of D̂Ψ_B(p), |B| ≤ N − 3, and the bound
+[[eq:tl5-hfp-family]] for the families, in the forms that the proof of [[thm:tl5-hfe]] gives them, with C₁^r and C₁^r(𝔚)
+in place of C₁^l and C₁^l(𝔚), their parts with ϱ(p) and η₀ being unchanged;
+
+(d) k₁^(D,r) ≤ k₁^D, k₁^(j,ν′,r) ≤ k₁^(j,ν′,p), k₁^r − k₁^(D,r) ≤ k₁^p − k₁^D, C₁^r(𝔚) ≤ C₁^l(𝔚), C₁^r ≤ C₁^l and, for
+N = 4, C₁^(Γ,r) ≤ C₁^(Γ,l).
+
+*Proof.* (a) In the proof of [[lem:tl5-hfp-abs]] (b) the second derivatives are recovered at the points of Q(a, b)
+through [[eq:tl5-hfz-rec]] with 𝔥 = 𝔰₁^v, as |H| ≤ 𝔰 ≤ 𝔰₁^v there, and its factor 𝔨_♯ K_rec multiplies only
+(Σ_Z |D̂Ψ_(ZC)|²)^(1/2) and (Σ_Z 𝔷_Z²)^(1/2) ≤ 𝔷′ (|D̂Ψ_C|² + |Ψ_C|²)^(1/2). By [[lem:tl5-hfr-rec]] (c) the same bound
+holds with K_rec^r in place of 𝔨_♯ K_rec; so the leading term is at most k₁^(D,r) μ^(−(|C|+1)/2) 𝒟_g, the terms with 𝔷_Z
+at most K_rec^r 𝔷′ (|D̂Ψ_C|² + |Ψ_C|²)^(1/2), and the inductions of that proof close as there, with k₁^(D,r) and
+k₁^(j,μ,r) in place of k₁^D and k₁ in its identity for R, as k₁^(j,μ,r) ≥ k₁^(D,r).
+
+(b) In the proof of [[lem:tl5-hfp-words]], use (a) for the bound of the second derivatives of the words of length at
+most |C| at the points of the face, and [[lem:tl5-hfr-rec]] (c) in place of [[lem:tl5-hfz-rec]] at q. The leading term
+then contributes at most k₁^(D,r) 𝒟_g, the terms with 𝔷_Z and with 𝔯_♯ |Ψ_C| at most μ^(1/2) (k₁^(D,r) 𝔷′ + (1 − 𝔰₁^v)⁻¹
+𝔯_♯) 𝒥_g, the terms with 𝔄 as there, and 𝔬_J times the residual and the nonlinear part at most 𝔵^z (k₁^(D,r) 𝒟_g + (k₁^r
+− k₁^(D,r) + 2) 𝒥_g)/(1 − 𝔵^z) + 𝔬_J P_C; adding the parts as there gives the claim.
+
+(c) The proof of [[lem:tl5-hfp-c1]], in the form that the proof of [[thm:tl5-hfe]] gives it, uses [[eq:tl5-hfp-words]]
+only through its two bounds at each point of the face, and forms C₁^(U,l)(𝔚), C₁^(D,l)(𝔚) and C₁^(J,l)(𝔚) from 𝔩_D(𝔚)
+and 𝔩_J(𝔚) in the same way for all values of these functions; its parts with ϱ(p) and η₀ do not involve them. By (b) it
+gives [[eq:tl5-hfp-family]] with C₁^r(𝔚), and for n = 1 the bound of the step with C₁^r({B}) ≤ C₁^r.
+
+(d) By [[lem:tl5-hfr-rec]] (a), K_rec^r ≤ 𝔨_♯ K_rec at every point, which gives the first three inequalities. The
+functions 𝔩_D(𝔚) and 𝔩_J(𝔚) are nondecreasing in k₁^D and in k₁^p − k₁^D, with the nonnegative coefficients 1 +
+(43n)^(1/2) 𝔵^z/(1 − 𝔵^z), μ^(1/2) 𝔷′ and (43n)^(1/2) 𝔵^z/(1 − 𝔵^z); the integrands of C₁^(U,l)(𝔚), C₁^(D,l)(𝔚) and
+C₁^(J,l)(𝔚) are nondecreasing in 𝔩_D(𝔚) and 𝔩_J(𝔚); and the minimum of nondecreasing functions is nondecreasing. So
+C₁^r(𝔚) ≤ C₁^l(𝔚), which gives the last two inequalities. ∎
+
+**Lemma {#lem:tl5-hfr-fam}** (The seven fields and the seven words ZB through the map with its factor split.) Let N = 4
+or N ≥ 6, let B be a word with |B| ≤ N − 4, and let the setting be that of [[lem:tl5-hfk-fam]] for N = 4 and that of
+[[lem:tl5-hfn-fam]] for N ≥ 6, with the constants with index r of [[lem:tl5-hfr-face]] at the points of the face. Let
+υ > 0, let 𝒳_p^υ, |·|_υ, 𝔨_T(υ), 𝔨_R(υ) and K_♯^υ be as in [[lem:tl5-hfr-rec]], formed with the numbers |T(p)|, λ_M(p)
+and c^ab_j(p) of the point p and with 𝔥 = 𝔰₁^v, and put 𝔨_Γ^υ := (𝔨_T(υ)² |T(p)|⁻² + 6𝔨_R(υ)² λ_M(p)⁻¹)^(1/2). At each
+point of Σ₁(a, b) let 𝔞_𝔄^υ(ΓB) be the operator norm of the map that defines 𝔞_𝔄(ΓB) in [[def:tl5-hfp-constants]], its
+components of the pairs (J, TB) multiplied by 𝔨_T(υ) |T(p)|⁻¹ and those of the pairs (J, K_ab B) by 𝔨_R(υ)
+λ_M(p)^(−1/2). Let C₁^υ(ΓB) be K_♯^υ(p) times the constant C₁^r(ΓB)(p) formed with 43^(1/2) 𝔨_Γ^υ/K_♯^υ(p) in place of
+the count (43 · 7)^(1/2) of the family and with 𝔞_𝔄^υ(ΓB)/K_♯^υ(p) in place of 𝔞_𝔄(ΓB), in 𝔩_D^r(ΓB) and 𝔩_J^r(ΓB) at
+every point of the face. Then
+
+    |𝒳_p^υ (D̂Ψ_(ZB)(p))_(Z∈Γ)|
+        ≤ μ^(−(|B|+4)/2) C₁^υ(ΓB) ℰ_g(p)^(1/2) + 𝔨_Γ^υ (w C_(1,ϱ)^l ϱ(p) + E₀),                        {#eq:tl5-hfr-fam}
+
+with w and the part E₀ with η₀ as in [[lem:tl5-hfp-c1]] for 𝔚 = ΓB. Moreover, for υ = 1, 𝔨_Γ^υ = 𝔨_♯ 𝔨_Γ, and C₁^υ(ΓB)
+is at most 𝔨_♯ C₁^k(ΓB) of [[lem:tl5-hfn-fam]] for N ≥ 6 and at most 𝔨_♯ C₁^k of [[lem:tl5-hfk-fam]] for N = 4, where
+ΓB = Γ.
+
+*Proof.* For N = 4 the proof of [[lem:tl5-hfk-fam]], and for N ≥ 6 that of [[lem:tl5-hfn-fam]], applies with
+𝔨_T(υ) |T(p)|⁻¹ and 𝔨_R(υ) λ_M(p)^(−1/2) in place of the numbers |T(p)|⁻¹ and λ_M(p)^(−1/2) with which the field T and
+the rotations are weighted, and with [[lem:tl5-hfr-face]] (a) and (b) for the second derivatives at the points of the
+face. Those proofs use the two numbers only through the following, which holds for the new ones. The fields Ã₀ :=
+𝔨_T(υ) |T(p)|⁻¹ A_T and Ã_j := 𝔨_R(υ) Σ_(a<b) c^ab_j(p) A_(K_ab), j = 2, 3, 4, are combinations of the A_Z with constant
+coefficients, so Σ_i |Ã_i(p)|² = |𝒳_p^υ (A_Z(p))_Z|², and by [[lem:tl5-hf-fields]] (a) at p, applied to the tensors at
+each point, Σ_i |ℒ^J Ã_i|² ≤ |(|ℒ^J A_Z|)_Z|_υ² and Σ_i |D̂ℒ^J Ã_i|² ≤ |(|D̂ℒ^J A_Z|)_Z|_υ² at every point of the face
+and of S_a, for every word J. For a family y of numbers over the pairs and |y|_υ := (Σ_J |(y_(J,Z))_Z|_υ²)^(1/2), |y|_υ
+≤ K_♯^υ(p) (Σ_(J,Z) y_(J,Z)²)^(1/2) by [[lem:tl5-hfr-rec]] (a), which bounds the parts of the first kind; |y|_υ = 𝔨_Γ^υ
+(Σ_J u_J²)^(1/2) when y_(J,Z) = u_J for every Z, which gives the parts of the second kind; and the terms with 𝔄,
+multiplied by 𝔬_J and weighted, have the norm |·|_υ at most (1 − 𝔰₁^v)⁻¹ 𝔞_𝔄^υ(ΓB) 𝒥_g, by the definition of 𝔞_𝔄^υ(ΓB)
+and Σ_K μ^|K| (|D̂Ψ_K|² + |Ψ_K|²) ≤ 𝒥_g², which gives the parts of the third kind. In the bounds of the three kinds the
+second derivatives at the points of the face enter only through [[eq:tl5-hfp-words]] and the bounds of
+[[lem:tl5-hfp-abs]] (b), which hold with k₁^(D,r) and k₁^r in place of k₁^D and k₁^p by [[lem:tl5-hfr-face]] (a) and
+(b). So those proofs give [[eq:tl5-hfr-fam]], with K_♯^υ(p), 𝔨_Γ^υ and 𝔞_𝔄^υ(ΓB) in place of K_rec(p), 𝔨_Γ and 𝔞_𝔄^k(ΓB)
+(𝔞_𝔄^k for N = 4).
+
+For υ = 1 both weights are 𝔨_♯ times those of [[lem:tl5-hfk-rec]], by [[lem:tl5-hfr-rec]] (a): K_♯^υ = 𝔨_♯ K_rec(p),
+𝔨_Γ^υ = 𝔨_♯ 𝔨_Γ, and 𝔞_𝔄^υ(ΓB) = 𝔨_♯ 𝔞_𝔄^k(ΓB), as the operator norm is homogeneous. So the numbers 43^(1/2) 𝔨_Γ^υ/K_♯^υ
+and 𝔞_𝔄^υ(ΓB)/K_♯^υ are those with which C₁^k(ΓB) is formed, and C₁^υ(ΓB) is 𝔨_♯ times C₁^k(ΓB) formed with k₁^(D,r) and
+k₁^r in place of k₁^D and k₁^p. The functions in C₁^k(ΓB) are nondecreasing in k₁^D and in k₁^p − k₁^D, as in the proof
+of [[lem:tl5-hfr-face]] (d), the coefficient 43^(1/2) 𝔨_Γ/K_rec(p) taking the place of (43n)^(1/2); so C₁^υ(ΓB) ≤ 𝔨_♯
+C₁^k(ΓB) by [[lem:tl5-hfr-face]] (d). For N = 4 the same argument, with C₁^k and 𝔞_𝔄^k, gives C₁^υ(Γ) ≤ 𝔨_♯ C₁^k. ∎
+
+**Lemma {#lem:tl5-hfr-low}** (The step at low levels with the factor split.) Let N ≥ 6, let the setting be that of
+[[lem:tl5-hfn-low]], with the constants with index r of [[lem:tl5-hfr-face]] at the points of the face, let 0 ≤ m ≤ N −
+4 and υ ∈ [1/7, 7]. For a word B with |B| ≤ m put, at p, with 𝔷₁^υ and 𝔷₂^υ as in [[lem:tl5-hfr-rec]] and C₁^υ(ΓB) as in
+[[lem:tl5-hfr-fam]], formed with 𝔥 = 𝔰₁^v,
+
+    𝔨_rec^r(B) := C₁^υ(ΓB) + 𝔷₁^υ μ^(1/2) C₁^r({B}) + 𝔷₂^υ μ C_S^f + (1 − 𝔰₁^v)⁻¹ μ 𝔯_♯ C_S^f,
+    𝔐_r^(m) := max_(|B|≤m) 𝔨_rec^r(B) + (1 − 𝔰₁^v)⁻¹ α_𝔄^(m,μ) 𝔐_p^(m),                                {#eq:tl5-hfr-low}
+
+for B = ∅ with C_S^h in place of C_S^f, and with 𝔐_p^(m) in its form with index f formed with the C₁^r(𝔚_b) in place of
+the C₁^l(𝔚_b). Then the step on second derivatives at low levels of the lemma in use holds with 𝔐_r^(m) in place of
+k₁^(m,μ,p) 𝔐_p^(m) in its part with ℰ_g, its parts with ϱ and η₀ being as they are. For υ = 1, 𝔐_r^(m) ≤ 𝔐_n^(m).
+
+*Proof.* Let |B| ≤ m. As in the proof of [[lem:tl5-hfn-low]], the bound of D̂²Ψ_B(p) in the step is the recovery of Ψ_B
+at p with 𝔥 = 𝔰₁^v; use [[lem:tl5-hfr-rec]] (b) for it, with this υ, in place of [[lem:tl5-hfk-rec]] (b). Its linear
+part consists of |𝒳_p^υ (D̂Ψ_(ZB)(p))_Z|, of 𝔷₁^υ |D̂Ψ_B| + 𝔷₂^υ |Ψ_B| and (1 − 𝔰₁^v)⁻¹ 𝔯_♯ |Ψ_B|, and of the couplings,
+and the residual and the nonlinear part are bounded as there. With ē_ϱ, ē₀ and ν′ as in that proof, bound the four terms
+apart, with the weight μ^((|B|+4)/2), as there: the first by [[eq:tl5-hfr-fam]], which gives C₁^υ(ΓB) ℰ_g(p)^(1/2) plus
+parts with ϱ(p) and η₀(p) at most 𝔨_Γ^υ ē_ϱ and 𝔨_Γ^υ ē₀; μ^((|B|+4)/2) |D̂Ψ_B| by the first-order step with 𝔚 = {B},
+which by [[lem:tl5-hfr-face]] (c) gives μ^(1/2) C₁^r({B}) ℰ_g(p)^(1/2) with the parts with ϱ(p) and η₀(p) of that proof;
+μ^((|B|+4)/2) |Ψ_B| by [[lem:tl5-hff-zero]] as there; and the couplings through L_g, whose part with ℰ_g is at most
+𝔐_p^(m), so formed, times ℰ_g(p)^(1/2), by [[lem:tl5-hfp-low]] and [[lem:tl5-hfr-face]] (c), its parts with ϱ(p) and
+η₀(p) being as there. So the part with ℰ_g of the linear part is at most 𝔐_r^(m) ℰ_g(p)^(1/2), and its parts with ϱ(p)
+and η₀(p) are at most
+
+    (𝔨_Γ^υ + ν′^(1/2) 𝔷₁^υ + (1 − 𝔰₁^v)⁻¹ α_𝔄^(m,ν′) (2𝔐^(m))^(1/2)) ē_ϱ,
+    (𝔨_Γ^υ + ν′^(1/2) 𝔷₁^υ + ν′ 𝔷₂^υ + (1 − 𝔰₁^v)⁻¹ (ν′ 𝔯_♯ + α_𝔄^(m,ν′) (2𝔐^(m))^(1/2))) ē₀.
+
+These are at most the parts k₁^(m,ν′,p) (2𝔐^(m))^(1/2) ē_ϱ and k₁^(m,ν′,p) (2𝔐^(m))^(1/2) ē₀ of the step. Indeed
+(2𝔐^(m))^(1/2) ≥ 4 and ν′ ≤ ν′^(1/2) ≤ 1, as in that proof, so the coefficient k₁^(m,ν′,p) (2𝔐^(m))^(1/2) is at least
+4𝔨_♯ K_rec (1 + ν′^(1/2) 𝔷′) + 4(1 − 𝔰₁^v)⁻¹ ν′^(1/2) 𝔯_♯ + (1 − 𝔰₁^v)⁻¹ α_𝔄^(m,ν′) (2𝔐^(m))^(1/2); 𝔨_Γ^υ ≤ (𝔨_T(υ)² +
+6𝔨_R(υ)²)^(1/2) K_rec; and, with 𝔷₁′, 𝔷₂′ and 𝔷′ as in [[def:tl5-hfp-constants]], 𝔷₁^υ + 𝔷₂^υ ≤ max(𝔨_T(υ), 𝔨_R(υ))
+K_rec (𝔷₁′ + 𝔷₂′) ≤ √2 max(𝔨_T(υ), 𝔨_R(υ)) K_rec 𝔷′. So it suffices that 𝔨_T(υ)² + 6𝔨_R(υ)² ≤ 16𝔨_♯² and max(𝔨_T(υ),
+𝔨_R(υ))² ≤ 8𝔨_♯², which give 𝔨_Γ^υ ≤ 4𝔨_♯ K_rec and 𝔷₁^υ + 𝔷₂^υ ≤ 4𝔨_♯ K_rec 𝔷′. As 𝔨_♯² > 4𝔨_tr² by the proof of
+[[lem:tl5-hfr-rec]] (a), 𝔨_T(υ)² + 6𝔨_R(υ)² = 7𝔨_♯² + (3υ + 6υ⁻¹ − 9) 𝔨_tr² ≤ 7𝔨_♯² + 36𝔨_tr² < 16𝔨_♯², since 3υ + 6υ⁻¹
+≤ 45 on [1/7, 7]; and 𝔨_R(υ)² ≤ 𝔨_♯² + 6𝔨_tr² and 𝔨_T(υ)² ≤ 𝔨_♯² + 18𝔨_tr², both at most 8𝔨_♯², for υ ≥ 1/7 and υ ≤ 7.
+In [[lem:tl5-hft-small]] (a), where the step bounds |D̂²Ψ_B(p)| without the weight, the same bounds, not multiplied by
+μ^((|B|+4)/2), give the part with ℰ_g with the factor μ^(−(|B|+4)/2) and the parts with ϱ(p) and η₀(p) with ν′ = 1. As
+𝔰_g^(m) is the largest of its quantities, and 𝔐_r^(m) bounds the part with ℰ_g for every B with |B| ≤ m, this gives the
+claim.
+
+For υ = 1, [[lem:tl5-hfr-rec]] (a) gives 𝔷₁^υ = 𝔨_♯ 𝔷₁^k and 𝔷₂^υ = 𝔨_♯ 𝔷₂^k, [[lem:tl5-hfr-fam]] gives C₁^υ(ΓB) ≤ 𝔨_♯
+C₁^k(ΓB), and [[lem:tl5-hfr-face]] (d) gives C₁^r({B}) ≤ C₁^l({B}) and C₁^r(𝔚_b) ≤ C₁^l(𝔚_b); so 𝔨_rec^r(B) ≤ 𝔨_rec^n(B)
+for every B, the 𝔐_p^(m) of [[eq:tl5-hfr-low]] is at most that of [[eq:tl5-hfn-low]], and 𝔐_r^(m) ≤ 𝔐_n^(m). ∎
+
+**Definition {#def:tl5-hfr-constants}** (The constants with index r.) Let υ be a continuous function on D̄ with values
+in (0, ∞) for N = 4 and in [1/7, 7] for N ≥ 6. At each point p let 𝔷₁^υ, 𝔷₂^υ, 𝔨_Γ^υ and C₁^υ(ΓB) be as in
+[[lem:tl5-hfr-rec]] and [[lem:tl5-hfr-fam]], formed with υ = υ(p) and 𝔥 = 𝔰₁^v, and let C₁^r(𝔚) and C₁^r be as in
+[[lem:tl5-hfr-face]].
+
+For N = 4 let the setting be that of [[def:tl5-hfk-constants]], with C_S^h, C_(0,0)^h and C_(1,0)^p as there, let C₁^υ
+be C₁^υ(Γ), the case B = ∅, and put
+
+    𝔨_rec^r := C₁^υ + 𝔷₁^υ μ^(1/2) C₁^r + 𝔷₂^υ μ C_S^h + (1 − 𝔰₁^v)⁻¹ μ 𝔯_♯ C_S^h,
+    𝔨_rec^(ϱ,r) := (𝔨_Γ^υ + 𝔷₁^υ μ^(1/2)) C_(1,ϱ)^l,
+    𝔨_rec^(0,r) := (𝔨_Γ^υ + 𝔷₁^υ μ^(1/2)) C_(1,0)^p + 𝔷₂^υ μ C_(0,0)^h
+                   + (1 − 𝔰₁^v)⁻¹ μ 𝔯_♯ C_(0,0)^h.                                                    {#eq:tl5-hfr-krec}
+
+The constants with index r are the constants with index k formed with 𝔨_rec^r, 𝔨_rec^(ϱ,r) and 𝔨_rec^(0,r) in place of
+𝔨_rec^k, 𝔨_rec^(ϱ,k) and 𝔨_rec^(0,k), in C_P^v, C_(P,ϱ)^v and C_(P,0)^v, and with C₁^r(𝔚) and C₁^r in place of C₁^l(𝔚)
+and C₁^l wherever these enter otherwise, and in every constant formed from these, among them 𝔎, 𝔎^D, S_F, 𝔯 and 𝔰_*; let
+S_F^r, S_M^r, ε_M^r and 𝔯^r be S_F^k, S_M^k, ε_M^k and 𝔯^k formed with them, and ε^r := ε^k.
+
+For N ≥ 6 let the setting be that of [[def:tl5-hfn-constants]], with either route of [[eq:tl5-hff-routes]], and let
+𝔐_r^(m), 0 ≤ m ≤ N − 4, be as in [[eq:tl5-hfr-low]] at each point p. The constants with index r are the constants with
+index n formed with 𝔐_r^(m) in place of 𝔐_n^(m), 0 ≤ m ≤ N − 4, in C_(∞,μ)^(m), and with C₁^r(𝔚) and C₁^r in place of
+C₁^l(𝔚) and C₁^l wherever these enter otherwise, and in every constant formed from these, among them C_P^♮, 𝔎, 𝔎^D, S_F
+and 𝔰_*; let S_F^r and 𝔯^r be S_F^n and 𝔯^n formed with them, ε^r := ε^n and S_M^r = ε_M^r := 0.
+
+In both cases put
+
+    η_r := 1 − max(ϑ₁, ϑ₂) − 𝔯^r,      A_r := η_r^(−1/2) δ_w + η_r⁻¹ (ε^r + ε_M^r),      B_r := η_r⁻¹ (S_F^r + S_M^r).
+
+For a number 𝔜 ≥ 0 let 𝔰_*^r[𝔜] be 𝔰_*^k[𝔜] for N = 4 and 𝔰_*^n[𝔜] for N ≥ 6, formed with the constants with index r,
+and, when 4A_r B_r < 1, put
+
+    Y_r := 2A_r/(1 + (1 − 4A_r B_r)^(1/2)),      𝔰_*^r := 𝔰_*^r[Y_r].                            {#eq:tl5-hfr-constants}
+
+**Theorem {#thm:tl5-hfr4}** (Level four, with the factor of the recovery split.) Let N = 4. In the setting of
+[[thm:tl5-hfk]], with route (𝔰), a continuous function υ > 0 on D̄ and the constants with index r of
+[[def:tl5-hfr-constants]], suppose: (a) η₀ < 𝔰₁^v; (b) the rates (1 − ϑ₁) a_o, (1 − ϑ₂) a_i are admissible for (𝔅_N,
+E_o^N, E_i^N); (c) η_r > 0, the closing condition
+
+    4 A_r B_r = 4 η_r^(−3/2) (δ_w + η_r^(−1/2) (ε^r + ε_M^r)) (S_F^r + S_M^r) < 1,                {#eq:tl5-hfr-closing4}
+
+and 𝔰_*^r < 𝔰₁^v. Then there is a solution g of the reduced problem on D^κ with Y_σ(g) ≤ Y_r for every σ ∈ [1/2, v*],
+and the other conclusions of [[thm:tl5-hf4]] hold with 𝔰_*^r in place of 𝔰_*. For υ ≡ 1 each constant with index r is at
+most the one with index k it replaces, ε^r = ε^k, η_r ≥ η_k, A_r ≤ A_k, B_r ≤ B_k, Y_r ≤ Y_k and 𝔰_*^r ≤ 𝔰_*^k; so the
+hypotheses of [[thm:tl5-hfk]] imply these with υ ≡ 1.
+
+*Proof.* The proof of [[thm:tl5-hfk]] applies with the constants with index r, ε^r, 𝔯^r, η_r, A_r, B_r, Y_r, 𝔰_*^r[𝔜]
+and [[eq:tl5-hfr-closing4]] in place of those with index k, with two changes.
+
+*The first-order step.* By [[lem:tl5-hfr-face]] (c) it gives its bounds of D̂Ψ_B(p) and of the families with C₁^r and
+C₁^r(𝔚) in place of C₁^l and C₁^l(𝔚), with the same parts with ϱ(p) and η₀(p). The bounds at a point and on the faces
+that are formed from it are formed in the same way for all values of these constants, as in the proof of
+[[thm:tl5-hfe]]; so they hold with the constants with index r.
+
+*The bound of 𝔰_P at a point.* It holds with 𝔨_rec^r, 𝔨_rec^(ϱ,r) and 𝔨_rec^(0,r) in place of 𝔨_rec^k, 𝔨_rec^(ϱ,k) and
+𝔨_rec^(0,k). Let p be a point at which it is formed. As in the proof of [[thm:tl5-hfk]], |H(p)| ≤ 𝔰₁^v, so
+[[lem:tl5-hfr-rec]] (b) with 𝔥 = 𝔰₁^v and υ = υ(p) applies to h at p; use it in place of [[lem:tl5-hfk-rec]] (b). The
+leading term of the recovery is then |𝒳_p^υ (D̂Ψ_Z(p))_Z| + 𝔷₁^υ |D̂h| + 𝔷₂^υ |h|, where that proof has 𝔨_♯ (|𝒳_p
+(D̂Ψ_Z(p))_Z| + 𝔷₁^k |D̂h| + 𝔷₂^k |h|). Multiply by μ². By [[lem:tl5-hfr-fam]] with B = ∅, μ² |𝒳_p^υ (D̂Ψ_Z(p))_Z| is at
+most C₁^υ ℰ_g(p)^(1/2) + 𝔨_Γ^υ (C_(1,ϱ)^l ϱ(p) + C_(1,0)^p η₀(p)), with the weights of the step, where that proof has
+𝔨_♯ times C₁^k ℰ_g(p)^(1/2) + 𝔨_Γ (C_(1,ϱ)^l ϱ(p) + C_(1,0)^p η₀(p)). The jets μ^(3/2) |D̂h| and μ |h| are bounded as
+there, the first with C₁^r in place of C₁^l, by the first change; and the residual and the nonlinear terms are as there.
+Collecting the parts with ℰ_g(p)^(1/2), ϱ(p) and η₀(p) gives 𝔨_rec^r, 𝔨_rec^(ϱ,r) and 𝔨_rec^(0,r) where that proof gives
+the 𝔨_rec^(·,k), and the rest of it holds as written.
+
+For the last claim let υ ≡ 1. By [[lem:tl5-hfr-rec]] (a), [[lem:tl5-hfr-fam]] and [[lem:tl5-hfr-face]] (d), 𝔷₁^υ = 𝔨_♯
+𝔷₁^k, 𝔷₂^υ = 𝔨_♯ 𝔷₂^k, 𝔨_Γ^υ = 𝔨_♯ 𝔨_Γ, C₁^υ ≤ 𝔨_♯ C₁^k, C₁^r ≤ C₁^l and C₁^r(𝔚) ≤ C₁^l(𝔚); so 𝔨_rec^(ϱ,r) =
+𝔨_rec^(ϱ,k), 𝔨_rec^(0,r) = 𝔨_rec^(0,k) and 𝔨_rec^r ≤ 𝔨_rec^k, term by term. Every constant with index k is nondecreasing
+in these numbers, through maxima, sums, products and suprema with nonnegative coefficients; so each constant with index
+r is at most the one it replaces, and ε^r = ε^k. Then η_r ≥ η_k, A_r ≤ A_k, B_r ≤ B_k and 4A_r B_r ≤ 4A_k B_k, as in the
+proof of [[thm:tl5-hfk]]; the smaller root 2A/(1 + (1 − 4AB)^(1/2)) is nondecreasing in A and in B, so Y_r ≤ Y_k, and
+𝔰_*^r ≤ 𝔰_*^r[Y_k] ≤ 𝔰_*^k[Y_k] = 𝔰_*^k, as 𝔰_*^r[𝔜] is nondecreasing in 𝔜 and in the constants. ∎
+
+**Theorem {#thm:tl5-hfr}** (The levels N ≥ 6, with the factor of the recovery split.) Let N ≥ 6. In the setting of
+[[thm:tl5-hfn]], with either route of [[eq:tl5-hff-routes]], a continuous function υ on D̄ with values in [1/7, 7] and
+the constants with index r of [[def:tl5-hfr-constants]], suppose: (a) η₀ < 𝔰₁^v; (b) the rates (1 − ϑ₁) a_o, (1 − ϑ₂)
+a_i are admissible for (𝔅_N, E_o^N, E_i^N); (c) η_r > 0, the closing condition
+
+    4 A_r B_r = 4 η_r^(−3/2) (δ_w + η_r^(−1/2) ε^r) S_F^r < 1,                                     {#eq:tl5-hfr-closing}
+
+and 𝔰_*^r < 𝔰₁^v. Then there is a solution g of the reduced problem on D^κ with Y_σ(g) ≤ Y_r for every σ ∈ [1/2, v*],
+and the other conclusions of [[thm:tl5-hf]] hold with 𝔰_*^r in place of 𝔰_*. For υ ≡ 1 each constant with index r is at
+most the one with index n it replaces, ε^r = ε^n, η_r ≥ η_n, A_r ≤ A_n, B_r ≤ B_n, Y_r ≤ Y_n and 𝔰_*^r ≤ 𝔰_*^n; so the
+hypotheses of [[thm:tl5-hfn]] imply these with υ ≡ 1.
+
+*Proof.* The proof of [[thm:tl5-hfn]] with the chosen route applies with the constants with index r, ε^r, 𝔯^r, η_r, A_r,
+B_r, Y_r, 𝔰_*^r[𝔜] and [[eq:tl5-hfr-closing]] in place of those with index n, S_M and ε_M being 0 at N ≥ 6, with two
+changes. First, the first-order step gives its bounds with C₁^r and C₁^r(𝔚), by [[lem:tl5-hfr-face]] (c), and the bounds
+formed from it hold with the constants with index r, as in the proof of [[thm:tl5-hfr4]]. Second, at each point p at
+which a bound of 𝔰_g^(m), 0 ≤ m ≤ N − 4, or of 𝔰 is formed, 𝔰 ≤ 𝔰₁^v on Q(a, b), as in the proof of [[thm:tl5-hfn]], so
+[[lem:tl5-hfr-low]] applies at p with υ = υ(p): the step on second derivatives at low levels holds with 𝔐_r^(m) in place
+of k₁^(m,μ,p) 𝔐_p^(m) in its part with ℰ_g, and with its parts with ϱ(p) and η₀(p) as they are, which is the form that
+[[lem:tl5-hfn-low]] gives it with 𝔐_r^(m) in place of 𝔐_n^(m). The proof of [[thm:tl5-hfn]] uses 𝔐_n^(m) only through
+this step, in the bounds at a point of 𝔰_g^(m) and of 𝔰, which are formed in the same way for all values of their
+constants; so it holds with the constants with index r.
+
+For the last claim let υ ≡ 1. By [[lem:tl5-hfr-low]] and [[lem:tl5-hfr-face]] (d), 𝔐_r^(m) ≤ 𝔐_n^(m), C₁^r(𝔚) ≤ C₁^l(𝔚)
+and C₁^r ≤ C₁^l, and every constant with index n is nondecreasing in these numbers, through maxima, sums, products and
+suprema with nonnegative coefficients; so each constant with index r is at most the one it replaces, and ε^r = ε^n. The
+other inequalities follow as in the proof of [[thm:tl5-hfr4]], with the index n in place of the index k. ∎
+
+**Remark {#rem:tl5-hfr-what}** (What changes.) In the proof of [[lem:tl5-hf-recovery]] the components D̂²Ψ(A, B) with B
+≠ 1 are the image of the family of the D̂ℒ_ZΨ − 𝔷_(Z,·): those of the column of E₀ through the field T, with the
+factor |T|⁻¹, and those of the columns of the f_j through the rotations, with the coefficients c^ab_j. The column of E₁
+is recovered from the row of E₁ through the commutator, and the entry (1, 1) through the trace, from the four diagonal
+entries D̂²Ψ(0, 0) and D̂²Ψ(j, j). [[lem:tl5-hfz-rec]] bounds the sum of their norms by 2X₀^(1/2), X₀ ≤ X, a bound that
+treats the four entries alike; but one of them lies in the column of E₀ and three in those of the f_j, so the sum is at
+most X_T^(1/2) + √3 X_R^(1/2), X_T and X_R being the parts of X through T and through the rotations. In the bound of
+[[lem:tl5-hfr-rec]] the factor 𝔨_♯ then splits into 𝔨_T(υ) on the part X_T and 𝔨_R(υ) on the part X_R, one υ serving
+both; at 𝔥 = 0, 𝔨_T(υ)² = 2 + 3υ, 𝔨_R(υ)² = 4 + υ⁻¹ and 𝔨_♯² = 5. On a family bounded only in the Euclidean norm the
+least of the factors K_♯^υ is K_rec^r; at 𝔥 = 0, K_rec^r² = |T|⁻² + 2λ_M⁻¹ + (|T|⁻⁴ − |T|⁻² λ_M⁻¹ + 4λ_M⁻²)^(1/2), which
+is 5K_rec² at |T|⁻¹ = λ_M^(−1/2). Where |T|⁻¹ ≥ λ_M^(−1/2) it lies between 2|T|⁻² and 5|T|⁻², and tends to 2|T|⁻² as
+λ_M^(−1/2) |T| tends to 0; where λ_M^(−1/2) ≥ |T|⁻¹ it lies between 4λ_M⁻¹ and 5λ_M⁻¹. These follow from (|T|⁻² −
+2λ_M⁻¹)² ≤ |T|⁻⁴ − |T|⁻² λ_M⁻¹ + 4λ_M⁻², which holds always, and from |T|⁻⁴ − |T|⁻² λ_M⁻¹ + 4λ_M⁻² ≤ (4|T|⁻² − 2λ_M⁻¹)²
+in the first case and ≤ (3λ_M⁻¹ − |T|⁻²)² in the second. At the points of the faces the recovery acts on such families:
+its leading term runs over the words Z′C, which begin with every field, and its terms 𝔷_Z over all seven fields. So
+K_rec^r takes the place of 𝔨_♯ K_rec in k₁^D, in k₁^p and in the bounds of the second derivatives that the first-order
+step uses, and every first-order constant C₁^r(𝔚), the constant C₁^r of one word among them, is at most C₁^l(𝔚).
+[[rem:tl5-hfk-what]] left this recovery as it was, as there the map 𝒳_p would give its leading term only as a term of
+the first kind; K_rec^r sharpens it without weights. At p the leading term is the image under 𝒳_p of the family of the
+seven fields, or of the seven words ZB, and the Sobolev inequality of the face bounds it through combinations with
+constant coefficients, which take the weights 𝔨_T(υ) |T(p)|⁻¹ and 𝔨_R(υ) λ_M(p)^(−1/2) as they take |T(p)|⁻¹ and
+λ_M(p)^(−1/2). In the bound that results the terms of the first kind take K_♯^υ ≥ K_rec^r, those of the second kind
+𝔨_Γ^υ and the couplings 𝔞_𝔄^υ; the three kinds are parts of one bound of the image, not parts of the family, so one υ
+serves all three. The parts with ϱ and η₀ of the leading term take 𝔨_Γ^υ at level four; at the levels N ≥ 6 the new ones
+are at most those of the step for υ ∈ [1/7, 7], and those of the step are kept. For υ ≡ 1 the constants with index r at
+p are those of [[sec:tl5-hfk]] and [[sec:tl5-hfn]], with the first-order constants of the face formed with K_rec^r. The
+counts of the products, the Sobolev and leaf constants, the zeroth-order constants C_S^f and C_S^h, the parts with ϱ and
+η₀ of the first-order constants, the constants k₁^(j,·,p) wherever they enter other than through the first-order
+constants, among them the products and the parts with ϱ and η₀ of the bounds at a point, the weights 𝔲₀, 𝔲₁, 𝔲_M, 𝔶₀, 𝔶₁
+and 𝔶₀^h, the routes, the thresholds 𝔰₀ and 𝔰₁^v and the rates are unchanged. As for [[thm:tl5-hf]] and [[thm:tl5-hf4]],
+the hypotheses of [[thm:tl5-hfr4]] and [[thm:tl5-hfr]] are established in this paper for no background at 10 l5.
+[[sec:tl5-hfa]] bounds the transport by the product and splits the face densities ([[thm:tl5-hfa4]], [[thm:tl5-hfa]]).
+
+### The transport along the curves through the product, and the two parts of the face densities {#sec:tl5-hfa}
+
+This section makes two changes, each at level four and at the levels N ≥ 6, in the Sobolev inequalities of the faces
+through which the steps of zeroth and first order bound Ψ_B(p) and D̂Ψ_B(p). First, along a curve γ_ω the derivative
+2⟨B, ℒ_(∂_γ)B⟩₀ of |B|₀² is bounded in [[lem:tl5-hfe-face]] by 𝔲 |B|₀² + 𝔲⁻¹ |ℒ_(∂_γ)B|₀², and |ℒ_(∂_γ)B|² then by
+2|∂_γ|² |D̂B|² + 2r² |D̂∂_γ|² |B|². We bound it by 2|B|₀ |ℒ_(∂_γ)B|₀ and use |ℒ_(∂_γ)B| ≤ |∂_γ| |D̂B| + r |D̂∂_γ| |B|
+before the weight, which then acts only on the product of |B| and |∂_γ| |D̂B|; this gives (𝔲 + 2r |D̂∂_γ|) |B|² +
+𝔲⁻¹ |∂_γ|² |D̂B|² ([[lem:tl5-hfa-face]] (a); for symmetric 2-tensors (b) has (𝔲 + 4|D̂∂_γ|) |B|² + 𝔲⁻¹ |D̂_(∂_γ)B|²).
+Each is at most the old form with the weight 2𝔲, and the factor 2 of the term with D̂B, which carries the second
+derivatives and the recovery, becomes 1. Second, the density e_o + κ′ e_i of the face energy is the sum of a part with
+the first derivatives and the part 2Ω̂² (z̲ + κ′ z) |Ψ|² ([[lem:tl5-hf-densities]]), and the bounds of |D̂Ψ|² by 𝔨₂′
+(e_o + κ′ e_i), of |D̂_(∂_γ)Ψ|² by 𝔨₁ (e_o + κ′ e_i) and of |Ψ|² by (e_o + κ′ e_i)/(2Ω̂² z̲) use only the first part or
+only the second; so a combination of the terms of the two kinds of one word is bounded by the larger of their
+coefficients, not by their sum ([[lem:tl5-hfa-face]] (c)). In particular |Ψ|² + |D̂Ψ|² ≤ 𝔨₂^a (e_o + κ′ e_i) with 𝔨₂^a
+:= max(1/(2Ω̂² z̲), 𝔨₂′), where [[lem:tl5-hf-linfty]] has 𝔨₂ = 1/(2Ω̂² z̲) + 𝔨₂′. In the first-order constant the terms
+through 𝒟_g then take 𝔨₂′ and the others 𝔨₂^a, in one integrand at each point of the face, whose constant is at most
+both C₁^(U,l) and C₁^(D,l) + C₁^(J,l) formed with twice the weight ([[lem:tl5-hfa-c1]]); in the zeroth-order steps each
+word takes the larger of the coefficients of its two parts, in either way of bounding them ([[lem:tl5-hfa-zero]]). The
+changes enter every first-order constant, among them C₁^υ(ΓB) and the constant of one word, the part with ϱ of the
+first-order step and the zeroth-order constants C_S^l, C_S^f and C_S^h, so 𝔨_rec^r at level four, 𝔐_r^(m) at the levels
+N ≥ 6 and C_P⁰ at both, and through them both 𝔰_* and the closing condition ([[def:tl5-hfa-constants]],
+[[thm:tl5-hfa4]], [[thm:tl5-hfa]]). The closing conditions are [[eq:tl5-hfa-closing4]] and [[eq:tl5-hfa-closing]]; with
+the weights 𝔲₀ and 𝔲₁ half those of [[sec:tl5-hfr]] every new constant is at most the one it replaces, and the earlier
+closing conditions remain valid. The notation is that of [[sec:tl5-hfr]].
+
+**Lemma {#lem:tl5-hfa-face}** (The transport along the curves through the product, and the two parts of the densities.)
+Let 𝔲 be a positive continuous function on D̄, and let p, a, b, S_a, the curves γ_ω, ∂_γ, h₀, 𝔳₀, 𝔴₀, the weights 𝔶 and
+C_(E,0)(𝔶) be as in [[lem:tl5-hfe-face]].
+
+(a) For every tensor field A of rank r on Q(a, b) of the regularity of [[lem:tl5-hf-sobolev]], [[eq:tl5-hfe-face]] holds
+with (𝔲 + 2r |D̂∂_γ|) |ℒ^J A|² + 𝔲⁻¹ |∂_γ|² |D̂ℒ^J A|² in place of (𝔲 + 2r² 𝔲⁻¹ |D̂∂_γ|²) |ℒ^J A|² + 2𝔲⁻¹ |∂_γ|² |D̂ℒ^J
+A|².
+
+(b) For every symmetric 2-tensor field A as in [[lem:tl5-hf-sobolev]], the sums being over the words J of length at most
+two in the six rotations,
+
+    |A(p)|² ≤ C_(E,0)(𝔶)² 𝔴₀(p)⁴ (Σ_(|J|≤2) 𝔶_(|J|) ∫_(Σ₁(a,b)) 𝔳₀⁴ R⁻³ ((𝔲 + 4|D̂∂_γ|) |ℒ^J A|²
+              + 𝔲⁻¹ |D̂_(∂_γ) ℒ^J A|²) dμ dτ₂/(1 − κκ′)
+              + sup_(S_a) 𝔳₀⁴ Σ_(|J|≤2) 𝔶_(|J|) ∫_(S_a) |ℒ^J A|² dω).                                 {#eq:tl5-hfa-face}
+
+(c) Let 𝔨₀ := 1/(2Ω̂² z̲) and 𝔨₂^a := max(𝔨₀, 𝔨₂′), with 𝔨₂′ as in [[def:tl5-hfp-constants]] and 𝔨₁ as in
+[[lem:tl5-hf-sobolev]]. For every C¹ symmetric 2-tensor field Ψ and all numbers α, β, β′ ≥ 0, at every point,
+
+    α |Ψ|² + β |D̂Ψ|² + β′ |D̂_(∂_γ)Ψ|² ≤ max(α 𝔨₀, β 𝔨₂′ + β′ 𝔨₁) (e_o[Ψ] + κ′ e_i[Ψ]);
+
+in particular |Ψ|² + |D̂Ψ|² ≤ 𝔨₂^a (e_o[Ψ] + κ′ e_i[Ψ]), and 𝔨₂′ ≤ 𝔨₂^a ≤ 𝔨₂.
+
+*Proof.* (a) In the proof of [[lem:tl5-hfe-face]] (a), with B := ℒ^J A, the function g_J satisfies g_J(v_p) = g_J(1/2) +
+∫ (d/dv) |B|₀² dω dv over S³ and the curves from v = 1/2 to v_p, and (d/dv) |B|₀² = 2⟨B, ℒ_(∂_γ)B⟩₀ along each curve. By
+the Cauchy–Schwarz inequality for h₀ and |·|₀ ≤ 𝔳₀^r |·|, this is at most 2𝔳₀^(2r) |B| |ℒ_(∂_γ)B|, and |ℒ_(∂_γ)B|
+≤ |∂_γ| |D̂B| + r |D̂∂_γ| |B| as there. With 2|∂_γ| |B| |D̂B| ≤ 𝔲 |B|² + 𝔲⁻¹ |∂_γ|² |D̂B|², by 2xy ≤ 𝔲x² + 𝔲⁻¹y², it is
+at most 𝔳₀^(2r) ((𝔲 + 2r |D̂∂_γ|) |B|² + 𝔲⁻¹ |∂_γ|² |D̂B|²) at each point. Integrating over ω and v with dω dv = R⁻³ dμ
+dτ₂/(1 − κκ′), and bounding |A(p)|² and g_J(1/2) as in that proof, gives the claim.
+
+(b) Let B := ℒ^J A. As in (a), |A(p)|² ≤ 𝔴₀(p)⁴ C_(E,0)(𝔶)² Σ_J 𝔶_(|J|) g_J(v_p) and (d/dv) |B|₀² ≤ 2𝔳₀⁴ |B| |ℒ_(∂_γ)B|.
+As ℒ_(∂_γ)B = D̂_(∂_γ)B + B(D̂∂_γ ·, ·) + B(·, D̂∂_γ ·), |ℒ_(∂_γ)B| ≤ |D̂_(∂_γ)B| + 2|D̂∂_γ| |B|, so (d/dv) |B|₀² ≤ 𝔳₀⁴
+((𝔲 + 4|D̂∂_γ|) |B|² + 𝔲⁻¹ |D̂_(∂_γ)B|²); integrating as in (a), with g_J(1/2) ≤ sup_(S_a) 𝔳₀⁴ ∫_(S_a) |ℒ^J A|² dω
+as |·|₀ ≤ 𝔳₀² |·|, and adding over J with the weights gives [[eq:tl5-hfa-face]].
+
+(c) By [[lem:tl5-hf-densities]], e_o[Ψ] + κ′ e_i[Ψ] is the sum of P₁ := c Ω̂² |w₊|² + κ′ Ω̂² |w₋|² + (c + κ′)
+Ω̂² |∇̸Ψ|², with w_± and ∇̸Ψ as in [[def:tl5-hf-current]], and P₀ := 2Ω̂² (z̲ + κ′ z) |Ψ|², both nonnegative. By
+[[eq:tl5-hf-coercive]], |D̂Ψ|² = (|w₊|² + |w₋|²)/2 + |∇̸Ψ|², and 2Ω̂² 𝔨₂′ = max(1/c, 1/κ′) is at least 1/c, 1/κ′ and
+2/(c + κ′); so |D̂Ψ|² ≤ 𝔨₂′ P₁. In the proof of [[lem:tl5-hf-sobolev]], |D̂_(∂_γ)Ψ|² ≤ 3(c Ω̂² |w₊|² + κ′²
+(Ω̂²/c) |w₋|² + κ′² b̂² e^(2ζ) |∇̸Ψ|²), and 𝔨₁ is at least 3, 3κ′/c and 3κ′² b̂² e^(2ζ)/((c + κ′) Ω̂²); so |D̂_(∂_γ)Ψ|²
+≤ 𝔨₁ P₁. As z > 0 and κ′ > 0, |Ψ|² ≤ 𝔨₀ P₀. So the left side is at most (β 𝔨₂′ + β′ 𝔨₁) P₁ + α 𝔨₀ P₀, which is at most
+the right side. With α = β = 1 and β′ = 0 this gives the bound with 𝔨₂^a, and 𝔨₂^a ≤ 𝔨₀ + 𝔨₂′ = 𝔨₂. ∎
+
+**Lemma {#lem:tl5-hfa-c1}** (The first-order step through the product and the two parts of the densities.) In the
+setting of [[lem:tl5-hfp-words]], with the constants with index r of [[lem:tl5-hfr-face]] at the points of the face, let
+𝔲₁ be a positive continuous function on D̄, put 𝔲₁^a := 𝔲₁ + 6|D̂∂_γ|, let 𝔨₂^a be as in [[lem:tl5-hfa-face]] (c), and
+for continuous functions 𝔩_D, 𝔩_J ≥ 0 on Σ₁(a, b) put 𝔩_J′ := 𝔩_J + (2ϖ′)^(1/2) and, with the suprema over Σ₁(a, b),
+
+    C₁^a[𝔩_D, 𝔩_J](p)² := C_(E,0)(𝔶)² 𝔴₀(p)⁶ sup 𝔳₀⁶ R⁻³ (𝔲₁^a (μ^(1/2) 𝔨₂′^(1/2) + ϖ′^(1/2) (𝔨₂^a)^(1/2))²
+                           + 𝔲₁⁻¹ |∂_γ|² (𝔩_D 𝔨₂′^(1/2) + 𝔩_J′ (𝔨₂^a)^(1/2))²),
+    C_(1,ϱ)^a(p)² := 43 C_(E,0)(𝔶)² 𝔗(𝔶)² 𝔴₀(p)⁶ sup (𝔳₀⁶ R⁻³ 𝔲₁⁻¹ |∂_γ|² (k₂^z)²/(1 − 𝔵^z)²)
+                     · ∫_(Σ₁(a,b)) dμ dτ₂/(1 − κκ′),                                                    {#eq:tl5-hfa-c1}
+
+with 𝔗(𝔶) that of the lemma in use. For a family 𝔚 of n distinct words of one length b ≤ N − 3 let C₁^a(𝔚) :=
+C₁^a[𝔩_D^r(𝔚), 𝔩_J^r(𝔚)], let C₁^a be the largest of the C₁^a({B}), |B| ≤ N − 3, and for N = 4 put C₁^(Γ,a) := C₁^a(Γ).
+For N = 4 or N ≥ 6, a word B with |B| ≤ N − 4 and υ > 0, in the setting of [[lem:tl5-hfr-fam]], let 𝔩̃_D and 𝔩̃_J be
+𝔩_D^r(ΓB) and 𝔩_J^r(ΓB) formed with 43^(1/2) 𝔨_Γ^υ/K_♯^υ(p) in place of (43 · 7)^(1/2) and with 𝔞_𝔄^υ(ΓB)/K_♯^υ(p) in
+place of 𝔞_𝔄(ΓB), the functions with which that lemma forms C₁^υ(ΓB), put C₁^(υ,a)(ΓB) := K_♯^υ(p) C₁^a[𝔩̃_D, 𝔩̃_J], and
+for N = 4 put C₁^(υ,a) := C₁^(υ,a)(Γ). Then:
+
+(a) Let A_i, i ∈ I, be finitely many tensor fields of rank three on Q(a, b) of the regularity of [[lem:tl5-hf-sobolev]],
+K ≥ 0 a number and y ≥ 0 a continuous function on Σ₁(a, b), and suppose that at every point of Σ₁(a, b), the sums being
+over i ∈ I and the words J of rotations with |J| ≤ 2,
+
+    (Σ_(i,J) 𝔶_(|J|) μ^(b+3) |ℒ^J A_i|²)^(1/2) ≤ K (μ^(1/2) 𝒟_g + ϖ′^(1/2) 𝒥_g),
+    (Σ_(i,J) 𝔶_(|J|) μ^(b+3) |D̂ℒ^J A_i|²)^(1/2) ≤ K (𝔩_D 𝒟_g + 𝔩_J′ 𝒥_g) + y.
+
+Then μ^((b+3)/2) (Σ_i |A_i(p)|²)^(1/2) ≤ K C₁^a[𝔩_D, 𝔩_J](p) ℰ_g(p)^(1/2) + C_(E,0)(𝔶) 𝔴₀(p)³ (V + S^(1/2)), with V² :=
+∫_(Σ₁(a,b)) 𝔳₀⁶ R⁻³ 𝔲₁⁻¹ |∂_γ|² y² dμ dτ₂/(1 − κκ′) and S := μ^(b+3) sup_(S_a) 𝔳₀⁶ Σ_(i,J) 𝔶_(|J|) ∫_(S_a) |ℒ^J A_i|²
+dω.
+
+(b) The first-order step of the lemma in use gives its bound of D̂Ψ_B(p), |B| ≤ N − 3, and the bound
+[[eq:tl5-hfp-family]] for the families, in the forms that [[lem:tl5-hfr-face]] (c) gives them, with C₁^a, C₁^a(𝔚) and
+C_(1,ϱ)^a in place of C₁^r, C₁^r(𝔚) and C_(1,ϱ)^l, their parts with η₀ being unchanged; and [[eq:tl5-hfr-fam]] holds
+with C₁^(υ,a)(ΓB) and C_(1,ϱ)^a in place of C₁^υ(ΓB) and C_(1,ϱ)^l.
+
+(c) Let C₁^(U,l), C₁^(D,l), C₁^(J,l) and C_(1,ϱ)^l be the functions of [[eq:tl5-hfe-constants]] formed with the weight
+2𝔲₁ in place of 𝔲₁ and with 𝔩_D and 𝔩_J in place of 𝔩_D(𝔚) and 𝔩_J(𝔚). Then C₁^a[𝔩_D, 𝔩_J] ≤ min(C₁^(U,l), C₁^(D,l) +
+C₁^(J,l)) and C_(1,ϱ)^a = C_(1,ϱ)^l. So, if C₁^r(𝔚), C₁^r, C₁^(Γ,r), C₁^υ(ΓB) and C_(1,ϱ)^l are formed with the weight
+2𝔲₁, then C₁^a(𝔚) ≤ C₁^r(𝔚), C₁^a ≤ C₁^r, C₁^(Γ,a) ≤ C₁^(Γ,r), C₁^(υ,a)(ΓB) ≤ C₁^υ(ΓB) and C_(1,ϱ)^a = C_(1,ϱ)^l.
+
+*Proof.* (a) Apply [[lem:tl5-hfa-face]] (a) with r = 3 and 𝔲 = 𝔲₁ to each A_i, multiply by μ^(b+3) and add over i. Let ∫
+denote the integral over Σ₁(a, b) with dμ dτ₂/(1 − κκ′), f := 𝔳₀⁶ R⁻³ 𝔲₁^a and W := 𝔳₀⁶ R⁻³ 𝔲₁⁻¹ |∂_γ|², and let X₁ and
+X₂ be the left sides of the two assumed bounds. Then μ^(b+3) Σ_i |A_i(p)|² ≤ C_(E,0)(𝔶)² 𝔴₀(p)⁶ (∫ (f X₁² + W X₂²) + S).
+By the assumed bounds X₁ ≤ K x₁ and X₂ ≤ K x₂ + y, with x₁ := μ^(1/2) 𝒟_g + ϖ′^(1/2) 𝒥_g and x₂ := 𝔩_D 𝒟_g + 𝔩_J′ 𝒥_g;
+so, by Minkowski's inequality in L² of the face with values in ℝ² and then in ℝ², the square root of the right side is
+at most C_(E,0)(𝔶) 𝔴₀(p)³ (K (∫ (f x₁² + W x₂²))^(1/2) + V + S^(1/2)). Let ε_g := Σ_(|C|≤N) μ^|C| ε₁[Ψ_C], so that
+ℰ_g(p) = ∫_(Σ₁(a,b)) ε_g dμ dτ₂. By [[lem:tl5-hfa-face]] (c), |D̂Ψ_C|² ≤ 𝔨₂′ (e_o + κ′ e_i)[Ψ_C] and |Ψ_C|² + |D̂Ψ_C|² ≤
+𝔨₂^a (e_o + κ′ e_i)[Ψ_C] for each word C; with the weights μ^|C| and (e_o + κ′ e_i)/(1 − κκ′) = ε₁ this gives 𝒟_g² ≤ (1
+− κκ′) 𝔨₂′ ε_g and 𝒥_g² ≤ (1 − κκ′) 𝔨₂^a ε_g at every point of the face. Hence x₁² ≤ (1 − κκ′) (μ^(1/2) 𝔨₂′^(1/2) +
+ϖ′^(1/2) (𝔨₂^a)^(1/2))² ε_g and x₂² ≤ (1 − κκ′) (𝔩_D 𝔨₂′^(1/2) + 𝔩_J′ (𝔨₂^a)^(1/2))² ε_g, and, taking the supremum out
+of the integral, C_(E,0)(𝔶)² 𝔴₀(p)⁶ ∫ (f x₁² + W x₂²) ≤ C₁^a[𝔩_D, 𝔩_J](p)² ℰ_g(p). This is (a).
+
+(b) In the proof of [[lem:tl5-hfp-c1]], in the form that the proofs of [[thm:tl5-hfe]] and of [[lem:tl5-hfr-face]] (c)
+give it, [[eq:tl5-hfe-face]] with r = 3 and 𝔲 = 𝔲₁ is applied to each A_B := D̂Ψ_B, B ∈ 𝔚, and added over B; at each
+point of the face the two bounds of that proof, with [[eq:tl5-hfp-words]] in the form of [[lem:tl5-hfr-face]] (b), are
+those of (a) with K = 1, the fields A_B, the functions 𝔩_D^r(𝔚) and 𝔩_J^r(𝔚) and y := (43n)^(1/2) 𝔗(𝔶) μ^((b+3)/2) P_ϱ.
+Use (a) in place of the part of that proof that bounds the face terms through C₁^(U,l)(𝔚), C₁^(D,l)(𝔚) and C₁^(J,l)(𝔚).
+The terms V and S are bounded as there, with W in place of 2𝔲₁⁻¹ |∂_γ|² 𝔳₀⁶ R⁻³: as P_ϱ = w k₂^z ϱ(p)/(1 − 𝔵^z),
+C_(E,0)(𝔶)² 𝔴₀(p)⁶ V² ≤ n μ^(b+3) w² C_(1,ϱ)^a² ϱ(p)², and the terms on S_a, which do not involve the weight, give
+n^(1/2) μ^((b+3)/2) E₀. Dividing by μ^((b+3)/2) gives [[eq:tl5-hfp-family]] with C₁^a(𝔚) and C_(1,ϱ)^a, and for n = 1
+the bound of the step with C₁^a({B}) ≤ C₁^a. The proof of [[lem:tl5-hfr-fam]] is that of [[lem:tl5-hfk-fam]] for N = 4
+and of [[lem:tl5-hfn-fam]] for N ≥ 6 with the weights 𝔨_T(υ) |T(p)|⁻¹ and 𝔨_R(υ) λ_M(p)^(−1/2); there the same
+inequality is applied to the four fields Ã_i and added over i, and at each point of the face its two bounds for the
+norms |·|_υ, which are at least the left sides of the two bounds of (a) by [[lem:tl5-hf-fields]] (a), are those of (a)
+with K = K_♯^υ(p), the fields Ã_i, the functions 𝔩̃_D and 𝔩̃_J and y := 43^(1/2) 𝔨_Γ^υ 𝔗(𝔶) μ^((|B|+4)/2) P_ϱ, b + 3
+being |B| + 4. So (a) bounds μ^((|B|+4)/2) |𝒳_p^υ (D̂Ψ_(ZB)(p))_Z| by C₁^(υ,a)(ΓB) ℰ_g(p)^(1/2) + C_(E,0)(𝔶) 𝔴₀(p)³ (V +
+S^(1/2)), and V and S give μ^((|B|+4)/2) 𝔨_Γ^υ (w C_(1,ϱ)^a ϱ(p) + E₀) as there; this is [[eq:tl5-hfr-fam]] with
+C₁^(υ,a)(ΓB) and C_(1,ϱ)^a.
+
+(c) Let 𝔲 := 2𝔲₁ and d := |D̂∂_γ|. Then 𝔲₁⁻¹ = 2𝔲⁻¹, and 𝔲 + 18𝔲⁻¹ d² − 𝔲₁^a = 𝔲/2 − 6d + 18𝔲⁻¹ d² = (𝔲 − 6d)²/(2𝔲) ≥ 0.
+As 𝔨₂′ ≤ 𝔨₂ and 𝔨₂^a ≤ 𝔨₂, the function under the supremum in C₁^a[𝔩_D, 𝔩_J]² is at most that in C₁^(U,l)², term by
+term. It is also 𝔳₀⁶ R⁻³ |v_D + v_J|² with the vectors v_D := ((𝔲₁^a μ 𝔨₂′)^(1/2), (𝔲₁⁻¹ 𝔨₂′)^(1/2) |∂_γ| 𝔩_D) and v_J
+:= ((𝔲₁^a ϖ′ 𝔨₂^a)^(1/2), (𝔲₁⁻¹ 𝔨₂^a)^(1/2) |∂_γ| 𝔩_J′) of ℝ², and by the same comparisons |v_D|² = 𝔨₂′ (μ 𝔲₁^a +
+𝔲₁⁻¹ |∂_γ|² 𝔩_D²) ≤ 𝔨₂′ (μ (𝔲 + 18𝔲⁻¹ d²) + 2𝔲⁻¹ |∂_γ|² 𝔩_D²) and |v_J|² ≤ 𝔨₂ ((𝔲 + 18𝔲⁻¹ d²) ϖ′ + 2𝔲⁻¹ |∂_γ|² 𝔩_J′²),
+the functions of C₁^(D,l)² and C₁^(J,l)². As |v_D + v_J| ≤ |v_D| + |v_J| and the supremum of a sum is at most the sum of
+the suprema, C₁^a[𝔩_D, 𝔩_J] ≤ C₁^(D,l) + C₁^(J,l). C_(1,ϱ)^a = C_(1,ϱ)^l as 𝔲₁⁻¹ = 2𝔲⁻¹. The rest follows, as C₁^r(𝔚) is
+C₁^l(𝔚) formed with 𝔩_D^r(𝔚) and 𝔩_J^r(𝔚), C₁^υ(ΓB) is K_♯^υ(p) times C₁^r(ΓB) formed with 𝔩̃_D and 𝔩̃_J, and the
+largest of the C₁^a({B}) is at most the largest of the C₁^r({B}). ∎
+
+**Lemma {#lem:tl5-hfa-zero}** (The zeroth-order steps with the larger of the two coefficients.) In the setting of
+[[lem:tl5-hff-zero]], let 𝔲₀ be a positive continuous function on D̄, put 𝔲₀^a := 𝔲₀ + 4|D̂∂_γ|, let 𝔨₀ and 𝔨₂^a be as
+in [[lem:tl5-hfa-face]] (c), and put, with the suprema over Σ₁(a, b),
+
+    C_S^a(p)² := C_(E,0)(𝔶)² 𝔴₀(p)⁴ sup 𝔳₀⁴ R⁻³ max(𝔲₀^a 𝔨₀, 𝔲₀⁻¹ 𝔨₁),
+    C_S^(f,a)(p)² := C_(E,0)(𝔶)² 𝔴₀(p)⁴ sup 𝔳₀⁴ R⁻³ min(max(𝔲₀^a 𝔨₀, 𝔲₀⁻¹ 𝔨₁),
+                     max(𝔲₀⁻¹ 𝔨₁ + 6μ 𝔷² 𝔨₂′ 𝔲₀^a, 7μ 𝔷² 𝔨₂^a 𝔲₀^a)),
+    C_S^(h,a)(p)² := C_(E,0)(𝔶^h)² 𝔴₀(p)⁴ sup 𝔳₀⁴ R⁻³ min(max(𝔲₀^a 𝔨₀, 𝔲₀⁻¹ 𝔨₁),
+                     max(𝔲₀⁻¹ 𝔨₁ + 6μ 𝔷² 𝔨₂′ 𝔲₀^a, 6μ 𝔷² 𝔨₂^a 𝔲₀^a + 𝔶₀^h μ² max(𝔲₀^a 𝔨₀, 𝔲₀⁻¹ 𝔨₁))).   {#eq:tl5-hfa-cs}
+
+Then the zeroth-order step of the lemma in use, in the form that the proof of [[thm:tl5-hfe]] gives it, gives its bounds
+of Ψ_B(p) and of the families with C_S^a in place of C_S^l; and the conclusions of [[lem:tl5-hff-zero]] hold with
+C_S^(f,a) and C_S^(h,a) in place of C_S^f and C_S^h, with the same parts with η₀ and the same C_(0,0)^h. If C_S^l, C_S^f
+and C_S^h are formed with the weight 2𝔲₀ in place of 𝔲₀, then C_S^a ≤ C_S^l, C_S^(f,a) ≤ C_S^f and C_S^(h,a) ≤ C_S^h.
+
+*Proof.* In the proof of [[lem:tl5-hff-zero]] the step for a word B multiplies by μ^(|B|+2) the inequality of
+[[lem:tl5-hfe-face]] (b) for A := Ψ_B with 𝔲 = 𝔲₀, in the form of its proof, whose face term is Σ_(|J|≤2) 𝔶_(|J|) ∫_Σ
+𝔳₀⁴ R⁻³ (𝔲₀^♯ |Ψ_(JB)|² + 2𝔲₀⁻¹ |D̂_(∂_γ)Ψ_(JB)|²) dμ dτ₂/(1 − κκ′), Σ := Σ₁(a, b). Use [[eq:tl5-hfa-face]] with 𝔲 = 𝔲₀
+in its place: its face term is the same with 𝔲₀^a and 𝔲₀⁻¹ in place of 𝔲₀^♯ and 2𝔲₀⁻¹, and its terms on S_a are the
+same. In the first way of bounding the parts with |Ψ_(JB)|², [[lem:tl5-hfa-face]] (c) with α = 𝔲₀^a, β = 0 and β′ = 𝔲₀⁻¹
+gives 𝔲₀^a |Ψ_W|² + 𝔲₀⁻¹ |D̂_(∂_γ)Ψ_W|² ≤ max(𝔲₀^a 𝔨₀, 𝔲₀⁻¹ 𝔨₁) (e_o + κ′ e_i)[Ψ_W] for every word W = JB, in place of
+the sum (𝔲₀^♯/(2Ω̂² z̲) + 2𝔲₀⁻¹ 𝔨₁) (e_o + κ′ e_i)[Ψ_W] of that proof; as there, with the weights, this gives the bounds
+of the step with C_S^a, the step of [[lem:tl5-hfp-abs]] (c) in the form of the proof of [[thm:tl5-hfe]] being this first
+way.
+
+In the second way, for 1 ≤ |B| ≤ N − 2, |Ψ_(ZC)|² ≤ 𝔷² (|D̂Ψ_C|² + |Ψ_C|²) and the weights are as there; collect for
+each word W its coefficients of |Ψ_W|², |D̂Ψ_W|² and |D̂_(∂_γ)Ψ_W|², each times 𝔳₀⁴ R⁻³ μ^(|W|). The word JB with |J| =
+2 has only the coefficient 𝔲₀⁻¹ of |D̂_(∂_γ)Ψ_W|². The word JB with |J| ≤ 1 has 𝔲₀⁻¹ there and at most 6μ 𝔷² 𝔲₀^a for
+each of |Ψ_W|² and |D̂Ψ_W|², from the six words ZJB with Z a rotation. The word B′ with |B′| = |B| − 1 has at most 7μ 𝔷²
+𝔲₀^a for each of |Ψ_W|² and |D̂Ψ_W|². By [[lem:tl5-hfa-face]] (c) these words carry at most 𝔲₀⁻¹ 𝔨₁, max(6μ 𝔷² 𝔲₀^a 𝔨₀,
+𝔲₀⁻¹ 𝔨₁ + 6μ 𝔷² 𝔲₀^a 𝔨₂′) and 7μ 𝔷² 𝔲₀^a 𝔨₂^a times 𝔳₀⁴ R⁻³ μ^(|W|) (e_o + κ′ e_i)[Ψ_W], each at most the second entry
+of the minimum in C_S^(f,a)(p)², as 6𝔨₀ ≤ 7𝔨₂^a. The three classes are disjoint and the words in each are distinct, as
+there; choosing at each point of the face, for all the pairs at once, the way for which the largest of the coefficients
+is the smaller, as there, gives the bounds with C_S^(f,a).
+
+For the word h, B = ∅, with the weights 𝔶^h as there: in the second way the words J with |J| = 2 carry 𝔲₀⁻¹ 𝔨₁, the
+words J with |J| = 1 at most max(6μ 𝔷² 𝔲₀^a 𝔨₀, 𝔲₀⁻¹ 𝔨₁ + 6μ 𝔷² 𝔲₀^a 𝔨₂′), and h itself at most max(𝔶₀^h μ² 𝔲₀^a 𝔨₀ + 6μ
+(𝔶₁ μ) 𝔷² 𝔲₀^a 𝔨₀, 𝔶₀^h μ² 𝔲₀⁻¹ 𝔨₁ + 6μ (𝔶₁ μ) 𝔷² 𝔲₀^a 𝔨₂′), which is at most 𝔶₀^h μ² max(𝔲₀^a 𝔨₀, 𝔲₀⁻¹ 𝔨₁) + 6μ 𝔷² 𝔲₀^a
+𝔨₂^a, as 𝔶₁ μ ≤ 1; each is at most the second entry of the minimum in C_S^(h,a)(p)², each times 𝔳₀⁴ R⁻³ and the weight
+of its word. In the first way every word carries at most max(𝔲₀^a 𝔨₀, 𝔲₀⁻¹ 𝔨₁), as 𝔶₁ μ ≤ 1 and 𝔶₀^h μ² ≤ 1. Choosing at
+each point as above gives C_S^(h,a), and the terms on S_a give C_(0,0)^h as in that proof.
+
+For the last claim let 𝔲 := 2𝔲₀ and d := |D̂∂_γ|, so that the old constants, formed with 𝔲, carry 𝔲^♯ := 𝔲 + 8𝔲⁻¹ d² as
+their 𝔲₀^♯, and 2𝔲⁻¹ 𝔨₁ = 𝔲₀⁻¹ 𝔨₁. Then 𝔲^♯ − 𝔲₀^a = 𝔲₀ − 4d + 4𝔲₀⁻¹ d² = (𝔲₀ − 2d)²/𝔲₀ ≥ 0, and 𝔨₀ = 1/(2Ω̂² z̲), while
+𝔨₂′ and 𝔨₂^a are at most 𝔨₂. The larger of two nonnegative numbers being at most their sum, max(𝔲₀^a 𝔨₀, 𝔲₀⁻¹ 𝔨₁) ≤
+𝔲^♯/(2Ω̂² z̲) + 2𝔲⁻¹ 𝔨₁; 𝔲₀⁻¹ 𝔨₁ + 6μ 𝔷² 𝔨₂′ 𝔲₀^a ≤ 6μ 𝔷² 𝔨₂ 𝔲^♯ + 2𝔲⁻¹ 𝔨₁ and 7μ 𝔷² 𝔨₂^a 𝔲₀^a ≤ 7μ 𝔷² 𝔨₂ 𝔲^♯; and 6μ 𝔷²
+𝔨₂^a 𝔲₀^a + 𝔶₀^h μ² max(𝔲₀^a 𝔨₀, 𝔲₀⁻¹ 𝔨₁) ≤ 6μ 𝔷² 𝔨₂ 𝔲^♯ + 𝔶₀^h μ² (𝔲^♯/(2Ω̂² z̲) + 2𝔲⁻¹ 𝔨₁). So the functions under the
+suprema in [[eq:tl5-hfa-cs]] are at most those of C_S^l, of [[eq:tl5-hff-cs]] and of C_S^h there, entry by entry, which
+gives the three inequalities. ∎
+
+**Definition {#def:tl5-hfa-constants}** (The constants with index a.) Let N = 4 or N ≥ 6, let υ, the setting and the
+constants with index r be as in [[def:tl5-hfr-constants]], and let 𝔲₀ and 𝔲₁ be positive continuous functions on D̄, the
+weights of this section, in place of those of [[def:tl5-hfe-constants]]; 𝔲_M is as there. Let C₁^a(𝔚), C₁^a, C₁^(Γ,a),
+C_(1,ϱ)^a, C₁^(υ,a)(ΓB) and C₁^(υ,a) be as in [[lem:tl5-hfa-c1]] and C_S^a, C_S^(f,a) and C_S^(h,a) as in
+[[lem:tl5-hfa-zero]], formed with these weights and, at each point p, with υ = υ(p) and 𝔥 = 𝔰₁^v. The constants with
+index a are the constants with index r formed with C₁^a(𝔚), C₁^a, C₁^(Γ,a), C_(1,ϱ)^a, C₁^(υ,a)(ΓB) and C₁^(υ,a) in
+place of C₁^r(𝔚), C₁^r, C₁^(Γ,r), C_(1,ϱ)^l, C₁^υ(ΓB) and C₁^υ, and with C_S^a, C_S^(f,a) and C_S^(h,a) in place of
+C_S^l, C_S^f and C_S^h, wherever these enter, and in every constant formed from these: for N = 4 among them 𝔨_rec^r and
+𝔨_rec^(ϱ,r) of [[eq:tl5-hfr-krec]], C_P⁰, C_P^v, C_(P,ϱ)^v, 𝔎, 𝔎^D, S_F, 𝔯 and 𝔰_*, and for N ≥ 6 the 𝔨_rec^r(B) and
+𝔐_r^(m) of [[eq:tl5-hfr-low]] with their 𝔐_p^(m), C_P⁰, C_(∞,μ)^(m), C_P^♮, 𝔎, 𝔎^D, S_F, 𝔯 and 𝔰_*. Let 𝔨_rec^a,
+𝔨_rec^(ϱ,a), 𝔨_rec^a(B), 𝔐_a^(m) and C_P^(0,a) = max(𝔤₁ C_S^(h,a), C_S^(f,a)) be 𝔨_rec^r, 𝔨_rec^(ϱ,r), 𝔨_rec^r(B),
+𝔐_r^(m) and C_P⁰ so formed, let S_F^a, S_M^a, ε_M^a and 𝔯^a be S_F^r, S_M^r, ε_M^r and 𝔯^r formed with them, ε^a := ε^r,
+and put
+
+    η_a := 1 − max(ϑ₁, ϑ₂) − 𝔯^a,      A_a := η_a^(−1/2) δ_w + η_a⁻¹ (ε^a + ε_M^a),      B_a := η_a⁻¹ (S_F^a + S_M^a).
+
+For a number 𝔜 ≥ 0 let 𝔰_*^a[𝔜] be 𝔰_*^r[𝔜] formed with the constants with index a, and, when 4A_a B_a < 1, put
+
+    Y_a := 2A_a/(1 + (1 − 4A_a B_a)^(1/2)),      𝔰_*^a := 𝔰_*^a[Y_a].                            {#eq:tl5-hfa-constants}
+
+**Theorem {#thm:tl5-hfa4}** (Level four, with the transport through the product and the two parts of the densities.) Let
+N = 4. In the setting of [[thm:tl5-hfr4]], with route (𝔰), a continuous function υ > 0 on D̄, positive continuous
+functions 𝔲₀ and 𝔲₁ on D̄ and the constants with index a of [[def:tl5-hfa-constants]], suppose: (a) η₀ < 𝔰₁^v; (b) the
+rates (1 − ϑ₁) a_o, (1 − ϑ₂) a_i are admissible for (𝔅_N, E_o^N, E_i^N); (c) η_a > 0, the closing condition
+
+    4 A_a B_a = 4 η_a^(−3/2) (δ_w + η_a^(−1/2) (ε^a + ε_M^a)) (S_F^a + S_M^a) < 1,                {#eq:tl5-hfa-closing4}
+
+and 𝔰_*^a < 𝔰₁^v. Then there is a solution g of the reduced problem on D^κ with Y_σ(g) ≤ Y_a for every σ ∈ [1/2, v*],
+and the other conclusions of [[thm:tl5-hf4]] hold with 𝔰_*^a in place of 𝔰_*. If the constants with index r are formed
+with the weights 2𝔲₀ and 2𝔲₁, each constant with index a is at most the one with index r it replaces, ε^a = ε^r, η_a ≥
+η_r, A_a ≤ A_r, B_a ≤ B_r, Y_a ≤ Y_r and 𝔰_*^a ≤ 𝔰_*^r; so the hypotheses of [[thm:tl5-hfr4]] with the weights 𝔲₀ and 𝔲₁
+imply these with the weights 𝔲₀/2 and 𝔲₁/2.
+
+*Proof.* The proof of [[thm:tl5-hfr4]] applies with the constants with index a, ε^a, 𝔯^a, η_a, A_a, B_a, Y_a, 𝔰_*^a[𝔜]
+and [[eq:tl5-hfa-closing4]] in place of those with index r, with two changes.
+
+*The steps of zeroth and first order.* By [[lem:tl5-hfa-zero]] the zeroth-order steps give their bounds with C_S^a,
+C_S^(f,a) and C_S^(h,a) in place of C_S^l, C_S^f and C_S^h, with the same parts with η₀; so, with [[lem:tl5-hfc-h]] as
+in the proof of [[thm:tl5-hff]], 𝔰_P⁰(p) is bounded with C_P^(0,a) in place of C_P⁰. By [[lem:tl5-hfa-c1]] (b) the
+first-order step gives its bounds of D̂Ψ_B(p) and of the families with C₁^a and C₁^a(𝔚) in place of C₁^r and C₁^r(𝔚) and
+with C_(1,ϱ)^a in place of C_(1,ϱ)^l, the parts with η₀ being unchanged. The bounds at a point and on the faces that are
+formed from these steps are formed in the same way for all values of their constants, as in the proof of
+[[thm:tl5-hfe]]; so they hold with the constants with index a.
+
+*The bound of 𝔰_P at a point.* In the proof of [[thm:tl5-hfr4]], μ² |𝒳_p^υ (D̂Ψ_Z(p))_Z| is bounded by
+[[lem:tl5-hfr-fam]] with B = ∅, and by [[lem:tl5-hfa-c1]] (b) this bound holds with C₁^(υ,a) and C_(1,ϱ)^a in place of
+C₁^υ and C_(1,ϱ)^l; the jets μ^(3/2) |D̂h| and μ |h| are bounded by the first change, with C₁^a, C_(1,ϱ)^a and
+C_S^(h,a). Collecting the parts with ℰ_g(p)^(1/2), ϱ(p) and η₀(p) as there gives 𝔨_rec^a, 𝔨_rec^(ϱ,a) and 𝔨_rec^(0,r),
+and the rest of that proof holds as written.
+
+For the last claim let the constants with index r be formed with the weights 2𝔲₀ and 2𝔲₁. By [[lem:tl5-hfa-c1]] (c) and
+[[lem:tl5-hfa-zero]], C_(1,ϱ)^a = C_(1,ϱ)^l, C₁^a(𝔚) ≤ C₁^r(𝔚), C₁^a ≤ C₁^r, C₁^(Γ,a) ≤ C₁^(Γ,r), C₁^(υ,a) ≤ C₁^υ, C_S^a
+≤ C_S^l, C_S^(f,a) ≤ C_S^f and C_S^(h,a) ≤ C_S^h. Every constant with index r is nondecreasing in these numbers, through
+maxima, sums, products and suprema with nonnegative coefficients; so each constant with index a is at most the one it
+replaces, and ε^a = ε^r, as ε^r contains none of them. Then η_a ≥ η_r, A_a ≤ A_r, B_a ≤ B_r, Y_a ≤ Y_r and 𝔰_*^a ≤ 𝔰_*^r
+follow as in the proof of [[thm:tl5-hfr4]]. ∎
+
+**Theorem {#thm:tl5-hfa}** (The levels N ≥ 6, with the transport through the product and the two parts of the
+densities.) Let N ≥ 6. In the setting of [[thm:tl5-hfr]], with either route of [[eq:tl5-hff-routes]], a continuous
+function υ on D̄ with values in [1/7, 7], positive continuous functions 𝔲₀ and 𝔲₁ on D̄ and the constants with index a
+of [[def:tl5-hfa-constants]], suppose: (a) η₀ < 𝔰₁^v; (b) the rates (1 − ϑ₁) a_o, (1 − ϑ₂) a_i are admissible for (𝔅_N,
+E_o^N, E_i^N); (c) η_a > 0, the closing condition
+
+    4 A_a B_a = 4 η_a^(−3/2) (δ_w + η_a^(−1/2) ε^a) S_F^a < 1,                                     {#eq:tl5-hfa-closing}
+
+and 𝔰_*^a < 𝔰₁^v. Then there is a solution g of the reduced problem on D^κ with Y_σ(g) ≤ Y_a for every σ ∈ [1/2, v*],
+and the other conclusions of [[thm:tl5-hf]] hold with 𝔰_*^a in place of 𝔰_*. If the constants with index r are formed
+with the weights 2𝔲₀ and 2𝔲₁, each constant with index a is at most the one with index r it replaces, ε^a = ε^r, η_a ≥
+η_r, A_a ≤ A_r, B_a ≤ B_r, Y_a ≤ Y_r and 𝔰_*^a ≤ 𝔰_*^r; so the hypotheses of [[thm:tl5-hfr]] with the weights 𝔲₀ and 𝔲₁
+imply these with the weights 𝔲₀/2 and 𝔲₁/2.
+
+*Proof.* The proof of [[thm:tl5-hfr]] with the chosen route applies with the constants with index a, ε^a, 𝔯^a, η_a, A_a,
+B_a, Y_a, 𝔰_*^a[𝔜] and [[eq:tl5-hfa-closing]] in place of those with index r, S_M and ε_M being 0 at N ≥ 6, with two
+changes. First, the steps of zeroth and first order give their bounds with the constants with index a, by
+[[lem:tl5-hfa-zero]] and [[lem:tl5-hfa-c1]] (b), and the bounds formed from them hold with the constants with index a,
+as in the proof of [[thm:tl5-hfa4]]; route (𝔯) takes C_P^(0,a) in 𝔯_ϱ^f, through the bound of 𝔰_P⁰. Second, at each
+point p at which a bound of 𝔰_g^(m), 0 ≤ m ≤ N − 4, or of 𝔰 is formed, [[lem:tl5-hfr-low]] applies with υ = υ(p) as in
+the proof of [[thm:tl5-hfr]]. Its proof bounds the leading term by [[eq:tl5-hfr-fam]], which holds with C₁^(υ,a)(ΓB) and
+C_(1,ϱ)^a by [[lem:tl5-hfa-c1]] (b); the jets μ^((|B|+4)/2) |D̂Ψ_B| and μ^((|B|+4)/2) |Ψ_B| by the first-order step with
+𝔚 = {B} and by [[lem:tl5-hff-zero]], which hold with C₁^a({B}), C_S^(f,a) and C_S^(h,a); and the couplings through L_g,
+by [[lem:tl5-hfp-low]], whose proof uses only the steps of zeroth and first order, so that 𝔐_p^(m) is formed with
+C_S^(h,a), C_S^(f,a) and the C₁^a(𝔚_b). So the step holds with 𝔐_a^(m) in place of k₁^(m,μ,p) 𝔐_p^(m) in its part with
+ℰ_g, its parts with ϱ and η₀ being as they are, formed with C_(1,ϱ)^a in place of C_(1,ϱ)^l; that proof shows that the
+parts with ϱ and η₀ of the new bound are at most those of the step for every value of the parts with ϱ and η₀ of the
+bounds of one jet, so this holds as there. The proof of [[thm:tl5-hfr]] uses 𝔐_r^(m) only through this step, in the
+bounds at a point of 𝔰_g^(m) and of 𝔰, which are formed in the same way for all values of their constants; so it holds
+with the constants with index a.
+
+For the last claim let the constants with index r be formed with the weights 2𝔲₀ and 2𝔲₁. By [[lem:tl5-hfa-c1]] (c) and
+[[lem:tl5-hfa-zero]] the replaced numbers satisfy the inequalities of the proof of [[thm:tl5-hfa4]], with C₁^(υ,a)(ΓB) ≤
+C₁^υ(ΓB) for every B, and every constant with index r is nondecreasing in them; so each constant with index a is at most
+the one it replaces, ε^a = ε^r, and the other inequalities follow as in the proof of [[thm:tl5-hfr]]. ∎
+
+**Remark {#rem:tl5-hfa-what}** (What changes.) In [[lem:tl5-hfe-face]] the derivative of |B|₀² along the curves is
+bounded by 𝔲 |B|₀² + 𝔲⁻¹ |ℒ_(∂_γ)B|₀², and |ℒ_(∂_γ)B|² by 2|∂_γ|² |D̂B|² + 2r² |D̂∂_γ|² |B|², by (x + y)² ≤ 2x² + 2y²;
+the weight then balances the bracket X + 2Y, X the part with |B|² and Y the part with |∂_γ|² |D̂B|². In
+[[lem:tl5-hfa-face]] the product 2|B| |ℒ_(∂_γ)B| is expanded first, the part 2r |D̂∂_γ| |B|² carries no weight, and the
+weight balances X + Y. With d := |D̂∂_γ|, 𝔲 + 2r² 𝔲⁻¹ d² − (𝔲/2 + 2rd) = (𝔲 − 2rd)²/(2𝔲), so the new form with the
+weight 𝔲/2 is at most the old one with 𝔲; with the weight 2^(−1/2) 𝔲 it is at most 2^(−1/2) times the old one with 𝔲,
+plus 2rd times the coefficient of the part with |B|². So where 6d is small against 𝔲₁ every first-order integrand with
+the weight 2^(−1/2) 𝔲₁ is at most nearly 2^(−1/2) times the old one with 𝔲₁, and every first-order constant nearly
+2^(−1/4) times the old one; the weight that balances the bracket of the first-order constant is of the order of |∂_γ|
+𝔩/μ^(1/2), 𝔩 the bracket's factor of the second derivatives. The face density e_o + κ′ e_i is the sum of the part with
+the derivatives cΩ̂² |w₊|² + κ′Ω̂² |w₋|² + (c + κ′) Ω̂² |∇̸Ψ|² and the part 2Ω̂² (z̲ + κ′ z) |Ψ|², and 𝔨₂′ and 𝔨₁ bound
+derivatives through the first part, 1/(2Ω̂² z̲) bounds |Ψ|² through the second; so the coefficients of the two kinds of
+terms of one word combine by their maximum. In 𝒥_g, 𝔨₂ = 1/(2Ω̂² z̲) + 𝔨₂′ becomes 𝔨₂^a = max(1/(2Ω̂² z̲), 𝔨₂′), between
+𝔨₂/2 and 𝔨₂, and the terms through 𝒟_g take 𝔨₂′, so the minimum of C₁^(U,l) and C₁^(D,l) + C₁^(J,l) is replaced by one
+integrand at each point of the face, which, with the transport through the product, is at most both formed with twice
+the weight. In the zeroth-order step the first way gives max(𝔲₀^a/(2Ω̂² z̲), 𝔲₀⁻¹ 𝔨₁) in place of 𝔲₀^♯/(2Ω̂² z̲) + 2𝔲₀⁻¹
+𝔨₁; at a point where d = 0 its least value over the values of 𝔲₀ there is (𝔨₁/(2Ω̂² z̲))^(1/2), against 2(2𝔨₁/(2Ω̂²
+z̲))^(1/2) for the old form. With the weights 𝔲₀ and 𝔲₁ half those of [[sec:tl5-hfr]] every new constant is at most the
+one it replaces ([[lem:tl5-hfa-c1]] (c), [[lem:tl5-hfa-zero]]). Each weight is one function for all the faces and all
+the families of words of its steps, as before. The recovery, at p and on the faces, with K_rec^r, 𝔨_T(υ), 𝔨_R(υ) and the
+constants k₁^(j,·,r), the counts, the leaf constant C_(E,0)(𝔶), 𝔨₁, 𝔨₂′ and 𝔵^z, the constants C_(0,0)^h, C_(0,0),
+C_(1,0)^p and the parts with η₀, the weights 𝔲_M, 𝔶₀, 𝔶₁ and 𝔶₀^h, the products with no factor at a point at level four,
+where [[lem:tl5-hfe-face]] (c) is kept, the routes, the thresholds 𝔰₀ and 𝔰₁^v and the rates are unchanged; ε^a = ε^r.
+As for [[thm:tl5-hf]] and [[thm:tl5-hf4]], the hypotheses of [[thm:tl5-hfa4]] and [[thm:tl5-hfa]] are established in
+this paper for no background at 10 l5.
+[[sec:tl5-hfj]] varies the forms of the leaves and takes |Ψ|² from both densities ([[thm:tl5-hfj4]], [[thm:tl5-hfj]]).
+
+### The forms of the leaves along the curves, and the parts with |Ψ|² of both densities {#sec:tl5-hfj}
+
+This section makes three changes, each at level four and at the levels N ≥ 6. First, in the Sobolev inequalities of the
+faces through which the steps of zeroth and first order bound Ψ_B(p) and D̂Ψ_B(p), the form h₀ of [[lem:tl5-hft-face]]
+has numbers α, β, ρ fixed for each face, and the factor 𝔴₀(p)^(2r) sup 𝔳₀^(2r) compares the metric at p with that at
+every point of the face through one form. We let the numbers depend on v along the curves γ_ω, each leaf keeping a form
+of [[lem:tl5-hft-leaf]]. The inequality on the leaf of p is that lemma with the form of that leaf, and along the curves
+the derivative of |B|₀² gains the term of the derivative of the form, which is at most 2r ℓ_γ |B|₀², ℓ_γ := max(0,
+−α′/α, −β′/β, −ρ′/ρ) being the rate at which the form decreases towards p; so 𝔴₀(p) is formed with the form of the leaf
+of p, 𝔳₀ at each point of the face with the form of its own leaf, and the cost is 2r ℓ_γ in the coefficient of |B|²
+([[lem:tl5-hfj-forms]]). In particular a fixed form times λ(v)², λ ≥ 1 decreasing to 1 at p, divides 𝔳₀^(2r) by λ^(2r),
+a weight along the curves, at the cost −2r λ′/λ. Second, the density e_o + κ′ e_i of the faces Σ₁ holds the part 2Ω̂²
+(z̲ + κ′ z) |Ψ|², and [[lem:tl5-hfa-face]] (c) bounds |Ψ|² through its part 2Ω̂² z̲ |Ψ|² alone; through the whole part,
+𝔨₀ = 1/(2Ω̂² z̲) becomes 𝔨₀^j := 1/(2Ω̂² (z̲ + κ′ z)) and 𝔨₂^a becomes 𝔨₂^j := max(𝔨₀^j, 𝔨₂′), in the first-order
+constants C₁^a[𝔩_D, 𝔩_J] and in both ways of the zeroth-order steps ([[lem:tl5-hfj-face]]). Third, in the bulk the terms
+with 𝒥_g of the products are converted into the densities through 2Ω̂² 𝒥_g² ≤ (1/z̲ + 1/c) e_o + e_i
+([[lem:tl5-hfv-conv]]), which bounds |Ψ|² through the part of e_o alone and adds its constant 1/z̲ to the constant 1/c
+of the derivatives. The part 2Ω̂² z |Ψ|² of e_i bounds |Ψ|² as well, and the derivatives and |Ψ|² are bounded through
+different parts of the densities; so for every continuous function 𝔫 with values in [0, 1], 2Ω̂² 𝒥_g² ≤ max(1/c, 𝔫/z̲)
+e_o + max(1, (1 − 𝔫)/z) e_i, and the Cauchy–Schwarz inequality gives factors 𝔣₂^(o,j) of e_o and 𝔣₂^(i,j) of e_i, taken
+at the points where both are at most those of [[lem:tl5-hfv-conv]] ([[lem:tl5-hfj-conv]]). They replace 𝔣₂^o and 𝔣₂^i in
+the products of S_F and in their parts with ϱ and η₀ in 𝔯. The first two changes enter the first-order constants, among
+them C₁^(υ,a)(ΓB) and the constant of one word, the parts with ϱ and η₀ of the steps and the zeroth-order constants, so
+𝔨_rec^a at level four, 𝔐_a^(m) at the levels N ≥ 6 and C_P⁰ at both, and through them both 𝔰_* and the closing
+condition; the third enters S_F and 𝔯, so the closing condition ([[def:tl5-hfj-constants]], [[thm:tl5-hfj4]],
+[[thm:tl5-hfj]]). The closing conditions are [[eq:tl5-hfj-closing4]] and [[eq:tl5-hfj-closing]]; with the forms constant
+along the curves and the weights of [[sec:tl5-hfa]] every new constant is at most the one it replaces, for every 𝔫, and
+the earlier closing conditions remain valid. The notation is that of [[sec:tl5-hfa]].
+
+**Lemma {#lem:tl5-hfj-forms}** (The transport along the curves with the forms of the leaves.) Let 𝔲, p, a, b, S_a, the
+curves γ_ω, ∂_γ, the weights 𝔶 and C_(E,0)(𝔶) be as in [[lem:tl5-hfe-face]], let v_p be the value of v at p, and let α,
+β and ρ be positive C¹ functions on [1/2, v_p]. At each point of Σ₁(a, b), with v its value of v, let h₀ := α(v)² du² +
+β(v)² dv² + ρ(v)² γ₀, a form of [[lem:tl5-hft-leaf]] on each leaf, let |·|₀, 𝔳₀ and 𝔴₀ be the norm and the numbers of
+[[lem:tl5-hft-face]] formed with it there, and put ℓ_γ := max(0, −α′/α, −β′/β, −ρ′/ρ), a continuous function of v.
+
+(a) For every tensor field A of rank r on Q(a, b) of the regularity of [[lem:tl5-hf-sobolev]], [[eq:tl5-hfe-face]] holds
+with these 𝔳₀ and 𝔴₀, 𝔴₀(p) and 𝔳₀ on S_a being those of the forms of the leaf of p and of S_a, and with (𝔲 +
+2r |D̂∂_γ| + 2r ℓ_γ) |ℒ^J A|² + 𝔲⁻¹ |∂_γ|² |D̂ℒ^J A|² in place of (𝔲 + 2r² 𝔲⁻¹ |D̂∂_γ|²) |ℒ^J A|² + 2𝔲⁻¹ |∂_γ|² |D̂ℒ^J
+A|².
+
+(b) For every symmetric 2-tensor field A as in [[lem:tl5-hf-sobolev]], [[eq:tl5-hfa-face]] holds with these 𝔳₀ and 𝔴₀,
+taken as in (a), and with 𝔲 + 4|D̂∂_γ| + 4ℓ_γ in place of 𝔲 + 4|D̂∂_γ|.
+
+If α, β and ρ are constant, ℓ_γ = 0 and (a) and (b) are (a) and (b) of [[lem:tl5-hfa-face]].
+
+*Proof.* (a) Let B := ℒ^J A and g_J(v) := ∫_(S³) |B|₀²(γ_ω(v)) dω, the norm at γ_ω(v) being that of the form of its
+leaf. On the leaf of p the form has the numbers α(v_p), β(v_p) and ρ(v_p), so [[eq:tl5-hfd-leaf]] holds there with the
+weights 𝔶_(|J|), and with |A| ≤ 𝔴₀^r |A|₀ at p ([[lem:tl5-hft-face]]) it gives |A(p)|² ≤ 𝔴₀(p)^(2r) C_(E,0)(𝔶)²
+Σ_(|J|≤2) 𝔶_(|J|) g_J(v_p), as in the proof of [[lem:tl5-hfe-face]] (a). Let X₁, X₂, X₃ be a γ₀-orthonormal frame of S³,
+which is parallelizable, taken as fields on the product that have no components along ∂_u and ∂_v and do not depend on
+(u, v), and put V := (∂_u, ∂_v, X₁, X₂, X₃) and ξ := (α, β, ρ, ρ, ρ). Then the fields e_k := V_k/ξ_k are orthonormal for
+h₀, and [∂_γ, V_k] = 0, as ∂_γ = ∂_v − κ′ ∂_u has constant coefficients. So along γ_ω the function B(V_(k₁), …, V_(k_r))
+has the derivative (ℒ_(∂_γ)B)(V_(k₁), …, V_(k_r)), and as ∂_γ v = 1, with the sums over the multi-indices k = (k₁, …,
+k_r) and the derivatives ξ′ in v,
+
+    |B|₀² = Σ_k Π_(i=1)^r ξ_(k_i)⁻² B(V_(k₁), …, V_(k_r))²,
+    (d/dv) |B|₀² = 2⟨B, ℒ_(∂_γ)B⟩₀ − 2 Σ_k (Σ_(i=1)^r ξ′_(k_i)/ξ_(k_i)) B(e_(k₁), …, e_(k_r))².
+
+As −ξ′_k/ξ_k ≤ ℓ_γ for every k, the last term is at most 2r ℓ_γ |B|₀², and 2r ℓ_γ |B|₀² ≤ 2r ℓ_γ 𝔳₀^(2r) |B|², 𝔳₀ being
+that of the point. The first term is at most 𝔳₀^(2r) ((𝔲 + 2r |D̂∂_γ|) |B|² + 𝔲⁻¹ |∂_γ|² |D̂B|²), as in the proof of
+[[lem:tl5-hfa-face]] (a). The function g_J is C¹ on [1/2, v_p], B and α, β, ρ being C¹, with g_J′(v) = ∫_(S³)
+(d/dv) |B|₀² dω. Integrating from 1/2 to v_p, with dω dv = R⁻³ dμ dτ₂/(1 − κκ′) on the face, and using g_J(1/2) ≤
+sup_(S_a) 𝔳₀^(2r) ∫_(S_a) |ℒ^J A|² dω, with the form of S_a, and adding over J with the weights gives (a). (b) As in (a)
+with r = 2, and with |ℒ_(∂_γ)B| ≤ |D̂_(∂_γ)B| + 2|D̂∂_γ| |B| in place of the bound through |D̂B|, as in the proof of
+[[lem:tl5-hfa-face]] (b). If α, β and ρ are constant, ξ′ = 0 and ℓ_γ = 0, and the proofs are those of
+[[lem:tl5-hfa-face]] (a) and (b). ∎
+
+**Lemma {#lem:tl5-hfj-face}** (The steps with the forms along the curves and the whole part with |Ψ|² of the face
+density.) Let 𝔨₀^j := 1/(2Ω̂² (z̲ + κ′ z)) and 𝔨₂^j := max(𝔨₀^j, 𝔨₂′), with 𝔨₂′ as in [[def:tl5-hfp-constants]] and 𝔨₁
+as in [[lem:tl5-hf-sobolev]].
+
+(a) For every C¹ symmetric 2-tensor field Ψ and all numbers α, β, β′ ≥ 0, at every point,
+
+    α |Ψ|² + β |D̂Ψ|² + β′ |D̂_(∂_γ)Ψ|² ≤ max(α 𝔨₀^j, β 𝔨₂′ + β′ 𝔨₁) (e_o[Ψ] + κ′ e_i[Ψ]);
+
+in particular |Ψ|² + |D̂Ψ|² ≤ 𝔨₂^j (e_o[Ψ] + κ′ e_i[Ψ]), and 𝔨₀^j ≤ 𝔨₀ and 𝔨₂′ ≤ 𝔨₂^j ≤ 𝔨₂^a, with 𝔨₀ and 𝔨₂^a as in
+[[lem:tl5-hfa-face]] (c).
+
+(b) In the settings of [[lem:tl5-hfa-c1]] and [[lem:tl5-hfa-zero]], let two families of forms as in
+[[lem:tl5-hfj-forms]] be given for each face Σ₁(a, b), one for the steps of first order and one for those of zeroth
+order, and let 𝔳₀, 𝔴₀ and ℓ_γ be formed with each. Let C₁^j[𝔩_D, 𝔩_J] and C_(1,ϱ)^j be C₁^a[𝔩_D, 𝔩_J] and C_(1,ϱ)^a of
+[[eq:tl5-hfa-c1]] formed with the 𝔳₀ and 𝔴₀ of the first family, with 𝔲₁^a + 6ℓ_γ in place of 𝔲₁^a and with 𝔨₂^j in
+place of 𝔨₂^a, and let C_S^j, C_S^(f,j) and C_S^(h,j) be C_S^a, C_S^(f,a) and C_S^(h,a) of [[eq:tl5-hfa-cs]] formed with
+the 𝔳₀ and 𝔴₀ of the second family, with 𝔲₀^a + 4ℓ_γ in place of 𝔲₀^a and with 𝔨₀^j and 𝔨₂^j in place of 𝔨₀ and 𝔨₂^a.
+Let C₁^j(𝔚), C₁^j, C₁^(Γ,j), C₁^(υ,j)(ΓB) and C₁^(υ,j) be formed from C₁^j[·] as C₁^a(𝔚), C₁^a, C₁^(Γ,a), C₁^(υ,a)(ΓB)
+and C₁^(υ,a) are formed from C₁^a[·] in [[lem:tl5-hfa-c1]], and let V and S of [[lem:tl5-hfa-c1]] (a) and the parts with
+η₀ of the steps, C_(0,0)^h among them, be formed as there with the 𝔳₀ and 𝔴₀ of the family of the step, on the face, on
+S_a and at p. Then (a) and (b) of [[lem:tl5-hfa-c1]] and the conclusions of [[lem:tl5-hfa-zero]] hold with these
+constants in place of those with index a. If the forms of both families are constant along the curves and the constants
+with index a are formed with the same forms and the same weights 𝔲₀ and 𝔲₁, then C_(1,ϱ)^j = C_(1,ϱ)^a, the parts with
+η₀ are those of [[lem:tl5-hfa-c1]] and [[lem:tl5-hfa-zero]], and each other constant of (b) is at most the one with
+index a it replaces.
+
+*Proof.* (a) In the proof of [[lem:tl5-hfa-face]] (c), P₀ = 2Ω̂² (z̲ + κ′ z) |Ψ|², so |Ψ|² = 𝔨₀^j P₀; with this in place
+of |Ψ|² ≤ 𝔨₀ P₀ the rest of that proof holds as written, the left side being at most (β 𝔨₂′ + β′ 𝔨₁) P₁ + α 𝔨₀^j P₀, and
+α = β = 1, β′ = 0 give the bound with 𝔨₂^j. As z > 0 and κ′ > 0, 𝔨₀^j ≤ 𝔨₀, so 𝔨₂^j ≤ 𝔨₂^a.
+
+(b) The proof of [[lem:tl5-hfa-c1]] (a) applies [[lem:tl5-hfa-face]] (a) with r = 3 and 𝔲 = 𝔲₁ to each field. Apply
+[[lem:tl5-hfj-forms]] (a) with the first family in its place: then f := 𝔳₀⁶ R⁻³ (𝔲₁^a + 6ℓ_γ) and W := 𝔳₀⁶ R⁻³
+𝔲₁⁻¹ |∂_γ|², with the 𝔳₀ of the family, are nonnegative continuous functions on the face, which is all that proof uses
+of them, and V and S are formed with the 𝔳₀ of the family on the face and on S_a; with (a) in place of
+[[lem:tl5-hfa-face]] (c), which that proof uses only through the bounds of 𝒟_g² and 𝒥_g² by (1 − κκ′) 𝔨₂′ ε_g and (1 −
+κκ′) 𝔨₂^a ε_g, the rest of it holds as written, with 𝔨₂^j, and gives (a) of [[lem:tl5-hfa-c1]] with C₁^j[𝔩_D, 𝔩_J] and
+with the 𝔴₀(p) of the family. The proof of [[lem:tl5-hfa-c1]] (b) uses only (a) of that lemma and the bounds of V and S,
+which give C_(1,ϱ)^j and the parts with η₀ formed with the family; so (b) holds with the constants with index j. The
+proof of [[lem:tl5-hfa-zero]] applies [[eq:tl5-hfa-face]] with 𝔲 = 𝔲₀ to each Ψ_B; with [[lem:tl5-hfj-forms]] (b) and
+the second family in its place its face term carries 𝔲₀^a + 4ℓ_γ in place of 𝔲₀^a and the 𝔳₀ of the family, and its
+terms on S_a the 𝔳₀ of S_a; with (a) in place of [[lem:tl5-hfa-face]] (c), and the inequality 6𝔨₀^j ≤ 7𝔨₂^j in place of
+6𝔨₀ ≤ 7𝔨₂^a, the rest of it holds as written, with 𝔨₀^j and 𝔨₂^j, which gives its conclusions with C_S^j, C_S^(f,j) and
+C_S^(h,j). If the forms are constant along the curves, ℓ_γ = 0 and 𝔳₀ and 𝔴₀ are those of [[lem:tl5-hfa-face]], so
+C_(1,ϱ)^j = C_(1,ϱ)^a, the parts with η₀ are unchanged, and the functions under the suprema of the other constants
+differ from those of [[eq:tl5-hfa-c1]] and [[eq:tl5-hfa-cs]] only by 𝔨₀^j and 𝔨₂^j in place of 𝔨₀ and 𝔨₂^a, in which
+they are nondecreasing, their coefficients being nonnegative; so each is at most its counterpart with index a for the
+same weights and the same 𝔩_D, 𝔩_J, and C₁^(υ,j)(ΓB) = K_♯^υ(p) C₁^j[𝔩̃_D, 𝔩̃_J] and the largest of the C₁^j({B}) are at
+most C₁^(υ,a)(ΓB) and C₁^a. ∎
+
+**Lemma {#lem:tl5-hfj-conv}** (The conversion into the densities through their parts.) Let 𝔫 be a continuous function on
+D̄ with values in [0, 1], put 𝔨_o := max(1/c, 𝔫/z̲) and 𝔨_i := max(1, (1 − 𝔫)/z), and
+
+    𝔣^o := √2 Ω̂ 𝔨_o (1/𝔨_o + c/𝔨_i)^(1/2),      𝔣^i := √2 Ω̂ 𝔨_i (1/𝔨_o + c/𝔨_i)^(1/2).
+
+At the points where 𝔣^o ≤ 𝔣₂^o and 𝔣^i ≤ 𝔣₂^i, with 𝔣₂^o and 𝔣₂^i as in [[lem:tl5-hfv-conv]], put 𝔣₂^(o,j) := 𝔣^o and
+𝔣₂^(i,j) := 𝔣^i, and at the other points 𝔣₂^(o,j) := 𝔣₂^o and 𝔣₂^(i,j) := 𝔣₂^i. Then 𝔣₂^(o,j) ≤ 𝔣₂^o and 𝔣₂^(i,j) ≤ 𝔣₂^i
+everywhere, and for every family of fields as in [[prop:tl5-hf-linear-n]], with 𝒥_g and the weighted sums e_o, e_i of
+it,
+
+    2Ω̂² 𝒥_g² ≤ 𝔨_o e_o + 𝔨_i e_i,      2Ω̂² 𝒥_g (√e_o + √c √e_i) ≤ 𝔣₂^(o,j) e_o + 𝔣₂^(i,j) e_i.      {#eq:tl5-hfj-conv}
+
+*Proof.* For one field Ψ put P_o := c Ω̂² (|w₊|² + |∇̸Ψ|²) and P_i := Ω̂² (|w₋|² + |∇̸Ψ|²), with w_± and ∇̸Ψ as in
+[[def:tl5-hf-current]]. By [[lem:tl5-hf-densities]], e_o[Ψ] = P_o + 2Ω̂² z̲ |Ψ|² and e_i[Ψ] = P_i + 2Ω̂² z |Ψ|², and by
+[[eq:tl5-hf-coercive]], 2Ω̂² |D̂Ψ|² = Ω̂² (|w₊|² + |w₋|²) + 2Ω̂² |∇̸Ψ|² = P_o/c + P_i. Writing 2Ω̂² |Ψ|² = (𝔫/z̲) 2Ω̂²
+z̲ |Ψ|² + ((1 − 𝔫)/z) 2Ω̂² z |Ψ|²,
+
+    2Ω̂² (|Ψ|² + |D̂Ψ|²) = (1/c) P_o + (𝔫/z̲) 2Ω̂² z̲ |Ψ|² + P_i + ((1 − 𝔫)/z) 2Ω̂² z |Ψ|² ≤ 𝔨_o e_o[Ψ] + 𝔨_i e_i[Ψ],
+
+each of the four terms being nonnegative and their coefficients at most 𝔨_o, 𝔨_o, 𝔨_i and 𝔨_i. Multiplying by the
+weights μ^|C| and adding over the family gives the first inequality of [[eq:tl5-hfj-conv]]. By the Cauchy–Schwarz
+inequality, √e_o + √c √e_i = 𝔨_o^(−1/2) (𝔨_o e_o)^(1/2) + (c/𝔨_i)^(1/2) (𝔨_i e_i)^(1/2) ≤ (1/𝔨_o + c/𝔨_i)^(1/2) (𝔨_o
+e_o + 𝔨_i e_i)^(1/2), and 2Ω̂² 𝒥_g ≤ √2 Ω̂ (𝔨_o e_o + 𝔨_i e_i)^(1/2) by the first inequality; so 2Ω̂² 𝒥_g (√e_o + √c
+√e_i) ≤ √2 Ω̂ (1/𝔨_o + c/𝔨_i)^(1/2) (𝔨_o e_o + 𝔨_i e_i) = 𝔣^o e_o + 𝔣^i e_i. This is the second inequality at the points
+where 𝔣₂^(o,j) = 𝔣^o and 𝔣₂^(i,j) = 𝔣^i; at the other points it is that of [[lem:tl5-hfv-conv]]. The comparison holds by
+the definition. ∎
+
+**Definition {#def:tl5-hfj-constants}** (The constants with index j.) Let N = 4 or N ≥ 6, let υ, 𝔲₀, 𝔲₁, the setting and
+the constants with index a be as in [[def:tl5-hfa-constants]], let two families of forms along the curves be given for
+each face, as in [[lem:tl5-hfj-face]] (b), and let 𝔫 be a continuous function on D̄ with values in [0, 1]. The constants
+with index j are the constants with index a formed with C₁^j(𝔚), C₁^j, C₁^(Γ,j), C_(1,ϱ)^j, C₁^(υ,j)(ΓB), C₁^(υ,j),
+C_S^j, C_S^(f,j) and C_S^(h,j) of [[lem:tl5-hfj-face]] in place of C₁^a(𝔚), C₁^a, C₁^(Γ,a), C_(1,ϱ)^a, C₁^(υ,a)(ΓB),
+C₁^(υ,a), C_S^a, C_S^(f,a) and C_S^(h,a), with the parts with η₀ of the steps formed with the families of forms, with
+𝔣₂^(o,j) and 𝔣₂^(i,j) of [[lem:tl5-hfj-conv]] in place of 𝔣₂^o in 𝔞_(o,s) and 𝔟_(o,s) and of 𝔣₂^i in 𝔞_(i,s) and
+𝔟_(i,s), in their forms with index a, wherever these enter, and in every constant formed from these: for N = 4 among
+them 𝔨_rec^a, 𝔨_rec^(ϱ,a), 𝔨_rec^(0,r), C_P^(0,a), C_P^v, C_(P,ϱ)^v, 𝔎, 𝔎^D, S_F, 𝔯 and 𝔰_*, and for N ≥ 6 the
+𝔨_rec^a(B) and 𝔐_a^(m) with their 𝔐_p^(m), C_P^(0,a), C_(∞,μ)^(m), C_P^♮, 𝔎, 𝔎^D, S_F, 𝔯 and 𝔰_*. Let 𝔨_rec^j,
+𝔨_rec^(ϱ,j), 𝔨_rec^(0,j), 𝔨_rec^j(B), 𝔐_j^(m) and C_P^(0,j) = max(𝔤₁ C_S^(h,j), C_S^(f,j)) be 𝔨_rec^a, 𝔨_rec^(ϱ,a),
+𝔨_rec^(0,r), 𝔨_rec^a(B), 𝔐_a^(m) and C_P^(0,a) so formed, let S_F^j, S_M^j, ε_M^j and 𝔯^j be S_F^a, S_M^a, ε_M^a and 𝔯^a
+formed with them, let ε^j be ε^a so formed, and put
+
+    η_j := 1 − max(ϑ₁, ϑ₂) − 𝔯^j,      A_j := η_j^(−1/2) δ_w + η_j⁻¹ (ε^j + ε_M^j),      B_j := η_j⁻¹ (S_F^j + S_M^j).
+
+For a number 𝔜 ≥ 0 let 𝔰_*^j[𝔜] be 𝔰_*^a[𝔜] formed with the constants with index j, and, when 4A_j B_j < 1, put
+
+    Y_j := 2A_j/(1 + (1 − 4A_j B_j)^(1/2)),      𝔰_*^j := 𝔰_*^j[Y_j].                            {#eq:tl5-hfj-constants}
+
+**Theorem {#thm:tl5-hfj4}** (Level four, with the forms along the curves and the parts with |Ψ|² of both densities.) Let
+N = 4. In the setting of [[thm:tl5-hfa4]], with route (𝔰), a continuous function υ > 0 on D̄, positive continuous
+functions 𝔲₀ and 𝔲₁ on D̄, two families of forms along the curves for each face, a continuous function 𝔫 on D̄ with
+values in [0, 1] and the constants with index j of [[def:tl5-hfj-constants]], suppose: (a) η₀ < 𝔰₁^v; (b) the rates (1 −
+ϑ₁) a_o, (1 − ϑ₂) a_i are admissible for (𝔅_N, E_o^N, E_i^N); (c) η_j > 0, the closing condition
+
+    4 A_j B_j = 4 η_j^(−3/2) (δ_w + η_j^(−1/2) (ε^j + ε_M^j)) (S_F^j + S_M^j) < 1,                {#eq:tl5-hfj-closing4}
+
+and 𝔰_*^j < 𝔰₁^v. Then there is a solution g of the reduced problem on D^κ with Y_σ(g) ≤ Y_j for every σ ∈ [1/2, v*],
+and the other conclusions of [[thm:tl5-hf4]] hold with 𝔰_*^j in place of 𝔰_*. If the forms of both families are constant
+along the curves and the constants with index a are formed with them and with the same υ, 𝔲₀ and 𝔲₁, each constant with
+index j is at most the one with index a it replaces, ε^j = ε^a, η_j ≥ η_a, A_j ≤ A_a, B_j ≤ B_a, Y_j ≤ Y_a and 𝔰_*^j ≤
+𝔰_*^a; so the hypotheses of [[thm:tl5-hfa4]] imply these, for every 𝔫.
+
+*Proof.* The proof of [[thm:tl5-hfa4]] applies with the constants with index j, ε^j, 𝔯^j, η_j, A_j, B_j, Y_j, 𝔰_*^j[𝔜]
+and [[eq:tl5-hfj-closing4]] in place of those with index a, with two changes.
+
+*The steps of zeroth and first order.* By [[lem:tl5-hfj-face]] (b) these steps give their bounds of Ψ_B(p), of h(p), of
+D̂Ψ_B(p) and of the families with C_S^j, C_S^(f,j), C_S^(h,j), C₁^j, C₁^j(𝔚) and C_(1,ϱ)^j in place of C_S^a, C_S^(f,a),
+C_S^(h,a), C₁^a, C₁^a(𝔚) and C_(1,ϱ)^a, with their parts with η₀ formed with the families of forms, and
+[[eq:tl5-hfr-fam]] holds with C₁^(υ,j)(ΓB) and C_(1,ϱ)^j. The bounds at a point and on the faces that are formed from
+these steps, the bound of 𝔰_P at a point among them, are formed in the same way for all values of their constants, as in
+the proof of [[thm:tl5-hfa4]]; so they hold with the constants with index j, and 𝔰_P is bounded with 𝔨_rec^j,
+𝔨_rec^(ϱ,j) and 𝔨_rec^(0,j).
+
+*The conversion in the bulk.* In Step 2 of the proof of [[thm:tl5-hfv]], which the proofs of the later theorems apply,
+the terms with 𝒥_g are converted into the densities by [[lem:tl5-hfv-conv]]. Use [[lem:tl5-hfj-conv]] in its place: then
+𝔣₂^(o,j) multiplies the densities e_o and 𝔣₂^(i,j) the densities e_i, pointwise, in place of 𝔣₂^o and 𝔣₂^i. The products
+in S_F and their parts with ϱ and η₀ in 𝔯 are formed from this bound in the same way for every pair of nonnegative
+functions that satisfies the second inequality of [[eq:tl5-hfj-conv]], the factors of e_o entering 𝔞_(o,s) and 𝔟_(o,s)
+and those of e_i entering 𝔞_(i,s) and 𝔟_(i,s); so Step 3 and the rest of the proof hold with S_F^j and 𝔯^j.
+
+For the last claim let the forms be constant along the curves. By [[lem:tl5-hfj-face]] (b) and [[lem:tl5-hfj-conv]] each
+replaced number is then at most the one it replaces, C_(1,ϱ)^j = C_(1,ϱ)^a and the parts with η₀ are unchanged. Every
+constant with index a is nondecreasing in these numbers, through maxima, sums, products, integrals and suprema with
+nonnegative coefficients; so each constant with index j is at most the one it replaces, and ε^j = ε^a, the only replaced
+numbers in ε^a being parts with η₀, which are unchanged. Then η_j ≥ η_a, A_j ≤ A_a and B_j ≤ B_a; Y = 2A/(1 + (1 −
+4AB)^(1/2)) is nondecreasing in A and in B, so Y_j ≤ Y_a; and 𝔰_*^j = 𝔰_*^j[Y_j] ≤ 𝔰_*^j[Y_a] ≤ 𝔰_*^a[Y_a] = 𝔰_*^a, as
+𝔰_*^a[𝔜] is nondecreasing in 𝔜 and in the constants. ∎
+
+**Theorem {#thm:tl5-hfj}** (The levels N ≥ 6, with the forms along the curves and the parts with |Ψ|² of both
+densities.) Let N ≥ 6. In the setting of [[thm:tl5-hfa]], with either route of [[eq:tl5-hff-routes]], a continuous
+function υ on D̄ with values in [1/7, 7], positive continuous functions 𝔲₀ and 𝔲₁ on D̄, two families of forms along the
+curves for each face, a continuous function 𝔫 on D̄ with values in [0, 1] and the constants with index j of
+[[def:tl5-hfj-constants]], suppose: (a) η₀ < 𝔰₁^v; (b) the rates (1 − ϑ₁) a_o, (1 − ϑ₂) a_i are admissible for (𝔅_N,
+E_o^N, E_i^N); (c) η_j > 0, the closing condition
+
+    4 A_j B_j = 4 η_j^(−3/2) (δ_w + η_j^(−1/2) ε^j) S_F^j < 1,                                     {#eq:tl5-hfj-closing}
+
+and 𝔰_*^j < 𝔰₁^v. Then there is a solution g of the reduced problem on D^κ with Y_σ(g) ≤ Y_j for every σ ∈ [1/2, v*],
+and the other conclusions of [[thm:tl5-hf]] hold with 𝔰_*^j in place of 𝔰_*. If the forms of both families are constant
+along the curves and the constants with index a are formed with them and with the same υ, 𝔲₀ and 𝔲₁, each constant with
+index j is at most the one with index a it replaces, ε^j = ε^a, η_j ≥ η_a, A_j ≤ A_a, B_j ≤ B_a, Y_j ≤ Y_a and 𝔰_*^j ≤
+𝔰_*^a; so the hypotheses of [[thm:tl5-hfa]] imply these, for every 𝔫.
+
+*Proof.* The proof of [[thm:tl5-hfa]] with the chosen route applies with the constants with index j, ε^j, 𝔯^j, η_j, A_j,
+B_j, Y_j, 𝔰_*^j[𝔜] and [[eq:tl5-hfj-closing]] in place of those with index a, S_M and ε_M being 0 at N ≥ 6, with two
+changes. First, the steps of zeroth and first order give their bounds with the constants with index j, by
+[[lem:tl5-hfj-face]] (b), and the bounds formed from them hold with the constants with index j, as in the proof of
+[[thm:tl5-hfj4]]; route (𝔯) takes C_P^(0,j) in 𝔯_ϱ^f, through the bound of 𝔰_P⁰. At each point p at which a bound of
+𝔰_g^(m), 0 ≤ m ≤ N − 4, or of 𝔰 is formed, [[lem:tl5-hfr-low]] applies with υ = υ(p) as in the proof of [[thm:tl5-hfa]]:
+its leading term by [[eq:tl5-hfr-fam]] with C₁^(υ,j)(ΓB) and C_(1,ϱ)^j, the jets μ^((|B|+4)/2) |D̂Ψ_B| and
+μ^((|B|+4)/2) |Ψ_B| with C₁^j({B}), C_S^(f,j) and C_S^(h,j), and the couplings through L_g with 𝔐_p^(m) formed with
+C_S^(h,j), C_S^(f,j) and the C₁^j(𝔚_b); so the step holds with 𝔐_j^(m) in place of 𝔐_a^(m), its parts with ϱ and η₀
+being formed as in the proof of [[thm:tl5-hfa]], which shows that they are at most those of the step for every value of
+the parts with ϱ and η₀ of the bounds of one jet. Second, the conversion of the terms with 𝒥_g in the bulk uses
+[[lem:tl5-hfj-conv]], as in the proof of [[thm:tl5-hfj4]], so S_F and 𝔯 hold with S_F^j and 𝔯^j. The bounds at a point
+of 𝔰_g^(m) and of 𝔰 are formed in the same way for all values of their constants; so the proof holds with the constants
+with index j. The last claim follows from [[lem:tl5-hfj-face]] (b) and [[lem:tl5-hfj-conv]] as in the proof of
+[[thm:tl5-hfj4]], with C₁^(υ,j)(ΓB) ≤ C₁^(υ,a)(ΓB) for every B. ∎
+
+**Remark {#rem:tl5-hfj-what}** (What changes.) In [[lem:tl5-hfe-face]] and [[lem:tl5-hfa-face]] the form h₀ has constant
+coefficients, so ℒ_(∂_γ) h₀ = 0 and the derivative of |B|₀² along the curves is 2⟨B, ℒ_(∂_γ)B⟩₀; the factor 𝔴₀(p)^(2r)
+sup 𝔳₀^(2r) then compares, through one form, the metric at p with that at every point of the face. In
+[[lem:tl5-hfj-forms]] only the inequality on the leaf of p needs the form of [[lem:tl5-hft-leaf]] there; the other
+leaves enter through the comparison |·|₀ ≤ 𝔳₀^r |·| at their own points, and the form may change from leaf to leaf at
+the cost 2r ℓ_γ |B|₀², where it decreases towards p. The supremum over the face still contains the leaf of p, so no
+family gives a constant with a supremum over the face below the one formed with the supremum over that leaf alone, with
+the form of that leaf and ℓ_γ = 0; and a fixed form times λ(v)², λ ≥ 1 decreasing to 1 at p, is a weight λ^(−2r) along
+the curves under the supremum, which lowers the contributions of the earlier leaves at the cost −2r λ′/λ in 𝔲₁^a + 6ℓ_γ,
+small where 𝔲₁ is large, and in 𝔲₀^a + 4ℓ_γ; the two steps may take different families, and constant forms give the
+constants of [[lem:tl5-hfa-c1]] and [[lem:tl5-hfa-zero]] with 𝔨₀^j and 𝔨₂^j. The densities e_o and e_i each hold a part
+with |Ψ|², 2Ω̂² z̲ |Ψ|² and 2Ω̂² z |Ψ|², beside their parts with the derivatives. On the faces Σ₁, [[lem:tl5-hfa-face]]
+(c) bounds |Ψ|² through the part of e_o; the part of κ′ e_i adds κ′ z to z̲, so that 𝔨₀^j/𝔨₀ = z̲/(z̲ + κ′ z), and 𝔨₂^j
+< 𝔨₂^a at the points where 𝔨₀ > 𝔨₂′. In the bulk, [[lem:tl5-hfv-conv]] bounds 2Ω̂² 𝒥_g² by (1/z̲ + 1/c) e_o + e_i, the
+constant 1/z̲ of |Ψ|² and the constant 1/c of the derivatives added; [[lem:tl5-hfj-conv]] takes a share 𝔫 of |Ψ|² from
+e_o and the rest from e_i, and combines each constant of |Ψ|² with that of the derivatives through the same density by
+their maximum. With 𝔫 = 0, at a point where z ≤ 1, 𝔨_o = 1/c and 𝔨_i = 1/z, so 𝔣^o = √2 Ω̂ ((1 + z)/c)^(1/2) and 𝔣^i =
+√2 Ω̂ (c (1 + z))^(1/2)/z; at a point where c/z̲² + 1/z̲ > 2, where 𝔣₂^o = 𝔣₂^i = 𝔣₂ = 2Ω̂ (1 + 1/z̲ + 1/c)^(1/2), the
+ratios are 𝔣^o/𝔣₂ = ((1 + z)/(2c (1 + 1/z̲ + 1/c)))^(1/2) < ((1 + z) z̲/(2c))^(1/2) and 𝔣^i/𝔣₂ = (c (1 + z)/(2z² (1 +
+1/z̲ + 1/c)))^(1/2) < (c (1 + z) z̲/2)^(1/2)/z. The new factors are taken only where both are at most the old ones, so
+no factor rises, whatever 𝔫 is. The weights 𝔲₀, 𝔲₁, 𝔲_M, 𝔶₀, 𝔶₁ and 𝔶₀^h, the recovery with its constants, 𝔣₀ and 𝔣₁,
+the products with no factor at a point at level four, where [[lem:tl5-hfe-face]] (c) is kept with its forms, the routes,
+the thresholds 𝔰₀ and 𝔰₁^v and the rates are unchanged. As for [[thm:tl5-hf]] and [[thm:tl5-hf4]], the hypotheses of
+[[thm:tl5-hfj4]] and [[thm:tl5-hfj]] are established in this paper for no background at 10 l5.
+[[sec:tl5-hfpsi]] bounds the nonlinear terms at the orders of their factors ([[thm:tl5-hfpsi4]], [[thm:tl5-hfpsi]]).
+
+### The nonlinear terms of the recovery at the orders of their factors {#sec:tl5-hfpsi}
+
+This section bounds the nonlinear terms of the recovery of second derivatives at the orders of their factors, at level
+four and at the levels N ≥ 6, and uses the bound in two places. In the bounds of the second derivatives over a family of
+words through the recovery ([[lem:tl5-hfp-words]], [[lem:tl5-hfu-fam]] and the lemmas that repeat their proofs), the
+nonlinear terms 𝔑′_C of a word C, |C| ≤ N − 1, are bounded as in the proof of [[lem:tl5-hfz-words]] (b): each monomial
+by its background norm, by 𝔰 for its low factors and, for its remaining factor, by 2μ^(−(|C|+1)/2) 𝒥_g or by the bound 𝔐
+of the second derivatives of the words of length at most |C|. This gives 𝔵^z (2μ^(−(|C|+1)/2) 𝒥_g + 𝔐) for every pair
+(J, B), C = JB, and the count (43n)^(1/2) of the pairs in the nonlinear parts of 𝔩_D(𝔚) and 𝔩_J(𝔚). The remaining factor
+carries a word K of the letters of C that the background factors leave, |K| ≤ |C| − b if b letters are on the
+background, and it needs only the weight of its own words: μ^(−|K|/2) 𝒥_g bounds it if it is Ψ_K or D̂Ψ_K, and if it is
+D̂²Ψ_K the bound of the words of length |K| < |C|, with |K| ≤ |C| − b − 1 unless K carries every letter that the
+background factors leave. So its bound carries the factor μ^((b+1)/2) against μ^(−(|C|+1)/2), except in the monomials
+where it is a second derivative carrying all those letters, which have b ≥ 1 ([[lem:tl5-hfpsi-nl]]). These monomials
+belong to the terms H₁^(λσ) D̂_λD̂_σ h and H₂^(λσ) D̂_λD̂_σ h of the second expansion, their other factors carrying no
+letter, and their part of the count 𝔠^♮_n(ν′) is an explicit number 𝔠^(H)_n(ν′) ([[lem:tl5-hfpsi-count]]). With 𝔠^ψ_n :=
+μ^(1/2) 𝔠^♮_n(μ) + (1 − μ^(1/2)) 𝔠^(H)_n(μ) in place of 𝔠^♮_n(μ) in the constant of the absorption, the nonlinear terms
+are at most 𝔵^ψ μ^(−(|C|+1)/2) (2𝒥_g + X) + 𝔵^z P, where X and P are the parts with 𝒟_g and 𝒥_g and with ϱ of the bounds
+of the shorter words and 𝔵^ψ ≤ 𝔵^z; the part with ϱ keeps 𝔵^z. So the numerators k₁^D 𝔵^z and 𝔵^z (k₁^p − k₁^D + 2) of
+the nonlinear parts of 𝔩_D(𝔚) and 𝔩_J(𝔚), in all their forms, and 𝔵^z (k₁^(j,μ,p) + 2) in 𝔩(𝔙), take 𝔵^ψ in place of
+𝔵^z, while the denominators 1 − 𝔵^z and the counts of the pairs stay. The same orders give the same gain in the
+nonlinear terms of the bounds at a point, where the second derivatives at low levels are absorbed into 𝔰_g^(m): with
+option (b) of [[def:tl5-hft-constants]] the factor (1 − 𝔵^z)⁻¹ in front of the maxima of these bounds becomes (1 −
+𝔵^ψ)⁻¹, and at level four (1 − 𝔵^ψ_q)⁻¹, 𝔵^ψ_q formed with ν = μ^θ ([[lem:tl5-hfpsi-point]];
+[[def:tl5-hfpsi-constants]], [[thm:tl5-hfpsi4]], [[thm:tl5-hfpsi]]). The closing conditions are
+[[eq:tl5-hfpsi-closing4]] and [[eq:tl5-hfpsi-closing]]; every new constant is at most the one it replaces, and the
+earlier closing conditions remain valid. The notation is that of [[sec:tl5-hfj]].
+
+**Lemma {#lem:tl5-hfpsi-count}** (The monomials whose second derivative carries the letters.) Let h be as in
+[[def:tl5-hfg-graded]], p a point with 𝔰(p) ≤ 𝔰_♭ and I a word with n := |I| ≤ N, and consider the monomials of ℒ^I N(h)
+− H^(αβ) D̂_αD̂_β Ψ_I in the second expansion, with ν, b and q as in [[lem:tl5-hfs-quadratic]] (b). Call a monomial
+exceptional if one of its solution factors is D̂²Ψ_K with |K| = n − b. Put b̄^♮_g(0) := 𝔤₀ and, for 1 ≤ k ≤ N, with A(k)
+as in [[def:tl5-hfs-bounds]],
+
+    b̄^♮_g(k) := Σ_(a∈A(k)) (k!/(a₁! ⋯ a_r!)) 𝔤₁^(r+1) Λ_(a₁) ⋯ Λ_(a_r),
+    𝔠^(H)_n := Σ³_n λ^♮_(k₁) λ^♮_(k₂) − 1 + 𝔰_♭ (Σ⁴_n b̄^♮_g(k₁) λ^♮_(k₂) λ^♮_(k₃) − 𝔤₀),          {#eq:tl5-hfpsi-count}
+
+the functions summed not depending on the last of their arguments, and for ν′ ∈ (0, 1] let 𝔠^(H)_n(ν′) be 𝔠^(H)_n formed
+with ν′^(a/2) Λ_a in place of Λ_a for every a, as 𝔠^♮_n(ν′) is formed in [[def:tl5-hfs-bounds]]. Then every exceptional
+monomial has b ≥ 1, its other solution factors carry no letter, and it is a monomial of H₁^(λσ) D̂_λD̂_σ h or of H₂^(λσ)
+D̂_λD̂_σ h, with H₁ and H₂ as in the proof of [[lem:tl5-hfg-quadratic]]. For every ν′ ∈ (0, 1], the first sum over the
+exceptional monomials and the second over the others,
+
+    Σ ν ν′^(b/2) 𝔰(p)^(q−2) ≤ 𝔠^(H)_n(ν′),      Σ ν ν′^(b/2) 𝔰(p)^(q−2) ≤ 𝔠^♮_n(ν′) − 𝔠^(H)_n(ν′);
+
+and 0 ≤ 𝔠^(H)_n(ν′) ≤ ν′^(1/2) 𝔠^(H)_n.
+
+*Proof.* By (i)–(iv) of the proof of [[lem:tl5-hf-quadratic]] and by [[lem:tl5-hfs-quadratic]] (a), the expansions of
+ℒ^K h, ℒ^K D̂h, ℒ^K g⁻¹ and ℒ^K ĝ⁻¹ have no solution factor that is a second derivative, and that of ℒ^K D̂²h has one
+only in its term D̂²Ψ_K, its other monomials having one solution factor D̂Ψ_C or Ψ_C; and D̂²h occurs in N(h) only in
+H^(λσ) D̂_λD̂_σ h, which the second expansion writes as H₁^(λσ) D̂_λD̂_σ h + H₂^(λσ) D̂_λD̂_σ h, with H₁ = −ĝ⁻¹ h ĝ⁻¹
+and H₂ = g⁻¹ h ĝ⁻¹ h ĝ⁻¹. The solution factors of a monomial carry the n − b letters not on its background factors,
+disjointly; so in an exceptional monomial the other solution factors carry no letter: the factors h of H₁ and H₂ are not
+differentiated, and in the expansion of ℒ^(K₁) g⁻¹ of [[lem:tl5-hfs-quadratic]] (a) each block ℒ^(B_i) g contributes its
+part ℒ^(B_i) ĝ. If b = 0 the monomial is H₁^(αβ) D̂_αD̂_β Ψ_I or H₂^(αβ) D̂_αD̂_β Ψ_I, which are subtracted; so b ≥ 1.
+The proof of [[lem:tl5-hfs-quadratic]] (b) bounds the sum of [[eq:tl5-hfs-sum]] term by term: for each term of Q and of
+R₃ and each distribution of the letters of I over its factors, by the product of the bounds of (a) for the expansions of
+the factors, formed with ν′^(a/2) Λ_a and ν′^(a/2) Λ^R_a. Each of these bounds is a sum of nonnegative parts, one for
+each kind of monomial of the expansion, so the product, multiplied out, is a sum of nonnegative parts, each bounding the
+monomials of one choice of kinds, and 𝔠^♮_n(ν′) is the sum of all these parts, those of the subtracted monomials being
+removed by the terms −1 and −𝔤₀. For H₁^(λσ) D̂_λD̂_σ h, with k₁, k₂, k₃ and k₄ letters on ĝ⁻¹, h, ĝ⁻¹ and D̂²h, the
+product is (n!/(k₁! k₂! k₃! k₄!)) λ^♮_(k₁) λ^♮_(k₃) β₂^♮(k₄), in which the part 1 of β₂^♮(k₄) bounds D̂²Ψ_(K₄) and
+β₂^♮(k₄) − 1 the other monomials of ℒ^(K₄) D̂²h. The exceptional monomials of this term are those with k₂ = 0 and the
+factor D̂²Ψ_(K₄), the subtracted one apart, and their parts add up to Σ³_n λ^♮_(k₁) λ^♮_(k₂) − 1, the letters of ĝ⁻¹,
+ĝ⁻¹ and D̂²h being counted by k₁, k₂ and k₃. The monomials of H₂^(λσ) D̂_λD̂_σ h have q ≥ 3 and their parts carry the
+factor 𝔰_♭; with k₁, …, k₆ letters on g⁻¹, h, ĝ⁻¹, h, ĝ⁻¹ and D̂²h, the product is (n!/(k₁! ⋯ k₆!)) b^♮_g(k₁) λ^♮_(k₃)
+λ^♮_(k₅) β₂^♮(k₆). For k₁ ≥ 1, b^♮_g(k₁) is the sum over a ∈ A(k₁) of (k₁!/(a₁! ⋯ a_r!)) 𝔤₁^(r+1) (Λ_(a₁) + 1) ⋯
+(Λ_(a_r) + 1), and, multiplying out, the part Λ_(a₁) ⋯ Λ_(a_r) bounds the monomials in which every block is ℒ^(B_i) ĝ,
+the other parts those with a block Ψ_(B_i); for k₁ = 0 the factor g⁻¹ carries no letter and its bound is b^♮_g(0) = 𝔤₀ =
+b̄^♮_g(0). So the exceptional monomials of this term are those of the parts 𝔰_♭ (n!/(k₁! ⋯ k₆!)) b̄^♮_g(k₁) λ^♮_(k₃)
+λ^♮_(k₅) with k₂ = k₄ = 0 and the part 1 of β₂^♮(k₆), the subtracted one apart, which add up to 𝔰_♭ (Σ⁴_n b̄^♮_g(k₁)
+λ^♮_(k₂) λ^♮_(k₃) − 𝔤₀). As every part is nonnegative, the parts of the exceptional monomials add up to 𝔠^(H)_n(ν′) and
+those of the others to 𝔠^♮_n(ν′) − 𝔠^(H)_n(ν′), which gives both inequalities. For the last claim, the terms that remain
+in 𝔠^(H)_n(ν′) after the subtractions have k₁ + k₂ ≥ 1, respectively k₁ + k₂ + k₃ ≥ 1, and λ^♮_k(ν′) = ν′^(k/2) λ^♮_k
+and b̄^♮_g(k) formed with ν′ is ν′^(k/2) b̄^♮_g(k) for k ≥ 1, as the a of their factors Λ_a add up to k; so each carries
+a factor at most ν′^(1/2). ∎
+
+**Lemma {#lem:tl5-hfpsi-nl}** (The nonlinear terms of the recovery at the orders of their factors.) In the setting of
+[[lem:tl5-hfz-abs]], with 𝔰 ≤ 𝔰₁^v on Q(a, b), put, with 𝔠^(H)_n(μ) of [[lem:tl5-hfpsi-count]] and the maps 𝔔_CJ of
+[[def:tl5-hf-coupling]],
+
+    𝔠^ψ_n := μ^(1/2) 𝔠^♮_n(μ) + (1 − μ^(1/2)) 𝔠^(H)_n(μ),
+    k₃^ψ := (8/5) max_(|C|≤N−1) (𝔠^ψ_(|C|) + Σ_(J≠C) μ^((|C|−|J|)/2) ‖𝔔_CJ‖ (𝔠^ψ_(|J|) + 1)),
+    𝔵^ψ := 𝔰₁^v sup_(D^κ) (5/8) (1 − 𝔰₁^v)⁻¹ k₃^ψ,                                                     {#eq:tl5-hfpsi-x}
+
+and let ω := 1 for the steps of [[lem:tl5-hfs-linfty]] and [[lem:tl5-hft-small]] (a), ω := μ for those of
+[[lem:tl5-hft-small]] (b) and ω := ν for those of [[lem:tl5-hfq-theta]], so that the constant k₃ of the absorption in
+the chosen set, of [[lem:tl5-hfy-abs]], is k₃^♮(ω) of [[lem:tl5-hft-small]] (b), with k₃^♮(1) = k₃^♮. Let q be a point
+of Q(a, b), C a word with |C| ≤ N − 1, 𝔑′_C as in the proof of [[lem:tl5-hfz-words]] (b), and X, P ≥ 0 numbers such that
+at q, for every word C′ with |C′| < |C|,
+
+    |D̂²Ψ_(C′)| ≤ μ^(−(|C′|+1)/2) X + ω^((|C|−|C′|)/2) P.
+
+Then at q
+
+    (1 − 𝔰₁^v)⁻¹ |𝔑′_C| ≤ 𝔵^ψ μ^(−(|C|+1)/2) (2𝒥_g + X) + 𝔵^z P.                                      {#eq:tl5-hfpsi-nl}
+
+Moreover 𝔠^ψ_n ≤ 𝔠^♮_n(μ), k₃^ψ ≤ k₃^♮(μ) ≤ k₃^♮(ω) and 𝔵^ψ ≤ 𝔵^z.
+
+*Proof.* By [[def:tl5-hf-coupling]], 𝔑′_C = 𝔑_C + Σ_(J≠C) 𝔔_CJ (𝔑_J + H^(αβ) D̂_αD̂_βΨ_J), with 𝔑_J := ℒ^J N(h) − H^(αβ)
+D̂_αD̂_βΨ_J and |J| < |C| for J ≠ C. At q, 𝔰 ≤ 𝔰₁^v ≤ 𝔰₀/2 ≤ 𝔰_♭. Take a monomial of some 𝔑_J, J = C or |J| < |C|, in
+the second expansion, with background norm ν_m (with its coefficient, ν of [[eq:tl5-hfs-sum]]), b letters on its
+background factors and q′ solution factors. As |J| ≤ N − 1, it has at most one high factor, by
+[[lem:tl5-hfg-quadratic]]; let Φ be that factor if there is one and any solution factor otherwise. The other solution
+factors are low quantities, so at q the monomial is at most ν_m 𝔰^(q′−1) |Φ|, as in the proof of
+[[lem:tl5-hf-quadratic]]. The factor Φ carries a word K of letters with |K| ≤ |J| − b. If Φ is Ψ_K or D̂Ψ_K, then
+μ^(|K|/2) |Φ| ≤ 𝒥_g, so |Φ| ≤ μ^((|C|−|J|+b+1)/2) μ^(−(|C|+1)/2) 𝒥_g. If Φ = D̂²Ψ_K with |K| < |J| − b, the hypothesis
+applies, as |K| < |C|, and gives |Φ| ≤ μ^((|C|−|J|+b+1)/2) μ^(−(|C|+1)/2) X + ω^((|C|−|J|+b+1)/2) P. If Φ = D̂²Ψ_K
+with |K| = |J| − b, the monomial is exceptional in the sense of [[lem:tl5-hfpsi-count]], so b ≥ 1 if J = C, and |K|
+< |C| in either case; the hypothesis gives |Φ| ≤ μ^((|C|−|J|+b)/2) μ^(−(|C|+1)/2) X + ω^((|C|−|J|+b)/2) P. As μ ≤ ω ≤ 1,
+in every case
+
+    |Φ| ≤ μ^((|C|−|J|)/2) e μ^(b/2) μ^(−(|C|+1)/2) (2𝒥_g + X) + ω^((|C|−|J|)/2) ω^(b/2) P,
+
+with e := μ^(1/2) for the monomials that are not exceptional and e := 1 for the exceptional ones. By
+[[lem:tl5-hfpsi-count]] with ν′ = μ, the sum of ν_m 𝔰^(q′−2) e μ^(b/2) over the monomials of 𝔑_J is at most μ^(1/2)
+(𝔠^♮_(|J|)(μ) − 𝔠^(H)_(|J|)(μ)) + 𝔠^(H)_(|J|)(μ) = 𝔠^ψ_(|J|), and by [[eq:tl5-hfs-sum]] with ν′ = ω that of ν_m 𝔰^(q′−2)
+ω^(b/2) is at most 𝔠^♮_(|J|)(ω). For J ≠ C, |H| ≤ 𝔰 and the hypothesis bound |H^(αβ) D̂_αD̂_βΨ_J| by 𝔰 (μ^((|C|−|J|)/2)
+μ^(−(|C|+1)/2) X + ω^((|C|−|J|)/2) P). Adding, with the norms ‖𝔔_CJ‖ and μ^((|C|−|J|)/2) ≤ ω^((|C|−|J|)/2), gives at q
+
+    |𝔑′_C| ≤ 𝔰 (5/8) k₃^ψ μ^(−(|C|+1)/2) (2𝒥_g + X) + 𝔰 (5/8) k₃^♮(ω) P,
+
+and 𝔰(q) ≤ 𝔰₁^v gives [[eq:tl5-hfpsi-nl]], as 𝔵^z = 𝔰₁^v sup (5/8) (1 − 𝔰₁^v)⁻¹ k₃^♮(ω) by [[def:tl5-hfz-constants]].
+For the last claims, 𝔠^(H)_n(μ) ≤ 𝔠^♮_n(μ) by [[lem:tl5-hfpsi-count]], so 𝔠^ψ_n ≤ 𝔠^♮_n(μ) and k₃^ψ ≤ k₃^♮(μ); k₃^♮(·)
+is nondecreasing and μ ≤ ω; and 𝔵^ψ ≤ 𝔵^z follows. ∎
+
+**Lemma {#lem:tl5-hfpsi-point}** (The nonlinear terms of the bounds at a point.) In the setting of [[lem:tl5-hfpsi-nl]],
+for ν′ ∈ (0, 1] let 𝔠^ψ_n(ν′), k₃^ψ(ν′) and 𝔵^ψ(ν′) be 𝔠^ψ_n, k₃^ψ and 𝔵^ψ of [[eq:tl5-hfpsi-x]] formed with ν′ in place
+of μ, so that 𝔵^ψ(μ) = 𝔵^ψ, and at level four put 𝔵^ψ_q := 𝔵^ψ(ν), ν = μ^θ. Let p be a point with 𝔰 ≤ 𝔰₁^v on Q(τ₁(p),
+τ₂(p)).
+
+(a) In the step on second derivatives at low levels of [[lem:tl5-hft-small]] (b), in the forms that the later lemmas
+give it, (1 − 𝔰₁^v)⁻¹ times the nonlinear terms of the bound of μ^((|B|+4)/2) |D̂²Ψ_B(p)| is at most 𝔵^ψ 𝔰_g^(m)(p),
+for |B| ≤ m ≤ N − 4.
+
+(b) At level four, in the argument with t of [[lem:tl5-hfq-theta]], the nonlinear part 𝔫_Φ of the bound of Φ =
+D̂²Ψ_B, |B| ≤ N − 4, in its form with the factor (1 − 𝔰₁^v)⁻¹ of [[lem:tl5-hfz-abs]], satisfies 𝔫_Φ ≤ t 𝔵^ψ_q (a_Φ 𝔈 +
+r_Φ ℜ).
+
+Consequently the bounds at p of 𝔰_g^(m), 0 ≤ m ≤ N − 4, that [[lem:tl5-hft-small]] (b) gives, that of 𝔰_P through
+[[lem:tl5-hfv-rec]] among them, hold with (1 − 𝔵^ψ)⁻¹ in place of the factor (1 − 𝔵^z)⁻¹ in front of their maxima, and
+at level four [[eq:tl5-hfq-small]] holds with (1 − 𝔵^ψ_q)⁻¹ in place of (1 − 𝔵^z)⁻¹. Moreover 𝔵^ψ ≤ 𝔵^ψ_q ≤ 𝔵^z.
+
+*Proof.* (a) In that step the bound of [[lem:tl5-hfz-rec]] for Ψ_B at p, multiplied by μ^((|B|+4)/2), has the nonlinear
+terms (1 − 𝔰₁^v)⁻¹ μ^((|B|+4)/2) |𝔑′_B|, with 𝔑′_B = 𝔑_B + Σ_(J≠B) 𝔔_BJ (𝔑_J + H^(αβ) D̂_αD̂_βΨ_J) as in the proof of
+[[lem:tl5-hfpsi-nl]]; the later forms of the step change only its linear terms. Take a monomial of 𝔑_J, J = B or |J|
+< |B|, with ν_m, b and q′ as there, and let Φ be a solution factor of largest order o; the others are low quantities, at
+most 𝔰. Its solution factors carry words K with |K| ≤ |J| − b, a second derivative among them with |K| ≤ |J| − b − 1
+unless the monomial is exceptional; so if it is not, every solution factor has order at most |J| − b + 1, and if it is,
+Φ is its factor D̂²Ψ_K with |K| = |J| − b, of order |J| − b + 2, its other solution factors carrying no letter and
+having order at most 1; and b ≥ 1 if J = B. In both cases o ≤ |B| + 1 ≤ N − 3, so Φ is a quantity of 𝔰_g^(m) (a second
+derivative D̂²Ψ_K having |K| ≤ |B| − 1 ≤ m), which enters 𝔰_g^(m) with the weight μ^((o+2)/2); hence μ^((|B|+4)/2) |Φ| ≤
+μ^((|B|+2−o)/2) 𝔰_g^(m)(p) ≤ μ^((|B|−|J|)/2) e μ^(b/2) 𝔰_g^(m)(p), with e as in that proof. For J ≠ B, D̂²Ψ_J is a
+quantity of 𝔰_g^(m) with the weight μ^((|J|+4)/2), and |H| ≤ 𝔰, so μ^((|B|+4)/2) |H^(αβ) D̂_αD̂_βΨ_J| ≤ 𝔰
+μ^((|B|−|J|)/2) 𝔰_g^(m)(p). Adding as there, with [[lem:tl5-hfpsi-count]] for ν′ = μ, gives μ^((|B|+4)/2) |𝔑′_B| ≤ 𝔰
+(5/8) k₃^ψ 𝔰_g^(m)(p), and 𝔰(p) ≤ 𝔰₁^v gives (a).
+
+(b) In the proof of [[lem:tl5-hfq-theta]], a_Φ = μ^(−(|B|+4)/2) and r_Φ = ν^(−(|B|+4)/2), and the factor Φ′ of largest
+order of a monomial of 𝔑′_B is a low quantity with |Φ′(p)| ≤ t (a_(Φ′) 𝔈 + r_(Φ′) ℜ), a_(Φ′) = μ^(−(o+2)/2) and r_(Φ′) =
+ν^(−(o+2)/2), o its order. By the orders of (a), a_(Φ′) ≤ μ^((|B|−|J|)/2) e μ^(b/2) a_Φ and r_(Φ′) ≤ ν^((|B|−|J|)/2) e_ν
+ν^(b/2) r_Φ, with e_ν := ν^(1/2) for the monomials that are not exceptional and e_ν := 1 for the others, and for the
+terms H^(αβ) D̂_αD̂_βΨ_J the same holds with b = 0 and e = e_ν = 1. Adding with [[lem:tl5-hfpsi-count]] for ν′ = μ and
+for ν′ = ν gives 𝔫_Φ ≤ t (1 − 𝔰₁^v)⁻¹ 𝔰 (5/8) (k₃^ψ a_Φ 𝔈 + k₃^ψ(ν) r_Φ ℜ), and k₃^ψ ≤ k₃^ψ(ν), as below, and 𝔰 ≤ 𝔰₁^v
+give (b).
+
+For the consequences: in the bound of 𝔰_g^(m)(p), the largest of the four bounds of that proof, only that of the second
+derivatives at low levels has nonlinear terms, so by (a) 𝔰_g^(m)(p) ≤ M + 𝔵^ψ 𝔰_g^(m)(p), M the largest of the linear
+bounds, and 𝔰_g^(m)(p) ≤ M/(1 − 𝔵^ψ), where [[lem:tl5-hfy-abs]] and [[lem:tl5-hfz-abs]] give (1 − 𝔵^z)⁻¹; and by (b), t
+≤ 1 + 𝔵^ψ_q t, so t ≤ (1 − 𝔵^ψ_q)⁻¹ in place of (1 − 𝔵^z)⁻¹. Finally 𝔠^ψ_n(ν′) = 𝔠^(H)_n(ν′) + ν′^(1/2) (𝔠^♮_n(ν′) −
+𝔠^(H)_n(ν′)) is nondecreasing in ν′, each term being a sum of nonnegative parts that carry factors ν′^(b/2), by
+[[lem:tl5-hfpsi-count]]; so k₃^ψ(·) is nondecreasing, which with μ ≤ ν gives 𝔵^ψ ≤ 𝔵^ψ_q, and k₃^ψ(ν) ≤ k₃^♮(ν), the
+constant of the absorption at level four, gives 𝔵^ψ_q ≤ 𝔵^z. ∎
+
+**Definition {#def:tl5-hfpsi-constants}** (The constants with index ψ.) Let N = 4 or N ≥ 6, let υ, 𝔲₀, 𝔲₁, the families
+of forms, 𝔫, the setting and the constants with index j be as in [[def:tl5-hfj-constants]], and 𝔵^ψ as in
+[[eq:tl5-hfpsi-x]]. For a family 𝔚 of n distinct words of one length b ≤ N − 3 let 𝔩_D^ψ(𝔚) and 𝔩_J^ψ(𝔚) be 𝔩_D(𝔚) and
+𝔩_J(𝔚) of [[def:tl5-hfp-constants]] with 𝔵^ψ in place of 𝔵^z in the numerators of their nonlinear parts,
+
+    𝔩_D^ψ(𝔚) := k₁^D (1 + (43n)^(1/2) 𝔵^ψ/(1 − 𝔵^z)),
+    𝔩_J^ψ(𝔚) := μ^(1/2) (k₁^D 𝔷′ + (1 − 𝔰₁^v)⁻¹ 𝔯_♯) + (1 − 𝔰₁^v)⁻¹ 𝔞_𝔄(𝔚)
+                + (43n)^(1/2) 𝔵^ψ (k₁^p − k₁^D + 2)/(1 − 𝔵^z),
+
+and for a family 𝔙 as in [[lem:tl5-hfu-fam]] let 𝔩^ψ(𝔙) be 𝔩(𝔙) there with n^(1/2) 𝔵^ψ (k₁^(j,μ,p) + 2)/(1 − 𝔵^z) as its
+last term. The constants with index ψ are the constants with index j formed with 𝔩_D^ψ(𝔚), 𝔩_J^ψ(𝔚) and 𝔩^ψ(𝔙) in place
+of 𝔩_D(𝔚), 𝔩_J(𝔚) and 𝔩(𝔙), and with the factors of [[lem:tl5-hfpsi-point]]: for N = 4 with (1 − 𝔵^ψ_q)⁻¹ in place of (1
+− 𝔵^z)⁻¹ in front of the maxima of the bounds at a point, those defining C_P^v, C_(P,ϱ)^v and C_(P,0)^v and those of
+[[eq:tl5-hfq-small]], as (1 − 𝔵^ψ)⁻¹ ≤ (1 − 𝔵^ψ_q)⁻¹, and for N ≥ 6 with option (b) of [[def:tl5-hft-constants]] with (1
+− 𝔵^ψ)⁻¹ in place of (1 − 𝔵^z)⁻¹ in front of the maxima defining C_(∞,μ)^(m), C_((∞,ϱ),μ)^(m) and C_((∞,0),μ)^(m),
+C_P^♮, C_(P,ϱ)^♮ and C_(P,0)^♮ among them (with option (a) these are unchanged); the functions 𝔩_D^ψ, 𝔩_J^ψ and 𝔩^ψ
+enter in all the forms in which 𝔩_D, 𝔩_J and 𝔩 enter: with k₁^(D,r) and k₁^r in place of k₁^D and k₁^p
+([[lem:tl5-hfr-face]]), with 43^(1/2) 𝔨_Γ/K_rec(p) or 43^(1/2) 𝔨_Γ^υ/K_♯^υ(p) in place of (43n)^(1/2) and with the norms
+of their maps in place of 𝔞_𝔄(𝔚) ([[lem:tl5-hfk-fam]], [[lem:tl5-hfn-fam]], [[lem:tl5-hfr-fam]], [[lem:tl5-hfa-c1]],
+[[lem:tl5-hfj-face]]), and in every constant formed from these: the first-order constants C₁^j(𝔚), C₁^j, C₁^(Γ,j),
+C₁^(υ,j)(ΓB) and C₁^(υ,j), for N = 4 the numbers [𝔩(𝔙_Γ)]_t and [𝔩(𝔙₂)]_t of 𝔛^u_(2,t) and 𝔜^l_(1,t)
+([[def:tl5-hfu-constants]], [[def:tl5-hfe-constants]]), and through them, for N = 4, 𝔨_rec^j, C_P^v, 𝔎, 𝔎^D, S_F, S_M, 𝔯
+and 𝔰_*, and, for N ≥ 6, the 𝔨_rec^j(B) and 𝔐_j^(m), C_(∞,μ)^(m), C_P^♮, 𝔎, 𝔎^D, S_F, 𝔯 and 𝔰_*. Let C₁^ψ(𝔚), C₁^ψ,
+C₁^(Γ,ψ), C₁^(υ,ψ)(ΓB), C₁^(υ,ψ), 𝔨_rec^ψ, 𝔨_rec^ψ(B) and 𝔐_ψ^(m) be C₁^j(𝔚), C₁^j, C₁^(Γ,j), C₁^(υ,j)(ΓB), C₁^(υ,j),
+𝔨_rec^j, 𝔨_rec^j(B) and 𝔐_j^(m) so formed, let S_F^ψ, S_M^ψ, ε_M^ψ, 𝔯^ψ and ε^ψ be S_F^j, S_M^j, ε_M^j, 𝔯^j and ε^j so
+formed, and put
+
+    η_ψ := 1 − max(ϑ₁, ϑ₂) − 𝔯^ψ,      A_ψ := η_ψ^(−1/2) δ_w + η_ψ⁻¹ (ε^ψ + ε_M^ψ),      B_ψ := η_ψ⁻¹ (S_F^ψ + S_M^ψ).
+
+For a number 𝔜 ≥ 0 let 𝔰_*^ψ[𝔜] be 𝔰_*^j[𝔜] formed with the constants with index ψ, and, when 4A_ψ B_ψ < 1, put
+
+    Y_ψ := 2A_ψ/(1 + (1 − 4A_ψ B_ψ)^(1/2)),      𝔰_*^ψ := 𝔰_*^ψ[Y_ψ].                          {#eq:tl5-hfpsi-constants}
+
+**Theorem {#thm:tl5-hfpsi4}** (Level four, with the nonlinear terms of the recovery at the orders of their factors.) Let
+N = 4. In the setting of [[thm:tl5-hfj4]], with route (𝔰), a continuous function υ > 0 on D̄, positive continuous
+functions 𝔲₀ and 𝔲₁ on D̄, two families of forms along the curves for each face, a continuous function 𝔫 on D̄ with
+values in [0, 1] and the constants with index ψ of [[def:tl5-hfpsi-constants]], suppose: (a) η₀ < 𝔰₁^v; (b) the rates (1
+− ϑ₁) a_o, (1 − ϑ₂) a_i are admissible for (𝔅_N, E_o^N, E_i^N); (c) η_ψ > 0, the closing condition
+
+    4 A_ψ B_ψ = 4 η_ψ^(−3/2) (δ_w + η_ψ^(−1/2) (ε^ψ + ε_M^ψ)) (S_F^ψ + S_M^ψ) < 1,              {#eq:tl5-hfpsi-closing4}
+
+and 𝔰_*^ψ < 𝔰₁^v. Then there is a solution g of the reduced problem on D^κ with Y_σ(g) ≤ Y_ψ for every σ ∈ [1/2, v*],
+and the other conclusions of [[thm:tl5-hf4]] hold with 𝔰_*^ψ in place of 𝔰_*. Each constant with index ψ is at most the
+one with index j it replaces, η_ψ ≥ η_j, A_ψ ≤ A_j, B_ψ ≤ B_j, Y_ψ ≤ Y_j and 𝔰_*^ψ ≤ 𝔰_*^j, and with 𝔵^z in place of 𝔵^ψ
+and of 𝔵^ψ_q the constants with index ψ are those with index j; so the hypotheses of [[thm:tl5-hfj4]] imply these.
+
+*Proof.* The proof of [[thm:tl5-hfj4]] applies with the constants with index ψ, ε^ψ, 𝔯^ψ, η_ψ, A_ψ, B_ψ, Y_ψ, 𝔰_*^ψ[𝔜]
+and [[eq:tl5-hfpsi-closing4]] in place of those with index j, with two changes.
+
+*The second derivatives over a family of words.* In the proof of [[lem:tl5-hfp-words]], at a point q of the face and for
+a pair (J, B), C := JB, the nonlinear terms are bounded by (1 − 𝔰₁^v)⁻¹ |𝔑′_C| ≤ 𝔵^z (2μ^(−(|C|+1)/2) 𝒥_g + 𝔐), where
+𝔐 = μ^(−(|C|+1)/2) X + P_C is the bound of the step for the second derivatives of the words of length at most |C|, with
+X := (k₁^D 𝒟_g + (k₁^p − k₁^D + 2𝔵^z) 𝒥_g)/(1 − 𝔵^z) and its part with ϱ P_C = w_C k₂^z ϱ(p)/(1 − 𝔵^z), w_C the weight
+of [[lem:tl5-hfu-fam]]. For a word C′ with |C′| < |C| the step gives, by [[lem:tl5-hfp-abs]] (b) with j = N −
+1, |D̂²Ψ_(C′)| ≤ μ^(−(|C′|+1)/2) X + w_(C′) k₂^z ϱ(p)/(1 − 𝔵^z), and w_(C′) = ω^((|C|−|C′|)/2) w_C. So
+[[lem:tl5-hfpsi-nl]] applies with X and P := P_C and gives (1 − 𝔰₁^v)⁻¹ |𝔑′_C| ≤ 𝔵^ψ μ^(−(|C|+1)/2) (2𝒥_g + X) + 𝔵^z
+P_C. As 𝔬_J ≤ μ^((|C|+1)/2) and 2(1 − 𝔵^z) + 2𝔵^z = 2, 𝔬_J times the nonlinear terms and the residual is then at most
+𝔵^ψ (k₁^D 𝒟_g + (k₁^p − k₁^D + 2) 𝒥_g)/(1 − 𝔵^z) + 𝔬_J P_C, the bound of that proof with 𝔵^ψ in place of 𝔵^z in its
+first term; the rest of that proof holds as written and gives [[eq:tl5-hfp-words]] with 𝔩_D^ψ(𝔚) and 𝔩_J^ψ(𝔚). In the
+same way, in the proof of [[lem:tl5-hfu-fam]] the bound 𝔐_C there, with its part X := (k₁^(j,μ,p) + 2𝔵^z) 𝒥_g/(1 − 𝔵^z),
+gives [[eq:tl5-hfu-fam]] with 𝔩^ψ(𝔙). The proofs of [[lem:tl5-hfk-fam]] and [[lem:tl5-hfn-fam]] take these bounds for
+one pair, which do not depend on Z, and multiply them by 43^(1/2) 𝔨_Γ in place of (43n)^(1/2); that of
+[[lem:tl5-hfr-face]] (b) forms them in the same way from the bounds of (a) there, with k₁^(D,r) and k₁^r in place of
+k₁^D and k₁^p, which have the form of the hypothesis of [[lem:tl5-hfpsi-nl]] with X formed with k₁^(D,r) and k₁^r; and
+[[lem:tl5-hfr-fam]], [[lem:tl5-hfa-c1]], [[lem:tl5-hfj-face]], the products with no factor at a point and the steps of
+the theorems form their constants from these functions in the same way for all their values. So every bound into which
+𝔩_D(𝔚), 𝔩_J(𝔚), 𝔩(𝔙) or one of their forms enters holds with its form with index ψ.
+
+*The bounds at a point.* By [[lem:tl5-hfpsi-point]], the bounds at p of 𝔰_g^(m), 𝔰_P among them, and of 𝔰 that the proof
+of [[thm:tl5-hfj4]] forms through [[lem:tl5-hft-small]] (b), [[lem:tl5-hfq-theta]], [[lem:tl5-hfv-rec]] and their later
+forms hold with (1 − 𝔵^ψ_q)⁻¹ in place of (1 − 𝔵^z)⁻¹ in front of their maxima, as (1 − 𝔵^ψ)⁻¹ ≤ (1 − 𝔵^ψ_q)⁻¹; the
+constants formed from these bounds, among them 𝔰_* and, through the bound of 𝔰_P, 𝔎, 𝔎^D and S_F, are formed in the same
+way for all values of this factor. With these two changes the proof of [[thm:tl5-hfj4]] gives the conclusions.
+
+For the last claims, 𝔵^ψ ≤ 𝔵^ψ_q ≤ 𝔵^z by [[lem:tl5-hfpsi-nl]] and [[lem:tl5-hfpsi-point]], so (1 − 𝔵^ψ_q)⁻¹ ≤ (1 −
+𝔵^z)⁻¹; the numerators enter 𝔩_D^ψ, 𝔩_J^ψ and 𝔩^ψ, in all their forms, with the nonnegative coefficients (43n)^(1/2)
+k₁^D/(1 − 𝔵^z), (43n)^(1/2) (k₁^p − k₁^D + 2)/(1 − 𝔵^z) and n^(1/2) (k₁^(j,μ,p) + 2)/(1 − 𝔵^z), or these with k₁^(D,r),
+k₁^r and the other counts, as k₁^p ≥ k₁^D and k₁^r ≥ k₁^(D,r); so each of these functions with index ψ is at most its
+form with index j, and equal to it with 𝔵^z in place of 𝔵^ψ and of 𝔵^ψ_q. Every constant with index j is nondecreasing
+in these functions and in the factors in front of the maxima, through maxima, minima, sums, products, integrals and
+suprema with nonnegative coefficients; so each constant with index ψ is at most the one it replaces, η_ψ ≥ η_j, A_ψ ≤
+A_j and B_ψ ≤ B_j, and Y_ψ ≤ Y_j and 𝔰_*^ψ ≤ 𝔰_*^j follow as in the proof of [[thm:tl5-hfj4]]. ∎
+
+**Theorem {#thm:tl5-hfpsi}** (The levels N ≥ 6, with the nonlinear terms of the recovery at the orders of their
+factors.) Let N ≥ 6. In the setting of [[thm:tl5-hfj]], with either route of [[eq:tl5-hff-routes]], a continuous
+function υ on D̄ with values in [1/7, 7], positive continuous functions 𝔲₀ and 𝔲₁ on D̄, two families of forms along the
+curves for each face, a continuous function 𝔫 on D̄ with values in [0, 1] and the constants with index ψ of
+[[def:tl5-hfpsi-constants]], suppose: (a) η₀ < 𝔰₁^v; (b) the rates (1 − ϑ₁) a_o, (1 − ϑ₂) a_i are admissible for (𝔅_N,
+E_o^N, E_i^N); (c) η_ψ > 0, the closing condition
+
+    4 A_ψ B_ψ = 4 η_ψ^(−3/2) (δ_w + η_ψ^(−1/2) ε^ψ) S_F^ψ < 1,                                   {#eq:tl5-hfpsi-closing}
+
+and 𝔰_*^ψ < 𝔰₁^v. Then there is a solution g of the reduced problem on D^κ with Y_σ(g) ≤ Y_ψ for every σ ∈ [1/2, v*],
+and the other conclusions of [[thm:tl5-hf]] hold with 𝔰_*^ψ in place of 𝔰_*. Each constant with index ψ is at most the
+one with index j it replaces, η_ψ ≥ η_j, A_ψ ≤ A_j, B_ψ ≤ B_j, Y_ψ ≤ Y_j and 𝔰_*^ψ ≤ 𝔰_*^j, and with 𝔵^z in place of 𝔵^ψ
+the constants with index ψ are those with index j; so the hypotheses of [[thm:tl5-hfj]] imply these.
+
+*Proof.* The proof of [[thm:tl5-hfj]] with the chosen route applies with the constants with index ψ, ε^ψ, 𝔯^ψ, η_ψ, A_ψ,
+B_ψ, Y_ψ, 𝔰_*^ψ[𝔜] and [[eq:tl5-hfpsi-closing]] in place of those with index j, S_M and ε_M being 0 at N ≥ 6, with the
+two changes of the proof of [[thm:tl5-hfpsi4]]. First, in the proofs of [[lem:tl5-hfp-words]], of [[lem:tl5-hfn-fam]]
+and of [[lem:tl5-hfr-face]] (b), at every level and for each option, [[lem:tl5-hfpsi-nl]] gives the bound of the
+nonlinear terms for one pair with 𝔵^ψ in place of 𝔵^z in its first term, so that the bounds over a family hold with
+𝔩_D^ψ(𝔚), 𝔩_J^ψ(𝔚) and their forms, and the bounds at a point and on the faces formed from them, through
+[[lem:tl5-hfr-low]] and 𝔐_j^(m), are formed in the same way for all values of these functions. Second, with option (b),
+by [[lem:tl5-hfpsi-point]] (a) the bounds at p of 𝔰_g^(m), 0 ≤ m ≤ N − 4, formed through [[lem:tl5-hft-small]] (b) and
+[[lem:tl5-hfr-low]], hold with (1 − 𝔵^ψ)⁻¹ in place of (1 − 𝔵^z)⁻¹ in front of their maxima, and so does the bound 𝔰 ≤
+μ^(−N/2) 𝔰_g^(N−4) of 𝔰; with option (a) they are as there. The last claims follow as in the proof of
+[[thm:tl5-hfpsi4]]. ∎
+
+**Remark {#rem:tl5-hfpsi-what}** (What changes.) In the proof of [[lem:tl5-hfs-linfty]], and in the forms of it that the
+later lemmas use, the factor of a nonlinear monomial that is not bounded by 𝔰 is H, Ψ_(C′) or D̂Ψ_(C′) with |C′| ≤ |C|,
+bounded by 2μ^(−(|C|+1)/2) 𝒥_g, or a second derivative, bounded through the words of length |C|; the weights of the
+background letters and of the couplings, μ^(b/2) and μ^((|C|−|J|)/2), are kept in k₃^♮(μ) and k₃^♮(ν). The factor
+carries at most the |J| − b letters that the background factors leave, and a second derivative that does not carry all
+of them at most |J| − b − 1; a jet Ψ_(C′) or D̂Ψ_(C′) needs only μ^(−|C′|/2) 𝒥_g, and a second derivative only the bound
+of its own word; so every factor except the exceptional second derivatives gains the factor μ^(1/2) against the bound
+used, in addition to μ^(b/2) and μ^((|C|−|J|)/2). The exceptional ones occur only with b ≥ 1, through the factors ℒ^K
+ĝ⁻¹ of H₁ and H₂ and the background blocks of ℒ^K g⁻¹, and 𝔠^(H)_n(μ) ≤ μ^(1/2) 𝔠^(H)_n; the couplings 𝔔_CJ keep their
+weights and the terms H^(αβ) D̂_αD̂_βΨ_J their count 1. So k₃^ψ is k₃^♮(μ) with the parts of the monomials that are not
+exceptional multiplied by μ^(1/2), and 𝔵^ψ is formed from it as 𝔵^z from k₃^♮(ω). The count (43n)^(1/2) of the pairs is
+kept: the bound of one pair does not depend on the pair, and its Euclidean norm over the 43n pairs is (43n)^(1/2) times
+it. In the bounds at a point the step on second derivatives at low levels has the same monomials, and a factor of order
+o enters 𝔰_g^(m) with the weight μ^((o+2)/2) against μ^((|B|+4)/2), with o ≤ |J| − b + 1 except in the exceptional
+monomials, where o = |J| − b + 2; so the absorption of 𝔰_g^(m) carries 𝔵^ψ, and at level four the argument with t, whose
+parts with ϱ and η₀ have the weights of ν, carries 𝔵^ψ_q. With option (a) the bound of 𝔰 at a point is formed without
+weights ([[lem:tl5-hft-small]] (a)), and the factors are kept, also in front of C_P^♮, C_(P,ϱ)^♮ and C_(P,0)^♮. The
+denominators 1 − 𝔵^z, which come from the bound (k₁ + 2𝔵^z)/(1 − 𝔵^z) of the second derivatives of the words of length
+at most |C|, that bound itself, the parts with ϱ, the thresholds 𝔰₀ and 𝔰₁^v, the weights, the forms and the rates are
+unchanged. As for [[thm:tl5-hf]] and [[thm:tl5-hf4]], the hypotheses of [[thm:tl5-hfpsi4]] and [[thm:tl5-hfpsi]] are
+established in this paper for no background at 10 l5.
+[[sec:tl5-hftheta]] enlarges the smallness 𝔰₁^v of the bootstrap ([[thm:tl5-hftheta4]], [[thm:tl5-hftheta]]).
+
+### The thresholds of the smallness, and the least factors of the quasilinear term {#sec:tl5-hftheta}
+
+This section enlarges the smallness 𝔰₁^v of the bootstrap, at level four and at the levels N ≥ 6, in two ways, and
+lowers the cost of a larger one. First, the flux 2Ω̂² dτ₁(𝔟) of the quasilinear term through the faces Σ₁ is bounded
+by |H| (e_o + κ′ e_i) times θ̂₁ := (c² + κ′²)/(2cκ′) in place of (√2 + 1/2)(c + κ′)/min(c, κ′), and the flux 2Ω̂² dτ₂(𝔟)
+through the faces Σ₂ by |H| (e_i + κ e_o) times θ̂₂ := (1 + κ²c²)/(2κc) in place of (√2 + 1/2)(1 + κc)/(κc): the flux
+and the density are quadratic forms in the same derivatives of Ψ, and the bound of the one by the other reduces, by
+Minkowski's inequality, to derivatives that are all multiples of one symmetric 2-tensor, where it follows from a
+polynomial identity. These factors cannot be lowered, each is at most 1/(2√2 + 1) times the one it replaces, and the cap
+𝔰_(θ,v) of [[lem:tl5-hfv-close]] becomes 𝔰_(θ,Θ) ≥ (2√2 + 1) 𝔰_(θ,v) ([[lem:tl5-hftheta-quasi]]). Second, since
+[[thm:tl5-hfy]] the bounds at a point are formed under 𝔰 ≤ 𝔰₁^v after Step 1 of the bootstrap, and in [[sec:tl5-hfz]] to
+[[sec:tl5-hfpsi]] the number 𝔰₁^v enters their proofs only through 𝔰₁^v ≤ 𝔰_♭, through 𝔰₁^v < 1 in the recoveries and
+through 𝔵^z < 1 in the absorptions, which close with the factor 1/(1 − 𝔵^z) for every 𝔵^z < 1; the bound 𝔵 ≤ 1/4 that
+the term 1/(2 sup k₃) of 𝔰₀ gives, and the factor 1/2 of 𝔰₀/2, serve only the comparisons of each set of constants with
+the one it replaces ([[lem:tl5-hftheta-small]]). So 𝔰₁^v may be replaced by any number 𝔰₁ ≤ min(𝔰_♭, c_* κ_m/2, 𝔰_(θ,Θ))
+with 𝔵^z < 1, every constant being formed with it. Third, every second derivative in the nonlinear terms of a word
+belongs to a shorter word, so the bound of the second derivatives is proved by induction on the length with
+[[lem:tl5-hfpsi-nl]] as the step, which puts 𝔵^ψ in place of 𝔵^z in its parts with 𝒟_g and 𝒥_g, in their denominators
+1 − 𝔵^z among them, the parts with ϱ keeping 𝔵^z ([[lem:tl5-hftheta-rec]]). These enter the constants with index Θ
+([[def:tl5-hftheta-constants]], [[thm:tl5-hftheta4]], [[thm:tl5-hftheta]]). The closing conditions are
+[[eq:tl5-hftheta-closing4]] and [[eq:tl5-hftheta-closing]]; with 𝔰₁ = 𝔰₁^v every new constant is at most the one of
+[[sec:tl5-hfpsi]] it replaces, and the earlier closing conditions remain valid. The notation is that of
+[[sec:tl5-hfpsi]].
+
+**Lemma {#lem:tl5-hftheta-quasi}** (The quasilinear term with its least factors.) Let H, Ψ and 𝔟 := 𝔟[Ψ] be as in
+[[lem:tl5-hf-quasilinear]], and put
+
+    θ̂₁ := (c² + κ′²)/(2cκ′),      θ̂₂ := (1 + κ²c²)/(2κc).                                    {#eq:tl5-hftheta-factors}
+
+(a) At every point, 2Ω̂² |dτ₁(𝔟)| ≤ θ̂₁ |H| (e_o[Ψ] + κ′ e_i[Ψ]) and 2Ω̂² |dτ₂(𝔟)| ≤ θ̂₂ |H| (e_i[Ψ] + κ e_o[Ψ]). At a
+given point equality holds in each for suitable H ≠ 0 and Ψ, so θ̂₁ and θ̂₂ cannot be replaced by smaller numbers.
+
+(b) (2√2 + 1) θ̂₁ ≤ (√2 + 1/2)(c + κ′)/min(c, κ′) and (2√2 + 1) θ̂₂ ≤ (√2 + 1/2)(1 + κc)/(κc); so θ̂₁ |H| ≤
+θ_H^(1)/(2√2 + 1) and θ̂₂ |H| ≤ θ_H^(2)/(2√2 + 1), with θ_H^(1) and θ_H^(2) of [[lem:tl5-hfv-close]].
+
+(c) For ϑ₁, ϑ₂ ∈ (0, 1) put 𝔰_(θ,Θ) := min(ϑ₁ inf_(D^κ) 2cκ′/(c² + κ′²), ϑ₂ inf_(D^κ) 2κc/(1 + κ²c²)). Then 𝔰_(θ,Θ) ≥
+(2√2 + 1) 𝔰_(θ,v), and [[lem:tl5-hfv-close]] holds with 𝔰_(θ,Θ), θ̂₁ |H| and θ̂₂ |H| in place of 𝔰_(θ,v), θ_H^(1) and
+θ_H^(2).
+
+*Proof.* (a) Write V_M := D̂_(F_M)Ψ and H^MN for the frame components of H, so that |H|² = Σ_(M,N) (H^MN)², |∇̸Ψ|² =
+Σ_j |V_j|², w_± = V₀ ± V₁ and D̂_TΨ = |T| V₀. Let τ be τ₁ or τ₂, and put (ℓ₊, ℓ₋) := (c, κ′) for τ₁ and (ℓ₊, ℓ₋) := (κc,
+1) for τ₂. By the values of du and dv on the frame given in the proof of [[lem:tl5-hf-quasilinear]] (b), and as dτ₁ =
+du + κ′ dv and dτ₂ = dv + κ du, the numbers t_M := |T| dτ(F_M) are t₀ = ℓ₊ + ℓ₋, t₁ = ℓ₋ − ℓ₊ and t_j = 0, and dτ(T) =
+ℓ₊ + ℓ₋. So, H being symmetric,
+
+    dτ(𝔟) = Σ_(M,N) H^MN B_MN,      B_MN := (t_M ⟨V_N, V₀⟩ + t_N ⟨V_M, V₀⟩)/2 − (ℓ₊ + ℓ₋) ⟨V_M, V_N⟩/2,
+
+and |dτ(𝔟)| ≤ |H| |B| by the Cauchy–Schwarz inequality, with |B|² := Σ_(M,N) B_MN². By [[lem:tl5-hf-densities]], the
+density of the faces of τ, e_o + κ′ e_i for τ₁ and e_i + κ e_o for τ₂, is at least Ω̂² 𝒫 with 𝒫 := ℓ₊ |w₊|² + ℓ₋ |w₋|² +
+(ℓ₊ + ℓ₋) |∇̸Ψ|², and equal to it where Ψ = 0. Put θ̂ := (ℓ₊² + ℓ₋²)/(2ℓ₊ℓ₋), which is θ̂₁ for τ₁ and θ̂₂ for τ₂; it
+suffices to show |B| ≤ (θ̂/2) 𝒫.
+
+Let (ξ_i) be an orthonormal basis of the symmetric 2-tensors at the point, and y^(i) ∈ ℝ⁵ the vector of components
+y^(i)_M := ⟨V_M, ξ_i⟩. Then ⟨V_M, V_N⟩ = Σ_i y^(i)_M y^(i)_N, so B = Σ_i B(y^(i)) and 𝒫 = Σ_i 𝒫(y^(i)), where for y ∈
+ℝ⁵, with t := (t_M) and ỹ := y₀ t − ((ℓ₊ + ℓ₋)/2) y, B(y)_MN := (ỹ_M y_N + y_M ỹ_N)/2 and 𝒫(y) := ℓ₊ (y₀ + y₁)² + ℓ₋
+(y₀ − y₁)² + (ℓ₊ + ℓ₋) |y′|², y′ := (y₂, y₃, y₄). By Minkowski's inequality it suffices to show |B(y)| ≤ (θ̂/2) 𝒫(y) for
+every y, and |B(y)|² = (|ỹ|² |y|² + (ỹ · y)²)/2 in the Euclidean norm. Put y_± := (y₀ ± y₁)/√2, and likewise ỹ_±. Then
+𝒫(y) = 2ℓ₊ y₊² + 2ℓ₋ y₋² + (ℓ₊ + ℓ₋) |y′|², |y|² = y₊² + y₋² + |y′|², ỹ₊ = ((ℓ₋ − ℓ₊)/2) y₊ + ℓ₋ y₋, ỹ₋ = ℓ₊ y₊ − ((ℓ₋ −
+ℓ₊)/2) y₋, (ỹ₂, ỹ₃, ỹ₄) = −((ℓ₊ + ℓ₋)/2) y′, |ỹ|² = ỹ₊² + ỹ₋² + ((ℓ₊ + ℓ₋)²/4) |y′|² and ỹ · y = ỹ₊ y₊ + ỹ₋ y₋ − ((ℓ₊ +
+ℓ₋)/2) |y′|². Expanding,
+
+    (ℓ₊² + ℓ₋²)² 𝒫(y)² − 8ℓ₊²ℓ₋² (|ỹ|² |y|² + (ỹ · y)²)
+        = (ℓ₊ − ℓ₋)² (ℓ₊ + ℓ₋)⁴ |y′|⁴ + 4 |y′|² 𝒬₁ + 4 (ℓ₊ y₊ − ℓ₋ y₋)² 𝒬₀,
+    𝒬₀ := ℓ₊ 𝔪₀(ℓ₊, ℓ₋) y₊² + 2ℓ₊ℓ₋ (ℓ₊² + ℓ₋²) y₊ y₋ + ℓ₋ 𝔪₀(ℓ₋, ℓ₊) y₋²,
+    𝒬₁ := ℓ₊ 𝔪₁(ℓ₊, ℓ₋) y₊² + 8ℓ₊³ℓ₋³ y₊ y₋ + ℓ₋ 𝔪₁(ℓ₋, ℓ₊) y₋²,                              {#eq:tl5-hftheta-identity}
+
+with 𝔪₀(x, z) := x³ − xz² + 2z³ = (x + 2z)(x − z)² + 2xz² and 𝔪₁(x, z) := x⁵ + x⁴z − 2x³z² + 2x²z³ + xz⁴ + z⁵ = x²z(x −
+z)² + x⁵ + x²z³ + xz⁴ + z⁵, both positive for x, z > 0. The binary forms 𝒬₀ and 𝒬₁ have positive diagonal coefficients
+and 4ℓ₊ℓ₋ 𝔪₀(ℓ₊, ℓ₋) 𝔪₀(ℓ₋, ℓ₊) − 4ℓ₊²ℓ₋² (ℓ₊² + ℓ₋²)² = 8ℓ₊ℓ₋ (ℓ₊ − ℓ₋)² (ℓ₊ + ℓ₋)² (ℓ₊² − ℓ₊ℓ₋ + ℓ₋²) ≥ 0, 4ℓ₊ℓ₋
+𝔪₁(ℓ₊, ℓ₋) 𝔪₁(ℓ₋, ℓ₊) − 64ℓ₊⁶ℓ₋⁶ = 4ℓ₊ℓ₋ (ℓ₊ − ℓ₋)² (ℓ₊ + ℓ₋)⁴ (ℓ₊² + ℓ₋²)² ≥ 0; so 𝒬₀, 𝒬₁ ≥ 0, the right side of
+[[eq:tl5-hftheta-identity]] is nonnegative, and |B(y)|² ≤ ((ℓ₊² + ℓ₋²)/(4ℓ₊ℓ₋))² 𝒫(y)², which is |B(y)| ≤ (θ̂/2) 𝒫(y).
+For equality take y with y′ = 0 and ℓ₊ y₊ = ℓ₋ y₋ ≠ 0, for which the right side vanishes and |B(y)| = (θ̂/2) 𝒫(y) > 0; Ψ
+with Ψ = 0 and V_M = y_M ξ₁ at the point; and H := B(y), for which the Cauchy–Schwarz inequality is an equality.
+
+(b) With m := min(ℓ₊, ℓ₋) and m′ := max(ℓ₊, ℓ₋), (m² + m′²) m ≤ m m′ (m + m′), as m² ≤ m m′; so (2√2 + 1) θ̂ = (√2 +
+1/2)(ℓ₊² + ℓ₋²)/(ℓ₊ℓ₋) ≤ (√2 + 1/2)(ℓ₊ + ℓ₋)/m, which is the claim for τ₁ and, as min(κc, 1) = κc, for τ₂.
+
+(c) By (b), 2cκ′/(c² + κ′²) = 1/θ̂₁ ≥ (2√2 + 1)(√2 + 1/2)⁻¹ min(c, κ′)/(c + κ′) and 2κc/(1 + κ²c²) = 1/θ̂₂ ≥ (2√2 +
+1)(√2 + 1/2)⁻¹ κc/(1 + κc) at every point, which gives 𝔰_(θ,Θ) ≥ (2√2 + 1) 𝔰_(θ,v) by [[eq:tl5-hfv-cap]]. If |H| ≤
+𝔰_(θ,Θ) at a point, then θ̂₁ |H| ≤ ϑ₁ and θ̂₂ |H| ≤ ϑ₂ there. The proof of [[lem:tl5-hfv-close]] uses
+[[lem:tl5-hf-quasilinear]] (b) only through the two bounds of 2Ω̂² |dτ₁(𝔟)| and 2Ω̂² |dτ₂(𝔟)|, which (a) gives with
+θ̂₁ |H| and θ̂₂ |H| in place of θ_H^(1) and θ_H^(2); its other steps hold as written. ∎
+
+**Lemma {#lem:tl5-hftheta-small}** (The smallness of the bootstrap without the threshold of the absorption.) Let 𝔰₁ be a
+number with 0 < 𝔰₁ ≤ 𝔰_♭, let 𝔨_♯, k₁^(j,·,z), k₂^z, 𝔵^z, 𝔵^ψ, 𝔵^ψ_q and every other constant of [[sec:tl5-hfz]] to
+[[sec:tl5-hfpsi]] that contains 𝔰₁^v be formed with 𝔰₁ in place of 𝔰₁^v, and suppose that 𝔵^z < 1. If 𝔰 ≤ 𝔰₁ on Q(a, b),
+or on Q(t, b) in the lemmas on the products of level four, then each lemma of [[sec:tl5-hfz]] to [[sec:tl5-hfpsi]] whose
+hypothesis is 𝔰 ≤ 𝔰₁^v on that set, directly or through the setting of another such lemma, holds with 𝔰₁ in place of
+𝔰₁^v, its comparisons of constants with those they replace excepted.
+
+*Proof.* The hypothesis 𝔰 ≤ 𝔰₁^v enters these lemmas, and the lemmas of [[sec:tl5-hfs]] to [[sec:tl5-hfy]] whose proofs
+they repeat, in three ways only. (i) Through 𝔰 ≤ 𝔰_♭, |H| ≤ 1/8 and 𝔰 ≤ 1: in the proof of [[lem:tl5-hfy-abs]], which
+states these uses, and through it in those of [[lem:tl5-hfz-abs]] and [[lem:tl5-hfp-abs]] (b), in [[lem:tl5-hfc-h]] and
+in the proof of [[lem:tl5-hfpsi-nl]]. As |H| ≤ 𝔰 and 𝔰_♭ ≤ 1/8, 𝔰 ≤ 𝔰₁ ≤ 𝔰_♭ gives all three. (ii) Through |H| ≤ 𝔥 :=
+𝔰₁^v at the points where the second derivatives are recovered, by [[lem:tl5-hfz-rec]], [[lem:tl5-hfk-rec]] and
+[[lem:tl5-hfr-rec]]; these hold for every 𝔥 ∈ [0, 1), with the numbers they form from 𝔥, and 𝔰₁ ≤ 1/8 < 1. (iii) Through
+the absorptions, in which the product of 𝔰 with a constant of absorption is at most 𝔵^z, or at most 𝔵^ψ or 𝔵^ψ_q, both
+at most 𝔵^z ([[lem:tl5-hfz-abs]], [[lem:tl5-hfpsi-nl]], [[lem:tl5-hfpsi-point]]). The inductions that bound the second
+derivatives close with R := (L + 2𝔵^z X)/(1 − 𝔵^z), L the linear part and X the weighted 𝒥_g, since L + 𝔵^z (2X + R) = R
+(the proof of [[lem:tl5-hfy-abs]], which [[lem:tl5-hfz-abs]] repeats with 𝔵^z, and that of [[lem:tl5-hfp-abs]] (b)), and
+R is a nonnegative number as 𝔵^z < 1. The bounds at a point pass from 𝔰_g ≤ m + 𝔵 𝔰_g to 𝔰_g ≤ m/(1 − 𝔵), with 𝔵 = 𝔵^z
+or 𝔵^ψ, and the argument with t of [[lem:tl5-hfq-theta]] from t ≤ 1 + 𝔵 t to t ≤ 1/(1 − 𝔵), with 𝔵 = 𝔵^z or 𝔵^ψ_q, the
+numbers 𝔰_g(p) and t being finite; these steps need only 𝔵 < 1. No other property of 𝔵^z, 𝔵^ψ or 𝔵^ψ_q enters the proofs
+of the bounds. The further properties 𝔰₁^v ≤ 1/16, 𝔵 ≤ 1/4 and 𝔵^z ≤ 1/6 that the definition of 𝔰₁^v gives are used only
+in the comparisons of each set of constants with the one it replaces: in the last claims of [[lem:tl5-hfz-abs]] and
+[[lem:tl5-hfz-c1]] and of the theorems, never in a bound. So the bounds hold as written with 𝔰₁ in place of 𝔰₁^v. ∎
+
+**Lemma {#lem:tl5-hftheta-rec}** (The second derivatives at the orders of their factors.) In the setting of
+[[lem:tl5-hftheta-small]], with 𝔰 ≤ 𝔰₁ on Q(a, b), let 𝔵^ψ be formed with 𝔰₁ as there. Then the bound of the second
+derivatives that [[lem:tl5-hfp-abs]] (b) gives at the points of Q(a, b), in each of its forms ([[eq:tl5-hfs-m2]], the
+bound of M_g^(j) of [[lem:tl5-hft-small]] (b) and [[eq:tl5-hfq-m2]]), holds with
+
+    X^Θ := (k₁^D 𝒟_g + (k₁^(j,μ,p) − k₁^D + 2𝔵^ψ) 𝒥_g)/(1 − 𝔵^ψ)                                   {#eq:tl5-hftheta-rec}
+
+in place of (k₁^D 𝒟_g + (k₁^(j,μ,p) − k₁^D + 2𝔵^z) 𝒥_g)/(1 − 𝔵^z) as the factor of μ^(−(|C|+1)/2), its part with ϱ(p)
+being unchanged; and so does its form with k₁^(D,r) and k₁^r of [[lem:tl5-hfr-face]] (a), with these numbers in X^Θ.
+
+*Proof.* Fix a point q of Q(a, b) and j ≤ N − 1, and let w_C be the weight of the part with ϱ(p) of the bound in the
+form in use, so that this part is w_C P with P := k₂^z ϱ(p)/(1 − 𝔵^z): w_C = 1 for [[eq:tl5-hfs-m2]], w_C =
+μ^(−(|C|+1)/2) for [[lem:tl5-hft-small]] (b) and w_C = ν^(−(|C|+1)/2) for [[eq:tl5-hfq-m2]]; then w_(C′) =
+ω^((|C|−|C′|)/2) w_C for |C′| < |C|, with ω = 1, μ and ν as in [[lem:tl5-hfpsi-nl]]. We show |D̂²Ψ_C| ≤ μ^(−(|C|+1)/2)
+X^Θ + w_C P at q by induction on |C| ≤ j. Let C be a word and suppose the bound for the words C′ with |C′| < |C|
+(for |C| = 0 there are none). As in the proof of [[lem:tl5-hfp-abs]] (b), [[lem:tl5-hfz-rec]] with 𝔥 = 𝔰₁
+bounds |D̂²Ψ_C| at q by its linear part, at most μ^(−(|C|+1)/2) (k₁^D 𝒟_g + (k₁^(j,μ,p) − k₁^D) 𝒥_g) + w_C k₂^z ϱ(p),
+plus the nonlinear terms (1 − 𝔰₁)⁻¹ |𝔑′_C|. By the induction hypothesis, [[lem:tl5-hfpsi-nl]] applies with X := X^Θ and
+with w_C P in place of its number P, and gives (1 − 𝔰₁)⁻¹ |𝔑′_C| ≤ 𝔵^ψ μ^(−(|C|+1)/2) (2𝒥_g + X^Θ) + 𝔵^z w_C P. As X^Θ =
+k₁^D 𝒟_g + (k₁^(j,μ,p) − k₁^D + 2𝔵^ψ) 𝒥_g + 𝔵^ψ X^Θ and P = k₂^z ϱ(p) + 𝔵^z P, the sum is μ^(−(|C|+1)/2) X^Θ + w_C P,
+which is the bound for C; here 𝔵^ψ ≤ 𝔵^z < 1. For the form of [[lem:tl5-hfr-face]] (a) the same induction holds with
+k₁^(D,r) and k₁^r, as the linear part of the recovery there is formed with them. ∎
+
+**Definition {#def:tl5-hftheta-constants}** (The constants with index Θ.) Let N = 4 or N ≥ 6, let υ, 𝔲₀, 𝔲₁, the
+families of forms, 𝔫, the setting, ϑ₁, ϑ₂ ∈ (0, 1) and the constants with index ψ be as in [[def:tl5-hfpsi-constants]],
+let 𝔰_(θ,Θ) be as in [[lem:tl5-hftheta-quasi]] (c) and k₃ the constant of the absorption in the chosen set, as in
+[[lem:tl5-hfy-abs]]. Let 𝔰₁ be a number with
+
+    0 < 𝔰₁ ≤ min(𝔰_♭, c_* κ_m/2, 𝔰_(θ,Θ)),      𝔰₁ sup_(D^κ) (5/8) (1 − 𝔰₁)⁻¹ k₃ < 1,               {#eq:tl5-hftheta-s1}
+
+the second condition being 𝔵^z < 1 for 𝔵^z formed with 𝔰₁. The constants with index Θ are the constants with index ψ
+formed with 𝔰₁ in place of 𝔰₁^v wherever 𝔰₁^v enters them: in 𝔨_♯ and the numbers formed from 𝔥 = 𝔰₁^v in
+[[lem:tl5-hfk-rec]] and [[lem:tl5-hfr-rec]], in the factors (1 − 𝔰₁^v)⁻¹, in 𝔵^z, 𝔵^ψ and 𝔵^ψ_q, in the term with ϱ of
+ε, and in every constant formed from these; and with 1 − 𝔵^ψ and 2𝔵^ψ in place of 1 − 𝔵^z and 2𝔵^z in the parts with 𝒟_g
+and 𝒥_g of the bounds of the second derivatives, as in [[lem:tl5-hftheta-rec]], and so in every constant formed from
+these parts: in 𝔨_A, λ_t^μ and λ_t^(μ,2), and in the denominators of the nonlinear parts of 𝔩_D^ψ(𝔚), 𝔩_J^ψ(𝔚) and
+𝔩^ψ(𝔙) in all their forms, which become k₁^D (43n)^(1/2) 𝔵^ψ/(1 − 𝔵^ψ), (43n)^(1/2) 𝔵^ψ (k₁^p − k₁^D + 2)/(1 − 𝔵^ψ) and
+n^(1/2) 𝔵^ψ (k₁^(j,μ,p) + 2)/(1 − 𝔵^ψ), the parts with ϱ keeping 𝔵^z. Let S_F^Θ, S_M^Θ, ε_M^Θ, 𝔯^Θ and ε^Θ be S_F^ψ,
+S_M^ψ, ε_M^ψ, 𝔯^ψ and ε^ψ so formed, and put
+
+    η_Θ := 1 − max(ϑ₁, ϑ₂) − 𝔯^Θ,      A_Θ := η_Θ^(−1/2) δ_w + η_Θ⁻¹ (ε^Θ + ε_M^Θ),      B_Θ := η_Θ⁻¹ (S_F^Θ + S_M^Θ).
+
+For a number 𝔜 ≥ 0 let 𝔰_*^Θ[𝔜] be 𝔰_*^ψ[𝔜] formed with the constants with index Θ, and, when 4A_Θ B_Θ < 1, put
+
+    Y_Θ := 2A_Θ/(1 + (1 − 4A_Θ B_Θ)^(1/2)),      𝔰_*^Θ := 𝔰_*^Θ[Y_Θ].                        {#eq:tl5-hftheta-constants}
+
+**Theorem {#thm:tl5-hftheta4}** (Level four, without the threshold of the absorption and with the least factors of the
+quasilinear term.) Let N = 4. In the setting of [[thm:tl5-hfpsi4]], with route (𝔰), a continuous function υ > 0 on D̄,
+positive continuous functions 𝔲₀ and 𝔲₁ on D̄, two families of forms along the curves for each face, a continuous
+function 𝔫 on D̄ with values in [0, 1], numbers ϑ₁, ϑ₂ ∈ (0, 1), a number 𝔰₁ as in [[eq:tl5-hftheta-s1]] and the
+constants with index Θ of [[def:tl5-hftheta-constants]], suppose: (a) η₀ < 𝔰₁; (b) the rates (1 − ϑ₁) a_o, (1 − ϑ₂) a_i
+are admissible for (𝔅_N, E_o^N, E_i^N); (c) η_Θ > 0, the closing condition
+
+    4 A_Θ B_Θ = 4 η_Θ^(−3/2) (δ_w + η_Θ^(−1/2) (ε^Θ + ε_M^Θ)) (S_F^Θ + S_M^Θ) < 1,            {#eq:tl5-hftheta-closing4}
+
+and 𝔰_*^Θ < 𝔰₁. Then there is a solution g of the reduced problem on D^κ with Y_σ(g) ≤ Y_Θ for every σ ∈ [1/2, v*], and
+the other conclusions of [[thm:tl5-hf4]] hold with 𝔰_*^Θ in place of 𝔰_*. The number 𝔰₁^v of [[def:tl5-hfv-constants]]
+satisfies [[eq:tl5-hftheta-s1]]; with 𝔰₁ = 𝔰₁^v each constant with index Θ is at most the one with index ψ it replaces,
+η_Θ ≥ η_ψ, A_Θ ≤ A_ψ, B_Θ ≤ B_ψ, Y_Θ ≤ Y_ψ and 𝔰_*^Θ ≤ 𝔰_*^ψ, with equality when 𝔵^z is taken for 𝔵^ψ in X^Θ
+([[eq:tl5-hftheta-rec]]); so the hypotheses of [[thm:tl5-hfpsi4]] imply these.
+
+*Proof.* The proof of [[thm:tl5-hfpsi4]] applies with 𝔰₁ in place of 𝔰₁^v and with the constants with index Θ, ε^Θ, 𝔯^Θ,
+η_Θ, A_Θ, B_Θ, Y_Θ, 𝔰_*^Θ[𝔜] and [[eq:tl5-hftheta-closing4]] in place of those with index ψ, the number 𝔜 being chosen
+as in the proof of [[thm:tl5-hfc]] with 𝔰_*^Θ < 𝔰₁, with four changes.
+
+*Step 1.* Let Σ_* be the set of σ ∈ [1/2, s] with 𝔰 ≤ 𝔰₁ on D^κ_σ. It contains 1/2, as 𝔰 ≤ η₀ < 𝔰₁ on N₀, and it is
+closed. For σ ∈ Σ_* and p ∈ D^κ_σ, Q(τ₁(p), τ₂(p)) ⊂ D^κ_σ, so [[lem:tl5-hftheta-small]] gives the bounds at p that the
+proof forms, with the constants with index Θ, and they give 𝔰(p) ≤ 𝔰_*^Θ[𝔜] < 𝔰₁; by the uniform continuity of 𝔰, Σ_* is
+open in [1/2, s], so Σ_* = [1/2, s]. Then |h| ≤ 𝔰 < c_* κ_m/2 gives |h|_k̂ < κ_m/2 by [[lem:tl5-hf-conversions]] (a),
+and |H| ≤ 𝔰 < 𝔰_(θ,Θ) gives θ̂₁ |H| ≤ ϑ₁ and θ̂₂ |H| ≤ ϑ₂ on D^κ_s.
+
+*The second derivatives.* Under 𝔰 ≤ 𝔰₁ on Q(a, b), [[lem:tl5-hftheta-rec]] gives the bounds of the second derivatives
+with X^Θ in their parts with 𝒟_g and 𝒥_g. Where the proof of [[thm:tl5-hfpsi4]] uses these bounds, in the products
+through 𝔨_A, on the faces through λ_t^μ and λ_t^(μ,2), and in the proofs of [[lem:tl5-hfp-words]], of
+[[lem:tl5-hfu-fam]] and of [[lem:tl5-hfr-face]] (b) as the bound of the words of length at most |C| (its X), which gives
+𝔵^ψ (2𝒥_g + X^Θ) = 𝔵^ψ (k₁^D 𝒟_g + (k₁^p − k₁^D + 2) 𝒥_g)/(1 − 𝔵^ψ) for the nonlinear terms of one pair, as 2(1 − 𝔵^ψ) +
+2𝔵^ψ = 2, it forms its constants from them in the same way for all their values; so the bounds hold with the constants
+with index Θ.
+
+*Steps 2 and 3.* The face densities of J̃ and the linear bulk with the weight are bounded by [[lem:tl5-hfv-close]] in
+the form of [[lem:tl5-hftheta-quasi]] (c), with hypothesis (b); the bounds at a point and on the faces hold under 𝔰 ≤ 𝔰₁
+on D^κ_s by [[lem:tl5-hftheta-small]], with the constants with index Θ, and the rest of these steps is formed from them
+in the same way for all values of the constants.
+
+*The persistence of regularity.* The proofs of [[lem:tl5-hf-persistence]] and [[lem:tl5-hf4-persistence]] use the a
+priori estimate through |H| ≤ 1/8, which 𝔰 ≤ 𝔰₁ ≤ 𝔰_♭ ≤ 1/8 gives; through the bounds of the quasilinear term on each
+family of faces, for which θ̂₁ |H| ≤ ϑ₁ and θ̂₂ |H| ≤ ϑ₂ serve, by [[lem:tl5-hftheta-quasi]] (a), with the rates of
+hypothesis (b); and at level four through a bound of |D̂²Ψ_B|, |B| ≤ 3, at every point by a constant times 𝒥₁ + ϱ, which
+[[lem:tl5-hfz-abs]] in the form of [[lem:tl5-hftheta-small]] gives, as 𝔰 ≤ 𝔰₁ on D^κ_s, μ ≤ 1 and 𝔵^z < 1. So (H2) holds
+as there.
+
+For the last claims, 𝔰₁^v ≤ 𝔰₀/2 ≤ 𝔰_♭, 𝔰₁^v ≤ c_* κ_m/2 and 𝔰₁^v ≤ 𝔰_(θ,v) ≤ 𝔰_(θ,Θ) by [[lem:tl5-hftheta-quasi]] (c),
+and 𝔵^z ≤ 1/6 by [[lem:tl5-hfz-abs]]; so 𝔰₁^v satisfies [[eq:tl5-hftheta-s1]]. The cap 𝔰_(θ,Θ) enters only
+[[eq:tl5-hftheta-s1]], so with 𝔰₁ = 𝔰₁^v the constants with index Θ differ from those with index ψ only by 𝔵^ψ in place
+of 𝔵^z in the parts with 𝒟_g and 𝒥_g. As 𝔵^ψ ≤ 𝔵^z, and (k + 2x)/(1 − x) and 1/(1 − x) are increasing in x ∈ [0, 1),
+each replaced number is at most the one it replaces, and equal to it with 𝔵^z for 𝔵^ψ; every constant with index ψ is
+nondecreasing in these numbers, through maxima, minima, sums, products, integrals and suprema with nonnegative
+coefficients, so each constant with index Θ is at most the one it replaces. Then η_Θ ≥ η_ψ, A_Θ ≤ A_ψ, B_Θ ≤ B_ψ, Y_Θ ≤
+Y_ψ, as Y = 2A/(1 + (1 − 4AB)^(1/2)) is nondecreasing in A and B, and 𝔰_*^Θ ≤ 𝔰_*^ψ, as 𝔰_*^ψ[𝔜] is nondecreasing in 𝔜
+and in the constants; and (a)–(c) of [[thm:tl5-hfpsi4]] give (a)–(c) here. ∎
+
+**Theorem {#thm:tl5-hftheta}** (The levels N ≥ 6, without the threshold of the absorption and with the least factors of
+the quasilinear term.) Let N ≥ 6. In the setting of [[thm:tl5-hfpsi]], with either route of [[eq:tl5-hff-routes]], a
+continuous function υ on D̄ with values in [1/7, 7], positive continuous functions 𝔲₀ and 𝔲₁ on D̄, two families of
+forms along the curves for each face, a continuous function 𝔫 on D̄ with values in [0, 1], numbers ϑ₁, ϑ₂ ∈ (0, 1), a
+number 𝔰₁ as in [[eq:tl5-hftheta-s1]] and the constants with index Θ of [[def:tl5-hftheta-constants]], suppose: (a) η₀ <
+𝔰₁; (b) the rates (1 − ϑ₁) a_o, (1 − ϑ₂) a_i are admissible for (𝔅_N, E_o^N, E_i^N); (c) η_Θ > 0, the closing condition
+
+    4 A_Θ B_Θ = 4 η_Θ^(−3/2) (δ_w + η_Θ^(−1/2) ε^Θ) S_F^Θ < 1,                                 {#eq:tl5-hftheta-closing}
+
+and 𝔰_*^Θ < 𝔰₁. Then there is a solution g of the reduced problem on D^κ with Y_σ(g) ≤ Y_Θ for every σ ∈ [1/2, v*], and
+the other conclusions of [[thm:tl5-hf]] hold with 𝔰_*^Θ in place of 𝔰_*. The number 𝔰₁^v satisfies
+[[eq:tl5-hftheta-s1]]; with 𝔰₁ = 𝔰₁^v each constant with index Θ is at most the one with index ψ it replaces, η_Θ ≥ η_ψ,
+A_Θ ≤ A_ψ, B_Θ ≤ B_ψ, Y_Θ ≤ Y_ψ and 𝔰_*^Θ ≤ 𝔰_*^ψ; so the hypotheses of [[thm:tl5-hfpsi]] imply these.
+
+*Proof.* The proof of [[thm:tl5-hfpsi]] with the chosen route applies with 𝔰₁ in place of 𝔰₁^v and with the constants
+with index Θ, ε^Θ, 𝔯^Θ, η_Θ, A_Θ, B_Θ, Y_Θ, 𝔰_*^Θ[𝔜] and [[eq:tl5-hftheta-closing]] in place of those with index ψ, S_M
+and ε_M being 0 at N ≥ 6, with the changes of the proof of [[thm:tl5-hftheta4]] in Step 1, in the second derivatives (in
+[[lem:tl5-hfp-words]], [[lem:tl5-hfn-fam]] and [[lem:tl5-hfr-face]] (b), at every level and for each option), in Steps 2
+and 3 and in the persistence of regularity, where the bound of |D̂²Ψ_B| at level four is not needed. The last claims
+follow as in the proof of [[thm:tl5-hftheta4]]. ∎
+
+**Remark {#rem:tl5-hftheta-what}** (What changes.) The factor (√2 + 1/2)(c + κ′)/min(c, κ′) of
+[[lem:tl5-hf-quasilinear]] (b) bounds the two terms of dτ₁(𝔟) apart, by |H| |dτ₁| |T| |D̂Ψ|² and (1/2)(c +
+κ′) |H| |D̂Ψ|², and the density by 2 min(c, κ′) Ω̂² |D̂Ψ|²; [[lem:tl5-hftheta-quasi]] bounds the flux by the density at
+once. With ℓ₊ and ℓ₋ the coefficients of |w₊|² and |w₋|² in the density and ℓ := max(ℓ₊, ℓ₋)/min(ℓ₊, ℓ₋), the least
+factor is (ℓ₊² + ℓ₋²)/(2ℓ₊ℓ₋) = (ℓ + 1/ℓ)/2, against (√2 + 1/2)(ℓ + 1): 1 against 2√2 + 1 for ℓ = 1, and about ℓ/2
+against (√2 + 1/2) ℓ for large ℓ, as on the faces Σ₂, where ℓ₊ = κc and ℓ₋ = 1. Larger ϑ₁, ϑ₂ raise 𝔰_(θ,Θ) at the cost
+of η and of the rates, as they raise 𝔰_(θ,v). The term 1/(2 sup k₃) of 𝔰₀ comes from [[lem:tl5-hf-linfty]], whose bounds
+are formed under 𝔰 ≤ 𝔰₀ and absorb the nonlinear terms with k₃ 𝔰 ≤ 1/2; since [[thm:tl5-hfy]] the bounds at a point are
+formed under 𝔰 ≤ 𝔰₁^v and the absorptions cost 1/(1 − 𝔵), since [[thm:tl5-hfz]] 1/(1 − 𝔵^z), which are finite for all
+values below 1, so that term only kept 𝔵 ≤ 1/4 and 𝔵^z ≤ 1/6. Likewise the factor 1/2 of 𝔰₀/2 kept 𝔰 ≤ 𝔰_* < 𝔰₁ below
+the threshold 𝔰₀ of [[lem:tl5-hf-linfty]] in Step 1 of [[prop:tl5-hf-bootstrap]], whereas the set Σ_* of the proof of
+[[thm:tl5-hfy]] is formed with 𝔰₁^v itself, and the smallness enters the bounds through 𝔰 ≤ 𝔰_♭, |H| ≤ 1/8 and 𝔰 ≤ 1,
+which 𝔰₁ ≤ 𝔰_♭ keeps. A larger 𝔰₁ costs through 𝔵^z, 𝔵^ψ, 𝔵^ψ_q, 𝔨_♯, K_rec^r, the factors (1 − 𝔰₁)⁻¹ and the term with
+ϱ of ε, all nondecreasing in 𝔰₁, which is why 𝔰₁ is left free in [[eq:tl5-hftheta-s1]]; the condition 𝔵^z < 1 takes the
+place of 𝔵 ≤ 1/4. The denominators 1 − 𝔵^z of the bound of the second derivatives came from closing its induction with
+one bound for all the lengths; with [[lem:tl5-hfpsi-nl]] as the step only the parts with ϱ need 𝔵^z there, as the
+factors of their monomials keep it, and the larger 𝔵^z that a larger 𝔰₁ brings then enters only through the parts with ϱ
+(P_ϱ, C_(1,ϱ), ς_t and the terms with ϱ of the products and of ε) and, with option (a) at N ≥ 6, through the factor in
+front of the maxima of the bounds at a point. The counts, the weights, the forms and the rates are unchanged, and the
+recovery constants are formed with 𝔰₁. As for [[thm:tl5-hf]] and [[thm:tl5-hf4]], the hypotheses of [[thm:tl5-hftheta4]]
+and [[thm:tl5-hftheta]] are established in this paper for no background at 10 l5.
+[[sec:tl5-hfxi]] states what an evaluation of the constants of [[thm:tl5-hfpsi4]] and [[thm:tl5-hfpsi]] by bounds
+needs, and [[lem:tl5-hfxi-theta]] states it for [[thm:tl5-hftheta4]] and [[thm:tl5-hftheta]].
+
+### The constants evaluated from bounds {#sec:tl5-hfxi}
+
+This section states what an evaluation of the constants of [[thm:tl5-hfpsi4]] and [[thm:tl5-hfpsi]],
+and of [[thm:tl5-hftheta4]] and [[thm:tl5-hftheta]], by upper bounds needs. Such an evaluation
+encloses functions of the point over the cells of a covering of D^κ, so it obtains upper bounds
+of the suprema and integrals that define the constants, never their values, and it fixes the functions that the theorems
+leave free before it starts. Six facts make its numbers usable. The threshold 𝔰₁^v may be formed from an upper bound of
+sup k₃ and a lower bound of 𝔰_(θ,v), and in general replaced by any smaller positive number used in every constant and
+hypothesis, and the numbers 𝔵^z, 𝔵^ψ and 𝔵^ψ_q by upper bounds ([[lem:tl5-hfxi-thresholds]]). The couplings of
+[[def:tl5-hf-coupling]] are bounded, level by level, by sums of products of the norms of the terms of one commutator
+([[def:tl5-hfxi-terms]], [[lem:tl5-hfxi-couplings]]). The weighted Lie derivatives of the residual are bounded by the
+derivatives of its regular components in a chart, with an explicit constant ([[lem:tl5-hfxi-residual]]). Admissibility of
+the rates is a condition at each point, which a verification on the cells of a covering establishes
+([[lem:tl5-hfxi-rates]]). The flux δ_w of the data may be carried as a budget of its own, and it is bounded by the data
+on N ([[lem:tl5-hfxi-data]]). And of the functions υ, 𝔲₀, 𝔲₁, 𝔲_M and 𝔫 the theorems use their continuity and nothing
+more ([[lem:tl5-hfxi-choices]]). Of these, the first, the fifth, the sixth and part (c) of the fourth name
+[[thm:tl5-hfpsi4]] and [[thm:tl5-hfpsi]]; they hold for [[thm:tl5-hftheta4]] and [[thm:tl5-hftheta]] in the forms of
+[[lem:tl5-hfxi-theta]], where the number 𝔰₁ is free and its conditions may be verified from the same bounds, and the
+others concern objects common to all the theorems. No earlier statement changes. The notation is that of
+[[sec:tl5-hfpsi]] and, for the constants with index Θ, of [[sec:tl5-hftheta]].
+
+**Lemma {#lem:tl5-hfxi-thresholds}** (Thresholds and absorption numbers from bounds.) Let N = 4 or N ≥ 6, let the setting
+and the choices be those of [[thm:tl5-hfpsi4]] (N = 4) or of [[thm:tl5-hfpsi]] (N ≥ 6), and let k₃ be the constant of the
+absorption of the chosen set, as in [[lem:tl5-hfy-abs]]; so 𝔰₁^v = min(𝔰₀/2, c_* κ_m/2, 𝔰_(θ,v)), with 𝔰₀ := min(𝔰_♭,
+1/(2 sup_(D^κ) k₃)) the threshold 𝔰₀^♮, 𝔰₀^μ or 𝔰₀^q of that set.
+
+(a) Let 𝔰₁^Ξ ∈ (0, 𝔰₁^v], and let 𝔵^(z,Ξ), 𝔵^(ψ,Ξ) and, for N = 4, 𝔵^(ψ,Ξ)_q be numbers in [0, 1) with
+
+    𝔵^(z,Ξ) ≥ 𝔰₁^Ξ sup_(D^κ) (5/8) (1 − 𝔰₁^Ξ)⁻¹ k₃,      𝔵^(ψ,Ξ) ≥ 𝔰₁^Ξ sup_(D^κ) (5/8) (1 − 𝔰₁^Ξ)⁻¹ k₃^ψ,
+    𝔵^(ψ,Ξ)_q ≥ 𝔰₁^Ξ sup_(D^κ) (5/8) (1 − 𝔰₁^Ξ)⁻¹ k₃^ψ(ν),                                               {#eq:tl5-hfxi-x}
+
+with k₃^ψ of [[eq:tl5-hfpsi-x]] and k₃^ψ(ν) of [[lem:tl5-hfpsi-point]]. Form the constants with index ψ, η_ψ, A_ψ, B_ψ,
+Y_ψ and 𝔰_*^ψ[𝔜] with 𝔰₁^Ξ, 𝔵^(z,Ξ), 𝔵^(ψ,Ξ) and 𝔵^(ψ,Ξ)_q in place of 𝔰₁^v, 𝔵^z, 𝔵^ψ and 𝔵^ψ_q wherever these enter,
+among them 𝔨_♯ = 𝔨_♯(𝔰₁^Ξ), the numbers of [[lem:tl5-hfr-rec]] and [[lem:tl5-hfr-fam]] formed with 𝔥 = 𝔰₁^Ξ, the factors
+(1 − 𝔰₁^Ξ)⁻¹, the factors 𝔰₁^Ξ of ϱ in the errors and the factors (1 − 𝔵^(z,Ξ))⁻¹, (1 − 𝔵^(ψ,Ξ))⁻¹ and (1 − 𝔵^(ψ,Ξ)_q)⁻¹.
+If the hypotheses of the theorem hold with these constants and with 𝔰₁^Ξ in place of 𝔰₁^v, then there is a solution g of
+the reduced problem on D^κ with Y_σ(g) ≤ Y_ψ for every σ ∈ [1/2, v*], and the other conclusions of [[thm:tl5-hf4]] (N =
+4) or of [[thm:tl5-hf]] (N ≥ 6) hold with 𝔰_*^ψ in place of 𝔰_*.
+
+(b) For every k₃^Ξ ≥ sup_(D^κ) k₃ and every 𝔰_θ^Ξ ∈ (0, 𝔰_(θ,v)] the number 𝔰₁^Ξ := min(min(𝔰_♭, 1/(2k₃^Ξ))/2, c_* κ_m/2,
+𝔰_θ^Ξ) lies in (0, 𝔰₁^v]; and for every k₃^(ψ,Ξ) ≥ sup_(D^κ) k₃^ψ and, for N = 4, every k₃^(ψ,Ξ)(ν) ≥ sup_(D^κ) k₃^ψ(ν),
+the numbers
+
+    𝔵^(z,Ξ) := (5/8) (1 − 𝔰₁^Ξ)⁻¹ 𝔰₁^Ξ k₃^Ξ,   𝔵^(ψ,Ξ) := (5/8) (1 − 𝔰₁^Ξ)⁻¹ 𝔰₁^Ξ min(k₃^(ψ,Ξ), k₃^Ξ),
+    𝔵^(ψ,Ξ)_q := (5/8) (1 − 𝔰₁^Ξ)⁻¹ 𝔰₁^Ξ min(k₃^(ψ,Ξ)(ν), k₃^Ξ)
+
+satisfy [[eq:tl5-hfxi-x]], 𝔵^(ψ,Ξ) ≤ 𝔵^(z,Ξ) and 𝔵^(ψ,Ξ)_q ≤ 𝔵^(z,Ξ), and 𝔵^(z,Ξ) ≤ 1/6.
+
+(c) Each number through which 𝔰₁^Ξ enters the constants of (a) is nondecreasing in 𝔰₁^Ξ: 𝔨_♯(𝔰₁^Ξ), (1 − 𝔰₁^Ξ)⁻¹, the
+factors 𝔰₁^Ξ, the numbers 𝔨_tr, 𝔨_T(υ), 𝔨_R(υ), K_♯^υ, K_rec^r, 𝔷₁^υ, 𝔷₂^υ, 𝔨_Γ^υ and 𝔞_𝔄^υ(ΓB) of [[lem:tl5-hfr-rec]]
+and [[lem:tl5-hfr-fam]] formed with 𝔥 = 𝔰₁^Ξ, for each υ > 0, and the right sides of [[eq:tl5-hfxi-x]].
+
+*Proof.* (a) The proof of [[thm:tl5-hfpsi4]] is that of [[thm:tl5-hfj4]] with two changes, and each theorem from
+[[thm:tl5-hfv]] on is proved by the proof of the theorem it extends, with changes; the same holds for [[thm:tl5-hfpsi]]
+and the theorems for N ≥ 6. In these proofs and in those of the lemmas they cite, 𝔰₁^v and the numbers 𝔵^z, 𝔵^ψ and 𝔵^ψ_q
+enter in four ways only.
+
+(i) As the hypothesis 𝔰 ≤ 𝔰₁^v on a region Q(a, b) of the bounds at a point and on the faces ([[lem:tl5-hfy-abs]],
+[[lem:tl5-hfz-abs]] and the lemmas that take over their setting). It is used through 𝔰 ≤ 𝔰₁^v ≤ 𝔰₀/2 ≤ 𝔰_♭ ≤ 1/8, which
+gives the hypotheses 𝔰 ≤ 𝔰₀^♮, 𝔰₀^μ or 𝔰₀^q of the lemmas of the earlier sections; through |H| ≤ 𝔰 ≤ 𝔰₁^v, which is the
+hypothesis |H| ≤ 𝔥 under which [[lem:tl5-hfz-rec]], [[lem:tl5-hfk-rec]] and [[lem:tl5-hfr-rec]] are applied, with 𝔥 =
+𝔰₁^v; through the products of 𝔰 with the constants of absorption, (5/8)(1 − 𝔰₁^v)⁻¹ k₃ 𝔰 ≤ 𝔵^z, (5/8)(1 − 𝔰₁^v)⁻¹ k₃^ψ 𝔰
+≤ 𝔵^ψ and (5/8)(1 − 𝔰₁^v)⁻¹ k₃^ψ(ν) 𝔰 ≤ 𝔵^ψ_q at the points of Q(a, b), the constants of absorption of the earlier lemmas
+being at most k₃ ([[lem:tl5-hfz-abs]]); and through the products of 𝔰 with the parts with ϱ, k₂^z 𝔰 ϱ ≤ 𝔰₁^v k₂^z ϱ and
+their earlier forms, which give the factors 𝔰₁^v of ϱ in the errors ε^w, ε^z and ε^l and in their later forms.
+
+(ii) In the bootstrap. In Step 1 through η₀ < 𝔰₁^v, which puts 1/2 in the set Σ_* of the σ with 𝔰 ≤ 𝔰₁^v on D^κ_σ, and
+𝔰_* < 𝔰₁^v, which makes Σ_* open (proof of [[thm:tl5-hfy]]), and, in the proof of [[thm:tl5-hfc]], through the choice of
+a number 𝔜 above the threshold of [[lem:tl5-hfc-cont]] with 𝔰_*[𝔜] < 𝔰₁^v; after Step 1 through |h| ≤ 𝔰 < 𝔰₁^v ≤ c_*
+κ_m/2, which gives |h|_k̂ < κ_m/2, through |H| ≤ 𝔰 < 𝔰₁^v ≤ 𝔰_(θ,v), which gives θ_H^(1) ≤ ϑ₁ and θ_H^(2) ≤ ϑ₂
+([[lem:tl5-hfv-close]]), and, in the proofs of persistence, through |H| ≤ 1/8.
+
+(iii) As numbers in the constants: 𝔨_♯(𝔰₁^v), the numbers of [[lem:tl5-hfr-rec]] and [[lem:tl5-hfr-fam]] formed with 𝔥 =
+𝔰₁^v, the factors (1 − 𝔰₁^v)⁻¹ and 𝔰₁^v named in (i), and 𝔵^z, 𝔵^ψ and 𝔵^ψ_q in the absorptions. Each absorption bounds a
+quantity m ≥ 0 from an inequality m ≤ ℓ + y m′, with y one of the products of (i) and m′ ≥ 0 a combination of m and of
+quantities already bounded, by solving for m with the one of 𝔵^z, 𝔵^ψ and 𝔵^ψ_q that bounds y in place of y. At N = 4
+also through (1 − 𝔵^ψ)⁻¹ ≤ (1 − 𝔵^ψ_q)⁻¹, by which the factor of [[lem:tl5-hfpsi-point]] (a) is replaced by that of (b)
+in [[def:tl5-hfpsi-constants]].
+
+(iv) In the last claims of the theorems, which compare constants and use 𝔰₁^v ≤ 1/16 and 𝔵 ≤ 1/4; the existence does not
+use them.
+
+With 𝔰₁^Ξ, 𝔵^(z,Ξ), 𝔵^(ψ,Ξ) and 𝔵^(ψ,Ξ)_q each of these uses holds. If 𝔰 ≤ 𝔰₁^Ξ on Q(a, b), then 𝔰 ≤ 𝔰₁^v there, so the
+consequences in (i) and (ii) other than the products hold. [[lem:tl5-hfz-rec]], [[lem:tl5-hfk-rec]] and
+[[lem:tl5-hfr-rec]] hold for every 𝔥 ∈ [0, 1) with |H| ≤ 𝔥 at the point, so they apply with 𝔥 = 𝔰₁^Ξ and give the
+recovery with 𝔨_♯(𝔰₁^Ξ), (1 − 𝔰₁^Ξ)⁻¹ and the numbers formed with 𝔰₁^Ξ; the constants of absorption then carry the factor
+(5/8)(1 − 𝔰₁^Ξ)⁻¹, and their products with 𝔰 are at most the right sides of [[eq:tl5-hfxi-x]], so at most 𝔵^(z,Ξ),
+𝔵^(ψ,Ξ) and 𝔵^(ψ,Ξ)_q; and the products with the parts with ϱ are at most 𝔰₁^Ξ k₂^z ϱ. In (iii), with y at most the
+corresponding one 𝔵′ of these three numbers, m ≤ ℓ + y m′ and m′ ≥ 0 give m ≤ ℓ + 𝔵′ m′, which is solved for m as before,
+as 𝔵′ < 1. With 𝔵^ψ and 𝔵^ψ_q formed with 𝔰₁^Ξ in place of 𝔰₁^v, 𝔵^ψ ≤ 𝔵^ψ_q ≤ 𝔵^(ψ,Ξ)_q, the first inequality by the
+proof of [[lem:tl5-hfpsi-point]], which uses only k₃^ψ ≤ k₃^ψ(ν) at every point; so (1 − 𝔵^ψ)⁻¹ ≤ (1 − 𝔵^(ψ,Ξ)_q)⁻¹. In
+(ii), the hypotheses η₀ < 𝔰₁^Ξ and 𝔰_*^ψ < 𝔰₁^Ξ make Σ_*, now the set of the σ with 𝔰 ≤ 𝔰₁^Ξ on D^κ_σ, contain 1/2 and be
+open, a number 𝔜 with 𝔰_*^ψ[𝔜] < 𝔰₁^Ξ is chosen as before, and 𝔰₁^Ξ ≤ 𝔰₁^v ≤ min(c_* κ_m/2, 𝔰_(θ,v), 1/8). The bounds at
+a point and on the faces, and the constants, are formed from these in the same way for all values of these numbers; so
+the proofs give the conclusions with the constants of (a).
+
+(b) As k₃^Ξ ≥ sup k₃, min(𝔰_♭, 1/(2k₃^Ξ)) ≤ 𝔰₀, so 𝔰₁^Ξ ≤ 𝔰₀/2; and 𝔰₁^Ξ ≤ c_* κ_m/2 and 𝔰₁^Ξ ≤ 𝔰_θ^Ξ ≤ 𝔰_(θ,v). So 0 <
+𝔰₁^Ξ ≤ 𝔰₁^v. At every point k₃^ψ ≤ k₃ ([[lem:tl5-hfpsi-nl]]) and, for N = 4, k₃^ψ(ν) ≤ k₃ (proof of
+[[lem:tl5-hfpsi-point]]); so min(k₃^(ψ,Ξ), k₃^Ξ) ≥ sup k₃^ψ and min(k₃^(ψ,Ξ)(ν), k₃^Ξ) ≥ sup k₃^ψ(ν), which gives
+[[eq:tl5-hfxi-x]], and min(·, k₃^Ξ) ≤ k₃^Ξ gives the order. As 𝔰₁^Ξ ≤ 1/(4k₃^Ξ) and 𝔰₁^Ξ ≤ 𝔰_♭/2 ≤ 1/16, 𝔵^(z,Ξ) ≤
+(5/8)(16/15)(1/4) = 1/6.
+
+(c) 𝔨_♯ is increasing ([[lem:tl5-hfz-rec]]), and so are 𝔥 ↦ (1 − 𝔥)⁻¹, 𝔥 ↦ 𝔨_tr² = (1 + 𝔥/√2)/(1 − 𝔥)² and s ↦ s(1 − s)⁻¹
+on [0, 1). By the identity 𝔨_♯² = 1 + 2𝔥(𝔥 + √2)/(1 − 𝔥)² + 4𝔨_tr² of the proof of [[lem:tl5-hfr-rec]] (a),
+
+    𝔨_T(υ)² = 1 + 2𝔥(𝔥 + √2)/(1 − 𝔥)² + (1 + 3υ) 𝔨_tr²,      𝔨_R(υ)² = 1 + 2𝔥(𝔥 + √2)/(1 − 𝔥)² + (3 + υ⁻¹) 𝔨_tr²,
+
+both increasing in 𝔥 for each υ > 0. K_♯^υ, 𝔷₁^υ, 𝔷₂^υ, 𝔨_Γ^υ and 𝔞_𝔄^υ(ΓB), the norm of a map whose components are
+multiplied by 𝔨_T(υ) |T(p)|⁻¹ or 𝔨_R(υ) λ_M(p)^(−1/2), are nondecreasing in 𝔨_T(υ) and 𝔨_R(υ), and K_rec^r = inf_(υ>0)
+K_♯^υ is nondecreasing as an infimum of nondecreasing functions. ∎
+
+**Definition {#def:tl5-hfxi-terms}** (The terms of one commutator.) Let N ≥ 1 and p ∈ D̄. For a word K = (Z₁, …, Z_(m+1))
+in Γ, 0 ≤ m ≤ N − 1, let 𝔭_K := 𝔏_(Z₁) ⋯ 𝔏_(Z_m) 𝒦[π^(Z_(m+1))], a second-order operator as in [[def:tl5-hf-triples]],
+with the coefficients 𝔭²_K, 𝔭¹_K and 𝔭⁰_K at p. Write the map ℛ_p of [[lem:tl5-hf-recovery]] as
+
+    ℛ_p(v, D, Y, L) = ℛ^V v + ℛ^D D + ℛ^Y Y + ℛ^L L,
+
+linear in a family v = (v_Z)_(Z∈Γ) of covariant 3-tensors at p, symmetric in their last two slots, in place of
+(D̂ℒ_ZΨ)_Z, and in tensors D, Y and L of the types of D̂Ψ, Ψ and L̂Ψ. For such a 3-tensor D put ξ₊[D] := D(E₀, ·, ·) +
+D(E₁, ·, ·), ξ₋[D] := D(E₀, ·, ·) − D(E₁, ·, ·) and ξ_∥[D] := (D(f_j, ·, ·))_j, and for a jet (D, Y) also ξ₀ := Y, so
+that ξ_ϰ[(D̂Ψ, Ψ)] is the component ξ_ϰ of [[def:tl5-hf-blocks]]; a 3-tensor or a jet has only a ϰ-component if its other
+components vanish. For ϰ ∈ {+, −, ∥, 0} let ℳ_(m,ϰ), ℋ_m and ℱ_(m,ϰ) be the operator norms at p of the maps
+
+    v ↦ (𝔭²_K · ℛ^V v)_K,      L ↦ (𝔭²_K · ℛ^L L)_K,
+    (D, Y) ↦ (𝔭²_K · (ℛ^D D + ℛ^Y Y) + 𝔭¹_K · D + 𝔭⁰_K · Y)_K,
+
+into the families indexed by the words K of length m + 1, with their Euclidean norm: for ℳ_(m,ϰ) the first map on the
+families v whose members have only a ϰ-component, normed by (Σ_Z |ξ_ϰ[v_Z]|²)^(1/2), for ℋ_m the second map, and for
+ℱ_(m,ϰ) the third on the jets with only a ϰ-component, normed by |ξ_ϰ|; so ℳ_(m,0) = 0. Let ℳ′_m, ℋ′_m and ℱ′_m be the
+largest over the words K of length m + 1 of the sum over Z ∈ Γ of the norms of v_Z ↦ 𝔭²_K · ℛ^V v, the other members of v
+being 0 and v_Z normed by |v_Z|, of the norm of L ↦ 𝔭²_K · ℛ^L L, and of the norm of (D, Y) ↦ 𝔭²_K · (ℛ^D D + ℛ^Y Y) +
+𝔭¹_K · D + 𝔭⁰_K · Y with the norm (|D|² + |Y|²)^(1/2).
+
+**Lemma {#lem:tl5-hfxi-couplings}** (The couplings through the terms of one commutator.) Let N ≥ 1 and p ∈ D̄, and let
+ℳ_(m,ϰ), ℱ_(m,ϰ), ℋ_m, ℳ′_m, ℱ′_m and ℋ′_m, 0 ≤ m ≤ N − 1, be the numbers of [[def:tl5-hfxi-terms]] at p, or any numbers
+at least as large. Define numbers for 0 ≤ j′ ≤ j ≤ N and ϰ ∈ {+, −, ∥, 0} by induction on j: ℭ^Ξ_(00ϰ) := 𝒜^Ξ_(00) := 0,
+𝔮^Ξ_(jj) := 𝒬^Ξ_(jj) := 1, all four are 0 when j′ > j, and for j ≥ 1 and j′ ≤ j, for 𝔮^Ξ and 𝒬^Ξ only j′ < j, with the
+binomial coefficients C(j, m + 1) and Kronecker's δ,
+
+    ℭ^Ξ_(jj′ϰ) := Σ_(m=0)^(j−1) C(j, m + 1) (δ_(j′,j−m) ℳ_(m,ϰ) + δ_(j′,j−1−m) ℱ_(m,ϰ) + ℋ_m ℭ^Ξ_(j−1−m,j′,ϰ)),
+    𝒜^Ξ_(jj′) := Σ_(m=0)^(j−1) C(j, m + 1) (δ_(j′,j−m) ℳ′_m + δ_(j′,j−1−m) ℱ′_m + ℋ′_m 𝒜^Ξ_(j−1−m,j′)),
+    𝔮^Ξ_(jj′) := Σ_(m=0)^(j−1) C(j, m + 1) ℋ_m 𝔮^Ξ_(j−1−m,j′),
+    𝒬^Ξ_(jj′) := Σ_(m=0)^(j−1) C(j, m + 1) ℋ′_m 𝒬^Ξ_(j−1−m,j′).                        {#eq:tl5-hfxi-recursion}
+
+Then at p, with the maps 𝔄_IJ and 𝔔_IJ and the numbers ℭ_(jj′ϰ) and 𝔮_(jj′) of [[def:tl5-hf-coupling]]:
+
+(a) ℭ_(jj′ϰ) ≤ ℭ^Ξ_(jj′ϰ) and 𝔮_(jj′) ≤ 𝔮^Ξ_(jj′). So 𝔅_N(p) is at most, entry by entry, the matrix of [[eq:tl5-hf-bn]]
+formed with ℭ^Ξ_(jj′ϰ) in place of ℭ_(jj′ϰ), and s_N[𝔤](p) is at most its value with 𝔮^Ξ_(jj′) in place of 𝔮_(jj′).
+
+(b) For every word I with |I| = j and every j′ ≤ j, Σ_(|J|=j′) ‖𝔄_IJ‖ ≤ 𝒜^Ξ_(jj′) and Σ_(|J|=j′) ‖𝔔_IJ‖ ≤ 𝒬^Ξ_(jj′), the
+norms ‖·‖ being those of [[lem:tl5-hf-linfty]]. Hence, for ν′ ∈ (0, 1], 0 ≤ j ≤ N − 1, |C| ≤ N − 1 and numbers c_i ≥ 0,
+
+    α_𝔄^(j,ν′) ≤ √2 max_(i≤j) Σ_(j′≤i) ν′^((i+1−j′)/2) 𝒜^Ξ_(ij′),      q₁ ≤ max_(i≤N−1) Σ_(j′≤i) 𝒬^Ξ_(ij′),
+    Σ_(J≠C) ν′^((|C|−|J|)/2) ‖𝔔_CJ‖ (c_(|J|) + 1) ≤ Σ_(j′<|C|) ν′^((|C|−j′)/2) 𝒬^Ξ_(|C|j′) (c_(j′) + 1);
+
+and, in the settings of the lemmas that define them, 𝔞_𝔄(B) ≤ (43/2)^(1/2) α_𝔄^(N−1,μ) ([[lem:tl5-hfz-words]]), 𝔞_𝔄(𝔚) ≤
+(43n/2)^(1/2) α_𝔄^(N−1,μ) ([[lem:tl5-hfp-words]]), 𝔞_𝔄(𝔙) ≤ (n/2)^(1/2) α_𝔄^(j,μ) ([[lem:tl5-hfu-fam]]), 𝔞_𝔄^k ≤ K_rec(p)
+𝔞_𝔄(Γ) and 𝔞_𝔄^k(ΓB) ≤ K_rec(p) 𝔞_𝔄(ΓB) ([[lem:tl5-hfk-fam]], [[lem:tl5-hfn-fam]]), and 𝔞_𝔄^υ(ΓB) ≤ K_♯^υ(p) 𝔞_𝔄(ΓB) for
+the map of [[lem:tl5-hfr-fam]].
+
+(c) The numbers of [[eq:tl5-hfxi-recursion]] are nondecreasing in each of ℳ_(m,ϰ), ℱ_(m,ϰ), ℋ_m, ℳ′_m, ℱ′_m and ℋ′_m. If
+a 3-tensor D has only a ϰ-component ξ, then |D| = 2^(−1/2) |ξ| for ϰ = ± and |D| = |ξ| for ϰ = ∥; so ℳ_(m,±) ≤ 2^(−1/2)
+ℳ_m, ℳ_(m,∥) ≤ ℳ_m, ℱ_(m,±) ≤ 2^(−1/2) ℱ^D_m, ℱ_(m,∥) ≤ ℱ^D_m and ℱ_(m,0) ≤ ℱ^Y_m, with ℳ_m the norm of the first map of
+[[def:tl5-hfxi-terms]] on all families v, normed by (Σ_Z |v_Z|²)^(1/2), and ℱ^D_m and ℱ^Y_m the norms of its third map on
+the jets (D, 0) and (0, Y), normed by |D| and by |Y|. And ℳ′_m ≤ 7^(1/2) max_K (Σ_Z ‖v_Z ↦ 𝔭²_K · ℛ^V v‖²)^(1/2), the
+maximum over the words K of length m + 1.
+
+*Proof.* Fix p. For a word I = (Z₁, …, Z_j), j ≥ 1, and a term (k, S) of [[eq:tl5-hf-system]], S = {s₁ < ⋯ < s_m}, put J
+:= J(k, S), a word of length j − 1 − m, and K := (Z_(s₁), …, Z_(s_m), Z_k), so that the operator of the term is 𝔭_K. For
+fixed (k, S) the map I ↦ (K, J) is a bijection from the words of length j onto the pairs of a word of length m + 1 and a
+word of length j − 1 − m: I is recovered by putting the letters of K at the places S ∪ {k} and those of J at the others,
+each in its order. For each m ≤ j − 1 there are Σ_(k=1)^j C(k − 1, m) = C(j, m + 1) terms with |S| = m.
+
+By induction on |I|, the substitution of [[def:tl5-hf-coupling]] writes, the jets of the words and the tensors ℒ^J 𝔤
+being its variables,
+
+    L̂Ψ_I = ℒ^I 𝔤 − Σ_(k,S) (𝔭²_K · ℛ^V((D̂Ψ_(ZJ))_(Z∈Γ)) + 𝔭²_K · (ℛ^D D̂Ψ_J + ℛ^Y Ψ_J) + 𝔭¹_K · D̂Ψ_J + 𝔭⁰_K · Ψ_J
+           + 𝔭²_K · ℛ^L (Σ_(J′) 𝔄_(JJ′)(D̂Ψ_(J′), Ψ_(J′)) + Σ_(J′) 𝔔_(JJ′) ℒ^(J′) 𝔤)),
+
+with J and K those of the term (k, S): each second derivative D̂²Ψ_J of [[eq:tl5-hf-system]] is replaced by
+ℛ_p((D̂Ψ_(ZJ))_Z, D̂Ψ_J, Ψ_J, L̂Ψ_J), as D̂ℒ_ZΨ_J = D̂Ψ_(ZJ), and L̂Ψ_J, |J| < |I|, by its expression; and L̂Ψ_∅ = 𝔤. So
+𝔄_(IJ′) is the sum over the terms of the maps by which each acts on the jet of J′, and 𝔔_(IJ′) is the identity for J′ = I
+and otherwise the sum over the terms of −𝔭²_K · ℛ^L 𝔔_(JJ′); in particular 𝔄_(∅J′) = 0, 𝔔_(∅∅) is the identity, and
+𝔔_(IJ′) = 0 for J′ ≠ I with |J′| ≥ |I|.
+
+(a) For j′ ≤ j let 𝒜^ϰ_(jj′) be the map from the families (ξ_ϰ[Ψ_(J′)])_(|J′|=j′) of jets with only a ϰ-component to
+(Σ_(|J′|=j′) 𝔄_(IJ′)(D̂Ψ_(J′), Ψ_(J′)))_(|I|=j), so that ℭ_(jj′ϰ) is its norm, and 𝒬_(jj′) the map (ℒ^(J′) 𝔤)_(|J′|=j′) ↦
+(Σ_(|J′|=j′) 𝔔_(IJ′) ℒ^(J′) 𝔤)_(|I|=j), of norm 𝔮_(jj′). By the expression above, 𝒜^ϰ_(jj′) is the sum, over m ≤ j − 1
+and the C(j, m + 1) terms (k, S) with |S| = m, of three maps: x ↦ (𝔭²_K · ℛ^V((x_(ZJ))_Z))_I if j′ = j − m, the D-parts
+of the jets x_(J′) being taken; x ↦ (𝔭²_K · (ℛ^D D_J + ℛ^Y Y_J) + 𝔭¹_K · D_J + 𝔭⁰_K · Y_J)_I, x_J = (D_J, Y_J), if j′ = j
+− 1 − m; and 𝒜^ϰ_(j−1−m,j′) followed by y ↦ (𝔭²_K · ℛ^L y_J)_I. For the first, as J′ ↦ (Z, J), J′ = ZJ, is a bijection
+from the words of length j − m onto Γ times the words of length j − 1 − m, and by the bijection I ↦ (K, J),
+
+    Σ_I |𝔭²_K · ℛ^V((x_(ZJ))_Z)|² = Σ_J Σ_K |𝔭²_K · ℛ^V((x_(ZJ))_Z)|² ≤ ℳ_(m,ϰ)² Σ_J Σ_Z |ξ_ϰ[x_(ZJ)]|²
+        = ℳ_(m,ϰ)² Σ_(J′) |ξ_ϰ[x_(J′)]|²;
+
+so its norm is at most ℳ_(m,ϰ). In the same way the second has the norm at most ℱ_(m,ϰ), and as the sum Σ_I |𝔭²_K · ℛ^L
+y_J|² equals Σ_J Σ_K |𝔭²_K · ℛ^L y_J|² ≤ ℋ_m² Σ_J |y_J|², the third has the norm at most ℋ_m ℭ_(j−1−m,j′,ϰ). Adding,
+
+    ℭ_(jj′ϰ) ≤ Σ_(m=0)^(j−1) C(j, m + 1) (δ_(j′,j−m) ℳ_(m,ϰ) + δ_(j′,j−1−m) ℱ_(m,ϰ) + ℋ_m ℭ_(j−1−m,j′,ϰ)),
+
+and likewise 𝒬_(jj′) is, for j′ < j, the sum over the terms of 𝒬_(j−1−m,j′) followed by y ↦ (−𝔭²_K · ℛ^L y_J)_I, so
+𝔮_(jj′) ≤ Σ_m C(j, m + 1) ℋ_m 𝔮_(j−1−m,j′), and 𝔮_(jj) = 1. As 𝔄_(∅J′) = 0 and 𝔔_(∅∅) is the identity, and the right
+sides are nondecreasing in the numbers of the lower levels, induction on j gives the first claims. The entries of 𝔒 in
+[[eq:tl5-hf-bn]] are nonnegative multiples of the ℭ_(jj′ϰ), the other entries of 𝔅_N do not involve them, and s_N[𝔤] is
+nondecreasing in each 𝔮_(jj′).
+
+(b) Fix I with |I| = j. By the expression above and the triangle inequality, Σ_(|J′|=j′) ‖𝔄_(IJ′)‖ is at most the sum,
+over the terms (k, S), |S| = m, of: Σ_Z ‖v_Z ↦ 𝔭²_K · ℛ^V v‖ ≤ ℳ′_m if j′ = j − m, the jets of the words ZJ entering
+through their first derivatives only; the norm of the map of the jet of J of [[def:tl5-hfxi-terms]], at most ℱ′_m, if
+j′ = j − 1 − m; and Σ_(|J′|=j′) ‖𝔭²_K · ℛ^L 𝔄_(JJ′)‖ ≤ ℋ′_m Σ_(|J′|=j′) ‖𝔄_(JJ′)‖. By induction on j this gives the first
+bound, and in the same way the second, with Σ_(|J′|=j) ‖𝔔_(IJ′)‖ = 1. For |C| = i ≤ j, Σ_J ν′^((i+1−|J|)/2) ‖𝔄_CJ‖ =
+Σ_(j′≤i) ν′^((i+1−j′)/2) Σ_(|J|=j′) ‖𝔄_CJ‖, which gives the bound of α_𝔄^(j,ν′) by its definition in
+[[def:tl5-hfs-bounds]], and that of q₁ = max_(|C|≤N−1) Σ_J ‖𝔔_CJ‖ follows likewise. As 𝔔_CJ = 0 for J ≠ C with |J| ≥ |C|,
+the sum over J ≠ C runs over |J| < |C|, which gives the third bound. The bounds of 𝔞_𝔄(B), 𝔞_𝔄(𝔚), 𝔞_𝔄(𝔙) and 𝔞_𝔄^k are
+those of the lemmas cited. The map that defines 𝔞_𝔄^υ(ΓB) is that defining 𝔞_𝔄(ΓB) followed by the multiplication of its
+components by 𝔨_T(υ) |T(p)|⁻¹ or 𝔨_R(υ) λ_M(p)^(−1/2), numbers at most K_♯^υ(p); so its norm is at most K_♯^υ(p) 𝔞_𝔄(ΓB).
+
+(c) The coefficients in [[eq:tl5-hfxi-recursion]] are nonnegative, so induction on j gives the first claim. If D has only
+a +-component ξ, then D(E₀, ·, ·) = D(E₁, ·, ·) = ξ/2 and D(f_j, ·, ·) = 0, so |D|², the sum of the |D(F_M, ·, ·)|²,
+is |ξ|²/2; likewise for −, and for ∥ the components D(f_j, ·, ·) are those of ξ. So the restriction of a map of D to the
+3-tensors with only a ϰ-component has the norm at most 2^(−1/2) or 1 times that of the map, which gives the bounds of
+ℳ_(m,ϰ) and ℱ_(m,ϰ). The bound of ℳ′_m is the Cauchy–Schwarz inequality over the seven fields Z. ∎
+
+**Lemma {#lem:tl5-hfxi-residual}** (The residual through derivatives in a chart.) Let 𝒪, ĝ, the eight functions f̃_ab,
+the functions r_q, the tensor fields 𝒲_q and the coefficients a^U_α be as in [[lem:tl5-hf-residual]], with ρ, P, Q and S
+as there, let μ ∈ (0, 1] and let k₀ ≥ 0 be an integer. Let V ⊂ 𝒪 be open, t a smooth function of u on V with t′ ≠ 0, and
+σ := (v − m′)/h′ with numbers m′ and h′ ≠ 0. Define functions t_(ab) of u, 0 ≤ b ≤ a, by t_(00) := 1, t_(a0) := 0 for a ≥
+1, t_(ab) := 0 for b > a, and t_(a+1,b) := ∂_u t_(ab) + t′ t_(a,b−1) for b ≥ 1. Let B_(ab,β) be numbers with
+
+    B_(ab,β) ≥ sup_(V×(−1,1)) |∂_t^(β₁) ∂_σ^(β₂) ∂_x^(β₃) f̃_ab|   (|β| ≤ k₀),
+    B^Ξ := max_(ab, |β|≤k₀) μ^(|β|/2) B_(ab,β),
+
+the maximum over the eight functions f̃_ab. For multi-indices α and γ in (u, v, x) put, with the suprema over V and over
+V × (−1, 1), P₁ := P and P₂ := Q,
+
+    𝒩_α := sup Σ_(b≤α₁) μ^((α₁−b)/2) |t_(α₁b)| |h′|^(−α₂),
+    𝒫^(i)_γ := Σ_(γ′≤γ) (γ!/(γ′! (γ − γ′)!)) μ^(|γ−γ′|/2) (sup |∂^(γ−γ′) e^(2P_i)| + sup |∂^(γ−γ′) e^(−2S)|) 𝒩_(γ′),
+
+i = 1, 2. For a word J of length k ≤ k₀ put, with the suprema over V × S³,
+
+    𝒢_J(V) := Σ_q Σ_(U⊂{1,…,k}) Σ_(|α|≤|U|) 𝒴_(q,U,α),                                      {#eq:tl5-hfxi-residual}
+
+where 𝒴_(q,U,α) := μ^((k−|α|)/2) sup |a^U_α ℒ^(J∖U) 𝒲_q| 𝒩_α for the six r_q among the f̃_ab; and, for r_q = Δ₁/(1 + x)
+(i = 1) and r_q = Δ₂/(1 − x) (i = 2), 𝒴_(q,U,α) := μ^((k−|α|−1)/2) (α₃ + 1)⁻¹ sup |a^U_α ℒ^(J∖U) 𝒲_q| 𝒫^(i)_(α⁺), α⁺ :=
+(α₁, α₂, α₃ + 1), if U ≠ {1, …, k} or |α| < k, and 𝒴_(q,U,α) := 2 sup |a^U_α ρ⁻¹ e^(−2P_i)| 𝒫^(i)_α otherwise.
+
+(a) At every point of V × S³, μ^(k/2) |ℒ^J R̂ic| ≤ 𝒢_J(V) B^Ξ.
+
+(b) Let k₀ ≥ N, let q_(jj′) be numbers at least 𝔮_(jj′) at a point of V × S³, and put
+
+    𝒢_(j′)(V) := (Σ_(|J|=j′) 𝒢_J(V)²)^(1/2),      𝒢^q(V) := (Σ_(j≤N) μ^j (Σ_(j′≤j) q_(jj′) μ^(−j′/2) 𝒢_(j′)(V))²)^(1/2),
+
+so 𝒢_(j′)(V) ≤ 7^(j′/2) max_(|J|=j′) 𝒢_J(V). Then s_N[2R̂ic] ≤ 2B^Ξ 𝒢^q(V) at that point.
+
+(c) Let V₁, …, V_L be open sets of the kind above whose closures lie in 𝒪 and cover the set of the (u, v) of D^κ (the
+sets themselves need not cover it), with numbers B^Ξ_ℓ for V_ℓ and k₀ ≥ N, and with numbers q_(jj′,ℓ) at least 𝔮_(jj′) on
+the closure of V_ℓ times S³; let 𝒢_ℓ be 𝒢^q(V_ℓ) formed with them, and 𝒢(p) the largest 𝒢_ℓ with (u, v)(p) in the closure
+of V_ℓ. If f ≥ 0 and B^Ξ_ℓ ≤ f e^(φ_ℓ/2) for every ℓ, with φ_ℓ the infimum of φ over the points of D^κ whose (u, v) lies
+in the closure of V_ℓ, then 𝒮[s_N[2R̂ic]] ≤ 2f 𝒮₀[𝒢], with 𝒮 of [[eq:tl5-hf-source]] for a = u*, b = v* and 𝒮₀ the same
+with φ replaced by 0.
+
+(d) With 1 in place of μ, k₀ ≥ N − 1 and the sets of (c), ϱ(p) ≤ 2 max_ℓ max_(|J|≤N−1) 𝒢_J(V_ℓ) B^Ξ_ℓ at every p ∈ D^κ,
+with ϱ of [[lem:tl5-hf-linfty]], at level four of [[lem:tl5-hf4-linfty]], and the numbers 𝒢_J(V_ℓ) and B^Ξ_ℓ formed with
+1 in place of μ.
+
+*Proof.* (a) For a function F of (u, v, x) with continuous derivatives, as t depends only on u and σ only on v, ∂^α F =
+Σ_(b≤α₁) t_(α₁b) h′^(−α₂) ∂_t^b ∂_σ^(α₂) ∂_x^(α₃) F: for α₂ = α₃ = 0 by induction on α₁, as ∂_u (t_(ab) ∂_t^b F) = (∂_u
+t_(ab)) ∂_t^b F + t_(ab) t′ ∂_t^(b+1) F, and then as ∂_v = h′⁻¹ ∂_σ and ∂_x do not act on the t_(ab). As μ^(|α|/2) =
+μ^((α₁−b)/2) μ^((b+α₂+α₃)/2), this gives μ^(|α|/2) sup |∂^α f̃_ab| ≤ 𝒩_α B^Ξ for |α| ≤ k₀, the supremum over V × (−1, 1).
+By the Leibniz rule
+
+    ∂^γ Δ₁ = Σ_(γ′≤γ) (γ!/(γ′! (γ − γ′)!)) (∂^(γ−γ′) e^(2P) ∂^(γ′) f̃_11 − ∂^(γ−γ′) e^(−2S) ∂^(γ′) f̃_xx),
+
+and with μ^(|γ|/2) = μ^(|γ−γ′|/2) μ^(|γ′|/2) this gives μ^(|γ|/2) sup |∂^γ Δ₁| ≤ 𝒫^(1)_γ B^Ξ for |γ| ≤ k₀, and likewise
+μ^(|γ|/2) sup |∂^γ Δ₂| ≤ 𝒫^(2)_γ B^Ξ. By [[lem:tl5-hf-residual]] (e), the supremum over V × S³ of |ℒ^J R̂ic| is at most
+the sum over the terms (q, U, α) of [[eq:tl5-hf-residual-lie]], |α| ≤ |U| ≤ k, of: sup |a^U_α ℒ^(J∖U) 𝒲_q| sup |∂^α r_q|
+for the six f̃_ab; for r_q = Δ₁/(1 + x), sup |a^U_α ℒ^(J∖U) 𝒲_q| (α₃ + 1)⁻¹ sup |∂^α ∂_x Δ₁| if U ≠ {1, …, k} or |α| < k,
+where |α| + 1 ≤ k, and 2 sup |a^U_α ρ⁻¹ e^(−2P)| sup |∂^α Δ₁| otherwise, where |α| = k; and likewise for Δ₂/(1 − x).
+Multiply by μ^(k/2), written as μ^((k−|α|)/2) μ^(|α|/2) in the terms of the first kind, as μ^((k−|α|−1)/2) μ^(|α⁺|/2) in
+those of the second, k − |α| − 1 ≥ 0, and as μ^(|α|/2) in those of the third; the bounds above, with |α|, |α⁺| ≤ k ≤ k₀,
+give 𝒴_(q,U,α) B^Ξ for each term. Their sum is (a).
+
+(b) There are 7^(j′) words of length j′, which gives the bound of 𝒢_(j′)(V). By (a), (Σ_(|J|=j′) |ℒ^J(2R̂ic)|²)^(1/2) ≤
+2μ^(−j′/2) 𝒢_(j′)(V) B^Ξ, as k₀ ≥ j′; inserting this and q_(jj′) ≥ 𝔮_(jj′) in [[eq:tl5-hf-sn]] gives (b).
+
+(c) The function 𝒢 is the largest of finitely many constants on closed sets, so it is upper semicontinuous and bounded.
+Let p ∈ D^κ and ℓ with (u, v)(p) in the closure of V_ℓ. As ℒ^J R̂ic is continuous, (a) holds at p with V_ℓ, and the proof
+of (b) gives s_N[2R̂ic](p) ≤ 2B^Ξ_ℓ 𝒢_ℓ ≤ 2f e^(φ_ℓ/2) 𝒢(p) ≤ 2f e^(φ(p)/2) 𝒢(p). Hence e^(−φ) (2Ω̂² s_N[2R̂ic])² ≤ (4f
+Ω̂² 𝒢)² and e^(−φ) (2√c Ω̂² s_N[2R̂ic])² ≤ (4f √c Ω̂² 𝒢)² at every point of the faces, so each of the face norms of
+[[eq:tl5-hf-source]] is at most 2f times the same norm of 2Ω̂² 𝒢 or 2√c Ω̂² 𝒢 with φ replaced by 0, and integrating over
+the faces' parameter gives (c).
+
+(d) For μ = 1, (a) gives |ℒ^J(2R̂ic)| ≤ 2𝒢_J(V_ℓ) B^Ξ_ℓ on the closure of V_ℓ times S³ for |J| ≤ N − 1, by continuity,
+and ϱ(p) is the supremum of the largest of these over Q(τ₁(p), τ₂(p)) ⊂ D^κ. ∎
+
+**Lemma {#lem:tl5-hfxi-rates}** (Admissible rates verified on cells.) Let 𝔐, ℰ_o and ℰ_i be as in [[def:tl5-hf-rates]],
+let a_o ≥ 0 and a_i ≥ 0 be continuous on [−10, u*] and on [1/2, v*], and let finitely many sets 𝒰₁, …, 𝒰_L cover D^κ. For
+each ℓ let 𝔐̄_ℓ be a symmetric matrix with nonnegative off-diagonal entries and Ē_(o,ℓ), Ē_(i,ℓ) nonnegative diagonal
+matrices such that, entry by entry, 𝔐(p) ≤ 𝔐̄_ℓ, ℰ_o(p) ≥ Ē_(o,ℓ) and ℰ_i(p) ≥ Ē_(i,ℓ) at every p ∈ 𝒰_ℓ ∩ D^κ, and let
+α_ℓ and β_ℓ be numbers with 0 ≤ α_ℓ ≤ a_o(τ₁(p)) and 0 ≤ β_ℓ ≤ a_i(τ₂(p)) at every p ∈ 𝒰_ℓ ∩ D^κ.
+
+(a) If for every ℓ the matrix 𝔘_ℓ := (α_ℓ + κ β_ℓ) Ē_(o,ℓ) + (β_ℓ + κ′ α_ℓ) Ē_(i,ℓ) − 𝔐̄_ℓ satisfies nᵀ 𝔘_ℓ n ≥ 0 for
+every n with nonnegative entries, equivalently, as its off-diagonal entries are nonpositive, if 𝔘_ℓ is positive
+semidefinite, then a_o and a_i are admissible for (𝔐, ℰ_o, ℰ_i).
+
+(b) The hypothesis of (a) holds for ℓ if for each index ϰ at least one of (Ē_(o,ℓ))_ϰϰ and (Ē_(i,ℓ))_ϰϰ is positive and,
+for numbers θ_ϰ and t_ϰλ as in [[lem:tl5-hf-allocation]] for the constant matrices (𝔐̄_ℓ, Ē_(o,ℓ), Ē_(i,ℓ)), α_ℓ and β_ℓ
+are at least the numbers α_o and α_i of [[eq:tl5-hf-alpha]] formed with these matrices.
+
+(c) In [[thm:tl5-hfpsi4]] and [[thm:tl5-hfpsi]], hypothesis (b) holds if the hypothesis of (a) above holds with 𝔐 := 𝔅_N,
+ℰ_o := E_o^N, ℰ_i := E_i^N and the rates (1 − ϑ₁) a_o and (1 − ϑ₂) a_i in place of a_o and a_i; any symmetric matrix of
+upper bounds on 𝒰_ℓ ∩ D^κ of the entries of 𝔅_N serves as 𝔐̄_ℓ, among them that of [[eq:tl5-hf-bn]] formed with upper
+bounds of the entries of 𝔅 and of √c Ω̂³ and with the numbers ℭ^Ξ_(jj′ϰ) of [[lem:tl5-hfxi-couplings]], formed from upper
+bounds there of the numbers of [[def:tl5-hfxi-terms]], in place of the ℭ_(jj′ϰ).
+
+*Proof.* (a) Let p ∈ D^κ, ℓ with p ∈ 𝒰_ℓ, and n with nonnegative entries. Then a_o(τ₁(p)) + κ a_i(τ₂(p)) ≥ α_ℓ + κ β_ℓ ≥
+0 and a_i(τ₂(p)) + κ′ a_o(τ₁(p)) ≥ β_ℓ + κ′ α_ℓ ≥ 0, nᵀ ℰ_o(p) n ≥ nᵀ Ē_(o,ℓ) n ≥ 0, nᵀ ℰ_i(p) n ≥ nᵀ Ē_(i,ℓ) n ≥ 0, and
+nᵀ 𝔐(p) n ≤ nᵀ 𝔐̄_ℓ n, every product n_ϰ n_λ being nonnegative. So the left side of [[eq:tl5-hf-admissible]] at p is at
+least nᵀ 𝔘_ℓ n ≥ 0. The equivalence is the remark after [[def:tl5-hf-rates]]: for a matrix M with nonpositive
+off-diagonal entries, nᵀ M n ≥ |n|ᵀ M |n| for every n.
+
+(b) The proof of [[lem:tl5-hf-allocation]], applied at one point to the constant matrices with the numbers α_ℓ and β_ℓ in
+place of a_o and a_i, gives nᵀ 𝔐̄_ℓ n ≤ Σ_ϰ d_ϰ n_ϰ² ≤ nᵀ ((α_ℓ + κ β_ℓ) Ē_(o,ℓ) + (β_ℓ + κ′ α_ℓ) Ē_(i,ℓ)) n for every n
+with nonnegative entries.
+
+(c) (1 − ϑ₁) a_o and (1 − ϑ₂) a_i are continuous and nonnegative, so (a) gives their admissibility for (𝔅_N, E_o^N,
+E_i^N), which is hypothesis (b). The matrix formed with the upper bounds is at least 𝔅_N entry by entry, by
+[[lem:tl5-hfxi-couplings]] (a) and (c), and has nonnegative off-diagonal entries. ∎
+
+**Lemma {#lem:tl5-hfxi-data}** (The flux of the data as a budget of its own.) Let N = 4 or N ≥ 6 and the setting be that
+of [[thm:tl5-hfpsi4]] or of [[thm:tl5-hfpsi]], with or without the replacements of [[lem:tl5-hfxi-thresholds]] (a).
+
+(a) Let δ^Ξ ≥ δ_w, and let A_ψ^Ξ, Y_ψ^Ξ and 𝔰_*^(ψ,Ξ) be A_ψ, Y_ψ and 𝔰_*^ψ formed with δ^Ξ in place of δ_w. If the
+hypotheses of the theorem hold with δ^Ξ in place of δ_w, in A_ψ, in the closing condition and in 𝔰_*^ψ, then they hold as
+stated, and the solution of the theorem satisfies Y_σ(g) ≤ Y_ψ ≤ Y_ψ^Ξ for every σ ∈ [1/2, v*] and 𝔰 ≤ 𝔰_*^ψ ≤ 𝔰_*^(ψ,Ξ)
+on D^κ.
+
+(b) With Ψ_I and H the quantities on N of [[def:tl5-hf-constants]] and |D̂Ψ|² := Σ_M |D̂_(F_M)Ψ|²,
+
+    δ_w² ≤ Σ_(|I|≤N) μ^|I| (∫_(N₁) 2Ω̂² (c (1 + (√2 + 1/2) |H|) |D̂Ψ_I|² + z̲ |Ψ_I|²) dμ dv
+                            + ∫_(N₀) 2Ω̂² ((1 + (√2 + 1/2) |H|) |D̂Ψ_I|² + z |Ψ_I|²) dμ du).
+
+*Proof.* (a) δ_w enters the constants only through A_ψ = η_ψ^(−1/2) δ_w + η_ψ⁻¹ (ε^ψ + ε_M^ψ), which is nondecreasing in
+δ_w as η_ψ > 0; so 4A_ψ B_ψ ≤ 4A_ψ^Ξ B_ψ < 1. The smaller root 2A/(1 + (1 − 4AB)^(1/2)) is nondecreasing in A, so Y_ψ ≤
+Y_ψ^Ξ, and 𝔰_*^ψ[𝔜] is nondecreasing in 𝔜, so 𝔰_*^ψ ≤ 𝔰_*^ψ[Y_ψ^Ξ] = 𝔰_*^(ψ,Ξ), which is less than the threshold. So the
+hypotheses hold, and the conclusions of the theorem give the bounds.
+
+(b) As a_o, a_i ≥ 0, and τ₁ ≥ u ≥ −10 and τ₂ ≥ v ≥ 1/2 on D̄, φ = Φ_o(τ₁) + Φ_i(τ₂) ≥ 0, so e^(−φ) ≤ 1 in the definition
+of δ_w in [[def:tl5-hf-constants]]. By [[lem:tl5-hf-densities]], e_o[Ψ] = c Ω̂² (|w₊|² + |∇̸Ψ|²) + 2Ω̂² z̲ |Ψ|² and
+e_i[Ψ] = Ω̂² (|w₋|² + |∇̸Ψ|²) + 2Ω̂² z |Ψ|², and |w_±|² is at most 2(|D̂_(E₀)Ψ|² + |D̂_(E₁)Ψ|²), so e_o ≤ 2Ω̂²
+(c |D̂Ψ|² + z̲ |Ψ|²) and e_i ≤ 2Ω̂² (|D̂Ψ|² + z |Ψ|²). As in the proof of [[lem:tl5-hf-quasilinear]] (b), with |du| |T| =
+√2 c, du(T) = c, |dv| |T| = √2 and dv(T) = 1, |du(𝔟[Ψ])| ≤ (√2 + 1/2) c |H| |D̂Ψ|² and |dv(𝔟[Ψ])| ≤ (√2 +
+1/2) |H| |D̂Ψ|². Inserting these in the definition of δ_w gives (b). ∎
+
+**Lemma {#lem:tl5-hfxi-choices}** (What the theorems use of the free functions.) In the proofs of [[thm:tl5-hfpsi4]] and
+[[thm:tl5-hfpsi]] and of the results they rest on, the functions υ, 𝔲₀, 𝔲₁, 𝔲_M (for N = 4) and 𝔫 are used only through
+their values at single points and through the continuity of the functions formed from them on the curves, the leaves and
+the faces; no derivative and no modulus of continuity of them is used. So their hypotheses on these functions are
+continuity on D̄ and the ranges they state (υ > 0, or υ ∈ [1/7, 7] for N ≥ 6; 𝔲₀, 𝔲₁ and 𝔲_M positive; 𝔫 ∈ [0, 1]), and
+nothing more. In particular these hypotheses hold for functions fixed before the constants are evaluated that are
+continuous on D̄ and, on each of finitely many closed cells covering D̄, multilinear in coordinates of the cell, with
+values at the vertices of the cells in these ranges.
+
+*Proof.* The function υ enters through [[lem:tl5-hfr-rec]], [[lem:tl5-hfr-fam]] and [[lem:tl5-hfr-low]]: at each point p
+at which a bound is formed they are applied with the number υ(p), and they hold for every number υ > 0,
+[[lem:tl5-hfr-low]], used for N ≥ 6, for every υ ∈ [1/7, 7]; the constants formed with these bounds
+([[def:tl5-hfr-constants]], [[lem:tl5-hfa-c1]], [[def:tl5-hfa-constants]], [[lem:tl5-hfj-face]],
+[[def:tl5-hfj-constants]] and [[def:tl5-hfpsi-constants]]) take υ only through υ(p). The weights 𝔲₀, 𝔲₁ and 𝔲_M enter
+through [[lem:tl5-hfe-face]], [[lem:tl5-hfa-face]] and [[lem:tl5-hfj-forms]], where at each point of a curve 2⟨B,
+ℒ_(∂_γ)B⟩₀ ≤ 𝔲 |B|₀² + 𝔲⁻¹ |ℒ_(∂_γ)B|₀² for the value 𝔲 there, and the result is integrated along the curves and over the
+face; and through the constants formed with them ([[def:tl5-hfe-constants]], [[lem:tl5-hff-zero]], [[lem:tl5-hfa-c1]],
+[[lem:tl5-hfa-zero]], [[lem:tl5-hfj-face]]), as factors of continuous functions under the suprema over the faces, and in
+[[lem:tl5-hff-zero]] also through the choice at each point of the face of the way whose largest coefficient is the
+smaller, the set where the first way is used being closed as the coefficients are continuous. The function 𝔫 enters only
+through [[lem:tl5-hfj-conv]], at each point. Of the continuity, the proofs use that the functions formed with these
+functions on the curves, the leaves and the faces are continuous, so that they are integrated and bounded by their
+suprema there (the proofs of [[lem:tl5-hfa-c1]] and [[lem:tl5-hfj-face]] use nothing else of them), and that the
+functions of the point formed with them are bounded, as the suprema in the definitions of the constants need; these need
+not be continuous (𝔣₂^(o,j) and 𝔣₂^(i,j) of [[lem:tl5-hfj-conv]] are formed with 𝔫 by a choice at each point), and no
+step uses their continuity. No step differentiates these functions or bounds their differences. Finally, a function that
+is multilinear on a cell takes at each point of the cell a convex combination of its values at the vertices, so it lies
+in every interval that contains these. ∎
+
+**Lemma {#lem:tl5-hfxi-theta}** (The theorems with index Θ evaluated from bounds.) Let N = 4 or N ≥ 6, let the setting
+and the choices other than 𝔰₁ be those of [[thm:tl5-hftheta4]] (N = 4) or of [[thm:tl5-hftheta]] (N ≥ 6), let k₃ and
+𝔰_(θ,Θ) be as in [[def:tl5-hftheta-constants]], and let k₃^ψ be as in [[eq:tl5-hfpsi-x]] and k₃^ψ(ν) as in
+[[lem:tl5-hfpsi-point]].
+
+(a) Let 𝔰₁ be a number with 0 < 𝔰₁ ≤ min(𝔰_♭, c_* κ_m/2, 𝔰_(θ,Θ)), and let 𝔵^(z,Ξ), 𝔵^(ψ,Ξ) and, for N = 4, 𝔵^(ψ,Ξ)_q be
+numbers in [0, 1) that satisfy [[eq:tl5-hfxi-x]] with 𝔰₁ in place of 𝔰₁^Ξ. Then 𝔰₁ satisfies [[eq:tl5-hftheta-s1]]. Form
+the constants with index Θ, η_Θ, A_Θ, B_Θ, Y_Θ and 𝔰_*^Θ[𝔜] with this 𝔰₁ and with 𝔵^(z,Ξ), 𝔵^(ψ,Ξ) and 𝔵^(ψ,Ξ)_q in
+place of 𝔵^z, 𝔵^ψ and 𝔵^ψ_q wherever these enter, among them the factors (1 − 𝔵^z)⁻¹, (1 − 𝔵^ψ)⁻¹ and (1 − 𝔵^ψ_q)⁻¹ of
+the absorptions, the parts with ϱ, and X^Θ of [[eq:tl5-hftheta-rec]], so 𝔨_A, λ_t^μ, λ_t^(μ,2) and the nonlinear parts
+of 𝔩_D^ψ(𝔚), 𝔩_J^ψ(𝔚) and 𝔩^ψ(𝔙). If the hypotheses of the theorem hold with these constants, then there is a solution g
+of the reduced problem on D^κ with Y_σ(g) ≤ Y_Θ for every σ ∈ [1/2, v*], and the other conclusions of [[thm:tl5-hf4]]
+(N = 4) or of [[thm:tl5-hf]] (N ≥ 6) hold with 𝔰_*^Θ in place of 𝔰_*.
+
+(b) For every k₃^Ξ ≥ sup_(D^κ) k₃ and every 𝔰_θ^Ξ ∈ (0, 𝔰_(θ,Θ)], each number 𝔰₁ with 0 < 𝔰₁ ≤ min(𝔰_♭, c_* κ_m/2,
+𝔰_θ^Ξ) and 𝔰₁ < 8/(8 + 5k₃^Ξ), equivalently (5/8) (1 − 𝔰₁)⁻¹ 𝔰₁ k₃^Ξ < 1, satisfies [[eq:tl5-hftheta-s1]]; and for such
+a number 𝔰₁, every k₃^(ψ,Ξ) ≥ sup_(D^κ) k₃^ψ and, for N = 4, every k₃^(ψ,Ξ)(ν) ≥ sup_(D^κ) k₃^ψ(ν), the numbers 𝔵^(z,Ξ),
+𝔵^(ψ,Ξ) and 𝔵^(ψ,Ξ)_q of [[lem:tl5-hfxi-thresholds]] (b) formed with 𝔰₁ in place of 𝔰₁^Ξ lie in [0, 1), satisfy
+[[eq:tl5-hfxi-x]] with 𝔰₁ in place of 𝔰₁^Ξ, and satisfy 𝔵^(ψ,Ξ) ≤ 𝔵^(z,Ξ) and 𝔵^(ψ,Ξ)_q ≤ 𝔵^(z,Ξ). For positive lower
+bounds m₁ and m₂ of inf_(D^κ) 2cκ′/(c² + κ′²) and inf_(D^κ) 2κc/(1 + κ²c²), the number min(ϑ₁ m₁, ϑ₂ m₂) is such a
+number 𝔰_θ^Ξ, and so is (2√2 + 1) 𝔰_θ′ for every 𝔰_θ′ ∈ (0, 𝔰_(θ,v)]. Every 𝔰₁^Ξ of [[lem:tl5-hfxi-thresholds]] (b) is
+such a number 𝔰₁, with the same k₃^Ξ and 𝔰_θ^Ξ.
+
+(c) Each number through which 𝔰₁ enters the constants of (a) is nondecreasing in 𝔰₁: these are the numbers of
+[[lem:tl5-hfxi-thresholds]] (c) other than the right sides of [[eq:tl5-hfxi-x]], formed with 𝔰₁ in place of 𝔰₁^Ξ, for
+each υ > 0. So are the right sides of [[eq:tl5-hfxi-x]] formed with 𝔰₁, which bound the numbers of (a) from below, and,
+for fixed k₃^Ξ, k₃^(ψ,Ξ) and k₃^(ψ,Ξ)(ν), the numbers 𝔵^(z,Ξ), 𝔵^(ψ,Ξ) and 𝔵^(ψ,Ξ)_q of (b).
+
+(d) Let 𝔰₁^Ξ, 𝔵^(z,Ξ), 𝔵^(ψ,Ξ) and 𝔵^(ψ,Ξ)_q be as in [[lem:tl5-hfxi-thresholds]] (a), with 𝔵^(ψ,Ξ) ≤ 𝔵^(z,Ξ). Then
+𝔰₁ := 𝔰₁^Ξ and these numbers are as in (a). Each constant with index Θ formed as in (a) is at most the one with index ψ
+formed with the same numbers as in [[lem:tl5-hfxi-thresholds]] (a) that it replaces, and η_Θ ≥ η_ψ; if η_ψ > 0 and
+4A_ψ B_ψ < 1, then A_Θ ≤ A_ψ, B_Θ ≤ B_ψ, Y_Θ ≤ Y_ψ and 𝔰_*^Θ ≤ 𝔰_*^ψ. So the hypotheses of [[lem:tl5-hfxi-thresholds]]
+(a) imply those of (a).
+
+(e) [[lem:tl5-hfxi-rates]] (c) holds with [[thm:tl5-hftheta4]] and [[thm:tl5-hftheta]] in place of [[thm:tl5-hfpsi4]]
+and [[thm:tl5-hfpsi]], as it stands.
+
+(f) [[lem:tl5-hfxi-data]] holds in the setting of [[thm:tl5-hftheta4]] or of [[thm:tl5-hftheta]], with or without the
+replacements of (a), with A_Θ, Y_Θ, 𝔰_*^Θ, the closing condition [[eq:tl5-hftheta-closing4]] or
+[[eq:tl5-hftheta-closing]] and the threshold 𝔰₁ in place of A_ψ, Y_ψ, 𝔰_*^ψ, the closing condition and the threshold
+there, and with A_Θ^Ξ, Y_Θ^Ξ and 𝔰_*^(Θ,Ξ) the numbers A_Θ, Y_Θ and 𝔰_*^Θ formed with δ^Ξ in place of δ_w; its part (b)
+holds as stated.
+
+(g) [[lem:tl5-hfxi-choices]] holds with [[thm:tl5-hftheta4]] and [[thm:tl5-hftheta]] in place of [[thm:tl5-hfpsi4]] and
+[[thm:tl5-hfpsi]], with the ranges these state, which are those of [[thm:tl5-hfpsi4]] and [[thm:tl5-hfpsi]].
+
+*Proof.* (a) As 𝔰₁ is a number, 𝔰₁ sup_(D^κ) (5/8) (1 − 𝔰₁)⁻¹ k₃ is the right side of the first inequality of
+[[eq:tl5-hfxi-x]] formed with 𝔰₁, so it is at most 𝔵^(z,Ξ) < 1, and 𝔰₁ satisfies [[eq:tl5-hftheta-s1]]. Let 𝔵^z, 𝔵^ψ and
+𝔵^ψ_q be formed with 𝔰₁, as in [[def:tl5-hftheta-constants]]: they are the right sides of [[eq:tl5-hfxi-x]] formed with
+𝔰₁, so 𝔵^z ≤ 𝔵^(z,Ξ), 𝔵^ψ ≤ 𝔵^(ψ,Ξ) and 𝔵^ψ_q ≤ 𝔵^(ψ,Ξ)_q. The proofs of [[thm:tl5-hftheta4]] and [[thm:tl5-hftheta]]
+are those of [[thm:tl5-hfpsi4]] and [[thm:tl5-hfpsi]] with 𝔰₁ in place of 𝔰₁^v and with the changes they state, the
+bounds at a point and on the faces being those of [[lem:tl5-hftheta-small]] and [[lem:tl5-hftheta-rec]] under 𝔰 ≤ 𝔰₁. In
+these proofs and in those of the lemmas they cite, 𝔵^z, 𝔵^ψ and 𝔵^ψ_q enter in six ways only.
+
+(i) Through the products of 𝔰 with the constants of absorption, the factor (5/8) (1 − 𝔰₁)⁻¹ included, which are at most
+𝔵^z, 𝔵^ψ or 𝔵^ψ_q at the points of Q(a, b) where 𝔰 ≤ 𝔰₁ (proof of [[lem:tl5-hftheta-small]], (iii)). Each of these
+products is at most the corresponding right side of [[eq:tl5-hfxi-x]] formed with 𝔰₁, so at most 𝔵^(z,Ξ), 𝔵^(ψ,Ξ) or
+𝔵^(ψ,Ξ)_q.
+
+(ii) Through the absorptions, each of which bounds a quantity m ≥ 0 from m ≤ ℓ + y m′, with y one of these products and
+m′ ≥ 0, by solving for m with the number that bounds y in place of y (proof of [[lem:tl5-hfxi-thresholds]] (a), (iii));
+among them are the inductions that close with R := (L + 2𝔵^z X)/(1 − 𝔵^z), as L + 𝔵^z (2X + R) = R, and the passages
+from 𝔰_g ≤ m + 𝔵 𝔰_g to 𝔰_g ≤ m/(1 − 𝔵) and from t ≤ 1 + 𝔵 t to t ≤ 1/(1 − 𝔵), with 𝔵 = 𝔵^z, 𝔵^ψ or 𝔵^ψ_q (proof of
+[[lem:tl5-hftheta-small]], (iii)). With 𝔵′ the one of 𝔵^(z,Ξ), 𝔵^(ψ,Ξ) and 𝔵^(ψ,Ξ)_q that bounds y by (i), m ≤ ℓ + y m′
+gives m ≤ ℓ + 𝔵′ m′, which is solved in the same way, as 𝔵′ < 1; so R^Ξ := (L + 2𝔵′ X)/(1 − 𝔵′) satisfies L + 𝔵′
+(2X + R^Ξ) = R^Ξ. At N = 4 also through (1 − 𝔵^ψ)⁻¹ ≤ (1 − 𝔵^ψ_q)⁻¹, by which [[def:tl5-hfpsi-constants]] replaces the
+factor of [[lem:tl5-hfpsi-point]] (a) by that of (b); here 𝔵^ψ ≤ 𝔵^ψ_q ≤ 𝔵^(ψ,Ξ)_q, the first inequality by the proof of
+[[lem:tl5-hfpsi-point]], which uses only k₃^ψ ≤ k₃^ψ(ν) at every point, so (1 − 𝔵^ψ)⁻¹ ≤ (1 − 𝔵^(ψ,Ξ)_q)⁻¹.
+
+(iii) In the induction of [[lem:tl5-hftheta-rec]]. Let X^(Θ,Ξ) be X^Θ of [[eq:tl5-hftheta-rec]] formed with 𝔵^(ψ,Ξ) in
+place of 𝔵^ψ, in its form with k₁^(j,μ,p) or with k₁^(D,r) and k₁^r, and P^Ξ := k₂^z ϱ(p)/(1 − 𝔵^(z,Ξ)); both are
+nonnegative. As in that proof, fix q, j and a word C with |C| ≤ j, and suppose that at q, for every word C′ with |C′|
+< |C|, |D̂²Ψ_(C′)| ≤ μ^(−(|C′|+1)/2) X^(Θ,Ξ) + w_(C′) P^Ξ, with the weights w_(C′) of that proof. Then
+[[eq:tl5-hfpsi-nl]], with X := X^(Θ,Ξ) and with w_C P^Ξ in place of its number P, gives (1 − 𝔰₁)⁻¹ |𝔑′_C| ≤ 𝔵^ψ
+μ^(−(|C|+1)/2) (2𝒥_g + X^(Θ,Ξ)) + 𝔵^z w_C P^Ξ, and so the same with 𝔵^(ψ,Ξ) and 𝔵^(z,Ξ) in place of 𝔵^ψ and 𝔵^z, the
+factors being nonnegative. As X^(Θ,Ξ) = k₁^D 𝒟_g + (k₁^(j,μ,p) − k₁^D + 2𝔵^(ψ,Ξ)) 𝒥_g + 𝔵^(ψ,Ξ) X^(Θ,Ξ) and P^Ξ = k₂^z
+ϱ(p) + 𝔵^(z,Ξ) P^Ξ, the induction closes as there, and the bound of the second derivatives holds with X^(Θ,Ξ) and P^Ξ in
+place of X^Θ and P; likewise in the form with k₁^(D,r) and k₁^r.
+
+(iv) In the second derivatives of the proof of [[thm:tl5-hftheta4]], through 𝔵^ψ (2𝒥_g + X^Θ) = 𝔵^ψ (k₁^D 𝒟_g +
+(k₁^p − k₁^D + 2) 𝒥_g)/(1 − 𝔵^ψ) for the nonlinear terms of one pair. By (iii) these terms are at most 𝔵^(ψ,Ξ) (2𝒥_g +
+X^(Θ,Ξ)), and the identity holds with 𝔵^(ψ,Ξ) and X^(Θ,Ξ), as 2(1 − 𝔵^(ψ,Ξ)) + 2𝔵^(ψ,Ξ) = 2.
+
+(v) In the persistence of regularity at level four, through 𝔵^z < 1, which holds as 𝔵^z ≤ 𝔵^(z,Ξ) < 1; the bound of the
+second derivatives used there is by a constant times 𝒥₁ + ϱ whose value enters no constant of the theorem.
+
+(vi) In the last claims of the theorems, which compare the constants formed with 𝔰₁ = 𝔰₁^v with those with index ψ; the
+existence does not use them.
+
+No other property of these numbers enters these proofs. For the bounds of [[sec:tl5-hfz]] to [[sec:tl5-hfpsi]] this is
+the proof of [[lem:tl5-hftheta-small]], by which the bounds 𝔰₁^v ≤ 1/16, 𝔵 ≤ 1/4 and 𝔵^z ≤ 1/6 enter only comparisons of
+constants, the last claims of [[lem:tl5-hfz-abs]] (𝔵^z ≤ 2𝔵/3 ≤ 1/6) and of [[lem:tl5-hfz-c1]] (C₁^z ≤ C₁^x and
+C_(1,ϱ)^z ≤ C_(1,ϱ)) among them, which that lemma excepts; and the changes in the proofs of [[thm:tl5-hftheta4]] and
+[[thm:tl5-hftheta]] use these numbers as in (iii)–(vi) only. So no comparison of constants is assumed of the numbers of
+(a), and 𝔵^(z,Ξ) may be any number of [𝔵^z, 1). In Step 1 the hypotheses η₀ < 𝔰₁ and 𝔰_*^Θ < 𝔰₁, with the constants of
+(a), make the set Σ_* of that proof contain 1/2 and be open, a number 𝔜 with 𝔰_*^Θ[𝔜] < 𝔰₁ being chosen as in the proof
+of [[thm:tl5-hfc]], and 𝔰₁ ≤ min(𝔰_♭, c_* κ_m/2, 𝔰_(θ,Θ)) gives the rest of that step. The bounds at a point and on the
+faces, and the constants, are formed from 𝔵^z, 𝔵^ψ and 𝔵^ψ_q in the same way for all their values in [0, 1); so the
+proofs give the conclusions with the constants of (a).
+
+(b) If 𝔰₁ ≤ min(𝔰_♭, c_* κ_m/2, 𝔰_θ^Ξ), then 𝔰₁ ≤ min(𝔰_♭, c_* κ_m/2, 𝔰_(θ,Θ)), as 𝔰_θ^Ξ ≤ 𝔰_(θ,Θ). As 0 < 𝔰₁ ≤
+𝔰_♭ ≤ 1/8, (5/8) (1 − 𝔰₁)⁻¹ 𝔰₁ k₃^Ξ < 1 is 5𝔰₁ k₃^Ξ < 8(1 − 𝔰₁), that is 𝔰₁ (8 + 5k₃^Ξ) < 8; and as 𝔰₁ is a number and
+k₃^Ξ ≥ sup k₃, 𝔰₁ sup_(D^κ) (5/8) (1 − 𝔰₁)⁻¹ k₃ ≤ (5/8) (1 − 𝔰₁)⁻¹ 𝔰₁ k₃^Ξ = 𝔵^(z,Ξ) < 1. So 𝔰₁ satisfies
+[[eq:tl5-hftheta-s1]]. At every point k₃^ψ ≤ k₃ ([[lem:tl5-hfpsi-nl]]) and, for N = 4, k₃^ψ(ν) ≤ k₃ (proof of
+[[lem:tl5-hfpsi-point]]); so min(k₃^(ψ,Ξ), k₃^Ξ) ≥ sup k₃^ψ and min(k₃^(ψ,Ξ)(ν), k₃^Ξ) ≥ sup k₃^ψ(ν), which gives
+[[eq:tl5-hfxi-x]] with 𝔰₁, and min(·, k₃^Ξ) ≤ k₃^Ξ gives the order, so that the three numbers lie in [0, 𝔵^(z,Ξ)] ⊂
+[0, 1). As ϑ₁, ϑ₂ > 0, 0 < min(ϑ₁ m₁, ϑ₂ m₂) ≤ min(ϑ₁ inf 2cκ′/(c² + κ′²), ϑ₂ inf 2κc/(1 + κ²c²)) = 𝔰_(θ,Θ); and
+(2√2 + 1) 𝔰_θ′ ≤ (2√2 + 1) 𝔰_(θ,v) ≤ 𝔰_(θ,Θ) by [[lem:tl5-hftheta-quasi]] (c). Last, a number 𝔰₁^Ξ of
+[[lem:tl5-hfxi-thresholds]] (b) satisfies 0 < 𝔰₁^Ξ ≤ 𝔰_♭/2 ≤ 𝔰_♭, 𝔰₁^Ξ ≤ c_* κ_m/2 and 𝔰₁^Ξ ≤ 𝔰_θ^Ξ with 𝔰_θ^Ξ ∈ (0,
+𝔰_(θ,v)] ⊂ (0, 𝔰_(θ,Θ)], and (5/8) (1 − 𝔰₁^Ξ)⁻¹ 𝔰₁^Ξ k₃^Ξ ≤ 1/6 < 1 by [[lem:tl5-hfxi-thresholds]] (b).
+
+(c) By [[def:tl5-hftheta-constants]], 𝔰₁ enters the constants with index Θ where 𝔰₁^v enters those with index ψ: in 𝔨_♯,
+in the numbers formed from 𝔥 = 𝔰₁ in [[lem:tl5-hfk-rec]], [[lem:tl5-hfr-rec]] and [[lem:tl5-hfr-fam]], in the factors
+(1 − 𝔰₁)⁻¹, in the factors 𝔰₁ of ϱ in the errors, and in 𝔵^z, 𝔵^ψ and 𝔵^ψ_q, which (a) replaces by numbers that do not
+depend on 𝔰₁ and that are at least the right sides of [[eq:tl5-hfxi-x]]. These are the numbers of
+[[lem:tl5-hfxi-thresholds]] (c) other than the right sides of [[eq:tl5-hfxi-x]], and the proof of that part, which
+treats these right sides too, holds for every 𝔥 ∈ [0, 1) and every s ∈ [0, 1); here 𝔰₁ ≤ 1/8. The numbers of (b) are
+(5/8) 𝔰₁ (1 − 𝔰₁)⁻¹ times nonnegative numbers that do not depend on 𝔰₁.
+
+(d) 𝔰₁^Ξ ≤ 𝔰₁^v = min(𝔰₀/2, c_* κ_m/2, 𝔰_(θ,v)), with 𝔰₀/2 ≤ 𝔰_♭ and 𝔰_(θ,v) ≤ 𝔰_(θ,Θ) by [[lem:tl5-hftheta-quasi]] (c);
+so 𝔰₁ := 𝔰₁^Ξ and the numbers, which lie in [0, 1) and satisfy [[eq:tl5-hfxi-x]] with 𝔰₁^Ξ, are as in (a). By
+[[def:tl5-hftheta-constants]] the constants with index Θ are those with index ψ formed with 𝔰₁ in place of 𝔰₁^v, which
+[[lem:tl5-hfxi-thresholds]] (a) also does, with 𝔰₁^Ξ = 𝔰₁, and with 1 − 𝔵^ψ and 2𝔵^ψ in place of 1 − 𝔵^z and 2𝔵^z in the
+parts with 𝒟_g and 𝒥_g; the cap 𝔰_(θ,Θ) enters only [[eq:tl5-hftheta-s1]]. So, formed with the same numbers, the two
+sets differ only by 𝔵^(ψ,Ξ) in place of 𝔵^(z,Ξ) in these parts. As 𝔵^(ψ,Ξ) ≤ 𝔵^(z,Ξ) < 1 and (k + 2x)/(1 − x) and
+1/(1 − x) are increasing in x ∈ [0, 1) for k ≥ 0, each replaced number is at most the one it replaces; and, as in the
+proof of the last claims of [[thm:tl5-hftheta4]], every constant is nondecreasing in these numbers, through maxima,
+minima, sums, products, integrals and suprema with nonnegative coefficients. So each constant with index Θ is at most
+the one it replaces, and 𝔯^Θ ≤ 𝔯^ψ gives η_Θ ≥ η_ψ. If η_ψ > 0, then A_Θ ≤ A_ψ and B_Θ ≤ B_ψ, as A = η^(−1/2) δ_w + η⁻¹
+(ε + ε_M) and B = η⁻¹ (S_F + S_M) are nonincreasing in η > 0 and nondecreasing in the constants; if also 4A_ψ B_ψ < 1,
+then 4A_Θ B_Θ < 1, Y_Θ ≤ Y_ψ, as Y = 2A/(1 + (1 − 4AB)^(1/2)) is nondecreasing in A and B, and 𝔰_*^Θ ≤ 𝔰_*^ψ, as
+𝔰_*^ψ[𝔜] is nondecreasing in 𝔜 and in the constants. If the hypotheses of [[lem:tl5-hfxi-thresholds]] (a) hold, then η₀
+< 𝔰₁^Ξ = 𝔰₁, hypothesis (b) is the same, η_Θ ≥ η_ψ > 0, 4A_Θ B_Θ ≤ 4A_ψ B_ψ < 1 and 𝔰_*^Θ ≤ 𝔰_*^ψ < 𝔰₁; these are the
+hypotheses of (a).
+
+(e) Hypothesis (b) of [[thm:tl5-hftheta4]] and [[thm:tl5-hftheta]] is that of [[thm:tl5-hfpsi4]] and [[thm:tl5-hfpsi]],
+with the same ϑ₁, ϑ₂, a_o and a_i; and 𝔅_N, E_o^N and E_i^N of [[def:tl5-hf-coupling]] are formed from 𝔅, E_o and E_i of
+[[def:tl5-hf-blocks]], √c Ω̂³, μ and the couplings ℭ_(jj′ϰ), which the recovery ℛ_p with H = 0 defines, so none of them
+involves 𝔰₁, the cap 𝔰_(θ,Θ) or the factors θ̂₁ and θ̂₂. So the statement and the proof of [[lem:tl5-hfxi-rates]] (c)
+apply as written.
+
+(f) δ_w enters the constants with index ψ only through A_ψ (proof of [[lem:tl5-hfxi-data]] (a)), and the replacements of
+[[def:tl5-hftheta-constants]] and of (a) concern only 𝔰₁ and the numbers 𝔵^z, 𝔵^ψ and 𝔵^ψ_q; so δ_w enters the constants
+with index Θ only through A_Θ = η_Θ^(−1/2) δ_w + η_Θ⁻¹ (ε^Θ + ε_M^Θ). The proof of [[lem:tl5-hfxi-data]] (a) therefore
+applies with index Θ: as η_Θ > 0, A_Θ is nondecreasing in δ_w, so 4A_Θ B_Θ ≤ 4A_Θ^Ξ B_Θ < 1 and Y_Θ ≤ Y_Θ^Ξ; as 𝔰_*^Θ[𝔜]
+is nondecreasing in 𝔜, as 𝔰_*^ψ[𝔜] is for all values of the constants, 𝔰_*^Θ ≤ 𝔰_*^(Θ,Ξ) < 𝔰₁. So the hypotheses hold,
+and the conclusions of the theorem, or of (a), give Y_σ(g) ≤ Y_Θ ≤ Y_Θ^Ξ and 𝔰 ≤ 𝔰_*^Θ ≤ 𝔰_*^(Θ,Ξ) on D^κ. Part (b) of
+[[lem:tl5-hfxi-data]] concerns δ_w of [[def:tl5-hf-constants]] and the data on N, which are the same for all the
+theorems, and its proof uses of the rates only a_o, a_i ≥ 0.
+
+(g) The proofs of [[thm:tl5-hftheta4]] and [[thm:tl5-hftheta]] are those of [[thm:tl5-hfpsi4]] and [[thm:tl5-hfpsi]]
+with the changes they state, and rest in addition on [[lem:tl5-hftheta-quasi]], [[lem:tl5-hftheta-small]],
+[[lem:tl5-hftheta-rec]] and [[def:tl5-hftheta-constants]]. The first bounds the flux of the quasilinear term at each
+point and forms the cap 𝔰_(θ,Θ) from c, κ, κ′, ϑ₁ and ϑ₂, and uses none of υ, 𝔲₀, 𝔲₁, 𝔲_M and 𝔫. The second and the
+third concern 𝔰₁, the numbers 𝔵^z, 𝔵^ψ and 𝔵^ψ_q and the recovery at each point, and use these functions only as do the
+lemmas of [[sec:tl5-hfz]] to [[sec:tl5-hfpsi]] that they apply, with 𝔥 = 𝔰₁: [[lem:tl5-hfr-rec]] and [[lem:tl5-hfr-fam]]
+hold for every υ > 0 and every 𝔥 ∈ [0, 1), and [[lem:tl5-hfr-low]] for every υ ∈ [1/7, 7] and every 𝔥 ∈ [0, 1), as its
+proof uses of 𝔥 only the numbers it forms from 𝔥 and 𝔨_♯² > 4𝔨_tr², which the identity
+𝔨_♯² = 1 + 2𝔥(𝔥 + √2)/(1 − 𝔥)² + 4𝔨_tr² gives for every 𝔥 ∈ [0, 1). The fourth forms the constants with index Θ from
+those with index ψ, which take these functions as the proof of [[lem:tl5-hfxi-choices]] states, by replacements that
+involve none of them. So that proof applies, with [[def:tl5-hftheta-constants]] among the constants it names, and the
+ranges stated by [[thm:tl5-hftheta4]] and [[thm:tl5-hftheta]] are those of [[thm:tl5-hfpsi4]] and [[thm:tl5-hfpsi]]. ∎
+
+**Remark {#rem:tl5-hfxi-what}** (What the evaluation may use.) The thresholds: 𝔰₁^Ξ enters the constants only through the
+numbers of [[lem:tl5-hfxi-thresholds]] (c), each nondecreasing in 𝔰₁^Ξ, and the constants are nondecreasing functions of
+these numbers, through maxima, minima, sums, products, suprema and integrals with nonnegative coefficients, as in the
+proofs of the last claims of [[thm:tl5-hfpsi4]] and of the theorems it extends; in C₁^υ(ΓB) of [[lem:tl5-hfr-fam]],
+K_♯^υ(p) times a constant formed with 43^(1/2) 𝔨_Γ^υ/K_♯^υ(p) and 𝔞_𝔄^υ(ΓB)/K_♯^υ(p), the factor K_♯^υ(p) is multiplied
+in, as in the proof of [[lem:tl5-hfk-fam]], which leaves K_♯^υ(p), 𝔨_Γ^υ and 𝔞_𝔄^υ(ΓB) with nonnegative coefficients. So
+𝔰₁^Ξ enters in the other direction only through the hypotheses η₀ < 𝔰₁^Ξ and 𝔰_*^ψ < 𝔰₁^Ξ, which compare with 𝔰₁^Ξ
+quantities formed with 𝔰₁^Ξ itself; an evaluation may fix k₃^Ξ, 𝔰_θ^Ξ and 𝔰₁^Ξ of [[lem:tl5-hfxi-thresholds]] (b) first
+and form every constant with that 𝔰₁^Ξ. For [[thm:tl5-hftheta4]] and [[thm:tl5-hftheta]] the same holds with 𝔰₁ in place
+of 𝔰₁^Ξ and 𝔰_*^Θ in place of 𝔰_*^ψ ([[lem:tl5-hfxi-theta]] (c)), 𝔵^(ψ,Ξ) entering X^Θ through (k + 2x)/(1 − x) and
+1/(1 − x), increasing in x ∈ [0, 1); there 𝔰₁ may be any number with the conditions of [[lem:tl5-hfxi-theta]] (b), which
+put 𝔰_♭ in place of 𝔰_♭/2, 𝔰₁ < 8/(8 + 5k₃^Ξ) in place of 𝔰₁ ≤ 1/(4k₃^Ξ) and a cap up to 𝔰_(θ,Θ) ≥ (2√2 + 1) 𝔰_(θ,v) in
+place of 𝔰_(θ,v), and need not give 𝔵^(z,Ξ) ≤ 1/6.
+The couplings: the words of one level enter [[lem:tl5-hfxi-couplings]] (a)
+through the Euclidean norms of their families, so no count of words appears in ℭ^Ξ and 𝔮^Ξ; the count C(j, m + 1) is that
+of the terms of [[eq:tl5-hf-system]] with a commutator differentiated m times, and the inputs are norms at one point of
+maps built from the jets of ĝ and of the fields of order at most N + 3, as in [[def:tl5-hf-coupling]]. The residual: with
+the targets f e^(φ_ℓ/2) of the cells, [[lem:tl5-hfxi-residual]] (c) bounds the error 𝒮[s_N[2R̂ic]] by f times 2𝒮₀[𝒢], and
+(d) converts bounds of the unweighted derivatives of order at most N − 1 of the f̃_ab into a bound of ϱ. The rates:
+[[lem:tl5-hfxi-rates]] has no margin in its statement; rates that satisfy its hypothesis on the cells of a covering are
+admissible, whatever the size of the cells. The data: a closing condition verified with [[lem:tl5-hfxi-data]] (a) names
+its budget δ^Ξ, and δ_w ≤ δ^Ξ is then a condition on the data on N and on the background there, which (b) reduces to
+bounds of Ψ_I, D̂Ψ_I and H on N. None of these statements changes a constant or a closing condition.
+[[sec:tl5-hfphi]] bounds the Lie derivatives of the residual component by component ([[lem:tl5-hfphi-residual]]).
+
+### The residual in the frame of its components {#sec:tl5-hfphi}
+
+This section sharpens the constant of [[lem:tl5-hfxi-residual]]. There the Lie derivatives of the residual are bounded
+term by term: each term of [[eq:tl5-hf-residual-lie]] by the norm of its tensor factor times the supremum of its
+derivative, and the chart factors by their suprema over the whole set. Here they are bounded component by component in a
+k-orthonormal frame built from the residual's own frame, in which R̂ic has the components f̃_ab/ρ times powers of the
+numbers |T|/√2 and √w ([[lem:tl5-hfphi-frame]]). The terms that multiply one derivative are added before their absolute
+values are taken, the chart factors are taken at the point, and the norm is the root of the sum of the squares of the
+components. The constant this gives is at most 𝒢_J(V), and it may replace 𝒢_J(V) in (b), (c) and (d) of
+[[lem:tl5-hfxi-residual]]; in (b) and (c) there the squares over the words of one length may also be added at the point
+before the supremum is taken ([[lem:tl5-hfphi-residual]]). Like [[lem:tl5-hfxi-residual]], it concerns the error
+𝒮[s_N[2R̂ic]] and the number ϱ, which are common to all the theorems of [[sec:tl5-hfxi]], so it serves
+[[thm:tl5-hfpsi4]], [[thm:tl5-hfpsi]], [[thm:tl5-hftheta4]] and [[thm:tl5-hftheta]] alike. No earlier statement changes.
+The notation is that of [[sec:tl5-hfxi]].
+
+**Lemma {#lem:tl5-hfphi-frame}** (The frame of the residual.) Let ĝ, f_ab, f̃_ab, ρ and w be as in
+[[lem:tl5-hf-residual]], let l, n̂, e_x, e_1 and e_2 be the vectors of [[def:tl5-residual]] formed with ĝ at the points
+with |x| < 1, and put
+
+    E_± := (E₀ ± E₁)/√2,      F^Φ := (E_+, E_−, e_x, e_1, e_2),
+
+with E₀, E₁ and |T| of [[def:tl5-hf-frame]]. Then F^Φ is k-orthonormal, l = (|T|/√2) E_+ and n̂ = (√2/|T|) E_−, every
+2-tensor A has |A|² = Σ_(M,N) A(F^Φ_M, F^Φ_N)², the sum over M, N ∈ {0, …, 4}, and
+
+    ρ² |R̂ic|² = 4|T|⁻⁴ f̃_ll² + 2f̃_ln² + |T|⁴ f̃_nn²/4 + w (4|T|⁻² f̃_lx² + |T|² f̃_nx²)
+                 + f̃_xx² + f̃_11² + f̃_22².                                                   {#eq:tl5-hfphi-identity}
+
+*Proof.* By [[def:tl5-residual]], e_x, e_1 and e_2 are ĝ-orthonormal, ĝ-orthogonal to l = ∂_v = ê₄ and to n̂ = (∂_u +
+b∂_x)/(2Ω̂²) = ê₃/(2Ω̂²), and tangent to the leaf, b being the shift of ĝ and Ω̂² = e^(2W) for its field W. So they are
+a ĝ-orthonormal frame of the leaf, and with them F := (E₀, E₁, e_x, e_1, e_2) is the frame of [[def:tl5-hf-frame]], in
+which |A|² = Σ A(F_M, F_N)². The frame F^Φ is the image of F under the orthogonal matrix that acts on the first two
+vectors by (1, 1; 1, −1)/√2 and fixes the others, so it is k-orthonormal, and the components of A in F^Φ are those in F
+transformed by this matrix in each slot, which keeps the sum of their squares. By [[eq:tl5-hf-null-pair]] and |T| = 2√c
+Ω̂, l = ê₄ = √c Ω̂ (E₀ + E₁) = (|T|/√2) E_+ and n̂ = (E₀ − E₁)/(2√c Ω̂) = (√2/|T|) E_−. By [[def:tl5-residual]],
+R̂ic(e_a, e_b) = f_ab/ρ for the eight pairs ab, and the other components of R̂ic in the frame (l, n̂, e_x, e_1, e_2)
+vanish. So the components of ρ R̂ic in F^Φ are 2|T|⁻² f_ll at (E_+, E_+), f_ln at (E_+, E_−), |T|² f_nn/2 at (E_−,
+E_−), (√2/|T|) f_lx at (E_+, e_x), (|T|/√2) f_nx at (E_−, e_x), and f_xx, f_11 and f_22 at (e_x, e_x), (e_1, e_1) and
+(e_2, e_2), those at the transposed slots the same and all others zero. With f_lx = √w f̃_lx, f_nx = √w f̃_nx and
+f̃_ab = f_ab for the other six, the sum of their squares is [[eq:tl5-hfphi-identity]]. ∎
+
+**Lemma {#lem:tl5-hfphi-residual}** (The residual in the frame F^Φ.) Let the setting, the numbers B_(ab,β) and B^Ξ be
+as in [[lem:tl5-hfxi-residual]], and F^Φ as in [[lem:tl5-hfphi-frame]]. For multi-indices α and γ in (u, v, x) and
+i = 1, 2 put, as functions of (u, v) ∈ V, with P₁ := P, P₂ := Q and the suprema over −1 < x < 1 at (u, v),
+
+    n_α := Σ_(b≤α₁) μ^((α₁−b)/2) |t_(α₁b)| |h′|^(−α₂),
+    p^(i)_γ := Σ_(γ′≤γ) (γ!/(γ′! (γ − γ′)!)) μ^(|γ−γ′|/2) (sup |∂^(γ−γ′) e^(2P_i)| + sup |∂^(γ−γ′) e^(−2S)|) n_(γ′).
+
+For a word J of length k ≤ k₀, a point of V × S³ with |x| < 1, one of the eight functions r_q and a multi-index α of
+order |α| ≤ k, put
+
+    c^(q,α)_MN := |Σ_U a^U_α (ℒ^(J∖U) 𝒲_q)(F^Φ_M, F^Φ_N)|,      M, N ∈ {0, …, 4},
+
+the sum over the U ⊂ {1, …, k} with |U| ≥ |α|. Let z_(q,α) := μ^((k−|α|)/2) n_α for the six r_q among the f̃_ab; for
+r_q = Δ₁/(1 + x) (i = 1) and r_q = Δ₂/(1 − x) (i = 2) let z_(q,α) := μ^((k−|α|−1)/2) (α₃ + 1)⁻¹ p^(i)_(α⁺) if |α| < k,
+with α⁺ := (α₁, α₂, α₃ + 1), and z_(q,α) := min(α₃ + 1, 2) p^(i)_α/(1 ± x) if |α| = k, with the sign + for i = 1. Put
+
+    𝒴^Φ_MN := Σ_q Σ_(|α|≤k) z_(q,α) c^(q,α)_MN,    𝒢^Φ_J(V) := sup (Σ_(M,N) (𝒴^Φ_MN)²)^(1/2),   {#eq:tl5-hfphi-residual}
+
+the supremum over the points of V × S³ with |x| < 1, except that for J = ∅ the numbers 𝒴^Φ_33 and 𝒴^Φ_44 of the slots
+(e_1, e_1) and (e_2, e_2) are replaced by ρ⁻¹, here and in (b).
+
+(a) At every point of V × S³, μ^(k/2) |ℒ^J R̂ic| ≤ 𝒢^Φ_J(V) B^Ξ, and 𝒢^Φ_J(V) ≤ 𝒢_J(V). For J = ∅,
+
+    𝒢^Φ_∅(V) = sup ρ⁻¹ (4|T|⁻⁴ + |T|⁴/4 + w (4|T|⁻² + |T|²) + 5)^(1/2),
+
+the supremum over the points of V × S³ with |x| < 1.
+
+(b) Parts (b), (c) and (d) of [[lem:tl5-hfxi-residual]] hold with the numbers 𝒢^Φ_J(V) and 𝒢^Φ_J(V_ℓ) in place of
+𝒢_J(V) and 𝒢_J(V_ℓ), and with
+
+    𝒢^Φ_(j′)(V) := sup (Σ_(|J|=j′) Σ_(M,N) (𝒴^Φ_MN)²)^(1/2)
+
+in place of 𝒢_(j′)(V), the supremum over the points of V × S³ with |x| < 1 and the numbers 𝒴^Φ_MN formed for each word
+J of length j′, and with 𝒢^q, 𝒢_ℓ and 𝒢 formed from these in the same way. Moreover 𝒢^Φ_(j′)(V) ≤ (Σ_(|J|=j′)
+𝒢^Φ_J(V)²)^(1/2) ≤ 𝒢_(j′)(V).
+
+(c) Let the sets V_ℓ and the numbers B^Ξ_ℓ be as in (d) of [[lem:tl5-hfxi-residual]], with 1 in place of μ, and ϱ̄ ≥ 0.
+If B^Ξ_ℓ ≤ ϱ̄/(2 max_(|J|≤N−1) 𝒢^Φ_J(V_ℓ)) for every ℓ, the numbers 𝒢^Φ_J(V_ℓ) formed with 1 in place of μ, then ϱ(p)
+≤ ϱ̄ at every p ∈ D^κ.
+
+*Proof.* (a) Fix a point with |x| < 1 and (u, v) ∈ V. As in the proof of (a) of [[lem:tl5-hfxi-residual]], ∂^α f̃_ab =
+Σ_(b≤α₁) t_(α₁b) h′^(−α₂) ∂_t^b ∂_σ^(α₂) ∂_x^(α₃) f̃_ab, and at (u, v, y), |y| < 1, each derivative on the right is at
+most μ^(−(b+α₂+α₃)/2) B^Ξ in absolute value; so μ^(|α|/2) |∂^α f̃_ab(u, v, y)| ≤ n_α(u, v) B^Ξ for |α| ≤ k₀. With
+this in place of the suprema, the Leibniz rule there gives μ^(|γ|/2) |∂^γ Δ_i(u, v, y)| ≤ p^(i)_γ(u, v) B^Ξ for |γ| ≤
+k₀ and |y| < 1. Reordering the finite sum [[eq:tl5-hf-residual-lie]] and evaluating it on (F^Φ_M, F^Φ_N),
+
+    (ℒ^J R̂ic)(F^Φ_M, F^Φ_N) = Σ_q Σ_(|α|≤k) (∂^α r_q) Σ_U a^U_α (ℒ^(J∖U) 𝒲_q)(F^Φ_M, F^Φ_N),
+
+with U as in c^(q,α)_MN, so |(ℒ^J R̂ic)(F^Φ_M, F^Φ_N)| ≤ Σ_q Σ_α |∂^α r_q| c^(q,α)_MN. For the six f̃_ab, μ^(k/2) |∂^α
+r_q| ≤ μ^((k−|α|)/2) n_α B^Ξ = z_(q,α) B^Ξ. For r_q = Δ₁/(1 + x) and |α| < k, the first inequality of
+[[lem:tl5-hf-residual]] (d) and the bound of ∂^(α⁺)Δ₁, |α⁺| ≤ k ≤ k₀, give μ^(k/2) |∂^α r_q| ≤ z_(q,α) B^Ξ. For |α| = k
+only U = {1, …, k} enters, where ℒ^(J∖U) 𝒲_q = 𝒲_q = 2R² (K₁₂^♭)²/ρ. As K₁₂^♭ = ((1 + x)/2) dφ1 vanishes on E_±, e_x and
+e_2, and e^(2A) = R² e^(2P) (1 + x)/2, the only component of 𝒲_q in F^Φ that is not zero is 𝒲_q(e_1, e_1) = ρ⁻¹ (1 + x)
+e^(−2P). If α₃ = 0, (1 + x) ∂^α(Δ₁/(1 + x)) = ∂^α Δ₁, as ∂_u and ∂_v do not act on (1 + x)⁻¹; if α₃ ≥ 1, (1 +
+x) |∂^α(Δ₁/(1 + x))| ≤ 2 sup_y |∂^α Δ₁(u, v, y)| by the second inequality of (d) there. In both cases the product
+μ^(k/2) |∂^α r_q| c^(q,α)_MN is at most min(α₃ + 1, 2) p^(1)_α (1 + x)⁻¹ c^(q,α)_MN B^Ξ, which is z_(q,α) c^(q,α)_MN
+B^Ξ. Likewise for Δ₂/(1 − x), with K₃₄^♭, e_2, Q and 1 − x. Hence μ^(k/2) |(ℒ^J R̂ic)(F^Φ_M, F^Φ_N)| ≤ 𝒴^Φ_MN B^Ξ. For
+J = ∅ and the replaced slots, R̂ic(e_1, e_1) = f̃_11/ρ and R̂ic(e_2, e_2) = f̃_22/ρ by [[eq:tl5-residual]], at most ρ⁻¹
+B^Ξ in absolute value. By [[lem:tl5-hfphi-frame]], μ^(k/2) |ℒ^J R̂ic| ≤ (Σ_(M,N) (𝒴^Φ_MN)²)^(1/2) B^Ξ ≤ 𝒢^Φ_J(V) B^Ξ at
+the point. The points with |x| < 1 are dense in V × S³ and ℒ^J R̂ic is continuous, which gives the first claim.
+
+For the second, fix again a point with |x| < 1. By Minkowski's inequality in the components and |A|² = Σ A(F^Φ_M,
+F^Φ_N)², (Σ_(M,N) (𝒴^Φ_MN)²)^(1/2) ≤ Σ_q Σ_α z_(q,α) Σ_U |a^U_α ℒ^(J∖U) 𝒲_q|. Each term z_(q,α) |a^U_α ℒ^(J∖U) 𝒲_q|
+is at most the term 𝒴_(q,U,α) of [[eq:tl5-hfxi-residual]]: n_α ≤ 𝒩_α and p^(i)_γ ≤ 𝒫^(i)_γ, whose suprema are over
+larger sets; and for |α| = k and r_q = Δ_i/(1 ± x), |𝒲_q| = ρ⁻¹ (1 ± x) e^(−2P_i) by [[lem:tl5-hf-residual]] (b), so
+z_(q,α) |a^U_α 𝒲_q| = min(α₃ + 1, 2) p^(i)_α |a^U_α ρ⁻¹ e^(−2P_i)| ≤ 2 sup |a^U_α ρ⁻¹ e^(−2P_i)| 𝒫^(i)_α. For J = ∅ the
+replaced numbers are at most those they replace: the term of Δ₁/(1 + x) in 𝒴^Φ_33 is z_(q,0) c^(q,0)_33 = p^(1)_0 ρ⁻¹
+e^(−2P) ≥ ρ⁻¹, as p^(1)_0 ≥ e^(2P) at the point and a^∅_0 = 1, and likewise for 𝒴^Φ_44. So the root is at most the sum
+of the 𝒴_(q,U,α), which is 𝒢_J(V), and so is its supremum.
+
+For J = ∅ the only terms are those with U = ∅ and α = 0, with z_(q,0) = 1 for the six f̃_ab. By
+[[eq:tl5-hf-residual]], ρ𝒲_q for these is dv², 4Ω̂² du dv, 4Ω̂⁴ du², R e^(−S) dv (dx − b du), 2Ω̂² R e^(−S) du (dx −
+b du) and (R² e^(−2S)/4) ((dx − b du)²/w + 2(1 + x) dφ1² + 2(1 − x) dφ2²), as 4γ₀ = dx²/w + 2(1 + x) dφ1² + 2(1 − x)
+dφ2² and b = ws. On F^Φ, dv takes the values √2/|T| on E_+ and 0 on the others, du the value |T|/(2√2 Ω̂²) on E_− and
+0 on the others, and dx − b du the value e^(−ζ) on e_x and 0 on the others; and R e^(−S) e^(−ζ) = 2√w. So the nonzero
+𝒴^Φ_MN are 2|T|⁻² ρ⁻¹ at (E_+, E_+), ρ⁻¹ at (E_+, E_−), |T|² ρ⁻¹/2 at (E_−, E_−), (√2/|T|) √w ρ⁻¹ at (E_+, e_x),
+(|T|/√2) √w ρ⁻¹ at (E_−, e_x), ρ⁻¹ at (e_x, e_x), (e_1, e_1) and (e_2, e_2), and the same at the transposed slots; the
+sum of their squares gives the formula for 𝒢^Φ_∅(V).
+
+(b) Let J have length j′ ≤ N ≤ k₀. At a point of V × S³ with |x| < 1 the proof of (a) gives μ^(j′/2) |ℒ^J R̂ic| ≤
+(Σ_(M,N) (𝒴^Φ_MN)²)^(1/2) B^Ξ, with the numbers 𝒴^Φ_MN of J at that point. Squaring and adding over the words of length
+j′, (Σ_(|J|=j′) |ℒ^J(2R̂ic)|²)^(1/2) ≤ 2μ^(−j′/2) 𝒢^Φ_(j′)(V) B^Ξ at that point, and so at every point of the closure of
+V in 𝒪 times S³, the left side being continuous there. The proof of (b) of [[lem:tl5-hfxi-residual]] uses 𝒢_(j′)(V) only
+through this inequality; that of (c) there uses (a) and the proof of (b), on the closures of the sets V_ℓ; and that of
+(d) uses (a) only. So with (a) here they hold as stated. At each point the sum over J of Σ_(M,N) (𝒴^Φ_MN)² is at most
+Σ_J 𝒢^Φ_J(V)², which gives the first inequality, and (a) gives the second.
+
+(c) By (b), (d) of [[lem:tl5-hfxi-residual]] holds with 𝒢^Φ_J: ϱ(p) ≤ 2 max_ℓ max_(|J|≤N−1) 𝒢^Φ_J(V_ℓ) B^Ξ_ℓ ≤ ϱ̄. ∎
+
+**Remark {#rem:tl5-hfphi-what}** (What changes.) The bound of [[lem:tl5-hfphi-residual]] differs from that of
+[[lem:tl5-hfxi-residual]] in five steps of the proof. The norm of a sum of terms is taken through its components in F^Φ,
+where it is the root of the sum of their squares, in place of the sum of the norms of the terms. The terms that multiply
+one derivative ∂^α r_q are added before their absolute values are taken. The chart factors n_α and p^(i)_γ, the
+coefficients a^U_α and the tensor factors are taken at one point, so a single supremum is taken where
+[[eq:tl5-hfxi-residual]] multiplies suprema; and a covering in (c) of [[lem:tl5-hfxi-residual]] by smaller sets, each
+with the chart and the numbers B^Ξ_ℓ of a larger one, brings that supremum closer to the values at the points. The
+squares over the words of one length are added at one point, so the words need not take their largest values at the same
+point. And for α₃ = 0 the factor 2 of the second inequality of [[lem:tl5-hf-residual]] (d) is 1. At J = ∅ the bound is
+the identity [[eq:tl5-hfphi-identity]] with every |f̃_ab| replaced by B^Ξ; its factors 2|T|⁻², |T|²/2, √2/|T| and |T|/√2
+come from l = (|T|/√2) E_+ and n̂ = (√2/|T|) E_−, the vectors of the residual's frame against the unit vectors of k,
+and √w from f_lx = √w f̃_lx and f_nx = √w f̃_nx, so they belong to the norm and not to the bound. The scales of the
+chart may be chosen for each set V after the numbers B_(ab,β) are known: dividing t by a positive constant multiplies
+each t_(ab) by its (−b)-th power, multiplying h′ by a positive constant multiplies |h′|^(−α₂) by its (−α₂)-th power, and
+B_(ab,β) times the β₁-th power of the first constant and the β₂-th power of the second may then be taken for B_(ab,β),
+by the chain rule. The triangle inequality remains across the functions r_q and across the multi-indices α, whose
+derivatives the numbers B_(ab,β) bound one by one. None of these statements changes a constant or a closing condition.
+[[sec:tl5-hfpi]] sharpens the first-order step and the directional constants ([[thm:tl5-hfpi4]], [[thm:tl5-hfpi]]).
+
+### The first-order step along the curves, and the directional constants of the face density {#sec:tl5-hfpi}
+
+This section sharpens, at level four and at the levels N ≥ 6, the two places where a derivative along the curves γ_ω of
+the faces Σ₁ is bounded through a whole gradient. First, in the first-order step the transport of [[lem:tl5-hfj-forms]]
+(a) bounds |ℒ_(∂_γ)B| by |∂_γ| |D̂B| + 3|D̂∂_γ| |B| for B = ℒ^J D̂Ψ_B, so that the step needs the whole second
+derivative D̂²Ψ_(JB) and its recovery. We keep D̂_(∂_γ)B instead ([[lem:tl5-hfpi-transport]]), which is the column
+D̂²Ψ_(JB)(∂_γ, ·) of the second derivative, the outer derivative taken along ∂_γ, plus a remainder. In the recovery of
+[[lem:tl5-hf-recovery]] the columns of the field T and of the rotations are derivatives along ∂_γ of the words ZJB. In
+the column of E₁ the entries (1, 0) and (0, 0), the latter through the trace, combine into the derivative of ℒ_TΨ along
+∂̃_γ := ê₄ + κ′ ê₃, and the rotation entries into derivatives along E₁ and the leaves; only the couplings, the residual,
+the nonlinear terms and the term with H keep the whole gradient, with the factor ∂_γ^1, the component of ∂_γ along E₁,
+in place of |∂_γ| ([[lem:tl5-hfpi-column]], [[lem:tl5-hfpi-words]]). Second, a derivative of Ψ along a fixed vector is
+bounded by the part of the face density with the first derivatives through the Cauchy–Schwarz inequality with the
+weights of that density. Along ∂_γ this gives the constant 𝔨_γ, at most 𝔨₁ of [[lem:tl5-hf-sobolev]] and at least 𝔨₁/3,
+in place of 𝔨₁, whose factor 3 comes from (x + y + z)² ≤ 3(x² + y² + z²) ([[lem:tl5-hfpi-dir]]). The leading terms of
+the column then enter through a third energy beside 𝒟_g and 𝒥_g, whose square is at most 𝔨_dir (1 − κκ′) ε_g, with an
+explicit function 𝔨_dir of the point, and at each point of the face the step takes the smaller of the bound of
+[[sec:tl5-hftheta]] and the new one ([[lem:tl5-hfpi-c1]]). The changes enter every first-order constant, the constant of
+one word and C₁^(υ,·)(ΓB) among them, and the part with ϱ of the step, and through 𝔨_γ every zeroth-order constant, so
+C_P⁰ ([[def:tl5-hfpi-constants]], [[thm:tl5-hfpi4]], [[thm:tl5-hfpi]]). The closing conditions are
+[[eq:tl5-hfpi-closing4]] and [[eq:tl5-hfpi-closing]]; every new constant is at most the one of [[sec:tl5-hftheta]] it
+replaces, and the earlier closing conditions remain valid. The notation is that of [[sec:tl5-hftheta]].
+
+**Lemma {#lem:tl5-hfpi-transport}** (The transport along the curves with the derivative along them.) Let 𝔲, p, a, b,
+S_a, the curves γ_ω, ∂_γ, the weights 𝔶, C_(E,0)(𝔶), the forms h₀ and the function ℓ_γ be as in [[lem:tl5-hfj-forms]].
+For every tensor field A of rank r on Q(a, b) of the regularity of [[lem:tl5-hf-sobolev]], [[eq:tl5-hfe-face]] holds
+with the numbers 𝔳₀ and 𝔴₀ of [[lem:tl5-hfj-forms]] (a) and with (𝔲 + 2r |D̂∂_γ| + 2r ℓ_γ) |ℒ^J A|² + 𝔲⁻¹ |D̂_(∂_γ) ℒ^J
+A|² in place of (𝔲 + 2r² 𝔲⁻¹ |D̂∂_γ|²) |ℒ^J A|² + 2𝔲⁻¹ |∂_γ|² |D̂ℒ^J A|². As |D̂_(∂_γ)B| ≤ |∂_γ| |D̂B|, this function is
+at most that of [[lem:tl5-hfj-forms]] (a); for a symmetric 2-tensor A the statement is [[lem:tl5-hfj-forms]] (b).
+
+*Proof.* In the proof of [[lem:tl5-hfj-forms]] (a), with B := ℒ^J A, the derivative (d/dv) |B|₀² has the first term 2⟨B,
+ℒ_(∂_γ)B⟩₀, which is at most 2𝔳₀^(2r) |B| |ℒ_(∂_γ)B| by the Cauchy–Schwarz inequality for h₀ and |·|₀ ≤ 𝔳₀^r |·|. As in
+the proof of [[lem:tl5-hfa-face]] (b), ℒ_(∂_γ)B is D̂_(∂_γ)B plus the r terms in which D̂∂_γ acts on one slot of B, each
+of norm at most |D̂∂_γ| |B|; so |ℒ_(∂_γ)B| ≤ |D̂_(∂_γ)B| + r |D̂∂_γ| |B|, and with 2|B| |D̂_(∂_γ)B| ≤ 𝔲 |B|² +
+𝔲⁻¹ |D̂_(∂_γ)B|² the first term is at most 𝔳₀^(2r) ((𝔲 + 2r |D̂∂_γ|) |B|² + 𝔲⁻¹ |D̂_(∂_γ)B|²). The rest of that proof
+holds as written. ∎
+
+**Lemma {#lem:tl5-hfpi-dir}** (The directional constants of the face density.) Let ∂_γ = ∂_v − κ′ ∂_u be as in
+[[lem:tl5-hf-sobolev]], E₀, E₁ and |T| = 2√c Ω̂ as in [[def:tl5-hf-frame]], and P₁ = c Ω̂² |w₊|² + κ′ Ω̂² |w₋|² + (c +
+κ′) Ω̂² |∇̸Ψ|² as in the proof of [[lem:tl5-hfa-face]] (c); put ∂̃_γ := ê₄ + κ′ ê₃ and
+
+    𝔨_γ := 1 + κ′/c + κ′² b̂² e^(2ζ)/((c + κ′) Ω̂²),      𝔨̃_γ := 1 + κ′/c,
+    𝔨_(E₁) := (1/c + 1/κ′)/(4Ω̂²),      𝔨_∥ := 1/((c + κ′) Ω̂²).                                    {#eq:tl5-hfpi-dir}
+
+(a) ∂_γ = ∂_γ^0 E₀ + ∂_γ^1 E₁ + ∂_γ^∥ and ∂̃_γ = ∂_γ^1 E₀ + ∂_γ^0 E₁, where ∂_γ^0 := Ω̂ (c − κ′)/√c, ∂_γ^1 := Ω̂ (c +
+κ′)/√c and ∂_γ^∥ := κ′ b̂ ∂_x, a vector tangent to the leaf with |∂_γ^∥| = κ′ |b̂| e^ζ; and (∂_γ^1)² 𝔨_∥ = 𝔨̃_γ.
+
+(b) For every C¹ symmetric 2-tensor field Ψ, at every point, for every number α and every vector ℓ tangent to the leaf,
+
+    |D̂_(∂_γ)Ψ|² ≤ 𝔨_γ P₁,      |D̂_(∂̃_γ)Ψ|² ≤ 𝔨̃_γ P₁,      |D̂_(αE₁+ℓ)Ψ|² ≤ (α² 𝔨_(E₁) + |ℓ|² 𝔨_∥) P₁,
+
+and P₁ ≤ e_o[Ψ] + κ′ e_i[Ψ]. At each point equality holds in the first bound for suitable values of D̂Ψ there.
+
+(c) 𝔨₁/3 ≤ 𝔨_γ ≤ 𝔨₁. In this chapter 𝔨₁ enters only as the constant of the bounds |D̂_(∂_γ)Ψ|² ≤ 𝔨₁ (e_o[Ψ] + κ′ e_i[Ψ])
+and |D̂_(∂_γ)Ψ|² ≤ 𝔨₁ P₁ of the proofs of [[lem:tl5-hf-sobolev]] and [[lem:tl5-hfa-face]] (c), which (b) gives with 𝔨_γ;
+so every statement into which 𝔨₁ enters, [[lem:tl5-hfa-face]] (c), [[lem:tl5-hfj-face]] (a) and the zeroth-order
+constants C_S^j, C_S^(f,j) and C_S^(h,j) of [[lem:tl5-hfj-face]] (b) among them, holds with 𝔨_γ in place of 𝔨₁.
+
+*Proof.* (a) By [[eq:tl5-hf-null-pair]], ê₄ = √c Ω̂ (E₀ + E₁) and ê₃ = (Ω̂/√c)(E₀ − E₁). With ∂_γ = ê₄ − κ′ ê₃ + κ′ b̂
+∂_x, from the proof of [[lem:tl5-hf-sobolev]], this gives the components of ∂_γ, and ê₄ + κ′ ê₃ = Ω̂ ((c + κ′) E₀ + (c −
+κ′) E₁)/√c. The field ∂_x is tangent to the leaf and of norm e^ζ, as in that proof, where |D̂_(∂_x)B| ≤ e^ζ |∇̸B|. The
+last identity follows from the definitions.
+
+(b) By the proof of [[lem:tl5-hf-densities]], D̂_(ê₄)Ψ = √c Ω̂ w₊ and D̂_(ê₃)Ψ = (Ω̂/√c) w₋, so D̂_(E₁)Ψ = (w₊ − w₋)/2;
+and |D̂_ℓΨ| ≤ |ℓ| |∇̸Ψ| for ℓ tangent to the leaf, by the Cauchy–Schwarz inequality in the frame (f_j). For numbers x_i
+≥ 0 and s_i > 0, (Σ_i x_i)² ≤ (Σ_i s_i)(Σ_i x_i²/s_i), with equality when the quotients x_i/s_i are equal. For ∂_γ take
+x₁ := √c Ω̂ |w₊|, x₂ := κ′ (Ω̂/√c) |w₋| and x₃ := κ′ |b̂| e^ζ |∇̸Ψ|, with s₁ := 1, s₂ := κ′/c and s₃ := κ′² b̂²
+e^(2ζ)/((c + κ′) Ω̂²), the third omitted where b̂ = 0. Then |D̂_(∂_γ)Ψ| ≤ x₁ + x₂ + x₃, Σ_i s_i = 𝔨_γ and Σ_i x_i²/s_i ≤
+P₁. For ∂̃_γ take x₁, x₂, s₁ and s₂ alone, with Σ_i s_i = 𝔨̃_γ. For αE₁ + ℓ take x₁ := |α| |w₊|/2, x₂ := |α| |w₋|/2 and
+x₃ := |ℓ| |∇̸Ψ|, with s₁ := α²/(4cΩ̂²), s₂ := α²/(4κ′Ω̂²) and s₃ := |ℓ|² 𝔨_∥, those with s_i = 0 omitted. By the proof
+of [[lem:tl5-hfa-face]] (c), e_o + κ′ e_i = P₁ + P₀ with P₀ ≥ 0. For the equality, take D̂Ψ at the point with D̂_fΨ = 0
+for the vectors f tangent to the leaf and orthogonal to ∂_x, and with w₊, −w₋ and b̂ D̂_(∂_x)Ψ nonnegative multiples of
+one tensor such that the quotients x_i/s_i are equal; then |∇̸Ψ| = e^(−ζ) |D̂_(∂_x)Ψ|, |D̂_(∂_γ)Ψ| = x₁ + x₂ + x₃ and
+Σ_i x_i²/s_i = P₁.
+
+(c) 𝔨_γ is the sum of the three numbers whose largest, times 3, is 𝔨₁. The results and definitions of the chapter into
+which 𝔨₁ enters are [[lem:tl5-hf-sobolev]], the Sobolev inequalities and zeroth-order steps that repeat its proof, with
+their constants ([[lem:tl5-hft-face]], [[lem:tl5-hfe-face]], [[def:tl5-hfe-constants]], [[lem:tl5-hff-zero]],
+[[lem:tl5-hfa-zero]], [[lem:tl5-hfj-face]] (b)), and [[lem:tl5-hfa-face]] (c) and [[lem:tl5-hfj-face]] (a); in each, 𝔨₁
+is the constant of one of the two bounds named, and the rest of the proof does not involve it. ∎
+
+**Lemma {#lem:tl5-hfpi-column}** (The column of ∂_γ of the recovery.) At a point p of D̄ let H be a symmetric tensor of
+type (2, 0) and Ψ a C² symmetric 2-tensor field near p, and let 𝔣, 𝔷_(Z,A), 𝔷_Z, ‖𝓡̂‖ and ‖𝒞_(·1)‖ be as in
+[[lem:tl5-hf-recovery]], λ_M, M and c^ab_j as in [[lem:tl5-hf-fields]] (a), 𝔯_♯ as in [[lem:tl5-hfz-rec]], and ∂_γ^0,
+∂_γ^1, ∂_γ^∥, ∂̃_γ, 𝔨_γ, 𝔨̃_γ and 𝔨_(E₁) as in [[lem:tl5-hfpi-dir]]. Write D̂²Ψ(X, F_N) := Σ_A X^A D̂²Ψ(A, N) for a
+vector X with the frame components X^A, and for a tensor x of rank three at p, read as D̂ of a 2-tensor with the
+derivative in the first slot, x(X) := x(X, ·, ·). Let ∂_γ^j be the components of ∂_γ^∥ in the frame (f_j), put
+𝒞_(∂_γ1) := Σ_(A≠1) ∂_γ^A 𝒞_(A1), with ∂_γ^A the frame components of ∂_γ, and
+
+    v_ab := Σ_j c^ab_j (∂_γ^j E₁ − ∂_γ^1 f_j),      tr M⁻¹ = R⁻² (e^(2(P+Q)) + e^(−2P) + e^(−2Q)),
+    𝔨_v := λ_M⁻¹ |∂_γ^∥|² + (∂_γ^1)² tr M⁻¹,      𝔨_ℓ := λ_M⁻¹ |∂_γ^∥|² 𝔨_(E₁) + 𝔨̃_γ tr M⁻¹.
+
+For a family x = (x_Z)_(Z∈Γ) of tensors of rank three at p let 𝒳_γ x be the family of the five 2-tensors
+
+    (𝒳_γ x)₀ := |T|⁻¹ x_T(∂_γ),      (𝒳_γ x)_j := Σ_(a<b) c^ab_j x_(K_ab)(∂_γ),
+    (𝒳_γ x)₁ := |T|⁻¹ x_T(∂̃_γ) + Σ_(a<b) x_(K_ab)(v_ab),
+
+let 𝔨_𝒳² be the larger eigenvalue of the symmetric 2 × 2 matrix with the diagonal entries |T|⁻² (|∂_γ|² + |∂̃_γ|²) and
+λ_M⁻¹ |∂_γ|² + 𝔨_v and the off-diagonal entry |T|⁻¹ |∂̃_γ| 𝔨_v^(1/2), and put 𝔨_T^γ := |T|⁻² (𝔨_γ + 𝔨̃_γ), 𝔨_R^γ :=
+λ_M⁻¹ 𝔨_γ + 𝔨_ℓ and
+
+    𝔨_dir := (𝔨_T^γ + 𝔨_R^γ + ((𝔨_T^γ − 𝔨_R^γ)² + 4 |T|⁻² 𝔨̃_γ 𝔨_ℓ)^(1/2))/2.                      {#eq:tl5-hfpi-kdir}
+
+(a) With u_Z := D̂ℒ_ZΨ, w_Z the tensor with w_Z(F_A) = 𝔷_(Z,A) and y_Z := u_Z − w_Z, at p,
+
+    D̂²Ψ(∂_γ, E₀) = |T|⁻¹ y_T(∂_γ),      D̂²Ψ(∂_γ, f_j) = Σ_(a<b) c^ab_j y_(K_ab)(∂_γ),
+    D̂²Ψ(∂_γ, E₁) = |T|⁻¹ y_T(∂̃_γ) + Σ_(a<b) y_(K_ab)(v_ab) + 𝒞_(∂_γ1)Ψ
+                   + ∂_γ^1 (𝔣 − 2𝓡̂Ψ − H^MN D̂²Ψ(M, N)),                                         {#eq:tl5-hfpi-column}
+
+the last sum over all (M, N); that is, D̂²Ψ(∂_γ, ·) is 𝒳_γ y plus the family whose only nonzero member, that of E₁, is
+𝒞_(∂_γ1)Ψ + ∂_γ^1 (𝔣 − 2𝓡̂Ψ − H^MN D̂²Ψ(M, N)). Moreover Σ_(a<b) |v_ab|² ≤ 𝔨_v.
+
+(b) |𝒳_γ x| ≤ 𝔨_𝒳 (Σ_Z |x_Z|²)^(1/2) for every family x, and at p
+
+    |D̂²Ψ(∂_γ, ·)| ≤ |𝒳_γ u| + 𝔨_𝒳 (Σ_(Z∈Γ) 𝔷_Z²)^(1/2) + |∂_γ| 𝔯_♯ |Ψ| + ∂_γ^1 (|𝔣| + |H| |D̂²Ψ|).
+
+(c) For every family (Φ_Z)_(Z∈Γ) of C¹ symmetric 2-tensor fields, with P₁[Φ_Z] the function P₁ of Φ_Z, at every
+point |𝒳_γ (D̂Φ_Z)_Z|² ≤ 𝔨_dir Σ_(Z∈Γ) P₁[Φ_Z].
+
+*Proof.* (a) By the proof of [[lem:tl5-hf-recovery]], D̂²Ψ(A, 0) = |T|⁻¹ y_T(F_A) and D̂²Ψ(A, j) = Σ_(a<b) c^ab_j
+y_(K_ab)(F_A) for every A; multiplying by ∂_γ^A and adding over A gives the first two identities. The identity for (1 +
+H^11) D̂²Ψ(1, 1) of that proof is D̂²Ψ(1, 1) = D̂²Ψ(0, 0) − Σ_j D̂²Ψ(j, j) + 𝔣 − 2𝓡̂Ψ − H^MN D̂²Ψ(M, N), summed over all
+(M, N), and D̂²Ψ(A, 1) = D̂²Ψ(1, A) + 𝒞_(A1)Ψ for A ≠ 1. So D̂²Ψ(∂_γ, E₁) = Σ_(A≠1) ∂_γ^A D̂²Ψ(1, A) + 𝒞_(∂_γ1)Ψ + ∂_γ^1
+D̂²Ψ(1, 1), and in it, by [[lem:tl5-hfpi-dir]] (a), ∂_γ^0 D̂²Ψ(1, 0) + ∂_γ^1 D̂²Ψ(0, 0) = |T|⁻¹ y_T(∂_γ^0 E₁ + ∂_γ^1
+E₀) = |T|⁻¹ y_T(∂̃_γ), and, as the components of ∂_γ along the f_j are the ∂_γ^j, Σ_j ∂_γ^j D̂²Ψ(1, j) − ∂_γ^1 Σ_j
+D̂²Ψ(j, j) = Σ_(a<b) Σ_j c^ab_j (∂_γ^j y_(K_ab)(E₁) − ∂_γ^1 y_(K_ab)(f_j)) = Σ_(a<b) y_(K_ab)(v_ab). This is
+[[eq:tl5-hfpi-column]]. As E₁ is orthogonal to the f_j, |v_ab|² = (Σ_j c^ab_j ∂_γ^j)² + (∂_γ^1)² Σ_j (c^ab_j)². The
+matrix C := (c^ab_j) satisfies C Cᵀ = M⁻¹, by the proof of [[lem:tl5-hf-fields]] (a), so the sums over a < b of the two
+terms are (∂_γ^∥)ᵀ M⁻¹ ∂_γ^∥ ≤ λ_M⁻¹ |∂_γ^∥|², with ∂_γ^∥ written by its components ∂_γ^j, and (∂_γ^1)² tr M⁻¹; by that
+proof the eigenvalues of M are R² e^(−2(P+Q)), R² e^(2P) and R² e^(2Q), which gives tr M⁻¹.
+
+(b) For a family x put α := |x_T| and β := (Σ_(a<b) |x_(K_ab)|²)^(1/2). As |x(X)| ≤ |X| |x| by the Cauchy–Schwarz
+inequality over the first slot, [[lem:tl5-hf-fields]] (a) gives Σ_j |(𝒳_γ x)_j|² ≤ λ_M⁻¹ |∂_γ|² β², and with (a), |(𝒳_γ
+x)₁| ≤ |T|⁻¹ |∂̃_γ| α + Σ_(a<b) |v_ab| |x_(K_ab)| ≤ |T|⁻¹ |∂̃_γ| α + 𝔨_v^(1/2) β. So |𝒳_γ x|² is at most the quadratic
+form of the matrix of the statement in (α, β), which is at most 𝔨_𝒳² (α² + β²). By (a) and Minkowski's
+inequality, |D̂²Ψ(∂_γ, ·)| ≤ |𝒳_γ u| + |𝒳_γ w| + |𝒞_(∂_γ1)Ψ| + ∂_γ^1 (|𝔣| + 2‖𝓡̂‖ |Ψ| + |H^MN D̂²Ψ(M, N)|). Here |𝒳_γ w|
+≤ 𝔨_𝒳 (Σ_Z 𝔷_Z²)^(1/2), as |w_Z|² = Σ_A |𝔷_(Z,A)|² ≤ 𝔷_Z² by the proof of [[lem:tl5-hf-recovery]]; |𝒞_(∂_γ1)Ψ| ≤
+(Σ_(A≠1) (∂_γ^A)²)^(1/2) ‖𝒞_(·1)‖ |Ψ| by the Cauchy–Schwarz inequality over A; |H^MN D̂²Ψ(M, N)| ≤ |H| |D̂²Ψ|; and
+(Σ_(A≠1) (∂_γ^A)²)^(1/2) and ∂_γ^1 are at most |∂_γ|, so that the terms with Ψ are at most |∂_γ| (‖𝒞_(·1)‖ +
+2‖𝓡̂‖) |Ψ| = |∂_γ| 𝔯_♯ |Ψ|.
+
+(c) Put P_Z := P₁[Φ_Z] and x_Z := D̂Φ_Z, so that x_Z(X) = D̂_XΦ_Z. By [[lem:tl5-hfpi-dir]] (b), |(𝒳_γ x)₀|² ≤ |T|⁻² 𝔨_γ
+P_T, and with [[lem:tl5-hf-fields]] (a), Σ_j |(𝒳_γ x)_j|² ≤ λ_M⁻¹ 𝔨_γ Σ_(a<b) P_(K_ab). Write (𝒳_γ x)₁ = 𝔞 + 𝔟 with
+𝔞 := |T|⁻¹ D̂_(∂̃_γ)Φ_T, so that |𝔞|² ≤ |T|⁻² 𝔨̃_γ P_T, and 𝔟 := Σ_(a<b) D̂_(v_ab)Φ_(K_ab). Here v_ab = α_ab E₁ + ℓ_ab
+with α_ab := Σ_j c^ab_j ∂_γ^j and ℓ_ab := −∂_γ^1 Σ_j c^ab_j f_j tangent to the leaf, so by [[lem:tl5-hfpi-dir]] (b) and
+the Cauchy–Schwarz inequality over a < b, |𝔟|² ≤ (Σ_(a<b) (α_ab² 𝔨_(E₁) + |ℓ_ab|² 𝔨_∥)) Σ_(a<b) P_(K_ab). By the proof
+of (a), Σ_(a<b) α_ab² ≤ λ_M⁻¹ |∂_γ^∥|² and Σ_(a<b) |ℓ_ab|² = (∂_γ^1)² tr M⁻¹, and (∂_γ^1)² 𝔨_∥ = 𝔨̃_γ; so |𝔟|² ≤ 𝔨_ℓ
+Σ_(a<b) P_(K_ab). For t > 0, |𝔞 + 𝔟|² ≤ (1 + t) |𝔞|² + (1 + 1/t) |𝔟|². Adding,
+
+    |𝒳_γ x|² ≤ (𝔨_T^γ + t |T|⁻² 𝔨̃_γ) P_T + (𝔨_R^γ + 𝔨_ℓ/t) Σ_(a<b) P_(K_ab).
+
+As |T|⁻² 𝔨̃_γ 𝔨_ℓ > 0, 𝔨_dir > 𝔨_T^γ, and 𝔨_dir is the larger root of (λ − 𝔨_T^γ)(λ − 𝔨_R^γ) = |T|⁻² 𝔨̃_γ 𝔨_ℓ. With t :=
+(𝔨_dir − 𝔨_T^γ)/(|T|⁻² 𝔨̃_γ) the first coefficient is 𝔨_dir, and the second is 𝔨_R^γ + 𝔨_ℓ |T|⁻² 𝔨̃_γ/(𝔨_dir − 𝔨_T^γ) =
+𝔨_R^γ + (𝔨_dir − 𝔨_R^γ) = 𝔨_dir. ∎
+
+**Lemma {#lem:tl5-hfpi-words}** (The column of ∂_γ over a family of words.) Let N = 4 or N ≥ 6, and let the setting be
+that of [[lem:tl5-hfp-words]] with 𝔰 ≤ 𝔰₁ on Q(a, b), 𝔰₁ as in [[eq:tl5-hftheta-s1]] and every constant formed with 𝔰₁
+as in [[def:tl5-hftheta-constants]], with the constants with index r of [[lem:tl5-hfr-face]] formed with 𝔥 = 𝔰₁ at the
+points of the face, and with 𝒳_γ, 𝔨_𝒳 and 𝔨_dir as in [[lem:tl5-hfpi-column]]. Put 𝔵^Π := 𝔵^ψ + 𝔰₁ (1 − 𝔵^ψ), and for a
+family 𝔚 of n distinct words of one length b ≤ N − 3 put, at the points of Σ₁(a, b), with 𝔬_J := (𝔶_(|J|) μ^(b+3))^(1/2)
+as in the proof of [[lem:tl5-hfp-words]] and the sum over the words J of rotations with |J| ≤ 2 and the B ∈ 𝔚,
+
+    𝔩_D^Π(𝔚) := ∂_γ^1 (43n)^(1/2) 𝔵^Π k₁^(D,r)/(1 − 𝔵^ψ),
+    𝔩_J^Π(𝔚) := μ^(1/2) (𝔨_𝒳 𝔷′ + |∂_γ| 𝔯_♯) + ∂_γ^1 𝔞_𝔄(𝔚) + ∂_γ^1 (43n)^(1/2) (𝔵^Π (k₁^r − k₁^(D,r)) + 2𝔵^ψ)/(1 − 𝔵^ψ),
+    𝒟_γ(𝔚) := (Σ_(J,B) 𝔬_J² |𝒳_γ (D̂Ψ_(ZJB))_(Z∈Γ)|²)^(1/2).                                          {#eq:tl5-hfpi-l}
+
+Then at the points of Σ₁(a, b), with P_ϱ as in [[lem:tl5-hfz-words]] (b) and 𝔗(𝔶) that of the lemma in use,
+
+    (Σ_(J,B) 𝔬_J² |D̂²Ψ_(JB)(∂_γ, ·)|²)^(1/2)
+        ≤ 𝒟_γ(𝔚) + 𝔩_D^Π(𝔚) 𝒟_g + 𝔩_J^Π(𝔚) 𝒥_g + ∂_γ^1 (43n)^(1/2) 𝔗(𝔶) μ^((b+3)/2) P_ϱ,
+
+and 𝒟_γ(𝔚)² ≤ 𝔨_dir (1 − κκ′) ε_g, with ε_g := Σ_(|C|≤N) μ^|C| ε₁[Ψ_C] as in the proof of [[lem:tl5-hfa-c1]] (a).
+Moreover 𝔵^ψ ≤ 𝔵^Π ≤ 𝔵^ψ + 𝔰₁.
+
+*Proof.* Let q be a point of Σ₁(a, b), (J, B) a pair and C := JB, so that |C| ≤ b + 2 ≤ N − 1. As |H(q)| ≤ 𝔰(q) ≤ 𝔰₁,
+[[lem:tl5-hfpi-column]] (b) applies to Ψ_C at q, with 𝔣 = Σ_K 𝔄_CK(D̂Ψ_K, Ψ_K) + Σ_K 𝔔_CK ℒ^K(2R̂ic) − 𝔑′_C as in the
+proof of [[lem:tl5-hfz-words]] (b), with u_Z = D̂Ψ_(ZC) and with (Σ_Z 𝔷_Z²)^(1/2) ≤ 𝔷′ (|D̂Ψ_C|² + |Ψ_C|²)^(1/2). By
+[[lem:tl5-hftheta-rec]] in its form with k₁^(D,r) and k₁^r, and as in the proof of [[lem:tl5-hfp-words]], |D̂²Ψ_C| ≤
+μ^(−(|C|+1)/2) X + P_C at q, with X := (k₁^(D,r) 𝒟_g + (k₁^r − k₁^(D,r) + 2𝔵^ψ) 𝒥_g)/(1 − 𝔵^ψ) and P_C ≥ k₂^z ϱ(p)/(1 −
+𝔵^z) the number of that proof, and the same holds for the shorter words in the form of the hypothesis of
+[[lem:tl5-hfpsi-nl]]; so, as in the proof of [[thm:tl5-hftheta4]], [[lem:tl5-hfpsi-nl]] with [[lem:tl5-hftheta-small]]
+gives |𝔑′_C| ≤ (1 − 𝔰₁) (𝔵^ψ μ^(−(|C|+1)/2) (2𝒥_g + X) + 𝔵^z P_C). Further |Σ_K 𝔔_CK ℒ^K(2R̂ic)| ≤ (1 − 𝔰₁) k₂^z ϱ(p) ≤
+(1 − 𝔰₁)(1 − 𝔵^z) P_C. So the last term of [[lem:tl5-hfpi-column]] (b) is at most ∂_γ^1 times
+
+    |Σ_K 𝔄_CK(D̂Ψ_K, Ψ_K)| + μ^(−(|C|+1)/2) ((1 − 𝔰₁) 𝔵^ψ (2𝒥_g + X) + 𝔰₁ X) + P_C,
+
+the parts with P_C adding up to ((1 − 𝔰₁)(1 − 𝔵^z) + (1 − 𝔰₁) 𝔵^z + 𝔰₁) P_C = P_C. As 2𝒥_g + X = (k₁^(D,r) 𝒟_g + (k₁^r −
+k₁^(D,r) + 2) 𝒥_g)/(1 − 𝔵^ψ), the middle term is μ^(−(|C|+1)/2) (𝔵^Π k₁^(D,r) 𝒟_g + (𝔵^Π (k₁^r − k₁^(D,r)) + 2𝔵^ψ)
+𝒥_g)/(1 − 𝔵^ψ), and 𝔬_J μ^(−(|C|+1)/2) ≤ 1. Multiply the bound of [[lem:tl5-hfpi-column]] (b) by 𝔬_J, take the Euclidean
+norm over the 43n pairs and apply Minkowski's inequality to each kind of term. The leading terms give 𝒟_γ(𝔚). The words
+JB are distinct and 𝔬_J² ≤ μ μ^(|JB|), so the terms with 𝔷_Z and with |Ψ_C| contribute at most μ^(1/2) (𝔨_𝒳 𝔷′ + |∂_γ|
+𝔯_♯) 𝒥_g, and the terms with 𝔄 at most ∂_γ^1 𝔞_𝔄(𝔚) 𝒥_g, by the definition of 𝔞_𝔄(𝔚) and Σ_K μ^|K| (|D̂Ψ_K|² + |Ψ_K|²) ≤
+𝒥_g². The middle term does not depend on the pair, so its norm is (43n)^(1/2) times its bound, and that of the terms
+∂_γ^1 𝔬_J P_C is ∂_γ^1 (43n)^(1/2) 𝔗(𝔶) μ^((b+3)/2) P_ϱ, as in the proof of [[lem:tl5-hfp-words]]. This is the bound.
+For 𝒟_γ(𝔚), [[lem:tl5-hfpi-column]] (c) with Φ_Z := Ψ_(ZJB) gives 𝒟_γ(𝔚)² ≤ 𝔨_dir Σ_(J,B) 𝔬_J² Σ_Z P₁[Ψ_(ZJB)]; the
+words ZJB are distinct, of length at most N, and 𝔬_J² ≤ μ^(|ZJB|), and P₁[Ψ_(C′)] ≤ (e_o + κ′ e_i)[Ψ_(C′)] = (1 − κκ′)
+ε₁[Ψ_(C′)] by [[lem:tl5-hfpi-dir]] (b); so 𝒟_γ(𝔚)² ≤ 𝔨_dir (1 − κκ′) ε_g. Finally 𝔵^Π − 𝔵^ψ = 𝔰₁ (1 − 𝔵^ψ) ∈ [0, 𝔰₁], as
+𝔵^ψ ≤ 𝔵^z < 1. ∎
+
+**Lemma {#lem:tl5-hfpi-c1}** (The first-order step with the column of ∂_γ.) In the setting of [[lem:tl5-hfpi-words]],
+let the two families of forms of [[lem:tl5-hfj-face]] (b) be given, and let 𝔳₀, 𝔴₀ and ℓ_γ be those of the first family,
+𝔲₁ a positive continuous function on D̄, 𝔲₁^a := 𝔲₁ + 6|D̂∂_γ| as in [[lem:tl5-hfa-c1]] and 𝔨₂^j as in
+[[lem:tl5-hfj-face]]. For continuous functions 𝔩_D, 𝔩_J, 𝔩_D^∂, 𝔩_J^∂ ≥ 0 on Σ₁(a, b) put 𝔩_J′ := 𝔩_J + (2ϖ′)^(1/2) and
+𝔩_J^(∂′) := 𝔩_J^∂ + |∂_γ| (2ϖ′)^(1/2), with ϖ′ as in [[lem:tl5-hfx-c1]],
+
+    𝔟_o := |∂_γ|² (𝔩_D 𝔨₂′^(1/2) + 𝔩_J′ (𝔨₂^j)^(1/2))²,
+    𝔟_Π := (𝔨_dir^(1/2) + 𝔩_D^∂ 𝔨₂′^(1/2) + 𝔩_J^(∂′) (𝔨₂^j)^(1/2))²,
+
+and, with the suprema over Σ₁(a, b),
+
+    C₁^Π[𝔩_D, 𝔩_J; 𝔩_D^∂, 𝔩_J^∂](p)²
+        := C_(E,0)(𝔶)² 𝔴₀(p)⁶ sup 𝔳₀⁶ R⁻³ ((𝔲₁^a + 6ℓ_γ) (μ^(1/2) 𝔨₂′^(1/2) + ϖ′^(1/2) (𝔨₂^j)^(1/2))²
+           + 𝔲₁⁻¹ min(𝔟_o, 𝔟_Π)).                                                                    {#eq:tl5-hfpi-c1}
+
+For a family 𝔚 of n distinct words of one length b ≤ N − 3 let 𝔩_D^Θ(𝔚) and 𝔩_J^Θ(𝔚) be the functions 𝔩_D^ψ(𝔚) and
+𝔩_J^ψ(𝔚) of [[def:tl5-hfpsi-constants]] with k₁^(D,r) and k₁^r in place of k₁^D and k₁^p and in their forms with index Θ
+([[def:tl5-hftheta-constants]]),
+
+    𝔩_D^Θ(𝔚) := k₁^(D,r) (1 + (43n)^(1/2) 𝔵^ψ/(1 − 𝔵^ψ)),
+    𝔩_J^Θ(𝔚) := μ^(1/2) (k₁^(D,r) 𝔷′ + (1 − 𝔰₁)⁻¹ 𝔯_♯) + (1 − 𝔰₁)⁻¹ 𝔞_𝔄(𝔚)
+                 + (43n)^(1/2) 𝔵^ψ (k₁^r − k₁^(D,r) + 2)/(1 − 𝔵^ψ),
+
+and put C₁^Π(𝔚) := C₁^Π[𝔩_D^Θ(𝔚), 𝔩_J^Θ(𝔚); 𝔩_D^Π(𝔚), 𝔩_J^Π(𝔚)]; let C₁^Π be the largest of the C₁^Π({B}), |B| ≤ N − 3,
+and for N = 4 put C₁^(Γ,Π) := C₁^Π(Γ). For a word B with |B| ≤ N − 4 and υ > 0, in the setting of [[lem:tl5-hfr-fam]],
+let 𝔩̃_D and 𝔩̃_J be 𝔩_D^Θ(ΓB) and 𝔩_J^Θ(ΓB), and 𝔩̃_D^Π and 𝔩̃_J^Π be 𝔩_D^Π(ΓB) and 𝔩_J^Π(ΓB), each formed with
+43^(1/2) 𝔨_Γ^υ/K_♯^υ(p) in place of (43 · 7)^(1/2) and with 𝔞_𝔄^υ(ΓB)/K_♯^υ(p) in place of 𝔞_𝔄(ΓB), and put
+C₁^(υ,Π)(ΓB) := K_♯^υ(p) C₁^Π[𝔩̃_D, 𝔩̃_J; 𝔩̃_D^Π, 𝔩̃_J^Π]; for N = 4 put C₁^(υ,Π) := C₁^(υ,Π)(Γ). Let Σ^Π be the set of
+the points of Σ₁(a, b) at which 𝔟_Π ≤ 𝔟_o for each of these families, put s_Π := ∂_γ^1 on Σ^Π and s_Π := |∂_γ| at the
+other points of Σ₁(a, b), and let C_(1,ϱ)^Π be C_(1,ϱ)^j of [[lem:tl5-hfj-face]] (b), formed with 𝔰₁, with s_Π² in place
+of |∂_γ|² under its supremum.
+
+(a) Let A_i, i ∈ I, be finitely many tensor fields of rank three on Q(a, b) of the regularity of [[lem:tl5-hf-sobolev]],
+K ≥ 0 a number, y ≥ 0 a continuous function and 𝒟 ≥ 0 a measurable function on Σ₁(a, b) with 𝒟² ≤ 𝔨_dir (1 − κκ′) ε_g,
+and suppose that at every point of Σ₁(a, b), the sums being over i ∈ I and the words J of rotations with |J| ≤ 2,
+
+    (Σ_(i,J) 𝔶_(|J|) μ^(b+3) |ℒ^J A_i|²)^(1/2) ≤ K (μ^(1/2) 𝒟_g + ϖ′^(1/2) 𝒥_g),
+    (Σ_(i,J) 𝔶_(|J|) μ^(b+3) |D̂ℒ^J A_i|²)^(1/2) ≤ K (𝔩_D 𝒟_g + 𝔩_J′ 𝒥_g) + y,
+    (Σ_(i,J) 𝔶_(|J|) μ^(b+3) |D̂_(∂_γ) ℒ^J A_i|²)^(1/2) ≤ K (𝒟 + 𝔩_D^∂ 𝒟_g + 𝔩_J^(∂′) 𝒥_g) + ∂_γ^1 y.
+
+Let s be a function on Σ₁(a, b), bounded and measurable, with s ≥ ∂_γ^1 where 𝔟_Π ≤ 𝔟_o and s ≥ |∂_γ| elsewhere. Then
+μ^((b+3)/2) (Σ_i |A_i(p)|²)^(1/2) ≤ K C₁^Π[𝔩_D, 𝔩_J; 𝔩_D^∂, 𝔩_J^∂](p) ℰ_g(p)^(1/2) + C_(E,0)(𝔶) 𝔴₀(p)³ (V + S^(1/2)),
+with V² := ∫_(Σ₁(a,b)) 𝔳₀⁶ R⁻³ 𝔲₁⁻¹ s² y² dμ dτ₂/(1 − κκ′) and S := μ^(b+3) sup_(S_a) 𝔳₀⁶ Σ_(i,J) 𝔶_(|J|) ∫_(S_a) |ℒ^J
+A_i|² dω, the 𝔳₀ on S_a being that of the form of S_a.
+
+(b) The first-order step of the lemma in use, in the forms that the proofs of [[thm:tl5-hftheta4]] and
+[[thm:tl5-hftheta]] give it through [[lem:tl5-hfa-c1]] (b) and [[lem:tl5-hfj-face]] (b), gives its bound of
+D̂Ψ_B(p), |B| ≤ N − 3, and the bound [[eq:tl5-hfp-family]] for the families with C₁^Π, C₁^Π(𝔚) and C_(1,ϱ)^Π in place of
+the first-order constants of those forms, their parts with η₀ being unchanged; and [[eq:tl5-hfr-fam]] holds with
+C₁^(υ,Π)(ΓB) and C_(1,ϱ)^Π in place of C₁^υ(ΓB) and C_(1,ϱ)^l.
+
+(c) C₁^Π[𝔩_D, 𝔩_J; 𝔩_D^∂, 𝔩_J^∂] is at most C₁^j[𝔩_D, 𝔩_J] of [[lem:tl5-hfj-face]] (b), formed with the same 𝔲₁ and
+families of forms, and equal to it with 𝔟_o in place of min(𝔟_o, 𝔟_Π); and C_(1,ϱ)^Π is at most C_(1,ϱ)^j formed with
+𝔰₁, and equal to it with s_Π = |∂_γ|. So each of C₁^Π(𝔚), C₁^Π, C₁^(Γ,Π), C₁^(υ,Π)(ΓB) and C₁^(υ,Π) is at most the
+first-order constant with index Θ it replaces.
+
+*Proof.* (a) Apply [[lem:tl5-hfpi-transport]] with r = 3, 𝔲 = 𝔲₁ and the first family to each A_i, multiply by μ^(b+3)
+and add over i. Let ∫ denote the integral over Σ₁(a, b) with dμ dτ₂/(1 − κκ′), f := 𝔳₀⁶ R⁻³ (𝔲₁^a + 6ℓ_γ) and W := 𝔳₀⁶
+R⁻³ 𝔲₁⁻¹, and let X₁, X₂ and X₃ be the left sides of the three assumed bounds. Then μ^(b+3) Σ_i |A_i(p)|² ≤ C_(E,0)(𝔶)²
+𝔴₀(p)⁶ (∫ (f X₁² + W X₃²) + S). As |D̂_(∂_γ)B| ≤ |∂_γ| |D̂B|, X₃ ≤ |∂_γ| X₂ ≤ K |∂_γ| (𝔩_D 𝒟_g + 𝔩_J′ 𝒥_g) + |∂_γ| y.
+Put x_o := |∂_γ| (𝔩_D 𝒟_g + 𝔩_J′ 𝒥_g) and x_Π := 𝒟 + 𝔩_D^∂ 𝒟_g + 𝔩_J^(∂′) 𝒥_g, and let x := x_Π where 𝔟_Π ≤ 𝔟_o and x :=
+x_o elsewhere; then X₃ ≤ K x + s y at every point of the face. As in the proofs of [[lem:tl5-hfa-c1]] (a) and
+[[lem:tl5-hfj-face]] (b), 𝒟_g² ≤ (1 − κκ′) 𝔨₂′ ε_g and 𝒥_g² ≤ (1 − κκ′) 𝔨₂^j ε_g, and 𝒟² ≤ (1 − κκ′) 𝔨_dir ε_g; so x_o²
+≤ (1 − κκ′) 𝔟_o ε_g, x_Π² ≤ (1 − κκ′) 𝔟_Π ε_g, x² ≤ (1 − κκ′) min(𝔟_o, 𝔟_Π) ε_g, and X₁ ≤ K x₁ with x₁² ≤ (1 − κκ′)
+(μ^(1/2) 𝔨₂′^(1/2) + ϖ′^(1/2) (𝔨₂^j)^(1/2))² ε_g. By Minkowski's inequality in L² of the face with values in ℝ² and then
+in ℝ², the square root of the right side is at most C_(E,0)(𝔶) 𝔴₀(p)³ (K (∫ (f x₁² + W x²))^(1/2) + V + S^(1/2)), and,
+taking the supremum out of the integral, with ℰ_g(p) = ∫_(Σ₁(a,b)) ε_g dμ dτ₂, C_(E,0)(𝔶)² 𝔴₀(p)⁶ ∫ (f x₁² + W x²) ≤
+C₁^Π[𝔩_D, 𝔩_J; 𝔩_D^∂, 𝔩_J^∂](p)² ℰ_g(p).
+
+(b) In the proof of [[lem:tl5-hfa-c1]] (b), in the form of [[lem:tl5-hfj-face]] (b) and with the bounds of the second
+derivatives with index Θ of the proof of [[thm:tl5-hftheta4]], the fields are A_B := D̂Ψ_B, B ∈ 𝔚, and at each point of
+the face the two bounds of that proof are the first two of (a) with K = 1, 𝔩_D^Θ(𝔚), 𝔩_J^Θ(𝔚) and y := (43n)^(1/2) 𝔗(𝔶)
+μ^((b+3)/2) P_ϱ. At the points of the face ℒ^J A_B = D̂Ψ_(JB) + R′_(J,B), as there, so D̂_(∂_γ) ℒ^J A_B = D̂²Ψ_(JB)(∂_γ,
+·) + D̂_(∂_γ) R′_(J,B). [[lem:tl5-hfpi-words]] bounds the first with 𝒟 := 𝒟_γ(𝔚), and |D̂_(∂_γ) R′_(J,B)|
+≤ |∂_γ| |D̂R′_(J,B)| with the bound (2ϖ′)^(1/2) 𝒥_g of the proof of [[lem:tl5-hfp-c1]] for the D̂R′_(J,B); so the third
+bound of (a) holds with 𝔩_D^Π(𝔚), 𝔩_J^Π(𝔚) and the same y. The set Σ^Π is contained in the set where 𝔟_Π ≤ 𝔟_o for 𝔚, so
+s := s_Π is allowed. Use (a) in place of [[lem:tl5-hfa-c1]] (a). As P_ϱ = w k₂^z ϱ(p)/(1 − 𝔵^z), C_(E,0)(𝔶)² 𝔴₀(p)⁶ V² ≤
+n μ^(b+3) w² (C_(1,ϱ)^Π)² ϱ(p)², and S gives n^(1/2) μ^((b+3)/2) E₀ as there; dividing by μ^((b+3)/2) gives
+[[eq:tl5-hfp-family]] with C₁^Π(𝔚) and C_(1,ϱ)^Π, and for n = 1 the bound of the step with C₁^Π({B}) ≤ C₁^Π. For
+[[eq:tl5-hfr-fam]], the proof of [[lem:tl5-hfr-fam]] applies the inequality of the step to the four fields Ã_i and adds
+over i, and by [[lem:tl5-hf-fields]] (a) at p, Σ_i |D̂_(∂_γ) ℒ^J Ã_i|² ≤ |(|D̂_(∂_γ) ℒ^J A_Z|)_Z|_υ² at each point of
+the face, as for D̂ℒ^J. Here D̂_(∂_γ) ℒ^J A_Z = D̂²Ψ_(JZB)(∂_γ, ·) + D̂_(∂_γ) R′_(J,ZB), and the proof of
+[[lem:tl5-hfpi-words]] for the pairs (J, ZB), |JZB| ≤ |B| + 3 ≤ N − 1, bounds their terms by terms of the three kinds of
+the proof of [[lem:tl5-hfr-fam]]. The leading terms, the terms with 𝔷_Z and with |Ψ_C| and the remainders are of the
+first kind, and their norm |·|_υ is at most K_♯^υ(p) times their Euclidean norm, which gives K_♯^υ(p) (𝒟_γ(ΓB) + μ^(1/2)
+(𝔨_𝒳 𝔷′ + |∂_γ| 𝔯_♯) 𝒥_g + |∂_γ| (2ϖ′)^(1/2) 𝒥_g), with 𝒟_γ(ΓB) formed as in [[eq:tl5-hfpi-l]] with the weights 𝔬_J² :=
+𝔶_(|J|) μ^(|B|+4) ≤ μ^(|Z′JZB|) of that proof. The nonlinear terms, the term with H and the parts with P_C do not depend
+on Z and are of the second kind, with the count 43^(1/2) 𝔨_Γ^υ, and the terms with 𝔄 are of the third kind, of norm at
+most ∂_γ^1 𝔞_𝔄^υ(ΓB) 𝒥_g. As the words Z′JZB are distinct, 𝒟_γ(ΓB)² ≤ 𝔨_dir (1 − κκ′) ε_g as in [[lem:tl5-hfpi-words]].
+So the three bounds of (a) hold with K = K_♯^υ(p), the fields Ã_i, the functions 𝔩̃_D, 𝔩̃_J, 𝔩̃_D^Π and 𝔩̃_J^Π, 𝒟 :=
+𝒟_γ(ΓB) and the y := 43^(1/2) 𝔨_Γ^υ 𝔗(𝔶) μ^((|B|+4)/2) P_ϱ of that proof, and (a) with s := s_Π gives [[eq:tl5-hfr-fam]]
+with C₁^(υ,Π)(ΓB) and C_(1,ϱ)^Π as there.
+
+(c) The function under the supremum in [[eq:tl5-hfpi-c1]] with 𝔟_o in place of the minimum is that of C₁^j[𝔩_D, 𝔩_J]²,
+[[eq:tl5-hfa-c1]] with 𝔲₁^a + 6ℓ_γ and 𝔨₂^j; as min(𝔟_o, 𝔟_Π) ≤ 𝔟_o, and s_Π ≤ |∂_γ| as ∂_γ^1 ≤ |∂_γ|, the claims
+follow, the first-order constants with index Θ being C₁^j[𝔩_D^Θ(𝔚), 𝔩_J^Θ(𝔚)], the largest of these for one word, and
+K_♯^υ(p) C₁^j[𝔩̃_D, 𝔩̃_J]. ∎
+
+**Definition {#def:tl5-hfpi-constants}** (The constants with index Π.) Let N = 4 or N ≥ 6, and let υ, 𝔲₀, 𝔲₁, the
+families of forms, 𝔫, the setting, ϑ₁, ϑ₂, 𝔰₁ and the constants with index Θ be as in [[def:tl5-hftheta-constants]]. The
+constants with index Π are the constants with index Θ formed with C₁^Π(𝔚), C₁^Π, C₁^(Γ,Π), C_(1,ϱ)^Π, C₁^(υ,Π)(ΓB) and
+C₁^(υ,Π) of [[lem:tl5-hfpi-c1]] in place of the first-order constants C₁^ψ(𝔚), C₁^ψ, C₁^(Γ,ψ), C_(1,ϱ)^j, C₁^(υ,ψ)(ΓB)
+and C₁^(υ,ψ) in their forms with index Θ, and with 𝔨_γ of [[eq:tl5-hfpi-dir]] in place of 𝔨₁ wherever 𝔨₁ enters, in
+C_S^j, C_S^(f,j) and C_S^(h,j) among them, and in every constant formed from these: for N = 4 among them 𝔨_rec, C_P⁰,
+C_P^v, 𝔎, 𝔎^D, S_F, S_M, 𝔯 and 𝔰_*, and for N ≥ 6 the 𝔨_rec(B), 𝔐^(m), C_P⁰, C_(∞,μ)^(m), C_P^♮, 𝔎, 𝔎^D, S_F, 𝔯 and 𝔰_*.
+Let S_F^Π, S_M^Π, ε_M^Π, 𝔯^Π and ε^Π be S_F^Θ, S_M^Θ, ε_M^Θ, 𝔯^Θ and ε^Θ so formed, and put
+
+    η_Π := 1 − max(ϑ₁, ϑ₂) − 𝔯^Π,      A_Π := η_Π^(−1/2) δ_w + η_Π⁻¹ (ε^Π + ε_M^Π),      B_Π := η_Π⁻¹ (S_F^Π + S_M^Π).
+
+For a number 𝔜 ≥ 0 let 𝔰_*^Π[𝔜] be 𝔰_*^Θ[𝔜] formed with the constants with index Π, and, when 4A_Π B_Π < 1, put
+
+    Y_Π := 2A_Π/(1 + (1 − 4A_Π B_Π)^(1/2)),      𝔰_*^Π := 𝔰_*^Π[Y_Π].                         {#eq:tl5-hfpi-constants}
+
+**Theorem {#thm:tl5-hfpi4}** (Level four, with the first-order step along the curves and the directional constants.) Let
+N = 4. In the setting of [[thm:tl5-hftheta4]], with route (𝔰), a continuous function υ > 0 on D̄, positive continuous
+functions 𝔲₀ and 𝔲₁ on D̄, two families of forms along the curves for each face, a continuous function 𝔫 on D̄ with
+values in [0, 1], numbers ϑ₁, ϑ₂ ∈ (0, 1), a number 𝔰₁ as in [[eq:tl5-hftheta-s1]] and the constants with index Π of
+[[def:tl5-hfpi-constants]], suppose: (a) η₀ < 𝔰₁; (b) the rates (1 − ϑ₁) a_o, (1 − ϑ₂) a_i are admissible for (𝔅_N,
+E_o^N, E_i^N); (c) η_Π > 0, the closing condition
+
+    4 A_Π B_Π = 4 η_Π^(−3/2) (δ_w + η_Π^(−1/2) (ε^Π + ε_M^Π)) (S_F^Π + S_M^Π) < 1,             {#eq:tl5-hfpi-closing4}
+
+and 𝔰_*^Π < 𝔰₁. Then there is a solution g of the reduced problem on D^κ with Y_σ(g) ≤ Y_Π for every σ ∈ [1/2, v*], and
+the other conclusions of [[thm:tl5-hf4]] hold with 𝔰_*^Π in place of 𝔰_*. Each constant with index Π is at most the one
+with index Θ it replaces, η_Π ≥ η_Θ, A_Π ≤ A_Θ, B_Π ≤ B_Θ, Y_Π ≤ Y_Θ and 𝔰_*^Π ≤ 𝔰_*^Θ, with equality when 𝔨₁ is taken
+for 𝔨_γ and 𝔟_o for min(𝔟_o, 𝔟_Π), with s_Π = |∂_γ|; so the hypotheses of [[thm:tl5-hftheta4]] imply these.
+
+*Proof.* The proof of [[thm:tl5-hftheta4]] applies with the constants with index Π, ε^Π, 𝔯^Π, η_Π, A_Π, B_Π, Y_Π,
+𝔰_*^Π[𝔜] and [[eq:tl5-hfpi-closing4]] in place of those with index Θ, with two changes.
+
+*The first-order steps.* Wherever that proof, through those it repeats, bounds D̂Ψ_B(p), |B| ≤ N − 3, a family as in
+[[eq:tl5-hfp-family]] or the seven words ZB as in [[eq:tl5-hfr-fam]] through [[lem:tl5-hfa-c1]] (b) in the form of
+[[lem:tl5-hfj-face]] (b), [[lem:tl5-hfpi-c1]] (b) gives the same bound with the first-order constants with index Π; its
+hypothesis 𝔰 ≤ 𝔰₁ on Q(a, b) is that under which [[lem:tl5-hftheta-small]] and [[lem:tl5-hftheta-rec]] give the bounds
+of the second derivatives in that proof. The constants formed from these bounds are formed in the same way for all
+values of the first-order constants.
+
+*The constant 𝔨₁.* By [[lem:tl5-hfpi-dir]] (c) every bound into which 𝔨₁ enters, the zeroth-order steps of
+[[lem:tl5-hfa-zero]] in the form of [[lem:tl5-hfj-face]] (b) among them, holds with 𝔨_γ in its place, and the constants
+formed from these bounds are formed in the same way for all values of this number. With these two changes the proof of
+[[thm:tl5-hftheta4]] gives the conclusions.
+
+For the last claims, 𝔨_γ ≤ 𝔨₁ by [[lem:tl5-hfpi-dir]] (c), and C_S^j, C_S^(f,j) and C_S^(h,j) are nondecreasing in 𝔨₁,
+which enters them with nonnegative coefficients through maxima, minima and sums; and each first-order constant with
+index Π is at most the one with index Θ it replaces, with equality as stated, by [[lem:tl5-hfpi-c1]] (c). Every constant
+with index Θ is nondecreasing in the first-order and zeroth-order constants, through maxima, minima, sums, products,
+integrals and suprema with nonnegative coefficients, as in the proofs of the last claims of [[thm:tl5-hftheta4]] and of
+the theorems it extends; so each constant with index Π is at most the one it replaces, η_Π ≥ η_Θ, A_Π ≤ A_Θ and B_Π ≤
+B_Θ, Y_Π ≤ Y_Θ as Y = 2A/(1 + (1 − 4AB)^(1/2)) is nondecreasing in A and B, and 𝔰_*^Π ≤ 𝔰_*^Θ as 𝔰_*^Θ[𝔜] is
+nondecreasing in 𝔜 and in the constants. So (a)–(c) of [[thm:tl5-hftheta4]] give (a)–(c) here. ∎
+
+**Theorem {#thm:tl5-hfpi}** (The levels N ≥ 6, with the first-order step along the curves and the directional
+constants.) Let N ≥ 6. In the setting of [[thm:tl5-hftheta]], with either route of [[eq:tl5-hff-routes]], a continuous
+function υ on D̄ with values in [1/7, 7], positive continuous functions 𝔲₀ and 𝔲₁ on D̄, two families of forms along the
+curves for each face, a continuous function 𝔫 on D̄ with values in [0, 1], numbers ϑ₁, ϑ₂ ∈ (0, 1), a number 𝔰₁ as in
+[[eq:tl5-hftheta-s1]] and the constants with index Π of [[def:tl5-hfpi-constants]], suppose: (a) η₀ < 𝔰₁; (b) the rates
+(1 − ϑ₁) a_o, (1 − ϑ₂) a_i are admissible for (𝔅_N, E_o^N, E_i^N); (c) η_Π > 0, the closing condition
+
+    4 A_Π B_Π = 4 η_Π^(−3/2) (δ_w + η_Π^(−1/2) ε^Π) S_F^Π < 1,                                  {#eq:tl5-hfpi-closing}
+
+and 𝔰_*^Π < 𝔰₁. Then there is a solution g of the reduced problem on D^κ with Y_σ(g) ≤ Y_Π for every σ ∈ [1/2, v*], and
+the other conclusions of [[thm:tl5-hf]] hold with 𝔰_*^Π in place of 𝔰_*. Each constant with index Π is at most the one
+with index Θ it replaces, η_Π ≥ η_Θ, A_Π ≤ A_Θ, B_Π ≤ B_Θ, Y_Π ≤ Y_Θ and 𝔰_*^Π ≤ 𝔰_*^Θ, with equality when 𝔨₁ is taken
+for 𝔨_γ and 𝔟_o for min(𝔟_o, 𝔟_Π), with s_Π = |∂_γ|; so the hypotheses of [[thm:tl5-hftheta]] imply these.
+
+*Proof.* The proof of [[thm:tl5-hftheta]] with the chosen route applies with the constants with index Π, ε^Π, 𝔯^Π, η_Π,
+A_Π, B_Π, Y_Π, 𝔰_*^Π[𝔜] and [[eq:tl5-hfpi-closing]] in place of those with index Θ, S_M and ε_M being 0 at N ≥ 6, with
+the two changes of the proof of [[thm:tl5-hfpi4]]: the first-order steps, at every level and for each option, among them
+those of [[lem:tl5-hfr-low]] through [[eq:tl5-hfr-fam]], take [[lem:tl5-hfpi-c1]] (b), and every bound into which 𝔨₁
+enters takes 𝔨_γ by [[lem:tl5-hfpi-dir]] (c). The last claims follow as in the proof of [[thm:tl5-hfpi4]]. ∎
+
+**Remark {#rem:tl5-hfpi-what}** (What changes.) In [[lem:tl5-hfj-forms]] (a) the derivative of |ℒ^J A_B|₀² along a curve
+is bounded through |∂_γ| |D̂ℒ^J A_B|, so the first-order step bounds all the second derivatives D̂²Ψ_(JB), through their
+recovery with the factor K_rec^r and the leading term k₁^(D,r) 𝒟_g, and then multiplies by |∂_γ|. Only the column
+D̂²Ψ_(JB)(∂_γ, ·) is needed. In the recovery each entry D̂²Ψ(A, 0) and D̂²Ψ(A, j) is a derivative along F_A of ℒ_TΨ or
+of the ℒ_(K_ab)Ψ, so these columns, contracted with ∂_γ, are derivatives along ∂_γ, and the entry (1, 1), the only one
+that the identity for the trace gives, enters the column multiplied by ∂_γ^1. There D̂²Ψ(0, 0) joins ∂_γ^0 D̂²Ψ(1, 0)
+into the derivative of ℒ_TΨ along ∂̃_γ = ê₄ + κ′ ê₃, the second outgoing direction, and the D̂²Ψ(j, j) join the ∂_γ^j
+D̂²Ψ(1, j) into derivatives along the v_ab, which lie in the plane of E₁ and the leaf. Each of these derivatives is
+bounded by the part P₁ of the density of its own word, and 𝔨_dir collects the constants: the words that begin with T
+carry 𝔨_γ and 𝔨̃_γ with |T|⁻², those that begin with a rotation 𝔨_γ with λ_M⁻¹ and 𝔨_ℓ, and 𝔨_dir is the least over t >
+0 of the larger of the two coefficients of the proof of [[lem:tl5-hfpi-column]] (c), one increasing and one decreasing
+in t. Against the leading term |∂_γ|² (k₁^(D,r))² 𝔨₂′ that it replaces, 𝔨_dir has no factor 𝔨_♯(𝔥)² of the recovery, and
+1/κ′, which 𝔨₂′ carries, enters it only through 𝔨_(E₁), with the factor κ′² b̂² e^(2ζ) of the shift. The terms that keep
+the whole gradient, the couplings, the residual, the nonlinear terms and H^MN D̂²Ψ(M, N), come from the entry (1, 1)
+and carry ∂_γ^1 = Ω̂ (c + κ′)/√c, which is at most |∂_γ|; the term with H is bounded by 𝔰₁ times the bound
+of |D̂²Ψ_C| of the step rather than moved to the left, so neither it nor the residual and the nonlinear terms need the
+factor (1 − 𝔰₁)⁻¹, and their parts with ϱ add up to P_C. The number 𝔵^Π counts the nonlinear terms and the term with H
+together. The bound of [[sec:tl5-hftheta]] remains available at each point, so the step takes the smaller bracket point
+by point; the parts with ϱ follow the bound chosen, which is why C_(1,ϱ)^Π carries s_Π. In the zeroth-order steps and
+the Sobolev inequalities, 𝔨₁ bounds |D̂_(∂_γ)Ψ|² by three times the largest of the three terms of the density that ∂_γ
+meets; the Cauchy–Schwarz inequality with the weights of the density gives their sum, 𝔨_γ, which is attained. The
+products with no factor at a point at level four, through [[lem:tl5-hfe-face]] (c), keep the bound through D̂ℒ^J A, as
+do the parts with η₀, the counts, the recovery at p with 𝒳_p^υ, the thresholds, the weights, the forms and the rates.
+[[lem:tl5-hfxi-theta]] holds for [[thm:tl5-hfpi4]] and [[thm:tl5-hfpi]] with the constants with index Π in place of
+those with index Θ. Here 𝔨_γ, 𝔨_𝒳, 𝔨_dir and the parts of 𝔩_J^Π(𝔚) with 𝔷′, 𝔯_♯ and 𝔞_𝔄 involve neither 𝔰₁ nor 𝔵^z, 𝔵^ψ
+and 𝔵^ψ_q, and the other parts of 𝔩_D^Π(𝔚) and 𝔩_J^Π(𝔚) are ∂_γ^1 times the nonlinear parts of 𝔩_D^Θ(𝔚) and 𝔩_J^Θ(𝔚)
+with 𝔵^Π, which is nondecreasing in 𝔰₁ and in 𝔵^ψ, in place of 𝔵^ψ in front of k₁^(D,r) and of k₁^r − k₁^(D,r); in
+[[lem:tl5-hfxi-theta]] (a), 𝔵^Π is formed with 𝔵^(ψ,Ξ), and the proof of [[lem:tl5-hfpi-words]] holds with 𝔵^(ψ,Ξ),
+𝔵^(z,Ξ) and X^(Θ,Ξ) in place of 𝔵^ψ, 𝔵^z and X, as (iii) and (iv) of the proof of [[lem:tl5-hfxi-theta]] do. One thing
+changes in [[lem:tl5-hfxi-theta]] (c): s_Π need not be monotone, as Σ^Π moves with the constants, so (c) holds with s_Π
+replaced by a function s that [[lem:tl5-hfpi-c1]] (a) allows for every family and each 𝔰₁ considered, such as |∂_γ|, or
+∂_γ^1 on a set on which 𝔟_Π ≤ 𝔟_o for all of these and |∂_γ| elsewhere. As for [[thm:tl5-hf]] and [[thm:tl5-hf4]], the
+hypotheses of [[thm:tl5-hfpi4]] and [[thm:tl5-hfpi]] are established in this paper for no background at 10 l5.
+[[sec:tl5-hfomega]] sharpens the zeroth-order step and the products ([[thm:tl5-hfomega4]], [[thm:tl5-hfomega]]).
+
+### The zeroth-order step through the leaves, and the products of level four against their energies {#sec:tl5-hfomega}
+
+This section sharpens, at level four and at the levels N ≥ 6, the zeroth-order steps of the words B, 1 ≤ |B| ≤ N − 2,
+and of the word h, and, at level four, the products with no factor at a point. In the zeroth-order step of
+[[lem:tl5-hff-zero]], in the form of [[lem:tl5-hfj-face]] (b) with 𝔨_γ of [[lem:tl5-hfpi-dir]], the part with |Ψ_(JB)|²
+of a word JB of the face is bounded either through the density of JB itself or, the word being ZC with Z its first
+letter, through |Ψ_(ZC)|² ≤ 𝔷² (|D̂Ψ_C|² + |Ψ_C|²) and the density of the shorter word C. The second way loses in four
+places. It takes the whole gradient of Ψ_C where ℒ_ZΨ_C needs only the derivative along Z; it counts the six rotations,
+where their derivatives, all along the leaf, need together only the largest eigenvalue λ̄_M of the matrix M of
+[[lem:tl5-hf-fields]] (a) times the derivatives along the leaf; it applies the Cauchy–Schwarz inequality with the
+weights |Z|² and 4|D̂Z|² of 𝔷 rather than with a parameter chosen at the point; and it adds the coefficient of the part
+with D̂_(∂_γ)Ψ_C of the word C itself to that of the parts it receives, where the density allows the largest eigenvalue
+of the quadratic form they make, which lies between the larger and the sum. A third way keeps the derivatives along the
+fields and the leaf ([[lem:tl5-hfomega-rot]]), and at each point the step takes the best of the three ways
+([[lem:tl5-hfomega-zero]]). In the products of level four the four factors of [[lem:tl5-hfu-mixed]] are bounded through
+𝒥_g and then through 𝔍_g ≤ [𝔨₂]_t^(1/2) Y_s, which takes all the first derivatives and values against 𝔨₂, a supremum
+over the face taken apart from the factor; and μ^(3/2) Y₁ is bounded through the whole second derivative of the words of
+length two. We bound each factor against the energy of the face, with 𝔨₂′ for the first derivatives and 𝔨₂^j for the
+rest under one supremum ([[lem:tl5-hfomega-fam]]), keep the coefficients of the transport along the curves under the
+integral ([[lem:tl5-hfomega-transport]]), and in μ^(3/2) Y₁ and μ^(3/2) Y₂ transport only the derivative along ∂_γ,
+which for μ^(3/2) Y₁ is the column of the second derivative of [[lem:tl5-hfpi-column]], with a weight of the transport
+chosen face by face ([[lem:tl5-hfomega-mixed]]). The changes enter C_P⁰ and every constant formed from the zeroth-order
+constants, and at level four S_M and 𝔯_M ([[def:tl5-hfomega-constants]], [[thm:tl5-hfomega4]], [[thm:tl5-hfomega]]). The
+closing conditions are [[eq:tl5-hfomega-closing4]] and [[eq:tl5-hfomega-closing]]; every new constant is at most the one
+of [[sec:tl5-hfpi]] it replaces, at level four for an admissible choice of the weights of the transport, and the earlier
+closing conditions remain valid. The notation is that of [[sec:tl5-hfpi]].
+
+**Lemma {#lem:tl5-hfomega-rot}** (The derivatives along the fields and along the leaf.) Let M be as in
+[[lem:tl5-hf-fields]] (a), 𝔨₀^j as in [[lem:tl5-hfj-face]], 𝔨_γ, 𝔨̃_γ and 𝔨_∥ as in [[eq:tl5-hfpi-dir]], and, for a C¹
+symmetric 2-tensor field Ψ, P₁ as in [[lem:tl5-hfpi-dir]] and P₀ := 2Ω̂² (z̲ + κ′ z) |Ψ|², as in the proof of
+[[lem:tl5-hfj-face]] (a). Put
+
+    λ̄_M := R² max(e^(−2(P + Q)), e^(2P), e^(2Q)),      d_K² := Σ_(a<b) |D̂K_ab|²,
+    𝔨_(γ∥)(β, λ) := (β 𝔨_γ + λ 𝔨_∥ + ((β 𝔨_γ − λ 𝔨_∥)² + 4βλ (𝔨_γ − 𝔨̃_γ) 𝔨_∥)^(1/2))/2          {#eq:tl5-hfomega-kgp}
+
+for numbers β, λ ≥ 0. Then λ̄_M is the largest eigenvalue of M, and for every C¹ symmetric 2-tensor field Ψ, at every
+point, for every θ ∈ (0, 1) and all numbers β, λ ≥ 0:
+
+(a) Σ_(a<b) |D̂_(K_ab)Ψ|² ≤ λ̄_M |∇̸Ψ|² and Σ_(a<b) |ℒ_(K_ab)Ψ|² ≤ θ⁻¹ λ̄_M |∇̸Ψ|² + 4(1 − θ)⁻¹ d_K² |Ψ|²;
+
+(b) Σ_(Z∈Γ) |ℒ_ZΨ|² ≤ θ⁻¹ max(λ̄_M 𝔨_∥, 1 + c/κ′) P₁ + 4(1 − θ)⁻¹ (d_K² + |D̂T|²) 𝔨₀^j P₀;
+
+(c) β |D̂_(∂_γ)Ψ|² + λ |∇̸Ψ|² ≤ 𝔨_(γ∥)(β, λ) P₁, and max(β 𝔨_γ, λ 𝔨_∥) ≤ 𝔨_(γ∥)(β, λ) ≤ β 𝔨_γ + λ 𝔨_∥, with equality on
+the left when b̂ = 0.
+
+*Proof.* By the proof of [[lem:tl5-hf-fields]] (a) the eigenvalues of M are R² e^(−2(P+Q)), R² e^(2P) and R² e^(2Q), so
+λ̄_M is the largest. (a) As K_ab is tangent to the leaves and (f_j) is an orthonormal frame of the leaf, K_ab = Σ_j
+ĝ(K_ab, f_j) f_j, so D̂_(K_ab)Ψ = Σ_j ĝ(K_ab, f_j) D̂_(f_j)Ψ and Σ_(a<b) |D̂_(K_ab)Ψ|² = Σ_(j,l) M_jl ⟨D̂_(f_j)Ψ,
+D̂_(f_l)Ψ⟩. As M is symmetric with largest eigenvalue λ̄_M, this is at most λ̄_M Σ_j |D̂_(f_j)Ψ|² = λ̄_M |∇̸Ψ|². By
+[[eq:tl5-hf-lie]], |ℒ_ZΨ| ≤ |D̂_ZΨ| + 2|D̂Z| |Ψ| for every vector field Z, as in the proof of [[lem:tl5-hff-zero]], and
+(x + y)² ≤ θ⁻¹ x² + (1 − θ)⁻¹ y²; adding over a < b gives the second bound. (b) By the proof of
+[[lem:tl5-hf-densities]], D̂_(ê₄)Ψ = √c Ω̂ w₊ and D̂_(ê₃)Ψ = (Ω̂/√c) w₋, so D̂_TΨ = √c Ω̂ (w₊ + w₋), as T = ê₄ + c ê₃,
+and (x + y)² ≤ (1 + s)(x² + y²/s) with s = c/κ′ gives |D̂_TΨ|² ≤ (1 + c/κ′)(c Ω̂² |w₊|² + κ′ Ω̂² |w₋|²). Bound |ℒ_TΨ|²
+as in (a) and add the second bound of (a); with λ̄_M |∇̸Ψ|² = λ̄_M 𝔨_∥ (c + κ′) Ω̂² |∇̸Ψ|², as 𝔨_∥ (c + κ′) Ω̂² = 1,
+and |Ψ|² = 𝔨₀^j P₀ this gives (b). (c) Put x := (√c Ω̂ |w₊|, √κ′ Ω̂ |w₋|, (c + κ′)^(1/2) Ω̂ |∇̸Ψ|), so that |x|² = P₁,
+and v := (1, (κ′/c)^(1/2), (𝔨_γ − 𝔨̃_γ)^(1/2)), so that |v|² = 𝔨_γ. By the proof of [[lem:tl5-hfpi-dir]]
+(b), |D̂_(∂_γ)Ψ| ≤ v · x, the components of v and x being nonnegative, and |∇̸Ψ|² = 𝔨_∥ x₃². So the left side is at most
+xᵀ A x with A := β v vᵀ + λ 𝔨_∥ e₃ e₃ᵀ, e₃ the third unit vector, which is at most the largest eigenvalue of A times P₁.
+As A = U Uᵀ, with the two columns β^(1/2) v and (λ 𝔨_∥)^(1/2) e₃ of U, its nonzero eigenvalues are those of the 2 × 2
+matrix Uᵀ U, which has the diagonal entries β 𝔨_γ and λ 𝔨_∥, the off-diagonal entry (βλ 𝔨_∥ (𝔨_γ − 𝔨̃_γ))^(1/2), the
+trace β 𝔨_γ + λ 𝔨_∥ and the determinant βλ 𝔨_∥ 𝔨̃_γ ≥ 0. Its larger eigenvalue is 𝔨_(γ∥)(β, λ), which lies between the
+larger diagonal entry and the trace, and is the larger diagonal entry when the off-diagonal entry vanishes, as it does
+when b̂ = 0, 𝔨_γ − 𝔨̃_γ being κ′² b̂² e^(2ζ)/((c + κ′) Ω̂²). ∎
+
+**Lemma {#lem:tl5-hfomega-zero}** (The zeroth-order steps with a third way.) In the setting of [[lem:tl5-hfj-face]] (b),
+with 𝔨_γ in place of 𝔨₁ as in [[lem:tl5-hfpi-dir]] (c), let 𝔳₀, 𝔴₀ and ℓ_γ be those of the family of the zeroth-order
+steps, put α := 𝔲₀^a + 4ℓ_γ and β := 𝔲₀⁻¹, let λ̄_M, d_K and 𝔨_(γ∥) be as in [[lem:tl5-hfomega-rot]], and let Θ_Ω be a
+finite subset of (0, 1). For θ ∈ Θ_Ω put λ_θ := μ α λ̄_M/θ, z_θ := 4μ α d_K² 𝔨₀^j/(1 − θ),
+
+    𝔨_(1,θ) := max(𝔨_(γ∥)(β, λ_θ), z_θ),
+    𝔨_(f,θ) := μ α max(θ⁻¹ max(λ̄_M 𝔨_∥, 1 + c/κ′), 4(1 − θ)⁻¹ (d_K² + |D̂T|²) 𝔨₀^j),
+    𝔨_(h,θ) := max(𝔨_(γ∥)(𝔶₀^h μ² β, λ_θ), 𝔶₀^h μ² α 𝔨₀^j + z_θ),
+
+and, with the suprema over Σ₁(a, b),
+
+    C_S^(f,Ω)(p)² := C_(E,0)(𝔶)² 𝔴₀(p)⁴ sup 𝔳₀⁴ R⁻³ min(max(α 𝔨₀^j, β 𝔨_γ),
+                     max(β 𝔨_γ + 6μ 𝔷² 𝔨₂′ α, 7μ 𝔷² 𝔨₂^j α), min_(θ∈Θ_Ω) max(𝔨_(1,θ), 𝔨_(f,θ))),
+    C_S^(h,Ω)(p)² := C_(E,0)(𝔶^h)² 𝔴₀(p)⁴ sup 𝔳₀⁴ R⁻³ min(max(α 𝔨₀^j, β 𝔨_γ),
+                     max(β 𝔨_γ + 6μ 𝔷² 𝔨₂′ α, 6μ 𝔷² 𝔨₂^j α + 𝔶₀^h μ² max(α 𝔨₀^j, β 𝔨_γ)),
+                     min_(θ∈Θ_Ω) max(𝔨_(1,θ), 𝔨_(h,θ))),                                          {#eq:tl5-hfomega-cs}
+
+the last entry of each minimum omitted when Θ_Ω is empty. Then the conclusions of [[lem:tl5-hff-zero]] hold with
+C_S^(f,Ω) and C_S^(h,Ω) in place of C_S^f and C_S^h, with the same parts with η₀ and the same C_(0,0)^h. Moreover
+C_S^(f,Ω) ≤ C_S^(f,j) and C_S^(h,Ω) ≤ C_S^(h,j), these formed with 𝔨_γ, with equality when Θ_Ω is empty.
+
+*Proof.* In the proof of [[lem:tl5-hfa-zero]], in the form that [[lem:tl5-hfj-face]] (b) gives it, with 𝔨_γ, the step
+for a word B, 1 ≤ |B| ≤ N − 2, multiplies by μ^(|B|+2) an inequality whose face term is Σ_(|J|≤2) 𝔶_(|J|) ∫_Σ 𝔳₀⁴ R⁻³
+(α |Ψ_(JB)|² + β |D̂_(∂_γ)Ψ_(JB)|²) dμ dτ₂/(1 − κκ′), Σ := Σ₁(a, b), and for a family 𝔚 adds these over B ∈ 𝔚; its first
+and second ways of bounding the parts with |Ψ_(JB)|² give the first two entries of the minimum in C_S^(f,Ω)(p)². A third
+way, for θ ∈ Θ_Ω: as in the second, write each word JB as ZC with Z its first letter, but bound the parts with |Ψ_(ZC)|²
+together for each C. If C = J′B with |J′| ≤ 1, the words ZC with Z a rotation are the six words K_ab C, each a word JB
+with |J| = |J′| + 1, with 𝔶_(|J|) μ^(|B|+2) ≤ μ μ^(|C|) as there; by [[lem:tl5-hfomega-rot]] (a) their parts are at most
+μ μ^(|C|) α (θ⁻¹ λ̄_M |∇̸Ψ_C|² + 4(1 − θ)⁻¹ d_K² |Ψ_C|²), that is μ^(|C|) (λ_θ |∇̸Ψ_C|² + z_θ P₀[Ψ_C]). If C = B′ with
+B = ZB′ ∈ 𝔚, the words ZB′ in 𝔚 are at most one for each Z ∈ Γ, each with 𝔶₀ μ^(|B|+2) ≤ μ μ^(|B′|), and by
+[[lem:tl5-hfomega-rot]] (b) their parts are at most 𝔨_(f,θ) μ^(|B′|) (P₁ + P₀)[Ψ_(B′)]. Keep the parts with D̂_(∂_γ) as
+they are, and collect for each word W its coefficients, each times 𝔳₀⁴ R⁻³ μ^(|W|). The word JB with |J| = 2 has only
+β |D̂_(∂_γ)Ψ_W|², at most β 𝔨_γ P₁[Ψ_W] by [[lem:tl5-hfpi-dir]] (b). The word W = J′B with |J′| ≤ 1 has its own part
+β |D̂_(∂_γ)Ψ_W|², with the weight 𝔶_(|J′|) μ^(|B|+2) ≤ μ^(|W|), and the part received from the six words K_ab W;
+together they are at most β |D̂_(∂_γ)Ψ_W|² + λ_θ |∇̸Ψ_W|² + z_θ P₀[Ψ_W] ≤ 𝔨_(γ∥)(β, λ_θ) P₁[Ψ_W] + z_θ P₀[Ψ_W], by
+[[lem:tl5-hfomega-rot]] (c), so at most 𝔨_(1,θ) (P₁ + P₀)[Ψ_W]. The word B′ has only the part received, at most 𝔨_(f,θ)
+(P₁ + P₀)[Ψ_(B′)]. As β 𝔨_γ ≤ 𝔨_(γ∥)(β, λ_θ) ≤ 𝔨_(1,θ) and P₁ + P₀ = e_o + κ′ e_i, by the proof of [[lem:tl5-hfa-face]]
+(c), every word carries at most max(𝔨_(1,θ), 𝔨_(f,θ)) times 𝔳₀⁴ R⁻³ μ^(|W|) (e_o + κ′ e_i)[Ψ_W]. The three classes have
+the lengths |B| + 2, |B| + 1 or |B|, and |B| − 1, so they are disjoint, and in each the words are distinct, as there. At
+each point of the face use, for all the pairs at once, the way and, for the third, the θ ∈ Θ_Ω for which the largest of
+the coefficients is the smallest, the first in a fixed order of the ways and of Θ_Ω among those that attain it; the set
+of the points where each is used is a Borel set, as all the functions are continuous. Every word then carries at most
+𝔳₀⁴ R⁻³ times the minimum in C_S^(f,Ω)(p)², and the rest of the step gives its bounds with C_S^(f,Ω), as in the proof of
+[[lem:tl5-hff-zero]].
+
+For the word h, B = ∅, with the weights 𝔶^h as there, the words of the step are the J with |J| ≤ 2, and the first and
+second ways give the first two entries of the minimum in C_S^(h,Ω)(p)². In the third way the word J with |J| = 2 carries
+at most β 𝔨_γ; the word J with |J| = 1 receives from the six words K_ab J, each with the weight μ² = μ μ^(|J|), and has
+its own part β |D̂_(∂_γ)Ψ_J|² with the weight 𝔶₁ μ² ≤ μ^(|J|), so it carries at most 𝔨_(1,θ); and h receives from the
+six words K_ab, each with the weight 𝔶₁ μ² ≤ μ, and has its own parts α |h|² + β |D̂_(∂_γ)h|² with the weight 𝔶₀^h μ²,
+so by [[lem:tl5-hfomega-rot]] (a) and (c) it carries at most 𝔨_(γ∥)(𝔶₀^h μ² β, λ_θ) P₁[h] + (𝔶₀^h μ² α 𝔨₀^j + z_θ) P₀[h]
+≤ 𝔨_(h,θ) (P₁ + P₀)[h]. Choosing at each point as above gives C_S^(h,Ω), and the terms on S_a give C_(0,0)^h as in that
+proof.
+
+Finally, the first two entries of the minima in [[eq:tl5-hfomega-cs]] are the functions whose suprema give C_S^(f,j)(p)²
+and C_S^(h,j)(p)², formed with 𝔨_γ, and the minima are at most them, with equality when Θ_Ω is empty. ∎
+
+**Lemma {#lem:tl5-hfomega-transport}** (The transport along the curves at level four with the derivative along them.) In
+the setting of [[lem:tl5-hfu-face]], let 𝔲 be a positive continuous function on D̄, r an integer with 1 ≤ r ≤ 4, and
+(c₀, c₁) one of the two pairs (𝔲 + 2r² 𝔲⁻¹ |D̂∂_γ|², 2𝔲⁻¹) and (𝔲 + 2r |D̂∂_γ|, 𝔲⁻¹). Then for every smooth covariant
+tensor field A of rank r on Q(t, b)
+
+    ⟦A⟧_(∞,2)² ≤ [𝔳₀^(2r)]_t ∫_(S_t) |A|² dω
+                 + ‖(𝔳₀^(2r) R⁻³ (c₀ |A|² + c₁ |D̂_(∂_γ)A|²))^(1/2)‖_Σ².                   {#eq:tl5-hfomega-transport}
+
+For the first pair the right side is at most that of the second inequality of [[eq:tl5-hfu-face]] in the form of
+[[lem:tl5-hfe-face]] (c).
+
+*Proof.* In the proof of the second inequality of [[eq:tl5-hfu-face]], in the form of [[lem:tl5-hfe-face]] (c), the
+derivative along a curve is (d/dv) |A|₀² = 2⟨A, ℒ_(∂_γ)A⟩₀, the forms being constant along the curves. As in the proof
+of [[lem:tl5-hfpi-transport]], |ℒ_(∂_γ)A| ≤ |D̂_(∂_γ)A| + r |D̂∂_γ| |A|. For the first pair, 2⟨A, ℒ_(∂_γ)A⟩₀ ≤ 𝔲 |A|₀² +
+𝔲⁻¹ |ℒ_(∂_γ)A|₀², which with |·|₀ ≤ 𝔳₀^r |·| and (x + y)² ≤ 2x² + 2y² is at most 𝔳₀^(2r) (c₀ |A|² + c₁ |D̂_(∂_γ)A|²).
+For the second, 2⟨A, ℒ_(∂_γ)A⟩₀ ≤ 2𝔳₀^(2r) |A| |ℒ_(∂_γ)A|, by the Cauchy–Schwarz inequality for the forms, and with
+2|A| |D̂_(∂_γ)A| ≤ 𝔲 |A|² + 𝔲⁻¹ |D̂_(∂_γ)A|² this is at most 𝔳₀^(2r) (c₀ |A|² + c₁ |D̂_(∂_γ)A|²). Integrating over ω ∈
+S³ and in v with the factors e^(−φ), as in the proof of [[lem:tl5-hf4-face]] (a), with dω dv′ = R⁻³ dμ dτ₂/(1 − κκ′) on
+the face, the integral over the part of Σ with v′ ≤ v is at most the last term of [[eq:tl5-hfomega-transport]], the
+coefficients being kept under the integral, and the term on S_t is as there. As |D̂_(∂_γ)A| ≤ |∂_γ| |D̂A|, for the first
+pair the function under that integral is at most 𝔱_(r,0)(t; 𝔲) |A|² + 𝔱_(r,1)(t; 𝔲) |D̂A|² at each point of Σ ⊂ Σ₁(t,
+v*), which gives the last claim. ∎
+
+**Lemma {#lem:tl5-hfomega-fam}** (The second derivatives over a weighted family, against the energies.) In the setting
+of [[lem:tl5-hfu-fam]], with 𝔰 ≤ 𝔰₁ on Q(a, b), 𝔰₁ as in [[eq:tl5-hftheta-s1]] and every constant formed with 𝔰₁ as in
+[[def:tl5-hftheta-constants]], let 𝔙, n, j, the numbers 𝔬_C, 𝔞_𝔄(𝔙) and w_C be as there, 𝒟_g and 𝔨₂′ as in
+[[def:tl5-hfp-constants]], 𝔨₂^j as in [[lem:tl5-hfj-face]], 𝒳_γ, 𝔨_𝒳 and 𝔨_dir as in [[lem:tl5-hfpi-column]], ε_g as in
+[[lem:tl5-hfpi-words]], 𝔵^Π := 𝔵^ψ + 𝔰₁ (1 − 𝔵^ψ), and put
+
+    𝔩_D^Ω(𝔙) := k₁^D (1 + n^(1/2) 𝔵^ψ/(1 − 𝔵^ψ)),
+    𝔩_J^Ω(𝔙) := μ^(1/2) (k₁^D 𝔷′ + (1 − 𝔰₁)⁻¹ 𝔯_♯) + (1 − 𝔰₁)⁻¹ 𝔞_𝔄(𝔙)
+                + n^(1/2) 𝔵^ψ (k₁^(j,μ,p) − k₁^D + 2)/(1 − 𝔵^ψ),
+    𝔩_D^(Ω,∂)(𝔙) := ∂_γ^1 n^(1/2) 𝔵^Π k₁^D/(1 − 𝔵^ψ),
+    𝔩_J^(Ω,∂)(𝔙) := μ^(1/2) (𝔨_𝒳 𝔷′ + |∂_γ| 𝔯_♯) + ∂_γ^1 𝔞_𝔄(𝔙)
+                    + ∂_γ^1 n^(1/2) (𝔵^Π (k₁^(j,μ,p) − k₁^D) + 2𝔵^ψ)/(1 − 𝔵^ψ),
+    𝒟_γ(𝔙) := (Σ_(C∈𝔙) 𝔬_C² |𝒳_γ (D̂Ψ_(ZC))_(Z∈Γ)|²)^(1/2),
+    P_𝔙 := (Σ_(C∈𝔙) 𝔬_C² w_C²)^(1/2) k₂^z ϱ(p)/(1 − 𝔵^z),                                        {#eq:tl5-hfomega-fam}
+
+so that 𝔩_D^Ω(𝔙) + 𝔩_J^Ω(𝔙) is 𝔩(𝔙) of [[lem:tl5-hfu-fam]] in its form with index Θ. Then at every point of Q(a, b):
+
+(a) (Σ_(C∈𝔙) 𝔬_C² |D̂²Ψ_C|²)^(1/2) ≤ 𝔩_D^Ω(𝔙) 𝒟_g + 𝔩_J^Ω(𝔙) 𝒥_g + P_𝔙, whose right side is at most that of
+[[eq:tl5-hfu-fam]] in its form with index Θ;
+
+(b) (Σ_(C∈𝔙) 𝔬_C² |D̂²Ψ_C(∂_γ, ·)|²)^(1/2) ≤ 𝒟_γ(𝔙) + 𝔩_D^(Ω,∂)(𝔙) 𝒟_g + 𝔩_J^(Ω,∂)(𝔙) 𝒥_g + ∂_γ^1 P_𝔙;
+
+(c) 𝒟_g² ≤ 𝔨₂′ (1 − κκ′) ε_g, 𝒥_g² ≤ 𝔨₂^j (1 − κκ′) ε_g and 𝒟_γ(𝔙)² ≤ 𝔨_dir (1 − κκ′) ε_g.
+
+*Proof.* (a) In the proof of [[lem:tl5-hfu-fam]], with 𝔰₁ in place of 𝔰₁^v as in [[def:tl5-hftheta-constants]], the
+leading term of [[eq:tl5-hfz-rec]] for Ψ_C is k₁^D (Σ_Z |D̂Ψ_(ZC)|²)^(1/2); as the words ZC are distinct and 𝔬_C² ≤
+μ^(|ZC|), its Euclidean norm over 𝔙 is at most k₁^D 𝒟_g, 𝒟_g counting the first derivatives alone. The terms with 𝔷_Z,
+with 𝔯_♯ |Ψ_C| and with 𝔄 are bounded as there. By [[lem:tl5-hftheta-rec]] the bound of the second derivatives of the
+shorter words holds with X^Θ of [[eq:tl5-hftheta-rec]], so, as in the proof of that lemma, (1 − 𝔰₁)⁻¹ |𝔑′_C| ≤ 𝔵^ψ
+μ^(−(|C|+1)/2) (2𝒥_g + X^Θ) + 𝔵^z w_C P with P := k₂^z ϱ(p)/(1 − 𝔵^z), and (1 − 𝔰₁)⁻¹ |Σ_K 𝔔_CK ℒ^K(2R̂ic)| ≤ k₂^z ϱ(p)
+≤ (1 − 𝔵^z) w_C P, as w_C ≥ 1; the parts with P add up to w_C P. As 2𝒥_g + X^Θ = (k₁^D 𝒟_g + (k₁^(j,μ,p) − k₁^D + 2)
+𝒥_g)/(1 − 𝔵^ψ) and 𝔬_C μ^(−(|C|+1)/2) ≤ 1, 𝔬_C times the part with 𝔵^ψ is at most 𝔵^ψ (k₁^D 𝒟_g + (k₁^(j,μ,p) −
+k₁^D + 2) 𝒥_g)/(1 − 𝔵^ψ), and the Euclidean norm over 𝔙 of this part is n^(1/2) times it. Adding the parts by
+Minkowski's inequality gives the bound; with 𝒟_g ≤ 𝒥_g its right side is at most 𝔩(𝔙) 𝒥_g + P_𝔙, with 𝔩(𝔙) in its form
+with index Θ.
+
+(b) Let q be a point of Q(a, b) and C ∈ 𝔙. As |H(q)| ≤ 𝔰(q) ≤ 𝔰₁, [[lem:tl5-hfpi-column]] (b) applies to Ψ_C at q, with
+u_Z = D̂Ψ_(ZC), with 𝔣 as in the proof of [[lem:tl5-hfz-words]] (b) and with (Σ_Z 𝔷_Z²)^(1/2) ≤ 𝔷′
+(|D̂Ψ_C|² + |Ψ_C|²)^(1/2). By [[lem:tl5-hftheta-rec]], |D̂²Ψ_C| ≤ μ^(−(|C|+1)/2) X^Θ + w_C P at q, and, as in
+(a), |𝔑′_C| ≤ (1 − 𝔰₁) (𝔵^ψ μ^(−(|C|+1)/2) (2𝒥_g + X^Θ) + 𝔵^z w_C P) and |Σ_K 𝔔_CK ℒ^K(2R̂ic)| ≤ (1 − 𝔰₁)(1 − 𝔵^z) w_C
+P. So, as in the proof of [[lem:tl5-hfpi-words]], the last term of [[lem:tl5-hfpi-column]] (b) is at most ∂_γ^1
+times |Σ_K 𝔄_CK(D̂Ψ_K, Ψ_K)| + μ^(−(|C|+1)/2) ((1 − 𝔰₁) 𝔵^ψ (2𝒥_g + X^Θ) + 𝔰₁ X^Θ) + w_C P, the parts with P adding up
+to ((1 − 𝔰₁)(1 − 𝔵^z) + (1 − 𝔰₁) 𝔵^z + 𝔰₁) w_C P = w_C P, and the middle term is μ^(−(|C|+1)/2) (𝔵^Π k₁^D 𝒟_g + (𝔵^Π
+(k₁^(j,μ,p) − k₁^D) + 2𝔵^ψ) 𝒥_g)/(1 − 𝔵^ψ). Multiply the bound of [[lem:tl5-hfpi-column]] (b) by 𝔬_C, take the Euclidean
+norm over 𝔙 and apply Minkowski's inequality to each kind of term. The leading terms give 𝒟_γ(𝔙); as the words C are
+distinct and 𝔬_C² ≤ μ μ^(|C|), the terms with 𝔷_Z and with |Ψ_C| give at most μ^(1/2) (𝔨_𝒳 𝔷′ + |∂_γ| 𝔯_♯) 𝒥_g; the
+terms with 𝔄 give at most ∂_γ^1 𝔞_𝔄(𝔙) 𝒥_g, by the definition of 𝔞_𝔄(𝔙); the middle term, with 𝔬_C μ^(−(|C|+1)/2) ≤ 1,
+gives n^(1/2) times its bound; and the terms with P give ∂_γ^1 P_𝔙. This is (b).
+
+(c) By [[lem:tl5-hfj-face]] (a) with (α, β, β′) = (0, 1, 0) and (1, 1, 0), |D̂Ψ_C|² ≤ 𝔨₂′ (e_o + κ′ e_i)[Ψ_C]
+and |Ψ_C|² + |D̂Ψ_C|² ≤ 𝔨₂^j (e_o + κ′ e_i)[Ψ_C]; multiplying by μ^(|C|), adding over |C| ≤ N and using (e_o + κ′
+e_i)/(1 − κκ′) = ε₁ gives the first two bounds. By [[lem:tl5-hfpi-column]] (c) with Φ_Z := Ψ_(ZC), 𝒟_γ(𝔙)² ≤ 𝔨_dir Σ_C
+𝔬_C² Σ_Z P₁[Ψ_(ZC)]; the words ZC are distinct, of length at most j + 1 ≤ N, with 𝔬_C² ≤ μ^(|ZC|), and P₁ ≤ e_o + κ′ e_i
+by [[lem:tl5-hfpi-dir]] (b), which gives the third. ∎
+
+**Lemma {#lem:tl5-hfomega-mixed}** (The products with no factor at a point, against the energies of the faces.) Let N =
+4, and let t, b, Σ, ϱ and η₀ be as in [[lem:tl5-hfu-mixed]], with 𝔰 ≤ 𝔰₁ on Q(t, b), 𝔰₁ as in [[eq:tl5-hftheta-s1]], the
+constants of [[def:tl5-hfu-constants]] and [[def:tl5-hfe-constants]] in their forms with index Π, 𝔩_D^Ω, 𝔩_J^Ω,
+𝔩_D^(Ω,∂) and 𝔩_J^(Ω,∂) as in [[eq:tl5-hfomega-fam]], [·]_t the supremum over Σ₁(t, v*), and Y a number with Σ_(|I|≤4)
+μ^|I| ∫_Σ e^(−φ) ε₁[Ψ_I] dμ dτ₂ ≤ Y². Let U_Ω be a finite set of positive continuous functions on D̄. Call an option a
+pair o = (𝔲, (c₀, c₁)) with 𝔲 ∈ U_Ω and (c₀, c₁) one of the pairs of [[lem:tl5-hfomega-transport]] with r = 3 and this
+𝔲, and let ∘ be one more option. Put
+
+    𝔛^Ω_(1,t) := C_(E,3)(𝔶) 𝔵₃(t)^(1/2) [𝔨₂′^(1/2) + ϖ₁^(1/2) (𝔨₂^j)^(1/2)]_t,
+    𝔛^Ω_(2,t) := C_(E,4)(𝔶) 𝔵₄(t)^(1/2) [𝔩_D^Ω(𝔙_Γ) 𝔨₂′^(1/2) + (𝔩_J^Ω(𝔙_Γ) + μ^(1/2) ϖ₂^(1/2)) (𝔨₂^j)^(1/2)]_t,
+    𝔜_(o,t) := [𝔳₀⁶ R⁻³ (μ c₀ 𝔨₂′ + c₁ (𝔨_dir^(1/2) + 𝔩_D^(Ω,∂)(𝔙₂) 𝔨₂′^(1/2) + 𝔩_J^(Ω,∂)(𝔙₂) (𝔨₂^j)^(1/2))²)]_t^(1/2),
+    𝔜′_(o,t) := 7 (μ/ν)^(3/2) [𝔳₀⁶ R⁻³ c₁ (∂_γ^1)²]_t^(1/2) ς_t,
+    𝔜^Ω_(2,t) := min(𝔜_(2,t) [𝔨₂]_t^(1/2), min [𝔳₀⁴ R⁻³ max(c₀ 𝔨₀^j, c₁ 𝔨_γ)]_t^(1/2)),      {#eq:tl5-hfomega-factors}
+
+the inner minimum over the 𝔲 ∈ U_Ω and the pairs (c₀, c₁) of [[lem:tl5-hfomega-transport]] with r = 2 and this 𝔲,
+omitted when U_Ω is empty, and 𝔜_(∘,t) := 𝔜^l_(1,t) [𝔨₂]_t^(1/2), 𝔜′_(∘,t) := 𝔜′^l_(1,t). A choice of options assigns an
+option o_t to each t ∈ [−10, u*], each option being assigned on a Borel set; it is admissible if 𝔜_(o_t,t) ≤ 𝔜_(∘,t) and
+𝔜′_(o_t,t) ≤ 𝔜′_(∘,t) for every t. For a choice put 𝔜^Ω_(1,t) := 𝔜_(o_t,t) and 𝔜′^Ω_(1,t) := 𝔜′_(o_t,t), and, with w_t,
+𝔠^Mq₁, 𝔠^Mq₂, 𝔛′^u_(2,t), 𝔜″^u_(1,t) and 𝔜″^u_(2,t) as in [[def:tl5-hfu-constants]],
+
+    S_M^Ω := μ^(−3/2) ∫_(−10)^(u*) w_t (𝔠^Mq₁ 𝔛^Ω_(1,t) 𝔜^Ω_(1,t) + 𝔠^Mq₂ 𝔛^Ω_(2,t) 𝔜^Ω_(2,t)) dt,
+    𝔯_M^Ω := μ^(−3/2) ∫_(−10)^(u*) w_t (𝔠^Mq₁ 𝔛^Ω_(1,t) (𝔜′^Ω_(1,t) ϱ + 𝔜″^u_(1,t) η₀)
+             + 𝔠^Mq₂ (𝔛^Ω_(2,t) 𝔜″^u_(2,t) η₀ + 𝔛′^u_(2,t) 𝔜^Ω_(2,t) ϱ)) dt.
+
+(a) With X₁, X₂, Y₁ and Y₂ as in [[lem:tl5-hfu-mixed]] on the face Σ, μ² X₁ ≤ 𝔛^Ω_(1,t) Y, μ² X₂ ≤ 𝔛^Ω_(2,t) Y +
+𝔛′^u_(2,t) ϱ and μ^(3/2) Y₂ ≤ 𝔜^Ω_(2,t) Y + 𝔜″^u_(2,t) η₀, and for every option o, μ^(3/2) Y₁ ≤ 𝔜_(o,t) Y + 𝔜′_(o,t) ϱ +
+𝔜″^u_(1,t) η₀.
+
+(b) 𝔛^Ω_(1,t) ≤ 𝔛^u_(1,t) [𝔨₂]_t^(1/2), 𝔛^Ω_(2,t) ≤ 𝔛^u_(2,t) [𝔨₂]_t^(1/2) and 𝔜^Ω_(2,t) ≤ 𝔜_(2,t) [𝔨₂]_t^(1/2), with
+the constants with index Π. For an admissible choice, S_M^Ω ≤ S_M^Π and 𝔯_M^Ω ≤ 𝔯_M^Π, with equality when U_Ω is empty,
+∘ is chosen at every t and 𝔛^u_(1,t) [𝔨₂]_t^(1/2) and 𝔛^u_(2,t) [𝔨₂]_t^(1/2) are taken for 𝔛^Ω_(1,t) and 𝔛^Ω_(2,t).
+
+*Proof.* (a) The steps are those of the proof of [[lem:tl5-hfu-mixed]], in which [[lem:tl5-hfu-fam]] is applied on Q(t,
+b) with ϱ in place of ϱ(p) and w_C = ν^(−(|C|+1)/2); [[lem:tl5-hfomega-fam]] is applied in its place in the same way.
+Put ε_Σ := (1 − κκ′) ε_g. For a continuous function g ≥ 0 on Σ, ‖g ε_Σ^(1/2)‖_Σ² = ∫_Σ e^(−φ) g² ε_g dμ dτ₂ ≤ [g]_t² Y²,
+by the hypothesis on Y.
+
+*μ² X₁.* The words JB of that step are distinct, with 𝔶_(|J|) μ⁴ ≤ μ^(|JB|), so (Σ_(J,B) 𝔶_(|J|) μ⁴ |D̂Ψ_(JB)|²)^(1/2) ≤
+𝒟_g, and the remainders R′_(J,B) give at most ϖ₁^(1/2) 𝒥_g as there. By Minkowski's inequality over the pairs and
+[[lem:tl5-hfomega-fam]] (c), (Σ_(J,B) 𝔶_(|J|) μ⁴ |ℒ^J D̂Ψ_B|²)^(1/2) ≤ (𝔨₂′^(1/2) + ϖ₁^(1/2) (𝔨₂^j)^(1/2)) ε_Σ^(1/2) at
+each point, and so μ² X₁ ≤ 𝔛^Ω_(1,t) Y.
+
+*μ² X₂.* [[lem:tl5-hfomega-fam]] (a) for 𝔙_Γ bounds the part with the D̂²Ψ_(JZ) by 𝔩_D^Ω(𝔙_Γ) 𝒟_g + 𝔩_J^Ω(𝔙_Γ) 𝒥_g +
+P_(𝔙_Γ), where P_(𝔙_Γ) = 301^(1/2) 𝔗(𝔶) (μ/ν)² k₂^z ϱ/(1 − 𝔵^z) as there, and the remainders give at most μ^(1/2)
+ϖ₂^(1/2) 𝒥_g. With (c), Minkowski's inequality over the pairs and in L² of the face, and the part with ϱ as there, μ² X₂
+≤ 𝔛^Ω_(2,t) Y + 𝔛′^u_(2,t) ϱ.
+
+*μ^(3/2) Y₁.* For an option o, apply [[eq:tl5-hfomega-transport]] with r = 3 and the pair of o to A := D̂Ψ_B in place of
+[[eq:tl5-hfu-face]], and add over the 49 words B of length two; here D̂_(∂_γ)D̂Ψ_B = D̂²Ψ_B(∂_γ, ·), the first slot of
+D̂² being the outer derivative. The term on S_t is at most (𝔜″^u_(1,t) η₀)², as there. At each point μ³ Σ_B |D̂Ψ_B|² ≤ μ
+𝒟_g² ≤ μ 𝔨₂′ ε_Σ, as μ³ = μ μ^(|B|), and by [[lem:tl5-hfomega-fam]] (b) for 𝔙₂, whose sum of the 𝔬_C² w_C² is 49 (μ/ν)³,
+and (c), (μ³ Σ_B |D̂²Ψ_B(∂_γ, ·)|²)^(1/2) ≤ L ε_Σ^(1/2) + 7 (μ/ν)^(3/2) ∂_γ^1 k₂^z ϱ/(1 − 𝔵^z), with L := 𝔨_dir^(1/2) +
+𝔩_D^(Ω,∂)(𝔙₂) 𝔨₂′^(1/2) + 𝔩_J^(Ω,∂)(𝔙₂) (𝔨₂^j)^(1/2). As (x² + (y + z)²)^(1/2) ≤ (x² + y²)^(1/2) + z for x, y, z ≥ 0,
+the function under the norm in [[eq:tl5-hfomega-transport]] is at most (𝔳₀⁶ R⁻³ (μ c₀ 𝔨₂′ + c₁ L²))^(1/2) ε_Σ^(1/2) + 7
+(μ/ν)^(3/2) (𝔳₀⁶ R⁻³ c₁ (∂_γ^1)²)^(1/2) k₂^z ϱ/(1 − 𝔵^z), and Minkowski's inequality in L² of the face, with e^(−φ) ≤ 1
+and Σ ⊂ Σ₁(t, v*) in the part with ϱ, bounds its norm by 𝔜_(o,t) Y + 𝔜′_(o,t) ϱ. With (x + y)^(1/2) ≤ x^(1/2) + y^(1/2)
+this gives the bound for o. For ∘ it is the bound μ^(3/2) Y₁ ≤ 𝔜^l_(1,t) 𝔍_g + 𝔜′^l_(1,t) ϱ + 𝔜″^u_(1,t) η₀ of the
+constants with index Π, which the proof of [[thm:tl5-hfpi4]] takes, with 𝔍_g ≤ [𝔨₂]_t^(1/2) Y by the second inequality
+of [[eq:tl5-hfg-mixed]].
+
+*μ^(3/2) Y₂.* For 𝔲 ∈ U_Ω and a pair (c₀, c₁) with r = 2, apply [[eq:tl5-hfomega-transport]] to A := Ψ_B in place of
+[[eq:tl5-hfu-face]], added over the 343 words B of length three; the term on S_t is as there. By [[lem:tl5-hfj-face]]
+(a) with (α, β, β′) = (c₀, 0, c₁) and 𝔨_γ in place of 𝔨₁ ([[lem:tl5-hfpi-dir]] (c)), and as μ³ = μ^(|B|), μ³ Σ_B
+(c₀ |Ψ_B|² + c₁ |D̂_(∂_γ)Ψ_B|²) ≤ max(c₀ 𝔨₀^j, c₁ 𝔨_γ) ε_Σ, which gives the bound with that entry of the inner minimum
+in 𝔜^Ω_(2,t); the bound with 𝔜_(2,t) [𝔨₂]_t^(1/2) is that of [[lem:tl5-hfu-mixed]] with 𝔍_g ≤ [𝔨₂]_t^(1/2) Y. All the
+bounds hold, so the least of them does.
+
+(b) By the proof of [[lem:tl5-hfa-zero]] and [[lem:tl5-hfj-face]] (a), 𝔨₂′ ≤ 𝔨₂^j ≤ 𝔨₂^a ≤ 𝔨₂, and 𝔩_D^Ω(𝔙_Γ) +
+𝔩_J^Ω(𝔙_Γ) is 𝔩(𝔙_Γ) in its form with index Θ, which is its form with index Π. As the supremum of a sum is at most the
+sum of the suprema, 𝔛^Ω_(1,t) ≤ C_(E,3)(𝔶) 𝔵₃(t)^(1/2) (1 + [ϖ₁]_t^(1/2)) [𝔨₂]_t^(1/2) = 𝔛^u_(1,t) [𝔨₂]_t^(1/2), and
+likewise 𝔛^Ω_(2,t) ≤ 𝔛^u_(2,t) [𝔨₂]_t^(1/2); 𝔜^Ω_(2,t) ≤ 𝔜_(2,t) [𝔨₂]_t^(1/2) by its definition. S_M^Π and 𝔯_M^Π are
+S_M^u and 𝔯_M^u of [[eq:tl5-hfu-constants]] with 𝔜^l_(1,t) and 𝔜′^l_(1,t) in place of 𝔜^u_(1,t) and 𝔜′^u_(1,t), in their
+forms with index Π. For an admissible choice 𝔜^Ω_(1,t) ≤ 𝔜^l_(1,t) [𝔨₂]_t^(1/2) and 𝔜′^Ω_(1,t) ≤ 𝔜′^l_(1,t), and
+comparing the integrands term by term, w_t, 𝔠^Mq₁ and 𝔠^Mq₂ being nonnegative, gives S_M^Ω ≤ S_M^Π and 𝔯_M^Ω ≤ 𝔯_M^Π;
+with the choices stated the integrands are equal. ∎
+
+**Definition {#def:tl5-hfomega-constants}** (The constants with index Ω.) Let N = 4 or N ≥ 6, let υ, 𝔲₀, 𝔲₁, the
+families of forms, 𝔫, the setting, ϑ₁, ϑ₂, 𝔰₁ and the constants with index Π be as in [[def:tl5-hfpi-constants]], let
+Θ_Ω be a finite subset of (0, 1), and, for N = 4, let U_Ω and a choice of options be as in [[lem:tl5-hfomega-mixed]].
+The constants with index Ω are the constants with index Π formed with C_S^(f,Ω) and C_S^(h,Ω) of
+[[lem:tl5-hfomega-zero]] in place of C_S^(f,j) and C_S^(h,j), in their forms with 𝔨_γ, wherever these enter: in C_P⁰ =
+max(𝔤₁ C_S^(h,·), C_S^(f,·)), in 𝔨_rec^p and in 𝔐_p^(m) at the sites of [[def:tl5-hff-constants]], and in every constant
+formed from these, for N = 4 among them C_P^v, 𝔎, 𝔎^D, S_F, 𝔯 and 𝔰_*, and for N ≥ 6 the 𝔨_rec(B), 𝔐^(m), C_(∞,μ)^(m),
+C_P^♮, 𝔎, 𝔎^D, S_F, 𝔯 and 𝔰_*; and, for N = 4, with 𝔯_M^Ω of [[lem:tl5-hfomega-mixed]] in place of 𝔯_M^Π. Let S_F^Ω, 𝔯^Ω
+and ε^Ω be S_F^Π, 𝔯^Π and ε^Π so formed, let S_M^Ω be as in [[lem:tl5-hfomega-mixed]] and ε_M^Ω := ε_M^Π for N = 4, and
+S_M^Ω = ε_M^Ω := 0 for N ≥ 6, and put
+
+    η_Ω := 1 − max(ϑ₁, ϑ₂) − 𝔯^Ω,      A_Ω := η_Ω^(−1/2) δ_w + η_Ω⁻¹ (ε^Ω + ε_M^Ω),      B_Ω := η_Ω⁻¹ (S_F^Ω + S_M^Ω).
+
+For a number 𝔜 ≥ 0 let 𝔰_*^Ω[𝔜] be 𝔰_*^Π[𝔜] formed with the constants with index Ω, and, when 4A_Ω B_Ω < 1, put
+
+    Y_Ω := 2A_Ω/(1 + (1 − 4A_Ω B_Ω)^(1/2)),      𝔰_*^Ω := 𝔰_*^Ω[Y_Ω].                      {#eq:tl5-hfomega-constants}
+
+**Theorem {#thm:tl5-hfomega4}** (Level four, with the zeroth-order step through the leaves and the products against the
+energies.) Let N = 4. In the setting of [[thm:tl5-hfpi4]], with the data named there (route (𝔰), υ, 𝔲₀, 𝔲₁, the two
+families of forms for each face, 𝔫, ϑ₁, ϑ₂ and 𝔰₁ as in [[eq:tl5-hftheta-s1]]), a finite set Θ_Ω ⊂ (0, 1), a finite set
+U_Ω of positive continuous functions on D̄, a choice of options as in [[lem:tl5-hfomega-mixed]] and the constants with
+index Ω of [[def:tl5-hfomega-constants]], suppose: (a) η₀ < 𝔰₁; (b) the rates (1 − ϑ₁) a_o, (1 − ϑ₂) a_i are admissible
+for (𝔅_N, E_o^N, E_i^N); (c) η_Ω > 0, the closing condition
+
+    4 A_Ω B_Ω = 4 η_Ω^(−3/2) (δ_w + η_Ω^(−1/2) (ε^Ω + ε_M^Ω)) (S_F^Ω + S_M^Ω) < 1,          {#eq:tl5-hfomega-closing4}
+
+and 𝔰_*^Ω < 𝔰₁. Then there is a solution g of the reduced problem on D^κ with Y_σ(g) ≤ Y_Ω for every σ ∈ [1/2, v*], and
+the other conclusions of [[thm:tl5-hf4]] hold with 𝔰_*^Ω in place of 𝔰_*. If the choice of options is admissible, each
+constant with index Ω is at most the one with index Π it replaces, η_Ω ≥ η_Π, A_Ω ≤ A_Π, B_Ω ≤ B_Π, Y_Ω ≤ Y_Π and 𝔰_*^Ω
+≤ 𝔰_*^Π, with equality when Θ_Ω and U_Ω are empty, ∘ is chosen at every t and 𝔛^u_(1,t) [𝔨₂]_t^(1/2) and 𝔛^u_(2,t)
+[𝔨₂]_t^(1/2) are taken for 𝔛^Ω_(1,t) and 𝔛^Ω_(2,t); so the hypotheses of [[thm:tl5-hfpi4]] imply these for such a
+choice, the choice of ∘ at every t among them.
+
+*Proof.* The proof of [[thm:tl5-hfpi4]] applies with the constants with index Ω, ε^Ω, 𝔯^Ω, η_Ω, A_Ω, B_Ω, Y_Ω, 𝔰_*^Ω[𝔜]
+and [[eq:tl5-hfomega-closing4]] in place of those with index Π, with two changes.
+
+*The zeroth-order steps.* Wherever that proof, through those it repeats, takes the conclusions of [[lem:tl5-hff-zero]]
+with C_S^(f,j) and C_S^(h,j) of [[lem:tl5-hfj-face]] (b), in their forms with 𝔨_γ ([[lem:tl5-hfpi-dir]] (c)),
+[[lem:tl5-hfomega-zero]] gives them with C_S^(f,Ω) and C_S^(h,Ω), with the same parts with η₀ and the same C_(0,0)^h.
+The constants formed from these bounds are formed in the same way for all values of the zeroth-order constants.
+
+*The products.* In Step 2, as in the proof of [[thm:tl5-hfu]], the terms 𝔑^M_I are bounded through the bounds of μ² X₁,
+μ^(3/2) Y₁, μ² X₂ and μ^(3/2) Y₂ on the faces Σ := Σ₁(t, b′), b′ ≤ s, expanded with 𝔍_g ≤ [𝔨₂]_t^(1/2) Y_s. On these
+faces Σ_(|I|≤4) μ^|I| ∫_Σ e^(−φ) ε₁[Ψ_I] dμ dτ₂ ≤ Y_s², by the definition of Y_s, and 𝔰 ≤ 𝔰₁ there, by Step 1; so
+[[lem:tl5-hfomega-mixed]] (a) applies with Y := Y_s and the option o_t on the face Σ₁(t, b′), and the same expansion
+gives S_M^Ω Y_s³ + 𝔯_M^Ω Y_s² + ε_M^Ω Y_s in place of S_M^Π Y_s³ + 𝔯_M^Π Y_s² + ε_M^Π Y_s. No other step uses S_M, 𝔯_M
+or ε_M, and with these two changes the proof of [[thm:tl5-hfpi4]] gives the conclusions.
+
+For the last claims let the choice be admissible. By [[lem:tl5-hfomega-zero]], C_S^(f,Ω) ≤ C_S^(f,j) and C_S^(h,Ω) ≤
+C_S^(h,j), formed with 𝔨_γ, and by [[lem:tl5-hfomega-mixed]] (b), S_M^Ω ≤ S_M^Π and 𝔯_M^Ω ≤ 𝔯_M^Π, with equality as
+stated. Every constant with index Π is nondecreasing in the zeroth-order constants, through maxima, minima, sums,
+products, integrals and suprema with nonnegative coefficients, as in the proofs of the last claims of [[thm:tl5-hfpi4]]
+and of the theorems it extends; 𝔯^Π is nondecreasing in 𝔯_M^Π, η_Π is nonincreasing in 𝔯^Π, and A_Π and B_Π are
+nonincreasing in η_Π and nondecreasing in ε^Π, ε_M^Π, S_F^Π and S_M^Π. So each constant with index Ω is at most the one
+it replaces, η_Ω ≥ η_Π, A_Ω ≤ A_Π, B_Ω ≤ B_Π, Y_Ω ≤ Y_Π as Y = 2A/(1 + (1 − 4AB)^(1/2)) is nondecreasing in A and B, and
+𝔰_*^Ω ≤ 𝔰_*^Π as 𝔰_*^Π[𝔜] is nondecreasing in 𝔜 and in the constants. So (a)–(c) of [[thm:tl5-hfpi4]] give (a)–(c) here.
+∎
+
+**Theorem {#thm:tl5-hfomega}** (The levels N ≥ 6, with the zeroth-order step through the leaves.) Let N ≥ 6. In the
+setting of [[thm:tl5-hfpi]], with the data named there (either route of [[eq:tl5-hff-routes]], υ with values in [1/7,
+7], 𝔲₀, 𝔲₁, the two families of forms for each face, 𝔫, ϑ₁, ϑ₂ and 𝔰₁ as in [[eq:tl5-hftheta-s1]]), a finite set Θ_Ω ⊂
+(0, 1) and the constants with index Ω of [[def:tl5-hfomega-constants]], suppose: (a) η₀ < 𝔰₁; (b) the rates (1 − ϑ₁)
+a_o, (1 − ϑ₂) a_i are admissible for (𝔅_N, E_o^N, E_i^N); (c) η_Ω > 0, the closing condition
+
+    4 A_Ω B_Ω = 4 η_Ω^(−3/2) (δ_w + η_Ω^(−1/2) ε^Ω) S_F^Ω < 1,                               {#eq:tl5-hfomega-closing}
+
+and 𝔰_*^Ω < 𝔰₁. Then there is a solution g of the reduced problem on D^κ with Y_σ(g) ≤ Y_Ω for every σ ∈ [1/2, v*], and
+the other conclusions of [[thm:tl5-hf]] hold with 𝔰_*^Ω in place of 𝔰_*. Each constant with index Ω is at most the one
+with index Π it replaces, η_Ω ≥ η_Π, A_Ω ≤ A_Π, B_Ω ≤ B_Π, Y_Ω ≤ Y_Π and 𝔰_*^Ω ≤ 𝔰_*^Π, with equality when Θ_Ω is empty;
+so the hypotheses of [[thm:tl5-hfpi]] imply these.
+
+*Proof.* The proof of [[thm:tl5-hfpi]] with the chosen route applies with the constants with index Ω, ε^Ω, 𝔯^Ω, η_Ω,
+A_Ω, B_Ω, Y_Ω, 𝔰_*^Ω[𝔜] and [[eq:tl5-hfomega-closing]] in place of those with index Π, S_M and ε_M being 0 at N ≥ 6,
+with the change of the zeroth-order steps of the proof of [[thm:tl5-hfomega4]], at every level and for each option of
+[[def:tl5-hft-constants]]. The last claims follow as in the proof of [[thm:tl5-hfomega4]], with no products. ∎
+
+**Remark {#rem:tl5-hfomega-what}** (What changes.) In the zeroth-order step a word ZC hands the part α |Ψ_(ZC)|² of its
+density to the shorter word C. The second way bounds |Ψ_(ZC)|² by 𝔷² (|D̂Ψ_C|² + |Ψ_C|²), and so by 𝔷² 𝔨₂′ and 𝔷² 𝔨₂^j
+times the density of C, word by word. The third way bounds |Ψ_(ZC)| by |D̂_ZΨ_C| + 2|D̂Z| |Ψ_C| and keeps D̂_ZΨ_C as a
+derivative along Z: for the six rotations, which are tangent to the leaves, these derivatives together are at most
+λ̄_M |∇̸Ψ_C|², the count six and the |K_ab|² of 𝔷² giving way to one eigenvalue; for T, D̂_TΨ_C = √c Ω̂ (w₊ + w₋), which
+the parts of the density with w₊ and w₋ bound with the factor 1 + c/κ′; and θ, chosen at each point from Θ_Ω, splits the
+derivative from the term with D̂Z in place of the weights of 𝔷. A word C that receives from the six rotations has its
+own part β |D̂_(∂_γ)Ψ_C|², and the two parts together, both bounded through P₁, are at most 𝔨_(γ∥) times P₁, the largest
+eigenvalue of the quadratic form they make in the weighted components of D̂Ψ_C, at least the larger of β 𝔨_γ and λ_θ 𝔨_∥
+and at most their sum, which the second way takes; it is the larger when b̂ = 0, as ∂_γ then has no component along the
+leaf. The parts with |Ψ_C|² carry 𝔨₀^j, the parts with P₁ and P₀ being kept apart until the largest coefficient is
+taken. The word h adds its own weight 𝔶₀^h μ² to both. At each point the step takes the best of the three ways, so the
+third costs nothing where it does not gain; the classes of words are those of [[lem:tl5-hff-zero]], and one way serves
+all of them at a point. The sites of C_S^j outside the families and the word h, and the parts with η₀, are unchanged. In
+the products of level four, the four factors were bounded through 𝒥_g, which takes the values and the first derivatives
+together against 𝔨₂, and through 𝔍_g ≤ [𝔨₂]_t^(1/2) Y_s, which takes the supremum of 𝔨₂ over the face apart from the
+factor. They now carry the energy of the face under the supremum of each factor, with 𝔨₂′ for the first derivatives,
+which are all that the words JB of X₁ and the leading terms of the recovery in X₂ need, and 𝔨₂^j for the rest; in X₁ the
+remainders R′_(J,B) are contracted with the Ψ_(σB) alone, so 𝔨₀^j could replace 𝔨₂^j in their part, which is not done
+here. In Y₁ the transport of the first derivatives of the 49 words of length two needs only their derivatives along ∂_γ,
+the columns D̂²Ψ_B(∂_γ, ·) of [[lem:tl5-hfpi-column]], which [[lem:tl5-hfomega-fam]] (b) bounds as
+[[lem:tl5-hfpi-words]] does in the first-order step; in Y₂ the 343 words of length three need their values and their
+derivatives along ∂_γ, which [[lem:tl5-hfj-face]] (a) bounds with 𝔨₀^j and 𝔨_γ. The coefficients of the transport stay
+under the integral ([[lem:tl5-hfomega-transport]]), and the weight 𝔲 is chosen face by face from U_Ω. For each face the
+bound of μ^(3/2) Y₁ holds with every option, so [[thm:tl5-hfomega4]] holds for every choice; an option fixes 𝔜_(o,t) and
+𝔜′_(o,t) together, the second with ϱ, and the containment needs both at most those of ∘, which is the admissibility; the
+choice may differ from face to face. The parts with η₀ of the four bounds, the part with ϱ of μ² X₂, the coefficients
+𝔠^Mq₁ and 𝔠^Mq₂, the factors w_t, the recovery at p, the counts, the thresholds, the weights, the forms and the rates
+are unchanged. [[lem:tl5-hfxi-theta]] holds for [[thm:tl5-hfomega4]] and [[thm:tl5-hfomega]] with the constants with
+index Ω in place of those with index Π, Θ_Ω, U_Ω and the choice of options being fixed with the other choices: the
+zeroth-order constants with index Ω do not involve 𝔰₁, 𝔵^z, 𝔵^ψ or 𝔵^ψ_q; in the products these enter only through
+𝔩_D^Ω, 𝔩_J^Ω, 𝔩_D^(Ω,∂), 𝔩_J^(Ω,∂) and ς_t, in the forms in which they enter 𝔩(𝔙), 𝔩_D^Π(𝔚) and 𝔩_J^Π(𝔚), which are
+nondecreasing in 𝔰₁, and through minima of such numbers; in [[lem:tl5-hfxi-theta]] (a), 𝔵^Π is formed with 𝔵^(ψ,Ξ), and
+the proof of [[lem:tl5-hfomega-fam]] holds with 𝔵^(ψ,Ξ), 𝔵^(z,Ξ) and X^(Θ,Ξ) in place of 𝔵^ψ, 𝔵^z and X^Θ, as that of
+[[lem:tl5-hfpi-words]] does; (c) holds with s_Π replaced as in [[rem:tl5-hfpi-what]]; and at level four (d) holds for a
+choice of options that is admissible with 𝔜_(o,t), 𝔜′_(o,t) and those of ∘ formed as in (a), ∘ at every t among them,
+its comparison with index ψ passing through the constants with index Π. As for [[thm:tl5-hf]] and [[thm:tl5-hf4]], the
+hypotheses of [[thm:tl5-hfomega4]] and [[thm:tl5-hfomega]] are established in this paper for no background at 10 l5.
+[[sec:tl5-hflambda]] sharpens 𝔨_dir, the products and the range of υ ([[thm:tl5-hflambda4]], [[thm:tl5-hflambda]]).
+
+### The Gram matrix of the column of ∂_γ, the products of level four, and a wider range of υ {#sec:tl5-hflambda}
+
+This section sharpens, at level four and at the levels N ≥ 6, the constant 𝔨_dir of the column of ∂_γ of the recovery;
+at level four, the factor 𝔛₁ of the products with no factor at a point and the condition under which a choice of options
+is compared with ∘; and, at the levels N ≥ 6, the range of υ. In [[lem:tl5-hfpi-column]] (c) the five members of 𝒳_γ
+(D̂Φ_Z)_Z are bounded in groups: the members of E₀ and of the f_j apart, and the two parts of the member of E₁, the
+derivative of Φ_T along ∂̃_γ and those of the Φ_(K_ab) along the v_ab, joined by the Cauchy–Schwarz inequality with a
+parameter t. This adds the coefficients |T|⁻² 𝔨_γ and |T|⁻² 𝔨̃_γ of the derivatives of Φ_T along ∂_γ and along ∂̃_γ,
+which are not independent, and bounds the part along E₁ of the v_ab through λ_M⁻¹. Each member is a sum of derivatives
+of the Φ_Z along fixed vectors, and P₁ is a sum of squares of weighted derivatives along ê₄, ê₃ and the f_j; so the map
+from the first derivatives to the five members is a matrix in the weighted components, its exact norm is the largest
+eigenvalue of its Gram matrix, formed with the inner product of vectors dual to these weights, and in that inner product
+the members of the f_j are orthogonal to the other two ([[lem:tl5-hflambda-dir]]). In the products of level four the
+remainders R′_(J,B) of μ² X₁ are contracted with the Ψ_(σB) alone, as [[rem:tl5-hfomega-what]] notes, so their part
+needs only the energy of the values, and the two parts take the face density together, through the split of
+[[lem:tl5-hfj-face]] (a), under one supremum ([[lem:tl5-hflambda-split]]). A choice of options is compared with ∘
+through the products 𝔛₁ 𝔜₁ and 𝔛₁ 𝔜′₁ in which the factors enter S_M and 𝔯_M, rather than factor by factor
+([[lem:tl5-hflambda-mixed]]). At the levels N ≥ 6 the step at low levels of [[lem:tl5-hfr-low]] holds for υ down to 9 −
+√79 ([[lem:tl5-hflambda-low]]). The changes enter every first-order constant and its part with ϱ, and at level four S_M
+and 𝔯_M ([[def:tl5-hflambda-constants]], [[thm:tl5-hflambda4]], [[thm:tl5-hflambda]]). The closing conditions are
+[[eq:tl5-hflambda-closing4]] and [[eq:tl5-hflambda-closing]]; every new constant is at most the one of
+[[sec:tl5-hfomega]] it replaces, for every choice of options, and at level four at most the one of [[sec:tl5-hfpi]] for
+a choice admissible in products; the earlier closing conditions remain valid. The notation is that of
+[[sec:tl5-hfomega]].
+
+**Lemma {#lem:tl5-hflambda-dir}** (The column of ∂_γ through its Gram matrix.) Let 𝒳_γ, 𝔨_dir, 𝔨_ℓ, the vectors v_ab and
+∂_γ^∥ be as in [[lem:tl5-hfpi-column]], 𝔨_γ, 𝔨̃_γ, 𝔨_(E₁), 𝔨_∥ and |T| as in [[lem:tl5-hfpi-dir]], and λ_M and M as in
+[[lem:tl5-hf-fields]] (a), and put
+
+    𝔨_ℓ^Λ := R⁻² e^(2(P+Q)) |∂_γ^∥|² 𝔨_(E₁) + 𝔨̃_γ tr M⁻¹,      𝔨_dir^Λ := max(λ_Λ, λ_M⁻¹ 𝔨_γ),  {#eq:tl5-hflambda-kdir}
+
+with λ_Λ the larger eigenvalue of the symmetric 2 × 2 matrix with the diagonal entries |T|⁻² 𝔨_γ and |T|⁻² 𝔨̃_γ + 𝔨_ℓ^Λ
+and the off-diagonal entry |T|⁻² (1 − κ′/c). Then:
+
+(a) for every family (Φ_Z)_(Z∈Γ) of C¹ symmetric 2-tensor fields, at every point |𝒳_γ (D̂Φ_Z)_Z|² ≤ 𝔨_dir^Λ Σ_(Z∈Γ)
+P₁[Φ_Z], and at each point equality holds for suitable values of the D̂Φ_Z there;
+
+(b) 𝔨_ℓ^Λ ≤ 𝔨_ℓ and 𝔨_dir^Λ ≤ 𝔨_dir;
+
+(c) [[lem:tl5-hfpi-words]], [[lem:tl5-hfpi-c1]], [[lem:tl5-hfomega-fam]] and [[lem:tl5-hfomega-mixed]] hold with 𝔨_dir^Λ
+in place of 𝔨_dir, the functions 𝔟_Π and 𝔜_(o,t), the set Σ^Π, the function s_Π and the constants C₁^Π[𝔩_D, 𝔩_J; 𝔩_D^∂,
+𝔩_J^∂], C₁^Π(𝔚), C₁^Π, C₁^(Γ,Π), C₁^(υ,Π)(ΓB), C₁^(υ,Π) and C_(1,ϱ)^Π being formed with it; so formed, each of these
+functions and constants is at most the one formed with 𝔨_dir, and Σ^Π contains the one formed with 𝔨_dir.
+
+*Proof.* (a) Fix a point and write a vector X there as X⁺ ê₄ + X⁻ ê₃ + Σ_j X^j f_j. By the proof of
+[[lem:tl5-hf-densities]], D̂_(ê₄)Φ = √c Ω̂ w₊ and D̂_(ê₃)Φ = (Ω̂/√c) w₋, so with y₊ := D̂_(ê₄)Φ, y₋ := (cκ′)^(1/2)
+D̂_(ê₃)Φ and y_j := 𝔨_∥^(−1/2) D̂_(f_j)Φ, P₁[Φ] = |y₊|² + |y₋|² + Σ_j |y_j|² and D̂_XΦ = X⁺ y₊ + (cκ′)^(−1/2) X⁻ y₋ +
+𝔨_∥^(1/2) Σ_j X^j y_j. The coefficients of two vectors X and X′ in this sum have the scalar product q(X, X′) := X⁺ X′⁺ +
+X⁻ X′⁻/(cκ′) + 𝔨_∥ Σ_j X^j X′^j. By the definition of 𝒳_γ, its members are (𝒳_γ (D̂Φ_Z)_Z)_i = Σ_(Z∈Γ) D̂_(X_(Z,i))Φ_Z,
+for i = 0, 1 and the j, with X_(T,0) := |T|⁻¹ ∂_γ, X_(T,1) := |T|⁻¹ ∂̃_γ, X_(K_ab,j) := c^ab_j ∂_γ, X_(K_ab,1) := v_ab
+and X_(Z,i) := 0 otherwise. So they are the image of the family of the components y_(Z,k), k ∈ {+, −, 2, 3, 4}, formed
+for each Φ_Z, under the real matrix L_Λ whose entry in the row i and the column (Z, k) is the coefficient of y_(Z,k) in
+D̂_(X_(Z,i))Φ_Z, acting on the tensors, and Σ_Z P₁[Φ_Z] = Σ_(Z,k) |y_(Z,k)|². Applying L_Λ to the components in an
+orthonormal basis of the tensors at the point gives |𝒳_γ (D̂Φ_Z)_Z|² ≤ λ_G Σ_(Z,k) |y_(Z,k)|², with λ_G the largest
+eigenvalue of G_Λ := L_Λ L_Λᵀ, and equality when y_(Z,k) = (L_Λᵀ e)_(Z,k) s for a unit eigenvector e of G_Λ for λ_G and
+a tensor s of norm 1; such values are those of fields that vanish at the point and have components linear in a chart
+near it, times a cutoff equal to 1 near it. The entries of G_Λ are (G_Λ)_(ii′) = Σ_Z q(X_(Z,i), X_(Z,i′)). With ∂_γ = ê₄
+− κ′ ê₃ + ∂_γ^∥ and ∂̃_γ = ê₄ + κ′ ê₃, from the proof of [[lem:tl5-hfpi-dir]] (a), E₁ = (ê₄/(√c Ω̂) − √c ê₃/Ω̂)/2, by
+[[eq:tl5-hf-null-pair]], and |∂_γ^∥| = κ′ |b̂| e^ζ, the definitions give q(∂_γ, ∂_γ) = 𝔨_γ, q(∂̃_γ, ∂̃_γ) = 𝔨̃_γ, q(∂_γ,
+∂̃_γ) = 1 − κ′/c, q(E₁, E₁) = 𝔨_(E₁), q(E₁, f_l) = 0, q(∂_γ, E₁) = 1/(√c Ω̂) = 𝔨_∥ ∂_γ^1 and q(∂_γ, f_l) = 𝔨_∥ ∂_γ^l,
+with ∂_γ^l the components of ∂_γ^∥. So q(∂_γ, v_ab) = Σ_l c^ab_l (∂_γ^l 𝔨_∥ ∂_γ^1 − ∂_γ^1 𝔨_∥ ∂_γ^l) = 0, and, with
+v_ab = α_ab E₁ + ℓ_ab as in the proof of [[lem:tl5-hfpi-column]] (c), Σ_(a<b) q(v_ab, v_ab) = 𝔨_(E₁) Σ_(a<b) α_ab² + 𝔨_∥
+Σ_(a<b) |ℓ_ab|² = 𝔨_(E₁) (∂_γ^∥)ᵀ M⁻¹ ∂_γ^∥ + 𝔨̃_γ tr M⁻¹, by that proof and (∂_γ^1)² 𝔨_∥ = 𝔨̃_γ. By the proof of
+[[lem:tl5-hf-fields]] (a), M is the matrix of γ₀⁻¹ in the frame γ̂(f_j, ·), and γ̂ and γ₀ are diagonal in the chart (x,
+φ1, φ2); so where |x| < 1 the components of ∂_x form an eigenvector of M with the eigenvalue R² e^(−2(P+Q)), the ratio
+of γ̂ to γ₀ along ∂_x, and, as ∂_γ^∥ = κ′ b̂ ∂_x, (∂_γ^∥)ᵀ M⁻¹ ∂_γ^∥ = R⁻² e^(2(P+Q)) |∂_γ^∥|²; at the axes by
+continuity. So Σ_(a<b) q(v_ab, v_ab) = 𝔨_ℓ^Λ. Hence (G_Λ)_(00) = |T|⁻² 𝔨_γ, (G_Λ)_(01) = |T|⁻² (1 − κ′/c) and
+(G_Λ)_(11) = |T|⁻² 𝔨̃_γ + 𝔨_ℓ^Λ; (G_Λ)_(0j) = 0, as no Z has both X_(Z,0) and X_(Z,j) nonzero; (G_Λ)_(j1) = Σ_(a<b)
+c^ab_j q(∂_γ, v_ab) = 0; and (G_Λ)_(jl) = 𝔨_γ Σ_(a<b) c^ab_j c^ab_l = 𝔨_γ (M⁻¹)_(jl), as the matrix C := (c^ab_j)
+satisfies C Cᵀ = M⁻¹ by the proof of [[lem:tl5-hf-fields]] (a). G_Λ is block diagonal, with the 2 × 2 block of the
+statement on the members of E₀ and E₁ and the block 𝔨_γ M⁻¹, whose largest eigenvalue is λ_M⁻¹ 𝔨_γ, on those of the f_j;
+so λ_G = 𝔨_dir^Λ.
+
+(b) By [[eq:tl5-hf-lambda]], R⁻² e^(2(P+Q)) ≤ λ_M⁻¹, so 𝔨_ℓ^Λ ≤ 𝔨_ℓ. By (a), at each point 𝔨_dir^Λ is the least number
+for which the bound of [[lem:tl5-hfpi-column]] (c) holds at that point for every family, and that lemma gives it with
+𝔨_dir; so 𝔨_dir^Λ ≤ 𝔨_dir.
+
+(c) In these lemmas 𝔨_dir enters only as the constant of [[lem:tl5-hfpi-column]] (c): in the bounds of 𝒟_γ(𝔚)² and
+𝒟_γ(𝔙)² by 𝔨_dir (1 − κκ′) ε_g, in the hypothesis on 𝒟 of [[lem:tl5-hfpi-c1]] (a), and in 𝔟_Π and 𝔜_(o,t). By (a) these
+bounds hold with 𝔨_dir^Λ, and the proofs hold as written. 𝔟_Π and 𝔜_(o,t) are nondecreasing in 𝔨_dir, the c₁ being
+positive, so min(𝔟_o, 𝔟_Π) is, and with it the function under the supremum in [[eq:tl5-hfpi-c1]]; the other first-order
+constants are formed from C₁^Π[·] through maxima and a positive factor. The set Σ^Π, where 𝔟_Π ≤ 𝔟_o for each of the
+families, can only grow as 𝔨_dir decreases; so s_Π, which is ∂_γ^1 ≤ |∂_γ| on Σ^Π and |∂_γ| elsewhere, can only
+decrease, and C_(1,ϱ)^Π, nondecreasing in s_Π², with it. By (b) this gives the comparisons. ∎
+
+**Lemma {#lem:tl5-hflambda-split}** (The values apart from the first derivatives.) In the setting of
+[[lem:tl5-hfomega-fam]], with ϖ₁ as in [[lem:tl5-hfs-mixed]], put 𝒱_g := (Σ_(|C|≤N) μ^|C| |Ψ_C|²)^(1/2), so that 𝒥_g² =
+𝒟_g² + 𝒱_g². Then at every point
+
+    𝒟_g + ϖ₁^(1/2) 𝒱_g ≤ (𝔨₂′ + ϖ₁ 𝔨₀^j)^(1/2) ((1 − κκ′) ε_g)^(1/2),
+    (𝔨₂′ + ϖ₁ 𝔨₀^j)^(1/2) ≤ 𝔨₂′^(1/2) + ϖ₁^(1/2) (𝔨₂^j)^(1/2).
+
+*Proof.* By the proof of [[lem:tl5-hfj-face]] (a), at every point |D̂Ψ_C|² ≤ 𝔨₂′ P₁[Ψ_C] and |Ψ_C|² = 𝔨₀^j P₀[Ψ_C], with
+P₁ + P₀ = e_o + κ′ e_i by the proof of [[lem:tl5-hfa-face]] (c). Multiplying by μ^|C| and adding over |C| ≤ N, 𝒟_g² ≤
+𝔨₂′ x and 𝒱_g² = 𝔨₀^j y, with x and y the sums of the μ^|C| P₁[Ψ_C] and of the μ^|C| P₀[Ψ_C], and x + y = (1 − κκ′) ε_g,
+as (e_o + κ′ e_i)/(1 − κκ′) = ε₁. By the Cauchy–Schwarz inequality in ℝ², (𝔨₂′ x)^(1/2) + (ϖ₁ 𝔨₀^j y)^(1/2) ≤ ((𝔨₂′ + ϖ₁
+𝔨₀^j)(x + y))^(1/2), which is the first bound. The second holds as the square root of a sum of two nonnegative numbers
+is at most the sum of their square roots, and 𝔨₀^j ≤ 𝔨₂^j. ∎
+
+**Lemma {#lem:tl5-hflambda-mixed}** (The products with the remainders at zeroth order, compared in products.) Let N = 4,
+and let the setting, Y, U_Ω, the options, ∘, the choices of options, 𝔛^Ω_(1,t), 𝔛^Ω_(2,t), 𝔜′_(o,t), 𝔜^Ω_(2,t), 𝔜_(∘,t),
+𝔜′_(∘,t), 𝔜′^Ω_(1,t), S_M^Ω and 𝔯_M^Ω be as in [[lem:tl5-hfomega-mixed]], 𝔛^u_(1,t) as in its part (b), ϖ₁ as in
+[[lem:tl5-hfs-mixed]] and 𝔨_dir^Λ as in [[eq:tl5-hflambda-kdir]], and put, for an option o = (𝔲, (c₀, c₁)),
+
+    𝔛^Λ_(1,t) := C_(E,3)(𝔶) 𝔵₃(t)^(1/2) [(𝔨₂′ + ϖ₁ 𝔨₀^j)^(1/2)]_t,
+    𝔜^Λ_(o,t) := [𝔳₀⁶ R⁻³ (μ c₀ 𝔨₂′ + c₁ ((𝔨_dir^Λ)^(1/2) + 𝔩_D^(Ω,∂)(𝔙₂) 𝔨₂′^(1/2)
+                     + 𝔩_J^(Ω,∂)(𝔙₂) (𝔨₂^j)^(1/2))²)]_t^(1/2),                              {#eq:tl5-hflambda-factors}
+
+and 𝔜^Λ_(∘,t) := 𝔜_(∘,t). Call a choice of options admissible in products if for every t
+
+    𝔛^Λ_(1,t) 𝔜^Λ_(o_t,t) ≤ 𝔛^u_(1,t) [𝔨₂]_t^(1/2) 𝔜_(∘,t),      𝔛^Λ_(1,t) 𝔜′_(o_t,t) ≤ 𝔛^u_(1,t) [𝔨₂]_t^(1/2) 𝔜′_(∘,t).
+
+For a choice put 𝔜^Λ_(1,t) := 𝔜^Λ_(o_t,t), and let S_M^Λ and 𝔯_M^Λ be S_M^Ω and 𝔯_M^Ω with 𝔛^Λ_(1,t) and 𝔜^Λ_(1,t) in
+place of 𝔛^Ω_(1,t) and 𝔜^Ω_(1,t).
+
+(a) With X₁ and Y₁ as in [[lem:tl5-hfu-mixed]] on the face Σ, μ² X₁ ≤ 𝔛^Λ_(1,t) Y, and for every option o, μ^(3/2) Y₁ ≤
+𝔜^Λ_(o,t) Y + 𝔜′_(o,t) ϱ + 𝔜″^u_(1,t) η₀; the bounds of μ² X₂ and μ^(3/2) Y₂ of [[lem:tl5-hfomega-mixed]] (a) hold as
+there.
+
+(b) 𝔛^Λ_(1,t) ≤ 𝔛^Ω_(1,t) ≤ 𝔛^u_(1,t) [𝔨₂]_t^(1/2), and 𝔜^Λ_(o,t) ≤ 𝔜_(o,t) for every option o. For every choice, S_M^Λ
+≤ S_M^Ω and 𝔯_M^Λ ≤ 𝔯_M^Ω, these formed with the same choice. Every choice admissible as in [[lem:tl5-hfomega-mixed]] is
+admissible in products, the choice of ∘ at every t among them, and for a choice admissible in products S_M^Λ ≤ S_M^Π and
+𝔯_M^Λ ≤ 𝔯_M^Π. With 𝔨_dir in place of 𝔨_dir^Λ and 𝔛^Ω_(1,t) in place of 𝔛^Λ_(1,t), 𝔜^Λ_(o,t), S_M^Λ and 𝔯_M^Λ are
+𝔜_(o,t), S_M^Ω and 𝔯_M^Ω.
+
+*Proof.* (a) *μ² X₁.* As in the proof of [[lem:tl5-hfomega-mixed]] (a), (Σ_(J,B) 𝔶_(|J|) μ⁴ |D̂Ψ_(JB)|²)^(1/2) ≤ 𝒟_g. In
+the proof of [[lem:tl5-hfu-mixed]] each monomial of R′_(J,B) is bounded by a multiple of |Ψ_(σB)|, a value of the word
+σB and not a derivative, with |σB| ≤ |JB| ≤ 4 = N and B ↦ σB injective; so that proof gives (Σ_B 𝔶_(|J|)
+μ⁴ |R′_(J,B)|²)^(1/2) ≤ ρ′_(|J|) 𝒱_g, with 𝒱_g of [[lem:tl5-hflambda-split]] in place of 𝒥_g and Σ_J ρ′_(|J|)² = ϖ₁. By
+Minkowski's inequality over the pairs (J, B) and [[lem:tl5-hflambda-split]], (Σ_(J,B) 𝔶_(|J|) μ⁴ |ℒ^J D̂Ψ_B|²)^(1/2) ≤
+𝒟_g + ϖ₁^(1/2) 𝒱_g ≤ (𝔨₂′ + ϖ₁ 𝔨₀^j)^(1/2) ε_Σ^(1/2) at each point, ε_Σ := (1 − κκ′) ε_g, and, with ‖g ε_Σ^(1/2)‖_Σ ≤
+[g]_t Y as in that proof, μ² X₁ ≤ 𝔛^Λ_(1,t) Y.
+
+*μ^(3/2) Y₁.* For an option o other than ∘ the proof of [[lem:tl5-hfomega-mixed]] (a) holds with 𝔨_dir^Λ in place of
+𝔨_dir, by [[lem:tl5-hflambda-dir]] (c), and gives the bound with 𝔜^Λ_(o,t); for ∘ the bound is that of
+[[lem:tl5-hfomega-mixed]] (a). The bounds of μ² X₂ and μ^(3/2) Y₂ do not involve 𝔨_dir.
+
+(b) By [[lem:tl5-hflambda-split]] the function under the supremum in 𝔛^Λ_(1,t) is at most that in 𝔛^Ω_(1,t) at each
+point, and 𝔛^Ω_(1,t) ≤ 𝔛^u_(1,t) [𝔨₂]_t^(1/2) by [[lem:tl5-hfomega-mixed]] (b). 𝔜_(o,t) is nondecreasing in 𝔨_dir, as
+c₁ > 0, so 𝔜^Λ_(o,t) ≤ 𝔜_(o,t) by [[lem:tl5-hflambda-dir]] (b). For a choice, the integrands of S_M^Λ and 𝔯_M^Λ are
+those of S_M^Ω and 𝔯_M^Ω with 𝔛^Λ_(1,t) ≤ 𝔛^Ω_(1,t) and 𝔜^Λ_(1,t) ≤ 𝔜^Ω_(1,t) in place of these, with nonnegative
+coefficients, which gives the first comparisons. If the choice is admissible as in [[lem:tl5-hfomega-mixed]], then
+𝔛^Λ_(1,t) 𝔜^Λ_(o_t,t) ≤ 𝔛^Ω_(1,t) 𝔜_(o_t,t) ≤ 𝔛^u_(1,t) [𝔨₂]_t^(1/2) 𝔜_(∘,t), and likewise with 𝔜′_(o_t,t); where o_t =
+∘ both inequalities follow from 𝔛^Λ_(1,t) ≤ 𝔛^u_(1,t) [𝔨₂]_t^(1/2). By [[eq:tl5-hfu-constants]], with 𝔜^l_(1,t) and
+𝔜′^l_(1,t) in place of 𝔜^u_(1,t) and 𝔜′^u_(1,t) and in its forms with index Π, the terms with 𝔠^Mq₁ of the integrands of
+S_M^Π and 𝔯_M^Π are w_t 𝔠^Mq₁ 𝔛^u_(1,t) [𝔨₂]_t^(1/2) 𝔜_(∘,t) and w_t 𝔠^Mq₁ 𝔛^u_(1,t) [𝔨₂]_t^(1/2) (𝔜′_(∘,t) ϱ +
+𝔜″^u_(1,t) η₀). For a choice admissible in products those of S_M^Λ and 𝔯_M^Λ are at most these, by the two products and
+𝔛^Λ_(1,t) ≤ 𝔛^u_(1,t) [𝔨₂]_t^(1/2) in the part with η₀; the terms with 𝔠^Mq₂ are those of S_M^Ω and 𝔯_M^Ω, at most those
+of S_M^Π and 𝔯_M^Π by the proof of [[lem:tl5-hfomega-mixed]] (b). With the replacements stated the definitions are those
+of [[lem:tl5-hfomega-mixed]]. ∎
+
+**Lemma {#lem:tl5-hflambda-low}** (The step at low levels on a wider range of υ.) Let υ_Λ := 9 − √79, so that 0.1118 <
+υ_Λ < 1/7, and let 𝔨_♯ = 𝔨_♯(𝔥) and 𝔨_tr be as in [[lem:tl5-hfr-rec]].
+
+(a) For every 𝔥 ∈ [0, 1), 𝔨_♯² = 5𝔨_tr² + 𝔥 (3𝔥 + 3/√2 − 2)/(1 − 𝔥)² ≥ 5𝔨_tr².
+
+(b) [[lem:tl5-hfr-low]] holds with υ ∈ [υ_Λ, 7] in place of υ ∈ [1/7, 7].
+
+(c) [[thm:tl5-hfr]], [[thm:tl5-hfa]], [[thm:tl5-hfj]], [[thm:tl5-hfpsi]], [[thm:tl5-hftheta]], [[thm:tl5-hfpi]] and
+[[thm:tl5-hfomega]] hold with a continuous function υ on D̄ with values in [υ_Λ, 7] in place of one with values in [1/7,
+7], their constants, from those with index r of [[def:tl5-hfr-constants]] on, being formed in the same way with it.
+
+*Proof.* (a) By the definitions of 𝔨_♯ in [[lem:tl5-hfz-rec]] and of 𝔨_tr in [[lem:tl5-hfr-rec]], (1 − 𝔥)² 𝔨_♯² = (1 −
+𝔥)² + (2 + √2 𝔥)² and (1 − 𝔥)² 𝔨_tr² = 1 + 𝔥/√2, and (1 − 𝔥)² + (2 + √2 𝔥)² − 5(1 + 𝔥/√2) = 3𝔥² + (3/√2 − 2) 𝔥, which is
+nonnegative for 𝔥 ≥ 0 as 3/√2 > 2.
+
+(b) The proof of [[lem:tl5-hfr-low]] uses the range of υ only in the two inequalities 𝔨_T(υ)² + 6𝔨_R(υ)² ≤ 16𝔨_♯² and
+max(𝔨_T(υ), 𝔨_R(υ))² ≤ 8𝔨_♯² that it shows to suffice, and there it uses of 𝔥 only 𝔨_♯² > 4𝔨_tr²; [[lem:tl5-hfr-rec]]
+and [[lem:tl5-hfr-fam]], which it applies, hold for every υ > 0. With (a), 𝔨_T(υ)² + 6𝔨_R(υ)² = 7𝔨_♯² + (3υ + 6υ⁻¹ − 9)
+𝔨_tr² ≤ 16𝔨_♯² wherever 3υ + 6υ⁻¹ ≤ 54, that is υ² − 18υ + 2 ≤ 0, which holds on [9 − √79, 9 + √79] ⊃ [υ_Λ, 7];
+𝔨_R(υ)² = 𝔨_♯² + (υ⁻¹ − 1) 𝔨_tr² ≤ 8𝔨_♯² for υ ≥ 1/36; and 𝔨_T(υ)² = 𝔨_♯² + 3(υ − 1) 𝔨_tr² ≤ 8𝔨_♯² for υ ≤ 38/3. The
+rest of that proof holds as written.
+
+(c) The proof of [[thm:tl5-hfr]] uses υ only where [[lem:tl5-hfr-low]] applies at a point p with υ = υ(p), through
+[[lem:tl5-hfr-rec]] and [[lem:tl5-hfr-fam]], and the proofs of the later theorems are those of the ones they extend with
+changes that use υ only as these lemmas do: by [[lem:tl5-hfxi-choices]] and its proof up to [[thm:tl5-hfpsi]], by
+[[lem:tl5-hfxi-theta]] (g) for [[thm:tl5-hftheta]], and by [[rem:tl5-hfpi-what]] and [[rem:tl5-hfomega-what]], which
+carry [[lem:tl5-hfxi-theta]] to [[thm:tl5-hfpi]] and [[thm:tl5-hfomega]]. The constants take υ only through υ(p) at each
+point. So (b) gives the step wherever it is used, and the proofs hold as written. ∎
+
+**Definition {#def:tl5-hflambda-constants}** (The constants with index Λ.) Let N = 4 or N ≥ 6, and let the data, Θ_Ω,
+for N = 4 U_Ω and a choice of options, and the constants with index Ω be as in [[def:tl5-hfomega-constants]], except
+that for N ≥ 6 υ may take values in [υ_Λ, 7], with υ_Λ as in [[lem:tl5-hflambda-low]], the constants being formed in the
+same way with it. The constants with index Λ are the constants with index Ω formed with 𝔨_dir^Λ of
+[[eq:tl5-hflambda-kdir]] in place of 𝔨_dir wherever it enters, as in [[lem:tl5-hflambda-dir]] (c): in 𝔟_Π, Σ^Π and s_Π,
+so in the first-order constants C₁^Π(𝔚), C₁^Π, C₁^(Γ,Π), C₁^(υ,Π)(ΓB) and C₁^(υ,Π) and in C_(1,ϱ)^Π, and in every
+constant formed from these; and, for N = 4, with 𝔯_M^Λ of [[lem:tl5-hflambda-mixed]] in place of 𝔯_M^Ω. Let S_F^Λ, 𝔯^Λ
+and ε^Λ be S_F^Ω, 𝔯^Ω and ε^Ω so formed, let S_M^Λ be as in [[lem:tl5-hflambda-mixed]] and ε_M^Λ := ε_M^Ω for N = 4, and
+S_M^Λ = ε_M^Λ := 0 for N ≥ 6, and put
+
+    η_Λ := 1 − max(ϑ₁, ϑ₂) − 𝔯^Λ,      A_Λ := η_Λ^(−1/2) δ_w + η_Λ⁻¹ (ε^Λ + ε_M^Λ),      B_Λ := η_Λ⁻¹ (S_F^Λ + S_M^Λ).
+
+For a number 𝔜 ≥ 0 let 𝔰_*^Λ[𝔜] be 𝔰_*^Ω[𝔜] formed with the constants with index Λ, and, when 4A_Λ B_Λ < 1, put
+
+    Y_Λ := 2A_Λ/(1 + (1 − 4A_Λ B_Λ)^(1/2)),      𝔰_*^Λ := 𝔰_*^Λ[Y_Λ].                     {#eq:tl5-hflambda-constants}
+
+**Theorem {#thm:tl5-hflambda4}** (Level four, with the column of ∂_γ through its Gram matrix and the products compared
+in products.) Let N = 4. In the setting of [[thm:tl5-hfomega4]], with the data named there (route (𝔰), υ, 𝔲₀, 𝔲₁, the
+two families of forms for each face, 𝔫, ϑ₁, ϑ₂, 𝔰₁ as in [[eq:tl5-hftheta-s1]], Θ_Ω, U_Ω and a choice of options as in
+[[lem:tl5-hfomega-mixed]]) and the constants with index Λ of [[def:tl5-hflambda-constants]], suppose: (a) η₀ < 𝔰₁; (b)
+the rates (1 − ϑ₁) a_o, (1 − ϑ₂) a_i are admissible for (𝔅_N, E_o^N, E_i^N); (c) η_Λ > 0, the closing condition
+
+    4 A_Λ B_Λ = 4 η_Λ^(−3/2) (δ_w + η_Λ^(−1/2) (ε^Λ + ε_M^Λ)) (S_F^Λ + S_M^Λ) < 1,         {#eq:tl5-hflambda-closing4}
+
+and 𝔰_*^Λ < 𝔰₁. Then there is a solution g of the reduced problem on D^κ with Y_σ(g) ≤ Y_Λ for every σ ∈ [1/2, v*], and
+the other conclusions of [[thm:tl5-hf4]] hold with 𝔰_*^Λ in place of 𝔰_*. Each constant with index Λ is at most the one
+with index Ω it replaces, formed with the same choice of options, η_Λ ≥ η_Ω, A_Λ ≤ A_Ω, B_Λ ≤ B_Ω, Y_Λ ≤ Y_Ω and 𝔰_*^Λ ≤
+𝔰_*^Ω, with equality when 𝔨_dir is taken for 𝔨_dir^Λ and 𝔛^Ω_(1,t) for 𝔛^Λ_(1,t); so the hypotheses of
+[[thm:tl5-hfomega4]] imply these with the same choice. If the choice is admissible in products
+([[lem:tl5-hflambda-mixed]]), each constant with index Λ is at most the one with index Π it replaces, η_Λ ≥ η_Π, A_Λ ≤
+A_Π, B_Λ ≤ B_Π, Y_Λ ≤ Y_Π and 𝔰_*^Λ ≤ 𝔰_*^Π; so the hypotheses of [[thm:tl5-hfpi4]] imply these for such a choice, the
+choice of ∘ at every t and every choice admissible as in [[lem:tl5-hfomega-mixed]] among them.
+
+*Proof.* The proof of [[thm:tl5-hfomega4]] applies with the constants with index Λ, ε^Λ, 𝔯^Λ, η_Λ, A_Λ, B_Λ, Y_Λ,
+𝔰_*^Λ[𝔜] and [[eq:tl5-hflambda-closing4]] in place of those with index Ω, with two changes.
+
+*The first-order steps.* Wherever that proof, through those it repeats, takes [[lem:tl5-hfpi-words]],
+[[lem:tl5-hfpi-c1]] or [[lem:tl5-hfomega-fam]], [[lem:tl5-hflambda-dir]] (c) gives them with 𝔨_dir^Λ in place of 𝔨_dir,
+and the constants formed from their bounds are formed in the same way for all values of the first-order constants and of
+C_(1,ϱ)^Π.
+
+*The products.* In Step 2, on the faces Σ₁(t, b′), b′ ≤ s, [[lem:tl5-hflambda-mixed]] (a) applies with Y := Y_s and the
+option o_t in place of [[lem:tl5-hfomega-mixed]] (a), and the same expansion gives S_M^Λ Y_s³ + 𝔯_M^Λ Y_s² + ε_M^Λ Y_s
+in place of S_M^Ω Y_s³ + 𝔯_M^Ω Y_s² + ε_M^Ω Y_s. With these two changes the proof of [[thm:tl5-hfomega4]] gives the
+conclusions.
+
+For the last claims, by [[lem:tl5-hflambda-dir]] (c) each first-order constant formed with 𝔨_dir^Λ, and C_(1,ϱ)^Π so
+formed, is at most the one formed with 𝔨_dir, which is the one with index Ω and with index Π; by
+[[lem:tl5-hflambda-mixed]] (b), S_M^Λ ≤ S_M^Ω and 𝔯_M^Λ ≤ 𝔯_M^Ω for every choice, and S_M^Λ ≤ S_M^Π and 𝔯_M^Λ ≤ 𝔯_M^Π
+for a choice admissible in products; and the zeroth-order constants with index Ω are at most those with index Π for
+every choice, by [[lem:tl5-hfomega-zero]]. Every constant with index Π, as every one with index Ω, is nondecreasing in
+the first-order and zeroth-order constants, through maxima, minima, sums, products, integrals and suprema with
+nonnegative coefficients, as in the proofs of the last claims of [[thm:tl5-hfpi4]] and [[thm:tl5-hfomega4]] and of the
+theorems they extend; 𝔯 is nondecreasing in 𝔯_M, η is nonincreasing in 𝔯, and A and B are nonincreasing in η and
+nondecreasing in ε, ε_M, S_F and S_M. So each constant with index Λ is at most the one with index Ω it replaces and, for
+a choice admissible in products, the one with index Π, and the other inequalities follow as in the proof of
+[[thm:tl5-hfomega4]]. With 𝔨_dir and 𝔛^Ω_(1,t) taken as stated, the definitions are those of
+[[def:tl5-hfomega-constants]]. ∎
+
+**Theorem {#thm:tl5-hflambda}** (The levels N ≥ 6, with the column of ∂_γ through its Gram matrix and a wider range of
+υ.) Let N ≥ 6. In the setting of [[thm:tl5-hfomega]], with the data named there (either route of [[eq:tl5-hff-routes]],
+𝔲₀, 𝔲₁, the two families of forms for each face, 𝔫, ϑ₁, ϑ₂, 𝔰₁ as in [[eq:tl5-hftheta-s1]] and Θ_Ω), except that υ is a
+continuous function on D̄ with values in [υ_Λ, 7], with υ_Λ = 9 − √79 as in [[lem:tl5-hflambda-low]], and with the
+constants with index Λ of [[def:tl5-hflambda-constants]], suppose: (a) η₀ < 𝔰₁; (b) the rates (1 − ϑ₁) a_o, (1 − ϑ₂) a_i
+are admissible for (𝔅_N, E_o^N, E_i^N); (c) η_Λ > 0, the closing condition
+
+    4 A_Λ B_Λ = 4 η_Λ^(−3/2) (δ_w + η_Λ^(−1/2) ε^Λ) S_F^Λ < 1,                              {#eq:tl5-hflambda-closing}
+
+and 𝔰_*^Λ < 𝔰₁. Then there is a solution g of the reduced problem on D^κ with Y_σ(g) ≤ Y_Λ for every σ ∈ [1/2, v*], and
+the other conclusions of [[thm:tl5-hf]] hold with 𝔰_*^Λ in place of 𝔰_*. Each constant with index Λ is at most the one
+with index Ω it replaces, formed with the same υ, η_Λ ≥ η_Ω, A_Λ ≤ A_Ω, B_Λ ≤ B_Ω, Y_Λ ≤ Y_Ω and 𝔰_*^Λ ≤ 𝔰_*^Ω, with
+equality when 𝔨_dir is taken for 𝔨_dir^Λ; so the hypotheses of [[thm:tl5-hfomega]], whose υ has values in [1/7, 7],
+imply these with the same υ.
+
+*Proof.* By [[lem:tl5-hflambda-low]] (c), [[thm:tl5-hfomega]] holds with υ with values in [υ_Λ, 7]. Its proof with the
+chosen route applies with the constants with index Λ, ε^Λ, 𝔯^Λ, η_Λ, A_Λ, B_Λ, Y_Λ, 𝔰_*^Λ[𝔜] and
+[[eq:tl5-hflambda-closing]] in place of those with index Ω, S_M and ε_M being 0 at N ≥ 6, with the change of the
+first-order steps of the proof of [[thm:tl5-hflambda4]], at every level and for each option of
+[[def:tl5-hft-constants]]. The last claims follow as in the proof of [[thm:tl5-hflambda4]], with no products, the
+constants with index Ω being formed with the same υ. ∎
+
+**Remark {#rem:tl5-hflambda-what}** (What changes.) The five members of the column of ∂_γ are linear in the first
+derivatives of the seven fields, each a sum of derivatives D̂_XΦ_Z along fixed vectors, and P₁ is a sum of squares of
+the weighted derivatives along ê₄, ê₃ and the f_j; so the least constant of [[lem:tl5-hfpi-column]] (c) at a point is
+the largest eigenvalue of a 5 × 5 Gram matrix, formed with the inner product q of the vectors dual to these weights, for
+which q(∂_γ, ∂_γ) = 𝔨_γ, q(∂̃_γ, ∂̃_γ) = 𝔨̃_γ and q(E₁, E₁) = 𝔨_(E₁). That lemma bounds the members of E₀ and of the f_j
+apart and joins the two parts of the member of E₁ with a parameter t; so it counts the derivatives of Φ_T along ∂_γ and
+along ∂̃_γ as if they were apart, adding |T|⁻² 𝔨_γ and |T|⁻² 𝔨̃_γ, where q gives them the inner product |T|⁻² (1 −
+κ′/c), and it couples the members of the f_j and of E₁ through the Φ_(K_ab), which q separates, as ∂_γ and the v_ab are
+orthogonal for q, the part of ∂_γ along the leaf meeting E₁ and the leaf in the v_ab with opposite signs. The matrix is
+block diagonal, its largest eigenvalue is attained, so 𝔨_dir^Λ is the least constant there and at most 𝔨_dir, and in its
+block the part (∂_γ^∥)ᵀ M⁻¹ ∂_γ^∥ of 𝔨_ℓ is taken exactly, ∂_γ^∥ lying along ∂_x, an eigenvector of M. 𝔨_dir enters
+through 𝔟_Π, so through the choice of the bound at each point of the face, the set Σ^Π and s_Π, and through 𝔜_(o,t);
+each of these moves only the right way, and every first-order constant and its part with ϱ can only fall. In the
+products of level four the remainders R′_(J,B) of μ² X₁ are bounded by the values Ψ_(σB) of shorter words, so their part
+needs only 𝒱_g, which the part P₀ of the density bounds with 𝔨₀^j, while the leading part needs only 𝒟_g, which P₁
+bounds with 𝔨₂′; the two take the density at once, with (𝔨₂′ + ϖ₁ 𝔨₀^j)^(1/2) under one supremum, where
+[[lem:tl5-hfomega-mixed]] took the sum 𝔨₂′^(1/2) + ϖ₁^(1/2) (𝔨₂^j)^(1/2). A choice of options enters S_M and 𝔯_M only
+through the products 𝔛₁ 𝔜₁ and 𝔛₁ 𝔜′₁, with nonnegative coefficients, so the containment needs these products at most
+those of ∘, which is the admissibility in products; as 𝔛^Λ_(1,t) is at most 𝔛^u_(1,t) [𝔨₂]_t^(1/2), the factor of ∘,
+every choice admissible factor by factor is admissible in products, and the room that 𝔛^Λ_(1,t) leaves below that factor
+admits options whose 𝔜 or 𝔜′ exceeds that of ∘. [[thm:tl5-hflambda4]] holds for every choice, as [[thm:tl5-hfomega4]]
+does, and for every choice its constants are at most those of [[thm:tl5-hfomega4]] with the same choice. At the levels N
+≥ 6, [[lem:tl5-hfr-low]] needs 𝔨_T(υ)² + 6𝔨_R(υ)² ≤ 16𝔨_♯² and max(𝔨_T(υ), 𝔨_R(υ))² ≤ 8𝔨_♯², and its proof took these
+from 𝔨_♯² > 4𝔨_tr²; (a) of [[lem:tl5-hflambda-low]] gives 𝔨_♯² ≥ 5𝔨_tr², with equality at 𝔥 = 0, so the first holds
+where 3υ + 6υ⁻¹ ≤ 54, down to υ_Λ, and the second on a range that contains [1/36, 38/3]. The range [1/7, 7] is stated in
+[[lem:tl5-hfr-low]] and its proof, which (b) of [[lem:tl5-hflambda-low]] widens; in [[def:tl5-hfr-constants]], whose
+constants are formed point by point; in the hypotheses of [[thm:tl5-hfr]], [[thm:tl5-hfa]], [[thm:tl5-hfj]],
+[[thm:tl5-hfpsi]], [[thm:tl5-hftheta]], [[thm:tl5-hfpi]] and [[thm:tl5-hfomega]], each of which holds on [υ_Λ, 7] by
+(c); and in [[rem:tl5-hfr-what]], [[lem:tl5-hfxi-choices]], its proof and the proof of [[lem:tl5-hfxi-theta]], which
+state where the range is used and hold with [υ_Λ, 7] in its place. The zeroth-order constants, the factors 𝔛^Ω_(2,t),
+𝔜^Ω_(2,t) and 𝔜′_(o,t), the parts with η₀ of the four bounds, the part with ϱ of μ² X₂, ε_M, the coefficients 𝔠^Mq₁ and
+𝔠^Mq₂, the factors w_t, the recovery at p, the counts, the thresholds, the weights, the forms and the rates are
+unchanged. [[lem:tl5-hfxi-theta]] holds for [[thm:tl5-hflambda4]] and [[thm:tl5-hflambda]] with the constants with index
+Λ in place of those with index Ω, Θ_Ω, U_Ω and the choice of options being fixed with the other choices, and, for N ≥ 6,
+with [υ_Λ, 7] in place of [1/7, 7] in the proof of its (g), as (b) of [[lem:tl5-hflambda-low]] allows: 𝔨_dir^Λ involves
+neither 𝔰₁ nor 𝔵^z, 𝔵^ψ and 𝔵^ψ_q, nor does 𝔛^Λ_(1,t), so these enter as [[rem:tl5-hfomega-what]] states; (c) holds with
+s_Π, formed with 𝔨_dir^Λ, replaced as in [[rem:tl5-hfpi-what]]; and at level four (d) holds for a choice of options that
+is admissible in products with 𝔜^Λ_(o,t), 𝔜′_(o,t) and those of ∘ formed as in (a), ∘ at every t among them, its
+comparison with index ψ passing through the constants with index Π. As for [[thm:tl5-hf]] and [[thm:tl5-hf4]], the
+hypotheses of [[thm:tl5-hflambda4]] and [[thm:tl5-hflambda]] are established in this paper for no background at 10 l5.

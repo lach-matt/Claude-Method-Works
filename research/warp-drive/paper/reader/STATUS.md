@@ -2,6 +2,130 @@
 
 **Final build (2026-11-20).** Every chapter CONFIRMED. PAPER.md assembled (4,579 labels, 0 problems; paper lint 0 hits; md5 ed137936047ddf5c5bd45a2fe9fe4fa3); PDF 1,948 A4 pages, no element over the measure, committed as research/warp-drive/paper/pdf/FIVE-DIMENSIONAL-VAIDYA-READERS-EDITION.pdf.
 
+## Work in progress (2026-12-05, 21:15 UTC)
+
+**Merged since the resumption** (chapter 87: 11,713 lines, 5,496 labels, 646 crosswalk rows; lint 0 hits;
+assemble --check 0 problems; the in-memory check [] 0):
+- sec:tl5-hftheta (Section 57.37, round 23, P-GRD23): the thresholds, thm:tl5-hftheta4 and thm:tl5-hftheta;
+- sec:tl5-hfxi (Section 57.38, P-RIG0): the honest conversion of the residual and the constants, stated for a proved
+  evaluation;
+- lem:tl5-hfxi-theta (Lemma 57.305, P-XITH): sec:tl5-hfxi extended to the round-23 theorems;
+- sec:tl5-hfphi (Section 57.39, P-RES2): the Lie derivatives of the residual bounded component by component,
+  lem:tl5-hfphi-residual;
+- sec:tl5-hfpi (Section 57.40, round 24, P-GRD24): the direction-resolved first-order step, thm:tl5-hfpi4 and
+  thm:tl5-hfpi;
+- sec:tl5-hfomega (Section 57.41, round 25, P-GRD25, reader R-P-GRD25: 0 M, 1 m, 5 n, fixed copy adopted): the
+  zeroth-order step through the leaves (level six) and the level-four products against their energies, thm:tl5-hfomega4
+  (for every choice of options; containment for an admissible choice) and thm:tl5-hfomega. Gains (s1 D_A / s2 D_A /
+  s1 D* / s2 D*): level six +0.209 / +0.134 / +0.065 / +0.029; level four +0.384 / +0.304 / +0.117 / +0.036 for the
+  free choice, +0.248 / +0.170 / +0.117 / +0.036 for the admissible one.
+- sec:tl5-hflambda (Section 57.42, round 26, P-GRD26, reader R-P-GRD26: 0 M, 0 m, 2 n, fixed copy adopted): the column
+  of ∂_γ through its Gram matrix (both levels), the level-four remainders of 𝔛₁ under one supremum and a choice of
+  options admissible in products, and υ in [9 − √79, 7] at level six; thm:tl5-hflambda4 and thm:tl5-hflambda. Gains
+  (s1 D_A / s2 D_A / s1 D* / s2 D*): level four +0.152 / +0.234 / +0.009 / +0.006, level six +0.002 / +0.005 / +0.009
+  / +0.006. After it every case is bound by the recovery entry (𝔨_rec at level four, 𝔐^(2) at level six) or, at level
+  four D_A, lies within 0.022 of it; the remaining room there is S_F's.
+
+**Edited, not merged.** proofs/P-APPC2.md (Appendix C), its targets re-pinned to round 25 at 02d34200 (A-APPC3, reader
+R-A-APPC3: 0 M, 4 m, 7 n, fixed copy adopted): the closing conditions of thm:tl5-hfomega4 at a stated free choice of
+options, no containment claimed; ϱ_t / f = 10^(−20.79) / 10^(−21.17), 10^(−24.88) / 10^(−24.92), 10^(−27.87) /
+10^(−28.04) for (1, D_A), (2, D*), (1, D*), and 10^(−20.14) / 10^(−20.18) for (2, D_A); for (2, D*) round 24's pair
+10^(−24.75) / 10^(−24.96) may be used instead, one pair per case, named in the outcome.
+
+**Constants proved, not sampled (S-RIG).** Proved: the caps on 𝔰₁ (RIG-S2, audited by RIG-AUD1), Λ^R_0 over D^κ in all
+four cases (RIG-COND), and the fast engine (RIG-FAST, audited by RIG-AUD2; its fixes adopted). Reports in notes/reports/
+and notes/reviews/.
+
+**Running.**
+- Round 27 (P-GRD27), the writer: at level four D_A, the products 𝔓 counted by the kinds of their two factors (the
+  recovery entry only where the first factor is D̂²h, 𝔷 only where it is needed), and at both levels a bound of the
+  same-level part of the coupling row of C₁ with no Schur factor. SCOPE-L priced them at +0.079 / +0.280 at level four
+  D_A (seed 1 / seed 2, a model of the count) and +0.006 to +0.039 elsewhere.
+- DZ-FIX2, the follow-up of DZ-FIX: over which set the text needs the first derivatives of the fields (the evaluation
+  looks at points outside D^κ in the D* cases, where the proved suprema over D^κ do not apply), the D* targets rerun
+  with inputs valid at every point the evaluation looks at, the Gram constant alone, and a port of the proved inputs to
+  round 27's program.
+- The reference rerun s1C_r (layout B, M = 184): 9 of 30 columns done, about 5 h per column.
+- Production segment 0 of (1, D_A): 399 of 480 cells at 19:44 UTC; it should end near 2026-12-06 01:30 UTC. Then
+  seg_finish.sh 0 with the element file pushed to the checkpoint branch in 95 MB parts, and segments 1 to 5.
+
+**Done since 13:35.** DZ-FIX (notes/reports/DZ-FIX.md): with the proved DZ1, ZT, DZ2 and Gram 𝔷 every pinned target of
+Appendix C holds, looser by +0.26, +0.13, +0.14 and +0.12 decades for (1, D_A), (2, D*), (1, D*), (2, D_A); round 24's
+(2, D*) pair holds at its own choice of options. The margin is the proved DZ2, about half the old estimate; the
+corrections alone would have broken six pins. SCOPE-L (notes/reports/SCOPE-L.md): at level four D_A, 97 % of S_F is the
+word-by-word term, which pays 7², the Gram constant 𝔷 and the recovery entry on every monomial; counting the products by
+kind takes most of it, and products over the words for every monomial (S1) would take more, at the length of a lemma as
+long as the one it replaces. A bound of the coupling row with no Schur factor reaches every case. No other construction
+of the recovery entry was found: the present one is at its floor for the seven fields, and everywhere but level four D_A
+the figure is bound by it, 0.14 to 0.36 decade ahead of the next entry. The rule for 𝔫 has nothing left. RIG-LIE2
+(notes/reports/RIG-LIE2.md): proved lower bounds of K₃ in every case (3,791; 8,614; 6,945; 12,753); G0x's floats are
+wrong in all four, and (1, D*) is the tight case, at ×1.33 below its threshold. The K₃ cover costs 26–130 core-hours per
+seed. By the author's decision of 2026-12-05 (notes/DECISIONS.md) the cores go, after segment 0, to production segments
+1 to 5 and then to the cover, s1C_r keeping its share.
+
+**Next, in order.** Round 27's reader and merge; the level-four targets evaluated with rounds 26 and 27 and the proved
+inputs together, then one re-pin of Appendix C (the present pins hold meanwhile); production segments 1 to 5, then the
+K₃ cover; stages S3 (W with the letters), S4 (closing, ϱ and 𝒞_f) and S5 (on ĝ's elements); the post-processing of s1C_r
+and the v-strip against the target; the D* pilots; the merge of Appendix C; then the rebuild of PAPER.md and the PDF.
+
+## Earlier record (superseded by the section above)
+
+## Work in progress (2026-11-30, paused for the usage budget)
+
+**Continuation constants, chapter 87 (rounds P-GRD19 to P-GRD22).** Each round: writer, independent reader, fixed copy
+adopted verbatim, merged, then measured (notes/reports/G0u.md, G0v.md, G0w.md).
+- Merged: sec:tl5-hfa (57.34, P-GRD19), sec:tl5-hfj (57.35, P-GRD20), sec:tl5-hfpsi (57.36, P-GRD22). Chapter 87 has
+  9,468 lines; lint 0 hits (5,408 labels), assemble --check 0 problems.
+- Held unmerged by decision: proofs/P-GRD21.md (sec:tl5-hfchi, forms over S³; proved, gain at most +0.025).
+- Latest targets (G0w, cases s1 D_A / s2 D_A / s1 D* / s2 D*): level 6 −27.544 / −25.312 / −36.473 / −31.904, level 4
+  −20.749 / −19.566 / −27.812 / −24.632.
+- Next (P-GRD23): the thresholds. 1/(4 sup k₃) binds 𝔰₁^v in D_A and 𝔰_θ in D*; doubling 1/(2 sup k₃) prices +0.10 to
+  +0.29 at level 6 (G0w §5). Some level-4 prices were not run.
+
+**Appendix C, the approximant by rule (P-APPC2, confirmed, unmerged).** Amended and confirmed again on 2026-11-30
+(A-APPC2, notes/reviews/R-A-APPC2.md: 0 M, 3 m, 8 n, fixed copy b9a9c802):
+- the targets are thm:tl5-hfpsi4's (G0w): (1, D_A) 10^(−21.67) / 10^(−21.75), (2, D*) 10^(−25.34) / 10^(−25.63),
+  (1, D*) 10^(−28.39) / 10^(−28.81). The targets marker stays open on one question for the author: whether a certificate
+  may rest on constants evaluated as suprema over the evaluation's grid points;
+- p = 52 for (1, D_A); the D* rows stay provisional;
+- def:appc-layouts states the construction of the boxes (all 22 printed ends reproduced exactly; the boxes were
+  already layout B's);
+- (iv) says how h_ξ ⊙ h_v and h_v ⊙ h_v are formed in I_𝔻.
+Layout B on the reference (B-SOLV §12.L): the v-strip next to (2,1) falls from Λ₃ = 1.65e-19 to 2.02e-22, at the
+target 2.14e-22 with no margin; it is not the quantum (max dF 3.1e-41) but, deduced, the reference's x-truncation at
+M = 124, which the rule's M = 184 removes. Still pending: the own part of (2,1)B and the overlaps of (1,1)B, (1,2)B on
+the reference; then segment 0 of (1, D_A) on the checkpoint branch, whose own certificates decide the strip, and the
+Zeno production.
+
+**Resumed 2026-12-04.** Running: the reference rerun s1C_r (restarted from scratch at 07:28 UTC); round 23 (P-GRD23,
+the thresholds); S-RIG (scoping the rigorous evaluation of the constants, by the author's decision of 2026-12-04);
+APPC-PEND (Appendix C's six non-computational markers); PROD-PREP (the production of (1, D_A) and the D* pilots);
+SCOPE-D (the direction-resolved first-order step, for round 24). Agent briefs: scratchpad briefs.txt (and on the
+checkpoint branch).
+
+**Paused at the weekly usage limit (2026-11-30 ~16:30 UTC). To resume:**
+1. The layout B v-strip next to (2,1) was limited by the reference's x-resolution at M = 124 near u = −2 (B-SOLV
+   §12.M). The seed 1 D_A reference is being rerun as scratchpad/bsolv/s1C_r: layout B, M = 184, n1tol 1e-62. Resume it
+   with `cd scratchpad/bsolv/s1C_r && setsid nohup nice -n 5 ../solver_qd_fix s1C.cfg > run.out 2>&1 < /dev/null &`
+   (checkpoint s1C.ckpt) and keep a tracked background wait running, since the container is reclaimed when the session
+   is idle. If the scratchpad is gone, rebuild from the checkpoint branch ccr-af9edcf6-checkpoint: the binary from
+   solver/ (README build line, -DUSE_QD), the constants with `solver/consts.py 28 30 184`, and s1C.cfg from
+   scratch/bsolv/s1C_r/, then start from scratch (about 30 h on four cores, estimated).
+2. After DONE: the post-processing of B-SOLV's HANDOFF.md (coefficients, layout B tables at p = 52, overlaps of all four
+   elements, own parts), and the v-strip against ϱ_t = 2.14e-22.
+3. Then segment 0 of (1, D_A) by the rule, round 23 (the thresholds), and the D* pilots.
+
+**Solver.** 9d0b8ae8 ties the N₁ Raychaudhuri tolerance to the working precision (the old 1e-34 floored the σ-tails near
+1e-48 and caused the interior overlap floor of about 2e-28). The references for (2, D*) and (1, D*) may need a rerun with
+it (about 28 h on two cores).
+
+**N_Ray (notes/reports/NRAY.md).** The rule's 40 sweeps on N₁ settle by sweep 20: a fixed point at M = 16, and at
+M = 184 a 2-cycle in three integers of G_R at the 2⁻³²⁰ level (PROD-PREP). Recheck with N_Ray 40 and 41 on each
+production grid.
+
+**Saved state.** The session's working files (evaluator programs and records, B-SOLV's notes and certificates, the
+reference line for segment 0, the agent briefs) are on the never-merged branch ccr-af9edcf6-checkpoint (5de4ed47).
+
 A chapter is **confirmed** when a second independent reading finds no Major and no minor finding left; nits left at
 that point go to the integration pass. "Depends on S4" marks chapters that use S4's tame estimates, which are being
 repaired (INTEGRATION.md, S4 Major 1) and must be re-checked when the repair lands.

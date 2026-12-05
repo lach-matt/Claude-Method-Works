@@ -155,9 +155,9 @@ in `bsolv/s1A_qd/` and it resumes from `s1A.ckpt`; `$SOL` = research/warp-drive/
 
 The qd path was checked on a one-column qd run as far as the tables' integers (the coefficient transform of a qd
 `.elem`, 8 min for four elements under load; the four-part coefficients read and quantized exactly at p = 40); the
-printing, read-back and certification code is precision-independent (Python integers). `tables.py` and the certification print and certify P-APPC's
-layout (the `.elem`'s elements 1–4); layout B (elements 5–8, §7.1) is sampled but printing it needs its boxes in
-`napp1/rep.py`'s layouts, i.e. a change of def:appc-layouts, which is the editors' decision.
+printing, read-back and certification code is precision-independent (Python integers). `tables.py` and the certification
+print and certify P-APPC's layout (the `.elem`'s elements 1–4); layout B (elements 5–8, §7.1) is sampled but printing it
+needs its boxes in `napp1/rep.py`'s layouts, i.e. a change of def:appc-layouts, which is the editors' decision.
 
 ## 4. Tables and page counts (pilot, P-APPC's layout, 79 lines × 121 characters)
 
@@ -272,8 +272,9 @@ overlaps (all strips of an element ≈ 4–5 min).
    x-derivatives and ×4–6 at ∂_x⁴**,
    which carry Λ at the orders that bind. A certified sup by interpolation at nodes pays a Lebesgue constant (≈ 74 for
    the tensor grid at these degrees, more for derivatives), which cancels that gain: sharper bounds of the difference
-   polynomial are not the lever. The lever that works is **the quantum**: the mismatch is the tables' truncation (≈ 200 quanta), and Λ is linear in it.
-   Wider transitions d (Λ_k ∝ d^(−k−2) at the top orders) and the μ^(|I|/2) weights of the level-K norm are the others.
+   polynomial are not the lever. The lever that works is **the quantum**: the mismatch is the tables' truncation (≈ 200
+   quanta), and Λ is linear in it. Wider transitions d (Λ_k ∝ d^(−k−2) at the top orders) and the μ^(|I|/2) weights of
+   the level-K norm are the others.
 4. **Page counts**: ≈ 2.5 × S-APP's at the level-3 equivalent (§4); x needs 80+ modes everywhere.
 5. **Header format** at p ≳ 30 (§4).
 
@@ -316,3 +317,307 @@ Large outputs (scratchpad `bsolv/`; sizes):
 | s1A_qd/ | 2.1 GB now (≈ 5.4 GB at the end: .ckpt and .elem of 8 elements, qd) | seed 1 D_A production, running |
 | conv/, qcheck/ | 245 MB, 0.7 GB | convergence study and the qd/dd consistency check (both can go) |
 | s2A_qd/, s2D_qd/ | configs | ready to run (`../solver_qd s2D.cfg`) |
+
+## 10. Continuation: the quad-double references after G0f/G0g (tables replaced by a rule)
+
+**Instructions in force.** The printed tables are eliminated: each seed's approximant will be the exact output of a
+deterministic rule (S-RULE designs it). The qd runs are reference solutions, to validate the rule and size its
+parameters. Level-4 targets after the fourth sharpening (G0g): ϱ ≈ 1e-32.4 (seed 1 D_A), 1e-30.9 (seed 2 D_A),
+1e-39.6 (seed 1 D*), 1e-36.9 (seed 2 D*); f = 1e-30.2, −28.5, −36.9, −33.4. Resolution aimed at one decade below ϱ.
+Seed 2 D* held until S-RULE reports; seed 1 D* not run (cost below).
+
+**Measurements behind the sizing (computed).**
+- *x, seed 1, in qd*: from the stopped M = 92 run's checkpoint (`ana/ckptspec.py`, 80-digit transform of the four-part
+  values), u ∈ [−10, −6.7]: the x-spectrum decays geometrically from 2e-2 to 8e-37 at k = 88 (m; n, s alike),
+  ρ_x ≈ 2.3–2.5, with no slower tail down to qd depth. Near u = −2 the design value is S-APP's lower figure 2.2.
+- *(ξ, v), seed 1, in dd* (`pconv/`, first three columns, M = 40, element-node differences): p 10/12 → 12/16 → 14/20:
+  9.9e-18, 2.6e-23, 3.3e-26 (relative to max|G|); 14/20 against 18/20 and against 16/24 both 3.3e-26, and 14/20 against
+  14/28 2.3e-28: the error is **ξ-limited**, ≈ 1.25 decades per degree of p_ξ at Δξ = 0.075; the v-error is ≤ 2e-28 at
+  p_v = 20 (dd's accumulated floor ≈ 1e-28 stops the measurement there).
+- *(ξ, v), seed 2, the same test*: 3.8e-16, 1.4e-22, 1.8e-26 at 10/12, 12/16, 14/20; 14/20 against 18/20 1.8e-26
+  (ξ-limited, as seed 1), against 14/28 4.5e-28 (v ≤ the dd floor at p_v = 20). Both seeds need ≈ 1.25 decades per
+  degree of p_ξ at Δξ = 0.075 in the first columns, where the ξ-cells are widest in u.
+- *Seed 2 D\* when released* (sized as seed 1 D_A, one decade below ϱ = 1e-36.9, G ≈ 1e-47.5 relative): M ≈ 132
+  (ρ_x ≥ 2.3, S-APP), p ≈ 32/34, ≈ 1,980 cells of ≈ 154k nodes, ≈ 310 CPU-s per cell, ≈ 170 CPU-hours (≈ 2 days on four
+  free cores; 4–8 days at the load of 2026-11-27).
+- *Residual against solution level*: the pilot's unquantized residual (8.3e-26, at the axis) is ≈ 1e7 × its top
+  x-mode level; each derivative of the residual adds ≈ k_top for the rotation fields (≈ 600 per order in the
+  (t, σ, x)-bounds of the certificate, §5). The run is sized for G at ≈ 1e-43 relative, between the reading "level-0
+  residual one decade below ϱ" (1e-39 would do) and "C³ residual one decade below ϱ" (1e-46); the residual it reaches
+  is measured at the end.
+
+**Code: the incremental residual (`incref`, qd builds, default on).** After the single qd residual at the dd floor
+(relative 2.5e-29), the later outer residuals are r(G) = r(G_ref) + I[Ψ(G) − Ψ(G_ref)] − (G − G_ref), the bracket in dd
+difference arithmetic about the qd reference jets (a common rounding offset of the reference cancels to first order in
+G − G_ref ~ 1e-29). Checked (`inctest/`, M = 48, p 12/16, one column of six cells): identical outer histories (1.47e-43
+at the same step), solutions equal to 3.5e-57 relative, 64 s against 116 s for the column; its own floor ≈ 1e-57 (qd's
+1e-63). A full-qd timing at M = 152, p 22/35 (127k nodes per cell): 673 and 583 s per cell under load 9–10, 1,077 CPU-s
+for two cells with setup; the four qd residuals were 66 % of the cell, so `incref` replaces three of them by dd-cost
+evaluations (≈ 1/15 each).
+
+**Seed 1 D_A, running** (PID 11454 from 20:49 UTC, `scratchpad/bsolv/s1A_r/`): M = 124, p 28/30, 30 × 30 cells and the
+side quadrants (961), P-APPC's layout A sampled at 104 × 152 (layout B dropped), tol 1e-50, floor 1e-47 (G to
+≈ 1e-47 relative in each cell's iteration), checkpoint every 20 min; resume by rerunning `../solver_qd s1A.cfg` there.
+
+**Seed 1 D\*, reference at ϱ ≈ 1e-40.6 (estimate, not run).** M ≈ 250 (ρ_x ≈ 1.6 near (u*, v ≥ 2), S-APP's M = 24
+figure, to be confirmed), p ≈ 33/36, ≈ 1,920 cells of ≈ 317k nodes, ≈ 800 CPU-s per cell, ≈ 430 CPU-hours: ≈ 4.5–5 days
+on the four cores alone, 2–3 weeks at the load of 2026-11-27; ≈ 5 GB for each of element file, checkpoint and
+coefficients.
+
+**Measured cost (columns 1–5).** 150 cells in 12,697 s of cell time; 28,839 CPU-s at 4 h elapsed, ≈ 190 CPU-s per cell
+(112k nodes: ≈ 1.7 ms of CPU per node per cell, to relative updates < 1e-47), every cell at the floor (worst 9.9e-48).
+Wall time per column 2,735–3,613 s at load 6–9, 1,362–1,706 s at load 3.5–4.
+
+**For S-RULE: the column-15 line** (`scratchpad/irule/qdref/`, README there). `grab15.sh` copies the checkpoint written
+after Q1 column 15 (read-only, md5 recorded) and extracts with `solver/ckptline.py` the state on ξ₁₅ = −7.9734899343…
+(u₁₅ = −3.9029705394…): G of R, m, n, W at the 30 rows' 31 v-nodes and the 125 x-nodes, four doubles per value.
+
+## 11. The finished seed 1 D_A reference, and B₃/q certified on its tables (P-APPC2, computational-appc-parameters)
+
+**The run.** DONE 19:14 UTC 2026-11-28: 961 cells, 75,634 s of cell time (≈ 190 CPU-s per cell), every cell at the outer
+floor 1e-47 (worst last update ≤ 9.9e-48; four inner growth stops, all recovered). `s1A.coef` checked sound.
+**Residual of the unquantized reference** (computed, qd, 1,960 points incl. the axes): max 4.0e-36, median 1.1e-39;
+≤ 3.5e-38 for u < −3, rising to 4e-36 at u = −2 (x-truncation at M = 124 where the x-rate falls to ≈ 2.1).
+**Rule cell (0,0) against the reference** (computed: S-RULE's production-parameter cell (0,0), `irule/PROD/seg_00`,
+against the reference's element (1,1) series in 256-bit balls, 45 nodes incl. both axes): max |difference| R 9.1e-47,
+m 3.2e-51, n 8.5e-51, W 1.5e-48, s 5.1e-51 (worst at the top right node on the axis x = −1). No segment-0 hand-off of the
+rule exists yet, so the comparison with `qdref/line15.npz` was not possible.
+
+**B₃/q, certified at p = 37** (tables `s1A_r/tab/tab_37_z.pkl`, 5,195 pages' worth of integers; cert3 K = 3, 192-bit
+balls, 3.5–6.0M nodes per element; overlapK K = 3, 256 bits; `s1A_r/cert/certsum37.out`):
+
+| element | own B₃ (Σ|c| + tail) | overlap Λ₃ | B₃ | B₃/q | B₀/q |
+|---|---|---|---|---|---|
+| (1,1) | 2.95e-14 (5.2e-16 + 2.9e-14) | 1.96e-12 | 1.99e-12 | 2.0e25 | 4.5e15 |
+| (1,2) | 2.94e-14 (1.7e-15 + 2.8e-14) | 3.91e-12 | 3.93e-12 | 3.9e25 | 2.6e16 |
+| (2,1) | 3.05e-14 (5.7e-16 + 3.0e-14) | 1.96e-12 | 1.99e-12 | 2.0e25 | 3.0e15 |
+| (2,2) | 2.43e-14 (3.4e-16 + 2.4e-14) | 3.91e-12 | 3.93e-12 | 3.9e25 | 2.6e16 |
+
+Overlap-dominated at every order (the own bounds are tail-dominated by design, N chosen for tail₃ ≲ 3e-14).
+
+**The overlap term against the quantum** (overlapK, (2,2) and (1,1); max|dF| = the coefficient-sum bound of the
+mismatch on the strip):
+
+| p | 36 | 37 | 38 | 40 | 42 | 44 | 46 | 50 |
+|---|---|---|---|---|---|---|---|---|
+| ξ-strip (1,2)/(2,2): Λ₃/q | 2.5e25 | 3.9e25 | 5.95e25 | 1.3e26 | 2.35e26 | 3.86e26 | 5.4e26 | 9.1e26 |
+| v-strip (2,1)/(2,2): Λ₃ | 7.4e-12 | 8.6e-13 | 9.6e-14 | 1.2e-15 | 1.5e-17 | 2.5e-19 | **1.66e-19** | **1.65e-19** |
+| v-strip max|dF| | 1.2e-31 | 1.3e-32 | 1.4e-33 | 1.7e-35 | 2.0e-37 | 5.7e-39 | **4.0e-39** | **4.0e-39** |
+
+- Through p = 44 every mismatch scales with q (rounding). From p ≈ 45 the v-strip between (2,1) and (2,2) stops: its
+  mismatch is the reference's own, from element (2,1), whose σ-coefficients plateau at 2e-41 (σ-degrees 130–152;
+  the other elements plateau at 1e-49 to 1e-51) and whose x-coefficient at k = 124 is 5e-30 (others 3e-39 to 2.5e-44):
+  the box of (2,1) reaches v = 0.4145 at u up to −1.94, the side-quadrant continuation of §7.1. Its overlap floor is
+  **Λ₃ ≈ 1.65e-19**, thirteen decades above ϱ_t = 10^−32.3, for any p ≥ 46.
+- At p = 56 (the rule's provisional quantum) the interior ξ-strip (1,2)/(2,2) floors too: max|dF| 4.4e-44 (p = 50) →
+  1.26e-48 (p = 56), a factor 3.5e4 for six decades instead of 1e6; **Λ₃ = 2.06e-28** (Λ₃/q = 2.1e28), from the σ-tails
+  at 1e-49–1e-51 of the interior elements (the jumps of the cell solution's derivatives at cell boundaries, interpolated
+  by the elements). The corner strip, which involves (2,1), is floored at Λ₃ ≈ 1e-27.
+
+**What this means for P-APPC2's parameters (pending:computational-appc-parameters).**
+1. B₃/q cannot fix p alone: B₃ ∝ q only while rounding dominates the mismatch between neighbouring elements on the
+   transition strips; then the approximant's own mismatch sets a floor that no p removes.
+2. At p = 56 this reference gives B₃ ≥ 2.1e-28 on the interior strip and 1.65e-19 on the strip next to element (2,1),
+   against ϱ_t = 10^−32.3 = 5e-33: short by 4.6 and 13.5 decades.
+3. The side-quadrant floor goes with layout A's boxes below v = ½ (and left of u = −10): layout B (boxes from v = ½,
+   u = −10) is needed, i.e. a change of def:appc-layouts.
+4. For B₃ ≤ ϱ_t the strip mismatch must reach max|dF| ≲ 3e-53 (Λ₃/max|dF| ≈ 1.6e20 measured): the quantum p ≳ 60 and
+   element data consistent (smooth) to ≈ 1e-57 per coefficient, i.e. a cell solution resolved to ≈ 1e-55 in (ξ, v)
+   (p_ξ ≈ 37 at Δξ = 0.075 by the measured 1.25 decades per degree; p_v by v's ≥ 1.4 decades per degree) and x-modes
+   to ≈ 1e-58 at M ≈ 180 (ρ_x ≈ 2.1 near u = −2). Alternatively the certificate's overlap bound changes (it multiplies
+   the mismatch by fifth x-derivative weights ≈ n^10/945 of the printed degree).
+
+## 12. Against the current level-4 targets (interim: layout A; layout B and the p_ξ question pending on s1B_r)
+
+**Targets** (notes/reports/G0t.md §G0t.5, thm:tl5-hfr4, "f/10; ϱ/10"; round 19 moves them up by ≈ 0.1, so these are
+conservative): (1, D_A) ϱ_t = 10^−22.38 = 4.2e-23 (unweighted, orders ≤ 3), f = 10^−22.49 = 3.2e-23 (weighted by μ^(k/2),
+orders ≤ 4, μ = 3e-6); (2, D*) 10^−26.10 / 10^−26.54 (μ 3e-6); (1, D*) 10^−29.17 / 10^−29.38 (μ 1e-6). §11's verdict was
+measured against P-APPC2's stale 10^−32.3 (thm:tl5-hfv).
+
+**Correction.** §11 item 3 said the reference sampled layout B's elements; the resized run did not (it sampled layout A
+only, and its final checkpoint had been deleted). Layout B is being computed by a rerun (`s1B_r/`, below).
+
+**1–2. The smallest p (layout A, certified overlaps; the binding target is ϱ).** The interior ξ-strip (1,2)/(2,2):
+
+| p | 46 | 50 | 52 | 56 |
+|---|---|---|---|---|
+| Λ₃ | 5.4e-20 | 9.1e-24 | **1.16e-25** | 2.1e-28 (mismatch floored at ≈ 1e-48) |
+| margin to ϱ_t = 4.2e-23 (decades) | −3.1 | 0.66 | **2.56** | 5.3 |
+
+- The coordinator's arithmetic is right: 9.1e26 × 1e-50 = 9.1e-24 meets ϱ_t at p = 50, by 0.66 decades; the v-strip
+  next to (2,1) (floor 1.65e-19 for every p ≥ 46) misses it by log₁₀(1.65e-19/4.2e-23) = 3.6 decades.
+- **p = 52** is the smallest quantum with a margin of more than one decade after allowing a factor 10 for the passage
+  from the (t, σ, x)-derivatives of the certificate to the Lie derivatives of ϱ (the chart factors alone are ≤ 1.56 per
+  order at u = −2: ∂_u = ∂_t/(|u + 1| h_i), h_i = 0.64; ≤ 3.8 at order 3). At p = 52 the corner strip gives
+  Λ₃ = 1.2e-27.
+- **The element's own part at p = 52** (sized, not yet certified): the majorant is unchanged from p = 37 ((2,2):
+  M = 1.85e11 at ρ = (2.5, 1.6, 1.4), 7.8e11 at (2.5, 1.6, 1.45)): it is set by the seed and the low degrees, not by the
+  printed tail. Its tail₃ ≤ 1e-24 needs N ≈ (126, 256, 326), 10.5M nodes per element (≈ 2.5 h on a free core, ≈ 10 GB at
+  the p = 37 runs' memory per node); the interpolant part at p = 52 is ≈ 1e-30 (it scales with the table's residual).
+  So B₃ ≈ 1e-24 + 1.2e-25 at p = 52, margin ≈ 1.6 decades.
+
+**4. The weighted order-≤ 4 certificate (certified overlaps at p = 52, (2,2)).** Λ₄ = 1.37e-22 on the interior ξ-strip,
+1.5e-24 on the corner, 1.84e-16 on the v-strip next to (2,1). With μ = 3e-6 the weights are μ^(k/2) = 1, 1.7e-3, 3e-6,
+5.2e-9, 9e-12: the weighted terms are μ²Λ₄ = 1.2e-33 (interior), 1.7e-27 (the A-layout floor strip), and the order-0 term
+Λ₀ = 2.4e-35. All are ≥ 4 decades below f = 3.2e-23 (even the floor strip), and f_ij = f e^(φ_ij/2) ≥ f. **The weighted
+target does not bind; ϱ does, by ≥ 6 decades in the comparison.** The own part at order 4 needs tail₄ ≤ 3e-12, which the
+order-3 sizing above (N ≈ (126, 256, 326)) more than covers (5.8M nodes suffice; at that N the own order-4 tail is
+≈ 1e-19, weighted 1e-30, deduced), so one cert3 run at K = 4 certifies both.
+
+**3. Layout B (pending on s1B_r).** The rerun: PID 15912 from 01:59 UTC, `scratchpad/bsolv/s1B_r/`, nice 5, two threads;
+M = 124, p 28/30, Q1 and the Q2 strip to ξ = −9.106; outer floor 1e-53 (s1A_r: 1e-47). ≈ 55 CPU-h, ETA about 08:00 UTC
+2026-11-30 at the present share (1.3–1.9 cores). Layout B as certified: P-APPC's layout A except that the boxes of the
+first ξ-elements start at ξ(−10) rounded down to 3 decimals (−9.105, u = −10.0002) and those of the first v-elements at
+v = ½ (no part in u < −10 or v < ½); the partition (ξ cut −8.01 ± 0.055, v cut 2 ± 0.0375), the use intervals and all
+other box ends unchanged. For printing and certification it is the case `s1AB` of the scratchpad copy
+`scratchpad/bsolv/napp1B/rep.py` (layout(case) = layout A with those two ends moved). What def:appc-layouts would have to
+say: "the box of each first element in ξ starts at ξ̂₀ rounded down to 1/1000, and the box of each first element in v
+starts at 1/2; every other box end is the end of the use interval moved outward by one ninth of the use interval's
+half-width, rounded outward to 1/1000 (ξ) and 1/10000 (v)". Early evidence will come at column 16 (≈ 16 h): element
+(1,2)B is then complete in the checkpoint, and its t-tail (4.9e-48 at t-degree 80 in layout A, where its box reaches
+u = −10.6) shows whether the left side-quadrant extension raises it.
+
+**5. Parameters (interim).** For (1, D_A): **p = 52**, **layout B** (pending its certificate), p_ξ/p_v and M as the
+reference (28/30, 124) or the rule's provisional values (26/39, 184) — the rule's p_ξ = 26 gives ≈ 3 decades less (ξ-)
+accuracy than the reference by the measured 1.25 decades per degree, which matters only through the inter-element
+floor (below) — margins ≈ 1.6 decades to ϱ_t and ≈ 7 to f (deduced: at the order-3 sizing the own order-4 tail is
+≈ 1e-19, weighted 1e-30). Expected for the stricter cases (deduced from the (1, D_A)
+measurements; seed 2's x-rate ≥ 2.3 is better): (2, D*) ϱ_t = 7.9e-27 needs Λ₃/q ≈ 1e27–2e28 × q ≤ 7.9e-28, p ≈ 55–56,
+and an interior floor below ≈ 1e-28 — met by the layout-A interior floor (2e-28) only to within a factor 2–3; (1, D*)
+ϱ_t = 6.8e-30 needs p ≈ 58–59 and the floor lowered by ≥ 2.5 decades. **Whether that floor is set by p_ξ** is pending
+on s1B_r: element (2,2) is identical in both layouts, and its σ-plateau (5e-50 at σ-degrees 130–152 in s1A_r) equals the
+iteration floor of s1A_r (relative updates 1e-47 × max|G| ≈ 5e-3), while its t-tail (the ξ-direction, p_ξ's) is far
+lower (3.9e-56 at t-degree 104). The interim reading is that the floor is the outer-iteration floor, not p_ξ; s1B_r
+(floor 1e-53) tests it directly. If confirmed, the rule's floor is its N_o (its cell (0,0) reached 2e-77 in nine
+steps), and p_ξ lowers the floor only below the iteration level, at ≈ 1.25 decades per degree.
+
+**Targets updated** (notes/reports/G0u.md §G0u.6, thm:tl5-hfa4, 0.1 looser than G0t's): (1, D_A) ϱ_t = 10^−22.26 =
+5.5e-23, f = 10^−22.37 = 4.3e-23; (2, D*) 10^−26.02 / 10^−26.46; (1, D*) 10^−29.09 / 10^−29.29. p = 52 stands.
+
+**Element (2,2) at p = 52, certified (own part, orders ≤ 4)** — (2,2) is the same element in both layouts. The exact
+derivative arrays of the p = 52 table, re-expanded to the 9/10 use box, needed > 11 GB (≈ 50M integers of ≈ 280 digits),
+so the certificate is on the element box itself (t ∈ [−1, 1], no re-expansion in t) in two σ-halves (σ ∈ [0, 1] and
+[−1, 0]); their union contains U₂₂ and the bound is the larger of the two (`ana/cert3split.py`; N = (140, 136, 328),
+ρ = (2.3, 2.4, 1.45), M = 2.7e12 and 1.5e12, 192-bit balls, 6.36M nodes and ≈ 55 min each, ≤ 8 GB):
+
+| |α| | 0 | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|---|
+| σ ∈ [0, 1] (v ∈ [2.73, 3.59]) | 1.40e-35 | 2.08e-31 | 1.08e-27 | 3.58e-24 | 1.19e-20 |
+| σ ∈ [−1, 0] (v ∈ [1.88, 2.73]) | 4.56e-35 | 6.95e-31 | 3.57e-27 | **1.12e-23** | **2.68e-20** |
+| interpolant part (lower half) | 4.53e-35 | 6.95e-31 | 3.57e-27 | 1.10e-23 | 2.42e-20 |
+
+- **B₃(2,2) = 1.12e-23 (own) + 1.2e-25 (overlaps, interior ξ-strip and corner) = 1.13e-23**, against ϱ_t = 5.5e-23:
+  **met, margin 0.69 decades** (on the whole element box, a superset of U₂₂). The v-strip with (2,1) is excluded here:
+  layout A's floor there (1.65e-19) is what layout B is for (pending on s1B_r).
+- **The own part is the reference's own residual, not the quantum or the tail**: the interpolant part is 98 % of it, and
+  B₀ = 4.6e-35 matches the unquantized reference's sampled residual (4e-36 at u = −2, and larger beyond u = −2 inside
+  the box). Its third derivatives are ≈ 2e11 × B₀, the endpoint growth T_k‴(1) ≈ k⁶/15 of the top x-modes (k ≈ 124):
+  it is the x-truncation of the reference at M = 124 near u = −2. With the rule's M = 184 this part falls by
+  ≈ 2.1^(−60), ≈ 19 decades (deduced), and the rule's own part is then set by the tail, ≈ 1e-24 at this N.
+- **Weighted (f)**: μ^(k/2)B_k = 4.6e-35, 1.2e-33, 1.1e-32, 5.8e-32, 2.4e-31 (μ = 3e-6) against f = 4.3e-23: margin
+  8.3 decades. f does not bind; ϱ does.
+
+**5, revised: what sets the interior floor (computed).** Four short qd runs at the reference's cell size (first 6
+columns × 7 rows, M = 124, one test element ξ ∈ [−9.05, −8.70] × v ∈ [0.55, 1.15]); the element's coefficient tails at
+σ-degree 100 (absolute; t- and x-tails identical in all four):
+
+| run | R | m | s |
+|---|---|---|---|
+| p 28/30 (reference), N₁ Raychaudhuri tolerance 1e-34 | 6.5e-48 | 2.4e-52 | 3.9e-53 |
+| p 34/30 | same | same | same |
+| p 28/36 | same | same | same |
+| **p 28/30, N₁ tolerance 1e-62** | **1.2e-56** | **2.0e-57** | **4.8e-58** |
+
+With the column-17 comparison (identical σ-tails at outer floors 1e-47 and 1e-53), **the σ-plateau is neither p_ξ, nor
+p_v, nor the outer iteration: it is the N₁ data's Raychaudhuri sweeps**, which `solver.cpp` (n1_row) stops at a
+relative change of 1e-34 (a double-double setting kept in the qd build). The row-to-row error of G_R puts kinks at the
+row boundaries into every field. With the tolerance at 1e-62 the plateau falls by 5 decades (m, s) to 8 (R): the
+interior overlap floor of this reference (Λ₃ ≈ 2e-28 at p = 56) is an artifact, and the expected floor with the fix is
+≈ 1e-33 (deduced, Λ scaling with the plateau), which puts (1, D*)'s 10^−29.09 within reach at p ≈ 58–59. For the rule:
+its N_Ray = 40 sweeps must converge G_R on N₁ to the rule's own precision; the spot value "G_R after the N_Ray sweeps"
+is the check. The fix in solver.cpp (not made: no repository edits): the stopping tolerance of n1_row should follow
+the working precision (scratch build with key `n1tol`: `scratchpad/bsolv/srcn1/`, `solver_qd_n1`).
+
+### 12, state at 02:00 UTC 2026-11-30 (written down for the budget pause)
+
+**Targets in force** (the conservative set): G0v §G0v.6, thm:tl5-hfj4 — (1, D_A) ϱ_t = 10^−21.82 = 1.5e-22, f = 10^−21.96
+= 1.1e-22; (2, D*) 10^−26.01 / 10^−25.95; (1, D*) 10^−29.10 / 10^−29.16 (G0w, round 22, will be looser). Against them:
+- interior ξ-strip (layout A, certified overlaps): Λ₃ = 9.1e-24 at p = 50 (margin 1.2 decades), **1.16e-25 at p = 52
+  (3.1 decades)**; corner 1.2e-27 at p = 52;
+- element (2,2) at p = 52 (certified, own + overlaps): **B₃ = 1.13e-23, margin 1.1 decades**; weighted max μ²B₄ =
+  2.4e-31, **f met by 8.7 decades** (f does not bind; ϱ does);
+- layout A's v-strip next to (2,1): Λ₃ = 1.65e-19 for every p ≥ 46, **fails by 3.0 decades** — what layout B is for.
+- **p = 52 stands** for (1, D_A).
+
+**Layout B, early result (column-17 checkpoint of s1B_r, computed, 256-bit balls on σ × x slices).** Element (1,1)B,
+whose box no longer reaches v < ½: its top x-coefficients at ξ ≈ −8.0 fall from 1.0e-27 (degree 80) and 1.4e-39 (degree
+124) in layout A to 4.0e-34 and 9.8e-48 in layout B (8 decades at the top degree; at ξ ≈ −8.4 from 2.4e-43 to 1.9e-49),
+the level of the interior element (1,2). The side-quadrant content goes with the box extension. **The certificates of
+the (2,1)/(2,2) strip in layout B are pending on s1B_r** (its elements (2,·) need columns 14–30 and the Q2 strip).
+
+**The interior floor is an artifact of the solver's N₁ data, now fixed in the repository (9d0b8ae8).** The table of
+item 5, revised, above: the σ-plateau does not move with p_ξ (+6), p_v (+6) or the outer floor (1e-47 → 1e-53), and falls
+by 5–8 decades when the N₁ Raychaudhuri sweeps are converged to 1e-62 instead of 1e-34. Consequences:
+- **Item 5**: the floor is not set by p_ξ. Raising p_ξ does not lower it (measured: no change for +6). With the N₁ data
+  converged, the expected interior floor is ≈ 1e-33 (deduced: Λ scales with the plateau, 2e-28 × 10^−5), below
+  (1, D*)'s ϱ_t = 7.9e-30 by ≈ 3.5 decades and (2, D*)'s 9.8e-27 by ≈ 7.
+- **The rule's N_Ray** (P-APPC2 def:appc-rule-data, N_Ray = 40): the rule's G_R on N₁ must be converged to the
+  rule's own precision, or the rule's output carries the same kinks at row boundaries and the same floor. Check: the
+  change of G_R in the last of the N_Ray sweeps, per row, should be at the 2^−320 level (the spot value "G_R after the
+  N_Ray sweeps" against 41 or 50 sweeps); if not, raise N_Ray.
+- **The solver**: n1tol (9d0b8ae8; default 1e-62 in qd, 1e-34 in dd; `n1tol 1e-34` reproduces earlier qd runs). s1A_r and
+  s1B_r were computed with 1e-34: their residual away from u = −2 (≈ 2e-38 for u < −3) is probably this limit too
+  (plausible, not tested); their x-truncation residual at u = −2 (4e-36) is not.
+
+**How I would size (2, D*) and (1, D*).** A full-domain qd reference with the fixed tolerance would be a D* run, not the
+28 h D_A rerun (s1A/s1B cover D_A only), and costs ≈ 130 (2, D*) and ≈ 320 (1, D*) CPU-hours: not needed before
+production. What the sizing needs is (a) Λ₃/q at the rule's degrees and (b) the inter-element floor with converged N₁
+data; both can be measured on short qd pilots (6–8 columns at the case's cell size, the fixed solver, two layout-B
+elements that share a ξ-strip and a v-strip, tables at p = 55–60 and overlapK to order 4: a few hours each), and the
+rule's own certificates are the final check, since they bound its exact output. Expected (deduced from (1, D_A)):
+(2, D*) p ≈ 55–56, (1, D*) p ≈ 58–59, layout B in both; M from the x-rate near u* (seed 1 ≈ 1.6–1.9: M ≈ 250 at
+(1, D*), as estimated before).
+
+### 12.L Layout B at p = 52: the certificates of the run s1B_r (2026-11-30, coordinator)
+
+The layout B reference run s1B_r finished (930 cells, DONE at 09:07 UTC, after six container restarts resumed from its
+column checkpoints, the last columns on four threads). The post-processing produced the coefficients, the layout B tables
+at p = 52 (case s1AB) and the overlap certificates to order 4 for (2,2) and (2,1) (`s1B_r/cert/ovB52K4_22.log`,
+`ovB52K4_21.log`). Certified Λ by order (t, σ, x), computed:
+
+| element, strip | max dF | Λ₀ | Λ₃ | Λ₄ |
+|---|---|---|---|---|
+| (2,2), interior ξ-strip | 4.81e-46 | 2.18e-35 | 9.86e-26 | 1.15e-22 |
+| (2,2), v-strip with (2,1) | 3.13e-41 | 1.10e-31 | **2.02e-22** | 1.66e-19 |
+| (2,2), corner | 8.99e-45 | 1.50e-36 | 7.87e-28 | 9.04e-25 |
+| (2,1), ξ-strip | 3.47e-47 | 8.37e-37 | 2.41e-26 | 5.55e-23 |
+| (2,1), v-strip with (2,2) | 3.13e-41 | 1.10e-31 | **1.76e-22** | 1.42e-19 |
+| (2,1), corner | 9.00e-45 | 1.51e-36 | 9.16e-28 | 1.04e-24 |
+
+- **Layout B removes the side-quadrant floor:** the v-strip next to (2,1) falls from Λ₃ = 1.65e-19 (layout A, every
+  p ≥ 46) to 1.76e-22 / 2.02e-22, three decades.
+- **It does not leave margin there.** Against the current target ϱ_t = 10^(−21.67) = 2.14e-22 (thm:tl5-hfpsi4, G0w) the
+  strip passes by 0.08 / 0.03 decades before the own parts; with (2,2)'s certified own part (B₃ own 1.12e-23) the total
+  is 2.13e-22, at the target. Against G0v's 1.5e-22 it fails. Any factor for converting the (t, σ, x)-derivatives into
+  the norm's derivatives (§12 allowed up to 10; the chart factors alone are at most 3.8 at order 3) puts it above.
+- **It is not the quantum.** max dF on the v-strip is 3.13e-41, eleven decades above q = 10⁻⁵², so raising p does not
+  lower it. Deduced: it is the elements' mismatch from the reference's own x-truncation at M = 124 near u = −2 (the
+  residual 4e-36 there, §11; (2,2)'s own part is 98 % the same cause). At the rule's M = 184 that part is expected to
+  fall by about 19 decades (§12, deduced), so the rule's own certificates, not this reference, decide the strip.
+- The weighted order-4 terms do not bind: μ²Λ₄ ≤ 1.7e-29 at μ = 10⁻⁵ against f = 10^(−21.75).
+- Not done: the own part of (2,1)B (the majorant scan `msB52_21.out` gives M = 6.1e16 at ρ = (2.3, 2.0, 1.4); the other
+  three ρ failed), and the overlaps of (1,1)B, (1,2)B.
+
+### 12.M What limits the v-strip, and the rerun (2026-11-30, coordinator)
+
+The two elements' signed difference on the v-strip, evaluated exactly from the p = 52 tables on a 9 × 9 × 9 grid of the
+strip (`scratchpad/vdiag/diag.out`), computed, in the field m (the others alike):
+- it grows from 3.6e-49 at the strip's left end (ξ = −7.955) to 6.9e-43 at its right end (ξ = −6.908, near u = −2);
+- in x it peaks at x ≈ −0.25 to 0 (2.2e-43, 6.9e-43) and falls to 1e-48 at x = ±1;
+- in v it is flat within a factor of ten, with nothing at the row boundaries, so it is not the N₁ tolerance;
+- its x-coefficients do not decay: about 2e-50 at each of the last five degrees, against 1e-57 in ξ.
+
+So the strip is limited by the reference's x-resolution where the solution's x-analyticity is lowest: ρ_x ≈ 2.1 near
+u = −2 (§11) gives 2.1^−124 ≈ 1e-40 at M = 124, the size of the mismatch. The rule's M = 184 gives about 2e-60. The
+reference is being rerun as `s1C_r`: layout B, M = 184, n1tol 1e-62 (the repository solver of 9d0b8ae8), otherwise as
+s1B_r. Its certificates replace those of §12.L.
