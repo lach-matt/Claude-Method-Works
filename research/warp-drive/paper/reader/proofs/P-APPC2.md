@@ -1208,29 +1208,41 @@ on U_ij by sums of products of the suprema over U_ij of these derivatives with s
 the fields' jets and of the point ([[lem:tl5-hf-residual]], whose hypothesis on the f̃_ab holds by
 [[lem:appc-regular]]). With the weight φ of the weighted norm, formed as in [[prop:tl5-hf-linear]] from its admissible
 rates a_o, a_i ([[def:tl5-hf-norm]]; at level four those of [[def:tl5-hf4-constants]] and (b) of [[thm:tl5-hfpsi4]]),
-the target of element (i, j) is
+the targets of element (i, j) are
 
-    f_ij := f e^(φ_ij/2),   φ_ij := min of φ over the points of U_ij in the tilted domain,              {#eq:appc-target}
+    f_ij := f e^(φ_ij/2),   ϱ_ij := ϱ_t/(2𝒢^ϱ_ij),                                                   {#eq:appc-target}
 
-where f is the target of the case ([[sec:appc-outcomes]]) and the tilted domain is that of [[def:tl5-wg-domains]], on
-which φ is defined and the weighted norm is taken; an element with no point of U_ij in it needs no target f_ij. Since
-e^(−φ/2) ≤ e^(−φ_ij/2) at the points of U_ij in the tilted domain, a pointwise bound f_ij on U_ij for every element
-gives the weighted norm of the residual at most the bound that f gives with φ ≡ 0 on the whole region.
+where f and ϱ_t are the targets of the case ([[sec:appc-outcomes]]), φ_ij is the minimum of φ over the points of U_ij
+in the tilted domain of [[def:tl5-wg-domains]], on which φ is defined and the weighted norm is taken, and 𝒢^ϱ_ij is the
+largest of the numbers 𝒢^Φ_J(V), |J| ≤ 3, of [[lem:tl5-hfphi-residual]], formed with 1 in place of μ on the interior
+V of U_ij with the element's chart t, σ of [[eq:appc-element]]; an element with no point of U_ij in the tilted domain
+needs no targets. The interior of U_ij, with this chart and the number B^Ξ_ij of [[sec:appc-outcomes]], is a set V_ℓ as
+in (c) of [[lem:tl5-hfxi-residual]], with numbers q_(jj′,ℓ) as there, whose number φ_ℓ is φ_ij as U_ij is a closed box;
+the U_ij cover the region, and so those with a point in the tilted domain cover the (u, v) of its points. So B^Ξ_ij ≤
+f_ij for each of these elements gives 𝒮[s₄[2R̂ic]] ≤ 2f 𝒮₀[𝒢] by (b) of [[lem:tl5-hfphi-residual]], with 𝒢 formed there
+on these sets with the μ of the case; and B^ϱ_ij ≤ ϱ_ij for each of them gives ϱ ≤ ϱ_t at every point of the tilted
+domain, by (c) there, B^ϱ_ij being the number B^Ξ_ℓ of the same set formed with 1 in place of μ and k₀ = 3.
 
 ### Certified outcomes {#sec:appc-outcomes}
 
-The targets of a case are one tenth of the bounds its closing needs: for the residual f̃_ab and its derivatives of
-order at most 3, unweighted, the target ϱ_t; for the weighted derivatives of order at most 4 of [[sec:appc-norm]], the
-target f. The allocated targets f_ij are [[eq:appc-target]], and B_ij is the largest of the weighted certificates
-[[eq:appc-certificate]] of element (i, j); B^ϱ_ij is the largest of its unweighted certificates of order at most 3.
+The targets of a case are ϱ_t and f. ϱ_t is one tenth of the bound that its closing needs of the number ϱ of
+[[lem:tl5-hf-linfty]] at level four ([[lem:tl5-hf4-linfty]]), which bounds the unweighted Lie derivatives of
+order at most 3 of 2R̂ic; and f is the number for which 2f 𝒮₀[𝒢] is one tenth of the bound that its closing needs
+of 𝒮[s₄[2R̂ic]], with 𝒢 as in [[sec:appc-norm]]. B^Ξ_ij is the largest of the numbers μ^(|α|/2) B^(ab)_(ij,α)
+of element (i, j), over ab and |α| ≤ 4, with the μ of the case, and B^ϱ_ij is the largest of its certificates
+[[eq:appc-certificate]] of order at most 3; the allocated targets f_ij and ϱ_ij are [[eq:appc-target]]. So each
+certificate is held against a number of its own element.
 
-    case        ϱ_t          f            elements   B^ϱ_ij against ϱ_t; B_ij against f_ij
+    case        ϱ_t          f            elements   B^ϱ_ij against ϱ_ij; B^Ξ_ij against f_ij
     (1, D_A)    10^(−21.67)  10^(−21.75)  2 × 2      ⟨to be entered⟩ [[pending:computational-appc-1a]]
     (2, D*)     10^(−25.34)  10^(−25.63)  2 × 2      ⟨to be entered⟩ [[pending:computational-appc-2d]]
     (1, D*)     10^(−28.39)  10^(−28.81)  3 × 2      ⟨to be entered⟩ [[pending:computational-appc-1d]]
 
-The targets are those of the closing conditions of [[thm:tl5-hfpsi4]] at level four with the constants evaluated for the
-three cases [[pending:computational-appc-targets]]; for the case (2, D_A) they are ϱ_t = 10^(−20.46) and f = 10^(−20.57).
+The targets are those of the closing conditions of [[thm:tl5-hfpsi4]] at level four with the constants evaluated
+for the three cases [[pending:computational-appc-targets]]; for the case (2, D_A) they are ϱ_t = 10^(−20.46)
+and f = 10^(−20.57). The values of f above were formed with 7^(j′/2) √15 ρ⁻¹ in place of the numbers 𝒢^Φ_(j′) of
+[[lem:tl5-hfphi-residual]] (b), and are re-formed with these; the numbers 𝒢^ϱ_ij are entered with the certificates
+[[pending:computational-appc-targets]].
 For each element [[sec:appc-spot]] also gives the parameters of its certificate: the box 𝔅, ρ, N, the coverings of
 [[lem:appc-analytic]] (i) and (ii), the numbers r_s, q_R and M, and the numbers B^(ab)_(ij,α).
 
@@ -1320,7 +1332,10 @@ item 2; assembler check: no problems).
   the hypotheses of [[thm:tl5-hfj4]] imply its own. Which theorem and which figures are settled; what stays open is
   the standing of the evaluation. As for every earlier set, it takes each constant as its supremum over the grid points
   of the evaluation (G0w §6), which is not a bound over the whole domain, and the appendix text does not say so; the
-  coordinator decides whether the targets of a certificate may rest on it or the constants are bounded first.
+  coordinator decides whether the targets of a certificate may rest on it or the constants are bounded first. By the
+  author's decision of 2026-12-04 the constants are bounded first (proved, not sampled; sec:tl5-hfxi). With
+  sec:tl5-hfphi (P-RES2) the values of f are re-formed with the numbers 𝒢^Φ_(j′) of [[lem:tl5-hfphi-residual]] (b),
+  and the numbers 𝒢^ϱ_ij are entered with the certificates.
 - [[pending:computational-appc-1a]], [[pending:computational-appc-2d]], [[pending:computational-appc-1d]] and
   [[pending:computational-appc-spot]]: the certified outcomes and every ⟨to be entered⟩ slot of [[sec:appc-spot]]
   (digests of the cases, blocks and hand-off states, block sums, spot coefficients, the intermediate values of the first
@@ -1448,6 +1463,6 @@ draft; the draft's rows for sec:appc-format, eq:appc-linecheck, lem:appc-checks 
     prop:appc-overlap	paper/reader/proofs/P-APPC2.md@PENDING:1182	P-APPC2, Proposition	kept from P-APPC
     sec:appc-norm	paper/reader/proofs/P-APPC2.md@PENDING:1197	P-APPC2, section	kept from P-APPC
     eq:appc-certificate	paper/reader/proofs/P-APPC2.md@PENDING:1201	P-APPC2, display	unchanged; certificate numbers stated rounded upward
-    eq:appc-target	paper/reader/proofs/P-APPC2.md@PENDING:1213	P-APPC2, display	kept from P-APPC; the minimum taken over the points of U_ij in the tilted domain, where phi is defined
-    sec:appc-outcomes	paper/reader/proofs/P-APPC2.md@PENDING:1220	P-APPC2, section	targets rho_t and f per case (G0w rule targets / 10, thm:tl5-hfpsi4); outcomes pending
-    sec:appc-spot	paper/reader/proofs/P-APPC2.md@PENDING:1237	P-APPC2, section	new; replaces sec:appc-specimen: constants entered, per-case slots pending
+    eq:appc-target	paper/reader/proofs/P-APPC2.md@PENDING:1213	P-APPC2, display	the element targets f_ij = f e^(phi_ij/2) and rho_ij = rho_t/(2 G^rho_ij); phi_ij the minimum of phi over the points of U_ij in the tilted domain; G^rho_ij = max_(|J|<=3) G^Phi_J (mu = 1) on the interior of U_ij
+    sec:appc-outcomes	paper/reader/proofs/P-APPC2.md@PENDING:1226	P-APPC2, section	targets rho_t (bound of rho / 10) and f (2f S_0[G] = bound of S[s_4] / 10) per case (G0w rule targets / 10, thm:tl5-hfpsi4); B^Xi_ij against f_ij, B^rho_ij against rho_ij; f to be re-formed with G^Phi_(j'); outcomes pending
+    sec:appc-spot	paper/reader/proofs/P-APPC2.md@PENDING:1249	P-APPC2, section	new; replaces sec:appc-specimen: constants entered, per-case slots pending
