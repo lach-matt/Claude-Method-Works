@@ -7,7 +7,7 @@ researchers and students as a research tool, not a brochure.
 
 ```sh
 python3 tools/webindex.py             # write public/data/ from the instruments
-python3 tools/webindex.py --selftest  # 415 fixtures, nothing written (about nine minutes)
+python3 tools/webindex.py --selftest  # 418 fixtures, nothing written (about nine minutes)
 python3 tools/webindex.py --verify    # public/data/ against its own manifest and the sources
 python3 tools/webindex.py --pages     # rewrite the plain pages, the sitemap and the robots file from data/papers.js
 cd public && python3 -m http.server   # then open http://localhost:8000/ — or open public/index.html directly
@@ -1342,11 +1342,17 @@ head carries
 
 - `citation_title` and `citation_author`, the title of the record and the name the paper's own
   title block prints (asserted per paper in the selftest);
-- `citation_publication_date`, **only where the paper's byline prints a date** — the paragraph of
-  its title block that names the author. Fourteen do. Three print none (the Löwdin paper, the
-  three-body paper and the index paper) and are given none: the generator supplies no date, and a
-  date printed elsewhere in a text is not taken for one. Scholar asks for a date, so until the
-  author states one for each, those three are the ones it is least likely to list;
+- `citation_publication_date`, **the date the paper's byline prints** — the paragraph of its title
+  block that names the author. Fourteen print one. Three print none (the Löwdin paper, the
+  three-body paper and the index paper); a date printed elsewhere in a text is not taken for one,
+  and the generator does not make one up. Scholar asks for a date, so by the author's decision of
+  2026-12-05 the page of each of those three carries **the day the paper first went onto the
+  site**: 19 September 2026 for the first two and 20 September 2026 for the index paper, the date
+  of the first commit that put each in `data/papers.js` (`FIRST_ON_SITE`, which the selftest holds
+  against the repository's history). It is given as that tag and again as `citation_online_date`,
+  the name a scholarly index has for the day a paper went online; the page's footer and the list
+  say what the date is; the paper's text is not touched; and a date its byline came to print
+  would take its place;
 - `citation_pdf_url`, for the fourteen that carry a PDF — not for the two that have none, and not
   for the index paper, whose PDF is withheld, which the page's footer says with what was masked;
 - a description (the paper's standfirst, else the first paragraph of its abstract, cut at a word
@@ -1367,10 +1373,13 @@ links back to itself in the explorer.
 
 **They are generated, and checked like the rest.** A build writes them (`write_search_pages`), and
 removes a page left for a paper the site no longer holds. `--pages` rewrites them from
-`data/papers.js` as it stands, with no build. `--verify` re-derives every one from `data/papers.js`
+`data/papers.js` as it stands, with no build — a way to restore them, not to change them, since
+`data/index.js` records each file's md5 and a change to the generator's part of a page therefore
+needs a build. `--verify` re-derives every one from `data/papers.js`
 and holds the file on disk against it byte for byte and against the md5 the index records
 (`papers.pages`), and names a stray page. The selftest's `pages:` fixtures pin the tags per paper
-— the date map, the fourteen PDF addresses, the three undated — and that the page's own furniture
+— the date map, the fourteen PDF addresses, the three that print no date and the day each carries
+— and that the page's own furniture
 passes the public-build guard; `tools/sitecheck.mjs`'s `pages` suite opens them in a browser with
 scripting off. Every link in a paper's text is a whole address (asserted), which is why the text
 needs no rewriting to stand at a second address; only a figure's `src` is shortened to stand beside
@@ -1378,7 +1387,12 @@ the page.
 
 **What no build can do.** A search engine lists a site sooner when its owner registers it: Google
 Search Console and Bing Webmaster Tools each verify ownership with a file or tag placed under
-`public/` and then take the sitemap's address. That step is the author's, with his accounts. The
+`public/` and then take the sitemap's address. That step is the author's, with his accounts.
+**`public/google0ea082f8acaf644f.html` is that file for Google** — 53 bytes, the one line Search
+Console gave the author on 2026-12-05 for the URL-prefix property of the site's address, placed
+as given. It is neither hand-written site nor generated data, no build writes or checks it, and
+**it must stay**: Google reads it again from time to time, and removing it un-verifies the site.
+`sitecheck.mjs` asks that it is served as given. The
 PDFs' own metadata (no author field, a title with line breaks) can change only at a next release,
 since a released PDF is never re-rendered; a DOI is a deposit the author decides on.
 

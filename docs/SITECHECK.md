@@ -65,7 +65,7 @@ boot or element load and reports it on the console only, so console errors count
 the harness itself turns away from another host (the fonts). Each scenario has three minutes; one
 that stops responding is reported as failed and the run goes on.
 
-## What it checks — 38 scenarios, 212 checks
+## What it checks — 38 scenarios, 213 checks
 
 Each scenario runs in fresh browser contexts, closed when it ends, so one cannot leak into the next;
 a scenario that throws is reported as a failure and the run goes on.
@@ -135,10 +135,12 @@ a scenario that throws is reported as a failure and the run goes on.
   word for word; its three figures are served from beside it at the sizes the paper records; its one
   script element is the JSON-LD block; its links lead to the list, the PDF and itself in the
   explorer; and nothing scrolls sideways, a wide table scrolling in its own frame. The Löwdin
-  paper's page carries no date and no PDF, because it prints none and has none; the index paper's
-  says its PDF is withheld and what was masked. With scripting on: the sitemap names the explorer,
+  paper prints no date: its page carries the day it first went onto the site, as its date and as
+  the date it went online, with a footer that says that is what the date is, and no PDF, because it
+  has none; the index paper's says its PDF is withheld and what was masked, and carries its own day. With scripting on: the sitemap names the explorer,
   the list, every page and every PDF, in that order and nothing else, and each address is served;
-  the robots file names the sitemap; the explorer names its own address as canonical; a paper in
+  the ownership file Google gave the author is served at the root as given; the robots file names
+  the sitemap; the explorer names its own address as canonical; a paper in
   the explorer links to its plain page and the dialog to the list, with the PDF link still found by
   its exact text; and following those links goes there and back.
 
@@ -168,12 +170,12 @@ and passes the twelve selftest checks. Those selftests had pinned the old behavi
 isotopes and an excited level's energy included, which is how a suite that answered nothing useful reported
 itself healthy. The reader checks are there so that cannot happen again.
 
-**And the `pages` suite, against a copy broken ten ways** (`--root`): the PDF tag removed from a
+**And the `pages` suite, against a copy broken eleven ways** (`--root`): the PDF tag removed from a
 page, a script added to it, a figure's address broken, an entry dropped from the sitemap, two
-entries of the list swapped, a date given to the paper that prints none, "PDF withheld" removed, the
-canonical link taken out of `index.html`, the dialog's link pointed elsewhere, and a minimum width
-that makes a phone scroll sideways. Twenty of the suite's 32 checks fail on it, every break by at
-least one, and the missing figure is a page error besides.
+entries of the list swapped, the Löwdin page's date moved a day, "PDF withheld" removed, the
+canonical link taken out of `index.html`, the dialog's link pointed elsewhere, Google's ownership
+file removed, and a minimum width that makes a phone scroll sideways. Twenty-one of the suite's 33
+checks fail on it, every break by at least one, and the missing figure is a page error besides.
 
 The checks name specific papers (Löwdin, Tower, Bracket, Lattice, the index paper, Everything Is
 Relative, the twenty-six constants paper, the positive-geometry index paper) and elements (Fe, Cu, U III), and pin some of their text, as `--selftest` pins figures: a

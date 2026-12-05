@@ -505,7 +505,7 @@ for (const vp of [DESK, PHONE]) scenario('pages', `the papers as plain pages, sc
     const a = document.querySelector('article.paper'), size = async (u) => fetch(u).then(async (x) => [x.status, (await x.arrayBuffer()).byteLength]);
     const box = a.getBoundingClientRect();
     return { url: location.href, canonical: (document.querySelector('link[rel=canonical]') || {}).href, h1: a.querySelector('h1').textContent, text: a.textContent.replace(/\s+/g, ' ').trim(),
-      title: m('citation_title'), author: m('citation_author'), date: m('citation_publication_date'), pdfUrl: m('citation_pdf_url'), desc: m('description').map((x) => x.length),
+      title: m('citation_title'), author: m('citation_author'), date: m('citation_publication_date'), online: m('citation_online_date'), pdfUrl: m('citation_pdf_url'), desc: m('description').map((x) => x.length),
       pdf: m('citation_pdf_url').length ? await size(m('citation_pdf_url')[0]) : null, figs: await Promise.all([...a.querySelectorAll('img')].map((i) => size(i.src))),
       ld: [...document.querySelectorAll('script[type="application/ld+json"]')].map((x) => { const j = JSON.parse(x.textContent); return [j['@type'], j.name, j.datePublished, j.author && j.author.name]; }),
       scripts: document.querySelectorAll('script:not([type="application/ld+json"])').length,
@@ -515,8 +515,8 @@ for (const vp of [DESK, PHONE]) scenario('pages', `the papers as plain pages, sc
   const here = B + PAPER_DIR + 'pirm/';
   ok('a paper opens from the list at an address of its own, which it names as canonical', r.url === here + 'index.html' && r.canonical === r.url, { url: r.url, canonical: r.canonical });
   ok('its head carries what a scholarly index reads: the title, the author, the date its byline prints, a description, and its PDF in the page\'s own directory',
-    JSON.stringify(r.title) === JSON.stringify([held.title]) && JSON.stringify(r.author) === '["Matthew Lach"]' && JSON.stringify(r.date) === '["2026/12/4"]' && r.desc.length === 1 && r.desc[0] > 40 && r.desc[0] <= 301
-    && r.pdfUrl.length === 1 && r.pdfUrl[0] === B + 'data/' + held.pdf[0] && r.pdfUrl[0].startsWith(here) && !r.pdfUrl[0].slice(here.length).includes('/'), { title: r.title, author: r.author, date: r.date, desc: r.desc, pdfUrl: r.pdfUrl });
+    JSON.stringify(r.title) === JSON.stringify([held.title]) && JSON.stringify(r.author) === '["Matthew Lach"]' && JSON.stringify(r.date) === '["2026/12/4"]' && r.online.length === 0 && r.desc.length === 1 && r.desc[0] > 40 && r.desc[0] <= 301
+    && r.pdfUrl.length === 1 && r.pdfUrl[0] === B + 'data/' + held.pdf[0] && r.pdfUrl[0].startsWith(here) && !r.pdfUrl[0].slice(here.length).includes('/'), { title: r.title, author: r.author, date: r.date, online: r.online, desc: r.desc, pdfUrl: r.pdfUrl });
   ok('that PDF is served whole from beside the page', r.pdf && r.pdf[0] === 200 && r.pdf[1] === held.pdf[1], { pdf: r.pdf, want: held.pdf[1] });
   ok('the text is the explorer\'s text, word for word, under the same title', r.h1 === held.title && r.text === held.text, { h1: r.h1, chars: [r.text.length, held.text.length] });
   ok('its three figures are served whole from beside the page, each at the size the paper records', r.figs.length === 3 && r.figs.every((f, k) => f[0] === 200 && f[1] === held.figs[k]), { figs: r.figs, want: held.figs });
@@ -525,14 +525,18 @@ for (const vp of [DESK, PHONE]) scenario('pages', `the papers as plain pages, sc
   ok('it leads back by plain links: to the list, to its PDF, and to itself in the explorer',
     JSON.stringify(r.nav) === JSON.stringify([['All papers', '../index.html'], ['PDF', held.pdf[0].split('/').pop()], ['Open in the explorer', '../../../index.html#paper=pirm']]), r.nav);
   ok('no horizontal scroll: the text stands inside the window, and a table wider than it scrolls in its own frame', !r.hscroll && r.left >= 0 && r.right <= r.vw && r.tables === 7 && (vp.width > 720 || r.wide > 0), { hscroll: r.hscroll, left: r.left, right: r.right, vw: r.vw, tables: r.tables, wide: r.wide });
-  // the two that carry no PDF tag, each for its own reason, and the one of them that prints no date
+  // the two that carry no PDF tag, each for its own reason; neither prints a date, and each carries the day it first went onto the site
   const head = () => p.evaluate(() => { const m = (n) => [...document.querySelectorAll(`meta[name="${n}"]`)].map((x) => x.content);
-    return { title: m('citation_title').length, author: m('citation_author'), date: m('citation_publication_date'), pdfUrl: m('citation_pdf_url'), h1: !!document.querySelector('article.paper h1'),
+    return { title: m('citation_title').length, author: m('citation_author'), date: m('citation_publication_date'), online: m('citation_online_date'), pdfUrl: m('citation_pdf_url'), h1: !!document.querySelector('article.paper h1'),
+      printed: /\b\d{1,2} (January|February|March|April|May|June|July|August|September|October|November|December) \d{4}\b/.test(document.querySelector('article.paper').textContent.slice(0, 600)),
       pdfs: [...document.querySelectorAll('a[href]')].filter((x) => /\.pdf$/i.test(x.getAttribute('href'))).length, foot: document.querySelector('.plain-foot').textContent }; });
   await p.goto(B + PAPER_DIR + 'lowdin/index.html'); await W(p, 400); const u = await head();
-  ok('a paper that prints no date is given none, and one with no PDF names none', u.h1 && u.title === 1 && u.author[0] === 'Matthew Lach' && u.date.length === 0 && u.pdfUrl.length === 0 && u.pdfs === 0, u);
+  ok('a paper that prints no date carries the day it first went onto the site, as its date and as the date it went online, and its footer says that is what the date is; with no PDF it names none',
+    u.h1 && u.title === 1 && u.author[0] === 'Matthew Lach' && !u.printed && JSON.stringify(u.date) === '["2026/9/19"]' && JSON.stringify(u.online) === '["2026/9/19"]'
+    && /The paper prints no date\. The date this page gives for it, 19 September 2026, is the day it first went onto this site/.test(u.foot) && u.pdfUrl.length === 0 && u.pdfs === 0, u);
   await p.goto(B + PAPER_DIR + 'indexes/index.html'); await W(p, 400); const w = await head();
-  ok('the paper whose PDF is withheld says so, with what was masked at build, and offers no PDF', w.h1 && w.title === 1 && w.pdfUrl.length === 0 && w.pdfs === 0 && /PDF withheld/.test(w.foot) && /Masked at build/.test(w.foot), w);
+  ok('the paper whose PDF is withheld says so, with what was masked at build, and offers no PDF; its date is the day it went onto the site, a day after', w.h1 && w.title === 1 && w.pdfUrl.length === 0 && w.pdfs === 0 && /PDF withheld/.test(w.foot) && /Masked at build/.test(w.foot)
+    && JSON.stringify(w.date) === '["2026/9/20"]' && JSON.stringify(w.online) === '["2026/9/20"]', w);
 });
 scenario('pages', 'the sitemap, and the way between the explorer and the plain pages', async ({ open, ok, W }) => {
   const p = await open(DESK); await p.goto(B + '#paper=pirm'); await W(p, 3000);
@@ -540,11 +544,14 @@ scenario('pages', 'the sitemap, and the way between the explorer and the plain p
     const locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]), want = [base, base + 'data/papers/index.html'];
     for (const x of window.__mi.papers.filter((y) => y.held)) { want.push(base + 'data/' + x.page); if (x.pdf) want.push(base + 'data/' + x.pdf.file); }
     const plain = [...document.querySelectorAll('.paper-toc a')].find((x) => x.textContent === 'plain page'), pages = document.querySelector('#dlg-papers .dlg-pages');
-    return { locs: locs.length, same: JSON.stringify(locs) === JSON.stringify(want), xml: xml.startsWith('<?xml'), status: await Promise.all(locs.map((u) => fetch(u).then((r) => r.status))),
+    const own = await fetch('google0ea082f8acaf644f.html').then(async (r) => [r.status, await r.text()]);
+    return { own, locs: locs.length, same: JSON.stringify(locs) === JSON.stringify(want), xml: xml.startsWith('<?xml'), status: await Promise.all(locs.map((u) => fetch(u).then((r) => r.status))),
       robots: (/^Sitemap: (.+)$/m.exec(robots) || [])[1], plain: plain && plain.href, pages: pages && pages.href, pdf: [...document.querySelectorAll('.paper-toc a')].filter((x) => x.textContent === 'PDF').length,
       canonical: (document.querySelector('link[rel=canonical]') || {}).href }; }, B);
   ok('the sitemap names the explorer, the list, every paper\'s page and every PDF, in that order and nothing else, and each address is served',
     s.xml && s.same && s.locs === 33 && s.status.every((x) => x === 200), { xml: s.xml, same: s.same, locs: s.locs, bad: s.status.filter((x) => x !== 200) });
+  // Search Console reads this file at the site's root for as long as the site stays verified: removing it un-verifies the site
+  ok('the ownership file Google gave the author is served at the site\'s root, as given', s.own[0] === 200 && s.own[1] === 'google-site-verification: google0ea082f8acaf644f.html', s.own);
   ok('the robots file names the sitemap at its address, and the explorer names its own address as canonical', s.robots === B + 'sitemap.xml' && s.canonical === B, { robots: s.robots, canonical: s.canonical });
   ok('a paper in the explorer links to its plain page, the dialog to the list, and the PDF link stands as it did', s.plain === B + 'data/papers/pirm/index.html' && s.pages === B + 'data/papers/index.html' && s.pdf === 1, { plain: s.plain, pages: s.pages, pdf: s.pdf });
   await Promise.all([p.waitForNavigation(), p.click('.paper-toc a:text-is("plain page")')]); await W(p, 800);

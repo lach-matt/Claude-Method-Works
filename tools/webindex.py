@@ -1700,7 +1700,8 @@ def _paper_byline(text):
 # with the bibliographic tags a scholarly index reads; a list page links them all, and a sitemap
 # names every page and PDF. A page is a second serialisation of the record data/papers.js carries:
 # nothing is rendered again, nothing is added to a paper's text, and a paper's date is the one its
-# own byline prints or is not given at all.
+# own byline prints -- or, for the three that print none, the day the paper first went onto the
+# site, by the author's decision and named as that (FIRST_ON_SITE).
 SITE_AUTHOR_NAME = "Matthew Lach"    # the name every paper's title block prints; asserted per paper in the selftest
 PAGES_DIR = "papers"                 # under data/
 PAGE_NAME = "index.html"
@@ -1713,6 +1714,29 @@ _MONTHS = ("January", "February", "March", "April", "May", "June", "July", "Augu
 _DATE_RX = re.compile(r"\b(\d{1,2}) (%s) (\d{4})\b" % "|".join(_MONTHS))
 DESCRIPTION_CHARS = 300
 _PARA_RX = re.compile(r"<p(?: [^>]*)?>(.*?)</p>", re.S)
+# Three papers print no date in their byline, and a scholarly index asks for one. The author's decision of
+# 2026-12-05: the page of each carries the day the paper first went onto the site -- the date of the first
+# commit that put it in data/papers.js, which first_on_site() reads back out of the repository's history and
+# the selftest holds this table against. It is stated in the page's tags and footer and in the list, as what
+# it is, and never in the paper's text. A date the paper's own byline prints always comes first.
+FIRST_ON_SITE = {"lowdin": (2026, 9, 19), "three-body": (2026, 9, 19), "indexes": (2026, 9, 20)}
+
+
+def first_on_site(slug):
+    """The date of the first commit that put a paper in data/papers.js, as (y, m, d); None where git cannot
+    say, and the string 'shallow' where the clone's history does not reach back far enough to be asked."""
+    try:
+        if subprocess.run(["git", "rev-parse", "--is-shallow-repository"], cwd=REPO, capture_output=True, text=True, check=True).stdout.strip() == "true":
+            return "shallow"
+        out = subprocess.run(["git", "log", "--reverse", "--date=short", "--format=%ad", "-S", '"slug": "%s"' % slug, "--", "public/data/" + PAPERS_JS],
+                             cwd=REPO, capture_output=True, text=True, check=True).stdout.split()
+    except Exception:  # noqa: BLE001 -- the history is asked, not required
+        return None
+    return tuple(int(x) for x in out[0].split("-")) if out else None
+
+
+def _day(d):
+    return "%d %s %d" % (d[2], _MONTHS[d[1] - 1], d[0])
 
 
 def _text_of(fragment):
@@ -1736,7 +1760,9 @@ def _clip(t, n=DESCRIPTION_CHARS):
 def paper_page_meta(p):
     """What a paper's page says of it in its head, each read from the paper's own render. The date is the
     one its byline prints -- the paragraph of its title block that names the author -- and None where it
-    prints none: a date is never supplied for a paper. The description is its standfirst (the paragraph of
+    prints none: a date is never supplied for a paper's text. `site_date` is the day the paper first went onto
+    the site, given only for a paper that prints no date and only where the author has decided the page
+    carries it (FIRST_ON_SITE). The description is its standfirst (the paragraph of
     the title block set bold from end to end), else the first paragraph under its Abstract heading, else
     the paragraph that opens "Abstract."; cut to DESCRIPTION_CHARS at a word, with the cut marked."""
     html = p.get("html") or ""
@@ -1767,7 +1793,8 @@ def paper_page_meta(p):
             if re.match(r"Abstract\.?\s", t):
                 desc = re.sub(r"\AAbstract\.?\s+", "", t)
                 break
-    return {"date": date, "names_author": names_author, "description": _clip(desc) if desc else None}
+    return {"date": date, "names_author": names_author, "description": _clip(desc) if desc else None,
+            "site_date": None if date else FIRST_ON_SITE.get(p.get("slug"))}
 
 
 def _page_url(rel):
@@ -1803,9 +1830,12 @@ def paper_page(p):
     ld = {"@context": "https://schema.org", "@type": "ScholarlyArticle", "name": p["title"], "headline": p["title"],
           "author": {"@type": "Person", "name": SITE_AUTHOR_NAME}, "inLanguage": "en", "url": url,
           "isPartOf": {"@type": "WebSite", "name": SITE_TITLE, "url": SITE_URL}}
-    if meta["date"]:
-        tags.append('<meta name="citation_publication_date" content="%d/%d/%d">' % meta["date"])
-        ld["datePublished"] = "%04d-%02d-%02d" % meta["date"]
+    dated = meta["date"] or meta["site_date"]
+    if dated:
+        tags.append('<meta name="citation_publication_date" content="%d/%d/%d">' % dated)
+        ld["datePublished"] = "%04d-%02d-%02d" % dated
+    if meta["site_date"]:      # the same day under the name a scholarly index gives the date a paper went online
+        tags.append('<meta name="citation_online_date" content="%d/%d/%d">' % meta["site_date"])
     if pdf:
         tags.append('<meta name="citation_pdf_url" content="%s">' % _attr(_page_url("data/" + pdf["file"])))
         ld["encoding"] = {"@type": "MediaObject", "encodingFormat": "application/pdf", "contentUrl": _page_url("data/" + pdf["file"])}
@@ -1821,6 +1851,9 @@ def paper_page(p):
         nav.append('<a href="%s">PDF</a>' % _attr(pdf_name))
     nav.append('<a href="%sindex.html#paper=%s">Open in the explorer</a>' % (up, slug))
     foot = []
+    if meta["site_date"]:
+        foot.append("The paper prints no date. The date this page gives for it, %s, is the day it first went onto this site; "
+                    "it is stated here, in the page's own data, and not in the paper's text." % _day(meta["site_date"]))
     if pdf:
         foot.append('PDF: <a href="%s">%s</a>, %s bytes, md5 <span class="mono">%s</span>%s.'
                     % (_attr(pdf_name), html_escape(pdf_name), "{:,}".format(pdf["bytes"]), pdf["md5"],
@@ -1851,7 +1884,7 @@ def papers_list_page(papers):
     items = []
     for p in held:
         m = paper_page_meta(p)
-        by = SITE_AUTHOR_NAME + (" · %d %s %d" % (m["date"][2], _MONTHS[m["date"][1] - 1], m["date"][0]) if m["date"] else "")
+        by = SITE_AUTHOR_NAME + (" · " + _day(m["date"]) if m["date"] else " · on this site from " + _day(m["site_date"]) if m["site_date"] else "")
         here = p["page"][len(PAGES_DIR) + 1:]
         links = ['<a href="%s">Read</a>' % _attr(here)]
         if p.get("pdf"):
@@ -5267,12 +5300,24 @@ def selftest(warp_root=WARP_ROOT):
               (17, ["%s/%s" % (q["slug"], PAGE_NAME) for q in held_papers], sorted((rel, hashlib.md5(b).hexdigest()) for rel, b in pages.items())))
         check("pages: a page's citation title is its paper's title, and its one author the name the paper's own title block prints",
               [q["slug"] for q in held_papers if not (tag(q["slug"], "citation_title") == [_attr(q["title"])] and tag(q["slug"], "citation_author") == [SITE_AUTHOR_NAME] and pmeta[q["slug"]]["names_author"])], [])
-        check("pages: the date is the one the paper's byline prints, written as a scholarly index reads it; the three papers that print none are given none",
+        check("pages: the date is the one the paper's byline prints, written as a scholarly index reads it; the three papers that print none carry the day each first went onto the site",
               {q["slug"]: (tag(q["slug"], "citation_publication_date") or [None])[0] for q in held_papers},
-              {"lowdin": None, "three-body": None, "languages": "2026/9/12", "indexes": None, "closure-law": "2026/9/24", "lattice": "2026/9/24",
+              {"lowdin": "2026/9/19", "three-body": "2026/9/19", "languages": "2026/9/12", "indexes": "2026/9/20", "closure-law": "2026/9/24", "lattice": "2026/9/24",
                "bracket": "2026/9/24", "polarisation-ratio": "2026/9/24", "tower": "2026/9/24", "order-recovery": "2026/9/24",
                "parent-term-wall": "2026/9/24", "chemical-index": "2026/9/24", "occupation-law": "2026/9/24", "closure-beyond": "2026/9/24",
                "everything-is-relative": "2026/10/16", "constants": "2026/12/4", "pirm": "2026/12/4"})
+        check("pages: exactly those three say so: each prints no date of its own, carries the same day as the date it went online, and states in its footer and in the list what that date is; no other page does",
+              (sorted(q["slug"] for q in held_papers if tag(q["slug"], "citation_online_date")), [s for s in FIRST_ON_SITE if pmeta[s]["date"]],
+               [s for s in FIRST_ON_SITE if not (tag(s, "citation_online_date") == tag(s, "citation_publication_date") == ["%d/%d/%d" % FIRST_ON_SITE[s]]
+                                                 and "The paper prints no date. The date this page gives for it, %s, is the day it first went onto this site" % _day(FIRST_ON_SITE[s]) in ppage[s])],
+               sorted(q["slug"] for q in held_papers if "The paper prints no date" in ppage[q["slug"]]),
+               txt[PAGES_LIST].count("on this site from "), txt[PAGES_LIST].count(html_escape(SITE_AUTHOR_NAME + " · on this site from " + _day(FIRST_ON_SITE["indexes"])))),
+              (sorted(FIRST_ON_SITE), [], [], sorted(FIRST_ON_SITE), 3, 1))
+        measured = {s: first_on_site(s) for s in FIRST_ON_SITE}
+        check("pages: that day is the date of the first commit that put the paper in data/papers.js, asked of the repository's history (a shallow clone cannot be asked, and says so)",
+              {s: (FIRST_ON_SITE[s] if d == "shallow" else d) for s, d in measured.items()}, FIRST_ON_SITE)
+        if "shallow" in measured.values():
+            print("    (this clone is shallow: the three dates were not measured here)")
         check("pages: a PDF is named only where the paper carries one, by its absolute address in the page's own directory, and the file there has the recorded md5",
               ([q["slug"] for q in held_papers if tag(q["slug"], "citation_pdf_url") != ([SITE_URL + "data/" + q["pdf"]["file"]] if q.get("pdf") else [])],
                [q["slug"] for q in held_papers if q.get("pdf") and (os.path.dirname(q["pdf"]["file"]) != os.path.dirname(q["page"]) or _md5(os.path.join(OUT, q["pdf"]["file"])) != q["pdf"]["md5"])],
@@ -5280,7 +5325,7 @@ def selftest(warp_root=WARP_ROOT):
         check("pages: no page runs a script: the one script element of each is its JSON-LD, which parses and gives the paper's title, its author, its own address, and a date exactly where the page has one",
               ([rel for rel, t in txt.items() if t.count("<script") != (1 if rel.endswith(".html") else 0)],
                [q["slug"] for q in held_papers if not (lambda d: d["name"] == q["title"] and d["author"]["name"] == SITE_AUTHOR_NAME and d["url"] == SITE_URL + "data/" + q["page"]
-                                                       and ("datePublished" in d) == bool(pmeta[q["slug"]]["date"]))(ld_of(ppage[q["slug"]]))]), ([], []))
+                                                       and d.get("datePublished") == (lambda t: "%04d-%02d-%02d" % t if t else None)(pmeta[q["slug"]]["date"] or pmeta[q["slug"]]["site_date"]))(ld_of(ppage[q["slug"]]))]), ([], []))
         check("pages: each page names its own address as canonical, has a description of at most %d characters and a cut one is marked, and addresses every figure beside itself, where the file is" % DESCRIPTION_CHARS,
               ([q["slug"] for q in held_papers if '<link rel="canonical" href="%sdata/%s">' % (SITE_URL, q["page"]) not in ppage[q["slug"]]],
                [q["slug"] for q in held_papers if not (pmeta[q["slug"]]["description"] and len(pmeta[q["slug"]]["description"]) <= DESCRIPTION_CHARS + 1)],
@@ -5302,10 +5347,13 @@ def selftest(warp_root=WARP_ROOT):
               [rel for rel, b in pages.items() if not (_page_dest(rel, OUT) and os.path.isfile(_page_dest(rel, OUT)) and open(_page_dest(rel, OUT), "rb").read() == b)], [])
         check("pages: the explorer's own page links the list in its markup, where a crawler that runs no script finds it, names its own address as canonical, and asks for the fonts the plain pages ask for",
               ('href="%s"' % PAGES_LIST in home, '<link rel="canonical" href="%s">' % SITE_URL in home, SITE_FONTS in home), (True, True, True))
-        check("pages: a paper that prints no date gets none whatever else its text dates, and a description is cut at a word and marked",
+        check("pages: a paper that prints no date and is not in the table gets none whatever else its text dates, and a description is cut at a word and marked",
               (paper_page_meta({"html": "<h1>T</h1>\n<p><b>%s</b> — Independent</p>\n<hr>\n<p>Received 3 March 2021.</p>" % SITE_AUTHOR_NAME})["date"],
                paper_page_meta({"html": "<h1>T</h1>\n<p><b>%s</b></p>\n<p>%s · 3 March 2021</p>\n<hr>" % ("word " * 80, SITE_AUTHOR_NAME)})),
-              (None, {"date": (2021, 3, 3), "names_author": True, "description": ("word " * 60).strip()[:299] + "…"}))
+              (None, {"date": (2021, 3, 3), "names_author": True, "description": ("word " * 60).strip()[:299] + "…", "site_date": None}))
+        check("pages: a date the byline prints comes before the table: a paper named in it that prints one carries the printed date and no other",
+              (lambda m: (m["date"], m["site_date"]))(paper_page_meta({"slug": "lowdin", "html": "<h1>T</h1>\n<p><b>%s</b> · 3 March 2021</p>\n<hr>" % SITE_AUTHOR_NAME})),
+              ((2021, 3, 3), None))
     check("papers: the inline tags a paper writes as HTML are set as markup where they are bare and balanced, a code span and anything else in angle brackets stay text, and an abstract's wrapper is not printed",
           [md_to_html(t, {"img": lambda a, b: ""})[0] for t in ("z<sup>q</sup> and <X>", "`a<sup>b</sup>` and <b>open", "<div class='abstract'><b>Abstract.</b> A < B.</div>")],
           ["<p>z<sup>q</sup> and &lt;X&gt;</p>", "<p><code>a&lt;sup&gt;b&lt;/sup&gt;</code> and &lt;b&gt;open</p>", '<p class="abstract"><b>Abstract.</b> A &lt; B.</p>'])
