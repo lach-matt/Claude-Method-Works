@@ -132,7 +132,16 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 548 (the asymmetric settling added to the register).** You asked whether the nonlinear
+**Where it stands, at item 549 (noted, not carried).** You report the work continuing in the session "Five-dimensional
+Vaidya black holes reader edition", not yet finished. Noted from main (d3062af0): the reader's edition, final build
+2026-11-20, every chapter confirmed by a second reading, 1,948 pages. It states the settling outside the hole in the
+class and, for perturbations without symmetry small in Hintz's class, to slowly rotating Myers-Perry holes, with Hintz's
+proof carried into five dimensions in full -- SETTLEs's and SETTLEa's theorized step -- and, at 10 l5, the double-null
+problem solved where the solution is the seed and on a strip beyond it. No row moves until you say the work is finished;
+then the response to Huneau and Luk and the two papers you named, both already in the repository
+(research/warp-drive/paper/constants26/ and pirm/). Rulings item 549.
+
+**Where it stood at item 548 (the asymmetric settling added to the register).** You asked whether the nonlinear
 settling must hold in the class or also outside it, and whether having both is preferred (547); the board answered
 that the theorem needs the class and that the asymmetric case strengthens it, and you approved adding it (548). One
 row, SETTLEa, after SETTLE (`lemmas/settle_asym.py`, A0-A3, in T1; `lemmas/SETTLE-PROOF.md` section 6). SETTLEs and
@@ -2396,6 +2405,10 @@ state was rebuilt first.
     (source_spec U3) the least seed never delivers; copper needs 116 l5^2 at 2 pi l5, 324 at 10 l5, 1477 at 20 l5
     (`seed_types.py` T5, 13/13).
   - M's, standing: the computed sequence's status; who holds E5(N) in the bulk (E6).
+- **Item 549** (M: the work continuing in the session "Five-dimensional Vaidya black holes reader edition", not
+  finished; note what is accomplished; then the response to Huneau and Luk and two papers). Noted in the rulings, not
+  carried: the reader's edition's final build of 2026-11-20 and its statements on the settling (in the class and without
+  symmetry) and at 10 l5. No row moves.
 - **Item 548** (M: "Yes, add the asymmetric settling row to the register", on 547's question: "Do we need the
   nonlinear settlings to be symmetric or asymmetric in class? And would having both be helpful and preferred?").
   SETTLEa added after SETTLE (`lemmas/settle_asym.py`, A0-A3, in T1; SETTLE-PROOF section 6): outside the class the
