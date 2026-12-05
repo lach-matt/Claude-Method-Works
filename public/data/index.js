@@ -2,8 +2,8 @@ window.__mi = window.__mi || {}; window.__mi.index = {
  "meta": {
   "title": "The Master Index",
   "subtitle": "Every element on every axis of every index, each value carrying the status the data gives it",
-  "built": "2026-12-05T00:26:11+00:00",
-  "commit": "60fbe798cd2b",
+  "built": "2026-12-05T02:11:18+00:00",
+  "commit": "60c8ce386bb2",
   "generator": "tools/webindex.py over tools/populate.py",
   "names_note": "Element names are IUPAC labels for search only; they are not a figure of the index, which carries symbols.",
   "url": "https://lach-matt.github.io/Claude-Method-Works/",
@@ -12,9 +12,9 @@ window.__mi = window.__mi || {}; window.__mi.index = {
    "title": "The Master Index",
    "year": 2026,
    "url": "https://lach-matt.github.io/Claude-Method-Works/",
-   "commit": "60fbe798cd2b",
-   "text": "Lach, M. (2026). The Master Index, edition 60fbe798cd2b. https://lach-matt.github.io/Claude-Method-Works/",
-   "bibtex": "@misc{lach2026_method_index,\n  author = {Lach, M.},\n  title = {The Master Index},\n  year = {2026},\n  howpublished = {\\url{https://lach-matt.github.io/Claude-Method-Works/}},\n  note = {edition 60fbe798cd2b}\n}"
+   "commit": "60c8ce386bb2",
+   "text": "Lach, M. (2026). The Master Index, edition 60c8ce386bb2. https://lach-matt.github.io/Claude-Method-Works/",
+   "bibtex": "@misc{lach2026_method_index,\n  author = {Lach, M.},\n  title = {The Master Index},\n  year = {2026},\n  howpublished = {\\url{https://lach-matt.github.io/Claude-Method-Works/}},\n  note = {edition 60c8ce386bb2}\n}"
   },
   "history": [
    {
@@ -499,14 +499,135 @@ window.__mi = window.__mi || {}; window.__mi.index = {
     "files": 3,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/dfad569d6df59eeb3f1560f91f97a8b92c73adfc",
     "note": null
+   },
+   {
+    "date": "2026-12-05",
+    "commit": "0ea4f78b",
+    "files": 4,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/0ea4f78ba825114459d4a002d345125d3b4abb97",
+    "note": null
+   },
+   {
+    "date": "2026-12-05",
+    "commit": "60c8ce38",
+    "files": 26,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/60c8ce386bb2236aeff6a0c6c01d6b4a021ee164",
+    "note": null
    }
   ]
  },
  "papers": {
   "file": "data/papers.js",
-  "bytes": 1568149,
-  "md5": "b466c01ddac1ca338e9210a90dd6735e",
+  "bytes": 1568307,
+  "md5": "7069fcfe1f30370e91c95100436d706a",
   "protocol": "data/papers.js sets window.__mi.papers, loaded on demand",
+  "pages": {
+   "list": "data/papers/index.html",
+   "sitemap": "sitemap.xml",
+   "count": 17,
+   "files": [
+    {
+     "file": "data/papers/index.html",
+     "bytes": 11469,
+     "md5": "e2f36e0b26ee1fcf83db83b10d70e4c0"
+    },
+    {
+     "file": "data/papers/lowdin/index.html",
+     "bytes": 45443,
+     "md5": "7322f632a1a5ebcfc02988923f20ec4a"
+    },
+    {
+     "file": "data/papers/three-body/index.html",
+     "bytes": 28796,
+     "md5": "65844c8b69be9fe35b5b584c926a71cb"
+    },
+    {
+     "file": "data/papers/languages/index.html",
+     "bytes": 89843,
+     "md5": "6367ce2bcfaea3915df06a58d3173247"
+    },
+    {
+     "file": "data/papers/indexes/index.html",
+     "bytes": 95156,
+     "md5": "78c8f4bc580d0128725b29ae4b6d6f60"
+    },
+    {
+     "file": "data/papers/closure-law/index.html",
+     "bytes": 96682,
+     "md5": "d7d8b68a7bde8bf49a2364ce6dcd6764"
+    },
+    {
+     "file": "data/papers/lattice/index.html",
+     "bytes": 110297,
+     "md5": "6fb21fead3c10125964f2b575ce15335"
+    },
+    {
+     "file": "data/papers/bracket/index.html",
+     "bytes": 79149,
+     "md5": "d10fc2a8092d016bce312c8d3bb062dc"
+    },
+    {
+     "file": "data/papers/polarisation-ratio/index.html",
+     "bytes": 74790,
+     "md5": "898469b75547c89fe215ba405d16bd82"
+    },
+    {
+     "file": "data/papers/tower/index.html",
+     "bytes": 120420,
+     "md5": "41c2d264c402f18a529314fa3ebc8ecb"
+    },
+    {
+     "file": "data/papers/order-recovery/index.html",
+     "bytes": 114516,
+     "md5": "ac91f5acb2033b89e7b705fb976884f5"
+    },
+    {
+     "file": "data/papers/parent-term-wall/index.html",
+     "bytes": 89015,
+     "md5": "4348d5cd5c412ad52de34d789d91031f"
+    },
+    {
+     "file": "data/papers/chemical-index/index.html",
+     "bytes": 110004,
+     "md5": "b4ff9d933756049f3234d22e1076a554"
+    },
+    {
+     "file": "data/papers/occupation-law/index.html",
+     "bytes": 88978,
+     "md5": "27babd9acc509bd0009c543cd7ec790c"
+    },
+    {
+     "file": "data/papers/closure-beyond/index.html",
+     "bytes": 97650,
+     "md5": "1d5219137996739527b99b9488e2d658"
+    },
+    {
+     "file": "data/papers/everything-is-relative/index.html",
+     "bytes": 62809,
+     "md5": "fd87e2b77a9f2e813b964a138161eee8"
+    },
+    {
+     "file": "data/papers/constants/index.html",
+     "bytes": 148463,
+     "md5": "35e7473d2181a22265eacf7a80dec906"
+    },
+    {
+     "file": "data/papers/pirm/index.html",
+     "bytes": 92947,
+     "md5": "b149e6ca5299fa586c4e6997f24713a9"
+    },
+    {
+     "file": "sitemap.xml",
+     "bytes": 3695,
+     "md5": "46f760de8678b9bd7a42702d26d6e58a"
+    },
+    {
+     "file": "robots.txt",
+     "bytes": 337,
+     "md5": "707604a1a662205aecb57b747432b265"
+    }
+   ]
+  },
   "papers": [
    {
     "slug": "lowdin",
@@ -514,6 +635,7 @@ window.__mi = window.__mi || {}; window.__mi.index = {
     "subtitle": "Deriving the Structure of the Periodic Table from the Many-Electron Schrödinger Equation",
     "author": "Lach, M.",
     "held": true,
+    "page": "papers/lowdin/index.html",
     "bytes": 38743,
     "md5": "9b327fcfa7cdb077b3c3d74b1d0b64c3",
     "md5_recorded": "9b327fcfa7cdb077b3c3d74b1d0b64c3",
@@ -535,6 +657,7 @@ window.__mi = window.__mi || {}; window.__mi.index = {
     "subtitle": "A Closed Index of Families",
     "author": "Lach, M.",
     "held": true,
+    "page": "papers/three-body/index.html",
     "bytes": 23022,
     "md5": "f2adca041b5d95d941b40a6e7dfae64c",
     "md5_recorded": "f2adca041b5d95d941b40a6e7dfae64c",
@@ -556,6 +679,7 @@ window.__mi = window.__mi || {}; window.__mi.index = {
     "subtitle": "Matthew Lach · Independent Researcher · 12 September 2026",
     "author": "Lach, M.",
     "held": true,
+    "page": "papers/languages/index.html",
     "bytes": 67223,
     "md5": "0907ff3d5aa8fb1a4bb4b199a341271c",
     "md5_recorded": null,
@@ -585,6 +709,7 @@ window.__mi = window.__mi || {}; window.__mi.index = {
     "subtitle": null,
     "author": "Lach, M.",
     "held": true,
+    "page": "papers/indexes/index.html",
     "bytes": 76627,
     "md5": "d1961364f10d665f843bf219db1c4915",
     "md5_recorded": null,
@@ -626,6 +751,7 @@ window.__mi = window.__mi || {}; window.__mi.index = {
     "subtitle": "Matthew Lach · Independent Researcher · 24 September 2026",
     "author": "Lach, M.",
     "held": true,
+    "page": "papers/closure-law/index.html",
     "bytes": 84129,
     "md5": "ee64bebad45ae6f593575940957f0794",
     "md5_recorded": null,
@@ -660,6 +786,7 @@ window.__mi = window.__mi || {}; window.__mi.index = {
     "subtitle": "Matthew Lach · Independent Researcher · 24 September 2026",
     "author": "Lach, M.",
     "held": true,
+    "page": "papers/lattice/index.html",
     "bytes": 96099,
     "md5": "373d519616aac14cf3c2ee288255b6d2",
     "md5_recorded": null,
@@ -694,6 +821,7 @@ window.__mi = window.__mi || {}; window.__mi.index = {
     "subtitle": "Matthew Lach · Independent Researcher · 24 September 2026",
     "author": "Lach, M.",
     "held": true,
+    "page": "papers/bracket/index.html",
     "bytes": 68429,
     "md5": "926975e66269639e584887eb7776e7b2",
     "md5_recorded": null,
@@ -728,6 +856,7 @@ window.__mi = window.__mi || {}; window.__mi.index = {
     "subtitle": "Matthew Lach · Independent Researcher · 24 September 2026",
     "author": "Lach, M.",
     "held": true,
+    "page": "papers/polarisation-ratio/index.html",
     "bytes": 61730,
     "md5": "877df5a2ee365480bbba85202441b299",
     "md5_recorded": null,
@@ -762,6 +891,7 @@ window.__mi = window.__mi || {}; window.__mi.index = {
     "subtitle": "Matthew Lach · Independent Researcher · 24 September 2026",
     "author": "Lach, M.",
     "held": true,
+    "page": "papers/tower/index.html",
     "bytes": 106462,
     "md5": "ed3c42e6f6bcbf5d8a060ddd212ed365",
     "md5_recorded": null,
@@ -796,6 +926,7 @@ window.__mi = window.__mi || {}; window.__mi.index = {
     "subtitle": "Matthew Lach · Independent Researcher · 24 September 2026",
     "author": "Lach, M.",
     "held": true,
+    "page": "papers/order-recovery/index.html",
     "bytes": 99827,
     "md5": "2068827c6de027a76a57325e6bb13e3a",
     "md5_recorded": null,
@@ -830,6 +961,7 @@ window.__mi = window.__mi || {}; window.__mi.index = {
     "subtitle": "Matthew Lach · Independent Researcher · 24 September 2026",
     "author": "Lach, M.",
     "held": true,
+    "page": "papers/parent-term-wall/index.html",
     "bytes": 77182,
     "md5": "71017d79798b043dcc4f48af8031e746",
     "md5_recorded": null,
@@ -864,6 +996,7 @@ window.__mi = window.__mi || {}; window.__mi.index = {
     "subtitle": "Matthew Lach · Independent Researcher · 24 September 2026",
     "author": "Lach, M.",
     "held": true,
+    "page": "papers/chemical-index/index.html",
     "bytes": 91342,
     "md5": "3dd9eb7aacd41f0a75ec1b489e97da5d",
     "md5_recorded": null,
@@ -895,9 +1028,10 @@ window.__mi = window.__mi || {}; window.__mi.index = {
    {
     "slug": "occupation-law",
     "title": "An Occupation Law as a Lower Convex Hull",
-    "subtitle": "The rule that the entering electron takes the subshell of least ν = n − a·√r is the minimisation of the linear functional y − a·x over a finite point set {(√r, n)}; only a vertex of that set's lower convex hull can be chosen, the slopes that choose a given vertex are exactly the open interval between its two flanking hull-edge slopes, and along the 106 tabulated ground-configuration steps from lithium to hassium the tabulated entrant is such a vertex at every step, with no lower bound on its slope exactly when it carries no radial node.",
+    "subtitle": "Matthew Lach · Independent Researcher · 24 September 2026",
     "author": "Lach, M.",
     "held": true,
+    "page": "papers/occupation-law/index.html",
     "bytes": 76158,
     "md5": "6ae95254b4f4fec6433bdafaed75b1f0",
     "md5_recorded": null,
@@ -932,6 +1066,7 @@ window.__mi = window.__mi || {}; window.__mi.index = {
     "subtitle": "Matthew Lach · Independent Researcher · 24 September 2026",
     "author": "Lach, M.",
     "held": true,
+    "page": "papers/closure-beyond/index.html",
     "bytes": 83493,
     "md5": "34d185fab40f662a1cf2bfe400149774",
     "md5_recorded": null,
@@ -966,6 +1101,7 @@ window.__mi = window.__mi || {}; window.__mi.index = {
     "subtitle": "Matthew Lach · Independent Researcher · 16 October 2026",
     "author": "Lach, M.",
     "held": true,
+    "page": "papers/everything-is-relative/index.html",
     "bytes": 50757,
     "md5": "0e25e7ffb10e9201626b573eaa760fea",
     "md5_recorded": null,
@@ -1000,6 +1136,7 @@ window.__mi = window.__mi || {}; window.__mi.index = {
     "subtitle": "Matthew Lach · Independent Researcher · 4 December 2026",
     "author": "Lach, M.",
     "held": true,
+    "page": "papers/constants/index.html",
     "bytes": 126497,
     "md5": "5594bd0a5b5c3a488f91f5c043eeada2",
     "md5_recorded": null,
@@ -1034,6 +1171,7 @@ window.__mi = window.__mi || {}; window.__mi.index = {
     "subtitle": "Matthew Lach · Independent Researcher · 4 December 2026",
     "author": "Lach, M.",
     "held": true,
+    "page": "papers/pirm/index.html",
     "bytes": 78451,
     "md5": "ea03d96cd7edc51d85e35cfa75d50c04",
     "md5_recorded": null,
@@ -1075,8 +1213,8 @@ window.__mi = window.__mi || {}; window.__mi.index = {
   },
   {
    "file": "data/papers.js",
-   "bytes": 1568149,
-   "md5": "b466c01ddac1ca338e9210a90dd6735e",
+   "bytes": 1568307,
+   "md5": "7069fcfe1f30370e91c95100436d706a",
    "what": "the released papers, rendered"
   },
   {

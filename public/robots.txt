@@ -1,0 +1,6 @@
+# A crawler reads this file only at the root of a host. Under https://lach-matt.github.io/Claude-Method-Works/ it is not at one, and with
+# none there every page may be crawled; it takes effect when the site is served from a domain of its own.
+User-agent: *
+Allow: /
+
+Sitemap: https://lach-matt.github.io/Claude-Method-Works/sitemap.xml

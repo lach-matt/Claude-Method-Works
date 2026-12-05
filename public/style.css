@@ -552,7 +552,28 @@ dialog.dlg-wide { width: min(1080px, calc(100vw - 24px)); }
 .paper table.t th.wrap { white-space: normal; }
 .paper table.t td.wrap { min-width: 15ch; line-height: 1.45; }
 .paper hr { border: 0; border-top: 1px solid var(--line); margin: 18px 0; }
+/* a paper's abstract where its text sets one apart: the block the paper wraps it in, kept as a block */
+.paper p.abstract { margin: 14px 0 18px; padding: 10px 16px; border-left: 3px solid var(--line-strong); background: var(--surface-2, transparent); }
 .paper a { color: var(--accent); }
+/* the papers as plain pages (data/papers/<name>/index.html, written by the generator): the same article with
+   no explorer around it and no script, so that a search engine reads it and a reader can link to it */
+body.plain { font-size: 15px; }
+.plain-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px 18px; flex-wrap: wrap; padding: 12px 20px; border-bottom: 1px solid var(--line); background: var(--surface); }
+.plain-brand { font-family: var(--font-display); font-weight: 600; font-size: 17px; color: var(--ink); text-decoration: none; }
+.plain-head nav { display: flex; gap: 6px 16px; flex-wrap: wrap; font-size: 13px; }
+.plain-main { max-width: 78ch; margin: 0 auto; padding: 22px 20px 56px; }
+.plain-main > h1 { font-family: var(--font-display); font-size: 26px; font-weight: 600; margin: 0 0 8px; }
+.plain .paper { max-width: none; font-size: 16px; }
+.plain .paper img { cursor: default; }
+.plain-foot { margin-top: 32px; padding-top: 12px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12.5px; overflow-wrap: anywhere; }
+.plain-foot p { margin: 0 0 6px; }
+.plain-list { list-style: none; padding: 0; margin: 18px 0 0; display: grid; gap: 14px; }
+.plain-list li { border: 1px solid var(--line); border-radius: 6px; padding: 14px 16px; background: var(--surface-2, var(--surface)); }
+.plain-list h2 { font-family: var(--font-display); font-size: 17px; font-weight: 600; margin: 0 0 4px; line-height: 1.3; }
+.plain-list p { margin: 0 0 6px; }
+.plain-by { color: var(--muted); font-size: 12.5px; }
+.plain-list .plain-links { font-size: 13px; margin-bottom: 0; }
+.dlg-head .dlg-pages { margin-left: auto; margin-right: 14px; font-size: 12.5px; white-space: nowrap; }
 .fig-missing { color: var(--muted); font-style: italic; }
 .cite-box { border: 1px solid var(--line); border-left: 3px solid var(--accent); border-radius: 4px; padding: 8px 12px; margin: 8px 0 12px; font-size: 12.5px; word-break: break-word; background: var(--surface-2, transparent); }
 .data-fig { margin: 18px 0 26px; }

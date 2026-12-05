@@ -51,7 +51,7 @@ node tools/sitecheck.mjs --list                   # name the scenarios, run noth
 node tools/sitecheck.mjs --root /tmp/copy/public  # serve another directory (a built or a broken copy)
 ```
 
-About seven minutes for all scenarios. It needs Node and Playwright with Chromium, which this
+About eight minutes for all scenarios. It needs Node and Playwright with Chromium, which this
 environment carries (`/opt/node22/lib/node_modules/playwright`, `/opt/pw-browsers/chromium`);
 `PLAYWRIGHT_MODULE` and `CHROMIUM` point it elsewhere. Exit status: **0** every check passed and the
 page reported no error, **1** a check failed or the page reported an error, **2** the run could not
@@ -65,7 +65,7 @@ boot or element load and reports it on the console only, so console errors count
 the harness itself turns away from another host (the fonts). Each scenario has three minutes; one
 that stops responding is reported as failed and the run goes on.
 
-## What it checks — 35 scenarios, 180 checks
+## What it checks — 38 scenarios, 213 checks
 
 Each scenario runs in fresh browser contexts, closed when it ends, so one cannot leak into the next;
 a scenario that throws is reported as a failure and the run goes on.
@@ -125,6 +125,25 @@ a scenario that throws is reported as a failure and the run goes on.
   and its gravity by its common name, the gravity suggestion opening the mode on it. These are the
   readings that were refusals or wrong before 2026-10-17 (docs/WEB-INDEX.md, the eleventh mode).
 
+- **`pages`** — each paper as a plain page a search engine reads (docs/WEB-INDEX.md, "Found by a
+  search engine"), opened **with scripting off**, at desktop and phone width. The list page is
+  served, runs no script, names itself as canonical and lists every held paper in the explorer's
+  order, each linked to its page, and every link on it is served. The positive-geometry index
+  paper opens from the list at an address of its own, which it names as canonical; its head carries
+  the title, the author, the date its byline prints, a description, and its PDF by an absolute
+  address in the page's own directory, where it is served whole; its text is the explorer's text
+  word for word; its three figures are served from beside it at the sizes the paper records; its one
+  script element is the JSON-LD block; its links lead to the list, the PDF and itself in the
+  explorer; and nothing scrolls sideways, a wide table scrolling in its own frame. The Löwdin
+  paper prints no date: its page carries the day it first went onto the site, as its date and as
+  the date it went online, with a footer that says that is what the date is, and no PDF, because it
+  has none; the index paper's says its PDF is withheld and what was masked, and carries its own day. With scripting on: the sitemap names the explorer,
+  the list, every page and every PDF, in that order and nothing else, and each address is served;
+  the ownership file Google gave the author is served at the root as given; the robots file names
+  the sitemap; the explorer names its own address as canonical; a paper in
+  the explorer links to its plain page and the dialog to the list, with the PDF link still found by
+  its exact text; and following those links goes there and back.
+
 - **`caveats`** — the caveats as reviewed on 2026-10-17 (docs/CAVEATS.md). The root plate lists
   eleven, each with its state, and every repaired one prints what it read before. The Z > 108 caveat
   names NIST's neutral ground levels and no longer says "because measurement does". On the plates:
@@ -150,6 +169,13 @@ canvas that throws on every draw, and served each with `--root`: every one now f
 and passes the twelve selftest checks. Those selftests had pinned the old behaviour, a mass refused without
 isotopes and an excited level's energy included, which is how a suite that answered nothing useful reported
 itself healthy. The reader checks are there so that cannot happen again.
+
+**And the `pages` suite, against a copy broken eleven ways** (`--root`): the PDF tag removed from a
+page, a script added to it, a figure's address broken, an entry dropped from the sitemap, two
+entries of the list swapped, the Löwdin page's date moved a day, "PDF withheld" removed, the
+canonical link taken out of `index.html`, the dialog's link pointed elsewhere, Google's ownership
+file removed, and a minimum width that makes a phone scroll sideways. Twenty-one of the suite's 33
+checks fail on it, every break by at least one, and the missing figure is a page error besides.
 
 The checks name specific papers (Löwdin, Tower, Bracket, Lattice, the index paper, Everything Is
 Relative, the twenty-six constants paper, the positive-geometry index paper) and elements (Fe, Cu, U III), and pin some of their text, as `--selftest` pins figures: a
