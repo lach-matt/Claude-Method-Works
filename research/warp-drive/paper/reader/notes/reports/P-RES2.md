@@ -100,6 +100,10 @@ The levers:
    - The factor min(α₃ + 1, 2) (v3 → v4) gives about 0 on 𝒞_f, but −0.13 on 𝒢(1) at some nodes near u*.
    - At the three pairs of nodes measured, the lemma's own numbers lie at most about 0.03 below the v4 and v4w figures,
      so every gain above is a lower bound.
+   - *Coordinator's correction (R-P-RES2 m1, m2):* this is not right. 𝒢^Φ_J is a supremum, at least its values at
+     the nodes; the gains are falls from v0 at the sampled points, and counted from the old lemma as stated (v1) they
+     are smaller, by 0.036–0.051 decades in 𝒢_(j′) at the case's μ and by 0.03–0.12 in max 𝒢_J(1). The "about 0.03"
+     holds at the case's μ only (0.02–0.06 in max 𝒢_J(1)). The fixed copy states this.
 5. **ϱ_t. Stated on the f̃_ab with the factor, per element.**
    - ϱ_ij := ϱ_t/(2𝒢^ϱ_ij), with 𝒢^ϱ_ij := max_(|J|≤3) 𝒢^Φ_J on the element's interior, in its chart, with μ = 1. The
      certificate B^ϱ_ij is then held directly against a number of its own element.

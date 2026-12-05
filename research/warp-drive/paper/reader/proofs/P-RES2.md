@@ -26,12 +26,12 @@ with E₀, E₁ and |T| of [[def:tl5-hf-frame]]. Then F^Φ is k-orthonormal, l =
                  + f̃_xx² + f̃_11² + f̃_22².                                                   {#eq:tl5-hfphi-identity}
 
 *Proof.* By [[def:tl5-residual]], e_x, e_1 and e_2 are ĝ-orthonormal, ĝ-orthogonal to l = ∂_v = ê₄ and to n̂ = (∂_u +
-b∂_x)/(2Ω̂²) = ê₃/(2Ω̂²), and tangent to the leaf, b being the shift of ĝ and Ω̂² = e^(2W) for its field W. So they are a
-ĝ-orthonormal frame of the leaf, and with them F := (E₀, E₁, e_x, e_1, e_2) is the frame of [[def:tl5-hf-frame]], in
+b∂_x)/(2Ω̂²) = ê₃/(2Ω̂²), and tangent to the leaf, b being the shift of ĝ and Ω̂² = e^(2W) for its field W. So they are
+a ĝ-orthonormal frame of the leaf, and with them F := (E₀, E₁, e_x, e_1, e_2) is the frame of [[def:tl5-hf-frame]], in
 which |A|² = Σ A(F_M, F_N)². The frame F^Φ is the image of F under the orthogonal matrix that acts on the first two
 vectors by (1, 1; 1, −1)/√2 and fixes the others, so it is k-orthonormal, and the components of A in F^Φ are those in F
 transformed by this matrix in each slot, which keeps the sum of their squares. By [[eq:tl5-hf-null-pair]] and |T| = 2√c
-Ω̂, l = ê₄ = √c Ω̂ (E₀ + E₁) = (|T|/√2) E_+ and n̂ = (E₀ − E₁)/(2√c Ω̂) = (√2/|T|) E_−. By [[eq:tl5-residual]],
+Ω̂, l = ê₄ = √c Ω̂ (E₀ + E₁) = (|T|/√2) E_+ and n̂ = (E₀ − E₁)/(2√c Ω̂) = (√2/|T|) E_−. By [[def:tl5-residual]],
 R̂ic(e_a, e_b) = f_ab/ρ for the eight pairs ab, and the other components of R̂ic in the frame (l, n̂, e_x, e_1, e_2)
 vanish. So the components of ρ R̂ic in F^Φ are 2|T|⁻² f_ll at (E_+, E_+), f_ln at (E_+, E_−), |T|² f_nn/2 at (E_−,
 E_−), (√2/|T|) f_lx at (E_+, e_x), (|T|/√2) f_nx at (E_−, e_x), and f_xx, f_11 and f_22 at (e_x, e_x), (e_1, e_1) and
@@ -57,7 +57,7 @@ with α⁺ := (α₁, α₂, α₃ + 1), and z_(q,α) := min(α₃ + 1, 2) p^(i)
     𝒴^Φ_MN := Σ_q Σ_(|α|≤k) z_(q,α) c^(q,α)_MN,    𝒢^Φ_J(V) := sup (Σ_(M,N) (𝒴^Φ_MN)²)^(1/2),   {#eq:tl5-hfphi-residual}
 
 the supremum over the points of V × S³ with |x| < 1, except that for J = ∅ the numbers 𝒴^Φ_33 and 𝒴^Φ_44 of the slots
-(e_1, e_1) and (e_2, e_2) are replaced by ρ⁻¹.
+(e_1, e_1) and (e_2, e_2) are replaced by ρ⁻¹, here and in (b).
 
 (a) At every point of V × S³, μ^(k/2) |ℒ^J R̂ic| ≤ 𝒢^Φ_J(V) B^Ξ, and 𝒢^Φ_J(V) ≤ 𝒢_J(V). For J = ∅,
 
@@ -93,11 +93,11 @@ only U = {1, …, k} enters, where ℒ^(J∖U) 𝒲_q = 𝒲_q = 2R² (K₁₂^�
 e_2, and e^(2A) = R² e^(2P) (1 + x)/2, the only component of 𝒲_q in F^Φ that is not zero is 𝒲_q(e_1, e_1) = ρ⁻¹ (1 + x)
 e^(−2P). If α₃ = 0, (1 + x) ∂^α(Δ₁/(1 + x)) = ∂^α Δ₁, as ∂_u and ∂_v do not act on (1 + x)⁻¹; if α₃ ≥ 1, (1 +
 x) |∂^α(Δ₁/(1 + x))| ≤ 2 sup_y |∂^α Δ₁(u, v, y)| by the second inequality of (d) there. In both cases the product
-μ^(k/2) |∂^α r_q| c^(q,α)_MN is at most min(α₃ + 1, 2) p^(1)_α (1 + x)⁻¹ c^(q,α)_MN B^Ξ, which is z_(q,α) c^(q,α)_MN B^Ξ.
-Likewise for Δ₂/(1 − x), with K₃₄^♭, e_2, Q and 1 − x. Hence μ^(k/2) |(ℒ^J R̂ic)(F^Φ_M, F^Φ_N)| ≤ 𝒴^Φ_MN B^Ξ. For J = ∅
-and the replaced slots, R̂ic(e_1, e_1) = f̃_11/ρ and R̂ic(e_2, e_2) = f̃_22/ρ by [[eq:tl5-residual]], at most ρ⁻¹ B^Ξ in
-absolute value. By [[lem:tl5-hfphi-frame]], μ^(k/2) |ℒ^J R̂ic| ≤ (Σ_(M,N) (𝒴^Φ_MN)²)^(1/2) B^Ξ ≤ 𝒢^Φ_J(V) B^Ξ at the
-point. The points with |x| < 1 are dense in V × S³ and ℒ^J R̂ic is continuous, which gives the first claim.
+μ^(k/2) |∂^α r_q| c^(q,α)_MN is at most min(α₃ + 1, 2) p^(1)_α (1 + x)⁻¹ c^(q,α)_MN B^Ξ, which is z_(q,α) c^(q,α)_MN
+B^Ξ. Likewise for Δ₂/(1 − x), with K₃₄^♭, e_2, Q and 1 − x. Hence μ^(k/2) |(ℒ^J R̂ic)(F^Φ_M, F^Φ_N)| ≤ 𝒴^Φ_MN B^Ξ. For
+J = ∅ and the replaced slots, R̂ic(e_1, e_1) = f̃_11/ρ and R̂ic(e_2, e_2) = f̃_22/ρ by [[eq:tl5-residual]], at most ρ⁻¹
+B^Ξ in absolute value. By [[lem:tl5-hfphi-frame]], μ^(k/2) |ℒ^J R̂ic| ≤ (Σ_(M,N) (𝒴^Φ_MN)²)^(1/2) B^Ξ ≤ 𝒢^Φ_J(V) B^Ξ at
+the point. The points with |x| < 1 are dense in V × S³ and ℒ^J R̂ic is continuous, which gives the first claim.
 
 For the second, fix again a point with |x| < 1. By Minkowski's inequality in the components and |A|² = Σ A(F^Φ_M,
 F^Φ_N)², (Σ_(M,N) (𝒴^Φ_MN)²)^(1/2) ≤ Σ_q Σ_α z_(q,α) Σ_U |a^U_α ℒ^(J∖U) 𝒲_q|. Each term z_(q,α) |a^U_α ℒ^(J∖U) 𝒲_q|
@@ -120,7 +120,7 @@ sum of their squares gives the formula for 𝒢^Φ_∅(V).
 (b) Let J have length j′ ≤ N ≤ k₀. At a point of V × S³ with |x| < 1 the proof of (a) gives μ^(j′/2) |ℒ^J R̂ic| ≤
 (Σ_(M,N) (𝒴^Φ_MN)²)^(1/2) B^Ξ, with the numbers 𝒴^Φ_MN of J at that point. Squaring and adding over the words of length
 j′, (Σ_(|J|=j′) |ℒ^J(2R̂ic)|²)^(1/2) ≤ 2μ^(−j′/2) 𝒢^Φ_(j′)(V) B^Ξ at that point, and so at every point of the closure of
-V × S³ in 𝒪, the left side being continuous there. The proof of (b) of [[lem:tl5-hfxi-residual]] uses 𝒢_(j′)(V) only
+V in 𝒪 times S³, the left side being continuous there. The proof of (b) of [[lem:tl5-hfxi-residual]] uses 𝒢_(j′)(V) only
 through this inequality; that of (c) there uses (a) and the proof of (b), on the closures of the sets V_ℓ; and that of
 (d) uses (a) only. So with (a) here they hold as stated. At each point the sum over J of Σ_(M,N) (𝒴^Φ_MN)² is at most
 Σ_J 𝒢^Φ_J(V)², which gives the first inequality, and (a) gives the second.
@@ -136,14 +136,14 @@ coefficients a^U_α and the tensor factors are taken at one point, so a single s
 with the chart and the numbers B^Ξ_ℓ of a larger one, brings that supremum closer to the values at the points. The
 squares over the words of one length are added at one point, so the words need not take their largest values at the same
 point. And for α₃ = 0 the factor 2 of the second inequality of [[lem:tl5-hf-residual]] (d) is 1. At J = ∅ the bound is
-the identity [[eq:tl5-hfphi-identity]] with every |f̃_ab| replaced by B^Ξ; its factors 2|T|⁻², |T|²/2, (√2/|T|)√w and
-(|T|/√2)√w come from l = (|T|/√2) E_+ and n̂ = (√2/|T|) E_−, the vectors of the residual's frame against the unit vectors
-of the norm k, so they belong to the norm and not to the bound. The scales of the chart may be chosen for each set V
-after the numbers B_(ab,β) are known: dividing t by a positive constant multiplies each t_(ab) by its (−b)-th power,
-multiplying h′ by a positive constant multiplies |h′|^(−α₂) by its (−α₂)-th power, and B_(ab,β) times the β₁-th power of
-the first constant and the β₂-th power of the second may then be taken for B_(ab,β), by the chain rule. The triangle
-inequality remains across the functions r_q and across the multi-indices α, whose derivatives the numbers B_(ab,β) bound
-one by one. None of these statements changes a constant or a closing condition.
+the identity [[eq:tl5-hfphi-identity]] with every |f̃_ab| replaced by B^Ξ; its factors 2|T|⁻², |T|²/2, √2/|T| and |T|/√2
+come from l = (|T|/√2) E_+ and n̂ = (√2/|T|) E_−, the vectors of the residual's frame against the unit vectors of k,
+and √w from f_lx = √w f̃_lx and f_nx = √w f̃_nx, so they belong to the norm and not to the bound. The scales of the
+chart may be chosen for each set V after the numbers B_(ab,β) are known: dividing t by a positive constant multiplies
+each t_(ab) by its (−b)-th power, multiplying h′ by a positive constant multiplies |h′|^(−α₂) by its (−α₂)-th power, and
+B_(ab,β) times the β₁-th power of the first constant and the β₂-th power of the second may then be taken for B_(ab,β),
+by the chain rule. The triangle inequality remains across the functions r_q and across the multi-indices α, whose
+derivatives the numbers B_(ab,β) bound one by one. None of these statements changes a constant or a closing condition.
 
 ### Placement
 
@@ -161,10 +161,10 @@ changes.
 
 bounds of Ψ_I, D̂Ψ_I and H on N. None of these statements changes a constant or a closing condition.
 
-New (one line added, of 121 characters, 103 after the labels resolve; the old line is unchanged):
+New (one line added, of 113 characters, 95 after the labels resolve; the old line is unchanged):
 
 bounds of Ψ_I, D̂Ψ_I and H on N. None of these statements changes a constant or a closing condition.
-[[sec:tl5-hfphi]] bounds the Lie derivatives of the residual in the frame of its components ([[lem:tl5-hfphi-residual]]).
+[[sec:tl5-hfphi]] bounds the Lie derivatives of the residual component by component ([[lem:tl5-hfphi-residual]]).
 
 *3. Nothing else changes.* No earlier text is edited, and nothing in the section changes a statement of
 [[sec:tl5-hfxi]]: [[lem:tl5-hfphi-residual]] (b) states that (b), (c) and (d) of [[lem:tl5-hfxi-residual]] hold with the
@@ -210,16 +210,17 @@ and ϱ_t that Appendix C must meet.
   proof of (b) here supplies both with the new numbers. (c) of lem:tl5-hfphi-residual is (d) there read as a condition
   on the B^Ξ_ℓ.
 
-**The letter Φ.** Section letters taken are none, 4, g, s, t, q, v, w, x, y, z, p, u, d, e, c, f, k, n, r, a, j, ψ, Θ and
-Ξ; χ is reserved. Φ occurs in chapter 87 as a symbol, never as an index: the map Φ of the first sections, Φ_αβ of
-eq:tl5-wg-form, the primitives Φ_o, Φ_i of the weight in lem:tl5-hf-identity and after (87:3791–3958), and the factors Φ,
-Φ₁, Φ₂ of products in the later sections; no "^Φ" occurs. The new symbols F^Φ, E_±, n_α, p^(i)_γ, c^(q,α)_MN, z_(q,α),
-𝒴^Φ_MN, 𝒢^Φ_J, 𝒢^Φ_(j′) occur nowhere in chapter 87 (checked by grep), and of Appendix C's new symbols 𝒢^ϱ_ij, ϱ_ij and
-B^Ξ_ij none occurs in P-APPC2. |T| of def:tl5-hf-frame is used for the length of l and n̂ in place of a new letter; λ
-(the wavelength and λ_M), ϑ, 𝒵, 𝒦 and Ω are in use and were avoided. The labels are ASCII (prefix tl5-hfphi). B^Ξ_ij
-renames Appendix C's B_ij, which R-P-RIG0 notes beside the box B_ij of def:appc-layout; it occurs only in
-sec:appc-outcomes and in the new eq:appc-target paragraph. P-GRD24, which is merged after this section, takes Π with the
-prefix tl5-hfpi, a different string from tl5-hfphi, and uses Φ_Z for a family of 2-tensor fields inside
+**The letter Φ.** Section letters taken are none, 4, g, s, t, q, v, w, x, y, z, p, u, d, e, c, f, k, n, r, a, j, ψ, Θ
+and Ξ; χ is reserved. Φ occurs in chapter 87 as a symbol, and as an index only of the numbers a_Φ, r_Φ, 𝔫_Φ, E_Φ, R_Φ
+of a low quantity Φ (87:6039–6226), never as a superscript: the map Φ of the first sections, Φ_αβ of eq:tl5-wg-form,
+the primitives Φ_o, Φ_i of the weight in lem:tl5-hf-identity and after (87:3791–3958), the factors Φ, Φ₁, Φ₂ of products
+in the later sections and those low quantities; no "^Φ" occurs. The new symbols F^Φ, E_±, n_α, p^(i)_γ, c^(q,α)_MN,
+z_(q,α), 𝒴^Φ_MN, 𝒢^Φ_J, 𝒢^Φ_(j′) occur nowhere in chapter 87 (checked by grep), and of Appendix C's new symbols
+𝒢^ϱ_ij, ϱ_ij and B^Ξ_ij none occurs in P-APPC2. |T| of def:tl5-hf-frame is used for the length of l and n̂ in place
+of a new letter; λ (the wavelength and λ_M), ϑ, 𝒵, 𝒦 and Ω are in use and were avoided. The labels are ASCII (prefix
+tl5-hfphi). B^Ξ_ij renames Appendix C's B_ij, which R-P-RIG0 notes beside the box B_ij of def:appc-layout; it occurs
+only in sec:appc-outcomes and in the new eq:appc-target paragraph. P-GRD24, which is merged after this section, takes
+Π with the prefix tl5-hfpi, a different string from tl5-hfphi, and uses Φ_Z for a family of 2-tensor fields inside
 lem:tl5-hfpi-column and its uses, never as an index; none of the new symbols above occurs in it (checked by grep at
 453f8e61).
 
@@ -249,9 +250,10 @@ lem:tl5-hfpi-column and its uses, never as an index; none of the new symbols abo
    μ^(|β|/2) B_(ab,β), and can lower the bound only where those are unbalanced across orders. The remark states that
    the scales may be chosen per set after the certificates are known; the gain cannot be measured before the
    certificates are entered. (iii) What RIG-S1 read as growth with t′ (10^0.1 at u = −10 to 10^3.7 at u = −1.26) is
-   the growth of ρ⁻¹ = √72/R⁴ and of 1/(2cΩ̂²) toward u*: the maximising words of 𝒢_J(1) at every node are (K13)^k,
-   which carry no u-derivative. Measured below: the element charts raise 𝒢_j at small μ against RIG-S1's global chart
-   (h = 2.25, h′ = 3/2), and leave the ϱ_t factor unchanged.
+   the growth of ρ⁻¹ = √72/R⁴ and of 1/(2cΩ̂²) toward u*: the maximising words of 𝒢_J(1) at |J| = 3, at the two nodes
+   examined in each row (global chart, v0 and v4), are K13·K13·K13, which carry no u-derivative. Measured below: the
+   element charts raise 𝒢_j at small μ against RIG-S1's global chart (h = 2.25, h′ = 3/2), and leave the ϱ_t factor
+   unchanged.
 4. *The order of sups and products.* Taken twice. The chart factors, the a^U_α and the tensor factors are taken at one
    point and one supremum is taken of the whole expression (in eq:tl5-hfxi-residual each term is a product of
    suprema); and the squares over the words of one length are added at one point before the supremum (𝒢^Φ_(j′) of
@@ -269,8 +271,9 @@ lem:tl5-hfpi-column and its uses, never as an index; none of the new symbols abo
 **Measurements (floating point, at lattice nodes; not certified).** RIG-S1's engine, copied: the same jets, the same
 eight 𝒲_q, Lie derivatives and a^U_α, the same lattice (13 t-rows at u = −10, −9.28, −7.49, −5.41, −3.67, −2.50, −1.81,
 −1.45, −1.26, −1.17, −1.12, −1.10, −1.1 × 10 v-nodes, with the row u = −2 for D_A), the supremum over S³ by 9 x-nodes,
-16 phases and their orbit images. The engine's v0 reproduces RIG-S1's numbers to 2 × 10⁻¹⁶ (relative). The variants,
-each an upper bound at the sampled points of the next, and each at a node an upper bound of μ^(k/2)|ℒ^J R̂ic|/B^Ξ there:
+16 phases and their orbit images. The engine's v0 reproduces RIG-S1's numbers to 4.4 × 10⁻¹⁶ (relative). The variants v0
+to v4w, each an upper bound at the sampled points of the next, and v5, at most v4 there; each at a node an upper bound
+of μ^(k/2)|ℒ^J R̂ic|/B^Ξ there (v4w of the root of the sum of its squares over the words of one length):
 - v0: eq:tl5-hfxi-residual as RIG-S1 evaluated it, each term the product of the suprema of its factors over the node's
   points;
 - v1: eq:tl5-hfxi-residual as stated, the supremum of each product (at three pairs of nodes, below);
@@ -280,18 +283,21 @@ each an upper bound at the sampled points of the next, and each at a node an upp
 - v4w: v4 with the words of one length added at the point (lever 4, second half; 𝒢^Φ_(j′) of (b));
 - v5: v4 with the terms of one (q, α) added before the absolute value, as c^(q,α)_MN, for k ≤ 3 (at three pairs of
   nodes, below).
-𝒢^Φ_J of the lemma is at most v5 ≤ v4 at each node, so the gains measured with v4 and v4w are lower bounds of the
-lemma's. The charts: "g" is RIG-S1's global chart (h = 2.25, h′ = 3/2), "e" Appendix C's element charts, per node the
-largest over the elements whose use interval holds it (the certificates are in the element charts, so "e" is the
-honest baseline; "g" is RIG-S1's). 𝒞_f = 2𝒮₀[𝒢] by RIG-S1's level computation (G0w's choices, variant H, the program's
-𝔮_(jj′)) with the conversion lattice replaced, everything else fixed; f ∝ 1/𝒞_f at fixed choices, so the gain on f is
-the fall of log₁₀ 𝒞_f. ϱ_t's factor is 2 max over the nodes with u ≤ u* of max_(|J|≤3) 𝒢_J(1).
+At a node, with the same sampled points, the expression whose supremum is 𝒢^Φ_J is v5, and the one whose supremum is
+𝒢^Φ_(j′) is v5 with the words added at the point; these are at most v4 and v4w. So the falls from v0 measured with v4
+and v4w are lower bounds of the lemma's falls from v0 at the sampled points. They are not lower bounds of its gains
+over eq:tl5-hfxi-residual as stated (v1), which lies below v0: see v1 and v5 below. The charts: "g" is RIG-S1's global
+chart (h = 2.25, h′ = 3/2), "e" Appendix C's element charts, per node the largest over the elements whose use interval
+holds it (the certificates are in the element charts, so "e" is the honest baseline; "g" is RIG-S1's). 𝒞_f = 2𝒮₀[𝒢]
+by RIG-S1's level computation (G0w's choices, variant H, the program's 𝔮_(jj′)) with the conversion lattice replaced,
+everything else fixed; f ∝ 1/𝒞_f at fixed choices, so the gain on f is the fall of log₁₀ 𝒞_f. ϱ_t's factor is 2 max over
+the nodes with u ≤ u* of max_(|J|≤3) 𝒢_J(1).
 
-**𝒞_f per case** (log₁₀; the gain on f is the fall). "RIG-S1" is RIG-S1's engine with its global chart, re-run with the
-level computation's current interpolation of 𝒢_j (as a ratio to the old factor): this reproduces RIG-S1's 4.772 (1, D_A),
-4.761 (2, D_A) and 5.313 (2, D*) exactly; its printed 5.417 (1, D*) was formed before that interpolation was introduced
-(its own records say so), and the same chunks give 5.387 now. D_A is formed on the lattice with the row u = −2. The
-global chart "g" was run for seed 1 only.
+**𝒞_f per case** (log₁₀; the gain on f is the fall; differences are those of the printed entries). "RIG-S1" is RIG-S1's
+engine with its global chart, re-run with the level computation's current interpolation of 𝒢_j (as a ratio to the old
+factor): this reproduces RIG-S1's 4.772 (1, D_A), 4.761 (2, D_A) and 5.313 (2, D*) exactly; its printed 5.417 (1, D*)
+was formed before that interpolation was introduced (its own records say so), and the same chunks give 5.387 now. D_A is
+formed on the lattice with the row u = −2. The global chart "g" was run for seed 1 only.
 
     case      old    RIG-S1   v0 e    v2 e    v3 e    v4 e    v4w e   v4w g   e: v0 → v4w   against RIG-S1
     (1, D_A)  3.747  4.772    4.992   4.860   4.563   4.563   4.256   4.002   −0.736        −0.516
@@ -343,12 +349,17 @@ is small near u* (c(u*) = 0.087 at u* = −1.1).
 
 **v1 and v5 at three pairs of nodes** (seed 1, the nodes v = 1.74 and 2.26 of the rows u = −10, −2.50 and −1.12, element
 charts, the case's μ; log₁₀ of the larger of the pair). The lemma of sec:tl5-hfxi as stated (v1) lies below v0 by 0.04,
-0.06 and 0.07 at k = 2, 3 and 4, and above v2 by 0.045–0.068: taking each supremum of a product whole gives about half of
-the first half of lever 4. The grouping over U (v5) lies below v4 by 0.004–0.008 at k = 2 and 0.010–0.012 at k = 3, below
-v4w by 0.009–0.019 and 0.019–0.032 with the words added at the point, and lowers max_(|J|≤3) 𝒢_J(1) by 0.02–0.06. So at
-these nodes the lemma's numbers lie at most about 0.03 decades below the v4 and v4w measured above, whose gains are
-therefore lower bounds of its own. At u = −1.12 and μ = 1 the factor min(α₃ + 1, 2) of v4 lowers max_(|J|≤3) 𝒢_J(1) by
-0.13 against v3 at these nodes; the row's largest value, attained at another node, does not move.
+0.06 and 0.07 at k = 2, 3 and 4, and above v2 by 0.045–0.068: taking each supremum of a product whole gives about half
+of the first half of lever 4. The grouping over U (v5) lies below v4 by 0.004–0.008 at k = 2 and 0.010–0.012 at k = 3,
+below v4w by 0.009–0.019 and 0.019–0.032 with the words added at the point, and lowers max_(|J|≤3) 𝒢_J(1) by 0.02–0.06.
+So at these nodes the lemma's numbers lie at most about 0.03 decades below the v4 and v4w measured above at the case's
+μ, and 0.02–0.06 below v4 in max_(|J|≤3) 𝒢_J(1); its falls from v0 are therefore at least those measured. Its gains
+over the lemma as stated (v1) are smaller than its falls from v0 by v0 − v1 less v4 − v5: at these nodes by 0.036–0.051
+in 𝒢_(j′) at the case's μ (k = 2, 3), by roughly 0.02–0.04 with the words added at the point, and by 0.03–0.12 in
+max_(|J|≤3) 𝒢_J(1), most at u = −1.12. So the gains in the tables, counted from v0, exceed those over the lemma as
+stated by about these amounts; the factor of ϱ_t, set near u*, is the most affected. At u = −1.12 and μ = 1 the factor
+min(α₃ + 1, 2) of v4 lowers max_(|J|≤3) 𝒢_J(1) by 0.13 against v3 at these nodes; the row's largest value, attained at
+another node, does not move.
 
 ### Crosswalk rows
 
