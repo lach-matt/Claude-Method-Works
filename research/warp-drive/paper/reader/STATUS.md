@@ -20,22 +20,27 @@ assemble --check 0 problems; the in-memory check [] 0):
   s1 D* / s2 D*): level six +0.209 / +0.134 / +0.065 / +0.029; level four +0.384 / +0.304 / +0.117 / +0.036 for the
   free choice, +0.248 / +0.170 / +0.117 / +0.036 for the admissible one.
 
-**Edited, not merged.** proofs/P-APPC2.md (Appendix C), its targets pinned to round 24 (thm:tl5-hfpi4) at 96871520.
+**Edited, not merged.** proofs/P-APPC2.md (Appendix C), its targets re-pinned to round 25 at 02d34200 (A-APPC3, reader
+R-A-APPC3: 0 M, 4 m, 7 n, fixed copy adopted): the closing conditions of thm:tl5-hfomega4 at a stated free choice of
+options, no containment claimed; ϱ_t / f = 10^(−20.79) / 10^(−21.17), 10^(−24.88) / 10^(−24.92), 10^(−27.87) /
+10^(−28.04) for (1, D_A), (2, D*), (1, D*), and 10^(−20.14) / 10^(−20.18) for (2, D_A); for (2, D*) round 24's pair
+10^(−24.75) / 10^(−24.96) may be used instead, one pair per case, named in the outcome.
 
 **Constants proved, not sampled (S-RIG).** Proved: the caps on 𝔰₁ (RIG-S2, audited by RIG-AUD1), Λ^R_0 over D^κ in all
 four cases (RIG-COND), and the fast engine (RIG-FAST, audited by RIG-AUD2; its fixes adopted). Reports in notes/reports/
 and notes/reviews/.
 
 **Running.**
-- A-APPC3: Appendix C's targets re-pinned to round 25 (which choice of options, and what containment still says).
 - SCOPE-K: the scope of round 26 (the entry 𝔐^(2) and the joint 𝔨_dir at level six; 𝔨_rec and S_M at level four).
-- RIG-LIE (the Lie letters and K₃) and RIG-S3 (W: rates, faces and C_P^v by branch and bound), stages S2–S3 of S-RIG.
+- RIG-LIE (the Lie letters and K₃) and RIG-S3A2 (W's remaining letter-free parts), stages S2–S3 of S-RIG. RIG-S3's
+  builder A (notes/reports/RIG-S3-A.md) proved C_P^(0,Π) and enclosed its part of W by branch and bound in all four
+  cases; W itself waits for C₁^Π and 𝔨_rec^Π, which need the letters.
 - The reference rerun s1C_r (layout B, M = 184): 7 of 30 columns done, about 4.5 h per column.
 - Production segment 0 of (1, D_A): 242 of 480 cells at 08:03 UTC, about 15 cells an hour beside the agents; it should
   end near 2026-12-05 23:30 UTC. Then seg_finish.sh 0 with the element file pushed to the checkpoint branch in 95 MB
   parts, and segments 1 to 5.
 
-**Next, in order.** The reader of A-APPC3; round 26; stages S4 (closing, ϱ and 𝒞_f) and S5 (on ĝ's elements); the
+**Next, in order.** Round 26; stages S4 (closing, ϱ and 𝒞_f) and S5 (on ĝ's elements); the
 post-processing of s1C_r and the v-strip against the target; the D* pilots; the merge of Appendix C; then the rebuild of
 PAPER.md and the PDF.
 
