@@ -2,9 +2,9 @@
 
 **Final build (2026-11-20).** Every chapter CONFIRMED. PAPER.md assembled (4,579 labels, 0 problems; paper lint 0 hits; md5 ed137936047ddf5c5bd45a2fe9fe4fa3); PDF 1,948 A4 pages, no element over the measure, committed as research/warp-drive/paper/pdf/FIVE-DIMENSIONAL-VAIDYA-READERS-EDITION.pdf.
 
-## Work in progress (2026-12-05, 13:35 UTC)
+## Work in progress (2026-12-05, 17:55 UTC)
 
-**Merged since the resumption** (chapter 87: 11,410 lines, 5,482 labels, 632 crosswalk rows; lint 0 hits;
+**Merged since the resumption** (chapter 87: 11,713 lines, 5,496 labels, 646 crosswalk rows; lint 0 hits;
 assemble --check 0 problems; the in-memory check [] 0):
 - sec:tl5-hftheta (Section 57.37, round 23, P-GRD23): the thresholds, thm:tl5-hftheta4 and thm:tl5-hftheta;
 - sec:tl5-hfxi (Section 57.38, P-RIG0): the honest conversion of the residual and the constants, stated for a proved
@@ -19,6 +19,12 @@ assemble --check 0 problems; the in-memory check [] 0):
   (for every choice of options; containment for an admissible choice) and thm:tl5-hfomega. Gains (s1 D_A / s2 D_A /
   s1 D* / s2 D*): level six +0.209 / +0.134 / +0.065 / +0.029; level four +0.384 / +0.304 / +0.117 / +0.036 for the
   free choice, +0.248 / +0.170 / +0.117 / +0.036 for the admissible one.
+- sec:tl5-hflambda (Section 57.42, round 26, P-GRD26, reader R-P-GRD26: 0 M, 0 m, 2 n, fixed copy adopted): the column
+  of ∂_γ through its Gram matrix (both levels), the level-four remainders of 𝔛₁ under one supremum and a choice of
+  options admissible in products, and υ in [9 − √79, 7] at level six; thm:tl5-hflambda4 and thm:tl5-hflambda. Gains
+  (s1 D_A / s2 D_A / s1 D* / s2 D*): level four +0.152 / +0.234 / +0.009 / +0.006, level six +0.002 / +0.005 / +0.009
+  / +0.006. After it every case is bound by the recovery entry (𝔨_rec at level four, 𝔐^(2) at level six) or, at level
+  four D_A, lies within 0.022 of it; the remaining room there is S_F's.
 
 **Edited, not merged.** proofs/P-APPC2.md (Appendix C), its targets re-pinned to round 25 at 02d34200 (A-APPC3, reader
 R-A-APPC3: 0 M, 4 m, 7 n, fixed copy adopted): the closing conditions of thm:tl5-hfomega4 at a stated free choice of
@@ -31,23 +37,24 @@ four cases (RIG-COND), and the fast engine (RIG-FAST, audited by RIG-AUD2; its f
 and notes/reviews/.
 
 **Running.**
-- P-GRD26, round 26, from SCOPE-K (notes/reports/SCOPE-K.md): at level four D_A the admissible rule in products and the
-  zeroth-order remainders of 𝔛₁ split under one supremum (+0.152 / +0.234 at seeds 1 / 2, computed), and the joint
-  𝔨_dir at both levels (+0.0006 to +0.0095). SCOPE-K finds the levers of the present construction running out: after
-  round 26 every case is bound by the recovery entry or lies within 0.022 of it.
 - SCOPE-L, the scope of round 27: S_F at level four D_A (the one part of the closing not yet priced), the coupling part
   of C₁, and whether a different construction of the recovery entry could lower it.
 - DZ-FIX: the pinned targets recomputed with proved DZ1, ZT, DZ2 and Gram 𝔷 in place of the evaluator's hard-coded
-  values, three of which RIG-S3-A2 found below the proved suprema; it says whether Appendix C must be re-pinned.
-- RIG-LIE2 (stage S2 of S-RIG): G0x's maximising nodes, the (2, D*) value of K₃, and the conditioning that would make
-  the K₃ cover affordable. RIG-S3-A2 (notes/reports/RIG-S3-A2.md) proved W's letter-free parts; W waits for the letters.
+  values, three of which RIG-S3-A2 found below the proved suprema; it says whether Appendix C must be re-pinned. All
+  four pinned cases reproduce exactly before the patch; at (1, D*) the correction alone tightens the targets by 0.07,
+  the correction with the proved tightenings loosens them by 0.14.
 - The reference rerun s1C_r (layout B, M = 184): 8 of 30 columns done, about 5 h per column.
-- Production segment 0 of (1, D_A): 310 of 480 cells at 13:03 UTC, about 13 cells an hour beside the agents; it should
-  end near 2026-12-06 02:00 UTC. Then seg_finish.sh 0 with the element file pushed to the checkpoint branch in 95 MB
-  parts, and segments 1 to 5.
+- Production segment 0 of (1, D_A): 372 of 480 cells at 17:54 UTC; it should end near 2026-12-06 02:00 UTC. Then
+  seg_finish.sh 0 with the element file pushed to the checkpoint branch in 95 MB parts, and segments 1 to 5.
 
-**Next, in order.** The reading and merge of round 26; Appendix C re-pinned if DZ-FIX or round 26 moves its targets;
-round 27 from SCOPE-L; stages S4 (closing, ϱ and 𝒞_f) and S5 (on ĝ's elements); the post-processing of s1C_r and the
+**Done since 13:35.** RIG-LIE2 (notes/reports/RIG-LIE2.md): proved lower bounds of K₃ in every case (3,791; 8,614;
+6,945; 12,753); G0x's floats are wrong in all four, and (1, D*) is the tight case, at ×1.33 below its threshold. The K₃
+cover costs 26–130 core-hours per seed. By the author's decision of 2026-12-05 (notes/DECISIONS.md) the cores go, after
+segment 0, to production segments 1 to 5 and then to the cover, s1C_r keeping its share.
+
+**Next, in order.** Appendix C re-pinned once DZ-FIX reports (round 26 moves the level-four targets of (1, D_A) by
+0.01–0.02, of the D* cases by at most 0.01); round 27 from SCOPE-L; production segments 1 to 5, then the K₃ cover; stages
+S3 (W with the letters), S4 (closing, ϱ and 𝒞_f) and S5 (on ĝ's elements); the post-processing of s1C_r and the
 v-strip against the target; the D* pilots; the merge of Appendix C; then the rebuild of PAPER.md and the PDF.
 
 ## Earlier record (superseded by the section above)
