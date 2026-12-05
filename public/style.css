@@ -519,7 +519,10 @@ dialog.dlg-wide { width: min(1080px, calc(100vw - 24px)); }
 .paper-card.is-slot { border-style: dashed; }
 .paper-sub { font-family: var(--font-display); font-style: italic; margin: 0 0 6px; color: var(--muted); }
 .paper-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 10px; }
-.paper-layout { display: grid; grid-template-columns: 220px 1fr; gap: 22px; align-items: start; }
+/* minmax(0, 1fr), not 1fr: a 1fr track is never narrower than its content's min-content width, and a paper's
+   widest table set that at 540 px -- on a phone the whole text was laid out 540 px wide in a 354 px dialog and
+   cut at the right edge. With a zero minimum the text fits and each table scrolls in its own .tbl-wrap */
+.paper-layout { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 22px; align-items: start; }
 .paper-toc { position: sticky; top: 0; display: flex; flex-direction: column; gap: 3px; font-size: 12px; max-height: calc(100vh - 220px); overflow: auto; padding-right: 6px; border-right: 1px solid var(--line); }
 .paper-toc a { color: var(--ink); text-decoration: none; line-height: 1.3; }
 .paper-toc a:hover { color: var(--accent); }
@@ -543,6 +546,11 @@ dialog.dlg-wide { width: min(1080px, calc(100vw - 24px)); }
 .paper ul, .paper ol { padding-left: 22px; margin: 0 0 12px; }
 .paper li { margin: 3px 0; }
 .paper table { font-family: var(--font-sans); font-size: 12.5px; }
+/* a paper's table of sentences: the generator marks a column of prose, heading and cells, and it wraps at a
+   measure that stays readable in a narrow frame, where the table scrolls in its .tbl-wrap; a column of
+   figures or labels stays on one line */
+.paper table.t th.wrap { white-space: normal; }
+.paper table.t td.wrap { min-width: 15ch; line-height: 1.45; }
 .paper hr { border: 0; border-top: 1px solid var(--line); margin: 18px 0; }
 .paper a { color: var(--accent); }
 .fig-missing { color: var(--muted); font-style: italic; }
@@ -562,7 +570,7 @@ dialog.dlg-wide { width: min(1080px, calc(100vw - 24px)); }
 .glossary dd { margin: 0; max-width: 70ch; line-height: 1.5; }
 tr.is-current td { background: var(--accent-soft, rgba(31, 78, 140, 0.08)); }
 @media (max-width: 720px) {
-  .paper-layout { grid-template-columns: 1fr; }
+  .paper-layout { grid-template-columns: minmax(0, 1fr); }
   .paper-toc { position: static; max-height: 180px; border-right: 0; border-bottom: 1px solid var(--line); padding-bottom: 8px; }
   .glossary dl { grid-template-columns: 1fr; gap: 2px 0; }
   .glossary dd { margin-bottom: 8px; }

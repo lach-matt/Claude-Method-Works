@@ -2,8 +2,8 @@ window.__mi = window.__mi || {}; window.__mi.index = {
  "meta": {
   "title": "The Master Index",
   "subtitle": "Every element on every axis of every index, each value carrying the status the data gives it",
-  "built": "2026-10-18T01:08:30+00:00",
-  "commit": "023270b8eb2f",
+  "built": "2026-12-05T00:26:11+00:00",
+  "commit": "60fbe798cd2b",
   "generator": "tools/webindex.py over tools/populate.py",
   "names_note": "Element names are IUPAC labels for search only; they are not a figure of the index, which carries symbols.",
   "url": "https://lach-matt.github.io/Claude-Method-Works/",
@@ -12,9 +12,9 @@ window.__mi = window.__mi || {}; window.__mi.index = {
    "title": "The Master Index",
    "year": 2026,
    "url": "https://lach-matt.github.io/Claude-Method-Works/",
-   "commit": "023270b8eb2f",
-   "text": "Lach, M. (2026). The Master Index, edition 023270b8eb2f. https://lach-matt.github.io/Claude-Method-Works/",
-   "bibtex": "@misc{lach2026_method_index,\n  author = {Lach, M.},\n  title = {The Master Index},\n  year = {2026},\n  howpublished = {\\url{https://lach-matt.github.io/Claude-Method-Works/}},\n  note = {edition 023270b8eb2f}\n}"
+   "commit": "60fbe798cd2b",
+   "text": "Lach, M. (2026). The Master Index, edition 60fbe798cd2b. https://lach-matt.github.io/Claude-Method-Works/",
+   "bibtex": "@misc{lach2026_method_index,\n  author = {Lach, M.},\n  title = {The Master Index},\n  year = {2026},\n  howpublished = {\\url{https://lach-matt.github.io/Claude-Method-Works/}},\n  note = {edition 60fbe798cd2b}\n}"
   },
   "history": [
    {
@@ -457,13 +457,55 @@ window.__mi = window.__mi || {}; window.__mi.index = {
     "files": 3,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/023270b8eb2fdbb362816a96fc5455e01440044c",
     "note": null
+   },
+   {
+    "date": "2026-10-18",
+    "commit": "cd4cb75c",
+    "files": 121,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/cd4cb75c56a45d5936e8634e710807654db43338",
+    "note": null
+   },
+   {
+    "date": "2026-12-04",
+    "commit": "21b6952b",
+    "files": 8,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/21b6952b12fbef6af81ef4e7a8a0b3c70b2c9e62",
+    "note": null
+   },
+   {
+    "date": "2026-12-04",
+    "commit": "f32908d0",
+    "files": 6,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/f32908d0dec292c42a3a334155b9f107049ba923",
+    "note": null
+   },
+   {
+    "date": "2026-12-04",
+    "commit": "5f65e0ef",
+    "files": 4,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/5f65e0ef1d001f99a368b859cba121de48add05d",
+    "note": null
+   },
+   {
+    "date": "2026-12-04",
+    "commit": "a655b848",
+    "files": 8,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/a655b848faf648d47a4cbb8481d39a64fafe4810",
+    "note": null
+   },
+   {
+    "date": "2026-12-04",
+    "commit": "dfad569d",
+    "files": 3,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/dfad569d6df59eeb3f1560f91f97a8b92c73adfc",
+    "note": null
    }
   ]
  },
  "papers": {
   "file": "data/papers.js",
-  "bytes": 1299845,
-  "md5": "a5821986d260ac7f51fd38b25f1f5dc8",
+  "bytes": 1568149,
+  "md5": "b466c01ddac1ca338e9210a90dd6735e",
   "protocol": "data/papers.js sets window.__mi.papers, loaded on demand",
   "papers": [
    {
@@ -951,6 +993,74 @@ window.__mi = window.__mi || {}; window.__mi.index = {
     "figures_ok": true,
     "arxiv": 12,
     "doi": 12
+   },
+   {
+    "slug": "constants",
+    "title": "Dynamical and Law-Deduced Hierarchy of the 26 Dimensionless Fundamental Constants: Dual-Basis Closure, RG Evolution, and UV Consistency Bounds",
+    "subtitle": "Matthew Lach · Independent Researcher · 4 December 2026",
+    "author": "Lach, M.",
+    "held": true,
+    "bytes": 126497,
+    "md5": "5594bd0a5b5c3a488f91f5c043eeada2",
+    "md5_recorded": null,
+    "words": 22777,
+    "note": "the paper as seated, from the repository's research tree rather than the store: no ledger row records its md5, so the md5 is measured at build and the file's last commit is recorded beside it; nothing in it is edited for the site",
+    "tree": {
+     "path": "research/paper/constants26/PAPER.md",
+     "commit": "5e50643d"
+    },
+    "pdf": {
+     "file": "papers/constants/HIERARCHY-OF-THE-26-CONSTANTS.pdf",
+     "bytes": 423454,
+     "md5": "6633fc16144de1f00a02bad5698b8dd3",
+     "commit": "5e50643d",
+     "witness": {
+      "status": "ok-adopted",
+      "md5": "6633fc16144de1f00a02bad5698b8dd3",
+      "match": true
+     }
+    },
+    "pdf_note": null,
+    "masked": [],
+    "headings": 32,
+    "figures": 3,
+    "figures_ok": true,
+    "arxiv": 36,
+    "doi": 5
+   },
+   {
+    "slug": "pirm",
+    "title": "A Structural Index and Consistency Ledger of Positive Geometries: Eight Families, Four Checks, Sixteen Graded Pairings",
+    "subtitle": "Matthew Lach · Independent Researcher · 4 December 2026",
+    "author": "Lach, M.",
+    "held": true,
+    "bytes": 78451,
+    "md5": "ea03d96cd7edc51d85e35cfa75d50c04",
+    "md5_recorded": null,
+    "words": 14020,
+    "note": "the paper as seated, from the repository's research tree rather than the store: no ledger row records its md5, so the md5 is measured at build and the file's last commit is recorded beside it; nothing in it is edited for the site",
+    "tree": {
+     "path": "research/paper/pirm/PAPER.md",
+     "commit": "60fbe798"
+    },
+    "pdf": {
+     "file": "papers/pirm/INDEX-AND-LEDGER-OF-POSITIVE-GEOMETRIES.pdf",
+     "bytes": 421480,
+     "md5": "cc3e886286183e5ae2c74a65486525e7",
+     "commit": "60fbe798",
+     "witness": {
+      "status": "ok-adopted",
+      "md5": "cc3e886286183e5ae2c74a65486525e7",
+      "match": true
+     }
+    },
+    "pdf_note": null,
+    "masked": [],
+    "headings": 27,
+    "figures": 3,
+    "figures_ok": true,
+    "arxiv": 19,
+    "doi": 0
    }
   ]
  },
@@ -965,8 +1075,8 @@ window.__mi = window.__mi || {}; window.__mi.index = {
   },
   {
    "file": "data/papers.js",
-   "bytes": 1299845,
-   "md5": "a5821986d260ac7f51fd38b25f1f5dc8",
+   "bytes": 1568149,
+   "md5": "b466c01ddac1ca338e9210a90dd6735e",
    "what": "the released papers, rendered"
   },
   {
@@ -1040,6 +1150,18 @@ window.__mi = window.__mi || {}; window.__mi.index = {
    "bytes": 182149,
    "md5": "b559a0c99193bef851c5f29d465f715f",
    "what": "Everything Is Relative, as a PDF; md5 measured at build, commit 6764ffaa; byte-identical to the copy the author released to the witness folder"
+  },
+  {
+   "file": "data/papers/constants/HIERARCHY-OF-THE-26-CONSTANTS.pdf",
+   "bytes": 423454,
+   "md5": "6633fc16144de1f00a02bad5698b8dd3",
+   "what": "Dynamical and Law-Deduced Hierarchy of the 26 Dimensionless Fundamental Constants: Dual-Basis Closure, RG Evolution, and UV Consistency Bounds, as a PDF; md5 measured at build, commit 5e50643d; byte-identical to the copy the author released to the witness folder"
+  },
+  {
+   "file": "data/papers/pirm/INDEX-AND-LEDGER-OF-POSITIVE-GEOMETRIES.pdf",
+   "bytes": 421480,
+   "md5": "cc3e886286183e5ae2c74a65486525e7",
+   "what": "A Structural Index and Consistency Ledger of Positive Geometries: Eight Families, Four Checks, Sixteen Graded Pairings, as a PDF; md5 measured at build, commit 60fbe798; byte-identical to the copy the author released to the witness folder"
   },
   {
    "file": "data/particles.js",

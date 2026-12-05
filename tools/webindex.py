@@ -192,6 +192,8 @@ PUBLIC_NAMES = {"LOWDIN-WALK.tsv": "the walk table", "SCORE.tsv": "the scorer ta
                 "papers/method/09-occupation-hull/PAPER.md": "the occupation-law paper",
                 "papers/method/10-beyond-the-atom/PAPER.md": "the closure-beyond-the-atom paper",
                 "EVERYTHING-IS-RELATIVE.md": "the everything-is-relative paper",
+                "constants26/PAPER.md": "the twenty-six constants paper",
+                "pirm/PAPER.md": "the positive-geometry index paper",
                 }
 
 
@@ -1009,6 +1011,24 @@ def _manifest_row(suffix):
     return None
 
 
+def _witness_row(basename):
+    """The released copy of a paper's PDF, as the mirror holds it.
+
+    A title released twice is held twice: one copy under the plain name and one under
+    `<stem>__<driveId><ext>`. Which of the two is the newer depends on the route that seated it
+    (a full sync gives the newest copy the plain name; drive_sync.py --adopt refuses a path another
+    Drive id holds, so it seats a newer copy under its id). The witness is therefore the copy Drive
+    modified last, whichever name it has, and an older release never answers for a newer text."""
+    stem, ext = os.path.splitext(basename)
+    held = []
+    with open(DRIVE_MANIFEST, encoding="utf-8") as fh:
+        for r in csv.DictReader(fh, delimiter="\t"):
+            name = r["repo_path"].rsplit("/", 1)[-1]
+            if name == basename or name == "%s__%s%s" % (stem, r["drive_id"], ext):
+                held.append(r)
+    return max(held, key=lambda r: r["drive_modified"]) if held else None
+
+
 SITE_URL = "https://lach-matt.github.io/Claude-Method-Works/"
 SITE_AUTHOR = "Lach, M."
 PAPERS_JS = "papers.js"
@@ -1111,6 +1131,37 @@ RESEARCH_PAPERS = {
         "slug": "everything-is-relative", "short": "the everything-is-relative paper",
         "pdf": "research/warp-drive/paper/pdf/EVERYTHING-IS-RELATIVE.pdf", "from_repo": True,
         "own_terms": {r"\bL\d{2,5}\b(?![.\d])"},
+    },
+    # the twenty-six constants paper (2026-12-04): the author's manuscript on Baez's twenty-six
+    # dimensionless constants, verified adversarially, repaired and set under the contract in
+    # papers/method/PAPER-SPEC.md, in the research tree beside its check, figures, source map and
+    # audit. Read from the repository's own tree (from_repo), its figures from its own directory
+    # (own_figures). Its PDF is the render of that text. The author's five decisions were applied the
+    # same day (the title kept, a 1 meV benchmark, the readout hypothesis completed and set against
+    # published bounds) and the PDF of that edition released to the Prints & Proofs folder and seated
+    # in the mirror by drive_sync.py --adopt, so its plate carries the witness like the others. His two
+    # further decisions of that day (the completion kept with its limit read from the published curve;
+    # the chain, the bridges, the survey, the law clause by clause and the edition restored, the
+    # manifest appendix given as a ledger) made a second edition, released and adopted the same way
+    # beside the first: the mirror holds both and _witness_row answers with the newer
+    "research/warp-drive/paper/constants26/PAPER.md": {
+        "slug": "constants", "short": "the twenty-six constants paper",
+        "pdf": "research/warp-drive/paper/pdf/HIERARCHY-OF-THE-26-CONSTANTS.pdf", "from_repo": True, "own_figures": True,
+        "lead": "the paper as seated",
+    },
+    # the positive-geometry index paper (2026-12-04): the author's PIRM manuscript, an index of eight
+    # windows of positive geometry beside the constants index and the hierarchy law, verified
+    # adversarially, repaired and set under the same contract, in the research tree beside its check,
+    # figures, source map and audit. Read from the repository's own tree (from_repo), its figures from
+    # its own directory (own_figures). Its PDF is the render of that text, released to the Prints &
+    # Proofs folder on the author's approval the same day and adopted in the mirror (ok-adopted), so
+    # its plate carries that row as its witness and the PDF is not re-rendered without a new release.
+    # Retitled by the author on 2026-12-05 and released again under a file name of the new title; the
+    # first release (THE-POSITIVITY-INVARIANT-RELATIONAL-MANIFOLD.pdf) stays in the mirror, superseded
+    "research/warp-drive/paper/pirm/PAPER.md": {
+        "slug": "pirm", "short": "the positive-geometry index paper",
+        "pdf": "research/warp-drive/paper/pdf/INDEX-AND-LEDGER-OF-POSITIVE-GEOMETRIES.pdf", "from_repo": True, "own_figures": True,
+        "lead": "the paper as seated",
     },
 }
 # the edition history the site shows: the commits that changed public/ or the
@@ -1230,6 +1281,10 @@ def _table_cells(row):
     return [c.strip().replace("\\|", "|") for c in re.split(r"(?<!\\)\|", row)]
 
 
+# the longest cell a column may hold, as text, and still be set on one line (md_to_html)
+PROSE_CELL = 40
+
+
 def md_to_html(text, ctx):
     """Headings, paragraphs, lists, blockquotes, fenced code, pipe tables,
     rules and images, with the inline forms above. Not a Markdown engine; the
@@ -1274,9 +1329,20 @@ def md_to_html(text, ctx):
             body = []
             while j < n and lines[j].strip().startswith("|"):
                 body.append(_table_cells(lines[j])); j += 1
+            # a column of prose wraps; a column of figures or labels stays on one line. The stylesheet sets
+            # every cell of a table on one line, which is right for the site's tables of numbers and wrong
+            # for a paper's table of sentences: a ledger of eight rows became eight lines several screens
+            # wide. A column is prose when any cell of its body, read as text, is longer than
+            # PROSE_CELL characters, and its cells and its heading then carry the site's own class for
+            # a cell that wraps
+            hcells = [_md_inline(c, ctx) for c in hdr]
+            bcells = [[_md_inline(c, ctx) for c in r] for r in body]
+            prose = [any(k < len(r) and len(re.sub(r"<[^>]+>", "", r[k])) > PROSE_CELL for r in bcells)
+                     for k in range(max([len(hcells)] + [len(r) for r in bcells]))]
+            cls = lambda k: ' class="wrap"' if prose[k] else ""  # noqa: E731
             out.append('<div class="tbl-wrap"><table class="t"><thead><tr>%s</tr></thead><tbody>%s</tbody></table></div>' % (
-                "".join("<th>%s</th>" % _md_inline(c, ctx) for c in hdr),
-                "".join("<tr>%s</tr>" % "".join("<td>%s</td>" % _md_inline(c, ctx) for c in r) for r in body)))
+                "".join("<th%s>%s</th>" % (cls(k), c) for k, c in enumerate(hcells)),
+                "".join("<tr>%s</tr>" % "".join("<td%s>%s</td>" % (cls(k), c) for k, c in enumerate(r)) for r in bcells)))
             i = j
             continue
         if st.startswith(">"):
@@ -1299,6 +1365,19 @@ def md_to_html(text, ctx):
                 # does not open a block of its own (a heading, fence, quote, table or rule)
                 elif lines[i].strip() and items and (lines[i].startswith("  ") or not re.match(r"^(#{1,6}\s|```|>|\||(-{3,}|\*{3,}|_{3,})$)", lines[i].strip())):
                     items[-1] += " " + lines[i].strip(); i += 1
+                # a loose list, as GitHub reads it: blank lines between items do not end the list when
+                # the next line that is not blank is an item of the same kind. Without this every item
+                # of a numbered list written with a blank line between its items is a list of its own,
+                # and a browser numbers each of them 1
+                elif not lines[i].strip() and items:
+                    j = i
+                    while j < n and not lines[j].strip():
+                        j += 1
+                    nx = re.match(r"^(\s*)([-*]|\d+[.)])\s+(.*)$", lines[j]) if j < n else None
+                    if nx and nx.group(2)[0].isdigit() == ordered and not re.match(r"^(-{3,}|\*{3,}|_{3,})$", lines[j].strip()):
+                        i = j
+                    else:
+                        break
                 else:
                     break
             tag = "ol" if ordered else "ul"
@@ -1461,13 +1540,21 @@ def papers_block(out_dir=OUT, write=True, log=print, warp_root=None):
                 pblob = fh.read()
             prel = "papers/%s/%s" % (slug, os.path.basename(spec["pdf"]))
             if write:
-                os.makedirs(os.path.join(out_dir, "papers", slug), exist_ok=True)
+                pdir = os.path.join(out_dir, "papers", slug)
+                os.makedirs(pdir, exist_ok=True)
+                # a paper carries one PDF. A file left under an earlier name of it (a retitled paper) is
+                # generated output this build no longer writes: it is cleared, and never served beside the new one
+                for f in sorted(os.listdir(pdir)):
+                    if f.lower().endswith(".pdf") and f != os.path.basename(spec["pdf"]):
+                        os.remove(os.path.join(pdir, f))
+                        log("  papers/%s: removed %s, a PDF this paper no longer carries" % (slug, f))
                 with open(os.path.join(out_dir, prel), "wb") as fh:
                     fh.write(pblob)
             pdf = {"file": prel, "bytes": len(pblob), "md5": hashlib.md5(pblob).hexdigest(), "commit": research_commit(spec["pdf"], wr)}
             # the copy the author released to the Drive folder that is the original-input witness, where
-            # the mirror holds one under the same name (drive_sync.py --adopt): its manifest md5 against this file's
-            wrow = _manifest_row("/" + os.path.basename(spec["pdf"]))
+            # the mirror holds one under the same name (drive_sync.py --adopt): its manifest md5 against this
+            # file's. Where a title was released more than once the newest release is the witness
+            wrow = _witness_row(os.path.basename(spec["pdf"]))
             if wrow:
                 pdf["witness"] = {"status": wrow["status"], "md5": wrow["md5"], "match": wrow["md5"] == pdf["md5"]}
         papers.append({
@@ -1492,10 +1579,13 @@ def papers_block(out_dir=OUT, write=True, log=print, warp_root=None):
             "book_citations": [h for h in private_hits(text) if h not in _OWN_SECTION_MARKS and h not in spec.get("own_terms", set())],
             "own_section_marks": [h for h in private_hits(text) if h in _OWN_SECTION_MARKS],
             "own_terms": [h for h in private_hits(text) if h in spec.get("own_terms", set())],
-            "note": ("the paper as the author wrote it, from " + spec.get("origin", "the repository's research tree") + " rather than the store: "
+            # `lead` is what the text is: the author's own writing, except where a spec says otherwise --
+            # an edition prepared from the author's manuscript is not "as the author wrote it", and the
+            # card must not say it is
+            "note": (spec.get("lead", "the paper as the author wrote it") + ", from " + spec.get("origin", "the repository's research tree") + " rather than the store: "
                      "no ledger row records its md5, so the md5 is measured at build and the file's last commit "
                      "is recorded beside it; nothing in it is edited for the site" if not masked else
-                     "the paper as the author wrote it, from " + spec.get("origin", "the repository's research tree") + ", its md5 measured at build on the text "
+                     spec.get("lead", "the paper as the author wrote it") + ", from " + spec.get("origin", "the repository's research tree") + ", its md5 measured at build on the text "
                      "as written and its last commit recorded; %d citation%s of unpublished material %s masked at build, each with a "
                      "visible mark, because the site cites nothing from the books, and nothing else in it is edited" % (sum(m["count"] for m in masked), "s" if sum(m["count"] for m in masked) != 1 else "", "are" if sum(m["count"] for m in masked) != 1 else "is")),
         })
@@ -4734,9 +4824,9 @@ def selftest(warp_root=WARP_ROOT):
             check("quasiparticles: 230 space groups, 32 point groups, 73 arithmetic classes",
                   [pfull["quasiparticles"]["no_table"][k] for k in ("space_groups", "point_groups", "arithmetic_classes")], [230, 32, 73])
     pp = index["papers"]["papers"]
-    SITE_PAPERS = ["lowdin", "three-body", "languages", "indexes"] + ["closure-law", "lattice", "bracket", "polarisation-ratio", "tower", "order-recovery", "parent-term-wall", "chemical-index", "occupation-law", "closure-beyond"] + ["everything-is-relative"]
-    check("papers: the fifteen released papers, in order", [p["slug"] for p in pp], SITE_PAPERS)
-    check("papers: all fifteen are held", [p["held"] for p in pp], [True] * 15)
+    SITE_PAPERS = ["lowdin", "three-body", "languages", "indexes"] + ["closure-law", "lattice", "bracket", "polarisation-ratio", "tower", "order-recovery", "parent-term-wall", "chemical-index", "occupation-law", "closure-beyond"] + ["everything-is-relative"] + ["constants"] + ["pirm"]
+    check("papers: the seventeen papers the site reads, in order", [p["slug"] for p in pp], SITE_PAPERS)
+    check("papers: all seventeen are held", [p["held"] for p in pp], [True] * 17)
     for q in pp[4:14]:
         check("papers: %s carries every figure it cites from its own directory, and its PDF with an md5" % q["slug"],
               (q["figures"] > 0, q["figures_ok"], bool(q["pdf"] and q["pdf"]["md5"]), q["masked"]), (True, True, True, []))
@@ -4759,6 +4849,48 @@ def selftest(warp_root=WARP_ROOT):
     check("papers: Everything Is Relative is read from this checkout whatever --warp-root holds (from_repo); the tree's own papers are not",
           (probe["everything-is-relative"]["held"], probe["everything-is-relative"]["tree"]["commit"], probe["everything-is-relative"]["md5"], probe["languages"]["held"], probe["indexes"]["held"]),
           (True, _git_last_commit(eir_src), eir["md5"], False, False))
+    # the sixteenth: the twenty-six constants paper, from the research tree beside its check, figures, source map and audit
+    c26 = pp[15]
+    c26_src = "research/warp-drive/paper/constants26/PAPER.md"
+    c26_pdf = os.path.join(REPO, "research/warp-drive/paper/pdf/HIERARCHY-OF-THE-26-CONSTANTS.pdf")
+    check("papers: the twenty-six constants paper is read from the repository's own research tree, with that file's last commit and its md5 measured",
+          (c26["tree"]["path"], c26["tree"]["commit"], c26["md5"], probe["constants"]["held"], probe["constants"]["md5"]),
+          ("research/paper/constants26/PAPER.md", _git_last_commit(c26_src), hashlib.md5(open(os.path.join(REPO, c26_src), "rb").read()).hexdigest(), True, c26["md5"]))
+    check("papers: its title is the author's and its byline its own; it carries three figures from its own directory and nothing masked",
+          (c26["title"], c26["subtitle"], c26["figures"], c26["figures_ok"], c26["masked"]),
+          ("Dynamical and Law-Deduced Hierarchy of the 26 Dimensionless Fundamental Constants: Dual-Basis Closure, RG Evolution, and UV Consistency Bounds",
+           "Matthew Lach · Independent Researcher · 4 December 2026", 3, True, []))
+    c26_md5 = hashlib.md5(open(c26_pdf, "rb").read()).hexdigest()
+    check("papers: its PDF is carried as the file beside it and is byte-identical to the newer of the two copies released to the witness folder, mirrored ok-adopted",
+          (c26["pdf"]["md5"], c26["pdf"]["bytes"], c26["pdf"].get("witness")),
+          (c26_md5, os.path.getsize(c26_pdf), {"status": "ok-adopted", "md5": c26_md5, "match": True}))
+    with open(DRIVE_MANIFEST, encoding="utf-8") as fh:
+        held26 = [r for r in csv.DictReader(fh, delimiter="\t") if r["drive_title"] == "HIERARCHY-OF-THE-26-CONSTANTS.pdf"]
+    w26 = _witness_row("HIERARCHY-OF-THE-26-CONSTANTS.pdf")
+    check("papers: the mirror holds two releases of that PDF, and the witness is the one Drive modified last and not the first row of that name",
+          (len(held26), w26["drive_modified"] == max(r["drive_modified"] for r in held26), w26["md5"] == c26_md5,
+           _witness_row("EVERYTHING-IS-RELATIVE.pdf") == _manifest_row("/EVERYTHING-IS-RELATIVE.pdf"), _witness_row("no-such-paper.pdf")),
+          (2, True, True, True, None))
+    check("papers: it links 36 arXiv and 5 DOI identifiers", (c26["arxiv"], c26["doi"]), (36, 5))
+    # the seventeenth: the positive-geometry index paper, from the research tree beside its check, figures, source map and audit
+    pirm = pp[16]
+    pirm_src = "research/warp-drive/paper/pirm/PAPER.md"
+    pirm_pdf = os.path.join(REPO, "research/warp-drive/paper/pdf/INDEX-AND-LEDGER-OF-POSITIVE-GEOMETRIES.pdf")
+    check("papers: the positive-geometry index paper is read from the repository's own research tree, with that file's last commit and its md5 measured",
+          (pirm["tree"]["path"], pirm["tree"]["commit"], pirm["md5"], probe["pirm"]["held"], probe["pirm"]["md5"]),
+          ("research/paper/pirm/PAPER.md", _git_last_commit(pirm_src), hashlib.md5(open(os.path.join(REPO, pirm_src), "rb").read()).hexdigest(), True, pirm["md5"]))
+    check("papers: its title is the author's and its byline its own; it carries three figures from its own directory and nothing masked",
+          (pirm["title"], pirm["subtitle"], pirm["figures"], pirm["figures_ok"], pirm["masked"]),
+          ("A Structural Index and Consistency Ledger of Positive Geometries: Eight Families, Four Checks, Sixteen Graded Pairings",
+           "Matthew Lach · Independent Researcher · 4 December 2026", 3, True, []))
+    pirm_md5 = hashlib.md5(open(pirm_pdf, "rb").read()).hexdigest()
+    wpirm = _witness_row("INDEX-AND-LEDGER-OF-POSITIVE-GEOMETRIES.pdf")
+    check("papers: its PDF is carried as the file beside it and is byte-identical to the copy released under its present title, mirrored ok-adopted; the first release, under the manuscript's title, is another row and not its witness",
+          (pirm["pdf"]["md5"], pirm["pdf"]["bytes"], pirm["pdf"].get("witness"),
+           wpirm == _manifest_row("/INDEX-AND-LEDGER-OF-POSITIVE-GEOMETRIES.pdf"), wpirm and (wpirm["md5"], wpirm["status"]),
+           (_manifest_row("/THE-POSITIVITY-INVARIANT-RELATIONAL-MANIFOLD.pdf") or {}).get("md5") not in (None, pirm_md5)),
+          (pirm_md5, os.path.getsize(pirm_pdf), {"status": "ok-adopted", "md5": pirm_md5, "match": True}, True, (pirm_md5, "ok-adopted"), True))
+    check("papers: it links 19 arXiv identifiers and prints no DOI", (pirm["arxiv"], pirm["doi"]), (19, 0))
     check("papers: the index of first-order indexes paper comes from the research tree with its commit, four citations of unpublished material masked and its PDF withheld",
           (pp[3]["tree"]["path"], bool(pp[3]["tree"]["commit"]), pp[3]["pdf"], bool(pp[3]["pdf_note"]), sum(m["count"] for m in pp[3]["masked"]), sorted({m["kind"] for m in pp[3]["masked"]})),
           ("research/paper/THE-INDEX-OF-FIRST-ORDER-INDEXES.md", True, None, True, 8, ["a citation of an unpublished record", "a member's file name", "a path into the unpublished store", "the research tree's directory"]))
@@ -4794,6 +4926,73 @@ def selftest(warp_root=WARP_ROOT):
                "gr-qc/0411023" in eir_full["arxiv"], 'href="https://arxiv.org/abs/gr-qc/0411023"' in eir_full["html"]), (True, True, True, True))
         check("papers: a list item's lazy continuation line stays in its item: the premises P1 to P4 are one list, P1 whole",
               ("anti-de Sitter radius ℓ) and no other scale.</li><li><b>P2.</b>" in eir_full["html"], "<p>anti-de Sitter radius" in eir_full["html"]), (True, False))
+    c26_full = next((p for p in full_papers if p["slug"] == "constants"), None)
+    if c26_full:
+        c26_dir = os.path.join(REPO, "research/warp-drive/paper/constants26")
+        c26_lines = open(os.path.join(c26_dir, "PAPER.md"), encoding="utf-8").read().split("\n")
+        with open(os.path.join(c26_dir, "FIGURES.tsv"), encoding="utf-8") as fh:
+            c26_figs = [(os.path.basename(r["file"]), r["md5"]) for r in csv.DictReader(fh, delimiter="\t")]
+        check("papers: the twenty-six constants paper cites nothing from the books, measured by the guard with its own section marks excluded",
+              (c26_full["book_citations"], c26_full["own_section_marks"], c26_full["own_terms"]), ([], [r"§\s?\d"], []))
+        check("papers: its render carries every heading of the source, its fourteen tables and its three figures",
+              ([h["text"] for h in c26_full["headings"]], c26_full["html"].count("<table"), c26_full["html"].count("<img ")),
+              ([re.sub(r"[*_`]", "", ln.lstrip("#").strip()) for ln in c26_lines if ln.startswith("#")], 14, 3))
+        check("papers: its figures are the three its own figure record names, md5 for md5",
+              sorted((os.path.basename(f["file"]), f["md5"]) for f in c26_full["figures"]), sorted(c26_figs))
+        check("papers: its fourteen established results are one list numbered through, the completed hypothesis's five consequences another, and its five open questions a third",
+              [x.count("<li>") for x in re.findall(r"<ol>.*?</ol>", c26_full["html"], flags=re.S)], [14, 5, 5])
+        check("papers: its card says what the text is -- the paper as seated -- and not that the author wrote it so; every other research-tree paper keeps the author's lead",
+              (c26_full["note"].startswith("the paper as seated, from the repository's research tree rather than the store"),
+               "as the author wrote it" in c26_full["note"],
+               all(p["note"].startswith("the paper as the author wrote it") for p in full_papers if p["slug"] not in ("constants", "pirm") and p.get("tree"))),
+              (True, False, True))
+    pirm_full = next((p for p in full_papers if p["slug"] == "pirm"), None)
+    if pirm_full:
+        pirm_dir = os.path.join(REPO, "research/warp-drive/paper/pirm")
+        pirm_lines = open(os.path.join(pirm_dir, "PAPER.md"), encoding="utf-8").read().split("\n")
+        with open(os.path.join(pirm_dir, "FIGURES.tsv"), encoding="utf-8") as fh:
+            pirm_figs = [(os.path.basename(r["file"]), r["md5"]) for r in csv.DictReader(fh, delimiter="\t")]
+        check("papers: the positive-geometry index paper cites nothing from the books, measured by the guard with its own section marks excluded",
+              (pirm_full["book_citations"], pirm_full["own_section_marks"], pirm_full["own_terms"]), ([], [r"§\s?\d"], []))
+        check("papers: its render carries every heading of the source, its seven tables and its three figures",
+              ([h["text"] for h in pirm_full["headings"]], pirm_full["html"].count("<table"), pirm_full["html"].count("<img ")),
+              ([re.sub(r"[*_`]", "", ln.lstrip("#").strip()) for ln in pirm_lines if ln.startswith("#")], 7, 3))
+        check("papers: its figures are the three its own figure record names, md5 for md5",
+              sorted((os.path.basename(f["file"]), f["md5"]) for f in pirm_full["figures"]), sorted(pirm_figs))
+        check("papers: its six results are one list numbered through, and a subscript written with an underscore is printed as written, not as emphasis",
+              ([x.count("<li>") for x in re.findall(r"<ol>.*?</ol>", pirm_full["html"], flags=re.S)], "G_N" in pirm_full["html"], "1/X_d" in pirm_full["html"],
+               [x for x in re.findall(r"<i>(.*?)</i>", pirm_full["html"], flags=re.S) if "_" in x]),
+              ([6], True, True, []))
+        pirm_tables = re.findall(r"<table.*?</table>", pirm_full["html"], flags=re.S)
+        check("papers: its ledger is a column of labels and four columns of prose, heading and cells marked to wrap, and its table of counts has no such column",
+              (pirm_tables[5].count('<th class="wrap">'), pirm_tables[5].count('<td class="wrap">'), pirm_tables[5].count("<td>"), pirm_tables[1].count('class="wrap"')),
+              (4, 32, 8, 0))
+        check("papers: its card says the paper as seated, as the twenty-six constants paper's does",
+              (pirm_full["note"].startswith("the paper as seated, from the repository's research tree rather than the store"), "as the author wrote it" in pirm_full["note"]),
+              (True, False))
+    # a loose list: before this was read, each item of a numbered list written with blank lines between
+    # its items was a list of its own, and a browser numbered every one of them 1
+    check("papers: a list written with blank lines between its items is one list; a list of the other kind, a paragraph or a rule ends it",
+          [md_to_html(t, {"img": lambda a, b: ""})[0] for t in ("1. a\n\n2. b\n\n3. c\n", "1. a\n\n- b\n", "- a\n\n- b\n\ntext\n\n- c\n", "1. a\n\n---\n\n2. b\n")],
+          ["<ol><li>a</li><li>b</li><li>c</li></ol>", "<ol><li>a</li></ol>\n<ul><li>b</li></ul>", "<ul><li>a</li><li>b</li></ul>\n<p>text</p>\n<ul><li>c</li></ul>", "<ol><li>a</li></ol>\n<hr>\n<ol><li>b</li></ol>"])
+    # a column of prose: every cell of a table had been set on one line, which suits a table of figures and made
+    # a table of sentences a few lines each several screens wide (the tower paper's verification record 5,347 px
+    # in a frame of 648). A column wraps when its longest body cell, read as text, is over PROSE_CELL characters
+    check("papers: a table's column wraps when a cell of its body is over %d characters as text -- heading and every cell marked; at the limit it does not, and markup is not counted" % PROSE_CELL,
+          [md_to_html(t, {"img": lambda a, b: ""})[0].count('class="wrap"') for t in (
+              "| a | b |\n|---|---|\n| 1 | " + "x" * PROSE_CELL + " |\n",
+              "| a | b |\n|---|---|\n| 1 | " + "x" * (PROSE_CELL + 1) + " |\n| 2 | y |\n",
+              "| a | b |\n|---|---|\n| 1 | **" + "x" * (PROSE_CELL - 2) + "** |\n",
+              "| a | b |\n|---|---|\n| " + "x" * (PROSE_CELL + 1) + " | " + "y" * (PROSE_CELL + 1) + " |\n")],
+          [0, 3, 0, 4])
+    check("papers: so marked, the tower paper's verification record is three columns of prose and its table of counts none, and in every paper each cell opened is closed",
+          ([(t.count('<th class="wrap">'), t.count("<th>")) for q in full_papers if q["slug"] == "tower" for t in re.findall(r"<table.*?</table>", q["html"], flags=re.S)][-1:],
+           [(t.count('class="wrap"'), t.count("<td>")) for q in full_papers if q["slug"] == "tower" for t in re.findall(r"<table.*?</table>", q["html"], flags=re.S)][2:3],
+           all(q["html"].count("<td") == q["html"].count("</td>") and q["html"].count("<th") - q["html"].count("<thead") == q["html"].count("</th>") for q in full_papers if q.get("html"))),
+          ([(3, 0)], [(0, 42)], True))
+    check("papers: the tower paper's eight established results and the order-recovery paper's six are each one numbered list, as written",
+          [[x.count("<li>") for x in re.findall(r"<ol>.*?</ol>", q["html"], flags=re.S)] for slug in ("tower", "order-recovery") for q in full_papers if q["slug"] == slug],
+          [[8], [6, 2, 4, 3]])
     check("papers: an identifier inside a link's target is left to the link: one anchor, its URL whole",
           [_md_inline(t, {"img": lambda a, b: ""}).count("<a ") for t in ("[Deser](https://arxiv.org/abs/gr-qc/0411023v3)", "[Deser](https://arxiv.org/abs/gr-qc/0411023)", "see gr-qc/0411023v3", "doi:10.1007/JHEP02(2016)020.", "X ⊆ cl[L](X); cl[b](X) = X")], [1, 1, 1, 1, 0])
     check("papers: a header that is not flat key: value lines is not taken as front matter, and the text renders whole",
@@ -5320,6 +5519,14 @@ def verify(out_dir=OUT):
             print("  MISMATCH %s  manifest %s  ledger %s  on disk %s" % (f["file"], f["md5"], f["md5_recorded"], got))
         else:
             print("  %-52s ok (extracted/LEDGER.tsv md5)" % f["file"])
+    # a paper carries one PDF: one left under an earlier name would be served beside the paper's own
+    for q in (index.get("papers") or {}).get("papers", []):
+        pdir = os.path.join(out_dir, "papers", q["slug"])
+        named = os.path.basename(q["pdf"]["file"]) if q.get("pdf") else None
+        extra = sorted(f for f in (os.listdir(pdir) if os.path.isdir(pdir) else []) if f.lower().endswith(".pdf") and f != named)
+        if extra:
+            bad += 1
+            print("  STRAY PDF papers/%s: %s (the paper carries %s)" % (q["slug"], ", ".join(extra), named))
     print("VERIFY OK" if bad == 0 else "VERIFY FAILED")
     return 0 if bad == 0 else 1
 

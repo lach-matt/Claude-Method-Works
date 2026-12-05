@@ -7,7 +7,7 @@ researchers and students as a research tool, not a brochure.
 
 ```sh
 python3 tools/webindex.py             # write public/data/ from the instruments
-python3 tools/webindex.py --selftest  # 76 fixtures, nothing written
+python3 tools/webindex.py --selftest  # 400 fixtures, nothing written (about nine minutes)
 python3 tools/webindex.py --verify    # public/data/ against its own manifest and the sources
 cd public && python3 -m http.server   # then open http://localhost:8000/ — or open public/index.html directly
 ```
@@ -1144,7 +1144,7 @@ the image handler resolves each against the paper's own directory, copies it to
 research-tree papers had every image replaced by a placeholder, and that branch of the handler
 still does so for a paper without `own_figures`. The PDF beside each, in `papers/method/pdf/`, is the
 review render and is offered as a download with its md5. The card's note names the papers directory
-as the origin (`origin`). The selftest asserts the fifteen in order, that every one of the ten
+as the origin (`origin`). The selftest asserts the seventeen in order, that every one of the ten
 carries every figure it cites and its PDF, and that the guard measures zero book citations in each;
 the guard's name map (`PUBLIC_NAMES`) carries each paper's path so that the path the site prints
 resolves to the paper's short name and not to a file name.
@@ -1189,6 +1189,113 @@ at an escaped pipe. A Markdown link is read only where its target is an address 
 bare `[text](target)` rule had turned into six links to a page named X. No paper on the site uses
 a link of any other kind, and the selftest carries the case.
 
+**The twenty-six constants paper is the sixteenth** (`RESEARCH_PAPERS`:
+`research/warp-drive/paper/constants26/PAPER.md`, slug `constants`), seated 2026-12-04: the author's
+V13.1 manuscript read adversarially and repaired, and the first paper of the research tree in the
+house format of `papers/method/` — its directory carries the text, the check (`check.py`, 208
+obligations and 57 negative controls), the figures with their record, the source map and the audit.
+It is read from this checkout (`from_repo`) and carries its own figures (`own_figures`): three, each
+md5 measured at build and equal to its row of `FIGURES.tsv`. The title is the manuscript's own and
+the byline is the bold line under the thesis. Its PDF,
+`research/warp-drive/paper/pdf/HIERARCHY-OF-THE-26-CONSTANTS.pdf`, is the render of that text
+(`papers/method/render.py`). As first seated no released copy was claimed for it and the plate
+carried no `pdf.witness`. **The author's five decisions followed the same day** (the title kept; a
+neutrino benchmark of 1 meV; the readout hypothesis's four missing items supplied as a completion
+and set against published bounds, §9.2 and §9.3; the card's wording agreed; the release approved),
+and the PDF of that edition, 24 pages, was released to the Prints & Proofs folder — uploaded from
+this file through the Drive connector — and seated in the mirror by `drive_sync.py --adopt`, row
+`ok-adopted`, 833 → 834. The plate now carries the witness and the reader prints "matches the
+released copy". What that witness is: the mirror's copy is this file, and Drive returned its byte
+count; the Drive copy was not downloaded again. **A new render is a new file** (the render is not
+byte-deterministic), so the PDF is not re-rendered without a new release. **His two further decisions
+came later that day and made a second edition** (the completion kept, with its limit at the vacuum
+range read from the published exclusion curve; the chain, the bridges, the survey, the law clause by
+clause and the edition history restored in repaired form; the manifest appendix not carried, its
+content given as the ledger of §11): 35 pages, released as a second Drive file of the same title
+and adopted beside the first under its Drive id, 834 → 835. The mirror therefore holds two rows of
+that title, and the witness is read by `_witness_row`, which takes the copy Drive modified last
+whichever name it holds; for every other paper it returns the row `_manifest_row` did. The guard measures the
+paper's own section marks and nothing else, so it cites nothing from the books; `PUBLIC_NAMES`
+carries its path (`constants26/PAPER.md`), every house-format paper's file being `PAPER.md`. The
+selftest pins its source, commit, title, byline, the three figures against `FIGURES.tsv`, 14 tables,
+three numbered lists (14, 5, 5), the PDF's md5 and bytes and its witness, that the witness is the
+newer of the two releases, 36 arXiv and 5 DOI identifiers, and every heading.
+
+**The positive-geometry index paper is the seventeenth** (`RESEARCH_PAPERS`:
+`research/warp-drive/paper/pirm/PAPER.md`, slug `pirm`), seated 2026-12-04: the author's manuscript
+of 3 December 2026, *The Positivity-Invariant Relational Manifold (PIRM)*, read adversarially and
+repaired in the same house format — its directory carries the text, the check (`check.py`, 81
+obligations and 31 negative controls, importing the law's instrument and the constants paper's check
+by path), three figures with their record, the source map and the audit. The manuscript is an index
+of eight families of positive geometry set beside the constants index and the hierarchy law, with
+four checks it states and does not apply; the paper gives each check a definition a computation can
+decide, runs it on the smallest member of every family, and grades each of the sixteen pairings the
+index proposes. It is read from this checkout (`from_repo`) with its own figures (`own_figures`),
+each md5 measured at build and equal to its row of `FIGURES.tsv`; the title was the manuscript's own
+until the author changed it (below);
+`PUBLIC_NAMES` carries its path (`pirm/PAPER.md`). Its PDF, 22 pages, is the
+render of that text. It was seated first with no copy released — no row in the mirror, no
+`pdf.witness` on the plate, the reader offering the PDF without "matches the released copy" — and
+**released the same day on the author's approval**: uploaded from the repository's copy to the
+Prints & Proofs folder through the Drive connector (Drive id `16rsWnQcNzOSoanUV1I3XPfAngw0Kbsip`,
+424,179 bytes, not read back) and adopted in the mirror by `drive_sync.py --adopt`, row
+`ok-adopted`, 835 → 836, under the file name `THE-POSITIVITY-INVARIANT-RELATIONAL-MANIFOLD.pdf`.
+**The author retitled the paper on 2026-12-05**: *A Structural Index and Consistency Ledger of
+Positive Geometries: Eight Families, Four Checks, Sixteen Graded Pairings*, chosen from five
+suggestions (the paper's `AUDIT.md`, C.2); three sites of the text changed (the title line, the
+paragraph of §0 that glosses the title, the edition note) and §0 keeps the first name in one
+sentence. The retitled render, `research/warp-drive/paper/pdf/INDEX-AND-LEDGER-OF-POSITIVE-GEOMETRIES.pdf`
+(22 pages, 421,480 bytes), is named for the title so the two releases cannot be confused; it was
+uploaded and adopted the same way (Drive id `1JPjK6YTBO_g0GW9irDrtuA5yc2Pf-I3e`, 836 → 837). The
+first release is superseded: its row and copy stay in the mirror, the author removes the Drive file
+himself, and it is not the witness, since `_witness_row` looks a paper's PDF up by its file name.
+The slug, the address `#paper=pirm` and the site's short name are unchanged. A paper carries one
+PDF, and a renamed one would have left the superseded file in `data/papers/pirm/` to be served
+beside it, since a build only wrote into that directory: the build now clears a PDF there that the
+paper no longer carries and says so, and `--verify` fails on a stray one. The plate carries the
+new row as its witness, so **the PDF is not
+re-rendered without a new release**. The selftest pins
+its source, commit, title, byline, the three figures against `FIGURES.tsv`, 7 tables, one numbered
+list of six, the PDF's md5 and bytes and its witness (the one row of that name, `ok-adopted`, the
+same md5, and that the first release's row holds another md5), 19 arXiv identifiers and no
+DOI, every heading, and that a subscript written with an underscore where Unicode has no glyph
+(`G_N`, `1/X_d`) is printed as written and is inside no emphasis.
+
+**What this paper exposed in the reader, repaired for every paper.** The stylesheet sets every cell
+of a table on one line (`table.t td`: `white-space: nowrap`, the monospace face). That is right for
+the site's tables of figures and had been applied to the papers' tables of sentences too: this
+paper's ledger of eight rows was eight lines 4,143 px wide in a frame of 648, and the tower paper's
+verification record 5,347 px. `md_to_html` now marks a column as prose when any cell of its body,
+read as text, is longer than `PROSE_CELL` = 40 characters, and gives its heading and its cells the
+site's existing class for a cell that wraps (`wrap`); `style.css` lets a marked heading wrap and
+gives a marked cell a least measure of 15ch inside a paper, so that in a narrow frame the table
+scrolls in its `.tbl-wrap` instead of breaking at every word. A column of figures or labels is set as
+before. Measured over the sixteen papers already on the shelf: 1,734 cells and headings are marked,
+in fifteen papers (the Löwdin paper has no table), and with the class removed the render of each of
+the sixteen is byte for byte what it was. In the click-through's browser every table of this paper
+now fits its frame at 1400 px, and the tower paper's record does. The selftest carries four fixtures
+for the rule and pins this paper's ledger and the tower paper's record; `sitecheck.mjs` checks the
+ledger where a reader meets it.
+
+**What that paper exposed in the renderer, repaired for every paper.** A numbered list written with
+a blank line between its items — a loose list, as GitHub reads it — had been rendered as one list
+per item, and a browser numbers each of those 1. `md_to_html` now keeps a list open across blank
+lines when the next line that is not blank is an item of the same kind. Measured over the fifteen
+papers already on the shelf, two change and no other: the tower paper's eight one-item lists become
+one list of eight, and the order-recovery paper's ordered lists become four of 6, 2, 4 and 3 items;
+with adjacent lists joined, the old render of each is the new one. The selftest carries four
+fixtures for the rule and pins both papers' lists.
+
+**And in the stylesheet, on a phone.** The reader's layout is a grid, the contents beside the text
+above 720 px and over it below, and the text's track was `1fr`. A `1fr` track is never narrower than
+its content's min-content width, and a table's is its own width whatever its wrapper's `overflow`:
+at 390 px the widest table set the whole article at 540 px in a dialog 354 px wide, so the title and
+every line of every paper with a table ran past the right edge, and the reader had to pan the
+dialog to finish a sentence. The track is now `minmax(0, 1fr)` at both widths; the text is 306 px
+wide and each table scrolls in its `.tbl-wrap`, as that wrapper was written to do. No check had
+seen it, because the page itself never scrolled sideways — the dialog did. The click-through now
+measures the dialog (`docs/SITECHECK.md`).
+
 **Figures from the data.** The *Figures* dialog draws five figures in the browser, as SVG, from
 `index.js` when it opens — no image, no typed number, each caption naming its block and status,
 each downloadable as SVG stamped with the edition: the channel equation against every measured
@@ -1229,6 +1336,33 @@ element `.js` file's md5 against it, strips each wrapper and checks the payload'
 `payload_md5`, and checks every source's md5 against its record. A build removes any `index.json`
 or `elements/<Z>.json` of the earlier format so two copies of the index never sit side by side,
 and `--verify` reports any that reappear.
+
+**What a rebuild needs in a fresh checkout** (measured 2026-12-04, in a cloud session whose clone
+was shallow). Three things, none of which a plain `python3 tools/webindex.py` supplies, and the
+build exits 0 without any of them:
+
+- **The whole history.** The build asks git for the edition history and for each paper's last
+  commit. In a clone of depth 50 the history came back as 1 row where the site carries 63, and
+  every research-tree paper was stamped with the commit at the shallow boundary.
+  `git fetch --filter=blob:none --unshallow origin main` brings the commits and trees without the
+  blobs — about 5 MB here — and is enough.
+- **The research tree at its pinned commit.** The particle indexes and the two papers read from
+  that tree are stamped `27dd39c`, so the build is run with
+  `--warp-root <checkout of 27dd39c>/research/warp-drive --warp-commit 27dd39c`.
+  `git worktree add --detach <dir> 27dd39c` makes the checkout, 1.4 GB; a clone at `main` already
+  holds nearly all of its blobs and fetches the rest as it checks out. It has to be the whole tree:
+  the instruments read `recovered/` and `extracted/` beside their own directory. A build from this
+  checkout's own tree instead gives the same `particles.js` but for that one stamp, so the option
+  keeps a record, not a result.
+- **Python 3.11.** `sum` over floats has been compensated since 3.12, and under 3.13 one fixture's
+  last digit moves (`fixtures.equation_report.by_l[1].rms`, 0.1956628448548384 to
+  0.19566284485483842). Nothing else in the data differs, and the selftest passes under either;
+  `python3.11 tools/webindex.py …` keeps the digit the site has carried, and takes about nine
+  minutes where 3.13 takes about six and a half.
+
+Built that way on 2026-12-04, `particles.js`, `nuclides.js` and all 120 element files came out
+byte-identical to the ones on `main`; outside the papers only the build stamps moved, and the
+edition history gained the one commit made since the last build.
 
 ## Navigation
 
