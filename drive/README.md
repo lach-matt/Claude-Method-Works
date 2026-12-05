@@ -4,18 +4,21 @@ Byte-exact copies of the Google Drive folders **The Method Materials** (with its
 LOWDIN-DELIVERY-1, THREEBODY-DELIVERY-1, CORPUS, BUILD175-PARTS, Claude Memories, Claude Metadata,
 Claude Projects and Claude Chats) and **The Method Prints & Proofs**.
 
-**836 Drive files are mirrored here: 819 verified by md5 against the copy Drive served, 17 adopted
+**837 Drive files are mirrored here: 819 verified by md5 against the copy Drive served, 18 adopted
 by another route (`ok-adopted`).** An adopted file was seated by `drive_sync.py --adopt` because the
 route that carried it returned no Drive md5 to compare, so its byte count was checked and nothing
-more. The seventeen are `The Method Materials/warp drive theory.pdf`, two members of
+more. The eighteen are `The Method Materials/warp drive theory.pdf`, two members of
 `LOWDIN-DELIVERY-1/` (the addendum reply and the reissued manifest), the eleven PDFs the author
 released to `The Method Prints & Proofs/`, and a twelfth released there on the author's approval on
 2026-12-04, `HIERARCHY-OF-THE-26-CONSTANTS.pdf`, in its two editions of that day: the second, of 35
 pages, is held beside the first as
 `HIERARCHY-OF-THE-26-CONSTANTS__1sD9VUTU00sNvRp-2JrbI6OGJFiOGI87A.pdf` and **is the newer copy**,
 seated under its id because `--adopt` refuses a path another Drive id holds; and a thirteenth
-released there the same day, `THE-POSITIVITY-INVARIANT-RELATIONAL-MANIFOLD.pdf`. The first fourteen were
-each fetched by id through the Drive connector; the last three were uploaded through it from the
+released there the same day, `THE-POSITIVITY-INVARIANT-RELATIONAL-MANIFOLD.pdf`, with its retitled
+second release of 2026-12-05, `INDEX-AND-LEDGER-OF-POSITIVE-GEOMETRIES.pdf`, which **is the paper**:
+the first is superseded, and the author removes it from the Drive folder himself, after which this
+mirror still holds its row and copy until a sync pass prunes them. The first fourteen were
+each fetched by id through the Drive connector; the last four were uploaded through it from the
 repository's copy and not read back. None came from a pass over both folders, so these figures count what `MANIFEST.tsv` and `PENDING.tsv` hold: a
 file added to Drive and never fetched is in neither. The four still outstanding are listed
 in `PENDING.tsv` with the reason for each.

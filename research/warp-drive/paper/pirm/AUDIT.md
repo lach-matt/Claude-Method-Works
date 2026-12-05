@@ -1,4 +1,7 @@
-# AUDIT — The Positivity-Invariant Relational Manifold (PIRM)
+# AUDIT — A Structural Index and Consistency Ledger of Positive Geometries
+
+The audit of the manuscript *The Positivity-Invariant Relational Manifold (PIRM)* and of the paper made
+from it, which carries the title above by the author's decision (Part C).
 
 What the manuscript printed, what was measured, and what was done about each difference.
 Nothing here is in `PAPER.md`; the paper states results and this file records how they were reached.
@@ -84,7 +87,7 @@ Each row was held against the window's own papers, read in their arXiv first ver
 
 | | lines | printed | found | disposition |
 |---|---|---|---|---|
-| P29 | 1, 29 | "Manifold" | the object is a table of eight rows; no smooth structure is defined or used. Finding M24 of the constants audit is the same word | the title is kept, by the author's decision on the earlier paper, and §0 says what each word of it means here. Left to the author |
+| P29 | 1, 29 | "Manifold" | the object is a table of eight rows; no smooth structure is defined or used. Finding M24 of the constants audit is the same word | kept at first, by the author's decision on the earlier paper, with §0 saying what each word meant; then changed by the author (Part C). §0 keeps the first name in one sentence |
 | P30 | 1, 33 | "Positivity-Invariant" | the exact statements the manuscript lists hold for every positive input, and more: Theorem 1 holds with no sign condition at all, and the simplex identities for points in any position. Positivity is what makes each side a triangulation; it is not what makes the identity true | §0 and §3 |
 | P31 | 203 | VC-01: an invariance that "holds identically for arbitrary positive inputs" is bookkeeping | the family of inputs must be named. Factorisation of the planar cubic amplitude holds at every kinematic point and, among weighted sums over cubic trees, at exactly one point of the family | D4 and Proposition 1 |
 | P32 | 205 | VC-02: "… while keeping multi-parameter couplings intact" | the clause has no stated meaning | dropped; D5 and §4 say what is invariant and what is not |
@@ -133,7 +136,7 @@ read where the paper says something specific about it.
 
 | field | where its content is in the paper |
 |---|---|
-| framework name, acronym, role | the title and §0 |
+| framework name, acronym, role | §0, which gives the first name and its acronym; the title until the decision of Part C |
 | reference works | the reference list |
 | the three guardrails | §0, as what is and is not claimed |
 | the four checks | D4 to D7, and §3 to §6 |
@@ -280,3 +283,62 @@ a fallback font and are slightly heavier than the text.
 - **Everything beyond the smallest members.** Each window is tested on its smallest non-trivial case:
   five and six points, six vertices, chains of up to four sites (six for the count of terms), trees
   of up to seven leaves. No statement is made about larger ones except where a proposition is proved.
+
+---
+
+## Part C — the author's decisions
+
+### C.1 The release (4 December 2026)
+
+Asked once the paper was seated, the author approved the release. The render of that day,
+`THE-POSITIVITY-INVARIANT-RELATIONAL-MANIFOLD.pdf` (22 pages, 424,179 bytes, md5
+`a04f25289e1352b5a132e19a2eb653f3`), was uploaded to the Prints & Proofs folder through the Drive
+connector from the repository's copy (Drive id `16rsWnQcNzOSoanUV1I3XPfAngw0Kbsip`), not read back,
+and adopted in the mirror (`ok-adopted`).
+
+### C.2 The title (5 December 2026)
+
+Finding P29 left the title to the author. Asked whether to merge, he asked for suggestions instead.
+Five were put to him, each with its reason:
+
+| | title | what it does |
+|---|---|---|
+| 1 | A Structural Index and Consistency Ledger of Positive Geometries: Eight Families, Four Checks, Sixteen Graded Pairings | the manuscript's own subtitle promoted, with the paper's three counts |
+| 2 | The Positivity Index and Relational Matrix (PIRM): A Structural Index and Consistency Ledger Across Eight Families of Positive Geometry | keeps the acronym and changes what it stands for |
+| 3 | One Identity Among Sixteen: An Index of Positive Geometries Against the Constants Index and the Hierarchy Law | leads with the finding |
+| 4 | The Positivity-Invariant Relational Manifold (PIRM): An Index and Consistency Ledger of Eight Positive Geometries | the name kept, the subtitle trimmed |
+| 5 | the manuscript's title, unchanged | |
+
+**He chose the first.** The reasons given for a change were P29 and P30, and a third: the subtitle
+listed "Dual-Basis Bookkeeping" and "Multi-Language Closures" as things the index ranges across,
+and they are the two earlier papers the windows are set beside.
+
+What changed in `PAPER.md`, and nothing else did:
+
+| site | before | after |
+|---|---|---|
+| the title line | the manuscript's title | the chosen title |
+| §0, fourth paragraph | "The title is kept as the index was named, and its words mean the following here": six glosses | what each word of the new title names (Table 1, Table 6, the windows, D4 to D7, Tables 4 and 5), then one sentence giving the first name and its acronym and what each of its words describes |
+| §9, Edition | "the manuscript of the same title" | the manuscript named, and the present title said to be the author's |
+
+**Reader pass over the changed text.** Each statement of the new paragraph was held against the
+paper: the index is Table 1 and the ledger Table 6; D4 to D7 are the four checks in order; Tables 4
+and 5 hold eight pairings each, sixteen in all, every one graded under D9; the three glosses of the
+first name are the earlier paragraph's, unchanged in substance. A first draft of the paragraph
+ended "no invariance under a group is claimed". That is false, since Proposition 2 is an invariance
+under the Möbius group, and the clause was removed before the render. The three counts of the title
+are the abstract's.
+
+**What did not change.** `check.py` (81 obligations, 31 negative controls, 0 failed), the figures
+and their record, the date and byline, the directory name and the paper's address on the site.
+The lint returns 0 hits.
+
+**The render and the second release.** The new render is 22 pages, 421,480 bytes, md5
+`cc3e886286183e5ae2c74a65486525e7`. The page breaks are those of B.4, with the title line of Table 6
+still at the foot of page 17; the running head carries the new title. The file is named for the
+title, `../pdf/INDEX-AND-LEDGER-OF-POSITIVE-GEOMETRIES.pdf`, so that the two releases cannot be
+confused. It was uploaded to the Prints & Proofs folder the same way (Drive id
+`1JPjK6YTBO_g0GW9irDrtuA5yc2Pf-I3e`), not read back, and adopted (`ok-adopted`). The first release is
+superseded; the author said he would remove it from the Drive folder himself. The mirror keeps its
+row and its copy until a sync pass prunes them, since the manifest is written only by the sync tool.
+

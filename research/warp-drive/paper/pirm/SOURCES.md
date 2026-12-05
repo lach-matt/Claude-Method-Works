@@ -1,8 +1,10 @@
 # SOURCES.md — provenance map for pirm (not published)
 
-Paper: `PAPER.md`, "The Positivity-Invariant Relational Manifold (PIRM): A Structural Index and
-Consistency Ledger Across Positive Geometries, Dual-Basis Bookkeeping, and Multi-Language Closures".
-Prepared 2026-12-04 from the author's manuscript of the same title, dated 3 December 2026, by
+Paper: `PAPER.md`, "A Structural Index and Consistency Ledger of Positive Geometries: Eight
+Families, Four Checks, Sixteen Graded Pairings". Prepared 2026-12-04 from the author's manuscript
+"The Positivity-Invariant Relational Manifold (PIRM): A Structural Index and Consistency Ledger
+Across Positive Geometries, Dual-Basis Bookkeeping, and Multi-Language Closures", dated 3 December
+2026, and retitled by the author on 2026-12-05 (`AUDIT.md` Part C), by
 adversarial verification, repair and reformatting into the house paper format
 (`papers/method/PAPER-SPEC.md`). `AUDIT.md` records what was found; this file records where each part
 of the paper comes from, what was changed, and what is left to the author.
@@ -126,7 +128,7 @@ Stasheff, Bott and Taubes.
 
 | | what was done | why |
 |---|---|---|
-| the title | kept as the manuscript has it | the author kept the title of the earlier paper against the same finding (the word "Manifold"); §0 says what each word means here |
+| the title | kept as the manuscript had it, until the author changed it (below) | the author kept the title of the earlier paper against the same finding (the word "Manifold") |
 | the date | 4 December 2026 | the day the paper was prepared; the manuscript is dated 3 December |
 | the manifest entry | not carried; nothing names it | the author's ruling on the earlier paper's manifest appendix. Its content is in Tables 1 to 6 (`AUDIT.md` A.8) |
 | the anchors | given as the two earlier papers are published | the manuscript cites the unpublished constants manuscript by section labels its published edition does not have (`AUDIT.md` A.7) |
@@ -137,8 +139,6 @@ Stasheff, Bott and Taubes.
 
 ## Still left to the author
 
-- **The title.** It is the manuscript's. The paper's content is an index and a ledger; "Manifold" and
-  "Positivity-Invariant" are explained in §0 and neither is used as a term afterwards.
 - **Date and byline.**
 - **The name of the eighth window**, and whether the manuscript's wider intent for it (optimisation,
   log-concavity) should be taken up with sources of its own. Nothing was found in the cited
@@ -149,9 +149,19 @@ Stasheff, Bott and Taubes.
 
 ## Settled by the author since
 
-- **The release** (4 December 2026). `../pdf/THE-POSITIVITY-INVARIANT-RELATIONAL-MANIFOLD.pdf`, the
-  render of `PAPER.md` (22 pages, 424,179 bytes, md5 `a04f25289e1352b5a132e19a2eb653f3`), was
-  released to the Prints & Proofs folder on the author's approval: uploaded from this repository's
-  copy through the Drive connector (Drive id `16rsWnQcNzOSoanUV1I3XPfAngw0Kbsip`), not read back,
-  and adopted in the mirror by `drive_sync.py --adopt` (`ok-adopted`). The PDF is therefore not
-  re-rendered without a new release.
+- **The release** (4 December 2026). The render of `PAPER.md` under the manuscript's title,
+  `THE-POSITIVITY-INVARIANT-RELATIONAL-MANIFOLD.pdf` (22 pages, 424,179 bytes, md5
+  `a04f25289e1352b5a132e19a2eb653f3`), was released to the Prints & Proofs folder on the author's
+  approval: uploaded from this repository's copy through the Drive connector (Drive id
+  `16rsWnQcNzOSoanUV1I3XPfAngw0Kbsip`), not read back, and adopted in the mirror by
+  `drive_sync.py --adopt` (`ok-adopted`).
+- **The title** (5 December 2026). The author chose "A Structural Index and Consistency Ledger of
+  Positive Geometries: Eight Families, Four Checks, Sixteen Graded Pairings" from five suggestions
+  (`AUDIT.md` C.2). Three sites of `PAPER.md` changed: the title line, the paragraph of §0 that
+  glosses the title, and the edition note of §9. §0 keeps the first name, the Positivity-Invariant
+  Relational Manifold (PIRM), in one sentence. The directory and the site address keep `pirm`.
+- **The second release** (5 December 2026). The retitled paper's render,
+  `../pdf/INDEX-AND-LEDGER-OF-POSITIVE-GEOMETRIES.pdf` (22 pages, 421,480 bytes, md5
+  `cc3e886286183e5ae2c74a65486525e7`), was uploaded and adopted the same way (Drive id
+  `1JPjK6YTBO_g0GW9irDrtuA5yc2Pf-I3e`) and is the paper. The first release is superseded; the author
+  removes it from the Drive folder himself. The PDF is not re-rendered without a new release.
