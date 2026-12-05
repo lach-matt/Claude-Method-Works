@@ -342,7 +342,8 @@ section's new lines at most 120, the pointer line 95 once resolved.
 lem:tl5-hfomega-fam, lem:tl5-hfomega-mixed, def:tl5-hfomega-constants and rem:tl5-hfomega-what by label, all in Section
 57.41, so after sec:tl5-hfomega is the earliest place, and it is the end of the chapter. There is no other place to
 weigh: before sec:tl5-hfomega every one of these citations would point forward. sec:tl5-hfphi (Section 57.39) is not
-used; its remark mentions 𝔨_dir (87:10632–10633) and needs no change (Comparison).
+used and does not mention 𝔨_dir; the introduction of sec:tl5-hfpi mentions it (87:10632–10633) and needs no change
+(Comparison).
 
 *5. Order and re-basing.* The section is built on round 25's theorems as merged at 928c49a5, thm:tl5-hfomega4 and
 thm:tl5-hfomega: its constants are those with index Ω formed with 𝔨_dir^Λ in place of 𝔨_dir and, at level four, with
@@ -384,12 +385,12 @@ thm:tl5-hfomega. Exactly where:
   𝔨_dir (1 − κκ′) ε_g of lem:tl5-hfpi-words (87:10788, proof 87:10811–10813), in 𝔟_Π of lem:tl5-hfpi-c1 (87:10823), in
   its hypothesis on 𝒟 (87:10849) and its proof (87:10878, 10904), in 𝒟_γ(𝔙)² ≤ 𝔨_dir (1 − κκ′) ε_g of
   lem:tl5-hfomega-fam (c) (87:11188, proof 87:11217) and in 𝔜_(o,t) (eq:tl5-hfomega-factors, 87:11231, proof 87:11272).
-  The other sites are text about it: rem:tl5-hfphi-what (87:10632–10633), rem:tl5-hfpi-what (87:10995–10998, 11011) and
-  the setting of lem:tl5-hfpi-words and lem:tl5-hfomega-fam (87:10775, 11169), none a bound. Through 𝔟_Π it reaches
-  C₁^Π[·] (eq:tl5-hfpi-c1, the minimum of 𝔟_o and 𝔟_Π under the supremum), so C₁^Π(𝔚), C₁^Π, C₁^(Γ,Π), C₁^(υ,Π)(ΓB) and
-  C₁^(υ,Π); and through the set Σ^Π, on which 𝔟_Π ≤ 𝔟_o for all the families (87:10843–10844), the function s_Π (∂_γ^1
-  on Σ^Π, |∂_γ| elsewhere) and C_(1,ϱ)^Π. 𝔟_Π and 𝔜_(o,t) are nondecreasing in 𝔨_dir (c₁ > 0); Σ^Π can only grow as
-  𝔨_dir falls, so s_Π and C_(1,ϱ)^Π can only fall (lem:tl5-hflambda-dir (c));
+  The other sites are text about it: the introduction of sec:tl5-hfpi (87:10632–10633), rem:tl5-hfpi-what
+  (87:10995–10998, 11011) and the setting of lem:tl5-hfpi-words and lem:tl5-hfomega-fam (87:10775, 11169), none a bound.
+  Through 𝔟_Π it reaches C₁^Π[·] (eq:tl5-hfpi-c1, the minimum of 𝔟_o and 𝔟_Π under the supremum), so C₁^Π(𝔚), C₁^Π,
+  C₁^(Γ,Π), C₁^(υ,Π)(ΓB) and C₁^(υ,Π); and through the set Σ^Π, on which 𝔟_Π ≤ 𝔟_o for all the families
+  (87:10843–10844), the function s_Π (∂_γ^1 on Σ^Π, |∂_γ| elsewhere) and C_(1,ϱ)^Π. 𝔟_Π and 𝔜_(o,t) are nondecreasing in
+  𝔨_dir (c₁ > 0); Σ^Π can only grow as 𝔨_dir falls, so s_Π and C_(1,ϱ)^Π can only fall (lem:tl5-hflambda-dir (c));
 - at N = 4, 𝔛^Λ_(1,t) ≤ 𝔛^Ω_(1,t) for every t, pointwise under the supremum (lem:tl5-hflambda-split, 𝔨₀^j ≤ 𝔨₂^j and
   (x + y)^(1/2) ≤ x^(1/2) + y^(1/2)), and 𝔜^Λ_(o,t) ≤ 𝔜_(o,t) for every option; so S_M^Λ ≤ S_M^Ω and 𝔯_M^Λ ≤ 𝔯_M^Ω for
   every choice of options, the same choice on both sides. For a choice admissible in products, S_M^Λ ≤ S_M^Π and 𝔯_M^Λ ≤
@@ -434,8 +435,8 @@ read as a constant with index j; the split is stated with ϖ₁ and not with a f
 (87:2747). Near-clashes a reader may flag: the index Λ beside the background coefficients Λ_a (lem:tl5-hflambda-mixed's
 proof bounds the remainders "by a multiple of |Ψ_(σB)|" so as not to write a Λ_a beside 𝔛^Λ); the proof-local q beside
 the proof-local p and q of 87:3042 and 3582; λ_Λ and λ_G beside λ_M and the wavelength λ; y₊ and y₋ beside w₊ and w₋,
-which they are up to the factors √c Ω̂ and (cκ′)^(1/2) Ω̂/√c; 𝒱_g beside 𝒱, 𝒱_q, 𝒱_α and 𝒱^r of earlier sections
-(87:1834, 2441, 4327, 4396).
+which they are up to the factors √c Ω̂ and (cκ′)^(1/2) Ω̂/√c, and beside the proof-local y_± of lem:tl5-hftheta-quasi
+(87:9700–9715), both proof-local; 𝒱_g beside 𝒱, 𝒱_q, 𝒱_α and 𝒱^r of earlier sections (87:1834, 2441, 4327, 4396).
 
 **The fourteen sites of the range.** "[1/7, 7]" occurs on fourteen lines of chapter 87 and nowhere else as a range of υ
 (checked with Python: every line with "1/7"): lem:tl5-hfr-low (87:8590) and its proof (87:8622); def:tl5-hfr-constants
