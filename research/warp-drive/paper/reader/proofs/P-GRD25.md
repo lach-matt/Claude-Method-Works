@@ -211,11 +211,11 @@ pair o = (𝔲, (c₀, c₁)) with 𝔲 ∈ U_Ω and (c₀, c₁) one of the pai
     𝔜′_(o,t) := 7 (μ/ν)^(3/2) [𝔳₀⁶ R⁻³ c₁ (∂_γ^1)²]_t^(1/2) ς_t,
     𝔜^Ω_(2,t) := min(𝔜_(2,t) [𝔨₂]_t^(1/2), min [𝔳₀⁴ R⁻³ max(c₀ 𝔨₀^j, c₁ 𝔨_γ)]_t^(1/2)),      {#eq:tl5-hfomega-factors}
 
-the inner minimum over the 𝔲 ∈ U_Ω and the pairs (c₀, c₁) of [[lem:tl5-hfomega-transport]] with r = 2 and this 𝔲, and
-𝔜_(∘,t) := 𝔜^l_(1,t) [𝔨₂]_t^(1/2), 𝔜′_(∘,t) := 𝔜′^l_(1,t). A choice of options assigns an option o_t to each t ∈ [−10,
-u*], each option being assigned on a Borel set; it is admissible if 𝔜_(o_t,t) ≤ 𝔜_(∘,t) and 𝔜′_(o_t,t) ≤ 𝔜′_(∘,t) for
-every t. For a choice put 𝔜^Ω_(1,t) := 𝔜_(o_t,t) and 𝔜′^Ω_(1,t) := 𝔜′_(o_t,t), and, with w_t, 𝔠^Mq₁, 𝔠^Mq₂, 𝔛′^u_(2,t),
-𝔜″^u_(1,t) and 𝔜″^u_(2,t) as in [[def:tl5-hfu-constants]],
+the inner minimum over the 𝔲 ∈ U_Ω and the pairs (c₀, c₁) of [[lem:tl5-hfomega-transport]] with r = 2 and this 𝔲,
+omitted when U_Ω is empty, and 𝔜_(∘,t) := 𝔜^l_(1,t) [𝔨₂]_t^(1/2), 𝔜′_(∘,t) := 𝔜′^l_(1,t). A choice of options assigns an
+option o_t to each t ∈ [−10, u*], each option being assigned on a Borel set; it is admissible if 𝔜_(o_t,t) ≤ 𝔜_(∘,t) and
+𝔜′_(o_t,t) ≤ 𝔜′_(∘,t) for every t. For a choice put 𝔜^Ω_(1,t) := 𝔜_(o_t,t) and 𝔜′^Ω_(1,t) := 𝔜′_(o_t,t), and, with w_t,
+𝔠^Mq₁, 𝔠^Mq₂, 𝔛′^u_(2,t), 𝔜″^u_(1,t) and 𝔜″^u_(2,t) as in [[def:tl5-hfu-constants]],
 
     S_M^Ω := μ^(−3/2) ∫_(−10)^(u*) w_t (𝔠^Mq₁ 𝔛^Ω_(1,t) 𝔜^Ω_(1,t) + 𝔠^Mq₂ 𝔛^Ω_(2,t) 𝔜^Ω_(2,t)) dt,
     𝔯_M^Ω := μ^(−3/2) ∫_(−10)^(u*) w_t (𝔠^Mq₁ 𝔛^Ω_(1,t) (𝔜′^Ω_(1,t) ϱ + 𝔜″^u_(1,t) η₀)
@@ -383,9 +383,10 @@ zeroth-order constants with index Ω do not involve 𝔰₁, 𝔵^z, 𝔵^ψ or 
 𝔩_D^Ω, 𝔩_J^Ω, 𝔩_D^(Ω,∂), 𝔩_J^(Ω,∂) and ς_t, in the forms in which they enter 𝔩(𝔙), 𝔩_D^Π(𝔚) and 𝔩_J^Π(𝔚), which are
 nondecreasing in 𝔰₁, and through minima of such numbers; in [[lem:tl5-hfxi-theta]] (a), 𝔵^Π is formed with 𝔵^(ψ,Ξ), and
 the proof of [[lem:tl5-hfomega-fam]] holds with 𝔵^(ψ,Ξ), 𝔵^(z,Ξ) and X^(Θ,Ξ) in place of 𝔵^ψ, 𝔵^z and X^Θ, as that of
-[[lem:tl5-hfpi-words]] does; and (c) holds with s_Π replaced as in [[rem:tl5-hfpi-what]]. As for [[thm:tl5-hf]] and
-[[thm:tl5-hf4]], the hypotheses of [[thm:tl5-hfomega4]] and [[thm:tl5-hfomega]] are established in this paper for no
-background at 10 l5.
+[[lem:tl5-hfpi-words]] does; (c) holds with s_Π replaced as in [[rem:tl5-hfpi-what]]; and at level four (d) holds for a
+choice of options that is admissible with 𝔜_(o,t), 𝔜′_(o,t) and those of ∘ formed as in (a), ∘ at every t among them,
+its comparison with index ψ passing through the constants with index Π. As for [[thm:tl5-hf]] and [[thm:tl5-hf4]], the
+hypotheses of [[thm:tl5-hfomega4]] and [[thm:tl5-hfomega]] are established in this paper for no background at 10 l5.
 
 ### Placement
 
@@ -394,7 +395,8 @@ text. Old texts are quoted exactly from chapters/87-ten-l5.md at HEAD 3cd5e417 (
 the same file as at 96871520; 3cd5e417 adds notes/reviews/R-RIG-AUD1.md only), where sec:tl5-hfphi is merged as Section
 57.39 at 87:10469–10615 and sec:tl5-hfpi (P-GRD24) as Section 57.40 at 87:10617–11019, which ends the chapter. Line
 numbers serve only to find the place. HEAD is now 71fce03d, which adds three notes (RIG-FAST, RIG-S3, R-RIG-AUD2) and no
-chapter; chapter 87 is the same file, and item 3's numbers and checks were taken again on a fresh tree there.
+chapter; chapter 87 is the same file, and item 3's numbers and checks were taken again on a fresh tree there; for the
+fixed copy, on a fresh tree of 59f4c703, which adds this file and its report to 71fce03d.
 
 *1. Where the section goes.* The section above, from its heading (label sec:tl5-hfomega) through the last line of
 [[rem:tl5-hfomega-what]], is inserted at the end of [[ch:ten-l5]], after the last line of [[rem:tl5-hfpi-what]], the
@@ -419,17 +421,18 @@ The longer "and the products of level four" would be 126 characters; the section
 constants are defined in lem:tl5-hfomega-zero, lem:tl5-hfomega-mixed and def:tl5-hfomega-constants by reference to them.
 Merged at HEAD 3cd5e417 the section is Section 57.41, with Lemmas 57.319–57.323 (rot, zero, transport, fam, mixed),
 Definition 57.324, Theorems 57.325 (thm:tl5-hfomega4) and 57.326 (thm:tl5-hfomega), Remark 57.327 and the displays
-(57.229)–(57.236), after (57.221)–(57.228) of sec:tl5-hfpi; the chapter has 11,409 lines, the pointer line at 87:11020,
-a blank line at 87:11021 and the section, 388 lines, at 87:11022–11409 (merged chapter md5 3fb6278d, the same at both
-heads). Checks on a tree from git archive of 71fce03d so merged: lint.py --chapters 62 files, 5,482 labels, 0 hits;
-assemble.py --check 0 problems; the in-memory check of the assembled text [] 0; the longest resolved line of the paper
-121 characters, the section's new lines at most 120, the pointer line 95 once resolved.
+(57.229)–(57.236), after (57.221)–(57.228) of sec:tl5-hfpi; the chapter has 11,410 lines, the pointer line at 87:11020,
+a blank line at 87:11021 and the section, 389 lines, at 87:11022–11410 (merged chapter md5 b6e4459e, the same at both
+heads; these are the counts with the fixes of R-P-GRD25). Checks on a tree from git archive of 59f4c703 (71fce03d with
+this file and its report) so merged: lint.py --chapters 62 files, 5,482 labels, 0 hits; assemble.py --check 0 problems;
+the in-memory check of the assembled text [] 0; the longest resolved line of the paper 121 characters, the section's new
+lines at most 120, the pointer line 95 once resolved.
 
 *4. The place.* The section extends thm:tl5-hfpi4 and thm:tl5-hfpi and uses lem:tl5-hfpi-dir, eq:tl5-hfpi-dir,
-lem:tl5-hfpi-column, lem:tl5-hfpi-words and lem:tl5-hfpi-transport by label, and its remark cites lem:tl5-hfxi-theta and
-rem:tl5-hfpi-what; all of these are in Sections 57.38 and 57.40, so after sec:tl5-hfpi is the earliest place, and it is
-the end of the chapter. There is no other place to weigh: before sec:tl5-hfpi every one of these citations would point
-forward. sec:tl5-hfphi (Section 57.39) is not used.
+lem:tl5-hfpi-column, lem:tl5-hfpi-words, lem:tl5-hfpi-transport and def:tl5-hfpi-constants by label, and its remark
+cites lem:tl5-hfxi-theta and rem:tl5-hfpi-what; all of these are in Sections 57.38 and 57.40, so after sec:tl5-hfpi is
+the earliest place, and it is the end of the chapter. There is no other place to weigh: before sec:tl5-hfpi every one of
+these citations would point forward. sec:tl5-hfphi (Section 57.39) is not used.
 
 *5. Order and re-basing.* The section is built on round 24's theorems as merged at 37494e35, thm:tl5-hfpi4 and
 thm:tl5-hfpi: its constants are those with index Π with C_S^(f,j) and C_S^(h,j), in their forms with 𝔨_γ, replaced and,
@@ -443,8 +446,8 @@ def:tl5-hftheta-constants, thm:tl5-hf, thm:tl5-hf4 and thm:tl5-hfu. If another s
 first, this section goes after that one instead, the pointer line of item 2, unchanged, is appended to that section's
 closing remark in place of rem:tl5-hfpi-what, and the numbers of item 3 rise by its counts. If such a section changes a
 statement this one uses by label, the section is re-based on it. The last sentences of [[rem:tl5-hfomega-what]] cite
-lem:tl5-hfxi-theta, its parts (a) and (c), and the replacement of s_Π stated in rem:tl5-hfpi-what (87:11015–11018); if
-these change, so do those sentences.
+lem:tl5-hfxi-theta, its parts (a), (c) and (d), and the replacement of s_Π stated in rem:tl5-hfpi-what (87:11015–11018);
+if these change, so do those sentences.
 
 ### Comparison and the factors for the evaluation
 
@@ -464,11 +467,13 @@ theorem at its levels in the range where that one contains it; at N = 4 this hol
 - C_S^(f,Ω) ≤ C_S^(f,j) and C_S^(h,Ω) ≤ C_S^(h,j), these in their forms with 𝔨_γ (lem:tl5-hfomega-zero): the integrands
   are the minima of the two old entries and the new one, so the comparison is pointwise, with equality for Θ_Ω empty.
   C_S^(f,j) and C_S^(h,j) enter the constants with index Π (def:tl5-hfpi-constants, 87:10914–10926, on lem:tl5-hfj-face
-  (b), 87:9161–9162, and lem:tl5-hfa-zero, eq:tl5-hfa-cs, 87:8913–8917) only at the sites of def:tl5-hff-constants
+  (b), 87:9161–9162, and lem:tl5-hfa-zero, eq:tl5-hfa-cs, 87:8913–8917) at the sites of def:tl5-hff-constants
   (87:7924–7930): C_P⁰ = max(𝔤₁ C_S^(h,·), C_S^(f,·)) at the sites of lem:tl5-hfc-h and in 𝔎 and 𝔎₀, C_S^h in 𝔨_rec^p,
   and C_S^h for b = 0 and C_S^f for b ≥ 1 in 𝔐_p^(m), each with a nonnegative coefficient and through maxima, minima,
-  sums, products, integrals and suprema; C_S^j at the one word (C_S^a of eq:tl5-hfa-cs in its forms) and the parts with
-  η₀, C_(0,0)^h among them, keep their texts;
+  sums, products, integrals and suprema, and directly, with nonnegative coefficients, in 𝔨_rec^r at N = 4 and in
+  𝔨_rec^n(B) and 𝔨_rec^r(B) at N ≥ 6 (87:8640, 8281, 8593), which replace forms of 𝔨_rec^p and which the definition
+  reaches by "wherever these enter" (it names the 𝔨_rec(B)); C_S^j at the one word (C_S^a of eq:tl5-hfa-cs in its forms)
+  and the parts with η₀, C_(0,0)^h among them, keep their texts;
 - at N = 4, 𝔛^Ω_(1,t) ≤ 𝔛^u_(1,t) [𝔨₂]_t^(1/2), 𝔛^Ω_(2,t) ≤ 𝔛^u_(2,t) [𝔨₂]_t^(1/2) and 𝔜^Ω_(2,t) ≤ 𝔜_(2,t) [𝔨₂]_t^(1/2)
   for every t, as 𝔨₂′ ≤ 𝔨₂^j ≤ 𝔨₂ and the supremum of a sum is at most the sum of the suprema (lem:tl5-hfomega-mixed
   (b)); for an admissible choice also 𝔜^Ω_(1,t) ≤ 𝔜^l_(1,t) [𝔨₂]_t^(1/2) and 𝔜′^Ω_(1,t) ≤ 𝔜′^l_(1,t), so S_M^Ω ≤ S_M^Π
@@ -585,8 +590,8 @@ recovery at p, the counts, the thresholds and 𝔰₁, the forms and the rates.
      Ω in place of index Π, Θ_Ω, U_Ω and the choice fixed; the zeroth-order constants with index Ω do not involve 𝔰₁,
      𝔵^z, 𝔵^ψ or 𝔵^ψ_q; in the products these enter through 𝔩_D^Ω, 𝔩_J^Ω, 𝔩_D^(Ω,∂), 𝔩_J^(Ω,∂) and ς_t in the forms in
      which they enter 𝔩(𝔙), 𝔩_D^Π(𝔚) and 𝔩_J^Π(𝔚), nondecreasing in 𝔰₁, and through minima of such numbers; 𝔵^Π formed
-     with 𝔵^(ψ,Ξ) in (a), the proof of lem:tl5-hfomega-fam closing with 𝔵^(ψ,Ξ), 𝔵^(z,Ξ) and X^(Θ,Ξ); and (c) with s_Π
-     replaced as in rem:tl5-hfpi-what.
+     with 𝔵^(ψ,Ξ) in (a), the proof of lem:tl5-hfomega-fam closing with 𝔵^(ψ,Ξ), 𝔵^(z,Ξ) and X^(Θ,Ξ); (c) with s_Π
+     replaced as in rem:tl5-hfpi-what; and, at level four, (d) for a choice admissible with the numbers of (a).
    - Not drafted, as directed: recommendation 3 (SH_EX1, the exact count of E₁'s column, already in the text) is an
      evaluator matter and is not used in the runs below; recommendation 4 (the joint 𝔨_dir) is to be measured at the
      points of D̄ before it is drafted, and is neither drafted nor measured here (item 4).
@@ -614,10 +619,12 @@ recovery at p, the counts, the thresholds and 𝔰₁, the forms and the rates.
      the column of 𝔙₂ (HMAX ≥ every 𝔰₁ the runs take); the part with ϱ of 𝔜₁ as 2 dgam²/𝔲, at least the text's c₁
      (∂_γ^1)²; the forms of lem:tl5-hfomega-transport with 6ℓ_γ and ℓ_γ = 0, which are the text's;
    - SH_YCON = 1 admits an option of 𝔜₁ at a face only where its part with ϱ is at most the old one's in the evaluator's
-     forms, which holds exactly where 𝔲 ≥ 𝔲_M there; as both evaluator forms bound the text's in the same way, the
-     text's 𝔜′_(o,t) ≤ 𝔜′^l_(1,t) then holds, and the evaluator keeps the new option only where its 𝔜 is below the old
-     one in its own forms, so the text's 𝔜_(o,t) ≤ 𝔜^l_(1,t) [𝔨₂]_t^(1/2) is not certified there (item 4); with
-     SH_YCON = 0 the option is chosen on 𝔜 alone (SCOPE-H's ZS and ZSC, the free choice of the theorem);
+     forms, which holds exactly where 𝔲 ≥ 𝔲_M there; 𝔲 ≥ 𝔲_M gives the text's 𝔜′_(o,t) ≤ 𝔜′^l_(1,t) there, as c₁ ≤ 2𝔲⁻¹
+     ≤ 2𝔲_M⁻¹ and ∂_γ^1 ≤ |∂_γ|, and the evaluator keeps the new option only where its 𝔜 is below the old one in its own
+     forms, so the text's 𝔜_(o,t) ≤ 𝔜^l_(1,t) [𝔨₂]_t^(1/2) is not certified there (item 4); with SH_YCON = 0 the option
+     is chosen on 𝔜 alone (SCOPE-H's ZS and ZSC, the free choice of the theorem); so "admissible" below, for these runs,
+     means admissible in the evaluator's forms, which certifies the text's condition on the part with ϱ and not that on
+     𝔜;
    - order: seed 1 D_A / seed 2 D_A / seed 1 D* / seed 2 D*; baselines round 24's headline at c_* at u*: level six
      −26.710 / −24.520 / −35.744 / −30.986 (seed 1 D_A −26.70968, SCOPE-H's record with c_* at u*; the others are
      unmoved by c_*, 𝔰₁ below the cap or c_* exact), level four −20.544 / −19.475 / −27.150 / −23.952 (seed 1 D_A
@@ -633,16 +640,16 @@ recovery at p, the counts, the thresholds and 𝔰₁, the forms and the rates.
      decades away (round 24: 2.89 / 2.25 / 4.88 / 4.53). At the optimum C_P⁰ falls by 0.350 / 0.381 / (moved) / 0.454
      (log₁₀ 20.535 → 20.185, 17.891 → 17.510, 23.606 → 23.152), and the supremum of C_S^(h,·) by 0.380 / 0.428 / 0.474 /
      0.558 (the records' a_CSh_sup, against a fixed older form: −0.044 → −0.424, −0.027 → −0.455, −0.066 → −0.540,
-     −0.045 → −0.603); C₁ and the entry do not move where the optimum does not. Afterwards the entry 𝔐^(2) leads 𝔰_*'s
-     θ-weighted supremum, by 0.140 / 0.247 over C_P⁰ in D_A and 0.307 / 0.358 over C₁ in D* (C_P⁰ 0.058 / 0.067 below C₁
-     there).
+     −0.045 → −0.603); where the optimum does not move, C₁ does not, and the entry, which carries C_S^h and C_S^f
+     through 𝔐_p^(m), falls by 0.0013–0.0018. Afterwards the entry 𝔐^(2) leads 𝔰_*'s θ-weighted supremum, by 0.140 /
+     0.247 over C_P⁰ in D_A and 0.307 / 0.358 over C₁ in D* (C_P⁰ 0.058 / 0.067 below C₁ there).
    - Level four, thm:tl5-hfomega4 (route (𝔰)), Z1 and the S_M levers, the admissible choice (SH_YCON = 1; records _ZSY):
      −20.297 / −19.305 / −27.033 / −23.916, gains **+0.248 / +0.170 / +0.117 / +0.036** (+0.2478 / +0.1702 / +0.1166 /
      +0.0357). In D_A the closing binds, as in round 24, with 𝔰_* 0.049 / 0.058 decades away (round 24: 0.010 / 0.015),
-     at round 24's optimum; log₁₀ S_F falls 14.466 → 14.273 and 13.377 → 13.317, log₁₀ S_M 14.671 → 14.385 and 13.640 →
+     at round 24's optimum; log₁₀ S_F falls 14.466 → 14.272 and 13.377 → 13.317, log₁₀ S_M 14.671 → 14.385 and 13.640 →
      13.395, still the larger part, by 0.113 / 0.078 (0.205 / 0.262 in round 24), and the gain is the fall of the sum,
      0.248 / 0.170 (log₁₀ 14.882 → 14.634 and 13.829 → 13.659); with the old S_M at the new parameters the figure would
-     be −20.480 / −19.455, so at these parameters Z1 accounts for 0.064 / 0.020 and the S_M levers for the rest
+     be −20.480 / −19.455, so at these parameters Z1 accounts for 0.065 / 0.020 and the S_M levers for the rest
      (SCOPE-H's run of Z alone, re-optimised, gave +0.069 in seed 1 D_A, record). In D* 𝔰_* binds, the closing 0.119 /
      0.239 decades away; log₁₀ S_M falls 20.637 → 20.053 and 17.355 → 16.950 and S_F stays near 20.48–20.50 and
      17.34–17.36, so S_F is now the larger part by 0.444 / 0.389; the optimum moves (seed 1: the grid level x of 𝔵^z 0.6
@@ -738,4 +745,4 @@ recovery at p, the counts, the thresholds and 𝔰₁, the forms and the rates.
     eq:tl5-hfomega-closing4	paper/reader/proofs/P-GRD25.md@PENDING:300	P-GRD25, display	closing condition at N = 4: 4 eta_Omega^(-3/2)(delta_w + eta_Omega^(-1/2)(eps^Omega + eps_M^Omega))(S_F^Omega + S_M^Omega) < 1
     thm:tl5-hfomega	paper/reader/proofs/P-GRD25.md@PENDING:334	P-GRD25, Theorem	N >= 6: thm:tl5-hfpi (either route, either option) with Theta_Omega and the constants with index Omega; Y_sigma <= Y_Omega; each constant at most its index-Pi counterpart, equal for Theta_Omega empty; the hypotheses of thm:tl5-hfpi imply these
     eq:tl5-hfomega-closing	paper/reader/proofs/P-GRD25.md@PENDING:340	P-GRD25, display	closing condition at N >= 6: 4 eta_Omega^(-3/2)(delta_w + eta_Omega^(-1/2) eps^Omega) S_F^Omega < 1
-    rem:tl5-hfomega-what	paper/reader/proofs/P-GRD25.md@PENDING:352	P-GRD25, Remark	what changes; the theorem holds for every choice of options, containment needs both parts of an option at most those of o-circle; lem:tl5-hfxi-theta holds for thm:tl5-hfomega4 and thm:tl5-hfomega with index Omega, Theta_Omega, U_Omega and the choice fixed, x^Pi formed with x^(psi,Xi), and in its (c) s_Pi replaced as in rem:tl5-hfpi-what
+    rem:tl5-hfomega-what	paper/reader/proofs/P-GRD25.md@PENDING:352	P-GRD25, Remark	what changes; the theorem holds for every choice of options, containment needs both parts of an option at most those of o-circle; lem:tl5-hfxi-theta holds for thm:tl5-hfomega4 and thm:tl5-hfomega with index Omega, Theta_Omega, U_Omega and the choice fixed, x^Pi formed with x^(psi,Xi), and in its (c) s_Pi replaced as in rem:tl5-hfpi-what; at N = 4 its (d) for a choice admissible with the constants of its (a)
