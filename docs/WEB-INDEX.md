@@ -7,14 +7,16 @@ researchers and students as a research tool, not a brochure.
 
 ```sh
 python3 tools/webindex.py             # write public/data/ from the instruments
-python3 tools/webindex.py --selftest  # 400 fixtures, nothing written (about nine minutes)
+python3 tools/webindex.py --selftest  # 415 fixtures, nothing written (about nine minutes)
 python3 tools/webindex.py --verify    # public/data/ against its own manifest and the sources
+python3 tools/webindex.py --pages     # rewrite the plain pages, the sitemap and the robots file from data/papers.js
 cd public && python3 -m http.server   # then open http://localhost:8000/ — or open public/index.html directly
 ```
 
 Stdlib only on the Python side; no build step, no package manager, no framework on the web side.
 `public/index.html`, `public/style.css` and `public/script.js` are hand-written; everything under
-`public/data/` is generated and never hand-edited.
+`public/data/` is generated and never hand-edited, and so are `public/sitemap.xml` and
+`public/robots.txt`, the two generated files that stand outside it (see "Found by a search engine").
 
 ## What it shows
 
@@ -1321,6 +1323,72 @@ md5 recorded at build where the file is one blob (`papers.js`, the walk table co
 oldest first, with a note written for the site (`EDITION_NOTES`; the commit subjects are git's
 record and are not shipped) and a link to the commit. The Provenance panel shows all three, and
 the console answers `papers`, `figures`, `cite`, `history` and `glossary`.
+
+## Found by a search engine
+
+**The explorer alone cannot be found by one.** It is a single page. A paper opens in a dialog at an
+address that differs only after the `#`, which a search engine does not read as a page of its own
+(Google's guidance: a fragment must not change a page's content), and the paper's text sits in
+`data/papers.js`, loaded when a reader opens the dialog. Google Scholar's inclusion guidelines ask
+for the opposite of each of those: every paper at an address of its own with its text visible,
+reached by plain links and not by script, its bibliographic data in `citation_*` meta tags, and its
+PDF named by an absolute address **in the same directory as that page**.
+
+**So each held paper is also written as a plain page**, `data/papers/<slug>/index.html`, in the
+directory that already holds its PDF and its figures. The page and the dialog are two
+serialisations of one record of `data/papers.js`: nothing is rendered a second time and nothing is
+added to a paper's text. A page runs no script and uses the site's stylesheet (`body.plain`). Its
+head carries
+
+- `citation_title` and `citation_author`, the title of the record and the name the paper's own
+  title block prints (asserted per paper in the selftest);
+- `citation_publication_date`, **only where the paper's byline prints a date** — the paragraph of
+  its title block that names the author. Fourteen do. Three print none (the Löwdin paper, the
+  three-body paper and the index paper) and are given none: the generator supplies no date, and a
+  date printed elsewhere in a text is not taken for one. Scholar asks for a date, so until the
+  author states one for each, those three are the ones it is least likely to list;
+- `citation_pdf_url`, for the fourteen that carry a PDF — not for the two that have none, and not
+  for the index paper, whose PDF is withheld, which the page's footer says with what was masked;
+- a description (the paper's standfirst, else the first paragraph of its abstract, cut at a word
+  to 300 characters with the cut marked), Open Graph tags, a canonical link naming the page's own
+  address, and one JSON-LD `ScholarlyArticle` block, which is data for an indexer and the only
+  `script` element on the page.
+
+**Three more files make them reachable.** `data/papers/index.html` lists all seventeen with
+byline, description and plain links. `sitemap.xml`, at the site's root, names the explorer, the
+list, every page and every PDF — 33 addresses, no `lastmod`, since the build knows no date a page
+last changed that it could state honestly. `robots.txt` names the sitemap; **it is inert where the
+site is served today**, because a crawler reads that file only at the root of a host and
+`lach-matt.github.io/Claude-Method-Works/` is not one. It says so in its own comment and takes
+effect when the site has a domain of its own. `index.html` links the list in its markup (the
+Papers dialog's head, "Papers as pages"), where a crawler that runs no script finds it, and names
+its own address as canonical; each paper's reader view links its plain page, and each plain page
+links back to itself in the explorer.
+
+**They are generated, and checked like the rest.** A build writes them (`write_search_pages`), and
+removes a page left for a paper the site no longer holds. `--pages` rewrites them from
+`data/papers.js` as it stands, with no build. `--verify` re-derives every one from `data/papers.js`
+and holds the file on disk against it byte for byte and against the md5 the index records
+(`papers.pages`), and names a stray page. The selftest's `pages:` fixtures pin the tags per paper
+— the date map, the fourteen PDF addresses, the three undated — and that the page's own furniture
+passes the public-build guard; `tools/sitecheck.mjs`'s `pages` suite opens them in a browser with
+scripting off. Every link in a paper's text is a whole address (asserted), which is why the text
+needs no rewriting to stand at a second address; only a figure's `src` is shortened to stand beside
+the page.
+
+**What no build can do.** A search engine lists a site sooner when its owner registers it: Google
+Search Console and Bing Webmaster Tools each verify ownership with a file or tag placed under
+`public/` and then take the sitemap's address. That step is the author's, with his accounts. The
+PDFs' own metadata (no author field, a title with line breaks) can change only at a next release,
+since a released PDF is never re-rendered; a DOI is a deposit the author decides on.
+
+**Three render defects were found and repaired while these pages were built**, each of which the
+dialog had shown too: a paragraph a paper wraps in `<div class='abstract'>` printed its tags as
+text (the three-body paper's abstract; now `<p class="abstract">`), `<sup>`/`<sub>`/`<b>`/`<i>`
+written as HTML in a paper's text printed as text (the lattice paper's z<sup>q</sup>; now set as
+markup where bare and balanced, a code span and any other angle bracket staying text), and a
+card's byline was taken from the first bold paragraph that printed a middle dot, which for the
+occupation-law paper is its standfirst (now the name in bold and then the dot).
 
 ## Provenance
 
