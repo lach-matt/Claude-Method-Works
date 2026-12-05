@@ -1207,7 +1207,7 @@ the Lie derivatives of Ric(ĝ) along the commutation fields of the level-K estim
 on U_ij by sums of products of the suprema over U_ij of these derivatives with suprema there of explicit functions of
 the fields' jets and of the point ([[lem:tl5-hf-residual]], whose hypothesis on the f̃_ab holds by
 [[lem:appc-regular]]). With the weight φ of the weighted norm, formed as in [[prop:tl5-hf-linear]] from its admissible
-rates a_o, a_i ([[def:tl5-hf-norm]]; at level four those of [[def:tl5-hf4-constants]] and (b) of [[thm:tl5-hfpi4]]),
+rates a_o, a_i ([[def:tl5-hf-norm]]; at level four those of [[def:tl5-hf4-constants]] and (b) of [[thm:tl5-hfomega4]]),
 the targets of element (i, j) are
 
     f_ij := f e^(φ_ij/2),   ϱ_ij := ϱ_t/(2𝒢^ϱ_ij),                                                   {#eq:appc-target}
@@ -1234,14 +1234,23 @@ of element (i, j), over ab and |α| ≤ 4, with the μ of the case, and B^ϱ_ij 
 certificate is held against a number of its own element.
 
     case        ϱ_t          f            elements   B^ϱ_ij against ϱ_ij; B^Ξ_ij against f_ij
-    (1, D_A)    10^(−21.54)  10^(−21.55)  2 × 2      ⟨to be entered⟩ [[pending:computational-appc-1a]]
-    (2, D*)     10^(−24.74)  10^(−24.96)  2 × 2      ⟨to be entered⟩ [[pending:computational-appc-2d]]
-    (1, D*)     10^(−27.92)  10^(−28.15)  3 × 2      ⟨to be entered⟩ [[pending:computational-appc-1d]]
+    (1, D_A)    10^(−20.79)  10^(−21.17)  2 × 2      ⟨to be entered⟩ [[pending:computational-appc-1a]]
+    (2, D*)     10^(−24.88)  10^(−24.92)  2 × 2      ⟨to be entered⟩ [[pending:computational-appc-2d]]
+    (1, D*)     10^(−27.87)  10^(−28.04)  3 × 2      ⟨to be entered⟩ [[pending:computational-appc-1d]]
 
-The targets are those of the closing conditions of [[thm:tl5-hfpi4]] at level four with the constants evaluated
-for the three cases [[pending:computational-appc-targets]]; for the case (2, D_A) they are ϱ_t = 10^(−20.23)
-and f = 10^(−20.48). The values of f above were formed with 7^(j′/2) √15 ρ⁻¹ in place of the numbers 𝒢^Φ_(j′) of
-[[lem:tl5-hfphi-residual]] (b), and are re-formed with these; the numbers 𝒢^ϱ_ij are entered with the certificates
+The targets are those of the closing conditions of [[thm:tl5-hfomega4]] at level four with the constants evaluated for
+the three cases [[pending:computational-appc-targets]], formed with Θ_Ω = {0.3, 0.5, 0.7, 0.8, 0.9, 0.95, 0.98, 0.995},
+with U_Ω the 97 constant functions 10^(7k/96 − 2), k = 0, …, 96, and with the choice of options of
+[[lem:tl5-hfomega-mixed]] that takes for each t the option of least evaluated 𝔜_(o,t), ∘ among them, whatever its
+𝔜′_(o,t). The theorem holds for this choice, as for every choice; its comparison with the constants with index Π, which
+needs an admissible choice, is not used. For the case (2, D_A) the targets are ϱ_t = 10^(−20.14) and f = 10^(−20.18).
+For the case (2, D*) the targets of the closing conditions of [[thm:tl5-hfpi4]] at level four, with its own constants
+with index Π evaluated for that case, ϱ_t = 10^(−24.75) and f = 10^(−24.96), may be used instead of those of the table;
+the allocated targets f_ij and ϱ_ij are then formed from these by [[eq:appc-target]] in the same way, and certificates
+within the allocated targets formed from one of the two pairs meet the closing conditions of the theorem that gives
+that pair; the outcome of the case states which pair it is held against. The values of f above were formed with
+7^(j′/2) √15 ρ⁻¹ in place of the numbers 𝒢^Φ_(j′) of [[lem:tl5-hfphi-residual]] (b), and are re-formed with these;
+the numbers 𝒢^ϱ_ij are entered with the certificates
 [[pending:computational-appc-targets]].
 For each element [[sec:appc-spot]] also gives the parameters of its certificate: the box 𝔅, ρ, N, the coverings of
 [[lem:appc-analytic]] (i) and (ii), the numbers r_s, q_R and M, and the numbers B^(ab)_(ij,α).
@@ -1296,15 +1305,16 @@ item 2; assembler check: no problems).
 - The axis lemma, the residual along the commutation fields and the rates are cited: [[lem:tl5-cip-fields]] and
   [[lem:tl5-hf-residual]] are new lemmas of chapter 87 (proof file P-APPCPEND, merged with or before this appendix), and
   the weight with its rates is that of [[prop:tl5-hf-linear]], [[def:tl5-hf-norm]], [[def:tl5-hf4-constants]] and (b) of
-  [[thm:tl5-hfpi4]]. [[rem:appc-rhs-origin]] is reduced to its last two sentences: the identity it stated has no
+  [[thm:tl5-hfomega4]]. [[rem:appc-rhs-origin]] is reduced to its last two sentences: the identity it stated has no
   written derivation of the sequence of (c) itself, and neither the definition nor the certificate uses it.
 - [[pending:computational-appc-parameters]]: the parameters of [[sec:appc-parameters]] are provisional. For (1, D_A) the
   quantum is now p = 52 (B-SOLV §12), sized on the reference solution's tables ((p_ξ, p_v) = (28, 30), M = 124), not on
   the rule's output: on those tables at p = 52 the certified overlap on the interior ξ-strip is Λ₃ = 1.16 × 10⁻²⁵, and
   element (2,2), the same in both layouts, has the certified order-3 bound B₃ = 1.13 × 10⁻²³ (its own part and the
-  overlaps on that strip and the corner) against ϱ_t = 1.5 × 10⁻²², G0v's slightly stricter target (now
-  10^(−21.54) = 2.9 × 10⁻²²); its weighted bounds, formed at μ = 3 × 10⁻⁶, lie 8.7 decades below G0v's f, and by
-  deduction about eight below the present f at G0w's μ = 10⁻⁵, so f, though the smaller target, does not bind. These
+  overlaps on that strip and the corner) against ϱ_t = 1.5 × 10⁻²², G0v's stricter target (now
+  10^(−20.79) = 1.6 × 10⁻²¹); its weighted bounds, formed at μ = 3 × 10⁻⁶, lie 8.7 decades below G0v's f, and by
+  deduction about eight below G0w's f at its μ = 10⁻⁵, and further below the present f, looser by 0.58 decades
+  at that μ, so f, though the smaller target, does not bind. These
   overlaps were certified in the draft's layout A, whose first boxes reached u < −10 and v < 1/2; there the
   side-quadrant parts of the boxes carried the solution's continuation, to whose growth B-SOLV (§7.1, §12) attributes
   the floor of the overlap on the v-strip next to (2,1), 1.65 × 10⁻¹⁹ for every p ≥ 46. Layout B, which
@@ -1323,21 +1333,51 @@ item 2; assembler check: no problems).
   convergence is measured at the production M in every row; the remark [[rem:appc-rule-defined]] is then checked by the
   execution itself.
 - [[pending:computational-appc-targets]]: the targets of [[sec:appc-outcomes]] are the level-four rule targets of
-  [[thm:tl5-hfpi4]] (chapter 87, sec:tl5-hfpi, Section 57.40), each the bound divided by ten and rounded down to two
-  decimals, as SCOPE-H §2.4 reads them from round 24's records at the optimum μ = 10⁻⁵, 3 × 10⁻⁶, 10⁻⁶ and 3 × 10⁻⁵ for
-  (1, D_A), (2, D*), (1, D*) and (2, D_A), with c_* at u* (RIG-S2). f is the smaller in all four cases, by 0.009,
-  0.211, 0.237 and 0.248 decades. Later sharpenings cannot invalidate them: each later level-four theorem of the
-  chapter contains the earlier ones, its hypotheses following from theirs, so its targets are no stricter and a
-  residual within these meets its closing conditions too. For [[thm:tl5-hfpi4]] against [[thm:tl5-hftheta4]] the
-  theorem states it: each constant with index Π is at most the one with index Θ it replaces, and the hypotheses of
-  [[thm:tl5-hftheta4]] imply its own. Which theorem and which figures are settled; what stays open is the standing of
-  the evaluation. As for every earlier set, it takes each constant as its supremum over the grid points of the
-  evaluation (G0w §6; SCOPE-H the same), which is not a bound over the whole domain, and the appendix text does not
-  say so; the
-  coordinator decides whether the targets of a certificate may rest on it or the constants are bounded first. By the
-  author's decision of 2026-12-04 the constants are bounded first (proved, not sampled; sec:tl5-hfxi). With
-  sec:tl5-hfphi (P-RES2) the values of f are re-formed with the numbers 𝒢^Φ_(j′) of [[lem:tl5-hfphi-residual]] (b),
-  and the numbers 𝒢^ϱ_ij are entered with the certificates.
+  [[thm:tl5-hfomega4]] (chapter 87, sec:tl5-hfomega, Section 57.41) at the choice of options that [[sec:appc-outcomes]]
+  states, each the bound divided by ten and rounded down to two decimals. They are P-GRD25 §3's targets for the free
+  choice: from round 25's records ZSC in D_A and from SCOPE-H's records ZS in D*, which round 25's admissible runs ZSY
+  reproduce there to every digit, for f and for ϱ. Each run is at round 24's optimum μ = 10⁻⁵, 3 × 10⁻⁶, 10⁻⁶ and
+  3 × 10⁻⁵ for (1, D_A), (2, D*), (1, D*) and (2, D_A), the rest of the optimum chosen again, with c_* at u* (RIG-S2):
+  3/8 in D_A and 21/242 in D*, as the runs print. f is the smaller in all four cases, by 0.373, 0.039, 0.169 and 0.033
+  decades. For (2, D*) [[sec:appc-outcomes]] also allows the level-four rule targets of [[thm:tl5-hfpi4]] (sec:tl5-hfpi,
+  Section 57.40), with its own constants with index Π, as SCOPE-H §2.4 reads them from round 24's records at its optimum
+  μ = 3 × 10⁻⁶, with c_* = 21/242: there ϱ/10 = 10^(−24.7404) and f/10 = 10^(−24.9515), so ϱ_t = 10^(−24.75) and
+  f = 10^(−24.96), rounded down in the same way, f the smaller by 0.211 decades. The previous revision of this file
+  printed ϱ_t = 10^(−24.74) for that case, which is not rounded down. The choice is the evaluation's: Θ_Ω and U_Ω are
+  the evaluator's defaults, and on each face of its grid it takes the option of least 𝔜_(o,t) in its own forms, ∘ among
+  them, with no condition on 𝔜′_(o,t) (on a tie ∘, or among the options that of least weight, the first pair before the
+  second); for the option taken its forms bound the text's 𝔜_(o,t) and 𝔜′_(o,t) from above, so the figures are this
+  choice's targets or stricter (R-P-GRD25 §7). At its diagnostic level it takes in D_A the weights 87–121 and 52–87, an
+  order below the 768–1075 and 464–649 of the admissible runs. Later sharpenings cannot invalidate these targets: they
+  rest on [[thm:tl5-hfomega4]] alone, which holds for every choice of options, so a residual within them meets its
+  closing conditions with this choice whatever is proved later; the same holds for round 24's pair of (2, D*), which
+  rests on [[thm:tl5-hfpi4]] alone. No containment is claimed for the table's targets. [[thm:tl5-hfomega4]] states that
+  each constant with index Ω is at most the one with index Π it replaces, and that the hypotheses of [[thm:tl5-hfpi4]]
+  imply its own, only for an admissible choice. This choice is not admissible where the evaluation measures it, in D_A
+  at its diagnostic level 𝔵^z = 0.05, which is not the optimum's 0.14 and 0.06, the option taken depending on 𝔵^z: there
+  𝔜′_(o,t) exceeds 𝔜′_(∘,t) at some face by at least 10^0.19 and 10^0.21 in the text's form (at the optimum and in D* it
+  is not measured). Nor is the choice of round 25's admissible runs shown admissible in the text's sense: the evaluation
+  certifies its condition on 𝔜′ and not that on 𝔜. Containment compares the theorems at the same data, and the data of
+  these targets differ from round 24's as well: their optimum has moved in every case, while that of the admissible runs
+  has moved in D* only. In (2, D*) the table's ϱ_t is 0.137 decades stricter than round 24's and its f 0.036 looser, so
+  neither pair is looser in both targets; that is why round 24's pair is allowed there. In the other three cases the
+  table's pair is looser in both, in ϱ_t and f by 0.748 and 0.384 decades for (1, D_A), 0.048 and 0.117 for (1, D*) and
+  0.089 and 0.304 for (2, D_A), and no alternative is allowed. A later level-four theorem has targets no stricter than
+  these where it contains [[thm:tl5-hfomega4]] at this choice and these data, and no stricter than round 24's pair where
+  it contains [[thm:tl5-hfpi4]] at round 24's data; otherwise its targets are formed anew. Which theorems, which choice
+  and which figures are settled; what stays open is the standing of the evaluation. As for every earlier set, it takes
+  each constant as its supremum over the grid points of the evaluation (G0w §6; SCOPE-H and P-GRD25 the same), which is
+  not a bound over the whole domain, and it makes the choice of options on the faces of its grid only; the appendix text
+  does not say so. The coordinator decides whether the targets of a certificate may rest on it or the constants are
+  bounded first. By the author's decision of 2026-12-04 the constants are bounded first (proved, not sampled;
+  sec:tl5-hfxi). For this choice that route goes through (a) and (c) of [[lem:tl5-hfxi-theta]] as
+  [[rem:tl5-hfomega-what]] carries them over, which hold for every choice fixed with the other choices; its (d), the
+  comparison with index ψ, carries at level four only for an admissible choice, and so is not used here. On that route
+  the choice is first fixed at every t ∈ [−10, u*], each option on a Borel set as [[lem:tl5-hfomega-mixed]] requires,
+  not only on the faces of the grid, and the targets are formed with it. For round 24's pair the route goes through
+  [[lem:tl5-hfxi-theta]] as [[rem:tl5-hfpi-what]] carries it over, with the change to (c) stated there. With
+  sec:tl5-hfphi (P-RES2) the values of f are re-formed with the numbers 𝒢^Φ_(j′) of [[lem:tl5-hfphi-residual]] (b), and
+  the numbers 𝒢^ϱ_ij are entered with the certificates.
 - [[pending:computational-appc-1a]], [[pending:computational-appc-2d]], [[pending:computational-appc-1d]] and
   [[pending:computational-appc-spot]]: the certified outcomes and every ⟨to be entered⟩ slot of [[sec:appc-spot]]
   (digests of the cases, blocks and hand-off states, block sums, spot coefficients, the intermediate values of the first
@@ -1466,5 +1506,5 @@ draft; the draft's rows for sec:appc-format, eq:appc-linecheck, lem:appc-checks 
     sec:appc-norm	paper/reader/proofs/P-APPC2.md@PENDING:1197	P-APPC2, section	kept from P-APPC
     eq:appc-certificate	paper/reader/proofs/P-APPC2.md@PENDING:1201	P-APPC2, display	unchanged; certificate numbers stated rounded upward
     eq:appc-target	paper/reader/proofs/P-APPC2.md@PENDING:1213	P-APPC2, display	the element targets f_ij = f e^(phi_ij/2) and rho_ij = rho_t/(2 G^rho_ij); phi_ij the minimum of phi over the points of U_ij in the tilted domain; G^rho_ij = max_(|J|<=3) G^Phi_J (mu = 1) on the interior of U_ij
-    sec:appc-outcomes	paper/reader/proofs/P-APPC2.md@PENDING:1226	P-APPC2, section	targets rho_t (bound of rho / 10) and f (2f S_0[G] = bound of S[s_4] / 10) per case (round-24 rule targets / 10, SCOPE-H §2.4, thm:tl5-hfpi4); B^Xi_ij against f_ij, B^rho_ij against rho_ij; f to be re-formed with G^Phi_(j'); outcomes pending
-    sec:appc-spot	paper/reader/proofs/P-APPC2.md@PENDING:1249	P-APPC2, section	new; replaces sec:appc-specimen: constants entered, per-case slots pending
+    sec:appc-outcomes	paper/reader/proofs/P-APPC2.md@PENDING:1226	P-APPC2, section	targets rho_t (bound of rho / 10) and f (2f S_0[G] = bound of S[s_4] / 10) per case (round-25 rule targets / 10 at the free choice of options, P-GRD25 §3, thm:tl5-hfomega4; Theta_Omega, U_Omega and the choice stated; for (2, D*) the round-24 rule targets / 10 of thm:tl5-hfpi4, SCOPE-H §2.4, allowed instead); B^Xi_ij against f_ij, B^rho_ij against rho_ij; f to be re-formed with G^Phi_(j'); outcomes pending
+    sec:appc-spot	paper/reader/proofs/P-APPC2.md@PENDING:1258	P-APPC2, section	new; replaces sec:appc-specimen: constants entered, per-case slots pending
