@@ -2,27 +2,36 @@
 
 **Final build (2026-11-20).** Every chapter CONFIRMED. PAPER.md assembled (4,579 labels, 0 problems; paper lint 0 hits; md5 ed137936047ddf5c5bd45a2fe9fe4fa3); PDF 1,948 A4 pages, no element over the measure, committed as research/warp-drive/paper/pdf/FIVE-DIMENSIONAL-VAIDYA-READERS-EDITION.pdf.
 
-## Work in progress (2026-12-04, 18:45 UTC)
+## Work in progress (2026-12-05, 01:30 UTC)
 
-**Merged since the resumption** (chapter 87: 10,466 lines, 5,440 labels; lint 0 hits; assemble --check 0 problems):
+**Merged since the resumption** (chapter 87: 11,019 lines, 5,464 labels, 614 crosswalk rows; lint 0 hits;
+assemble --check 0 problems):
 - sec:tl5-hftheta (Section 57.37, round 23, P-GRD23): the thresholds, thm:tl5-hftheta4 and thm:tl5-hftheta;
 - sec:tl5-hfxi (Section 57.38, P-RIG0): the honest conversion of the residual and the constants, stated for a proved
   evaluation;
-- lem:tl5-hfxi-theta (Lemma 57.305, P-XITH): sec:tl5-hfxi extended to the round-23 theorems.
+- lem:tl5-hfxi-theta (Lemma 57.305, P-XITH): sec:tl5-hfxi extended to the round-23 theorems;
+- sec:tl5-hfphi (Section 57.39, P-RES2): the Lie derivatives of the residual bounded component by component,
+  lem:tl5-hfphi-residual;
+- sec:tl5-hfpi (Section 57.40, round 24, P-GRD24): the direction-resolved first-order step, thm:tl5-hfpi4 and
+  thm:tl5-hfpi.
+
+**Edited, not merged.** proofs/P-APPC2.md (Appendix C): targets per element, f_ij with the numbers 𝒢^Φ of
+lem:tl5-hfphi-residual and ϱ_ij = ϱ_t/(2𝒢^ϱ_ij); the constants are bounded first, by the author's decision.
+
+**Evaluated.** G0x (notes/reports/G0x.md): round 23 on top of round 22 at both levels, with the level-four targets.
 
 **Running.**
-- G0x: the evaluation of round 23 and the re-pinned targets (to notes/reports/G0x.md).
-- P-RES2: the residual conversion sharpened (writer); then a reader, then the merge.
-- P-GRD24: round 24, the direction-resolved first-order step (writer); merged after P-RES2.
-- The reference rerun s1C_r (layout B, M = 184): column 4 of 30, about 2 h per column on two threads.
-- Production segment 0 of (1, D_A) (rule run, two threads): 47 of 480 cells at 18:40 UTC, about 250 s per cell, so it
-  should end near 2026-12-06 00:00 UTC. Then seg_finish.sh 0 with the element file pushed to the checkpoint branch in
+- SCOPE-H: the scope of round 25 and the round-24 targets at level four (to notes/reports/SCOPE-H.md); then Appendix
+  C's table re-pinned to thm:tl5-hfpi4, and the round-25 writer.
+- RIG-S2: stage S2 of S-RIG, the thresholds of thm:tl5-hfpi4 and thm:tl5-hfpi proved in four cases at G0x's optimum
+  (to notes/reports/RIG-S2.md); then S3 (W), S4 (closing, ϱ and 𝒞_f) and S5 (on ĝ's elements).
+- The reference rerun s1C_r (layout B, M = 184): 5 of 30 columns done, about 3.5 to 3.8 h per column on two threads.
+- Production segment 0 of (1, D_A) (rule run, two threads): 144 of 480 cells at 01:21 UTC, about 255 s per cell, so it
+  should end near 2026-12-06 01:00 UTC. Then seg_finish.sh 0 with the element file pushed to the checkpoint branch in
   95 MB parts (the author's decision of 2026-12-04), and segments 1 to 5.
 
-**Next, in order.** Appendix C's targets re-pinned from G0x and its statement of ϱ_t with the factor 2 max 𝒢_J; the
-rigorous evaluation of the constants (stages S2 to S4 of S-RIG, by the author's decision that the targets are proved,
-not sampled); the post-processing of s1C_r and the v-strip against the target; the D* pilots; then the rebuild of
-PAPER.md and the PDF.
+**Next, in order.** Round 25; stages S3 to S5; the post-processing of s1C_r and the v-strip against the target; the
+D* pilots; the merge of Appendix C; then the rebuild of PAPER.md and the PDF.
 
 ## Earlier record (superseded by the section above)
 
