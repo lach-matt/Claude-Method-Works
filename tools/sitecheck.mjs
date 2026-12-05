@@ -36,7 +36,7 @@ const RAW = 'https://raw.githubusercontent.com/lach-matt/Claude-Method-Works/';
 // the files held against GitHub's copy before a commit's bytes are served
 const KEY_FILES = ['index.html', 'script.js', 'style.css', 'data/index.js', 'data/papers.js',
   'data/papers/everything-is-relative/EVERYTHING-IS-RELATIVE.pdf', 'data/papers/constants/HIERARCHY-OF-THE-26-CONSTANTS.pdf',
-  'data/papers/pirm/THE-POSITIVITY-INVARIANT-RELATIONAL-MANIFOLD.pdf'];
+  'data/papers/pirm/INDEX-AND-LEDGER-OF-POSITIVE-GEOMETRIES.pdf'];
 const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'application/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8',
   '.pdf': 'application/pdf', '.png': 'image/png', '.jpg': 'image/jpeg', '.svg': 'image/svg+xml', '.tsv': 'text/tab-separated-values; charset=utf-8',
   '.json': 'application/json', '.txt': 'text/plain; charset=utf-8' };
@@ -78,7 +78,7 @@ for (const vp of [DESK, PHONE]) scenario('papers', `the Papers dialog and Everyt
   await p.click('#btn-papers'); await W(p, 2500);
   const cards = await p.$$eval('.paper-card h3', (hs) => hs.map((h) => h.textContent));
   const held = await p.evaluate(() => (window.__mi.papers || []).filter((x) => x.held).length);
-  ok('every held paper has a card, Everything Is Relative the fifteenth, the twenty-six constants paper the sixteenth and the positive-geometry index paper last', cards.length === held && held >= 17 && cards[14] === 'Everything Is Relative' && /^Dynamical and Law-Deduced Hierarchy of the 26 Dimensionless Fundamental Constants/.test(cards[15]) && /^The Positivity-Invariant Relational Manifold \(PIRM\)/.test(cards[cards.length - 1]), { cards: cards.length, held, fifteenth: cards[14], sixteenth: cards[15], last: cards[cards.length - 1] });
+  ok('every held paper has a card, Everything Is Relative the fifteenth, the twenty-six constants paper the sixteenth and the positive-geometry index paper last', cards.length === held && held >= 17 && cards[14] === 'Everything Is Relative' && /^Dynamical and Law-Deduced Hierarchy of the 26 Dimensionless Fundamental Constants/.test(cards[15]) && /^A Structural Index and Consistency Ledger of Positive Geometries/.test(cards[cards.length - 1]), { cards: cards.length, held, fifteenth: cards[14], sixteenth: cards[15], last: cards[cards.length - 1] });
   await p.click('button[data-paper="everything-is-relative"]'); await W(p, 1500);
   const r = await p.evaluate(async () => {
     const a = document.querySelector('#paper-article'), pp = window.__mi.papers.find((x) => x.slug === 'everything-is-relative');
@@ -162,7 +162,7 @@ for (const vp of [DESK, PHONE]) scenario('papers', `the positive-geometry index 
   const f = await p.evaluate(() => { const b = document.querySelector('#papers-body'), a = document.querySelector('#paper-article'), t = [...a.querySelectorAll('.tbl-wrap')];
     return { body: [b.scrollWidth, b.clientWidth], article: Math.round(a.getBoundingClientRect().right), edge: Math.round(b.getBoundingClientRect().right),
       tables: t.length, scrolling: t.filter((w) => w.scrollWidth > w.clientWidth + 1).length }; });
-  ok('it opens at its own address under the author\'s title, with its byline', r.hash === '#paper=pirm' && r.h1 === 'The Positivity-Invariant Relational Manifold (PIRM): A Structural Index and Consistency Ledger Across Positive Geometries, Dual-Basis Bookkeeping, and Multi-Language Closures' && r.by === 'Matthew Lach · Independent Researcher · 4 December 2026', { hash: r.hash, h1: r.h1, by: r.by });
+  ok('it opens at its own address under the author\'s title, with its byline', r.hash === '#paper=pirm' && r.h1 === 'A Structural Index and Consistency Ledger of Positive Geometries: Eight Families, Four Checks, Sixteen Graded Pairings' && r.by === 'Matthew Lach · Independent Researcher · 4 December 2026', { hash: r.hash, h1: r.h1, by: r.by });
   ok('the contents carry every section heading', r.toc === r.heads && r.toc > 0, { toc: r.toc, heads: r.heads });
   ok('its three figures are served whole, each at the size the paper records', r.figs.length === 3 && r.figs.every((f, k) => f[0] === 200 && f[1] === r.figBytes[k]), { figs: r.figs, figBytes: r.figBytes });
   ok('its seven tables are drawn, and its six results are one list numbered through', r.tables === 7 && JSON.stringify(r.lists) === '[6]', { tables: r.tables, lists: r.lists });

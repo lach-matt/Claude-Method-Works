@@ -2,8 +2,8 @@ window.__mi = window.__mi || {}; window.__mi.index = {
  "meta": {
   "title": "The Master Index",
   "subtitle": "Every element on every axis of every index, each value carrying the status the data gives it",
-  "built": "2026-12-04T23:39:44+00:00",
-  "commit": "a655b848faf6",
+  "built": "2026-12-05T00:26:11+00:00",
+  "commit": "60fbe798cd2b",
   "generator": "tools/webindex.py over tools/populate.py",
   "names_note": "Element names are IUPAC labels for search only; they are not a figure of the index, which carries symbols.",
   "url": "https://lach-matt.github.io/Claude-Method-Works/",
@@ -12,9 +12,9 @@ window.__mi = window.__mi || {}; window.__mi.index = {
    "title": "The Master Index",
    "year": 2026,
    "url": "https://lach-matt.github.io/Claude-Method-Works/",
-   "commit": "a655b848faf6",
-   "text": "Lach, M. (2026). The Master Index, edition a655b848faf6. https://lach-matt.github.io/Claude-Method-Works/",
-   "bibtex": "@misc{lach2026_method_index,\n  author = {Lach, M.},\n  title = {The Master Index},\n  year = {2026},\n  howpublished = {\\url{https://lach-matt.github.io/Claude-Method-Works/}},\n  note = {edition a655b848faf6}\n}"
+   "commit": "60fbe798cd2b",
+   "text": "Lach, M. (2026). The Master Index, edition 60fbe798cd2b. https://lach-matt.github.io/Claude-Method-Works/",
+   "bibtex": "@misc{lach2026_method_index,\n  author = {Lach, M.},\n  title = {The Master Index},\n  year = {2026},\n  howpublished = {\\url{https://lach-matt.github.io/Claude-Method-Works/}},\n  note = {edition 60fbe798cd2b}\n}"
   },
   "history": [
    {
@@ -492,13 +492,20 @@ window.__mi = window.__mi || {}; window.__mi.index = {
     "files": 8,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/a655b848faf648d47a4cbb8481d39a64fafe4810",
     "note": null
+   },
+   {
+    "date": "2026-12-04",
+    "commit": "dfad569d",
+    "files": 3,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/dfad569d6df59eeb3f1560f91f97a8b92c73adfc",
+    "note": null
    }
   ]
  },
  "papers": {
   "file": "data/papers.js",
-  "bytes": 1567966,
-  "md5": "edaee4702749ebc61595a0bf3980ade0",
+  "bytes": 1568149,
+  "md5": "b466c01ddac1ca338e9210a90dd6735e",
   "protocol": "data/papers.js sets window.__mi.papers, loaded on demand",
   "papers": [
    {
@@ -1023,27 +1030,27 @@ window.__mi = window.__mi || {}; window.__mi.index = {
    },
    {
     "slug": "pirm",
-    "title": "The Positivity-Invariant Relational Manifold (PIRM): A Structural Index and Consistency Ledger Across Positive Geometries, Dual-Basis Bookkeeping, and Multi-Language Closures",
+    "title": "A Structural Index and Consistency Ledger of Positive Geometries: Eight Families, Four Checks, Sixteen Graded Pairings",
     "subtitle": "Matthew Lach · Independent Researcher · 4 December 2026",
     "author": "Lach, M.",
     "held": true,
-    "bytes": 78146,
-    "md5": "d35d488b2551bdc09ed476d48d4e4b07",
+    "bytes": 78451,
+    "md5": "ea03d96cd7edc51d85e35cfa75d50c04",
     "md5_recorded": null,
-    "words": 13963,
+    "words": 14020,
     "note": "the paper as seated, from the repository's research tree rather than the store: no ledger row records its md5, so the md5 is measured at build and the file's last commit is recorded beside it; nothing in it is edited for the site",
     "tree": {
      "path": "research/paper/pirm/PAPER.md",
-     "commit": "8e6cd9e3"
+     "commit": "60fbe798"
     },
     "pdf": {
-     "file": "papers/pirm/THE-POSITIVITY-INVARIANT-RELATIONAL-MANIFOLD.pdf",
-     "bytes": 424179,
-     "md5": "a04f25289e1352b5a132e19a2eb653f3",
-     "commit": "8e6cd9e3",
+     "file": "papers/pirm/INDEX-AND-LEDGER-OF-POSITIVE-GEOMETRIES.pdf",
+     "bytes": 421480,
+     "md5": "cc3e886286183e5ae2c74a65486525e7",
+     "commit": "60fbe798",
      "witness": {
       "status": "ok-adopted",
-      "md5": "a04f25289e1352b5a132e19a2eb653f3",
+      "md5": "cc3e886286183e5ae2c74a65486525e7",
       "match": true
      }
     },
@@ -1068,8 +1075,8 @@ window.__mi = window.__mi || {}; window.__mi.index = {
   },
   {
    "file": "data/papers.js",
-   "bytes": 1567966,
-   "md5": "edaee4702749ebc61595a0bf3980ade0",
+   "bytes": 1568149,
+   "md5": "b466c01ddac1ca338e9210a90dd6735e",
    "what": "the released papers, rendered"
   },
   {
@@ -1151,10 +1158,10 @@ window.__mi = window.__mi || {}; window.__mi.index = {
    "what": "Dynamical and Law-Deduced Hierarchy of the 26 Dimensionless Fundamental Constants: Dual-Basis Closure, RG Evolution, and UV Consistency Bounds, as a PDF; md5 measured at build, commit 5e50643d; byte-identical to the copy the author released to the witness folder"
   },
   {
-   "file": "data/papers/pirm/THE-POSITIVITY-INVARIANT-RELATIONAL-MANIFOLD.pdf",
-   "bytes": 424179,
-   "md5": "a04f25289e1352b5a132e19a2eb653f3",
-   "what": "The Positivity-Invariant Relational Manifold (PIRM): A Structural Index and Consistency Ledger Across Positive Geometries, Dual-Basis Bookkeeping, and Multi-Language Closures, as a PDF; md5 measured at build, commit 8e6cd9e3; byte-identical to the copy the author released to the witness folder"
+   "file": "data/papers/pirm/INDEX-AND-LEDGER-OF-POSITIVE-GEOMETRIES.pdf",
+   "bytes": 421480,
+   "md5": "cc3e886286183e5ae2c74a65486525e7",
+   "what": "A Structural Index and Consistency Ledger of Positive Geometries: Eight Families, Four Checks, Sixteen Graded Pairings, as a PDF; md5 measured at build, commit 60fbe798; byte-identical to the copy the author released to the witness folder"
   },
   {
    "file": "data/particles.js",

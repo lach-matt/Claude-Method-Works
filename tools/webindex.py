@@ -1155,10 +1155,12 @@ RESEARCH_PAPERS = {
     # figures, source map and audit. Read from the repository's own tree (from_repo), its figures from
     # its own directory (own_figures). Its PDF is the render of that text, released to the Prints &
     # Proofs folder on the author's approval the same day and adopted in the mirror (ok-adopted), so
-    # its plate carries that row as its witness and the PDF is not re-rendered without a new release
+    # its plate carries that row as its witness and the PDF is not re-rendered without a new release.
+    # Retitled by the author on 2026-12-05 and released again under a file name of the new title; the
+    # first release (THE-POSITIVITY-INVARIANT-RELATIONAL-MANIFOLD.pdf) stays in the mirror, superseded
     "research/warp-drive/paper/pirm/PAPER.md": {
         "slug": "pirm", "short": "the positive-geometry index paper",
-        "pdf": "research/warp-drive/paper/pdf/THE-POSITIVITY-INVARIANT-RELATIONAL-MANIFOLD.pdf", "from_repo": True, "own_figures": True,
+        "pdf": "research/warp-drive/paper/pdf/INDEX-AND-LEDGER-OF-POSITIVE-GEOMETRIES.pdf", "from_repo": True, "own_figures": True,
         "lead": "the paper as seated",
     },
 }
@@ -1538,7 +1540,14 @@ def papers_block(out_dir=OUT, write=True, log=print, warp_root=None):
                 pblob = fh.read()
             prel = "papers/%s/%s" % (slug, os.path.basename(spec["pdf"]))
             if write:
-                os.makedirs(os.path.join(out_dir, "papers", slug), exist_ok=True)
+                pdir = os.path.join(out_dir, "papers", slug)
+                os.makedirs(pdir, exist_ok=True)
+                # a paper carries one PDF. A file left under an earlier name of it (a retitled paper) is
+                # generated output this build no longer writes: it is cleared, and never served beside the new one
+                for f in sorted(os.listdir(pdir)):
+                    if f.lower().endswith(".pdf") and f != os.path.basename(spec["pdf"]):
+                        os.remove(os.path.join(pdir, f))
+                        log("  papers/%s: removed %s, a PDF this paper no longer carries" % (slug, f))
                 with open(os.path.join(out_dir, prel), "wb") as fh:
                     fh.write(pblob)
             pdf = {"file": prel, "bytes": len(pblob), "md5": hashlib.md5(pblob).hexdigest(), "commit": research_commit(spec["pdf"], wr)}
@@ -4866,20 +4875,21 @@ def selftest(warp_root=WARP_ROOT):
     # the seventeenth: the positive-geometry index paper, from the research tree beside its check, figures, source map and audit
     pirm = pp[16]
     pirm_src = "research/warp-drive/paper/pirm/PAPER.md"
-    pirm_pdf = os.path.join(REPO, "research/warp-drive/paper/pdf/THE-POSITIVITY-INVARIANT-RELATIONAL-MANIFOLD.pdf")
+    pirm_pdf = os.path.join(REPO, "research/warp-drive/paper/pdf/INDEX-AND-LEDGER-OF-POSITIVE-GEOMETRIES.pdf")
     check("papers: the positive-geometry index paper is read from the repository's own research tree, with that file's last commit and its md5 measured",
           (pirm["tree"]["path"], pirm["tree"]["commit"], pirm["md5"], probe["pirm"]["held"], probe["pirm"]["md5"]),
           ("research/paper/pirm/PAPER.md", _git_last_commit(pirm_src), hashlib.md5(open(os.path.join(REPO, pirm_src), "rb").read()).hexdigest(), True, pirm["md5"]))
     check("papers: its title is the author's and its byline its own; it carries three figures from its own directory and nothing masked",
           (pirm["title"], pirm["subtitle"], pirm["figures"], pirm["figures_ok"], pirm["masked"]),
-          ("The Positivity-Invariant Relational Manifold (PIRM): A Structural Index and Consistency Ledger Across Positive Geometries, Dual-Basis Bookkeeping, and Multi-Language Closures",
+          ("A Structural Index and Consistency Ledger of Positive Geometries: Eight Families, Four Checks, Sixteen Graded Pairings",
            "Matthew Lach · Independent Researcher · 4 December 2026", 3, True, []))
     pirm_md5 = hashlib.md5(open(pirm_pdf, "rb").read()).hexdigest()
-    wpirm = _witness_row("THE-POSITIVITY-INVARIANT-RELATIONAL-MANIFOLD.pdf")
-    check("papers: its PDF is carried as the file beside it and is byte-identical to the one copy released to the witness folder, mirrored ok-adopted",
+    wpirm = _witness_row("INDEX-AND-LEDGER-OF-POSITIVE-GEOMETRIES.pdf")
+    check("papers: its PDF is carried as the file beside it and is byte-identical to the copy released under its present title, mirrored ok-adopted; the first release, under the manuscript's title, is another row and not its witness",
           (pirm["pdf"]["md5"], pirm["pdf"]["bytes"], pirm["pdf"].get("witness"),
-           wpirm == _manifest_row("/THE-POSITIVITY-INVARIANT-RELATIONAL-MANIFOLD.pdf"), wpirm and (wpirm["md5"], wpirm["status"])),
-          (pirm_md5, os.path.getsize(pirm_pdf), {"status": "ok-adopted", "md5": pirm_md5, "match": True}, True, (pirm_md5, "ok-adopted")))
+           wpirm == _manifest_row("/INDEX-AND-LEDGER-OF-POSITIVE-GEOMETRIES.pdf"), wpirm and (wpirm["md5"], wpirm["status"]),
+           (_manifest_row("/THE-POSITIVITY-INVARIANT-RELATIONAL-MANIFOLD.pdf") or {}).get("md5") not in (None, pirm_md5)),
+          (pirm_md5, os.path.getsize(pirm_pdf), {"status": "ok-adopted", "md5": pirm_md5, "match": True}, True, (pirm_md5, "ok-adopted"), True))
     check("papers: it links 19 arXiv identifiers and prints no DOI", (pirm["arxiv"], pirm["doi"]), (19, 0))
     check("papers: the index of first-order indexes paper comes from the research tree with its commit, four citations of unpublished material masked and its PDF withheld",
           (pp[3]["tree"]["path"], bool(pp[3]["tree"]["commit"]), pp[3]["pdf"], bool(pp[3]["pdf_note"]), sum(m["count"] for m in pp[3]["masked"]), sorted({m["kind"] for m in pp[3]["masked"]})),
@@ -5509,6 +5519,14 @@ def verify(out_dir=OUT):
             print("  MISMATCH %s  manifest %s  ledger %s  on disk %s" % (f["file"], f["md5"], f["md5_recorded"], got))
         else:
             print("  %-52s ok (extracted/LEDGER.tsv md5)" % f["file"])
+    # a paper carries one PDF: one left under an earlier name would be served beside the paper's own
+    for q in (index.get("papers") or {}).get("papers", []):
+        pdir = os.path.join(out_dir, "papers", q["slug"])
+        named = os.path.basename(q["pdf"]["file"]) if q.get("pdf") else None
+        extra = sorted(f for f in (os.listdir(pdir) if os.path.isdir(pdir) else []) if f.lower().endswith(".pdf") and f != named)
+        if extra:
+            bad += 1
+            print("  STRAY PDF papers/%s: %s (the paper carries %s)" % (q["slug"], ", ".join(extra), named))
     print("VERIFY OK" if bad == 0 else "VERIFY FAILED")
     return 0 if bad == 0 else 1
 

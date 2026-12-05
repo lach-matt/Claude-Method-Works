@@ -1231,19 +1231,33 @@ of eight families of positive geometry set beside the constants index and the hi
 four checks it states and does not apply; the paper gives each check a definition a computation can
 decide, runs it on the smallest member of every family, and grades each of the sixteen pairings the
 index proposes. It is read from this checkout (`from_repo`) with its own figures (`own_figures`),
-each md5 measured at build and equal to its row of `FIGURES.tsv`; the title is the manuscript's own;
-`PUBLIC_NAMES` carries its path (`pirm/PAPER.md`). Its PDF,
-`research/warp-drive/paper/pdf/THE-POSITIVITY-INVARIANT-RELATIONAL-MANIFOLD.pdf`, 22 pages, is the
+each md5 measured at build and equal to its row of `FIGURES.tsv`; the title was the manuscript's own
+until the author changed it (below);
+`PUBLIC_NAMES` carries its path (`pirm/PAPER.md`). Its PDF, 22 pages, is the
 render of that text. It was seated first with no copy released — no row in the mirror, no
 `pdf.witness` on the plate, the reader offering the PDF without "matches the released copy" — and
 **released the same day on the author's approval**: uploaded from the repository's copy to the
 Prints & Proofs folder through the Drive connector (Drive id `16rsWnQcNzOSoanUV1I3XPfAngw0Kbsip`,
 424,179 bytes, not read back) and adopted in the mirror by `drive_sync.py --adopt`, row
-`ok-adopted`, 835 → 836. The plate now carries that row as its witness, so **the PDF is not
+`ok-adopted`, 835 → 836, under the file name `THE-POSITIVITY-INVARIANT-RELATIONAL-MANIFOLD.pdf`.
+**The author retitled the paper on 2026-12-05**: *A Structural Index and Consistency Ledger of
+Positive Geometries: Eight Families, Four Checks, Sixteen Graded Pairings*, chosen from five
+suggestions (the paper's `AUDIT.md`, C.2); three sites of the text changed (the title line, the
+paragraph of §0 that glosses the title, the edition note) and §0 keeps the first name in one
+sentence. The retitled render, `research/warp-drive/paper/pdf/INDEX-AND-LEDGER-OF-POSITIVE-GEOMETRIES.pdf`
+(22 pages, 421,480 bytes), is named for the title so the two releases cannot be confused; it was
+uploaded and adopted the same way (Drive id `1JPjK6YTBO_g0GW9irDrtuA5yc2Pf-I3e`, 836 → 837). The
+first release is superseded: its row and copy stay in the mirror, the author removes the Drive file
+himself, and it is not the witness, since `_witness_row` looks a paper's PDF up by its file name.
+The slug, the address `#paper=pirm` and the site's short name are unchanged. A paper carries one
+PDF, and a renamed one would have left the superseded file in `data/papers/pirm/` to be served
+beside it, since a build only wrote into that directory: the build now clears a PDF there that the
+paper no longer carries and says so, and `--verify` fails on a stray one. The plate carries the
+new row as its witness, so **the PDF is not
 re-rendered without a new release**. The selftest pins
 its source, commit, title, byline, the three figures against `FIGURES.tsv`, 7 tables, one numbered
 list of six, the PDF's md5 and bytes and its witness (the one row of that name, `ok-adopted`, the
-same md5), 19 arXiv identifiers and no
+same md5, and that the first release's row holds another md5), 19 arXiv identifiers and no
 DOI, every heading, and that a subscript written with an underscore where Unicode has no glyph
 (`G_N`, `1/X_d`) is printed as written and is inside no emphasis.
 
