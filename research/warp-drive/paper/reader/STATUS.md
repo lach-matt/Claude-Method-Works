@@ -2,7 +2,7 @@
 
 **Final build (2026-11-20).** Every chapter CONFIRMED. PAPER.md assembled (4,579 labels, 0 problems; paper lint 0 hits; md5 ed137936047ddf5c5bd45a2fe9fe4fa3); PDF 1,948 A4 pages, no element over the measure, committed as research/warp-drive/paper/pdf/FIVE-DIMENSIONAL-VAIDYA-READERS-EDITION.pdf.
 
-## Work in progress (2026-12-05, 08:55 UTC)
+## Work in progress (2026-12-05, 08:05 UTC)
 
 **Merged since the resumption** (chapter 87: 11,410 lines, 5,482 labels, 632 crosswalk rows; lint 0 hits;
 assemble --check 0 problems; the in-memory check [] 0):
