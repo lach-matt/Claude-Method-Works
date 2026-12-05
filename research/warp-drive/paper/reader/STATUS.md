@@ -2,10 +2,10 @@
 
 **Final build (2026-11-20).** Every chapter CONFIRMED. PAPER.md assembled (4,579 labels, 0 problems; paper lint 0 hits; md5 ed137936047ddf5c5bd45a2fe9fe4fa3); PDF 1,948 A4 pages, no element over the measure, committed as research/warp-drive/paper/pdf/FIVE-DIMENSIONAL-VAIDYA-READERS-EDITION.pdf.
 
-## Work in progress (2026-12-05, 01:30 UTC)
+## Work in progress (2026-12-05, 08:55 UTC)
 
-**Merged since the resumption** (chapter 87: 11,019 lines, 5,464 labels, 614 crosswalk rows; lint 0 hits;
-assemble --check 0 problems):
+**Merged since the resumption** (chapter 87: 11,410 lines, 5,482 labels, 632 crosswalk rows; lint 0 hits;
+assemble --check 0 problems; the in-memory check [] 0):
 - sec:tl5-hftheta (Section 57.37, round 23, P-GRD23): the thresholds, thm:tl5-hftheta4 and thm:tl5-hftheta;
 - sec:tl5-hfxi (Section 57.38, P-RIG0): the honest conversion of the residual and the constants, stated for a proved
   evaluation;
@@ -13,25 +13,31 @@ assemble --check 0 problems):
 - sec:tl5-hfphi (Section 57.39, P-RES2): the Lie derivatives of the residual bounded component by component,
   lem:tl5-hfphi-residual;
 - sec:tl5-hfpi (Section 57.40, round 24, P-GRD24): the direction-resolved first-order step, thm:tl5-hfpi4 and
-  thm:tl5-hfpi.
+  thm:tl5-hfpi;
+- sec:tl5-hfomega (Section 57.41, round 25, P-GRD25, reader R-P-GRD25: 0 M, 1 m, 5 n, fixed copy adopted): the
+  zeroth-order step through the leaves (level six) and the level-four products against their energies, thm:tl5-hfomega4
+  (for every choice of options; containment for an admissible choice) and thm:tl5-hfomega. Gains (s1 D_A / s2 D_A /
+  s1 D* / s2 D*): level six +0.209 / +0.134 / +0.065 / +0.029; level four +0.384 / +0.304 / +0.117 / +0.036 for the
+  free choice, +0.248 / +0.170 / +0.117 / +0.036 for the admissible one.
 
-**Edited, not merged.** proofs/P-APPC2.md (Appendix C): targets per element, f_ij with the numbers 𝒢^Φ of
-lem:tl5-hfphi-residual and ϱ_ij = ϱ_t/(2𝒢^ϱ_ij); the constants are bounded first, by the author's decision.
+**Edited, not merged.** proofs/P-APPC2.md (Appendix C), its targets pinned to round 24 (thm:tl5-hfpi4) at 96871520.
 
-**Evaluated.** G0x (notes/reports/G0x.md): round 23 on top of round 22 at both levels, with the level-four targets.
+**Constants proved, not sampled (S-RIG).** Proved: the caps on 𝔰₁ (RIG-S2, audited by RIG-AUD1), Λ^R_0 over D^κ in all
+four cases (RIG-COND), and the fast engine (RIG-FAST, audited by RIG-AUD2; its fixes adopted). Reports in notes/reports/
+and notes/reviews/.
 
 **Running.**
-- SCOPE-H: the scope of round 25 and the round-24 targets at level four (to notes/reports/SCOPE-H.md); then Appendix
-  C's table re-pinned to thm:tl5-hfpi4, and the round-25 writer.
-- RIG-S2: stage S2 of S-RIG, the thresholds of thm:tl5-hfpi4 and thm:tl5-hfpi proved in four cases at G0x's optimum
-  (to notes/reports/RIG-S2.md); then S3 (W), S4 (closing, ϱ and 𝒞_f) and S5 (on ĝ's elements).
-- The reference rerun s1C_r (layout B, M = 184): 5 of 30 columns done, about 3.5 to 3.8 h per column on two threads.
-- Production segment 0 of (1, D_A) (rule run, two threads): 144 of 480 cells at 01:21 UTC, about 255 s per cell, so it
-  should end near 2026-12-06 01:00 UTC. Then seg_finish.sh 0 with the element file pushed to the checkpoint branch in
-  95 MB parts (the author's decision of 2026-12-04), and segments 1 to 5.
+- A-APPC3: Appendix C's targets re-pinned to round 25 (which choice of options, and what containment still says).
+- SCOPE-K: the scope of round 26 (the entry 𝔐^(2) and the joint 𝔨_dir at level six; 𝔨_rec and S_M at level four).
+- RIG-LIE (the Lie letters and K₃) and RIG-S3 (W: rates, faces and C_P^v by branch and bound), stages S2–S3 of S-RIG.
+- The reference rerun s1C_r (layout B, M = 184): 7 of 30 columns done, about 4.5 h per column.
+- Production segment 0 of (1, D_A): 242 of 480 cells at 08:03 UTC, about 15 cells an hour beside the agents; it should
+  end near 2026-12-05 23:30 UTC. Then seg_finish.sh 0 with the element file pushed to the checkpoint branch in 95 MB
+  parts, and segments 1 to 5.
 
-**Next, in order.** Round 25; stages S3 to S5; the post-processing of s1C_r and the v-strip against the target; the
-D* pilots; the merge of Appendix C; then the rebuild of PAPER.md and the PDF.
+**Next, in order.** The reader of A-APPC3; round 26; stages S4 (closing, ϱ and 𝒞_f) and S5 (on ĝ's elements); the
+post-processing of s1C_r and the v-strip against the target; the D* pilots; the merge of Appendix C; then the rebuild of
+PAPER.md and the PDF.
 
 ## Earlier record (superseded by the section above)
 
