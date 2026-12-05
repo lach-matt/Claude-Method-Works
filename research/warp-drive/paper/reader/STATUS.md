@@ -2,7 +2,7 @@
 
 **Final build (2026-11-20).** Every chapter CONFIRMED. PAPER.md assembled (4,579 labels, 0 problems; paper lint 0 hits; md5 ed137936047ddf5c5bd45a2fe9fe4fa3); PDF 1,948 A4 pages, no element over the measure, committed as research/warp-drive/paper/pdf/FIVE-DIMENSIONAL-VAIDYA-READERS-EDITION.pdf.
 
-## Work in progress (2026-12-05, 21:00 UTC)
+## Work in progress (2026-12-05, 21:15 UTC)
 
 **Merged since the resumption** (chapter 87: 11,713 lines, 5,496 labels, 646 crosswalk rows; lint 0 hits;
 assemble --check 0 problems; the in-memory check [] 0):
@@ -41,30 +41,32 @@ and notes/reviews/.
   recovery entry only where the first factor is D̂²h, 𝔷 only where it is needed), and at both levels a bound of the
   same-level part of the coupling row of C₁ with no Schur factor. SCOPE-L priced them at +0.079 / +0.280 at level four
   D_A (seed 1 / seed 2, a model of the count) and +0.006 to +0.039 elsewhere.
-- DZ-FIX: the pinned targets recomputed with proved DZ1, ZT, DZ2 and Gram 𝔷 in place of the evaluator's hard-coded
-  values, three of which RIG-S3-A2 found below the proved suprema; it says whether Appendix C must be re-pinned. All
-  four pinned cases reproduce exactly before the patch. The correction alone tightens the targets, by 0.07 at (1, D*)
-  and 0.04 at (2, D_A); the correction with the proved tightenings loosens them, by 0.14 at (1, D*), 0.26 at (1, D_A)
-  and 0.12 at (2, D_A), and keeps round 24's (2, D*) pair at its pinned choice of options.
+- DZ-FIX2, the follow-up of DZ-FIX: over which set the text needs the first derivatives of the fields (the evaluation
+  looks at points outside D^κ in the D* cases, where the proved suprema over D^κ do not apply), the D* targets rerun
+  with inputs valid at every point the evaluation looks at, the Gram constant alone, and a port of the proved inputs to
+  round 27's program.
 - The reference rerun s1C_r (layout B, M = 184): 9 of 30 columns done, about 5 h per column.
 - Production segment 0 of (1, D_A): 399 of 480 cells at 19:44 UTC; it should end near 2026-12-06 01:30 UTC. Then
   seg_finish.sh 0 with the element file pushed to the checkpoint branch in 95 MB parts, and segments 1 to 5.
 
-**Done since 13:35.** SCOPE-L (notes/reports/SCOPE-L.md): at level four D_A, 97 % of S_F is the word-by-word term, which
-pays 7², the Gram constant 𝔷 and the recovery entry on every monomial; counting the products by kind takes most of it,
-and products over the words for every monomial (S1) would take more, at the length of a lemma as long as the one it
-replaces. A bound of the coupling row with no Schur factor reaches every case. No other construction of the recovery
-entry was found: the present one is at its floor for the seven fields, and everywhere but level four D_A the figure is
-bound by it, 0.14 to 0.36 decade ahead of the next entry. The rule for 𝔫 has nothing left. RIG-LIE2
+**Done since 13:35.** DZ-FIX (notes/reports/DZ-FIX.md): with the proved DZ1, ZT, DZ2 and Gram 𝔷 every pinned target of
+Appendix C holds, looser by +0.26, +0.13, +0.14 and +0.12 decades for (1, D_A), (2, D*), (1, D*), (2, D_A); round 24's
+(2, D*) pair holds at its own choice of options. The margin is the proved DZ2, about half the old estimate; the
+corrections alone would have broken six pins. SCOPE-L (notes/reports/SCOPE-L.md): at level four D_A, 97 % of S_F is the
+word-by-word term, which pays 7², the Gram constant 𝔷 and the recovery entry on every monomial; counting the products by
+kind takes most of it, and products over the words for every monomial (S1) would take more, at the length of a lemma as
+long as the one it replaces. A bound of the coupling row with no Schur factor reaches every case. No other construction
+of the recovery entry was found: the present one is at its floor for the seven fields, and everywhere but level four D_A
+the figure is bound by it, 0.14 to 0.36 decade ahead of the next entry. The rule for 𝔫 has nothing left. RIG-LIE2
 (notes/reports/RIG-LIE2.md): proved lower bounds of K₃ in every case (3,791; 8,614; 6,945; 12,753); G0x's floats are
 wrong in all four, and (1, D*) is the tight case, at ×1.33 below its threshold. The K₃ cover costs 26–130 core-hours per
 seed. By the author's decision of 2026-12-05 (notes/DECISIONS.md) the cores go, after segment 0, to production segments
 1 to 5 and then to the cover, s1C_r keeping its share.
 
-**Next, in order.** Appendix C re-pinned once DZ-FIX reports (round 26 moves the level-four targets of (1, D_A) by
-0.01–0.02, of the D* cases by at most 0.01); round 27's reader and merge; production segments 1 to 5, then the K₃ cover;
-stages S3 (W with the letters), S4 (closing, ϱ and 𝒞_f) and S5 (on ĝ's elements); the post-processing of s1C_r and the
-v-strip against the target; the D* pilots; the merge of Appendix C; then the rebuild of PAPER.md and the PDF.
+**Next, in order.** Round 27's reader and merge; the level-four targets evaluated with rounds 26 and 27 and the proved
+inputs together, then one re-pin of Appendix C (the present pins hold meanwhile); production segments 1 to 5, then the
+K₃ cover; stages S3 (W with the letters), S4 (closing, ϱ and 𝒞_f) and S5 (on ĝ's elements); the post-processing of s1C_r
+and the v-strip against the target; the D* pilots; the merge of Appendix C; then the rebuild of PAPER.md and the PDF.
 
 ## Earlier record (superseded by the section above)
 
