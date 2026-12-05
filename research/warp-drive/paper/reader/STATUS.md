@@ -2,7 +2,7 @@
 
 **Final build (2026-11-20).** Every chapter CONFIRMED. PAPER.md assembled (4,579 labels, 0 problems; paper lint 0 hits; md5 ed137936047ddf5c5bd45a2fe9fe4fa3); PDF 1,948 A4 pages, no element over the measure, committed as research/warp-drive/paper/pdf/FIVE-DIMENSIONAL-VAIDYA-READERS-EDITION.pdf.
 
-## Work in progress (2026-12-05, 08:05 UTC)
+## Work in progress (2026-12-05, 13:35 UTC)
 
 **Merged since the resumption** (chapter 87: 11,410 lines, 5,482 labels, 632 crosswalk rows; lint 0 hits;
 assemble --check 0 problems; the in-memory check [] 0):
@@ -31,18 +31,24 @@ four cases (RIG-COND), and the fast engine (RIG-FAST, audited by RIG-AUD2; its f
 and notes/reviews/.
 
 **Running.**
-- SCOPE-K: the scope of round 26 (the entry 𝔐^(2) and the joint 𝔨_dir at level six; 𝔨_rec and S_M at level four).
-- RIG-LIE (the Lie letters and K₃) and RIG-S3A2 (W's remaining letter-free parts), stages S2–S3 of S-RIG. RIG-S3's
-  builder A (notes/reports/RIG-S3-A.md) proved C_P^(0,Π) and enclosed its part of W by branch and bound in all four
-  cases; W itself waits for C₁^Π and 𝔨_rec^Π, which need the letters.
-- The reference rerun s1C_r (layout B, M = 184): 7 of 30 columns done, about 4.5 h per column.
-- Production segment 0 of (1, D_A): 242 of 480 cells at 08:03 UTC, about 15 cells an hour beside the agents; it should
-  end near 2026-12-05 23:30 UTC. Then seg_finish.sh 0 with the element file pushed to the checkpoint branch in 95 MB
+- P-GRD26, round 26, from SCOPE-K (notes/reports/SCOPE-K.md): at level four D_A the admissible rule in products and the
+  zeroth-order remainders of 𝔛₁ split under one supremum (+0.152 / +0.234 at seeds 1 / 2, computed), and the joint
+  𝔨_dir at both levels (+0.0006 to +0.0095). SCOPE-K finds the levers of the present construction running out: after
+  round 26 every case is bound by the recovery entry or lies within 0.022 of it.
+- SCOPE-L, the scope of round 27: S_F at level four D_A (the one part of the closing not yet priced), the coupling part
+  of C₁, and whether a different construction of the recovery entry could lower it.
+- DZ-FIX: the pinned targets recomputed with proved DZ1, ZT, DZ2 and Gram 𝔷 in place of the evaluator's hard-coded
+  values, three of which RIG-S3-A2 found below the proved suprema; it says whether Appendix C must be re-pinned.
+- RIG-LIE2 (stage S2 of S-RIG): G0x's maximising nodes, the (2, D*) value of K₃, and the conditioning that would make
+  the K₃ cover affordable. RIG-S3-A2 (notes/reports/RIG-S3-A2.md) proved W's letter-free parts; W waits for the letters.
+- The reference rerun s1C_r (layout B, M = 184): 8 of 30 columns done, about 5 h per column.
+- Production segment 0 of (1, D_A): 310 of 480 cells at 13:03 UTC, about 13 cells an hour beside the agents; it should
+  end near 2026-12-06 02:00 UTC. Then seg_finish.sh 0 with the element file pushed to the checkpoint branch in 95 MB
   parts, and segments 1 to 5.
 
-**Next, in order.** Round 26; stages S4 (closing, ϱ and 𝒞_f) and S5 (on ĝ's elements); the
-post-processing of s1C_r and the v-strip against the target; the D* pilots; the merge of Appendix C; then the rebuild of
-PAPER.md and the PDF.
+**Next, in order.** The reading and merge of round 26; Appendix C re-pinned if DZ-FIX or round 26 moves its targets;
+round 27 from SCOPE-L; stages S4 (closing, ϱ and 𝒞_f) and S5 (on ĝ's elements); the post-processing of s1C_r and the
+v-strip against the target; the D* pilots; the merge of Appendix C; then the rebuild of PAPER.md and the PDF.
 
 ## Earlier record (superseded by the section above)
 
