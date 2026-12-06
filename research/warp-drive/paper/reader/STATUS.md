@@ -2,7 +2,7 @@
 
 **Final build (2026-11-20).** Every chapter CONFIRMED. PAPER.md assembled (4,579 labels, 0 problems; paper lint 0 hits; md5 ed137936047ddf5c5bd45a2fe9fe4fa3); PDF 1,948 A4 pages, no element over the measure, committed as research/warp-drive/paper/pdf/FIVE-DIMENSIONAL-VAIDYA-READERS-EDITION.pdf.
 
-## Work in progress (2026-12-06, 13:15 UTC)
+## Work in progress (2026-12-06, 13:55 UTC)
 
 **Merged since the resumption** (chapter 87: 12,022 lines, 5,511 labels, 661 crosswalk rows; lint 0 hits;
 assemble --check 0 problems; the in-memory check [] 0):
@@ -87,7 +87,10 @@ and notes/reviews/.
   relabelled. Segment 0 is on the checkpoint branch (111d536: the hand-off, its checks, the acceptance with its
   evidence, the relabelling record, and the element file in 95 MB parts), and segment 1 (columns 16 to 23) has run since
   03:17 UTC. A watcher checks and pushes each of segments 1 to 5 as it ends and starts the next; it stops at a failing
-  check, since the remedy is a decision.
+  check, since the remedy is a decision. Segment 1 slowed from about 9 cells an hour to about 4 once the agents' jobs
+  ran, because it had been launched at their scheduling priority; since 13:55 UTC it runs at the reference run's (about
+  1.7 cores each, the agents' jobs sharing the rest), as the author's decision that the two share the cores intends, and
+  later segments start the same way.
 
 **Done since 13:35.** PHI-C (notes/reports/PHI-C.md; the agent's write was refused and the coordinator saved its
 report): code that encloses the numbers 𝒢^Φ per cell and per element domain, with a selftest and two negative controls;
