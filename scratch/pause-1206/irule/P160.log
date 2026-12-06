@@ -1,0 +1,6 @@
+grid (p_xi 16, p_v 24, M 160) built in 1.2 s
+data on N1: 2 rows in 0.6 s
+  cell (0,0) max|r| per outer step: 8.11e-04 1.37e-11 1.25e-20 2.06e-30 7.81e-41 5.21e-50 5.75e-60 3.23e-70 3.32e-80
+seg 0 diag 0 cells 1: setup 1.4 s, total 125.0 s wall, 121.7 s cpu; per node: 1759 us cpu for (N_o, N_i) = (9, 25) [1 threads]
+  cell (0,1) max|r| per outer step: 5.66e-04 2.62e-10 2.52e-19 3.76e-28 4.62e-37 2.09e-45 8.65e-55 7.42e-64 1.19e-72
+seg 0 diag 1 cells 1: setup 1.7 s, total 114.6 s wall, 112.6 s cpu; per node: 1622 us cpu for (N_o, N_i) = (9, 25) [1 threads]

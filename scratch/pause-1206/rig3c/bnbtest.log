@@ -1,0 +1,4 @@
+level 0: 64 cells (64 computed, 0 dropped as outside), sup |R^| in [1.512739, 892059436622.705322] (gap 5.9e+11; cells 0.000000, point 1.512739), 64 hot, 0 failed; 7s
+level 1: 512 cells (576 computed, 0 dropped as outside), sup |R^| in [2.642669, 7.442895] (gap 1.82; cells 0.000000, point 2.642669), 96 hot, 0 failed; 24s
+RESULT bnbfull_s2_A_K3_dk: sup |R^| over D^kappa in [2.642669, 7.442895] (gap 1.82), 576 cells computed, 24s, NOT complete
+JOBEND rc=0 wall=25s maxrss=161MB

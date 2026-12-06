@@ -1,0 +1,289 @@
+grid (p_xi 26, p_v 39, M 184) built in 2.2 s
+  cell (16,0) max|r| per outer step: 6.58e-03 6.95e-10 8.20e-21 4.04e-30 2.64e-39 1.59e-49 1.28e-58 6.98e-69 1.47e-77
+seg 1 diag 0 cells 1: setup 3.6 s, total 441.7 s wall, 521.3 s cpu; per node: 2589 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 173.5 us cpu per node per evaluation of P (320-bit), c_I = 2.19 us cpu per node per inner sweep (binary64)
+  cell (16,1) max|r| per outer step: 4.60e-03 7.12e-09 2.35e-19 9.63e-28 2.01e-37 8.34e-46 5.34e-55 6.67e-65 1.65e-73
+  cell (17,0) max|r| per outer step: 6.95e-03 7.70e-10 6.27e-21 2.08e-29 2.18e-39 5.66e-49 1.08e-58 5.57e-68 3.62e-78
+seg 1 diag 1 cells 2: setup 4.4 s, total 873.1 s wall, 1076.0 s cpu; per node: 2672 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 178.6 us cpu per node per evaluation of P (320-bit), c_I = 2.22 us cpu per node per inner sweep (binary64)
+  cell (16,2) max|r| per outer step: 3.44e-03 2.08e-08 6.26e-19 5.84e-27 2.00e-36 1.50e-45 4.79e-55 1.08e-63 3.87e-73
+  cell (17,1) max|r| per outer step: 4.82e-03 7.85e-09 1.30e-18 2.24e-27 6.79e-37 2.70e-46 3.20e-55 1.79e-64 5.97e-74
+seg 1 diag 2 cells 2: setup 7.8 s, total 827.8 s wall, 1056.0 s cpu; per node: 2620 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 178.6 us cpu per node per evaluation of P (320-bit), c_I = 2.21 us cpu per node per inner sweep (binary64)
+  cell (18,0) max|r| per outer step: 7.32e-03 8.49e-10 1.03e-20 9.22e-30 2.26e-39 1.91e-49 2.78e-58 3.49e-68 8.12e-78
+seg 1 diag 2 cells 1: setup 2.2 s, total 258.1 s wall, 505.2 s cpu; per node: 2508 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 177.3 us cpu per node per evaluation of P (320-bit), c_I = 2.19 us cpu per node per inner sweep (binary64)
+  cell (16,3) max|r| per outer step: 2.83e-03 4.64e-08 8.88e-18 1.82e-26 5.36e-36 6.38e-46 4.12e-55 2.75e-64 2.56e-73
+  cell (17,2) max|r| per outer step: 3.60e-03 2.28e-08 4.84e-18 7.71e-27 2.17e-36 4.10e-45 9.52e-55 3.96e-64 1.23e-72
+seg 1 diag 3 cells 2: setup 4.6 s, total 534.3 s wall, 1044.6 s cpu; per node: 2593 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 177.3 us cpu per node per evaluation of P (320-bit), c_I = 2.18 us cpu per node per inner sweep (binary64)
+  cell (18,1) max|r| per outer step: 5.05e-03 8.61e-09 2.76e-18 3.38e-27 2.76e-37 1.77e-45 2.53e-55 8.65e-64 3.74e-73
+  cell (19,0) max|r| per outer step: 7.69e-03 9.31e-10 1.51e-20 8.41e-30 8.38e-40 8.69e-49 1.21e-58 8.21e-68 1.94e-77
+seg 1 diag 3 cells 2: setup 4.4 s, total 567.8 s wall, 1108.9 s cpu; per node: 2754 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 179.5 us cpu per node per evaluation of P (320-bit), c_I = 2.21 us cpu per node per inner sweep (binary64)
+  cell (16,4) max|r| per outer step: 2.24e-03 7.48e-08 7.08e-17 1.34e-26 1.42e-35 4.64e-46 3.27e-55 4.35e-64 3.02e-73
+  cell (17,3) max|r| per outer step: 2.95e-03 5.07e-08 8.31e-18 2.63e-26 2.94e-36 3.61e-45 1.36e-54 1.92e-64 1.71e-73
+seg 1 diag 4 cells 2: setup 5.1 s, total 585.5 s wall, 1117.8 s cpu; per node: 2774 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 181.4 us cpu per node per evaluation of P (320-bit), c_I = 2.22 us cpu per node per inner sweep (binary64)
+  cell (18,2) max|r| per outer step: 3.76e-03 2.49e-08 6.89e-18 2.53e-26 1.44e-36 1.99e-44 2.84e-54 1.64e-63 8.37e-73
+  cell (19,1) max|r| per outer step: 5.27e-03 9.40e-09 2.87e-18 1.61e-27 6.56e-36 4.88e-45 1.95e-53 1.09e-63 9.87e-72
+seg 1 diag 4 cells 2: setup 4.6 s, total 531.2 s wall, 1040.7 s cpu; per node: 2583 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 180.7 us cpu per node per evaluation of P (320-bit), c_I = 2.21 us cpu per node per inner sweep (binary64)
+  cell (20,0) max|r| per outer step: 8.06e-03 1.02e-09 2.32e-20 2.86e-30 5.43e-39 4.40e-49 6.69e-58 2.29e-67 4.60e-77
+seg 1 diag 4 cells 1: setup 2.7 s, total 275.1 s wall, 538.6 s cpu; per node: 2673 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 180.8 us cpu per node per evaluation of P (320-bit), c_I = 2.21 us cpu per node per inner sweep (binary64)
+  cell (16,5) max|r| per outer step: 1.72e-03 1.03e-07 4.24e-16 7.32e-27 3.42e-36 5.05e-46 8.13e-55 9.37e-65 3.69e-73
+  cell (17,4) max|r| per outer step: 2.33e-03 8.13e-08 9.85e-17 1.23e-26 4.94e-36 2.75e-45 3.53e-55 6.87e-64 1.16e-72
+seg 1 diag 5 cells 2: setup 4.9 s, total 565.5 s wall, 1110.3 s cpu; per node: 2756 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 181.8 us cpu per node per evaluation of P (320-bit), c_I = 2.22 us cpu per node per inner sweep (binary64)
+  cell (18,3) max|r| per outer step: 3.06e-03 5.51e-08 1.14e-17 6.40e-26 9.57e-36 1.45e-44 1.55e-54 8.45e-63 3.16e-72
+  cell (19,2) max|r| per outer step: 3.91e-03 2.71e-08 1.34e-17 3.24e-26 4.55e-36 5.14e-44 8.01e-54 1.03e-62 1.61e-71
+seg 1 diag 5 cells 2: setup 4.5 s, total 540.5 s wall, 1040.9 s cpu; per node: 2584 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 181.3 us cpu per node per evaluation of P (320-bit), c_I = 2.22 us cpu per node per inner sweep (binary64)
+  cell (20,1) max|r| per outer step: 5.49e-03 1.02e-08 3.63e-18 6.04e-27 1.06e-36 2.59e-45 1.47e-54 1.44e-63 2.29e-73
+  cell (21,0) max|r| per outer step: 8.42e-03 1.11e-09 2.80e-20 5.12e-29 1.26e-38 1.25e-48 3.84e-58 6.10e-67 6.24e-77
+seg 1 diag 5 cells 2: setup 4.6 s, total 538.2 s wall, 1041.2 s cpu; per node: 2584 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 180.9 us cpu per node per evaluation of P (320-bit), c_I = 2.21 us cpu per node per inner sweep (binary64)
+  cell (16,6) max|r| per outer step: 1.28e-03 1.59e-07 1.44e-15 4.26e-26 4.90e-36 3.24e-45 3.16e-54 1.23e-63 2.23e-73
+  cell (17,5) max|r| per outer step: 1.78e-03 1.19e-07 5.86e-16 1.07e-25 3.82e-36 1.28e-44 1.46e-54 7.86e-63 4.49e-72
+seg 1 diag 6 cells 2: setup 5.0 s, total 533.4 s wall, 1043.1 s cpu; per node: 2588 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 180.7 us cpu per node per evaluation of P (320-bit), c_I = 2.20 us cpu per node per inner sweep (binary64)
+  cell (18,4) max|r| per outer step: 2.41e-03 8.79e-08 1.36e-16 5.39e-26 8.06e-36 1.99e-44 3.84e-54 4.44e-63 1.29e-71
+  cell (19,3) max|r| per outer step: 3.18e-03 5.96e-08 1.56e-17 4.23e-26 9.40e-36 3.88e-45 2.99e-54 7.40e-64 3.64e-73
+seg 1 diag 6 cells 2: setup 5.4 s, total 892.0 s wall, 1148.3 s cpu; per node: 2849 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 181.8 us cpu per node per evaluation of P (320-bit), c_I = 2.22 us cpu per node per inner sweep (binary64)
+  cell (20,2) max|r| per outer step: 4.06e-03 2.93e-08 1.39e-18 6.75e-27 1.21e-35 4.34e-44 7.54e-54 2.67e-63 3.24e-72
+  cell (21,1) max|r| per outer step: 5.71e-03 1.11e-08 1.36e-17 1.69e-26 9.86e-36 1.05e-44 2.68e-53 8.18e-63 2.55e-71
+seg 1 diag 6 cells 2: setup 7.8 s, total 773.9 s wall, 1111.5 s cpu; per node: 2758 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 182.4 us cpu per node per evaluation of P (320-bit), c_I = 2.22 us cpu per node per inner sweep (binary64)
+  cell (22,0) max|r| per outer step: 8.79e-03 1.20e-09 2.09e-20 1.27e-29 7.27e-39 1.00e-48 5.65e-58 1.53e-67 3.72e-77
+seg 1 diag 6 cells 1: setup 2.1 s, total 268.8 s wall, 528.3 s cpu; per node: 2624 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 182.3 us cpu per node per evaluation of P (320-bit), c_I = 2.22 us cpu per node per inner sweep (binary64)
+  cell (16,7) max|r| per outer step: 9.25e-04 2.01e-07 3.05e-15 2.94e-26 4.85e-36 6.20e-45 3.90e-55 1.02e-63 2.53e-73
+  cell (17,6) max|r| per outer step: 1.32e-03 1.82e-07 1.98e-15 3.87e-26 5.71e-36 1.10e-44 3.52e-54 1.59e-63 5.74e-73
+seg 1 diag 7 cells 2: setup 4.7 s, total 545.0 s wall, 1071.7 s cpu; per node: 2660 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 182.4 us cpu per node per evaluation of P (320-bit), c_I = 2.22 us cpu per node per inner sweep (binary64)
+  cell (18,5) max|r| per outer step: 1.84e-03 1.38e-07 8.03e-16 5.44e-26 1.76e-35 5.48e-45 1.32e-54 1.96e-63 5.15e-73
+  cell (19,4) max|r| per outer step: 2.50e-03 9.45e-08 1.85e-16 2.26e-26 2.98e-36 3.39e-44 3.01e-53 1.13e-62 3.29e-72
+seg 1 diag 7 cells 2: setup 4.7 s, total 535.6 s wall, 1039.2 s cpu; per node: 2579 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 182.0 us cpu per node per evaluation of P (320-bit), c_I = 2.21 us cpu per node per inner sweep (binary64)
+  cell (20,3) max|r| per outer step: 3.29e-03 6.41e-08 2.10e-17 4.52e-26 3.26e-36 3.15e-44 8.46e-54 3.45e-63 1.61e-72
+  cell (21,2) max|r| per outer step: 4.20e-03 3.15e-08 2.00e-17 7.02e-27 1.95e-35 9.26e-45 1.20e-53 1.23e-62 2.99e-72
+seg 1 diag 7 cells 2: setup 4.5 s, total 1070.1 s wall, 1063.1 s cpu; per node: 2640 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 181.9 us cpu per node per evaluation of P (320-bit), c_I = 2.21 us cpu per node per inner sweep (binary64)
+  cell (22,1) max|r| per outer step: 5.92e-03 1.19e-08 1.05e-17 3.01e-26 3.88e-36 6.46e-44 1.35e-53 5.52e-62 3.07e-71
+  cell (23,0) max|r| per outer step: 9.14e-03 1.29e-09 1.74e-20 1.66e-29 2.06e-39 2.81e-48 7.45e-58 3.01e-67 8.20e-77
+seg 1 diag 7 cells 2: setup 7.8 s, total 886.6 s wall, 1064.6 s cpu; per node: 2642 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 181.7 us cpu per node per evaluation of P (320-bit), c_I = 2.21 us cpu per node per inner sweep (binary64)
+  cell (16,8) max|r| per outer step: 6.48e-04 2.10e-07 4.30e-15 2.65e-26 1.00e-35 2.36e-45 1.89e-54 6.80e-64 5.55e-73
+  cell (17,7) max|r| per outer step: 9.59e-04 2.29e-07 4.17e-15 4.45e-26 8.38e-36 5.02e-45 2.83e-54 5.09e-64 3.46e-73
+seg 1 diag 8 cells 2: setup 7.6 s, total 1351.8 s wall, 1119.2 s cpu; per node: 2778 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 182.1 us cpu per node per evaluation of P (320-bit), c_I = 2.22 us cpu per node per inner sweep (binary64)
+  cell (18,6) max|r| per outer step: 1.37e-03 2.07e-07 2.69e-15 3.50e-26 2.14e-35 3.06e-45 1.36e-53 3.99e-63 6.93e-73
+  cell (19,5) max|r| per outer step: 1.90e-03 1.58e-07 1.09e-15 4.30e-26 8.27e-36 1.77e-45 9.15e-54 6.44e-63 7.77e-73
+seg 1 diag 8 cells 2: setup 11.3 s, total 1160.3 s wall, 1076.0 s cpu; per node: 2672 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 182.0 us cpu per node per evaluation of P (320-bit), c_I = 2.22 us cpu per node per inner sweep (binary64)
+  cell (20,4) max|r| per outer step: 2.58e-03 1.02e-07 2.50e-16 6.57e-26 2.50e-35 8.13e-44 4.53e-53 7.82e-63 9.18e-72
+  cell (21,3) max|r| per outer step: 3.40e-03 6.87e-08 2.81e-17 9.36e-26 2.44e-35 8.59e-44 1.51e-53 1.86e-62 3.39e-71
+seg 1 diag 8 cells 2: setup 6.0 s, total 920.0 s wall, 1109.9 s cpu; per node: 2756 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 182.3 us cpu per node per evaluation of P (320-bit), c_I = 2.23 us cpu per node per inner sweep (binary64)
+  cell (22,2) max|r| per outer step: 4.34e-03 3.37e-08 2.53e-17 8.83e-26 4.85e-36 1.80e-44 1.91e-53 6.58e-63 9.85e-72
+  cell (23,1) max|r| per outer step: 6.12e-03 1.28e-08 7.70e-18 2.76e-26 1.12e-35 9.40e-45 2.24e-53 9.10e-63 3.33e-71
+seg 1 diag 8 cells 2: setup 4.9 s, total 1063.8 s wall, 1111.9 s cpu; per node: 2760 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 182.5 us cpu per node per evaluation of P (320-bit), c_I = 2.23 us cpu per node per inner sweep (binary64)
+  cell (16,9) max|r| per outer step: 4.25e-04 1.83e-07 4.10e-15 7.76e-27 1.00e-35 1.48e-45 1.20e-54 3.50e-64 1.59e-73
+  cell (17,8) max|r| per outer step: 6.71e-04 2.39e-07 5.85e-15 6.28e-26 8.24e-36 2.31e-45 3.29e-54 2.20e-64 7.90e-74
+seg 1 diag 9 cells 2: setup 7.6 s, total 887.5 s wall, 1102.9 s cpu; per node: 2738 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 182.7 us cpu per node per evaluation of P (320-bit), c_I = 2.23 us cpu per node per inner sweep (binary64)
+  cell (18,7) max|r| per outer step: 9.94e-04 2.60e-07 5.64e-15 1.03e-25 8.60e-36 1.06e-43 1.22e-53 1.82e-62 7.66e-72
+  cell (19,6) max|r| per outer step: 1.41e-03 2.35e-07 3.62e-15 5.09e-26 3.90e-35 1.43e-44 4.23e-53 1.99e-62 7.38e-72
+seg 1 diag 9 cells 2: setup 6.8 s, total 1548.9 s wall, 1116.3 s cpu; per node: 2772 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 182.9 us cpu per node per evaluation of P (320-bit), c_I = 2.24 us cpu per node per inner sweep (binary64)
+  cell (20,5) max|r| per outer step: 1.96e-03 1.82e-07 1.46e-15 1.58e-25 9.76e-36 2.88e-43 2.96e-53 5.85e-62 1.06e-71
+  cell (21,4) max|r| per outer step: 2.65e-03 1.17e-07 3.34e-16 4.64e-26 4.98e-36 2.57e-43 1.34e-52 4.16e-61 6.99e-71
+seg 1 diag 9 cells 2: setup 15.0 s, total 1899.4 s wall, 1149.2 s cpu; per node: 2854 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 183.3 us cpu per node per evaluation of P (320-bit), c_I = 2.24 us cpu per node per inner sweep (binary64)
+  cell (22,3) max|r| per outer step: 3.50e-03 7.32e-08 3.72e-17 3.61e-25 1.61e-35 1.16e-43 2.71e-52 1.84e-61 7.28e-71
+  cell (23,2) max|r| per outer step: 4.48e-03 3.59e-08 5.41e-17 8.80e-26 7.62e-35 7.82e-44 4.00e-53 1.70e-61 1.02e-70
+seg 1 diag 9 cells 2: setup 20.4 s, total 1774.3 s wall, 1140.4 s cpu; per node: 2823 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 183.7 us cpu per node per evaluation of P (320-bit), c_I = 2.25 us cpu per node per inner sweep (binary64)
+  cell (16,10) max|r| per outer step: 2.51e-04 1.31e-07 3.25e-15 1.37e-26 6.00e-36 1.07e-45 1.10e-54 1.14e-63 1.58e-73
+  cell (17,9) max|r| per outer step: 4.37e-04 2.07e-07 5.55e-15 2.63e-26 1.62e-35 6.17e-45 1.60e-53 1.18e-63 2.23e-73
+seg 1 diag 10 cells 2: setup 15.6 s, total 1824.9 s wall, 1110.4 s cpu; per node: 2757 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 183.8 us cpu per node per evaluation of P (320-bit), c_I = 2.25 us cpu per node per inner sweep (binary64)
+  cell (18,8) max|r| per outer step: 6.93e-04 2.70e-07 7.88e-15 1.10e-26 1.96e-35 3.77e-45 1.23e-53 2.06e-63 4.48e-73
+  cell (19,7) max|r| per outer step: 1.03e-03 2.94e-07 7.57e-15 4.78e-26 3.41e-35 8.44e-45 2.09e-53 1.56e-63 5.06e-73
+seg 1 diag 10 cells 2: setup 13.4 s, total 2072.1 s wall, 1161.5 s cpu; per node: 2885 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 184.3 us cpu per node per evaluation of P (320-bit), c_I = 2.26 us cpu per node per inner sweep (binary64)
+  cell (20,6) max|r| per outer step: 1.46e-03 2.66e-07 4.84e-15 8.98e-26 3.00e-35 1.12e-43 2.41e-53 2.76e-62 4.55e-71
+  cell (21,5) max|r| per outer step: 2.02e-03 2.07e-07 1.95e-15 3.47e-25 2.59e-34 2.96e-43 7.47e-53 1.97e-61 8.74e-71
+seg 1 diag 10 cells 2: setup 17.0 s, total 2045.1 s wall, 1185.3 s cpu; per node: 2943 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 184.8 us cpu per node per evaluation of P (320-bit), c_I = 2.26 us cpu per node per inner sweep (binary64)
+  cell (22,4) max|r| per outer step: 2.72e-03 1.33e-07 4.43e-16 1.18e-25 8.62e-35 3.61e-44 8.23e-54 8.54e-62 2.94e-71
+  cell (23,3) max|r| per outer step: 3.60e-03 7.77e-08 8.25e-17 7.08e-26 1.27e-34 2.07e-44 2.90e-53 5.87e-62 9.04e-72
+seg 1 diag 10 cells 2: setup 17.9 s, total 1776.0 s wall, 1099.3 s cpu; per node: 2729 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 184.8 us cpu per node per evaluation of P (320-bit), c_I = 2.26 us cpu per node per inner sweep (binary64)
+  cell (16,11) max|r| per outer step: 2.05e-04 7.43e-08 1.92e-15 1.42e-26 6.35e-36 2.10e-45 4.62e-55 6.64e-65 1.55e-74
+  cell (17,10) max|r| per outer step: 2.54e-04 1.47e-07 4.24e-15 6.38e-27 9.93e-36 2.78e-45 3.26e-54 3.37e-64 1.82e-73
+seg 1 diag 11 cells 2: setup 12.0 s, total 1729.0 s wall, 1140.0 s cpu; per node: 2831 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 185.1 us cpu per node per evaluation of P (320-bit), c_I = 2.27 us cpu per node per inner sweep (binary64)
+  cell (18,9) max|r| per outer step: 4.46e-04 2.33e-07 7.46e-15 7.88e-26 3.25e-35 8.88e-45 5.46e-54 1.12e-63 4.36e-73
+  cell (19,8) max|r| per outer step: 7.12e-04 3.05e-07 1.05e-14 5.20e-26 5.15e-35 5.40e-44 2.91e-53 2.83e-62 7.64e-72
+seg 1 diag 11 cells 2: setup 15.7 s, total 2055.5 s wall, 1180.6 s cpu; per node: 2932 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 185.5 us cpu per node per evaluation of P (320-bit), c_I = 2.27 us cpu per node per inner sweep (binary64)
+  cell (20,7) max|r| per outer step: 1.06e-03 3.31e-07 1.01e-14 7.01e-26 2.74e-35 2.63e-44 3.12e-54 1.49e-62 4.71e-72
+  cell (21,6) max|r| per outer step: 1.50e-03 2.99e-07 6.40e-15 1.10e-25 1.88e-34 1.01e-44 1.28e-52 4.59e-62 3.11e-71
+seg 1 diag 11 cells 2: setup 15.8 s, total 1846.5 s wall, 1236.4 s cpu; per node: 3072 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 186.3 us cpu per node per evaluation of P (320-bit), c_I = 2.28 us cpu per node per inner sweep (binary64)
+  cell (22,5) max|r| per outer step: 2.07e-03 2.35e-07 2.57e-15 6.60e-26 2.08e-34 8.76e-44 4.91e-52 3.23e-62 2.09e-70
+  cell (23,4) max|r| per outer step: 2.79e-03 1.51e-07 5.81e-16 3.20e-25 9.17e-36 4.94e-43 3.57e-52 6.94e-62 2.58e-70
+seg 1 diag 11 cells 2: setup 13.3 s, total 2009.9 s wall, 1283.0 s cpu; per node: 3189 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 187.2 us cpu per node per evaluation of P (320-bit), c_I = 2.29 us cpu per node per inner sweep (binary64)
+  cell (16,12) max|r| per outer step: 1.63e-04 3.66e-08 6.77e-16 1.07e-27 1.50e-36 2.39e-46 1.02e-55 8.21e-65 2.34e-74
+  cell (17,11) max|r| per outer step: 2.16e-04 8.28e-08 2.59e-15 1.64e-26 3.48e-36 4.55e-46 1.81e-55 3.61e-64 3.06e-74
+seg 1 diag 12 cells 2: setup 6.7 s, total 722.5 s wall, 1232.4 s cpu; per node: 3056 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 188.0 us cpu per node per evaluation of P (320-bit), c_I = 2.30 us cpu per node per inner sweep (binary64)
+  cell (18,10) max|r| per outer step: 2.66e-04 1.65e-07 5.63e-15 6.35e-26 3.73e-35 2.08e-44 1.56e-54 1.25e-63 8.94e-73
+  cell (19,9) max|r| per outer step: 4.52e-04 2.62e-07 9.93e-15 2.11e-26 7.86e-35 3.02e-44 7.45e-54 1.98e-62 9.35e-73
+seg 1 diag 12 cells 2: setup 5.6 s, total 710.0 s wall, 1195.7 s cpu; per node: 2970 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 188.4 us cpu per node per evaluation of P (320-bit), c_I = 2.30 us cpu per node per inner sweep (binary64)
+  cell (20,8) max|r| per outer step: 7.28e-04 3.42e-07 1.39e-14 1.25e-25 4.78e-35 2.91e-44 1.73e-53 6.38e-63 8.51e-73
+  cell (21,7) max|r| per outer step: 1.09e-03 3.72e-07 1.32e-14 7.73e-26 3.53e-35 2.95e-44 5.10e-53 1.05e-62 2.44e-72
+seg 1 diag 12 cells 2: setup 6.4 s, total 799.8 s wall, 1328.1 s cpu; per node: 3298 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 189.6 us cpu per node per evaluation of P (320-bit), c_I = 2.31 us cpu per node per inner sweep (binary64)
+  cell (22,6) max|r| per outer step: 1.55e-03 3.35e-07 8.39e-15 5.61e-26 1.59e-34 3.04e-44 3.61e-52 1.20e-62 2.60e-71
+  cell (23,5) max|r| per outer step: 2.12e-03 2.66e-07 3.35e-15 1.03e-24 7.10e-35 3.60e-43 7.36e-53 1.05e-61 1.20e-70
+seg 1 diag 12 cells 2: setup 5.8 s, total 755.2 s wall, 1245.3 s cpu; per node: 3094 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 190.3 us cpu per node per evaluation of P (320-bit), c_I = 2.32 us cpu per node per inner sweep (binary64)
+  cell (16,13) max|r| per outer step: 1.21e-04 1.40e-08 1.16e-16 4.60e-27 2.22e-36 8.04e-47 2.33e-56 3.70e-65 2.23e-75
+  cell (17,12) max|r| per outer step: 1.73e-04 4.24e-08 8.94e-16 4.59e-27 1.06e-36 1.46e-46 1.95e-55 1.38e-64 1.13e-74
+seg 1 diag 13 cells 2: setup 6.5 s, total 802.2 s wall, 1306.9 s cpu; per node: 3246 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 191.2 us cpu per node per evaluation of P (320-bit), c_I = 2.32 us cpu per node per inner sweep (binary64)
+  cell (18,11) max|r| per outer step: 2.29e-04 9.19e-08 3.47e-15 5.59e-27 1.41e-36 3.08e-45 7.72e-55 4.10e-64 1.31e-73
+  cell (19,10) max|r| per outer step: 2.80e-04 1.84e-07 7.66e-15 3.13e-26 9.21e-36 1.26e-44 1.80e-54 5.20e-63 5.83e-73
+seg 1 diag 13 cells 2: setup 7.9 s, total 781.2 s wall, 1284.8 s cpu; per node: 3184 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 191.9 us cpu per node per evaluation of P (320-bit), c_I = 2.33 us cpu per node per inner sweep (binary64)
+  cell (20,9) max|r| per outer step: 4.55e-04 2.92e-07 1.31e-14 5.83e-26 2.11e-35 8.76e-45 1.07e-53 3.39e-63 5.55e-72
+  cell (21,8) max|r| per outer step: 7.41e-04 3.82e-07 1.83e-14 2.45e-25 9.07e-35 6.46e-44 2.58e-53 5.21e-63 1.09e-72
+seg 1 diag 13 cells 2: setup 9.2 s, total 755.9 s wall, 1251.8 s cpu; per node: 3095 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 192.6 us cpu per node per evaluation of P (320-bit), c_I = 2.33 us cpu per node per inner sweep (binary64)
+  cell (22,7) max|r| per outer step: 1.12e-03 4.16e-07 1.73e-14 1.85e-25 9.27e-35 3.36e-43 1.06e-52 1.79e-61 8.90e-71
+  cell (23,6) max|r| per outer step: 1.59e-03 3.75e-07 1.09e-14 6.57e-25 3.03e-34 6.80e-43 2.90e-52 3.09e-61 7.02e-71
+seg 1 diag 13 cells 2: setup 5.9 s, total 800.3 s wall, 1317.7 s cpu; per node: 3274 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 193.3 us cpu per node per evaluation of P (320-bit), c_I = 2.34 us cpu per node per inner sweep (binary64)
+  cell (16,14) max|r| per outer step: 8.58e-05 6.81e-09 2.16e-17 1.20e-27 2.71e-37 5.51e-47 1.56e-56 3.60e-66 9.73e-76
+  cell (17,13) max|r| per outer step: 1.30e-04 1.64e-08 1.51e-16 4.34e-28 5.19e-37 4.45e-47 5.93e-56 3.25e-66 2.37e-76
+seg 1 diag 14 cells 2: setup 8.3 s, total 777.3 s wall, 1327.0 s cpu; per node: 3288 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 194.2 us cpu per node per evaluation of P (320-bit), c_I = 2.35 us cpu per node per inner sweep (binary64)
+  cell (18,12) max|r| per outer step: 1.84e-04 4.91e-08 1.17e-15 5.24e-27 1.46e-36 6.05e-46 1.78e-55 1.59e-65 6.21e-75
+  cell (19,11) max|r| per outer step: 2.42e-04 1.05e-07 4.61e-15 1.32e-26 1.00e-35 2.90e-45 2.28e-54 3.83e-64 1.57e-73
+seg 1 diag 14 cells 2: setup 6.9 s, total 749.8 s wall, 1278.4 s cpu; per node: 3173 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 194.8 us cpu per node per evaluation of P (320-bit), c_I = 2.35 us cpu per node per inner sweep (binary64)
+  cell (20,10) max|r| per outer step: 2.94e-04 2.04e-07 1.03e-14 3.37e-26 3.97e-35 2.02e-44 6.40e-54 3.11e-63 8.48e-73
+  cell (21,9) max|r| per outer step: 4.56e-04 3.25e-07 1.72e-14 1.95e-25 5.91e-35 2.20e-44 4.43e-53 1.65e-62 2.59e-71
+seg 1 diag 14 cells 2: setup 5.9 s, total 762.1 s wall, 1243.2 s cpu; per node: 3088 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 195.3 us cpu per node per evaluation of P (320-bit), c_I = 2.36 us cpu per node per inner sweep (binary64)
+  cell (22,8) max|r| per outer step: 7.51e-04 4.26e-07 2.38e-14 2.42e-25 3.24e-34 3.90e-44 3.17e-52 7.58e-62 1.35e-70
+  cell (23,7) max|r| per outer step: 1.14e-03 4.64e-07 2.24e-14 2.78e-25 1.21e-34 1.09e-43 4.52e-53 1.80e-61 3.24e-71
+seg 1 diag 14 cells 2: setup 6.4 s, total 736.6 s wall, 1209.6 s cpu; per node: 3002 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 195.5 us cpu per node per evaluation of P (320-bit), c_I = 2.36 us cpu per node per inner sweep (binary64)
+  cell (16,15) max|r| per outer step: 8.00e-05 1.22e-08 2.14e-16 6.43e-28 2.08e-37 2.08e-47 2.58e-57 1.36e-66 3.43e-76
+  cell (17,14) max|r| per outer step: 9.02e-05 7.82e-09 3.61e-17 1.58e-27 3.22e-37 1.79e-47 1.03e-56 3.36e-66 1.32e-75
+seg 1 diag 15 cells 2: setup 6.3 s, total 718.5 s wall, 1180.5 s cpu; per node: 2930 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 195.6 us cpu per node per evaluation of P (320-bit), c_I = 2.36 us cpu per node per inner sweep (binary64)
+  cell (18,13) max|r| per outer step: 1.39e-04 1.92e-08 1.97e-16 1.56e-27 4.15e-37 1.49e-46 2.40e-56 1.63e-65 9.32e-75
+  cell (19,12) max|r| per outer step: 1.96e-04 5.68e-08 1.53e-15 2.01e-27 4.21e-36 8.91e-46 4.29e-55 1.67e-64 1.86e-74
+seg 1 diag 15 cells 2: setup 5.8 s, total 722.5 s wall, 1193.7 s cpu; per node: 2965 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 195.8 us cpu per node per evaluation of P (320-bit), c_I = 2.36 us cpu per node per inner sweep (binary64)
+  cell (20,11) max|r| per outer step: 2.55e-04 1.21e-07 6.07e-15 4.20e-26 2.54e-36 3.27e-45 6.69e-55 3.07e-64 1.38e-73
+  cell (21,10) max|r| per outer step: 3.09e-04 2.26e-07 1.37e-14 1.79e-25 1.44e-34 3.48e-44 4.89e-53 1.77e-62 1.33e-72
+seg 1 diag 15 cells 2: setup 5.4 s, total 763.2 s wall, 1260.0 s cpu; per node: 3130 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 196.3 us cpu per node per evaluation of P (320-bit), c_I = 2.37 us cpu per node per inner sweep (binary64)
+  cell (22,9) max|r| per outer step: 4.53e-04 3.61e-07 2.24e-14 1.13e-25 8.05e-35 1.66e-43 4.12e-53 3.15e-62 4.13e-71
+  cell (23,8) max|r| per outer step: 7.56e-04 4.73e-07 3.08e-14 2.09e-25 4.10e-34 8.41e-43 6.61e-52 7.10e-61 1.71e-70
+seg 1 diag 15 cells 2: setup 6.0 s, total 757.5 s wall, 1241.7 s cpu; per node: 3084 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 196.7 us cpu per node per evaluation of P (320-bit), c_I = 2.37 us cpu per node per inner sweep (binary64)
+  cell (16,16) max|r| per outer step: 6.95e-05 2.13e-08 5.07e-16 4.84e-28 1.87e-37 1.54e-47 8.30e-57 3.95e-66 8.66e-76
+  cell (17,15) max|r| per outer step: 8.39e-05 1.45e-08 3.14e-16 3.14e-27 5.68e-37 1.13e-46 4.42e-56 2.34e-66 2.94e-75
+seg 1 diag 16 cells 2: setup 6.1 s, total 745.4 s wall, 1225.7 s cpu; per node: 3043 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 197.0 us cpu per node per evaluation of P (320-bit), c_I = 2.37 us cpu per node per inner sweep (binary64)
+  cell (18,14) max|r| per outer step: 9.46e-05 8.93e-09 5.91e-17 1.11e-27 9.11e-37 3.27e-46 2.40e-56 1.32e-65 1.22e-75
+  cell (19,13) max|r| per outer step: 1.49e-04 2.25e-08 2.55e-16 1.20e-27 2.35e-36 1.36e-46 9.59e-56 9.53e-66 4.28e-75
+seg 1 diag 16 cells 2: setup 6.6 s, total 712.8 s wall, 1215.0 s cpu; per node: 3014 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 197.2 us cpu per node per evaluation of P (320-bit), c_I = 2.37 us cpu per node per inner sweep (binary64)
+  cell (20,12) max|r| per outer step: 2.09e-04 6.56e-08 1.97e-15 2.09e-27 6.48e-36 6.44e-46 1.19e-54 7.36e-64 1.87e-73
+  cell (21,11) max|r| per outer step: 2.70e-04 1.38e-07 7.92e-15 5.38e-26 2.50e-35 1.95e-44 2.59e-54 3.17e-63 3.95e-73
+seg 1 diag 16 cells 2: setup 5.6 s, total 665.0 s wall, 1141.3 s cpu; per node: 2834 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 197.2 us cpu per node per evaluation of P (320-bit), c_I = 2.37 us cpu per node per inner sweep (binary64)
+  cell (22,10) max|r| per outer step: 3.24e-04 2.49e-07 1.81e-14 1.81e-25 1.78e-34 1.77e-44 5.40e-53 1.48e-62 5.00e-72
+  cell (23,9) max|r| per outer step: 4.74e-04 3.99e-07 2.90e-14 8.84e-26 6.95e-35 8.04e-44 6.31e-53 3.27e-62 1.15e-71
+seg 1 diag 16 cells 2: setup 5.7 s, total 728.5 s wall, 1241.3 s cpu; per node: 3082 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 197.5 us cpu per node per evaluation of P (320-bit), c_I = 2.37 us cpu per node per inner sweep (binary64)
+  cell (16,17) max|r| per outer step: 5.79e-05 2.54e-08 7.42e-16 1.06e-27 6.30e-38 5.96e-47 4.62e-57 4.42e-67 2.06e-76
+  cell (17,16) max|r| per outer step: 7.35e-05 2.48e-08 7.13e-16 7.49e-28 5.02e-37 1.79e-46 2.80e-56 4.63e-66 1.72e-75
+seg 1 diag 17 cells 2: setup 6.2 s, total 750.6 s wall, 1276.3 s cpu; per node: 3167 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 197.9 us cpu per node per evaluation of P (320-bit), c_I = 2.38 us cpu per node per inner sweep (binary64)
+  cell (18,15) max|r| per outer step: 8.83e-05 1.72e-08 4.56e-16 7.65e-28 3.27e-37 4.98e-47 6.17e-57 4.09e-66 1.25e-75
+  cell (19,14) max|r| per outer step: 9.99e-05 1.02e-08 9.48e-17 2.99e-27 7.63e-37 1.08e-46 8.51e-57 8.70e-66 2.73e-75
+seg 1 diag 17 cells 2: setup 6.0 s, total 678.7 s wall, 1161.4 s cpu; per node: 2881 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 198.0 us cpu per node per evaluation of P (320-bit), c_I = 2.38 us cpu per node per inner sweep (binary64)
+  cell (20,13) max|r| per outer step: 1.58e-04 2.64e-08 3.29e-16 3.10e-27 6.41e-37 4.98e-46 1.40e-55 1.98e-65 1.35e-74
+  cell (21,12) max|r| per outer step: 2.23e-04 7.57e-08 2.54e-15 9.37e-27 7.94e-36 2.87e-45 1.56e-54 3.84e-64 5.68e-73
+seg 1 diag 17 cells 2: setup 5.2 s, total 648.4 s wall, 1093.0 s cpu; per node: 2714 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 197.8 us cpu per node per evaluation of P (320-bit), c_I = 2.37 us cpu per node per inner sweep (binary64)
+  cell (22,11) max|r| per outer step: 2.86e-04 1.57e-07 1.03e-14 2.57e-26 6.47e-35 7.26e-45 4.23e-54 5.03e-63 6.99e-73
+  cell (23,10) max|r| per outer step: 3.41e-04 2.74e-07 2.37e-14 1.56e-25 1.32e-34 2.55e-44 5.02e-53 1.22e-62 4.15e-72
+seg 1 diag 17 cells 2: setup 5.6 s, total 820.1 s wall, 1082.6 s cpu; per node: 2688 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 197.5 us cpu per node per evaluation of P (320-bit), c_I = 2.37 us cpu per node per inner sweep (binary64)
+  cell (16,18) max|r| per outer step: 4.68e-05 2.36e-08 8.38e-16 6.16e-28 2.49e-37 4.87e-47 2.88e-57 8.94e-67 1.96e-76
+  cell (17,17) max|r| per outer step: 6.19e-05 2.92e-08 9.68e-16 3.68e-28 6.65e-37 6.93e-47 6.35e-56 9.42e-66 4.26e-75
+seg 1 diag 18 cells 2: setup 6.9 s, total 799.9 s wall, 1100.4 s cpu; per node: 2732 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 197.4 us cpu per node per evaluation of P (320-bit), c_I = 2.37 us cpu per node per inner sweep (binary64)
+  cell (18,16) max|r| per outer step: 7.81e-05 2.87e-08 9.91e-16 2.34e-27 3.45e-37 5.67e-46 4.67e-56 4.21e-65 1.13e-74
+  cell (19,15) max|r| per outer step: 9.33e-05 2.02e-08 6.52e-16 1.84e-27 8.54e-37 6.66e-47 2.06e-56 5.34e-65 1.89e-74
+seg 1 diag 18 cells 2: setup 5.6 s, total 704.1 s wall, 1125.2 s cpu; per node: 2795 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 197.2 us cpu per node per evaluation of P (320-bit), c_I = 2.37 us cpu per node per inner sweep (binary64)
+  cell (20,14) max|r| per outer step: 1.05e-04 1.15e-08 1.49e-16 2.71e-27 3.88e-37 1.17e-46 1.96e-56 8.31e-66 4.21e-75
+  cell (21,13) max|r| per outer step: 1.68e-04 3.09e-08 4.21e-16 7.06e-27 1.01e-36 4.76e-46 2.22e-55 1.06e-64 8.93e-75
+seg 1 diag 18 cells 2: setup 5.3 s, total 619.1 s wall, 1110.8 s cpu; per node: 2757 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 197.1 us cpu per node per evaluation of P (320-bit), c_I = 2.37 us cpu per node per inner sweep (binary64)
+  cell (22,12) max|r| per outer step: 2.37e-04 8.72e-08 3.25e-15 6.57e-27 4.89e-36 1.10e-45 1.67e-54 8.10e-64 9.82e-74
+  cell (23,11) max|r| per outer step: 3.03e-04 1.79e-07 1.32e-14 3.78e-26 2.96e-35 1.08e-44 3.72e-54 1.24e-63 8.24e-73
+seg 1 diag 18 cells 2: setup 5.8 s, total 576.9 s wall, 1064.5 s cpu; per node: 2640 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 196.8 us cpu per node per evaluation of P (320-bit), c_I = 2.37 us cpu per node per inner sweep (binary64)
+  cell (16,19) max|r| per outer step: 3.73e-05 1.80e-08 6.26e-16 1.98e-27 2.39e-37 6.83e-47 1.48e-56 3.31e-66 3.16e-76
+  cell (17,18) max|r| per outer step: 5.09e-05 2.70e-08 1.10e-15 2.23e-27 2.40e-37 1.01e-46 9.69e-57 1.69e-66 5.00e-76
+seg 1 diag 19 cells 2: setup 5.0 s, total 614.9 s wall, 1132.8 s cpu; per node: 2812 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 196.7 us cpu per node per evaluation of P (320-bit), c_I = 2.37 us cpu per node per inner sweep (binary64)
+  cell (18,17) max|r| per outer step: 6.66e-05 3.35e-08 1.27e-15 1.40e-27 1.82e-36 5.49e-47 2.25e-56 2.38e-65 1.25e-75
+  cell (19,16) max|r| per outer step: 8.34e-05 3.32e-08 1.36e-15 4.25e-27 1.07e-36 6.29e-46 6.95e-55 1.42e-64 1.20e-74
+seg 1 diag 19 cells 2: setup 5.1 s, total 692.8 s wall, 1160.2 s cpu; per node: 2881 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 196.8 us cpu per node per evaluation of P (320-bit), c_I = 2.37 us cpu per node per inner sweep (binary64)
+  cell (20,15) max|r| per outer step: 9.92e-05 2.37e-08 9.21e-16 1.73e-27 1.24e-36 4.12e-47 1.72e-56 6.98e-66 2.88e-75
+  cell (21,14) max|r| per outer step: 1.11e-04 1.30e-08 2.29e-16 1.63e-27 1.01e-36 1.62e-46 3.70e-56 1.84e-65 5.88e-75
+seg 1 diag 19 cells 2: setup 5.8 s, total 784.7 s wall, 1241.3 s cpu; per node: 3084 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 197.0 us cpu per node per evaluation of P (320-bit), c_I = 2.37 us cpu per node per inner sweep (binary64)
+  cell (22,13) max|r| per outer step: 1.77e-04 3.60e-08 5.37e-16 5.00e-27 2.55e-36 2.96e-46 1.19e-55 3.89e-65 3.77e-74
+  cell (23,12) max|r| per outer step: 2.50e-04 1.00e-07 4.14e-15 2.98e-26 5.95e-36 3.14e-45 5.94e-55 1.91e-64 1.36e-73
+seg 1 diag 19 cells 2: setup 6.2 s, total 787.4 s wall, 1252.8 s cpu; per node: 3111 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 197.3 us cpu per node per evaluation of P (320-bit), c_I = 2.37 us cpu per node per inner sweep (binary64)
+  cell (16,20) max|r| per outer step: 2.89e-05 1.14e-08 3.69e-16 1.52e-28 2.12e-37 1.08e-46 9.21e-57 1.17e-66 3.35e-76
+  cell (17,19) max|r| per outer step: 4.06e-05 2.04e-08 8.34e-16 2.39e-27 4.93e-37 4.62e-47 1.52e-56 6.66e-66 1.53e-75
+seg 1 diag 20 cells 2: setup 5.8 s, total 742.4 s wall, 1169.3 s cpu; per node: 2904 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 197.3 us cpu per node per evaluation of P (320-bit), c_I = 2.37 us cpu per node per inner sweep (binary64)
+  cell (18,18) max|r| per outer step: 5.51e-05 3.06e-08 1.47e-15 1.96e-27 5.95e-37 1.29e-46 1.21e-56 6.03e-66 7.26e-76
+  cell (19,17) max|r| per outer step: 7.20e-05 3.82e-08 1.72e-15 1.25e-27 7.74e-37 6.42e-47 7.23e-56 1.70e-66 9.16e-76
+seg 1 diag 20 cells 2: setup 6.1 s, total 719.5 s wall, 1134.4 s cpu; per node: 2815 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 197.3 us cpu per node per evaluation of P (320-bit), c_I = 2.37 us cpu per node per inner sweep (binary64)
+  cell (20,16) max|r| per outer step: 8.97e-05 3.80e-08 1.86e-15 3.77e-27 1.37e-36 7.21e-47 5.70e-56 1.95e-65 3.54e-75
+  cell (21,15) max|r| per outer step: 1.06e-04 2.76e-08 1.28e-15 5.02e-27 1.59e-37 3.11e-46 1.02e-55 2.33e-65 2.24e-75
+seg 1 diag 20 cells 2: setup 5.8 s, total 709.1 s wall, 1131.2 s cpu; per node: 2809 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 197.2 us cpu per node per evaluation of P (320-bit), c_I = 2.37 us cpu per node per inner sweep (binary64)
+  cell (22,14) max|r| per outer step: 1.18e-04 1.46e-08 3.46e-16 9.37e-27 7.57e-37 2.20e-46 5.87e-56 1.56e-65 3.20e-75
+  cell (23,13) max|r| per outer step: 1.86e-04 4.17e-08 6.83e-16 1.69e-26 2.87e-36 7.12e-46 1.16e-54 2.95e-64 1.73e-73
+seg 1 diag 20 cells 2: setup 6.4 s, total 731.6 s wall, 1160.2 s cpu; per node: 2880 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 197.2 us cpu per node per evaluation of P (320-bit), c_I = 2.37 us cpu per node per inner sweep (binary64)
+  cell (16,21) max|r| per outer step: 2.30e-05 6.01e-09 1.64e-16 1.21e-28 2.47e-38 1.28e-47 1.51e-57 6.92e-67 2.62e-76
+  cell (17,20) max|r| per outer step: 3.12e-05 1.29e-08 5.17e-16 3.77e-28 1.69e-37 4.19e-47 1.73e-57 5.39e-67 5.89e-76
+seg 1 diag 21 cells 2: setup 5.7 s, total 685.9 s wall, 1212.4 s cpu; per node: 3012 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 197.4 us cpu per node per evaluation of P (320-bit), c_I = 2.37 us cpu per node per inner sweep (binary64)

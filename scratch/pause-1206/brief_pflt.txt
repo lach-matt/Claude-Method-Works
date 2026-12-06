@@ -1,0 +1,54 @@
+You are PREFLIGHT, a builder for the reader's edition of the mathematics paper "Five-Dimensional Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes". Your job is work package A of the scoping report SCOPE-R: measure, in floating point and before anything is proved, the targets the proved route can actually reach. The point is to know how far Appendix C's pins must move, and whether the production now running still meets them.
+
+- **Working directory:** /home/user/Claude-Method-Works/research/warp-drive/paper/reader/, branch ccr-af9edcf6-9a60sz, HEAD de68ec5d. Use absolute paths.
+- **Scratchpad:** /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad, written S/ below. Work in S/pflt/.
+
+**Read first.**
+- notes/reports/SCOPE-R.md: §0, §1.2, §4 and §5's row for WP-A. Its two findings:
+  - the evaluator's K₃ is the growth model's float and lies below proved lower bounds in (1, D_A) and (1, D*) (×1.382 and ×1.235);
+  - f is still formed with 7^(j′/2) √15 ρ⁻¹ in place of the numbers 𝒢^Φ_(j′) of lem:tl5-hfphi-residual (b), which P-RES2 says raises log₁₀ 𝒞_f by 0.43–0.62.
+
+  Do not take either finding on trust: re-derive what you rely on.
+- notes/reports/COMB27.md, the evaluation the present pins come from (records and runners in S/comb27/, read only).
+- notes/reports/RIG-LIE2.md (S/rig4l2/, read only): proved lower bounds of K₃ at points (finalpts.json, k3b.py), and the part1c scans.
+- notes/reports/P-RES2.md: 𝒞_f with 𝒢^Φ (its v4w e and v4w g). Find its records in S/ from the report.
+- notes/reports/RIG-S1.md: τ-slabs, φ in τ, the tilt.
+- proofs/P-APPC2.md: the targets item and the Placement (lines 1244–1256 and 1380–1410). It already says that f is formed with 7^(j′/2) √15 ρ⁻¹ and is to be re-formed with 𝒢^Φ_(j′).
+- chapters/87-ten-l5.md (12,022 lines): sec:tl5-hfaleph from line 11716, thm:tl5-hfaleph4 at 11929, and what they cite.
+
+SCOPE-R left a working evaluator copy in S/scoper/k3run/ with a switch, SCOPE_K3F, that floors K₃, and a probe in S/scoper/k3probe/. Copy them into S/pflt/; do not write in S/scoper/.
+
+**Measure, case by case in all four cases (1, D_A), (2, D_A), (1, D*), (2, D*):**
+1. **K₃ in (2, ·).** Scan proved lower bounds of k₃ at COMB27's (μ, θ, s_b) in (2, D_A) and (2, D*), as RIG-LIE2 part1c did at its own θ. Say whether the evaluator's K₃ (8,209.20 and 14,363.9; 26,013.3 at the (2, D*) pins' row) is above every proved lower bound. Re-check the (1, ·) bounds 3,801.29 and 7,002.10 with your own run of the probe.
+2. **K₃ sensitivity.** Floor K₃ at L, 1.05 L, 1.10 L and 1.32 L (the threshold SCOPE-R names at (1, D*)) in all four cases, with the evaluator's full rule re-choosing everything, as COMB27's own records were made.
+3. **Trace SCOPE-R's unexplained offset.** Its fixed-choice control was 0.007–0.015 decades better than COMB27's full-rule record at the same choice. Restricting a maximisation should not raise it. Find which quantity depends on the lists of choices, and say which baseline is right.
+4. **f with 𝒢^Φ.** Re-form f with 𝒢^Φ_(j′) at COMB27's own μ and choices: in seed 1 with and without the global chart, in seed 2 as P-RES2 does. If P-RES2's records cannot be read at those μ, compute 𝒞_f there in float with P-RES2's code, copied.
+5. **Options per t-interval on τ-slabs** in place of the evaluator's choice per grid face, and the face integrals S_F, S_M, 𝔯, ε over τ-slabs in place of u-slices (SCOPE-R §4 b and d). Say what each costs in ϱ/10 and f/10.
+6. **A finer grid of x levels** near the 𝔵^z each case needs (SCOPE-R §1.2, last points), and what it recovers.
+7. **Together:**
+   - the four changes in one run per case, and the provisional targets ϱ/10 and f/10 it gives, unrounded and rounded down to two decimals, against the present pins;
+   - the slack a proved route is likely to need on top (K₃ at about 1.08 L, the per-cell variation of (a)), stated as a range.
+8. **The production's margin.** From the records of production segment 0 of (1, D_A) and from PROD-PREP (notes/reports/), find what the certificates are expected to show against f and ϱ_t, for instance B₃ = 1.13·10⁻²³ against ϱ_t = 3.4·10⁻²¹, which SCOPE-R quotes. Say whether the production as configured still meets the provisional targets of item 7, and with what room, in (1, D_A) and as far as can be said in the D* cases. Read S/prodprep/ only; never write there.
+
+Label every figure as computed, deduced, estimated or read.
+
+**Rules.**
+- Edit no repository file and commit nothing. Never write in the repository root.
+- Do not read method/, drive/, extracted/ or recovered/.
+- Never use the Workflow tool, and spawn no subagents.
+- **Computation.** Four cores, about 3.3 of them held by the production rule and a reference solve that must not be slowed; another builder (PORT-B) runs beside you.
+  - Prefix every job with `echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj;`.
+  - Run each job at nice 19 with OMP_NUM_THREADS=OPENBLAS_NUM_THREADS=MKL_NUM_THREADS=1, under 2.5 GB, one at a time.
+  - Start a job only if `free -m` shows more than 4,000 MB available.
+  - Give every background command an explicit timeout under 100 minutes, and split longer work into pieces.
+  - Set PYTHONDONTWRITEBYTECODE=1.
+- Never touch S/bsolv/, S/prodprep/ (read only), or any running process. S/rig*, S/srig/, S/comb27/, S/dzfix/, S/pgrd27/, S/scoper/, S/appc4/ and S/rappc4/ are read only; copy what you need.
+- Keep notes in S/pflt/NOTES.md as you go; the container restarts without warning.
+- Refer to the author as they/them.
+
+**Hand back** with a report at S/reader/reports/PREFLIGHT.md and its md5, summarising:
+- what each change costs in each case;
+- the provisional targets and the slack;
+- the production's margin;
+- the offset's explanation;
+- what you could not settle.

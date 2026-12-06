@@ -1,0 +1,5 @@
+grid (p_xi 26, p_v 39, M 184) built in 2.7 s
+data on N1: 1 rows in 1.2 s
+  cell (0,0) max|r| per outer step: 2.11e-03 7.67e-11 1.08e-22 9.56e-33 1.26e-42 3.19e-52 5.35e-62 2.44e-72
+seg 0 diag 0 cells 1: setup 5.4 s, total 612.1 s wall, 463.8 s cpu; per node: 2301 us cpu for (N_o, N_i) = (8, 50) [1 threads]
+  so far: c_P = 175.2 us cpu per node per evaluation of P (320-bit), c_I = 2.18 us cpu per node per inner sweep (binary64)

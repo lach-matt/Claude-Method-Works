@@ -1,0 +1,22 @@
+(1, D_A) at one (theta, theta2, s_b, split)
+   base   f/10 -21.23569 rho/10 -20.82254 | S_F 14.348 S_M 14.140 log(S_F+S_M) 14.557 | k_rec 13.137 | gap -0.012 | cr*cvr 1.338 | th 0.6875 t2 0.03 sb 0.0003 sp 0.99 x 0.12 s1 6.98e-05
+   patch  f/10 -20.80521 rho/10 -20.46899 | S_F 13.873 S_M 13.772 log(S_F+S_M) 14.127 | k_rec 12.754 | gap -0.040 | cr*cvr 1.415 | th 0.6875 t2 0.03 sb 0.0003 sp 0.99 x 0.14 s1 8.15e-05
+   levers f/10 -21.04380 rho/10 -20.89410 | S_F 14.116 S_M 14.005 log(S_F+S_M) 14.365 | k_rec 13.171 | gap -0.044 | cr*cvr 1.602 | th 0.6875 t2 0.03 sb 0.0003 sp 0.99 x 0.2 s1 0.000116
+   both   f/10 -20.61750 rho/10 -20.46780 | S_F 13.633 S_M 13.643 log(S_F+S_M) 13.939 | k_rec 12.778 | gap -0.011 | cr*cvr 1.602 | th 0.6875 t2 0.03 sb 0.0003 sp 0.99 x 0.2 s1 0.000116
+     gain f              patch +0.43048 levers +0.19189 both +0.61819 interaction -0.00418
+     gain rho            patch +0.35355 levers -0.07156 both +0.35474 interaction +0.07274
+     gain -log(S_F+S_M)  patch +0.43048 levers +0.19189 both +0.61819 interaction -0.00418
+     gain -S_F           patch +0.47473 levers +0.23173 both +0.71469 interaction +0.00823
+     gain -S_M           patch +0.36740 levers +0.13444 both +0.49711 interaction -0.00472
+     gain -k_rec         patch +0.38238 levers -0.03465 both +0.35843 interaction +0.01070
+(2, D_A) at one (theta, theta2, s_b, split)
+   base   f/10 -20.18221 rho/10 -19.53351 | S_F 13.313 S_M 13.116 log(S_F+S_M) 13.527 | k_rec 11.351 | gap -0.024 | cr*cvr 1.095 | th 0.75 t2 0.01 sb 0.0001 sp 0.99 x 0.09 s1 1.75e-05
+   patch  f/10 -19.95277 rho/10 -19.30407 | S_F 13.066 S_M 12.913 log(S_F+S_M) 13.297 | k_rec 11.127 | gap -0.019 | cr*cvr 1.095 | th 0.75 t2 0.01 sb 0.0001 sp 0.99 x 0.09 s1 1.75e-05
+   levers f/10 -19.73210 rho/10 -19.72050 | S_F 12.778 S_M 12.773 log(S_F+S_M) 13.077 | k_rec 11.487 | gap -0.065 | cr*cvr 1.732 | th 0.75 t2 0.01 sb 0.0001 sp 0.99 x 0.3 s1 5.85e-05
+   both   f/10 -19.52882 rho/10 -19.40808 | S_F 12.569 S_M 12.575 log(S_F+S_M) 12.873 | k_rec 11.233 | gap -0.009 | cr*cvr 1.623 | th 0.75 t2 0.01 sb 0.0001 sp 0.99 x 0.25 s1 4.87e-05
+     gain f              patch +0.22944 levers +0.45011 both +0.65339 interaction -0.02616
+     gain rho            patch +0.22944 levers -0.18698 both +0.12544 interaction +0.08298
+     gain -log(S_F+S_M)  patch +0.22944 levers +0.45011 both +0.65339 interaction -0.02616
+     gain -S_F           patch +0.24682 levers +0.53521 both +0.74387 interaction -0.03816
+     gain -S_M           patch +0.20344 levers +0.34297 both +0.54088 interaction -0.00554
+     gain -k_rec         patch +0.22442 levers -0.13616 both +0.11839 interaction +0.03013

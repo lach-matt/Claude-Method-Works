@@ -1,0 +1,48 @@
+ok   rounding primitives contain their arguments []
+ok   chain at 24 bits contains the 60-digit reference (eps_cl, eps_*) gap 2.3130857616551924e-23
+ok   sqrt(2) enclosure 
+ok   10^(-2062/100) enclosure 
+ok   10^(-2470/100) enclosure 
+ok   10^(0/100) exact 
+ok   10^(1/100) enclosure 
+ok   10^(1999/100) enclosure 
+ok   floor_100log10(10^-20) = -2000 
+ok   floor_100log10(10^-20 (1 - 10^-30)) = -2001 
+ok   exact floor -20.63 where fl2(v) = floor(100v + 1e-9)/100 gives -20.62 (v = -20.620000000004993) 
+ok   round_down_dec(1/3, 5) = 0.33333 
+ok   T5 term s1/2 binds; chain = float evaluator to 8.9e-15 decades, by 0 
+ok   T5 term r binds; chain = float evaluator to 8.9e-15 decades, by 0 
+ok   T5 term s binds; chain = float evaluator to 8.9e-15 decades, by 0 
+ok   rho term rt1 binds (by 0, float 0) 
+ok   rho term rt2 binds (by 1, float 1) 
+ok   rho term rt3 binds (by 2, float 2) 
+ok   NEG planted rounding inversion is caught by the primitives (3 violations) ['rnd 3.3333333333333333e-21', 'rnd 0.3333333333333333', 'exp']
+ok   NEG planted rounding inversion is caught by the chain containment empty interval 624703/8589934592 > 19990495/274877906944
+ok   NEG dropped term S_M is caught (differs from the evaluator by 0.419 decades) 
+ok   NEG dropped term c_epsM is caught (differs from the evaluator by 0.301 decades) 
+ok   NEG dropped term r_M0 is caught (differs from the evaluator by 0.339 decades) 
+ok   rule row = float evaluator's first row of largest min (row 2) 
+ok   NEG a wrong row (3) is caught by the independent rule check 
+ok   same-floor row = largest rho at the rule row's pin of f (row 2 of [2]) 
+ok   sweep over r x sp (32 rows) picks the float evaluator's row t0.625|r=0.003,sp=0.5 
+FAIL NEG an inadmissible row of largest min(f, rho) is excluded (admissible rule 0, over all 0) 
+ok   NEG a case with no admissible row is refused 
+ok   A1 at the bounds: 4AB <= 1/10, s_* < s1 ({'eta_pos': True, 'closing': True, 'closing_margin': True, 's_star_lt_s1': True, 'eta0_lt_s1': True, 's1_cap': True, 's1_x': True}) 
+ok   A1 at the targets: all hypotheses hold {'eta_pos': True, 'closing': True, 'closing_margin': True, 's_star_lt_s1': True, 'eta0_lt_s1': True, 's1_cap': True, 's1_x': True}
+ok   NEG A1 with S_F x 20 at the bounds fails closing_margin {'eta_pos': True, 'closing': True, 'closing_margin': False, 's_star_lt_s1': True, 'eta0_lt_s1': True, 's1_cap': True, 's1_x': True}
+ok   NEG A1 with S_F x 400 at the bounds fails closing {'eta_pos': True, 'closing': False}
+ok   4 A B = 4 eta^(-3/2)(delta + eta^(-1/2)(eps + eps_M))(S_F + S_M) (both enclosures overlap) 
+ok   NEG chk_s1_cap detected ({'s1': 0.00031}) 
+ok   NEG chk_s1_x detected ({'x_z': 0.1}) 
+ok   all PROVED -> PROVED 
+ok   one MIXED input of rho -> rho MIXED, f PROVED 
+ok   one FLOAT input of rho -> rho FLOAT, f PROVED 
+ok   one STUB input of rho -> rho STUB, f PROVED 
+ok   a FLOAT K3: numbers PROVED, targets FLOAT (PROVED, FLOAT) 
+ok   schema refuses missing quantity row 0 (r0): missing W
+ok   schema refuses c_r != 1 row r0: c_r != 1 is not the text's form (set allow_cr for a hypothetic
+ok   schema refuses an interval choice 
+ok   one-sided bounds ({"hi": U}, {"lo": 0, "hi": U}, {"lo": L}) give the point values' targets 
+ok   element targets (lower bounds, 12 digits) agree with the float formulas [{'id': '(1,1)', 'f_ij': '1.77827941003e-17', 'rho_ij': '3.7575257027e-21', 'label': 'FLOAT'}, {'id': '(2,1)', 'f_ij': '6.67294425621e-16', 'rho_ij': '1.09594499662e-21', 'label': 'FLOAT'}]
+
+1 checks failed: ['NEG an inadmissible row of largest min(f, rho) is excluded (admissible rule 0, over all 0)']

@@ -1,0 +1,3 @@
+rig2 K=2 block 8x16x16 (2048 cells): CPU jets 7.42s rnorm 5.23s = 6.18 ms/cell (wall 22.58 ms/cell); sup in [3.910075, 4.020998]; rel width med 0.0352
+rig2 K=3 block 8x16x16 (2048 cells): CPU jets 11.65s rnorm 15.84s = 13.43 ms/cell (wall 54.18 ms/cell); sup in [3.915464, 3.991417]; rel width med 0.0332
+rig2 K=4 block 8x16x16 (2048 cells): CPU jets 19.04s rnorm 32.92s = 25.37 ms/cell (wall 96.59 ms/cell); sup in [3.915838, 3.990894]; rel width med 0.0331

@@ -1,0 +1,80 @@
+You are the independent reader of P-GRD27. It is a new section drafted for chapter 87 of the reader's edition of "Five-Dimensional Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes". You did not write it. Check it line by line, and try to break it.
+
+**Be sceptical.** The section is sec:tl5-hfaleph, index ℵ (Section 57.43). It sharpens round 26 (sec:tl5-hflambda, index Λ) in two ways, and each is a place where a proof can go wrong:
+- **The count at level four (lem:tl5-hfaleph-kinds).** The bound of the products over the words of one length, eq:tl5-hfd-words, carries 𝔓 on every product. The new lemma counts the products by the kinds of their factors: 𝔰_P′ (𝔰_P without its second-order term μ²|D̂²h|), 𝔓′ = max(𝔨_A𝔰_P⁰, 𝔨_B𝔰_P′), and five counts 𝔠^(β), 𝔠^(o), 𝔠^(v), 𝔠^(δ), 𝔠^(𝔷), which take 𝔓, 𝔓′, 𝔨_B𝔰_P⁰, 𝔰_P⁰ and 𝔨_B𝔰_P′ respectively. Its claims: (a) Φ₁ is a second derivative only in the monomials of 𝔠^(β) (the part of the first sum of 𝔠^(2♮)_n with k₂ ≥ N − 1 and k₄ = 0), and a type-D Φ₁ is a quantity of 𝔰_P′; (b) the counts are nonnegative and add up to 𝔠^♮_n − 𝔠^D_n; (c) the new bound eq:tl5-hfaleph-words; (d) it is at most eq:tl5-hfd-words.
+- **The couplings of one level (lem:tl5-hfaleph-level), at every N.** The same-level part of the coupling rows is bounded on the Euclidean family of jets with no Schur factor: ℳ^ℵ, a_C^ℵ ≤ |C|ℳ^ℵ, α_𝔄^(j,ν′,ℵ) ≤ α_𝔄^(j,ν′), and a family bound ‖𝔉‖ ≤ μ^(1/2)ℳ^ℵ(L m′)^(1/2) + (r/2)^(1/2)α_𝔄^(<) by counting the pairs (row, letter) that reach a column, with (L, r, m′) = (|B| + 2, 43, 12 + |B|), (b + 2, 43n, 12 + b·min(n, 7)) and (j, n, j·min(n, 7)) for the three families; also a row-by-row bound (r/2)^(1/2)α^ℵ.
+The theorems thm:tl5-hfaleph4 (N = 4, route 𝔰, every choice of options) and thm:tl5-hfaleph (N ≥ 6, either route and option, υ in [υ_Λ, 7]) are claimed to contain round 26's thm:tl5-hflambda4 and thm:tl5-hflambda for every choice, with equality at the old inputs. Decide whether each of these is proved in the text, not just asserted.
+
+The working directory is /home/user/Claude-Method-Works/research/warp-drive/paper/reader/. The branch is ccr-af9edcf6-9a60sz, at HEAD a3b83144. Chapter 87 is chapters/87-ten-l5.md: md5 7a84b9cb73e53ce7f10fe3b8bb73e1aa, 11,713 lines; the writer worked against the same file. Use absolute paths. S below means /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad.
+
+**Read.**
+- proofs/P-GRD27.md (md5 c5a14de2f6426e55b40033115a933071, 687 lines):
+  - chapter text at lines 1–307 (15 labels);
+  - ### Placement from 309;
+  - ### Comparison and the factors for the evaluation from 382;
+  - ### Crosswalk rows from 671.
+- notes/reports/P-GRD27.md: the writer's report (saved by the coordinator from the writer's hand-back).
+- notes/reports/SCOPE-L.md: the scope it follows (§1.1, §1.2, §3, §4, §6). The scope's evaluator is S/scopel/levelL.py (md5 4adf4f75); the writer's copy is S/pgrd27/levelM.py (md5 53d00325, adds the switches P27_S4 and P27_S2; Lemma A is SL_SCH=2 and SL_K1L2=1). The writer's records and notes are in S/pgrd27/ (NOTES.md, runs.done, the .json and .log files). Read them only.
+- Chapter 87, in parts. Labels the section builds on, at this HEAD:
+  - sec:tl5-hfs at 87:5599, eq:tl5-hfs-cn at 87:5634, lem:tl5-hfs-products at 87:5765; lem:tl5-hfg-products at 87:5370 (its proof is where μ²|D̂²h| enters, about 87:5398–5401); 𝔰_P at about 87:5224–5226;
+  - lem:tl5-hfz-words at 87:6663, lem:tl5-hfp-words at 87:6901, lem:tl5-hfu-fam at 87:7098;
+  - sec:tl5-hfd at 87:7253, lem:tl5-hfd-words at 87:7313, eq:tl5-hfd-words at 87:7326;
+  - sec:tl5-hfxi at 87:9897, lem:tl5-hfxi-couplings at 87:10030 (ℳ′₀ at about 87:10025–10027); the k₁ sites the writer lists: 87:4486–4487, 5641–5643, 6615–6619, 6822, 8282, 8501, 8594;
+  - sec:tl5-hflambda at 87:11413–11713: def:tl5-hflambda-constants 11593, thm:tl5-hflambda4 11609, thm:tl5-hflambda 11652, rem:tl5-hflambda-what 11674. The new section extends these theorems.
+- notes/reviews/R-P-GRD26.md: the form of your review.
+
+**Check every step, in particular:**
+1. **lem:tl5-hfaleph-kinds (the count).**
+   - Derive yourself, from eq:tl5-hfs-cn and the proof of lem:tl5-hfg-products, which monomials have a second derivative as Φ₁. Is it exactly the part of the first sum with k₂ ≥ N − 1 and k₄ = 0? Is 𝔠^(β)_n right for n ≤ 4 (the lemma gives 0 for n ≤ 2, 1 for n = 3, 1 + 8ν′^(1/2)λ₁ for n = 4; the writer's report writes 1 + 8λ₁ — which is right)?
+   - The type-D monomials: is their Φ₁ = D̂Ψ_(I_P) a quantity of 𝔰_P′ at N = 4, so that 𝔠^(D,7)_n may take 𝔰_P′?
+   - (b) Check that the five counts are nonnegative and add up to 𝔠^♮_n − 𝔠^D_n, including the −1 in 𝔠^(o) and the s_♭ 𝔠^(3♮) term. The split of β₁ into β₁^≤ and β₁^>: what are they, and is each kind's quantity (𝔰_P⁰ for 𝔠^(δ), 𝔨_B𝔰_P′ for 𝔠^(𝔷), 𝔨_B𝔰_P⁰ for 𝔠^(v)) a valid bound for the factors counted there?
+   - The +1 term bounded with 𝔨_A𝔰_P⁰ ≤ 𝔓′, and the claim 𝔓′ ≤ 𝔓.
+   - (c) Redo the step from the proofs of lem:tl5-hfs-products and lem:tl5-hfd-words to eq:tl5-hfaleph-words, both displays (j′ = n and j′ < n). (d) The chain to eq:tl5-hfd-words.
+2. **lem:tl5-hfaleph-level (Lemma A).**
+   - (a) The same-level map of C, ξ ↦ ±Σ_k p²_(Z_k) · R^V((D_(Z(C∖k)))_Z): derive it from the recovery of D̂²Ψ one level down. Check a_C^ℵ ≤ |C|ℳ^ℵ and ≤ Σ_(|J|=|C|)‖𝔄_CJ‖, ℳ^ℵ ≤ ℳ′₀ and ℳ^ℵ ≤ the l² bound over Z, and α^ℵ ≤ α. Is the "Euclidean family of jets" the norm the later steps use, or is a norm silently changed somewhere?
+   - (b) At every site where α_𝔄 or k₁ enters (the writer lists them with line numbers), does the bound hold with α^ℵ? For N ≥ 6, the steps with 𝔐_n^(m) and 𝔐_r^(m).
+   - (c) The family bound: count the pairs (row, letter) that reach a column yourself for {B}, 𝔚 and 𝔙, and check (L, r, m′). Check the row-by-row bound (r/2)^(1/2)α^ℵ and that 𝔩₀ ≤ 43^(1/2)k₁^z follows for the new k₁^z.
+3. **def:tl5-hfaleph-constants, thm:tl5-hfaleph4, thm:tl5-hfaleph, eq:tl5-hfaleph-kd, eq:tl5-hfaleph-closing4, eq:tl5-hfaleph-closing.**
+   - C_P′ = max(C_P⁰, C₁), 𝔎′, 𝔎^ℵ at N = 4 (𝔎^D_ϱ and 𝔎^D₀ kept), 𝔎^ℵ = 𝔎^D at N ≥ 6.
+   - That the hypotheses of the Λ theorems imply theirs; containment η_ℵ ≥ η_Λ, A_ℵ ≤ A_Λ, B_ℵ ≤ B_Λ, Y_ℵ ≤ Y_Λ and 𝔰_*^ℵ ≤ 𝔰_*^Λ with the same choices, for every choice of options; equality with the old α_𝔄 and 𝔎^D. Check C_P′ ≤ C_P^v and 𝔎′ ≤ 𝔎, and the monotonicity of every constant in its inputs.
+   - Through round 26, the claimed containment of thm:tl5-hfomega4 for every choice and thm:tl5-hfpi4 for a choice admissible in products.
+4. **rem:tl5-hfaleph-what.** That it states exactly what is proved, and nothing proved by analogy only. If a gap is real, say so.
+5. **The Comparison.**
+   - Every figure, from the writer's records in S/pgrd27/.
+   - That the switches P27_S4, P27_S2, SL_SCH=2 and SL_K1L2=1 each compute, or bound from above, the text's constant, so the gains are not overstated. In particular that P27_S2's split agrees with the text's counts (the text's 𝔠^(β) is smaller than the scope's), and that with every switch off the program reproduces round 26 (−20.1442 at level four, −26.4984 at level six, seed 1 D_A).
+   - The finding that the count beats SCOPE-L's model (+0.0989 / +0.3378 against +0.068 / +0.277), and its deduced reasons.
+   - What binds after the round, and the claim that at level four D_A the closing binds with 𝔰_* 0.044 / 0.065 away.
+   - Computed figures against deduced ones, and the "every supremum at one point" assumption.
+   - You may re-run one or two short cases to spot-check, but this is not required.
+6. **Form.**
+   - Index ℵ and the proof-local names. Check that no new symbol clashes with chapter 87.
+   - Lines ≤ 121 characters, also after labels resolve. New lines ≤ 120. Labels lowercase.
+   - No wrapped line starts with "+ ", "- ", "* ", "> ", "#", "=" or "|".
+   - No file or program names, no code and no AI language in the chapter text.
+   - The Placement at the end of chapter 87 after rem:tl5-hflambda-what, with its pointer line after round 26's (at 87:11411), and the 15 crosswalk rows.
+   - On a scratch tree from HEAD with the section merged, run:
+     - `python3 lint.py --chapters`
+     - `python3 assemble.py --check`
+     - the in-memory check, `python3 -c "import sys; sys.path.insert(0,'.'); import assemble as a, lint; n,l,p1=a.number(a.load()); f,c,o,p2=a.resolve(n,l); print(p1+p2, lint.report('PAPER.md', lint.scan_text('PAPER.md','\n'.join(f),assembled=True)))"`, which must print `[] 0`.
+
+     Build the scratch tree with `rm -rf DIR && mkdir -p DIR && git -C /home/user/Claude-Method-Works archive HEAD research/warp-drive/paper/reader | tar -x -C DIR`, with DIR under S/rpgrd27/. Never run plain assemble.py.
+
+**Output.**
+- Write the review to S/reader/reviews/R-P-GRD27.md. If that write is refused, put the full review in your hand-back. Grade findings M, m or n.
+- If fixes are needed, give a tested fixed copy at S/rpgrd27/P-GRD27.fixed.md with its md5. "Tested" means lint, assemble --check and the in-memory check on a scratch tree with it merged. Keep the file's structure: chapter text, then ### Placement, ### Comparison and ### Crosswalk rows.
+- Give the verdict: CONFIRMED, CONFIRMED WITH THE FIXED COPY, or NOT CONFIRMED.
+
+**Rules.**
+- Edit no repository file and commit nothing. Never write in the repository root.
+- Do not read method/, drive/, extracted/ or recovered/.
+- Never use the Workflow tool, and spawn no subagents.
+- Computations:
+  - prefix each with `echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj;`;
+  - run at nice 19 with OMP_NUM_THREADS=OPENBLAS_NUM_THREADS=MKL_NUM_THREADS=1, one at a time;
+  - start a job only if `free -m` shows more than 4,000 MB available;
+  - keep each background command under 100 minutes, with an explicit timeout;
+  - keep a job under about 2 GB, since memory is shared (15 GB in all).
+- Never touch S/bsolv/, S/prodprep/, S/rig4l/, S/rig4l2/, S/rig5w/, S/scopel/, S/dzfix/, S/pgrd27/ (read only), or the running solver_qd_fix, rule and other agents' processes. Kill only by exact PID, and only your own.
+- Refer to the author as they/them.
+
+Hand back with the verdict, the counts, a one-line summary of each finding, and the fixed copy's md5 if there is one.

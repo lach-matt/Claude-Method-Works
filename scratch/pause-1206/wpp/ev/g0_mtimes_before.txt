@@ -1,0 +1,10 @@
+drwxr-xr-x 4 root root 12288 2026-11-20 19:58:53.421720516 +0000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/g0
+drwxr-xr-x 3 root root  4096 2026-11-27 15:29:45.120994106 +0000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/g0c
+drwxr-xr-x 3 root root  4096 2026-11-27 16:54:22.789295938 +0000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/g0d
+drwxr-xr-x 3 root root  4096 2026-11-27 18:57:25.529734790 +0000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/g0e
+drwxr-xr-x 4 root root  4096 2026-11-27 19:55:23.921941556 +0000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/g0f
+drwxr-xr-x 3 root root  4096 2026-11-27 20:41:20.550105418 +0000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/g0g
+drwxr-xr-x 3 root root  4096 2026-11-27 22:01:13.138390304 +0000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/g0h
+drwxr-xr-x 2 root root  4096 2026-11-27 22:50:48.706567180 +0000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/g0i
+drwxr-xr-x 2 root root  4096 2026-11-27 23:14:10.782650524 +0000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/g0j
+drwxr-xr-x 2 root root  4096 2026-11-27 23:48:53.366774319 +0000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/g0k

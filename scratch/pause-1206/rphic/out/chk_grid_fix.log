@@ -1,0 +1,17 @@
+A 0 0 grid (9, 9, 8) cells 1296 cover t True True s True True x -1.0 1.0 contig True max hw [0.028396397829055786, 0.056944459676742554, 0.0625] margins t 0.00e+00 2.29e-08 s 0.00e+00 3.58e-08 use xi (-9.10498, -7.955) v (0.5, 2.0375)
+A 0 1 grid (9, 9, 8) cells 1296 cover t True True s True True x -1.0 1.0 contig True max hw [0.028396397829055786, 0.056944459676742554, 0.0625] margins t 0.00e+00 2.29e-08 s 3.58e-08 0.00e+00 use xi (-9.10498, -7.955) v (1.9625, 3.5)
+A 1 0 grid (9, 9, 8) cells 1296 cover t True True s True True x -1.0 1.0 contig True max hw [0.028575778007507324, 0.056944459676742554, 0.0625] margins t 1.49e-08 2.57e-08 s 0.00e+00 3.58e-08 use xi (-8.065, -6.90776) v (0.5, 2.0375)
+A 1 1 grid (9, 9, 8) cells 1296 cover t True True s True True x -1.0 1.0 contig True max hw [0.028575778007507324, 0.056944459676742554, 0.0625] margins t 1.49e-08 2.57e-08 s 3.58e-08 0.00e+00 use xi (-8.065, -6.90776) v (1.9625, 3.5)
+S1 0 0 grid (12, 9, 8) cells 1728 cover t True True s True True x -1.0 1.0 contig True max hw [0.029075592756271362, 0.056944459676742554, 0.0625] margins t 0.00e+00 2.09e-08 s 0.00e+00 3.58e-08 use xi (-9.10498, -7.535) v (0.5, 2.0375)
+S1 0 1 grid (12, 9, 8) cells 1728 cover t True True s True True x -1.0 1.0 contig True max hw [0.029075592756271362, 0.056944459676742554, 0.0625] margins t 0.00e+00 2.09e-08 s 3.58e-08 0.00e+00 use xi (-9.10498, -7.535) v (1.9625, 3.5)
+S1 1 0 grid (12, 9, 8) cells 1728 cover t True True s True True x -1.0 1.0 contig True max hw [0.0305575430393219, 0.056944459676742554, 0.0625] margins t 2.52e-08 5.19e-09 s 0.00e+00 3.58e-08 use xi (-7.685, -6.035) v (0.5, 2.0375)
+S1 1 1 grid (12, 9, 8) cells 1728 cover t True True s True True x -1.0 1.0 contig True max hw [0.0305575430393219, 0.056944459676742554, 0.0625] margins t 2.52e-08 5.19e-09 s 3.58e-08 0.00e+00 use xi (-7.685, -6.035) v (1.9625, 3.5)
+S1 2 0 grid (12, 9, 8) cells 1728 cover t True False s True True x -1.0 1.0 contig True max hw [0.029256165027618408, 0.056944459676742554, 0.0625] margins t 4.09e-08 -4.44e-16 s 0.00e+00 3.58e-08 use xi (-6.185, -4.60527) v (0.5, 2.0375)
+S1 2 1 grid (12, 9, 8) cells 1728 cover t True False s True True x -1.0 1.0 contig True max hw [0.029256165027618408, 0.056944459676742554, 0.0625] margins t 4.09e-08 -4.44e-16 s 3.58e-08 0.00e+00 use xi (-6.185, -4.60527) v (1.9625, 3.5)
+S2 0 0 grid (17, 9, 8) cells 2448 cover t True True s True True x -1.0 1.0 contig True max hw [0.030812203884124756, 0.056944459676742554, 0.0625] margins t 0.00e+00 2.52e-08 s 0.00e+00 3.58e-08 use xi (-9.10498, -6.748) v (0.5, 2.0375)
+S2 0 1 grid (17, 9, 8) cells 2448 cover t True True s True True x -1.0 1.0 contig True max hw [0.030812203884124756, 0.056944459676742554, 0.0625] margins t 0.00e+00 2.52e-08 s 3.58e-08 0.00e+00 use xi (-9.10498, -6.748) v (1.9625, 3.5)
+S2 1 0 grid (17, 9, 8) cells 2448 cover t True False s True True x -1.0 1.0 contig True max hw [0.03093966841697693, 0.056944459676742554, 0.0625] margins t 4.52e-08 -4.44e-16 s 0.00e+00 3.58e-08 use xi (-6.972, -4.60527) v (0.5, 2.0375)
+S2 1 1 grid (17, 9, 8) cells 2448 cover t True False s True True x -1.0 1.0 contig True max hw [0.03093966841697693, 0.056944459676742554, 0.0625] margins t 4.52e-08 -4.44e-16 s 3.58e-08 0.00e+00 use xi (-6.972, -4.60527) v (1.9625, 3.5)
+{'A': 5184, 'S1': 10368, 'S2': 9792} seed1 15552 seed2 14976
+RUSAGE cpu 0.3 s wall 0.4 s maxrss 49 MB
+EXIT 0 after 1 s

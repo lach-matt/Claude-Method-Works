@@ -1,0 +1,1 @@
+START config s1C.cfg, M = 184, pxi = 28, pv = 30, threads 4

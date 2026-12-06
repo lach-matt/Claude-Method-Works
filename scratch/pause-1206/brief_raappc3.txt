@@ -1,0 +1,71 @@
+You are the independent reader of A-APPC3. It is an amendment to Appendix C of the reader's edition of the mathematics paper "Five-Dimensional Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes". You did not write it. Check it line by line, and try to break it.
+
+**Be sceptical.** The amendment moves the appendix's targets from round 24's theorem to round 25's, and it changes what the appendix claims about containment. Specifically:
+- It pins the targets at a "free" choice of options. thm:tl5-hfomega4 holds for that choice, but round-24 containment is not claimed for it.
+- It defines that choice operationally, as the option of least *evaluated* 𝔜 at each face.
+- It allows round 24's pair of targets as an alternative in one case, (2, D*).
+- It corrects a round-24 figure (ϱ_t for (2, D*), from 10^(−24.74) to 10^(−24.75)).
+
+Each of these is a place where the appendix could say something untrue, or something that cannot be reproduced.
+
+The working directory is /home/user/Claude-Method-Works/research/warp-drive/paper/reader/, branch ccr-af9edcf6-9a60sz, HEAD 4760fa9c. Use absolute paths. The scratchpad is /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad, written S/ below.
+
+**Read.**
+- **The amended file:** S/appc3/P-APPC2.new.md (md5 9801b41928e0c6616ba6e7c1bcef1c66, 1,505 lines).
+  - It replaces proofs/P-APPC2.md at HEAD (md5 65a9059d8ec46d929e942fcbf882654b, 1,470 lines), which is confirmed and held unmerged until production fills its pending slots.
+  - Diffs: S/appc3/appc3.diff (against HEAD) and S/appc3/appc3b.diff (the addendum).
+  - Build script: S/appc3/mk_appc3.py.
+- **The writer's report:** notes/reports/A-APPC3.md, with the addendum as §6.
+- **The round being pinned:** chapter 87 (chapters/87-ten-l5.md, 11,410 lines, md5 b6e4459e). Read sec:tl5-hfomega (Section 57.41, 87:11022–11410): lem:tl5-hfomega-mixed (the options, the option ∘, admissibility), def:tl5-hfomega-constants, thm:tl5-hfomega4 (its (b) and its closing conditions) and rem:tl5-hfomega-what.
+- **The round it replaces:** sec:tl5-hfpi (87:10617–11019), with thm:tl5-hfpi4 at 10929 and rem:tl5-hfpi-what.
+- **lem:tl5-hfxi-theta,** at 87:10281–10442.
+- **Round 25's figures and their review:** notes/reports/P-GRD25.md §3, notes/reviews/R-P-GRD25.md and notes/reports/SCOPE-H.md §2.4.
+- **The records,** read only:
+  - S/pgrd25/: levelV_*.json (ZSC is the free choice in D_A, ZSY admissible, ZC level six), the logs j_*.log and NOTES.md;
+  - S/scopeh/: SCOPE-H's ZS records in D*;
+  - round 24's base records, which the writer names.
+- **The form of your review:** notes/reviews/R-A-APPC2.md, the previous amendment's reader.
+
+**Check, in particular:**
+1. **Every figure against the records.** This covers the table rows, the (2, D_A) sentence, the (2, D*) alternative pair, every margin, the "looser by …" figures, and the parameters item ("10^(−20.79) = 1.6 × 10⁻²¹", "looser by 0.58 decades at that μ").
+   - Check each against the record value: f/10, ϱ/10, μ, and c_* (3/8 in D_A, 21/242 in D*).
+   - Check that every target is the record value rounded down to two decimals, including the corrected −24.75.
+   - Check round 24's other three printed pairs too, in case m29's re-pin rounded another one wrongly. If one is wrong, say so even though the new text no longer prints it in the table.
+2. **The decision.**
+   - Is it true that thm:tl5-hfomega4 holds for every choice of options, so that a residual within the free targets meets its closing conditions?
+   - Does the appendix use containment anywhere it now must not?
+   - Is every sentence of the rewritten containment paragraph true? This includes "later sharpenings cannot invalidate them", the measured non-admissibility in D_A (the text's 𝔜′ exceeding the old one by 10^0.19 and 10^0.21), "not measured in D*", and the claim that the optimum moved in every case.
+3. **The definition of the choice.**
+   - Θ_Ω, U_Ω (97 constant functions 10^(7k/96 − 2)) and "the option of least evaluated 𝔜_(o,t), ∘ among them, whatever its 𝔜′_(o,t)": do these match what the evaluation actually did? Check them in pgrd25/levelJ.py.
+   - Is the choice defined well enough for the targets to be reproducible?
+   - Is it legitimate to define it through the evaluated quantities, given that the appendix already says the constants are evaluated at grid points and calls that standing open?
+   - The writer says the choice is made on the grid faces only and must be extended to every t when the constants are bounded first. Does the appendix say that?
+4. **The (2, D*) alternative.**
+   - The disjunction: a certificate within the allocated targets formed from either pair meets the closing conditions of the theorem that gives that pair. Is that true, with the allocation [[eq:appc-target]] applied the same way to each pair?
+   - Is anything about thm:tl5-hfpi4's constants left unnamed that reproducibility needs?
+   - Is the decision not to allow the alternative in the other three cases correct, with round 25's pair looser in both targets there?
+5. **The rates sentence and Placement item 2.** Check that (b) of thm:tl5-hfomega4 is the item cited, and is word for word the (b) of thm:tl5-hfpi4.
+6. **The route of bounding first.** For the free choice it goes through lem:tl5-hfxi-theta (a) and (c) and not (d). For round 24's pair it goes through rem:tl5-hfpi-what's carry-over. Check both against the chapter.
+7. **Form.**
+   - Pending markers: 14 before, 14 after. ⟨to be entered⟩ slots: 9 before, 9 after, none filled.
+   - The PENDING crosswalk line numbers must equal their {#label} lines before '### Placement'. All 90 rows.
+   - Lines ≤ 121 characters, and any added line ≤ 120. No wrapped line starts with "+ ", "- ", "* ", "> ", "#", "=" or "|". Labels lowercase.
+   - No file or program names, no code and no AI language in the appendix text before '### Placement'.
+   - On a scratch tree, run `python3 lint.py --chapters` with the appendix text before '### Placement' written as chapters/97-appc-test.md; expect 8 hits, all pending markers. Also run `python3 assemble.py --check`.
+     - Build the tree with `rm -rf DIR && mkdir -p DIR && git -C /home/user/Claude-Method-Works archive HEAD research/warp-drive/paper/reader | tar -x -C DIR`, with DIR under S/rappc3/.
+     - Never run plain assemble.py.
+
+**Output.**
+- Write the review to S/reader/reviews/R-A-APPC3.md, or put it in your hand-back if that write is refused. Grade findings M, m or n.
+- If fixes are needed, give a tested fixed copy at S/rappc3/P-APPC2.fixed.md with its md5, tested as above.
+- Give the verdict: CONFIRMED, CONFIRMED WITH THE FIXED COPY, or NOT CONFIRMED.
+
+**Rules.**
+- Edit no repository file and commit nothing. Never write in the repository root.
+- Do not read method/, drive/, extracted/ or recovered/.
+- Never use the Workflow tool, and spawn no subagents.
+- No heavy computation is needed. If you run anything, prefix it with `echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj;` and run it at nice 19.
+- Never touch S/bsolv/, S/prodprep/, S/rig4l/, S/rig5w/ or S/scopek/, or any running process. S/pgrd25/ and S/scopeh/ are read only.
+- Refer to the author as they/them.
+
+Hand back with the verdict, the counts, a one-line summary of each finding, and the fixed copy's md5 if there is one.

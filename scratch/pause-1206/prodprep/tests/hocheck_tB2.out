@@ -1,0 +1,30 @@
+== handoff_00
+file sha256 ab8adf96bcabfad7831e7b87a0499d38ad75140af4ec4038554054dcaf462554: matches .sha256
+header: case 1d280788290fb734919526229db07e1898c907ee7a92201c0637954d2054fc20 seg 0 col 2 nr 3 pv 4 M 4 digest 4da012dbf88985cee049421f23d7e878aeb6b2434fd969be163f097633d85ec6
+integers: 300 parsed, 0 trailing bytes
+canonical string sha256 4da012dbf88985cee049421f23d7e878aeb6b2434fd969be163f097633d85ec6: equals the header digest
+x-tail R: max |c_n| over n = -3..4: 1.22e-03 (row, b, n = (1, 1, 0)); max at n = 2: 0.00e+00, n = 3: 0.00e+00
+x-tail m: max |c_n| over n = -3..4: 1.44e-01 (row, b, n = (0, 0, 0)); max at n = 2: 0.00e+00, n = 3: 0.00e+00
+x-tail n: max |c_n| over n = -3..4: 1.04e-01 (row, b, n = (0, 1, 0)); max at n = 2: 0.00e+00, n = 3: 0.00e+00
+x-tail W: max |c_n| over n = -3..4: 1.49e-03 (row, b, n = (1, 1, -1)); max at n = 2: 0.00e+00, n = 3: 0.00e+00
+ALL CHECKS PASS
+== handoff_01
+file sha256 b1e7445a20563550b49e8b3fa7c8960b141dc0afefadc337ec2ebe967f82c0a8: matches .sha256
+header: case 1d280788290fb734919526229db07e1898c907ee7a92201c0637954d2054fc20 seg 1 col 3 nr 3 pv 4 M 6 digest 7cd3ef244c3ec07e75f9b74e26847114b3b8f45686ef4cbf26562519dc4268e7
+integers: 420 parsed, 0 trailing bytes
+canonical string sha256 7cd3ef244c3ec07e75f9b74e26847114b3b8f45686ef4cbf26562519dc4268e7: equals the header digest
+x-tail R: max |c_n| over n = -1..6: 2.15e-03 (row, b, n = (1, 1, 0)); max at n = 3: 0.00e+00, n = 4: 0.00e+00
+x-tail m: max |c_n| over n = -1..6: 2.50e-01 (row, b, n = (0, 0, 0)); max at n = 3: 0.00e+00, n = 4: 0.00e+00
+x-tail n: max |c_n| over n = -1..6: 1.74e-01 (row, b, n = (0, 1, 0)); max at n = 3: 0.00e+00, n = 4: 0.00e+00
+x-tail W: max |c_n| over n = -1..6: 3.64e-03 (row, b, n = (1, 1, -1)); max at n = 3: 0.00e+00, n = 4: 0.00e+00
+ALL CHECKS PASS
+== handoff_02
+file sha256 b56ff46c86064977ddbbd4dd7ac6fa8be226a8aa4be848e3ca68981f58fbf898: matches .sha256
+header: case 1d280788290fb734919526229db07e1898c907ee7a92201c0637954d2054fc20 seg 2 col 4 nr 3 pv 4 M 8 digest 1a1addc9827fa26c03950c5ec82a4885f63a15c3c9c9d9f0827cfd2842025ed6
+integers: 540 parsed, 0 trailing bytes
+canonical string sha256 1a1addc9827fa26c03950c5ec82a4885f63a15c3c9c9d9f0827cfd2842025ed6: equals the header digest
+x-tail R: max |c_n| over n = 1..8: 1.24e-03 (row, b, n = (1, 2, 1)); max at n = 4: 0.00e+00, n = 6: 0.00e+00
+x-tail m: max |c_n| over n = 1..8: 3.31e-02 (row, b, n = (0, 0, 2)); max at n = 4: 0.00e+00, n = 6: 0.00e+00
+x-tail n: max |c_n| over n = 1..8: 1.92e-02 (row, b, n = (0, 0, 2)); max at n = 4: 0.00e+00, n = 6: 0.00e+00
+x-tail W: max |c_n| over n = 1..8: 7.23e-03 (row, b, n = (1, 1, 1)); max at n = 4: 0.00e+00, n = 6: 0.00e+00
+ALL CHECKS PASS

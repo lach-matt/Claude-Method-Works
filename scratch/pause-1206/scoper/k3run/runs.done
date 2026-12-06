@@ -1,0 +1,18 @@
+05:15:22 started 1 4 -2.0 q_dDK 1e-05 _C0 [TH=0.6875 TH2=0.03 SB=3e-4 SPL=0.99 K3F=0] avail 11674 MB
+05:15:22 pid 13059 1 4 -2.0 q_dDK_C0
+05:18:03 end 1 4 -2.0 q_dDK_C0 rc 0 peakRSS_MB 1055
+05:18:20 started 1 4 -2.0 q_dDK 1e-05 _KL [TH=0.6875 TH2=0.03 SB=3e-4 SPL=0.99 K3F=3801.29] avail 11756 MB
+05:18:20 pid 13220 1 4 -2.0 q_dDK_KL
+05:21:11 end 1 4 -2.0 q_dDK_KL rc 0 peakRSS_MB 1055
+05:21:24 started 1 4 -1.1 q_dDK 1e-06 _C0 [TH=0.75 TH2=0.1 SB=1e-3 SPL=0.95 K3F=0] avail 11787 MB
+05:21:24 pid 13388 1 4 -1.1 q_dDK_C0
+05:26:45 end 1 4 -1.1 q_dDK_C0 rc 0 peakRSS_MB 1845
+05:26:51 started 1 4 -1.1 q_dDK 1e-06 _KL [TH=0.75 TH2=0.1 SB=1e-3 SPL=0.95 K3F=7002.10] avail 11673 MB
+05:26:51 pid 13668 1 4 -1.1 q_dDK_KL
+05:32:02 end 1 4 -1.1 q_dDK_KL rc 0 peakRSS_MB 1845
+05:32:23 started 1 4 -1.1 q_dDK 1e-06 _K8 [TH=0.75 TH2=0.1 SB=1e-3 SPL=0.95 K3F=7562.27] avail 11818 MB
+05:32:23 pid 13949 1 4 -1.1 q_dDK_K8
+05:37:23 end 1 4 -1.1 q_dDK_K8 rc 0 peakRSS_MB 1845
+05:37:38 started 1 4 -2.0 q_dDK 1e-05 _K8 [TH=0.6875 TH2=0.03 SB=3e-4 SPL=0.99 K3F=4105.39] avail 11648 MB
+05:37:38 pid 14203 1 4 -2.0 q_dDK_K8
+05:40:28 end 1 4 -2.0 q_dDK_K8 rc 0 peakRSS_MB 1055

@@ -1,0 +1,9 @@
+synthetic blocks: 20 of shape (105, 137, 185), 406 MB of quotients; RSS 477 MB
+element (1,1): global-width grid 9 x 9 x 16 in the element chart
+A. element (1,1) interior: 12 cells, cell_jets 32.8 CPU-s (2.74 per cell); diag {'ncells': 12, 'strip_cells': 0, 't_poly': 32.8, 't_blend': 0.0, 't_seed': 0.03}; RSS before 479 MB, peak so far 744 MB
+   value remainder / |value| (worst cell) {'R': '4.0e-06', 'm': '9.6e-02', 'n': '5.2e-01', 'W': '5.9e-05', 's': '1.3e+01'}; largest remainder over the 20 coefficients {'R': '4.0e-05', 'm': '1.5e-04', 'n': '1.5e-04', 'W': '2.7e-05', 's': '1.6e-05'}
+B. element (2,1) strips and corner: 12 cells, cell_jets 85.6 CPU-s (7.14 per cell); diag {'ncells': 12, 'strip_cells': 28, 't_poly': 26.93, 't_blend': 58.66, 't_seed': 0.03}; RSS before 575 MB, peak so far 744 MB
+   value remainder / |value| (worst cell) {'R': '2.0e-03', 'm': '3.0e+03', 'n': '1.6e+01', 'W': '2.9e-02', 's': '2.6e+01'}; largest remainder over the 20 coefficients {'R': '5.5e+02', 'm': '1.1e+04', 'n': '7.0e+03', 'W': '5.6e+02', 's': '1.6e+03'}
+C. phic.gphi_cells on the 12 interior cells (mu = 1, k <= 3): 262.1 CPU-s (21.8 per cell); Gmax per k {0: '0.05277', 1: '0.3177', 2: '0.9048', 3: '4.534'}; peak RSS 1517 MB
+peak RSS (sampled) 1517 MB, ru_maxrss 1519 MB
+[cpujob] exit 0, wall 1939.0 s, cpu 382.2 s (user 316.4, sys 65.8), maxrss 1519 MB

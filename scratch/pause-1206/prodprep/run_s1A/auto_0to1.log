@@ -1,0 +1,8 @@
+2026-12-05T23:05:26Z watching PID 375
+2026-12-06T01:08:38Z PID 375 gone; tail of seg_00.log:
+  so far: c_P = 182.7 us cpu per node per evaluation of P (320-bit), c_I = 2.21 us cpu per node per inner sweep (binary64)
+hand-off of segment 0: digest 827ca12ff79536e923d891f8261db17453c27a6aa96c6368073c3170c88fb423 (canonical string 84663697 bytes; stored 35699784 bytes)
+segment 0 done: 480 cells in 121834.0 s; element file 1124559907 bytes
+2026-12-06T01:09:25Z segment 0 checks: hand-off rc=0, convergence rc=1, element file rc=0 (details in /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/prodprep/run_s1A/check_00)
+2026-12-06T01:09:25Z the convergence criterion failed (see /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/prodprep/run_s1A/check_00/segcheck.out): not pushed; the next segment must wait for a decision
+2026-12-06T01:09:25Z seg_finish 0 FAILED (rc=0); segment 1 not started

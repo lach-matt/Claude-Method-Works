@@ -1,0 +1,89 @@
+"""WPP end to end: SLAB-G's S_F and r_w (lib/integrals.py, a copy of S/slabg/integrals.py 0111cec2) run with WPPProvider in
+the loop, over a FLOAT base that interpolates the letters, couplings and inputs of the evaluator's dump on SLAB-G's own
+grid (SLAB-G's GridFloatProvider, lib/provider.py 1e8ab12f), against SLAB-G's own stub (the evaluator's e_ao, e_ai
+interpolated, lib/sg_validate.py = S/slabg/validate.py 7698b6af).  This measures what the proved run costs with the
+products of level four formed per cell, and how far the bound with a_o, a_i formed from interpolated letters lies from
+the bound with a_o, a_i interpolated.  FLOAT in, FLOAT out: nothing here is a bound of the text's quantity.
+
+usage: python3 wpp_e2e.py WPPDUMP.npz SGDUMP.npz [K ...]"""
+import sys, os, json, math, time
+from fractions import Fraction as Fr
+import numpy as np
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'lib'))
+import wpp as W
+import wpp_validate as WV
+import sg_validate as V
+import integrals as IG
+from slabg import Domain, Slabs
+from provider import GridFloatProvider
+
+
+def base_provider(Dw, c, st, mode):
+    """the letters (Lk1..4, LR0..4), couplings (H0..3 = the evaluator's Q11_s) and the inputs of mode E (direct C_P^0,
+    C_(P,0)^0) or T (the text's C_P^0 from C_S^h, C_S^f) on SLAB-G's grid, interpolated as SLAB-G interpolates e_ao"""
+    sh = st['sh']
+    A = {}
+    R = lambda a: np.asarray(a, float).reshape(sh) if np.size(a) > 1 else float(a)
+    for a in range(1, 5):
+        A['Lk%d' % a] = R(Dw['Lk%d' % a])
+    for a in range(5):
+        A['LR%d' % a] = R(Dw['LR%d' % a])
+    for m in range(4):
+        A['H%d' % m] = R(Dw['Q11_%d' % m])
+    I = WV.inputs_E(Dw, c) if mode == 'E' else WV.inputs_T(Dw, c)
+    for k, v in I.items():
+        A[k] = R(v)
+    return GridFloatProvider(st['uu'], st['vv'], A, st['sc'], (st['ro'], st['ri']))
+
+
+def slabs(st, us_fr, us_f, K):
+    vs = 3.5
+    S1 = Slabs.by_density(-10, us_fr, K, V.logdens(st['ro'], -10.0, us_f))
+    S2 = Slabs.by_density(Fr(1, 2), Fr(7, 2), K, V.logdens(st['ri'], 0.5, vs))
+    return S1, S2
+
+
+def run(wfn, sfn, Ks=(50, 200), mode='E', do_rw=True):
+    Dw = WV.load(wfn); Ds = V.load(sfn)
+    cs = WV.case_of(wfn); c = WV.CASES[cs]
+    st = V.setup(Ds)
+    assert np.array_equal(np.asarray(Dw['e_ao'], float).ravel(), np.asarray(Ds['e_ao'], float).ravel()), 'dumps on different grids'
+    us_f = float(Ds['g_ust']); us_fr = Fr(-2) if abs(us_f + 2) < 1e-12 else Fr(-11, 10)
+    lmu = -1.5 * math.log10(st['mu'])
+    base = base_provider(Dw, c, st, mode)
+    out = dict(case=c['name'], wppdump=wfn, sgdump=sfn, mode=mode, grid=list(st['sh']), steps=[])
+    for K in Ks:
+        S1, S2 = slabs(st, us_fr, us_f, K)
+        row = dict(K=K)
+        # SLAB-G's stub (reference)
+        t0 = time.process_time()
+        A0 = IG.Assembly(st['P'], Domain(us_fr), st['uu'], st['vv'], mode='tau', dmax=6)
+        r0 = IG.S_F(A0, S1, S2)
+        row['ref'] = dict(SF_o=math.log10(r0['o']) + lmu, SF_i=math.log10(r0['i']) + lmu, nref=r0['nref'], cells=len(A0.C),
+                          cpu=time.process_time() - t0, label=r0['label'])
+        # WPP in the loop
+        wp = W.WPPProvider(base, c['sb'], c['mu'], float(c['theta']), zeroth='direct' if mode == 'E' else 'text',
+                           keep=('ao', 'ai', 'bro', 'bri', 'b0o', 'b0i'))
+        t0 = time.process_time()
+        A1 = IG.Assembly(wp, Domain(us_fr), st['uu'], st['vv'], mode='tau', dmax=6)
+        r1 = IG.S_F(A1, S1, S2)
+        t1 = time.process_time()
+        row['wpp'] = dict(SF_o=math.log10(r1['o']) + lmu, SF_i=math.log10(r1['i']) + lmu, nref=r1['nref'], cells=len(A1.C),
+                          cpu=t1 - t0, label=r1['label'], stats=dict(wp.stats))
+        row['diff_dec'] = dict(SF_o=row['wpp']['SF_o'] - row['ref']['SF_o'], SF_i=row['wpp']['SF_i'] - row['ref']['SF_i'])
+        if do_rw:
+            s0 = dict(wp.stats); t0 = time.process_time()
+            rr = IG.r_w(A1, S1, S2, names=('bro', 'bri')); r0_ = IG.r_w(A1, S1, S2, names=('b0o', 'b0i'))
+            row['wpp_rw'] = dict(R_rho=float(rr['R']), R_0=float(r0_['R']), nref=(rr['nref'], r0_['nref']), cells=len(A1.C),
+                                 cpu=time.process_time() - t0, builds=wp.stats['builds'] - s0['builds'],
+                                 built_cells=wp.stats['built_cells'] - s0['built_cells'])
+        out['steps'].append(row)
+        print(json.dumps(row, default=str), flush=True)
+    return out
+
+
+if __name__ == '__main__':
+    Ks = [int(a) for a in sys.argv[3:]] or [50, 200]
+    mode = os.environ.get('WPP_MODE', 'E')
+    o = run(sys.argv[1], sys.argv[2], Ks, mode=mode)
+    print(json.dumps(o, indent=1, default=str))

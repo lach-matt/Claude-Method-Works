@@ -1,0 +1,1 @@
+t1_u1_case_min 5600 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/t1w.py u1 case 4 min /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/out/t1_u1_case_min.json thin,vc,t4,d0,s3,x3,sx3,t4sx3 auto 1

@@ -1,0 +1,293 @@
+=== python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/portb/kdirL.py run 1 S  (06:21:20, avail 11118 MB)
+{
+ "seed": 1,
+ "dom": "S",
+ "cells": 25025,
+ "enclosed": 25025,
+ "failed": 0,
+ "time_s": 13.768922567367554,
+ "ratio_up_over_up": [
+  0.8560002934638679,
+  0.8952422854798132,
+  0.8994263802006586,
+  0.9802524430450335,
+  0.9802860791276168,
+  0.9802866076447811,
+  0.9802866170728788
+ ],
+ "frac_up_le_up": 1.0,
+ "frac_up_le_lo": 0.8277722277722278,
+ "klL_over_kl_up": [
+  0.9988229569480083,
+  0.9994958322501273,
+  0.9999670187128294,
+  0.9999999998222036,
+  0.9999999999996618,
+  0.9999999999999846,
+  1.0
+ ],
+ "Rblock_leads": 0.0,
+ "sup_kdir": 10.624687134474799,
+ "sup_kdirL": 9.589955770257927,
+ "sup_min": 9.589955770257927,
+ "rel_width_kdirL": [
+  3.855650275215663e-05,
+  3.856008322829531e-05,
+  5.530178839700934e-05,
+  0.0002332990755626271,
+  0.08445208512237737,
+  0.20467260959909597,
+  0.27140962522395184
+ ],
+ "nodes": {
+  "grid": "48 x 37 x 15 (levelM_dz 74)",
+  "cells_with_nodes": 4213,
+  "node_cell_pairs": 26187,
+  "distinct_nodes": 26187,
+  "joint_up_over_float": [
+   1.0000433828131876,
+   1.029276499168647,
+   1.2633375161998464
+  ],
+  "violations_joint": 0,
+  "lower_over_float_max": 0.999999943481626,
+  "lower_violations": 0,
+  "kdir_up_over_bisect": [
+   1.0000443259507148,
+   1.030770013263997,
+   1.2816307247092937
+  ],
+  "violations_kdir": 0,
+  "wrong_sign_float_exceeds_bound_at": 13956
+ },
+ "points": {
+  "n": 400,
+  "contained": 400,
+  "max_rel_width": 5.196022051697091e-13,
+  "max_rel_dev": 8.881784197001252e-16,
+  "neg_float_times_1p1e7_accepted": 0,
+  "neg_wrong_sign_accepted": 0
+ },
+ "total_s": 31.58799171447754
+}
+=== exit 0 (06:21:52)
+=== python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/portb/kdirL.py run 2 S  (06:21:52, avail 11332 MB)
+{
+ "seed": 2,
+ "dom": "S",
+ "cells": 25452,
+ "enclosed": 25452,
+ "failed": 0,
+ "time_s": 8.747105836868286,
+ "ratio_up_over_up": [
+  0.8915214830422813,
+  0.902403259394143,
+  0.9029221995431753,
+  0.9802497809362121,
+  0.9802851135362443,
+  0.9802860883891332,
+  0.9802866073322153
+ ],
+ "frac_up_le_up": 1.0,
+ "frac_up_le_lo": 0.8417806066320918,
+ "klL_over_kl_up": [
+  0.9999511591912454,
+  0.9999914918381543,
+  0.9999999720294415,
+  0.9999999999998167,
+  0.9999999999999997,
+  0.9999999999999998,
+  1.0
+ ],
+ "Rblock_leads": 0.0,
+ "sup_kdir": 10.61000888893584,
+ "sup_kdirL": 9.580009424740881,
+ "sup_min": 9.580009424740881,
+ "rel_width_kdirL": [
+  4.260052387963738e-05,
+  4.275194938452095e-05,
+  8.796387419196144e-05,
+  0.0018017493423079002,
+  0.0693915175625984,
+  0.19505980888836974,
+  0.256686160650759
+ ],
+ "nodes": {
+  "grid": "48 x 37 x 15 (levelM_dz 74)",
+  "cells_with_nodes": 4286,
+  "node_cell_pairs": 26575,
+  "distinct_nodes": 26575,
+  "joint_up_over_float": [
+   1.0000000916078742,
+   1.0255267911208614,
+   1.259665912778068
+  ],
+  "violations_joint": 0,
+  "lower_over_float_max": 0.999999963360091,
+  "lower_violations": 0,
+  "kdir_up_over_bisect": [
+   1.000000210508172,
+   1.02696915409204,
+   1.2772093984145296
+  ],
+  "violations_kdir": 0,
+  "wrong_sign_float_exceeds_bound_at": 16501
+ },
+ "points": {
+  "n": 400,
+  "contained": 400,
+  "max_rel_width": 4.061727558572665e-13,
+  "max_rel_dev": 8.881784197001252e-16,
+  "neg_float_times_1p1e7_accepted": 0,
+  "neg_wrong_sign_accepted": 0
+ },
+ "total_s": 27.755412101745605
+}
+=== exit 0 (06:22:20)
+=== python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/portb/kdirL.py run 1 A  (06:22:20, avail 11138 MB)
+{
+ "seed": 1,
+ "dom": "A",
+ "cells": 19833,
+ "enclosed": 19833,
+ "failed": 0,
+ "time_s": 6.770105361938477,
+ "ratio_up_over_up": [
+  0.9677766973104573,
+  0.9706767413457558,
+  0.9761362555198473,
+  0.9802834901503794,
+  0.9802866493021007,
+  0.9802868901622548,
+  0.9802868917877083
+ ],
+ "frac_up_le_up": 1.0,
+ "frac_up_le_lo": 0.9124186961125397,
+ "klL_over_kl_up": [
+  0.9999777641063794,
+  0.99999322923237,
+  0.9999996614890023,
+  0.9999999998481436,
+  0.9999999999999161,
+  0.9999999999999988,
+  1.0
+ ],
+ "Rblock_leads": 0.0,
+ "sup_kdir": 2.9825641544094017,
+ "sup_kdirL": 2.8864561214137474,
+ "sup_min": 2.8864561214137474,
+ "rel_width_kdirL": [
+  2.7635346592363485e-05,
+  2.7739652066111647e-05,
+  2.893261926578378e-05,
+  0.0002183666454565128,
+  0.020743750949553837,
+  0.049333356757687644,
+  0.06855303130048096
+ ],
+ "nodes": {
+  "grid": "48 x 37 x 15 (levelM_dz 74)",
+  "cells_with_nodes": 4022,
+  "node_cell_pairs": 13320,
+  "distinct_nodes": 13320,
+  "joint_up_over_float": [
+   1.0000246386655454,
+   1.0044280150461946,
+   1.0311583854190425
+  ],
+  "violations_joint": 0,
+  "lower_over_float_max": 0.999999981570423,
+  "lower_violations": 0,
+  "kdir_up_over_bisect": [
+   1.0000251686922905,
+   1.0044768320315351,
+   1.0318202921302906
+  ],
+  "violations_kdir": 0,
+  "wrong_sign_float_exceeds_bound_at": 13042
+ },
+ "points": {
+  "n": 400,
+  "contained": 400,
+  "max_rel_width": 2.6251527141978937e-13,
+  "max_rel_dev": 6.661338147750939e-16,
+  "neg_float_times_1p1e7_accepted": 0,
+  "neg_wrong_sign_accepted": 0
+ },
+ "total_s": 26.56563711166382
+}
+=== exit 0 (06:22:48)
+=== python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/portb/kdirL.py run 2 A  (06:22:48, avail 11102 MB)
+{
+ "seed": 2,
+ "dom": "A",
+ "cells": 18220,
+ "enclosed": 18220,
+ "failed": 0,
+ "time_s": 6.441631317138672,
+ "ratio_up_over_up": [
+  0.9677773855286905,
+  0.9710263123930981,
+  0.9748021631419863,
+  0.9802830229862234,
+  0.9802866193923487,
+  0.9802866373464642,
+  0.98028663735419
+ ],
+ "frac_up_le_up": 1.0,
+ "frac_up_le_lo": 0.9313940724478595,
+ "klL_over_kl_up": [
+  0.9999988682523363,
+  0.9999997361847295,
+  0.9999999884304225,
+  0.9999999999977385,
+  0.9999999999999918,
+  0.9999999999999997,
+  1.0
+ ],
+ "Rblock_leads": 0.0,
+ "sup_kdir": 2.9825571388847667,
+ "sup_kdirL": 2.886451492738564,
+ "sup_min": 2.886451492738564,
+ "rel_width_kdirL": [
+  4.31964965419897e-05,
+  4.3231936133866294e-05,
+  4.370740285137034e-05,
+  0.0003620936656856327,
+  0.018886559142143242,
+  0.048084266625042345,
+  0.06855002400302082
+ ],
+ "nodes": {
+  "grid": "48 x 37 x 15 (levelM_dz 74)",
+  "cells_with_nodes": 3962,
+  "node_cell_pairs": 13320,
+  "distinct_nodes": 13320,
+  "joint_up_over_float": [
+   1.0000401640679333,
+   1.0042418349935742,
+   1.0263224227911862
+  ],
+  "violations_joint": 0,
+  "lower_over_float_max": 0.999999960330207,
+  "lower_violations": 0,
+  "kdir_up_over_bisect": [
+   1.0000406949383436,
+   1.004301128358284,
+   1.0273453637158414
+  ],
+  "violations_kdir": 0,
+  "wrong_sign_float_exceeds_bound_at": 13080
+ },
+ "points": {
+  "n": 400,
+  "contained": 400,
+  "max_rel_width": 2.601054446998691e-13,
+  "max_rel_dev": 8.881784197001252e-16,
+  "neg_float_times_1p1e7_accepted": 0,
+  "neg_wrong_sign_accepted": 0
+ },
+ "total_s": 25.584378480911255
+}
+=== exit 0 (06:23:14)
+=== queue done

@@ -1,0 +1,28 @@
+elem_00.bin: header digest = configuration digest 1d280788290fb734
+elem_01.bin: header digest = configuration digest 1d280788290fb734
+elem_02.bin: header digest = configuration digest 1d280788290fb734
+handoff_00.bin: header digest = configuration digest 1d280788290fb734
+handoff_01.bin: header digest = configuration digest 1d280788290fb734
+handoff_02.bin: header digest = configuration digest 1d280788290fb734
+  block 1 1 R: Nt 5 Ns 6 Me 6 nonzero 294 sha 4effbc4a0da7e3dc
+  block 1 1 m: Nt 5 Ns 6 Me 6 nonzero 294 sha 929058cf48f2a5f3
+  block 1 1 n: Nt 5 Ns 6 Me 6 nonzero 294 sha 8661e7bdb51fa7c7
+  block 1 1 W: Nt 5 Ns 6 Me 6 nonzero 294 sha 778428c080a6777d
+  block 1 1 s: Nt 5 Ns 6 Me 6 nonzero 294 sha cb007720a80192aa
+  block 1 2 R: Nt 5 Ns 6 Me 6 nonzero 294 sha 5b90be9c40edb451
+  block 1 2 m: Nt 5 Ns 6 Me 6 nonzero 294 sha f3123e9b55890d84
+  block 1 2 n: Nt 5 Ns 6 Me 6 nonzero 294 sha 83dc12ada927bf45
+  block 1 2 W: Nt 5 Ns 6 Me 6 nonzero 294 sha 35d75c6f2de133f2
+  block 1 2 s: Nt 5 Ns 6 Me 6 nonzero 294 sha fa94e8942c062bce
+  block 2 1 R: Nt 5 Ns 6 Me 8 nonzero 378 sha 225e7e6a92b5feb3
+  block 2 1 m: Nt 5 Ns 6 Me 8 nonzero 378 sha 2dc7c1270ea79abd
+  block 2 1 n: Nt 5 Ns 6 Me 8 nonzero 378 sha 1d98424cddcfdda1
+  block 2 1 W: Nt 5 Ns 6 Me 8 nonzero 378 sha 5e6174d6b9d73e69
+  block 2 1 s: Nt 5 Ns 6 Me 8 nonzero 378 sha fabba632500b0bad
+  block 2 2 R: Nt 5 Ns 6 Me 8 nonzero 378 sha 50e2f33082f2fe87
+  block 2 2 m: Nt 5 Ns 6 Me 8 nonzero 378 sha 7531bfd27affaaf6
+  block 2 2 n: Nt 5 Ns 6 Me 8 nonzero 378 sha 7a9aab0c09e548ac
+  block 2 2 W: Nt 5 Ns 6 Me 8 nonzero 378 sha ef40228b953c42ad
+  block 2 2 s: Nt 5 Ns 6 Me 8 nonzero 378 sha f2707ca10df0389b
+case 7e3031563bce9558462c30329dfc332f3e24cb2069d0ca8a9807a4ffc3f0884f: 20 blocks, digests agree; parameter digest 1d280788290fb734919526229db07e1898c907ee7a92201c0637954d2054fc20
+[cpujob] exit 0, wall 0.4 s, cpu 0.2 s (user 0.2, sys 0.0), maxrss 47 MB

@@ -1,0 +1,15 @@
+#!/bin/sh
+# PREFLIGHT batch 1: item 3 (offset) controls, reproduction of COMB27's (1, D_A) record, (2, .) restricted controls
+cd /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pflt/run
+export PT=1800
+G0V_TH=0.6875 G0V_TH2=0.03 G0V_SB=3e-4 G0V_SPL=0.99 ./pf.sh 1 -2.0 1e-5 R0 ""
+G0V_TH=0.6875 G0V_TH2=0.03 G0V_SB=3e-4 G0V_SPL=0.99 ./pf.sh 1 -2.0 1e-5 R1 "PF_HMAX=0.0007499894532733134 PF_R22=0.0033022092460338335 PF_R22Q=0.05782046592022565"
+G0V_TH=0.6875 G0V_TH2=0.03 G0V_SB=3e-4 G0V_SPL=0.99 ./pf.sh 1 -2.0 1e-5 R2 "PF_HMAX=0.00011636501258745998 PF_HCAP=1"
+G0V_TH=0.6875 G0V_TH2=0.03 G0V_SB=3e-4 G0V_SPL=0.99 ./pf.sh 1 -2.0 1e-5 R3 "PF_HMAX=0.0007499894532733134"
+G0V_TH=0.75 G0V_TH2=0.1 G0V_SB=1e-3 G0V_SPL=0.95 ./pf.sh 1 -1.1 1e-6 R0 ""
+G0V_TH=0.75 G0V_TH2=0.1 G0V_SB=1e-3 G0V_SPL=0.95 ./pf.sh 1 -1.1 1e-6 R1 "PF_R22=0.001119341754762738 PF_R22Q=0.03402994242583593"
+G0V_TH=0.75 G0V_TH2=0.1 G0V_SB=1e-3 G0V_SPL=0.95 ./pf.sh 1 -1.1 1e-6 R4 "PF_R22Q=0.03402994242583593"
+./pf.sh 1 -2.0 1e-5 F0 ""
+G0V_TH=0.75 G0V_TH2=0.01 G0V_SB=1e-4 G0V_SPL=0.99 ./pf.sh 2 -2.0 3e-5 R0 ""
+G0V_TH=0.875 G0V_TH2=0.03 G0V_SB=1e-4 G0V_SPL=0.9 ./pf.sh 2 -1.1 3e-6 R0 ""
+echo "$(date +%T) batch1 done" >> runs.done

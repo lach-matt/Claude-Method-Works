@@ -1,0 +1,7 @@
+20:00:08 start 1 4 -2.0 1e-05 [avail 8495 MB, timeout 5499]
+20:17:07 chainH.sh (pid 19751) stopped by WPH after its first case started, to run the D* cases first (chainH2.sh); the 1 4 -2.0 run continues to its end
+20:19:07 end 1 4 -2.0 1e-05 (orphaned run finished)
+20:19:32 quick runs done
+20:19:32 start 2 4 -1.1 3e-06 2400 [avail 9215 MB, timeout 5000]
+20:51:33 end 2 4 -1.1 3e-06 2400 rc 0
+20:51:33 start 1 4 -1.1 1e-06 2400 [avail 9510 MB, timeout 3079]

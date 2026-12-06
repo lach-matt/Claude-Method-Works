@@ -1,0 +1,21 @@
+You are WPF, the builder of work package F of SCOPE-R: the first-order constants, the recovery and W, in their round-27 (index Λ/ℵ) forms, in Ball arithmetic, with every letter and coupling through the provider interface. Your directory is S/wpf/.
+
+READ FIRST: notes/reports/SCOPE-R.md §1.1 rows F3–F9 and G6, §2.1 (the port rows Π3, ℵ1, ℵ3 and what rounds 25–27 changed that no code implements), §3 (layers L2–L4), §4 (a) and (c), §5 row F and §6; notes/reports/PORT-B.md (what is already ported: 𝔨_dir^Λ in kdirL.py, Λ2's 𝔟_Π, Σ^Π, s_Π with 𝔨_dir^Λ, ϰ₀, the transport pairs, the counts by kind; code in S/portb/, which subclasses S/rig5w/entry_pi2.py); S/rig5w/RIG-S3-A2.md (entry_pi.py, entry_pi2.py, bnbW.py: what is proved, what is a stub); notes/reports/SLAB-G.md §2.4 (provider.py: the one interface for letters, couplings and rates; GridFloatProvider, FuncProvider, BallProvider) with R-SLAB-G's fixes (S/rslabg/code_fix/); the evaluator S/comb27/levelM_dz.py (md5 38c26247) and COMB27's records S/comb27/levelV_s{1,2}_4_{-2.0,-1.1}_vq_dDK_XSC.json (notes/reports/COMB27.md).
+
+BUILD, per cell of D^κ (the cells the PORT-B and SLAB-G code use), outward enclosures of:
+- F3 ϖ₁, ϖ′ (87, old 5791, 6480), with the letters Λ₁, Λ₂ from the provider;
+- F4 α_𝔄^(j,ν′,ℵ) (eq:tl5-hfaleph-alpha), with ℳ^ℵ and a_C^ℵ ≤ |C|ℳ^ℵ taken from the provider as couplings (they are built at no index; WP-D supplies them). Say exactly what WP-D must hand over (names, shapes, per cell or per case), so the jets pass can be specified from your interface;
+- F5 the k₁ family (k₁^(j,ν′), k₁^(j,ν′,z), k₁^(j,ν′,p), k₁^(j,ν′,r), k₁^(D,r)) and G6's 𝔞_o, 𝔞_i (ϰ₀ is PORT-B's);
+- F6 𝔩_D^Ω, 𝔩_J^Ω, 𝔩^(Ω,∂) and the families 𝔞_𝔄(B), 𝔞_𝔄(𝔚), 𝔞_𝔄(𝔙) (eq:tl5-hfomega-fam; eq:tl5-hfaleph-family), which need 𝔵^ψ and α (provider);
+- F7 the C₁ family and C_(1,ϱ) in their Λ/ℵ forms with 𝔨_dir^Λ (eq:tl5-hfpi-c1 and its later forms), building on PORT-B's Λ2 rather than repeating it;
+- F8 𝔨_rec (eq:tl5-hfr-krec), its letter-free parts from the proved code;
+- F9 the entry (1 − 𝔵_q)⁻¹ max(C_P⁰, C₁, 𝔨_rec) and W = sup μ⁻² e^(φ/2) entry by branch and bound (bnbW.py's method), returning an upper bound under every stopping rule, never a value it attains.
+Transcribe each from the CURRENT chapter symbol by symbol with line numbers, including which index's form the closing of thm:tl5-hfaleph4 actually uses (follow the "unchanged" lists and the what-remarks through Ω, Λ and ℵ). The FLOAT stub must interpolate the evaluator's own arrays for every letter and coupling, so that with float inputs the machinery reproduces the evaluator.
+
+VALIDATE in all four cases ((1, D_A), (2, D_A), (1, D*), (2, D*), at COMB27's choice of (μ, θ, s_b, options)) against the evaluator, leaf by leaf at its nodes and for the suprema: report each quantity's ratio to the evaluator's, signed and sized, and attribute every difference to the text or to the evaluator (as SLAB-G §4.6 and PORT-B did). Say in particular whether 𝔨_rec and W reproduce the records' values to their float precision once the stub feeds the evaluator's own letters, and what changes when the proved letter-free parts replace the evaluator's floats.
+
+SELFTESTS with negative controls (a transcription error planted must be caught), each selftest's reason stated.
+
+COSTS: CPU per case for the proved run, with the cell counts, and how the branch and bound's slack behaves.
+
+Report name: WPF. Do not touch S/slabg, S/portb or S/rig5w: copy what you subclass into S/wpf/.

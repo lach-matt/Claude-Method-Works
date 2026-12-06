@@ -1,0 +1,56 @@
+You are the independent reader of A-APPC4, an amendment to Appendix C of the reader's edition of the mathematics paper "Five-Dimensional Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes". You did not write it. Check it line by line, and try to break it.
+
+**Be sceptical.** The amendment re-pins the appendix's targets from round 25's theorem (thm:tl5-hfomega4) to round 27's (thm:tl5-hfaleph4), at a combined evaluation that for the first time uses proved enclosures of four inputs. It also changes the iteration counts of one case by segment. Each of the following is a place where the appendix could say something untrue or something that cannot be reproduced:
+- it pins the targets at a "free" choice of options, defined operationally as the option of least evaluated 𝔜^Λ_(o,t) at each face;
+- for (2, D*) it pins a row at a fixed θ (the present pins' choice) rather than the evaluation's optimum;
+- it withdraws round 24's alternative pair for (2, D*), comparing pairs from different evaluations;
+- it rewrites the containment paragraph and the paragraph on the standing of the evaluation;
+- it splits the counts (N_o, N_i) of (1, D_A) by segment, (9, 25) in segment 0 and (9, 50) in segments 1–5, and states what was measured and what was extrapolated.
+
+The working directory is /home/user/Claude-Method-Works/research/warp-drive/paper/reader/, branch ccr-af9edcf6-9a60sz, HEAD 37ef31b3. Use absolute paths. The scratchpad is /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad, written S/ below.
+
+**Read.**
+- **The amended file:** S/appc4/P-APPC2.new.md (md5 891d2aa060e89ff14caf84370793b81b, 1,534 lines). It replaces proofs/P-APPC2.md at HEAD (md5 e2abed38b657e34bf458ba9435b9e351, 1,510 lines), which is confirmed and held unmerged until production fills its pending slots. Diff: S/appc4/appc4.diff; builder S/appc4/mk_appc4.py; the writer's checks S/appc4/check_appc4.py, fig.py, rd.py; notes S/appc4/NOTES.md.
+- **The writer's report:** notes/reports/A-APPC4.md.
+- **The previous re-pin and its reading:** notes/reports/A-APPC3.md and notes/reviews/R-A-APPC3.md (the form of your review, and the standard it was held to).
+- **Chapter 87** (chapters/87-ten-l5.md, 12,022 lines, md5 6a21e38a6e4bbb56249271238b9ee6dd):
+  - sec:tl5-hfaleph (Section 57.43, from 87:11716): def:tl5-hfaleph-constants (11904), thm:tl5-hfaleph4 (11929; its (b) and closing condition eq:tl5-hfaleph-closing4), rem:tl5-hfaleph-what (11994);
+  - sec:tl5-hflambda (Section 57.42, 87:11413–11715): lem:tl5-hflambda-mixed (11512), def:tl5-hflambda-constants (11593), thm:tl5-hflambda4 (11609), rem:tl5-hflambda-what (11674);
+  - sec:tl5-hfomega (Section 57.41, 87:11022–11412): lem:tl5-hfomega-mixed (11221), thm:tl5-hfomega4 (11314), rem:tl5-hfomega-what (11373);
+  - lem:tl5-hfxi-theta (87:10281).
+- **The evaluation:** notes/reports/COMB27.md, and its records and program in S/comb27/ (read only): levelV_s{1,2}_4_{-2.0,-1.1}_vq_dDK_XSC.json (and _XSY), levelM_dz.py, the logs j_*.log, NOTES.md, tab27.py. The proved inputs: notes/reports/DZ-FIX.md, DZ-FIX2.md. The rounds: notes/reports/P-GRD26.md, P-GRD27.md and their reviews.
+- **The production evidence for (1, D_A)** (read only): S/prodprep/run_s1A/check_00/ (ACCEPTED.md, rmax_00.tsv, conv16_T1.txt, conv16_T2.txt, segcheck.out, relabel_00.txt), S/prodprep/conv1/T1.log, T2.log, S/prodprep/run_s1A/s1A.cfg, and the running segment's log S/prodprep/run_s1A/seg_01.log. The writer found that ACCEPTED.md misstates the low end of one range (1e-58 where the files give 1.32e-62 for (11, 25) after eight steps); the appendix uses the recomputed figures. Check that.
+
+**Check, in particular:**
+1. **Every figure against the records.** The table rows, the (2, D_A) sentence, every margin, every "looser by …", the data per case (μ, θ, ϑ₁, ϑ₂, s_b, split, 𝔵^z, r, c_r), c_* (3/8 in D_A, 21/242 in D*, as the logs print), and the parameters item ("10^(−20.47) = 3.4 × 10⁻²¹", "looser by 1.13 decades" against G0w). Each target must be the record value divided by ten as the program prints it and rounded down to two decimals.
+2. **One choice and one record per case.** For (2, D*) the writer takes rule_th["1|-|0.8125|1"]: is that row the evaluation at a fixed θ with every other option chosen by the same rule, so that ϱ_t and f both come from it? Is it the present pins' data, as claimed? Is pinning it rather than the optimum stated and justified truthfully?
+3. **The theorem and the choice.**
+   - Does thm:tl5-hfaleph4 hold for every choice of options, so that a residual within these targets meets its closing conditions at this choice whatever is proved later?
+   - Is the choice (Θ_Ω, U_Ω, the option of least evaluated 𝔜^Λ_(o,t) of lem:tl5-hflambda-mixed, ∘ among them, whatever its 𝔜′, with the stated tie rule) what levelM_dz.py actually does (the writer cites 351, 1906–1927)? Is it defined well enough to be reproducible, and in the paper's terms only?
+   - Do sec:tl5-hflambda and sec:tl5-hfaleph really add no further option at level four that the targets depend on? Check the switch map in A-APPC4 §2 against P-GRD26.md, P-GRD27.md and the chapter.
+4. **Containment.** Is every sentence of the rewritten paragraph true: ℵ ≤ Λ at the same choice, Λ ≤ Ω (for which choices?), the comparison with index Π needing a choice admissible in products and not used, what was measured of admissibility and at which level, "the new pins are looser in both targets in every case", no element-wise containment, and what a later level-four theorem's targets satisfy? Does the appendix use containment anywhere it must not?
+5. **Round 24's alternative withdrawn.** Is the withdrawal correct and is its stated reason true? Does any site still name thm:tl5-hfpi4 or index Π in a role the text no longer has?
+6. **The standing of the evaluation.** Is what is said proved (DZ1, ZT, DZ2, the Gram 𝔷 as enclosures at grid points) and not proved (maxima over grid points, the evaluated set larger than D^κ, the approximant's own |D̂T|, u-slice faces, the choice on grid faces only) true to DZ-FIX, DZ-FIX2 and COMB27, and does the route of bounding first (lem:tl5-hfxi-theta (a) and (c) as rem:tl5-hfaleph-what and rem:tl5-hflambda-what carry them over, (d) not used) match the chapter?
+7. **The 𝒢^Φ sentence and the rates sentence.** Does COMB27 form f with 7^(j′/2) √15 ρ⁻¹, as the writer says (levelM_dz.py 446, 1722–1723, 2584)? Is (b) of thm:tl5-hfaleph4 the rates item?
+8. **The parameters of (1, D_A).** Do the rule's definitions (P-APPC2 line 263 and def:appc-iteration) let each segment carry its own counts, with a cell's integers depending only on its own segment's counts? Does the split table row say exactly what s1A.cfg runs? Is every statement of what was measured (which rows, which columns, which counts) and what was extrapolated true to the evidence files, and is the decision attributed correctly (the coordinator's, 2026-12-06, the author may overrule it)? Is the figure from the running segment 1 dated and labelled? Is (2, D_A)'s inheritance of the split at M = 168 stated as provisional?
+9. **Form.**
+   - Pending markers and ⟨to be entered⟩ slots unchanged in number (14 and 9 in the whole file; 8 and 8 before '### Placement'), none filled.
+   - The PENDING crosswalk line numbers equal their {#label} lines before '### Placement', all rows.
+   - Lines ≤ 121 characters, any added or changed line ≤ 120 (count with Python). No wrapped line starts with "+ ", "- ", "* ", "> ", "#", "=" or "|". Labels lowercase.
+   - No file or program names, no code, no switch names and no AI language in the appendix text before '### Placement'.
+   - On a scratch tree under S/rappc4/ (`rm -rf DIR && mkdir -p DIR && git -C /home/user/Claude-Method-Works archive HEAD research/warp-drive/paper/reader | tar -x -C DIR`), write the appendix text before '### Placement' as chapters/97-appc-test.md and run `python3 lint.py --chapters` (expect 8 hits, all pending markers) and `python3 assemble.py --check`. Never run plain assemble.py.
+
+**Output.**
+- Write the review to S/reader/reviews/R-A-APPC4.md, or put it in your hand-back if that write is refused. Grade findings M, m or n.
+- If fixes are needed, give a tested fixed copy at S/rappc4/P-APPC2.fixed.md with its md5, tested as above.
+- Give the verdict: CONFIRMED, CONFIRMED WITH THE FIXED COPY, or NOT CONFIRMED.
+
+**Rules.**
+- Edit no repository file and commit nothing. Never write in the repository root.
+- Do not read method/, drive/, extracted/ or recovered/.
+- Never use the Workflow tool, and spawn no subagents.
+- No heavy computation is needed. If you run anything beyond reading, prefix it with `echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj;` and run it at nice 19 with single-threaded BLAS, under 2 GB.
+- Never touch S/bsolv/, S/rig4l2/ or any running process. S/prodprep/, S/comb27/, S/appc4/, S/dzfix/, S/pgrd27/ and S/scopeh/ are read only.
+- Refer to the author as they/them.
+
+Hand back with the verdict, the counts, a one-line summary of each finding, and the fixed copy's md5 if there is one.

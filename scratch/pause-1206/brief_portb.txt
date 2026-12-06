@@ -1,0 +1,58 @@
+You are PORT-B, a builder for the reader's edition of the mathematics paper "Five-Dimensional Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes". Your job is work package B of the scoping report SCOPE-R: the letter-free ports from index Π to index ℵ, proved in Ball arithmetic. These are the pieces that need neither the Lie letters, the couplings nor the production's elements, so they can be built now.
+
+- **Working directory:** /home/user/Claude-Method-Works/research/warp-drive/paper/reader/, branch ccr-af9edcf6-9a60sz, HEAD de68ec5d. Use absolute paths.
+- **Scratchpad:** /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad, written S/ below. Work in S/portb/.
+
+**Read first.**
+- notes/reports/SCOPE-R.md: §1 (the inventory), §2.1 (what rounds 25–27 changed that the code does not implement: rows Π1, Π2, Λ1, Λ2, ℵ2), §3 and §4 (c).
+- The rigorous layer as built, at index Π:
+  - notes/reports/RIG-S1.md (S/rig/);
+  - RIG-S2.md (S/rig2/);
+  - RIG-FAST.md (S/rig3f/);
+  - RIG-S3.md, RIG-S3-A.md and RIG-S3-A2.md (S/rig5w/: cs.py, lf3.py, entry_pi*.py, face.py, phi.py, tier2/, the order-1 and order-2 tables);
+  - RIG-LIE2.md (S/rig4l2/, k3b.py, ball.py).
+- The evaluator these ports must agree with: S/comb27/levelM_dz.py (COMB27; read notes/reports/COMB27.md).
+- chapters/87-ten-l5.md (12,022 lines): sec:tl5-hfomega (from 11022; lem:tl5-hfomega-zero 11086, the transport pairs 11143), sec:tl5-hflambda (from 11413; eq:tl5-hflambda-kdir 11442, def:tl5-hflambda-constants 11593), sec:tl5-hfaleph (from 11716; eq:tl5-hfaleph-counts 11755, eq:tl5-hfaleph-kd 11917), ϰ₀ at 4613.
+
+**Build, in this order.** Each item is an enclosure per cell, over the cells the tables already use, against the definition in the chapter (give the line).
+1. **Λ1:** 𝔨_dir^Λ of eq:tl5-hflambda-kdir, from lf3.py's eq:tl5-hfpi-kdir and the enclosed inputs, with a monotonicity selftest. Check 𝔨_dir^Λ ≤ 𝔨_dir cell by cell.
+2. **Λ2:** 𝔨_dir^Λ in place of 𝔨_dir in 𝔟_Π, Σ^Π and s_Π (def:tl5-hflambda-constants), so in every C₁ and C_(1,ϱ), with the letters still float providers as RIG-S3-A2 has them. Say how much each moves.
+3. **ℵ2:** the counts by kind of eq:tl5-hfaleph-counts and 𝔎^ℵ, C_P′, 𝔎′ of eq:tl5-hfaleph-kd, in Ball arithmetic with the letters as inputs. Transcribe the evaluator's round 27 block and keep its add-up check as a selftest.
+4. **Π1:** the third way of C_S^(f,Ω) and C_S^(h,Ω) of lem:tl5-hfomega-zero per cell:
+   - the minimum over Θ_Ω's eight values of θ, and the minimum with ways 1 and 2 already in cs.py;
+   - |D̂T| from its per-cell enclosure (RIG-S3-A2 item 2), never the approximant's float;
+   - then C_P⁰, and ϰ₀ of 87:4613 per cell with |D̂T| enclosed.
+
+   Settle what SCOPE-R left open: whether the evaluator's SH_KEEP minimum is the text's minimum of three ways.
+5. **Π2:** the transport pairs (c₀, c₁) per cell and per 𝔲 ∈ U_Ω, in closed form.
+6. **Seed 1's order-2 table:** `supbb.py 1 S 2 16 8 8 0.05 2600` as RIG-S3-A2 names it, about 30 minutes. Find the exact invocation in that report.
+
+**For each item:**
+- a selftest, including a negative control that the code must reject;
+- a comparison with the evaluator's float at the grid nodes: the proved cell bound must contain or exceed the float value at every node of the cell; give the ratio's range;
+- what is now proved, against which definition, and what is still a float input.
+
+Where the evaluator and the text disagree, as DZ1 and DZ2 once did, say so and follow the text. Do not alter the evaluator.
+
+**Rules.**
+- Edit no repository file and commit nothing. Never write in the repository root.
+- Do not read method/, drive/, extracted/ or recovered/.
+- Never use the Workflow tool, and spawn no subagents.
+- **Computation.** Four cores, about 3.3 of them held by the production rule and a reference solve that must not be slowed; another builder (PREFLIGHT) runs beside you.
+  - Prefix every job with `echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj;`.
+  - Run each job at nice 19 with OMP_NUM_THREADS=OPENBLAS_NUM_THREADS=MKL_NUM_THREADS=1, under 2.5 GB, one at a time.
+  - Start a job only if `free -m` shows more than 4,000 MB available.
+  - Give every background command an explicit timeout under 100 minutes, and split longer work into pieces.
+  - Set PYTHONDONTWRITEBYTECODE=1.
+- Never touch S/bsolv/, S/prodprep/ or any running process. S/rig*, S/srig/, S/comb27/, S/dzfix/, S/pgrd27/ and S/scoper/ are read only; copy what you need into S/portb/.
+- Keep notes in S/portb/NOTES.md as you go; the container restarts without warning.
+- Refer to the author as they/them.
+
+**Hand back** with a report at S/reader/reports/PORT-B.md and its md5, summarising, item by item:
+- what is proved and against which line;
+- the selftests;
+- the comparison with the evaluator;
+- what each port moves;
+- what is left.
+
+If you run short of time, finish and report items 1–4 before 5 and 6.

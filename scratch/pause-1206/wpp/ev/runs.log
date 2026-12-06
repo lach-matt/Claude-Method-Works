@@ -1,0 +1,13 @@
+19:44:54 start 2|-2.0|3e-05|3e-05,1e-4,0.25 avail 10108
+19:47:54 end 2|-2.0|3e-05|3e-05,1e-4,0.25 rc 1
+19:47:54 start 1|-2.0|1e-05|1e-05,3e-4,0.2 avail 9975
+19:51:37 end 1|-2.0|1e-05|1e-05,3e-4,0.2 rc 1
+19:51:37 start 1|-1.1|1e-06|1e-06,1e-3,0.65 avail 9329
+19:53:59 restart after ModuleNotFoundError ceq (copied comb27/ceq.py 4e52c6af into ev/)
+19:53:59 start 2|-2.0|3e-05|3e-05,1e-4,0.25 avail 9253
+20:02:32 chain loop (18113/18115) killed by me: 1500 s per job too short under load ~8; job 1 (cpurun 18128) continues; rest via chain1.sh one per command
+20:03:06 j2/j3 relaunched with a hold-file gate (ev/hold): j2 20729 j3 20730 
+20:19:27 j3 (timeout 20730) killed by me: its outer timeout ran from 20:03 and would cut (1,D*) short; j3 and j4 to be launched each when the one before ends
+20:34:41 hold released (selftest, validate, costs, records for (2,D_A) done)
+20:34:47 start 1|-2.0|1e-05|1e-05,3e-4,0.2 avail 5983 JOBT 3600
+20:51:51 end 1|-2.0|1e-05|1e-05,3e-4,0.2 rc 0

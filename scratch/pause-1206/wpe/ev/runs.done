@@ -1,0 +1,11 @@
+19:47:50 started 1 4 -2.0 q_dDK 1e-05 _B0 [TH=0.6875 TH2=0.03 SB=3e-4 SPL=0.99 EXTRA=WPE_DUMP=1] avail 9421 MB
+19:47:50 pid 16937 1 4 -2.0 q_dDK_B0
+20:04:26 end 1 4 -2.0 q_dDK_B0 rc 0 peakRSS_MB 1055
+20:04:27 started 2 4 -2.0 q_dDK 3e-05 _B0 [TH=0.75 TH2=0.01 SB=1e-4 SPL=0.99 EXTRA=WPE_DUMP=1] avail 8997 MB
+20:04:27 pid 21202 2 4 -2.0 q_dDK_B0
+20:04:58 WPE: chain1 stopped by me after case 1 (pids 16921 16922 21187 21196 21201 21202 21204) to run margins first
+20:47:10 started 2 4 -2.0 q_dDK 3e-05 _B0 [TH=0.75 TH2=0.01 SB=1e-4 SPL=0.99 EXTRA=WPE_DUMP=1] avail 9083 MB
+20:47:10 pid 29375 2 4 -2.0 q_dDK_B0
+21:03:05 end 2 4 -2.0 q_dDK_B0 rc 0 peakRSS_MB 1055
+21:03:05 started 1 4 -1.1 q_dDK 1e-06 _B0 [TH=0.75 TH2=0.1 SB=1e-3 SPL=0.95 EXTRA=WPE_DUMP=1] avail 8871 MB
+21:03:05 pid 810 1 4 -1.1 q_dDK_B0

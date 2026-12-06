@@ -1,0 +1,5 @@
+u2 mu 1 mode min: 2 cells, 4 CPU-s 19 s
+  thin   Gmax 44.7972 134.293 353.111 | Gw 44.7972 177.51 749.538
+  vc     Gmax 44.8155 136.791 371.826 | Gw 44.8155 182.314 805.602
+RUSAGE cpu 4.5 s wall 20.5 s maxrss 122 MB
+EXIT 0 after 21 s

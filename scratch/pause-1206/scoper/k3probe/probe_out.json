@@ -1,0 +1,74 @@
+[
+ {
+  "case": "1A",
+  "consts": "RIG-LIE2",
+  "sb": "1e-4",
+  "theta": 0.6875,
+  "mu": "1e-5",
+  "k3_lower": 3791.253829971387
+ },
+ {
+  "case": "1A",
+  "consts": "COMB27",
+  "sb": "3e-4",
+  "theta": 0.6875,
+  "mu": "1e-5",
+  "k3_lower": 3801.2914210906106
+ },
+ {
+  "case": "2A",
+  "consts": "RIG-LIE2",
+  "sb": "1e-4",
+  "theta": 0.6875,
+  "mu": "3e-5",
+  "k3_lower": 8614.122161612204
+ },
+ {
+  "case": "2A",
+  "consts": "COMB27",
+  "sb": "1e-4",
+  "theta": 0.75,
+  "mu": "3e-5",
+  "k3_lower": 5644.800097750308
+ },
+ {
+  "case": "1S",
+  "consts": "RIG-LIE2",
+  "sb": "3e-4",
+  "theta": 0.75,
+  "mu": "1e-6",
+  "k3_lower": 6944.900641640627
+ },
+ {
+  "case": "1S",
+  "consts": "COMB27",
+  "sb": "1e-3",
+  "theta": 0.75,
+  "mu": "1e-6",
+  "k3_lower": 7002.101716776561
+ },
+ {
+  "case": "2S",
+  "consts": "RIG-LIE2",
+  "sb": "1e-4",
+  "theta": 0.8125,
+  "mu": "3e-6",
+  "k3_lower": 12753.057374335109
+ },
+ {
+  "case": "2S",
+  "consts": "COMB27-opt",
+  "sb": "1e-4",
+  "theta": 0.875,
+  "mu": "3e-6",
+  "k3_lower": 7626.191752729574
+ },
+ {
+  "case": "2S",
+  "consts": "COMB27-pins",
+  "sb": "1e-4",
+  "theta": 0.8125,
+  "mu": "3e-6",
+  "k3_lower": 12753.057374335109
+ }
+]

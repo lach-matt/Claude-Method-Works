@@ -1,0 +1,7 @@
+ok (orig): exit 0: ['element (2,1): G^rho = 3.99996 over 1296 of 1296 cells (grid (9, 9, 8), global chart), 0 CPU-s; per k (Gmax, Gw): [(0, 0.9921236939781862, 1.0), (1, 1.9985685253518453, 2.0), (2, 2.999567407905256, 3.0), (3, 3.99996338171663, 4.0)]']
+nan (orig): exit 0: ['element (2,1): G^rho = 2.99957 over 1296 of 1296 cells (grid (9, 9, 8), global chart), 0 CPU-s; per k (Gmax, Gw): [(0, 0.9921236939781862, 1.0), (1, 1.9985685253518453, 2.0), (2, 2.999567407905256, 3.0), (3, nan, 4.0)]']
+[cpujob] exit 0, wall 3.9 s, cpu 1.3 s (user 1.1, sys 0.1), maxrss 60 MB
+ok (code_fix): exit 0: ['element (2,1): G^rho <= 3.99997 (rounded up; float 3.99996338171663) over 1296 of 1296 cells (grid (9, 9, 8), global chart), 0 CPU-s; per k (Gmax, Gw): [(0, 0.9921236939781862, 1.0), (1, 1.9985685253518453, 2.0), (2, 2.999567407905256, 3.0), (3, 3.99996338171663, 4.0)]']
+nan (code_fix): exit 0: ['element (2,1) NO BOUND (a cell gave NaN or inf): G^rho <= inf (rounded up; float inf) over 1296 of 1296 cells (grid (9, 9, 8), global chart), 0 CPU-s; per k (Gmax, Gw): [(0, 0.9921236939781862, 1.0), (1, 1.9985685253518453, 2.0), (2, 2.999567407905256, 3.0), (3, inf, 4.0)]']
+[cpujob] exit 0, wall 5.7 s, cpu 1.6 s (user 1.4, sys 0.1), maxrss 61 MB
+exit 0

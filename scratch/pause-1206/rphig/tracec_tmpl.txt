@@ -1,0 +1,19 @@
+| blocks | cells | CPU-s | per cell | background calls | phic's own | peak | result |
+|---|---|---|---|---|---|---|---|
+| synthetic, t_prof's amplitudes | 12 (8 in corner rectangles) | 251 when stopped | — | — | — | 0.83 GB | **refused** by phic: `TMK pow: range reaches 0` in `Side` (phic.py 144, √D of the frame) |
+| tB2 as rule wrote it | 12 (8) | 151.1 | 12.6 | 3.1 | 148.0 | 1.51 GB | completes; 𝒢^Φ_3 up to 277 |
+| synthetic, amplitudes × 10⁻⁶ | 12 (8) | ⟦CS_CPU⟧ | ⟦CS_PC⟧ | ⟦CS_BG⟧ | ⟦CS_OWN⟧ | ⟦CS_PEAK⟧ | ⟦CS_RES⟧ |
+
+**Why the first refused.** The synthetic blocks give each element its own random polynomial, so on a strip G′ − G_ij is as
+large as the perturbation itself, where real interpolants of one function differ by their interpolation error. A cover
+cell at PHI-C's widths is wider than the strip, so χψ is enclosed by constant bounds over the whole of (0, 1), which grow
+fast with the order (the third Taylor coefficient in the element chart carries (h₁/2d)³ ≈ 170 on top of Φ‴'s own size);
+multiplied by that G′ − G_ij, the corner's Taylor models lose the
+positivity phic asserts. With tB2's own interpolants the same batch completes, and so does the production-size one with
+the synthetic amplitudes scaled by 10⁻⁶. So PHI-G's synthetic set-up cannot take a strip or corner batch through phic (its
+phic rows are interior; its strip and corner row is `cell_jets` alone, which is fine), and the recipe's worst batch,
+measured at production size, ⟦CS_FITS⟧ (m5).
+
+**What tB2's corner shows about tightness.** On tB2 the corner batch's 𝒢^Φ_3 reaches 277, against 8.27 on PHI-G's strip
+pilot of tB2 and 2.0–2.3 on interior cells of the provisional and synthetic backgrounds: on tB2 the corner sets the
+element's number, through the same constant bounds times tB2's coarse interpolants (degrees 5 × 6). On the synthetic blocks scaled by 10⁻⁶, where Γ and so G′ − G_ij are negligible, the same batch gives 5.1, against 2.26 on interior rectangle 39 of t_prof's blocks; that difference is the cells' place as well as the blend, and I did not separate the two. On production's ĝ, G′ − G_ij should be many orders below tB2's, but nothing has measured it. §9's pilot (`--batches 2`) runs each element's first two side-A batches: in index order these hold (2, 2)'s corner rectangle, (2, 1)'s ξ-strip and (1, 2)'s v-strip, and nothing of either strip for (1, 1). So the pilot does reach a corner, in (2, 2) only, and the comparison of the two widths is to be read there (n10).

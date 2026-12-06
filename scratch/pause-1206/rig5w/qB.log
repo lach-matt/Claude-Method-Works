@@ -1,0 +1,60 @@
+=== bnbW.py 1 A 1e-05 P0 8 8 8 0.02 7 --face 64,32,8 --sflat 1e-4 --rule A --y0h 0.01 --nref 10 --maxcells 25000
+rates (FLOAT placeholder): levelN_s1_34567_-2.0.json, mu 1e-05; phi_max/2 = 10.4144 (exact Phi of these rates, rounded up)
+C_(E,0)(y)^2 in [1.452883874713e-04, 1.452886536785e-04], C_(E,0)(y^h)^2 in [2.297315987662e-04, 2.297318724734e-04] (y0 = 1.000000e+10, y1 = 1.000000e+05, y0h = 1.000000e+08); 34s
+cover: 16384 cells, jets + tier2 + terms 128s; If max 0.3095, Ih max 0.3095; branch B (f) on 100.0% of cells; u0 (upper) min/median/max 0.0764/0.158/0.369
+face tables: 169 candidate forms x (f, h), 256 slabs x 128 thresholds, 27s; 10 forms selected
+  refine 0: 16384 cells, 2 hot pieces, 27 hot cells, best piece bound exp(5.8035); 1s
+  refine 1: 16527 cells, 2 hot pieces, 114 hot cells, best piece bound exp(5.7830); 5s
+  refine 2: 17135 cells, 2 hot pieces, 556 hot cells, best piece bound exp(5.7631); 15s
+  refine 3: 20543 cells, 2 hot pieces, 3316 hot cells, best piece bound exp(5.7499); 54s
+  refined face tables: 20543 cover cells, 56s
+level 0: 512 cells (512 computed), W in [1.548408e+12, 4.397353e+12] (gap 1.84), 24 hot; 255s
+level 1: 680 cells (704 computed), W in [2.131555e+12, 3.465710e+12] (gap 0.626), 73 hot; 258s
+level 2: 1191 cells (1288 computed), W in [2.277871e+12, 3.304552e+12] (gap 0.451), 361 hot; 263s
+level 3: 3462 cells (3920 computed), W in [2.277871e+12, 3.081153e+12] (gap 0.353), 1663 hot; 269s
+level 4: 12131 cells (14252 computed), W in [2.692749e+12, 2.937553e+12] (gap 0.0909), 637 hot; 279s
+level 5: 15094 cells (17852 computed), W in [2.692749e+12, 2.919378e+12] (gap 0.0842), 1840 hot; 284s
+level 6: 26746 cells (31344 computed), W in [2.692749e+12, 2.904439e+12] (gap 0.0786), 8211 hot; 298s
+level 7: 68383 cells (81192 computed), W in [2.736841e+12, 2.900655e+12] (gap 0.0599), 13929 hot; 344s
+RESULT W_s1_A_mu1e-05_P0_A_y0.01_r10: sup over D^kappa in [2.736841e+12, 2.900655e+12] (gap 0.0599), NOT complete; entry: PROVED for the stated choices: C_P^(0,Pi) = max(g1 C_S^(h,Pi), C_S^(f,Pi)), forms constant per face (per-piece choice of 169 candidates), u0 rule A, y0h = 0.01 mu^-2; (1 - x^Pi_q)^-1 NOT included; face tables refined adaptively (20543 cover cells); rates: FLOAT placeholder
+=== exit 0
+=== bnbW.py 1 A 1e-05 P0 8 8 8 0.02 7 --face 64,32,8 --sflat 1e-4 --rule C --Z0 6.7 --y0h 0.01 --nref 10 --maxcells 25000
+rates (FLOAT placeholder): levelN_s1_34567_-2.0.json, mu 1e-05; phi_max/2 = 10.4144 (exact Phi of these rates, rounded up)
+C_(E,0)(y)^2 in [1.452883874713e-04, 1.452886536785e-04], C_(E,0)(y^h)^2 in [2.297315987662e-04, 2.297318724734e-04] (y0 = 1.000000e+10, y1 = 1.000000e+05, y0h = 1.000000e+08); 0s
+cover: 16384 cells, jets + tier2 + terms 130s; If max 0.1201, Ih max 0.1201; branch B (f) on 100.0% of cells; u0 (upper) min/median/max 1.12/1.62/2.07
+face tables: 169 candidate forms x (f, h), 256 slabs x 128 thresholds, 32s; 12 forms selected
+  refine 0: 16384 cells, 3 hot pieces, 6 hot cells, best piece bound exp(5.2523); 2s
+  refine 1: 16426 cells, 3 hot pieces, 33 hot cells, best piece bound exp(5.2283); 5s
+  refine 2: 16647 cells, 3 hot pieces, 116 hot cells, best piece bound exp(5.2148); 9s
+  refine 3: 17415 cells, 3 hot pieces, 547 hot cells, best piece bound exp(5.2085); 17s
+  refine 4: 21214 cells, 3 hot pieces, 3655 hot cells, best piece bound exp(5.2054); 52s
+  refined face tables: 21214 cover cells, 54s
+level 0: 512 cells (512 computed), W in [6.689963e+11, 2.581151e+12] (gap 2.86), 48 hot; 226s
+level 1: 848 cells (896 computed), W in [9.255813e+11, 2.082695e+12] (gap 1.25), 141 hot; 230s
+level 2: 1835 cells (2024 computed), W in [1.059941e+12, 1.898859e+12] (gap 0.791), 609 hot; 233s
+level 3: 5722 cells (6520 computed), W in [1.059941e+12, 1.811333e+12] (gap 0.709), 3422 hot; 237s
+level 4: 24992 cells (29212 computed), W in [1.111580e+12, 1.704185e+12] (gap 0.533), 16469 hot; 262s
+level 5: 133363 cells (154052 computed), W in [1.111580e+12, 1.693641e+12] (gap 0.524), 110194 hot; 385s
+level 6: 870877 cells (1001760 computed), W in [1.111580e+12, 1.684974e+12] (gap 0.516), 796962 hot; 1133s
+=== exit 124
+=== bnbW.py 1 A 1e-05 P0 8 8 8 0.02 7 --face 64,32,8 --sflat 1e-4 --rule C --Z0 6.7 --y0h 0.001 --nref 10 --maxcells 25000
+rates (FLOAT placeholder): levelN_s1_34567_-2.0.json, mu 1e-05; phi_max/2 = 10.4144 (exact Phi of these rates, rounded up)
+C_(E,0)(y)^2 in [1.452883874713e-04, 1.452886536785e-04], C_(E,0)(y^h)^2 in [2.440853528907e-04, 2.440856278728e-04] (y0 = 1.000000e+10, y1 = 1.000000e+05, y0h = 1.000000e+07); 21s
+cover: 16384 cells, jets + tier2 + terms 103s; If max 0.1201, Ih max 0.1201; branch B (f) on 100.0% of cells; u0 (upper) min/median/max 1.12/1.62/2.07
+face tables: 169 candidate forms x (f, h), 256 slabs x 128 thresholds, 20s; 11 forms selected
+  refine 0: 16384 cells, 3 hot pieces, 6 hot cells, best piece bound exp(5.2826); 0s
+  refine 1: 16426 cells, 3 hot pieces, 33 hot cells, best piece bound exp(5.2586); 2s
+  refine 2: 16647 cells, 3 hot pieces, 116 hot cells, best piece bound exp(5.2451); 5s
+  refine 3: 17415 cells, 3 hot pieces, 547 hot cells, best piece bound exp(5.2388); 11s
+  refine 4: 21214 cells, 3 hot pieces, 3655 hot cells, best piece bound exp(5.2357); 47s
+  refined face tables: 21214 cover cells, 47s
+level 0: 512 cells (512 computed), W in [8.029428e+11, 2.660565e+12] (gap 2.31), 41 hot; 202s
+level 1: 799 cells (840 computed), W in [1.106796e+12, 2.146773e+12] (gap 0.94), 122 hot; 205s
+level 2: 1653 cells (1816 computed), W in [1.265200e+12, 1.957281e+12] (gap 0.547), 441 hot; 209s
+level 3: 4484 cells (5088 computed), W in [1.265200e+12, 1.867062e+12] (gap 0.476), 2344 hot; 211s
+level 4: 17124 cells (20072 computed), W in [1.326427e+12, 1.756617e+12] (gap 0.324), 9148 hot; 224s
+level 5: 74274 cells (86370 computed), W in [1.326427e+12, 1.745749e+12] (gap 0.316), 55703 hot; 263s
+stop: 445624 cells to compute exceed --maxbb 400000 (the upper bound stands as proved)
+RESULT W_s1_A_mu1e-05_P0_CZ6.7_y0.001_r10: sup over D^kappa in [1.326427e+12, 1.745749e+12] (gap 0.316), NOT complete; entry: PROVED for the stated choices: C_P^(0,Pi) = max(g1 C_S^(h,Pi), C_S^(f,Pi)), forms constant per face (per-piece choice of 169 candidates), u0 rule C (Z0 = 6.7), y0h = 0.001 mu^-2; (1 - x^Pi_q)^-1 NOT included; face tables refined adaptively (21214 cover cells); rates: FLOAT placeholder
+=== exit 0
+=== queue done

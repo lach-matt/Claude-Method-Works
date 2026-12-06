@@ -1,0 +1,70 @@
+> # ---- DZ-FIX (dzfix/dzpatch.py): the inputs that are not bounds made valid, by switch (DZ_PATCH; empty = as before) ----
+> DZ_PATCH = set(a_ for a_ in os.environ.get('DZ_PATCH', '').split(',') if a_)
+> assert DZ_PATCH <= {'dz1', 'dz1pt', 'dz1grid', 'zt', 'ztpt', 'ztgrid', 'dz2', 'dz2max', 'zfr', 'zfrmax'}, DZ_PATCH
+> assert all(len(DZ_PATCH & g_) <= 1 for g_ in ({'dz1', 'dz1pt', 'dz1grid'}, {'zt', 'ztpt', 'ztgrid'}, {'dz2', 'dz2max'}, {'zfr', 'zfrmax'})), DZ_PATCH
+> DZ1_REC = DZ1
+> DZ1_PRV = {(1, 'A'): 2.13993383686261, (2, 'A'): 1.9582448999488973, (1, 'S'): 2.516179038081249, (2, 'S'): 2.1794841225226826}  # PROVED U
+> ZT_PRV = {(1, 'A'): 0.3252310331511883, (2, 'A'): 0.19211815934722232, (1, 'S'): 1.3278979831576658, (2, 'S'): 0.9245150431171034}  # PROVED U
+> DZ_D1 = bool(DZ_PATCH & {'dz1', 'dz1pt', 'dz1grid'}); DZ_PTZ = bool(DZ_PATCH & {'dz1pt', 'ztpt'})
+> DZ_PT = bool(DZ_PATCH & {'dz2', 'dz2max', 'zfr', 'zfrmax', 'dz1pt', 'dz1grid', 'ztpt', 'ztgrid'})
+> DZ_ENCL = os.environ.get('DZ_ENCL', os.path.join('ENCL', 'encl_s%d.npz' % SEED))
+> DZ_MAP = {}
+> if DZ_PT:                                                     # DZ-FIX: thin-box enclosures at the grid points (encl.py)
+>     _E = np.load(DZ_ENCL)
+>     assert U.shape == (NT, NS, NX) and int(_E['done']) == U.size == len(_E['P']), (U.shape, int(_E['done']))
+>     _P = np.array([[t_, s_, x_] for t_ in tg for s_ in sg for x_ in xg])
+>     assert np.all(_E['boxes'][:, :, 0] <= _P) and np.all(_P <= _E['boxes'][:, :, 1]), 'grid point outside its box'
+>     _Km2 = (ex_all['R'] * np.maximum.reduce([np.exp(-(ex_all['P'] + ex_all['Q'])), np.exp(ex_all['P']), np.exp(ex_all['Q'])])) ** 2
+>     for nm_, v_, k_ in (('nT', geo_all['nX'], 'nT'), ('DT', ex_all['DT'], 'DT'), ('K2max', _Km2, 'K2max')):
+>         v_ = np.ravel(v_); up_, lo_ = _E[k_ + '_up'], _E[k_ + '_lo']
+>         DZ_MAP[nm_] = dict(n=int(v_.size), in_up=float(np.mean(v_ <= up_ * (1 + 1e-9))), in_lo=float(np.mean(v_ >= lo_ * (1 - 1e-9))),
+>                            rel_dev_up_max=float(np.max(v_ / up_ - 1)))
+>     print('[DZ] mapping check %s' % DZ_MAP, flush=True)
+>     # K2max is diagnostic only: the program's Kmax^2 is S-RIG's lambda-bar_M (max over the whole rotation orbit), tier2g's
+>     # K2max the max over the six rotations K12, K34 only; the mapping is carried by |T| and |D T| (both directions)
+>     assert all(DZ_MAP[k_]['in_up'] == 1.0 and DZ_MAP[k_]['in_lo'] == 1.0 for k_ in ('nT', 'DT')), DZ_MAP
+>     assert np.all(np.isfinite(_E['DDZmax_up'])) and np.all(np.isfinite(_E['zfr_up']))
+>     assert np.all(np.isfinite(_E['DZmax_up'])) and np.all(np.isfinite(_E['DT_up']))
+>     ex_all['DZ2P'] = np.array(_E['DDZmax_up'], float).reshape(U.shape); ex_all['ZFRP'] = np.array(_E['zfr_up'], float).reshape(U.shape)
+>     ex_all['DZ2L'] = np.array(_E['DDZmax_lo'], float).reshape(U.shape); ex_all['DZMP'] = np.array(_E['DZmax_up'], float).reshape(U.shape)
+>     ex_all['DTP'] = np.array(_E['DT_up'], float).reshape(U.shape)
+>     for k_ in ('mayA', 'sureA', 'mayS', 'sureS'): ex_all['F_' + k_] = np.array(_E[k_], float).reshape(U.shape)
+>     if os.environ.get('DZ_EXIT') == '1': sys.exit(0)                    # mapping check only
+>     if 'dz2' in DZ_PATCH: DZ2 = ex['DZ2P']                    # DZ-FIX: PROVED upper bound at the point
+>     elif 'dz2max' in DZ_PATCH: DZ2 = np.maximum(ex['DZ2P'], DZ2)
+>     DZ_DOM = 'A' if ust < -1.5 else 'S'
+>     DZ1 = DZ1_PRV[(SEED, DZ_DOM)] if 'dz1' in DZ_PATCH else DZ1_REC                      # DZ-FIX
+>     DZ1C = DZ1_PRV[(SEED, DZ_DOM)] if DZ_D1 else DZ1_REC        # the constant of the SH candidate list (a choice)
+>     if 'dz1pt' in DZ_PATCH: DZ1 = ex['DZMP']                    # DZ-FIX2: PROVED enclosure at each point of the set
+>     elif 'dz1grid' in DZ_PATCH: DZ1 = float(np.max(ex['DZMP']))   # DZ-FIX2: max of those over the set (sampled sup)
+>     DZ_ZT = (ZT_PRV[(SEED, DZ_DOM)] if 'zt' in DZ_PATCH else ex['DTP'] if 'ztpt' in DZ_PATCH
+>              else float(np.max(ex['DTP'])) if 'ztgrid' in DZ_PATCH else None)
+>     row['dzfix'] = dict(patch=sorted(DZ_PATCH), dom=DZ_DOM, DZ1=float(np.max(DZ1)), DZ1_rec=DZ1_REC,
+>                         ZT=(float(np.max(DZ_ZT)) if DZ_ZT is not None else {1: 1.41, 2: 0.93}[SEED]),
+>                         encl=(DZ_ENCL if DZ_PT else None), mapping=DZ_MAP)
+>     if DZ_PATCH & {'dz1pt', 'dz1grid', 'ztpt', 'ztgrid'}:
+>         row['dzfix']['pt'] = dict(DZ1_min=float(np.min(DZ1)), DZ1_max=float(np.max(DZ1)), ZT_min=float(np.min(DZ_ZT)) if DZ_ZT is not None else None,
+>                                   ZT_max=float(np.max(DZ_ZT)) if DZ_ZT is not None else None, n=int(np.size(ex['DZMP'])), DZ1C=DZ1C)
+>     if DZ_PT:
+>         row['dzfix']['zfr_old_over_gram'] = [float(a_) for a_ in np.quantile(zfr / ex['ZFRP'], [0, 0.01, 0.5, 0.99, 1])]
+>         row['dzfix']['dz2_old_over_prv'] = [float(a_) for a_ in np.quantile(ex['HS'] * np.maximum(nX, Kmax) / ex['DZ2P'], [0, 0.01, 0.5, 0.99, 1])]
+>         row['dzfix']['dz2_prv_max'] = float(np.max(ex['DZ2P'])); row['dzfix']['zfr_gram_max'] = float(np.max(ex['ZFRP']))
+>         _dz2o = ex['HS'] * np.maximum(nX, Kmax); _may = ex['F_may' + DZ_DOM] > 0; _sure = ex['F_sure' + DZ_DOM] > 0
+>         row['dzfix']['grid'] = dict(n=int(_may.size), may=int(_may.sum()), sure=int(_sure.sum()),
+>             dzmax_pt_max=float(ex['DZMP'].max()), dzmax_pt_max_may=float(ex['DZMP'][_may].max()), dt_pt_max=float(ex['DTP'].max()),
+>             dt_pt_max_may=float(ex['DTP'][_may].max()), dz1_prv=DZ1_PRV[(SEED, DZ_DOM)], zt_prv=ZT_PRV[(SEED, DZ_DOM)],
+>             n_dzmax_above_dz1rec=int(np.sum(ex['DZMP'] > DZ1_REC)), n_dzmax_above_dz1prv=int(np.sum(ex['DZMP'] > DZ1_PRV[(SEED, DZ_DOM)])),
+>             n_dt_above_ztprv=int(np.sum(ex['DTP'] > ZT_PRV[(SEED, DZ_DOM)])),
+>             n_dz2old_below_prvlo=int(np.sum(_dz2o < ex['DZ2L'])), n_dz2old_below_prvup=int(np.sum(_dz2o < ex['DZ2P'])),
+>             n_zfrold_below_gram=int(np.sum(zfr < ex['ZFRP'])))
+>         print('[DZ] grid %s' % row['dzfix']['grid'], flush=True)
+>     if 'zfr' in DZ_PATCH: zfr = ex['ZFRP']                                                   # DZ-FIX: PROVED Gram bound
+>     elif 'zfrmax' in DZ_PATCH: zfr = np.maximum(ex['ZFRP'], zfr)
+>     print('[DZ] u* %.2f patch %s DZ1 %.6g zfr max %.6g' % (ust, sorted(DZ_PATCH), float(np.max(DZ1)), float(np.max(zfr))), flush=True)
+>     if DZ_ZT is not None: ZT = DZ_ZT                                                          # DZ-FIX: PROVED (zt, ztpt) or sampled (ztgrid)
+>         if 'dz2' in DZ_PATCH: DZ2 = ex['DZ2P']                                               # DZ-FIX
+>         elif 'dz2max' in DZ_PATCH: DZ2 = np.maximum(ex['DZ2P'], DZ2)
+<         z1p = 3 * math.sqrt(ZT ** 2 + 6 * DZ1 ** 2) if ZPR else SQ(7) * 3 * DZ1         # frak z_1'
+>         z1p = 3 * (np.sqrt if DZ_PTZ else math.sqrt)(ZT ** 2 + 6 * DZ1 ** 2) if ZPR else SQ(7) * 3 * DZ1         # frak z_1'
+<                                                np.sqrt(kk1 / (mu_ * 24 * DZ1 ** 2 * XS_ / 0.3))]
+>                                                np.sqrt(kk1 / (mu_ * 24 * DZ1C ** 2 * XS_ / 0.3))]

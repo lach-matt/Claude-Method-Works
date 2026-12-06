@@ -1,0 +1,4 @@
+conv_s: u_last -2.022804 u* -2.0000 | as recorded o 3494.41 i 2091.83 sum 5586.24 | strip appended o 3553.25 i 2130.25 sum 5683.5 | log10 ratio +0.0075 (o +0.0073, i +0.0079)
+conv_r: u_last -2.022804 u* -2.0000 | as recorded o 48927.8 i 19777.8 sum 68705.5 | strip appended o 49094.4 i 19806.3 sum 68900.6 | log10 ratio +0.0012 (o +0.0015, i +0.0006)
+RUSAGE cpu 0.3 s wall 2.0 s maxrss 41 MB
+rc 0

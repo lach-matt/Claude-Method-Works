@@ -1,0 +1,48 @@
+
+**𝒞_f per case** (log₁₀; the gain on f is the fall). "RIG-S1" is RIG-S1's engine with its global chart, re-run with the
+level computation's current interpolation of 𝒢_j (as a ratio to the old factor): this reproduces RIG-S1's 4.772 (1, D_A)
+exactly; RIG-S1's printed 5.417 (1, D*) and 5.313 (2, D*) were formed before that interpolation was introduced, and the
+same chunks give 5.387 (1, D*) and ⟨S2RIG⟩ (2, D*) now. D_A is formed on the lattice with the row u = −2.
+
+    case      old    RIG-S1   v0 e    v2 e    v3 e    v4 e    v4w e   v4w g   e: v0 → v4w   against RIG-S1
+    (1, D_A)  3.747  4.772    4.992   4.860   4.563   4.563   4.256   4.002   −0.736        −0.516
+    (2, D_A)  3.740  ⟨A2⟩
+    (1, D*)   4.277  5.387    5.681   5.536   5.239   5.238   4.893   4.535   −0.788        −0.494
+    (2, D*)   4.239  ⟨D2⟩
+
+"old" is the old program's factor (7^(j′/2) √15 ρ⁻¹ in place of 𝒢_(j′)), which is not a bound. By lever, on 𝒞_f (seed 1,
+D_A / D*): one point and one supremum (v0 → v2) −0.132 / −0.145; the frame form (v2 → v3) −0.297 / −0.297; the factor 1
+for α₃ = 0 and the exact slots at J = ∅ (v3 → v4) −0.000 / −0.001; the words at one point (v4 → v4w) −0.307 / −0.345.
+⟨SEED2LEVER⟩
+
+**ϱ_t's factor** 2 max_(|J|≤3) 𝒢_J(1) (log₁₀), over the nodes with u ≤ u*:
+
+    case      v0      v2      v3      v4      gain
+    (1, D_A)  2.799   2.537   2.187   2.187   −0.612
+    (2, D_A)  ⟨RA2⟩
+    (1, D*)   4.470   4.156   3.966   3.966   −0.504
+    (2, D*)   ⟨RD2⟩
+
+The factor is the same in every chart (its maximising words are K13·K13·K13 at every row, which carry no u- or
+v-derivative), and v4w does not change it (a maximum over the words commutes with the supremum). Per element (v0 → v4),
+the numbers 2𝒢^ϱ_ij that eq:appc-target divides by:
+- (1, D_A), layout A: (1, 1) 1.143 → 0.527, (1, 2) 0.935 → 0.324, (2, 1) 2.799 → 2.187, (2, 2) 2.430 → 1.830;
+- (1, D*), layout of (1, D*): (1, 1) 1.787 → 1.172, (1, 2) 1.514 → 0.907, (2, 1) 3.381 → 2.777, (2, 2) 3.028 → 2.452,
+  (3, 1) 4.046 → 3.492, (3, 2) 4.470 → 3.966;
+⟨SEED2ELEM⟩
+So per element the allowance ϱ_ij exceeds the single ϱ_t/(2 max 𝒢) by the difference to the case's largest: up to 1.86
+decades in D_A and 3.06 in D*, at the elements far from u*; at the worst element only the 0.50–0.61 of the bound
+itself is gained.
+
+**The chart.** The element charts raise 𝒞_f against RIG-S1's global chart by 0.220 (v0) and 0.254 (v4w) in (1, D_A), by
+0.294 and 0.358 in (1, D*). The global chart is the element chart rescaled as the remark allows (t divided by h_g/h_i,
+h′ multiplied by (3/2)/h′_j, both constants > 1), so "v4w g" is the conversion with that rescaling; it is usable with
+the certificates multiplied by (h_g/h_i)^(β₁) ((3/2)/h′_j)^(β₂), and it gains its 0.25 / 0.36 decades on f less the
+rise of B^Ξ under that multiplication, which is zero when the largest weighted certificate has β₁ = β₂ = 0 after it.
+The certificates decide; they are not yet entered.
+
+**What the nodes say about the order of the bound.** Against the old factor, the largest ratio over the nodes of 2𝒢_j
+to 7^(j/2) 2√15 ρ⁻¹ falls from 0.67, 1.00, 1.17, 1.27, 1.34 (j = 0, …, 4; v0 e, (1, D_A)) to 0.03, 0.62, 0.71, 0.74, 0.76
+(v4w e), and in (1, D*) from 0.80, 1.13, 1.35, 1.51, 1.64 to 0.38, 0.62, 0.70, 0.73, 0.81 decades. At J = ∅ the exact
+bound of eq:tl5-hfphi-identity is within 0.03 decades of √15 ρ⁻¹ in D_A and 0.38 above it in D*, where |T| = 2√c Ω̂ is
+small near u* (c(u*) = 0.087 at u* = −1.1).

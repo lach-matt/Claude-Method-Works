@@ -1,0 +1,32 @@
+grid (p_xi 5, p_v 7, M 8) built in 0.0 s
+data on N1: 3 rows in 0.0 s
+  cell (0,0) max|r| per outer step: 1.62e-02 5.33e-05 3.47e-07
+seg 0 diag 0 cells 1: setup 0.0 s, total 0.1 s wall, 0.1 s cpu; per node: 200 us cpu for (N_o, N_i) = (3, 5) [1 threads]
+  cell (0,1) max|r| per outer step: 1.25e-03 3.76e-05 3.17e-06
+  cell (1,0) max|r| per outer step: 2.97e-02 1.41e-04 2.86e-06
+seg 0 diag 1 cells 2: setup 0.0 s, total 0.2 s wall, 0.2 s cpu; per node: 205 us cpu for (N_o, N_i) = (3, 5) [1 threads]
+  cell (0,2) max|r| per outer step: 1.30e-04 2.92e-06 2.19e-07
+  cell (1,1) max|r| per outer step: 2.14e-03 1.01e-04 9.15e-06
+seg 0 diag 2 cells 2: setup 0.1 s, total 0.3 s wall, 0.2 s cpu; per node: 226 us cpu for (N_o, N_i) = (3, 5) [1 threads]
+  cell (1,2) max|r| per outer step: 2.38e-04 1.80e-05 1.51e-06
+seg 0 diag 3 cells 1: setup 0.0 s, total 0.1 s wall, 0.1 s cpu; per node: 212 us cpu for (N_o, N_i) = (3, 5) [1 threads]
+hand-off of segment 0: digest 16d8cd96f06fafb93732f2d57a66828a59cf221ebd42a5896eee599fba902bed (canonical string 83323 bytes; stored 34883 bytes)
+segment 0 done: 6 cells in 0.7 s; element file 228389 bytes
+grid (p_xi 5, p_v 7, M 10) built in 0.0 s
+  cell (2,0) max|r| per outer step: 4.82e-02 1.92e-04 8.17e-08
+seg 1 diag 0 cells 1: setup 0.0 s, total 0.1 s wall, 0.1 s cpu; per node: 204 us cpu for (N_o, N_i) = (3, 5) [1 threads]
+  cell (2,1) max|r| per outer step: 3.30e-03 5.98e-05 1.12e-05
+seg 1 diag 1 cells 1: setup 0.0 s, total 0.1 s wall, 0.1 s cpu; per node: 208 us cpu for (N_o, N_i) = (3, 5) [1 threads]
+  cell (2,2) max|r| per outer step: 6.16e-04 1.44e-05 1.74e-07
+seg 1 diag 2 cells 1: setup 0.0 s, total 0.1 s wall, 0.1 s cpu; per node: 208 us cpu for (N_o, N_i) = (3, 5) [1 threads]
+hand-off of segment 1: digest 36b90b814e5933d557f3ed60b197674d611415234055452153c6fe11b73e3901 (canonical string 101983 bytes; stored 42641 bytes)
+segment 1 done: 3 cells in 0.4 s; element file 68075 bytes
+grid (p_xi 5, p_v 7, M 12) built in 0.0 s
+  cell (3,0) max|r| per outer step: 6.79e-02 4.01e-04 1.10e-06
+seg 2 diag 0 cells 1: setup 0.0 s, total 0.2 s wall, 0.2 s cpu; per node: 205 us cpu for (N_o, N_i) = (3, 5) [1 threads]
+  cell (3,1) max|r| per outer step: 5.20e-03 1.75e-04 5.75e-05
+seg 2 diag 1 cells 1: setup 0.0 s, total 0.2 s wall, 0.2 s cpu; per node: 219 us cpu for (N_o, N_i) = (3, 5) [1 threads]
+  cell (3,2) max|r| per outer step: 1.31e-03 1.23e-04 1.22e-05
+seg 2 diag 2 cells 1: setup 0.0 s, total 0.2 s wall, 0.2 s cpu; per node: 209 us cpu for (N_o, N_i) = (3, 5) [1 threads]
+hand-off of segment 2: digest 11017730199ed4b80b8e4d23f034f1c513a1f48241622e88cfad7d9f2e4c716e (canonical string 120598 bytes; stored 50476 bytes)
+segment 2 done: 3 cells in 0.5 s; element file 110958 bytes

@@ -1,0 +1,29 @@
+**Reading.**
+- **The dumps.** E′ = E on every leaf in both cases, sig_check 0, rates nonnegative, ∘ chosen in no slab: the slab sums
+  and the evaluator read the same arrays, and what differs is the integral.
+- **𝔯_w.** At (1, D_A) the bound falls through the record as K grows (Rrho +0.021 → −0.002, R0 +0.018 → +0.003 from
+  K = 50 to 800): the evaluator's coefficients are the text's to within the slab slack. At (1, D*) Rrho lies 0.14 below
+  the record already at K = 50, conservative as S_F is there (the slanted face), and R0 goes @@D_R0@@. In the text's own
+  form (the supremum of the sum) 𝔯_w is 4.5 % below the split at (1, D_A); at (1, D*), where the ϱ part is 10⁻³ of the
+  whole, the two bounds agree to 0.3 % (the text's form comes out the larger: both are bounds of different brackets, and
+  the text's value lies below the smaller).
+- **𝔯 in the closing.** 𝔯 enters only through η_ℵ = 1 − max(ϑ₁, ϑ₂) − 𝔯^ℵ (11923), which asks of the sum that it stay
+  below the budget r; the evaluator allots r/2 to each side (η₀ = (r/2)/(R0 + rM0), rt2 = log((r/2)/(Rrho + rMr)),
+  levelM_dz.py 2574, 2576). With the bounds the sum is 5.6 to 5.8·10⁻⁴ at (1, D_A) and 5.4·10⁻⁴ at (1, D*), against
+  r = 10⁻³. The η₀ side alone exceeds r/2 by 4 % and 8 % at K = 50 (at (1, D*) only by slack: R0 falls below the record
+  by K = 200); r/2 is the evaluator's allotment, not the text's condition, and the ϱ side leaves far more unused.
+  Nothing moves.
+- **𝔯_M and ε_M.** At (1, D_A), K = 50, the bounds lie 0.05 to 0.21 decades above the record; I did not run them at larger
+  K (𝔯_M is 95 % of a validate_r case's cost), so there slack and any understatement are not separated. Both are small
+  where they enter: 𝔯_M is 4.3·10⁻⁶ of the 5.8·10⁻⁴ of 𝔯 (under 1 %), and ε_M·η₀ enters rt1's denominator 10^(−11.6) below c_r·cvr. At
+  (1, D*) all three lie 0.08 to 0.20 below the record already at K = 50: conservative.
+- **ε's S-norms.** With weight 1, which is the evaluator's form and the text's 𝒮₀, the bounds come down on the record
+  as K and the line depth grow (on the fixed code; m7): at K = 800, depth 3, conv_s is +0.009 and conv_r −0.0007 at
+  (1, D_A), and @@D8_CS@@ and @@D8_CR@@ at (1, D*). So the evaluator's S-norms are the text's 𝒮₀ of the stub to within
+  about 0.01, and at (1, D*) the record overstates them. With e^(−φ), the text's own 𝒮, the bounds lie 0.84 to 1.14
+  decades below the record at (1, D_A) and @@D8_W@@ at (1, D*): the evaluator's weight-1 reading overstates the text's ε by
+  a factor of 7 to @@D8_FAC@@, on the safe side wherever ε is used as the text forms it (ε's ϱ part, hence ϱ_t). P-APPC2
+  forms f with 𝒮₀ (10156, 1216), so for f the weight-1 figure is the one that counts (M1).
+- **What follows.** Of 𝔯, ε and ε_M, the only leaf the text's integral exceeds beyond the slab slack is 𝒮₀[s_N[2R̂ic]] at
+  (1, D_A), by at most 0.009 decades; it is carried into M1. At (1, D*) every leaf is at or above the text's integral.
+  The validation SLAB-G left open confirms both the machinery and, within these margins, the evaluator.

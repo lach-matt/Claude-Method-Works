@@ -1,0 +1,10 @@
+file sha256 6c2cb484d3d7504841cb3b9a393c4c083f0b7559e574751b42b362f331ffc763: matches .sha256
+header: case a26fc2a7efe595c9f1a0f0c83de9307d51dff920d2616a35e4261aa88779b993 seg 0 col 0 nr 30 pv 39 M 184 digest 2a5e6fff3d92c61dc839b51abe87b774f5c55b155556d164f2998e35f6c9d9db
+integers: 888000 parsed, 0 trailing bytes
+canonical string sha256 2a5e6fff3d92c61dc839b51abe87b774f5c55b155556d164f2998e35f6c9d9db: equals the header digest
+x-tail R: max |c_n| over n = 177..184: 5.37e-72 (row, b, n = (11, 18, 177)); max at n = 92: 3.36e-40, n = 138: 8.30e-58  below 1e-56
+x-tail m: max |c_n| over n = 177..184: 1.68e-71 (row, b, n = (0, 0, 178)); max at n = 92: 1.93e-38, n = 138: 3.90e-56  below 1e-56
+x-tail n: max |c_n| over n = 177..184: 1.30e-71 (row, b, n = (4, 14, 178)); max at n = 92: 1.49e-38, n = 138: 3.01e-56  below 1e-56
+x-tail W: max |c_n| over n = 177..184: 0.00e+00 (row, b, n = None); max at n = 92: 0.00e+00, n = 138: 0.00e+00  below 1e-56
+ALL CHECKS PASS
+exit 0

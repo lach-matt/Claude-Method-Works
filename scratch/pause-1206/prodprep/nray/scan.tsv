@@ -1,0 +1,12 @@
+N_Ray 16 digest 8a90f318bbdd2646655a69f1f40c0db175d3b8bceff8b143e6565adea518dfb8 data on N1: 30 rows in 11.5 s time 14.583 s wall 14.139 s user
+N_Ray 17 digest 77658030c396ff8a5731a6636a1a0c844a3b968ab8ee0205f3cf7aaefcfe5d0b data on N1: 30 rows in 13.4 s time 16.412 s wall 16.020 s user
+N_Ray 18 digest 53aef553ccfa4da0708fffa6f976aafe6fcf868388403a5683dca3095d4a1e05 data on N1: 30 rows in 13.8 s time 17.111 s wall 16.352 s user
+N_Ray 19 digest 103d63d712ca0e7348ffea7bda7f432044a6d652db759a3469c2f1701e73af73 data on N1: 30 rows in 13.9 s time 16.845 s wall 16.441 s user
+N_Ray 20 digest 2a5e6fff3d92c61dc839b51abe87b774f5c55b155556d164f2998e35f6c9d9db data on N1: 30 rows in 15.1 s time 18.232 s wall 17.800 s user
+N_Ray 24 digest 2a5e6fff3d92c61dc839b51abe87b774f5c55b155556d164f2998e35f6c9d9db data on N1: 30 rows in 17.7 s time 20.807 s wall 20.125 s user
+N_Ray 30 digest 2a5e6fff3d92c61dc839b51abe87b774f5c55b155556d164f2998e35f6c9d9db data on N1: 30 rows in 22.5 s time 25.562 s wall 24.674 s user
+N_Ray 40 digest 2a5e6fff3d92c61dc839b51abe87b774f5c55b155556d164f2998e35f6c9d9db data on N1: 30 rows in 29.2 s time 32.206 s wall 31.416 s user
+N_Ray 41 digest 56515a2ec70b820980847523c5d15c46e9a92a78b32020b841117277a9f29387 data on N1: 30 rows in 30.2 s time 33.228 s wall 32.582 s user
+N_Ray 50 digest 2a5e6fff3d92c61dc839b51abe87b774f5c55b155556d164f2998e35f6c9d9db data on N1: 30 rows in 37.7 s time 40.954 s wall 39.895 s user
+N_Ray 60 digest 2a5e6fff3d92c61dc839b51abe87b774f5c55b155556d164f2998e35f6c9d9db data on N1: 30 rows in 45.3 s time 48.367 s wall 47.363 s user
+DONE

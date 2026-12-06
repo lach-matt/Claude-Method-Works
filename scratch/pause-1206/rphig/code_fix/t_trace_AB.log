@@ -1,0 +1,8 @@
+part AB
+A provisional (PHI-C), A(0,0) rect 39 side A: 8 cells, gphi_cells 103.9 CPU-s (12.99 per cell); background 0.3; phic own 103.6 (12.95 per cell); stages (exclusive) {'p_tables': 0.0, 'n_sup': 0.0, 'p_sup': 0.0, 'Side': 0.2, 'stage1': 43.1, 'stage2t': 60.3}; Gmax k3 2.037; peak RSS 1306 MB
+A provisional (PHI-C), A(0,0) rect 39 side B: 8 cells, gphi_cells 111.4 CPU-s (13.92 per cell); background 0.2; phic own 111.1 (13.89 per cell); stages (exclusive) {'p_tables': 0.0, 'n_sup': 0.0, 'p_sup': 0.0, 'Side': 0.3, 'stage1': 51.0, 'stage2t': 59.8}; Gmax k3 2.036; peak RSS 1338 MB
+B prodbg synthetic, (1,1) rect 39 side A: 8 cells, gphi_cells 145.6 CPU-s (18.20 per cell); background 42.2; phic own 103.4 (12.93 per cell); stages (exclusive) {'p_tables': 0.0, 'n_sup': 0.0, 'p_sup': 0.0, 'Side': 0.2, 'stage1': 44.7, 'stage2t': 58.4}; Gmax k3 2.259; peak RSS 1731 MB
+B prodbg synthetic, (1,1) rect 39 side B: 8 cells, gphi_cells 138.6 CPU-s (17.32 per cell); background 38.7; phic own 99.8 (12.48 per cell); stages (exclusive) {'p_tables': 0.0, 'n_sup': 0.0, 'p_sup': 0.0, 'Side': 0.3, 'stage1': 45.7, 'stage2t': 53.8}; Gmax k3 2.257; peak RSS 1731 MB
+peak RSS 1731 MB
+[cpujob] exit 0, wall 2428.9 s, cpu 501.2 s (user 395.9, sys 105.3), maxrss 1739 MB
+exit 0

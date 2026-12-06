@@ -1,0 +1,112 @@
+{
+ "selftest_pi2": {
+  "evaluator_pairs": "c0, c1 = levelM_dz 1907 (r = 3) and 2096 (r = 2) with LG = 0, to 4.4e-16",
+  "neg_2r_for_2r2": "first pair with 2 r: rejected at 19555 of 20000",
+  "enclosure": "c0 at random D in [Dlo, Dup] inside its enclosure: 0 misses of 160000 (r = 1..4, both pairs)",
+  "neg_lower_end_as_upper": "the enclosure formed with Dlo for Dup misses 159996 of 160000",
+  "crossing": "c0 of pair 1 < c0 of pair 2 exactly when u > r |D d_gam| (pair 2 has the smaller c1 always)"
+ },
+ "selftest_kap0": {
+  "bound": "kappa_0 <= A |T| + B |DT|, A = (sqrt5 + 1/2) g0^2 = 16.9103611304677, B = 3 + 4.5 sqrt5 = 13.0623058987491: 0 violations in 20000 random fields obeying the three inequalities",
+  "evaluator": "levelM_dz 412 = the definition at the same fields to 0.0e+00",
+  "neg_without_4": "B without the 4 of frak-d <= 4 max|omega|: below the definition at 20000 of 20000 fields at the bound"
+ },
+ "run": {
+  "case": [
+   1,
+   "A"
+  ],
+  "cells": 19833,
+  "table": "sup_s1_A_o1.npz",
+  "kap0_cells": {
+   "min": 16.786515296132418,
+   "median": 16.865419141859856,
+   "max": 20.95549524087091
+  },
+  "Ddg_cells": {
+   "up_max": 0.43445205243519847,
+   "up_median": 0.07536687970135052,
+   "lo_min": 0.07422661235354729,
+   "rel_width_median": 0.006954126759594635
+  },
+  "pairs": {
+   "r2_pair1": {
+    "c0_up_at_u_min": 151.00886869212513,
+    "c0_up_max_over_cells_and_U": 100000.0000150999,
+    "c0_rel_width_median": 1.6564903488483906e-06
+   },
+   "r2_pair2": {
+    "c0_up_at_u_min": 1.7478082097407939,
+    "c0_up_max_over_cells_and_U": 100001.73780820976,
+    "c0_rel_width_median": 0.00013264358057762056
+   },
+   "r3_pair1": {
+    "c0_up_at_u_min": 339.7574545572817,
+    "c0_up_max_over_cells_and_U": 100000.00003397476,
+    "c0_rel_width_median": 3.726025255241519e-06
+   },
+   "r3_pair2": {
+    "c0_up_at_u_min": 2.6167123146111906,
+    "c0_up_max_over_cells_and_U": 100002.60671231462,
+    "c0_rel_width_median": 0.0001935141328484699
+   }
+  },
+  "pair1_below_pair2_proved_frac": {
+   "r2": 0.8090945997013205,
+   "r3": 0.7871557401207298
+  },
+  "pair2_below_pair1_proved_frac": {
+   "r2": 0.1885059837270071,
+   "r3": 0.2104230115276996
+  },
+  "kap0_nodes": {
+   "pairs": 13320,
+   "viol": 0,
+   "cell_over_float": [
+    1.0003220393080878,
+    1.0123787048179385,
+    1.1501302329640082
+   ],
+   "neg_lower_ends_viol": 11021,
+   "float_bound_form_ge_float": true,
+   "float_bound_over_def": [
+    1.0001754218986576,
+    1.295536697883473
+   ]
+  },
+  "Ddg_nodes_evaluator": {
+   "pairs": 13320,
+   "cell_up_lt_evaluator_D": 8,
+   "cell_up_over_evaluator_D": [
+    0.9933581176631588,
+    1.0502601277967272,
+    1.2175570716706923
+   ]
+  },
+  "Ddg_nodes_thin": {
+   "nodes": 1500,
+   "pairs": 1500,
+   "viol_cell_lt_point_upper": 0,
+   "cell_over_point": [
+    1.0016262697578093,
+    1.0525737879046924,
+    1.2185605566524362
+   ],
+   "point_rel_width": 4.955842142250655e-12,
+   "evaluator_D_over_point": [
+    1.0000007546035548,
+    1.000271120355992,
+    1.0086784085694673
+   ]
+  },
+  "c0_nodes": {
+   "viol": 0,
+   "evaluator_c0_over_text_c0": [
+    1.0,
+    1.0000008225682238,
+    1.017431487726082
+   ]
+  },
+  "time_s": 30.99979257583618
+ }
+}

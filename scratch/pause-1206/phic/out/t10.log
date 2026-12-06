@@ -1,0 +1,21 @@
+11:26:55
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phic/t10.py", line 10, in <module>
+    r = PH.gphi_element(bg, lay, i, j, 1.0, 3, grid=grid, nb=4, batch=batch, method='tm', log=sys.stdout)
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phic/phic.py", line 1156, in gphi_element
+    out, tm = gphi_cells(bg, cells[sel], LAY[lay]['h'][i], HV[j], mu, kmax, 0, K=K, method=method, nb=nb)
+              ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phic/phic.py", line 1065, in gphi_cells
+    Sd = Side(Fs, Ut[sel], Xt[sel], N, side, mutant=mutant)
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phic/phic.py", line 142, in __init__
+    ez = smul(sD.recip() + RP.recip(), r2i)
+              ~~~~~~~~^^
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phic/eng/bjet.py", line 169, in recip
+    f0 = self.c[0]; r0 = f0.recip()
+                         ~~~~~~~~^^
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phic/eng/tmk.py", line 419, in recip
+    assert np.all((lo > 0) | (hi < 0)), 'TMK recip: range contains 0'
+           ~~~~~~^^^^^^^^^^^^^^^^^^^^^
+AssertionError: TMK recip: range contains 0
+exit 1
+11:26:57

@@ -1,0 +1,48 @@
+You are R-SLAB-G, an independent line-by-line reader for the reader's edition of the mathematics paper "Five-Dimensional Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes". A builder, SLAB-G, has written the τ-slab machinery of work package G of SCOPE-R: outward-rounded upper bounds of the face integrals S_F, S_M, 𝔯 (𝔯_w, 𝔯_M), ε and ε_M of the level-four closing at index ℵ (thm:tl5-hfaleph4), as sums over τ-slabs of per-cell bounds, the options fixed per slab, every letter, coupling and rate entering through one provider interface, here a FLOAT stub that interpolates the evaluator's arrays. It validated S_F and S_M against the evaluator in all four cases; 𝔯, ε and ε_M are built and selftested but not validated. Nothing it says counts until you have checked it.
+
+- **Working directory:** /home/user/Claude-Method-Works/research/warp-drive/paper/reader/, branch ccr-af9edcf6-9a60sz, HEAD 4c02c0a9. Use absolute paths.
+- **Scratchpad:** /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad, written S/ below. Work in S/rslabg/.
+
+**What you read.**
+- **The report:** notes/reports/SLAB-G.md (rewrapped; the original is S/reader/reports/SLAB-G.md, md5 584cda13).
+- **The code:** S/slabg/ (read only; copy what you run into S/rslabg/): slabg.py, provider.py, integrals.py, selftest.py, the validation scripts, TRANSCRIPTION.md, NOTES.md, ev/ (the patched evaluator copies and chainE.sh), and the files of the report's §7 with their md5s.
+- **The evaluator and its record:** S/comb27/levelM_dz.py (md5 38c26247) and S/comb27/levelV_s{1,2}_4_{-2.0,-1.1}_vq_dDK_XSC.json (read only); notes/reports/COMB27.md.
+- **The text:** chapters/87-ten-l5.md (md5 6a21e38a): the five integrals and every factor the report's §1 cites by line (def:tl5-hfs-constants and the shapes at 5822–5848, 4613–4617, 4870–4871, 3930–3932, 7136–7160, 7477–7599, 7933, 10253–10260; sec:tl5-hfomega 11022 ff. with lem:tl5-hfomega-mixed 11221–11243; sec:tl5-hflambda 11413 ff. with lem:tl5-hflambda-mixed 11512–11525 and 11593–11600; sec:tl5-hfaleph 11716 ff., 11836, 11917–11934).
+- **The plan and its neighbours:** notes/reports/SCOPE-R.md (§3, §5 row G), notes/reports/PORT-B.md (the boxes the report's §6 item 1 names).
+
+**Check:**
+1. **Transcription (§1).** Every integral and factor symbol by symbol against the text, with the line numbers; the kinds (letter, coupling, rate, letter-free); the chain from index s to ℵ ("so formed"). In particular: S_F's integrand as one point function (5837); 𝔯_w without e^(φ/2); ε as L² face norms with e^(−φ) and 1/(1 − κκ′); w_t, 𝔪 and 𝔵_r; 𝔜^Λ with 𝔨_dir^Λ; 𝔜^Ω_(2,t)'s inner minimum; the options and U_Ω; ε_M's form. Then check that integrals.py computes exactly that.
+2. **The choice of options (§1.4).** Is a per-slab choice admissible for thm:tl5-hfaleph4 as the text states it (Borel sets; every option a bound at every t; admissibility used only for the comparisons)? Is the same option correctly used in both 𝔜^Λ_(1,t) and 𝔜′_(o_t,t)?
+3. **𝔲_M (§6 item 5) and measurability (§1.4, §6 item 6).** These are claims about the text. Decide: does the text require 𝔲_M continuous, and is the report's limit argument (continuous 𝔲_M equal to the slab value except on windows of width δ; convexity of 𝔱_(3,0) in 𝔲 and monotonicity of 𝔱_(3,1); excess → 0; the closing inequality strict) correct and complete? Is the evaluator's per-row 𝔲_M in the same position? Is the measurability of the brackets in t a real gap in the text's own integral, or settled by something the text states? For each, say whether the text needs a sentence, and draft it (one or two lines, the text's style) without editing any repository file.
+4. **Soundness of the machinery (§2).** Exact incidence (the Sutherland–Hodgman clip in Fractions; a cell meets Σ₁(t, v*) iff t is in its τ₁-range, by convexity) and the covering of each face by the cells meeting a slab; per-slab maxima with branch and bound (does every stopping rule — rtol, dmax, iters, patience, an unsplittable cell — still return an upper bound, never a value it attains?); outward rounding wherever a float enters; the weight e^(φ/2) factored out and integrated exactly per slab (is the bound sup over the slab of the bracket times ∫ e^(φ/2), or the product of the two suprema, and is whichever is used valid for the text's ∫ sup?); slab edges from float quantiles rounded to binary64 with exact ends; the extension column where the grid stops short of u*, and its clamp; the labels (the weakest input). Say which stub readings (§6 item 4: (∂_γ¹)² ≤ |∂_γ|², dμ ≤ 2π² max_x R³ per cell, the leaf supremum over 15 x nodes) are bounds and which are float readings a proved provider must replace.
+5. **Selftests (§3).** Re-run selftest.py (copy into S/rslabg/). Confirm the 51 checks pass, that each negative control is rejected for the right reason and beside its correct twin, and say what the selftests do not cover.
+6. **Validation (§4).** Re-run at least one case of S_F and S_M (the cheapest K that reproduces a quoted figure) and reproduce the report's figures. Check the four differences (i)–(iv) and their signs and sizes, in particular: (ii) the slanted face stopping at τ₂ = v* against the evaluator's weight and grid; (iii) φ(τ₁, τ₂) against the evaluator's φ(u, v). Then say what follows for the printed pins: in (1, D_A) the slab sums lie 0.024 to 0.077 decades above the record on S_F and S_M, and at (2, D_A) on S_F; in D* the record's leaves overstate the text's integrals. Which pin of proofs/P-APPC2.md (md5 443c510e; targets in its sec:appc-outcomes) or figure of COMB27 rests on a leaf that the text's integral exceeds, and by how much does the closing move? Is that a finding against the evaluator (a float that understates the text) that must be carried into the proved run?
+7. **The unvalidated integrals (§6 item 7).** Run the validation of 𝔯 (𝔯_w, 𝔯_M), ε and ε_M against the evaluator that SLAB-G prepared (ev/levelM_sg2.py, ev/chainE.sh, validate_r.py; about 25 minutes for the dumps, a few minutes per case at K = 50), in copies under S/rslabg/, in all four cases if the time allows and at least (1, D_A) and (1, D*). Report the comparison as §4 does for S_F and S_M.
+8. **Costs and slack (§5).** Check the figures and the recommendation (equal-mass slabs, K) for the proved run.
+
+**Deliver** a review at S/reader/reviews/R-SLAB-G.md.
+- Findings are graded M (a bound that is not a bound, a transcription that could lower a number, a claim about the text that is false), m (a gap or mislabel that does not change a bound) or n (wording).
+- Each finding gives its file and line, what is wrong, and the fix.
+- If the report needs fixes, write a fixed copy at S/rslabg/SLAB-G.fixed.md. Where code must change, make it in a copy under S/rslabg/code_fix/ and re-run the affected test.
+- End with a verdict: CONFIRMED, CONFIRMED WITH THE FIXED COPY, or NOT CONFIRMED with what would settle it.
+
+**Rules.**
+- Edit no repository file and commit nothing. Never write in the repository root.
+- Do not read method/, drive/, extracted/ or recovered/.
+- Never use the Workflow tool, and spawn no subagents.
+- **Computation.** Four cores, about 3.3 of them held by a production run and a reference solve that must not be slowed; other agents run beside you.
+  - Prefix every job with `echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj;`.
+  - Run each job at nice 19 with OMP_NUM_THREADS=OPENBLAS_NUM_THREADS=MKL_NUM_THREADS=1, under 2.5 GB, one at a time.
+  - Start a job only if `free -m` shows more than 4,000 MB available.
+  - Give every background command an explicit timeout under 100 minutes.
+  - Set PYTHONDONTWRITEBYTECODE=1.
+- Never touch S/bsolv/, S/prodprep/ or any running process you did not start. S/slabg/, S/comb27/, S/portb/, S/rig* and S/scoper/ are read only; copy what you need into S/rslabg/.
+- Keep notes in S/rslabg/NOTES.md as you go; the container restarts without warning.
+- Refer to the author as they/them.
+
+**Hand back** with:
+- the verdict;
+- the findings by grade, with one line each;
+- the review's path and md5, and the fixed copy's if any.
+
+If a write to S/reader/reviews/ is refused, put the whole review in your final answer and say so at the top.

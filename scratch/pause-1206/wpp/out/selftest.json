@@ -1,0 +1,138 @@
+{
+ "T1_T2_exact_counts": {
+  "sets": 12,
+  "checks": 852,
+  "negative_controls": {
+   "chi_ignored": true,
+   "chi_ignored_n3_same": true,
+   "beta2_inner_8": true,
+   "cbeta_k4_le_1_addup": true
+  }
+ },
+ "T1_T2_cpu_s": 15.24,
+ "T3_q": {
+  "points": 4000,
+  "max_rel_dev_float": 4.319449172715113e-16,
+  "hand": "q_10, q_21, q_20, q_32, q_31 exact values enclosed",
+  "negative": "C(j, m) for C(j, m+1): 36000 entries fall outside"
+ },
+ "T4_cMq": {
+  "0.01": {
+   "cMq1": "484.623915527135588141",
+   "cMq1_eval_minus_text": -8.291010373279042e-15,
+   "cMq2": "25512601/6250000",
+   "cMq2_eval_minus_text": 2.266597221023403e-16
+  },
+  "1e-3": {
+   "cMq1": "480.454231701783319540",
+   "cMq1_eval_minus_text": 8.848911363785834e-15,
+   "cMq2": "250501251001/62500000000",
+   "cMq2_eval_minus_text": 2.1984950217301957e-16
+  },
+  "3e-4": {
+   "cMq1": "480.136079114013290279",
+   "cMq1_eval_minus_text": -5.6270713243391956e-15,
+   "cMq2": "2501501125270081/625000000000000",
+   "cMq2_eval_minus_text": -2.5819980853120797e-16
+  },
+  "1e-4": {
+   "cMq1": "480.045341571669029561",
+   "cMq1_eval_minus_text": 1.1952451100525668e-14,
+   "cMq2": "2500500125010001/625000000000000",
+   "cMq2_eval_minus_text": 2.951646634377539e-16
+  },
+  "1e-6": {
+   "cMq1": "480.000453325958330062",
+   "cMq1_eval_minus_text": 1.673225087107619e-14,
+   "cMq2": "250000500001250001000001/62500000000000000000000",
+   "cMq2_eval_minus_text": 2.1570010754967185e-16
+  },
+  "negative": "g_0 for g_0 + sqrt5: outside the Ball"
+ },
+ "T3_T4_cpu_s": 0.01,
+ "T5_products": {
+  "1S": {
+   "max_rel_dev": 6.992718567349183e-15,
+   "Kal_over_KD_med": 0.23181997605475296
+  },
+  "2A": {
+   "max_rel_dev": 9.34910037924848e-15,
+   "Kal_over_KD_med": 0.21846318609725682
+  },
+  "negative": {
+   "xpsiq_negative": "refused by the assertion; with the factor 1/1.9, C_P' > C_P^v at 2341 of 3000",
+   "kB_below_1": "k_A = k_B = 1e-3: K^aleph > K^D at 1267 of 3000"
+  },
+  "kA_forms": "k_A of Theta at x^psi = 0 is below 2 k_1^mu + 2 everywhere"
+ },
+ "T5_cpu_s": 2.17,
+ "T6_provider": {
+  "cells": 200,
+  "samples": 1200,
+  "enclosed": "every sampled value of kA, CPv, K, Kal, KD0, ao, b0o, gJs, grhol inside its cell enclosure",
+  "negative": "centre reading: K^aleph exceeded at 627 of 1200 samples",
+  "label": "PROVED",
+  "cMq1": [
+   480.1360791140131,
+   480.13607911401357,
+   "PROVED"
+  ]
+ },
+ "T6_cpu_s": 4.19,
+ "portb_aleph": {
+  "1S": {
+   "addup": "holds (Ball overlap) at n = 0..4, 1000 inputs",
+   "evaluator_contained": "counts, K^D, K^aleph: all 1000 contained; max rel dev of a count 1.17e-15; rel width of K^aleph <= 4.66e-14",
+   "err27": 5.2664766653708553e-14,
+   "Kaleph_over_KD": [
+    0.018675693695574182,
+    0.20314043224981157,
+    0.9554967777352777
+   ]
+  },
+  "1A": {
+   "addup": "holds (Ball overlap) at n = 0..4, 1000 inputs",
+   "evaluator_contained": "counts, K^D, K^aleph: all 1000 contained; max rel dev of a count 1.62e-15; rel width of K^aleph <= 4.66e-14",
+   "err27": 5.694907903086535e-14,
+   "Kaleph_over_KD": [
+    0.008709363455190843,
+    0.17851763924874908,
+    0.9332941188599269
+   ]
+  },
+  "2S": {
+   "addup": "holds (Ball overlap) at n = 0..4, 1000 inputs",
+   "evaluator_contained": "counts, K^D, K^aleph: all 1000 contained; max rel dev of a count 1.22e-15; rel width of K^aleph <= 4.65e-14",
+   "err27": 4.692944508972122e-14,
+   "Kaleph_over_KD": [
+    0.007972968542800378,
+    0.17408902003758733,
+    0.9650992969151863
+   ]
+  },
+  "2A": {
+   "addup": "holds (Ball overlap) at n = 0..4, 1000 inputs",
+   "evaluator_contained": "counts, K^D, K^aleph: all 1000 contained; max rel dev of a count 1.15e-15; rel width of K^aleph <= 4.69e-14",
+   "err27": 4.4248564886047673e-14,
+   "Kaleph_over_KD": [
+    0.014293125642430108,
+    0.18108008981845586,
+    0.8882810415768638
+   ]
+  },
+  "sb0.01": {
+   "addup": "holds (Ball overlap) at n = 0..4, 1000 inputs",
+   "evaluator_contained": "counts, K^D, K^aleph: all 1000 contained; max rel dev of a count 1.12e-15; rel width of K^aleph <= 4.75e-14",
+   "err27": 7.256766872996722e-15,
+   "Kaleph_over_KD": [
+    0.05096674844083869,
+    0.5010943876192024,
+    0.9897657045249622
+   ]
+  },
+  "neg_kinds": "c^(o) keeping c^(beta): add-up fails at 2000; beta1 beta1 for (beta1-1)(beta1-1): fails at 4000",
+  "neg_kB": "k_A = k_B = 1e-3 (< 1): K^aleph > K^D at 409 of 1000 inputs (must be > 0)",
+  "split": "beta1^<= + beta1^> = beta1 - 1 and beta1^> = 0 for b <= a + 2, a, b <= 4"
+ },
+ "portb_cpu_s": 7.48
+}

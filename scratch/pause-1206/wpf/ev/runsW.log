@@ -1,0 +1,5 @@
+19:46:44 start 1|-2.0|1e-05|0.03,3e-4,0.6875,0.2,1 avail 9721
+19:57:25 chain loop stopped (pid 16604 killed by me) after job 1 started: load ~8 makes jobs ~3.9x slower than SLAB-G's, D* jobs would pass the 1500 s timeout; job 1 (pid 16613) continues; remaining jobs one per background command via chainW1.sh with JOBT
+20:03:42 queued job 2 (sh 18982, waiting only) stopped by me: analysis of (1,A) runs between evaluator jobs (one job at a time)
+20:29:20 queued (2,A) dump: WAITPID=25350 (my wpfrun 1 A) JOBT=4800 outer timeout 5950
+20:33:23 queued (2,A) waiter (sh 26021, timeout 26020) stopped by me: (1,A) analysis (a_o, a_i check) must run before the dump starts (one job at a time)

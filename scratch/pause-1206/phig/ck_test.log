@@ -1,0 +1,25 @@
+== run 1: --batch 4 --batches 1
+elem_00.bin: header digest = configuration digest 1d280788290fb734
+elem_01.bin: header digest = configuration digest 1d280788290fb734
+elem_02.bin: header digest = configuration digest 1d280788290fb734
+handoff_00.bin: header digest = configuration digest 1d280788290fb734
+handoff_01.bin: header digest = configuration digest 1d280788290fb734
+handoff_02.bin: header digest = configuration digest 1d280788290fb734
+case 7e3031563bce9558462c30329dfc332f3e24cb2069d0ca8a9807a4ffc3f0884f: 20 blocks, digests agree; parameter digest 1d280788290fb734919526229db07e1898c907ee7a92201c0637954d2054fc20
+  element (2,1) mu 1: batch 1/324 (4 cells) 74 CPU-s; 326 s
+element (2,1) PILOT, PARTIAL: G^rho >= 8.26732 over 4 of 1296 cells (grid (9, 9, 8), global chart), 74 CPU-s; per k (Gmax, Gw): [(0, 0.12076122355188106, 0.12076122355188106), (1, 0.6664397399873444, 0.888906864288904), (2, 1.8782047654427572, 4.596058507656125), (3, 8.267321140779895, 35.96639160165513)]
+[cpujob] exit 0, wall 327.7 s, cpu 74.0 s (user 63.6, sys 10.4), maxrss 923 MB
+== run 2: the same (resume)
+elem_00.bin: header digest = configuration digest 1d280788290fb734
+elem_01.bin: header digest = configuration digest 1d280788290fb734
+elem_02.bin: header digest = configuration digest 1d280788290fb734
+handoff_00.bin: header digest = configuration digest 1d280788290fb734
+handoff_01.bin: header digest = configuration digest 1d280788290fb734
+handoff_02.bin: header digest = configuration digest 1d280788290fb734
+case 7e3031563bce9558462c30329dfc332f3e24cb2069d0ca8a9807a4ffc3f0884f: 20 blocks, digests agree; parameter digest 1d280788290fb734919526229db07e1898c907ee7a92201c0637954d2054fc20
+element (2,1) PILOT, PARTIAL: G^rho >= 8.26732 over 4 of 1296 cells (grid (9, 9, 8), global chart), 74 CPU-s; per k (Gmax, Gw): [(0, 0.12076122355188106, 0.12076122355188106), (1, 0.6664397399873444, 0.888906864288904), (2, 1.8782047654427572, 4.596058507656125), (3, 8.267321140779895, 35.96639160165513)]
+[cpujob] exit 0, wall 1.4 s, cpu 0.3 s (user 0.2, sys 0.0), maxrss 50 MB
+== run 3: --batch 8 --batches 1 (must be refused)
+                     % (ckpt, k_, st.get(k_), v_))
+ValueError: checkpoint grho_tB2_ck/el_2_1_global.json was written with batch = 4, this run has 8: use another --out or remove it
+[cpujob] exit 1, wall 0.8 s, cpu 0.3 s (user 0.2, sys 0.0), maxrss 50 MB

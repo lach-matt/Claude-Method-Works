@@ -1,0 +1,3 @@
+PASS leaf reading: [a b] per x node is 0, per whole leaf or per x interval >= 1  {'nodes': (1.5e-323, 1.5e-323, 1.0000000000000009), 'intervals': (1.000000000000001, 1.000000000000001, 1.0000000000000009), 'whole': (1.000000000000001, 1.000000000000001, 1.0000000000000009)}
+PASS leaf reading control: [a][b] as separate brackets is >= 1 in every reading  {'nodes': 1.0000000000000009, 'intervals': 1.0000000000000009, 'whole': 1.0000000000000009}
+selftest leaf passed in 14.3 s

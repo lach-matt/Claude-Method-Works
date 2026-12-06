@@ -1,0 +1,101 @@
+You are the independent reader of P-GRD25. It is a new section drafted for chapter 87 of the reader's edition of "Five-Dimensional Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes". You did not write it. Check it line by line, and try to break it.
+
+**Be sceptical.** The section is sec:tl5-hfomega, index Ω: the zeroth-order step through the leaves, and the products of level four against their energies. It claims several things where a proof can go wrong:
+- a largest eigenvalue λ̄_M of the leaf matrix M, proved through the orthonormal frame of the leaf;
+- a joint constant 𝔨_(γ∥), the larger eigenvalue of a 2 × 2 Gram matrix;
+- a third way through three classes of words, with the way and θ chosen at each point on Borel sets;
+- a transport with no ℓ_γ term, because the forms have constant coefficients;
+- options for the level-four products, with an admissibility condition. The writer found that the scope's "pointwise minimum" claim fails for 𝔜₁, because an option fixes 𝔜 and its part with ϱ, 𝔜′, together. So the writer states containment only for admissible choices, while claiming the theorem itself holds for every choice of options.
+
+Decide whether each of these is proved in the text, not just asserted.
+
+The working directory is /home/user/Claude-Method-Works/research/warp-drive/paper/reader/. The branch is ccr-af9edcf6-9a60sz, at HEAD 59f4c703. Chapter 87 is chapters/87-ten-l5.md: md5 35af5ea3bc22bdd339206afc08e7ba07, 11,019 lines, unchanged since 37494e35. Use absolute paths.
+
+**Read.**
+- proofs/P-GRD25.md (md5 1174a9c78c6e08287f631d0e0d17bd29, 741 lines):
+  - chapter text at lines 1–388 (18 labels);
+  - ### Placement from 390;
+  - ### Comparison from 449;
+  - ### Crosswalk rows from 722.
+- notes/reports/P-GRD25.md: the writer's report.
+- notes/reports/SCOPE-H.md: the scope it follows. The recommendations used are 1 (Z1, the zeroth-order step through the leaves, level six) and 2 (S_M, level four). The scope's evaluator is in scratchpad/scopeh/; the writer's copy, pgrd25/levelJ.py, adds a switch SH_YCON.
+- Chapter 87, in parts. The writer cites lines at this HEAD:
+  - sec:tl5-hfu (87:7059–7440), with eq:tl5-hfu-constants at 87:7153–7156;
+  - sec:tl5-hfe (87:7441–7817), with lem:tl5-hfe-face at 87:7460 and eq:tl5-hfe-constants at 87:7581–7588;
+  - sec:tl5-hff (87:7818–), with def:tl5-hff-constants at 87:7924–7930, where C_S^(f,·) and C_S^(h,·) enter;
+  - sec:tl5-hfj (87:9079–9338);
+  - sec:tl5-hfxi (87:9897–10468), in particular lem:tl5-hfxi-theta at 87:10281–10442;
+  - sec:tl5-hfpi (87:10617–11019): def:tl5-hfpi-constants at 10914, thm:tl5-hfpi4 at 10929, thm:tl5-hfpi at 10967 and rem:tl5-hfpi-what at 10987. The new section extends these theorems.
+- notes/reviews/R-P-GRD24.md: the form of your review.
+
+**Check every step, in particular:**
+1. **lem:tl5-hfomega-rot and eq:tl5-hfomega-kgp.**
+   - λ̄_M = R² max(e^(−2(P+Q)), e^(2P), e^(2Q)) as the largest eigenvalue of M. Derive it yourself from the frame.
+   - (a) Σ|D̂_(K_ab)Ψ|² ≤ λ̄_M|∇̸Ψ|², and the Lie derivatives with θ and d_K².
+   - (b) The seven fields of Γ against P₁ and P₀ with the constant max(λ̄_M 𝔨_∥, 1 + c/κ′), and T entering through D̂_TΨ = √c Ω̂(w₊ + w₋).
+   - (c) 𝔨_(γ∥)(β, λ). Check the Gram matrix symbolically, and check that it lies between the larger diagonal entry and the trace, and that it equals the larger entry when b̂ = 0.
+2. **lem:tl5-hfomega-zero and eq:tl5-hfomega-cs.**
+   - The three ways over the three classes of words, with 𝔨_(1,θ), 𝔨_(f,θ) and 𝔨_(h,θ).
+   - C_S^(f,Ω) and C_S^(h,Ω) as the minimum of three entries.
+   - The point-by-point choice of way and θ on Borel sets: is it measurable, and is it non-circular?
+   - Each new constant at most the old one, with equality when Θ_Ω is empty.
+3. **lem:tl5-hfomega-transport.**
+   - The claim that no ℓ_γ appears, because the forms have constant coefficients. Compare it with lem:tl5-hfpi-transport, which carries 2r ℓ_γ, and decide which is right for the forms used here.
+   - That the first pair offered is at most lem:tl5-hfe-face (c).
+4. **lem:tl5-hfomega-fam.**
+   - Route B over a weighted family 𝔙.
+   - (b) The column through 𝒟_γ(𝔙), and the factor 7(μ/ν)^(3/2) in the part with ϱ for 𝔙₂. Compare it with eq:tl5-hfe-constants.
+   - (c) The three energies against ε_g.
+5. **lem:tl5-hfomega-mixed and eq:tl5-hfomega-factors.**
+   - The four products, each against the energy of its face.
+   - The definitions of the options, the option ∘ and admissibility, with S_M^Ω and 𝔯_M^Ω.
+   - (b) The comparisons with index Π.
+   - **The central question:** does the theorem hold for every choice of options, or only for an admissible one? The writer reports that a free choice can raise 𝔜′, and through it 𝔯_M, η, A and B, by 3.1–3.3 times. Is the free choice's theorem then still correct as stated, with the larger 𝔜′ carried through? Or does some step silently use 𝔜′ ≤ the old one?
+6. **def:tl5-hfomega-constants, thm:tl5-hfomega4, thm:tl5-hfomega and the closings eq:tl5-hfomega-closing4 and eq:tl5-hfomega-closing.**
+   - Route (𝔰).
+   - That the hypotheses of the Π theorems imply theirs.
+   - Containment: Y_Ω ≤ Y_Π and 𝔰_*^Ω ≤ 𝔰_*^Π for an admissible choice, with equality at the old choices.
+   - Monotonicity of every constant in its inputs.
+   - Both levels.
+   - That C_S^(f,Ω) and C_S^(h,Ω) enter only with nonnegative coefficients at the sites of def:tl5-hff-constants. Grep every such site.
+7. **rem:tl5-hfomega-what.**
+   - That it states exactly what is proved.
+   - In particular the carry-over of lem:tl5-hfxi-theta to index Ω. Is it proved, or asserted by analogy? If a gap is real, say so.
+8. **The Comparison.**
+   - Every figure, from the writer's records in scratchpad/pgrd25/ (read only).
+   - The SH_YCON switch: that it admits exactly the options whose part with ϱ is at most the old one.
+   - That the copy reproduces SCOPE-H's records with the switch off. Spot-check a few leaves rather than all 4,958.
+   - Computed figures against deduced ones, and the "every supremum at one point" assumption.
+   - That the evaluator bounds the text's constants from above, so the gains are not overstated.
+   - The writer says the 𝔜 half of the text's admissibility is checked only in the evaluator's forms. Decide whether the "admissible" figures are really figures of an admissible choice in the sense of the text, and whether this matters for anything the section claims.
+9. **Form.**
+   - Index Ω and the proof-local names. Check that no new symbol clashes with chapter 87 (Ω̂ and the Casimir Ω are near; the writer lists the near-clashes).
+   - Lines ≤ 121 characters, also after labels resolve. Labels lowercase.
+   - No wrapped line starts with "+ ", "- ", "* ", "> ", "#", "=" or "|".
+   - No file or program names, no code and no AI language in the chapter text.
+   - The Placement at the end of chapter 87 after rem:tl5-hfpi-what, with its pointer line, and the crosswalk rows.
+   - On a scratch tree from HEAD with the section merged, run:
+     - `python3 lint.py --chapters`
+     - `python3 assemble.py --check`
+     - the in-memory check, `python3 -c "import sys; sys.path.insert(0,'.'); import assemble as a, lint; n,l,p1=a.number(a.load()); f,c,o,p2=a.resolve(n,l); print(p1+p2, lint.report('PAPER.md', lint.scan_text('PAPER.md','\n'.join(f),assembled=True)))"`.
+
+     Build the scratch tree with `rm -rf DIR && mkdir -p DIR && git -C /home/user/Claude-Method-Works archive HEAD research/warp-drive/paper/reader | tar -x -C DIR`, with DIR under scratchpad/rpgrd25/. Never run plain assemble.py.
+
+**Output.**
+- Write the review to /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/reader/reviews/R-P-GRD25.md. If that write is refused, put the review in your hand-back. Grade findings M, m or n.
+- If fixes are needed, give a tested fixed copy at scratchpad/rpgrd25/P-GRD25.fixed.md with its md5. "Tested" means lint, assemble --check and the in-memory check on a scratch tree with it merged. Keep the file's structure: chapter text, then ### Placement, ### Comparison and ### Crosswalk rows.
+- Give the verdict: CONFIRMED, CONFIRMED WITH THE FIXED COPY, or NOT CONFIRMED.
+
+**Rules.**
+- Edit no repository file and commit nothing. Never write in the repository root.
+- Do not read method/, drive/, extracted/ or recovered/.
+- Never use the Workflow tool, and spawn no subagents.
+- Computations:
+  - prefix each with `echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj;`;
+  - run at nice 19, one at a time;
+  - keep each background command under 100 minutes;
+  - keep a job under about 2 GB, since memory is shared (15 GB in all).
+- Never touch scratchpad/bsolv/, scratchpad/prodprep/, rig4l/, rig5w/, or the running solver_qd_fix, rule, tim_letters and bnbW processes. Kill only by exact PID, and only your own.
+- Refer to the author as they/them.
+
+Hand back with the verdict, the counts, a one-line summary of each finding, and the fixed copy's md5 if there is one.

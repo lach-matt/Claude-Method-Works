@@ -1,0 +1,12 @@
+s2A N = 3: worst 0.41 M entries, 7.1 digits/entry,   425 pages, degrees [42, 65, 74] | expected 0.36 M entries,   371 pages
+s2A N = 4: worst 0.43 M entries, 7.3 digits/entry,   463 pages, degrees [43, 67, 75] | expected 0.39 M entries,   408 pages
+s2A N = 5: worst 0.47 M entries, 7.4 digits/entry,   508 pages, degrees [44, 69, 77] | expected 0.42 M entries,   450 pages
+s2A N = 6: worst 0.50 M entries, 7.6 digits/entry,   558 pages, degrees [45, 71, 79] | expected 0.46 M entries,   498 pages
+s2A N = 7: worst 0.54 M entries, 7.8 digits/entry,   616 pages, degrees [46, 73, 81] | expected 0.50 M entries,   552 pages
+s2A N = 8: worst 0.59 M entries, 8.0 digits/entry,   681 pages, degrees [47, 76, 84] | expected 0.54 M entries,   613 pages
+s1A N = 3: worst 0.42 M entries, 7.3 digits/entry,   451 pages, degrees [42, 56, 79] | expected 0.38 M entries,   395 pages
+s1A N = 4: worst 0.45 M entries, 7.5 digits/entry,   488 pages, degrees [43, 57, 80] | expected 0.41 M entries,   430 pages
+s1A N = 5: worst 0.48 M entries, 7.6 digits/entry,   530 pages, degrees [43, 59, 82] | expected 0.43 M entries,   470 pages
+s1A N = 6: worst 0.51 M entries, 7.8 digits/entry,   577 pages, degrees [44, 61, 84] | expected 0.47 M entries,   515 pages
+s1A N = 7: worst 0.55 M entries, 8.0 digits/entry,   631 pages, degrees [45, 62, 86] | expected 0.50 M entries,   567 pages
+s1A N = 8: worst 0.59 M entries, 8.1 digits/entry,   691 pages, degrees [46, 64, 88] | expected 0.54 M entries,   624 pages

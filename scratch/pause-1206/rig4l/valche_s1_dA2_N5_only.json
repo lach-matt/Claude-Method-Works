@@ -1,0 +1,173 @@
+{
+ "seed": 1,
+ "nodes": "dA2",
+ "N": 5,
+ "npts": 102,
+ "t_ref_s": 38.57767581939697,
+ "t_eng_s": 126.54347848892212,
+ "kinds": {
+  "P": {
+   "n_words": 1,
+   "max_rel_absx_le_0.99": 1.1508614049640116e-08,
+   "max_rel_absx_gt_0.99": 3.0439033230050174e-09,
+   "worst_word": "('P', 0, (4,))"
+  },
+  "G1": {
+   "n_words": 1,
+   "max_rel_absx_le_0.99": 4.728448024866676e-06,
+   "max_rel_absx_gt_0.99": 0.9999999950092501,
+   "worst_word": "('G1', 1, (1, 3))"
+  },
+  "G2": {
+   "n_words": 1,
+   "max_rel_absx_le_0.99": 3.1584059084119334e-08,
+   "max_rel_absx_gt_0.99": 0.9962773674704752,
+   "worst_word": "('G2', 1, (2,))"
+  },
+  "G3": {
+   "n_words": 1,
+   "max_rel_absx_le_0.99": 7.768683002811476e-09,
+   "max_rel_absx_gt_0.99": 0.00022666278331614985,
+   "worst_word": "('G3', 0, (3, 1))"
+  },
+  "R": {
+   "n_words": 6,
+   "max_rel_absx_le_0.99": 6.634450976670887e-08,
+   "max_rel_absx_gt_0.99": 0.9999937474527194,
+   "worst_word": "('R', 0, (3, 1, 2))"
+  },
+  "H": {
+   "n_words": 3,
+   "max_rel_absx_le_0.99": 0.00043075556184569346,
+   "max_rel_absx_gt_0.99": 5.63717163873629e-05,
+   "worst_word": "('H', 1, (0,))"
+  }
+ },
+ "arbitration": [
+  {
+   "word": "('P', 0, (4,))",
+   "n_disagree": 46,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 1.1508614049640116e-08,
+   "max_ball_relwidth": 0.0002587271818837334
+  },
+  {
+   "word": "('G1', 1, (1, 3))",
+   "n_disagree": 60,
+   "n_float_outside_ball": 16,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999999950092501,
+   "max_ball_relwidth": 0.028275766251478453
+  },
+  {
+   "word": "('G2', 1, (2,))",
+   "n_disagree": 57,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9962773674704752,
+   "max_ball_relwidth": 0.00042898869358350594
+  },
+  {
+   "word": "('G3', 0, (3, 1))",
+   "n_disagree": 57,
+   "n_float_outside_ball": 8,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.00022666278331614985,
+   "max_ball_relwidth": 0.00018512360567531113
+  },
+  {
+   "word": "('R', 0, ())",
+   "n_disagree": 12,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 0.99999,
+   "max_rel": 4.82916519422514e-07,
+   "max_ball_relwidth": 4.18499505584202e-09
+  },
+  {
+   "word": "('R', 0, (1,))",
+   "n_disagree": 31,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.006344514894011375,
+   "max_ball_relwidth": 3.337399094450494e-06
+  },
+  {
+   "word": "('R', 0, (2, 1))",
+   "n_disagree": 58,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9944103534141169,
+   "max_ball_relwidth": 0.0004226519608515738
+  },
+  {
+   "word": "('R', 0, (3, 1, 2))",
+   "n_disagree": 75,
+   "n_float_outside_ball": 13,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999937474527172,
+   "max_ball_relwidth": 0.0018998927861239652
+  },
+  {
+   "word": "('R', 0, (4,))",
+   "n_disagree": 31,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.006344514894011375,
+   "max_ball_relwidth": 3.337399094450494e-06
+  },
+  {
+   "word": "('R', 0, (2, 1, 4))",
+   "n_disagree": 75,
+   "n_float_outside_ball": 13,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999937474527194,
+   "max_ball_relwidth": 0.0019001906165986376
+  },
+  {
+   "word": "('H', 0, ())",
+   "n_disagree": 44,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 1.0221994673491798e-06,
+   "max_ball_relwidth": 0.002272631894219354
+  },
+  {
+   "word": "('H', 0, (1, 0))",
+   "n_disagree": 59,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 2.348084343412503e-05,
+   "max_ball_relwidth": 0.04006871740185704
+  },
+  {
+   "word": "('H', 1, (0,))",
+   "n_disagree": 51,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.00043075556184569346,
+   "max_ball_relwidth": 1.5340876914114383
+  }
+ ],
+ "ball_relwidth_max_by_kind": {
+  "P": 0.0003072579327486681,
+  "G1": 0.028275766251478453,
+  "G2": 0.00042898869358350594,
+  "G3": 0.00018512360567531113,
+  "R": 0.0019001906165986376,
+  "H": 1.5340876914114383
+ }
+}

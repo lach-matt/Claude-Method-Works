@@ -1,0 +1,12 @@
+### M5c ch20 308
+1 − δ in both orders. By the seminorm bounds and the uniform asymptotic sums of (C1), B depends continuously on the
+amplitude of A, and is bounded when A is bounded in Ψ^(m,ℓ)_sc and uniformly elliptic near K.
+### M5b
+*Uniform asymptotic sums (C1).* Let a_j^b be the amplitudes of the A_j, χ as in (C8), and ψ_t(x, ξ) := 1 − χ(tx)χ(tξ).
+As in the proof of (C8), ψ_t is bounded in S^(0,0)_sc for t ∈ (0, 1] and ⟨x⟩⟨ξ⟩ ≥ c/t on its support, so the
+seminorm of order k of ψ_t a_j^b in S^(m−j+1,ℓ−j+1)_sc is at most C_k t p_(j,k), where p_(j,k) is the supremum over b
+of the seminorm of order k of a_j^b in S^(m−j,ℓ−j)_sc and C_k increases with k. Choose t_j ∈ (0, 1] with
+C_j t_j (1 + p_(j,j)) ≤ 2^(−j). For each N and k, the terms with j > max(N, k) of a^b := Σ_j ψ_(t_j) a_j^b have
+seminorms of order k at most 2^(−j) in S^(m−N,ℓ−N)_sc, so the series converges there, uniformly in b. As
+(1 − ψ_t)a_j^b has compact support, a^b − Σ_(j<N) a_j^b is bounded in S^(m−N,ℓ−N)_sc for every N, and a^b is continuous
+in b if the a_j^b are, each partial sum being so. Op(a^b) is the sum A.

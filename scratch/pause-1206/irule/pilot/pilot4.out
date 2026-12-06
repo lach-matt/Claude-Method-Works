@@ -1,0 +1,7 @@
+cell: nA 17 nB 25 NX 81 nodes 34425, fx limbs 6 (B = 320 bits)
+sweep   1: |G_new - G|/|G| = 9.005e-02  (6.06 s)
+sweep   2: |G_new - G|/|G| = 4.436e-03  (5.75 s)
+sweep   3: |G_new - G|/|G| = 2.391e-04  (5.54 s)
+sweep   4: |G_new - G|/|G| = 1.332e-05  (5.77 s)
+setup (fixed point, excl. seed and constants) 2.34 s; mean sweep 5.78 s
+FNV-1a of the fixed-point state: 2768a6d1e75318d9

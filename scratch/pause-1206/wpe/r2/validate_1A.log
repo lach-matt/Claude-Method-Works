@@ -1,0 +1,5 @@
+V1 recursion vs evaluator C: max rel 2.38e-15, min (ours - theirs) 0.00e+00
+V2 evaluator node cells 810: certified max lam 1.066736, eigh max 1.066736, rel diff [2.9e-10, 1.7e-08]; pass cert 775 chol 775; 4.6 s
+V2 R1tau     node cells 810: certified max lam 0.998783, eigh max 0.998783, rel diff [2.8e-10, 1.7e-08]; pass cert 810 chol 810; 4.7 s
+V3 evaluator nodes     cells 846: base max lam 1.41714 (548 > 1, 580 > 1/1.01, 25 beyond the grid) at [-2.3793, -2.1884, 3.0607, 3.1491] 2.4 s; refined to depth 4: 26936 leaves, max lam 1.09451, 12760 fail, depth stats [(846, 548), (2130, 1164), (4641, 2171), (8661, 4851), (19382, 12750)], 127.9 s
+V3 evaluator intervals cells 846: base max lam 1.43431 (558 > 1, 589 > 1/1.01, 25 beyond the grid) at [-2.3793, -2.1884, 3.0607, 3.1491] 1.8 s

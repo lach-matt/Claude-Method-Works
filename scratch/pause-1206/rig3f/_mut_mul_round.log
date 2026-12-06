@@ -1,0 +1,282 @@
+t_fast: mutant mul_round
+PASS A K1 a + b                                       max |f-p|/rad 1 over 80 (entry, point) pairs
+PASS A K1 a - b                                       max |f-p|/rad 1 over 80 (entry, point) pairs
+PASS A K1 -a                                          max |f-p|/rad 1 over 80 (entry, point) pairs
+PASS A K1 a + x                                       max |f-p|/rad 1 over 80 (entry, point) pairs
+PASS A K1 x - a                                       max |f-p|/rad 1 over 80 (entry, point) pairs
+PASS A K1 a + Ball                                    max |f-p|/rad 1 over 80 (entry, point) pairs
+PASS A K1 a * x                                       max |f-p|/rad 1 over 80 (entry, point) pairs
+PASS A K1 a * Ball                                    max |f-p|/rad 1 over 80 (entry, point) pairs
+PASS A K1 a * const                                   max |f-p|/rad 1 over 80 (entry, point) pairs
+PASS A K1 a * b full                                  max |f-p|/rad 1 over 80 (entry, point) pairs
+PASS A K1 a * b lin                                   max |f-p|/rad 0.92 over 80 (entry, point) pairs
+PASS A K1 a * b tiny                                  max |f-p|/rad 2.77e-20 over 80 (entry, point) pairs
+PASS A K1 a * b sparse                                max |f-p|/rad 0 over 80 (entry, point) pairs
+PASS A K1 a * b full*sparse                           max |f-p|/rad 0.723 over 80 (entry, point) pairs
+FAIL A K1 a(4,1) * b(1,3)                             max |f-p|/rad 1 over 120 (entry, point) pairs, 2 VIOLATIONS
+PASS A K1 a(4,1) + b(1,3)                             max |f-p|/rad 1 over 120 (entry, point) pairs
+PASS A K1 a(4,1) * x(1,3)                             max |f-p|/rad 1 over 120 (entry, point) pairs
+PASS A K1 a / x                                       max |f-p|/rad 1 over 80 (entry, point) pairs
+PASS A K1 a / Ball                                    max |f-p|/rad 1 over 80 (entry, point) pairs
+PASS A K1 a / p                                       max |f-p|/rad 0.725 over 80 (entry, point) pairs
+PASS A K1 2 / p                                       max |f-p|/rad 0.517 over 80 (entry, point) pairs
+PASS A K1 a ** 3                                      max |f-p|/rad 1 over 80 (entry, point) pairs
+PASS A K1 recip p                                     max |f-p|/rad 0.517 over 80 (entry, point) pairs
+PASS A K1 recip -q                                    max |f-p|/rad 0.615 over 80 (entry, point) pairs
+PASS A K1 recip lin                                   max |f-p|/rad 0.475 over 80 (entry, point) pairs
+PASS A K1 exp full                                    max |f-p|/rad 0.291 over 80 (entry, point) pairs
+PASS A K1 exp lin                                     max |f-p|/rad 0.474 over 80 (entry, point) pairs
+PASS A K1 exp tiny                                    max |f-p|/rad 0 over 80 (entry, point) pairs
+PASS A K1 log p                                       max |f-p|/rad 0.573 over 80 (entry, point) pairs
+PASS A K1 log lin                                     max |f-p|/rad 0.608 over 80 (entry, point) pairs
+PASS A K1 sqrt p                                      max |f-p|/rad 0.603 over 80 (entry, point) pairs
+PASS A K1 sinh full                                   max |f-p|/rad 0.258 over 80 (entry, point) pairs
+PASS A K1 sinh lin                                    max |f-p|/rad 0.299 over 80 (entry, point) pairs
+PASS A K1 composite                                   max |f-p|/rad 0.34 over 80 (entry, point) pairs
+PASS A K1 pow p -1.5                                  max |f-p|/rad 0.492 over 80 (entry, point) pairs
+PASS A K1 pow p 0.5                                   max |f-p|/rad 0.603 over 80 (entry, point) pairs
+PASS A K1 pow p 2.5                                   max |f-p|/rad 0.928 over 80 (entry, point) pairs
+PASS A K1 pow p 0.3333                                max |f-p|/rad 0.593 over 80 (entry, point) pairs
+PASS A K1 pow p -3                                    max |f-p|/rad 0.423 over 80 (entry, point) pairs
+PASS A K1 pow lin -1.5                                max |f-p|/rad 0.42 over 80 (entry, point) pairs
+PASS A K1 bounds full                                 80 (entry, point) pairs
+PASS A K1 bounds lin                                  80 (entry, point) pairs
+PASS A K1 bounds tiny                                 80 (entry, point) pairs
+PASS A K1 bounds sparse                               80 (entry, point) pairs
+PASS A K1 bounds pos                                  80 (entry, point) pairs
+PASS A K1 einsum pab,pbc->pac (full, dense path)      max |f-p|/rad 0.973 over 160 (entry, point) pairs
+PASS A K1 einsum pab,pbc->pac (full, term-list path, term list used) max |f-p|/rad 0.973 over 160 (entry, point) pairs
+PASS A K1 einsum pab,pbc->pac (sparse, default)       max |f-p|/rad 1 over 160 (entry, point) pairs
+PASS A K1 einsum pab,pbc->pac (sparse, dense path)    max |f-p|/rad 1 over 160 (entry, point) pairs
+PASS A K1 einsum prs,psmn->prmn (rhat shape, default) max |f-p|/rad 1 over 160 (entry, point) pairs
+PASS A K1 einsum prs,psmn->prmn (rhat shape, term-list, term list used) max |f-p|/rad 0.785 over 160 (entry, point) pairs
+PASS A K1 einsum pabcd,pAa->pAbcd (frame rotation, term-list, term list used) max |f-p|/rad 1 over 160 (entry, point) pairs
+PASS A K1 einsum pabcd,pAa->pAbcd (frame rotation, dense) max |f-p|/rad 1 over 160 (entry, point) pairs
+PASS A K1 einsum pab,pbc->pac (constant operand)      max |f-p|/rad 1 over 160 (entry, point) pairs
+PASS A K1 einsum pab->pba (transpose)                 max |f-p|/rad 1 over 160 (entry, point) pairs
+PASS A K1 einsum pab->pa (one-operand sum)            max |f-p|/rad 1 over 90 (entry, point) pairs
+PASS A K1 einsum pmsn->psmn (rhat transpose)          max |f-p|/rad 1 over 160 (entry, point) pairs
+PASS A K1 einsum pa,pab,pb->p (three operands)        max |f-p|/rad 0.386 over 30 (entry, point) pairs
+PASS A K1 einsum ra,ab->rb (no batch letter, term list used) max |f-p|/rad 0.532 over 90 (entry, point) pairs
+PASS A K1 segsum                                      max |f-p|/rad 0.972 over 60 (entry, point) pairs
+PASS A K1 jet a * b                                   max |f-p|/rad 0.998 over 160 (entry, point) pairs
+PASS A K1 jet a * coef                                max |f-p|/rad 1 over 160 (entry, point) pairs
+PASS A K1 jet exp                                     max |f-p|/rad 0.829 over 160 (entry, point) pairs
+PASS A K1 jet recip                                   max |f-p|/rad 0.673 over 160 (entry, point) pairs
+PASS A K1 jet log                                     max |f-p|/rad 0.756 over 160 (entry, point) pairs
+PASS A K1 jet pow -0.5                                max |f-p|/rad 0.602 over 160 (entry, point) pairs
+PASS A K1 compose_chart separable (separable path True) max |f-p|/rad 1 over 160 (entry, point) pairs
+PASS A K1 compose_chart general (separable path False) max |f-p|/rad 1 over 160 (entry, point) pairs
+  A K=1: 0.6s CPU
+PASS A K2 a + b                                       max |f-p|/rad 1 over 80 (entry, point) pairs
+PASS A K2 a - b                                       max |f-p|/rad 1 over 80 (entry, point) pairs
+PASS A K2 -a                                          max |f-p|/rad 1 over 80 (entry, point) pairs
+PASS A K2 a + x                                       max |f-p|/rad 1 over 80 (entry, point) pairs
+PASS A K2 x - a                                       max |f-p|/rad 1 over 80 (entry, point) pairs
+PASS A K2 a + Ball                                    max |f-p|/rad 1 over 80 (entry, point) pairs
+PASS A K2 a * x                                       max |f-p|/rad 1 over 80 (entry, point) pairs
+PASS A K2 a * Ball                                    max |f-p|/rad 0.852 over 80 (entry, point) pairs
+PASS A K2 a * const                                   max |f-p|/rad 0.852 over 80 (entry, point) pairs
+PASS A K2 a * b full                                  max |f-p|/rad 0.454 over 80 (entry, point) pairs
+FAIL A K2 a * b lin                                   max |f-p|/rad 2.94e+284 over 80 (entry, point) pairs, 80 VIOLATIONS
+PASS A K2 a * b tiny                                  max |f-p|/rad 6.78e-20 over 80 (entry, point) pairs
+PASS A K2 a * b sparse                                max |f-p|/rad 0.387 over 80 (entry, point) pairs
+PASS A K2 a * b full*sparse                           max |f-p|/rad 0.757 over 80 (entry, point) pairs
+PASS A K2 a(4,1) * b(1,3)                             max |f-p|/rad 0.863 over 120 (entry, point) pairs
+PASS A K2 a(4,1) + b(1,3)                             max |f-p|/rad 1 over 120 (entry, point) pairs
+PASS A K2 a(4,1) * x(1,3)                             max |f-p|/rad 0.925 over 120 (entry, point) pairs
+PASS A K2 a / x                                       max |f-p|/rad 1 over 80 (entry, point) pairs
+PASS A K2 a / Ball                                    max |f-p|/rad 0.852 over 80 (entry, point) pairs
+PASS A K2 a / p                                       max |f-p|/rad 0.203 over 80 (entry, point) pairs
+PASS A K2 2 / p                                       max |f-p|/rad 0.698 over 80 (entry, point) pairs
+PASS A K2 a ** 3                                      max |f-p|/rad 0.76 over 80 (entry, point) pairs
+PASS A K2 recip p                                     max |f-p|/rad 0.698 over 80 (entry, point) pairs
+PASS A K2 recip -q                                    max |f-p|/rad 0.521 over 80 (entry, point) pairs
+PASS A K2 recip lin                                   max |f-p|/rad 0.682 over 80 (entry, point) pairs
+PASS A K2 exp full                                    max |f-p|/rad 0.152 over 80 (entry, point) pairs
+PASS A K2 exp lin                                     max |f-p|/rad 0.719 over 80 (entry, point) pairs
+PASS A K2 exp tiny                                    max |f-p|/rad 0 over 80 (entry, point) pairs
+PASS A K2 log p                                       max |f-p|/rad 0.796 over 80 (entry, point) pairs
+PASS A K2 log lin                                     max |f-p|/rad 0.75 over 80 (entry, point) pairs
+PASS A K2 sqrt p                                      max |f-p|/rad 0.846 over 80 (entry, point) pairs
+PASS A K2 sinh full                                   max |f-p|/rad 0.127 over 80 (entry, point) pairs
+PASS A K2 sinh lin                                    max |f-p|/rad 0.818 over 80 (entry, point) pairs
+PASS A K2 composite                                   max |f-p|/rad 0.222 over 80 (entry, point) pairs
+PASS A K2 pow p -1.5                                  max |f-p|/rad 0.651 over 80 (entry, point) pairs
+PASS A K2 pow p 0.5                                   max |f-p|/rad 0.846 over 80 (entry, point) pairs
+PASS A K2 pow p 2.5                                   max |f-p|/rad 0.998 over 80 (entry, point) pairs
+PASS A K2 pow p 0.3333                                max |f-p|/rad 0.829 over 80 (entry, point) pairs
+PASS A K2 pow p -3                                    max |f-p|/rad 0.519 over 80 (entry, point) pairs
+PASS A K2 pow lin -1.5                                max |f-p|/rad 0.65 over 80 (entry, point) pairs
+PASS A K2 bounds full                                 80 (entry, point) pairs
+PASS A K2 bounds lin                                  80 (entry, point) pairs
+PASS A K2 bounds tiny                                 80 (entry, point) pairs
+PASS A K2 bounds sparse                               80 (entry, point) pairs
+PASS A K2 bounds pos                                  80 (entry, point) pairs
+PASS A K2 einsum pab,pbc->pac (full, dense path)      max |f-p|/rad 0.483 over 160 (entry, point) pairs
+PASS A K2 einsum pab,pbc->pac (full, term-list path, term list used) max |f-p|/rad 0.483 over 160 (entry, point) pairs
+PASS A K2 einsum pab,pbc->pac (sparse, default, term list used) max |f-p|/rad 0.474 over 160 (entry, point) pairs
+PASS A K2 einsum pab,pbc->pac (sparse, dense path)    max |f-p|/rad 0.474 over 160 (entry, point) pairs
+PASS A K2 einsum prs,psmn->prmn (rhat shape, default) max |f-p|/rad 0.803 over 160 (entry, point) pairs
+PASS A K2 einsum prs,psmn->prmn (rhat shape, term-list, term list used) max |f-p|/rad 0.546 over 160 (entry, point) pairs
+PASS A K2 einsum pabcd,pAa->pAbcd (frame rotation, term-list, term list used) max |f-p|/rad 0.268 over 160 (entry, point) pairs
+PASS A K2 einsum pabcd,pAa->pAbcd (frame rotation, dense) max |f-p|/rad 0.61 over 160 (entry, point) pairs
+PASS A K2 einsum pab,pbc->pac (constant operand)      max |f-p|/rad 0.741 over 160 (entry, point) pairs
+PASS A K2 einsum pab->pba (transpose)                 max |f-p|/rad 1 over 160 (entry, point) pairs
+PASS A K2 einsum pab->pa (one-operand sum)            max |f-p|/rad 1 over 90 (entry, point) pairs
+PASS A K2 einsum pmsn->psmn (rhat transpose)          max |f-p|/rad 1 over 160 (entry, point) pairs
+PASS A K2 einsum pa,pab,pb->p (three operands)        max |f-p|/rad 0.0445 over 30 (entry, point) pairs
+PASS A K2 einsum ra,ab->rb (no batch letter, term list used) max |f-p|/rad 0.362 over 90 (entry, point) pairs
+PASS A K2 segsum                                      max |f-p|/rad 1 over 60 (entry, point) pairs
+PASS A K2 jet a * b                                   max |f-p|/rad 0.43 over 160 (entry, point) pairs
+PASS A K2 jet a * coef                                max |f-p|/rad 0.756 over 160 (entry, point) pairs
+PASS A K2 jet exp                                     max |f-p|/rad 0.12 over 160 (entry, point) pairs
+PASS A K2 jet recip                                   max |f-p|/rad 0.224 over 160 (entry, point) pairs
+PASS A K2 jet log                                     max |f-p|/rad 0.227 over 160 (entry, point) pairs
+PASS A K2 jet pow -0.5                                max |f-p|/rad 0.174 over 160 (entry, point) pairs
+PASS A K2 compose_chart separable (separable path True) max |f-p|/rad 1 over 160 (entry, point) pairs
+PASS A K2 compose_chart general (separable path False) max |f-p|/rad 1 over 160 (entry, point) pairs
+  A K=2: 0.7s CPU
+PASS A K3 a + b                                       max |f-p|/rad 1 over 80 (entry, point) pairs
+PASS A K3 a - b                                       max |f-p|/rad 1 over 80 (entry, point) pairs
+PASS A K3 -a                                          max |f-p|/rad 1 over 80 (entry, point) pairs
+PASS A K3 a + x                                       max |f-p|/rad 1 over 80 (entry, point) pairs
+PASS A K3 x - a                                       max |f-p|/rad 1 over 80 (entry, point) pairs
+PASS A K3 a + Ball                                    max |f-p|/rad 1 over 80 (entry, point) pairs
+PASS A K3 a * x                                       max |f-p|/rad 1 over 80 (entry, point) pairs
+PASS A K3 a * Ball                                    max |f-p|/rad 0.785 over 80 (entry, point) pairs
+PASS A K3 a * const                                   max |f-p|/rad 0.737 over 80 (entry, point) pairs
+PASS A K3 a * b full                                  max |f-p|/rad 0.272 over 80 (entry, point) pairs
+FAIL A K3 a * b lin                                   max |f-p|/rad 8.68e+283 over 80 (entry, point) pairs, 80 VIOLATIONS
+PASS A K3 a * b tiny                                  max |f-p|/rad 2.27e-20 over 80 (entry, point) pairs
+PASS A K3 a * b sparse                                max |f-p|/rad 0.247 over 80 (entry, point) pairs
+PASS A K3 a * b full*sparse                           max |f-p|/rad 0.137 over 80 (entry, point) pairs
+PASS A K3 a(4,1) * b(1,3)                             max |f-p|/rad 0.316 over 120 (entry, point) pairs
+PASS A K3 a(4,1) + b(1,3)                             max |f-p|/rad 1 over 120 (entry, point) pairs
+PASS A K3 a(4,1) * x(1,3)                             max |f-p|/rad 1 over 120 (entry, point) pairs
+PASS A K3 a / x                                       max |f-p|/rad 1 over 80 (entry, point) pairs
+PASS A K3 a / Ball                                    max |f-p|/rad 0.897 over 80 (entry, point) pairs
+PASS A K3 a / p                                       max |f-p|/rad 0.149 over 80 (entry, point) pairs
+PASS A K3 2 / p                                       max |f-p|/rad 0.12 over 80 (entry, point) pairs
+PASS A K3 a ** 3                                      max |f-p|/rad 0.245 over 80 (entry, point) pairs
+PASS A K3 recip p                                     max |f-p|/rad 0.12 over 80 (entry, point) pairs
+PASS A K3 recip -q                                    max |f-p|/rad 0.471 over 80 (entry, point) pairs
+PASS A K3 recip lin                                   max |f-p|/rad 0.272 over 80 (entry, point) pairs
+PASS A K3 exp full                                    max |f-p|/rad 0.0364 over 80 (entry, point) pairs
+PASS A K3 exp lin                                     max |f-p|/rad 0.721 over 80 (entry, point) pairs
+PASS A K3 exp tiny                                    max |f-p|/rad 0 over 80 (entry, point) pairs
+PASS A K3 log p                                       max |f-p|/rad 0.15 over 80 (entry, point) pairs
+PASS A K3 log lin                                     max |f-p|/rad 0.352 over 80 (entry, point) pairs
+PASS A K3 sqrt p                                      max |f-p|/rad 0.165 over 80 (entry, point) pairs
+PASS A K3 sinh full                                   max |f-p|/rad 0.036 over 80 (entry, point) pairs
+PASS A K3 sinh lin                                    max |f-p|/rad 0.386 over 80 (entry, point) pairs
+PASS A K3 composite                                   max |f-p|/rad 0.11 over 80 (entry, point) pairs
+PASS A K3 pow p -1.5                                  max |f-p|/rad 0.105 over 80 (entry, point) pairs
+PASS A K3 pow p 0.5                                   max |f-p|/rad 0.165 over 80 (entry, point) pairs
+PASS A K3 pow p 2.5                                   max |f-p|/rad 0.17 over 80 (entry, point) pairs
+PASS A K3 pow p 0.3333                                max |f-p|/rad 0.159 over 80 (entry, point) pairs
+PASS A K3 pow p -3                                    max |f-p|/rad 0.0616 over 80 (entry, point) pairs
+PASS A K3 pow lin -1.5                                max |f-p|/rad 0.239 over 80 (entry, point) pairs
+PASS A K3 bounds full                                 80 (entry, point) pairs
+PASS A K3 bounds lin                                  80 (entry, point) pairs
+PASS A K3 bounds tiny                                 80 (entry, point) pairs
+PASS A K3 bounds sparse                               80 (entry, point) pairs
+PASS A K3 bounds pos                                  80 (entry, point) pairs
+PASS A K3 einsum pab,pbc->pac (full, dense path)      max |f-p|/rad 0.15 over 160 (entry, point) pairs
+PASS A K3 einsum pab,pbc->pac (full, term-list path, term list used) max |f-p|/rad 0.105 over 160 (entry, point) pairs
+PASS A K3 einsum pab,pbc->pac (sparse, default, term list used) max |f-p|/rad 0.181 over 160 (entry, point) pairs
+PASS A K3 einsum pab,pbc->pac (sparse, dense path)    max |f-p|/rad 0.39 over 160 (entry, point) pairs
+PASS A K3 einsum prs,psmn->prmn (rhat shape, default) max |f-p|/rad 0.338 over 160 (entry, point) pairs
+PASS A K3 einsum prs,psmn->prmn (rhat shape, term-list, term list used) max |f-p|/rad 0.224 over 160 (entry, point) pairs
+PASS A K3 einsum pabcd,pAa->pAbcd (frame rotation, term-list, term list used) max |f-p|/rad 0.247 over 160 (entry, point) pairs
+PASS A K3 einsum pabcd,pAa->pAbcd (frame rotation, dense) max |f-p|/rad 0.409 over 160 (entry, point) pairs
+PASS A K3 einsum pab,pbc->pac (constant operand)      max |f-p|/rad 1 over 160 (entry, point) pairs
+PASS A K3 einsum pab->pba (transpose)                 max |f-p|/rad 1 over 160 (entry, point) pairs
+PASS A K3 einsum pab->pa (one-operand sum)            max |f-p|/rad 1 over 90 (entry, point) pairs
+PASS A K3 einsum pmsn->psmn (rhat transpose)          max |f-p|/rad 1 over 160 (entry, point) pairs
+PASS A K3 einsum pa,pab,pb->p (three operands)        max |f-p|/rad 0.0223 over 30 (entry, point) pairs
+PASS A K3 einsum ra,ab->rb (no batch letter, term list used) max |f-p|/rad 0.208 over 90 (entry, point) pairs
+PASS A K3 segsum                                      max |f-p|/rad 1 over 60 (entry, point) pairs
+PASS A K3 jet a * b                                   max |f-p|/rad 0.295 over 160 (entry, point) pairs
+PASS A K3 jet a * coef                                max |f-p|/rad 0.313 over 160 (entry, point) pairs
+PASS A K3 jet exp                                     max |f-p|/rad 0.0661 over 160 (entry, point) pairs
+PASS A K3 jet recip                                   max |f-p|/rad 0.11 over 160 (entry, point) pairs
+PASS A K3 jet log                                     max |f-p|/rad 0.156 over 160 (entry, point) pairs
+PASS A K3 jet pow -0.5                                max |f-p|/rad 0.103 over 160 (entry, point) pairs
+PASS A K3 compose_chart separable (separable path True) max |f-p|/rad 1 over 160 (entry, point) pairs
+PASS A K3 compose_chart general (separable path False) max |f-p|/rad 0.905 over 160 (entry, point) pairs
+  A K=3: 1.1s CPU
+PASS A K4 a + b                                       max |f-p|/rad 1 over 80 (entry, point) pairs
+PASS A K4 a - b                                       max |f-p|/rad 1 over 80 (entry, point) pairs
+PASS A K4 -a                                          max |f-p|/rad 1 over 80 (entry, point) pairs
+PASS A K4 a + x                                       max |f-p|/rad 1 over 80 (entry, point) pairs
+PASS A K4 x - a                                       max |f-p|/rad 1 over 80 (entry, point) pairs
+PASS A K4 a + Ball                                    max |f-p|/rad 1 over 80 (entry, point) pairs
+PASS A K4 a * x                                       max |f-p|/rad 1 over 80 (entry, point) pairs
+PASS A K4 a * Ball                                    max |f-p|/rad 0.742 over 80 (entry, point) pairs
+PASS A K4 a * const                                   max |f-p|/rad 0.65 over 80 (entry, point) pairs
+PASS A K4 a * b full                                  max |f-p|/rad 0.241 over 80 (entry, point) pairs
+FAIL A K4 a * b lin                                   max |f-p|/rad 1.95e+284 over 80 (entry, point) pairs, 80 VIOLATIONS
+PASS A K4 a * b tiny                                  max |f-p|/rad 2.84e-20 over 80 (entry, point) pairs
+PASS A K4 a * b sparse                                max |f-p|/rad 0.229 over 80 (entry, point) pairs
+PASS A K4 a * b full*sparse                           max |f-p|/rad 0.206 over 80 (entry, point) pairs
+PASS A K4 a(4,1) * b(1,3)                             max |f-p|/rad 0.167 over 120 (entry, point) pairs
+PASS A K4 a(4,1) + b(1,3)                             max |f-p|/rad 1 over 120 (entry, point) pairs
+PASS A K4 a(4,1) * x(1,3)                             max |f-p|/rad 1 over 120 (entry, point) pairs
+PASS A K4 a / x                                       max |f-p|/rad 1 over 80 (entry, point) pairs
+PASS A K4 a / Ball                                    max |f-p|/rad 0.625 over 80 (entry, point) pairs
+PASS A K4 a / p                                       max |f-p|/rad 0.108 over 80 (entry, point) pairs
+PASS A K4 2 / p                                       max |f-p|/rad 0.138 over 80 (entry, point) pairs
+PASS A K4 a ** 3                                      max |f-p|/rad 0.174 over 80 (entry, point) pairs
+PASS A K4 recip p                                     max |f-p|/rad 0.138 over 80 (entry, point) pairs
+PASS A K4 recip -q                                    max |f-p|/rad 0.14 over 80 (entry, point) pairs
+PASS A K4 recip lin                                   max |f-p|/rad 0.418 over 80 (entry, point) pairs
+PASS A K4 exp full                                    max |f-p|/rad 0.0104 over 80 (entry, point) pairs
+PASS A K4 exp lin                                     max |f-p|/rad 0.655 over 80 (entry, point) pairs
+PASS A K4 exp tiny                                    max |f-p|/rad 0 over 80 (entry, point) pairs
+PASS A K4 log p                                       max |f-p|/rad 0.167 over 80 (entry, point) pairs
+PASS A K4 log lin                                     max |f-p|/rad 0.482 over 80 (entry, point) pairs
+PASS A K4 sqrt p                                      max |f-p|/rad 0.203 over 80 (entry, point) pairs
+PASS A K4 sinh full                                   max |f-p|/rad 0.00888 over 80 (entry, point) pairs
+PASS A K4 sinh lin                                    max |f-p|/rad 0.571 over 80 (entry, point) pairs
+PASS A K4 composite                                   max |f-p|/rad 0.0588 over 80 (entry, point) pairs
+PASS A K4 pow p -1.5                                  max |f-p|/rad 0.128 over 80 (entry, point) pairs
+PASS A K4 pow p 0.5                                   max |f-p|/rad 0.203 over 80 (entry, point) pairs
+PASS A K4 pow p 2.5                                   max |f-p|/rad 0.177 over 80 (entry, point) pairs
+PASS A K4 pow p 0.3333                                max |f-p|/rad 0.187 over 80 (entry, point) pairs
+PASS A K4 pow p -3                                    max |f-p|/rad 0.102 over 80 (entry, point) pairs
+PASS A K4 pow lin -1.5                                max |f-p|/rad 0.389 over 80 (entry, point) pairs
+PASS A K4 bounds full                                 80 (entry, point) pairs
+PASS A K4 bounds lin                                  80 (entry, point) pairs
+PASS A K4 bounds tiny                                 80 (entry, point) pairs
+PASS A K4 bounds sparse                               80 (entry, point) pairs
+PASS A K4 bounds pos                                  80 (entry, point) pairs
+PASS A K4 einsum pab,pbc->pac (full, dense path)      max |f-p|/rad 0.1 over 160 (entry, point) pairs
+PASS A K4 einsum pab,pbc->pac (full, term-list path, term list used) max |f-p|/rad 0.106 over 160 (entry, point) pairs
+PASS A K4 einsum pab,pbc->pac (sparse, default)       max |f-p|/rad 0.0884 over 160 (entry, point) pairs
+PASS A K4 einsum pab,pbc->pac (sparse, dense path)    max |f-p|/rad 0.0854 over 160 (entry, point) pairs
+PASS A K4 einsum prs,psmn->prmn (rhat shape, default) max |f-p|/rad 0.16 over 160 (entry, point) pairs
+PASS A K4 einsum prs,psmn->prmn (rhat shape, term-list, term list used) max |f-p|/rad 0.16 over 160 (entry, point) pairs
+PASS A K4 einsum pabcd,pAa->pAbcd (frame rotation, term-list, term list used) max |f-p|/rad 0.281 over 160 (entry, point) pairs
+PASS A K4 einsum pabcd,pAa->pAbcd (frame rotation, dense) max |f-p|/rad 0.149 over 160 (entry, point) pairs
+PASS A K4 einsum pab,pbc->pac (constant operand)      max |f-p|/rad 0.601 over 160 (entry, point) pairs
+PASS A K4 einsum pab->pba (transpose)                 max |f-p|/rad 1 over 160 (entry, point) pairs
+PASS A K4 einsum pab->pa (one-operand sum)            max |f-p|/rad 1 over 90 (entry, point) pairs
+PASS A K4 einsum pmsn->psmn (rhat transpose)          max |f-p|/rad 1 over 160 (entry, point) pairs
+PASS A K4 einsum pa,pab,pb->p (three operands)        max |f-p|/rad 0.0216 over 30 (entry, point) pairs
+PASS A K4 einsum ra,ab->rb (no batch letter, term list used) max |f-p|/rad 0.0834 over 90 (entry, point) pairs
+PASS A K4 segsum                                      max |f-p|/rad 1 over 60 (entry, point) pairs
+PASS A K4 jet a * b                                   max |f-p|/rad 0.15 over 160 (entry, point) pairs
+PASS A K4 jet a * coef                                max |f-p|/rad 0.146 over 160 (entry, point) pairs
+PASS A K4 jet exp                                     max |f-p|/rad 0.00115 over 160 (entry, point) pairs
+PASS A K4 jet recip                                   max |f-p|/rad 0.139 over 160 (entry, point) pairs
+PASS A K4 jet log                                     max |f-p|/rad 0.0852 over 160 (entry, point) pairs
+PASS A K4 jet pow -0.5                                max |f-p|/rad 0.122 over 160 (entry, point) pairs
+PASS A K4 compose_chart separable (separable path True) max |f-p|/rad 1 over 160 (entry, point) pairs
+PASS A K4 compose_chart general (separable path False) max |f-p|/rad 1 over 160 (entry, point) pairs
+  A K=4: 1.7s CPU
+PASS B K3 6 cells jets at 27 points                   violations 0, max use of bound 0.996
+PASS B K3 6 cells Rf at 27 points                     violations 0, max use of bound 0.149
+PASS B K3 6 cells |R^| cell vs points                 non-intersecting 0
+PASS C K3 6 cells float |R^| contained                6000 points, outside 0, min margin (nf-lo)/up 0.000384, (up-nf)/up 0.000393; 3.2s CPU
+t_fast mutant mul_round: 276 checks, 4 failed; 7s CPU, 30s wall

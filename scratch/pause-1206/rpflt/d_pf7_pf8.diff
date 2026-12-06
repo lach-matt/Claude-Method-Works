@@ -1,0 +1,11 @@
+--- levelM_pf7.py	2026-12-06 09:52:06.602986141 +0000
++++ levelM_pf8.py	2026-12-06 09:55:00.353464002 +0000
+@@ -2414,7 +2414,7 @@
+                         if PF_K3T is not None:                                                         # PREFLIGHT (a): L(theta, s_b) x factor
+                             _Lk = PF_K3T['%g|%g' % (th, sb)]
+                             PF_REC.setdefault('k3floor', {})['%g|%g' % (th, sb)] = dict(k3n=float(k3n.max()), L=_Lk, floor=PF_K3FAC * _Lk)
+-                            k3m_ = max(k3m_, PF_K3FAC * _Lk)
++                            k3m_ = (PF_K3FAC * _Lk) if os.environ.get('PF_K3SET') == '1' else max(k3m_, PF_K3FAC * _Lk)   # patch 8
+                         s0 = (1 / (2 * S_K3S * k3m_)) if os.environ.get('G0W_SBF', '0') == '1' else min(sb, 1 / (2 * S_K3S * k3m_))
+                         PRE.append(dict(sb=sb, gk=gk, th=th, XA=XA, conv_r=conv_r, s0=s0, lrs=lrs, les=les, k3=k3m_, nu=mu ** th, **RFP))
+             for (t1, t2) in PAIRS:

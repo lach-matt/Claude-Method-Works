@@ -1,0 +1,42 @@
+PASS geometry: exact incidence (every sampled face point lies in a cell of its slab)  {'points': 3631, 'missed': 0, 'negative_control_missed': 15}
+PASS geometry negative control: kap' sign flipped misses face points  {'points': 3631, 'missed': 0, 'negative_control_missed': 15}
+PASS interval arithmetic outward on point intervals
+PASS slab widths sum exactly to u* + 10 and round up  8.9
+PASS S_F closed form u*=-2 n=8: upper bound  slack o 2.420e-01 i 7.907e-02 refinements (48, 54)
+PASS S_F closed form u*=-2 n=32: upper bound  slack o 5.746e-02 i 2.793e-02 refinements (194, 203)
+PASS S_F closed form u*=-2 n=128: upper bound  slack o 1.428e-02 i 6.132e-03 refinements (771, 814)
+PASS S_F closed form u*=-2 n=512: upper bound  slack o 3.587e-03 i 1.578e-03 refinements (3086, 3237)
+PASS S_F closed form u*=-2: slack falls with n  o 2.42e-01 -> 3.59e-03, i 7.91e-02 -> 1.58e-03
+PASS negative control wrong_kappa_sign rejected (bound below the exact value)  relative -3.379e-03
+PASS negative control wrong_phi_sign rejected (bound below the exact value)  relative -9.913e-01
+PASS negative control incidence_shift rejected (bound below the exact value)  relative -2.103e-01
+PASS S_F closed form u*=-11/10 n=8: upper bound  slack o 2.712e-01 i 8.092e-02 refinements (48, 54)
+PASS S_F closed form u*=-11/10 n=32: upper bound  slack o 6.399e-02 i 2.970e-02 refinements (193, 203)
+PASS S_F closed form u*=-11/10 n=128: upper bound  slack o 1.582e-02 i 6.407e-03 refinements (772, 809)
+PASS S_F closed form u*=-11/10 n=512: upper bound  slack o 3.960e-03 i 1.594e-03 refinements (3114, 3232)
+PASS S_F closed form u*=-11/10: slack falls with n  o 2.71e-01 -> 3.96e-03, i 8.09e-02 -> 1.59e-03
+PASS negative control wrong_kappa_sign rejected (bound below the exact value)  relative -3.063e-03
+PASS negative control wrong_phi_sign rejected (bound below the exact value)  relative -9.942e-01
+PASS negative control incidence_shift rejected (bound below the exact value)  relative -2.286e-01
+PASS S_M constant brackets: upper bound  slack 7.048e-03
+PASS S_M options: o-circle wins the tie  256 of 256 slabs
+PASS S_M options: least upper bound chosen (u = 1, form 2)  [(1.0, 2)]
+PASS S-norm closed form u*=-2 e^-phi n=16 depth 0: upper bound  slack o 1.702e-01 i 1.164e-01
+PASS S-norm closed form u*=-2 e^-phi n=64 depth 1: upper bound  slack o 5.439e-02 i 5.024e-02
+PASS S-norm closed form u*=-2 e^-phi n=256 depth 3: upper bound  slack o 1.564e-02 i 1.343e-02
+PASS S-norm u*=-2 e^-phi: slack falls with n and the line depth  o 1.70e-01 -> 1.56e-02, i 1.16e-01 -> 1.34e-02
+PASS S-norm closed form u*=-2 weight 1 n=16 depth 0: upper bound  slack o 1.680e-03 i 9.033e-03
+PASS S-norm closed form u*=-2 weight 1 n=64 depth 1: upper bound  slack o 1.365e-03 i 5.290e-03
+PASS S-norm closed form u*=-2 weight 1 n=1024 depth 3: upper bound  slack o 3.963e-04 i 4.544e-04
+PASS S-norm u*=-2 weight 1: slack falls with n and the line depth  o 1.68e-03 -> 3.96e-04, i 9.03e-03 -> 4.54e-04
+PASS negative control S-norm line heights halved rejected (bound below the exact value)  relative -2.532e-01
+PASS S-norm closed form u*=-11/10 e^-phi n=16 depth 0: upper bound  slack o 1.846e-01 i 1.254e-01
+PASS S-norm closed form u*=-11/10 e^-phi n=64 depth 1: upper bound  slack o 5.771e-02 i 5.456e-02
+PASS S-norm closed form u*=-11/10 e^-phi n=256 depth 3: upper bound  slack o 1.643e-02 i 1.450e-02
+PASS S-norm u*=-11/10 e^-phi: slack falls with n and the line depth  o 1.85e-01 -> 1.64e-02, i 1.25e-01 -> 1.45e-02
+PASS S-norm closed form u*=-11/10 weight 1 n=16 depth 0: upper bound  slack o 1.601e-03 i 1.005e-02
+PASS S-norm closed form u*=-11/10 weight 1 n=64 depth 1: upper bound  slack o 1.250e-03 i 5.677e-03
+PASS S-norm closed form u*=-11/10 weight 1 n=1024 depth 3: upper bound  slack o 3.839e-04 i 4.566e-04
+PASS S-norm u*=-11/10 weight 1: slack falls with n and the line depth  o 1.60e-03 -> 3.84e-04, i 1.00e-02 -> 4.57e-04
+PASS negative control S-norm line heights halved rejected (bound below the exact value)  relative -2.525e-01
+selftest passed in 167.5 s

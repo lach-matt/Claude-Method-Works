@@ -1,0 +1,5 @@
+python3 h_selftest.py rc 1 cpu_s 0.4 (user 0.4 sys 0.0) maxrss_MB 18 wall_s 2
+python3 validate.py rc 0 cpu_s 0.6 (user 0.6 sys 0.0) maxrss_MB 18 wall_s 2
+python3 validate_t5.py rc 1 cpu_s 0.2 (user 0.1 sys 0.0) maxrss_MB 17 wall_s 1
+python3 cost.py cases/1DA_cr1.json rc 0 cpu_s 1.7 (user 1.7 sys 0.0) maxrss_MB 25 wall_s 8
+python3 cost.py cases/2Ds_cr1.json rc 0 cpu_s 2.0 (user 2.0 sys 0.0) maxrss_MB 25 wall_s 10

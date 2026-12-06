@@ -1,0 +1,22 @@
+# segment 0 relabelled from the parameter digest a26fc2a7efe595c9f1a0f0c83de9307d51dff920d2616a35e4261aa88779b993
+# to e725aa99f65f83b33d2b6c4a37959f6fbbbc1eb420905c6a7e4b46acfb963d13 (2026-12-06T03:11:52Z); only the case digest in each header changes (accepted_00.md)
+## before
+7b4f8c14c2711d5d58385531a275ad80c196dff3304594009c73086fa72a9feb  handoff_00.bin
+f6d8c4df08c85254749207f794466dde9123824ff0c1fd2e2fb13f9f2aa7d06c  elem_00.bin
+6991a932f2ef3fcc8d727dfa7d0fc4a566232d2e362e8451e47d7b3541ec5e39  seg_00/cell_0000_0000.bin (embedded)
+b0150cac89c1096cab4f0af61322bf768ab25140391fbb6897462a233651d5e0  seg_00/cell_0000_0001.bin (embedded)
+handoff handoff_00.bin: a26fc2a7efe595c9 -> e725aa99f65f83b3; sha256 7b4f8c14c2711d5d -> ae0df112c9f5f7b7; 35699784 bytes
+elem elem_00.bin: a26fc2a7efe595c9 -> e725aa99f65f83b3; sha256 f6d8c4df08c85254 -> 34cf8d16443ad2cd; 1124559907 bytes
+cell cell_0000_0000.bin: a26fc2a7efe595c9 -> e725aa99f65f83b3; sha256 25732a07f6547520 -> 0a05ab2dad5b81db; 20226809 bytes
+cell cell_0000_0001.bin: a26fc2a7efe595c9 -> e725aa99f65f83b3; sha256 fd1aea0a2597ec83 -> f322e2f4d974524a; 9655801 bytes
+## after
+ae0df112c9f5f7b7e344ac0eb8e3e3d03a183dc8054bc0c6f9f6cf1673ae4582  handoff_00.bin
+34cf8d16443ad2cdb1e4b69eb6656527923f714f793599a69c88042a9489984f  elem_00.bin
+02946896d8a4fc108ec991d96424a8736ef12eecb0ac3086f99b6103027bf097  seg_00/cell_0000_0000.bin (embedded)
+4657cc2e74176e944123002f700fae92c5d0ea52c368f1394f5f088dbc1ee220  seg_00/cell_0000_0001.bin (embedded)
+## the verification
+cell cell_0000_0000.bin: a26fc2a7efe595c9 -> e725aa99f65f83b3; sha256 25732a07f6547520 -> 0a05ab2dad5b81db; 20226809 bytes
+cell_0000_0000.bin: production relabelled = recomputed under the new digest, byte for byte
+cell cell_0000_0001.bin: a26fc2a7efe595c9 -> e725aa99f65f83b3; sha256 fd1aea0a2597ec83 -> f322e2f4d974524a; 9655801 bytes
+cell_0000_0001.bin: production relabelled = recomputed under the new digest, byte for byte
+VDONE

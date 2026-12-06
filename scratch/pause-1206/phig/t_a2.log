@@ -1,0 +1,49 @@
+case 7e3031563bce9558462c30329dfc332f3e24cb2069d0ca8a9807a4ffc3f0884f blocks 20 (digests: per-block sha256, nonzero, S1, S2, S0, z000.. and the case sha agree)
+elem_00: sha256 ok, header digest = parameter digest, 98 records, counts {0: 35, 1: 35, 2: 14, 3: 14}
+elem_01: sha256 ok, header digest = parameter digest, 28 records, counts {0: 7, 1: 7, 2: 7, 3: 7}
+elem_02: sha256 ok, header digest = parameter digest, 42 records, counts {2: 21, 3: 21}
+
+(a1) exact: G_ij(nodes) - Gamma, arb 300 bits
+  element (1,1) R: max |G - Gamma| <= 8.319e-30; bound n_coef/2 10^-p = 1.470e-28 (294 coefficients); ratio 0.057; over the bound: 0
+  element (1,1) m: max |G - Gamma| <= 1.177e-29; bound n_coef/2 10^-p = 1.470e-28 (294 coefficients); ratio 0.080; over the bound: 0
+  element (1,1) n: max |G - Gamma| <= 1.162e-29; bound n_coef/2 10^-p = 1.470e-28 (294 coefficients); ratio 0.079; over the bound: 0
+  element (1,1) W: max |G - Gamma| <= 7.461e-30; bound n_coef/2 10^-p = 1.470e-28 (294 coefficients); ratio 0.051; over the bound: 0
+  element (1,1) s: max |G - Gamma| <= 1.162e-29; bound n_coef/2 10^-p = 1.470e-28 (294 coefficients); ratio 0.079; over the bound: 0
+  element (1,2) R: max |G - Gamma| <= 1.083e-29; bound n_coef/2 10^-p = 1.470e-28 (294 coefficients); ratio 0.074; over the bound: 0
+  element (1,2) m: max |G - Gamma| <= 1.336e-29; bound n_coef/2 10^-p = 1.470e-28 (294 coefficients); ratio 0.091; over the bound: 0
+  element (1,2) n: max |G - Gamma| <= 1.373e-29; bound n_coef/2 10^-p = 1.470e-28 (294 coefficients); ratio 0.093; over the bound: 0
+  element (1,2) W: max |G - Gamma| <= 1.067e-29; bound n_coef/2 10^-p = 1.470e-28 (294 coefficients); ratio 0.073; over the bound: 0
+  element (1,2) s: max |G - Gamma| <= 1.317e-29; bound n_coef/2 10^-p = 1.470e-28 (294 coefficients); ratio 0.090; over the bound: 0
+  element (2,1) R: max |G - Gamma| <= 1.307e-29; bound n_coef/2 10^-p = 1.890e-28 (378 coefficients); ratio 0.069; over the bound: 0
+  element (2,1) m: max |G - Gamma| <= 1.333e-29; bound n_coef/2 10^-p = 1.890e-28 (378 coefficients); ratio 0.071; over the bound: 0
+  element (2,1) n: max |G - Gamma| <= 1.095e-29; bound n_coef/2 10^-p = 1.890e-28 (378 coefficients); ratio 0.058; over the bound: 0
+  element (2,1) W: max |G - Gamma| <= 1.501e-29; bound n_coef/2 10^-p = 1.890e-28 (378 coefficients); ratio 0.079; over the bound: 0
+  element (2,1) s: max |G - Gamma| <= 1.206e-29; bound n_coef/2 10^-p = 1.890e-28 (378 coefficients); ratio 0.064; over the bound: 0
+  element (2,2) R: max |G - Gamma| <= 1.029e-29; bound n_coef/2 10^-p = 1.890e-28 (378 coefficients); ratio 0.054; over the bound: 0
+  element (2,2) m: max |G - Gamma| <= 1.105e-29; bound n_coef/2 10^-p = 1.890e-28 (378 coefficients); ratio 0.058; over the bound: 0
+  element (2,2) n: max |G - Gamma| <= 9.440e-30; bound n_coef/2 10^-p = 1.890e-28 (378 coefficients); ratio 0.050; over the bound: 0
+  element (2,2) W: max |G - Gamma| <= 1.142e-29; bound n_coef/2 10^-p = 1.890e-28 (378 coefficients); ratio 0.060; over the bound: 0
+  element (2,2) s: max |G - Gamma| <= 1.117e-29; bound n_coef/2 10^-p = 1.890e-28 (378 coefficients); ratio 0.059; over the bound: 0
+  a1 worst ratio to the bound: 0.0934 -> PASS
+
+(a2) rigorous enclosures on thin cells around nodes contain rule's values (seed by mpmath, float)
+  element (1,1): 48 nodes (25 on strips), cell_jets 1.05 CPU-s, diag {'ncells': 48, 'strip_cells': 39, 't_poly': 0.24533529999999998, 't_blend': 0.739774776, 't_seed': 0.06117966600000013, 'seed': {'res': 1.2681052064949443e-13, 'width': 1.9443236949489247e-09}}
+  element (1,2): 48 nodes (26 on strips), cell_jets 1.85 CPU-s, diag {'ncells': 48, 'strip_cells': 84, 't_poly': 0.18692652799999987, 't_blend': 1.6121662910000003, 't_seed': 0.05321094500000001, 'seed': {'res': 1.2506474853192364e-13, 'width': 1.308055547412273e-09}}
+  element (2,1): 48 nodes (21 on strips), cell_jets 1.52 CPU-s, diag {'ncells': 48, 'strip_cells': 64, 't_poly': 0.26248289599999985, 't_blend': 1.213004217, 't_seed': 0.04793828900000019, 'seed': {'res': 5.245958260269834e-14, 'width': 5.935357236659807e-09}}
+  element (2,2): 48 nodes (28 on strips), cell_jets 2.18 CPU-s, diag {'ncells': 48, 'strip_cells': 127, 't_poly': 0.2239964650000008, 't_blend': 1.901225371999999, 't_seed': 0.05029014200000148, 'seed': {'res': 5.4747310078160545e-14, 'width': 3.1297251309535227e-09}}
+  192 nodes, 100 on strips; largest enclosure radius per field (incl. the 2^-24 cell variation): {'R': '3.52e-07', 'm': '1.47e-08', 'n': '1.07e-08', 'W': '1.17e-08', 's': '1.32e-08'}
+  failures: 0 (against the full g-hat: 0, against rule's Gamma: 0) []
+
+(a3) spot values of digests.txt
+  Rs(xi0,1/2): rule 10.247560390164916882, mpmath 10.247560390164916882, diff 0.00e+00
+  Rs(first node of cell (0,0)) (xi0, v = 1/2 + hv0 (1 + cos(2 p_v pi/(2 p_v + 1)))): rule 10.262919482318069785, mpmath 10.262919482318069785, diff 0.00e+00
+  Rs(xi0,1/2): prodbg seed enclosure over the thin cell [10.247560527437784 +- 3.50e-07] contains rule's spot: True
+  Rs(first node): prodbg seed enclosure over the thin cell [10.262919623699529 +- 3.50e-07] contains rule's spot: True
+  S1/S2/S0 (10^p G at t = sigma = x = 1, -1, 0) inside prodbg's own-polynomial enclosure on thin cells there:
+   (1,1): RS1:ok RS2:ok RS0:ok mS1:ok mS2:ok mS0:ok nS1:ok nS2:ok nS0:ok WS1:ok WS2:ok WS0:ok sS1:ok sS2:ok sS0:ok
+   (1,2): RS1:ok RS2:ok RS0:ok mS1:ok mS2:ok mS0:ok nS1:ok nS2:ok nS0:ok WS1:ok WS2:ok WS0:ok sS1:ok sS2:ok sS0:ok
+   (2,1): RS1:ok RS2:ok RS0:ok mS1:ok mS2:ok mS0:ok nS1:ok nS2:ok nS0:ok WS1:ok WS2:ok WS0:ok sS1:ok sS2:ok sS0:ok
+   (2,2): RS1:ok RS2:ok RS0:ok mS1:ok mS2:ok mS0:ok nS1:ok nS2:ok nS0:ok WS1:ok WS2:ok WS0:ok sS1:ok sS2:ok sS0:ok
+
+TEST (a): PASS
+[cpujob] exit 0, wall 55.0 s, cpu 10.5 s (user 10.4, sys 0.1), maxrss 64 MB

@@ -1,0 +1,684 @@
+--- /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rphic/code_fix/phic.py	2026-12-06 12:47:42.798188523 +0000
++++ code/phic.py	2026-12-06 15:50:47.550255179 +0000
+@@ -58,12 +58,96 @@
+           ('PP', [(2, 2), (2, 3), (3, 3)], 1, [1, 2, 1])]
+ BMULT = np.array([b[2] for b in BLOCKS], float)
+ BPP, BFF = 9, 2
++ADY = os.environ.get('PHIC_ADY', '1') != '0'          # PHI-F: see stage1's adfs
+ 
+ 
+ def basisN(N):
+     return BJ.basis(N)[0]
+ 
+ 
++def _pick_cells(a, b):
++    """PHI-F item 1: two jets a, b (TMK coefficients, the cell on the last axis) that enclose the same function on every
++    cell; per cell the one whose Taylor-model remainders, summed over the jet's coefficients, are smaller (ties: b).
++    Any per-cell choice of a whole model is an enclosure of the function on that cell.  Returns (jet, took_b (nc,))."""
++    if a is None:
++        nc = b.c.rad.shape[-1]
++        return b, np.ones(nc, bool)
++    assert a.N == b.N and a.c.c.shape == b.c.c.shape
++    nc = a.c.rad.shape[-1]
++    ra = np.asarray(a.c.rad).reshape(-1, nc).sum(axis=0); rb = np.asarray(b.c.rad).reshape(-1, nc).sum(axis=0)
++    tb = ~(ra < rb)
++    c = np.where(tb, b.c.c, a.c.c); r = np.where(tb, b.c.rad, a.c.rad)
++    return BJet(TK.TMK(c, r), a.N), tb
++
++
++def ball_jet(F):
++    """PHI-F item 3: a jet with TMK coefficients -> the jet with Ball coefficients that contain each TMK's range over the
++    cell (TMK.to_ball: c_0 +- the inflated spread); jets with Ball coefficients are returned as they are"""
++    return BJet(F.c.to_ball(), F.N) if isinstance(F.c, TK.TMK) else F
++
++
++def ball_ten(A):
++    return Ten(A.sl, A.k, {I: ball_jet(F) for I, F in A.c.items()}, A.N)
++
++
++def tile_jet(F, nc, reps):
++    """a jet with Ball coefficients over nc cells -> the same jet repeated reps times along the cell axis (reps * nc)"""
++    if reps == 1:
++        return F
++    c = F.c
++    sh = (c.shape[0], nc)
++    m = np.broadcast_to(c.mid, sh); r = np.broadcast_to(c.rad, sh)
++    return BJet(Ball(np.concatenate([m] * reps, axis=-1), np.concatenate([r] * reps, axis=-1)), F.N)
++
++
++def stack_ten(As, nc):
++    """PHI-F (PHIC_STACKQ): tensors of the same slots, mode and order with Ball coefficients over nc cells, one per q ->
++    one tensor over len(As) * nc columns (q-major), its components the union, a component a q lacks being exactly 0"""
++    A0 = As[0]
++    assert all(A.sl == A0.sl and A.k == A0.k and A.N == A0.N for A in As)
++    keys = sorted(set().union(*[set(A.c) for A in As]))
++    out = {}
++    for I in keys:
++        ms, rs = [], []
++        L = None
++        for A in As:
++            F = A.c.get(I)
++            if F is not None:
++                L = F.c.shape[0]
++        for A in As:
++            F = A.c.get(I)
++            if F is None:
++                ms.append(np.zeros((L, nc))); rs.append(np.zeros((L, nc)))
++            else:
++                assert F.c.shape[0] == L
++                ms.append(np.broadcast_to(F.c.mid, (L, nc))); rs.append(np.broadcast_to(F.c.rad, (L, nc)))
++        out[I] = BJet(Ball(np.concatenate(ms, axis=-1), np.concatenate(rs, axis=-1)), A0.N)
++    return Ten(A0.sl, A0.k, out, A0.N)
++
++
++class BallView:
++    """PHI-F item 3: the quantities of a Side that the Lie derivatives along the letters and the frame contraction use
++    (che.Chart.lie / der / tmul / Xpow, Side.frame_comps), each TMK coefficient replaced by the Ball of its range over the
++    cell.  Ball arithmetic on these (che's operations are written for any coefficient type) is the natural interval
++    extension of the same polynomial operations, so at every point of the cell its results contain the exact values.
++    reps > 1 (PHIC_STACKQ): every jet repeated reps times along the cell axis, for tensors stacked by stack_ten."""
++
++    def __init__(self, Sd, reps=1):
++        C = Sd.C
++        nc = Sd.one.c.c.shape[-1] if hasattr(Sd.one.c, 'c') else Sd.one.c.shape[-1]
++        tj = lambda F: tile_jet(ball_jet(F), nc, reps)
++        Cb = object.__new__(CH.Chart)
++        Cb.N = C.N; Cb.side = C.side; Cb.check = False
++        Cb.xp1 = tj(C.xp1)
++        Cb.Xp = [None] + [tj(X) for X in C.Xp[1:]]
++        self.C = Cb
++        self.Y = [Ten(Y.sl, Y.k, {I: tj(F) for I, F in Y.c.items()}, Y.N) for Y in Sd.Y]
++        self.dY = [{key: (tj(F), q) for key, (F, q) in d.items()} for d in Sd.dY]
++        self.frame0 = [{I: tj(F) for I, F in f.items()} for f in Sd.frame0]
++        self.frame = Sd.frame                       # only the modes .k are read
++        self.one = tj(Sd.one)
++
++
+ # ------------------------------------------------------------------ chart fields
+ class Side:
+     """the quantities of one chart side on a batch of cells: che.Chart plus the fields, the eight W_q, the frame"""
+@@ -83,10 +167,24 @@
+         Sf = P + Q
+         Rsq = mul(R, R)
+         one = CH.const_like(R, 1.0, N)
+-        if os.environ.get('PHIC_IRHO') == 'rinv4':   # R-PHI-C experiment (F3): rho^-1 = sqrt72 (R^-1)^4, the reciprocal taken of R
++        # PHI-F item 1: PHIC_IRHO = 'r4' (the adopted copy's form, a TMK reciprocal of R^4), 'rinv4' (R-PHI-C's remedy,
++        # sqrt72 (R^-1)^4, the reciprocal taken of R) or 'min' (the default: per cell, the one of the two models of the
++        # same function rho^-1 whose remainders are smaller; both enclose rho^-1 on the cell, so either is a bound)
++        irho_mode = os.environ.get('PHIC_IRHO', 'min')
++        self.irho_pick = None
++        if irho_mode == 'rinv4':   # R-PHI-C experiment (F3): rho^-1 = sqrt72 (R^-1)^4, the reciprocal taken of R
+             iR = R.recip(); iR2 = mul(iR, iR); irho = smul(mul(iR2, iR2), math.sqrt(72.0))
+-        else:
++        elif irho_mode == 'r4':
+             irho = smul(mul(Rsq, Rsq).recip(), math.sqrt(72.0))
++        elif irho_mode == 'min':
++            iR = R.recip(); iR2 = mul(iR, iR); irho_b = smul(mul(iR2, iR2), math.sqrt(72.0))
++            try:
++                irho_a = smul(mul(Rsq, Rsq).recip(), math.sqrt(72.0))
++            except AssertionError:          # the TMK of R^4 reaches 0 on some cell: the R^-1 form everywhere
++                irho_a = None
++            irho, self.irho_pick = _pick_cells(irho_a, irho_b)
++        else:
++            raise ValueError('PHIC_IRHO: r4, rinv4 or min')
+         O2 = smul(W, 2.0).exp()
+         eS = (-Sf).exp(); e2S = smul(Sf, -2.0).exp()
+         w = mul(xp1, om); b = mul(w, s)
+@@ -236,34 +334,70 @@
+     return {k: list(itertools.product(range(5), repeat=k)) for k in range(kmax + 1)}
+ 
+ 
+-def stage1(Sd, kmax, timing, lin=False):
++def stage1(Sd, kmax, timing, lin=False, deep=None):
+     """frame components (balls) of L^w W_q for every complex word w, |w| <= kmax, and the operator coefficients
+-    a_alpha(v) (balls) for every complex word v, |v| <= kmax"""
++    a_alpha(v) (balls) for every complex word v, |v| <= kmax.
++    PHI-F item 3 (deep = n0, an integer >= 1; None = off, the adopted copy): the words of length >= n0 are not built in
++    Taylor-model arithmetic: the word of length n0 - 1 is turned into Balls over the cell (ball_ten) and its Lie
++    derivatives along the letters and their frame components are formed in Ball arithmetic (BallView).  Their models
++    are then order 0 (mid +- rad, no linear part), which encloses them on the cell (lemma in PHI-F.md)."""
+     C = Sd.C; N = Sd.N
+-    t0 = time.time()
++    t0 = time.time(); c0 = time.process_time()
+     CW = complex_words(kmax)
+     nc = Sd.one.c.shape[-1] if not hasattr(Sd.one.c, 'c') else Sd.one.c.c.shape[-1]
+     Lmid = {k: np.zeros((len(CW[k]), 8, 15, nc)) for k in CW}
+     Lrad = {k: np.zeros((len(CW[k]), 8, 15, nc)) for k in CW}
+     Llin = {k: np.zeros((3, len(CW[k]), 8, 15, nc)) for k in CW} if lin else None
+     wid = {k: {w: i for i, w in enumerate(CW[k])} for k in CW}
++    BV = BallView(Sd) if (deep is not None and deep <= kmax) else None
++    stackq = BV is not None and os.environ.get('PHIC_STACKQ', '1') != '0'
++    roots = {}
+     for q in range(8):
+-        def dfs(w, A):
++        def dfs(w, A, ball=False):
+             k = len(w)
+-            comps = Sd.frame_comps(A)
++            comps = Side.frame_comps(BV, A) if ball else Sd.frame_comps(A)
+             for c, F_ in enumerate(comps):
+-                if lin:
++                if lin and not ball:
+                     m_, l_, r_ = tlin(F_)
+                     Llin[k][:, wid[k][w], q, c] = l_
+                 else:
+-                    m_, r_ = tball(F_)
++                    m_, r_ = tball(F_)                      # a Ball word: mid +- rad, linear part 0
+                 Lmid[k][wid[k][w], q, c] = m_; Lrad[k][wid[k][w], q, c] = r_
+             if k == kmax:
+                 return
+-            for L in range(5):
+-                dfs((L,) + w, C.lie(Sd.Y[L], A, Sd.dY[L]))
++            if BV is not None and k + 1 >= deep:
++                Ab = A if ball else ball_ten(A)
++                if stackq and not ball:             # the Ball part for all eight q at once, below
++                    roots.setdefault(w, [None] * 8)[q] = Ab
++                    return
++                for L in range(5):
++                    dfs((L,) + w, BV.C.lie(BV.Y[L], Ab, BV.dY[L]), True)
++            else:
++                for L in range(5):
++                    dfs((L,) + w, C.lie(Sd.Y[L], A, Sd.dY[L]))
+         dfs((), Sd.W[q])
+-    t1 = time.time()
++    if roots:
++        # PHIC_STACKQ (the default with deep): the eight q's Ball words in one pass, the tensors of the eight q stacked
++        # along the cell axis (stack_ten); Ball arithmetic is elementwise along that axis, so each q's columns are the
++        # same operations on the same numbers as alone, except that a component one q lacks takes part as an exact 0
++        BVs = BallView(Sd, reps=8)
++
++        def sdfs(w, A):
++            k = len(w)
++            for c, F_ in enumerate(Side.frame_comps(BVs, A)):
++                m_, r_ = tball(F_)
++                Lmid[k][wid[k][w], :, c] = np.broadcast_to(m_, (8 * nc,)).reshape(8, nc)
++                Lrad[k][wid[k][w], :, c] = np.broadcast_to(r_, (8 * nc,)).reshape(8, nc)
++            if k == kmax:
++                return
++            for L in range(5):
++                sdfs((L,) + w, BVs.C.lie(BVs.Y[L], A, BVs.dY[L]))
++        for w, Abs in roots.items():
++            assert all(A_ is not None for A_ in Abs)
++            As = stack_ten(Abs, nc)
++            for L in range(5):
++                sdfs((L,) + w, BVs.C.lie(BVs.Y[L], As, BVs.dY[L]))
++    t1 = time.time(); c1 = time.process_time()
+     # operators: A(v) = {alpha: (F, q)}; A(L v) = Y_L A(v) + sum_r zeta_r(L) A(v)[alpha - e_r]
+     idx = basisN(kmax); NA = len(idx); apos = {a: i for i, a in enumerate(idx)}
+     Amid = {k: np.zeros((len(CW[k]), NA, nc)) for k in CW}
+@@ -287,7 +421,10 @@
+             new = {}
+             for a, (F_, q_) in Av.items():
+                 if F_.N >= 1:
+-                    T_ = C.lie(Sd.Y[L], Ten('', mode, {(): F_}, F_.N))
++                    # PHI-F: for a scalar (A.sl = '') che.Chart.lie never reads dY, so passing the letter's stored dY
++                    # instead of None (which makes lie recompute dvec(Y) every call) changes no number; PHIC_ADY=0 is the
++                    # adopted copy's call
++                    T_ = C.lie(Sd.Y[L], Ten('', mode, {(): F_}, F_.N), Sd.dY[L] if ADY else None)
+                     G_ = T_.c.get(())
+                     if G_ is not None:
+                         new[a] = (add(new[a][0], G_), q_ + mL[0]) if a in new else (G_, q_ + mL[0])
+@@ -306,6 +443,7 @@
+             adfs((L,) + v, new, mode2)
+     adfs((), {(0, 0, 0): (Sd.one, 0)}, (0, 0))
+     timing['stage1_W'] = t1 - t0; timing['stage1_A'] = time.time() - t1
++    timing['cpu_stage1_W'] = c1 - c0; timing['cpu_stage1_A'] = time.process_time() - c1
+     return dict(Lmid=Lmid, Lrad=Lrad, Amid=Amid, Arad=Arad, Llin=Llin, Alin=Alin, CW=CW, wid=wid, idx=idx)
+ 
+ 
+@@ -823,7 +961,7 @@
+     over the words bounded on the box by the quadratic form (Q0 + 2 sum_j |sum Y0 Y_j| + sum (sum_j |Y_j|)^2).
+     Terms (q, alpha) whose weight's power of mu is at most mu_cut (only when mu < 1) are bounded without the phases:
+     c <= sum over the word's complex expansion of |coefficient| (|X0| + sum|X1| + Xr), |z|^e <= 1."""
+-    t0 = time.time(); tX = tP = tB = 0.0
++    t0 = time.time(); tX = tP = tB = 0.0; c0 = time.process_time(); cP = cB = 0.0
+     Lmid, Lrad, Amid, Arad, Llin, Alin = S1['Lmid'], S1['Lrad'], S1['Amid'], S1['Arad'], S1['Llin'], S1['Alin']
+     idx = S1['idx']; NA = len(idx)
+     alen = np.array([sum(a) for a in idx]); a3 = np.array([a[2] for a in idx])
+@@ -866,7 +1004,7 @@
+                 del p0, p1, pr, q0, q1, qr
+         Xr = Xr + 4 * (2 ** kk + 2) * UR * Xa
+         X0n[kk] = X0; X1n[kk] = X1; Xrn[kk] = Xr
+-    tX = time.time() - t0
++    tX = time.time() - t0; cX = time.process_time() - c0
+     for k in range(max(kmin, 1), kmax + 1):
+         nJ = 7 ** k
+         Z = np.zeros((NA, 8, nc)); P8 = np.zeros((NA, 8))                       # weights and their powers of mu
+@@ -913,7 +1051,7 @@
+         Jc = max(1, int(lim / (per_row * (len(rowJ) / nJ))))
+         cols = NB * 15 * nc
+         for J0 in range(0, nJ, Jc):
+-            tp0 = time.time()
++            tp0 = time.time(); cp0 = time.process_time()
+             J1 = min(nJ, J0 + Jc)
+             r0, r1 = starts[J0], starts[J1]
+             nr = r1 - r0
+@@ -963,7 +1101,7 @@
+             del Q1, Qr, aQ0, sQ1
+             m1c = rowm1[r0:r1].astype(float); m2c = rowm2[r0:r1].astype(float); ar_ = np.arange(nr)
+             colsA = NA * nc
+-            tp1 = time.time(); tP += tp1 - tp0
++            tp1 = time.time(); tP += tp1 - tp0; cp1 = time.process_time(); cP += cp1 - cp0
+             for ib, (p1_, p2_) in enumerate(boxes):
+                 ph = np.exp(1j * (m1c * p1_ + m2c * p2_))
+                 E0 = _csr((ph, (jl, ar_)), shape=(nJc, nr))
+@@ -997,7 +1135,7 @@
+                 W0[ib] += q0.sum(axis=0) + junk.sum(axis=0)
+                 Wj[ib] += qj.sum(axis=1)
+                 W2[ib] += q2.sum(axis=0)
+-            tB += time.time() - tp1
++            tB += time.time() - tp1; cB += time.process_time() - cp1
+             del HH, H0, H0f, QQ, Q0, Q0f, Rem, RemA
+         Gdom = GJb.max(axis=0)
+         GJ = Gdom if full else Gdom[word_orbits(k)].max(axis=0)
+@@ -1006,10 +1144,278 @@
+         res[k] = dict(GJ=GJ, Gmax=GJ.max(axis=0), Garg=GJ.argmax(axis=0), Gw=Gw, Gbox=GJb.max(axis=1), Gwbox=np.sqrt(Gw2),
+                       NB=NB, NL=NL)
+     timing['stage2t'] = time.time() - t0; timing['stage2t_X'] = tX; timing['stage2t_prep'] = tP; timing['stage2t_boxes'] = tB
++    timing['cpu_stage2t'] = time.process_time() - c0; timing['cpu_stage2t_X'] = cX; timing['cpu_stage2t_prep'] = cP
++    timing['cpu_stage2t_boxes'] = cB
++    return res
++
++
++def _row_len(k, side):
++    """PHI-F: the complex word length of each row of expansion_matrix(k, side), -1 for a row with no coefficient left.
++    All complex words of a row (J, m) have the same length (the letters of J other than K12 and K34), asserted here."""
++    key = ('len', k, side)
++    if key in _EXP:
++        return _EXP[key]
++    M = expansion_matrix(k, side)[0]
++    lens = np.array([n for n in range(k + 1) for w in itertools.product(range(5), repeat=n)])
++    cnt = np.diff(M.indptr)
++    out = np.full(M.shape[0], -1)
++    out[cnt > 0] = lens[M.indices[M.indptr[:-1][cnt > 0]]]
++    assert np.all(lens[M.indices] == np.repeat(out, cnt))
++    _EXP[key] = out
++    return out
++
++
++def stage2r(S1, Sd, kmax, kmin, mu, nsup, psup, timing, Xm3, rhoP, nb=4, full=False, mutant=None, lim=2.0e6, mu_cut=1e-2):
++    """PHI-F (PHIC_S2ROWS, the default; 0 = stage2t, the adopted copy): stage2t with every phase-box column and the top
++    terms restricted to the rows on which they can be nonzero.  All complex words of a row (J, m) have the length k minus
++    the number of Cartan letters of J (_row_len); X^(q,alpha)_w = sum over U with |U| >= |alpha| vanishes identically
++    when |w| < |alpha| (stage 1 never writes a_alpha(v) for |alpha| > |v|), so the columns of order a = |alpha| take only
++    the rows of length >= a, and only the words J that have such rows; the rows and words left out give exact zeros in
++    stage2t (F, its slopes and Rem all 0, so |c| is bounded by 0).  The top terms likewise take only |alpha| = k and the
++    rows of length k.  What changes is the order of the floating sums over the columns, which stage2t's rounding factors
++    cover in any order.
++    stage2t: the cover of stage2c with first-order models in w = (theta1, theta2, delta_t, delta_sigma, delta_x) in [-1, 1]^5
++    (phase box phi0 + d theta, cell centre + half-widths delta): c^(q,alpha)_MN(w) = c0 + cj.w + [-rc, rc]; |c| bounded by
++    a linear function where c has one sign on the box (else by its sup); Y_MN linear; G_J^2 = sum_MN Y^2 and the root
++    over the words bounded on the box by the quadratic form (Q0 + 2 sum_j |sum Y0 Y_j| + sum (sum_j |Y_j|)^2).
++    Terms (q, alpha) whose weight's power of mu is at most mu_cut (only when mu < 1) are bounded without the phases:
++    c <= sum over the word's complex expansion of |coefficient| (|X0| + sum|X1| + Xr), |z|^e <= 1."""
++    t0 = time.time(); tX = tP = tB = 0.0; c0 = time.process_time(); cP = cB = 0.0
++    Lmid, Lrad, Amid, Arad, Llin, Alin = S1['Lmid'], S1['Lrad'], S1['Amid'], S1['Arad'], S1['Llin'], S1['Alin']
++    idx = S1['idx']; NA = len(idx)
++    alen = np.array([sum(a) for a in idx]); a3 = np.array([a[2] for a in idx])
++    apos = {a: i for i, a in enumerate(idx)}
++    aplus = np.array([apos.get((a[0], a[1], a[2] + 1), -1) for a in idx])
++    nc = Lmid[0].shape[-1]
++    off = np.array([FMODE1[M] + FMODE1[N_] for (M, N_) in CIJ])
++    m1w = {k: np.array([sum(SGN[L][0] for L in w if L) for w in itertools.product(range(5), repeat=k)]) for k in range(kmax + 1)}
++    boxes, d = phase_boxes(nb, full)
++    slot = (C11, C22) if Sd.side == 'A' else (C22, C11)
++    Xc, Xlin, Xe = Xm3
++    Xh = Xlin[2]
++    Xe = Xe + np.abs(Xlin[0]) + np.abs(Xlin[1])
++    Xlo = Xc - np.abs(Xh) - Xe; Xhi = Xc + np.abs(Xh) + Xe
++    Xlo = Xlo * (1 - 4 * UR) - ETA; Xhi = Xhi * (1 + 4 * UR) + ETA
++    from scipy.sparse import csr_matrix as _csr
++    res = {}
++    X0n, X1n, Xrn = {}, {}, {}
++    for kk in range(0, kmax + 1):
++        CWk = list(itertools.product(range(5), repeat=kk))
++        nw = len(CWk)
++        X0 = np.zeros((nw, NA, 8, 15, nc), complex); X1 = np.zeros((3, nw, NA, 8, 15, nc), complex)
++        Xr = np.zeros((nw, NA, 8, 15, nc)); Xa = np.zeros((nw, NA, 8, 15, nc))
++        for m in range(0, kk + 1):
++            n = kk - m
++            for Us in _subsets(kk, m):
++                cpos = [p_ for p_ in range(kk) if p_ not in Us]
++                vi = np.array([S1['wid'][m][tuple(w[p_] for p_ in Us)] for w in CWk])
++                ui = np.array([S1['wid'][n][tuple(w[p_] for p_ in cpos)] for w in CWk])
++                qa = m1w[m][vi]; ql = m1w[n][ui][:, None] + off[None, :]
++                ex = np.where(qa[:, None] * ql < 0, np.minimum(np.abs(qa)[:, None], np.abs(ql)), 0)
++                am_ = alen <= m                                                   # a_alpha(v) = 0 for |alpha| > |v|
++                a0 = Amid[m][vi][:, am_, None, None, :]; a1 = Alin[m][:, vi][:, :, am_, None, None, :]; ar = Arad[m][vi][:, am_, None, None, :]
++                l0 = Lmid[n][ui][:, None]; l1 = Llin[n][:, ui][:, :, None]; lr = Lrad[n][ui][:, None]
++                p0, p1, pr = _tmmul(a0, a1, ar, l0, l1, lr)
++                g0, gx, gr = _powtm(Xc[None, None, :], Xh[None, None, :], Xe[None, None, :], Xlo[None, None, :], Xhi[None, None, :],
++                                    ex[:, :, None])
++                q0, q1, qr = _mulx(p0, p1, pr, g0[:, None, None], gx[:, None, None], gr[:, None, None])
++                X0[:, am_] += q0; X1[:, :, am_] += q1; Xr[:, am_] += qr; Xa[:, am_] += np.abs(q0) + np.abs(q1).sum(axis=0)
++                del p0, p1, pr, q0, q1, qr
++        Xr = Xr + 4 * (2 ** kk + 2) * UR * Xa
++        X0n[kk] = X0; X1n[kk] = X1; Xrn[kk] = Xr
++    tX = time.time() - t0; cX = time.process_time() - c0
++    for k in range(max(kmin, 1), kmax + 1):
++        nJ = 7 ** k
++        Z = np.zeros((NA, 8, nc)); P8 = np.zeros((NA, 8))                       # weights and their powers of mu
++        for ia in range(NA):
++            if alen[ia] > k:
++                continue
++            Z[ia, :6] = mu ** ((k - alen[ia]) / 2) * nsup[ia]; P8[ia, :6] = mu ** ((k - alen[ia]) / 2)
++            if alen[ia] < k:
++                for i_ in range(2):
++                    Z[ia, 6 + i_] = mu ** ((k - alen[ia] - 1) / 2) / (a3[ia] + 1) * psup[i_, aplus[ia]]
++                    P8[ia, 6 + i_] = mu ** ((k - alen[ia] - 1) / 2)
++        if mutant == 'drop_q5':
++            Z[:, 5] = 0.0
++        live = (Z.reshape(NA * 8, nc) > 0).any(axis=1)
++        boxc = np.nonzero(live & ((P8.reshape(-1) > mu_cut) | (mu >= 1.0)))[0]
++        lowc = np.nonzero(live & ~((P8.reshape(-1) > mu_cut) | (mu >= 1.0)))[0]
++        NB, NL = len(boxc), len(lowc)
++        ZB = Z.reshape(NA * 8, nc)[boxc]; ZL = Z.reshape(NA * 8, nc)[lowc]
++        X0 = np.concatenate([X0n[n] for n in range(k + 1)]); nw = X0.shape[0]
++        X0 = X0.reshape(nw, NA * 8, 15 * nc)
++        X1 = np.concatenate([X1n[n] for n in range(k + 1)], axis=1).reshape(3, nw, NA * 8, 15 * nc)
++        Xr = np.concatenate([Xrn[n] for n in range(k + 1)]).reshape(nw, NA * 8, 15 * nc)
++        rlen = _row_len(k, Sd.side)
++        bia = boxc // 8
++        grp = []
++        for a_ in sorted(set(alen[bia].tolist())):
++            cg = boxc[alen[bia] == a_]
++            g = dict(a=a_, nb=len(cg), ZB=Z.reshape(NA * 8, nc)[cg])
++            g['X0b'] = np.ascontiguousarray(X0[:, cg]).reshape(nw, -1)
++            g['X1b'] = np.ascontiguousarray(X1[:, :, cg]).reshape(3, nw, -1)
++            g['Xrb'] = np.ascontiguousarray(Xr[:, cg]).reshape(nw, -1)
++            g['Xab'] = np.abs(g['X0b']) + np.abs(g['X1b']).sum(axis=0)
++            grp.append(g)
++        XL = None
++        if NL:
++            XL = (np.abs(X0[:, lowc]) + np.abs(X1[:, :, lowc]).sum(axis=0) + Xr[:, lowc]).reshape(nw, -1)
++        del X0, X1, Xr
++        ak = np.nonzero(alen == k)[0]; NAk = len(ak)
++        A0 = np.concatenate([Amid[n] for n in range(k + 1)])[:, ak].reshape(nw, -1)
++        A1 = np.concatenate([Alin[n] for n in range(k + 1)], axis=1)[:, :, ak].reshape(3, nw, -1)
++        Ar = np.concatenate([Arad[n] for n in range(k + 1)])[:, ak].reshape(nw, -1)
++        Aa = np.abs(A0) + np.abs(A1).sum(axis=0)
++        M, Mabs, rowJ, rowm1, rowm2 = expansion_matrix(k, Sd.side)
++        wtop = [(np.where(alen == k, np.minimum(a3 + 1, 2), 0)[:, None] * psup[i_] * rhoP[i_][None, :])[ak] for i_ in range(2)]
++        assert np.all(np.diff(rowJ) >= 0)
++        starts = np.searchsorted(rowJ, np.arange(nJ + 1))
++        nrJmax = int(np.diff(starts).max())
++        gam = 4 * (nrJmax + 8) * UR
++        mL1 = (np.abs(rowm1) + np.abs(rowm2)).astype(float)
++        GJb = np.zeros((len(boxes), nJ, nc))
++        W0 = np.zeros((len(boxes), nc)); Wj = np.zeros((len(boxes), 5, nc)); W2 = np.zeros((len(boxes), nc))
++        per_row = max(1, NB) * 15 * nc
++        Jc = max(1, int(lim / (per_row * (len(rowJ) / nJ))))
++        for J0 in range(0, nJ, Jc):
++            tp0 = time.time(); cp0 = time.process_time()
++            J1 = min(nJ, J0 + Jc)
++            r0, r1 = starts[J0], starts[J1]
++            nr = r1 - r0
++            nJc = J1 - J0
++            if nr == 0:
++                GJb[:, J0:J1] = ETA
++                continue
++            Mr = M[r0:r1]; Mar = Mabs[r0:r1]
++            jl = rowJ[r0:r1] - J0
++            rl = rlen[r0:r1]
++            Sg = _csr((np.ones(nr), (jl, np.arange(nr))), shape=(nJc, nr))
++            # the low terms: phase-free, |z|^e <= 1
++            YL = np.zeros((nJc, 15, nc))
++            if NL:
++                CL_ = ((Sg @ Mar) @ XL).reshape(nJc, NL, 15, nc) * (1 + (8 * nw + 16) * UR)
++                YL = np.einsum('jbRx,bx->jRx', _tt_apply(CL_, absval=True), ZL) * (1 + 2 * (NL + 4) * UR)
++            live_g = []
++            for g in grp:
++                sel = np.nonzero(rl >= g['a'])[0]
++                if len(sel) == 0:
++                    continue
++                Ju, jinv = np.unique(jl[sel], return_inverse=True)
++                nrg = len(sel); nJg = len(Ju); NBg = g['nb']; shg = (nJg, NBg, 15, nc)
++                Sgg = _csr((np.ones(nrg), (jinv, np.arange(nrg))), shape=(nJg, nrg))
++                Mg = Mr[sel]; Mag = Mar[sel]
++                G0 = (Mg @ g['X0b']).reshape(nrg, NBg, 15, nc)
++                G1 = np.stack([(Mg @ g['X1b'][i]) for i in range(3)]).reshape(3, nrg, NBg, 15, nc)
++                Gr = (Mag @ g['Xrb'] + (8 * nw + 8) * UR * (Mag @ g['Xab'])).reshape(nrg, NBg, 15, nc)
++                e = 0.5 * np.abs(rowm1[r0:r1][sel, None] + off[None, :]).astype(float)
++                g0, gx, gr = _powtm(Xc[None, None, :], Xh[None, None, :], Xe[None, None, :], Xlo[None, None, :], Xhi[None, None, :], e[:, :, None])
++                P0, P1, Pr = _mulx(G0, G1, Gr, g0[:, None], gx[:, None], gr[:, None])
++                del G0, G1, Gr
++                H0 = _tt_apply(P0)
++                H1 = np.stack([_tt_apply(P1[i]) for i in range(3)])
++                Hr = _tt_apply(Pr + 16 * UR * (np.abs(P0) + np.abs(P1).sum(axis=0)), absval=True) * (1 + 32 * UR)
++                del P0, P1, Pr
++                aH0 = np.abs(H0); sH1 = np.abs(H1).sum(axis=0)
++                ml = mL1[r0:r1][sel][:, None, None, None]
++                remrow = (0.5 * d * d * ml ** 2) * aH0 + (d * ml + 0.5 * d * d * ml ** 2) * sH1 + Hr + gam * (1 + 2 * d * ml) * (aH0 + sH1)
++                Rem = (Sgg @ remrow.reshape(nrg, -1)).reshape(shg) * (1 + 16 * UR)
++                del remrow, aH0, sH1, Hr
++                HH = np.concatenate([H0.reshape(nrg, -1)] + [H1[i].reshape(nrg, -1) for i in range(3)], axis=1)
++                del H1
++                live_g.append(dict(Ju=Ju, jinv=jinv, nrg=nrg, shg=shg, cols=NBg * 15 * nc, HH=HH, H0f=H0.reshape(nrg, -1), Rem=Rem,
++                                   m1=rowm1[r0:r1][sel].astype(float), m2=rowm2[r0:r1][sel].astype(float), ZB=g['ZB']))
++                del H0
++            selt = np.nonzero(rl >= k)[0]
++            top = None
++            if len(selt) and NAk:
++                Jut, jinvt = np.unique(jl[selt], return_inverse=True)
++                nrt = len(selt); nJt = len(Jut)
++                Mt = Mr[selt]; Mat = Mar[selt]
++                Q0 = (Mt @ A0).reshape(nrt, NAk, nc); Q1 = np.stack([(Mt @ A1[i]) for i in range(3)]).reshape(3, nrt, NAk, nc)
++                Qr = (Mat @ Ar + (8 * nw + 8) * UR * (Mat @ Aa)).reshape(nrt, NAk, nc)
++                ea = 0.5 * np.abs(rowm1[r0:r1][selt]).astype(float)
++                h0, hx, hr = _powtm(Xc[None, :], Xh[None, :], Xe[None, :], Xlo[None, :], Xhi[None, :], ea[:, None])
++                Q0, Q1, Qr = _mulx(Q0, Q1, Qr, h0[:, None], hx[:, None], hr[:, None])
++                aQ0 = np.abs(Q0); sQ1 = np.abs(Q1).sum(axis=0); mla = mL1[r0:r1][selt][:, None, None]
++                shA = (nJt, NAk, nc)
++                Sgt = _csr((np.ones(nrt), (jinvt, np.arange(nrt))), shape=(nJt, nrt))
++                RemA = (Sgt @ ((0.5 * d * d * mla ** 2) * aQ0 + (d * mla + 0.5 * d * d * mla ** 2) * sQ1 + Qr
++                               + gam * (1 + 2 * d * mla) * (aQ0 + sQ1)).reshape(nrt, -1)).reshape(shA) * (1 + 16 * UR)
++                QQ = np.concatenate([Q0.reshape(nrt, -1)] + [Q1[i].reshape(nrt, -1) for i in range(3)], axis=1)
++                top = dict(Ju=Jut, jinv=jinvt, nrg=nrt, shA=shA, colsA=NAk * nc, QQ=QQ, Q0f=Q0.reshape(nrt, -1), RemA=RemA,
++                           m1=rowm1[r0:r1][selt].astype(float), m2=rowm2[r0:r1][selt].astype(float))
++                del Q0, Q1, Qr, aQ0, sQ1
++            tp1 = time.time(); tP += tp1 - tp0; cp1 = time.process_time(); cP += cp1 - cp0
++            for ib, (p1_, p2_) in enumerate(boxes):
++                Y0 = YL.copy()
++                Yj = np.zeros((5, nJc, 15, nc))
++                for g in live_g:
++                    ph = np.exp(1j * (g['m1'] * p1_ + g['m2'] * p2_)); ar_ = np.arange(g['nrg']); nJg = len(g['Ju'])
++                    E0 = _csr((ph, (g['jinv'], ar_)), shape=(nJg, g['nrg']))
++                    E1 = _csr((1j * d * g['m1'] * ph, (g['jinv'], ar_)), shape=(nJg, g['nrg']))
++                    E2 = _csr((1j * d * g['m2'] * ph, (g['jinv'], ar_)), shape=(nJg, g['nrg']))
++                    F = (E0 @ g['HH']).real
++                    sh = g['shg']; cols = g['cols']
++                    cj = np.empty((5,) + sh)
++                    cj[0] = (E1 @ g['H0f']).real.reshape(sh); cj[1] = (E2 @ g['H0f']).real.reshape(sh)
++                    for i in range(3):
++                        cj[2 + i] = F[:, (i + 1) * cols:(i + 2) * cols].reshape(sh)
++                    h0_, hj_ = _lin_abs(F[:, :cols].reshape(sh), cj, g['Rem'])
++                    Y0[g['Ju']] += np.einsum('jbRx,bx->jRx', h0_, g['ZB'])
++                    Yj[:, g['Ju']] += np.einsum('ljbRx,bx->ljRx', hj_, g['ZB'])
++                if top is not None:
++                    t_ = top
++                    ph = np.exp(1j * (t_['m1'] * p1_ + t_['m2'] * p2_)); ar_ = np.arange(t_['nrg']); nJt = len(t_['Ju'])
++                    E0 = _csr((ph, (t_['jinv'], ar_)), shape=(nJt, t_['nrg']))
++                    E1 = _csr((1j * d * t_['m1'] * ph, (t_['jinv'], ar_)), shape=(nJt, t_['nrg']))
++                    E2 = _csr((1j * d * t_['m2'] * ph, (t_['jinv'], ar_)), shape=(nJt, t_['nrg']))
++                    FA = (E0 @ t_['QQ']).real
++                    shA = t_['shA']; colsA = t_['colsA']
++                    caj = np.empty((5,) + shA)
++                    caj[0] = (E1 @ t_['Q0f']).real.reshape(shA); caj[1] = (E2 @ t_['Q0f']).real.reshape(shA)
++                    for i in range(3):
++                        caj[2 + i] = FA[:, (i + 1) * colsA:(i + 2) * colsA].reshape(shA)
++                    a0_, aj_ = _lin_abs(FA[:, :colsA].reshape(shA), caj, t_['RemA'])
++                    for i_ in range(2):
++                        Y0[t_['Ju'], slot[i_]] += np.einsum('jax,ax->jx', a0_, wtop[i_])
++                        Yj[:, t_['Ju'], slot[i_]] += np.einsum('ljax,ax->ljx', aj_, wtop[i_])
++                Y0 = Y0 * (1 + 2 * (NA * 8 + 8) * UR) + ETA
++                Yj_abs = np.abs(Yj).sum(axis=0) * (1 + 2 * (NA * 8 + 8) * UR)
++                q0 = np.einsum('R,jRx->jx', CMUL, Y0 ** 2)
++                qj = np.einsum('R,jRx,ljRx->ljx', CMUL, Y0, Yj)
++                q2 = np.einsum('R,jRx->jx', CMUL, Yj_abs ** 2)
++                junk = 64 * UR * (q0 + q2 + np.einsum('R,jRx->jx', CMUL, Y0 * Yj_abs))
++                GJ2 = q0 + 2 * np.abs(qj).sum(axis=0) + q2 + junk
++                GJb[ib, J0:J1] = np.sqrt(GJ2 * (1 + 8 * UR)) * (1 + 4 * UR)
++                W0[ib] += q0.sum(axis=0) + junk.sum(axis=0)
++                Wj[ib] += qj.sum(axis=1)
++                W2[ib] += q2.sum(axis=0)
++            tB += time.time() - tp1; cB += time.process_time() - cp1
++            del live_g, top
++        Gdom = GJb.max(axis=0)
++        GJ = Gdom if full else Gdom[word_orbits(k)].max(axis=0)
++        Gw2 = W0 + 2 * np.abs(Wj).sum(axis=1) + W2
++        Gw = np.sqrt(Gw2.max(axis=0) * (1 + (64 + 2 * nJ) * UR)) * (1 + 4 * UR)
++        res[k] = dict(GJ=GJ, Gmax=GJ.max(axis=0), Garg=GJ.argmax(axis=0), Gw=Gw, Gbox=GJb.max(axis=1), Gwbox=np.sqrt(Gw2),
++                      NB=NB, NL=NL)
++    timing['stage2t'] = time.time() - t0; timing['stage2t_X'] = tX; timing['stage2t_prep'] = tP; timing['stage2t_boxes'] = tB
++    timing['cpu_stage2t'] = time.process_time() - c0; timing['cpu_stage2t_X'] = cX; timing['cpu_stage2t_prep'] = cP
++    timing['cpu_stage2t_boxes'] = cB; timing['stage2'] = 'stage2r'
+     return res
+ 
+ 
++
++
+ # ------------------------------------------------------------------ the per-cell interface
++def _slice_s1(S1, bs):
++    """stage 1's data for the cells bs (a slice of the last axis)"""
++    out = dict(S1)
++    for key in ('Lmid', 'Lrad', 'Amid', 'Arad', 'Llin', 'Alin'):
++        if S1.get(key) is not None:
++            out[key] = {k: v[..., bs] for k, v in S1[key].items()}
++    return out
++
++
+ def side_of(cells):
+     sideA = cells[:, 2, 1] <= 0
+     sideB = cells[:, 2, 0] >= 0
+@@ -1026,15 +1432,34 @@
+     return list(boxes.keys()), ids
+ 
+ 
++def resolve_deep(deep, mu, mu_cut=1e-2):
++    """PHI-F item 3: the length n0 from which words are bounded in Ball arithmetic (None: every word in Taylor models,
++    the adopted copy).  'auto' (the default): n0 = 2 when mu < 1 and mu^(1/2) <= mu_cut, i.e. when every word of length
++    >= 2 enters Y only through the columns stage2t bounds without phases (their weight's power of mu is <= mu_cut),
++    else None.  The environment variable PHIC_DEEP ('off', 'auto' or an integer) replaces the argument 'auto' (an
++    explicit argument wins)."""
++    env = os.environ.get('PHIC_DEEP')
++    if env is not None and deep == 'auto':
++        deep = None if env == 'off' else (env if env == 'auto' else int(env))
++    if deep == 'auto':
++        return 2 if (mu < 1.0 and mu ** 0.5 <= mu_cut) else None
++    return deep
++
++
+ def gphi_cells(bg, cells, chart_h, chart_hv, mu, kmax, kmin=0, K=3, mutant=None, ptab=None, verbose=False, method='tm', nb=4,
+-               full=False, jets=None):
++               full=False, jets=None, deep='auto', s2batch=None):
+     """upper bounds over each cell (global-chart (t, sigma, x) boxes, (nc, 3, 2)) of G^Phi_J for every real word of
+     length kmin..kmax, the element chart given by h_i (chart_h) and h'_j (chart_hv), at the given mu.
+     jets: the cells' jets (F, (Ut, Vt, Xt)) as C3.cell_jets_tmk_shared returns them, of any order N' >= kmax (the letters'
+     order-four or order-five jets); they are truncated to order kmax (the basis is ordered by total degree).
++    deep (PHI-F item 3): see resolve_deep; None or PHIC_DEEP=off is the adopted copy.
++    s2batch (PHI-F): stage 2 (method 'tm') in sub-batches of this many cells; None (the adopted copy) = the whole batch.
+     Returns dict k -> {'GJ': (7^k, nc), 'Gmax', 'Garg', 'Gw': G^Phi_(k) bound (nc,)}, timing."""
+     TK.set_order(K)
+     timing = {}
++    s2fun = stage2r if os.environ.get('PHIC_S2ROWS', '1') != '0' else stage2t     # PHI-F; 0 = the adopted stage2t
++    deep = resolve_deep(deep, mu)
++    timing['deep'] = deep
+     t0 = time.time()
+     cells = np.asarray(cells, float)
+     nc = len(cells)
+@@ -1085,12 +1510,33 @@
+             g0 = mul(tr(Sd.irho, 0), ex.sqrt())
+             G0 = np.asarray(g0.c[0].absup()) * (1 + 16 * UR)
+             out[0]['GJ'][0, sel] = G0; out[0]['Gmax'][sel] = G0; out[0]['Gw'][sel] = G0
++        if Sd.irho_pick is not None:
++            tm['irho_rinv4_cells'] = int(np.sum(Sd.irho_pick)); tm['irho_pick'] = [int(v) for v in np.ravel(Sd.irho_pick)]
+         if kmax >= 1:
+-            S1 = stage1(Sd, kmax, tm, lin=(method == 'tm'))
+-            if method == 'tm':
++            S1 = stage1(Sd, kmax, tm, lin=(method == 'tm'), deep=deep)
++            if method == 'tm' and (s2batch is None or s2batch >= len(sel)):
+                 xl = tlin(Sd.Xb)
+-                res = stage2t(S1, Sd, kmax, max(kmin, 1), mu, nsup[:, sel], psup[:, :, sel], tm, xl, rhoP, nb=nb, full=full,
++                res = s2fun(S1, Sd, kmax, max(kmin, 1), mu, nsup[:, sel], psup[:, :, sel], tm, xl, rhoP, nb=nb, full=full,
+                               mutant=mutant)
++            elif method == 'tm':
++                # PHI-F: stage 1 on the whole batch (its cost is mostly per operation, not per cell), stage 2 in
++                # sub-batches of s2batch cells (its cost and memory are per cell); every step of stage 2 is cellwise
++                xl = tlin(Sd.Xb)
++                res = {}
++                for b0 in range(0, len(sel), s2batch):
++                    bs = slice(b0, b0 + s2batch)
++                    tmb = {}
++                    rb = s2fun(_slice_s1(S1, bs), Sd, kmax, max(kmin, 1), mu, nsup[:, sel][:, bs], psup[:, :, sel][:, :, bs], tmb,
++                                 (xl[0][bs], xl[1][:, bs], xl[2][bs]), [r_[bs] for r_ in rhoP], nb=nb, full=full, mutant=mutant)
++                    for k_, v_ in tmb.items():
++                        tm[k_] = tm.get(k_, 0.0) + v_
++                    for k, r in rb.items():
++                        if k not in res:
++                            res[k] = {f: r[f] for f in ('GJ', 'Gmax', 'Garg', 'Gw')}
++                        else:
++                            res[k]['GJ'] = np.concatenate([res[k]['GJ'], r['GJ']], axis=1)
++                            for f in ('Gmax', 'Garg', 'Gw'):
++                                res[k][f] = np.concatenate([res[k][f], r[f]])
+             elif method == 'cover':
+                 res = stage2c(S1, Sd, kmax, max(kmin, 1), mu, nsup[:, sel], psup[:, :, sel], tm, Xlo, Xhi, rhoP, nb=nb, full=full,
+                               mutant=mutant)
+@@ -1151,7 +1597,7 @@
+     return (math.ceil(dt / (2 * ht)), math.ceil(ds / (2 * hs)), math.ceil(1.0 / (2 * hx)))
+ 
+ 
+-def gphi_element(bg, lay, i, j, mu, kmax, grid=None, nb=4, batch=12, method='tm', K=3, log=None, cells=None):
++def gphi_element(bg, lay, i, j, mu, kmax, grid=None, nb=4, batch=12, method='tm', K=3, log=None, cells=None, deep='auto', s2batch=None):
+     """upper bounds of the numbers G^Phi_J(V), |J| <= kmax, on V = int U_ij of element (i, j) of layout lay (element chart
+     h_i, h'_j), at mu: the max over a cover of the closed use box U_ij by global-chart cells (grid = nt x ns x (2 nxh),
+     endpoints on the 2^-24 grid, rounded outward; default element_grid(), half-widths (2^-5, 2^-4, 2^-4); or the given
+@@ -1166,7 +1612,7 @@
+     batches = [ids[b0:b0 + batch] for sd in ('A', 'B') for ids in [np.nonzero(sides == sd)[0]] for b0 in range(0, len(ids), batch)]
+     done = 0
+     for sel in batches:
+-        out, tm = gphi_cells(bg, cells[sel], LAY[lay]['h'][i], HV[j], mu, kmax, 0, K=K, method=method, nb=nb)
++        out, tm = gphi_cells(bg, cells[sel], LAY[lay]['h'][i], HV[j], mu, kmax, 0, K=K, method=method, nb=nb, deep=deep, s2batch=s2batch)
+         tms.append(tm)
+         for k in out:
+             acc[k]['GJ'] = np.maximum(acc[k]['GJ'], out[k]['GJ'].max(axis=1))
+@@ -1240,7 +1686,8 @@
+ 
+     def run(mutant, kmax=3, **kw):
+         out, tm = gphi_cells(bg, cells, LAY['A']['h'][1], HV[1], 1.0, kmax, 0, K=3, ptab={k_: v[:, None] for k_, v in pt.items()},
+-                             method=kw.get('method', 'tm'), nb=kw.get('nb', 4), full=kw.get('full', False), mutant=mutant)
++                             method=kw.get('method', 'tm'), nb=kw.get('nb', 4), full=kw.get('full', False), mutant=mutant,
++                             deep=kw.get('deep', 'auto'))
+         return out
+ 
+     def contains(out, kmax=3, say_=True):
+@@ -1254,7 +1701,8 @@
+                 say('  k %d: Gmax %.6g / float %.6g = %.4f   Gw %.6g / float %.6g = %.4f' % (k, gm_, fm, gm_ / fm, gw_, fw, gw_ / fw))
+         return good, tight
+     say('enclosure at FIX_NODE (method tm, nb 4):')
+-    good, tight = contains(run(None))
++    full_ = run(None)
++    good, tight = contains(full_)
+     say('  contains the floats: %s; within x1.2 / x1.3: %s' % (good, tight))
+     ok &= good and tight
+     say('negative control (mutant drop_q5, must be rejected):')
+@@ -1271,6 +1719,21 @@
+     say('  largest relative difference: words %.2e, root over the words %.2e (want <= 1e-12); %d word-cell values are 0 in both'
+         % (dmax, dw, nz))
+     ok &= dmax <= 1e-12 and dw <= 1e-12
++    if os.environ.get('PHIC_DEEP', 'auto') != 'off':
++        # PHI-F item 3: the Ball words forced (deep = 2) at mu = 1, where they also enter the phase boxes: the same
++        # containment and tightness, the same negative control, and the ratio to the full computation above
++        say('PHI-F: words of length >= 2 in Ball arithmetic (deep = 2, forced at mu = 1), at FIX_NODE:')
++        fast = run(None, deep=2)
++        goodf, tightf = contains(fast)
++        rat = [float(fast[k]['Gmax'].max() / full_[k]['Gmax'].max()) for k in range(4)]
++        ratw = [float(fast[k]['Gw'].max() / full_[k]['Gw'].max()) for k in range(4)]
++        say('  contains the floats: %s; within x1.2 / x1.3: %s; fast / full Gmax %s, Gw %s'
++            % (goodf, tightf, ' '.join('%.6f' % r for r in rat), ' '.join('%.6f' % r for r in ratw)))
++        ok &= goodf and tightf
++        say('  negative control (drop_q5, deep = 2, must be rejected):')
++        goodfm, _ = contains(run('drop_q5', deep=2))
++        say('  rejected: %s' % (not goodfm))
++        ok &= not goodfm
+     say('SELFTEST', 'PASS' if ok else 'FAIL', '(%.0f s)' % (time.time() - T0))
+     return ok
+ 

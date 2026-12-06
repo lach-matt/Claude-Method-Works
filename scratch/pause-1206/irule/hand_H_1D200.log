@@ -1,0 +1,7 @@
+grid (p_xi 30, p_v 45, M 200) built in 2.4 s
+data on N1: 30 rows in 37.6 s
+data on N1 as a hand-off state: 1109520 integers; canonical string 79261690 bytes (digest 0b3fd66b1e9063223d76ea881a140757c2d79767c43c0c161bd03c3650e7bd97); compact binary 33504254 bytes; fixed 48-byte 53256960 bytes
+22872055
+25849055
+21928900
+23151632

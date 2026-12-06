@@ -1,0 +1,9 @@
+import cProfile, pstats, sys, io
+sys.argv = ['x']
+import wpp_validate as V, numpy as np, time
+fn = 'ev/wppdump_s2_-2.0_mu3e-05_sb0.0001_x0.25.npz'
+pr = cProfile.Profile()
+# reuse costs() but with a tiny ncell and only the batch-1 call: profile the whole costs() at ncell=64
+pr.enable(); out = V.costs(fn, ncell=64); pr.disable()
+s = io.StringIO(); pstats.Stats(pr, stream=s).sort_stats('cumulative').print_stats(30); print(s.getvalue()[:6000])
+print(out['per_call_s_by_batch'])

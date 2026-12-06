@@ -1,0 +1,10 @@
+grid (p_xi 6, p_v 9, M 12) built in 0.0 s
+data on N1: 3 rows in 0.1 s
+hand-off of segment 0: digest deec6b14437b8403880a512c0796d48907908f6bd97d57bd358ce9e910aad8a6 (canonical string 149854 bytes; stored 62834 bytes)
+segment 0 done: 0 cells in 0.0 s; element file 306547 bytes
+grid (p_xi 6, p_v 9, M 14) built in 0.0 s
+hand-off of segment 1: digest 417d38d6d2d029544cfa4c4c02f6df55b371676c105e0dad9812be91c8a5dabb (canonical string 173330 bytes; stored 72550 bytes)
+segment 1 done: 0 cells in 0.0 s; element file 90543 bytes
+grid (p_xi 6, p_v 9, M 16) built in 0.0 s
+hand-off of segment 2: digest c7a43228b6167f1b9b0ab3fbe6047df1de970f7073bbe5d9ff354ff0ec976f87 (canonical string 196705 bytes; stored 82389 bytes)
+segment 2 done: 0 cells in 0.0 s; element file 144853 bytes

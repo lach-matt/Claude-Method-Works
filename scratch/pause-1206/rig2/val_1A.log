@@ -1,0 +1,7 @@
+[1A] chart derivatives |a| <= 2 on 27648 cells: 106.2s
+[1A] (u,v,x) jets N=2: 20.9s
+[1A] dA2: 59568 nodes (|x| <= 0.9999900, u <= -2.000000): chart violations 0, jet violations 0; median rel. width chart 3.68e-01 (max over a 7.61e-01)
+   jet median rel widths R: ['2.1e-02', '5.5e-01', '1.8e-03', '8.4e-02', '6.5e-01', '5.2e-01', '1.7e-01', '6.5e-01', '1.1e-01', '1.7e+01']
+[1A] dense2: 108624 nodes (|x| <= 0.9999990, u <= -2.000000): chart violations 0, jet violations 0; median rel. width chart 3.80e-01 (max over a 8.27e-01)
+   jet median rel widths R: ['2.1e-02', '6.0e-01', '1.8e-03', '8.4e-02', '6.9e-01', '5.5e-01', '1.8e-01', '7.0e-01', '1.1e-01', '1.7e+01']
+exit 0

@@ -1,0 +1,191 @@
+{
+ "case": "s1A",
+ "p": 13,
+ "Nt": 24,
+ "Ns": 40,
+ "entries": 217085,
+ "lines": 19581,
+ "pages79": 247.86075949367088,
+ "blocks": [
+  {
+   "el": [
+    1,
+    1
+   ],
+   "field": "R",
+   "rows": 1023,
+   "entries": 16368
+  },
+  {
+   "el": [
+    1,
+    1
+   ],
+   "field": "m",
+   "rows": 1023,
+   "entries": 16347
+  },
+  {
+   "el": [
+    1,
+    1
+   ],
+   "field": "n",
+   "rows": 1022,
+   "entries": 16327
+  },
+  {
+   "el": [
+    1,
+    1
+   ],
+   "field": "W",
+   "rows": 1018,
+   "entries": 16288
+  },
+  {
+   "el": [
+    1,
+    1
+   ],
+   "field": "s",
+   "rows": 1017,
+   "entries": 16247
+  },
+  {
+   "el": [
+    1,
+    2
+   ],
+   "field": "R",
+   "rows": 736,
+   "entries": 11476
+  },
+  {
+   "el": [
+    1,
+    2
+   ],
+   "field": "m",
+   "rows": 598,
+   "entries": 8692
+  },
+  {
+   "el": [
+    1,
+    2
+   ],
+   "field": "n",
+   "rows": 592,
+   "entries": 8751
+  },
+  {
+   "el": [
+    1,
+    2
+   ],
+   "field": "W",
+   "rows": 548,
+   "entries": 8441
+  },
+  {
+   "el": [
+    1,
+    2
+   ],
+   "field": "s",
+   "rows": 540,
+   "entries": 7783
+  },
+  {
+   "el": [
+    2,
+    1
+   ],
+   "field": "R",
+   "rows": 1001,
+   "entries": 14616
+  },
+  {
+   "el": [
+    2,
+    1
+   ],
+   "field": "m",
+   "rows": 994,
+   "entries": 14286
+  },
+  {
+   "el": [
+    2,
+    1
+   ],
+   "field": "n",
+   "rows": 994,
+   "entries": 14392
+  },
+  {
+   "el": [
+    2,
+    1
+   ],
+   "field": "W",
+   "rows": 970,
+   "entries": 13486
+  },
+  {
+   "el": [
+    2,
+    1
+   ],
+   "field": "s",
+   "rows": 917,
+   "entries": 13820
+  },
+  {
+   "el": [
+    2,
+    2
+   ],
+   "field": "R",
+   "rows": 289,
+   "entries": 4309
+  },
+  {
+   "el": [
+    2,
+    2
+   ],
+   "field": "m",
+   "rows": 322,
+   "entries": 4362
+  },
+  {
+   "el": [
+    2,
+    2
+   ],
+   "field": "n",
+   "rows": 308,
+   "entries": 4316
+  },
+  {
+   "el": [
+    2,
+    2
+   ],
+   "field": "W",
+   "rows": 236,
+   "entries": 3392
+  },
+  {
+   "el": [
+    2,
+    2
+   ],
+   "field": "s",
+   "rows": 237,
+   "entries": 3386
+  }
+ ]
+}

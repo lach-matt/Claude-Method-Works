@@ -1,0 +1,15 @@
+17:50:26 g3s1 rc 0
+18:58:49 g3s1b rc 0
+19:13:34 g3row1 rc 0
+19:24:38 end 1 -2.0 1e-5 ../rig/gres/s1_sub2x_c*.npz|sub2x.npz rc 0
+19:43:19 end 1 -1.1 1e-6 ../rig/gres/s1_sub2x_c*.npz|sub2x.npz rc 0
+21:08:41 g3s2 0-14 rc 0
+21:15:15 g3s2 14-22 rc 137
+21:33:17 g3s2b 37-51 rc 0
+21:58:07 g3s2b 51-65 rc 0
+22:12:13 g3row2 rc 0
+22:23:47 end 2 -2.0 3e-5 ../rig/gres/s2_sub2x_c*.npz|sub2x.npz rc 0
+22:43:45 end 2 -1.1 3e-6 ../rig/gres/s2_sub2x_c*.npz|sub2x.npz rc 0
+23:07:30 g5diag 2 rc 0
+23:27:19 g5diag 27 rc 0
+23:39:32 g5diag 52 rc 0

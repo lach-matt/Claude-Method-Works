@@ -1,0 +1,41 @@
+10:34:18
+== v2_S210_0 cell [[0.9375, 1.0], [-1.0, -0.9375], [-0.25, -0.1875]] u [-1.1151010716126162, -1.1] v [0.5, 0.59375]
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phic/fl/gres5.py:433: RuntimeWarning: All-NaN slice encountered
+  [round(float(np.log10(np.nanmax(g1[v + '_Gmax'][:4]))), 3) for v in ('v0', 'v1', 'v2', 'v3', 'v4', 'v5')]), flush=True)
+gres5 cell 0: 187 s
+  gres 187 s, nodes in element 9
+  phic mu 1 nb 4: 72 s [44.81788947168428, 136.803460469131, 371.9062082409052, 1603.9671198413762] [44.81788947168428, 182.34454821519626, 806.0861249875777, 4288.301812030513]
+  phic mu 3e-06 nb 4: 438 s [44.81788947168435, 133.77326464450906, 267.6906241453119, 545.9740202710408, 1093.5283277985047] [44.81788947168435, 174.36391499190344, 538.5850293213277, 1655.3498856472195, 5163.051432551574]
+== v2_A10_1 cell [[-0.08589321374893188, -0.023393213748931885], [-1.0, -0.875], [-0.25, -0.125]] u [-2.150982872889533, -2.0000000762301466] v [0.5, 0.6875]
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phic/fl/gres5.py:433: RuntimeWarning: All-NaN slice encountered
+  [round(float(np.log10(np.nanmax(g1[v + '_Gmax'][:4]))), 3) for v in ('v0', 'v1', 'v2', 'v3', 'v4', 'v5')]), flush=True)
+gres5 cell 0: 182 s
+  gres 182 s, nodes in element 9
+  phic mu 1 nb 4: 64 s [1.5429681940672835, 8.568916728554724, 23.7773113752859, 109.38074191178993] [1.5429681940672835, 11.138972340581372, 60.73881747251222, 534.7838038938714]
+== v2_S201_2 cell [[-0.4913167357444763, -0.4288167357444763], [0.4375, 0.5625], [0.5, 0.625]] u [-3.865551878292539, -3.4896571038343516] v [2.65625, 2.84375]
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phic/fl/gres5.py:433: RuntimeWarning: All-NaN slice encountered
+  [round(float(np.log10(np.nanmax(g1[v + '_Gmax'][:4]))), 3) for v in ('v0', 'v1', 'v2', 'v3', 'v4', 'v5')]), flush=True)
+gres5 cell 0: 181 s
+  gres 181 s, nodes in element 9
+  phic mu 1 nb 4: 67 s [0.062446605718021964, 0.3504864648095091, 0.97845152181534, 4.335046276406254] [0.062446605718021964, 0.4500292988462642, 2.204384447543217, 15.409359774055552]
+== v2_A00_3 cell [[-0.8856707215309143, -0.8231707215309143], [-0.5625, -0.4375], [0.5, 0.625]] u [-7.958752971302518, -7.045924161793557] v [1.15625, 1.34375]
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phic/fl/gres5.py:433: RuntimeWarning: All-NaN slice encountered
+  [round(float(np.log10(np.nanmax(g1[v + '_Gmax'][:4]))), 3) for v in ('v0', 'v1', 'v2', 'v3', 'v4', 'v5')]), flush=True)
+gres5 cell 0: 201 s
+  gres 201 s, nodes in element 9
+  phic mu 1 nb 4: 65 s [0.009466364417974115, 0.0544156206076478, 0.16288920478871782, 0.8010856655261376] [0.009466364417974115, 0.0743728046496902, 0.42525609606974496, 4.15345103625086]
+exit2 0
+== v1_A10_0 cell [[-0.23471307754516602, -0.17221307754516602], [-1.0, -0.875], [-0.25, -0.125]] u [-2.608721412954454, -2.397693889263639] v [0.5, 0.6875]
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phic/fl/gres5.py:433: RuntimeWarning: All-NaN slice encountered
+  [round(float(np.log10(np.nanmax(g1[v + '_Gmax'][:4]))), 3) for v in ('v0', 'v1', 'v2', 'v3', 'v4', 'v5')]), flush=True)
+gres5 cell 0: 180 s
+  gres 180 s, nodes in element 9
+  phic mu 1 nb 4: 64 s [0.7485625092335056, 4.311700311523847, 12.199930509251873, 59.281457932177595] [0.7485625092335056, 5.63368337273243, 31.922342802295834, 315.14091868637223]
+== v1_A00_1 cell [[-0.8856707215309143, -0.8231707215309143], [-0.5625, -0.4375], [0.5, 0.625]] u [-7.958752971302518, -7.045924161793557] v [1.15625, 1.34375]
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phic/fl/gres5.py:433: RuntimeWarning: All-NaN slice encountered
+  [round(float(np.log10(np.nanmax(g1[v + '_Gmax'][:4]))), 3) for v in ('v0', 'v1', 'v2', 'v3', 'v4', 'v5')]), flush=True)
+gres5 cell 0: 187 s
+  gres 187 s, nodes in element 9
+  phic mu 1 nb 4: 51 s [0.00946643011961582, 0.0547020508952012, 0.1644136143876672, 0.8117650197877652] [0.00946643011961582, 0.0748373829219696, 0.43011618060007145, 4.205946512353532]
+exit 0
+11:06:39

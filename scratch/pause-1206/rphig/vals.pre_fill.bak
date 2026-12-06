@@ -1,0 +1,9 @@
+{"fixmd5": "0cb8e30e",
+ "fixmd5full": "0cb8e30eaf989b55a3b7b0cb1e7dcd11",
+ "wide_short": "720 values and 14,400 jet coefficients in 36 cover cells",
+ "wide_long": "720 values at 144 points and 14,400 jet coefficients in 36 cover cells (nine per element: corner, strip and interior), 0 outside, worst ratio 0.94",
+ "trace_summary": "That is not production's ĝ: paired in one process, phic's own stages cost 12.5–13.9 CPU-s per cell on either background, and PHI-C's provisional cell costs 13.0–13.9 today; production's ĝ adds only its own calls, 4.8–5.3 per interior cell. Like for like an interior cell costs about 1.3 times the provisional's (17.3–18.2 against 13.0–13.9), and these are today's rates (§5).",
+ "trace_long": "R-PHI-G traced it (`S/rphig/code_fix/t_trace.py AB`): in one process, one rectangle each, phic's own stages cost 12.95 and 13.89 CPU-s per cell (sides A, B) on PHI-C's provisional table and 12.93 and 12.48 on production-size prodbg, stage by stage alike; the provisional table's calls cost 0.2–0.3 CPU-s per batch, production's 38.7–42.2. So the difference from PHI-C's 10–12 is the machine as it now is (CPU-s per unit of work rise when the other cores' jobs share caches and memory bandwidth), or the rectangle, not production's ĝ; PHI-C's rate measured today is 13–14. The 18–23 per cell below is today's rate and should fall, by up to about a quarter, on a quieter machine.",
+ "trace_short": "phic's own stages cost the same on either background (12.5–13.9 CPU-s per cell, paired in one process); the difference from PHI-C's 10–12 is the machine's present state or the rectangle, not production's ĝ (`S/rphig/code_fix/t_trace.py AB`).",
+ "mem_summary": "XX",
+ "mem_long": "XX"}

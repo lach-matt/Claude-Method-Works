@@ -1,0 +1,18 @@
+You are WPH, the builder of work package H of SCOPE-R: the aggregate and the re-pin. Given outward enclosures of every constant (from the other packages), H forms the closing of thm:tl5-hfaleph4 and Appendix C's targets in outward-rounded scalar arithmetic and re-pins by the appendix's rule. It must exist and be validated before the proved inputs arrive, so that the re-pin is a run, not a project. Your directory is S/wph/.
+
+READ FIRST: notes/reports/SCOPE-R.md §1.1 rows T1–T5, A1 and C1–C4, §5 row H and §6 (D1–D3); proofs/P-APPC2.md (md5 443c510e) lines 1205–1253 (the targets), 1340–1410 (the rule, the rounding fl2 at 1349–1355, the (2, D*) precedent at 1361–1364, and the notes); notes/reports/PREFLIGHT.md §2 and §9 and notes/reviews/R-PREFLIGHT.md (the rule row and the same-floor row; the offset of the list maxima, 87 old 9774–9782 and 5620); the text: def:tl5-hfaleph-constants and eq:tl5-hfaleph-closing4 (old 11904–11934), thm:tl5-hfaleph4 (old 11929), lem:tl5-hf-linfty (old 4479) and whatever defines η₀'s coefficients R₀, r_M0, L_η and ϱ's coefficients R_ϱ, r_Mϱ, L_ϱ, c_r, 𝒞_ϱ, c_εM, ε̄ (SCOPE-R says R₀, r_M0 and L_η are built nowhere: find their definitions); the evaluator S/comb27/levelM_dz.py (md5 38c26247) and COMB27's records S/comb27/levelV_*_XSC.json.
+
+BUILD:
+- A1: η_ℵ, A_ℵ, B_ℵ, Y_ℵ, 𝔰_*^ℵ[𝔜], the closing and 𝔰_*^ℵ < 𝔰₁;
+- C3: ε_cl = 0.1/(K_c(S_F + S_M)), ε_* = 𝔰₁(1 + √0.9)/(4K_aW), f = sp·min(ε_cl, ε_*)/𝒞_f;
+- C4: ϱ = min((1 − sp)ε̄/(c_r𝒞_ϱε + c_εMη₀), (r/2)/(R_ϱ + r_Mϱ), 𝔰₁/L_ϱ) with its coefficients, ϱ_t = ϱ/10;
+- T5: η₀ = min(𝔰₁/2, (r/2)/(R₀ + r_M0), 𝔰₁/L_η) with its coefficients built;
+- the per-element targets f_ij = f e^(φ_ij/2) and ϱ_ij = ϱ_t/(2𝒢^ϱ_ij) (eq:appc-target);
+- the re-pin: the rule (which row; bound/10 rounded down; fl2), every quantity an outward Ball or exact rational, every input carrying a label (PROVED, MIXED, FLOAT) and the output the weakest of its inputs.
+Transcribe each from the current chapter and P-APPC2 symbol by symbol with line numbers. The inputs come in as a single record (one JSON per case) whose schema you define and document, so that the other packages' outputs can be written into it.
+
+VALIDATE: fed the evaluator's own float inputs from COMB27's records (and, for the free choice, the evaluator's per-row values), H must reproduce the records' targets and pins exactly or to the last rounding, in all four cases, including the rule row and the same-floor row R-PREFLIGHT describes. Any difference is a finding: attribute it to the text, the appendix or the evaluator.
+
+SELFTESTS with negative controls (a planted inversion of a rounding direction, a dropped term, a wrong row must each be caught). Report what H needs from every other package (names, units, the case choices), as a table.
+
+Report name: WPH.

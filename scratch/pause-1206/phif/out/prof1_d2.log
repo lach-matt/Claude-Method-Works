@@ -1,0 +1,101 @@
+{"deep": 2, "wall": 564.9442849159241, "cpu": 312.23003500000004, "maxrss": 1167.37109375, "tm": {"deep": 2, "jets": 1.3514058589935303, "ptab": 0.42081594467163086, "sideA": {"irho_rinv4_cells": 1, "stage1_W": 353.9666121006012, "stage1_A": 123.48563957214355, "stage2t": 84.86158180236816, "stage2t_X": 10.561987400054932, "stage2t_prep": 39.537474632263184, "stage2t_boxes": 31.607385635375977}, "sideA_total": 563.1591203212738, "total": 564.9379386901855}, "Gmax": [44.81550159056902, 133.76374245065767, 267.72138048161383, 546.1453819610841, 1094.096362649243], "Gw": [44.81550159056902, 174.34491896314262, 538.6453863099225, 1656.452396314456, 5171.835022148979]}
+         199093813 function calls (199078309 primitive calls) in 564.944 seconds
+
+   Ordered by: cumulative time
+   List reduced from 1726 to 45 due to restriction <45>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.004    0.004  564.944  564.944 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/code/phic.py:1111(gphi_cells)
+        1    0.000    0.000  477.452  477.452 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/code/phic.py:298(stage1)
+    11615    6.291    0.001  421.249    0.036 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/code/eng/che.py:306(lie)
+   6248/8    0.890    0.000  353.965   44.246 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/code/phic.py:315(dfs)
+  1044088    2.870    0.000  294.560    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/code/eng/che.py:230(tmul)
+  1327656    9.365    0.000  294.526    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/code/eng/che.py:43(mul)
+   664415   27.740    0.000  240.093    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/code/eng/bjet.py:129(__mul__)
+   172400    0.711    0.000  128.389    0.001 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/code/eng/che.py:237(der)
+    781/1    0.435    0.001  123.485  123.485 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/code/phic.py:342(adfs)
+   136200    8.010    0.000  111.452    0.001 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/code/eng/bjet.py:213(d)
+     5380    0.223    0.000   95.497    0.018 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/code/eng/che.py:335(dvec)
+        1   13.450   13.450   84.862   84.862 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/code/phic.py:888(stage2t)
+  1164230    5.144    0.000   81.155    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/code/eng/tmk.py:343(__mul__)
+  1130126   32.300    0.000   69.585    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/code/eng/tmk.py:328(_scal)
+  1543150   32.426    0.000   53.580    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/code/eng/ball.py:123(__mul__)
+   664221    3.278    0.000   48.181    0.000 /usr/local/lib/python3.13/site-packages/numpy/lib/_arraysetops_impl.py:145(unique)
+  9170208   31.889    0.000   46.598    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/code/eng/ball.py:37(__init__)
+     6248    3.147    0.001   46.470    0.007 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/code/phic.py:225(frame_comps)
+   664221   22.357    0.000   43.686    0.000 /usr/local/lib/python3.13/site-packages/numpy/lib/_arraysetops_impl.py:350(_unique1d)
+  4070000   16.536    0.000   37.023    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/code/eng/ball.py:55(__getitem__)
+  1328686   18.173    0.000   35.738    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/code/eng/bjet.py:45(_nz)
+   883181    2.849    0.000   34.653    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/code/eng/che.py:52(add)
+  3320095    2.203    0.000   34.321    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/code/eng/che.py:39(tr)
+   240756    0.737    0.000   34.221    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/code/eng/che.py:251(dA)
+  1198684    6.889    0.000   32.118    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/code/eng/bjet.py:222(trunc)
+   632785   13.167    0.000   31.913    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/code/eng/ball.py:75(segsum)
+     2464    0.015    0.000   28.020    0.011 /usr/local/lib/python3.13/site-packages/scipy/sparse/_base.py:1006(__matmul__)
+     2464    0.024    0.000   27.930    0.011 /usr/local/lib/python3.13/site-packages/scipy/sparse/_base.py:875(_matmul_dispatch)
+     2442    0.090    0.000   27.894    0.011 /usr/local/lib/python3.13/site-packages/scipy/sparse/_compressed.py:399(_matmul_multivector)
+  7094116   26.344    0.000   26.344    0.000 {method 'reduce' of 'numpy.ufunc' objects}
+     2442   26.152    0.011   26.152    0.011 {built-in method scipy.sparse._sparsetools.csr_matvecs}
+  4454850    5.983    0.000   24.972    0.000 {method 'any' of 'numpy.ndarray' objects}
+   772662    2.541    0.000   22.066    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/code/eng/bjet.py:110(__add__)
+  4455088    4.310    0.000   18.990    0.000 /usr/local/lib/python3.13/site-packages/numpy/_core/_methods.py:55(_any)
+  1795154    6.913    0.000   17.975    0.000 /usr/local/lib/python3.13/site-packages/numpy/lib/_stride_tricks_impl.py:540(broadcast_shapes)
+   760078    8.624    0.000   16.631    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/code/eng/ball.py:110(__add__)
+       75   14.282    0.190   14.809    0.197 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/code/phic.py:854(_mulx)
+  3033202   14.268    0.000   14.268    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/code/eng/ball.py:25(_up)
+  1140726    3.046    0.000   12.230    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/code/eng/ball.py:54(copy)
+   664221    2.219    0.000   12.080    0.000 /usr/local/lib/python3.13/site-packages/numpy/_core/fromnumeric.py:3325(prod)
+ 26751621   11.962    0.000   11.962    0.000 {built-in method numpy.asarray}
+   664226    9.488    0.000   11.024    0.000 /usr/local/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:1413(diff)
+  2542429    3.206    0.000   10.237    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/code/eng/tmk.py:198(_like)
+  1265943    4.564    0.000    9.891    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/code/eng/tmk.py:220(__getitem__)
+   664222    4.510    0.000    9.861    0.000 /usr/local/lib/python3.13/site-packages/numpy/_core/fromnumeric.py:66(_wrapreduction)
+
+
+
+         199093813 function calls (199078309 primitive calls) in 564.944 seconds
+
+   Ordered by: internal time
+   List reduced from 1726 to 35 due to restriction <35>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+  1543150   32.426    0.000   53.580    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/code/eng/ball.py:123(__mul__)
+  1130126   32.300    0.000   69.585    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/code/eng/tmk.py:328(_scal)
+  9170208   31.889    0.000   46.598    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/code/eng/ball.py:37(__init__)
+   664415   27.740    0.000  240.093    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/code/eng/bjet.py:129(__mul__)
+  7094116   26.344    0.000   26.344    0.000 {method 'reduce' of 'numpy.ufunc' objects}
+     2442   26.152    0.011   26.152    0.011 {built-in method scipy.sparse._sparsetools.csr_matvecs}
+   664221   22.357    0.000   43.686    0.000 /usr/local/lib/python3.13/site-packages/numpy/lib/_arraysetops_impl.py:350(_unique1d)
+  1328686   18.173    0.000   35.738    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/code/eng/bjet.py:45(_nz)
+  4070000   16.536    0.000   37.023    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/code/eng/ball.py:55(__getitem__)
+       75   14.282    0.190   14.809    0.197 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/code/phic.py:854(_mulx)
+  3033202   14.268    0.000   14.268    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/code/eng/ball.py:25(_up)
+        1   13.450   13.450   84.862   84.862 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/code/phic.py:888(stage2t)
+   632785   13.167    0.000   31.913    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/code/eng/ball.py:75(segsum)
+ 26751621   11.962    0.000   11.962    0.000 {built-in method numpy.asarray}
+   664226    9.488    0.000   11.024    0.000 /usr/local/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:1413(diff)
+  1327656    9.365    0.000  294.526    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/code/eng/che.py:43(mul)
+      127    8.796    0.069    8.797    0.069 /usr/local/lib/python3.13/site-packages/numpy/_core/shape_base.py:378(stack)
+   760078    8.624    0.000   16.631    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/code/eng/ball.py:110(__add__)
+  1992639    8.057    0.000    8.057    0.000 {method 'reduceat' of 'numpy.ufunc' objects}
+   136200    8.010    0.000  111.452    0.001 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/code/eng/bjet.py:213(d)
+  1164549    7.596    0.000    7.596    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/code/eng/tmk.py:143(rupm)
+  1795154    6.913    0.000   17.975    0.000 /usr/local/lib/python3.13/site-packages/numpy/lib/_stride_tricks_impl.py:540(broadcast_shapes)
+  1198684    6.889    0.000   32.118    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/code/eng/bjet.py:222(trunc)
+      132    6.738    0.051    7.077    0.054 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/code/phic.py:877(_tt_apply)
+  1795155    6.559    0.000    7.185    0.000 /usr/local/lib/python3.13/site-packages/numpy/lib/_stride_tricks_impl.py:520(_broadcast_shape)
+    11615    6.291    0.001  421.249    0.036 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/code/eng/che.py:306(lie)
+   878724    6.183    0.000    7.863    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/code/eng/ball.py:57(__setitem__)
+  4454850    5.983    0.000   24.972    0.000 {method 'any' of 'numpy.ndarray' objects}
+  1158942    5.980    0.000    7.931    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/code/eng/tmk.py:224(__setitem__)
+      704    5.753    0.008    6.549    0.009 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/code/phic.py:864(_lin_abs)
+  2666506    5.359    0.000    7.531    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/code/eng/tmk.py:173(__init__)
+  1164230    5.144    0.000   81.155    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/code/eng/tmk.py:343(__mul__)
+  4257615    4.773    0.000    4.773    0.000 {built-in method numpy.empty}
+  1265943    4.564    0.000    9.891    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/code/eng/tmk.py:220(__getitem__)
+   664222    4.510    0.000    9.861    0.000 /usr/local/lib/python3.13/site-packages/numpy/_core/fromnumeric.py:66(_wrapreduction)
+
+
+
+RUSAGE cpu 312.3 s wall 565.4 s maxrss 1167 MB
+EXIT 0 after 566 s

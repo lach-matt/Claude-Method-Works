@@ -1,0 +1,8 @@
+jets order 3: 0.6 s; G^Phi from them 80.3 s ['0.236507/0.236507', '1.49452/1.82252', '4.00086/8.71699', '16.6235/48.6432']
+jets order 4: 0.6 s; G^Phi from them 70.3 s ['0.236507/0.236507', '1.49452/1.82252', '4.00086/8.71699', '16.6235/48.6432']
+jets order 5: 0.8 s; G^Phi from them 59.9 s ['0.236507/0.236507', '1.49452/1.82252', '4.00086/8.71699', '16.6235/48.6432']
+order 4 vs 3: largest relative difference over the words 4.68e-15
+order 5 vs 3: largest relative difference over the words 9.47e-15
+CPU s 119.8
+RUSAGE cpu 119.8 s wall 213.2 s maxrss 857 MB
+EXIT 0 after 213 s

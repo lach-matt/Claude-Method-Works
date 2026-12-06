@@ -1,0 +1,42 @@
+K = 1
+  mul    contained True  median rad/|f| 7.63e-03
+  recip  contained True  median rad/|f| 8.26e-03
+  exp    contained True  median rad/|f| 2.37e-02
+  log    contained True  median rad/|f| 6.58e-02
+  pow    contained True  median rad/|f| 1.59e-02
+  sqrt   contained True  median rad/|f| 8.87e-04
+  sinh   contained True  median rad/|f| 5.63e-02
+  div    contained True  median rad/|f| 7.79e-02
+  einsum contained True
+K = 2
+  mul    contained True  median rad/|f| 1.32e-04
+  recip  contained True  median rad/|f| 7.23e-04
+  exp    contained True  median rad/|f| 1.56e-03
+  log    contained True  median rad/|f| 9.76e-03
+  pow    contained True  median rad/|f| 1.62e-03
+  sqrt   contained True  median rad/|f| 3.80e-05
+  sinh   contained True  median rad/|f| 3.88e-03
+  div    contained True  median rad/|f| 1.60e-02
+  einsum contained True
+K = 3
+  mul    contained True  median rad/|f| 4.00e-15
+  recip  contained True  median rad/|f| 6.34e-05
+  exp    contained True  median rad/|f| 7.75e-05
+  log    contained True  median rad/|f| 1.55e-03
+  pow    contained True  median rad/|f| 1.58e-04
+  sqrt   contained True  median rad/|f| 2.05e-06
+  sinh   contained True  median rad/|f| 1.99e-04
+  div    contained True  median rad/|f| 3.22e-03
+  einsum contained True
+K = 4
+  mul    contained True  median rad/|f| 5.49e-15
+  recip  contained True  median rad/|f| 5.58e-06
+  exp    contained True  median rad/|f| 3.08e-06
+  log    contained True  median rad/|f| 2.55e-04
+  pow    contained True  median rad/|f| 1.49e-05
+  sqrt   contained True  median rad/|f| 1.24e-07
+  sinh   contained True  median rad/|f| 8.00e-06
+  div    contained True  median rad/|f| 6.51e-04
+  einsum contained True
+tmk selftest passed
+JOBEND rc=0 wall=2s maxrss=54MB

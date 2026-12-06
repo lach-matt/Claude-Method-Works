@@ -1,0 +1,15 @@
+seed 2 dom S K 3 h 2^-4: 8 cells (4 hot); node k3 max 1463.43
+time 3131.1s (391.39 s/cell), maxrss 403 MB; containment violations 0
+  L1   cell/node ratio median 144 max 2.23e+03   (node max 6.902, cell max 65.98)
+  L2   cell/node ratio median 17.6 max 46.7   (node max 131.2, cell max 1716)
+  L3   cell/node ratio median 6.74 max 13.6   (node max 2.272e+04, cell max 1.038e+05)
+  LR0  cell/node ratio median 2.04 max 210   (node max 4.814, cell max 5.708)
+  LR1  cell/node ratio median 135 max 2.29e+03   (node max 3.553, cell max 55.53)
+  LR2  cell/node ratio median 27.9 max 58.4   (node max 151.5, cell max 1407)
+  LR3  cell/node ratio median 6.51 max 12.7   (node max 2.617e+04, cell max 1.169e+05)
+  H0   cell/node ratio median 3.82e+03 max 3.42e+06   (node max 0.1444, cell max 0.1836)
+  H1   cell/node ratio median 4.8e+04 max 1.51e+05   (node max 0.1907, cell max 0.7516)
+  H2   cell/node ratio median 2.94e+03 max 2.77e+04   (node max 0.9725, cell max 13.1)
+  k3 cell/node ratio: 5.048, 5.207, 3.24, 3.149, 3.145, 1.028, 1.019, 3.484
+  k3 cell max 7386.71, node max over the picked 1463.43
+JOBEND rc=0 wall=3134s maxrss=403MB

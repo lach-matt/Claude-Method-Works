@@ -1,0 +1,80 @@
+global chart cells.CHART: xa np.float64(-9.104979868664035), xb np.float64(-4.6052701709914245), h np.float64(2.2498548488363053), va 0.5, vb 3.5
+
+== case (1, D_A), layout 1A (n_xi 2, n_v 2), region D_A: u* = -2, v* = 7/2; final for segments 0-5 (s1A.cfg)
+   kappa = kappa' = 1/4 admissible: True (kappa'(v* - 1/2) = 3/4 < u* + 10 = 8; kappa(u* + 10) = 2 < v* - 1/2 = 3)
+   kappa = kappa' = 1/100 admissible: True (kappa'(v* - 1/2) = 3/100 < u* + 10 = 8; kappa(u* + 10) = 2/25 < v* - 1/2 = 3)
+   element (1,1): U = xi [xi0, -1591/200] x v [1/2, 163/80]; u_lo -10.000000; corner in D^kappa: kappa = 1/4 True, 1/100 True -> kappa = 1/100: NEEDS TARGETS; U_ij inside D^kappa: False / True; tau_1, tau_2 at the corner (kappa = 1/100): -10.0000, 0.5000; phi_11 = 0
+      thresholds: kappa'_ij none (v_lo = 1/2), kappa_ij none (u_lo = -10)
+      cells at (2^-5, 2^-4, 2^-4): global chart 9 x 9 x 16 = 1296 (phic.element_grid (9, 9, 8) = 1296); element chart (h_i 607/1000, h'_j 16231/20000) 31 x 16 x 16 = 7936
+   element (1,2): U = xi [xi0, -1591/200] x v [157/80, 7/2]; u_lo -10.000000; corner in D^kappa: kappa = 1/4 True, 1/100 True -> kappa = 1/100: NEEDS TARGETS; U_ij inside D^kappa: False / False; tau_1, tau_2 at the corner (kappa = 1/100): -9.9854, 1.9625
+      thresholds: kappa'_ij [5.470085, 5.470085], kappa_ij none (u_lo = -10)
+      cells at (2^-5, 2^-4, 2^-4): global chart 9 x 9 x 16 = 1296 (phic.element_grid (9, 9, 8) = 1296); element chart (h_i 607/1000, h'_j 8543/10000) 31 x 15 x 16 = 7440
+   element (2,1): U = xi [-1613/200, xiA] x v [1/2, 163/80]; u_lo [-4.181156, -4.181156]; corner in D^kappa: kappa = 1/4 True, 1/100 True -> kappa = 1/100: NEEDS TARGETS; U_ij inside D^kappa: False / False; tau_1, tau_2 at the corner (kappa = 1/100): -4.1812, 0.5582
+      thresholds: kappa'_ij none (v_lo = 1/2), kappa_ij [0.515566, 0.515566]
+      cells at (2^-5, 2^-4, 2^-4): global chart 9 x 9 x 16 = 1296 (phic.element_grid (9, 9, 8) = 1296); element chart (h_i 161/250, h'_j 16231/20000) 29 x 16 x 16 = 7424
+   element (2,2): U = xi [-1613/200, xiA] x v [157/80, 7/2]; u_lo [-4.181156, -4.181156]; corner in D^kappa: kappa = 1/4 True, 1/100 True -> kappa = 1/100: NEEDS TARGETS; U_ij inside D^kappa: False / False; tau_1, tau_2 at the corner (kappa = 1/100): -4.1665, 2.0207
+      thresholds: kappa'_ij [1.491389, 1.491389], kappa_ij [0.264228, 0.264228]
+      cells at (2^-5, 2^-4, 2^-4): global chart 9 x 9 x 16 = 1296 (phic.element_grid (9, 9, 8) = 1296); element chart (h_i 161/250, h'_j 8543/10000) 29 x 15 x 16 = 6960
+   at kappa = kappa' = 1/4 the elements needing targets are [(1, 1), (1, 2), (2, 1), (2, 2)]: 5184 cells (global), 29760 (element)
+   total over the elements that need targets (kappa = 1/100): 5184 cells (global-chart widths, PHI-C's), 29760 (element-chart widths); at 9-10 CPU-s per cell: 13.0-14.4 CPU-hours (global), 74.4-82.7 (element)
+
+== case (2, D*), layout 2S (n_xi 2, n_v 2), region D*: u* = -11/10, v* = 7/2; provisional (P-APPC2 line 1309)
+   kappa = kappa' = 1/4 admissible: True (kappa'(v* - 1/2) = 3/4 < u* + 10 = 89/10; kappa(u* + 10) = 89/40 < v* - 1/2 = 3)
+   kappa = kappa' = 1/100 admissible: True (kappa'(v* - 1/2) = 3/100 < u* + 10 = 89/10; kappa(u* + 10) = 89/1000 < v* - 1/2 = 3)
+   element (1,1): U = xi [xi0, -1687/250] x v [1/2, 163/80]; u_lo -10.000000; corner in D^kappa: kappa = 1/4 True, 1/100 True -> kappa = 1/100: NEEDS TARGETS; U_ij inside D^kappa: False / True; tau_1, tau_2 at the corner (kappa = 1/100): -10.0000, 0.5000; phi_11 = 0
+      thresholds: kappa'_ij none (v_lo = 1/2), kappa_ij none (u_lo = -10)
+      cells at (2^-5, 2^-4, 2^-4): global chart 17 x 9 x 16 = 2448 (phic.element_grid (17, 9, 8) = 2448); element chart (h_i 2489/2000, h'_j 16231/20000) 31 x 16 x 16 = 7936
+   element (1,2): U = xi [xi0, -1687/250] x v [157/80, 7/2]; u_lo -10.000000; corner in D^kappa: kappa = 1/4 True, 1/100 True -> kappa = 1/100: NEEDS TARGETS; U_ij inside D^kappa: False / False; tau_1, tau_2 at the corner (kappa = 1/100): -9.9854, 1.9625
+      thresholds: kappa'_ij [6.085470, 6.085470], kappa_ij none (u_lo = -10)
+      cells at (2^-5, 2^-4, 2^-4): global chart 17 x 9 x 16 = 2448 (phic.element_grid (17, 9, 8) = 2448); element chart (h_i 2489/2000, h'_j 8543/10000) 31 x 15 x 16 = 7440
+   element (2,1): U = xi [-1743/250, xiS] x v [1/2, 163/80]; u_lo [-2.066353, -2.066352]; corner in D^kappa: kappa = 1/4 True, 1/100 True -> kappa = 1/100: NEEDS TARGETS; U_ij inside D^kappa: False / False; tau_1, tau_2 at the corner (kappa = 1/100): -2.0664, 0.5793
+      thresholds: kappa'_ij none (v_lo = 1/2), kappa_ij [0.378136, 0.378136]
+      cells at (2^-5, 2^-4, 2^-4): global chart 17 x 9 x 16 = 2448 (phic.element_grid (17, 9, 8) = 2448); element chart (h_i 329/250, h'_j 16231/20000) 29 x 16 x 16 = 7424
+   element (2,2): U = xi [-1743/250, xiS] x v [157/80, 7/2]; u_lo [-2.066353, -2.066352]; corner in D^kappa: kappa = 1/4 False, 1/100 True -> kappa = 1/100: NEEDS TARGETS; U_ij inside D^kappa: False / False; tau_1, tau_2 at the corner (kappa = 1/100): -2.0517, 2.0418
+      thresholds: kappa'_ij [0.660754, 0.660754], kappa_ij [0.193795, 0.193795]
+      cells at (2^-5, 2^-4, 2^-4): global chart 17 x 9 x 16 = 2448 (phic.element_grid (17, 9, 8) = 2448); element chart (h_i 329/250, h'_j 8543/10000) 29 x 15 x 16 = 6960
+   at kappa = kappa' = 1/4 the elements needing targets are [(1, 1), (1, 2), (2, 1)]: 7344 cells (global), 22800 (element)
+   total over the elements that need targets (kappa = 1/100): 9792 cells (global-chart widths, PHI-C's), 29760 (element-chart widths); at 9-10 CPU-s per cell: 24.5-27.2 CPU-hours (global), 74.4-82.7 (element)
+
+== case (1, D*), layout 1S (n_xi 3, n_v 2), region D*: u* = -11/10, v* = 7/2; provisional (P-APPC2 line 1309)
+   kappa = kappa' = 1/4 admissible: True (kappa'(v* - 1/2) = 3/4 < u* + 10 = 89/10; kappa(u* + 10) = 89/40 < v* - 1/2 = 3)
+   kappa = kappa' = 1/100 admissible: True (kappa'(v* - 1/2) = 3/100 < u* + 10 = 89/10; kappa(u* + 10) = 89/1000 < v* - 1/2 = 3)
+   element (1,1): U = xi [xi0, -1507/200] x v [1/2, 163/80]; u_lo -10.000000; corner in D^kappa: kappa = 1/4 True, 1/100 True -> kappa = 1/100: NEEDS TARGETS; U_ij inside D^kappa: False / True; tau_1, tau_2 at the corner (kappa = 1/100): -10.0000, 0.5000; phi_11 = 0
+      thresholds: kappa'_ij none (v_lo = 1/2), kappa_ij none (u_lo = -10)
+      cells at (2^-5, 2^-4, 2^-4): global chart 12 x 9 x 16 = 1728 (phic.element_grid (12, 9, 8) = 1728); element chart (h_i 829/1000, h'_j 16231/20000) 31 x 16 x 16 = 7936
+   element (1,2): U = xi [xi0, -1507/200] x v [157/80, 7/2]; u_lo -10.000000; corner in D^kappa: kappa = 1/4 True, 1/100 True -> kappa = 1/100: NEEDS TARGETS; U_ij inside D^kappa: False / False; tau_1, tau_2 at the corner (kappa = 1/100): -9.9854, 1.9625
+      thresholds: kappa'_ij [6.085470, 6.085470], kappa_ij none (u_lo = -10)
+      cells at (2^-5, 2^-4, 2^-4): global chart 12 x 9 x 16 = 1728 (phic.element_grid (12, 9, 8) = 1728); element chart (h_i 829/1000, h'_j 8543/10000) 31 x 15 x 16 = 7440
+   element (2,1): U = xi [-1537/200, -1207/200] x v [1/2, 163/80]; u_lo [-3.175470, -3.175470]; corner in D^kappa: kappa = 1/4 True, 1/100 True -> kappa = 1/100: NEEDS TARGETS; U_ij inside D^kappa: False / True; tau_1, tau_2 at the corner (kappa = 1/100): -3.1755, 0.5682
+      thresholds: kappa'_ij none (v_lo = 1/2), kappa_ij [0.439591, 0.439591]
+      cells at (2^-5, 2^-4, 2^-4): global chart 12 x 9 x 16 = 1728 (phic.element_grid (12, 9, 8) = 1728); element chart (h_i 917/1000, h'_j 16231/20000) 29 x 16 x 16 = 7424
+   element (2,2): U = xi [-1537/200, -1207/200] x v [157/80, 7/2]; u_lo [-3.175470, -3.175470]; corner in D^kappa: kappa = 1/4 False, 1/100 True -> kappa = 1/100: NEEDS TARGETS; U_ij inside D^kappa: False / False; tau_1, tau_2 at the corner (kappa = 1/100): -3.1608, 2.0307
+      thresholds: kappa'_ij [1.419124, 1.419125], kappa_ij [0.225290, 0.225290]
+      cells at (2^-5, 2^-4, 2^-4): global chart 12 x 9 x 16 = 1728 (phic.element_grid (12, 9, 8) = 1728); element chart (h_i 917/1000, h'_j 8543/10000) 29 x 15 x 16 = 6960
+   element (3,1): U = xi [-1237/200, xiS] x v [1/2, 163/80]; u_lo [-1.485413, -1.485411]; corner in D^kappa: kappa = 1/4 True, 1/100 True -> kappa = 1/100: NEEDS TARGETS; U_ij inside D^kappa: False / False; tau_1, tau_2 at the corner (kappa = 1/100): -1.4854, 0.5851
+      thresholds: kappa'_ij none (v_lo = 1/2), kappa_ij [0.352336, 0.352337]
+      cells at (2^-5, 2^-4, 2^-4): global chart 12 x 9 x 16 = 1728 (phic.element_grid (12, 9, 8) = 1728); element chart (h_i 439/500, h'_j 16231/20000) 29 x 16 x 16 = 7424
+   element (3,2): U = xi [-1237/200, xiS] x v [157/80, 7/2]; u_lo [-1.485413, -1.485411]; corner in D^kappa: kappa = 1/4 False, 1/100 True -> kappa = 1/100: NEEDS TARGETS; U_ij inside D^kappa: False / False; tau_1, tau_2 at the corner (kappa = 1/100): -1.4708, 2.0476
+      thresholds: kappa'_ij [0.263529, 0.263530], kappa_ij [0.180572, 0.180572]
+      cells at (2^-5, 2^-4, 2^-4): global chart 12 x 9 x 16 = 1728 (phic.element_grid (12, 9, 8) = 1728); element chart (h_i 439/500, h'_j 8543/10000) 29 x 15 x 16 = 6960
+   at kappa = kappa' = 1/4 the elements needing targets are [(1, 1), (1, 2), (2, 1), (3, 1)]: 6912 cells (global), 30224 (element)
+   total over the elements that need targets (kappa = 1/100): 10368 cells (global-chart widths, PHI-C's), 44144 (element-chart widths); at 9-10 CPU-s per cell: 25.9-28.8 CPU-hours (global), 110.4-122.6 (element)
+
+== case (2, D_A), layout 2A (n_xi 2, n_v 2), region D_A: u* = -2, v* = 7/2; provisional; layout of (1, D_A)
+   kappa = kappa' = 1/4 admissible: True (kappa'(v* - 1/2) = 3/4 < u* + 10 = 8; kappa(u* + 10) = 2 < v* - 1/2 = 3)
+   kappa = kappa' = 1/100 admissible: True (kappa'(v* - 1/2) = 3/100 < u* + 10 = 8; kappa(u* + 10) = 2/25 < v* - 1/2 = 3)
+   element (1,1): U = xi [xi0, -1591/200] x v [1/2, 163/80]; u_lo -10.000000; corner in D^kappa: kappa = 1/4 True, 1/100 True -> kappa = 1/100: NEEDS TARGETS; U_ij inside D^kappa: False / True; tau_1, tau_2 at the corner (kappa = 1/100): -10.0000, 0.5000; phi_11 = 0
+      thresholds: kappa'_ij none (v_lo = 1/2), kappa_ij none (u_lo = -10)
+      cells at (2^-5, 2^-4, 2^-4): global chart 9 x 9 x 16 = 1296 (phic.element_grid (9, 9, 8) = 1296); element chart (h_i 607/1000, h'_j 16231/20000) 31 x 16 x 16 = 7936
+   element (1,2): U = xi [xi0, -1591/200] x v [157/80, 7/2]; u_lo -10.000000; corner in D^kappa: kappa = 1/4 True, 1/100 True -> kappa = 1/100: NEEDS TARGETS; U_ij inside D^kappa: False / False; tau_1, tau_2 at the corner (kappa = 1/100): -9.9854, 1.9625
+      thresholds: kappa'_ij [5.470085, 5.470085], kappa_ij none (u_lo = -10)
+      cells at (2^-5, 2^-4, 2^-4): global chart 9 x 9 x 16 = 1296 (phic.element_grid (9, 9, 8) = 1296); element chart (h_i 607/1000, h'_j 8543/10000) 31 x 15 x 16 = 7440
+   element (2,1): U = xi [-1613/200, xiA] x v [1/2, 163/80]; u_lo [-4.181156, -4.181156]; corner in D^kappa: kappa = 1/4 True, 1/100 True -> kappa = 1/100: NEEDS TARGETS; U_ij inside D^kappa: False / False; tau_1, tau_2 at the corner (kappa = 1/100): -4.1812, 0.5582
+      thresholds: kappa'_ij none (v_lo = 1/2), kappa_ij [0.515566, 0.515566]
+      cells at (2^-5, 2^-4, 2^-4): global chart 9 x 9 x 16 = 1296 (phic.element_grid (9, 9, 8) = 1296); element chart (h_i 161/250, h'_j 16231/20000) 29 x 16 x 16 = 7424
+   element (2,2): U = xi [-1613/200, xiA] x v [157/80, 7/2]; u_lo [-4.181156, -4.181156]; corner in D^kappa: kappa = 1/4 True, 1/100 True -> kappa = 1/100: NEEDS TARGETS; U_ij inside D^kappa: False / False; tau_1, tau_2 at the corner (kappa = 1/100): -4.1665, 2.0207
+      thresholds: kappa'_ij [1.491389, 1.491389], kappa_ij [0.264228, 0.264228]
+      cells at (2^-5, 2^-4, 2^-4): global chart 9 x 9 x 16 = 1296 (phic.element_grid (9, 9, 8) = 1296); element chart (h_i 161/250, h'_j 8543/10000) 29 x 15 x 16 = 6960
+   at kappa = kappa' = 1/4 the elements needing targets are [(1, 1), (1, 2), (2, 1), (2, 2)]: 5184 cells (global), 29760 (element)
+   total over the elements that need targets (kappa = 1/100): 5184 cells (global-chart widths, PHI-C's), 29760 (element-chart widths); at 9-10 CPU-s per cell: 13.0-14.4 CPU-hours (global), 74.4-82.7 (element)
+[cpujob] exit 0, wall 1.8 s, cpu 0.3 s (user 0.3, sys 0.0), maxrss 45 MB

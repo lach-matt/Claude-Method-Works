@@ -1,0 +1,11 @@
+# COMB27 environments (G0V_ENV of runC.sh; every run also gets runC.sh's fixed settings and variant q_dDK)
+ZSC_X  = SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_CSTAR=0.375 SK_YT=1 SK_YP=1 SK_X1=2 SK_JNT=1 P27_S4=1 P27_S2=1 SL_SCH=2 SL_K1L2=1 DZ_PATCH=dz1pt,ztpt,dz2,zfr
+ZSY_X  = SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375 SK_YT=1 SK_YP=1 SK_X1=2 SK_JNT=1 P27_S4=1 P27_S2=1 SL_SCH=2 SL_K1L2=1 DZ_PATCH=dz1pt,ztpt,dz2,zfr
+L6_X   = SH_ROT=1 SH_CSTAR=0.375 SK_JNT=1 SK_ULO=0.11181 SL_SCH=2 SL_K1L2=1 DZ_PATCH=dz1pt,ztpt,dz2,zfr
+C1     = round 27's _MA env, DZ_PATCH unset
+C2     = SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_CSTAR=0.375 DZ_PATCH=dz1pt,ztpt,dz2,zfrmax   (= DZ-FIX2's ZSC_PT)
+C2G    = SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_CSTAR=0.375 DZ_PATCH=dz1pt,ztpt,dz2,zfr      (= DZ-FIX2's ZSC_PTG)
+cases (S N U MU): 1 4 -2.0 1e-05 | 2 4 -2.0 3e-05 | 1 4 -1.1 1e-06 | 2 4 -1.1 3e-06 ; level six the same with N = 6
+LSC    = SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_CSTAR=0.375 SK_YT=1 SK_YP=1 SK_X1=2 SK_JNT=1 P27_S4=1 P27_S2=1 SL_SCH=2 SL_K1L2=1   (the levers alone, ZSC; factorial cell)
+PSC    = SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_CSTAR=0.375 DZ_PATCH=dz1pt,ztpt,dz2,zfr   (the patch alone, ZSC, D_A; factorial cell)
+PSY    = SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375 DZ_PATCH=dz1pt,ztpt,dz2,zfr   (the patch alone, ZSY; factorial cell)

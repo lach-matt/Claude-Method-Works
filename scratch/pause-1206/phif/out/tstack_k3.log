@@ -1,0 +1,9 @@
+ball_perq {"stage1_W": 32.621861934661865, "stage1_A": 1.9550576210021973, "cpu_stage1_W": 17.037128325, "cpu_stage1_A": 0.8860128630000013}
+ball_stack {"stage1_W": 6.978173017501831, "stage1_A": 2.0334503650665283, "cpu_stage1_W": 3.750790641000002, "cpu_stage1_A": 1.234896256999999}
+tmk {"stage1_W": 58.27298378944397, "stage1_A": 1.7857396602630615, "cpu_stage1_W": 31.825605498999998, "cpu_stage1_A": 1.069505307}
+k 0 {"max_dmid": 0.0, "max_rel_drad": 0.0, "min_rad_diff": 0.0, "ratio_ball_tmk": {"median": 1.0, "p90": 1.0, "max": 1.0, "min": 0.7920515892481423}, "max_bound_ball": 1.522611639184771, "max_bound_tmk": 1.8523169833238964}
+k 1 {"max_dmid": 0.0, "max_rel_drad": 0.0, "min_rad_diff": 0.0, "ratio_ball_tmk": {"median": 0.9999999102093603, "p90": 1.0, "max": 1.0, "min": 0.7789364535440352}, "max_bound_ball": 1.9976706689674735, "max_bound_tmk": 2.391340553807193}
+k 2 {"max_dmid": 1.7763568394002505e-15, "max_rel_drad": 67.3028272217449, "min_rad_diff": -6.217248937900877e-15, "ratio_ball_tmk": {"median": 1.2574074321616762, "p90": 82.85068467303962, "max": 762.9302211840621, "min": 0.9999999999999306}, "max_bound_ball": 12.855741373131307, "max_bound_tmk": 11.263963353335537}
+k 3 {"max_dmid": 1.0658141036401503e-14, "max_rel_drad": 301.0302171120255, "min_rad_diff": -8.526512829121202e-14, "ratio_ball_tmk": {"median": 1.859760612455988, "p90": 187.3587328846143, "max": 670.3001628088276, "min": 0.9999999999998919}, "max_bound_ball": 62.80527412812369, "max_bound_tmk": 38.30612202963683}
+RUSAGE cpu 56.5 s wall 105.1 s maxrss 101 MB
+EXIT 0 after 106 s

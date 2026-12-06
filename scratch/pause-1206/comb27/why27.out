@@ -1,0 +1,407 @@
+(1, D_A) ZSC optimum
+   base   f/10 -21.16075 rho/10 -20.78804 | S_F 14.277 S_M 14.098 log(S_F+S_M) 14.498 | C_P0 13.038 C_1 12.869 k_rec 13.104 | gap -0.015 | th 0.6875 t2 0.01 sb 0.0001 sp 0.99 x 0.14 s1 7.5e-05
+   patch  f/10 -20.75729 rho/10 -20.38542 | S_F 13.841 S_M 13.733 log(S_F+S_M) 14.091 | C_P0 12.592 C_1 12.488 k_rec 12.715 | gap +0.003 | th 0.6875 t2 0.01 sb 0.0003 sp 0.99 x 0.14 s1 7.5e-05
+   levers f/10 -21.04380 rho/10 -20.89410 | S_F 14.116 S_M 14.005 log(S_F+S_M) 14.365 | C_P0 13.122 C_1 12.944 k_rec 13.171 | gap -0.044 | th 0.6875 t2 0.03 sb 0.0003 sp 0.99 x 0.2 s1 0.000116
+   both   f/10 -20.61750 rho/10 -20.46780 | S_F 13.633 S_M 13.643 log(S_F+S_M) 13.939 | C_P0 12.673 C_1 12.558 k_rec 12.778 | gap -0.011 | th 0.6875 t2 0.03 sb 0.0003 sp 0.99 x 0.2 s1 0.000116
+     gain f              patch +0.40346 levers +0.11695 both +0.54325 interaction +0.02284
+     gain rho            patch +0.40262 levers -0.10606 both +0.32024 interaction +0.02367
+     gain -log(S_F+S_M)  patch +0.40641 levers +0.13249 both +0.55879 interaction +0.01989
+     gain -S_F           patch +0.43615 levers +0.16126 both +0.64422 interaction +0.04680
+     gain -S_M           patch +0.36498 levers +0.09232 both +0.45499 interaction -0.00231
+     gain -k_rec         patch +0.38865 levers -0.06749 both +0.32558 interaction +0.00443
+(1, D_A) ZSC theta 1, one choice
+   base   f/10 -22.17436 rho/10 -22.20275 | S_F 14.271 S_M 14.095 log(S_F+S_M) 14.493 | C_P0 12.999 C_1 12.827 k_rec 13.060 | gap +0.023 | th 1 t2 0.01 sb 0.0001 sp 0.1 x 0.06 s1 6.84e-05
+   patch  f/10 -21.78502 rho/10 -21.81341 | S_F 13.802 S_M 13.730 log(S_F+S_M) 14.068 | C_P0 12.553 C_1 12.445 k_rec 12.671 | gap +0.058 | th 1 t2 0.01 sb 0.0001 sp 0.1 x 0.06 s1 6.84e-05
+   levers f/10 -22.15152 rho/10 -22.17992 | S_F 14.023 S_M 13.955 log(S_F+S_M) 14.291 | C_P0 12.999 C_1 12.815 k_rec 13.037 | gap +0.202 | th 1 t2 0.01 sb 0.0001 sp 0.1 x 0.06 s1 6.84e-05
+   both   f/10 -21.76059 rho/10 -21.78898 | S_F 13.548 S_M 13.593 log(S_F+S_M) 13.872 | C_P0 12.553 C_1 12.432 k_rec 12.646 | gap +0.230 | th 1 t2 0.01 sb 0.0001 sp 0.1 x 0.06 s1 6.84e-05
+     gain f              patch +0.38934 levers +0.02283 both +0.41377 interaction +0.00159
+     gain rho            patch +0.38934 levers +0.02283 both +0.41377 interaction +0.00159
+     gain -log(S_F+S_M)  patch +0.42454 levers +0.20175 both +0.62115 interaction -0.00514
+     gain -S_F           patch +0.46886 levers +0.24787 both +0.72317 interaction +0.00644
+     gain -S_M           patch +0.36561 levers +0.14068 both +0.50266 interaction -0.00363
+     gain -k_rec         patch +0.38934 levers +0.02283 both +0.41377 interaction +0.00159
+(1, D_A) ZSY optimum
+   base   f/10 -21.29665 rho/10 -21.28806 | S_F 14.273 S_M 14.385 log(S_F+S_M) 14.634 | C_P0 13.008 C_1 12.838 k_rec 13.071 | gap -0.049 | th 0.75 t2 0.01 sb 0.0001 sp 0.99 x 0.08 s1 5.86e-05
+   patch  f/10 -20.90455 rho/10 -20.89596 | S_F 13.804 S_M 14.044 log(S_F+S_M) 14.242 | C_P0 12.563 C_1 12.456 k_rec 12.681 | gap -0.046 | th 0.75 t2 0.01 sb 0.0001 sp 0.99 x 0.08 s1 5.86e-05
+   levers f/10 -21.04387 rho/10 -20.89417 | S_F 14.116 S_M 14.006 log(S_F+S_M) 14.365 | C_P0 13.122 C_1 12.944 k_rec 13.171 | gap -0.044 | th 0.6875 t2 0.03 sb 0.0003 sp 0.99 x 0.2 s1 0.000116
+   both   f/10 -20.61765 rho/10 -20.46795 | S_F 13.633 S_M 13.643 log(S_F+S_M) 13.939 | C_P0 12.673 C_1 12.558 k_rec 12.778 | gap -0.011 | th 0.6875 t2 0.03 sb 0.0003 sp 0.99 x 0.2 s1 0.000116
+     gain f              patch +0.39209 levers +0.25278 both +0.67900 interaction +0.03413
+     gain rho            patch +0.39209 levers +0.39389 both +0.82011 interaction +0.03413
+     gain -log(S_F+S_M)  patch +0.39209 levers +0.26832 both +0.69454 interaction +0.03413
+     gain -S_F           patch +0.46865 levers +0.15650 both +0.63946 interaction +0.01430
+     gain -S_M           patch +0.34108 levers +0.37982 both +0.74236 interaction +0.02146
+     gain -k_rec         patch +0.38916 levers -0.10074 both +0.29234 interaction +0.00392
+(2, D_A) ZSC optimum
+   base   f/10 -20.17133 rho/10 -20.13792 | S_F 13.310 S_M 13.106 log(S_F+S_M) 13.521 | C_P0 11.169 C_1 11.094 k_rec 11.332 | gap -0.027 | th 0.8125 t2 0.003 sb 0.0001 sp 0.99 x 0.06 s1 1.78e-05
+   patch  f/10 -19.94371 rho/10 -19.91031 | S_F 13.066 S_M 12.904 log(S_F+S_M) 13.293 | C_P0 10.976 C_1 10.877 k_rec 11.110 | gap -0.022 | th 0.8125 t2 0.003 sb 0.0001 sp 0.99 x 0.06 s1 1.78e-05
+   levers f/10 -19.73210 rho/10 -19.72050 | S_F 12.778 S_M 12.773 log(S_F+S_M) 13.077 | C_P0 11.313 C_1 11.243 k_rec 11.487 | gap -0.065 | th 0.75 t2 0.01 sb 0.0001 sp 0.99 x 0.3 s1 5.85e-05
+   both   f/10 -19.52882 rho/10 -19.40808 | S_F 12.569 S_M 12.575 log(S_F+S_M) 12.873 | C_P0 11.088 C_1 10.994 k_rec 11.233 | gap -0.009 | th 0.75 t2 0.01 sb 0.0001 sp 0.99 x 0.25 s1 4.87e-05
+     gain f              patch +0.22761 levers +0.43923 both +0.64251 interaction -0.02433
+     gain rho            patch +0.22761 levers +0.41742 both +0.72984 interaction +0.08481
+     gain -log(S_F+S_M)  patch +0.22761 levers +0.44459 both +0.64787 interaction -0.02433
+     gain -S_F           patch +0.24457 levers +0.53276 both +0.74142 interaction -0.03591
+     gain -S_M           patch +0.20176 levers +0.33256 both +0.53047 interaction -0.00385
+     gain -k_rec         patch +0.22215 levers -0.15561 both +0.09893 interaction +0.03240
+(2, D_A) ZSY optimum
+   base   f/10 -20.30498 rho/10 -20.05652 | S_F 13.317 S_M 13.395 log(S_F+S_M) 13.659 | C_P0 11.198 C_1 11.125 k_rec 11.365 | gap -0.058 | th 0.6875 t2 0.003 sb 0.0001 sp 0.999 x 0.12 s1 1.42e-05
+   patch  f/10 -20.11615 rho/10 -19.77875 | S_F 13.071 S_M 13.249 log(S_F+S_M) 13.470 | C_P0 10.995 C_1 10.898 k_rec 11.133 | gap -0.014 | th 0.6875 t2 0.003 sb 0.0001 sp 0.999 x 0.1 s1 1.18e-05
+   levers f/10 -19.73210 rho/10 -19.72050 | S_F 12.778 S_M 12.773 log(S_F+S_M) 13.077 | C_P0 11.313 C_1 11.243 k_rec 11.487 | gap -0.065 | th 0.75 t2 0.01 sb 0.0001 sp 0.99 x 0.3 s1 5.85e-05
+   both   f/10 -19.52882 rho/10 -19.40808 | S_F 12.569 S_M 12.575 log(S_F+S_M) 12.873 | C_P0 11.088 C_1 10.994 k_rec 11.233 | gap -0.009 | th 0.75 t2 0.01 sb 0.0001 sp 0.99 x 0.25 s1 4.87e-05
+     gain f              patch +0.18883 levers +0.57289 both +0.77616 interaction +0.01445
+     gain rho            patch +0.27777 levers +0.33602 both +0.64844 interaction +0.03465
+     gain -log(S_F+S_M)  patch +0.18883 levers +0.58218 both +0.78546 interaction +0.01445
+     gain -S_F           patch +0.24602 levers +0.53933 both +0.74799 interaction -0.03736
+     gain -S_M           patch +0.14621 levers +0.62155 both +0.81946 interaction +0.05170
+     gain -k_rec         patch +0.23265 levers -0.12199 both +0.13255 interaction +0.02189
+(1, D*) ZSC optimum
+   base   f/10 -28.03298 rho/10 -27.86434 | S_F 20.497 S_M 19.769 log(S_F+S_M) 20.572 | C_P0 20.069 C_1 20.114 k_rec 20.411 | gap +0.178 | th 0.75 t2 0.1 sb 0.001 sp 0.95 x 0.65 s1 0.000174
+   patch  f/10 -27.73046 rho/10 -27.56183 | S_F 20.105 S_M 19.468 log(S_F+S_M) 20.195 | C_P0 19.694 C_1 19.813 k_rec 20.108 | gap +0.252 | th 0.75 t2 0.1 sb 0.001 sp 0.95 x 0.65 s1 0.000174
+   levers f/10 -28.00114 rho/10 -27.83251 | S_F 19.962 S_M 19.524 log(S_F+S_M) 20.097 | C_P0 20.069 C_1 20.093 k_rec 20.379 | gap +0.621 | th 0.75 t2 0.1 sb 0.001 sp 0.95 x 0.65 s1 0.000174
+   both   f/10 -27.69710 rho/10 -27.52847 | S_F 19.519 S_M 19.226 log(S_F+S_M) 19.698 | C_P0 19.694 C_1 19.792 k_rec 20.075 | gap +0.716 | th 0.75 t2 0.1 sb 0.001 sp 0.95 x 0.65 s1 0.000174
+     gain f              patch +0.30252 levers +0.03184 both +0.33588 interaction +0.00152
+     gain rho            patch +0.30252 levers +0.03184 both +0.33588 interaction +0.00152
+     gain -log(S_F+S_M)  patch +0.37608 levers +0.47463 both +0.87375 interaction +0.02304
+     gain -S_F           patch +0.39183 levers +0.53544 both +0.97814 interaction +0.05087
+     gain -S_M           patch +0.30032 levers +0.24443 both +0.54273 interaction -0.00202
+     gain -k_rec         patch +0.30252 levers +0.03184 both +0.33588 interaction +0.00152
+(1, D*) ZSC theta 0.5, one choice
+   base   f/10 -28.60172 rho/10 -27.91896 | S_F 20.091 S_M 19.380 log(S_F+S_M) 20.168 | C_P0 20.509 C_1 20.555 k_rec 20.855 | gap +1.241 | th 0.5 t2 0.01 sb 0.0001 sp 0.99 x 0.95 s1 1.68e-05
+   patch  f/10 -28.30809 rho/10 -27.62533 | S_F 19.710 S_M 19.090 log(S_F+S_M) 19.803 | C_P0 20.142 C_1 20.264 k_rec 20.561 | gap +1.312 | th 0.5 t2 0.01 sb 0.0001 sp 0.99 x 0.95 s1 1.68e-05
+   levers f/10 -28.57058 rho/10 -27.88781 | S_F 19.509 S_M 19.136 log(S_F+S_M) 19.662 | C_P0 20.509 C_1 20.535 k_rec 20.824 | gap +1.715 | th 0.5 t2 0.01 sb 0.0001 sp 0.99 x 0.95 s1 1.68e-05
+   both   f/10 -28.27549 rho/10 -27.59272 | S_F 19.076 S_M 18.849 log(S_F+S_M) 19.278 | C_P0 20.142 C_1 20.243 k_rec 20.528 | gap +1.805 | th 0.5 t2 0.01 sb 0.0001 sp 0.99 x 0.95 s1 1.68e-05
+     gain f              patch +0.29363 levers +0.03114 both +0.32623 interaction +0.00146
+     gain rho            patch +0.29363 levers +0.03114 both +0.32623 interaction +0.00146
+     gain -log(S_F+S_M)  patch +0.36500 levers +0.50579 both +0.89021 interaction +0.01942
+     gain -S_F           patch +0.38136 levers +0.58218 both +1.01547 interaction +0.05193
+     gain -S_M           patch +0.28942 levers +0.24337 both +0.53055 interaction -0.00223
+     gain -k_rec         patch +0.29363 levers +0.03114 both +0.32623 interaction +0.00146
+(1, D*) ZSC theta 0.625, one choice
+   base   f/10 -28.19161 rho/10 -27.50571 | S_F 20.207 S_M 19.461 log(S_F+S_M) 20.279 | C_P0 19.691 C_1 19.735 k_rec 20.032 | gap +0.704 | th 0.625 t2 0.03 sb 0.001 sp 0.99 x 0.6 s1 5.21e-05
+   patch  f/10 -27.89597 rho/10 -27.21006 | S_F 19.825 S_M 19.164 log(S_F+S_M) 19.911 | C_P0 19.323 C_1 19.442 k_rec 19.736 | gap +0.777 | th 0.625 t2 0.03 sb 0.001 sp 0.99 x 0.6 s1 5.21e-05
+   levers f/10 -28.15966 rho/10 -27.47375 | S_F 19.667 S_M 19.217 log(S_F+S_M) 19.799 | C_P0 19.691 C_1 19.715 k_rec 20.000 | gap +1.153 | th 0.625 t2 0.03 sb 0.001 sp 0.99 x 0.6 s1 5.21e-05
+   both   f/10 -27.86248 rho/10 -27.17657 | S_F 19.237 S_M 18.922 log(S_F+S_M) 19.408 | C_P0 19.323 C_1 19.420 k_rec 19.702 | gap +1.246 | th 0.625 t2 0.03 sb 0.001 sp 0.99 x 0.6 s1 5.21e-05
+     gain f              patch +0.29565 levers +0.03196 both +0.32914 interaction +0.00154
+     gain rho            patch +0.29565 levers +0.03196 both +0.32914 interaction +0.00154
+     gain -log(S_F+S_M)  patch +0.36816 levers +0.48030 both +0.87060 interaction +0.02214
+     gain -S_F           patch +0.38222 levers +0.54065 both +0.97050 interaction +0.04762
+     gain -S_M           patch +0.29712 levers +0.24389 both +0.53900 interaction -0.00201
+     gain -k_rec         patch +0.29565 levers +0.03196 both +0.32914 interaction +0.00154
+(1, D*) ZSC theta 0.6875, one choice
+   base   f/10 -28.08731 rho/10 -28.01644 | S_F 20.466 S_M 19.770 log(S_F+S_M) 20.545 | C_P0 20.613 C_1 20.660 k_rec 20.958 | gap +0.259 | th 0.6875 t2 0.1 sb 0.0003 sp 0.95 x 0.9 s1 0.000156
+   patch  f/10 -27.78493 rho/10 -27.71406 | S_F 20.075 S_M 19.470 log(S_F+S_M) 20.171 | C_P0 20.238 C_1 20.359 k_rec 20.656 | gap +0.331 | th 0.6875 t2 0.1 sb 0.0003 sp 0.95 x 0.9 s1 0.000156
+   levers f/10 -28.05605 rho/10 -27.98518 | S_F 19.901 S_M 19.526 log(S_F+S_M) 20.054 | C_P0 20.613 C_1 20.639 k_rec 20.927 | gap +0.719 | th 0.6875 t2 0.1 sb 0.0003 sp 0.95 x 0.9 s1 0.000156
+   both   f/10 -27.75220 rho/10 -27.68133 | S_F 19.455 S_M 19.228 log(S_F+S_M) 19.657 | C_P0 20.238 C_1 20.338 k_rec 20.623 | gap +0.812 | th 0.6875 t2 0.1 sb 0.0003 sp 0.95 x 0.9 s1 0.000156
+     gain f              patch +0.30238 levers +0.03126 both +0.33511 interaction +0.00147
+     gain rho            patch +0.30238 levers +0.03126 both +0.33511 interaction +0.00147
+     gain -log(S_F+S_M)  patch +0.37436 levers +0.49188 both +0.88806 interaction +0.02183
+     gain -S_F           patch +0.39100 levers +0.56508 both +1.01043 interaction +0.05435
+     gain -S_M           patch +0.30013 levers +0.24416 both +0.54224 interaction -0.00205
+     gain -k_rec         patch +0.30238 levers +0.03126 both +0.33511 interaction +0.00147
+(1, D*) ZSC theta 0.75, one choice
+   base   f/10 -28.03298 rho/10 -27.86434 | S_F 20.497 S_M 19.769 log(S_F+S_M) 20.572 | C_P0 20.069 C_1 20.114 k_rec 20.411 | gap +0.178 | th 0.75 t2 0.1 sb 0.001 sp 0.95 x 0.65 s1 0.000174
+   patch  f/10 -27.73046 rho/10 -27.56183 | S_F 20.105 S_M 19.468 log(S_F+S_M) 20.195 | C_P0 19.694 C_1 19.813 k_rec 20.108 | gap +0.252 | th 0.75 t2 0.1 sb 0.001 sp 0.95 x 0.65 s1 0.000174
+   levers f/10 -28.00114 rho/10 -27.83251 | S_F 19.962 S_M 19.524 log(S_F+S_M) 20.097 | C_P0 20.069 C_1 20.093 k_rec 20.379 | gap +0.621 | th 0.75 t2 0.1 sb 0.001 sp 0.95 x 0.65 s1 0.000174
+   both   f/10 -27.69710 rho/10 -27.52847 | S_F 19.519 S_M 19.226 log(S_F+S_M) 19.698 | C_P0 19.694 C_1 19.792 k_rec 20.075 | gap +0.716 | th 0.75 t2 0.1 sb 0.001 sp 0.95 x 0.65 s1 0.000174
+     gain f              patch +0.30252 levers +0.03184 both +0.33588 interaction +0.00152
+     gain rho            patch +0.30252 levers +0.03184 both +0.33588 interaction +0.00152
+     gain -log(S_F+S_M)  patch +0.37608 levers +0.47463 both +0.87375 interaction +0.02304
+     gain -S_F           patch +0.39183 levers +0.53544 both +0.97814 interaction +0.05087
+     gain -S_M           patch +0.30032 levers +0.24443 both +0.54273 interaction -0.00202
+     gain -k_rec         patch +0.30252 levers +0.03184 both +0.33588 interaction +0.00152
+(1, D*) ZSC theta 0.8125, one choice
+   base   f/10 -28.05040 rho/10 -28.03691 | S_F 20.491 S_M 19.767 log(S_F+S_M) 20.566 | C_P0 19.873 C_1 19.916 k_rec 20.211 | gap +0.177 | th 0.8125 t2 0.1 sb 0.001 sp 0.9 x 0.45 s1 0.000174
+   patch  f/10 -27.74777 rho/10 -27.73428 | S_F 20.099 S_M 19.467 log(S_F+S_M) 20.190 | C_P0 19.498 C_1 19.615 k_rec 19.909 | gap +0.251 | th 0.8125 t2 0.1 sb 0.001 sp 0.9 x 0.45 s1 0.000174
+   levers f/10 -28.01808 rho/10 -28.00459 | S_F 19.961 S_M 19.522 log(S_F+S_M) 20.096 | C_P0 19.873 C_1 19.895 k_rec 20.179 | gap +0.615 | th 0.8125 t2 0.1 sb 0.001 sp 0.9 x 0.45 s1 0.000174
+   both   f/10 -27.71388 rho/10 -27.70039 | S_F 19.518 S_M 19.224 log(S_F+S_M) 19.697 | C_P0 19.498 C_1 19.594 k_rec 19.875 | gap +0.710 | th 0.8125 t2 0.1 sb 0.001 sp 0.9 x 0.45 s1 0.000174
+     gain f              patch +0.30263 levers +0.03232 both +0.33652 interaction +0.00157
+     gain rho            patch +0.30263 levers +0.03232 both +0.33652 interaction +0.00157
+     gain -log(S_F+S_M)  patch +0.37616 levers +0.47030 both +0.86963 interaction +0.02317
+     gain -S_F           patch +0.39206 levers +0.53006 both +0.97284 interaction +0.05072
+     gain -S_M           patch +0.30047 levers +0.24470 both +0.54315 interaction -0.00201
+     gain -k_rec         patch +0.30263 levers +0.03232 both +0.33652 interaction +0.00157
+(1, D*) ZSC theta 0.875, one choice
+   base   f/10 -28.22345 rho/10 -28.20971 | S_F 20.488 S_M 19.766 log(S_F+S_M) 20.564 | C_P0 19.800 C_1 19.843 k_rec 20.137 | gap +0.177 | th 0.875 t2 0.1 sb 0.001 sp 0.6 x 0.35 s1 0.000174
+   patch  f/10 -27.92076 rho/10 -27.90702 | S_F 20.096 S_M 19.466 log(S_F+S_M) 20.188 | C_P0 19.425 C_1 19.542 k_rec 19.834 | gap +0.250 | th 0.875 t2 0.1 sb 0.001 sp 0.6 x 0.35 s1 0.000174
+   levers f/10 -28.19088 rho/10 -28.17714 | S_F 19.961 S_M 19.522 log(S_F+S_M) 20.096 | C_P0 19.800 C_1 19.822 k_rec 20.105 | gap +0.612 | th 0.875 t2 0.1 sb 0.001 sp 0.6 x 0.35 s1 0.000174
+   both   f/10 -27.88660 rho/10 -27.87286 | S_F 19.518 S_M 19.223 log(S_F+S_M) 19.696 | C_P0 19.425 C_1 19.521 k_rec 19.800 | gap +0.707 | th 0.875 t2 0.1 sb 0.001 sp 0.6 x 0.35 s1 0.000174
+     gain f              patch +0.30269 levers +0.03256 both +0.33684 interaction +0.00159
+     gain rho            patch +0.30269 levers +0.03256 both +0.33684 interaction +0.00159
+     gain -log(S_F+S_M)  patch +0.37621 levers +0.46813 both +0.86756 interaction +0.02323
+     gain -S_F           patch +0.39217 levers +0.52736 both +0.97018 interaction +0.05065
+     gain -S_M           patch +0.30055 levers +0.24483 both +0.54337 interaction -0.00201
+     gain -k_rec         patch +0.30269 levers +0.03256 both +0.33684 interaction +0.00159
+(1, D*) ZSC theta 1, one choice
+   base   f/10 -29.07796 rho/10 -29.15962 | S_F 20.065 S_M 19.372 log(S_F+S_M) 20.145 | C_P0 19.221 C_1 19.261 k_rec 19.553 | gap +1.222 | th 1 t2 0.01 sb 0.0001 sp 0.3 x 0.03 s1 1.74e-05
+   patch  f/10 -28.78381 rho/10 -28.86546 | S_F 19.682 S_M 19.082 log(S_F+S_M) 19.780 | C_P0 18.855 C_1 18.969 k_rec 19.259 | gap +1.293 | th 1 t2 0.01 sb 0.0001 sp 0.3 x 0.03 s1 1.74e-05
+   levers f/10 -29.04459 rho/10 -29.12625 | S_F 19.508 S_M 19.128 log(S_F+S_M) 19.659 | C_P0 19.221 C_1 19.240 k_rec 19.519 | gap +1.674 | th 1 t2 0.01 sb 0.0001 sp 0.3 x 0.03 s1 1.74e-05
+   both   f/10 -28.74876 rho/10 -28.83042 | S_F 19.075 S_M 18.840 log(S_F+S_M) 19.274 | C_P0 18.855 C_1 18.948 k_rec 19.224 | gap +1.764 | th 1 t2 0.01 sb 0.0001 sp 0.3 x 0.03 s1 1.74e-05
+     gain f              patch +0.29416 levers +0.03337 both +0.32920 interaction +0.00167
+     gain rho            patch +0.29416 levers +0.03337 both +0.32920 interaction +0.00167
+     gain -log(S_F+S_M)  patch +0.36528 levers +0.48558 both +0.87101 interaction +0.02015
+     gain -S_F           patch +0.38229 levers +0.55654 both +0.99008 interaction +0.05125
+     gain -S_M           patch +0.29011 levers +0.24456 both +0.53252 interaction -0.00215
+     gain -k_rec         patch +0.29416 levers +0.03337 both +0.32920 interaction +0.00167
+(1, D*) ZSY optimum
+   base   f/10 -28.03298 rho/10 -27.86434 | S_F 20.497 S_M 20.053 log(S_F+S_M) 20.630 | C_P0 20.069 C_1 20.114 k_rec 20.411 | gap +0.119 | th 0.75 t2 0.1 sb 0.001 sp 0.95 x 0.65 s1 0.000174
+   patch  f/10 -27.73046 rho/10 -27.56183 | S_F 20.105 S_M 19.771 log(S_F+S_M) 20.270 | C_P0 19.694 C_1 19.813 k_rec 20.108 | gap +0.177 | th 0.75 t2 0.1 sb 0.001 sp 0.95 x 0.65 s1 0.000174
+   levers f/10 -28.00114 rho/10 -27.83251 | S_F 19.962 S_M 19.525 log(S_F+S_M) 20.097 | C_P0 20.069 C_1 20.093 k_rec 20.379 | gap +0.621 | th 0.75 t2 0.1 sb 0.001 sp 0.95 x 0.65 s1 0.000174
+   both   f/10 -27.69710 rho/10 -27.52847 | S_F 19.519 S_M 19.226 log(S_F+S_M) 19.698 | C_P0 19.694 C_1 19.792 k_rec 20.075 | gap +0.716 | th 0.75 t2 0.1 sb 0.001 sp 0.95 x 0.65 s1 0.000174
+     gain f              patch +0.30252 levers +0.03184 both +0.33588 interaction +0.00152
+     gain rho            patch +0.30252 levers +0.03184 both +0.33588 interaction +0.00152
+     gain -log(S_F+S_M)  patch +0.35998 levers +0.53353 both +0.93255 interaction +0.03905
+     gain -S_F           patch +0.39183 levers +0.53544 both +0.97814 interaction +0.05087
+     gain -S_M           patch +0.28198 levers +0.52827 both +0.82630 interaction +0.01606
+     gain -k_rec         patch +0.30252 levers +0.03184 both +0.33588 interaction +0.00152
+(1, D*) ZSY theta 0.5, one choice
+   base   f/10 -28.60172 rho/10 -27.91896 | S_F 20.091 S_M 19.666 log(S_F+S_M) 20.230 | C_P0 20.509 C_1 20.555 k_rec 20.855 | gap +1.179 | th 0.5 t2 0.01 sb 0.0001 sp 0.99 x 0.95 s1 1.68e-05
+   patch  f/10 -28.30809 rho/10 -27.62533 | S_F 19.710 S_M 19.396 log(S_F+S_M) 19.881 | C_P0 20.142 C_1 20.264 k_rec 20.561 | gap +1.234 | th 0.5 t2 0.01 sb 0.0001 sp 0.99 x 0.95 s1 1.68e-05
+   levers f/10 -28.57058 rho/10 -27.88781 | S_F 19.509 S_M 19.137 log(S_F+S_M) 19.662 | C_P0 20.509 C_1 20.535 k_rec 20.824 | gap +1.715 | th 0.5 t2 0.01 sb 0.0001 sp 0.99 x 0.95 s1 1.68e-05
+   both   f/10 -28.27549 rho/10 -27.59272 | S_F 19.076 S_M 18.850 log(S_F+S_M) 19.278 | C_P0 20.142 C_1 20.243 k_rec 20.528 | gap +1.805 | th 0.5 t2 0.01 sb 0.0001 sp 0.99 x 0.95 s1 1.68e-05
+     gain f              patch +0.29363 levers +0.03114 both +0.32623 interaction +0.00146
+     gain rho            patch +0.29363 levers +0.03114 both +0.32623 interaction +0.00146
+     gain -log(S_F+S_M)  patch +0.34815 levers +0.56717 both +0.95147 interaction +0.03615
+     gain -S_F           patch +0.38136 levers +0.58218 both +1.01547 interaction +0.05193
+     gain -S_M           patch +0.27048 levers +0.52958 both +0.81649 interaction +0.01642
+     gain -k_rec         patch +0.29363 levers +0.03114 both +0.32623 interaction +0.00146
+(1, D*) ZSY theta 0.625, one choice
+   base   f/10 -28.19161 rho/10 -27.50571 | S_F 20.207 S_M 19.745 log(S_F+S_M) 20.336 | C_P0 19.691 C_1 19.735 k_rec 20.032 | gap +0.647 | th 0.625 t2 0.03 sb 0.001 sp 0.99 x 0.6 s1 5.21e-05
+   patch  f/10 -27.89597 rho/10 -27.21006 | S_F 19.825 S_M 19.467 log(S_F+S_M) 19.983 | C_P0 19.323 C_1 19.442 k_rec 19.736 | gap +0.705 | th 0.625 t2 0.03 sb 0.001 sp 0.99 x 0.6 s1 5.21e-05
+   levers f/10 -28.15966 rho/10 -27.47375 | S_F 19.667 S_M 19.217 log(S_F+S_M) 19.799 | C_P0 19.691 C_1 19.715 k_rec 20.000 | gap +1.153 | th 0.625 t2 0.03 sb 0.001 sp 0.99 x 0.6 s1 5.21e-05
+   both   f/10 -27.86248 rho/10 -27.17657 | S_F 19.237 S_M 18.922 log(S_F+S_M) 19.408 | C_P0 19.323 C_1 19.420 k_rec 19.702 | gap +1.246 | th 0.625 t2 0.03 sb 0.001 sp 0.99 x 0.6 s1 5.21e-05
+     gain f              patch +0.29565 levers +0.03196 both +0.32914 interaction +0.00154
+     gain rho            patch +0.29565 levers +0.03196 both +0.32914 interaction +0.00154
+     gain -log(S_F+S_M)  patch +0.35322 levers +0.53739 both +0.92758 interaction +0.03697
+     gain -S_F           patch +0.38222 levers +0.54065 both +0.97050 interaction +0.04762
+     gain -S_M           patch +0.27871 levers +0.52805 both +0.82288 interaction +0.01611
+     gain -k_rec         patch +0.29565 levers +0.03196 both +0.32914 interaction +0.00154
+(1, D*) ZSY theta 0.6875, one choice
+   base   f/10 -28.08731 rho/10 -28.01644 | S_F 20.466 S_M 20.057 log(S_F+S_M) 20.609 | C_P0 20.613 C_1 20.660 k_rec 20.958 | gap +0.195 | th 0.6875 t2 0.1 sb 0.0003 sp 0.95 x 0.9 s1 0.000156
+   patch  f/10 -27.78493 rho/10 -27.71406 | S_F 20.075 S_M 19.776 log(S_F+S_M) 20.251 | C_P0 20.238 C_1 20.359 k_rec 20.656 | gap +0.250 | th 0.6875 t2 0.1 sb 0.0003 sp 0.95 x 0.9 s1 0.000156
+   levers f/10 -28.05605 rho/10 -27.98518 | S_F 19.901 S_M 19.526 log(S_F+S_M) 20.054 | C_P0 20.613 C_1 20.639 k_rec 20.927 | gap +0.719 | th 0.6875 t2 0.1 sb 0.0003 sp 0.95 x 0.9 s1 0.000156
+   both   f/10 -27.75220 rho/10 -27.68133 | S_F 19.455 S_M 19.229 log(S_F+S_M) 19.658 | C_P0 20.238 C_1 20.338 k_rec 20.623 | gap +0.811 | th 0.6875 t2 0.1 sb 0.0003 sp 0.95 x 0.9 s1 0.000156
+     gain f              patch +0.30238 levers +0.03126 both +0.33511 interaction +0.00147
+     gain rho            patch +0.30238 levers +0.03126 both +0.33511 interaction +0.00147
+     gain -log(S_F+S_M)  patch +0.35726 levers +0.55514 both +0.95122 interaction +0.03882
+     gain -S_F           patch +0.39100 levers +0.56508 both +1.01043 interaction +0.05435
+     gain -S_M           patch +0.28116 levers +0.53067 both +0.82851 interaction +0.01668
+     gain -k_rec         patch +0.30238 levers +0.03126 both +0.33511 interaction +0.00147
+(1, D*) ZSY theta 0.75, one choice
+   base   f/10 -28.03298 rho/10 -27.86434 | S_F 20.497 S_M 20.053 log(S_F+S_M) 20.630 | C_P0 20.069 C_1 20.114 k_rec 20.411 | gap +0.119 | th 0.75 t2 0.1 sb 0.001 sp 0.95 x 0.65 s1 0.000174
+   patch  f/10 -27.73046 rho/10 -27.56183 | S_F 20.105 S_M 19.771 log(S_F+S_M) 20.270 | C_P0 19.694 C_1 19.813 k_rec 20.108 | gap +0.177 | th 0.75 t2 0.1 sb 0.001 sp 0.95 x 0.65 s1 0.000174
+   levers f/10 -28.00114 rho/10 -27.83251 | S_F 19.962 S_M 19.525 log(S_F+S_M) 20.097 | C_P0 20.069 C_1 20.093 k_rec 20.379 | gap +0.621 | th 0.75 t2 0.1 sb 0.001 sp 0.95 x 0.65 s1 0.000174
+   both   f/10 -27.69710 rho/10 -27.52847 | S_F 19.519 S_M 19.226 log(S_F+S_M) 19.698 | C_P0 19.694 C_1 19.792 k_rec 20.075 | gap +0.716 | th 0.75 t2 0.1 sb 0.001 sp 0.95 x 0.65 s1 0.000174
+     gain f              patch +0.30252 levers +0.03184 both +0.33588 interaction +0.00152
+     gain rho            patch +0.30252 levers +0.03184 both +0.33588 interaction +0.00152
+     gain -log(S_F+S_M)  patch +0.35998 levers +0.53353 both +0.93255 interaction +0.03905
+     gain -S_F           patch +0.39183 levers +0.53544 both +0.97814 interaction +0.05087
+     gain -S_M           patch +0.28198 levers +0.52827 both +0.82630 interaction +0.01606
+     gain -k_rec         patch +0.30252 levers +0.03184 both +0.33588 interaction +0.00152
+(1, D*) ZSY theta 0.8125, one choice
+   base   f/10 -28.05040 rho/10 -28.03691 | S_F 20.491 S_M 20.053 log(S_F+S_M) 20.626 | C_P0 19.873 C_1 19.916 k_rec 20.211 | gap +0.117 | th 0.8125 t2 0.1 sb 0.001 sp 0.9 x 0.45 s1 0.000174
+   patch  f/10 -27.74777 rho/10 -27.73428 | S_F 20.099 S_M 19.771 log(S_F+S_M) 20.266 | C_P0 19.498 C_1 19.615 k_rec 19.909 | gap +0.175 | th 0.8125 t2 0.1 sb 0.001 sp 0.9 x 0.45 s1 0.000174
+   levers f/10 -28.01808 rho/10 -28.00459 | S_F 19.961 S_M 19.523 log(S_F+S_M) 20.096 | C_P0 19.873 C_1 19.895 k_rec 20.179 | gap +0.615 | th 0.8125 t2 0.1 sb 0.001 sp 0.9 x 0.45 s1 0.000174
+   both   f/10 -27.71388 rho/10 -27.70039 | S_F 19.518 S_M 19.224 log(S_F+S_M) 19.697 | C_P0 19.498 C_1 19.594 k_rec 19.875 | gap +0.710 | th 0.8125 t2 0.1 sb 0.001 sp 0.9 x 0.45 s1 0.000174
+     gain f              patch +0.30263 levers +0.03232 both +0.33652 interaction +0.00157
+     gain rho            patch +0.30263 levers +0.03232 both +0.33652 interaction +0.00157
+     gain -log(S_F+S_M)  patch +0.35984 levers +0.52999 both +0.92922 interaction +0.03939
+     gain -S_F           patch +0.39206 levers +0.53006 both +0.97284 interaction +0.05072
+     gain -S_M           patch +0.28198 levers +0.52982 both +0.82801 interaction +0.01621
+     gain -k_rec         patch +0.30263 levers +0.03232 both +0.33652 interaction +0.00157
+(1, D*) ZSY theta 0.875, one choice
+   base   f/10 -28.22345 rho/10 -28.20971 | S_F 20.488 S_M 20.052 log(S_F+S_M) 20.624 | C_P0 19.800 C_1 19.843 k_rec 20.137 | gap +0.117 | th 0.875 t2 0.1 sb 0.001 sp 0.6 x 0.35 s1 0.000174
+   patch  f/10 -27.92076 rho/10 -27.90702 | S_F 20.096 S_M 19.770 log(S_F+S_M) 20.264 | C_P0 19.425 C_1 19.542 k_rec 19.834 | gap +0.174 | th 0.875 t2 0.1 sb 0.001 sp 0.6 x 0.35 s1 0.000174
+   levers f/10 -28.19088 rho/10 -28.17714 | S_F 19.961 S_M 19.522 log(S_F+S_M) 20.096 | C_P0 19.800 C_1 19.822 k_rec 20.105 | gap +0.612 | th 0.875 t2 0.1 sb 0.001 sp 0.6 x 0.35 s1 0.000174
+   both   f/10 -27.88660 rho/10 -27.87286 | S_F 19.518 S_M 19.223 log(S_F+S_M) 19.696 | C_P0 19.425 C_1 19.521 k_rec 19.800 | gap +0.707 | th 0.875 t2 0.1 sb 0.001 sp 0.6 x 0.35 s1 0.000174
+     gain f              patch +0.30269 levers +0.03256 both +0.33684 interaction +0.00159
+     gain rho            patch +0.30269 levers +0.03256 both +0.33684 interaction +0.00159
+     gain -log(S_F+S_M)  patch +0.35987 levers +0.52822 both +0.92759 interaction +0.03949
+     gain -S_F           patch +0.39217 levers +0.52736 both +0.97018 interaction +0.05065
+     gain -S_M           patch +0.28227 levers +0.53059 both +0.82895 interaction +0.01609
+     gain -k_rec         patch +0.30269 levers +0.03256 both +0.33684 interaction +0.00159
+(1, D*) ZSY theta 1, one choice
+   base   f/10 -29.07796 rho/10 -29.15962 | S_F 20.065 S_M 19.661 log(S_F+S_M) 20.209 | C_P0 19.221 C_1 19.261 k_rec 19.553 | gap +1.158 | th 1 t2 0.01 sb 0.0001 sp 0.3 x 0.03 s1 1.74e-05
+   patch  f/10 -28.78381 rho/10 -28.86546 | S_F 19.682 S_M 19.389 log(S_F+S_M) 19.861 | C_P0 18.855 C_1 18.969 k_rec 19.259 | gap +1.212 | th 1 t2 0.01 sb 0.0001 sp 0.3 x 0.03 s1 1.74e-05
+   levers f/10 -29.04459 rho/10 -29.12625 | S_F 19.508 S_M 19.128 log(S_F+S_M) 19.659 | C_P0 19.221 C_1 19.240 k_rec 19.519 | gap +1.674 | th 1 t2 0.01 sb 0.0001 sp 0.3 x 0.03 s1 1.74e-05
+   both   f/10 -28.74876 rho/10 -28.83042 | S_F 19.075 S_M 18.840 log(S_F+S_M) 19.274 | C_P0 18.855 C_1 18.948 k_rec 19.224 | gap +1.763 | th 1 t2 0.01 sb 0.0001 sp 0.3 x 0.03 s1 1.74e-05
+     gain f              patch +0.29416 levers +0.03337 both +0.32920 interaction +0.00167
+     gain rho            patch +0.29416 levers +0.03337 both +0.32920 interaction +0.00167
+     gain -log(S_F+S_M)  patch +0.34801 levers +0.54959 both +0.93492 interaction +0.03733
+     gain -S_F           patch +0.38229 levers +0.55654 both +0.99008 interaction +0.05125
+     gain -S_M           patch +0.27159 levers +0.53246 both +0.82020 interaction +0.01615
+     gain -k_rec         patch +0.29416 levers +0.03337 both +0.32920 interaction +0.00167
+(2, D*) ZSC optimum
+   base   f/10 -24.91580 rho/10 -24.87698 | S_F 17.339 S_M 16.703 log(S_F+S_M) 17.429 | C_P0 16.508 C_1 16.579 k_rec 16.926 | gap +0.298 | th 0.8125 t2 0.03 sb 0.0001 sp 0.95 x 0.8 s1 4.92e-05
+   patch  f/10 -24.71275 rho/10 -24.70989 | S_F 17.032 S_M 16.507 log(S_F+S_M) 17.145 | C_P0 15.851 C_1 15.934 k_rec 16.275 | gap +0.355 | th 0.875 t2 0.03 sb 0.0001 sp 0.9 x 0.45 s1 5.01e-05
+   levers f/10 -24.89989 rho/10 -24.89703 | S_F 16.627 S_M 16.115 log(S_F+S_M) 16.743 | C_P0 16.069 C_1 16.124 k_rec 16.462 | gap +0.944 | th 0.875 t2 0.03 sb 0.0001 sp 0.9 x 0.45 s1 5.01e-05
+   both   f/10 -24.69334 rho/10 -24.69048 | S_F 16.337 S_M 15.934 log(S_F+S_M) 16.482 | C_P0 15.851 C_1 15.920 k_rec 16.256 | gap +1.000 | th 0.875 t2 0.03 sb 0.0001 sp 0.9 x 0.45 s1 5.01e-05
+     gain f              patch +0.20305 levers +0.01591 both +0.22246 interaction +0.00350
+     gain rho            patch +0.16709 levers -0.02006 both +0.18650 interaction +0.03946
+     gain -log(S_F+S_M)  patch +0.28417 levers +0.68607 both +0.94767 interaction -0.02258
+     gain -S_F           patch +0.30720 levers +0.71226 both +1.00199 interaction -0.01747
+     gain -S_M           patch +0.19671 levers +0.58817 both +0.76925 interaction -0.01563
+     gain -k_rec         patch +0.65091 levers +0.46377 both +0.67032 interaction -0.44436
+(2, D*) ZSC theta 0.5, one choice
+   base   f/10 -26.68253 rho/10 -25.29323 | S_F 17.258 S_M 16.617 log(S_F+S_M) 17.348 | C_P0 17.015 C_1 17.096 k_rec 17.444 | gap +2.190 | th 0.5 t2 0.001 sb 1e-06 sp 0.999 x 0.95 s1 6.51e-07
+   patch  f/10 -26.48273 rho/10 -25.09343 | S_F 16.971 S_M 16.426 log(S_F+S_M) 17.080 | C_P0 16.800 C_1 16.897 k_rec 17.245 | gap +2.258 | th 0.5 t2 0.001 sb 1e-06 sp 0.999 x 0.95 s1 6.51e-07
+   levers f/10 -26.66716 rho/10 -25.27786 | S_F 16.533 S_M 16.037 log(S_F+S_M) 16.654 | C_P0 17.015 C_1 17.084 k_rec 17.429 | gap +2.869 | th 0.5 t2 0.001 sb 1e-06 sp 0.999 x 0.95 s1 6.51e-07
+   both   f/10 -26.46451 rho/10 -25.07520 | S_F 16.246 S_M 15.858 log(S_F+S_M) 16.395 | C_P0 16.800 C_1 16.883 k_rec 17.226 | gap +2.925 | th 0.5 t2 0.001 sb 1e-06 sp 0.999 x 0.95 s1 6.51e-07
+     gain f              patch +0.19980 levers +0.01537 both +0.21803 interaction +0.00286
+     gain rho            patch +0.19980 levers +0.01537 both +0.21803 interaction +0.00286
+     gain -log(S_F+S_M)  patch +0.26751 levers +0.69389 both +0.95224 interaction -0.00916
+     gain -S_F           patch +0.28729 levers +0.72489 both +1.01187 interaction -0.00031
+     gain -S_M           patch +0.19009 levers +0.57929 both +0.75847 interaction -0.01091
+     gain -k_rec         patch +0.19980 levers +0.01537 both +0.21803 interaction +0.00286
+(2, D*) ZSC theta 0.625, one choice
+   base   f/10 -25.80201 rho/10 -25.70145 | S_F 17.269 S_M 16.622 log(S_F+S_M) 17.358 | C_P0 17.022 C_1 17.102 k_rec 17.451 | gap +1.299 | th 0.625 t2 0.003 sb 0.0001 sp 0.999 x 0.95 s1 5.02e-06
+   patch  f/10 -25.60107 rho/10 -25.50052 | S_F 16.980 S_M 16.433 log(S_F+S_M) 17.089 | C_P0 16.806 C_1 16.902 k_rec 17.250 | gap +1.366 | th 0.625 t2 0.003 sb 0.0001 sp 0.999 x 0.95 s1 5.02e-06
+   levers f/10 -25.78664 rho/10 -25.68608 | S_F 16.550 S_M 16.043 log(S_F+S_M) 16.668 | C_P0 17.022 C_1 17.091 k_rec 17.436 | gap +1.973 | th 0.625 t2 0.003 sb 0.0001 sp 0.999 x 0.95 s1 5.02e-06
+   both   f/10 -25.58285 rho/10 -25.48229 | S_F 16.262 S_M 15.864 log(S_F+S_M) 16.408 | C_P0 16.806 C_1 16.889 k_rec 17.232 | gap +2.029 | th 0.625 t2 0.003 sb 0.0001 sp 0.999 x 0.95 s1 5.02e-06
+     gain f              patch +0.20093 levers +0.01537 both +0.21916 interaction +0.00286
+     gain rho            patch +0.20093 levers +0.01537 both +0.21916 interaction +0.00286
+     gain -log(S_F+S_M)  patch +0.26884 levers +0.68981 both +0.94935 interaction -0.00931
+     gain -S_F           patch +0.28887 levers +0.71909 both +1.00723 interaction -0.00073
+     gain -S_M           patch +0.18973 levers +0.57955 both +0.75811 interaction -0.01117
+     gain -k_rec         patch +0.20093 levers +0.01537 both +0.21916 interaction +0.00286
+(2, D*) ZSC theta 0.6875, one choice
+   base   f/10 -25.43077 rho/10 -25.00011 | S_F 17.289 S_M 16.644 log(S_F+S_M) 17.378 | C_P0 17.044 C_1 17.123 k_rec 17.472 | gap +0.898 | th 0.6875 t2 0.01 sb 0.0001 sp 0.99 x 0.95 s1 1.26e-05
+   patch  f/10 -25.22832 rho/10 -24.79766 | S_F 16.998 S_M 16.454 log(S_F+S_M) 17.107 | C_P0 16.828 C_1 16.922 k_rec 17.269 | gap +0.966 | th 0.6875 t2 0.01 sb 0.0001 sp 0.99 x 0.95 s1 1.26e-05
+   levers f/10 -25.41540 rho/10 -24.98474 | S_F 16.570 S_M 16.064 log(S_F+S_M) 16.688 | C_P0 17.044 C_1 17.112 k_rec 17.457 | gap +1.572 | th 0.6875 t2 0.01 sb 0.0001 sp 0.99 x 0.95 s1 1.26e-05
+   both   f/10 -25.21010 rho/10 -24.77943 | S_F 16.281 S_M 15.886 log(S_F+S_M) 16.428 | C_P0 16.828 C_1 16.908 k_rec 17.251 | gap +1.627 | th 0.6875 t2 0.01 sb 0.0001 sp 0.99 x 0.95 s1 1.26e-05
+     gain f              patch +0.20245 levers +0.01537 both +0.22068 interaction +0.00286
+     gain rho            patch +0.20245 levers +0.01537 both +0.22068 interaction +0.00286
+     gain -log(S_F+S_M)  patch +0.27060 levers +0.68948 both +0.95011 interaction -0.00997
+     gain -S_F           patch +0.29122 levers +0.71862 both +1.00851 interaction -0.00133
+     gain -S_M           patch +0.18974 levers +0.58008 both +0.75828 interaction -0.01154
+     gain -k_rec         patch +0.20245 levers +0.01537 both +0.22068 interaction +0.00286
+(2, D*) ZSC theta 0.75, one choice
+   base   f/10 -25.15725 rho/10 -24.81296 | S_F 17.345 S_M 16.705 log(S_F+S_M) 17.435 | C_P0 17.110 C_1 17.183 k_rec 17.531 | gap +0.534 | th 0.75 t2 0.03 sb 0.0001 sp 0.95 x 0.95 s1 2.86e-05
+   patch  f/10 -24.95545 rho/10 -24.61116 | S_F 17.055 S_M 16.514 log(S_F+S_M) 17.165 | C_P0 16.893 C_1 16.982 k_rec 17.330 | gap +0.602 | th 0.75 t2 0.03 sb 0.0001 sp 0.95 x 0.95 s1 2.86e-05
+   levers f/10 -25.14188 rho/10 -24.79759 | S_F 16.628 S_M 16.123 log(S_F+S_M) 16.746 | C_P0 17.110 C_1 17.171 k_rec 17.516 | gap +1.207 | th 0.75 t2 0.03 sb 0.0001 sp 0.95 x 0.95 s1 2.86e-05
+   both   f/10 -24.93722 rho/10 -24.59293 | S_F 16.338 S_M 15.943 log(S_F+S_M) 16.485 | C_P0 16.893 C_1 16.968 k_rec 17.311 | gap +1.263 | th 0.75 t2 0.03 sb 0.0001 sp 0.95 x 0.95 s1 2.86e-05
+     gain f              patch +0.20180 levers +0.01537 both +0.22003 interaction +0.00286
+     gain rho            patch +0.20180 levers +0.01537 both +0.22003 interaction +0.00286
+     gain -log(S_F+S_M)  patch +0.27035 levers +0.68884 both +0.94969 interaction -0.00951
+     gain -S_F           patch +0.29062 levers +0.71745 both +1.00699 interaction -0.00108
+     gain -S_M           patch +0.19146 levers +0.58218 both +0.76221 interaction -0.01143
+     gain -k_rec         patch +0.20180 levers +0.01537 both +0.22003 interaction +0.00286
+(2, D*) ZSC theta 0.8125, one choice
+   base   f/10 -24.91580 rho/10 -24.87698 | S_F 17.339 S_M 16.703 log(S_F+S_M) 17.429 | C_P0 16.508 C_1 16.579 k_rec 16.926 | gap +0.298 | th 0.8125 t2 0.03 sb 0.0001 sp 0.95 x 0.8 s1 4.92e-05
+   patch  f/10 -24.71354 rho/10 -24.67472 | S_F 17.048 S_M 16.512 log(S_F+S_M) 17.159 | C_P0 16.290 C_1 16.378 k_rec 16.724 | gap +0.366 | th 0.8125 t2 0.03 sb 0.0001 sp 0.95 x 0.8 s1 4.92e-05
+   levers f/10 -24.90018 rho/10 -24.86136 | S_F 16.627 S_M 16.121 log(S_F+S_M) 16.745 | C_P0 16.508 C_1 16.567 k_rec 16.910 | gap +0.966 | th 0.8125 t2 0.03 sb 0.0001 sp 0.95 x 0.8 s1 4.92e-05
+   both   f/10 -24.69498 rho/10 -24.65616 | S_F 16.338 S_M 15.940 log(S_F+S_M) 16.484 | C_P0 16.290 C_1 16.364 k_rec 16.705 | gap +1.022 | th 0.8125 t2 0.03 sb 0.0001 sp 0.95 x 0.8 s1 4.92e-05
+     gain f              patch +0.20226 levers +0.01562 both +0.22082 interaction +0.00295
+     gain rho            patch +0.20226 levers +0.01562 both +0.22082 interaction +0.00295
+     gain -log(S_F+S_M)  patch +0.27055 levers +0.68410 both +0.94516 interaction -0.00949
+     gain -S_F           patch +0.29103 levers +0.71138 both +1.00098 interaction -0.00143
+     gain -S_M           patch +0.19171 levers +0.58265 both +0.76297 interaction -0.01139
+     gain -k_rec         patch +0.20226 levers +0.01562 both +0.22082 interaction +0.00295
+(2, D*) ZSC theta 0.875, one choice
+   base   f/10 -24.91613 rho/10 -24.91327 | S_F 17.324 S_M 16.699 log(S_F+S_M) 17.416 | C_P0 16.069 C_1 16.135 k_rec 16.478 | gap +0.288 | th 0.875 t2 0.03 sb 0.0001 sp 0.9 x 0.45 s1 5.01e-05
+   patch  f/10 -24.71275 rho/10 -24.70989 | S_F 17.032 S_M 16.507 log(S_F+S_M) 17.145 | C_P0 15.851 C_1 15.934 k_rec 16.275 | gap +0.355 | th 0.875 t2 0.03 sb 0.0001 sp 0.9 x 0.45 s1 5.01e-05
+   levers f/10 -24.89989 rho/10 -24.89703 | S_F 16.627 S_M 16.115 log(S_F+S_M) 16.743 | C_P0 16.069 C_1 16.124 k_rec 16.462 | gap +0.944 | th 0.875 t2 0.03 sb 0.0001 sp 0.9 x 0.45 s1 5.01e-05
+   both   f/10 -24.69334 rho/10 -24.69048 | S_F 16.337 S_M 15.934 log(S_F+S_M) 16.482 | C_P0 15.851 C_1 15.920 k_rec 16.256 | gap +1.000 | th 0.875 t2 0.03 sb 0.0001 sp 0.9 x 0.45 s1 5.01e-05
+     gain f              patch +0.20338 levers +0.01624 both +0.22279 interaction +0.00317
+     gain rho            patch +0.20338 levers +0.01624 both +0.22279 interaction +0.00317
+     gain -log(S_F+S_M)  patch +0.27105 levers +0.67295 both +0.93454 interaction -0.00946
+     gain -S_F           patch +0.29202 levers +0.69709 both +0.98681 interaction -0.00230
+     gain -S_M           patch +0.19233 levers +0.58380 both +0.76488 interaction -0.01126
+     gain -k_rec         patch +0.20338 levers +0.01624 both +0.22279 interaction +0.00317
+(2, D*) ZSC theta 1, one choice
+   base   f/10 -25.52177 rho/10 -25.54409 | S_F 17.310 S_M 16.695 log(S_F+S_M) 17.404 | C_P0 15.874 C_1 15.938 k_rec 16.277 | gap +0.428 | th 1 t2 0.03 sb 0.0001 sp 0.3 x 0.14 s1 3.61e-05
+   patch  f/10 -25.31732 rho/10 -25.33964 | S_F 17.017 S_M 16.502 log(S_F+S_M) 17.133 | C_P0 15.657 C_1 15.736 k_rec 16.072 | gap +0.495 | th 1 t2 0.03 sb 0.0001 sp 0.3 x 0.14 s1 3.61e-05
+   levers f/10 -25.50495 rho/10 -25.52727 | S_F 16.626 S_M 16.110 log(S_F+S_M) 16.741 | C_P0 15.874 C_1 15.926 k_rec 16.260 | gap +1.074 | th 1 t2 0.03 sb 0.0001 sp 0.3 x 0.14 s1 3.61e-05
+   both   f/10 -25.29710 rho/10 -25.31942 | S_F 16.336 S_M 15.928 log(S_F+S_M) 16.479 | C_P0 15.657 C_1 15.722 k_rec 16.052 | gap +1.128 | th 1 t2 0.03 sb 0.0001 sp 0.3 x 0.14 s1 3.61e-05
+     gain f              patch +0.20445 levers +0.01682 both +0.22467 interaction +0.00340
+     gain rho            patch +0.20445 levers +0.01682 both +0.22467 interaction +0.00340
+     gain -log(S_F+S_M)  patch +0.27155 levers +0.66296 both +0.92504 interaction -0.00947
+     gain -S_F           patch +0.29297 levers +0.68424 both +0.97407 interaction -0.00314
+     gain -S_M           patch +0.19293 levers +0.58484 both +0.76665 interaction -0.01112
+     gain -k_rec         patch +0.20445 levers +0.01682 both +0.22467 interaction +0.00340
+(2, D*) ZSY optimum
+   base   f/10 -24.91580 rho/10 -24.87698 | S_F 17.339 S_M 16.950 log(S_F+S_M) 17.488 | C_P0 16.508 C_1 16.579 k_rec 16.926 | gap +0.239 | th 0.8125 t2 0.03 sb 0.0001 sp 0.95 x 0.8 s1 4.92e-05
+   patch  f/10 -24.71275 rho/10 -24.70989 | S_F 17.032 S_M 16.778 log(S_F+S_M) 17.224 | C_P0 15.851 C_1 15.934 k_rec 16.275 | gap +0.276 | th 0.875 t2 0.03 sb 0.0001 sp 0.9 x 0.45 s1 5.01e-05
+   levers f/10 -24.89989 rho/10 -24.89703 | S_F 16.627 S_M 16.115 log(S_F+S_M) 16.743 | C_P0 16.069 C_1 16.124 k_rec 16.462 | gap +0.944 | th 0.875 t2 0.03 sb 0.0001 sp 0.9 x 0.45 s1 5.01e-05
+   both   f/10 -24.69334 rho/10 -24.69048 | S_F 16.337 S_M 15.934 log(S_F+S_M) 16.482 | C_P0 15.851 C_1 15.920 k_rec 16.256 | gap +1.000 | th 0.875 t2 0.03 sb 0.0001 sp 0.9 x 0.45 s1 5.01e-05
+     gain f              patch +0.20305 levers +0.01591 both +0.22246 interaction +0.00350
+     gain rho            patch +0.16709 levers -0.02006 both +0.18650 interaction +0.03946
+     gain -log(S_F+S_M)  patch +0.26349 levers +0.74439 both +1.00598 interaction -0.00191
+     gain -S_F           patch +0.30720 levers +0.71226 both +1.00199 interaction -0.01747
+     gain -S_M           patch +0.17203 levers +0.83484 both +1.01591 interaction +0.00904
+     gain -k_rec         patch +0.65091 levers +0.46377 both +0.67032 interaction -0.44436
+(2, D*) ZSY theta 0.5, one choice
+   base   f/10 -26.68253 rho/10 -25.29323 | S_F 17.258 S_M 16.862 log(S_F+S_M) 17.405 | C_P0 17.015 C_1 17.096 k_rec 17.444 | gap +2.133 | th 0.5 t2 0.001 sb 1e-06 sp 0.999 x 0.95 s1 6.51e-07
+   patch  f/10 -26.48273 rho/10 -25.09343 | S_F 16.971 S_M 16.692 log(S_F+S_M) 17.155 | C_P0 16.800 C_1 16.897 k_rec 17.245 | gap +2.184 | th 0.5 t2 0.001 sb 1e-06 sp 0.999 x 0.95 s1 6.51e-07
+   levers f/10 -26.66716 rho/10 -25.27786 | S_F 16.533 S_M 16.037 log(S_F+S_M) 16.654 | C_P0 17.015 C_1 17.084 k_rec 17.429 | gap +2.869 | th 0.5 t2 0.001 sb 1e-06 sp 0.999 x 0.95 s1 6.51e-07
+   both   f/10 -26.46451 rho/10 -25.07520 | S_F 16.246 S_M 15.858 log(S_F+S_M) 16.395 | C_P0 16.800 C_1 16.883 k_rec 17.226 | gap +2.925 | th 0.5 t2 0.001 sb 1e-06 sp 0.999 x 0.95 s1 6.51e-07
+     gain f              patch +0.19980 levers +0.01537 both +0.21803 interaction +0.00286
+     gain rho            patch +0.19980 levers +0.01537 both +0.21803 interaction +0.00286
+     gain -log(S_F+S_M)  patch +0.25034 levers +0.75116 both +1.00951 interaction +0.00801
+     gain -S_F           patch +0.28729 levers +0.72489 both +1.01187 interaction -0.00031
+     gain -S_M           patch +0.16997 levers +0.82449 both +1.00367 interaction +0.00921
+     gain -k_rec         patch +0.19980 levers +0.01537 both +0.21803 interaction +0.00286
+(2, D*) ZSY theta 0.625, one choice
+   base   f/10 -25.80201 rho/10 -25.70145 | S_F 17.269 S_M 16.868 log(S_F+S_M) 17.414 | C_P0 17.022 C_1 17.102 k_rec 17.451 | gap +1.242 | th 0.625 t2 0.003 sb 0.0001 sp 0.999 x 0.95 s1 5.02e-06
+   patch  f/10 -25.60107 rho/10 -25.50052 | S_F 16.980 S_M 16.698 log(S_F+S_M) 17.163 | C_P0 16.806 C_1 16.902 k_rec 17.250 | gap +1.292 | th 0.625 t2 0.003 sb 0.0001 sp 0.999 x 0.95 s1 5.02e-06
+   levers f/10 -25.78664 rho/10 -25.68608 | S_F 16.550 S_M 16.043 log(S_F+S_M) 16.668 | C_P0 17.022 C_1 17.091 k_rec 17.436 | gap +1.973 | th 0.625 t2 0.003 sb 0.0001 sp 0.999 x 0.95 s1 5.02e-06
+   both   f/10 -25.58285 rho/10 -25.48229 | S_F 16.262 S_M 15.864 log(S_F+S_M) 16.408 | C_P0 16.806 C_1 16.889 k_rec 17.232 | gap +2.029 | th 0.625 t2 0.003 sb 0.0001 sp 0.999 x 0.95 s1 5.02e-06
+     gain f              patch +0.20093 levers +0.01537 both +0.21916 interaction +0.00286
+     gain rho            patch +0.20093 levers +0.01537 both +0.21916 interaction +0.00286
+     gain -log(S_F+S_M)  patch +0.25154 levers +0.74658 both +1.00611 interaction +0.00800
+     gain -S_F           patch +0.28887 levers +0.71909 both +1.00723 interaction -0.00073
+     gain -S_M           patch +0.16959 levers +0.82473 both +1.00329 interaction +0.00897
+     gain -k_rec         patch +0.20093 levers +0.01537 both +0.21916 interaction +0.00286
+(2, D*) ZSY theta 0.6875, one choice
+   base   f/10 -25.43077 rho/10 -25.00011 | S_F 17.289 S_M 16.889 log(S_F+S_M) 17.435 | C_P0 17.044 C_1 17.123 k_rec 17.472 | gap +0.841 | th 0.6875 t2 0.01 sb 0.0001 sp 0.99 x 0.95 s1 1.26e-05
+   patch  f/10 -25.22832 rho/10 -24.79766 | S_F 16.998 S_M 16.720 log(S_F+S_M) 17.182 | C_P0 16.828 C_1 16.922 k_rec 17.269 | gap +0.891 | th 0.6875 t2 0.01 sb 0.0001 sp 0.99 x 0.95 s1 1.26e-05
+   levers f/10 -25.41540 rho/10 -24.98474 | S_F 16.570 S_M 16.064 log(S_F+S_M) 16.688 | C_P0 17.044 C_1 17.112 k_rec 17.457 | gap +1.572 | th 0.6875 t2 0.01 sb 0.0001 sp 0.99 x 0.95 s1 1.26e-05
+   both   f/10 -25.21010 rho/10 -24.77943 | S_F 16.281 S_M 15.886 log(S_F+S_M) 16.428 | C_P0 16.828 C_1 16.908 k_rec 17.251 | gap +1.627 | th 0.6875 t2 0.01 sb 0.0001 sp 0.99 x 0.95 s1 1.26e-05
+     gain f              patch +0.20245 levers +0.01537 both +0.22068 interaction +0.00286
+     gain rho            patch +0.20245 levers +0.01537 both +0.22068 interaction +0.00286
+     gain -log(S_F+S_M)  patch +0.25296 levers +0.74642 both +1.00706 interaction +0.00767
+     gain -S_F           patch +0.29122 levers +0.71862 both +1.00851 interaction -0.00133
+     gain -S_M           patch +0.16958 levers +0.82522 both +1.00342 interaction +0.00862
+     gain -k_rec         patch +0.20245 levers +0.01537 both +0.22068 interaction +0.00286
+(2, D*) ZSY theta 0.75, one choice
+   base   f/10 -25.15725 rho/10 -24.81296 | S_F 17.345 S_M 16.950 log(S_F+S_M) 17.492 | C_P0 17.110 C_1 17.183 k_rec 17.531 | gap +0.476 | th 0.75 t2 0.03 sb 0.0001 sp 0.95 x 0.95 s1 2.86e-05
+   patch  f/10 -24.95545 rho/10 -24.61116 | S_F 17.055 S_M 16.779 log(S_F+S_M) 17.239 | C_P0 16.893 C_1 16.982 k_rec 17.330 | gap +0.527 | th 0.75 t2 0.03 sb 0.0001 sp 0.95 x 0.95 s1 2.86e-05
+   levers f/10 -25.14188 rho/10 -24.79759 | S_F 16.628 S_M 16.123 log(S_F+S_M) 16.746 | C_P0 17.110 C_1 17.171 k_rec 17.516 | gap +1.207 | th 0.75 t2 0.03 sb 0.0001 sp 0.95 x 0.95 s1 2.86e-05
+   both   f/10 -24.93722 rho/10 -24.59293 | S_F 16.338 S_M 15.943 log(S_F+S_M) 16.485 | C_P0 16.893 C_1 16.968 k_rec 17.311 | gap +1.263 | th 0.75 t2 0.03 sb 0.0001 sp 0.95 x 0.95 s1 2.86e-05
+     gain f              patch +0.20180 levers +0.01537 both +0.22003 interaction +0.00286
+     gain rho            patch +0.20180 levers +0.01537 both +0.22003 interaction +0.00286
+     gain -log(S_F+S_M)  patch +0.25294 levers +0.74622 both +1.00706 interaction +0.00790
+     gain -S_F           patch +0.29062 levers +0.71745 both +1.00699 interaction -0.00108
+     gain -S_M           patch +0.17144 levers +0.82721 both +1.00724 interaction +0.00859
+     gain -k_rec         patch +0.20180 levers +0.01537 both +0.22003 interaction +0.00286
+(2, D*) ZSY theta 0.8125, one choice
+   base   f/10 -24.91580 rho/10 -24.87698 | S_F 17.339 S_M 16.950 log(S_F+S_M) 17.488 | C_P0 16.508 C_1 16.579 k_rec 16.926 | gap +0.239 | th 0.8125 t2 0.03 sb 0.0001 sp 0.95 x 0.8 s1 4.92e-05
+   patch  f/10 -24.71354 rho/10 -24.67472 | S_F 17.048 S_M 16.779 log(S_F+S_M) 17.235 | C_P0 16.290 C_1 16.378 k_rec 16.724 | gap +0.290 | th 0.8125 t2 0.03 sb 0.0001 sp 0.95 x 0.8 s1 4.92e-05
+   levers f/10 -24.90018 rho/10 -24.86136 | S_F 16.627 S_M 16.121 log(S_F+S_M) 16.745 | C_P0 16.508 C_1 16.567 k_rec 16.910 | gap +0.966 | th 0.8125 t2 0.03 sb 0.0001 sp 0.95 x 0.8 s1 4.92e-05
+   both   f/10 -24.69498 rho/10 -24.65616 | S_F 16.338 S_M 15.940 log(S_F+S_M) 16.484 | C_P0 16.290 C_1 16.364 k_rec 16.705 | gap +1.022 | th 0.8125 t2 0.03 sb 0.0001 sp 0.95 x 0.8 s1 4.92e-05
+     gain f              patch +0.20226 levers +0.01562 both +0.22082 interaction +0.00295
+     gain rho            patch +0.20226 levers +0.01562 both +0.22082 interaction +0.00295
+     gain -log(S_F+S_M)  patch +0.25284 levers +0.74241 both +1.00347 interaction +0.00822
+     gain -S_F           patch +0.29103 levers +0.71138 both +1.00098 interaction -0.00143
+     gain -S_M           patch +0.17144 levers +0.82932 both +1.00964 interaction +0.00888
+     gain -k_rec         patch +0.20226 levers +0.01562 both +0.22082 interaction +0.00295
+(2, D*) ZSY theta 0.875, one choice
+   base   f/10 -24.91613 rho/10 -24.91327 | S_F 17.324 S_M 16.940 log(S_F+S_M) 17.474 | C_P0 16.069 C_1 16.135 k_rec 16.478 | gap +0.230 | th 0.875 t2 0.03 sb 0.0001 sp 0.9 x 0.45 s1 5.01e-05
+   patch  f/10 -24.71275 rho/10 -24.70989 | S_F 17.032 S_M 16.778 log(S_F+S_M) 17.224 | C_P0 15.851 C_1 15.934 k_rec 16.275 | gap +0.276 | th 0.875 t2 0.03 sb 0.0001 sp 0.9 x 0.45 s1 5.01e-05
+   levers f/10 -24.89989 rho/10 -24.89703 | S_F 16.627 S_M 16.115 log(S_F+S_M) 16.743 | C_P0 16.069 C_1 16.124 k_rec 16.462 | gap +0.944 | th 0.875 t2 0.03 sb 0.0001 sp 0.9 x 0.45 s1 5.01e-05
+   both   f/10 -24.69334 rho/10 -24.69048 | S_F 16.337 S_M 15.934 log(S_F+S_M) 16.482 | C_P0 15.851 C_1 15.920 k_rec 16.256 | gap +1.000 | th 0.875 t2 0.03 sb 0.0001 sp 0.9 x 0.45 s1 5.01e-05
+     gain f              patch +0.20338 levers +0.01624 both +0.22279 interaction +0.00317
+     gain rho            patch +0.20338 levers +0.01624 both +0.22279 interaction +0.00317
+     gain -log(S_F+S_M)  patch +0.24992 levers +0.73081 both +0.99240 interaction +0.01167
+     gain -S_F           patch +0.29202 levers +0.69709 both +0.98681 interaction -0.00230
+     gain -S_M           patch +0.16233 levers +0.82514 both +1.00621 interaction +0.01874
+     gain -k_rec         patch +0.20338 levers +0.01624 both +0.22279 interaction +0.00317
+(2, D*) ZSY theta 1, one choice
+   base   f/10 -25.52177 rho/10 -25.54409 | S_F 17.310 S_M 16.934 log(S_F+S_M) 17.462 | C_P0 15.874 C_1 15.938 k_rec 16.277 | gap +0.370 | th 1 t2 0.03 sb 0.0001 sp 0.3 x 0.14 s1 3.61e-05
+   patch  f/10 -25.31732 rho/10 -25.33964 | S_F 17.017 S_M 16.777 log(S_F+S_M) 17.215 | C_P0 15.657 C_1 15.736 k_rec 16.072 | gap +0.413 | th 1 t2 0.03 sb 0.0001 sp 0.3 x 0.14 s1 3.61e-05
+   levers f/10 -25.50495 rho/10 -25.52727 | S_F 16.626 S_M 16.110 log(S_F+S_M) 16.741 | C_P0 15.874 C_1 15.926 k_rec 16.260 | gap +1.074 | th 1 t2 0.03 sb 0.0001 sp 0.3 x 0.14 s1 3.61e-05
+   both   f/10 -25.29710 rho/10 -25.31942 | S_F 16.336 S_M 15.928 log(S_F+S_M) 16.479 | C_P0 15.657 C_1 15.722 k_rec 16.052 | gap +1.128 | th 1 t2 0.03 sb 0.0001 sp 0.3 x 0.14 s1 3.61e-05
+     gain f              patch +0.20445 levers +0.01682 both +0.22467 interaction +0.00340
+     gain rho            patch +0.20445 levers +0.01682 both +0.22467 interaction +0.00340
+     gain -log(S_F+S_M)  patch +0.24778 levers +0.72097 both +0.98304 interaction +0.01429
+     gain -S_F           patch +0.29297 levers +0.68424 both +0.97407 interaction -0.00314
+     gain -S_M           patch +0.15605 levers +0.82339 both +1.00518 interaction +0.02574
+     gain -k_rec         patch +0.20445 levers +0.01682 both +0.22467 interaction +0.00340

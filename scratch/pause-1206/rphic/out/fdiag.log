@@ -1,0 +1,46 @@
+== A(1,0) s1 (t12 corner) corner (-0.20346307754516602, -1.0, -0.25) side A
+ (a) background jets: max over fields of rad/spread, by jet order |alpha| (u,v,x derivatives)
+   order 0: thin 1, iso6 0.0268, iso5 0.0318, iso4 0.0451, t4 0.0931, t5 0.0338
+   order 1: thin 1, iso6 0.069, iso5 0.107, iso4 0.63, t4 0.825, t5 0.0992
+   order 2: thin 1, iso6 0.275, iso5 0.463, iso4 0.923, t4 0.971, t5 0.36
+   order 3: thin 1, iso6 0.46, iso5 0.694, iso4 0.987, t4 0.999, t5 0.819
+   value (order 0) spread/|c0| per field: {'R': ['9.05e-08', '0.0242', '0.0496', '0.104', '0.0919', '0.0442'], 'W': ['1.68e-08', '0.00442', '0.00889', '0.0179', '0.0105', '0.00597'], 's': ['0.124', '68', '57.7', '40.7', '107', '68.5']}
+ (b) reciprocal / sqrt arguments, value coefficient: rho/a (a = min |range|), per cell
+   R^4            thin 3.62e-07, iso6 0.112, iso5 0.271, iso4 0.933, t4 0.728, t5 0.233
+   om             thin 4.77e-08, iso6 0.0128, iso5 0.0263, iso4 0.0556, t4 0.00633, t5 0.00633
+   D              thin 2.29e-07, iso6 0.0667, iso5 0.15, iso4 0.399, t4 0.25, t5 0.108
+   RP             thin 9.05e-08, iso6 0.0248, iso5 0.0521, iso4 0.116, t4 0.101, t5 0.0463
+   Rsq om e2Q/2   thin 2.29e-07, iso6 0.0665, iso5 0.149, iso4 0.393, t4 0.25, t5 0.108
+   T2             thin 2.85e-08, iso6 0.00731, iso5 0.0144, iso4 0.0287, t4 0.0254, t5 0.0128
+ (c) Side outputs: absup of the value coefficient relative to the thin cell
+   irho   thin 1, iso6 1, iso5 1.008, iso4 2.03, t4 1.369, t5 1.004
+   T2     thin 1, iso6 1.015, iso5 1.029, iso4 1.056, t4 1.05, t5 1.026
+   W_0    thin 1, iso6 1, iso5 1.008, iso4 2.03, t4 1.369, t5 1.004
+   W_1    thin 1, iso6 1, iso5 1.008, iso4 2.039, t4 1.37, t5 1.004
+   W_2    thin 1, iso6 1, iso5 1.008, iso4 2.049, t4 1.37, t5 1.004
+   W_3    thin 1, iso6 1, iso5 1.008, iso4 2.252, t4 1.439, t5 1.005
+   W_4    thin 1, iso6 1, iso5 1.008, iso4 2.246, t4 1.434, t5 1.005
+   W_5    thin 1, iso6 1.016, iso5 1.042, iso4 2.696, t4 1.535, t5 1.013
+   W_6    thin 1, iso6 1, iso5 1.009, iso4 2.524, t4 1.523, t5 1.005
+   W_7    thin 1, iso6 1, iso5 1.009, iso4 2.524, t4 1.523, t5 1.005
+== A(0,0) s1 corner (-0.91692, -0.5625, 0.5) side B
+ (a) background jets: max over fields of rad/spread, by jet order |alpha| (u,v,x derivatives)
+   order 0: thin 0.00109, iso6 0.000131, iso5 0.000857, iso4 0.00475, t4 0.000583, t5 0.000158
+   order 1: thin 0.00903, iso6 0.0811, iso5 0.465, iso4 0.937, t4 0.949, t5 0.507
+   order 2: thin 0.0116, iso6 0.234, iso5 0.766, iso4 0.987, t4 0.989, t5 0.789
+   order 3: thin 0.0638, iso6 0.507, iso5 0.923, iso4 0.997, t4 0.998, t5 0.93
+   value (order 0) spread/|c0| per field: {'R': ['1.16e-07', '0.0307', '0.0621', '0.127', '0.122', '0.0602'], 'W': ['1e-09', '0.000303', '0.000697', '0.00184', '0.00152', '0.000603'], 's': ['1.16e-06', '0.336', '0.742', '1.79', '0.63', '0.346']}
+   (side B: (b) skipped)
+ (c) Side outputs: absup of the value coefficient relative to the thin cell
+   irho   thin 1, iso6 1.261, iso5 1.624, iso4 27.59, t4 18.36, t5 1.618
+   T2     thin 1, iso6 1, iso5 1, iso4 1.002, t4 1.001, t5 1
+   W_0    thin 1, iso6 1.261, iso5 1.624, iso4 27.59, t4 18.36, t5 1.618
+   W_1    thin 1, iso6 1.262, iso5 1.626, iso4 27.65, t4 18.4, t5 1.619
+   W_2    thin 1, iso6 1.262, iso5 1.627, iso4 27.71, t4 18.43, t5 1.62
+   W_3    thin 1, iso6 1.19, iso5 1.453, iso4 27.34, t4 17.88, t5 1.446
+   W_4    thin 1, iso6 1.191, iso5 1.454, iso4 27.35, t4 17.89, t5 1.447
+   W_5    thin 1, iso6 1.147, iso5 1.354, iso4 29.46, t4 17.69, t5 1.306
+   W_6    thin 1, iso6 1.171, iso5 1.411, iso4 31.95, t4 17.88, t5 1.32
+   W_7    thin 1, iso6 1.124, iso5 1.3, iso4 27.22, t4 17.51, t5 1.293
+RUSAGE cpu 1.1 s wall 2.1 s maxrss 98 MB
+EXIT 0 after 3 s

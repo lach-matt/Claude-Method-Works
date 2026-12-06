@@ -1,0 +1,3 @@
+CASEDONE 1 A
+./runcond.sh: 10: 1_A_K4.log: not found
+./runcond.sh: 11: Syntax error: "done" unexpected

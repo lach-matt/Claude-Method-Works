@@ -1,0 +1,94 @@
+09:54:57 lam 1 sub2.npz 0-24 rc 0
+09:55:35 gres test rc 0
+09:59:19 lam 1 sub2f.npz 24-26 rc 0
+10:01:22 zfields s1 g0w rc 0
+10:05:36 end 1 4 -2.0 H_w5base rc 0
+10:09:48 end 1 4 -2.0 H_w5lam rc 0
+10:13:37 end 1 4 -2.0 H_w5z rc 0
+10:18:10 end 1 4 -2.0 H_w5tilt rc 0
+10:22:21 end 1 4 -2.0 H_w5d0.001 rc 0
+10:26:22 end 1 4 -2.0 H_w5d0.005 rc 0
+10:30:42 end 1 4 -2.0 H_w5d0.01 rc 0
+10:35:23 end 1 4 -2.0 H_w5all rc 0
+10:39:40 end 1 4 -2.0 H_w5alld0.005 rc 0
+10:43:33 end 1 4 -2.0 H_w5ld rc 0
+10:43:33 case 1 -2.0 1e-5 [base,lam,z,tilt,d,all,alld,ld] done
+10:43:33 q1 done
+10:43:59 q2 mexchk rc 0
+11:05:29 q2 gres1 rc 0
+11:05:29 qchain [gres1] done
+11:05:33 q2 gres1 rc 0
+11:05:41 q2 xeps rc 0
+11:07:18 q2 prepchk rc 1
+11:10:29 q2 mex1 rc 0
+11:10:29 qchain [mex1] done
+11:13:00 end 1 4 -2.0 H_w5thr rc 0
+11:15:36 end 1 4 -2.0 H_w5zpt rc 0
+11:18:23 end 1 4 -2.0 H_w5tilt1 rc 0
+11:20:53 end 1 4 -2.0 H_w5gres rc 0
+11:21:38 end 1 4 -2.0 H_w5mex rc 1
+11:22:20 end 1 4 -2.0 H_w5allP rc 1
+11:23:00 end 1 4 -2.0 H_w5allPd0.001 rc 1
+11:25:38 end 1 4 -2.0 H_w5allPd0.005 rc 0
+11:28:08 end 1 4 -2.0 H_w5allPd0.01 rc 0
+11:28:08 case 1 -2.0 1e-5 [thr,zpt,tilt1,gres,mex,allP,allPd] done
+11:28:08 qchain [case 1 -2.0 1e-5 thr,zpt,tilt1,gres,mex,allP,allPd] done
+11:29:47 q2 prepchk rc 0
+11:34:22 end 1 4 -1.1 H_w5base rc 0
+11:39:02 end 1 4 -1.1 H_w5lam rc 0
+11:43:13 end 1 4 -1.1 H_w5mex rc 0
+11:47:59 end 1 4 -1.1 H_w5zpt rc 0
+11:52:58 end 1 4 -1.1 H_w5tilt1 rc 0
+11:57:28 end 1 4 -1.1 H_w5thr rc 0
+12:01:45 end 1 4 -1.1 H_w5gres rc 0
+12:06:42 end 1 4 -1.1 H_w5allP rc 0
+12:06:42 case 1 -1.1 1e-6 [base,lam,mex,zpt,tilt1,thr,gres,allP] done
+12:06:42 qchain [case 1 -1.1 1e-6 base,lam,mex,zpt,tilt1,thr,gres,allP] done
+12:09:36 end 1 4 -2.0 H_w5mex rc 0
+12:12:46 end 1 4 -2.0 H_w5allP rc 0
+12:15:34 end 1 4 -2.0 H_w5allPd0.001 rc 0
+12:18:25 end 1 4 -2.0 H_w5allPd0.005 rc 0
+12:21:03 end 1 4 -2.0 H_w5allPd0.01 rc 0
+12:21:03 case 1 -2.0 1e-5 [mex,allP,allPd] done
+12:21:03 qchain [case 1 -2.0 1e-5 mex,allP,allPd] done
+12:33:44 q2 lam2 rc 0
+12:33:44 qchain [q3:lam2] done
+12:53:39 q2 gres2 rc 0
+12:57:01 q2 mex2 rc 0
+12:58:30 q2 zf2 rc 0
+12:58:30 qchain [q3:zf2] done
+13:01:04 end 2 4 -2.0 H_w5base rc 0
+13:03:48 end 2 4 -2.0 H_w5lam rc 0
+13:06:24 end 2 4 -2.0 H_w5mex rc 0
+13:09:04 end 2 4 -2.0 H_w5zpt rc 0
+13:11:41 end 2 4 -2.0 H_w5tilt1 rc 0
+13:14:14 end 2 4 -2.0 H_w5thr rc 0
+13:17:00 end 2 4 -2.0 H_w5gres rc 0
+13:19:53 end 2 4 -2.0 H_w5allP rc 0
+13:22:45 end 2 4 -2.0 H_w5allPd0.001 rc 0
+13:25:20 end 2 4 -2.0 H_w5allPd0.005 rc 0
+13:28:09 end 2 4 -2.0 H_w5allPd0.01 rc 0
+13:28:09 case 2 -2.0 3e-5 [base,lam,mex,zpt,tilt1,thr,gres,allP,allPd] done
+13:28:09 qchain [case 2 -2.0 3e-5 base,lam,mex,zpt,tilt1,thr,gres,allP,allPd] done
+13:32:50 end 2 4 -1.1 H_w5base rc 0
+13:37:28 end 2 4 -1.1 H_w5lam rc 0
+13:42:10 end 2 4 -1.1 H_w5zpt rc 0
+13:47:28 end 2 4 -1.1 H_w5tilt1 rc 0
+13:51:54 end 2 4 -1.1 H_w5gres rc 0
+13:57:16 end 2 4 -1.1 H_w5allP rc 0
+13:57:16 case 2 -1.1 3e-6 [base,lam,zpt,tilt1,gres,allP] done
+13:57:16 qchain [case 2 -1.1 3e-6 base,lam,zpt,tilt1,gres,allP] done
+14:35:25 dense prep 1 rc 0
+14:38:19 dense zf 1 rc 0
+14:38:19 qchain [zf 1] done
+14:40:14 q4 g2row1 rc 0
+14:42:06 q4 g2row2 rc 0
+14:44:41 end 1 4 -2.0 H_w5gres rc 0
+14:47:57 end 1 4 -2.0 H_w5allP rc 0
+14:47:57 case 1 -2.0 1e-5 [gres,allP] done
+14:50:53 end 2 4 -2.0 H_w5gres rc 0
+14:54:04 end 2 4 -2.0 H_w5allP rc 0
+14:54:04 case 2 -2.0 3e-5 [gres,allP] done
+14:54:04 qchain [case 2 -2.0 3e-5 gres,allP] done
+14:57:12 end 1 4 -2.0 H_w5allPsv rc 0
+14:57:12 q5 allPsv1 rc 0

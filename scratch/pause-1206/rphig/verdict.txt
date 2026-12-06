@@ -1,0 +1,21 @@
+**CONFIRMED WITH THE FIXED COPY.** No M.
+
+- ĝ is the appendix's, symbol by symbol (§1). Every piece of prodbg is a bound, and the dispatcher is phic's only route to
+  a background; C1–C3 are correct and complete (§2).
+- Tests (a), (b), (c) and (b)'s negative control reproduce PHI-G's logs on the final module. An evaluator that shares
+  nothing with prodbg or prodfl agrees with prodbg's enclosures on thin cells and on the production's own cover cells,
+  0 outside in 1,520 value and 17,600 jet comparisons, and both its negative controls fail on the strips (§3).
+- Segment 0's element file passes my own reader exactly: sha256, header digest = `rule params`, 30,414 records = node
+  ownership (§3).
+- The checkpoint guard refuses every mismatch tried and counts an element complete only when every cell is covered (§4).
+- The element list at the program's κ drops nothing; φ ≥ 0, so B ≤ f suffices; the cell counts reproduce (§5). The cost
+  arithmetic holds (§6): phic's own stages cost the same on either background, so production's ĝ adds only its own
+  calls (m6); the recipe's worst batch, 12 cells at the corner, moves the element's average by at most 0.2 CPU-s per cell,
+  and it fits, peaking at 1.97 GB at production size, above the 1.5–1.8 printed (m5).
+
+What needed fixing is what the driver and the command line report, not the enclosures: a NaN that Python's `max` drops
+(m1), a 𝒢^ρ printed rounded to nearest (m2), and case.txt bound to the configuration only by sitting beside the files
+that carry the digest (m3). The fixed module `S/rphig/code_fix/prodbg.py` (md5 0cb8e30eaf989b55a3b7b0cb1e7dcd11) repairs
+all three; the checkpoint, command-line and (a), (b) tests pass on it; and the fixed copy `S/rphig/PHI-G.fixed.md` points
+§7's recipe at it. m4–m6 are gaps in the report that I closed by measurement; n1–n10 are wording. With the fixed module
+the recipe can be run once `rule assemble` has written case.txt.

@@ -1,0 +1,10 @@
+[[lem:appc-regular]]). With the weight φ of the weighted norm, formed as in [[prop:tl5-hf-linear]] from its admissible
+rates a_o, a_i ([[def:tl5-hf-norm]]; at level four those of [[def:tl5-hf4-constants]] and (b) of [[thm:tl5-hfpsi4]]),
+the target of element (i, j) is
+
+    f_ij := f e^(φ_ij/2),   φ_ij := min of φ over the points of U_ij in the tilted domain,              {#eq:appc-target}
+
+where f is the target of the case ([[sec:appc-outcomes]]) and the tilted domain is that of [[def:tl5-wg-domains]], on
+which φ is defined and the weighted norm is taken; an element with no point of U_ij in it needs no target f_ij. Since
+e^(−φ/2) ≤ e^(−φ_ij/2) at the points of U_ij in the tilted domain, a pointwise bound f_ij on U_ij for every element
+gives the weighted norm of the residual at most the bound that f gives with φ ≡ 0 on the whole region.

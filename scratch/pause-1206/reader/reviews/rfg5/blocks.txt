@@ -1,0 +1,90 @@
+### M1 ch22 109-112
+with |p(x, ζ)| ≥ c|ζ|². For φ ∈ C_c^∞(int K), φ̃ ∈ C_c^∞(Ω′) equal to 1 near K, and all s and M, there is C with
+‖φu‖_(H^s) ≤ C(‖φ̃Lu‖_(H^(s−2)) + ‖φ̃u‖_(H^(−M))) for all L ∈ ℱ. This is [[prop:i-a-5-1]] over a compact set, where
+the scattering calculus is the classical one (the paragraph after (C8) in [[sec:i-a-2-1]]). The uniformity comes from
+the proof of [[prop:i-a-5-1]], whose construction depends continuously on the symbol: by Arzelà–Ascoli the closure of ℱ
+in the
+### M2 ch20 563-567
+Ψ^(2𝐬−𝟏+δ𝟏), while the other hypotheses hold as stated, κ < ½, and B₀ has principal symbol w φ Q^(1/2) of the form of
+[[lem:i-b-2-12]] at h = 1, with w an elliptic weight of order 𝐬 and φ ≥ c > 0 near the microsupport of B below. Then
+the conclusion holds with the a priori term ‖Gu‖_(𝐬−κ𝟏). The proof is unchanged, except that (e) is bounded by
+C‖v‖²_(𝐬−½𝟏+δ𝟏) ≤ C‖v‖²_(𝐬−κ𝟏) for δ ≤ ½ − κ, and ‖Bu‖_𝐬 ≤ C(‖B₀u‖ + ‖u‖_(−𝐌)) for B microsupported in that set:
+there φ′b₀⁻¹, with φ′ a cut-off to it, is a symbol of order −𝐬 in the class of (C6), and the microlocal elliptic
+estimate holds for B₀ at the order 𝐬 ([[lem:i-b-2-12]] at h = 1). [[lem:i-a-3-2]] holds with this variant, since its
+steps have κ ≤ ¼. For
+### M3a ch20 216-219
+(C2) (Commutators.) For A ∈ Ψ^(m₁,ℓ₁)_sc and B ∈ Ψ^(m₂,ℓ₂)_sc, [A, B] ∈ Ψ^(m₁+m₂−1,ℓ₁+ℓ₂−1)_sc, since the principal
+symbols commute, and σ(i[A, B]) = {σ(A), σ(B)}, a symbol of order (m₁ + m₂ − 1, ℓ₁ + ℓ₂ − 1) [Mel94, Proposition 4,
+(5.16), p. 18], read at these orders ([[thm:std-melrose-sc]]: as printed, (5.16) carries the orders (m₁ + m₂, ℓ₁ + ℓ₂),
+at which both of its sides vanish). Here {a, b} = ∂_ξa·∂_xb − ∂_xa·∂_ξb = H_ab is the Poisson bracket of T∗ℝⁿ, which
+[Mel94, (5.22), p. 19] writes in coordinates near the boundary; the order of {a, b} follows from it by the symbol
+estimates. If a is ⟨ξ⟩^(m₁)⟨x⟩^(ℓ₁) times a function smooth on the
+### M3b ch95 824-826
+By (5.18), and for a conormal a by the same count of derivatives in (5.22), the bracket in (5.16) has the orders
+(m1 + m2 − 1, l1 + l2 + 1); and by (5.10), (5.13) and (5.14), the symbols commuting, [A, B] ∈ Ψ^(m1+m2−1,l1+l2+1)_sk(X).
+So (5.16) is read, and used in [[sec:i-a-2-1]], with j_(sc,m1+m2−1,l1+l2+1)([A, B]) on its left side: with the
+subscripts as printed both of its sides vanish, the left by (5.14) and the right by (5.12). The decay order l of [Mel94]
+has the sign opposite to that of [[sec:i-a-2-1]], where Ψ^(m,ℓ)_sc is Ψ^(m,−ℓ)_scc(S^n_+) and H^(s,r)_sc is the space
+of (6).
+### M4 ch20 252-254
+amplitude modulo the class of order (m − 1 + δ, 𝗅 − 1 + δ) for every δ > 0; it is multiplicative; σ(A∗) = σ(A)∗; and
+if σ(A) = a Id is scalar, [A, B] has order (m + m′ − 1 + δ, 𝗅 + 𝗅′ − 1 + δ) for every δ > 0, with
+σ(i[A, B]) = H_aσ(B). Operators of order (0, 0) are bounded on L² ([[thm:i-b-2-7]] at h = 1). For constant s, a
+variable order 𝗋,
+### M5a ch20 212-214
+(5.11)–(5.14), p. 17]. By [[thm:i-b-2-4]] at h = 1, Op(a)Op(b) = Op(a#b), where for every N and δ > 0,
+a#b − Σ_(|α|<N) (1/α!) ∂_ξ^α a D_x^α b lies in S^(m+m′−N+δ,ℓ+ℓ′−N+δ)_sc, each seminorm of a#b and of this remainder
+being bounded by a product of seminorms of a and b; so if a vanishes on an open set U, a#b and b#a are of order
+(−∞, −∞) on every open set with closure in U. If A_j ∈ Ψ^(m−j,ℓ−j)_sc for j ∈ ℕ₀, there is A ∈ Ψ^(m,ℓ)_sc with
+A − Σ_(j<N) A_j ∈ Ψ^(m−N,ℓ−N)_sc for every N [Mel94, Lemma 6, p. 20]; if the A_j depend on a parameter b, bounded in
+their classes, A can be chosen bounded in Ψ^(m,ℓ)_sc with the differences bounded in Ψ^(m−N,ℓ−N)_sc, and continuous in
+b if the A_j are. A ∈ Ψ^(m,ℓ)_sc ⇒ A∗ ∈ Ψ^(m,ℓ)_sc, with σ(A∗) = σ(A)∗.
+### M5b ch20 new paragraph after line 280
+*Uniform asymptotic sums (C1).* Let a_j^b be the amplitudes of the A_j^b, χ as in (C8), and
+ψ_t(x, ξ) := 1 − χ(tx)χ(tξ). As in the proof of (C8), ψ_t is bounded in S^(0,0)_sc for t ∈ (0, 1] and ⟨x⟩⟨ξ⟩ ≥ c/t
+on its support, so each seminorm of order k of ψ_t a_j^b in S^(m−j+1,ℓ−j+1)_sc is at most C_k t p_(j,k), p_(j,k) being
+the supremum over b of the seminorm of order k of a_j^b in S^(m−j,ℓ−j)_sc. Choose t_j ∈ (0, 1] with
+C_j t_j (1 + p_(j,j)) ≤ 2^(−j). For each N and k, the terms with j > max(N, k) of a^b := Σ_j ψ_(t_j) a_j^b have
+seminorms of order k at most 2^(−j) in S^(m−N,ℓ−N)_sc, so the series converges there uniformly in b. As (1 − ψ_t)a_j^b
+has compact support, a^b − Σ_(j<N) a_j^b is bounded in S^(m−N,ℓ−N)_sc for every N; and a^b is continuous in b if the
+a_j^b are, each partial sum being so. A^b := Op(a^b) is the sum.
+### N1 ch20 298-299
+*Duality (C4).* With Λ_(s,r) := ⟨D⟩^s⟨x⟩^r, u ↦ Λ_(s,r)u is unitary from H^(s,r)_sc onto L² and v ↦ Λ_(−s,−r)v from
+H^(−s,−r)_sc onto L², and ⟨u, v⟩ = ⟨Λ_(s,r)u, Λ_(−s,−r)v⟩ for u, v ∈ 𝒮, since Λ_(−s,−r) = (Λ_(s,r)⁻¹)∗. So the
+pairing extends to H^(s,r)_sc × H^(−s,−r)_sc with |⟨u, v⟩| ≤ ‖u‖_(s,r)‖v‖_(−s,−r), 𝒮 being dense in both, and by the
+Riesz theorem in L² every bounded functional on H^(s,r)_sc is ⟨·, v⟩ for exactly one v ∈ H^(−s,−r)_sc, of equal norm.
+### N2 ch20 325-327
+E′ := Op(⟨ξ⟩^(s′)⟨x⟩^(𝗋′) Id). Then E′ is bounded from H^(s,𝗋)_sc to H^(τ,τ)_sc, which embeds compactly in L². Take
+N ≥ max(−s′, −inf 𝗋′) + 1, admissible for both pairs; then H^(s,𝗋)_sc ⊂ H^(−N,−N)_sc embeds compactly in
+H^(−N−1,−N−1)_sc by the constant case, and with N + 1 in place of N in the norm of H^(s′,𝗋′)_sc, the embedding
+H^(s,𝗋)_sc ↪ H^(s′,𝗋′)_sc is compact. *Duality.*
+### N3 ch20 194-196
+half-sphere is ℝ̄ⁿ. [Mel94] measures the decay of amplitudes and operators with the sign opposite to ours, while its
+Sobolev orders have our sign. We write S^(m,ℓ)_sc for the amplitudes with
+|∂_x^α ∂_ξ^β a| ≤ C_αβ ⟨x⟩^(ℓ−|α|) ⟨ξ⟩^(m−|β|), Op(a) for the operator with that kernel, and
+Ψ^(m,ℓ)_sc := Op(S^(m,ℓ)_sc), which is [Mel94]'s Ψ^(m,−ℓ)_scc; and
+### N4 ch20 237-240
+WF′(BA − Id) ∩ K = ∅; if A is elliptic everywhere, there is B with AB − Id and BA − Id in Ψ^(−∞,−∞)_sc. This is
+proved below; for elliptic A it follows the construction that [Mel94, (6.2)–(6.5), pp. 21–22] makes for Δ + V − z.
+Hence the microlocal elliptic estimate: if G, Q ∈ Ψ^(0,0)_sc and WF′(Q) ⊂ Ell(A) ∩ Ell(G), then
+‖Qu‖_(s,r) ≤ C(‖GAu‖_(s−m,r−ℓ) + ‖u‖_(−M,−M)) for every M.
+### N5 ch20 305
+WF′ disjoint from K, so BA − Id has too. If A is elliptic everywhere, take for K the whole boundary of phase space:
+then 1 − χ has compact support and Id − Op(χ) ∈ Ψ^(−∞,−∞)_sc. For the estimate, let B be such an
+### N6 ch20 200-201
+This is [Mel94]'s H^(s,r)_sc [Mel94, (5.27), p. 19]: ⟨D⟩^s⟨x⟩^r lies in [Mel94]'s Ψ^(s,−r)_sc by [Mel94, (5.1)], and
+every element of it is ⟨D⟩^s⟨x⟩^r followed by an operator of order (0, 0), which is bounded on L² by (C3). Pages of
+[Mel94] are those of the author's online edition.
+### N7 ch95 768-771
+**Theorem {#thm:std-melrose-sc}** ([Mel94, (1.1), p. 4; (4.1)–(4.3) and Definition 1, pp. 12–13; Definition 2, p. 14;
+(5.1), p. 15; (5.4), p. 16; Proposition 3, (5.10) and (5.12)–(5.14), p. 17; Proposition 4, Lemma 5 and (5.15)–(5.20),
+p. 18; (5.22) and (5.27), p. 19; Proposition 5 and Lemma 6, p. 20; (5.34), p. 21; (7.1), (7.2) and (7.6), p. 23].)
+Let X be a compact manifold with boundary and x a boundary defining function.
+### N8 ch95 1189-1190
+A locally bounded f is locally L¹-bounded: if K_1 ⊂ K_2 ⊂ … are compact sets whose interiors exhaust Ω and K_0 := ∅,
+then g := Σ_j (sup_(K_j) ‖f‖) 1_(K_j ∖ K_(j−1)) is measurable, bounded on compact sets and ≥ ‖f‖_X on Ω, so
+g ∈ L¹_loc(Ω, ℝ).
+### N9 ch22 643-644
+for w ∈ 𝒳_(tf,θ), v ∈ 𝒳_(tf,θ)^*: near sctf by the proof in [[sec:i-a-7-3]] (with the regularising family T_t of
+(C8) of [[sec:i-a-2-1]], there being no artificial boundary); near ztf as in [[sec:i-c-3-1]], by [[lem:i-c-2-5]] and
+density

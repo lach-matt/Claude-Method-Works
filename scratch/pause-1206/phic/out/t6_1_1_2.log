@@ -1,0 +1,5 @@
+split 1 1 2 nb 8: 93.3 s for 2 cells {'stage1_W': 58.64778923988342, 'stage1_A': 6.491954803466797, 'stage2c': 27.145990133285522}
+0 Gmax 0.23628  Gw 0.23628   per subcell Gmax [0.2348 0.2363]
+1 Gmax 1.4946  Gw 1.993   per subcell Gmax [1.4776 1.4946]
+2 Gmax 4.089  Gw 10.056   per subcell Gmax [4.089  4.0768]
+3 Gmax 16.96  Gw 63.127   per subcell Gmax [16.9595 16.8005]

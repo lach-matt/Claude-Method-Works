@@ -1,0 +1,13 @@
+[s1] block 1/12 (t 0..3) 181 s
+[s1] block 2/12 (t 4..7) 376 s
+[s1] block 3/12 (t 8..11) 555 s
+[s1] block 4/12 (t 12..15) 745 s
+[s1] block 5/12 (t 16..19) 918 s
+[s1] block 6/12 (t 20..23) 1110 s
+[s1] block 7/12 (t 24..27) 1284 s
+[s1] block 8/12 (t 28..31) 1484 s
+[s1] block 9/12 (t 32..35) 1686 s
+[s1] block 10/12 (t 36..39) 1877 s
+[s1] block 11/12 (t 40..43) 2090 s
+[s1] block 12/12 (t 44..47) 2285 s
+[s1] assembled cdb and exactm: 59568 nodes

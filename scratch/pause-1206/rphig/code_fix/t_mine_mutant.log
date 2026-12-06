@@ -1,0 +1,43 @@
+mutant: noblend
+  VALUE OUTSIDE: element (1,1) m at xi -7.993017 v 0.607116 x 0.5153 (strip): mine 9.1852339921644332619e-6, enclosure [mpf('9.1851987496580321e-6'), mpf('9.1852320307644084e-6')]
+  VALUE OUTSIDE: element (1,1) n at xi -7.993017 v 0.607116 x 0.5153 (strip): mine 6.433792792851243345e-6, enclosure [mpf('6.4337668651515932e-6'), mpf('6.4337915574107185e-6')]
+  VALUE OUTSIDE: element (1,1) s at xi -7.993017 v 0.607116 x 0.5153 (strip): mine 5.44360262580585279e-9, enclosure [mpf('5.4449377476809381e-9'), mpf('5.4449593938133652e-9')]
+  VALUE OUTSIDE: element (1,1) m at xi -8.022311 v 1.744311 x 0.8018 (strip): mine -0.0097842042486002348298, enclosure [mpf('-0.0097842257404500681'), mpf('-0.0097842190684691143')]
+  VALUE OUTSIDE: element (1,1) n at xi -8.022311 v 1.744311 x 0.8018 (strip): mine 0.044403740346962015878, enclosure [mpf('0.0444037140054276'), mpf('0.044403720940249414')]
+(v) values: 800 comparisons at 160 points (89 on strips/corner), 299 outside the enclosure (3 CPU-s)
+  element (1,1) point 0 (xi -8.77115 v 0.98693 x -0.600): 100 coefficients, 0 outside, worst |mine - c0|/(rad + tol) 0.186; largest FD step-difference 4.0e-36 (0 CPU-s)
+  element (1,1) point 1 (xi -8.71045 v 1.03693 x 0.300): 100 coefficients, 0 outside, worst |mine - c0|/(rad + tol) 0.0968; largest FD step-difference 4.4e-36 (0 CPU-s)
+  element (1,1) point 2 (xi -7.99350 v 0.98693 x 0.800) strip: 100 coefficients, 100 outside, worst |mine - c0|/(rad + tol) 1.26e+12; largest FD step-difference 8.7e-36 (1 CPU-s)
+  element (1,1) point 3 (xi -8.77115 v 1.98500 x -0.200) strip: 100 coefficients, 100 outside, worst |mine - c0|/(rad + tol) 9.71e+13; largest FD step-difference 8.2e-32 (1 CPU-s)
+  element (1,1) point 4 (xi -8.03750 v 2.02250 x 0.550) strip: 100 coefficients, 100 outside, worst |mine - c0|/(rad + tol) 7.37e+13; largest FD step-difference 8.6e-31 (1 CPU-s)
+  element (1,1) point 5 (xi -8.00050 v 1.97017 x -0.247) strip: 100 coefficients, 100 outside, worst |mine - c0|/(rad + tol) 7.89e+13; largest FD step-difference 9.9e-31 (1 CPU-s)
+  element (1,1) point 6 (xi -8.03187 v 0.98693 x -0.502) strip: 100 coefficients, 100 outside, worst |mine - c0|/(rad + tol) 1.13e+12; largest FD step-difference 8.3e-36 (1 CPU-s)
+  element (1,1) point 7 (xi -7.95665 v 2.03638 x 0.950) strip: 100 coefficients, 100 outside, worst |mine - c0|/(rad + tol) 3.79e+12; largest FD step-difference 4.7e-36 (2 CPU-s)
+  element (1,2) point 0 (xi -8.77115 v 3.07292 x -0.600): 100 coefficients, 0 outside, worst |mine - c0|/(rad + tol) 0.176; largest FD step-difference 5.3e-36 (0 CPU-s)
+  element (1,2) point 1 (xi -8.71045 v 3.12292 x 0.300): 100 coefficients, 0 outside, worst |mine - c0|/(rad + tol) 0.0371; largest FD step-difference 7.6e-36 (1 CPU-s)
+  element (1,2) point 2 (xi -7.99350 v 3.07292 x 0.800) strip: 100 coefficients, 100 outside, worst |mine - c0|/(rad + tol) 4.11e+12; largest FD step-difference 1.0e-35 (1 CPU-s)
+  element (1,2) point 3 (xi -8.77115 v 1.98500 x -0.200) strip: 100 coefficients, 100 outside, worst |mine - c0|/(rad + tol) 1.83e+14; largest FD step-difference 8.2e-32 (1 CPU-s)
+  element (1,2) point 4 (xi -8.03750 v 2.02250 x 0.550) strip: 100 coefficients, 100 outside, worst |mine - c0|/(rad + tol) 8.01e+13; largest FD step-difference 8.6e-31 (2 CPU-s)
+  element (1,2) point 5 (xi -7.99050 v 2.00618 x 0.043) strip: 100 coefficients, 100 outside, worst |mine - c0|/(rad + tol) 2.17e+13; largest FD step-difference 1.6e-31 (1 CPU-s)
+  element (1,2) point 6 (xi -8.02391 v 3.07292 x -0.403) strip: 100 coefficients, 100 outside, worst |mine - c0|/(rad + tol) 5.97e+12; largest FD step-difference 1.3e-35 (1 CPU-s)
+  element (1,2) point 7 (xi -7.95665 v 1.96362 x 0.950) strip: 100 coefficients, 100 outside, worst |mine - c0|/(rad + tol) 5.14e+12; largest FD step-difference 6.5e-36 (1 CPU-s)
+  element (2,1) point 0 (xi -7.19620 v 0.98693 x -0.600): 100 coefficients, 0 outside, worst |mine - c0|/(rad + tol) 0.0117; largest FD step-difference 1.4e-35 (0 CPU-s)
+  element (2,1) point 1 (xi -7.13180 v 1.03693 x 0.300): 100 coefficients, 0 outside, worst |mine - c0|/(rad + tol) 0.0329; largest FD step-difference 1.5e-35 (1 CPU-s)
+  element (2,1) point 2 (xi -7.99350 v 0.98693 x 0.800) strip: 100 coefficients, 100 outside, worst |mine - c0|/(rad + tol) 1.04e+12; largest FD step-difference 8.7e-36 (1 CPU-s)
+  element (2,1) point 3 (xi -7.19620 v 1.98500 x -0.200) strip: 100 coefficients, 100 outside, worst |mine - c0|/(rad + tol) 1.87e+14; largest FD step-difference 5.3e-31 (1 CPU-s)
+  element (2,1) point 4 (xi -8.03750 v 2.02250 x 0.550) strip: 100 coefficients, 100 outside, worst |mine - c0|/(rad + tol) 4.01e+13; largest FD step-difference 8.6e-31 (1 CPU-s)
+  element (2,1) point 5 (xi -8.03633 v 2.01922 x -0.399) strip: 100 coefficients, 100 outside, worst |mine - c0|/(rad + tol) 7.89e+13; largest FD step-difference 1.0e-30 (1 CPU-s)
+  element (2,1) point 6 (xi -8.00187 v 0.98693 x 0.791) strip: 100 coefficients, 100 outside, worst |mine - c0|/(rad + tol) 6.06e+11; largest FD step-difference 8.6e-36 (1 CPU-s)
+  element (2,1) point 7 (xi -8.06335 v 2.03638 x 0.950) strip: 100 coefficients, 100 outside, worst |mine - c0|/(rad + tol) 2.34e+12; largest FD step-difference 4.3e-36 (2 CPU-s)
+  element (2,2) point 0 (xi -7.19620 v 3.07292 x -0.600): 100 coefficients, 0 outside, worst |mine - c0|/(rad + tol) 0.0482; largest FD step-difference 3.0e-35 (1 CPU-s)
+  element (2,2) point 1 (xi -7.13180 v 3.12292 x 0.300): 100 coefficients, 0 outside, worst |mine - c0|/(rad + tol) 0.0217; largest FD step-difference 3.6e-35 (0 CPU-s)
+  element (2,2) point 2 (xi -7.99350 v 3.07292 x 0.800) strip: 100 coefficients, 100 outside, worst |mine - c0|/(rad + tol) 2.68e+12; largest FD step-difference 1.0e-35 (1 CPU-s)
+  element (2,2) point 3 (xi -7.19620 v 1.98500 x -0.200) strip: 100 coefficients, 100 outside, worst |mine - c0|/(rad + tol) 2.29e+14; largest FD step-difference 5.3e-31 (1 CPU-s)
+  element (2,2) point 4 (xi -8.03750 v 2.02250 x 0.550) strip: 100 coefficients, 100 outside, worst |mine - c0|/(rad + tol) 5.81e+13; largest FD step-difference 8.6e-31 (1 CPU-s)
+  element (2,2) point 5 (xi -7.97871 v 2.00434 x 0.221) strip: 100 coefficients, 100 outside, worst |mine - c0|/(rad + tol) 1.21e+13; largest FD step-difference 1.3e-31 (1 CPU-s)
+  element (2,2) point 6 (xi -7.96126 v 3.07292 x 0.700) strip: 100 coefficients, 97 outside, worst |mine - c0|/(rad + tol) 4.94e+10; largest FD step-difference 3.3e-35 (1 CPU-s)
+  element (2,2) point 7 (xi -8.06335 v 1.96362 x 0.950) strip: 100 coefficients, 100 outside, worst |mine - c0|/(rad + tol) 2.69e+12; largest FD step-difference 4.9e-36 (1 CPU-s)
+(d) jets: 3200 comparisons at 32 points, 2397 outside (2397 of them on strip/corner points); worst ratio 2.29e+14
+TEST (mine): FAIL (34 CPU-s)
+[cpujob] exit 0, wall 166.7 s, cpu 34.1 s (user 34.0, sys 0.1), maxrss 61 MB
+exit 0

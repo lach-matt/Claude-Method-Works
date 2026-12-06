@@ -1,0 +1,27 @@
+         1532196 function calls (1532151 primitive calls) in 60.907 seconds
+
+   Ordered by: internal time
+   List reduced from 232 to 18 due to restriction <18>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+     3330   13.324    0.004   13.324    0.004 {method 'reshape' of 'numpy.ndarray' objects}
+      876    7.865    0.009    9.982    0.011 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rig3c/cells.py:35(remat)
+      900    7.075    0.008   20.531    0.023 /usr/local/lib/python3.13/site-packages/numpy/_core/einsumfunc.py:1144(bmm_einsum)
+      270    7.023    0.026   12.435    0.046 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rig3c/tmk.py:161(__mul__)
+      150    3.661    0.024   23.908    0.159 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rig3c/ball.py:215(einsum)
+       50    3.136    0.063   31.654    0.633 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rig3c/cells3.py:91(enclose_tmk_shared)
+     8783    2.945    0.000    2.945    0.000 {method 'reduce' of 'numpy.ufunc' objects}
+     3555    2.781    0.001    2.868    0.001 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rig3c/ball.py:48(__getitem__)
+      399    2.077    0.005    2.077    0.005 {method 'reduceat' of 'numpy.ufunc' objects}
+      540    1.957    0.004    2.536    0.005 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rig3c/tmk.py:75(Adeg)
+      673    1.462    0.002    2.443    0.004 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rig3c/tmk.py:69(S)
+   229446    1.318    0.000    1.318    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rig3c/cells.py:28(a2ball)
+      268    1.227    0.005    1.281    0.005 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rig3c/tmk.py:79(__getitem__)
+   981041    0.750    0.000    0.750    0.000 {built-in method builtins.abs}
+      883    0.440    0.000    0.440    0.000 {method 'copy' of 'numpy.ndarray' objects}
+     4022    0.411    0.000    0.411    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rig3c/ball.py:22(_up)
+       77    0.348    0.005    0.430    0.006 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rig3c/tmk.py:150(_lin)
+     4646    0.333    0.000    0.333    0.000 {built-in method numpy.zeros}
+
+
+JOBEND rc=0 wall=62s maxrss=232MB

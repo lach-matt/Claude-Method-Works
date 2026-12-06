@@ -1,0 +1,21 @@
+1. 1124559907 bytes; sha256 34cf8d16443ad2cdb1e4b69eb6656527923f714f793599a69c88042a9489984f; .sha256 34cf8d16443ad2cdb1e4b69eb6656527923f714f793599a69c88042a9489984f; agree: True (1.7 CPU-s)
+2. header b'RULEEL2\n' / b'case e725aa99f65f83b33d2b6c4a37959f6fbbbc1eb420905c6a7e4b46acfb963d13 seg 0 records 30414\n': digest = rule params: True
+3. segment 0 (columns 0-15) owns xi-nodes {0: (0, 86, 87), 1: (0, 86, 87), 2: (0, 23, 24), 3: (0, 23, 24)}; exact ties [(2, 104, 32), (3, 104, 32)]; least |XB - xi_a| over the other comparisons 0.000294
+   30414 records read; per element {0: 11919, 1: 11919, 2: 3288, 3: 3288}; expected {0: 11919, 1: 11919, 2: 3288, 3: 3288}; the same (a, b) sets: True; NXe {0: [185], 1: [185], 2: [185], 3: [185]}; order strictly increasing: True; trailing bytes 0; longest value 40 bytes (8.4 CPU-s)
+4. (float) Gamma against (F_prov - F_seed)/(v - 1/2)^4, provisional table appC_R528_264_40_48.npz, global chart xa -9.104980 h 2.249855 va 0.5 vb 3.5
+   element 0 (1,1) node a 9 b 25 (xi -9.08271, v 0.63161): max_k |Gamma - Gamma_prov| / max_k |Gamma|: R 1.8e+00, m 7.8e-07, n 6.5e-07, W 3.2e-02, s 7.4e-05
+   element 0 (1,1) node a 41 b 39 (xi -8.69601, v 0.80765): max_k |Gamma - Gamma_prov| / max_k |Gamma|: R 4.1e-02, m 2.1e-07, n 2.2e-07, W 1.1e-03, s 8.5e-05
+   element 0 (1,1) node a 50 b 13 (xi -8.53465, v 0.53632): max_k |Gamma - Gamma_prov| / max_k |Gamma|: R 1.9e+04, m 1.3e-04, n 1.1e-04, W 2.3e+01, s 4.3e-03
+   element 1 (1,2) node a 4 b 23 (xi -9.10057, v 1.99467): max_k |Gamma - Gamma_prov| / max_k |Gamma|: R 7.0e-07, m 3.4e-07, n 3.1e-07, W 4.3e-05, s 3.3e-05
+   element 1 (1,2) node a 46 b 15 (xi -8.60741, v 1.92767): max_k |Gamma - Gamma_prov| / max_k |Gamma|: R 1.2e-05, m 2.2e-05, n 6.3e-06, W 2.9e-06, s 1.9e-05
+   element 1 (1,2) node a 64 b 55 (xi -8.28275, v 2.47849): max_k |Gamma - Gamma_prov| / max_k |Gamma|: R 9.8e-06, m 4.7e-05, n 4.0e-06, W 1.6e-06, s 1.3e-05
+   element 2 (2,1) node a 2 b 62 (xi -8.12883, v 1.19943): max_k |Gamma - Gamma_prov| / max_k |Gamma|: R 2.7e-04, m 2.9e-06, n 8.8e-07, W 3.4e-05, s 2.3e-05
+   element 2 (2,1) node a 2 b 109 (xi -8.12883, v 1.97030): max_k |Gamma - Gamma_prov| / max_k |Gamma|: R 2.1e-05, m 5.2e-05, n 1.3e-05, W 3.0e-06, s 9.7e-06
+   element 2 (2,1) node a 13 b 108 (xi -8.08098, v 1.95918): max_k |Gamma - Gamma_prov| / max_k |Gamma|: R 2.2e-05, m 5.6e-05, n 1.4e-05, W 3.0e-06, s 9.8e-06
+   element 3 (2,2) node a 1 b 32 (xi -8.12971, v 2.09986): max_k |Gamma - Gamma_prov| / max_k |Gamma|: R 1.8e-05, m 4.8e-05, n 1.1e-05, W 2.5e-06, s 1.2e-05
+   element 3 (2,2) node a 7 b 16 (xi -8.11566, v 1.93459): max_k |Gamma - Gamma_prov| / max_k |Gamma|: R 2.2e-05, m 5.4e-05, n 1.4e-05, W 3.1e-06, s 9.1e-06
+   element 3 (2,2) node a 18 b 102 (xi -8.03712, v 3.33528): max_k |Gamma - Gamma_prov| / max_k |Gamma|: R 5.4e-06, m 3.6e-04, n 7.0e-06, W 1.5e-06, s 1.0e-05
+   worst 1.88e+04
+ELEM CHECK: PASS (8.6 CPU-s)
+[cpujob] exit 0, wall 43.9 s, cpu 8.9 s (user 8.8, sys 0.1), maxrss 1140 MB
+exit 0

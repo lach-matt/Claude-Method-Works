@@ -1,0 +1,40 @@
+You are the writer of P-GRD26, the twenty-sixth sharpening of the continuation theorem's constants, in chapter 87 of the reader's edition of "Five-Dimensional Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes". The working directory is /home/user/Claude-Method-Works/research/warp-drive/paper/reader/, branch ccr-af9edcf6-9a60sz, HEAD 928c49a5. Use absolute paths. The scratchpad is S = /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad.
+
+**The scope is done:** notes/reports/SCOPE-K.md (also $S/reader/reports/SCOPE-K.md). Read it in full, §3 and §6 above all. Also read notes/reviews/R-P-GRD25.md, the reading of round 25: its three changes stand (thm:tl5-hfomega4 holds for every choice of options; admissibility enters only containment; at N = 4, (d) of lem:tl5-hfxi-theta carries only for an admissible choice), and so do its corrected figures. What the scope recommends, in order:
+1. **K at level four D_A: P and X together.** +0.152 at seed 1 and +0.234 at seed 2 (computed), with the 𝔜 half certified in the text's forms (its check P10).
+   - P: the admissible rule in products. A choice is admissible if, for every t, 𝔛^Ω_(1,t) 𝔜_(o_t,t) ≤ 𝔛^u_(1,t) [𝔨₂]_t^(1/2) 𝔜_(∘,t), and the same with 𝔜′. Every choice admissible in round 25's sense is admissible in this one.
+   - P′: the evaluator's 𝔜′ test in the text's own forms. It corrects the program, not the chapter, and is most of P (+0.113 / +0.114). Take it whatever else you take.
+   - X: the zeroth-order remainders of 𝔛₁, through the pointwise split of lem:tl5-hfj-face (a) under one supremum: (𝔨₂′ + ϖ₁ 𝔨₀^j)^(1/2).
+2. **J at both levels:** the joint 𝔨_dir, an exact constant from the block-diagonal Gram matrix (a corollary of lem:tl5-hfpi-column (c)); +0.0006 to +0.0095 where measured.
+3. **U is optional:** lem:tl5-hfr-low on [9 − √79, 7] instead of [1/7, 7], worth +0.0008 at level six seed 1 D_A only. Take it only if you can state it cleanly inside your own section, with every site that uses the range accounted for; otherwise leave it and say so.
+4. Not recommended, and not to be drafted: Θ, D, the per-class way, the integral rule and the plain 𝔨₀^j substitution.
+
+**The form of a round.** Sharpenings are appended as new sections; earlier text is never edited. The scope's §3 is written as in-place edits at line numbers of chapter 87. Turn each into a statement of your own section that cites the one it sharpens, as round 25 did (proofs/P-GRD25.md, sec:tl5-hfomega, Section 57.41). Chapter 87 at HEAD has 11,410 lines and md5 b6e4459e... (check with md5sum), and ends with sec:tl5-hfomega. Your section is Section 57.42 and comes right after it.
+- The pointer line goes after rem:tl5-hfomega-what (87:11373), in the form of round 25's pointer after rem:tl5-hfpi-what.
+- Your new theorems must reduce to round 25's, thm:tl5-hfomega4 and thm:tl5-hfomega, at the old choices, with both levels kept. They must hold for every choice of options; containment of round 25 holds for an admissible choice, now in the products sense.
+- Use proofs/P-GRD25.md as the template for the Placement, for a Comparison whose deduced gains are upper figures with the "every supremum at one point" assumption, and for "### Crosswalk rows".
+
+**The evaluator.** Copy $S/scopek/levelK.py (md5 c0793d46), mkK.py, its runner and what it needs into $S/pgrd26/, and patch only your copy. Its switches are SK_YP and SK_YT (P, P′), SK_X1 = 2 (X), SK_JNT = 1 (J) and SK_ULO (U). Keep P10 as a check of every run. Confirm the gains on top of round 25 at both levels and all four cases (seed 1 and 2, D_A and D*), and report the new level-four and level-six figures in the form of notes/reports/P-GRD25.md.
+- A separate agent (DZ-FIX, $S/dzfix/) is replacing four inputs the evaluator inherits (DZ1, ZT, DZ2 and the Gram 𝔷) with proved values. Measure with the present inputs. When DZ-FIX lands you may be sent its patch to re-run the comparison. Do not touch $S/dzfix/.
+
+**Form.**
+- Lines ≤ 121 characters (new lines ≤ 120), also after labels resolve. Count characters with Python, not awk. Labels lowercase.
+- No wrapped line may start with "+ ", "- ", "* ", "> ", "#", "=" or "|".
+- No file or program names, no code and no AI language in chapter text.
+- Section letters taken: none, 4, g, s, t, q, v, w, x, y, z, p, u, d, e, c, f, k, n, r, a, j, ψ, Θ, Ξ, Φ, Π, Ω; χ is reserved. I suggest Λ (sec:tl5-hflambda; Λ is not used as a superscript in chapter 87, though Λ_a is a symbol there). Choose a distinctive index and say why.
+
+**Checks.** On a scratch tree (`git -C /home/user/Claude-Method-Works archive HEAD research/warp-drive/paper/reader | tar -x -C <dir>`), merge your section as your Placement says, then run from the reader directory of that tree:
+- `python3 lint.py --chapters`;
+- `python3 assemble.py --check`;
+- the in-memory check: `python3 -c "import sys; sys.path.insert(0,'.'); import assemble as a, lint; n,l,p1=a.number(a.load()); f,c,o,p2=a.resolve(n,l); print(p1+p2, lint.report('PAPER.md', lint.scan_text('PAPER.md','\n'.join(f),assembled=True)))"`, which must print `[] 0`.
+Never run plain assemble.py.
+
+**Rules.**
+- Draft in $S/pgrd26/; copy the finished file to proofs/P-GRD26.md once. Edit no other repository file and commit nothing. Never write in the repository root.
+- Do not read method/, drive/, extracted/ or recovered/.
+- Never use the Workflow tool, and spawn no subagents.
+- Computations: start each with `echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj;`, run it under nice 19 with OMP_NUM_THREADS=OPENBLAS_NUM_THREADS=MKL_NUM_THREADS=1, one at a time, each under 2–3 GB, each background command under 100 minutes (give it an explicit timeout). Before starting a job, check `free -m`; start only if more than 4,000 MB is available, otherwise wait. Other agents share the machine.
+- Never touch $S/bsolv/, $S/prodprep/, $S/dzfix/, $S/rig4l2/, $S/scopel/ or any process but your own. Kill only by exact PID.
+- Keep notes in $S/pgrd26/NOTES.md. Refer to the author as they/them.
+
+**Hand back** in the form of notes/reports/P-GRD25.md: what each part became, the file's md5, line count and labels, the containment statement, the checks, the crosswalk rows, the gains at both levels and all four cases, and what is left open. Write the report to $S/reader/reports/P-GRD26.md, or into the hand-back if the write is refused.

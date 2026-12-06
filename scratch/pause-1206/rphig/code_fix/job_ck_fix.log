@@ -1,0 +1,54 @@
+0cb8e30eaf989b55a3b7b0cb1e7dcd11  prodbg.py
+=== t_ck_mine (fix)
+prodbg from /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rphig/code_fix/prodbg.py
+1. all batches, all cells                               complete True, 1296 of 1296 cells, G^rho 3.99996338171663, per-k Gmax [0.9921236939781862, 1.9985685253518453, 2.999567407905256, 3.99996338171663], Gw [1.0, 2.0, 3.0, 4.0]   [expected: complete True]
+2. one cell dropped from batch 5                        complete False, 1295 of 1296 cells, G^rho 3.99996338171663, per-k Gmax [0.9921236939781862, 1.9985685253518453, 2.999567407905256, 3.99996338171663], Gw [1.0, 2.0, 3.0, 4.0]   [expected: complete False, n - 1]
+3. another case sha                                     REFUSED: checkpoint /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rphig/code_fix/ck/el_2_1_test.json was written with case = '0000000000000000000000000000000000000000000000000000000000000000', this run has '7e3031563bce9558462c30329dfc332f3e24cb2069d0ca8a9807a4ffc3f0884f'   [expected: refused]
+4. the same cells, two swapped (cover order)            REFUSED: checkpoint /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rphig/code_fix/ck/el_2_1_test.json was written with cells_md5 = '3aedd476d4e28ae89fbaa5c1bf859ee7', this run has 'bfb68a2ecb14b87967654020531bb96f'   [expected: refused (cells_md5)]
+5a. mu 0.5                                              REFUSED: checkpoint /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rphig/code_fix/ck/el_2_1_test.json was written with mu = 1.0, this run has 0.5   [expected: refused]
+5b. kmax 2                                              REFUSED: checkpoint /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rphig/code_fix/ck/el_2_1_test.json was written with kmax = 3, this run has 2   [expected: refused]
+5c. K 4                                                 REFUSED: checkpoint /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rphig/code_fix/ck/el_2_1_test.json was written with K = 3, this run has 4   [expected: refused]
+5d. nb 8                                                REFUSED: checkpoint /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rphig/code_fix/ck/el_2_1_test.json was written with nb = 4, this run has 8   [expected: refused]
+5e. method cover                                        REFUSED: checkpoint /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rphig/code_fix/ck/el_2_1_test.json was written with method = 'tm', this run has 'cover'   [expected: refused]
+5f. element (2,2) with (2,1)'s checkpoint               REFUSED: checkpoint /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rphig/code_fix/ck/el_2_1_test.json was written with el = [2, 1], this run has [2, 2]   [expected: refused]
+5g. batch 3                                             REFUSED: checkpoint /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rphig/code_fix/ck/el_2_1_test.json was written with batch = 4, this run has 3   [expected: refused]
+6. NaN in batch 7, k = 3, J = 3                         complete True, 1296 of 1296 cells, G^rho inf, per-k Gmax [0.9921236939781862, 1.9985685253518453, 2.999567407905256, inf], Gw [1.0, 2.0, 3.0, 4.0]   [expected: G^rho not finite (no bound)]
+7. NaN Gw in batch 7, k = 3                             complete True, 1296 of 1296 cells, G^rho 3.99996338171663, per-k Gmax [0.9921236939781862, 1.9985685253518453, 2.999567407905256, 3.99996338171663], Gw [1.0, 2.0, 3.0, inf]   [expected: Gw(3) not finite]
+8. no finished batch (a pilot of 0 batches)             REFUSED: element (2,1)   [expected: refused with a message]
+=== t_cli_mine (fix)
+3c3
+< handoff 1 sha256 7cd3ef244c3ec07e75f9b74e26847114b3b8f45686ef4cbf26562519dc4268e7
+---
+> handoff 1 sha256 00d3ef244c3ec07e75f9b74e26847114b3b8f45686ef4cbf26562519dc4268e7
+=== /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rphig/code_fix/tB2
+handoff_01.bin: header digest = configuration digest 1d280788290fb734
+handoff_02.bin: header digest = configuration digest 1d280788290fb734
+digests.txt: the 3 hand-off digests are those of the hand-offs in --dir
+case 7e3031563bce9558462c30329dfc332f3e24cb2069d0ca8a9807a4ffc3f0884f: 20 blocks, digests agree; parameter digest 1d280788290fb734919526229db07e1898c907ee7a92201c0637954d2054fc20
+exit 0
+=== /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rphig/code_fix/cli_tmp/bad
+handoff_00.bin: header digest = configuration digest 1d280788290fb734
+handoff_01.bin: header digest = configuration digest 1d280788290fb734
+handoff_02.bin: header digest = configuration digest 1d280788290fb734
+digests.txt names hand-offs {0: '4da012dbf88985cee049421f23d7e878aeb6b2434fd969be163f097633d85ec6', 1: '00d3ef244c3ec07e75f9b74e26847114b3b8f45686ef4cbf26562519dc4268e7', 2: '1a1addc9827fa26c03950c5ec82a4885f63a15c3c9c9d9f0827cfd2842025ed6'}, --dir holds {0: '4da012dbf88985cee049421f23d7e878aeb6b2434fd969be163f097633d85ec6', 1: '7cd3ef244c3ec07e75f9b74e26847114b3b8f45686ef4cbf26562519dc4268e7', 2: '1a1addc9827fa26c03950c5ec82a4885f63a15c3c9c9d9f0827cfd2842025ed6'}: case.txt is not bound to the configuration
+exit 1
+=== /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rphig/code_fix/cli_tmp/bare
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rphig/code_fix/cli_tmp/bare holds no element file or hand-off: nothing binds case.txt to /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rphig/code_fix/tB2.cfg
+exit 1
+=== CLI resume (2,1) from PHI-G's pilot checkpoint (fix)
+digests.txt: the 3 hand-off digests are those of the hand-offs in --dir
+case 7e3031563bce9558462c30329dfc332f3e24cb2069d0ca8a9807a4ffc3f0884f: 20 blocks, digests agree; parameter digest 1d280788290fb734919526229db07e1898c907ee7a92201c0637954d2054fc20
+element (2,1) PILOT, PARTIAL: G^rho >= 8.267321140779895 over 4 of 1296 cells (grid (9, 9, 8), global chart), 74 CPU-s; per k (Gmax, Gw): [(0, 0.12076122355188106, 0.12076122355188106), (1, 0.6664397399873444, 0.888906864288904), (2, 1.8782047654427572, 4.596058507656125), (3, 8.267321140779895, 35.96639160165513)]
+exit 0
+=== CLI (2,2) with (2,1)'s checkpoint (fix)
+                     % (ckpt, k_, st.get(k_), v_))
+ValueError: checkpoint /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rphig/code_fix/ck_fix/el_2_2_global.json was written with el = [2, 1], this run has [2, 2]: use another --out or remove it
+exit 1
+=== t_a (fix)
+
+TEST (a): PASS
+=== t_b (fix)
+b1: 2000 comparisons, 0 outside; b2: 2000 comparisons, 0 outside; worst ratios 0.186, 0.005
+TEST (b): PASS (24.4 CPU-s)
+[cpujob] exit 0, wall 205.5 s, cpu 41.7 s (user 41.1, sys 0.6), maxrss 71 MB
+exit 0

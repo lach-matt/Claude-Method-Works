@@ -1,0 +1,73 @@
+You are A-APPC3, the writer of a small amendment for the reader's edition of the mathematics paper "Five-Dimensional Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes".
+
+- **Working directory:** /home/user/Claude-Method-Works/research/warp-drive/paper/reader/, branch ccr-af9edcf6-9a60sz, HEAD b5a3b43b. Use absolute paths.
+- **Scratchpad:** /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad, written scratchpad/ below.
+
+**Context.**
+- **Appendix C** is proofs/P-APPC2.md (md5 65a9059d8ec46d929e942fcbf882654b, 1,470 lines): the certified approximant, defined by a rule. It is confirmed and held unmerged until the production runs fill its pending slots.
+- **Its targets now come from round 24.** They are the closing conditions of thm:tl5-hfpi4 (chapter 87, Section 57.40), rounded down to two decimals, as SCOPE-H §2.4 reads them. The coordinator re-pinned them with a script; see scratchpad/m29.py for exactly which sites that touched.
+- **Round 25 is now merged** as Section 57.41 of chapter 87 (sec:tl5-hfomega, index Ω; thm:tl5-hfomega4 at level four, thm:tl5-hfomega at N ≥ 6). Commits:
+  - 3e674db5 adopted the reader's fixed copy;
+  - b5a3b43b merged it (chapter 87 now 11,410 lines, md5 b6e4459e).
+- **What to read:** notes/reports/P-GRD25.md (§3, the figures) and notes/reviews/R-P-GRD25.md.
+
+**What the round-25 reader found matters here:**
+- thm:tl5-hfomega4 holds for every choice of options. Admissibility enters only containment: Y_Ω ≤ Y_Π, and the claim that the hypotheses of thm:tl5-hfpi4 imply its own.
+- The "free" choice of the evaluation gives the best figures, but it is not contained, because 𝔜′ rises.
+- The "admissible" runs are admissible only in the evaluator's forms. In the text's form, the condition on the part with ϱ is certified and the condition on 𝔜 is not.
+- Remark rem:tl5-hfomega-what restricts the carry-over of lem:tl5-hfxi-theta (d) at level four to an admissible choice.
+
+**The round-25 targets** (/10; P-GRD25 report §3), in the order (1, D_A), (2, D*), (1, D*), (2, D_A):
+
+| choice | f/10 | ϱ/10 |
+|---|---|---|
+| free | −21.161 / −24.916 / −28.033 / −20.171 | −20.788 / −24.877 / −27.864 / −20.138 |
+| admissible | −21.297 / −24.916 / −28.033 / −20.305 | −21.288 / −24.877 / −27.864 / −20.057 |
+
+Round 24's, which the appendix now carries, are f/10 −21.544 / −24.952 / −28.150 / −20.475 and ϱ/10 −21.536 / −24.740 / −27.912 / −20.227.
+
+Check every figure against the records in scratchpad/pgrd25/ (read only):
+- the levelV_*.json files: ZSC are free D_A, ZSY admissible, ZC level six;
+- NOTES.md;
+- targets.py, if it is there.
+
+Do not trust the table above blindly. Confirm each run's c_*: 3/8 in D_A, and 21/242 = 0.0867768595 in D*, which the logs print.
+
+**Your task.**
+1. **Decide which figures the appendix should pin, as mathematics.** You may prefer one choice per case, but a case's ϱ_t and f must come from one choice. Do not overclaim either way.
+   - **The free choice:** the theorem holds, so a residual within the targets meets thm:tl5-hfomega4's closing conditions. The appendix's paragraph arguing that "later sharpenings cannot invalidate them, each later level-four theorem containing the earlier ones" must then be rewritten so that it is true. That includes the sentence comparing the new theorem's constants with the previous index's.
+   - **The admissible choice:** the containment argument can stay, but only if the admissibility is shown in the text's sense, which it is not for 𝔜.
+   - **Say how the choice is defined,** because the appendix must state the targets reproducibly. The choice of options is part of the constants' definition, so the targets are only defined once the choice is named. Name the options at each face in the paper's own terms, as the evaluation chose them.
+2. **Write the amendment** in a copy, scratchpad/appc3/P-APPC2.new.md. Change every site m29.py touched, and any other site that names round 24's theorem, index Π or its figures:
+   - the rates sentence that cites (b) of the level-four theorem: check that thm:tl5-hfomega4 has the corresponding item;
+   - the table rows;
+   - the sentence under the table, including (2, D_A);
+   - the Placement's parameters item: "10^(−21.54) = 2.9 × 10⁻²²";
+   - the Placement's targets item, with its margins ("f is the smaller … by …") and the containment paragraph;
+   - the crosswalk row for sec:appc-outcomes;
+   - the PENDING line numbers, recomputed from the {#label} occurrences before '### Placement'.
+
+   No pending marker is filled; the computational slots stay ⟨to be entered⟩.
+3. **Check it** on a scratch tree:
+   - Build the tree with `rm -rf DIR && mkdir -p DIR && git -C /home/user/Claude-Method-Works archive HEAD research/warp-drive/paper/reader | tar -x -C DIR`, with DIR under scratchpad/appc3/.
+   - Write the new file's text before '### Placement' as chapters/97-appc-test.md, then run `python3 lint.py --chapters`. Expect 8 hits, all pending markers, as before.
+   - Every line must be ≤ 121 characters, and any line you add ≤ 120.
+   - No wrapped line may start with "+ ", "- ", "* ", "> ", "#", "=" or "|".
+   - Labels stay lowercase.
+   - No file or program names, no code and no AI language in the appendix text (the part before '### Placement').
+4. **Write a report:**
+   - the decision and its reasons;
+   - every site changed, old text against new;
+   - the new file's md5 and line count;
+   - the checks;
+   - and anything you could not settle.
+
+**Rules.**
+- Edit no repository file and commit nothing. Never write in the repository root.
+- Do not read method/, drive/, extracted/ or recovered/.
+- Never use the Workflow tool, and spawn no subagents.
+- No heavy computation is needed. If you run anything, prefix it with `echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj;` and run it at nice 19.
+- Never touch scratchpad/bsolv/, scratchpad/prodprep/, scratchpad/pgrd25/ (read only), scopek/, rig4l/ or rig5w/, or any running process.
+- Refer to the author as they/them.
+
+**Hand back** with the report, also written to scratchpad/reader/reports/A-APPC3.md (or put it in the hand-back if that write is refused), and the new file's md5.

@@ -1,0 +1,13 @@
+import time, numpy as np, cells as CL, tmk as TK, order2 as O2, progfloat as PF
+TK.set_order(3)
+bg = CL.Background(1)
+tg = CL.snap(np.array([-0.6, 0.3])); sg = CL.snap(np.array([0.2])); xg = CL.snap(np.array([-0.9995, -0.3, 0.62]))
+boxes = np.array([[[t, t], [s, s], [x, x]] for t in tg for s in sg for x in xg])
+t0 = time.time(); B = O2.cell_bounds2(bg, boxes); print('time %.1fs' % (time.time() - t0))
+for k in O2.NAMES_O2: print(k, np.array2string(B[k][0], precision=5), np.array2string(B[k][1], precision=5))
+g = PF.geom_points(tg, sg, xg, 1)
+rc, c1 = PF.rhat_c1(g)
+print('prog Rcal', rc); print('prog C1', c1)
+print('prog DDT', PF.field_norms(g, 'T')[2], 'DT', PF.field_norms(g, 'T')[1])
+p = np.full(len(g['x']), 0.3)
+for nm in ('K12', 'K34'): print('prog DD' + nm, PF.field_norms(g, nm, p, p)[2])

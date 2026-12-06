@@ -1,0 +1,45 @@
+09:17:03 master start
+09:17:04 start validate.py ev/sgdump_s2_-2.0_mu3e-05_t0.00187086_0.01_sb0.0001_th0.75_x0.25_s1.npz avail 11445
+09:26:13 master killed by hand (S_M too slow: 476 s at K=50)
+09:37:55 runval start (S_F, S_M)
+09:37:55 start validate.py ev/sgdump_s2_-2.0_mu3e-05_t0.00187086_0.01_sb0.0001_th0.75_x0.25_s1.npz avail 10988
+09:43:24 runval killed by hand (K=800 S_M would exceed the case timeout; restructured: S_M at 800 last)
+09:54:32 runvalA start (D_A cases, TMO 2700)
+09:54:32 start validate.py ev/sgdump_s2_-2.0_mu3e-05_t0.00187086_0.01_sb0.0001_th0.75_x0.25_s1.npz avail 10498
+10:19:43 end validate.py ev/sgdump_s2_-2.0_mu3e-05_t0.00187086_0.01_sb0.0001_th0.75_x0.25_s1.npz rc 0
+10:19:43 start validate.py ev/sgdump_s1_-2.0_mu1e-05_t0.00561258_0.03_sb0.0003_th0.6875_x0.2_s1.npz avail 9742
+10:46:02 end validate.py ev/sgdump_s1_-2.0_mu1e-05_t0.00561258_0.03_sb0.0003_th0.6875_x0.2_s1.npz rc 0
+10:46:02 validate.py done
+10:46:02 runvalA exit 0
+11:44:52 runvalW D_A launched (MIX 0.2, KS 50 200 800, TMO 1400)
+11:44:52 start validate.py ev/sgdump_s2_-2.0_mu3e-05_t0.00187086_0.01_sb0.0001_th0.75_x0.25_s1.npz avail 10591
+12:08:12 end validate.py ev/sgdump_s2_-2.0_mu3e-05_t0.00187086_0.01_sb0.0001_th0.75_x0.25_s1.npz rc 124
+12:08:12 start validate.py ev/sgdump_s1_-2.0_mu1e-05_t0.00561258_0.03_sb0.0003_th0.6875_x0.2_s1.npz avail 8633
+12:16:52 killed (1,D_A) runvalW (S_M K200 would exceed TMO 1400); relaunching with TMO 2400 SMKMAX=200
+12:16:58 runvalW (1,D_A) TMO 2400 + (1,D*) TMO 2900, SMKMAX 200
+12:16:58 start validate.py ev/sgdump_s1_-2.0_mu1e-05_t0.00561258_0.03_sb0.0003_th0.6875_x0.2_s1.npz avail 9506
+12:44:46 end validate.py ev/sgdump_s1_-2.0_mu1e-05_t0.00561258_0.03_sb0.0003_th0.6875_x0.2_s1.npz rc 0
+12:44:46 validate.py done
+12:44:46 start validate.py ev/sgdump_s1_-1.1_mu1e-06_t0.0042972_0.1_sb0.001_th0.75_x0.65_s1.npz avail 10905
+13:06:47 end validate.py ev/sgdump_s1_-1.1_mu1e-06_t0.0042972_0.1_sb0.001_th0.75_x0.65_s1.npz rc 0
+13:06:47 validate.py done
+13:07:53 runB launched
+13:07:53 start validate.py ev/sgdump_s2_-1.1_mu3e-06_t0.00128916_0.03_sb0.0001_th0.875_x0.45_s1.npz avail 10953
+13:29:03 end validate.py ev/sgdump_s2_-1.1_mu3e-06_t0.00128916_0.03_sb0.0001_th0.875_x0.45_s1.npz rc 0
+13:29:03 validate.py done
+13:29:03 retroT s1_-2.0_mu1e-05_t0.00561258
+13:30:07 retroT s1_-2.0_mu1e-05_t0.00561258 rc 0
+13:30:07 retroT s2_-2.0_mu3e-05_t0.00187086
+13:31:07 retroT s2_-2.0_mu3e-05_t0.00187086 rc 0
+13:31:07 retroT s1_-1.1_mu1e-06_t0.0042972
+13:32:29 retroT s1_-1.1_mu1e-06_t0.0042972 rc 0
+13:32:29 retroT s2_-1.1_mu3e-06_t0.00128916
+13:33:55 retroT s2_-1.1_mu3e-06_t0.00128916 rc 0
+13:33:55 runB done
+13:35:01 rundiag launched
+13:35:01 diag_mix s1_-2.0_mu1e-05_t0.00561258
+13:36:29 diag_smu s1_-2.0_mu1e-05_t0.00561258
+13:44:20 diag_mix s2_-2.0_mu3e-05_t0.00187086
+13:45:33 diag_mix s1_-1.1_mu1e-06_t0.0042972
+13:47:28 diag_mix s2_-1.1_mu3e-06_t0.00128916
+13:49:02 rundiag done

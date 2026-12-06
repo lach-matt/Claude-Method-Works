@@ -1,0 +1,33 @@
+## 6. What is left
+
+Nothing in §4 is a bound on the text's W. Every letter and coupling there is a FLOAT reading of the evaluator, and the
+rates are the evaluator's. What remains before WPF's output is a rigorous enclosure:
+
+1. **The proved letters and couplings (WP-D).** The ten or thirteen numbers per cell and the two letters of §2.5, as upper
+   bounds per PORT-B chart cell (or on a cover that maps onto it), through `entry_pi2.Provider(name, 'PROVED', source,
+   cells=f)`. `wpfrun.py` then runs unchanged: `aleph_providers` is the one function to replace. Until then α^ℵ, the three
+   𝔞_𝔄 families and ϖ′ in `wpfrun.py` are ChartStub readings, and their labels say FLOAT.
+2. **The per-case numbers (WP-H).** 𝔰₁, 𝔵^ψ and 𝔵^ψ_q. The proved run takes the leaf's 𝔰₁ (COMB27's 𝔰₁ column, which is
+   what the closing chose) and the evaluator's 𝔵^ψ = x·R22 and 𝔵^ψ_q = 1 − 1/fx; these are (read) from the record, not
+   proved. 𝔵^ψ needs k₃ and so WP-D's K₃.
+3. **The rates (WP-E).** φ in `bnbw.py` and `wpfrun.py` is the text's Φ_o(τ₁) + Φ_i(τ₂) with the evaluator's
+   piecewise-linear node rates. The supremum over a cell is exact for those rates; the rates themselves are FLOAT.
+4. **G6 needs WP-G.** `a_oi_aleph` forms 𝔞_o = 𝔣₀C_P^v + 𝔣₂^(o,j)𝔎^ℵ and 𝔞_i = 𝔣₁C_P^v + 𝔣₂^(i,j)𝔎^ℵ; 𝔎^ℵ and the n rule's
+   𝔣₂^(o,j), 𝔣₂^(i,j) (9243–9244) are WP-G's and enter as arguments. 𝔣₀ and 𝔣₁ themselves were not checked against the
+   evaluator: they need ϰ₀ (4616), which the evaluator does not dump (its g_KAP is the tilt κ = 0.01, not ϰ₀). G6 was
+   checked as a composition with the evaluator's own 𝔣₀, 𝔣₁, 𝔣₂^o, 𝔣₂^i and 𝔎.
+5. **υ on the stub route.** `validate.py` and `bnbw.py` take, at each node or cell, the least 𝔨_rec^r over a fixed grid of
+   υ. Each value is a valid bound at its point and the function is continuous, but the selection is not the continuous υ
+   of 8675 (§1.7). The proved route (`wpfrun.py`) uses PORT-B's equaliser υ₀(p), which is continuous. If the reader's
+   edition wants the stub route's numbers to stand for the text's, lem:tl5-hfxi-choices would need a sentence admitting
+   the least of finitely many fixed υ; WPF does not propose an edit, it records the gap.
+6. **`bnbw.py` on PORT-B's chart cells with the proved entry.** `bnbw.py` runs on the evaluator's (u, v) grid with the
+   FLOAT stub; `wpfrun.py` runs PORT-B's own query on the chart with the proved letter-free parts. A branch and bound
+   with `bnbw.py`'s stopping guarantee over PORT-B's chart cells, with every part proved, was not built. PORT-B's query
+   returns an upper bound over its leaves, but its stopping rule is a fixed number of levels, not a tolerance.
+7. **The D_A band the evaluator's grid does not reach.** In D_A the grid stops at u = −2.0228, short of u* = −2. The
+   stub clamps to the last node there (25 cells at (1, D_A)). The proved letter-free parts in `wpfrun.py` cover the band;
+   the stub letters do not, and a proved provider must.
+8. **k₁^(j,μ) and k₁^z have no evaluator counterpart.** They are transcribed and selftested (T1, T2) but not validated
+   leaf by leaf: the evaluator forms only k₁^p and k₁^r. They do not enter the entry at index ℵ (k₁^p, k₁^r, k₁^D do).
+9. **ϰ₀ is not dumped**, so 𝔣₀ and 𝔣₁ (5825) were not checked against the evaluator (item 4).

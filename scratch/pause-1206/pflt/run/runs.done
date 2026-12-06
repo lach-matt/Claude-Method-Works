@@ -1,0 +1,205 @@
+06:20:51 started 1 -2.0 1e-5 _R0 [TH=0.6875 TH2=0.03 SB=3e-4 SPL=0.99] [] avail 11760 MB
+06:20:51 pid 19705 1 4 -2.0 q_dDK_R0
+06:24:12 end 1 4 -2.0 q_dDK_R0 rc 0 peakRSS_MB 1056
+06:24:12 started 1 -2.0 1e-5 _R1 [TH=0.6875 TH2=0.03 SB=3e-4 SPL=0.99] [PF_HMAX=0.0007499894532733134 PF_R22=0.0033022092460338335 PF_R22Q=0.05782046592022565] avail 11634 MB
+06:24:12 pid 20144 1 4 -2.0 q_dDK_R1
+06:26:52 end 1 4 -2.0 q_dDK_R1 rc 0 peakRSS_MB 1056
+06:26:52 started 1 -2.0 1e-5 _R2 [TH=0.6875 TH2=0.03 SB=3e-4 SPL=0.99] [PF_HMAX=0.00011636501258745998 PF_HCAP=1] avail 11534 MB
+06:26:52 pid 20502 1 4 -2.0 q_dDK_R2
+06:29:43 end 1 4 -2.0 q_dDK_R2 rc 0 peakRSS_MB 1055
+06:29:43 started 1 -2.0 1e-5 _R3 [TH=0.6875 TH2=0.03 SB=3e-4 SPL=0.99] [PF_HMAX=0.0007499894532733134] avail 11733 MB
+06:29:43 pid 21025 1 4 -2.0 q_dDK_R3
+06:32:24 end 1 4 -2.0 q_dDK_R3 rc 0 peakRSS_MB 1056
+06:32:24 started 1 -1.1 1e-6 _R0 [TH=0.75 TH2=0.1 SB=1e-3 SPL=0.95] [] avail 11591 MB
+06:32:24 pid 21508 1 4 -1.1 q_dDK_R0
+06:37:25 end 1 4 -1.1 q_dDK_R0 rc 0 peakRSS_MB 1846
+06:37:25 started 1 -1.1 1e-6 _R1 [TH=0.75 TH2=0.1 SB=1e-3 SPL=0.95] [PF_R22=0.001119341754762738 PF_R22Q=0.03402994242583593] avail 11613 MB
+06:37:25 pid 22405 1 4 -1.1 q_dDK_R1
+06:42:36 end 1 4 -1.1 q_dDK_R1 rc 0 peakRSS_MB 1846
+06:42:36 started 1 -1.1 1e-6 _R4 [TH=0.75 TH2=0.1 SB=1e-3 SPL=0.95] [PF_R22Q=0.03402994242583593] avail 11469 MB
+06:42:36 pid 22991 1 4 -1.1 q_dDK_R4
+06:49:18 end 1 4 -1.1 q_dDK_R4 rc 0 peakRSS_MB 1846
+06:49:18 started 1 -2.0 1e-5 _F0 [TH= TH2= SB= SPL=] [] avail 11383 MB
+06:49:18 pid 24019 1 4 -2.0 q_dDK_F0
+06:53:20 end 1 4 -2.0 q_dDK_F0 rc 0 peakRSS_MB 1056
+06:53:20 started 2 -2.0 3e-5 _R0 [TH=0.75 TH2=0.01 SB=1e-4 SPL=0.99] [] avail 11442 MB
+06:53:20 pid 24500 2 4 -2.0 q_dDK_R0
+06:57:11 end 2 4 -2.0 q_dDK_R0 rc 0 peakRSS_MB 1056
+06:57:11 started 2 -1.1 3e-6 _R0 [TH=0.875 TH2=0.03 SB=1e-4 SPL=0.9] [] avail 11544 MB
+06:57:11 pid 24789 2 4 -1.1 q_dDK_R0
+07:04:04 end 2 4 -1.1 q_dDK_R0 rc 0 peakRSS_MB 1846
+07:04:04 batch1 done
+07:04:18 started 1 -2.0 1e-5 _R5 [TH=0.6875 TH2=0.03 SB=3e-4 SPL=0.99] [PF_HMAX=0.0007499894532733134 PF_R22=0.0033022092460338335 PF_R22Q=0.05782046592022565 PF_G1X=1.02] avail 11457 MB
+07:04:18 pid 25306 1 4 -2.0 q_dDK_R5
+07:08:00 end 1 4 -2.0 q_dDK_R5 rc 0 peakRSS_MB 1056
+07:08:00 started 1 -1.1 1e-6 _R5 [TH=0.75 TH2=0.1 SB=1e-3 SPL=0.95] [PF_R22=0.001119341754762738 PF_R22Q=0.03402994242583593 PF_G1X=1.02] avail 11340 MB
+07:08:00 pid 25620 1 4 -1.1 q_dDK_R5
+07:14:12 end 1 4 -1.1 q_dDK_R5 rc 0 peakRSS_MB 1846
+07:14:12 started 1 -2.0 1e-5 _T5all [TH=0.6875 TH2=0.03 SB=3e-4 SPL=0.99] [PF_TAU=step,tau,opt,strip] avail 11545 MB
+07:14:12 pid 26145 1 4 -2.0 q_dDK_T5all
+07:17:02 end 1 4 -2.0 q_dDK_T5all rc 0 peakRSS_MB 1056
+07:17:02 started 1 -2.0 1e-5 _KF1 [TH= TH2= SB= SPL=] [PF_K3T=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pflt/k3scan/L_1A.json PF_K3FAC=1] avail 11541 MB
+07:17:02 pid 26562 1 4 -2.0 q_dDK_KF1
+07:20:03 end 1 4 -2.0 q_dDK_KF1 rc 0 peakRSS_MB 1056
+07:20:03 started 2 -2.0 3e-5 _KF1 [TH= TH2= SB= SPL=] [PF_K3T=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pflt/k3scan/L_2A.json PF_K3FAC=1] avail 11683 MB
+07:20:03 pid 27629 2 4 -2.0 q_dDK_KF1
+07:23:14 end 2 4 -2.0 q_dDK_KF1 rc 0 peakRSS_MB 1034
+07:23:14 started 1 -1.1 1e-6 _KF1 [TH= TH2= SB= SPL=] [PF_K3T=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pflt/k3scan/L_1S.json PF_K3FAC=1] avail 11698 MB
+07:23:14 pid 28022 1 4 -1.1 q_dDK_KF1
+07:29:05 end 1 4 -1.1 q_dDK_KF1 rc 0 peakRSS_MB 1847
+07:29:05 started 2 -1.1 3e-6 _KF1 [TH= TH2= SB= SPL=] [PF_K3T=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pflt/k3scan/L_2S.json PF_K3FAC=1] avail 11502 MB
+07:29:05 pid 28684 2 4 -1.1 q_dDK_KF1
+07:34:56 end 2 4 -1.1 q_dDK_KF1 rc 0 peakRSS_MB 1847
+07:34:56 batch2a done
+07:35:24 started 1 -2.0 1e-5 _KF1.05 [TH= TH2= SB= SPL=] [PF_K3T=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pflt/k3scan/L_1A.json PF_K3FAC=1.05] avail 11504 MB
+07:35:24 pid 29692 1 4 -2.0 q_dDK_KF1.05
+07:38:45 end 1 4 -2.0 q_dDK_KF1.05 rc 0 peakRSS_MB 1056
+07:38:45 started 1 -1.1 1e-6 _KF1.05 [TH= TH2= SB= SPL=] [PF_K3T=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pflt/k3scan/L_1S.json PF_K3FAC=1.05] avail 11513 MB
+07:38:45 pid 30197 1 4 -1.1 q_dDK_KF1.05
+07:45:48 end 1 4 -1.1 q_dDK_KF1.05 rc 0 peakRSS_MB 1847
+07:45:48 started 1 -2.0 1e-5 _KF1.10 [TH= TH2= SB= SPL=] [PF_K3T=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pflt/k3scan/L_1A.json PF_K3FAC=1.10] avail 11835 MB
+07:45:48 pid 30753 1 4 -2.0 q_dDK_KF1.10
+07:48:58 end 1 4 -2.0 q_dDK_KF1.10 rc 0 peakRSS_MB 1056
+07:48:58 started 1 -1.1 1e-6 _KF1.10 [TH= TH2= SB= SPL=] [PF_K3T=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pflt/k3scan/L_1S.json PF_K3FAC=1.10] avail 11179 MB
+07:48:58 pid 31196 1 4 -1.1 q_dDK_KF1.10
+07:54:50 end 1 4 -1.1 q_dDK_KF1.10 rc 0 peakRSS_MB 1846
+07:54:50 started 1 -2.0 1e-5 _KF1.32 [TH= TH2= SB= SPL=] [PF_K3T=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pflt/k3scan/L_1A.json PF_K3FAC=1.32] avail 11610 MB
+07:54:50 pid 415 1 4 -2.0 q_dDK_KF1.32
+07:57:50 end 1 4 -2.0 q_dDK_KF1.32 rc 0 peakRSS_MB 1057
+07:57:51 started 2 -2.0 3e-5 _KF1.32 [TH= TH2= SB= SPL=] [PF_K3T=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pflt/k3scan/L_2A.json PF_K3FAC=1.32] avail 11440 MB
+07:57:51 pid 691 2 4 -2.0 q_dDK_KF1.32
+08:01:01 end 2 4 -2.0 q_dDK_KF1.32 rc 0 peakRSS_MB 1057
+08:01:01 started 1 -1.1 1e-6 _KF1.32 [TH= TH2= SB= SPL=] [PF_K3T=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pflt/k3scan/L_1S.json PF_K3FAC=1.32] avail 11298 MB
+08:01:01 pid 940 1 4 -1.1 q_dDK_KF1.32
+08:06:32 end 1 4 -1.1 q_dDK_KF1.32 rc 0 peakRSS_MB 1847
+08:06:32 started 2 -2.0 3e-5 _R5 [TH=0.75 TH2=0.01 SB=1e-4 SPL=0.99] [PF_HMAX=7.499894532733132e-4 PF_R22=0.006160749717210785 PF_R22Q=0.07677935343758634 PF_G1X=1.02] avail 11530 MB
+08:06:32 pid 1834 2 4 -2.0 q_dDK_R5
+08:09:43 end 2 4 -2.0 q_dDK_R5 rc 0 peakRSS_MB 1056
+08:09:43 started 2 -1.1 3e-6 _R5 [TH=0.875 TH2=0.03 SB=1e-4 SPL=0.9] [PF_HMAX=1.735535883185363e-4 PF_R22=0.0023435847040458547 PF_R22Q=0.044178993255736 PF_G1X=1.02] avail 11370 MB
+08:09:43 pid 2178 2 4 -1.1 q_dDK_R5
+08:16:36 end 2 4 -1.1 q_dDK_R5 rc 0 peakRSS_MB 1847
+08:16:36 started 2 -2.0 3e-5 _R2 [TH=0.75 TH2=0.01 SB=1e-4 SPL=0.99] [PF_HMAX=4.87234597778317e-5 PF_HCAP=1] avail 11467 MB
+08:16:36 pid 2915 2 4 -2.0 q_dDK_R2
+08:20:17 end 2 4 -2.0 q_dDK_R2 rc 0 peakRSS_MB 1056
+08:20:17 started 2 -1.1 3e-6 _R2 [TH=0.875 TH2=0.03 SB=1e-4 SPL=0.9] [PF_HMAX=5.012312746917208e-5 PF_HCAP=1] avail 11004 MB
+08:20:17 pid 3469 2 4 -1.1 q_dDK_R2
+08:27:50 end 2 4 -1.1 q_dDK_R2 rc 0 peakRSS_MB 1847
+08:27:50 batch2b done
+08:27:50 started 1 -2.0 1e-5 _RGE [TH=0.6875 TH2=0.03 SB=3e-4 SPL=0.99] [PF_GRES=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pres2/cv/1A_v4we/s1_sub2xA_c*.npz|/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pres2/sub2xA.npz] avail 11015 MB
+08:27:50 pid 4530 1 4 -2.0 q_dDK_RGE
+08:32:53 end 1 4 -2.0 q_dDK_RGE rc 0 peakRSS_MB 1056
+08:32:53 started 1 -2.0 1e-5 _RGG [TH=0.6875 TH2=0.03 SB=3e-4 SPL=0.99] [PF_GRES=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pres2/cv/1A_v4wg/s1_sub2xA_c*.npz|/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pres2/sub2xA.npz] avail 10293 MB
+08:32:53 pid 5150 1 4 -2.0 q_dDK_RGG
+08:36:34 end 1 4 -2.0 q_dDK_RGG rc 0 peakRSS_MB 1056
+08:36:34 started 2 -2.0 3e-5 _RGE [TH=0.75 TH2=0.01 SB=1e-4 SPL=0.99] [PF_GRES=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pres2/cv/2A_v4we/s2_sub2xA_c*.npz|/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pres2/sub2xA.npz] avail 11062 MB
+08:36:34 pid 5727 2 4 -2.0 q_dDK_RGE
+08:40:36 end 2 4 -2.0 q_dDK_RGE rc 0 peakRSS_MB 1057
+08:40:36 started 1 -1.1 1e-6 _RGE [TH=0.75 TH2=0.1 SB=1e-3 SPL=0.95] [PF_GRES=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pres2/cv/1D_v4we/s1_sub2x_c*.npz|/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pres2/sub2x.npz] avail 10270 MB
+08:40:36 pid 6355 1 4 -1.1 q_dDK_RGE
+08:49:41 end 1 4 -1.1 q_dDK_RGE rc 0 peakRSS_MB 1847
+08:49:41 started 1 -1.1 1e-6 _RGG [TH=0.75 TH2=0.1 SB=1e-3 SPL=0.95] [PF_GRES=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pres2/cv/1D_v4wg/s1_sub2x_c*.npz|/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pres2/sub2x.npz] avail 11146 MB
+08:49:41 pid 7343 1 4 -1.1 q_dDK_RGG
+08:58:04 end 1 4 -1.1 q_dDK_RGG rc 0 peakRSS_MB 1847
+08:58:04 started 2 -1.1 3e-6 _RGE [TH=0.875 TH2=0.03 SB=1e-4 SPL=0.9] [PF_GRES=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pres2/cv/2D_v4we/s2_sub2x_c*.npz|/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pres2/sub2x.npz] avail 10910 MB
+08:58:04 pid 8562 2 4 -1.1 q_dDK_RGE
+09:08:09 end 2 4 -1.1 q_dDK_RGE rc 0 peakRSS_MB 1847
+09:08:09 batch3 done
+09:08:09 cmpfinal start avail 11516
+09:08:17 cmpfinal end rc 0
+09:08:17 started 1 -2.0 1e-5 _C7 [TH= TH2= SB= SPL=] [PF_K3T=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pflt/k3scan/L_1A.json PF_K3FAC=1 PF_CELLF=1 PF_GRES=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pres2/cv/1A_v4we/s1_sub2xA_c*.npz|/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pres2/sub2xA.npz PF_TAU=step,tau,opt,strip G0L_XL=0,0.005,0.01,0.02,0.03,0.04,0.05,0.06,0.07,0.08,0.09,0.1,0.12,0.14,0.17,0.2,0.25,0.26,0.27,0.28,0.29,0.3,0.31,0.32,0.33,0.34,0.35,0.4,0.45,0.5,0.534669388,0.55,0.6,0.65,0.7,0.75,0.8,0.85,0.9,0.95] avail 11479 MB
+09:08:17 pid 10415 1 4 -2.0 q_dDK_C7
+09:16:11 end 1 4 -2.0 q_dDK_C7 rc 0 peakRSS_MB 1057
+09:16:11 started 2 -2.0 3e-5 _C7 [TH= TH2= SB= SPL=] [PF_K3T=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pflt/k3scan/L_2A.json PF_K3FAC=1 PF_CELLF=1 PF_GRES=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pres2/cv/2A_v4we/s2_sub2xA_c*.npz|/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pres2/sub2xA.npz PF_TAU=step,tau,opt,strip G0L_XL=0,0.005,0.01,0.02,0.03,0.04,0.05,0.06,0.07,0.08,0.09,0.1,0.12,0.14,0.17,0.2,0.21,0.22,0.23,0.24,0.25,0.26,0.27,0.28,0.29,0.3,0.35,0.38482959,0.4,0.45,0.5,0.55,0.6,0.65,0.7,0.75,0.8,0.85,0.9,0.95] avail 10382 MB
+09:16:11 pid 11520 2 4 -2.0 q_dDK_C7
+09:23:14 end 2 4 -2.0 q_dDK_C7 rc 0 peakRSS_MB 1056
+09:23:14 started 1 -1.1 1e-6 _C7 [TH= TH2= SB= SPL=] [PF_K3T=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pflt/k3scan/L_1S.json PF_K3FAC=1 PF_CELLF=1 PF_GRES=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pres2/cv/1D_v4we/s1_sub2x_c*.npz|/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pres2/sub2x.npz PF_TAU=step,tau,opt,strip G0L_XL=0,0.005,0.01,0.02,0.03,0.04,0.05,0.06,0.07,0.08,0.09,0.1,0.12,0.14,0.17,0.2,0.25,0.3,0.35,0.4,0.45,0.5,0.55,0.6,0.65,0.7,0.71,0.72,0.73,0.74,0.75,0.753451031,0.76,0.77,0.78,0.79,0.8,0.85,0.9,0.95] avail 11373 MB
+09:23:14 pid 12894 1 4 -1.1 q_dDK_C7
+09:35:48 end 1 4 -1.1 q_dDK_C7 rc 0 peakRSS_MB 1847
+09:35:49 started 2 -1.1 3e-6 _C7 [TH= TH2= SB= SPL=] [PF_K3T=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pflt/k3scan/L_2S.json PF_K3FAC=1 PF_CELLF=1 PF_GRES=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pres2/cv/2D_v4we/s2_sub2x_c*.npz|/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pres2/sub2x.npz PF_TAU=step,tau,opt,strip G0L_XL=0,0.005,0.01,0.02,0.03,0.04,0.05,0.06,0.07,0.08,0.09,0.1,0.12,0.14,0.17,0.2,0.25,0.3,0.35,0.4,0.41,0.42,0.43,0.44,0.45,0.46,0.467444494,0.47,0.48,0.49,0.5,0.55,0.6,0.65,0.7,0.75,0.8,0.85,0.9,0.95] avail 10906 MB
+09:35:49 pid 14608 2 4 -1.1 q_dDK_C7
+09:49:04 end 2 4 -1.1 q_dDK_C7 rc 0 peakRSS_MB 1847
+09:49:04 started 1 -2.0 1e-5 _C7g [TH= TH2= SB= SPL=] [PF_K3T=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pflt/k3scan/L_1A.json PF_K3FAC=1 PF_CELLF=1 PF_GRES=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pres2/cv/1A_v4wg/s1_sub2xA_c*.npz|/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pres2/sub2xA.npz PF_TAU=step,tau,opt,strip G0L_XL=0,0.005,0.01,0.02,0.03,0.04,0.05,0.06,0.07,0.08,0.09,0.1,0.12,0.14,0.17,0.2,0.25,0.26,0.27,0.28,0.29,0.3,0.31,0.32,0.33,0.34,0.35,0.4,0.45,0.5,0.534669388,0.55,0.6,0.65,0.7,0.75,0.8,0.85,0.9,0.95] avail 11556 MB
+09:49:04 pid 16499 1 4 -2.0 q_dDK_C7g
+09:56:17 end 1 4 -2.0 q_dDK_C7g rc 0 peakRSS_MB 1056
+09:56:17 started 1 -1.1 1e-6 _C7g [TH= TH2= SB= SPL=] [PF_K3T=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pflt/k3scan/L_1S.json PF_K3FAC=1 PF_CELLF=1 PF_GRES=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pres2/cv/1D_v4wg/s1_sub2x_c*.npz|/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pres2/sub2x.npz PF_TAU=step,tau,opt,strip G0L_XL=0,0.005,0.01,0.02,0.03,0.04,0.05,0.06,0.07,0.08,0.09,0.1,0.12,0.14,0.17,0.2,0.25,0.3,0.35,0.4,0.45,0.5,0.55,0.6,0.65,0.7,0.71,0.72,0.73,0.74,0.75,0.753451031,0.76,0.77,0.78,0.79,0.8,0.85,0.9,0.95] avail 11448 MB
+09:56:17 pid 17970 1 4 -1.1 q_dDK_C7g
+10:11:04 end 1 4 -1.1 q_dDK_C7g rc 0 peakRSS_MB 1847
+10:11:04 batch7a done
+10:11:15 started 1 -2.0 1e-5 _C7p [TH= TH2= SB= SPL=] [PF_K3T=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pflt/k3scan/L_1A.json PF_K3FAC=1 PF_CELLF=1 PF_GRES=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pres2/cv/1A_v4we/s1_sub2xA_c*.npz|/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pres2/sub2xA.npz PF_TAU=step,tau,opt,strip G0L_XL=0,0.005,0.01,0.02,0.03,0.04,0.05,0.06,0.07,0.08,0.09,0.1,0.12,0.14,0.17,0.2,0.25,0.26,0.27,0.28,0.29,0.3,0.31,0.32,0.33,0.34,0.35,0.4,0.45,0.5,0.534669388,0.55,0.6,0.65,0.7,0.75,0.8,0.85,0.9,0.95] avail 10505 MB
+10:11:15 pid 19996 1 4 -2.0 q_dDK_C7p
+10:19:08 end 1 4 -2.0 q_dDK_C7p rc 0 peakRSS_MB 1057
+10:19:08 started 2 -2.0 3e-5 _C7p [TH= TH2= SB= SPL=] [PF_K3T=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pflt/k3scan/L_2A.json PF_K3FAC=1 PF_CELLF=1 PF_GRES=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pres2/cv/2A_v4we/s2_sub2xA_c*.npz|/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pres2/sub2xA.npz PF_TAU=step,tau,opt,strip G0L_XL=0,0.005,0.01,0.02,0.03,0.04,0.05,0.06,0.07,0.08,0.09,0.1,0.12,0.14,0.17,0.2,0.21,0.22,0.23,0.24,0.25,0.26,0.27,0.28,0.29,0.3,0.35,0.38482959,0.4,0.45,0.5,0.55,0.6,0.65,0.7,0.75,0.8,0.85,0.9,0.95] avail 10758 MB
+10:19:09 pid 20882 2 4 -2.0 q_dDK_C7p
+10:28:33 end 2 4 -2.0 q_dDK_C7p rc 0 peakRSS_MB 1057
+10:28:33 started 1 -1.1 1e-6 _C7p [TH= TH2= SB= SPL=] [PF_K3T=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pflt/k3scan/L_1S.json PF_K3FAC=1 PF_CELLF=1 PF_GRES=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pres2/cv/1D_v4we/s1_sub2x_c*.npz|/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pres2/sub2x.npz PF_TAU=step,tau,opt,strip G0L_XL=0,0.005,0.01,0.02,0.03,0.04,0.05,0.06,0.07,0.08,0.09,0.1,0.12,0.14,0.17,0.2,0.25,0.3,0.35,0.4,0.45,0.5,0.55,0.6,0.65,0.7,0.71,0.72,0.73,0.74,0.75,0.753451031,0.76,0.77,0.78,0.79,0.8,0.85,0.9,0.95] avail 11403 MB
+10:28:33 pid 22086 1 4 -1.1 q_dDK_C7p
+10:43:30 end 1 4 -1.1 q_dDK_C7p rc 0 peakRSS_MB 1847
+10:43:30 started 2 -1.1 3e-6 _C7p [TH= TH2= SB= SPL=] [PF_K3T=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pflt/k3scan/L_2S.json PF_K3FAC=1 PF_CELLF=1 PF_GRES=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pres2/cv/2D_v4we/s2_sub2x_c*.npz|/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pres2/sub2x.npz PF_TAU=step,tau,opt,strip G0L_XL=0,0.005,0.01,0.02,0.03,0.04,0.05,0.06,0.07,0.08,0.09,0.1,0.12,0.14,0.17,0.2,0.25,0.3,0.35,0.4,0.41,0.42,0.43,0.44,0.45,0.46,0.467444494,0.47,0.48,0.49,0.5,0.55,0.6,0.65,0.7,0.75,0.8,0.85,0.9,0.95] avail 11055 MB
+10:43:30 pid 23764 2 4 -1.1 q_dDK_C7p
+10:59:57 end 2 4 -1.1 q_dDK_C7p rc 0 peakRSS_MB 1847
+10:59:57 batch7p done
+11:00:03 started 2 -2.0 3e-5 _C7r [TH= TH2= SB= SPL=] [PF_K3T=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pflt/k3scan/L_2A.json PF_K3FAC=1 PF_K3SET=1 PF_CELLF=1 PF_GRES=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pres2/cv/2A_v4we/s2_sub2xA_c*.npz|/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pres2/sub2xA.npz PF_TAU=step,tau,opt,strip G0L_XL=0.0,0.005,0.01,0.02,0.03,0.04,0.05,0.06,0.07,0.08,0.09,0.1,0.12,0.13,0.14,0.15,0.16,0.17,0.18,0.19,0.2,0.21,0.22,0.23,0.24,0.25,0.26,0.264624615,0.27,0.28,0.29,0.3,0.35,0.38482959,0.4,0.45,0.5,0.55,0.6,0.65,0.7,0.75,0.8,0.85,0.9,0.95] avail 10616 MB
+11:00:03 pid 25504 2 4 -2.0 q_dDK_C7r
+11:08:47 end 2 4 -2.0 q_dDK_C7r rc 0 peakRSS_MB 1083
+11:08:47 started 2 -1.1 3e-6 _C7r [TH= TH2= SB= SPL=] [PF_K3T=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pflt/k3scan/L_2S.json PF_K3FAC=1 PF_K3SET=1 PF_CELLF=1 PF_GRES=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pres2/cv/2D_v4we/s2_sub2x_c*.npz|/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pres2/sub2x.npz PF_TAU=step,tau,opt,strip G0L_XL=0.0,0.005,0.01,0.02,0.03,0.04,0.05,0.06,0.07,0.08,0.09,0.1,0.12,0.14,0.17,0.18,0.19,0.2,0.21,0.22,0.23,0.24,0.248950117,0.25,0.26,0.27,0.28,0.3,0.35,0.4,0.41,0.42,0.43,0.44,0.45,0.46,0.467444494,0.47,0.48,0.49,0.5,0.55,0.6,0.65,0.7,0.75,0.8,0.85,0.9,0.95] avail 11260 MB
+11:08:47 pid 26285 2 4 -1.1 q_dDK_C7r
+11:26:05 end 2 4 -1.1 q_dDK_C7r rc 0 peakRSS_MB 2098
+11:26:05 batch7r done
+11:26:12 started 1 -2.0 1e-5 _C7s1.02 [TH= TH2= SB= SPL=] [PF_K3T=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pflt/k3scan/L_1A.json PF_K3FAC=1.08 PF_K3SET=1 PF_CELLF=1.02 PF_GRES=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pres2/cv/1A_v4we/s1_sub2xA_c*.npz|/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pres2/sub2xA.npz PF_TAU=step,tau,opt,strip G0L_XL=0.0,0.005,0.01,0.02,0.03,0.04,0.05,0.06,0.07,0.08,0.09,0.1,0.12,0.14,0.17,0.2,0.25,0.26,0.27,0.28,0.29,0.3,0.31,0.32,0.33,0.34,0.35,0.36,0.37,0.4,0.45,0.5,0.534669388,0.55,0.577442939,0.6,0.65,0.7,0.75,0.8,0.85,0.9,0.95] avail 10834 MB
+11:26:13 pid 27733 1 4 -2.0 q_dDK_C7s1.02
+11:32:45 end 1 4 -2.0 q_dDK_C7s1.02 rc 0 peakRSS_MB 1057
+11:32:45 started 2 -2.0 3e-5 _C7s1.02 [TH= TH2= SB= SPL=] [PF_K3T=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pflt/k3scan/L_2A.json PF_K3FAC=1.08 PF_K3SET=1 PF_CELLF=1.02 PF_GRES=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pres2/cv/2A_v4we/s2_sub2xA_c*.npz|/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pres2/sub2xA.npz PF_TAU=step,tau,opt,strip G0L_XL=0.0,0.005,0.01,0.02,0.03,0.04,0.05,0.06,0.07,0.08,0.09,0.1,0.12,0.13,0.14,0.15,0.16,0.17,0.18,0.19,0.2,0.21,0.22,0.23,0.24,0.25,0.26,0.27,0.28,0.285794584,0.29,0.3,0.35,0.38482959,0.4,0.45,0.5,0.55,0.6,0.65,0.7,0.75,0.8,0.85,0.9,0.95] avail 11301 MB
+11:32:45 pid 28561 2 4 -2.0 q_dDK_C7s1.02
+11:41:08 end 2 4 -2.0 q_dDK_C7s1.02 rc 0 peakRSS_MB 1083
+11:41:09 started 1 -1.1 1e-6 _C7s1.02 [TH= TH2= SB= SPL=] [PF_K3T=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pflt/k3scan/L_1S.json PF_K3FAC=1.08 PF_K3SET=1 PF_CELLF=1.02 PF_GRES=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pres2/cv/1D_v4we/s1_sub2x_c*.npz|/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pres2/sub2x.npz PF_TAU=step,tau,opt,strip G0L_XL=0.0,0.005,0.01,0.02,0.03,0.04,0.05,0.06,0.07,0.08,0.09,0.1,0.12,0.14,0.17,0.2,0.25,0.3,0.35,0.4,0.45,0.5,0.55,0.6,0.65,0.7,0.71,0.72,0.73,0.74,0.75,0.753451031,0.76,0.77,0.78,0.79,0.8,0.81,0.813727114,0.82,0.83,0.84,0.85,0.86,0.9,0.95] avail 11214 MB
+11:41:09 pid 29479 1 4 -1.1 q_dDK_C7s1.02
+11:53:23 end 1 4 -1.1 q_dDK_C7s1.02 rc 0 peakRSS_MB 1990
+11:53:24 started 2 -1.1 3e-6 _C7s1.02 [TH= TH2= SB= SPL=] [PF_K3T=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pflt/k3scan/L_2S.json PF_K3FAC=1.08 PF_K3SET=1 PF_CELLF=1.02 PF_GRES=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pres2/cv/2D_v4we/s2_sub2x_c*.npz|/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pres2/sub2x.npz PF_TAU=step,tau,opt,strip G0L_XL=0.0,0.005,0.01,0.02,0.03,0.04,0.05,0.06,0.07,0.08,0.09,0.1,0.12,0.14,0.17,0.2,0.21,0.22,0.23,0.24,0.25,0.26,0.268866126,0.27,0.28,0.29,0.3,0.35,0.4,0.41,0.42,0.43,0.44,0.45,0.46,0.467444494,0.47,0.48,0.49,0.5,0.55,0.6,0.65,0.7,0.75,0.8,0.85,0.9,0.95] avail 10893 MB
+11:53:24 pid 31323 2 4 -1.1 q_dDK_C7s1.02
+12:08:50 end 2 4 -1.1 q_dDK_C7s1.02 rc 0 peakRSS_MB 2070
+12:08:50 batch7b 1.02 done
+12:09:07 started 1 -2.0 1e-5 _C7s1.08 [TH= TH2= SB= SPL=] [PF_K3T=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pflt/k3scan/L_1A.json PF_K3FAC=1.08 PF_K3SET=1 PF_CELLF=1.08 PF_GRES=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pres2/cv/1A_v4we/s1_sub2xA_c*.npz|/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pres2/sub2xA.npz PF_TAU=step,tau,opt,strip G0L_XL=0.0,0.005,0.01,0.02,0.03,0.04,0.05,0.06,0.07,0.08,0.09,0.1,0.12,0.14,0.17,0.2,0.25,0.26,0.27,0.28,0.29,0.3,0.31,0.32,0.33,0.34,0.35,0.36,0.37,0.4,0.45,0.5,0.534669388,0.55,0.577442939,0.6,0.65,0.7,0.75,0.8,0.85,0.9,0.95] avail 11320 MB
+12:09:07 pid 933 1 4 -2.0 q_dDK_C7s1.08
+12:17:31 end 1 4 -2.0 q_dDK_C7s1.08 rc 0 peakRSS_MB 1057
+12:17:31 started 2 -2.0 3e-5 _C7s1.08 [TH= TH2= SB= SPL=] [PF_K3T=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pflt/k3scan/L_2A.json PF_K3FAC=1.08 PF_K3SET=1 PF_CELLF=1.08 PF_GRES=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pres2/cv/2A_v4we/s2_sub2xA_c*.npz|/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pres2/sub2xA.npz PF_TAU=step,tau,opt,strip G0L_XL=0.0,0.005,0.01,0.02,0.03,0.04,0.05,0.06,0.07,0.08,0.09,0.1,0.12,0.13,0.14,0.15,0.16,0.17,0.18,0.19,0.2,0.21,0.22,0.23,0.24,0.25,0.26,0.27,0.28,0.285794584,0.29,0.3,0.35,0.38482959,0.4,0.45,0.5,0.55,0.6,0.65,0.7,0.75,0.8,0.85,0.9,0.95] avail 10162 MB
+12:17:31 pid 2264 2 4 -2.0 q_dDK_C7s1.08
+12:26:25 end 2 4 -2.0 q_dDK_C7s1.08 rc 0 peakRSS_MB 1083
+12:26:25 started 1 -1.1 1e-6 _C7s1.08 [TH= TH2= SB= SPL=] [PF_K3T=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pflt/k3scan/L_1S.json PF_K3FAC=1.08 PF_K3SET=1 PF_CELLF=1.08 PF_GRES=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pres2/cv/1D_v4we/s1_sub2x_c*.npz|/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pres2/sub2x.npz PF_TAU=step,tau,opt,strip G0L_XL=0.0,0.005,0.01,0.02,0.03,0.04,0.05,0.06,0.07,0.08,0.09,0.1,0.12,0.14,0.17,0.2,0.25,0.3,0.35,0.4,0.45,0.5,0.55,0.6,0.65,0.7,0.71,0.72,0.73,0.74,0.75,0.753451031,0.76,0.77,0.78,0.79,0.8,0.81,0.813727114,0.82,0.83,0.84,0.85,0.86,0.9,0.95] avail 10760 MB
+12:26:25 pid 3499 1 4 -1.1 q_dDK_C7s1.08
+12:43:12 end 1 4 -1.1 q_dDK_C7s1.08 rc 0 peakRSS_MB 1990
+12:43:12 started 2 -1.1 3e-6 _C7s1.08 [TH= TH2= SB= SPL=] [PF_K3T=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pflt/k3scan/L_2S.json PF_K3FAC=1.08 PF_K3SET=1 PF_CELLF=1.08 PF_GRES=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pres2/cv/2D_v4we/s2_sub2x_c*.npz|/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pres2/sub2x.npz PF_TAU=step,tau,opt,strip G0L_XL=0.0,0.005,0.01,0.02,0.03,0.04,0.05,0.06,0.07,0.08,0.09,0.1,0.12,0.14,0.17,0.2,0.21,0.22,0.23,0.24,0.25,0.26,0.268866126,0.27,0.28,0.29,0.3,0.35,0.4,0.41,0.42,0.43,0.44,0.45,0.46,0.467444494,0.47,0.48,0.49,0.5,0.55,0.6,0.65,0.7,0.75,0.8,0.85,0.9,0.95] avail 11253 MB
+12:43:12 pid 5732 2 4 -1.1 q_dDK_C7s1.08
+13:00:59 end 2 4 -1.1 q_dDK_C7s1.08 rc 0 peakRSS_MB 2070
+13:00:59 batch7b 1.08 done
+13:01:15 started 1 -2.0 1e-5 _XF1 [TH= TH2= SB= SPL=] [PF_K3T=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pflt/k3scan/L_1A.json PF_K3FAC=1 G0L_XL=0,0.005,0.01,0.02,0.03,0.04,0.05,0.06,0.07,0.08,0.09,0.1,0.12,0.14,0.17,0.2,0.25,0.26,0.27,0.28,0.29,0.3,0.31,0.32,0.33,0.34,0.35,0.4,0.45,0.5,0.534669388,0.55,0.6,0.65,0.7,0.75,0.8,0.85,0.9,0.95] avail 11303 MB
+13:01:15 pid 8058 1 4 -2.0 q_dDK_XF1
+13:06:57 end 1 4 -2.0 q_dDK_XF1 rc 0 peakRSS_MB 1057
+13:06:57 started 2 -2.0 3e-5 _XF1 [TH= TH2= SB= SPL=] [PF_K3T=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pflt/k3scan/L_2A.json PF_K3FAC=1 G0L_XL=0,0.005,0.01,0.02,0.03,0.04,0.05,0.06,0.07,0.08,0.09,0.1,0.12,0.14,0.17,0.2,0.21,0.22,0.23,0.24,0.25,0.26,0.27,0.28,0.29,0.3,0.35,0.38482959,0.4,0.45,0.5,0.55,0.6,0.65,0.7,0.75,0.8,0.85,0.9,0.95] avail 11418 MB
+13:06:57 pid 9058 2 4 -2.0 q_dDK_XF1
+13:11:29 end 2 4 -2.0 q_dDK_XF1 rc 0 peakRSS_MB 1057
+13:11:29 started 1 -1.1 1e-6 _XF1 [TH= TH2= SB= SPL=] [PF_K3T=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pflt/k3scan/L_1S.json PF_K3FAC=1 G0L_XL=0,0.005,0.01,0.02,0.03,0.04,0.05,0.06,0.07,0.08,0.09,0.1,0.12,0.14,0.17,0.2,0.25,0.3,0.35,0.4,0.45,0.5,0.55,0.6,0.65,0.7,0.71,0.72,0.73,0.74,0.75,0.753451031,0.76,0.77,0.78,0.79,0.8,0.85,0.9,0.95] avail 11306 MB
+13:11:29 pid 9741 1 4 -1.1 q_dDK_XF1
+13:20:32 end 1 4 -1.1 q_dDK_XF1 rc 0 peakRSS_MB 1847
+13:20:32 started 2 -1.1 3e-6 _XF1 [TH= TH2= SB= SPL=] [PF_K3T=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pflt/k3scan/L_2S.json PF_K3FAC=1 G0L_XL=0,0.005,0.01,0.02,0.03,0.04,0.05,0.06,0.07,0.08,0.09,0.1,0.12,0.14,0.17,0.2,0.25,0.3,0.35,0.4,0.41,0.42,0.43,0.44,0.45,0.46,0.467444494,0.47,0.48,0.49,0.5,0.55,0.6,0.65,0.7,0.75,0.8,0.85,0.9,0.95] avail 11194 MB
+13:20:32 pid 11638 2 4 -1.1 q_dDK_XF1
+13:31:27 end 2 4 -1.1 q_dDK_XF1 rc 0 peakRSS_MB 1847
+13:31:27 batch6 done
+13:31:27 started 1 -2.0 1e-5 _T5step_tau_strip [TH= TH2= SB= SPL=] [PF_TAU=step,tau,strip] avail 11286 MB
+13:31:27 pid 13452 1 4 -2.0 q_dDK_T5step_tau_strip
+13:38:10 end 1 4 -2.0 q_dDK_T5step_tau_strip rc 0 peakRSS_MB 1056
+13:38:10 started 2 -2.0 3e-5 _T5step_tau_strip [TH= TH2= SB= SPL=] [PF_TAU=step,tau,strip] avail 11189 MB
+13:38:10 pid 14494 2 4 -2.0 q_dDK_T5step_tau_strip
+13:47:14 end 2 4 -2.0 q_dDK_T5step_tau_strip rc 0 peakRSS_MB 1056
+13:47:14 started 1 -2.0 1e-5 _T5step_tau_opt_strip [TH= TH2= SB= SPL=] [PF_TAU=step,tau,opt,strip] avail 11351 MB
+13:47:14 pid 16137 1 4 -2.0 q_dDK_T5step_tau_opt_strip
+13:59:43 end 1 4 -2.0 q_dDK_T5step_tau_opt_strip rc 0 peakRSS_MB 1056
+13:59:43 started 2 -2.0 3e-5 _T5step_tau_opt_strip [TH= TH2= SB= SPL=] [PF_TAU=step,tau,opt,strip] avail 11332 MB
+13:59:43 pid 18798 2 4 -2.0 q_dDK_T5step_tau_opt_strip
+14:21:21 end 2 4 -2.0 q_dDK_T5step_tau_opt_strip rc 0 peakRSS_MB 1056
+14:21:21 batch4A done
+14:21:29 started 1 -1.1 1e-6 _T5step_tau_strip [TH= TH2= SB= SPL=] [PF_TAU=step,tau,strip] avail 11120 MB
+14:21:29 pid 22787 1 4 -1.1 q_dDK_T5step_tau_strip
+15:05:10 end 1 4 -1.1 q_dDK_T5step_tau_strip rc 0 peakRSS_MB 1847
+15:05:23 started 2 -1.1 3e-6 _T5step_tau_strip [TH= TH2= SB= SPL=] [PF_TAU=step,tau,strip] avail 10508 MB
+15:05:23 pid 29876 2 4 -1.1 q_dDK_T5step_tau_strip
+15:49:15 end 2 4 -1.1 q_dDK_T5step_tau_strip rc 0 peakRSS_MB 1847

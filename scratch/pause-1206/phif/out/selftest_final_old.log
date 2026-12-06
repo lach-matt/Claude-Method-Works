@@ -1,0 +1,9 @@
+env: PHIC_IRHO=r4 PHIC_DEEP=off PHIC_ADY=0 PHIC_STACKQ=0 PHIC_S2ROWS=0
+gram: deviation 0.00e+00 (want <= 1e-10); mutant drop_epszb 7.68e-01 (want > 1e-3)
+enclosure at FIX_NODE (method tm, nb 4):
+  k 0: Gmax 0.236199 / float 0.236198 = 1.0000   Gw 0.236199 / float 0.236198 = 1.0000
+  k 1: Gmax 1.39855 / float 1.35575 = 1.0316   Gw 1.70528 / float 1.60389 = 1.0632
+  k 2: Gmax 3.49481 / float 3.28825 = 1.0628   Gw 7.50849 / float 6.85687 = 1.0950
+  k 3: Gmax 13.4331 / float 12.376 = 1.0854   Gw 36.1737 / float 31.0786 = 1.1639
+  contains the floats: True; within x1.2 / x1.3: True
+negative control (mutant drop_q5, must be rejected):

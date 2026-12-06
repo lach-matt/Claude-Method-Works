@@ -1,0 +1,7 @@
+14:04:15 start 1|-2.0|1e-05|0.03,3e-4,0.6875,0.2,1 avail 9621
+14:18:15 end 1|-2.0|1e-05|0.03,3e-4,0.6875,0.2,1 rc 0
+14:18:15 start 1|-1.1|1e-06|0.1,1e-3,0.75,0.65,1 avail 10296
+14:18:57 killed by R-SLAB-G after (1,DA): (1,D*) relaunched alone later with a longer timeout
+15:49:29 start 1|-1.1|1e-06|0.1,1e-3,0.75,0.65,1 avail 9175
+16:16:27 end 1|-1.1|1e-06|0.1,1e-3,0.75,0.65,1 rc 0
+16:16:27 chain done

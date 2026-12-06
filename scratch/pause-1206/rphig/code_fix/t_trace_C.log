@@ -1,0 +1,23 @@
+part C
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rphig/code_fix/t_trace.py", line 126, in <module>
+    res, tm = PH.gphi_cells(bg11, cells11[sel], bg11.h_down, bg11.hv_down, 1.0, 3, 0, K=3, method='tm', nb=4)
+              ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rphig/code_fix/code/phic.py", line 1069, in gphi_cells
+    Sd = Side(Fs, Ut[sel], Xt[sel], N, side, mutant=mutant)
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rphig/code_fix/t_trace.py", line 49, in w
+    return fn(*a, **k)
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rphig/code_fix/code/phic.py", line 144, in __init__
+    sD = D.sqrt()
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rphig/code_fix/code/eng/bjet.py", line 211, in sqrt
+    def sqrt(self): return self.pow(0.5)
+                           ~~~~~~~~^^^^^
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rphig/code_fix/code/eng/bjet.py", line 201, in pow
+    co.append(f0.pow(p - k) * b)       # b = C(p, k) as a ball
+              ~~~~~~^^^^^^^
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rphig/code_fix/code/eng/tmk.py", line 454, in pow
+    assert np.all(lo > 0), 'TMK pow: range reaches 0'
+           ~~~~~~^^^^^^^^
+AssertionError: TMK pow: range reaches 0
+[cpujob] exit 1, wall 1169.5 s, cpu 251.5 s (user 198.2, sys 53.3), maxrss 833 MB
+exit 1

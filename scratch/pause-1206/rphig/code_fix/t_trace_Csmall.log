@@ -1,0 +1,6 @@
+part Csmall
+blocks: synthetic 105 x 137 x 185, amplitude x 1e-06
+C prodbg synthetic, (1,1): the recipe batch 53 of side A (12 cells, 8 of them in corner rectangles, 2 (t, sigma) boxes): gphi_cells 378.8 CPU-s (31.56 per cell); background 252.8; phic own 126.0; stages {'p_tables': 0.0, 'n_sup': 0.0, 'p_sup': 0.0, 'Side': 0.2, 'stage1': 44.5, 'stage2t': 81.2}; last cell_jets diag {'ncells': 64, 'strip_cells': 128, 't_poly': 19.783721971999995, 't_blend': 154.785240983, 't_seed': 0.06521053299999835}; Gmax k3 5.106; peak RSS 1970 MB
+peak RSS 1970 MB
+[cpujob] exit 0, wall 1952.1 s, cpu 380.8 s (user 288.6, sys 92.2), maxrss 1976 MB
+exit 0

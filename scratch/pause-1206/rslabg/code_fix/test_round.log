@@ -1,0 +1,5 @@
+circ_sq (276): inputs 200000, original below exact 76, fixed below exact 0
+q = c1 t31 / 2 (502): inputs 200000, original below exact 0, fixed below exact 0
+sqrt(q) sig (504): inputs 200000, original below exact 977, fixed below exact 0
+RUSAGE cpu 9.3 s wall 45.1 s maxrss 60 MB
+rc 0

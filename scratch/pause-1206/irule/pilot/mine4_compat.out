@@ -1,0 +1,6 @@
+sweep   1: |G_new - G|/|G| = 9.005e-02
+sweep   2: |G_new - G|/|G| = 4.436e-03
+sweep   3: |G_new - G|/|G| = 2.391e-04
+sweep   4: |G_new - G|/|G| = 1.332e-05
+FNV-1a of the fixed-point state: bcfe4aa90ccf272f  (pilot readings and D2, 4 sweeps, 3.13 s per sweep)
+sha256 of G (text) 8f2c95a395c9316a4571f8d2630af15525d60d1c001fda91741f7144442078a6

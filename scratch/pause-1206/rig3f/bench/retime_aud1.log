@@ -1,0 +1,3 @@
+bnb s2 A: RESULT bnbfull_s2_A_K3_dk: sup |R^| over D^kappa in [3.933072, 3.972146] (gap 0.00993), 3396 cells computed, 24s, complete
+prof K3: rig3f K=3 block 8x16x16 (2048 cells): CPU jets 1.93s rnorm 5.88s = 3.81 ms/cell (wall 19.81 ms/cell); sup in [3.915464, 3.991417]; rel width med 0.0332
+bnb_demo: level 0: 2048 cells, sup |R^| in [3.91546, 3.99142] (rel gap 0.0194), 0 cells above lower*(1+0.02); CPU 8.0s, wall 36s

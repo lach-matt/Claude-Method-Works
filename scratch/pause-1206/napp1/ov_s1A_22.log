@@ -1,0 +1,5 @@
+s1A element (2,2) strip xi xi [-8.065, -7.955] v [1.9623, 1.9625]: max_q D_q 1.98e-07, Lambda = 8.372e-05 (R >= 4.74)
+s1A element (2,2) strip xi xi [-8.065, -7.955] v [2.0375, 3.5001]: max_q D_q 1.74e-05, Lambda = 8.680e-02 (R >= 4.69)
+s1A element (2,2) strip v xi [-8.0656, -8.065] v [1.9625, 2.0375]: max_q D_q 5.90e-05, Lambda = 2.047e-02 (R >= 5.11)
+s1A element (2,2) strip v xi [-7.955, -6.9077] v [1.9625, 2.0375]: max_q D_q 1.75e-04, Lambda = nan (R >= 2.54)
+s1A element (2,2) strip corner xi [-8.065, -7.955] v [1.9625, 2.0375]: max_q D_q 1.37e-04, Lambda = 4.924e-02 (R >= 4.74)

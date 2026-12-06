@@ -1,0 +1,39 @@
+{
+ "U": 5677204157756.897,
+ "L": 4651724443533.992,
+ "log10U": 12.754134512156188,
+ "log10L": 12.667613980304665,
+ "slack": 0.22045151785556572,
+ "stop": "levels",
+ "levels": [
+  {
+   "level": 0,
+   "cells": 846,
+   "U": 5677204157756.897,
+   "L": 4651724443533.992,
+   "slack": 0.22045151785556572,
+   "cpu": 0.4091236010000001
+  }
+ ],
+ "cells": 846,
+ "cells_in_clamped_band": 25,
+ "lower_node": [
+  23,
+  24
+ ],
+ "cpu_s": 0.409605491,
+ "mode": "tau",
+ "usub": "argmin",
+ "n_upsilon": 21,
+ "ev_nodes": {
+  "log10_all": 12.686358250103074,
+  "log10_in_Dkappa": 12.577182440126165
+ },
+ "label": "FLOAT (stub letters and stub face constants; the machinery outward-rounded)",
+ "evaluator_LSUP_log10": 12.686358250103074,
+ "case": [
+  1,
+  "A"
+ ],
+ "ncells0": 846
+}

@@ -11,3 +11,21 @@ certified.
   their checkpoints are not here.
 - `scratch/irule/`: the rule's pilot files, and `qdref/line15.npz` (the reference line for checking segment 0, with MD5).
 - `scratch/briefs.txt`: every agent brief; `wrapmd.py`; `m19.py`, `m20.py`, `m22.py` (the merge scripts).
+
+## Pause of 2026-12-06 (weekly usage limit), `scratch/pause-1206/`
+
+Saved at about 21:20 UTC from the session scratchpad: the code, notes, briefs, records and reports of every package of the
+proved evaluation (SCOPE-R) and their dependencies, every file under 5 MB except chapter copies (6,055 files, 164 MB).
+`pause_live.txt` lists the directories; `pause_skipped.txt` lists the 99 files over 5 MB left out (evaluator dumps,
+caches, pilot and test data, all regenerable), and the reference run's 2 GB checkpoint (see below).
+
+- Finished, reports on the working branch (notes/reports/, notes/reviews/): PREFLIGHT (R-PREFLIGHT), PORT-B, PHI-C,
+  PHI-G, SLAB-G, P-SLABTXT (merged into chapter 87).
+- Stopped mid-work at the pause, by the coordinator: WPF (`wpf/`; interim report on the working branch as
+  notes/reports/WPF.md: (1, D_A) validated, three cases to run), WPP (`wpp/`), WPE (`wpe/`), WPH (`wph/`), PHI-F
+  (`phif/`). Each directory's NOTES.md is the agent's own record; `briefs.txt` and `brief_*.txt` hold their briefs
+  (brief_common2.txt plus brief_wp?.txt; brief_phif.txt). To resume, relaunch each with its brief and the instruction to
+  read its NOTES.md first and continue. Their jobs were killed; their last outputs may be incomplete.
+- `prodprep/`: the production's scripts (prod/), configs and notes; `run_s1A/` holds the logs only.
+- `bsolv/s1C_r/`: the reference rerun's config and log (14 of 30 columns at 19:37 UTC). Its checkpoint `s1C.ckpt`
+  (2.03 GB) is not here: the disk could not hold a second copy.

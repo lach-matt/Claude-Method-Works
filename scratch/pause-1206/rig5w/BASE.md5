@@ -1,0 +1,26 @@
+d5d843ff023302bca8bfa4a75e5d3628  arbit.py
+1e6d80bd35a28d86bb434ce8470b3910  ball.py
+cf59a1306857511a5f385afc2391ff7b  bjet.py
+a09113fa2be40ded9d6c982b1c3c6109  cells.py
+aee0398148c75f45cd95881ac7c9d67c  cells3.py
+8c66394116b003dfdfd7fcc3c9287b7a  gen.py
+c266d3a6bf259bda3886a6c77473c3f1  rfrm.py
+01c806d6cf4c2f45f19f6ed77fd344c7  rhat.py
+257e8db70a9bbbf3ba8d17d2cdb87804  rigio_s1.py
+669fb5d30afd67c31104098bc21defa2  rnew.py
+d396155f48dc30637abb826b208f14d5  symR.py
+e440f3c926095c9e70256c2bf0731b20  t_axis.py
+fce63af4967b3a82170c8e559fdd6b23  tm.py
+bb886d15bb2c3c7f57367ffedcbe6576  tmk.py
+0dc972edd15dd31d8bbaaab30083af8b  /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rig4l/che.py
+# engine from rig3f (RIG-FAST), copied 2026-12-05T05:43:18Z
+313bcc2a7a4670996ad333fd876b84e4  /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rig3f/tmk.py
+7d00895aeafb4dc4aa6d21587ae57532  /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rig3f/ball.py
+b574e018269deee28f1b87ed257d2ad0  /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rig3f/bjet.py
+981202bf6971af4c3b59dc7d11bea68e  /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rig3f/cells.py
+efc7b11c460d82196c18c87707a5fb81  /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rig3f/cells3.py
+# che.py edited in rig5w only: _PAIRS[M] -> _PAIRS[M][:4] (RIG-FAST bjet compatibility); new md5 3e46893e1041410d897e850c7a34125d
+# 2026-12-05 RIG-AUD2 fixes (m1 tmk._spein broadcast letters, m2 rhat outward gamma_(m+2), n1 non-finite guards), copied from $S/aud2/fix/; pre-audit copies kept in pre_aud2/
+2e5430af5691b58f4daf3991910caea9  tmk.py
+379625b6eb9f57ac736cd8fc5f3f0c2c  ball.py
+206050ee30c68c0ba7f1c7d0db2e07fc  rhat.py

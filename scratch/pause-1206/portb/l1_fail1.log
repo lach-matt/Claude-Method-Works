@@ -1,0 +1,121 @@
+=== python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/portb/kdirL.py run 1 S  (06:19:09, avail 11527 MB)
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/portb/../g0/jets.py:121: RuntimeWarning: divide by zero encountered in divide
+  return self._series([(-1.0) ** k / f0 ** (k + 1) for k in range(self.N + 1)])
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/portb/../g0/jets.py:98: RuntimeWarning: invalid value encountered in multiply
+  return Jet(self.c * o, self.N)
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/portb/../g0c/pointx.py:19: RuntimeWarning: divide by zero encountered in divide
+  out = dict(x=x, R=R, P=P, Q=Q, s=s, b=(1 - x * x) * s, e2z=R ** 2 * np.exp(-2 * (P + Q)) / (4 * (1 - x * x)))
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/portb/../g0/geom.py:95: RuntimeWarning: divide by zero encountered in divide
+  E[:, 4, 4] = 1 / np.sqrt(G[:, 4, 4])
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/portb/kdirL.py", line 223, in <module>
+    r = run(SEED, DOM, ns)
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/portb/kdirL.py", line 184, in run
+    qn = PXF.nodes(seed, *g)
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/portb/progx.py", line 29, in nodes
+    ex = PX.extra(F, U3, V3, X3)
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/portb/../g0c/pointx.py", line 46, in extra
+    out['omop'][sl] = np.linalg.norm(om, ord=2, axis=(1, 2))
+                      ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 2822, in norm
+    ret = _multi_svd_norm(x, row_axis, col_axis, amax, 0)
+  File "/usr/local/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 2590, in _multi_svd_norm
+    result = op(svd(y, compute_uv=False), axis=-1, initial=initial)
+                ~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 1850, in svd
+    s = _umath_linalg.svd(a, signature=signature)
+  File "/usr/local/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 153, in _raise_linalgerror_svd_nonconvergence
+    raise LinAlgError("SVD did not converge")
+numpy.linalg.LinAlgError: SVD did not converge
+=== exit 1 (06:19:21)
+=== python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/portb/kdirL.py run 2 S  (06:19:21, avail 11705 MB)
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/portb/../g0/jets.py:121: RuntimeWarning: divide by zero encountered in divide
+  return self._series([(-1.0) ** k / f0 ** (k + 1) for k in range(self.N + 1)])
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/portb/../g0/jets.py:98: RuntimeWarning: invalid value encountered in multiply
+  return Jet(self.c * o, self.N)
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/portb/../g0c/pointx.py:19: RuntimeWarning: divide by zero encountered in divide
+  out = dict(x=x, R=R, P=P, Q=Q, s=s, b=(1 - x * x) * s, e2z=R ** 2 * np.exp(-2 * (P + Q)) / (4 * (1 - x * x)))
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/portb/../g0/geom.py:94: RuntimeWarning: divide by zero encountered in divide
+  E[:, 3, 3] = 1 / np.sqrt(G[:, 3, 3])
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/portb/kdirL.py", line 223, in <module>
+    r = run(SEED, DOM, ns)
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/portb/kdirL.py", line 184, in run
+    qn = PXF.nodes(seed, *g)
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/portb/progx.py", line 29, in nodes
+    ex = PX.extra(F, U3, V3, X3)
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/portb/../g0c/pointx.py", line 46, in extra
+    out['omop'][sl] = np.linalg.norm(om, ord=2, axis=(1, 2))
+                      ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 2822, in norm
+    ret = _multi_svd_norm(x, row_axis, col_axis, amax, 0)
+  File "/usr/local/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 2590, in _multi_svd_norm
+    result = op(svd(y, compute_uv=False), axis=-1, initial=initial)
+                ~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 1850, in svd
+    s = _umath_linalg.svd(a, signature=signature)
+  File "/usr/local/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 153, in _raise_linalgerror_svd_nonconvergence
+    raise LinAlgError("SVD did not converge")
+numpy.linalg.LinAlgError: SVD did not converge
+=== exit 1 (06:19:29)
+=== python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/portb/kdirL.py run 1 A  (06:19:29, avail 11741 MB)
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/portb/../g0/jets.py:121: RuntimeWarning: divide by zero encountered in divide
+  return self._series([(-1.0) ** k / f0 ** (k + 1) for k in range(self.N + 1)])
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/portb/../g0/jets.py:98: RuntimeWarning: invalid value encountered in multiply
+  return Jet(self.c * o, self.N)
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/portb/../g0c/pointx.py:19: RuntimeWarning: divide by zero encountered in divide
+  out = dict(x=x, R=R, P=P, Q=Q, s=s, b=(1 - x * x) * s, e2z=R ** 2 * np.exp(-2 * (P + Q)) / (4 * (1 - x * x)))
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/portb/../g0/geom.py:94: RuntimeWarning: divide by zero encountered in divide
+  E[:, 3, 3] = 1 / np.sqrt(G[:, 3, 3])
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/portb/kdirL.py", line 223, in <module>
+    r = run(SEED, DOM, ns)
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/portb/kdirL.py", line 184, in run
+    qn = PXF.nodes(seed, *g)
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/portb/progx.py", line 29, in nodes
+    ex = PX.extra(F, U3, V3, X3)
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/portb/../g0c/pointx.py", line 46, in extra
+    out['omop'][sl] = np.linalg.norm(om, ord=2, axis=(1, 2))
+                      ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 2822, in norm
+    ret = _multi_svd_norm(x, row_axis, col_axis, amax, 0)
+  File "/usr/local/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 2590, in _multi_svd_norm
+    result = op(svd(y, compute_uv=False), axis=-1, initial=initial)
+                ~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 1850, in svd
+    s = _umath_linalg.svd(a, signature=signature)
+  File "/usr/local/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 153, in _raise_linalgerror_svd_nonconvergence
+    raise LinAlgError("SVD did not converge")
+numpy.linalg.LinAlgError: SVD did not converge
+=== exit 1 (06:19:35)
+=== python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/portb/kdirL.py run 2 A  (06:19:35, avail 11729 MB)
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/portb/../g0/jets.py:121: RuntimeWarning: divide by zero encountered in divide
+  return self._series([(-1.0) ** k / f0 ** (k + 1) for k in range(self.N + 1)])
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/portb/../g0/jets.py:98: RuntimeWarning: invalid value encountered in multiply
+  return Jet(self.c * o, self.N)
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/portb/../g0c/pointx.py:19: RuntimeWarning: divide by zero encountered in divide
+  out = dict(x=x, R=R, P=P, Q=Q, s=s, b=(1 - x * x) * s, e2z=R ** 2 * np.exp(-2 * (P + Q)) / (4 * (1 - x * x)))
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/portb/../g0/geom.py:94: RuntimeWarning: divide by zero encountered in divide
+  E[:, 3, 3] = 1 / np.sqrt(G[:, 3, 3])
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/portb/kdirL.py", line 223, in <module>
+    r = run(SEED, DOM, ns)
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/portb/kdirL.py", line 184, in run
+    qn = PXF.nodes(seed, *g)
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/portb/progx.py", line 29, in nodes
+    ex = PX.extra(F, U3, V3, X3)
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/portb/../g0c/pointx.py", line 46, in extra
+    out['omop'][sl] = np.linalg.norm(om, ord=2, axis=(1, 2))
+                      ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 2822, in norm
+    ret = _multi_svd_norm(x, row_axis, col_axis, amax, 0)
+  File "/usr/local/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 2590, in _multi_svd_norm
+    result = op(svd(y, compute_uv=False), axis=-1, initial=initial)
+                ~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 1850, in svd
+    s = _umath_linalg.svd(a, signature=signature)
+  File "/usr/local/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 153, in _raise_linalgerror_svd_nonconvergence
+    raise LinAlgError("SVD did not converge")
+numpy.linalg.LinAlgError: SVD did not converge
+=== exit 1 (06:19:42)
+=== queue done

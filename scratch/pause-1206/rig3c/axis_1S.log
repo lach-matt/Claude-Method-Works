@@ -1,0 +1,29 @@
+x=-1 face u*, argmax over sigma   t 1.00000 s -0.2100: closed(axis) 18.4206223726, proved [18.4206223726, 18.4206223726]
+   1-|x| = 1e-1..1e-8: |geom - closed|/closed  2.0e-16 7.8e-16 1.6e-13 2.8e-11 4.6e-10 1.2e-07 4.5e-06 5.9e-04
+                       |closed(x) - closed(axis)|/.. 5.5e-02 5.6e-03 5.6e-04 5.6e-05 5.6e-06 5.6e-07 5.6e-08 5.6e-09
+x=-1 mid                          t -0.50000 s +0.0000: closed(axis) 1.4882824273, proved [1.4882824273, 1.4882824273]
+   1-|x| = 1e-1..1e-8: |geom - closed|/closed  0.0e+00 1.5e-16 9.0e-16 1.6e-13 2.7e-12 7.3e-10 2.7e-08 1.8e-05
+                       |closed(x) - closed(axis)|/.. 5.6e-03 7.8e-04 8.0e-05 8.1e-06 8.1e-07 8.1e-08 8.1e-09 8.1e-10
+x=-1 corner                       t -0.90000 s -1.0000: closed(axis) 0.0016778547, proved [0.0016778547, 0.0016778548]
+   1-|x| = 1e-1..1e-8: |geom - closed|/closed  3.1e-14 5.2e-13 1.1e-10 2.0e-08 3.3e-07 8.7e-05 3.2e-03 8.8e-01
+                       |closed(x) - closed(axis)|/.. 9.0e-06 9.2e-07 9.3e-08 9.3e-09 9.3e-10 9.3e-11 9.3e-12 9.3e-13
+x=+1 face u*, argmax over sigma   t 1.00000 s +0.0700: closed(axis) 18.4696866693, proved [18.4696866693, 18.4696866693]
+   1-|x| = 1e-1..1e-8: |geom - closed|/closed  2.0e-16 3.9e-16 6.0e-14 1.0e-11 1.7e-10 4.6e-08 1.6e-06 2.2e-04
+                       |closed(x) - closed(axis)|/.. 3.4e-02 3.7e-03 3.9e-04 3.9e-05 3.9e-06 3.9e-07 3.9e-08 3.9e-09
+x=+1 mid                          t -0.50000 s +0.0000: closed(axis) 0.8262227438, proved [0.8262227438, 0.8262227438]
+   1-|x| = 1e-1..1e-8: |geom - closed|/closed  7.5e-16 9.3e-16 1.7e-13 2.9e-11 4.8e-10 1.3e-07 4.7e-06 7.0e-04
+                       |closed(x) - closed(axis)|/.. 7.1e-02 6.6e-03 6.5e-04 6.5e-05 6.5e-06 6.5e-07 6.5e-08 6.5e-09
+x=+1 corner                       t -0.90000 s -1.0000: closed(axis) 0.0016782766, proved [0.0016782766, 0.0016782766]
+   1-|x| = 1e-1..1e-8: |geom - closed|/closed  1.7e-14 5.5e-13 1.1e-10 2.0e-08 3.3e-07 8.7e-05 3.2e-03 8.8e-01
+                       |closed(x) - closed(axis)|/.. 1.0e-05 9.4e-07 9.2e-08 9.2e-09 9.2e-10 9.2e-11 9.2e-12 9.2e-13
+axis -1 cells hw 2^-4 (K=3): 24 cells, containment violations 0 (geom at 1e-6 from the axis, tol 1e-6: 0), rel width median 1.07 max 4.74, crit pass 0.00
+axis -1 cells hw 2^-5 (K=3): 24 cells, containment violations 0 (geom at 1e-6 from the axis, tol 1e-6: 0), rel width median 0.665 max 1.23, crit pass 0.00
+axis -1 cells hw 2^-6 (K=3): 24 cells, containment violations 0 (geom at 1e-6 from the axis, tol 1e-6: 0), rel width median 0.31 max 1, crit pass 0.00
+axis -1 cells hw 2^-7 (K=3): 24 cells, containment violations 0 (geom at 1e-6 from the axis, tol 1e-6: 0), rel width median 0.0853 max 1, crit pass 0.21
+axis -1 cells hw 2^-8 (K=3): 24 cells, containment violations 0 (geom at 1e-6 from the axis, tol 1e-6: 1), rel width median 0.0585 max 0.271, crit pass 0.33
+axis +1 cells hw 2^-4 (K=3): 24 cells, containment violations 0 (geom at 1e-6 from the axis, tol 1e-6: 0), rel width median 1.07 max 1.34, crit pass 0.00
+axis +1 cells hw 2^-5 (K=3): 24 cells, containment violations 0 (geom at 1e-6 from the axis, tol 1e-6: 0), rel width median 0.721 max 1.2, crit pass 0.00
+axis +1 cells hw 2^-6 (K=3): 24 cells, containment violations 0 (geom at 1e-6 from the axis, tol 1e-6: 0), rel width median 0.234 max 0.745, crit pass 0.00
+axis +1 cells hw 2^-7 (K=3): 24 cells, containment violations 0 (geom at 1e-6 from the axis, tol 1e-6: 0), rel width median 0.127 max 0.605, crit pass 0.12
+axis +1 cells hw 2^-8 (K=3): 24 cells, containment violations 0 (geom at 1e-6 from the axis, tol 1e-6: 0), rel width median 0.0518 max 0.368, crit pass 0.50
+JOBEND rc=0 wall=116s maxrss=87MB

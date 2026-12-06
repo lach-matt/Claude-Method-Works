@@ -1,0 +1,10 @@
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pres2/gres3.py:399: RuntimeWarning: All-NaN slice encountered
+  [round(float(np.log10(np.nanmax(g1[v + '_Gmax'][:4]))), 3) for v in ('v0', 'v1', 'v2', 'v3', 'v4')]), flush=True)
+[s1] chunk 18 (t 9, u -1.1656, s [np.int64(0), np.int64(1), np.int64(2), np.int64(3), np.int64(4)]): W 40 s, a 5 s, phases 343 s, assembly 3 s; 5 assemblies; log10 max_(|J|<=3) G_J(1), g chart, v0..v4: [3.563, nan, 3.314, 2.985, 2.985]
+[s1] chunk 19 (t 9, u -1.1656, s [np.int64(5), np.int64(6), np.int64(7), np.int64(8), np.int64(9)]): W 48 s, a 5 s, phases 352 s, assembly 3 s; 5 assemblies; log10 max_(|J|<=3) G_J(1), g chart, v0..v4: [3.507, nan, 3.207, 3.003, 3.003]
+[s1] chunk 20 (t 10, u -1.1205, s [np.int64(0), np.int64(1), np.int64(2), np.int64(3), np.int64(4)]): W 47 s, a 5 s, phases 358 s, assembly 4 s; 5 assemblies; log10 max_(|J|<=3) G_J(1), g chart, v0..v4: [3.681, nan, 3.436, 3.117, 3.117]
+[s1] chunk 21 (t 10, u -1.1205, s [np.int64(5), np.int64(6), np.int64(7), np.int64(8), np.int64(9)]): W 44 s, a 5 s, phases 392 s, assembly 5 s; 5 assemblies; log10 max_(|J|<=3) G_J(1), g chart, v0..v4: [3.918, nan, 3.612, 3.447, 3.447]
+[s1] chunk 22 (t 11, u -1.1021, s [np.int64(0), np.int64(1), np.int64(2), np.int64(3), np.int64(4)]): W 47 s, a 7 s, phases 425 s, assembly 3 s; 5 assemblies; log10 max_(|J|<=3) G_J(1), g chart, v0..v4: [3.738, nan, 3.496, 3.183, 3.183]
+[s1] chunk 23 (t 11, u -1.1021, s [np.int64(5), np.int64(6), np.int64(7), np.int64(8), np.int64(9)]): W 53 s, a 9 s, phases 448 s, assembly 5 s; 5 assemblies; log10 max_(|J|<=3) G_J(1), g chart, v0..v4: [4.137, nan, 3.823, 3.631, 3.631]
+[s1] chunk 24 (t 12, u -1.1000, s [np.int64(0), np.int64(1), np.int64(2), np.int64(3), np.int64(4)]): W 60 s, a 7 s, phases 428 s, assembly 2 s; 5 assemblies; log10 max_(|J|<=3) G_J(1), g chart, v0..v4: [3.745, nan, 3.503, 3.191, 3.191]
+[s1] chunk 25 (t 12, u -1.1000, s [np.int64(5), np.int64(6), np.int64(7), np.int64(8), np.int64(9)]): W 55 s, a 6 s, phases 306 s, assembly 2 s; 5 assemblies; log10 max_(|J|<=3) G_J(1), g chart, v0..v4: [4.169, nan, 3.855, 3.665, 3.665]

@@ -1,0 +1,546 @@
+=== python3 portrun.py 1 S  (06:52:12, avail 10972 MB)
+case (1, S): mu 1e-06, y0h 0.001 mu^-2, tab sup_s1_S_o2.npz, rates {"file": "levelN_s1_34567_-1.1.json", "mu": 1e-06}
+C_(E,0)(y)^2 in [4.594384224726e-05, 4.594409963085e-05], C_(E,0)(y^h)^2 in [7.717537923532e-05, 7.717563939283e-05] (y0 = 1.000000e+12, y1 = 1.000000e+06, y0h = 1.000000e+09); 0s
+cover: 16024 cells, jets + tier2 + terms 72s; If max 0.1212, Ih max 0.1212; branch B (f) on 100.0% of cells; u0 (upper) min/median/max 3.55/6.17/14.8
+face tables: 169 candidate forms x (f, h), 256 slabs x 128 thresholds, 14s; 21 forms selected
+  refine 0: 16024 cells, 1 hot pieces, 2 hot cells, best piece bound exp(15.2974); 1s
+  refine 1: 16038 cells, 1 hot pieces, 1 hot cells, best piece bound exp(15.2335); 2s
+  refine 2: 16041 cells, 1 hot pieces, 1 hot cells, best piece bound exp(15.2136); 4s
+  refine 3: 16048 cells, 1 hot pieces, 3 hot cells, best piece bound exp(15.0888); 6s
+  refine 4: 16065 cells, 1 hot pieces, 1 hot cells, best piece bound exp(15.0537); 8s
+  refine 5: 16072 cells, 1 hot pieces, 3 hot cells, best piece bound exp(15.0168); 9s
+  refine 6: 16087 cells, 1 hot pieces, 4 hot cells, best piece bound exp(14.9073); 11s
+  refine 7: 16111 cells, 1 hot pieces, 1 hot cells, best piece bound exp(14.8735); 13s
+  refine 8: 16118 cells, 1 hot pieces, 3 hot cells, best piece bound exp(14.8446); 14s
+  refine 9: 16139 cells, 1 hot pieces, 1 hot cells, best piece bound exp(14.8146); 16s
+  refine 10: 16142 cells, 1 hot pieces, 5 hot cells, best piece bound exp(14.7805); 18s
+  refine 11: 16161 cells, 1 hot pieces, 7 hot cells, best piece bound exp(14.7605); 20s
+  refined face tables: 16206 cover cells, 22s
+Pi face tables (C_1^Pi n = 1 and Gamma at u0): 16206 cover cells, s_u = 16, 90s; status FLOAT
+EntryPi built: 16206 cover cells, 201s
+ported tables: 21 forms, s_u 16 (k_dir) / 16 (k_dir^Lambda in the u1 rule), Sigma^Pi proved on 99.7% (k_dir) / 99.7% (k_dir^Lambda) of 16206 cover cells; 5s
+cover Pi1: {"If3_over_If": [0.39009534160500575, 0.6742684109986501, 0.8180963398571787], "Ih3_over_Ih": [0.4156747654502102, 0.7281675104754299, 0.8180963398571787], "way3wins_f": 1.0, "way3wins_h": 1.0, "theta_f": [1005, 145, 174, 1536, 3720, 4324, 4962, 340], "theta_h": [6636, 353, 389, 889, 1421, 2915, 3356, 247], "If_lo_le_If3": true, "Ih_lo_le_Ih3": true, "If3_le_If": true, "Ih3_le_Ih": true}
+cover Lambda2: {"kdirL_over_kdir": [0.8638249020403685, 0.9703926697679883, 0.9802907342389495], "sup_kdir": 10.610821914359244, "sup_kdirL": 9.580125803071759, "b1L_over_b1": [0.9983927627093829, 0.9995439443912695, 0.9997382091886783], "b7L_over_b7": [0.9978216731241915, 0.9996362255588429, 0.9998342335979523], "b1L2_over_b1": [0.9491566488324767, 0.9964340848328229, 1.0005677839141018], "b7L2_over_b7": [0.9798301156954203, 1.0074933087566134, 1.0131502329203328], "sigmaPi_kdir": 0.9971615451067506, "sigmaPi_kdirL": 0.9972849561890658, "b_le": true}
+old variant = entry_pi2.terms_upper on 12 cells (CSf, CSh, C1, C1G, krec, entry), exactly
+query level 0: {"level": 0, "cells": 512, "infinite": 512, "W_old": Infinity, "W_Pi1": Infinity, "W_L": Infinity, "W_L2": Infinity, "W_Pi1L": Infinity, "W_Pi1L2": Infinity}
+query level 1: {"level": 1, "cells": 4096, "infinite": 1, "W_old": Infinity, "W_Pi1": Infinity, "W_L": Infinity, "W_L2": Infinity, "W_Pi1L": Infinity, "W_Pi1L2": Infinity}
+query level 2: {"level": 2, "cells": 4149, "infinite": 0, "W_old": 3.421943627476749e+19, "W_Pi1": 3.421932997064736e+19, "W_L": 3.418266536835526e+19, "W_L2": 3.422088836632897e+19, "W_Pi1L": 3.4182559064235127e+19, "W_Pi1L2": 3.4220782062208844e+19}
+query level 3: {"level": 3, "cells": 4201, "infinite": 0, "W_old": 2.6993805829986636e+19, "W_Pi1": 2.699371037564961e+19, "W_L": 2.6964803534776795e+19, "W_L2": 2.6994575815891067e+19, "W_Pi1L": 2.6964708080439767e+19, "W_Pi1L2": 2.6994480361554043e+19}
+query sup: {"CSf": 0.012554196254236403, "CSh": 0.01627099677901025, "CSf3": 0.009215138416116701, "CSh3": 0.011943376434642846, "C1": 0.08342503363061456, "C1G": 0.11387861102729054, "C1L": 0.08336503412782396, "C1GL": 0.11376844304337896, "C1L2": 0.08154799494643108, "C1GL2": 0.11405952384567519, "Crj": 0.0008820637372608274, "CrP": 0.0007438451307268563, "CrL": 0.0007438451307268563, "CrL2": 0.0007613138068697406, "krec_old": 0.24947605188381905, "C1G_old": 0.2467417147154111, "entry_old": 0.2835447237085888, "krec_Pi1": 0.24947429608099195, "C1G_Pi1": 0.2467417147154111, "entry_Pi1": 0.28354272813176395, "krec_L": 0.24923538822045896, "C1G_L": 0.24650301284671192, "entry_L": 0.2832711948010289, "krec_L2": 0.24980666391226045, "C1G_L2": 0.24713369999359058, "entry_L2": 0.2839204844100721, "krec_Pi1L": 0.24923363241763186, "C1G_Pi1L": 0.24650301284671192, "entry_Pi1L": 0.28326919922420407, "krec_Pi1L2": 0.24980490810943334, "C1G_Pi1L2": 0.24713369999359058, "entry_Pi1L2": 0.2839184888332473, "CP0_old": 0.01628075937707766, "CP0_Pi1": 0.011950542460503633, "CSh_g1": 0.01628075937707766, "CSh3_g1": 0.011950542460503633}
+query W sup: {"old": 2.6993805829986636e+19, "Pi1": 2.699371037564961e+19, "L": 2.6964803534776795e+19, "L2": 2.6994575815891067e+19, "Pi1L": 2.6964708080439767e+19, "Pi1L2": 2.6994480361554043e+19}
+query ratios: {"CSf3/CSf": [0.6525291868106811, 0.8011146796805376, 0.901801268996891], "CSh3/CSh": [0.6525291868106811, 0.8479466181304506, 0.9018012689968911], "CP0_Pi1/CP0_old": [0.6525291868106811, 0.8479466181304506, 0.9018012689968911], "C1L/C1": [0.9992097976427066, 0.999748452059894, 0.9998690494659607], "C1GL/C1G": [0.998923106203227, 0.9998023693040593, 0.9999170893637311], "C1L2/C1": [0.9744437670078402, 0.9976247056134002, 1.0002836353791236], "C1GL2/C1G": [0.9912714189997003, 1.0037781693731866, 1.0064782061932416], "krec_Pi1/krec_old": [0.9999796732951699, 0.9999977608648285, 0.9999998589901025], "krec_L/krec_old": [0.9989252960420959, 0.9998011874352306, 0.9999167560220339], "krec_Pi1L/krec_old": [0.9989156695014063, 0.9997965539427309, 0.9999166150121364], "entry_Pi1/entry_old": [0.9999796732951699, 0.9999977608648284, 0.9999998589901025], "entry_L/entry_old": [0.998925296042096, 0.9998011874352306, 0.9999167560220339], "entry_L2/entry_old": [0.9911507574494162, 1.00371700447524, 1.0063875094304282], "entry_Pi1L/entry_old": [0.9989156695014064, 0.9997965539427309, 0.9999166150121364], "entry_Pi1L2/entry_old": [0.9911470753115799, 1.0037163718227304, 1.0063847465648053], "CrP/Crj": [0.7212843563311164, 0.7264982703056824, 1.0], "CrL/Crj": [0.7212843563311164, 0.7264982703056824, 1.0], "CrL2/Crj": [0.7248863301762186, 0.7321608836166358, 1.0268793377140728]}
+nodes: {"If3": {"pairs": 1200, "viol_vs_point_upper": 0, "viol_vs_point_lower": 0, "cell_over_point": [1.0021787848043098, 1.0828096031297525, 1.2186761482989958], "point_rel_width": 1.4665374621992165e-12}, "Ih3": {"pairs": 1200, "viol_vs_point_upper": 0, "viol_vs_point_lower": 0, "cell_over_point": [1.0021787848043098, 1.100210182324342, 1.2259787016502515], "point_rel_width": 2.7976938951086797e-12}, "W3f": {"pairs": 1200, "viol_vs_point_upper": 0, "viol_vs_point_lower": 0, "cell_over_point": [1.0001304935205433, 1.012595409623195, 1.1013133761644882], "point_rel_width": 2.5986187760672534e-13}, "W3h": {"pairs": 1200, "viol_vs_point_upper": 0, "viol_vs_point_lower": 0, "cell_over_point": [1.0006926513062218, 1.0214373354662745, 1.1013133707076181], "point_rel_width": 1.9776186523064193e-12}, "If": {"pairs": 1200, "viol_vs_point_upper": 0, "viol_vs_point_lower": 0, "cell_over_point": [1.014014301471232, 1.122047944453429, 1.7363337368598615], "point_rel_width": 9.623717759780954e-12}, "Ih": {"pairs": 1200, "viol_vs_point_upper": 0, "viol_vs_point_lower": 0, "cell_over_point": [1.014014301471232, 1.1310503946450992, 1.7363337368598615], "point_rel_width": 9.623717759780954e-12}, "bP1L": {"pairs": 1200, "viol": 0, "cell_over_point": [1.0011157582573729, 1.0471591520240615, 1.4246038689702931]}, "bP7L": {"pairs": 1200, "viol": 0, "cell_over_point": [1.0009248423014765, 1.0469871728813103, 1.410852586151466]}, "bPL_over_bP_at_nodes": {"n1": [0.98810937561469, 0.9990129080120331, 0.99951495158416], "n7": [0.9951055719267098, 0.999615027081147, 0.9998134392416682]}, "text_float_way3": {"f_over_point": [0.9999999999997449, 0.9999999999998459, 0.9999999999999479], "h_over_point": [0.9999999999998108, 0.9999999999999283, 0.9999999999999969], "viol_cell_lt_text_float": 0}, "evaluator_form_over_text": {"f": [0.9999999999999998, 1.0000000000029132, 1.0000001793297053], "h": [0.9999999999999998, 1.0000000107594278, 1.1211310786381796]}, "nodes": 1200, "time_s": 37.75919485092163}
+DONE (1, S) 268s
+=== exit 0 (06:56:41)
+=== python3 portrun.py 2 A  (06:56:41, avail 11099 MB)
+case (2, A): mu 3e-05, y0h 0.03 mu^-2, tab sup_s2_S_o2.npz, rates {"file": "levelN_s2_34567_-2.0.json", "mu": 3e-05}
+C_(E,0)(y)^2 in [2.516495707915e-04, 2.516498464455e-04], C_(E,0)(y^h)^2 in [3.756638294416e-04, 3.756641161102e-04] (y0 = 1.111111e+09, y1 = 3.333333e+04, y0h = 3.333333e+07); 0s
+cover: 16384 cells, jets + tier2 + terms 69s; If max 0.1356, Ih max 0.1356; branch B (f) on 100.0% of cells; u0 (upper) min/median/max 0.645/0.932/1.14
+face tables: 169 candidate forms x (f, h), 256 slabs x 128 thresholds, 10s; 10 forms selected
+  refine 0: 16384 cells, 3 hot pieces, 16 hot cells, best piece bound exp(3.4225); 0s
+  refine 1: 16496 cells, 3 hot pieces, 94 hot cells, best piece bound exp(3.4061); 2s
+  refine 2: 17126 cells, 3 hot pieces, 546 hot cells, best piece bound exp(3.3989); 6s
+  refine 3: 20944 cells, 3 hot pieces, 3767 hot cells, best piece bound exp(3.3953); 26s
+  refine 4: 47313 cells, 3 hot pieces, 27483 hot cells, best piece bound exp(3.3936); 146s
+  refined face tables: 47313 cover cells, 147s
+Pi face tables (C_1^Pi n = 1 and Gamma at u0): 47313 cover cells, s_u = 64, 234s; status FLOAT
+EntryPi built: 47313 cover cells, 464s
+ported tables: 10 forms, s_u 64 (k_dir) / 64 (k_dir^Lambda in the u1 rule), Sigma^Pi proved on 100.0% (k_dir) / 100.0% (k_dir^Lambda) of 47313 cover cells; 4s
+cover Pi1: {"If3_over_If": [0.28744667166734317, 0.6625832742598294, 0.6651369561305788], "Ih3_over_Ih": [0.4960850552767884, 0.6634108077841187, 0.7479555295538918], "way3wins_f": 1.0, "way3wins_h": 1.0, "theta_f": [31909, 178, 247, 6794, 7031, 1154, 0, 0], "theta_h": [46568, 229, 207, 250, 59, 0, 0, 0], "If_lo_le_If3": true, "Ih_lo_le_Ih3": true, "If3_le_If": true, "Ih3_le_Ih": true}
+cover Lambda2: {"kdirL_over_kdir": [0.9677803400006798, 0.9683437400918748, 0.9802995910852373], "sup_kdir": 2.982429658240772, "sup_kdirL": 2.8863367886804228, "b1L_over_b1": [0.9998595384453461, 0.9998742691951908, 0.9999060316746924], "b7L_over_b7": [0.9997885521750046, 0.9997923859489637, 0.999881159631729], "b1L2_over_b1": [0.9868084594772049, 0.9871645672697452, 0.9943618402180514], "b7L2_over_b7": [0.9968961138265566, 0.9972711570132602, 1.0028011754958783], "sigmaPi_kdir": 1.0, "sigmaPi_kdirL": 1.0, "b_le": true}
+old variant = entry_pi2.terms_upper on 12 cells (CSf, CSh, C1, C1G, krec, entry), exactly
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "W_old": 269939281226.48553, "W_Pi1": 269929028407.47214, "W_L": 269916716459.87244, "W_L2": 269731144966.3154, "W_Pi1L": 269906463640.859, "W_Pi1L2": 269720892147.30197}
+query level 1: {"level": 1, "cells": 624, "infinite": 0, "W_old": 235240561008.23785, "W_Pi1": 235213150181.76382, "W_L": 235220993172.88812, "W_L2": 235220770585.1867, "W_Pi1L": 235193582346.4141, "W_Pi1L2": 235193359758.7127}
+query level 2: {"level": 2, "cells": 736, "infinite": 0, "W_old": 199083952290.89548, "W_Pi1": 199079538952.54028, "W_L": 199067295873.89767, "W_L2": 198932372241.6949, "W_Pi1L": 199062882535.54248, "W_Pi1L2": 198927958903.33963}
+query level 3: {"level": 3, "cells": 848, "infinite": 0, "W_old": 194683916726.3884, "W_Pi1": 194671051020.38812, "W_L": 194667659781.01413, "W_L2": 194531598534.9437, "W_Pi1L": 194654794075.0139, "W_Pi1L2": 194518732828.94342}
+query sup: {"CSf": 0.011818906458699397, "CSh": 0.01444038648456121, "CSf3": 0.009399046992772593, "CSh3": 0.011483792653447027, "C1": 0.04416167795741985, "C1G": 0.05593174398236188, "C1L": 0.04415881286462598, "C1GL": 0.05592612710325253, "C1L2": 0.04389995692072143, "C1GL2": 0.055880804768803784, "Crj": 0.00021154851652241746, "CrP": 0.00015343620579071377, "CrL": 0.00015343620579071377, "CrL2": 0.00015458686605691972, "krec_old": 0.10113400507675094, "C1G_old": 0.09540794582735909, "entry_old": 0.11492759160348297, "krec_Pi1": 0.10112621294544674, "C1G_Pi1": 0.09540794582735909, "entry_Pi1": 0.1149187367095868, "krec_L": 0.10112405716246262, "C1G_L": 0.09539836459745944, "entry_L": 0.11491628690107583, "krec_L2": 0.1010130739056816, "C1G_L2": 0.09532105410216685, "entry_L2": 0.11479016672616063, "krec_Pi1L": 0.10111626503115842, "C1G_Pi1L": 0.09539836459745944, "entry_Pi1L": 0.11490743200717965, "krec_Pi1L2": 0.1010052817743774, "C1G_Pi1L2": 0.09532105410216685, "entry_Pi1L2": 0.11478131183226446, "CP0_old": 0.01444905071645195, "CP0_Pi1": 0.011490682929039098, "CSh_g1": 0.01444905071645195, "CSh3_g1": 0.011490682929039098}
+query W sup: {"old": 194683916726.3884, "Pi1": 194671051020.38812, "L": 194667659781.01413, "L2": 194531598534.9437, "Pi1L": 194654794075.0139, "Pi1L2": 194518732828.94342}
+query ratios: {"CSf3/CSf": [0.6439681770353913, 0.7919610147474405, 0.8045185619989129], "CSh3/CSh": [0.7802936862430594, 0.8222825331325845, 0.8612066426328555], "CP0_Pi1/CP0_old": [0.7802936862430593, 0.8222825331325844, 0.8612066426328556], "C1L/C1": [0.9999351226464575, 0.9999448187373033, 0.9999524584108617], "C1GL/C1G": [0.9998974728369805, 0.9999152463429176, 0.9999370847752688], "C1L2/C1": [0.9937813167471654, 0.9952602597153687, 0.9968666861581414], "C1GL2/C1G": [0.9987976187295595, 0.9999494011194695, 1.0009497039841297], "krec_Pi1/krec_old": [0.9997569730719843, 0.9999371800436658, 0.9999856247377013], "krec_L/krec_old": [0.9998994856320734, 0.9999168897011823, 0.9999379722681058], "krec_Pi1L/krec_old": [0.9996641673992721, 0.9998640459798297, 0.9999181201366301], "entry_Pi1/entry_old": [0.9997569730719843, 0.9999371800436658, 0.9999856247377013], "entry_L/entry_old": [0.9998994856320734, 0.9999168897011823, 0.9999379722681058], "entry_L2/entry_old": [0.9985074584492452, 0.9996795493589985, 1.0007025580259992], "entry_Pi1L/entry_old": [0.999664167399272, 0.9998640459798296, 0.99991812013663], "entry_Pi1L2/entry_old": [0.9984336146659496, 0.9995528144212223, 1.0006365007441025], "CrP/Crj": [0.7212838515104546, 0.7242694700442516, 0.7253003155635667], "CrL/Crj": [0.7212838515104546, 0.7242694700442516, 0.7253003155635667], "CrL2/Crj": [0.7248809584217609, 0.7290328456954358, 0.7307395419175081]}
+nodes: {"If3": {"pairs": 1200, "viol_vs_point_upper": 0, "viol_vs_point_lower": 0, "cell_over_point": [1.0049256725319828, 1.0621475045757194, 1.1090387302955842], "point_rel_width": 1.0712761353620932e-12}, "Ih3": {"pairs": 1200, "viol_vs_point_upper": 0, "viol_vs_point_lower": 0, "cell_over_point": [1.0049256725319828, 1.0874524327437265, 1.1284423606688234], "point_rel_width": 4.217912989841593e-12}, "W3f": {"pairs": 1200, "viol_vs_point_upper": 0, "viol_vs_point_lower": 0, "cell_over_point": [1.0000184959531304, 1.0044307683773053, 1.0131517238092516], "point_rel_width": 2.719839611654607e-13}, "W3h": {"pairs": 1200, "viol_vs_point_upper": 0, "viol_vs_point_lower": 0, "cell_over_point": [1.0002478026557955, 1.0265722940610238, 1.091867714854065], "point_rel_width": 3.3852253548397048e-12}, "If": {"pairs": 1200, "viol_vs_point_upper": 0, "viol_vs_point_lower": 0, "cell_over_point": [1.0058056762482577, 1.1139986945351477, 1.189838609319088], "point_rel_width": 6.654252169594079e-12}, "Ih": {"pairs": 1200, "viol_vs_point_upper": 0, "viol_vs_point_lower": 0, "cell_over_point": [1.0058056762482577, 1.1143658411049884, 1.1695865522007616], "point_rel_width": 7.056520703852594e-12}, "bP1L": {"pairs": 1200, "viol": 0, "cell_over_point": [1.0004507885887814, 1.0164983774245497, 1.2019992480445447]}, "bP7L": {"pairs": 1200, "viol": 0, "cell_over_point": [1.0004451447641323, 1.0140551918631275, 1.140342856158056]}, "bPL_over_bP_at_nodes": {"n1": [0.9987142791774446, 0.9993686950900043, 0.999524447863962], "n7": [0.9994937978547889, 0.9997532978782218, 0.9998154400311186]}, "text_float_way3": {"f_over_point": [0.9999999999997328, 0.9999999999997706, 0.9999999999998705], "h_over_point": [0.999999999999848, 0.999999999999997, 0.9999999999999978], "viol_cell_lt_text_float": 0}, "evaluator_form_over_text": {"f": [0.9999999999999998, 1.0000000000001585, 1.00000000030682], "h": [0.9999999999999998, 1.231391793451996, 1.3413850069099564]}, "nodes": 1200, "time_s": 35.80479574203491}
+DONE (2, A) 510s
+=== exit 0 (07:05:11)
+=== python3 portrun.py 1 A  (07:05:11, avail 11357 MB)
+case (1, A): mu 1e-05, y0h 0.01 mu^-2, tab sup_s1_S_o2.npz, rates {"file": "levelN_s1_34567_-2.0.json", "mu": 1e-05}
+C_(E,0)(y)^2 in [1.452883874713e-04, 1.452886536785e-04], C_(E,0)(y^h)^2 in [2.297315987662e-04, 2.297318724734e-04] (y0 = 1.000000e+10, y1 = 1.000000e+05, y0h = 1.000000e+08); 0s
+cover: 16384 cells, jets + tier2 + terms 62s; If max 0.07194, Ih max 0.07194; branch B (f) on 100.0% of cells; u0 (upper) min/median/max 1.12/1.62/2.07
+face tables: 169 candidate forms x (f, h), 256 slabs x 128 thresholds, 10s; 11 forms selected
+  refine 0: 16384 cells, 3 hot pieces, 5 hot cells, best piece bound exp(5.0308); 0s
+  refine 1: 16419 cells, 3 hot pieces, 5 hot cells, best piece bound exp(5.0049); 2s
+  refine 2: 16454 cells, 3 hot pieces, 44 hot cells, best piece bound exp(4.9837); 3s
+  refine 3: 16746 cells, 3 hot pieces, 171 hot cells, best piece bound exp(4.9637); 5s
+  refine 4: 17889 cells, 3 hot pieces, 1032 hot cells, best piece bound exp(4.9509); 12s
+  refine 5: 24921 cells, 3 hot pieces, 6095 hot cells, best piece bound exp(4.9473); 47s
+  refined face tables: 24921 cover cells, 48s
+Pi face tables (C_1^Pi n = 1 and Gamma at u0): 24921 cover cells, s_u = 64, 125s; status FLOAT
+EntryPi built: 24921 cover cells, 248s
+ported tables: 11 forms, s_u 64 (k_dir) / 64 (k_dir^Lambda in the u1 rule), Sigma^Pi proved on 100.0% (k_dir) / 100.0% (k_dir^Lambda) of 24921 cover cells; 3s
+cover Pi1: {"If3_over_If": [0.3339411965066256, 0.5745343157451568, 0.7202930630510912], "Ih3_over_Ih": [0.5186014353054728, 0.6967977242009293, 0.7498294813415842], "way3wins_f": 1.0, "way3wins_h": 1.0, "theta_f": [4976, 214, 262, 4901, 7226, 7342, 0, 0], "theta_h": [18250, 690, 531, 4669, 778, 3, 0, 0], "If_lo_le_If3": true, "Ih_lo_le_Ih3": true, "If3_le_If": true, "Ih3_le_Ih": true}
+cover Lambda2: {"kdirL_over_kdir": [0.9677803399049782, 0.9763837122516124, 0.9802995910764131], "sup_kdir": 2.982429658729348, "sup_kdirL": 2.886336788868053, "b1L_over_b1": [0.9998893309913861, 0.9999119093591059, 0.9999224090055252], "b7L_over_b7": [0.999814907221706, 0.9998599670134022, 0.9998928626588619], "b1L2_over_b1": [0.9862024511578948, 0.9906676625696503, 0.9933760358849012], "b7L2_over_b7": [0.995150445992249, 0.9985314558010306, 1.001458912484953], "sigmaPi_kdir": 1.0, "sigmaPi_kdirL": 1.0, "b_le": true}
+old variant = entry_pi2.terms_upper on 12 cells (CSf, CSh, C1, C1G, krec, entry), exactly
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "W_old": 14348656617432.355, "W_Pi1": 14348376813768.334, "W_L": 14347551951371.19, "W_L2": 14331580794918.076, "W_Pi1L": 14347272147707.168, "W_Pi1L2": 14331300991254.053}
+query level 1: {"level": 1, "cells": 624, "infinite": 0, "W_old": 10371296052937.62, "W_Pi1": 10371174606918.346, "W_L": 10370496500352.723, "W_L2": 10359106133778.77, "W_Pi1L": 10370375054333.45, "W_Pi1L2": 10358984687759.496}
+query level 2: {"level": 2, "cells": 736, "infinite": 0, "W_old": 9270709502149.783, "W_Pi1": 9270581938668.938, "W_L": 9269994889526.305, "W_L2": 9259802332605.46, "W_Pi1L": 9269867326045.459, "W_Pi1L2": 9259674769124.615}
+query level 3: {"level": 3, "cells": 848, "infinite": 0, "W_old": 8819206288677.291, "W_Pi1": 8819116266265.838, "W_L": 8818526455771.727, "W_L2": 8808831918251.896, "W_Pi1L": 8818436433360.273, "W_Pi1L2": 8808741895840.445}
+query sup: {"CSf": 0.006627879654647295, "CSh": 0.008334305017484132, "CSf3": 0.0054834253224357666, "CSh3": 0.0068951974928711844, "C1": 0.028063825407969555, "C1G": 0.03406113078868897, "C1L": 0.028062389047028694, "C1GL": 0.03405809480980471, "C1L2": 0.02788231232604193, "C1GL2": 0.03399546362585566, "Crj": 0.00012196623128253722, "CrP": 8.846214966617945e-05, "CrL": 8.846214966617945e-05, "CrL2": 8.913204750767694e-05, "krec_old": 0.06021201888518683, "C1G_old": 0.058103979961792625, "entry_old": 0.06842788075205425, "krec_Pi1": 0.06021119691821235, "C1G_Pi1": 0.058103979961792625, "entry_Pi1": 0.06842694662861588, "krec_L": 0.06020673223942411, "C1G_L": 0.0580988009659058, "entry_L": 0.0684218727494573, "krec_L2": 0.06008639528707329, "C1G_L2": 0.05799196008972539, "entry_L2": 0.06828511595607974, "krec_Pi1L": 0.06020591027244963, "C1G_Pi1L": 0.0580988009659058, "entry_Pi1L": 0.06842093862601893, "krec_Pi1L2": 0.060085573320098805, "C1G_Pi1L2": 0.05799196008972539, "entry_Pi1L2": 0.06828418183264136, "CP0_old": 0.008339305600494624, "CP0_Pi1": 0.0068993346113669085, "CSh_g1": 0.008339305600494624, "CSh3_g1": 0.0068993346113669085}
+query W sup: {"old": 8819206288677.291, "Pi1": 8819116266265.838, "L": 8818526455771.727, "L2": 8808831918251.896, "Pi1L": 8818436433360.273, "Pi1L2": 8808741895840.445}
+query ratios: {"CSf3/CSf": [0.6691802389688464, 0.7969052475580167, 0.8486905918477996], "CSh3/CSh": [0.7575603721535286, 0.8326915822730299, 0.8597540693306382], "CP0_Pi1/CP0_old": [0.7575603721535284, 0.8326915822730299, 0.8597540693306382], "C1L/C1": [0.9999474805262903, 0.9999528253357158, 0.9999609765279273], "C1GL/C1G": [0.9999084362473334, 0.9999221144605058, 0.9999429448067546], "C1L2/C1": [0.9932888336051843, 0.9946710514528339, 0.9964149654612265], "C1GL2/C1G": [0.9977930719017202, 0.9989658203720898, 1.0002463922104299], "krec_Pi1/krec_old": [0.9998965260046369, 0.9999808158198642, 0.9999939526083121], "krec_L/krec_old": [0.9999097495089065, 0.9999232189646423, 0.9999436598544972], "krec_Pi1L/krec_old": [0.9998170966657742, 0.9999086000810116, 0.9999363806357364], "entry_Pi1/entry_old": [0.9998965260046369, 0.9999808158198642, 0.9999939526083121], "entry_L/entry_old": [0.9999097495089065, 0.9999232189646423, 0.9999436598544973], "entry_L2/entry_old": [0.9976196209047753, 0.9988245836296523, 1.000104698418031], "entry_Pi1L/entry_old": [0.9998170966657742, 0.9999086000810116, 0.9999363806357363], "entry_Pi1L2/entry_old": [0.9975885399425725, 0.9988129873572482, 1.0000905588494495], "CrP/Crj": [0.7212952317607592, 0.7242694699182275, 0.7256277801271914], "CrL/Crj": [0.7212952317607592, 0.7242694699182275, 0.7256277801271914], "CrL2/Crj": [0.7248982453527878, 0.7293392962862885, 0.7309652561075807]}
+nodes: {"If3": {"pairs": 1200, "viol_vs_point_upper": 0, "viol_vs_point_lower": 0, "cell_over_point": [1.0033424726566347, 1.0632745957032648, 1.109038730310147], "point_rel_width": 1.0772117648027895e-12}, "Ih3": {"pairs": 1200, "viol_vs_point_upper": 0, "viol_vs_point_lower": 0, "cell_over_point": [1.0033424726574325, 1.084524794275986, 1.138496389258954], "point_rel_width": 3.85874423814437e-12}, "W3f": {"pairs": 1200, "viol_vs_point_upper": 0, "viol_vs_point_lower": 0, "cell_over_point": [1.0000203486142474, 1.004886627570384, 1.0290938163098526], "point_rel_width": 2.7942105288957047e-13}, "W3h": {"pairs": 1200, "viol_vs_point_upper": 0, "viol_vs_point_lower": 0, "cell_over_point": [1.0004230600043449, 1.0229408949066598, 1.1041136623192165], "point_rel_width": 3.0338176771463293e-12}, "If": {"pairs": 1200, "viol_vs_point_upper": 0, "viol_vs_point_lower": 0, "cell_over_point": [1.0067686837939098, 1.1083006132639817, 1.2006760006402162], "point_rel_width": 7.202825203310681e-12}, "Ih": {"pairs": 1200, "viol_vs_point_upper": 0, "viol_vs_point_lower": 0, "cell_over_point": [1.0067686837939098, 1.110277932263966, 1.1647237244023694], "point_rel_width": 7.278659758792159e-12}, "bP1L": {"pairs": 1200, "viol": 0, "cell_over_point": [1.0006378599166692, 1.0158025756005982, 1.2438524005328722]}, "bP7L": {"pairs": 1200, "viol": 0, "cell_over_point": [1.0006219457700687, 1.0139151116339709, 1.172326438923128]}, "bPL_over_bP_at_nodes": {"n1": [0.9986962398532415, 0.9993586788788156, 0.9995191653660074], "n7": [0.9994892092826456, 0.9997500712211134, 0.9998141707143309]}, "text_float_way3": {"f_over_point": [0.9999999999997251, 0.9999999999997686, 0.9999999999998701], "h_over_point": [0.9999999999998266, 0.9999999999999968, 0.9999999999999974], "viol_cell_lt_text_float": 0}, "evaluator_form_over_text": {"f": [0.9999999999999998, 1.0000000000041194, 1.0000000051952804], "h": [0.9999999999999998, 1.166603582878585, 1.2476201363147676]}, "nodes": 1200, "time_s": 37.98816418647766}
+DONE (1, A) 296s
+=== exit 0 (07:10:08)
+=== python3 pi2kap.py 2 S 1500  (07:10:08, avail 11007 MB)
+{
+ "selftest_pi2": {
+  "evaluator_pairs": "c0, c1 = levelM_dz 1907 (r = 3) and 2096 (r = 2) with LG = 0, to 4.4e-16",
+  "neg_2r_for_2r2": "first pair with 2 r: rejected at 19555 of 20000",
+  "enclosure": "c0 at random D in [Dlo, Dup] inside its enclosure: 0 misses of 160000 (r = 1..4, both pairs)",
+  "neg_lower_end_as_upper": "the enclosure formed with Dlo for Dup misses 159996 of 160000",
+  "crossing": "c0 of pair 1 < c0 of pair 2 exactly when u > r |D d_gam| (pair 2 has the smaller c1 always)"
+ },
+ "selftest_kap0": {
+  "bound": "kappa_0 <= A |T| + B |DT|, A = (sqrt5 + 1/2) g0^2 = 16.9103611304677, B = 3 + 4.5 sqrt5 = 13.0623058987491: 0 violations in 20000 random fields obeying the three inequalities",
+  "evaluator": "levelM_dz 412 = the definition at the same fields to 0.0e+00",
+  "neg_without_4": "B without the 4 of frak-d <= 4 max|omega|: below the definition at 20000 of 20000 fields at the bound"
+ }
+}
+{
+ "case": [
+  2,
+  "S"
+ ],
+ "cells": 25452,
+ "table": "sup_s2_S_o1.npz",
+ "kap0_cells": {
+  "min": 16.85763302323213,
+  "median": 16.900366612349895,
+  "max": 24.860068561463002
+ },
+ "Ddg_cells": {
+  "up_max": 0.8437971411188268,
+  "up_median": 0.08541554405198734,
+  "lo_min": 0.0,
+  "rel_width_median": 0.006883479390206152
+ },
+ "pairs": {
+  "r2_pair1": {
+   "c0_up_at_u_min": 569.6048922882442,
+   "c0_up_max_over_cells_and_U": 100000.0000569595,
+   "c0_rel_width_median": 6.876333786405892e-06
+  },
+  "r2_pair2": {
+   "c0_up_at_u_min": 3.385188564475307,
+   "c0_up_max_over_cells_and_U": 100003.37518856449,
+   "c0_rel_width_median": 0.00028652990026258084
+  },
+  "r3_pair1": {
+   "c0_up_at_u_min": 1281.5985076485497,
+   "c0_up_max_over_cells_and_U": 100000.00012815886,
+   "c0_rel_width_median": 1.546739304900205e-05
+  },
+  "r3_pair2": {
+   "c0_up_at_u_min": 5.07278284671296,
+   "c0_up_max_over_cells_and_U": 100005.06278284673,
+   "c0_rel_width_median": 0.00042180040378797745
+  }
+ },
+ "pair1_below_pair2_proved_frac": {
+  "r2": 0.7718365356417821,
+  "r3": 0.7497958558742472
+ },
+ "pair2_below_pair1_proved_frac": {
+  "r2": 0.22464116809324525,
+  "r3": 0.24631811487481592
+ },
+ "kap0_nodes": {
+  "pairs": 26575,
+  "viol": 0,
+  "cell_over_float": [
+   1.000224987688305,
+   1.0696583261135666,
+   1.4564055799657556
+  ],
+  "neg_lower_ends_viol": 22252,
+  "float_bound_form_ge_float": true,
+  "float_bound_over_def": [
+   1.000221156621488,
+   1.2560694826058856
+  ]
+ },
+ "Ddg_nodes_evaluator": {
+  "pairs": 26575,
+  "cell_up_lt_evaluator_D": 2640,
+  "cell_up_over_evaluator_D": [
+   0.9222126742810828,
+   1.0821852657096562,
+   1.5503115868274677
+  ]
+ },
+ "Ddg_nodes_thin": {
+  "nodes": 1500,
+  "pairs": 1500,
+  "viol_cell_lt_point_upper": 0,
+  "cell_over_point": [
+   1.0000000416995247,
+   1.1006768771657056,
+   1.7000524616555726
+  ],
+  "point_rel_width": 4.381443390667645e-12,
+  "evaluator_D_over_point": [
+   1.0000009455361085,
+   1.0031542543203082,
+   1.1316661944628443
+  ]
+ },
+ "c0_nodes": {
+  "viol": 0,
+  "evaluator_c0_over_text_c0": [
+   1.0,
+   1.0000096939563556,
+   1.2806576593924988
+  ]
+ },
+ "time_s": 33.67699837684631
+}
+=== exit 0 (07:10:42)
+=== python3 pi2kap.py 1 S 1500  (07:10:42, avail 10600 MB)
+{
+ "selftest_pi2": {
+  "evaluator_pairs": "c0, c1 = levelM_dz 1907 (r = 3) and 2096 (r = 2) with LG = 0, to 4.4e-16",
+  "neg_2r_for_2r2": "first pair with 2 r: rejected at 19555 of 20000",
+  "enclosure": "c0 at random D in [Dlo, Dup] inside its enclosure: 0 misses of 160000 (r = 1..4, both pairs)",
+  "neg_lower_end_as_upper": "the enclosure formed with Dlo for Dup misses 159996 of 160000",
+  "crossing": "c0 of pair 1 < c0 of pair 2 exactly when u > r |D d_gam| (pair 2 has the smaller c1 always)"
+ },
+ "selftest_kap0": {
+  "bound": "kappa_0 <= A |T| + B |DT|, A = (sqrt5 + 1/2) g0^2 = 16.9103611304677, B = 3 + 4.5 sqrt5 = 13.0623058987491: 0 violations in 20000 random fields obeying the three inequalities",
+  "evaluator": "levelM_dz 412 = the definition at the same fields to 0.0e+00",
+  "neg_without_4": "B without the 4 of frak-d <= 4 max|omega|: below the definition at 20000 of 20000 fields at the bound"
+ }
+}
+{
+ "case": [
+  1,
+  "S"
+ ],
+ "cells": 25025,
+ "table": "sup_s1_S_o1.npz",
+ "kap0_cells": {
+  "min": 16.861383829350512,
+  "median": 16.89317952975054,
+  "max": 32.93015356600249
+ },
+ "Ddg_cells": {
+  "up_max": 1.4252419669798753,
+  "up_median": 0.08311070768994894,
+  "lo_min": 0.0,
+  "rel_width_median": 0.006868728093666418
+ },
+ "pairs": {
+  "r2_pair1": {
+   "c0_up_at_u_min": 1625.0617315525312,
+   "c0_up_max_over_cells_and_U": 100000.00016250518,
+   "c0_rel_width_median": 6.144592633635202e-06
+  },
+  "r2_pair2": {
+   "c0_up_at_u_min": 5.710967867919501,
+   "c0_up_max_over_cells_and_U": 100005.70096786793,
+   "c0_rel_width_median": 0.00010906770169886982
+  },
+  "r3_pair1": {
+   "c0_up_at_u_min": 3656.3763959931957,
+   "c0_up_max_over_cells_and_U": 100000.00036563666,
+   "c0_rel_width_median": 1.3367448462500352e-05
+  },
+  "r3_pair2": {
+   "c0_up_at_u_min": 8.561451801879251,
+   "c0_up_max_over_cells_and_U": 100008.55145180189,
+   "c0_rel_width_median": 0.00015755396519931918
+  }
+ },
+ "pair1_below_pair2_proved_frac": {
+  "r2": 0.7661554939905455,
+  "r3": 0.742026221201479
+ },
+ "pair2_below_pair1_proved_frac": {
+  "r2": 0.22911027117212684,
+  "r3": 0.252898853723596
+ },
+ "kap0_nodes": {
+  "pairs": 26187,
+  "viol": 0,
+  "cell_over_float": [
+   1.0003253231627454,
+   1.0888917511499472,
+   1.4638791483949292
+  ],
+  "neg_lower_ends_viol": 20795,
+  "float_bound_form_ge_float": true,
+  "float_bound_over_def": [
+   1.0001754218986576,
+   1.295536697883473
+  ]
+ },
+ "Ddg_nodes_evaluator": {
+  "pairs": 26187,
+  "cell_up_lt_evaluator_D": 1096,
+  "cell_up_over_evaluator_D": [
+   0.9263082700552656,
+   1.1040218546992797,
+   1.5443994803546393
+  ]
+ },
+ "Ddg_nodes_thin": {
+  "nodes": 1500,
+  "pairs": 1500,
+  "viol_cell_lt_point_upper": 0,
+  "cell_over_point": [
+   1.0028227559518135,
+   1.122265452079175,
+   1.6171477708247275
+  ],
+  "point_rel_width": 7.90714913301029e-12,
+  "evaluator_D_over_point": [
+   1.0000007167977027,
+   1.003550981556871,
+   1.1984238530733
+  ]
+ },
+ "c0_nodes": {
+  "viol": 0,
+  "evaluator_c0_over_text_c0": [
+   1.0,
+   1.000015423583474,
+   1.4362024612473212
+  ]
+ },
+ "time_s": 31.56061315536499
+}
+=== exit 0 (07:11:14)
+=== python3 pi2kap.py 2 A 1500  (07:11:14, avail 10724 MB)
+{
+ "selftest_pi2": {
+  "evaluator_pairs": "c0, c1 = levelM_dz 1907 (r = 3) and 2096 (r = 2) with LG = 0, to 4.4e-16",
+  "neg_2r_for_2r2": "first pair with 2 r: rejected at 19555 of 20000",
+  "enclosure": "c0 at random D in [Dlo, Dup] inside its enclosure: 0 misses of 160000 (r = 1..4, both pairs)",
+  "neg_lower_end_as_upper": "the enclosure formed with Dlo for Dup misses 159996 of 160000",
+  "crossing": "c0 of pair 1 < c0 of pair 2 exactly when u > r |D d_gam| (pair 2 has the smaller c1 always)"
+ },
+ "selftest_kap0": {
+  "bound": "kappa_0 <= A |T| + B |DT|, A = (sqrt5 + 1/2) g0^2 = 16.9103611304677, B = 3 + 4.5 sqrt5 = 13.0623058987491: 0 violations in 20000 random fields obeying the three inequalities",
+  "evaluator": "levelM_dz 412 = the definition at the same fields to 0.0e+00",
+  "neg_without_4": "B without the 4 of frak-d <= 4 max|omega|: below the definition at 20000 of 20000 fields at the bound"
+ }
+}
+{
+ "case": [
+  2,
+  "A"
+ ],
+ "cells": 18220,
+ "table": "sup_s2_A_o1.npz",
+ "kap0_cells": {
+  "min": 16.78384863234066,
+  "median": 16.860342114859108,
+  "max": 18.582395204464845
+ },
+ "Ddg_cells": {
+  "up_max": 0.3365440474133557,
+  "up_median": 0.07603787118447791,
+  "lo_min": 0.07461314077063771,
+  "rel_width_median": 0.013892244140093902
+ },
+ "pairs": {
+  "r2_pair1": {
+   "c0_up_at_u_min": 90.61951667949042,
+   "c0_up_max_over_cells_and_U": 100000.00000906097,
+   "c0_rel_width_median": 2.221927348365911e-06
+  },
+  "r2_pair2": {
+   "c0_up_at_u_min": 1.3561761896534228,
+   "c0_up_max_over_cells_and_U": 100001.34617618966,
+   "c0_rel_width_median": 0.00015757539967941025
+  },
+  "r3_pair1": {
+   "c0_up_at_u_min": 203.88141252885345,
+   "c0_up_max_over_cells_and_U": 100000.00002038716,
+   "c0_rel_width_median": 4.999210973960274e-06
+  },
+  "r3_pair2": {
+   "c0_up_at_u_min": 2.029264284480134,
+   "c0_up_max_over_cells_and_U": 100002.01926428449,
+   "c0_rel_width_median": 0.0002327645519030834
+  }
+ },
+ "pair1_below_pair2_proved_frac": {
+  "r2": 0.8070077064967691,
+  "r3": 0.7847974922765286
+ },
+ "pair2_below_pair1_proved_frac": {
+  "r2": 0.19070637228829768,
+  "r3": 0.21275872214740796
+ },
+ "kap0_nodes": {
+  "pairs": 13320,
+  "viol": 0,
+  "cell_over_float": [
+   1.0002249826855572,
+   1.008540174029886,
+   1.1060502096205207
+  ],
+  "neg_lower_ends_viol": 11505,
+  "float_bound_form_ge_float": true,
+  "float_bound_over_def": [
+   1.000221156621488,
+   1.2560694826058856
+  ]
+ },
+ "Ddg_nodes_evaluator": {
+  "pairs": 13320,
+  "cell_up_lt_evaluator_D": 5,
+  "cell_up_over_evaluator_D": [
+   0.9984845195653996,
+   1.0469046653991008,
+   1.165336588883228
+  ]
+ },
+ "Ddg_nodes_thin": {
+  "nodes": 1500,
+  "pairs": 1500,
+  "viol_cell_lt_point_upper": 0,
+  "cell_over_point": [
+   1.0016286377859427,
+   1.048181115709702,
+   1.1665853493356833
+  ],
+  "point_rel_width": 4.2118462252152426e-12,
+  "evaluator_D_over_point": [
+   1.0000009455361085,
+   1.0000978856304035,
+   1.005067910574633
+  ]
+ },
+ "c0_nodes": {
+  "viol": 0,
+  "evaluator_c0_over_text_c0": [
+   1.0,
+   1.0000003850170696,
+   1.0101609538884941
+  ]
+ },
+ "time_s": 31.070348978042603
+}
+=== exit 0 (07:11:46)
+=== python3 pi2kap.py 1 A 1500  (07:11:46, avail 11009 MB)
+{
+ "selftest_pi2": {
+  "evaluator_pairs": "c0, c1 = levelM_dz 1907 (r = 3) and 2096 (r = 2) with LG = 0, to 4.4e-16",
+  "neg_2r_for_2r2": "first pair with 2 r: rejected at 19555 of 20000",
+  "enclosure": "c0 at random D in [Dlo, Dup] inside its enclosure: 0 misses of 160000 (r = 1..4, both pairs)",
+  "neg_lower_end_as_upper": "the enclosure formed with Dlo for Dup misses 159996 of 160000",
+  "crossing": "c0 of pair 1 < c0 of pair 2 exactly when u > r |D d_gam| (pair 2 has the smaller c1 always)"
+ },
+ "selftest_kap0": {
+  "bound": "kappa_0 <= A |T| + B |DT|, A = (sqrt5 + 1/2) g0^2 = 16.9103611304677, B = 3 + 4.5 sqrt5 = 13.0623058987491: 0 violations in 20000 random fields obeying the three inequalities",
+  "evaluator": "levelM_dz 412 = the definition at the same fields to 0.0e+00",
+  "neg_without_4": "B without the 4 of frak-d <= 4 max|omega|: below the definition at 20000 of 20000 fields at the bound"
+ }
+}
+{
+ "case": [
+  1,
+  "A"
+ ],
+ "cells": 19833,
+ "table": "sup_s1_A_o1.npz",
+ "kap0_cells": {
+  "min": 16.786515296132418,
+  "median": 16.865419141859856,
+  "max": 20.95549524087091
+ },
+ "Ddg_cells": {
+  "up_max": 0.43445205243519847,
+  "up_median": 0.07536687970135052,
+  "lo_min": 0.07422661235354729,
+  "rel_width_median": 0.006954126759594635
+ },
+ "pairs": {
+  "r2_pair1": {
+   "c0_up_at_u_min": 151.00886869212513,
+   "c0_up_max_over_cells_and_U": 100000.0000150999,
+   "c0_rel_width_median": 1.6564903488483906e-06
+  },
+  "r2_pair2": {
+   "c0_up_at_u_min": 1.7478082097407939,
+   "c0_up_max_over_cells_and_U": 100001.73780820976,
+   "c0_rel_width_median": 0.00013264358057762056
+  },
+  "r3_pair1": {
+   "c0_up_at_u_min": 339.7574545572817,
+   "c0_up_max_over_cells_and_U": 100000.00003397476,
+   "c0_rel_width_median": 3.726025255241519e-06
+  },
+  "r3_pair2": {
+   "c0_up_at_u_min": 2.6167123146111906,
+   "c0_up_max_over_cells_and_U": 100002.60671231462,
+   "c0_rel_width_median": 0.0001935141328484699
+  }
+ },
+ "pair1_below_pair2_proved_frac": {
+  "r2": 0.8090945997013205,
+  "r3": 0.7871557401207298
+ },
+ "pair2_below_pair1_proved_frac": {
+  "r2": 0.1885059837270071,
+  "r3": 0.2104230115276996
+ },
+ "kap0_nodes": {
+  "pairs": 13320,
+  "viol": 0,
+  "cell_over_float": [
+   1.0003220393080878,
+   1.0123787048179385,
+   1.1501302329640082
+  ],
+  "neg_lower_ends_viol": 11021,
+  "float_bound_form_ge_float": true,
+  "float_bound_over_def": [
+   1.0001754218986576,
+   1.295536697883473
+  ]
+ },
+ "Ddg_nodes_evaluator": {
+  "pairs": 13320,
+  "cell_up_lt_evaluator_D": 8,
+  "cell_up_over_evaluator_D": [
+   0.9933581176631588,
+   1.0502601277967272,
+   1.2175570716706923
+  ]
+ },
+ "Ddg_nodes_thin": {
+  "nodes": 1500,
+  "pairs": 1500,
+  "viol_cell_lt_point_upper": 0,
+  "cell_over_point": [
+   1.0016262697578093,
+   1.0525737879046924,
+   1.2185605566524362
+  ],
+  "point_rel_width": 4.955842142250655e-12,
+  "evaluator_D_over_point": [
+   1.0000007546035548,
+   1.000271120355992,
+   1.0086784085694673
+  ]
+ },
+ "c0_nodes": {
+  "viol": 0,
+  "evaluator_c0_over_text_c0": [
+   1.0,
+   1.0000008225682238,
+   1.017431487726082
+  ]
+ },
+ "time_s": 30.99979257583618
+}
+=== exit 0 (07:12:17)
+=== queue done

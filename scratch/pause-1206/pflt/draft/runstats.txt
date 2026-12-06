@@ -1,0 +1,1 @@
+In all: 64 evaluator runs, every one rc 0 (run/runs.done), with peak RSS at most 2,098 MB and wall times up to 43.9 minutes (9.4 hours in all). The longest runs came late, when the production rule and the reference solve held most of the four cores and a nice-19 job got about a fifth of one. There were also 8 K₃ scan jobs, all rc 0 (k3scan/jobs.done).

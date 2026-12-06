@@ -1,0 +1,35 @@
+PHI-F: make the 𝒢^Φ code fast and tight enough for the full runs.
+
+CONTEXT. The 𝒢^Φ code (notes/reports/PHI-C.md; review notes/reviews/R-PHI-C.md, adopted with the reader's fixed copy
+S/rphic/code_fix/phic.py, md5 22124672..., engine S/rphic/code_fix/eng/) proves upper bounds for 𝒢^Φ_J and
+𝒢^Φ_(j′) of lem:tl5-hfphi-residual (chapters/87-ten-l5.md lines 10509-10596) on cells of an element's chart. Two
+uses (proofs/P-APPC2.md lines 1205-1256): 𝒢^ϱ_ij at μ = 1, k ≤ 3 (about 76-85 CPU-hours over every element: ready)
+and the inputs to 𝒞_f at the case μ, k ≤ 4 (about 1,440 CPU-hours: not feasible). The background is still the
+provisional appC_R528 table (another agent, PHI-G, is building production's ĝ; work on the provisional one, and keep
+everything you change background-agnostic).
+
+TASKS, in order; copy S/rphic/code_fix/ to S/phif/code/ and work there.
+1. The ρ⁻¹ remedy. PHIC_IRHO=rinv4 forms ρ⁻¹ as √72 (R⁻¹)⁴ (R-PHI-C §5, item 1 of its fixed-copy notes). The review
+   measured it at A(1,0) and A(0,0) only and asked for a check at u* (seed 1 S1(2,1) and seed 2 S2(1,0), both μ) and
+   on chart B (seed 2 S2(0,1)) before PHI-C's rule "t half-width ≤ 2⁻⁵" is relaxed. Do that check (enclosure against
+   the thin cell and against gres5 floats, as the review's tables do). Make the per-cell minimum of the two ρ⁻¹ forms
+   the default if it is never worse (both are rigorous bounds), and measure what t half-width 2⁻⁴ costs in
+   tightness against 2⁻⁵ at those cells and at a sample of ordinary cells in every element of both seeds.
+2. Wider cells in σ and x (PHI-C F4: ≤ 2⁻⁴). Test 2⁻³ in σ and in x, separately and together, at the same cells.
+   Give the tightness loss per cell and the cell-count saving per element.
+3. A faster path at the case μ (PHI-C §6 item 3). Stage 1 spends about 280 of 440 s per cell building every k = 4
+   word. Words whose weight in 𝒴 is small may be bounded instead of built, but only by a rigorous cheap bound (an
+   order-0 Ball evaluation, or a product bound on the letters' norms, or whatever you can prove), since they still
+   enter 𝒴 with nonzero weight. Write the bound down as a short lemma with proof in your report (the reader will
+   check it line by line against chapter 87's definitions), implement it with a switch, show on the validation cells
+   and the selftest that the result still contains the full computation's enclosure (it must be ≥ it, cell by cell)
+   and by how much it loosens, and measure the CPU-s per cell. Target: the 𝒞_f inputs at or below about 520
+   CPU-hours over both seeds' 30,528 cells, with the loosening stated. Also look at stage 2's prep (about 50 s at
+   k = 4).
+4. Re-estimate both full-run costs with whatever of 1-3 holds (cell counts per element from element_grid with the new
+   widths), and say which settings you recommend for each run and why.
+5. The selftest must still pass with every default you change, and both negative controls must still be rejected.
+   Keep every change behind a switch whose old setting reproduces the adopted copy exactly; list the diff against
+   S/rphic/code_fix/phic.py in the report.
+
+Directory: S/phif/. Report name: PHI-F.

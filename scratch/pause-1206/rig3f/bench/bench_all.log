@@ -1,0 +1,21 @@
+done rig3f s1 A: RESULT bnbfull_s1_A_K3_dk: sup |R^| over D^kappa in [4.084310, 4.122188] (gap 0.00927), 2512 cells computed, 22s, complete
+done rig3c s1 A: RESULT bnbfull_s1_A_K3_dk: sup |R^| over D^kappa in [4.084310, 4.122188] (gap 0.00927), 2512 cells computed, 82s, complete
+done rig3f s2 A: RESULT bnbfull_s2_A_K3_dk: sup |R^| over D^kappa in [3.933072, 3.972146] (gap 0.00993), 3396 cells computed, 24s, complete
+done rig3c s2 A: RESULT bnbfull_s2_A_K3_dk: sup |R^| over D^kappa in [3.933072, 3.972146] (gap 0.00993), 3396 cells computed, 107s, complete
+done rig3f s1 S: RESULT bnbfull_s1_S_K3_dk: sup |R^| over D^kappa in [17.040734, 17.189231] (gap 0.00871), 6084 cells computed, 45s, complete
+done rig3c s1 S: RESULT bnbfull_s1_S_K3_dk: sup |R^| over D^kappa in [17.040734, 17.189231] (gap 0.00871), 6084 cells computed, 189s, complete
+done rig3f s2 S: RESULT bnbfull_s2_S_K3_dk: sup |R^| over D^kappa in [20.538237, 20.675452] (gap 0.00668), 4406 cells computed, 38s, complete
+done rig3c s2 S: RESULT bnbfull_s2_S_K3_dk: sup |R^| over D^kappa in [20.538237, 20.675452] (gap 0.00668), 4406 cells computed, 189s, complete
+prof K=2: rig3f K=2 block 8x16x16 (2048 cells): CPU jets 1.93s rnorm 3.02s = 2.42 ms/cell (wall 13.71 ms/cell); sup in [3.910075, 4.020998]; rel width med 0.0352
+prof K=3: rig3f K=3 block 8x16x16 (2048 cells): CPU jets 1.90s rnorm 6.17s = 3.94 ms/cell (wall 20.25 ms/cell); sup in [3.915464, 3.991417]; rel width med 0.0332
+prof K=4: rig3f K=4 block 8x16x16 (2048 cells): CPU jets 2.03s rnorm 11.71s = 6.71 ms/cell (wall 36.95 ms/cell); sup in [3.915838, 3.990894]; rel width med 0.0331
+bnb_demo: level 0: 2048 cells, sup |R^| in [3.91546, 3.99142] (rel gap 0.0194), 0 cells above lower*(1+0.02); CPU 7.8s, wall 42s
+RESULT new N=2 cells=256 jets cold 4.444 warm 3.680 ms/cell; jet product 0.022 ms/cell; median rad of W-jet coefficients 2.142e-09
+RESULT new N=3 cells=256 jets cold 6.946 warm 5.297 ms/cell; jet product 0.061 ms/cell; median rad of W-jet coefficients 3.485e-09
+RESULT new N=4 cells=256 jets cold 10.658 warm 10.320 ms/cell; jet product 0.235 ms/cell; median rad of W-jet coefficients 5.320e-09
+RESULT new N=5 cells=256 jets cold 17.076 warm 14.802 ms/cell; jet product 0.486 ms/cell; median rad of W-jet coefficients 7.986e-09
+RESULT new N=4 cells=64 jets cold 17.863 warm 16.346 ms/cell; jet product 0.210 ms/cell; median rad of W-jet coefficients 6.322e-09
+RESULT old N=4 cells=64 jets cold 114.981 warm 123.291 ms/cell; jet product 0.319 ms/cell; median rad of W-jet coefficients 6.322e-09
+RESULT new N=5 cells=64 jets cold 25.705 warm 28.636 ms/cell; jet product 0.724 ms/cell; median rad of W-jet coefficients 8.974e-09
+RESULT old N=5 cells=64 jets cold 384.866 warm 384.095 ms/cell; jet product 0.387 ms/cell; median rad of W-jet coefficients 8.974e-09
+ALLDONE
