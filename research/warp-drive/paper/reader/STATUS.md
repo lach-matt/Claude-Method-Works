@@ -2,7 +2,7 @@
 
 **Final build (2026-11-20).** Every chapter CONFIRMED. PAPER.md assembled (4,579 labels, 0 problems; paper lint 0 hits; md5 ed137936047ddf5c5bd45a2fe9fe4fa3); PDF 1,948 A4 pages, no element over the measure, committed as research/warp-drive/paper/pdf/FIVE-DIMENSIONAL-VAIDYA-READERS-EDITION.pdf.
 
-## Work in progress (2026-12-06, 03:20 UTC)
+## Work in progress (2026-12-06, 04:05 UTC)
 
 **Merged since the resumption** (chapter 87: 12,022 lines, 5,511 labels, 661 crosswalk rows; lint 0 hits;
 assemble --check 0 problems; the in-memory check [] 0):
@@ -43,8 +43,8 @@ four cases (RIG-COND), and the fast engine (RIG-FAST, audited by RIG-AUD2; its f
 and notes/reviews/.
 
 **Running.**
-- COMB27: the targets of both levels with rounds 26 and 27 and the proved inputs of DZ-FIX and DZ-FIX2 together, the
-  evaluation for the one re-pin of Appendix C.
+- A-APPC4, the one re-pin of Appendix C (proofs/P-APPC2.md): its targets from thm:tl5-hfaleph4 at COMB27's figures,
+  and the counts of (1, D_A) by segment.
 - The reference rerun s1C_r (layout B, M = 184): 11 of 30 columns done, about 5 h per column.
 - Production of (1, D_A). Segment 0 is done (480 cells in 33.8 h; element file 1.12 GB): the hand-off check and the
   element file's checksum pass, and the hand-off agrees with the quad-double reference to 7 × 10⁻⁴² (its accuracy). The
@@ -64,7 +64,12 @@ and notes/reviews/.
   03:17 UTC. A watcher checks and pushes each of segments 1 to 5 as it ends and starts the next; it stops at a failing
   check, since the remedy is a decision.
 
-**Done since 13:35.** The column-16 measurement and the decision on the counts (above). DZ-FIX2
+**Done since 13:35.** COMB27 (notes/reports/COMB27.md): rounds 26 and 27 with the proved inputs of DZ-FIX2 together, at
+level four in all four cases. Every pin of Appendix C holds, with room; the new pairs ϱ/10 / f/10, rounded down, are
+−20.47 / −20.62 for (1, D_A), −24.70 / −24.70 for (2, D*), −27.53 / −27.70 for (1, D*) and −19.41 / −19.53 for (2, D_A),
+looser than the pins by 0.19 to 0.73 decades. The two pieces of work add (interaction at most 0.024 decade). After them
+D_A is bound by the closing, with 𝔰_* within 0.011 decade, and D* by 𝔰_* through the recovery entry; at level six 𝔰_*
+binds through 𝔐^(2) in all four cases. The column-16 measurement and the decision on the counts (above). DZ-FIX2
 (notes/reports/DZ-FIX2.md): the text takes DZ1 and ZT at each point of D^κ, so values per point are allowed; the
 evaluation's set is larger than D^κ. With the proved enclosures taken per point every D* pin holds with more room: (1,
 D*) ϱ/10 −27.56 against −27.87 pinned, (2, D*) −24.67 against −24.88 (a maximum over grid points of proved point values,
@@ -87,10 +92,10 @@ wrong in all four, and (1, D*) is the tight case, at ×1.33 below its threshold.
 seed. By the author's decision of 2026-12-05 (notes/DECISIONS.md) the cores go, after segment 0, to production segments
 1 to 5 and then to the cover, s1C_r keeping its share.
 
-**Next, in order.** COMB27, then one re-pin of Appendix C, with the counts of segments 1 to 5 (the present pins hold
-meanwhile); production segments 1 to 5, then the K₃ cover; stages S3 (W with the letters), S4 (closing, ϱ and 𝒞_f) and
-S5 (on ĝ's elements); the post-processing of s1C_r and the v-strip against the target; the D* pilots; the merge of
-Appendix C; then the rebuild of PAPER.md and the PDF.
+**Next, in order.** The re-pin of Appendix C and its reader (the present pins hold meanwhile); production segments 1 to
+5, then the K₃ cover; stages S3 (W with the letters), S4 (closing, ϱ and 𝒞_f) and S5 (on ĝ's elements); the
+post-processing of s1C_r and the v-strip against the target; the D* pilots; the merge of Appendix C; then the rebuild of
+PAPER.md and the PDF.
 
 ## Earlier record (superseded by the section above)
 
