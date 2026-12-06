@@ -1,5 +1,9 @@
 # SLAB-G: the τ-slab machinery of work package G, built on stub letters
 
+> **Fixed copy, by the reader R-SLAB-G** (from notes/reports/SLAB-G.md, md5 f65b9294). Every change is marked
+> [R-SLAB-G] and is listed with its reason in the review, S/reader/reviews/R-SLAB-G.md; nothing else differs. The code
+> fixes are in S/rslabg/code_fix/, the reader's runs in S/rslabg/.
+
 Builder SLAB-G, 2026-12-06, for the reader's edition of "Five-Dimensional Vaidya Black Holes as High-Frequency Limits of
 Vacuum Spacetimes". Scope: work package G of SCOPE-R (`S/reader/reports/SCOPE-R.md`, md5 3b66c0ee), that is, the face
 integrals S_F, S_M, 𝔯, ε and ε_M on τ-slabs, with the options fixed per slab and interval arithmetic per cell. It is
@@ -22,13 +26,16 @@ cd280b4c, 69c73bb4 for (1, D_A), (2, D_A), (1, D*), (2, D*)); rig5w's `phi.py` a
    - 𝔲_M is not an option: the text asks it to be continuous, which a per-slab value is not. It is reached as a limit
      (§6, item 5).
 2. **Machinery (§2).** The τ-slab incidence of cells is exact (Fractions). Per-slab maxima are refined by branch and
-   bound, and every operation is rounded outward. The weight e^(φ/2) is factored out of the brackets and integrated
-   exactly per slab. The options are fixed per slab by the least refined upper bound, with ∘ winning ties. Every letter,
-   coupling and rate enters through one provider interface. The FLOAT stub interpolates the evaluator's arrays. A Ball
-   provider (the RIG-FAST layer) is taken without any change to the machinery.
+   bound, and every operation is rounded outward [R-SLAB-G: but for three sites of `integrals.py` where a value rounded
+   to nearest entered a bound, by about an ulp; fixed in S/rslabg/code_fix/, §2.3]. The weight e^(φ/2) is factored out
+   of the brackets and integrated exactly per slab. The options are fixed per slab by the least refined upper bound,
+   with ∘ winning ties. Every letter, coupling and rate enters through one provider interface. The FLOAT stub
+   interpolates the evaluator's arrays. A Ball provider (the RIG-FAST layer) is taken without any change to the
+   machinery.
 3. **Selftests (§3).** 51 checks pass: closed forms at two u*, and negative controls that the code must and does reject
    (κ′ of the wrong sign, e^(−φ/2), an incidence shifted by a slab, halved line heights, a leaf maximised before the
-   bracket is formed). The two incidence controls are each set beside their correct twin.
+   bracket is formed). The two incidence controls are each set beside their correct twin. [R-SLAB-G: They do not test
+   𝔯_w, 𝔯_M or ε_M, S_M's 𝔠^Mq₂ part, the stub's interpolation and clamp, mode `uv` or equal-mass slabs (§3).]
 4. **Validation (§4), S_F and S_M in all four cases.**
    - The dump reproduces the record exactly (E′ = E).
    - **Every slab sum lies above the text's τ-integral of the stub**, by 0.0017 to 0.050 decades, against a quadrature
@@ -47,6 +54,12 @@ cd280b4c, 69c73bb4 for (1, D_A), (2, D_A), (1, D*), (2, D*)); rig5w's `phi.py` a
      - (iv) The slab slack.
    - **In D* the record's leaves overstate the text's integrals of the same stub**, by up to 0.06 decades on S_F and 0.18
      on S_M.
+   - [R-SLAB-G] **In D_A they understate them, and there the closing binds.** Holding the text's integrals of the same
+     stub in place of the record's leaves, log₁₀(S_F + S_M) rises by 0.040 at (1, D_A) and 0.019 at (2, D_A) (0.048 and
+     0.027 at the slab bounds), and 𝒮₀[s₄] by at most 0.009 at (1, D_A). The closing's need of f falls by 0.040 to 0.057
+     at (1, D_A) and by 0.019 to 0.027 from S_F + S_M at (2, D_A), so the f targets of proofs/P-APPC2.md there are about
+     1/8.8 to 1/9.6 of the need, not one tenth. They still close. This is a finding against the record, to be carried
+     into the proved run. (§4.6)
 5. **Costs and slack (§5).**
    - S_F costs seconds: K = 800 runs in at most 91 s with a slack at or below 0.005 decades.
    - S_M is the cost: K = 200 takes 14 to 20 minutes for a slack at or below 0.015.
@@ -57,9 +70,10 @@ cd280b4c, 69c73bb4 for (1, D_A), (2, D_A), (1, D*), (2, D*)); rig5w's `phi.py` a
 7. **Left (§6).**
    - Providers of the proved letters, couplings and rates. PORT-B's |D̂∂_γ| and ϰ₀ boxes are the first source, and
      mapping their coordinates is the remaining work.
-   - **𝔯, ε and ε_M are built and selftested** (ε's S-norms against closed forms) **but not validated against the
-     evaluator.** The brief put S_F and S_M first, and their validation took the time. The patched evaluator and the
-     scripts for it are ready (§6, item 7).
+   - [R-SLAB-G] **𝔯, ε and ε_M are built**; ε's S-norms are selftested against closed forms, 𝔯_w, 𝔯_M and ε_M are
+     not. R-SLAB-G has since validated 𝔯_w, 𝔯_M, ε and ε_M against the evaluator at (1, D_A) and (1, D*): every leaf
+     reads exactly from the dump, and the only one the text's integral exceeds beyond the slab slack is 𝒮₀[s₄[2R̂ic]] at
+     (1, D_A), by at most 0.009 decades. (§6, item 7).
 
 ## 1. Transcription (chapters/87-ten-l5.md, md5 6a21e38a, level four, index ℵ)
 
@@ -100,7 +114,8 @@ Kinds: 𝔣₀, 𝔣₁, 𝔣₂, ϰ₀ F; C_P^♮, 𝔎^ℵ L; 𝔤_(𝒥,s) C;
 
 No e^(φ/2) in 𝔯_w. ϱ, η₀ C (numbers); C_(P,ϱ)^♮, C_(P,0)^♮, 𝔎_ϱ, 𝔎₀ L.
 
-**ε** (route 𝔰, 7933: ε^f := ε^l; ε^ℵ = ε^Λ = ε^Ω = ε^Π so formed):
+**ε** (route 𝔰, 7933: ε^f := ε^l; ε^ℵ = ε^Λ = ε^Ω = ε^Π so formed [R-SLAB-G: through every index between, each of
+which restates ε so formed: 6443, 6735, 7744, 8144, 8340, 8648, 8970, 9234, 9536, 10921]):
 
     ε^l = 𝒮[s_N[2R̂ic] + 𝔰₁^v (1 − 𝔵^z)⁻¹ 𝔤_ϱ^l k₂^z ϱ]                                                    (7599)
     𝒮[s] = ∫_(−10)^(u*) ‖2Ω̂² s‖_(1,t) dt + ∫_(1/2)^(v*) ‖2√c Ω̂² s‖_(2,t) dt,
@@ -156,15 +171,18 @@ through λ_Λ: the 𝔨's are F, 𝔨_ℓ^Λ F), 𝔩_D^(Ω,∂)(𝔙₂), 𝔩_
   intervals, so each option is assigned on a Borel set. One option per slab enters **both** 𝔜^Λ_(1,t) (S_M) and
   𝔜′_(o_t,t) (the part of 𝔯_M with ϱ): the same o_k in both. The inner r = 2 minimum of 𝔜^Ω_(2,t) is part of the
   factor's definition at each t (no choice), so per slab any option is a valid upper bound at every t of the slab.
-- **Observation (not a defect found):** measurability in t of the brackets themselves is not stated. A face supremum
-  of a continuous function over the compact faces Σ₁(t, v*) is upper semicontinuous in t (the faces vary continuously),
-  hence Borel; the forms (𝔳₀, 𝔴₀) are fixed per face (lem:tl5-hft-face (c)) and the text does not say how they vary
-  with t. On slabs every bracket is replaced by a constant upper bound per slab, which sidesteps the question for the
-  bound, not for the text's own integral.
+- [R-SLAB-G] **Measurability of the brackets in t: a narrow gap in the text.** A face supremum of an upper
+  semicontinuous function over the faces Σ₁(t, v*), which vary continuously with t, is upper semicontinuous in t, hence
+  Borel, and the L² face norms are measurable by Fubini. But the forms 𝔳₀, 𝔴₀ are set per face by the numbers α, β, ρ
+  of lem:tl5-hft-face (5992–5993), which the text leaves free from one t to the next; a wild choice makes
+  t ↦ [𝔳₀⁶R⁻³ …]_t, 𝔵_r(t), 𝔪(t) non-measurable and the text's dt-integrals undefined. On slabs every bracket is replaced
+  by a constant upper bound per slab, which bounds every choice, measurable or not; the text needs one clause (§6,
+  item 6).
 - **𝔲_M is not an option.** The ∘ factor carries 𝔲_M, which def:tl5-hfe-constants (7566) takes to be a positive
   continuous function on D̄, used only through point values and continuity (10253–10260; multilinear on finitely many
   cells is explicitly allowed). The machinery picks 𝔲_M per slab among 49 values (the evaluator picks it per u-row);
-  that is piecewise constant in τ₁, hence not continuous, and is reached as a limit of continuous choices (§6, item 5).
+  that is piecewise constant in τ₁, hence not continuous, and is reached as a limit of continuous choices, or admitted
+  directly by one sentence in the text (§6, item 5) [R-SLAB-G].
 
 ## 2. Machinery and interfaces
 
@@ -212,7 +230,13 @@ formed exactly in Fractions and rounded up once (`iv_sum_up`).
 
 `slabg.IV`: every binary64 operation followed by one `nextafter` step outward (round-to-nearest is within half an ulp).
 Labels PROVED < MIXED < FLOAT; every result carries the weakest label that entered it (R-PORT-B: a value formed through
-a FLOAT stub is FLOAT, however proved its other parts).
+a FLOAT stub is FLOAT, however proved its other parts). [R-SLAB-G: S_F and S_M carry it; `r_M` (𝔯_M, ε_M) and
+`S_norm` (ε) return no label (§6). Three sites of `integrals.py` round to nearest inside a bound: the ∘ bracket's square
+at 276–277 (μ𝔱_(3,0) and the product added unrounded, the sum rounded up once), 𝔜′'s c₁ = 2/𝔲 or 1/𝔲 at 502, and
+√q · ς_t at 504. Each can fall below the exact value of its expression by about an ulp; S/rslabg/code_fix/integrals.py
+rounds every step up (tested by S/rslabg/code_fix/test_round.py on 200,000 random binary64 inputs per site against exact
+rationals: the original falls below in 76 (276) and 977 (504) cases and in none at 502, the fixed code in none; the S_M
+selftest passes on the fixed code with the same figures).]
 
 **The weight is factored out of the brackets and integrated per slab.** Φ is the exact Fraction primitive of the
 piecewise-linear rates (`phi.PLRate`, copied from rig5w). In mode `tau` (the text, φ = Φ_o(τ₁) + Φ_i(τ₂),
@@ -228,7 +252,10 @@ slack is 8·10⁻¹⁵). The S_M weight w_t = e^(φ(t,v*)/2) = e^(Φ_o(t)/2) e^(
 S-norm's e^(−φ) by `wint_neg` (e^(−Φ/2), a_min). The first version kept the whole weight in the bracket at the slab's
 right end; that costs a factor up to e^(a_o |I_k|/2) per slab, which at K = 50 put S_F 0.19 decades above the record.
 Mode `uv` (the evaluator's weight φ = Φ_o(u) + Φ_i(v)) keeps the weight inside the bracket, so the effect of the
-argument is measured separately (§4). The rates must be ≥ 0 (asserted in `wint`; they are).
+argument is measured separately (§4). The rates must be ≥ 0 (asserted in `wint`; they are). [R-SLAB-G: the margins of
+`exp_half_up`, `exp_neg_up`, `wint` and `wint_neg` (4u, 8u) assume libm's exp and expm1 faithful to about an ulp, as
+glibc's are, and, for `wint`, x = a_max h/2 below about 4, since rounding the argument costs about u(1 + x); here x is
+below 0.1 at equal-mass K = 50 and below 1.8 for uniform K = 50 slabs in D*.]
 
 ### 2.4 Providers (`provider.py`): the one interface every letter, coupling and rate passes through
 
@@ -243,7 +270,11 @@ argument is measured separately (§4). The rates must be ≥ 0 (asserted in `win
 
 `integrals.py` and `slabg.py` see nothing else. **A bracket is formed per leaf piece and maximised over the pieces
 afterwards** (`integrals.leafmax`): the sup over a cell times the leaf is the max over the pieces of the sup over the
-cell times the piece, so this is a bound for any covering of the leaf, and with one piece it is the plain enclosure. **A
+cell times the piece, so this is a bound for any covering of the leaf, and with one piece it is the plain enclosure.
+[R-SLAB-G: The pieces must cover the leaf. The stub's default `leaf='nodes'` takes the 15 x nodes, which do not: a
+bracket of several factors formed per node is the interpolant's value at the nodes, not a bound of the interpolated
+bracket between them (`t_leaf`: 0 at the nodes against x(1 − x) = 1/4 between). That is the evaluator's float reading
+of the leaf supremum, and every validation run used it; `'intervals'` is the covering reading.] **A
 Ball provider for the proved letters implements these four methods and the machinery takes it without change**: `cell`
 returns its Ball enclosure (hi = mid + rad rounded up, lo likewise down), `corners` any values it attains (or the mids),
 `scalar` its coupling Balls; per-name labels let a provider be MIXED (proved letters with FLOAT couplings, say), and the
@@ -254,11 +285,12 @@ result label follows.
   inside one grid rectangle times the leaf is the max over the four corners and the x nodes, so the stub's enclosure is
   exact **for the stub** (two outward steps) and a bound of nothing the text defines. Beyond the grid it is clamped.
   Everything it supplies is labelled FLOAT. Its leaf pieces are the 15 x nodes (`leaf='nodes'`), which is the stub's
-  own reading of the leaf supremum and the evaluator's; `'intervals'` gives one piece per x interval (an upper bound of
-  the piecewise-linear interpolant on it) and `'whole'` one piece for the whole leaf. **The first version used
-  `'whole'`**: a bracket of several factors then multiplied maxima attained at different x. On the S_M option brackets
-  at the top slabs of (1, D_A) that put the bound 3 % above the bracket's sampled maximum, and no (u, v) refinement could
-  remove it, so the B&B refined loose cells to depth 6 for nothing. With `'nodes'` the same brackets lie 0.3 % above.
+  own reading of the leaf supremum and the evaluator's, a float reading and not a covering [R-SLAB-G]; `'intervals'`
+  gives one piece per x interval (an upper bound of the piecewise-linear interpolant on it) and `'whole'` one piece for
+  the whole leaf. **The first version used `'whole'`**: a bracket of several factors then multiplied maxima attained at
+  different x. On the S_M option brackets at the top slabs of (1, D_A) that put the bound 3 % above the bracket's
+  sampled maximum, and no (u, v) refinement could remove it, so the B&B refined loose cells to depth 6 for nothing. With
+  `'nodes'` the same brackets lie 0.3 % above.
 - `FuncProvider` — closed-form monotone functions with exact enclosures, labelled PROVED, used by the selftests.
 - `BallProvider` — point functions written in Ball arithmetic (`ball.py`, the RIG-FAST layer copied from rig5w, md5
   379625b6): each cell's box enters as two Balls (mid, radius rounded up) and the result Ball's outward [lower, upper]
@@ -317,8 +349,14 @@ Point functions and scalars by integral (names as in the code; the stub is fed f
   common factor e^(−Φ_o(t)) taken out as above. The height of row j for slab k is the row's height cut to the largest
   extent any face of the slab has in that row (`top_k`: the face's v-range [½, v_top(t)] is concave in t, so its
   maximum over the slab is at an end or at the kink, exactly). The rows may be those of a regular sub-grid (`depth` d:
-  every base cell split d times), which removes the partial-row slack. ‖·‖_(1,t) ≤ e^(−Φ_o(t)/2)(that sum)^(1/2) and
-  𝒮 ≤ Σ_k W⁻_k (·)^(1/2) + Σ_l W′⁻_l (·)^(1/2), W⁻_k = ∫_(I_k) e^(−Φ_o/2) (`wint_neg`), rounded up.
+  every base cell split d times), which removes the partial-row slack. [R-SLAB-G: on the evaluator's grid, whose first
+  node is one ulp above −10, an unsplittable one-ulp column stays at depth 0 and the rows keyed by v0 overlapped, so
+  for d ≥ 1 the sum counted half of each split row twice: a valid but looser bound that grew with d. In
+  S/rslabg/code_fix/ the rows are the partition refined by every cell's range, a cell in every row it covers. Every
+  validation run used d = 0, which was exact. Re-run there: the S-norm selftests pass with unchanged figures, and at (1,
+  D_A), K = 800, the bound falls with d: +0.047 / +0.026 / +0.015 / +0.009 decades above the record at d = 0 / 1 / 2 /
+  3, where the original rose] ‖·‖_(1,t) ≤ e^(−Φ_o(t)/2)(that sum)^(1/2) and 𝒮 ≤ Σ_k W⁻_k (·)^(1/2) + Σ_l W′⁻_l
+  (·)^(1/2), W⁻_k = ∫_(I_k) e^(−Φ_o/2) (`wint_neg`), rounded up.
 
 ## 3. Selftests (`selftest.py`)
 
@@ -352,6 +390,21 @@ Every case is run at u* = −2 and at u* = −11/10.
 | S-norm with e^(−φ) | ∫ ‖1‖_(1,t) dt and ∫ ‖1‖_(2,t) dt at (n, line depth) = (16, 0), (64, 1), (256, 3): an upper bound, with the slack falling at least 3× | Σ₁ slack 0.049 → 0.0086, Σ₂ 0.081 → 0.011 (u* = −2); 0.049 → 0.0086 and 0.090 → 0.012 (u* = −11/10) |
 | S-norm, weight 1 | the same without e^(−φ), which is the evaluator's form, at (16, 0), (64, 1), (1024, 3) | 1.7·10⁻³ → 4.0·10⁻⁴ (Σ₁) and 9.0·10⁻³ → 4.5·10⁻⁴ (Σ₂); the same at u* = −11/10 |
 | **negative control** S-norm | every line height halved | −26 %: rejected |
+
+[R-SLAB-G] **Re-run.** R-SLAB-G re-ran selftest.py whole on copies of these modules: 51 PASS, 0 FAIL, and the 51 PASS
+lines are identical, to the last printed digit, to selftest_leaf.log and selftest_leafonly.log.
+
+[R-SLAB-G] **What the selftests do not cover.** 𝔯_w, 𝔯_M and ε_M have no selftest: `r_w`, `r_M` and the ε_M
+coefficient are never run against a closed form (they are validated against the evaluator in §6, item 7). S_M is
+tested with constant brackets and 𝔠^Mq₂ = 0 (selftest.py:178), so its second part, 𝔜^Ω_(2,t) with its inner r = 2
+minimum, 𝔛₂ and the decomposed 𝔜₂ brackets are never run, and with D = 0 the two forms differ only through 𝔲; the
+comment at selftest.py:191 announces a negative control (a choice by the greatest bound) that is not implemented.
+`GridFloatProvider` appears only in `t_leaf`: its interpolation, its clamp and the extension column are untested, since
+every selftest grid ends at u*; and every one starts at −10 exactly, which is why the overlapping rows of the S-norm at
+line depth ≥ 1 on the evaluator's grid (§2.5) went unseen. Mode `uv`, equal-mass slabs and `wint` with piecewise-linear
+rates (the selftests use constant rates, for which `wint` is exact) are exercised only by the validation. The negative
+control with e^(−φ/2) is set beside the refined 512-slab run, not beside an unrefined twin; its −62 % makes that
+immaterial.
 
 The selftests taught six things, and each is now in the code.
 
@@ -537,8 +590,8 @@ In D_A the evaluator's last u row is −2.0228, so its trapezoid stops 0.0228 sh
 column [−2.0228, −2] (`ext` u_hi = 0.0228 in the case lines), where the stub is the interpolant clamped to its last row.
 The strip is where the weight is largest, so it matters: it is most of the +0.029 in column (ii) of S_M at (1, D_A). A
 proved provider covers it by its own enclosure (§6, item 4(c)). In D* the evaluator's last row is the float −1.1, which
-lies 8.9·10⁻¹⁷ below u* = −11/10: the extension column is two ulps wide, cannot be halved, and is excluded from
-refinement by `Cells.splittable`; it changes nothing measurable.
+lies 8.9·10⁻¹⁷ below u* = −11/10: the extension column is one ulp (2.2·10⁻¹⁶) wide [R-SLAB-G], cannot be halved, and is
+excluded from refinement by `Cells.splittable`; it changes nothing measurable.
 
 ### 4.5 The options
 
@@ -613,6 +666,19 @@ That is allowed: it is the text's factor form and face that give less, not a sla
 that **in D* the record's leaves overstate the text's S_F and S_M of the same stub**, by up to 0.06 decades on S_F and
 0.18 on S_M. There they are conservative, and a run of the text's own integrals can expect up to that much back.
 
+[R-SLAB-G] **In D_A the record's leaves understate the text's integrals, and there the closing binds.** The record's 𝔰_*
+is −0.011 at (1, D_A) and −0.009 at (2, D_A), so ε is set by log(0.1/K_c) − log(S_F + S_M) (levelM_dz.py 2571–2573), and
+f = sp·ε/conv_s and ϱ (by rt1, 2584–2586) both follow it. With the text's integrals of the stub (Ttau, or the bound B)
+in place of the record's, log₁₀(S_F + S_M) rises by +0.040 / +0.048 at (1, D_A) and +0.019 / +0.027 at (2, D_A);
+𝒮₀[s₄[2R̂ic]], the weight-1 norm that proofs/P-APPC2.md forms f with, lies at most 0.009 above the record at (1, D_A) (K =
+800, line depth 3, on the reader's fixed code), and its ϱ part at or below it. So the need of f falls by 0.040 to
+0.057 at (1, D_A) and the printed target f = 10^(−20.62) is about 1/8.8 to 1/9.2 of it; at (2, D_A), from S_F + S_M
+alone, 1/9.4 to 1/9.6 (1/9.2 if 𝒮₀ moves as at (1, D_A)). ϱ_t moves the same way if ε's ϱ part is formed with 𝒮₀ as the
+evaluator forms it; with the text's 𝒮 (e^(−φ)) its need rises by about 0.83 decades instead. The targets still close;
+"one tenth of the bound that its closing needs" is one tenth of the evaluator's need. The proved run should form the D_A
+targets from the text's τ-integrals, or keep the factor 1.10 to 1.14 on f in hand. In D* nothing moves. (R-SLAB-G
+review, §6 and M1.)
+
 #### The side of every leaf at the largest K run
 
 | case | leaf | Ttau − E | K | B − E | B − Ttau | reading |
@@ -679,6 +745,10 @@ the last step that finished; the S_M step at K = 800 is not run (`SMKMAX = 200`)
   as many.
 - **The quadratures T** take 25 to 40 s a case, and the refined ones of §4.6, at two resolutions, about a minute.
   They are not part of the machinery.
+- [R-SLAB-G] **These are the stub's times**, whose cell enclosure is an array lookup. In a proved run each of the
+  0.37 to 0.51 million S_M refinements at K = 200 calls the provider for 26 brackets on every leaf piece, so the
+  provider's cost per cell, not the machinery, will set the time; it should be measured on PORT-B's boxes before K is
+  fixed.
 
 ### 5.2 Slack against K
 
@@ -765,7 +835,9 @@ tried.
 ### 5.4 The slab and cell counts that keep the slack small
 
 The slack has to be read against the differences the validation is about: (iii), +0.07 to +0.09 in D_A and up to +0.73
-in D*, and the margins of the closing inequality, which are not known here.
+in D*, and the margins of the closing inequality, which are not known here [R-SLAB-G: in D_A the closing binds and the
+targets carry a factor of 8.8 to 9.6 (§4.6), and a slack of 0.01 to 0.015 decades is a factor 1.02 to 1.04 against it;
+in D* the closing does not bind, with 0.72 and 1.00 decades to spare (the record's 𝔰_* column)].
 - **S_F:** K = 200 equal-mass slabs keep the slack at or below 0.015 decades (Σ₂) and 0.008 (Σ₁) in every case, in at
   most 30 s. K = 800 keeps it at or below 0.005, in at most 91 s and 60,000 cells. Σ₂ is where the slab
   placement can still gain (§5.3).
@@ -778,7 +850,8 @@ in D*, and the margins of the closing inequality, which are not known here.
 
 The machinery is complete for S_F, S_M, 𝔯 (𝔯_w and 𝔯_M), ε (the two S-norms) and ε_M in the sense that it takes any
 provider of the interface of §2.4 and returns outward-rounded upper bounds of the text's τ-slab integrals of what it is
-given, labelled by the weakest input. What it is given here is a FLOAT stub. What a proved run still needs:
+given, labelled by the weakest input [R-SLAB-G: S_F and S_M are; `r_M` and `S_norm` return no label and need one
+before a proved run]. What it is given here is a FLOAT stub. What a proved run still needs:
 
 1. **A provider of enclosures over cells for every point function of the table in §2.4**, each an upper bound of the
    text's quantity on the cell's part of D^κ times the whole leaf: 𝔞_o, 𝔞_i (through C_P^♮ and 𝔎^ℵ), the ϱ- and η₀-parts
@@ -799,26 +872,52 @@ given, labelled by the weakest input. What it is given here is a FLOAT stub. Wha
 3. **The rates as PLRates with proved nodes** (here the evaluator's rates on its u and v nodes). Nothing else about
    them is needed; their nonnegativity is used for e^(−φ) in the S-norm and is checked at load.
 4. **Three readings the stub makes that a proved provider must make explicitly or replace:**
-   (a) (∂_γ¹)² in 𝔜′_(o,t) is bounded by |∂_γ|² (as the evaluator does);
-   (b) the leaf measure dμ is bounded by 2π² max_x R³ per cell (the evaluator's `Ro`), and the leaf supremum by the
-       maximum over 15 x nodes (the stub's piecewise-linear reading in x); a proved provider bounds the leaf;
+   (a) (∂_γ¹)² in 𝔜′_(o,t) is bounded by |∂_γ|² (as the evaluator does) [R-SLAB-G: a bound, not a reading: a
+       component is at most the norm, as the text itself uses at 10856; a proved provider needs an enclosure of |∂_γ|];
+   (b) [R-SLAB-G] the leaf integral ∫ f² dμ, with dμ = R³ dω and ∫ dω = 2π² (3797, 3807), is at most
+       2π² sup_leaf(R³ f²), which the code forms (vol·f² per x node); the evaluator's `Ro` takes the larger
+       2π² max R³ · max f². Both are bounds. The float reading is the leaf supremum taken at the 15 x nodes, which do not
+       cover the leaf; a proved provider bounds the leaf;
    (c) the strip of D_A between the grid's last node u = −2.0228 and u* = −2 (and the analogous gap in D* if any, §4.4)
        is covered by the provider's clamped value; a proved provider covers it by its own enclosure.
 5. **𝔲_M per slab.** def:tl5-hfe-constants asks 𝔲_M to be a positive continuous function on D̄ (10253–10260); a value
-   fixed per τ₁-slab is not continuous across slab ends. The bound is still reachable: take 𝔲_M continuous, equal to the
-   slab's value except on windows of width δ at the slab ends, where it moves monotonically between the two values; there
-   𝔱_(3,0)(t; 𝔲) = [𝔳₀⁶R⁻³(𝔲 + 18𝔲⁻¹|D̂∂_γ|²)]_t is convex in 𝔲 and 𝔱_(3,1) decreasing, so on a window the ∘ bracket is
-   at most the larger of its values at the two neighbouring 𝔲_M's, and the excess over the slab sum is at most
-   (number of slab ends) × δ × (largest integrand), which → 0. The closing inequality is strict, so this suffices; but
-   it is a step the text does not state, and the evaluator's per-row choice of 𝔲_M has the same character. Options in
-   U_Ω need no continuity (assigned on Borel sets, 11236–11238).
-6. **Measurability of the brackets in t** (§1.4): not stated in the text; the slab bounds sidestep it for the bound, not
-   for the text's own integral.
+   fixed per τ₁-slab is not continuous across slab ends. [R-SLAB-G, corrected:] The bound is still reachable. Take 𝔲_M
+   continuous and **a function of τ₁ alone**, equal to the slab's value except on windows of width δ at the slab ends,
+   where it moves monotonically between the two values; it is then constant on every face Σ₁(t, v*). 𝔲 ↦ 𝔲⁻¹ is
+   convex, so 𝔱_(3,0)(t; 𝔲) and 𝔱_(3,1)(t; 𝔲) are suprema over the face of functions convex in 𝔲, and so is the ∘
+   bracket μ𝔱_(3,0) + 𝔱_(3,1)[𝔩(𝔙₂)]²; on a window it is at most the larger of its values at the two neighbouring
+   slab values (a decreasing 𝔱_(3,1) alone would not give this). The same 𝔲_M enters 𝔜′^l_(1,t) =
+   7(μ/ν)^(3/2)𝔱_(3,1)(t; 𝔲_M)^(1/2)ς_t (7582), and through it 𝔯_M, η_ℵ and A_ℵ; it is decreasing in 𝔲, so on a window it
+   too is at most the larger of its two neighbouring values. The excess of S_M, 𝔯_M and ε_M over the slab sums is at
+   most (number of slab ends) × δ × (largest integrand), which → 0, and the closing's three conditions (η_ℵ > 0,
+   4A_ℵB_ℵ < 1, 𝔰_* < 𝔰₁) are strict, so they survive the limit. The evaluator's per-row 𝔲_M is in the same position
+   for continuity. **A shorter route the text could take:** 𝔲_M is used only through lem:tl5-hfe-face on the faces
+   Σ₁(a, b) and the spheres S_a with a = τ₁(p) (7460–7470, 7634–7636), and in the constants formed with it as factors
+   under suprema over such faces; on each τ₁ is constant. A sentence at the end of lem:tl5-hfxi-choices (10260) would
+   admit the per-slab value directly: "For N = 4 the weight 𝔲_M may also be any positive function of τ₁ alone that is
+   constant on each of finitely many intervals: it is used only on the faces Σ₁(a, b) and the spheres S_a, on which
+   τ₁ = a, and there it is constant." Options in U_Ω need no continuity (assigned on Borel sets, 11236–11238).
+6. **Measurability of the brackets in t** (§1.4) [R-SLAB-G]: the one freedom the text leaves is the numbers α, β, ρ of
+   lem:tl5-hft-face, fixed per face with no condition from one t to the next (5992–5993). The slab bounds bound every
+   choice; the text's own integral needs a clause there, for instance: "with numbers α, β, ρ fixed for each face
+   Σ₁(a, b), in (c) the same for all the faces Σ₁(t, b) with one t, and Borel in t (constant on each of finitely many
+   intervals suffices),". Read the dt-integrals as upper integrals otherwise.
 
 Nothing in `slabg.py`, `integrals.py` or the selftests changes when a Ball provider replaces `GridFloatProvider`; the
 validation script is the only place that knows the stub.
 
-7. **𝔯 (𝔯_w, 𝔯_M), ε and ε_M are built and selftested, but not validated against the evaluator.** The selftests check
+7. [R-SLAB-G] **𝔯 (𝔯_w, 𝔯_M), ε and ε_M are built; ε's S-norms are selftested, and R-SLAB-G has validated all three
+   against the evaluator.** At (1, D_A) and (1, D*), on dumps of ev/levelM_sg2.py whose records equal XSC on every key,
+   with equal-mass slabs: E′ = E on all seven leaves; 𝔯_w's bounds fall through the record as K grows to 800 (D_A: Rrho
+   −0.002, R0 +0.003; D*: −0.20, −0.03), and 𝔯 stays below r = 10⁻³ with at least 41 % to spare (the η₀ side alone
+   exceeds the evaluator's allotment r/2 by 4 % and 8 %; the text reads 𝔯 only through η_ℵ = 1 − max(ϑ₁, ϑ₂) − 𝔯, so 𝔯 ≤
+   r is all the evaluator's η needs); ε's weight-1 S-norms come down on the record with K and the line depth (K = 800,
+   depth 3, after the fix of the rows: conv_s +0.009 and conv_r −0.0007 at (1, D_A), −0.019 and −0.012 at (1, D*)), and
+   with e^(−φ), the text's 𝒮, they lie 0.84 to 1.47 decades below it; 𝔯_M and ε_M, bounded at K = 50 only, lie up to
+   0.21 above the record at (1, D_A), where they weigh under 1 % of 𝔯 and nothing in ε, and 0.08 to 0.20 below it at (1,
+   D*). Details: the review, §7.
+
+   SLAB-G's original item, superseded: **not validated against the evaluator.** The selftests check
    the S-norms of ε against closed forms (§3); `integrals.r_w`, `integrals.r_M` (which also returns ε_M) and
    `validate_r.py` exist, and `ev/chainE.sh` would produce the dumps they need (`ev/levelM_sg2.py`, a second patch of
    the evaluator copy that also writes the 𝔟, ϱ, η₀ and ε arrays). They were not run: the brief puts S_F and S_M with
