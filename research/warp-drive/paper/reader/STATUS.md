@@ -2,7 +2,7 @@
 
 **Final build (2026-11-20).** Every chapter CONFIRMED. PAPER.md assembled (4,579 labels, 0 problems; paper lint 0 hits; md5 ed137936047ddf5c5bd45a2fe9fe4fa3); PDF 1,948 A4 pages, no element over the measure, committed as research/warp-drive/paper/pdf/FIVE-DIMENSIONAL-VAIDYA-READERS-EDITION.pdf.
 
-## Work in progress (2026-12-06, 05:20 UTC)
+## Work in progress (2026-12-06, 06:10 UTC)
 
 **Merged since the resumption** (chapter 87: 12,022 lines, 5,511 labels, 661 crosswalk rows; lint 0 hits;
 assemble --check 0 problems; the in-memory check [] 0):
@@ -56,10 +56,13 @@ four cases (RIG-COND), and the fast engine (RIG-FAST, audited by RIG-AUD2; its f
 and notes/reviews/.
 
 **Running.**
-- SCOPE-R, since 05:15 UTC: the plan for proving the targets as now pinned (stages S3 to S5 against round 27's
-  constants): which constants the rigorous layer already proves, what must be ported from index Π to ℵ, what needs the
-  K₃ cover and the letters, and the four open points of Appendix C's Placement (grid points to cells, the choice of
-  options on Borel sets, the approximant's own |D̂T|, the faces). Short probes only, beside the two long runs.
+- PREFLIGHT (work package A of SCOPE-R), since 06:05 UTC: in floating point, the targets the proved route can reach,
+  before anything is proved: K₃ in (2, ·) and its sensitivity in every case, f re-formed with the numbers 𝒢^Φ, the
+  options fixed per τ-slab, a finer grid of x, the offset SCOPE-R could not trace, and the production's margin against
+  the provisional targets.
+- PORT-B (work package B), since 06:05 UTC: the ports from index Π to ℵ that need no letters, proved in Ball arithmetic
+  per cell: 𝔨_dir^Λ and its use in C₁, the counts by kind, the third way of C_S^Ω with |D̂T| enclosed, ϰ₀, the transport
+  pairs, and seed 1's order-2 table.
 - The reference rerun s1C_r (layout B, M = 184): 11 of 30 columns done, about 5 h per column.
 - Production of (1, D_A). Segment 0 is done (480 cells in 33.8 h; element file 1.12 GB): the hand-off check and the
   element file's checksum pass, and the hand-off agrees with the quad-double reference to 7 × 10⁻⁴² (its accuracy). The
@@ -79,7 +82,20 @@ and notes/reviews/.
   03:17 UTC. A watcher checks and pushes each of segments 1 to 5 as it ends and starts the next; it stops at a failing
   check, since the remedy is a decision.
 
-**Done since 13:35.** COMB27 (notes/reports/COMB27.md): rounds 26 and 27 with the proved inputs of DZ-FIX2 together, at
+**Done since 13:35.** SCOPE-R (notes/reports/SCOPE-R.md): what it takes to prove Appendix C's targets after round 27. Of
+40 rows of constants 8 are proved, 2 proved apart from float letters, 5 built for round 24's index Π and needing a port,
+16 float only and 8 not built. Two findings: the evaluator's K₃ is the growth model's float, below RIG-LIE2's proved
+lower bounds in (1, D_A) and (1, D*) (×1.38 and ×1.24), and floored there it costs ϱ about 0.09 and 0.15 decades; and f
+is still formed with 7^(j′/2) √15 ρ⁻¹ (as the appendix says), where the numbers 𝒢^Φ raise 𝒞_f by 0.43 to 0.62 decades
+(P-RES2's figures). So the printed pins cannot be proved as they stand; they move once, to the proved figures. The
+letters, the couplings and a proved 𝒢^Φ need the same order-five jets on the same cells; the letter-free ports can be
+built now; only S5 needs the production. About 110 to 620 core-hours in all, 80 to 520 of them the jets pass. The
+certificates' known margin is large: in (1, D_A) B₃ = 1.13 × 10⁻²³ against ϱ_t = 3.4 × 10⁻²¹, so the production is not
+expected to change. Adopted as the working plan (coordinator, 2026-12-06; the author may overrule it): the targets are
+proved as they will be and re-pinned once from the proved figures by the same rule (bound/10, rounded down), with a
+provisional re-pin from PREFLIGHT only if the certificates must start first; the K₃ cover becomes one jets pass for the
+letters, the couplings and 𝒢^Φ together; for D* a fallback through the Π bounds exists (about 0.15 and 0.05 decades
+lost), none for D_A. COMB27 (notes/reports/COMB27.md): rounds 26 and 27 with the proved inputs of DZ-FIX2 together, at
 level four in all four cases. Every pin of Appendix C holds, with room; the new pairs ϱ/10 / f/10, rounded down, are
 −20.47 / −20.62 for (1, D_A), −24.70 / −24.70 for (2, D*), −27.53 / −27.70 for (1, D*) and −19.41 / −19.53 for (2, D_A),
 looser than the pins by 0.19 to 0.73 decades. The two pieces of work add (interaction at most 0.024 decade). After them
@@ -107,9 +123,11 @@ wrong in all four, and (1, D*) is the tight case, at ×1.33 below its threshold.
 seed. By the author's decision of 2026-12-05 (notes/DECISIONS.md) the cores go, after segment 0, to production segments
 1 to 5 and then to the cover, s1C_r keeping its share.
 
-**Next, in order.** Production segments 1 to 5, then the K₃ cover; stages S3 (W with the letters), S4 (closing, ϱ and
-𝒞_f) and S5 (on ĝ's elements); the post-processing of s1C_r and the v-strip against the target; the D* pilots; the merge
-of Appendix C; then the rebuild of PAPER.md and the PDF.
+**Next, in order.** PREFLIGHT and PORT-B beside production; then, still beside it, the slab machinery for the face
+integrals and the first-order code with stub letters. Production segments 1 to 5, then the jets pass (the K₃ cover with
+the couplings and 𝒢^Φ); the rates on τ, the first order, the products and face integrals with proved inputs, the
+aggregate and the one re-pin; S5 on the production's elements; the post-processing of s1C_r and the v-strip against the
+target; the D* pilots; the merge of Appendix C; then the rebuild of PAPER.md and the PDF.
 
 ## Earlier record (superseded by the section above)
 
