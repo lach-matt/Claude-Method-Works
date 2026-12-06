@@ -2,7 +2,7 @@
 
 **Final build (2026-11-20).** Every chapter CONFIRMED. PAPER.md assembled (4,579 labels, 0 problems; paper lint 0 hits; md5 ed137936047ddf5c5bd45a2fe9fe4fa3); PDF 1,948 A4 pages, no element over the measure, committed as research/warp-drive/paper/pdf/FIVE-DIMENSIONAL-VAIDYA-READERS-EDITION.pdf.
 
-## Work in progress (2026-12-06, 04:05 UTC)
+## Work in progress (2026-12-06, 05:10 UTC)
 
 **Merged since the resumption** (chapter 87: 12,022 lines, 5,511 labels, 661 crosswalk rows; lint 0 hits;
 assemble --check 0 problems; the in-memory check [] 0):
@@ -31,20 +31,31 @@ assemble --check 0 problems; the in-memory check [] 0):
   level taken on the Euclidean family of jets, with no Schur factor; thm:tl5-hfaleph4 and thm:tl5-hfaleph. Gains with the
   inputs of round 26 (s1 D_A / s2 D_A / s1 D* / s2 D*): level four +0.100 / +0.339 / +0.022 / +0.009, level six +0.024 /
   +0.006 / +0.039 / +0.016.
+- No further round is planned (coordinator, 2026-12-06, from COMB27): in D* the targets are bound by 𝔰_* through the
+  recovery entry, for which SCOPE-L found no other construction, and in D_A the closing binds with 𝔰_* within 0.011
+  decade, so a sharper closing (SCOPE-L's S1 included) could gain at most that much.
 
-**Edited, not merged.** proofs/P-APPC2.md (Appendix C), its targets re-pinned to round 25 at 02d34200 (A-APPC3, reader
-R-A-APPC3: 0 M, 4 m, 7 n, fixed copy adopted): the closing conditions of thm:tl5-hfomega4 at a stated free choice of
-options, no containment claimed; ϱ_t / f = 10^(−20.79) / 10^(−21.17), 10^(−24.88) / 10^(−24.92), 10^(−27.87) /
-10^(−28.04) for (1, D_A), (2, D*), (1, D*), and 10^(−20.14) / 10^(−20.18) for (2, D_A); for (2, D*) round 24's pair
-10^(−24.75) / 10^(−24.96) may be used instead, one pair per case, named in the outcome.
+**Edited, not merged.** proofs/P-APPC2.md (Appendix C, 1,537 lines, md5 443c510e), its targets re-pinned once more,
+to round 27, at 5784fa86 (A-APPC4, reader R-A-APPC4: 0 M, 2 m, 7 n, fixed copy adopted): the closing conditions of
+thm:tl5-hfaleph4 at a stated free choice of options (Θ_Ω, U_Ω, and at each face the option of least evaluated 𝔜^Λ,
+whatever its 𝔜′), from COMB27's records with the proved inputs at grid points; no containment claimed. ϱ_t / f =
+10^(−20.47) / 10^(−20.62), 10^(−24.66) / 10^(−24.70), 10^(−27.53) / 10^(−27.70) for (1, D_A), (2, D*), (1, D*), and
+10^(−19.41) / 10^(−19.53) for (2, D_A): looser than the round-25 pins in both targets in every case, by 0.22 to 0.73
+decades. (2, D*) is pinned at the round-25 pins' own data (θ = 0.8125), not at the optimum: the same f, a ϱ_t looser
+by 0.034. Round 24's alternative pair for (2, D*) is withdrawn, the new pair being looser in both. The counts of
+(1, D_A) are now by segment, (9, 25) in segment 0 and (9, 50) in segments 1 to 5, with what was measured and what
+inferred stated; the D* cases stay provisional. The reader's two minor findings were over-strong wording (a lower bound
+stated as a maximum; an inferred figure labelled measured), fixed in the Placement. Its notes on the evidence led to
+corrections of segment 0's acceptance record (checkpoint branch, 588850b): four figures of the column-16 measurement,
+and the late defect of a cell found to shift by up to 1.4 decades when the cell before it ran with other counts,
+although its data differ only at 10⁻⁸⁰; hypothesis, not traced: the binary64 inner solve's roundings. The rule stays
+exact and reproducible; counts for the other cases should be measured with the production's own counts.
 
 **Constants proved, not sampled (S-RIG).** Proved: the caps on 𝔰₁ (RIG-S2, audited by RIG-AUD1), Λ^R_0 over D^κ in all
 four cases (RIG-COND), and the fast engine (RIG-FAST, audited by RIG-AUD2; its fixes adopted). Reports in notes/reports/
 and notes/reviews/.
 
 **Running.**
-- A-APPC4, the one re-pin of Appendix C (proofs/P-APPC2.md): its targets from thm:tl5-hfaleph4 at COMB27's figures,
-  and the counts of (1, D_A) by segment.
 - The reference rerun s1C_r (layout B, M = 184): 11 of 30 columns done, about 5 h per column.
 - Production of (1, D_A). Segment 0 is done (480 cells in 33.8 h; element file 1.12 GB): the hand-off check and the
   element file's checksum pass, and the hand-off agrees with the quad-double reference to 7 × 10⁻⁴² (its accuracy). The
@@ -92,10 +103,9 @@ wrong in all four, and (1, D*) is the tight case, at ×1.33 below its threshold.
 seed. By the author's decision of 2026-12-05 (notes/DECISIONS.md) the cores go, after segment 0, to production segments
 1 to 5 and then to the cover, s1C_r keeping its share.
 
-**Next, in order.** The re-pin of Appendix C and its reader (the present pins hold meanwhile); production segments 1 to
-5, then the K₃ cover; stages S3 (W with the letters), S4 (closing, ϱ and 𝒞_f) and S5 (on ĝ's elements); the
-post-processing of s1C_r and the v-strip against the target; the D* pilots; the merge of Appendix C; then the rebuild of
-PAPER.md and the PDF.
+**Next, in order.** Production segments 1 to 5, then the K₃ cover; stages S3 (W with the letters), S4 (closing, ϱ and
+𝒞_f) and S5 (on ĝ's elements); the post-processing of s1C_r and the v-strip against the target; the D* pilots; the merge
+of Appendix C; then the rebuild of PAPER.md and the PDF.
 
 ## Earlier record (superseded by the section above)
 
