@@ -1,15 +1,22 @@
 # PREFLIGHT: the targets the proved route can reach, measured in float (WP-A of SCOPE-R)
 
+> **Fixed copy (R-PREFLIGHT, 2026-12-06).** The committed report (md5 34f3da35) with the review's fixes
+(S/reader/reviews/R-PREFLIGHT.md). > Every change is marked ⟦R: …⟧ or set in a paragraph that starts ⟦R⟧. Nothing else
+was changed. Figures marked > "computed (R)" come from the reader's runs in S/rpflt/, chiefly RC7cr, which is C7p with
+the text's faces. > Chapter 87 line numbers are 6a21e38a's, the text this report read. At 19:00 the chapter became
+134adfed > (P-SLABTXT); text was added, so add 3 to lines after 3747 and 43–57 to lines after 6015.
+
 S = the scratchpad. All work is in S/pflt/: NOTES.md, k3scan/, probe/, run/ and draft/. No repository file was edited,
 nothing was committed, and nothing was written in the repository root. S/bsolv/ was not touched. S/prodprep/ was only
 read (its configuration and the segment-0 check). No running process was touched. S/rig*, S/comb27/, S/scoper/ and
 S/pres2/ were only read; what was needed was copied or imported read-only with bytecode writing off. Nothing under
 method/, drive/, extracted/ or recovered/ was read. No Workflow tool and no subagents. Every computation ran alone, at
-nice 19, autogroup 10, oom_score_adj 800, BLAS threads 1, under ulimit 2.5 GB, with at least 10,162 MB available at its
-start. Every background command had a timeout under 100 minutes. In all: 64 evaluator runs, every one rc 0
-(run/runs.done), with peak RSS at most 2,098 MB and wall times up to 43.9 minutes (9.4 hours in all). The longest runs
-came late, when the production rule and the reference solve held most of the four cores and a nice-19 job got about a
-fifth of one. There were also 8 K₃ scan jobs, all rc 0 (k3scan/jobs.done).
+nice 19, autogroup 10, oom_score_adj 800, BLAS threads 1, under 2.5 GB ⟦R: an RSS watcher in run/runR.sh for the
+evaluator runs; `ulimit -v` for the K₃ scans⟧, with at least 10,162 MB available at its start. Every background command
+had a timeout under 100 minutes. In all: 64 evaluator runs, every one rc 0 (run/runs.done), with peak RSS at most 2,098
+MB and wall times up to 43.9 minutes (9.4 hours in all). The longest runs came late, when the production rule and the
+reference solve held most of the four cores and a nice-19 job got about a fifth of one. There were also 8 K₃ scan jobs,
+all rc 0 (k3scan/jobs.done).
 
 Sources: chapters/87-ten-l5.md (md5 6a21e38a; line numbers below are this text's), proofs/P-APPC2.md (md5 443c510e),
 the reports SCOPE-R (S/reader/reports, md5 3b66c0ee), COMB27 (md5 54092958), RIG-LIE2 (md5 74090767), P-RES2 (md5
@@ -33,14 +40,19 @@ in brackets where it differs.
 
 | case | present pins | all changes (C7; C7r in (2, ·)) | slack: K₃ = 1.08 L, per cell ×1.02 to ×1.08 | seed 1, chart g |
 |---|---|---|---|---|
-| (1, D_A) | −20.62 / −20.47 | **−21.13 / −21.09** (−21.13 / −20.37) | −21.14 to −21.16 / −21.06 to −21.09 (−20.35 to −20.56) | −20.87 / −20.52; slack 1.08: −20.91 / −20.58 |
-| (2, D_A) | −19.53 / −19.41 | **−19.98 / −19.98** (−19.98 / −18.88); C7 −19.98 / −19.41 | −19.98 to −20.01 / −19.95 to −19.98 (−18.93 at 1.08) | — |
+| (1, D_A) | −20.62 / −20.47 | **−21.13 / −21.09** (−21.13 / −20.37) ⟦R: with the text's faces (RC7cr, computed (R)): −21.20 / −20.95 (−21.20 / −20.26)⟧ | −21.14 to −21.16 / −21.06 to −21.09 (−20.35 to −20.56) | −20.87 / −20.52; slack 1.08: −20.91 / −20.58 |
+| (2, D_A) | −19.53 / −19.41 | C7 **−19.98 / −19.41**; ⟦R: if a cover proves K₃ = L, the best case:⟧ C7r −19.98 / −19.98 (−19.98 / −18.88) ⟦R: with the text's faces, f ≈ −20.03 (estimated)⟧ | −19.98 to −20.01 / −19.95 to −19.98 (−18.93 at 1.08) | — |
 | (1, D*) | −27.70 / −27.53 | **−28.31 / −28.05** (−28.31 / −28.04) | −28.32 to −28.35 / −28.11 to −28.13 | −27.96 / −27.69; slack 1.08: −28.00 / −27.84 |
-| (2, D*) | −24.70 / −24.66 | **−24.98 / −25.00**; C7 −25.13 / −25.01 | −25.03 to −25.05 / −25.01 to −25.03 | — |
+| (2, D*) | −24.70 / −24.66 | C7 **−25.13 / −25.01**; ⟦R: if a cover proves K₃ = L, the best case:⟧ C7r −24.98 / −25.00 | −25.03 to −25.05 / −25.01 to −25.03 | — |
 
 - **Every present f pin must move down** (computed). The f pins fall by 0.43–0.61 decades in the element charts (0.28 in
   (2, D*) with K₃ = L), and by 0.25 and 0.26 in seed 1's chart g. Almost all of it is 𝒢^Φ in place of the program's
   conversion. ϱ_t at the rule row falls by up to 0.62. The same-floor rows recover it in the D_A cases, but not in D*.
+  ⟦R: Two corrections this report did not carry move f further. (i) The faces with the text's weight φ(τ₁, τ₂) and
+  the inner face's corner: −0.071 in (1, D_A) (computed (R): RC7cr; ϱ_t at the rule and same-floor
+  rows rises by 0.11–0.14 as the rule re-chooses x), about −0.05 in (2, D_A) (estimated from the
+  face integrals at XSC's row), nothing in D\*. (ii) 𝒢^Φ as enclosures in place of P-RES2's node floats: up to −0.16
+  more on every f (R-PHI-C, read). The ϱ_t figures are not moved by (ii).⟧
 - **What each change costs, in f/10 / ϱ/10 at the rule row** (computed; each against its own baseline):
 
 | change | (1, D_A) | (2, D_A) | (1, D*) | (2, D*) |
@@ -49,7 +61,7 @@ in brackets where it differs.
 | K₃ replaced by L, with all changes (§7, C7r − C7) | ≡ floor | +0.004 / −0.568 (ϱ binds) | ≡ floor | **+0.148** / +0.015 |
 | 𝒢^Φ, chart e (§4) | −0.508 / 0 | −0.428 / 0 | −0.617 / 0 | −0.457 / −0.042 (x re-chosen) |
 | 𝒢^Φ, chart g (§4) | −0.254 / 0 | — | −0.258 / 0 | — |
-| (d) faces on τ-slabs, with the strip (§5) | +0.005 / +0.005 | −0.018 / −0.018 | 0 / 0 | 0 / 0 |
+| (d) faces on τ-slabs, with the strip (§5) | +0.005 / +0.005 ⟦R: with the text's faces −0.066 (computed (R))⟧ | −0.018 / −0.018 ⟦R: ≈ −0.07 (estimated)⟧ | 0 / 0 | 0 / 0 |
 | (b) one option per slab, on top of (d) (§5) | −0.00002 / −0.00002 | −0.00003 / −0.00003 | 0 (deduced; not run) | 0 (deduced; not run) |
 | finer x grid, over K₃ ≥ L (§6) | +0.000 / +0.043 | 0 / 0 | +0.002 / −0.006 | 0 / 0 |
 | slack ×1.02 / ×1.08, f only (§7) | −0.009 / −0.033 | −0.009 / −0.033 | −0.010 / −0.035 | −0.042 / −0.067 |
@@ -61,16 +73,20 @@ in brackets where it differs.
   The records are conservative by 0.008–0.016 decades at their own rows. That is not an error, but it gives targets away.
 - **The production's margin (computed against read and estimated figures; §8).** In (1, D_A) the running production
   (p = 52, M = 184) has about seven decades on f. On ϱ the worst element, (2,1), has 1.26 decades at the present pin
-  against an expected B₃ ≈ 1.2·10⁻²⁴, and 0.64 at C7's rule row. That is 0.06 if B-SOLV's chart factor ×3.8 applies in
-  full. It is 1.2–2.5 decades at the same-floor row (1.36), in chart g (1.21), or with f pinned 0.05–0.10 lower on the
-  front (2.3–2.5). The floor that p = 52 sets is 1.7 decades or more below every target, so p need not change; the own
-  part at M = 184 is what is at stake. **In D\*** the present pins with P-RES2's worst-element factors need p ≈ 57–58 in
-  (2, D\*) and 60–61 in (1, D\*), with one more in (1, D\*) at C7. That is two more than B-SOLV's sizing, which used
-  older, looser targets. The (1, D\*) interior floor, ≈ 10⁻³³ once converged, then sits only 1.0 decade below the worst
-  element (deduced).
+  against an expected B₃ ≈ 1.2·10⁻²⁴, and 0.64 at C7's rule row. ⟦R: The "0.06 if B-SOLV's chart factor ×3.8 applies in
+  full" is withdrawn: the chart factor is already inside 2𝒢^ϱ_ij. With the text's faces the rule row's margin is
+  0.78, and R-PHI-C's allowance on the factor, up to −0.27 with the present enclosures, is not measured in D_A.⟧ It is
+  1.2–2.5 decades at the same-floor row (1.36), in chart g (1.21), or with f pinned 0.05–0.10 lower on the front
+  (2.3–2.5). The floor that p = 52 sets is 1.7 decades or more below every target, so p need not change; the own part at
+  M = 184 is what is at stake. **In D\*** the present pins with P-RES2's worst-element factors need p ≈ 57–58 in (2,
+  D\*) and 60–61 in (1, D\*), with one more in (1, D\*) at C7. That is two more than B-SOLV's sizing, which used older,
+  looser targets. The (1, D\*) interior floor, ≈ 10⁻³³ once converged, then sits only 1.0 decade below the worst element
+  (deduced).
 - **What could not be settled** (§9): K₃ over D^κ (L is a proved lower bound, and 1.08 L an assumption); the strip
   extrapolation; which row is pinned once f binds; the production's certificates (none yet); B^Ξ under chart g; the
-  per-element factors on layout B; the per-row constants inside the rule; and everything in D\*, which has no solve.
+  per-element factors on layout B; the per-row constants inside the rule; and everything in D\*, which has no solve. ⟦R:
+  Also two the report did not list: the faces with the text's weight and corner (§5), and 𝒢^Φ as enclosures (R-PHI-C)
+  (§9 items 11 and 12).⟧
 
 ## 1. K₃: proved lower bounds against the evaluator's (item 1)
 
@@ -217,6 +233,15 @@ of the program's 7^(j′/2) √15 ρ⁻¹. Restricted to COMB27's rows, the rule
 - P-RES2's 2 max_J 𝒢^ϱ factors (10^2.187, 10^2.187, 10^3.966, 10^3.492 for the four cases) do not enter the evaluator's
   ϱ. P-APPC2 moves them into the per-element targets ϱ_ij = ϱ_t/(2𝒢^ϱ_ij) (eq:appc-target), so they appear in §8, not
   here (read).
+- ⟦R⟧ **These are P-RES2's values at its lattice nodes, in float (R-PHI-C, read).** They give a lower estimate of each
+  supremum, not an enclosure.
+  - On 𝒞_f: at P-RES2's (1, D\*) maximum node the text is ×0.953 of P-RES2's v4w at k = 3; k = 4 was not measured.
+    With the present enclosures in place of the floats, log₁₀ 𝒞_f rises by up to 0.16, so every f falls by up to 0.16
+    more.
+  - On the factor of ϱ_t: (1, D\*) 3.966 → ≥ 4.008 (+0.042); (2, D\*) ≤ +0.015; D_A not measured. With the present
+    enclosures an element's allowance can fall by up to 0.27 decades.
+  - 𝒢^ϱ_ij needs the production's ĝ (R-PHI-C F1).
+  None of this is in the figures below, and the slack of §7 does not cover it: the slack leaves 𝒞_f unchanged.
 
 ## 5. Faces and options on τ-slabs (item 5)
 
@@ -226,8 +251,8 @@ r_M^0), ε_M, and C_(P,ϱ)^p's integral. The options are fixed per node. PF_TAU 
 
 | switch | what it does | its status |
 |---|---|---|
-| step | each cell of the nodes split into 4 slabs; on each slab the maximum of the piecewise-linear log values, times its width (an upper sum of the interpolant, not a trapezoid) | a bound on the interpolant, not on the function between nodes |
-| tau | the slabs taken in the text's τ: the outer face's column at v_j sits at τ = u + κ(v_j − ½) and ends at its own boundary of D^κ; the inner face's at τ = v + κ(u_i + 10); the u-on integrals take each slab's maximum over the window [e_k − κ(v_max − ½), e_(k+1)] | as the text's faces (sec:tl5-hfk, the τ-slabs of SCOPE-R §4(d)) |
+| step | each cell of the nodes split into 4 slabs; on each slab the maximum of the piecewise-linear log values, times its width (an upper sum of the interpolant, not a trapezoid) | a bound on the interpolant, not on the function between nodes ⟦R: the code never reads this switch: the slabs are on whenever PF_TAU is non-empty⟧ |
+| tau | the slabs taken in the text's τ: the outer face's column at v_j sits at τ = u + κ(v_j − ½) and ends at its own boundary of D^κ; the inner face's at τ = v + κ(u_i + 10); the u-on integrals take each slab's maximum over the window [e_k − κ(v_max − ½), e_(k+1)] | ⟦R: the text's faces in position only. Σ₂ is sampled on the grid's u-rows and the strip row, so its corner u = u* − κ(v − ½) is missed; the weight is the evaluator's φ(u, v), not the text's φ = Φ_o(τ₁) + Φ_i(τ₂) (SCOPE-R §4(d); SLAB-G (iii))⟧ |
 | strip | every column continued linearly in log from its last node to u* | **estimated**: an extrapolation, not a bound |
 | opt | the options fixed per slab, not per node: on each slab the option whose window maximum of S_M's integrand is least (the old option winning ties); 𝔯's choice follows S_M's | SCOPE-R §4(b)'s Borel choice; 195 options per slab |
 
@@ -268,8 +293,25 @@ row, in log₁₀:
 - **In D\* the closing is slack at COMB27's rows**, by 0.72 decades (1, D\*) and 1.00 (2, D\*). There (d) cannot move
   either figure at a fixed row (deduced), and only a re-choice of row can. The runs agree (computed): the rule keeps
   XSC's row in both D\* cases, and the figures are unchanged to 10⁻⁵. The slabs lower S_F by 0.79 and 0.39 decades and
-  widen the closing's slack to 1.06 and 1.23. That slack is room the D\* targets do not use, because f there is set by
-  the 𝔰₁ route, through sup W, which item 5 leaves a maximum over nodes (§9).
+  widen the closing's slack to 1.06 and 1.23 ⟦R: an artefact of the missed corner. With the text's faces S_F moves by
+  −0.02 and +0.004, and the slack stays within a few hundredths of 0.72 and 1.00 (computed (R) / estimated)⟧. That slack
+  is room the D\* targets do not use, because f there is set by the 𝔰₁ route, through sup W, which item 5 leaves a
+  maximum over nodes (§9).
+- ⟦R⟧ **The faces with the text's weight and corner (computed (R)).** On SLAB-G's dumps of XSC's rows, the report's
+  `pf_sf` body reproduces the ΔS_F above to four decimals. Two switches added in S/rpflt/run/levelM_pf7c.py repair it:
+  - `corner` refines the inner face's rows to 5·10⁻⁴ through the corner;
+  - `tauw` puts φ(τ₁, τ₂) at each node.
+  ΔS_F against the record, 4 slabs:
+
+  | case | as above | + corner | + corner + φ(τ) | direct quadrature, φ(τ) |
+  |---|---|---|---|---|
+  | (1, D_A) | −0.0731 | −0.0015 | +0.0795 | +0.0664 |
+  | (2, D_A) | −0.0101 | +0.0127 | +0.0878 | +0.0670 |
+  | (1, D\*) | −0.7933 | −0.7224 | −0.0244 | −0.0765 |
+  | (2, D\*) | −0.3846 | −0.3468 | +0.0036 | −0.0267 |
+
+  So in D_A the text's S_F is above the record, as SLAB-G found, and (d)'s +0.005 in (1, D_A) is an artefact.
+  The rule with both switches (RC7cr) is in §7.
 - **(b) costs nothing measurable.** The evaluator already takes, at each node, the pointwise least of its options. One
   option per slab can only be worse, and it is worse by 2–3·10⁻⁵ decades (computed). S_M at the row is unchanged at
   three decimals, and Δ𝔯_M^ϱ moves by at most 0.004.
@@ -299,10 +341,12 @@ SCOPE-R). The text allows any 𝔵^z in [0, 1). XF1 is KF1 (K₃ floored at L) w
 - **What the finer grid recovers (computed).** In (1, D_A) it recovers 0.043 of the 0.095 that K₃ ≥ L cost ϱ at the
   rule row. The rule takes x 0.28, between the default levels 0.25 and 0.3; f is unchanged at two decimals. In (1, D\*)
   the rule takes the cap level itself, and f rises by 0.0019, to −27.70056. That is short of the present pin −27.70 by
-  0.0006. **No finer x grid saves the (1, D\*) f pin** (deduced from 𝔰₁ = min(𝔰_max, x/(0.625K₃ + x))). At the cap level
-  𝔰₁ is as large as it can be at that row, and a larger x only adds cost. The cap levels of the neighbouring rows
-  (0.7597 at s_b = 10⁻³) lie within 0.0003 of a level XF1 has (0.76). In (2, ·) the floor does not bind and the rule's
-  levels are unchanged, so nothing moves.
+  0.0006. **No finer x grid saves the (1, D\*) f pin** (deduced from 𝔰₁ = min(𝔰_max, x/(0.625K₃ + x))) ⟦R: true of x
+  alone. The text's per-row constants (§3: +0.0145 at XSC's row) would put this row near −27.686 (estimated). No printed
+  figure rests on the present pin, since 𝒢^Φ moves it to −28.31 anyway⟧. At the cap level 𝔰₁ is as large as it can be at
+  that row, and a larger x only adds cost. The cap levels of the neighbouring rows (0.7597 at s_b = 10⁻³) lie within
+  0.0003 of a level XF1 has (0.76). In (2, ·) the floor does not bind and the rule's levels are unchanged, so nothing
+  moves.
 - **SCOPE-R's needed value is re-derived (computed, deduced).** The level at which 𝔰₁ meets its cap is
   x = cap·0.625K₃/(1 − cap). That gives 0.7597 at K₃ = L = 7,002.10 (s_b = 10⁻³, COMB27's row, SCOPE-R's figure) and
   0.753451 at the KF1 row's L = 6,944.90 (s_b = 3·10⁻⁴), which is the level XF1 added and the rule took.
@@ -336,7 +380,8 @@ the row's ϱ is incidental. The recorded front shows how much ϱ another row car
 slightly lower one. Three rows are given:
 - the rule row;
 - the **same-floor row**: the largest ϱ among rows whose f/10 rounds down to the rule row's two decimals, as COMB27
-  pinned (2, D*);
+  pinned (2, D*) ⟦R: the same criterion, not the same search. P-APPC2 1361–1364 took the pins' θ, whose pair was the
+  looser as printed⟧;
 - the **next-floor row**: the same, one hundredth of f lower.
 
 
@@ -391,6 +436,10 @@ So at the slack's far end the f pins fall by a further 0.03–0.07 decades, and 
 0.05 (incidental). Rounded down, the slack moves the f pins by 0.01–0.05: (1, D_A) −21.13 → −21.14 to −21.16;
 (2, D_A) −19.98 → −19.98 to −20.01; (1, D*) −28.31 → −28.32 to −28.35; (2, D*) −24.98 → −25.03 to −25.05.
 
+⟦R⟧ **The slack is not an envelope of the text's forms.** It leaves 𝒞_f unchanged, which R-PHI-C shows can move
+f by up to 0.16. And its far end, ×1.08 on the face integrals (0.033 decades), is below the 0.08 by which the text's
+S_F stands above the record in D_A (§5).
+
 **The front: what a hundredth of f buys in ϱ_t (computed, C7p; largest ϱ/10 among rows with f/10 at least the pin).**
 
 | case | f at the rule row's floor | −0.01 | −0.05 | −0.10 | further |
@@ -416,9 +465,11 @@ computed).**
 | (2, D*) | −24.70 / −24.66 | C7 −25.13 / −25.01; C7r −24.98 / −25.00 | C7r −0.28 / −0.34 | −25.03 to −25.05 / −25.01 to −25.03 | — |
 
 **Every present f pin falls, by 0.28–0.61 decades (computed).**
-- Against XSC, C7's f falls by 0.505, 0.446, 0.612 and 0.434. Of that, 𝒢^Φ alone is 0.508, 0.428, 0.617 and 0.473 (§4).
+- Against XSC, C7's f falls by 0.505, 0.446, 0.612 and 0.434. Of that, 𝒢^Φ alone is 0.508, 0.428, 0.617 and 0.473 (§4)
+  ⟦R: the last is Δ log₁₀ 𝒞_f; f itself moved by 0.457, the rule re-choosing x⟧.
 - The rest (K₃, the slabs, the finer grid and the rule's re-choice) moves f by −0.018 to +0.039.
-  - In D_A that rest is §5's (d) almost exactly: +0.005 and −0.018, plus §2's −0.002 in (1, D_A).
+  - In D_A that rest is §5's (d) almost exactly: +0.005 and −0.018, plus §2's −0.002 in (1, D_A) ⟦R: with the text's
+    faces (1, D_A)'s (d) is −0.066 (computed (R)), and (2, D_A)'s about −0.07 (estimated)⟧.
   - In D\* the slabs move nothing (§5). The rest, +0.005 and +0.039, is the rule re-choosing its row under 𝒢^Φ. In
     (1, D\*) it moves to θ 0.8125. In (2, D\*) it takes the cap level x = 0.467444 that §6's grid added, which XF1 did
     not take without 𝒢^Φ.
@@ -428,13 +479,37 @@ computed).**
 ϱ_t falls by up to 0.62 at the rule row. The same-floor rows recover all of it in (1, D_A) and more in (2, D_A) with
 C7r. In every case the front offers far more ϱ_t for a little f.
 
+⟦R⟧ **C7 with the text's faces, (1, D_A) (computed (R): RC7cr).**
+- The evaluator is levelM_pf7c.py: the report's levelM_pf7.py with the switches `corner` and `tauw`, every other
+  setting C7p's.
+- The lists are restricted to θ 0.625, 0.6875, 0.75, ϑ₂ 0.03, s_b 3·10⁻⁴ and split 0.99, 0.9, 0.8, which hold C7p's
+  rule, same-floor and front rows. The four list maxima are set to C7p's values, the device of §3 that reproduces a
+  full-rule row exactly (re-run: RR5).
+- A full-rule run did not finish in 90 minutes under the present load.
+- The full rule's max-min is at least the restricted one's, so its f target is −21.20 or higher.
+
+Each run's rows at its own floor:
+
+| row | C7p, full rule (the report) | RC7cr, the text's faces (restricted) | (2,1) margin, C7p → RC7cr |
+|---|---|---|---|
+| rule | −21.12201 / −21.08148 [−21.13 / −21.09] (θ 0.75, split 0.99, x 0.25) | −21.19323 / −20.94121 [−21.20 / −20.95] (θ 0.75, split 0.99, x 0.17) | 0.64 → 0.78 |
+| same-floor | −21.12633 / −20.36570 [−21.13 / −20.37] (θ 0.625, split 0.99, x 0.45) | −21.19661 / −20.25430 [−21.20 / −20.26] (θ 0.625, split 0.99, x 0.35) | 1.36 → 1.47 |
+| next-floor | −21.12633 / −20.36570 [−21.13 / −20.37] (θ 0.625, split 0.99, x 0.45) | −21.20539 / −20.24386 [−21.21 / −20.25] (θ 0.625, split 0.99, x 0.34) | 1.36 → 1.48 |
+| floor − 0.05 | −21.16929 / −19.43547 [−21.17 / −19.44] (θ 0.625, split 0.9, x 0.45) | −21.24746 / −19.36821 [−21.25 / −19.37] (θ 0.625, split 0.9, x 0.34) | 2.29 → 2.36 |
+| floor − 0.10 | −21.22578 / −19.20356 [−21.23 / −19.21] (θ 0.6875, split 0.8, x 0.27) | −21.28886 / −19.22148 [−21.29 / −19.23] (θ 0.6875, split 0.8, x 0.25) | 2.52 → 2.50 |
+
+So f falls by 0.071 at the rule row and 0.070 at the same-floor row, which matches the face integrals at XSC's row
+(−0.0707). ϱ_t rises by 0.11–0.14 there, as the rule re-chooses x, and the (2,1) margin at the rule row becomes 0.78.
+The f pin −21.13 is out of reach with the text's faces. (2, D_A) was not re-run; from its face integrals its f falls
+by about 0.05 (estimated).
+
 ## 8. The production's margin (item 8)
 
 **What is running (read: S/prodprep/cfg/s1A.cfg, run_s1A/finish.log and check_00/ACCEPTED.md).**
 - Case (1, D_A), layout B, p = 52 (q = 10⁻⁵²), M = 184, p_ξ/p_v = 26/39.
 - (N_o, N_i) = (9, 25) in segment 0 and (9, 50) in segments 1–5.
 - Segment 0 (480 cells) was accepted at 03:12 UTC by the coordinator's recorded decision. Its cell criterion failed at
-  3 cells by less than one decade; the hand-off agrees with the quad-double reference to 7.2·10⁻⁴².
+  3 cells, by up to 1.09 decades ⟦R⟧; the hand-off agrees with the quad-double reference to 7.2·10⁻⁴².
 - Segment 1 is running. No certificate of the production exists.
 
 **What its certificate B^ϱ will consist of, by part (read from B-SOLV §12, 12.L and 12.M, except where marked):**
@@ -453,7 +528,10 @@ nothing can go without a larger p: that is the part the running production fixes
 **Margins in (1, D_A) (computed from the figures above).** The per-element targets are ϱ_ij = ϱ_t/(2𝒢^ϱ_ij), with
 P-RES2's factors on layout A: 10^0.527, 10^0.324, 10^2.187 and 10^1.830 (read). The table gives log₁₀ of ϱ_ij against
 the expected B₃ = 1.2·10⁻²⁴, then against the floor 10⁻²⁵ that p = 52 fixes. "× 3.8" subtracts B-SOLV's chart factor
-at order 3 (log₁₀ 3.8 = 0.58), in case the certificate's derivatives need it.
+at order 3 (log₁₀ 3.8 = 0.58), in case the certificate's derivatives need it. ⟦R: They do not: 𝒢^ϱ_ij is formed with
+the element's chart t, σ (P-APPC2 1219–1221), and lem:tl5-hfphi-residual's n_α carries |t_(α₁b)| |h′|^(−α₂). So the
+chart factor is already in 10^2.187, and the "× 3.8" columns count it twice. Read the margins without them. With the
+text's faces, the rule row of RC7cr gives 0.78 at (2,1).⟧
 
 | ϱ_t pinned at | (2,1): ϱ_21 | margin to 1.2·10⁻²⁴ (× 3.8) | to the p-floor | (2,2): ϱ_22 | margin (× 3.8) | to the p-floor |
 |---|---|---|---|---|---|---|
@@ -468,9 +546,10 @@ at order 3 (log₁₀ 3.8 = 0.58), in case the certificate's derivatives need it
   strictest per-element ϱ_ij of any row above (deduced from B-SOLV's figures). p need not change; whether the production
   meets the targets turns on the own part.
 - **What is at stake is the own part.** At C7's rule row ϱ_21 is 5.3·10⁻²⁴, and the own part expected at B-SOLV's
-  sizing is ≈ 10⁻²⁴. That leaves 0.6 decades, and nothing if the chart factor applies in full. The same-floor row, the
-  global chart or a row a few hundredths lower in f each restore 1.2–2.5 decades (estimated: the own parts are not
-  certified at M = 184).
+  sizing is ≈ 10⁻²⁴. That leaves 0.6 decades ⟦R: the chart factor is already in the factor. What can still lower ϱ_21 is
+  R-PHI-C's allowance (up to 0.27, not measured in D_A), PHI-G's layout-B factor on the production's ĝ, and the text's
+  faces (§7, RC7cr)⟧. The same-floor row, the global chart or a row a few hundredths lower in f each restore 1.2–2.5
+  decades (estimated: the own parts are not certified at M = 184).
 - **(1,1) and (1,2)** have 2.3 and 2.5 decades even at the rule row (factors 10^0.527 and 10^0.324). Their layout-B
   overlaps were not done by B-SOLV.
 - **f does not bind.** B^Ξ_ij ≤ μ²Λ₄ ≈ 1.7·10⁻²⁹ at μ = 10⁻⁵ on the M = 124 reference's v-strip, the largest weighted
@@ -484,9 +563,9 @@ at order 3 (log₁₀ 3.8 = 0.58), in case the certificate's derivatives need it
 p = 52 its margins should be at least (1, D_A)'s (estimated).
 
 **D\*: what can be said without a production (deduced, unless marked).** No D\* solve exists. B-SOLV sized it from
-(1, D_A): the quantum part needs Λ₃/q ≈ 10²⁷–2·10²⁸ (read, B-SOLV §12.L), and Λ₃ ≤ ϱ_ij/10 then fixes p. The table gives
-the worst element's ϱ_ij, which is (2,1) in (2, D\*) and (3,2) in (1, D\*), with P-RES2's factors 10^3.492 and 10^3.966
-(read). It also gives the p that element needs.
+(1, D_A): the quantum part needs Λ₃/q ≈ 10²⁷–2·10²⁸ (read, B-SOLV §12 item 5 ⟦R⟧), and Λ₃ ≤ ϱ_ij/10 then fixes p. The
+table gives the worst element's ϱ_ij, which is (2,1) in (2, D\*) and (3,2) in (1, D\*), with P-RES2's factors 10^3.492
+and 10^3.966 (read). It also gives the p that element needs.
 
 | case | ϱ_t pinned at | worst ϱ_ij | p needed (worst element) | other elements |
 |---|---|---|---|---|
@@ -504,7 +583,9 @@ the worst element's ϱ_ij, which is (2,1) in (2, D\*) and (3,2) in (1, D\*), wit
 | | −25.55, C7's front at f = −28.81 | −29.52 | 58–59 | 55–59 |
 
 - **B-SOLV's p ≈ 55–56 and 58–59 were sized against the targets then in force** (read): 10^−26.01 for (2, D\*) and
-  10^−29.10 for (1, D\*), compared with the certificate directly. With today's pins divided by P-RES2's worst 2𝒢^ϱ_ij,
+  10^−29.10 for (1, D\*), compared with the certificate directly ⟦R: these are G0v's targets, from B-SOLV's "state at
+  02:00". §12 item 5 sized p against G0t's 10^−26.10 and 10^−29.17, so the shortfall is 2.05 and 2.33 decades and the
+  p ranges do not change⟧. With today's pins divided by P-RES2's worst 2𝒢^ϱ_ij,
   the worst element's target is 2.1 and 2.4 decades lower (computed). So at the present pins the worst element needs
   **p ≈ 57–58 and 60–61, two more than B-SOLV's sizing** (deduced). C7 adds one more in (1, D\*) and none in
   (2, D\*).
@@ -512,14 +593,19 @@ the worst element's ϱ_ij, which is (2,1) in (2, D\*) and (3,2) in (1, D\*), wit
   that is 0.50 decades of f below C7's rule row in each case (computed).
 - **The (1, D\*) interior floor is the closer limit.** B-SOLV expects ≈ 10⁻³³ once the N₁ data are converged (deduced
   there, not measured). Against C7's worst ϱ_ij of 10^−32.02 that leaves 1.0 decade, and 0.9 with the slack. B-SOLV's own
-  figure was 3.5 decades, against 7.9·10⁻³⁰. In (2, D\*) the margin is 4.5 decades or more.
+  figure was 3.5 decades, against 7.9·10⁻³⁰. In (2, D\*) the margin is 4.48 decades or more ⟦R⟧. ⟦R: With R-PHI-C's
+  +0.042 on the (1, D\*) factor, the worst ϱ_ij at C7's rule row is −32.06, and the floor's 1.0 becomes 0.96 (deduced).
+  Under the quantum part's own rule Λ₃ ≤ ϱ_ij/10 the floor leaves nothing.⟧
 - **The f side in D\* is not measured.** No D\* Λ₄ exists. The weights help, since μ is 10⁻⁶ and 3·10⁻⁶ against 10⁻⁵ in
   (1, D_A) (read). Suppose D\*'s Λ₄ were no larger than (1, D_A)'s 1.7·10⁻¹⁹ (an assumption, not a measurement).
   Then the weighted term μ²Λ₄ would be ≈ 10^−30.8 in (1, D\*) and 10^−29.8 in (2, D\*), 2.5 and 4.7 decades below C7's f
   (estimated). In (1, D\*) that is close enough that f could bind before ϱ does.
 - The per-element factors used here are P-RES2's, on each case's own layout (read). The production layout for D\* (B,
   per B-SOLV) may move the other elements' factors, but not the worst one's. That factor is the case's maximum over every
-  node (read, meas_tables), and whichever element holds the maximising node attains it in any layout (deduced).
+  node (read, meas_tables), and whichever element holds the maximising node attains it in any layout (deduced). ⟦R: The
+  factor is taken over the element's use set U_ij (P-APPC2 1219–1221; P-RES2 took the maximum over its nodes). Layout B
+  moves box ends only, so the use sets are the same. What can move the factor is node against supremum (+0.042 at (1,
+  D\*)'s maximum node) and the background ĝ.⟧
 
 ## 9. What could not be settled
 
@@ -545,17 +631,26 @@ the worst element's ϱ_ij, which is (2,1) in (2, D\*) and (3,2) in (1, D\*), wit
    element charts. Whether moving to g raises them, and by how much, is not measured.
 7. **The per-element factors were taken on layout A.** P-RES2's 2𝒢^ϱ_ij are maxima over layout A's element boxes. Layout
    B's boxes are inside A's at the moved ends, so A's factors bound B's if the factor is a supremum over the box. But
-   P-RES2 measured them at nodes (deduced).
+   P-RES2 measured them at nodes (deduced). ⟦R: The argument is from the wrong set. The factors are maxima over the
+   nodes of the use set U_ij, not the box, and layout B leaves the use sets unchanged. What is open is node against
+   supremum and the production's ĝ in place of P-RES2's provisional background (R-PHI-C F1), which PHI-G measures.⟧
 8. **The text's per-row constants are not in the item-7 runs.** §3's offset (0.008–0.016 decades) was measured only at
    XSC's rows. The item-7 figures carry the list maxima, as COMB27's records do.
 9. **The chart factor between B-SOLV's (t, σ, x)-derivatives and the certificate's.** B-SOLV allowed up to ×10 and
-   measured the chart factors at ≤ 3.8 at order 3 (read). §8's margins are given without it and with ×3.8.
+   measured the chart factors at ≤ 3.8 at order 3 (read). §8's margins are given without it and with ×3.8. ⟦R:
+   Withdrawn. The chart factor is inside 2𝒢^ϱ_ij (lem:tl5-hfphi-residual (a), n_α), so the ×3.8 margins count it twice.⟧
 10. **D\* has no solve.** No D\* production, reference or pilot exists. §8's p ranges are deduced from B-SOLV's
     Λ₃/q, which was measured in (1, D_A), and from its deduced interior floor. Two further gaps:
     - The f side in D\* rests on an assumption about Λ₄.
     - B-SOLV sized p ≈ 55–56 and 58–59 against targets that were then 2.1 and 2.4 decades looser than today's
       worst-element targets. At the present pins that sizing falls short by about two orders of p (deduced). The short
       qd pilots B-SOLV proposed (Λ₃/q at the rule's degrees and the converged inter-element floor) would settle this.
+11. ⟦R⟧ **The faces with the text's weight and corner.** The tau switch keeps φ(u, v) and misses the inner face's
+    corner. With both repaired (RC7cr), (1, D_A)'s f moves by −0.071 (computed (R)). (2, D_A) is estimated at
+    −0.05, and D\* does not move. The strip (item 3) is still inside.
+12. ⟦R⟧ **𝒢^Φ as enclosures.** Every 𝒢^Φ here is a P-RES2 node float. R-PHI-C measured the text ×0.953 at k = 3 at
+    one node, and up to +0.16 on log₁₀ 𝒞_f with the present enclosures. So every f can fall by up to 0.16 more. The
+    factor of ϱ_t can rise by +0.042 at (1, D\*)'s node, and an element's allowance can fall by up to 0.27 decades.
 
 ## 10. Files (all under S/pflt/; md5, first eight hex digits)
 
