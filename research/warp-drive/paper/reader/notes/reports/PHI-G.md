@@ -1,5 +1,15 @@
 # PHI-G report: production's ĝ as the background of the 𝒢^Φ code
 
+**[R-PHI-G] Reader's fixed copy.** This is PHI-G's report with the corrections of the review R-PHI-G
+(`S/reader/reviews/R-PHI-G.md`) applied. Each changed passage is marked [R-PHI-G]; nothing else is changed. The original
+is `S/reader/reports/PHI-G.md` (md5 06200aa761802dd67825daf8eb8d5779). R-PHI-G derived ĝ independently and found §1
+exact; re-ran tests (a), (b), (c) and (b)'s negative control on the final module with identical output; tested the
+enclosures against an evaluator that shares nothing with prodbg or prodfl, on thin cells and on the production's own
+cover cells, with its negative control; re-checked segment 0's element file with its own reader; and found no enclosure
+that is not a bound. The module the recipe of §7 now runs is the reader's fixed copy `S/rphig/code_fix/prodbg.py` (md5
+0cb8e30e): it takes a NaN as +∞ in every maximum and says so, prints 𝒢^ρ rounded up, and binds case.txt to the
+configuration through the hand-off digests.
+
 **Ground rules held.** I edited no repository file and committed nothing. I read the branch ccr-af9edcf6-9a60sz at
 6d084603, and the tree is clean. I did not read method/, drive/, extracted/ or recovered/. All work is in `S/phig/`,
 with a running log in `S/phig/NOTES.md`.
@@ -40,8 +50,11 @@ S = `/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab
     The enclosures contain rule's values and the full ĝ at 192 nodes, 100 of them on strips. They also contain the
     assemble step's spot values and the corner sums S1, S2 and S0 of all 20 blocks.
   - **(b)** All 20 jet coefficients of all five fields at 20 points lie inside the enclosures against both mpmath finite
-    differences and an independent float evaluation: 4,000 comparisons, 0 outside. The negative control without the
-    blend fails at every strip point.
+    differences and a float evaluation by the definition's sum over all elements: 4,000 comparisons, 0 outside.
+    [R-PHI-G] Both take the layout table and the integers from prodbg; an evaluator that shares nothing with prodbg
+    (R-PHI-G's `myghat.py`) agrees on thin cells (800 values, 3,200 jet coefficients) and on the production's own cover
+    cells (720 values and 14,400 jet coefficients in 36 cover cells), 0 outside. The negative control without the blend
+    fails at every strip point.
   - **(c)** phic.gphi_cells on production's ĝ completes, and its 𝒢^Φ enclosures contain gres5's floats at both points
     tested, at ×1.00–1.08 on Gmax and ×1.00–1.18 on Gw.
 - **Segment 0's real element file passes every check (§4).**
@@ -50,13 +63,21 @@ S = `/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab
     canonical strings.
   - It holds 30,414 records, exactly the node ownership computed in arb: 87 ξ-nodes × 137 for the elements (1, ·) and 24
     × 137 for (2, ·).
-  - Its values follow the conventions above and agree with PHI-C's provisional background to 4–6 digits (float).
+  - Its values follow the conventions above and agree with PHI-C's provisional background to 3.4–5.8 digits (float).
+    [R-PHI-G] (was 4–6)
 - **At the production's sizes the module fits in memory, but costs more than PHI-C's rate (§5).** This was measured on
   synthetic coefficients of the production's shape, 105 × 137 × 185 per field.
-  - Peak resident memory is 1.5–1.8 GB for batches of 8–12 cells.
+  - Peak resident memory is 1.5–1.8 GB for batches of 8–12 cells. [R-PHI-G] The recipe's worst batch, 12 side-A cells
+    meeting the corner, measured at production size with the synthetic amplitudes scaled by 10⁻⁶: 1.97 GB, above the
+    interior batches' 1.5–1.8 (`S/rphig/code_fix/t_trace.py Csmall`); on tB2's own blocks 1.51 GB. With t_prof's
+    amplitudes phic refuses that batch (`TMK pow: range reaches 0`): independent random neighbours make G′ − G_ij as
+    large as the perturbation itself, so this set-up takes only interior batches through phic.
   - phic costs 17.6–21.8 CPU-s per interior cell, against PHI-C's 9–10 with the provisional table:
     - production's background takes 4.6–5.1 CPU-s of that;
-    - phic's own work takes 13–15 CPU-s.
+    - phic's own work takes 13–15 CPU-s. [R-PHI-G] That is not production's ĝ: paired in one process, phic's own stages
+      cost 12.5–13.9 CPU-s per cell on either background, and PHI-C's provisional cell costs 13.0–13.9 today;
+      production's ĝ adds only its own calls, 4.8–5.3 per interior cell. Like for like an interior cell costs about 1.3
+      times the provisional's (17.3–18.2 against 13.0–13.9), and these are today's rates (§5).
 - **The element list depends on the tilt (§6).** It was decided in exact rational arithmetic.
   - At the program's tilt, κ = κ′ = 1/100, every element of every case needs targets.
   - At κ = κ′ = 1/4, three upper-row elements of the D* cases need none.
@@ -68,7 +89,8 @@ S = `/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab
   D_A) over the real case once `rule assemble` has written it.
   - It checkpoints after every batch.
   - It refuses to resume a checkpoint that another batch size, cover or case wrote. I found this hole and closed it
-    while checking this report (§2.2).
+    while checking this report (§2.2). [R-PHI-G] It also refuses another element, μ, k-range, K, nb or method (R-PHI-G
+    tried nine mismatches on the API and one on the command line: every one refused).
 
 ## 1. What ĝ is on U_ij (task 1)
 
@@ -156,13 +178,14 @@ are ∂_v R_s = f/2 and ∂_u R_s = −f/g, with f = 1 − R⁻² and g = 1 − 
 | `elements.py` | 3540b16cd52a1c73b45d519331961795 | task 4: the element list in exact rationals, cell counts and costs |
 | `realcheck.py` | be96d62fd953ffb2dafaa4dc246161b9 | float check of a case.txt against its element files |
 | `elemfile.py` | 6150d0c5643e2d2feeed1332c9ac3c74 | read-only memory-mapped reader of rule's element files |
-| `prodfl.py` | 736c426e01b4d5f13b41e485e6304c4e | float and mpmath evaluators of ĝ (tests only) |
+| `prodfl.py` | 736c426e01b4d5f13b41e485e6304c4e | float and mpmath evaluators of ĝ (tests only); [R-PHI-G] they take `LAYOUTS`, `VLAY` and `Case` from prodbg, so they do not check prodbg's transcription of the layout |
 | `gres_prod.py` | ad50281bbc4c576c4f39772673d75bfd | gres5, unchanged, with its background source replaced by prodfl's float jets |
 | `t_a.py`, `t_b.py`, `t_c.py` | fa4e2533, 3a4042eb, aa9b30ae | tests (a), (b), (c) of §3 |
 | `t_elem.py` | 0f6f816d | segment 0's element file (§4) |
 | `t_real.py`, `t_prof.py`, `t_stripfrac.py` | 3cd36892, 773be3a5, 9febeec8 | production-size cost and memory, strip fraction (§5) |
 | `t_lazy.py`, `ck_test.sh` | 8a2246e7, 3c7e71c2 | the block store; the checkpoint guard (§2.2, §3) |
 | `code/phic.py` | 22124672fdf976e7f4e34412b41f5f84 | phic, unchanged, copied from S/rphic/code_fix/ |
+| [R-PHI-G] `S/rphig/code_fix/prodbg.py` | 0cb8e30eaf989b55a3b7b0cb1e7dcd11 | the reader's fixed module: the aggregation, the print and the command line's binding of case.txt (§2.2, §7); everything else is a55e57a0 line for line |
 
 - `code/phic.py` is R-PHI-C's fixed copy of PHI-C's 024b7312. It differs from that file by:
   - an opt-in experiment (`PHIC_IRHO`), off by default;
@@ -205,6 +228,11 @@ Everything else uses the returned u-jets.
     that differs in any of them is refused rather than resumed, since batch numbers name cells only through the batch
     size and the cover.
   - An element counts as complete only when its finished batches cover every cell of the cover.
+  - [R-PHI-G] The element's numbers are maxima over batches and over k. a55e57a0 took two of them with Python's `max`
+    (lines 932–933), which drops a NaN that is not its first operand, so a cell whose bound came out NaN at k ≥ 1, or in
+    a later batch's 𝒢^Φ_w, would have left a finite 𝒢^ρ that is not a bound. The fixed module maps NaN to +∞ before
+    every maximum, reports such an element as `NO BOUND`, and refuses to aggregate a checkpoint with no finished batch.
+    phic's own `gphi_element` (phic.py 1173, 1181) has the same pattern; it is not on this module's path.
   - I added this guard after the tests of §3. Before it, a resume with another `--batch` would have mapped finished
     batch numbers to the wrong cells and could still have reported the element complete.
 
@@ -247,9 +275,13 @@ Everything else uses the returned u-jets.
   the global chart from decimal floats. The element's chart needs exact rationals and cells in (t_el, σ_el), which
   `elem_cells` here provides.
 - **C3.** `n_sup` takes h and h′ as floats, and `xi_derivs_ball`'s a is fl(1/500), bound at import.
-  - Passing fl_down(h) covers the h side.
-  - a enters with a relative error of 0.1875 U (computed exactly: |fl(1/500) − 1/500| = 0.1875 U · 1/500). phic covers
-    it, if at all, with its (1 + 64U) factor, which phic does not argue.
+  - Passing fl_down(h) covers the h side together with phic's (1 + 64U) factor: phic forms fl(1/h_down), which can round
+    below 1/h by half a unit. [R-PHI-G]
+  - a enters with a relative error of 0.1875 U (computed exactly: |fl(1/500) − 1/500| = 0.1875 U · 1/500). [R-PHI-G] Its
+    relative effect on ξ⁽ᵏ⁾ (k ≤ 3) is at most 6a²/((u + 1)² + a²) ≤ 2.4 × 10⁻³ times that, below 10⁻³ U (on (1, D_A),
+    where |u + 1| ≥ 1, below 10⁻⁵ U). With fl(1/h) and fl(1/h′) raised to at most the third power and at most three
+    float additions of positive terms, n_sup's float parts come to about 12 U relative at k ≤ 3, inside the (1 + 64U)
+    that phic applies (phic.py 403). (was: "phic covers it, if at all")
   - phic's own float operations in n_sup (μ^e, (1/h′)^k, the sums) are phic's item, not this module's.
 
 ## 3. Tests on a complete small case (tB2)
@@ -283,6 +315,14 @@ coefficient of order up to 3 in (u, v, x), for all five fields:
   D_2h|: 2,000 comparisons, 0 outside, worst ratio 0.186.
 - **b2.** Against prodfl's float jets, which use the definition's sum over all elements and not prodbg's overlap form:
   2,000 comparisons, 0 outside, worst ratio 0.005.
+- **[R-PHI-G] b3.** prodfl takes the layout table, the v-layout and the parsed integers from prodbg (prodfl.py 23,
+  29–32, 55–64, 169–174), so b1, b2 and a2's full ĝ do not check prodbg's transcription of c, d, c′, d′ or the boxes.
+  R-PHI-G's `myghat.py` (own parser, own layout typed from def:appc-layouts, the seed in lem:tl5-seed's original form,
+  mpmath at 90 digits) does: 800 values at 160 points and 3,200 jet coefficients at 32 points on thin cells, 0 outside,
+  worst ratio 0.186 (`t_mine.py`); on the production's own cover cells at PHI-C's widths, 720 values at 144 points and
+  14,400 jet coefficients in 36 cover cells (nine per element: corner, strip and interior), 0 outside, worst ratio 0.94
+  (`t_wide.py`). Without the blend, the thin-cell test fails at every strip point and the cover-cell test at 22 of its
+  28 strip and corner cells, none of its interior ones.
 
 The Taylor-model remainders run from 10⁻¹⁴ in the interior to 6 × 10⁻¹⁰ at the corners. **Negative control:** with
 `PRODBG_MUTANT=noblend`, which drops the neighbour terms, 1,200 of 2,000 fall outside: every strip point fails and every
@@ -304,8 +344,8 @@ with p taken as gres takes it (`p_tables_x`), on thin cells at the x-nodes {−0
 Every enclosure contains its float. phic took 59–61 CPU-s for the three cells, gres 16–25 CPU-s, and the peak memory was
 0.82 GB.
 - gres5 printed an all-NaN warning for its variant v1 in its own diagnostic line. The comparison uses only v5.
-- t_c ran on the module before the memory changes of §2.3 and was not rerun. Those changes leave the enclosures
-  unchanged wherever t_a, t_b and t_lazy look (§2.3).
+- [R-PHI-G] t_c rerun on the final module (a55e57a0) gives the same ratios to four decimals (phic 62.1 and 69.3 CPU-s,
+  0.84 GB).
 
 **The command line on tB2:**
 - `prodbg.py check` checks the headers of three element files and three hand-offs against the configuration digest, and
@@ -332,8 +372,9 @@ CPU-s; the resident set reached 1.15 GB, of mapped file pages.
 - I computed node ownership exactly in arb at 300 bits: node a belongs to the first column with ξ_a ≤ XB[i+1], and
   segment 0 is columns 0–15. Elements (1, 1) and (1, 2) own ξ-nodes 0–86 (11,919 records each), and (2, 1) and (2, 2)
   own 0–23 (3,288 each). The file holds exactly these (a, b) sets.
-- Every decision in segment 0 is clear. The only node at a boundary is the last node of (2, ·), at XB[32] = ξ_e
-  (difference below 2 × 10⁻¹¹⁹), which belongs to column 31 either way.
+- Every decision in segment 0 is clear. The only node at a boundary is the last node of (2, ·), at XB[32] = ξ_e (an
+  exact tie: that node's ξ is m₂ + h₂ = −3421/500 = ξ_e; [R-PHI-G] was "difference below 2 × 10⁻¹¹⁹"), which belongs to
+  column 31 either way.
 - NXe = 185 = M + 1 everywhere. The order (e, a, b) is strictly increasing. There are no trailing bytes, and the longest
   value is 40 bytes.
 
@@ -347,8 +388,8 @@ CPU-s; the resident set reached 1.15 GB, of mapped file pages.
   A wrong node order or field interleave would not decay.
 - **4b. Against PHI-C's provisional background** (`g0/appC_R528_264_40_48.npz`). I compared Γ with (F_prov − F_seed)/(v
   − 1/2)⁴ at six nodes across all four elements. max|ΔΓ|/max|Γ| lies between 1.6 × 10⁻⁶ and 3.6 × 10⁻⁴. The real file
-  therefore holds the provisional background to 4–6 digits in the assumed field order, x order and normalisation. A
-  swapped field or reversed x would differ at O(1).
+  therefore holds the provisional background to 3.4–5.8 digits [R-PHI-G] (was 4–6) in the assumed field order, x order
+  and normalisation. A swapped field or reversed x would differ at O(1).
 - **check_00 holds no comparable values.** `S/prodprep/run_s1A/check_00/` holds the hand-off at column 16 against the
   quad-double line, plus the segment certificates. No element node lies on that line, so there was nothing there to
   spot-check element values against.
@@ -375,15 +416,22 @@ The split in the last two rows:
 - **The background.** It costs about 19 CPU-s per call of `cell_jets` almost whatever the number of cells. In each batch
   phic calls it once for the cells and once for the 32 p-table pieces of the rectangle.
 - **phic's own stages.** They cost 13–15 CPU-s per cell. PHI-C measured 7–9 per cell plus 25 per batch-side, about 10–12
-  per cell at 8 cells. I did not trace the difference. It may be load: these jobs ran at about 0.2 of a core against
-  PHI-C's 0.55.
+  per cell at 8 cells. [R-PHI-G] R-PHI-G traced it (`S/rphig/code_fix/t_trace.py AB`): in one process, one rectangle
+  each, phic's own stages cost 12.95 and 13.89 CPU-s per cell (sides A, B) on PHI-C's provisional table and 12.93 and
+  12.48 on production-size prodbg, stage by stage alike; the provisional table's calls cost 0.2–0.3 CPU-s per batch,
+  production's 38.7–42.2. So the difference from PHI-C's 10–12 is the machine as it now is (CPU-s per unit of work rise
+  when the other cores' jobs share caches and memory bandwidth), or the rectangle, not production's ĝ; PHI-C's rate
+  measured today is 13–14. The 18–23 per cell below is today's rate and should fall, by up to about a quarter, on a
+  quieter machine. (was: "I did not trace the difference. It may be load")
 
 **Per-cell rate.** I take about 18–23 CPU-s per cell, central value 20:
 - **Interior cells** cost 17.6–21.8.
 - **Strip cells.** A neighbour's polynomial, like the own one, costs about 20 CPU-s per call almost whatever the number
-  of cells: in row B, three neighbour calls took 58.7 s.
+  of cells: in the table's second row, three neighbour calls took 58.7 s. [R-PHI-G] (was "row B")
   - A strip side batch therefore pays about 40 CPU-s more, for its two calls (cells and p-table pieces), and about 120
-    at the corner.
+    at the corner. [R-PHI-G] Measured by R-PHI-G on the recipe's corner batch (12 cells over two boxes, synthetic
+    amplitudes × 10⁻⁶): background 252.8 CPU-s, phic's own 126.0; even if all of the 252.8 were surcharge, the element's
+    average would rise by 0.2 CPU-s per cell, so 18–23 stands.
   - At PHI-C's widths, 17 of the 81 (t, σ) rectangles of each 1A element lie on a strip (21.0 % of the cells;
     `t_stripfrac.py`, float). One of them is the corner.
   - Averaged over an element, that is about 1.2 CPU-s per cell.
@@ -391,7 +439,11 @@ The split in the last two rows:
 **Memory.**
 - (1, D_A) fits: with the block store, the resident quotients are one or two blocks rather than 406 MB.
 - The D* cases have tensors about twice as large, (153 or 137) × (185 or 201) × (up to 201). Their peak is estimated at
-  2.0–2.3 GB at batch 12 and was not measured. Use `--batch 8` there.
+  2.0–2.3 GB at batch 12 and was not measured. Use `--batch 8` there. [R-PHI-G] For (1, D_A) the worst batch is now
+  measured: 12 cells at the corner, 1.97 GB at production size (synthetic amplitudes × 10⁻⁶; above the 1.5–1.8 GB of the
+  interior batches) and 1.51 GB on tB2, so `--batch 12` stands there. The D* estimate above was scaled from interior
+  batches: the corner batch's peak is above theirs, so a D* corner batch of 12 could reach about 2.5 GB; `--batch 8`
+  there stands, and a corner batch is to be measured on the pilot.
 
 ## 6. The elements that need targets, and their cost (task 4)
 
@@ -436,35 +488,47 @@ Notes on the table:
 When segments 1–5 have ended and the production has run `rule assemble` for s1A, run the recipe below.
 - OUT is the directory holding case.txt, digests.txt and the element files, presumably `S/prodprep/run_s1A/out`. It is
   only read.
-- Everything is written under `S/phig/grho_s1A/` and `S/phig/grho_s1A.log`.
-- `S/phig/s1A.cfg` is my copy of the production's configuration. It has the same md5 as `S/prodprep/run_s1A/s1A.cfg` and
-  `S/prodprep/cfg/s1A.cfg` (19fcb095).
+- Everything is written under `S/rphig/grho_s1A/` and `S/rphig/grho_s1A.log`. [R-PHI-G] (was `S/phig/…`; the recipe runs
+  the reader's fixed module in `S/rphig/code_fix/`, never with `python3 -O`, which would remove the case checks that are
+  `assert`s; and a checkpoint is not to be resumed across a change of `prodbg.py` or `code/phic.py`, whose versions it
+  does not record)
+- `S/rphig/code_fix/s1A.cfg` [R-PHI-G] (a copy of `S/phig/s1A.cfg`) is my copy of the production's configuration. It has
+  the same md5 as `S/prodprep/run_s1A/s1A.cfg` and `S/prodprep/cfg/s1A.cfg` (19fcb095).
 
 ```
 echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj;
 S=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad;
-OUT=$S/prodprep/run_s1A/out; cd $S/phig && [ "$(free -m | awk '/Mem:/{print $7}')" -gt 4000 ] && OMP_NUM_THREADS=1
-OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 timeout 5900 nice -n 19 python3 prodbg.py grho --dir
-$OUT --cfg $S/phig/s1A.cfg --layout 1A --out $S/phig/grho_s1A >> $S/phig/grho_s1A.log 2>&1 ```
+OUT=$S/prodprep/run_s1A/out; cd $S/rphig/code_fix && [ "$(free -m | awk '/Mem:/{print $7}')" -gt 4000 ] &&
+OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 timeout 5900 nice -n 19 python3
+prodbg.py grho --dir $OUT --cfg $S/rphig/code_fix/s1A.cfg --layout 1A --out $S/rphig/grho_s1A >> $S/rphig/grho_s1A.log
+2>&1 ```
 
 **What the command does:**
 - It checks every element file's and hand-off's header digest against the configuration, and every digest of case.txt:
-  block sha256s, nonzero counts, S1, S2, S0, the four z's and the case sha.
+  block sha256s, nonzero counts, S1, S2, S0, the four z's and the case sha. [R-PHI-G] case.txt and digests.txt carry no
+  parameter digest, so this alone binds case.txt to the configuration only by its sitting in the same directory, and not
+  at all when --dir holds no element file or hand-off. The fixed module refuses such a --dir and requires digests.txt's
+  hand-off sha256s to be the header digests of the hand-offs in --dir; `rule assemble` checked those hand-offs against
+  the configuration before writing case.txt.
 - On the first run only, it parses case.txt and writes the quotients to `grho_s1A/blocks/` and
   `grho_s1A/case_cache.npz`. Later runs load these, after checking the case sha against digests.txt.
 - It runs phic over each element at μ = 1, k ≤ 3, at PHI-C's widths, in batches of 12 cells, checkpointing after each
   batch.
 
 **How to run it:**
-- Re-issue the same line until `grho_s1A.log` holds a line `element (i,j): G^rho = … over N of N cells` for (1,1),
-  (1,2), (2,1) and (2,2). A line marked `PILOT, PARTIAL` is not an element's number.
+- Re-issue the same line until `grho_s1A.log` holds a line `element (i,j): G^rho <= … (rounded up; float …) over N of N
+  cells` for (1,1), (1,2), (2,1) and (2,2). A line marked `PILOT, PARTIAL` is not an element's number. [R-PHI-G] Enter
+  the rounded-up number: a55e57a0 printed `G^rho = %.6g`, rounded to nearest, which can lie below the bound
+  (8.267321140779895 printed as 8.26732). A line marked `NO BOUND` means a cell's bound came out NaN or ∞: that element
+  has no number until the cell is found and rerun.
 - The 98-minute timeout ends a run, and the next one resumes from `grho_s1A/el_i_j_global.json`. A checkpoint written
   with another `--batch`, cover or case is refused, not resumed (§2.2).
 - If a run is killed while it writes `case_cache.npz` on the first pass, delete that file. The next run then parses
   again. A damaged cache fails loudly; it is never read as data.
 - The run needs about 26–33 CPU-hours in all.
-  - At the share these jobs had beside production (about 0.2 of a core), that is 130–165 hours of wall time, or 80–100
-    issues of the line.
+  - At the share these jobs had beside production (about 0.2 of a core), that is 130–165 hours of wall time, or 88–112
+    issues of the line. [R-PHI-G] (was 80–100: the timeout ends a run inside a batch, which is lost; at this share a
+    12-cell batch takes about 20 minutes of wall time, so each 98-minute issue loses about 10 on average)
   - Once production's `rule` has finished, a job's share should be nearer one core: 26–33 hours, or 16–20 issues.
 
 **Before the full run, the same line with:**
@@ -485,7 +549,10 @@ $OUT --cfg $S/phig/s1A.cfg --layout 1A --out $S/phig/grho_s1A >> $S/phig/grho_s1
   - rule's element files;
   - the assemble step's spot values and corner sums;
   - finite differences;
-  - an independent float jet evaluation;
+  - a float jet evaluation by the definition's sum over all elements (it shares prodbg's layout table and parser)
+    [R-PHI-G];
+  - [R-PHI-G] an evaluator that shares nothing with prodbg, by R-PHI-G (`myghat.py`), on thin cells and on the
+    production's own cover cells;
   - gres5's floats through phic.
 - One negative control that the tests must reject, and does.
 - Segment 0's file: checksum, header and counts exactly; values in float.
@@ -493,7 +560,9 @@ $OUT --cfg $S/phig/s1A.cfg --layout 1A --out $S/phig/grho_s1A >> $S/phig/grho_s1
 - Cost and memory at the production's shape on synthetic data.
 - That the memory changes and the block store leave the enclosures unchanged: bitwise for the block store (t_lazy); to
   the digits printed for t_a and t_b rerun on the final module.
-- That the checkpoint guard refuses a resume with another batch size, and resumes the same run (§3).
+- That the checkpoint guard refuses a resume with another batch size, and resumes the same run (§3). [R-PHI-G] R-PHI-G
+  tried the case, the cover, the element, μ, kmax, K, nb, method and the batch size on the API, and the element on the
+  command line: every one refused.
 
 **Not checked:**
 - **The real case.txt.** It does not exist yet. So nothing was checked against production's integers: neither the
@@ -503,7 +572,10 @@ $OUT --cfg $S/phig/s1A.cfg --layout 1A --out $S/phig/grho_s1A >> $S/phig/grho_s1
 - **gres coverage.** The comparison with gres covers two points on thin cells with NPH = 4. No float comparison was made
   at PHI-C's widths.
 - **The D* cases' memory and cost.** These are estimates, and those layouts are provisional.
-- **The excess in phic's own stages** at production size (13–15 against 10–12 CPU-s per cell) was not traced.
+- [R-PHI-G] **The excess in phic's own stages** at production size (13–15 against 10–12 CPU-s per cell): traced by
+  R-PHI-G. phic's own stages cost the same on either background (12.5–13.9 CPU-s per cell, paired in one process); the
+  difference from PHI-C's 10–12 is the machine's present state or the rectangle, not production's ĝ
+  (`S/rphig/code_fix/t_trace.py AB`).
 - **phic's float items in n_sup (C3).** They are phic's and were not re-argued.
 - **The rates and κ.** The rates a_o, a_i, and so the values φ_ij, are not fixed anywhere I read. Nor is the κ the paper
   will fix; I used the program's 1/100.
@@ -517,7 +589,11 @@ $OUT --cfg $S/phig/s1A.cfg --layout 1A --out $S/phig/grho_s1A >> $S/phig/grho_s1
 1. **Run (1, D_A)** on the real case.txt with the recipe of §7 once it is assembled. This is about 26–33 CPU-hours.
    Enter 𝒢^ϱ_ij and ϱ_ij = ϱ_t/(2𝒢^ϱ_ij) with the certificates [[pending:computational-appc-targets]].
 2. **Pilot the widths first.** Compare two batches at the global widths against two at the element's own widths on
-   production's ĝ, and pick the cover from that. PHI-C's F3/F4 were measured on the provisional background.
+   production's ĝ, and pick the cover from that. PHI-C's F3/F4 were measured on the provisional background. [R-PHI-G]
+   The pilot of §7 (`--batches 2`: side A first, cells in index order) reaches the corner in (2, 2) only, the ξ-strip in
+   (2, 1), the v-strip in (1, 2), and neither strip in (1, 1) (`S/rphig/code_fix/t_pilot_kinds.py`). On tB2 the corner
+   batch's 𝒢^Φ_3 is 277 against 8.27 on the strip pilot, so the corner can set an element's number: read the comparison
+   in (2, 2), or pilot a corner batch of each element.
 3. **Cheaper runs.** None of these is needed for correctness:
    - share each rectangle's jets and p-tables between its two side batches (phic's `jets=` and `ptab=` arguments allow
      it). This saves about 2.4 CPU-s per cell of about 20;
@@ -525,7 +601,7 @@ $OUT --cfg $S/phig/s1A.cfg --layout 1A --out $S/phig/grho_s1A >> $S/phig/grho_s1
      dropped tail. A background call's cost is mostly work over the whole tensor: a call costs about the same for 8
      cells as for 32;
    - give one background call several rectangles, for the same reason;
-   - trace phic's own excess.
+   - trace phic's own excess. [R-PHI-G] Done by R-PHI-G: it is not production's ĝ (§5).
 4. **The D* cases.** When their parameters are fixed:
    - rerun `elements.py` (the list depends on the layouts and on κ);
    - run with `--batch 8`;
