@@ -2,7 +2,7 @@
 
 **Final build (2026-11-20).** Every chapter CONFIRMED. PAPER.md assembled (4,579 labels, 0 problems; paper lint 0 hits; md5 ed137936047ddf5c5bd45a2fe9fe4fa3); PDF 1,948 A4 pages, no element over the measure, committed as research/warp-drive/paper/pdf/FIVE-DIMENSIONAL-VAIDYA-READERS-EDITION.pdf.
 
-## Work in progress (2026-12-06, 19:35 UTC)
+## Work in progress (2026-12-06, paused at 21:30 UTC for the weekly usage limit)
 
 **Merged since the resumption** (chapter 87: 12,077 lines, md5 134adfed, 5,511 labels, 661 crosswalk rows; lint 0 hits;
 assemble --check 0 problems; the in-memory check [] 0):
@@ -62,18 +62,24 @@ exact and reproducible; counts for the other cases should be measured with the p
 four cases (RIG-COND), and the fast engine (RIG-FAST, audited by RIG-AUD2; its fixes adopted). Reports in notes/reports/
 and notes/reviews/.
 
-**Running.**
-- PHI-F, since 13:15 UTC: the 𝒢^Φ code made fast and tight enough for the full runs: the reader's form of ρ⁻¹ checked at
-  the hottest cells and on the second chart, wider cells in t, σ and x, and a faster path at the case μ in which the
-  small words are bounded rather than built, with a proof of the bound; target about 520 CPU-hours for the inputs to
-  𝒞_f, against 1,440.
-- WPF, WPP, WPE and WPH, since 19:35 UTC: the rest of the proved evaluation that can be built before the jets pass, with
-  stub letters and couplings through the slab machinery's one provider interface, each validated against the evaluator
-  in all four cases. WPF: the first-order constants, the recovery and W in their round-27 forms. WPP: the counts and the
-  products of level four. WPE: the rates, first measuring in float whether the evaluator's rates pass the text's
-  admissibility test and with what margin (the one package graded high risk, since a failure moves every target), then
-  the rates on τ and the proved test. WPH: the closing, the targets and the re-pin by the appendix's rule, so that the
-  re-pin is a run.
+**Paused (author's request, 2026-12-06, 21:10 UTC; the weekly usage at 99 %).** No agent is active. WPF, WPP, WPE, WPH
+(started 19:35 UTC) and PHI-F were stopped and their jobs killed; their code, notes, briefs and records are on the
+checkpoint branch (commit 8ef9a58, scratch/pause-1206/, 6,055 files; the README there lists what is in it and the 99
+files over 5 MB left out, all regenerable), and WPF's interim report is notes/reports/WPF.md ((1, D_A) validated, three
+cases to run). The production and the reference rerun go on while the container lives, the watcher pushing each segment
+as it ends; their state at the pause is being pushed to the checkpoint branch (from 21:25 UTC): the reference's
+checkpoint (2.03 GB in 95 MB parts, with its md5) and segment 1's finished cell files, from which the rule resumes. To
+give both runs room, the author approved deleting 5.6 GB of reviewers' working trees from November in the session
+scratchpad, all from finished, merged work.
+
+**To resume.** (1) If the container was reclaimed: restore from the checkpoint branch (the reference: `cat
+s1C.ckpt.part* > s1C.ckpt`, check the md5, restart the solver from it; the production: segment 0's hand-off from
+handoffs/s1A/, segment 1's cells into run_s1A/out/seg_01/, then the scripts in prodprep/prod/: seg_launch.sh 1, which
+resumes from the cells, and the watcher auto_chain.sh); otherwise read auto_chain.log and the logs. (2) Relaunch WPF,
+WPP, WPE, WPH and PHI-F with their briefs and the instruction to read their NOTES.md first and continue in a copy of
+their directory; WPE's jobs must keep under 2.5 GB. (3) Then a reader for each, as before.
+
+**Running at the pause (no agent active; the two runs continue while the container lives).**
 - The reference rerun s1C_r (layout B, M = 184): 14 of 30 columns done, about 4.7 h per column.
 - Production of (1, D_A). Segment 0 is done (480 cells in 33.8 h; element file 1.12 GB): the hand-off check and the
   element file's checksum pass, and the hand-off agrees with the quad-double reference to 7 × 10⁻⁴² (its accuracy). The
