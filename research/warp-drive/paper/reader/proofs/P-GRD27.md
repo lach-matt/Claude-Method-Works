@@ -178,7 +178,7 @@ the rows, a jet ξ_K, K = ZK′, enters once for each pair (C, k) with C∖k = K
 times; hence ‖𝔉^=‖ ≤ μ^(1/2) ℳ^ℵ (L m′)^(1/2), and ‖𝔉‖ ≤ ‖𝔉^=‖ + ‖𝔉^<‖. For the counts, the rows JB have |JB| ≤ |B| + 2,
 and C∖k = K′ either deletes a letter of J, and then K′ = J′B with J′ determined by K′, as the words B have one length,
 and J is J′ with one of the six rotations put at one of its |J| ≤ 2 places, at most 12 pairs; or it deletes a letter of
-B, and then K′ = JB′ with B is B′ with a letter put at one of its |B| places, at most |B| pairs for one word, and at
+B, and then K′ = JB′, where B is B′ with a letter put at one of its |B| places, at most |B| pairs for one word, and at
 most b min(n, 7) for n words of length b, a place admitting at most seven letters and at most n words. For 𝔙, C is K′
 with one letter put at one of its |C| ≤ j places, at most j min(n, 7) pairs. The rows number 43, 43n and n. For the last
 bound, the row C of 𝔉, as a map from the family to its component C, has the norm at most μ^(1/2) a_C^ℵ + Σ_(|K|<|C|)
@@ -237,14 +237,14 @@ family over |I| = j of the nonlinear terms other than 𝔑^M_I is bounded by [[e
 [[eq:tl5-hfd-words]]: its norm is at most μ^(−j/2) Σ_(j′≤j) μ^((j−j′)/2) 𝔮_(jj′) (𝔠^(D,7)_(j′)(μ) 𝔰_P′ + 7^(j′/2)
 (𝔓^ℵ_(j′)(μ) + 𝔓′)) μ^(−3/2) 𝒥_g plus the part with ϱ that the proof uses. In Step 3, at each point, the quantities of
 orders zero and one are bounded by the zeroth- and first-order steps, which have no nonlinear terms and so take no
-factor of absorption ([[lem:tl5-hfpsi-point]]): 𝔰_P⁰ ≤ C_P⁰ e^(φ/2) Y_s plus a part with η₀ at most C_(P,0) η₀, and 𝔰_P′
-≤ C_P′ e^(φ/2) Y_s + C_(P,ϱ) ϱ + C_(P,0) η₀, the parts with ϱ and η₀ of these steps being at most those of 𝔰_P; so 𝔓′ ≤
-𝔎′ e^(φ/2) Y_s + 𝔎_ϱ ϱ + 𝔎₀ η₀, 𝔨_B 𝔰_P⁰ and 𝔰_P⁰ are at most 𝔨_B C_P⁰ e^(φ/2) Y_s + 𝔎₀ η₀ and C_P⁰ e^(φ/2) Y_s + 𝔎₀ η₀,
-𝔨_B 𝔰_P′ ≤ 𝔨_B C_P′ e^(φ/2) Y_s + 𝔎_ϱ ϱ + 𝔎₀ η₀, and 𝔓 ≤ 𝔎 e^(φ/2) Y_s + 𝔎_ϱ ϱ + 𝔎₀ η₀. Minkowski's inequality in the
-Euclidean norm over j gives the term with 𝔎^ℵ in place of that with 𝔎^D, and parts with ϱ and η₀ at most those with
-𝔎^D_ϱ and 𝔎^D₀, as each coefficient of ϱ and of η₀ in the inner sum is at most the one the proof of [[thm:tl5-hfd]]
-takes, by (b) of [[lem:tl5-hfaleph-kinds]]. With these two changes the proof of [[thm:tl5-hflambda4]] gives the
-conclusions.
+factor of absorption ([[lem:tl5-hfpsi-point]]): 𝔰_P⁰ ≤ C_P⁰ e^(φ/2) Y_s + C_(P,0)⁰ η₀, as in the proof of
+[[thm:tl5-hff]], and 𝔰_P′ ≤ C_P′ e^(φ/2) Y_s + C_(P,ϱ) ϱ + C_(P,0) η₀, the parts with ϱ and η₀ of these steps being at
+most those of 𝔰_P; so, as 𝔎₀ = max(C_(P,0)⁰ 𝔨_A, C_(P,0) 𝔨_B) and 𝔨_B ≥ 1, 𝔓′ ≤ 𝔎′ e^(φ/2) Y_s + 𝔎_ϱ ϱ + 𝔎₀ η₀, 𝔨_B 𝔰_P⁰
+and 𝔰_P⁰ are at most 𝔨_B C_P⁰ e^(φ/2) Y_s + 𝔎₀ η₀ and C_P⁰ e^(φ/2) Y_s + 𝔎₀ η₀, 𝔨_B 𝔰_P′ ≤ 𝔨_B C_P′ e^(φ/2) Y_s + 𝔎_ϱ
+ϱ + 𝔎₀ η₀, and 𝔓 ≤ 𝔎 e^(φ/2) Y_s + 𝔎_ϱ ϱ + 𝔎₀ η₀. Minkowski's inequality in the Euclidean norm over j gives the term
+with 𝔎^ℵ in place of that with 𝔎^D, and parts with ϱ and η₀ at most those with 𝔎^D_ϱ and 𝔎^D₀, as each coefficient of ϱ
+and of η₀ in the inner sum is at most the one the proof of [[thm:tl5-hfd]] takes, by (b) of [[lem:tl5-hfaleph-kinds]].
+With these two changes the proof of [[thm:tl5-hflambda4]] gives the conclusions.
 
 For the last claims, by [[lem:tl5-hfaleph-level]] (a) each of k₁^(j,ν′), k₁^(j,ν′,z), k₁^(j,ν′,p) and k₁^(j,ν′,r) formed
 with α_𝔄^(j,ν′,ℵ) is at most the one formed with α_𝔄^(j,ν′). Every constant with index Λ is nondecreasing in these
@@ -295,16 +295,16 @@ so Schur's factor (r/2)^(1/2) stays only on the part of the levels below; these 
 norms 𝔞_𝔄(B), 𝔞_𝔄(𝔚) and 𝔞_𝔄(𝔙), which enter the constants as they are, and the constants change through the numbers k₁
 and, at N ≥ 6, 𝔐_n^(m) and 𝔐_r^(m) alone. [[thm:tl5-hfaleph4]] holds for every choice of options, as
 [[thm:tl5-hflambda4]] does, and for every choice its constants are at most those of [[thm:tl5-hflambda4]] with the same
-choice. The recursion of [[lem:tl5-hfxi-couplings]], the counts 𝔠^♮_n, 𝔠^D_n and 𝔠^(D,7)_n, 𝔎^D_ϱ, 𝔎^D₀, the products
-𝔑^M_I with S_M's coefficients, the zeroth-order constants, the recovery at p except through k₁ and the first-order
-constants, the thresholds, the weights, the forms and the rates are unchanged. [[lem:tl5-hfxi-theta]] holds for
-[[thm:tl5-hfaleph4]] and [[thm:tl5-hfaleph]] with the constants with index ℵ in place of those with index Λ, Θ_Ω, U_Ω
-and the choice of options being fixed with the other choices: α_𝔄^(j,ν′,ℵ) and the counts by kind involve neither 𝔰₁ nor
-𝔵^z, 𝔵^ψ and 𝔵^ψ_q, 𝔰₁ enters k₁^(j,ν′,z), k₁^(j,ν′,p) and k₁^(j,ν′,r) through (1 − 𝔰₁^v)⁻¹ as before, and C_P′ takes no
-factor of absorption, its entries C_P⁰ and C₁, and C_P^v, 𝔎 and 𝔎′, being formed with 𝔵^z, 𝔵^ψ and 𝔵^ψ_q as before; so
-these enter as [[rem:tl5-hflambda-what]] states, and (c), (d) and, for N ≥ 6, the proof of (g) hold as stated there. As
-for [[thm:tl5-hf]] and [[thm:tl5-hf4]], the hypotheses of [[thm:tl5-hfaleph4]] and [[thm:tl5-hfaleph]] are established
-in this paper for no background at 10 l5.
+choice. The recursion of [[lem:tl5-hfxi-couplings]], the counts 𝔠^♮_n, 𝔠^D_n and 𝔠^(D,7)_n, the forms of 𝔎^D_ϱ and 𝔎^D₀,
+whose constants are those with index ℵ, the products 𝔑^M_I with S_M's coefficients, the zeroth-order constants, the
+recovery at p except through k₁ and the first-order constants, the thresholds, the weights, the forms and the rates are
+unchanged. [[lem:tl5-hfxi-theta]] holds for [[thm:tl5-hfaleph4]] and [[thm:tl5-hfaleph]] with the constants with index ℵ
+in place of those with index Λ, Θ_Ω, U_Ω and the choice of options being fixed with the other choices: α_𝔄^(j,ν′,ℵ) and
+the counts by kind involve neither 𝔰₁ nor 𝔵^z, 𝔵^ψ and 𝔵^ψ_q, 𝔰₁ enters k₁^(j,ν′,z), k₁^(j,ν′,p) and k₁^(j,ν′,r) through
+(1 − 𝔰₁^v)⁻¹ as before, and C_P′ takes no factor of absorption, its entries C_P⁰ and C₁, and C_P^v, 𝔎 and 𝔎′, being
+formed with 𝔵^z, 𝔵^ψ and 𝔵^ψ_q as before; so these enter as [[rem:tl5-hflambda-what]] states, and (c), (d) and, for
+N ≥ 6, the proof of (g) hold as stated there. As for [[thm:tl5-hf]] and [[thm:tl5-hf4]], the hypotheses of
+[[thm:tl5-hfaleph4]] and [[thm:tl5-hfaleph]] are established in this paper for no background at 10 l5.
 
 ### Placement
 
@@ -341,7 +341,7 @@ lem:tl5-hfaleph-kinds, lem:tl5-hfaleph-level and def:tl5-hfaleph-constants by re
 the section is Section 57.43, with Lemmas 57.336 (kinds) and 57.337 (level), Definition 57.338, Theorems 57.339
 (thm:tl5-hfaleph4) and 57.340 (thm:tl5-hfaleph), Remark 57.341 and the displays (57.242)–(57.249), after
 (57.237)–(57.241) of sec:tl5-hflambda; the chapter has 12,022 lines, the pointer line at 87:11714, a blank line at
-87:11715 and the section, 307 lines, at 87:11716–12022 (merged chapter md5 60f400d7). Checks on a tree from git archive
+87:11715 and the section, 307 lines, at 87:11716–12022 (merged chapter md5 6a21e38a). Checks on a tree from git archive
 of e7165d65 so merged: lint.py --chapters 62 files, 5,511 labels, 0 hits; assemble.py --check 0 problems; the in-memory
 check of the assembled text [] 0; the longest resolved line of the paper 121 characters, the section's lines at most 120
 characters before and after the labels resolve, the pointer line 100 once resolved; no wrapped line of the section
@@ -367,8 +367,8 @@ eq:tl5-hfd-words, thm:tl5-hfd, lem:tl5-hfv-rec, lem:tl5-hfpsi-point, def:tl5-hfs
 lem:tl5-hfg-quadratic, lem:tl5-hfs-quadratic, lem:tl5-hfg-products, prop:tl5-hfs-bootstrap, def:tl5-hf-coupling,
 def:tl5-hfxi-terms, lem:tl5-hfxi-couplings, lem:tl5-hfxi-theta, eq:tl5-hfn-low, eq:tl5-hfr-low, def:tl5-hfz-constants,
 lem:tl5-hfz-words, def:tl5-hfp-constants, lem:tl5-hfp-words, lem:tl5-hfu-fam, eq:tl5-hfq-m2, def:tl5-hft-constants,
-lem:tl5-hfomega-mixed, thm:tl5-hfomega4, thm:tl5-hfomega, thm:tl5-hfpi4, thm:tl5-hf4 and thm:tl5-hf, 38 labels with
-those of item 4 (listed with Python; every one is defined in chapter 87). If another section is merged after
+lem:tl5-hfomega-mixed, thm:tl5-hfomega4, thm:tl5-hfomega, thm:tl5-hfpi4, thm:tl5-hf4, thm:tl5-hf and thm:tl5-hff, 39
+labels with those of item 4 (listed with Python; every one is defined in chapter 87). If another section is merged after
 sec:tl5-hflambda first, this section goes after that one instead, the pointer line of item 2, unchanged, is appended to
 that section's closing remark in place of rem:tl5-hflambda-what, and the numbers of item 3 rise by its counts. If such a
 section changes a statement this one uses by label, the section is re-based on it: if it changes 𝔎^D, the counts 𝔠^♮_n,
