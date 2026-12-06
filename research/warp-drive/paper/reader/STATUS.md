@@ -2,7 +2,7 @@
 
 **Final build (2026-11-20).** Every chapter CONFIRMED. PAPER.md assembled (4,579 labels, 0 problems; paper lint 0 hits; md5 ed137936047ddf5c5bd45a2fe9fe4fa3); PDF 1,948 A4 pages, no element over the measure, committed as research/warp-drive/paper/pdf/FIVE-DIMENSIONAL-VAIDYA-READERS-EDITION.pdf.
 
-## Work in progress (2026-12-06, 03:10 UTC)
+## Work in progress (2026-12-06, 03:20 UTC)
 
 **Merged since the resumption** (chapter 87: 12,022 lines, 5,511 labels, 661 crosswalk rows; lint 0 hits;
 assemble --check 0 problems; the in-memory check [] 0):
@@ -54,13 +54,15 @@ and notes/reviews/.
   step at N_i = 25 and about 9.5 at N_i = 50, so the outer step is limited by the inner solve. Decided by the
   coordinator (2026-12-06; the author may overrule it; the record, check_00/ACCEPTED.md, goes to the checkpoint branch
   with the hand-off): segment 0 is accepted by deduction, since after its ninth correction every cell is below 10⁻⁵⁹
-  even at the smallest gain seen anywhere, against the target 10⁻⁵⁵ of p = 52; segments 1 to 5 run at (N_o, N_i) =
-  (9, 50), about 28 % more per node, with a defect near 10⁻⁷² after eight steps at column 16. The new counts give the
+  even at the smallest gain seen anywhere, against the target 10⁻⁵⁵ of p = 52; segments 1 to 5 run at (N_o, N_i) = (9,
+  50), about 28 % more per node, with a defect near 10⁻⁷² after eight steps at column 16. The new counts give the
   parameter digest e725aa99… in place of a26fc2a7…. Segment 0's integers depend only on its own counts and M, so its
   hand-off, its element file and the two cells the assembly reads are relabelled (the header digest only, every data
-  byte kept) once a check now running confirms that cells (0,0) and (0,1), recomputed under the new configuration, are
-  byte-identical to the production's relabelled. Then segment 0 goes to the checkpoint branch and segment 1 (columns 16
-  to 23) starts.
+  byte kept); cells (0,0) and (0,1), recomputed under the new configuration, are byte-identical to the production's
+  relabelled. Segment 0 is on the checkpoint branch (111d536: the hand-off, its checks, the acceptance with its
+  evidence, the relabelling record, and the element file in 95 MB parts), and segment 1 (columns 16 to 23) has run since
+  03:17 UTC. A watcher checks and pushes each of segments 1 to 5 as it ends and starts the next; it stops at a failing
+  check, since the remedy is a decision.
 
 **Done since 13:35.** The column-16 measurement and the decision on the counts (above). DZ-FIX2
 (notes/reports/DZ-FIX2.md): the text takes DZ1 and ZT at each point of D^κ, so values per point are allowed; the
