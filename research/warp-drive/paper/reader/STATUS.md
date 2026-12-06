@@ -2,7 +2,7 @@
 
 **Final build (2026-11-20).** Every chapter CONFIRMED. PAPER.md assembled (4,579 labels, 0 problems; paper lint 0 hits; md5 ed137936047ddf5c5bd45a2fe9fe4fa3); PDF 1,948 A4 pages, no element over the measure, committed as research/warp-drive/paper/pdf/FIVE-DIMENSIONAL-VAIDYA-READERS-EDITION.pdf.
 
-## Work in progress (2026-12-06, 18:50 UTC)
+## Work in progress (2026-12-06, 18:35 UTC)
 
 **Merged since the resumption** (chapter 87: 12,022 lines, 5,511 labels, 661 crosswalk rows; lint 0 hits;
 assemble --check 0 problems; the in-memory check [] 0):
@@ -63,7 +63,7 @@ and notes/reviews/.
   the hottest cells and on the second chart, wider cells in t, σ and x, and a faster path at the case μ in which the
   small words are bounded rather than built, with a proof of the bound; target about 520 CPU-hours for the inputs to
   𝒞_f, against 1,440.
-- R2-P-SLABTXT, since 18:45 UTC: a confirming reader of the paragraph R-P-SLABTXT rewrote (below), since its general
+- R2-P-SLABTXT, since 18:35 UTC: a confirming reader of the paragraph R-P-SLABTXT rewrote (below), since its general
   split of the bulk is new proof text; the merge into chapter 87 waits for it.
 - The reference rerun s1C_r (layout B, M = 184): 13 of 30 columns done, the 14th near its end, about 4.7 h per column.
 - Production of (1, D_A). Segment 0 is done (480 cells in 33.8 h; element file 1.12 GB): the hand-off check and the
