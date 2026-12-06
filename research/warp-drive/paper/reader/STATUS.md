@@ -2,7 +2,7 @@
 
 **Final build (2026-11-20).** Every chapter CONFIRMED. PAPER.md assembled (4,579 labels, 0 problems; paper lint 0 hits; md5 ed137936047ddf5c5bd45a2fe9fe4fa3); PDF 1,948 A4 pages, no element over the measure, committed as research/warp-drive/paper/pdf/FIVE-DIMENSIONAL-VAIDYA-READERS-EDITION.pdf.
 
-## Work in progress (2026-12-06, 14:10 UTC)
+## Work in progress (2026-12-06, 15:55 UTC)
 
 **Merged since the resumption** (chapter 87: 12,022 lines, 5,511 labels, 661 crosswalk rows; lint 0 hits;
 assemble --check 0 problems; the in-memory check [] 0):
@@ -56,13 +56,9 @@ four cases (RIG-COND), and the fast engine (RIG-FAST, audited by RIG-AUD2; its f
 and notes/reviews/.
 
 **Running.**
-- PREFLIGHT (work package A of SCOPE-R), since 06:05 UTC: in floating point, the targets the proved route can reach,
-  before anything is proved: K₃ in (2, ·) and its sensitivity in every case, f re-formed with the numbers 𝒢^Φ, the
-  options fixed per τ-slab, a finer grid of x, the offset SCOPE-R could not trace, and the production's margin against
-  the provisional targets.
-- PHI-G, since 13:15 UTC: production's ĝ as the background of the 𝒢^Φ code (the four elements of layout B, each in its
-  own chart, with the blend of the appendix), tested end to end on a small case of the rule and on segment 0's element
-  file; and, for each case, the elements with a point in the tilted domain, which alone need targets.
+- R-PREFLIGHT, since 15:45 UTC: the independent reader of PREFLIGHT (below), re-running a sample of its evaluator runs
+  and setting out, without choosing, the options for the one re-pin of (1, D_A) with the production's margin at each.
+- R-PHI-G, since 15:50 UTC: the independent reader of PHI-G (below).
 - PHI-F, since 13:15 UTC: the 𝒢^Φ code made fast and tight enough for the full runs: the reader's form of ρ⁻¹ checked at
   the hottest cells and on the second chart, wider cells in t, σ and x, and a faster path at the case μ in which the
   small words are bounded rather than built, with a proof of the bound; target about 520 CPU-hours for the inputs to
@@ -92,9 +88,25 @@ and notes/reviews/.
   1.7 cores each, the agents' jobs sharing the rest), as the author's decision that the two share the cores intends, and
   later segments start the same way.
 
-**Done since 13:35.** SLAB-G (notes/reports/SLAB-G.md): the face integrals S_F, S_M, 𝔯, ε and ε_M as sums over τ-slabs
-of per-cell bounds, the incidence of cells and slabs exact, every float rounded outward, the options fixed per slab, and
-every letter, coupling and rate entering through one interface, here a float stub; 51 selftests with negative controls.
+**Done since 13:35.** PREFLIGHT (notes/reports/PREFLIGHT.md): where the targets land once the proved route replaces the
+floats, measured in float with COMB27's evaluator (64 runs). Every f pin moves down, by 0.43 to 0.61 decades, almost all
+of it the numbers 𝒢^Φ in place of the program's conversion; K₃ floored at its proved lower bounds costs ϱ 0.10 and 0.15
+decades in (1, D_A) and (1, D*); the faces on τ-slabs, one option per slab and a finer x grid move little. Provisional
+rule rows (f/10 / ϱ_t): −21.13 / −21.09, −19.98 / −19.98, −28.31 / −28.05 and −24.98 / −25.00 for (1, D_A), (2, D_A),
+(1, D*), (2, D*). The offset SCOPE-R could not trace is four constants the evaluator forms as maxima over its lists
+where the text forms them per row; the records are conservative by 0.008 to 0.016 decades. The production keeps about
+seven decades on f; on ϱ its worst element in (1, D_A), (2,1), keeps 1.26 decades at the present pin and 0.64 at the new
+rule row (0.06 if a chart factor ×3.8 applies in full), 1.2 to 2.5 at the other rows; p = 52 is not what binds, the
+element's own part at M = 184 is, and it is not yet certified. In D* the present targets would need p of 57–58 and
+60–62, two more than sized. Which row to pin is left open. PHI-G (notes/reports/PHI-G.md): on each U_ij the approximant
+is the seed plus (v − ½)⁴ times the element's Chebyshev sum, blended with its neighbour's on the transition strips; an
+adapter encloses it in each element's own chart for the 𝒢^Φ code, tested on a small complete case of the rule (node
+values to 0.09 of the rounding bound, 4,000 derivative checks, a negative control) and on segment 0's element file
+(checksum, digest and all 30,414 records). Every element of every case needs targets at the program's tilt. 𝒢^ϱ_ij on
+the production's approximant: 18 to 23 CPU-s per cell, 26 to 33 CPU-hours for (1, D_A), ready to run once the case file
+exists. SLAB-G (notes/reports/SLAB-G.md): the face integrals S_F, S_M, 𝔯, ε and ε_M as sums over τ-slabs of per-cell
+bounds, the incidence of cells and slabs exact, every float rounded outward, the options fixed per slab, and every
+letter, coupling and rate entering through one interface, here a float stub; 51 selftests with negative controls.
 Against the evaluator S_F and S_M were validated in all four cases: every slab sum lies above the text's integral of the
 stub, by 0.002 to 0.050 decades. Where the text's integral exceeds the evaluator's record, at (1, D_A) on both and at
 (2, D_A) on S_F, the slab sum is 0.024 to 0.077 decades above the record; in D* the record overstates the text's
