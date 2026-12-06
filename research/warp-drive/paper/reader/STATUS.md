@@ -2,7 +2,7 @@
 
 **Final build (2026-11-20).** Every chapter CONFIRMED. PAPER.md assembled (4,579 labels, 0 problems; paper lint 0 hits; md5 ed137936047ddf5c5bd45a2fe9fe4fa3); PDF 1,948 A4 pages, no element over the measure, committed as research/warp-drive/paper/pdf/FIVE-DIMENSIONAL-VAIDYA-READERS-EDITION.pdf.
 
-## Work in progress (2026-12-06, 08:25 UTC)
+## Work in progress (2026-12-06, 11:35 UTC)
 
 **Merged since the resumption** (chapter 87: 12,022 lines, 5,511 labels, 661 crosswalk rows; lint 0 hits;
 assemble --check 0 problems; the in-memory check [] 0):
@@ -60,12 +60,12 @@ and notes/reviews/.
   before anything is proved: K₃ in (2, ·) and its sensitivity in every case, f re-formed with the numbers 𝒢^Φ, the
   options fixed per τ-slab, a finer grid of x, the offset SCOPE-R could not trace, and the production's margin against
   the provisional targets.
-- PHI-C (work package C), since 08:20 UTC: the code that proves the numbers 𝒢^Φ of lem:tl5-hfphi-residual per cell and
-  per element domain, validated on a few cells against the float computation; 𝒢^ϱ_ij run now if it is cheap.
+- R-PHI-C, since 11:30 UTC: the independent reader of PHI-C (below), re-running its selftest and a sample of its
+  validation, and checking its four findings.
 - SLAB-G (the machinery of work package G), since 08:20 UTC: the face integrals S_F, S_M, 𝔯, ε and ε_M as sums over
   τ-slabs of per-cell bounds, the options fixed per slab, with float stub letters behind an interface that takes the
   proved ones later; validated leaf by leaf against the evaluator in all four cases.
-- The reference rerun s1C_r (layout B, M = 184): 11 of 30 columns done, the 12th running, about 4.5 h per column.
+- The reference rerun s1C_r (layout B, M = 184): 12 of 30 columns done, about 4.6 h per column.
 - Production of (1, D_A). Segment 0 is done (480 cells in 33.8 h; element file 1.12 GB): the hand-off check and the
   element file's checksum pass, and the hand-off agrees with the quad-double reference to 7 × 10⁻⁴² (its accuracy). The
   cell criterion (every cell's defect before its last correction at most 10⁻⁵⁷) fails at three cells of column 15, at
@@ -84,56 +84,62 @@ and notes/reviews/.
   03:17 UTC. A watcher checks and pushes each of segments 1 to 5 as it ends and starts the next; it stops at a failing
   check, since the remedy is a decision.
 
-**Done since 13:35.** PORT-B (notes/reports/PORT-B.md; reader R-PORT-B, notes/reviews/R-PORT-B.md: confirmed with the
-fixed copy, adopted; one major finding, a label: the values of item 2 are formed through the float stub letters and are
-now marked so, the letter-free parts being proved; no value changed): the letter-free ports from index Π to ℵ, enclosed
-per cell in Ball arithmetic, each with a selftest and a negative control, and with no cell bound below the evaluator's
-float at its nodes. 𝔨_dir^Λ is 0.86 to 0.98 of 𝔨_dir; in C₁ it moves W by at most 0.1 %. The counts by kind and 𝔎^ℵ are
-enclosed, containing the evaluator's round 27 block to 1.4 × 10⁻¹⁵. The evaluator's minimum of ways is the text's
-minimum of three; the third way wins on every cover cell and lowers C_P⁰ by 13 to 24 %, but the recovery entry sets the
-first-order entry everywhere, so W barely moves. ϰ₀ is enclosed per cell through a bound by |T| and |D̂T| that the text
-does not state. The transport pairs are enclosed per 𝔲; seed 1's order-2 table is built. Two places where the evaluator
-departs from the text (way 3's second derivative term, and a triangle bound in the transport pairs) were followed by the
-text. SCOPE-R (notes/reports/SCOPE-R.md): what it takes to prove Appendix C's targets after round 27. Of 40 rows of
-constants 8 are proved, 2 proved apart from float letters, 5 built for round 24's index Π and needing a port, 16 float
-only and 8 not built. Two findings: the evaluator's K₃ is the growth model's float, below RIG-LIE2's proved lower bounds
-in (1, D_A) and (1, D*) (×1.38 and ×1.24), and floored there it costs ϱ about 0.09 and 0.15 decades; and f is still
-formed with 7^(j′/2) √15 ρ⁻¹ (as the appendix says), where the numbers 𝒢^Φ raise 𝒞_f by 0.43 to 0.62 decades (P-RES2's
-figures). So the printed pins cannot be proved as they stand; they move once, to the proved figures. The letters, the
-couplings and a proved 𝒢^Φ need the same order-five jets on the same cells; the letter-free ports can be built now; only
-S5 needs the production. About 110 to 620 core-hours in all, 80 to 520 of them the jets pass. The certificates' known
-margin is large: in (1, D_A) B₃ = 1.13 × 10⁻²³ against ϱ_t = 3.4 × 10⁻²¹, so the production is not expected to change.
-Adopted as the working plan (coordinator, 2026-12-06; the author may overrule it): the targets are proved as they will
-be and re-pinned once from the proved figures by the same rule (bound/10, rounded down), with a provisional re-pin from
-PREFLIGHT only if the certificates must start first; the K₃ cover becomes one jets pass for the letters, the couplings
-and 𝒢^Φ together; for D* a fallback through the Π bounds exists (about 0.15 and 0.05 decades lost), none for D_A. COMB27
-(notes/reports/COMB27.md): rounds 26 and 27 with the proved inputs of DZ-FIX2 together, at level four in all four cases.
-Every pin of Appendix C holds, with room; the new pairs ϱ/10 / f/10, rounded down, are −20.47 / −20.62 for (1, D_A),
-−24.70 / −24.70 for (2, D*), −27.53 / −27.70 for (1, D*) and −19.41 / −19.53 for (2, D_A), looser than the pins by 0.19
-to 0.73 decades. The two pieces of work add (interaction at most 0.024 decade). After them D_A is bound by the closing,
-with 𝔰_* within 0.011 decade, and D* by 𝔰_* through the recovery entry; at level six 𝔰_* binds through 𝔐^(2) in all four
-cases. The column-16 measurement and the decision on the counts (above). DZ-FIX2 (notes/reports/DZ-FIX2.md): the text
-takes DZ1 and ZT at each point of D^κ, so values per point are allowed; the evaluation's set is larger than D^κ. With
-the proved enclosures taken per point every D* pin holds with more room: (1, D*) ϱ/10 −27.56 against −27.87 pinned, (2,
-D*) −24.67 against −24.88 (a maximum over grid points of proved point values, not a proved supremum over the set). The
-Gram constant alone adds +0.003 / +0.046 in D_A and nothing in D*; the port to round 27's program reproduces DZ-FIX's
-movements to every printed digit. P-GRD27 drafted, read and merged (notes/reports/P-GRD27.md,
-notes/reviews/R-P-GRD27.md): the products of level four counted by kinds and the couplings of one level in the Euclidean
-norm; gains on round 26 with the present inputs, level four +0.100 / +0.339 / +0.022 / +0.009 and level six +0.024 /
-+0.006 / +0.039 / +0.016 (s1 D_A / s2 D_A / s1 D* / s2 D*), above SCOPE-L's model at level four D_A. DZ-FIX
-(notes/reports/DZ-FIX.md): with the proved DZ1, ZT, DZ2 and Gram 𝔷 every pinned target of Appendix C holds, looser by
-+0.26, +0.13, +0.14 and +0.12 decades for (1, D_A), (2, D*), (1, D*), (2, D_A); round 24's (2, D*) pair holds at its own
-choice of options. The margin is the proved DZ2, about half the old estimate; the corrections alone would have broken
-six pins. SCOPE-L (notes/reports/SCOPE-L.md): at level four D_A, 97 % of S_F is the word-by-word term, which pays 7²,
-the Gram constant 𝔷 and the recovery entry on every monomial; counting the products by kind takes most of it, and
-products over the words for every monomial (S1) would take more, at the length of a lemma as long as the one it
-replaces. A bound of the coupling row with no Schur factor reaches every case. No other construction of the recovery
-entry was found: the present one is at its floor for the seven fields, and everywhere but level four D_A the figure is
-bound by it, 0.14 to 0.36 decade ahead of the next entry. The rule for 𝔫 has nothing left. RIG-LIE2
-(notes/reports/RIG-LIE2.md): proved lower bounds of K₃ in every case (3,791; 8,614; 6,945; 12,753); G0x's floats are
-wrong in all four, and (1, D*) is the tight case, at ×1.33 below its threshold. The K₃ cover costs 26–130 core-hours per
-seed. By the author's decision of 2026-12-05 (notes/DECISIONS.md) the cores go, after segment 0, to production segments
-1 to 5 and then to the cover, s1C_r keeping its share.
+**Done since 13:35.** PHI-C (notes/reports/PHI-C.md; the agent's write was refused and the coordinator saved its
+report): code that encloses the numbers 𝒢^Φ per cell and per element domain, with a selftest and two negative controls;
+on 15 cells every enclosure is at or above the float at the cell's nodes, ×1.05 to 1.45 at the case μ. Four findings:
+the numbers depend on the background, so the real run needs production's ĝ; at μ = 1 the float code understates the text
+by up to ×5.8, because it takes p's supremum over its own x-nodes (at the case μ the gap is about ×1.1); and cells must
+be at most 2⁻⁵ wide in t and 2⁻⁴ in σ and x. The per-element numbers 𝒢^ϱ_ij cost about 80 CPU-hours; the inputs to 𝒞_f
+about 1,440 as the code stands, so a faster path is needed before that run. PORT-B (notes/reports/PORT-B.md; reader
+R-PORT-B, notes/reviews/R-PORT-B.md: confirmed with the fixed copy, adopted; one major finding, a label: the values of
+item 2 are formed through the float stub letters and are now marked so, the letter-free parts being proved; no value
+changed): the letter-free ports from index Π to ℵ, enclosed per cell in Ball arithmetic, each with a selftest and a
+negative control, and with no cell bound below the evaluator's float at its nodes. 𝔨_dir^Λ is 0.86 to 0.98 of 𝔨_dir; in
+C₁ it moves W by at most 0.1 %. The counts by kind and 𝔎^ℵ are enclosed, containing the evaluator's round 27 block to
+1.4 × 10⁻¹⁵. The evaluator's minimum of ways is the text's minimum of three; the third way wins on every cover cell and
+lowers C_P⁰ by 13 to 24 %, but the recovery entry sets the first-order entry everywhere, so W barely moves. ϰ₀ is
+enclosed per cell through a bound by |T| and |D̂T| that the text does not state. The transport pairs are enclosed per 𝔲;
+seed 1's order-2 table is built. Two places where the evaluator departs from the text (way 3's second derivative term,
+and a triangle bound in the transport pairs) were followed by the text. SCOPE-R (notes/reports/SCOPE-R.md): what it
+takes to prove Appendix C's targets after round 27. Of 40 rows of constants 8 are proved, 2 proved apart from float
+letters, 5 built for round 24's index Π and needing a port, 16 float only and 8 not built. Two findings: the evaluator's
+K₃ is the growth model's float, below RIG-LIE2's proved lower bounds in (1, D_A) and (1, D*) (×1.38 and ×1.24), and
+floored there it costs ϱ about 0.09 and 0.15 decades; and f is still formed with 7^(j′/2) √15 ρ⁻¹ (as the appendix
+says), where the numbers 𝒢^Φ raise 𝒞_f by 0.43 to 0.62 decades (P-RES2's figures). So the printed pins cannot be proved
+as they stand; they move once, to the proved figures. The letters, the couplings and a proved 𝒢^Φ need the same
+order-five jets on the same cells; the letter-free ports can be built now; only S5 needs the production. About 110 to
+620 core-hours in all, 80 to 520 of them the jets pass. The certificates' known margin is large: in (1, D_A) B₃ = 1.13 ×
+10⁻²³ against ϱ_t = 3.4 × 10⁻²¹, so the production is not expected to change. Adopted as the working plan (coordinator,
+2026-12-06; the author may overrule it): the targets are proved as they will be and re-pinned once from the proved
+figures by the same rule (bound/10, rounded down), with a provisional re-pin from PREFLIGHT only if the certificates
+must start first; the K₃ cover becomes one jets pass for the letters, the couplings and 𝒢^Φ together; for D* a fallback
+through the Π bounds exists (about 0.15 and 0.05 decades lost), none for D_A. COMB27 (notes/reports/COMB27.md): rounds
+26 and 27 with the proved inputs of DZ-FIX2 together, at level four in all four cases. Every pin of Appendix C holds,
+with room; the new pairs ϱ/10 / f/10, rounded down, are −20.47 / −20.62 for (1, D_A), −24.70 / −24.70 for (2, D*),
+−27.53 / −27.70 for (1, D*) and −19.41 / −19.53 for (2, D_A), looser than the pins by 0.19 to 0.73 decades. The two
+pieces of work add (interaction at most 0.024 decade). After them D_A is bound by the closing, with 𝔰_* within 0.011
+decade, and D* by 𝔰_* through the recovery entry; at level six 𝔰_* binds through 𝔐^(2) in all four cases. The column-16
+measurement and the decision on the counts (above). DZ-FIX2 (notes/reports/DZ-FIX2.md): the text takes DZ1 and ZT at
+each point of D^κ, so values per point are allowed; the evaluation's set is larger than D^κ. With the proved enclosures
+taken per point every D* pin holds with more room: (1, D*) ϱ/10 −27.56 against −27.87 pinned, (2, D*) −24.67 against
+−24.88 (a maximum over grid points of proved point values, not a proved supremum over the set). The Gram constant alone
+adds +0.003 / +0.046 in D_A and nothing in D*; the port to round 27's program reproduces DZ-FIX's movements to every
+printed digit. P-GRD27 drafted, read and merged (notes/reports/P-GRD27.md, notes/reviews/R-P-GRD27.md): the products of
+level four counted by kinds and the couplings of one level in the Euclidean norm; gains on round 26 with the present
+inputs, level four +0.100 / +0.339 / +0.022 / +0.009 and level six +0.024 / +0.006 / +0.039 / +0.016 (s1 D_A / s2 D_A /
+s1 D* / s2 D*), above SCOPE-L's model at level four D_A. DZ-FIX (notes/reports/DZ-FIX.md): with the proved DZ1, ZT, DZ2
+and Gram 𝔷 every pinned target of Appendix C holds, looser by +0.26, +0.13, +0.14 and +0.12 decades for (1, D_A), (2,
+D*), (1, D*), (2, D_A); round 24's (2, D*) pair holds at its own choice of options. The margin is the proved DZ2, about
+half the old estimate; the corrections alone would have broken six pins. SCOPE-L (notes/reports/SCOPE-L.md): at level
+four D_A, 97 % of S_F is the word-by-word term, which pays 7², the Gram constant 𝔷 and the recovery entry on every
+monomial; counting the products by kind takes most of it, and products over the words for every monomial (S1) would take
+more, at the length of a lemma as long as the one it replaces. A bound of the coupling row with no Schur factor reaches
+every case. No other construction of the recovery entry was found: the present one is at its floor for the seven fields,
+and everywhere but level four D_A the figure is bound by it, 0.14 to 0.36 decade ahead of the next entry. The rule for 𝔫
+has nothing left. RIG-LIE2 (notes/reports/RIG-LIE2.md): proved lower bounds of K₃ in every case (3,791; 8,614; 6,945;
+12,753); G0x's floats are wrong in all four, and (1, D*) is the tight case, at ×1.33 below its threshold. The K₃ cover
+costs 26–130 core-hours per seed. By the author's decision of 2026-12-05 (notes/DECISIONS.md) the cores go, after
+segment 0, to production segments 1 to 5 and then to the cover, s1C_r keeping its share.
 
 **Next, in order.** PREFLIGHT and PORT-B beside production; then, still beside it, the slab machinery for the face
 integrals and the first-order code with stub letters. Production segments 1 to 5, then the jets pass (the K₃ cover with
