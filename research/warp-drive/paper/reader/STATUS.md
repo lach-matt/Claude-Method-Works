@@ -2,7 +2,7 @@
 
 **Final build (2026-11-20).** Every chapter CONFIRMED. PAPER.md assembled (4,579 labels, 0 problems; paper lint 0 hits; md5 ed137936047ddf5c5bd45a2fe9fe4fa3); PDF 1,948 A4 pages, no element over the measure, committed as research/warp-drive/paper/pdf/FIVE-DIMENSIONAL-VAIDYA-READERS-EDITION.pdf.
 
-## Work in progress (2026-12-05, 21:15 UTC)
+## Work in progress (2026-12-06, 01:45 UTC)
 
 **Merged since the resumption** (chapter 87: 11,713 lines, 5,496 labels, 646 crosswalk rows; lint 0 hits;
 assemble --check 0 problems; the in-memory check [] 0):
@@ -37,36 +37,50 @@ four cases (RIG-COND), and the fast engine (RIG-FAST, audited by RIG-AUD2; its f
 and notes/reviews/.
 
 **Running.**
-- Round 27 (P-GRD27), the writer: at level four D_A, the products 𝔓 counted by the kinds of their two factors (the
-  recovery entry only where the first factor is D̂²h, 𝔷 only where it is needed), and at both levels a bound of the
-  same-level part of the coupling row of C₁ with no Schur factor. SCOPE-L priced them at +0.079 / +0.280 at level four
-  D_A (seed 1 / seed 2, a model of the count) and +0.006 to +0.039 elsewhere.
-- DZ-FIX2, the follow-up of DZ-FIX: over which set the text needs the first derivatives of the fields (the evaluation
-  looks at points outside D^κ in the D* cases, where the proved suprema over D^κ do not apply), the D* targets rerun
-  with inputs valid at every point the evaluation looks at, the Gram constant alone, and a port of the proved inputs to
-  round 27's program.
-- The reference rerun s1C_r (layout B, M = 184): 9 of 30 columns done, about 5 h per column.
-- Production segment 0 of (1, D_A): 399 of 480 cells at 19:44 UTC; it should end near 2026-12-06 01:30 UTC. Then
-  seg_finish.sh 0 with the element file pushed to the checkpoint branch in 95 MB parts, and segments 1 to 5.
+- Round 27's reader (R-P-GRD27) on proofs/P-GRD27.md (sec:tl5-hfaleph, Section 57.43, index ℵ; drafted, not merged).
+- The reference rerun s1C_r (layout B, M = 184): 10 of 30 columns done, about 5 h per column.
+- Production of (1, D_A), segment 0 done (480 cells in 33.8 h; element file 1.12 GB): the hand-off check and the element
+  file's checksum pass, and the hand-off agrees with the quad-double reference to 7 × 10⁻⁴² (its accuracy). The cell
+  criterion fails at three cells of column 15 (rows 1, 4, 6): their defect before the ninth and last correction is
+  1.2 × 10⁻⁵⁶, 1.8 × 10⁻⁵⁷ and 2.7 × 10⁻⁵⁷ against 10⁻⁵⁷. The cause is a trend, not the three cells: the median gain per
+  outer step falls from 9.0 decades in column 0 to 7.6 in column 15, and the worst defect before the last correction
+  rises from 10⁻⁶⁹ to 10⁻⁵⁶, about 0.9 decade per column (every cell's history in check_00/rmax_00.tsv). Deduced: after
+  the ninth correction every cell of segment 0 is below 10⁻⁵⁹ even at the smallest gain seen anywhere (3.3 decades), so
+  segment 0 meets the target 10⁻⁵⁵ of p = 52; extrapolated, columns 16 to 31 at (N_o, N_i) = (9, 25) would not. Segment
+  0's hand-off is not pushed and segment 1 is not started: by I-RULE's plan the remedy is a decision on the counts of
+  segments 1 to 5, which Appendix C leaves pending until convergence is measured in every row. A measurement is running
+  (column 16, rows 0 to 7, at (11, 25) and at (11, 50)) to decide between more outer steps and more inner sweeps. The
+  parameter digest covers every segment's counts, so new counts for segments 1 to 5 give a new digest; segment 0's
+  integers do not depend on them (def:appc-iteration), so its hand-off and element file can be relabelled to the new
+  digest after a check, without recomputation.
 
-**Done since 13:35.** DZ-FIX (notes/reports/DZ-FIX.md): with the proved DZ1, ZT, DZ2 and Gram 𝔷 every pinned target of
-Appendix C holds, looser by +0.26, +0.13, +0.14 and +0.12 decades for (1, D_A), (2, D*), (1, D*), (2, D_A); round 24's
-(2, D*) pair holds at its own choice of options. The margin is the proved DZ2, about half the old estimate; the
-corrections alone would have broken six pins. SCOPE-L (notes/reports/SCOPE-L.md): at level four D_A, 97 % of S_F is the
-word-by-word term, which pays 7², the Gram constant 𝔷 and the recovery entry on every monomial; counting the products by
-kind takes most of it, and products over the words for every monomial (S1) would take more, at the length of a lemma as
-long as the one it replaces. A bound of the coupling row with no Schur factor reaches every case. No other construction
-of the recovery entry was found: the present one is at its floor for the seven fields, and everywhere but level four D_A
-the figure is bound by it, 0.14 to 0.36 decade ahead of the next entry. The rule for 𝔫 has nothing left. RIG-LIE2
+**Done since 13:35.** DZ-FIX2 (notes/reports/DZ-FIX2.md): the text takes DZ1 and ZT at each point of D^κ, so values per
+point are allowed; the evaluation's set is larger than D^κ. With the proved enclosures taken per point every D* pin
+holds with more room: (1, D*) ϱ/10 −27.56 against −27.87 pinned, (2, D*) −24.67 against −24.88 (a maximum over grid
+points of proved point values, not a proved supremum over the set). The Gram constant alone adds +0.003 / +0.046 in D_A
+and nothing in D*; the port to round 27's program reproduces DZ-FIX's movements to every printed digit. P-GRD27 drafted
+(notes/reports/P-GRD27.md): the products of level four counted by kinds and the couplings of one level in the Euclidean
+norm; gains on round 26 with the present inputs, level four +0.100 / +0.339 / +0.022 / +0.009 and level six +0.024 /
++0.006 / +0.039 / +0.016 (s1 D_A / s2 D_A / s1 D* / s2 D*), above SCOPE-L's model at level four D_A. DZ-FIX
+(notes/reports/DZ-FIX.md): with the proved DZ1, ZT, DZ2 and Gram 𝔷 every pinned target of Appendix C holds, looser by
++0.26, +0.13, +0.14 and +0.12 decades for (1, D_A), (2, D*), (1, D*), (2, D_A); round 24's (2, D*) pair holds at its own
+choice of options. The margin is the proved DZ2, about half the old estimate; the corrections alone would have broken
+six pins. SCOPE-L (notes/reports/SCOPE-L.md): at level four D_A, 97 % of S_F is the word-by-word term, which pays 7²,
+the Gram constant 𝔷 and the recovery entry on every monomial; counting the products by kind takes most of it, and
+products over the words for every monomial (S1) would take more, at the length of a lemma as long as the one it
+replaces. A bound of the coupling row with no Schur factor reaches every case. No other construction of the recovery
+entry was found: the present one is at its floor for the seven fields, and everywhere but level four D_A the figure is
+bound by it, 0.14 to 0.36 decade ahead of the next entry. The rule for 𝔫 has nothing left. RIG-LIE2
 (notes/reports/RIG-LIE2.md): proved lower bounds of K₃ in every case (3,791; 8,614; 6,945; 12,753); G0x's floats are
 wrong in all four, and (1, D*) is the tight case, at ×1.33 below its threshold. The K₃ cover costs 26–130 core-hours per
 seed. By the author's decision of 2026-12-05 (notes/DECISIONS.md) the cores go, after segment 0, to production segments
 1 to 5 and then to the cover, s1C_r keeping its share.
 
 **Next, in order.** Round 27's reader and merge; the level-four targets evaluated with rounds 26 and 27 and the proved
-inputs together, then one re-pin of Appendix C (the present pins hold meanwhile); production segments 1 to 5, then the
-K₃ cover; stages S3 (W with the letters), S4 (closing, ϱ and 𝒞_f) and S5 (on ĝ's elements); the post-processing of s1C_r
-and the v-strip against the target; the D* pilots; the merge of Appendix C; then the rebuild of PAPER.md and the PDF.
+inputs together, then one re-pin of Appendix C (the present pins hold meanwhile); the counts of segments 1 to 5 from the
+column-16 measurement, then segments 1 to 5 and the K₃ cover; stages S3 (W with the letters), S4 (closing, ϱ and 𝒞_f)
+and S5 (on ĝ's elements); the post-processing of s1C_r and the v-strip against the target; the D* pilots; the merge of
+Appendix C; then the rebuild of PAPER.md and the PDF.
 
 ## Earlier record (superseded by the section above)
 
