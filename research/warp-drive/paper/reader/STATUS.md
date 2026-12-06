@@ -2,9 +2,9 @@
 
 **Final build (2026-11-20).** Every chapter CONFIRMED. PAPER.md assembled (4,579 labels, 0 problems; paper lint 0 hits; md5 ed137936047ddf5c5bd45a2fe9fe4fa3); PDF 1,948 A4 pages, no element over the measure, committed as research/warp-drive/paper/pdf/FIVE-DIMENSIONAL-VAIDYA-READERS-EDITION.pdf.
 
-## Work in progress (2026-12-06, 01:45 UTC)
+## Work in progress (2026-12-06, 03:10 UTC)
 
-**Merged since the resumption** (chapter 87: 11,713 lines, 5,496 labels, 646 crosswalk rows; lint 0 hits;
+**Merged since the resumption** (chapter 87: 12,022 lines, 5,511 labels, 661 crosswalk rows; lint 0 hits;
 assemble --check 0 problems; the in-memory check [] 0):
 - sec:tl5-hftheta (Section 57.37, round 23, P-GRD23): the thresholds, thm:tl5-hftheta4 and thm:tl5-hftheta;
 - sec:tl5-hfxi (Section 57.38, P-RIG0): the honest conversion of the residual and the constants, stated for a proved
@@ -25,6 +25,12 @@ assemble --check 0 problems; the in-memory check [] 0):
   (s1 D_A / s2 D_A / s1 D* / s2 D*): level four +0.152 / +0.234 / +0.009 / +0.006, level six +0.002 / +0.005 / +0.009
   / +0.006. After it every case is bound by the recovery entry (𝔨_rec at level four, 𝔐^(2) at level six) or, at level
   four D_A, lies within 0.022 of it; the remaining room there is S_F's.
+- sec:tl5-hfaleph (Section 57.43, round 27, P-GRD27, reader R-P-GRD27: 0 M, 2 m, 1 n, fixed copy adopted): the products
+  of level four counted by the kinds of their factors (𝔰_P without its second-order term wherever Φ₁ is not a second
+  derivative; the count split in five by the kind of Φ₂), and at both levels the part of a word's couplings at its own
+  level taken on the Euclidean family of jets, with no Schur factor; thm:tl5-hfaleph4 and thm:tl5-hfaleph. Gains with the
+  inputs of round 26 (s1 D_A / s2 D_A / s1 D* / s2 D*): level four +0.100 / +0.339 / +0.022 / +0.009, level six +0.024 /
+  +0.006 / +0.039 / +0.016.
 
 **Edited, not merged.** proofs/P-APPC2.md (Appendix C), its targets re-pinned to round 25 at 02d34200 (A-APPC3, reader
 R-A-APPC3: 0 M, 4 m, 7 n, fixed copy adopted): the closing conditions of thm:tl5-hfomega4 at a stated free choice of
@@ -37,37 +43,40 @@ four cases (RIG-COND), and the fast engine (RIG-FAST, audited by RIG-AUD2; its f
 and notes/reviews/.
 
 **Running.**
-- Round 27's reader (R-P-GRD27) on proofs/P-GRD27.md (sec:tl5-hfaleph, Section 57.43, index ℵ; drafted, not merged).
-- The reference rerun s1C_r (layout B, M = 184): 10 of 30 columns done, about 5 h per column.
-- Production of (1, D_A), segment 0 done (480 cells in 33.8 h; element file 1.12 GB): the hand-off check and the element
-  file's checksum pass, and the hand-off agrees with the quad-double reference to 7 × 10⁻⁴² (its accuracy). The cell
-  criterion fails at three cells of column 15 (rows 1, 4, 6): their defect before the ninth and last correction is
-  1.2 × 10⁻⁵⁶, 1.8 × 10⁻⁵⁷ and 2.7 × 10⁻⁵⁷ against 10⁻⁵⁷. The cause is a trend, not the three cells: the median gain per
-  outer step falls from 9.0 decades in column 0 to 7.6 in column 15, and the worst defect before the last correction
-  rises from 10⁻⁶⁹ to 10⁻⁵⁶, about 0.9 decade per column (every cell's history in check_00/rmax_00.tsv). Deduced: after
-  the ninth correction every cell of segment 0 is below 10⁻⁵⁹ even at the smallest gain seen anywhere (3.3 decades), so
-  segment 0 meets the target 10⁻⁵⁵ of p = 52; extrapolated, columns 16 to 31 at (N_o, N_i) = (9, 25) would not. Segment
-  0's hand-off is not pushed and segment 1 is not started: by I-RULE's plan the remedy is a decision on the counts of
-  segments 1 to 5, which Appendix C leaves pending until convergence is measured in every row. A measurement is running
-  (column 16, rows 0 to 7, at (11, 25) and at (11, 50)) to decide between more outer steps and more inner sweeps. The
-  parameter digest covers every segment's counts, so new counts for segments 1 to 5 give a new digest; segment 0's
-  integers do not depend on them (def:appc-iteration), so its hand-off and element file can be relabelled to the new
-  digest after a check, without recomputation.
+- COMB27: the targets of both levels with rounds 26 and 27 and the proved inputs of DZ-FIX and DZ-FIX2 together, the
+  evaluation for the one re-pin of Appendix C.
+- The reference rerun s1C_r (layout B, M = 184): 11 of 30 columns done, about 5 h per column.
+- Production of (1, D_A). Segment 0 is done (480 cells in 33.8 h; element file 1.12 GB): the hand-off check and the
+  element file's checksum pass, and the hand-off agrees with the quad-double reference to 7 × 10⁻⁴² (its accuracy). The
+  cell criterion (every cell's defect before its last correction at most 10⁻⁵⁷) fails at three cells of column 15, at
+  1.2 × 10⁻⁵⁶, 1.8 × 10⁻⁵⁷ and 2.7 × 10⁻⁵⁷, through a trend: the median gain per outer step falls from 9.0 decades in
+  column 0 to 7.6 in column 15. Measured on column 16, rows 0 to 7, from segment 0's hand-off: about 7 decades per outer
+  step at N_i = 25 and about 9.5 at N_i = 50, so the outer step is limited by the inner solve. Decided by the
+  coordinator (2026-12-06; the author may overrule it; the record, check_00/ACCEPTED.md, goes to the checkpoint branch
+  with the hand-off): segment 0 is accepted by deduction, since after its ninth correction every cell is below 10⁻⁵⁹
+  even at the smallest gain seen anywhere, against the target 10⁻⁵⁵ of p = 52; segments 1 to 5 run at (N_o, N_i) =
+  (9, 50), about 28 % more per node, with a defect near 10⁻⁷² after eight steps at column 16. The new counts give the
+  parameter digest e725aa99… in place of a26fc2a7…. Segment 0's integers depend only on its own counts and M, so its
+  hand-off, its element file and the two cells the assembly reads are relabelled (the header digest only, every data
+  byte kept) once a check now running confirms that cells (0,0) and (0,1), recomputed under the new configuration, are
+  byte-identical to the production's relabelled. Then segment 0 goes to the checkpoint branch and segment 1 (columns 16
+  to 23) starts.
 
-**Done since 13:35.** DZ-FIX2 (notes/reports/DZ-FIX2.md): the text takes DZ1 and ZT at each point of D^κ, so values per
-point are allowed; the evaluation's set is larger than D^κ. With the proved enclosures taken per point every D* pin
-holds with more room: (1, D*) ϱ/10 −27.56 against −27.87 pinned, (2, D*) −24.67 against −24.88 (a maximum over grid
-points of proved point values, not a proved supremum over the set). The Gram constant alone adds +0.003 / +0.046 in D_A
-and nothing in D*; the port to round 27's program reproduces DZ-FIX's movements to every printed digit. P-GRD27 drafted
-(notes/reports/P-GRD27.md): the products of level four counted by kinds and the couplings of one level in the Euclidean
-norm; gains on round 26 with the present inputs, level four +0.100 / +0.339 / +0.022 / +0.009 and level six +0.024 /
-+0.006 / +0.039 / +0.016 (s1 D_A / s2 D_A / s1 D* / s2 D*), above SCOPE-L's model at level four D_A. DZ-FIX
-(notes/reports/DZ-FIX.md): with the proved DZ1, ZT, DZ2 and Gram 𝔷 every pinned target of Appendix C holds, looser by
-+0.26, +0.13, +0.14 and +0.12 decades for (1, D_A), (2, D*), (1, D*), (2, D_A); round 24's (2, D*) pair holds at its own
-choice of options. The margin is the proved DZ2, about half the old estimate; the corrections alone would have broken
-six pins. SCOPE-L (notes/reports/SCOPE-L.md): at level four D_A, 97 % of S_F is the word-by-word term, which pays 7²,
-the Gram constant 𝔷 and the recovery entry on every monomial; counting the products by kind takes most of it, and
-products over the words for every monomial (S1) would take more, at the length of a lemma as long as the one it
+**Done since 13:35.** The column-16 measurement and the decision on the counts (above). DZ-FIX2
+(notes/reports/DZ-FIX2.md): the text takes DZ1 and ZT at each point of D^κ, so values per point are allowed; the
+evaluation's set is larger than D^κ. With the proved enclosures taken per point every D* pin holds with more room: (1,
+D*) ϱ/10 −27.56 against −27.87 pinned, (2, D*) −24.67 against −24.88 (a maximum over grid points of proved point values,
+not a proved supremum over the set). The Gram constant alone adds +0.003 / +0.046 in D_A and nothing in D*; the port to
+round 27's program reproduces DZ-FIX's movements to every printed digit. P-GRD27 drafted, read and merged
+(notes/reports/P-GRD27.md, notes/reviews/R-P-GRD27.md): the products of level four counted by kinds and the couplings of
+one level in the Euclidean norm; gains on round 26 with the present inputs, level four +0.100 / +0.339 / +0.022 / +0.009
+and level six +0.024 / +0.006 / +0.039 / +0.016 (s1 D_A / s2 D_A / s1 D* / s2 D*), above SCOPE-L's model at level four
+D_A. DZ-FIX (notes/reports/DZ-FIX.md): with the proved DZ1, ZT, DZ2 and Gram 𝔷 every pinned target of Appendix C holds,
+looser by +0.26, +0.13, +0.14 and +0.12 decades for (1, D_A), (2, D*), (1, D*), (2, D_A); round 24's (2, D*) pair holds
+at its own choice of options. The margin is the proved DZ2, about half the old estimate; the corrections alone would
+have broken six pins. SCOPE-L (notes/reports/SCOPE-L.md): at level four D_A, 97 % of S_F is the word-by-word term, which
+pays 7², the Gram constant 𝔷 and the recovery entry on every monomial; counting the products by kind takes most of it,
+and products over the words for every monomial (S1) would take more, at the length of a lemma as long as the one it
 replaces. A bound of the coupling row with no Schur factor reaches every case. No other construction of the recovery
 entry was found: the present one is at its floor for the seven fields, and everywhere but level four D_A the figure is
 bound by it, 0.14 to 0.36 decade ahead of the next entry. The rule for 𝔫 has nothing left. RIG-LIE2
@@ -76,10 +85,9 @@ wrong in all four, and (1, D*) is the tight case, at ×1.33 below its threshold.
 seed. By the author's decision of 2026-12-05 (notes/DECISIONS.md) the cores go, after segment 0, to production segments
 1 to 5 and then to the cover, s1C_r keeping its share.
 
-**Next, in order.** Round 27's reader and merge; the level-four targets evaluated with rounds 26 and 27 and the proved
-inputs together, then one re-pin of Appendix C (the present pins hold meanwhile); the counts of segments 1 to 5 from the
-column-16 measurement, then segments 1 to 5 and the K₃ cover; stages S3 (W with the letters), S4 (closing, ϱ and 𝒞_f)
-and S5 (on ĝ's elements); the post-processing of s1C_r and the v-strip against the target; the D* pilots; the merge of
+**Next, in order.** COMB27, then one re-pin of Appendix C, with the counts of segments 1 to 5 (the present pins hold
+meanwhile); production segments 1 to 5, then the K₃ cover; stages S3 (W with the letters), S4 (closing, ϱ and 𝒞_f) and
+S5 (on ĝ's elements); the post-processing of s1C_r and the v-strip against the target; the D* pilots; the merge of
 Appendix C; then the rebuild of PAPER.md and the PDF.
 
 ## Earlier record (superseded by the section above)
