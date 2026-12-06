@@ -67,10 +67,11 @@ and notes/reviews/.
 checkpoint branch (commit 8ef9a58, scratch/pause-1206/, 6,055 files; the README there lists what is in it and the 99
 files over 5 MB left out, all regenerable), and WPF's interim report is notes/reports/WPF.md ((1, D_A) validated, three
 cases to run). The production and the reference rerun go on while the container lives, the watcher pushing each segment
-as it ends; their state at the pause is being pushed to the checkpoint branch (from 21:25 UTC): the reference's
-checkpoint (2.03 GB in 95 MB parts, with its md5) and segment 1's finished cell files, from which the rule resumes. To
-give both runs room, the author approved deleting 5.6 GB of reviewers' working trees from November in the session
-scratchpad, all from finished, merged work.
+as it ends; their state at the pause is on the checkpoint branch too (commits c506acc, fb654a7 and 567c516, pushed by
+21:51 UTC): the reference's checkpoint at 21:25 UTC (2.03 GB in 22 parts, md5 1606527c…, reassembled from the pushed
+objects and checked) and segment 1's 144 finished cell files with their md5s, from which the rule resumes. To give both
+runs room, the author approved deleting 5.6 GB of reviewers' working trees from November in the session scratchpad, all
+from finished, merged work.
 
 **To resume.** (1) If the container was reclaimed: restore from the checkpoint branch (the reference: `cat
 s1C.ckpt.part* > s1C.ckpt`, check the md5, restart the solver from it; the production: segment 0's hand-off from
