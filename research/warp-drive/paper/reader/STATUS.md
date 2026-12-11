@@ -219,9 +219,13 @@ major finding: the scale for (2, D*) was taken from a five-digit print and fails
 inclusion-isotone or each child is intersected with its parent. All FLOAT; not yet measured jointly with W-DEC's W,
 which W-L2 does.
 
-**Running (2026-12-11, 22:18 UTC).** W-L2, which takes the remaining levers on W (the first-order family with L per
+**Running (2026-12-11, 22:33 UTC).** W-L2, which takes the remaining levers on W (the first-order family with L per
 face, ζ₁ from the order-2 enclosures, K_rec^r per cover cell) and runs W and the rates together through H at (1, D_A).
-The two runs:
+Since 21:00 UTC it also runs the rates of WPE-K through H with the lowest W. WP-D, the builder of the jets pass: one
+pass over a cover of each seed that computes and stores outward enclosures of the letters, ℵ1, the couplings and 𝒢^Φ per
+cell, so that the other packages can then be run on proved inputs; it designs, validates and costs the pass and hands
+over a launcher, and the long run starts on the cores production frees after its segment 5, by the author's decision of
+2026-12-05. The two runs:
 - The reference rerun s1C_r (layout B, M = 184): 18 of 30 columns done (the eighteenth at 21:36 UTC, with its
   checkpoint; 4.0 h), 3.7 to 6.5 h per column over the last seven, with the load.
 - Production of (1, D_A). Segment 0 is done (480 cells in 33.8 h; element file 1.12 GB): the hand-off check and the
