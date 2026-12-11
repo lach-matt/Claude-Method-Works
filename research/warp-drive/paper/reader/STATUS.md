@@ -136,7 +136,7 @@ the evaluator shares, so the reader judges them against the text. Decided by the
 it): the proved evaluation uses the text's 𝔤₁ = 1 + 2𝔰_♭ in every case. The proved S_F at K = 50 with WPP in the loop
 takes 210 to 400 CPU-s a case, projected to 0.3 to 0.7 CPU-h at K = 200.
 
-**Running (2026-12-11, 10:00 UTC).** WPE (SCOPE-R package E, with stub inputs where WP-D will supply them), W-DEC and the
+**Running (2026-12-11, 09:50 UTC).** WPE (SCOPE-R package E, with stub inputs where WP-D will supply them), W-DEC and the
 reader R-WPP. The two runs:
 - The reference rerun s1C_r (layout B, M = 184): 15 of 30 columns done at the checkpoint it resumed from, about 4.7 h
   per column.
