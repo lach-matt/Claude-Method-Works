@@ -205,8 +205,8 @@ throughout). A joint run through H, with the lowest W and the rates together, is
 the fit on cells, and measures κ and κ′ (the text leaves them in (0, 1/4]). W-L2, which takes the remaining levers on W
 (the first-order family with L per face, ζ₁ from the order-2 enclosures, K_rec^r per cover cell) and runs W and the
 rates together through H at (1, D_A). The two runs:
-- The reference rerun s1C_r (layout B, M = 184): 15 of 30 columns done (the fifteenth at 09:34 UTC, with its checkpoint;
-  the figure of 16 given here at 10:20 UTC was one too many), 3.7 to 6.5 h per column over the last four, with the load.
+- The reference rerun s1C_r (layout B, M = 184): 16 of 30 columns done (the sixteenth at 13:28 UTC, with its
+  checkpoint), 3.7 to 6.5 h per column over the last five, with the load.
 - Production of (1, D_A). Segment 0 is done (480 cells in 33.8 h; element file 1.12 GB): the hand-off check and the
   element file's checksum pass, and the hand-off agrees with the quad-double reference to 7 × 10⁻⁴² (its accuracy). The
   cell criterion (every cell's defect before its last correction at most 10⁻⁵⁷) fails at three cells of column 15, at
