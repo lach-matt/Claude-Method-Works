@@ -97,6 +97,19 @@ question, criterion and stop, its result deciding whether the next one runs.
 Asked whether seed 1 on D* should be computed and certified too (under the rule it is a question of cost, not of reach),
 the author: "Yes, include it". So all three cases are certified: seed 1 on D_A and on D*, seed 2 on D*.
 
+## 2026-12-11: element files are moved to the checkpoint branch, not deleted
+
+Free disk had fallen to 3.6 GB, and each later production segment needs about 1.6 GB at its end beside the reference
+rerun's 2 GB checkpoint. Asked whether the local copies of the element files of segments 0 and 1 (1.64 GB, both on the
+checkpoint branch) could be deleted, the author answered: **instead of deleting files, move them from the local disk into
+the repository**, so that they can be used for verification if need be. Each element file is already pushed to the
+never-merged checkpoint branch in 95 MB parts with their checksums, so a move is: check that the branch on GitHub holds
+the file (its head is the pushing clone's, the parts check against their checksums, and the concatenated parts give the
+file's recorded checksum), then remove the local copies (the file itself, and the clone's working copy of the parts,
+which later commits keep in the branch). Segments 0 and 1 were moved so on 2026-12-11, and the production's finishing
+step now moves each later segment's element file the same way, never removing anything unless every check passes. The
+final assembly reads the element files, so they are restored from the branch before it runs.
+
 ## 2026-12-04: the reference rerun and the production share the cores; element files pushed
 
 Asked, after PROD-PREP costed the production of (1, D_A) at about 31 hours on four cores (the same as the reference

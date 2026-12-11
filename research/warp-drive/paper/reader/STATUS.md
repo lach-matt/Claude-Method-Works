@@ -224,12 +224,15 @@ rates together through H at (1, D_A). The two runs:
   evidence, the relabelling record, and the element file in 95 MB parts), and so is segment 1 (columns 16 to 23;
   a87b093: the hand-off, its checks, and the element file, 0.52 GB, in 95 MB parts). All three of its checks pass, the
   cell criterion among them: its worst cell is at 2.6 × 10⁻⁷⁰ against 10⁻⁵⁷, the gain per outer step between 3.1 and
-  12.9 decades (median 9.4), so the counts (9, 50) cured column 15's shortfall. Segment 2 has run since 11:09 UTC. A
-  watcher checks and pushes each of segments 1 to 5 as it ends and starts the next; it stops at a failing check, since
-  the remedy is a decision. Segment 1 slowed from about 9 cells an hour to about 4 once the agents' jobs ran, because it
-  had been launched at their scheduling priority; since 13:55 UTC it runs at the reference run's (about 1.7 cores each,
-  the agents' jobs sharing the rest), as the author's decision that the two share the cores intends, and later segments
-  start the same way.
+  12.9 decades (median 9.4), so the counts (9, 50) cured column 15's shortfall. Segment 2 has run since 11:09 UTC. On
+  the author's instruction (2026-12-11, notes/DECISIONS.md) the element files are moved to the checkpoint branch rather
+  than deleted: once the branch on GitHub is checked to hold a segment's file, its local copies are removed (segments 0
+  and 1 done, free disk 3.6 → 6.7 GB; the finishing step does it for each later segment), and the assembly restores them
+  from the branch. A watcher checks and pushes each of segments 1 to 5 as it ends and starts the next; it stops at a
+  failing check, since the remedy is a decision. Segment 1 slowed from about 9 cells an hour to about 4 once the agents'
+  jobs ran, because it had been launched at their scheduling priority; since 13:55 UTC it runs at the reference run's
+  (about 1.7 cores each, the agents' jobs sharing the rest), as the author's decision that the two share the cores
+  intends, and later segments start the same way.
 
 **Done since 13:35.** R-PREFLIGHT (notes/reviews/R-PREFLIGHT.md): confirmed with the fixed copy, adopted as
 notes/reports/PREFLIGHT.md; three major findings, all on (1, D_A). PREFLIGHT's faces on τ-slabs missed the inner face's
