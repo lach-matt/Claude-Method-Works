@@ -119,7 +119,7 @@ is the float 𝔰₁ itself on all 18 rows (the tolerance acts on 15); the claim
 established and is restated after a 60-digit comparison (largest residual 1.07 × 10⁻¹⁴; no row or pin moves); and the
 selftests' list of what they do not cover was incomplete.
 
-**Running (2026-12-11, 08:00 UTC).** Builders WPP and WPE (SCOPE-R packages P and E, with stub inputs where WP-D will
+**Running (2026-12-11, 08:25 UTC).** Builders WPP and WPE (SCOPE-R packages P and E, with stub inputs where WP-D will
 supply them), PHI-F (its remaining sites), W-DEC, and the reader R-WPF. The two runs:
 - The reference rerun s1C_r (layout B, M = 184): 15 of 30 columns done at the checkpoint it resumed from, about 4.7 h
   per column.
