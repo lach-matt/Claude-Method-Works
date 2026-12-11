@@ -219,11 +219,11 @@ major finding: the scale for (2, D*) was taken from a five-digit print and fails
 inclusion-isotone or each child is intersected with its parent. All FLOAT; not yet measured jointly with W-DEC's W,
 which W-L2 does.
 
-**Running (2026-12-11, 20:41 UTC).** W-L2, which takes the remaining levers on W (the first-order family with L per
+**Running (2026-12-11, 22:18 UTC).** W-L2, which takes the remaining levers on W (the first-order family with L per
 face, ζ₁ from the order-2 enclosures, K_rec^r per cover cell) and runs W and the rates together through H at (1, D_A).
 The two runs:
-- The reference rerun s1C_r (layout B, M = 184): 17 of 30 columns done (the seventeenth at 17:35 UTC, with its
-  checkpoint; 4.0 h), 3.7 to 6.5 h per column over the last six, with the load.
+- The reference rerun s1C_r (layout B, M = 184): 18 of 30 columns done (the eighteenth at 21:36 UTC, with its
+  checkpoint; 4.0 h), 3.7 to 6.5 h per column over the last seven, with the load.
 - Production of (1, D_A). Segment 0 is done (480 cells in 33.8 h; element file 1.12 GB): the hand-off check and the
   element file's checksum pass, and the hand-off agrees with the quad-double reference to 7 × 10⁻⁴² (its accuracy). The
   cell criterion (every cell's defect before its last correction at most 10⁻⁵⁷) fails at three cells of column 15, at
@@ -244,11 +244,13 @@ The two runs:
   12.9 decades (median 9.4), so the counts (9, 50) cured column 15's shortfall. Segment 2 is done too (columns 24 to 27,
   120 cells in 6.9 h; ce86f26 and 067d0d8: the hand-off, its checks, and the element file, 0.15 GB). All three of its
   checks pass: its worst cell is at 8.4 × 10⁻⁶⁹ against 10⁻⁵⁷, the gain per outer step between 3.0 and 12.7 decades
-  (median 9.3). Segment 3 (columns 28 and 29) has run since 18:04 UTC. On the author's instruction (2026-12-11,
+  (median 9.3). So is segment 3 (columns 28 and 29, 60 cells in 3.3 h; 530925a and 78ec739, element file 0.10 GB): all
+  three checks pass, its worst cell at 3.6 × 10⁻⁶⁸, the gain per outer step between 3.0 and 12.6 decades (median 9.2).
+  Segment 4 (column 30) has run since 21:21 UTC; segment 5 (column 31) follows. On the author's instruction (2026-12-11,
   notes/DECISIONS.md) the element files are moved to the checkpoint branch rather than deleted: once the branch on
   GitHub is checked to hold a segment's file, its local copies are removed (segments 0 and 1 by hand, free disk 3.6 →
-  6.7 GB; segment 2 by the finishing step, as each later segment will be), and the assembly restores them from the
-  branch. A watcher checks and pushes each of segments 1 to 5 as it ends and starts the next; it stops at a failing
+  6.7 GB; segments 2 and 3 by the finishing step, as each later segment will be), and the assembly restores them from
+  the branch. A watcher checks and pushes each of segments 1 to 5 as it ends and starts the next; it stops at a failing
   check, since the remedy is a decision. Segment 1 slowed from about 9 cells an hour to about 4 once the agents' jobs
   ran, because it had been launched at their scheduling priority; since 13:55 UTC it runs at the reference run's (about
   1.7 cores each, the agents' jobs sharing the rest), as the author's decision that the two share the cores intends, and
