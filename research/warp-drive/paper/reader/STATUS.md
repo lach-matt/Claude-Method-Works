@@ -233,11 +233,28 @@ smallest, the rule row on WPE's depth-2 rates with the allowance, is 0.21. The r
 factor 2.187, B3 and the allowance are still FLOAT, so (1, D_A) is not certified; the jets pass is the next step toward
 proving them. Not started: (2, D_A), and the rule row under V0 and V0x.
 
-**Running (2026-12-11, 23:38 UTC).** R-W-L2, the independent reader of W-L2 (above). WP-D, the builder of the jets pass:
-one pass over a cover of each seed that computes and stores outward enclosures of the letters, ℵ1, the couplings and 𝒢^Φ
-per cell, so that the other packages can then be run on proved inputs; it designs, validates and costs the pass and
-hands over a launcher, and the long run starts on the cores production frees after its segment 5, by the author's
-decision of 2026-12-05. The two runs:
+WP-D (notes/reports/WP-D.md; its reader is running) built the jets pass, its launcher and its costs. The pass stores
+per-cell outward upper ends of the letters Λ_1..3, Λ^R_0..3 and H′_0..2 over an adaptive cover, each child cut to its
+parent, so that K₃, k₃^ψ and k₃^ψ(ν) form at any (μ, θ, s_b) from the store alone, and the per-element 𝒢^ρ. The cover
+refines a cell while its K₃ exceeds the case threshold the proof needs; the letters engine is RIG-LIE2's, unchanged; 𝒢^ρ
+reproduces PHI-G's pilot bit for bit; and the selftest (26 checks) passes, as does a mock run of the launcher with a
+stop, a resume and the packing. Its main finding: no code anywhere encloses the couplings (𝔅, √cΩ̂³, ℳ_(m,ϰ), ℱ_(m,ϰ),
+ℋ_m, Ē_o, Ē_i) or ℵ1 (ℳ^ℵ, a_C^ℵ) over a cell, nor the other per-cell quantities of WPF, so the pass is narrower than
+SCOPE-R planned, and packages E and F and the ℵ1 row stay on float stubs until a builder of operator-norm enclosures
+supplies them; the store takes them later without recomputing the letters. Λ_4 and Λ^R_4 (for WPP) need words of order
+six, which the engine lacks, and 𝒞_f at the case μ is one more kind of the same 𝒢^Φ code. The text's constants are those
+of each case's production ĝ, and only (1, D_A)'s exists, so the long run starts there, from the assembled case of the
+production run; a run on the provisional table proves nothing for the text. Estimated (FLOAT, within a factor of two):
+47 to 105 core-hours for (1, D_A), one to two days on two cores. Near u* in D* the cover must go two or three levels
+deeper than RIG-LIE2's cost model foresaw, so the cost of (1, D*) is the least certain figure.
+
+**Running (2026-12-11, 23:53 UTC).** R-W-L2 and R-WP-D, the independent readers of W-L2 and WP-D (above); the jets
+pass's long run waits for R-WP-D. WP-CPL, a builder of per-cell enclosures of the couplings, ℵ1 and WPF's other per-cell
+quantities, as additions to the jets pass's store, to the precision the rates need (a uniform 0.199 % widening at the
+tightest cell). WP-L4, a builder of Λ_4 and Λ^R_4 and of 𝒞_f, which decides first whether Λ_4 and Λ^R_4 should enter the
+long run's cells or be added later. Once segment 5 ends, production's element files are restored from the checkpoint
+branch and assembled into the case the jets pass runs on; the long run then takes the share production had, by the
+author's decision of 2026-12-05. The two runs:
 - The reference rerun s1C_r (layout B, M = 184): 18 of 30 columns done (the eighteenth at 21:36 UTC, with its
   checkpoint; 4.0 h), 3.7 to 6.5 h per column over the last seven, with the load.
 - Production of (1, D_A). Segment 0 is done (480 cells in 33.8 h; element file 1.12 GB): the hand-off check and the
