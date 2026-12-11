@@ -1,5 +1,9 @@
 # PHI-F report: a faster and tighter 𝒢^Φ code
 
+*Fixed copy by R-PHI-F (2026-12-11) of `notes/reports/PHI-F.md` (md5 0c75dbcc). The only changes are the fixes of the
+findings in `S/reader/reviews/R-PHI-F.md`; no measurement is added except where a fix needs one, and each such place
+says it is R-PHI-F's.*
+
 **Ground rules held.** I edited no repository file and committed nothing. I read the branch ccr-af9edcf6-9a60sz
 (HEAD 9b0a8735 at the end, tree clean); chapter 87 is `chapters/87-ten-l5.md`, md5 134adfed, in which
 lem:tl5-hfphi-residual is at lines 10564–10651 (byte-identical to lines 10509–10596 of the version the brief cites, md5
@@ -20,17 +24,19 @@ background is still the provisional appC_R528 table; nothing I changed depends o
   (a second lemma, §3.3). The fast result was at least the full computation at every cell, k and number measured
   (smallest ratio 1.000000); the loosening is at most 0.30 % on 𝒢^Φ max and 1.31 % on 𝒢^Φ_(k), at k = 4 on chart B.
 - **The ρ⁻¹ remedy is the new default, as a per-cell minimum** (`PHIC_IRHO=min`). It was never worse than the adopted
-  form at any of 54 cell–site pairs at u* and chart B, or at the one ordinary site measured, and it removes the t-cliff:
+  form beyond rounding at any of 54 cell–site pairs at u* and chart B (at most 2.5 × 10⁻¹⁴ relative, on the thin
+  cells, where the two forms agree), or at the one ordinary site measured, and it removes the t-cliff:
   on chart B the 2⁻⁴ cell went from ×6.8 the 2⁻⁵ tiles under the old form to ×1.12. Every cell containing the validation
   cell stays above gres5's floats (smallest ratio 1.0004).
 - **Wider cells are now possible but cost tightness.** Under `min`, t at 2⁻⁴ costs 3–24 % of 𝒢^Φ max at the sites
   measured (17–42 % of 𝒢^Φ_(k)); σ at 2⁻³ is cheap except at the seed-1 u* cell (×2.5 at μ = 1); x at 2⁻³ costs 6–34 %.
   The frame enclosure held at every 2⁻³ cell tried. Cell counts per element are in §2.
 - **Recommended settings:** the new defaults for both runs, with the default widths (2⁻⁵, 2⁻⁴, 2⁻⁴). μ = 1 run: about
-  37–70 CPU-hours; case-μ run: about 290 CPU-hours (both upper estimates, measured under contention). t at 2⁻⁴ halves
-  either for the losses above.
+  37–70 CPU-hours; case-μ run: about 290 CPU-hours (both upper estimates, measured under contention). Doubling the t
+  half-width to 2⁻⁴ halves either, for the losses above.
 - **The selftest passes under the new defaults and under all old settings**, the latter line by line equal to the
-  adopted log; both negative controls are rejected. Every change is behind a switch. **Not finished:** 17 of the 18
+  adopted log; both negative controls are rejected (in the Ball-word block the `drop_q5` control is decided at k1,
+  where no Ball word enters; §5). Every change is behind a switch. **Not finished:** 17 of the 18
   ordinary sites at μ = 1, the four ordinary sites at the case μ, and fast against full on 2⁻⁴ cells were queued but
   had not run when the work was stopped (§"What is left").
 
@@ -44,7 +50,9 @@ background is still the provisional appC_R528 table; nothing I changed depends o
 - `rinv4`: R-PHI-C's remedy, √72 (R⁻¹)⁴, the reciprocal taken of R;
 - `min` (the new default): both are formed, and on each cell the one whose TMK remainders, summed over the jet's
   coefficients, are smaller is kept (`_pick_cells`). If the reciprocal of R⁴ fails on some cell of the batch (its
-  range reaches 0), the R⁻¹ form is used on every cell.
+  range reaches 0), the R⁻¹ form is used on every cell. If the reciprocal of R fails, this code raises even where R⁴'s
+  would succeed (never met); R-PHI-F's copy `S/rphif/code_fix/phic.py` then uses the R⁴ form on every cell and raises
+  only if both fail.
 
 Why `min` is a bound. A TMK of a function on a cell stands for every function whose deviation from the polynomial is
 at most the remainder on that cell (eng/tmk.py, header). The arrays carry the cell on the last axis and every
@@ -52,7 +60,8 @@ operation is elementwise along it, so the model on one cell is independent of th
 function ρ⁻¹ = √72 R⁻⁴ on every cell, so a per-cell choice of one whole model (coefficients and remainder together) is
 an enclosure of ρ⁻¹ on each cell, and everything downstream is unchanged. The choice is made on ρ⁻¹'s remainders, not
 on the final 𝒢^Φ, so "never worse" is a measurement, not a theorem (below). Its cost is one extra reciprocal and two
-products per batch; the batches of 15 cells at μ = 1 cost 128.8 / 127.9 / 128.4 CPU-s under `r4` / `rinv4` / `min`.
+products per batch; the batches of 15 cells at μ = 1 cost 127.9 / 129.2 / 116.3 CPU-s under `r4` / `rinv4` / `min` at
+u1, 128.8 / 127.9 / 128.4 at u2 and 128.4 / 120.8 / 112.7 at b2 (2026-12-06): `min` was never the dearest.
 
 ### 1.2 The check at u* and on chart B
 
@@ -84,8 +93,9 @@ and `rinv4` (`t1w.py`; `out/t1_{u1,u2,b2}_{mu1,case}.json`; tables by `rep.py`, 
 
 - `min` picked the R⁻¹ form on every one of the 90 cells of the six `min` batches, so `min` equals `rinv4` on every
   cell here.
-- `min` / `r4` ≤ 1 on every cell, at every k ≥ 1 and for both numbers (54 cell–site pairs; the largest ratio over all
-  of them and all k is 1.0000, reached only on the thin cells, where the two forms agree to every printed digit).
+- `min` / `r4` < 1 on every cell but the thin cells, at every k and for both numbers (54 cell–site pairs; the largest
+  such ratio is 0.99995, u2's vc at k0 at the case μ). On the thin cells the two forms agree to rounding: the largest
+  ratio is 1 + 2.5 × 10⁻¹⁴ (u2, μ = 1, 𝒢^Φ max at k3).
 - The gain grows with the cell's width in t, and is largest on chart B: r4's t-cliff (R-PHI-C §5, F3) is there at
   every site. At b2, t4 under `r4` is ×6.8 the larger of the two d0 tiles it covers at k3 (×16.4 on 𝒢^Φ_(3)); under
   `min` ×1.12 (×1.42).
@@ -105,17 +115,17 @@ floats R-PHI-C used), at k = kmax, 𝒢^Φ max ; 𝒢^Φ_(k):
 - Every cell that contains the vc (vc, d00, t4, s3, x3, sx3, t4sx3) is at least gres5's float at every k, for both
   numbers and under every form; the smallest ratio is 1.0004 (u2, vc, k0, under `min`).
 - The `r4` values reproduce the adopted copy: at u2 the vc at μ = 1 agrees with R-PHI-C's `val_r2.json` to
-  2.2 × 10⁻¹⁶ relative (stage 2's summation order, §3.4), and under all old settings it is bitwise equal at the case μ
+  2.2 × 10⁻¹⁶ relative (stage 2's summation order, §3.3), and under all old settings it is bitwise equal at the case μ
   (§3.5). At u1, μ = 1, the run imported an intermediate version of stage 2 (a real-arithmetic phase sum, removed
-  afterwards, §3.4) and agrees to 3.3 × 10⁻¹⁴; the ratios above are not affected at the printed digits.
+  afterwards, §3.3) and agrees to 3.3 × 10⁻¹⁴; the ratios above are not affected at the printed digits.
 - u1's ×12 against the float at μ = 1 is PHI-C's outlier (D2 there; R-PHI-C §5, F2): gres takes p over the cell's
   three x-nodes only.
 
 ### 1.3 Ordinary cells in every element
 
 Eighteen ordinary sites, one in every element of both seeds (a block at the element's centre, the x-block cycling
-through four positions), were queued at μ = 1 with `r4` on the tiles d00 and d04 and `min` on the 13 other cells. **Only
-the first had finished when the work was stopped** (`out/rep_ord.txt`):
+through four positions), were queued at μ = 1 with `r4` on the tiles d00 and d04 and `min` on 13 cells (the eight d0
+tiles and the five wide cells). **Only the first had finished when the work was stopped** (`out/rep_ord.txt`):
 
 | element | c₀ (t, σ, x) | min/r4 d00, k3 | min/r4 d04, k3 | largest min/r4 over k ≥ 1 | R⁻¹ picks |
 |---|---|---|---|---|---|
@@ -143,9 +153,9 @@ The t4 cell against the larger of the two d0 tiles it covers (same corner, t at 
 At the one ordinary site finished (seed 1 A(0,0), μ = 1, `min`), t4 against the larger of d00 and d04: 1.003 / 1.050 /
 1.082 / 1.116 on 𝒢^Φ max and 1.003 / 1.099 / 1.205 / 1.412 on 𝒢^Φ_(k), k0..k3.
 
-So with `min` the cliff is gone at u* and on chart B: halving t costs 4–12 % of 𝒢^Φ max at k3 (μ = 1) and 3–24 % at k4
-(case μ), 17–42 % of 𝒢^Φ_(k), where `r4` lost up to ×6.8 and ×16.4. PHI-C's rule "t half-width ≤ 2⁻⁵" was a rule
-against the TMK reciprocal of R⁴; under `min` it becomes a choice between tightness and cost (§4).
+So with `min` the cliff is gone at u* and on chart B: doubling the t half-width costs 4–12 % of 𝒢^Φ max at k3 (μ = 1)
+and 3–24 % at k4 (case μ), 17–42 % of 𝒢^Φ_(k), where `r4` lost up to ×6.8 and ×16.4. PHI-C's rule "t half-width ≤ 2⁻⁵"
+was a rule against the TMK reciprocal of R⁴; under `min` it becomes a choice between tightness and cost (§4).
 
 ## 2. Wider cells in σ and x (task 2)
 
@@ -236,7 +246,7 @@ each input coefficient lies in its Ball.
 (ii) *Operations.* From these inputs the stored number is produced by `che.Chart.lie` (eng/che.py lines 306–330) with
 `der`, `tmul` and `Xpow` (lines 225–255), and by `Side.frame_comps` (phic.py lines 264–305). They use only sums of jets,
 truncated jet products (Cauchy products of the coefficients, `BJet.__mul__`, eng/bjet.py lines 129–150), products with
-exact constants (integers from the charges and the jet derivative's factors, ±1, ½, 2), truncation, and the jet
+exact constants (integers from the charges and the jet derivative's factors, ±1, 2, 0), truncation, and the jet
 derivative `BJet.d` (bjet.py lines 213–219), which multiplies a coefficient by an integer. There is no division, root
 or transcendental function. So the stored order-0 coefficient is a fixed polynomial P of the input coefficients, the
 same at every point of the cell, and P applied to the exact input coefficients at p is φ_(u,q,MN)(p): it is the same
@@ -255,8 +265,10 @@ repeated eight times along the same axis (`tile_jet`, `BallView(reps=8)`). Every
 that axis, and ℒ_Y and the frame contraction are linear in the tensor, so the columns of q receive the operations of (ii)
 applied to q's own tensor with its absent components entered as exact zeros, which is q's tensor. So (i)–(iii) hold
 column by column. (The stacked numbers are not bit-identical to a pass over each q alone: there a product with an
-absent factor is skipped, while stacked it is formed from a zero Ball and picks up a rounding radius. Measured at k ≤ 3
-on two cells, the midpoints differ by at most 1.1 × 10⁻¹⁴ in absolute value; both are enclosures by (iii).) ∎
+absent factor is skipped, while stacked it is formed from a zero Ball and picks up a radius of order ETA = 10⁻³⁰⁰; other
+products round differently too. Measured at k ≤ 3 on two cells, the midpoints differ by at most 1.1 × 10⁻¹⁴ in absolute
+value, and the radii differ both ways (stacked smaller by up to 8.5 × 10⁻¹⁴ in absolute value on some components, larger
+on others); both are enclosures by (iii).) ∎
 
 **Remark 1** (what changes in the inputs). The word of length n₀ − 1 enters as a range bound, so its linear part is
 lost, and every later operation is a range operation; the TMK path keeps first-order dependence on δ through every
@@ -267,11 +279,12 @@ not give "fast ≥ the adopted copy's bound": both are upper bounds of the same 
 need not dominate a Taylor model's. That comparison is measured (§3.5).
 
 **Remark 3** (`PHIC_ADY`, default 1). In the coefficient pass (`adfs`), ℒ_Y of a scalar coefficient was called without
-dY, so `che.lie` recomputed dvec(Y) on every call (95 of stage 1's 123 s in the profile `out/prof1_d2.log`). For a
-tensor with no slots (A.sl = '') `che.lie` never reads dY (its loop over A.sl is empty; lines 314–315 only), so passing
-the stored `Sd.dY[L]` gives the same numbers bit for bit. Checked: with `PHIC_ADY=1` (and r4, `deep` off) stage 1
-followed by the adopted stage 2 gives values bitwise equal to R-PHI-C's reruns of the adopted copy at u2's vc and at
-b2's cell at μ = 1 (`val_r2.json`, every k, both numbers; `out/tcmp_u2_mu1_k3.json`, `out/tcmp_b2_mu1_k3.json`).
+dY, so `che.lie` recomputed dvec(Y) on every call (95 of the coefficient pass's 123 s, of stage 1's 477 s, in the
+profile `out/prof1_d2.log`). For a tensor with no slots (A.sl = '') `che.lie` never reads dY (its loop over A.sl is
+empty; lines 314–315 only), so passing the stored `Sd.dY[L]` gives the same numbers bit for bit. Checked: with
+`PHIC_ADY=1` (and r4, `deep` off) stage 1 followed by the adopted stage 2 gives values bitwise equal to R-PHI-C's reruns
+of the adopted copy at u2's vc and at b2's cell at μ = 1 (`val_r2.json`, every k, both numbers;
+`out/tcmp_u2_mu1_k3.json`, `out/tcmp_b2_mu1_k3.json`).
 
 **Corollary** (which columns change). In X^(q,α)_w the complementary word has length |w| − |U| ≤ k − |α|, since
 |U| ≥ |α|. At the case μ, μ^(1/2) ≤ 10⁻² in every element (A: 10⁻⁵ and 3 × 10⁻⁵ for seeds 1 and 2; S1: 10⁻⁶; S2:
@@ -314,9 +327,14 @@ against stage2t agrees to 3.0 × 10⁻¹⁶ relative (𝒢^Φ max identical); on
 
 **Stage 2 one cell at a time** (`s2batch`, default None = the adopted path, the whole batch at once). With
 `s2batch = 1` stage 1 runs on the whole batch and stage 2 on one cell after another (`_slice_s1`). Stage 2 is cellwise
-(every array carries the cell on its last axis and no step mixes cells), and the per-cell results are bitwise equal
-whatever the batch: the b2 vc alone equals the b2 vc inside a three-cell batch to every bit. Three cells in one stage-2
-batch at k = 4 cost 39–43 CPU-s per cell against 29–34 one at a time; I did not isolate the cause.
+(every array carries the cell on its last axis and no step mixes cells), so each cell's numbers are a bound whatever the
+batch. They are not bitwise independent of it: stage 2 takes its J rows in chunks whose size falls as the batch grows,
+so the sums W0, Wj, W2 are grouped differently. R-PHI-F ran b2's three cells d00, d01, d04 at μ = 1, k ≤ 3, with
+`s2batch` None and 1: 4 of the 24 values differ, each by one unit in the last place (at most 2.2 × 10⁻¹⁶ relative). (The
+b2 vc alone and inside a three-cell batch run with `s2batch = 1` agree to every bit, but stage 2 saw one cell in both.)
+Three cells in one stage-2 batch at k = 4 cost 39–43 CPU-s per cell (`tcmp2_nc3.log`) against 29–34 one at a time,
+measured in different jobs; at μ = 1, k ≤ 3 the two settings cost the same (27.4 and 27.0 CPU-s for three cells). I did
+not isolate the cause.
 
 **Two things tried and dropped.** (i) The phase sums in real arithmetic, Re(e^(iθ) H) = cos θ Re H − sin θ Im H as one
 real sparse product with the rounding allowance doubled: a bound, but alternated on the same stage-1 data it gained
@@ -339,8 +357,8 @@ Two consequences shaped the code.
 
 What the Ball words lose on their own: over the components of the words of length 2 and 3 at one cell, the Ball bound
 |m| + r against the TMK bound |m| + Σ|l| + r has median ×1.26 (length 2) and ×1.86 (length 3), and reaches ×100s on
-components whose value is near zero (`out/tstack_k3.log`); it was never below ×(1 − 10⁻¹³). These words enter only the
-low columns, whose weights carry μ^(1/2) or less, so the effect on 𝒢^Φ is the small one of §3.5.
+components whose value is near zero (`out/tstack_k3.log`); it was never below ×(1 − 1.1 × 10⁻¹³). These words enter only
+the low columns, whose weights carry μ^(1/2) or less, so the effect on 𝒢^Φ is the small one of §3.5.
 
 After these changes stage 2 is the cost at the case μ (about 90 % of it); stage2r (§3.3) halved it.
 
@@ -366,7 +384,8 @@ The same comparison on the 2⁻⁴ cells (`full_t4_*`) was queued and did not ru
   gres5's floats with the same margins (×1.0316–1.0854 on 𝒢^Φ max, ×1.0632–1.1639 on 𝒢^Φ_(k)), fast / full is 1.000000
   to 1.000004, and the negative control is rejected there too (§5).
 
-**CPU per cell at the case μ, k ≤ 4** (all with stage2r and ADY; one stage-2 cell at a time):
+**CPU per cell at the case μ, k ≤ 4** (the first row under all old settings, stage2t and no ADY; the others with stage2r
+and ADY, one stage-2 cell at a time):
 
 | run | stage 1, words | stage 1, coefficients | stage 2 | total |
 |---|---|---|---|---|
@@ -375,7 +394,7 @@ The same comparison on the 2⁻⁴ cells (`full_t4_*`) was queued and did not ru
 | deep 2, b2 vc, one cell | 18.2 | 8.5 | 30.9 | 58.6 CPU-s (974 MB) |
 | deep 2, batch of 15, per cell (u1 / u2 / b2) | 1.7 / 2.0 / 1.7 | 1.5 / 1.5 / 1.3 | 28.1 / 30.3 / 33.4 | 31.5 / 33.9 / 36.6 CPU-s (1,060–1,089 MB) |
 
-The batches fit 31.8 + 31.86 n CPU-s for n cells (all nine case-μ batches, n = 1, 3, 15), so 34.5 CPU-s per cell in
+The batches fit 30.8 + 31.94 n CPU-s for n cells (the ten case-μ batches of §4, n = 1, 3, 15), so 34.5 CPU-s per cell in
 batches of 12 against PHI-C's ≈ 170. Stage 2 is now 90 % of the cost. Its preparation was the brief's other target
 (about 50 s at k = 4): it is 13–16 CPU-s per cell now (stage2r), and the phase boxes 9–10.
 
@@ -409,13 +428,19 @@ setting cost 283.2 CPU-s on the same day (VmHWM 1,134 MB), against 58.6 for a si
 in batches of 15.
 
 **The μ = 1 run (𝒢^ϱ_ij, 𝒢^Φ max over |J| ≤ 3).** Two measurements, which differ by ×2: the special sites (S elements,
-2026-12-06) cost 127.9–128.8 CPU-s per batch of 15, about 8.5 CPU-s per cell, which gives about 70 CPU-hours at d0;
-today's ordinary site (an A element) fits 19.1 + 3.06 CPU-s per batch of n, which gives 37–39 CPU-hours at d0 and 19–21
-at t4. Peak memory was 1.34–1.56 GB at 13–15 cells. PHI-C's figure was 76–85.
+2026-12-06) cost 112.7–129.2 CPU-s per batch of 15 over the three sites and the three forms (§1.1), about 8.5 CPU-s per
+cell, which gives about 70 CPU-hours at d0; three batches made today at two ordinary A sites (A(0,0)'s two and A(0,1)'s
+`r4` batch) fit 19.1 + 3.06 CPU-s per batch of n, which gives 37–39 CPU-hours at d0 and 19–21 at t4. The ×2 is the
+load, not the kind of site: R-PHI-F ran u2's batch of 15 again on 2026-12-11 under `min`; it is bitwise equal to the
+2026-12-06 batch and cost 63.6 CPU-s against 128.4, where the fit gives 65.0 (`S/rphif/out/J12_u2_mu1_min15.json`). So
+37–39 CPU-hours is the estimate at today's load and about 70 the same estimate at 2026-12-06's. Peak memory was
+1.34–1.56 GB at 13–15 cells (1.53 GB in R-PHI-F's rerun). PHI-C's figure was 76–85.
 
 **These are upper estimates.** CPU time here depends on contention for the shared cores: the same selftest took 147.8
 CPU-s on 2026-12-06 and 70.7 today, and the new-defaults selftest 150.8 and 85.9. The case-μ fit was measured on
-2026-12-06 under the heavier contention.
+2026-12-06 under the heavier contention; b2's fast cell at the case μ, rerun by R-PHI-F on 2026-12-11, cost 32.9 CPU-s
+against 58.6 (and the full computation 123.5 against 216.9), so at today's load the case-μ run would cost nearer 165
+CPU-hours if that factor held across the run.
 
 **Recommended settings.**
 
@@ -441,15 +466,24 @@ c33e4e57fa489026024c5b43bc61b9f2):
   copy's to every printed digit; the phase-domain check gives 4.09 × 10⁻¹⁶ / 4.06 × 10⁻¹⁶ (adopted 4.09 / 5.65 × 10⁻¹⁶;
   stage2r's summation order). The new block, `deep = 2` forced at μ = 1: contains the floats within ×1.2 / ×1.3, fast /
   full 1.000000 1.000000 1.000000 1.000001 on 𝒢^Φ max and 1.000000 1.000000 1.000001 1.000004 on 𝒢^Φ_(k), and
-  `drop_q5` with `deep = 2` is rejected (k1 0.8961). Identical to the 2026-12-06 run of the same code.
+  `drop_q5` with `deep = 2` is rejected (k1 0.8961). Identical to the 2026-12-06 run of the same code. That control acts
+  in stage 2 (W5's weight set to zero) and is decided at k1, where every word has length ≤ 1 and is formed in TMK, so it
+  says nothing about the Ball words; and fast / full, the figure that would see a fault in them, is printed but not
+  asserted. R-PHI-F's copy (`S/rphif/code_fix/phic.py`) asserts |fast / full − 1| ≤ 10⁻³ and adds a control in the new
+  path (`ball_scramble`, the stacked Ball words stored cell-major), which is rejected.
 - All old settings (`PHIC_IRHO=r4 PHIC_DEEP=off PHIC_ADY=0 PHIC_STACKQ=0 PHIC_S2ROWS=0`; `out/selftest_final_old.log`):
   PASS, 70.7 CPU-s, VmHWM 897 MB; the output equals R-PHI-C's `S/rphic/out/selftest_fix.log` line by line (timing lines
   excepted). With `PHIC_DEEP=off` the new block is skipped.
 - Both negative controls are rejected in both runs: `drop_epszb` by the Gram check, `drop_q5` by the containment check
-  (and, under the new defaults, also with the Ball words).
+  (and, under the new defaults, also in the Ball-word block, where it is decided at k1, before any Ball word enters).
 
-What the selftest leaves out (R-PHI-C m5) is unchanged except that the Ball path is now in it at μ = 1; stage 2 on chart
-B, the case μ with k = 4, and wide cells are covered by the runs of §§1–3 instead.
+What the selftest leaves out: R-PHI-C m5's list (stage 2 on chart B, μ < 1 and the low columns, k = 4, `p_tables` over
+the full x-range, wide cells, `element_grid`, the jets path, the Klein check at k ≥ 3), except that the Ball path is now
+in it at μ = 1; and of the new code, the Ball words where production uses them (the case μ, low columns only),
+`s2batch`, `PHIC_STACKQ=0` with `deep`, `deep` other than 2, `min` choosing R⁴ on some cells and R⁻¹ on others (no run
+has: every cell measured picked R⁻¹) and its fallbacks, and every new path on chart B. Stage 2 on chart B, the case μ
+with k = 4, the Ball words at the case μ and wide cells are covered by the runs of §§1–3 instead; `s2batch` by §3.3; the
+mixed pick by reading only.
 
 **Switches.** Every change is behind a switch whose old setting reproduces the adopted copy
 (`S/rphic/code_fix/phic.py`, md5 22124672fdf976e7f4e34412b41f5f84):
@@ -528,6 +562,8 @@ All under S/phif/.
 - **The lemma's two code-reading steps** (§3.2, last paragraph) were checked by reading, not by a tool.
 - **Wide cells in a full run.** The frame's enclosure held at every 2⁻³ cell tried, but a full run at wider cells could
   meet a cell where it fails. The driver falls back to single cells; splitting a failed cell is not built.
-- **Stage 2 batched over several cells at k = 4** was slower per cell than one cell at a time; the cause was not
-  isolated.
-- **The selftest** does not cover stage 2 on chart B, k = 4 at the case μ, or wide cells; the runs of §§1–3 cover them.
+- **Stage 2 batched over several cells at k = 4** was slower per cell than one cell at a time, in runs made in different
+  jobs at different loads; the cause was not isolated, and at μ = 1, k ≤ 3 the two cost the same.
+- **The selftest** does not cover stage 2 on chart B, k = 4 at the case μ, wide cells, or of the new code the Ball words
+  at the case μ, `s2batch`, `deep` other than 2 and `min`'s mixed pick (the list is in §5); the runs of §§1–3 cover the
+  first three and the Ball words at the case μ, and §3.3 covers `s2batch`.
