@@ -97,43 +97,47 @@ more taken in Ball arithmetic, the eight q in one pass, one recomputation remove
 under two lemmas with proofs; the fast path loosens 𝒢^Φ by at most 1.31 %. ρ⁻¹ is now the per-cell minimum of the two
 rigorous forms, never worse at the 54 cell and site pairs measured, and removes the t-width cliff (chart B, the 2⁻⁴ cell
 from ×6.8 to ×1.12). The μ = 1 run is estimated at 37 to 70 CPU-h. Every change is behind a switch whose old setting
-reproduces the adopted code. Seventeen ordinary sites at μ = 1 and four at the case μ remain to be measured, and PHI-F
-is measuring them with the code frozen. The reader reran every changed path and figure: the old settings reproduce the
-adopted code bit for bit (2,856 values), the ρ⁻¹ tables and the t-cliff reproduce, and so do the fit and the 293 and 288
-CPU-h; its two minor findings are a selftest that could not catch a fault in the Ball words (fixed) and a claim of
-bitwise equality across batch sizes that holds only to one ulp; and the μ = 1 range's factor of two is the day's load,
-not the kind of site, so the lower figure, about 37 CPU-h, stands. WPH (notes/reports/WPH.md, adopted from the fixed
-copy of R-WPH, notes/reviews/R-WPH.md: CONFIRMED WITH THE FIXED COPY, no major finding): H, the aggregate, the closing
-chain and the re-pin in exact interval arithmetic, reproduces COMB27's rule rows, same-floor rows and pins exactly in
-all four cases and at both c_r, with 61 selftests passing. Its finding that matters: in D_A the closing binds by only
-0.011 decades, so a rise in W passes almost wholly into the targets. With WPF's proved letter-free W (+0.6314 decades
-over the record) the (1, D_A) pins fall from (−20.47, −20.62) to (−21.09, −21.24), A1 still holding (FLOAT: letters
-stub, other inputs the evaluator's); against the pre-flight's margin of 0.78 decades on ϱ at the production's element
-(2,1) at the rule row (less up to 0.27 for an allowance), little or nothing would remain. R-WPH measured it: the element
-targets move one for one with the ϱ pin, so element (2,1)'s margin falls from 1.26 to 0.64 decades at the present pin
-(0.37 after the allowance), and at the rule row's leaf, if the same fall applies there (W was not measured at that
-leaf), from 0.78 to 0.15 to 0.17 (−0.10 to −0.12 after the allowance); the floor set by p = 52 keeps about one decade.
-Since the rise appears already at the nodes, where there is no cell width (0.08 to 0.59 decades per quantity), it comes
-chiefly from the proved code's choices against the evaluator's per-node optima (𝔲₀, the face form, 𝔶₀^h, 𝔥, 𝔰₁), and so
-may be partly recoverable; W-DEC was launched to decompose it, to check each choice's admissibility under the text, and
-to find the lowest proved W. Smaller findings: the evaluator's float 𝔰₁ misses the 𝔵 condition by up to 1.3 × 10⁻¹⁶ on
-18 recorded entries (no pin moves); the pre-flight's rounding of a pin could round up by 10⁻¹¹ decades (none affected);
-the appendix does not state how the closing's budget is split, so H takes it as an explicit policy. R-WPH's three minor
-findings: the cause of the 𝔰₁ excess is the float 𝔰₁ itself on all 18 rows (the tolerance acts on 15); the claimed
-agreement "within 4 ulps" was not established and is restated after a 60-digit comparison (largest residual 1.07 ×
-10⁻¹⁴; no row or pin moves); and the selftests' list of what they do not cover was incomplete. WPP
-(notes/reports/WPP.md; its reader R-WPP running): the products P1–P4 and the coefficients M4 (𝔞_o, 𝔞_i and the four 𝔟's)
-in Ball arithmetic behind SLAB-G's provider interface; with the evaluator's own inputs all 119 quantities contain the
-evaluator's value at every node in all four cases (worst relative difference 3.7 × 10⁻¹⁴), and every difference left is
-the evaluator's choice, each on the safe side: its 𝔤₁ = 1.02 where the text has 1 + 2𝔰_♭ (the text's lowers C_P⁰ by
-about 1.9 %), and 𝔵^ψ and 𝔵^ψ_q taken as maxima over the run rather than at the chosen point. Three of its forms are
-readings rather than quotations (𝔨_B as max(𝔷, 𝔤₁), 𝔮_(jj′) by its bound 𝔮^Ξ, the P3 items as the coefficient triples of
-the proof of thm:tl5-hfaleph4), which the evaluator shares, so the reader judges them against the text. Decided by the
-coordinator (the author may overrule it): the proved evaluation uses the text's 𝔤₁ = 1 + 2𝔰_♭ in every case. The proved
-S_F at K = 50 with WPP in the loop takes 210 to 400 CPU-s a case, projected to 0.3 to 0.7 CPU-h at K = 200.
+reproduces the adopted code. The remaining sites were measured in an addendum, appended to the report after its own
+confirm read (notes/reviews/R-PHI-F-addendum.md: CONFIRMED WITH THE FIXED COPY): the minimum was never above the old
+form over 288 more values, the fast path loosened the 2⁻⁴ cells by at most 0.28 and 0.46 %, and at today's load the μ =
+1 run costs 36 to 39 CPU-h and the case-μ run at most about 181 at the default widths; but doubling the t half-width
+costs a median ×1.13 at μ = 1 and up to ×1.81 at one site, so the default widths stand for both runs. The reader reran
+every changed path and figure: the old settings reproduce the adopted code bit for bit (2,856 values), the ρ⁻¹ tables
+and the t-cliff reproduce, and so do the fit and the 293 and 288 CPU-h; its two minor findings are a selftest that could
+not catch a fault in the Ball words (fixed) and a claim of bitwise equality across batch sizes that holds only to one
+ulp; and the μ = 1 range's factor of two is the day's load, not the kind of site, so the lower figure, about 37 CPU-h,
+stands. WPH (notes/reports/WPH.md, adopted from the fixed copy of R-WPH, notes/reviews/R-WPH.md: CONFIRMED WITH THE
+FIXED COPY, no major finding): H, the aggregate, the closing chain and the re-pin in exact interval arithmetic,
+reproduces COMB27's rule rows, same-floor rows and pins exactly in all four cases and at both c_r, with 61 selftests
+passing. Its finding that matters: in D_A the closing binds by only 0.011 decades, so a rise in W passes almost wholly
+into the targets. With WPF's proved letter-free W (+0.6314 decades over the record) the (1, D_A) pins fall from (−20.47,
+−20.62) to (−21.09, −21.24), A1 still holding (FLOAT: letters stub, other inputs the evaluator's); against the
+pre-flight's margin of 0.78 decades on ϱ at the production's element (2,1) at the rule row (less up to 0.27 for an
+allowance), little or nothing would remain. R-WPH measured it: the element targets move one for one with the ϱ pin, so
+element (2,1)'s margin falls from 1.26 to 0.64 decades at the present pin (0.37 after the allowance), and at the rule
+row's leaf, if the same fall applies there (W was not measured at that leaf), from 0.78 to 0.15 to 0.17 (−0.10 to −0.12
+after the allowance); the floor set by p = 52 keeps about one decade. Since the rise appears already at the nodes, where
+there is no cell width (0.08 to 0.59 decades per quantity), it comes chiefly from the proved code's choices against the
+evaluator's per-node optima (𝔲₀, the face form, 𝔶₀^h, 𝔥, 𝔰₁), and so may be partly recoverable; W-DEC was launched to
+decompose it, to check each choice's admissibility under the text, and to find the lowest proved W. Smaller findings:
+the evaluator's float 𝔰₁ misses the 𝔵 condition by up to 1.3 × 10⁻¹⁶ on 18 recorded entries (no pin moves); the
+pre-flight's rounding of a pin could round up by 10⁻¹¹ decades (none affected); the appendix does not state how the
+closing's budget is split, so H takes it as an explicit policy. R-WPH's three minor findings: the cause of the 𝔰₁ excess
+is the float 𝔰₁ itself on all 18 rows (the tolerance acts on 15); the claimed agreement "within 4 ulps" was not
+established and is restated after a 60-digit comparison (largest residual 1.07 × 10⁻¹⁴; no row or pin moves); and the
+selftests' list of what they do not cover was incomplete. WPP (notes/reports/WPP.md; its reader R-WPP running): the
+products P1–P4 and the coefficients M4 (𝔞_o, 𝔞_i and the four 𝔟's) in Ball arithmetic behind SLAB-G's provider
+interface; with the evaluator's own inputs all 119 quantities contain the evaluator's value at every node in all four
+cases (worst relative difference 3.7 × 10⁻¹⁴), and every difference left is the evaluator's choice, each on the safe
+side: its 𝔤₁ = 1.02 where the text has 1 + 2𝔰_♭ (the text's lowers C_P⁰ by about 1.9 %), and 𝔵^ψ and 𝔵^ψ_q taken as
+maxima over the run rather than at the chosen point. Three of its forms are readings rather than quotations (𝔨_B as
+max(𝔷, 𝔤₁), 𝔮_(jj′) by its bound 𝔮^Ξ, the P3 items as the coefficient triples of the proof of thm:tl5-hfaleph4), which
+the evaluator shares, so the reader judges them against the text. Decided by the coordinator (the author may overrule
+it): the proved evaluation uses the text's 𝔤₁ = 1 + 2𝔰_♭ in every case. The proved S_F at K = 50 with WPP in the loop
+takes 210 to 400 CPU-s a case, projected to 0.3 to 0.7 CPU-h at K = 200.
 
-**Running (2026-12-11, 09:20 UTC).** WPE (SCOPE-R package E, with stub inputs where WP-D will supply them), PHI-F (its
-remaining sites), W-DEC and the reader R-WPP. The two runs:
+**Running (2026-12-11, 10:00 UTC).** WPE (SCOPE-R package E, with stub inputs where WP-D will supply them), W-DEC and the
+reader R-WPP. The two runs:
 - The reference rerun s1C_r (layout B, M = 184): 15 of 30 columns done at the checkpoint it resumed from, about 4.7 h
   per column.
 - Production of (1, D_A). Segment 0 is done (480 cells in 33.8 h; element file 1.12 GB): the hand-off check and the
