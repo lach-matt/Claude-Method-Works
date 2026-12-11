@@ -201,10 +201,15 @@ in W-DEC's order only; and with every cost counted at the rule row's leaf (the l
 WPE's depth-2 rate cost, added as separate shifts) the margin there is −0.10 decades, +0.17 without the allowance (FLOAT
 throughout). A joint run through H, with the lowest W and the rates together, is what would settle the sign.
 
-**Running (2026-12-11, 19:16 UTC).** WPE-K, which looks for rates admissible between the nodes at less cost in φ than
-the fit on cells, and measures κ and κ′ (the text leaves them in (0, 1/4]). W-L2, which takes the remaining levers on W
-(the first-order family with L per face, ζ₁ from the order-2 enclosures, K_rec^r per cover cell) and runs W and the
-rates together through H at (1, D_A). The two runs:
+**Running (2026-12-11, 19:38 UTC).** R-WPE-K, which reads WPE-K (notes/reports/WPE-K.md). WPE-K built rates for package
+E that pass the per-cell test on every cell of an adaptive cover in all four cases at less cost in φ than the
+cell-fitted rates (6.5 to 8.0 % below them at depth 2); through the evaluator at (1, D_A) they gain 0.057 decades in f
+and ϱ against its own rates, where the cell-fitted rates lost 0.195 and 0.320. Under the two cubic data models they fail
+between the nodes in the other three cases by 1 to 3 %, and scaled up to pass they still beat the cell-fitted rates. It
+also found that Φ falls as κ grows, at the price of a smaller D^κ, not yet priced through the targets. All FLOAT on the
+stub, and not yet measured jointly with W-DEC's W. W-L2, which takes the remaining levers on W (the first-order family
+with L per face, ζ₁ from the order-2 enclosures, K_rec^r per cover cell) and runs W and the rates together through H at
+(1, D_A). The two runs:
 - The reference rerun s1C_r (layout B, M = 184): 17 of 30 columns done (the seventeenth at 17:35 UTC, with its
   checkpoint; 4.0 h), 3.7 to 6.5 h per column over the last six, with the load.
 - Production of (1, D_A). Segment 0 is done (480 cells in 33.8 h; element file 1.12 GB): the hand-off check and the
