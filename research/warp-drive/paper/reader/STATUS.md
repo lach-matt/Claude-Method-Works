@@ -67,12 +67,12 @@ stopped at 2026-12-06 21:52 UTC, so neither run was alive and nothing was lost. 
 its checkpoint of 19:37 UTC on 2026-12-06 (the end of column 15, 420 cells, RESUME confirmed in its log), and segment 1
 of the production from its 148 finished cell files (the rule resumes from checksummed cells); the watcher was restarted
 on it. Columns of the reference done between the checkpoint and the stop are recomputed, about 2 hours. WPF, WPP, WPE,
-WPH and PHI-F were relaunched at 05:45 UTC with their briefs, a resume notice and their own notes, each continuing in
+WPH and PHI-F were relaunched at 05:42 UTC with their briefs, a resume notice and their own notes, each continuing in
 its own directory; WPF is to finish the remaining three cases and update its interim report in place, and WPE to keep
 every job under 2.5 GB. The pause's record stays on the checkpoint branch (commits 8ef9a58, c506acc, fb654a7, 567c516)
 as the restore point.
 
-**Running (2026-12-11, 05:45 UTC).** Five builders: WPF, WPP, WPE, WPH and PHI-F (SCOPE-R packages F, P, E, H
+**Running (2026-12-11, 05:42 UTC).** Five builders: WPF, WPP, WPE, WPH and PHI-F (SCOPE-R packages F, P, E, H
 and the 𝒢^Φ speed-up), with stub inputs where WP-D will supply them. The two runs:
 - The reference rerun s1C_r (layout B, M = 184): 15 of 30 columns done at the checkpoint it resumed from, about 4.7 h
   per column.
