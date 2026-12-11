@@ -1,5 +1,8 @@
 # WPE: the rates of work package E: admissibility for (𝔅_N, E_o^N, E_i^N), measured in float, with the proved test built
 
+*Fixed copy (R-WPE, 2026-12-11): the corrections of review R-WPE (M1, m1–m6, n1–n7) applied to WPE.md md5 628e72d0. The
+code repair of M1 is `S/rwpe/code_fix/ratetest.py`; the analyses cited for m1–m3 are in `S/rwpe/`.*
+
 Builder WPE, 2026-12-06 to 2026-12-11, for the reader's edition of "Five-Dimensional Vaidya Black Holes as High-Frequency
 Limits of Vacuum Spacetimes". The scope is work package E of SCOPE-R (`notes/reports/SCOPE-R.md` =
 `S/reader/reports/SCOPE-R.md`, md5 3b66c0ee, rows R1–R3 at lines 140–142, WP table row E at line 483):
@@ -40,15 +43,18 @@ its inputs, WP-D's enclosures, do not exist yet.
   % of slack (λ 0.9946, 0.9939, 0.9956, 0.9934).
 - **Between the nodes, the node-fitted rates fail in every case.** On the stub, which interpolates the evaluator's own
   node data, R1's rates reach λ = 1.049, 1.093, 1.146 and 1.176 at points between nodes (§5.4), so a 1 % margin would
-  need them 6.0, 10.4, 15.7 and 18.8 % higher. The evaluator's rates reach 1.070, 1.110, 1.013 and 1.127. An LP
-  constrained at the nodes leaves the rates exactly as low as the nodes allow, and no cover, however fine, can pass
-  them. Read this way, the test SCOPE-R row E describes (node rates, then a cell test) **fails in float in all four
-  cases.** This is the package's main finding. Its direction does not depend on how the stub models the data between
-  nodes; its size does, and only WP-D's enclosures will fix it.
+  need them 6.0, 10.4, 15.7 and 18.8 % higher. The evaluator's rates reach 1.070, 1.110, 1.013 and 1.127. The τ-LP
+  puts its knots at the v-nodes but constrains the rates at τ₂ = v_j + κ(u_i + 10), and it lowers the knots that enter
+  the constraints only through interpolation weights; R1's a_i is a sawtooth, and the worst points sit next to its
+  lowered knots. No cover, however fine, can pass such rates. Read this way, the test SCOPE-R row E describes (node
+  rates from that LP, then a cell test) **fails in float in all four cases.** This is the package's main finding. Its
+  direction survives every model of the data between nodes tried (R-WPE: multilinear, log-multilinear, cubic); its size
+  does not, and only WP-D's enclosures will fix it. Fitting at the nodes as such is not the cause: on the stub, the
+  evaluator's rates in the evaluator's own reading pass between the nodes as well as at them.
 - **The remedy turns the failure into a cost.** Solve R1 on the cells of the cover (R1c, §5.6), with each cell's
   upper-bound matrix and the rates' exact minimum over its τ-range. R2 on the same cells then passes by construction: 0
   failing cells of 3,233 to 22,656 in every case at depths 1 and 2. What it costs is φ:
-  - +12.6, +11.6, +15.3 and +14.2 % in Φ_o(u*) + Φ_i(v*) over R1 at depth 1;
+  - +12.6, +11.6, +15.3 and +14.2 % in the Φ ends (Σ wu·a_o + Σ wv·a_i) over R1 at depth 1;
   - +6.5, +6.1, +7.9 and +7.9 % at depth 2;
   - the excess halves with the cell side. A straight line through the two depths puts the limit at 0.4–1.6 % (estimated),
     and R1m, pointwise with a 1 % margin, costs 1.4–2.0 %.
@@ -85,16 +91,18 @@ its inputs, WP-D's enclosures, do not exist yet.
 **What WP-D must hand over (§6).** Per cell of a cover of D^κ that reaches u*, and per leaf piece in x:
 - outward upper enclosures of the ten entries of 𝔅, of √cΩ̂³, of ℳ_(m,ϰ), ℱ_(m,ϰ) and ℋ_m for m ≤ 3: 43 numbers, or 27
   in the reduced form of lem:tl5-hfxi-couplings (c);
-- lower enclosures of the four nonzero diagonals of E_o and E_i.
+- lower enclosures of the six nonzero diagonal entries of E_o and E_i (four distinct quantities).
 
 Precision is needed in 𝔅 and the m = 0 couplings, ℱ_(0,ϰ) above all; the m ≥ 1 ones can be loose.
 
 **Costs (§7, measured).**
 - No job passed 1.9 GB after the repair. The evaluator peaks at 1.85 GB in D*; the stopped job's 4.25 GB was an unblocked
   cover, now blocked in 250s.
-- The R2 test costs about 1.3 ms per cell, and R1c about 9 ms per cell plus the LP. The LP sets the memory, at about
-  2.2 kB per row, so one job under 2.5 GB holds about 40,000 cells and WP-D's cover should be adaptive.
-- Once WP-D's enclosures exist, WP-E is well under a core-hour per case.
+- The R2 test costs about 1.3 ms per cell, and R1c about 9 ms per cell plus the LP. The LP sets the memory, growing by
+  about 2.7 kB per row, so one job under 2.5 GB holds about 1.06 million rows, or 39,000 cells, and WP-D's cover should
+  be adaptive.
+- Once WP-D's enclosures exist, WP-E is well under a core-hour per case, the LP at that size excepted (its CPU grows
+  faster than linearly in the rows and was not timed near 40,000 cells).
 
 ## 1. The condition, transcribed (chapter 87, md5 134adfed; read)
 
@@ -111,10 +119,23 @@ with nonnegative off-diagonal entries and nonnegative diagonal ℰ_o, ℰ_i: con
     nᵀ ((a_o + κ a_i) ℰ_o + (a_i + κ′ a_o) ℰ_i − 𝔐) n ≥ 0,   a_o = a_o(τ₁(p)), a_i = a_i(τ₂(p))   (eq:tl5-hf-admissible,
     87:3883–3884)
 
-with τ₁ = u + κ′(v − 1/2), τ₂ = v + κ(u + 10), κ = κ′ = 1/100, D^κ = {τ₁ ≤ u*, τ₂ ≤ v*}, v* = 7/2, u* = −2 (D_A) or
+with τ₁ = u + κ′(v − 1/2), τ₂ = v + κ(u + 10), κ, κ′ ∈ (0, 1/4] free in the text with κ′(v* − ½) < u* + 10 and
+κ(u* + 10) < v* − ½ (def:tl5-wg-domains, 87:2109–2114; the evaluator, and every figure here, use κ = κ′ = 1/100),
+D^κ = {τ₁ ≤ u*, τ₂ ≤ v*}, v* = 7/2, u* = −2 (D_A) or
 −11/10 (D*). The remark after it (87:3888–3892): as the off-diagonal entries of the matrix are nonpositive, the
 condition is equivalent to positive semidefiniteness, and it is monotone in the tilt, so **nondecreasing** rates that
 satisfy it with κ = κ′ = 0 at every point of D̄ satisfy it as stated (τ₁ ≥ u, τ₂ ≥ v).
+
+**The evaluator's reading in the text** (rem:tl5-hf-weight, 87:3970–3975). φ need not be Φ_o(τ₁) + Φ_i(τ₂): any C¹
+φ(τ₁, τ₂) ≥ 0 with ∂φ ≥ 0 satisfying eq:tl5-hf-admissible with (a_o, a_i) := ∂_τφ gives eq:tl5-hf-linear. For the
+evaluator's φ = Φ_o(u) + Φ_i(v), ∂_τ₁φ = (a_o(u) − κ a_i(v))/(1 − κκ′) and ∂_τ₂φ = (a_i(v) − κ′ a_o(u))/(1 − κκ′), and
+the tilted combinations are exactly a_o(u) and a_i(v): the condition becomes the untilted (u, v) reading (M0 of §5.2).
+∂φ ≥ 0 holds at every node of D^κ in all four cases (computed by R-WPE). So for prop:tl5-hf-linear the text admits the
+evaluator's reading. The remark is not stated for hypothesis (b) of thm:tl5-hfpsi4, thm:tl5-hfpsi and
+thm:tl5-hfaleph4, which use the hat rates (1 − ϑ₁) a_o, (1 − ϑ₂) a_i with ϑ₁ ≠ ϑ₂ (lem:tl5-hfv-close); there
+(1 − ϑ_k)∂_τkφ does not tilt back to (1 − ϑ₁) a_o(u). The τ-reading below is therefore the text's for hypothesis (b).
+What would settle the question is a sentence of the author's extending rem:tl5-hf-weight to hypothesis (b), with the
+hat rates for two different ϑ and what replaces Φ_o(u*) + Φ_i(v*) in the constants.
 
 **The matrices** (def:tl5-hf-blocks, 87:3837–3846; def:tl5-hf-coupling, 87:4253–4272). 𝔅 = 2Ω̂²(𝔟_ϰλ), indices
 (+, −, ∥, 0), 𝔟_ϰϰ the largest eigenvalue of ℬ_ϰϰ (either sign), 𝔟_ϰλ ≥ 0 the norm of ℬ_ϰλ;
@@ -202,8 +223,9 @@ S/comb27, S/rig*, S/rslabg or the repository was written.
 ### 3.1 The evaluator copy and its dump (`ev/levelM_wpe.py`)
 
 `ev/levelM_wpe.py` is COMB27's `levelM_dz.py` (md5 38c26247, copied as `ev/levelM_ref.py`) with two environment-gated
-patches and no other change; with neither variable set it is the reference program (checked: B0 at (1, D_A) reproduces
-SCOPE-R's C0 to every printed digit, §5.1).
+patches, one ungated line that keeps a reference to the per-order inputs for the dump (`COUPL_PER[0] = per` in
+`couplings()`), and a `WPE_EXIT` switch inside the dump branch; with neither variable set it is the reference program
+(checked: B0 at (1, D_A) reproduces SCOPE-R's C0 to every printed digit, §5.1).
 
 - `WPE_DUMP=1`: after the line that prints the rays and LPs, the run writes `wpe_<TAG>_4_<u*>_<mu>.npz` with the
   level-zero bulk 𝔅 (`B4`), the diagonals of E_o and E_i (`Eo4`, `Ei4`), Ω̂² and c, the couplings ℭ_(jj′ϰ) as the
@@ -274,7 +296,10 @@ outward intervals per cell and leaf piece, `rates()` returning the two `phi.PLRa
    `M_m_k` (or `M_m` with lem:tl5-hfxi-couplings (c)'s 2^(−1/2), rounded up), `F_m_k` (or `FD_m`, `FY_m`) and `H_m`.
    This is lem:tl5-hfxi-rates (c). A negative off-diagonal upper end of 𝔅 is refused (the text's 𝔐 has nonnegative
    off-diagonals).
-2. α_ℓ = (1 − ϑ₁)·min a_o over the cell's exact τ₁-range (exact, `PLRate.rate_min`), rounded down; β_ℓ likewise;
+2. α_ℓ = (1 − ϑ₁)·min a_o over the cell's exact τ₁-range (exact, in Fractions: `rate_min_exact` of
+   `S/rwpe/code_fix/ratetest.py`; `PLRate.rate_min`, which the first version called, rounds the range's ends to binary64
+   and returned up to 1.3 × 10⁻¹⁵ relative above the minimum in about a fifth of the cells, R-WPE M1), rounded down;
+   β_ℓ likewise;
    the diagonal D_ℓ = (α_ℓ + κβ_ℓ)Ē_o + (β_ℓ + κ′α_ℓ)Ē_i from the lower ends of `Eo_k`, `Ei_k` (clipped at 0), rounded
    down.
 3. **The certificate.** x > 0 from the float Perron vector of D^(−1/2) 𝔐̄ D^(−1/2) (perturbed to be strictly positive);
@@ -348,6 +373,12 @@ Two small tools sit beside it. `jr.py` is the job runner: nice 19, one BLAS thre
 | the same with a planted bulk entry at (−4, 1.5) | a planted 𝔐 violation is caught locally | PASS: 4 cells fail, the four around the point |
 | N = 1 with ℳ_(0,+) × 3000 at one node | a planted coupling is caught locally | PASS: 4 cells fail |
 | a negative off-diagonal upper bound of 𝔅 | the hypothesis of def:tl5-hf-rates is enforced | refused (assertion) |
+
+The recursion check's printed error varies between runs (1.8–2.2 × 10⁻¹⁵), because `RateTest.names` is a set iterated
+in hash order. Not covered by these checks: ϑ ≠ 0; the reduced `M_m` and the per-component `F_m_k` paths of
+`couplings_up` (the stub delivers the other two); the rate minimum over a τ-range that is not binary64 (added in
+`S/rwpe/code_fix/selftest_fix.py`, with a negative control on which the old `rate_min` fails); the one-ulp column at
+u = −10 that `grid_cells` adds; and R1c, which has no selftest.
 
 On the evaluator's data the planted-violation control is §5's V2 itself: at the 35 (u, v) nodes where the evaluator's
 rates read at τ fall short (M1), the certificate fails at exactly those nodes and the interval Cholesky agrees at all
@@ -484,18 +515,25 @@ shrink, on the stub's interpolated data:
 
 **This is the main finding of the package.** The τ-rates that pass at every node fail between the nodes by 4.9 to 17.6 %
 on the stub's data, in every case, and in the half of D^κ where the program never looks: the failures sit at v-values
-between v-nodes (2.4506 is the midpoint of the v-nodes 2.388 and 2.513), on the stretch where a_i falls steeply and the
-required rate changes faster than a straight line between two nodes can follow, and near u* in D* where a_o rises
-steeply (a_o reaches 159 at (1, D*)). An LP that constrains the rates at the nodes only binds them there, so it leaves
-them exactly as low as the nodes allow and nothing for the points between. A per-cell proof cannot pass such rates
-however fine the cover. The remedy is in the rates, not in the test. Fit the rates to the cells themselves: R1c (§3.5,
-§5.6) takes each cell's upper-bound matrix and the rates' minimum over its τ-range, so R2 passes on those cells by
-construction, and the failure becomes a cost in φ.
+between v-nodes (2.4506 is the midpoint of the v-nodes 2.388 and 2.513), just past a knot of R1's a_i that the τ-LP
+pushed below its neighbours, and near u* in D* where a_o rises steeply (a_o reaches 159 at (1, D*)). The τ-LP puts its
+knots at the v-nodes but constrains the rates at τ₂ = v_j + κ(u_i + 10), so each knot enters the constraints only
+through interpolation weights, and the objective lowers it as far as they allow: R1's a_i is a sawtooth (3 to 10 of its
+35 interior knots are strict local minima, against 1 to 3 for the evaluator's a_i). At (1, D_A) the worst point reads
+a_i at τ₂ = 2.530, next to the knot 2.513 whose value 2.579 lies 78 % below the chord of its neighbours 4.910 and
+4.276 (R-WPE, computed). The same node values read along the data's own cells pass between the nodes in D_A, and the
+evaluator's rates in the evaluator's reading pass between the nodes in every case, on the multilinear model. A per-cell
+proof cannot pass R1 however fine the cover. The remedy is in the rates, not in the test. Fit the rates to the cells
+themselves: R1c (§3.5, §5.6) takes each cell's upper-bound matrix and the rates' minimum over its τ-range, so R2 passes
+on those cells by construction, and the failure becomes a cost in φ.
 
 What these numbers are not: the stub's data between nodes are a multilinear model of the evaluator's node values, not the
 functions the text defines. The real 𝔅, ℭ and E between two nodes may be smoother or rougher than that model; only WP-D's
-enclosures will say. The direction of the finding does not depend on the model (rates fitted at sample points with no
-margin fail between them unless the requirement happens to be linear there); its size does.
+enclosures will say. R-WPE re-derived the sup λ under four models of the data between nodes (multilinear, which
+reproduces the table above, log-multilinear, cubic in v, cubic in both): R1 fails in every case under each (1.036–1.067,
+1.086–1.141, 1.133–1.158, 1.153–1.207). So the direction of the finding does not depend on the model, and its size does.
+It is a property of R1's knots, not of fitting at nodes: a requirement that is convex between two constraint points is
+met by the chord.
 
 ### 5.5 R1: φ from the τ-rates, through the patched evaluator (step 4)
 
@@ -510,7 +548,7 @@ the evaluator's own rates reproduces the evaluator's φ at every node of every p
 | Φ_o(u*), evaluator / R1 | 9.662 / 9.450 | 7.732 / 7.337 | 21.299 / 19.640 | 14.281 / 13.491 |
 | Φ_i(v*), evaluator / R1 | 9.613 / 9.413 | 8.148 / 8.343 | 18.877 / 16.972 | 13.962 / 13.224 |
 | the evaluator's φ at its top node, φ_tc (read) | 19.104 | 15.757 | 40.176 | 28.244 |
-| φ_tc moves by: the τ-reading alone, evaluator's rates | +0.172 | +0.123 | 0 | 0 |
+| φ_tc moves by: the strip [u_N, u*] that the τ-reading's clamp at u* adds, evaluator's rates (0.0228 a_o(u_N)) | +0.172 | +0.123 | 0 | 0 |
 | φ_tc moves by: R1 (τ-reading, R1 rates) | −0.240 | −0.077 | −3.564 | −1.529 |
 | … φ moves at other nodes, min / max | −0.385 / +0.094 | −0.322 / +0.204 | −3.564 / +0.275 | −1.529 / +0.274 |
 | −Δφ_tc/(2 ln 10), decades (estimated) | +0.052 | +0.017 | +0.774 | +0.332 |
@@ -519,7 +557,11 @@ the evaluator's own rates reproduces the evaluator's φ at every node of every p
 | chosen pair (ϑ₁, ϑ₂), unchanged | (0.005613, 0.03) | (0.001871, 0.01) | (0.004297, 0.1) | (0.001289, 0.03) |
 | evaluator run, CPU-s / peak | 105.1 / 1,056 MB | 107.8 / 1,056 MB | 211.2 / 1,846 MB | 216.4 / 1,846 MB |
 
-**What R1 does to f, plainly (FLOAT, computed).** Every difference here is attributed to the evaluator, not to the text.
+**What R1 does to f, plainly (FLOAT, computed).** Every difference here is attributed to the evaluator's reading, which
+rem:tl5-hf-weight admits for prop:tl5-hf-linear but no statement extends to hypothesis (b) (§1). In D_A part of every
+difference is the strip: the evaluator's φ, and so its B0 f and ϱ, stops at the last u node, while the τ-reading
+integrates the rate on to u* (+0.172 and +0.123 at the top node with the evaluator's rates, +0.176 and +0.121 with R1's,
+about −0.037 and −0.027 decades of f, estimated), so the D_A gains below are net of that cost.
 The evaluator reads its rates at (u, v) on the whole rectangle. The text reads them at (τ₁, τ₂) on D^κ, so the rates the
 text asks for are **lower**: the requirement at a node p is met by the rate at τ₁(p) ≥ u, to the right of the node, where
 the required rate is higher anyway. Re-solved that way:
@@ -561,7 +603,7 @@ Two ways to make rates that hold between the nodes, both FLOAT in their inputs:
 | … Φ ends (+ % in sum against R1) | 9.844 / 10.059 (+6.5 %) | 7.876 / 8.630 (+6.1 %) | 21.332 / 18.159 (+7.9 %) | 14.412 / 14.424 (+7.9 %) |
 | … node ratios to R1, a_o / a_i | [1.00, 1.30] / [0.94, 1.42] | [1.00, 1.20] / [0.87, 1.34] | [0.88, 1.41] / [1.00, 1.24] | [0.98, 1.37] / [0.88, 1.59] |
 | excess at depth d, fitted as A + B·2^(−d) through depths 1 and 2: A (the limit) | 0.4 % | 0.6 % | 0.5 % | 1.6 % |
-| … depth 3 / depth 4 (estimated) | 3.5 % / 1.9 % | 3.4 % / 2.0 % | 4.2 % / 2.4 % | 4.8 % / 3.2 % |
+| … depth 3 / depth 4 (estimated) | 3.5 % / 1.9 % | 3.4 % / 2.0 % | 4.2 % / 2.3 % | 4.8 % / 3.2 % |
 | **log₁₀ f, R1c depth 2 through the evaluator** (Δ against B0; against R1t) | −19.80495 (**−0.195**; −0.237) | −18.68249 (**−0.165**; −0.167) | −26.56107 (**+0.122**; −0.625) | −23.83546 (**−0.159**; −0.437) |
 | **log₁₀ ϱ** (Δ against B0) | −19.77995 (**−0.320**) | −18.67060 (**−0.274**) | −26.39243 (**+0.122**) | −23.83255 (**−0.159**) |
 | ϱ − f: B0 → R1c depth 2 | 0.150 → 0.025 | 0.121 → 0.012 | 0.169 → 0.169 | 0.003 → 0.003 |
@@ -573,10 +615,12 @@ Two ways to make rates that hold between the nodes, both FLOAT in their inputs:
 
 *R1c.* Rates that pass the cell test can always be had: the R1c LP is feasible at every depth, and R2 on its cells passes
 on every cell of every case (0 failures in 3,233 to 22,656 cells; max λ 0.9931 to 0.999999). (1, D*) at depth 1
-(max λ 0.999999) shows that the allowance of 10⁻⁶ is what the outward rounding needs, and no more.
+(max λ 0.9999990003) shows that the LP binds at its inflated target 1/(1 + 10⁻⁶): the rounding there takes 3.4 × 10⁻¹⁰
+of the 10⁻⁶ allowance, which is sized by the certificate's over-read (up to 2.8 × 10⁻⁷, §5.4).
 
 What it costs is φ:
-- Φ_o(u*) + Φ_i(v*) rises over R1 by 11.6–15.3 % at depth 1 and by 6.1–7.9 % at depth 2. The excess halves with the cell
+- The Φ ends (Σ wu·a_o + Σ wv·a_i; in D_A short of u* by the strip, which moves no printed digit) rise over R1 by
+  11.6–15.3 % at depth 1 and by 6.1–7.9 % at depth 2. The excess halves with the cell
   side in all four cases (ratios 0.52, 0.53, 0.51, 0.56), as it should when it comes from the variation of the data
   across a cell: a cell takes every entry at its worst corner and each rate at its minimum over the cell's τ-range.
 - A straight line in the cell side through the two depths puts the limit at 0.4–1.6 %. Depths 3 and 4 would cost about
@@ -659,10 +703,11 @@ cells are, and it can be traded against cover size. On the stub it costs:
 - in φ, +11.6–15.3 % over R1 at depth 1 and +6.1–7.9 % at depth 2, halving with the cell side;
 - in f, against the B0 records at depth 2, −0.195, −0.165, +0.122 and −0.159 decades.
 
-The next halving of the cell side, to depth 3, would recover about 0.11, 0.08, 0.29 and 0.18 decades of f (estimated
+The next halving of the cell side, to depth 3, would recover about 0.11, 0.08, 0.29 and 0.17 decades of f (estimated
 from §5.6's fit and the f lost per 1 % of Φ). So **WP-D's cover should be fine where the rates bind:** near the last
-u-node in D_A, near u* in D*, and in v on 2.4 ≤ v ≤ 3. Every pair offered to the evaluator must carry the same
-admissible hat rates (§5.6). The node LP of §3.3 should be kept only as a float pre-flight.
+u-node in D_A, near u* in D*, and in v on 2.4 ≤ v ≤ 3. Every pair the evaluator may select must carry admissible hat
+rates (§5.6); the same hat rates for all pairs, as `r1/mkpairs.py` writes, is the simplest way. The node LP of §3.3
+should be kept only as a float pre-flight.
 
 Three conditions on what is handed over:
 
@@ -724,13 +769,16 @@ No job since has passed 1.9 GB, and every job's peak was checked on a pilot firs
   - 276 CPU-s at 600,944 rows (depth 2, D*).
 
   HiGHS grows faster than linearly in the rows. The LP sets the job's peak: 671 MB at 337,661 rows and 1,341 MB at
-  600,944, about 2.2 kB per row. **Under the 2.5 GB limit a single LP therefore holds about 1.1 million rows, or 40,000
-  cells at 27 rows per cell** (estimated). A uniform depth-3 cover (51,000 and 91,000 cells) does not fit in one job.
-  WP-D's cover should be adaptive: fine only where the rates bind (§6). Failing that, the rows per cell can be cut by
-  fewer candidate points, or the cells merged where their requirement is slack.
+  600,944, 2.1 and 2.3 kB per row in total and 2.7 kB per row between the two. **Under the 2.5 GB limit a single LP
+  therefore holds about 1.06 million rows, or 39,000 cells at 27 rows per cell** (estimated, on that slope). A uniform
+  depth-3 cover (51,000 and 91,000 cells) does not fit in one job. WP-D's cover should be adaptive: fine only where the
+  rates bind (§6). Failing that, the rows per cell can be cut by fewer candidate points, or the cells merged where their
+  requirement is slack.
 - **One evaluator run per case gives the float f and ϱ effect**, at 105–230 CPU-s and up to 1.85 GB.
-- **Total for WP-E once WP-D's enclosures exist: under one core-hour per case (estimated)**, against SCOPE-R's estimate
-  of 2–10 core-hours for both seeds. The cost of WP-E is set by WP-D's cell count, not by its own arithmetic.
+- **Total for WP-E once WP-D's enclosures exist: under one core-hour per case (estimated), the LP at 40,000 cells
+  excepted**, whose CPU was not measured near that size (2.0, 14.6 and 276 CPU-s at the three sizes run), against
+  SCOPE-R's estimate of 2–10 core-hours for both seeds. The cost of WP-E is set by WP-D's cell count, not by its own
+  arithmetic.
 
 ## 8. What is left
 
@@ -797,6 +845,7 @@ the working log.
 | `r1/scalephi.py` | 0c14b7f1 | 677 |
 | `r1/mkpairs.py` | 3f218107 | 997 |
 | `r2/ratetest.py` | 8f9da6d1 | 10716 |
+| (R-WPE) `S/rwpe/code_fix/ratetest.py`, the M1 repair | see R-WPE | |
 | `r2/stub.py` | 6e6a6a18 | 3038 |
 | `r2/selftest.py` | 0fa3a04b | 8146 |
 | `r2/validate.py` | ef6631d7 | 10182 |

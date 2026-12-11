@@ -143,26 +143,56 @@ and leaves the selftest unchanged. Its minor findings: the sign of the 𝔵^ψ d
 run's maximum includes the chosen point; the reading of 𝔨_B also needs 𝔨_B ≥ 𝔤₁, which holds at every node (𝔷 ≥ 2.83)
 but wants one sentence in def:tl5-hfaleph-constants, and forming 𝔮 by 𝔮^Ξ wants a clause at the end of (a) of its lemma,
 both noted for the text; and the cost projection, scaled by new cells rather than refinements, gives about 0.3 to 1.4
-CPU-h at K = 800 against 1.1 to 3.6, with the store at 0.2 to 1.1 GB. WPE (notes/reports/WPE.md; its reader R-WPE
-running): the rate test of def:tl5-hf-rates for (𝔅_N, E_o^N, E_i^N), measured in float on the stub, and the proved
-per-cell test built. Every figure is FLOAT and none is a bound. Read as the text reads the rates (at τ, with the tilt,
-on D^κ), the evaluator's own rates fail at the nodes in three cases of four (λ_max 1.067, 1.110, 0.999, 1.112), because
-a_i is not monotone and the remark on nondecreasing rates does not apply; re-solved as piecewise-linear functions of τ
-they pass at the nodes in all four, with almost no slack (λ_max 0.99878, 0.99540, 0.99635, 0.99909). The finding that
-matters: rates fitted at the nodes fail between them in every case (sup λ 1.049, 1.093, 1.146, 1.176), so rates taken at
-the nodes and tested on cells, as SCOPE-R planned, cannot pass at any refinement. Fitting the rates on the cells of the
-cover instead passes the per-cell test on every cell by construction (0 failures over 3,233 to 22,656 cells, at depths 1
-and 2, in all four cases), at a cost in φ of 12 to 15 % over the node rates at depth 1 and 6 to 8 % at depth 2, roughly
-halving as the cell side halves. Through the evaluator, the depth-2 rates move f by −0.195, −0.165, +0.122 and −0.159
-decades and ϱ by −0.320, −0.274, +0.122 and −0.159 (in D_A the rule raises x one level), and a 1 % rate margin costs
-0.031 to 0.086 decades more; depth 3 would recover about 0.08 to 0.29 decades of f (estimated). So the proved rate test
-turns on how small WP-D's cells are and how tight its enclosures are, and at (1, D_A) its cost adds to the rise in W.
-WP-D must hand over, per cell and leaf piece, 43 upper ends (27 in the reduced form) and 6 lower ends, the m = 0 ones
-tight, on a cover that reaches u* (the evaluator's grid stops 0.023 short in D_A). Costs: 105 to 229 CPU-s an evaluator
-run (at most 1.85 GB), 1.3 ms a cell for the per-cell test, and about 40,000 cells per 2.5 GB job for the fit
-(estimated), so a uniform depth-3 cover needs several jobs or an adaptive one.
+CPU-h at K = 800 against 1.1 to 3.6, with the store at 0.2 to 1.1 GB. WPE (notes/reports/WPE.md, adopted from the fixed
+copy of R-WPE, notes/reviews/R-WPE.md: CONFIRMED WITH THE FIXED COPY): the rate test of def:tl5-hf-rates for (𝔅_N,
+E_o^N, E_i^N), measured in float on the stub, and the proved per-cell test built. Every figure is FLOAT and none is a
+bound. Read as the text reads the rates (at τ, with the tilt, on D^κ), the evaluator's own rates fail at the nodes in
+three cases of four (λ_max 1.067, 1.110, 0.999, 1.112), because a_i is not monotone and the remark on nondecreasing
+rates does not apply; re-solved as piecewise-linear functions of τ they pass at the nodes in all four, with almost no
+slack (λ_max 0.99878, 0.99540, 0.99635, 0.99909). The finding that matters: the rates of that node program fail between
+the nodes in every case (sup λ 1.049, 1.093, 1.146, 1.176), so rates taken from it and tested on cells, as SCOPE-R
+planned, cannot pass at any refinement. The cause, as the reader corrected it, is the program's knots, not fitting at
+nodes as such: it puts its knots at the v-nodes but constrains the rates at τ₂ = v_j + κ(u_i + 10), so it pushes knots
+down that enter only through interpolation weights, and a_i becomes a sawtooth; the evaluator's rates in its own reading
+pass between the nodes on the stub. The direction holds under four models of the data between the nodes, the size does
+not. Fitting the rates on the cells of the cover instead passes the per-cell test on every cell by construction (0
+failures over 3,233 to 22,656 cells, at depths 1 and 2, in all four cases), at a cost in φ of 12 to 15 % over the node
+rates at depth 1 and 6 to 8 % at depth 2, roughly halving as the cell side halves. Through the evaluator, the depth-2
+rates move f by −0.195, −0.165, +0.122 and −0.159 decades and ϱ by −0.320, −0.274, +0.122 and −0.159 (in D_A the rule
+raises x one level), and a 1 % rate margin costs 0.031 to 0.086 decades more; depth 3 would recover about 0.08 to 0.29
+decades of f (estimated). So the proved rate test turns on how small WP-D's cells are and how tight its enclosures are,
+and at (1, D_A) its cost adds to the rise in W. WP-D must hand over, per cell and leaf piece, 43 upper ends (27 in the
+reduced form) and 6 lower ends, the m = 0 ones tight, on a cover that reaches u* (the evaluator's grid stops 0.023 short
+in D_A). Costs: 105 to 229 CPU-s an evaluator run (at most 1.85 GB), 1.3 ms a cell for the per-cell test, and about
+40,000 cells per 2.5 GB job for the fit (estimated), so a uniform depth-3 cover needs several jobs or an adaptive one.
+The reader re-derived the md5s, both node margins, the selftests, the four sup λ with its own code, the cell fits and
+their costs, and the evaluator run at (1, D_A) with the depth-2 rates, all equal. Its one major finding: the per-cell
+test took the rates' minima over binary64 roundings of each cell's exact τ-range, so in about a fifth of the cells they
+exceeded the true minimum by up to 1.3 × 10⁻¹⁵ relative and were not proved lower bounds; the fix (adopted) takes them
+exactly and changes no figure. Among its minor findings: κ = κ′ = 1/100 is the evaluator's choice, the text leaves κ, κ′
+in (0, 1/4]; a remark of the text admits the evaluator's untilted reading for the linear proposition but not for the
+rate hypothesis; and the fit on cells has no selftest yet. Since the failure is the knots', a node program with knots
+where it constrains might cost less than the fit on cells; that was not measured. W-DEC (notes/reports/W-DEC.md; its
+reader R-W-DEC running): the proved W's rise at (1, D_A), +0.6314 decades over the record, splits exactly into five
+steps: the record's maximum node outside D^κ (−0.109) and the text's φ in place of the evaluator's (+0.090), both WPF's
+findings about the record; PORT-B's choices and letter-free parts at the nodes (+0.358); PORT-B's face tables (+0.047);
+and the query's cells (+0.245). All of the node part is first order: PORT-B reuses its zeroth-order forms with ℓ_γ = 0
+where the evaluator has its own forms with L per face (+0.217), a coarse 𝔷′ and 𝔯_♯ table (+0.105), and one s_u for 𝔲₁
+(+0.034); 𝔲₀, t, the zeroth-order forms, 𝔥 and 𝔤₁ move W by at most 10⁻⁴, since 𝔨_rec leads at the W node. Every
+evaluator choice is admissible under the text. New proved choices, each behind a switch whose old setting reproduces WPF
+bit for bit and each selftested with a negative control (order-2 enclosures per cover cell near u*, interpolant factors
+on 𝔲₀ and 𝔲₁, 𝔶₀^h = 10⁻⁶μ⁻², a refined cover), bring the lowest proved W to 11.5914 at WPF's leaf (+0.294 over the
+record, −0.337 against WPF) and 11.5887 at the rule row's leaf (+0.295 over its record), where it settles: refinement
+stops lowering it after four rounds, and what remains above the node floor is the corner's 𝔨_rec, not cell width. With
+it, by WPH's relation and the evaluator's rates (FLOAT), the (1, D_A) pins are (−20.76, −20.91), 0.29 decades below the
+printed ones; element (2,1)'s margin is 0.97 decades at the present pin (0.70 after R-PHI-C's allowance, 0.65 with WPE's
+depth-2 rate cost, 0.38 with both), and 0.49 at the rule row's leaf (0.22 after the allowance, and below zero if WPE's
+rate cost applied there in full; it was not measured jointly). The largest lever left is a first-order family with L per
+face, worth 0.07 to 0.15 decades at the nodes and not yet in the proved code. At (2, D_A) the same choices explain the
+rise (+0.86 over the record) with the same anatomy. A leaf costs about 2,256 CPU-s from nothing and 673 more for a
+second, at most 1.04 GB.
 
-**Running (2026-12-11, 12:05 UTC).** W-DEC and the reader R-WPE. The two runs:
+**Running (2026-12-11, 13:05 UTC).** The reader R-W-DEC. The two runs:
 - The reference rerun s1C_r (layout B, M = 184): 15 of 30 columns done (the fifteenth at 09:34 UTC, with its checkpoint;
   the figure of 16 given here at 10:20 UTC was one too many), 3.7 to 6.5 h per column over the last four, with the load.
 - Production of (1, D_A). Segment 0 is done (480 cells in 33.8 h; element file 1.12 GB): the hand-off check and the
