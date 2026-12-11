@@ -125,21 +125,30 @@ pre-flight's rounding of a pin could round up by 10⁻¹¹ decades (none affecte
 closing's budget is split, so H takes it as an explicit policy. R-WPH's three minor findings: the cause of the 𝔰₁ excess
 is the float 𝔰₁ itself on all 18 rows (the tolerance acts on 15); the claimed agreement "within 4 ulps" was not
 established and is restated after a 60-digit comparison (largest residual 1.07 × 10⁻¹⁴; no row or pin moves); and the
-selftests' list of what they do not cover was incomplete. WPP (notes/reports/WPP.md; its reader R-WPP running): the
-products P1–P4 and the coefficients M4 (𝔞_o, 𝔞_i and the four 𝔟's) in Ball arithmetic behind SLAB-G's provider
-interface; with the evaluator's own inputs all 119 quantities contain the evaluator's value at every node in all four
-cases (worst relative difference 3.7 × 10⁻¹⁴), and every difference left is the evaluator's choice, each on the safe
-side: its 𝔤₁ = 1.02 where the text has 1 + 2𝔰_♭ (the text's lowers C_P⁰ by about 1.9 %), and 𝔵^ψ and 𝔵^ψ_q taken as
-maxima over the run rather than at the chosen point. Three of its forms are readings rather than quotations (𝔨_B as
-max(𝔷, 𝔤₁), 𝔮_(jj′) by its bound 𝔮^Ξ, the P3 items as the coefficient triples of the proof of thm:tl5-hfaleph4), which
-the evaluator shares, so the reader judges them against the text. Decided by the coordinator (the author may overrule
-it): the proved evaluation uses the text's 𝔤₁ = 1 + 2𝔰_♭ in every case. The proved S_F at K = 50 with WPP in the loop
-takes 210 to 400 CPU-s a case, projected to 0.3 to 0.7 CPU-h at K = 200.
+selftests' list of what they do not cover was incomplete. WPP (notes/reports/WPP.md, adopted from the fixed copy of
+R-WPP, notes/reviews/R-WPP.md: CONFIRMED WITH THE FIXED COPY): the products P1–P4 and the coefficients M4 (𝔞_o, 𝔞_i and
+the four 𝔟's) in Ball arithmetic behind SLAB-G's provider interface; with the evaluator's own inputs all 119 quantities
+contain the evaluator's value at every node in all four cases (worst relative difference 3.7 × 10⁻¹⁴), and every
+difference left is the evaluator's choice, each on the safe side: its 𝔤₁ = 1.02 where the text has 1 + 2𝔰_♭ (the text's
+lowers C_P⁰ by about 1.9 %), and 𝔵^ψ and 𝔵^ψ_q taken as maxima over the run rather than at the chosen point. Three of
+its forms are readings rather than quotations (𝔨_B as max(𝔷, 𝔤₁), 𝔮_(jj′) by its bound 𝔮^Ξ, the P3 items as the
+coefficient triples of the proof of thm:tl5-hfaleph4), which the evaluator shares, so the reader judges them against the
+text. Decided by the coordinator (the author may overrule it): the proved evaluation uses the text's 𝔤₁ = 1 + 2𝔰_♭ in
+every case. The proved S_F at K = 50 with WPP in the loop takes 210 to 400 CPU-s a case, projected to 0.3 to 0.7 CPU-h
+at K = 200. The reader reran the selftest, the validation in all four cases and the end-to-end S_F at (2, D_A), every
+figure equal, and found nothing FLOAT labelled PROVED. Its one major finding: the provider's per-request path cached
+builds under the address of a cell set it did not keep, so a new set at a reused address could get the old set's values
+(43 wrong answers in a test of 60 short-lived sets); no reported figure is affected, and the fix, adopted, gives none
+and leaves the selftest unchanged. Its minor findings: the sign of the 𝔵^ψ difference is certain, not likely, since the
+run's maximum includes the chosen point; the reading of 𝔨_B also needs 𝔨_B ≥ 𝔤₁, which holds at every node (𝔷 ≥ 2.83)
+but wants one sentence in def:tl5-hfaleph-constants, and forming 𝔮 by 𝔮^Ξ wants a clause at the end of (a) of its lemma,
+both noted for the text; and the cost projection, scaled by new cells rather than refinements, gives about 0.3 to 1.4
+CPU-h at K = 800 against 1.1 to 3.6, with the store at 0.2 to 1.1 GB.
 
-**Running (2026-12-11, 09:50 UTC).** WPE (SCOPE-R package E, with stub inputs where WP-D will supply them), W-DEC and the
-reader R-WPP. The two runs:
-- The reference rerun s1C_r (layout B, M = 184): 15 of 30 columns done at the checkpoint it resumed from, about 4.7 h
-  per column.
+**Running (2026-12-11, 10:20 UTC).** WPE (SCOPE-R package E, with stub inputs where WP-D will supply them) and W-DEC.
+The two runs:
+- The reference rerun s1C_r (layout B, M = 184): 16 of 30 columns done (the sixteenth at 10:12 UTC, with its
+  checkpoint), about 4.7 h per column.
 - Production of (1, D_A). Segment 0 is done (480 cells in 33.8 h; element file 1.12 GB): the hand-off check and the
   element file's checksum pass, and the hand-off agrees with the quad-double reference to 7 × 10⁻⁴² (its accuracy). The
   cell criterion (every cell's defect before its last correction at most 10⁻⁵⁷) fails at three cells of column 15, at
@@ -159,7 +168,7 @@ reader R-WPP. The two runs:
   check, since the remedy is a decision. Segment 1 slowed from about 9 cells an hour to about 4 once the agents' jobs
   ran, because it had been launched at their scheduling priority; since 13:55 UTC it runs at the reference run's (about
   1.7 cores each, the agents' jobs sharing the rest), as the author's decision that the two share the cores intends, and
-  later segments start the same way. Segment 1 had 124 of its 240 cells at 19:35 UTC.
+  later segments start the same way. Segment 1 had 223 of its 240 cells at 10:12 UTC.
 
 **Done since 13:35.** R-PREFLIGHT (notes/reviews/R-PREFLIGHT.md): confirmed with the fixed copy, adopted as
 notes/reports/PREFLIGHT.md; three major findings, all on (1, D_A). PREFLIGHT's faces on τ-slabs missed the inner face's

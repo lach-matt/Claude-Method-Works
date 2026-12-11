@@ -1,5 +1,8 @@
 # WPP: the products of level four (P1–P4) and the point functions of M4, in Ball arithmetic on provider inputs
 
+> [R-WPP] Fixed copy by reader R-WPP (2026-12-11) of `notes/reports/WPP.md` (md5 c8f71f41). Every changed passage is
+> marked [R-WPP]; the review is `S/reader/reviews/R-WPP.md` and the code fix `S/rwpp/code_fix/wpp.py`.
+
 Builder WPP, 2026-12-06 to 2026-12-11 (interrupted by the weekly pause), for the reader's edition of "Five-Dimensional
 Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes". Scope: SCOPE-R §1.1 rows P1–P4, and the factors of
 M1–M4 that SLAB-G takes from its provider rather than forming. S is the session scratchpad; everything lives in `S/wpp/`
@@ -24,9 +27,12 @@ Times are measurements (computed) on a shared machine.
    - The counts are exact in ℚ(√5, √7) for exact letters, and 𝔠^Mq₁ ∈ ℚ(√5), 𝔠^Mq₂ ∈ ℚ are exact for every 𝔰_♭.
    - P2 is PORT-B's `aleph.py`, imported unchanged.
    - A provider with SLAB-G's interface encloses every output on a cell by monotonicity in every input, and carries its
-     base's label (FLOAT in, FLOAT out).
+     base's label (FLOAT in, FLOAT out). [R-WPP] In WPP's `wpp.py` the per-request path (names not kept) can answer a
+     cell set with the values of a dropped one that had its address; `S/rwpp/code_fix/wpp.py` fixes it (§2.3). No figure
+     here is affected.
    - Of M1–M4 nothing else is missing: SLAB-G forms the 𝔛's and 𝔜's itself; what its stub took whole were 𝔞_o, 𝔞_i
-     and the 𝔟 coefficients, which are built here.
+     and the 𝔟 coefficients, which are built here. The C_∞'s SCOPE-R lists under M4 enter at N = 4 as the C_P's inside
+     𝔞 and 𝔟, built here, and as C_∞^(N−4) in 𝔰_* (rows F9 and A1) [R-WPP].
    - Three points are readings, not quotations (§1.2): 𝔨_B in 𝔎′ and 𝔎^ℵ is max(𝔷, 𝔤₁); 𝔮_(jj′) is formed as its
      bound 𝔮^Ξ_(jj′); the P3 "products" are the coefficient triples of the bounds in the proof of thm:tl5-hfaleph4.
 2. **Selftests (§3).** Seven tests and PORT-B's own pass, each with negative controls that are caught: a second exact
@@ -37,12 +43,14 @@ Times are measurements (computed) on a shared machine.
      node (13,320 or 26,640 a case), the worst signed relative difference being 3.7 × 10⁻¹⁴.
    - The dump copy of the evaluator writes records byte-identical to COMB27's.
    - Three differences remain, each from one of the evaluator's choices; in (a) and (b) the evaluator is above the
-     text, and (c) is bounded:
+     text, and in (c) it is above the value at the choice by a bounded amount [R-WPP]:
      - (a) G1X = 1.02 in place of 𝔤₁ = 1 + 2𝔰_♭ in C_P⁰ and C_(P,0)⁰: +1.80 to +1.98 % there, and +0.0047 to +0.0066
        decades on the suprema of 𝔎^ℵ, 𝔞_o and 𝔞_i;
-     - (b) 𝔵^ψ as the maximum over the run's (𝔰_♭, θ): 𝔨_A +0.06 to +0.21 %, no product supremum moves;
-     - (c) 𝔵^ψ_q, whose ratio the record keeps only as its maximum over the run: not measurable per choice, and at
-       most 0.0050 to 0.0097 decades on every product it multiplies.
+     - (b) 𝔵^ψ as the maximum over the run's (𝔰_♭, θ), a value the text admits [R-WPP]:
+       𝔨_A +0.06 to +0.21 %, no product supremum moves;
+     - (c) 𝔵^ψ_q, whose ratio the record keeps only as its maximum over the run's grid of (𝔰_♭, θ), of which the
+       choice is a point: the evaluator is above the value at the choice, by an amount not measurable per choice and
+       at most 0.0050 to 0.0097 decades on every product it multiplies [R-WPP].
    - No difference is attributed to the text.
 4. **Costs (§5).** The assembly at the evaluator's nodes takes 1.3 to 3.5 CPU s a case (110 to 130 µs a node).
    - In the proved path the products cost about 0.11 CPU s per build of the per-cell store (0.08 s of it fixed, about 4
@@ -50,6 +58,8 @@ Times are measurements (computed) on a shared machine.
    - SLAB-G's S_F at K = 50 with WPP in the loop took 210 to 400 CPU s a case, against 1 to 2 s with the stub, at most
      484 MB; 𝔯_w at (2, D_A) took 263 s more. The two readings agree within 0.015 decades.
    - Projected (estimated): 0.3 to 0.7 CPU hours a case for S_F at K = 200 and 1.1 to 3.6 at K = 800.
+     [R-WPP] Scaled by the cells SLAB-G's S_F makes rather than by its refinements, 0.3 to 1.4 CPU hours at K = 800
+     (estimated); the store would then hold 0.2 to 0.8 GB, 0.3 to 1.1 GB with its doubling (estimated, §5.3).
    - The evaluator runs that fed the validation took 186 to 221 CPU s each, at most 1,846 MB.
 5. **Left (§6).** The proved inputs (WP-D's letters and couplings, WPF's k₁'s and first-order constants, PORT-B's
    C_P⁰ and 𝔷, WP-H's absorptions), the rate factors 𝔣₀, 𝔣₁, 𝔣₂^o, 𝔣₂^i (not built), a decision to use the text's
@@ -136,14 +146,24 @@ Three points of reading:
 
 - **𝔨_B in 𝔎′ and 𝔎^ℵ.** The replacement list of def:tl5-hfv-constants (6433) names 𝔎, 𝔎_ϱ and 𝔎₀. 𝔎′ and 𝔎^ℵ are
   first defined at index ℵ, "every number in its form with index ℵ" (11974). I read 𝔨_B there as max(𝔷, 𝔤₁), the
-  form 𝔨_B has at every index after v. lem:tl5-hfaleph-kinds needs only 1 ≤ 𝔨_B and 𝔷 ≤ 𝔨_B (11861), which this form
-  meets, and the evaluator uses it too (`kB` at 2108 in `KKp_` and `KDn_`). This is a reading, not a quotation.
-  max(𝔷, 2) would be larger.
+  form def:tl5-hfv-constants puts in 𝔎, 𝔎_ϱ and 𝔎₀ (6433); 𝔨_B itself stays max(𝔷, 2) (5770) [R-WPP].
+  lem:tl5-hfaleph-kinds takes 𝔨_B as the factor f₂ for H (11861), so it needs 𝔨_B ≥ 𝔤₁, the bound |H| ≤ 𝔤₁|h| (6455,
+  7853), besides 1 ≤ 𝔨_B and 𝔷 ≤ 𝔨_B; this form meets all three [R-WPP], and the evaluator uses it too (`kB` at 2108
+  in `KKp_` and `KDn_`). This is a reading, not a quotation. max(𝔷, 2) would be larger. [R-WPP] In the four cases the
+  dumped 𝔷 is at least 2.83 at every node, so max(𝔷, 𝔤₁) = max(𝔷, 2) = 𝔷 there and the reading decides no value. One
+  sentence in def:tl5-hfaleph-constants after 11967 would make it a quotation: "In 𝔎′ and 𝔎^ℵ, 𝔨_B is max(𝔷, 𝔤₁), as
+  in def:tl5-hfv-constants."
 - **The q's.** The text's 𝔮_(jj′) is an operator norm (4263). What is formed is 𝔮^Ξ_(jj′) of eq:tl5-hfxi-recursion,
   an upper bound of it by (a) (10087), from the couplings ℋ_m. WP-D supplies those. The evaluator does the same, with
-  its `Q11` as ℋ_m.
+  its `Q11` as ℋ_m. [R-WPP] Every constant formed with the 𝔮's (𝔎^D, 𝔎^D_ϱ, 𝔎^D₀, 𝔎^ℵ, the 𝔤's) is nondecreasing in
+  them, with nonnegative coefficients, so forming it with 𝔮^Ξ gives an upper bound of the text's. (a) says so only for
+  s_N[𝔤] (10088); a clause at its end would make the substitution a quotation: "and so is every constant formed with
+  the 𝔮_(jj′), each being nondecreasing in them."
 - **The triples of P3.** 𝔰_P⁰, 𝔰_P′, 𝔓′ and 𝔓 are quantities of the solution, not constants. What is built are the
   coefficients of their bounds in the proof of thm:tl5-hfaleph4 (12010–12015). The middle coefficient of 𝔰_P⁰ is 0.
+  [R-WPP] The proof bounds 𝔰_P⁰ twice, by (C_P⁰, 0, C_(P,0)⁰) (12010) and by (C_P⁰, 0, 𝔎₀) (12013), the second being
+  the one its sum uses; the first is built. Both are valid, and only the coefficient of e^(φ/2)Y_s, C_P⁰ in both,
+  enters 𝔎^ℵ.
 
 ### 1.3 What is not built here, and why
 
@@ -160,6 +180,9 @@ Three points of reading:
 - **The factors of M1 and M2** (𝔛^Λ_(1,t), 𝔛^Ω_(2,t) and the 𝔜's) are formed by SLAB-G's `integrals.py` from point
   functions it takes from its provider. None of them is taken whole, so none is missing. What SLAB-G took whole from its
   stub were 𝔞_o and 𝔞_i (and the coefficients of 𝔟_o and 𝔟_i), and those are built here (row M4).
+- **The C_∞'s of M4** [R-WPP]. SCOPE-R's row M4 lists C_∞, C_(∞,ϱ) and C_(∞,0) beside 𝔞_o and 𝔞_i. At N = 4 they
+  enter as C_P^v, C_(P,ϱ)^v and C_(P,0)^v inside 𝔞 and 𝔟 (C_P := C_∞^(m_P), 5449; 6433), which are built here, and as
+  C_∞^(N−4) in 𝔰_* (5852), which is rows F9 and A1.
 
 ## 2. Machinery and interfaces
 
@@ -231,6 +254,12 @@ Three points of reading:
   through to the base unchanged.
 - **`cell`.** Forms P1 and the products at the lower ends and at the upper ends of the base's cell enclosures, and
   returns the interval (lower end of the first, upper end of the second). By §2.1 this encloses the output on the cell.
+  [R-WPP] Not on the per-request path of WPP's `wpp.py` (lines 283–296, 393–404): it caches each build under id(C) and
+  a hash of the ids and keeps neither, so a later cell set given the address of a dropped one is answered with the
+  dropped one's values (in R-WPP's test 43 of 60 short-lived cell sets, 1,055 cells with an upper end below the true
+  one). `S/rwpp/code_fix/wpp.py` keys on the ids themselves and keeps C in the entry; with it the test finds no wrong
+  answer and the selftest is unchanged. The store path keeps C and is unaffected, and no figure of this report used the
+  per-request path on more than one cell set.
 - **`corners`.** The outputs at the base's corner values, as midpoints. They are used for refinement only, never as a
   bound, as in SLAB-G.
 - **`scalar`.**
@@ -276,10 +305,10 @@ the test must catch, and does. Output: `out/selftest.json` (md5 in §7).
 
 | test | what is checked | how | negative control (must fail, and does) |
 |---|---|---|---|
-| T1, T2 exact counts | 𝔠^♮_n, 𝔠^♮_n(ν), 𝔠^D_n, 𝔠^(D,7)_n, the five kinds and 𝔠^ϱ_n, n = 0…4, as Balls | a second, independent transcription of the text's counts (def:tl5-hfs-bounds 5622–5641, eq:tl5-hfs-cn 5634–5637, 7360–7363, eq:tl5-hfaleph-counts 11803–11810, eq:tl5-hfe-rho 7557–7558) in exact arithmetic over ℚ(√5, √7) (Fraction coordinates on 1, √5, √7, √35), on 12 sets of rational letters (one the letter-free floor) and three μ; each Ball must contain the exact value. The add-up identity (b) (11823–11824) and the closed values of 𝔠^(β) (11802–11803) are checked exactly, as are 0 ≤ 𝔠^(D,7)_n ≤ 7^(n/2)𝔠^D_n and 𝔠^D_n ≤ 𝔠^(2♮)_n; 𝔮^Ξ and 𝔤_(𝒥,s) are checked against their exact values at the same points. 852 checks | χ ignored (χ(0,0,2,2) = 1): 𝔠^(D,7)_4 changes, while n = 3 is unchanged (χ acts at n = 4 only); β₂'s inner range 8 in place of its own; 𝔠^(β) counted with k₄ ≤ 1: the add-up fails |
-| T3 𝔮^Ξ | 𝔮^Ξ_(jj′) of eq:tl5-hfxi-recursion (10082) | 4,000 random coupling sets: the Ball recursion encloses the evaluator's float recursion (levelM_dz 147–162, transcribed); 𝔮_10, 𝔮_21, 𝔮_20, 𝔮_32, 𝔮_31 by hand | C(j, m) for C(j, m+1): 36,000 entries fall outside their Balls |
-| T4 𝔠^Mq | 𝔠^Mq₁, 𝔠^Mq₂ (6214) | exact in ℚ(√5) and ℚ at the five 𝔰_♭ of the evaluator's grid; the evaluator's floats (2131) differ by at most 1.7 × 10⁻¹⁴ (𝔠^Mq₁) and 3.0 × 10⁻¹⁶ (𝔠^Mq₂) | 𝔤₀ in place of 𝔤₀ + √5 in 𝔠^Mq₁: the value falls outside the Ball |
-| T5 products | 𝔨_A, 𝔨_B, the factor, the C_P's, 𝔎's, 𝔎^D's, 𝔎^ℵ, 𝔞_o, 𝔞_i, 𝔟's | two cases of 3,000 random inputs at the evaluator's magnitudes: the Ball assembly encloses the evaluator's float assembly (1737, 1832–1835, 2084, 2099, 2192–2203, 2210, transcribed), largest deviation 9.3 × 10⁻¹⁵ relative; the text's identities hold on Balls: C_P′ ≤ C_P^v, 𝔎′ ≤ 𝔎, 𝔎^ℵ ≤ 𝔎^D, 𝔨_B ≥ 1, the triples of thm:tl5-hfaleph4 nested; the Θ form of 𝔨_A at 𝔵^ψ = 0 lies below the first form 2k₁^μ + 2 (5770) | 𝔵^ψ_q < 0 is refused by the assertion, and with the factor 1/1.9 it would give C_P′ > C_P^v at 2,341 of 3,000 points; 𝔨_A = 𝔨_B = 10⁻³ (< 1) gives 𝔎^ℵ > 𝔎^D at 1,267 of 3,000 |
+| T1, T2 exact counts | 𝔠^♮_n, 𝔠^♮_n(ν), 𝔠^D_n, 𝔠^(D,7)_n, the five kinds and 𝔠^ϱ_n, n = 0…4, as Balls | a second, independent transcription of the text's counts (def:tl5-hfs-bounds 5622–5641, eq:tl5-hfs-cn 5634–5637, 7360–7363, eq:tl5-hfaleph-counts 11803–11810, eq:tl5-hfe-rho 7557–7558) in exact arithmetic over ℚ(√5, √7) (Fraction coordinates on 1, √5, √7, √35), on 12 sets of rational letters (one the letter-free floor) and three μ; each Ball must contain the exact value. The add-up identity (b) (11823–11824) and the closed values of 𝔠^(β) (11802–11803) are checked exactly, as are 0 ≤ 𝔠^(D,7)_n ≤ 7^(n/2)𝔠^D_n and 𝔠^D_n ≤ 𝔠^(2♮)_n; 𝔮^Ξ and 𝔤_(𝒥,s) are checked against their exact values at the same points. 852 checks | χ ignored (χ(0,0,2,2) = 1): 𝔠^(D,7)_4 changes, while n = 3 is unchanged (χ acts at n = 4 only); the constant 7 inside β₂^♮ (5629) read as 8 [R-WPP]; 𝔠^(β) counted with k₄ ≤ 1: the add-up fails |
+| T3 𝔮^Ξ | 𝔮^Ξ_(jj′) of eq:tl5-hfxi-recursion (10082) | 4,000 random coupling sets: the Ball recursion encloses the evaluator's float recursion (levelM_dz 147–162, transcribed; the test asserts containment or a relative deviation within 10⁻¹⁴, and counted strictly no entry of the 60,000 is outside [R-WPP]); 𝔮_10, 𝔮_21, 𝔮_20, 𝔮_32, 𝔮_31 by hand | C(j, m) for C(j, m+1): 36,000 entries fall outside their Balls |
+| T4 𝔠^Mq | 𝔠^Mq₁, 𝔠^Mq₂ (6214) | exact in ℚ(√5) and ℚ at the five 𝔰_♭ of the evaluator's grid; the evaluator's floats (2131) differ by at most 1.7 × 10⁻¹⁴ (𝔠^Mq₁) and 3.0 × 10⁻¹⁶ (𝔠^Mq₂), absolutely, within half an ulp [R-WPP] | 𝔤₀ in place of 𝔤₀ + √5 in 𝔠^Mq₁: the value falls outside the Ball |
+| T5 products | 𝔨_A, 𝔨_B, the factor, the C_P's, 𝔎's, 𝔎^D's, 𝔎^ℵ, 𝔞_o, 𝔞_i, 𝔟's | two cases of 3,000 random inputs at the evaluator's magnitudes: the Ball assembly encloses the evaluator's float assembly (1737, 1832–1835, 2084, 2099, 2192–2203, 2210, transcribed), largest deviation 9.3 × 10⁻¹⁵ relative (asserted as containment or within 10⁻¹² relative; counted strictly, every value is inside [R-WPP]); the text's identities hold on Balls: C_P′ ≤ C_P^v, 𝔎′ ≤ 𝔎, 𝔎^ℵ ≤ 𝔎^D, 𝔨_B ≥ 1, the triples of thm:tl5-hfaleph4 nested; the Θ form of 𝔨_A at 𝔵^ψ = 0 lies below the first form 2k₁^μ + 2 (5770) | 𝔵^ψ_q < 0 is refused by the assertion, and with the factor 1/1.9 it would give C_P′ > C_P^v at 2,341 of 3,000 points; 𝔨_A = 𝔨_B = 10⁻³ (< 1) gives 𝔎^ℵ > 𝔎^D at 1,267 of 3,000 (formed by hand through `P1.Kaleph` and `KDf`, as `products` cannot give 𝔨_B < 1 [R-WPP]) |
 | T6 provider | `WPPProvider.cell` encloses the products on cells | a base of monotone closed forms (exact enclosures, label PROVED) on 200 cells; 1,200 sampled points inside the cells; every sampled value of 𝔨_A, C_P^v, 𝔎, 𝔎^ℵ, 𝔎^D₀, 𝔞_o, 𝔟_o's η₀ coefficient, 𝔤_(𝒥,s) and 𝔤_ϱ^l lies inside its cell's enclosure; the label passes through (PROVED in, PROVED out); 𝔠^Mq₁ as a PROVED scalar | the reading at the cell's centre in place of the enclosure: 𝔎^ℵ exceeded at 627 of 1,200 samples |
 | T7 store | the per-cell-id store against the per-request path | SLAB-G's own `Cells` (`lib/slabg.py`), 30 base cells, then 24 children added by `Cells.children`, 16 requests (7 builds for 54 cells; 281 of 288 calls served from the store); every requested `cell` and `corners` of the six kept names equal to the per-request path, largest deviation 0 (bit-identical); the store's builds are lean; 𝔤_(𝒥,s) and 𝔤_ϱ^l asked of the lean provider come from the full path and equal it exactly; a lean P1 has no 𝔤's | values looked up by position in the request instead of by cell id: all 6 kept names differ |
 | PORT-B | `aleph.selftest` (PORT-B's own, imported unchanged) | the add-up identity on Balls, the evaluator's counts, 𝔎^D and 𝔎^ℵ contained at 1,000 inputs in five settings | PORT-B's own: 𝔠^(o) keeping 𝔠^(β), β₁β₁ for (β₁ − 1)(β₁ − 1), 𝔨_A = 𝔨_B = 10⁻³ |
@@ -290,6 +319,12 @@ T6 2.0 s, T7 7.7 s, PORT-B 3.6 s.
 What the selftests do not check: they test the transcription against a second transcription (T1, T2) and the evaluator
 (T3–T5), and the enclosure against sampling (T6). A misreading shared by the text's two transcriptions here and by the
 evaluator would pass. The three reading points of §1.2 are of that kind and are stated as readings.
+
+[R-WPP] Further: 𝔤^l_(ϱ,t), 𝔤_(ϱ,q), 𝔤^l_(ϱ,q) and 𝔤_ϱ^l have no second transcription (T1–T2 check 𝔮^Ξ and 𝔤_(𝒥,s)
+exactly, T6 samples 𝔤_ϱ^l, and §4 compares all four with the evaluator); the scalar path of `cA` and `cB` is not
+exercised; the per-request cache is asked of one cell set only (§2.3); and T5's controls are formed by hand beside
+`products`. No fill in T7 spans more than one chunk: R-WPP's `rw_chunk.py` fills 1,200 cells in chunks of 500, regrows
+the arrays and adds 158 children, and every value equals the per-request path exactly.
 
 ## 4. Validation against the evaluator, case by case
 
@@ -480,6 +515,8 @@ attributed.
   (k₁^μ + 2𝔵^ψ)/(1 − 𝔵^ψ) (6578–6579 with index Θ, 9827–9829).
 - The evaluator: x·R22, where R22 is the largest of the record's ratios over the run's grid of (𝔰_♭, θ) at the case's
   μ. The choice is one point of that grid, so x·R22 is at least x times the ratio at the choice.
+- [R-WPP] The text admits it: lem:tl5-hfxi-thresholds (a) (9969–9973) lets 𝔵^ψ be any number in [0, 1) at or above the
+  right side of eq:tl5-hfxi-x. What mode R puts in its place is the smallest such value at the choice.
 - At the choice the ratio gives 𝔵^ψ = 3.38 × 10⁻⁴, 4.29 × 10⁻⁴, 3.25 × 10⁻⁴ and 4.55 × 10⁻⁴, against x·R22 =
   6.60 × 10⁻⁴, 1.54 × 10⁻³, 7.28 × 10⁻⁴ and 1.05 × 10⁻³.
 - Mode R: 𝔨_A moves by +0.056 to +0.060 %, +0.19 to +0.21 %, +0.058 to +0.076 % and +0.086 to +0.113 %; its supremum by
@@ -489,13 +526,17 @@ attributed.
   (1, D*) and +1.0 × 10⁻³ (2, D*) relative, below their suprema.
 - **Consequence.** The text's 𝔨_A is the smaller; on the products read at the suprema the choice costs nothing.
 
-**(c) 𝔵^ψ_q in the factor (1 − 𝔵^ψ_q)⁻¹. Bounded, not measured.**
+**(c) 𝔵^ψ_q in the factor (1 − 𝔵^ψ_q)⁻¹. The evaluator is above the value at the choice; the size is bounded, not
+measured. [R-WPP]**
 - The evaluator's record keeps the ratio behind 𝔵^ψ_q (R22Q, the P22T3 branch) only as its maximum over the run, not per
   (𝔰_♭, θ). So mode R cannot put the text's value at the choice in its place.
 - Bound: the factor lies between 1 and 1/(1 − x·R22Q), so replacing x·R22Q by any value in [0, x·R22Q] moves it, and
   every product it multiplies, by at most log₁₀(1/(1 − x·R22Q)): 0.00505, 0.00842, 0.00971 and 0.00872 decades, with
   the evaluator above.
-- Attributed to the evaluator if the value at the choice is smaller, which (b) makes likely but does not prove.
+- [R-WPP] Attributed to the evaluator, and the sign is certain: R22Q is the maximum of the ratio over the run's grid of
+  (𝔰_♭, θ) at the case's μ (levelM_dz 958–967), the grid of (b), and the choice is one of its points, so x·R22Q is at
+  least x times the ratio at the choice. The bound above is a bound of the size. The text admits x·R22Q as well
+  (lem:tl5-hfxi-thresholds (a), 9969–9973).
 
 **(d) What is not a difference.**
 - The second replacement of index ℵ (𝔎^ℵ in place of 𝔎^D wherever it enters, 11969–11972) is made by the evaluator
@@ -591,19 +632,38 @@ scaled by the growth of the stub's refinements.
   - *The reading between nodes (WPP lower).* At the nodes the two agree to rounding (mode E). Inside a grid rectangle
     the stub's values interpolate 𝔞_o, while WPP's form 𝔞_o from interpolated inputs. 𝔞_o is a sum of products of
     nondecreasing inputs, and along a segment where two of them increase together their product lies below its chord,
-    so WPP's reading is the smaller there.
+    so WPP's reading is the smaller there. [R-WPP] Where they move apart the product lies above its chord, so the
+    effect has both signs. Measured at the centre of every grid rectangle and x node (R-WPP's `rw_effects.py`), WPP's
+    𝔞_o is below the stub's at 50 % of the points at (2, D_A) and 61 % at (2, D*), and 𝔞_i at 25 % and 32 %; the mean
+    is lower (−0.20 % for 𝔞_o, −0.06 % and −0.05 % for 𝔞_i) because the lower excursions (to −16 % and −8 %) are
+    larger than the higher ones (+1.7 % to +4.4 %).
   - *The cell bound (WPP higher).* WPP's bound on a cell takes every input at its own maximum over the cell, which lies
     further above the corner values than the maximum of interpolated 𝔞_o does. The branch and bound therefore refines
     more (1.6 to 3.2 times the stub's refinements), and where it stops on its limits (patience, refinements per slab)
-    the remaining slack is larger.
+    the remaining slack is larger. [R-WPP] Measured on the base cells, WPP's upper end exceeds the stub's corner
+    maximum at every rectangle and x node (but 18 of 25,380 for 𝔞_o at (2, D*), where the two are equal), by a median
+    of 4.5 % to 5.1 % for 𝔞_o and 8.2 % to 10.3 % for 𝔞_i, and by up to 47 %.
 
-  Which one wins depends on the leaf. Both are properties of the stub base and of the refinement limits, attributed to
-  neither the text nor the evaluator, and both go away with proved per-cell inputs and a converged refinement. This is
-  an explanation; it is checked only by the signs and the refinement counts in the table.
+  Which one wins depends on the leaf. [R-WPP] The first is a property of the stub base and goes away with proved
+  per-cell inputs. The second is a property of the provider's own enclosure, which takes every input at its own maximum
+  over the cell; it stays with proved inputs and shrinks only with the cells. Neither is attributed to the text or the
+  evaluator, and neither can put a proved S_F below the text's: with base cells that enclose the true inputs, the
+  provider's upper end is above the true 𝔞_o on every cell (§2.1). This is an explanation; it is checked by the signs,
+  the refinement counts in the table and R-WPP's measurement above at two cases.
 - **The projection** (estimated, not run) puts the S_F step with WPP at 0.3 to 0.7 CPU hours a case at K = 200 and
   1.1 to 3.6 at K = 800, against SLAB-G's 9 to 30 s and 40 to 91 s wall-clock with the stub. It uses SLAB-G's
   refinement counts, measured before R-SLAB-G's fix of the rows of S_F, and assumes that WPP's builds per stub
-  refinement at K = 50 hold at larger K. Both are assumptions. Batching refinements (§6, item 5) could remove much of
+  refinement at K = 50 hold at larger K. Both are assumptions. [R-WPP] The second is doubtful. A build is paid only when
+  new cells are asked for (6,614 of 8,442 calls at (2, D_A) were served from the store), and SLAB-G's S_F with its stub
+  makes 2.4 to 3.5 cells a refinement at K = 50 (the reference runs above) but 0.83 to 1.33 at K = 800 (SLAB-G §5.1,
+  the K = 800 step running S_F alone).
+  Scaled by cells instead (WPP's builds per stub cell at K = 50 times SLAB-G's cells at K = 800), the K = 800 step takes
+  about 2,700, 1,130, 2,380 and 4,970 CPU s, 0.3 to 1.4 hours (estimated); SLAB-G's table does not separate the S_F
+  cells at K = 200. Memory: the store keeps six names × (15 + 15 + 60) doubles, 4.3 kB a cell, in arrays grown by
+  doubling and kept while the provider lives. At K = 50's ratio of WPP's cells to the stub's, the K = 800 store holds
+  about 43,000 to 187,000 cells, 0.2 to 0.8 GB, 0.3 to 1.1 GB with the doubling (estimated), beside the 290 to 484 MB
+  the K = 50 jobs peaked at: under 2.5 GB, with (2, D*) the case to watch.
+  Batching refinements (§6, item 5) could remove much of
   the fixed cost, about 0.08 of the 0.11 s per build (estimated).
 - **𝔯_w at (2, D_A)** costs 263 CPU s for 2,359 builds, about the same per build as S_F.
 
@@ -624,7 +684,8 @@ scaled by the growth of the stub's refinements.
 3. **A decision for the closing: 𝔤₁ in C_P⁰.** The text's 𝔤₁ gives the smaller C_P⁰ (§4.4 (a)). A proved run should use
    it; the evaluator's 1.02 stays an upper bound and is not an error.
 4. **The per-choice ratio behind 𝔵^ψ_q** is not in the evaluator's record (§4.4 (c)). Recording it would turn the bound
-   of (c) into a measurement.
+   of (c) into a measurement. [R-WPP] The sign is already known (the evaluator is above, §4.4 (c)); the record would
+   give the size.
 5. **The cost of the proved S_F is the fixed cost of a build, paid about once per refinement** (§5.3). SLAB-G's branch
    and bound asks for the children of one cell at a time, so the store's fills are small (about 4 cells). Batching
    refinements across slabs, or a cheaper count path for small batches, would cut it. Neither is built.
