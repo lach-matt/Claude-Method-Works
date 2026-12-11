@@ -1,5 +1,8 @@
 # WPE-K: rates for package E that hold between the nodes at less φ than R1c
 
+*Fixed copy by R-WPE-K, 2026-12-11: the fixes of `S/reader/reviews/R-WPE-K.md` applied to `notes/reports/WPE-K.md`
+(md5 6c584e14); nothing else is changed.*
+
 Builder WPE-K, 2026-12-11, for the reader's edition of "Five-Dimensional Vaidya Black Holes as High-Frequency Limits of
 Vacuum Spacetimes". The task is the brief `S/brief_wpek.txt`: build rates that are admissible between the nodes at less φ
 than WPE's R1c, measure them in float on the stub, say what κ and κ′ do, run the best candidate per case through WPE's
@@ -29,8 +32,8 @@ not change.
   condition. Every number they are applied to is FLOAT.
 
 Nothing in this report proves admissibility for the text's 𝔅_N. That needs WP-D's enclosures, which do not exist yet.
-What is proved is (a) that the tests used here imply what they are said to imply and (b) the floors of §4.4. The floors
-are themselves values of float LPs.
+What is proved is (a) that the tests used here imply what they are said to imply and (b) the implications behind the
+floors of §4.4 (Props. 5 and 6). The floor values themselves are optima of float LPs (FLOAT), not proved bounds.
 
 ## Summary
 
@@ -38,7 +41,8 @@ are themselves values of float LPs.
 - **At (1, D_A) the rate cost goes away.** The new rates V0 are admissible between the nodes on the stub, certified cell
   by cell by R-WPE's fixed test.
   - Through WPE's evaluator they move f and ϱ by **+0.057** decades against B0. R1c depth 2 moved them by −0.195 and
-    −0.320.
+    −0.320. At D_A the deltas against B0 include the strip [u_N, u*], which V0's φ covers and B0's does not: about
+    0.035 decades at (1, D_A) and 0.025 at (2, D_A) (estimated; R-WPE m3, §7).
   - With a 1 % rate margin (V0x) the move is still **+0.021**.
   - The margin of element (2,1) that the brief quotes (0.22 decades after R-PHI-C's allowance) therefore no longer loses
     WPE's depth-2 cost. It was not measured jointly with W-DEC's W here. All FLOAT.
@@ -55,8 +59,12 @@ are themselves values of float LPs.
   Its rates are then certified by R2 on an adaptive cover: split every failing cell. Every cell passes in every case, and
   interval Cholesky agrees on every cell. By Lemma 2, that puts λ ≤ 1 at every point of D^κ on the stub.
 - **Where R1c's cost came from** (§2, measured at (1, D_A)).
-  - The inner polygons cost 3.0 % of Φ at every resolution: uniform depth 1, depth 2 and pointwise.
-  - The uniform cover costs the rest: +9.3 % at depth 1 and +3.4 % at depth 2.
+  - On a fixed cover the inner polygons cost 3.0 % of Φ against the exact cell optimum, at every resolution: uniform
+    depth 1, depth 2 and pointwise.
+  - The exact optimum on the uniform cover is +9.3 % over R1 at depth 1 and +3.4 % at depth 2. R1 is itself an
+    inner-polygon solution at the nodes, so these are the cover's cost net of R1's own polygon loss; if that loss is the
+    3.0 % measured at every other resolution (it was not measured at the nodes), R1c's whole excess over R1, 12.6 % and
+    6.5 %, is the uniform cover's (estimated).
   - Kelley's cutting planes remove the polygon part exactly on a fixed cover. An adaptive cover removes the cover part.
 - **The price is cells.** V0's covers have 26,713, 23,324, 50,239 and 46,437 cells, down to depth 6, 5, 9 and 5. R1c
   depth 2's uniform covers have 12,743 cells at D_A and 22,656 at D*.
@@ -76,14 +84,17 @@ are themselves values of float LPs.
     Only WP-D's enclosures can say which is nearer the truth.
   - V0c is V0 scaled to pass all four models on the lattice. In f it gives −0.032, +0.651 and +0.172 against B0 at
     (2, D_A), (1, D*) and (2, D*), and +0.133, +0.529 and +0.331 against R1c depth 2.
+  - At (2, D*) the scale used, 1.0272, is short: V0's cubic-in-v sup there is 1.0272047, and V0 × 1.0272 has cubic-in-v
+    sup 1.0000046 at one lattice point (R-WPE-K). The scale that passes all four is 1.02721 (cubic-in-v 0.99999, bicubic
+    0.99719). It lowers f and ϱ by about 5 × 10⁻⁵ decades (estimated): +0.1721 against B0, +0.3307 against R1c depth 2.
   - That costs 0.065, 0.096 and 0.147 decades against V0. Each is the 1 %-margin cost times the percentage scale, so f is
     linear in the scale over this range (FLOAT).
 - **The floor.** No rate on V0's knots that passes R2 on any cover has Φ below 18.059 at (1, D_A) (Prop. 6; a float LP).
   V0 is 3.0 % above it. The rates at the floor could not be certified on a cover of 150,000 cells: they are tight at too
   many points for the stub's corner enclosures.
 - **κ, κ′.** The stub's matrices do not depend on κ; only τ, the tilt and D^κ do.
-  - Rates built at κ = 1/100 lose their slack when κ moves either way (R1c depth 2: node λ 1.004 at 1/400, 1.185 at
-    1/25).
+  - Rates built at κ = κ′ = 1/100 lose their slack when κ = κ′ moves either way (R1c depth 2: node λ 1.004 at 1/400,
+    1.185 at 1/25); raising κ′ alone gives them more.
   - Rebuilt at another κ, Φ falls as κ grows: −2.0 % at 1/50, −4.3 % at 1/25, −12.4 % at 1/10, −49 % at 1/4. Almost all
     of it is in Φ_o, and κ rather than κ′ carries it.
   - That is not a free gain: D^κ shrinks (811 → 549 nodes at 1/4), and about twenty of the evaluator's quantities use κ
@@ -94,20 +105,22 @@ are themselves values of float LPs.
   - Ē is within a factor 1 − ε;
   - λ + δρ(|G|) ≤ 1 − ε.
 
-  The tightest cell allows δ = 1.000 % or ε = 0.990 % in all four cases, and half the cells allow over 2 %. A uniform
-  relative widening of every input's upper end by 0.199 % is enough.
+  The tightest cell allows δ = 1.000 % or ε = 0.990 % in all four cases (both are the 1 % margin itself), and half the
+  cells allow over 2 %. With Ē unchanged, a uniform relative widening of every input's upper end by 0.199 % is enough
+  (§8: this uses that 𝔅's negative diagonal entries never share an entry of 𝔐̄ with a coupling term).
 - **Proved, and not.**
   - Lemmas 1–4 and 7–8 and Props. 5–6 are proved in §3. They make the cell test imply admissibility at every point on the
-    stub, keep a pass under refinement, and give the floors.
+    stub, keep a pass under refinement (for nested enclosures, such as the stub's), and give the floors (as
+    implications; the floor values are float LP optima).
   - Every number is FLOAT. The stub is not an enclosure of the text's 𝔅_N, and no rate here is proved admissible until
     WP-D's enclosures exist.
 
-**Per case (FLOAT; the four models are R-WPE's, on a 4 × 4 lattice per grid rectangle; "R1c d2" is WPE's R1c at depth
-2).**
+**Per case (FLOAT; the four models are R-WPE's, on a 4 × 4 lattice per grid rectangle, which at D_A stops at the last u
+node, not at u*; "R1c d2" is WPE's R1c at depth 2).**
 
 | | (1, D_A) | (2, D_A) | (1, D*) | (2, D*) |
 |---|---|---|---|---|
-| best candidate | V0 = VL4~kc on its own cover | V0 (V0c = × 1.0225 for the cubic models) | V0 = V~kc on its own cover (V0c = × 1.0121) | V0 = V~kc on its own cover (V0c = × 1.0272) |
+| best candidate | V0 = VL4~kc on its own cover | V0 (V0c = × 1.0225 for the cubic models) | V0 = V~kc on its own cover (V0c = × 1.0121) | V0 = V~kc on its own cover (V0c = × 1.0272; × 1.02721 needed, §5) |
 | λ_max at the nodes | 0.995724 | 0.993844 | 0.991232 | 0.996900 |
 | sup λ between the nodes: lin / geo / cubv / cub | 0.99676 / 0.99663 / 0.99624 / 0.99624 | 0.99401 / 0.99397 / **1.02246** / **1.02246** | 0.99763 / 0.99434 / **1.01209** / **1.00986** | 0.99710 / 0.99708 / **1.02720** / **1.02432** |
 | sup λ on the stub over all of D^κ (cells, Lemma 2) | ≤ 0.9999996 | ≤ 0.999998 | ≤ 0.99999988 | ≤ 0.999999 |
@@ -118,7 +131,7 @@ are themselves values of float LPs.
 | Δf, Δϱ against B0 | +0.0571, +0.0571 | +0.0328, +0.0328 | +0.7468, +0.7468 | +0.3190, +0.3190 |
 | Δf, Δϱ against R1c d2 | +0.2518, +0.3768 | +0.1981, +0.3072 | +0.6253, +0.6253 | +0.4775, +0.4775 |
 | cost of a 1 % margin (V0 → V0x), decades of f and of ϱ | 0.0365 | 0.0290 | 0.0795 | 0.0540 |
-| V0c: Φ against R1c d2; Δf against B0 / R1c d2 | — (not needed) | −4.49 %; −0.0324 / +0.1329 | −6.17 %; +0.6506 / +0.5291 | −5.46 %; +0.1722 / +0.3307 |
+| V0c: Φ against R1c d2; Δf against B0 / R1c d2 | — (not needed) | −4.49 %; −0.0324 / +0.1329 | −6.17 %; +0.6506 / +0.5291 | −5.46 %; +0.1722 / +0.3307 at × 1.0272 (× 1.02721: ≈ +0.1721 / +0.3307, estimated) |
 | WP-D budget on V0x's cover: min δ, ε | 1.000 %, 0.990 % | 1.000 %, 0.990 % | 1.000 %, 0.990 % | 1.000 %, 0.990 % |
 
 **Costs.** 7,284 CPU-s logged, about 2.0 CPU-hours (§10). 2,088 of them are 14 evaluator runs: 106–115 CPU-s each at
@@ -177,9 +190,11 @@ The polygon factor is the same at every resolution:
 - 19.9032 / 19.3306 = 1.0296 at uniform depth 2;
 - 18.6049 / 18.0593 = 1.0302 pointwise.
 
-This is the scale gap between chords and tangents at slopes 10^0.4 apart: on the model set xy ≥ 1 a pair may need up to
-2.7 % to move from one to the other (computed, §3). The rest of R1c's cost is the uniform cover: 9.3 % at depth 1 and
-3.4 % at depth 2, which K1 and K2 pay and V0 does not.
+This is of the size of the gap between chords and tangents at slopes 10^0.4 apart: on the model set xy ≥ 1 a pair may
+need up to 2.7 % to reach K from either (computed, §3); the measured 3.0 % is larger, so the model does not account for
+all of it. K1 and K2 are +9.3 % and +3.4 % over R1, which V0 does not pay. R1 is itself an inner-polygon solution at the
+nodes, so those figures are the uniform cover's cost net of R1's own polygon loss; if that loss is ≈ 3 %, as at every
+resolution measured, R1c's whole excess over R1 (12.6 % and 6.5 %) is the cover's (estimated).
 
 Two more facts:
 - **Knots matter, and are cheap.** The knots `c` are the evaluator's nodes plus the τ-values v_j + κ(u_N + 10) and
@@ -224,9 +239,11 @@ nonnegative, so for n ≥ 0 nᵀ((â_o + κâ_i)ℰ_o(p) + (â_i + κ′â_o)ℰ
 This is lem:tl5-hfxi-rates (a) read pointwise. **On the stub the hypotheses hold at every point of every cell**, for
 each leaf piece as the stub reads it:
 - The stub's inputs are multilinear in (u, v) on each grid rectangle. Their range over a box is therefore the range of
-  their four corner values, and that is the stub's cell enclosure.
+  their four corner values, and that is the stub's cell enclosure (computed in float and widened by two outward ulp
+  steps, which absorb the rounding of the interpolation).
 - Every coupling input is ≥ 0: mv, P0–P3, Q11 and √c Ω̂³ on all four grids. So are the off-diagonal entries of 𝔅 and Eo4,
-  Ei4 (`chk_inputs.py`, computed; the minima are 0, 1.15 × 10⁻⁹, 1.6 × 10⁻¹¹, 0.177, 3.2 × 10⁻¹², 0, 0). Convex
+  Ei4 (`chk_inputs.py`, computed; the minima over the four grids are 0, 2.7 × 10⁻¹¹,
+  1.6 × 10⁻¹¹, 0.177, 3.2 × 10⁻¹², 0, 0). Convex
   combinations of corners keep these signs.
 - 𝔅's diagonal can be negative (min −0.0015 at (1, D_A), −5.4 at (1, D*)). It enters 𝔐 linearly.
 - eq:tl5-hf-bn with eq:tl5-hfxi-recursion is a sum of products with nonnegative coefficients. So 𝔐 is nondecreasing in
@@ -245,7 +262,8 @@ vector.
 
 The argument uses x rather than a spectral radius because 𝔐̄ may have negative diagonal entries. R2's own certificate on
 the child uses the child's Perron vector, which is optimal up to rounding; WPE measured the over-read at ≤ 2.8 × 10⁻⁷.
-The same argument with D scaled by s gives λ(s · rates) = λ/s exactly, which the V0x rows of §4.2 and §8 show.
+The same argument with D scaled by s gives λ(s · rates) = λ/s, exactly up to the rounding of αs and βs (within 10⁻¹³,
+measured by R-WPE-K); the V0x rows of §4.2 and §8 show it. "The scaling remark" below means this sentence.
 
 **Lemma 4 (tangent cuts).** For every real vector x and every (A, B) ∈ K_ℓ,
 
@@ -255,7 +273,9 @@ an inequality linear in (A, B).
 
 Let t > 0 be a slope and D_t = Ē_o + tĒ_i, assumed positive. Let y be the top eigenvector of D_t^(−1/2)𝔐̄D_t^(−1/2), with
 eigenvalue λ_t, and x = D_t^(−1/2)y. Then the ray point λ_t(1, t), in the tilted coordinates A′ = A + κB, B′ = B + κ′A,
-satisfies the cut with equality. So the cut supports K_ℓ at the ray point.
+satisfies the cut with equality. So the cut supports K_ℓ at the ray point when that point lies in the orthant. For
+t > 1/κ or t < κ′ (five of the 21 slopes at each end) the ray point untilts to A < 0 or B < 0; the cut is still valid,
+but it does not touch K_ℓ there.
 
 *Proof.* The first part is xᵀ(D_ℓ(A, B) − 𝔐̄)x ≥ 0. For the second,
 xᵀ𝔐̄x = yᵀD_t^(−1/2)𝔐̄D_t^(−1/2)y = λ_t yᵀy = λ_t xᵀD_t x = A′xᵀĒ_o x + B′xᵀĒ_i x. ∎
@@ -268,7 +288,7 @@ How far apart the two are depends on the spacing of the slopes. The evaluator's 
 10^0.4 apart. On K = {xy ≥ 1}:
 - the chord between two neighbouring ray points has its midpoint at xy = 1.054;
 - the two tangents meet at xy = 0.949;
-- so a pair may need scaling by up to 2.7 % to move from one to the other (computed).
+- so a pair may need scaling by up to 2.7 % to reach K from either, and 5.4 % to move from one to the other (computed).
 
 `t_wpek` checks the cuts on random symmetric 6 × 6 matrices (2 cells × 3 pieces, 9 slopes):
 - no admissible pair of a 121 × 121 grid violates a cut;
@@ -278,7 +298,9 @@ How far apart the two are depends on the spacing of the slopes. The evaluator's 
 **Proposition 5 (a floor on a cover).** Fix the knots and a cover 𝒞. Let LP_cut(𝒞) be WPE's cell LP (R1c) with each
 cell's polygon rows replaced by tangent cuts at any vectors x. R1c's LP has auxiliaries α_ℓ ≤ â_o at the candidate
 points of the cell's τ₁-range (its ends and the knots inside), and β_ℓ likewise. Then every PL rate on these knots that
-passes R2 on every cell of 𝒞 has Φ_o(u_N) + Φ_i(v*) ≥ the value of LP_cut(𝒞).
+passes R2 on every cell of 𝒞 has Φ_o(u_N) + Φ_i(v*) ≥ the value of LP_cut(𝒞). Here Φ_o(u_N) is the integral of a_o from
+−10 to the last u node u_N (at D_A it leaves out the strip [u_N, u*]), Φ_i(v*) that of a_i from 1/2 to v*, and Φ in this
+report is their sum.
 
 *Proof.* Let the rate pass.
 - The exact minimum of a PL function over an interval is attained at an end or at a knot inside. So
@@ -389,9 +411,10 @@ cover finds the room.
 
 **R2 on V0, re-run from the stored binary64 boxes (`r2check.py`):**
 - *Own cover:* 26,713 cells, max λ 0.9999996, 0 failing; q50/90/99 0.9872 / 0.9975 / 0.9996. Interval Cholesky passes on
-  all 26,713 cells, with 0 disagreements against the Collatz–Wielandt certificate. 184.5 CPU-s with Cholesky.
-- *V0x = V0 × 1.01 on the same cover:* max λ 0.990099 (= 1/1.01 to the print). The margin scales exactly, as it must,
-  since λ is 1/s for rates × s.
+  all 26,713 cells, with 0 disagreements against the Collatz–Wielandt certificate. 89.6 CPU-s with Cholesky (184.5 for
+  the whole job, with the uniform covers and the lattice below).
+- *V0x = V0 × 1.01 on the same cover:* max λ 0.990099 (= 1/1.01 to the print). The margin scales as it must (to 10⁻¹³),
+  since λ is 1/s for rates × s (the scaling remark after Lemma 3).
 - *Uniform depth 1:* 1,706 of 3,233 cells fail (max 1.2466). *Uniform depth 2:* 3,603 of 12,743 fail (max 1.1630). Prop.
   5 says this must happen.
 - *The stub pointwise* on an 8 × 8 lattice per rectangle (49,855 points): max 0.997048 at (−8.9466, 0.5405), none above
@@ -417,7 +440,8 @@ needed fell below 1.0001 within three rounds.
 - Prop. 6 (cuts at points, valid for every cover) gives, at the 7,109 V points with knots c:
   - the tangent floor 17.9469;
   - Kelley rounds 17.94688, 18.05383, **18.05933**, with the rates' max λ at the points 1.0258, 1.0040, 1.00019.
-- So every knots-c rate that passes R2 on any cover has Φ ≥ 18.059 (FLOAT LP). V0 is 3.02 % above that.
+- So every knots-c rate for the B0 pair (ϑ₁, ϑ₂) that passes R2 on any cover has Φ ≥ 18.059 (FLOAT LP, at the 7,109 V
+  points). V0 is 3.02 % above that.
 - Negative control: the floor's rates × 0.999 × bound/objective fail at 572 points (max 1.0012).
 
 ### 4.5 VK: the floor's rates on a cover (`vk.py`)
@@ -429,7 +453,7 @@ they have Φ 18.1151 (−3.06 % against R1). Their adaptive cover **did not conv
   3,028 at 1.5 %, 1,123 at 2 % and 0 at 3 %. At 3 %, Φ is V0's.
 
 The exact optimum is tight at very many points, and the stub's corner enclosures need cells finer than depth 5 there. So
-the 3.0 % between V0 and the floor is reachable only with covers far larger than any WP-D can supply. No evaluator run
+the 3.0 % between V0 and the floor was not reached with 150,000 cells; a middle way is untried (§11.3). No evaluator run
 was spent on VK.
 
 ### 4.6 Tried and dropped
@@ -458,7 +482,8 @@ was spent on VK.
 
 **The cubic excursion is V0's, not the data's alone.** R1c depth 2 at (2, D_A) has sup 0.98822 under every model, with no
 cubic excursion. V0 is tight (λ ≈ 0.994) on stretches where the cubic-in-v interpolant of the evaluator's node data rises
-2–3 % above the multilinear one between v-nodes, at the last u-column.
+2–3 % above the multilinear one between v-nodes: the worst point at the last u-column, the next ones at v = 2.1956,
+u from −3.06 to −2.85.
 
 Which interpolant is nearer the truth is not knowable from node floats. It is exactly what WP-D's cell enclosures will
 decide. Two readings follow:
@@ -491,10 +516,11 @@ and leaving it out keeps the LP under 800 MB: VL4~kc took 1,055 MB at D_A, and D
 | stub 8 × 8 (90,131 points) | max 0.997630 at (−1.1554, 2.2924), none above 1 | max 0.997204 at (−9.4191, 0.5), none above 1 |
 | V0x on its own cover | max 0.990099 | max 0.990098 |
 | negative control: R1 on the 8 × 8 lattice | max 1.157561, 237 points above 1 | max 1.176162, 1,250 points above 1 |
-| V0c (sup 1 under all four models) | V0 × 1.0121: Φ 37.0548 (+1.21 % over R1, −6.17 % vs R1c d2) | V0 × 1.0272: Φ 27.2607 (+2.04 % over R1, −5.46 % vs R1c d2) |
+| V0c (sup ≤ 1 under all four models) | V0 × 1.0121: Φ 37.0548 (+1.21 % over R1, −6.17 % vs R1c d2) | V0 × 1.0272: Φ 27.2607 (+2.04 % over R1, −5.46 % vs R1c d2); its cubic-in-v sup is 1.0000046 at one point, so × 1.02721 is needed (Φ 27.2610) |
 
-At (1, D*) V0 needs cells down to depth 9 near u* = −1.1. That is where the evaluator's last u-column ends and where R1's
-binding constraints read. So WP-D's enclosures must be fine there.
+At (1, D*) V0 needs cells down to depth 9, all in u ∈ [−1.15526, −1.15456], v ∈ [2.2944, 2.3029]: inside the grid
+rectangle [−1.16229, −1.14844] × [2.26047, 2.38823], nine u-nodes before u* = −1.1, where τ₁ crosses the a_o knot
+−1.13690579 and where the cubic excursion sits. So WP-D's enclosures must be fine there.
 
 At (2, D*) the cubic excursion sits in the interior, at v = 1.4265 between v-nodes, and it is larger: 2.7 %.
 
@@ -509,7 +535,9 @@ V0c at D* through the evaluator. In both cases x and the pair stay at B0's.
 - (1, D*), V0 × 1.0121, Φ 37.0548: log₁₀ f = −26.03195 and ϱ = −25.86332. That is +0.6506 against B0, +0.5291 against R1c
   depth 2 and −0.0962 against V0 (200.5 CPU-s).
 - (2, D*), V0 × 1.0272, Φ 27.2607: −23.50474 and −23.50183. That is +0.1722 against B0, +0.3307 against R1c depth 2 and
-  −0.1468 against V0 (208.0 CPU-s).
+  −0.1468 against V0 (208.0 CPU-s). This scale leaves the cubic-in-v sup at 1.0000046 (one lattice point); at × 1.02721,
+  which passes, f and ϱ are about 5 × 10⁻⁵ decades lower (estimated): +0.1721 against B0 and +0.3307 against R1c depth
+  2.
 
 The cost of V0c against V0 is the 1 %-margin cost times the percentage scale:
 - 0.0795 × 1.21 = 0.0962 at (1, D*);
@@ -517,13 +545,14 @@ The cost of V0c against V0 is the 1 %-margin cost times the percentage scale:
 - 0.0290 × 2.25 = 0.0652 at (2, D_A), against 0.0652 measured.
 
 So over this range f is linear in the scale of the rates (FLOAT). V0c stays well above both B0 and R1c depth 2 in every
-case where it is needed. V0c's cells pass with max λ = V0's max / s, by Lemma 3.
+case where it is needed. V0c's cells pass with max λ = V0's max / s, by the scaling remark after Lemma 3.
 
 ## 6. κ and κ′
 
 def:tl5-wg-domains fixes κ, κ′ ∈ (0, 1/4], subject to κ′(v* − ½) < u* + 10 and κ(u* + 10) < v* − ½. The evaluator uses
 κ = κ′ = 1/100. Its line 24 comments that the value is "fixed by def:tl5-wg-domains; priced only as a formula-level
-estimate", with an environment switch `G0H_KAP`.
+estimate", with an environment switch `G0H_KAP`. The comment overstates the text, which pins no value (R-WPE m4), and
+`G0H_KAP` sets κ and κ′ together.
 
 **What κ moves in the rate test.** Three things:
 - τ₁ and τ₂, where the rates are read;
@@ -557,9 +586,10 @@ On the uniform depth-1 cover of D^κ, the fixed rates fail at every κ. They are
 1.363, 1.652, 2.199 along the diagonal rows. The fewest failures are not at 1/100, but the smallest max λ is.
 
 **The κ finding.**
-1. **Rates are κ-specific.** Rates built at κ = 1/100 lose their node slack when κ moves either way: R1c depth 2 reaches
-   node λ 1.004 at 1/400 and 1.185 at 1/25. A rate must be rebuilt at the κ it is used with. `cand.py`'s `^kap` switch
-   and `ratetest.set_kappa` do that.
+1. **Rates are κ-specific.** Rates built at κ = κ′ = 1/100 lose their node slack when κ = κ′ moves either way: R1c
+   depth 2 reaches node λ 1.004 at 1/400 and 1.185 at 1/25. Raising κ′ alone to 1/4 instead gives the three fixed rates
+   more node slack (0.948, 0.952, 0.950), though R1c depth 2 still fails 12 depth-1 cells. A rate must be rebuilt at the
+   κ it is used with. `cand.py`'s `^kap` switch and `ratetest.set_kappa` do that.
 2. **φ falls as κ grows, and κ (not κ′) carries it.** The node program loses 2.0 % at 1/50, 4.3 % at 1/25, 12.4 % at
    1/10 and 49 % at 1/4, almost all in Φ_o.
    - Two things drive it. The tilt (a_o + κa_i)E_o lets a_i carry E_o's share, and D^κ shrinks (811 → 549 nodes).
@@ -601,12 +631,20 @@ The stub's inputs (𝔅, E_o, E_i, ℳ, ℱ, ℋ) are not among them.
 WPE's evaluator was run with `WPE_PHI` set to the candidate's φ file: every pair carrying the same hat rates, WPE's
 `mkpairs` rule. `WPE_PHIMODE=tau` was used throughout. The evaluator chooses its own pair and x. In every run below the
 pair stayed the B0 record's:
-- (1, D_A): ϑ 0.6875, vt2 0.03;
-- (2, D_A): ϑ 0.75, vt2 0.01;
-- (1, D*): ϑ 0.75, vt2 0.1;
-- (2, D*): ϑ 0.875, vt2 0.03.
+- (1, D_A): ϑ₁ 0.005613, ϑ₂ 0.03;
+- (2, D_A): ϑ₁ 0.001871, ϑ₂ 0.01;
+- (1, D*): ϑ₁ 0.004297, ϑ₂ 0.1;
+- (2, D*): ϑ₁ 0.001289, ϑ₂ 0.03.
+
+The case line of `chainR.sh` fixes θ (0.6875, 0.75, 0.75, 0.875), ϑ₂, SB and the split list, so what the evaluator chose
+was ϑ₁, between the φ file's two pairs (ϑ₁, ϑ₂) and (ϑ₂, ϑ₂), and x.
 
 x stayed at B0's value (0.2, 0.25, 0.65, 0.45). At D_A, R1c depth 2 had raised it to 0.25 and 0.3.
+
+At D_A every run with a φ file reads Φ_o at τ₁ clamped to u*, so it includes the strip [u_N, u*]: 0.0228 × a_o(u_N) =
+0.171 for V0 at (1, D_A) and 0.122 at (2, D_A). B0's f and ϱ omit it (R-WPE m3). The deltas against B0 at D_A are
+therefore net of about 0.035 and 0.025 decades of strip cost (estimated from the margin costs below); against R1c depth
+2, whose φ carries the same strip, they are like for like.
 
 | case | rates | Φ | log₁₀ f | log₁₀ ϱ | Δf / Δϱ vs B0 | Δf / Δϱ vs R1c d2 | x | CPU-s |
 |---|---|---|---|---|---|---|---|---|
@@ -659,11 +697,11 @@ An evaluator run peaks at 1,056 MB at D_A and 1,846 MB at D* (maxrss, under the 
 | rates | case | cover | cells | max λ (CW) | interval Cholesky |
 |---|---|---|---|---|---|
 | V0 | (1, D_A) | own | 26,713 | 0.9999996 | 26,713 pass, 0 disagree |
-| V0x | (1, D_A) | V0's | 26,713 | 0.990099 | — (V0's pass implies it, Lemma 3 with s) |
+| V0x | (1, D_A) | V0's | 26,713 | 0.990099 | — (V0's pass implies it, by the scaling remark after Lemma 3) |
 | K2 | (1, D_A) | uniform depth 2 | 12,743 | ≤ 1 (Kelley's final test) | — |
 | V0 | (2, D_A) | own | 23,324 | 0.999998 | 23,324 pass, 0 disagree |
 | V0x | (2, D_A) | V0's | 23,324 | 0.990097 | — |
-| V0c | (2, D_A) | V0's | 23,324 | 0.977993 (= 0.999998 / 1.0225) | — (V0's pass implies it, Lemma 3 with s) |
+| V0c | (2, D_A) | V0's | 23,324 | 0.977993 (= 0.999998 / 1.0225) | — (V0's pass implies it, by the scaling remark after Lemma 3) |
 | K2 | (2, D_A) | uniform depth 2 | 12,743 | ≤ 1 (Kelley's final test) | — |
 | V0 | (1, D*) | own | 50,239 | 0.99999988 | 50,239 pass, 0 disagree |
 | V0x | (1, D*) | V0's | 50,239 | 0.990099 | — |
@@ -684,7 +722,8 @@ On uniform depths 1 and 2, as the brief asks, three tiers come out.
   - Through the evaluator at (2, D_A): −0.084 against B0, +0.081 / +0.191 against R1c depth 2, and −0.117 against V0
     (106.9 CPU-s).
 - **Passes its own adaptive cover only.** V0, in all four cases. It fails uniform depth 1 (1,706, 1,622, 2,223 and 2,417
-  cells) and depth 2 (3,603, 3,126, 4,787 and 4,615 cells), as Prop. 5 requires of any rate of its Φ.
+  cells) and depth 2 (3,603, 3,126, 4,787 and 4,615 cells). Prop. 5 requires this at (1, D_A) depth 1; elsewhere it is
+  measured, since no knots-c floor was computed at depth 2 or in the other cases.
 
 So the per-cell proof for V0 is on V0's own cover and on no uniform one. A pass on any cover is all that Lemma 2 needs.
 If WP-D works on uniform depth 2 instead, K2 is the rate.
@@ -708,24 +747,32 @@ Read as a requirement, WP-D's enclosures need the following.
    within 0.99 %. A combination is fine as long as λ + δρ ≤ 1 − ε. Half the cells allow 2.0–2.3 %.
    - The entries of 𝔐̄ are 𝔅's (degree 1 in the inputs) and √c Ω̂³ μ^(j−j′) C^Ξ_(jj′) (degree up to N + 1 = 5, by
      eq:tl5-hfxi-recursion with nonnegative coefficients).
-   - So a uniform relative widening δ_in of the 43 input upper ends is enough when (1 + δ_in)⁵ ≤ 1.01, that is
-     δ_in ≤ 0.199 %. The rates feel the m = 0 couplings and 𝔅 most (WPE §5.3), so this uniform figure is pessimistic.
+   - So a uniform relative widening δ_in of the 43 input upper ends, with Ē unchanged, is enough when
+     (1 + δ_in)⁵ ≤ 1.01, that is δ_in ≤ 0.199 %. This needs every entry of 𝔐̄ to be a sum of terms of one sign, and it
+     is: the couplings enter only the rows 4j and 4j + 1, where 𝔅's diagonal is positive (minimum 6.2 × 10⁻⁴ on all four
+     grids), and 𝔅's negative diagonal entries are the third and fourth. Measured at (1, D*) by R-WPE-K: widening every
+     input's upper end by 0.199 % gives max λ 0.99624 on V0x's cover. The rates feel the m = 0 couplings and 𝔅 most
+     (WPE §5.3), so this uniform figure is pessimistic.
 2. **Enclosures on the cover's own cells.** These are binary64 boxes listed in the cover files' `boxes` and `depth`:
    - `r/cov_<case>_cand_<case>_VL4~kc_x1.npz` at D_A, to depths 6 and 5;
    - `r/cov_<case>_cand_<case>_V~kc_x1.npz` at D*, to depths 9 and 5.
 
-   Coarser cells cannot be used. Finer ones can (Lemma 3).
+   Coarser cells cannot be used. Finer ones can (Lemma 3) when WP-D's enclosure of a child lies inside its parent's:
+   Lemma 3 is proved for nested enclosures such as the stub's, and an enclosure computed afresh on a child has to be
+   intersected with the parent's to inherit the pass.
 3. **The strip to u*.** As WPE §6 condition 1, the cover reaches u* and the stub's values there are a constant
    continuation, not a reading.
 4. **The data model.** At (2, D_A), (1, D*) and (2, D*), the cubic models exceed V0 by 2.2 %, 1.2 % and 2.7 %. V0x's 1 %
    margin covers none of them, though (1, D*) misses by only 0.2 %. If WP-D's enclosures there are near the cubic
-   interpolants, V0c is the rate to use, on the same cover.
+   interpolants, V0c is the rate to use, on the same cover. V0c has no slack left under the cubic models, so the width of
+   WP-D's enclosures there would need a further margin (0.03 to 0.08 decades per 1 %, by §7's margin costs).
 
 **Order of operations for the proved run.** Proceed in this order:
 1. WP-D supplies enclosures on V0's cover, or on any refinement of it.
 2. R2 (R-WPE's fixed test, unchanged) is run on them with the V0x rates, which are exact PL functions: `ko, ao, ki, ai`
    in the cover file, times 1.01.
-3. If a cell fails, split it (Lemma 3: a pass is kept under refinement, so the earlier passes stand).
+3. If a cell fails, split it. The other cells' passes stand, and a passing cell keeps its pass under refinement when the
+   children's enclosures are intersected with the parent's (Lemma 3).
 4. If the rates must move, re-solve the pointwise program with WP-D's data at the points and certify again; the switch
    is in `cand.py`.
 
@@ -750,11 +797,16 @@ Results: quick 26 of 26, full 31 of 31 (99.6 CPU-s), kelley 5 of 5 (95.4 CPU-s),
 final code at the end (18:39–18:49): full 31 of 31 (98.5 CPU-s, 279 MB), kelley 5 of 5 (84.7 CPU-s), wpd 4 of 4
 (5.3 CPU-s); logs `out/t_wpek_final_{full,kelley,wpd}.log`.
 
+Not covered by the selftests: Lemmas 2 and 3 directly (R-WPE-K checked Lemma 3 in float on 15,563 children of V0's
+(1, D_A) cover), the sliver split of `r2cover.kids`, the strip cells, the vertex set's τ₁-knot and knot–knot crossings,
+`mkphi.py` and `kap.py`. The `wpd` group re-implements the budget rather than calling `wpd.py`; its checks hold by
+Weyl's inequality and, for the controls, by Perron–Frobenius on pieces with 𝔐̄ ≥ 0.
+
 Beyond the selftests, the measurements carry their own controls:
 - **Interval Cholesky** cross-checks the CW certificate on every cell of all four own covers, with 0 disagreements.
 - **R1 on the stub's 8 × 8 lattice** fails at 333, 854, 237 and 1,250 points, while every certified rate has 0.
 - **V0 on the uniform covers** fails, as Prop. 5 requires.
-- **V0x**'s max λ is 1/1.01 to the print, as Lemma 3 with s requires.
+- **V0x**'s max λ is 1/1.01 to the print, as the scaling remark after Lemma 3 requires.
 - **The evaluator** reproduces WPE's R1c depth 2 record byte for byte.
 
 ## 10. Costs (CPU-seconds, measured)
@@ -794,7 +846,8 @@ An evaluator run costs 106–115 CPU-s at D_A and 194–208 at D*. The largest s
 (361.2 and 339.7), the κ sweep (315.7) and the pointwise LP at (1, D_A) (292.6). No job exceeded 1,846 MB.
 
 The total is a floor. Two things are not in it:
-- one `r1ca.py` run at (1, D_A), which I stopped before it finished, so its CPU time was never written;
+- one `r1ca.py` run at (1, D_A), which I stopped before it finished, so its CPU time was never written (a stopped
+  `cand.py` run, `cand_1A_a`, rc −15 after 224.2 CPU-s, is logged and counted in the pointwise group);
 - a few short foreground checks of under a second each.
 
 Disk: `S/wpek/` is 14 MB at the end. The ray caches (20 MB), the VK cover (5.4 MB) and the covers at m = 0.2–2 % (3.3 MB)
@@ -817,7 +870,8 @@ were deleted when done; their summaries stay in `out/`.
 4. **Rigorous floors.** Props. 5 and 6 are exact as implications, but their values are float LPs. Rechecking the dual
    certificates in rational arithmetic would make "no rate below 18.059 passes any cover" a proved statement about the
    stub. It is not needed for admissibility.
-5. **κ.** Rates rebuilt at another κ and the evaluator run with `G0H_KAP` at that κ would price κ end to end. Whether
+5. **κ.** Rates rebuilt at another κ and the evaluator run with `G0H_KAP` at that κ would price κ end to end, for
+   κ = κ′ (`G0H_KAP` sets both; a mixed pair needs a change to `levelM_wpe.py`). Whether
    D^κ may shrink is the author's decision under def:tl5-wg-domains; this package only measured the rate side.
 6. **The leaf pieces.** The stub reads at the evaluator's x nodes. A proved provider encloses over each leaf piece (WPE
    §6 condition 2). That widening is part of WP-D's δ.
@@ -832,8 +886,9 @@ were deleted when done; their summaries stay in `out/`.
    K2 was run at (1, D_A) and (2, D_A), not at D*. At D* the uniform-cover tiers rest on V0's failure counts and on R1c
    depth 2's own pass. `r1ca.py <case> --d0 2 --kelley 12` would give K2 there. At D_A it took about 350 CPU-s and 800 MB
    per case. D*'s uniform depth 2 has 22,656 cells against 12,743, so expect roughly twice that; check VmHWM on a pilot.
-9. **The depth at (1, D*).** V0's cover reaches depth 9 near u* = −1.1, where the evaluator's last u-column ends. WP-D's
-   enclosures have to be computed on cells that small there, or V0 replaced near u* by a rate with more slack.
+9. **The depth at (1, D*).** V0's cover reaches depth 9 at u ≈ −1.155, v ≈ 2.29–2.30, nine u-nodes before u* = −1.1,
+   where the cubic excursion also sits. WP-D's enclosures have to be computed on cells that small there, or V0 replaced
+   there by a rate with more slack.
 
 ## 12. Files
 

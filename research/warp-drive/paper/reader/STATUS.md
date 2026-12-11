@@ -199,17 +199,29 @@ findings: the split of the node part depends on the order of the switches (switc
 choices take 0.219 of the 0.358 and the first-order family only 0.009), so "all of the node part is first order" holds
 in W-DEC's order only; and with every cost counted at the rule row's leaf (the lowest W, R-PHI-C's full allowance and
 WPE's depth-2 rate cost, added as separate shifts) the margin there is −0.10 decades, +0.17 without the allowance (FLOAT
-throughout). A joint run through H, with the lowest W and the rates together, is what would settle the sign.
+throughout). A joint run through H, with the lowest W and the rates together, is what would settle the sign. WPE-K
+(notes/reports/WPE-K.md, adopted from the fixed copy of R-WPE-K, notes/reviews/R-WPE-K.md): rates for package E built by
+a linear program in τ constrained at every vertex of the grid and knot lines, with knots where the node program's
+binding constraints read. On their own adaptive cover (23,324 to 50,239 cells, down to depths 5 to 9) they pass the
+per-cell test on every cell in all four cases, with Φ at or below the node program's and 6.5 to 8.0 % below the
+cell-fitted rates at depth 2. Through the evaluator at (1, D_A) they gain 0.057 decades in f and ϱ against its own
+rates, and with a 1 % margin 0.021, where the cell-fitted rates lost 0.195 and 0.320; the reader adds that the gain
+includes the strip [u_N, u*], which the new rates carry and the evaluator's do not, so like for like it is about 0.09
+(estimated). Under the two cubic data models they fail between the nodes at (2, D_A), (1, D*) and (2, D*) by 1.2 to 2.7
+%, so unless WP-D's enclosures sit near the multilinear stub the rates are scaled up just enough to pass all four
+models, and they still beat the cell-fitted rates in every case. The lemmas (§3) prove, on the stub, that a pass of the
+cell test gives the text's condition at every point of the cell and survives refinement, and what WP-D's enclosures must
+meet (a uniform 0.199 % widening of every upper end suffices); the floors are float optima. Φ falls as κ grows (−12 % at
+1/10, −49 % at 1/4), but D^κ shrinks and about twenty quantities in the evaluator use κ, so that is not yet priced. The
+reader rebuilt the (1, D_A) rates and reran the evaluator and the cell test on two covers, each byte-identical. Its one
+major finding: the scale for (2, D*) was taken from a five-digit print and fails one model by 4.6 × 10⁻⁶ (fixed:
+1.02721; f moves by about 5 × 10⁻⁵ decades). Among its minor ones: Lemma 3 holds for WP-D's enclosures only if they are
+inclusion-isotone or each child is intersected with its parent. All FLOAT; not yet measured jointly with W-DEC's W,
+which W-L2 does.
 
-**Running (2026-12-11, 19:38 UTC).** R-WPE-K, which reads WPE-K (notes/reports/WPE-K.md). WPE-K built rates for package
-E that pass the per-cell test on every cell of an adaptive cover in all four cases at less cost in φ than the
-cell-fitted rates (6.5 to 8.0 % below them at depth 2); through the evaluator at (1, D_A) they gain 0.057 decades in f
-and ϱ against its own rates, where the cell-fitted rates lost 0.195 and 0.320. Under the two cubic data models they fail
-between the nodes in the other three cases by 1 to 3 %, and scaled up to pass they still beat the cell-fitted rates. It
-also found that Φ falls as κ grows, at the price of a smaller D^κ, not yet priced through the targets. All FLOAT on the
-stub, and not yet measured jointly with W-DEC's W. W-L2, which takes the remaining levers on W (the first-order family
-with L per face, ζ₁ from the order-2 enclosures, K_rec^r per cover cell) and runs W and the rates together through H at
-(1, D_A). The two runs:
+**Running (2026-12-11, 20:41 UTC).** W-L2, which takes the remaining levers on W (the first-order family with L per
+face, ζ₁ from the order-2 enclosures, K_rec^r per cover cell) and runs W and the rates together through H at (1, D_A).
+The two runs:
 - The reference rerun s1C_r (layout B, M = 184): 17 of 30 columns done (the seventeenth at 17:35 UTC, with its
   checkpoint; 4.0 h), 3.7 to 6.5 h per column over the last six, with the load.
 - Production of (1, D_A). Segment 0 is done (480 cells in 33.8 h; element file 1.12 GB): the hand-off check and the
