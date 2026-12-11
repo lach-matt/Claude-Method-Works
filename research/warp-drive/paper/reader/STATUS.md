@@ -219,9 +219,21 @@ major finding: the scale for (2, D*) was taken from a five-digit print and fails
 inclusion-isotone or each child is intersected with its parent. All FLOAT; not yet measured jointly with W-DEC's W,
 which W-L2 does.
 
-**Running (2026-12-11, 22:19 UTC).** W-L2, which takes the remaining levers on W (the first-order family with L per
-face, ζ₁ from the order-2 enclosures, K_rec^r per cover cell) and runs W and the rates together through H at (1, D_A).
-Since about 20:45 UTC it also runs the rates of WPE-K through H with the lowest W. WP-D, the builder of the jets pass:
+W-L2 (notes/reports/W-L2.md; its reader is running) took the remaining levers on W at (1, D_A). Only the first-order
+family with L chosen per face moves W much: about 0.173 decades lower at both leaves. ζ₁ from the order-2 enclosures
+raises W and was dropped; K_rec^r is already formed per query cell, so that lever gives nothing; the row's own 𝔵^ψ,
+𝔵^ψ_q in place of the list maxima lower W by about 0.01. With the query cells' own order-2 enclosures, the lowest W on
+the evaluator's rates is 11.402181 at WPF's leaf and 11.402907 at the rule row's: about 0.19 below W-DEC's lowest and
+0.105 to 0.109 above the records, with 0.043 left above a point floor, and re-optimising (t, 𝔲₀) is proved unable to
+give more than 0.0017. This W is PROVED in WPF's sense, on FLOAT inputs (the letters, couplings and ϖ′, the rates, the
+leaf scalars). The other rate sets shift it almost uniformly: WPE's depth-2 rates +0.176, WPE-K's V0 −0.109, V0x −0.068.
+Run through H with each case's proved W and every other input the record's, every element (2,1) margin at (1, D_A) is
+positive: on the evaluator's rates the rule row keeps 0.68 decades (0.41 with R-PHI-C's 0.27 allowance), and the
+smallest, the rule row on WPE's depth-2 rates with the allowance, is 0.21. The rates, every input of H other than W, the
+factor 2.187, B3 and the allowance are still FLOAT, so (1, D_A) is not certified; the jets pass is the next step toward
+proving them. Not started: (2, D_A), and the rule row under V0 and V0x.
+
+**Running (2026-12-11, 23:38 UTC).** R-W-L2, the independent reader of W-L2 (above). WP-D, the builder of the jets pass:
 one pass over a cover of each seed that computes and stores outward enclosures of the letters, ℵ1, the couplings and 𝒢^Φ
 per cell, so that the other packages can then be run on proved inputs; it designs, validates and costs the pass and
 hands over a launcher, and the long run starts on the cores production frees after its segment 5, by the author's
@@ -250,15 +262,16 @@ decision of 2026-12-05. The two runs:
   checks pass: its worst cell is at 8.4 × 10⁻⁶⁹ against 10⁻⁵⁷, the gain per outer step between 3.0 and 12.7 decades
   (median 9.3). So is segment 3 (columns 28 and 29, 60 cells in 3.3 h; 530925a and 78ec739, element file 0.10 GB): all
   three checks pass, its worst cell at 3.6 × 10⁻⁶⁸, the gain per outer step between 3.0 and 12.6 decades (median 9.2).
-  Segment 4 (column 30) has run since 21:21 UTC; segment 5 (column 31) follows. On the author's instruction (2026-12-11,
-  notes/DECISIONS.md) the element files are moved to the checkpoint branch rather than deleted: once the branch on
-  GitHub is checked to hold a segment's file, its local copies are removed (segments 0 and 1 by hand, free disk 3.6 →
-  6.7 GB; segments 2 and 3 by the finishing step, as each later segment will be), and the assembly restores them from
-  the branch. A watcher checks and pushes each of segments 1 to 5 as it ends and starts the next; it stops at a failing
-  check, since the remedy is a decision. Segment 1 slowed from about 9 cells an hour to about 4 once the agents' jobs
-  ran, because it had been launched at their scheduling priority; since 13:55 UTC it runs at the reference run's (about
-  1.7 cores each, the agents' jobs sharing the rest), as the author's decision that the two share the cores intends, and
-  later segments start the same way.
+  So is segment 4 (column 30, 30 cells in 1.5 h; b1e9d6b and 17d857f, element file 0.07 GB): all three checks pass, its
+  worst cell at 5.4 × 10⁻⁶⁹, the gain per outer step between 3.0 and 12.6 decades (median 9.3). Segment 5 (column 31),
+  the last, has run since 22:54 UTC. On the author's instruction (2026-12-11, notes/DECISIONS.md) the element files are
+  moved to the checkpoint branch rather than deleted: once the branch on GitHub is checked to hold a segment's file, its
+  local copies are removed (segments 0 and 1 by hand, free disk 3.6 → 6.7 GB; segments 2 to 4 by the finishing step, as
+  each later segment will be), and the assembly restores them from the branch. A watcher checks and pushes each of
+  segments 1 to 5 as it ends and starts the next; it stops at a failing check, since the remedy is a decision. Segment 1
+  slowed from about 9 cells an hour to about 4 once the agents' jobs ran, because it had been launched at their
+  scheduling priority; since 13:55 UTC it runs at the reference run's (about 1.7 cores each, the agents' jobs sharing
+  the rest), as the author's decision that the two share the cores intends, and later segments start the same way.
 
 **Done since 13:35.** R-PREFLIGHT (notes/reviews/R-PREFLIGHT.md): confirmed with the fixed copy, adopted as
 notes/reports/PREFLIGHT.md; three major findings, all on (1, D_A). PREFLIGHT's faces on τ-slabs missed the inner face's
