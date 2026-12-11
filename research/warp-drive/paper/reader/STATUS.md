@@ -2,7 +2,7 @@
 
 **Final build (2026-11-20).** Every chapter CONFIRMED. PAPER.md assembled (4,579 labels, 0 problems; paper lint 0 hits; md5 ed137936047ddf5c5bd45a2fe9fe4fa3); PDF 1,948 A4 pages, no element over the measure, committed as research/warp-drive/paper/pdf/FIVE-DIMENSIONAL-VAIDYA-READERS-EDITION.pdf.
 
-## Work in progress (2026-12-06, paused at 21:30 UTC for the weekly usage limit)
+## Work in progress (2026-12-11, resumed at 05:40 UTC after the weekly pause)
 
 **Merged since the resumption** (chapter 87: 12,077 lines, md5 134adfed, 5,511 labels, 661 crosswalk rows; lint 0 hits;
 assemble --check 0 problems; the in-memory check [] 0):
@@ -62,26 +62,20 @@ exact and reproducible; counts for the other cases should be measured with the p
 four cases (RIG-COND), and the fast engine (RIG-FAST, audited by RIG-AUD2; its fixes adopted). Reports in notes/reports/
 and notes/reviews/.
 
-**Paused (author's request, 2026-12-06, 21:10 UTC; the weekly usage at 99 %).** No agent is active. WPF, WPP, WPE, WPH
-(started 19:35 UTC) and PHI-F were stopped and their jobs killed; their code, notes, briefs and records are on the
-checkpoint branch (commit 8ef9a58, scratch/pause-1206/, 6,055 files; the README there lists what is in it and the 99
-files over 5 MB left out, all regenerable), and WPF's interim report is notes/reports/WPF.md ((1, D_A) validated, three
-cases to run). The production and the reference rerun go on while the container lives, the watcher pushing each segment
-as it ends; their state at the pause is on the checkpoint branch too (commits c506acc, fb654a7 and 567c516, pushed by
-21:51 UTC): the reference's checkpoint at 21:25 UTC (2.03 GB in 22 parts, md5 1606527c…, reassembled from the pushed
-objects and checked) and segment 1's 144 finished cell files with their md5s, from which the rule resumes. To give both
-runs room, the author approved deleting 5.6 GB of reviewers' working trees from November in the session scratchpad, all
-from finished, merged work.
+**Resumed (author's request, 2026-12-11).** The machine had restarted during the pause, its disk intact and its clock
+stopped at 2026-12-06 21:52 UTC, so neither run was alive and nothing was lost. The reference rerun was restarted from
+its checkpoint of 19:37 UTC on 2026-12-06 (the end of column 15, 420 cells, RESUME confirmed in its log), and segment 1
+of the production from its 148 finished cell files (the rule resumes from checksummed cells); the watcher was restarted
+on it. Columns of the reference done between the checkpoint and the stop are recomputed, about 2 hours. WPF, WPP, WPE,
+WPH and PHI-F were relaunched at 05:45 UTC with their briefs, a resume notice and their own notes, each continuing in
+its own directory; WPF is to finish the remaining three cases and update its interim report in place, and WPE to keep
+every job under 2.5 GB. The pause's record stays on the checkpoint branch (commits 8ef9a58, c506acc, fb654a7, 567c516)
+as the restore point.
 
-**To resume.** (1) If the container was reclaimed: restore from the checkpoint branch (the reference: `cat
-s1C.ckpt.part* > s1C.ckpt`, check the md5, restart the solver from it; the production: segment 0's hand-off from
-handoffs/s1A/, segment 1's cells into run_s1A/out/seg_01/, then the scripts in prodprep/prod/: seg_launch.sh 1, which
-resumes from the cells, and the watcher auto_chain.sh); otherwise read auto_chain.log and the logs. (2) Relaunch WPF,
-WPP, WPE, WPH and PHI-F with their briefs and the instruction to read their NOTES.md first and continue in a copy of
-their directory; WPE's jobs must keep under 2.5 GB. (3) Then a reader for each, as before.
-
-**Running at the pause (no agent active; the two runs continue while the container lives).**
-- The reference rerun s1C_r (layout B, M = 184): 14 of 30 columns done, about 4.7 h per column.
+**Running (2026-12-11, 05:45 UTC).** Five builders: WPF, WPP, WPE, WPH and PHI-F (SCOPE-R packages F, P, E, H
+and the 𝒢^Φ speed-up), with stub inputs where WP-D will supply them. The two runs:
+- The reference rerun s1C_r (layout B, M = 184): 15 of 30 columns done at the checkpoint it resumed from, about 4.7 h
+  per column.
 - Production of (1, D_A). Segment 0 is done (480 cells in 33.8 h; element file 1.12 GB): the hand-off check and the
   element file's checksum pass, and the hand-off agrees with the quad-double reference to 7 × 10⁻⁴² (its accuracy). The
   cell criterion (every cell's defect before its last correction at most 10⁻⁵⁷) fails at three cells of column 15, at
