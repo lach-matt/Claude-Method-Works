@@ -80,7 +80,14 @@ rises to log10 W = 11.9285, +0.58 decades over the stub and +0.63 over the recor
 at the 1,000 nodes (by 0.08 to 0.59 decades), none falls: the evaluator's figures are point floats at its own per-node
 choices, PORT-B's are enclosures over cover cells, so neither is in error; the rise is not yet decomposed beyond
 PORT-B's own cell-to-point ratios (at most 0.045 decades). What this does to the margins is for WPH's aggregate. (2,
-D_A) was mid-run at the hand-back; (1, D*) and (2, D*) follow.
+D_A) was mid-run at the hand-back; (1, D*) and (2, D*) follow. PHI-F (notes/reports/PHI-F.md; its reader R-PHI-F
+running): the 𝒢^Φ inputs to 𝒞_f now cost about 290 CPU-h over both seeds' 30,528 cells, against 1,440 (target about
+520), by words of length two or more taken in Ball arithmetic, the eight q in one pass, one recomputation removed and
+the zero rows skipped in stage 2, under two lemmas with proofs; the fast path loosens 𝒢^Φ by at most 1.31 %. ρ⁻¹ is now
+the per-cell minimum of the two rigorous forms, never worse at the 54 cell and site pairs measured, and removes the
+t-width cliff (chart B, the 2⁻⁴ cell from ×6.8 to ×1.12). The μ = 1 run is estimated at 37 to 70 CPU-h. Every change is
+behind a switch whose old setting reproduces the adopted code. Seventeen ordinary sites at μ = 1 and four at the case μ
+remain to be measured, and PHI-F is measuring them with the code frozen.
 
 **Running (2026-12-11, 05:42 UTC).** Five builders: WPF, WPP, WPE, WPH and PHI-F (SCOPE-R packages F, P, E, H
 and the 𝒢^Φ speed-up), with stub inputs where WP-D will supply them. The two runs:
