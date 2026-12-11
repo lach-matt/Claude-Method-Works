@@ -17,14 +17,17 @@ Inputs read:
 - SLAB-G's code after R-SLAB-G's fixes (`slabg.py`, `provider.py`, `phi.py`, `ball.py`, copied);
 - the reports SLAB-G (584cda13), PORT-B (29dc0210), RIG-S3-A2 (a02d0709) and COMB27 (7c8a8ec4).
 
-**This report is incomplete, and says where.** The work was stopped by the hand-back before the runs finished.
-- **(1, D_A)** is validated in full: the transcription leaf by leaf, the entry, W by branch and bound, the selftests
-  T1–T7.
-  - Its run with the proved letter-free parts (`wpfrun.py`) was still in progress at the hand-back. It is PID 30710,
-    under `timeout 5500`, writing `S/wpf/out/wpfrun_s1_A.json`.
-- **(2, D_A), (1, D*) and (2, D*) were not run.**
-  - The evaluator dumps they need have not been made.
-  - The scripts for them are ready (§6, item 10).
+**This report is incomplete, and says where.** It was stopped twice (the hand-back of 2026-12-06 and the usage pause),
+resumed on 2026-12-11, and handed back again on request before the remaining cases ran.
+- **(1, D_A)** is complete: the transcription leaf by leaf, the entry, W by branch and bound, the selftests T1–T7, the
+  run with the proved letter-free parts (`wpfrun.py`, finished before the stop) and its node stage (`wpfnodes.py`, rerun
+  2026-12-11). See §4.1a.
+- **(2, D_A)**: the evaluator dump was running at the hand-back (PID 8013 under `timeout 5950`, started 06:01 UTC,
+  writing `S/wpf/ev/jw_s2_-2.0.log`; a memory watch, `out/memwatch.sh`, kills it above 2,400 MB). Nothing of it is
+  reported.
+- **(1, D*) and (2, D*) were not run.**
+- **A correction to the interim report (bf5932cc):** the evaluator's qm_ is not the ν⁻² terms. It is the leaf factor
+  C_(E,0)(𝔶)/C_(E,0)(1,1), and it is part of W (§4.1a). The sentences that said otherwise are corrected below.
 
 ## Summary
 
@@ -58,7 +61,8 @@ Inputs read:
        ratio is exactly 1.
    - **𝔨_rec and the node maximum of W reproduce the record to float precision**: difference 0.0 in ln W, with log10 W at
      the nodes 12.686358250103.
-   - The record's lsupW (11.297089) is that value plus log10 of the ν⁻² term (qm_), which lies outside W.
+   - The record's lsupW (11.297089) is that value plus log10 qm_, where qm_ = C_(E,0)(𝔶)/C_(E,0)(1,1) = 0.0408 is the
+     leaf factor the evaluator applies after forming its face constants at 𝔶 = (1, 1). It is part of W (§4.1a).
    - The dump run's record equals COMB27's: all 18 lsupW leaves are identical.
    - **The text's W is larger than the record**: by branch and bound on the stub, log10 W ∈ [12.736248, 12.736291], that
      is +0.0499 decades. This difference is the text's own, split as:
@@ -131,8 +135,9 @@ C_P^♮ = C_(∞,μ)^(0) (5824, m_P = 0 at N = 4) replaced by C_P^v (6419, 6433�
 
     W := sup_(p∈D^κ) μ^(−2) e^(φ(p)/2) E(p),
 
-with φ the weight of prop:tl5-hf-linear in (τ₁, τ₂). The ν^(−2) terms with ϱ and η₀ are not part of W (the evaluator
-carries them as qm_, §4).
+with φ the weight of prop:tl5-hf-linear in (τ₁, τ₂). The factor 2, A_q and the ν^(−2) terms with ϱ and η₀ are not part of
+W. The face constants inside E carry C_(E,0)(𝔶) ("formed with the chosen Sobolev constants", 6301); the evaluator forms
+them at 𝔶 = (1, 1) and multiplies its supremum by qm_ = C_(E,0)(𝔶)/C_(E,0)(1,1) at the end, so qm_ is part of W (§4.1a).
 
 ### 1.2 F3: ϖ₁ and ϖ′
 
@@ -549,8 +554,9 @@ attributed:
 - The entry equals x_CP to 10⁻¹⁵.
 - The largest node value of ln(μ⁻²e^(φ/2)E) is the evaluator's w_LSUP to the last bit (difference 0.0); log10 W at the
   nodes is 12.686358250103074.
-- The record's lsupW = 11.29708947026811 is (w_LSUP + ln qm_)/ln 10 with qm_ = 0.04080667, the ν⁻² terms of 6314 that are
-  not part of W.
+- The record's lsupW = 11.29708947026811 is (w_LSUP + ln qm_)/ln 10 with qm_ = 0.04080667. **Corrected 2026-12-11:** qm_
+  is not the ν⁻² terms of 6314. It is the leaf factor C_(E,0)(𝔶)/C_(E,0)(1,1) (levelM_dz 805–812, 830–835, 2541–2557)
+  and is part of W; the node arrays x_* and w_LSUP are in the evaluator's internal normalisation 𝔶 = (1, 1). See §4.1a.
 
 **The text's W against the record** (the branch and bound of `bnbw.py`, same stub):
 - **log10 W ∈ [12.736248, 12.736291]** over D^κ in the text's weight φ(τ₁, τ₂). That is **+0.0499 decades above** the
@@ -570,7 +576,8 @@ attributed:
   - The two together give the −0.0127.
 - **Signed and sized:** text − record = +0.0499 = +0.0626 − 0.0127, to 10⁻⁴ (the slack).
 
-**What changes with the proved letter-free parts.** This was not measured.
+**What changes with the proved letter-free parts.** Measured on 2026-12-11; see §4.1a. The paragraph below is the
+interim text.
 - `wpfrun.py` was running at the hand-back. It replaces the stub's face constants, K_rec^r, 𝔷′, 𝔯_♯, ∂_γ, 𝔨_dir^Λ,
   C_(E,0) and the cover by PORT-B's proved values, and it uses the leaf's 𝔰₁ = 1.164·10⁻⁴ in place of HMAX.
 - Its first try failed after the cover was built (221.6 s CPU): PORT-B's `_bo_lo` reads ϖ′ as a scalar. That is fixed by
@@ -588,6 +595,75 @@ grid values of υ are the argmin somewhere, and `bnbw.py` uses those 21 (§2.3, 
 - 𝔣₂^o and 𝔣₂^i of 6394–6399 lie below 𝔣₂ everywhere.
 - They are 2.2–15.9 (𝔣₂^o) and 4.4–7.1 (𝔣₂^i) times the evaluator's arrays. Those arrays are after the n rule
   (lem:tl5-hfj-conv, G0V_NW = 0.5), which is WP-G's 𝔣₂^(o,j), 𝔣₂^(i,j), so the ratio is not a discrepancy.
+
+### 4.1a (1, D_A) with the proved letter-free parts (`wpfrun.py`, `wpfnodes.py`, `prov4.py`)
+
+**Normalisation (computed).** The evaluator forms every face constant with CSH = C2(0, 1, 1) = 0.0872507, that is
+C_(E,0) at 𝔶 = (1, 1) (levelM_dz 807), and applies qm_ = max(q₂, q₃), q_r = (C2(0, μ⁻², μ⁻¹)/CSH)^(1/2), once to its
+supremum (lsupW = LSUP + ln qm_, 2557); for h it multiplies by ρ = (C2(0, tμ⁻², μ⁻¹)/C2(0, μ⁻², μ⁻¹))^(1/2) with t chosen
+from a list per μ (1446–1449). With the evaluator's own `ceq.py`, (C2(0, 10¹⁰, 10⁵)/C2(0, 1, 1))^(1/2) =
+0.04080667603658461, which is the dump's qm_ to every digit. PORT-B's face constants carry C_(E,0)(𝔶) (and C_(E,0)(𝔶^h),
+𝔶₀^h = 0.01μ⁻², an admissible choice since 𝔶₀^h ∈ (0, μ⁻²], 7914) themselves. So the comparison multiplies the
+evaluator's arrays and W by qm_. The stub's text W in that normalisation is [12.736248, 12.736291] + log10 qm_ =
+[11.346979, 11.347022]; its difference from the record, +0.0499, is unchanged.
+
+qm_ = 0.0408066760365846 (log10 -1.3892687798), read from the dump; record lsupW (rule 1|-) = 11.297089470268.
+
+| W, record normalisation (log10) | value | minus the stub's text W (U) | minus the record |
+|---|---|---|---|
+| record lsupW (nodes, all) | 11.297089 | -0.0499 | 0 |
+| stub, text φ, `bnbw` tau 10⁻⁴: [L, U] | [11.346979, 11.347022] | 0 | +0.0499 |
+| proved letter-free parts, text factor (1 − 𝔵^ψ_q)⁻¹ | 11.928498 | +0.5815 | +0.6314 |
+| proved letter-free parts, PORT-B's factor (1 − 𝔵^Π_q)⁻¹ | 11.928549 | +0.5815 | +0.6315 |
+
+- proved-parts query: 4 levels, 512 → 848 cells; decrease of the upper bound per level (decades): 0.1413, 0.0429, 0.0240.
+- at the proved W: CSf3 0.003045, CSh3_g1 0.003831, C1L2 0.003268, C1G_Pi1L2 0.005283, krec_Pi1L2 0.0055, entry_txtPi1L2
+  0.005565; lead fractions over the query cells: g1CSh 0.355, CSf 0.000, C1 0.000, krec 0.645.
+
+| cell (proved upper end) / (evaluator node max in the cell × qm_) | cells | min | median | max | below 1 |
+|---|---|---|---|---|---|
+| krec_Pi1L2/x_krec | 645 | 2.211 | 3.48 | 5.085 | 0 |
+| C1L2/x_C1 | 645 | 2.224 | 3.433 | 5.002 | 0 |
+| CP0_txt/x_CP0v | 645 | 2.659 | 3.971 | 5.806 | 0 |
+| entry_txtPi1L2/x_CP | 645 | 2.211 | 3.802 | 5.806 | 0 |
+
+Node stage (`wpfnodes`): 1000 evaluator nodes of 12150 provably inside D^κ, each a degenerate chart box; the stub
+letters read the node's own values, so the ratio is the letter-free parts, the leaf 𝔰₁ and the choice of υ alone.
+
+| quantity / evaluator array | nodes | log10 shift min | median | max | nodes above the evaluator |
+|---|---|---|---|---|---|
+| CSf3/x_CSfm | 1000 | +0.2044 | +0.3183 | +0.5856 | all |
+| CSh3/x_CShm | 1000 | +0.2795 | +0.4505 | +0.5619 | all |
+| CP0_txt/x_CP0v | 1000 | +0.2711 | +0.4422 | +0.5536 | all |
+| C1L2/x_C1 | 1000 | +0.0833 | +0.2118 | +0.5659 | all |
+| krec_Pi1L2/x_krec | 1000 | +0.0937 | +0.2161 | +0.5692 | all |
+| entry_txtPi1L2/x_CP | 1000 | +0.1230 | +0.4351 | +0.5692 | all |
+| entry_Pi1L2/x_CP | 1000 | +0.1230 | +0.4351 | +0.5692 | all |
+
+- the evaluator's C_P⁰ is T_CP0S·max(G1X·C_S^h, C_S^f) at every sampled node (log10 0.0e+00 … 0.0e+00), G1X = 1.02; the
+  text's 𝔤₁ = 1.0006.
+
+- 𝔰₁: leaf 0.000116365 in the proved run, evaluator HMAX 0.000749989; 𝔵^ψ 0.000660442, 𝔵^ψ_q 0.0115641; cover 24921
+  cells; stub map check True.
+
+**What changes (signed and sized).** With the proved letter-free parts the text's W rises by **+0.5815 decades** over the
+stub's (+0.6314 over the record). At the nodes every quantity rises: C_S^f by +0.20 to +0.59 decades, C_S^h +0.28 to
++0.56, C_P⁰ +0.27 to +0.55, C₁ +0.08 to +0.57, 𝔨_rec +0.09 to +0.57, the entry +0.12 to +0.57; none falls. Every cell's
+proved upper end is 2.2 to 5.8 times the evaluator's largest node value in it, as a cell bound must be at least that.
+- **Attribution.** Neither the text nor the evaluator is in error here. The evaluator's are point floats at its own
+  per-node choices (𝔲₀ optimised at each node, the best of its candidate face forms, its t for 𝔶₀^h); PORT-B's are
+  enclosures over cover cells and face-table pieces at PORT-B's choices (its 𝔲₀ rule, 11 forms, 𝔶₀^h = 0.01μ⁻², 𝔥 =
+  2·10⁻⁴). The rise is the price of those choices and of the cell enclosure. It was **not decomposed** further; PORT-B's
+  own cell/point ratios for the face integrals (1.003–1.109, PORT-B item 4) account for at most +0.045 decades of it.
+- 𝔤₁: the text's 1.0006 against the evaluator's G1X = 1.02 lowers the 𝔤₁C_S^h branch by 0.0084 decades.
+- The text's entry factor (1 − 𝔵^ψ_q)⁻¹ against PORT-B's (1 − 𝔵^Π_q)⁻¹: −5·10⁻⁵ decades on W.
+- **Slack.** The proved-parts W is an upper bound over PORT-B's query leaves (4 levels, 512 → 848 cells). No lower bound
+  was computed; the upper bound was still falling by 0.024 decades per level at the stop (estimated: about 0.03 decades
+  more if the fall continued geometrically).
+- **Costs.** wpfrun: 228.6 s CPU, 1,257 s wall, peak RSS 429 MB (ru_maxrss). wpfnodes (cover, port and 1,000 nodes):
+  145.9 s CPU, 806 s wall, VmHWM 427 MB; the node stage itself 0.7 s.
+- An earlier working note (NOTES 21:14) read the shift as −0.81 decades by comparing the two normalisations; it is
+  withdrawn.
 
 ### 4.2 (2, D_A), (1, D*), (2, D*): not run
 
@@ -691,3 +767,24 @@ rates are the evaluator's. What remains before WPF's output is a rigorous enclos
 | `pb/portrun.py` | fd285353 | PORT-B copies (unaltered) |
 | `pb/entry_pi2.py` | c598e160 | PORT-B copies (unaltered) |
 | `NOTES.md` | ed02cfee | working notes |
+
+### 7.1 Files added or changed on 2026-12-11 (md5 measured at this update)
+
+| file | md5 |
+|---|---|
+| `wpf.py` | 4fd16db7 |
+| `wprov.py` | d6aced61 |
+| `validate.py` | 1ac93ba9 |
+| `selftest.py` | b3049e73 |
+| `bnbw.py` | 31ebe4a5 |
+| `wpfrun.py` | 6ef434d4 |
+| `wpfnodes.py` | bdc2e6be |
+| `prov4.py` | ca489806 |
+| `summarize.py` | 15f889e7 |
+| `mk4.py` | 11fb0173 |
+| `out/run_case2.sh` | b6de3cbc |
+| `out/memwatch.sh` | b70b5362 |
+| `out/wpfrun_s1_A.json` | a5f2dca3 |
+| `out/wpfnodes_s1_A.json` | 44e16f5f |
+| `out/prov4_s1_A.md` | 6f599b01 |
+| `NOTES.md` | 4dd35588 |

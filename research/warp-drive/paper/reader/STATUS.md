@@ -72,6 +72,16 @@ its own directory; WPF is to finish the remaining three cases and update its int
 every job under 2.5 GB. The pause's record stays on the checkpoint branch (commits 8ef9a58, c506acc, fb654a7, 567c516)
 as the restore point.
 
+**Done since the resumption.** WPF, (1, D_A) complete (notes/reports/WPF.md, updated in place; held for its reader). The
+interim report's reading of the evaluator's factor qm_ was wrong and is corrected: it is the leaf factor
+C_(E,0)(𝔶)/C_(E,0)(1,1), part of W, which the evaluator applies once at the end; the text-against-record difference
+(+0.0499 decades) is unchanged. With PORT-B's proved letter-free parts in place of the stub, the text's W at (1, D_A)
+rises to log10 W = 11.9285, +0.58 decades over the stub and +0.63 over the record, and every first-order quantity rises
+at the 1,000 nodes (by 0.08 to 0.59 decades), none falls: the evaluator's figures are point floats at its own per-node
+choices, PORT-B's are enclosures over cover cells, so neither is in error; the rise is not yet decomposed beyond
+PORT-B's own cell-to-point ratios (at most 0.045 decades). What this does to the margins is for WPH's aggregate. (2,
+D_A) was mid-run at the hand-back; (1, D*) and (2, D*) follow.
+
 **Running (2026-12-11, 05:42 UTC).** Five builders: WPF, WPP, WPE, WPH and PHI-F (SCOPE-R packages F, P, E, H
 and the 𝒢^Φ speed-up), with stub inputs where WP-D will supply them. The two runs:
 - The reference rerun s1C_r (layout B, M = 184): 15 of 30 columns done at the checkpoint it resumed from, about 4.7 h
