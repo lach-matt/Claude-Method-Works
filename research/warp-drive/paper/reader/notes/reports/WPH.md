@@ -8,6 +8,10 @@ exact rationals, and re-pins them by the appendix's rule. It is built and valida
 inputs, so that the re-pin is a run once the proved inputs arrive. S is the session scratchpad; everything is in
 `S/wph/` (§7). No repository file was edited and nothing was committed.
 
+⟦R-WPH: this is the reader's fixed copy (review `S/reader/reviews/R-WPH.md`). Each change is marked ⟦R-WPH: …⟧; no
+figure of H's computation is changed, only statements about the comparison, the cause of F1, the WPF files, the
+selftests' coverage and the costs.⟧
+
 Inputs read:
 - `chapters/87-ten-l5.md`, md5 134adfed, 12,077 lines. Every 87:line below is this version's.
 - `proofs/P-APPC2.md` (md5 443c510e).
@@ -18,10 +22,14 @@ Inputs read:
   (1, D_A), 78a135c4 (2, D_A), cd280b4c (1, D*) and 69c73bb4 (2, D*).
 
 The repository HEAD was 04820483 at the start and 0b6d802d at the end. Between them `STATUS.md` changed,
-`notes/reports/WPF.md` was added (md5 3aeb1e5c, WPF's interim report, at 573e1a34) and then revised (958e18bf, at
-9b0a8735, with (1, D_A) complete), and `notes/reports/PHI-F.md` (0c75dbcc) was added. No input of H's transcription
-changed. I read WPF.md, both versions, for the interface (§2.6, §4.7 and finding F6), and PHI-F.md's summary for the
-state of 𝒞_f's inputs (§2.6).
+`notes/reports/WPF.md` was added (md5 3aeb1e5c, WPF's interim report, at 3b3afd60 ⟦R-WPH: not 573e1a34, a STATUS
+commit at which the file is unchanged⟧) and then revised (958e18bf, at 9b0a8735, with (1, D_A) complete) ⟦R-WPH: the
+coordinator's record names the scratch copies of the same two texts, `S/reader/reports/WPF.interim1.md` (bf5932cc) and
+`WPF.interim2.md` = `WPF.md` (3e81208d); each pair is the same text with different line breaks. Every WPF line number
+below is of the repository file, 3aeb1e5c for the interim report and 958e18bf, the file now committed, for the
+revision; against bf5932cc or 3e81208d the numbers point elsewhere⟧, and `notes/reports/PHI-F.md` (0c75dbcc) was added.
+No input of H's transcription changed. I read WPF.md, both versions, for the interface (§2.6, §4.7 and finding F6), and
+PHI-F.md's summary for the state of 𝒞_f's inputs (§2.6).
 
 ## Summary
 
@@ -50,7 +58,9 @@ state of 𝒞_f's inputs (§2.6).
    - the record's rule row, its same-floor row and all four pins;
    - P-APPC2's printed pins: the rule row's in three cases, and the same-floor row's in (2, D*).
 
-   Every continuous field agrees within 4 units in the last place of the record's doubles (1.4·10⁻¹⁴ decades at most).
+   Every continuous field agrees with the record to 1.4·10⁻¹⁴ decades as `validate.py` compares, and to 1.07·10⁻¹⁴
+   (3 units in the last place of a double between 16 and 32) when the comparison's own logarithm is taken to 60
+   digits ⟦R-WPH: corrected; see §4.2⟧.
    With T5 formed from its coefficients (an instrumented copy of the evaluator, all four cases), H also reproduces η₀
    and the same rows and pins.
 5. **Findings (§4.8).**
@@ -69,7 +79,8 @@ state of 𝒞_f's inputs (§2.6).
      printed pins by 0.036 decades. A1 holds at the lowered targets. At these inputs the printed (1, D_A) pins are not
      met; holding them would need the proved letters to lower W by more than 0.6 decades.
 6. **Costs (§5).** H takes about 0.0024 CPU-seconds a row, so a proved re-pin on the candidate rows takes seconds per
-   case. A whole grid (195,300 rows a case) is about 8 CPU-minutes a case, streamed in a few rows of memory.
+   case. A whole grid (195,300 rows a case) is about 8 CPU-minutes a case, streamed with one row kept per distinct pin
+   of f (tens of MB) ⟦R-WPH: not "a few rows"; see §5⟧.
 7. **Left (§6).**
    - The proved inputs (§2.6, the table of what H needs), with W, S_F and S_M in one normalisation (F6).
    - The conditions H does not form: hypothesis (b), δ_w ≤ δ^Ξ, the data's η₀, and the certificates.
@@ -183,7 +194,11 @@ policy with these defaults (§2.4), every number exact.
 H checks, exactly: 𝔰₁ ≤ min(s_b, lower bound of c_*κ_m/2, lower bound of 𝔰_θ^Ξ); and (5/8) 𝔰₁ K₃/(1 − 𝔰₁) ≤ 𝔵^z < 1,
 with K₃ an upper bound and 𝔵^z the row's. The evaluator chooses 𝔰₁ freely (P23FREE, levelM_dz.py 2490–2521):
 s1 = min(smax, x/(0.625 K₃ + x)) over its 𝔵 grid, smax = min(s_b, c_*κ/2, capv), then xa = 0.625·s1·K₃/(1 − s1) and
-𝔵 = the least grid point at least xa − 10⁻¹⁵. That tolerance is the source of finding F1 (§4.8).
+𝔵 = the least grid point at least xa − 10⁻¹⁵. ⟦R-WPH: corrected.⟧ The source of finding F1 (§4.8) is the float 𝔰₁
+(levelM_dz.py 2498): on every row that fails, the double x/(0.625K₃ + x) lies above the exact value. On 15 of the 18
+such rows the float xa (2507) then exceeds the grid point by up to 2.2·10⁻¹⁶ and the tolerance at 2513 admits it; on
+the other 3 ((2, D*) c_r = 1 θ = 1; (1, D*) θ = 0.6875 at both c_r) the float xa equals the grid point and no
+tolerance is used.
 
 ### 1.5 The targets and the re-pin (P-APPC2)
 
@@ -447,6 +462,13 @@ The positive checks:
 
 Not tested by a selftest: the exponential at arguments outside the element targets' range (H uses it nowhere else),
 and overrides of the other policy keys (the shares of 𝔰₁ for ϱ and η₀, the halves of r, η₀ ≤ 𝔰₁/2, δ^Ξ as a number).
+⟦R-WPH: also not tested, though the code does each correctly on reading: (i) e^7.4 is compared to 10⁻¹⁵ relative, so
+the series' remainder bound 2·term·t and the directed squarings are not tested at their own precision (the reader's
+`S/rwph/tools/expcheck.py` checks exp_bounds and pow10_bounds against a 250-digit reference at 19 points: every
+enclosure contains it); (ii) the checks of 1/3 and of a product and sum, and two of the four values given to
+`_rnd` (2/7·10¹³ and −5/11·10⁻⁷), take its exact branch (denominator within 64 bits, numerator within 320), so they
+exercise no rounding; (iii) nothing plants a budget taken at the upper end in place of the lower, which the
+float-tolerance comparisons would not see.⟧
 
 ## 4. Validation against the evaluator, case by case
 
@@ -473,7 +495,9 @@ Some fields reconstruct an input, so reproducing them is a round trip and not a 
 (η₀), f18 and f19. The other fields are independent tests of what H forms from the inputs:
 - f14 (η) and f21 (the evaluator's xa = (5/8)𝔰₁K₃/(1 − 𝔰₁));
 - f12 ((ln ε_cl − ln ε_*)/LN), which tests K_c, K_a, ε_cl and ε_*;
-- f1 (log₁₀ f) and f15 (rt1, the term with ε̄, 𝒞_ϱε and c_εMη₀);
+- f1 (log₁₀ f) and f15 (rt1, the term with ε̄, 𝒞_ϱε and c_εMη₀) ⟦R-WPH: where the closing binds (both D_A cases),
+  f = sp·ε_cl/𝒞_f and 𝒞_f is rebuilt from f20, so f1 = f20 + log₁₀(2sp) and tests only sp and which term binds; f1
+  is an independent test of ε_* in D*⟧;
 - f2 (log₁₀ ϱ), f0 (min) and f3 (the binding term of ϱ);
 - the rule row, the same-floor row and the pins.
 
@@ -494,11 +518,16 @@ tables below are formatted from those files by `mkreport.py`.
 In all four cases, at both c_r, H's rule row and same-floor row are the record's, and their pins equal the record's
 pins to the last digit. At c_r = 1 the printed pins of P-APPC2 (1239–1242, and 1249–1250 for (2, D_A)) are the rule
 row's in (1, D_A), (1, D*) and (2, D_A) and the same-floor row's in (2, D*), as P-APPC2 1359–1364 says. Every
-continuous field H forms agrees with the record within 4 units in the last place of the record's doubles (an ulp of a
-number between 16 and 32 is 3.6·10⁻¹⁵): at most 1.4·10⁻¹⁴ decades in a logarithm, 1.1·10⁻¹⁶ in 𝔵. The binding term
-of ϱ is the same on every row. The differences are signed both ways, row by row, and are the evaluator's double
-rounding in its logarithms and exponentials; H's numbers are enclosures at 320 bits, so none of the differences is
-H's. Every pin clears its grid point by at least 5.3·10⁻⁴ decades (c_r = 1) and 8.1·10⁻⁴ (c_r = 0.1), so neither
+continuous field H forms agrees with the record to at most 1.4·10⁻¹⁴ decades in a logarithm and 1.1·10⁻¹⁶ in 𝔵, as
+`validate.py` compares. The binding term of ϱ is the same on every row. ⟦R-WPH: corrected.⟧ `validate.py` takes
+log₁₀ of H's lower ends as log₁₀(numerator) − log₁₀(denominator) in doubles (h.py 668–670), which errs by up to
+1.39·10⁻¹⁴ on these rows, the size of the differences themselves. With that logarithm taken to 60 digits and rounded
+once (`S/rwph/code_fix/wph/validate.py`), the largest difference is 1.07·10⁻¹⁴ (f0, f1, f2, f15: 3 units in the last
+place of a double between 16 and 32), f12 4.2·10⁻¹⁵, f16, f17 and f20 3.6·10⁻¹⁵, and every row, pin and verdict is
+unchanged. Those residuals are the evaluator's double rounding; H's numbers are enclosures at 320 bits. f12, the
+difference of two logarithms near 20, sits near zero in some rows (−0.049 at (1, D_A) θ = 0.625), so a residual there
+is many units in the last place of its own value. The rule-row and same-floor pins clear their grid points by at
+least 5.29·10⁻⁴ decades (c_r = 1) and 8.08·10⁻⁴ (c_r = 0.1), and every row's pins by at least 1.5·10⁻⁴, so neither
 the float rounding nor fl2's tolerance (F2) moves a pin here.
 
 #### Rows, pins and margins, c_r = 1 (the text's form)
@@ -681,14 +710,16 @@ record's in every case, at both c_r.
 
 ### 4.7 W's normalisation (F6), and WPF's W at (1, D_A)
 
-The evaluator multiplies W by qm_ = max(q₂, q₃), YQ's factor for the row's 𝔶-scale (levelM_dz.py 808–813, 830–835,
-2557), and S_F by the same factor (2542). Its LSUP (2265) is formed before the loop over the 𝔶-scale s_ (2539). On every
-rule row the records carry s_ = 1, where log₁₀ qm_ is −1.389 in (1, D_A), −1.520 in (2, D*), −1.639 in (1, D*) and
-−1.270 in (2, D_A) (record field 26, read). WPF's interim report (repository md5 3aeb1e5c, lines 61, 134–135, 552)
-reproduced LSUP's node maximum exactly, read qm_ as "the ν⁻² terms of 6314" and left it out of W. Its revision of
-2026-12-11 (958e18bf, lines 29–30, 64–65, 138–140, 557–559 and §4.1a at 599–610) withdraws that reading: qm_ is the leaf
-factor C_(E,0)(𝔶)/C_(E,0)(1,1) and part of W, and PORT-B's face constants carry C_(E,0)(𝔶) themselves. That is the
-normalisation in which H reproduces the records. The first table measures what the interim reading would have done.
+The evaluator multiplies W by qm_ = max(q₂, q₃), YQ's factor for the row's 𝔶-scale (levelM_dz.py 806–813
+⟦R-WPH: CSH is at 806⟧, 830–835, 2557), and S_F by the same factor (2542). Its LSUP (2265) is formed before the loop
+over the 𝔶-scale s_ (2539). On every rule row the records carry s_ = 1, where log₁₀ qm_ is −1.389 in (1, D_A), −1.520 in
+(2, D*), −1.639 in (1, D*) and −1.270 in (2, D_A) (record field 26, read). WPF's interim report (repository md5
+3aeb1e5c, lines 61, 134–135, 552 of that file; ⟦R-WPH: the coordinator's bf5932cc is the scratch copy of the same text,
+where these lines are others⟧) reproduced LSUP's node maximum exactly, read qm_ as "the ν⁻² terms of 6314" and left it
+out of W. Its revision of 2026-12-11 (958e18bf, lines 29–30, 64–65, 138–140, 557–559 and §4.1a at 599–610) withdraws
+that reading: qm_ is the leaf factor C_(E,0)(𝔶)/C_(E,0)(1,1) and part of W, and PORT-B's face constants carry C_(E,0)(𝔶)
+themselves. That is the normalisation in which H reproduces the records. The first table measures what the interim
+reading would have done.
 
 `wnorm.py` reruns H on the records' rows (c_r = 1) with W divided by qm_ and S_F, S_M as recorded. Each variant is run
 at the rows' own splits and again with every row swept over the fifteen splits; the two agree in every case. Computed,
@@ -729,19 +760,29 @@ pins to the coordinator. On the rule row alone; other rows need W measured at th
 picks may change (with the +0.0499 applied to every row as if uniform, the rule moves to θ = 0.625 and the pins become
 −20.27 / −20.63).
 
+⟦R-WPH, FLOAT: what the lowered ϱ pin does to the production's margin (PREFLIGHT §8). The element targets are
+ϱ_ij = ϱ_t/(2𝒢^ϱ_ij) with 𝒢^ϱ_ij formed with 1 in place of μ on the element's chart (P-APPC2 1216–1222), so they
+move one for one with the pin: 0.62 decades here, the pin's fall. From the present pin, element (2,1)'s margin over
+the expected B₃ ≈ 1.2·10⁻²⁴ goes from 1.26 to 0.64 (PREFLIGHT's line for −21.09), 0.37 after R-PHI-C's allowance of
+up to 0.27. PREFLIGHT's 0.78 is at RC7cr's rule row (θ 0.75, 𝔵 0.17, ϱ_t −20.94121, the text's faces and C7's
+changes), a leaf where W was not measured; if the same 0.618 passed there, the pin would be −21.56 and the margin
+0.17 (0.15 if the whole 0.6314 passed), and with the allowance −0.10 to −0.12: the expected own part would then
+exceed ϱ_21. The p = 52 floor keeps about one decade (1.86 → 1.25, 0.98 with the allowance).⟧
+
 ### 4.8 Differences and findings
 
-Every difference between H and the records is in §4.2's tables: signed, at most 4 units in the last place, and the
-evaluator's float rounding. None moves a row or a pin. The findings are:
+Every difference between H and the records is in §4.2's tables: signed, at most 1.4·10⁻¹⁴ decades as compared
+and 1.07·10⁻¹⁴ when the comparison is exact, and then the evaluator's float rounding ⟦R-WPH: corrected;
+§4.2⟧. None moves a row or a pin. The findings are:
 
 | # | finding | size | attributed to |
 |---|---|---|---|
-| F1 | The evaluator's 𝔰₁ does not satisfy the 𝔵 condition of eq:tl5-hfxi-x (87:9969–9970), (5/8)𝔰₁K₃/(1 − 𝔰₁) ≤ 𝔵^z, exactly, on rows it records: at c_r = 1, θ = 0.875 and 1 in (1, D_A); 0.5, 0.6875, 0.75, 0.875 and 1 in (2, D*), the optimum among them; 0.6875 in (1, D*); 0.625, 0.875 and 1 in (2, D_A). It forms 𝔰₁ = 𝔵/(0.625K₃ + 𝔵) in floats and then accepts the least grid 𝔵 at least xa − 10⁻¹⁵ (levelM_dz.py 2513). No printed row is affected. Lowering 𝔰₁ to the boundary moves no pin (§4.5). | excess 2·10⁻¹⁸ to 1.3·10⁻¹⁶ in 𝔵; replacing 𝔰₁ by `s1_choice` at 12 digits changes it by at most 4.0·10⁻¹² (relative) and log₁₀ f, log₁₀ ϱ by at most 1.7·10⁻¹²; no pin moves | the evaluator |
-| F2 | R-PREFLIGHT's fl2(v) = ⌊100v + 10⁻⁹⌋/100 (R-PREFLIGHT 412) rounds a value within 10⁻¹¹ decades below a grid point up to that point, which is the wrong side for a target that must be a lower bound. H uses the exact floor. It does not act here: every pin clears its grid point by at least 5.3·10⁻⁴ decades. | 10⁻¹¹ decades; no pin affected | R-PREFLIGHT (the review's procedure) |
+| F1 | The evaluator's 𝔰₁ does not satisfy the 𝔵 condition of eq:tl5-hfxi-x (87:9969–9970), (5/8)𝔰₁K₃/(1 − 𝔰₁) ≤ 𝔵^z, exactly, on rows it records: at c_r = 1, θ = 0.875 and 1 in (1, D_A); 0.5, 0.6875, 0.75, 0.875 and 1 in (2, D*), the optimum among them; 0.6875 in (1, D*); 0.625, 0.875 and 1 in (2, D_A). It forms 𝔰₁ = 𝔵/(0.625K₃ + 𝔵) in floats (levelM_dz.py 2498), above the exact value on every such row, and then accepts the least grid 𝔵 at least xa − 10⁻¹⁵ (2513); ⟦R-WPH: the tolerance admits the grid point on 15 of the 18 rows at both c_r; on 3 the float xa (2507) equals it⟧. No printed row is affected. Lowering 𝔰₁ to the boundary moves no pin (§4.5). | excess 2·10⁻¹⁸ to 1.3·10⁻¹⁶ in 𝔵; replacing 𝔰₁ by `s1_choice` at 12 digits changes it by at most 4.0·10⁻¹² (relative) and log₁₀ f, log₁₀ ϱ by at most 1.7·10⁻¹²; no pin moves | the evaluator |
+| F2 | R-PREFLIGHT's fl2(v) = ⌊100v + 10⁻⁹⌋/100 (R-PREFLIGHT 412) rounds a value within 10⁻¹¹ decades below a grid point up to that point, which is the wrong side for a target that must be a lower bound. H uses the exact floor. It does not act here: every rule-row and same-floor pin clears its grid point by at least 5.29·10⁻⁴ decades, and every row's by 1.5·10⁻⁴ ⟦R-WPH: "5.3·10⁻⁴" was the measured 5.290·10⁻⁴ rounded up⟧. | 10⁻¹¹ decades; no pin affected | R-PREFLIGHT (the review's procedure) |
 | F3 | P-APPC2 1231–1234 defines the targets as "one tenth of the bound that its closing needs", but the bound depends on how the closing's budget is split, and the appendix does not state the split: what sp divides, the 1/10 margin with √0.9 in ε_*, δ^Ξ = ε̄, the shares 1/2, 1/4, 1/4 of 𝔰₁, η₀ ≤ 𝔰₁/2 and the halves of r. These are S-RIG's (74–83) and the evaluator's (2566–2586). H takes them as an explicit policy (§2.4). | the pins depend on it at the level of the whole budget | the appendix |
 | F4 | SCOPE-R row M5 (194) says δ_w's budget runs "through the split sp". In the chain δ^Ξ = ε̄ in full, not a share of it, and sp splits ε̄ between f and ϱ only (§1.3). | wording | SCOPE-R |
 | F5 | The chain gives 𝔰_*^ℵ ≤ 𝔰₁ at the bounds, with equality possible if every budget is tight at once; the theorem needs strict inequality (87:11991). At the targets it is strict with room (𝔰_*/𝔰₁ ≤ 0.517 (0.737–0.739 at the bounds) at the four rule rows). H checks it strictly at both. | none on these rows | the chain (S-RIG), a remark |
-| F6 | W's normalisation, between the evaluator and WP-F's interim report; **withdrawn on WP-F's side by its revision of 2026-12-11.** The evaluator's ε_* uses lsupW = LSUP[xl] + ln qm_ (levelM_dz.py 2557), where qm_ = max(q₂, q₃) is YQ's factor for the row's 𝔶-scale s_ (830–835), q_r = (C2(RK(r), 𝔶₀, 𝔶₁)/C2(RK(r), 1, 1))^(1/2) (808–813); the same qm_ multiplies S_F (2542). LSUP (2265) is formed before the loop over s_ (2539), so the 𝔶-scale reaches W only through qm_. H reproduces the records only with W in that normalisation. WPF's interim report (repository md5 3aeb1e5c, lines 61, 134–135, 552; bf5932cc in S/reader/reports) read qm_ as "the ν⁻² terms of 6314" and left it out of W; in the code it is a factor, and the ν⁻² terms enter the chain separately as 𝔰₁/L_ϱ and 𝔰₁/L_η (2575–2577). WPF's revision (958e18bf, lines 29–30, 64–65, 138–140, 557–559, §4.1a 599–610) corrects this: qm_ = C_(E,0)(𝔶)/C_(E,0)(1,1) is part of W, and PORT-B's face constants carry C_(E,0)(𝔶) themselves. What remains is the interface rule: S_F and S_M must be formed with the same 𝔶 (§6 item 2). | had W been taken without qm_ beside the evaluator's S_F and S_M (computed, FLOAT, on the records' rows): f's pin −1.34, −1.52, −1.64, −1.25 decades in (1, D_A), (2, D*), (1, D*), (2, D_A) (§4.7) | WP-F's interim report, corrected by WP-F; H's measurement confirms that the corrected normalisation is the one the records need |
+| F6 | W's normalisation, between the evaluator and WP-F's interim report; **withdrawn on WP-F's side by its revision of 2026-12-11.** The evaluator's ε_* uses lsupW = LSUP[xl] + ln qm_ (levelM_dz.py 2557), where qm_ = max(q₂, q₃) is YQ's factor for the row's 𝔶-scale s_ (830–835), q_r = (C2(RK(r), 𝔶₀, 𝔶₁)/C2(RK(r), 1, 1))^(1/2) (806–813); the same qm_ multiplies S_F (2542). LSUP (2265) is formed before the loop over s_ (2539), so the 𝔶-scale reaches W only through qm_. H reproduces the records only with W in that normalisation. WPF's interim report (repository md5 3aeb1e5c, lines 61, 134–135, 552 of that file; its scratch copy, bf5932cc in S/reader/reports, has the same text on other lines ⟦R-WPH⟧) read qm_ as "the ν⁻² terms of 6314" and left it out of W; in the code it is a factor, and the ν⁻² terms enter the chain separately as 𝔰₁/L_ϱ and 𝔰₁/L_η (2576 and 2574 ⟦R-WPH: not 2575–2577⟧). WPF's revision (958e18bf, the file now committed, lines 29–30, 64–65, 138–140, 557–559, §4.1a 599–610; ⟦R-WPH: the coordinator's 3e81208d is its scratch copy, same text on other lines⟧) corrects this: qm_ = C_(E,0)(𝔶)/C_(E,0)(1,1) is part of W, and PORT-B's face constants carry C_(E,0)(𝔶) themselves. What remains is the interface rule: S_F and S_M must be formed with the same 𝔶 (§6 item 2). | had W been taken without qm_ beside the evaluator's S_F and S_M (computed, FLOAT, on the records' rows): f's pin −1.34, −1.52, −1.64, −1.25 decades in (1, D_A), (2, D*), (1, D*), (2, D_A) (§4.7) | WP-F's interim report, corrected by WP-F; H's measurement confirms that the corrected normalisation is the one the records need |
 | N1 | None of the chain's names (R₀, r_M0, L_η, R_ϱ, r_Mϱ, L_ϱ, 𝒞_ϱε, c_εM, c_r, r, sp, ε̄) occurs in chapter 87; §1.2 identifies each as a coefficient of a quantity the text defines. P-APPC2 1358–1359 says it uses "the evaluation's names where the text has none". | – | the text and appendix, a note |
 | N2 | ε_M in its base form (87:4994) has a term in ϱ²; from index s on (5847, 6312, 7199) it is ϱη₀ times one integral, the form H and the evaluator use. | – | a note on the text |
 | N3 | The c_r = 0.1 rows are a hypothetical of the evaluator; A1 with the text's 𝒞_ϱε fails its margin at the bounds in (1, D_A) and (2, D_A) (4AB ≤ 0.10037 there, against 1/10). | – | the evaluator, a note |
@@ -761,6 +802,9 @@ H itself (`cost.py`, on two validation cases, each swept over r ∈ {10⁻³, 3�
 | (1, D_A), c_r = 1 | 0.0008 s/row | 0.0024 s/row | 0.0018 s/row | 1.1 s CPU, 25 MB peak |
 | (2, D*), c_r = 1 | 0.0009 s/row | 0.0024 s/row | 0.0018 s/row | 1.1 s CPU, 25 MB peak |
 
+⟦R-WPH: `cost.log` of that run has 0.0026 s/row for (2, D*) and 0.0020 at 128 bits in both cases; the reader's rerun
+gave 0.0025 and 0.0025, and 0.0019 and 0.0017 at 128 bits (load noise; the estimates below stand).⟧
+
 At 128 bits the rule row and both pins are the same as at 320 bits in both cases. The default stays 320; 128 is
 enough for these magnitudes but has not been checked against a planted near-tie. The per-row figures of the
 2026-12-06 run were 0.0037–0.0041 s/row under heavier load; the work is the same.
@@ -778,8 +822,10 @@ For the proved run:
   rows, about 0.5 CPU-seconds per case at 320 bits, a few seconds for all four cases. (computed above)
 - **On COMB27's whole grid**: 7 θ × 5 s_b × 6 ϑ₂ × 31 𝔵^z × 2 r × 15 sp = 195,300 rows per case at c_r = 1, about
   470 CPU-seconds per case at 320 bits and about half an hour for four cases (estimated from the per-row figure).
-  `run_case` would hold about 36 kB a row, some 7 GB (estimated from the 25 MB peak for 2 × 210 rows, less the
-  interpreter); `run_blocked` (§2.7) holds a few rows, so the memory is the interpreter's.
+  `run_case` would hold about 16 kB a row, some 3.0 GB, above the 2.5 GB limit ⟦R-WPH: measured with tracemalloc on
+  210 rows (16.2 kB a row retained); the 36 kB and 7 GB came from a peak that holds three result lists⟧; `run_blocked`
+  (§2.7) keeps the rule row and one row per distinct pin of f under each setting of `rule_over` ⟦R-WPH: 53 and 98 of
+  210 rows in the two cases measured; on a grid at most about 200 rows a decade of f's spread, tens of MB⟧.
 - In either shape H is a small part of the run. The constants are the cost: each candidate row needs every upper and
   lower bound of §2.6 at its (μ, θ, s_b, 𝔵^z, ϑ₁, ϑ₂, 𝔰₁), from the other packages.
 
