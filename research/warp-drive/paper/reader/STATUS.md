@@ -201,12 +201,12 @@ in W-DEC's order only; and with every cost counted at the rule row's leaf (the l
 WPE's depth-2 rate cost, added as separate shifts) the margin there is −0.10 decades, +0.17 without the allowance (FLOAT
 throughout). A joint run through H, with the lowest W and the rates together, is what would settle the sign.
 
-**Running (2026-12-11, 14:42 UTC).** WPE-K, which looks for rates admissible between the nodes at less cost in φ than
+**Running (2026-12-11, 19:16 UTC).** WPE-K, which looks for rates admissible between the nodes at less cost in φ than
 the fit on cells, and measures κ and κ′ (the text leaves them in (0, 1/4]). W-L2, which takes the remaining levers on W
 (the first-order family with L per face, ζ₁ from the order-2 enclosures, K_rec^r per cover cell) and runs W and the
 rates together through H at (1, D_A). The two runs:
-- The reference rerun s1C_r (layout B, M = 184): 16 of 30 columns done (the sixteenth at 13:28 UTC, with its
-  checkpoint), 3.7 to 6.5 h per column over the last five, with the load.
+- The reference rerun s1C_r (layout B, M = 184): 17 of 30 columns done (the seventeenth at 17:35 UTC, with its
+  checkpoint; 4.0 h), 3.7 to 6.5 h per column over the last six, with the load.
 - Production of (1, D_A). Segment 0 is done (480 cells in 33.8 h; element file 1.12 GB): the hand-off check and the
   element file's checksum pass, and the hand-off agrees with the quad-double reference to 7 × 10⁻⁴² (its accuracy). The
   cell criterion (every cell's defect before its last correction at most 10⁻⁵⁷) fails at three cells of column 15, at
@@ -224,15 +224,18 @@ rates together through H at (1, D_A). The two runs:
   evidence, the relabelling record, and the element file in 95 MB parts), and so is segment 1 (columns 16 to 23;
   a87b093: the hand-off, its checks, and the element file, 0.52 GB, in 95 MB parts). All three of its checks pass, the
   cell criterion among them: its worst cell is at 2.6 × 10⁻⁷⁰ against 10⁻⁵⁷, the gain per outer step between 3.1 and
-  12.9 decades (median 9.4), so the counts (9, 50) cured column 15's shortfall. Segment 2 has run since 11:09 UTC. On
-  the author's instruction (2026-12-11, notes/DECISIONS.md) the element files are moved to the checkpoint branch rather
-  than deleted: once the branch on GitHub is checked to hold a segment's file, its local copies are removed (segments 0
-  and 1 done, free disk 3.6 → 6.7 GB; the finishing step does it for each later segment), and the assembly restores them
-  from the branch. A watcher checks and pushes each of segments 1 to 5 as it ends and starts the next; it stops at a
-  failing check, since the remedy is a decision. Segment 1 slowed from about 9 cells an hour to about 4 once the agents'
-  jobs ran, because it had been launched at their scheduling priority; since 13:55 UTC it runs at the reference run's
-  (about 1.7 cores each, the agents' jobs sharing the rest), as the author's decision that the two share the cores
-  intends, and later segments start the same way.
+  12.9 decades (median 9.4), so the counts (9, 50) cured column 15's shortfall. Segment 2 is done too (columns 24 to 27,
+  120 cells in 6.9 h; ce86f26 and 067d0d8: the hand-off, its checks, and the element file, 0.15 GB). All three of its
+  checks pass: its worst cell is at 8.4 × 10⁻⁶⁹ against 10⁻⁵⁷, the gain per outer step between 3.0 and 12.7 decades
+  (median 9.3). Segment 3 (columns 28 and 29) has run since 18:04 UTC. On the author's instruction (2026-12-11,
+  notes/DECISIONS.md) the element files are moved to the checkpoint branch rather than deleted: once the branch on
+  GitHub is checked to hold a segment's file, its local copies are removed (segments 0 and 1 by hand, free disk 3.6 →
+  6.7 GB; segment 2 by the finishing step, as each later segment will be), and the assembly restores them from the
+  branch. A watcher checks and pushes each of segments 1 to 5 as it ends and starts the next; it stops at a failing
+  check, since the remedy is a decision. Segment 1 slowed from about 9 cells an hour to about 4 once the agents' jobs
+  ran, because it had been launched at their scheduling priority; since 13:55 UTC it runs at the reference run's (about
+  1.7 cores each, the agents' jobs sharing the rest), as the author's decision that the two share the cores intends, and
+  later segments start the same way.
 
 **Done since 13:35.** R-PREFLIGHT (notes/reviews/R-PREFLIGHT.md): confirmed with the fixed copy, adopted as
 notes/reports/PREFLIGHT.md; three major findings, all on (1, D_A). PREFLIGHT's faces on τ-slabs missed the inner face's
