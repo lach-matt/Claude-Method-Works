@@ -1,5 +1,9 @@
 # WPF: the first-order constants, the recovery and W at index ℵ, built on stub letters
 
+*Fixed copy by R-WPF, 2026-12-11, of `notes/reports/WPF.md` (md5 8117a7a4). The corrections are those of the review
+`S/reader/reviews/R-WPF.md` (M1, m1, n1–n7); every changed passage is marked [R-WPF]. No figure of WPF's runs is
+altered; the (1, D*) rerun with the text's 𝔤₁ is added in §4.3a.*
+
 Builder WPF, 2026-12-06, completed 2026-12-11, for the reader's edition of "Five-Dimensional Vaidya Black Holes as
 High-Frequency Limits of Vacuum Spacetimes". Scope: work package F of SCOPE-R (`S/reader/reports/SCOPE-R.md`, md5
 3b66c0ee). That covers ϖ₁ and ϖ′, α^(j,ν′,ℵ), the k₁ family with G6's 𝔞_o and 𝔞_i, the 𝔩's and 𝔞_𝔄 families, the C₁
@@ -78,11 +82,11 @@ the usage pause) and resumed on 2026-12-11; every case is now in.
        set).
      In D* the small total is the difference of two large terms.
    - **With PORT-B's proved letter-free parts** (letters still FLOAT), W rises in every case: by +0.58, +0.80, +0.70 and
-     +0.86 decades over the stub's text W (the third at six query levels; +0.77 at three). At 1,000 nodes per case every
-     letter-free quantity rises and none falls (the entry by +0.12 to +0.91 decades). Neither side is in error: PORT-B
-     encloses over cells at its own choices, the evaluator evaluates at points at its own. The rise was not decomposed.
-     In D* PORT-B's query does not converge in six levels (last fall 0.018 and 0.025 decades), so those two values are
-     upper bounds whose distance to the supremum is unknown.
+     +0.85 [R-WPF] decades over the stub's text W (the third at six query levels; +0.77 at three). At 1,000 nodes per
+     case every letter-free quantity rises and none falls (the entry by +0.12 to +0.91 decades). Neither side is in
+     error: PORT-B encloses over cells at its own choices, the evaluator evaluates at points at its own. The rise was
+     not decomposed. In D* PORT-B's query does not converge in six levels (last fall 0.018 and 0.025 decades), so those
+     two values are upper bounds whose distance to the supremum is unknown.
 5. **Costs (§5).** The work is cheap once the dump exists:
    - the evaluator dumps: 123–234 s CPU, 11–23 min wall at load 9, peak RSS 1.0–1.9 GB ((1, D_A): not recorded, about
      33 min wall);
@@ -129,6 +133,8 @@ The entry, traced from its first form to index ℵ:
 | step | line | what changes |
 |---|---|---|
 | lem:tl5-hfv-rec | 6415 | C_P^v := 2 max(2C_S, C₁, 𝔨_rec) |
+| lem:tl5-hfy-abs | 6581 | the factor 2 in front of the maxima defining C_P^v by 1/(1 − 𝔵) [R-WPF] |
+| lem:tl5-hfz-abs | 6702 | 𝔵^z in place of 𝔵 (𝔰 ≤ 𝔰₁^v), so (1 − 𝔵^z)⁻¹ in front [R-WPF] |
 | def:tl5-hff-constants | 7968–7970 | C_P⁰ := max(𝔤₁C_S^h, C_S^f) in place of 𝔤₁C_S^l (the 2C_S site) |
 | def:tl5-hfr-constants | 8683, 8688–8689 | 𝔨_rec^r := C₁^υ + 𝔷₁^υμ^(1/2)C₁^r + 𝔷₂^υμC_S^h + (1 − 𝔰₁^v)⁻¹μ𝔯_♯C_S^h in place of 𝔨_rec^k in C_P^v |
 | def:tl5-hfpsi-constants | 9566–9568 | (1 − 𝔵^ψ_q)⁻¹ in place of (1 − 𝔵^z)⁻¹ in front of the maxima defining C_P^v; 𝔵^ψ_q := 𝔵^ψ(ν), ν = μ^θ (9510) |
@@ -248,7 +254,9 @@ on 𝔵^ψ, 𝔵^Π < 1.
 | 𝔨_dir^Λ | 11651–11653 | in place of 𝔨_dir in 𝔟_Π, Σ^Π, s_Π (eq:tl5-hflambda-kdir, PORT-B's Λ2) |
 
 `wpf.c1_bracket` is the bracket under the supremum without C_(E,0)²𝔴₀⁶𝔳₀⁶; PORT-B's `entry_pi2` integrates it over the
-face (the face tables, the supremum and C_(E,0) are PORT-B's, unchanged).
+face (the face tables, the supremum and C_(E,0) are PORT-B's, unchanged). The bracket is evaluated with ℓ_γ = 0
+(validate.py; PORT-B's `entry_pi2`, line 129), the text's value when the forms are constant along the curves (9165,
+9231). [R-WPF]
 
 ### 1.7 F8 and F9
 
@@ -256,7 +264,7 @@ face (the face tables, the supremum and C_(E,0) are PORT-B's, unchanged).
 |---|---|---|
 | 𝔨_rec^r | 8683 | C₁^υ + 𝔷₁^υμ^(1/2)C₁^r + 𝔷₂^υμC_S^h + (1 − 𝔰₁^v)⁻¹μ𝔯_♯C_S^h, υ = υ(p), 𝔥 = 𝔰₁^v (8676–8677) |
 | at index ℵ | 9824–9826, 10971–10974, 11355–11357, 11651–11654, 11961–11964 | 𝔰₁ for 𝔰₁^v; C₁^(υ,Π) and C₁^Π for C₁^υ and C₁^r; C_S^(h,Ω); 𝔨_dir^Λ; α^ℵ |
-| C_P⁰ | 7968, 11356–11357 | max(𝔤₁C_S^(h,Ω), C_S^(f,Ω)) |
+| C_P⁰ | 7968, 11356–11357 | max(𝔤₁C_S^(h,Ω), C_S^(f,Ω)), 𝔤₁ := 1 + 2𝔰_♭ (5623), 𝔰_♭ the case's s_b [R-WPF] |
 | entry | 6415, 9566–9568 | (1 − 𝔵^ψ_q)⁻¹ max(C_P⁰, C₁, 𝔨_rec) |
 | W | 6314, 6419, 6433–6434 | sup_(D^κ) μ^(−2)e^(φ/2) E |
 
@@ -317,6 +325,11 @@ intervals; T3 checks it against an independent bisection of inf_υ K_♯^υ.
    Gauss x nodes. It is wrapped as PORT-B's `entry_pi2.Provider(name, 'FLOAT', source, cells=f)` with f(boxes) →
    (up, lo), so the proved letters replace it without any change to the machinery. A check at 200 node boxes, one node
    each, returns the node values exactly (logged in every run).
+   [R-WPF] Before locating a cell's block, `_rng` shrinks the cell by 10⁻⁹(1 + max|grid|) at each end, so that a node
+   box maps to its own node; a cell whose edge lies within that distance inside a node gets the block starting (or
+   ending) at that node, and the node beyond is not read. For a FLOAT stub this is negligible. The map check tests the
+   chart mapping and the block lookup of one of the four cell providers (`alphaA`) at zero-width cells; it does not
+   test cells of positive width or the other three providers (they share the reader and the mapping).
 
 **The interface a proved provider must meet** is PORT-B's `Provider`:
 - `up(boxes)` / `lo(boxes)` per chart cell, or `scalar=(lo, up)` for a per-case number;
@@ -339,7 +352,8 @@ This is the method of RIG-S3's bnbW.py, rebuilt on SLAB-G's exact geometry:
   - the grid nodes inside D^κ;
   - every vertex of the clipped polygons of all cells, initial and new.
 
-  Each is evaluated with the exact φ (rounded down) and the lower end of the entry.
+  Each is evaluated with the exact φ (rounded down) and the lower end of the entry; the last two products are rounded to
+  nearest, not down, so L can exceed the attained value by about two ulps, far inside every slack reported. [R-WPF]
 - **Split.** A cell whose upper bound exceeds L(1 + tol) is split in four at its (u, v) midpoints.
 - **Stopping.** The loop stops on tolerance, levels, cell count, a CPU budget, or when no cell can be split. **U, the
   largest upper bound over the current leaves, is returned under every one of these rules.** The leaves always cover
@@ -358,6 +372,11 @@ Everything letter-free is PORT-B's and unchanged (PROVED for the stated choices)
 - ∂_γ, ∂_γ^1, 𝔨_dir and 𝔨_dir^Λ, 𝔨_𝒳, K_rec^r, \|D̂∂_γ\|, 𝔨₂′, 𝔨₂^j, R⁻³;
 - 𝔷′, 𝔯_♯, 𝔷₁^υ, 𝔷₂^υ at the equaliser υ₀(p);
 - the 𝔲₁ rule, 𝔥 = 2·10⁻⁴ (≥ every leaf's 𝔰₁, asserted), 𝔶₀^h, rule C, Z₀ = 6.7.
+- [R-WPF] 𝔤₁: PORT-B's `EntryP0` forms (1 + 2·sflat)(1 + 2u) (`entry_p0.py` line 26), and `wpfrun.py` (line 274) and
+  `wpfnodes.py` (line 27) pass sflat = 3·10⁻⁴ in every case. That is the text's 𝔰_♭ at (1, D_A) only: at the seed-2
+  cases (𝔰_♭ = 10⁻⁴) the run's 𝔤₁ = 1.0006 is above the text's 1.0002 (valid, larger); at (1, D*) (𝔰_♭ = 10⁻³) it is
+  below the text's 1.002, so there the 𝔤₁C_S^h branch is 6.07·10⁻⁴ decades short of the text's. No W moves (§4.3a,
+  §4.5); `S/rwpf/code_fix/` passes the case's 𝔰_♭.
 
 WPF's changes:
 - The four letter or coupling quantities PORT-B carried as stand-ins become cell providers in their ℵ forms:
@@ -436,7 +455,8 @@ Each test has a reason and a negative control: a planted error that the test mus
 T6's ten mutants:
 1. ϖ′ with 35 for 36;
 2. K_rec^r with 2𝔨_tr⁴ for 3𝔨_tr⁴;
-3. k₁^p without (1 − 𝔰₁)⁻¹;
+3. k₁^p without (1 − 𝔰₁)⁻¹ (measured on the row whose α is validate's inversion of K1M, so an error shared by
+   `wpf.k1_p` and that inversion would pass; the row with the text's α^ℵ is the independent one [R-WPF]);
 4. 𝔩_J^Θ with (42n)^(1/2) for (43n)^(1/2);
 5. 𝔨_rec with μ for μ^(1/2) on 𝔷₁;
 6. the entry with 𝔵_q² for 𝔵_q;
@@ -444,6 +464,12 @@ T6's ten mutants:
 8. the family with r^(1/2) for (r/2)^(1/2);
 9. the C₁ bracket with max(𝔟_o, 𝔟_Π) for min;
 10. 𝔞_o with 𝔣₁ for 𝔣₀.
+
+[R-WPF] Not covered by any test: by T6, 𝔩^Π, 𝔩^(∂′), 𝔩^Ω, k₁^r against an independent evaluator array, k₁^s, k₁^z,
+k₁^(j,μ), ϖ₁, the plain α, the second family form (11916), 𝔞_i, 𝔣₂^o and 𝔣₂^i; the lower end of `bnbw.py` (T7 checks
+U, never that L is a value); and in `wpfrun.py` everything beyond the stub map check: the per-case inputs passed to
+PORT-B (𝔰_♭, 𝔥, the υ rule), the ℵ-family patch of `ells` and the node stage. The 𝔰_♭ slip passed every test for that
+reason.
 
 ### 3.1 Results at (1, D_A) (`out/selftest_s1_A.json`)
 
@@ -518,10 +544,10 @@ Dump: `wpfdump_s1_-2.0_mu1e-05_t0.00561258_0.03_sb0.0003_th0.6875_x0.2_s1.npz`, 
 | 𝔨_tr² (8473) | 1 | to 1e-15 | 0 | none (rounding) |
 | K_rec^r (8486–8487) | 13320 | to 5e-15 | 0 | none (rounding) |
 | 𝔯_♯ (6627) | 13320 | to 4e-16 | 0 | none (rounding) |
-| k₁^(N−1,μ,p) (6865) | 13320 | to 2e-15 | 0 | none (rounding) |
-| k₁^(N−1,μ,p) with the text's α^ℵ | 13320 | to 3e-15 | 0 | none (rounding) |
+| k₁^(N−1,μ,p) (6865), α from K1M by validate's inversion: consistency, not independent [R-WPF] | 13320 | to 2e-15 | 0 | none (rounding) |
+| k₁^(N−1,μ,p) with the text's α^ℵ (independent of K1M's inversion) | 13320 | to 3e-15 | 0 | none (rounding) |
 | k₁^(N−1,ν,p) | 13320 | to 3e-15 | 0 | none (rounding) |
-| k₁^(N−1,μ,r) (8544) | 13320 | to 9e-16 | 0 | none (rounding) |
+| k₁^(N−1,μ,r) (8544), against K1M − KSK(1 + μ^(1/2)DZP) + KRR(1 + μ^(1/2)DZP), built here from K1M: consistency [R-WPF] | 13320 | to 9e-16 | 0 | none (rounding) |
 | 𝔩_D^Θ, n = 1 (10890) | 13320 | to 4e-16 | 0 | none (rounding) |
 | 𝔩_J^Θ, n = 1 (10891–10892) | 13320 | to 2e-15 | 0 | none (rounding) |
 | 𝔩_D^Θ, n = 7 | 13320 | to 4e-16 | 0 | none (rounding) |
@@ -638,9 +664,9 @@ grid values of υ are the argmin somewhere, and `bnbw.py` uses those 21 (§2.3, 
 ### 4.1a (1, D_A) with the proved letter-free parts (`wpfrun.py`, `wpfnodes.py`, `prov4.py`)
 
 **Normalisation (computed).** The evaluator forms every face constant with CSH = C2(0, 1, 1) = 0.0872507, that is
-C_(E,0) at 𝔶 = (1, 1) (levelM_dz 807), and applies qm_ = max(q₂, q₃), q_r = (C2(0, μ⁻², μ⁻¹)/CSH)^(1/2), once to its
-supremum (lsupW = LSUP + ln qm_, 2557); for h it multiplies by ρ = (C2(0, tμ⁻², μ⁻¹)/C2(0, μ⁻², μ⁻¹))^(1/2) with t chosen
-from a list per μ (1446–1449). With the evaluator's own `ceq.py`, (C2(0, 10¹⁰, 10⁵)/C2(0, 1, 1))^(1/2) =
+C_(E,0) at 𝔶 = (1, 1) (levelM_dz 806 [R-WPF]), and applies qm_ = max(q₂, q₃), q_r = (C2(0, μ⁻², μ⁻¹)/CSH)^(1/2), once to
+its supremum (lsupW = LSUP + ln qm_, 2557); for h it multiplies by ρ = (C2(0, tμ⁻², μ⁻¹)/C2(0, μ⁻², μ⁻¹))^(1/2) with t
+chosen from a list per μ (1446–1449). With the evaluator's own `ceq.py`, (C2(0, 10¹⁰, 10⁵)/C2(0, 1, 1))^(1/2) =
 0.04080667603658461, which is the dump's qm_ to every digit. PORT-B's face constants carry C_(E,0)(𝔶) (and C_(E,0)(𝔶^h),
 𝔶₀^h = 0.01μ⁻², an admissible choice since 𝔶₀^h ∈ (0, μ⁻²], 7914) themselves. So the comparison multiplies the
 evaluator's arrays and W by qm_. The stub's text W in that normalisation is [12.736248, 12.736291] + log10 qm_ =
@@ -680,7 +706,7 @@ letters read the node's own values, so the ratio is the letter-free parts, the l
 | entry_Pi1L2/x_CP | 1000 | +0.1230 | +0.4351 | +0.5692 | all |
 
 - the evaluator's C_P⁰ is T_CP0S·max(G1X·C_S^h, C_S^f) at every sampled node (log10 0.0e+00 … 0.0e+00), G1X = 1.02; the
-  text's 𝔤₁ = 1.0006.
+  text's 𝔤₁ = 1 + 2𝔰_♭ = 1.0006, which is the run's.
 
 - 𝔰₁: leaf 0.000116365 in the proved run, evaluator HMAX 0.000749989; 𝔵^ψ 0.000660442, 𝔵^ψ_q 0.0115641; cover 24921
   cells; stub map check True.
@@ -727,10 +753,10 @@ Dump: `wpfdump_s2_-2.0_mu3e-05_t0.00187086_0.01_sb0.0001_th0.75_x0.25_s1.npz`, 1
 | 𝔨_tr² (8473) | 1 | to 1e-15 | 0 | none (rounding) |
 | K_rec^r (8486–8487) | 13320 | to 5e-15 | 0 | none (rounding) |
 | 𝔯_♯ (6627) | 13320 | to 4e-16 | 0 | none (rounding) |
-| k₁^(N−1,μ,p) (6865) | 13320 | to 2e-15 | 0 | none (rounding) |
-| k₁^(N−1,μ,p) with the text's α^ℵ | 13320 | to 3e-15 | 0 | none (rounding) |
+| k₁^(N−1,μ,p) (6865), α from K1M by validate's inversion: consistency, not independent [R-WPF] | 13320 | to 2e-15 | 0 | none (rounding) |
+| k₁^(N−1,μ,p) with the text's α^ℵ (independent of K1M's inversion) | 13320 | to 3e-15 | 0 | none (rounding) |
 | k₁^(N−1,ν,p) | 13320 | to 3e-15 | 0 | none (rounding) |
-| k₁^(N−1,μ,r) (8544) | 13320 | to 9e-16 | 0 | none (rounding) |
+| k₁^(N−1,μ,r) (8544), against K1M − KSK(1 + μ^(1/2)DZP) + KRR(1 + μ^(1/2)DZP), built here from K1M: consistency [R-WPF] | 13320 | to 9e-16 | 0 | none (rounding) |
 | 𝔩_D^Θ, n = 1 (10890) | 13320 | to 4e-16 | 0 | none (rounding) |
 | 𝔩_J^Θ, n = 1 (10891–10892) | 13320 | to 2e-15 | 0 | none (rounding) |
 | 𝔩_D^Θ, n = 7 | 13320 | to 4e-16 | 0 | none (rounding) |
@@ -859,7 +885,8 @@ read the node's own values, so the ratio is the letter-free parts, the leaf 𝔰
 | entry_Pi1L2/x_CP | 1000 | +0.1452 | +0.4584 | +0.8105 | all |
 
 - the evaluator's C_P⁰ is T_CP0S·max(G1X·C_S^h, C_S^f) at every sampled node (log10 0.0e+00 … 0.0e+00), G1X = 1.02; the
-  text's 𝔤₁ = 1.0006.
+  text's 𝔤₁ = 1 + 2𝔰_♭ = 1.0002; the run used 1.0006 (sflat 3·10⁻⁴), 1.7·10⁻⁴ decades above the text's on the 𝔤₁C_S^h
+  branch (valid, larger) [R-WPF].
 
 - 𝔰₁: leaf 4.87235e-05 in the proved run, evaluator HMAX 0.000749989; 𝔵^ψ 0.00154019, 𝔵^ψ_q 0.0191948; cover 47313
   cells; stub map check True.
@@ -898,10 +925,10 @@ Dump: `wpfdump_s1_-1.1_mu1e-06_t0.0042972_0.1_sb0.001_th0.75_x0.65_s1.npz`, 2664
 | 𝔨_tr² (8473) | 1 | to 1e-15 | 0 | none (rounding) |
 | K_rec^r (8486–8487) | 26640 | to 5e-15 | 0 | none (rounding) |
 | 𝔯_♯ (6627) | 26640 | to 4e-16 | 0 | none (rounding) |
-| k₁^(N−1,μ,p) (6865) | 26640 | to 2e-15 | 0 | none (rounding) |
-| k₁^(N−1,μ,p) with the text's α^ℵ | 26640 | to 3e-15 | 0 | none (rounding) |
+| k₁^(N−1,μ,p) (6865), α from K1M by validate's inversion: consistency, not independent [R-WPF] | 26640 | to 2e-15 | 0 | none (rounding) |
+| k₁^(N−1,μ,p) with the text's α^ℵ (independent of K1M's inversion) | 26640 | to 3e-15 | 0 | none (rounding) |
 | k₁^(N−1,ν,p) | 26640 | to 3e-15 | 0 | none (rounding) |
-| k₁^(N−1,μ,r) (8544) | 26640 | to 1e-15 | 0 | none (rounding) |
+| k₁^(N−1,μ,r) (8544), against K1M − KSK(1 + μ^(1/2)DZP) + KRR(1 + μ^(1/2)DZP), built here from K1M: consistency [R-WPF] | 26640 | to 1e-15 | 0 | none (rounding) |
 | 𝔩_D^Θ, n = 1 (10890) | 26640 | to 7e-16 | 0 | none (rounding) |
 | 𝔩_J^Θ, n = 1 (10891–10892) | 26640 | to 2e-15 | 0 | none (rounding) |
 | 𝔩_D^Θ, n = 7 | 26640 | to 7e-16 | 0 | none (rounding) |
@@ -1031,7 +1058,8 @@ read the node's own values, so the ratio is the letter-free parts, the leaf 𝔰
 | entry_Pi1L2/x_CP | 1000 | +0.1165 | +0.4202 | +0.7064 | all |
 
 - the evaluator's C_P⁰ is T_CP0S·max(G1X·C_S^h, C_S^f) at every sampled node (log10 0.0e+00 … 0.0e+00), G1X = 1.02; the
-  text's 𝔤₁ = 1.0006.
+  text's 𝔤₁ = 1 + 2𝔰_♭ = 1.002. The run used 1.0006 (sflat 3·10⁻⁴), 6.07·10⁻⁴ decades below the text's on the 𝔤₁C_S^h
+  branch, so every C_P⁰ figure of this section is short by that much; the rerun with 1.002 closes the section [R-WPF].
 
 - 𝔰₁: leaf 0.000173554 in the proved run, evaluator HMAX 0.000173554; 𝔵^ψ 0.000727572, 𝔵^ψ_q 0.0221195; cover 16206
   cells; stub map check True.
@@ -1074,6 +1102,20 @@ stage (the node table is identical), more refinement of the hottest cells:
 So at (1, D*) the rise over the stub is **+0.70 decades at six levels** (+0.77 at three); at least 0.08 decades of the
 three-level figure was query slack.
 
+**[R-WPF] Rerun with the text's 𝔤₁ = 1.002** (`S/rwpf/code_fix`: the case's 𝔰_♭ in place of 3·10⁻⁴ and nothing else;
+six levels, 1,000 nodes; 120.8 s CPU, 672 s wall, peak RSS 591 MB). W is unchanged to every digit in all six readings,
+and the query levels and the cell of W are the same, because 𝔨_rec leads at W. C_P⁰ rises by log10(1.002/1.0006) =
+6.07·10⁻⁴ decades in every query cell, and the entry by 5.1·10⁻⁴ to 6.07·10⁻⁴ decades in the 1,813 of 4,365 cells
+where C_P⁰ leads it:
+- at W, 𝔤₁C_S^h = 0.004161 (was 0.004155) against 𝔨_rec 0.007782; lead fractions 𝔤₁C_S^h 0.4153, 𝔨_rec 0.5847 (were
+  0.4151, 0.5849);
+- cell ratios CP0_txt/x_CP0v 3.057 … 14.52, median 4.616 (were 3.053 … 14.50, 4.610); the entry's median 4.002 (was
+  4.000), its ends unchanged;
+- node stage: C_P⁰ +0.3018 / +0.4906 / +0.7882 (were +0.3012 / +0.4900 / +0.7876), the entry's median +0.4205 (was
+  +0.4201), its ends unchanged; C_S^f, C_S^h, C₁ and 𝔨_rec unchanged.
+
+The three-level figures above carry the same shortfall in their C_P⁰ rows.
+
 ### 4.4 (2, D*): μ = 3·10⁻⁶, θ = 0.875, s_b = 10⁻⁴, x = 0.45, t₂ = 0.03, 𝔰₁ (leaf) = 5.01231·10⁻⁵
 
 The record: the dump run (`ev/levelV_s2_4_-1.1_vq_dDK_WPF.json`, md5 29d7223e) equals COMB27's record (69c73bb4) in all
@@ -1097,10 +1139,10 @@ Dump: `wpfdump_s2_-1.1_mu3e-06_t0.00128916_0.03_sb0.0001_th0.875_x0.45_s1.npz`, 
 | 𝔨_tr² (8473) | 1 | to 1e-15 | 0 | none (rounding) |
 | K_rec^r (8486–8487) | 26640 | to 5e-15 | 0 | none (rounding) |
 | 𝔯_♯ (6627) | 26640 | to 4e-16 | 0 | none (rounding) |
-| k₁^(N−1,μ,p) (6865) | 26640 | to 2e-15 | 0 | none (rounding) |
-| k₁^(N−1,μ,p) with the text's α^ℵ | 26640 | to 3e-15 | 0 | none (rounding) |
+| k₁^(N−1,μ,p) (6865), α from K1M by validate's inversion: consistency, not independent [R-WPF] | 26640 | to 2e-15 | 0 | none (rounding) |
+| k₁^(N−1,μ,p) with the text's α^ℵ (independent of K1M's inversion) | 26640 | to 3e-15 | 0 | none (rounding) |
 | k₁^(N−1,ν,p) | 26640 | to 3e-15 | 0 | none (rounding) |
-| k₁^(N−1,μ,r) (8544) | 26640 | to 1e-15 | 0 | none (rounding) |
+| k₁^(N−1,μ,r) (8544), against K1M − KSK(1 + μ^(1/2)DZP) + KRR(1 + μ^(1/2)DZP), built here from K1M: consistency [R-WPF] | 26640 | to 1e-15 | 0 | none (rounding) |
 | 𝔩_D^Θ, n = 1 (10890) | 26640 | to 7e-16 | 0 | none (rounding) |
 | 𝔩_J^Θ, n = 1 (10891–10892) | 26640 | to 2e-15 | 0 | none (rounding) |
 | 𝔩_D^Θ, n = 7 | 26640 | to 7e-16 | 0 | none (rounding) |
@@ -1225,7 +1267,8 @@ read the node's own values, so the ratio is the letter-free parts, the leaf 𝔰
 | entry_Pi1L2/x_CP | 1000 | +0.1844 | +0.4595 | +0.9078 | all |
 
 - the evaluator's C_P⁰ is T_CP0S·max(G1X·C_S^h, C_S^f) at every sampled node (log10 0.0e+00 … 0.0e+00), G1X = 1.02; the
-  text's 𝔤₁ = 1.0006.
+  text's 𝔤₁ = 1 + 2𝔰_♭ = 1.0002; the run used 1.0006 (sflat 3·10⁻⁴), 1.7·10⁻⁴ decades above the text's on the 𝔤₁C_S^h
+  branch (valid, larger) [R-WPF].
 
 - 𝔰₁: leaf 5.01231e-05 in the proved run, evaluator HMAX 0.000173554; 𝔵^ψ 0.00105461, 𝔵^ψ_q 0.0198805; cover 33288
   cells; stub map check True.
@@ -1284,9 +1327,9 @@ What the table shows:
   two large terms of opposite origin: the text's weight φ(τ₁, τ₂) is 0.36–0.78 decades above the evaluator's φ(u, v) at
   τ₁ = u* (the text's), and the record's supremum runs over grid nodes outside D^κ, 0.44–0.87 decades above the inside
   maximum (the evaluator's, valid for the record). In D_A both terms are below 0.11 decades.
-- **The proved letter-free parts raise W in every case**, by +0.58 to +0.86 decades over the stub. In D_A the rise is
-  close to the largest entry shift at the nodes (+0.58 against +0.57, +0.80 against +0.81). In D* it is not a clean
-  comparison because the query has not converged (computed; an observation, not a decomposition).
+- **The proved letter-free parts raise W in every case**, by +0.58 to +0.85 [R-WPF] decades over the stub. In D_A the
+  rise is close to the largest entry shift at the nodes (+0.58 against +0.57, +0.80 against +0.81). In D* it is not a
+  clean comparison because the query has not converged (computed; an observation, not a decomposition).
 - The entry's cell ratios never fall below 1: no query cell's proved upper end is below the evaluator's largest node
   value in it times qm_, in any case.
 
@@ -1349,9 +1392,9 @@ rates are the evaluator's. What remains before WPF's output is a rigorous enclos
    with `bnbw.py`'s stopping guarantee over PORT-B's chart cells, with every part proved, was not built. PORT-B's query
    returns an upper bound over its leaves, but its stopping rule is a fixed number of levels, not a tolerance. In D_A
    its last step moved the bound by 0.024 and 0.0094 decades; in D* it does not converge: three levels at (1, D*) still
-   moved 0.11 decades, and at six levels the steps stay at 0.02–0.04 decades at (2, D*) (0.018 at (1, D*)), because it
-   bisects only the 16 largest cells per level while the supremum lies along a face of D^κ. **No lower bound of the
-   proved W was computed in any case**, so its distance to the supremum is unknown.
+   moved 0.11 decades, and at six levels the steps after the first stay at 0.016–0.036 decades at (2, D*) [R-WPF] (0.018
+   at (1, D*)), because it bisects only the 16 largest cells per level while the supremum lies along a face of D^κ. **No
+   lower bound of the proved W was computed in any case**, so its distance to the supremum is unknown.
 7. **The D_A band the evaluator's grid does not reach.** In D_A the grid stops at u = −2.0228, short of u* = −2. The
    stub clamps to the last node there (25 cells at (1, D_A); 185 in the tau run at (2, D_A)). The proved letter-free
    parts in `wpfrun.py` cover the band; the stub letters do not, and a proved provider must. **At (2, D_A) the stub's
@@ -1362,12 +1405,12 @@ rates are the evaluator's. What remains before WPF's output is a rigorous enclos
 8. **k₁^(j,μ) and k₁^z have no evaluator counterpart.** They are transcribed and selftested (T1, T2) but not validated
    leaf by leaf: the evaluator forms only k₁^p and k₁^r. They do not enter the entry at index ℵ (k₁^p, k₁^r, k₁^D do).
 9. **ϰ₀ is not dumped**, so 𝔣₀ and 𝔣₁ (5825) were not checked against the evaluator (item 4).
-10. **The proved-parts rise is not decomposed.** In every case W rises by +0.58 to +0.86 decades when PORT-B's proved
-    letter-free parts replace the evaluator's floats, and at the nodes every quantity rises (§4.5). It is attributed as a
-    whole to PORT-B's enclosures at PORT-B's choices (11 to 21 face forms, 𝔶₀^h = 0.001μ⁻² to 0.03μ⁻² by case, its
-    𝔲₀ rule, cell size) against the evaluator's per-node optima. Which choice costs what was not measured; PORT-B's own
-    cell/point ratios for the face integrals (1.003–1.109) account for at most +0.045 decades of it. A decomposition
-    would say which choice to revisit before a proved provider is paid for.
+10. **The proved-parts rise is not decomposed.** In every case W rises by +0.58 to +0.85 [R-WPF] decades when PORT-B's
+    proved letter-free parts replace the evaluator's floats, and at the nodes every quantity rises (§4.5). It is
+    attributed as a whole to PORT-B's enclosures at PORT-B's choices (11 to 21 face forms, 𝔶₀^h = 0.001μ⁻² to 0.03μ⁻² by
+    case, its 𝔲₀ rule, cell size) against the evaluator's per-node optima. Which choice costs what was not measured;
+    PORT-B's own cell/point ratios for the face integrals (1.003–1.109) account for at most +0.045 decades of it. A
+    decomposition would say which choice to revisit before a proved provider is paid for.
 11. **In D* the record's maximum is at a node outside D^κ.** The record's supremum runs over the evaluator's grid nodes,
     including nodes outside D^κ: at (1, D*) the maximum over all nodes is 0.87 decades above the maximum over the nodes
     inside, at (2, D*) 0.44 decades. That is valid for the record (larger), but it is not the text's set, and it nearly

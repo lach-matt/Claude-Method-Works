@@ -72,55 +72,59 @@ its own directory; WPF is to finish the remaining three cases and update its int
 every job under 2.5 GB. The pause's record stays on the checkpoint branch (commits 8ef9a58, c506acc, fb654a7, 567c516)
 as the restore point.
 
-**Done since the resumption.** WPF, all four cases (notes/reports/WPF.md; its reader R-WPF running): every leaf of F3–F9
-and G6 reproduces the evaluator to 5 × 10⁻¹⁵, 𝔨_rec and W's node maximum reproduce the record exactly, and the text's W
-differs from the record by +0.0499, +0.0670, −0.0602 and +0.0036 decades in (1, D_A), (2, D_A), (1, D*) and (2, D*),
-each split into three measured terms (in D* two large ones cancel: the text's weight above the evaluator's, and the
-record's maximum at nodes outside D^κ). The proved letter-free parts raise W over the stub by +0.58, +0.80, +0.70 and
-+0.86 decades (upper bounds; the D* queries not converged at six levels). At (1, D_A) first: The interim report's
-reading of the evaluator's factor qm_ was wrong and is corrected: it is the leaf factor C_(E,0)(𝔶)/C_(E,0)(1,1), part of
-W, which the evaluator applies once at the end; the text-against-record difference (+0.0499 decades) is unchanged. With
-PORT-B's proved letter-free parts in place of the stub, the text's W at (1, D_A) rises to log10 W = 11.9285, +0.58
-decades over the stub and +0.63 over the record, and every first-order quantity rises at the 1,000 nodes (by 0.08 to
-0.59 decades), none falls: the evaluator's figures are point floats at its own per-node choices, PORT-B's are enclosures
-over cover cells, so neither is in error; the rise is not yet decomposed beyond PORT-B's own cell-to-point ratios (at
-most 0.045 decades). What this does to the margins is for WPH's aggregate. PHI-F (notes/reports/PHI-F.md, adopted from
-the fixed copy of R-PHI-F, notes/reviews/R-PHI-F.md: CONFIRMED WITH THE FIXED COPY, no major finding; the adopted code
-is the reader's fixed copy, whose selftest now asserts the fast path against the full one and rejects a scrambled Ball
-word, and whose values equal PHI-F's): the 𝒢^Φ inputs to 𝒞_f now cost about 290 CPU-h over both seeds' 30,528 cells,
-against 1,440 (target about 520), by words of length two or more taken in Ball arithmetic, the eight q in one pass, one
-recomputation removed and the zero rows skipped in stage 2, under two lemmas with proofs; the fast path loosens 𝒢^Φ by
-at most 1.31 %. ρ⁻¹ is now the per-cell minimum of the two rigorous forms, never worse at the 54 cell and site pairs
-measured, and removes the t-width cliff (chart B, the 2⁻⁴ cell from ×6.8 to ×1.12). The μ = 1 run is estimated at 37 to
-70 CPU-h. Every change is behind a switch whose old setting reproduces the adopted code. Seventeen ordinary sites at μ =
-1 and four at the case μ remain to be measured, and PHI-F is measuring them with the code frozen. The reader reran every
-changed path and figure: the old settings reproduce the adopted code bit for bit (2,856 values), the ρ⁻¹ tables and the
-t-cliff reproduce, and so do the fit and the 293 and 288 CPU-h; its two minor findings are a selftest that could not
-catch a fault in the Ball words (fixed) and a claim of bitwise equality across batch sizes that holds only to one ulp;
-and the μ = 1 range's factor of two is the day's load, not the kind of site, so the lower figure, about 37 CPU-h,
-stands. WPH (notes/reports/WPH.md, adopted from the fixed copy of R-WPH, notes/reviews/R-WPH.md: CONFIRMED WITH THE
-FIXED COPY, no major finding): H, the aggregate, the closing chain and the re-pin in exact interval arithmetic,
-reproduces COMB27's rule rows, same-floor rows and pins exactly in all four cases and at both c_r, with 61 selftests
-passing. Its finding that matters: in D_A the closing binds by only 0.011 decades, so a rise in W passes almost wholly
-into the targets. With WPF's proved letter-free W (+0.6314 decades over the record) the (1, D_A) pins fall from (−20.47,
-−20.62) to (−21.09, −21.24), A1 still holding (FLOAT: letters stub, other inputs the evaluator's); against the
-pre-flight's margin of 0.78 decades on ϱ at the production's element (2,1) at the rule row (less up to 0.27 for an
-allowance), little or nothing would remain. R-WPH measured it: the element targets move one for one with the ϱ pin, so
-element (2,1)'s margin falls from 1.26 to 0.64 decades at the present pin (0.37 after the allowance), and at the rule
-row's leaf, if the same fall applies there (W was not measured at that leaf), from 0.78 to 0.15 to 0.17 (−0.10 to −0.12
-after the allowance); the floor set by p = 52 keeps about one decade. Since the rise appears already at the nodes, where
-there is no cell width (0.08 to 0.59 decades per quantity), it comes chiefly from the proved code's choices against the
-evaluator's per-node optima (𝔲₀, the face form, 𝔶₀^h, 𝔥, 𝔰₁), and so may be partly recoverable; W-DEC was launched to
-decompose it, to check each choice's admissibility under the text, and to find the lowest proved W. Smaller findings:
-the evaluator's float 𝔰₁ misses the 𝔵 condition by up to 1.3 × 10⁻¹⁶ on 18 recorded entries (no pin moves); the
-pre-flight's rounding of a pin could round up by 10⁻¹¹ decades (none affected); the appendix does not state how the
-closing's budget is split, so H takes it as an explicit policy. R-WPH's three minor findings: the cause of the 𝔰₁ excess
-is the float 𝔰₁ itself on all 18 rows (the tolerance acts on 15); the claimed agreement "within 4 ulps" was not
-established and is restated after a 60-digit comparison (largest residual 1.07 × 10⁻¹⁴; no row or pin moves); and the
-selftests' list of what they do not cover was incomplete.
+**Done since the resumption.** WPF, all four cases (notes/reports/WPF.md, adopted from the fixed copy of R-WPF,
+notes/reviews/R-WPF.md: CONFIRMED WITH THE FIXED COPY; the reader reran validate, the selftests, the branch and bound
+and one proved-parts run, every key equal; one major finding, that the runs took 𝔤₁ = 1.0006, the text's only at (1,
+D_A), so at (1, D*), where the text's is 1.002, C_P⁰ was 6 × 10⁻⁴ decades below the text's; fixed in the code and rerun,
+no W moves by more than 2 × 10⁻¹⁶ decades; and one minor, two validation rows that were consistency checks, relabelled,
+with a selftest mutant moved to an independent row): every leaf of F3–F9 and G6 reproduces the evaluator to 5 × 10⁻¹⁵,
+𝔨_rec and W's node maximum reproduce the record exactly, and the text's W differs from the record by +0.0499, +0.0670,
+−0.0602 and +0.0036 decades in (1, D_A), (2, D_A), (1, D*) and (2, D*), each split into three measured terms (in D* two
+large ones cancel: the text's weight above the evaluator's, and the record's maximum at nodes outside D^κ). The proved
+letter-free parts raise W over the stub by +0.58, +0.80, +0.70 and +0.86 decades (upper bounds; the D* queries not
+converged at six levels). At (1, D_A) first: The interim report's reading of the evaluator's factor qm_ was wrong and is
+corrected: it is the leaf factor C_(E,0)(𝔶)/C_(E,0)(1,1), part of W, which the evaluator applies once at the end; the
+text-against-record difference (+0.0499 decades) is unchanged. With PORT-B's proved letter-free parts in place of the
+stub, the text's W at (1, D_A) rises to log10 W = 11.9285, +0.58 decades over the stub and +0.63 over the record, and
+every first-order quantity rises at the 1,000 nodes (by 0.08 to 0.59 decades), none falls: the evaluator's figures are
+point floats at its own per-node choices, PORT-B's are enclosures over cover cells, so neither is in error; the rise is
+not yet decomposed beyond PORT-B's own cell-to-point ratios (at most 0.045 decades). What this does to the margins is
+for WPH's aggregate. PHI-F (notes/reports/PHI-F.md, adopted from the fixed copy of R-PHI-F, notes/reviews/R-PHI-F.md:
+CONFIRMED WITH THE FIXED COPY, no major finding; the adopted code is the reader's fixed copy, whose selftest now asserts
+the fast path against the full one and rejects a scrambled Ball word, and whose values equal PHI-F's): the 𝒢^Φ inputs to
+𝒞_f now cost about 290 CPU-h over both seeds' 30,528 cells, against 1,440 (target about 520), by words of length two or
+more taken in Ball arithmetic, the eight q in one pass, one recomputation removed and the zero rows skipped in stage 2,
+under two lemmas with proofs; the fast path loosens 𝒢^Φ by at most 1.31 %. ρ⁻¹ is now the per-cell minimum of the two
+rigorous forms, never worse at the 54 cell and site pairs measured, and removes the t-width cliff (chart B, the 2⁻⁴ cell
+from ×6.8 to ×1.12). The μ = 1 run is estimated at 37 to 70 CPU-h. Every change is behind a switch whose old setting
+reproduces the adopted code. Seventeen ordinary sites at μ = 1 and four at the case μ remain to be measured, and PHI-F
+is measuring them with the code frozen. The reader reran every changed path and figure: the old settings reproduce the
+adopted code bit for bit (2,856 values), the ρ⁻¹ tables and the t-cliff reproduce, and so do the fit and the 293 and 288
+CPU-h; its two minor findings are a selftest that could not catch a fault in the Ball words (fixed) and a claim of
+bitwise equality across batch sizes that holds only to one ulp; and the μ = 1 range's factor of two is the day's load,
+not the kind of site, so the lower figure, about 37 CPU-h, stands. WPH (notes/reports/WPH.md, adopted from the fixed
+copy of R-WPH, notes/reviews/R-WPH.md: CONFIRMED WITH THE FIXED COPY, no major finding): H, the aggregate, the closing
+chain and the re-pin in exact interval arithmetic, reproduces COMB27's rule rows, same-floor rows and pins exactly in
+all four cases and at both c_r, with 61 selftests passing. Its finding that matters: in D_A the closing binds by only
+0.011 decades, so a rise in W passes almost wholly into the targets. With WPF's proved letter-free W (+0.6314 decades
+over the record) the (1, D_A) pins fall from (−20.47, −20.62) to (−21.09, −21.24), A1 still holding (FLOAT: letters
+stub, other inputs the evaluator's); against the pre-flight's margin of 0.78 decades on ϱ at the production's element
+(2,1) at the rule row (less up to 0.27 for an allowance), little or nothing would remain. R-WPH measured it: the element
+targets move one for one with the ϱ pin, so element (2,1)'s margin falls from 1.26 to 0.64 decades at the present pin
+(0.37 after the allowance), and at the rule row's leaf, if the same fall applies there (W was not measured at that
+leaf), from 0.78 to 0.15 to 0.17 (−0.10 to −0.12 after the allowance); the floor set by p = 52 keeps about one decade.
+Since the rise appears already at the nodes, where there is no cell width (0.08 to 0.59 decades per quantity), it comes
+chiefly from the proved code's choices against the evaluator's per-node optima (𝔲₀, the face form, 𝔶₀^h, 𝔥, 𝔰₁), and so
+may be partly recoverable; W-DEC was launched to decompose it, to check each choice's admissibility under the text, and
+to find the lowest proved W. Smaller findings: the evaluator's float 𝔰₁ misses the 𝔵 condition by up to 1.3 × 10⁻¹⁶ on
+18 recorded entries (no pin moves); the pre-flight's rounding of a pin could round up by 10⁻¹¹ decades (none affected);
+the appendix does not state how the closing's budget is split, so H takes it as an explicit policy. R-WPH's three minor
+findings: the cause of the 𝔰₁ excess is the float 𝔰₁ itself on all 18 rows (the tolerance acts on 15); the claimed
+agreement "within 4 ulps" was not established and is restated after a 60-digit comparison (largest residual 1.07 ×
+10⁻¹⁴; no row or pin moves); and the selftests' list of what they do not cover was incomplete.
 
 **Running (2026-12-11, 08:25 UTC).** Builders WPP and WPE (SCOPE-R packages P and E, with stub inputs where WP-D will
-supply them), PHI-F (its remaining sites), W-DEC, and the reader R-WPF. The two runs:
+supply them), PHI-F (its remaining sites) and W-DEC. The two runs:
 - The reference rerun s1C_r (layout B, M = 184): 15 of 30 columns done at the checkpoint it resumed from, about 4.7 h
   per column.
 - Production of (1, D_A). Segment 0 is done (480 cells in 33.8 h; element file 1.12 GB): the hand-off check and the
