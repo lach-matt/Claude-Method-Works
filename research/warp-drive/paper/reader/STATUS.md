@@ -132,7 +132,7 @@ the proof of thm:tl5-hfaleph4), which the evaluator shares, so the reader judges
 coordinator (the author may overrule it): the proved evaluation uses the text's 𝔤₁ = 1 + 2𝔰_♭ in every case. The proved
 S_F at K = 50 with WPP in the loop takes 210 to 400 CPU-s a case, projected to 0.3 to 0.7 CPU-h at K = 200.
 
-**Running (2026-12-11, 09:45 UTC).** WPE (SCOPE-R package E, with stub inputs where WP-D will supply them), PHI-F (its
+**Running (2026-12-11, 09:20 UTC).** WPE (SCOPE-R package E, with stub inputs where WP-D will supply them), PHI-F (its
 remaining sites), W-DEC and the reader R-WPP. The two runs:
 - The reference rerun s1C_r (layout B, M = 184): 15 of 30 columns done at the checkpoint it resumed from, about 4.7 h
   per column.
