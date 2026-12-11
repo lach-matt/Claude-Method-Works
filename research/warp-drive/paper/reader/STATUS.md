@@ -172,28 +172,39 @@ exceeded the true minimum by up to 1.3 × 10⁻¹⁵ relative and were not prove
 exactly and changes no figure. Among its minor findings: κ = κ′ = 1/100 is the evaluator's choice, the text leaves κ, κ′
 in (0, 1/4]; a remark of the text admits the evaluator's untilted reading for the linear proposition but not for the
 rate hypothesis; and the fit on cells has no selftest yet. Since the failure is the knots', a node program with knots
-where it constrains might cost less than the fit on cells; that was not measured. W-DEC (notes/reports/W-DEC.md; its
-reader R-W-DEC running): the proved W's rise at (1, D_A), +0.6314 decades over the record, splits exactly into five
-steps: the record's maximum node outside D^κ (−0.109) and the text's φ in place of the evaluator's (+0.090), both WPF's
-findings about the record; PORT-B's choices and letter-free parts at the nodes (+0.358); PORT-B's face tables (+0.047);
-and the query's cells (+0.245). All of the node part is first order: PORT-B reuses its zeroth-order forms with ℓ_γ = 0
-where the evaluator has its own forms with L per face (+0.217), a coarse 𝔷′ and 𝔯_♯ table (+0.105), and one s_u for 𝔲₁
-(+0.034); 𝔲₀, t, the zeroth-order forms, 𝔥 and 𝔤₁ move W by at most 10⁻⁴, since 𝔨_rec leads at the W node. Every
-evaluator choice is admissible under the text. New proved choices, each behind a switch whose old setting reproduces WPF
-bit for bit and each selftested with a negative control (order-2 enclosures per cover cell near u*, interpolant factors
-on 𝔲₀ and 𝔲₁, 𝔶₀^h = 10⁻⁶μ⁻², a refined cover), bring the lowest proved W to 11.5914 at WPF's leaf (+0.294 over the
-record, −0.337 against WPF) and 11.5887 at the rule row's leaf (+0.295 over its record), where it settles: refinement
-stops lowering it after four rounds, and what remains above the node floor is the corner's 𝔨_rec, not cell width. With
-it, by WPH's relation and the evaluator's rates (FLOAT), the (1, D_A) pins are (−20.76, −20.91), 0.29 decades below the
-printed ones; element (2,1)'s margin is 0.97 decades at the present pin (0.70 after R-PHI-C's allowance, 0.65 with WPE's
-depth-2 rate cost, 0.38 with both), and 0.49 at the rule row's leaf (0.22 after the allowance, and below zero if WPE's
-rate cost applied there in full; it was not measured jointly). The largest lever left is a first-order family with L per
-face, worth 0.07 to 0.15 decades at the nodes and not yet in the proved code. At (2, D_A) the same choices explain the
-rise (+0.86 over the record) with the same anatomy. A leaf costs about 2,256 CPU-s from nothing and 673 more for a
-second, at most 1.04 GB.
+where it constrains might cost less than the fit on cells; that was not measured. W-DEC (notes/reports/W-DEC.md, adopted
+from the fixed copy of R-W-DEC, notes/reviews/R-W-DEC.md: CONFIRMED WITH THE FIXED COPY): the proved W's rise at (1,
+D_A), +0.6314 decades over the record, splits exactly into five steps: the record's maximum node outside D^κ (−0.109)
+and the text's φ in place of the evaluator's (+0.090), both WPF's findings about the record; PORT-B's choices and
+letter-free parts at the nodes (+0.358); PORT-B's face tables (+0.047); and the query's cells (+0.245). All of the node
+part is first order: PORT-B reuses its zeroth-order forms with ℓ_γ = 0 where the evaluator has its own forms with L per
+face (+0.217), a coarse 𝔷′ and 𝔯_♯ table (+0.105), and one s_u for 𝔲₁ (+0.034); 𝔲₀, t, the zeroth-order forms, 𝔥 and 𝔤₁
+move W by at most 10⁻⁴, since 𝔨_rec leads at the W node. Every evaluator choice is admissible under the text. New proved
+choices, each behind a switch whose old setting reproduces WPF bit for bit and each selftested with a negative control
+(order-2 enclosures per cover cell near u*, interpolant factors on 𝔲₀ and 𝔲₁, 𝔶₀^h = 10⁻⁶μ⁻², a refined cover), bring
+the lowest proved W to 11.5914 at WPF's leaf (+0.294 over the record, −0.337 against WPF) and 11.5887 at the rule row's
+leaf (+0.295 over its record), where it settles: refinement stops lowering it after four rounds, and what remains above
+the node floor is the corner's 𝔨_rec, not cell width. With it, by WPH's relation and the evaluator's rates (FLOAT), the
+(1, D_A) pins are (−20.76, −20.91), 0.29 decades below the printed ones; element (2,1)'s margin is 0.97 decades at the
+present pin (0.70 after R-PHI-C's allowance, 0.65 with WPE's depth-2 rate cost, 0.38 with both), and 0.49 at the rule
+row's leaf (0.22 after the allowance, and below zero if WPE's rate cost applied there in full; it was not measured
+jointly). The largest lever left is a first-order family with L per face, worth 0.07 to 0.15 decades at the nodes and
+not yet in the proved code. At (2, D_A) the same choices explain the rise (+0.86 over the record) with the same anatomy.
+A leaf costs about 2,256 CPU-s from nothing and 673 more for a second, at most 1.04 GB. The reader reran the selftests,
+the final stage of the lowest W (equal to the last bit) and the targets, and checked every choice against the text: all
+admitted. Its two major findings: the ζ₁ bounds on 𝔲₁ were rounded to nearest rather than outward (fixed, adopted; W
+unchanged to the last bit), and the report called the lowest W a proved bound with every factor enclosed, when the
+letters, couplings, rates and leaf scalars in it are still FLOAT, so it is proved only in WPF's sense. Among its minor
+findings: the split of the node part depends on the order of the switches (switched first order first, the zeroth-order
+choices take 0.219 of the 0.358 and the first-order family only 0.009), so "all of the node part is first order" holds
+in W-DEC's order only; and with every cost counted at the rule row's leaf (the lowest W, R-PHI-C's full allowance and
+WPE's depth-2 rate cost, added as separate shifts) the margin there is −0.10 decades, +0.17 without the allowance (FLOAT
+throughout). A joint run through H, with the lowest W and the rates together, is what would settle the sign.
 
-**Running (2026-12-11, 13:05 UTC).** The reader R-W-DEC, and WPE-K, which looks for rates admissible between the
-nodes at less cost in φ than the fit on cells, and measures κ and κ′ (the text leaves them in (0, 1/4]). The two runs:
+**Running (2026-12-11, 14:42 UTC).** WPE-K, which looks for rates admissible between the nodes at less cost in φ than
+the fit on cells, and measures κ and κ′ (the text leaves them in (0, 1/4]). W-L2, which takes the remaining levers on W
+(the first-order family with L per face, ζ₁ from the order-2 enclosures, K_rec^r per cover cell) and runs W and the
+rates together through H at (1, D_A). The two runs:
 - The reference rerun s1C_r (layout B, M = 184): 15 of 30 columns done (the fifteenth at 09:34 UTC, with its checkpoint;
   the figure of 16 given here at 10:20 UTC was one too many), 3.7 to 6.5 h per column over the last four, with the load.
 - Production of (1, D_A). Segment 0 is done (480 cells in 33.8 h; element file 1.12 GB): the hand-off check and the

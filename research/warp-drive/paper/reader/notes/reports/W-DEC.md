@@ -1,25 +1,40 @@
 # W-DEC: why the proved W rises at (1, D_A), and how far admissible choices bring it down
 
+*R-W-DEC's fixed copy (2026-12-11) of notes/reports/W-DEC.md (md5 43c6f89a). Every change is marked [R-W-DEC …] and
+listed in S/reader/reviews/R-W-DEC.md; no figure of W changes. The code fix is in S/rwdec/code_fix/.*
+
 W-DEC, 2026-12-11. Work in S/wdec (S = the session scratchpad). Repository read only; nothing committed. Every W is
-log₁₀ in the record's normalisation. "Proved" means an outward-rounded enclosure over every cell of a cover of D^κ;
-everything at nodes or points, and every target, is FLOAT and says so.
+log₁₀ in the record's normalisation. "Proved" means an outward-rounded enclosure over every cell of a cover of D^κ of
+PORT-B's letter-free parts and of the new choices, in WPF's sense: the letters, couplings and rates are the evaluator's
+FLOAT readings (WPF §4), so no proved W here is a bound on the text's W. Everything at nodes or points, and every
+target, is FLOAT and says so. [R-W-DEC M2]
 
 ## Summary
 
 1. WPF's rise of +0.6314 decades over the record at (1, D_A) splits exactly into: the record's maximum node lies outside
    D^κ (−0.109) and the text's weight φ(τ₁, τ₂) replaces the evaluator's φ(u, v) (+0.090), both WPF's findings; PORT-B's
    choices and letter-free parts at the nodes (+0.358); PORT-B's face tables (+0.047); the query's cells (+0.245).
-2. The +0.358 is all first order: the first-order family (PORT-B reuses its zeroth-order forms with ℓ_γ = 0; the
-   evaluator has its own forms and L per face) +0.217, the coarse 𝔷′/𝔯_♯ table +0.105, 𝔲₁'s single s_u +0.034. 𝔲₀, t,
-   the zeroth-order forms, 𝔥 and 𝔤₁ move W by at most 10⁻⁴, because 𝔨_rec leads at the W node.
+2. Switched in the order PORT-B → evaluator with the zeroth-order choices first, the +0.358 is all first order: the
+   first-order family (PORT-B reuses its zeroth-order forms with ℓ_γ = 0; the evaluator has its own forms and L per
+   face) +0.217, the coarse 𝔷′/𝔯_♯ table +0.105, 𝔲₁'s single s_u +0.034; 𝔲₀, t, the zeroth-order forms, 𝔥 and 𝔤₁
+   move W by at most 10⁻⁴ there, because 𝔨_rec leads at the W node in every state of that chain. The split depends on
+   the order (E is a maximum of four terms): switched first order first, the zeroth-order choices take
+   0.219 of it (t 0.149, 𝔲₀ 0.070) and the first order 0.139, the family itself only 0.009, because it puts
+   𝔤₁C_S^h on top; on the admissible path of §2.3 t and 𝔲₀ move W by +0.024 and −0.084. What holds in every order: at
+   PORT-B's base 𝔨_rec leads, so no zeroth-order choice moves W until the first-order ones have lowered it; after
+   that they move it by tenths of a decade (0.219 in that order, 0.060 net on the admissible path). [R-W-DEC m1]
 3. Every evaluator choice is admissible under chapter 87, so none of them makes the record too low. WPF's two findings
    stand: the out-of-domain node puts the record 0.109 too high, and the evaluator's φ puts it 0.090 too low.
-4. The lowest proved W is **11.591370 at WPF's leaf** (+0.2943 over the record, −0.3371 against WPF) and **11.588716 at
-   RC7cr's rule-row leaf** (+0.2949 over its record). It comes from new admissible choices, each proved, behind a switch
-   and selftested, and W settles there: the point floor is within 0.002 and refinement stops after four rounds.
+4. The lowest proved W (proved in WPF's sense: the letters, couplings, rates and leaf scalars in it are FLOAT, so it
+   is not a bound on the text's W [R-W-DEC M2]) is **11.591370 at WPF's leaf** (+0.2943 over the record, −0.3371
+   against WPF) and **11.588716 at RC7cr's rule-row leaf** (+0.2949 over its record). It comes from new admissible
+   choices, each enclosed (the ζ₁ factor once its rounding is made outward, R-W-DEC M1, which leaves W the same to the
+   last bit) and behind a switch; the ζ₁ scaling, the LEAF switch and `covq` have no selftest of their own [R-W-DEC
+   m4]. W settles there: the point floor is within 0.002 and refinement stops after four rounds.
 5. With the evaluator's rates (FLOAT), the (1, D_A) pins become (−20.76, −20.91) against WPF's (−21.09, −21.24). The
-   (2,1) margin is 0.97 (0.70 after R-PHI-C; 0.65 and 0.38 with WPE's depth-2 cost) and RC7cr's margin 0.49 (0.22 after
-   the allowance). (2, D_A)'s +0.86 has the same anatomy.
+   (2,1) margin is 0.97 (0.70 after R-PHI-C; 0.65 and 0.38 with WPE's depth-2 cost) and RC7cr's rule-row margin 0.49
+   (0.22 after the allowance; 0.17 with WPE's depth-2 cost; **−0.10 with both**, so on this additive reading no margin
+   is left at the rule row's leaf once every cost is counted). (2, D_A)'s +0.86 has the same anatomy. [R-W-DEC m5]
 
 **The decomposition** (signed shift of W, record → WPF's proved W; nodal steps FLOAT, the ends exact):
 
@@ -92,7 +107,8 @@ both directions before any switch was read (all at the 12,150 nodes):
   integrand rebuilt from its components reproduces its own to 3·10⁻¹⁶;
 - PORT-B's table value at a node's piece reproduces its C_S^f to 4·10⁻¹³, and 𝔨_rec at both ends to 6·10⁻¹⁶.
 - **All together**: with every switch at the evaluator's setting, the model gives the evaluator's own node values of
-  C_S^f, C_S^h and C₁ to 5.1·10⁻⁸ (relative) and 𝔨_rec to 2.3·10⁻⁹, and the same W (difference 0). The 5.1·10⁻⁸ is one
+  C_S^f, C_S^h and C₁ to 5.1·10⁻⁸ in log₁₀ (1.2·10⁻⁷ relative) and 𝔨_rec to 2.3·10⁻⁹ in log₁₀, and the same W
+  (difference 0). [R-W-DEC n1] The 5.1·10⁻⁸ is one
   field, the normalisation z_f, which PORT-B encloses and the evaluator rounds (log₁₀ ratio −1.9·10⁻⁸ median, −5.1·10⁻⁸
   at worst). So the proved code at the evaluator's choices reproduces the evaluator to rounding, and nothing is left
   unattributed.
@@ -129,6 +145,8 @@ inside nodes [min, max], W as the max over them. All FLOAT (point models at node
 | 𝔲₁: s_u rule → the pointwise optimum | 0 | 0 | −0.008 [−0.052, 0] | −0.005 [−0.045, 0] | −0.0337 |
 | 𝔲₁: s_u rule → the evaluator's u1n | 0 | 0 | −0.004 [−0.052, +0.045] | 0 [−0.045, +0.044] | +0.0362 |
 | first-order letter-free parts (𝔷′, 𝔯_♯ from the coarse table → the evaluator's) | 0 | 0 | −0.013 [−0.144, −0.003] | −0.016 [−0.140, −0.003] | −0.1404 |
+| — the 𝔩_D^Π part (the evaluator's b_Π, formed with HMAX), alone [R-W-DEC m2] | | | | | +0.0036 |
+| — all eleven first-order ingredients together (the chain's switch) | | | | | −0.1365 |
 | first-order family: PORT-B's (the zeroth-order forms, ℓ_γ = 0) → the evaluator's (its forms, L per face) | 0 | 0 | −0.129 [−0.466, +0.002] | −0.127 [−0.468, +0.002] | −0.1470 |
 | — its forms only (L = 0) | | | −0.092 | −0.092 | −0.1042 |
 | — its L only (PORT-B's forms) | | | 0 [−0.270, 0] | 0 [−0.272, 0] | −0.0687 |
@@ -145,11 +163,16 @@ inside nodes [min, max], W as the max over them. All FLOAT (point models at node
 Every zeroth-order switch moves C_S^f and C_S^h by tenths of a decade (t alone −0.14 on C_S^h at the median node; at
 the W node the zeroth-order switches together take 𝔤₁C_S^h from 0.00343 to 0.00135, −0.41, and C_S^f from 0.00273 to
 0.00101, −0.43, while 𝔨_rec stays at 0.00481) and W by at most 10⁻⁴, because 𝔨_rec leads at the W node in every
-state. **The node part of the rise is all first order**: of +0.358, the first-order family (PORT-B's
+state of the chain. That is a property of the order: on the admissible path above, once the evaluator's first-order
+family is in, t moves W by +0.024 and 𝔲₀ by −0.084; from the evaluator's end t alone moves it by +0.080; switched
+first order first (R-W-DEC's run of this node model), the zeroth-order choices take 0.219 of the +0.358 (t 0.149,
+𝔲₀ optimum 0.070) and the first order 0.139 (the family only 0.009, since 𝔤₁C_S^h takes the lead from 𝔨_rec at that
+step). [R-W-DEC m1] **In the chain's order the node
+part of the rise is all first order**: of +0.358, the first-order family (PORT-B's
 zeroth-order forms with ℓ_γ = 0 against the evaluator's own forms with L per face) +0.217, the first-order letter-free
 parts from the coarse table +0.105, 𝔲₁'s single-s_u rule against the pointwise optimum +0.034, the z coefficients
 +0.005, K −0.002. One at a time the same order holds (−0.147, −0.140, −0.034). The parts of the evaluator that sit
-above PORT-B (its u1n, +0.036; its K(υ) at HMAX, +0.006) are conservative.
+above PORT-B (its u1n, +0.036; its K(υ) at HMAX, +0.006; its b_Π with HMAX, +0.004) are conservative.
 
 **The 𝔤₁ branch, separately.** The text's 𝔤₁ = 1 + 2𝔰_♭ is 1.0006 at (1, D_A) (87:5623; R-WPF's fix changes nothing
 here). The evaluator's G1X = 1.02 multiplies 𝔤₁C_S^h by 10^0.0084 (log₁₀(1.02/1.0006)), which is WPF's −0.0084 seen from
@@ -201,7 +224,8 @@ gives upper bounds of the numbers formed with 𝔰₁: admissible and conservati
   𝔨_♯² = 5.0027324 at 2·10⁻⁴ and 5.0015895 at 1.16365·10⁻⁴, 𝔨_tr² = 1.000542 and 1.000315. Not worth a new table.
 - The evaluator's HMAX = 7.49989·10⁻⁴ is above 𝔰₁ and so conservative: it raises the record's K_rec^r by ≤ 3·10⁻⁴
   decades through 𝔥 (𝔨_♯² 5.010257, 𝔨_tr² 1.002033). Its K(υ) form, a per-node υ from a grid, adds the rest of the
-  +0.0056 in §2.3. Neither lowers the record, so there is no finding against it here.
+  +0.0056 in §2.3. Its own b_Π (the 𝔩_D^Π coefficient, formed at HMAX) adds +0.0036 at the nodes (§2.3; +0.0033 at
+  (2, D_A)). [R-W-DEC m2] None of these lowers the record, so there is no finding against it here.
 
 **𝔤₁.** The text's 𝔤₁ = 1 + 2𝔰_♭ (87:5623) is 1.0006 at (1, D_A) and 1.0002 at (2, D_A) [R-WPF fix]. The evaluator's
 G1X = 1.02 is larger, hence conservative: +0.0084 decades on 𝔤₁C_S^h wherever that term leads (WPF's −0.0084 the other
@@ -285,7 +309,8 @@ Read down the table:
   0.00331 to 0.00157 (−0.32 dec) and C_S^f from 0.00263 to 0.00118 (−0.35). But ζ₀ changes the cover cells' bounds, so
   PORT-B's refinement then builds a different cover (26,170 cells), on whose cells the O2 values (computed on the base
   cover's cells) reach only 41 % (`cov`, a cell inside a source) or 42 % (`cov2`, covered by sources). Building on the
-  base cover itself (COVER) puts every O2 value in use: −0.212 at once.
+  base cover itself (COVER, with `cov`) puts every O2 value in use: −0.212 at once against the `cov2` row, −0.224
+  against the `cov` row. [R-W-DEC n6]
 - **ζ₁** raises the first order at the node floor's node (22, 32, 14) by 0.064 (11.4750 → 11.5389) and lowers it at the
   corner where W sits (𝔨_rec 0.00276 → 0.00256 after refinement, −0.033): W follows the corner. ζ₁'s vertex values
   were made from the evaluator's float letter-free parts, not from the O2 enclosures in use; a ζ₁ made from those is
@@ -314,7 +339,9 @@ cover's refinement stops lowering it after four rounds: **with these choices W s
 (point floor 11.5940), and 11.5914 once the query cells carry their own order-2 parts**, 0.294 decades over the record.
 At RC7cr's leaf the same steps give 11.609443, 11.602788, 11.597254, 11.593951, 11.593189 (35,739 cells), point floor
 11.591274, `covq` 11.588716. What remains above the node floor (0.057) is the maximum sitting between the
-evaluator's nodes, in the corner, not cell width; to go lower one has to lower the corner's 𝔨_rec, whose 96 % is
+evaluator's nodes, in the corner, not query-cell width (the query stands 0.0018 above the point floor; both floors read
+the cover cells' tables, so the cover's piece width is inside them) [R-W-DEC n3]; to go lower one has to lower the
+corner's 𝔨_rec, whose 96 % is
 K_rec^r C₁^Γ — the first-order face constant along the face (a sup over q ≤ b by its definition, which the table
 carries per piece).
 
@@ -325,15 +352,15 @@ Each switch's old setting is WPF's (PORT-B's), and with all of them old the copy
 | switch | old (WPF / PORT-B) | new | what it is, and why the bound holds |
 |---|---|---|---|
 | QTOP, QLEV, QTOL, QMAX | 16, 3, 0, 8 | 32, 3, 0.002, 14 | the query: bisect the 32 highest query cells per level, at least 3 levels, and go on (up to 14) while the last two levels lowered log₁₀ W by 0.002 or more. Any set of query cells covering D^κ gives an upper bound (WPF's own loop, deeper). |
-| O2 | off | `cov` (`covq`, `cov2`) | 𝔷′, 𝔯_♯, 𝔷₁^u, 𝔷₂^u enclosed on each cover cell by PORT-B's own order-2 theorem and code (supbb.py's ORDER 2: cells3 order-2 jets, order2.cell_bounds2, lf3.item4 at its equaliser, 𝔥 = 2·10⁻⁴), applied to the cover cell instead of read from the 2,240 cells of sup_s1_S_o2.npz; the value used is min(table, own). A source value reaches a cell only if the cell lies inside the source cell (`cov`), or the sources meeting it cover it in exact volume, all finite (`cov2`, the largest of them); a failed enclosure is +∞ and the table value stands. `covq` also encloses the query cells' own 𝔷₁^u, 𝔷₂^u, 𝔯_♯. Computed for the 9,817 cover cells with τ₁ ≥ u* − 0.15 (the rest keep the table). |
+| O2 | off | `cov` (`covq`, `cov2`) | 𝔷′, 𝔯_♯, 𝔷₁^u, 𝔷₂^u enclosed on each cover cell by PORT-B's own order-2 theorem and code (supbb.py's ORDER 2: cells3 order-2 jets, order2.cell_bounds2, lf3.item4 at its equaliser, 𝔥 = 2·10⁻⁴), applied to the cover cell instead of read from the 2,240 cells of sup_s1_S_o2.npz; the value used is min(table, own). A source value reaches a cell only if the cell lies inside the source cell (`cov`), or the sources meeting it cover it in volume, all finite (`cov2`, the largest of them; the volume test accepts a shortfall up to 10⁻⁹ of the cell, which should be no tolerance, R-W-DEC m3; `cov2` enters only the 11.824470 row); a failed enclosure is +∞ and the table value stands. `covq` also encloses the query cells' own 𝔷₁^u, 𝔷₂^u, 𝔯_♯. Computed for the 9,817 cover cells with τ₁ ≥ u* − 0.15 (the rest keep the table). |
 | ZETA0, YF | rule C, 0.01μ⁻² | ζ₀·rule C, 10⁻⁶μ⁻² | 𝔲₀ = ζ₀ 𝔲₀^C, ζ₀ the trilinear interpolant on the evaluator's node grid (24 × 37 × 15) with positive vertex values (2.43 to 7.32, median 2.95: the nodal optimum of the zeroth-order objective at t = 10⁻⁶ over rule C, clipped to [1/8, 8]), clamped outside the grid, saved before any constant is formed. On a cell, ζ₀ lies in [min, max] of the vertex values of the grid cells it meets (a trilinear interpolant is a convex combination of its vertex values); every term of PORT-B's zeroth-order integrand is u₀ or 1/u₀ times a nonnegative enclosed factor and nondecreasing in it, so the upper bound takes U(u₀^C X)·ζ_hi and U(X/u₀^C)/ζ_lo, outward-rounded. 𝔶₀^h = 10⁻⁶μ⁻² ∈ (0, μ⁻²]. |
-| ZETA1 | PORT-B's s_u rule | ζ₁·that rule | the same construction for 𝔲₁ (vertex values 0.45 to 0.90, median 0.71: the nodal optimum of the n = 7 bracket, √(min(b_o, b_Π)/X), with the evaluator's letter-free parts); PORT-B's separate upper bounds of 𝔲₁ and 1/𝔲₁ become 𝔲₁^up ζ_hi and (1/𝔲₁)^up/ζ_lo. |
+| ZETA1 | PORT-B's s_u rule | ζ₁·that rule | the same construction for 𝔲₁ (vertex values 0.45 to 0.90, median 0.71: the nodal optimum of the n = 7 bracket, √(min(b_o, b_Π)/X), with the evaluator's letter-free parts); PORT-B's separate upper bounds of 𝔲₁ and 1/𝔲₁ become 𝔲₁^up ζ_hi and (1/𝔲₁)^up/ζ_lo, rounded up with `rup(·, 2)` (W-DEC's code had `rup(·, 1)`, the identity in binary64; R-W-DEC M1, fixed in S/rwdec/code_fix; rerun with the fix, W is the same to the last bit). |
 | SEL1 | the zeroth-order forms | `own` | a first-order form per piece of the face table, its own (lem:tl5-hfj-face (b): two families per face), chosen by a float scan among the candidates; any choice gives a valid table. |
 | SEL0 | PORT-B's | `pi1` | the zeroth-order form per piece chosen on the third way's tables (If3/Ih3). |
 | CANDS | 169 forms, step 0.5 | `fine` | PORT-B's 169 plus a grid of step 0.125 over the box of the forms in use, padded by 0.5 (2,374 on PORT-B's build, 1,850 on the ζ₀ build): the list the selections choose from. |
 | COVER | own (64 × 32 × 8 grid, 12 refinement rounds) | a file's cells | the cells of the base build's cover, given to the build in place of its grid and refinement. The file's cells are the base build's cover cell for cell (selftest `cover`). This puts ζ₀'s build on the cells where the O2 values were computed. |
 | ref_steps | none | k rounds | PORT-B's refine_ent (its refinement on the entry), one round per step, a query after each. |
-| LEAF | WPF's (θ 0.6875, 𝔰₁ 1.16365·10⁻⁴) | `rc7cr` | RC7cr's rule-row leaf: 𝔵 0.17, 𝔰₁ 9.6907·10⁻⁵, 𝔵^ψ_q 0.00982948 (𝔥 = 2·10⁻⁴ is at or above both 𝔰₁). |
+| LEAF | WPF's (θ 0.6875, 𝔰₁ 1.16365·10⁻⁴) | `rc7cr` | RC7cr's rule-row leaf: 𝔵 0.17, 𝔰₁ 9.6907·10⁻⁵, 𝔵^ψ_q 0.00982948 (𝔥 = 2·10⁻⁴ is at or above both 𝔰₁). Only these scalars (FLOAT, from the record) are re-formed; θ (0.75 at RC7cr's row) is not switched, since the letters are per μ and R22, R22Q are the list maxima the RC7cr record also used. [R-W-DEC n4] |
 
 The ζ factors are admissible by lem:tl5-hfxi-choices (10296): fixed before the constants, continuous on D̄, multilinear
 on finitely many closed cells with vertex values in range, one function for all faces and families of its steps (7710).
@@ -341,14 +368,15 @@ Their vertex values are FLOAT choices; only the enclosure has to be proved, and 
 
 ### 5.2 Selftests, each with a negative control
 
-`wdself2.py` (all tests: CPU 30 s, 396 MB; the O2-cover pair 5.4 s; `cover` 67 s, 304 MB; all OK):
+`wdself2.py` (the first five tests: CPU 30 s, 396 MB; the O2-cover pair 5.4 s; `cover` 67 s, 304 MB; all seven
+together about 99 CPU-s, 404 MB [R-W-DEC n2]; all OK):
 
 | test | checks | result | negative control |
 |---|---|---|---|
 | zeta_range | Zeta.range against the interpolant at random points of random boxes | 0 violations | the range of the box shifted by its own width: 1,621 violations |
 | zeta_boxes | Zeta.range on 3,000 chart boxes of PORT-B's cover, mapped to (u, v) | 0 violations at 18,000 points | a neighbouring cell's range: 950 |
 | zeta0_cells | the patched cell bounds: ζ₀ off is PORT-B's function object; ζ₀ = 1 is within 6.7·10⁻¹⁶ of If3, Ih3 and never below; with a strongly varying ζ₀ the cell bounds dominate the float integrand at u₀ = ζ₀(p)u₀^C(p) | 0 violations at 720 points of 120 cells | the range swapped (ζ_lo on u₀, ζ_hi on 1/u₀): 1,440 |
-| o2_cells | wdo2cov's per-cell enclosures of 𝔷′, 𝔯_♯, 𝔷₁^u, 𝔷₂^u dominate the same code's thin enclosures at random points | 0 violations at 96 points of 24 cells | one octant's enclosure against the whole cell: 12 (𝔷′), 16 (𝔷₂^u) |
+| o2_cells | wdo2cov's per-cell enclosures of 𝔷′, 𝔯_♯, 𝔷₁^u, 𝔷₂^u dominate the same code's thin enclosures at random points | 0 violations at 96 points of 24 cells | one octant's enclosure against the whole cell: 12 (𝔷′), 16 (𝔷₂^u); 0 for 𝔯_♯ and 𝔷₁^u, so the control does not show the test can see those two [R-W-DEC m4] |
 | o2_contain | a value reaches exactly the boxes inside its source | exact | an overlapping, not contained box: +∞ |
 | o2_cover | `cov2`: the largest over covering sources | synthetic max right; exact on the 9,817 sources; equal to o2_contain there; the 8 halves of 64 sources take the parent's value | half outside the sources, or a source with +∞: +∞; boxes widened past the cover: +∞ |
 | cover | the COVER file's cells are the base build's cover cell for cell, and meet pairwise in zero volume | 24,921 cells identical; overlap volume 0 | one duplicated cell: overlap > 0; one dropped cell: not identical |
@@ -357,6 +385,10 @@ Regressions: every switch old reproduces WPF bit for bit, from a fresh build and
 (`nodes`) on WPF's setting gives 11.683421 at node (23, 24, 14), equal to wdnm's independent P at the nodes; `defrc`
 reruns WPF's setting at RC7cr's leaf (11.925994).
 
+Not covered by a selftest [R-W-DEC m4]: the ζ₁ scaling in `EntryW._u1` and its rounding (R-W-DEC's
+S/rwdec/code_fix/wdself3.py now covers it, and found M1), the LEAF switch, `covq` on query cells, `refine_ent`'s
+inheritance of O2 values, and the `terms2` override against PORT-B's.
+
 ### 5.3 The lowest proved W at (1, D_A)
 
 | leaf | setting | W | over its record | against WPF's setting at that leaf |
@@ -364,8 +396,11 @@ reruns WPF's setting at RC7cr's leaf (11.925994).
 | WPF's (θ 0.6875, 𝔰₁ 1.16365·10⁻⁴) | every new choice on the base cover, 4 rounds of refinement, `covq` | **11.591370** | **+0.294281** (record 11.297089) | −0.337128 (11.928498) |
 | RC7cr's rule row (𝔵 0.17, 𝔰₁ 9.6907·10⁻⁵) | the same | **11.588716** | **+0.294947** (RC7cr's record 11.293769) | −0.337278 (11.925994) |
 
-Both are proved upper bounds: every factor is an outward-rounded enclosure over its cell, every choice is admissible
-(§3, §5.1), and the query's cells cover D^κ. The floors beside them (FLOAT as floors): point floor 11.594024 and
+Both are proved upper bounds in WPF's sense: PORT-B's letter-free parts and every new choice are outward-rounded
+enclosures over each cell (the ζ₁ factor with R-W-DEC's rounding fix, M1), every choice is admissible (§3, §5.1), and
+the query's cells cover D^κ. The letters, couplings and rates are the evaluator's FLOAT readings and the leaf's 𝔰₁,
+𝔵, 𝔵^ψ, 𝔵^ψ_q are record values, so neither number is a bound on the text's W. [R-W-DEC M2] The floors beside them
+(FLOAT as floors): point floor 11.594024 and
 11.591274 on the refined covers before `covq`; node floor 11.538899 and 11.536153. The lead at W is 𝔨_rec at the
 corner (0.002531 and 0.002520 in the record's normalisation, 97 % K_rec^r C₁^Γ); 𝔤₁C_S^h is 0.00129 and C_S^f 0.00097.
 
@@ -409,9 +444,18 @@ given in brackets.
 | W at RC7cr's leaf (Δ over RC7cr's record) | 11.293769 (0) | 11.925994 (+0.6322) | 11.588716 (+0.2949) |
 | RC7cr rule-row margin on ϱ (PREFLIGHT) | 0.78 | 0.16 | **0.49 [0.50]** |
 | — after the 0.27 allowance | 0.51 | −0.11 | **0.22 [0.23]** |
+| — with WPE's depth-2 rate cost (ϱ −0.320), added [R-W-DEC m5] | 0.46 | −0.16 | **0.17 [0.18]** |
+| — with both [R-W-DEC m5] | 0.19 | −0.43 | **−0.10 [−0.09]** |
 
-WPE's cost is added as a separate shift (not measured jointly with W), and its depth-2 rule also raises (1, D_A)'s 𝔵 from
-0.2 to 0.25 (𝔰₁ 1.45·10⁻⁴, WPE.md 568), a leaf where W was not measured here (𝔥 = 2·10⁻⁴ still covers it).
+WPE's cost is added as a separate shift (not measured jointly with W), and its depth-2 rule also raises (1, D_A)'s 𝔵
+from 0.2 to 0.25 (𝔰₁ 1.45·10⁻⁴, WPE.md 568), a leaf where W was not measured here (𝔥 = 2·10⁻⁴ still covers it).
+
+**With everything counted** — the lowest proved W, R-PHI-C's full allowance and WPE's depth-2 rate cost — the margin at
+the rule row's leaf is −0.10 (−0.09 on the one-for-one reading), and a 1 % rate margin (WPE) would cost a further 0.039.
+Without R-PHI-C's allowance it is +0.17. Every input here is FLOAT: the letters (the stub), the couplings, the rates
+(the evaluator's), the leaf's 𝔰₁ and 𝔵, WPH's relation from W to the targets, PREFLIGHT's margins, R-PHI-C's allowance
+and WPE's cost; and the shifts are added, not measured together. Only W itself is proved (in the sense of §1). The joint
+run of §7 item 8 is what would settle the sign. [R-W-DEC m5]
 
 ## 6. (2, D_A): do the same choices explain its rise?
 
@@ -446,7 +490,7 @@ One at a time, from PORT-B's nodal base: first-order family −0.147 / −0.277 
 alone −0.104 / −0.065), letter-free parts −0.140 / −0.130 (𝔷′ and 𝔯_♯ alone), 𝔲₁ optimum −0.034 / −0.082, z
 −0.005 / −0.012, K(υ) +0.006 / +0.009; every zeroth-order switch ≤ 2·10⁻⁴ on W, though t moves C_S^h by tenths of
 a decade in both. The one difference in kind: at (2, D_A) the evaluator's own u1n is below PORT-B's rule (−0.039),
-where at (1, D_A) it is above (+0.036). 𝔨_rec leads at the W node at every stage in both.
+where at (1, D_A) it is above (+0.036). 𝔨_rec leads at the W node at every stage of the chain in both. [R-W-DEC m1]
 
 **The 𝔤₁ branch at (2, D_A).** The text's 1.0002 against the evaluator's G1X = 1.02 is 0.0086 decades on 𝔤₁C_S^h
 (log₁₀(1.02/1.0002)); 0 on W at every node state and in the record, since 𝔨_rec leads; WPF's run used 1.0006 (0.0084),
@@ -454,15 +498,18 @@ which R-WPF's fix removes without moving W.
 
 **The cell part at (2, D_A).** On PORT-B's choices: node floor 10.479910 (node (23, 24, 0)); WPF's query 10.711045;
 a deeper query (32 cells a level, 15 levels) 10.629048 and (64, 19 levels, 6,720 cells) 10.613070, with the point floor
-10.606428 beside it. So finer query cells take 0.098 of the 0.231, and the query then settles 0.127 above the node
-floor, at the x ≈ −0.86 end (t ≈ −0.037, σ ≈ 0.94), with 𝔨_rec leading (94 % K_rec^r C₁^Γ). At (1, D_A) that residue
-was mostly the coarse table and the zeroth-order rule, which O2 and ζ₀ removed; the same is expected here but not
-measured: O2 at (2, D_A) needs the 22,893 cover cells with τ₁ within 0.02 of u* (refinement put half the cover there),
-about 1,950 CPU-s, or 2,700 for all 32,209 within 0.15.
+10.606428 beside it. So finer query cells take 0.098 of the 0.231, and the query then stands 0.133 above the node
+floor (the point floor 0.127; no refinement of the cover was run here) [R-W-DEC n5], at the x ≈ −0.86 end (t ≈ −0.037, σ
+≈ 0.94), with 𝔨_rec leading (94 % K_rec^r C₁^Γ). At (1, D_A) that residue was mostly the coarse table and the
+zeroth-order rule, which O2 and ζ₀ removed; the same is expected here but not measured: O2 at (2, D_A) needs the 22,893
+cover cells with τ₁ within 0.02 of u* (refinement put half the cover there), about 1,950 CPU-s, or 2,700 for all 32,209
+within 0.15.
 
 So the rise at (2, D_A), +0.80 over the stub's text W (WPF's figure; +0.86 over the record), has the same anatomy as (1,
-D_A)'s: all of the node part is first order, led by the first-order family, then 𝔲₁'s rule and the coarse table, and the
-cell part is about a quarter decade in both. (1, D*) and (2, D*) were not measured here.
+D_A)'s: in the chain's order all of the node part is first order, led by the first-order family, then 𝔲₁'s rule and the
+coarse table (on the admissible path t and 𝔲₀ move W by +0.030 and −0.097 here; switched first order first, the
+zeroth-order choices take 0.174 of the +0.499 and the first order 0.325 [R-W-DEC m1]), and the cell part is about a
+quarter decade in both. (1, D*) and (2, D*) were not measured here.
 
 ## 7. What is left
 
