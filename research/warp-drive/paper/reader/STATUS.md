@@ -72,19 +72,23 @@ its own directory; WPF is to finish the remaining three cases and update its int
 every job under 2.5 GB. The pause's record stays on the checkpoint branch (commits 8ef9a58, c506acc, fb654a7, 567c516)
 as the restore point.
 
-**Done since the resumption.** WPF, (1, D_A) complete (notes/reports/WPF.md, updated in place; held for its reader). The
-interim report's reading of the evaluator's factor qm_ was wrong and is corrected: it is the leaf factor
-C_(E,0)(𝔶)/C_(E,0)(1,1), part of W, which the evaluator applies once at the end; the text-against-record difference
-(+0.0499 decades) is unchanged. With PORT-B's proved letter-free parts in place of the stub, the text's W at (1, D_A)
-rises to log10 W = 11.9285, +0.58 decades over the stub and +0.63 over the record, and every first-order quantity rises
-at the 1,000 nodes (by 0.08 to 0.59 decades), none falls: the evaluator's figures are point floats at its own per-node
-choices, PORT-B's are enclosures over cover cells, so neither is in error; the rise is not yet decomposed beyond
-PORT-B's own cell-to-point ratios (at most 0.045 decades). What this does to the margins is for WPH's aggregate. (2,
-D_A) was mid-run at the hand-back; (1, D*) and (2, D*) follow. PHI-F (notes/reports/PHI-F.md, adopted from the fixed
-copy of R-PHI-F, notes/reviews/R-PHI-F.md: CONFIRMED WITH THE FIXED COPY, no major finding; the adopted code is the
-reader's fixed copy, whose selftest now asserts the fast path against the full one and rejects a scrambled Ball word,
-and whose values equal PHI-F's): the 𝒢^Φ inputs to 𝒞_f now cost about 290 CPU-h over both seeds' 30,528 cells, against
-1,440 (target about 520), by words of length two or more taken in Ball arithmetic, the eight q in one pass, one
+**Done since the resumption.** WPF, all four cases (notes/reports/WPF.md; its reader R-WPF running): every leaf of F3–F9
+and G6 reproduces the evaluator to 5 × 10⁻¹⁵, 𝔨_rec and W's node maximum reproduce the record exactly, and the text's W
+differs from the record by +0.0499, +0.0670, −0.0602 and +0.0036 decades in (1, D_A), (2, D_A), (1, D*) and (2, D*),
+each split into three measured terms (in D* two large ones cancel: the text's weight above the evaluator's, and the
+record's maximum at nodes outside D^κ). The proved letter-free parts raise W over the stub by +0.58, +0.80, +0.70 and
++0.86 decades (upper bounds; the D* queries not converged at six levels). At (1, D_A) first: The interim report's
+reading of the evaluator's factor qm_ was wrong and is corrected: it is the leaf factor C_(E,0)(𝔶)/C_(E,0)(1,1), part of
+W, which the evaluator applies once at the end; the text-against-record difference (+0.0499 decades) is unchanged. With
+PORT-B's proved letter-free parts in place of the stub, the text's W at (1, D_A) rises to log10 W = 11.9285, +0.58
+decades over the stub and +0.63 over the record, and every first-order quantity rises at the 1,000 nodes (by 0.08 to
+0.59 decades), none falls: the evaluator's figures are point floats at its own per-node choices, PORT-B's are enclosures
+over cover cells, so neither is in error; the rise is not yet decomposed beyond PORT-B's own cell-to-point ratios (at
+most 0.045 decades). What this does to the margins is for WPH's aggregate. PHI-F (notes/reports/PHI-F.md, adopted from
+the fixed copy of R-PHI-F, notes/reviews/R-PHI-F.md: CONFIRMED WITH THE FIXED COPY, no major finding; the adopted code
+is the reader's fixed copy, whose selftest now asserts the fast path against the full one and rejects a scrambled Ball
+word, and whose values equal PHI-F's): the 𝒢^Φ inputs to 𝒞_f now cost about 290 CPU-h over both seeds' 30,528 cells,
+against 1,440 (target about 520), by words of length two or more taken in Ball arithmetic, the eight q in one pass, one
 recomputation removed and the zero rows skipped in stage 2, under two lemmas with proofs; the fast path loosens 𝒢^Φ by
 at most 1.31 %. ρ⁻¹ is now the per-cell minimum of the two rigorous forms, never worse at the 54 cell and site pairs
 measured, and removes the t-width cliff (chart B, the 2⁻⁴ cell from ×6.8 to ×1.12). The μ = 1 run is estimated at 37 to
@@ -115,8 +119,8 @@ is the float 𝔰₁ itself on all 18 rows (the tolerance acts on 15); the claim
 established and is restated after a 60-digit comparison (largest residual 1.07 × 10⁻¹⁴; no row or pin moves); and the
 selftests' list of what they do not cover was incomplete.
 
-**Running (2026-12-11, 06:25 UTC).** Builders WPF, WPP, WPE and PHI-F (its remaining sites; SCOPE-R packages F, P,
-E and the 𝒢^Φ speed-up), with stub inputs where WP-D will supply them; W-DEC. The two runs:
+**Running (2026-12-11, 08:00 UTC).** Builders WPP and WPE (SCOPE-R packages P and E, with stub inputs where WP-D will
+supply them), PHI-F (its remaining sites), W-DEC, and the reader R-WPF. The two runs:
 - The reference rerun s1C_r (layout B, M = 184): 15 of 30 columns done at the checkpoint it resumed from, about 4.7 h
   per column.
 - Production of (1, D_A). Segment 0 is done (480 cells in 33.8 h; element file 1.12 GB): the hand-off check and the
