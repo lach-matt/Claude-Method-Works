@@ -64,13 +64,13 @@ and notes/reviews/.
 
 **Resumed (author's request, 2026-12-11).** The machine had restarted during the pause, its disk intact and its clock
 stopped at 2026-12-06 21:52 UTC, so neither run was alive and nothing was lost. The reference rerun was restarted from
-its checkpoint of 19:37 UTC on 2026-12-06 (the end of column 15, 420 cells, RESUME confirmed in its log), and segment 1
-of the production from its 148 finished cell files (the rule resumes from checksummed cells); the watcher was restarted
-on it. Columns of the reference done between the checkpoint and the stop are recomputed, about 2 hours. WPF, WPP, WPE,
-WPH and PHI-F were relaunched at 05:42 UTC with their briefs, a resume notice and their own notes, each continuing in
-its own directory; WPF is to finish the remaining three cases and update its interim report in place, and WPE to keep
-every job under 2.5 GB. The pause's record stays on the checkpoint branch (commits 8ef9a58, c506acc, fb654a7, 567c516)
-as the restore point.
+its checkpoint of 19:37 UTC on 2026-12-06 (the end of its fourteenth column, 420 cells, RESUME confirmed in its log),
+and segment 1 of the production from its 148 finished cell files (the rule resumes from checksummed cells); the watcher
+was restarted on it. The part of its fifteenth column done between the checkpoint and the stop is recomputed, about 2
+hours. WPF, WPP, WPE, WPH and PHI-F were relaunched at 05:42 UTC with their briefs, a resume notice and their own notes,
+each continuing in its own directory; WPF is to finish the remaining three cases and update its interim report in place,
+and WPE to keep every job under 2.5 GB. The pause's record stays on the checkpoint branch (commits 8ef9a58, c506acc,
+fb654a7, 567c516) as the restore point.
 
 **Done since the resumption.** WPF, all four cases (notes/reports/WPF.md, adopted from the fixed copy of R-WPF,
 notes/reviews/R-WPF.md: CONFIRMED WITH THE FIXED COPY; the reader reran validate, the selftests, the branch and bound
@@ -145,10 +145,10 @@ but wants one sentence in def:tl5-hfaleph-constants, and forming 𝔮 by 𝔮^Ξ
 both noted for the text; and the cost projection, scaled by new cells rather than refinements, gives about 0.3 to 1.4
 CPU-h at K = 800 against 1.1 to 3.6, with the store at 0.2 to 1.1 GB.
 
-**Running (2026-12-11, 10:20 UTC).** WPE (SCOPE-R package E, with stub inputs where WP-D will supply them) and W-DEC.
+**Running (2026-12-11, 11:50 UTC).** WPE (SCOPE-R package E, with stub inputs where WP-D will supply them) and W-DEC.
 The two runs:
-- The reference rerun s1C_r (layout B, M = 184): 16 of 30 columns done (the sixteenth at 10:12 UTC, with its
-  checkpoint), about 4.7 h per column.
+- The reference rerun s1C_r (layout B, M = 184): 15 of 30 columns done (the fifteenth at 09:34 UTC, with its checkpoint;
+  the figure of 16 given here at 10:20 UTC was one too many), 3.7 to 6.5 h per column over the last four, with the load.
 - Production of (1, D_A). Segment 0 is done (480 cells in 33.8 h; element file 1.12 GB): the hand-off check and the
   element file's checksum pass, and the hand-off agrees with the quad-double reference to 7 × 10⁻⁴² (its accuracy). The
   cell criterion (every cell's defect before its last correction at most 10⁻⁵⁷) fails at three cells of column 15, at
@@ -163,12 +163,15 @@ The two runs:
   hand-off, its element file and the two cells the assembly reads are relabelled (the header digest only, every data
   byte kept); cells (0,0) and (0,1), recomputed under the new configuration, are byte-identical to the production's
   relabelled. Segment 0 is on the checkpoint branch (111d536: the hand-off, its checks, the acceptance with its
-  evidence, the relabelling record, and the element file in 95 MB parts), and segment 1 (columns 16 to 23) has run since
-  03:17 UTC. A watcher checks and pushes each of segments 1 to 5 as it ends and starts the next; it stops at a failing
-  check, since the remedy is a decision. Segment 1 slowed from about 9 cells an hour to about 4 once the agents' jobs
-  ran, because it had been launched at their scheduling priority; since 13:55 UTC it runs at the reference run's (about
-  1.7 cores each, the agents' jobs sharing the rest), as the author's decision that the two share the cores intends, and
-  later segments start the same way. Segment 1 had 223 of its 240 cells at 10:12 UTC.
+  evidence, the relabelling record, and the element file in 95 MB parts), and so is segment 1 (columns 16 to 23;
+  a87b093: the hand-off, its checks, and the element file, 0.52 GB, in 95 MB parts). All three of its checks pass, the
+  cell criterion among them: its worst cell is at 2.6 × 10⁻⁷⁰ against 10⁻⁵⁷, the gain per outer step between 3.1 and
+  12.9 decades (median 9.4), so the counts (9, 50) cured column 15's shortfall. Segment 2 has run since 11:09 UTC. A
+  watcher checks and pushes each of segments 1 to 5 as it ends and starts the next; it stops at a failing check, since
+  the remedy is a decision. Segment 1 slowed from about 9 cells an hour to about 4 once the agents' jobs ran, because it
+  had been launched at their scheduling priority; since 13:55 UTC it runs at the reference run's (about 1.7 cores each,
+  the agents' jobs sharing the rest), as the author's decision that the two share the cores intends, and later segments
+  start the same way.
 
 **Done since 13:35.** R-PREFLIGHT (notes/reviews/R-PREFLIGHT.md): confirmed with the fixed copy, adopted as
 notes/reports/PREFLIGHT.md; three major findings, all on (1, D_A). PREFLIGHT's faces on τ-slabs missed the inner face's
