@@ -1,0 +1,63 @@
+grid (p_xi 26, p_v 39, M 184) built in 1.6 s
+seg 4 diag 0 cells 1: setup 1.6 s, total 182.2 s wall, 345.6 s cpu; per node: 1715 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 116.0 us cpu per node per evaluation of P (320-bit), c_I = 1.45 us cpu per node per inner sweep (binary64)
+seg 4 diag 1 cells 1: setup 1.6 s, total 181.3 s wall, 345.9 s cpu; per node: 1716 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 116.2 us cpu per node per evaluation of P (320-bit), c_I = 1.45 us cpu per node per inner sweep (binary64)
+seg 4 diag 2 cells 1: setup 1.8 s, total 182.1 s wall, 344.5 s cpu; per node: 1709 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 116.1 us cpu per node per evaluation of P (320-bit), c_I = 1.45 us cpu per node per inner sweep (binary64)
+seg 4 diag 3 cells 1: setup 1.9 s, total 185.6 s wall, 351.3 s cpu; per node: 1743 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 116.5 us cpu per node per evaluation of P (320-bit), c_I = 1.46 us cpu per node per inner sweep (binary64)
+seg 4 diag 4 cells 1: setup 1.8 s, total 187.9 s wall, 357.6 s cpu; per node: 1774 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 117.1 us cpu per node per evaluation of P (320-bit), c_I = 1.47 us cpu per node per inner sweep (binary64)
+seg 4 diag 5 cells 1: setup 1.8 s, total 191.9 s wall, 361.2 s cpu; per node: 1792 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 117.8 us cpu per node per evaluation of P (320-bit), c_I = 1.48 us cpu per node per inner sweep (binary64)
+seg 4 diag 6 cells 1: setup 1.9 s, total 189.7 s wall, 358.9 s cpu; per node: 1780 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 118.2 us cpu per node per evaluation of P (320-bit), c_I = 1.48 us cpu per node per inner sweep (binary64)
+seg 4 diag 7 cells 1: setup 1.7 s, total 176.5 s wall, 346.5 s cpu; per node: 1719 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 118.0 us cpu per node per evaluation of P (320-bit), c_I = 1.48 us cpu per node per inner sweep (binary64)
+seg 4 diag 8 cells 1: setup 1.6 s, total 182.9 s wall, 345.1 s cpu; per node: 1712 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 117.8 us cpu per node per evaluation of P (320-bit), c_I = 1.47 us cpu per node per inner sweep (binary64)
+seg 4 diag 9 cells 1: setup 1.7 s, total 183.5 s wall, 346.8 s cpu; per node: 1721 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 117.7 us cpu per node per evaluation of P (320-bit), c_I = 1.47 us cpu per node per inner sweep (binary64)
+seg 4 diag 10 cells 1: setup 1.7 s, total 179.3 s wall, 339.7 s cpu; per node: 1685 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 117.4 us cpu per node per evaluation of P (320-bit), c_I = 1.47 us cpu per node per inner sweep (binary64)
+seg 4 diag 11 cells 1: setup 1.7 s, total 180.6 s wall, 343.1 s cpu; per node: 1702 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 117.2 us cpu per node per evaluation of P (320-bit), c_I = 1.46 us cpu per node per inner sweep (binary64)
+seg 4 diag 12 cells 1: setup 1.7 s, total 182.3 s wall, 343.6 s cpu; per node: 1705 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 117.1 us cpu per node per evaluation of P (320-bit), c_I = 1.46 us cpu per node per inner sweep (binary64)
+seg 4 diag 13 cells 1: setup 1.6 s, total 180.4 s wall, 341.4 s cpu; per node: 1694 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 116.9 us cpu per node per evaluation of P (320-bit), c_I = 1.46 us cpu per node per inner sweep (binary64)
+seg 4 diag 14 cells 1: setup 1.6 s, total 180.7 s wall, 342.6 s cpu; per node: 1700 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 116.8 us cpu per node per evaluation of P (320-bit), c_I = 1.46 us cpu per node per inner sweep (binary64)
+seg 4 diag 15 cells 1: setup 1.7 s, total 183.2 s wall, 346.2 s cpu; per node: 1718 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 116.7 us cpu per node per evaluation of P (320-bit), c_I = 1.46 us cpu per node per inner sweep (binary64)
+seg 4 diag 16 cells 1: setup 1.7 s, total 180.6 s wall, 343.2 s cpu; per node: 1702 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 116.6 us cpu per node per evaluation of P (320-bit), c_I = 1.46 us cpu per node per inner sweep (binary64)
+seg 4 diag 17 cells 1: setup 1.6 s, total 176.0 s wall, 333.0 s cpu; per node: 1652 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 116.4 us cpu per node per evaluation of P (320-bit), c_I = 1.45 us cpu per node per inner sweep (binary64)
+seg 4 diag 18 cells 1: setup 1.6 s, total 177.8 s wall, 335.5 s cpu; per node: 1665 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 116.2 us cpu per node per evaluation of P (320-bit), c_I = 1.45 us cpu per node per inner sweep (binary64)
+seg 4 diag 19 cells 1: setup 1.7 s, total 178.0 s wall, 336.8 s cpu; per node: 1671 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 116.0 us cpu per node per evaluation of P (320-bit), c_I = 1.45 us cpu per node per inner sweep (binary64)
+seg 4 diag 20 cells 1: setup 1.6 s, total 181.6 s wall, 342.9 s cpu; per node: 1701 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 116.0 us cpu per node per evaluation of P (320-bit), c_I = 1.45 us cpu per node per inner sweep (binary64)
+seg 4 diag 21 cells 1: setup 1.6 s, total 181.1 s wall, 341.9 s cpu; per node: 1696 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 116.0 us cpu per node per evaluation of P (320-bit), c_I = 1.45 us cpu per node per inner sweep (binary64)
+seg 4 diag 22 cells 1: setup 1.8 s, total 180.0 s wall, 343.3 s cpu; per node: 1702 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 116.0 us cpu per node per evaluation of P (320-bit), c_I = 1.45 us cpu per node per inner sweep (binary64)
+seg 4 diag 23 cells 1: setup 1.6 s, total 183.5 s wall, 336.7 s cpu; per node: 1671 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 115.9 us cpu per node per evaluation of P (320-bit), c_I = 1.45 us cpu per node per inner sweep (binary64)
+seg 4 diag 24 cells 1: setup 1.9 s, total 189.2 s wall, 339.8 s cpu; per node: 1686 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 115.8 us cpu per node per evaluation of P (320-bit), c_I = 1.45 us cpu per node per inner sweep (binary64)
+seg 4 diag 25 cells 1: setup 1.8 s, total 190.5 s wall, 341.6 s cpu; per node: 1695 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 115.8 us cpu per node per evaluation of P (320-bit), c_I = 1.44 us cpu per node per inner sweep (binary64)
+seg 4 diag 26 cells 1: setup 1.9 s, total 187.3 s wall, 336.4 s cpu; per node: 1669 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 115.7 us cpu per node per evaluation of P (320-bit), c_I = 1.44 us cpu per node per inner sweep (binary64)
+seg 4 diag 27 cells 1: setup 1.7 s, total 180.3 s wall, 336.3 s cpu; per node: 1668 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 115.6 us cpu per node per evaluation of P (320-bit), c_I = 1.44 us cpu per node per inner sweep (binary64)
+seg 4 diag 28 cells 1: setup 1.6 s, total 183.0 s wall, 335.2 s cpu; per node: 1663 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 115.5 us cpu per node per evaluation of P (320-bit), c_I = 1.44 us cpu per node per inner sweep (binary64)
+seg 4 diag 29 cells 1: setup 1.8 s, total 188.0 s wall, 337.9 s cpu; per node: 1677 us cpu for (N_o, N_i) = (9, 50) [2 threads]
+  so far: c_P = 115.5 us cpu per node per evaluation of P (320-bit), c_I = 1.44 us cpu per node per inner sweep (binary64)
+hand-off of segment 4: digest 2a77ceacb8e58ef52d1c17f1bca3eeb6e7e7ae495301cd0d794c66b371cc8d44 (canonical string 85094295 bytes; stored 35800354 bytes)
+segment 4 done: 30 cells in 5488.7 s; element file 71607830 bytes
