@@ -192,7 +192,7 @@ face, worth 0.07 to 0.15 decades at the nodes and not yet in the proved code. At
 rise (+0.86 over the record) with the same anatomy. A leaf costs about 2,256 CPU-s from nothing and 673 more for a
 second, at most 1.04 GB.
 
-**Running (2026-12-11, 13:20 UTC).** The reader R-W-DEC, and WPE-K, which looks for rates admissible between the
+**Running (2026-12-11, 13:05 UTC).** The reader R-W-DEC, and WPE-K, which looks for rates admissible between the
 nodes at less cost in φ than the fit on cells, and measures κ and κ′ (the text leaves them in (0, 1/4]). The two runs:
 - The reference rerun s1C_r (layout B, M = 184): 15 of 30 columns done (the fifteenth at 09:34 UTC, with its checkpoint;
   the figure of 16 given here at 10:20 UTC was one too many), 3.7 to 6.5 h per column over the last four, with the load.
