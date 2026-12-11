@@ -145,7 +145,7 @@ but wants one sentence in def:tl5-hfaleph-constants, and forming 𝔮 by 𝔮^Ξ
 both noted for the text; and the cost projection, scaled by new cells rather than refinements, gives about 0.3 to 1.4
 CPU-h at K = 800 against 1.1 to 3.6, with the store at 0.2 to 1.1 GB.
 
-**Running (2026-12-11, 11:50 UTC).** WPE (SCOPE-R package E, with stub inputs where WP-D will supply them) and W-DEC.
+**Running (2026-12-11, 11:45 UTC).** WPE (SCOPE-R package E, with stub inputs where WP-D will supply them) and W-DEC.
 The two runs:
 - The reference rerun s1C_r (layout B, M = 184): 15 of 30 columns done (the fifteenth at 09:34 UTC, with its checkpoint;
   the figure of 16 given here at 10:20 UTC was one too many), 3.7 to 6.5 h per column over the last four, with the load.
