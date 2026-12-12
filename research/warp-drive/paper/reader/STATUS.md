@@ -305,12 +305,15 @@ and WPE-K allow each cell its own budget, so the cheapest route is refinement dr
 which cannot run on proved inputs until ℱ_(m,ϰ) is built. The fixed module is safe on the long run's store once its
 refinement is done, its workers stopped and before `finish`, one pass at a time.
 
-**Running (2026-12-12, 03:05 UTC).** WP-L4, a builder of Λ_4 and Λ^R_4 and of 𝒞_f, whose draft decision is to add them
-later as a job of their own, since nothing in the long run reads them. The jets pass's long run on the assembled case of
-(1, D_A) is initialised with the fixed code (2,880 level-0 cells in 96 chunks; the case bound to the configuration by
-its parameter digest e725aa99…) and starts when the reference rerun's nineteenth column ends: a script then restarts the
-reference on two threads from that column's checkpoint and starts the two workers at the share production had, by the
-author's decision of 2026-12-05. The runs:
+**Running (2026-12-12, 03:09 UTC).** WP-CPF, a builder of the sixteen ℱ_(m,ϰ), WPE's tightest inputs and the last of its
+per-cell inputs not yet enclosed: Ball enclosures over a cell as modules for the jets pass's store, an independent float
+at points, the precision across x against WPE's budget, and the costs (m ≤ 2 first; m = 3 needs order-six jets, shared
+with WP-L4's route). WP-L4, a builder of Λ_4 and Λ^R_4 and of 𝒞_f, whose draft decision is to add them later as a job of
+their own, since nothing in the long run reads them. The jets pass's long run on the assembled case of (1, D_A) is
+initialised with the fixed code (2,880 level-0 cells in 96 chunks; the case bound to the configuration by its parameter
+digest e725aa99…) and starts when the reference rerun's nineteenth column ends: a script then restarts the reference on
+two threads from that column's checkpoint and starts the two workers at the share production had, by the author's
+decision of 2026-12-05. The runs:
 - The reference rerun s1C_r (layout B, M = 184): 18 of 30 columns done (the eighteenth at 21:36 UTC on 2026-12-11, with
   its checkpoint; 4.0 h), 3.7 to 6.5 h per column over the last seven on two threads, with the load. A container restart
   at about 00:39 UTC on 2026-12-12 stopped it about 3 h into column 19, which was lost; it resumed from column 18's
