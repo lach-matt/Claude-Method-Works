@@ -353,36 +353,53 @@ condition on the weights there. The coupling pass on p1A will use a frozen copy 
 2d86d7dd), kept in the scratchpad for the life of the store, with that md5 always given to cplcheck, which without one
 accepts any module.
 
-WP-CPF (notes/reports/WP-CPF.md; its reader is running) enclosed the sixteen ℱ_(m,ϰ), m = 0 to 3, with ℱ^D_m and ℱ^Y_m,
-as per-cell upper ends PROVED at every point of a WP-D cell, the axis included, by the top ε-coefficient of L̂[ĝ + H] in
-order-three Taylor models and, for the operator norm, the smaller of a Gram bound and a new vertex bound, whose excess
-falls quadratically in the cell width where the Gram bound's falls linearly. WPE should read ℱ_(m,ϰ) itself: the reduced
-form is never smaller and up to 11.5 times larger. The point route agrees with the text's recursion to 6 × 10⁻¹⁴, and an
-independent float is contained at 13,280 point checks on 128 cells near v = ½ and at WPE's four tightest cells. Against
-WPE's nodes (FLOAT) the 0.199 % budget binds only ℱ_(0,0), mostly for v < 0.8; 2⁻⁶ suffices at the tightest cells, but
-near v = ½ ℱ_(0,0) needs 2⁻⁹·⁴ to 2⁻⁹·⁵ in σ alone, one or two halvings beyond the jets pass's level 5 in a strip of 3.3
-% of the σ range, while no uniform cover is affordable (18,000 to 344,000 CPU-h, estimated). The m ≥ 1 values must be
-recomputed on the leaves, not inherited from level 0, where they are 26 to 134 times the value. In production a cell
-costs 3.5 CPU-s at m = 0, 23 at m ≤ 2 and 155 at m = 3; the jets pass's level 0 at m ≤ 2 would take about 19 CPU-h
-(estimated). The module refuses before any write and binds every parent value it uses; it passes its own checker and the
-store's verify on copies of five pilot stores, and its selftest passes with every negative control caught. Left: m = 3
-checked against the float at one cell only, σ = −1 itself, precision on production ĝ, the store-wide run, and the σ
-split for the strip near v = ½.
+WP-CPF (notes/reports/WP-CPF.md, replaced by its reader's fixed copy; notes/reviews/R-WP-CPF.md: CONFIRMED WITH THE
+FIXED COPY and fixed selftest code) enclosed the sixteen ℱ_(m,ϰ), m = 0 to 3, with ℱ^D_m and ℱ^Y_m, as per-cell upper
+ends PROVED at every point of a WP-D cell, the axis included, by the top ε-coefficient of L̂[ĝ + H] in order-three
+Taylor models and, for the operator norm, the smaller of a Gram bound and a new vertex bound, whose excess falls
+quadratically in the cell width where the Gram bound's falls linearly. WPE should read ℱ_(m,ϰ) itself: the reduced form
+is never smaller and up to 11.5 times larger. The point route agrees with the text's recursion to 6 × 10⁻¹⁴, and an
+independent float is contained at 13,280 point checks on 128 cells near v = ½ and at WPE's four tightest cells; the
+reader rebuilt that float and reproduced all 1,120 upper ends and 13,280 checks with no failure, and the route against
+the recursion to 5.2 × 10⁻¹⁴. Against WPE's nodes (FLOAT) the 0.199 % budget binds only ℱ_(0,0), mostly for v < 0.8, and
+2⁻⁶ suffices at the tightest cells. Near v = ½ the report had ℱ_(0,0) driven by σ alone; the reader found that false at
+the store's own leaf shapes (M1, FLOAT): on a level-5 leaf two σ-halvings are needed, and on a leaf one level coarser in
+t splitting σ does nothing (1.29 % against the 0.2 % allowed) until t is halved too. So the split inside the module must
+be in σ and t. No number computed changes. The reader also found the two selftest controls that did not kill the faults
+they stood for (fixed by two new members, which pass with their controls caught), that p1A needs MMAX = 3 since WPE
+needs m = 0 to 3, that one MMAX = 3 chunk costs about 4,970 CPU-s so a pass needs a 12-hour timeout and must run
+detached, and that level 0 is always computed at MMAX, where its m ≥ 1 values are 5 to 112 times the sampled maximum:
+about 124 CPU-h (estimated) at p1A's level 0. In production a cell costs 3.5 CPU-s at m = 0, 23 at m ≤ 2 and 155 at m ≤
+3, and the cost is Python overhead per operation, not floating-point work. The module is frozen for p1A with the fixed
+selftest (S/cpfmod_p1A, cpfmod 58dc59e4; the quick selftest passes there). Its place on p1A, decided by the coordinator
+on the reader's recommendation (the author may overrule it): after DONE.json, the coupling addq and WP-L4's install,
+once WP-L4's workers have exited; then cpfcheck, verify and finish. Taking it before WP-L4 would delay Λ₄ and 𝒞_f by
+five days or more. WP-CPF2, a builder, is to make the module faster, add the σ-and-t split and settle whether the coarse
+levels' m ≥ 1 values are worth their cost; if its module is confirmed before the ℱ pass starts, it replaces the frozen
+one. Left besides: σ = −1 itself, precision on production ĝ, and the store-wide run.
 
-**Running (2026-12-12, 10:53 UTC).** R-WP-CPF, an independent reader of WP-CPF's report and module, started at 10:49
-UTC; it is to say whether the enclosures hold and where the ℱ pass goes on p1A among the post-passes. WP-AX, a builder,
-started at 10:51 UTC: it encloses per cell the last inputs not yet built, those of the W computation (ℳ′_m, ℋ′_m, ℱ′_m,
-𝒜^Ξ_(ij′)) and of the ℵ1 row (ℳ^ℵ, a_C^ℵ, 𝔯₀), reusing WP-CPF's machinery rather than building its own beside it. The
-jets pass's long run on the assembled case of (1, D_A) started at 04:41 UTC with R-WP-D's fixed code and two workers at
-the share production had (the author's decision of 2026-12-05): 2,880 level-0 cells in 96 chunks, the case bound to the
+**Running (2026-12-12, 12:22 UTC).** WP-AX, a builder, started at 10:51 UTC: it encloses per cell the last inputs not
+yet built, those of the W computation (ℳ′_m, ℋ′_m, ℱ′_m, 𝒜^Ξ_(ij′)) and of the ℵ1 row (ℳ^ℵ, a_C^ℵ, 𝔯₀), reusing WP-CPF's
+machinery rather than building its own beside it. WP-CPF2, a builder, started at 12:18 UTC: it is to cut the ℱ module's
+cost at m ≤ 3, build the split in σ and t that R-WP-CPF's M1 asks for near v = ½, and settle with numbers whether the
+coarse levels' m ≥ 1 values are used, the frozen module staying the fallback. WP-GF, a diagnostician, started at 12:22
+UTC on the jets pass's 𝒢^Φ failures (below): the cause, a proved fix, and a plan to complete the run with it. The jets
+pass's long run on the assembled case of (1, D_A) started at 04:41 UTC with R-WP-D's fixed code and two workers at the
+share production had (the author's decision of 2026-12-05): 2,880 level-0 cells in 96 chunks, the case bound to the
 configuration by its parameter digest e725aa99…, and the hand-over script returned the reference to two threads from
-column 19's checkpoint first. By 10:32 UTC 30 of the 96 chunks were written (912 cells at 22.8 CPU-s each, none failed;
-about 12.5 core-hours still owed at level 0), and 136 of the 912 (14.9 %) are hot under the run's threshold rule; at
-least one cell's level-0 upper end of k₃ is not finite, which the run records as +inf and refines like any hot cell. The
-workers also run the four 𝒢^Φ elements at μ = 1, about 4.2 CPU-h each: (1, 1) finished at 08:54 UTC with G^ρ ≤ 10.5557
-over its 1,296 cells, and (2, 1) was at batch 44 of 162 at 10:52. With them, level 0 needs some eleven to twelve hours
-more on the two workers, and the finer levels follow; the run stops at level 5 and writes DONE.json then even if hot
-cells are left, in which case they need a further pass before K₃ is read.
+column 19's checkpoint first. By 11:58 UTC 34 of the 96 chunks were written (1,040 cells at 24.9 CPU-s each; about 12.7
+core-hours still owed at level 0), and 192 of the 1,040 (18.5 %) are hot under the run's threshold rule; at least one
+cell's level-0 upper end of k₃ is not finite, which the run records as +inf and refines like any hot cell. Chunk 32
+wrote 8 failed cells of 32 at 11:43: the code gives a failing single cell +inf, so it is hot and its children are
+computed. The four 𝒢^Φ elements at μ = 1 (about 4.2 CPU-h each) share the workers: (1, 1) finished at 08:54 UTC with G^ρ
+≤ 10.5557 over its 1,296 cells, but (1, 2), (2, 1) and (2, 2) failed on their 9th, 63rd and 5th batch of 162 (at 09:11,
+11:34 and 12:03 UTC), each five times from its checkpoint with the same error, a Taylor-model reciprocal of the chart's
+R² whose range contains 0 after an overflow in exp, and were given up with their claims kept. The coordinator read only
+the status line's tail and missed the first of these until 12:19. Since a worker exits only when the letters are done
+and every 𝒢^Φ element is complete, the run cannot finish, and the post-passes cannot start, until the three are
+completed with fixed code; the letters go on meanwhile. Level 0 needs some eleven to twelve hours more on the two
+workers, and the finer levels follow; the run stops at level 5 and writes DONE.json then even if hot cells are left, in
+which case they need a further pass before K₃ is read.
 
 The runs:
 - The reference rerun s1C_r (layout B, M = 184): 20 of 30 columns done (the twentieth at 10:18 UTC on 2026-12-12, with
