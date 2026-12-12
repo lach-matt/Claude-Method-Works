@@ -310,7 +310,7 @@ is done, its workers stopped and before `finish`, one pass at a time.
 z and z̲ as functions of (u, v) (the seed radius of lem:tl5-seed the first candidate in place of the approximant's R),
 the six parameters per case re-tested or re-optimised, 𝔅's enclosures and WPE's rates recomputed, and the effect on W
 and the pins in all four cases. Both stopped between 03:12 and 03:26 UTC with no report, and restarted on the author's
-word at about 03:40, each from its own notes: WP-L4, the builder of Λ_4, Λ^R_4 and 𝒞_f, whose draft decision
+word at 03:31, each from its own notes: WP-L4, the builder of Λ_4, Λ^R_4 and 𝒞_f, whose draft decision
 (S/wpl4/DECISION.md) is to add them later as a job of their own, since nothing in the long run reads them, and whose
 earlier measurement queue is still running; and WP-CPF, the builder of the sixteen ℱ_(m,ϰ), WPE's tightest inputs (Ball
 enclosures over a cell, an independent float, the precision across x against WPE's budget; m ≤ 2 first, m = 3 on
