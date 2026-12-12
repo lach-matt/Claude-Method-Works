@@ -346,7 +346,7 @@ the same covers (its eight others are estimated), and the joint run gives W-L2's
 entries. No report's conclusion changes. The coupling pass on p1A must use the fixed module (cplmod 2d86d7dd) in place
 of 2367c21d.
 
-**Running (2026-12-12, 08:22 UTC).** R-WP-Z, an independent reader of WP-Z's report and fixed code, started at 07:57
+**Running (2026-12-12, 09:13 UTC).** R-WP-Z, an independent reader of WP-Z's report and fixed code, started at 07:57
 UTC; it is to say which module and md5 the coupling pass on p1A must use, and where the changed figures are printed.
 WP-CPF, restarted on the author's word at 03:31 from its own notes after a stop between 03:12 and 03:26 UTC, is the
 builder of the sixteen ℱ_(m,ϰ), WPE's tightest inputs (Ball enclosures over a cell, an independent float, the precision
@@ -354,9 +354,11 @@ across x against WPE's budget; m ≤ 2 first, m = 3 on order-six jets), whose fi
 the weights. The jets pass's long run on the assembled case of (1, D_A) started at 04:41 UTC with R-WP-D's fixed code
 and two workers at the share production had (the author's decision of 2026-12-05): 2,880 level-0 cells in 96 chunks, the
 case bound to the configuration by its parameter digest e725aa99…, and the hand-over script returned the reference to
-two threads from column 19's checkpoint first. By 07:44 UTC 18 of the 96 chunks were written (552 cells at 19.6 CPU-s
-each, none failed; about 12.7 core-hours, some six and a half hours on the two workers, still owed at level 0), and 56
-of the 552 (10.1 %) are hot under the run's threshold rule, to be refined at the next level.
+two threads from column 19's checkpoint first. By 09:10 UTC 26 of the 96 chunks were written (784 cells at 20.3 CPU-s
+each, none failed; about 11.8 core-hours, some six hours on the two workers, still owed at level 0), and 96 of the 784
+(12.2 %) are hot under the run's threshold rule, to be refined at the next level; the largest level-0 upper end of k₃ so
+far is 1.1 × 10¹⁵, in one of those. The first 𝒢^Φ element, (1, 1) at μ = 1, finished at 08:54 UTC: G^ρ ≤ 10.5557 over
+its 1,296 cells, 15,005 CPU-s.
 
 The runs:
 - The reference rerun s1C_r (layout B, M = 184): 19 of 30 columns done (the nineteenth at 04:36 UTC on 2026-12-12, with
