@@ -1,5 +1,8 @@
 # WP-D: the jets pass (package D). Report and hand-back, 2026-12-11 23:45 UTC
 
+*Fixed copy by R-WP-D (2026-12-12): the corrections of S/reader/reviews/R-WP-D.md applied in place, each marked
+[R-WP-D]. The code they refer to as fixed is S/rwpd/code_fix/ (wpd.py, run/wpd_run.sh, run/worker.sh).*
+
 **The report is this message.** The harness refused report files from this agent ("Subagents should return findings as
 text"), so neither S/reader/reports/WP-D.md nor a copy under S/wpd/ exists, and there is no md5 to give. To keep it,
 save this text as S/reader/reports/WP-D.md. Working notes are in
@@ -44,7 +47,8 @@ Full instructions are in §7.
 - Fit for the letters (FLOAT): about 177 CPU-s per batch side plus 8.4 CPU-s per cell, which is about 14 CPU-s per cell
   at the launcher's batch of 32. RIG-LIE2's figure (read) is 20.6.
 - Jets: 0.04 to 0.19 CPU-s per cell.
-- Memory: about 33 MB per cell plus 0.2 GB, so about 1.3 GB per letters worker at batch 32.
+- Memory: about 33 MB per cell plus 0.2 GB, so about 1.3 GB per letters worker at batch 32 (estimated: extrapolated from
+  batches of at most 16 cells) [R-WP-D].
 
 **Estimates (FLOAT; RIG-LIE2's cost model, one cover for both domains, threshold rule):**
 
@@ -117,14 +121,24 @@ model figures):
 - So (1, D*) needs levels 2 and 3 in that column, which the model does not foresee.
 - The run is adaptive (only hot leaves refine), so correctness is unaffected; only cost is.
 
-**F5. The checkpoint branch is large.**
-- On GitHub the branch's tree is 1.23 GB of production element parts on 2026-12-11, and growing.
-- seg_finish.sh's way of cloning, applied to a fresh clone, would check all of it out onto a disk with about 6 GB free.
-- My move step therefore:
-  - borrows objects from the session's repository (`--reference-if-able`);
-  - checks out only jets/<run> (sparse);
-  - bases itself on GitHub's head of the branch;
-  - rebases its one commit onto that head before each push, because production pushes to the same branch.
+**F5. The checkpoint branch is large.** [R-WP-D: corrected]
+- 1.23 GB is the tree of the session repository's copy of the branch, 588850b of 2026-12-06. GitHub's head has moved
+  since: production pushed 12 commits (the pause checkpoint and segments 1–4 of (1, D_A)), and at 17d857f (2026-12-11
+  22:53) the tree was 5.25 GB. 3.96 GB of it (2.72 GB packed: scratch/pause-1206 2.97 GB, handoffs/s1A 0.99 GB) is in
+  objects the session's repository does not hold, and it grows with every segment: at cbc0bcb (2026-12-12 00:36, the
+  assembled case) 4.30 GB, 2.99 GB packed, with a tree of 5.58 GB.
+- `--reference-if-able` borrows only objects the session's repository holds, and a sparse, `--no-checkout` clone limits
+  what is written to the working tree, not what is fetched. As first written, `move` would therefore have fetched those
+  3 GB or more into RUN/ckpt_clone, on a disk with about 6 GB free that production also writes to.
+- The fixed move step (S/rwpd/code_fix/run/wpd_run.sh):
+  - clones blobless (`--filter=blob:none`) with the sparse checkout of jets/<run>, so only that directory's blobs are
+    fetched, and borrows what it can from the session's repository (`--reference-if-able`);
+  - fetches through the clone's remote `origin`, so the filter applies (a fetch by URL does not apply it);
+  - refuses below WPD_MOVE_MINDISK_MB (2,000) of free disk;
+  - bases itself on GitHub's head of the branch, and rebases its one commit onto that head before each push;
+  - refuses while production's seg_finish.sh runs, and checks again before each push: seg_finish.sh pulls once and
+    retries its pushes without fetching, so a push of ours inside that window would make all of its pushes fail and
+    auto_chain.sh would stop production.
 
 **F6. The cover, and two launcher hazards found and fixed.**
 - One provisional cover per seed: level 0 is 16³ = 4,096 cells at half-width 2⁻⁴ over RIG-LIE2's t range. 2,048 of them
@@ -145,7 +159,7 @@ model figures):
 | Λ^R_0..3 | same | k3b → WPH; WPP (LR0–3) | upper | through K₃ | **stored** |
 | H′_0..2 (the letters' H) | same | k3b → WPH | upper | through K₃ | **stored** |
 | Λ_4, Λ^R_4 | same | WPP | upper | WPP's | no: order-6 jets (F3) |
-| K₃ = sup over D^κ of k3 | 87:4491; k₃^Ξ 87:9822 | WPH | upper | < (8/cap − 8)/5 = 21,332 / 71,110 / 9,217 / 30,730 for 1A / 2A / 1S / 2S (proof); PREFLIGHT assumes 1.08 L, R-PREFLIGHT reads L, 1.05 L, 1.10 L; (1, D*) needs ≤ 1.32 L | **formed**: `wpd.py k3at` |
+| K₃ = sup over D^κ of k3 | 87:4491; k₃^Ξ 87:9822 | WPH | upper | < (8/cap − 8)/5 = 21,332 / 71,110 / 9,217 / 30,728 for 1A / 2A / 1S / 2S (proof; 2S corrected from 30,730 [R-WP-D]); PREFLIGHT assumes 1.08 L, R-PREFLIGHT reads L, 1.05 L, 1.10 L; (1, D*) needs ≤ 1.32 L | **formed**: `wpd.py k3at` |
 | k₃^ψ, k₃^ψ(ν) | 87:9508–9523 | WPH (𝔵^ψ, 𝔵^ψ_q) | upper | no budget stated | **formed**: `k3at` |
 | 𝔅 entries B_k_l (10), √cΩ̂³ (1) | 87:3837, 87:4268 | WPE (R2) | upper | 0.199 % uniform (R-WPE-K m7, §8) | no (F2) |
 | ℳ_(m,ϰ) (12) | 87:10052 | WPE | upper | m = 0 tight, m ≥ 1 loose (WPE §5.3) | no |
@@ -171,23 +185,33 @@ model figures):
 
 ### 3.2 Letters
 - `letters.cell_letters(bg, cells, 5, 'tmk', words='full')` at TMK order K = 3: RIG-LIE2's code, with engine files
-  byte-identical to rig4l2's. The engine md5s are in every record.
+  byte-identical to rig4l2's. The engine md5s taken at init are in every record; as first written they were not compared
+  again, so a record could name an engine other than the one that computed it (pilot s1's config names wpd.py 38dc96a8,
+  and chunk c00494 was recomputed by a later wpd.py). The fixed `work` refuses if an engine file differs from config.json
+  and records wpd.py's own md5 per chunk [R-WP-D].
 - A failing batch is halved. A failing single cell gets +inf, which makes it hot.
 - Each letter is stored twice:
   - q_raw: the engine's outward upper end;
   - q = min(q_raw, the parent's q). This meets R-WPE-K m4: each child is intersected with its parent, which keeps it an
     upper end.
-- `verify` checks q ≤ q_raw and q ≤ the parent's q for every cell.
+- `verify` checks q ≤ q_raw and q ≤ the parent's q for every cell of every chunk written. (As first written it skipped
+  chunk files and 𝒢^ρ elements not written without counting them; the fixed `verify` counts them, as problems once
+  DONE.json exists [R-WP-D].)
 
 ### 3.3 Refinement rule, per quantity
-- **K₃, through the letters jointly** (k3 is nondecreasing in each letter; selftest). A leaf that may meet D^κ of a case
+- **K₃, through the letters jointly** (k3 is nondecreasing in each letter by k3b's construction, RIG-LIE's argument; the
+  selftest only samples it [R-WP-D]). A leaf that may meet D^κ of a case
   refines when its k3 upper end exceeds:
-  - rule `thr` (the default): the case threshold (8/cap − 8)/5, which the proof needs;
+  - rule `thr` (the default): the case threshold (8/cap − 8)/5, which the proof needs (the fixed code computes it exactly
+    from the binary64 cap, rounds it down, and calls a cell hot when k3 ≥ threshold, since the text's condition is strict
+    [R-WP-D]);
   - rule tol, set with `retol`: (1 + tol)·L, with L RIG-LIE2's proved L, for PREFLIGHT's 1.08 L.
 - Children are the 8 bisections on the grid.
 - Refinement acts on every hot leaf of every level, so a later, tighter `retol` refines the whole cover with nothing
   recomputed.
-- maxlev is 5 (half-width 2⁻⁹). DONE.json records "complete": false if hot leaves remain there.
+- maxlev is 5 (half-width 2⁻⁹). DONE.json records "complete": false if hot leaves remain there. (As first written,
+  `k3at` printed "complete": true whenever DONE.json existed; the fixed `k3at` prints DONE.json's own flag and the hot
+  leaves left [R-WP-D].)
 - k₃^ψ, k₃^ψ(ν) and the single letters have no rule of their own: no reader states a per-cell budget.
 - 𝒢^ρ: no refinement. It uses PHI-C's validated widths in the global chart (R-PHI-C's width study).
 
@@ -268,12 +292,18 @@ Widths against budgets (FLOAT):
   - (8.267321140779895, 35.96639160165513).
 - Partial, so not a bound.
 - I did not compare against gres or PHI-F; the function is PHI-C's, unchanged.
+- [R-WP-D: rerun on a copy with the case parsed again: identical to 17 digits, 43.2 CPU-s, VmHWM 927 MB.]
 
 ### 4.4 Couplings and ℵ1
 Not built, so not validated (F2).
 
 ### 4.5 `--selftest`
-26 of 26 pass, 1.8 CPU-s:
+26 of 26 pass, 1.8 CPU-s. [R-WP-D: three of these checks prove less than their labels. The tiling checks compare
+volumes and grid alignment only (a duplicated child passes); the monotonicity check samples one letter at six points and
+its negative control tests sensitivity, not monotonicity; the refine check never has an unrefined hot leaf at a lower
+level; and nothing tested the may flag. The properties hold by the arguments of §3; the fixed selftest adds a product
+tiling test and a may test against points, each with a negative control. The fixed selftest (S/rwpd/code_fix/wpd.py)
+passes 34 of 34; each new check fails against its mutant.]
 - record roundtrip and checksum; negative controls for a flipped byte and a missing .sha256;
 - grid bisection and an odd grid width; negative control: a one-step cell refuses to bisect;
 - level 0 tiles the domain for both seeds; D_A cells ⊂ D* cells;
@@ -326,8 +356,12 @@ RIG-LIE2's factors with my variants for the rule and depth. AS means both domain
 | seed 2, same | 52,632–55,572 | 301–317 | 204–216 |
 
 - wpd.py's `retol 0.08` is relative to RIG-LIE2's L, which is above the model's node sup, so the 1.08 rows overstate it.
-- Wall time on two cores: about half the core-hours if each worker gets a core beside the reference run's 1.7; divide by
-  1.6 instead if contention trims them.
+- Wall time on two cores: about half the core-hours if each worker gets a core beside the reference run's 1.7 [R-WP-D:
+  the reference rerun runs on four threads since 2026-12-12 01:00, about 2.7 cores]; divide by
+  1.6 instead if contention trims them. [R-WP-D: the launcher puts each worker in its own autogroup at nice 10, and
+  across sessions the autogroup's nice sets the share, not WPD_NICE. Under the load of 2026-12-12 00:06–00:21 UTC (load
+  average 6.8 on 4 cores) one such worker got 0.23 of a core (212.4 CPU-s in 925 s). The wall times assume a core each,
+  which needs the autogroup at production's 0: WPD_AUTOGROUP=0 in the fixed launcher.]
 - Production (1, D_A):
   - 2,880 level-0 cells (counted on tB2, which carries layout 1A's boxes);
   - the model's D_A level-0 failure rate (27–44 %) gives 9,100 to 13,000 cells, about 35–74 core-hours of letters;
@@ -340,7 +374,10 @@ RIG-LIE2's factors with my variants for the rule and depth. AS means both domain
 
 1. **(1, D_A) on production ĝ first.** It is the only case whose production ĝ exists.
    - It needs `rule assemble`'s case.txt and digests.txt beside the hand-offs. The hand-offs are present in
-     S/prodprep/run_s1A/out; `init-prod`'s bind check accepts hand-offs alone.
+     S/prodprep/run_s1A/out; `init-prod`'s bind check accepts hand-offs alone. [R-WP-D: the assembled case now exists
+     there (case.txt sha256 51bac7e8…). The bind check binds it with s1A.cfg (parameter digest e725aa99…, six
+     hand-offs) and refuses s1A_v1.cfg and tB2.cfg. It binds through the digests the hand-off headers state and
+     digests.txt, which `rule assemble` wrote from the hand-offs it read; it does not rehash the hand-offs.]
    - Assembly itself needs the element files restored from the checkpoint branch, 1.2 GB or more of disk for a while.
      That is production's step.
    - Seed 1 can go first in this sense.
@@ -369,16 +406,21 @@ bash $W/run/wpd_run.sh stop $W/runs/s1
 bash $W/run/wpd_run.sh resume $W/runs/s1 2
 # tighten the rule later, without recomputing anything done: then resume
 python3 $W/wpd.py retol $W/runs/s1 0.08
-# finish: verify every chunk, then pack the run as 95 MB parts with sha256s
+# finish: verify every chunk written (the fixed verify counts chunks not written), then pack as 95 MB parts with sha256s
 bash $W/run/wpd_run.sh finish $W/runs/s1
-# move to ccr-af9edcf6-checkpoint: WRITTEN, NOT RUN by me; the coordinator runs it
+# move to ccr-af9edcf6-checkpoint: only the fixed move (S/rwpd/code_fix/run/wpd_run.sh), while no production
+# seg_finish.sh runs (it refuses otherwise)
+# [R-WP-D: the move first written here would fetch production's element files and could stop production's chain]
 bash $W/run/wpd_run.sh move $W/runs/s1
 # K3 at any constants
 python3 $W/wpd.py k3at $W/runs/s1 1A --sb 1e-4 --mu 1e-5 --theta 11/16
 ```
 
 **Worker environment:**
-- WPD_NICE: 10 by default. Production's rule runs at nice 5.
+- WPD_NICE: 10 by default. Production's rule runs at nice 5. WPD_NICE is added to the nice of the shell that runs
+  wpd_run.sh and orders the processes inside a worker's own session only.
+- WPD_AUTOGROUP (fixed launcher; 10 by default): the nice of each worker's autogroup, which sets its share against other
+  sessions. Production's sessions were at 0 [R-WP-D].
 - WPD_MINFREE_MB: 4000. A worker waits while available memory is at or below it.
 - WPD_MEMLIM_MB: 2400. A watchdog exits with code 3, and the worker halves the batch.
 - WPD_CHUNK_TIMEOUT: 14400 s.
@@ -387,10 +429,12 @@ python3 $W/wpd.py k3at $W/runs/s1 1A --sb 1e-4 --mu 1e-5 --theta 11/16
 **Failure handling:**
 - A chunk that fails 3 times keeps its claim. The level then never completes, and the workers wait; this shows in
   `status`.
-- `move` can be dry-run against a local bare repository with WPD_ORIGIN, WPD_REPO and WPD_CKBR. It was not run in any
-  form.
-- `move` commits with the session's attribution lines. It removes local parts only when all three hold:
-  - GitHub's head equals the clone's HEAD;
+- `move` can be dry-run against a local bare repository with WPD_ORIGIN, WPD_REPO and WPD_CKBR. R-WP-D dry-ran both the
+  first and the fixed version against local bare repositories (S/rwpd/git/) [R-WP-D].
+- The fixed `move` commits with the session's attribution lines. It stops before committing if a part is not in the
+  index (ignored on the branch), and stops if the commit fails. It removes local parts only when all of these hold:
+  - GitHub's head of the branch, fetched again after the push, contains the clone's HEAD;
+  - that head's tree holds every part, parts.sha256 and the tar's .sha256 with the local files' blob ids;
   - the parts check against parts.sha256;
   - their concatenation gives the recorded sha256.
 - It writes MOVED.md.
@@ -398,11 +442,14 @@ python3 $W/wpd.py k3at $W/runs/s1 1A --sb 1e-4 --mu 1e-5 --theta 11/16
 **Disk:**
 - store: 20 to 70 MB per provisional seed; the pack doubles it while it exists;
 - block cache: about 0.4 GB for a production run (estimated);
-- clone for `move`: sparse, a few MB plus the parts;
+- clone for `move`: with the fixed move, blobless and sparse: the branch's commits and trees (21 commits and 443 trees,
+  0.23 MB packed at cbc0bcb), its root README.md and jets/<run>.
+  The move first written would have fetched 3 GB or more of production's objects (F5) [R-WP-D];
 - under 1 GB in all, inside the roughly 4 GB left beside the reference run's 2 GB checkpoint. Do not use `--keep-jets`,
   which adds 0.5 to 3.3 GB.
 
-**Memory:** two letters workers at batch 32 use about 2.6 GB together. A 𝒢^ρ worker at batch 8 uses about 1.5 GB.
+**Memory:** two letters workers at batch 32 use about 2.6 GB together (estimated from batches of at most 16 cells
+[R-WP-D]). A 𝒢^ρ worker at batch 8 uses about 1.5 GB.
 
 ## 8. What is left
 
@@ -419,7 +466,7 @@ python3 $W/wpd.py k3at $W/runs/s1 1A --sb 1e-4 --mu 1e-5 --theta 11/16
    - 2S was not validated on a cell;
    - production letters have no float reference;
    - 𝒢^ρ was checked only against PHI-G's pilot, not against gres or PHI-F.
-7. **The move step.** Dry-run it before first use.
+7. **The move step.** Dry-run by R-WP-D, first and fixed versions (S/rwpd/git/); use only the fixed one [R-WP-D].
 
 ## 9. Files (all under W)
 
@@ -433,5 +480,7 @@ python3 $W/wpd.py k3at $W/runs/s1 1A --sb 1e-4 --mu 1e-5 --theta 11/16
 - **Pilots:** $W/pilot/s1, $W/pilot/s2, $W/pilot/tB2, $W/pilot/tB2all, $W/pilot/mock, $W/pilot/kids1S.py, and the chain
   scripts.
 - **Logs:** $W/logs/.
+- **Fixed code [R-WP-D]:** S/rwpd/code_fix/wpd.py (1,202 lines, md5 1477e3e6), run/wpd_run.sh (5ddaf2fa), run/worker.sh
+  (dfb8bd63), with the engine, prodbg.py and phic.py unchanged. Use them in a copy of $W.
 
 S/wpd/ is 7.2 MB. No process of mine is running. Nothing was committed or pushed, and no repository file was edited.
