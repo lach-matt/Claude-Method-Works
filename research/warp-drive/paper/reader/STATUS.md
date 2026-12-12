@@ -273,14 +273,26 @@ a tenth of production's share (fixed by a setting); verify reported no problems 
 engine's checksums were never compared after the start (the fixed code refuses on a mismatch). The launcher is safe for
 the long run with the fixed code, two workers, production's share and the default limits.
 
-**Running (2026-12-12, 01:36 UTC).** WP-CPL, a builder of per-cell enclosures of the couplings, ℵ1 and WPF's other
-per-cell quantities, as additions to the jets pass's store, to the precision the rates need (a uniform 0.199 % widening
-at the tightest cell). WP-L4, a builder of Λ_4 and Λ^R_4 and of 𝒞_f, whose draft decision is to add them later as a job
-of their own, since nothing in the long run reads them. The jets pass's long run on the assembled case of (1, D_A) is
-initialised with the fixed code (2,880 level-0 cells in 96 chunks; the case bound to the configuration by its parameter
-digest e725aa99…) and starts when the reference rerun's nineteenth column ends: a script then restarts the reference on
-two threads from that column's checkpoint and starts the two workers at the share production had, by the author's
-decision of 2026-12-05. The runs:
+WP-CPL (notes/reports/WP-CPL.md; its reader is running) built per-cell enclosures, as additions to the jets pass's
+store, of the couplings ℳ_(m,ϰ), ℳ_m and ℋ_m for m ≤ 3, the ten entries of WPE's bulk matrix 𝔅 per case, the lower ends
+of Ē_o and Ē_i, √cΩ̂³, |T|, λ_M and K_rec^r at 𝔥 = 0: each an outward end at every point of the cell by the eight proofs
+it gives, and each held against independent point values (408 rows at V0x's four tightest cells, all contained). WPE's
+budget of 0.199 % per input is met at half-width 2^-10 by 30 of 34 quantities and by all at 2^-11.4 (measured at x =
+−0.5), but not at the depth K₃'s rule reaches (2^-9). Refining every cover cell to that uniform budget would cost 10^4
+to 10^5 CPU-h (estimated), two to three orders of magnitude beyond this machine, so the next step is refinement to each
+cell's own budget or a tighter bound on the three loose bulk blocks. Not built: ℱ_(m,ϰ), WPE's tightest input, and the
+quantities of WPF and of the ℵ1 row (ℳ′, ℋ′, ℱ′, 𝒜^Ξ, ℳ^ℵ, a_C^ℵ, max|D̂Z|, max|D̂²Z|, 𝔯₀). The m = 3 couplings of the
+production ĝ of (1, D_A) differ from the provisional table's by up to 0.34 %, more than the budget, so only production
+enclosures can serve. Two questions for the author: whether the weight z̲ may depend on x (the true divergence of 𝒵 then
+carries a term the remark assembling the bulk blocks omits, 1.5 × 10⁻⁶ relative in one entry), and whether WPP has a
+per-cell budget. On the long run's level 0 the one-pass function costs about 10 CPU-h (estimated).
+
+**Running (2026-12-12, 01:56 UTC).** R-WP-CPL, the independent reader of WP-CPL (above). WP-L4, a builder of Λ_4 and
+Λ^R_4 and of 𝒞_f, whose draft decision is to add them later as a job of their own, since nothing in the long run reads
+them. The jets pass's long run on the assembled case of (1, D_A) is initialised with the fixed code (2,880 level-0 cells
+in 96 chunks; the case bound to the configuration by its parameter digest e725aa99…) and starts when the reference
+rerun's nineteenth column ends: a script then restarts the reference on two threads from that column's checkpoint and
+starts the two workers at the share production had, by the author's decision of 2026-12-05. The runs:
 - The reference rerun s1C_r (layout B, M = 184): 18 of 30 columns done (the eighteenth at 21:36 UTC on 2026-12-11, with
   its checkpoint; 4.0 h), 3.7 to 6.5 h per column over the last seven on two threads, with the load. A container restart
   at about 00:39 UTC on 2026-12-12 stopped it about 3 h into column 19, which was lost; it resumed from column 18's
