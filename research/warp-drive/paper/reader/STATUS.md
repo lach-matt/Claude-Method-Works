@@ -378,22 +378,29 @@ five days or more. WP-CPF2, a builder, is to make the module faster, add the σ-
 levels' m ≥ 1 values are worth their cost; if its module is confirmed before the ℱ pass starts, it replaces the frozen
 one. Left besides: σ = −1 itself, precision on production ĝ, and the store-wide run.
 
-WP-AX (notes/reports/WP-AX.md, the builder's report; its reader R-WP-AX started at 15:36 UTC) encloses per cell the
-seven numbers WPF reads, ℳ^ℵ and the six 𝒜^Ξ_(ij′) with j′ < i. The per-word primes change with the torus phase (by up
-to 1.45 times, FLOAT), so it starts from family norms that do not, already enclosed by the coupling and ℱ modules, and
-proves ℳ′_m ≤ √7 ℳ_m, ℋ′_m ≤ ℋ_m, ℱ′_m ≤ (FD_m² + FY_m²)^½ and ℳ^ℵ ≤ ℳ_0, with 𝒜^Ξ by eq:tl5-hfxi-recursion rounded
-upward and each child within its parent; 𝔯₀ ≤ √2 𝔯_♯ is proved, but 𝔯₀ enters k₁ only and is not enclosed per cell, and
-a_C^ℵ (worth at most 0.0006 dec) is not built. An independent float is contained at every point checked (28 store cells
-at levels 0 to 5, closest ratio 1.0012). Its main finding is that WPF's float stubs are not upper bounds: the true ℳ^ℵ
-is 1.31 times the stub at the (2, A) W cell and 1.21 to 1.28 times at (1, S), and near v = ½ two of the 𝒜^Ξ are 2.6 to
-128 times the stub, though W hardly moves with them (ten times every off-diagonal 𝒜^Ξ moves (1, A) by 0.046 dec). With
-the enclosures in place of the stubs (FLOAT), (1, A) moves by +0.0075 to +0.027 dec at level 0, inside its smallest
-margin of 0.2138 dec but not under its nearest pin's step; one more level at the cells that decide W brings that to
-+0.0001, as level 3 does at (2, A), (2, S) and (1, S). The module costs about 0.0015 CPU-s per cell; refining a level-0
-cell by one level, every addq included, about 416 to 472 CPU-s (estimated), affordable at a few dozen deciding cells and
-not over all 2,880. It places its addq after the ℱ addq; the reader is to reconcile that with the agreed order on p1A,
-since the report runs the ℱ addq at MMAX = 2 before WP-L4's install, where the agreed order runs it at MMAX = 3 after
-WP-L4's workers.
+WP-AX (notes/reports/WP-AX.md, replaced by its reader's fixed copy; notes/reviews/R-WP-AX.md: CONFIRMED WITH THE FIXED
+COPY and fixed code) encloses per cell the seven numbers WPF reads, ℳ^ℵ and the six 𝒜^Ξ_(ij′) with j′ < i. The per-word
+primes change with the torus phase (by up to 1.45 times, FLOAT), so it starts from family norms that do not, already
+enclosed by the coupling and ℱ modules, and proves ℳ′_m ≤ √7 ℳ_m, ℋ′_m ≤ ℋ_m, ℱ′_m ≤ (FD_m² + FY_m²)^½ and ℳ^ℵ ≤ ℳ_0,
+with 𝒜^Ξ by eq:tl5-hfxi-recursion rounded upward and each child within its parent; 𝔯₀ ≤ √2 𝔯_♯ is proved (term by term,
+as 8/3 ≤ 2√2), and for what WPF reads 𝔯₀ enters k₁ only, so it is not enclosed per cell; a_C^ℵ is not built. The reader
+confirmed the quantities and every proof against the code, rebuilt the recursion and its rounding, found the float
+independent, and reproduced a width row and a stub ratio to every printed digit. Its one major finding is in the
+checker, not the module: the checker skipped every check on a cell with an infinite input, which covers every cell where
+the coupling or ℱ module failed and every interior cell under WP-CPF2's module, and the fixed checker names two planted
+faults the old one passed. WP-AX's main finding stands: WPF's float stubs are not upper bounds (the true ℳ^ℵ is 1.31
+times the stub at the (2, A) W cell and 1.21 to 1.28 times at (1, S); near v = ½ two of the 𝒜^Ξ are 2.6 to 128 times the
+stub at the nodes measured), and the stub's ℳ^ℵ = ℳ′₀/√7 is a lower reading, so W-L2's sixth decimal is not stable
+(about 4 × 10⁻⁵ at (1, A), estimated). W hardly moves with the couplings, but the precision figures were taken at one or
+two nodes: with the largest factors across x the level-0 enclosures move (1, A) by up to +0.106 dec, inside its smallest
+margin of 0.2138 dec, and one level finer by +0.0008, half the nearest pin's step; WPF's W cell reads nodes in six
+level-0 cells, so more cells than one decide W. At p1A's settings refining a level-0 cell by one level costs about 1,500
+CPU-s with every addq (about 630 with WP-CPF2's module), all 2,880 about 1,200 CPU-h, and a targeted refinement needs a
+small planner for named leaves, since the store's refinement cannot target cells. To read the enclosures WPF must take,
+per chart cell, the largest value over the store leaves whose closed box meets it. The module costs a few CPU-s on the
+whole store, is safe under every wpd.py named for p1A (WP-GF's two included), and in its fixed form also accepts
+WP-CPF2's sidecar. It is frozen for p1A (S/axmod_p1A: both module versions, the old checker and the fixed one); its
+place is the last of the post-passes, after the ℱ addq, its check and verify, before the finish.
 
 WP-CPF2 (notes/reports/WP-CPF2.md, the builder's report; its reader R-WP-CPF2 started at 15:41 UTC) revises the ℱ
 module. Per word the frozen route spent 259 of its 284 CPU-s per cell; the new one computes one word in each orbit of
@@ -426,34 +433,34 @@ with a sha256 ledger, seed each element's fixed checkpoint keeping its finished 
 batch (52,500 to 65,700 CPU-s for the three, estimated; the level-0 chunks left about 44,000), and resume both workers.
 Element (2, 1)'s G^ρ will be at least 62.33; Λ₄ and 𝒞_f under the fix are untested on real data.
 
-**Running (2026-12-12, 16:58 UTC).** R-WP-AX, a reader, started at 15:36 UTC on WP-AX's enclosures, R-WP-CPF2 at 15:41
-UTC on WP-CPF2's module, and R-WP-GF at 16:57 UTC on WP-GF's fix and plan (all three above). The jets pass's long run on
-the assembled case of (1, D_A) started at 04:41 UTC with R-WP-D's fixed code and two workers at the share production had
-(the author's decision of 2026-12-05): 2,880 level-0 cells in 96 chunks, the case bound to the configuration by its
-parameter digest e725aa99…, and the hand-over script returned the reference to two threads from column 19's checkpoint
-first. By 14:05 UTC 42 of the 96 chunks were written (1,272 cells at 31.0 CPU-s each; about 13.8 core-hours still owed
-at level 0), and 288 of the 1,272 (22.6 %) are hot under the run's threshold rule; at least one cell's level-0 upper end
-of k₃ is not finite, which the run records as +inf and refines like any hot cell. Eight chunks have failed cells, 88 in
-all, from 09:40 UTC on: 26, 28, 30, 32, 38 and 40 each lost 8 of 32, chunk 35 all 8 of its 8, and chunk 34 all 32 of 32
-at 178 CPU-s per cell; apart from 35 each is even-numbered. The code gives a failing single cell +inf, so it is hot and
-its children are computed; WP-GF has all eight. The four 𝒢^Φ elements at μ = 1 (about 4.2 CPU-h each) share the workers:
-(1, 1) finished at 08:54 UTC with G^ρ ≤ 10.5557 over its 1,296 cells, but (1, 2), (2, 1) and (2, 2) failed on their 9th,
-63rd and 5th batch of 162 (at 09:11, 11:34 and 12:03 UTC), each five times from its checkpoint with the same error, a
-Taylor-model reciprocal of the chart's R² whose range contains 0 after an overflow in exp, and were given up with their
-claims kept. The coordinator read only the status line's tail and missed the first of these until 12:19. Since a worker
-exits only when the letters are done and every 𝒢^Φ element is complete, the run cannot finish, and the post-passes
-cannot start, until the three are completed with fixed code. WP-GF's interim note (14:15 UTC) traces all 88 failed cells
-and the three refusals to one cause, an overestimate and not a true zero of R²: a blend weight exactly 0 on the cell
-keeps a Taylor-model residue of 2.2 × 10⁻¹⁶, which multiplies a neighbouring element's Chebyshev polynomial evaluated
-far outside its own box, where it reaches 10¹⁴ to 10²²; the stored values stay sound but loose. From the residue map it
-predicts that most chunks still to come fail in part (44, 46 and 47 next, and most of 50 to 95), each failing cell
-costing 55 to 178 CPU-s and then refined as hot. So, decided by the coordinator (the author may overrule it), the run's
-stop file was set at 14:17 UTC: the two chunks in flight finished, 43 with no failed cell and 42 with 8, at positions 16
-to 23 as predicted (side B's 38, 40 and 42 lose positions 0–7, 8–15 and 16–23), and the workers exited by 14:30 UTC,
-leaving 44 of the 96 level-0 chunks written and 96 failed cells in nine chunks; the run resumes only once the fix has
-been read and installed, since a resume releases the three elements' claims and the present code would fail on them
-again. Level 0 then needs some seven hours more on the two workers, and the finer levels follow; the run stops at level
-5 and writes DONE.json then even if hot cells are left, in which case they need a further pass before K₃ is read.
+**Running (2026-12-12, 17:22 UTC).** R-WP-CPF2, a reader, started at 15:41 UTC on WP-CPF2's module, and R-WP-GF at 16:57
+UTC on WP-GF's fix and plan (both above). The jets pass's long run on the assembled case of (1, D_A) started at 04:41
+UTC with R-WP-D's fixed code and two workers at the share production had (the author's decision of 2026-12-05): 2,880
+level-0 cells in 96 chunks, the case bound to the configuration by its parameter digest e725aa99…, and the hand-over
+script returned the reference to two threads from column 19's checkpoint first. By 14:05 UTC 42 of the 96 chunks were
+written (1,272 cells at 31.0 CPU-s each; about 13.8 core-hours still owed at level 0), and 288 of the 1,272 (22.6 %) are
+hot under the run's threshold rule; at least one cell's level-0 upper end of k₃ is not finite, which the run records as
++inf and refines like any hot cell. Eight chunks have failed cells, 88 in all, from 09:40 UTC on: 26, 28, 30, 32, 38 and
+40 each lost 8 of 32, chunk 35 all 8 of its 8, and chunk 34 all 32 of 32 at 178 CPU-s per cell; apart from 35 each is
+even-numbered. The code gives a failing single cell +inf, so it is hot and its children are computed; WP-GF has all
+eight. The four 𝒢^Φ elements at μ = 1 (about 4.2 CPU-h each) share the workers: (1, 1) finished at 08:54 UTC with G^ρ ≤
+10.5557 over its 1,296 cells, but (1, 2), (2, 1) and (2, 2) failed on their 9th, 63rd and 5th batch of 162 (at 09:11,
+11:34 and 12:03 UTC), each five times from its checkpoint with the same error, a Taylor-model reciprocal of the chart's
+R² whose range contains 0 after an overflow in exp, and were given up with their claims kept. The coordinator read only
+the status line's tail and missed the first of these until 12:19. Since a worker exits only when the letters are done
+and every 𝒢^Φ element is complete, the run cannot finish, and the post-passes cannot start, until the three are
+completed with fixed code. WP-GF's interim note (14:15 UTC) traces all 88 failed cells and the three refusals to one
+cause, an overestimate and not a true zero of R²: a blend weight exactly 0 on the cell keeps a Taylor-model residue of
+2.2 × 10⁻¹⁶, which multiplies a neighbouring element's Chebyshev polynomial evaluated far outside its own box, where it
+reaches 10¹⁴ to 10²²; the stored values stay sound but loose. From the residue map it predicts that most chunks still to
+come fail in part (44, 46 and 47 next, and most of 50 to 95), each failing cell costing 55 to 178 CPU-s and then refined
+as hot. So, decided by the coordinator (the author may overrule it), the run's stop file was set at 14:17 UTC: the two
+chunks in flight finished, 43 with no failed cell and 42 with 8, at positions 16 to 23 as predicted (side B's 38, 40 and
+42 lose positions 0–7, 8–15 and 16–23), and the workers exited by 14:30 UTC, leaving 44 of the 96 level-0 chunks written
+and 96 failed cells in nine chunks; the run resumes only once the fix has been read and installed, since a resume
+releases the three elements' claims and the present code would fail on them again. Level 0 then needs some seven hours
+more on the two workers, and the finer levels follow; the run stops at level 5 and writes DONE.json then even if hot
+cells are left, in which case they need a further pass before K₃ is read.
 
 The runs:
 - The reference rerun s1C_r (layout B, M = 184): 20 of 30 columns done (the twentieth at 10:18 UTC on 2026-12-12, with
