@@ -248,14 +248,20 @@ production run; a run on the provisional table proves nothing for the text. Esti
 47 to 105 core-hours for (1, D_A), one to two days on two cores. Near u* in D* the cover must go two or three levels
 deeper than RIG-LIE2's cost model foresaw, so the cost of (1, D*) is the least certain figure.
 
-**Running (2026-12-12, 00:37 UTC).** R-W-L2 and R-WP-D, the independent readers of W-L2 and WP-D (above); the jets
+**Running (2026-12-12, 01:05 UTC).** R-W-L2 and R-WP-D, the independent readers of W-L2 and WP-D (above); the jets
 pass's long run waits for R-WP-D. WP-CPL, a builder of per-cell enclosures of the couplings, ℵ1 and WPF's other per-cell
 quantities, as additions to the jets pass's store, to the precision the rates need (a uniform 0.199 % widening at the
 tightest cell). WP-L4, a builder of Λ_4 and Λ^R_4 and of 𝒞_f, which decides first whether Λ_4 and Λ^R_4 should enter the
 long run's cells or be added later. The jets pass's long run on the assembled case of (1, D_A) starts once R-WP-D
 confirms the code, at the share production had, by the author's decision of 2026-12-05. The runs:
-- The reference rerun s1C_r (layout B, M = 184): 18 of 30 columns done (the eighteenth at 21:36 UTC, with its
-  checkpoint; 4.0 h), 3.7 to 6.5 h per column over the last seven, with the load.
+- The reference rerun s1C_r (layout B, M = 184): 18 of 30 columns done (the eighteenth at 21:36 UTC on 2026-12-11, with
+  its checkpoint; 4.0 h), 3.7 to 6.5 h per column over the last seven on two threads, with the load. A container restart
+  at about 00:39 UTC on 2026-12-12 stopped it about 3 h into column 19, which was lost; it resumed from column 18's
+  checkpoint at 00:41. With production finished, it was restarted at 01:00 on four threads in place of two (about 2.7
+  cores against 1.8; the agents' jobs share the rest). The thread count cannot change a result: each of the solver's
+  parallel loops writes its own outputs, and none sums across threads. When the jets pass's long run starts, the
+  reference returns to two threads at the end of a column, so that the cover takes production's share by the decision of
+  2026-12-05.
 - Production of (1, D_A). Segment 0 is done (480 cells in 33.8 h; element file 1.12 GB): the hand-off check and the
   element file's checksum pass, and the hand-off agrees with the quad-double reference to 7 × 10⁻⁴² (its accuracy). The
   cell criterion (every cell's defect before its last correction at most 10⁻⁵⁷) fails at three cells of column 15, at
