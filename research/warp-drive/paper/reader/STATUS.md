@@ -306,16 +306,18 @@ allow each cell its own budget, so the cheapest route is refinement driven by WP
 cannot run on proved inputs until ℱ_(m,ϰ) is built. The fixed module is safe on the long run's store once its refinement
 is done, its workers stopped and before `finish`, one pass at a time.
 
-**Running (2026-12-12, 03:29 UTC).** WP-Z, a builder carrying the author's ruling on the weights through the evaluation:
+**Running (2026-12-12, 03:32 UTC).** WP-Z, a builder carrying the author's ruling on the weights through the evaluation:
 z and z̲ as functions of (u, v) (the seed radius of lem:tl5-seed the first candidate in place of the approximant's R),
 the six parameters per case re-tested or re-optimised, 𝔅's enclosures and WPE's rates recomputed, and the effect on W
-and the pins in all four cases. Stopped with no report (between 03:12 and 03:26 UTC), awaiting the author's word on a
-restart: WP-L4, the builder of Λ_4, Λ^R_4 and 𝒞_f, whose draft decision (S/wpl4/DECISION.md) is to add them later as a
-job of their own, since nothing in the long run reads them, and whose last measurement job (chain9) is left to finish;
-and WP-CPF, the builder of the sixteen ℱ_(m,ϰ), WPE's tightest inputs, which had just begun. The jets pass's long run on
-the assembled case of (1, D_A) is initialised with the fixed code (2,880 level-0 cells in 96 chunks; the case bound to
-the configuration by its parameter digest e725aa99…) and starts when the reference rerun's nineteenth column ends: a
-script then restarts the reference on two threads from that column's checkpoint and starts the two workers at the share
+and the pins in all four cases. Both stopped between 03:12 and 03:26 UTC with no report, and restarted on the author's
+word at about 03:40, each from its own notes: WP-L4, the builder of Λ_4, Λ^R_4 and 𝒞_f, whose draft decision
+(S/wpl4/DECISION.md) is to add them later as a job of their own, since nothing in the long run reads them, and whose
+earlier measurement queue is still running; and WP-CPF, the builder of the sixteen ℱ_(m,ϰ), WPE's tightest inputs (Ball
+enclosures over a cell, an independent float, the precision across x against WPE's budget; m ≤ 2 first, m = 3 on
+order-six jets), whose first notes find that ℱ does not depend on the weights. The jets pass's long run on the assembled
+case of (1, D_A) is initialised with the fixed code (2,880 level-0 cells in 96 chunks; the case bound to the
+configuration by its parameter digest e725aa99…) and starts when the reference rerun's nineteenth column ends: a script
+then restarts the reference on two threads from that column's checkpoint and starts the two workers at the share
 production had, by the author's decision of 2026-12-05. The runs:
 - The reference rerun s1C_r (layout B, M = 184): 18 of 30 columns done (the eighteenth at 21:36 UTC on 2026-12-11, with
   its checkpoint; 4.0 h), 3.7 to 6.5 h per column over the last seven on two threads, with the load. A container restart
