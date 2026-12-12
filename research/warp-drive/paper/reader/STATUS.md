@@ -319,20 +319,35 @@ negative control. The two kinds would cost 43–88 CPU-h and about 34 CPU-h (est
 letters on p1A's two workers. Installing the patch on p1A, which runs the unpatched code, means stopping, patching,
 enabling and resuming it; that waits for the reader. Nothing built reads the weights.
 
-**Running (2026-12-12, 07:46 UTC).** WP-Z, a builder carrying the author's ruling on the weights through the evaluation:
-z and z̲ as functions of (u, v) (the seed radius of lem:tl5-seed the first candidate in place of the approximant's R),
-the six parameters per case re-tested or re-optimised, 𝔅's enclosures and WPE's rates recomputed, and the effect on W
-and the pins in all four cases. R-WP-L4, an independent reader of WP-L4's report and patch, started at 06:41 UTC; it is
-to say whether the patch is safe on p1A, when to install it, and in what order with the coupling module's pass. WP-CPF,
-restarted on the author's word at 03:31 from its own notes after a stop between 03:12 and 03:26 UTC, is the builder of
-the sixteen ℱ_(m,ϰ), WPE's tightest inputs (Ball enclosures over a cell, an independent float, the precision across x
-against WPE's budget; m ≤ 2 first, m = 3 on order-six jets), whose first notes find that ℱ does not depend on the
-weights. The jets pass's long run on the assembled case of (1, D_A) started at 04:41 UTC with R-WP-D's fixed code and
-two workers at the share production had (the author's decision of 2026-12-05): 2,880 level-0 cells in 96 chunks, the
-case bound to the configuration by its parameter digest e725aa99…, and the hand-over script returned the reference to
-two threads from column 19's checkpoint first. By 07:44 UTC 18 of the 96 chunks were written (552 cells at 19.6 CPU-s
-each, none failed; about 12.7 core-hours, some six and a half hours on the two workers, still owed at level 0), and 56
-of the 552 (10.1 %) are hot under the run's threshold rule, to be refined at the next level.
+WP-Z (notes/reports/WP-Z.md; its reader is running) carried the author's ruling through every computation that builds or
+reads the weights, and found that only the proved code had to change. The float evaluation already built z and z̲ on the
+seed radius R_s(u, v) of lem:tl5-seed: G0's LP, which chose the six parameters, COMB27's evaluator, and every copy of it
+that WPE, WPE-K, WPF, WPP, WPH, W-DEC and W-L2 ran (WPE's dumps equal the seed weights to 8.9 × 10⁻¹⁶). Only the proved
+code used the approximant's R: the coupling module, its float check, PORT-B's four weight lines and their copies, and
+two of W-L2's files. The WP-CPL paragraph above is therefore wrong to say that the module's weights are WPE's (they
+differed by up to 34 % in z̲ at (1, D*)), and the ruling does not reach WPE's rates. With the weights on R_s, enclosed
+by a verbatim copy of the seed enclosure R-PHI-G reviewed, the module's div 𝒵 equals the remark's formula (PROVED on
+cells down to 2⁻²⁰; with the old weights the difference is b̂ ∂_x z̲, at R-WP-CPL's sizes). The parameters, the rates,
+κ, V0, V0x, the records and WPH's pins stand. 𝔅, Ē_o and Ē_i change and now enclose the evaluator's values, where the
+old lower ends had sat above them by up to 51.5 % (1S). WPF's W moves by at most 1.05 × 10⁻⁶ decades, so at six decimals
+only (2, D_A) changes, from 10.711045 to 10.711046. W-L2's two finals that were rerun move by 1.02 × 10⁻⁸ decades with
+the same covers (its eight others are estimated), and the joint run gives W-L2's pins, bindings and margins in all 33
+entries. No report's conclusion changes. The coupling pass on p1A must use the fixed module (cplmod 2d86d7dd) in place
+of 2367c21d.
+
+**Running (2026-12-12, 07:58 UTC).** R-WP-Z, an independent reader of WP-Z's report and fixed code, started at 07:57
+UTC; it is to say which module and md5 the coupling pass on p1A must use, and where the changed figures are printed.
+R-WP-L4, an independent reader of WP-L4's report and patch, started at 06:41 UTC; it is to say whether the patch is safe
+on p1A, when to install it, and in what order with the coupling module's pass. WP-CPF, restarted on the author's word at
+03:31 from its own notes after a stop between 03:12 and 03:26 UTC, is the builder of the sixteen ℱ_(m,ϰ), WPE's tightest
+inputs (Ball enclosures over a cell, an independent float, the precision across x against WPE's budget; m ≤ 2 first, m =
+3 on order-six jets), whose first notes find that ℱ does not depend on the weights. The jets pass's long run on the
+assembled case of (1, D_A) started at 04:41 UTC with R-WP-D's fixed code and two workers at the share production had
+(the author's decision of 2026-12-05): 2,880 level-0 cells in 96 chunks, the case bound to the configuration by its
+parameter digest e725aa99…, and the hand-over script returned the reference to two threads from column 19's checkpoint
+first. By 07:44 UTC 18 of the 96 chunks were written (552 cells at 19.6 CPU-s each, none failed; about 12.7 core-hours,
+some six and a half hours on the two workers, still owed at level 0), and 56 of the 552 (10.1 %) are hot under the run's
+threshold rule, to be refined at the next level.
 
 The runs:
 - The reference rerun s1C_r (layout B, M = 184): 19 of 30 columns done (the nineteenth at 04:36 UTC on 2026-12-12, with
