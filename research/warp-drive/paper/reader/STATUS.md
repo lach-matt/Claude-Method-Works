@@ -353,17 +353,20 @@ condition on the weights there. The coupling pass on p1A will use a frozen copy 
 2d86d7dd), kept in the scratchpad for the life of the store, with that md5 always given to cplcheck, which without one
 accepts any module.
 
-**Running (2026-12-12, 09:38 UTC).** WP-CPF, restarted on the author's word at 03:31 from its own notes after a stop
+**Running (2026-12-12, 10:24 UTC).** WP-CPF, restarted on the author's word at 03:31 from its own notes after a stop
 between 03:12 and 03:26 UTC, is the builder of the sixteen ℱ_(m,ϰ), WPE's tightest inputs (Ball enclosures over a cell,
 an independent float, the precision across x against WPE's budget; m ≤ 2 first, m = 3 on order-six jets), whose first
 notes find that ℱ does not depend on the weights. The jets pass's long run on the assembled case of (1, D_A) started at
 04:41 UTC with R-WP-D's fixed code and two workers at the share production had (the author's decision of 2026-12-05):
 2,880 level-0 cells in 96 chunks, the case bound to the configuration by its parameter digest e725aa99…, and the
-hand-over script returned the reference to two threads from column 19's checkpoint first. By 09:10 UTC 26 of the 96
-chunks were written (784 cells at 20.3 CPU-s each, none failed; about 11.8 core-hours, some six hours on the two
-workers, still owed at level 0), and 96 of the 784 (12.2 %) are hot under the run's threshold rule, to be refined at the
-next level; the largest level-0 upper end of k₃ so far is 1.1 × 10¹⁵, in one of those. The first 𝒢^Φ element, (1, 1) at
-μ = 1, finished at 08:54 UTC: G^ρ ≤ 10.5557 over its 1,296 cells, 15,005 CPU-s.
+hand-over script returned the reference to two threads from column 19's checkpoint first. By 10:24 UTC 29 of the 96
+chunks were written (880 cells at 22.9 CPU-s each, none failed; about 12.7 core-hours still owed at level 0), and 136 of
+the 880 (15.5 %) are hot under the run's threshold rule; at least one cell's level-0 upper end of k₃ is not finite,
+which the run records as +inf and refines like any hot cell. The workers also run the four 𝒢^Φ elements at μ = 1, about
+4.2 CPU-h each: (1, 1) finished at 08:54 UTC with G^ρ ≤ 10.5557 over its 1,296 cells, and (2, 1) was at batch 30 of 162
+at 10:24. With them, level 0 needs some eleven to twelve hours more on the two workers, and the finer levels follow; the
+run stops at level 5 and writes DONE.json then even if hot cells are left, in which case they need a further pass before
+K₃ is read.
 
 The runs:
 - The reference rerun s1C_r (layout B, M = 184): 19 of 30 columns done (the nineteenth at 04:36 UTC on 2026-12-12, with
