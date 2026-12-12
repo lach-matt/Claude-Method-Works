@@ -1,5 +1,14 @@
 # WP-CPF2: a faster ℱ module, the split near v = ½, and coarse levels
 
+
+> **[R-WP-CPF2: fixed copy, 2026-12-12, of WP-CPF2.md md5 ad0d60e3. The text is unchanged; reader notes are inserted as
+quoted blocks like this one. Review: S/reader/reviews/R-WP-CPF2.md (verdict CONFIRMED WITH THE FIXED COPY AND THE FIXED
+CODE). Fixed code: S/rcpf2/code_fix, cpfmod2.py c097ac5a65143d1109d0bce12a11d4bf, cpfcheck2.py
+0d7786e5fb4df67c029e2f54ba0efb3d, cpfself2.py a1efe38bd4f28e416c46fba9828d0520 (code_fix.md5 6a4eabc7). On a p1A whose
+wpd.py is WP-GF's 15288c29 or 042da6c7 the frozen fb70b41c refuses at import (m1); the fixed code is the one to freeze.
+Line numbers in these notes and in the review are the original's]**
+
+
 WP-CPF2, 2026-12-12 (work 12:18–15:45 UTC). Revised `addq` module for the ℱ_(m,ϰ) enclosures (m = 0..3;
 ϰ ∈ {+, −, ∥, 0}) of "Five-Dimensional Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes", replacing
 cpfmod 58dc59e4 (S/cpfmod_p1A) if confirmed. Labels: **PROVED** (with the inputs named), **computed** (run here, files
@@ -27,6 +36,12 @@ Per production cell, frozen against new (computed): **m ≤ 3: 155.36 → 45.49 
 23.28 → 8.22; m = 0: 3.46 → 3.75**. m = 0 gains nothing, because its cost is the frozen per-cell part. Against the frozen
 sidecars on the pilot cells (§6.3, Appendix A, computed):
 - every unsplit upper end is equal, tighter or looser by rounding only, within [−3.6, +2.2] × 10⁻¹⁵ relative;
+
+> **[R-WP-CPF2: (m7) measured on the cells tried, not a consequence of the proof. At an axis cell of tB2's ĝ at m ≤ 3 (t
+∈ [0, 0.03125], σ ∈ [−1, −0.96875], x ∈ [0.96875, 1]) the new route is looser than the frozen one by 2.3 × 10⁻⁹ on FD_2,
+7.3 × 10⁻¹¹ on FD_3 and 1.4 × 10⁻¹¹ on F_2_0 (R-WP-CPF2 §2.1, res/symprod_m3.json). Each new upper end is an enclosure
+by its own proof (Claims R, P-L, P-B); the differences are measurements]**
+
 - every upper end checked lies above the independent float: 675 checks on the pilot runs (§6.4) and 45 more in the
   selftest, none below.
 
@@ -43,6 +58,11 @@ Its controls are caught: one sub-box left out, inward rounding, and the minimum 
 
 Measured on the production background at the store's level-5 leaf shape (2^−7.476, 2^−8.248, 2^−9) near v = ½
 (computed against FLOAT):
+
+> **[R-WP-CPF2: (m5) "the production background" here and below is the production code path (prodbg) on tB2's ĝ, PHI-G's
+small case of (1, D_A), not p1A's ĝ. p1A has level 0 only; its leaves near v = ½ are unknown until its refinement
+(driven by K3, not by this budget) ends. See R-WP-CPF2 §3 D for the check after the pass]**
+
 - **Unsplit, the excess reaches 1.03 %** (x ≈ −0.048). It is over the budget only in the first four σ leaves above
   σ = −1 (v < 0.516). From v ≈ 0.52 it is under its band's 0.229 %, at v ≈ 0.68 it is 0.08 %, and in chart 2's band
   [3, 3.6) it is at most 0.80 % against 1.30 % (§4.4).
@@ -64,11 +84,19 @@ Measured on the production background at the store's level-5 leaf shape (2^−7.
 **Coarse levels (C, R-WP-CPF m9)** (§8):
 - **WPE reads only the cover's leaves**, the cells with no children (wpd.py's `refined_marks`). At a leaf it needs all
   16 (or 8) values finite, and tight only at m = 0.
+
+> **[R-WP-CPF2: (m4) a requirement on WPE's provider, which does not exist yet (WPE.md 98e9ef30 §6 l.673–719, §8): it
+must read only leaves, or treat +∞ on an interior cell as no information. wpd.py's k3at is wpd.py's own reader]**
+
 - **A per-cell minimum with the coupling bound is allowed** (two upper bounds of the same number) **but buys nothing**.
   `F_m_k` is the smaller everywhere measured (0.17–0.68 of the coupling bound), and FD and FY are +∞ wherever F is.
 - So **a level-0 leaf with +∞ at m ≥ 1 does not serve.**
 - **Through the meet an interior cell's value bought a child nothing.** 0 of 320 child–parent comparisons on the
   production background, levels 1 to 4, ratios up to 0.996; 0 of 144 on s1x.
+
+> **[R-WP-CPF2: (n7) measured with parents that were not split. A parent computed earlier as a split leaf (a level added
+after the pass) lowered 7 of 96 child m = 0 values, to a ratio of 0.886 (R-WP-CPF2 n7)]**
+
 
 Built: **`WPCPF_IMAX`**. IMAX = MMAX is full, IMAX = 0 is the COARSE form (m = 0 on interior cells, everything on
 leaves), and IMAX = −1 is leaves only. `cpfcheck2.py` accepts +∞ only on a cell that is a parent in the level plans, and
@@ -87,6 +115,11 @@ c0bb1c5a:
 - verify returns 0 on eight;
 - s1x's verify fails on its stub level-1 chunk under both wpd.py, on an untouched copy as well, so the failure is the
   fixture's (§6.2).
+
+> **[R-WP-CPF2: (n1) the "untouched copy" was made from the nchunk-edited fixture (L01 md5 5e744615). On the original
+(S/wpcpf/pilot/s1x, L01 82a50b60) verify fails earlier, KeyError 'nchunk' at wpd.py l.897. Both failures are the
+fixture's stub level-1 chunk; the conclusion stands]**
+
 
 The frozen copy for p1A is `cpfmod2_p1A/` (code.md5 000857d8; its quick selftest passes there).
 
@@ -243,6 +276,12 @@ The following run exactly as in cpfmod 58dc59e4:
 
 The upper ends are therefore the frozen ones up to rounding-level differences in the radii (§3.2).
 
+> **[R-WP-CPF2: (m7) measured on the cells tried, not a consequence of the proof. At an axis cell of tB2's ĝ at m ≤ 3 (t
+∈ [0, 0.03125], σ ∈ [−1, −0.96875], x ∈ [0.96875, 1]) the new route is looser than the frozen one by 2.3 × 10⁻⁹ on FD_2,
+7.3 × 10⁻¹¹ on FD_3 and 1.4 × 10⁻¹¹ on F_2_0 (R-WP-CPF2 §2.1, res/symprod_m3.json). Each new upper end is an enclosure
+by its own proof (Claims R, P-L, P-B); the differences are measurements]**
+
+
 ## 3. The new route against the frozen one
 
 ### 3.1 Word by word (provisional seed 1, both charts)
@@ -293,6 +332,12 @@ Over the 40 upper ends: 25 tighter, 8 looser, 7 equal. The relative differences 
 The largest looser difference is 1.6 × 10⁻¹⁵ relative, which is rounding. So the new upper ends are the frozen ones to
 rounding, and they contain whatever the frozen ones contain up to that amount.
 
+> **[R-WP-CPF2: (m7) measured on the cells tried, not a consequence of the proof. At an axis cell of tB2's ĝ at m ≤ 3 (t
+∈ [0, 0.03125], σ ∈ [−1, −0.96875], x ∈ [0.96875, 1]) the new route is looser than the frozen one by 2.3 × 10⁻⁹ on FD_2,
+7.3 × 10⁻¹¹ on FD_3 and 1.4 × 10⁻¹¹ on F_2_0 (R-WP-CPF2 §2.1, res/symprod_m3.json). Each new upper end is an enclosure
+by its own proof (Claims R, P-L, P-B); the differences are measurements]**
+
+
 ### 3.3 Containment of the independent float
 
 PROVED by §2 for every point. Checked by `cpfself2.py`'s `contain` test against `ffloat` (WP-CPF's independent float,
@@ -307,6 +352,10 @@ so the test can fail.
 
 On the production background there is no independent float. There the new upper ends equal the frozen ones to
 1.9 × 10⁻¹⁵ relative (3.2), and the frozen ones were checked against the float by WP-CPF on the provisional background.
+
+> **[R-WP-CPF2: (m5, m7) "production background": tB2's ĝ through prodbg. "Equal to 1.9 × 10⁻¹⁵": on the two cells of
+§3.2; not general (m7)]**
+
 
 ## 4. The split (R-WP-CPF M1)
 
@@ -338,6 +387,10 @@ re-checks steps 1–2 exactly in rationals for the sub-boxes actually produced. 
 and counts, including x cuts, and catches both controls: one sub-box left out, and the cut points rounded inward
 (`cover`, §5).
 
+> **[R-WP-CPF2: (n3) cpfmod2 never calls cover at run time; the selftest runs it on random leaves. At run time the
+module rests on the proof, and edges asserts the two ends (cpfsplit.py l.55)]**
+
+
 **The rule** (`counts`). On a leaf in the window, the smallest powers of two ns, nt with σ's half-width / ns ≤ 2^−aS and
 t's / nt ≤ 2^−aT. When aX is given and one of the leaf's x ends is the axis (x = −1 or x = +1), also the smallest nx
 with x's half-width / nx ≤ 2^−aX. Then, while ns·nt·nx > MAXSUB, the largest exponent is lowered by one. The window is
@@ -357,6 +410,10 @@ config.json (§5). `cpfcheck2.py` recomputes the counts by the same rule from th
 whose counts differ.
 
 ### 4.2 Measured at v = ½ on the production background (m = 0)
+
+> **[R-WP-CPF2: (m5) on tB2's ĝ through prodbg, not p1A's; the leaves are tB2b's with p1A's level-0 half-widths.
+R-WP-CPF2 reproduced every figure of the table below (res/splitrep.json)]**
+
 
 `scripts/splitmeas.py`, `res/split_m0.json` (390 CPU-s, VmHWM 283 MB). The leaves are tB2b's element (2, 1), whose
 level-0 cells have the same half-widths as p1A's element (2, 1) (2^−2.476, 2^−3.248, 2^−4: read from p1A's
@@ -615,6 +672,11 @@ A leaf may later become interior; it has then been computed in full, which costs
 - **m6.** The s1x fixture's level-1 plan lacked `nchunk`. On the copy in S/wpcpf2/pilot/s1x it was added (`nchunk = 1`,
   the one chunk the plan names) and the .sha256 renewed. The original is kept as res/s1x_L01_orig.npz. See §6.2 for what
   verify then says.
+
+> **[R-WP-CPF2: (n2) cpfmod2's reader (cpfmod2.py l.171–181) reads 'chunk', not 'nchunk', and cpfmod2 runs on the
+original fixture (addq rc 0, cpfcheck2 0). The readers of nchunk are wpd.py's cmd_refine (l.729) and cmd_verify (l.897).
+The edit was not needed for the module]**
+
 - **m9.** IMAX (§8).
 
 ## 6. Tests
@@ -639,6 +701,12 @@ unchanged from cpfself 94fc807d. The new claims and their controls:
 | pin | every PIN md5 (25 files) | a wrong md5 in PIN refuses |
 | refuse | 14 refusals (no env, NAME or RUN mismatch, function not F, engine md5, MMAX out of range, FINE set, SPLIT malformed, aX out of range, the second sidecar under other settings, a wpd.py not on record, a parent chunk not complete, a chunk spanning two elements, ...): each exits 1 before any write | the consistent call loads and leaves config.json as it was |
 | bind | a parent sidecar is used only if bound: each of 12 fields altered (NAME, md5, background, chunk, the eight settings) is refused | the bound sidecar is accepted |
+
+
+> **[R-WP-CPF2: (m3, m2) symA/symB and route check Claim R for words of length ≤ 2 only (cpfself2.py l.76–95, mm = 1); a
+wrong sign on one length-3 or length-4 word passes 21 of 21. The fixed cpfself2.py a1efe38b adds t_sym4 (k ≤ 4, flip
+controls caught at 0.157 and 0.939) and a refuse case for a runner not named wpd.py: 22 of 22, 263 CPU-s. No test runs
+cpfcheck2 (n5)]**
 
 ### 6.2 The pilot stores, under both wpd.py
 
@@ -673,9 +741,15 @@ pq). On an untouched copy of the fixture, before any cpf2 sidecar exists (`runs/
 "2 complete and consistent". So the failure is the fixture's and not the module's. Level 0 of s1x verifies, and
 cpfcheck2 checks every chunk including the stub's sidecar.
 
+> **[R-WP-CPF2: (n1) see the note at l.89: the copy was not untouched]**
+
+
 **m6.** The s1x level-1 plan had no `nchunk` field, which made the module's level-plan reader raise KeyError 'nchunk'.
 On the copy in S/wpcpf2/pilot/s1x the field was added (`nchunk = 1`) and the .sha256 renewed; the original is kept as
 res/s1x_L01_orig.npz.
+
+> **[R-WP-CPF2: (n2) see the note at l.617]**
+
 
 ### 6.3 Against the frozen module, cell by cell
 
@@ -698,6 +772,12 @@ On unsplit cells the new upper ends are the frozen ones to rounding: the largest
 2.2 × 10⁻¹⁵ relative. The one block that is uniformly tighter by more than rounding, tB2b at m = 0 against cpf3, is
 the frozen route's own spread: frozen cpfmod gives the same cell 55.05983675992075 at m ≤ 3 and 55.05983675991916 at
 m = 0 (cpfm0), and the new m = 0 value equals cpfm0's to 1.8 × 10⁻¹⁶.
+
+> **[R-WP-CPF2: (m7) measured on the cells tried, not a consequence of the proof. At an axis cell of tB2's ĝ at m ≤ 3 (t
+∈ [0, 0.03125], σ ∈ [−1, −0.96875], x ∈ [0.96875, 1]) the new route is looser than the frozen one by 2.3 × 10⁻⁹ on FD_2,
+7.3 × 10⁻¹¹ on FD_3 and 1.4 × 10⁻¹¹ on F_2_0 (R-WP-CPF2 §2.1, res/symprod_m3.json). Each new upper end is an enclosure
+by its own proof (Claims R, P-L, P-B); the differences are measurements]**
+
 
 On split leaves the split lowers every m = 0 upper end and leaves m ≥ 1 at rounding (the 6 looser values are m ≥ 1,
 at most 1.6 × 10⁻¹⁵). ℱ_(0,0) falls by 56–76 % on the level-0 cells (half-widths 2^−2.4 and larger, cut 4 ways) and by
@@ -722,6 +802,9 @@ for time, which printed each cell's result as it finished.) Every upper end cont
 tightest: on s1x's level-1 cell 4 the smallest ratio is 1.014. On the production background there is no independent
 float; there the new upper ends equal the frozen ones to rounding (§6.3), and the split's containment rests on Claim S
 and the selftest's `split` test, which checks it against the float on the provisional background.
+
+> **[R-WP-CPF2: (m5, m7) see the notes at l.45 and l.29]**
+
 
 ## 7. Costs, and where the addq goes on p1A
 
@@ -776,6 +859,11 @@ VmHWM line is still the one to read.
 - The reason for putting it after the L4 install is weaker: the pass is about 3.4 times cheaper (36 rather than 124 CPU-h
   on level 0). If WPE's ℱ inputs are wanted before Λ₄ and C_f, the slot between steps 3 and 4 that R-WP-CPF allowed now
   costs about 1.5 days of one core rather than five. That choice stays the coordinator's.
+
+> **[R-WP-CPF2: (n8) the 36 CPU-h is 2,880 level-0 cells × 45.49 CPU-s measured on tB2's ĝ: estimated. p1A's own
+per-cell CPU and memory are unmeasured. Moving the pass earlier delays the L4/CF workers by its wall time: 1.5 days on
+an idle core, 6 to 10 days at 15–25 % of one]**
+
 - With IMAX < MMAX the module saves only on cells that are already parents when their chunk is processed (§8.4), so it
   should run after the last refinement pass, as R-WP-CPF already advised for cost. Run earlier it is still correct: every
   cell is then a leaf and computed in full.
@@ -788,6 +876,13 @@ under cpf2; WPE then reads whichever NAME the coordinator names.
 The engine check passes on p1A as cpfmod's does: every file the two directories share is byte-identical
 (`res/code_now.md5` against S/cpfmod_p1A/code.md5; the only new files are cpfmod2.py, cpfcheck2.py, cpfq.py,
 cpfsplit.py, cpfself2.py and pinf2.py), and cpfmod2 accepts both 1477e3e6 and c0bb1c5a.
+
+> **[R-WP-CPF2: (m1) true for 1477e3e6 and c0bb1c5a only. WP-GF's wpd.py 15288c29 and 042da6c7 are refused at import
+(cpfmod2.py l.36, l.122–127; nothing is written). Also (m2) a wpd.py copy under another file name is not checked at all,
+and cpfcheck2 accepts its cpf_wpd −1. The fixed cpfmod2 c097ac5a accepts all four, identifies the runner whatever its
+name, and the fixed cpfcheck2 checks cpf_wpd and gf_md5. (m6) WP-AX's axmod 995444fe accepts only cpfmod 58dc59e4
+(axmod.py l.51–56) and reads NAME from WPAX_CPF: it refuses cpf2 until extended]**
+
 
 ### 7.4 The command lines
 
@@ -818,6 +913,7 @@ test -f $RUN/DONE.json || exit 1
 python3 -c "import numpy as np,glob; print(sum(len(np.load(f)['box']) for f in sorted(glob.glob('$RUN/levels/L??.npz'))))"
 #   N, the cells over all levels: the pass costs about 45.5 x (leaves) + 3.75 x (interior cells) CPU-s (section 7.2)
 md5sum $P/wpd.py                               # 1477e3e6... or c0bb1c5a...: cpfmod2 accepts both
+#   [R-WP-CPF2 (m1): under WP-GF this reads 042da6c7 (15288c29 before the L4 install), which fb70b41c refuses; use the fixed freeze and the command lines of R-WP-CPF2 section 3]
 python3 -c "import json;print(sorted(json.load(open('$RUN/config.json')).get('extras',{})))"   # no cpf2 yet
 free -m | awk '/^Mem:/ {exit !($7 > 4000)}' || exit 1
 WPCPF_RUN=$RUN WPCPF_NAME=cpf2 WPCPF_MMAX=3 WPCPF_IMAX=0 WPCPF_SPLIT=$SPLIT WPCPF_MEMCAP_MB=2400 \
@@ -838,6 +934,11 @@ as a problem (it accepts +∞ only on interior cells above IMAX), and that chunk
 removed by hand before a rerun redoes it. The same `addq` line, with the same settings, also serves a later level: a
 chunk without a cpf2 sidecar is computed, its parent's being there.
 
+> **[R-WP-CPF2: (n9) on p1A without WP-GF's fix the blend-strip cells fail deterministically; a rerun under the same
+wpd.py gives +∞ again, and the remedy is the GF wpd.py. (n6) Step A's find over code/ fails if a run without
+PYTHONDONTWRITEBYTECODE left __pycache__ there; the selftest's temporary stores and addq.log are written in D]**
+
+
 ## 8. Coarse levels (R-WP-CPF m9)
 
 ### 8.1 What WPE reads at a leaf
@@ -847,6 +948,11 @@ WPE §6 (WPE.md l.611–627) reads, per cell of its cover of D^κ and per leaf p
 supremum over the cell times the piece by taking the largest value over the store's cells that meet them. In wpd.py
 those are the cover's leaves: `k3at` takes `~marks[lev]`, the cells with no children in any later plan
 (`refined_marks`, wpd.py l.641–652, l.853–884), and `verify` sums over the same set.
+
+> **[R-WP-CPF2: (n4) WPE §6 is at WPE.md l.673–719 (md5 98e9ef30; l.629 in 874bdc05), not l.611–627. (m4) "the largest
+value over the store's cells that meet them" includes interior cells unless the provider restricts itself to leaves:
+that restriction is a requirement on the provider, which is not built]**
+
 
 These values enter 𝔐̄_ℓ through eq:tl5-hfxi-recursion with nonnegative coefficients (C(j, m + 1) ≥ 1) times
 √c Ω̂³ μ^(j − j′). So every one must be finite: a single +∞ makes 𝔐̄_ℓ infinite on that cell and the cell fails. How
@@ -907,6 +1013,9 @@ computed on an interior cell:
 - `IMAX = MMAX` is cpfmod's behaviour: every cell in full;
 - `IMAX = 0` is the COARSE form, with m = 0 kept on interior cells for the meet;
 - `IMAX = −1` is leaves only.
+
+> **[R-WP-CPF2: (m4) "WPE reads only leaves": see the notes at l.66 and l.849]**
+
 
 Above IMAX an interior cell's Q_raw is +∞, so its Q is its parent's Q, or +∞ on level 0. A child's Q is then its own
 Q_raw, which is finite on a leaf. `cpfcheck2.py` accepts +∞ only on a cell flagged interior that is a parent in the
@@ -1104,3 +1213,7 @@ interior cell leaves unset above IMAX.
 | tB2b v1 vs cpf3 | L00/c00100 | 200 | (1, 2, 2) | 4 | 15 | 5 | 0 | -5.6e-01 … 1.6e-15 | 24.4221 / 55.0598 |
 | tB2b v1 vs cpf3 | L00/c00100 | 201 | (2, 2, 1) | 4 | 19 | 1 | 0 | -6.3e-01 … 2.2e-16 | 15.4872 / 42.3676 |
 
+
+
+> **[R-WP-CPF2: end of the fixed copy. The fixed code's md5s replace §11's for cpfmod2.py, cpfcheck2.py and cpfself2.py
+when the coordinator freezes S/rcpf2/code_fix; every other md5 of §11 stands]**
