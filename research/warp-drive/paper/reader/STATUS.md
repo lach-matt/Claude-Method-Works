@@ -219,19 +219,30 @@ major finding: the scale for (2, D*) was taken from a five-digit print and fails
 inclusion-isotone or each child is intersected with its parent. All FLOAT; not yet measured jointly with W-DEC's W,
 which W-L2 does.
 
-W-L2 (notes/reports/W-L2.md; its reader is running) took the remaining levers on W at (1, D_A). Only the first-order
-family with L chosen per face moves W much: about 0.173 decades lower at both leaves. ζ₁ from the order-2 enclosures
-raises W and was dropped; K_rec^r is already formed per query cell, so that lever gives nothing; the row's own 𝔵^ψ,
-𝔵^ψ_q in place of the list maxima lower W by about 0.01. With the query cells' own order-2 enclosures, the lowest W on
-the evaluator's rates is 11.402181 at WPF's leaf and 11.402907 at the rule row's: about 0.19 below W-DEC's lowest and
-0.105 to 0.109 above the records, with 0.043 left above a point floor, and re-optimising (t, 𝔲₀) is proved unable to
-give more than 0.0017. This W is PROVED in WPF's sense, on FLOAT inputs (the letters, couplings and ϖ′, the rates, the
-leaf scalars). The other rate sets shift it almost uniformly: WPE's depth-2 rates +0.176, WPE-K's V0 −0.109, V0x −0.068.
-Run through H with each case's proved W and every other input the record's, every element (2,1) margin at (1, D_A) is
-positive: on the evaluator's rates the rule row keeps 0.68 decades (0.41 with R-PHI-C's 0.27 allowance), and the
-smallest, the rule row on WPE's depth-2 rates with the allowance, is 0.21. The rates, every input of H other than W, the
-factor 2.187, B3 and the allowance are still FLOAT, so (1, D_A) is not certified; the jets pass is the next step toward
-proving them. Not started: (2, D_A), and the rule row under V0 and V0x.
+W-L2 (notes/reports/W-L2.md, adopted from R-W-L2's fixed copy) took the remaining levers on W at (1, D_A). Only the
+first-order family with L chosen per face moves W much: about 0.173 decades lower at both leaves. ζ₁ from the order-2
+enclosures raises W and was dropped; K_rec^r is already formed per query cell, so that lever gives nothing; the row's
+own 𝔵^ψ, 𝔵^ψ_q in place of the list maxima lower W by about 0.01. With the query cells' own order-2 enclosures, the
+lowest W on the evaluator's rates is 11.402181 at WPF's leaf and 11.402907 at the rule row's: about 0.19 below W-DEC's
+lowest and 0.105 to 0.109 above the records, and only 0.0003 above its own setting's point floor taken at its own
+query's top cells (FLOAT as a floor). On the same cover, query cells and first-order choices no choice of (t, 𝔲₀) gives
+more than 0.0017, which is proved; a re-run with re-optimised (t, 𝔲₀), which would refine and split differently, was not
+made. This W is PROVED in WPF's sense, on FLOAT inputs (the letters, couplings and ϖ′, the rates, the leaf scalars). The
+other rate sets shift it almost uniformly: WPE's depth-2 rates +0.176, WPE-K's V0 −0.109, V0x −0.068. Run through H with
+each case's proved W and every other input the record's, every element (2,1) margin at (1, D_A) is positive: on the
+evaluator's rates the rule row keeps 0.68 decades (0.41 with R-PHI-C's 0.27 allowance), and the smallest, the rule row
+on WPE's depth-2 rates with the allowance, is 0.21. The rates, every input of H other than W, the factor 2.187, B3 and
+the allowance are still FLOAT, so (1, D_A) is not certified; the jets pass is the next step toward proving them. Not
+started: (2, D_A), and the rule row under V0 and V0x.
+
+R-W-L2 (notes/reviews/R-W-L2.md) confirmed W-L2 with a fixed copy. It reran the cheapest final (V0x at WPE's leaf) from
+its selection up, and the finals at WPF's and RC7cr's leaves, and every stage came out bit for bit; the levers (a) and
+(d) are constructions the text admits, the selftest's six tests pass with no blind control, and nothing FLOAT is
+labelled proved. Its one major finding moves no bound: the point floors had been taken at cells away from W's, which in
+every final sits at one cell on the edge x = 1 of D^κ, so the 0.043 decades the report read as the enclosures' width was
+where the points were taken; at the query's own top cells the floor is 0.0003 below W. Its minor one: the 0.0017 bound
+on (t, 𝔲₀) holds with the cover, the query cells and the first-order choices fixed, so the re-optimisation R-W-DEC asked
+for is still not made.
 
 WP-D (notes/reports/WP-D.md, adopted from R-WP-D's fixed copy) built the jets pass, its launcher and its costs. The pass
 stores per-cell outward upper ends of the letters Λ_1..3, Λ^R_0..3 and H′_0..2 over an adaptive cover, each child cut to
@@ -262,14 +273,14 @@ a tenth of production's share (fixed by a setting); verify reported no problems 
 engine's checksums were never compared after the start (the fixed code refuses on a mismatch). The launcher is safe for
 the long run with the fixed code, two workers, production's share and the default limits.
 
-**Running (2026-12-12, 01:10 UTC).** R-W-L2, the independent reader of W-L2 (above). WP-CPL, a builder of per-cell
-enclosures of the couplings, ℵ1 and WPF's other per-cell quantities, as additions to the jets pass's store, to the
-precision the rates need (a uniform 0.199 % widening at the tightest cell). WP-L4, a builder of Λ_4 and Λ^R_4 and of
-𝒞_f, whose draft decision is to add them later as a job of their own, since nothing in the long run reads them. The jets
-pass's long run on the assembled case of (1, D_A) is initialised with the fixed code (2,880 level-0 cells in 96 chunks;
-the case bound to the configuration by its parameter digest e725aa99…) and starts when the reference rerun's nineteenth
-column ends: a script then restarts the reference on two threads from that column's checkpoint and starts the two
-workers at the share production had, by the author's decision of 2026-12-05. The runs:
+**Running (2026-12-12, 01:36 UTC).** WP-CPL, a builder of per-cell enclosures of the couplings, ℵ1 and WPF's other
+per-cell quantities, as additions to the jets pass's store, to the precision the rates need (a uniform 0.199 % widening
+at the tightest cell). WP-L4, a builder of Λ_4 and Λ^R_4 and of 𝒞_f, whose draft decision is to add them later as a job
+of their own, since nothing in the long run reads them. The jets pass's long run on the assembled case of (1, D_A) is
+initialised with the fixed code (2,880 level-0 cells in 96 chunks; the case bound to the configuration by its parameter
+digest e725aa99…) and starts when the reference rerun's nineteenth column ends: a script then restarts the reference on
+two threads from that column's checkpoint and starts the two workers at the share production had, by the author's
+decision of 2026-12-05. The runs:
 - The reference rerun s1C_r (layout B, M = 184): 18 of 30 columns done (the eighteenth at 21:36 UTC on 2026-12-11, with
   its checkpoint; 4.0 h), 3.7 to 6.5 h per column over the last seven on two threads, with the load. A container restart
   at about 00:39 UTC on 2026-12-12 stopped it about 3 h into column 19, which was lost; it resumed from column 18's

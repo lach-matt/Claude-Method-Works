@@ -5,6 +5,10 @@ Every W is log₁₀ in the record's normalisation, rounded up at the sixth deci
 outward-rounded enclosure over every cell of a cover of D^κ, with the FLOAT inputs named (§1, §7). Everything at nodes or
 points, every record input to H, and every pin and margin is FLOAT and says so.
 
+*R-W-L2's fixed copy (2026-12-12) of notes/reports/W-L2.md (md5 e4b58e56). Each change carries its finding's label
+[R-W-L2 M1, m1, n1–n4] and is listed in S/reader/reviews/R-W-L2.md; the new floors of §5 come from R-W-L2's runs pf_wpf
+and pf_rc7cr with S/rwl2/code_fix/wdrun2.py. Nothing else is changed.*
+
 ## Summary
 
 1. **The levers.** (a), the first-order family with L per face, is the one that moves W: −0.1732 at WPF's leaf and
@@ -12,14 +16,17 @@ points, every record input to H, and every pin and margin is FLOAT and says so.
    by 0.027 to 0.031 at both leaves and was dropped. (c) has nothing to give: K_rec^r is already formed per query cell.
    (d), the row's own 𝔵^ψ and 𝔵^ψ_q in place of the list maxima, gives −0.0089 and −0.0057 alone (first query) and
    −0.0111 and −0.0071 on (a); a deeper query and the query cells' own order-2 enclosures (`covq`) give −0.0094 more.
-   Re-optimising (t, 𝔲₀) cannot lower any of these W by more than 0.00166 decades, which is proved (§2.4), so it was not
-   run.
+   On the same cover, query cells and first-order choices, no choice of (t, 𝔲₀) can lower any of these W by more than
+   0.00166 decades, which is proved (§2.4). A re-run with re-optimised (t, 𝔲₀) would also refine, split and scan forms
+   differently, which that bound does not cover; it was not run. [R-W-L2 m1]
 2. **The lowest proved W** (evaluator's rates) is **11.402181 at WPF's leaf and 11.402907 at RC7cr's rule-row leaf**:
-   −0.1892 and −0.1858 against W-DEC's lowest, +0.1051 and +0.1091 over the records. It sits 0.0434 above the point floor
-   and 0.0737 above the node floor (both FLOAT as floors). At W, 𝔨_rec leads 𝔤₁C_S^h by 0.109 decades.
+   −0.1892 and −0.1858 against W-DEC's lowest, +0.1051 and +0.1091 over the records. It sits 0.0003 above its own
+   setting's point floor taken at the top cells of its own query (11.401882 and 11.402607) and 0.0737 above the node
+   floor (both FLOAT as floors). At W, 𝔨_rec leads 𝔤₁C_S^h by 0.109 decades. [R-W-L2 M1]
 3. **The same setting on the other rates** shifts W almost uniformly: WPE's depth-2 rates +0.1764, WPE-K's V0 −0.1085,
-   V0x −0.0677. On those three the refinement setting's W already meets its point floor in six of the seven runs (the
-   maximum sits at the x = 1 edge of D^κ), and `covq` goes 0.004 lower.
+   V0x −0.0677. On all four rate sets the deep and `covq` W sit at one cell at the x = 1 edge of D^κ, and wherever the
+   points were taken there the refinement setting's W meets its point floor to 0.0003–0.0007; `covq` goes 0.004 lower,
+   and on the evaluator's rates its own point floor is 0.0003 below it. [R-W-L2 M1]
 4. **The joint run** (R-WPH's H with each case's proved W, every other input the record's; FLOAT). Element (2,1)'s
    margin, without and with R-PHI-C's allowance:
 
@@ -66,9 +73,10 @@ of cover refinement each followed by a query (REF 1–5), a deeper query (QTOL 0
 query cells' own order-2 enclosures (`covq`). Each stage is a proved bound for its own choices, so the least stage is the
 run's W. The query settings of every stage up to REF are W-DEC's (QTOP 32, QLEV 3, QTOL 0.002, QMAX 14), so stages
 compare one to one with W-DEC's runs z0cbR (WPF's leaf) and z0cbrc (RC7cr's leaf). Two floors are given beside each W,
-both FLOAT as floors: the point floor (the same proved code at several hundred points of the top query cells; a maximum
-over points is a lower bound on the supremum for these choices) and the node floor (at the 12,150 evaluator nodes inside
-D^κ).
+both FLOAT as floors: the point floor (the same proved code at several hundred points of a query's top cells, for that
+query's setting; a maximum over points is a lower bound on the supremum for these choices) and the node floor (at the
+12,150 evaluator nodes inside D^κ). After REF the point floor was taken at REF 5's top cells, which in four of the ten
+finals do not hold W's cell; §5 gives the floors at the deep and `covq` queries' own top cells. [R-W-L2 M1]
 
 Jobs ran one at a time under the brief's rules (autogroup, oom_score_adj 800, nice 19, one thread, started only above
 4,000 MB available, each under 100 minutes); peak memory was 1,057 MB.
@@ -137,10 +145,10 @@ other nodes take the table's 𝔷′ and 𝔯_♯. Against W-DEC's ζ₁ the new
 ### 2.3 Lever (c): K_rec^r per cell is already in the code
 
 W-DEC §7 item 3 describes PORT-B's K_rec^r as one number for D^κ. In the code it is not: `terms2` takes
-`Kr = Q['Krecr'][0]` per query cell (wdproved.py 642), the closed form of lf3.item4 'opt' (lf3.py 148, eq. 8443–8444)
-evaluated on that query cell's own jets by entry_pi2.EntryPi._krecr (235–246), and on the cover the face cells carry
-their own K (I['K'], 1.424 to 1.705 over the 24,921 cells, in the ells of each face cell). Per query cell is finer than
-per cover cell, so this lever has nothing left to give: its effect is 0.
+`Kr = Q['Krecr'][0]` per query cell (wdproved.py 651 [R-W-L2 n2]), the closed form of lf3.item4 'opt' (lf3.py 148, eq.
+8443–8444) evaluated on that query cell's own jets by entry_pi2.EntryPi._krecr (235–246), and on the cover the face
+cells carry their own K (I['K'], 1.424 to 1.705 over the 24,921 cells, in the ells of each face cell). Per query cell is
+finer than per cover cell, so this lever has nothing left to give: its effect is 0.
 
 ### 2.4 Lever (d): what else lowers W
 
@@ -155,14 +163,18 @@ per cover cell, so this lever has nothing left to give: its effect is 0.
   first-order brackets (𝔵^ψ enters the ells) and the factor (1 − 𝔵^ψ_q)⁻¹.
 - **A deeper query** (QTOL 0.0005, QMAX 30 for the final queries, against W-DEC's 0.002 and 14): the query's cells cover
   D^κ at every depth, so a deeper query is as proved as a shallow one.
-- **(t, 𝔲₀).** R-W-DEC m1 asks for the zeroth-order choices to be re-optimised after each lever. They cannot lower W
-  here, and this is proved, not measured. 𝔶₀^h = t μ⁻² and 𝔲₀ = ζ₀ 𝔲₀^C enter only cs/cs3 `cell_terms` (wdzeta.py
+- **(t, 𝔲₀).** R-W-DEC m1 asks for the zeroth-order choices to be re-optimised after each lever. On a fixed cover, fixed
+  query cells and fixed first-order choices they cannot lower W by more than the share below, and this is proved, not
+  measured. 𝔶₀^h = t μ⁻² and 𝔲₀ = ζ₀ 𝔲₀^C enter only cs/cs3 `cell_terms` (wdzeta.py
   docstring, pb/cs.py 140, cs3.py 53), that is C_S^f and C_S^h; 𝔲₁ = ζ₁ s_u ((k_dir^L + μk₂′)/(μk₂′))^(1/2) has no 𝔲₀ in
   it. C_S^h enters 𝔨_rec only as μ (𝔷₂^u + (1 − 𝔰₁)⁻¹ 𝔯_♯) C_S^h, and 𝔷₂^u ≤ 190.354, 𝔯_♯ ≤ 297.926 on every cell (the
   maxima of the lookup table pb/sup_s1_S_o2.npz, which O2 can only lower), so that part is at most 4.89·10⁻³ C_S^h. At a
   W cell where 𝔨_rec leads, any change of (t, 𝔲₀) leaves W ≥ (1 − 4.89·10⁻³ C_S^h/𝔨_rec) times its old value; the share
   is given with each lowest W in §4 and §5 (at most 0.0038 of 𝔨_rec in every final, so at most 0.00166 decades, and that
-  only if C_S^h fell to zero).
+  only if C_S^h fell to zero). [R-W-L2 m1] The bound does not cover a re-run with other (t, 𝔲₀): refine_ent's hot pieces
+  (`_hot_fam1`, wdproved.py 302–309) and the query's splits are scored with the whole entry, zeroth-order terms included,
+  and FCANDS 'used' takes SEL0's forms, which (t, 𝔲₀) select, into FAM1's scan. Such a re-run would refine, split and
+  scan differently; it was not made, and its effect is not measured.
 
 ### 2.5 Rates on their own knots (switch `rates_grid` 'own' in wdrun2.py)
 
@@ -245,10 +257,11 @@ overstated by 1.55 and R₂₂Q by 2.04 (the record keeps R₂₂Q at θ 0.75 on
 | total against W-DEC's lowest | **−0.189190** | **−0.185810** |
 | over the record's own W (11.297089, 11.293769; FLOAT) | +0.105092 | +0.109138 |
 
-(t, 𝔲₀) were not re-optimised after any lever because §2.4 proves it cannot pay: at both lowest W the lead is 𝔨_rec
+(t, 𝔲₀) were not re-optimised after any lever because §2.4 proves that on the same cover, query cells and first-order
+choices it cannot pay: at both lowest W the lead is 𝔨_rec
 (0.0016435 and 0.0016449 in the record's normalisation) over 𝔤₁C_S^h (0.0012789), and the C_S^h part of 𝔨_rec is at most
-4.89·10⁻³ C_S^h ≤ 4.89·10⁻³ 𝔤₁C_S^h (𝔤₁ = 1.02), a share of 0.0038 of 𝔨_rec. So no choice of (t, 𝔲₀) can lower either W
-by more than 0.00166 decades.
+4.89·10⁻³ C_S^h ≤ 4.89·10⁻³ 𝔤₁C_S^h (𝔤₁ = 1.02), a share of 0.0038 of 𝔨_rec. So on those cells and choices no choice of
+(t, 𝔲₀) can lower either W by more than 0.00166 decades; a re-run that refines again is not covered (§2.4; R-W-L2 m1).
 
 ### 4.3 The final setting on each rate set
 
@@ -274,41 +287,52 @@ present pin's leaf, 0.0016526 at WPE's leaf, 0.0016515 at RW1's) and the rate se
 Against the evaluator's rates at the same leaf, WPE's depth-2 rates raise the lowest W by 0.1764 (present pin) and 0.1764
 (WPE's leaf), V0 lowers it by 0.1085 and 0.1085, and V0x by 0.0677 and 0.0677. The leaf moves W by at most 0.0029 on any
 rate set. In every final the (t, 𝔲₀) share bound of §2.4 is at most 0.0038 of 𝔨_rec (at most 0.00166 decades), and
-𝔤₁C_S^h sits 0.109 to 0.112 decades below 𝔨_rec at W.
+𝔤₁C_S^h sits 0.109 to 0.111 decades below 𝔨_rec at W [R-W-L2 n4].
 
 ## 5. What remains above the floors
 
 | | WPF's leaf | RC7cr's leaf |
 |---|---|---|
 | lowest W (PROVED, FLOAT inputs named) | 11.402181 | 11.402907 |
-| point floor after REF (max of the proved code at 950 points of the top query cells; FLOAT as a floor) | 11.358767 (W − 0.043414) | 11.359495 (W − 0.043411) |
+| point floor of the `covq` setting at the `covq` query's own top cells (425 points inside D^κ; FLOAT as a floor; R-W-L2) | 11.401882 (W − 0.000298) | 11.402607 (W − 0.000298) |
+| deep query (the refinement setting) | 11.406815 | 11.407538 |
+| point floor of the refinement setting at the deep query's own top cells (425 points; FLOAT as a floor; R-W-L2) | 11.406521 (deep − 0.000293) | 11.407244 (deep − 0.000293) |
+| point floor after REF (950 points of REF 5's top cells, which do not hold W's cell; FLOAT as a floor) | 11.358767 | 11.359495 |
 | node floor after REF (the 12,150 evaluator nodes inside D^κ; FLOAT as a floor) | 11.328491 (W − 0.073690) | 11.329172 (W − 0.073734) |
 | W-DEC's node floor (its setting) | 11.538899 | 11.536153 |
 
 (a) and (d) lower the node floor itself (by 0.210 and 0.207 decades), so the lowest W now sits 0.137 and 0.133 decades
-below W-DEC's node floors and 0.0737 above its own. Of that 0.0737, 0.0303 lies between the nodes and the best points
-found in the top cells (the maximum between the nodes, FLOAT) and 0.0434 is the query's cell part (the width of the
-enclosures over the 4,554 query cells at depth 21, FLOAT as a split). At the lowest W the zeroth-order term 𝔤₁C_S^h is
-0.109 decades below 𝔨_rec, so first-order levers alone can lower W by at most 0.109 decades at that cell before the
-zeroth order leads.
+below W-DEC's node floors and 0.0737 above its own. In all ten finals the deep and `covq` W sit at one cell at the x = 1
+edge of D^κ (t −0.03627 to −0.03603, s 0.94287 to 0.94336, x 0.99951 to 1), between nodes. The floors after REF were
+taken at REF 5's top eight cells, and on the evaluator's rates (all three leaves) those are interior cells (t −0.0539 to
+−0.0234; best point t −0.049, s 0.903, x 0.653) that do not hold W's cell. The 0.0434 between W and those floors is
+therefore not the query's cell part; an earlier version of this section said it was. Taken at the queries' own top cells
+(wdrun2.py with R-W-L2's switches points_deep and points_covq), the best point is at the edge (t −0.036197, s 0.942920,
+x 0.999951), and each setting's W is at its floor: at both leaves the refinement setting's floor is 0.000293 below the
+deep W and the `covq` setting's floor (each point its own order-2 enclosure) 0.000298 below the lowest W (the new floors
+are rounded down at the sixth decimal). Of W's 0.0737 above the node floor, 0.0734 lies between the nodes and the best
+point at the edge (the maximum between the nodes, FLOAT) and 0.0003 is the query's cell part. At the lowest W the
+zeroth-order term 𝔤₁C_S^h is 0.109 decades below 𝔨_rec, so first-order levers alone can lower W by at most 0.109 decades
+at that cell before the zeroth order leads. [R-W-L2 M1]
 
-On the other rate sets the floors look different. With WPE's depth-2 rates, V0 and V0x the best points after refinement
-sit at the x = 1 edge of D^κ (t −0.036, s 0.943, x 0.9996 to 0.9998), between nodes, and the refinement setting's point
-floor is within 0.0003 to 0.0007 of that setting's W at the deep query: on that setting W is settled. `covq` (each query
-cell's own order-2 enclosure) is a different setting, and its W falls 0.0040 to 0.0043 below that point floor. The one
-exception is V0x at WPE's leaf, where the points sampled after refinement missed the edge (best point at x 0.952) and the
-floor is 0.0054 below the deep stage. With the evaluator's rates the best points sit inside D^κ (t −0.049, s 0.903,
-x 0.653) and the gap is the 0.043 above. The node floor is at the same node in every case.
+The other rate sets show the same, which the earlier version set against the evaluator's rates as a contrast. With WPE's
+depth-2 rates, V0 and V0x, REF 5's top cells hold the edge cell in six of the seven runs (t −0.036, s 0.943, x 0.9996 to
+0.9998), and there the refinement setting's point floor is within 0.0003 to 0.0007 of that setting's W at the deep
+query. `covq` (each query cell's own order-2 enclosure) is a different setting, and its W falls 0.0040 to 0.0043 below
+that point floor, as at the evaluator's rates (0.0043 at WPF's leaf, against the floor at the deep query's top cells).
+The exception is V0x at WPE's leaf, whose REF 5 top cells also miss the edge (best point at x 0.952), so that floor is
+0.0054 below the deep stage. The node floor is at the same node in every case.
 
-| rates, leaf | lowest W (`covq`) | deep query | point floor after REF | node floor after REF |
-|---|---|---|---|---|
-| WPE's depth-2, present pin | 11.578594 | 11.583228 | 11.582574 | 11.469160 |
-| WPE's depth-2, RW1's rule row | 11.581451 | 11.586071 | 11.585416 | 11.471800 |
-| WPE's depth-2, WPE's leaf | 11.581431 | 11.586049 | 11.585395 | 11.471764 |
-| V0, present pin | 11.293680 | 11.298314 | 11.298012 | 11.192397 |
-| V0, WPE's leaf | 11.296518 | 11.301135 | 11.300834 | 11.195001 |
-| V0x, present pin | 11.334442 | 11.339076 | 11.338449 | 11.230525 |
-| V0x, WPE's leaf | 11.337279 | 11.341897 | 11.336473 | 11.233129 |
+| rates, leaf | lowest W (`covq`) | deep query | point floor after REF | REF 5's top cells hold W's cell | node floor after REF |
+|---|---|---|---|---|---|
+| evaluator's, WPE's leaf | 11.405019 | 11.409636 | 11.361634 | no | 11.331094 |
+| WPE's depth-2, present pin | 11.578594 | 11.583228 | 11.582574 | yes | 11.469160 |
+| WPE's depth-2, RW1's rule row | 11.581451 | 11.586071 | 11.585416 | yes | 11.471800 |
+| WPE's depth-2, WPE's leaf | 11.581431 | 11.586049 | 11.585395 | yes | 11.471764 |
+| V0, present pin | 11.293680 | 11.298314 | 11.298012 | yes | 11.192397 |
+| V0, WPE's leaf | 11.296518 | 11.301135 | 11.300834 | yes | 11.195001 |
+| V0x, present pin | 11.334442 | 11.339076 | 11.338449 | yes | 11.230525 |
+| V0x, WPE's leaf | 11.337279 | 11.341897 | 11.336473 | no | 11.233129 |
 
 ## 6. The joint run at (1, D_A)
 
@@ -337,8 +361,10 @@ same rates on both sides:
   𝔵 = 0.25 row is WPE's depth-2 leaf (𝔰₁ 1.45452·10⁻⁴). RC7cr's evaluator could not take V0 (§6.4).
 
 **The strip [u_N, u*] = [−2.0228, −2].** Every W in this report includes it, whatever the rates: the proved code's D^κ
-reaches u*, and its weight (phi.py) continues each rate constantly past its last knot, as the text's φ does. The records'
-f and ϱ do not all include it:
+reaches u*, and its weight (phi.py) continues each rate constantly past its last knot. That is a choice of rates, not
+something the text's φ does: lem:tl5-hf-identity takes Φ_o ∈ C¹[−10, u*], and whether the continued rate is admissible
+on the strip (def:tl5-hf-rates) is part of the rates' FLOAT status. [R-W-L2 n1] The records' f and ϱ do not all include
+it:
 - WPE's evaluator (and COMB27's, which made XSC) on the evaluator's own rates stops at the last u node: XSC, B0 and WB0x
   omit the strip (R-WPE m3).
 - WPE's evaluator with a φ file reads Φ_o at τ₁ clamped to u* (WPE_PHIMODE tau): WR1x, R1c2p, WV0 and WV0x include it
@@ -448,7 +474,7 @@ and ϱ include the strip too: every V0 and V0x figure here is on the strip-inclu
 | levers one at a time, and on (a) (§4.1) | 1,979 |
 | finals on the evaluator's rates, three leaves | 2,522 |
 | finals on WPE's depth-2 rates, three leaves, and the RW1 record | 2,457 |
-| V0 and V0x: the two records, four finals with `covq` (2,508), two earlier finals without `covq` whose stages the later ones repeat bit for bit (560), two failed starts (4) | 3,280 |
+| V0 and V0x: the two records (210), four finals with `covq` (2,508), two earlier finals without `covq` whose stages the later ones repeat bit for bit (561), two failed starts (2) [R-W-L2 n3] | 3,280 |
 | H on every case | 2 |
 
 The coordinator's addition (V0, V0x) took 3,280 CPU-s against the 220 to 440 estimated for the records and H alone: the
@@ -463,14 +489,16 @@ proved W at each leaf on each rate set is a separate run of about 620 CPU-s with
    known only as the extrapolation of §6.3.
 3. **Certification needs the FLOAT inputs of §7 proved or enclosed**: above all the rates, the record's f and ϱ, and
    the letters, couplings and ϖ′. W itself is now proved in WPF's sense, on FLOAT inputs of its own (§7).
-4. **What is left of W.** On the evaluator's rates the lowest W is 0.0434 above its point floor on the refinement
-   setting; on the other rates that setting is at its point floor (six runs of seven). At every W cell 𝔨_rec leads
-   𝔤₁C_S^h by 0.109 to 0.112 decades, so first-order levers alone can give at most that much at that cell before the
-   zeroth order leads. A ζ₁ built per cover cell from the uniform-scale optimum (wdzcell.py's diagnostic) was not built,
-   and its gain is not measured. L above 16 is unlikely to matter (L = 16 is chosen on 0.7 % of the fine pieces); a
-   finer JF than 4 was not tried.
-5. With phi-file rates the maximum sits at the x = 1 edge of D^κ, between nodes, and on the refinement setting the
-   point floor leaves nothing to gain there (§5); a lower W on those rates needs a better setting, as `covq` is.
+4. **What is left of W.** On every rate set the deep and `covq` W sit at one cell at the x = 1 edge of D^κ, and where
+   the point floor was taken there each setting's W is at it to a few 10⁻⁴ decades (the refinement setting 0.0003 to
+   0.0007, `covq` 0.0003 on the evaluator's rates; §5, R-W-L2 M1): a deeper query has nothing left to give. At every W
+   cell 𝔨_rec leads 𝔤₁C_S^h by 0.109 to 0.111 decades [R-W-L2 n4], so first-order levers alone can give at most that
+   much at that cell before the zeroth order leads. A ζ₁ built per cover cell from the uniform-scale optimum
+   (wdzcell.py's diagnostic) was not built, and its gain is not measured. L above 16 is unlikely to matter (L = 16 is
+   chosen on 0.7 % of the fine pieces); a finer JF than 4 was not tried.
+5. On every rate set, the evaluator's included, the maximum sits at the x = 1 edge of D^κ, between nodes, and each
+   setting's point floor leaves almost nothing to gain there (§5); a lower W needs a better setting, as `covq` is, or
+   other choices. [R-W-L2 M1]
 
 ## Files
 
@@ -504,6 +532,7 @@ All under S/wl2 (S = /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-
 | code/out/wdself4.json | the last selftest record | 7837c5271995498bb1cdfd996e751fe6 |
 | job.sh, chain7.sh, chain8.sh | the job wrapper and the last two chains | a4a55db4bfd066497f96bacb822c6e4f, 532782dc0e82da84f402b0967919bdad, 28d22dff302aff6828937cb876ac7276 |
 | NOTES.md | the working notes | 818089bb3aefa7764a85516fd841d60b |
+| S/rwl2/code_fix/wdrun2.py (R-W-L2) | wdrun2.py with the point floors at the deep and `covq` queries' own top cells (switches points_deep, points_covq); records S/rwl2/code/out/wdv_pf_wpf.json, wdv_pf_rc7cr.json | 4cd247735c55bb13778f2757bcf37028 |
 
 The one-at-a-time and earlier runs (wdv_a_*, wdv_b_*, wdv_ab_wpf, wdv_a0_wpf), the earlier V0 runs without `covq`
 (wdv_ad_*_V0_nocovq), every variant file (var1_*.json) and every log (logs/) are beside them.
