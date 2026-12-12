@@ -248,13 +248,12 @@ production run; a run on the provisional table proves nothing for the text. Esti
 47 to 105 core-hours for (1, D_A), one to two days on two cores. Near u* in D* the cover must go two or three levels
 deeper than RIG-LIE2's cost model foresaw, so the cost of (1, D*) is the least certain figure.
 
-**Running (2026-12-11, 23:53 UTC).** R-W-L2 and R-WP-D, the independent readers of W-L2 and WP-D (above); the jets
+**Running (2026-12-12, 00:37 UTC).** R-W-L2 and R-WP-D, the independent readers of W-L2 and WP-D (above); the jets
 pass's long run waits for R-WP-D. WP-CPL, a builder of per-cell enclosures of the couplings, ℵ1 and WPF's other per-cell
 quantities, as additions to the jets pass's store, to the precision the rates need (a uniform 0.199 % widening at the
 tightest cell). WP-L4, a builder of Λ_4 and Λ^R_4 and of 𝒞_f, which decides first whether Λ_4 and Λ^R_4 should enter the
-long run's cells or be added later. Once segment 5 ends, production's element files are restored from the checkpoint
-branch and assembled into the case the jets pass runs on; the long run then takes the share production had, by the
-author's decision of 2026-12-05. The two runs:
+long run's cells or be added later. The jets pass's long run on the assembled case of (1, D_A) starts once R-WP-D
+confirms the code, at the share production had, by the author's decision of 2026-12-05. The runs:
 - The reference rerun s1C_r (layout B, M = 184): 18 of 30 columns done (the eighteenth at 21:36 UTC, with its
   checkpoint; 4.0 h), 3.7 to 6.5 h per column over the last seven, with the load.
 - Production of (1, D_A). Segment 0 is done (480 cells in 33.8 h; element file 1.12 GB): the hand-off check and the
@@ -280,15 +279,21 @@ author's decision of 2026-12-05. The two runs:
   (median 9.3). So is segment 3 (columns 28 and 29, 60 cells in 3.3 h; 530925a and 78ec739, element file 0.10 GB): all
   three checks pass, its worst cell at 3.6 × 10⁻⁶⁸, the gain per outer step between 3.0 and 12.6 decades (median 9.2).
   So is segment 4 (column 30, 30 cells in 1.5 h; b1e9d6b and 17d857f, element file 0.07 GB): all three checks pass, its
-  worst cell at 5.4 × 10⁻⁶⁹, the gain per outer step between 3.0 and 12.6 decades (median 9.3). Segment 5 (column 31),
-  the last, has run since 22:54 UTC. On the author's instruction (2026-12-11, notes/DECISIONS.md) the element files are
-  moved to the checkpoint branch rather than deleted: once the branch on GitHub is checked to hold a segment's file, its
-  local copies are removed (segments 0 and 1 by hand, free disk 3.6 → 6.7 GB; segments 2 to 4 by the finishing step, as
-  each later segment will be), and the assembly restores them from the branch. A watcher checks and pushes each of
-  segments 1 to 5 as it ends and starts the next; it stops at a failing check, since the remedy is a decision. Segment 1
-  slowed from about 9 cells an hour to about 4 once the agents' jobs ran, because it had been launched at their
-  scheduling priority; since 13:55 UTC it runs at the reference run's (about 1.7 cores each, the agents' jobs sharing
-  the rest), as the author's decision that the two share the cores intends, and later segments start the same way.
+  worst cell at 5.4 × 10⁻⁶⁹, the gain per outer step between 3.0 and 12.6 decades (median 9.3). So is segment 5 (column
+  31, 30 cells in 1.6 h; b13fe4b and 27d25cc, element file 0.16 GB): all three checks pass, its worst cell at 2.8 ×
+  10⁻⁶⁹, the gain per outer step between 3.0 and 12.5 decades (median 9.2). Production of (1, D_A) was complete at 00:29
+  UTC on 2026-12-12. Its element files were then restored from the checkpoint branch, each checked against its sha256,
+  and assembled (338 s): the case (case.txt, 135.9 MB, sha256 51bac7e8…; digests.txt) passes its own verification, all
+  20 blocks agreeing with their digests, and is on the checkpoint branch (cbc0bcb, in 95 MB parts) as well as kept here
+  for the jets pass; the restored element files were removed again. On the author's instruction (2026-12-11,
+  notes/DECISIONS.md) the element files are moved to the checkpoint branch rather than deleted: once the branch on
+  GitHub is checked to hold a segment's file, its local copies are removed (segments 0 and 1 by hand, free disk 3.6 →
+  6.7 GB; segments 2 to 5 by the finishing step), and anything that needs them restores them from the branch, as the
+  assembly did. A watcher checked and pushed each of segments 1 to 5 as it ended and started the next, and would have
+  stopped at a failing check. Segment 1 slowed from about 9 cells an hour to about 4 once the agents' jobs ran, because
+  it had been launched at their scheduling priority; since 13:55 UTC it runs at the reference run's (about 1.7 cores
+  each, the agents' jobs sharing the rest), as the author's decision that the two share the cores intends, and later
+  segments start the same way.
 
 **Done since 13:35.** R-PREFLIGHT (notes/reviews/R-PREFLIGHT.md): confirmed with the fixed copy, adopted as
 notes/reports/PREFLIGHT.md; three major findings, all on (1, D_A). PREFLIGHT's faces on τ-slabs missed the inner face's
