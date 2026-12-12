@@ -5,6 +5,10 @@ resumed at 03:32 and finished. S is
 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad, and all work is in
 S/wpl4/.
 
+**R-WP-L4's fixed copy (2026-12-12).** Every change is marked [R-WP-L4]; the review is S/reader/reviews/R-WP-L4.md. The
+patch to install is R-WP-L4's S/rwpl4/code_fix/wpd.py.diff (wpd.py c0bb1c5ac64fe0086fdba0b50f4e2675), with WP-L4's
+worker.sh.diff and l4/ unchanged.
+
 Labels:
 - **PROVED**: with the inputs it is proved about.
 - **computed**: measured here by a program, nothing proved about it.
@@ -26,6 +30,8 @@ Labels:
 - `l4/letters6.py`, the order-six words with outward real-word sums.
 - The L4 and CF job kinds in wpd.py and worker.sh: config fields, `enable`, scheduling in `next`, and checks in `verify`.
 - 28 new selftest checks; every new claim has a negative control among them. R-WP-D's 34 checks print the same lines.
+  [R-WP-L4] Two controls do not kill a wrong formula: a mutant with SAFE4 = 1.0 and one with L4 = L4x (no max with
+  L3; the mock L4x is 40 × L3) each pass all 62. The fixed copy adds 3 checks for its fixes (65 in all).
 - A patch against R-WP-D's fixed code (§8).
 
 **Costs (estimated from computed jobs).**
@@ -37,7 +43,8 @@ Labels:
 - With `when done` and p1A's two workers, the two kinds add about 39–61 h of wall time after DONE.
 
 **Left.**
-- Installing and enabling the patch in p1A. It started at 04:41 on v1, so this means stop, patch, enable, resume (§9).
+- Installing and enabling the patch in p1A. [R-WP-L4] Not now: after p1A's v1 workers have exited on their own at
+  DONE.json and after the coupling addq, with R-WP-L4's fixed wpd.py (§9).
 - Finer-level Λ_4 is not computed, by decision.
 - 𝒞_f is validated at one point of one element.
 - Forming 𝒞_f = 2𝒮₀[…] from the records is package P's step.
@@ -81,13 +88,18 @@ For scale, Lk3 and LR3 ×2 move grq by up to 1.0 %.
 
 On test cell c00234 the level-0 upper ends are 2.1–17.2× the point letters at one interior point per cell, and 1.9–13.6×
 the largest FLOAT letter over 27 points per cell (computed, §5.1). Cells of zero size could therefore gain at most about
-0.25 % of grq for (1, D_A) and 0.95 % for (2, D_A), and nothing on the K family (estimated, by linear interpolation of
-the ×10 and ×100 runs).
+0.26 % of grq for (1, D_A) and 0.99 % for (2, D_A), and nothing on the K family (estimated, by linear interpolation of
+the ×10 and ×100 runs). [R-WP-L4: recomputed from meas/wppsens.json at ×17.2; the original said 0.25 % and 0.95 %. At
+the 19.8× ratio against the smallest point value of §5.1 D they are 0.30 % and 1.15 %. The widths are one pilot chunk's
+on the provisional background; production's level-0 widths were not measured. WP-D F4 measured level-0 k₃ widths of ×471
+for D* near u*, where WPP is far less sensitive (grq +2.5 % at ×1000 for (1, D*), +0.9 % for (2, D*)). `--l4 all`
+remains available.]
 
 **Cost of the chosen route.** Level 0's 2,880 cells are 88 chunks of 32 and 8 of 8, each taken in one letters6 call.
 - Model of a call (estimated):
   - **central**: c(n) ≈ 1,183 + 70 n CPU-s. The slope is WP-D's N = 5 slope-to-intercept ratio applied to the order-six
-    call. It agrees with the 12-cell job's lower bound of 72.
+    call. [R-WP-L4] It is just below the 12-cell job's lower bound of 72 (that job ran partly under p1A's load); with
+    slope 72 the 32-cell call costs about 109 CPU-s per cell, so read the upper end as "about 107–109".
   - **optimistic**: c(n) ≈ 1,441 + 5.5 n, from the 2-cell production job against the 4-cell pilot job.
 - That gives **50–107 CPU-s per cell and 43–88 CPU-h for level 0**.
 - Finer levels only read their parent's record.
@@ -153,6 +165,11 @@ cells3), which is the same premise as WP-D's letters. §5 tests that this holds 
   - With 'idle' whenever no letters or 𝒢^ρ job can be claimed.
   - A finer level's job waits for its parents' records.
   - The run is DONE only when every chunk of every level has an L4 record.
+  - [R-WP-L4] So DONE.json, which refine still writes when the letters are done, no longer means the run is done, and
+    the workers run on after it. In WP-L4's code verify did not count a pending L4 record or an unwritten C_f element as
+    a problem even with DONE.json present, so `wpd_run.sh finish` would pack a partial set with "verify: 0 problems"
+    (demonstrated on a copy). The fixed copy counts them as problems once DONE.json exists, as v1 does for 𝒢^ρ elements.
+  - [R-WP-L4] The l4 job and verify hold each computed record to letters6.py's md5 as enable recorded it.
 - **verify** checks each record for:
   - checksum, version and background;
   - binding to its chunk;
@@ -180,9 +197,13 @@ cells3), which is the same premise as WP-D's letters. §5 tests that this holds 
   - It also sets PHI-F's case-μ setting s2batch = 1: stage 2 one cell at a time.
   - prodbg does not pass that argument, and without it a 12-cell batch passed 2.4 GB at tB2 element (2, 1) and was
     abandoned (computed).
-  - Stage 2 is cellwise, so s2batch changes memory and cost, not the numbers. At tB2 element (2, 1), cell 0's Gmax_k from
-    the 12-cell batch with s2batch 1 is bitwise equal to the batch-1 run's for k = 0..4, and the batch's GJ_k and Gw_k
-    are ≥ the batch-1 values, as maxima over a batch containing that cell must be (computed).
+  - [R-WP-L4] Stage 2 is cellwise, so every value is a bound whatever s2batch is; the values are not bitwise independent
+    of it (R-PHI-F m2: None against 1 differs by 1 ulp at 4 of 24 values). At tB2 element (2, 1), cell 0's Gmax_k from
+    the 12-cell batch with s2batch 1 is bitwise equal to the batch-1 run's for k = 0..4; both ran stage 2 one cell at a
+    time, so this shows the stage-1 batch did not change cell 0's numbers, not that s2batch does not. The batch's GJ_k
+    and Gw_k are ≥ the batch-1 values, as maxima over a batch containing that cell must be (computed).
+  - [R-WP-L4] A CF job refuses an environment that sets PHIC_* or PRODBG_* (switches that change phic's or prodbg's
+    numbers, PRODBG_MUTANT among them), so the record's phic, md5 and s2batch name everything that sets its numbers.
 - **Batch.** The default is 12 cells with the fast phic and 2 with the adopted one.
 
 ## 5. Validation
@@ -279,8 +300,12 @@ and LR4 5,445.1 / 5,498.6 (PROVED upper ends), with L3 695.6 / 698.2. verify: 0 
   | Gw / float | 1.0000 | 1.0668 | 1.1126 | 1.1865 | 1.1995 |
   | Gmax / float | 1.0000 | 1.0307 | 1.0525 | 1.0857 | 1.0501 |
 
-- The k = 0 margin is +1.08·10⁻⁹.
-- fast / adopted − 1 lies between +3.8·10⁻¹⁵ and +2.2·10⁻⁸; the fast phic is always the larger.
+- The k = 0 margin is +1.08·10⁻⁹ absolute, 1.33·10⁻⁷ relative. [R-WP-L4]
+- fast / adopted − 1 lies between +3.8·10⁻¹⁵ and +2.2·10⁻⁸ at these thin cells, where the fast phic is the larger.
+  [R-WP-L4] It is not the larger on a production-width cell: at tB2 element (2, 1), cell 0 (the same cell, cells_md5
+  3aedd476, in runs tB2 and tB2f), fast / adopted − 1 is −1.45 % to −2.83 % for GJ_k and Gmax_k and −1.45 % to −4.11 %
+  for Gw_k, k = 0..4 (computed, from the two checkpoints). Both are bounds (R-PHI-F), so the fast one is the tighter
+  there.
 
 **Negative controls** (fast phic, x-node −0.125, whose values are the three-node maximum at every k, so the right code
 contains the floats there):
@@ -288,7 +313,10 @@ contains the floats there):
   Gw 0.939 (k1) and 0.982 (k2). 45.6 CPU-s, 912 MB (computed).
 - **The right code at μ = 1e-7** is NOT REJECTED. Gw at 1e-7 is only 0.016 % (k1) to 4.4 % (k4) below its value at 1e-5,
   well inside the enclosure's 3–20 % overestimate. So this test cannot see a ×100 error in μ downward at P1. This is
-  recorded as a limit of the test, not passed off as a control.
+  recorded as a limit of the test, not passed off as a control. [R-WP-L4] The record now catches such an error
+  instead: check_cf holds every record's μ to the case μ of k3b.CASES (k3b.py is in the engine set config.json pins), and
+  enable refuses a --cf-mu below it. A μ above the case μ still passes: by monotonicity it is a bound, a looser one, and
+  verify says the run's μ is an override.
 - **The control that does see μ**, from data in hand: the right code's μ = 1e-5 enclosure against gres5's float at μ = 1
   (PHI-G's other record at P1) is REJECTED at k2 (Gw 0.731, Gmax 0.885) and k3 (Gw 0.462, Gmax 0.492) (computed).
 - μ's rounding itself (mu_up) is checked exactly by the selftest.
@@ -345,6 +373,8 @@ points: 26.2 CPU-s, 231 MB. WPP sensitivity: 113.1 CPU-s, 154 MB. Selftest: 5.6 
 ## 7. Selftest
 
 `python3 wpd.py selftest` on the patched copy prints "selftest: 62 of 62 passed, 5.6 CPU-s" (computed, logs/st6.log).
+[R-WP-L4] The fixed copy prints "selftest: 65 of 65 passed" (S/rwpl4/logs/st_fix.log); its first 62 lines are these,
+and checks 29–31 are listed after the 28 below.
 - The first 34 lines are R-WP-D's checks. They are byte-identical to the fixed copy's own run (logs/st_fixorig.log,
   34 of 34).
 - The 28 WP-L4 checks:
@@ -394,6 +424,12 @@ points: 26.2 CPU-s, 231 MB. WPP sensitivity: 113.1 CPU-s, 154 MB. Selftest: 5.6 
     own (False - -)
 28. negative control: a C_f record written under the adopted phic fails check_cf in a run naming the fast one (written
     with the adopted phic, the run names the fast one); it passes in its own run
+29. [R-WP-L4] with DONE.json present a pending Lambda_4 record is a problem for verify; negative controls: without
+    DONE.json it is not, and with every record written verify passes
+30. [R-WP-L4] enable records letters6.py's md5 and verify holds each computed record to it; negative control: a record
+    naming another md5 fails
+31. [R-WP-L4] a C_f record at μ 1e-7 in a 1S run whose cf μ was overridden to 1e-7 fails check_cf, and enable refuses
+    that override; negative control: a record at 1e-5, above the case μ (a bound, looser), passes
 
 ## 8. The patch
 
@@ -413,40 +449,90 @@ run/worker.sh dfb8bd63bc82750a91ee786b263dc202 and run/wpd_run.sh 5ddaf2fa9aef5f
   S/wpl4/patch/MD5SUMS lists them all.
 - code/, ref/ and run/wpd_run.sh are unchanged, byte for byte against S/wpd and S/wpdp.
 - A run without the config fields `l4` and `cf` behaves as v1.
+- [R-WP-L4] Superseded for installation by S/rwpl4/code_fix/wpd.py.diff (md5 5d55571ab26a94a8d1f49582c0bd1a6b), a diff
+  against the same v1 wpd.py that gives wpd.py c0bb1c5ac64fe0086fdba0b50f4e2675;
+  S/rwpl4/code_fix/wpd.py.rwpl4-over-wpl4.diff (md5 8aae52f7b3eafa82cd199915e42380a0) shows the change from 0f8a467e
+  alone. worker.sh.diff, l4/letters6.py and l4/phic_fast.py are unchanged. wpd5/ref holds only finalpts.json, the one
+  ref file wpd.py reads itself; it is byte-identical to S/wpdp/ref's.
 
-## 9. Run instructions (for the coordinator; WP-L4 ran nothing against p1A)
+## 9. Run instructions (for the coordinator; WP-L4 ran nothing against p1A) [R-WP-L4: replaced]
 
-Write P = S/wpdp and RUN = S/wpdp/runs/p1A. **p1A's workers have been running on v1 since 04:41:16 UTC** (read from
-S/wpdp/logs and p1A/launcher.log), so:
+Write P = S/wpdp and RUN = S/wpdp/runs/p1A. **p1A's workers have been running on v1 since 04:41:16 UTC.**
 
-1. Stop the workers: `bash $P/run/wpd_run.sh stop $RUN`.
-2. Keep v1: `cp $P/wpd.py $P/wpd.py.v1; cp $P/run/worker.sh $P/run/worker.sh.v1`.
-3. Apply the patch. From S (the diffs name wpdp/wpd.py and wpdp/run/worker.sh):
-   - `patch -p0 < S/wpl4/patch/wpd.py.diff`
-   - `patch -p0 < S/wpl4/patch/worker.sh.diff`
-   - `cp -r S/wpl4/patch/l4 $P/l4`
+**When.** Do not install now. With `when done` (the default) the patched code does nothing different from v1 until
+DONE.json, so installing now buys nothing. It would cost the two jobs in flight (a letters chunk, 560–680 CPU-s at 32
+cells on p1A, and an 8-cell 𝒢^ρ batch, 80–183 CPU-s). Worse, the workers would then run on after DONE.json for the L4
+and CF jobs, 39–61 h (estimated). R-WP-CPL's coupling addq needs DONE.json and no worker running, so it would wait that
+long, or the workers would have to be stopped for it. On v1 the workers exit by themselves once the letters and 𝒢^ρ are
+done. That is the window for the addq, for finish if the K₃ store is wanted at once, and then for the install.
 
-   Check with `md5sum $P/wpd.py $P/run/worker.sh $P/l4/*` against §8.
-4. `python3 $P/wpd.py selftest` must print "selftest: 62 of 62 passed". It takes about 6 CPU-s and writes and removes a
-   wpdst_ temp directory in $P.
-5. `python3 $P/wpd.py enable $RUN --l4 0 --cf --cf-phic fast`. The defaults are:
-   - --l4-batch 32 and --l4-when done;
-   - --cf-batch 12, --cf-s2batch 1, --cf-slice 8 and --cf-when done;
-   - μ = the case μ of k3b.CASES.
+**Order.** Every line runs under the job conventions:
 
-   Leave out `--cf-phic fast` for WP-D's adopted phic (default batch 2; ×4.3 the fast phic's cost per cell at batch 1,
-   about ×8 against the fast phic at batch 12).
-6. Resume: `cd $P && WPD_AUTOGROUP=0 WPD_NICE=5 bash $P/run/wpd_run.sh resume $RUN 2`.
+```
+echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1
+S=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad
+P=$S/wpdp; RUN=$P/runs/p1A
+```
+
+1. Now: nothing. Let p1A run on v1, and do not stop it.
+2. When both workers have exited on their own (each workers/wN.log ends "run complete (DONE.json): exit"):
+   ```
+   bash $P/run/wpd_run.sh status $RUN        # w0, w1 "not running"; a "DONE:" line
+   test -f $RUN/DONE.json || exit 1
+   ```
+3. The coupling addq, by R-WP-CPL's recipe, still under v1's wpd.py. D is a copy of the coupling module's directory as
+   its reader last confirmed it, and CPLMD5 is that cplmod.py's md5. On 2026-12-12 at 07:57 UTC the module was WP-Z's
+   fixed copy (S/wpz/run/code, cplmod.py 2d86d7ddae457d524ffc2a8708bc6b09, under review by R-WP-Z, which may change it);
+   set both from the last reader's verdict.
+   ```
+   D=<copy of the confirmed module directory>; CPLMD5=<its cplmod.py md5>
+   test "$(md5sum < $D/cplmod.py | cut -d' ' -f1)" = "$CPLMD5" || exit 1
+   M=$D/cplmod.py
+   WPCPL_RUN=$RUN WPCPL_NAME=cpl timeout 5900 nice -n 19 python3 $P/wpd.py addq $RUN cpl $M both
+   #   repeat the line until it prints "extra cpl: 0 chunks written"
+   python3 $D/cplcheck.py $RUN cpl $CPLMD5
+   python3 $P/wpd.py verify $RUN
+   ```
+   Which module it is does not change this order. Every step above keys on wpd.py's addq, which writes only
+   cNNNNN.cpl.npz and config.json's extras entry, and on R-WP-CPL's conditions, not on the module. The l4 and cf records
+   are separate files that addq's glob does not reach. Both cplmod 2367c21d and WP-Z's 2d86d7dd hold only the code/
+   entries of the engine record (read), which the install leaves alone. A later module that also held wpd.py's md5 would
+   be satisfied too, because the addq runs before the install.
+4. Optional, if the K₃ store is to be handed off before Λ_4 and 𝒞_f: `bash $P/run/wpd_run.sh finish $RUN` (then move as
+   planned). The finish in step 7 packs again under the same tag.
+5. Install. No worker runs, so nothing is stopped:
+   ```
+   cp $P/wpd.py $P/wpd.py.v1; cp $P/run/worker.sh $P/run/worker.sh.v1
+   cd $S && patch -p0 < $S/rwpl4/code_fix/wpd.py.diff && patch -p0 < $S/wpl4/patch/worker.sh.diff
+   cp -r $S/wpl4/patch/l4 $P/l4
+   md5sum $P/wpd.py $P/run/worker.sh $P/l4/letters6.py $P/l4/phic_fast.py
+   #   c0bb1c5ac64fe0086fdba0b50f4e2675  bf878311acd4ecb1282e448880646468
+   #   82e9bb8c5ded60f7282f8f649915e53c  1871c3b74fdd4bd7de196cbdbe73f8f2
+   python3 $P/wpd.py selftest                 # "selftest: 65 of 65 passed"; writes and removes a wpdst_ directory in $P
+   python3 $P/wpd.py enable $RUN --l4 0 --cf --cf-phic fast
+   env | grep -E '^(PHIC_|PRODBG_)'           # must print nothing: a CF job refuses these switches
+   cd $P && WPD_AUTOGROUP=0 WPD_NICE=5 bash $P/run/wpd_run.sh resume $RUN 2
+   ```
+   The enable defaults are --l4-batch 32, --l4-when done, --cf-batch 12, --cf-s2batch 1, --cf-slice 8, --cf-when done,
+   and μ = the case μ of k3b.CASES. Leave out `--cf-phic fast` for WP-D's adopted phic (default batch 2; ×4.3 the fast
+   phic's cost per cell at batch 1, about ×8 against the fast phic at batch 12).
+6. `python3 $P/wpd.py verify $RUN` reports "Lambda_4 records (levels computed: [0]): n complete and consistent, m
+   pending" and one line per C_f element. With DONE.json present, every pending record and unwritten element counts as a
+   problem.
+7. When both workers have exited again ("run complete (DONE.json): exit"; `next` says DONE only when every L4 record and
+   C_f element is written):
+   ```
+   python3 $P/wpd.py verify $RUN              # "verify: 0 problems"
+   bash $P/run/wpd_run.sh finish $RUN
+   ```
 
 `work` checks the engine files against config.json, wpd.py excepted. code/ is unchanged and l4/ sits outside it, so
 chunks written before and after the swap are alike.
 
-`python3 $P/wpd.py verify $RUN` then reports "Lambda_4 records (levels computed: [0]): n complete and consistent, m
-pending", and one line per C_f element.
-
 **Shortening the tail.** Enabling with `--l4-when idle --cf-when idle` uses the idle tail of every level. The cost is
 that a worker can sit in one L4 job or one CF slice (about 1–2 h of wall time at nice 5 under today's load) when the
-next level's chunks appear.
+next level's chunks appear. That only applies to a run enabled before DONE.json, which the order above does not do.
 
 **For package P.**
 - Per leaf cell: store/Lnn/cNNNNN.l4.npz, with fields L4 (= Λ_4) and LR4 (= Λ^R_4), aligned with the chunk's id. +inf
@@ -455,7 +541,7 @@ next level's chunks appear.
 
 ## 10. What is left
 
-1. **Installing and enabling** the patch in p1A (§9) is the coordinator's step.
+1. **Installing and enabling** the patch in p1A (§9) is the coordinator's step, after p1A's v1 workers exit. [R-WP-L4]
 2. **Wall time.** With `when done`, the L4 and CF jobs follow the letters: about 39–61 h on two workers (estimated). That
    affects no K₃ figure. It can be cut with `when idle`, or with more workers after DONE.
 3. **Finer-level Λ_4** is not computed, by decision (R3). `enable` refuses to change the levels of a run that already has
@@ -463,10 +549,12 @@ next level's chunks appear.
 4. **𝒞_f's validation scope.** It is validated at one point (P1) of one element of tB2 at μ = 1e-5, with both phics.
    - The other cases' μ (2A 3e-5, 1S 1e-6, 2S 3e-6) and the other elements rest on mu_up's monotonicity and on PHI-C's
      and PHI-G's earlier validation of the same code.
-   - The test cannot see a ×100 error in μ downward at that point (§5.2).
+   - The test cannot see a ×100 error in μ downward at that point (§5.2). [R-WP-L4] check_cf now refuses a record below
+     the case μ, so such an error cannot reach a record that verify passes.
 5. **Which phic** is the coordinator's choice. The fast one is ×4.3 cheaper per cell at batch 1 and about ×8 at batch 12,
-   agrees with the adopted one to 2.2·10⁻⁸ and is always larger; it is R-PHI-F's fixed copy of PHI-F's code. The adopted
-   one is WP-D's copy. `enable` records the choice, and check_cf holds every record to it.
+   agrees with the adopted one to 2.2·10⁻⁸ at P1's thin cells, where it is the larger, and is 1.4–4.1 % below it on a
+   production-width cell of tB2 element (2, 1) [R-WP-L4]; both are bounds. It is R-PHI-F's fixed copy of PHI-F's code.
+   The adopted one is WP-D's copy. `enable` records the choice, and check_cf holds every record to it.
 6. **The per-cell costs.** The L4 cost at batch 32 is extrapolated from jobs of 2–12 cells; the 12-cell L4 measurement
    was lost to the load, hence the 50–107 range. The CF cost at batch 12 was measured on one slice of one element (23.6
    CPU-s per cell), under p1A's load. Every production record carries its own CPU-s and VmHWM.
