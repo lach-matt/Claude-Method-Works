@@ -306,7 +306,7 @@ allow each cell its own budget, so the cheapest route is refinement driven by WP
 cannot run on proved inputs until ℱ_(m,ϰ) is built. The fixed module is safe on the long run's store once its refinement
 is done, its workers stopped and before `finish`, one pass at a time.
 
-**Running (2026-12-12, 04:42 UTC).** WP-Z, a builder carrying the author's ruling on the weights through the evaluation:
+**Running (2026-12-12, 06:14 UTC).** WP-Z, a builder carrying the author's ruling on the weights through the evaluation:
 z and z̲ as functions of (u, v) (the seed radius of lem:tl5-seed the first candidate in place of the approximant's R),
 the six parameters per case re-tested or re-optimised, 𝔅's enclosures and WPE's rates recomputed, and the effect on W
 and the pins in all four cases. Both stopped between 03:12 and 03:26 UTC with no report, and restarted on the author's
@@ -317,7 +317,9 @@ enclosures over a cell, an independent float, the precision across x against WPE
 order-six jets), whose first notes find that ℱ does not depend on the weights. The jets pass's long run on the assembled
 case of (1, D_A) started at 04:41 UTC with R-WP-D's fixed code and two workers at the share production had (the author's
 decision of 2026-12-05): 2,880 level-0 cells in 96 chunks, the case bound to the configuration by its parameter digest
-e725aa99…, and the hand-over script returned the reference to two threads from column 19's checkpoint first. The runs:
+e725aa99…, and the hand-over script returned the reference to two threads from column 19's checkpoint first. By 06:04
+UTC 8 of the 96 chunks were written (256 cells at 19.2 CPU-s each, none failed; about 14 core-hours, some seven hours on
+the two workers, still owed at level 0). The runs:
 - The reference rerun s1C_r (layout B, M = 184): 19 of 30 columns done (the nineteenth at 04:36 UTC on 2026-12-12, with
   its checkpoint: 3.5 h on four threads, against 3.7 to 6.5 h per column over the seven before it on two threads, with
   the load). A container restart at about 00:39 UTC on 2026-12-12 stopped it about 3 h into column 19, which was lost;
