@@ -378,7 +378,7 @@ five days or more. WP-CPF2, a builder, is to make the module faster, add the σ-
 levels' m ≥ 1 values are worth their cost; if its module is confirmed before the ℱ pass starts, it replaces the frozen
 one. Left besides: σ = −1 itself, precision on production ĝ, and the store-wide run.
 
-**Running (2026-12-12, 14:13 UTC).** WP-AX, a builder, started at 10:51 UTC: it encloses per cell the last inputs not
+**Running (2026-12-12, 14:17 UTC).** WP-AX, a builder, started at 10:51 UTC: it encloses per cell the last inputs not
 yet built, those of the W computation (ℳ′_m, ℋ′_m, ℱ′_m, 𝒜^Ξ_(ij′)) and of the ℵ1 row (ℳ^ℵ, a_C^ℵ, 𝔯₀), reusing WP-CPF's
 machinery rather than building its own beside it. WP-CPF2, a builder, started at 12:18 UTC: it is to cut the ℱ module's
 cost at m ≤ 3, build the split in σ and t that R-WP-CPF's M1 asks for near v = ½, and settle with numbers whether the
@@ -398,10 +398,17 @@ a failing single cell +inf, so it is hot and its children are computed; WP-GF ha
 times from its checkpoint with the same error, a Taylor-model reciprocal of the chart's R² whose range contains 0 after
 an overflow in exp, and were given up with their claims kept. The coordinator read only the status line's tail and
 missed the first of these until 12:19. Since a worker exits only when the letters are done and every 𝒢^Φ element is
-complete, the run cannot finish, and the post-passes cannot start, until the three are completed with fixed code; the
-letters go on meanwhile. Level 0 needs some seven hours more on the two workers at the present pace, and the finer
-levels follow; the run stops at level 5 and writes DONE.json then even if hot cells are left, in which case they need a
-further pass before K₃ is read.
+complete, the run cannot finish, and the post-passes cannot start, until the three are completed with fixed code.
+WP-GF's interim note (14:15 UTC) traces all 88 failed cells and the three refusals to one cause, an overestimate and not
+a true zero of R²: a blend weight exactly 0 on the cell keeps a Taylor-model residue of 2.2 × 10⁻¹⁶, which multiplies a
+neighbouring element's Chebyshev polynomial evaluated far outside its own box, where it reaches 10¹⁴ to 10²²; the stored
+values stay sound but loose. From the residue map it predicts that most chunks still to come fail in part (44, 46 and 47
+next, and most of 50 to 95), each failing cell costing 55 to 178 CPU-s and then refined as hot. So, decided by the
+coordinator (the author may overrule it), the run's stop file was set at 14:17 UTC: the two chunks in flight (42, which
+tests the prediction of 8 failed cells, and 43) finish and the workers then exit, and the run resumes only once the fix
+has been read and installed, since a resume releases the three elements' claims and the present code would fail on them
+again. Level 0 then needs some seven hours more on the two workers, and the finer levels follow; the run stops at level
+5 and writes DONE.json then even if hot cells are left, in which case they need a further pass before K₃ is read.
 
 The runs:
 - The reference rerun s1C_r (layout B, M = 184): 20 of 30 columns done (the twentieth at 10:18 UTC on 2026-12-12, with
