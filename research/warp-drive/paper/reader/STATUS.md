@@ -306,20 +306,32 @@ allow each cell its own budget, so the cheapest route is refinement driven by WP
 cannot run on proved inputs until ℱ_(m,ϰ) is built. The fixed module is safe on the long run's store once its refinement
 is done, its workers stopped and before `finish`, one pass at a time.
 
-**Running (2026-12-12, 06:14 UTC).** WP-Z, a builder carrying the author's ruling on the weights through the evaluation:
+WP-L4 (notes/reports/WP-L4.md; its reader is running) built the order-four letters Λ_4 and Λ^R_4 of def:tl5-hfg-graded
+and 𝒞_f's inputs as two new claimable job kinds of the jets pass, delivered as a patch against R-WP-D's fixed code: one
+computes Λ_4 and Λ^R_4 from order-six jets on level 0 only (2,880 cells for (1, D_A)), every finer cell taking its
+level-0 ancestor's record, which is still an upper end; the other computes 𝒢^Φ_(k) for k ≤ 4 per element at the case μ
+rounded up to binary64, with R-PHI-F's fast phic recommended. Only package P reads these, and multiplying the order-four
+letters by 10 moves its grq by at most +0.55 % and the K family not at all (computed), so by default the new jobs run
+only after the letters, and K₃ never waits for them. A version-2 store would instead have added 147 to 412 CPU-h on K₃'s
+critical path. Λ_4 agrees word by word with an independent reference to 8.9 × 10⁻¹¹ and lies inside every cell's upper
+end at 108 points; the selftest passes 62 of 62, R-WP-D's 34 lines unchanged and each of the 28 new checks with a
+negative control. The two kinds would cost 43–88 CPU-h and about 34 CPU-h (estimated), 39–61 h of wall time after the
+letters on p1A's two workers. Installing the patch on p1A, which runs the unpatched code, means stopping, patching,
+enabling and resuming it; that waits for the reader. Nothing built reads the weights.
+
+**Running (2026-12-12, 06:41 UTC).** WP-Z, a builder carrying the author's ruling on the weights through the evaluation:
 z and z̲ as functions of (u, v) (the seed radius of lem:tl5-seed the first candidate in place of the approximant's R),
 the six parameters per case re-tested or re-optimised, 𝔅's enclosures and WPE's rates recomputed, and the effect on W
-and the pins in all four cases. Both stopped between 03:12 and 03:26 UTC with no report, and restarted on the author's
-word at 03:31, each from its own notes: WP-L4, the builder of Λ_4, Λ^R_4 and 𝒞_f, whose draft decision
-(S/wpl4/DECISION.md) is to add them later as a job of their own, since nothing in the long run reads them, and whose
-earlier measurement queue is still running; and WP-CPF, the builder of the sixteen ℱ_(m,ϰ), WPE's tightest inputs (Ball
-enclosures over a cell, an independent float, the precision across x against WPE's budget; m ≤ 2 first, m = 3 on
-order-six jets), whose first notes find that ℱ does not depend on the weights. The jets pass's long run on the assembled
-case of (1, D_A) started at 04:41 UTC with R-WP-D's fixed code and two workers at the share production had (the author's
-decision of 2026-12-05): 2,880 level-0 cells in 96 chunks, the case bound to the configuration by its parameter digest
-e725aa99…, and the hand-over script returned the reference to two threads from column 19's checkpoint first. By 06:04
-UTC 8 of the 96 chunks were written (256 cells at 19.2 CPU-s each, none failed; about 14 core-hours, some seven hours on
-the two workers, still owed at level 0). The runs:
+and the pins in all four cases. R-WP-L4, an independent reader of WP-L4's report and patch, started at 06:41 UTC; it is
+to say whether the patch is safe on p1A, when to install it, and in what order with the coupling module's pass. WP-CPF,
+restarted on the author's word at 03:31 from its own notes after a stop between 03:12 and 03:26 UTC, is the builder of
+the sixteen ℱ_(m,ϰ), WPE's tightest inputs (Ball enclosures over a cell, an independent float, the precision across x
+against WPE's budget; m ≤ 2 first, m = 3 on order-six jets), whose first notes find that ℱ does not depend on the
+weights. The jets pass's long run on the assembled case of (1, D_A) started at 04:41 UTC with R-WP-D's fixed code and
+two workers at the share production had (the author's decision of 2026-12-05): 2,880 level-0 cells in 96 chunks, the
+case bound to the configuration by its parameter digest e725aa99…, and the hand-over script returned the reference to
+two threads from column 19's checkpoint first. By 06:04 UTC 8 of the 96 chunks were written (256 cells at 19.2 CPU-s
+each, none failed; about 14 core-hours, some seven hours on the two workers, still owed at level 0). The runs:
 - The reference rerun s1C_r (layout B, M = 184): 19 of 30 columns done (the nineteenth at 04:36 UTC on 2026-12-12, with
   its checkpoint: 3.5 h on four threads, against 3.7 to 6.5 h per column over the seven before it on two threads, with
   the load). A container restart at about 00:39 UTC on 2026-12-12 stopped it about 3 h into column 19, which was lost;
