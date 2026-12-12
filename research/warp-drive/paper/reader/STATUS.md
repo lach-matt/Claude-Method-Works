@@ -378,28 +378,30 @@ five days or more. WP-CPF2, a builder, is to make the module faster, add the σ-
 levels' m ≥ 1 values are worth their cost; if its module is confirmed before the ℱ pass starts, it replaces the frozen
 one. Left besides: σ = −1 itself, precision on production ĝ, and the store-wide run.
 
-**Running (2026-12-12, 12:23 UTC).** WP-AX, a builder, started at 10:51 UTC: it encloses per cell the last inputs not
+**Running (2026-12-12, 14:13 UTC).** WP-AX, a builder, started at 10:51 UTC: it encloses per cell the last inputs not
 yet built, those of the W computation (ℳ′_m, ℋ′_m, ℱ′_m, 𝒜^Ξ_(ij′)) and of the ℵ1 row (ℳ^ℵ, a_C^ℵ, 𝔯₀), reusing WP-CPF's
 machinery rather than building its own beside it. WP-CPF2, a builder, started at 12:18 UTC: it is to cut the ℱ module's
 cost at m ≤ 3, build the split in σ and t that R-WP-CPF's M1 asks for near v = ½, and settle with numbers whether the
 coarse levels' m ≥ 1 values are used, the frozen module staying the fallback. WP-GF, a diagnostician, started at 12:22
-UTC on the jets pass's 𝒢^Φ failures (below): the cause, a proved fix, and a plan to complete the run with it. The jets
-pass's long run on the assembled case of (1, D_A) started at 04:41 UTC with R-WP-D's fixed code and two workers at the
-share production had (the author's decision of 2026-12-05): 2,880 level-0 cells in 96 chunks, the case bound to the
-configuration by its parameter digest e725aa99…, and the hand-over script returned the reference to two threads from
-column 19's checkpoint first. By 11:58 UTC 34 of the 96 chunks were written (1,040 cells at 24.9 CPU-s each; about 12.7
-core-hours still owed at level 0), and 192 of the 1,040 (18.5 %) are hot under the run's threshold rule; at least one
-cell's level-0 upper end of k₃ is not finite, which the run records as +inf and refines like any hot cell. Four chunks,
-26, 28, 30 and 32 (from 09:40 UTC on), each wrote 8 failed cells of 32, so 32 cells in all: the code gives a failing
-single cell +inf, so it is hot and its children are computed. The four 𝒢^Φ elements at μ = 1 (about 4.2 CPU-h each)
-share the workers: (1, 1) finished at 08:54 UTC with G^ρ ≤ 10.5557 over its 1,296 cells, but (1, 2), (2, 1) and (2, 2)
-failed on their 9th, 63rd and 5th batch of 162 (at 09:11, 11:34 and 12:03 UTC), each five times from its checkpoint with
-the same error, a Taylor-model reciprocal of the chart's R² whose range contains 0 after an overflow in exp, and were
-given up with their claims kept. The coordinator read only the status line's tail and missed the first of these until
-12:19. Since a worker exits only when the letters are done and every 𝒢^Φ element is complete, the run cannot finish, and
-the post-passes cannot start, until the three are completed with fixed code; the letters go on meanwhile. Level 0 needs
-some eleven to twelve hours more on the two workers, and the finer levels follow; the run stops at level 5 and writes
-DONE.json then even if hot cells are left, in which case they need a further pass before K₃ is read.
+UTC on the jets pass's 𝒢^Φ failures and failed cells (below): the cause, a proved fix, and a plan to complete the run
+with it. The jets pass's long run on the assembled case of (1, D_A) started at 04:41 UTC with R-WP-D's fixed code and
+two workers at the share production had (the author's decision of 2026-12-05): 2,880 level-0 cells in 96 chunks, the
+case bound to the configuration by its parameter digest e725aa99…, and the hand-over script returned the reference to
+two threads from column 19's checkpoint first. By 14:05 UTC 42 of the 96 chunks were written (1,272 cells at 31.0 CPU-s
+each; about 13.8 core-hours still owed at level 0), and 288 of the 1,272 (22.6 %) are hot under the run's threshold
+rule; at least one cell's level-0 upper end of k₃ is not finite, which the run records as +inf and refines like any hot
+cell. Eight chunks have failed cells, 88 in all, from 09:40 UTC on: 26, 28, 30, 32, 38 and 40 each lost 8 of 32, chunk
+35 all 8 of its 8, and chunk 34 all 32 of 32 at 178 CPU-s per cell; apart from 35 each is even-numbered. The code gives
+a failing single cell +inf, so it is hot and its children are computed; WP-GF has all eight. The four 𝒢^Φ elements at μ
+= 1 (about 4.2 CPU-h each) share the workers: (1, 1) finished at 08:54 UTC with G^ρ ≤ 10.5557 over its 1,296 cells, but
+(1, 2), (2, 1) and (2, 2) failed on their 9th, 63rd and 5th batch of 162 (at 09:11, 11:34 and 12:03 UTC), each five
+times from its checkpoint with the same error, a Taylor-model reciprocal of the chart's R² whose range contains 0 after
+an overflow in exp, and were given up with their claims kept. The coordinator read only the status line's tail and
+missed the first of these until 12:19. Since a worker exits only when the letters are done and every 𝒢^Φ element is
+complete, the run cannot finish, and the post-passes cannot start, until the three are completed with fixed code; the
+letters go on meanwhile. Level 0 needs some seven hours more on the two workers at the present pace, and the finer
+levels follow; the run stops at level 5 and writes DONE.json then even if hot cells are left, in which case they need a
+further pass before K₃ is read.
 
 The runs:
 - The reference rerun s1C_r (layout B, M = 184): 20 of 30 columns done (the twentieth at 10:18 UTC on 2026-12-12, with
