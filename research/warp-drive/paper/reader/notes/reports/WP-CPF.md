@@ -3,8 +3,12 @@
 Reader's edition of "Five-Dimensional Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes", ch. 87:
 def:tl5-hfxi-terms (87:10052–10072) and lem:tl5-hfxi-couplings (c) (87:10098–10103). This work package delivers the 16
 per-cell upper ends ℱ_(m,ϰ) that WPE reads beside WP-CPL's 27. Written 2026-12-12 by WP-CPF, the second instance. All
-work is in S/wpcpf (S = the scratchpad, path in §10). Nothing was written in the repository or in another agent's
-directory.
+work is in S/wpcpf (S = the scratchpad, path in §10). [R-WP-CPF] The report was also written into notes/reports/WP-CPF.md
+(WP-CPF's NOTES.md, 10:46Z; uncommitted by WP-CPF, against its brief); nothing else was written in the repository or in
+another agent's directory.
+
+[R-WP-CPF] This is R-WP-CPF's fixed copy (review: S/reader/reviews/R-WP-CPF.md). Every change is marked [R-WP-CPF];
+the enclosures, the proofs and the module are unchanged.
 
 Labels:
 - **PROVED**: with the inputs named;
@@ -22,8 +26,9 @@ axis x = ±1 included, with every radius accounted for (§2, P-F1 to P-F8). The 
 - for the operator norm over the cell, the smaller of a Gram bound and a vertex bound. The vertex bound's excess is
   quadratic in the cell width.
 
-WPE should read `F_m_k`. The reduced form of (c) is never smaller, and at the mid-domain point it is up to 11.5 times
-larger (§1).
+WPE should read `F_m_k`. The reduced form of (c) is never smaller ([R-WP-CPF] for the true values, by (c); for the stored
+enclosures an observation, 0.115–0.80 over 864 pairs, so WPE may take the per-cell minimum of the two), and at the
+mid-domain point it is up to 11.5 times larger (§1).
 
 **Validation** (§3). There are three independent constructions:
 - the point route;
@@ -43,16 +48,21 @@ same corners 2^-16 inside are contained.
 What the enclosures need to meet it:
 - **At the four tightest cells**, 2^-6 suffices for every m = 0 enclosure, and 2^-6.4 for ℱ_(0,0) at 1S next to the
   axis.
-- **Near v = ½**, ℱ_(0,0) needs a half-width of 2^-9.4 to 2^-9.5, and the width is driven by σ alone. That is one or two
-  σ-halvings beyond p1A's maxlev 5 (about 2^-8.3 in σ), in the strip v < 0.6 (3.3 % of the σ range), and one halving
-  for v ∈ [0.6, 0.8).
+- **Near v = ½**, ℱ_(0,0) needs a half-width of 2^-9.4 to 2^-9.5 on cubes. [R-WP-CPF] It is not driven by σ alone at the
+  store's leaf shapes: at p1A's maxlev-5 leaf (2^-7.43, 2^-8.27, 2^-9) it needs two σ-halvings (to about 2^-10.3; one
+  leaves 0.315 % at the loosest x measured), and on a leaf coarser than level 5 in t splitting σ alone stalls at about
+  1.3 %, so t must be halved too (FLOAT; R-WP-CPF M1). The strip is v < 0.6 (3.3 % of the σ range), with one σ-halving
+  for v ∈ [0.6, 0.8) on the same condition.
 - **Against the true supremum**, within 0.199 % takes 2^-10.2 for every m = 0 enclosure near v = ½, and 2^-9.2 at the
   tightest cells.
 - **For m ≥ 1**, the enclosures are within 9.5 % of the value at 2^-8, which is well inside WPE's factor 2–3. At the
-  pilots' level 0 (2^-4) they are 26 to 134 times the value, so they must be computed on the leaves, not inherited.
+  pilots' level 0 (2^-4) they are 26 to 134 times the centre value ([R-WP-CPF] 5.3 to 112 times the largest sampled
+  value), so they must be computed on the leaves, not inherited.
 
-The budget **can** be met at an affordable width on the store's own leaves plus a σ refinement of a thin strip. It
-**cannot** be met by any uniform cover, which would cost 18,000 to 344,000 CPU-h (estimated).
+The budget **can** be met at an affordable width on the store's own leaves plus a refinement of a thin strip [R-WP-CPF]
+if the store's leaves in the strip reach level 5 in t (then two σ-halvings suffice); where they do not, the refinement
+must halve t as well. Whether p1A's do is not known. It **cannot** be met by any uniform cover, which would cost 18,000
+to 344,000 CPU-h (estimated).
 
 **Cost** (§6; CPU-s per cell, measured on a machine loaded about 6 on 4 cores):
 
@@ -63,12 +73,17 @@ The budget **can** be met at an affordable width on the store's own leaves plus 
 | ≤ 2 | 12–18 | 23 |
 | ≤ 3 | 164 | 155 |
 
-Memory is at most 1.46 GB (m ≤ 2, batch 8). The sidecars add about 22.5 KB per 32-cell chunk at m ≤ 2: 2.0 MB for p1A's
-level 0. p1A's level 0 at m ≤ 2 in production would take about 19 CPU-h (estimated).
+Memory is at most 1.46 GB (m ≤ 2, batch 8) [R-WP-CPF] on the provisional background and tB2; it was not measured on p1A's
+production background (estimated 1.0–1.3 GB at m ≤ 3, batch 1). The sidecars add about 22.2 KB per 32-cell chunk at
+m ≤ 2: 2.1 MB for p1A's level 0 (96 chunks), about 2.7 MB at m ≤ 3. p1A's level 0 at m ≤ 2 in production would take
+about 19 CPU-h (estimated).
 
-**Modules** (§5, §7). `cpfmod.F` is an addq function for WP-D's store. It refuses before any write, binds every
-parent value it intersects with, and passes `wpd.py verify` and its own checker on the pilots s1, s2, s1x and tB2
-(production), all copies in S/wpcpf. Its selftest passes with every negative control caught (§8).
+**Modules** (§5, §7). `cpfmod.F` is an addq function for WP-D's store. It refuses at import, before any write, everything
+but the run-time checks [R-WP-CPF] (a parent sidecar missing or not bound, the structural checks, memguard's exit 86),
+which come after addq has registered NAME, so that a store so refused does not pass verify until the addq completes. It
+binds every parent value it intersects with, and passes its own checker on the pilots s1, s2, s1x and tB2 (production)
+and `wpd.py verify` on s1, s2, tB2 and tB2b ([R-WP-CPF] s1x's level-1 fixture lacks `nchunk`, so verify cannot read it),
+all copies in S/wpcpf. Its selftest passes with every negative control caught (§8).
 
 **What is left** (§9):
 - m = 3 at scale: proved and built, and run in production on two pilot cells, but validated against the float at
@@ -211,7 +226,10 @@ the symmetric radius of R-WP-CPL M1, summed with the rounding of Σ m m (2(n_K +
 n_K + 6 + 2n). With G = [[a, bᵀ], [b, C]]: λ_max(G) ≤ λ_max [[a, ‖b‖], [‖b‖, λ_max(C)]], ‖b‖ ≤ (Σ_j (|Gm₀ⱼ| + Gr₀ⱼ)²)^½,
 λ_max(C) ≤ max_j (Gm_jj + Gr_jj + Σ_(i≠j)(|Gm_ij| + Gr_ij)) (Gershgorin), top2 rounded up; then
 λ_max(MᵀM) ≤ λ′/(1 − ε), ε ≥ ‖QᵀQ − I‖ (qtq_eps, WP-CPL), and ℱ ≤ upr(√·). Selftest `gram`: a member [[1, 0.5]] of a TMK
-needs the off-diagonal radius (bound 1.25 = the member's λ_max); with it dropped the bound is 1.0 and fails.
+needs the off-diagonal radius (bound 1.25 = the member's λ_max); with it dropped the bound is 1.0 and fails. [R-WP-CPF]
+This control does not kill R-WP-CPL M1's own wrong radius, which gives 1.693 on this member and passes; the fixed
+selftest (R-WP-CPF code_fix/cpfself.py) adds `gram2`, M1's model (true 1.309017), where the old radius gives 1.25 and is
+rejected.
 
 **P-F7b. The vertex bound.** PROVED. Inputs: the TMK statement (tmk.py: M(δ) = p(δ) + e(δ), |e| ≤ rad, every δ in
 [−1, 1]³), tmk.py E1–E2, cpl.sym_top (WP-CPL, PROVED there).
@@ -231,6 +249,8 @@ min(Gram bound of P-F7, vertex bound), both valid at every point. Why both: the 
 when the top two eigenvalues of MᵀM are close (P-F7's 2 × 2 compression), the vertex bound only the second-order hi.
 Selftest `vertex`: a 2 × 2 member with a linear, a quadratic and an off-diagonal term; the bound is above the maximum
 over a 41³ grid (1.0016 times it); with hi dropped, or with the centre in place of the vertices, it falls below.
+[R-WP-CPF] The member has rad = 0, so a bound that left the remainder out would pass; the fixed selftest adds `vertex2`
+(rad 0.05: bound 1.812311 against a sampled 1.809017, 1.762311 without the radius, rejected).
 
 **P-F8. Nesting and the module.** PROVED. Inputs: WPE-K Lemma 3, wpd.py cmd_addq.
 A child lies in its parent (cpfmod.locate checks the boxes), so an upper end valid on the parent is valid on the child,
@@ -334,8 +354,12 @@ the excess over the sampled maximum, with the Gram bound alone in brackets:
 | (10, 10, 12) | F_0_0 0.016, F_0_par 0.096, F_0_p 0.172 | F_0_0 0.004, F_0_p 0.004 |
 | (12, 12, 12) | F_0_0 0.001, F_0_par 0.007, F_0_p 0.010 | F_0_0 0.000, F_0_p 0.000 |
 
-Near v = ½ the σ direction drives the width. Refining σ alone does what refining all three does, and refining t or x
-alone does nothing. At 2S nothing is loose at 2^-10. Each run took about 12 CPU-s of TMK and 20 CPU-s of float.
+Near v = ½ the σ direction drives the width of a 2^-10 cube at this point. Refining σ alone does what refining all
+three does, and refining t or x alone does nothing. [R-WP-CPF] This is one x, and a mild one. At the store's leaf shapes
+and the loosest x measured, (0.7442, −0.984375, −0.047), t matters: with t at 2^-7 refining σ stops at 0.25 % for F_0_0;
+at the maxlev-5 shape (2^-7.43, ·, 2^-9) σ at 2^-9.27 gives 0.315 % and 2^-10.27 gives 0.127 %; at the level-4 shape
+(2^-6.43, ·, 2^-8) σ at 2^-10.27 and 2^-12 gives 1.29 % and 1.30 % (R-WP-CPF M1). At 2S nothing is loose at 2^-10. Each
+run took about 12 CPU-s of TMK and 20 CPU-s of float.
 
 **Lemma (c) never binds.** The ratio of each side of (c) to its bound, ℱ_(m,±)/(2^(−1/2)ℱ^D_m) and ℱ_(m,∥)/ℱ^D_m,
 at the mid-domain point (FLOAT, `f3.log`):
@@ -503,7 +527,8 @@ Measured against the true supremum near v = ½, where the function moves fastest
   - 2^-7.3 where it allows 5.4 %.
 
   These widths are measured at v = 0.523, where the function moves fastest. At larger v they overstate the need.
-- **in σ only**: near v = ½ the width is driven by σ. A box of (2^-10, 2^-12, 2^-10) gives F_0_0 0.003 % against 0.022 %
+- **in σ only**: near v = ½ the width of a 2^-10 cube at x = −0.5 is driven by σ ([R-WP-CPF] not at the store's leaf
+  shapes at every x: see the refinement rule below). A box of (2^-10, 2^-12, 2^-10) gives F_0_0 0.003 % against 0.022 %
   for the 2^-10 cube, and refining t or x alone does nothing (`aniso2`).
 - **at the tightest cells**: every m = 0 enclosure meets its own stub-relative budget at 2^-6, except F_0_0 at 1S next
   to the axis, which needs 2^-6.4. Within 0.199 % of the true supremum, they need 2^-8.6 (F_0_m) to 2^-9.2 (F_0_0) at
@@ -513,10 +538,11 @@ Measured against the true supremum near v = ½, where the function moves fastest
 
 **Refinement beyond the store's own rule.** The p1A store's level-0 cells have half-widths of about (0.18, 0.1, 0.0625)
 in (t, σ, x), and maxlev 5 gives at most (2^-7.5, 2^-8.3, 2^-9). A maxlev-5 leaf near v = ½ is about a 2^-8.3 cell in σ.
-There F_0_0 carries about 1 % (interpolated, computed), against the 0.2–0.23 % the budget allows. The rule of thumb
-(estimated):
-- in the strip v < 0.6 (σ < −0.933, 3.3 % of the σ range), ℱ_(0,0) needs about 2^-9.5 in σ: one more σ halving below
-  maxlev 5, or two to be safe, wherever the store's rule has not already gone there;
+There F_0_0 carries about 1 % (interpolated, computed; [R-WP-CPF] 1.025 % measured at x = −0.047), against the 0.2–0.23 %
+the budget allows. The rule of thumb (estimated):
+- in the strip v < 0.6 (σ < −0.933, 3.3 % of the σ range), ℱ_(0,0) needs [R-WP-CPF] two σ-halvings below a maxlev-5 leaf
+  (2^-10.3: 0.127 % at the loosest x measured; one halving leaves 0.315 %), and on a leaf coarser than level 5 in t it
+  needs t halved to about 2^-7.4 as well, since splitting σ alone stalls at 1.3 % there (FLOAT);
 - in v ∈ [0.6, 0.8) it needs 2^-8.8: one σ halving;
 - in v ∈ [0.8, 1.2) and at v > 3.0 (ε_req 1.1–1.3 %), the measurement at v = 0.523 gives 2^-8.2. That overstates the
   need there, so maxlev 5 (2^-8.3 in σ) suffices if the store reaches it. v > 3.0 was not measured;
@@ -526,8 +552,9 @@ There F_0_0 carries about 1 % (interpolated, computed), against the 0.2–0.23 %
   centre value; at 2^-6 next to the axis at 1S it is up to a factor of 54 (§4.2).
 
 Whether p1A's own rule reaches level 5 near v = ½ is not known to me: only its level 0 exists. The refinement can be done
-inside the module without touching the store's tree (§9): split a leaf in σ into 2^j sub-boxes and take the largest
-sub-box upper end. That is valid because the leaf is their union.
+inside the module without touching the store's tree (§9): split a leaf in σ into 2^j sub-boxes ([R-WP-CPF] and in t
+where the leaf's t is coarser than about 2^-7.4) and take the largest sub-box upper end. That is valid because the leaf
+is their union.
 
 ## 5. The module and its tests on the pilot stores
 
@@ -619,15 +646,16 @@ batch 8. I left the docstring as it is so as not to change the md5 to which the 
 - m ≤ 2: 32.5 CPU-s, 249 MB;
 - m ≤ 3: 208 CPU-s, 412 MB.
 
-**Sidecars.** A `cpf` sidecar (m ≤ 2, 43 arrays) takes about 11.7 KB plus 336 B per cell: 12,812 B for 4 cells, 14,156
-for 8, 16,844 for 16 and 12,268 for 2 (measured). A 32-cell chunk is therefore about 22.5 KB, and p1A's level 0 (90
-chunks) about 2.0 MB (estimated from that rule). A `cpf0` sidecar (m ≤ 1, 31 arrays) is 9,480 B for 4 cells. At m ≤ 3 the
-sidecar has 55 arrays: 15,416 B for 2 cells (measured, tB2b). At m = 0 alone it has 19 arrays: 5,988 B for 2 cells. The
-sidecars are negligible beside the store.
+**Sidecars.** A `cpf` sidecar (m ≤ 2, 43 arrays) takes about 11.5 KB plus 336 B per cell ([R-WP-CPF] least-squares fit
+11,468 B + 336 B per cell): 12,812 B for 4 cells, 14,156 for 8, 16,844 for 16 and 12,268 for 2 (measured). A 32-cell
+chunk is therefore about 22.2 KB, and p1A's level 0 (96 chunks) about 2.1 MB (estimated from that rule). A `cpf0`
+sidecar (m ≤ 1, 31 arrays) is 9,480 B for 4 cells. At m ≤ 3 the sidecar has 55 arrays: 15,416 B for 2 cells (measured,
+tB2b). At m = 0 alone it has 19 arrays: 5,988 B for 2 cells. The sidecars are negligible beside the store.
 
 **The full covers** (estimated; cover counts computed by WP-CPL, x-cells per sub-box not measured):
 - WP-CPL counts 146,713 cover cells, and 374,478, 1,066,604 and 3,578,975 (t, σ) sub-boxes at half-widths 2^-8, 2^-9
-  and 2^-10. At its basis of 100 x-cells per sub-box, the uniform covers are 3.7 × 10^7, 1.1 × 10^8 and 3.6 × 10^8 cells.
+  and 2^-10. At its basis of 100 x-cells per sub-box, the uniform covers are 3.7 × 10^7, 1.1 × 10^8 and 3.6 × 10^8 cells
+  ([R-WP-CPF] an isotropic cover has 256 x-cells at 2^-8 and 1,024 at 2^-10, so these are lower bounds).
 - At m = 0 alone and 1.73 CPU-s per cell (provisional), they cost 6.5 × 10^7, 1.8 × 10^8 and 6.2 × 10^8 CPU-s, that is
   18,000, 51,000 and 172,000 CPU-h.
 - In production, at 3.46 CPU-s per cell for m = 0, it is twice that: 36,000, 103,000 and 344,000 CPU-h. m ≤ 2 at every
@@ -637,9 +665,12 @@ sidecars are negligible beside the store.
 **What is affordable** (estimated):
 - **On the store's own leaves.** p1A's level 0 has 2,880 cells. At m ≤ 2 in production (23.3 CPU-s), that is
   67,000 CPU-s ≈ 19 CPU-h. Each further level multiplies the cell count by up to 8 where the store refines. At the
-  maxlev-5 leaves of p1A (about 2^-8), m ≤ 2 is what is needed, at 23 CPU-s per leaf in production.
+  maxlev-5 leaves of p1A (about 2^-8), m ≤ 2 is what is needed, at 23 CPU-s per leaf in production. [R-WP-CPF] WPE §6
+  needs m = 0..3, so a store WPE will read needs m ≤ 3: 155.4 CPU-s per cell, level 0 alone 2,880 × 155.4 ≈ 124 CPU-h,
+  and every cell of every level is computed, interior cells included.
 - **In the strip near v = ½.** The strip v < 0.6 is 3.3 % of the σ range, and v < 0.8 is 10 %. Two σ-halvings inside the
-  module (4 sub-boxes per leaf, m = 0) cost 4 × 1.73 ≈ 7 CPU-s provisional per leaf there.
+  module (4 sub-boxes per leaf, m = 0) cost 4 × 1.73 ≈ 7 CPU-s provisional per leaf there [R-WP-CPF] on maxlev-5 leaves;
+  on leaves coarser in t, t must be split too (more sub-boxes).
 - **At the tightest cells.** 123 (t, σ) sub-boxes at 2^-10 (WP-CPL's count) × 100 x-cells × 1.73 CPU-s is about
   21,000 CPU-s ≈ 6 CPU-h at m = 0. §4.3 says 2^-8 suffices there, which is about 16 times fewer cells.
 
@@ -665,25 +696,33 @@ Each sidecar also carries `cpf_cpu`, `cpf_mmax`, `cpf_fine`, `cpf_mhere`, `cpf_l
 intersected value WPE reads (min of the cell's own enclosure and the parent's); `F_m_k_raw` is the cell's own. Check a
 store with `python3 S/wpcpf/code/cpfcheck.py <store> cpf 58dc59e4080d7b688c0b69b41508a13d <MMAX> <FINE>`.
 
-**Which setting.** Keep FINE = MMAX (the default). The module's docstring suggests FINE = 0, because WPE's rates do
-not feel m ≥ 1. §4.2 overrules that: at a 2^-4 cell the m ≥ 1 enclosures are 26 to 134 times the value, far beyond the
-factor 2–3 that would move WPE's test. With FINE = 0 a child inherits them. FINE = 0 is right only on a store whose
-level 0 is already about 2^-8 (§4.2: at 2^-6 next to the axis, F_1_0 is 54 times the value). For the strip near v = ½, a
-second store name with `WPCPF_MMAX=0` costs 1.7 CPU-s per cell provisional (3.5 in production) and can be run on the
-finest leaves only.
+**Which setting.** [R-WP-CPF] For a store WPE will read: `WPCPF_MMAX=3 WPCPF_FINE=3 WPCPF_BATCH=1`. WPE §6 needs `F_m_k`
+for m = 0..3, and adding m = 3 later needs a second NAME and a second full pass (the module refuses a resume under other
+settings). Keep FINE = MMAX. The module's docstring suggests FINE = 0, because WPE's rates do not feel m ≥ 1. §4.2
+overrules that: at a 2^-4 cell the m ≥ 1 enclosures are 26 to 134 times the centre value ([R-WP-CPF] 5.3 to 112 times
+the largest sampled value), far beyond the factor 2–3 that would move WPE's test. With FINE = 0 a child inherits them.
+FINE = 0 is right only on a store whose level 0 is already about 2^-8 (§4.2: at 2^-6 next to the axis, F_1_0 is 54 times
+the value). For the strip near v = ½, a second store name with `WPCPF_MMAX=0` costs 1.7 CPU-s per cell provisional (3.5
+in production) and can be run on the finest leaves only.
 
 **When it is safe on a live store:**
 - addq handles complete chunks only and writes each sidecar atomically with its sha256. A process that is killed
   (memguard exit 86, timeout, signal) leaves no partial sidecar, and running it again resumes where it stopped.
-- addq rewrites config.json once, at the start, to register NAME. wpd.py's `init` and `retol` also rewrite it, so do
-  not run addq while either may run. The jets pass (`work`) does not write config.json.
+  [R-WP-CPF] A chunk killed part-way keeps nothing: at MMAX = 3 a 32-cell chunk is about 4,970 CPU-s, 1.4 h of wall time
+  on an idle core and up to 9 h at nice 19 under load, so each pass needs a timeout longer than that or it never makes
+  progress.
+- addq rewrites config.json once, at the start, to register NAME. [R-WP-CPF] From then on verify reports every chunk
+  without the NAME's sidecar, and `wpd_run.sh finish` refuses to pack until the addq has covered every chunk. wpd.py's
+  `init` and `retol` also rewrite it, so do not run addq while either may run. The jets pass (`work`) does not write
+  config.json.
 - Levels are walked in order, so a child's parent sidecar exists when the child is processed, provided the parent
   chunk was complete when addq passed it. Chunks completed after an addq pass have no sidecar, and `verify` reports
   them. Run addq again after each level completes, or once at the end.
 - Keep NAME, WPCPF_MMAX and WPCPF_FINE fixed for a store. The module refuses a resume under other settings, and refuses
   a parent sidecar that is not bound to this module, this NAME, the run's background and the parent chunk's current
   bytes.
-- Run one addq at a time per store. Memory: 1.46 GB at m ≤ 2 (batch 8), under 1 GB at m = 3 (batch 1).
+- Run one addq at a time per store. Memory: 1.46 GB at m ≤ 2 (batch 8), under 1 GB at m = 3 (batch 1) ([R-WP-CPF]
+  provisional and tB2; not measured on p1A's background).
 - Never on S/wpdp/runs/p1A while the jets pass runs (by the brief). Run it on a copy, or after the pass ends.
 
 **The tests can be repeated** with `S/wpcpf/addqA.sh` (refusals, s1x, isotony control, settings mismatch, resume) and
@@ -704,8 +743,8 @@ the selftest exits 1 otherwise. `cpfself.py` itself is not in the PIN, because i
 | test | claim | result | negative control | control result |
 |---|---|---|---|---|
 | weights | the entrywise relative error of every weight table (Wk, WG, WB, WR) is below cpf.WTHETA, proved in exact rationals (P-F5) | θ/U = 2.0 for all four | one Wk entry moved by 10U | θ/U = 10.0, rejected |
-| gram | the Gram bound on λ_max(MᵀM) covers every member of M = [[1, 0 ± 0.5]], whose largest λ_max (1.25) comes from the radius alone (P-F7) | bound 1.250000 ≥ 1.25 | drop the off-diagonal radius | 1.000000 < 1.25, rejected |
-| vertex | the vertex bound is at least the maximum of ‖M(δ)‖ over a 41³ grid of the cell (a lower bound of the supremum) for a 2 × 2 member with linear, quadratic and off-diagonal terms, and at most 1.01 times it (P-F7b) | 1.762311 against 1.759439 | drop the degree ≥ 2 part; use the centre for the vertices | 1.512311 and 1.250000, both below the maximum, rejected |
+| gram | the Gram bound on λ_max(MᵀM) covers every member of M = [[1, 0 ± 0.5]], whose largest λ_max (1.25) comes from the radius alone (P-F7) | bound 1.250000 ≥ 1.25 | drop the off-diagonal radius | 1.000000 < 1.25, rejected ([R-WP-CPF] M1's diagonal-only radius gives 1.693 and passes; `gram2` added) |
+| vertex | the vertex bound is at least the maximum of ‖M(δ)‖ over a 41³ grid of the cell (a lower bound of the supremum) for a 2 × 2 member with linear, quadratic and off-diagonal terms, and at most 1.01 times it (P-F7b) | 1.762311 against 1.759439 | drop the degree ≥ 2 part; use the centre for the vertices | 1.512311 and 1.250000, both below the maximum, rejected ([R-WP-CPF] rad = 0 in the member; `vertex2` added) |
 | meet | Q = min(raw, parent) ≤ the parent, ≤ raw when raw is finite, = parent when raw is +∞ or NaN (P-F8, isotony) | 2000 random pairs | max(raw, parent) in place of min | exceeds the parent, rejected |
 | pin | all 23 pinned files match | 23 files | one pinned md5 replaced | refused (SystemExit) |
 | refuse | the module refuses at import without the env, on a NAME or RUN mismatch, for a function other than F, on an engine md5 mismatch and on MMAX out of range | rc 1 in all six | a consistent call | rc 0, LOADED |
@@ -732,7 +771,8 @@ invisible to the norms (P-F1). It was replaced by `reality`, which bites.
    and `wpd.py verify`. Not done:
    - containment and precision at the tightest cells or near v = ½;
    - any store-wide run. At 155 CPU-s, p1A's level 0 alone is 2,880 × 155 ≈ 446,000 CPU-s ≈ 124 CPU-h in production
-     (estimated). WPE §5.3 makes m = 3 the least needed of the four.
+     (estimated). WPE §5.3 makes m = 3 the least needed of the four ([R-WP-CPF] but WPE §6 needs an upper end for it:
+     MMAX = 3 on a store WPE will read).
 2. **σ = −1 itself** (v = ½, the domain edge, where ε_req → 0.200 %) was not measured. The nearest cells are centred at
    σ = −0.984375 (v = 0.523).
 3. **Between nodes.** ε_req is measured at WPE's dump nodes only (§4.1). The strip v < 0.8, and the band v > 3.0 at case
@@ -743,12 +783,14 @@ invisible to the norms (P-F1). It was replaced by `reality`, which bites.
    (ℱ_(1,ϰ) against the stub's m = 1 inputs) was not done; WPE §5.3 makes it matter less.
 5. **Precision on production ĝ** was not measured. The module runs on production (tB2, 0 problems), but every precision
    figure is on the provisional background (seeds 1 and 2 of g0).
-6. **The store-wide run** has not been made. p1A has only its level 0, with 10 of 90 chunks of jets done, and it must not
-   be touched while the jets pass runs.
+6. **The store-wide run** has not been made. p1A has only its level 0, with 10 of 96 chunks of jets done ([R-WP-CPF] 96,
+   not 90; 31 at 11:10 UTC), and it must not be touched while the jets pass runs.
 7. **Refinement inside the module.** A leaf can be split in σ into 2^j sub-boxes, with the largest sub-box upper end
    taken as the leaf's. That is valid because the leaf is their union, and it gives the strip near v = ½ its 2^-9.5
-   without growing the store. It is not written. It needs one more environment setting and the same selftest controls
-   (containment over sub-boxes, isotony with the parent).
+   without growing the store. It is not written. [R-WP-CPF] It must split t as well where the leaf's t is coarser than
+   about 2^-7.4 (R-WP-CPF M1), round the sub-box endpoints outward so that they cover the leaf, carry its setting in the
+   sidecars and refuse a resume under another, and as a new module md5 it needs a new NAME. It needs one more
+   environment setting and the same selftest controls (containment over sub-boxes, isotony with the parent).
 8. **WPE should read `F_m_k`, not `FD_m`/`FY_m`** (§1). The module writes both; WPE's input list decides.
 9. **The module docstring** says to use FINE = 0, and gives 1.3/1.6 GB for the batch caps. §7 and §6 supersede both.
    Changing the docstring would change the module md5 that the test sidecars are bound to, so it was left as it is.
@@ -756,8 +798,9 @@ invisible to the norms (P-F1). It was replaced by `reality`, which bites.
 ## 10. Files
 
 Every file below is in S/wpcpf, where S =
-/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad. Nothing was written in the
-repository or in another agent's directory.
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad. [R-WP-CPF] The report was
+also written into notes/reports/WP-CPF.md (see the header); nothing else was written in the repository or in another
+agent's directory.
 
 **Code written for WP-CPF (S/wpcpf/code).** The computation reads the files in cpfmod.PIN (§7); the others are
 validation and tooling.
