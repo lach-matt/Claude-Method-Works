@@ -8,6 +8,16 @@ Files and md5s are in Appendix A.
 Labels. **PROVED** (with what it is proved about), **computed** (a run of the code, on the inputs named), **FLOAT**
 (double-precision sampling, no rounding control), **estimated**.
 
+> **Fixed copy by R-WP-GF** (review S/reader/reviews/R-WP-GF.md). The report as committed (457a8929) with these changes
+> only: §0 and §6 the cost of superseding the 8 further residue-bearing chunks (m4); §1.4 the sign of R² rests on the
+> enclosures, not on FLOAT (m5); §4.3 which frozen modules accept the patched wpd.py (m1); §4.4 the move's crash window
+> (m2) and the cold residue cells that stand (m4); §5 the count of negative controls (n2); §6 the cost comparison and
+> b54's agreement (n3, n4); §7 the plan: a new step 0, the processes checked in step 1 (M1, n1), an atomic install (M1),
+> step 4 with R-WP-GF's revised supersede.py, a backup and a rollback (m2, m3, m4), the failure path (n5), the order
+after > DONE.json with the modules p1A now runs (m1) and a K₃ note (m4); §8 updated. Code: R-WP-GF's
+code_fix/gf/supersede.py > (fea0d29d: `--all-residue`, and a move that copies, checks and records each chunk before it
+removes it) and > code_fix/rollback.sh (51d0a502), in S/rwpgf/code_fix/.
+
 ## 0. Summary
 
 **Cause (one defect, both failures).** Every failure, in the three 𝒢^Φ elements and in all 96 failed letter cells, is
@@ -56,14 +66,16 @@ levels.
 **Cost (estimated).** Completing the three elements under the fix: about 52,500–65,700 CPU-s if the finished original
 batches are kept and only the junk batch of each is redone (policy A, recommended), or 60,000–74,000 if only the
 residue-free batches are kept (policy B). The L00 chunks still to write (52 pending, plus the 12 superseded): about
-44,000 CPU-s. Refinement is not estimated.
+44,000 CPU-s, and about 5,700 more for the 8 further residue-bearing chunks that §7 step 4 supersedes too (R-WP-GF).
+Refinement is not estimated.
 
 **Plan.** After a reader has confirmed this report, and before any resume: install the fix (a patched `wpd.py` and a
 `gf/` directory beside it; `code/` is untouched) while no worker runs, which is now. Move the 12 written chunks whose
-residue cells failed or came out hot to RUN/superseded_gf/. Seed each element's fixed checkpoint from its original one,
-keeping every finished batch but the junk one (policy A). Then `wpd_run.sh resume`: it releases the three kept claims,
-and the patched workers complete the elements themselves through `cmd_gphi`, while w1 rewrites and continues L00. After
-DONE.json, WP-L4's order with two substitutions (§7).
+residue cells failed or came out hot to RUN/superseded_gf/, and with them the 8 whose residue cells came out cold
+(§4.4). Seed each element's fixed checkpoint from its original one, keeping every finished batch but the junk one
+(policy A). Then `wpd_run.sh resume`: it releases the three kept claims, and the patched workers complete the elements
+themselves through `cmd_gphi`, while w1 rewrites and continues L00. After DONE.json, WP-L4's order with two
+substitutions (§7).
 
 ## 1. The cause
 
@@ -118,9 +130,11 @@ exactly 0 in floats):
 | (2,2) 64 | [25.45, 30.50] | [47.5, 60.3] |
 
 PROVED, on the 24 cells of the three failing batches (128–135, 992–999, 64–71): R² ≠ 0 and R²(1−x)e^{2Q} > 0 at every
-point. The fixed engine computes outward-rounded enclosures of both on every one of these cells. `tmk.recip` asserts that
-the enclosure excludes 0, and it did not refuse. The functions are continuous on a connected box, so they keep one sign,
-and the FLOAT samples show it is positive.
+point. The fixed engine computes outward-rounded enclosures of both on every one of these cells, and they enclose the
+true values (§4.1). `tmk.recip` asserts that its operand's enclosure excludes 0, and TMK's square root asserts that its
+operand's enclosure is positive; neither refused. The sign therefore comes from the enclosures themselves, not from the
+samples: R² ⊂ [110.1, 137.6] on cell 128 of (1,2) and [25.2, 30.5] on cell 64 of (2,2) (R-WP-GF, computed), and
+R²(1−x)e^{2Q} > 0 wherever the square root ran. The FLOAT samples above agree.
 
 ## 2. The three 𝒢^Φ elements
 
@@ -339,16 +353,36 @@ never written.
 `patch/wpd_l4_gf.py` (042da6c7) is WP-L4's fixed `wpd.py` (c0bb1c5a) with the same hooks plus `cmd_l4` (install, record)
 and `cmd_cf` (install, `Robust` around whichever `phic` the job took, record). Both files were made by
 `fix/gf/make_patch.py`, which asserts each anchor occurs exactly once. Nothing in `code/` changes, so `work`'s engine
-check, cplmod's and cpfmod's `_engine_check` and the ℱ module's PIN are unaffected. Both diffs are in `patch/`.
+check, cplmod's and cpfmod 58dc59e4's `_engine_check` and PIN are unaffected. Two frozen modules do look at more:
+WP-CPF2's cpfmod2 fb70b41c accepts only wpd.py 1477e3e6 and c0bb1c5a and refuses both patched files at import (before
+config.json is written), and WP-AX's axmod 995444fe accepts only cpfmod 58dc59e4's sidecars. R-WP-CPF2's fixed cpfmod2
+c097ac5a (frozen as S/cpfmod2gf_p1A, NAME cpf2) accepts all four wpd.py, and R-WP-AX's addendum axmod f99b6236 (frozen as
+S/axmod_p1A) accepts c097ac5a's sidecars; those are the two p1A runs (§7). Both diffs are in `patch/`.
 
 ### 4.4 `supersede.py`
 
 `supersede.py` lists the written chunks of a level that are not fixed records (no `gf_md5`) and have a residue cell that
 failed or came out hot. With `--move` it moves each `.sha256` and then its `.npz` to RUN/superseded_gf/Lnn/, appending a
 ledger row (chunk, cells, failed, hot, sha256, time) to RUN/superseded_gf/superseded.tsv. It refuses while any worker of
-the run is alive or any `wpd.py work RUN` process exists, and it refuses a claimed chunk. A moved chunk is pending again,
-so `cmd_next` hands it out and the patched `work` rewrites it. Now it lists 12 chunks, 360 cells, whose original CPU was
-21,745 s: 25, 26, 28, 30, 32, 33, 34, 35, 37, 38, 40, 42 (computed).
+the run is alive or any `wpd.py work RUN` process exists, and it refuses a claimed chunk. The move is not atomic: if the
+process dies between a chunk's two renames, the store holds a .npz without its .sha256, which is pending, and the next
+worker overwrites it, losing the original record (only loose values, but the record of them). §7 step 4 therefore copies
+the chunks aside first, checks the counts after the move, and uses R-WP-GF's revised move (below). A moved chunk is
+pending again, so `cmd_next` hands it out and the patched `work` rewrites it. Now it lists 12 chunks, 360 cells, whose
+original CPU was 21,745 s: 25, 26, 28, 30, 32, 33, 34, 35, 37, 38, 40, 42 (computed).
+
+The residue cells that came out cold stand under this rule: 240 cells in chunks 24, 27, 29, 31, 36, 39, 41 and 43. They
+are valid enclosures but not uniformly tight. Rewritten under the fix (R-WP-GF, computed), c00039's cells 1200–1207 fall
+from k3 3,184.63 to 1,264.59 (ratios down to 0.397) and their ψν from 65.15 to 29.30, while c00036's 24 residue cells
+move by at most 2.2·10⁻¹² relative. None of them can set K₃ (RIG-LIE2: K₃ ≥ L = 3,791.25 for this case, above 3,184.63),
+and on the written chunks none exceeds the cold non-residue cells in k3^ψ(μ) (4.271 against 4.375). In k3^ψ(ν) four do:
+c00039's 1200, 1201 and 1207 and c00027's 847 (65.15, 52.12, 50.93, 52.68) against 49.17 for the largest cold
+non-residue cell written so far, so the sup that `verify` prints may be up to 1.325× loose unless a cell still to come
+exceeds them. R-WP-GF's code_fix/gf/supersede.py (fea0d29d) adds `--all-residue`, under which every written chunk with a
+residue cell and no `gf_md5` qualifies: 20 chunks, 616 cells, original CPU 27,493 s (computed). It also replaces the two
+renames by a copy of both files, a check of the copy's sha256 against the store's record, the ledger row (flushed and
+synced), and only then the removal from the store, checksum first: a crash leaves each original whole in superseded_gf/
+or in the store (tested with a forced crash after the first removal). §7 step 4 uses it.
 
 The alternative, keeping them, is sound by §1.3 but dearer. Their 160 hot residue cells would each be split into 8
 children at the next level (about 160 × 8 × 23 ≈ 29,000 CPU-s, estimated) against about 8,300 to recompute the 360
@@ -361,7 +395,7 @@ All in G, never against RUN except by reading it. Jobs run under `run.sh` (the b
 
 | test | result | cost | label |
 |---|---|---|---|
-| `selftest_gf.py RUN` (39 checks, 13 negative controls): source identity with prodbg (neg: mutation); `phi_const` against `phi_jet` (neg: a hull straddling 1 by 10⁻¹²); `chi_zero` (neg: nan ≠ nan); the split covers the cell, one-ulp cells too (neg: a one-ulp gap); max over sub-cells (neg: min is below a sub-cell); NaN → +∞; identity where nothing fails; split once and bounded; refused at every depth → `Refused` (neg); depth 0 refuses (neg); incomplete element refused (neg: 5 of 162); missing batch refused (neg); non-finite element refused (neg); seed residue-free and keep (neg: a residue batch is never seeded); lock (neg: a second writer); real engine bit for bit on (1,1) b0, (1,1) b80, (1,2) b0 v-strip; residue cell centres bit for bit, radii ≤ (neg: radii differ) | 39 of 39 | 43.5 CPU-s | computed |
+| `selftest_gf.py RUN` (39 checks, 14 negative controls; the list below omits "F NaN bound"): source identity with prodbg (neg: mutation); `phi_const` against `phi_jet` (neg: a hull straddling 1 by 10⁻¹²); `chi_zero` (neg: nan ≠ nan); the split covers the cell, one-ulp cells too (neg: a one-ulp gap); max over sub-cells (neg: min is below a sub-cell); NaN → +∞; identity where nothing fails; split once and bounded; refused at every depth → `Refused` (neg); depth 0 refuses (neg); incomplete element refused (neg: 5 of 162); missing batch refused (neg); non-finite element refused (neg); seed residue-free and keep (neg: a residue batch is never seeded); lock (neg: a second writer); real engine bit for bit on (1,1) b0, (1,1) b80, (1,2) b0 v-strip; residue cell centres bit for bit, radii ≤ (neg: radii differ) | 39 of 39 | 43.5 CPU-s | computed |
 | failing batches under the fix (jobA) | §2 table | 106–147 CPU-s per batch | computed |
 | (1,1) batch 0 under the fix against the stored checkpoint | 436 of 436 floats bit for bit | 105.1 CPU-s (stored run 84.0) | computed |
 | (1,2) batch 7 under the fix | every float ≤ stored; Gmax 674.33 → 0.230332, Gw₃ 1678.69 → 1.19636 | 112.7 CPU-s | computed |
@@ -385,7 +419,9 @@ All in G, never against RUN except by reading it. Jobs run under `run.sh` (the b
 
 Per batch under the fix (computed): 105–113 CPU-s on (1,1) and (1,2), 145–147 on (2,1) and (2,2). Original per-batch
 means from the checkpoints: (1,1) 92.6, (1,2) 118.9, (2,1) 129.0, (2,2) 203.2. Dropping a residue neighbour removes work,
-so the fix is no dearer per batch.
+so the fix is no dearer per batch. The figures do not show that by themselves: they come from runs under different loads
+(on the identical code path, (1,1) b0 took 105.1 CPU-s here against 84.0 in the run, and R-WP-GF's (1,1) b111 109
+against 79.7).
 
 | element | policy B (residue-free seed; batches to compute) | CPU-s, estimated | policy A (keep; batches to compute) | CPU-s, estimated |
 |---|---|---|---|---|
@@ -397,12 +433,16 @@ so the fix is no dearer per batch.
 **Policy A is recommended.** It completes each element from its checkpoint, redoing only the junk batch: (1,2) b7,
 (2,1) b53, (2,2) b3. Every kept batch is a valid bound (§1.3), and the evidence is that the kept batches are as tight as
 the fix makes them. In (1,2) and (2,2) the largest kept batch is the residue-free b0 (0.3458 and 5.9853). In (2,1), b54
-recomputed under the fix agrees to the last bit (§2). The other kept batches of (2,1) follow the smooth trends of the
+recomputed under the fix gives the same Gmax to the last bit (10 of its 436 floats are lower by ≤ 3·10⁻¹⁶ relative, §5).
+Since the fix is never looser than the original (nested enclosures), A and B give exactly the same G^ρ, and G^ρ is the
+only element value read downstream. The other kept batches of (2,1) follow the smooth trends of the
 residue-free row (the ratio of the s0 column to the s8 row is 1.9, 1.98 and 2.0 at t0, t4 and t6). A costs about 7,500
 CPU-s less. Policy B bounds every residue cell with the fixed engine and needs no seeding step; it is the default if step
 5 is skipped. The record names the policy, the seeded batches and which of them carry residue.
 
-L00 (estimated): 1,544 cells pending plus 360 superseded, at about 23 CPU-s per cell, is 44,000 CPU-s. A worker gets
+L00 (estimated): 1,544 cells pending plus 360 superseded, at about 23 CPU-s per cell, is 44,000 CPU-s. With §7 step 4's
+`--all-residue` the 256 cells of the 8 further chunks add about 5,700 CPU-s (their original 5,748; R-WP-GF's reruns of
+c00036 and c00039 took 687 and 677 CPU-s). A worker gets
 about one CPU, and two workers run. The elements are one worker's jobs in sequence (w0 tries 𝒢^ρ first), about 15–20 h of
 its wall time, while w1 writes letters. Refinement levels are not estimated: under the fix the residue cells should
 mostly be cold, but the 152 blend-strip hot cells remain.
@@ -423,10 +463,19 @@ S=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038
 P=$S/wpdp; RUN=$P/runs/p1A; G=$S/wpgf
 ```
 
+**Step 0. Tell the agents who use $P/wpd.py.** `$P/wpd.py` is shared: R-WP-CPF2's rcpf2/scripts/latelevel.sh and
+gftest.sh, rwpcpf2/scripts/modtest.sh and WP-CPF2's wpcpf2/scripts/followup.sh and pilot.sh run `$S/wpdp/wpd.py` on their
+own stores. From step 3 on that file is 15288c29 (and 042da6c7 after DONE.json): it installs gffix in their addq
+processes, and cpfmod2 fb70b41c refuses it. Tell them, and the coupling, ℱ and ax readers, before step 3; anyone who
+needs v1 runs a copy of it.
+
 **Step 1. Check that nothing runs and the state is as described.**
 ```
 bash $P/run/wpd_run.sh status $RUN | head -4          # w0: not running, w1: not running; L00: 44 of 96 chunks written
-pgrep -af "worker.sh $RUN |wpd.py (work|gphi|addq) $RUN" ; test $? -eq 1 || exit 1    # no process of the run
+pgrep -af "[w]orker\.sh $RUN |[w]pd\.py (work|gphi|addq) $RUN" ; test $? -eq 1 || exit 1    # no process of the run
+pgrep -af "[w]pd\.py|[w]orker\.sh|[g]phi_gf\.py|[s]upersede\.py" ; test $? -eq 1 || exit 1  # nothing anywhere: no
+#   process may be running $P/wpd.py or $P/run/worker.sh during the install (other agents' copies elsewhere are harmless,
+#   but the simple rule is an empty list; the bracket form keeps pgrep from matching its own shell)
 ls $RUN/claims/L00 | wc -l                            # 0
 ls $RUN/claims/gphi                                   # el_1_2  el_2_1  el_2_2
 md5sum $P/wpd.py                                      # 1477e3e6...  (v1)
@@ -440,31 +489,55 @@ md5sum $G/patch/wpd_v1_gf.py $G/patch/wpd_l4_gf.py $G/fix/gf/gffix.py $G/fix/gf/
 #   f8d9d1b1f73b39639048a750c8b3df4a  7498f6b1dbb4f2c4744eeb9106ee56ec
 diff <(cd $G/fix/code && find . -type f -name '*.py' | sort | xargs md5sum) \
      <(cd $P/code && find . -type f -name '*.py' | sort | xargs md5sum) && echo "code copy identical"
+C=$S/rwpgf/code_fix; md5sum $C/gf/supersede.py $C/rollback.sh $C/wpd.py $C/gf/gffix.py
+#   fea0d29d65e5bb970b79904e50f96fa5  51d0a50287373e23e0178f76e6b4b660  1477e3e67e2d9cec31da0fd2adf4995b
+#   1e5294a6cd539fb42718318bf71e1f88  (R-WP-GF's revised supersede.py runs in this tree: v1 wpd.py, code/ as P/code)
+diff <(cd $C/code && find . -type f -name '*.py' | sort | xargs md5sum) \
+     <(cd $P/code && find . -type f -name '*.py' | sort | xargs md5sum) && echo "code_fix copy identical"
 free -m | awk '/^Mem:/ {exit !($7 > 4000)}' || exit 1
-timeout 1800 nice -n 19 python3 $G/fix/gf/selftest_gf.py $RUN | tail -1   # "selftest_gf: 39 checks, 0 failed" (~45 CPU-s; reads RUN only)
+timeout 1800 nice -n 19 python3 $G/fix/gf/selftest_gf.py $RUN | tail -1   # "selftest_gf: 39 checks, 0 failed" (~45 CPU-s; reads RUN only; its scratch is in $G/tests)
 ```
 
-**Step 3. Install** (no worker runs, so nothing is stopped):
+**Step 3. Install** (no worker runs, so nothing is stopped). gf/ goes in first, because the patched wpd.py refuses any
+production job without it; wpd.py is then replaced by a rename, which is atomic, so a process that starts it sees either
+v1 or the patched file, never a partial copy:
 ```
 cp -p $P/wpd.py $P/wpd.py.v1
 mkdir $P/gf && cp $G/fix/gf/gffix.py $G/fix/gf/gphi_gf.py $P/gf/
-cp $G/patch/wpd_v1_gf.py $P/wpd.py
+cp $G/patch/wpd_v1_gf.py $P/wpd.py.new && mv -f $P/wpd.py.new $P/wpd.py
 md5sum $P/wpd.py $P/wpd.py.v1 $P/gf/gffix.py $P/gf/gphi_gf.py
 #   15288c29076a7b9c0b2d9ab6a8e4c9fb  1477e3e6...  1e5294a6cd539fb42718318bf71e1f88  f8d9d1b1f73b39639048a750c8b3df4a
 python3 $P/wpd.py selftest | tail -1                   # "selftest: 34 of 34 passed" (writes and removes a wpdst_ directory in $P)
 python3 -c "import sys; sys.path.insert(0,'$P'); import wpd; print(wpd.gf_install(wpd.cfg_load('$RUN')))"
 #   1e5294a6cd539fb42718318bf71e1f88  (and nothing written)
 ```
-To undo, before step 4: `cp -p $P/wpd.py.v1 $P/wpd.py; rm -r $P/gf`.
+To undo, before step 4: `cp -p $P/wpd.py.v1 $P/wpd.py.new && mv -f $P/wpd.py.new $P/wpd.py; rm -r $P/gf`.
 
-**Step 4. Supersede the 12 chunks** (supersede.py refuses while a worker lives):
+**Step 4. Supersede the residue-bearing chunks** (supersede.py refuses while a worker lives or a listed chunk is
+claimed). R-WP-GF's revised supersede.py with `--all-residue` moves the 12 chunks of §4.4 and the 8 whose residue cells
+came out cold, and copies, checks and records each chunk before it removes it from the store. The 20 chunks (about
+0.6 MB) are copied aside first as well:
 ```
-cd $G/fix/gf && python3 supersede.py $RUN | head -1
-#   "... level 0: 12 written chunks qualify: [25, 26, 28, 30, 32, 33, 34, 35, 37, 38, 40, 42]"
-cd $G/fix/gf && python3 supersede.py $RUN --move | tail -2
-ls $RUN/store/L00/*.sha256 | wc -l                     # 32
-wc -l < $RUN/superseded_gf/superseded.tsv              # 13 (header + 12)
+F=$S/rwpgf/code_fix/gf/supersede.py
+python3 $F $RUN | head -1                              # "... level 0: 12 written chunks qualify: [25, 26, 28, 30, 32, 33, 34, 35, 37, 38, 40, 42]"
+python3 $F $RUN --all-residue | head -1                # "... level 0: 20 written chunks qualify: [24, 25, 26, ..., 42, 43]"
+B=$S/p1A_supersede_backup; mkdir $B || exit 1
+for c in $(seq 24 43); do f=$(printf 'c%05d.npz' $c); cp -p $RUN/store/L00/$f $RUN/store/L00/$f.sha256 $B/; done
+(cd $B && for f in c*.npz; do test "$(sha256sum < $f | cut -d' ' -f1)" = "$(cut -d' ' -f1 $f.sha256)" || echo "BAD $f"; done; ls c*.npz | wc -l)   # 20, no BAD line
+python3 $F $RUN --move --all-residue | tail -1         # "moved 20 chunks to .../superseded_gf/L00 (ledger ...); they are pending again"
+ls $RUN/store/L00/*.npz | wc -l; ls $RUN/store/L00/*.sha256 | wc -l    # 24 and 24
+wc -l < $RUN/superseded_gf/superseded.tsv              # 21 (header + 20)
 ```
+If the move stops part-way it says why, and nothing is lost: each original is whole in superseded_gf/L00/ (with its
+ledger row) or still in the store, and a bare .npz left in the store is pending and will be rewritten. Rerun the move
+line. It refuses a chunk whose copy superseded_gf/ already holds while the store still holds it complete; check that the
+copy's sha256 equals the store's .sha256, then, if the ledger has a row for that chunk, remove the store's pair (the move
+had finished but for the removal), and if it has none, remove the copy's pair; rerun. To undo step 4 (before step 6
+only, while no worker has rewritten a chunk): `bash $S/rwpgf/code_fix/rollback.sh $RUN`, which refuses a claimed chunk
+or one the store holds complete, checks each copy and its checksum against the ledger row, copies both back, and sets
+the ledger and the copies aside together, so a later move starts clean; or copy $B's 40 files back into store/L00.
+Without the code fix: the same backup of the 12, then `cd $G/fix/gf && python3 supersede.py $RUN --move` moves the 12,
+and c00027 and c00039 stand with letters that may loosen k3^ψ(ν) (§4.4).
 
 **Step 5 (only for policy A).** Recommended (policy A). Skipping it gives policy B. Otherwise:
 ```
@@ -502,53 +575,93 @@ and `python3 $P/wpd.py verify $RUN` prints `gphi element (1,2): G^rho <= ... ove
 
 **If an element job fails anyway** (worker.sh gives up after five tries, keeps the claim and logs it): a cell was
 refused at depth 2. Stop the run (`touch $RUN/STOP`, wait for both workers to exit), run
-`timeout 5900 nice -n 19 python3 $P/gf/gphi_gf.py complete $RUN I J --depth 3` (it continues from the same checkpoint),
-then resume as in step 6. The record names the depth.
+`timeout 5900 nice -n 19 python3 $P/gf/gphi_gf.py complete $RUN I J --depth 3` (it continues from the same checkpoint).
+An element is 13,000–32,000 CPU-s, so the line may time out before the element is done: repeat it until it prints the
+chunks.log line, or resume as in step 6 as soon as `gphi_gf.py status $RUN I J` shows the refused batch in the WP-GF
+checkpoint (the workers then finish at depth 2). The provenance records "split, 3 levels allowed" for the cells that
+needed it.
 
 **What verify and status show.** `verify` checks each chunk's checksum, background, version, box and letters against the
 plan and the parent, and each element's checksum and background. It binds no code md5. With DONE.json present it ends
 `verify: 0 problems` once all 96 chunks of each level and all four elements are written. Element (1,1) is the original
 record; the other three carry `meta.gf`. `work` checks `code/` against config.json, `wpd.py` excepted; the chunk record
-carries `wpd_md5` (15288c29 for the rewritten ones) and `gf_md5`. The patched `wpd.py` refuses to start without
-gf/gffix.py and gf/gphi_gf.py at their pinned md5s, and gffix refuses any prodbg.py but 0cb8e30e. `wpd_run.sh status`
-counts `.sha256` files, so L00 falls from 44 to 32 at step 4 and then climbs. Its chunks.log totals add up every line,
-so the 12 superseded chunks are counted twice (once with their original CPU), and its CPU-per-cell figure is inflated by
-about 21,700 CPU-s. `progress` reads the chunk files and is right. The originals stay in RUN/superseded_gf/ with their
-sha256 in the ledger. `finish` does not pack that directory; pack it beside the tar if the record of the original values
-is wanted.
+carries `wpd_md5` (15288c29 for the rewritten ones) and `gf_md5`. The patched `wpd.py` refuses any production job
+(`work`, `gphi`, `addq`) without gf/gffix.py and gf/gphi_gf.py at their pinned md5s, and gffix refuses any prodbg.py but
+0cb8e30e. `wpd_run.sh status` counts `.sha256` files, so L00 falls from 44 to 24 at step 4 (32 with the frozen
+selection) and then climbs. Its chunks.log totals add up every line, so the superseded chunks are counted twice (once
+with their original CPU), and its CPU-per-cell figure is inflated by about 27,500 CPU-s (21,700 with the frozen
+selection). `progress` reads the chunk files and is right. The originals stay in RUN/superseded_gf/ with their sha256 in
+the ledger. `finish` does not pack that directory; pack it beside the tar if the record of the original values is
+wanted.
 
 **How the workers exit.** `cmd_next` answers DONE only when DONE.json exists and all four store/gphi/el_*.npz are
 complete. Each worker then logs `run complete (DONE.json): exit`. With the elements written by the patched `cmd_gphi`,
 nothing blocks that.
 
-**After DONE.json: WP-L4's order (R-WP-L4 §9) with these changes.**
-- Step 2 (both workers exited): unchanged.
-- Step 3, the coupling addq: it now runs under 15288c29, whose `cmd_addq` installs the fix in the addq process. cplmod →
-  cpl.cell_quantities → cells3.cell_jets_tmk_shared → the prodbg dispatcher → `bg.cell_jets` meets the same residue on
-  the same cells, so the coupling needs the fix as much as the letters do. cplmod checks only `code/`, and cplcheck
-  reads its own meta keys; the sidecar gains a key `gf_md5`. **Tell the coupling's reader before this step.**
-- Step 5, the install: `cp $P/wpd.py $P/wpd.py.v1gf` in place of `cp $P/wpd.py $P/wpd.py.v1` (that name now holds v1),
-  and `cp $G/patch/wpd_l4_gf.py $P/wpd.py` in place of `patch -p0 < $S/rwpl4/code_fix/wpd.py.diff`. The worker.sh patch
-  and `cp -r $S/wpl4/patch/l4 $P/l4` are as WP-L4 says. Expected md5s: wpd.py 042da6c7cdcf7400e995ce37e05b01c0 (not
-  c0bb1c5a), worker.sh bf878311…, letters6.py 82e9bb8c…, phic_fast.py 1871c3b7…; `python3 $P/wpd.py selftest` prints
-  `selftest: 65 of 65 passed`. gf/ stays. Then enable and resume as WP-L4 says.
-- The ℱ addq (R-WP-CPF §2 B): its `md5sum $P/wpd.py` check reads 042da6c7… after the install. It runs through vm.py's
-  `runpy` of `$P/wpd.py addq`, so the fix is installed in that process too. Tell the ℱ reader.
+**After DONE.json: WP-L4's order (R-WP-L4 §9) with these changes, and the modules p1A now runs.** Every line under
+the job conventions; never two of addq, enable and retol at once (each rewrites config.json).
+1. Both workers have exited on their own (w0.log and w1.log end `run complete (DONE.json): exit`); `test -f
+   $RUN/DONE.json`.
+2. The coupling addq, now under 15288c29, whose `cmd_addq` installs the fix in the addq process. cplmod →
+   cpl.cell_quantities → cells3.cell_jets_tmk_shared → the prodbg dispatcher → `bg.cell_jets` meets the same residue on
+   the same cells, so the coupling needs the fix as much as the letters do. cplmod checks only `code/`, and cplcheck
+   reads its own meta keys; the sidecar gains a key `gf_md5`. S/cplmod_p1A's README says "under v1 wpd.py 1477e3e6":
+   read 15288c29 there. **Tell the coupling's reader before this step.**
+   ```
+   D=$S/cplmod_p1A/code; M=$D/cplmod.py
+   test "$(md5sum < $M | cut -d' ' -f1)" = 2d86d7ddae457d524ffc2a8708bc6b09 || exit 1
+   WPCPL_RUN=$RUN WPCPL_NAME=cpl timeout 5900 nice -n 19 python3 $P/wpd.py addq $RUN cpl $M both   # repeat until "extra cpl: 0 chunks written"
+   python3 $D/cplcheck.py $RUN cpl 2d86d7ddae457d524ffc2a8708bc6b09
+   python3 $P/wpd.py verify $RUN
+   ```
+3. Optional: `bash $P/run/wpd_run.sh finish $RUN` for the K₃ hand-off (item 8: nothing to check first).
+4. The install, atomically as in step 3, with WP-L4's worker.sh patch and l4/ (no worker runs; repeat step 1's two
+   pgrep checks first):
+   ```
+   cp -p $P/wpd.py $P/wpd.py.v1gf; cp -p $P/run/worker.sh $P/run/worker.sh.v1     # wpd.py.v1 already holds v1
+   cp $G/patch/wpd_l4_gf.py $P/wpd.py.new && mv -f $P/wpd.py.new $P/wpd.py          # in place of patch -p0 < rwpl4's wpd.py.diff
+   cd $S && patch -p0 < $S/wpl4/patch/worker.sh.diff
+   cp -r $S/wpl4/patch/l4 $P/l4
+   md5sum $P/wpd.py $P/run/worker.sh $P/l4/letters6.py $P/l4/phic_fast.py $P/gf/gffix.py $P/gf/gphi_gf.py
+   #   042da6c7cdcf7400e995ce37e05b01c0  bf878311acd4ecb1282e448880646468  82e9bb8c5ded60f7282f8f649915e53c
+   #   1871c3b74fdd4bd7de196cbdbe73f8f2  1e5294a6cd539fb42718318bf71e1f88  f8d9d1b1f73b39639048a750c8b3df4a
+   python3 $P/wpd.py selftest | tail -1                 # "selftest: 65 of 65 passed"; gf/ stays
+   python3 $P/wpd.py enable $RUN --l4 0 --cf --cf-phic fast
+   env | grep -E '^(PHIC_|PRODBG_)'                     # nothing
+   cd $P && WPD_AUTOGROUP=0 WPD_NICE=5 bash $P/run/wpd_run.sh resume $RUN 2
+   ```
+   `cmd_l4` installs the fix; `cmd_cf` installs it and wraps whichever phic the job took in `Robust`.
+5. When both workers have exited again: `python3 $P/wpd.py verify $RUN` ("verify: 0 problems").
+6. The ℱ addq with S/cpfmod2gf_p1A (R-WP-CPF2's fixed cpfmod2 c097ac5a, NAME cpf2; it accepts 042da6c7, where WP-CPF2's
+   frozen fb70b41c refuses it), alone, detached, with that directory's README settings and R-WP-CPF2's §3 command lines,
+   repeated until "extra cpf2: 0 chunks written"; then `cpfcheck2.py RUN cpf2 c097ac5a65143d1109d0bce12a11d4bf 3 0
+   SPLIT` and verify. It runs through vm.py's `runpy` of `$P/wpd.py addq`, so the fix is installed there too. cpfmod
+   58dc59e4 (S/cpfmod_p1A) stays the fallback; it accepts both patched files. **Tell the ℱ reader.**
+7. The ax addq with S/axmod_p1A (axmod.py f99b6236, which accepts c097ac5a's sidecars; WP-AX's 995444fe does not),
+   WPAX_CPF=cpf2, repeated until it writes 0 chunks; then axcheck_fix.py and axcheck.py with AXMD5 =
+   f99b623619acc2a2b02d8f0e7ea0701b, then verify.
+8. K₃ needs no check (R-WP-GF m4): RIG-LIE2 proves K₃ ≥ L = 3,791.25 for this case, above the k3 of every residue
+   cell the original blend wrote (the largest 3,184.63), and after step 4's `--all-residue` no letters of the original
+   blend on a residue cell remain, so k3^ψ(μ) and k3^ψ(ν) are free of them too. If step 4 used the frozen selection,
+   read `verify`'s k3^ψ(ν) knowing that c00027's and c00039's letters may set it (§4.4).
+9. `bash $P/run/wpd_run.sh finish $RUN`.
 
 ## 8. What is left
 
-- Λ₄ and 𝒞_f under the fix are tested only by WP-L4's selftest (65 of 65, stand-ins). No real L4 record or CF slice was
-  run in a scratch copy. The CF elements at the case μ use the same blend on the same cells, so without the fix I expect
-  them to fail the same way (not computed). `cmd_cf` reaches `gphi_cells` through `prodbg.gphi_element_prod` (l.919),
-  which passes kmax as the fourth positional argument, where `Robust` reads it; with phic_fast the signature is the same
-  (phic_fast.py l.1461). A reader could run one CF slice in a scratch copy before WP-L4's step 5 (the install).
-- The 152 blend-strip hot cells are not examined; refinement handles them.
+- Λ₄ and 𝒞_f under the fix are tested by WP-L4's selftest (65 of 65, stand-ins) and, by R-WP-GF, on one cell each: cell
+  784's jets at N = 6 through letters6's call (original radii 10⁹–10¹², every field straddling 0; fixed, centres bit for
+  bit and radii 10⁻⁵–10⁻⁴), and cell 128 of (1,2)'s cover through `cmd_cf`'s route with phic_fast at μ = 1·10⁻⁵
+  (refused without the fix, bounded with it, no halving). No full L4 record or CF slice was run in a scratch copy.
+- The 152 blend-strip hot cells carry no residue weight (R-WP-GF's census, all 152); refinement handles them.
 - (2,1)'s per-batch bounds (31.06 at b62 under the fix, 62.33 at b54 under either engine) exceed (1,1)'s element bound
-  (10.5557) three- to sixfold, so (2,1)'s G^ρ will be at least 62.33. Valid; tightness unknown.
-- Policy A (recommended) or B is the coordinator's choice; both are sound.
-- The two readers (coupling, ℱ) must be told of the changed wpd.py md5s and the `gf_md5` key.
+  (10.5557) three- to sixfold, so (2,1)'s G^ρ will be at least 62.33. Valid; tightness unknown. It feeds only the
+  element's target radius ϱ_ij, not W.
+- Policy A (recommended) or B is the coordinator's choice; both are sound and give the same G^ρ.
+- The agents whose scripts run $P/wpd.py and the readers (coupling, ℱ, ax) must be told of the changed wpd.py md5s and
+  the `gf_md5` key.
 - chunks.log double-counts the superseded chunks in status's totals.
-- `Robust`'s split has never been needed on a real cell; it is proved and tested only with a stand-in engine.
+- `Robust`'s split has never been needed on a real cell: the three failing batches complete under plain `gphi_cells`
+  (R-WP-GF); it is proved, and tested only with a stand-in engine.
 - Refinement cost is not estimated.
 
 ## Appendix A. Files (all under G unless named)
@@ -566,3 +679,5 @@ nothing blocks that.
 | tests/ | | letters_test.py, integ.py, mixed_test.py, cmp_ckpt.py, addq_probe.py, supersede_test.sh, the q*.sh jobs and outputs |
 | diag/ | | d1–d7 diagnostics and outputs (d6/d7: the (2,1) refusal; q3d.out, q3e.out in tests/) |
 | NOTES.md | | the working notes |
+| S/rwpgf/code_fix/gf/supersede.py | fea0d29d65e5bb970b79904e50f96fa5 | R-WP-GF's revision of 7498f6b1: `--all-residue`; copy, check, record, then remove (diff code_fix/supersede.py.diff, fb658c7b) |
+| S/rwpgf/code_fix/rollback.sh | 51d0a50287373e23e0178f76e6b4b660 | R-WP-GF's rollback of step 4 from the ledger |

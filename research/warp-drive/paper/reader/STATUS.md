@@ -325,10 +325,11 @@ printed 0 problems. Its fixed patch makes a pending record a problem, holds μ t
 module's md5 and makes a 𝒞_f job refuse the environment switches (selftest 65 of 65). Among the minor findings:
 R-PHI-F's fast phic is 1.4–4.1 % smaller than the adopted one on a production-width cell, not always larger (both are
 bounds), and "level 0 is enough" rests on one pilot chunk. The patch is therefore installed not now but after p1A's
-workers exit at DONE.json and after the coupling pass: the coupling addq under the unpatched code with the confirmed
-module (cplmod 2d86d7dd), cplcheck and verify, optionally `finish` for the K₃ hand-off; then the fixed patch (wpd.py
-c0bb1c5a), the selftest, `enable --l4 0 --cf --cf-phic fast` and a resume on two workers; verify and `finish` when they
-exit again. addq, enable and retol are never run concurrently.
+workers exit at DONE.json and after the coupling pass: the coupling addq under WP-GF's fixed wpd.py (15288c29, below)
+with the confirmed module (cplmod 2d86d7dd), cplcheck and verify, optionally `finish` for the K₃ hand-off; then the
+fixed patch in WP-GF's version (wpd.py 042da6c7, in place of c0bb1c5a), the selftest, `enable --l4 0 --cf --cf-phic
+fast` and a resume on two workers; verify and `finish` when they exit again. addq, enable and retol are never run
+concurrently.
 
 WP-Z (notes/reports/WP-Z.md, the reader's fixed copy; CONFIRMED WITH THE FIXED COPY by R-WP-Z, notes/reviews/R-WP-Z.md,
 with no code change) carried the author's ruling through every computation that builds or reads the weights, and found
@@ -427,50 +428,65 @@ reader's addendum (notes/reviews/R-WP-AX-addendum.md) adds the fixed module's md
 and nothing else, runs the ℱ, coupling and ax passes on a two-cell pilot under WP-GF's engine with every check clean,
 and finds every refusal unchanged; that module, which accepts every ℱ module named for p1A, is the one frozen for p1A.
 
-WP-GF (notes/reports/WP-GF.md, the diagnostician's report; its reader R-WP-GF started at 16:57 UTC) finds one cause for
-the three refused 𝒢^Φ elements and all 96 failed letter cells, an overestimate and never a true zero: the blend weight 1
-− Φ is formed as Φ·(−1) + 1 in Taylor-model arithmetic, so where Φ is exactly 1 on a cell the weight is 0 ± 2.2 × 10⁻¹⁶,
-the neighbour is kept, and its Chebyshev polynomial, evaluated far outside its own box, adds radius of 10¹² to 10²² to
-unchanged centres; every stored value stays a valid bound, only loose. It proves R² nonzero on all 24 refused 𝒢^Φ cells.
-The fix drops the neighbour where the code's own outward test shows Φ constant on the cell (proved from Φ's flatness
-outside (0, 1)), and adds a halving and an 8-way split of any cell that still fails (never needed on a real batch); it
-enters through six hooks in wpd.py (1477e3e6 becomes 15288c29, and WP-L4's version 042da6c7 in place of c0bb1c5a), the
-run's code tree unchanged. Where nothing failed it changes nothing, bit for bit on an element batch and a whole chunk;
-the three refused batches complete (largest values 0.2196, 31.06 and 4.297); and under the fix the failed cells and
-their children are cold, where under the old code the children fail too. Its plan, after a reader and before any resume:
-install the patched wpd.py, move the 12 level-0 chunks whose residue cells failed or came out hot to a superseded folder
-with a sha256 ledger, seed each element's fixed checkpoint keeping its finished batches and redoing only the one junk
-batch (52,500 to 65,700 CPU-s for the three, estimated; the level-0 chunks left about 44,000), and resume both workers.
-Element (2, 1)'s G^ρ will be at least 62.33; Λ₄ and 𝒞_f under the fix are untested on real data.
+WP-GF (notes/reports/WP-GF.md, replaced by its reader's fixed copy; notes/reviews/R-WP-GF.md: CONFIRMED WITH THE FIXED
+COPY and fixed code) finds one cause for the three refused 𝒢^Φ elements and all 96 failed letter cells, an overestimate
+and never a true zero: the blend weight 1 − Φ is formed as Φ·(−1) + 1 in Taylor-model arithmetic, so where Φ is exactly
+1 on a cell the weight is 0 ± 2.2 × 10⁻¹⁶, the neighbour is kept, and its Chebyshev polynomial, evaluated far outside
+its own box, adds radius of 10¹² to 10²² to unchanged centres; every stored value stays a valid bound, only loose. It
+proves R² nonzero on all 24 refused 𝒢^Φ cells. The fix drops the neighbour where the code's own outward test shows Φ
+constant on the cell (proved from Φ's flatness outside (0, 1)), and adds a halving and an 8-way split of any cell that
+still fails (never needed on a real batch); it enters through six hooks in wpd.py (1477e3e6 becomes 15288c29, and
+WP-L4's version 042da6c7 in place of c0bb1c5a), the run's code tree unchanged. Where nothing failed it changes nothing,
+bit for bit on an element batch and a whole chunk; the three refused batches complete (largest values 0.2196, 31.06 and
+4.297); and under the fix the failed cells and their children are cold, where under the old code the children fail too.
+The reader confirmed the cause on every failing element and on a failed letter cell, the fix's proof and the halving,
+and found the patched wpd.py to be the hooks only; it completed the three refused batches to the report's values and
+recomputed (2, 1)'s largest batch to its stored G^ρ, so keeping the finished batches gives exactly the G^ρ of
+recomputing them, for about 7,500 to 8,300 CPU-s less. Under the fix a failed cell's letters come out bounded (k₃
+1,060), and on one cell each Λ₄'s jets and 𝒞_f's cover, unbounded or refused before, are bounded, so WP-L4's patch needs
+WP-GF's version. Its one major finding is in the plan: the engine file is shared with other agents' scripts, so the
+install must first check that nothing anywhere runs it and replace it by an atomic rename. Among the minor ones: the
+plan's record mover could lose a record if it crashed between its two renames (fixed: copy, check the sha256, write the
+ledger row, then remove; tested with a forced crash); the move had no undo (a rollback script, tested twice); and 240
+cold residue cells in eight more chunks would stand with loose letters, which leave K₃ (proved at least 3,791.25, above
+every one of them) and k₃^ψ(μ) untouched but can make k₃^ψ(ν) up to 1.325 times too large. Decided by the coordinator on
+the reader's recommendations (the author may overrule them): keep the finished batches, and supersede all 20 chunks that
+carry residue cells, 8 more than the report's 12 (about 5,700 CPU-s more). Done between 18:27 and 18:30 UTC with nothing
+running anywhere: WP-GF's selftest, 39 of 39 against the run; the fix installed (wpd.py 15288c29 by rename, the old file
+kept beside it; selftest 34 of 34; the fix module at its pinned md5); chunks 24 to 43 backed up, then moved by the fixed
+mover with a 20-row ledger, every copy's sha256 equal to its row and to the backup, leaving 24 of 96 level-0 chunks
+written; the three elements seeded with their finished batches, only batches 7, 53 and 3 left to redo, their maxima so
+far 0.34577, 62.3321 and 5.98532, the original checkpoints unchanged; and both workers resumed at 18:29 UTC. Element (2,
+1)'s G^ρ is at least 62.33; it sets only that element's target radius, so it costs refinement, not W.
 
-**Running (2026-12-12, 17:30 UTC).** R-WP-GF, a reader, started at 16:57 UTC on WP-GF's fix and plan (above); R-WP-AX's
-addendum came back at 17:29 UTC. The jets pass's long run on the assembled case of (1, D_A) started at 04:41 UTC with
-R-WP-D's fixed code and two workers at the share production had (the author's decision of 2026-12-05): 2,880 level-0
-cells in 96 chunks, the case bound to the configuration by its parameter digest e725aa99…, and the hand-over script
-returned the reference to two threads from column 19's checkpoint first. By 14:05 UTC 42 of the 96 chunks were written
-(1,272 cells at 31.0 CPU-s each; about 13.8 core-hours still owed at level 0), and 288 of the 1,272 (22.6 %) are hot
-under the run's threshold rule; at least one cell's level-0 upper end of k₃ is not finite, which the run records as +inf
-and refines like any hot cell. Eight chunks have failed cells, 88 in all, from 09:40 UTC on: 26, 28, 30, 32, 38 and 40
-each lost 8 of 32, chunk 35 all 8 of its 8, and chunk 34 all 32 of 32 at 178 CPU-s per cell; apart from 35 each is
-even-numbered. The code gives a failing single cell +inf, so it is hot and its children are computed; WP-GF has all
-eight. The four 𝒢^Φ elements at μ = 1 (about 4.2 CPU-h each) share the workers: (1, 1) finished at 08:54 UTC with G^ρ ≤
-10.5557 over its 1,296 cells, but (1, 2), (2, 1) and (2, 2) failed on their 9th, 63rd and 5th batch of 162 (at 09:11,
-11:34 and 12:03 UTC), each five times from its checkpoint with the same error, a Taylor-model reciprocal of the chart's
-R² whose range contains 0 after an overflow in exp, and were given up with their claims kept. The coordinator read only
-the status line's tail and missed the first of these until 12:19. Since a worker exits only when the letters are done
-and every 𝒢^Φ element is complete, the run cannot finish, and the post-passes cannot start, until the three are
-completed with fixed code. WP-GF's interim note (14:15 UTC) traces all 88 failed cells and the three refusals to one
-cause, an overestimate and not a true zero of R²: a blend weight exactly 0 on the cell keeps a Taylor-model residue of
-2.2 × 10⁻¹⁶, which multiplies a neighbouring element's Chebyshev polynomial evaluated far outside its own box, where it
-reaches 10¹⁴ to 10²²; the stored values stay sound but loose. From the residue map it predicts that most chunks still to
-come fail in part (44, 46 and 47 next, and most of 50 to 95), each failing cell costing 55 to 178 CPU-s and then refined
-as hot. So, decided by the coordinator (the author may overrule it), the run's stop file was set at 14:17 UTC: the two
-chunks in flight finished, 43 with no failed cell and 42 with 8, at positions 16 to 23 as predicted (side B's 38, 40 and
-42 lose positions 0–7, 8–15 and 16–23), and the workers exited by 14:30 UTC, leaving 44 of the 96 level-0 chunks written
-and 96 failed cells in nine chunks; the run resumes only once the fix has been read and installed, since a resume
-releases the three elements' claims and the present code would fail on them again. Level 0 then needs some seven hours
-more on the two workers, and the finer levels follow; the run stops at level 5 and writes DONE.json then even if hot
-cells are left, in which case they need a further pass before K₃ is read.
+**Running (2026-12-12, 18:31 UTC).** No agent is running. The jets pass's long run on the assembled case of (1, D_A)
+started at 04:41 UTC with R-WP-D's fixed code and two workers at the share production had (the author's decision of
+2026-12-05): 2,880 level-0 cells in 96 chunks, the case bound to the configuration by its parameter digest e725aa99…,
+and the hand-over script returned the reference to two threads from column 19's checkpoint first. By 14:05 UTC 42 of the
+96 chunks were written (1,272 cells at 31.0 CPU-s each; about 13.8 core-hours still owed at level 0), and 288 of the
+1,272 (22.6 %) are hot under the run's threshold rule; at least one cell's level-0 upper end of k₃ is not finite, which
+the run records as +inf and refines like any hot cell. Eight chunks have failed cells, 88 in all, from 09:40 UTC on: 26,
+28, 30, 32, 38 and 40 each lost 8 of 32, chunk 35 all 8 of its 8, and chunk 34 all 32 of 32 at 178 CPU-s per cell; apart
+from 35 each is even-numbered. The code gives a failing single cell +inf, so it is hot and its children are computed;
+WP-GF has all eight. The four 𝒢^Φ elements at μ = 1 (about 4.2 CPU-h each) share the workers: (1, 1) finished at 08:54
+UTC with G^ρ ≤ 10.5557 over its 1,296 cells, but (1, 2), (2, 1) and (2, 2) failed on their 9th, 63rd and 5th batch of
+162 (at 09:11, 11:34 and 12:03 UTC), each five times from its checkpoint with the same error, a Taylor-model reciprocal
+of the chart's R² whose range contains 0 after an overflow in exp, and were given up with their claims kept. The
+coordinator read only the status line's tail and missed the first of these until 12:19. Since a worker exits only when
+the letters are done and every 𝒢^Φ element is complete, the run cannot finish, and the post-passes cannot start, until
+the three are completed with fixed code. WP-GF's interim note (14:15 UTC) traces all 88 failed cells and the three
+refusals to one cause, an overestimate and not a true zero of R²: a blend weight exactly 0 on the cell keeps a
+Taylor-model residue of 2.2 × 10⁻¹⁶, which multiplies a neighbouring element's Chebyshev polynomial evaluated far
+outside its own box, where it reaches 10¹⁴ to 10²²; the stored values stay sound but loose. From the residue map it
+predicts that most chunks still to come fail in part (44, 46 and 47 next, and most of 50 to 95), each failing cell
+costing 55 to 178 CPU-s and then refined as hot. So, decided by the coordinator (the author may overrule it), the run's
+stop file was set at 14:17 UTC: the two chunks in flight finished, 43 with no failed cell and 42 with 8, at positions 16
+to 23 as predicted (side B's 38, 40 and 42 lose positions 0–7, 8–15 and 16–23), and the workers exited by 14:30 UTC,
+leaving 44 of the 96 level-0 chunks written and 96 failed cells in nine chunks; with WP-GF's fix read and installed,
+both workers resumed at 18:29 UTC (above), worker 0 on element (1, 2) and worker 1 rewriting chunk 24, level 0 now at 24
+of 96 chunks written. Level 0 needs about 50,000 CPU-s more (some 14 hours on one worker) and the three elements 52,500
+to 65,700 (15 to 18 hours on the other), estimated, and the finer levels follow; the run stops at level 5 and writes
+DONE.json then even if hot cells are left, in which case they need a further pass before K₃ is read.
 
 The runs:
 - The reference rerun s1C_r (layout B, M = 184): 20 of 30 columns done (the twentieth at 10:18 UTC on 2026-12-12, with
