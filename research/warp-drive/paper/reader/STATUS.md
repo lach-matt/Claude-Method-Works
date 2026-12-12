@@ -378,7 +378,7 @@ five days or more. WP-CPF2, a builder, is to make the module faster, add the σ-
 levels' m ≥ 1 values are worth their cost; if its module is confirmed before the ℱ pass starts, it replaces the frozen
 one. Left besides: σ = −1 itself, precision on production ĝ, and the store-wide run.
 
-**Running (2026-12-12, 14:31 UTC).** WP-AX, a builder, started at 10:51 UTC: it encloses per cell the last inputs not
+**Running (2026-12-12, 14:30 UTC).** WP-AX, a builder, started at 10:51 UTC: it encloses per cell the last inputs not
 yet built, those of the W computation (ℳ′_m, ℋ′_m, ℱ′_m, 𝒜^Ξ_(ij′)) and of the ℵ1 row (ℳ^ℵ, a_C^ℵ, 𝔯₀), reusing WP-CPF's
 machinery rather than building its own beside it. WP-CPF2, a builder, started at 12:18 UTC: it is to cut the ℱ module's
 cost at m ≤ 3, build the split in σ and t that R-WP-CPF's M1 asks for near v = ½, and settle with numbers whether the
