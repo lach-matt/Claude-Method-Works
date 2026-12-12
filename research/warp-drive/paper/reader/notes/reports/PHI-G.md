@@ -496,12 +496,8 @@ When segments 1–5 have ended and the production has run `rule assemble` for s1
   the same md5 as `S/prodprep/run_s1A/s1A.cfg` and `S/prodprep/cfg/s1A.cfg` (19fcb095).
 
 ```
-echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj;
-S=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad;
-OUT=$S/prodprep/run_s1A/out; cd $S/rphig/code_fix && [ "$(free -m | awk '/Mem:/{print $7}')" -gt 4000 ] &&
-OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 timeout 5900 nice -n 19 python3
-prodbg.py grho --dir $OUT --cfg $S/rphig/code_fix/s1A.cfg --layout 1A --out $S/rphig/grho_s1A >> $S/rphig/grho_s1A.log
-2>&1 ```
+echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj; S=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad; OUT=$S/prodprep/run_s1A/out; cd $S/rphig/code_fix && [ "$(free -m | awk '/Mem:/{print $7}')" -gt 4000 ] && OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 timeout 5900 nice -n 19 python3 prodbg.py grho --dir $OUT --cfg $S/rphig/code_fix/s1A.cfg --layout 1A --out $S/rphig/grho_s1A >> $S/rphig/grho_s1A.log 2>&1
+```
 
 **What the command does:**
 - It checks every element file's and hand-off's header digest against the configuration, and every digest of case.txt:
