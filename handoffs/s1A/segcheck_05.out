@@ -1,0 +1,9 @@
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/prodprep/run_s1A/out/seg_05: 30 cells; parameter digest e725aa99f65f83b3
+decades gained per outer step (entries above 1e-80): min 3.0, median 9.2, max 12.5
+last entry log10 histogram: -78: 2, -77: 3, -76: 2, -75: 3, -74: 3, -73: 5, -72: 1, -71: 1, -70: 1, -69: 6, -68: 3
+  worst: cell (31,2) last 4.20e-68; history 5.3e-03 5.1e-08 3.2e-16 3.1e-24 3.0e-34 2.1e-41 8.5e-51 1.5e-58 4.2e-68
+  worst: cell (31,5) last 2.97e-68; history 3.0e-03 6.1e-07 2.1e-14 3.6e-24 3.6e-33 1.8e-41 4.9e-50 3.7e-60 3.0e-68
+  worst: cell (31,7) last 1.23e-68; history 2.2e-03 9.8e-07 1.4e-13 6.4e-24 9.0e-33 1.3e-41 3.2e-51 1.7e-59 1.2e-68
+  worst: cell (31,1) last 2.78e-69; history 7.4e-03 1.9e-08 2.5e-17 2.4e-25 6.1e-34 2.3e-43 6.0e-52 1.1e-60 2.8e-69
+  worst: cell (31,6) last 2.53e-69; history 2.6e-03 8.1e-07 6.8e-14 5.4e-24 1.0e-32 8.9e-42 1.2e-50 1.4e-59 2.5e-69
+CRITERION PASSES (every last entry <= 1e-57 or at the floor)
