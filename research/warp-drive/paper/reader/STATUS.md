@@ -545,11 +545,11 @@ stored upper ends contract per level, child against parent and against the point
 own K₃ pass writes level 1 under its roughly 330 hot leaves, and one planner level on about 20 named leaves under the
 cells that decide E, F and G (about 3.5 CPU-h) closes the rest.
 
-**Running (2026-12-12, 22:49 UTC).** SCOPE-P, a scoping analyst started at 22:47 UTC, is to find the cheapest route that
+**Running (2026-12-12, 22:46 UTC).** SCOPE-P, a scoping analyst started at 22:45 UTC, is to find the cheapest route that
 proves E's, F's and G's inputs tight enough for (1, D_A) to certify, with its cost and calendar on this machine: the
 isotropic named-leaf loop, enclosures computed directly on the rate test's own cover cells and refined anisotropically,
 a leaf that stores a first-order enclosure in place of a constant, and what lowers E's demand; or to say plainly that
-none is affordable and what would change that. WP-PROV2, a builder started at 22:48 UTC, closes the gaps in R-WP-PROV's
+none is affordable and what would change that. WP-PROV2, a builder started at 22:46 UTC, closes the gaps in R-WP-PROV's
 run plan that do not depend on the route: F, W-L2's final W and G at one exact 𝔰₁^Ξ read from a file; H taking W and S_F
 from their output files, bound; the engine of each chunk checked; W-L2's final W through the provider; a read-only tool
 that measures how the stored upper ends contract per level, for when p1A writes level 1; and the refine-named program,
