@@ -1,0 +1,22 @@
+elem_00.bin: OK
+2026-12-12T00:30:05Z elem_00.bin restored (1124559907 bytes;  4882 MB free)
+elem_01.bin: OK
+2026-12-12T00:30:08Z elem_01.bin restored (519265727 bytes;  4386 MB free)
+elem_02.bin: OK
+2026-12-12T00:30:09Z elem_02.bin restored (153183616 bytes;  4240 MB free)
+elem_03.bin: OK
+2026-12-12T00:30:09Z elem_03.bin restored (102243429 bytes;  4143 MB free)
+elem_04.bin: OK
+2026-12-12T00:30:10Z elem_04.bin restored (71607830 bytes;  4074 MB free)
+elem_05.bin: OK
+2026-12-12T00:30:10Z elem_05.bin restored (163728649 bytes;  3918 MB free)
+2026-12-12T00:30:12Z rule assemble started
+2026-12-12T00:30:27Z rule assemble started
+grid (p_xi 26, p_v 39, M 184) built in 1.5 s
+data on N1: 30 rows in 29.2 s
+case sha256 51bac7e8da23544268f2415448d5a0ff34828dcd1bb3bb6f467b96a3b2d235d3
+2026-12-12T00:36:05Z rule assemble done in 338 s; case.txt 135859490 bytes
+20 blocks, case sha256 51bac7e8da23544268f2415448d5a0ff34828dcd1bb3bb6f467b96a3b2d235d3: all digests agree
+2026-12-12T00:36:06Z rule verify passes
+51bac7e8da23544268f2415448d5a0ff34828dcd1bb3bb6f467b96a3b2d235d3  /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/prodprep/run_s1A/out/case.txt
+c96e8a09d04d7aa61fb94c008793307c638da091c4cbce5f6fdd275b31e42601  /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/prodprep/run_s1A/out/digests.txt
