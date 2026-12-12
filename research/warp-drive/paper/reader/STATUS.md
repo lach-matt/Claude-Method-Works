@@ -306,7 +306,7 @@ allow each cell its own budget, so the cheapest route is refinement driven by WP
 cannot run on proved inputs until ℱ_(m,ϰ) is built. The fixed module is safe on the long run's store once its refinement
 is done, its workers stopped and before `finish`, one pass at a time.
 
-**Running (2026-12-12, 03:32 UTC).** WP-Z, a builder carrying the author's ruling on the weights through the evaluation:
+**Running (2026-12-12, 04:42 UTC).** WP-Z, a builder carrying the author's ruling on the weights through the evaluation:
 z and z̲ as functions of (u, v) (the seed radius of lem:tl5-seed the first candidate in place of the approximant's R),
 the six parameters per case re-tested or re-optimised, 𝔅's enclosures and WPE's rates recomputed, and the effect on W
 and the pins in all four cases. Both stopped between 03:12 and 03:26 UTC with no report, and restarted on the author's
@@ -315,18 +315,17 @@ word at 03:31, each from its own notes: WP-L4, the builder of Λ_4, Λ^R_4 and �
 earlier measurement queue is still running; and WP-CPF, the builder of the sixteen ℱ_(m,ϰ), WPE's tightest inputs (Ball
 enclosures over a cell, an independent float, the precision across x against WPE's budget; m ≤ 2 first, m = 3 on
 order-six jets), whose first notes find that ℱ does not depend on the weights. The jets pass's long run on the assembled
-case of (1, D_A) is initialised with the fixed code (2,880 level-0 cells in 96 chunks; the case bound to the
-configuration by its parameter digest e725aa99…) and starts when the reference rerun's nineteenth column ends: a script
-then restarts the reference on two threads from that column's checkpoint and starts the two workers at the share
-production had, by the author's decision of 2026-12-05. The runs:
-- The reference rerun s1C_r (layout B, M = 184): 18 of 30 columns done (the eighteenth at 21:36 UTC on 2026-12-11, with
-  its checkpoint; 4.0 h), 3.7 to 6.5 h per column over the last seven on two threads, with the load. A container restart
-  at about 00:39 UTC on 2026-12-12 stopped it about 3 h into column 19, which was lost; it resumed from column 18's
-  checkpoint at 00:41. With production finished, it was restarted at 01:00 on four threads in place of two (about 2.7
-  cores against 1.8; the agents' jobs share the rest). The thread count cannot change a result: each of the solver's
-  parallel loops writes its own outputs, and none sums across threads. When the jets pass's long run starts, the
-  reference returns to two threads at the end of a column, so that the cover takes production's share by the decision of
-  2026-12-05.
+case of (1, D_A) started at 04:41 UTC with R-WP-D's fixed code and two workers at the share production had (the author's
+decision of 2026-12-05): 2,880 level-0 cells in 96 chunks, the case bound to the configuration by its parameter digest
+e725aa99…, and the hand-over script returned the reference to two threads from column 19's checkpoint first. The runs:
+- The reference rerun s1C_r (layout B, M = 184): 19 of 30 columns done (the nineteenth at 04:36 UTC on 2026-12-12, with
+  its checkpoint: 3.5 h on four threads, against 3.7 to 6.5 h per column over the seven before it on two threads, with
+  the load). A container restart at about 00:39 UTC on 2026-12-12 stopped it about 3 h into column 19, which was lost;
+  it resumed from column 18's checkpoint at 00:41. With production finished, it was restarted at 01:00 on four threads
+  in place of two (about 2.7 cores against 1.8; the agents' jobs share the rest). The thread count cannot change a
+  result: each of the solver's parallel loops writes its own outputs, and none sums across threads. At column 19's end
+  the hand-over script stopped it, set it back to two threads and resumed it from that checkpoint at 04:41, so that the
+  jets pass takes production's share by the decision of 2026-12-05.
 - Production of (1, D_A). Segment 0 is done (480 cells in 33.8 h; element file 1.12 GB): the hand-off check and the
   element file's checksum pass, and the hand-off agrees with the quad-double reference to 7 × 10⁻⁴² (its accuracy). The
   cell criterion (every cell's defect before its last correction at most 10⁻⁵⁷) fails at three cells of column 15, at
