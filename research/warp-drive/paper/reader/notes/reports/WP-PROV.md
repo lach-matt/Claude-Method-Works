@@ -1,5 +1,8 @@
 # WP-PROV report: the provider between the jets-pass store and E, F, G and H
 
+> Fixed copy by R-WP-PROV (2026-12-12), from the report at md5 3084ac02. Every change is marked [R-WP-PROV] and follows
+the review `S/reader/reviews/R-WP-PROV.md`; the code fixes it refers to are in `S/rwpprov/code_fix/`.
+
 **Ground rules held.** I edited no repository file and committed nothing. I read the branch ccr-af9edcf6-9a60sz from
 ea00afcd (HEAD is now 1d5f2e7e) and wrote only under `S/wpprov/`, with a running log in `S/wpprov/NOTES.md`.
 S = `/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad`. I ran nothing
@@ -41,11 +44,12 @@ gphi record into `S/wpprov/p1Acopy`. Every job ran alone, at nice 19 with one th
 - **Resolution (§7).** At level 0 the leaves are not tight enough for E, for F's ϖ′ or for G. Computed on the pilot and
   the p1A copy: E's λ is 4.45–4.95 at the pilot's three served cells (the couplings decide it); F's W rises 0.393
   decades and G's S_F 1.127 (outer, net of the partition effect) with only element (1,1)'s level-0 letters served; K₃
-  over element (1,1)'s level 0 is at least 1.39·10⁷ against the case's 2,750, and the case's 𝔰₁ is set by K₃ = 2,750.
-  With F's and G's moves, H's pins fall to (−21.33, −21.48). ℳ^ℵ, 𝒜^Ξ (WP-AX) and Λ₄ (WP-L4) are adequate at level 0 for
-  (1, D_A). The planner (`prov/planner.py`) refines named leaves only, by wpd's own bisection and chunking, and its dry
-  run on the p1A copy is accepted by the provider's tiling check; it prices about 1,500 CPU-s per refined leaf per level
-  with every addq and 630 with cpf2. How many levels are needed is not known: no level-1 letters exist yet.
+  over element (1,1)'s level 0 is at least 1.385·10⁷ [R-WP-PROV: 13,856,468.9] against the case's 2,750, and the case's
+  𝔰₁ is set by K₃ = 2,750. With F's and G's moves, H's pins fall to (−21.33, −21.48). ℳ^ℵ, 𝒜^Ξ (WP-AX) and Λ₄ (WP-L4)
+  are adequate at level 0 for (1, D_A). The planner (`prov/planner.py`) refines named leaves only, by wpd's own
+  bisection and chunking, and its dry run on the p1A copy is accepted by the provider's tiling check; it prices about
+  1,500 CPU-s per refined leaf per level with every addq and 630 with cpf2. How many levels are needed is not known: no
+  level-1 letters exist yet.
 - **One run of H, one 𝔰₁ (§8).** Following R-T-87 (item 15): WPH §2.1's monotonicity is false for ϱ_t (measured: 76
   instances, at most 1.4·10⁻¹⁰ decades at R-WPH's records), feeding H upper ends is sound by lem:appc-closing, and the
   condition is that ϱ_t, f, η₀^♯ and ε^♯ come from one run of H with one fixed 𝔰₁^Ξ. The provider enforces it: a
@@ -74,7 +78,7 @@ provider adds no claim of its own beyond §3.
 
 | input (consumer) | store quantity: record, key, level | direction | once p1A is complete |
 |---|---|---|---|
-| Λ_k, k = 1, 2, 3; Λ^R_k, k = 0..3; H′_k, k = 0, 1, 2 (G: Lk1–3, LR0–3; F: Λ₁, Λ₂ into ϖ′; H through K₃) | chunk `store/Lnn/cNNNNN.npz`, keys `L1–L3`, `LR0–LR3`, `H0–H2` (each stored as min(own, parent's), the raw end kept as `_raw`); every leaf, levels 0–5 | upper | PROVED (WP-D's jets pass under WP-GF's fixed engine), about the production background |
+| Λ_k, k = 1, 2, 3; Λ^R_k, k = 0..3; H′_k, k = 0, 1, 2 (G: Lk1–3, LR0–3; F: Λ₁, Λ₂ into ϖ′; H through K₃) | chunk `store/Lnn/cNNNNN.npz`, keys `L1–L3`, `LR0–LR3`, `H0–H2` (each stored as min(own, parent's), the raw end kept as `_raw`); every leaf, levels 0–5 | upper | PROVED (WP-D's jets pass), about the production background. [R-WP-PROV] p1A's chunks c00000–c00023 were written by wpd 1477e3e6 before WP-GF's fix (no `gf_md5`), sound but looser by WP-GF; c00024 on by 15288c29 with gf 1e5294a6. The provider does not check the engine |
 | K₃, k₃^ψ(μ), k₃^ψ(ν) at (μ, θ, s_b) (H; F's 𝔵^ψ, 𝔵^ψ_q) | at the case constants (μ 10⁻⁵, θ 11/16, s_b 10⁻⁴): chunk keys `k3_1A`, `psi_1A`, `psinu_1A`; at any other (μ, θ, s_b): `k3b.k3`, `k3b.k3psi` (vendored, e1793a79 = wpd's `eng/k3b.py`) over each leaf's stored letters | upper; the maximum over every leaf that meets D^κ | PROVED when the cover of D^κ is complete; refused (gap) before |
 | couplings 𝔅_kl (k ≤ l ≤ 3), ℳ_(m,±,∥), ℋ_m (m ≤ 3), √c Ω³ (E); ℋ_m (G's H0–H3) | sidecar `cNNNNN.cpl.npz`, cplmod 2d86d7dd: `B_k_l_1A`, `M_m_p`, `M_m_m`, `M_m_par`, `H_m`, `sqcO3` | upper | PROVED after the cpl addq (WP-CPL) |
 | E_o, E_i diagonals (E) | the same sidecar: `Eo_k_1A` (k = 0, 2, 3), `Ei_k_1A` (k = 1, 2, 3); E_o,1 = E_i,0 = 0 exactly | lower | PROVED after the cpl addq |
@@ -111,15 +115,17 @@ These are the inputs of E, F, G and H, and of the margin, that no record of the 
 | c_*κ_m/2, 𝔰_θ^Ξ | H | already PROVED (rig2/thresholds.py) | — | yes |
 | θ, μ, ϑ₁, ϑ₂, s_b, r, sp, c_r | H, F, G | choices, exact | — | — |
 | the point and node floors beside W | W-L2 | floors, not inputs | — | — |
+| [R-WP-PROV] G's per-cell inputs `k1mu`, `zfr`, `C1`, `krec`, `C1r`, `krecr`, `k2`, `C10`, `krec0`, `f0`, `f1`, `f2o`, `f2i` (with `xpsi`, `xpsiq` above: wpp.py `INPUTS`, line 194) and `CP0`, `CP00` (`ZEROTH_DIRECT`, line 196) | G (S_F) | WPF's F5/F7/F8 and PORT-B per WPP §2.4; on the p1A copy all of them fell back to the stub at every one of G's 10,651 cells (`fell_back_cell_pieces`) | not costed | no: the stub's values, labelled FLOAT |
 
 **Bottom line.** Once p1A and its four install steps are complete, every per-cell and per-element input that E, F, G
 and H read from the store is PROVED, with one exception: 𝒞_f, whose records are proved but whose 𝒮₀ step is not built.
 What keeps every final figure FLOAT is outside the store: the rates (E's own test decides them), the row constants of
-§1.2 that G and F do not yet form, the 𝒮₀ step, and WP-I's B3. Two items W-L2 §7 lists as FLOAT leave that list
-through the store itself: ϖ′'s upper end (formed from the store's Λ₁, Λ₂) and P-RES2's 2.187 together with R-PHI-C's
-0.27 (replaced by element (2,1)'s gphi record). One input F reads is in a direction the store never produces: ϖ′'s
-lower end, which falls to 0; on the p1A copy that leaves W unchanged to the last bit (§5.4). Being PROVED is not the
-same as being tight enough: on level-0 leaves E, F's ϖ′ and G's letters all move their figures past the margins (§7).
+§1.2 that G and F do not yet form, G's fifteen per-cell inputs and CP0, CP00 from F and PORT-B [R-WP-PROV], the 𝒮₀ step,
+and WP-I's B3. Two items W-L2 §7 lists as FLOAT leave that list through the store itself: ϖ′'s upper end (formed from
+the store's Λ₁, Λ₂) and P-RES2's 2.187 together with R-PHI-C's 0.27 (replaced by element (2,1)'s gphi record). One input
+F reads is in a direction the store never produces: ϖ′'s lower end, which falls to 0; on the p1A copy that leaves W
+unchanged to the last bit (§5.4). Being PROVED is not the same as being tight enough: on level-0 leaves E, F's ϖ′ and
+G's letters all move their figures past the margins (§7).
 
 ## 2. The provider
 
@@ -155,7 +161,7 @@ What each binding check compares:
 | sidecar | the role's md5 in `config.extras` and the sidecar's own `meta.module_md5`, both in the accepted set; `meta.chunk_sha256` equal to the chunk's sha256; the sidecar's `.sha256`; `meta.background` equal to the config's | md5, binding, checksum |
 | cpf2 interior | `cpf_interior` set at a cell the plans make a leaf | interior |
 | L4 | the install record names wpd.py 042da6c7 and letters6.py 82e9bb8c; not a mock; `computed` at every level the run computes; bound to its chunk | md5, binding |
-| gphi, CF records | `.sha256`; `meta.background`; CF: `phic_md5` accepted | checksum, binding, md5 |
+| gphi, CF records | `.sha256`; `meta.background`; CF: `phic_md5` accepted. [R-WP-PROV] As shipped the background test passes a record with no `background` key, and only NaN is refused; the fixed provider also requires `kind`, `element` equal to the file's, μ = 1 and kmax = 3 (gphi), the case μ and kmax = 4 and `finite` (CF), and finite nonnegative values | checksum, binding, md5, quantity |
 | any value | key present and finite | quantity |
 
 Labels: a value read from the store keeps the label PROVED (about the background above); `SlabStore` and
@@ -208,9 +214,10 @@ the record, passed through without rounding (§5.2 checks this bit for bit). `Ch
 the extent those formulas are interval-sound, which is WPF's claim, unchanged.
 
 **What the proof does not cover.** It assumes each record is what its package claims (WP-D, WP-CPL, WP-CPF2, WP-AX,
-WP-L4, WP-GF). It does not check the gphi record's engine md5 (only its checksum, background and finiteness; see What
-is left). The letters' own engine is bound through the config's case digest and the chunk checksums, not through an
-md5 of wpd.py.
+WP-L4, WP-GF). It does not check the gphi record's engine md5 (only its checksum, its background when the key is
+present, and NaN [R-WP-PROV: +∞, negative values, the element, kind, μ and kmax were not checked; fixed in
+`code_fix/prov/storeprov.py`]; see What is left). The letters' own engine is bound through the config's case digest and
+the chunk checksums, not through an md5 of wpd.py.
 
 ## 4. Connections to E, F, G and H
 
@@ -337,12 +344,13 @@ store at digest d37aefc5… (taken before and after the read, unchanged). K₃ w
 (`missing-leaf: chunk L00/c00029 not written`: D^κ meets element (1,2)'s unwritten chunks), so each row keeps its
 case K₃ (FLOAT). 𝒢^ρ was served for element (1,1), 10.555642475458704 (PROVED about p1A's background), and refused
 for the other three (no record). 𝒞_f was refused for all four (no CF record). W and S_F were moved by F's and G's
-store runs (FLOAT, rounded up two binary64 steps). h.py then gives rule row θ = 0.6875 again, **ϱ_t 10^(−21.33) and
-f 10^(−21.48)** against the stub's 10^(−20.47) and 10^(−20.62), ε^♯ 1.88·10⁻¹⁷ against 1.36·10⁻¹⁶, η₀^♯ unchanged
-(2.126·10⁻¹⁸: R₀, r_M0 are not store inputs), all seven hypotheses at the targets hold at the picked row, and rows
-θ = 0.875 and 1.0 become inadmissible. The element target is ρ_11 = 2.21556926721·10⁻²³ = round_down(10^(−21.33)/(2 ×
-10.555642475458704)) to 12 digits, as WPH forms it. Everything is FLOAT: this shows the chain working, not a figure
-for the paper.
+store runs (FLOAT, rounded up two binary64 steps; [R-WP-PROV] S_F by the gross 1.1339 decades, partition effect
+included, the conservative choice against the net 1.127). h.py then gives rule row θ = 0.6875 again, **ϱ_t 10^(−21.33)
+and f 10^(−21.48)** against the stub's 10^(−20.47) and 10^(−20.62), ε^♯ 1.88·10⁻¹⁷ against 1.36·10⁻¹⁶, η₀^♯ unchanged
+(2.126·10⁻¹⁸: R₀, r_M0 are not store inputs), all seven hypotheses at the targets hold at the picked row, and rows θ =
+0.875 and 1.0 become inadmissible. The element target is ρ_11 = 2.21556926721·10⁻²³ = round_down(10^(−21.33)/(2 ×
+10.555642475458704)) to 12 digits, as WPH forms it. Everything is FLOAT: this shows the chain working, not a figure for
+the paper.
 
 ### 5.5 One H run, one target set (computed)
 
@@ -393,7 +401,7 @@ after the last change to `storeprov.py` and `adapters.py`). Every claim has a ne
 | labels | `SlabStore` pure is PROVED, hybrid FLOAT | — |
 | missing sidecar | a leaf without its cpl sidecar is refused (`missing-leaf`) | the cpf2 sidecar of the same chunk is served |
 | L4 records | a bound, computed, non-mock record of the accepted wpd/letters6 is served | refused: a mock (`binding`), another wpd.py or letters6.py (`md5`), `computed=False` at a computed level (`binding`), bound to other chunk bytes (`binding`), no install (`missing-leaf`) |
-| gphi records | p1A's element (1,1) record is served, 𝒢^ρ = 10.555642475458704 | refused: another background (`binding`), NaN (`quantity`), wrong `.sha256` (`checksum`) |
+| gphi records | p1A's element (1,1) record is served, 𝒢^ρ = 10.555642475458704 | refused: another background (`binding`), NaN (`quantity`), wrong `.sha256` (`checksum`). [R-WP-PROV] Served by the shipped provider: the record under another element's name, a record with no background, kmax 2 (2.0149 for 10.5556), +∞, −1; all refused by the fixed provider's section 16b |
 | CF records | a record by the accepted phic is served | refused: another phic (`md5`), none written (`missing-leaf`) |
 | K₃ | `k3_sup` over cells 200, 201 at (10⁻⁵, 11/16, 10⁻⁴) equals the stored k3_1A, psi_1A, psinu_1A (4048.1662569553923, 5.503136487565808, 81.46314609468781) bit for bit | at θ = 5/8 it differs (5946.17); over the whole of D^κ the pilot is refused (`gap`); θ = 0.7 is refused (`quantity`) |
 | holes over D^κ | a refinement chain to level 2 toward the (2,2) corner drops one child, re-proved outside, and the cover is accepted (2,890 leaves); p1A's level-0 cover is accepted (2,880 leaves) | the same chain with one inside child also dropped is refused; p1A's plan with one inside cell removed loads with one kept hole, and a point at its centre and the whole-domain reader are refused (`gap`) |
@@ -467,11 +475,16 @@ level 0 on the production background (no sidecar exists for p1A yet).
   W-L2's smallest margin 0.2138, so level 0 does not carry F's W; refined leaves at the W cells do (estimated).
 - The rates: E fails at level 0 (above), so no rate set is shown admissible on level-0 inputs; the rates stay FLOAT.
 - K₃ and 𝔰₁ (computed): over element (1,1)'s 720 level-0 leaves, K₃ at the picked row (θ = 11/16) is at least
-  1.386·10⁷ (`out/k3part.json`; a partial maximum, so the whole-domain value is at least this), against the case's
-  2,749.6. The case's 𝔰₁ = 1.1637·10⁻⁴ is set by the x condition (5/8)𝔰₁K₃/(1 − 𝔰₁) ≤ x^z = 0.2 at K₃ = 2,749.6,
-  which allows K₃ up to about 2,750. p1A refines while a leaf's K₃ exceeds 21,332.03, so its final K₃ can be up to that,
-  and 𝔰₁ = 8x^z/(8x^z + 5K₃) would then be about 7.8 times smaller. Every constant formed with 𝔰₁ (F's W, G's S_F) and
-  every budget of H moves with it; this is why §9 fixes 𝔰₁^Ξ from the provider's K₃ before F and G run.
+  1.385·10⁷ (13,856,468.9; `out/k3part.json`; a partial maximum, so the whole-domain value is at least this), against
+  the case's 2,749.6. The case's 𝔰₁ = 1.1637·10⁻⁴ is set by the x condition (5/8)𝔰₁K₃/(1 − 𝔰₁) ≤ x^z = 0.2 at K₃ =
+  2,749.6, which allows K₃ up to about 2,750. p1A refines while a leaf's k3 at s_b = 10⁻⁴ exceeds 21,332.03, to maxlev
+  5. [R-WP-PROV] If it ends with no hot leaf (DONE.json `complete: true`), K₃ at s_b is below 21,332.03 (about 0.1 %
+  more at H's s_flat = 3·10⁻⁴), and 𝔰₁ = 8x^z/(8x^z + 5K₃) is between about 0.93 and 7.76 times smaller than the case's
+  (the largest non-hot level-0 k3 is 2,472.5 on element (1,1) and 2,568.3 on (1,2)). If it ends at maxlev with hot
+  leaves (`complete: false`, which wpd allows), there is no such bound: K₃ can stay near the level-0 1.386·10⁷ and 𝔰₁
+  about 5,040 times smaller. DONE.json's `complete` must be read before K₃ (§9, step 1a). Every constant formed with 𝔰₁
+  (F's W, G's S_F) and every budget of H moves with it; this is why §9 fixes 𝔰₁^Ξ from the provider's K₃ before F and G
+  run.
 - The margins with H (computed, hybrid, FLOAT): with F's +0.393 and G's +1.134 the pins fall from (−20.47, −20.62) to
   (−21.33, −21.48) at the same picked row, with the case's K₃ and 𝔰₁ kept (§5.4).
 - S_F: up by about 1.13 decades on level-0 letters (computed, hybrid, one element of four; §5.4). Through ε_cl this
@@ -494,12 +507,17 @@ What it refines and the rules it keeps:
 - **R5** after the workers write the new chunks, every registered addq runs on them with the accepted module (cpl
   2d86d7dd, cpf2 c097ac5a with IMAX = 0, ax f99b6236), WP-L4's L4 record is written (computed at the levels in
   `config.l4.levels`, inherited otherwise), and the parents' cpf2 records are flagged interior as cpfmod2 does;
-- **R6** every plan and record gets its `.sha256`, and DONE.json is set aside and restored, so wpd's own refine never
-  runs over a named level (its K₃ rule would refine every hot leaf again).
+- **R6** every plan and record gets its `.sha256`, and DONE.json is set aside as wpd's own `retol` does (renamed, never
+  restored), because while it is present `next` answers DONE and the workers stop. [R-WP-PROV] The earlier rationale
+  was wrong: wpd's REFINE refines only while hot leaves remain and `lev < maxlev`; after a complete run no child of a
+  non-hot leaf is hot, and after a maxlev stop the next REFINE writes DONE at once. Restoring the old DONE.json would
+  overwrite the record wpd writes after the named level.
 
 On the live run the same selection must go through wpd.py's own `write_level` as a subcommand (`refine-named RUN LEV
 LIST`), run by the run's owner after DONE.json, so that the plan is wpd's. That subcommand is not written: it is a
-change to wpd.py, which is not mine to make.
+change to wpd.py, which is not mine to make. [R-WP-PROV] Inside wpd.py it changes the file's md5, which the provider's
+`ACCEPT['l4_wpd']` (042da6c7) pins; a separate program importing wpd's `write_level`, `bisect` and `flags` avoids that.
+Nothing in wpd forbids a level beyond maxlev written so.
 
 Dry run on the p1A copy, computed (`logs/planner.log`, 0.3 CPU-s): one consumer box (u ∈ [−9.9, −9.8],
 v ∈ [1.0, 1.05], x ∈ [−1, −0.8]) and the leaf (0, 5) name 5 level-0 leaves; the planner writes a level-1 plan of 40
@@ -556,7 +574,9 @@ hypotheses ϱ ≤ ϱ^♯/10, 𝒮 ≤ s_ℵε^♯/10, δ_w ≤ ε^♯ and η₀ 
 coefficients with those of another. So the budgets H forms from the provider's ends are budgets the lemma applies to,
 whether they are larger or smaller than those the exact constants would give. My earlier argument (H checks A1 at the
 targets with the ends, and each A1 check is monotone in the constants and in f, ϱ, η₀) is consistent with this and
-measured (in all 76 instances the row admissible at the end is admissible at the truer constants), but it is not the
+measured (in all 76 instances the row admissible at the end is admissible at the truer constants; [R-WP-PROV] 48 of the
+76 are admissible at the end, all 48 also at the truer constants, and 28 at neither; the 38 through r_M0 are exact
+excesses below binary64 resolution in decades), but it is not the
 guarantee; the lemma is.
 
 **8.3 The condition: one run of H, one 𝔰₁.** The lemma needs one set of coefficients throughout. So ϱ_t and f (which
@@ -592,6 +612,12 @@ another value elsewhere would not be safe.
   With `--store` it also reports whether the store has moved since the set was bound. That is a note, not a refusal:
   the earlier set stays usable as a whole, and to use the later run, H is run on it, a new set is bound and the
   certificate is held again against that set.
+- [R-WP-PROV] As shipped, `--input` and `--s1-used` are optional, W and S_F reach h_conv by hand (`--W/--SF/--dW/--dSF`)
+  and are not tied to F's and G's output files, bind does not read drun's `output_sha256`, and job.sh/drun.sh always
+  return 0. The plan below therefore requires all four options, takes W and S_F from the named output files, and uses
+  the fixed job.sh and drun.sh, which record and return the real exit code. `eps_sharp` is H's `delta_budget`, which is
+  ε̄ only under the default policy (every case file uses it); a case with another `delta` should be refused. A
+  `set_id` also depends on the files' paths, so the same content bound from another directory gets another id.
 
 hbind's selftest and the demonstration on the p1A copy are in §5.5. A stub run (no store) binds with `store: null`;
 its set cannot be mixed with a store-bound set, because the `set_id`s differ.
@@ -619,6 +645,16 @@ the same store digest; if any digest moves between them (a chunk, level or recor
 repeated, and nothing from the earlier pass is mixed into the later one. Every certificate is held against one bound
 set by `hbind.py check`, which refuses any other set or any other 𝔰₁. After an R2 refinement (step 4) the earlier set
 is either kept and used whole, or 2b–8 are rerun, a new set is bound and every certificate is held again against it.
+
+[R-WP-PROV] Corrections to the table below (the full plan with preconditions, writes and undo is in the review's §3):
+(i) after step 1, step **1a**: DONE.json `complete: true` and refine.log's last `hot: 0`, else the owner runs
+`wpd.py retol RUN thr --maxlev N` and nothing below is run; (ii) step **2c**, not built: the evaluator, W-L2's leaf
+records and SLAB-G's dump at 𝔰₁^Ξ, without which step 5 cannot set F's 𝔰₁ (`wpfrun.py` line 109 reads `k_s1` from the
+dump) and step 6 has no dump; (iii) step 4's OUTDIR must be a new directory outside the run: the shipped planner
+deleted an existing OUTDIR (demonstrated on a copy), the fixed planner refuses it; step 4 writes a level into the live
+run and cannot be undone; (iv) step 5 hashes F's W file (`cons/wpf/out/wpfrun_s1_A.json`), not the account; step 6's
+OUTPUT must be G's result file (`$P/out/g_p1A.log` does not exist); (v) every pass writes to its own `out/pass_k/` with
+digest names `F_k`, `G_k`.
 
 | step | command | check that must hold | cost (CPU-s) |
 |---|---|---|---|
@@ -692,9 +728,11 @@ My files under `S/wpprov` total 18 MB.
    a few dozen named leaves, which costs about 1,500 CPU-s each with every addq.
 3. **wpd.py's `refine-named`.** The live refinement must go through wpd.py's own `write_level` as a subcommand
    (`refine-named RUN LEV LIST`, run by the run's owner after DONE.json), with DONE.json set aside so that wpd's own
-   K₃ rule does not refine every hot leaf again (§7.5, R6). It is a change to wpd.py and is not mine to make.
+   workers can claim the new level (§7.5, R6, as corrected). It is a change to wpd.py and is not mine to make.
+   [R-WP-PROV] Better as a separate program, so that wpd.py's md5 (pinned through the L4 install) does not move.
 4. **𝔰₁ from the provider's K₃.** The case files' 𝔰₁ is set by K₃ = 2,750; p1A's K₃ will be larger (its refinement
-   threshold is 21,332.03), so 𝔰₁^Ξ will be smaller, by up to about 7.8 times, and F's W, G's S_F (SLAB-G's dump at that
+   threshold is 21,332.03), so 𝔰₁^Ξ will be smaller, by up to about 7.8 times if p1A ends with no hot leaf and by much
+   more if it stops at maxlev with hot leaves [R-WP-PROV; §7.4], and F's W, G's S_F (SLAB-G's dump at that
    𝔰₁) and H all have to be formed at it (§9, step 2b). F and G should print the 𝔰₁ they used exactly, so that
    `hbind.py` can read it instead of being told it.
 5. **The 𝒮₀ step.** 𝒞_f = 2𝒮₀[𝒢^Φ] needs SLAB-G's 𝒮₀ norm applied to the CF records; it is not built, so 𝒞_f stays
@@ -704,7 +742,8 @@ My files under `S/wpprov` total 18 MB.
 7. **ϖ′'s lower end.** F reads it for Σ^Π membership; the store gives 0. Measured on the p1A copy it does not change W.
    If it ever does, either a rigorous point evaluation of the norms inside each chart cell or a ruling that ϖ′ is the
    constant formed from the bounds U would give a positive lower end (§1.2).
-8. **The gphi engine's md5.** The provider checks a gphi record's checksum, background and finiteness, but not the md5
+8. **The gphi engine's md5.** The provider checks a gphi record's checksum, background and finiteness [R-WP-PROV: as
+   shipped, the background only when present and NaN only; fixed in `code_fix/`], but not the md5
    of the engine that wrote it (WP-GF's `gphi_gf`); the CF records' phic md5 is checked.
 9. **W-L2's final W** was not run here. My copy carries R-W-L2's fixed `wdrun2.py` (4cd24773) and `wdself4.py` beside
    the patched `wpfrun.py`, connected the same way as F.
@@ -716,6 +755,12 @@ My files under `S/wpprov` total 18 MB.
     record's keepers.
 13. **The hybrid's baseline.** A hybrid figure is the stub read on the store's partition where the store does not
     serve; for E that alone moved λ by 0.95 % (§5.3). Hybrid figures are comparisons, never the adopted figures.
+
+11. [R-WP-PROV] **G's fifteen per-cell inputs** and CP0, CP00 come from F and PORT-B and are the stub's today (§1.2);
+    S_F stays FLOAT until they are formed.
+12. [R-WP-PROV] **The code fixes**: `code_fix/prov/planner.py` (no deletion), `storeprov.py` (records bound to element
+    and quantity; read once), `rundigest.py`, `selftest.py` (69 checks), `job.sh`, `drun.sh` (real exit codes), to be
+    accepted and installed before §9 is run.
 
 ## Files
 

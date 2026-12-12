@@ -498,60 +498,83 @@ against a later run's, or the earlier run's whole set is kept. WPH §2.1's sente
 by this note: the targets are not monotone in R₀ + r_M0, L_η and 𝔰₁, and H is sound because it forms every budget from
 one set of upper ends. WP-PROV has been sent the note.
 
-WP-PROV (notes/reports/WP-PROV.md, the builder's report; its reader R-WP-PROV started at 21:42 UTC) built the provider
-between the jets pass's store and E, F, G and H. Its inventory: once p1A and its four install steps are complete, every
-input the four read from the store is read at leaves only and is proved about the production background, except 𝒞_f,
-whose records are proved but whose 𝒮₀ step is not built; outside the store the rates, six row constants nobody yet forms
-(r_Mρ, r_M0, C_ρε, c_εM, s_ρ, s_η0), that 𝒮₀ step and WP-I's B3 keep every final figure FLOAT; element (2,1)'s 𝒢^Φ
-record replaces the factors 2.187 and 0.27. The provider refuses, naming the file, cell or element, on a digest or
-checksum that fails, a module outside the accepted set, a sidecar bound to other bytes, a missing leaf, a hole of the
-cover or an interior record; it never upgrades FLOAT, and its proof that each value encloses its input over the
-consumer's whole cell is in the report (selftest 61 checks, each with a negative control). With the store switched off
-each consumer reproduces its adopted figures bit for bit, and on pilot data and a copy of p1A's written chunks every
-traced value passes through unchanged and each kind of damage is refused. Its answer on resolution, computed and not yet
-read: at level 0 the leaves are not tight enough. E's λ is 4.45 to 4.95 against the 1 it must not exceed, decided by the
-couplings, whose precision WP-CPL placed at levels 6 to 8, below p1A's maximum level 5 and on cells K₃ does not select;
-F's W rises 0.393 decades on element (1,1)'s level-0 Λ₁, Λ₂, more than W-L2's smallest margin 0.2138; G's S_F rises
-1.127 decades; K₃ over element (1,1)'s level 0 is at least 1.386 × 10⁷ against the case's 2,749.6, and since p1A refines
-only while a leaf's K₃ exceeds 21,332.03, its final K₃ may be up to that and 𝔰₁ about 7.8 times smaller. ℳ^ℵ, 𝒜^Ξ and Λ₄
-suffice at level 0. So E, F and G need a further refinement of named leaves under the cells that decide them: a planner
-that does it by wpd's own bisection and chunking is specified and dry-run, at about 1,500 CPU-s per refined leaf per
-level with every post-pass (630 with the ℱ module alone), and on the live store it needs a new wpd.py subcommand; how
-many levels and leaves it takes is not known until level-1 letters exist. Following R-T-87's note, every H output set is
-bound to one store digest and one 𝔰₁^Ξ, and a certificate checked against another run's targets is refused (selftest 23
-checks). The report carries a run plan for when p1A is complete and thirteen items left.
+WP-PROV (notes/reports/WP-PROV.md, the reader's fixed copy; reader R-WP-PROV, notes/reviews/R-WP-PROV.md: CONFIRMED WITH
+THE FIXED COPY AND FIXED CODE, 3 M, 11 m, 6 n) built the provider between the jets pass's store and E, F, G and H. Its
+inventory: once p1A and its four install steps are complete, every input the four read from the store is read at leaves
+only and is proved about the production background, except 𝒞_f, whose records are proved but whose 𝒮₀ step is not built;
+outside the store the rates, six row constants nobody yet forms (r_Mρ, r_M0, C_ρε, c_εM, s_ρ, s_η0), that 𝒮₀ step and
+WP-I's B3 keep every final figure FLOAT; element (2,1)'s 𝒢^Φ record replaces the factors 2.187 and 0.27. The provider
+refuses, naming the file, cell or element, on a digest or checksum that fails, a module outside the accepted set, a
+sidecar bound to other bytes, a missing leaf, a hole of the cover or an interior record; it never upgrades FLOAT, and
+its proof that each value encloses its input over the consumer's whole cell is in the report (selftest 61 checks, each
+with a negative control). With the store switched off each consumer reproduces its adopted figures bit for bit, and on
+pilot data and a copy of p1A's written chunks every traced value passes through unchanged and each kind of damage is
+refused. Its answer on resolution, computed and confirmed by the reader's reruns: at level 0 the leaves are not tight
+enough. E's λ is 4.45 to 4.95 against the 1 it must not exceed, decided by the couplings, whose precision WP-CPL placed
+at levels 6 to 8, below p1A's maximum level 5 and on cells K₃ does not select; F's W rises 0.393 decades on element
+(1,1)'s level-0 Λ₁, Λ₂, more than W-L2's smallest margin 0.2138; G's S_F rises 1.127 decades; K₃ over element (1,1)'s
+level 0 is at least 1.386 × 10⁷ against the case's 2,749.6, and since p1A refines only while a leaf's K₃ exceeds
+21,332.03, its final K₃ may be up to that and 𝔰₁ about 7.8 times smaller (corrected by the reader, below). ℳ^ℵ, 𝒜^Ξ and
+Λ₄ suffice at level 0. So E, F and G need a further refinement of named leaves under the cells that decide them: a
+planner that does it by wpd's own bisection and chunking is specified and dry-run, at about 1,500 CPU-s per refined leaf
+per level with every post-pass (630 with the ℱ module alone), and on the live store it needs a new wpd.py subcommand;
+how many levels and leaves it takes is not known until level-1 letters exist. Following R-T-87's note, every H output
+set is bound to one store digest and one 𝔰₁^Ξ, and a certificate checked against another run's targets is refused
+(selftest 23 checks). The report carries a run plan for when p1A is complete and thirteen items left. The reader reran
+every figure it checked, to the last bit, and found three major faults, fixed in its code and copy. The planner deleted
+its output directory without a guard, so a wrong argument could have deleted the live run (shown on a throwaway copy);
+it now refuses an existing directory and any that is, is inside or holds the store. The per-element records (𝒢^ρ, 𝒞_f)
+were checked only by checksum, background and NaN, so a record of another element, a record without its metadata, one
+computed at lower order (𝒢^ρ 2.01 against 10.56, raising ρ_e fivefold) and values +∞ or −1 were all served as PROVED;
+each record is now bound by background, kind, element, μ and order, and must be finite and nonnegative. And "𝔰₁ about
+7.8 times smaller" was not a bound: wpd writes DONE.json at level 5 even with hot leaves left, and K₃ can then stay near
+its level-0 value 1.39 × 10⁷, making 𝔰₁ about 5,040 times smaller; if the hot leaves clear the factor lies between about
+0.93 and 7.76, so the run plan now stops unless DONE.json says complete and the last refinement left no hot leaf. Among
+the minor findings: G's 15 per-cell inputs and two more constants are missing from the inventory and fell back to the
+stub, so S_F stays FLOAT even when everything listed is built; the job wrapper always reported success; the evaluator,
+W-L2 and SLAB-G have no way yet to run at a fixed 𝔰₁^Ξ (the plan's step 2c, not built); a refine-named subcommand inside
+wpd.py would change the md5 the L4 install pins, so it should be a separate program that imports wpd; chunks 0 to 23
+were written by the engine before WP-GF's fix, and the provider does not check the engine. The fixed code is frozen with
+the provider as S/prov_p1A (storeprov 69 checks, hbind 23, both 0 failed, rerun there). The reader's estimate of the
+refinement loop, at 630 CPU-s per refined leaf with the ℱ module and this machine's at most 96 CPU-h a day: E 10⁴ to 10⁶
+CPU-h, central 10⁵, not affordable on wpd's isotropic store (1,955 of E's 3,233 cells have λ above 0.9 already at the
+stub, 231 above 0.98), so only an anisotropic, cell-by-cell route like WP-CPL's is in reach; F 15 to 3,000 CPU-h,
+central about 350, one or two levels under some 100 to 500 leaves of element (1,1); G 30 to 10⁵, central about 3,000,
+depending on whether S_F is decided by few cells or many. The one measurement that narrows all three is how fast the
+stored upper ends contract per level, child against parent and against the point value; most of it comes free when p1A's
+own K₃ pass writes level 1 under its roughly 330 hot leaves, and one planner level on about 20 named leaves under the
+cells that decide E, F and G (about 3.5 CPU-h) closes the rest.
 
-**Running (2026-12-12, 21:42 UTC).** R-WP-PROV, a reader, started at 21:42 UTC on WP-PROV's report (above). The jets
-pass's long run on the assembled case of (1, D_A) started at 04:41 UTC with R-WP-D's fixed code and two workers at the
-share production had (the author's decision of 2026-12-05): 2,880 level-0 cells in 96 chunks, the case bound to the
-configuration by its parameter digest e725aa99…, and the hand-over script returned the reference to two threads from
-column 19's checkpoint first. By 14:05 UTC 42 of the 96 chunks were written (1,272 cells at 31.0 CPU-s each; about 13.8
-core-hours still owed at level 0), and 288 of the 1,272 (22.6 %) are hot under the run's threshold rule; at least one
-cell's level-0 upper end of k₃ is not finite, which the run records as +inf and refines like any hot cell. Eight chunks
-have failed cells, 88 in all, from 09:40 UTC on: 26, 28, 30, 32, 38 and 40 each lost 8 of 32, chunk 35 all 8 of its 8,
-and chunk 34 all 32 of 32 at 178 CPU-s per cell; apart from 35 each is even-numbered. The code gives a failing single
-cell +inf, so it is hot and its children are computed; WP-GF has all eight. The four 𝒢^Φ elements at μ = 1 (about 4.2
-CPU-h each) share the workers: (1, 1) finished at 08:54 UTC with G^ρ ≤ 10.5557 over its 1,296 cells, but (1, 2), (2, 1)
-and (2, 2) failed on their 9th, 63rd and 5th batch of 162 (at 09:11, 11:34 and 12:03 UTC), each five times from its
-checkpoint with the same error, a Taylor-model reciprocal of the chart's R² whose range contains 0 after an overflow in
-exp, and were given up with their claims kept. The coordinator read only the status line's tail and missed the first of
-these until 12:19. Since a worker exits only when the letters are done and every 𝒢^Φ element is complete, the run cannot
-finish, and the post-passes cannot start, until the three are completed with fixed code. WP-GF's interim note (14:15
-UTC) traces all 88 failed cells and the three refusals to one cause, an overestimate and not a true zero of R²: a blend
-weight exactly 0 on the cell keeps a Taylor-model residue of 2.2 × 10⁻¹⁶, which multiplies a neighbouring element's
-Chebyshev polynomial evaluated far outside its own box, where it reaches 10¹⁴ to 10²²; the stored values stay sound but
-loose. From the residue map it predicts that most chunks still to come fail in part (44, 46 and 47 next, and most of 50
-to 95), each failing cell costing 55 to 178 CPU-s and then refined as hot. So, decided by the coordinator (the author
-may overrule it), the run's stop file was set at 14:17 UTC: the two chunks in flight finished, 43 with no failed cell
-and 42 with 8, at positions 16 to 23 as predicted (side B's 38, 40 and 42 lose positions 0–7, 8–15 and 16–23), and the
-workers exited by 14:30 UTC, leaving 44 of the 96 level-0 chunks written and 96 failed cells in nine chunks; with
-WP-GF's fix read and installed, both workers resumed at 18:29 UTC (above), worker 0 on element (1, 2) and worker 1
-rewriting chunk 24. By 21:31 UTC worker 1 had rewritten chunks 24 to 38 with no failed cell, at 21 to 24 CPU-s per cell
-(55 for chunk 35's eight), so level 0 stands at 39 of 96 chunks written, and worker 0 was at batch 101 of 162 of element
-(1, 2), about 100 to 110 CPU-s per batch, with no refusal. Level 0 needs about 50,000 CPU-s more (some 14 hours on one
-worker) and the three elements 52,500 to 65,700 (15 to 18 hours on the other), estimated, and the finer levels follow;
-the run stops at level 5 and writes DONE.json then even if hot cells are left, in which case they need a further pass
-before K₃ is read.
+**Running (2026-12-12, 22:44 UTC).** The jets pass's long run on the assembled case of (1, D_A) started at 04:41 UTC
+with R-WP-D's fixed code and two workers at the share production had (the author's decision of 2026-12-05): 2,880
+level-0 cells in 96 chunks, the case bound to the configuration by its parameter digest e725aa99…, and the hand-over
+script returned the reference to two threads from column 19's checkpoint first. By 14:05 UTC 42 of the 96 chunks were
+written (1,272 cells at 31.0 CPU-s each; about 13.8 core-hours still owed at level 0), and 288 of the 1,272 (22.6 %) are
+hot under the run's threshold rule; at least one cell's level-0 upper end of k₃ is not finite, which the run records as
++inf and refines like any hot cell. Eight chunks have failed cells, 88 in all, from 09:40 UTC on: 26, 28, 30, 32, 38 and
+40 each lost 8 of 32, chunk 35 all 8 of its 8, and chunk 34 all 32 of 32 at 178 CPU-s per cell; apart from 35 each is
+even-numbered. The code gives a failing single cell +inf, so it is hot and its children are computed; WP-GF has all
+eight. The four 𝒢^Φ elements at μ = 1 (about 4.2 CPU-h each) share the workers: (1, 1) finished at 08:54 UTC with G^ρ ≤
+10.5557 over its 1,296 cells, but (1, 2), (2, 1) and (2, 2) failed on their 9th, 63rd and 5th batch of 162 (at 09:11,
+11:34 and 12:03 UTC), each five times from its checkpoint with the same error, a Taylor-model reciprocal of the chart's
+R² whose range contains 0 after an overflow in exp, and were given up with their claims kept. The coordinator read only
+the status line's tail and missed the first of these until 12:19. Since a worker exits only when the letters are done
+and every 𝒢^Φ element is complete, the run cannot finish, and the post-passes cannot start, until the three are
+completed with fixed code. WP-GF's interim note (14:15 UTC) traces all 88 failed cells and the three refusals to one
+cause, an overestimate and not a true zero of R²: a blend weight exactly 0 on the cell keeps a Taylor-model residue of
+2.2 × 10⁻¹⁶, which multiplies a neighbouring element's Chebyshev polynomial evaluated far outside its own box, where it
+reaches 10¹⁴ to 10²²; the stored values stay sound but loose. From the residue map it predicts that most chunks still to
+come fail in part (44, 46 and 47 next, and most of 50 to 95), each failing cell costing 55 to 178 CPU-s and then refined
+as hot. So, decided by the coordinator (the author may overrule it), the run's stop file was set at 14:17 UTC: the two
+chunks in flight finished, 43 with no failed cell and 42 with 8, at positions 16 to 23 as predicted (side B's 38, 40 and
+42 lose positions 0–7, 8–15 and 16–23), and the workers exited by 14:30 UTC, leaving 44 of the 96 level-0 chunks written
+and 96 failed cells in nine chunks; with WP-GF's fix read and installed, both workers resumed at 18:29 UTC (above),
+worker 0 on element (1, 2) and worker 1 rewriting chunk 24. By 22:28 UTC worker 1 had rewritten chunks 24 to 43 with no
+failed cell, at 21 to 24 CPU-s per cell (55 for chunk 35's eight), so level 0 stands at 44 of 96 chunks written, where
+it stood before the fix, and worker 0 was at batch 134 of 162 of element (1, 2), about 105 CPU-s per batch, with no
+refusal. Level 0 needs about 50,000 CPU-s more (some 14 hours on one worker) and the three elements 52,500 to 65,700 (15
+to 18 hours on the other), estimated, and the finer levels follow; the run stops at level 5 and writes DONE.json then
+even if hot cells are left, in which case they need a further pass before K₃ is read.
 
 The runs:
 - The reference rerun s1C_r (layout B, M = 184): 20 of 30 columns done (the twentieth at 10:18 UTC on 2026-12-12, with
