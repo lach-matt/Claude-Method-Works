@@ -97,6 +97,14 @@ question, criterion and stop, its result deciding whether the next one runs.
 Asked whether seed 1 on D* should be computed and certified too (under the rule it is a question of cost, not of reach),
 the author: "Yes, include it". So all three cases are certified: seed 1 on D_A and on D*, seed 2 on D*.
 
+## 2026-12-12: the weights of the energy identity are functions of (u, v)
+
+The text takes the weights z and z̲ of the energy identity to be functions of (u, v) (def:tl5-hf-current), and the
+remark's formula for div 𝒵 is exact for those. The evaluation's weights were built from the approximant's R, which
+depends on x (R-WP-CPL, M4). Asked whether to keep the text and make the weights functions of (u, v), or to widen the
+definition, the author chose to **keep the text: the weights are functions of (u, v)**. The text is unchanged; the
+evaluation's weights, the bulk matrix 𝔅 and the rates are rebuilt to match (WP-Z).
+
 ## 2026-12-11: element files are moved to the checkpoint branch, not deleted
 
 Free disk had fallen to 3.6 GB, and each later production segment needs about 1.6 GB at its end beside the reference
