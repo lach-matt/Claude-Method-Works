@@ -369,28 +369,32 @@ store's verify on copies of five pilot stores, and its selftest passes with ever
 checked against the float at one cell only, σ = −1 itself, precision on production ĝ, the store-wide run, and the σ
 split for the strip near v = ½.
 
-**Running (2026-12-12, 10:49 UTC).** R-WP-CPF, an independent reader of WP-CPF's report and module, started at 10:49
-UTC; it is to say whether the enclosures hold and where the ℱ pass goes on p1A among the post-passes. The jets pass's
-long run on the assembled case of (1, D_A) started at 04:41 UTC with R-WP-D's fixed code and two workers at the share
-production had (the author's decision of 2026-12-05): 2,880 level-0 cells in 96 chunks, the case bound to the
+**Running (2026-12-12, 10:53 UTC).** R-WP-CPF, an independent reader of WP-CPF's report and module, started at 10:49
+UTC; it is to say whether the enclosures hold and where the ℱ pass goes on p1A among the post-passes. WP-AX, a builder,
+started at 10:51 UTC: it encloses per cell the last inputs not yet built, those of the W computation (ℳ′_m, ℋ′_m, ℱ′_m,
+𝒜^Ξ_(ij′)) and of the ℵ1 row (ℳ^ℵ, a_C^ℵ, 𝔯₀), reusing WP-CPF's machinery rather than building its own beside it. The
+jets pass's long run on the assembled case of (1, D_A) started at 04:41 UTC with R-WP-D's fixed code and two workers at
+the share production had (the author's decision of 2026-12-05): 2,880 level-0 cells in 96 chunks, the case bound to the
 configuration by its parameter digest e725aa99…, and the hand-over script returned the reference to two threads from
-column 19's checkpoint first. By 10:24 UTC 29 of the 96 chunks were written (880 cells at 22.9 CPU-s each, none failed;
-about 12.7 core-hours still owed at level 0), and 136 of the 880 (15.5 %) are hot under the run's threshold rule; at
+column 19's checkpoint first. By 10:32 UTC 30 of the 96 chunks were written (912 cells at 22.8 CPU-s each, none failed;
+about 12.5 core-hours still owed at level 0), and 136 of the 912 (14.9 %) are hot under the run's threshold rule; at
 least one cell's level-0 upper end of k₃ is not finite, which the run records as +inf and refines like any hot cell. The
 workers also run the four 𝒢^Φ elements at μ = 1, about 4.2 CPU-h each: (1, 1) finished at 08:54 UTC with G^ρ ≤ 10.5557
-over its 1,296 cells, and (2, 1) was at batch 30 of 162 at 10:24. With them, level 0 needs some eleven to twelve hours
+over its 1,296 cells, and (2, 1) was at batch 44 of 162 at 10:52. With them, level 0 needs some eleven to twelve hours
 more on the two workers, and the finer levels follow; the run stops at level 5 and writes DONE.json then even if hot
 cells are left, in which case they need a further pass before K₃ is read.
 
 The runs:
-- The reference rerun s1C_r (layout B, M = 184): 19 of 30 columns done (the nineteenth at 04:36 UTC on 2026-12-12, with
-  its checkpoint: 3.5 h on four threads, against 3.7 to 6.5 h per column over the seven before it on two threads, with
-  the load). A container restart at about 00:39 UTC on 2026-12-12 stopped it about 3 h into column 19, which was lost;
-  it resumed from column 18's checkpoint at 00:41. With production finished, it was restarted at 01:00 on four threads
-  in place of two (about 2.7 cores against 1.8; the agents' jobs share the rest). The thread count cannot change a
-  result: each of the solver's parallel loops writes its own outputs, and none sums across threads. At column 19's end
-  the hand-over script stopped it, set it back to two threads and resumed it from that checkpoint at 04:41, so that the
-  jets pass takes production's share by the decision of 2026-12-05.
+- The reference rerun s1C_r (layout B, M = 184): 20 of 30 columns done (the twentieth at 10:18 UTC on 2026-12-12, with
+  its checkpoint, in 20,083 s on two threads beside the jets pass, worst last update 1.3 × 10⁻⁵⁴; at that pace the ten
+  left need some 56 h. The nineteenth ended at 04:36 UTC with its checkpoint: 3.5 h on four threads, against 3.7 to 6.5
+  h per column over the seven before it on two threads, with the load). A container restart at about 00:39 UTC on
+  2026-12-12 stopped it about 3 h into column 19, which was lost; it resumed from column 18's checkpoint at 00:41. With
+  production finished, it was restarted at 01:00 on four threads in place of two (about 2.7 cores against 1.8; the
+  agents' jobs share the rest). The thread count cannot change a result: each of the solver's parallel loops writes its
+  own outputs, and none sums across threads. At column 19's end the hand-over script stopped it, set it back to two
+  threads and resumed it from that checkpoint at 04:41, so that the jets pass takes production's share by the decision
+  of 2026-12-05.
 - Production of (1, D_A). Segment 0 is done (480 cells in 33.8 h; element file 1.12 GB): the hand-off check and the
   element file's checksum pass, and the hand-off agrees with the quad-double reference to 7 × 10⁻⁴² (its accuracy). The
   cell criterion (every cell's defect before its last correction at most 10⁻⁵⁷) fails at three cells of column 15, at
