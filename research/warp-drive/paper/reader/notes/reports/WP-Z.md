@@ -1,5 +1,10 @@
 # WP-Z: the weights of the current as functions of (u, v), carried through every computation that uses them
 
+[R-WP-Z fixed copy, 2026-12-12. The original is `notes/reports/WP-Z.md` (md5 dfb354d9). Every change below is marked
+[R-WP-Z …] and is a finding of `S/reader/reviews/R-WP-Z.md` (M1, m1–m5, n1–n4). No figure of the original was found
+wrong; one printed figure it missed is added (m1), its inventory is completed (M1), and the store's command lines are
+given in full (§7, item 1).]
+
 Builder WP-Z, 2026-12-12, for the reader's edition of "Five-Dimensional Vaidya Black Holes as High-Frequency Limits of
 Vacuum Spacetimes". The author's ruling of 2026-12-12 is that the text stands: def:tl5-hf-current (87:3753, "Let z and z̲
 be smooth positive functions of (u, v)") and the formula for div 𝒵 in rem:tl5-hf-blocks (87:3868), which has no
@@ -75,9 +80,10 @@ Times are CPU-seconds on a shared machine.
      its precv centres) the change is −4.9 % in B_3_3 at 1S, −0.27 % at 1A, −0.12 % at 2S and −0.02 % at 2A.
    - **WPF's W** (PORT-B's proved letter-free parts, FLOAT letters; computed) moves by +3.5·10⁻¹³, +1.05·10⁻⁶,
      +3.0·10⁻⁹ and −5.8·10⁻¹¹ decades at (1, D_A), (2, D_A), (1, D*) and (2, D*). At six decimals only (2, D_A) moves,
-     10.711045 → 10.711046. The letter-free parts move by up to 0.28, 0.41, 0.40 and 0.11 % on single query cells, but
-     at W's cell the lead is 𝔨_rec, which moves by 8·10⁻¹³ to 2.4·10⁻⁶ relative there, and C_S^h, which moves most,
-     sits 0.16 to 0.48 decades below it.
+     10.711045 → 10.711046 [R-WP-Z m1: and, in the same case, WPF's PORT-B-factor row 10.711066 → 10.711067 (WPF.md
+     861; log₁₀ of the records' `entry_Pi1L2`, 10.711065792 → 10.711066841)]. The letter-free parts move by up to 0.28,
+     0.41, 0.40 and 0.11 % on single query cells, but at W's cell the lead is 𝔨_rec, which moves by 8·10⁻¹³ to 2.4·10⁻⁶
+     relative there, and C_S^h, which moves most, sits 0.16 to 0.48 decades below it.
    - **W-L2's lowest W and the joint run**: W-L2's final setting, re-run with the fixed files at the present pin's leaf
      and the rule row's on the evaluator's rates (PROVED in W-L2's sense, on its FLOAT inputs), moves the lowest W by
      +1.02·10⁻⁸ decades at both (11.402180706 and 11.402906106), the deep query by +1.19·10⁻⁷ and every refinement
@@ -116,6 +122,7 @@ Times are CPU-seconds on a shared machine.
 | copies of those four files, identical md5: `S/wpf/pb`, `S/rwpf/code/pb`, `S/rwpf/code_fix/pb`, `S/wdec/pb`, `S/rwdec/code/pb`, `S/rwdec/code_fix/pb`, `S/wl2/code/pb`, `S/rwl2/code/pb`, `S/rportb/code`; `S/rig5w` (cs.py, entry_pi2.py) | the same | approximant's R | the same |
 | `wdzeta.py` 113, 201 and `wdingr.py` 30 (c6466004, 4b6eef2c) in `S/wdec`, `S/rwdec/code(_fix)`, `S/wl2/code`, `S/rwl2/code` | z, z̲ for W-DEC's ζ and the 𝔲₀ ingredients | approximant's R | W-DEC's and W-L2's proved W |
 | copies of cpl.py 39db23ad in `S/cplrun/code` and `S/wpcpf/code` (another package's) | as cpl.py | approximant's R | whatever reads cpl's bulk from them; WP-CPF's notes say its ℱ does not depend on z, z̲ |
+| [R-WP-Z M1] WP-CPL's original tree `S/wpcpl/code` and R-WP-CPL's copy of it `S/rwpcpl/orig/code` (cpl.py 6ed29f61 559–566, cplmod.py 9b03fb52, bfloat.py d59245cf, lfcmp.py 0867e43d); R-WP-CPL's `S/rwpcpl/code_fix` (cpl.py 39db23ad 560–567, cplmod.py 2367c21d); the copies of bfloat.py d59245cf and lfcmp.py 0867e43d beside cpl.py in `S/cplrun/code` and `S/wpcpf/code` | as cpl.py, bfloat.py, lfcmp.py | approximant's R | WP-CPL's own printed enclosure and precision figures (WP-CPL §4, made with 6ed29f61 and R-WP-CPL's 39db23ad); nothing downstream. None of these trees may serve as the store's D |
 
 The sweep that found these: every `.py` under S (depth 5, below 2 MB) with a weight line of the form `lR = Rr.log()`,
 `lR = S['R'].log()` or `lR = Rj.log()`, and every reader of `final3_s*.json`. In PORT-B the other files that mention
@@ -153,9 +160,11 @@ Why R_s and not another (u, v) function:
   enclosures now enclose the evaluator's quantities.
 - **It is smooth and bounded away from 1 on D̄.** For u ≤ −1 the right side of eq:tl5-seed-radius is ≥ 0, so R_s ≥ 1,
   with R_s = 1 only at u = −1; u* ≤ −1.1 keeps it strictly above 1, and R_s is real-analytic there (lem:tl5-seed (b)).
-- **A reviewed rigorous implementation exists.** `prodbg.py` (0cb8e30e, R-PROD's) encloses R_s on a cell as a TMK by a
-  Newton step with outward rounding (`seed_tmk`) and as BJets with its (u, v) derivatives (`seed_jets`). WP-Z copies its
-  three functions verbatim (lines 596–650) into `seedr.py`; selftest C1 checks the copy byte for byte.
+- **A reviewed rigorous implementation exists.** `prodbg.py` (0cb8e30e, R-PHI-G's fixed module [R-WP-Z n1: the original
+  named an R-PROD, which does not exist; R-PHI-G read `seed_tmk` and `seed_jets` in a55e57a0, whose lines 596–653 are
+  byte-identical to 0cb8e30e's]) encloses R_s on a cell as a TMK by a Newton step with outward rounding (`seed_tmk`) and
+  as BJets with its (u, v) derivatives (`seed_jets`). WP-Z copies its three functions verbatim (lines 596–650) into
+  `seedr.py`; selftest C1 checks the copy byte for byte.
 
 How it enters the code: - **cpl.py.** `side_quantities` takes `Rj = SR.seed_jets(Ut, Vt, uj, N)[0]` in place of the
 approximant's `F['R']` (or `Fs['R']` on side B). Everything after it (z, z̲, Z, C.cov(Z), the diagonals) is unchanged.
@@ -228,11 +237,13 @@ full = False), recomputed at these parameters (`chk/l0.py`, 49.8 CPU-s, 812 MB; 
 | (2, D_A) | 6.0192533459 | 6.0192533459 | 0 | 6.019379 (+1.3·10⁻⁴) | 6.019379 |
 | (2, D*) | 10.9816978395 | 10.9816978395 | 0 | 10.976410 (−0.0053) | 10.976409 |
 
-The (u, v) weights reproduce final3's L0 bit for bit in all four cases, so G0 optimised exactly the weights the ruling
-asks for, and the parameters and the LP's rates stand as they are. No LP was re-run: the condition for a re-run (rates
-no longer admissible, or clearly worse) cannot arise when the rates are the same rates. The old weights would have
-given a different L0 (up to 0.032 decades lower at (1, D*)); that is the measure of how far WP-CPL's enclosures had moved
-from the parameters' own problem. Selftest C8 repeats this for seed 1, with k_o + 0.01 as the control.
+The (u, v) weights reproduce final3's L0 bit for bit in all four cases, so final3 evaluated its objective on exactly
+the weights the ruling asks for, and its search (final3.py 42, `D0.optimise`, Nelder–Mead, 40 evaluations) ran on them
+too [R-WP-Z n4: the reproduction shows the plumbing, not that the parameters are optimal], and the parameters and the
+LP's rates stand as they are. No LP was re-run: the condition for a re-run (rates no longer admissible, or clearly
+worse) cannot arise when the rates are the same rates. The old weights would have given a different L0 (up to 0.032
+decades lower at (1, D*)); that is the measure of how far WP-CPL's enclosures had moved from the parameters' own
+problem. Selftest C8 repeats this for seed 1, with k_o + 0.01 as the control.
 
 ## 5. The effect, case by case
 
@@ -434,7 +445,14 @@ depend on W at all (computed from `h/out_wpz.json`).
 
 All in `S/wpz`. Each differs from its original at the weights only (selftest C9 checks this for the ten PORT-B and
 W-L2 files: every removed line is the `lR = …` line and every added line calls `wz.logR`). Originals are read only and
-untouched.
+untouched. [R-WP-Z m3: C9 does not read logR's arguments: an added line `logR(Rr, Vt, Ut)`, or one that brings
+`Rr.log()` back on the same line, passes it. R-WP-Z read the ten diffs: every added line is
+`lR = __import__('wz').logR(Rr, Ut, Vt)` or `…logR(S['R'], Ut, Vt)`, with Ut, Vt the cell's own u and v (every caller
+passes `F, Xt, Ut, Vt` from `cell_jets_tmk_shared`).] [R-WP-Z m4: no check of this package runs cpl.py's side B (C2's
+third point uses side B for seed_jets only). R-WP-Z ran it (`S/rwpz/mine/sideb.py`, 41.8 CPU-s, 264 MB): at k = 12
+about the four precv centres moved to x = +0.5, and at x = 0.995 for 1S and 2S, the side-B enclosures (the ten B
+entries, Eo_3, Ei_3, Eo_0, Ei_1, sqcO3, T_lo) hold the fixed bfloat at all 27 points, and cpl's side-B div 𝒵 holds
+bfloat's remark value.]
 
 | file | md5 | original (md5) | change |
 |---|---|---|---|
@@ -468,7 +486,7 @@ not involve the weights. - **𝔅's enclosures against bfloat at the test cells*
 | check | claim | negative control (must fail, and does) |
 |---|---|---|
 | C1 | seedr.py's functions are prodbg.py 596–650 verbatim | a one-character change is caught |
-| C2 | seed_jets encloses sources.seed's R, R_u, R_v on 2⁻²⁰ cells at 3 points; its ∂_xR is exactly 0 | the seed enclosure does not hold the approximant's R at the 1S node of largest change (R/R_s = 0.844); the approximant's jet has ∂_xR ≠ 0 |
+| C2 | seed_jets encloses sources.seed's R, R_u, R_v on 2⁻²⁰ cells at 3 points; its ∂_xR is exactly 0 | the seed enclosure does not hold the approximant's R at the 1S node of largest change (R/R_s = 0.844); the approximant's jet has ∂_xR ≠ 0 [R-WP-Z n2: on the third cell, (0.5, 0.9, 0.3), not the 1S node's. n3: C2 catches a 10⁻⁵ relative error in R_u or R_v and not a 10⁻⁹ one (the cell's own variation); C5 cannot see a seed_jets error, since both its routes use seed_jets] |
 | C3 | WPE's 1S dump z̲ = the seed z̲ at all 26,640 nodes (8.9·10⁻¹⁶) | the approximant's z̲ misses the dump by 34 % |
 | C4 | FLOAT covariant div 𝒵 = remark's formula, 3 points, 10⁻¹⁴ | old weights: the difference is b ∂_x z̲ ≠ 0 |
 | C5 | PROVED: cpl.py's div 𝒵 − remark contains 0 (1S, 2⁻¹⁶): [−3.96, 3.96]·10⁻¹² | old weights: [−1.1205, −1.1203]·10⁻², excludes 0 |
@@ -477,7 +495,7 @@ not involve the weights. - **𝔅's enclosures against bfloat at the test cells*
 | C8 | L0 at final3_s1's parameters with the (u, v) weights = final3's stored L0 exactly (D_A, D*) | k_o + 0.01 gives another L0 |
 | C9 | the ten fixed PORT-B and W-L2 files differ only in the log R line; wz.logR('approx') is Rr.log() bit for bit; wz.logR('seed') encloses log R_s | the old log R does not enclose log R_s there |
 | C10 | cplmod's PIN holds all 21 files | a PIN naming the old cpl.py md5 does not hold |
-| C11 | the re-run records: WPF's four cases keep their W cell and query-level cell counts, W-L2's two finals their covers, W cell and `covq` cells; W moves by at most 1.1·10⁻⁶ (WPF) and 3·10⁻⁷ (W-L2, every stage) | the same comparison against another case's record fails (WPF 2A against 1A, W-L2's rule row against the present pin) |
+| C11 | the re-run records: WPF's four cases keep their W cell and query-level cell counts, W-L2's two finals their covers, W cell and `covq` cells; W moves by at most 1.1·10⁻⁶ (WPF) and 3·10⁻⁷ (W-L2, every stage) | the same comparison against another case's record fails (WPF 2A against 1A, W-L2's rule row against the present pin) [R-WP-Z n3: a gross control; R-WP-Z's perturbations, W + 2·10⁻⁶, one query level with one more cell, the W cell moved by one width, each fail it as they should] |
 | C12 | every W of the joint run's spec is the rounded-up W of its source; the output has W-L2's pins, bindings, A1, F1 and printed margins in all 33 entries; H re-run on the rule row reproduces (−21.05, −21.31), margin 0.6838 | the rule row with W + 0.002 decades: pin_ρ_t falls to −21.06 |
 
 ## 7. What each downstream package must rerun
@@ -487,20 +505,56 @@ not involve the weights. - **𝔅's enclosures against bfloat at the test cells*
    md5 in cplcheck:
    `D=<a copy of S/wpz/run/code>  # cplmod.py 2d86d7ddae457d524ffc2a8708bc6b09, cpl.py a0a5a88b, seedr.py b97e2e71`;
    `python3 $D/cplcheck.py $R cpl 2d86d7ddae457d524ffc2a8708bc6b09`. A `cplc` (couplings only) extra is value-identical
-   (fixprec, above), but its record names the old module md5. Whether cplcheck accepts that alongside a new `cplb` is
-   WP-D's call; redoing it costs about 100 CPU-s per s1x-sized store. On the long run's store the module's pass has not
+   (fixprec, above), but its record names the old module md5. [R-WP-Z m5, measured on a fresh s1x copy: beside a new
+   `cplb`, an old `cplc` fails `cplcheck … cplc 2d86d7dd…` (one problem: the registered md5) and passes only with the
+   old md5 or with no md5 at all (cplcheck checks the md5 only when it is given); `wpd.py addq … cplc` with the new
+   module is refused ("extra cplc was written by a module of md5 2367c21d…"), config.json unchanged; `wpd.py verify`
+   does not read module md5s. So a store holding an old extra must have that extra removed (its config entry and
+   sidecars) or the new module added under another name, and cplcheck must always be given the md5.] Redoing it costs
+   about 100 CPU-s per s1x-sized store. On the long run's store the module's pass has not
    been made (STATUS, 07:46 UTC); when it is, at the time R-WP-CPL set (refinement done, workers stopped, before
    `finish`, one pass at a time), it must be the fixed module, and wherever the module's md5 is named (cplcheck's
    argument, the run's configuration) it becomes 2d86d7ddae457d524ffc2a8708bc6b09. `S/cplrun/code` and `S/wpcpf/code`
-   hold the old cpl.py 39db23ad; WP-CPF's notes say its ℱ does not depend on z, z̲.
+   hold the old cpl.py 39db23ad; WP-CPF's notes say its ℱ does not depend on z, z̲. [R-WP-Z: checked: cpf.py uses
+   cpl.py's helpers (EB, PF, tein, gram_top, bulk_weights, word_plan, LETTER, to_frame), which are byte-identical in
+   39db23ad and a0a5a88b, and never `side_quantities`; its z is D Z of the Killing fields.]
+
+   [R-WP-Z] The pass on p1A, after its DONE.json, in R-WP-CPL's order (WP-CPL §5), every job with the brief's prefix
+   (`echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj;`, nice 19, one BLAS thread,
+   PYTHONDONTWRITEBYTECODE=1, only with more than 4,000 MB available), one addq per store at a time, with `wpd_run.sh
+   status` showing no worker, no retol pending and the pack not made, and never `python3 -O`:
+
+   ```
+   S=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad; R=$S/wpdp/runs/p1A
+   D=<a new directory, kept for the life of the store>; mkdir -p $D && cp -a $S/wpz/run/code/. $D/
+   M=$D/cplmod.py
+   bash $S/wpdp/run/wpd_run.sh status $R      # no worker running; a "DONE:" line
+   test -f $R/DONE.json || exit 1
+   test "$(md5sum < $S/wpdp/wpd.py | cut -c1-32)" = 1477e3e67e2d9cec31da0fd2adf4995b || exit 1   # v1: before WP-L4's install
+   test "$(md5sum < $M | cut -c1-32)" = 2d86d7ddae457d524ffc2a8708bc6b09 || exit 1   # cpl.py a0a5a88b, seedr.py b97e2e71
+   WPCPL_RUN=$R WPCPL_NAME=cpl timeout 5900 nice -n 19 python3 $S/wpdp/wpd.py addq $R cpl $M both
+   #   repeat until "extra cpl: 0 chunks written"
+   python3 $D/cplcheck.py $R cpl 2d86d7ddae457d524ffc2a8708bc6b09
+   python3 $S/wpdp/wpd.py verify $R      # then R-WP-L4's step 4 onwards (notes/reviews/R-WP-L4.md 88-126)
+   ```
+
+   The module's PIN (21 files) is checked when cplmod is loaded, so a copy that is not byte-exact refuses. The fixed
+   module changes nothing in the order against WP-L4's patch: it differs from 2367c21d only in cpl.py, seedr.py and the
+   PIN's entries for them, with the same engine entries and the same `_engine_check`; WP-L4 patches wpd.py, not the
+   module. R-WP-L4 (notes/reviews/R-WP-L4.md 88–134) puts this addq after both workers exit at DONE.json and before
+   WP-L4's install, under v1's wpd.py, and leaves D and CPLMD5 as variables; R-WP-Z confirms D = a copy of
+   `S/wpz/run/code`, CPLMD5 = 2d86d7ddae457d524ffc2a8708bc6b09.
 2. **WPE and WPE-K.** Nothing to rerun. When R2 and Lemma 8 are run on WP-D's enclosures, they must be the fixed
    module's.
 3. **PORT-B and every copy of its four files** (the list in §1.1). Replace them with the fixed copies (or apply the
    one-line change with `wz.py` and `seedr.py`). Any PORT-B output that went into a proved W must be recomputed, which
    WPF, W-DEC and W-L2 do by running.
 4. **WPF.** Its proved W changes by at most 1.05·10⁻⁶ decades (§5.4), already rerun here. If WPF's text is kept, the
-   only printed change is (2, D_A): 10.711045 → 10.711046, and its differences +0.7977 and +0.8647 do not change at four
-   decimals. The outputs are in `S/wpz/wpf/out/wpfrun_s{1,2}_{A,S}.json`.
+   printed changes are at (2, D_A): 10.711045 → 10.711046 (WPF.md 860, 1315), and [R-WP-Z m1] the PORT-B-factor row
+   10.711066 → 10.711067 (WPF.md 861); the differences +0.7977 and +0.8647 do not change at four decimals. WPF's
+   interim 4-level (1, D*) figures (WPF.md 1032–1033), 18.701343 and 18.701418, were not rerun here; R-WP-Z reran
+   them (three query levels, as WPF's `out/q3_*`): +3.17·10⁻⁹ each, unchanged at six decimals, cover and query cells
+   the same. The outputs are in `S/wpz/wpf/out/wpfrun_s{1,2}_{A,S}.json`.
 5. **W-DEC.** Its proved W (lowest 11.591370) was made with the old pb, wdzeta.py and wdingr.py. W-L2 supersedes it at
    both leaves; if W-DEC's figures are to stand on their own they must be rerun with the fixed files. Not run here; the
    size is estimated by W-L2's (§5.5).
@@ -516,8 +570,13 @@ not involve the weights. - **𝔅's enclosures against bfloat at the test cells*
 7. **WPH.** Nothing on the records. A re-pin with proved W is W-L2's joint run.
 8. **WPP.** Nothing now. A proved run must take its C_S, C₁ and 𝔨_rec from the fixed PORT-B, and 𝔣₀, 𝔣₁, 𝔣₂ when built
    must use the (u, v) z̲.
-9. **WP-CPL's report** says the weights are WPE's. With the fixed module that is now true; of the module it reviewed it
-   was not (§1). That is a sentence for the reader of WP-CPL's report, not a rerun.
+9. **R-WP-CPL** [R-WP-Z m2: the original said "WP-CPL's report"] says the weights are WPE's (R-WP-CPL.md 143, M4 "Wider
+   effect", and STATUS.md 301–302, which STATUS 338 already corrects), and WP-CPL's report, in R-WP-CPL's
+   restatement, says "the evaluator's weights depend on x through R" (WP-CPL.md 187, 548; R-WP-CPL.md 128–129). Of
+   the module R-WP-CPL reviewed, the x-dependent weights were cpl.py's, not the evaluator's, and not WPE's (§1); with
+   the fixed module the weights are WPE's. A correction recorded beside R-WP-CPL, not a rerun. WP-CPL's §4 precision
+   figures for the entries that carry the weights (B_0_3, B_1_3, B_3_3, Ē) describe the old module; the binding ones
+   (B_0_2, B_1_2, B_2_2, B_2_3) do not involve the weights.
 
 ## 8. Costs
 
