@@ -97,6 +97,60 @@ question, criterion and stop, its result deciding whether the next one runs.
 Asked whether seed 1 on D* should be computed and certified too (under the rule it is a question of cost, not of reach),
 the author: "Yes, include it". So all three cases are certified: seed 1 on D_A and on D*, seed 2 on D*.
 
+## 2026-12-12: the weights of the energy identity are functions of (u, v)
+
+The text takes the weights z and z̲ of the energy identity to be functions of (u, v) (def:tl5-hf-current), and the
+remark's formula for div 𝒵 is exact for those. The evaluation's weights were built from the approximant's R, which
+depends on x (R-WP-CPL, M4). Asked whether to keep the text and make the weights functions of (u, v), or to widen the
+definition, the author chose to **keep the text: the weights are functions of (u, v)**. The text is unchanged; the
+evaluation's weights, the bulk matrix 𝔅 and the rates are rebuilt to match (WP-Z).
+
+## 2026-12-11: element files are moved to the checkpoint branch, not deleted
+
+Free disk had fallen to 3.6 GB, and each later production segment needs about 1.6 GB at its end beside the reference
+rerun's 2 GB checkpoint. Asked whether the local copies of the element files of segments 0 and 1 (1.64 GB, both on the
+checkpoint branch) could be deleted, the author answered: **instead of deleting files, move them from the local disk into
+the repository**, so that they can be used for verification if need be. Each element file is already pushed to the
+never-merged checkpoint branch in 95 MB parts with their checksums, so a move is: check that the branch on GitHub holds
+the file (its head is the pushing clone's, the parts check against their checksums, and the concatenated parts give the
+file's recorded checksum), then remove the local copies (the file itself, and the clone's working copy of the parts,
+which later commits keep in the branch). Segments 0 and 1 were moved so on 2026-12-11, and the production's finishing
+step now moves each later segment's element file the same way, never removing anything unless every check passes. The
+final assembly reads the element files, so they are restored from the branch before it runs.
+
+## 2026-12-04: the reference rerun and the production share the cores; element files pushed
+
+Asked, after PROD-PREP costed the production of (1, D_A) at about 31 hours on four cores (the same as the reference
+rerun s1C_r), whether production, the reference, or both should have the cores, the author chose **both, sharing the
+cores** (two threads each, equal priority). Asked whether the production's element files (1.14 GB for segment 0, 2.16 GB
+for the case) should be pushed to the never-merged checkpoint branch beside the hand-offs, the author chose **push them**
+(in 95 MB parts).
+
+## 2026-12-04: the certificate targets are to be proved, not sampled
+
+Appendix C's targets come from the continuation theorem's constants, which the evaluations (G0…) compute as suprema
+over grids of sample points. Asked how the targets should be established (proved rigorously by interval evaluation of
+the constants over the whole domain, grid values with a stated margin, or later), the author chose: **prove them
+rigorously.** The targets marker of Appendix C ([[pending:computational-appc-targets]]) stays open until a rigorous
+evaluation bounds every constant the targets use.
+
+## 2026-12-05: the cores after production segment 0: production, then the K₃ cover
+
+RIG-LIE2 (notes/reports/RIG-LIE2.md) costed the cover that proves K₃ below its threshold in every case at 26-130
+core-hours per seed: 25-55 hours for both seeds on four free cores, but hundreds of hours at the share a nice-19 job
+gets beside the two long runs. Asked how the four cores should be shared once production segment 0 ends, the author
+chose **production, then the cover**: the reference rerun s1C_r keeps its share; on the other cores production
+segments 1-5 run after segment 0, and then the cover. The alternatives offered were the cover first on all four cores
+(s1C_r frozen and production held) and the cover before production beside s1C_r.
+
+## 2026-11-28: where the runs' hand-off files are kept
+
+Each Zeno segment of the production runs ends with a hand-off file (the exact solution on its last line, from which
+the run restarts): 32-65 MB each, about 750 MB over the three cases (I-RULE). Asked where they should be kept (a separate
+checkpoint branch never merged, this branch, or local disk only), the author chose a separate branch: the hand-offs are
+pushed to a dedicated checkpoint branch that is never merged, so main and the paper's PR stay small, and which can be
+deleted once the runs are certified. The author's choice of that option is the permission to push to that branch.
+
 ## Earlier decisions in this segment
 
 - Admissible points (P-ADM): the cap h <= 10^-6 is removed from the definition; the lower bounds on d state it as an

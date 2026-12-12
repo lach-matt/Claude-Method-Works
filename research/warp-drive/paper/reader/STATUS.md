@@ -2,6 +2,746 @@
 
 **Final build (2026-11-20).** Every chapter CONFIRMED. PAPER.md assembled (4,579 labels, 0 problems; paper lint 0 hits; md5 ed137936047ddf5c5bd45a2fe9fe4fa3); PDF 1,948 A4 pages, no element over the measure, committed as research/warp-drive/paper/pdf/FIVE-DIMENSIONAL-VAIDYA-READERS-EDITION.pdf.
 
+## Work in progress (2026-12-11, resumed at 05:40 UTC after the weekly pause)
+
+**Merged since the resumption** (chapter 87: 12,077 lines, md5 134adfed, 5,511 labels, 661 crosswalk rows; lint 0 hits;
+assemble --check 0 problems; the in-memory check [] 0):
+- sec:tl5-hftheta (Section 57.37, round 23, P-GRD23): the thresholds, thm:tl5-hftheta4 and thm:tl5-hftheta;
+- sec:tl5-hfxi (Section 57.38, P-RIG0): the honest conversion of the residual and the constants, stated for a proved
+  evaluation;
+- lem:tl5-hfxi-theta (Lemma 57.305, P-XITH): sec:tl5-hfxi extended to the round-23 theorems;
+- sec:tl5-hfphi (Section 57.39, P-RES2): the Lie derivatives of the residual bounded component by component,
+  lem:tl5-hfphi-residual;
+- sec:tl5-hfpi (Section 57.40, round 24, P-GRD24): the direction-resolved first-order step, thm:tl5-hfpi4 and
+  thm:tl5-hfpi;
+- sec:tl5-hfomega (Section 57.41, round 25, P-GRD25, reader R-P-GRD25: 0 M, 1 m, 5 n, fixed copy adopted): the
+  zeroth-order step through the leaves (level six) and the level-four products against their energies, thm:tl5-hfomega4
+  (for every choice of options; containment for an admissible choice) and thm:tl5-hfomega. Gains (s1 D_A / s2 D_A /
+  s1 D* / s2 D*): level six +0.209 / +0.134 / +0.065 / +0.029; level four +0.384 / +0.304 / +0.117 / +0.036 for the
+  free choice, +0.248 / +0.170 / +0.117 / +0.036 for the admissible one.
+- sec:tl5-hflambda (Section 57.42, round 26, P-GRD26, reader R-P-GRD26: 0 M, 0 m, 2 n, fixed copy adopted): the column
+  of ∂_γ through its Gram matrix (both levels), the level-four remainders of 𝔛₁ under one supremum and a choice of
+  options admissible in products, and υ in [9 − √79, 7] at level six; thm:tl5-hflambda4 and thm:tl5-hflambda. Gains
+  (s1 D_A / s2 D_A / s1 D* / s2 D*): level four +0.152 / +0.234 / +0.009 / +0.006, level six +0.002 / +0.005 / +0.009
+  / +0.006. After it every case is bound by the recovery entry (𝔨_rec at level four, 𝔐^(2) at level six) or, at level
+  four D_A, lies within 0.022 of it; the remaining room there is S_F's.
+- sec:tl5-hfaleph (Section 57.43, round 27, P-GRD27, reader R-P-GRD27: 0 M, 2 m, 1 n, fixed copy adopted): the products
+  of level four counted by the kinds of their factors (𝔰_P without its second-order term wherever Φ₁ is not a second
+  derivative; the count split in five by the kind of Φ₂), and at both levels the part of a word's couplings at its own
+  level taken on the Euclidean family of jets, with no Schur factor; thm:tl5-hfaleph4 and thm:tl5-hfaleph. Gains with the
+  inputs of round 26 (s1 D_A / s2 D_A / s1 D* / s2 D*): level four +0.100 / +0.339 / +0.022 / +0.009, level six +0.024 /
+  +0.006 / +0.039 / +0.016.
+- Upper integrals and 𝔲_M per slab (P-SLABTXT, reader R-P-SLABTXT: 1 M, 2 m, 1 n; confirming reader R2-P-SLABTXT: 0 M, 2
+  m, 1 n; its fixed copy merged at df59b2bb): the two gaps R-SLAB-G found, closed. The integrals over t and over a face
+  are upper integrals, by a paragraph after the proof of lem:tl5-hft-face (pointed to where the faces are defined) that
+  proves the three properties the proofs use and splits each bootstrap's bulk into a measurable part, a part bounded by
+  Tonelli and the part split by the face weights; this covers both the face numbers and the bounds at the point Λ, Λ_k,
+  Λ^R_k and λ_k, which the text leaves free. lem:tl5-hfxi-choices admits 𝔲_M as a function of τ₁ alone, constant on
+  finitely many intervals that cover its values. No statement, constant or pin changes.
+- No further round is planned (coordinator, 2026-12-06, from COMB27): in D* the targets are bound by 𝔰_* through the
+  recovery entry, for which SCOPE-L found no other construction, and in D_A the closing binds with 𝔰_* within 0.011
+  decade, so a sharper closing (SCOPE-L's S1 included) could gain at most that much.
+
+**Edited, not merged.** proofs/P-APPC2.md (Appendix C, 1,537 lines, md5 443c510e), its targets re-pinned once more,
+to round 27, at 5784fa86 (A-APPC4, reader R-A-APPC4: 0 M, 2 m, 7 n, fixed copy adopted): the closing conditions of
+thm:tl5-hfaleph4 at a stated free choice of options (Θ_Ω, U_Ω, and at each face the option of least evaluated 𝔜^Λ,
+whatever its 𝔜′), from COMB27's records with the proved inputs at grid points; no containment claimed. ϱ_t / f =
+10^(−20.47) / 10^(−20.62), 10^(−24.66) / 10^(−24.70), 10^(−27.53) / 10^(−27.70) for (1, D_A), (2, D*), (1, D*), and
+10^(−19.41) / 10^(−19.53) for (2, D_A): looser than the round-25 pins in both targets in every case, by 0.22 to 0.73
+decades. (2, D*) is pinned at the round-25 pins' own data (θ = 0.8125), not at the optimum: the same f, a ϱ_t looser
+by 0.034. Round 24's alternative pair for (2, D*) is withdrawn, the new pair being looser in both. The counts of
+(1, D_A) are now by segment, (9, 25) in segment 0 and (9, 50) in segments 1 to 5, with what was measured and what
+inferred stated; the D* cases stay provisional. The reader's two minor findings were over-strong wording (a lower bound
+stated as a maximum; an inferred figure labelled measured), fixed in the Placement. Its notes on the evidence led to
+corrections of segment 0's acceptance record (checkpoint branch, 588850b): four figures of the column-16 measurement,
+and the late defect of a cell found to shift by up to 1.4 decades when the cell before it ran with other counts,
+although its data differ only at 10⁻⁸⁰; hypothesis, not traced: the binary64 inner solve's roundings. The rule stays
+exact and reproducible; counts for the other cases should be measured with the production's own counts.
+
+**Constants proved, not sampled (S-RIG).** Proved: the caps on 𝔰₁ (RIG-S2, audited by RIG-AUD1), Λ^R_0 over D^κ in all
+four cases (RIG-COND), and the fast engine (RIG-FAST, audited by RIG-AUD2; its fixes adopted). Reports in notes/reports/
+and notes/reviews/.
+
+**Resumed (author's request, 2026-12-11).** The machine had restarted during the pause, its disk intact and its clock
+stopped at 2026-12-06 21:52 UTC, so neither run was alive and nothing was lost. The reference rerun was restarted from
+its checkpoint of 19:37 UTC on 2026-12-06 (the end of its fourteenth column, 420 cells, RESUME confirmed in its log),
+and segment 1 of the production from its 148 finished cell files (the rule resumes from checksummed cells); the watcher
+was restarted on it. The part of its fifteenth column done between the checkpoint and the stop is recomputed, about 2
+hours. WPF, WPP, WPE, WPH and PHI-F were relaunched at 05:42 UTC with their briefs, a resume notice and their own notes,
+each continuing in its own directory; WPF is to finish the remaining three cases and update its interim report in place,
+and WPE to keep every job under 2.5 GB. The pause's record stays on the checkpoint branch (commits 8ef9a58, c506acc,
+fb654a7, 567c516) as the restore point.
+
+**Done since the resumption.** WPF, all four cases (notes/reports/WPF.md, adopted from the fixed copy of R-WPF,
+notes/reviews/R-WPF.md: CONFIRMED WITH THE FIXED COPY; the reader reran validate, the selftests, the branch and bound
+and one proved-parts run, every key equal; one major finding, that the runs took 𝔤₁ = 1.0006, the text's only at (1,
+D_A), so at (1, D*), where the text's is 1.002, C_P⁰ was 6 × 10⁻⁴ decades below the text's; fixed in the code and rerun,
+no W moves by more than 2 × 10⁻¹⁶ decades; and one minor, two validation rows that were consistency checks, relabelled,
+with a selftest mutant moved to an independent row): every leaf of F3–F9 and G6 reproduces the evaluator to 5 × 10⁻¹⁵,
+𝔨_rec and W's node maximum reproduce the record exactly, and the text's W differs from the record by +0.0499, +0.0670,
+−0.0602 and +0.0036 decades in (1, D_A), (2, D_A), (1, D*) and (2, D*), each split into three measured terms (in D* two
+large ones cancel: the text's weight above the evaluator's, and the record's maximum at nodes outside D^κ). The proved
+letter-free parts raise W over the stub by +0.58, +0.80, +0.70 and +0.86 decades (upper bounds; the D* queries not
+converged at six levels). At (1, D_A) first: The interim report's reading of the evaluator's factor qm_ was wrong and is
+corrected: it is the leaf factor C_(E,0)(𝔶)/C_(E,0)(1,1), part of W, which the evaluator applies once at the end; the
+text-against-record difference (+0.0499 decades) is unchanged. With PORT-B's proved letter-free parts in place of the
+stub, the text's W at (1, D_A) rises to log10 W = 11.9285, +0.58 decades over the stub and +0.63 over the record, and
+every first-order quantity rises at the 1,000 nodes (by 0.08 to 0.59 decades), none falls: the evaluator's figures are
+point floats at its own per-node choices, PORT-B's are enclosures over cover cells, so neither is in error; the rise is
+not yet decomposed beyond PORT-B's own cell-to-point ratios (at most 0.045 decades). What this does to the margins is
+for WPH's aggregate. PHI-F (notes/reports/PHI-F.md, adopted from the fixed copy of R-PHI-F, notes/reviews/R-PHI-F.md:
+CONFIRMED WITH THE FIXED COPY, no major finding; the adopted code is the reader's fixed copy, whose selftest now asserts
+the fast path against the full one and rejects a scrambled Ball word, and whose values equal PHI-F's): the 𝒢^Φ inputs to
+𝒞_f now cost about 290 CPU-h over both seeds' 30,528 cells, against 1,440 (target about 520), by words of length two or
+more taken in Ball arithmetic, the eight q in one pass, one recomputation removed and the zero rows skipped in stage 2,
+under two lemmas with proofs; the fast path loosens 𝒢^Φ by at most 1.31 %. ρ⁻¹ is now the per-cell minimum of the two
+rigorous forms, never worse at the 54 cell and site pairs measured, and removes the t-width cliff (chart B, the 2⁻⁴ cell
+from ×6.8 to ×1.12). The μ = 1 run is estimated at 37 to 70 CPU-h. Every change is behind a switch whose old setting
+reproduces the adopted code. The remaining sites were measured in an addendum, appended to the report after its own
+confirm read (notes/reviews/R-PHI-F-addendum.md: CONFIRMED WITH THE FIXED COPY): the minimum was never above the old
+form over 288 more values, the fast path loosened the 2⁻⁴ cells by at most 0.28 and 0.46 %, and at today's load the μ =
+1 run costs 36 to 39 CPU-h and the case-μ run at most about 181 at the default widths; but doubling the t half-width
+costs a median ×1.13 at μ = 1 and up to ×1.81 at one site, so the default widths stand for both runs. The reader reran
+every changed path and figure: the old settings reproduce the adopted code bit for bit (2,856 values), the ρ⁻¹ tables
+and the t-cliff reproduce, and so do the fit and the 293 and 288 CPU-h; its two minor findings are a selftest that could
+not catch a fault in the Ball words (fixed) and a claim of bitwise equality across batch sizes that holds only to one
+ulp; and the μ = 1 range's factor of two is the day's load, not the kind of site, so the lower figure, about 37 CPU-h,
+stands. WPH (notes/reports/WPH.md, adopted from the fixed copy of R-WPH, notes/reviews/R-WPH.md: CONFIRMED WITH THE
+FIXED COPY, no major finding): H, the aggregate, the closing chain and the re-pin in exact interval arithmetic,
+reproduces COMB27's rule rows, same-floor rows and pins exactly in all four cases and at both c_r, with 61 selftests
+passing. Its finding that matters: in D_A the closing binds by only 0.011 decades, so a rise in W passes almost wholly
+into the targets. With WPF's proved letter-free W (+0.6314 decades over the record) the (1, D_A) pins fall from (−20.47,
+−20.62) to (−21.09, −21.24), A1 still holding (FLOAT: letters stub, other inputs the evaluator's); against the
+pre-flight's margin of 0.78 decades on ϱ at the production's element (2,1) at the rule row (less up to 0.27 for an
+allowance), little or nothing would remain. R-WPH measured it: the element targets move one for one with the ϱ pin, so
+element (2,1)'s margin falls from 1.26 to 0.64 decades at the present pin (0.37 after the allowance), and at the rule
+row's leaf, if the same fall applies there (W was not measured at that leaf), from 0.78 to 0.15 to 0.17 (−0.10 to −0.12
+after the allowance); the floor set by p = 52 keeps about one decade. Since the rise appears already at the nodes, where
+there is no cell width (0.08 to 0.59 decades per quantity), it comes chiefly from the proved code's choices against the
+evaluator's per-node optima (𝔲₀, the face form, 𝔶₀^h, 𝔥, 𝔰₁), and so may be partly recoverable; W-DEC was launched to
+decompose it, to check each choice's admissibility under the text, and to find the lowest proved W. Smaller findings:
+the evaluator's float 𝔰₁ misses the 𝔵 condition by up to 1.3 × 10⁻¹⁶ on 18 recorded entries (no pin moves); the
+pre-flight's rounding of a pin could round up by 10⁻¹¹ decades (none affected); the appendix does not state how the
+closing's budget is split, so H takes it as an explicit policy. R-WPH's three minor findings: the cause of the 𝔰₁ excess
+is the float 𝔰₁ itself on all 18 rows (the tolerance acts on 15); the claimed agreement "within 4 ulps" was not
+established and is restated after a 60-digit comparison (largest residual 1.07 × 10⁻¹⁴; no row or pin moves); and the
+selftests' list of what they do not cover was incomplete. WPP (notes/reports/WPP.md, adopted from the fixed copy of
+R-WPP, notes/reviews/R-WPP.md: CONFIRMED WITH THE FIXED COPY): the products P1–P4 and the coefficients M4 (𝔞_o, 𝔞_i and
+the four 𝔟's) in Ball arithmetic behind SLAB-G's provider interface; with the evaluator's own inputs all 119 quantities
+contain the evaluator's value at every node in all four cases (worst relative difference 3.7 × 10⁻¹⁴), and every
+difference left is the evaluator's choice, each on the safe side: its 𝔤₁ = 1.02 where the text has 1 + 2𝔰_♭ (the text's
+lowers C_P⁰ by about 1.9 %), and 𝔵^ψ and 𝔵^ψ_q taken as maxima over the run rather than at the chosen point. Three of
+its forms are readings rather than quotations (𝔨_B as max(𝔷, 𝔤₁), 𝔮_(jj′) by its bound 𝔮^Ξ, the P3 items as the
+coefficient triples of the proof of thm:tl5-hfaleph4), which the evaluator shares, so the reader judges them against the
+text. Decided by the coordinator (the author may overrule it): the proved evaluation uses the text's 𝔤₁ = 1 + 2𝔰_♭ in
+every case. The proved S_F at K = 50 with WPP in the loop takes 210 to 400 CPU-s a case, projected to 0.3 to 0.7 CPU-h
+at K = 200. The reader reran the selftest, the validation in all four cases and the end-to-end S_F at (2, D_A), every
+figure equal, and found nothing FLOAT labelled PROVED. Its one major finding: the provider's per-request path cached
+builds under the address of a cell set it did not keep, so a new set at a reused address could get the old set's values
+(43 wrong answers in a test of 60 short-lived sets); no reported figure is affected, and the fix, adopted, gives none
+and leaves the selftest unchanged. Its minor findings: the sign of the 𝔵^ψ difference is certain, not likely, since the
+run's maximum includes the chosen point; the reading of 𝔨_B also needs 𝔨_B ≥ 𝔤₁, which holds at every node (𝔷 ≥ 2.83)
+but wants one sentence in def:tl5-hfaleph-constants, and forming 𝔮 by 𝔮^Ξ wants a clause at the end of (a) of its lemma,
+both noted for the text; and the cost projection, scaled by new cells rather than refinements, gives about 0.3 to 1.4
+CPU-h at K = 800 against 1.1 to 3.6, with the store at 0.2 to 1.1 GB. WPE (notes/reports/WPE.md, adopted from the fixed
+copy of R-WPE, notes/reviews/R-WPE.md: CONFIRMED WITH THE FIXED COPY): the rate test of def:tl5-hf-rates for (𝔅_N,
+E_o^N, E_i^N), measured in float on the stub, and the proved per-cell test built. Every figure is FLOAT and none is a
+bound. Read as the text reads the rates (at τ, with the tilt, on D^κ), the evaluator's own rates fail at the nodes in
+three cases of four (λ_max 1.067, 1.110, 0.999, 1.112), because a_i is not monotone and the remark on nondecreasing
+rates does not apply; re-solved as piecewise-linear functions of τ they pass at the nodes in all four, with almost no
+slack (λ_max 0.99878, 0.99540, 0.99635, 0.99909). The finding that matters: the rates of that node program fail between
+the nodes in every case (sup λ 1.049, 1.093, 1.146, 1.176), so rates taken from it and tested on cells, as SCOPE-R
+planned, cannot pass at any refinement. The cause, as the reader corrected it, is the program's knots, not fitting at
+nodes as such: it puts its knots at the v-nodes but constrains the rates at τ₂ = v_j + κ(u_i + 10), so it pushes knots
+down that enter only through interpolation weights, and a_i becomes a sawtooth; the evaluator's rates in its own reading
+pass between the nodes on the stub. The direction holds under four models of the data between the nodes, the size does
+not. Fitting the rates on the cells of the cover instead passes the per-cell test on every cell by construction (0
+failures over 3,233 to 22,656 cells, at depths 1 and 2, in all four cases), at a cost in φ of 12 to 15 % over the node
+rates at depth 1 and 6 to 8 % at depth 2, roughly halving as the cell side halves. Through the evaluator, the depth-2
+rates move f by −0.195, −0.165, +0.122 and −0.159 decades and ϱ by −0.320, −0.274, +0.122 and −0.159 (in D_A the rule
+raises x one level), and a 1 % rate margin costs 0.031 to 0.086 decades more; depth 3 would recover about 0.08 to 0.29
+decades of f (estimated). So the proved rate test turns on how small WP-D's cells are and how tight its enclosures are,
+and at (1, D_A) its cost adds to the rise in W. WP-D must hand over, per cell and leaf piece, 43 upper ends (27 in the
+reduced form) and 6 lower ends, the m = 0 ones tight, on a cover that reaches u* (the evaluator's grid stops 0.023 short
+in D_A). Costs: 105 to 229 CPU-s an evaluator run (at most 1.85 GB), 1.3 ms a cell for the per-cell test, and about
+40,000 cells per 2.5 GB job for the fit (estimated), so a uniform depth-3 cover needs several jobs or an adaptive one.
+The reader re-derived the md5s, both node margins, the selftests, the four sup λ with its own code, the cell fits and
+their costs, and the evaluator run at (1, D_A) with the depth-2 rates, all equal. Its one major finding: the per-cell
+test took the rates' minima over binary64 roundings of each cell's exact τ-range, so in about a fifth of the cells they
+exceeded the true minimum by up to 1.3 × 10⁻¹⁵ relative and were not proved lower bounds; the fix (adopted) takes them
+exactly and changes no figure. Among its minor findings: κ = κ′ = 1/100 is the evaluator's choice, the text leaves κ, κ′
+in (0, 1/4]; a remark of the text admits the evaluator's untilted reading for the linear proposition but not for the
+rate hypothesis; and the fit on cells has no selftest yet. Since the failure is the knots', a node program with knots
+where it constrains might cost less than the fit on cells; that was not measured. W-DEC (notes/reports/W-DEC.md, adopted
+from the fixed copy of R-W-DEC, notes/reviews/R-W-DEC.md: CONFIRMED WITH THE FIXED COPY): the proved W's rise at (1,
+D_A), +0.6314 decades over the record, splits exactly into five steps: the record's maximum node outside D^κ (−0.109)
+and the text's φ in place of the evaluator's (+0.090), both WPF's findings about the record; PORT-B's choices and
+letter-free parts at the nodes (+0.358); PORT-B's face tables (+0.047); and the query's cells (+0.245). All of the node
+part is first order: PORT-B reuses its zeroth-order forms with ℓ_γ = 0 where the evaluator has its own forms with L per
+face (+0.217), a coarse 𝔷′ and 𝔯_♯ table (+0.105), and one s_u for 𝔲₁ (+0.034); 𝔲₀, t, the zeroth-order forms, 𝔥 and 𝔤₁
+move W by at most 10⁻⁴, since 𝔨_rec leads at the W node. Every evaluator choice is admissible under the text. New proved
+choices, each behind a switch whose old setting reproduces WPF bit for bit and each selftested with a negative control
+(order-2 enclosures per cover cell near u*, interpolant factors on 𝔲₀ and 𝔲₁, 𝔶₀^h = 10⁻⁶μ⁻², a refined cover), bring
+the lowest proved W to 11.5914 at WPF's leaf (+0.294 over the record, −0.337 against WPF) and 11.5887 at the rule row's
+leaf (+0.295 over its record), where it settles: refinement stops lowering it after four rounds, and what remains above
+the node floor is the corner's 𝔨_rec, not cell width. With it, by WPH's relation and the evaluator's rates (FLOAT), the
+(1, D_A) pins are (−20.76, −20.91), 0.29 decades below the printed ones; element (2,1)'s margin is 0.97 decades at the
+present pin (0.70 after R-PHI-C's allowance, 0.65 with WPE's depth-2 rate cost, 0.38 with both), and 0.49 at the rule
+row's leaf (0.22 after the allowance, and below zero if WPE's rate cost applied there in full; it was not measured
+jointly). The largest lever left is a first-order family with L per face, worth 0.07 to 0.15 decades at the nodes and
+not yet in the proved code. At (2, D_A) the same choices explain the rise (+0.86 over the record) with the same anatomy.
+A leaf costs about 2,256 CPU-s from nothing and 673 more for a second, at most 1.04 GB. The reader reran the selftests,
+the final stage of the lowest W (equal to the last bit) and the targets, and checked every choice against the text: all
+admitted. Its two major findings: the ζ₁ bounds on 𝔲₁ were rounded to nearest rather than outward (fixed, adopted; W
+unchanged to the last bit), and the report called the lowest W a proved bound with every factor enclosed, when the
+letters, couplings, rates and leaf scalars in it are still FLOAT, so it is proved only in WPF's sense. Among its minor
+findings: the split of the node part depends on the order of the switches (switched first order first, the zeroth-order
+choices take 0.219 of the 0.358 and the first-order family only 0.009), so "all of the node part is first order" holds
+in W-DEC's order only; and with every cost counted at the rule row's leaf (the lowest W, R-PHI-C's full allowance and
+WPE's depth-2 rate cost, added as separate shifts) the margin there is −0.10 decades, +0.17 without the allowance (FLOAT
+throughout). A joint run through H, with the lowest W and the rates together, is what would settle the sign. WPE-K
+(notes/reports/WPE-K.md, adopted from the fixed copy of R-WPE-K, notes/reviews/R-WPE-K.md): rates for package E built by
+a linear program in τ constrained at every vertex of the grid and knot lines, with knots where the node program's
+binding constraints read. On their own adaptive cover (23,324 to 50,239 cells, down to depths 5 to 9) they pass the
+per-cell test on every cell in all four cases, with Φ at or below the node program's and 6.5 to 8.0 % below the
+cell-fitted rates at depth 2. Through the evaluator at (1, D_A) they gain 0.057 decades in f and ϱ against its own
+rates, and with a 1 % margin 0.021, where the cell-fitted rates lost 0.195 and 0.320; the reader adds that the gain
+includes the strip [u_N, u*], which the new rates carry and the evaluator's do not, so like for like it is about 0.09
+(estimated). Under the two cubic data models they fail between the nodes at (2, D_A), (1, D*) and (2, D*) by 1.2 to 2.7
+%, so unless WP-D's enclosures sit near the multilinear stub the rates are scaled up just enough to pass all four
+models, and they still beat the cell-fitted rates in every case. The lemmas (§3) prove, on the stub, that a pass of the
+cell test gives the text's condition at every point of the cell and survives refinement, and what WP-D's enclosures must
+meet (a uniform 0.199 % widening of every upper end suffices); the floors are float optima. Φ falls as κ grows (−12 % at
+1/10, −49 % at 1/4), but D^κ shrinks and about twenty quantities in the evaluator use κ, so that is not yet priced. The
+reader rebuilt the (1, D_A) rates and reran the evaluator and the cell test on two covers, each byte-identical. Its one
+major finding: the scale for (2, D*) was taken from a five-digit print and fails one model by 4.6 × 10⁻⁶ (fixed:
+1.02721; f moves by about 5 × 10⁻⁵ decades). Among its minor ones: Lemma 3 holds for WP-D's enclosures only if they are
+inclusion-isotone or each child is intersected with its parent. All FLOAT; not yet measured jointly with W-DEC's W,
+which W-L2 does.
+
+W-L2 (notes/reports/W-L2.md, adopted from R-W-L2's fixed copy) took the remaining levers on W at (1, D_A). Only the
+first-order family with L chosen per face moves W much: about 0.173 decades lower at both leaves. ζ₁ from the order-2
+enclosures raises W and was dropped; K_rec^r is already formed per query cell, so that lever gives nothing; the row's
+own 𝔵^ψ, 𝔵^ψ_q in place of the list maxima lower W by about 0.01. With the query cells' own order-2 enclosures, the
+lowest W on the evaluator's rates is 11.402181 at WPF's leaf and 11.402907 at the rule row's: about 0.19 below W-DEC's
+lowest and 0.105 to 0.109 above the records, and only 0.0003 above its own setting's point floor taken at its own
+query's top cells (FLOAT as a floor). On the same cover, query cells and first-order choices no choice of (t, 𝔲₀) gives
+more than 0.0017, which is proved; a re-run with re-optimised (t, 𝔲₀), which would refine and split differently, was not
+made. This W is PROVED in WPF's sense, on FLOAT inputs (the letters, couplings and ϖ′, the rates, the leaf scalars). The
+other rate sets shift it almost uniformly: WPE's depth-2 rates +0.176, WPE-K's V0 −0.109, V0x −0.068. Run through H with
+each case's proved W and every other input the record's, every element (2,1) margin at (1, D_A) is positive: on the
+evaluator's rates the rule row keeps 0.68 decades (0.41 with R-PHI-C's 0.27 allowance), and the smallest, the rule row
+on WPE's depth-2 rates with the allowance, is 0.21. The rates, every input of H other than W, the factor 2.187, B3 and
+the allowance are still FLOAT, so (1, D_A) is not certified; the jets pass is the next step toward proving them. Not
+started: (2, D_A), and the rule row under V0 and V0x.
+
+R-W-L2 (notes/reviews/R-W-L2.md) confirmed W-L2 with a fixed copy. It reran the cheapest final (V0x at WPE's leaf) from
+its selection up, and the finals at WPF's and RC7cr's leaves, and every stage came out bit for bit; the levers (a) and
+(d) are constructions the text admits, the selftest's six tests pass with no blind control, and nothing FLOAT is
+labelled proved. Its one major finding moves no bound: the point floors had been taken at cells away from W's, which in
+every final sits at one cell on the edge x = 1 of D^κ, so the 0.043 decades the report read as the enclosures' width was
+where the points were taken; at the query's own top cells the floor is 0.0003 below W. Its minor one: the 0.0017 bound
+on (t, 𝔲₀) holds with the cover, the query cells and the first-order choices fixed, so the re-optimisation R-W-DEC asked
+for is still not made.
+
+WP-D (notes/reports/WP-D.md, adopted from R-WP-D's fixed copy) built the jets pass, its launcher and its costs. The pass
+stores per-cell outward upper ends of the letters Λ_1..3, Λ^R_0..3 and H′_0..2 over an adaptive cover, each child cut to
+its parent, so that K₃, k₃^ψ and k₃^ψ(ν) form at any (μ, θ, s_b) from the store alone, and the per-element 𝒢^ρ. The
+cover refines a cell while its K₃ exceeds the case threshold the proof needs; the letters engine is RIG-LIE2's,
+unchanged; 𝒢^ρ reproduces PHI-G's pilot bit for bit; and the selftest (26 checks) passes, as does a mock run of the
+launcher with a stop, a resume and the packing. Its main finding: no code anywhere encloses the couplings (𝔅, √cΩ̂³,
+ℳ_(m,ϰ), ℱ_(m,ϰ), ℋ_m, Ē_o, Ē_i) or ℵ1 (ℳ^ℵ, a_C^ℵ) over a cell, nor the other per-cell quantities of WPF, so the pass
+is narrower than SCOPE-R planned, and packages E and F and the ℵ1 row stay on float stubs until a builder of
+operator-norm enclosures supplies them; the store takes them later without recomputing the letters. Λ_4 and Λ^R_4 (for
+WPP) need words of order six, which the engine lacks, and 𝒞_f at the case μ is one more kind of the same 𝒢^Φ code. The
+text's constants are those of each case's production ĝ, and only (1, D_A)'s exists, so the long run starts there, from
+the assembled case of the production run; a run on the provisional table proves nothing for the text. Estimated (FLOAT,
+within a factor of two): 47 to 105 core-hours for (1, D_A), one to two days on two cores. Near u* in D* the cover must
+go two or three levels deeper than RIG-LIE2's cost model foresaw, so the cost of (1, D*) is the least certain figure.
+
+R-WP-D (notes/reviews/R-WP-D.md) confirmed WP-D with a fixed copy and fixed code. It holds what the pass claims about
+its numbers: the engine is RIG-LIE2's byte for byte; both covers tile their domains; the flag that a cell may meet the
+domain errs toward flagging in both charts (proved from τ₁ and τ₂ increasing), so K₃ formed from the store is a proved
+upper end; 𝒢^ρ is PHI-C's and reruns the pilot bit for bit; a small real run reproduced the cost row (212.4 against
+210.9 CPU-s) and F4's 5,624.45 bit for bit; and a stop, a resume and the real container restart of 00:39 UTC were each
+recovered as described. Its four major findings: the move to the checkpoint branch as written would have fetched about 3
+GB of production's objects onto the disk (fixed: a clone without file contents, 3 MB); a move during a production
+segment's finishing step would have made production stop (fixed: it refuses then); three selftest checks proved less
+than their labels and the flag was untested (fixed: 34 checks, each new one failing against its mutant); and a threshold
+printed as 30,730 is 30,728.58 (the code computes it rightly). Among its minor ones: the launcher held the run at about
+a tenth of production's share (fixed by a setting); verify reported no problems while chunks were missing; and the
+engine's checksums were never compared after the start (the fixed code refuses on a mismatch). The launcher is safe for
+the long run with the fixed code, two workers, production's share and the default limits.
+
+WP-CPL (notes/reports/WP-CPL.md, adopted from R-WP-CPL's fixed copy) built per-cell enclosures, as additions to the jets
+pass's store, of the couplings ℳ_(m,ϰ), ℳ_m and ℋ_m for m ≤ 3, the ten entries of WPE's bulk matrix 𝔅 per case, the
+lower ends of Ē_o and Ē_i, √cΩ̂³, |T|, λ_M and K_rec^r at 𝔥 = 0: each an outward end at every point of the cell by the
+eight proofs it gives, and each held against independent point values (408 rows at V0x's four tightest cells, all
+contained). WPE's budget of 0.199 % per input is met at half-width 2^-10 by 30 of 34 quantities and by all at 2^-11.4
+(measured at x = −0.5), but not at the depth K₃'s rule reaches (2^-9). Refining every cover cell to that uniform budget
+would cost 10^4 to 10^5 CPU-h (estimated), two to three orders of magnitude beyond this machine, so the next step is
+refinement to each cell's own budget or a tighter bound on the three loose bulk blocks. Not built: ℱ_(m,ϰ), WPE's
+tightest input, and the quantities of WPF and of the ℵ1 row (ℳ′, ℋ′, ℱ′, 𝒜^Ξ, ℳ^ℵ, a_C^ℵ, max|D̂Z|, max|D̂²Z|, 𝔯₀). The
+m = 3 couplings of the production ĝ of (1, D_A) differ from the provisional table's by up to 0.34 %, more than the
+budget, so only production enclosures can serve. Two questions for the author: whether the weight z̲ may depend on x
+(the true divergence of 𝒵 then carries a term the remark assembling the bulk blocks omits, 1.5 × 10⁻⁶ relative in one
+entry), and whether WPP has a per-cell budget. On the long run's level 0 the one-pass function costs about 10 CPU-h
+(estimated).
+
+R-WP-CPL (notes/reviews/R-WP-CPL.md) confirmed WP-CPL with a fixed copy and fixed code. With its fixes the eight proofs
+hold and every enclosure contains every value it was held against. Its major findings: the Gram bound behind the
+couplings' norms used an off-diagonal radius valid only on the diagonal, so P5 was not proved as coded (fixed; at eight
+of the long run's cells the old values lay up to 0.38 % low, and every validation row still contains under the fix); the
+budget claims measured the excess over the true value at x = −0.5 only, and at x = −0.75 the excess at 2^-10 is 0.36 %
+after the fix, so that WPE's budget is met is unproved and only WPE's rate test run on the enclosures can show it; the
+command lines as written would have registered an unproved module in the long run's configuration, where only a hand
+edit could remove it (fixed: the module refuses before any write); and the weights. The text's weights z and z̲ are
+functions of (u, v) (def:tl5-hf-current), for which the remark's divergence of 𝒵 is exact; the evaluator's z̲ is built
+from R, which depends on x, so the bulk matrix was enclosed for a weight outside the text's family. The size is 7.4 ×
+10⁻⁶ relative in one entry for case 1A, but 6.0 × 10⁻³ for 1S, three times the budget, and the same weights are WPE's,
+so the ruling reaches WPE's rates. The author ruled on 2026-12-12 to keep the text: the weights are functions of (u, v)
+(notes/DECISIONS.md), and WP-Z rebuilds the evaluation to match. Among its minor findings: refining every cover cell to
+the uniform budget would take about 3.6 million sub-boxes, near 4 × 10⁵ CPU-h on the report's basis, while WPE and WPE-K
+allow each cell its own budget, so the cheapest route is refinement driven by WPE's rate test on V0x's cells, which
+cannot run on proved inputs until ℱ_(m,ϰ) is built. The fixed module is safe on the long run's store once its refinement
+is done, its workers stopped and before `finish`, one pass at a time.
+
+WP-L4 (notes/reports/WP-L4.md, the reader's fixed copy; CONFIRMED WITH THE FIXED COPY and fixed code by R-WP-L4,
+notes/reviews/R-WP-L4.md) built the order-four letters Λ_4 and Λ^R_4 of def:tl5-hfg-graded and 𝒞_f's inputs as two new
+claimable job kinds of the jets pass, delivered as a patch against R-WP-D's fixed code: one computes Λ_4 and Λ^R_4 from
+order-six jets on level 0 only (2,880 cells for (1, D_A)), every finer cell taking its level-0 ancestor's record, which
+is still an upper end; the other computes 𝒢^Φ_(k) for k ≤ 4 per element at the case μ rounded up to binary64, with
+R-PHI-F's fast phic recommended. Only package P reads these, and multiplying the order-four letters by 10 moves its grq
+by at most +0.55 % and the K family not at all (computed), so by default the new jobs run only after the letters, and K₃
+never waits for them. A version-2 store would instead have added 147 to 412 CPU-h on K₃'s critical path. Λ_4 agrees word
+by word with an independent reference to 8.9 × 10⁻¹¹ and lies inside every cell's upper end at 108 points; the selftest
+passes 62 of 62, R-WP-D's 34 lines unchanged and each of the 28 new checks with a negative control. The two kinds would
+cost 43–88 CPU-h and about 34 CPU-h (estimated), 39–61 h of wall time after the letters on p1A's two workers. Nothing
+built reads the weights. The reader reran the order-five letters bit for bit against a stored production chunk and found
+a run without the new fields identical to the unpatched code, but its one major finding was in the installation:
+installed now, DONE.json would no longer mean the run is done, the workers would run on 39–61 h past it and close the
+coupling pass's window, and verify ignored pending order-four records, so `finish` could pack a partial set while verify
+printed 0 problems. Its fixed patch makes a pending record a problem, holds μ to the case's own, checks the letter
+module's md5 and makes a 𝒞_f job refuse the environment switches (selftest 65 of 65). Among the minor findings:
+R-PHI-F's fast phic is 1.4–4.1 % smaller than the adopted one on a production-width cell, not always larger (both are
+bounds), and "level 0 is enough" rests on one pilot chunk. The patch is therefore installed not now but after p1A's
+workers exit at DONE.json and after the coupling pass: the coupling addq under WP-GF's fixed wpd.py (15288c29, below)
+with the confirmed module (cplmod 2d86d7dd), cplcheck and verify, optionally `finish` for the K₃ hand-off; then the
+fixed patch in WP-GF's version (wpd.py 042da6c7, in place of c0bb1c5a), the selftest, `enable --l4 0 --cf --cf-phic
+fast` and a resume on two workers; verify and `finish` when they exit again. addq, enable and retol are never run
+concurrently.
+
+WP-Z (notes/reports/WP-Z.md, the reader's fixed copy; CONFIRMED WITH THE FIXED COPY by R-WP-Z, notes/reviews/R-WP-Z.md,
+with no code change) carried the author's ruling through every computation that builds or reads the weights, and found
+that only the proved code had to change. The float evaluation already built z and z̲ on the seed radius R_s(u, v) of
+lem:tl5-seed: G0's LP, which chose the six parameters, COMB27's evaluator, and every copy of it that WPE, WPE-K, WPF,
+WPP, WPH, W-DEC and W-L2 ran (WPE's dumps equal the seed weights to 8.9 × 10⁻¹⁶). Only the proved code used the
+approximant's R: the coupling module, its float check, PORT-B's four weight lines and their copies, and two of W-L2's
+files. The WP-CPL paragraph above is therefore wrong to say that the module's weights are WPE's (they differed by up to
+34 % in z̲ at (1, D*)), and the ruling does not reach WPE's rates; a correction is recorded beside R-WP-CPL's review
+(notes/reviews/R-WP-CPL-correction.md). With the weights on R_s, enclosed by a verbatim copy of the seed enclosure
+R-PHI-G reviewed, the module's div 𝒵 equals the remark's formula (PROVED on cells down to 2⁻²⁰; with the old weights the
+difference is b̂ ∂_x z̲, at R-WP-CPL's sizes). The parameters, the rates, κ, V0, V0x, the records and WPH's pins stand.
+𝔅, Ē_o and Ē_i change and now enclose the evaluator's values, where the old lower ends had sat above them by up to 51.5
+% (1S). WPF's W moves by at most 1.05 × 10⁻⁶ decades, so at six decimals only (2, D_A) changes, from 10.711045 to
+10.711046, and its W with PORT-B's factor from 10.711066 to 10.711067; no chapter, appendix or proof prints any of the
+figures that change. W-L2's two finals that were rerun move by 1.02 × 10⁻⁸ decades with the same covers (its eight
+others are estimated), and the joint run gives W-L2's pins, bindings and margins in all 33 entries. No report's
+conclusion changes. The reader reran or recomputed every figure it checked and agrees; it found older copies of the
+module and its float check that WP-Z's inventory left out (none may serve as the store's module), ran the module's other
+side (x > 0), which WP-Z had not, and found the choices kept from the old weights still valid, since the text puts no
+condition on the weights there. The coupling pass on p1A will use a frozen copy of the confirmed module (cplmod
+2d86d7dd), kept in the scratchpad for the life of the store, with that md5 always given to cplcheck, which without one
+accepts any module.
+
+WP-CPF (notes/reports/WP-CPF.md, replaced by its reader's fixed copy; notes/reviews/R-WP-CPF.md: CONFIRMED WITH THE
+FIXED COPY and fixed selftest code) enclosed the sixteen ℱ_(m,ϰ), m = 0 to 3, with ℱ^D_m and ℱ^Y_m, as per-cell upper
+ends PROVED at every point of a WP-D cell, the axis included, by the top ε-coefficient of L̂[ĝ + H] in order-three
+Taylor models and, for the operator norm, the smaller of a Gram bound and a new vertex bound, whose excess falls
+quadratically in the cell width where the Gram bound's falls linearly. WPE should read ℱ_(m,ϰ) itself: the reduced form
+is never smaller and up to 11.5 times larger. The point route agrees with the text's recursion to 6 × 10⁻¹⁴, and an
+independent float is contained at 13,280 point checks on 128 cells near v = ½ and at WPE's four tightest cells; the
+reader rebuilt that float and reproduced all 1,120 upper ends and 13,280 checks with no failure, and the route against
+the recursion to 5.2 × 10⁻¹⁴. Against WPE's nodes (FLOAT) the 0.199 % budget binds only ℱ_(0,0), mostly for v < 0.8, and
+2⁻⁶ suffices at the tightest cells. Near v = ½ the report had ℱ_(0,0) driven by σ alone; the reader found that false at
+the store's own leaf shapes (M1, FLOAT): on a level-5 leaf two σ-halvings are needed, and on a leaf one level coarser in
+t splitting σ does nothing (1.29 % against the 0.2 % allowed) until t is halved too. So the split inside the module must
+be in σ and t. No number computed changes. The reader also found the two selftest controls that did not kill the faults
+they stood for (fixed by two new members, which pass with their controls caught), that p1A needs MMAX = 3 since WPE
+needs m = 0 to 3, that one MMAX = 3 chunk costs about 4,970 CPU-s so a pass needs a 12-hour timeout and must run
+detached, and that level 0 is always computed at MMAX, where its m ≥ 1 values are 5 to 112 times the sampled maximum:
+about 124 CPU-h (estimated) at p1A's level 0. In production a cell costs 3.5 CPU-s at m = 0, 23 at m ≤ 2 and 155 at m ≤
+3, and the cost is Python overhead per operation, not floating-point work. The module is frozen for p1A with the fixed
+selftest (S/cpfmod_p1A, cpfmod 58dc59e4; the quick selftest passes there). Its place on p1A, decided by the coordinator
+on the reader's recommendation (the author may overrule it): after DONE.json, the coupling addq and WP-L4's install,
+once WP-L4's workers have exited; then cpfcheck, verify and finish. Taking it before WP-L4 would delay Λ₄ and 𝒞_f by
+five days or more. WP-CPF2, a builder, is to make the module faster, add the σ-and-t split and settle whether the coarse
+levels' m ≥ 1 values are worth their cost; if its module is confirmed before the ℱ pass starts, it replaces the frozen
+one. Left besides: σ = −1 itself, precision on production ĝ, and the store-wide run.
+
+WP-AX (notes/reports/WP-AX.md, replaced by its reader's fixed copy; notes/reviews/R-WP-AX.md: CONFIRMED WITH THE FIXED
+COPY and fixed code) encloses per cell the seven numbers WPF reads, ℳ^ℵ and the six 𝒜^Ξ_(ij′) with j′ < i. The per-word
+primes change with the torus phase (by up to 1.45 times, FLOAT), so it starts from family norms that do not, already
+enclosed by the coupling and ℱ modules, and proves ℳ′_m ≤ √7 ℳ_m, ℋ′_m ≤ ℋ_m, ℱ′_m ≤ (FD_m² + FY_m²)^½ and ℳ^ℵ ≤ ℳ_0,
+with 𝒜^Ξ by eq:tl5-hfxi-recursion rounded upward and each child within its parent; 𝔯₀ ≤ √2 𝔯_♯ is proved (term by term,
+as 8/3 ≤ 2√2), and for what WPF reads 𝔯₀ enters k₁ only, so it is not enclosed per cell; a_C^ℵ is not built. The reader
+confirmed the quantities and every proof against the code, rebuilt the recursion and its rounding, found the float
+independent, and reproduced a width row and a stub ratio to every printed digit. Its one major finding is in the
+checker, not the module: the checker skipped every check on a cell with an infinite input, which covers every cell where
+the coupling or ℱ module failed and every interior cell under WP-CPF2's module, and the fixed checker names two planted
+faults the old one passed. WP-AX's main finding stands: WPF's float stubs are not upper bounds (the true ℳ^ℵ is 1.31
+times the stub at the (2, A) W cell and 1.21 to 1.28 times at (1, S); near v = ½ two of the 𝒜^Ξ are 2.6 to 128 times the
+stub at the nodes measured), and the stub's ℳ^ℵ = ℳ′₀/√7 is a lower reading, so W-L2's sixth decimal is not stable
+(about 4 × 10⁻⁵ at (1, A), estimated). W hardly moves with the couplings, but the precision figures were taken at one or
+two nodes: with the largest factors across x the level-0 enclosures move (1, A) by up to +0.106 dec, inside its smallest
+margin of 0.2138 dec, and one level finer by +0.0008, half the nearest pin's step; WPF's W cell reads nodes in six
+level-0 cells, so more cells than one decide W. At p1A's settings refining a level-0 cell by one level costs about 1,500
+CPU-s with every addq (about 630 with WP-CPF2's module), all 2,880 about 1,200 CPU-h, and a targeted refinement needs a
+small planner for named leaves, since the store's refinement cannot target cells. To read the enclosures WPF must take,
+per chart cell, the largest value over the store leaves whose closed box meets it. The module costs a few CPU-s on the
+whole store, is safe under every wpd.py named for p1A (WP-GF's two included), and in its fixed form also accepts
+WP-CPF2's sidecar. It is frozen for p1A (S/axmod_p1A: both module versions, the old checker and the fixed one); its
+place is the last of the post-passes, after the ℱ addq, its check and verify, before the finish.
+
+WP-CPF2 (notes/reports/WP-CPF2.md, replaced by its reader's fixed copy; notes/reviews/R-WP-CPF2.md: CONFIRMED WITH THE
+FIXED COPY and fixed code, no major finding) revises the ℱ module. Per word the frozen route spent 259 of its 284 CPU-s
+per cell; the new one computes one word in each orbit of the two reflections z ↔ z̄ and φ₂ → −φ₂ (198 words instead of
+780) and reads off the rest with exact signs and the same radii, a claim it proves from the background's metric form,
+the field Z and the frame, and runs the derivative loops and frame contractions in batches. The reader rebuilt the
+reflection argument and found no sign disagreement in about seven million coefficients at m ≤ 3, though the selftest
+checked signs only on words of length 2 or less (a control on longer words added); the new upper ends are not always
+equal to the old to rounding (2.3 × 10⁻⁹ looser at one axis cell), both being enclosures. A cell at m ≤ 3 costs about 40
+to 45.5 CPU-s and 365 MB against 155.4 and 890, and p1A's level 0 about 36 CPU-h against 124 (estimated from the
+provisional background; p1A's own cost is unmeasured). Near v = ½ it splits a leaf into sub-boxes with exact outward
+ends and takes the largest sub-box value: at the level-5 shape the unsplit excess reaches 1.03 % against the 0.199 %
+allowed, four parts in σ bring it to at most 0.072 %, and an axis leaf needs four parts in x (FLOAT comparisons, which
+the reader reproduced to the printed digit, measured on the provisional background and not on p1A's leaves, so a FLOAT
+check of p1A's final leaves with v < 0.6 follows the pass). The split is needed at m = 0 only, is set to apply where v <
+0.6, and cannot rescue a level-0 or level-1 leaf there, so p1A must reach level 5 near v = ½. Interior cells carry +∞ at
+m ≥ 1, safe because WPE's provider, still to be built, must read leaves only. The reader's one change that matters: the
+builder's module refuses WP-GF's two versions of wpd.py at import (safely, writing nothing), so the fixed module, the
+same values bit for bit, accepts all four and checks the running wpd.py whatever its name. Decided by the coordinator on
+the reader's recommendation (the author may overrule it): the fixed module (cpfmod2 c097ac5a, NAME cpf2, frozen as
+S/cpfmod2gf_p1A) replaces cpfmod 58dc59e4 on p1A in the same place, after WP-L4's workers exit, the old one kept as the
+fallback; run earlier it would delay Λ₄ and 𝒞_f by one and a half to ten days. WP-AX's ax module reads this sidecar; its
+reader's addendum (notes/reviews/R-WP-AX-addendum.md) adds the fixed module's md5 to the fixed ax module's accepted set
+and nothing else, runs the ℱ, coupling and ax passes on a two-cell pilot under WP-GF's engine with every check clean,
+and finds every refusal unchanged; that module, which accepts every ℱ module named for p1A, is the one frozen for p1A.
+
+WP-GF (notes/reports/WP-GF.md, replaced by its reader's fixed copy; notes/reviews/R-WP-GF.md: CONFIRMED WITH THE FIXED
+COPY and fixed code) finds one cause for the three refused 𝒢^Φ elements and all 96 failed letter cells, an overestimate
+and never a true zero: the blend weight 1 − Φ is formed as Φ·(−1) + 1 in Taylor-model arithmetic, so where Φ is exactly
+1 on a cell the weight is 0 ± 2.2 × 10⁻¹⁶, the neighbour is kept, and its Chebyshev polynomial, evaluated far outside
+its own box, adds radius of 10¹² to 10²² to unchanged centres; every stored value stays a valid bound, only loose. It
+proves R² nonzero on all 24 refused 𝒢^Φ cells. The fix drops the neighbour where the code's own outward test shows Φ
+constant on the cell (proved from Φ's flatness outside (0, 1)), and adds a halving and an 8-way split of any cell that
+still fails (never needed on a real batch); it enters through six hooks in wpd.py (1477e3e6 becomes 15288c29, and
+WP-L4's version 042da6c7 in place of c0bb1c5a), the run's code tree unchanged. Where nothing failed it changes nothing,
+bit for bit on an element batch and a whole chunk; the three refused batches complete (largest values 0.2196, 31.06 and
+4.297); and under the fix the failed cells and their children are cold, where under the old code the children fail too.
+The reader confirmed the cause on every failing element and on a failed letter cell, the fix's proof and the halving,
+and found the patched wpd.py to be the hooks only; it completed the three refused batches to the report's values and
+recomputed (2, 1)'s largest batch to its stored G^ρ, so keeping the finished batches gives exactly the G^ρ of
+recomputing them, for about 7,500 to 8,300 CPU-s less. Under the fix a failed cell's letters come out bounded (k₃
+1,060), and on one cell each Λ₄'s jets and 𝒞_f's cover, unbounded or refused before, are bounded, so WP-L4's patch needs
+WP-GF's version. Its one major finding is in the plan: the engine file is shared with other agents' scripts, so the
+install must first check that nothing anywhere runs it and replace it by an atomic rename. Among the minor ones: the
+plan's record mover could lose a record if it crashed between its two renames (fixed: copy, check the sha256, write the
+ledger row, then remove; tested with a forced crash); the move had no undo (a rollback script, tested twice); and 240
+cold residue cells in eight more chunks would stand with loose letters, which leave K₃ (proved at least 3,791.25, above
+every one of them) and k₃^ψ(μ) untouched but can make k₃^ψ(ν) up to 1.325 times too large. Decided by the coordinator on
+the reader's recommendations (the author may overrule them): keep the finished batches, and supersede all 20 chunks that
+carry residue cells, 8 more than the report's 12 (about 5,700 CPU-s more). Done between 18:27 and 18:30 UTC with nothing
+running anywhere: WP-GF's selftest, 39 of 39 against the run; the fix installed (wpd.py 15288c29 by rename, the old file
+kept beside it; selftest 34 of 34; the fix module at its pinned md5); chunks 24 to 43 backed up, then moved by the fixed
+mover with a 20-row ledger, every copy's sha256 equal to its row and to the backup, leaving 24 of 96 level-0 chunks
+written; the three elements seeded with their finished batches, only batches 7, 53 and 3 left to redo, their maxima so
+far 0.34577, 62.3321 and 5.98532, the original checkpoints unchanged; and both workers resumed at 18:29 UTC. Element (2,
+1)'s G^ρ is at least 62.33; it sets only that element's target radius, so it costs refinement, not W.
+
+T-87 (proofs/T-87.md, the writer's draft; its reader R-T-87 started at 19:35 UTC) went through the reports and reviews
+written since the final build for every place they say chapter 87 or Appendix C should say something it does not: 50
+items, of which 9 need a change, 18 are already in the text (each quoted) and 23 need nothing (each with its reason).
+The nine are carried by six edits. In chapter 87: a clause at the end of (a) of lem:tl5-hfxi-couplings that every
+constant formed with the 𝔮_(jj′) is nondecreasing in them, so forming it with the bound 𝔮^Ξ bounds the text's, with its
+proof; and in def:tl5-hfaleph-constants, 𝔨_B in 𝔎′ and 𝔎^ℵ read as max(𝔷, 𝔤₁), with why the kinds lemma still holds (no
+printed value moves, since 𝔷 ≥ 2.83 at every node). In Appendix C: where the targets come from, with the split of the
+closing budget stated; a new lemma proving from the targets that (a) and (c) of thm:tl5-hfaleph4 hold strictly (𝔰_*^ℵ ≤
+(31/40) 𝔰₁ among them), (b) not being shown by the certificates; and the choice paragraph made precise (options and 𝔲_M
+constant on finitely many intervals of t, the tie rule, both tilts 1/100 checked against the domain definition, μ for
+each case). No edit changes a proved constant, a pinned target or a closing condition. One item recorded for the
+evaluation, not the text: WPH's statement that every target and budget is monotone in each constant is not strictly true
+(a larger coefficient of η₀ in 𝔯^ℵ lowers η₀^♯ and can raise ϱ^♯); WP-PROV has been asked to check what that means for H
+fed upper ends of its inputs, and R-T-87 whether the text relies on it.
+
+**Running (2026-12-12, 19:36 UTC).** WP-PROV, a builder started at 18:42 UTC, connects the jets pass's store to the
+proved evaluation: a provider that serves each of E, F, G and H the largest upper end (smallest lower end) over the
+store's leaves meeting its cell, after checking every chunk's and sidecar's binding; an end-to-end run on pilot data
+with every refusal tested; whether p1A's cover is fine enough for them; and the run plan for when the store is complete.
+R-T-87, a reader, started at 19:35 UTC on T-87's draft (above). The jets pass's long run on the assembled case of (1,
+D_A) started at 04:41 UTC with R-WP-D's fixed code and two workers at the share production had (the author's decision of
+2026-12-05): 2,880 level-0 cells in 96 chunks, the case bound to the configuration by its parameter digest e725aa99…,
+and the hand-over script returned the reference to two threads from column 19's checkpoint first. By 14:05 UTC 42 of the
+96 chunks were written (1,272 cells at 31.0 CPU-s each; about 13.8 core-hours still owed at level 0), and 288 of the
+1,272 (22.6 %) are hot under the run's threshold rule; at least one cell's level-0 upper end of k₃ is not finite, which
+the run records as +inf and refines like any hot cell. Eight chunks have failed cells, 88 in all, from 09:40 UTC on: 26,
+28, 30, 32, 38 and 40 each lost 8 of 32, chunk 35 all 8 of its 8, and chunk 34 all 32 of 32 at 178 CPU-s per cell; apart
+from 35 each is even-numbered. The code gives a failing single cell +inf, so it is hot and its children are computed;
+WP-GF has all eight. The four 𝒢^Φ elements at μ = 1 (about 4.2 CPU-h each) share the workers: (1, 1) finished at 08:54
+UTC with G^ρ ≤ 10.5557 over its 1,296 cells, but (1, 2), (2, 1) and (2, 2) failed on their 9th, 63rd and 5th batch of
+162 (at 09:11, 11:34 and 12:03 UTC), each five times from its checkpoint with the same error, a Taylor-model reciprocal
+of the chart's R² whose range contains 0 after an overflow in exp, and were given up with their claims kept. The
+coordinator read only the status line's tail and missed the first of these until 12:19. Since a worker exits only when
+the letters are done and every 𝒢^Φ element is complete, the run cannot finish, and the post-passes cannot start, until
+the three are completed with fixed code. WP-GF's interim note (14:15 UTC) traces all 88 failed cells and the three
+refusals to one cause, an overestimate and not a true zero of R²: a blend weight exactly 0 on the cell keeps a
+Taylor-model residue of 2.2 × 10⁻¹⁶, which multiplies a neighbouring element's Chebyshev polynomial evaluated far
+outside its own box, where it reaches 10¹⁴ to 10²²; the stored values stay sound but loose. From the residue map it
+predicts that most chunks still to come fail in part (44, 46 and 47 next, and most of 50 to 95), each failing cell
+costing 55 to 178 CPU-s and then refined as hot. So, decided by the coordinator (the author may overrule it), the run's
+stop file was set at 14:17 UTC: the two chunks in flight finished, 43 with no failed cell and 42 with 8, at positions 16
+to 23 as predicted (side B's 38, 40 and 42 lose positions 0–7, 8–15 and 16–23), and the workers exited by 14:30 UTC,
+leaving 44 of the 96 level-0 chunks written and 96 failed cells in nine chunks; with WP-GF's fix read and installed,
+both workers resumed at 18:29 UTC (above), worker 0 on element (1, 2) and worker 1 rewriting chunk 24, level 0 now at 24
+of 96 chunks written. Level 0 needs about 50,000 CPU-s more (some 14 hours on one worker) and the three elements 52,500
+to 65,700 (15 to 18 hours on the other), estimated, and the finer levels follow; the run stops at level 5 and writes
+DONE.json then even if hot cells are left, in which case they need a further pass before K₃ is read.
+
+The runs:
+- The reference rerun s1C_r (layout B, M = 184): 20 of 30 columns done (the twentieth at 10:18 UTC on 2026-12-12, with
+  its checkpoint, in 20,083 s on two threads beside the jets pass, worst last update 1.3 × 10⁻⁵⁴; at that pace the ten
+  left need some 56 h. The nineteenth ended at 04:36 UTC with its checkpoint: 3.5 h on four threads, against 3.7 to 6.5
+  h per column over the seven before it on two threads, with the load). A container restart at about 00:39 UTC on
+  2026-12-12 stopped it about 3 h into column 19, which was lost; it resumed from column 18's checkpoint at 00:41. With
+  production finished, it was restarted at 01:00 on four threads in place of two (about 2.7 cores against 1.8; the
+  agents' jobs share the rest). The thread count cannot change a result: each of the solver's parallel loops writes its
+  own outputs, and none sums across threads. At column 19's end the hand-over script stopped it, set it back to two
+  threads and resumed it from that checkpoint at 04:41, so that the jets pass takes production's share by the decision
+  of 2026-12-05.
+- Production of (1, D_A). Segment 0 is done (480 cells in 33.8 h; element file 1.12 GB): the hand-off check and the
+  element file's checksum pass, and the hand-off agrees with the quad-double reference to 7 × 10⁻⁴² (its accuracy). The
+  cell criterion (every cell's defect before its last correction at most 10⁻⁵⁷) fails at three cells of column 15, at
+  1.2 × 10⁻⁵⁶, 1.8 × 10⁻⁵⁷ and 2.7 × 10⁻⁵⁷, through a trend: the median gain per outer step falls from 9.0 decades in
+  column 0 to 7.6 in column 15. Measured on column 16, rows 0 to 7, from segment 0's hand-off: about 7 decades per outer
+  step at N_i = 25 and about 9.5 at N_i = 50, so the outer step is limited by the inner solve. Decided by the
+  coordinator (2026-12-06; the author may overrule it; the record, check_00/ACCEPTED.md, goes to the checkpoint branch
+  with the hand-off): segment 0 is accepted by deduction, since after its ninth correction every cell is below 10⁻⁵⁹
+  even at the smallest gain seen anywhere, against the target 10⁻⁵⁵ of p = 52; segments 1 to 5 run at (N_o, N_i) = (9,
+  50), about 28 % more per node, with a defect near 10⁻⁷² after eight steps at column 16. The new counts give the
+  parameter digest e725aa99… in place of a26fc2a7…. Segment 0's integers depend only on its own counts and M, so its
+  hand-off, its element file and the two cells the assembly reads are relabelled (the header digest only, every data
+  byte kept); cells (0,0) and (0,1), recomputed under the new configuration, are byte-identical to the production's
+  relabelled. Segment 0 is on the checkpoint branch (111d536: the hand-off, its checks, the acceptance with its
+  evidence, the relabelling record, and the element file in 95 MB parts), and so is segment 1 (columns 16 to 23;
+  a87b093: the hand-off, its checks, and the element file, 0.52 GB, in 95 MB parts). All three of its checks pass, the
+  cell criterion among them: its worst cell is at 2.6 × 10⁻⁷⁰ against 10⁻⁵⁷, the gain per outer step between 3.1 and
+  12.9 decades (median 9.4), so the counts (9, 50) cured column 15's shortfall. Segment 2 is done too (columns 24 to 27,
+  120 cells in 6.9 h; ce86f26 and 067d0d8: the hand-off, its checks, and the element file, 0.15 GB). All three of its
+  checks pass: its worst cell is at 8.4 × 10⁻⁶⁹ against 10⁻⁵⁷, the gain per outer step between 3.0 and 12.7 decades
+  (median 9.3). So is segment 3 (columns 28 and 29, 60 cells in 3.3 h; 530925a and 78ec739, element file 0.10 GB): all
+  three checks pass, its worst cell at 3.6 × 10⁻⁶⁸, the gain per outer step between 3.0 and 12.6 decades (median 9.2).
+  So is segment 4 (column 30, 30 cells in 1.5 h; b1e9d6b and 17d857f, element file 0.07 GB): all three checks pass, its
+  worst cell at 5.4 × 10⁻⁶⁹, the gain per outer step between 3.0 and 12.6 decades (median 9.3). So is segment 5 (column
+  31, 30 cells in 1.6 h; b13fe4b and 27d25cc, element file 0.16 GB): all three checks pass, its worst cell at 2.8 ×
+  10⁻⁶⁹, the gain per outer step between 3.0 and 12.5 decades (median 9.2). Production of (1, D_A) was complete at 00:29
+  UTC on 2026-12-12. Its element files were then restored from the checkpoint branch, each checked against its sha256,
+  and assembled (338 s): the case (case.txt, 135.9 MB, sha256 51bac7e8…; digests.txt) passes its own verification, all
+  20 blocks agreeing with their digests, and is on the checkpoint branch (cbc0bcb, in 95 MB parts) as well as kept here
+  for the jets pass; the restored element files were removed again. On the author's instruction (2026-12-11,
+  notes/DECISIONS.md) the element files are moved to the checkpoint branch rather than deleted: once the branch on
+  GitHub is checked to hold a segment's file, its local copies are removed (segments 0 and 1 by hand, free disk 3.6 →
+  6.7 GB; segments 2 to 5 by the finishing step), and anything that needs them restores them from the branch, as the
+  assembly did. A watcher checked and pushed each of segments 1 to 5 as it ended and started the next, and would have
+  stopped at a failing check. Segment 1 slowed from about 9 cells an hour to about 4 once the agents' jobs ran, because
+  it had been launched at their scheduling priority; since 13:55 UTC it runs at the reference run's (about 1.7 cores
+  each, the agents' jobs sharing the rest), as the author's decision that the two share the cores intends, and later
+  segments start the same way.
+
+**Done since 13:35.** R-PREFLIGHT (notes/reviews/R-PREFLIGHT.md): confirmed with the fixed copy, adopted as
+notes/reports/PREFLIGHT.md; three major findings, all on (1, D_A). PREFLIGHT's faces on τ-slabs missed the inner face's
+corner and used φ(u, v); the text's faces lower f by 0.071 decades more (rule row −21.20 / −20.95). Its 𝒢^Φ were node
+floats, so f can fall by up to 0.16 decades more and an element's factor by up to 0.27. The chart factor ×3.8 is already
+in 2𝒢^ϱ_ij, so the margin of 0.06 is withdrawn. Against an estimated B₃ ≈ 1.2 × 10⁻²⁴, the production's element (2,1)
+keeps 0.78 decades at the rule row (0.51 at the worst allowance), and every other option keeps 1.2 or more (the
+same-floor row 1.47; the front moved by 0.05 or 0.10, 2.36 and 2.50). Decided by the coordinator (the author may
+overrule it): the re-pin of (1, D_A) waits for the proved figures and takes the rule row, as decision D1 has it; since
+the production keeps a positive margin under every option, nothing needs choosing now. R2-P-SLABTXT
+(notes/reviews/R2-P-SLABTXT.md): the rewritten paragraph confirmed, with three small changes in its own copy (a pointer
+where the faces are defined, the measurability of a_o′(τ₁) from the measure's continuous density, the intervals named);
+merged into chapter 87 (above). R-PHI-G (notes/reviews/R-PHI-G.md): confirmed with the fixed copy, no major finding,
+adopted as notes/reports/PHI-G.md. The reader derived ĝ independently and checked it with an evaluator of its own
+sharing no code (0 outside in 1,520 values and 17,600 jets), and read segment 0's element file with a reader of its own.
+Three code fixes go into the module the 𝒢^ϱ run will use: a NaN now gives no bound rather than being dropped by a
+maximum; the bound is printed rounded up; and the case file is bound to the hand-off digests. Costs are about 1.3 times
+the background-free rate, not 2; corner batches of 12 reach 1.97 GB, so D* runs in batches of 8. R-P-SLABTXT
+(notes/reviews/R-P-SLABTXT.md): confirmed with the fixed copy, one major finding. The bounds at the point Λ, Λ_k, Λ^R_k
+and λ_k carry, like the face numbers, no condition on how they vary, so the bulk integrands of the bootstraps need not
+be measurable either, and the patch's paragraph, which claimed the whole text, did not cover them. The fixed paragraph
+names them, reaches back to sec:tl5-hf, and splits the bulk into a measurable part, a part below measurable majorants of
+the face suprema (by Tonelli) and the part the patch already split; the gap was inherited from the base text. Two
+smaller fixes: the intervals on which 𝔲_M is constant must cover the values of τ₁, and the majorants may take the value
++∞. Still no statement, constant or pin changes. P-SLABTXT (notes/reports/P-SLABTXT.md; saved by the coordinator, the
+writer's own write having been refused): both gaps closed as a patch to chapter 87 (40 lines added, 6 removed; lint 0
+hits), held for its reader. The weight 𝔲_M may be a function of τ₁ alone, constant on finitely many intervals, since
+every step that uses it takes it only on a face Σ₁(t, v*), where it is constant; and the integrals over t and over a
+face are upper integrals, by one paragraph after lem:tl5-hft-face that proves the three properties the text uses and the
+one measurable split route (𝔯) needs. No constant or pin changes, and the appendix needs no change. R-SLAB-G
+(notes/reviews/R-SLAB-G.md): confirmed with the fixed copy, adopted. Every number the machinery returns is an upper
+bound once three one-ulp roundings are made outward (fixed in the code copy); 𝔯, ε and ε_M, which SLAB-G had not
+validated, read exactly against the evaluator at (1, D_A) and (1, D*), 𝔯 totalling 5.4 to 5.8 × 10⁻⁴ and ε_M negligible.
+One major finding is against the evaluator's record, not the machinery: in D_A, where the closing binds, the record
+understates the text's integrals of the same letters by up to 0.040 decades in log₁₀(S_F + S_M), so the f pins there are
+1/8.8 to 1/9.6 of what the text needs rather than one tenth; they still close, and the proved run forms the targets from
+the text's integrals. PREFLIGHT (notes/reports/PREFLIGHT.md): where the targets land once the proved route replaces the
+floats, measured in float with COMB27's evaluator (64 runs). Every f pin moves down, by 0.43 to 0.61 decades, almost all
+of it the numbers 𝒢^Φ in place of the program's conversion; K₃ floored at its proved lower bounds costs ϱ 0.10 and 0.15
+decades in (1, D_A) and (1, D*); the faces on τ-slabs, one option per slab and a finer x grid move little. Provisional
+rule rows (f/10 / ϱ_t): −21.13 / −21.09, −19.98 / −19.98, −28.31 / −28.05 and −24.98 / −25.00 for (1, D_A), (2, D_A),
+(1, D*), (2, D*). The offset SCOPE-R could not trace is four constants the evaluator forms as maxima over its lists
+where the text forms them per row; the records are conservative by 0.008 to 0.016 decades. The production keeps about
+seven decades on f; on ϱ its worst element in (1, D_A), (2,1), keeps 1.26 decades at the present pin and 0.64 at the new
+rule row (0.06 if a chart factor ×3.8 applies in full), 1.2 to 2.5 at the other rows; p = 52 is not what binds, the
+element's own part at M = 184 is, and it is not yet certified. In D* the present targets would need p of 57–58 and
+60–62, two more than sized. Which row to pin is left open. PHI-G (notes/reports/PHI-G.md): on each U_ij the approximant
+is the seed plus (v − ½)⁴ times the element's Chebyshev sum, blended with its neighbour's on the transition strips; an
+adapter encloses it in each element's own chart for the 𝒢^Φ code, tested on a small complete case of the rule (node
+values to 0.09 of the rounding bound, 4,000 derivative checks, a negative control) and on segment 0's element file
+(checksum, digest and all 30,414 records). Every element of every case needs targets at the program's tilt. 𝒢^ϱ_ij on
+the production's approximant: 18 to 23 CPU-s per cell, 26 to 33 CPU-hours for (1, D_A), ready to run once the case file
+exists. SLAB-G (notes/reports/SLAB-G.md): the face integrals S_F, S_M, 𝔯, ε and ε_M as sums over τ-slabs of per-cell
+bounds, the incidence of cells and slabs exact, every float rounded outward, the options fixed per slab, and every
+letter, coupling and rate entering through one interface, here a float stub; 51 selftests with negative controls.
+Against the evaluator S_F and S_M were validated in all four cases: every slab sum lies above the text's integral of the
+stub, by 0.002 to 0.050 decades. Where the text's integral exceeds the evaluator's record, at (1, D_A) on both and at
+(2, D_A) on S_F, the slab sum is 0.024 to 0.077 decades above the record; in D* the record overstates the text's
+integrals. S_F costs seconds; S_M at K = 200 takes 14 to 20 minutes for a slack of at most 0.015 decades, with slabs of
+equal mass. 𝔯, ε and ε_M are built and selftested, not yet validated. PHI-C (notes/reports/PHI-C.md; the agent's write
+was refused and the coordinator saved its report): code that encloses the numbers 𝒢^Φ per cell and per element domain,
+with a selftest and two negative controls; on 15 cells every enclosure is at or above the float at the cell's nodes,
+×1.05 to 1.45 at the case μ. Four findings: the numbers depend on the background, so the real run needs production's ĝ;
+at μ = 1 the float code understates the text by up to ×5.8, because it takes p's supremum over its own x-nodes (at the
+case μ the gap is about ×1.1); and cells must be at most 2⁻⁵ wide in t and 2⁻⁴ in σ and x. The per-element numbers
+𝒢^ϱ_ij cost about 80 CPU-hours; the inputs to 𝒞_f about 1,440 as the code stands, so a faster path is needed before that
+run. R-PHI-C (notes/reviews/R-PHI-C.md): confirmed with the fixed copy (0 major, 6 minor, 9 notes), adopted. The cliff
+in t is mainly the way ρ⁻¹ was formed, as a reciprocal of R⁴; formed as √72 (R⁻¹)⁴, the same quantity enclosed, the loss
+at t half-width 2⁻⁴ falls from ×155 to ×1.6 and from ×24,400 to ×4.6 at the two cells measured, so the 2⁻⁵ rule may go
+once this is checked at the hottest cells (PHI-F). PHI-C's F2 is narrowed: the ×5.8 belongs to the validation cell's
+three x-nodes; on P-RES2's own lattice the text stands ×1.10 above P-RES2's printed (1, D*) figure (+0.042 decades), and
+no pin of the appendix rests on the float code. PORT-B (notes/reports/PORT-B.md; reader R-PORT-B,
+notes/reviews/R-PORT-B.md: confirmed with the fixed copy, adopted; one major finding, a label: the values of item 2 are
+formed through the float stub letters and are now marked so, the letter-free parts being proved; no value changed): the
+letter-free ports from index Π to ℵ, enclosed per cell in Ball arithmetic, each with a selftest and a negative control,
+and with no cell bound below the evaluator's float at its nodes. 𝔨_dir^Λ is 0.86 to 0.98 of 𝔨_dir; in C₁ it moves W by
+at most 0.1 %. The counts by kind and 𝔎^ℵ are enclosed, containing the evaluator's round 27 block to 1.4 × 10⁻¹⁵. The
+evaluator's minimum of ways is the text's minimum of three; the third way wins on every cover cell and lowers C_P⁰ by 13
+to 24 %, but the recovery entry sets the first-order entry everywhere, so W barely moves. ϰ₀ is enclosed per cell
+through a bound by |T| and |D̂T| that the text does not state. The transport pairs are enclosed per 𝔲; seed 1's order-2
+table is built. Two places where the evaluator departs from the text (way 3's second derivative term, and a triangle
+bound in the transport pairs) were followed by the text. SCOPE-R (notes/reports/SCOPE-R.md): what it takes to prove
+Appendix C's targets after round 27. Of 40 rows of constants 8 are proved, 2 proved apart from float letters, 5 built
+for round 24's index Π and needing a port, 16 float only and 8 not built. Two findings: the evaluator's K₃ is the growth
+model's float, below RIG-LIE2's proved lower bounds in (1, D_A) and (1, D*) (×1.38 and ×1.24), and floored there it
+costs ϱ about 0.09 and 0.15 decades; and f is still formed with 7^(j′/2) √15 ρ⁻¹ (as the appendix says), where the
+numbers 𝒢^Φ raise 𝒞_f by 0.43 to 0.62 decades (P-RES2's figures). So the printed pins cannot be proved as they stand;
+they move once, to the proved figures. The letters, the couplings and a proved 𝒢^Φ need the same order-five jets on the
+same cells; the letter-free ports can be built now; only S5 needs the production. About 110 to 620 core-hours in all, 80
+to 520 of them the jets pass. The certificates' known margin is large: in (1, D_A) B₃ = 1.13 × 10⁻²³ against ϱ_t = 3.4 ×
+10⁻²¹, so the production is not expected to change. Adopted as the working plan (coordinator, 2026-12-06; the author may
+overrule it): the targets are proved as they will be and re-pinned once from the proved figures by the same rule
+(bound/10, rounded down), with a provisional re-pin from PREFLIGHT only if the certificates must start first; the K₃
+cover becomes one jets pass for the letters, the couplings and 𝒢^Φ together; for D* a fallback through the Π bounds
+exists (about 0.15 and 0.05 decades lost), none for D_A. COMB27 (notes/reports/COMB27.md): rounds 26 and 27 with the
+proved inputs of DZ-FIX2 together, at level four in all four cases. Every pin of Appendix C holds, with room; the new
+pairs ϱ/10 / f/10, rounded down, are −20.47 / −20.62 for (1, D_A), −24.70 / −24.70 for (2, D*), −27.53 / −27.70 for (1,
+D*) and −19.41 / −19.53 for (2, D_A), looser than the pins by 0.19 to 0.73 decades. The two pieces of work add
+(interaction at most 0.024 decade). After them D_A is bound by the closing, with 𝔰_* within 0.011 decade, and D* by 𝔰_*
+through the recovery entry; at level six 𝔰_* binds through 𝔐^(2) in all four cases. The column-16 measurement and the
+decision on the counts (above). DZ-FIX2 (notes/reports/DZ-FIX2.md): the text takes DZ1 and ZT at each point of D^κ, so
+values per point are allowed; the evaluation's set is larger than D^κ. With the proved enclosures taken per point every
+D* pin holds with more room: (1, D*) ϱ/10 −27.56 against −27.87 pinned, (2, D*) −24.67 against −24.88 (a maximum over
+grid points of proved point values, not a proved supremum over the set). The Gram constant alone adds +0.003 / +0.046 in
+D_A and nothing in D*; the port to round 27's program reproduces DZ-FIX's movements to every printed digit. P-GRD27
+drafted, read and merged (notes/reports/P-GRD27.md, notes/reviews/R-P-GRD27.md): the products of level four counted by
+kinds and the couplings of one level in the Euclidean norm; gains on round 26 with the present inputs, level four +0.100
+/ +0.339 / +0.022 / +0.009 and level six +0.024 / +0.006 / +0.039 / +0.016 (s1 D_A / s2 D_A / s1 D* / s2 D*), above
+SCOPE-L's model at level four D_A. DZ-FIX (notes/reports/DZ-FIX.md): with the proved DZ1, ZT, DZ2 and Gram 𝔷 every
+pinned target of Appendix C holds, looser by +0.26, +0.13, +0.14 and +0.12 decades for (1, D_A), (2, D*), (1, D*), (2,
+D_A); round 24's (2, D*) pair holds at its own choice of options. The margin is the proved DZ2, about half the old
+estimate; the corrections alone would have broken six pins. SCOPE-L (notes/reports/SCOPE-L.md): at level four D_A, 97 %
+of S_F is the word-by-word term, which pays 7², the Gram constant 𝔷 and the recovery entry on every monomial; counting
+the products by kind takes most of it, and products over the words for every monomial (S1) would take more, at the
+length of a lemma as long as the one it replaces. A bound of the coupling row with no Schur factor reaches every case.
+No other construction of the recovery entry was found: the present one is at its floor for the seven fields, and
+everywhere but level four D_A the figure is bound by it, 0.14 to 0.36 decade ahead of the next entry. The rule for 𝔫 has
+nothing left. RIG-LIE2 (notes/reports/RIG-LIE2.md): proved lower bounds of K₃ in every case (3,791; 8,614; 6,945;
+12,753); G0x's floats are wrong in all four, and (1, D*) is the tight case, at ×1.33 below its threshold. The K₃ cover
+costs 26–130 core-hours per seed. By the author's decision of 2026-12-05 (notes/DECISIONS.md) the cores go, after
+segment 0, to production segments 1 to 5 and then to the cover, s1C_r keeping its share.
+
+**Next, in order.** PREFLIGHT and PORT-B beside production; then, still beside it, the slab machinery for the face
+integrals and the first-order code with stub letters. Production segments 1 to 5, then the jets pass (the K₃ cover with
+the couplings and 𝒢^Φ); the rates on τ, the first order, the products and face integrals with proved inputs, the
+aggregate and the one re-pin; S5 on the production's elements; the post-processing of s1C_r and the v-strip against the
+target; the D* pilots; the merge of Appendix C; then the rebuild of PAPER.md and the PDF.
+
+## Earlier record (superseded by the section above)
+
+## Work in progress (2026-11-30, paused for the usage budget)
+
+**Continuation constants, chapter 87 (rounds P-GRD19 to P-GRD22).** Each round: writer, independent reader, fixed copy
+adopted verbatim, merged, then measured (notes/reports/G0u.md, G0v.md, G0w.md).
+- Merged: sec:tl5-hfa (57.34, P-GRD19), sec:tl5-hfj (57.35, P-GRD20), sec:tl5-hfpsi (57.36, P-GRD22). Chapter 87 has
+  9,468 lines; lint 0 hits (5,408 labels), assemble --check 0 problems.
+- Held unmerged by decision: proofs/P-GRD21.md (sec:tl5-hfchi, forms over S³; proved, gain at most +0.025).
+- Latest targets (G0w, cases s1 D_A / s2 D_A / s1 D* / s2 D*): level 6 −27.544 / −25.312 / −36.473 / −31.904, level 4
+  −20.749 / −19.566 / −27.812 / −24.632.
+- Next (P-GRD23): the thresholds. 1/(4 sup k₃) binds 𝔰₁^v in D_A and 𝔰_θ in D*; doubling 1/(2 sup k₃) prices +0.10 to
+  +0.29 at level 6 (G0w §5). Some level-4 prices were not run.
+
+**Appendix C, the approximant by rule (P-APPC2, confirmed, unmerged).** Amended and confirmed again on 2026-11-30
+(A-APPC2, notes/reviews/R-A-APPC2.md: 0 M, 3 m, 8 n, fixed copy b9a9c802):
+- the targets are thm:tl5-hfpsi4's (G0w): (1, D_A) 10^(−21.67) / 10^(−21.75), (2, D*) 10^(−25.34) / 10^(−25.63),
+  (1, D*) 10^(−28.39) / 10^(−28.81). The targets marker stays open on one question for the author: whether a certificate
+  may rest on constants evaluated as suprema over the evaluation's grid points;
+- p = 52 for (1, D_A); the D* rows stay provisional;
+- def:appc-layouts states the construction of the boxes (all 22 printed ends reproduced exactly; the boxes were
+  already layout B's);
+- (iv) says how h_ξ ⊙ h_v and h_v ⊙ h_v are formed in I_𝔻.
+Layout B on the reference (B-SOLV §12.L): the v-strip next to (2,1) falls from Λ₃ = 1.65e-19 to 2.02e-22, at the
+target 2.14e-22 with no margin; it is not the quantum (max dF 3.1e-41) but, deduced, the reference's x-truncation at
+M = 124, which the rule's M = 184 removes. Still pending: the own part of (2,1)B and the overlaps of (1,1)B, (1,2)B on
+the reference; then segment 0 of (1, D_A) on the checkpoint branch, whose own certificates decide the strip, and the
+Zeno production.
+
+**Resumed 2026-12-04.** Running: the reference rerun s1C_r (restarted from scratch at 07:28 UTC); round 23 (P-GRD23,
+the thresholds); S-RIG (scoping the rigorous evaluation of the constants, by the author's decision of 2026-12-04);
+APPC-PEND (Appendix C's six non-computational markers); PROD-PREP (the production of (1, D_A) and the D* pilots);
+SCOPE-D (the direction-resolved first-order step, for round 24). Agent briefs: scratchpad briefs.txt (and on the
+checkpoint branch).
+
+**Paused at the weekly usage limit (2026-11-30 ~16:30 UTC). To resume:**
+1. The layout B v-strip next to (2,1) was limited by the reference's x-resolution at M = 124 near u = −2 (B-SOLV
+   §12.M). The seed 1 D_A reference is being rerun as scratchpad/bsolv/s1C_r: layout B, M = 184, n1tol 1e-62. Resume it
+   with `cd scratchpad/bsolv/s1C_r && setsid nohup nice -n 5 ../solver_qd_fix s1C.cfg > run.out 2>&1 < /dev/null &`
+   (checkpoint s1C.ckpt) and keep a tracked background wait running, since the container is reclaimed when the session
+   is idle. If the scratchpad is gone, rebuild from the checkpoint branch ccr-af9edcf6-checkpoint: the binary from
+   solver/ (README build line, -DUSE_QD), the constants with `solver/consts.py 28 30 184`, and s1C.cfg from
+   scratch/bsolv/s1C_r/, then start from scratch (about 30 h on four cores, estimated).
+2. After DONE: the post-processing of B-SOLV's HANDOFF.md (coefficients, layout B tables at p = 52, overlaps of all four
+   elements, own parts), and the v-strip against ϱ_t = 2.14e-22.
+3. Then segment 0 of (1, D_A) by the rule, round 23 (the thresholds), and the D* pilots.
+
+**Solver.** 9d0b8ae8 ties the N₁ Raychaudhuri tolerance to the working precision (the old 1e-34 floored the σ-tails near
+1e-48 and caused the interior overlap floor of about 2e-28). The references for (2, D*) and (1, D*) may need a rerun with
+it (about 28 h on two cores).
+
+**N_Ray (notes/reports/NRAY.md).** The rule's 40 sweeps on N₁ settle by sweep 20: a fixed point at M = 16, and at
+M = 184 a 2-cycle in three integers of G_R at the 2⁻³²⁰ level (PROD-PREP). Recheck with N_Ray 40 and 41 on each
+production grid.
+
+**Saved state.** The session's working files (evaluator programs and records, B-SOLV's notes and certificates, the
+reference line for segment 0, the agent briefs) are on the never-merged branch ccr-af9edcf6-checkpoint (5de4ed47).
+
 A chapter is **confirmed** when a second independent reading finds no Major and no minor finding left; nits left at
 that point go to the integration pass. "Depends on S4" marks chapters that use S4's tame estimates, which are being
 repaired (INTEGRATION.md, S4 Major 1) and must be re-checked when the repair lands.
