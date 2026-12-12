@@ -353,20 +353,34 @@ condition on the weights there. The coupling pass on p1A will use a frozen copy 
 2d86d7dd), kept in the scratchpad for the life of the store, with that md5 always given to cplcheck, which without one
 accepts any module.
 
-**Running (2026-12-12, 10:24 UTC).** WP-CPF, restarted on the author's word at 03:31 from its own notes after a stop
-between 03:12 and 03:26 UTC, is the builder of the sixteen ℱ_(m,ϰ), WPE's tightest inputs (Ball enclosures over a cell,
-an independent float, the precision across x against WPE's budget; m ≤ 2 first, m = 3 on order-six jets), whose first
-notes find that ℱ does not depend on the weights. The jets pass's long run on the assembled case of (1, D_A) started at
-04:41 UTC with R-WP-D's fixed code and two workers at the share production had (the author's decision of 2026-12-05):
-2,880 level-0 cells in 96 chunks, the case bound to the configuration by its parameter digest e725aa99…, and the
-hand-over script returned the reference to two threads from column 19's checkpoint first. By 10:24 UTC 29 of the 96
-chunks were written (880 cells at 22.9 CPU-s each, none failed; about 12.7 core-hours still owed at level 0), and 136 of
-the 880 (15.5 %) are hot under the run's threshold rule; at least one cell's level-0 upper end of k₃ is not finite,
-which the run records as +inf and refines like any hot cell. The workers also run the four 𝒢^Φ elements at μ = 1, about
-4.2 CPU-h each: (1, 1) finished at 08:54 UTC with G^ρ ≤ 10.5557 over its 1,296 cells, and (2, 1) was at batch 30 of 162
-at 10:24. With them, level 0 needs some eleven to twelve hours more on the two workers, and the finer levels follow; the
-run stops at level 5 and writes DONE.json then even if hot cells are left, in which case they need a further pass before
-K₃ is read.
+WP-CPF (notes/reports/WP-CPF.md; its reader is running) enclosed the sixteen ℱ_(m,ϰ), m = 0 to 3, with ℱ^D_m and ℱ^Y_m,
+as per-cell upper ends PROVED at every point of a WP-D cell, the axis included, by the top ε-coefficient of L̂[ĝ + H] in
+order-three Taylor models and, for the operator norm, the smaller of a Gram bound and a new vertex bound, whose excess
+falls quadratically in the cell width where the Gram bound's falls linearly. WPE should read ℱ_(m,ϰ) itself: the reduced
+form is never smaller and up to 11.5 times larger. The point route agrees with the text's recursion to 6 × 10⁻¹⁴, and an
+independent float is contained at 13,280 point checks on 128 cells near v = ½ and at WPE's four tightest cells. Against
+WPE's nodes (FLOAT) the 0.199 % budget binds only ℱ_(0,0), mostly for v < 0.8; 2⁻⁶ suffices at the tightest cells, but
+near v = ½ ℱ_(0,0) needs 2⁻⁹·⁴ to 2⁻⁹·⁵ in σ alone, one or two halvings beyond the jets pass's level 5 in a strip of 3.3
+% of the σ range, while no uniform cover is affordable (18,000 to 344,000 CPU-h, estimated). The m ≥ 1 values must be
+recomputed on the leaves, not inherited from level 0, where they are 26 to 134 times the value. In production a cell
+costs 3.5 CPU-s at m = 0, 23 at m ≤ 2 and 155 at m = 3; the jets pass's level 0 at m ≤ 2 would take about 19 CPU-h
+(estimated). The module refuses before any write and binds every parent value it uses; it passes its own checker and the
+store's verify on copies of five pilot stores, and its selftest passes with every negative control caught. Left: m = 3
+checked against the float at one cell only, σ = −1 itself, precision on production ĝ, the store-wide run, and the σ
+split for the strip near v = ½.
+
+**Running (2026-12-12, 10:49 UTC).** R-WP-CPF, an independent reader of WP-CPF's report and module, started at 10:50
+UTC; it is to say whether the enclosures hold and where the ℱ pass goes on p1A among the post-passes. The jets pass's
+long run on the assembled case of (1, D_A) started at 04:41 UTC with R-WP-D's fixed code and two workers at the share
+production had (the author's decision of 2026-12-05): 2,880 level-0 cells in 96 chunks, the case bound to the
+configuration by its parameter digest e725aa99…, and the hand-over script returned the reference to two threads from
+column 19's checkpoint first. By 10:24 UTC 29 of the 96 chunks were written (880 cells at 22.9 CPU-s each, none failed;
+about 12.7 core-hours still owed at level 0), and 136 of the 880 (15.5 %) are hot under the run's threshold rule; at
+least one cell's level-0 upper end of k₃ is not finite, which the run records as +inf and refines like any hot cell. The
+workers also run the four 𝒢^Φ elements at μ = 1, about 4.2 CPU-h each: (1, 1) finished at 08:54 UTC with G^ρ ≤ 10.5557
+over its 1,296 cells, and (2, 1) was at batch 30 of 162 at 10:24. With them, level 0 needs some eleven to twelve hours
+more on the two workers, and the finer levels follow; the run stops at level 5 and writes DONE.json then even if hot
+cells are left, in which case they need a further pass before K₃ is read.
 
 The runs:
 - The reference rerun s1C_r (layout B, M = 184): 19 of 30 columns done (the nineteenth at 04:36 UTC on 2026-12-12, with
