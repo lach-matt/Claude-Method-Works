@@ -369,7 +369,7 @@ store's verify on copies of five pilot stores, and its selftest passes with ever
 checked against the float at one cell only, σ = −1 itself, precision on production ĝ, the store-wide run, and the σ
 split for the strip near v = ½.
 
-**Running (2026-12-12, 10:49 UTC).** R-WP-CPF, an independent reader of WP-CPF's report and module, started at 10:50
+**Running (2026-12-12, 10:49 UTC).** R-WP-CPF, an independent reader of WP-CPF's report and module, started at 10:49
 UTC; it is to say whether the enclosures hold and where the ℱ pass goes on p1A among the post-passes. The jets pass's
 long run on the assembled case of (1, D_A) started at 04:41 UTC with R-WP-D's fixed code and two workers at the share
 production had (the author's decision of 2026-12-05): 2,880 level-0 cells in 96 chunks, the case bound to the
