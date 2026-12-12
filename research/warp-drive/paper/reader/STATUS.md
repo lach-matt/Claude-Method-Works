@@ -319,7 +319,7 @@ negative control. The two kinds would cost 43–88 CPU-h and about 34 CPU-h (est
 letters on p1A's two workers. Installing the patch on p1A, which runs the unpatched code, means stopping, patching,
 enabling and resuming it; that waits for the reader. Nothing built reads the weights.
 
-**Running (2026-12-12, 06:41 UTC).** WP-Z, a builder carrying the author's ruling on the weights through the evaluation:
+**Running (2026-12-12, 07:46 UTC).** WP-Z, a builder carrying the author's ruling on the weights through the evaluation:
 z and z̲ as functions of (u, v) (the seed radius of lem:tl5-seed the first candidate in place of the approximant's R),
 the six parameters per case re-tested or re-optimised, 𝔅's enclosures and WPE's rates recomputed, and the effect on W
 and the pins in all four cases. R-WP-L4, an independent reader of WP-L4's report and patch, started at 06:41 UTC; it is
@@ -330,8 +330,11 @@ against WPE's budget; m ≤ 2 first, m = 3 on order-six jets), whose first notes
 weights. The jets pass's long run on the assembled case of (1, D_A) started at 04:41 UTC with R-WP-D's fixed code and
 two workers at the share production had (the author's decision of 2026-12-05): 2,880 level-0 cells in 96 chunks, the
 case bound to the configuration by its parameter digest e725aa99…, and the hand-over script returned the reference to
-two threads from column 19's checkpoint first. By 06:04 UTC 8 of the 96 chunks were written (256 cells at 19.2 CPU-s
-each, none failed; about 14 core-hours, some seven hours on the two workers, still owed at level 0). The runs:
+two threads from column 19's checkpoint first. By 07:44 UTC 18 of the 96 chunks were written (552 cells at 19.6 CPU-s
+each, none failed; about 12.7 core-hours, some six and a half hours on the two workers, still owed at level 0), and 56
+of the 552 (10.1 %) are hot under the run's threshold rule, to be refined at the next level.
+
+The runs:
 - The reference rerun s1C_r (layout B, M = 184): 19 of 30 columns done (the nineteenth at 04:36 UTC on 2026-12-12, with
   its checkpoint: 3.5 h on four threads, against 3.7 to 6.5 h per column over the seven before it on two threads, with
   the load). A container restart at about 00:39 UTC on 2026-12-12 stopped it about 3 h into column 19, which was lost;
