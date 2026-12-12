@@ -4,7 +4,7 @@
 
 ## Work in progress (2026-12-11, resumed at 05:40 UTC after the weekly pause)
 
-**Merged since the resumption** (chapter 87: 12,077 lines, md5 134adfed, 5,511 labels, 661 crosswalk rows; lint 0 hits;
+**Merged since the resumption** (chapter 87: 12,093 lines, md5 102eaeba, 5,511 labels, 661 crosswalk rows; lint 0 hits;
 assemble --check 0 problems; the in-memory check [] 0):
 - sec:tl5-hftheta (Section 57.37, round 23, P-GRD23): the thresholds, thm:tl5-hftheta4 and thm:tl5-hftheta;
 - sec:tl5-hfxi (Section 57.38, P-RIG0): the honest conversion of the residual and the constants, stated for a proved
@@ -41,22 +41,38 @@ assemble --check 0 problems; the in-memory check [] 0):
 - No further round is planned (coordinator, 2026-12-06, from COMB27): in D* the targets are bound by 𝔰_* through the
   recovery entry, for which SCOPE-L found no other construction, and in D_A the closing binds with 𝔰_* within 0.011
   decade, so a sharper closing (SCOPE-L's S1 included) could gain at most that much.
+- T-87 (reader R-T-87: 0 M, 3 m, 7 n, fixed copy adopted; the merged files reproduced from the fixed copy before they
+  replaced the bases): the nine changes the reports and reviews since the final build call for, in six edits, three of
+  them in chapter 87. In (a) of lem:tl5-hfxi-couplings, a clause, with its proof, that every constant formed with the
+  𝔮_(jj′) is nondecreasing in them, so that forming it with the bound 𝔮^Ξ bounds the text's (the reader's first minor
+  finding, that the closure step needs its terms nonnegative, fixed); in def:tl5-hfaleph-constants, 𝔨_B in 𝔎′ and 𝔎^ℵ
+  read as max(𝔷, 𝔤₁), with why the kinds lemma still holds. The chapter gains 16 lines and no label; its crosswalk rows
+  record source lines and none moves. No proved constant, pinned target or closing condition changes, and no printed
+  value moves.
 
-**Edited, not merged.** proofs/P-APPC2.md (Appendix C, 1,537 lines, md5 443c510e), its targets re-pinned once more,
-to round 27, at 5784fa86 (A-APPC4, reader R-A-APPC4: 0 M, 2 m, 7 n, fixed copy adopted): the closing conditions of
+**Edited, not merged.** proofs/P-APPC2.md (Appendix C, 1,605 lines, md5 a0e95774), its targets re-pinned once more, to
+round 27, at 5784fa86 (A-APPC4, reader R-A-APPC4: 0 M, 2 m, 7 n, fixed copy adopted): the closing conditions of
 thm:tl5-hfaleph4 at a stated free choice of options (Θ_Ω, U_Ω, and at each face the option of least evaluated 𝔜^Λ,
 whatever its 𝔜′), from COMB27's records with the proved inputs at grid points; no containment claimed. ϱ_t / f =
 10^(−20.47) / 10^(−20.62), 10^(−24.66) / 10^(−24.70), 10^(−27.53) / 10^(−27.70) for (1, D_A), (2, D*), (1, D*), and
 10^(−19.41) / 10^(−19.53) for (2, D_A): looser than the round-25 pins in both targets in every case, by 0.22 to 0.73
-decades. (2, D*) is pinned at the round-25 pins' own data (θ = 0.8125), not at the optimum: the same f, a ϱ_t looser
-by 0.034. Round 24's alternative pair for (2, D*) is withdrawn, the new pair being looser in both. The counts of
-(1, D_A) are now by segment, (9, 25) in segment 0 and (9, 50) in segments 1 to 5, with what was measured and what
-inferred stated; the D* cases stay provisional. The reader's two minor findings were over-strong wording (a lower bound
-stated as a maximum; an inferred figure labelled measured), fixed in the Placement. Its notes on the evidence led to
-corrections of segment 0's acceptance record (checkpoint branch, 588850b): four figures of the column-16 measurement,
-and the late defect of a cell found to shift by up to 1.4 decades when the cell before it ran with other counts,
-although its data differ only at 10⁻⁸⁰; hypothesis, not traced: the binary64 inner solve's roundings. The rule stays
-exact and reproducible; counts for the other cases should be measured with the production's own counts.
+decades. (2, D*) is pinned at the round-25 pins' own data (θ = 0.8125), not at the optimum: the same f, a ϱ_t looser by
+0.034. Round 24's alternative pair for (2, D*) is withdrawn, the new pair being looser in both. The counts of (1, D_A)
+are now by segment, (9, 25) in segment 0 and (9, 50) in segments 1 to 5, with what was measured and what inferred
+stated; the D* cases stay provisional. The reader's two minor findings were over-strong wording (a lower bound stated as
+a maximum; an inferred figure labelled measured), fixed in the Placement. Its notes on the evidence led to corrections
+of segment 0's acceptance record (checkpoint branch, 588850b): four figures of the column-16 measurement, and the late
+defect of a cell found to shift by up to 1.4 decades when the cell before it ran with other counts, although its data
+differ only at 10⁻⁸⁰; hypothesis, not traced: the binary64 inner solve's roundings. The rule stays exact and
+reproducible; counts for the other cases should be measured with the production's own counts. T-87's other three edits
+are applied to it (reader R-T-87, below): where the targets come from, with the split of the closing budget
+(eq:appc-split) and the budgets formed from it (eq:appc-budgets); a new lemma, lem:appc-closing, proving from the
+targets that (a) and (c) of thm:tl5-hfaleph4 hold strictly, with where (b) comes from, since the certificates do not
+show it (the reader's second minor finding); and the choice paragraph made precise, its intervals of t disjoint (the
+third). Its crosswalk rows gain the three new labels and the row of sec:appc-spot moves from line 1257 to 1322; every
+row was checked against its label's line. Its lint hits rise from 219 to 248, all of them references to chapter 87's
+labels (each defined there once), pending markers of the targets, and the new rows' paths and widths, the kinds its
+other rows already carry.
 
 **Constants proved, not sampled (S-RIG).** Proved: the caps on 𝔰₁ (RIG-S2, audited by RIG-AUD1), Λ^R_0 over D^κ in all
 four cases (RIG-COND), and the fast engine (RIG-FAST, audited by RIG-AUD2; its fixes adopted). Reports in notes/reports/
@@ -459,53 +475,62 @@ written; the three elements seeded with their finished batches, only batches 7, 
 far 0.34577, 62.3321 and 5.98532, the original checkpoints unchanged; and both workers resumed at 18:29 UTC. Element (2,
 1)'s G^ρ is at least 62.33; it sets only that element's target radius, so it costs refinement, not W.
 
-T-87 (proofs/T-87.md, the writer's draft; its reader R-T-87 started at 19:35 UTC) went through the reports and reviews
-written since the final build for every place they say chapter 87 or Appendix C should say something it does not: 50
-items, of which 9 need a change, 18 are already in the text (each quoted) and 23 need nothing (each with its reason).
-The nine are carried by six edits. In chapter 87: a clause at the end of (a) of lem:tl5-hfxi-couplings that every
-constant formed with the 𝔮_(jj′) is nondecreasing in them, so forming it with the bound 𝔮^Ξ bounds the text's, with its
-proof; and in def:tl5-hfaleph-constants, 𝔨_B in 𝔎′ and 𝔎^ℵ read as max(𝔷, 𝔤₁), with why the kinds lemma still holds (no
-printed value moves, since 𝔷 ≥ 2.83 at every node). In Appendix C: where the targets come from, with the split of the
-closing budget stated; a new lemma proving from the targets that (a) and (c) of thm:tl5-hfaleph4 hold strictly (𝔰_*^ℵ ≤
-(31/40) 𝔰₁ among them), (b) not being shown by the certificates; and the choice paragraph made precise (options and 𝔲_M
-constant on finitely many intervals of t, the tie rule, both tilts 1/100 checked against the domain definition, μ for
-each case). No edit changes a proved constant, a pinned target or a closing condition. One item recorded for the
-evaluation, not the text: WPH's statement that every target and budget is monotone in each constant is not strictly true
-(a larger coefficient of η₀ in 𝔯^ℵ lowers η₀^♯ and can raise ϱ^♯); WP-PROV has been asked to check what that means for H
-fed upper ends of its inputs, and R-T-87 whether the text relies on it.
+T-87 (proofs/T-87.md, the reader's fixed copy; reader R-T-87, notes/reviews/R-T-87.md: CONFIRMED WITH THE FIXED COPY, 0
+M, 3 m, 7 n; merged at 20:16 UTC, above) went through the reports and reviews written since the final build for every
+place they say chapter 87 or Appendix C should say something it does not: 50 items, of which 9 need a change, 18 are
+already in the text (each quoted) and 23 need nothing (each with its reason). The nine are carried by six edits. In
+chapter 87: a clause at the end of (a) of lem:tl5-hfxi-couplings that every constant formed with the 𝔮_(jj′) is
+nondecreasing in them, so forming it with the bound 𝔮^Ξ bounds the text's, with its proof; and in
+def:tl5-hfaleph-constants, 𝔨_B in 𝔎′ and 𝔎^ℵ read as max(𝔷, 𝔤₁), with why the kinds lemma still holds (no printed value
+moves, since 𝔷 ≥ 2.83 at every node). In Appendix C: where the targets come from, with the split of the closing budget
+stated; a new lemma proving from the targets that (a) and (c) of thm:tl5-hfaleph4 hold strictly (𝔰_*^ℵ ≤ (31/40) 𝔰₁
+among them), (b) not being shown by the certificates; and the choice paragraph made precise (options and 𝔲_M constant on
+finitely many intervals of t, the tie rule, both tilts 1/100 checked against the domain definition, μ for each case). No
+edit changes a proved constant, a pinned target or a closing condition. One item recorded for the evaluation, not the
+text: WPH's statement that every target and budget is monotone in each constant is not strictly true (a larger
+coefficient of η₀ in 𝔯^ℵ lowers η₀^♯ and can raise ϱ^♯); R-T-87 found that the text does not rely on it:
+lem:appc-closing takes any coefficients satisfying eq:appc-split and never compares targets formed from two sets of
+them. Its note for the coordinator: H fed upper ends of its inputs is sound by lem:appc-closing, not by monotonicity,
+provided one set of coefficients is used throughout. ϱ_t, f and the bounds the data are checked against (η₀ ≤ η₀^♯, δ_w
+≤ ε^♯) must come from the same run of H, with one fixed 𝔰₁^Ξ; mixing runs is unsound in general, since a refinement of
+the store that tightens R₀ + r_M0 or L_η can lower ϱ_t, so a certificate that passed one run's targets is held again
+against a later run's, or the earlier run's whole set is kept. WPH §2.1's sentence (line 235) is corrected in the record
+by this note: the targets are not monotone in R₀ + r_M0, L_η and 𝔰₁, and H is sound because it forms every budget from
+one set of upper ends. WP-PROV has been sent the note.
 
-**Running (2026-12-12, 19:36 UTC).** WP-PROV, a builder started at 18:42 UTC, connects the jets pass's store to the
+**Running (2026-12-12, 20:16 UTC).** WP-PROV, a builder started at 18:42 UTC, connects the jets pass's store to the
 proved evaluation: a provider that serves each of E, F, G and H the largest upper end (smallest lower end) over the
 store's leaves meeting its cell, after checking every chunk's and sidecar's binding; an end-to-end run on pilot data
 with every refusal tested; whether p1A's cover is fine enough for them; and the run plan for when the store is complete.
-R-T-87, a reader, started at 19:35 UTC on T-87's draft (above). The jets pass's long run on the assembled case of (1,
-D_A) started at 04:41 UTC with R-WP-D's fixed code and two workers at the share production had (the author's decision of
-2026-12-05): 2,880 level-0 cells in 96 chunks, the case bound to the configuration by its parameter digest e725aa99…,
-and the hand-over script returned the reference to two threads from column 19's checkpoint first. By 14:05 UTC 42 of the
-96 chunks were written (1,272 cells at 31.0 CPU-s each; about 13.8 core-hours still owed at level 0), and 288 of the
-1,272 (22.6 %) are hot under the run's threshold rule; at least one cell's level-0 upper end of k₃ is not finite, which
-the run records as +inf and refines like any hot cell. Eight chunks have failed cells, 88 in all, from 09:40 UTC on: 26,
-28, 30, 32, 38 and 40 each lost 8 of 32, chunk 35 all 8 of its 8, and chunk 34 all 32 of 32 at 178 CPU-s per cell; apart
-from 35 each is even-numbered. The code gives a failing single cell +inf, so it is hot and its children are computed;
-WP-GF has all eight. The four 𝒢^Φ elements at μ = 1 (about 4.2 CPU-h each) share the workers: (1, 1) finished at 08:54
-UTC with G^ρ ≤ 10.5557 over its 1,296 cells, but (1, 2), (2, 1) and (2, 2) failed on their 9th, 63rd and 5th batch of
-162 (at 09:11, 11:34 and 12:03 UTC), each five times from its checkpoint with the same error, a Taylor-model reciprocal
-of the chart's R² whose range contains 0 after an overflow in exp, and were given up with their claims kept. The
-coordinator read only the status line's tail and missed the first of these until 12:19. Since a worker exits only when
-the letters are done and every 𝒢^Φ element is complete, the run cannot finish, and the post-passes cannot start, until
-the three are completed with fixed code. WP-GF's interim note (14:15 UTC) traces all 88 failed cells and the three
-refusals to one cause, an overestimate and not a true zero of R²: a blend weight exactly 0 on the cell keeps a
-Taylor-model residue of 2.2 × 10⁻¹⁶, which multiplies a neighbouring element's Chebyshev polynomial evaluated far
-outside its own box, where it reaches 10¹⁴ to 10²²; the stored values stay sound but loose. From the residue map it
-predicts that most chunks still to come fail in part (44, 46 and 47 next, and most of 50 to 95), each failing cell
-costing 55 to 178 CPU-s and then refined as hot. So, decided by the coordinator (the author may overrule it), the run's
-stop file was set at 14:17 UTC: the two chunks in flight finished, 43 with no failed cell and 42 with 8, at positions 16
-to 23 as predicted (side B's 38, 40 and 42 lose positions 0–7, 8–15 and 16–23), and the workers exited by 14:30 UTC,
-leaving 44 of the 96 level-0 chunks written and 96 failed cells in nine chunks; with WP-GF's fix read and installed,
-both workers resumed at 18:29 UTC (above), worker 0 on element (1, 2) and worker 1 rewriting chunk 24, level 0 now at 24
-of 96 chunks written. Level 0 needs about 50,000 CPU-s more (some 14 hours on one worker) and the three elements 52,500
-to 65,700 (15 to 18 hours on the other), estimated, and the finer levels follow; the run stops at level 5 and writes
-DONE.json then even if hot cells are left, in which case they need a further pass before K₃ is read.
+The jets pass's long run on the assembled case of (1, D_A) started at 04:41 UTC with R-WP-D's fixed code and two workers
+at the share production had (the author's decision of 2026-12-05): 2,880 level-0 cells in 96 chunks, the case bound to
+the configuration by its parameter digest e725aa99…, and the hand-over script returned the reference to two threads from
+column 19's checkpoint first. By 14:05 UTC 42 of the 96 chunks were written (1,272 cells at 31.0 CPU-s each; about 13.8
+core-hours still owed at level 0), and 288 of the 1,272 (22.6 %) are hot under the run's threshold rule; at least one
+cell's level-0 upper end of k₃ is not finite, which the run records as +inf and refines like any hot cell. Eight chunks
+have failed cells, 88 in all, from 09:40 UTC on: 26, 28, 30, 32, 38 and 40 each lost 8 of 32, chunk 35 all 8 of its 8,
+and chunk 34 all 32 of 32 at 178 CPU-s per cell; apart from 35 each is even-numbered. The code gives a failing single
+cell +inf, so it is hot and its children are computed; WP-GF has all eight. The four 𝒢^Φ elements at μ = 1 (about 4.2
+CPU-h each) share the workers: (1, 1) finished at 08:54 UTC with G^ρ ≤ 10.5557 over its 1,296 cells, but (1, 2), (2, 1)
+and (2, 2) failed on their 9th, 63rd and 5th batch of 162 (at 09:11, 11:34 and 12:03 UTC), each five times from its
+checkpoint with the same error, a Taylor-model reciprocal of the chart's R² whose range contains 0 after an overflow in
+exp, and were given up with their claims kept. The coordinator read only the status line's tail and missed the first of
+these until 12:19. Since a worker exits only when the letters are done and every 𝒢^Φ element is complete, the run cannot
+finish, and the post-passes cannot start, until the three are completed with fixed code. WP-GF's interim note (14:15
+UTC) traces all 88 failed cells and the three refusals to one cause, an overestimate and not a true zero of R²: a blend
+weight exactly 0 on the cell keeps a Taylor-model residue of 2.2 × 10⁻¹⁶, which multiplies a neighbouring element's
+Chebyshev polynomial evaluated far outside its own box, where it reaches 10¹⁴ to 10²²; the stored values stay sound but
+loose. From the residue map it predicts that most chunks still to come fail in part (44, 46 and 47 next, and most of 50
+to 95), each failing cell costing 55 to 178 CPU-s and then refined as hot. So, decided by the coordinator (the author
+may overrule it), the run's stop file was set at 14:17 UTC: the two chunks in flight finished, 43 with no failed cell
+and 42 with 8, at positions 16 to 23 as predicted (side B's 38, 40 and 42 lose positions 0–7, 8–15 and 16–23), and the
+workers exited by 14:30 UTC, leaving 44 of the 96 level-0 chunks written and 96 failed cells in nine chunks; with
+WP-GF's fix read and installed, both workers resumed at 18:29 UTC (above), worker 0 on element (1, 2) and worker 1
+rewriting chunk 24. By 20:15 UTC worker 1 had rewritten chunks 24 to 31 with no failed cell, at 21 to 23 CPU-s per cell,
+so level 0 stands at 32 of 96 chunks written, and worker 0 was at batch 64 of 162 of element (1, 2), about 100 CPU-s per
+batch, with no refusal. Level 0 needs about 50,000 CPU-s more (some 14 hours on one worker) and the three elements
+52,500 to 65,700 (15 to 18 hours on the other), estimated, and the finer levels follow; the run stops at level 5 and
+writes DONE.json then even if hot cells are left, in which case they need a further pass before K₃ is read.
 
 The runs:
 - The reference rerun s1C_r (layout B, M = 184): 20 of 30 columns done (the twentieth at 10:18 UTC on 2026-12-12, with

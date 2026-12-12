@@ -10085,7 +10085,11 @@ binomial coefficients C(j, m + 1) and Kronecker's δ,
 Then at p, with the maps 𝔄_IJ and 𝔔_IJ and the numbers ℭ_(jj′ϰ) and 𝔮_(jj′) of [[def:tl5-hf-coupling]]:
 
 (a) ℭ_(jj′ϰ) ≤ ℭ^Ξ_(jj′ϰ) and 𝔮_(jj′) ≤ 𝔮^Ξ_(jj′). So 𝔅_N(p) is at most, entry by entry, the matrix of [[eq:tl5-hf-bn]]
-formed with ℭ^Ξ_(jj′ϰ) in place of ℭ_(jj′ϰ), and s_N[𝔤](p) is at most its value with 𝔮^Ξ_(jj′) in place of 𝔮_(jj′).
+formed with ℭ^Ξ_(jj′ϰ) in place of ℭ_(jj′ϰ), and s_N[𝔤](p) is at most its value with 𝔮^Ξ_(jj′) in place of 𝔮_(jj′);
+so is, at p, for the N for which it is defined and in each of its forms, each of 𝔤_N, 𝔤_(N,g), 𝔤_(𝒥,s), 𝔤_(ϱ,s),
+𝔤_(ϱ,q), 𝔤^l_(ϱ,s), 𝔤^l_(ϱ,t), 𝔤^l_(ϱ,q), 𝔤_ϱ^l, 𝔎^D, 𝔎^D_ϱ, 𝔎^D₀ and 𝔎^ℵ of [[def:tl5-hfaleph-constants]]; and, with
+𝔮^Ξ_(jj′) in place of 𝔮_(jj′) at every point, so is every number formed from these, and from nonnegative numbers that do
+not involve the 𝔮_(jj′), through maxima, minima, sums, products, integrals and suprema with nonnegative coefficients.
 
 (b) For every word I with |I| = j and every j′ ≤ j, Σ_(|J|=j′) ‖𝔄_IJ‖ ≤ 𝒜^Ξ_(jj′) and Σ_(|J|=j′) ‖𝔔_IJ‖ ≤ 𝒬^Ξ_(jj′), the
 norms ‖·‖ being those of [[lem:tl5-hf-linfty]]. Hence, for ν′ ∈ (0, 1], 0 ≤ j ≤ N − 1, |C| ≤ N − 1 and numbers c_i ≥ 0,
@@ -10143,7 +10147,14 @@ and likewise 𝒬_(jj′) is, for j′ < j, the sum over the terms of 𝒬_(j−
 𝔮_(jj′) ≤ Σ_m C(j, m + 1) ℋ_m 𝔮_(j−1−m,j′), and 𝔮_(jj) = 1. As 𝔄_(∅J′) = 0 and 𝔔_(∅∅) is the identity, and the right
 sides are nondecreasing in the numbers of the lower levels, induction on j gives the first claims. The entries of 𝔒 in
 [[eq:tl5-hf-bn]] are nonnegative multiples of the ℭ_(jj′ϰ), the other entries of 𝔅_N do not involve them, and s_N[𝔤] is
-nondecreasing in each 𝔮_(jj′).
+nondecreasing in each 𝔮_(jj′). So is each of the numbers named after s_N[𝔤] in (a): it is a positive number times the
+Euclidean norm over j, with positive weights, of the sums over j′ ≤ j of 𝔮_(jj′) times nonnegative numbers that do not
+involve the 𝔮's, or, for 𝔤_ϱ^l at N = 4, the smaller of two such numbers. These multipliers are nonnegative because
+the counts in them are: each count is formed from nonnegative numbers by sums and products, less 1 or 𝔤₀ where its
+definition subtracts it, which is at most one term of the sum it is subtracted from, as in the proof of (b) of
+[[lem:tl5-hfaleph-kinds]]; 𝔠^♮_(j′)(μ) − 𝔠^D_(j′)(μ) ≥ 𝔠^ϱ_(j′)(μ) ≥ 0 by [[lem:tl5-hfe-rho]]; and the counts in 𝔎^ℵ
+are nonnegative by (b) of [[lem:tl5-hfaleph-kinds]]. Maxima, minima, sums, products, integrals and suprema with
+nonnegative coefficients of nonnegative nondecreasing functions of the 𝔮_(jj′) are nondecreasing in them.
 
 (b) Fix I with |I| = j. By the expression above and the triangle inequality, Σ_(|J′|=j′) ‖𝔄_(IJ′)‖ is at most the sum,
 over the terms (k, S), |S| = m, of: Σ_Z ‖v_Z ↦ 𝔭²_K · ℛ^V v‖ ≤ ℳ′_m if j′ = j − m, the jets of the words ZJ entering
@@ -11971,7 +11982,12 @@ counts of [[lem:tl5-hfaleph-kinds]] and 𝔠^(D,7) of [[lem:tl5-hfd-words]],
            + (𝔠^(o)_(j′)(μ) + 1) 𝔎′ + 𝔠^(v)_(j′)(μ) 𝔨_B C_P⁰ + 𝔠^(δ)_(j′)(μ) C_P⁰
            + 𝔠^(𝔷)_(j′)(μ) 𝔨_B C_P′)))²)^(1/2),                                                     {#eq:tl5-hfaleph-kd}
 
-every number in its form with index ℵ, 𝔎^D_ϱ and 𝔎^D₀ being kept in their forms with index ℵ; for N ≥ 6, 𝔎^ℵ := 𝔎^D. Let
+every number in its form with index ℵ, 𝔎^D_ϱ and 𝔎^D₀ being kept in their forms with index ℵ, and 𝔨_B in 𝔎′ and in
+[[eq:tl5-hfaleph-kd]] being max(𝔷, 𝔤₁), the number that [[def:tl5-hfv-constants]] puts in place of 𝔨_B in 𝔎, 𝔎_ϱ and
+𝔎₀. [[lem:tl5-hfaleph-kinds]] holds with max(𝔷, 𝔤₁) in place of 𝔨_B: its proof uses of 𝔨_B only 1 ≤ 𝔨_B, 𝔷 ≤ 𝔨_B
+and, for a factor H, |H| ≤ 𝔨_B |h|, and in (d) that the 𝔨_B of 𝔓′ is at most that of 𝔓, max(𝔷, 2); and
+1 ≤ 𝔤₁ = 1 + 2𝔰_♭ ≤ 5/4, and in its setting 𝔰 ≤ 𝔰_♭ on Q(a, b), as 𝔰₀^♮ and the thresholds that replace it are at
+most 𝔰_♭, so that |H| ≤ 𝔤₁ |h| there by [[lem:tl5-hfc-h]]. For N ≥ 6, 𝔎^ℵ := 𝔎^D. Let
 S_F^ℵ, 𝔯^ℵ and ε^ℵ be S_F^Λ, 𝔯^Λ and ε^Λ so formed, let S_M^ℵ and ε_M^ℵ be S_M^Λ and ε_M^Λ so formed for N = 4, and
 S_M^ℵ = ε_M^ℵ := 0 for N ≥ 6, and put
 

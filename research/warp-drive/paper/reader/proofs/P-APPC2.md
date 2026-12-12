@@ -1228,10 +1228,29 @@ domain, by (c) there, B^ϱ_ij being the number B^Ξ_ℓ of the same set formed w
 
 ### Certified outcomes {#sec:appc-outcomes}
 
-The targets of a case are ϱ_t and f. ϱ_t is one tenth of the bound that its closing needs of the number ϱ of
-[[lem:tl5-hf-linfty]] at level four ([[lem:tl5-hf4-linfty]]), which bounds the unweighted Lie derivatives of
-order at most 3 of 2R̂ic; and f is the number for which 2f 𝒮₀[𝒢] is one tenth of the bound that its closing needs
-of 𝒮[s₄[2R̂ic]], with 𝒢 as in [[sec:appc-norm]]. B^Ξ_ij is the largest of the numbers μ^(|α|/2) B^(ab)_(ij,α)
+The targets of a case are ϱ_t and f. They are formed from the constants with index ℵ of [[def:tl5-hfaleph-constants]]
+at level four, with the data and the choice of options of the case. Let ϱ and η₀ be the numbers of
+[[def:tl5-hf4-constants]], the values at the point with τ₁ = u*, τ₂ = v* of the functions of [[lem:tl5-hf-linfty]] at
+level four ([[lem:tl5-hf4-linfty]]), so that ϱ bounds the unweighted Lie derivatives of order at most 3 of 2R̂ic, and
+let c_𝔯^ϱ, c_𝔯^η, c_ε, c_M, c_S, c_𝔰^𝔜, c_𝔰^ϱ and c_𝔰^η be positive numbers with
+
+    𝔯^ℵ ≤ c_𝔯^ϱ ϱ + c_𝔯^η η₀,      ε^ℵ ≤ 𝒮[s₄[2R̂ic]] + c_ε ϱ,      ε_M^ℵ ≤ c_M ϱ η₀,
+    S_F^ℵ + S_M^ℵ ≤ c_S,      𝔰_*^ℵ[𝔜] ≤ c_𝔰^𝔜 𝔜 + c_𝔰^ϱ ϱ + c_𝔰^η η₀   for every 𝔜 ≥ 0,              {#eq:appc-split}
+
+with 𝒮 of [[eq:tl5-hf-source]] for a = u*, b = v*. For each case they are formed from the suprema and integrals of
+which these constants are made, and they are entered with the targets [[pending:computational-appc-targets]]. With 𝔰₁,
+ϑ₁ and ϑ₂ those of [[thm:tl5-hfaleph4]], and with numbers r_ℵ ∈ (0, 1 − max(ϑ₁, ϑ₂)) and s_ℵ ∈ (0, 1) of the case, the
+part of 1 − max(ϑ₁, ϑ₂) left to 𝔯^ℵ and the share of the error bound left to 𝒮[s₄[2R̂ic]], put
+
+    η^♯ := 1 − max(ϑ₁, ϑ₂) − r_ℵ,      k^♯ := (η^♯)^(−1/2) + (η^♯)⁻¹,
+    ε^♯ := min(η^♯/(40 k^♯ c_S), 𝔰₁ (1 + (9/10)^(1/2))/(4 k^♯ c_𝔰^𝔜)),
+    η₀^♯ := min(𝔰₁/2, r_ℵ/(2 c_𝔯^η), 𝔰₁/(4 c_𝔰^η)),
+    ϱ^♯ := min((1 − s_ℵ) ε^♯/(c_ε + c_M η₀^♯), r_ℵ/(2 c_𝔯^ϱ), 𝔰₁/(4 c_𝔰^ϱ)).                         {#eq:appc-budgets}
+
+The targets are one tenth of the bounds ϱ^♯ of ϱ and s_ℵ ε^♯ of 𝒮[s₄[2R̂ic]]: ϱ_t := ϱ^♯/10, and f is the number
+with 2f 𝒮₀[𝒢] = s_ℵ ε^♯/10, with 𝒢 as in [[sec:appc-norm]]. Each target is printed rounded down to two decimals of its
+decimal logarithm. By [[lem:appc-closing]], ϱ ≤ ϱ_t and 𝒮[s₄[2R̂ic]] ≤ 2f 𝒮₀[𝒢], with δ_w ≤ ε^♯ and η₀ ≤ η₀^♯, give
+(a) and (c) of [[thm:tl5-hfaleph4]]. B^Ξ_ij is the largest of the numbers μ^(|α|/2) B^(ab)_(ij,α)
 of element (i, j), over ab and |α| ≤ 4, with the μ of the case, and B^ϱ_ij is the largest of its certificates
 [[eq:appc-certificate]] of order at most 3; the allocated targets f_ij and ϱ_ij are [[eq:appc-target]]. So each
 certificate is held against a number of its own element.
@@ -1244,15 +1263,61 @@ certificate is held against a number of its own element.
 The targets are those of the closing conditions of [[thm:tl5-hfaleph4]] at level four with the constants with index ℵ
 evaluated for the three cases [[pending:computational-appc-targets]], formed with Θ_Ω = {0.3, 0.5, 0.7, 0.8, 0.9, 0.95,
 0.98, 0.995}, with U_Ω the 97 constant functions 10^(7k/96 − 2), k = 0, …, 96, and with the choice of options of
-[[lem:tl5-hfomega-mixed]] that takes for each t the option of least evaluated 𝔜^Λ_(o,t) of [[lem:tl5-hflambda-mixed]], ∘
-among them, whatever its 𝔜′_(o,t). The theorem holds for this choice, as for every choice; its comparison with the
-constants with index Π, which needs a choice admissible in products, is not used. For the case (2, D_A) the targets are
-ϱ_t = 10^(−19.41) and f = 10^(−19.53). The values of f above were formed with 7^(j′/2) √15 ρ⁻¹ in place of the numbers
-𝒢^Φ_(j′) of [[lem:tl5-hfphi-residual]] (b), and are re-formed with these; the numbers 𝒢^ϱ_ij are entered with the
-certificates
+[[lem:tl5-hfomega-mixed]] that takes, on each of finitely many disjoint intervals of t whose union is [−10, u*], the
+option of least evaluated 𝔜^Λ_(o,t) of [[lem:tl5-hflambda-mixed]], ∘ among them, whatever its 𝔜′_(o,t) (on a tie with ∘
+the option ∘; among other options of equal evaluated 𝔜^Λ_(o,t) the one of least 𝔲, and at equal 𝔲 the first pair of
+[[lem:tl5-hfomega-transport]] before the second). The evaluated 𝔜^Λ_(o,t) of an option is one bound of 𝔜^Λ_(o,t) for all
+t of the interval, so the option taken is constant on each interval and the choice assigns the options on Borel sets, as
+[[lem:tl5-hfomega-mixed]] requires; the weight 𝔲_M is constant on the same intervals, as [[lem:tl5-hfxi-choices]]
+admits, and each integral over t in the constants is at most the sum, over finitely many intervals that cover its range
+of t, of the length of the interval times a bound of its integrand there (the paragraph after [[lem:tl5-hft-face]]). The
+theorem holds for this choice, as for every choice; its comparison with the constants with index Π, which needs a choice
+admissible in products, is not used. In each case the tilted domain is that of [[def:tl5-wg-domains]] with both of its
+tilts equal to 1/100, which meet the two conditions there in both regions (3/100 < u* + 10 and (u* + 10)/100 < 3 =
+v* − 1/2, as u* + 10 is 8 or 89/10); μ is 10⁻⁵, 3 × 10⁻⁶, 10⁻⁶ and 3 × 10⁻⁵ for (1, D_A), (2, D*), (1, D*) and (2, D_A);
+and the other data of a case, among them the exponent θ of [[def:tl5-hfq-constants]], ϑ₁, ϑ₂ and 𝔰₁ of
+[[thm:tl5-hfaleph4]], 𝔰_♭ of [[def:tl5-hfs-bounds]], 𝔵^(z,Ξ) of [[lem:tl5-hfxi-thresholds]], r_ℵ and s_ℵ, the rates and
+the free functions of [[lem:tl5-hfxi-choices]], are entered with the targets [[pending:computational-appc-targets]].
+For the case (2, D_A) the targets are ϱ_t = 10^(−19.41) and f = 10^(−19.53). The values of f above were formed with
+7^(j′/2) √15 ρ⁻¹ in place of the numbers 𝒢^Φ_(j′) of [[lem:tl5-hfphi-residual]] (b), and are re-formed with these; the
+numbers 𝒢^ϱ_ij are entered with the certificates
 [[pending:computational-appc-targets]].
 For each element [[sec:appc-spot]] also gives the parameters of its certificate: the box 𝔅, ρ, N, the coverings of
 [[lem:appc-analytic]] (i) and (ii), the numbers r_s, q_R and M, and the numbers B^(ab)_(ij,α).
+
+**Lemma {#lem:appc-closing}** (The targets and the closing conditions.) In the setting of [[thm:tl5-hfaleph4]], with
+a choice of options as there and the constants with index ℵ formed with it, let the numbers of [[eq:appc-split]] and
+[[eq:appc-budgets]] be as there, and suppose that
+
+    ϱ ≤ ϱ^♯/10,      𝒮[s₄[2R̂ic]] ≤ s_ℵ ε^♯/10,      δ_w ≤ ε^♯,      η₀ ≤ η₀^♯.
+
+Then η_ℵ > η^♯ > 0, 4A_ℵ B_ℵ ≤ 1/10, η₀ ≤ 𝔰₁/2 and 𝔰_*^ℵ ≤ (31/40) 𝔰₁. So (a) and (c) of [[thm:tl5-hfaleph4]] hold.
+
+*Proof.* As r_ℵ < 1 − max(ϑ₁, ϑ₂), η^♯ > 0. By [[eq:appc-split]] and the minima of [[eq:appc-budgets]],
+𝔯^ℵ ≤ c_𝔯^ϱ ϱ^♯/10 + c_𝔯^η η₀^♯ ≤ r_ℵ/20 + r_ℵ/2 < r_ℵ, so η_ℵ = 1 − max(ϑ₁, ϑ₂) − 𝔯^ℵ > η^♯. In the same way
+
+    ε^ℵ + ε_M^ℵ ≤ 𝒮[s₄[2R̂ic]] + (c_ε + c_M η₀) ϱ ≤ s_ℵ ε^♯/10 + (c_ε + c_M η₀^♯) ϱ^♯/10 ≤ ε^♯/10,
+
+the last as (c_ε + c_M η₀^♯) ϱ^♯ ≤ (1 − s_ℵ) ε^♯. As A_ℵ and B_ℵ are nonincreasing in η_ℵ > 0 and nondecreasing in
+δ_w, in ε^ℵ + ε_M^ℵ and in S_F^ℵ + S_M^ℵ,
+
+    A_ℵ ≤ (η^♯)^(−1/2) ε^♯ + (η^♯)⁻¹ ε^♯/10 ≤ k^♯ ε^♯,      B_ℵ ≤ c_S/η^♯,
+
+so 4A_ℵ B_ℵ ≤ 4k^♯ c_S ε^♯/η^♯ ≤ 1/10 by the first term of the minimum that defines ε^♯. So
+[[eq:tl5-hfaleph-closing4]] holds, its left side being 4A_ℵ B_ℵ; and as η_ℵ > 0, Y_ℵ is defined,
+(1 − 4A_ℵ B_ℵ)^(1/2) ≥ (9/10)^(1/2), and by the second term of that minimum
+
+    c_𝔰^𝔜 Y_ℵ ≤ 2c_𝔰^𝔜 A_ℵ/(1 + (9/10)^(1/2)) ≤ 2c_𝔰^𝔜 k^♯ ε^♯/(1 + (9/10)^(1/2)) ≤ 𝔰₁/2.
+
+[[eq:appc-split]] with 𝔜 = Y_ℵ, c_𝔰^ϱ ϱ ≤ c_𝔰^ϱ ϱ^♯/10 ≤ 𝔰₁/40 and c_𝔰^η η₀ ≤ c_𝔰^η η₀^♯ ≤ 𝔰₁/4 give
+𝔰_*^ℵ = 𝔰_*^ℵ[Y_ℵ] ≤ 𝔰₁/2 + 𝔰₁/40 + 𝔰₁/4 = (31/40) 𝔰₁ < 𝔰₁, which completes (c). Finally η₀ ≤ η₀^♯ ≤ 𝔰₁/2 < 𝔰₁,
+which is (a). ∎
+
+The certificates, held against their targets as in [[sec:appc-norm]], give the first two hypotheses of
+[[lem:appc-closing]], since the printed ϱ_t is at most ϱ^♯/10 and the printed f gives 2f 𝒮₀[𝒢] ≤ s_ℵ ε^♯/10. The other
+two are conditions on the data of [[thm:tl5-hfaleph4]]. Its hypothesis (b), on the rates, is not shown by the
+certificates: it is a condition on the rates of the case, which follows by (a) of [[lem:tl5-hfxi-rates]] from one on
+each set of a finite covering of D^κ, and the rates are entered with the targets [[pending:computational-appc-targets]].
 
 ### Digests and spot values {#sec:appc-spot}
 
@@ -1534,4 +1599,7 @@ draft; the draft's rows for sec:appc-format, eq:appc-linecheck, lem:appc-checks 
     eq:appc-certificate	paper/reader/proofs/P-APPC2.md@PENDING:1204	P-APPC2, display	unchanged; certificate numbers stated rounded upward
     eq:appc-target	paper/reader/proofs/P-APPC2.md@PENDING:1216	P-APPC2, display	the element targets f_ij = f e^(phi_ij/2) and rho_ij = rho_t/(2 G^rho_ij); phi_ij the minimum of phi over the points of U_ij in the tilted domain; G^rho_ij = max_(|J|<=3) G^Phi_J (mu = 1) on the interior of U_ij
     sec:appc-outcomes	paper/reader/proofs/P-APPC2.md@PENDING:1229	P-APPC2, section	targets rho_t (bound of rho / 10) and f (2f S_0[G] = bound of S[s_4] / 10) per case (COMB27 rule targets / 10 of thm:tl5-hfaleph4, records ZSC with DZ1, ZT, DZ2 and the Gram z proved at the grid points; Theta_Omega, U_Omega and the choice by least Y^Lambda stated; (2, D*) at the present pins' choice; the round-24 alternative of thm:tl5-hfpi4 withdrawn); B^Xi_ij against f_ij, B^rho_ij against rho_ij; f to be re-formed with G^Phi_(j'); outcomes pending
-    sec:appc-spot	paper/reader/proofs/P-APPC2.md@PENDING:1257	P-APPC2, section	new; replaces sec:appc-specimen: constants entered, per-case slots pending
+    eq:appc-split	paper/reader/proofs/P-APPC2.md@PENDING:1238	P-APPC2, display	new; the linear split of r^aleph, eps^aleph, eps_M^aleph, S_F^aleph + S_M^aleph and s_*^aleph[Y] in rho and eta_0 with positive coefficients of the case
+    eq:appc-budgets	paper/reader/proofs/P-APPC2.md@PENDING:1248	P-APPC2, display	new; the budgets eta^#, k^#, eps^#, eta_0^# and rho^# from the split, r_aleph and s_aleph
+    lem:appc-closing	paper/reader/proofs/P-APPC2.md@PENDING:1288	P-APPC2, Lemma	new; rho <= rho^#/10, S[s_4[2Ric]] <= s_aleph eps^#/10, delta_w <= eps^# and eta_0 <= eta_0^# give the conditions of thm:tl5-hfaleph4 (the targets close)
+    sec:appc-spot	paper/reader/proofs/P-APPC2.md@PENDING:1322	P-APPC2, section	new; replaces sec:appc-specimen: constants entered, per-case slots pending
