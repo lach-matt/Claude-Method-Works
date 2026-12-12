@@ -545,7 +545,7 @@ stored upper ends contract per level, child against parent and against the point
 own K₃ pass writes level 1 under its roughly 330 hot leaves, and one planner level on about 20 named leaves under the
 cells that decide E, F and G (about 3.5 CPU-h) closes the rest.
 
-**Running (2026-12-12, 22:46 UTC).** SCOPE-P, a scoping analyst started at 22:45 UTC, is to find the cheapest route that
+**Running (2026-12-12, 23:25 UTC).** SCOPE-P, a scoping analyst started at 22:45 UTC, is to find the cheapest route that
 proves E's, F's and G's inputs tight enough for (1, D_A) to certify, with its cost and calendar on this machine: the
 isotropic named-leaf loop, enclosures computed directly on the rate test's own cover cells and refined anisotropically,
 a leaf that stores a first-order enclosure in place of a constant, and what lowers E's demand; or to say plainly that
@@ -553,14 +553,19 @@ none is affordable and what would change that. WP-PROV2, a builder started at 22
 run plan that do not depend on the route: F, W-L2's final W and G at one exact 𝔰₁^Ξ read from a file; H taking W and S_F
 from their output files, bound; the engine of each chunk checked; W-L2's final W through the provider; a read-only tool
 that measures how the stored upper ends contract per level, for when p1A writes level 1; and the refine-named program,
-separate from wpd.py, tested on a pilot copy only. The jets pass's long run on the assembled case of (1, D_A) started at
-04:41 UTC with R-WP-D's fixed code and two workers at the share production had (the author's decision of 2026-12-05):
-2,880 level-0 cells in 96 chunks, the case bound to the configuration by its parameter digest e725aa99…, and the
-hand-over script returned the reference to two threads from column 19's checkpoint first. By 14:05 UTC 42 of the 96
-chunks were written (1,272 cells at 31.0 CPU-s each; about 13.8 core-hours still owed at level 0), and 288 of the 1,272
-(22.6 %) are hot under the run's threshold rule; at least one cell's level-0 upper end of k₃ is not finite, which the
-run records as +inf and refines like any hot cell. Eight chunks have failed cells, 88 in all, from 09:40 UTC on: 26, 28,
-30, 32, 38 and 40 each lost 8 of 32, chunk 35 all 8 of its 8, and chunk 34 all 32 of 32 at 178 CPU-s per cell; apart
+separate from wpd.py, tested on a pilot copy only. SCOPE-W, a scoping analyst started at 23:24 UTC at the author's
+request, re-evaluates all the outstanding work other than SCOPE-P's question: for each item, whether completed work, a
+known result or a standard method from outside removes it, shrinks it, merges it with another or moves it earlier (among
+them what the reference rerun still provides now that the production is complete, what D* can take over from (1, D_A) or
+skip by the Π-bounds fallback, whether the re-pin can be split by case, and whether Appendix C's text can merge before
+its numbers), with costs, and whether each change is proved. The jets pass's long run on the assembled case of (1, D_A)
+started at 04:41 UTC with R-WP-D's fixed code and two workers at the share production had (the author's decision of
+2026-12-05): 2,880 level-0 cells in 96 chunks, the case bound to the configuration by its parameter digest e725aa99…,
+and the hand-over script returned the reference to two threads from column 19's checkpoint first. By 14:05 UTC 42 of the
+96 chunks were written (1,272 cells at 31.0 CPU-s each; about 13.8 core-hours still owed at level 0), and 288 of the
+1,272 (22.6 %) are hot under the run's threshold rule; at least one cell's level-0 upper end of k₃ is not finite, which
+the run records as +inf and refines like any hot cell. Eight chunks have failed cells, 88 in all, from 09:40 UTC on: 26,
+28, 30, 32, 38 and 40 each lost 8 of 32, chunk 35 all 8 of its 8, and chunk 34 all 32 of 32 at 178 CPU-s per cell; apart
 from 35 each is even-numbered. The code gives a failing single cell +inf, so it is hot and its children are computed;
 WP-GF has all eight. The four 𝒢^Φ elements at μ = 1 (about 4.2 CPU-h each) share the workers: (1, 1) finished at 08:54
 UTC with G^ρ ≤ 10.5557 over its 1,296 cells, but (1, 2), (2, 1) and (2, 2) failed on their 9th, 63rd and 5th batch of
@@ -583,7 +588,9 @@ level 0 stands at 44 of 96 chunks written, where it stood before the fix, and wo
 element (1, 2), about 105 CPU-s per batch, with no refusal. Level 0 needs about 50,000 CPU-s more (some 14 hours on one
 worker) and the three elements 52,500 to 65,700 (15 to 18 hours on the other), estimated, and the finer levels follow;
 the run stops at level 5 and writes DONE.json then even if hot cells are left, in which case they need a further pass
-before K₃ is read.
+before K₃ is read. At 23:23 UTC element (1, 2) was complete, G^ρ ≤ 5.59207 over its 1,296 cells (18,242 CPU-s, no
+refusal), and worker 0 went on to (2, 1); level 0 then stood at 49 of 96 chunks, every one since the fix with no failed
+cell.
 
 The runs:
 - The reference rerun s1C_r (layout B, M = 184): 20 of 30 columns done (the twentieth at 10:18 UTC on 2026-12-12, with
