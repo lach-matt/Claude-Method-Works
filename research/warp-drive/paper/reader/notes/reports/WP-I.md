@@ -1,7 +1,8 @@
 # WP-I: S5, the certificates of Appendix C on the production of case (1, D_A)
 
-Builder WP-I, 2026-12-13, written 05:37 UTC. Status: the program is built and tested and the run is prepared in
-S/wpi/run/. **The full run has not been started.** S =
+Builder WP-I, 2026-12-13, written 05:37 UTC. ⟦R-WP-I: this is the reader's fixed copy (R-WP-I, 2026-12-13); every
+change is marked ⟦R-WP-I: …⟧ and listed in S/reader/reviews/R-WP-I.md.⟧ Status: the program is built and tested and the
+run is prepared in S/wpi/run/. **The full run has not been started.** S =
 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad. Text references are to
 proofs/P-APPC2.md (C:line) and chapters/87-ten-l5.md (87:line), read by grep and sed ranges.
 
@@ -20,9 +21,9 @@ proofs/P-APPC2.md (C:line) and chapters/87-ten-l5.md (87:line), read by grep and
   - every output is bound to case.txt, digests.txt, every block it read, and the run's case row and p.
   - At the coordinator's request, the case row and p are now run parameters. One program serves (1, D_A), (2, D_A),
     (2, D*) and (1, D*), and a run per candidate p.
-- **Selftest: 34 of 34 pass** on the final code (609 s wall, 76.6 CPU-s, 69.8 MB). It has 10 positive controls,
-  including agreement with B-SOLV's cert3 and overlapK, and 24 negative controls, which must all be refused, among
-  them:
+- **Selftest: 34 of 34 pass** on the final code (609 s wall, 76.6 CPU-s, 69.8 MB). ⟦R-WP-I: 41 of 41 pass, 76.7 CPU-s,
+  VmHWM 70.1 MB on the reader's code_fix, which adds seven controls (§3).⟧ It has 10 positive controls, including
+  agreement with B-SOLV's cert3 and overlapK, and 24 negative controls, which must all be refused, among them:
   - a corrupted coefficient;
   - a wrong case digest;
   - a wrong element;
@@ -85,6 +86,11 @@ These numbers are checked two ways:
 
     sup_𝔅 |∂_t^α₁ ∂_σ^α₂ ∂_x^α₃ f̃_ab| ≤ (Σ|c^(ab,α)| + E_α)/(t_h^α₁ σ_h^α₂)   for all ab, |α| ≤ 4.
 
+⟦R-WP-I: the program does not form the coefficients c^(ab,α) of the derivative. It uses
+Σ|c^(ab,α)| ≤ Σ_k |c_k^(ab)| T_k1^(α₁)(1) T_k2^(α₂)(1) T_k3^(α₃)(1) (s5own.reduce_own l.428 and l.445, as cert3 does),
+which is larger and valid, since |T_k^(m)| ≤ T_k^(m)(1) on [−1, 1]. The bound is therefore the right-hand side above
+with this majorant in place of Σ|c^(ab,α)|.⟧
+
 - **Components.** The 8 components are ll, ln, nn, lx, nx, xx, 11, 22, with lx and nx divided by √w (regform).
 - **c.** c is the exact discrete Chebyshev transform of the values g_ab at the Chebyshev–Lobatto nodes of 𝔅
   (C:1154–1156).
@@ -113,7 +119,9 @@ These numbers are checked two ways:
 - **Tail tolerance tol3 = 10⁻²⁸.** The text fixes no tolerance; it requires only B ≤ the targets. 10⁻²⁸ sits about
   1.8 decades below the lowest ϱ_ij now foreseen:
   - 10^(−20.47 − 2.30) = 10^−22.77 at (2,1) with p1A's 2𝒢^ϱ_21;
-  - about 10^−26.2 if the maxlev case lowers the targets by 2.8 decades.
+  - about 10^−26.2 if the maxlev case lowers the targets by 2.8 decades. ⟦R-WP-I: from the figures here,
+    10^(−22.77 − 2.8) = 10^−25.57; the source of 10^−26.2 is not given. tol3 stays at least 1.8 decades below
+    either.⟧
 - **Changing tol3.** Each further decade costs about 6 % more nodes (measured on the (2,1) scan's choose_N). The
   certificates do not depend on the targets (SCOPE-W), so changing a target needs no rerun. Only a target within
   about a decade of tol3 would call for one: lower tol3 in plan.tsv and rerun "own" for that element (reader point
@@ -158,7 +166,10 @@ to K = 4 are covered.
 
 **What they are held against:**
 - B^ϱ_ij against ϱ_ij = ϱ_t/(2𝒢^ϱ_ij). 2𝒢^ϱ_ij is read from p1A's element records (store/gphi/el_i_j.npz, key Grho),
-  each checked against its .sha256 file.
+  each checked against its .sha256 file. ⟦R-WP-I: with the reader's s5sum.py (S/rwpi/code_fix/), each record must
+  also be p1A's G^ρ record of its own element (meta kind gphi, element), at μ = 1 over |J| ≤ 3 (mu 1, kmax ≥ 3), for
+  this case (background prod:<case sha256>), with Grho at least every 𝒢^Φ_J it holds; the four records now held
+  pass, (2,2)'s included. s5sum also refuses an own or overlap file without K = 4 and the 35 orders |α| ≤ 4.⟧
 - B^Ξ_ij against f, which is a lower bound of f_ij = f e^(φ_ij/2) since φ_ij ≥ 0. φ_ij is WP-E's.
 
 **The margins as printed** by s5sum are log₁₀ ϱ_ij − log₁₀ B^ϱ_ij, and log₁₀ f − log₁₀ B^Ξ_ij as a lower bound.
@@ -172,7 +183,10 @@ The ϱ_ij from p1A's records (as read: 2G^ρ = 21.11, 11.18 and 200.65):
 - (1,1): 10^−21.79;
 - (1,2): 10^−21.52;
 - (2,1): 10^−22.77;
-- (2,2): p1A has not yet written it (05:36 UTC).
+- (2,2): p1A has not yet written it (05:36 UTC). ⟦R-WP-I: written at 06:14:11 UTC (store/gphi/el_2_2.npz, sha256
+  459bf2eb…, G^ρ ≤ 48.6703, after WP-GF's fix): 2G^ρ = 97.34 = 10^1.9883, ϱ_22 = 10^−22.46 (3.48·10⁻²³). Exact
+  logarithms of the four: ϱ_11 = 10^−21.7945, ϱ_12 = 10^−21.5186, ϱ_21 = 10^−22.7724 (1.689·10⁻²³),
+  ϱ_22 = 10^−22.4583.⟧
 
 ### 1.5 What S5 does not compute
 
@@ -207,6 +221,11 @@ The ϱ_ij from p1A's records (as read: 2G^ρ = 21.11, 11.18 and 200.65):
 - Reassembly: `cat parts/s5own_head.py parts/cert3_majorant_86_136.txt parts/s5own_tail.py > s5own.py`, and the same
   for s5ovl.py with overlapK_body_279_367.txt.
 - Everything runs as `python3 -I -B` (3.13, python-flint 0.9.0).
+- ⟦R-WP-I: the reader's S/rwpi/code_fix/ changes two files and nothing the computation uses: s5sum.py
+  (3d0df08e10feed422060345abb492049) binds each p1A record by its meta (kind, element, μ, kmax, background = this
+  case) and refuses an own or overlap file whose K or α list is not |α| ≤ 4; s5selftest.py
+  (bec518783dcb97f5cf99309cb6a17471) adds P4c and N5c–N5f, N7a–N7b. Its code.md5 is 3c365a8b1446fb97d671e99822e905f0.
+  s5own's and s5ovl's code_md5s do not include s5sum.py, so no part already computed is invalidated.⟧
 
 **Reused unchanged:**
 - cert.seed_jets, node_jets, residual_at, analytic_checks, filled_boxes, Ssum, Tl1, lobatto, affine_matrix;
@@ -238,8 +257,9 @@ interval that contains the exact value".
    - For each block, its sha256 is checked against digests.txt.
    - The integers parsed from it must re-serialise to the same bytes (def:appc-canonical), so the digest binds the
      integers used.
-   - The nonzero count, the sums S₁, S₂, S₀ (eq:appc-sums) and z₀₀₀, z₁₀₀, z₀₁₀, z₀₀₁ are checked on the file and
-     again on the integer matrix actually used.
+   - The nonzero count, the sums S₁, S₂, S₀ (eq:appc-sums) and z₀₀₀, z₁₀₀, z₀₁₀, z₀₀₁ are checked on the file.
+     ⟦R-WP-I: on the integer matrix actually used (s5own.check_matrix), only the nonzero count, S₁ and z₀₀₀ are
+     checked again, and only for the own part; the regions use the integers read_block parsed and checked.⟧
    - Every output records case, digests, each block's digest and the run record. Every later step refuses an output
      bound to anything else.
 6. **Case row and p as run parameters** (coordinator, after the author's decision of 2026-12-13).
@@ -290,6 +310,13 @@ to row 1DA with p = 52 and the mini's degrees.
 | N5 p1A records | 2𝒢^ϱ given twice (a); a record altered (b) |
 | N6 run parameters | p = 53 against blocks at p = 52 (a); other degrees (b); no p (c); outputs of row 1DA read under row 2DA (d); an output bound to p = 53 (e) |
 
+⟦R-WP-I: no control above checks that B^ϱ and B^Ξ are formed as eq:appc-certificate defines them from the own and
+overlap parts: a copy with B^ϱ taken over |α| ≤ 2 passes all 34. The reader's S/rwpi/code_fix/s5selftest.py adds P4c
+(both recomputed from the files by definition), N5c–N5f (p1A records of another case, under another element's name, at
+μ = 1/2, over |J| ≤ 2) and N7a–N7b (own or overlap file with K = 3), and P7 reads records rebound to the mini case. On
+code_fix: 41 of 41 pass, 76.7 CPU-s, VmHWM 70.1 MB (S/rwpi/test/selftest_fix.log). On the copy with B^ϱ over |α| ≤ 2
+(S/rwpi/code_breakB/), 40 of 41 pass and only P4c fails (test/selftest_breakB.log).⟧
+
 ## 4. Test measurements on the production (S/wpi/test/; CPU-s from inside the jobs)
 
 All jobs ran at nice 19 under load 12.6, taking about 12 % of a core, so wall times are about 8 × CPU.
@@ -298,7 +325,8 @@ All jobs ran at nice 19 under load 12.6, taking about 12 % of a core, so wall ti
 
 **First scan: every candidate failed.** It tried B-SOLV's kind of ρ: (2.3, 2.0, 1.4), (2.3, 2.4, 1.45), (2.3, 2.2,
 1.45), (2.0, 2.0, 1.4), (2.5, 2.0, 1.5) and (2.3, 2.0, 1.6). Each failed check (iii): q_R ranged from 2.28 to 10¹¹
-against r_s ≈ 1.6. Cost 420.7 CPU-s, 389 MB.
+against r_s ≈ 1.6. Cost 420.7 CPU-s, 389 MB. ⟦R-WP-I: five of the six; (2.0, 2.0, 1.4) stopped on a float overflow
+("math range error") before q_R was formed and was not tried again (scan_21_v1.json).⟧
 
 **Why: the quantum floor** (FLOAT diagnostics test/diag_tail.py and diag_rho.py, 18 CPU-s).
 - The production blocks carry nonzero integers of a few quanta (|c| ~ 10⁻⁵²) out to σ-degree 136 and x-degree 158.
@@ -344,7 +372,12 @@ Run with --rho best, so ρ = (2.6, 1.65, 1.38), N = (124, 244, 388), 125 t-nodes
 ### 4.3 Strip region 4 and Λ on it
 
 - **Region 4** (the v-strip of (2,1) and (2,2)): 289.6 CPU-s (about 58 per field), VmHWM 359 MB, output 29 KB, bound to
-  the run.
+  the run. ⟦R-WP-I: region_4.json was written at 05:22 by s5ovl.py md5 e0199044, which the final a7f01a73 changes
+  only in a docstring (05:23); the file records e0199044 in its code field. No step compares a file's recorded code
+  md5s with code.md5 (step.sh checks the code before it runs), so this is a note on provenance; the file is a test
+  record and does not enter the run. The reader reproduced the Λ table below bit for bit from a copy of this file
+  (S/rwpi/test/ovl_w.log). Recomputed at 320 bits, region 4 gives the same float64 bound in all 840 BG and 420 BD
+  entries, and the same Λ (S/rwpi/test/region320.log, ovl320.log), so 256 bits is adequate here.⟧
 - **Λ on (2,1)'s strip there:** 0.5 CPU-s, 55 MB. max|δF| = 2.96·10⁻⁴⁷. Λ by order (with Re R ≥ 2.76):
 
 | order | 0 | 1 | 2 | 3 | 4 |
@@ -360,7 +393,8 @@ Run with --rho best, so ρ = (2.6, 1.65, 1.38), N = (124, 244, 388), 125 t-nodes
 - A full element should take about 15–30 CPU-s and about 0.6 GB, inside the own job.
 
 **Test CPU in all:** about 2,000 CPU-s, within the three CPU-hours allowed. S/wpi now holds 3.7 MB; the test chunk
-files were deleted.
+files were deleted. ⟦R-WP-I: 3.7 MB was measured before the last selftest; S/wpi held 7,852,054 bytes (7.9 MB) when
+the reader measured it.⟧
 
 ## 5. The full run: cost, memory, split; the 11.6 GB
 
@@ -406,8 +440,11 @@ files were deleted.
   K3-DEC's uncapped model script, not B-SOLV's cert3. B-SOLV's own > 11 GB, quoted above, is a separate fact.)
 
 **One S5 run per candidate p on a D* production** (author's decision of 2026-12-13: DECISIONS.md, SCOPE-W C7).
-Estimated, not measured. Each candidate p is a full S5 run: scans, own parts, regions, aggregations and sum. The
-integers differ with p, so nothing is shared between candidates but the layout. Scaling the measured (1, D_A) figures:
+⟦R-WP-I: not checked, by decision: the later entry of the same day (notes/DECISIONS.md l.100–126) certifies
+thm:tl5-beyond for (1, D_A) alone and stops the D* preparation, superseding the D* clauses of this entry. The D* costs
+and the memory change below stand as WP-I wrote them, unreviewed.⟧ Estimated, not measured. Each candidate p is a full
+S5 run: scans, own parts, regions, aggregations and sum. The integers differ with p, so nothing is shared between
+candidates but the layout. Scaling the measured (1, D_A) figures:
 - node counts with the degree in each direction;
 - the per-t-node cost two ways that bracket it (all per node, or all per ball product);
 - +6 % nodes per decade of lower tol3: 3–4 decades for (2, D*), 6–7 for (1, D*);
@@ -458,6 +495,10 @@ Caveats on the D* estimate:
     regions and aggregations restart (minutes); restarting a core script skips finished steps.
   - Exit 3 waits 10 min.
   - Exit 2 (refused) and exit 70 stop that core's sequence for reading. Never edit an output; remove it to recompute.
+  - ⟦R-WP-I: until_done gives up after S5_MAX_TRIES = 12 tries, timeouts included (lib.sh l.15). On free cores that is
+    ample; under the present load an own part needs about 11, so set S5_MAX_TRIES=40 if the cores are shared. A core
+    that gave up is restarted and resumes. try_sum runs sum even when its gphi step failed (lib.sh l.30); sum then
+    refuses on the same sha256 mismatch, so nothing wrong is written.⟧
 - **Coverage check.** step.sh sum (s5sum.py) refuses unless:
   - each of the four elements has one own part and one overlap file, each naming that element and its box;
   - each overlap file holds every strip of its element exactly once and nothing else;
@@ -467,7 +508,10 @@ Caveats on the D* estimate:
 - **Targets** (run/targets.txt and p1A's records) are read only by s5sum. When p1A writes (2,2), or after a re-pin,
   run `./step.sh gphi && ./step.sh sum`; nothing else is recomputed.
 - **Another row or p** (the D* candidates): one run directory per (row, p), selected with S5_OUT, S5_PLAN and
-  S5_TARGETS (PROCEDURE.txt §7).
+  S5_TARGETS (PROCEDURE.txt §7). ⟦R-WP-I: no D* run is to be made: the later entry of the same day (notes/DECISIONS.md
+  l.100–126) certifies thm:tl5-beyond for (1, D_A) alone and stops the D* preparation, superseding the D* clauses of
+  this entry. Should another row ever be run, S5_GPHI_SRC must also name its records (step.sh l.37); the reader's
+  s5sum.py refuses a record bound to another case.⟧
 
 ## 7. Pending markers S5 closes
 
@@ -487,23 +531,43 @@ Caveats on the D* estimate:
 
 1. **The run itself:** not started, as briefed.
 2. **p1A's record for (2,2)** is not yet written (05:36 UTC). s5sum prints (2,2)'s margin once step.sh gphi has copied
-   it.
-3. **The coordinator's message (a) and the records disagree.** The message said (1,1) and (1,2) sit 0.80 and 0.72
-   decade above P-RES2's float factor 10^2.187. The records give 2G^ρ = 10^1.3245 and 10^1.0485, which is below that
-   float, not above. For (2,1) the records give 10^2.3024, which matches the message's 0.115 decade above. I report
-   the records as read and leave the reconciliation to the coordinator.
-4. **ρ₁ ≥ 3 fails check (ii)** at an H cover of side 0.08. A finer cover might pass, but would save at most about 13 %
-   of the nodes, since t is not the costly direction. Not pursued.
-5. **The margin at (2,1) is unknown until the run.** The reference's B₃ = 1.13·10⁻²³ (SCOPE-R row I, read) against
-   ϱ_21 = 10^−22.77 = 1.70·10⁻²³ would leave only 0.18 decade. The production's own number is what decides the
-   re-pin row.
+   it. ⟦R-WP-I: written 06:14:11 UTC; see §1.4. step.sh gphi copies store/gphi/el_i_j.npz, which for (1,2), (2,1)
+   and (2,2) are the records written from the WP-GF-fixed runs (each meta names its el_i_j.gf.json with that file's
+   md5) and for (1,1) the record kept under policy A; it never reads the older partial gphi/el_i_j.json.⟧
+3. ⟦R-WP-I: **The coordinator's message (a) and the records agree.** The message's 0.80, 0.72 and 0.115 decade are
+   above each element's own P-RES2 float factor, not above 10^2.187 for all three. P-RES2's per-element layout-A
+   factors (S/pres2/meas_tables.md l.32; PREFLIGHT l.529; R-PREFLIGHT l.518) are 10^0.527 (1,1), 10^0.324 (1,2),
+   10^2.187 (2,1) and 10^1.830 (2,2). The records' 2G^ρ = 10^1.3245, 10^1.0485 and 10^2.3024 sit 0.797, 0.725 and
+   0.115 decade above them. 10^2.187 is (2,1)'s factor, which P-RES2 also uses case-wide. The first version of this
+   item compared (1,1) and (1,2) with (2,1)'s factor. No S5 figure depended on it.⟧
+4. ⟦R-WP-I: **ρ₁ ≥ 2.8 fails check (ii) for (2,1)**, and a finer cover does not change that. Check (ii)
+   (lem:appc-analytic C:1088–1102, as cert.analytic_checks implements it) takes one rectangle containing the range of H
+   over E_ρ₁ × E_ρ₂ and needs a unique root with Re R > 3/2 (lem:appc-newton C:1057–1063) on all of it. At
+   ρ = (ρ₁, 1.65, 1.38) the least Re R over that rectangle (FLOAT, at its corner Re H least, |Im H| greatest) is 1.528
+   at ρ₁ = 2.6, 1.424 at 2.8 and 1.325 at 3.0, and falls below 3/2 at ρ₁ = 2.653; analytic_checks passes at 2.6 and
+   fails at 2.8 and 3.0 with H squares of side 0.08 and 0.02 alike (S/rwpi/test_rho1.log). Over the range of H itself
+   the least Re R stays near 1.8 (1.815 at ρ₁ = 3.0), so a larger ρ₁ would need (ii) stated over a union of
+   rectangles covering that range rather than one rectangle containing it: a change of the text, not of the cover.
+   The gain would be at most about 13 % of the nodes (N₁ ≈ 124·ln 2.6/ln 3.0 ≈ 108). plan.tsv's ρ₁ = 2.8 candidates
+   will fail (ii) for (2,1); a failing candidate is skipped, so this costs only their scan time.⟧
+5. **The margin at (2,1) is unknown until the run.** ⟦R-WP-I: the reference's B₃ = 1.13·10⁻²³ is element (2,2)'s, not
+   (2,1)'s (B-SOLV l.509 and l.547; SCOPE-R row I does not name the element), and 98 % of it is the reference's
+   x-truncation at M = 124 (PREFLIGHT l.522), which the production at M = 184 does not have. Against
+   ϱ_21 = 10^−22.7724 = 1.689·10⁻²³ it would leave 0.174 decade, but it is not an estimate for (2,1). What is known
+   for (2,1): the production's v-strip Λ₃ = 6.30·10⁻²⁷ (§4.3, measured), the reference's quantum ξ-strip
+   Λ₃ = 2.41·10⁻²⁶ and corner 9.16·10⁻²⁸ (B-SOLV via PREFLIGHT l.518–519, fixed by p), so the overlaps use at most
+   about 3·10⁻²⁶ and leave 2.8 decades for the own part. PREFLIGHT's expected B₃ ≈ 1.2·10⁻²⁴ (estimated) gives a
+   margin of about 1.15 decades. The own part is the unknown, and the production's own number decides the re-pin
+   row.⟧
 6. **Overlaps on the ξ-strip and corner.** If a re-pin or the maxlev case brings ϱ_ij near 10⁻²⁵, the overlaps on the
    ξ-strip and corner could bind (B-SOLV F1: Λ₃ ≈ 1.16·10⁻²⁵ on the reference). Only p lowers that floor.
 7. **η₀ ≤ η₀^♯ and δ_w ≤ ε^♯** (§1.5) are not certificates, and no package is named for η₀. It needs a specification
    from the text (lem:tl5-hf-linfty on N₀ ∩ Q) and its own computation.
 8. **The D* runs** need the node-pass memory change of §5 for (1, D*). They also need tol3 set below each case's
    lowest ϱ_ij, and two core scripts for that row's elements and regions. The cost per candidate p is estimated, not
-   measured.
+   measured. ⟦R-WP-I: not checked, and no longer open, by decision: the later entry of the same day (notes/DECISIONS.md
+   l.100–126) certifies thm:tl5-beyond for (1, D_A) alone and stops the D* preparation, superseding the D* clauses of
+   this entry.⟧
 9. **Every element is assumed to meet the tilted domain** (C:1217–1222), so every element needs targets. That is a
    question for the target side (φ_ij, WP-E), not for S5.
 
@@ -512,14 +576,17 @@ Caveats on the D* estimate:
 - **p1A's element records** (coordinator, message (a); store/gphi/el_i_j.npz):
   - (1,1) 2G^ρ = 21.11, sha256 cb1c89a1…;
   - (1,2) 11.18, sha256 feb6c6dc…;
-  - (2,1) 200.65 (G^ρ ≤ 100.323), sha256 eafd5887….
+  - (2,1) 200.65 (G^ρ ≤ 100.323), sha256 eafd5887…;
+  - ⟦R-WP-I: (2,2) 97.34 (G^ρ ≤ 48.6703), sha256 459bf2eb…, written 06:14:11 UTC.⟧
   They are copied into run/out/gphi/ and test/gphi/ and read only at the source. s5sum --gphi checks each against its
   .sha256 file, requires a finite value, and refuses a second value for the same element.
 - **The author's decision of 2026-12-13** (coordinator, message (b); notes/DECISIONS.md): the D* reference reruns and
   pilots are not run (SCOPE-W C7). Each D* production chooses p afterwards from its own certificates, with one S5 run
   per candidate p. S5 now takes the row and p as run parameters, with outputs bound to them (§2 change 6; selftest P9
   and N6), and §5 gives the per-candidate estimate. The continuation statement concludes about the background
-  (C10 (b)); the double-null form is not claimed (C10 (c)).
+  (C10 (b)); the double-null form is not claimed (C10 (c)). ⟦R-WP-I: the later entry of the same day (notes/DECISIONS.md
+  l.100–126) certifies thm:tl5-beyond for (1, D_A) alone and stops the D* preparation, superseding the D* clauses of
+  this entry.⟧
 - **The OOM event at about 02:22 UTC.** My second scan was killed when the memory cgroup filled.
   - The coordinator identifies the 11.5 GB process (pid 9615) as K3-DEC's uncapped model script. K3-DEC has finished,
     and its later jobs ran capped.

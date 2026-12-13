@@ -799,7 +799,18 @@ and the D5 sum ≤ 6.5·10⁻⁷¹ + z·2.5·10⁻⁷¹ (computed, interval arit
 truncation rather than by the sources. Its first seed module cut every series at ten terms (a python-flint default),
 fixed in fbed6588. Two findings against the lemmas: the pilot's 𝒢^R and 𝒢^s are about 1.6·10⁻²⁸ to 1.8·10⁻²⁸ on its
 printed integers, not the 10⁻³¹ S-DATA and its reader carried; and D5's remark does not bound ∇̸Φ₄ at the poles without
-the regular variables U2 and U3, which its code uses.
+the regular variables U2 and U3, which its code uses. R-WP-I handed back at about 07:20 UTC: WP-I (S5's build) CONFIRMED
+WITH THE FIXED COPY AND THE FIXED CODE (0 M, 8 m, 10 n; notes/reports/WP-I.md replaced by the fixed copy,
+notes/reviews/R-WP-I.md; fixed s5sum.py and s5selftest.py in S/rwpi/code_fix/, code.md5 08d118fc, no computing file
+changed, selftest 41 of 41). Every enclosure followed holds and 256 bits suffice (region 4 at 320 bits gives identical
+bounds). The fixes bind each 𝒢^Φ record on its meta (kind, element, μ, kmax, background, Grho) and require K = 4 with
+all 35 α. The four records in force pass: ϱ_ij = 10^−21.79, 10^−21.52, 10^−22.77 and 10^−22.46 for (1,1), (1,2), (2,1)
+and (2,2), and the records sit 0.80, 0.73 and 0.12 decade above their own elements' P-RES2 factors, as the coordinator's
+message said. At (2,1), the deciding element, the overlaps add at most 2.4·10⁻²⁶, 2.85 decades below ϱ_21; on
+PREFLIGHT's estimate of the own part the margin is about 1.15 decades, and it stays positive while the own part of order
+≤ 3 is below 1.69·10⁻²³. The ρ₁ floor is check (ii)'s rectangle (Re R crosses 3/2 at ρ₁ = 2.653), which only a restated
+(ii) would lift. The run procedure is safe beside p1A and s1C_r; S5 starts when s1C_r ends, with the fixed code adopted
+and S5_MAX_TRIES = 40 while cores are shared. The D* checks were not made, by the author's decision.
 
 The runs:
 - The reference rerun s1C_r (layout B, M = 184): 20 of 30 columns done (the twentieth at 10:18 UTC on 2026-12-12, with
