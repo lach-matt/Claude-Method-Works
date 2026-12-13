@@ -545,14 +545,20 @@ stored upper ends contract per level, child against parent and against the point
 own K₃ pass writes level 1 under its roughly 330 hot leaves, and one planner level on about 20 named leaves under the
 cells that decide E, F and G (about 3.5 CPU-h) closes the rest.
 
-**Running (2026-12-13, 00:39 UTC).** SCOPE-P, a scoping analyst started at 22:45 UTC, is to find the cheapest route that
-proves E's, F's and G's inputs tight enough for (1, D_A) to certify, with its cost and calendar on this machine: the
-isotropic named-leaf loop, enclosures computed directly on the rate test's own cover cells and refined anisotropically,
-a leaf that stores a first-order enclosure in place of a constant, and what lowers E's demand; or to say plainly that
-none is affordable and what would change that. WP-PROV2, a builder started at 22:46 UTC, closes the gaps in R-WP-PROV's
-run plan that do not depend on the route: F, W-L2's final W and G at one exact 𝔰₁^Ξ read from a file; H taking W and S_F
-from their output files, bound; the engine of each chunk checked; W-L2's final W through the provider; a read-only tool
-that measures how the stored upper ends contract per level, for when p1A writes level 1; and the refine-named program,
+**Running (2026-12-13, 00:56 UTC).** SCOPE-P, a scoping analyst started at 22:45 UTC, handed back at 00:54 UTC
+(notes/reports/SCOPE-P.md; its reader R-SCOPE-P started at 00:56 UTC). Its main finding: at level 0 the leaves on either
+side of the seam between elements (1, 1) and (1, 2), hot under K₃, set 𝔰₁, carry all of G's rise and, through the one
+global scale of 𝔲₁ that WPF chooses, all of F's; if p1A's refinement does not clear them by level 5, no route certifies,
+and the smallest change is then a bound on K₃ or another blend in the strip, not anything in E, F or G. Its routes: E on
+the rate test's own cells, refined anisotropically, with a vertex bound for the couplings and a uniform margin on the
+rates that turns the test into a cost in φ (250 to 2,500 CPU-h, central about 900, estimated); F with a continuous scale
+of 𝔲₁ in place of the global one, which it reads as admissible under lem:tl5-hfpi-c1 (central about 1 CPU-h); G from
+p1A's own refinement of the seam once G's per-cell inputs are built (central about 3 CPU-h); 260 to 2,600 CPU-h in all,
+central about 915, finishing about 30 December at the central figure; no change to the text. Nothing in it is acted on
+before its reader confirms it. WP-PROV2, a builder started at 22:46 UTC, closes the gaps in R-WP-PROV's run plan that do
+not depend on the route: F, W-L2's final W and G at one exact 𝔰₁^Ξ read from a file; H taking W and S_F from their
+output files, bound; the engine of each chunk checked; W-L2's final W through the provider; a read-only tool that
+measures how the stored upper ends contract per level, for when p1A writes level 1; and the refine-named program,
 separate from wpd.py, tested on a pilot copy only. SCOPE-W, a scoping analyst started at 23:24 UTC at the author's
 request, re-evaluated all the outstanding work other than SCOPE-P's question and handed back at 23:54 UTC
 (notes/reports/SCOPE-W.md, the reader's fixed copy; notes/reviews/R-SCOPE-W.md: CONFIRMED WITH THE FIXED COPY, 4 M, 10
