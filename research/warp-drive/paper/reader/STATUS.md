@@ -717,7 +717,7 @@ copy also gives the text for merging the cases one at a time (variant A, (1, D_A
 D* case). The merge condition: for each case stated, the markers parameters, spot, targets (closing with k₃^Ξ, 𝔰_θ^Ξ and
 the split bounds), lem-appc-data, and the case's suffix in the four families (the elements, data, gauge and rates) all
 close; Appendix C merged with the new site; S-DATA's lemma merged. Since only (1, D_A)'s rate test is scheduled (E),
-only variant A can close until the author schedules the rate test for the D* cases. R-S-DN handed back at 05:17 UTC:
+only variant A can close until the author schedules the rate test for the D* cases. R-S-DN handed back by 05:15 UTC:
 CONFIRMED WITH THE FIXED COPY (notes/reviews/R-S-DN.md; 0 M, 9 m, 13 n), adopted verbatim as notes/parked/DOUBLE-NULL.md
 (md5 718e6331), replacing the placeholder. The corollary is true under its hypothesis, the measurement reproduces byte
 for byte, and the shortfall is robust (about 13 decades for (1, D_A), more than 100 for D*). The copy corrects the
