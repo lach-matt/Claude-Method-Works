@@ -545,25 +545,35 @@ stored upper ends contract per level, child against parent and against the point
 own K₃ pass writes level 1 under its roughly 330 hot leaves, and one planner level on about 20 named leaves under the
 cells that decide E, F and G (about 3.5 CPU-h) closes the rest.
 
-**Running (2026-12-13, 01:18 UTC).** SCOPE-P, a scoping analyst started at 22:45 UTC, handed back at 00:54 UTC
-(notes/reports/SCOPE-P.md; its reader R-SCOPE-P started at 00:56 UTC). Its main finding: at level 0 the leaves on either
-side of the seam between elements (1, 1) and (1, 2), hot under K₃, set 𝔰₁, carry all of G's rise and, through the one
-global scale of 𝔲₁ that WPF chooses, all of F's; if p1A's refinement does not clear them by level 5, no route certifies,
-and the smallest change is then a bound on K₃ or another blend in the strip, not anything in E, F or G. Its routes: E on
-the rate test's own cells, refined anisotropically, with a vertex bound for the couplings and a uniform margin on the
-rates that turns the test into a cost in φ (250 to 2,500 CPU-h, central about 900, estimated); F with a continuous scale
-of 𝔲₁ in place of the global one, which it reads as admissible under lem:tl5-hfpi-c1 (central about 1 CPU-h); G from
-p1A's own refinement of the seam once G's per-cell inputs are built (central about 3 CPU-h); 260 to 2,600 CPU-h in all,
-central about 915, finishing about 30 December at the central figure; no change to the text. Nothing in it is acted on
-before its reader confirms it. WP-PROV2, a builder started at 22:46 UTC, closes the gaps in R-WP-PROV's run plan that do
-not depend on the route: F, W-L2's final W and G at one exact 𝔰₁^Ξ read from a file; H taking W and S_F from their
-output files, bound; the engine of each chunk checked; W-L2's final W through the provider; a read-only tool that
-measures how the stored upper ends contract per level, for when p1A writes level 1; and the refine-named program,
-separate from wpd.py, tested on a pilot copy only. SCOPE-W, a scoping analyst started at 23:24 UTC at the author's
-request, re-evaluated all the outstanding work other than SCOPE-P's question and handed back at 23:54 UTC
-(notes/reports/SCOPE-W.md, the reader's fixed copy; notes/reviews/R-SCOPE-W.md: CONFIRMED WITH THE FIXED COPY, 4 M, 10
-m, 5 n, at 00:36 UTC): the largest change it finds comes from completed work, a choice of (1, D_A)'s re-pin row on
-PREFLIGHT's front of f against ϱ_t, which with S5 run first, before the re-pin, could spare most of F's and G's
+**Running (2026-12-13, 01:49 UTC).** SCOPE-P, a scoping analyst started at 22:45 UTC, handed back at 00:54 UTC
+(notes/reports/SCOPE-P.md, the reader's fixed copy; notes/reviews/R-SCOPE-P.md: CONFIRMED WITH THE FIXED COPY, 3 M, 6 m,
+7 n, at 01:46 UTC). Its main finding: at level 0 the leaves on either side of the seam between elements (1, 1) and (1,
+2), hot under K₃, set 𝔰₁, carry all of G's rise and, through the one global scale of 𝔲₁ that WPF chooses, all of F's; if
+p1A's refinement does not clear them by level 5, no route certifies, and the smallest change is then a bound on K₃ or
+another blend in the strip, not anything in E, F or G. Its routes: E on the rate test's own cells, refined
+anisotropically, with a vertex bound for the couplings and a uniform margin on the rates that turns the test into a cost
+in φ (250 to 2,500 CPU-h, central about 900, estimated); F with a continuous scale of 𝔲₁ in place of the global one,
+which it reads as admissible under lem:tl5-hfpi-c1 (central about 1 CPU-h); G from p1A's own refinement of the seam once
+G's per-cell inputs are built (central about 3 CPU-h); 260 to 2,600 CPU-h in all, central about 915, finishing about 30
+December at the central figure; no change to the text. The reader confirms the routes, the measurements and the ranking
+(the rate margin PROVED and admissible under def:tl5-hf-rates; the vertex bound P-F7b PROVED; W = 12.471568 reproduced;
+a constant scale s_u = 2 already returns W to the stub's 11.928498 on the 46-chunk copy), but corrects the budget and
+plan: element (2, 1)'s leaves that are not hot already reach k3 = 6,788.6 at level 0, and the run's rule never refines
+below 21,332, so K₃ ends at least 2.47 times the value the pins assumed whatever the seam does, and the lever is
+wpd.py's own refinement to tolerance (retol 0.08 against RIG-LIE2's proved floor), which no plan scheduled; S_F is the
+sum of the two faces (a rise of 1.237 decades, not 1.60); E needs the rate test's cells cut into 16 to 32 pieces in x;
+and S5 needs the cores the plan gave to the measurements. Corrected: E 390 to 4,100 CPU-h (central about 1,100 to
+1,400), F 0.5 to 35 (central about 1), G 1 to 60 (central about 3), in all about 400 to 4,200 CPU-h, central 1,100 to
+1,450, finishing about 1 to 5 January at the central figure; a decision on K₃ (retol or keep K₃ and re-choose x) at
+DONE.json, before the post-passes; still no change to the text. WP-PROV2, a builder started at 22:46 UTC, closes the
+gaps in R-WP-PROV's run plan that do not depend on the route: F, W-L2's final W and G at one exact 𝔰₁^Ξ read from a
+file; H taking W and S_F from their output files, bound; the engine of each chunk checked; W-L2's final W through the
+provider; a read-only tool that measures how the stored upper ends contract per level, for when p1A writes level 1; and
+the refine-named program, separate from wpd.py, tested on a pilot copy only. SCOPE-W, a scoping analyst started at 23:24
+UTC at the author's request, re-evaluated all the outstanding work other than SCOPE-P's question and handed back at
+23:54 UTC (notes/reports/SCOPE-W.md, the reader's fixed copy; notes/reviews/R-SCOPE-W.md: CONFIRMED WITH THE FIXED COPY,
+4 M, 10 m, 5 n, at 00:36 UTC): the largest change it finds comes from completed work, a choice of (1, D_A)'s re-pin row
+on PREFLIGHT's front of f against ϱ_t, which with S5 run first, before the re-pin, could spare most of F's and G's
 refinement; it finds that the reference rerun provides nothing on the proof path, and three obligations missing from the
 list (the data checks η₀ ≤ η₀^♯ and δ_w ≤ ε^♯, the statement of the continuation result, thm:tl5-dn's hypotheses). The
 reader confirms the plan's structure, S5 before the re-pin, the re-pin split by case, the early merge of Appendix C's
