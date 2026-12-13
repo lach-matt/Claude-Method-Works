@@ -1,0 +1,11 @@
+appD:appC_R528_264_40_48.npz u* = -1.10 level 3: A = 35.265 B = 21.060 log10 F3^2 = 24.76; per unit g: M1 = 2.76e+26, Mw = 3.68e+12
+  best 2-piece chain (theta = 1): Mc = 4.05e+23, cut u = -1.139
+     [-10.000,  -1.139]: A_k = 31.269 B_k = 18.535 log10 F_k^2 = 21.93
+     [ -1.139,  -1.100]: A_k = 6.161 B_k = 18.077 log10 F_k^2 = 10.83
+  best 3-piece chain extending it: Mc = 8.5e+25, cuts u = -1.139, -1.103
+  dyadic 1/2, 2 pieces: Mc = 2.01e+24; per-piece need / first piece's: 1 5.3e+04
+  dyadic 1/2, 3 pieces: Mc = 3.03e+26; per-piece need / first piece's: 1 6.8e+04 1.2e+09
+  dyadic 1/2, 4 pieces: Mc = 4.88e+29; per-piece need / first piece's: 1 5e+04 2e+09 2.4e+13
+  golden 1/phi, 2 pieces: Mc = 3.64e+24; per-piece need / first piece's: 1 1.2e+06
+  golden 1/phi, 3 pieces: Mc = 3.44e+26; per-piece need / first piece's: 1 7.8e+05 5.9e+10
+  golden 1/phi, 4 pieces: Mc = 3.2e+29; per-piece need / first piece's: 1 5.5e+05 6.6e+10 2.3e+15

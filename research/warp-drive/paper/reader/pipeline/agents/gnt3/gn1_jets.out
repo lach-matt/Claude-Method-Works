@@ -1,0 +1,7 @@
+box u at S = -G_v/(4*G0*W0) - E_v/(4*E0*W0) - C_v/(4*C0*W0)
+box v at S = -(C0*E0*(B0*G_t + 2*B_t*G0 + G_u) + C0*G0*(B0*E_t + E_u) + E0*G0*(B0*C_t + C_u))/(4*C0*E0*G0*W0)
+== formal state = the metric itself (general jets)
+  H_geom - H_L[out]            = 0
+  H_geom - sgn * H_L[in]        = 0
+  theta_S[du] - box u           = 0
+  theta_S[dv] - box v           = 0

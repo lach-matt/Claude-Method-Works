@@ -1,0 +1,10 @@
+u* = -1.1: eps/f uniform = 231 (G0: 231 at u* = -1.1); Rmin 1.152, Rmax 11.74
+   f (R/Rmin)^1.0: eps/f = 507, ratio 2.20 -> f lowered by 0.34 decades; far field relaxed by up to 1.01 decades
+   f (R/Rmin)^1.5: eps/f = 860, ratio 3.73 -> f lowered by 0.57 decades; far field relaxed by up to 1.51 decades
+   f (R/Rmin)^2.0: eps/f = 1628, ratio 7.05 -> f lowered by 0.85 decades; far field relaxed by up to 2.02 decades
+   f (R/Rmin)^2.5: eps/f = 3419, ratio 14.81 -> f lowered by 1.17 decades; far field relaxed by up to 2.52 decades
+u* = -2.0: eps/f uniform = 76 (G0: 231 at u* = -1.1); Rmin 2.193, Rmax 11.74
+   f (R/Rmin)^1.0: eps/f = 150, ratio 1.96 -> f lowered by 0.29 decades; far field relaxed by up to 0.73 decades
+   f (R/Rmin)^1.5: eps/f = 226, ratio 2.95 -> f lowered by 0.47 decades; far field relaxed by up to 1.09 decades
+   f (R/Rmin)^2.0: eps/f = 359, ratio 4.70 -> f lowered by 0.67 decades; far field relaxed by up to 1.46 decades
+   f (R/Rmin)^2.5: eps/f = 602, ratio 7.88 -> f lowered by 0.90 decades; far field relaxed by up to 1.82 decades

@@ -1,0 +1,11 @@
+1S k= 8 holds True cpu 23.4 | B_2_3 std +2.906% vtx +0.264% | B_0_3 std +0.253% vtx +0.245% | M_3 std +0.655% vtx +0.531% | M_1_par std +0.392% vtx +0.277% | std vs bcont 0.0e+00
+1S k=10 holds True cpu 21.6 | B_2_3 std +0.164% vtx +0.051% | B_0_3 std +0.047% vtx +0.046% | M_3 std +0.095% vtx +0.085% | M_1_par std +0.061% vtx +0.053% | std vs bcont 0.0e+00
+1S k=12 holds True cpu 21.2 | B_2_3 std +0.015% vtx +0.012% | B_0_3 std +0.011% vtx +0.011% | M_3 std +0.020% vtx +0.020% | M_1_par std +0.013% vtx +0.012% | std vs bcont 0.0e+00
+2A k= 8 holds True cpu 21.8 | B_2_3 std +0.480% vtx +0.399% | B_0_3 std +0.218% vtx +0.207% | M_3 std +0.545% vtx +0.598% | M_1_par std +0.415% vtx +0.445% | std vs bcont 0.0e+00
+2A k=10 holds True cpu 22.1 | B_2_3 std +0.086% vtx +0.082% | B_0_3 std +0.043% vtx +0.043% | M_3 std +0.119% vtx +0.123% | M_1_par std +0.092% vtx +0.094% | std vs bcont 0.0e+00
+2A k=12 holds True cpu 22.2 | B_2_3 std +0.020% vtx +0.020% | B_0_3 std +0.010% vtx +0.010% | M_3 std +0.029% vtx +0.029% | M_1_par std +0.022% vtx +0.022% | std vs bcont 0.0e+00
+2S k= 8 holds True cpu 22.8 | B_2_3 std +0.440% vtx +0.387% | B_0_3 std +0.114% vtx +0.104% | M_3 std +0.912% vtx +0.804% | M_1_par std +0.396% vtx +0.434% | std vs bcont 0.0e+00
+2S k=10 holds True cpu 22.7 | B_2_3 std +0.084% vtx +0.081% | B_0_3 std +0.023% vtx +0.022% | M_3 std +0.180% vtx +0.171% | M_1_par std +0.089% vtx +0.091% | std vs bcont 0.0e+00
+2S k=12 holds True cpu 22.9 | B_2_3 std +0.020% vtx +0.019% | B_0_3 std +0.005% vtx +0.005% | M_3 std +0.042% vtx +0.041% | M_1_par std +0.022% vtx +0.022% | std vs bcont 0.0e+00
+c27        PASS {"checks": 468}
+ALL PASS cpu 200.6 VmHWM 227 MB

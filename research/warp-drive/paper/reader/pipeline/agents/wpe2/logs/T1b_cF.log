@@ -1,0 +1,9 @@
+05:05:49 cF:c6 L00 chunk 0: 1 boxes, 93.1 CPU-s (93.08 per box), 0 failed, VmHWM 479 MB
+05:17:26 cF:c6 L00 chunk 1: 1 boxes, 87.5 CPU-s (87.55 per box), 0 failed, VmHWM 561 MB
+05:28:28 cF:c6 L00 chunk 2: 1 boxes, 93.2 CPU-s (93.18 per box), 0 failed, VmHWM 562 MB
+05:40:16 cF:c6 L00 chunk 3: 1 boxes, 95.7 CPU-s (95.74 per box), 0 failed, VmHWM 563 MB
+05:50:01 cF:c6 L00 chunk 4: 1 boxes, 88.9 CPU-s (88.92 per box), 0 failed, VmHWM 563 MB
+06:01:09 cF:c6 L00 chunk 5: 1 boxes, 93.6 CPU-s (93.63 per box), 0 failed, VmHWM 563 MB
+06:13:09 cF:c6 L00 chunk 6: 1 boxes, 91.5 CPU-s (91.48 per box), 0 failed, VmHWM 563 MB
+06:25:52 cF:c6 L00 chunk 7: 1 boxes, 97.6 CPU-s (97.65 per box), 0 failed, VmHWM 563 MB
+work cF:c6: 8 chunks written, 741.2 CPU-s

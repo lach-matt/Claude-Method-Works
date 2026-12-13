@@ -1,0 +1,134 @@
+[
+ {
+  "n": 1,
+  "head": "*1. Where the section goes.* The section above, from its heading through [[rem:uc-data-order-limits]], is inserted in",
+  "old": [],
+  "new": [],
+  "mode": null
+ },
+ {
+  "n": 2,
+  "head": "*2. [[ch:explicit-constants]], its opening paragraph (lines 26–27).* Old:",
+  "old": [
+   "same formulas bound λ1 by δ, δ by a power of 2 that decreases with d, and the modulus of the initial family",
+   "([[prop:iii-k-1-2]]) at 2δ by a power of 2 that decreases with d ([[prop:ec-delta-cap]]). The chapter ends with the parts"
+  ],
+  "new": [
+   "same formulas bound λ1 by δ, δ by a power of 2 that decreases with d, and the modulus of the initial family",
+   "([[prop:iii-k-1-2]]) at 2δ by a power of 2 that decreases with d ([[prop:ec-delta-cap]]). The regularity d_1 of",
+   "[[thm:iii-k-4-3]] is 22d + 291 + L_P and the order of the approximant of [[thm:settling]] is K = d_1 + 14, L_P ≤ 43",
+   "being a number of derivatives fixed by ℓ_0 and ℓ_I; at that point K is at most an integer below 3.45745 × 10⁵¹",
+   "([[prop:uc-data-order]]). The chapter ends with the parts"
+  ],
+  "mode": "new"
+ },
+ {
+  "n": 3,
+  "head": "*3. [[ch:theorems]], the paragraph after [[thm:settling]] (line 311).* Old:",
+  "old": [
+   "determines which decaying perturbations it reaches, directly or through gluing. The rate holds for every ε < ε_K."
+  ],
+  "new": [
+   "determines which decaying perturbations it reaches, directly or through gluing. The rate holds for every ε < ε_K.",
+   "The order K is explicit in the loss d with which the proof applies the Nash–Moser theorem ([[thm:iii-k-3-2]]): with",
+   "the orders that [[prop:uc-data-order]] counts, d_1 = 22d + 291 + L_P and K = 22d + 305 + L_P, where L_P ≤ 43 is a number",
+   "of derivatives fixed by ℓ0 and ℓ_I. d is not evaluated on the set where [[thm:settling]] is proved; at the",
+   "computational point of [[def:ec-point]], which lies outside that set ([[rem:ec-point-outside]]), d is at most an integer",
+   "below 1.57157 × 10⁵⁰, and K at most one below 3.45745 × 10⁵¹."
+  ],
+  "mode": "new"
+ },
+ {
+  "n": 4,
+  "head": "*4. [[ch:s27]], [[prop:iii-k-1-2]] (3) (line 248).* Old:",
+  "old": [
+   "uses it). We take k′_k non-decreasing in k."
+  ],
+  "new": [
+   "uses it). We take k′_k non-decreasing in k; a constant serves, and [[prop:uc-data-order]] counts it."
+  ],
+  "mode": "new"
+ },
+ {
+  "n": 5,
+  "head": "*5. [[ch:s27]], *Smallness* in the proof of [[thm:iii-k-3-2]] (line 1603).* Old:",
+  "old": [
+   "d_1 := max(d_0, N_NM + k″), with d_0 of [[prop:iii-k-1-2]]. By [[lem:iii-k-2-2]] (d),"
+  ],
+  "new": [
+   "d_1 := max(d_0, N_NM + k″), with d_0 of [[prop:iii-k-1-2]] ([[prop:uc-data-order]] evaluates d_0 and k′_k, which gives",
+   "d_1 = 22d + 291 + L_P, L_P ≤ 48 an explicit number of derivatives). By [[lem:iii-k-2-2]] (d),"
+  ],
+  "mode": "new"
+ },
+ {
+  "n": 6,
+  "head": "*6. [[ch:own-data]], the paragraph after [[thm:own-data]] (line 67).* Old:",
+  "old": [
+   "The threshold λ_2 is not evaluated, and ε, d_1, λ_2 depend on the class. The order k_P is what the subtracted"
+  ],
+  "new": [
+   "k_P.\", stay, and the paragraph may be refilled):",
+   "",
+   "The threshold λ_2 is not evaluated, and ε, d_1, λ_2 depend on the class. d_1, k1 and K* are explicit in the loss d of",
+   "[[thm:iii-k-3-2]]: d_1 = 22d + 291 + L_P, L_P ≤ 48 an explicit number of derivatives, k1 = d_1 + 4, and",
+   "K*(a, M, k1) = k1 + 4 + (4k1 + 35)(k1 + a)/(7 − 2a), which exceeds d_1 + 14, so that the least admissible K is",
+   "quadratic in d_1 ([[prop:uc-data-order]]); d is bounded only at the computational point of [[def:ec-point]], which",
+   "lies outside the set where the theorem is proved. The order k_P is what the subtracted"
+  ],
+  "mode": "new"
+ },
+ {
+  "n": 7,
+  "head": "*7. [[ch:own-data]], [[rem:own-half-changes]] (b) (lines 291–293).* Old:",
+  "old": [
+   "and each factor costs one derivative (the converse part of [[lem:iii-a-1-3]]). So d_1 changes by a finite amount, and ε",
+   "with it; the thresholds λ1 and δ of [[thm:settling]] change accordingly. None of ε, d_1, λ1, δ is evaluated, in either",
+   "class. (c) The weights α_1, α′ avoid finitely many more points in each bounded interval."
+  ],
+  "new": [
+   "and each factor costs one derivative (the converse part of [[lem:iii-a-1-3]]). So d_1 changes by a finite amount, and ε",
+   "with it; the thresholds λ1 and δ of [[thm:settling]] change accordingly. In either class d_1 = 22d + 291 + L_P, d the",
+   "loss of [[thm:iii-k-3-2]], which is the same for the two classes, with L_P ≤ 43 for ℰ_0^ℤ and L_P ≤ 48 for ℰ_0^½",
+   "([[prop:uc-data-order]]). None of ε, λ1, δ is evaluated, in either class, and d is bounded only at the computational",
+   "point. (c) The weights α_1, α′ avoid finitely many more points in each bounded interval."
+  ],
+  "mode": "new"
+ },
+ {
+  "n": 8,
+  "head": "*8. [[ch:scope]], [[sec:scope-constants]] (lines 72–73).* Old:",
+  "old": [
+   "d is at most an integer below 1.57157 × 10⁵⁰ and N_NM at most one below 3.30029 × 10⁵¹ ([[thm:uc-integer]]). The",
+   "computational point is a point at which the formulas of the proof can be evaluated, and it lies outside the set on which"
+  ],
+  "new": [
+   "d is at most an integer below 1.57157 × 10⁵⁰ and N_NM at most one below 3.30029 × 10⁵¹ ([[thm:uc-integer]]). The order",
+   "of the approximant of [[thm:settling]] is K = d_1 + 14 = 22d + 305 + L_P, with L_P ≤ 43 a number of derivatives fixed",
+   "by ℓ0 and ℓ_I, so that at that point K is at most an integer below 3.45745 × 10⁵¹ ([[prop:uc-data-order]]). The",
+   "computational point is a point at which the formulas of the proof can be evaluated, and it lies outside the set on which"
+  ],
+  "mode": "new"
+ },
+ {
+  "n": 9,
+  "head": "*9. [[ch:scope]], [[sec:scope-after]] (lines 130–131).* Old:",
+  "old": [
+   "reaches the data at spatial infinity ([[ch:own-data]], [[prop:own-tail]]). The constants ε, d_1 and λ_2 depend on the",
+   "class ([[thm:own-data]]). The continuation of g_λ to the past domain of dependence of the far"
+  ],
+  "new": [
+   "reaches the data at spatial infinity ([[ch:own-data]], [[prop:own-tail]]). The constants ε, d_1 and λ_2 depend on the",
+   "class ([[thm:own-data]]); d_1 is explicit in the loss d, and the orders of the approximant that [[thm:own-data]] admits",
+   "exceed a quadratic in d_1 ([[prop:uc-data-order]]). The continuation of g_λ to the past domain of dependence of the far"
+  ],
+  "mode": "new"
+ },
+ {
+  "n": 10,
+  "head": "*10. Unchanged.* [[thm:settling]] and [[thm:own-data]] keep their statements, which fix K through d_1 and K*; the proofs",
+  "old": [],
+  "new": [],
+  "mode": null
+ }
+]

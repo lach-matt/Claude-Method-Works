@@ -54,19 +54,19 @@ WPH.wrapped.md	79157	1	SNAPSHOT-IN-HISTORY	a report rewrapped for notes/. in his
 WPP.wrapped.md	62145	1	SNAPSHOT-IN-HISTORY	a report rewrapped for notes/. in history 1
 __pycache__	1053	1	DERIVED	byte-compiled Python of top-level scripts. derived 1
 appc3	32194501	592	PRESERVED-SMALL	A-APPC3: Appendix C edit scripts and diffs. copied 10 (494,645 B); DUP of tracked 573; in history 4; identical to a copy in this tree 1; large in repository 4
-appc4	32602509	608	PARTLY-PRESERVED	A-APPC4: Appendix C edit scripts, figure and checks. copied 9 (190,438 B); DUP of tracked 591; in history 3; deferred by the cap 1; large in repository 4
+appc4	32602509	608	PRESERVED-SMALL	A-APPC4: Appendix C edit scripts, figure and checks. copied 10 (289,664 B); DUP of tracked 591; in history 3; large in repository 4
 appc_head.md	126516	1	SNAPSHOT-IN-HISTORY	a top-level note or draft. in history 1
-appcl	31744627	584	PARTLY-PRESERVED	a tree laid out under a repository path (research/...). DUP of tracked 575; in history 4; deferred by the cap 1; large in repository 4
-appcpend	11226406	80	PARTLY-PRESERVED	APPC-PEND: Appendix C's pending markers, draft and edits. copied 9 (257,629 B); DUP of tracked 62; in history 2; derived 3; deferred by the cap 3; large in repository 1
+appcl	31744627	584	PRESERVED-SMALL	a tree laid out under a repository path (research/...). copied 1 (99,428 B); DUP of tracked 575; in history 4; large in repository 4
+appcpend	11226406	80	PRESERVED-SMALL	APPC-PEND: Appendix C's pending markers, draft and edits. copied 12 (1,277,913 B); DUP of tracked 62; in history 2; derived 3; large in repository 1
 apr.md	24587	1	DUP-OF-REPO	a top-level note or draft. DUP of tracked 1
-asm.out	46	1	PARTLY-PRESERVED	a top-level record. deferred by the cap 1
+asm.out	46	1	PRESERVED-SMALL	a top-level record. copied 1 (46 B)
 asm_base.txt	46	1	PRESERVED-SMALL	a top-level record. copied 1 (46 B)
-assemble.out	46	1	PARTLY-PRESERVED	a top-level record. deferred by the cap 1
+assemble.out	46	1	DUP-OF-REPO	a top-level record. identical to a copy in this tree 1
 aud1	2745889	109	PARTLY-PRESERVED	RIG-AUD1: adversarial reading of RIG-COND and RIG-S2, code copies and samples. copied 39 (159,886 B); DUP of tracked 22; identical to a copy in this tree 19; derived 22; symlinks 1; large/store 6 (1,324,606 B), KEEP 0
 aud2	2520684	172	PARTLY-PRESERVED	RIG-AUD2: reading of RIG-FAST's Taylor-model engine, benchmarks. copied 39 (980,433 B); DUP of tracked 23; identical to a copy in this tree 86; derived 11; symlinks 4; large/store 9 (318,348 B), KEEP 0
 axmod_p1A	85567	9	DUP-OF-REPO	frozen per-cell input module for p1A (pipeline/axmod/). DUP of tracked 9
 base3	9712873	126	DUP-OF-REPO	an assembly tree (outline, chapters, crosswalk, lint). DUP of tracked 88; in history 37; large in repository 1
-blocks.json	2562	1	PARTLY-PRESERVED	a top-level record. deferred by the cap 1
+blocks.json	2562	1	PRESERVED-SMALL	a top-level record. copied 1 (2,562 B)
 blocks.py	850	1	PRESERVED-SMALL	a top-level script. copied 1 (850 B)
 both.objs	4469	1	PRESERVED-SMALL	a top-level record. copied 1 (4,469 B)
 brief_aappc3.txt	6275	1	PRESERVED-SMALL	an agent brief. copied 1 (6,275 B)
@@ -104,6 +104,7 @@ brief_rphig.txt	7438	1	PRESERVED-SMALL	an agent brief. copied 1 (7,438 B)
 brief_rportb.txt	5737	1	PRESERVED-SMALL	an agent brief. copied 1 (5,737 B)
 brief_rpslabtxt.txt	10143	1	PRESERVED-SMALL	an agent brief. copied 1 (10,143 B)
 brief_rpubfront.txt	4296	1	PRESERVED-SMALL	an agent brief. copied 1 (4,296 B)
+brief_rpubref.txt	4776	1	PRESERVED-SMALL	an agent brief. copied 1 (4,776 B)
 brief_rscopep.txt	8857	1	PRESERVED-SMALL	an agent brief. copied 1 (8,857 B)
 brief_rscopew.txt	9581	1	PRESERVED-SMALL	an agent brief. copied 1 (9,581 B)
 brief_rsdata.txt	8809	1	PRESERVED-SMALL	an agent brief. copied 1 (8,809 B)
@@ -170,7 +171,7 @@ brief_wpp.txt	2331	1	PRESERVED-SMALL	an agent brief. copied 1 (2,331 B)
 brief_wpprov.txt	10465	1	PRESERVED-SMALL	an agent brief. copied 1 (10,465 B)
 brief_wpprov2.txt	8718	1	PRESERVED-SMALL	an agent brief. copied 1 (8,718 B)
 brief_wpz.txt	6681	1	PRESERVED-SMALL	an agent brief. copied 1 (6,681 B)
-briefs.txt	277332	1	PRESERVED-SMALL	the coordinator's brief log. copied 1 (277,332 B)
+briefs.txt	277998	1	PRESERVED-SMALL	the coordinator's brief log. copied 1 (277,998 B)
 bs.md	53143	1	SNAPSHOT-IN-HISTORY	a top-level note or draft. in history 1
 bsolv	4608272837	497	RUNNING-EXCLUDED	the reference rerun s1C_r, running; configuration staged in pipeline/ref-cfg/ by the first pass; counted by du and ls only
 bsolv_report_wrapped.md	50733	1	SNAPSHOT-IN-HISTORY	a top-level note or draft. in history 1
@@ -184,20 +185,21 @@ ch81-tail.txt	33409	1	PRESERVED-SMALL	a top-level record. copied 1 (33,409 B)
 ch87labels.txt	1508	1	PRESERVED-SMALL	a top-level record. copied 1 (1,508 B)
 chk_g3.py	1291	1	PRESERVED-SMALL	a top-level script. copied 1 (1,291 B)
 civp	29868	16	PARTLY-PRESERVED	P-CIVP's workspace by its name: frame and curvature scripts (sympy). copied 11 (13,536 B); derived 1; large/store 4 (14,236 B), KEEP 0
-civp2	9324789	83	PARTLY-PRESERVED	P-CIVP2's workspace: frame scripts and the pre-fix proof. copied 13 (213,092 B); DUP of tracked 39; in history 20; identical to a copy in this tree 1; derived 2; deferred by the cap 6; large/store 1 (18,609 B), KEEP 0; large in repository 1
+civp2	9324789	83	PARTLY-PRESERVED	P-CIVP2's workspace: frame scripts and the pre-fix proof. copied 19 (703,136 B); DUP of tracked 39; in history 20; identical to a copy in this tree 1; derived 2; large/store 1 (18,609 B), KEEP 0; large in repository 1
 civp5labels.txt	798	1	PRESERVED-SMALL	a top-level record. copied 1 (798 B)
 civp_old.md	113511	1	SNAPSHOT-IN-HISTORY	a top-level note or draft. in history 1
 ckpt_b.txt	8316	1	PRESERVED-SMALL	a top-level record. copied 1 (8,316 B)
 ckpt_c.txt	924	1	PRESERVED-SMALL	a top-level record. copied 1 (924 B)
 ckpt_list.txt	30825	1	PRESERVED-SMALL	a top-level record. copied 1 (30,825 B)
 ckpt_list2.txt	30762	1	PRESERVED-SMALL	a top-level record. copied 1 (30,762 B)
+ckpt_p1a.sh	772	1	RUNNING-EXCLUDED	created after this pass's scan of 07:42 UTC, in use
 cldlabels.txt	420	1	PRESERVED-SMALL	a top-level record. copied 1 (420 B)
-cldmerge	878576	6	PARTLY-PRESERVED	merge of P-CLD into chapter copies. copied 3 (6,850 B); in history 2; deferred by the cap 1
+cldmerge	878576	6	PRESERVED-SMALL	merge of P-CLD into chapter copies. copied 4 (9,907 B); in history 2
 comb27	18602478	96	PARTLY-PRESERVED	COMB27: level-four targets evaluated in four cases. copied 73 (3,081,358 B); DUP of tracked 9; identical to a copy in this tree 8; derived 1; pid files 3; large/store 2 (14,294,300 B), KEEP 0
-compose.json	11599	1	PARTLY-PRESERVED	a top-level record. deferred by the cap 1
-compose2.json	11881	1	PARTLY-PRESERVED	a top-level record. deferred by the cap 1
-compose3.json	11960	1	PARTLY-PRESERVED	a top-level record. deferred by the cap 1
-compose3.prev.json	11960	1	PARTLY-PRESERVED	a top-level record. deferred by the cap 1
+compose.json	11599	1	PRESERVED-SMALL	a top-level record. copied 1 (11,599 B)
+compose2.json	11881	1	PRESERVED-SMALL	a top-level record. copied 1 (11,881 B)
+compose3.json	11960	1	PRESERVED-SMALL	a top-level record. copied 1 (11,960 B)
+compose3.prev.json	11960	1	DUP-OF-REPO	a top-level record. identical to a copy in this tree 1
 conclude	330694	15	RUNNING-EXCLUDED	the coordinator's conclusion drafts, in use; counted by du and ls only
 cpfmod2gf_p1A	3215066	77	DUP-OF-REPO	frozen cpf2 module for p1A (pipeline/cpf2/). DUP of tracked 75; large in repository 2
 cpfmod_p1A	3144339	72	DUP-OF-REPO	frozen cpf module for p1A, fallback (pipeline/cpf/). DUP of tracked 70; large in repository 2
@@ -212,30 +214,30 @@ encl.sh	292	1	PRESERVED-SMALL	a top-level record. copied 1 (292 B)
 fcivp12-num	24849453	19	PARTLY-PRESERVED	fixes to P-CIVP and P-CIVP2: staged copies, numerical checks. copied 11 (198,509 B); in history 3; derived 1; large/store 4 (24,381,024 B), KEEP 0
 fence1.py	556	1	PRESERVED-SMALL	a top-level script. copied 1 (556 B)
 fencecheck.py	1704	1	PRESERVED-SMALL	a top-level script. copied 1 (1,704 B)
-fg1	29531346	397	PARTLY-PRESERVED	F-P-G1: fix of P-G1, build and merge scripts. copied 9 (146,724 B); DUP of tracked 234; in history 133; derived 4; deferred by the cap 14; large in repository 3
+fg1	29531346	397	PRESERVED-SMALL	F-P-G1: fix of P-G1, build and merge scripts. copied 21 (1,871,889 B); DUP of tracked 234; in history 133; identical to a copy in this tree 2; derived 4; large in repository 3
 fg3	248259	6	PRESERVED-SMALL	F-G3: fix of chapter 63 ('maximal' kept and proved). copied 4 (53,956 B); in history 2
-fix-u71small	10082709	87	PARTLY-PRESERVED	F-P-U71-small: edit scripts and diffs for chapter 71. copied 21 (1,349,184 B); DUP of tracked 28; in history 35; identical to a copy in this tree 1; deferred by the cap 1; large in repository 1
+fix-u71small	10082709	87	PRESERVED-SMALL	F-P-U71-small: edit scripts and diffs for chapter 71. copied 22 (1,350,284 B); DUP of tracked 28; in history 35; identical to a copy in this tree 1; large in repository 1
 fix.diff	18814	1	DUP-OF-REPO	a top-level record. identical to a copy in this tree 1
 fixdiff.txt	28881	1	DUP-OF-REPO	a top-level record. identical to a copy in this tree 1
-fp123	19263208	193	PARTLY-PRESERVED	fix of P-F123: pristine and merged trees, numbers. DUP of tracked 135; in history 50; identical to a copy in this tree 1; derived 1; deferred by the cap 4; large in repository 2
+fp123	19263208	193	PRESERVED-SMALL	fix of P-F123: pristine and merged trees, numbers. copied 4 (213,998 B); DUP of tracked 135; in history 50; identical to a copy in this tree 1; derived 1; large in repository 2
 fp123tools	4449	2	PRESERVED-SMALL	merge and numbering tools for fp123. copied 2 (4,449 B)
-fullread	145744	34	RUNNING-EXCLUDED	created after this pass's scan of 07:42 UTC, in use
+fullread	289138	81	RUNNING-EXCLUDED	created after this pass's scan of 07:42 UTC, in use
 g	960	1	PRESERVED-SMALL	a numerical observation file. copied 1 (960 B)
-g0	725321094	203	PARTLY-PRESERVED	a G0 evaluation run (level targets). copied 65 (234,891 B); DUP of tracked 5; derived 15; deferred by the cap 27; large/store 89 (722,275,551 B), KEEP 0; large in repository 2
-g0c	8512157	70	PARTLY-PRESERVED	a G0 evaluation run (level targets). copied 13 (77,906 B); derived 3; deferred by the cap 49; large/store 5 (4,776,320 B), KEEP 0
-g0d	3776292	32	PARTLY-PRESERVED	a G0 evaluation run (level targets). copied 5 (65,997 B); DUP of tracked 1; derived 2; deferred by the cap 24
-g0e	7835951	32	PARTLY-PRESERVED	a G0 evaluation run (level targets). copied 16 (122,181 B); DUP of tracked 1; derived 4; deferred by the cap 9; large/store 2 (5,371,433 B), KEEP 0
-g0f	16846929	36	PARTLY-PRESERVED	a G0 evaluation run (level targets). copied 20 (186,342 B); derived 1; deferred by the cap 7; large/store 8 (15,305,891 B), KEEP 0
-g0g	9901707	29	PARTLY-PRESERVED	a G0 evaluation run (level targets). copied 17 (117,558 B); derived 1; deferred by the cap 5; large/store 6 (8,837,874 B), KEEP 0
-g0h	20706360	44	PARTLY-PRESERVED	a G0 evaluation run (level targets). copied 23 (202,800 B); in history 1; identical to a copy in this tree 1; derived 1; deferred by the cap 12; large/store 6 (18,071,912 B), KEEP 0
-g0i	805825	56	PARTLY-PRESERVED	a G0 evaluation run (level targets). copied 30 (164,921 B); DUP of tracked 1; identical to a copy in this tree 1; deferred by the cap 24
-g0j	745186	30	PARTLY-PRESERVED	a G0 evaluation run (level targets). copied 16 (105,422 B); DUP of tracked 1; identical to a copy in this tree 1; deferred by the cap 12
-g0k	1148557	44	PARTLY-PRESERVED	a G0 evaluation run (level targets). copied 24 (134,643 B); DUP of tracked 1; identical to a copy in this tree 1; deferred by the cap 18
-g0l	3215507	90	PARTLY-PRESERVED	a G0 evaluation run (level targets). copied 47 (169,320 B); DUP of tracked 1; in history 1; identical to a copy in this tree 4; deferred by the cap 37
-g0m	2666464	111	PARTLY-PRESERVED	a G0 evaluation run (level targets). copied 58 (216,613 B); DUP of tracked 1; in history 1; identical to a copy in this tree 1; derived 1; deferred by the cap 49
-g0n	2350182	63	PARTLY-PRESERVED	a G0 evaluation run (level targets). copied 33 (178,961 B); DUP of tracked 3; in history 1; derived 1; deferred by the cap 25
-g0o	2617412	80	PARTLY-PRESERVED	a G0 evaluation run (level targets). copied 41 (189,581 B); DUP of tracked 3; in history 1; derived 1; deferred by the cap 34
-g0p	10118745	280	PARTLY-PRESERVED	a G0 evaluation run (level targets). copied 206 (4,873,070 B); DUP of tracked 4; in history 2; identical to a copy in this tree 3; derived 1; deferred by the cap 64
+g0	725321094	203	PARTLY-PRESERVED	a G0 evaluation run (level targets). copied 92 (304,710 B); DUP of tracked 5; derived 15; large/store 89 (722,275,551 B), KEEP 0; large in repository 2
+g0c	8512157	70	PARTLY-PRESERVED	a G0 evaluation run (level targets). copied 60 (3,701,860 B); identical to a copy in this tree 2; derived 3; large/store 5 (4,776,320 B), KEEP 0
+g0d	3776292	32	PRESERVED-SMALL	a G0 evaluation run (level targets). copied 29 (3,757,202 B); DUP of tracked 1; derived 2
+g0e	7835951	32	PARTLY-PRESERVED	a G0 evaluation run (level targets). copied 25 (2,445,838 B); DUP of tracked 1; derived 4; large/store 2 (5,371,433 B), KEEP 0
+g0f	16846929	36	PARTLY-PRESERVED	a G0 evaluation run (level targets). copied 27 (1,537,752 B); derived 1; large/store 8 (15,305,891 B), KEEP 0
+g0g	9901707	29	PARTLY-PRESERVED	a G0 evaluation run (level targets). copied 22 (1,059,313 B); derived 1; large/store 6 (8,837,874 B), KEEP 0
+g0h	20706360	44	PARTLY-PRESERVED	a G0 evaluation run (level targets). copied 35 (2,600,814 B); in history 1; identical to a copy in this tree 1; derived 1; large/store 6 (18,071,912 B), KEEP 0
+g0i	805825	56	PRESERVED-SMALL	a G0 evaluation run (level targets). copied 54 (788,391 B); DUP of tracked 1; identical to a copy in this tree 1
+g0j	745186	30	PRESERVED-SMALL	a G0 evaluation run (level targets). copied 28 (728,542 B); DUP of tracked 1; identical to a copy in this tree 1
+g0k	1148557	44	PRESERVED-SMALL	a G0 evaluation run (level targets). copied 42 (1,130,975 B); DUP of tracked 1; identical to a copy in this tree 1
+g0l	3215507	90	PRESERVED-SMALL	a G0 evaluation run (level targets). copied 84 (3,171,985 B); DUP of tracked 1; in history 1; identical to a copy in this tree 4
+g0m	2666464	111	PRESERVED-SMALL	a G0 evaluation run (level targets). copied 107 (2,609,673 B); DUP of tracked 1; in history 1; identical to a copy in this tree 1; derived 1
+g0n	2350182	63	PRESERVED-SMALL	a G0 evaluation run (level targets). copied 58 (2,295,281 B); DUP of tracked 3; in history 1; derived 1
+g0o	2617412	80	PRESERVED-SMALL	a G0 evaluation run (level targets). copied 75 (2,564,519 B); DUP of tracked 3; in history 1; derived 1
+g0p	10118745	280	PRESERVED-SMALL	a G0 evaluation run (level targets). copied 270 (9,323,697 B); DUP of tracked 4; in history 2; identical to a copy in this tree 3; derived 1
 g0r	4194116	146	PRESERVED-SMALL	a G0 evaluation run (level targets). copied 138 (3,310,108 B); DUP of tracked 3; in history 4; derived 1
 g0s	9895198	139	PRESERVED-SMALL	a G0 evaluation run (level targets). copied 131 (9,756,991 B); DUP of tracked 3; in history 2; identical to a copy in this tree 2; derived 1
 g0t	16744518	274	PRESERVED-SMALL	a G0 evaluation run (level targets). copied 262 (15,783,265 B); DUP of tracked 3; in history 2; identical to a copy in this tree 6; derived 1
@@ -243,11 +245,11 @@ g0u	135279157	471	PARTLY-PRESERVED	a G0 evaluation run (level targets). copied 4
 g0v	121510853	568	PARTLY-PRESERVED	a G0 evaluation run (level targets). copied 526 (38,694,110 B); DUP of tracked 1; in history 2; identical to a copy in this tree 2; derived 1; large/store 36 (81,746,082 B), KEEP 0
 g0w	25467363	328	PRESERVED-SMALL	a G0 evaluation run (level targets). copied 308 (22,458,931 B); DUP of tracked 1; in history 2; identical to a copy in this tree 16; derived 1
 g0x	8773423	192	PRESERVED-SMALL	a G0 evaluation run (level targets). copied 168 (6,766,002 B); DUP of tracked 3; in history 2; identical to a copy in this tree 18; derived 1
-gnt3	505831	19	PARTLY-PRESERVED	GN-T test computations. copied 9 (30,869 B); derived 2; deferred by the cap 6; large/store 2 (448,328 B), KEEP 0
-gnt4	97624	21	PARTLY-PRESERVED	GN-T test computations. copied 8 (31,827 B); derived 3; deferred by the cap 8; large/store 2 (14,741 B), KEEP 0
-gnt5	72878	16	PARTLY-PRESERVED	GN-T test computations. copied 7 (33,155 B); derived 3; deferred by the cap 6
+gnt3	505831	19	PARTLY-PRESERVED	GN-T test computations. copied 15 (36,016 B); derived 2; large/store 2 (448,328 B), KEEP 0
+gnt4	97624	21	PARTLY-PRESERVED	GN-T test computations. copied 15 (54,166 B); identical to a copy in this tree 1; derived 3; large/store 2 (14,741 B), KEEP 0
+gnt5	72878	16	PRESERVED-SMALL	GN-T test computations. copied 13 (49,125 B); derived 3
 grd3.diff	12465	1	PRESERVED-SMALL	a top-level record. copied 1 (12,465 B)
-irule	1336870270	2601	PARTLY-PRESERVED	I-RULE: the rule build tests, pilots and hand-offs. copied 134 (3,052,141 B); DUP of tracked 514; in history 11; identical to a copy in this tree 280; derived 37; deferred by the cap 64; large/store 946 (1,270,494,749 B), KEEP 1; large in repository 615
+irule	1336870270	2601	PARTLY-PRESERVED	I-RULE: the rule build tests, pilots and hand-offs. copied 155 (4,189,711 B); DUP of tracked 514; in history 11; identical to a copy in this tree 323; derived 37; large/store 946 (1,270,494,749 B), KEEP 1; large in repository 615
 items.py	575	1	PRESERVED-SMALL	a top-level script. copied 1 (575 B)
 k3dec	4053915	234	PARTLY-PRESERVED	K3-DEC: the K3 decision at DONE.json (rule B), its measurements. copied 72 (325,602 B); DUP of tracked 2; identical to a copy in this tree 68; symlinks 10; large/store 82 (3,467,776 B), KEEP 0
 keepalive2.sh	1971	1	PRESERVED-SMALL	a top-level record. copied 1 (1,971 B)
@@ -255,8 +257,8 @@ keepalive3.sh	582	1	RUNNING-EXCLUDED	created after this pass's scan of 07:42 UTC
 l46.txt	822	1	PRESERVED-SMALL	a top-level record. copied 1 (822 B)
 lencheck.py	2233	1	PRESERVED-SMALL	a top-level script. copied 1 (2,233 B)
 linelen.py	603	1	PRESERVED-SMALL	a top-level script. copied 1 (603 B)
-linemap.json	52246	1	PARTLY-PRESERVED	a top-level record. deferred by the cap 1
-lint.out	2090	1	PARTLY-PRESERVED	a top-level record. deferred by the cap 1
+linemap.json	52246	1	PRESERVED-SMALL	a top-level record. copied 1 (52,246 B)
+lint.out	2090	1	PRESERVED-SMALL	a top-level record. copied 1 (2,090 B)
 lint_base.txt	54	1	PRESERVED-SMALL	a top-level record. copied 1 (54 B)
 lit	469606	4	PRESERVED-SMALL	literature texts (CCTW16, CP12). copied 3 (311,001 B); identical to a copy in this tree 1
 ll	9064	4	PRESERVED-SMALL	certified numbers for Lambda_4 with Chebyshev-Lobatto constants. copied 4 (9,064 B)
@@ -278,11 +280,11 @@ m26.py	1756	1	PRESERVED-SMALL	coordinator's merge script. copied 1 (1,756 B)
 m27.py	1717	1	PRESERVED-SMALL	coordinator's merge script. copied 1 (1,717 B)
 m28.py	3058	1	PRESERVED-SMALL	coordinator's merge script. copied 1 (3,058 B)
 m29.py	4936	1	PRESERVED-SMALL	coordinator's merge script. copied 1 (4,936 B)
-m3	26981881	360	LARGE-NOT-PROPOSED	a merge tree. DUP of tracked 297; in history 56; derived 1; deferred by the cap 3; large/store 1 (8,950,646 B), KEEP 0; large in repository 2
+m3	26981881	360	PARTLY-PRESERVED	a merge tree. copied 3 (546,969 B); DUP of tracked 297; in history 56; derived 1; large/store 1 (8,950,646 B), KEEP 0; large in repository 2
 m30.py	1716	1	PRESERVED-SMALL	coordinator's merge script. copied 1 (1,716 B)
 m31.py	1727	1	PRESERVED-SMALL	coordinator's merge script. copied 1 (1,727 B)
 m32.py	1725	1	PRESERVED-SMALL	coordinator's merge script. copied 1 (1,725 B)
-m33b	52475251	727	PARTLY-PRESERVED	a merge pass. copied 9 (19,751 B); DUP of tracked 584; in history 117; derived 4; deferred by the cap 5; large/store 2 (1,628 B), KEEP 0; large in repository 6
+m33b	52475251	727	PARTLY-PRESERVED	a merge pass. copied 13 (31,562 B); DUP of tracked 584; in history 117; identical to a copy in this tree 1; derived 4; large/store 2 (1,628 B), KEEP 0; large in repository 6
 m3base	9158199	62	DUP-OF-REPO	a merge tree. DUP of tracked 43; in history 18; large in repository 1
 m4	27586255	367	LARGE-NOT-PROPOSED	a merge tree. DUP of tracked 304; in history 59; derived 1; large/store 1 (9,103,660 B), KEEP 0; large in repository 2
 m4b	27350481	364	LARGE-NOT-PROPOSED	a merge tree. DUP of tracked 304; in history 57; large/store 1 (9,022,990 B), KEEP 0; large in repository 2
@@ -291,14 +293,14 @@ m5texts.py	271	1	PRESERVED-SMALL	coordinator's merge script. copied 1 (271 B)
 m6texts.py	310	1	PRESERVED-SMALL	coordinator's merge script. copied 1 (310 B)
 m7texts.py	252	1	PRESERVED-SMALL	coordinator's merge script. copied 1 (252 B)
 m8texts.py	268	1	PRESERVED-SMALL	coordinator's merge script. copied 1 (268 B)
-mcivp	25842121	358	PARTLY-PRESERVED	a merge pass. copied 6 (39,040 B); DUP of tracked 285; in history 61; derived 2; deferred by the cap 1; large in repository 3
+mcivp	25842121	358	PRESERVED-SMALL	a merge pass. copied 7 (39,883 B); DUP of tracked 285; in history 61; derived 2; large in repository 3
 mcivp4	10465284	129	DUP-OF-REPO	a merge pass. DUP of tracked 91; in history 35; derived 2; large in repository 1
 mcivp4-items6-7.patch	14191	1	PRESERVED-SMALL	a top-level record. copied 1 (14,191 B)
-mcivp4full	10466067	129	PARTLY-PRESERVED	a merge pass. DUP of tracked 91; in history 31; derived 2; deferred by the cap 4; large in repository 1
+mcivp4full	10466067	129	DUP-OF-REPO	a merge pass. DUP of tracked 91; in history 31; identical to a copy in this tree 4; derived 2; large in repository 1
 mcivp4tools	125279	5	PRESERVED-SMALL	a merge pass. copied 4 (122,286 B); derived 1
 mcivp5	1359354	7	PRESERVED-SMALL	a merge pass. copied 2 (7,826 B); DUP of tracked 2; in history 3
 md0ub3	28019995	411	DUP-OF-REPO	a merge pass. DUP of tracked 380; in history 26; derived 2; large in repository 3
-md0ub3tools	2329659	26	PARTLY-PRESERVED	a merge pass. copied 3 (10,636 B); DUP of tracked 2; in history 17; deferred by the cap 4
+md0ub3tools	2329659	26	PRESERVED-SMALL	a merge pass. copied 4 (17,168 B); DUP of tracked 2; in history 17; identical to a copy in this tree 3
 measure.py	1447	1	PRESERVED-SMALL	a top-level script. copied 1 (1,447 B)
 merge-grd2	28061695	426	PRESERVED-SMALL	a merge pass. copied 2 (3,582 B); DUP of tracked 393; in history 27; derived 1; large in repository 3
 merge-pgrd	5419	3	PRESERVED-SMALL	a merge pass. copied 3 (5,419 B)
@@ -306,15 +308,15 @@ merge.py	3623	1	PRESERVED-SMALL	a top-level script. copied 1 (3,623 B)
 merge34	27978414	407	PRESERVED-SMALL	a merge pass. copied 1 (3,640 B); DUP of tracked 369; in history 33; derived 1; large in repository 3
 merge_slabtxt	2310118	2	DUP-OF-REPO	a merge pass. large in repository 2
 merge_xt.py	4840	1	PRESERVED-SMALL	a top-level script. copied 1 (4,840 B)
-mf123	19682794	206	PARTLY-PRESERVED	a merge pass. copied 4 (16,332 B); DUP of tracked 132; in history 66; derived 1; deferred by the cap 1; large in repository 2
-mi11ub	23776670	219	PARTLY-PRESERVED	a merge pass. copied 8 (282,792 B); DUP of tracked 149; in history 55; derived 3; deferred by the cap 1; large in repository 3
+mf123	19682794	206	PRESERVED-SMALL	a merge pass. copied 5 (19,313 B); DUP of tracked 132; in history 66; derived 1; large in repository 2
+mi11ub	23776670	219	PRESERVED-SMALL	a merge pass. copied 9 (640,797 B); DUP of tracked 149; in history 55; derived 3; large in repository 3
 mlb	70844	5	PRESERVED-SMALL	a merge pass. copied 5 (70,844 B)
 ms7	32682758	386	PRESERVED-SMALL	a merge pass. copied 2 (7,005 B); DUP of tracked 315; in history 61; derived 5; large in repository 3
 mt49	8002	5	PRESERVED-SMALL	a merge pass. copied 5 (8,002 B)
 mt87	2586070	4	DUP-OF-REPO	a merge pass. identical to a copy in this tree 2; large in repository 2
-mtr	79638	5	PARTLY-PRESERVED	a merge pass. copied 4 (73,594 B); deferred by the cap 1
+mtr	79638	5	PRESERVED-SMALL	a merge pass. copied 5 (79,638 B)
 n1build	581648	2	DERIVED	solver binaries built for N1 (dd, qd). derived 2
-napp1	28789132	93	PARTLY-PRESERVED	N-APP1: certificates of the case approximant. copied 39 (318,008 B); DUP of tracked 5; identical to a copy in this tree 1; derived 10; deferred by the cap 27; large/store 11 (28,171,561 B), KEEP 0
+napp1	28789132	93	PARTLY-PRESERVED	N-APP1: certificates of the case approximant. copied 66 (390,592 B); DUP of tracked 5; identical to a copy in this tree 1; derived 10; large/store 11 (28,171,561 B), KEEP 0
 new87.md	100730	1	SNAPSHOT-IN-HISTORY	a top-level note or draft. in history 1
 newB.txt	90993	1	PRESERVED-SMALL	a top-level record. copied 1 (90,993 B)
 newpack.objs	177899	1	PRESERVED-SMALL	a top-level record. copied 1 (177,899 B)
@@ -339,7 +341,7 @@ padm	8897741	64	DUP-OF-REPO	a writer workspace. DUP of tracked 44; in history 19
 padm-src	8818765	64	DUP-OF-REPO	a writer workspace. DUP of tracked 38; in history 25; large in repository 1
 padm-src2	8839633	64	DUP-OF-REPO	a writer workspace. DUP of tracked 39; in history 24; large in repository 1
 padm-src3	8881310	64	DUP-OF-REPO	a writer workspace. DUP of tracked 39; in history 24; large in repository 1
-padm-work	1225014	47	PARTLY-PRESERVED	a writer workspace. copied 41 (563,090 B); in history 2; derived 3; deferred by the cap 1
+padm-work	1225014	47	PRESERVED-SMALL	a writer workspace. copied 42 (588,233 B); in history 2; derived 3
 pause_bigsave.log	283	1	PRESERVED-SMALL	record of the 2026-12-06 pause save. copied 1 (283 B)
 pause_bigsave.sh	3076	1	PRESERVED-SMALL	record of the 2026-12-06 pause save. copied 1 (3,076 B)
 pause_ckpt.md5	33	1	PRESERVED-SMALL	record of the 2026-12-06 pause save. copied 1 (33 B)
@@ -352,39 +354,39 @@ pause_list.txt	174940	1	PRESERVED-SMALL	record of the 2026-12-06 pause save. cop
 pause_live.txt	233	1	PRESERVED-SMALL	record of the 2026-12-06 pause save. copied 1 (233 B)
 pause_skipped.txt	4492	1	PRESERVED-SMALL	record of the 2026-12-06 pause save. copied 1 (4,492 B)
 pause_tar.err	0	1	DUP-OF-REPO	record of the 2026-12-06 pause save. DUP of tracked 1
-pcivp3	9977614	127	PARTLY-PRESERVED	P-CIVP writer workspace. DUP of tracked 88; in history 34; derived 1; deferred by the cap 3; large in repository 1
+pcivp3	9977614	127	PRESERVED-SMALL	P-CIVP writer workspace. copied 3 (536,215 B); DUP of tracked 88; in history 34; derived 1; large in repository 1
 pcivp3-crosswalk.tsv	6441	1	PRESERVED-SMALL	a top-level record. copied 1 (6,441 B)
-pcivp4	38655297	531	PARTLY-PRESERVED	P-CIVP writer workspace. copied 21 (310,875 B); DUP of tracked 398; in history 92; deferred by the cap 16; large in repository 4
-pcivp5	94616422	742	PARTLY-PRESERVED	P-CIVP writer workspace. copied 41 (1,031,827 B); DUP of tracked 555; in history 114; identical to a copy in this tree 2; derived 1; deferred by the cap 20; large/store 3 (29,598,096 B), KEEP 0; large in repository 6
+pcivp4	38655297	531	PRESERVED-SMALL	P-CIVP writer workspace. copied 37 (1,811,677 B); DUP of tracked 398; in history 92; large in repository 4
+pcivp5	94616422	742	PARTLY-PRESERVED	P-CIVP writer workspace. copied 58 (4,506,084 B); DUP of tracked 555; in history 114; identical to a copy in this tree 5; derived 1; large/store 3 (29,598,096 B), KEEP 0; large in repository 6
 pcont	106117	26	PRESERVED-SMALL	P-CONT: the beyond-the-seed theorem draft. copied 26 (106,117 B)
-pd0	29331145	414	PARTLY-PRESERVED	a writer workspace. copied 18 (157,976 B); DUP of tracked 355; in history 31; derived 3; deferred by the cap 3; large/store 2 (9,787,061 B), KEEP 0; large in repository 2
+pd0	29331145	414	PARTLY-PRESERVED	a writer workspace. copied 20 (225,677 B); DUP of tracked 355; in history 31; identical to a copy in this tree 1; derived 3; large/store 2 (9,787,061 B), KEEP 0; large in repository 2
 pflt	9713483	236	PARTLY-PRESERVED	PREFLIGHT, builder: workspace. copied 206 (9,291,740 B); DUP of tracked 6; identical to a copy in this tree 2; symlinks 10; large/store 12 (149,552 B), KEEP 0
 pg23.md	10361	1	DUP-OF-REPO	a top-level note or draft. DUP of tracked 1
-pg24b	9680133	126	PARTLY-PRESERVED	a writer workspace. DUP of tracked 87; in history 35; derived 1; deferred by the cap 2; large in repository 1
-pg24b_work	1204263	35	PARTLY-PRESERVED	a writer workspace. copied 30 (1,069,974 B); derived 4; deferred by the cap 1
+pg24b	9680133	126	PRESERVED-SMALL	a writer workspace. copied 2 (377,532 B); DUP of tracked 87; in history 35; derived 1; large in repository 1
+pg24b_work	1204263	35	PRESERVED-SMALL	a writer workspace. copied 31 (1,137,841 B); derived 4
 pgrd15_7cad.md	39267	1	SNAPSHOT-IN-HISTORY	a top-level note or draft. in history 1
 pgrd17_fixed.md	42903	1	SNAPSHOT-IN-HISTORY	a top-level note or draft. in history 1
 pgrd17_report_raw.md	11560	1	PRESERVED-SMALL	a top-level note or draft. copied 1 (11,560 B)
 pgrd18_report_raw.md	10552	1	PRESERVED-SMALL	a top-level note or draft. copied 1 (10,552 B)
 pgrd20_rep_wrapped.md	17270	1	DUP-OF-REPO	a top-level note or draft. DUP of tracked 1
 pgrd21_rep.md	17591	1	DUP-OF-REPO	a top-level note or draft. DUP of tracked 1
-pgrd24	50696896	549	PARTLY-PRESERVED	P-GRD writer workspace. copied 30 (298,119 B); DUP of tracked 492; in history 11; derived 8; deferred by the cap 4; large in repository 4
+pgrd24	50696896	549	PRESERVED-SMALL	P-GRD writer workspace. copied 33 (3,358,097 B); DUP of tracked 492; in history 11; identical to a copy in this tree 1; derived 8; large in repository 4
 pgrd25	68720998	1235	PARTLY-PRESERVED	P-GRD writer workspace. copied 45 (1,417,673 B); DUP of tracked 1,138; in history 10; identical to a copy in this tree 29; derived 5; large/store 2 (2,176,160 B), KEEP 0; large in repository 6
 pgrd26	69280655	1264	PRESERVED-SMALL	P-GRD26 writer: workspace. copied 40 (1,483,566 B); DUP of tracked 1,165; in history 9; identical to a copy in this tree 39; derived 3; large in repository 8
 pgrd27	69093529	1299	PARTLY-PRESERVED	P-GRD27 writer: workspace. copied 59 (2,660,775 B); DUP of tracked 1,178; in history 9; identical to a copy in this tree 34; derived 5; pid files 6; large/store 2 (2,303,174 B), KEEP 0; large in repository 6
-ph29	20510882	140	PARTLY-PRESERVED	a writer workspace. copied 3 (32,168 B); DUP of tracked 89; in history 42; identical to a copy in this tree 1; derived 1; deferred by the cap 2; large/store 1 (9,203,377 B), KEEP 0; large in repository 1
-phf	10695536	144	PARTLY-PRESERVED	a writer workspace. copied 11 (48,158 B); DUP of tracked 90; in history 35; derived 3; deferred by the cap 4; large in repository 1
-phf2	20462795	127	LARGE-NOT-PROPOSED	a writer workspace. DUP of tracked 97; in history 26; deferred by the cap 2; large/store 1 (9,653,693 B), KEEP 0; large in repository 1
-phf34	310367201	4759	PARTLY-PRESERVED	a writer workspace. copied 12 (17,986 B); DUP of tracked 4,412; in history 275; derived 18; deferred by the cap 9; large in repository 33
+ph29	20510882	140	PARTLY-PRESERVED	a writer workspace. copied 5 (63,740 B); DUP of tracked 89; in history 42; identical to a copy in this tree 1; derived 1; large/store 1 (9,203,377 B), KEEP 0; large in repository 1
+phf	10695536	144	PRESERVED-SMALL	a writer workspace. copied 15 (449,138 B); DUP of tracked 90; in history 35; derived 3; large in repository 1
+phf2	20462795	127	PARTLY-PRESERVED	a writer workspace. copied 2 (406,221 B); DUP of tracked 97; in history 26; large/store 1 (9,653,693 B), KEEP 0; large in repository 1
+phf34	310367201	4759	PRESERVED-SMALL	a writer workspace. copied 21 (4,768,515 B); DUP of tracked 4,412; in history 275; derived 18; large in repository 33
 phf34.md	46926	1	SNAPSHOT-IN-HISTORY	a top-level note or draft. in history 1
 phfmerge	412046	4	PRESERVED-SMALL	a writer workspace. copied 2 (4,714 B); in history 2
 phic	1103670	184	PARTLY-PRESERVED	PHI-C, builder: workspace. copied 67 (232,538 B); DUP of tracked 11; derived 8; symlinks 2; large/store 96 (344,330 B), KEEP 0
 phif	1869216	222	PARTLY-PRESERVED	a writer workspace. copied 173 (1,156,113 B); DUP of tracked 11; identical to a copy in this tree 25; derived 9; symlinks 2; large/store 2 (720 B), KEEP 0
 phig	2192800	130	PARTLY-PRESERVED	a writer workspace. copied 36 (239,556 B); DUP of tracked 39; derived 9; symlinks 2; large/store 26 (130,865 B), KEEP 0; large in repository 18
-pi11calc	356477	23	PARTLY-PRESERVED	a writer workspace. copied 18 (149,893 B); in history 2; identical to a copy in this tree 1; derived 1; deferred by the cap 1
-pk	17365514	74	PARTLY-PRESERVED	a writer workspace. copied 5 (37,797 B); DUP of tracked 36; in history 23; derived 2; deferred by the cap 6; large/store 1 (8,497,690 B), KEEP 0; large in repository 1
+pi11calc	356477	23	PRESERVED-SMALL	a writer workspace. copied 19 (181,863 B); in history 2; identical to a copy in this tree 1; derived 1
+pk	17365514	74	PARTLY-PRESERVED	a writer workspace. copied 11 (938,325 B); DUP of tracked 36; in history 23; derived 2; large/store 1 (8,497,690 B), KEEP 0; large in repository 1
 pk_labels.txt	1182	1	PRESERVED-SMALL	a top-level record. copied 1 (1,182 B)
-plb	26199532	148	PARTLY-PRESERVED	a writer workspace. copied 14 (54,694 B); DUP of tracked 74; in history 49; derived 2; deferred by the cap 6; large/store 1 (8,489,907 B), KEEP 0; large in repository 2
+plb	26199532	148	PARTLY-PRESERVED	a writer workspace. copied 20 (1,297,943 B); DUP of tracked 74; in history 49; derived 2; large/store 1 (8,489,907 B), KEEP 0; large in repository 2
 portb	16633325	119	PARTLY-PRESERVED	PORT-B: the port of the evaluator to boxes. copied 17 (131,286 B); DUP of tracked 86; large/store 16 (15,778,747 B), KEEP 0
 pp.md	9760	1	DUP-OF-REPO	a top-level note or draft. DUP of tracked 1
 pr141_body.md	3182	1	PRESERVED-SMALL	a top-level note or draft. copied 1 (3,182 B)
@@ -392,46 +394,46 @@ pr141_body_new.md	15580	1	PRESERVED-SMALL	a top-level note or draft. copied 1 (1
 pr141_body_prev.md	15011	1	PRESERVED-SMALL	a top-level note or draft. copied 1 (15,011 B)
 pr_patch20.py	1877	1	PRESERVED-SMALL	a top-level script. copied 1 (1,877 B)
 precheck.py	670	1	PRESERVED-SMALL	a top-level script. copied 1 (670 B)
-prep	72419	4	PARTLY-PRESERVED	a writer workspace. deferred by the cap 4
-pres2	25905805	1155	PARTLY-PRESERVED	P-RES2 builder: residue analysis and its records. copied 78 (958,338 B); DUP of tracked 129; in history 2; identical to a copy in this tree 7; derived 5; deferred by the cap 2; large/store 930 (2,868,105 B), KEEP 0; large in repository 2
+prep	72419	4	PRESERVED-SMALL	a writer workspace. copied 3 (36,969 B); identical to a copy in this tree 1
+pres2	25905805	1155	PARTLY-PRESERVED	P-RES2 builder: residue analysis and its records. copied 80 (3,010,440 B); DUP of tracked 129; in history 2; identical to a copy in this tree 7; derived 5; large/store 930 (2,868,105 B), KEEP 0; large in repository 2
 preserve	19997863	1732	PRESERVED-SMALL	PRESERVE's staging of pipeline/ (first pass). copied 4 (397,336 B); DUP of tracked 1,709; derived 1; large in repository 18
-preserve2	64084739	49	RUNNING-EXCLUDED	this pass's own scratch directory (PRESERVE-2), in use
+preserve2	111662758	71	RUNNING-EXCLUDED	this pass's own scratch directory (PRESERVE-2), in use
 preview	94299000	332	RUNNING-EXCLUDED	the live preview's state, in use; counted by du and ls only
-pri	37209575	263	PARTLY-PRESERVED	a writer workspace. copied 8 (378,667 B); DUP of tracked 156; in history 92; identical to a copy in this tree 1; deferred by the cap 2; large/store 2 (17,204,496 B), KEEP 0; large in repository 2
-prig0	11065556	76	PARTLY-PRESERVED	a writer workspace. copied 9 (189,823 B); DUP of tracked 62; in history 1; derived 2; deferred by the cap 1; large in repository 1
+pri	37209575	263	PARTLY-PRESERVED	a writer workspace. copied 10 (1,043,738 B); DUP of tracked 156; in history 92; identical to a copy in this tree 1; large/store 2 (17,204,496 B), KEEP 0; large in repository 2
+prig0	11065556	76	PRESERVED-SMALL	a writer workspace. copied 10 (1,134,567 B); DUP of tracked 62; in history 1; derived 2; large in repository 1
 prig0r.md	14858	1	DUP-OF-REPO	a top-level note or draft. DUP of tracked 1
 prodprep	818496088	351	PARTLY-PRESERVED	PROD-PREP: production configuration, scripts, checks, case. copied 135 (151,412 B); DUP of tracked 131; identical to a copy in this tree 13; derived 7; pid files 6; large/store 41 (815,857,631 B), KEEP 7; large in repository 18
 prov_p1A	16532308	716	LARGE-NOT-PROPOSED	the frozen provider for p1A (staged as pipeline/prov/). DUP of tracked 276; identical to a copy in this tree 222; symlinks 24; large/store 194 (13,914,864 B), KEEP 0
-pshell	18835393	137	PARTLY-PRESERVED	a writer workspace. copied 10 (190,713 B); DUP of tracked 78; in history 42; deferred by the cap 5; large/store 1 (8,796,723 B), KEEP 0; large in repository 1
+pshell	18835393	137	PARTLY-PRESERVED	a writer workspace. copied 14 (714,421 B); DUP of tracked 78; in history 42; identical to a copy in this tree 1; large/store 1 (8,796,723 B), KEEP 0; large in repository 1
 pslabtxt	1177346	6	PARTLY-PRESERVED	P-SLABTXT, writer: workspace. copied 4 (21,438 B); identical to a copy in this tree 1; large/store 1 (1,155,854 B), KEEP 0
 pt49	9583495	128	PARTLY-PRESERVED	a writer workspace. copied 38 (48,066 B); DUP of tracked 40; in history 25; derived 5; large/store 19 (555,124 B), KEEP 0; large in repository 1
-pt78	9036510	97	PARTLY-PRESERVED	a writer workspace. copied 31 (174,589 B); DUP of tracked 40; in history 23; derived 1; deferred by the cap 1; large in repository 1
-ptr	50694755	407	PARTLY-PRESERVED	a writer workspace. copied 55 (92,981 B); DUP of tracked 229; in history 104; identical to a copy in this tree 1; derived 4; deferred by the cap 9; large in repository 5
-pub1	78112134	343	PARTLY-PRESERVED	a writer workspace. copied 54 (1,278,085 B); DUP of tracked 178; in history 65; identical to a copy in this tree 13; derived 5; deferred by the cap 14; large/store 9 (37,562,182 B), KEEP 0; large in repository 5
-pub2	83891532	957	PARTLY-PRESERVED	a writer workspace. copied 23 (986,675 B); DUP of tracked 741; in history 158; identical to a copy in this tree 5; derived 8; deferred by the cap 13; large/store 3 (20,199,286 B), KEEP 0; large in repository 6
-pub3	56372058	1145	PARTLY-PRESERVED	a writer workspace. copied 15 (297,918 B); DUP of tracked 1,039; in history 69; identical to a copy in this tree 2; derived 9; deferred by the cap 5; large in repository 6
-pubaudit	67180824	79	RUNNING-EXCLUDED	created at 07:54 UTC after this pass began, by the agents PUB-REF and PUB-FRONT (still running)
+pt78	9036510	97	PRESERVED-SMALL	a writer workspace. copied 32 (345,972 B); DUP of tracked 40; in history 23; derived 1; large in repository 1
+ptr	50694755	407	PRESERVED-SMALL	a writer workspace. copied 63 (1,599,700 B); DUP of tracked 229; in history 104; identical to a copy in this tree 2; derived 4; large in repository 5
+pub1	78112134	343	PARTLY-PRESERVED	a writer workspace. copied 68 (2,437,950 B); DUP of tracked 178; in history 65; identical to a copy in this tree 13; derived 5; large/store 9 (37,562,182 B), KEEP 0; large in repository 5
+pub2	83891532	957	PARTLY-PRESERVED	a writer workspace. copied 31 (2,741,220 B); DUP of tracked 741; in history 158; identical to a copy in this tree 10; derived 8; large/store 3 (20,199,286 B), KEEP 0; large in repository 6
+pub3	56372058	1145	PRESERVED-SMALL	a writer workspace. copied 18 (938,326 B); DUP of tracked 1,039; in history 69; identical to a copy in this tree 4; derived 9; large in repository 6
+pubaudit	86294818	101	RUNNING-EXCLUDED	created at 07:54 UTC after this pass began, by the agents PUB-REF and PUB-FRONT (still running)
 pxith	58323723	591	PARTLY-PRESERVED	a writer workspace. copied 7 (1,410,169 B); DUP of tracked 556; in history 5; identical to a copy in this tree 1; derived 17; large/store 1 (9,345,787 B), KEEP 0; large in repository 4
-pxt	42556560	392	PARTLY-PRESERVED	a writer workspace. copied 7 (57,194 B); DUP of tracked 294; in history 83; deferred by the cap 4; large/store 1 (9,689,803 B), KEEP 0; large in repository 3
+pxt	42556560	392	PARTLY-PRESERVED	a writer workspace. copied 10 (415,121 B); DUP of tracked 294; in history 83; identical to a copy in this tree 1; large/store 1 (9,689,803 B), KEEP 0; large in repository 3
 r2_71.diff	23463	1	PRESERVED-SMALL	a top-level record. copied 1 (23,463 B)
-r2civp2	18206073	132	PARTLY-PRESERVED	second-reader workspace. copied 4 (5,260 B); DUP of tracked 76; in history 44; deferred by the cap 6; large/store 1 (8,553,264 B), KEEP 0; large in repository 1
+r2civp2	18206073	132	PARTLY-PRESERVED	second-reader workspace. copied 4 (5,260 B); DUP of tracked 76; in history 44; identical to a copy in this tree 6; large/store 1 (8,553,264 B), KEEP 0; large in repository 1
 r2dinta_asm	17002731	64	SNAPSHOT-IN-HISTORY	second-reader workspace. DUP of tracked 26; in history 36; large in repository 2
 r2pf123src	1667084	6	DUP-OF-REPO	source papers (arXiv PDFs and text) for P-F123. identical to a copy in this tree 3; external PDFs 3
 r2pk	18077287	127	LARGE-NOT-PROPOSED	R2-P-K reader trees. DUP of tracked 76; in history 49; large/store 1 (8,524,789 B), KEEP 0; large in repository 1
 r2pk_base	17290947	66	LARGE-NOT-PROPOSED	R2-P-K reader trees. DUP of tracked 39; in history 25; large/store 1 (8,494,157 B), KEEP 0; large in repository 1
-r2pk_blocks.json	5656	1	PARTLY-PRESERVED	a top-level record. deferred by the cap 1
+r2pk_blocks.json	5656	1	PRESERVED-SMALL	a top-level record. copied 1 (5,656 B)
 r2pk_both.py	4101	1	PRESERVED-SMALL	a top-level script. copied 1 (4,101 B)
 r2pk_both_head.py	4190	1	PRESERVED-SMALL	a top-level script. copied 1 (4,190 B)
 r2pk_both_pre.py	4124	1	PRESERVED-SMALL	a top-level script. copied 1 (4,124 B)
-r2pk_fix	18074993	127	LARGE-NOT-PROPOSED	R2-P-K reader trees. DUP of tracked 76; in history 47; deferred by the cap 2; large/store 1 (8,524,799 B), KEEP 0; large in repository 1
+r2pk_fix	18074993	127	PARTLY-PRESERVED	R2-P-K reader trees. copied 2 (508,334 B); DUP of tracked 76; in history 47; large/store 1 (8,524,799 B), KEEP 0; large in repository 1
 r2pk_head	8767938	63	DUP-OF-REPO	R2-P-K reader trees. DUP of tracked 37; in history 25; large in repository 1
 r2pk_lbocc.py	390	1	PRESERVED-SMALL	a top-level script. copied 1 (390 B)
 r2pk_merge.py	2938	1	PRESERVED-SMALL	a top-level script. copied 1 (2,938 B)
 r2pk_nums.py	2383	1	PRESERVED-SMALL	a top-level script. copied 1 (2,383 B)
-r2pk_order_LB_PK	8828290	65	PARTLY-PRESERVED	R2-P-K reader trees. DUP of tracked 38; in history 23; deferred by the cap 3; large in repository 1
-r2pk_order_PK_LB	8828290	65	PARTLY-PRESERVED	R2-P-K reader trees. DUP of tracked 38; in history 23; deferred by the cap 3; large in repository 1
+r2pk_order_LB_PK	8828290	65	DUP-OF-REPO	R2-P-K reader trees. DUP of tracked 38; in history 23; identical to a copy in this tree 3; large in repository 1
+r2pk_order_PK_LB	8828290	65	PRESERVED-SMALL	R2-P-K reader trees. copied 3 (801,607 B); DUP of tracked 38; in history 23; large in repository 1
 r2pk_pre	8785603	63	DUP-OF-REPO	R2-P-K reader trees. DUP of tracked 35; in history 27; large in repository 1
-r2plb	18012578	127	LARGE-NOT-PROPOSED	second-reader workspace. DUP of tracked 74; in history 48; derived 1; deferred by the cap 2; large/store 1 (8,493,369 B), KEEP 0; large in repository 1
+r2plb	18012578	127	PARTLY-PRESERVED	second-reader workspace. copied 1 (452,029 B); DUP of tracked 74; in history 48; identical to a copy in this tree 1; derived 1; large/store 1 (8,493,369 B), KEEP 0; large in repository 1
 r2plb_check.py	2237	1	PRESERVED-SMALL	a top-level script. copied 1 (2,237 B)
 r2plb_consts.py	2329	1	PRESERVED-SMALL	a top-level script. copied 1 (2,329 B)
 r2plb_merge.py	2319	1	PRESERVED-SMALL	a top-level script. copied 1 (2,319 B)
@@ -440,23 +442,23 @@ r2tools	9966	5	PRESERVED-SMALL	second-reader workspace. copied 5 (9,966 B)
 r2v87	10047	5	PRESERVED-SMALL	second-reader workspace. copied 5 (10,047 B)
 r2wrap.py	6489	1	PRESERVED-SMALL	a top-level script. copied 1 (6,489 B)
 r43q	7301	4	PRESERVED-SMALL	a reader workspace. copied 4 (7,301 B)
-rappc3	63630440	1173	PARTLY-PRESERVED	a reader workspace. copied 4 (18,107 B); DUP of tracked 1,150; in history 9; identical to a copy in this tree 1; deferred by the cap 1; large in repository 8
-rappc4	65016687	1213	PARTLY-PRESERVED	a reader workspace. copied 8 (17,575 B); DUP of tracked 1,184; in history 7; identical to a copy in this tree 4; deferred by the cap 2; large in repository 8
-rappcpend	92636509	1698	PARTLY-PRESERVED	a reader workspace. copied 17 (291,282 B); DUP of tracked 1,636; in history 23; identical to a copy in this tree 1; derived 8; deferred by the cap 4; large in repository 9
+rappc3	63630440	1173	PRESERVED-SMALL	a reader workspace. copied 5 (117,536 B); DUP of tracked 1,150; in history 9; identical to a copy in this tree 1; large in repository 8
+rappc4	65016687	1213	PRESERVED-SMALL	a reader workspace. copied 8 (17,575 B); DUP of tracked 1,184; in history 7; identical to a copy in this tree 6; large in repository 8
+rappcpend	92636509	1698	PRESERVED-SMALL	a reader workspace. copied 18 (388,360 B); DUP of tracked 1,636; in history 23; identical to a copy in this tree 4; derived 8; large in repository 9
 rapr.md	29623	1	DUP-OF-REPO	a top-level note or draft. DUP of tracked 1
 rarev.md	15849	1	DUP-OF-REPO	a top-level note or draft. DUP of tracked 1
 rbuild	605360	2	DERIVED	a rule build and its fixed-point test. derived 2
 rcpf2	18021260	921	PARTLY-PRESERVED	R-WP-CPF2's reading of WP-CPF2, fixed code. copied 73 (306,675 B); DUP of tracked 151; identical to a copy in this tree 223; symlinks 5; large/store 465 (10,729,509 B), KEEP 0; large in repository 4
 reach.objs	2033928	1	LARGE-PROPOSED	git object ids reachable at the 2026-12-12 23:59 pack check. large/store 1 (2,033,928 B), KEEP 1
-reader	75807377	1646	PARTLY-PRESERVED	raw reports and reviews as agents wrote them; P-GRD23 tree. copied 125 (4,198,483 B); DUP of tracked 1,432; in history 38; identical to a copy in this tree 41; derived 3; being written by a running agent 1; large in repository 6
+reader	75815860	1646	PRESERVED-SMALL	raw reports and reviews as agents wrote them; P-GRD23 tree. copied 126 (4,237,975 B); DUP of tracked 1,432; in history 38; identical to a copy in this tree 41; derived 3; large in repository 6
 refs.txt	241	1	PRESERVED-SMALL	a top-level record. copied 1 (241 B)
 regen.patch	18195	1	RUNNING-EXCLUDED	created after this pass's scan of 07:42 UTC, in use
 repdiff.txt	28881	1	DUP-OF-REPO	a top-level record. identical to a copy in this tree 1
 report.diff	18814	1	DUP-OF-REPO	a top-level record. identical to a copy in this tree 1
 reslen.py	594	1	PRESERVED-SMALL	a top-level script. copied 1 (594 B)
 rev	192266	14	PRESERVED-SMALL	a reader workspace. copied 12 (107,127 B); in history 1; derived 1
-rewrap.json	1310	1	PARTLY-PRESERVED	a top-level record. deferred by the cap 1
-rg24b	37322021	261	PARTLY-PRESERVED	a reader workspace. copied 7 (729,020 B); DUP of tracked 152; in history 93; identical to a copy in this tree 1; derived 1; deferred by the cap 3; large/store 2 (17,166,444 B), KEEP 0; large in repository 2
+rewrap.json	1310	1	PRESERVED-SMALL	a top-level record. copied 1 (1,310 B)
+rg24b	37322021	261	PARTLY-PRESERVED	a reader workspace. copied 10 (1,039,933 B); DUP of tracked 152; in history 93; identical to a copy in this tree 1; derived 1; large/store 2 (17,166,444 B), KEEP 0; large in repository 2
 rig	48180964	479	PARTLY-PRESERVED	RIG evaluator workspace. copied 168 (4,175,259 B); DUP of tracked 18; identical to a copy in this tree 5; derived 5; large/store 283 (43,613,233 B), KEEP 0
 rig2	194184451	44	PARTLY-PRESERVED	RIG evaluator workspace. copied 33 (137,966 B); DUP of tracked 1; derived 6; large/store 4 (193,880,832 B), KEEP 0
 rig3c	3420581	129	PARTLY-PRESERVED	RIG evaluator workspace. copied 87 (254,244 B); DUP of tracked 7; identical to a copy in this tree 14; derived 10; large/store 11 (2,717,764 B), KEEP 0
@@ -465,35 +467,35 @@ rig4l	8262748	116	PARTLY-PRESERVED	RIG evaluator workspace. copied 60 (593,507 B
 rig4l2	96702505	221	PARTLY-PRESERVED	RIG evaluator workspace. copied 170 (1,034,076 B); DUP of tracked 22; identical to a copy in this tree 8; derived 12; large/store 9 (95,008,372 B), KEEP 0
 rig5w	11531744	155	PARTLY-PRESERVED	RIG evaluator workspace. copied 59 (361,198 B); DUP of tracked 56; identical to a copy in this tree 10; derived 24; large/store 5 (8,751,872 B), KEEP 0; large in repository 1
 rk3dec	7623872	315	PARTLY-PRESERVED	R-K3-DEC's reading of the K3 decision at DONE.json. copied 87 (1,405,544 B); DUP of tracked 8; in history 1; identical to a copy in this tree 100; symlinks 10; large/store 109 (5,352,766 B), KEEP 0
-rm71	9955703	133	PARTLY-PRESERVED	a reader workspace. copied 3 (40,347 B); DUP of tracked 64; in history 62; derived 2; deferred by the cap 1; large in repository 1
+rm71	9955703	133	PRESERVED-SMALL	a reader workspace. copied 4 (470,017 B); DUP of tracked 64; in history 62; derived 2; large in repository 1
 rml	87743985	991	PRESERVED-SMALL	a reader workspace. copied 2 (17,407 B); DUP of tracked 737; in history 236; derived 4; large in repository 12
 rp19r	155227	7	PRESERVED-SMALL	a P-GRD19 rerun. copied 3 (9,126 B); DUP of tracked 2; identical to a copy in this tree 1; derived 1
-rpcivp	18325090	127	LARGE-NOT-PROPOSED	P-CIVP reader workspace. DUP of tracked 78; in history 42; deferred by the cap 5; large/store 1 (8,641,446 B), KEEP 0; large in repository 1
-rpcivp2	18533226	127	LARGE-NOT-PROPOSED	P-CIVP reader workspace. DUP of tracked 78; in history 41; deferred by the cap 6; large/store 1 (8,744,199 B), KEEP 0; large in repository 1
-rpcivp3	18728976	127	LARGE-NOT-PROPOSED	P-CIVP reader workspace. DUP of tracked 88; in history 36; deferred by the cap 1; large/store 1 (8,837,404 B), KEEP 0; large in repository 1
-rpcivp5	359138113	5040	PARTLY-PRESERVED	P-CIVP reader workspace. copied 9 (416,845 B); DUP of tracked 4,477; in history 475; derived 15; deferred by the cap 25; large in repository 39
-rpcld	27713642	392	PARTLY-PRESERVED	P-CLD reader tree. DUP of tracked 341; in history 44; derived 2; deferred by the cap 2; large in repository 3
-rpcld2	27715186	392	PARTLY-PRESERVED	P-CLD reader tree. DUP of tracked 341; in history 44; derived 2; deferred by the cap 2; large in repository 3
-rpcld3	27715597	392	PARTLY-PRESERVED	P-CLD reader tree. DUP of tracked 341; in history 45; derived 2; deferred by the cap 1; large in repository 3
-rpcld4	27703353	395	PARTLY-PRESERVED	P-CLD reader tree. DUP of tracked 357; in history 32; derived 2; deferred by the cap 1; large in repository 3
+rpcivp	18325090	127	PARTLY-PRESERVED	P-CIVP reader workspace. copied 5 (441,700 B); DUP of tracked 78; in history 42; large/store 1 (8,641,446 B), KEEP 0; large in repository 1
+rpcivp2	18533226	127	PARTLY-PRESERVED	P-CIVP reader workspace. copied 4 (469,363 B); DUP of tracked 78; in history 41; identical to a copy in this tree 2; large/store 1 (8,744,199 B), KEEP 0; large in repository 1
+rpcivp3	18728976	127	PARTLY-PRESERVED	P-CIVP reader workspace. copied 1 (404,329 B); DUP of tracked 88; in history 36; large/store 1 (8,837,404 B), KEEP 0; large in repository 1
+rpcivp5	359138113	5040	PRESERVED-SMALL	P-CIVP reader workspace. copied 21 (3,753,806 B); DUP of tracked 4,477; in history 475; identical to a copy in this tree 13; derived 15; large in repository 39
+rpcld	27713642	392	PRESERVED-SMALL	P-CLD reader tree. copied 2 (865,975 B); DUP of tracked 341; in history 44; derived 2; large in repository 3
+rpcld2	27715186	392	PRESERVED-SMALL	P-CLD reader tree. copied 2 (867,517 B); DUP of tracked 341; in history 44; derived 2; large in repository 3
+rpcld3	27715597	392	PRESERVED-SMALL	P-CLD reader tree. copied 1 (208,856 B); DUP of tracked 341; in history 45; derived 2; large in repository 3
+rpcld4	27703353	395	PRESERVED-SMALL	P-CLD reader tree. copied 1 (209,380 B); DUP of tracked 357; in history 32; derived 2; large in repository 3
 rpcld5	27703570	395	DUP-OF-REPO	P-CLD reader tree. DUP of tracked 357; in history 33; derived 2; large in repository 3
 rpcont	12939135	106	PARTLY-PRESERVED	R-P-CONT's reading of P-CONT, fixed copy. copied 35 (603,022 B); DUP of tracked 66; identical to a copy in this tree 2; large/store 1 (1,174,931 B), KEEP 0; large in repository 2
-rpd0	27452975	385	PARTLY-PRESERVED	a reader workspace. DUP of tracked 335; in history 43; derived 2; deferred by the cap 2; large in repository 3
-rpd0c	27777639	397	PARTLY-PRESERVED	a reader workspace. DUP of tracked 361; in history 29; derived 2; deferred by the cap 2; large in repository 3
-rpf123	18335168	126	LARGE-NOT-PROPOSED	a reader workspace. DUP of tracked 77; in history 40; deferred by the cap 7; large/store 1 (8,651,104 B), KEEP 0; large in repository 1
-rpf123cas	43760	11	PARTLY-PRESERVED	a reader workspace. copied 10 (42,924 B); deferred by the cap 1
+rpd0	27452975	385	PRESERVED-SMALL	a reader workspace. copied 2 (664,935 B); DUP of tracked 335; in history 43; derived 2; large in repository 3
+rpd0c	27777639	397	DUP-OF-REPO	a reader workspace. DUP of tracked 361; in history 29; identical to a copy in this tree 2; derived 2; large in repository 3
+rpf123	18335168	126	PARTLY-PRESERVED	a reader workspace. copied 7 (375,228 B); DUP of tracked 77; in history 40; large/store 1 (8,651,104 B), KEEP 0; large in repository 1
+rpf123cas	43760	11	PRESERVED-SMALL	a reader workspace. copied 11 (43,760 B)
 rpf123orig	17455679	64	LARGE-NOT-PROPOSED	a reader workspace. DUP of tracked 38; in history 24; large/store 1 (8,585,387 B), KEEP 0; large in repository 1
 rpf123src	1667084	6	PRESERVED-SMALL	source papers (arXiv PDFs and text) for P-F123. copied 3 (378,838 B); external PDFs 3
 rpflt	1477115	73	PRESERVED-SMALL	R-PREFLIGHT, reader: workspace. copied 56 (704,008 B); DUP of tracked 1; in history 1; identical to a copy in this tree 5; symlinks 10
-rpgrd	84259071	1248	PARTLY-PRESERVED	P-GRD reader workspace. copied 3 (13,444 B); DUP of tracked 1,148; in history 81; derived 5; deferred by the cap 2; large in repository 9
-rpgrd2	84591561	1273	PARTLY-PRESERVED	P-GRD reader workspace. copied 3 (8,588 B); DUP of tracked 1,176; in history 77; derived 5; deferred by the cap 3; large in repository 9
+rpgrd	84259071	1248	PRESERVED-SMALL	P-GRD reader workspace. copied 4 (63,483 B); DUP of tracked 1,148; in history 81; identical to a copy in this tree 1; derived 5; large in repository 9
+rpgrd2	84591561	1273	PRESERVED-SMALL	P-GRD reader workspace. copied 5 (115,416 B); DUP of tracked 1,176; in history 77; identical to a copy in this tree 1; derived 5; large in repository 9
 rpgrd23	92917622	1706	PRESERVED-SMALL	P-GRD reader workspace. copied 7 (23,424 B); DUP of tracked 1,665; in history 19; identical to a copy in this tree 6; large in repository 9
-rpgrd24	93426278	1715	PARTLY-PRESERVED	P-GRD reader workspace. copied 10 (34,325 B); DUP of tracked 1,677; in history 15; deferred by the cap 4; large in repository 9
-rpgrd25	126372418	2328	PARTLY-PRESERVED	P-GRD25 reader: workspace. copied 7 (100,250 B); DUP of tracked 2,285; in history 18; deferred by the cap 3; large/store 1 (1,088,080 B), KEEP 0; large in repository 14
-rpgrd26	96409236	1803	PARTLY-PRESERVED	P-GRD26 reader: workspace. copied 18 (115,779 B); DUP of tracked 1,746; in history 13; identical to a copy in this tree 2; symlinks 10; deferred by the cap 2; large in repository 12
-rpgrd27	129507905	2410	PARTLY-PRESERVED	P-GRD27 reader: workspace. copied 9 (96,060 B); DUP of tracked 2,350; in history 17; identical to a copy in this tree 4; symlinks 11; deferred by the cap 3; large/store 1 (1,151,587 B), KEEP 0; large in repository 15
-rphf34	27741566	399	PARTLY-PRESERVED	P-HF34 reader tree. DUP of tracked 362; in history 30; derived 2; deferred by the cap 2; large in repository 3
-rphf34b	27935159	405	PARTLY-PRESERVED	P-HF34 reader tree. DUP of tracked 368; in history 31; derived 2; deferred by the cap 1; large in repository 3
+rpgrd24	93426278	1715	PRESERVED-SMALL	P-GRD reader workspace. copied 12 (1,178,800 B); DUP of tracked 1,677; in history 15; identical to a copy in this tree 2; large in repository 9
+rpgrd25	126372418	2328	PARTLY-PRESERVED	P-GRD25 reader: workspace. copied 9 (341,194 B); DUP of tracked 2,285; in history 18; identical to a copy in this tree 1; large/store 1 (1,088,080 B), KEEP 0; large in repository 14
+rpgrd26	96409236	1803	PRESERVED-SMALL	P-GRD26 reader: workspace. copied 19 (242,025 B); DUP of tracked 1,746; in history 13; identical to a copy in this tree 3; symlinks 10; large in repository 12
+rpgrd27	129507905	2410	PARTLY-PRESERVED	P-GRD27 reader: workspace. copied 10 (228,943 B); DUP of tracked 2,350; in history 17; identical to a copy in this tree 6; symlinks 11; large/store 1 (1,151,587 B), KEEP 0; large in repository 15
+rphf34	27741566	399	PRESERVED-SMALL	P-HF34 reader tree. copied 1 (46,821 B); DUP of tracked 362; in history 30; identical to a copy in this tree 1; derived 2; large in repository 3
+rphf34b	27935159	405	DUP-OF-REPO	P-HF34 reader tree. DUP of tracked 368; in history 31; identical to a copy in this tree 1; derived 2; large in repository 3
 rphf34clean	27734093	400	DUP-OF-REPO	P-HF34 reader tree. DUP of tracked 363; in history 33; derived 1; large in repository 3
 rphf34tools	89229	4	PRESERVED-SMALL	P-HF34 reader tree. copied 3 (42,303 B); in history 1
 rphic	1839290	208	PARTLY-PRESERVED	R-PHI-C, reader: workspace. copied 44 (169,325 B); DUP of tracked 23; identical to a copy in this tree 92; derived 16; symlinks 4; large/store 29 (117,459 B), KEEP 0
@@ -501,17 +503,17 @@ rphif	1209262	118	PARTLY-PRESERVED	R-PHI-F, reader: workspace. copied 66 (205,76
 rphig	13498477	260	PARTLY-PRESERVED	R-PHI-G, reader: workspace. copied 22 (153,686 B); DUP of tracked 74; identical to a copy in this tree 7; derived 2; symlinks 3; large/store 134 (11,037,946 B), KEEP 0; large in repository 18
 rpi11calc	52085	6	PARTLY-PRESERVED	a reader workspace. copied 4 (21,740 B); DUP of tracked 1; large/store 1 (1,772 B), KEEP 0
 rportb	26585253	127	PARTLY-PRESERVED	R-PORT-B, reader: workspace. copied 11 (85,479 B); DUP of tracked 88; identical to a copy in this tree 2; symlinks 2; large/store 24 (25,771,304 B), KEEP 0
-rpres2	156575389	2883	PARTLY-PRESERVED	R-P-RES2's reading of P-RES2. copied 19 (302,706 B); DUP of tracked 2,800; in history 36; identical to a copy in this tree 6; derived 1; deferred by the cap 6; large in repository 15
-rprig0	43514862	277	PARTLY-PRESERVED	a reader workspace. copied 7 (107,594 B); DUP of tracked 252; in history 4; identical to a copy in this tree 3; derived 5; deferred by the cap 2; large in repository 4
+rpres2	156575389	2883	PRESERVED-SMALL	R-P-RES2's reading of P-RES2. copied 22 (1,570,011 B); DUP of tracked 2,800; in history 36; identical to a copy in this tree 9; derived 1; large in repository 15
+rprig0	43514862	277	PRESERVED-SMALL	a reader workspace. copied 8 (1,053,136 B); DUP of tracked 252; in history 4; identical to a copy in this tree 4; derived 5; large in repository 4
 rpslabtxt	4653702	13	PARTLY-PRESERVED	R-P-SLABTXT, reader: workspace. copied 5 (24,333 B); identical to a copy in this tree 4; large/store 3 (3,469,523 B), KEEP 0; large in repository 1
-rptr2	245897906	3381	PARTLY-PRESERVED	a reader workspace. copied 14 (189,874 B); DUP of tracked 2,949; in history 363; identical to a copy in this tree 3; derived 13; deferred by the cap 12; large in repository 27
-rpub3	93823954	1281	PARTLY-PRESERVED	a reader workspace. copied 3 (2,865 B); DUP of tracked 1,160; in history 99; identical to a copy in this tree 1; derived 6; deferred by the cap 2; large in repository 10
+rptr2	245897906	3381	PRESERVED-SMALL	a reader workspace. copied 23 (2,624,058 B); DUP of tracked 2,949; in history 363; identical to a copy in this tree 6; derived 13; large in repository 27
+rpub3	93823954	1281	PRESERVED-SMALL	a reader workspace. copied 3 (2,865 B); DUP of tracked 1,160; in history 99; identical to a copy in this tree 3; derived 6; large in repository 10
 rpxith	36549390	585	PRESERVED-SMALL	a reader workspace. copied 11 (1,380,694 B); DUP of tracked 557; in history 10; identical to a copy in this tree 2; derived 2; large in repository 3
-rpxt	82785332	1175	PARTLY-PRESERVED	a reader workspace. copied 7 (75,600 B); DUP of tracked 1,027; in history 120; identical to a copy in this tree 1; derived 6; deferred by the cap 5; large in repository 9
+rpxt	82785332	1175	PRESERVED-SMALL	a reader workspace. copied 10 (469,305 B); DUP of tracked 1,027; in history 120; identical to a copy in this tree 3; derived 6; large in repository 9
 rrev20.md	47318	1	DUP-OF-REPO	a top-level note or draft. DUP of tracked 1
 rrev22.md	41774	1	DUP-OF-REPO	a top-level note or draft. DUP of tracked 1
-rri	116580602	927	PARTLY-PRESERVED	a reader workspace. copied 18 (1,668,938 B); DUP of tracked 616; in history 261; identical to a copy in this tree 8; deferred by the cap 12; large/store 5 (43,338,448 B), KEEP 0; large in repository 7
-rri2	65251778	512	PARTLY-PRESERVED	a reader workspace. copied 1 (2,444 B); DUP of tracked 355; in history 138; deferred by the cap 11; large/store 3 (26,073,713 B), KEEP 0; large in repository 4
+rri	116580602	927	PARTLY-PRESERVED	a reader workspace. copied 26 (2,961,290 B); DUP of tracked 616; in history 261; identical to a copy in this tree 12; large/store 5 (43,338,448 B), KEEP 0; large in repository 7
+rri2	65251778	512	PARTLY-PRESERVED	a reader workspace. copied 7 (537,735 B); DUP of tracked 355; in history 138; identical to a copy in this tree 5; large/store 3 (26,073,713 B), KEEP 0; large in repository 4
 rscopep	10573692	596	PARTLY-PRESERVED	R-SCOPE-P, reader: workspace. copied 54 (541,580 B); DUP of tracked 269; identical to a copy in this tree 128; derived 3; symlinks 24; large/store 118 (7,075,738 B), KEEP 0
 rscopew	76587	3	PRESERVED-SMALL	R-SCOPE-W's reading of SCOPE-W. copied 3 (76,587 B)
 rsdata	132061	8	PRESERVED-SMALL	R-S-DATA's reading of S-DATA and its lemmas. copied 6 (128,423 B); DUP of tracked 2
@@ -542,7 +544,7 @@ rwpp	882612	90	PRESERVED-SMALL	R-WPP, reader: workspace. copied 42 (335,234 B); 
 rwpprov	59170327	2770	PARTLY-PRESERVED	R-WP-PROV, reader: workspace. copied 97 (797,948 B); DUP of tracked 281; identical to a copy in this tree 1,283; symlinks 29; large/store 1,080 (54,344,758 B), KEEP 0
 rwpprov2	42970610	1353	PARTLY-PRESERVED	R-WP-PROV2's reading of the patched provider and run plan. copied 76 (683,097 B); DUP of tracked 560; identical to a copy in this tree 371; derived 6; symlinks 50; large/store 288 (32,801,028 B), KEEP 0; large in repository 2
 rwpz	44735121	641	PARTLY-PRESERVED	R-WP-Z, reader: workspace. copied 73 (418,589 B); DUP of tracked 348; in history 1; identical to a copy in this tree 76; symlinks 11; large/store 108 (8,815,420 B), KEEP 0; large in repository 24
-sapp	9240718	124	PARTLY-PRESERVED	S-APP: case approximant runs. copied 17 (50,771 B); derived 4; deferred by the cap 101; large/store 2 (8,586,096 B), KEEP 0
+sapp	9240718	124	PARTLY-PRESERVED	S-APP: case approximant runs. copied 118 (620,605 B); derived 4; large/store 2 (8,586,096 B), KEEP 0
 save	642541	15	DUP-OF-REPO	saved copies of reports and reviews. DUP of tracked 13; in history 2
 sbi	0	0	DERIVED	an empty directory; nothing to keep
 scoped	3575928	81	PRESERVED-SMALL	scoping workspace. copied 67 (3,349,930 B); DUP of tracked 5; identical to a copy in this tree 8; derived 1
@@ -554,23 +556,23 @@ scoper	731890	37	PRESERVED-SMALL	SCOPE-R, scoping agent: workspace. copied 17 (5
 scopew	4172	1	PRESERVED-SMALL	SCOPE-W: dependency map of the proved evaluation. copied 1 (4,172 B)
 sdata	33821	4	PRESERVED-SMALL	S-DATA: scoping of the data checks, draft lemmas. copied 4 (33,821 B)
 sdn	115108	22	DUP-OF-REPO	S-DN: scoping of the double-null form (parked). DUP of tracked 22
-sh123	107007	16	PARTLY-PRESERVED	scoping computations E1 to E3 of the target region (floating point). copied 7 (43,433 B); derived 2; deferred by the cap 7
-shpt	8976294	35	PARTLY-PRESERVED	S-HPT: rank scans of d_NM. copied 15 (354,896 B); DUP of tracked 3; derived 5; deferred by the cap 10; large/store 2 (8,585,188 B), KEEP 0
+sh123	107007	16	PRESERVED-SMALL	scoping computations E1 to E3 of the target region (floating point). copied 14 (56,096 B); derived 2
+shpt	8976294	35	PARTLY-PRESERVED	S-HPT: rank scans of d_NM. copied 25 (363,859 B); DUP of tracked 3; derived 5; large/store 2 (8,585,188 B), KEEP 0
 sim	867701	7	PRESERVED-SMALL	trial edits to chapter 71 (explicit constants). copied 6 (441,077 B); identical to a copy in this tree 1
 site	701	2	RUNNING-EXCLUDED	created at 07:52 UTC after this pass began (guardscan.py), in use
 site1	290	2	RUNNING-EXCLUDED	created after this pass's scan of 07:42 UTC, in use
-site2	249	1	RUNNING-EXCLUDED	created after this pass's scan of 07:42 UTC, in use
+site2	17766	5	RUNNING-EXCLUDED	created after this pass's scan of 07:42 UTC, in use
 slabg	154535159	167	PARTLY-PRESERVED	SLAB-G: the G slab evaluator and dumps. copied 91 (696,893 B); DUP of tracked 17; identical to a copy in this tree 1; symlinks 10; pid files 2; large/store 46 (152,918,880 B), KEEP 0
 snap	834686	3	PRESERVED-SMALL	three snapshots of chapter 33. copied 1 (264,901 B); in history 2
 solver_readme.md	10730	1	PRESERVED-SMALL	a top-level note or draft. copied 1 (10,730 B)
 src	1030178	4	PRESERVED-SMALL	source texts (PDF, extracted text). copied 4 (1,030,178 B)
 srig	1375114	47	PRESERVED-SMALL	S-RIG: scope of a rigorous evaluation of the constants behind Appendix C. copied 38 (1,121,884 B); DUP of tracked 6; identical to a copy in this tree 2; derived 1
 srig_w.md	54750	1	DUP-OF-REPO	a top-level note or draft. DUP of tracked 1
-srule	38122697	550	PARTLY-PRESERVED	S-RULE: the rule scoping, coefficient files. copied 32 (270,922 B); DUP of tracked 469; in history 16; identical to a copy in this tree 5; derived 12; deferred by the cap 9; large/store 4 (5,178,400 B), KEEP 0; large in repository 3
+srule	38122697	550	PARTLY-PRESERVED	S-RULE: the rule scoping, coefficient files. copied 41 (291,702 B); DUP of tracked 469; in history 16; identical to a copy in this tree 5; derived 12; large/store 4 (5,178,400 B), KEEP 0; large in repository 3
 st3	0	0	DERIVED	an empty directory; nothing to keep
 st4	4891	4	PRESERVED-SMALL	S-T test computations. copied 4 (4,891 B)
 st5	2366	2	PRESERVED-SMALL	S-T test computations. copied 2 (2,366 B)
-st6	55277	26	PARTLY-PRESERVED	S-T test computations. copied 14 (37,013 B); DUP of tracked 1; deferred by the cap 11
+st6	55277	26	PRESERVED-SMALL	S-T test computations. copied 24 (55,136 B); DUP of tracked 1; identical to a copy in this tree 1
 status_patch.py	2369	1	PRESERVED-SMALL	coordinator's STATUS.md patch script. copied 1 (2,369 B)
 status_patch10.py	1773	1	PRESERVED-SMALL	coordinator's STATUS.md patch script. copied 1 (1,773 B)
 status_patch11.py	2079	1	PRESERVED-SMALL	coordinator's STATUS.md patch script. copied 1 (2,079 B)
@@ -617,19 +619,19 @@ tmp_WPDN0.md	17535	1	DUP-OF-REPO	a top-level note or draft. DUP of tracked 1
 tmp_WPF1.md	45339	1	DUP-OF-REPO	a top-level note or draft. DUP of tracked 1
 tmp_WPI.md	44502	1	DUP-OF-REPO	a top-level note or draft. DUP of tracked 1
 tmpw.md	33377	1	DUP-OF-REPO	a top-level note or draft. DUP of tracked 1
-tools	140892	27	PARTLY-PRESERVED	composition and fix tools for chapter edits. copied 25 (125,890 B); derived 1; deferred by the cap 1
+tools	140892	27	PRESERVED-SMALL	composition and fix tools for chapter edits. copied 26 (138,994 B); derived 1
 tree	8697250	64	SNAPSHOT-IN-HISTORY	an assembly tree (chapters, lint). DUP of tracked 28; in history 34; identical to a copy in this tree 1; large in repository 1
 try	46143	1	SNAPSHOT-IN-HISTORY	a single table for chapter 71. in history 1
 v87	4749185	14	PARTLY-PRESERVED	f_ll at the named points of G at 60 digits (V87). copied 7 (29,781 B); derived 2; large/store 5 (4,689,169 B), KEEP 0
 vdiag	5279	2	PRESERVED-SMALL	diagnosis of a two-element mismatch on a v-strip. copied 2 (5,279 B)
-vi11	10630	6	PARTLY-PRESERVED	numerical observation of roots for I11 (V-I11). copied 5 (9,988 B); deferred by the cap 1
+vi11	10630	6	PRESERVED-SMALL	numerical observation of roots for I11 (V-I11). copied 6 (10,630 B)
 warp553.md	5106	1	DUP-OF-REPO	a top-level note or draft. DUP of tracked 1
 warp553_raw.md	5080	1	PRESERVED-SMALL	a top-level note or draft. copied 1 (5,080 B)
 wdec	1348197529	275	PARTLY-PRESERVED	W-DEC: the decision run and its stores. copied 93 (1,026,175 B); DUP of tracked 121; identical to a copy in this tree 1; derived 25; symlinks 10; large/store 25 (1,344,870,204 B), KEEP 0
 wdiff.py	733	1	PRESERVED-SMALL	a top-level script. copied 1 (733 B)
 where.py	1406	1	PRESERVED-SMALL	a top-level script. copied 1 (1,406 B)
 wl2	26163598	367	PARTLY-PRESERVED	W-L2: the second-level W evaluation. copied 176 (2,616,258 B); DUP of tracked 131; identical to a copy in this tree 5; derived 6; symlinks 30; large/store 19 (22,082,425 B), KEEP 0
-work	2696936	73	PARTLY-PRESERVED	merge work on chapters 46 and 71 (scripts, diffs). copied 55 (161,093 B); DUP of tracked 5; in history 8; identical to a copy in this tree 2; deferred by the cap 2; large/store 1 (1,362 B), KEEP 0
+work	2696936	73	PARTLY-PRESERVED	merge work on chapters 46 and 71 (scripts, diffs). copied 57 (161,207 B); DUP of tracked 5; in history 8; identical to a copy in this tree 2; large/store 1 (1,362 B), KEEP 0
 wpax	25287147	570	PARTLY-PRESERVED	WP-AX, builder: workspace. copied 102 (668,966 B); DUP of tracked 238; identical to a copy in this tree 83; derived 11; symlinks 11; large/store 119 (14,326,020 B), KEEP 0; large in repository 6
 wpcpf	11889732	359	PARTLY-PRESERVED	WP-CPF, builder: workspace. copied 117 (1,405,112 B); DUP of tracked 83; identical to a copy in this tree 50; derived 9; large/store 96 (4,107,444 B), KEEP 0; large in repository 4
 wpcpf2	19751720	811	PARTLY-PRESERVED	WP-CPF2, builder: workspace. copied 162 (649,386 B); DUP of tracked 143; identical to a copy in this tree 190; derived 17; large/store 295 (12,100,892 B), KEEP 0; large in repository 4
@@ -641,7 +643,7 @@ wpdn2	18625456	47	PARTLY-PRESERVED	WP-DN2 (partial): the proved cover over N1. c
 wpdn3	7841033	40	PARTLY-PRESERVED	WP-DN3 (partial): the hierarchy Xi1..Xi4. copied 15 (81,998 B); DUP of tracked 1; identical to a copy in this tree 19; large/store 5 (7,630,350 B), KEEP 0
 wpdp	439712996	397	RUNNING-EXCLUDED	the jets pass p1A, running (store runs/p1A, code run/); code staged in pipeline/wpd/ by the first pass; counted by du and ls only
 wpe	63826491	210	PARTLY-PRESERVED	WPE, builder: workspace. copied 2 (6,282 B); DUP of tracked 157; symlinks 10; large/store 41 (61,844,124 B), KEEP 0
-wpe2	6881918	223	RUNNING-EXCLUDED	WP-E2, still running at the scan (S/wpe2); staged by the coordinator later; counted by du and ls only
+wpe2	6989205	241	PARTLY-PRESERVED	WP-E2 (stopped at 08:00 UTC): the vertex bound and the per-cell driver for E. copied 84 (330,497 B); DUP of tracked 118; identical to a copy in this tree 1; large/store 34 (304,210 B), KEEP 0; large in repository 4
 wpek	13187088	208	LARGE-NOT-PROPOSED	WPE-K, builder: workspace. DUP of tracked 144; symlinks 10; large/store 54 (11,711,702 B), KEEP 0
 wpf	1028515188	290	PARTLY-PRESERVED	WPF, builder: workspace. copied 1 (9 B); DUP of tracked 251; derived 5; symlinks 10; large/store 23 (1,025,846,137 B), KEEP 0
 wpf1	17239921	834	PARTLY-PRESERVED	WP-F1: F's scale and constants, code and records. copied 48 (361,008 B); DUP of tracked 277; identical to a copy in this tree 233; symlinks 24; large/store 252 (14,330,679 B), KEEP 0

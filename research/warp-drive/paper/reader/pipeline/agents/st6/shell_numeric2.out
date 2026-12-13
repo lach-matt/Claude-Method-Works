@@ -1,0 +1,9 @@
+(1) current law, Ric_ux + b Ric_xx: coefficients of first v-jets of R,P,Q,W at random points (b-v-jets random)
+    J_R_v [0.e-165, -0.e-158, 0, 0.e-171]
+    J_R_vx [0, 0, 0, 0]
+    J_P_v [-0.e-166, 0, 0.e-164, 0.e-156]
+    J_P_vx [0, 0, 0, 0]
+    J_Q_v [-0.e-167, 0, -0.e-166, 0.e-158]
+    J_Q_vx [0, 0, 0, 0]
+    J_W_v absent
+    J_W_vx absent

@@ -2706,3 +2706,7 @@ review in your hand-back text instead.
 2026-12-13T08:11:14Z RR wave 2 started: RR02 RR03 RR05 RR06 RR07 RR08 (same brief f7625599)
 2026-12-13T08:16:04Z SITE-1 stopped (main already has a sitemap system; branch merged with main at 59e0040d); SITE-2 brief_site2.txt md5 6c091bd0
 2026-12-13T08:18:36Z PUB-FRONT handed back (M0 m8 n8; report 1d3bd23b, diff 01927015); R-PUB-FRONT brief_rpubfront.txt md5 55ed7bdd
+2026-12-13T08:20:13Z PUB-REF handed back (93 VERIFIED, 2 MISMATCH; M0 m3 n13; report f3b2872d, copy 9d853b69); R-PUB-REF brief_rpubref.txt md5 47068780
+2026-12-13T08:23:13Z RR2 (second reader, batches) fullread/BRIEF-RR2.md md5 fc0d612c; batch A = RR39 RR47
+2026-12-13T08:27:37Z p1A (wpdp + frozen modules, tar 470,784,000 B md5 6cb00df5) pushed to ccr-af9edcf6-checkpoint at 878c0ff (scratch/wpdp-p1A/); worktree parts removed (in the clone's objects)
+2026-12-13T08:27:52Z ckpt clone removed after it grew to 4.0 GB (status/diff rename detection fetched blobs); next time: plumbing only (hash-object, update-index --add, write-tree, commit-tree), never status/diff

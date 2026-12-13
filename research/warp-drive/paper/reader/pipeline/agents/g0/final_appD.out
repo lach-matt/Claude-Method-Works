@@ -1,0 +1,6 @@
+[appD:appC_R528_264_40_48.npz] geometry and commutator data 32 s
+[appD:appC_R528_264_40_48.npz] u* = -2.00: V 6.75 | S2 6.75 | L3 9.35 | L3x 29.49  (log10 F^2);  G = 3.5e+03 (C_S max 5.83, S_NL 48.6); log10 F3^2 G = 33.04; M1 = 4.35e+33, Mw = 2.8e+17; max pi^T 0.617 pi^E 0.619 dpi^T 2.731
+[appD:appC_R528_264_40_48.npz] u* = -1.50: V 8.27 | S2 8.28 | L3 11.85 | L3x 39.41  (log10 F^2);  G = 3.7e+03 (C_S max 5.83, S_NL 51.4); log10 F3^2 G = 42.97; M1 = 3.77e+43, Mw = 1.78e+22; max pi^T 0.986 pi^E 1.104 dpi^T 4.262
+[appD:appC_R528_264_40_48.npz] u* = -1.30: V 9.52 | S2 9.53 | L3 14.02 | L3x 48.10  (log10 F^2);  G = 3.84e+03 (C_S max 7.12, S_NL 53.4); log10 F3^2 G = 51.69; M1 = 1.94e+52, Mw = 3.33e+26; max pi^T 1.339 pi^E 1.593 dpi^T 5.707
+[appD:appC_R528_264_40_48.npz] u* = -1.20: V 10.46 | S2 10.48 | L3 15.71 | L3x 55.32  (log10 F^2);  G = 3.95e+03 (C_S max 8.96, S_NL 54.8); log10 F3^2 G = 58.92; M1 = 3.31e+59, Mw = 1.2e+30; max pi^T 1.600 pi^E 2.000 dpi^T 6.891
+[appD:appC_R528_264_40_48.npz] u* = -1.10: V 12.66 | S2 12.69 | L3 20.06 | L3x 75.57  (log10 F^2);  G = 4.69e+03 (C_S max 15.4, S_NL 65.2); log10 F3^2 G = 79.24; M1 = 6.94e+79, Mw = 1.19e+40; max pi^T 2.259 pi^E 3.163 dpi^T 11.985

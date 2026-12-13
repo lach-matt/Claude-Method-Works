@@ -1,0 +1,29 @@
+Pi: u in [-4.000, -1.100], v in [0.550, 1.600]; grid 81 x 49 x 51 (x to the axes at 1e-6)
+C0/C1: the seed (exact), on the same (u, v) nodes:
+   seed, X = d_v + (f/2) d_u    |x|<=1/2             log10 F^2 =    0.000  (r = 3.00; int a_o du = 0.000, int a_i dv = 0.000; max a_o = 9.61e-16, max a_i = 2.88e-15)
+   seed, X = d_v + (f/2) d_u    |x|<=0.8             log10 F^2 =    0.000  (r = 3.00; int a_o du = 0.000, int a_i dv = 0.000; max a_o = 9.61e-16, max a_i = 2.88e-15)
+   seed, X = d_v + (f/2) d_u    |x|<=0.95            log10 F^2 =    0.000  (r = 3.00; int a_o du = 0.000, int a_i dv = 0.000; max a_o = 9.61e-16, max a_i = 2.88e-15)
+   seed, X = d_v + (f/2) d_u    all x (axes incl.)   log10 F^2 =    0.000  (r = 3.00; int a_o du = 0.000, int a_i dv = 0.000; max a_o = 9.61e-16, max a_i = 2.88e-15)
+   seed, X = d_v + d_u          |x|<=1/2             log10 F^2 =    3.086  (r = 0.50; int a_o du = 1.920, int a_i dv = 1.633; max a_o = 3.69, max a_i = 1.85)
+   seed, X = d_v + d_u          |x|<=0.8             log10 F^2 =    3.086  (r = 0.50; int a_o du = 1.920, int a_i dv = 1.633; max a_o = 3.69, max a_i = 1.85)
+   seed, X = d_v + d_u          |x|<=0.95            log10 F^2 =    3.086  (r = 0.50; int a_o du = 1.920, int a_i dv = 1.633; max a_o = 3.69, max a_i = 1.85)
+   seed, X = d_v + d_u          all x (axes incl.)   log10 F^2 =    3.086  (r = 0.50; int a_o du = 1.920, int a_i dv = 1.633; max a_o = 3.69, max a_i = 1.85)
+min R on the grid: 1.1585; max |s| = 0.574; max |P|, |Q|: 0.085
+P1: the Richardson approximant (second kind) on Pi:
+   approx., X1 = d_v + Lb       |x|<=1/2             log10 F^2 =    3.225  (r = 0.50; int a_o du = 2.023, int a_i dv = 1.690; max a_o = 4.31, max a_i = 2.16)
+   approx., X1 = d_v + Lb       |x|<=0.8             log10 F^2 =    3.235  (r = 0.50; int a_o du = 2.030, int a_i dv = 1.695; max a_o = 4.43, max a_i = 2.22)
+   approx., X1 = d_v + Lb       |x|<=0.95            log10 F^2 =    3.235  (r = 0.50; int a_o du = 2.030, int a_i dv = 1.695; max a_o = 4.44, max a_i = 2.22)
+   approx., X1 = d_v + Lb       all x (axes incl.)   log10 F^2 =    3.235  (r = 0.50; int a_o du = 2.030, int a_i dv = 1.695; max a_o = 4.44, max a_i = 2.22)
+   approx., X2 = d_v + (f/2) Lb |x|<=1/2             log10 F^2 =    0.509  (r = 3.00; int a_o du = 0.217, int a_i dv = 0.368; max a_o = 0.455, max a_i = 1.36)
+   approx., X2 = d_v + (f/2) Lb |x|<=0.8             log10 F^2 =    0.514  (r = 3.00; int a_o du = 0.221, int a_i dv = 0.370; max a_o = 0.455, max a_i = 1.36)
+   approx., X2 = d_v + (f/2) Lb |x|<=0.95            log10 F^2 =    0.516  (r = 3.00; int a_o du = 0.223, int a_i dv = 0.371; max a_o = 0.455, max a_i = 1.36)
+   approx., X2 = d_v + (f/2) Lb all x (axes incl.)   log10 F^2 =    0.517  (r = 3.00; int a_o du = 0.224, int a_i dv = 0.371; max a_o = 0.455, max a_i = 1.36)
+   X2, r = 1: largest alpha 0.886 at u = -1.1000, v = 1.6000, x = 0.1279; median 0.038
+   X2, r = 1: max_{u,v} alpha at x = -0.999999: 0.5361
+   X2, r = 1: max_{u,v} alpha at x = -0.999486: 0.5365
+   X2, r = 1: max_{u,v} alpha at x = -0.995379: 0.5396
+   X2, r = 1: max_{u,v} alpha at x = +0.000000: 0.8829
+   X2, r = 1: max_{u,v} alpha at x = +0.995379: 0.7480
+   X2, r = 1: max_{u,v} alpha at x = +0.999486: 0.7467
+   X2, r = 1: max_{u,v} alpha at x = +0.999999: 0.7466
+   X2 -> X1 norm factor on Pi: max 2/f(-u) = 11.52 (at u = -1.10)

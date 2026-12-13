@@ -1,0 +1,18 @@
+chapters/83-localised-data.md:1659  [pending: an open issue the coordinator must resolve]  [[pending:t3-setting]]: a rectangle Q1 = [0, u1] × [0, v1] of the double-null coordinates (u, v) of the backgr
+chapters/83-localised-data.md:1755  [pending: an open issue the coordinator must resolve]  [[prop:loc-cones]] and of [[lem:loc-cone-in]], through the axis generators [[pending:t3-cone-data]], applies u
+chapters/83-localised-data.md:1765  [pending: an open issue the coordinator must resolve]  [[pending:t3-jets]], with these equations added, determines all jets. ∎
+chapters/83-localised-data.md:1808  [pending: an open issue the coordinator must resolve]  const}, the data's double-null spheres [[pending:t3-setting]]. (c) On a slice of t_A, τ = t_A + f with f := χ(
+chapters/83-localised-data.md:1826  [pending: an open issue the coordinator must resolve]  *Proof.* By the leaf criterion of the preceding section [[pending:t3-leaf-criterion]], S is V's A-leaf near th
+chapters/83-localised-data.md:1838  [pending: an open issue the coordinator must resolve]  Let 𝔄_ξ(U) = F̃ be the system of the preceding section [[pending:t3-setting]], with the following three change
+chapters/83-localised-data.md:1851  [pending: an open issue the coordinator must resolve]  form [[eq:class-kato-system]] with A^0 ≥ c1 I [[pending:t3-setting]]. By [[lem:loc-t5-times]] (d) the value of
+chapters/83-localised-data.md:1869  [pending: an open issue the coordinator must resolve]  outside a compact set where Z = 0 [[pending:t3-setting]]; their difference from those at Z = 0 is bounded in H
+chapters/83-localised-data.md:1888  [pending: an open issue the coordinator must resolve]  *Proof.* The local parts of 𝔄_ξ(Û) vanish to infinite order on ∂F by the construction of Û [[pending:t3-jets]]
+chapters/83-localised-data.md:1890  [pending: an open issue the coordinator must resolve]  that of the preceding section [[pending:t3-residual]]. Let A be a further family, carried near axis i, and x ∈
+chapters/83-localised-data.md:1895  [pending: an open issue the coordinator must resolve]  the proof of the leaf criterion [[pending:t3-leaf-criterion]], which computes the mean curvature of a level se
+chapters/83-localised-data.md:1914  [pending: an open issue the coordinator must resolve]  [[pending:t3-setting]], Ů satisfying (Aug3) with its true planar shears in every slicing
+chapters/83-localised-data.md:2027  [pending: an open issue the coordinator must resolve]  let the data be cone data on the faces of Q1 as in the development of data reaching the axes [[pending:t3-theo
+chapters/83-localised-data.md:2052  [pending: an open issue the coordinator must resolve]  [[pending:t3-gauge]]; this gives (a) and (b). (c) A second solution of that kind, brought to the wave gauge re
+chapters/83-localised-data.md:2053  [pending: an open issue the coordinator must resolve]  Ĝ by the wave map of the preceding section [[pending:t3-wave-map]], gives a solution of the augmented system w
+chapters/83-localised-data.md:2089  [pending: an open issue the coordinator must resolve]  [[pending:t3-wave-map]]. Run the proof of [[lem:loc-t5-uniqueness]], with R′ := Q1, on D′ ∩ T′_N, with B_1 enl
+chapters/83-localised-data.md:0  [reference to undefined label]  thm:civp-large
+chapters: 62 file(s), 4732 label(s) defined, 17 hit(s)

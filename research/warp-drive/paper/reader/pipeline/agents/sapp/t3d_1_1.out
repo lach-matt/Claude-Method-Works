@@ -1,0 +1,6 @@
+# 1 x 1 elements on u in [-10, -1.10], degree 40 resampling, x degree 23
+u[-10.000,-1.100] v[0.50,3.50] R A 4.3e+00 flr 3e-12 rho  3.25  1.57  2.00 | N emp [np.int64(8), np.int64(91), np.int64(544), np.int64(2051), np.int64(6313)] | model [85, 502, 1512, 3386, 6385] | dig8 emp 2949 model 7191
+u[-10.000,-1.100] v[0.50,3.50] m A 3.7e-02 flr 1e-11 rho  1.88  1.52  1.78 | N emp [np.int64(326), np.int64(1830), np.int64(6054), np.int64(13938), np.int64(22858)] | model [174, 1109, 3451, 7847, 14944] | dig8 emp 28732 model 16373
+u[-10.000,-1.100] v[0.50,3.50] n A 4.8e-02 flr 5e-12 rho  1.85  1.58  1.70 | N emp [np.int64(133), np.int64(977), np.int64(3674), np.int64(10423), np.int64(20293)] | model [174, 1115, 3472, 7899, 15049] | dig8 emp 18348 model 16477
+u[-10.000,-1.100] v[0.50,3.50] W A 2.6e-01 flr 1e-13 rho  2.31  1.50  2.09 | N emp [np.int64(51), np.int64(522), np.int64(2332), np.int64(7189), np.int64(14675)] | model [116, 701, 2145, 4836, 9158] | dig8 emp 11775 model 10179
+u[-10.000,-1.100] v[0.50,3.50] s A 3.9e-01 flr 8e-12 rho  2.73  1.48  1.71 | N emp [np.int64(216), np.int64(1528), np.int64(5737), np.int64(12648), np.int64(18628)] | model [134, 825, 2528, 5708, 10819] | dig8 emp 26554 model 12003

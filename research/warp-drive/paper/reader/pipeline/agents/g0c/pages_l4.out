@@ -1,0 +1,4 @@
+s1A 2_2 N=4 mu=3e-05 f=1e-22.9 Lphi=11.1: entries 7.1e+05 digits 6.14e+06 (8.6/entry) maxdeg [49, 67, 93] pages 876
+s2A 2_2 N=4 mu=0.0001 f=1e-20.9 Lphi=8.8: entries 6.37e+05 digits 5.23e+06 (8.2/entry) maxdeg [48, 77, 85] pages 753
+s2D 2_2 N=4 mu=3e-05 f=1e-25.4 Lphi=15.8: entries 1.5e+06 digits 1.41e+07 (9.4/entry) maxdeg [92, 90, 101] pages 1986
+s1D 3_2 N=4 mu=3e-06 f=1e-29.0 Lphi=19.1: entries 2.58e+06 digits 2.57e+07 (9.9/entry) maxdeg [72, 109, 159] pages 3594

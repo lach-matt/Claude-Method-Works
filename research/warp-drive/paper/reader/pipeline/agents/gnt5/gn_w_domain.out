@@ -1,0 +1,21 @@
+w = 0.05.  Fraction of the orbit-space rectangle [0,7.2] x [0,4.5] x [0, pi/2] in D (one grazing axis): 0.608
+  (u, v) with D empty at every angle: 0.000 of the rectangle
+  if a grazing family sits at both axes (symmetric case): fraction in D = 0.310, (u,v) with D empty: 0.309
+
+ theta_min(u, v) - w = Delta (radians); rows u, columns v
+   u\v   0.00   0.90   1.80   2.70   3.60   4.50
+  0.00  0.000  0.000  0.000  0.000  0.000  0.000
+  0.80  0.000  0.166  0.225  0.265  0.296  0.320
+  1.60  0.000  0.244  0.331  0.390  0.434  0.469
+  2.40  0.000  0.313  0.423  0.497  0.552  0.596
+  3.20  0.000  0.380  0.512  0.600  0.665  0.716
+  4.00  0.000  0.450  0.603  0.704  0.779  0.836
+  4.80  0.000  0.525  0.700  0.814  0.898  0.962
+  5.60  0.000  0.609  0.808  0.935  1.026  1.096
+  6.40  0.000  0.708  0.931  1.072  1.171  1.245
+  7.20  0.000  0.831  1.081  1.233  1.339  1.417
+
+Tier 1 bound C0 (uv)^(1/2) with C0 = 2 sqrt2 / R_min = 1.886; at (u,v) = (1,1): 1.886, true Delta: 0.196; at (7.2, 4.5): 10.73, true Delta: 1.417
+  diagonal point (u, v) = (0.72, 0.45): Delta = 0.113 rad -> D reaches angles theta > 0.163
+  diagonal point (u, v) = (1.80, 1.12): Delta = 0.290 rad -> D reaches angles theta > 0.340
+  diagonal point (u, v) = (3.60, 2.25): Delta = 0.608 rad -> D reaches angles theta > 0.658

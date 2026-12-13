@@ -1,0 +1,10 @@
+check on v <= 1/2 (seed region): max |R - R_seed| 5.1e-05, |W - W_seed| 4.9e-05
+u-el 0 v-el 0: F R A 6.3e+00 rho_t 15.7 rho_s 4.3 | F W A 3.4e-01 rho_t 7.8 rho_s 4.8 | F-seed R A 1.4e-04 rho_t 1.4 rho_s 1.8 | F-seed W A 4.8e-04 rho_t 7.5 rho_s 4.8
+u-el 0 v-el 1: F R A 6.8e+00 rho_t 15.7 rho_s 4.4 | F W A 3.4e-01 rho_t 7.4 rho_s 4.8 | F-seed R A 2.4e-03 rho_t 1.5 rho_s 4.5 | F-seed W A 6.1e-03 rho_t 4.5 rho_s 4.9 | G R A 3.9e-04 rho_t 1.5 rho_s 4.9 | G W A 1.1e-03 rho_t 5.5 rho_s 5.2
+u-el 0 v-el 2: F R A 7.3e+00 rho_t 13.4 rho_s 4.4 | F W A 3.3e-01 rho_t 5.3 rho_s 5.4 | F-seed R A 9.6e-03 rho_t 1.5 rho_s 4.0 | F-seed W A 1.0e-02 rho_t 3.2 rho_s 5.3 | G R A 2.5e-04 rho_t 1.5 rho_s 4.1 | G W A 3.3e-04 rho_t 3.4 rho_s 5.7
+u-el 1 v-el 0: F R A 2.5e+00 rho_t 14.5 rho_s 4.1 | F W A 2.9e-01 rho_t 8.3 rho_s 4.7 | F-seed R A 5.4e-04 rho_t 7.6 rho_s 1.8 | F-seed W A 2.9e-03 rho_t 8.4 rho_s 4.6
+u-el 1 v-el 1: F R A 2.9e+00 rho_t 14.3 rho_s 4.3 | F W A 2.5e-01 rho_t 9.1 rho_s 3.9 | F-seed R A 1.1e-02 rho_t 7.2 rho_s 4.3 | F-seed W A 3.2e-02 rho_t 7.1 rho_s 3.8 | G R A 1.4e-03 rho_t 7.5 rho_s 4.5 | G W A 6.0e-03 rho_t 7.8 rho_s 3.8
+u-el 1 v-el 2: F R A 3.3e+00 rho_t 14.1 rho_s 4.2 | F W A 2.2e-01 rho_t 7.7 rho_s 4.8 | F-seed R A 3.7e-02 rho_t 7.1 rho_s 4.0 | F-seed W A 4.2e-02 rho_t 6.5 rho_s 4.8 | G R A 9.5e-04 rho_t 7.1 rho_s 4.1 | G W A 1.5e-03 rho_t 6.7 rho_s 5.1
+u-el 2 v-el 0: F R A 1.5e+00 rho_t 14.6 rho_s 3.8 | F W A 1.3e-01 rho_t 9.5 rho_s 4.1 | F-seed R A 1.0e-03 rho_t 8.3 rho_s 1.8 | F-seed W A 9.3e-03 rho_t 9.4 rho_s 4.0
+u-el 2 v-el 1: F R A 1.7e+00 rho_t 14.4 rho_s 3.2 | F W A 1.7e-01 rho_t 9.1 rho_s 2.7 | F-seed R A 2.0e-02 rho_t 8.5 rho_s 3.0 | F-seed W A 9.0e-02 rho_t 7.6 rho_s 2.6 | G R A 2.8e-03 rho_t 8.8 rho_s 3.0 | G W A 1.8e-02 rho_t 8.4 rho_s 2.6
+u-el 2 v-el 2: F R A 2.0e+00 rho_t 11.3 rho_s 3.8 | F W A 2.3e-01 rho_t 9.1 rho_s 3.5 | F-seed R A 9.1e-02 rho_t 7.1 rho_s 3.6 | F-seed W A 8.1e-02 rho_t 8.0 rho_s 3.5 | G R A 2.3e-03 rho_t 7.4 rho_s 3.5 | G W A 3.9e-03 rho_t 7.5 rho_s 3.5

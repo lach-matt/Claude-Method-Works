@@ -1,0 +1,118 @@
+=== raw variables (A_c, A_s)
+uv    second derivatives: [('Om', 'tt'), ('Om', 'vt'), ('Om', 'uv'), ('a', 'uv'), ('b', 'vt'), ('b', 'vv'), ('gam', 'vt'), ('gam', 'uv'), ('s', 'uv')]
+      d_u^2 present: False
+      second-derivative coefficients holding derivatives: []
+      terms with one d_u: [('Om', 'u'), ('Om', 'uv'), ('a', 'u'), ('a', 'uv'), ('gam', 'u'), ('gam', 'uv'), ('s', 'u'), ('s', 'uv')]
+uth   second derivatives: [('Om', 'tt'), ('Om', 'ut'), ('a', 'ut'), ('b', 'vt'), ('b', 'uv'), ('gam', 'vt'), ('gam', 'uv'), ('s', 'ut')]
+      d_u^2 present: False
+      second-derivative coefficients holding derivatives: []
+      terms with one d_u: [('Om', 'u'), ('Om', 'ut'), ('a', 'u'), ('a', 'ut'), ('b', 'uv'), ('gam', 'u'), ('gam', 'uv'), ('s', 'u'), ('s', 'ut')]
+thth  second derivatives: [('Om', 'tt'), ('a', 'tt'), ('b', 'vt'), ('gam', 'vt'), ('gam', 'uv'), ('s', 'tt')]
+      d_u^2 present: False
+      second-derivative coefficients holding derivatives: []
+      terms with one d_u: [('a', 'u'), ('gam', 'u'), ('gam', 'uv'), ('s', 'u')]
+E1    second derivatives: [('a', 'tt'), ('a', 'vt'), ('a', 'uv')]
+      d_u^2 present: False
+      second-derivative coefficients holding derivatives: []
+      terms with one d_u: [('a', 'u'), ('a', 'uv'), ('gam', 'u'), ('s', 'u')]
+E2    second derivatives: [('s', 'tt'), ('s', 'vt'), ('s', 'uv')]
+      d_u^2 present: False
+      second-derivative coefficients holding derivatives: []
+      terms with one d_u: [('a', 'u'), ('gam', 'u'), ('s', 'u'), ('s', 'uv')]
+uv    monomials in (eps, eta): [(0, 0), (1, 0)]
+uth   monomials in (eps, eta): [(0, 0), (1, 0)]
+thth  monomials in (eps, eta): [(0, 0), (1, 0)]
+E1    monomials in (eps, eta): [(0, 0), (1, 0)]
+E2    monomials in (eps, eta): [(0, 0), (1, 0)]
+vv    monomials in (eps, eta): [(0, 0)]
+vth   monomials in (eps, eta): [(0, 0)]
+uu    monomials in (eps, eta): [(0, 0), (0, 1), (1, 0), (2, 0)]
+uv    first jets present ['Om', 'gam', 'a', 's']; d_th of jets []; d_v^2 []; d_th^2 []
+uth   first jets present ['Om', 'gam', 'b', 'a', 's']; d_th of jets ['Om', 'a', 's']; d_v^2 []; d_th^2 []
+thth  first jets present ['gam', 'a', 's']; d_th of jets []; d_v^2 []; d_th^2 []
+E1    first jets present ['gam', 'a', 's']; d_th of jets []; d_v^2 []; d_th^2 []
+E2    first jets present ['gam', 'a', 's']; d_th of jets []; d_v^2 []; d_th^2 []
+d_v-principal matrix (rows uv, uth, thth, E1, E2; columns ['Om', 'gam', 'b', 'a', 's'] ):
+⎡   -2            -1                                               ⎤
+⎢──────────  ─────────────        0            -1           -1     ⎥
+⎢Om₀(v, th)  2⋅gam₀(v, th)                                         ⎥
+⎢                                                                  ⎥
+⎢             -b₀(v, th)    -gam₀(v, th)                           ⎥
+⎢    0       ─────────────  ─────────────       0            0     ⎥
+⎢                 2              2                                 ⎥
+⎢            2⋅Om₀ (v, th)  4⋅Om₀ (v, th)                          ⎥
+⎢                                                                  ⎥
+⎢                  1                                               ⎥
+⎢    0       ─────────────        0             0            0     ⎥
+⎢                 2                                                ⎥
+⎢            2⋅Om₀ (v, th)                                         ⎥
+⎢                                                                  ⎥
+⎢                                               1                  ⎥
+⎢    0             0              0        ───────────       0     ⎥
+⎢                                             2                    ⎥
+⎢                                          Om₀ (v, th)             ⎥
+⎢                                                                  ⎥
+⎢                                                            1     ⎥
+⎢    0             0              0             0       ───────────⎥
+⎢                                                          2       ⎥
+⎣                                                       Om₀ (v, th)⎦
+det = -gam0(v, th)/(4*Om0(v, th)**9)
+=== regular variables (a, s)
+uv    second derivatives: [('Om', 'tt'), ('Om', 'vt'), ('Om', 'uv'), ('a', 'uv'), ('b', 'vt'), ('b', 'vv'), ('gam', 'vt'), ('gam', 'uv'), ('s', 'uv')]
+      d_u^2 present: False
+      second-derivative coefficients holding derivatives: []
+      terms with one d_u: [('Om', 'u'), ('Om', 'uv'), ('a', 'u'), ('a', 'uv'), ('gam', 'u'), ('gam', 'uv'), ('s', 'u'), ('s', 'uv')]
+uth   second derivatives: [('Om', 'tt'), ('Om', 'ut'), ('a', 'ut'), ('b', 'vt'), ('b', 'uv'), ('gam', 'vt'), ('gam', 'uv'), ('s', 'ut')]
+      d_u^2 present: False
+      second-derivative coefficients holding derivatives: []
+      terms with one d_u: [('Om', 'u'), ('Om', 'ut'), ('a', 'u'), ('a', 'ut'), ('b', 'uv'), ('gam', 'u'), ('gam', 'uv'), ('s', 'u'), ('s', 'ut')]
+thth  second derivatives: [('Om', 'tt'), ('a', 'tt'), ('b', 'vt'), ('gam', 'vt'), ('gam', 'uv'), ('s', 'tt')]
+      d_u^2 present: False
+      second-derivative coefficients holding derivatives: []
+      terms with one d_u: [('a', 'u'), ('gam', 'u'), ('gam', 'uv'), ('s', 'u')]
+E1    second derivatives: [('a', 'tt'), ('a', 'vt'), ('a', 'uv')]
+      d_u^2 present: False
+      second-derivative coefficients holding derivatives: []
+      terms with one d_u: [('a', 'u'), ('a', 'uv'), ('gam', 'u'), ('s', 'u')]
+E2    second derivatives: [('s', 'tt'), ('s', 'vt'), ('s', 'uv')]
+      d_u^2 present: False
+      second-derivative coefficients holding derivatives: []
+      terms with one d_u: [('a', 'u'), ('gam', 'u'), ('s', 'u'), ('s', 'uv')]
+uv    monomials in (eps, eta): [(0, 0), (1, 0)]
+uth   monomials in (eps, eta): [(0, 0), (1, 0)]
+thth  monomials in (eps, eta): [(0, 0), (1, 0)]
+E1    monomials in (eps, eta): [(0, 0), (1, 0)]
+E2    monomials in (eps, eta): [(0, 0), (1, 0)]
+vv    monomials in (eps, eta): [(0, 0)]
+vth   monomials in (eps, eta): [(0, 0)]
+uu    monomials in (eps, eta): [(0, 0), (0, 1), (1, 0), (2, 0)]
+uv    first jets present ['Om', 'gam', 'a', 's']; d_th of jets []; d_v^2 []; d_th^2 []
+uth   first jets present ['Om', 'gam', 'b', 'a', 's']; d_th of jets ['Om', 'a', 's']; d_v^2 []; d_th^2 []
+thth  first jets present ['gam', 'a', 's']; d_th of jets []; d_v^2 []; d_th^2 []
+E1    first jets present ['gam', 'a', 's']; d_th of jets []; d_v^2 []; d_th^2 []
+E2    first jets present ['gam', 'a', 's']; d_th of jets []; d_v^2 []; d_th^2 []
+d_v-principal matrix (rows uv, uth, thth, E1, E2; columns ['Om', 'gam', 'b', 'a', 's'] ):
+⎡   -2            -1                                               ⎤
+⎢──────────  ─────────────        0            -1           -1     ⎥
+⎢Om₀(v, th)  2⋅gam₀(v, th)                                         ⎥
+⎢                                                                  ⎥
+⎢             -b₀(v, th)    -gam₀(v, th)                           ⎥
+⎢    0       ─────────────  ─────────────       0            0     ⎥
+⎢                 2              2                                 ⎥
+⎢            2⋅Om₀ (v, th)  4⋅Om₀ (v, th)                          ⎥
+⎢                                                                  ⎥
+⎢                  1                                               ⎥
+⎢    0       ─────────────        0             0            0     ⎥
+⎢                 2                                                ⎥
+⎢            2⋅Om₀ (v, th)                                         ⎥
+⎢                                                                  ⎥
+⎢                                               1                  ⎥
+⎢    0             0              0        ───────────       0     ⎥
+⎢                                             2                    ⎥
+⎢                                          Om₀ (v, th)             ⎥
+⎢                                                                  ⎥
+⎢                                                            1     ⎥
+⎢    0             0              0             0       ───────────⎥
+⎢                                                          2       ⎥
+⎣                                                       Om₀ (v, th)⎦
+det = -gam0(v, th)/(4*Om0(v, th)**9)

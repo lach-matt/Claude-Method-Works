@@ -1,0 +1,6 @@
+[s1] geometry + careful commutator data 13 s
+[s1] u* = -2.00: L0 6.72 | L3 same: old 9.29 careful 7.33 (no orbit-leaf 7.24) | L3 full best mu 0.0001: F3^2 8.08, F3^2G 17.62, M1 18.22; Mw 12.63 (mu 0.001) | floor F3^2G 10.87 Mw 6.91
+[s1] u* = -1.50: L0 8.07 | L3 same: old 11.51 careful 9.07 (no orbit-leaf 8.91) | L3 full best mu 0.0001: F3^2 10.03, F3^2G 19.60, M1 20.20; Mw 13.72 (mu 0.001) | floor F3^2G 12.64 Mw 7.62
+[s1] u* = -1.30: L0 9.42 | L3 same: old 13.85 careful 10.99 (no orbit-leaf 10.72) | L3 full best mu 0.0001: F3^2 12.19, F3^2G 21.77, M1 22.38; Mw 14.96 (mu 0.001) | floor F3^2G 14.58 Mw 8.48
+[s1] u* = -1.20: L0 10.38 | L3 same: old 15.54 careful 12.45 (no orbit-leaf 12.08) | L3 full best mu 0.0001: F3^2 13.82, F3^2G 23.42, M1 24.02; Mw 15.80 (mu 0.0001) | floor F3^2G 16.04 Mw 9.14
+[s1] u* = -1.10: L0 12.67 | L3 same: old 20.04 careful 16.50 (no orbit-leaf 15.83) | L3 full best mu 0.0001: F3^2 18.37, F3^2G 28.05, M1 28.65; Mw 17.99 (mu 0.0001) | floor F3^2G 20.17 Mw 11.09

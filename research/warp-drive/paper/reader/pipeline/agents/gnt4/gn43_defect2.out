@@ -1,0 +1,48 @@
+uv    d_u-row monomials in (J2, J3) markers: [(0, 0), (1, 0)]
+uth   d_u-row monomials in (J2, J3) markers: [(0, 0), (1, 0)]
+thth  d_u-row monomials in (J2, J3) markers: [(0, 0), (1, 0)]
+E1    d_u-row monomials in (J2, J3) markers: [(0, 0), (1, 0)]
+E2    d_u-row monomials in (J2, J3) markers: [(0, 0), (1, 0)]
+uv    J2 present ['Om', 'gam', 'a', 's']; d_th J2 []
+uth   J2 present ['Om', 'gam', 'b', 'a', 's']; d_th J2 ['Om', 'a', 's']
+thth  J2 present ['gam', 'a', 's']; d_th J2 []
+E1    J2 present ['gam', 'a', 's']; d_th J2 []
+E2    J2 present ['gam', 'a', 's']; d_th J2 []
+principal matrix for J2:
+⎡   -2            -1                                               ⎤
+⎢──────────  ─────────────        0            -1           -1     ⎥
+⎢Om₀(v, th)  2⋅gam₀(v, th)                                         ⎥
+⎢                                                                  ⎥
+⎢             -b₀(v, th)    -gam₀(v, th)                           ⎥
+⎢    0       ─────────────  ─────────────       0            0     ⎥
+⎢                 2              2                                 ⎥
+⎢            2⋅Om₀ (v, th)  4⋅Om₀ (v, th)                          ⎥
+⎢                                                                  ⎥
+⎢                  1                                               ⎥
+⎢    0       ─────────────        0             0            0     ⎥
+⎢                 2                                                ⎥
+⎢            2⋅Om₀ (v, th)                                         ⎥
+⎢                                                                  ⎥
+⎢                                               1                  ⎥
+⎢    0             0              0        ───────────       0     ⎥
+⎢                                             2                    ⎥
+⎢                                          Om₀ (v, th)             ⎥
+⎢                                                                  ⎥
+⎢                                                            1     ⎥
+⎢    0             0              0             0       ───────────⎥
+⎢                                                          2       ⎥
+⎣                                                       Om₀ (v, th)⎦
+  axis 2, conical2=True: d_v Om2: negative powers []; wrong parity []
+  axis 2, conical2=True: d_v gam2: negative powers []; wrong parity []
+  axis 2, conical2=True: d_v b2: negative powers []; wrong parity []
+  axis 2, conical2=True: d_v a2: negative powers []; wrong parity []
+  axis 2, conical2=True: d_v s2: negative powers []; wrong parity []
+  axis 2: d_v(second-order conical defect) at x=0 = 2*(4*Om0_0(v)**2*a0_2(v)*exp(2*s0_0(v)) - 2*Om0_0(v)**2*gam0_2(v) + 12*Om0_0(v)**2*s0_2(v)*exp(2*s0_0(v)) - 4*Om0_0(v)**2*exp(2*s0_0(v)) + 8*Om0_0(v)*Om0_2(v)*exp(2*s0_0(v)) - a1_0(v)*exp(4*s0_0(v))*Derivative(s0_0(v), v) - b0_1(v)*exp(4*s0_0(v))*Derivative(a0_0(v), v) - 4*b0_1(v)*exp(4*s0_0(v))*Derivative(s0_0(v), v) - s1_0(v)*exp(4*s0_0(v))*Derivative(a0_0(v), v) - 4*s1_0(v)*exp(4*s0_0(v))*Derivative(s0_0(v), v) - exp(4*s0_0(v))*Derivative(b0_1(v), v) - 2*exp(4*s0_0(v))*Derivative(s1_0(v), v))*s1_0(v)*exp(-2*s0_0(v))
+axis 2: d_v(d2) at x=0 after the first-order equation for s1 = 0
+  axis 1, conical2=True: d_v Om2: negative powers []; wrong parity []
+  axis 1, conical2=True: d_v gam2: negative powers []; wrong parity []
+  axis 1, conical2=True: d_v b2: negative powers []; wrong parity []
+  axis 1, conical2=True: d_v a2: negative powers []; wrong parity []
+  axis 1, conical2=True: d_v s2: negative powers []; wrong parity []
+  axis 1: d_v(second-order conical defect) at x=0 = 2*(12*Om0_0(v)**2*a0_2(v)*exp(2*a0_0(v)) - 2*Om0_0(v)**2*gam0_2(v) + 4*Om0_0(v)**2*s0_2(v)*exp(2*a0_0(v)) - 4*Om0_0(v)**2*exp(2*a0_0(v)) + 8*Om0_0(v)*Om0_2(v)*exp(2*a0_0(v)) - 4*a1_0(v)*exp(4*a0_0(v))*Derivative(a0_0(v), v) - a1_0(v)*exp(4*a0_0(v))*Derivative(s0_0(v), v) + 4*b0_1(v)*exp(4*a0_0(v))*Derivative(a0_0(v), v) + b0_1(v)*exp(4*a0_0(v))*Derivative(s0_0(v), v) - s1_0(v)*exp(4*a0_0(v))*Derivative(a0_0(v), v) - 2*exp(4*a0_0(v))*Derivative(a1_0(v), v) + exp(4*a0_0(v))*Derivative(b0_1(v), v))*a1_0(v)*exp(-2*a0_0(v))
+axis 1: d_v(d2) at x=0 after the first-order equation for a1 = 0

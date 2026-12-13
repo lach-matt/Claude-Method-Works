@@ -1,0 +1,9 @@
+C_out: min R_u = -0.5003, max R_u = -0.4700 (R_u<0 needed)
+C_out: min dtau/dv = 0.52244 on v in [0,8] (>0: tau|C_out is strictly increasing in v)
+C_out: dR/dvhat = f/2 check, max |R_v/vhat' - f/2| = 5.55e-17
+C_in: R reaches 0.7 at u = 9.5000; max R_u = -0.4700 (<0)
+C_in: tau = -R(u,0); R(5.7,0)=2.32100, R(7.2,0)=1.51936, R(7.5,0)=1.33697
+  tau - tau_c = 1e-01: R_out - R_in = 0.189000  (ratio 1.8900)
+  tau - tau_c = 1e-02: R_out - R_in = 0.019000  (ratio 1.9000)
+  tau - tau_c = 1e-03: R_out - R_in = 0.002000  (ratio 2.0000)
+tau on C_out at v = 4.5, 5, 6, 8: [-2.54, -2.2674, -1.7287, -0.6723]

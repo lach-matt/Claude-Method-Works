@@ -10851,3 +10851,41 @@ prov_p1A/pilot/tB2b/store/L00/c00100.cpl.npz	23590	865863c1306983094d52960209360
 prov_p1A/pilot/tB2b/store/L00/c00100.cpf3.npz	15416	e763d6c411522c284dc1bd38262b0f19	a selftest, pilot, mutation or check fixture	unknown	yes: the selftest, pilot or check beside it rebuilds it	REGENERABLE
 comb27/encl_s1.npz	7147150	8d96b8127fa10f9b1dc7d4e8c6e84216	output or store of COMB27 (comb27)	no: left out of scratch/pause-1206/ as regenerable (pause_skipped.txt)	yes: rerun the code preserved beside it (cost in its report)	REGENERABLE
 comb27/encl_s2.npz	7147150	597f3ac61ae5e464e21595810d6e1bbd	output or store of COMB27 (comb27)	no: left out of scratch/pause-1206/ as regenerable (pause_skipped.txt)	yes: rerun the code preserved beside it (cost in its report)	REGENERABLE
+wpe2/code/bg/case_cache_p1A.npz	9292	c8bfca4ee61208ab47b535190f21dab7	output or store of WP-E2 (stopped at 08 (wpe2)	unknown	yes: rerun the code preserved beside it (cost in its report)	REGENERABLE
+wpe2/code/cpf0/g0/appC2_R528_264_40_48.npz	1286952	793bdecf317ae033a859a00e69dad856	output or store of WP-E2 (stopped at 08 (wpe2)	n/a: in this branch	in the repository: P/notes/parked/dn/appC2_R528_264_40_48.npz	REGENERABLE
+wpe2/code/cpf0/g0/appC_R528_264_40_48.npz	1286952	078cdcaba5de7993406768c5b6d74859	output or store of WP-E2 (stopped at 08 (wpe2)	n/a: in this branch	in the repository: P/notes/parked/dn/appC_R528_264_40_48.npz	REGENERABLE
+wpe2/code/cpl0/g0/appC2_R528_264_40_48.npz	1286952	793bdecf317ae033a859a00e69dad856	output or store of WP-E2 (stopped at 08 (wpe2)	n/a: in this branch	in the repository: P/notes/parked/dn/appC2_R528_264_40_48.npz	REGENERABLE
+wpe2/code/cpl0/g0/appC_R528_264_40_48.npz	1286952	078cdcaba5de7993406768c5b6d74859	output or store of WP-E2 (stopped at 08 (wpe2)	n/a: in this branch	in the repository: P/notes/parked/dn/appC_R528_264_40_48.npz	REGENERABLE
+wpe2/test/T1/L00/coarse_c6.npz	3042	72296e02324f83b0a554f0f1bdd6fd7c	a selftest, pilot, mutation or check fixture	unknown	yes: the selftest, pilot or check beside it rebuilds it	REGENERABLE
+wpe2/test/T1/L00/plan.npz	5208	57255386972f991762c0d9155a6901ff	a selftest, pilot, mutation or check fixture	unknown	yes: the selftest, pilot or check beside it rebuilds it	REGENERABLE
+wpe2/test/T1/L00/out/cM_c6/c00000.npz	10266	7168bc510d68d0bc0ba60256df04d011	a selftest, pilot, mutation or check fixture	unknown	yes: the selftest, pilot or check beside it rebuilds it	REGENERABLE
+wpe2/test/T1/L00/out/fine/c00000.npz	10494	bd436037be43575b7bbd26784b49dc2d	a selftest, pilot, mutation or check fixture	unknown	yes: the selftest, pilot or check beside it rebuilds it	REGENERABLE
+wpe2/test/T1b/L00/assembled.npz	25714	318ccd2b2d7916cce3cc93e8f19664e7	a selftest, pilot, mutation or check fixture	unknown	yes: the selftest, pilot or check beside it rebuilds it	REGENERABLE
+wpe2/test/T1b/L00/coarse_c6.npz	3042	02744d457dda7cdc753ebde97dc9a1ab	a selftest, pilot, mutation or check fixture	unknown	yes: the selftest, pilot or check beside it rebuilds it	REGENERABLE
+wpe2/test/T1b/L00/plan.npz	5208	82570d967a30cd2ad7791c67bdb6f6a5	a selftest, pilot, mutation or check fixture	unknown	yes: the selftest, pilot or check beside it rebuilds it	REGENERABLE
+wpe2/test/T1b/L00/r2_s0.88.npz	4150	4808acaed3a38ee19f8d21e904507c49	a selftest, pilot, mutation or check fixture	unknown	yes: the selftest, pilot or check beside it rebuilds it	REGENERABLE
+wpe2/test/T1b/L00/r2_s1.05.npz	4150	063a21c14859e8c77c23b3eb1b6b024f	a selftest, pilot, mutation or check fixture	unknown	yes: the selftest, pilot or check beside it rebuilds it	REGENERABLE
+wpe2/test/T1b/L00/r2_s1.1.npz	4158	e840139c8f154f41eddbfeee69372a94	a selftest, pilot, mutation or check fixture	unknown	yes: the selftest, pilot or check beside it rebuilds it	REGENERABLE
+wpe2/test/T1b/L00/r2_s1.npz	4138	f9edf4f6adacfef899325f87ce63302d	a selftest, pilot, mutation or check fixture	unknown	yes: the selftest, pilot or check beside it rebuilds it	REGENERABLE
+wpe2/test/T1b/L00/out/cF_c6/c00000.npz	8888	6cf140737303d4628ab93b850ebb4100	a selftest, pilot, mutation or check fixture	unknown	yes: the selftest, pilot or check beside it rebuilds it	REGENERABLE
+wpe2/test/T1b/L00/out/cF_c6/c00001.npz	8888	217da76cb904dd9bc938f9be361fc9db	a selftest, pilot, mutation or check fixture	unknown	yes: the selftest, pilot or check beside it rebuilds it	REGENERABLE
+wpe2/test/T1b/L00/out/cF_c6/c00002.npz	8908	807be740dc70c3584e436174e297386e	a selftest, pilot, mutation or check fixture	unknown	yes: the selftest, pilot or check beside it rebuilds it	REGENERABLE
+wpe2/test/T1b/L00/out/cF_c6/c00003.npz	8888	ba6f488aeac3eff9a69bc82bef14abe7	a selftest, pilot, mutation or check fixture	unknown	yes: the selftest, pilot or check beside it rebuilds it	REGENERABLE
+wpe2/test/T1b/L00/out/cF_c6/c00004.npz	8908	fa07b2d7a9ec570e62149585f3e5029e	a selftest, pilot, mutation or check fixture	unknown	yes: the selftest, pilot or check beside it rebuilds it	REGENERABLE
+wpe2/test/T1b/L00/out/cF_c6/c00005.npz	8888	232cf9c23de1c9f4628ddc19b2defce9	a selftest, pilot, mutation or check fixture	unknown	yes: the selftest, pilot or check beside it rebuilds it	REGENERABLE
+wpe2/test/T1b/L00/out/cF_c6/c00006.npz	8908	8fa12c354ecc0b90b3f6d6ae5ffa4ad0	a selftest, pilot, mutation or check fixture	unknown	yes: the selftest, pilot or check beside it rebuilds it	REGENERABLE
+wpe2/test/T1b/L00/out/cF_c6/c00007.npz	8908	22e60e4a12047168868e3ac87af70b8d	a selftest, pilot, mutation or check fixture	unknown	yes: the selftest, pilot or check beside it rebuilds it	REGENERABLE
+wpe2/test/T1b/L00/out/cM_c6/c00000.npz	8898	2d73cfc776c8fc67ccdbcf64dc983acc	a selftest, pilot, mutation or check fixture	unknown	yes: the selftest, pilot or check beside it rebuilds it	REGENERABLE
+wpe2/test/T1b/L00/out/cM_c6/c00001.npz	8898	23b2b6e97d5246ce48fc40c0e6971158	a selftest, pilot, mutation or check fixture	unknown	yes: the selftest, pilot or check beside it rebuilds it	REGENERABLE
+wpe2/test/T1b/L00/out/cM_c6/c00002.npz	8878	b216125758b0d47b13f4aed43d64f454	a selftest, pilot, mutation or check fixture	unknown	yes: the selftest, pilot or check beside it rebuilds it	REGENERABLE
+wpe2/test/T1b/L00/out/cM_c6/c00003.npz	8898	4162fe3faacecebc26256639ec815d18	a selftest, pilot, mutation or check fixture	unknown	yes: the selftest, pilot or check beside it rebuilds it	REGENERABLE
+wpe2/test/T1b/L00/out/cM_c6/c00004.npz	8878	84bf019c6ac456d07deda72477edab31	a selftest, pilot, mutation or check fixture	unknown	yes: the selftest, pilot or check beside it rebuilds it	REGENERABLE
+wpe2/test/T1b/L00/out/cM_c6/c00005.npz	8894	f426fa11f682544d294480bc466f61b6	a selftest, pilot, mutation or check fixture	unknown	yes: the selftest, pilot or check beside it rebuilds it	REGENERABLE
+wpe2/test/T1b/L00/out/cM_c6/c00006.npz	8894	c485dc214f29ebf7b93752d51847a4d8	a selftest, pilot, mutation or check fixture	unknown	yes: the selftest, pilot or check beside it rebuilds it	REGENERABLE
+wpe2/test/T1b/L00/out/cM_c6/c00007.npz	8874	21b9967d2215b4fa238c234533fd5665	a selftest, pilot, mutation or check fixture	unknown	yes: the selftest, pilot or check beside it rebuilds it	REGENERABLE
+wpe2/test/T1b/L00/out/fine/c00000.npz	10494	ba5d3bfd9556806e3eb18c72e103335a	a selftest, pilot, mutation or check fixture	unknown	yes: the selftest, pilot or check beside it rebuilds it	REGENERABLE
+wpe2/test/T1b/L01/plan.npz	9720	0717db342c3dba2ac64cf8fe479822ea	a selftest, pilot, mutation or check fixture	unknown	yes: the selftest, pilot or check beside it rebuilds it	REGENERABLE
+wpe2/test/T1b/L01/out/fine/c00000.npz	10498	32af012e8462f4e0f9b946fc47b99785	a selftest, pilot, mutation or check fixture	unknown	yes: the selftest, pilot or check beside it rebuilds it	REGENERABLE
+wpe2/test/T1b/L01/out/fine/c00001.npz	10522	d79a2ad2d1561ffdc9839ecc0f80d7c6	a selftest, pilot, mutation or check fixture	unknown	yes: the selftest, pilot or check beside it rebuilds it	REGENERABLE
+wpe2/test/T8/L00/coarse_c6.npz	14670	eb488db9839d1caa5bf7b01a0363039b	a selftest, pilot, mutation or check fixture	unknown	yes: the selftest, pilot or check beside it rebuilds it	REGENERABLE
+wpe2/test/T8/L00/plan.npz	17148	ca849da532c353f6a2e4719f70220135	a selftest, pilot, mutation or check fixture	unknown	yes: the selftest, pilot or check beside it rebuilds it	REGENERABLE

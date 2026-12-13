@@ -1,0 +1,9 @@
+# intrinsic Sobolev and closing-only f (both levers)
+s1A 2_2 N=4 mu=3e-05 f=1e-29.1 Lphi=11.1: entries 1.21e+06 digits 1.25e+07 (10.3/entry) maxdeg [59, 81, 111] pages 1740
+s2A 2_2 N=4 mu=0.0001 f=1e-27.3 Lphi=8.8: entries 1.16e+06 digits 1.16e+07 (10.0/entry) maxdeg [59, 95, 104] pages 1624
+s1D 3_2 N=4 mu=3e-06 f=1e-36.0 Lphi=19.1: entries 4.35e+06 digits 5.13e+07 (11.8/entry) maxdeg [86, 131, 192] pages 7033
+s2D 2_2 N=4 mu=3e-05 f=1e-33.1 Lphi=15.8: entries 2.76e+06 digits 3.18e+07 (11.5/entry) maxdeg [111, 111, 124] pages 4367
+s1A 2_2 N=6 mu=1e-05 f=1e-32.0 Lphi=11.0: entries 1.51e+06 digits 1.67e+07 (11.0/entry) maxdeg [63, 87, 120] pages 2308
+s2A 2_2 N=6 mu=0.0001 f=1e-30.7 Lphi=10.9: entries 1.56e+06 digits 1.72e+07 (11.0/entry) maxdeg [64, 107, 115] pages 2377
+s1D 3_2 N=6 mu=3e-06 f=1e-40.0 Lphi=23.5: entries 5.46e+06 digits 6.92e+07 (12.7/entry) maxdeg [92, 140, 207] pages 9418
+s2D 2_2 N=6 mu=1e-05 f=1e-35.5 Lphi=15.8: entries 3.19e+06 digits 3.84e+07 (12.0/entry) maxdeg [118, 116, 131] pages 5254

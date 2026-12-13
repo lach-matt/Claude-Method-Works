@@ -1,0 +1,21 @@
+trial 0
+  [formal]  H_geom - H_L[out] = 0,  H_geom + H_L[in] = 0
+  [g + u^2 G, Theta formal  (expect 0)]  H_geom - H_L[out] = 0,  H_geom + H_L[in] = 0
+  [g + u G, Theta formal  (expect nonzero)]  H_geom - H_L[out] = 0,  H_geom + H_L[in] = 0.04842
+  [g + u G, Theta := theta_S[p; g+uG]  (iff criterion: expect 0)]  H_geom - H_L[out] = 0,  H_geom + H_L[in] = 0
+  [Theta + 0.01  (expect nonzero)]  H_geom - H_L[out] = -0.01069,  H_geom + H_L[in] = 0.02138
+trial 1
+  [formal]  H_geom - H_L[out] = 0,  H_geom + H_L[in] = 0
+  [g + u^2 G, Theta formal  (expect 0)]  H_geom - H_L[out] = 0,  H_geom + H_L[in] = 0
+  [g + u G, Theta formal  (expect nonzero)]  H_geom - H_L[out] = 0,  H_geom + H_L[in] = -0.03542
+  [g + u G, Theta := theta_S[p; g+uG]  (iff criterion: expect 0)]  H_geom - H_L[out] = 0,  H_geom + H_L[in] = 0
+  [Theta + 0.01  (expect nonzero)]  H_geom - H_L[out] = -0.01225,  H_geom + H_L[in] = 0.02041
+trial 2
+  [formal]  H_geom - H_L[out] = 0,  H_geom + H_L[in] = 0
+  [g + u^2 G, Theta formal  (expect 0)]  H_geom - H_L[out] = 0,  H_geom + H_L[in] = 0
+  [g + u G, Theta formal  (expect nonzero)]  H_geom - H_L[out] = 0,  H_geom + H_L[in] = -0.09035
+  [g + u G, Theta := theta_S[p; g+uG]  (iff criterion: expect 0)]  H_geom - H_L[out] = 0,  H_geom + H_L[in] = 0
+  [Theta + 0.01  (expect nonzero)]  H_geom - H_L[out] = -0.01575,  H_geom + H_L[in] = 0.01575
+non-adapted slicing: dv restricted to T(Sigma cap C_out) = d(eps th^2) = 2 eps th dth != 0 off the axis,
+  so dv^Sigma is not conormal to the face section and the in-family leaf through its axis point is a
+  different surface (it is {v = const} cap Sigma, which crosses {u = 0} cap Sigma).

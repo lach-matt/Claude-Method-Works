@@ -1,0 +1,12 @@
+== 2026-12-13T06:32:43Z L00 cM part 0/1
+06:38:26 cM:c6 L00 chunk 0: 1 boxes, 51.6 CPU-s (51.58 per box), 0 failed, VmHWM 393 MB
+06:43:27 cM:c6 L00 chunk 1: 1 boxes, 51.0 CPU-s (50.98 per box), 0 failed, VmHWM 420 MB
+06:48:14 cM:c6 L00 chunk 2: 1 boxes, 50.4 CPU-s (50.41 per box), 0 failed, VmHWM 428 MB
+06:52:16 cM:c6 L00 chunk 3: 1 boxes, 50.4 CPU-s (50.42 per box), 0 failed, VmHWM 428 MB
+06:57:04 cM:c6 L00 chunk 4: 1 boxes, 49.1 CPU-s (49.06 per box), 0 failed, VmHWM 428 MB
+07:02:06 cM:c6 L00 chunk 5: 1 boxes, 50.6 CPU-s (50.58 per box), 0 failed, VmHWM 428 MB
+07:07:13 cM:c6 L00 chunk 6: 1 boxes, 50.0 CPU-s (50.05 per box), 0 failed, VmHWM 429 MB
+07:12:14 cM:c6 L00 chunk 7: 1 boxes, 51.1 CPU-s (51.06 per box), 0 failed, VmHWM 429 MB
+work cM:c6: 8 chunks written, 404.1 CPU-s
+== 2026-12-13T07:12:14Z L00 cM part 0/1
+work cM:c6: 0 chunks written, 0.0 CPU-s

@@ -1,0 +1,25 @@
+{
+ "level": 0,
+ "s": 1.0,
+ "scale": 1.01,
+ "cells": 1,
+ "fail": 0,
+ "nonfinite_inputs": 0,
+ "max": 0.8844551486492231,
+ "q": [
+  0.8844551486492231,
+  0.8844551486492231,
+  0.8844551486492231
+ ],
+ "cpu": 0.010270000000000001,
+ "cover_md5": "a98a02cdd7a24099671cb8d48ab4242e",
+ "engine_digest": "8b72f96fcf7a83dc65d450ad52f662cc7e59d824a4cd3707a8830a55f8db976e",
+ "provider_md5": "7fdfb503c2d6e31c7e41719bdff3e279",
+ "assembled_sha256": "a270c0182a3b90ef013f0aba2de3295e1bdcf71292aa997a5de3a39e4b7d33fe",
+ "ratetest_md5": "82f7b04faaeb83ae38f77343febe6dd3",
+ "background": "prod:51bac7e8da23544268f2415448d5a0ff34828dcd1bb3bb6f467b96a3b2d235d3",
+ "time": "2026-12-13T07:12:51Z",
+ "lam_by_cell": {
+  "14049": 0.8844551486492231
+ }
+}
