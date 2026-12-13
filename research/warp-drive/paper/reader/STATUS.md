@@ -545,7 +545,7 @@ stored upper ends contract per level, child against parent and against the point
 own K₃ pass writes level 1 under its roughly 330 hot leaves, and one planner level on about 20 named leaves under the
 cells that decide E, F and G (about 3.5 CPU-h) closes the rest.
 
-**Running (2026-12-13, 02:09 UTC).** SCOPE-P, a scoping analyst started at 22:45 UTC, handed back at 00:54 UTC
+**Running (2026-12-13, 02:11 UTC).** SCOPE-P, a scoping analyst started at 22:45 UTC, handed back at 00:54 UTC
 (notes/reports/SCOPE-P.md, the reader's fixed copy; notes/reviews/R-SCOPE-P.md: CONFIRMED WITH THE FIXED COPY, 3 M, 6 m,
 7 n, at 01:46 UTC). Its main finding: at level 0 the leaves on either side of the seam between elements (1, 1) and (1,
 2), hot under K₃, set 𝔰₁, carry all of G's rise and, through the one global scale of 𝔲₁ that WPF chooses, all of F's; if
@@ -624,7 +624,11 @@ and s_η0 (WP-F). Appendix C's lem:appc-closing has no producer or marker for η
 lem:appc-data and its markers repair that at merge. Two builders started at 02:09 UTC on the reader's order: WP-DN0 on
 N₀ (the seed coefficients in interval arithmetic, the sources by D3″, the corner, η₀ and δ_w's part there, and the pilot
 cross-check) and WP-DN1 on N₁ (the development side, ε₀, ε₁, K̄₁ and (X), (T), and the transverse hierarchy by the
-defect method), each on (1, D_A) and the pilot, the D* cases prepared. The jets pass's long run on the assembled case of
+defect method), each on (1, D_A) and the pilot, the D* cases prepared. Two more started at 02:11 UTC for the row
+constants nobody yet produces: WP-G1 builds G's per-cell adapter and the 𝔣 port with Ω̂ (the reader's task 5) and the
+upper ends r_Mρ, r_M0, C_ρε, c_εM, R_ρ and R₀ from the store; WP-F1 chooses F's scale s_u by scanning W (task 6) and
+builds s_ρ, s_η0 and F's C_∞ family; R₀, r_M0 and s_η0 fix η₀^♯, which the data checks compare against. Both write
+modules that plug into WP-PROV2's patched provider at named points. The jets pass's long run on the assembled case of
 (1, D_A) started at 04:41 UTC with R-WP-D's fixed code and two workers at the share production had (the author's
 decision of 2026-12-05): 2,880 level-0 cells in 96 chunks, the case bound to the configuration by its parameter digest
 e725aa99…, and the hand-over script returned the reference to two threads from column 19's checkpoint first. By 14:05
