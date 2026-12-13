@@ -545,7 +545,7 @@ stored upper ends contract per level, child against parent and against the point
 own K₃ pass writes level 1 under its roughly 330 hot leaves, and one planner level on about 20 named leaves under the
 cells that decide E, F and G (about 3.5 CPU-h) closes the rest.
 
-**Running (2026-12-13, 00:56 UTC).** SCOPE-P, a scoping analyst started at 22:45 UTC, handed back at 00:54 UTC
+**Running (2026-12-13, 01:18 UTC).** SCOPE-P, a scoping analyst started at 22:45 UTC, handed back at 00:54 UTC
 (notes/reports/SCOPE-P.md; its reader R-SCOPE-P started at 00:56 UTC). Its main finding: at level 0 the leaves on either
 side of the seam between elements (1, 1) and (1, 2), hot under K₃, set 𝔰₁, carry all of G's rise and, through the one
 global scale of 𝔲₁ that WPF chooses, all of F's; if p1A's refinement does not clear them by level 5, no route certifies,
@@ -587,26 +587,33 @@ its post-processing and the v-strip check against ϱ_t are dropped (C6); P-GRD21
 is merged before its numbers once it carries markers for the data checks and for (X) and (T) (C5); the post-passes stay
 one at a time (C12 not proved). Whether to skip the D* references and pilots (C7) and the form of the continuation
 statement (C10 (b), (c)) are put to the author. WP-I, a builder started at 00:38 UTC, builds and tests S5 on the
-production's case so that it can start the moment cores free; S-DATA, started at 00:38 UTC, specifies, proves and costs
-the data checks on N₀ and N₁ and (X) and (T) for each ĝ. The jets pass's long run on the assembled case of (1, D_A)
-started at 04:41 UTC with R-WP-D's fixed code and two workers at the share production had (the author's decision of
-2026-12-05): 2,880 level-0 cells in 96 chunks, the case bound to the configuration by its parameter digest e725aa99…,
-and the hand-over script returned the reference to two threads from column 19's checkpoint first. By 14:05 UTC 42 of the
-96 chunks were written (1,272 cells at 31.0 CPU-s each; about 13.8 core-hours still owed at level 0), and 288 of the
-1,272 (22.6 %) are hot under the run's threshold rule; at least one cell's level-0 upper end of k₃ is not finite, which
-the run records as +inf and refines like any hot cell. Eight chunks have failed cells, 88 in all, from 09:40 UTC on: 26,
-28, 30, 32, 38 and 40 each lost 8 of 32, chunk 35 all 8 of its 8, and chunk 34 all 32 of 32 at 178 CPU-s per cell; apart
-from 35 each is even-numbered. The code gives a failing single cell +inf, so it is hot and its children are computed;
-WP-GF has all eight. The four 𝒢^Φ elements at μ = 1 (about 4.2 CPU-h each) share the workers: (1, 1) finished at 08:54
-UTC with G^ρ ≤ 10.5557 over its 1,296 cells, but (1, 2), (2, 1) and (2, 2) failed on their 9th, 63rd and 5th batch of
-162 (at 09:11, 11:34 and 12:03 UTC), each five times from its checkpoint with the same error, a Taylor-model reciprocal
-of the chart's R² whose range contains 0 after an overflow in exp, and were given up with their claims kept. The
-coordinator read only the status line's tail and missed the first of these until 12:19. Since a worker exits only when
-the letters are done and every 𝒢^Φ element is complete, the run cannot finish, and the post-passes cannot start, until
-the three are completed with fixed code. WP-GF's interim note (14:15 UTC) traces all 88 failed cells and the three
-refusals to one cause, an overestimate and not a true zero of R²: a blend weight exactly 0 on the cell keeps a
-Taylor-model residue of 2.2 × 10⁻¹⁶, which multiplies a neighbouring element's Chebyshev polynomial evaluated far
-outside its own box, where it reaches 10¹⁴ to 10²²; the stored values stay sound but loose. From the residue map it
+production's case so that it can start the moment cores free; S-DATA, started at 00:38 UTC, specified, proved in draft
+and costed the data checks on N₀ and N₁ and (X) and (T) for each ĝ, and handed back at 01:16 UTC
+(notes/reports/S-DATA.md, with draft lemmas D1 to D9 in notes/reports/S-DATA-LEMMAS.md; its reader R-S-DATA started at
+01:18 UTC). It finds that G^♯ − ĝ meets ĝ on N₀⁺ only to order 2, not 3 (lem:tl5-xt-order (c)), so η₀ at level four is
+built from orders 3 and 4 there; that η₀ carries no weight in μ; that on N₀ the bound needs only quadrature of a
+diagonal linear transport with a closed-form factor, since G^♯ solves the reduced equation to all orders on N, and on N₁
+a triangular transport bounded by a defect Gronwall; that (X) and (T) reduce on N₁ to 2ε₀ + 20.9 ε₁ < 1/100 with a large
+margin; about 6 to 30 CPU-h a case (estimated); and nine further obligations, the likeliest to bind being δ_w's part on
+N₁, which needs the development's first transverse derivatives near 10⁻²¹. The jets pass's long run on the assembled
+case of (1, D_A) started at 04:41 UTC with R-WP-D's fixed code and two workers at the share production had (the author's
+decision of 2026-12-05): 2,880 level-0 cells in 96 chunks, the case bound to the configuration by its parameter digest
+e725aa99…, and the hand-over script returned the reference to two threads from column 19's checkpoint first. By 14:05
+UTC 42 of the 96 chunks were written (1,272 cells at 31.0 CPU-s each; about 13.8 core-hours still owed at level 0), and
+288 of the 1,272 (22.6 %) are hot under the run's threshold rule; at least one cell's level-0 upper end of k₃ is not
+finite, which the run records as +inf and refines like any hot cell. Eight chunks have failed cells, 88 in all, from
+09:40 UTC on: 26, 28, 30, 32, 38 and 40 each lost 8 of 32, chunk 35 all 8 of its 8, and chunk 34 all 32 of 32 at 178
+CPU-s per cell; apart from 35 each is even-numbered. The code gives a failing single cell +inf, so it is hot and its
+children are computed; WP-GF has all eight. The four 𝒢^Φ elements at μ = 1 (about 4.2 CPU-h each) share the workers: (1,
+1) finished at 08:54 UTC with G^ρ ≤ 10.5557 over its 1,296 cells, but (1, 2), (2, 1) and (2, 2) failed on their 9th,
+63rd and 5th batch of 162 (at 09:11, 11:34 and 12:03 UTC), each five times from its checkpoint with the same error, a
+Taylor-model reciprocal of the chart's R² whose range contains 0 after an overflow in exp, and were given up with their
+claims kept. The coordinator read only the status line's tail and missed the first of these until 12:19. Since a worker
+exits only when the letters are done and every 𝒢^Φ element is complete, the run cannot finish, and the post-passes
+cannot start, until the three are completed with fixed code. WP-GF's interim note (14:15 UTC) traces all 88 failed cells
+and the three refusals to one cause, an overestimate and not a true zero of R²: a blend weight exactly 0 on the cell
+keeps a Taylor-model residue of 2.2 × 10⁻¹⁶, which multiplies a neighbouring element's Chebyshev polynomial evaluated
+far outside its own box, where it reaches 10¹⁴ to 10²²; the stored values stay sound but loose. From the residue map it
 predicts that most chunks still to come fail in part (44, 46 and 47 next, and most of 50 to 95), each failing cell
 costing 55 to 178 CPU-s and then refined as hot. So, decided by the coordinator (the author may overrule it), the run's
 stop file was set at 14:17 UTC: the two chunks in flight finished, 43 with no failed cell and 42 with 8, at positions 16
