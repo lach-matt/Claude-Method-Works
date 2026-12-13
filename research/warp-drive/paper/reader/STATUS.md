@@ -737,7 +737,15 @@ level-0 store about 600 times the stub, all of it from the level-0 letter enclos
 [2.13, 2.26]), so whether refinement brings them down decides η₀^♯'s middle term. r_M0 is below 10⁻⁶ of R₀, so its label
 does not matter; r_Mρ, r_M0, C_ρε and c_εM are not built (no producers of their point functions). The factored R₀ rests
 on a condition measured but not proved. Its reader R-WP-G1 started at 05:20 UTC, and R-K3-DEC was asked whether the two
-bands are the blend-strip cells 'thr' refines.
+bands are the blend-strip cells 'thr' refines. WP-I handed back by 05:40 UTC (notes/reports/WP-I.md, md5 53053b79; code
+S/wpi/code, code.md5 b5ed7893): S5, the certificates of Appendix C for (1, D_A), is built from B-SOLV's confirmed code
+and tested, with every output bound to the case's digest and the run's row and p; the selftest passes 34 of 34 with its
+negative controls refused. Measured on the production: about 7,700 CPU-s and 770 MB of disk per element's own part and
+at most about 1 GB per job (B-SOLV's 11.6 GB came from holding every chunk in memory; S5 streams them); the full run
+about 34,700 CPU-s, about 5 hours on two cores, prepared in S/wpi/run and not started. Per candidate p on a D*
+production it costs 83,000–95,000 CPU-s for (2, D*) and 190,000–270,000 for (1, D*), the latter needing about 3 GB and a
+change not built. It reports that p1A's records put 2𝒢^ρ for (1,1) and (1,2) below P-RES2's float factor, not above it
+as the coordinator's message said; the reader is to settle which is right. Its reader R-WP-I started at 05:43 UTC.
 
 The runs:
 - The reference rerun s1C_r (layout B, M = 184): 20 of 30 columns done (the twentieth at 10:18 UTC on 2026-12-12, with
