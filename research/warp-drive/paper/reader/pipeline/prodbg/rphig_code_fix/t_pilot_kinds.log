@@ -1,0 +1,5 @@
+element (1,1): 1296 cells, 108 batches; all {'corner': 16, 'xi': 128, 'v': 128, 'interior': 1024}; pilot batch 0 {'corner': 0, 'xi': 0, 'v': 0, 'interior': 12}, batch 1 {'corner': 0, 'xi': 0, 'v': 0, 'interior': 12}; batches meeting the corner [53, 107]
+element (1,2): 1296 cells, 108 batches; all {'corner': 16, 'xi': 128, 'v': 128, 'interior': 1024}; pilot batch 0 {'corner': 0, 'xi': 0, 'v': 8, 'interior': 4}, batch 1 {'corner': 0, 'xi': 0, 'v': 0, 'interior': 12}; batches meeting the corner [48, 102]
+element (2,1): 1296 cells, 108 batches; all {'corner': 16, 'xi': 128, 'v': 128, 'interior': 1024}; pilot batch 0 {'corner': 0, 'xi': 12, 'v': 0, 'interior': 0}, batch 1 {'corner': 0, 'xi': 12, 'v': 0, 'interior': 0}; batches meeting the corner [5, 59]
+element (2,2): 1296 cells, 108 batches; all {'corner': 16, 'xi': 128, 'v': 128, 'interior': 1024}; pilot batch 0 {'corner': 8, 'xi': 4, 'v': 0, 'interior': 0}, batch 1 {'corner': 0, 'xi': 12, 'v': 0, 'interior': 0}; batches meeting the corner [0, 54]
+exit 0

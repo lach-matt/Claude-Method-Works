@@ -1,0 +1,8 @@
+2026-12-04T08:50:34Z the reference run s1C_r holds the cores; not started (FORCE=1 runs beside it at autogroup nice 10, the policy for jobs beside the reference)
+2026-12-04T15:17:29Z segment 0 started (PID 375, nice 5, autogroup nice 10, threads 2, batch 2); log /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/prodprep/run_s1A/seg_00.log
+2026-12-06T03:17:04Z segment 1 started (PID 1265, nice 5, autogroup nice 10, threads 2, batch 2); log /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/prodprep/run_s1A/seg_01.log
+2026-12-11T05:39:38Z segment 1 started (PID 673, nice 5, autogroup nice 0, threads 2, batch 2); log /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/prodprep/run_s1A/seg_01.log
+2026-12-11T11:09:08Z segment 2 started (PID 14749, nice 5, autogroup nice 0, threads 2, batch 2); log /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/prodprep/run_s1A/seg_02.log
+2026-12-11T18:04:14Z segment 3 started (PID 28560, nice 5, autogroup nice 0, threads 2, batch 2); log /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/prodprep/run_s1A/seg_03.log
+2026-12-11T21:21:08Z segment 4 started (PID 12601, nice 5, autogroup nice 0, threads 2, batch 2); log /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/prodprep/run_s1A/seg_04.log
+2026-12-11T22:53:59Z segment 5 started (PID 20170, nice 5, autogroup nice 0, threads 2, batch 2); log /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/prodprep/run_s1A/seg_05.log

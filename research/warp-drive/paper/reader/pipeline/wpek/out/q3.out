@@ -1,0 +1,5 @@
+12-11 14:30:04 r2_1A_B0 rc 0 cpu_s 184.5 wall 613 VmHWM_MB 209 maxrss_children_MB 208
+12-11 14:32:29 r2_1A_B0x rc 0 cpu_s 43.1 wall 145 VmHWM_MB 130 maxrss_children_MB 129
+12-11 14:34:32 r2_1A_R1pt rc 0 cpu_s 37.5 wall 122 VmHWM_MB 181 maxrss_children_MB 180
+12-11 14:34:33 mkphi_1A rc 0 cpu_s 0.3 wall 1 VmHWM_MB 7 maxrss_children_MB 48
+12-11 14:34:36 mkphix_1A rc 0 cpu_s 0.3 wall 2 VmHWM_MB 48 maxrss_children_MB 48

@@ -1,0 +1,12 @@
+14:36:49 started 1 4 -2.0 q_dDK 1e-05 _R1c2p [TH=0.6875 TH2=0.03 SB=3e-4 SPL=0.99 EXTRA=WPE_PHI=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpe/r1/phi_1A_c2p.npz WPE_PHIMODE=tau] avail 11074 MB
+14:36:49 pid 6734 1 4 -2.0 q_dDK_R1c2p
+14:38:30 end 1 4 -2.0 q_dDK_R1c2p rc 1 peakRSS_MB 1056
+14:38:30 chain done R1c2p
+14:38:30 started 1 4 -2.0 q_dDK 1e-05 _B0 [TH=0.6875 TH2=0.03 SB=3e-4 SPL=0.99 EXTRA=WPE_PHI=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpek/r/phi_1A_B0.npz WPE_PHIMODE=tau] avail 11062 MB
+14:38:30 pid 6971 1 4 -2.0 q_dDK_B0
+14:39:41 end 1 4 -2.0 q_dDK_B0 rc 1 peakRSS_MB 1056
+14:39:41 chain done B0
+14:39:41 started 1 4 -2.0 q_dDK 1e-05 _B0x [TH=0.6875 TH2=0.03 SB=3e-4 SPL=0.99 EXTRA=WPE_PHI=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpek/r/phi_1A_B0x.npz WPE_PHIMODE=tau] avail 11755 MB
+14:39:41 pid 7181 1 4 -2.0 q_dDK_B0x
+14:40:32 end 1 4 -2.0 q_dDK_B0x rc 1 peakRSS_MB 1056
+14:40:32 chain done B0x

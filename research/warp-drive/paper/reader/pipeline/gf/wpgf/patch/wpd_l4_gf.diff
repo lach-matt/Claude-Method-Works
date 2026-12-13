@@ -1,0 +1,115 @@
+--- /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpl4/code_fix/wpdp/wpd.py	2026-12-12 07:30:03.391569770 +0000
++++ patch/wpd_l4_gf.py	2026-12-12 14:55:33.423365806 +0000
+@@ -59,6 +59,33 @@
+ MEMLIM = float(os.environ.get('WPD_MEMLIM_MB', '2400'))
+ TIMING = []          # per letters call: cells, CPU-s, wall-s of the jets and of the whole call
+ 
++# WP-GF: production's g-hat with the partition-of-unity weights taken exactly zero where they are identically zero on a
++# cell (gf/gffix.py), and G^Phi elements completed by gf/gphi_gf.py.  Both pinned here by md5, so this file's md5 (each
++# chunk's wpd_md5) names them; each record carries gf_md5.  Report: reader/reports/WP-GF.md.
++GF_DIR = os.path.join(HERE, 'gf')
++GF_MD5 = {'gffix.py': '1e5294a6cd539fb42718318bf71e1f88', 'gphi_gf.py': 'f8d9d1b1f73b39639048a750c8b3df4a'}
++GF_STATE = {}
++
++
++def gf_load(name):
++    fn = os.path.join(GF_DIR, name)
++    got = md5f(fn)                   # a production job never runs without the fix: a missing file is an error
++    if got != GF_MD5[name]:
++        raise SystemExit('gf/%s has md5 %s; wpd.py pins %s' % (name, got, GF_MD5[name]))
++    if GF_DIR not in sys.path:
++        sys.path.insert(0, GF_DIR)
++    return __import__(name[:-3])
++
++
++def gf_install(cfg):
++    """the fixed cell_jets in this process (production runs; not mock); returns gffix's md5 for the record"""
++    if cfg.get('mock') or cfg.get('mode') != 'prod':
++        return None
++    GF = gf_load('gffix.py')
++    GF.install('all')
++    GF_STATE['md5'] = GF_MD5['gffix.py']
++    return GF_STATE['md5']
++
+ 
+ # ----------------------------------------------------------------------------------------------- small utilities
+ def sha256(fn):
+@@ -305,6 +332,8 @@
+     if complete(out):
+         print('gphi element (%d,%d) already complete' % (i, j)); return
+     watchdog(MEMLIM, 'gphi (%d,%d)' % (i, j))
++    if cfg.get('mode') == 'prod' and not cfg.get('mock'):         # WP-GF
++        gf_install(cfg); gf_load('gphi_gf.py').run_element(run, i, j); return
+     D = Prod(cfg); case = D.load(); PB = D.PB
+     if D.digest() != cfg['background']:
+         raise SystemExit('background digest differs from the run\'s')
+@@ -420,6 +449,7 @@
+         if cf.get('phic') == 'fast' and PB.PH.__file__ != PHIC_FAST:
+             raise SystemExit('prodbg did not take the fast phic')
+         gep = PB.gphi_element_prod; up6 = PB.up6
++        gf_install(cfg); PB.PH.gphi_cells = gf_load('gphi_gf.py').Robust(PB.PH.gphi_cells, 2)   # WP-GF
+         bg = case.bg(i, j)
+         grid = tuple(cf['grid']) if cf.get('grid') else (tuple(cfg['gphi_grid']) if cfg.get('gphi_grid') else
+                                                          PB.elem_grid(bg, chart=cfg.get('gphi_chart', 'global')))
+@@ -451,7 +481,8 @@
+     arr['finite'] = np.array(fin)
+     meta = dict(version=CFVERSION, kind='cf', element=[i, j], mu=mu, mu_decimal=cf['mu'], kmax=kmax, batch=int(cf.get('batch', 2)),
+                 phic=cf.get('phic', 'adopted'), s2batch=cf.get('s2batch'), phic_md5=(cf.get('phic_md5') if cf.get('phic') == 'fast' else cfg.get('engine', {}).get('code/phic.py')),
+-                background=cfg['background'], engine=engine_md5s(), cpu_s_total=r['cpu'], cpu_s_session=time.process_time() - c0,
++                background=cfg['background'], engine=engine_md5s(), gf_md5=GF_STATE.get('md5'), cpu_s_total=r['cpu'],
++                cpu_s_session=time.process_time() - c0,
+                 vmhwm_mb=vmhwm(), gw_up6=[up6(float(arr['Gw_%d' % k])) for k in range(kmax + 1)],
+                 written=time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()))
+     arr['meta'] = np.array(json.dumps(meta))
+@@ -657,6 +688,7 @@
+     if not cfg.get('mock'):
+         import tmk as TK
+         TK.set_order(cfg['K'])
++    gf_install(cfg)                                     # WP-GF
+     D = domain(cfg)
+     P = load_level(run, lev)
+     sel = np.nonzero(P['chunk'] == ch)[0]
+@@ -728,7 +760,7 @@
+                 words=cfg['words'], level=lev, chunk=ch, ncells=len(sel), batch=B, failed=nfail, cpu_s=cpu,
+                 wall_s=time.time() - w0, vmhwm_mb=vmhwm(), host=os.uname().nodename, pid=os.getpid(),
+                 written=time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()), msgs=msgs, timing=TIMING, jets_files=jets_files,
+-                wpd_md5=eng_now.get('wpd.py'))
++                wpd_md5=eng_now.get('wpd.py'), gf_md5=GF_STATE.get('md5'))
+     arr['meta'] = np.array(json.dumps(meta))
+     os.makedirs(os.path.dirname(out), exist_ok=True)
+     atomic_savez(out, **arr)
+@@ -853,6 +885,7 @@
+             sys.exit('engine files differ from config.json: %s' % ', '.join(diff))
+         import tmk as TK
+         TK.set_order(cfg['K'])
++        gf_install(cfg)                                 # WP-GF
+         D = domain(cfg)
+         if D.digest() != cfg['background']:
+             sys.exit('background digest %s differs from the run\'s %s' % (D.digest(), cfg['background']))
+@@ -878,7 +911,8 @@
+                 chunk_sha256=open(fn + '.sha256').read().split()[0], background=cfg['background'], engine=engine_md5s(),
+                 letters6_md5=md5f(os.path.join(L4DIR, 'letters6.py')), N=int(L4.get('N', 6)), K=cfg['K'], words='only4', ncells=n, batch=B, failed=nfail, cpu_s=cpu,
+                 wall_s=time.time() - w0, vmhwm_mb=vmhwm(), host=os.uname().nodename, pid=os.getpid(),
+-                written=time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()), msgs=msgs, timing=TIMING)
++                written=time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()), msgs=msgs, timing=TIMING,
++                gf_md5=GF_STATE.get('md5'))
+     arr['meta'] = np.array(json.dumps(meta))
+     atomic_savez(out, **arr)
+     line = '%s l4 %s/c%05d cells %d %s cpu %.1f s (%.2f s/cell) VmHWM %d MB failed %d sha %s' % (
+@@ -1225,6 +1259,7 @@
+     ex[a.name] = dict(module=os.path.abspath(a.module), func=a.func, md5=md5)
+     atomic_write_bytes(os.path.join(run, 'config.json'), json.dumps(cfg, indent=1).encode())
+     D = domain(cfg); n = 0; c0 = time.process_time()
++    gf_install(cfg)                                     # WP-GF
+     for lev in levels_present(run):
+         for f in sorted(glob.glob(os.path.join(run, 'store', lname(lev), 'c?????.npz'))):
+             if not complete(f):
+@@ -1244,7 +1279,7 @@
+             arr = {k: np.asarray(v, float) for k, v in r.items()}
+             assert all(v.shape == (len(Z['id']),) for v in arr.values()), 'FUNC must return (n,) arrays'
+             arr['id'] = Z['id']
+-            arr['meta'] = np.array(json.dumps(dict(version=VERSION, name=a.name, module_md5=md5, background=cfg['background'],
++            arr['meta'] = np.array(json.dumps(dict(version=VERSION, name=a.name, module_md5=md5, gf_md5=GF_STATE.get('md5'), background=cfg['background'],
+                                                    chunk_sha256=open(f + '.sha256').read().split()[0])))
+             atomic_savez(out, **arr); n += 1
+     print('extra %s: %d chunks written, %.1f CPU-s' % (a.name, n, time.process_time() - c0))

@@ -1,0 +1,156 @@
+--- wpdp/wpd.py
++++ wpdp/wpd.py
+@@ -368,7 +368,8 @@
+     from the one enable recorded.  s2batch (PHI-F's setting for the case-mu run, 1): gphi_cells then runs stage 2 in
+     sub-batches of that many cells unless its caller says otherwise -- prodbg.gphi_element_prod does not pass it, and
+     without it stage 2 holds the whole batch (a 12-cell batch passed 2.4 GB at tB2 element (2,1), 2026-12-12).  Stage 2
+-    is cellwise (phic_fast.gphi_cells), so the numbers do not depend on it; memory and cost do."""
++    is cellwise (phic_fast.gphi_cells), so every value is a bound whatever s2batch is; the values are not bitwise
++    independent of it (R-PHI-F m2: None against 1 differs by 1 ulp at 4 of 24 values), so the record names it."""
+     import importlib.util
+     if 'prodbg' in sys.modules or 'phic' in sys.modules:
+         raise SystemExit('phic or prodbg already loaded in this process: the fast phic cannot be installed')
+@@ -408,6 +409,9 @@
+         diff = sorted(k for k in set(eng_now) | set(cfg['engine']) if k != 'wpd.py' and eng_now.get(k) != cfg['engine'].get(k))
+         if diff:
+             raise SystemExit('engine files differ from config.json: %s' % ', '.join(diff))
++        envs = sorted(k for k in os.environ if k.startswith('PHIC_') or k.startswith('PRODBG_'))   # R-WP-L4
++        if envs:
++            raise SystemExit('the environment sets %s, which change phic\'s or prodbg\'s numbers: unset them for a CF job' % envs)
+         if cf.get('phic') == 'fast':
+             load_phic_fast(cf['phic_md5'], s2batch=cf.get('s2batch'))
+         D = Prod(cfg); case = D.load(); PB = D.PB
+@@ -475,6 +479,8 @@
+     if any(np.isnan(np.asarray(Z[q % k], float)).any() for k in range(m['kmax'] + 1) for q in ('GJ_%d', 'Gw_%d', 'Gmax_%d')
+            if q % k in Z.files):
+         return 'a NaN in GJ, Gw or Gmax (each value must be an upper end or +inf)'
++    if cfg.get('case') and Fraction(m['mu']) < Fraction(case_mu(cfg)):     # R-WP-L4: against the case, not the run's own field
++        return 'mu %r is below the case mu %s of k3b.CASES' % (m['mu'], case_mu(cfg))
+     if m.get('phic', 'adopted') != cfg['cf'].get('phic', 'adopted'):
+         return 'written with the %s phic, the run names the %s one' % (m.get('phic', 'adopted'), cfg['cf'].get('phic', 'adopted'))
+     return ''
+@@ -838,6 +844,9 @@
+         r = mock_l4(bx); msgs.append('MOCK: synthetic Lambda_4, not an enclosure')
+         raw = {q: np.asarray(r[q], float).copy() for q in L4N}
+     elif comp:
++        l6 = md5f(os.path.join(L4DIR, 'letters6.py'))
++        if L4.get('letters6_md5') and l6 != L4['letters6_md5']:                   # R-WP-L4
++            sys.exit('l4/letters6.py has md5 %s, enable recorded %s' % (l6, L4['letters6_md5']))
+         eng_now = engine_md5s()             # as R-WP-D's work: the letters' engine, wpd.py itself excepted
+         diff = sorted(k for k in set(eng_now) | set(cfg['engine']) if k != 'wpd.py' and eng_now.get(k) != cfg['engine'].get(k))
+         if diff:
+@@ -888,6 +897,7 @@
+         if lv != 'all' and 0 not in lv:
+             raise SystemExit('--l4 must compute level 0 (every other level can take its parents\' values; level 0 has none)')
+         cfg['l4'] = dict(levels=lv, batch=int(a.l4_batch), N=6, words='only4', mock=bool(getattr(a, 'l4_mock', False)),
++                         letters6_md5=md5f(os.path.join(L4DIR, 'letters6.py')),       # R-WP-L4: held by l4 and verify
+                          when=getattr(a, 'l4_when', 'done'))
+     if getattr(a, 'cf', False):
+         if cfg['mode'] != 'prod':
+@@ -896,6 +906,9 @@
+         # batch 0 (the option's default): 12 cells with the fast phic and stage 2 one cell at a time (PHI-F's case-mu
+         # setting: 30.8 + 31.94 n CPU-s, 1.06-1.09 GB at 15), 2 with the adopted one (PHI-C: 1.14 GB for one cell, +0.44 GB
+         # per cell)
++        from fractions import Fraction
++        if a.cf_mu and Fraction(a.cf_mu) < Fraction(case_mu(cfg)):           # R-WP-L4: G^Phi at a smaller mu is no bound
++            raise SystemExit('--cf-mu %s is below the case mu %s of k3b.CASES' % (a.cf_mu, case_mu(cfg)))
+         cfg['cf'] = dict(mu=a.cf_mu or case_mu(cfg), kmax=4, batch=int(a.cf_batch) or (12 if fast else 2), slice=int(a.cf_slice),
+                          grid=([int(q) for q in a.cf_grid.split(',')] if a.cf_grid else None), when=getattr(a, 'cf_when', 'done'))
+         if getattr(a, 'cf_phic', 'adopted') == 'fast':          # PHI-F's code (R-PHI-F's fixed copy) for this job kind only
+@@ -952,6 +965,8 @@
+         for q in L4N:
+             if not np.all(E[q][msk] <= pv[q][pi]):
+                 return '%s not intersected with the parent' % q
++    if cfg['l4'].get('letters6_md5') and m['computed'] and m.get('letters6_md5') != cfg['l4']['letters6_md5']:   # R-WP-L4
++        return 'computed by letters6 %s, the run names %s' % (m.get('letters6_md5'), cfg['l4']['letters6_md5'])
+     if not np.array_equal(E['L4'], np.maximum(Z['L3'], E['L4x'])):
+         return 'L4 is not max(L3, L4x)'
+     return ''
+@@ -1327,7 +1342,7 @@
+         print('MOCK RUN: synthetic letters for a launcher test; nothing here is an enclosure')
+     bad = 0; missing = 0; summ = {cs: dict(k3=-np.inf, psi=-np.inf, psinu=-np.inf, cells=0) for cs in cfg['cases']}
+     leaves = []                       # the cover: cells not refined further
+-    l4ok = l4pend = 0; l4cache = {}
++    l4ok = l4pend = 0; l4cache = {}; wmiss = 0          # R-WP-L4: WP-L4 records not yet written
+     _, MARKS = refined_marks(run, levels_present(run))
+     for lev in levels_present(run):
+         P = load_level(run, lev)
+@@ -1381,10 +1396,13 @@
+     if cfg.get('l4'):
+         print('Lambda_4 records (levels computed: %s): %d complete and consistent, %d pending%s' % (
+             cfg['l4']['levels'], l4ok, l4pend, '; MOCK values' if cfg['l4'].get('mock') else ''))
++    if cf_elements(cfg) and cfg['cf']['mu'] != case_mu(cfg):
++        print('cf: the run\'s mu %s is not the case mu %s of k3b.CASES (an override; a record below the case mu fails)' % (
++            cfg['cf']['mu'], case_mu(cfg)))
+     for (i, j) in cf_elements(cfg):
+         fn = os.path.join(run, 'store', 'cf', 'el_%d_%d.npz' % (i, j))
+         if not os.path.exists(fn):
+-            print('cf element (%d,%d): not written' % (i, j)); continue
++            print('cf element (%d,%d): not written' % (i, j)); wmiss += 1; continue
+         s = check_cf(cfg, fn)
+         if s:
+             print('cf element (%d,%d): %s' % (i, j, s)); bad += 1; continue
+@@ -1392,6 +1410,12 @@
+         print('cf element (%d,%d): G^Phi_(k) <= %s for k = 0..%d over %d cells (mu %r >= %s), %.0f CPU-s' % (
+             i, j, meta['gw_up6'], meta['kmax'], int(np.load(fn)['ncells']), meta['mu'], meta['mu_decimal'], meta['cpu_s_total']))
+     done = os.path.exists(os.path.join(run, 'DONE.json'))
++    wmiss += l4pend
++    if wmiss:                         # R-WP-L4: as G^rho elements are, once the letters are DONE
++        print('%d Lambda_4 records or C_f elements not written' % wmiss)
++        if done:
++            print('  DONE.json is present and Lambda_4 or C_f is enabled, so they are problems (finish packs nothing '
++                  'until the L4 and CF jobs are done)'); bad += wmiss
+     if missing:
+         print('%d chunk files or gphi elements not written: the summary below is over what is written' % missing)
+         if done:
+@@ -1566,6 +1590,25 @@
+     nb4, o4 = quiet(cmd_verify, A(run=run))
+     chk('negative control: records taken from the parents where the run says "computed" fail verify (they pass under levels [0])',
+         nb5 == 0 and nb4 > 0 and 'computed False' in o4)
++    # R-WP-L4 fix 1: a pending record is a problem once DONE.json exists (finish then packs nothing); fix 3: letters6's md5
++    c4 = cfg_load(run); c4['l4']['levels'] = [0]; atomic_write_bytes(os.path.join(run, 'config.json'), json.dumps(c4).encode())
++    keep = open(f1, 'rb').read(); keep_s = open(f1 + '.sha256', 'rb').read(); os.remove(f1); os.remove(f1 + '.sha256')
++    nb6, o6 = quiet(cmd_verify, A(run=run))
++    dj = os.path.join(run, 'DONE.json'); kd = open(dj, 'rb').read(); os.remove(dj)
++    nb7, o7 = quiet(cmd_verify, A(run=run))
++    atomic_write_bytes(dj, kd); open(f1, 'wb').write(keep); open(f1 + '.sha256', 'wb').write(keep_s)
++    nb8, o8 = quiet(cmd_verify, A(run=run))
++    chk('R-WP-L4: with DONE.json present a pending Lambda_4 record is a problem for verify (%d); negative controls: without '
++        'DONE.json it is not (%d), and with every record written verify passes (%d)' % (nb6, nb7, nb8),
++        nb6 > 0 and 'not written' in o6 and nb7 == 0 and nb8 == 0)
++    f0 = l4_name(run, 0, 0); E0d = dict(np.load(f0)); m0 = json.loads(str(E0d['meta']))
++    E0b = dict(E0d); E0b['meta'] = np.array(json.dumps(dict(m0, letters6_md5='0' * 32))); atomic_savez(f0, **E0b)
++    nb9, o9 = quiet(cmd_verify, A(run=run))
++    atomic_savez(f0, **E0d)
++    chk('R-WP-L4: enable records letters6.py\'s md5 (%s) and verify holds each computed record to it; negative control: a '
++        'record naming another md5 fails' % cfg_load(run)['l4'].get('letters6_md5'),
++        cfg_load(run)['l4'].get('letters6_md5') == md5f(os.path.join(L4DIR, 'letters6.py')) and nb9 > 0 and 'letters6' in o9
++        and quiet(cmd_verify, A(run=run))[0] == 0)
+     # C. C_f: mu rounding, the job with a stand-in for gphi_element_prod, slices, the record and its checks
+     from fractions import Fraction
+     chk('mu_up: the binary64 mu is at or above the decimal (1e-6 -> next float up, 1e-5 unchanged); negative control: '
+@@ -1611,6 +1654,24 @@
+     s2 = check_cf(cfg5, fcf)
+     chk('negative controls: a C_f record at binary64 1e-6 (below the case mu) and one with kmax 3 each fail (%s; %s)' % (s1, s2),
+         'not at or above' in s1 and 'kmax' in s2)
++    # R-WP-L4 fix 2: mu against the case mu of k3b.CASES, not only against the run's own field
++    from types import SimpleNamespace as _SN
++    fmu = os.path.join(run5, 'store', 'cf', 'mu_test.npz')
++    for dec in ('1e-7', '1e-5'):
++        Zm = dict(Zc); Zm['meta'] = np.array(json.dumps(dict(mc, mu=mu_up(dec), mu_decimal=dec))); atomic_savez(fmu, **Zm)
++        if dec == '1e-7':
++            s5 = check_cf(dict(cfg5, cf=dict(cfg5['cf'], mu=dec)), fmu)
++        else:
++            s6 = check_cf(dict(cfg5, cf=dict(cfg5['cf'], mu=dec)), fmu)
++    os.remove(fmu); os.remove(fmu + '.sha256')
++    try:
++        apply_enable(dict(cfg5, cf=None), _SN(l4='', cf=True, cf_mu='1e-7', cf_batch=2, cf_slice=8, cf_grid='', cf_phic='adopted'))
++        r7 = False
++    except SystemExit:
++        r7 = True
++    chk('R-WP-L4: a C_f record at mu 1e-7 in a 1S run whose cf mu was overridden to 1e-7 fails check_cf (%s), and enable '
++        'refuses that override; negative control: a record at 1e-5, above the case mu (a bound, looser), passes' % s5,
++        'below the case mu' in s5 and r7 and s6 == '')
+     # a value phic returns that is not finite is recorded as +inf (an upper end); a record carrying a NaN fails check_cf
+     run5b = os.path.join(tmp, 'run5b'); os.makedirs(run5b)
+     atomic_write_bytes(os.path.join(run5b, 'config.json'), json.dumps(dict(cfg5, cf=dict(cfg5['cf'], slice=0))).encode())

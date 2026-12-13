@@ -1,0 +1,14 @@
+case (1, A) mu 1e-05: s1 (leaf) 0.000116365 (evaluator HMAX 0.000749989, PORT-B stand-in 7.49989e-05), x^psi 0.000660442, x^psi_q 0.0115641; h = 2e-4 >= s1
+chart-cell stub at 200 node boxes reproduces the node values: True
+C_(E,0)(y)^2 in [1.452883874713e-04, 1.452886536785e-04], C_(E,0)(y^h)^2 in [2.297315987662e-04, 2.297318724734e-04] (y0 = 1.000000e+10, y1 = 1.000000e+05, y0h = 1.000000e+08); 0s
+cover: 16384 cells, jets + tier2 + terms 317s; If max 0.07194, Ih max 0.07194; branch B (f) on 100.0% of cells; u0 (upper) min/median/max 1.12/1.62/2.07
+face tables: 169 candidate forms x (f, h), 256 slabs x 128 thresholds, 51s; 11 forms selected
+  refine 0: 16384 cells, 2 hot pieces, 5 hot cells, best piece bound exp(4.2542); 1s
+  refine 1: 16419 cells, 2 hot pieces, 5 hot cells, best piece bound exp(4.2284); 8s
+  refine 2: 16454 cells, 2 hot pieces, 44 hot cells, best piece bound exp(4.2071); 13s
+  refine 3: 16746 cells, 2 hot pieces, 171 hot cells, best piece bound exp(4.1872); 24s
+  refine 4: 17889 cells, 2 hot pieces, 1032 hot cells, best piece bound exp(4.1743); 58s
+  refine 5: 24921 cells, 2 hot pieces, 6095 hot cells, best piece bound exp(4.1707); 224s
+  refined face tables: 24921 cover cells, 227s
+Pi face tables (C_1^Pi n = 1 and Gamma at u0): 24921 cover cells, s_u = 2, 608s; status FLOAT
+EntryAleph built: 24921 cover cells, 1222s wall

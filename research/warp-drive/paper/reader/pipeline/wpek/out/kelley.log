@@ -1,0 +1,15 @@
+1A kelley d2 r 0 rows  324918 | LP bound 19.18952 | rate pairs (float): max lam 1.020727, 1017 cells > 1 | cpu 237 VmHWM 652
+1A kelley d2 r 1 rows  325935 | LP bound 19.32191 | rate pairs (float): max lam 1.007623, 127 cells > 1 | cpu 267 VmHWM 727
+1A kelley d2 r 2 rows  326062 | LP bound 19.32717 | rate pairs (float): max lam 1.000688, 70 cells > 1 | cpu 296 VmHWM 729
+1A kelley d2 r 3 rows  326132 | LP bound 19.32967 | rate pairs (float): max lam 1.000051, 60 cells > 1 | cpu 326 VmHWM 804
+1A kelley d2 final: 12743 cells, scale 1.000051, R2 max lam 1.000000, 0 fail | Phi 9.2843 + 10.0464 = 19.3306 | LP bound 19.32967 (round 0 19.18952), objective 19.33065, gap 0.0051 % | cpu {'rays': 206.7, 'lp': 57.3, 'cuts': 60.0, 'test': 35.3} VmHWM 804
+1A kelley d1 r 0 rows   87211 | LP bound 20.18070 | rate pairs (float): max lam 1.027906, 456 cells > 1 | cpu 64 VmHWM 270
+1A kelley d1 r 1 rows   87667 | LP bound 20.29961 | rate pairs (float): max lam 1.004915, 145 cells > 1 | cpu 72 VmHWM 289
+1A kelley d1 r 2 rows   87812 | LP bound 20.30732 | rate pairs (float): max lam 1.000657, 105 cells > 1 | cpu 82 VmHWM 292
+1A kelley d1 r 3 rows   87917 | LP bound 20.30972 | rate pairs (float): max lam 1.000056, 101 cells > 1 | cpu 91 VmHWM 292
+1A kelley d1 final: 3233 cells, scale 1.000056, R2 max lam 1.000000, 0 fail | Phi 9.7277 + 10.5832 = 20.3109 | LP bound 20.30972 (round 0 20.18070), objective 20.31086, gap 0.0056 % | cpu {'rays': 54.7, 'lp': 19.9, 'cuts': 15.6, 'test': 9.2} VmHWM 292
+2A kelley d2 r 0 rows  324918 | LP bound 15.97689 | rate pairs (float): max lam 1.020813, 2020 cells > 1 | cpu 219 VmHWM 658
+2A kelley d2 r 1 rows  326938 | LP bound 16.06192 | rate pairs (float): max lam 1.008328, 292 cells > 1 | cpu 251 VmHWM 761
+2A kelley d2 r 2 rows  327230 | LP bound 16.06979 | rate pairs (float): max lam 1.000924, 78 cells > 1 | cpu 280 VmHWM 779
+2A kelley d2 r 3 rows  327308 | LP bound 16.07005 | rate pairs (float): max lam 1.000025, 58 cells > 1 | cpu 307 VmHWM 785
+2A kelley d2 final: 12743 cells, scale 1.000025, R2 max lam 1.000000, 0 fail | Phi 7.4507 + 8.6198 = 16.0705 | LP bound 16.07005 (round 0 15.97689), objective 16.07046, gap 0.0025 % | cpu {'rays': 191.2, 'lp': 58.9, 'cuts': 55.1, 'test': 32.8} VmHWM 785

@@ -1,0 +1,14 @@
+python3 h_selftest.py rc 0 cpu_s 0.3 (user 0.3 sys 0.0) maxrss_MB 19 wall_s 2
+python3 validate.py rc 0 cpu_s 0.3 (user 0.3 sys 0.0) maxrss_MB 18 wall_s 2
+python3 validate_t5.py rc 1 cpu_s 0.2 (user 0.2 sys 0.0) maxrss_MB 18 wall_s 1
+python3 cost.py cases/1DA_cr1.json rc 0 cpu_s 1.1 (user 1.1 sys 0.0) maxrss_MB 25 wall_s 6
+python3 cost.py cases/2Ds_cr1.json rc 0 cpu_s 1.1 (user 1.1 sys 0.0) maxrss_MB 25 wall_s 6
+python3 wnorm.py rc 0 cpu_s 5.2 (user 5.2 sys 0.0) maxrss_MB 19 wall_s 28
+python3 h_selftest.py rc 0 cpu_s 1.0 (user 1.0 sys 0.0) maxrss_MB 20 wall_s 6
+python3 validate.py rc 0 cpu_s 0.3 (user 0.3 sys 0.0) maxrss_MB 18 wall_s 2
+python3 validate_t5.py rc 0 cpu_s 0.2 (user 0.2 sys 0.0) maxrss_MB 18 wall_s 1
+python3 cost.py cases/1DA_cr1.json rc 0 cpu_s 1.1 (user 1.1 sys 0.0) maxrss_MB 25 wall_s 7
+python3 cost.py cases/2Ds_cr1.json rc 0 cpu_s 1.2 (user 1.2 sys 0.0) maxrss_MB 25 wall_s 7
+python3 wnorm.py rc 0 cpu_s 5.1 (user 5.1 sys 0.0) maxrss_MB 19 wall_s 31
+python3 wnorm.py rc 0 cpu_s 5.3 (user 5.3 sys 0.0) maxrss_MB 19 wall_s 31
+python3 wnorm.py rc 0 cpu_s 5.3 (user 5.3 sys 0.0) maxrss_MB 19 wall_s 31

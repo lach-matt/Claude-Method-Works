@@ -1,0 +1,3 @@
+1A cand_1A_V~kc!k.npz: stub pointwise SUB 8: 49855 points, max lam 1.000088 at (-9.3086, 3.4836), 151 above 1 | cpu 37.6
+1A cand_1A_V~kc!k.npz x1.00309 target 1.000000: leaves 112622 (cells made 150000), max lam 1.026048, 27003 above target | depths [22, 1284, 2060, 8197, 41899, 59160] | Phi 8.8003 + 9.3148 = 18.1151 | cpu 240.8 VmHWM 263
+1A VK slack 0.003: scale 1.003089, Phi 18.1151, cover leaves 112622, 27003 fail, total cpu 278.5

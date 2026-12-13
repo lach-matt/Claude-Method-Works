@@ -1,0 +1,8 @@
+== gphi regression 15:19:23
+  element (1,1): batch 0 (8 cells) 105.1 CPU-s, max G 0.537583
+VmHWM 1322 MB
+  element (1,2): batch 7 (8 cells) 112.7 CPU-s, max G 0.230332
+VmHWM 1315 MB
+== end 15:24:54
+
+[run.sh] rc 0 cpu 218.3 s wall 330 s maxrss 1322 MB

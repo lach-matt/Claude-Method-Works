@@ -1,0 +1,8 @@
+cell 112 [[-0.9999668598175049, -0.7894635200500488], [0.49998050928115845, 0.6999492645263672], [-1.0, -0.875]] jets 24.6 CPU-s warnings [] diag {'ncells': 1, 'strip_cells': 1, 't_poly': 15.510706309, 't_blend': 9.060391208, 't_seed': 0.019497192999999413} {'res': 6.437882689957271e-05, 'width': 0.0004481698092689276}
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpgf/diag/d2_jets.py", line 21, in <module>
+    print('   u in [%.6g, %.6g]  v in [%.6g, %.6g]' % (float(ub.mid - ub.rad), float(ub.mid + ub.rad), float(vb.mid - vb.rad), float(vb.mid + vb.rad)))
+                                                       ~~~~~^^^^^^^^^^^^^^^^^
+TypeError: only 0-dimensional arrays can be converted to Python scalars
+
+[run.sh] rc 1 cpu 24.9 s wall 182 s maxrss 355 MB

@@ -1,0 +1,10 @@
+V1 recursion vs evaluator C: max rel 2.42e-15, min (ours - theirs) 0.00e+00  [VmHWM 102 MB]
+V2 evaluator node cells 1449: certified max lam 0.999161, eigh max 0.999161, rel diff [9.3e-11, 2.3e-07]; pass cert 1449 chol 1449 (agree 1449); 4.2 s  [VmHWM 327 MB]
+V2 R1tau     node cells 1449: certified max lam 0.996354, eigh max 0.996354, rel diff [1.8e-10, 2.8e-07]; pass cert 1449 chol 1449 (agree 1449); 4.2 s  [VmHWM 327 MB]
+base evaluator nodes     cells 1485: max lam 1.41092 (on the grid 1.41092; 555 > 1, 598 > 1/1.01; 0 cells beyond the last u node, max -) at [-1.368, -1.3218, 2.75, 2.8604], 1.9 s  [VmHWM 327 MB]
+base evaluator intervals cells 1485: max lam 1.45384 (on the grid 1.45384; 576 > 1, 613 > 1/1.01; 0 cells beyond the last u node, max -) at [-1.368, -1.3218, 2.75, 2.8604], 1.8 s  [VmHWM 327 MB]
+pt evaluator SUB 4: 22620 points, sup lam 1.01257 (at nodes 0.99916, between 1.01257, strip beyond the last u node - over 0 points), 23 > 1 (23 off the nodes), top [[-1.3449, 2.7776, 1.0126, False], [-1.312, 2.7776, 1.0091, False], [-1.3023, 2.7776, 1.0087, False], [-1.3333, 2.7776, 1.0086, False]], 28.3 s  [VmHWM 327 MB]
+base R1tau nodes     cells 1485: max lam 1.54766 (on the grid 1.54766; 887 > 1, 916 > 1/1.01; 0 cells beyond the last u node, max -) at [-1.1195, -1.1133, 2.1307, 2.2605], 1.9 s  [VmHWM 327 MB]
+base R1tau intervals cells 1485: max lam 1.66115 (on the grid 1.66115; 896 > 1, 934 > 1/1.01; 0 cells beyond the last u node, max -) at [-1.1195, -1.1133, 2.1307, 2.2605], 1.8 s  [VmHWM 327 MB]
+pt R1tau SUB 4: 22620 points, sup lam 1.14583 (at nodes 0.99635, between 1.14583, strip beyond the last u node - over 0 points), 62 > 1 (62 off the nodes), top [[-1.1215, 2.1956, 1.1458, False], [-1.1215, 2.1632, 1.1397, False], [-1.1164, 2.1307, 1.125, False], [-1.118, 2.2924, 1.0974, False]], 28.6 s  [VmHWM 327 MB]
+cpu 78.8 s, VmHWM 327 MB

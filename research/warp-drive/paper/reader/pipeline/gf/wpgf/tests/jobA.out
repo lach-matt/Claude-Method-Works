@@ -1,0 +1,8 @@
+  element (1,2): batch 8 (8 cells) 106.4 CPU-s, max G 0.219566
+VmHWM 1284 MB
+  element (2,1): batch 62 (8 cells) 146.5 CPU-s, max G 31.0567
+VmHWM 1310 MB
+  element (2,2): batch 4 (8 cells) 144.7 CPU-s, max G 4.29682
+VmHWM 1343 MB
+
+[run.sh] rc 0 cpu 398.4 s wall 2858 s maxrss 1343 MB

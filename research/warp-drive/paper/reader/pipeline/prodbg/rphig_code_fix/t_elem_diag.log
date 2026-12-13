@@ -1,0 +1,33 @@
+1. 1124559907 bytes; sha256 34cf8d16443ad2cdb1e4b69eb6656527923f714f793599a69c88042a9489984f; .sha256 34cf8d16443ad2cdb1e4b69eb6656527923f714f793599a69c88042a9489984f; agree: True (1.5 CPU-s)
+2. header b'RULEEL2\n' / b'case e725aa99f65f83b33d2b6c4a37959f6fbbbc1eb420905c6a7e4b46acfb963d13 seg 0 records 30414\n': digest = rule params: True
+3. segment 0 (columns 0-15) owns xi-nodes {0: (0, 86, 87), 1: (0, 86, 87), 2: (0, 23, 24), 3: (0, 23, 24)}; exact ties [(2, 104, 32), (3, 104, 32)]; least |XB - xi_a| over the other comparisons 0.000294
+   30414 records read; per element {0: 11919, 1: 11919, 2: 3288, 3: 3288}; expected {0: 11919, 1: 11919, 2: 3288, 3: 3288}; the same (a, b) sets: True; NXe {0: [185], 1: [185], 2: [185], 3: [185]}; order strictly increasing: True; trailing bytes 0; longest value 40 bytes (8.7 CPU-s)
+4. (float) Gamma against (F_prov - F_seed)/(v - 1/2)^4, provisional table appC_R528_264_40_48.npz, global chart xa -9.104980 h 2.249855 va 0.5 vb 3.5
+   e4 3.00e-04
+   element 0 (1,1) node a 9 b 25 (xi -9.08271, v 0.63161): max_k |Gamma - Gamma_prov| / max_k |Gamma|: R 1.8e+00 [|G| 1.8e-07 |Gp| 4.9e-07 |dF| 9.3e-11], m 7.8e-07 [|G| 2.1e-02 |Gp| 2.1e-02 |dF| 4.9e-12], n 6.5e-07 [|G| 1.5e-02 |Gp| 1.5e-02 |dF| 3.0e-12], W 3.2e-02 [|G| 1.5e-06 |Gp| 1.4e-06 |dF| 1.4e-11], s 7.4e-05 [|G| 1.8e-05 |Gp| 1.8e-05 |dF| 4.0e-13]
+   e4 8.96e-03
+   element 0 (1,1) node a 41 b 39 (xi -8.69601, v 0.80765): max_k |Gamma - Gamma_prov| / max_k |Gamma|: R 4.1e-02 [|G| 1.0e-05 |Gp| 1.1e-05 |dF| 3.7e-09], m 2.1e-07 [|G| 2.7e-02 |Gp| 2.7e-02 |dF| 5.0e-11], n 2.2e-07 [|G| 2.8e-02 |Gp| 2.8e-02 |dF| 5.6e-11], W 1.1e-03 [|G| 7.1e-05 |Gp| 7.1e-05 |dF| 7.0e-10], s 8.5e-05 [|G| 7.6e-05 |Gp| 7.6e-05 |dF| 5.8e-11]
+   e4 1.74e-06
+   element 0 (1,1) node a 50 b 13 (xi -8.53465, v 0.53632): max_k |Gamma - Gamma_prov| / max_k |Gamma|: R 1.9e+04 [|G| 1.4e-07 |Gp| 2.6e-03 |dF| 4.5e-09], m 1.3e-04 [|G| 4.6e-02 |Gp| 4.6e-02 |dF| 1.0e-11], n 1.1e-04 [|G| 2.7e-02 |Gp| 2.7e-02 |dF| 5.1e-12], W 2.3e+01 [|G| 2.3e-05 |Gp| 5.4e-04 |dF| 9.0e-10], s 4.3e-03 [|G| 3.1e-05 |Gp| 3.1e-05 |dF| 2.3e-13]
+   e4 4.99e+00
+   element 1 (1,2) node a 4 b 23 (xi -9.10057, v 1.99467): max_k |Gamma - Gamma_prov| / max_k |Gamma|: R 7.0e-07 [|G| 2.0e-04 |Gp| 2.0e-04 |dF| 7.1e-10], m 3.4e-07 [|G| 1.6e-03 |Gp| 1.6e-03 |dF| 2.7e-09], n 3.1e-07 [|G| 3.6e-03 |Gp| 3.6e-03 |dF| 5.5e-09], W 4.3e-05 [|G| 1.8e-06 |Gp| 1.8e-06 |dF| 3.9e-10], s 3.3e-05 [|G| 1.3e-04 |Gp| 1.3e-04 |dF| 2.2e-08]
+   e4 4.15e+00
+   element 1 (1,2) node a 46 b 15 (xi -8.60741, v 1.92767): max_k |Gamma - Gamma_prov| / max_k |Gamma|: R 1.2e-05 [|G| 3.9e-04 |Gp| 3.9e-04 |dF| 1.9e-08], m 2.2e-05 [|G| 3.1e-03 |Gp| 3.1e-03 |dF| 2.8e-07], n 6.3e-06 [|G| 6.9e-03 |Gp| 6.9e-03 |dF| 1.8e-07], W 2.9e-06 [|G| 3.4e-04 |Gp| 3.4e-04 |dF| 4.2e-09], s 1.9e-05 [|G| 5.4e-04 |Gp| 5.4e-04 |dF| 4.2e-08]
+   e4 1.53e+01
+   element 1 (1,2) node a 64 b 55 (xi -8.28275, v 2.47849): max_k |Gamma - Gamma_prov| / max_k |Gamma|: R 9.8e-06 [|G| 4.0e-04 |Gp| 4.0e-04 |dF| 6.0e-08], m 4.7e-05 [|G| 1.4e-03 |Gp| 1.4e-03 |dF| 9.7e-07], n 4.0e-06 [|G| 1.0e-03 |Gp| 1.0e-03 |dF| 6.1e-08], W 1.6e-06 [|G| 4.1e-04 |Gp| 4.1e-04 |dF| 9.9e-09], s 1.3e-05 [|G| 6.3e-04 |Gp| 6.3e-04 |dF| 1.3e-07]
+   e4 2.39e-01
+   element 2 (2,1) node a 2 b 62 (xi -8.12883, v 1.19943): max_k |Gamma - Gamma_prov| / max_k |Gamma|: R 2.7e-04 [|G| 3.7e-04 |Gp| 3.7e-04 |dF| 2.4e-08], m 2.9e-06 [|G| 1.7e-02 |Gp| 1.7e-02 |dF| 1.2e-08], n 8.8e-07 [|G| 4.6e-02 |Gp| 4.6e-02 |dF| 9.6e-09], W 3.4e-05 [|G| 8.1e-04 |Gp| 8.1e-04 |dF| 6.6e-09], s 2.3e-05 [|G| 1.2e-03 |Gp| 1.2e-03 |dF| 6.4e-09]
+   e4 4.67e+00
+   element 2 (2,1) node a 2 b 109 (xi -8.12883, v 1.97030): max_k |Gamma - Gamma_prov| / max_k |Gamma|: R 2.1e-05 [|G| 6.1e-04 |Gp| 6.1e-04 |dF| 6.0e-08], m 5.2e-05 [|G| 5.2e-03 |Gp| 5.2e-03 |dF| 1.3e-06], n 1.3e-05 [|G| 8.9e-03 |Gp| 8.9e-03 |dF| 5.6e-07], W 3.0e-06 [|G| 1.0e-03 |Gp| 1.0e-03 |dF| 1.4e-08], s 9.7e-06 [|G| 1.7e-03 |Gp| 1.7e-03 |dF| 7.5e-08]
+   e4 4.53e+00
+   element 2 (2,1) node a 13 b 108 (xi -8.08098, v 1.95918): max_k |Gamma - Gamma_prov| / max_k |Gamma|: R 2.2e-05 [|G| 6.4e-04 |Gp| 6.4e-04 |dF| 6.5e-08], m 5.6e-05 [|G| 5.5e-03 |Gp| 5.5e-03 |dF| 1.4e-06], n 1.4e-05 [|G| 9.6e-03 |Gp| 9.6e-03 |dF| 6.2e-07], W 3.0e-06 [|G| 1.1e-03 |Gp| 1.1e-03 |dF| 1.5e-08], s 9.8e-06 [|G| 1.9e-03 |Gp| 1.9e-03 |dF| 8.3e-08]
+   e4 6.55e+00
+   element 3 (2,2) node a 1 b 32 (xi -8.12971, v 2.09986): max_k |Gamma - Gamma_prov| / max_k |Gamma|: R 1.8e-05 [|G| 5.5e-04 |Gp| 5.5e-04 |dF| 6.4e-08], m 4.8e-05 [|G| 4.4e-03 |Gp| 4.4e-03 |dF| 1.4e-06], n 1.1e-05 [|G| 5.7e-03 |Gp| 5.7e-03 |dF| 4.2e-07], W 2.5e-06 [|G| 9.0e-04 |Gp| 9.0e-04 |dF| 1.5e-08], s 1.2e-05 [|G| 1.5e-03 |Gp| 1.5e-03 |dF| 1.1e-07]
+   e4 4.24e+00
+   element 3 (2,2) node a 7 b 16 (xi -8.11566, v 1.93459): max_k |Gamma - Gamma_prov| / max_k |Gamma|: R 2.2e-05 [|G| 6.5e-04 |Gp| 6.5e-04 |dF| 6.0e-08], m 5.4e-05 [|G| 5.3e-03 |Gp| 5.3e-03 |dF| 1.2e-06], n 1.4e-05 [|G| 1.0e-02 |Gp| 1.0e-02 |dF| 5.9e-07], W 3.1e-06 [|G| 1.1e-03 |Gp| 1.1e-03 |dF| 1.4e-08], s 9.1e-06 [|G| 1.8e-03 |Gp| 1.8e-03 |dF| 6.8e-08]
+   e4 6.46e+01
+   element 3 (2,2) node a 18 b 102 (xi -8.03712, v 3.33528): max_k |Gamma - Gamma_prov| / max_k |Gamma|: R 5.4e-06 [|G| 3.6e-04 |Gp| 3.6e-04 |dF| 1.2e-07], m 3.6e-04 [|G| 8.0e-05 |Gp| 8.0e-05 |dF| 1.9e-06], n 7.0e-06 [|G| 2.1e-04 |Gp| 2.1e-04 |dF| 9.7e-08], W 1.5e-06 [|G| 2.0e-04 |Gp| 2.0e-04 |dF| 2.0e-08], s 1.0e-05 [|G| 2.3e-04 |Gp| 2.3e-04 |dF| 1.5e-07]
+   worst 1.88e+04
+ELEM CHECK: PASS (8.9 CPU-s)
+[cpujob] exit 0, wall 46.7 s, cpu 9.1 s (user 9.0, sys 0.1), maxrss 1141 MB
+exit 0

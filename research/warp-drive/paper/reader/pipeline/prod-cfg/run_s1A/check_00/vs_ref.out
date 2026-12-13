@@ -1,0 +1,4 @@
+field R: max |rule - reference| = 7.18e-42 at (row, ref v-node, ref x-node) = (12, 11, 124); max |G| 9.73e-04; relative 7.38e-39
+field m: max |rule - reference| = 4.30e-41 at (row, ref v-node, ref x-node) = (5, 11, 63); max |G| 8.87e-02; relative 4.85e-40
+field n: max |rule - reference| = 2.76e-41 at (row, ref v-node, ref x-node) = (9, 11, 61); max |G| 6.18e-02; relative 4.47e-40
+field W: max |rule - reference| = 1.83e-42 at (row, ref v-node, ref x-node) = (10, 19, 124); max |G| 1.56e-03; relative 1.17e-39

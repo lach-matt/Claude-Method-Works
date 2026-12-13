@@ -1,0 +1,24 @@
+== d6 (2,1) 992 16:16:24
+  at d6_side.py:17 <module>
+  at phic.py:1069 gphi_cells
+  at phic.py:150 __init__
+  at bjet.py:169 recip
+  at tmk.py:419 recip
+refused: TMK recip: range contains 0
+   R    constant coefficient [3.08079, 3.36536] rad 0.00266
+   Rsq  constant coefficient [9.45109, 11.3253] rad 0.0179
+   om   constant coefficient [1.875, 2] rad 4.44e-16
+   P    constant coefficient [-0.167251, 0.0839795] rad 0.119
+   Q    constant coefficient [-0.154335, 0.314242] rad 0.22
+   RP   constant coefficient [2.52573, 3.65754] rad 0.412
+   D    constant coefficient [4.91077, 14.9537] rad 3.6
+   sD   constant coefficient [2.15131, 4.15177] rad 0.781
+   e2Q  constant coefficient [0.471347, 1.87546] rad 0.669
+   m    constant coefficient [-0.207616, 0.10144] rad 0.138
+   n    constant coefficient [-0.110053, 0.232139] rad 0.161
+   W    constant coefficient [-0.370053, -0.198781] rad 0.0732
+   s    constant coefficient [-0.0428068, -0.0156064] rad 7.5e-05
+   Q jet: largest |coefficient mid| over the jet 0.278, largest rad 3.88e+07
+== end 16:18:47
+
+[run.sh] rc 0 cpu 135.4 s wall 143 s maxrss 395 MB

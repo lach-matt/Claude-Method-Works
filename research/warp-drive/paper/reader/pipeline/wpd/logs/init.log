@@ -1,0 +1,4 @@
+2026-12-12T01:08:17Z init-prod start
+case directory bound to the configuration: 6 files carry parameter digest e725aa99f65f83b3
+init /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpdp/runs/p1A: mode prod, background prod:51bac7e8da23544268f2415448d5a0ff34828dcd1bb3bb6f467b96a3b2d235d3, level 0: 2880 cells kept of 2880, 96 chunks
+2026-12-12T01:08:39Z init-prod exit 0

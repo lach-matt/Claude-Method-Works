@@ -1,0 +1,4 @@
+12-11 07:32:14 r1m 1A 4 1.01 rc 0 cpu_s 118.2 wall 680 VmHWM_MB 633 maxrss_children_MB 633
+12-11 07:42:58 r1m 2A 4 1.01 rc 0 cpu_s 116.6 wall 645 VmHWM_MB 625 maxrss_children_MB 633
+12-11 08:01:54 r1m 1S 4 1.01 rc 0 cpu_s 203.9 wall 1135 VmHWM_MB 1041 maxrss_children_MB 1041
+12-11 08:20:49 r1m 2S 4 1.01 rc 0 cpu_s 203.3 wall 1135 VmHWM_MB 1066 maxrss_children_MB 1066

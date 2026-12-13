@@ -699,7 +699,14 @@ document for the double-null form (notes/reports/S-DN-DOUBLE-NULL.md, md5 49d366
 code, results and G0's two interpolants copied to notes/parked/dn/). It would add a corollary after thm:tl5-beyond,
 lists thirteen obligations per case, and measures (FLOAT) that as thm:tl5-dn and its conversion stand the closeness
 needed is out of reach by about 13 decades for (1, D_A) and by more than 100 for D*, so a resumption starts with text.
-Its reader R-S-DN started at 04:42 UTC; its fixed copy will replace notes/parked/DOUBLE-NULL.md.
+Its reader R-S-DN started at 04:42 UTC; its fixed copy will replace notes/parked/DOUBLE-NULL.md. PRESERVE handed back at
+05:01 UTC: the pipeline's code and small records, which lived only in the scratchpad, are now in pipeline/ (1,727 files,
+19.6 MB, MD5SUMS md5 ed1e66e1, every file checked against its source): the jets pass in force (wpd.py 15288c29 with gf/,
+worker and launcher), WP-L4's patch and its base, the frozen coupling, ℱ, per-cell input and provider modules, the
+builders F, P, E, E-K and H with their readers' fixes, the production ĝ provider, and the production and reference
+configurations; pipeline/README.md lists each component, the version in force and the report that fixed it. No run
+store, .npz or file over 1 MB is in it; those stay on the checkpoint branch or in the scratchpad. The running agents'
+directories, and the post-DONE install, are staged in a second pass after they hand back.
 
 The runs:
 - The reference rerun s1C_r (layout B, M = 184): 20 of 30 columns done (the twentieth at 10:18 UTC on 2026-12-12, with

@@ -1,0 +1,18 @@
+1A kap 1/400  kap' 1/400  | node LP: 849 nodes, Phi 9.3293 + 9.6605 = 18.9897 (lam 0.99756) | R2 d1 fixed R1c2: max 1.25010 fail 1121, R1: max 1.43188 fail 2018 | node lam R1c2 1.00400 | V program Phi 18.9499 | cpu 92.1 VmHWM 470
+    B0 (fixed): R2 d1 max 1.42943 fail 1965, node lam 1.13700
+1A kap 1/200  kap' 1/200  | node LP: 836 nodes, Phi 9.2661 + 9.6202 = 18.8863 (lam 0.99710) | R2 d1 fixed R1c2: max 1.17593 fail 977, R1: max 1.36323 fail 1966 | node lam R1c2 1.00026 | cpu 15.2 VmHWM 470
+    B0 (fixed): R2 d1 max 1.34651 fail 1898, node lam 1.07211
+1A kap 1/100  kap' 1/100  | node LP: 811 nodes, Phi 9.2741 + 9.4130 = 18.6871 (lam 0.99878) | R2 d1 fixed R1c2: max 1.09594 fail 774, R1: max 1.28113 fail 1748 | node lam R1c2 0.99288 | V program Phi 18.6036 | cpu 19.1 VmHWM 470
+    B0 (fixed): R2 d1 max 1.24660 fail 1706, node lam 0.99572
+1A kap 1/50   kap' 1/50   | node LP: 780 nodes, Phi 8.6044 + 9.7144 = 18.3188 (lam 0.99930) | R2 d1 fixed R1c2: max 1.16597 fail 511, R1: max 1.32603 fail 1181 | node lam R1c2 0.99657 | cpu 14.2 VmHWM 470
+    B0 (fixed): R2 d1 max 1.24924 fail 1178, node lam 1.06590
+1A kap 1/25   kap' 1/25   | node LP: 742 nodes, Phi 7.8747 + 10.0015 = 17.8762 (lam 0.99912) | R2 d1 fixed R1c2: max 1.36298 fail 544, R1: max 1.45195 fail 781 | node lam R1c2 1.18534 | V program Phi 17.9131 | cpu 78.6 VmHWM 470
+    B0 (fixed): R2 d1 max 1.45191 fail 756, node lam 1.25396
+1A kap 1/10   kap' 1/10   | node LP: 669 nodes, Phi 5.7422 + 10.6337 = 16.3759 (lam 1.00000) | R2 d1 fixed R1c2: max 1.65219 fail 472, R1: max 1.74643 fail 538 | node lam R1c2 1.45925 | cpu 12.6 VmHWM 470
+    B0 (fixed): R2 d1 max 1.74100 fail 522, node lam 1.52415
+1A kap 1/4    kap' 1/4    | node LP: 549 nodes, Phi 0.6109 + 8.8664 = 9.4773 (lam 0.99862) | R2 d1 fixed R1c2: max 2.19868 fail 238, R1: max 2.27681 fail 259 | node lam R1c2 1.97654 | V program Phi 9.6085 | cpu 58.7 VmHWM 470
+    B0 (fixed): R2 d1 max 2.29541 fail 259, node lam 2.06386
+1A kap 1/4    kap' 1/100  | node LP: 561 nodes, Phi 0.6472 + 9.0492 = 9.6963 (lam 1.00000) | R2 d1 fixed R1c2: max 3.17425 fail 342, R1: max 3.26234 fail 377 | node lam R1c2 2.68135 | cpu 10.7 VmHWM 470
+    B0 (fixed): R2 d1 max 3.25865 fail 365, node lam 2.77488
+1A kap 1/100  kap' 1/4    | node LP: 750 nodes, Phi 8.1605 + 7.3401 = 15.5005 (lam 0.99544) | R2 d1 fixed R1c2: max 1.05708 fail 12, R1: max 1.14786 fail 252 | node lam R1c2 0.94833 | cpu 14.0 VmHWM 470
+    B0 (fixed): R2 d1 max 1.13825 fail 222, node lam 0.94978

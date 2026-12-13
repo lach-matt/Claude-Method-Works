@@ -1,0 +1,26 @@
+1DA  evaluator W                  rule(all) th0.6875               pins (-20.47, -20.62) by closing/0 | same-floor th0.625                (-20.27, -20.62) | rule(adm) th0.6875 (-20.47, -20.62)
+1DA  evaluator W sweep            rule(all) th0.6875|sp=0.99       pins (-20.47, -20.62) by closing/0 | same-floor th0.625|sp=0.99        (-20.27, -20.62) | rule(adm) th0.6875|sp=0.99 (-20.47, -20.62)
+1DA  W/qm_                        rule(all) th0.625                pins (-21.61, -21.96) by s_*/0 | same-floor th0.625                (-21.61, -21.96) | rule(adm) th0.625 (-21.61, -21.96)
+1DA  W/qm_ sweep                  rule(all) th0.625|sp=0.99        pins (-21.61, -21.96) by s_*/0 | same-floor th0.625|sp=0.99        (-21.61, -21.96) | rule(adm) th0.625|sp=0.99 (-21.61, -21.96)
+1DA  W x 10^0.0499                rule(all) th0.625                pins (-20.27, -20.63) by s_*/0 | same-floor th0.625                (-20.27, -20.63) | rule(adm) th0.625 (-20.27, -20.63)
+1DA  W x 10^0.0499 sweep          rule(all) th0.625|sp=0.99        pins (-20.27, -20.63) by s_*/0 | same-floor th0.625|sp=0.99        (-20.27, -20.63) | rule(adm) th0.625|sp=0.99 (-20.27, -20.63)
+1DA  rule row only, W x 10^0.0499         row th0.6875               pins (-20.51, -20.66) by s_*/0 admissible True | printed pins met: rho_t False (slack -0.0366) f False (slack -0.0363) | A1 at targets all hold True
+1DA  rule row only, W x 10^0.0499 sweep   row th0.6875|sp=0.99       pins (-20.51, -20.66) by s_*/0 admissible True | printed pins met: rho_t False (slack -0.0366) f False (slack -0.0363) | A1 at targets all hold True
+1DA  rule row only, W x 10^0.6314         row th0.6875               pins (-21.09, -21.24) by s_*/0 admissible True | printed pins met: rho_t False (slack -0.6181) f False (slack -0.6178) | A1 at targets all hold True
+1DA  rule row only, W x 10^0.6314 sweep   row th0.6875|sp=0.99       pins (-21.09, -21.24) by s_*/0 admissible True | printed pins met: rho_t False (slack -0.6181) f False (slack -0.6178) | A1 at targets all hold True
+1DA  log10 qm_ [-1.3892687798349648]; log10(eps_cl/eps_*) per row th0.5 -0.015, th0.625 -0.049, th0.6875 -0.011, th0.75 -0.042, th0.8125 -0.034, th0.875 0.072, th1.0 0.230
+2Ds  evaluator W                  rule(all) th0.875                pins (-24.70, -24.70) by s_*/0 | same-floor th0.8125               (-24.66, -24.70) | rule(adm) th0.8125 (-24.66, -24.70)
+2Ds  evaluator W sweep            rule(all) th0.875|sp=0.9         pins (-24.70, -24.70) by s_*/0 | same-floor th0.8125|sp=0.95       (-24.66, -24.70) | rule(adm) th0.8125|sp=0.95 (-24.66, -24.70)
+2Ds  W/qm_                        rule(all) th0.875                pins (-26.22, -26.22) by s_*/0 | same-floor th0.8125               (-26.18, -26.22) | rule(adm) th0.8125 (-26.18, -26.22)
+2Ds  W/qm_ sweep                  rule(all) th0.875|sp=0.9         pins (-26.22, -26.22) by s_*/0 | same-floor th0.8125|sp=0.95       (-26.18, -26.22) | rule(adm) th0.8125|sp=0.95 (-26.18, -26.22)
+2Ds  log10 qm_ [-1.519989386358099]; log10(eps_cl/eps_*) per row th0.5 2.925, th0.625 2.029, th0.6875 1.627, th0.75 1.263, th0.8125 1.022, th0.875 1.000, th1.0 1.128
+1Ds  evaluator W                  rule(all) th0.75                 pins (-27.53, -27.70) by s_*/0 | same-floor th0.75                 (-27.53, -27.70) | rule(adm) th0.75 (-27.53, -27.70)
+1Ds  evaluator W sweep            rule(all) th0.75|sp=0.95         pins (-27.53, -27.70) by s_*/0 | same-floor th0.75|sp=0.95         (-27.53, -27.70) | rule(adm) th0.75|sp=0.95 (-27.53, -27.70)
+1Ds  W/qm_                        rule(all) th0.75                 pins (-29.17, -29.34) by s_*/0 | same-floor th0.75                 (-29.17, -29.34) | rule(adm) th0.75 (-29.17, -29.34)
+1Ds  W/qm_ sweep                  rule(all) th0.75|sp=0.95         pins (-29.17, -29.34) by s_*/0 | same-floor th0.75|sp=0.95         (-29.17, -29.34) | rule(adm) th0.75|sp=0.95 (-29.17, -29.34)
+1Ds  log10 qm_ [-1.639270688274142]; log10(eps_cl/eps_*) per row th0.5 1.805, th0.625 1.246, th0.6875 0.812, th0.75 0.716, th0.8125 0.710, th0.875 0.707, th1.0 1.764
+2DA  evaluator W                  rule(all) th0.75                 pins (-19.41, -19.53) by closing/0 | same-floor th0.75                 (-19.41, -19.53) | rule(adm) th0.75 (-19.41, -19.53)
+2DA  evaluator W sweep            rule(all) th0.75|sp=0.99         pins (-19.41, -19.53) by closing/0 | same-floor th0.75|sp=0.99         (-19.41, -19.53) | rule(adm) th0.75|sp=0.99 (-19.41, -19.53)
+2DA  W/qm_                        rule(all) th0.6875               pins (-20.31, -20.78) by s_*/0 | same-floor th0.6875               (-20.31, -20.78) | rule(adm) th0.6875 (-20.31, -20.78)
+2DA  W/qm_ sweep                  rule(all) th0.6875|sp=0.99       pins (-20.31, -20.78) by s_*/0 | same-floor th0.6875|sp=0.99       (-20.31, -20.78) | rule(adm) th0.6875|sp=0.99 (-20.31, -20.78)
+2DA  log10 qm_ [-1.2699862657770449]; log10(eps_cl/eps_*) per row th0.5 0.552, th0.625 -0.000, th0.6875 -0.029, th0.75 -0.009, th0.8125 -0.033, th0.875 0.038, th1.0 0.036

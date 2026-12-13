@@ -1,0 +1,2 @@
+selftest: round trip reference -> rule nodes -> reference, rows 0-1: max |difference| 6.54e-97 (expected ~1e-90)
+exit 0

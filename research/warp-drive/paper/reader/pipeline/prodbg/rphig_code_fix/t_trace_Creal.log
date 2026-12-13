@@ -1,0 +1,6 @@
+part Creal
+blocks: tB2 as rule wrote them
+C prodbg synthetic, (1,1): the recipe batch 53 of side A (12 cells, 8 of them in corner rectangles, 2 (t, sigma) boxes): gphi_cells 151.1 CPU-s (12.59 per cell); background 3.1; phic own 148.0; stages {'p_tables': 0.0, 'n_sup': 0.0, 'p_sup': 0.0, 'Side': 0.3, 'stage1': 51.3, 'stage2t': 96.2}; last cell_jets diag {'ncells': 64, 'strip_cells': 128, 't_poly': 0.13408333799999994, 't_blend': 1.824597298, 't_seed': 0.06982344300000021}; Gmax k3 277.1; peak RSS 1505 MB
+peak RSS 1505 MB
+[cpujob] exit 0, wall 694.9 s, cpu 151.5 s (user 112.6, sys 38.9), maxrss 1505 MB
+exit 0

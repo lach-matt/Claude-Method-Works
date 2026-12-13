@@ -1,0 +1,8 @@
+06:12:45 start validate
+06:12:50 start selftest
+06:14:24 start bnbw tau 1e-4
+06:14:34 start bnbw tau 1e-3
+06:14:42 start bnbw uv 1e-3
+06:14:51 part a done
+06:15:01 start wpfrun
+06:39:13 part w done

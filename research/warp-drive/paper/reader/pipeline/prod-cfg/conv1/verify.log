@@ -1,0 +1,7 @@
+2026-12-06T03:00:00Z start verify
+2026-12-06T03:11:50Z end verify rc=0
+cell cell_0000_0000.bin: a26fc2a7efe595c9 -> e725aa99f65f83b3; sha256 25732a07f6547520 -> 0a05ab2dad5b81db; 20226809 bytes
+cell_0000_0000.bin: production relabelled = recomputed under the new digest, byte for byte
+cell cell_0000_0001.bin: a26fc2a7efe595c9 -> e725aa99f65f83b3; sha256 fd1aea0a2597ec83 -> f322e2f4d974524a; 9655801 bytes
+cell_0000_0001.bin: production relabelled = recomputed under the new digest, byte for byte
+VDONE

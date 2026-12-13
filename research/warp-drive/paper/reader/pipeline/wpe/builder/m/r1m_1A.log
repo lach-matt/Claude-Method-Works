@@ -1,0 +1,2 @@
+1A SUB 2 MARGIN 1.01 points 3168 rows 69696 Phi_end (wu.a_o, wv.a_i) m: 9.32995 9.59850 | t: 9.27412 9.41296 ratio_o [0.9786, 1.0153] ratio_i [0.9144, 1.2094] cpu ray 28.9 total 30.4
+1A SUB 4 MARGIN 1.01 points 12527 rows 275594 Phi_end (wu.a_o, wv.a_i) m: 9.19837 9.74783 | t: 9.27412 9.41296 ratio_o [0.9637, 1.0065] ratio_i [0.9153, 1.2473] cpu ray 113.2 total 118.0

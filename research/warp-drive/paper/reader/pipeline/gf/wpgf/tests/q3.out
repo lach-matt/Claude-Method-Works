@@ -1,0 +1,21 @@
+== c00032 original 16:20:33
+orig cell 1000 lev 1 bits 0 elem [1, 2] box [[0.136751, 0.326204], [0.699949, 0.799934], [-1.0, -0.9375]]: failed 0, k3_1A 1.45913e+157 (hot threshold 21332.03), L ['4.668e+42', '1.225e+46', '3.28e+49', '1.07e+32', '1.891e+35', '3.438e+38', '6.414e+41', '1.579e+24', '1.561e+27', '1.62e+30'], 299.1 CPU-s []
+orig cell 1000 lev 1 bits 2 elem [1, 2] box [[0.136751, 0.326204], [0.799934, 0.899918], [-1.0, -0.9375]]: failed 1, k3_1A inf (hot threshold 21332.03), L ['inf', 'inf', 'inf', 'inf', 'inf', 'inf', 'inf', 'inf', 'inf', 'inf'], 66.1 CPU-s ['    cell [[0.13675129413604736, 0.3262042999267578], [0.799933671951294, 0.8999180793762207], [-1.0, -0.9375]] failed: TMK recip: range contains 0']
+orig cell 1000 lev 5 bits 2 elem [1, 2] box [[0.136751, 0.148592], [0.893669, 0.899918], [-1.0, -0.996094]]: failed 1, k3_1A inf (hot threshold 21332.03), L ['inf', 'inf', 'inf', 'inf', 'inf', 'inf', 'inf', 'inf', 'inf', 'inf'], 69.7 CPU-s ['    cell [[0.13675129413604736, 0.1485920548439026], [0.8936690092086792, 0.8999180793762207], [-1.0, -0.99609375]] failed: TMK recip: range contains 0']
+VmHWM 474 MB
+== c00032 fix 16:29:47
+fix batch cell 1000: k3_1A 1086.61 (cold), stored (c00032, original blend) inf; every letter <= stored: True
+fix batch cell 1001: k3_1A 1089.38 (cold), stored (c00032, original blend) inf; every letter <= stored: True
+fix batch cell 1002: k3_1A 1100.19 (cold), stored (c00032, original blend) inf; every letter <= stored: True
+fix batch cell 1003: k3_1A 1115.66 (cold), stored (c00032, original blend) inf; every letter <= stored: True
+fix batch cell 1004: k3_1A 1133.33 (cold), stored (c00032, original blend) inf; every letter <= stored: True
+fix batch cell 1005: k3_1A 1151.96 (cold), stored (c00032, original blend) inf; every letter <= stored: True
+fix batch cell 1006: k3_1A 1171.48 (cold), stored (c00032, original blend) inf; every letter <= stored: True
+fix batch cell 1007: k3_1A 1194.52 (cold), stored (c00032, original blend) inf; every letter <= stored: True
+fix batch 1000..1007: failed 0, 400.0 CPU-s (50.0 per cell) []
+fix cell 1000 lev 1 bits 2 elem [1, 2] box [[0.136751, 0.326204], [0.799934, 0.899918], [-1.0, -0.9375]]: failed 0, k3_1A 1055.68 (cold threshold 21332.03), L ['0.09963', '1.757', '26.17', '0.009118', '0.1148', '2.025', '30.17', '0.005633', '0.04195', '0.4863'], 280.7 CPU-s []
+fix cell 1000 lev 5 bits 2 elem [1, 2] box [[0.136751, 0.148592], [0.893669, 0.899918], [-1.0, -0.996094]]: failed 0, k3_1A 1047.5 (cold threshold 21332.03), L ['0.05018', '1.511', '19.94', '0.005268', '0.01356', '1.745', '23.15', '0.00421', '0.005693', '0.07177'], 286.7 CPU-s []
+VmHWM 642 MB
+== end 16:50:01
+
+[run.sh] rc 0 cpu 1403.1 s wall 1768 s maxrss 642 MB

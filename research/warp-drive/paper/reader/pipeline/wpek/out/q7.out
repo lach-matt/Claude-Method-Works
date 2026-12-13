@@ -1,0 +1,5 @@
+12-11 16:03:30 chk_inputs rc 0 cpu_s 0.6 wall 2 VmHWM_MB 62 maxrss_children_MB 100
+12-11 16:04:35 an7_1A_c2p rc 0 cpu_s 21.3 wall 65 VmHWM_MB 262 maxrss_children_MB 262
+12-11 16:05:46 an7_2A_c2p rc 0 cpu_s 21.2 wall 71 VmHWM_MB 263 maxrss_children_MB 263
+12-11 16:21:13 vk_1A rc 0 cpu_s 278.7 wall 927 VmHWM_MB 263 maxrss_children_MB 263
+12-11 16:38:05 kap_1A rc 0 cpu_s 315.7 wall 1012 VmHWM_MB 470 maxrss_children_MB 470

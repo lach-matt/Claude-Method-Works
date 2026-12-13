@@ -1,0 +1,49 @@
+--- wpdp/run/worker.sh
++++ wpdp/run/worker.sh
+@@ -7,6 +7,9 @@
+ #   env:   WPD_NICE (10), WPD_AUTOGROUP (10), WPD_MINFREE_MB (4000), WPD_CHUNK_TIMEOUT (14400 s), WPD_MEMLIM_MB (2400, per
+ #          process).  WPD_NICE is added to the nice of the shell that ran wpd_run.sh; WPD_AUTOGROUP is the nice of the
+ #          worker's own autogroup (its session), which is what the scheduler weighs against other sessions.
++#   WP-L4: also L4 (Lambda_4 of a chunk) and CF (a slice of C_f's inputs) jobs, which next hands out after every letters
++#          and G^rho job (by default only once the letters are DONE); their claims are RUN/claims/l4_Lxx/cNNNNN and
++#          RUN/claims/cf/el_I_J
+ set -u
+ RUN=$1; WID=$2
+ W=$(cd "$(dirname "$0")/.." && pwd)
+@@ -55,6 +58,36 @@
+       [ $rc -eq 0 ] && rm -rf $CL
+       [ $rc -ne 0 ] && log "gphi ($I,$J) given up (rc=$rc): its claim is kept"
+       ;;
++    L4)                                                          # WP-L4: Lambda_4, Lambda^R_4 of one letters chunk
++      LEV=$2; CH=$3; CL=$RUN/claims/$(printf 'l4_L%02d/c%05d' $LEV $CH)
++      echo "$$ $(date -u +%FT%TZ)" > $CL/worker 2>/dev/null
++      B=0; rc=1
++      for try in 1 2 3; do
++        if [ $B -gt 0 ]; then BA="--batch $B"; else BA=""; fi
++        timeout $CTO nice -n $NICE $PY l4 $RUN $LEV $CH $BA >> $LOG 2>&1; rc=$?
++        [ $rc -eq 0 ] && break
++        if [ $rc -eq 3 ]; then
++          cur=$B; [ $cur -eq 0 ] && cur=$(python3 -c "import json;print(json.load(open('$RUN/config.json'))['l4']['batch'])")
++          B=$(( cur / 2 )); [ $B -lt 1 ] && B=1
++          log "l4 L$LEV/$CH over the memory limit: retry with batch $B"
++        else
++          log "l4 L$LEV/$CH failed rc=$rc (try $try)"; sleep 30
++        fi
++      done
++      [ $rc -ne 0 ] && log "l4 L$LEV/$CH given up after 3 tries (rc=$rc): its claim is kept; see the log, then remove $CL and start again"
++      [ $rc -eq 0 ] && rm -rf $CL
++      ;;
++    CF)                                                          # WP-L4: C_f's inputs, one slice of batches of element (I,J)
++      I=$2; J=$3; CL=$RUN/claims/cf/el_${I}_${J}; rc=1
++      for try in 1 2 3; do                                       # checkpointed per batch: a retry resumes
++        timeout ${WPD_CF_TIMEOUT:-0} nice -n $NICE $PY cf $RUN $I $J >> $LOG 2>&1; rc=$?
++        [ $rc -eq 0 ] && break
++        [ $rc -eq 3 ] && { log "cf ($I,$J) over the memory limit: given up (the checkpoint fixes the batch size)"; break; }
++        log "cf ($I,$J) failed rc=$rc (try $try): resuming"; sleep 30
++      done
++      [ $rc -eq 0 ] && rm -rf $CL                                # a finished slice: next hands the element out again until it is written
++      [ $rc -ne 0 ] && log "cf ($I,$J) given up (rc=$rc): its claim is kept"
++      ;;
+     REFINE)
+       LEV=$2
+       nice -n $NICE $PY refine $RUN $LEV >> $LOG 2>&1; rc=$?

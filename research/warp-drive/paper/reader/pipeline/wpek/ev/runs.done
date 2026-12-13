@@ -1,0 +1,56 @@
+14:41:08 started 1 4 -2.0 q_dDK 1e-05 _R1c2p [TH=0.6875 TH2=0.03 SB=3e-4 SPL=0.99 EXTRA=WPE_PHI=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpe/r1/phi_1A_c2p.npz WPE_PHIMODE=tau] avail 11758 MB
+14:41:08 pid 7495 1 4 -2.0 q_dDK_R1c2p
+14:45:00 end 1 4 -2.0 q_dDK_R1c2p rc 0 peakRSS_MB 1056
+14:45:00 chain done R1c2p
+14:45:00 started 1 4 -2.0 q_dDK 1e-05 _B0 [TH=0.6875 TH2=0.03 SB=3e-4 SPL=0.99 EXTRA=WPE_PHI=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpek/r/phi_1A_B0.npz WPE_PHIMODE=tau] avail 11759 MB
+14:45:00 pid 8653 1 4 -2.0 q_dDK_B0
+14:48:32 end 1 4 -2.0 q_dDK_B0 rc 0 peakRSS_MB 1055
+14:48:32 chain done B0
+14:48:32 started 1 4 -2.0 q_dDK 1e-05 _B0x [TH=0.6875 TH2=0.03 SB=3e-4 SPL=0.99 EXTRA=WPE_PHI=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpek/r/phi_1A_B0x.npz WPE_PHIMODE=tau] avail 11745 MB
+14:48:32 pid 9095 1 4 -2.0 q_dDK_B0x
+14:51:44 end 1 4 -2.0 q_dDK_B0x rc 0 peakRSS_MB 1056
+14:51:44 chain done B0x
+15:11:50 started 1 4 -2.0 q_dDK 1e-05 _K2 [TH=0.6875 TH2=0.03 SB=3e-4 SPL=0.99 EXTRA=WPE_PHI=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpek/r/phi_1A_K2.npz WPE_PHIMODE=tau] avail 11830 MB
+15:11:50 pid 11604 1 4 -2.0 q_dDK_K2
+15:16:13 end 1 4 -2.0 q_dDK_K2 rc 0 peakRSS_MB 1056
+15:16:13 chain done K2
+15:49:35 started 2 4 -2.0 q_dDK 3e-05 _V0 [TH=0.75 TH2=0.01 SB=1e-4 SPL=0.99 EXTRA=WPE_PHI=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpek/r/phi_2A_V0.npz WPE_PHIMODE=tau] avail 11276 MB
+15:49:35 pid 15121 2 4 -2.0 q_dDK_V0
+15:55:59 end 2 4 -2.0 q_dDK_V0 rc 0 peakRSS_MB 1056
+15:55:59 chain done V0
+15:55:59 started 2 4 -2.0 q_dDK 3e-05 _V0x [TH=0.75 TH2=0.01 SB=1e-4 SPL=0.99 EXTRA=WPE_PHI=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpek/r/phi_2A_V0x.npz WPE_PHIMODE=tau] avail 11210 MB
+15:55:59 pid 16418 2 4 -2.0 q_dDK_V0x
+16:01:33 end 2 4 -2.0 q_dDK_V0x rc 0 peakRSS_MB 1056
+16:01:33 chain done V0x
+16:38:52 started 2 4 -2.0 q_dDK 3e-05 _V0c [TH=0.75 TH2=0.01 SB=1e-4 SPL=0.99 EXTRA=WPE_PHI=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpek/r/phi_2A_V0c.npz WPE_PHIMODE=tau] avail 11309 MB
+16:38:52 pid 21424 2 4 -2.0 q_dDK_V0c
+16:44:36 end 2 4 -2.0 q_dDK_V0c rc 0 peakRSS_MB 1055
+16:44:36 chain done V0c
+17:19:25 started 1 4 -1.1 q_dDK 1e-06 _V0 [TH=0.75 TH2=0.1 SB=1e-3 SPL=0.95 EXTRA=WPE_PHI=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpek/r/phi_1S_V0.npz WPE_PHIMODE=tau] avail 11060 MB
+17:19:25 pid 24778 1 4 -1.1 q_dDK_V0
+17:29:41 end 1 4 -1.1 q_dDK_V0 rc 0 peakRSS_MB 1846
+17:29:41 chain done V0
+17:29:41 started 1 4 -1.1 q_dDK 1e-06 _V0x [TH=0.75 TH2=0.1 SB=1e-3 SPL=0.95 EXTRA=WPE_PHI=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpek/r/phi_1S_V0x.npz WPE_PHIMODE=tau] avail 11121 MB
+17:29:41 pid 25687 1 4 -1.1 q_dDK_V0x
+17:39:48 end 1 4 -1.1 q_dDK_V0x rc 0 peakRSS_MB 1846
+17:39:48 chain done V0x
+18:15:52 started 2 4 -1.1 q_dDK 3e-06 _V0 [TH=0.875 TH2=0.03 SB=1e-4 SPL=0.9 EXTRA=WPE_PHI=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpek/r/phi_2S_V0.npz WPE_PHIMODE=tau] avail 11599 MB
+18:15:52 pid 29198 2 4 -1.1 q_dDK_V0
+18:25:38 end 2 4 -1.1 q_dDK_V0 rc 0 peakRSS_MB 1846
+18:25:38 chain done V0
+18:25:38 started 2 4 -1.1 q_dDK 3e-06 _V0x [TH=0.875 TH2=0.03 SB=1e-4 SPL=0.9 EXTRA=WPE_PHI=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpek/r/phi_2S_V0x.npz WPE_PHIMODE=tau] avail 11639 MB
+18:25:38 pid 30028 2 4 -1.1 q_dDK_V0x
+18:36:15 end 2 4 -1.1 q_dDK_V0x rc 0 peakRSS_MB 1846
+18:36:15 chain done V0x
+19:06:57 started 2 4 -2.0 q_dDK 3e-05 _K2 [TH=0.75 TH2=0.01 SB=1e-4 SPL=0.99 EXTRA=WPE_PHI=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpek/r/phi_2A_K2.npz WPE_PHIMODE=tau] avail 11883 MB
+19:06:57 pid 32722 2 4 -2.0 q_dDK_K2
+19:12:21 end 2 4 -2.0 q_dDK_K2 rc 0 peakRSS_MB 1056
+19:12:21 chain done K2
+19:12:23 started 1 4 -1.1 q_dDK 1e-06 _V0c [TH=0.75 TH2=0.1 SB=1e-3 SPL=0.95 EXTRA=WPE_PHI=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpek/r/phi_1S_V0c.npz WPE_PHIMODE=tau] avail 11181 MB
+19:12:23 pid 820 1 4 -1.1 q_dDK_V0c
+19:22:20 end 1 4 -1.1 q_dDK_V0c rc 0 peakRSS_MB 1846
+19:22:20 chain done V0c
+19:22:22 started 2 4 -1.1 q_dDK 3e-06 _V0c [TH=0.875 TH2=0.03 SB=1e-4 SPL=0.9 EXTRA=WPE_PHI=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpek/r/phi_2S_V0c.npz WPE_PHIMODE=tau] avail 11311 MB
+19:22:22 pid 2022 2 4 -1.1 q_dDK_V0c
+19:32:19 end 2 4 -1.1 q_dDK_V0c rc 0 peakRSS_MB 1846
+19:32:19 chain done V0c
