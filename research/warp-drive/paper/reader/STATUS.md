@@ -753,7 +753,9 @@ obligation u⁺ < −1 is proved. None of it is yet proved over N₁: 17 x-nodes
 proved enclosure needs a resolved cover (prepared, about 1.6 CPU-h, not started) and a tail bound. The hierarchy Ξ₁…Ξ₄
 is not built (its operator needs about a day); estimated, it sits 13 to 21 decades below S-DATA's budget. It reports K̄₁
 as the seed's own value, where R-S-DATA asked for ĝ's; the reader is to settle that. Its reader R-WP-DN1 started at
-05:46 UTC.
+05:46 UTC. p1A wrote element (2,2)'s 𝒢^Φ record at 06:14 UTC (𝒢^ρ ≤ 48.6703, 15,305 CPU-s), so all four elements now
+have their records: 10.5557 for (1,1), 5.59207 for (1,2), 100.323 for (2,1) and 48.6703 for (2,2). R-WP-I was told, and
+is to include (2,2)'s ϱ_ij in its figures. Level 0 stood at 87 of 96 chunks.
 
 The runs:
 - The reference rerun s1C_r (layout B, M = 184): 20 of 30 columns done (the twentieth at 10:18 UTC on 2026-12-12, with
