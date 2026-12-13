@@ -777,7 +777,9 @@ at 06:36 UTC from R-WP-DN1's specification: WP-DN2 builds the proved cover over 
 Chebyshev nodes, the complex-x tail, Taylor models in v, the truncation majorant, the norms in a regular form) and
 WP-DN3 the hierarchy Ξ₁…Ξ₄ by the defect method (the eight-function operator, its coefficients and sources, a
 development with x-jets to order 7), with an interface between them so that WP-DN2's enclosures replace WP-DN3's grid
-maxima.
+maxima. p1A finished level 0 at 06:48 UTC (96 of 96 chunks): under 'thr' 320 of the 2,880 leaves are hot, with K₃ ≤
+2.60·10⁷ on level 0, and level 1 was written with 2,560 cells (80 chunks, about 7 hours on two workers at level 0's
+rate). The strip contraction is measured on level 1 when its chunks are done.
 
 The runs:
 - The reference rerun s1C_r (layout B, M = 184): 20 of 30 columns done (the twentieth at 10:18 UTC on 2026-12-12, with
