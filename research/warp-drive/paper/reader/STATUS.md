@@ -726,6 +726,17 @@ The runs:
   each, the agents' jobs sharing the rest), as the author's decision that the two share the cores intends, and later
   segments start the same way.
 
+**Live preview (2026-12-13, 04:19 UTC).** At the author's request the paper is readable as it is written, without a PDF
+build: https://claude.ai/artifact/JBYXPMtudo2pGG4ycnKr9d (private to the author). render/preview.py numbers and resolves
+each chapter exactly as assemble.py does, converts only the chapters whose text changed with pandoc, links every
+cross-reference and anchors every label, and marks each block changed since the last publish (renumbering alone is not a
+change), keeping the previous text and removal markers for 14 days; render/preview.html is the page. First publish at
+commit 1699697a: 62 parts and chapters, 5,511 labels, 0 unresolved, 13.7 MB. After every commit that touches chapters/:
+run python3 render/preview.py S/preview/site S/preview/state (S the scratchpad; about a minute when one chapter
+changed), then republish S/preview/site/index.html with root S/preview/site and files set to the list the builder prints
+last (index.html itself excluded). The state is in the scratchpad; if it is lost the builder starts afresh and only the
+change marks reset.
+
 **Done since 13:35.** R-PREFLIGHT (notes/reviews/R-PREFLIGHT.md): confirmed with the fixed copy, adopted as
 notes/reports/PREFLIGHT.md; three major findings, all on (1, D_A). PREFLIGHT's faces on τ-slabs missed the inner face's
 corner and used φ(u, v); the text's faces lower f by 0.071 decades more (rule row −21.20 / −20.95). Its 𝒢^Φ were node

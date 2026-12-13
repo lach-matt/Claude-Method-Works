@@ -13,6 +13,7 @@
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#1a1a19);--ink:light-dark(#111111,#ecebe6);--soft:light-dark(#5b5b57,#a9a8a1);--plane:light-dark(#ecece8,#262624);--bar:light-dark(#cfcfca,#44443f);--rule:light-dark(#d8d8d4,#3a3a36);--mark:#ffe600;--markbg:light-dark(#fff7b3,#3b3712);--code:light-dark(#f6f6f2,#222220)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
 html{scroll-padding-top:16px}
 body{background:var(--bg);color:var(--ink);font:17px/1.6 'STIX Two Text','Noto Sans Math',Georgia,serif;margin:0;overflow-x:clip}
 .ui,button,select,summary,.toc,.meta,.cap,.nav,.chip{font-family:'Hanken Grotesk',system-ui,sans-serif}
@@ -111,7 +112,7 @@ const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','De
 const fmt=t=>t?`${+t.slice(8,10)} ${MON[+t.slice(5,7)-1]} ${t.slice(0,4)}, ${t.slice(11,16)} UTC`:'';
 const kb=n=>n>=1e6?(n/1e6).toFixed(1)+' MB':Math.round(n/1e3)+' KB';
 const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
-let man=null,labels={},cur=null,since='',mode='latest',visitT=null,marks=[],mi=-1;
+let first=true,man=null,labels={},cur=null,since='',mode='latest',visitT=null,marks=[],mi=-1;
 const cache=new Map();
 
 async function getJSON(url,onp){
@@ -142,7 +143,8 @@ function drawMap(){
   const ch=man.chapters;
   $('map').innerHTML=ch.map((c,i)=>`<button role="listitem" data-i="${i}" style="flex-grow:${c.bytes}" class="${isChanged(c)?'c':''}${c.key===cur?' cur':''}" aria-label="${esc(label(c)+': '+c.title)}"></button>`).join('');
   const groups=[];for(const c of ch){const g=c.num?(/^[A-Z]$/.test(c.num)?'App.':(c.part?c.part.num:'')):'';const l=groups[groups.length-1];if(l&&l.g===g)l.n+=c.bytes;else groups.push({g,n:c.bytes})}
-  $('parts').innerHTML=groups.map(g=>`<span style="flex-grow:${g.n}">${esc(g.g)}</span>`).join('');
+  const tot=groups.reduce((s,g)=>s+g.n,0);
+  $('parts').innerHTML=groups.map(g=>`<span style="flex-grow:${g.n}">${g.n/tot>0.03?esc(g.g):''}</span>`).join('');
 }
 function capFor(c){return `<b>${esc(label(c))}. ${esc(c.title)}</b> · ${kb(c.bytes)}${c.changed?' · last changed '+esc(fmt(c.changed)):''}`}
 function drawToc(){
@@ -205,7 +207,8 @@ async function open(key,target){
   }
   const el=target&&document.getElementById(target);
   if(el){el.scrollIntoView({block:'start'});const b=el.closest('p,pre,li,h2,h3,h4,table,blockquote');if(b){b.classList.add('hit');setTimeout(()=>b.classList.remove('hit'),2400)}}
-  else if(!target)scrollTo(0,$('text').getBoundingClientRect().top+scrollY-80);
+  else if(!target&&!first)scrollTo(0,$('text').getBoundingClientRect().top+scrollY-80);
+  first=false;
 }
 function route(){
   const h=decodeURIComponent(location.hash.slice(1));
