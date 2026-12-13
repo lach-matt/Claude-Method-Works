@@ -97,6 +97,28 @@ question, criterion and stop, its result deciding whether the next one runs.
 Asked whether seed 1 on D* should be computed and certified too (under the rule it is a question of cost, not of reach),
 the author: "Yes, include it". So all three cases are certified: seed 1 on D_A and on D*, seed 2 on D*.
 
+## 2026-12-13: E's enclosures here, no D* references or pilots, the statement on the background, double-null parked
+
+Asked for the decisions the outstanding work needs (SCOPE-W's C7 and C10, notes/reports/SCOPE-W.md; SCOPE-P's budget,
+notes/reports/SCOPE-P.md, both the readers' fixed copies), the author chose the coordinator's recommendation on each:
+
+- **E's enclosures run on this machine.** The rate test's inputs for (1, D_A) are proved by enclosures on the rate
+  test's own cells (SCOPE-P's route (b)), about 1,100 to 1,400 CPU-hours at the central estimate (390 to 4,100 in
+  all), starting once their driver (WP-E2) has been read and the reference rerun frees its cores, about 17 December;
+  E, F and G together finish about 1 to 5 January at the central figure (estimated).
+- **The D* reference reruns and the D* pilots are not run** (C7). Each D* production chooses p from its own
+  certificates afterwards, at one further S5 run per candidate p. This saves about 150 to 180 core-hours and gives up
+  an early warning near u = −10 and a cross-check against the quad-double reference that no proof uses.
+- **The continuation statement concludes about the background and the vacuum family** (C10 (b)), with the
+  approximant ĝ an instrument of the proof, not the subject of the conclusion. A result on D* then restricts to D_A
+  (D^κ(D_A) ⊂ D^κ(D*)). The statement is written as a new theorem or corollary in sec:tl5-beyond, with the remarks
+  that now say no existence is claimed beyond the strip, and chapter 01's sentence, brought into line; it is merged only
+  when the certificates it rests on are complete.
+- **The double-null form is not claimed now** (C10 (c)), so thm:tl5-dn's hypotheses for each ĝ are not an obligation
+  of this paper. The author is not sure whether the warp work will need it, so the work is parked, not dropped: it is
+  to be made identifiable and resumable from the repository, by the warp session or by this one, with everything a
+  fresh instance needs to take it up (notes/parked/DOUBLE-NULL.md).
+
 ## 2026-12-12: the weights of the energy identity are functions of (u, v)
 
 The text takes the weights z and z̲ of the energy identity to be functions of (u, v) (def:tl5-hf-current), and the

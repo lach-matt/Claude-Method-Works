@@ -545,7 +545,17 @@ stored upper ends contract per level, child against parent and against the point
 own K₃ pass writes level 1 under its roughly 330 hot leaves, and one planner level on about 20 named leaves under the
 cells that decide E, F and G (about 3.5 CPU-h) closes the rest.
 
-**Running (2026-12-13, 02:11 UTC).** SCOPE-P, a scoping analyst started at 22:45 UTC, handed back at 00:54 UTC
+**Running (2026-12-13, 03:49 UTC).** The author decided at 03:46 UTC (notes/DECISIONS.md, the entry of 2026-12-13): E's
+enclosures run on this machine (about 1,100 to 1,400 CPU-h central, from about 17 December once WP-E2's driver is read
+and the reference frees its cores); the D* reference reruns and pilots are not run, each D* production choosing p from
+its own certificates at one further S5 run per candidate (C7); the continuation statement concludes about the background
+and the vacuum family, ĝ being an instrument of the proof (C10 (b)); and the double-null form is not claimed now but
+parked, identifiable and resumable from the repository by the warp session or by this one (notes/parked/DOUBLE-NULL.md,
+a placeholder until the full document is confirmed). Two agents started at 03:48 UTC on those decisions: P-CONT, a
+writer, drafts the continuation statement, its full proof and every site it changes, with the markers it rests on, to be
+merged only when they close; S-DN, a scoping analyst, writes the double-null parking document (the statement it would
+add, thm:tl5-dn's hypotheses per case and which are met, method and cost, the artefacts a resumption needs and where
+they are kept, the steps). SCOPE-P, a scoping analyst started at 22:45 UTC, handed back at 00:54 UTC
 (notes/reports/SCOPE-P.md, the reader's fixed copy; notes/reviews/R-SCOPE-P.md: CONFIRMED WITH THE FIXED COPY, 3 M, 6 m,
 7 n, at 01:46 UTC). Its main finding: at level 0 the leaves on either side of the seam between elements (1, 1) and (1,
 2), hot under K₃, set 𝔰₁, carry all of G's rise and, through the one global scale of 𝔲₁ that WPF chooses, all of F's; if
