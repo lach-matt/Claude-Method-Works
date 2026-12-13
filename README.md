@@ -29,3 +29,10 @@ caches, pilot and test data, all regenerable), and the reference run's 2 GB chec
 - `prodprep/`: the production's scripts (prod/), configs and notes; `run_s1A/` holds the logs only.
 - `bsolv/s1C_r/`: the reference rerun's config and log (14 of 30 columns at 19:37 UTC). Its checkpoint `s1C.ckpt`
   (2.03 GB) is not here: the disk could not hold a second copy.
+
+## Runs stopped on 2026-12-13 (the edition concluded and published)
+
+By the author's decision of 2026-12-13 the three runs still going were stopped and their states saved here:
+
+- `scratch/wpdp-p1A/`: the WP-D jets pass on production's ĝ of (1, D_A), stopped at 08:03 UTC with level 0 done and
+  level 1 at 12 of 80 chunks; one tar in 95 MB parts with its code and frozen modules. Its README says how to resume.
