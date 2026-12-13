@@ -722,7 +722,14 @@ CONFIRMED WITH THE FIXED COPY (notes/reviews/R-S-DN.md; 0 M, 9 m, 13 n), adopted
 (md5 718e6331), replacing the placeholder. The corollary is true under its hypothesis, the measurement reproduces byte
 for byte, and the shortfall is robust (about 13 decades for (1, D_A), more than 100 for D*). The copy corrects the
 storage table to pipeline/ and notes/parked/dn/, names the collar and ε_* among the corollary's hypotheses, and says the
-double-null module must run on a copy of the store, not on the main line's.
+double-null module must run on a copy of the store, not on the main line's. WP-PROV2 handed back by 05:17 UTC
+(notes/reports/WP-PROV2.md, md5 18e0a7e4; the new provider copy S/wpprov2/prov_p1A2, code.md5 50e9f35f over 240 files):
+one exact 𝔰₁ in a file that F, W-L2 and G read (F and G reproduce their earlier figures bit for bit at the dump's 𝔰₁; G
+refuses another 𝔰₁ until SLAB-G is changed), H bound to F's and G's outputs by digest, a precheck at DONE.json, an
+engine check that accepts the first 24 chunks (written before WP-GF's fix, all on element (1,1) with no residue cells),
+W-L2's final W through the provider (FLOAT, deep figure 11.688, 0.63 decade below F's W; its final query not reached), a
+read-only tool for the strip contraction on level 1, and refine-named tested on a pilot up to writing level 1 (its
+level-1 chunks, about 2,100 CPU-s, not computed). Its reader R-WP-PROV2 started at 05:18 UTC.
 
 The runs:
 - The reference rerun s1C_r (layout B, M = 184): 20 of 30 columns done (the twentieth at 10:18 UTC on 2026-12-12, with
