@@ -1,0 +1,8 @@
+drwxr-xr-x root/root         0 2026-12-13 03:21 s1C_r/
+-rw-r--r-- root/root         0 2026-12-12 04:36 s1C_r/run.out
+-rw-r--r-- root/root        60 2026-11-30 16:18 s1C_r/s1C.log.aborted
+-rw-r--r-- root/root   3545064 2026-11-30 16:14 s1C_r/c_28_30_184.bin
+-rw-r--r-- root/root     14836 2026-12-13 03:21 s1C_r/s1C.log
+-rw-r--r-- root/root 2101893602 2026-12-13 03:21 s1C_r/s1C.ckpt
+-rw-r--r-- root/root        846 2026-12-12 04:36 s1C_r/s1C.cfg
+-rwxr-xr-x root/root     348976 2026-11-30 16:14 solver_qd_fix
