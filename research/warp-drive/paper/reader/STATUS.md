@@ -15,7 +15,10 @@ adopted as notes/reports/WP-PROV2.md, its fixed code untested in S/rwpprov2/code
 Ξ_k computed (notes/reports/WP-DN3.md); WP-DN2, PARTIAL: the validated development over N₁ built, nothing proved
 (notes/reports/WP-DN2.md). The message to WP-E2 was refused by the session's permission check, so WP-E2, the jets pass
 p1A (level 1 at chunk 7 of 80) and the reference rerun s1C_r (23 of 30 columns) run on until the author confirms
-stopping them; the preservation of the agents' directories and run states, and the final build, follow that.
+stopping them; the preservation of the agents' directories and run states follows that. Final build of the concluded
+edition (2026-12-13, 07:49 UTC): the front matter's date set to December 2026, PAPER.md rebuilt (md5 c20dcebe, 5,511
+labels, 0 problems; lint.py --paper 0 hits), the PDF rendered at 2,454 A4 pages
+(pdf/FIVE-DIMENSIONAL-VAIDYA-READERS-EDITION.pdf, md5 1a634192).
 
 **Final build (2026-11-20).** Every chapter CONFIRMED. PAPER.md assembled (4,579 labels, 0 problems; paper lint 0 hits; md5 ed137936047ddf5c5bd45a2fe9fe4fa3); PDF 1,948 A4 pages, no element over the measure, committed as research/warp-drive/paper/pdf/FIVE-DIMENSIONAL-VAIDYA-READERS-EDITION.pdf.
 
