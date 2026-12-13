@@ -97,6 +97,31 @@ question, criterion and stop, its result deciding whether the next one runs.
 Asked whether seed 1 on D* should be computed and certified too (under the rule it is a question of cost, not of reach),
 the author: "Yes, include it". So all three cases are certified: seed 1 on D_A and on D*, seed 2 on D*.
 
+## 2026-12-13: published on the author's site after a full audit; the three runs stopped
+
+The author wrote, on 2026-12-13 at about 07:52 UTC (verbatim):
+
+> "And when the paper finishes and audits are complete and repairs are made, it will need to be placed on my website
+> amongst the rest of the papers with any subsequent updates that including sitemap that may need to be submitted"
+
+Asked four questions at about 07:57 UTC, the author chose:
+
+- **Audit depth: "Add a full re-read".** Besides the targeted audits already started (the references, PUB-REF; the
+  abstract, introduction, theorem chapter and scope against the merged text, PUB-FRONT; the site's own guard, measured
+  clean), every chapter is read again, referee-style, by new independent readers, and every finding is triaged and
+  repaired through the writer and reader steps before the paper is rebuilt and published.
+- **Sitemap: "Paper pages + sitemap".** Every paper on the site, all sixteen, gets a static page of its own (title,
+  abstract, PDF, a link into the interactive reading, the citation tags scholarly indexes read), and a sitemap lists
+  those pages, the home page and the PDFs. The site's in-page addresses are not indexed by search engines, so without
+  the pages a sitemap could list only the home page and the PDFs. Submitting the sitemap (Search Console and the like)
+  is done by the author from their own accounts.
+- **Release: "From the repository".** The site reads the paper and its PDF from the repository, recording their md5
+  and last commit, as for the hierarchy-law paper; no copy is released to the Drive folder first.
+- **The three runs: "Stop and preserve".** The vertex-bound agent WP-E2, the jets pass p1A and the reference rerun s1C_r
+  stop at their checkpoints, and their directories and run states move into the repository (large files to the
+  checkpoint branch in parts, as on 2026-12-11), indexed in OPEN-WORK.md. This answers the confirmation the entry
+  below waited for.
+
 ## 2026-12-13: the edition concludes at its merged text; the open work is indexed
 
 The author wrote, on 2026-12-13 before 07:30 UTC, after the warp session's answer (notes/reports/WARP-553.md) and a
