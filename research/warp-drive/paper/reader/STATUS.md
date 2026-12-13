@@ -772,7 +772,12 @@ the reported 0.0731483 is the theorem's quantity evaluated with ĝ's fields, a g
 K̄₁ ≤ 0.11 follows from lem:tl5-xt-k1 at no extra cost. The cheapest proved route over N₁ encloses the field errors on
 at least 185 Chebyshev x-nodes with an analytic tail from complex-x developments, Taylor models in v and a majorant for
 the truncation: about a day to build and 2–2.5 CPU-h per seed. The hierarchy needs x-jets to order 7 and its demand at
-(1, D_A) is 2.0·10⁻¹⁷ at k = 1 to 6.3·10⁻¹⁰ at k = 4, with the crude estimates 23–24 decades under.
+(1, D_A) is 2.0·10⁻¹⁷ at k = 1 to 6.3·10⁻¹⁰ at k = 4, with the crude estimates 23–24 decades under. Two builders started
+at 06:36 UTC from R-WP-DN1's specification: WP-DN2 builds the proved cover over N₁ (field errors on at least 185
+Chebyshev nodes, the complex-x tail, Taylor models in v, the truncation majorant, the norms in a regular form) and
+WP-DN3 the hierarchy Ξ₁…Ξ₄ by the defect method (the eight-function operator, its coefficients and sources, a
+development with x-jets to order 7), with an interface between them so that WP-DN2's enclosures replace WP-DN3's grid
+maxima.
 
 The runs:
 - The reference rerun s1C_r (layout B, M = 184): 20 of 30 columns done (the twentieth at 10:18 UTC on 2026-12-12, with
