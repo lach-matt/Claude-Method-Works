@@ -1,0 +1,306 @@
+COMPARATIVE MATHEMATICAL-PHYSICAL FRAMEWORK The Positivity-Invariant Relational Manifold (PIRM): A Structural Index and Consistency Ledger Across Positive Geometries, Dual-Basis Bookkeeping, and Multi-Language Closures
+
+Author: Matthew Lach | Affiliation: Independent Researcher | Date: December 3, 2026
+
+ABSTRACT
+
+Positive geometry studies positive regions (X, X≥0)—such as convex polytopes, associahedra, the positive Grassmannian, moduli spaces ℳ0,n+, accordiohedra, cyclohedra, Stokes polytopes, amplituhedra, cosmological polytopes, and tropical or convex positive spaces—and associates canonical differential forms Ω(X, X≥0) with their boundary and residue structure. In specific settings, such as planar scattering or triangulations of cosmological polytopes, geometric positivity and physical consistency conditions (such as factorization, locality or unitarity within a sector, or correspondence across expansion schemes) align closely. However, different positive geometries have distinct definitions, domains, and open problems, and geometric or algebraic regularity alone does not establish dynamical laws or empirical selection. This paper presents the Positivity-Invariant Relational Manifold (PIRM) as a comparative structural index and consistency ledger rather than a cipher or a physical law generator. Anchored in two separate works—Lach (2026a), Dynamical and Law-Deduced Hierarchy of the 26 Dimensionless Fundamental Constants (V13.1), and Lach (2026b), The Hierarchy Law of Mathematical Languages—PIRM organizes eight positive geometry windows (W1–W8) and enforces four verification checks (VC-01 through VC-04) separating algebraic bookkeeping and basis shifts from physical dynamics, projection limits, and empirical adjudication.
+
+Keywords: positive geometry, canonical forms, Positivity-Invariant Relational Manifold (PIRM), structural index, consistency ledger, associahedron, amplituhedron, cosmological polytopes, dual-basis invariance, closure operators, non-k-determinacy, empirical adjudication
+
+1\. Introduction: Scope and Comparative Purpose
+
+Positive geometry frames physical observables—including scattering amplitudes and cosmological wavefunction integrands—through positive spaces (X, X≥0) equipped with canonical forms Ω(X, X≥0) whose poles are logarithmic or simple along the boundary of X≥0 and whose residues restrict recursively to boundary strata. Within well-posed regimes, geometric structure and physical consistency can appear as closely coupled aspects of the same formulation: distinct triangulations or subdivisions can sum to the same canonical form, boundary residues can mirror channel factorizations, and positivity constraints can encode consistency relations without starting from conventional diagrammatic expansions.
+
+The Positivity-Invariant Relational Manifold (PIRM) Page 1 of 9
+
+At the same time, positive geometry is not a single monolithic theorem or a universal physical theory. Convex polytopes and associahedra focus on linear or planar channel boundaries; the positive Grassmannian stratifies positroid cells and connects via moment and Z-maps to hypersimplex dissections and amplituhedron constructions; moduli spaces ℳ0,n+ with dihedral coordinates and scattering equations link continuous deformations to discrete channel boundaries; cosmological polytopes connect triangulations and dual cones to wavefunction integrands and time-ordering or perturbation expansions; and tropical or convex spaces capture piecewise-linear and convex structure.
+
+To compare these windows without overclaiming equivalence or conflating bookkeeping with physics, PIRM draws on two separate works as distinct reference points:
+
+1\. Dual-Basis and Scale Guardrails (Lach, 2026a): Dynamical and Law-Deduced Hierarchy of the 26 Dimensionless Fundamental Constants (V13.1), which separates exact index-set closure (|X| = |XG| = 26, ledger excess E = 0), telescoping cycle products (∏ rt = 1), and unit-basis inversions Rshift = (Udim, πR) from renormalization group (RG) running, horizon and scale hierarchies, and empirical adjudication.
+
+2\. Multi-Language and Non-k-Determinacy Guardrails (Lach, 2026b): The Hierarchy
+
+Law of Mathematical Languages, which analyzes five formal closure operators—order R(X), algebra ⟨X⟩, geometry G(X), information J(X), and statistics St(X)—over finite products of chains, showing that they form a partial order with seven universal containments rather than a single universal total order, carry distinct relabelling symmetry groups, and diverge on k-determinacy because join-closure J(X) fails k-determinacy for every k ≤ d − 1 when d ≥ 3.
+
+2\. Conceptual Definition and Index Role of PIRM
+
+Definition 2.1 (Positivity-Invariant Relational Manifold). The Positivity-Invariant Relational Manifold (PIRM) is a comparative indexing and consistency-checking framework that maps eight positive geometry windows {W1, ..., W8} against coordinate or unit-basis shifts, formal closure languages, and dynamical or empirical constraints. Rather than asserting that all positive geometries are literal pieces of one pre-existing physical manifold, PIRM uses a shared relational index to compare structural mechanisms across windows while enforcing three guardrails:
+
+Guardrail I — Sector-Specific Alignment (Not Universal Equivalence): Where geometric positivity and physical consistency align closely (such as planar channels or cosmological polytope triangulations), that correspondence holds within the relevant mathematical and physical domain and does not by itself supply a complete theory across all scales or interactions.
+
+Guardrail II — Bookkeeping and Basis Invariance vs. Dynamics: Exact algebraic or combinatorial identities—such as index closure (E = 0), telescoping cycle products equaling 1 on positive arrays, subdivision cancellations, and invariance of dimensionless ratios under unit-basis transformations Udim: (c, ℏ, G) → (G, lPl, ℏ)—are structural or kinematic properties, not dynamical laws or empirical determinations.
+
+The Positivity-Invariant Relational Manifold (PIRM) Page 2 of 9
+
+Guardrail III — Projection Limits and Empirical Adjudication: Formal results proved on finite chain products (such as non-k-determinacy of join-closure at d ≥ 3 and partial-order containment among the five closures) serve as cautionary analogies when reasoning about multi-parameter couplings or lower-dimensional projections, while physical selection among candidate options requires dynamical models and empirical data.
+
+2.1 Why PIRM Is a Structural Index and Consistency Ledger
+
+PIRM functions as a structural index and consistency ledger rather than a cipher or a physical law generator. A cipher hides information behind an encoding key to be decrypted, and a dynamical law governs physical evolution or selects empirical outcomes. PIRM does neither: it cross-references how concepts appear across positive geometry windows (W1–W8), dual-basis hierarchies (H1–H4 and G1–G4 under Rshift = (Udim, πR)), and formal closure languages (order, algebra, geometry, information, statistics), while recording where exact bookkeeping ends and dynamical or empirical adjudication begins.
+
+In practice, PIRM's index and ledger perform three tasks:
+
+Invariance Tracking: Separates quantities preserved under subdivision, coordinate or unit shifts (Udim), or lawful closure containments from representation-dependent choices.
+
+Bookkeeping Separation: Marks identities that hold by construction—such as ledger closure (E = 0), telescoping cycle products equaling 1, or subdivision sum cancellations—so they are not mistaken for dynamical laws.
+
+Projection and Adjudication Flags: Flags d ≥ 3 multi-parameter or boundary-projection reasoning where lower-dimensional slices can omit joint constraints or admit spurious points by analogy, and identifies where physical scale constraints (such as G1.1 = Λ · lPl2 ∼ 10−122, de Sitter horizon entropy SdS ≈ 9.42 × 10122, and the fourth-root infrared scale EIR ≈ 3.861 meV) and empirical data must adjudicate among alternatives.
+
+3\. W1–W8 Cross-Reference Lookup Table
+
+The lookup table below maps each window (W1–W8) in PIRM to its primary indexing role and its corresponding anchors in Lach (2026a) and Lach (2026b):
+
+Win Positive
+
+Geometry Domain
+
+Primary Index Function in PIRM
+
+Lach (2026a) Anchors (V13.1)
+
+Lach (2026b) Anchors (Hierarchy Law)
+
+W1 Convex
+
+Polytopes
+
+Indexes linear facet inequalities, boundary poles, and subdivision or triangulation cancellation
+
+Telescoping cycle product (∏ rt = 1) and ledger excess (E = 0) in Sections A.4–A.5 & B.4– B.5 (bookkeeping vs. dynamics)
+
+geometry G(X) on boxes; Clause F.2 coordinate- reversal invariance {id, rev}d on equally spaced boxes; Clause D 2- determinacy
+
+The Positivity-Invariant Relational Manifold (PIRM) Page 3 of 9
+
+Lach Win Positive
+
+Primary Index
+
+(2026a) Geometry
+
+Function in PIRM
+
+Anchors (V13.1) Domain
+
+Lach (2026b) Anchors (Hierarchy Law)
+
+W2 Associahedra Indexes planar tree
+
+interaction channels and codimension-1 pole factorization
+
+Part C (tiers H1–H4 / G1–G4, empirical Yukawa inputs yf, 1-loop RG running) and Section D.4 / §8c adjudication
+
+Clause H partial order (information ⊆ order/algebra, geometry vs. information interplay) and Clause D / §8d (d ≥ 3 projection caution)
+
+W3 Positive
+
+Grassmannian
+
+Indexes positroid cell stratification, matroid or permutation structure, and moment or Z-map links
+
+Index-set closure (|X| = |XG| = 26, E = 0) and permutations S, SG ∈ S26 in Sections A.2–A.5 & B.2–B.5
+
+Clause G / multi- language separation (statistics vs. order/algebra and information)
+
+W4 Moduli Spaces
+
+ℳ0,n+ & Scattering Equations
+
+Indexes dihedral coordinates uij, boundary strata matching associahedron subdivisions, and channel deformations
+
+Basis inversion Rshift = (Udim, πR) with Udim: (c, ℏ, G) → (G, lPl, ℏ) in Section B.2 & Section D.3 (c = (Gℏ / lPl2)1/3)
+
+Clause D / §8d non-k- determinacy caution when reducing multi- dimensional structure to boundary or lower- dimensional slices
+
+W5 Accordiohedra,
+
+Cyclohedra & Stokes Polytopes
+
+Indexes cyclic, non- planar, and Stokes or resurgence boundary structures
+
+Cyclic index diagnostics (d = 3, 4) and synthetic control tests in Sections A.4–A.5 & B.4–B.5
+
+Clause F.2 reversal behavior: rev(J(X)) = M(rev(X)) breaking information dual- equivariance; Clause E non-universal size order
+
+W6 Amplituhedron Indexes positivity-driven
+
+planar scattering integrands, tilings, and sector-specific locality or unitarity
+
+Sector-level consistency vs. broader scale or flavor hierarchy (H1–H4 / G1–G4) and §8c empirical adjudication
+
+Clause H (7 universal containments among 5 closures) and Clause D / §8d global vs. projected structure
+
+W7 Cosmological
+
+Polytopes
+
+Indexes wavefunction integrands, triangulations corresponding to time- ordered or perturbation expansions, and dual- cone emergent time
+
+Quests 1–4 & Sections D.3–D.4: G1.1 = Λ · lPl2 ∼ 10−122, de Sitter entropy SdS ≈ 9.42 × 10122, IR floor EIR ≈ 3.861 meV, neutrino mass ordering, δCPPMNS (G2.10), and d = 5 coupled scale chain
+
+Clause D & §8d d = 3 witness X3 = {(0,0,0), (0,1,1), (1,0,1)} with spurious cylindrical point (0,0,1), applied by analogy to multi-scale couplings
+
+W8 Tropical &
+
+Convex Optimization Positive Spaces
+
+Indexes positive tropical Grassmannian fans, regular hypersimplex dissections, log- concavity, and convex or lattice structure
+
+Log-ratio checks (ln(vS(i)/vi)) and non- linear or convex vs. algebraic consistency in Sections A.4–B.5 & D.3
+
+Clauses B, E, and H: lattice or sublattice hulls (R(X) = ⟨X⟩), convex hulls, and why no single closure dominates all indices
+
+The Positivity-Invariant Relational Manifold (PIRM) Page 4 of 9
+
+4\. Separating Bookkeeping and Basis Invariance from Physical Dynamics
+
+Lach (2026a) provides a concrete separation between exact structural identities, unit-basis shifts, and physical dynamics across the 26 dimensionless fundamental constants organized into tiers H1– H4 and G1–G4:
+
+Algebraic and Index Closure: Permutations S = Sgen ˆ Stier and SG = πR ˆ S ˆ πR−1 preserve cardinality (|X| = |XG| = 26, ledger excess E = 0), and any closed cycle of length m on positive values satisfies the telescoping product identity ∏t=0m−1 (vPt+1(i) / vPt(i)) = 1 identically. In PIRM, triangulation cancellation across internal cuts of a polytope (W1) or a cosmological polytope (W7) plays a structurally analogous consistency role: valid subdivisions cancel internal boundaries regardless of numerical inputs, without generating dynamical laws by themselves.
+
+Basis Transformations: The unit-basis shift Rshift = (Udim, πR) pairs a continuous unit-basis transformation Udim: (c, ℏ, G) → (G, lPl, ℏ)—which leaves all 26 dimensionless ratios invariant while expressing derived scales such as c = (Gℏ / lPl2)1/3 and mPl = (ℏ2 / (G · lPl))1/3—with discrete relabelling πR. Across PIRM windows (W4, W6, W7), reparametrizing moduli via dihedral coordinates or scattering equations or switching triangulations of ℂG similarly changes representation while leaving the invariant canonical form intact.
+
+Dynamics, Scale Hierarchies and Adjudication: Physical content enters through dynamical laws, RG flow across scales, empirical inputs (such as Yukawa couplings yf), cosmological horizon or scale relations (such as SdS = 3π / G1.1 ≈ 9.42 × 10122 for G1.1 = Λ · lPl2 ∼ 10−122 and the fourth- root infrared scale EIR = (G1.1)1/4 mPl c2 ≈ 3.861 meV), and empirical adjudication (such as oscillation measurements bearing on neutrino mass ordering and δCPPMNS).
+
+5\. Multi-Language Partial Order, Worked d = 3 Projection Check, and Adjudication
+
+5.1 Lawful Partial Order and Symmetry Differences Across Closures
+
+Lach (2026b) proves over finite products of chains that five formal closure operators—order R(X), algebra ⟨X⟩, geometry G(X) (pairwise convex hulls in a box), information J(X) (join-closure), and statistics St(X) (pairwise marginals)—do not form a single universal size ranking (Clause E), but obey a partial order with seven universal containments (Clause H):
+
+statistics St(X) ⊆ geometry G(X), statistics St(X) ⊆ order R(X) = algebra ⟨X⟩, information J(X) ⊆ order R(X) = algebra ⟨X⟩
+
+The Positivity-Invariant Relational Manifold (PIRM) Page 5 of 9
+
+Under relabellings (Clauses F and F.2), statistics is invariant under arbitrary bijections; geometry is invariant under coordinate reversals {id, rev}d on equally spaced (affine) boxes; order and algebra are invariant only under {id, rev}; and information breaks even under full reversal because order-reversal swaps join and meet (rev(J(X)) = M(rev(X))). In PIRM, this records how shifting among geometric, algebraic or order, join or combinatorial, and marginal descriptions changes which symmetries and containments hold.
+
+5.2 Worked d = 3 Projection Check and Cautionary Analogy
+
+By Clause D and §8d of Lach (2026b), order/algebra, geometry, and statistics are 2-determined on finite chain products, whereas join-closure J(X) fails k-determinacy for every k ≤ d − 1 when d ≥ 3. Consider the d = 3 configuration on {0,1}3:
+
+X3 = {(0,0,0), (0,1,1), (1,0,1)}
+
+Its join-closure is J(X3) = {(0,0,0), (0,1,1), (1,0,1), (1,1,1)}, and its three 2-dimensional coordinate projections are:
+
+π12(J(X3)) = {(0,0), (0,1), (1,0), (1,1)}, π13(J(X3)) = {(0,0), (0,1), (1,1)}, π23(J(X3)) = {(0,0), (1,1)}
+
+Intersecting the cylinders over these three 2D projections yields:
+
+Cyl(π12, π13, π23) = {(0,0,0), (0,1,1), (1,0,1), (1,1,1), (0,0,1)}
+
+The point (0,0,1) agrees with every pairwise 2D projection yet is absent from J(X3). In Lach (2026a) (Sections D.3–D.4), this non-k-determinacy result warns that multi-parameter relations— such as c = (Gℏ / lPl2)1/3 or the coupled scale or neutrino chain linking G1.1 ∼ 10−122, lPl, EIR ≈ 3.861 meV, neutrino mass ratios (G4.2–G4.6), and δCPPMNS (G2.10)—cannot be treated as independent lower-dimensional projections without risking lost constraints or phantom states.
+
+Applied by analogy to a three-site cosmological polytope ℂG in W7 (or multi-channel boundary slices in W2 and W4), distinct triangulations can organize different time-ordered or perturbation expansions around a common canonical form, while reasoning from lower-dimensional slices alone can miss global multi-variable constraints. Where multiple candidates remain compatible with formal consistency, physical scale logic and empirical measurements (§8c adjudication) govern selection.
+
+6\. Verification and Falsification Checks (VC-01 through VC-04)
+
+Any application of PIRM to a concrete problem must evaluate four checks modeled on Lach (2026a) and Lach (2026b):
+
+The Positivity-Invariant Relational Manifold (PIRM) Page 6 of 9
+
+VC-01 — Bookkeeping vs. Physics Separation: Determine whether an invariance (such as subdivision cancellation or a cyclic product) holds identically for arbitrary positive inputs; if so, classify it as structural bookkeeping rather than a dynamical law.
+
+VC-02 — Basis and Chart Invariance: Verify that dimensionless ratios or canonical forms remain invariant under coordinate or unit-basis transformations (Udim or moduli or triangulation reparametrizations) while keeping multi-parameter couplings intact.
+
+VC-03 — Projection and Non-k-Determinacy Audit: When analyzing a d ≥ 3 relation or boundary slice, check explicitly whether lower-dimensional projections omit joint constraints or introduce spurious states analogous to (0,0,1) in Cyl(π12, π13, π23).
+
+VC-04 — Dynamical and Empirical Adjudication: Where formal or geometric consistency leaves multiple options open (such as neutrino mass ordering or δCPPMNS), require dynamical scale analysis and empirical observations to adjudicate among them.
+
+The Positivity-Invariant Relational Manifold (PIRM) Page 7 of 9
+
+7\. PIRM V13.1 JSON Manifest Entry
+
+{
+
+"schema\_version": "1.3.1", "version\_label": "V13.1-PIRM-Ledger", "framework\_name": "Positivity-Invariant Relational Manifold", "framework\_acronym": "PIRM", "role": "structural\_index\_and\_consistency\_ledger", "reference\_works": \[
+
+"Lach, M. (2026a). Dynamical and Law-Deduced Hierarchy of the 26 Dimensionless Fundamental Constants (V13.1). Independent Researcher.",
+
+"Lach, M. (2026b). The Hierarchy Law of Mathematical Languages: Eight clauses on five closure operators over a finite index fully derived, with provenance. Independent Researcher."
+
+\], "guardrails": {
+
+"sector\_correspondence": "Positivity/boundary structure and physical consistency align closely within specific sectors (e.g., planar channels or cosmological polytope triangulations) without establishing universal physical laws by themselves.",
+
+"bookkeeping\_vs\_dynamics": "Index closure (E=0), telescoping cycle products (=1), and basis invariance (U\_dim) are structural or kinematic properties, distinct from RG running, couplings, and empirical data.",
+
+"projection\_and\_adjudication": "Finite-chain non-k-determinacy (d \>= 3) serves as a cautionary analogy against unguarded low-dimensional projections, while physical selection requires dynamical and empirical adjudication."
+
+}, "verification\_checks": \["VC-01", "VC-02", "VC-03", "VC-04"\], "windows": \[
+
+{ "id": "W1", "name": "Convex Polytopes", "emphasis": "Facet poles and subdivision cancellation" },
+
+{ "id": "W2", "name": "Associahedra", "emphasis": "Planar tree channels and pole factorization" },
+
+{ "id": "W3", "name": "Positive Grassmannian", "emphasis": "Positroid cells and moment / Z\_tilde projections" },
+
+{ "id": "W4", "name": "Moduli Spaces M\_{0,n}^+ and Scattering Equations", "emphasis": "Dihedral coordinates, boundary strata, and channel deformations" },
+
+{ "id": "W5", "name": "Accordiohedra, Cyclohedra and Stokes Polytopes", "emphasis": "Cyclic, non-planar, and Stokes/resurgence boundaries" },
+
+{ "id": "W6", "name": "Amplituhedron", "emphasis": "Positivity-driven planar integrands, tilings, and locality/unitarity" },
+
+{ "id": "W7", "name": "Cosmological Polytopes", "emphasis": "Wavefunction integrands, triangulations, and emergent time orderings" },
+
+{ "id": "W8", "name": "Tropical and Convex Optimization Positive Spaces", "emphasis": "Tropical fans, hypersimplex dissections, and convex/lattice structure" }
+
+\], "reference\_anchors": {
+
+"dual\_basis\_cardinality": 26, "ledger\_excess": 0, "basis\_inversion": "R\_shift = (U\_dim, pi\_R)", "horizon\_vacuum\_scale": "G1.1 = Lambda \* l\_Pl^2 \~ 1e-122", "ir\_mass\_floor\_mev": 3.8608, "universal\_closure\_containments": 7, "chain witness d3": \["(0 0 0)" "(0 1 1)" "(1 0 1)"\]
+
+The Positivity-Invariant Relational Manifold (PIRM) Page 8 of 9
+
+8\. Conclusion
+
+Framed as a structural index and consistency ledger, the Positivity-Invariant Relational Manifold (PIRM) provides a disciplined way to compare positive geometry windows (W1–W8) alongside the dual-basis and scale guardrails of Lach (2026a) and the multi-language closure and non-k-determinacy results of Lach (2026b). It keeps sector-level geometric-physical correspondences visible while maintaining clear boundaries around algebraic bookkeeping, unit-basis shifts, projection limits, and empirical adjudication.
+
+References
+
+1\. Arkani-Hamed, N., & Trnka, J. (2014). The Amplituhedron. JHEP 1410, 030 (arXiv:1312.2007).
+
+2\. Arkani-Hamed, N., Benincasa, P., & Postnikov, A. (2017). Cosmological Polytopes and the Wavefunction of
+
+the Universe. (arXiv:1709.02813).
+
+3\. Arkani-Hamed, N., Bai, Y., & Lam, T. (2017). Positive Geometries and Canonical Forms. JHEP 1711, 039
+
+(arXiv:1703.04541).
+
+4\. Arkani-Hamed, N., Bai, Y., He, S., & Yan, G. (2018). Scattering Forms and the Positive Geometry of
+
+Kinematics, Color and the Worldsheet. JHEP 1805, 096 (arXiv:1711.09102).
+
+5\. Lam, T. (2024). Moduli Spaces in Positive Geometry (lecture notes).
+
+6\. Łukowski, T., Parisi, M., & Williams, L. (2020–2023). Works on the positive tropical Grassmannian,
+
+hypersimplex subdivisions, and amplituhedron tilings and T-duality.
+
+7\. Lach, M. (2026a). Dynamical and Law-Deduced Hierarchy of the 26 Dimensionless Fundamental
+
+Constants: Dual-Basis Closure, RG Evolution, and UV Consistency Bounds (Version 13.1). Independent Researcher.
+
+8\. Lach, M. (2026b). The Hierarchy Law of Mathematical Languages: Eight clauses on five closure operators
+
+over a finite index fully derived, with provenance. Independent Researcher.
+
+The Positivity-Invariant Relational Manifold (PIRM) Page 9 of 9
+
+[\#9](#9)
+[\#9](#9)
+[\#9](#9)
+[\#9](#9)
+[\#9](#9)
+[\#9](#9)
+[\#9](#9)
+[\#9](#9)
+[\#9](#9)
+[\#9](#9)
+[\#9](#9)
+[\#9](#9)
+[\#9](#9)
+[\#9](#9)
+[\#9](#9)
+[\#9](#9)

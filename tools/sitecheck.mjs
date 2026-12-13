@@ -13,7 +13,7 @@
 //
 //   --root DIR               with the worktree target, serve DIR in place of public/ (a built copy,
 //                            or a deliberately broken one to prove a check catches what it names)
-//   --suite papers,routing,review   which scenarios to run (default all)
+//   --suite papers,routing,pages    which scenarios to run (default all)
 //   --nonav     remove the Navigation API, as a browser without it has; the checks that need it are
 //               reported n/a, since the page's fallback for them is documented in docs/WEB-INDEX.md
 //   --list      name every scenario and check without running them
@@ -35,10 +35,11 @@ const ELSEWHERE = 'https://elsewhere.example/';
 const RAW = 'https://raw.githubusercontent.com/lach-matt/Claude-Method-Works/';
 // the files held against GitHub's copy before a commit's bytes are served
 const KEY_FILES = ['index.html', 'script.js', 'style.css', 'data/index.js', 'data/papers.js',
-  'data/papers/everything-is-relative/EVERYTHING-IS-RELATIVE.pdf'];
+  'data/papers/everything-is-relative/EVERYTHING-IS-RELATIVE.pdf', 'data/papers/constants/HIERARCHY-OF-THE-26-CONSTANTS.pdf',
+  'data/papers/pirm/INDEX-AND-LEDGER-OF-POSITIVE-GEOMETRIES.pdf', 'data/papers/index.html', 'data/papers/pirm/index.html', 'sitemap.xml'];
 const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'application/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8',
   '.pdf': 'application/pdf', '.png': 'image/png', '.jpg': 'image/jpeg', '.svg': 'image/svg+xml', '.tsv': 'text/tab-separated-values; charset=utf-8',
-  '.json': 'application/json', '.txt': 'text/plain; charset=utf-8' };
+  '.json': 'application/json', '.txt': 'text/plain; charset=utf-8', '.xml': 'application/xml; charset=utf-8' };
 
 // ---------------------------------------------------------------- arguments
 const argv = process.argv.slice(2);
@@ -77,7 +78,7 @@ for (const vp of [DESK, PHONE]) scenario('papers', `the Papers dialog and Everyt
   await p.click('#btn-papers'); await W(p, 2500);
   const cards = await p.$$eval('.paper-card h3', (hs) => hs.map((h) => h.textContent));
   const held = await p.evaluate(() => (window.__mi.papers || []).filter((x) => x.held).length);
-  ok('every held paper has a card, Everything Is Relative last', cards.length === held && held >= 15 && cards[cards.length - 1] === 'Everything Is Relative', { cards: cards.length, held, last: cards[cards.length - 1] });
+  ok('every held paper has a card, Everything Is Relative the fifteenth, the twenty-six constants paper the sixteenth and the positive-geometry index paper last', cards.length === held && held >= 17 && cards[14] === 'Everything Is Relative' && /^Dynamical and Law-Deduced Hierarchy of the 26 Dimensionless Fundamental Constants/.test(cards[15]) && /^A Structural Index and Consistency Ledger of Positive Geometries/.test(cards[cards.length - 1]), { cards: cards.length, held, fifteenth: cards[14], sixteenth: cards[15], last: cards[cards.length - 1] });
   await p.click('button[data-paper="everything-is-relative"]'); await W(p, 1500);
   const r = await p.evaluate(async () => {
     const a = document.querySelector('#paper-article'), pp = window.__mi.papers.find((x) => x.slug === 'everything-is-relative');
@@ -97,6 +98,82 @@ for (const vp of [DESK, PHONE]) scenario('papers', `the Papers dialog and Everyt
   const j = await p.evaluate((h) => { const b = document.querySelector('#papers-body'), t = document.getElementById(h);
     return { open: document.querySelector('#dlg-papers').open, hash: location.hash, scroll: b.scrollTop, off: t ? Math.round(t.getBoundingClientRect().top - b.getBoundingClientRect().top) : null }; }, id);
   ok('a contents link scrolls to its heading, the paper and its address kept', j.open && j.hash === '#paper=everything-is-relative' && j.scroll > 0 && j.off !== null && Math.abs(j.off) < 40, j);
+});
+// the sixteenth paper: a house-format text from the research tree with its figures beside it, a title of
+// twenty words, nine tables and three numbered lists written with a blank line between their items
+for (const vp of [DESK, PHONE]) scenario('papers', `the twenty-six constants paper at ${vp.width} px`, async ({ open, ok, W }) => {
+  const p = await open(vp); await p.goto(B + '#paper=constants'); await W(p, 3000);
+  const r = await p.evaluate(async () => {
+    const a = document.querySelector('#paper-article'), pp = window.__mi.papers.find((x) => x.slug === 'constants');
+    const pdf = [...document.querySelectorAll('.paper-toc a')].find((x) => x.textContent === 'PDF');
+    const size = async (u) => fetch(u).then(async (x) => [x.status, (await x.arrayBuffer()).byteLength]);
+    const hrefs = new Set([...a.querySelectorAll('a[href]')].map((x) => x.getAttribute('href')));
+    return { hash: location.hash, h1: a.querySelector('h1') && a.querySelector('h1').textContent, by: a.querySelectorAll('p')[1].textContent,
+      toc: document.querySelectorAll('.paper-toc a[data-h]').length, heads: pp.headings.filter((h) => h.level >= 2 && h.level <= 3).length,
+      figs: await Promise.all([...a.querySelectorAll('img')].map((i) => size(i.getAttribute('src')))), figBytes: pp.figures.map((f) => f.bytes),
+      tables: a.querySelectorAll('table').length, lists: [...a.querySelectorAll('ol')].map((o) => o.children.length),
+      pdf: pdf ? await size(pdf.getAttribute('href')) : null, pdfBytes: pp.pdf && pp.pdf.bytes, witness: /matches the released copy/.test(document.querySelector('.paper-toc').textContent),
+      unlinked: [...pp.arxiv.map((i) => 'https://arxiv.org/abs/' + i), ...pp.doi.map((i) => 'https://doi.org/' + i)].filter((u) => !hrefs.has(u)),
+      escapes: (a.textContent.match(/\\[_|[\]*]/g) || []).length,
+      hscroll: document.documentElement.scrollWidth > document.documentElement.clientWidth };
+  });
+  // the text fits the dialog: a paper's widest table once set the width of the whole article (a 1fr grid track is
+  // never narrower than its content), so on a phone every line ran past the right edge
+  const fits = () => p.evaluate(() => { const b = document.querySelector('#papers-body'), a = document.querySelector('#paper-article'), t = [...a.querySelectorAll('.tbl-wrap')];
+    return { body: [b.scrollWidth, b.clientWidth], article: Math.round(a.getBoundingClientRect().right), edge: Math.round(b.getBoundingClientRect().right),
+      tables: t.length, scrolling: t.filter((w) => w.scrollWidth > w.clientWidth + 1).length, h1: a.querySelector('h1').textContent.slice(0, 24) }; });
+  const f = await fits();
+  ok('it opens at its own address under the author\'s title, with its byline', r.hash === '#paper=constants' && r.h1 === 'Dynamical and Law-Deduced Hierarchy of the 26 Dimensionless Fundamental Constants: Dual-Basis Closure, RG Evolution, and UV Consistency Bounds' && r.by === 'Matthew Lach · Independent Researcher · 4 December 2026', { hash: r.hash, h1: r.h1, by: r.by });
+  ok('the contents carry every section heading', r.toc === r.heads && r.toc > 0, { toc: r.toc, heads: r.heads });
+  ok('its three figures are served whole, each at the size the paper records', r.figs.length === 3 && r.figs.every((f, k) => f[0] === 200 && f[1] === r.figBytes[k]), { figs: r.figs, figBytes: r.figBytes });
+  ok('its fourteen tables are drawn, and its numbered lists are numbered through: fourteen results, five consequences, five open questions', r.tables === 14 && JSON.stringify(r.lists) === '[14,5,5]', { tables: r.tables, lists: r.lists });
+  ok('the PDF is served whole and matches the released copy', r.pdf && r.pdf[0] === 200 && r.pdf[1] === r.pdfBytes && r.witness, { pdf: r.pdf, pdfBytes: r.pdfBytes, witness: r.witness });
+  ok('every arXiv and DOI identifier the paper cites is linked, and no backslash escape survives', r.unlinked.length === 0 && r.escapes === 0, { unlinked: r.unlinked, escapes: r.escapes });
+  ok('no horizontal scroll', !r.hscroll, r.hscroll);
+  ok('its text fits the dialog, and a table wider than the text scrolls in its own frame', f.body[0] <= f.body[1] + 1 && f.article <= f.edge && f.tables === 14 && (vp.width > 720 || f.scrolling > 0), f);
+  await p.goto(B + '#paper=tower'); await W(p, 2500);
+  const g = await fits();
+  ok('so does the tower paper\'s, whose tables set the width before', /^The Tower/.test(g.h1) && g.body[0] <= g.body[1] + 1 && g.article <= g.edge && g.tables > 0, g);
+});
+// the seventeenth paper: a house-format text whose subscripts are written with an underscore where no glyph
+// exists (G_N, X_d), which the renderer must print as written and never as emphasis; seven tables, one numbered
+// list, three figures of its own, and a PDF the page calls released only where the data records a released copy
+for (const vp of [DESK, PHONE]) scenario('papers', `the positive-geometry index paper at ${vp.width} px`, async ({ open, ok, W }) => {
+  const p = await open(vp); await p.goto(B + '#paper=pirm'); await W(p, 3000);
+  const r = await p.evaluate(async () => {
+    const a = document.querySelector('#paper-article'), pp = window.__mi.papers.find((x) => x.slug === 'pirm');
+    const pdf = [...document.querySelectorAll('.paper-toc a')].find((x) => x.textContent === 'PDF');
+    const size = async (u) => fetch(u).then(async (x) => [x.status, (await x.arrayBuffer()).byteLength]);
+    const hrefs = new Set([...a.querySelectorAll('a[href]')].map((x) => x.getAttribute('href')));
+    return { hash: location.hash, h1: a.querySelector('h1') && a.querySelector('h1').textContent, by: a.querySelectorAll('p')[1].textContent,
+      toc: document.querySelectorAll('.paper-toc a[data-h]').length, heads: pp.headings.filter((h) => h.level >= 2 && h.level <= 3).length,
+      figs: await Promise.all([...a.querySelectorAll('img')].map((i) => size(i.getAttribute('src')))), figBytes: pp.figures.map((f) => f.bytes),
+      tables: a.querySelectorAll('table').length, lists: [...a.querySelectorAll('ol')].map((o) => o.children.length),
+      pdf: pdf ? await size(pdf.getAttribute('href')) : null, pdfBytes: pp.pdf && pp.pdf.bytes,
+      witness: /matches the released copy/.test(document.querySelector('.paper-toc').textContent), recorded: !!(pp.pdf && pp.pdf.witness && pp.pdf.witness.match),
+      unlinked: [...pp.arxiv.map((i) => 'https://arxiv.org/abs/' + i), ...pp.doi.map((i) => 'https://doi.org/' + i)].filter((u) => !hrefs.has(u)), arxiv: pp.arxiv.length,
+      escapes: (a.textContent.match(/\\[_|[\]*]/g) || []).length,
+      under: ['G_N', '1/X_d', 'w_T'].filter((t) => !a.textContent.includes(t)), slanted: [...a.querySelectorAll('i, em')].filter((x) => x.textContent.includes('_')).length,
+      ledger: (() => { const t = a.querySelectorAll('table')[5], w = t.querySelector('td.wrap'), l = t.querySelector('td:not(.wrap)'), cs = getComputedStyle(w);
+        return { prose: t.querySelectorAll('td.wrap').length, heads: t.querySelectorAll('th.wrap').length, wraps: cs.whiteSpace, label: getComputedStyle(l).whiteSpace,
+          lines: Math.round(w.getBoundingClientRect().height / parseFloat(cs.lineHeight)), frame: [t.parentElement.clientWidth, t.parentElement.scrollWidth] }; })(),
+      hscroll: document.documentElement.scrollWidth > document.documentElement.clientWidth };
+  });
+  const f = await p.evaluate(() => { const b = document.querySelector('#papers-body'), a = document.querySelector('#paper-article'), t = [...a.querySelectorAll('.tbl-wrap')];
+    return { body: [b.scrollWidth, b.clientWidth], article: Math.round(a.getBoundingClientRect().right), edge: Math.round(b.getBoundingClientRect().right),
+      tables: t.length, scrolling: t.filter((w) => w.scrollWidth > w.clientWidth + 1).length }; });
+  ok('it opens at its own address under the author\'s title, with its byline', r.hash === '#paper=pirm' && r.h1 === 'A Structural Index and Consistency Ledger of Positive Geometries: Eight Families, Four Checks, Sixteen Graded Pairings' && r.by === 'Matthew Lach · Independent Researcher · 4 December 2026', { hash: r.hash, h1: r.h1, by: r.by });
+  ok('the contents carry every section heading', r.toc === r.heads && r.toc > 0, { toc: r.toc, heads: r.heads });
+  ok('its three figures are served whole, each at the size the paper records', r.figs.length === 3 && r.figs.every((f, k) => f[0] === 200 && f[1] === r.figBytes[k]), { figs: r.figs, figBytes: r.figBytes });
+  ok('its seven tables are drawn, and its six results are one list numbered through', r.tables === 7 && JSON.stringify(r.lists) === '[6]', { tables: r.tables, lists: r.lists });
+  ok('the PDF is served whole and matches the released copy, as the data records', r.pdf && r.pdf[0] === 200 && r.pdf[1] === r.pdfBytes && r.witness && r.recorded, { pdf: r.pdf, pdfBytes: r.pdfBytes, witness: r.witness, recorded: r.recorded });
+  ok('every arXiv identifier the paper cites is linked, and no backslash escape survives', r.arxiv === 19 && r.unlinked.length === 0 && r.escapes === 0, { arxiv: r.arxiv, unlinked: r.unlinked, escapes: r.escapes });
+  ok('a subscript written with an underscore is printed as written and never as emphasis', r.under.length === 0 && r.slanted === 0, { missing: r.under, slanted: r.slanted });
+  // a table of sentences: every cell of a paper's table was once set on one line, and this ledger was eight lines 4,143 px wide
+  ok('its ledger reads as a table of sentences: four columns of prose wrap under headings that wrap, the labels stay on one line, and at desktop width the table is no wider than its frame',
+    r.ledger.prose === 32 && r.ledger.heads === 4 && r.ledger.wraps === 'normal' && r.ledger.label === 'nowrap' && r.ledger.lines > 1 && (vp.width <= 720 || r.ledger.frame[1] <= r.ledger.frame[0] + 1), r.ledger);
+  ok('no horizontal scroll', !r.hscroll, r.hscroll);
+  ok('its text fits the dialog, and a table wider than the text scrolls in its own frame', f.body[0] <= f.body[1] + 1 && f.article <= f.edge && f.tables === 7 && (vp.width > 720 || f.scrolling > 0), f);
 });
 scenario('papers', 'what the renderer must get right in the papers', async ({ open, ok, W }) => {
   const p = await open(DESK); await p.goto(B + '#paper=everything-is-relative'); await W(p, 3000);
@@ -402,6 +479,92 @@ scenario('caveats', 'the caveats carry their state, and each repair shows on its
   ok('H: one subshell listed, so no Λ cell', /One subshell is listed[^.]*: the element has no cell/.test(t), t.match(/Λ cells, as the record.{0,300}/));
 });
 
+// ---- pages: each paper as a plain page with an address of its own, which a search engine reads.
+// The explorer is one page and a paper there differs only after the '#'; the generator therefore also
+// writes each paper beside its PDF as a page that needs no script. These open them with scripting off.
+const PAPER_DIR = 'data/papers/';
+for (const vp of [DESK, PHONE]) scenario('pages', `the papers as plain pages, scripting off, at ${vp.width} px`, async ({ open, ok, W }) => {
+  // what the explorer shows, to hold the plain pages against
+  const e = await open(DESK); await e.goto(B + '#paper=pirm'); await W(e, 3000);
+  const held = await e.evaluate(() => { const all = window.__mi.papers.filter((x) => x.held), pp = all.find((x) => x.slug === 'pirm');
+    return { list: all.map((x) => [x.title, String(x.page).replace(/^papers\//, '')]), pdfs: all.filter((x) => x.pdf).length, title: pp.title,
+      text: document.querySelector('#paper-article').textContent.replace(/\s+/g, ' ').trim(), pdf: [pp.pdf.file, pp.pdf.bytes], figs: pp.figures.map((f) => f.bytes) }; });
+  const p = await open(vp, false, { js: false });
+  const resp = await p.goto(B + PAPER_DIR + 'index.html'); await W(p, 400);
+  const l = await p.evaluate(async () => ({ h1: (document.querySelector('h1') || {}).textContent, list: [...document.querySelectorAll('.plain-list h2 a')].map((x) => [x.textContent, x.getAttribute('href')]),
+    status: await Promise.all([...document.querySelectorAll('.plain-list a')].map((x) => fetch(x.href).then((r) => r.status))),
+    canonical: (document.querySelector('link[rel=canonical]') || {}).href, scripts: document.querySelectorAll('script:not([type="application/ld+json"])').length,
+    right: Math.round(document.querySelector('.plain-list').getBoundingClientRect().right), vw: document.documentElement.clientWidth,
+    hscroll: document.documentElement.scrollWidth > document.documentElement.clientWidth }));
+  ok('the list page is served with no script, names itself as canonical, and lists every held paper in the explorer\'s order, each linked to its page',
+    resp.status() === 200 && l.h1 === 'Papers' && l.scripts === 0 && l.canonical === B + PAPER_DIR + 'index.html' && l.list.length === 17 && JSON.stringify(l.list) === JSON.stringify(held.list), { status: resp.status(), h1: l.h1, scripts: l.scripts, canonical: l.canonical, n: l.list.length, first: l.list[0], want: held.list[0] });
+  ok('every link on the list is served: a title and a Read for each paper, a PDF for each that has one', l.status.length === 2 * held.list.length + held.pdfs && l.status.every((x) => x === 200), { n: l.status.length, want: 2 * held.list.length + held.pdfs, bad: l.status.filter((x) => x !== 200) });
+  ok('the list fits the window', !l.hscroll && l.right <= l.vw, { hscroll: l.hscroll, right: l.right, vw: l.vw });
+  await Promise.all([p.waitForNavigation(), p.click('.plain-list h2 a[href="pirm/index.html"]')]); await W(p, 800);
+  const r = await p.evaluate(async () => { const m = (n) => [...document.querySelectorAll(`meta[name="${n}"]`)].map((x) => x.content);
+    const a = document.querySelector('article.paper'), size = async (u) => fetch(u).then(async (x) => [x.status, (await x.arrayBuffer()).byteLength]);
+    const box = a.getBoundingClientRect();
+    return { url: location.href, canonical: (document.querySelector('link[rel=canonical]') || {}).href, h1: a.querySelector('h1').textContent, text: a.textContent.replace(/\s+/g, ' ').trim(),
+      title: m('citation_title'), author: m('citation_author'), date: m('citation_publication_date'), online: m('citation_online_date'), pdfUrl: m('citation_pdf_url'), desc: m('description').map((x) => x.length),
+      pdf: m('citation_pdf_url').length ? await size(m('citation_pdf_url')[0]) : null, figs: await Promise.all([...a.querySelectorAll('img')].map((i) => size(i.src))),
+      ld: [...document.querySelectorAll('script[type="application/ld+json"]')].map((x) => { const j = JSON.parse(x.textContent); return [j['@type'], j.name, j.datePublished, j.author && j.author.name]; }),
+      scripts: document.querySelectorAll('script:not([type="application/ld+json"])').length,
+      tables: a.querySelectorAll('table').length, wide: [...a.querySelectorAll('.tbl-wrap')].filter((w) => w.scrollWidth > w.clientWidth + 1).length,
+      left: Math.round(box.left), right: Math.round(box.right), vw: document.documentElement.clientWidth, hscroll: document.documentElement.scrollWidth > document.documentElement.clientWidth,
+      nav: [...document.querySelectorAll('.plain-head nav a')].map((x) => [x.textContent, x.getAttribute('href')]) }; });
+  const here = B + PAPER_DIR + 'pirm/';
+  ok('a paper opens from the list at an address of its own, which it names as canonical', r.url === here + 'index.html' && r.canonical === r.url, { url: r.url, canonical: r.canonical });
+  ok('its head carries what a scholarly index reads: the title, the author, the date its byline prints, a description, and its PDF in the page\'s own directory',
+    JSON.stringify(r.title) === JSON.stringify([held.title]) && JSON.stringify(r.author) === '["Matthew Lach"]' && JSON.stringify(r.date) === '["2026/12/4"]' && r.online.length === 0 && r.desc.length === 1 && r.desc[0] > 40 && r.desc[0] <= 301
+    && r.pdfUrl.length === 1 && r.pdfUrl[0] === B + 'data/' + held.pdf[0] && r.pdfUrl[0].startsWith(here) && !r.pdfUrl[0].slice(here.length).includes('/'), { title: r.title, author: r.author, date: r.date, online: r.online, desc: r.desc, pdfUrl: r.pdfUrl });
+  ok('that PDF is served whole from beside the page', r.pdf && r.pdf[0] === 200 && r.pdf[1] === held.pdf[1], { pdf: r.pdf, want: held.pdf[1] });
+  ok('the text is the explorer\'s text, word for word, under the same title', r.h1 === held.title && r.text === held.text, { h1: r.h1, chars: [r.text.length, held.text.length] });
+  ok('its three figures are served whole from beside the page, each at the size the paper records', r.figs.length === 3 && r.figs.every((f, k) => f[0] === 200 && f[1] === held.figs[k]), { figs: r.figs, want: held.figs });
+  ok('the page runs no script: its one script element is data for an indexer, naming the paper, its author and its date',
+    r.scripts === 0 && JSON.stringify(r.ld) === JSON.stringify([['ScholarlyArticle', held.title, '2026-12-04', 'Matthew Lach']]), { scripts: r.scripts, ld: r.ld });
+  ok('it leads back by plain links: to the list, to its PDF, and to itself in the explorer',
+    JSON.stringify(r.nav) === JSON.stringify([['All papers', '../index.html'], ['PDF', held.pdf[0].split('/').pop()], ['Open in the explorer', '../../../index.html#paper=pirm']]), r.nav);
+  ok('no horizontal scroll: the text stands inside the window, and a table wider than it scrolls in its own frame', !r.hscroll && r.left >= 0 && r.right <= r.vw && r.tables === 7 && (vp.width > 720 || r.wide > 0), { hscroll: r.hscroll, left: r.left, right: r.right, vw: r.vw, tables: r.tables, wide: r.wide });
+  // the two that carry no PDF tag, each for its own reason; neither prints a date, and each carries the day it first went onto the site
+  const head = () => p.evaluate(() => { const m = (n) => [...document.querySelectorAll(`meta[name="${n}"]`)].map((x) => x.content);
+    return { title: m('citation_title').length, author: m('citation_author'), date: m('citation_publication_date'), online: m('citation_online_date'), pdfUrl: m('citation_pdf_url'), h1: !!document.querySelector('article.paper h1'),
+      printed: /\b\d{1,2} (January|February|March|April|May|June|July|August|September|October|November|December) \d{4}\b/.test(document.querySelector('article.paper').textContent.slice(0, 600)),
+      pdfs: [...document.querySelectorAll('a[href]')].filter((x) => /\.pdf$/i.test(x.getAttribute('href'))).length, foot: document.querySelector('.plain-foot').textContent }; });
+  await p.goto(B + PAPER_DIR + 'lowdin/index.html'); await W(p, 400); const u = await head();
+  ok('a paper that prints no date carries the day it first went onto the site, as its date and as the date it went online, and its footer says that is what the date is; with no PDF it names none',
+    u.h1 && u.title === 1 && u.author[0] === 'Matthew Lach' && !u.printed && JSON.stringify(u.date) === '["2026/9/19"]' && JSON.stringify(u.online) === '["2026/9/19"]'
+    && /The paper prints no date\. The date this page gives for it, 19 September 2026, is the day it first went onto this site/.test(u.foot) && u.pdfUrl.length === 0 && u.pdfs === 0, u);
+  await p.goto(B + PAPER_DIR + 'indexes/index.html'); await W(p, 400); const w = await head();
+  ok('the paper whose PDF is withheld says so, with what was masked at build, and offers no PDF; its date is the day it went onto the site, a day after', w.h1 && w.title === 1 && w.pdfUrl.length === 0 && w.pdfs === 0 && /PDF withheld/.test(w.foot) && /Masked at build/.test(w.foot)
+    && JSON.stringify(w.date) === '["2026/9/20"]' && JSON.stringify(w.online) === '["2026/9/20"]', w);
+});
+scenario('pages', 'the sitemap, and the way between the explorer and the plain pages', async ({ open, ok, W }) => {
+  const p = await open(DESK); await p.goto(B + '#paper=pirm'); await W(p, 3000);
+  const s = await p.evaluate(async (base) => { const xml = await fetch('sitemap.xml').then((r) => r.text()), robots = await fetch('robots.txt').then((r) => r.text());
+    const locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]), want = [base, base + 'data/papers/index.html'];
+    for (const x of window.__mi.papers.filter((y) => y.held)) { want.push(base + 'data/' + x.page); if (x.pdf) want.push(base + 'data/' + x.pdf.file); }
+    const plain = [...document.querySelectorAll('.paper-toc a')].find((x) => x.textContent === 'plain page'), pages = document.querySelector('#dlg-papers .dlg-pages');
+    const own = await fetch('google0ea082f8acaf644f.html').then(async (r) => [r.status, await r.text()]);
+    return { own, locs: locs.length, same: JSON.stringify(locs) === JSON.stringify(want), xml: xml.startsWith('<?xml'), status: await Promise.all(locs.map((u) => fetch(u).then((r) => r.status))),
+      robots: (/^Sitemap: (.+)$/m.exec(robots) || [])[1], plain: plain && plain.href, pages: pages && pages.href, pdf: [...document.querySelectorAll('.paper-toc a')].filter((x) => x.textContent === 'PDF').length,
+      canonical: (document.querySelector('link[rel=canonical]') || {}).href }; }, B);
+  ok('the sitemap names the explorer, the list, every paper\'s page and every PDF, in that order and nothing else, and each address is served',
+    s.xml && s.same && s.locs === 33 && s.status.every((x) => x === 200), { xml: s.xml, same: s.same, locs: s.locs, bad: s.status.filter((x) => x !== 200) });
+  // Search Console reads this file at the site's root for as long as the site stays verified: removing it un-verifies the site
+  ok('the ownership file Google gave the author is served at the site\'s root, as given', s.own[0] === 200 && s.own[1] === 'google-site-verification: google0ea082f8acaf644f.html', s.own);
+  ok('the robots file names the sitemap at its address, and the explorer names its own address as canonical', s.robots === B + 'sitemap.xml' && s.canonical === B, { robots: s.robots, canonical: s.canonical });
+  ok('a paper in the explorer links to its plain page, the dialog to the list, and the PDF link stands as it did', s.plain === B + 'data/papers/pirm/index.html' && s.pages === B + 'data/papers/index.html' && s.pdf === 1, { plain: s.plain, pages: s.pages, pdf: s.pdf });
+  await Promise.all([p.waitForNavigation(), p.click('.paper-toc a:text-is("plain page")')]); await W(p, 800);
+  const a = await p.evaluate(() => ({ url: location.href, h1: (document.querySelector('article.paper h1') || {}).textContent, plain: document.body.classList.contains('plain') }));
+  ok('following it opens the plain page', a.url === B + 'data/papers/pirm/index.html' && a.plain && /^A Structural Index and Consistency Ledger/.test(a.h1 || ''), a);
+  await Promise.all([p.waitForNavigation(), p.click('.plain-head nav a:text-is("Open in the explorer")')]); await W(p, 3000);
+  const b = await p.evaluate(() => ({ url: location.href, open: document.querySelector('#dlg-papers').open, h1: (document.querySelector('#paper-article h1') || {}).textContent }));
+  ok('and its link back opens the explorer on the same paper', b.url === B + 'index.html#paper=pirm' && b.open && /^A Structural Index and Consistency Ledger/.test(b.h1 || ''), b);
+  await Promise.all([p.waitForNavigation(), p.click('#dlg-papers .dlg-pages')]); await W(p, 800);
+  const c = await p.evaluate(() => ({ url: location.href, n: document.querySelectorAll('.plain-list > li').length }));
+  ok('the dialog\'s link opens the list of all seventeen', c.url === B + 'data/papers/index.html' && c.n === 17, c);
+});
+
 // ---------------------------------------------------------------- suites
 const KNOWN = [...new Set(SCENARIOS.map((x) => x.suite))];
 if (SUITES.has('all')) SUITES = new Set(KNOWN);
@@ -508,8 +671,9 @@ const SCENARIO_MS = 180000;   // the longest scenario takes well under a minute
 for (const sc of SCENARIOS) {
   if (!SUITES.has(sc.suite)) continue;
   const contexts = [];
-  const open = async (vp = DESK, mobile = false) => {
-    const ctx = await browser.newContext({ viewport: vp, isMobile: mobile, hasTouch: mobile }); contexts.push(ctx);
+  // o.js === false opens the page as a reader without scripting gets it, which is how a crawler that runs none reads it
+  const open = async (vp = DESK, mobile = false, o = {}) => {
+    const ctx = await browser.newContext({ viewport: vp, isMobile: mobile, hasTouch: mobile, javaScriptEnabled: o.js !== false }); contexts.push(ctx);
     await ctx.route('**/*', route);
     if (NONAV) await ctx.addInitScript(() => { try { Object.defineProperty(window, 'navigation', { value: undefined, configurable: true }); } catch (e) { /* not definable */ } });
     ctx.setDefaultTimeout(30000);
