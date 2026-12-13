@@ -1,5 +1,8 @@
 # SCOPE-W: the outstanding work of Appendix C re-evaluated for changes of scope
 
+[R-SCOPE-W] Fixed copy by R-SCOPE-W, 2026-12-13. Every change is marked [R-SCOPE-W]; struck text is shown as ~~text~~.
+The review is S/reader/reviews/R-SCOPE-W.md. Unmarked text is the report's own.
+
 S = the scratchpad. Written 2026-12-12 between 23:50 and 23:55 UTC (clock read with `date -u` at 23:50:39). Work and
 notes are in S/scopew/ (NOTES.md). No repository file was edited and nothing was committed. Nothing under S/wpdp/ or
 S/bsolv/ was written: I listed directories, measured sizes with `du`, and read the tails of p1A's chunks.log and
@@ -21,19 +24,30 @@ redo either. Where an answer depends on SCOPE-P, it is given for both branches.
 ## 0. Result
 
 **The single largest change of scope comes from completed work, not outside art.** In D_A the re-pin row can be chosen
-on PREFLIGHT's (f, ϱ_t) front. Moving f down by 0.05–0.10 decade raises ϱ_t by 0.9–1.2 decades (FLOAT). The cost
-lands on f, which has about 7 decades of room (FLOAT).
+on PREFLIGHT's (f, ϱ_t) front. Moving f down by 0.05–0.10 decade raises ϱ_t by 0.9–1.2 decades (FLOAT) [R-SCOPE-W: from
+the same-floor row; 0.89–1.03 in RC7cr, and 1.58–1.72 from the adopted rule row]. The cost lands on f, which has about 7
+decades of room (~~FLOAT~~ [R-SCOPE-W: estimated, from read figures on the M = 124 reference's v-strip, PREFLIGHT §8]).
 
-- **Admissible.** lem:appc-closing holds for every split s_ℵ ∈ (0, 1) and every r_ℵ (PROVED). The text changes only
-  in the numbers it enters.
-- **What it absorbs.** The gain is the size of the whole loss in the level-0 proved inputs: S_F is 1.127 decades above
-  the float and W 0.393 decades above it (computed, WP-PROV).
-- **What it saves.** If S5's measured margin at element (2,1) confirms the FLOAT forecast, G's refinement loop
-  (central 3,000 CPU-h, range 30 to 100,000, estimated) and most of F's (central 350, estimated) need not run for
-  (1, D_A). It does not touch E, because the rates are a pass/fail hypothesis (b), not a term of the targets.
+- **Admissible.** lem:appc-closing holds for every split s_ℵ ∈ (0, 1) and every r_ℵ [R-SCOPE-W: ∈ (0, 1 − max(ϑ₁, ϑ₂))]
+  (PROVED). The text changes only in the numbers it enters. [R-SCOPE-W: Whether a given row is admissible, with its θ
+  and x, is H's per-row check of thm:tl5-hfaleph4 (b) and (c), not this lemma.]
+- **What it absorbs.** ~~The gain is the size of the whole loss in the level-0 proved inputs: S_F is 1.127 decades above
+  the float and W 0.393 decades above it (computed, WP-PROV).~~ [R-SCOPE-W: The record's one H run on partial proved
+  inputs (element (1,1)'s level-0 letters only: 10.4 % of G's asks and 17.6 % of F's cells; FLOAT; WP-PROV l.338–343)
+  moved both pins by −0.86 decade, with S_F 1.127 and W 0.393 above the float. S_F enters through the sum c_S, and W not
+  at all while the closing binds. On R-PREFLIGHT's corrected (2,1) margins that leaves about 1.2–1.4 decades on the
+  front rows and about −0.35 at the adopted rule row (FLOAT, partial). So the front is needed, not merely useful. The
+  full loss is a lower bound until the other three elements are served and K₃ is read. If p1A stops at maxlev with hot
+  leaves, 𝔰₁ falls about 5,040× and the front cannot absorb it (R-WP-PROV M3).]
+- **What it saves.** If S5's measured margin at element (2,1) confirms the FLOAT forecast [R-SCOPE-W: and the full
+  proved inputs and K₃, read with DONE.json `complete`, leave it standing], G's refinement loop (central 3,000 CPU-h,
+  range 30 to 100,000, estimated) and most of F's (central 350, estimated) need not run for (1, D_A). It does not touch
+  E, because the rates are a pass/fail hypothesis (b), not a term of the targets.
 
 **S5 does not depend on the targets.** The certificates of eq:appc-certificate are bounds on derivatives of f̃(ĝ) over
-the element sets, formed with the case's μ (PROVED, from the definition).
+the element sets, formed with the case's μ (PROVED, from the definition). [R-SCOPE-W: S5's sizing is not
+target-independent. Its orders N, its ρ and its tail tolerance are chosen against a target (B-SOLV HANDOFF l.16). So set
+the tail below the lowest target M2 allows, or accept a rerun.]
 
 - So S5 can run on case.txt as soon as cores are free, before the re-pin, instead of after it as in STATUS's order.
 - It measures the margin that decides both the front row and how far F and G must be refined.
@@ -47,14 +61,23 @@ the element sets, formed with the case's μ (PROVED, from the definition).
   (1, D_A) critical path, which is bound by p1A's serial post-passes.
 - The run is left as it is.
 
-**Three obligations are missing from STATUS's list.**
+**Three obligations are missing from STATUS's list.** [R-SCOPE-W: Four. (a) is named in STATUS's R-T-87 paragraph,
+l.488–496, but scheduled nowhere.]
 
-- The data checks η₀ ≤ η₀^♯ and δ_w ≤ ε^♯. WPH §8 assigns them to WP-I, but there is no tool and no cost.
+- The data checks η₀ ≤ η₀^♯ and δ_w ≤ ε^♯. WPH §8 [R-SCOPE-W: §2.6 l.355–357 and §6 items 4–5] assigns them to WP-I
+  [R-SCOPE-W: δ_w to the data, η₀ to WP-I], but there is no tool and no cost. [R-SCOPE-W: On N₀ they need the
+  development's v-derivatives of orders 4 to N + 1, fixed by the transport hierarchy, so a validated enclosure is needed
+  there, as on N₁.]
 - The statement of the continuation result itself: a new theorem or corollary, rem:tl5-beyond, the last sentence of
   rem:tl5-hfaleph-what, and chapter 01.
 - If the double-null form is claimed, the hypotheses of thm:tl5-dn for each ĝ.
+- [R-SCOPE-W: added] The first-stage conditions (X) and (T) for each ĝ (thm:tl5-xt (c): ε₀, ε₁ and K̄₁ on N₁). Without
+  them G^♯ is not wave-gauge data (cor:tl5-wg-data-first-stage), and thm:tl5-hf does not apply.
 
-**Disk is a near-term risk that is not in the record.**
+**Disk is a near-term risk that is not in the record.** [R-SCOPE-W: Superseded. The clone and a fetch pack were removed,
+and df showed 8,930 MB free at 00:2x UTC 12-13, enough through (1, D_A). For D*, add the assembly, which needs every
+element file at once (7.5 GB for (1, D*) at G0k's parameters, I-RULE), and split the execution by resume, not the
+segments.]
 
 - At DONE, s1C_r writes about 4 GB of .elem/.coef (estimated, PROD-PREP) against 4.5 GB free (computed).
 - The checkpoint clone holds 3.87 GiB of loose objects that are already on GitHub: the remote branch is at cbc0bcb,
@@ -68,6 +91,9 @@ the element sets, formed with the case's μ (PROVED, from the definition).
 | (1, D_A) | 180–2,100 (central about 650) | 230 to 100,000 (central about 3,650) |
 | both D* cases, excluding F and G | 1,450–4,000 | the same, plus about 150–180 for references and pilots |
 | F and G in D* | central about 700 | not costed in the record |
+
+[R-SCOPE-W] About 9,000 of the roughly 9,250 CPU-h central difference is C3: G's and F's refinement avoided in all three
+cases. It holds only if C3 does (review M1, M2, m10).
 
 - **Calendar for (1, D_A).** Certified about 12-21 to 12-31 (estimated) if SCOPE-P's E fits in a few hundred CPU-h.
   As now planned, G's central figure alone adds about 31 days at 96 CPU-h a day.
@@ -95,7 +121,7 @@ merged", "Earlier record"). Items 9–12 are additions. "CP" marks the critical 
 | 8a | P-GRD21 held (gain at most +0.025) | +0.025 at level four (1, D_A) | 6 | code and a reader | not costed | — | no |
 | 8b | N_Ray recheck with 40 and 41 sweeps per production grid | spot value "G_R after the N_Ray sweeps" | App C spot | each production | about two minutes per grid (NRAY) | — | done for (1, D_A) |
 | 8c | W-L2's leftovers | final W through the provider; (2, D_A) rows; V0/V0x rule row | F | 1b | small | — | final W only |
-| 9 | **added:** data checks η₀ ≤ η₀^♯ and δ_w ≤ ε^♯ per case | the two hypotheses lem:appc-closing takes as given | (a), (c) of thm:tl5-hfaleph4 | ĝ on N₀ and N₁; G^♯ on N | estimated 5–30 per case, plus a tool | 1–3 days to build | yes |
+| 9 | **added:** data checks η₀ ≤ η₀^♯ and δ_w ≤ ε^♯ per case | the two hypotheses lem:appc-closing takes as given | (a), (c) of thm:tl5-hfaleph4 | ĝ on N₀ and N₁; G^♯ on N | estimated 5–30 per case, plus a tool [R-SCOPE-W: not estimated on N₀ or N₁, since both need a validated transport enclosure (review M3); add (X) and (T) (M4)] | 1–3 days to build | yes |
 | 10 | **added:** the statement of the continuation result | new theorem or corollary in sec:tl5-beyond; rem:tl5-beyond; last sentence of rem:tl5-hfaleph-what; chapter 01 (App C Placement item 3) | the paper | 6 | none | 1–3 days of text and reading | for the paper |
 | 11 | **added:** thm:tl5-dn's hypotheses for each ĝ, if the double-null form is claimed | the double-null part of the conclusion | 10 | the case's ĝ | not costed | — | if claimed |
 | 12 | **added:** disk | room for s1C_r's end, p1A, S5, and the D* productions | 3, 4, 5 | the 12-11 decision | none | before about 12-14 18:00 UTC | yes (risk) |
@@ -148,14 +174,15 @@ reference is on no proof path.
 - **Cores.** About 1.6 cores (161 % CPU measured at 23:27 UTC) for the remaining 8 of 30 columns, at about 20,400 s
   per column. That is about 45 h wall, or 72–80 CPU-h (estimated from the log, column 22 at 21:45 UTC).
 - **Disk.** Its end-of-run write of about 4 GB of .elem/.coef (PROD-PREP, scaled from s1B), against 4.5 GB free
-  (computed).
+  (computed). [R-SCOPE-W: .coef is coef_qd's post-processing product. Free disk is now 8,930 MB.]
 - **Post-processing.** coef_qd, tables at p = 52, four overlapK runs and cert3split. These are 8–15 CPU-h (estimated)
   at memory peaks of 4–11.6 GB (computed, B-SOLV).
 
 **What stopping it would gain in calendar: little** (estimated). The freed cores could start S5 about 1.9 days
 earlier and give p1A's post-passes four workers sooner. But S5 is needed only when H runs, after the post-passes, at
 about 12-17 to 12-20, and it finishes before that even if it starts at s1C_r's end. The gain is at most about 0.5–1
-day on the post-passes, if wpd.py's claims take more than two workers (not checked).
+day on the post-passes, if wpd.py's claims take more than two workers (not checked) [R-SCOPE-W: they do, after a stop
+and resume; see C12].
 
 **What to do short of stopping it** (C6, C8). Skip its post-processing; S5 decides the strip. Reclaim disk before its
 end.
@@ -183,8 +210,8 @@ end.
 
 **References and pilots** are optional (C7).
 
-- p enters the rule only at the last step, z^F_abk = ⌊10^p C^F_abk + 1/2⌋ (eq:appc-rule-z, P-APPC2 line 801;
-  deduced from sec:appc-rule).
+- p enters the rule only at the last step, z^F_abk = ⌊10^p C^F_abk + 1/2⌋ (eq:appc-rule-z, P-APPC2 line 801 [R-SCOPE-W:
+  802]; deduced from sec:appc-rule).
 - So one production can be cut at several p, and S5 chooses p, as long as the counts (N_o, N_i) give the accuracy p
   needs.
 - The pilots see only the region near u = −10 (PROD-PREP §5 caveat). The binding growth in D* is near u*, where
@@ -303,7 +330,10 @@ certificates.
 - **Placement item 3a** is the open choice between a certified mismatch and a reference part on N₀. The present text
   already takes the first branch: lem:appc-closing assumes η₀ ≤ η₀^♯ and δ_w ≤ ε^♯ as data conditions (lines 1252,
   1292). So 3a reduces to item 9, a producer of those two bounds. It needs no new definition in sec:appc-rule. The
-  reference part would add one.
+  reference part would add one. [R-SCOPE-W: But the certified mismatch has to be certified. The development's
+  v-derivatives of orders 4 to N + 1 on N₀ (Placement 3a's own words, P-APPC2 l.1478–1481) differ from the seed's
+  (lem:tl5-xt-seed-jets (b)). That needs a validated enclosure of the transport hierarchy along N₀ and a lemma for it.
+  The appendix carries no marker for the η₀ and δ_w certificates, and one is needed at the merge.]
 - **Item 3's chapter 01 sentence** goes in with the merge. The citation from rem:tl5-beyond goes in with item 10.
 - **The paragraphs of sec:appc-outcomes, the D* parameter rows and the (2, D_A) sentence** are not numbers only. They
   were read and confirmed as text, so merging them now is a text decision, not a computation.
@@ -346,7 +376,7 @@ be proved by a program the paper does not specify. Each method was tested agains
 | 1b, 2 E (rates) | interval positive-definiteness (Rump 2010), perturbation bounds (Kato; Bauer–Fike) for node value plus remainder | SCOPE-P's question (node values plus remainder, monotonicity) | not redone here | a cited eigenvalue perturbation theorem is about half a page with proof (estimated) |
 | 2 F, G | Chebyshev or Bernstein models | SCOPE-P's question | not redone | — |
 | 5 S5 | analytic certificate by a Cauchy bound on a polyellipse | already lem:appc-analytic (|a_ijk| ≤ 8Mρ₁^−i…, P-APPC2 line 1119); a standard Chebyshev coefficient bound (Trefethen, ATAP, Thm 8.1) | in use | already written |
-| 9 data checks on N₀ | exact evaluation | ĝ − seed = (v − 1/2)⁴ × polynomial on N₀ (lem:appc-approximant (b)), so transverse derivatives of order 4 at v = 1/2 are exact multiples of the rule's integers; a 2D interval evaluation over (u, x) | applicable and cheap (estimated) | a few lines |
+| 9 data checks on N₀ | ~~exact evaluation~~ [R-SCOPE-W: a validated enclosure of the transport hierarchy along N₀ (Lohner; Berz–Makino; or Gronwall on a defect)] | ĝ − seed = (v − 1/2)⁴ × polynomial on N₀ (lem:appc-approximant (b)), so transverse derivatives of order 4 at v = 1/2 are exact multiples of the rule's integers; a 2D interval evaluation over (u, x) [R-SCOPE-W: that is ĝ's side only. η₀ and δ_w are of g − ĝ, and g's orders 4 to N + 1 on N₀ are the development's (lem:tl5-xt-seed-jets (b))] | ~~applicable and cheap (estimated)~~ [R-SCOPE-W: needed; cost not estimated] | ~~a few lines~~ [R-SCOPE-W: a lemma, 0.5–1 page by the N₁ row's estimate] |
 | 9 data checks on N₁ | a posteriori defect bound for the N₁ transport system (Newton–Kantorovich type; Gronwall), or a validated ODE enclosure (Lohner; Berz–Makino) | needed only if G^♯ on N₁ is the exact solution of the N₁ system rather than given in closed form; the rule's N₁ data are fixed-point sweeps (sec:appc-rule-data) whose defect is computable exactly | the one place where Newton–Kantorovich fits; to decide with item 9 | a Gronwall lemma with proof is 0.5–1 page (estimated); no citation needed |
 | whole approximant | radii polynomials / Newton–Kantorovich around ĝ (Day–Lessard–Mischaikow) | would replace chapter 87's a priori continuation chain (about 12,000 lines) by a fixed-point argument for a characteristic problem of the Einstein equations in five dimensions; not an established method for hyperbolic systems of this kind | no | far larger than what it replaces |
 | 6 re-pin | the closing lemma's free split (s_ℵ, r_ℵ) | lem:appc-closing for all s_ℵ ∈ (0, 1) | the main lever (C2) | none: the lemma is written |
@@ -358,7 +388,8 @@ confirmed against a publisher or index page through a web search, because OpenAl
 proxy here):
 
 - Berz, M., Makino, K. *Verified integration of ODEs and flows using differential algebraic methods on high-order
-  Taylor models.* Reliable Computing 4 (1998). doi:10.1023/A:1024467732637. **Checked** (pages unchecked).
+  Taylor models.* Reliable Computing 4(4), 361–369 (1998). doi:10.1023/A:1024467732637. **Checked** [R-SCOPE-W: pages
+  checked].
 - Johansson, F. *Arb: efficient arbitrary-precision midpoint-radius interval arithmetic.* IEEE Transactions on
   Computers 66(8), 1281–1292 (2017). doi:10.1109/TC.2017.2690633. **Checked.**
 - Day, S., Lessard, J.-P., Mischaikow, K. *Validated continuation for equilibria of PDEs.* SIAM Journal on Numerical
@@ -366,26 +397,32 @@ proxy here):
 - Rump, S. M. *Verification methods: rigorous results using floating-point arithmetic.* Acta Numerica 19, 287–449
   (2010). doi:10.1017/S096249291000005X. **Checked.**
 - Lohner, R. J. *Enclosing the solutions of ordinary initial and boundary value problems.* In: Kaucher, Kulisch,
-  Ullrich (eds.), Computer Arithmetic, Teubner (1987). **Unchecked.**
+  Ullrich (eds.), Computer Arithmetic, Teubner (1987). ~~**Unchecked.**~~ [R-SCOPE-W: *Computerarithmetic: Scientific
+  Computation and Programming Languages*, B. G. Teubner, Stuttgart 1987, pp. 255–286. **Checked.**]
 - Moore, R. E., Kearfott, R. B., Cloud, M. J. *Introduction to Interval Analysis.* SIAM (2009).
-  doi:10.1137/1.9780898717716. **Unchecked.**
-- Trefethen, L. N. *Approximation Theory and Approximation Practice.* SIAM (2013). **Unchecked.**
-- Kato, T. *Perturbation Theory for Linear Operators.* Springer (1966; 2nd ed. 1976). **Unchecked.**
+  doi:10.1137/1.9780898717716. ~~**Unchecked.**~~ [R-SCOPE-W: **Checked.**]
+- Trefethen, L. N. *Approximation Theory and Approximation Practice.* SIAM (2013). ~~**Unchecked.**~~ [R-SCOPE-W:
+  Theorem 8.1 as cited; extended edition SIAM 2019, doi:10.1137/1.9781611975949. **Checked.**]
+- Kato, T. *Perturbation Theory for Linear Operators.* Springer (1966; 2nd ed. 1976). ~~**Unchecked.**~~ [R-SCOPE-W:
+  doi:10.1007/978-3-662-12678-3 and doi:10.1007/978-3-642-66282-9. **Checked.**]
 - Gómez-Serrano, J. *Computer-assisted proofs in PDE: a survey.* SeMA Journal 76, 459–484 (2019).
-  doi:10.1007/s40324-019-00186-x. **Unchecked.**
+  doi:10.1007/s40324-019-00186-x. ~~**Unchecked.**~~ [R-SCOPE-W: SeMA J. 76(3); arXiv:1810.00745. **Checked.**]
 
 None of these needs to be cited if the changes below are adopted. The only new mathematics proposed is the N₁ bound
-of item 9, and only if it is needed. It is short enough to prove in the text.
+of item 9, and only if it is needed [R-SCOPE-W: and the N₀ bound, which is needed in any case (review M3)]. It is short
+enough to prove in the text.
 
 ## 4. The re-evaluated plan (Q4)
 
 **Can run now beside p1A without cores** (agent work, nice 19 where anything runs):
 
 1. **Reclaim disk** (C8). The clone's loose objects are pushed: the remote is at cbc0bcb (computed). Free disk goes
-   from 4.5 GB to about 8.4 GB.
+   from 4.5 GB to about 8.4 GB. [R-SCOPE-W: Done. 8,930 MB free at 00:2x UTC 12-13.]
 2. **Build S5's adapter for case.txt** (PHI-G's adapter already reads the element file), so that S5 starts the moment
    cores free.
-3. **Build the data-check producer** (item 9): N₀ exactly; N₁ after deciding what G^♯ is there.
+3. **Build the data-check producer** (item 9): N₀ ~~exactly~~ [R-SCOPE-W: by a validated enclosure of the transport
+   hierarchy along N₀]; N₁ after deciding what G^♯ is there. [R-SCOPE-W: Compute (X) and (T) for each ĝ from the same N₁
+   producer.]
 4. **WP-PROV2's builders** for R-WP-PROV's missing items: step 2c, the row constants, the 𝒮₀ step, G's per-cell
    inputs, the rates, W-L2's final W through the provider. These are theirs; listed for the order.
 5. **Merge Appendix C's text** with markers open (C5). Enter (1, D_A)'s spot values from digests.txt.
@@ -398,11 +435,14 @@ of item 9, and only if it is needed. It is short enough to prove in the text.
 - **About 12-14, 19:00–21:00 UTC (estimated): s1C_r ends.**
   - Its two cores go first to S5 on (1, D_A), with the data checks. That is 30–125 CPU-h, about 1–2 days, needing
     about 4–12 GB of memory.
-  - Then they go to p1A's post-passes as extra workers, if the claim scheme allows it.
+  - Then they go to p1A's post-passes as extra workers, if the claim scheme allows it. [R-SCOPE-W: Claims are atomic and
+    take any number of workers, but adding workers means a stop and resume, and cpl and cpf2 are serial addq passes
+    (C12).]
   - s1C_r's post-processing is skipped (C6).
 - **About 12-14 to 12-16 (estimated): p1A writes DONE.json.** The post-passes cpl, L4, cpf2 and ax follow in
   sequence: 125–240 CPU-h, done about 12-16 to 12-20 (estimated).
 - **After the post-passes:** K₃ per row, 𝔰₁^Ξ, E, F and G sized to S5's margin (C3), H, then hbind bind and check.
+  [R-SCOPE-W: Read K₃ only with DONE.json `complete` and no hot leaf. Its value decides whether C3 stands.]
 - **The re-pin of (1, D_A) alone** (C4), on the front row chosen by S5's margin (C2). B's are held against the
   targets, row 1a is entered, and (1, D_A) is certified.
 - **Then D*,** if the author keeps the gate:
@@ -423,7 +463,7 @@ the post-passes. Calendar for (1, D_A) by branch (estimated):
 **Total remaining for the three cases** (estimated, excluding E):
 
 - With C1–C10: about 1,600–9,200 CPU-h, central about 3,750. At 96 CPU-h a day that is about 17–96 days, central
-  about 39.
+  about 39. [R-SCOPE-W: Conditional on C3 holding in all three cases.]
 - As now planned: central about 13,000 CPU-h, about 135 days. That figure scales WP-PROV's (1, D_A) estimate for F
   and G to D*, which is an assumption.
 
@@ -442,21 +482,27 @@ made under the existing decisions. "Author" means it needs the author.
 - **Evidence.** The certificates depend on ĝ and μ only (PROVED, eq:appc-certificate). If μ moves at the re-pin,
   B^Ξ = max μ^(|α|/2) B is re-formed from the same B's by arithmetic.
 - **Risk.** S5's memory (B-SOLV's cert3 reached 11.6 GB) beside p1A's two 1.2–1.5 GB workers. Run it alone on its
-  two cores.
+  two cores. [R-SCOPE-W: Also a rerun, if the targets fall below its tail tolerance (review M1, M2, m6).]
 - **Decides.** Coordinator. It reorders "Next, in order".
 
 **C2. Choose the re-pinned row on the (f, ϱ_t) front by S5's measured margins, not by max-min.**
-- **Saving.** In D_A, ϱ_t gains 0.93 decade at f −0.05 and 1.16 at f −0.10 (PREFLIGHT front table, FLOAT). R-PREFLIGHT
-  gives the (2,1) margin as 0.78 [0.51] at the rule row against 2.36 [2.09] and 2.50 [2.23] at f −0.05 and −0.10
-  (FLOAT). f keeps about 7 decades (FLOAT).
+- **Saving.** In D_A, ϱ_t gains 0.93 decade at f −0.05 and 1.16 at f −0.10 (PREFLIGHT front table, FLOAT) [R-SCOPE-W:
+  from the same-floor row in C7p; 0.89 and 1.03 in RC7cr; from the adopted rule row, 1.58 and 1.72]. R-PREFLIGHT gives
+  the (2,1) margin as 0.78 [0.51] at the rule row against 2.36 [2.09] and 2.50 [2.23] at f −0.05 and −0.10 (FLOAT). f
+  keeps about 7 decades (~~FLOAT~~ [R-SCOPE-W: estimated]).
 - **What the gain absorbs.** In D_A the closing binds (COMB27, 0.011 away; FLOAT), so a rise in S_F passes one for one
-  into ε^♯ and hence into both targets (deduced from eq:appc-budgets). The gain absorbs the level-0 rise of 1.127
-  decades in S_F and 0.393 in W (computed, WP-PROV).
+  into ε^♯ and hence into both targets (deduced from eq:appc-budgets). ~~The gain absorbs the level-0 rise of 1.127
+  decades in S_F and 0.393 in W (computed, WP-PROV).~~ [R-SCOPE-W: "One for one" is contradicted by WP-PROV's H run:
+  both pins fell 0.86, not 1.13, because S_F enters through the sum c_S. The figures are FLOAT and come from element
+  (1,1) only. On them the (2,1) margin is about −0.35 at the rule row and 1.2–1.4 at the front, so the front is needed.
+  Absorption of the full loss is not established until the other elements are served and K₃ is read (review M1, M2).]
 - **In D*.** The front gives +0.71 to +1.0 at (1, D*) and +0.52 to +0.82 at (2, D*) for −0.05 to −0.10 of f (FLOAT).
   PREFLIGHT gives the p back to 55–56 and 58–59. The f side in D* is unmeasured, because no Λ₄ exists there.
-- **Evidence.** Admissibility is PROVED: lem:appc-closing holds for any s_ℵ ∈ (0, 1) and any r_ℵ. The text changes
-  only in its data.
+- **Evidence.** Admissibility is PROVED: lem:appc-closing holds for any s_ℵ ∈ (0, 1) and any r_ℵ [R-SCOPE-W: ∈ (0, 1 −
+  max ϑ); each row's θ and x are H's check]. The text changes only in its data.
 - **Risk.** The printed targets move further from A-APPC4's pins: f down by up to 0.1 decade plus the proved losses.
+  [R-SCOPE-W: The margins use P-RES2's layout-A 2𝒢^ρ. p1A's values at (1,1) and (1,2) are 0.80 and 0.72 decade larger,
+  and (2,1)'s is still running. So S5's margin must use p1A's values, and the binding element may change.]
 - **Decides.** Coordinator. The rule-row choice was the coordinator's 12-12 decision under D1. Tell the author, since
   the printed targets change.
 
@@ -465,14 +511,15 @@ C2.
 - **The stopping rule.** Refine until H's bound passes every certificate with a stated margin, for example 0.3
   decade.
 - **Saving in (1, D_A).** If S5 confirms a (2,1) margin of about 2.2–2.5 decades at f −0.10, the level-0 loss leaves
-  about 1.1–1.4 decades (FLOAT). Then:
+  about 1.1–1.4 decades (FLOAT) [R-SCOPE-W: On the record's figures, 2.09–2.23 − 0.86 ≈ 1.2–1.4. That is partial (one
+  element of four) and before K₃: a lower bound of the loss, not the whole]. Then:
   - G's loop goes from central 3,000 CPU-h (30–100,000) to 0–1,200: none, or one level of the cells that matter.
   - F's goes from central 350 (15–3,000) to 0–350 (estimated).
   - Saving: about 2,000–3,000 CPU-h central, or 20–30 days at 96 CPU-h a day (estimated).
 - **Saving in D*.** G has 0.7–1.0 decade of slack (COMB27, FLOAT). F binds through 𝔨_rec one for one, so F's
   precision still matters there.
-- **Evidence.** Estimated. It depends on S5's number and on SCOPE-P's route. If SCOPE-P makes G cheap anyway, the
-  saving shrinks to what that route costs.
+- **Evidence.** Estimated. It depends on S5's number and on SCOPE-P's route [R-SCOPE-W: and on the full proved inputs
+  and on K₃ (review M1, M2)]. If SCOPE-P makes G cheap anyway, the saving shrinks to what that route costs.
 - **Risk.** A refinement sized to one margin must be redone if the targets later move. That is R-T-87's rule: one run
   of H per case.
 - **Decides.** Coordinator, with SCOPE-P.
@@ -488,7 +535,8 @@ its own run.
 certified-mismatch branch the text already takes. Enter (1, D_A)'s spot values from digests.txt now.
 - **Saving.** It takes the merge, its reader pass and the crosswalk off the critical path. About 1–2 days at the end
   (estimated).
-- **Evidence.** The text is reader-confirmed (R-A-APPC4 0M). No new mathematics is added.
+- **Evidence.** The text is reader-confirmed (R-A-APPC4 0M). No new mathematics is added. [R-SCOPE-W: Add pending
+  markers for the η₀ and δ_w certificates and for (X) and (T), which the appendix does not carry (review M3, M4).]
 - **Risk.** PAPER.md carries pending markers until the numbers land. Lint flags 11 lines in the merged text
   (computed). Decision 12-04 keeps the targets marker open until then.
 - **Decides.** Coordinator (the usual merge after a reading). Tell the author.
@@ -508,17 +556,23 @@ certificates.**
 - **Evidence.** p enters only in eq:appc-rule-z (deduced from sec:appc-rule). The pilots cannot see u* (PROD-PREP).
 - **Risk.** There is no early warning on M or the counts near u = −10. A failed production costs 251 or 411 core-h
   (I-RULE, provisional). S5 on (1, D_A) at M = 184, layout B, gives the near-u = −10 evidence for seed 1. The
-  production checks its own defects per cell.
+  production checks its own defects per cell. [R-SCOPE-W: It also drops I-RULE's segment criterion of agreement with the
+  quad-double reference where it covers. That is not a proof-path criterion. Choosing p after the production costs one
+  S5 per candidate p.]
 - **Decides.** Author. It removes a planned cross-check and concerns D*, beyond the gate.
 
-**C8. Reclaim the checkpoint clone's 3.87 GiB of loose objects before s1C_r's end. Plan D*'s disk.**
+**C8. Reclaim the checkpoint clone's 3.87 GiB of loose objects before s1C_r's end. Plan D*'s disk.** [R-SCOPE-W: The
+reclaim is done: 8,930 MB free at 00:2x UTC 12-13.]
 - **Saving.** It avoids an out-of-space failure at s1C_r's final write (about 4 GB against 4.5 GB free). That failure
   could also stop p1A's writes.
 - **Evidence.** Computed: `git count-objects` gives 3.87 GiB loose. The remote branch is at cbc0bcb, which is the
   clone's HEAD.
 - **D*.** (1, D*)'s first segment as the rule cuts it (columns 0–31 × 30 rows, 960 cells at about 1.43× the nodes per
   cell) needs about 8–11 GB at peak (estimated from (1, D_A)'s 3.9 GB for 480 cells). Run it in smaller pieces
-  (I-RULE: segmenting does not change the output) and push and delete per piece.
+  (I-RULE: segmenting does not change the output) and push and delete per piece. [R-SCOPE-W: Split the execution by
+  resume. Moving segment boundaries changes the parameters, and the equal-M resampling may change the integers. Plan
+  room for assembly too: every element file at once, 7.5 GB for (1, D*) at G0k's parameters (I-RULE), more at today's
+  M.]
 - **Risk.** None for the proof. Pushes need the clone, or a fresh shallow one.
 - **Decides.** Coordinator, under the decision of 12-11. It is urgent: before about 12-14 18:00 UTC.
 
@@ -530,17 +584,24 @@ parameter sentence (M = 168, p = 55; line 823) and its target sentence (line 128
 - **Decides.** Coordinator for the leftovers. Author for deleting the sentences, which is a text change that removes
   no hypothesis.
 
-**C10. Add three items to the outstanding list.**
+**C10. Add three items to the outstanding list.** [R-SCOPE-W: Four; (d) is added.]
 - (a) **The data checks** η₀ ≤ η₀^♯ and δ_w ≤ ε^♯ per case. η₀ and δ_w are formed from the derivatives of G^♯ − ĝ on
-  N of order at most 4, and 5 in the 𝔟 terms (def:tl5-hf4-constants). WPH §8 items 4–5 leave them to WP-I. Estimated
-  5–30 CPU-h per case plus a tool. On N₀ the computation is exact (ĝ − seed = (v − 1/2)⁴ × polynomial). On N₁ it
-  depends on what G^♯ is.
+  N of order at most 4, and 5 in the 𝔟 terms (def:tl5-hf4-constants). WPH §8 [R-SCOPE-W: §2.6 l.355–357 and §6] items
+  4–5 leave them to WP-I [R-SCOPE-W: δ_w to the data]. Estimated 5–30 CPU-h per case plus a tool. ~~On N₀ the
+  computation is exact (ĝ − seed = (v − 1/2)⁴ × polynomial).~~ [R-SCOPE-W: On N₀ it is not exact. η₀ and δ_w are of g −
+  ĝ, and g's v-derivatives of orders 4 to N + 1 on N₀ are the development's, fixed by the transport hierarchy
+  (lem:tl5-xt-seed-jets (b); Placement 3a). A validated enclosure is needed there, as on N₁; cost not estimated.] On N₁
+  it depends on what G^♯ is.
 - (b) **The continuation statement:** a new theorem or corollary in sec:tl5-beyond; rem:tl5-beyond ("no existence is
   claimed beyond the strip"); the last sentence of rem:tl5-hfaleph-what; chapter 01's sentence (App C Placement
   item 3). Possibly the abstract and thm:ten-l5. Text, 1–3 pages and a reader (estimated).
 - (c) **If the double-null form is claimed, thm:tl5-dn's hypotheses for each ĝ.** Not costed.
+- (d) [R-SCOPE-W: added] **The first-stage conditions (X) and (T) for each ĝ** (thm:tl5-xt (c): 2ε₀ + 4.996 (v* − 1/2)
+  e^(K̄₁(v* − 1/2)) ε₁ < κ_m, with ε₀ and ε₁ on N₁ from lem:tl5-xt-gauge (c)). Without them G^♯ is not wave-gauge data
+  (cor:tl5-wg-data-first-stage), and thm:tl5-hf does not apply. ε₁ needs the development's first transverse derivatives
+  on N₁, from the same producer as (a). Not costed; likely small.
 - **Saving.** Negative: this is scope added. Without these items, the certified numbers prove nothing in the paper.
-- **Decides.** Coordinator for (a). Author for the scope of (b) and (c).
+- **Decides.** Coordinator for (a) [R-SCOPE-W: and (d)]. Author for the scope of (b) and (c).
 
 **C11. Drop P-GRD21 from the outstanding list.** It stays in the record as held.
 - **Saving.** Its code and its reading.
@@ -551,6 +612,13 @@ parameter sentence (M = 168, p = 55; line 823) and its target sentence (line 128
 than in sequence.
 - **Saving.** Up to 1–2 days of the post-passes' 2.6–5 days of wall time (estimated).
 - **Evidence.** None yet. It depends on wpd.py's claim scheme and the sidecars' independence, which I did not read.
+  [R-SCOPE-W: Read:
+  - claim() is an atomic os.mkdir (wpd.py l.595–599), so any number of workers is safe;
+  - `wpd_run.sh start RUN [NW]` refuses while workers are alive, so adding workers means a stop and resume;
+  - cpl and cpf2 run as addq, one serial process with an unlocked read-modify-write of config.json (R-WP-CPL M3), and
+    the confirmed recipes require each to run alone after DONE;
+  - L4 is claimable after the coupling addq (WP-L4).
+  Concurrency needs staggered registrations and the readers' confirmation.]
 - **Risk.** Store write conflicts.
 - **Decides.** Coordinator, after a check by the authors of the sidecars.
 
@@ -566,13 +634,19 @@ than in sequence.
 1. **SCOPE-P's answer on E.** Whether E is affordable decides whether (1, D_A) can be certified on this route. Their
    answer on F and G decides how much C3 saves.
 2. **S5's measured margins on (1, D_A).** The (2,1) margin at the front row decides C2 and C3. Until it is measured,
-   the 2.2–2.5 decades are FLOAT.
-3. **What G^♯ is on N₁, and so whether the data check there needs a validated ODE bound** (item 9).
+   the 2.2–2.5 decades are FLOAT. [R-SCOPE-W: They are also partial: 1.2–1.4 after the one-element proved loss, before
+   K₃.]
+3. **What G^♯ is on N₁, and so whether the data check there needs a validated ODE bound** (item 9). [R-SCOPE-W: On N₀ it
+   does in any case (review M3).]
 4. **Whether the continuation statement concludes on the background or on ĝ, and whether it claims the double-null
    form** (items 10, 11). The coverage of D_A by D* depends on the first. thm:tl5-dn's hypotheses depend on the
    second.
 5. **Whether the option ∘ is admissible in products** (the Π fallback for D*).
-6. **Whether wpd.py takes more than two workers** for the post-passes (C12, Q2(a)).
+6. **Whether wpd.py takes more than two workers** for the post-passes (C12, Q2(a)). [R-SCOPE-W: Answered: yes, after a
+   stop and resume; see C12.]
 7. **Whether the rule's implementation refuses on every condition rem:appc-rule-defined names** (parameters marker).
 8. **Every cost figure on D*.** All are estimated. The jets pass near u* and the disk are the least certain.
-9. **The five unchecked literature entries, and the page range of Berz–Makino,** in §3.
+9. **The five unchecked literature entries, and the page range of Berz–Makino,** in §3. [R-SCOPE-W: Closed: all
+   confirmed.]
+10. [R-SCOPE-W: added] **K₃ from p1A**, read only with DONE.json `complete` and refine.log's last `hot` empty. It
+    decides 𝔰₁, and so whether C2's front absorbs the proved loss and whether C3 saves anything (R-WP-PROV M3).
