@@ -1,0 +1,24 @@
+{
+ "cells": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpf1/out/in/wscan_p70_seam_cells.npz",
+ "cells_md5": "d9363954be01533cd699ac5bd3acfd81",
+ "n": 1744,
+ "h": "2e-4",
+ "provider_code_md5": "1eed17529ea52e89d727bd8305c99c3a",
+ "lf3_md5": "9382593566e3e42376ceb6617dfa45e5",
+ "cells3_md5": "efc7b11c460d82196c18c87707a5fb81",
+ "finite": 1744,
+ "Krecr_over_cells": [
+  0.9999999999999996,
+  0.9999999999999997,
+  0.9999999999999999
+ ],
+ "Ksharp_over_Krecr": [
+  1.4739415460343375,
+  1.5202582197647314,
+  1.5744171423380746
+ ],
+ "Ksharp_ge_Krecr": true,
+ "cpu_s": 0.7641281369999999,
+ "status": "PROVED (lf3 enclosures, u = 1, h = 2e-4)"
+}
+CPURUN rc 0 cpu_user 0.7 cpu_sys 0.2 wall 6.9 maxrss_MB 64

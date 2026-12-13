@@ -1,0 +1,4 @@
+three steps, as in [Hin26a, Appendix B, pp. 85–98]: the Fredholm property and index 0 ([[sec:iv6-1]]), by radial
+estimates and the relative index formula of [[lem:iii-f1-3-1]] (for b-elliptic operators on compact manifolds with
+boundary this is Melrose's [[thm:std-relative-index]]), with the indicial roots counted by type and degree on 𝕊³;
+solvability on edge-b spaces

@@ -1,0 +1,1 @@
+its selftest passes under both settings and the new control is rejected, §8

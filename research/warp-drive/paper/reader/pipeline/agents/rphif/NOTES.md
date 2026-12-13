@@ -1,0 +1,30 @@
+# R-PHI-F notes (started 2026-12-11 06:14 UTC)
+- brief: S/brief_rphif.txt. Work only in S/rphif/. Review -> S/reader/reviews/R-PHI-F.md
+- copies: S/rphif/new (phif code c33e4e57, engine identical to adopted), S/rphif/adopt (rphic code_fix 22124672). eng/ fl/ identical between them (cmp).
+- run.sh: autogroup/oom, nice 19, BLAS 1 thread, free>4000 check, ulimit -v 3.5GB, RUSAGE line.
+- job queue (one at a time): J1 adopted selftest; J2 new code all-old selftest; J3 new defaults selftest; ...
+- J1 adopted selftest started 06:17, PIDs 14178/14195/14196
+- 06:23 queue jobs1.txt launched under timeout 5900 (waits for J1 PID 14196)
+- 06:30 appended J8a/J8b (dump.py: full GJ/Gmax/Gw per word and cell, adopted vs new under old settings, three batches A thin FIX_NODE mu1, B b2 d00/d04 mu1, C same at 3e-6) to jobs1.txt
+- 06:30 J2 (new code, all old settings) selftest PASS 68.1 CPU-s 907 MB; output identical to J1 (adopted) apart from timing lines
+- 06:36 J3 (new defaults) selftest PASS 79.3 CPU-s 621 MB; identical to PHI-F selftest_final_new.log; first 14 lines = adopted; phase 4.06e-16 vs 5.65e-16; deep=2 block: k1 control decided where Ball path not used (k2 0.9321, k3 0.9494 also below)
+- 06:40 code_fix/ = new/ + (1) min: both reciprocals guarded, raise only if both fail; (2) selftest deep block asserts |fast/full-1|<=1e-3 and adds control ball_scramble (stacked columns cell-major, stage1 hook). Queued J10 (new defaults) J11 (old settings) selftests.
+- 06:40 J4a r4 3 cells 25 CPU-s. Queued J12: u2 mu1 min, all 15 cells (PHI-F's batch cost 128.4 CPU-s on 12-06) to test the load explanation of the x2
+- 06:41 J4a done (52.4 CPU-s, 599 MB): u2 mu1 thin/vc/t4 r4+min reproduce PHI-F 15-cell batch to <=2.1e-16 rel (thin bitwise; vc,t4 1-2 ulp: per-cell values depend on batch size at ulp level). All u2 ratios in report table reproduce. r4 3 cells 25.3 CPU-s, min 27.0.
+- 06:47 J4b done (59.5 CPU-s, 736 MB): b2 mu1 thin/d00/d04/t4 r4+min = PHI-F 15-cell batch to <=2.2e-16 (not bitwise except thin-min, t4-r4). All b2 ratios and t-cliff 6.784;16.407 -> 1.118;1.415 reproduce. r4 4 cells 30.2 CPU-s, min 29.2. cmp_runs.txt
+- 06:49 J5a done (27.6 CPU-s, 599 MB). Fixed copy: summary/§1.1-1.4/§3.2/§3.5/§5 edits done; §3.3 s2batch and §4 mu=1 text wait on J5b and J12.
+- draft review R-PHI-F.draft.md has placeholders {{...}}; fill from cmp_runs.txt, J8 npz compare, J9 counts, J10/J11, J12.
+- 06:55 cont.sh launched (timeout 5940): waits for q.sh 15812 and any orphan python (cwd rphif), then reruns q.sh
+- 06:52 J5b done (27.2 CPU-s, 483 MB): s2batch None vs 1 on b2 d00,d01,d04 mu1: 4 of 24 values differ by 1 ulp (<=2.2e-16). m2 confirmed. Fixed copy §3.3 rewritten; caveats list edited.
+- 06:55 J6 fast b2vc case k4: bitwise = PHI-F fast_b2vc_fast.json; 32.9 CPU-s today vs 58.6 on 12-06 (day effect x0.56). J7 full running.
+- Remark 3 measurement checked: tcmp_{u2,b2}_mu1_k3 stage2t outputs (Gmax_t, Gw_t) bitwise = R-PHI-C val_r2 '1|nb4' at k1..k3 (stage2r differs by 1 ulp in Gw at some k, as expected).
+- fill/ holds replacement texts for the draft placeholders (J4TABLE, J5 so far).
+- 07:07 J7 full b2vc case k4 done (123.5 CPU-s, 948 MB): J6/J7 bitwise = PHI-F; fast/full b2 Gmax 1,1,1.000798,1.001845,1.003033 Gw 1,1,1.001516,1.005339,1.013074; k0,k1 bitwise. Ratio full/fast x3.75 today vs x3.70 on 12-06. fill/J67.txt written. FINDINGS draft in fill/FINDINGS.txt (m1,m2,n1..n14).
+- 07:25 J8a/J8b: 36 arrays, 2856 values bitwise equal (adopted vs new under old settings). J9 counts = report/cost.txt at every width. J10 running.
+- 07:34 J10 code_fix selftest new defaults PASS 93.7 CPU-s 629 MB; = J3 + nearness line (True) + ball_scramble control (k2 1.2391, k3 1.4610 x float; scrambled/full 1.166/1.346, 1.193/1.330) rejected by tightness and nearness (containment holds). code_fix md5 1871c3b7.
+- 07:40 J11 code_fix selftest old settings PASS 68.7 CPU-s 911 MB, identical to J2 (= adopted J1). J12 running.
+- 07:46 J12 u2 15 cells mu1 min today: 63.6 CPU-s (vs 128.4 on 12-06), bitwise = PHI-F t1_u2_mu1 min; fit 19.1+3.06*15 = 65.0. x2 = day's load. maxrss 1529 MB. Queue done; cont.sh will rerun q.sh (all skipped).
+- 07:55 Review written: S/reader/reviews/R-PHI-F.md md5 61bcc665 (copy out/R-PHI-F.assembled.md). Fixed copy PHI-F.fixed.md md5 d2287447. code_fix/phic.py md5 1871c3b7. Verdict CONFIRMED WITH THE FIXED COPY; m1, m2, n1-n15; no M.
+- 09:41 NEW TASK: confirm read of PHI-F.addendum.md (515a4cf7). Note -> S/reader/reviews/R-PHI-F-addendum.md; fixed copy if needed S/rphif/PHI-F.addendum.fixed.md
+- 09:45 add_chk.py: all addendum tables reproduce except '288 values largest 0.9974' (true max 0.998645 at S1(2,0) d04 k0; 0.9974 is max over k>=1). Running A2: b2 t4 fast single cell (one-ulp k0 question).
+- 09:50 A2 single fast b2 t4: k0 = full bitwise (batch effect, not m2). Note written S/reader/reviews/R-PHI-F-addendum.md; fixed addendum S/rphif/PHI-F.addendum.fixed.md (3dc99f76). Verdict CONFIRMED WITH THE FIXED COPY (a4 m; a1,a2,a3,a5,a6,a7 n).

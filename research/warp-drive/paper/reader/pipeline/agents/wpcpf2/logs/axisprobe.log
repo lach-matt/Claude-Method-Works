@@ -1,0 +1,21 @@
+2026-12-12T14:09:44Z start (10596 MB available): python3 vm.py scripts/axisprobe.py pilot/tB2b res/axisprobe.json 0.7518908362835646,-0.9934217948466539 [[0.7406598217785358, 0.7518908362835646], [-1.0, -0.9934217948466539], [-1.0, -0.99609375]]
+F_0_0 0.08692831901 0.08692831836 0.08692830798 0.08692814189 0.08692761042 0.08692548465 0.08691698339 0.08688300759 0.08683777904 0.08674756882 0.08621303472
+F_0_par 0.0002242508319 0.0002242508302 0.0002242508033 0.0002242503728 0.0002242489951 0.0002242434847 0.0002242214463 0.0002241333436 0.0002240159996 0.000223781739 0.0002223875243
+FD_0 0.0003035682019 0.0003035681997 0.0003035681632 0.0003035675802 0.0003035657147 0.0003035582528 0.000303528408 0.0003034090739 0.0003032500727 0.0003029324421 0.0003010361105
+x 1 sigma 1: F_0_0 0.0871335993 F_0_par 0.0002345581347 FD_0 0.0003100152689 cpu 4.2
+x 4 sigma 1: F_0_0 0.08699335112 F_0_par 0.0002330500885 FD_0 0.0003074544389 cpu 10.9
+x 16 sigma 1: F_0_0 0.08696488072 F_0_par 0.0002329334573 FD_0 0.0003072699604 cpu 29.9
+x 4 sigma 4: F_0_0 0.08696228169 F_0_par 0.0002249749334 FD_0 0.0003040594571 cpu 29.8
+[vm] ball      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/ball.py
+[vm] tmk       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/tmk.py
+[vm] bjet      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/bjet.py
+[vm] cells     /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/cells.py
+[vm] cells3    /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/cells3.py
+[vm] che       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/che.py
+[vm] letters   /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/letters.py
+[vm] prodbg    /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/prodbg.py
+[vm] cpl       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/cpl.py
+[vm] cpf       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/cpf.py
+[vm] cpfp      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/cpfp.py
+[vm] VmHWM 283368 kB, CPU 104.6 s
+2026-12-12T14:18:46Z end rc=0

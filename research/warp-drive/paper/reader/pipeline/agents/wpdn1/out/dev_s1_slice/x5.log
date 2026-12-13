@@ -1,0 +1,13 @@
+start Sun Dec 13 05:28:58 UTC 2026 avail 9978MB: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpdn1/code/dev_n1.py --seed 1 --x 0.075 --N 40 --h 0.05 --nout 5 --out /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpdn1/out/dev_s1_slice/x5.pkl.tmp
+seed 1 x 0.075 steps cpu 189.8 s rows 301
+R ['11.7306909137', '0.00365599232043', '0.000541059222187', '-0.00371615287816', '1.61414515112e-5']
+Ru ['-1.00351794552', '-0.00128746355273', '0.000184880762106']
+rho ['-1.00351794552', '-0.00128746355273', '0.000184880762106']
+Wu ['0.000427724475142', '-0.00109720928750', '0.000210187996379']
+bu ['-0.000380600294572', '6.36988856518e-5']
+E3 ['0e-75', '0e-75', '0e-75', '0e-75']
+E1 ['0e-76', '0e-76', '0e-76', '0e-76', '0e-76']
+rform ['0e-76', '0e-78', '0e-78', '0e-78', '0e-78']
+rusage: exit 0 cpu_user 28.4 s cpu_sys 0.1 s maxrss 85 MB wall 205.9 s
+exit 0
+end Sun Dec 13 05:32:24 UTC 2026 wall 207 s

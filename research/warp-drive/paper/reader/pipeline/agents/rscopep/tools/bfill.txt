@@ -1,0 +1,8 @@
+B_DW=ΔW 0.01–0.11, the ax letters; a constant s_u = 2 left W at the stub's value exactly on the 46-chunk copy
+B_M2=about 0.0–0.5
+B_M3=about 0.55–0.7
+B_LEVER=measured: a constant s_u = 2 returns W to the stub's 11.928498 on the 46-chunk copy; h.py prices that ΔW at ϱ_t 0.29 and f 0.50 at the case row, the pick moving to θ = 0.625
+B_ANS=R-SCOPE-P's run B46su2 gives W = 11.928498 at s_u = 2 on the 46-chunk copy, the stub's value to every printed digit, at the same cell, in 170 CPU-s. The price moves to the seam cells, whose C₁^Π brackets grow (cell-over-node ratio at the evaluator nodes up to 6.85 against 1.99), and G's adapter and H, reading the same 𝔲₁, see that while the seam rows stay hot. On the full store, choose the constant by W itself (a scan of W over s_u = 2^k, about eight F runs, under 1 CPU-h).
+B_LEV=R-SCOPE-P ran it (B46su2, 170 CPU-s). W = 11.928498 at s_u = 2 on the 46-chunk copy, the stub's value to every printed digit, at the same cell as the scan's 12.471568, where the entry falls 3.49-fold, W's factor. The seam cells pay instead: C₁^Π's cell-over-node ratio at the 645 evaluator nodes rises from at most 1.99 (40 above 1) to 6.85 (160 above 1).
+B_SUM6=about 0.0–0.5
+B_SUM4=Measured here: a constant s_u = 2 gives W = 11.928498 on the 46-chunk copy, the stub's value exactly; the seam cells' C₁^Π brackets grow instead, which G and H see while the seam rows stay hot.

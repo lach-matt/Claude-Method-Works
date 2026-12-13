@@ -1,0 +1,19 @@
+*(ii) The kernel.* Let θ ∈ [0, π], σ̂ := e^(iθ), β ∈ (0, ½) (by [[thm:i-c-4-3]] (3) this covers every weight in the
+gap), and u_0 ∈ 𝒳(β) with N_tf((2L_b)^(·), σ̂)u_0 = 0.
+
+*Step 1.* By [[thm:i-c-4-3]] (5), with the gap (0, β_+), u_0 ∈ ρ_ztf^(−β′)C^∞_b near ztf for every β′ > 0; and
+(2L̄)^(σ̂)u_0 = 0 on ℝ⁴ ∖ 0 (the description above).
+
+*Step 2: the gauge 1-form.* The linearised second Bianchi identity on Minkowski space, δ̄Ḡ D Ric = 0, gives
+δ̄Ḡ(2L̄) = 2δ̄Ḡδ̄*_(Ē_C)δ̄_(Ē_Υ)Ḡ = □̄^C δ̄_(Ē_Υ)Ḡ; the operators are stationary, so their spectral families compose,
+and η_0 := (δ̄_(Ē_Υ)Ḡ)^(σ̂)u_0 satisfies (□̄^C)^(σ̂)η_0 = (δ̄Ḡ)^(σ̂)(2L̄)^(σ̂)u_0 = 0, that is,
+N_tf((□^C_b)^(·), σ̂)η_0 = 0.
+
+*Step 3: η_0 ∈ 𝒳_(□^C)(β_C), β_C := 1 + 2β ∈ (1, 2).* (δ̄_(Ē_Υ)Ḡ)^(σ̂) = ρ̂A_1 + σ̂A_0 with
+A_1 := ρ⁻¹(δ̄_(Ē_Υ))^(0)Ḡ ∈ Diff¹_b and A_0 a bundle map, both homogeneous of degree 0. Near ztf, ρ̂ = r̂⁻¹, so
+η_0 ∈ ρ_ztf^(−1−β′)C^∞_b for every β′ > 0, hence η_0 ∈ H^∞_(b,−1−2β) there ([[lem:i-c-2-2]] (f)), which is the ztf part
+of 𝒳(β_C). Near sctf, ρ̂A_1 ∈ Diff¹_sc and A_0 has order (0, 0), so η_0 ∈ H_sc^(s−1,𝗋+α_+) there, with the common
+orders; in between η_0 is smooth. With N_tf η_0 = 0, η_0 ∈ 𝒳_(tf,θ) for (□^C_b)^(·) at the regularity s − 1 and the
+weight β_C, which lies in the gap (−C_0, 2) of □^C_b (C1).
+
+*Step 4.* By [[thm:iii-e-1-1]] (4), (□^C_b)^(·) is tf-admissible with the weight β_C ∈ [−C_0, 2), so η_0 = 0.

@@ -1,0 +1,17 @@
+2026-12-12T13:07:24Z start (11595 MB available): python3 vm.py scripts/prodtime.py pilot/tB2b pilot/tB2b/store/L00/c00100.npz 3 2 res/prod_m3_b2.json cpf3
+mode lanes mmax 3 batch 2 cells 2 cpu 122.8 (61.40 per cell) VmHWM 517040 kB
+{"jets": 0.86802571, "rec": 12.37572963, "words": 42.773563972999995, "gram": 66.77634624000001, "w_P": 17.710099588, "w_dense": 2.194512626999998, "w_inputs": 19.973378268999998, "w_algebra": 21.503809552, "w_vals": 0.7428856160000024}
+relative to the frozen values: [-1.7763568394002505e-15, 1.5543122344752192e-15]
+[vm] ball      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/ball.py
+[vm] tmk       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/tmk.py
+[vm] bjet      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/bjet.py
+[vm] cells     /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/cells.py
+[vm] cells3    /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/cells3.py
+[vm] che       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/che.py
+[vm] letters   /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/letters.py
+[vm] prodbg    /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/prodbg.py
+[vm] cpl       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/cpl.py
+[vm] cpf       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/cpf.py
+[vm] cpfp      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/cpfp.py
+[vm] VmHWM 517040 kB, CPU 123.1 s
+2026-12-12T13:18:15Z end rc=0

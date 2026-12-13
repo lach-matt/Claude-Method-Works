@@ -1,0 +1,15 @@
+import pickle, flint, time
+from biv2 import *
+t=time.time()
+Dk = F.discriminant('k')
+print('disc_k done', time.time()-t, Dk.degrees())
+p = uni_h(Dk)
+pickle.dump([int(c) for c in p.coeffs()], open('disck.pkl','wb'))
+roots_in(p, lo, hi, 'disc_k F')
+t=time.time()
+Fh = F.derivative('h')
+R = F.resultant(Fh, 'k')
+print('res done', time.time()-t, R.degrees())
+p2 = uni_h(R)
+pickle.dump([int(c) for c in p2.coeffs()], open('resh.pkl','wb'))
+roots_in(p2, lo, hi, 'res_k(F,F_h)')

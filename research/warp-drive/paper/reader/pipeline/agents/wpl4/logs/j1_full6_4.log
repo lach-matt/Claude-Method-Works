@@ -1,0 +1,3 @@
+2026-12-12T00:39:55Z start (15521 MB available): python3 meas6.py full6 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpl4/meas/j1_full6_4.json /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpd/pilot/s1/store/L00/c00234.npz
+{"mode": "full6", "ncells": 4, "cpu_letters": 1372.087220787, "cpu_bg": 0.04896305199999999, "wall": 1796.1574594974518, "vmhwm_mb": 342}
+2026-12-12T01:09:52Z end rc=0

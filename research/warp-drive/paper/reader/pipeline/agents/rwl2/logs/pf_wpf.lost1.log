@@ -1,0 +1,29 @@
+00:37:51 start pf_wpf avail 12340: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwl2/code/wdrun2_rwl2.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwl2/code/out/var_pf_wpf.json
+=== variant pf_wpf: {"COVER": "o2cov_s1_A_base.npz", "SEL1": "own", "SEL0": "pi1", "QTOP": 32, "QMAX": 14, "LEAF": "wpf_own", "QTOL": 0.002, "O2": "cov", "CANDS": "fine", "ZETA0": "zeta0_t1e-06.npz", "YF": "1e-06", "ZETA1": "zeta1_ev_lJ.npz", "FAM1": "L", "LG1": "0.25,0.5,1,2,4,8,16", "SELFILE": "sel_ad_wpf.npz"}
+zeroth-order choices: u0 = zeta0 x rule C (zeta0 t=1e-06), y0^h = 1e-06 mu^-2
+build restored from /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwl2/code/out/build_s1_A_zeta0_t1e-06_yf1e-06_cvbase.pkl (24921 cover cells)
+leaf wpf_own: x 0.2, s1 0.0001163650126, x^psi 0.000338347, x^psi_q 0.00398076; first-order brackets re-formed (apply re-forms their tables)
+O2 cov: 9817 of 24921 cover cells inside a source cell (9817 sources); on them frak z' median -0.225 dec, r_sharp median -1.192 dec below the table; 2s
+ZETA1 zeta1 ev_lJ: u1 = zeta1 x PORT-B rule; zeta1 on the cover cells in [0.4532, 0.8963], median spread zhi/zlo 1.0743
+CANDS fine: 1850 candidate forms (PORT-B 169)
+SELFILE sel_ad_wpf.npz: the selections read (JF, LF, LG1, SEL, SEL1, SEL1F)
+FAM1 L: tables of 430 (form, L) pairs on 24921 cover cells; 10s
+built and switched: 24921 cover cells, cpu 13s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 683274858938.9857, "entry_Pi1L2": 683354377479.7229}
+query level 1: {"level": 1, "cells": 736, "infinite": 0, "entry_txtPi1L2": 354690675729.03577, "entry_Pi1L2": 354731954117.34186}
+query level 2: {"level": 2, "cells": 960, "infinite": 0, "entry_txtPi1L2": 316688094293.86926, "entry_Pi1L2": 316724949996.6624}
+query level 3: {"level": 3, "cells": 1184, "infinite": 0, "entry_txtPi1L2": 298732695070.3346, "entry_Pi1L2": 298767461149.7121}
+query level 4: {"level": 4, "cells": 1392, "infinite": 0, "entry_txtPi1L2": 291878768963.84155, "entry_Pi1L2": 291912737393.20276}
+query level 5: {"level": 5, "cells": 1604, "infinite": 0, "entry_txtPi1L2": 287988239571.8352, "entry_Pi1L2": 288021755227.0076}
+query level 6: {"level": 6, "cells": 1820, "infinite": 0, "entry_txtPi1L2": 285729126485.66797, "entry_Pi1L2": 285762379228.5239}
+query level 7: {"level": 7, "cells": 2032, "infinite": 0, "entry_txtPi1L2": 281587824972.98596, "entry_Pi1L2": 281620595757.15607}
+query level 8: {"level": 8, "cells": 2184, "infinite": 0, "entry_txtPi1L2": 278136501918.07434, "entry_Pi1L2": 278168871042.25464}
+query level 9: {"level": 9, "cells": 2308, "infinite": 0, "entry_txtPi1L2": 276955179654.31616, "entry_Pi1L2": 276987411297.9184}
+query level 10: {"level": 10, "cells": 2430, "infinite": 0, "entry_txtPi1L2": 276145396312.09454, "entry_Pi1L2": 276177533714.28156}
+query level 11: {"level": 11, "cells": 2568, "infinite": 0, "entry_txtPi1L2": 275274187535.8684, "entry_Pi1L2": 275306223548.0369}
+query level 12: {"level": 12, "cells": 2694, "infinite": 0, "entry_txtPi1L2": 274128148493.97784, "entry_Pi1L2": 274160051131.77884}
+query level 13: {"level": 13, "cells": 2838, "infinite": 0, "entry_txtPi1L2": 273477495248.35803, "entry_Pi1L2": 273509322164.07443}
+query level 14: {"level": 14, "cells": 3004, "infinite": 0, "entry_txtPi1L2": 272755881426.64185, "entry_Pi1L2": 272787624361.98447}
+points: log10 W 11.412880 over 435 points in the top query cells; at [-0.037126708030700686, 0.946875, 0.496875] {"CSf3": 0.0009669830933673197, "CSh3_g1": 0.001282024362722928, "C1L2": 0.0010401592726835848, "C1G_Pi1L2": 0.0016276992792963474, "krec_Pi1L2": 0.0016945414361070118}
+  refine_ent 0 (FAM1): 24921 cells, 13 hot fine pieces, 9 hot cells, best piece bound exp(3.3816); 10s
+FAM1 L: JF 4, L in [0.0, 0.25, 0.5, 1.0, 2.0, 4.0, 8.0, 16.0], 66 forms scanned; chosen: 65 forms, L shares {"0": 0.3616, "0.25": 0.1703, "0.5": 0.1338, "1": 0.1596, "2": 0.1054, "4": 0.0449, "8": 0.0178, "16": 0.0066}; 13s

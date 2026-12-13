@@ -1,0 +1,49 @@
+{
+ "binding": {
+  "case_sha256": "db8f4ed963c248eea7e3738388f2fe4e9f34f9eb964e3197abbea2485c43efe1",
+  "digests_sha256": "cbe6c17c81954185c4003ea36d0b876bca6cac7548fe0a9f1ca323c3ee6a46f6",
+  "blocks": {
+   "1 2 R": "dfcdad076022bee402b25c5adb3e33a6f3f34078d4ce1ec1df19f5e201cae58b",
+   "1 2 m": "fb49beb06fe358876348cf67ba004a5eece3b0f0f4799f085c1157f1ae5d8452",
+   "1 2 n": "01a979d2aeba4adcf3f407c6b053fe8a5c404e1f356f486894bbd662dcc85328",
+   "1 2 W": "fc5cecc7c02d54dec821d30763bd49e6ef30d8883c8dddc2257b4f525c8436ca",
+   "1 2 s": "7714d8a01df146a072401ab86b19e6a7ea597f0918d11653fe8c63d0b0c09df9"
+  },
+  "run": {
+   "row": "1DA",
+   "p": 52,
+   "NtNs": [
+    10,
+    10
+   ],
+   "M": [
+    12
+   ]
+  }
+ },
+ "element": [
+  1,
+  2
+ ],
+ "box": [
+  "-21/400",
+  "379/400",
+  "0",
+  "9/10"
+ ],
+ "rho": [
+  2.3,
+  2.0,
+  1.4
+ ],
+ "N": [
+  16,
+  16,
+  18
+ ],
+ "prec": 192,
+ "K": 4,
+ "chunk": 2,
+ "M": 646842262.9995188,
+ "tol3": 1e-28
+}

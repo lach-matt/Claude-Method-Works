@@ -1,0 +1,15 @@
+2026-12-12T17:01:01Z start (12799 MB available): /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rcpf2/scripts/latelevel.sh
+== pass 1, level 0 only
+extra cpf2: 2 chunks written, 140.8 CPU-s
+[vm] VmHWM 418156 kB, CPU 142.2 s
+{"run": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rcpf2/runs/s1x_late", "name": "cpf2", "chunks": 2, "cells": 8, "leaves": 8, "interior": 0, "inf_values_interior": 0, "values": 96, "isotony": 0, "split_sub_boxes": {"16": 4, "1": 4}, "wpd": ["1477e3e67e2d9cec31da0fd2adf4995b"], "gf_md5": ["None"], "problems": [], "nprob": 0, "cpu_per_cell": [4.560
+== level 1 added
+extra cpf2: 1 chunks written, 142.5 CPU-s
+[vm] VmHWM 411304 kB, CPU 144.3 s
+{"run": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rcpf2/runs/s1x_late", "name": "cpf2", "chunks": 3, "cells": 16, "leaves": 16, "interior": 0, "inf_values_interior": 0, "values": 192, "isotony": 96, "split_sub_boxes": {"16": 8, "1": 8}, "wpd": ["1477e3e67e2d9cec31da0fd2adf4995b"], "gf_md5": ["None"], "problems": [], "nprob": 0, "cpu_per_cell": [4
+store/L00/c00234.cpf2.npz interior [0.0, 0.0, 0.0, 0.0] differs from the one-pass run in ['F_0_p_raw', 'F_0_p', 'F_0_m_raw', 'F_0_m', 'F_0_par_raw', 'F_0_par', 'F_0_0_raw', 'F_0_0']
+   F_1_0 late [1344.665527290894, 890.6316245413852, 1041.448842110162, 1252.3562865928538] one-pass [inf, 890.6316245413852, 1041.448842110162, 1252.3562865928538]
+store/L00/c00494.cpf2.npz interior [0.0, 0.0, 0.0, 0.0] differs from the one-pass run in []
+store/L01/c00000.cpf2.npz interior [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0] differs from the one-pass run in ['F_0_p', 'F_0_m', 'F_0_par', 'F_0_0', 'FD_0', 'FY_0']
+JOB cpu_s 287.3 maxrss_kB 418156 rc 0
+2026-12-12T17:05:52Z end rc=0

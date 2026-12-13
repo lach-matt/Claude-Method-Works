@@ -1,0 +1,149 @@
+40c40,41
+< (M, c), |G_X(r, z, 0)| ≤ C_0 r, |∂_z G_X| ≤ C_1 and |∂_q G_X| ≤ C_2 (r + |q|), and the map 𝒯 of that proof, with the
+---
+> (M, c), |G_X(r, z, 0)| ≤ C_0 r, |∂_z G_X| ≤ C_1 (r + |q|) and |∂_q G_X| ≤ C_2 (r + |q|), the bound of ∂_z G_X because
+> E_L^X(0, z, q) = A3 q³/B3 and E_L^X − E_L^X(0, ·) is r times a smooth function; and the map 𝒯 of that proof, with the
+43,44c44,46
+< := ∂_(z0) h′ solves r π(r) = ∫_0^r (∂_z G_X (1 + ∫_0^ρ π) + ∂_q G_X π) dρ. Hence sup_[0,r] |π| ≤ C_1 r/2 (1 + r
+< sup_[0,r] |π|) + ¼ sup_[0,r] |π|, which gives |π| ≤ C r for r ≤ r_1 small, and |∂_(z0) h − 1| ≤ ∫_0^r |π| ≤ C r² ≤ ½. So
+---
+> := ∂_(z0) h′ solves r π(r) = ∫_0^r (∂_z G_X (1 + ∫_0^ρ π) + ∂_q G_X π) dρ. Hence, as |q| ≤ C_0 ρ, sup_[0,r] |π| ≤ C_1
+> (1 + C_0) r/2 (1 + r sup_[0,r] |π|) + ¼ sup_[0,r] |π|, which gives |π| ≤ C r for r ≤ r_1 small, and |∂_(z0) h − 1| ≤
+> ∫_0^r |π| ≤ C r² ≤ ½. So
+77,78c79,81
+< D is G-invariant and closed under the arcs of V, for each z0 the set of y with x ∈ D ∩ 𝒰_(δ/2) is a disc {|y| < R(z0)}
+< or {|y| ≤ R(z0)}; the arc points of its points lie in D, and in 𝒰_δ, since they are within C δ² of x in z. For the
+---
+> D is G-invariant and closed under the arcs of V, for each z0 the set of y with x ∈ D ∩ 𝒰_(δ/2) lies in the disc {|y| ≤
+> R(z0)}, R(z0) the supremum of its |y|, and every point (h_V(|y|; z0), y) with |y| < R(z0) is an arc point of one of its
+> points, so it lies in D, and in 𝒰_δ, being within C δ² of that point in z. For the
+87c90
+< between 1 and L_I, p is a point of axis 2 with ρ1(p) > 0, 0 < δ0 ≤ ρ1(p)/4, and 𝒰_δ(p) is the set defined before
+---
+> between 1 and L_I, p is a point of axis 2 with ρ1(p) > 0, 0 < δ0 ≤ ρ1(p)/16, and 𝒰_δ(p) is the set defined before
+198,199c201,202
+< computed on the leaves of hypersurfaces that are not the slices of the time: the fixed-time hypotheses (F1)–(F2) then
+< fail, while their integrated forms hold ([[rem:class-kato-memory]]).
+---
+> computed on the leaves of hypersurfaces that are not the slices of the time: the estimates of the leaves then give the
+> integrated forms of the fixed-time hypotheses (F1)–(F2), and not those hypotheses ([[rem:class-kato-memory]]).
+201c204,206
+< *Space-time norms.* Keep the setting of this section, and let J = [a, b] be an interval. H^σ(J) is the space of
+---
+> *Space-time norms.* Keep the setting of this section, with the A^μ given, with the properties stated there, for t in an
+> interval containing every interval of times used below ([−2m, T0] in [[thm:class-kato-memory]]), the bounds of order σ
+> taken over it, and let J = [a, b] be an interval. H^σ(J) is the space of
+340,341c345,347
+< B depending only on the quantities of (a). Choose η ≤ 1/(2B) and then T* so small that B T*^(1/2) (T* + m)^(1/2) ≤ ρ/2:
+< then ⟦u^(n+1) − u_*⟧_(s,[−2m,t1+T]) ≤ ρ, and u^(n+1) ∈ 𝒫_(t1+T). *Contraction.* For n ≥ 1, δ^(n+1) := u^(n+1) − u^n
+---
+> B ≥ 1 depending only on the quantities of (a). Choose η ≤ 1/(4B) and then T* so small that B T*^(1/2) (T* + m)^(1/2) ≤
+> ρ/4: then ⟦u^(n+1) − u_*⟧_(s,[−2m,t1+T]) ≤ ⟦h − u_*⟧_(s,[−2m,t1]) + ⟦w⟧_(s,J) ≤ η ρ + ρ/2 ≤ ρ, and u^(n+1) ∈
+> 𝒫_(t1+T). *Contraction.* For n ≥ 1, δ^(n+1) := u^(n+1) − u^n
+431,434c437,443
+< ([[thm:loc-t5]]). A family that carries density where it is tangent to an edge at an axis is excluded, and the
+< reason is proved: no section of that edge by the slice of a time function is a leaf of the family there, while the
+< energy estimates of the construction need these sections to be leaves ([[prop:loc-t5-grazing]]). Such families are
+< developed on regions that avoid the axes near the points concerned ([[prop:loc-t5-cut]]).
+---
+> ([[thm:loc-t5]]). A family that carries density where it is tangent to an edge at an axis is excluded. Where the
+> restriction of its phase to a section of that edge by the slice of a time function vanishes to finite order at the
+> axis, the section is not a leaf of the family and points arbitrarily near the axis have arcs that cross the edge, while
+> the energy estimates of the construction need the arcs of the points of a region to stay in it; where all these
+> sections are leaves, the edge is characteristic for the family; the remaining case is not analysed
+> ([[prop:loc-t5-grazing]]). Such families are developed on regions that avoid the axes near the points concerned
+> ([[prop:loc-t5-cut]]).
+512c521,522
+< (F-a) cannot be weakened to the vanishing of the density on the corner circles alone: by the proof above, a family of
+---
+> For this construction (F-a) cannot be weakened to the vanishing of the density on the corner circles alone: by the
+> proof above, a family of
+684,685c694,696
+< − τ_init, s := k, u_* := 0, the memory m := 2m_* + 2 and a radius ρ ≤ ρ′/(C_E C_5), where C_E is the constant of the
+< extension E_b with N := k + 1 and C_5 is such that ‖Z‖_(C^5) ≤ C_5 ⟦Z⟧_(k,J) for Z ∈ 𝒳^k(J) on intervals J of length at
+---
+> − τ_init, s := k, u_* := 0, the memory m := 2m_* + 2 and a radius ρ ≤ ρ′/(C_X C_5), where C_X bounds on W^(5,∞) the
+> operator X_b defined in the proof of [[lem:loc-t5-forcing]] and C_5 is such that ‖Z‖_(C^5) ≤ C_5 ⟦Z⟧_(k,J) for Z ∈
+> 𝒳^k(J) on intervals J of length at
+691,692c702,707
+< *Proof.* Let Z be a path in 𝒫_t̄, and for t̄′ ≤ t̄ let Z_e := E_(t̄′) Z be its extension beyond t̄′ by the operator of
+< [[sec:class-kato]] with N := σ + 1, σ ≥ k the order considered, and with the length m_* + 1; ‖Z_e‖_(C^5) ≤ C_E C_5 ρ.
+---
+> *Proof.* For a time b let X_b extend functions of (t, x) from [b − m_* − 1, b] × ℝ⁴ to [b − m_* − 1, b + m_* + 1] × ℝ⁴ by
+> Stein's extension operator of the interval [b − m_* − 1, b] in t at each x ([[thm:std-sy-extension]]), translated so that
+> it does not depend on b; it commutes with ∂_x, so it is bounded on every H^σ and on every W^(j,∞), with constants
+> independent of b. Let Z be a path in 𝒫_t̄, and for t̄′ ≤ t̄ let Z_e be Z on [−2m, t̄′] and X_(t̄′) Z on the interval
+> [t̄′, t̄′ + m_* + 1]; ‖Z_e‖_(C^5) ≤ C_X C_5 ρ, and the norms of Z_e of order σ on [t̄′, t̄′ + m_* + 1] are at most C_σ
+> times those of Z on [t̄′ − m_* − 1, t̄′].
+717c732,733
+< (b) R := 𝔄_χ(Ů) − F̃ is smooth, supported in supp χ, zero on {τ0 ≤ τ_0′}, and sup_τ ‖R(τ)‖_(H^k) ≤ C ε.
+---
+> (b) R := 𝔄_χ(Ů) − F̃ is smooth, supported in supp χ, zero on {τ0 ≤ τ_0′}, and ‖R‖_(H^k(J)) ≤ C ε for every interval J
+> of times of length at most s* − τ_init + 2m_* + 2, H^k(J) the space-time norm of [[sec:class-kato]].
+786,787c802,805
+< ρ_i(x) < δ_♮/2 for an axis i and, for a further family, ξ_A(x) ≠ 0, and let D := (𝒟 ∪ {τ ≤ τ_init}) ∩ {t_A = t_A(x)} ∩
+< {τ ≤ s}. Every point y of D near the axis has its arc of Û in D: in {τ ≤ τ(y)} by [[lem:loc-t5-times]] (c); in the
+---
+> ρ_i(x) < δ_♮/2 for an axis i and, for a further family, ξ_A(x) ≠ 0, and let D be the union of the arcs of Û, in the
+> slice {t_A = t_A(x)}, through the points y of (𝒟 ∪ {τ ≤ τ_init}) ∩ {τ ≤ s} in that slice at which the closure of A is
+> used. D is G-invariant and closed under the arcs of Û, and it lies in (𝒟 ∪ {τ ≤ τ_init}) ∩ {τ ≤ s}: the arc of such a
+> point y lies in {τ ≤ τ(y)} by [[lem:loc-t5-times]] (c); in the
+792,793c810,811
+< [[lem:class-leaf-arc]] (c), with V := Û and U := U, gives ‖σ_A[U] − σ_A[Û]‖_(L²(D∩𝒰_(δ′/2)(p))) ≤ C
+< ‖z‖_(L²(D∩𝒰_(δ′)(p))) at every point p of the axis; squaring and integrating over t_A(x), by Fubini's theorem in the
+---
+> [[lem:class-leaf-arc]] (c), with δ := δ_♮, V := Û and U := U, gives ‖σ_A[U] − σ_A[Û]‖_(L²(D∩𝒰_(δ_♮/2)(p))) ≤ C
+> ‖z‖_(L²(D∩𝒰_(δ_♮)(p))) at every point p of the axis; squaring and integrating over t_A(x), by Fubini's theorem in the
+901c919,920
+< section, in any slicing, cannot treat them there. At every point x′ of the tangency set near x_0 at which, for the slice
+---
+> section, in any slicing, does not apply to them there, except possibly in a case not analysed. At every point x′ of the
+> tangency set near x_0 at which, for the slice
+923c942,943
+< derivatives, on the past faces, then U_2 = U_1 on R′. No smallness of U_1, of U_2 or of U_2 − U_1 is assumed.
+---
+> derivatives, on the past faces, the components of each further family A only on 𝒦_A″, then U_2 = U_1 on R′, the
+> components of each further family A on 𝒯_A. No smallness of U_1, of U_2 or of U_2 − U_1 is assumed.
+980,981c1000,1001
+< (F-b) excludes the families that carry density where they are tangent to an edge along an axis generator, as the
+< construction cannot treat them there ([[prop:loc-t5-grazing]]); (F-a) excludes density near the circles in which the
+---
+> (F-b) excludes the families that carry density where they are tangent to an edge along an axis generator, where the
+> construction does not apply ([[prop:loc-t5-grazing]]); (F-a) excludes density near the circles in which the
+1034,1035c1054,1056
+< [0, u′] × {0} are the background's ([[lem:loc-axis-jets]] (b), [[lem:loc-t5-jets]] (b)), so Δ and the further Borel sums
+< vanish at the points with u < u_K and v < v_K, Δ being supported within 2δ_e of N, and Ĝ = g_e and Û = Ů there. The
+---
+> [0, u′] × {0} are the background's ([[lem:loc-axis-jets]] (b), [[lem:loc-t5-jets]] (b)), so Δ and the Borel sums of
+> the further densities vanish at the points with u < u_K and v < v_K, Δ being supported within 2δ_e of N, and Ĝ = g_e
+> there and Û = Ů there except in the phases of the further families. The
+1133c1154
+< ([[thm:std-ctg-neighbourhood]]), which gives neither uniqueness in the gauge nor localisation. No development is
+---
+> [[rem:civp-axes-scope]]). No development is asserted for data of finite regularity or for densities that are not smooth,
+1137,1144c1158,1165
+< ([[thm:std-ctg-neighbourhood]]), which gives neither uniqueness in the gauge nor localisation. Near the background's,
+< further null dusts, of phases that are not functions of u or of v, may be added to the cone data through the axes, any
+< number of them, when at the points where a cone meets an axis each carries density only where it crosses that cone and
+< none near the circles in which the corner sphere meets the axes; the development on the whole rectangle is then smooth,
+< with an estimate, and unique in the gauge among nearby solutions ([[thm:loc-t5]]). A family that carries density
+< where it is tangent to a cone along an axis generator is not treated, the construction failing there
+< ([[prop:loc-t5-grazing]]); such data are developed on regions that avoid that axis near those points
+< ([[prop:loc-t5-cut]]). No development is
+---
+> [[rem:civp-axes-scope]]). Near the background's, further null dusts, of phases that are not functions of u or of v, may
+> be added to the cone data through the axes, any number of them, when at the points where a cone meets an axis each
+> carries density only where it crosses that cone and none near the circles in which the corner sphere meets the axes; the
+> development on the whole rectangle is then smooth, with an estimate, and unique in the gauge among nearby solutions
+> ([[thm:loc-t5]]). A family that carries density where it is tangent to a cone along an axis generator is not treated,
+> the construction not applying there ([[prop:loc-t5-grazing]]); such data are developed on regions that avoid that axis
+> near those points ([[prop:loc-t5-cut]]). No development is asserted for data of finite regularity or for densities that
+> are not smooth,
+1157,1159c1178,1180
+< in which the corner sphere meets the axes ([[thm:loc-t5]]), and shows that this construction cannot treat a family
+< with density where it is tangent to a cone at an axis ([[prop:loc-t5-grazing]]). (iii) *Regularity.* The data are smooth
+< and small in C^(m_1); densities that
+---
+> in which the corner sphere meets the axes ([[thm:loc-t5]]), and shows that this construction does not apply to a family
+> with density where it is tangent to a cone at an axis, except possibly in a case it does not analyse
+> ([[prop:loc-t5-grazing]]). (iii) *Regularity.* The data are smooth and small in C^(m_1); densities that

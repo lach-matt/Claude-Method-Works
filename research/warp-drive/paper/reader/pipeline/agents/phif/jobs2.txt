@@ -1,0 +1,2 @@
+t1_u1_mu1 3300 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/t1w.py u1 1 3 r4,rinv4,min /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/out/t1_u1_mu1.json
+t1_u2_mu1 3300 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/t1w.py u2 1 3 r4,rinv4,min /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/out/t1_u2_mu1.json

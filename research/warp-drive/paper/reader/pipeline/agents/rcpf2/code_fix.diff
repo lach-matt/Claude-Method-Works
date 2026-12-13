@@ -1,0 +1,205 @@
+--- code/cpfmod2.py	2026-12-12 14:22:46.989584959 +0000
++++ code_fix/cpfmod2.py	2026-12-12 16:42:18.959360570 +0000
+@@ -33,7 +33,9 @@
+     sys.path.insert(0, HERE)
+ import hashlib
+ PIN = {'cpfq.py': 'fa8bf462b6c6d4310d7a1d4876071366', 'cpfsplit.py': 'f6bb0f21fe10b9895be3e0060f365310', 'cpf.py': '5e7a0f5502ff7c974ad170e4b03e255a', 'cpfp.py': '9de73e4352568cd1b2dd7616399e7a0f', 'cpl.py': '39db23ad7f7c34be9c487ed82f1c7a49', 'memguard.py': 'fa2c8e7de65b39ace38b8f8538b74902', 'elements.py': '3540b16cd52a1c73b45d519331961795', 'elemfile.py': '6150d0c5643e2d2feeed1332c9ac3c74', 'phic.py': '22124672fdf976e7f4e34412b41f5f84', 'prodbg.py': '0cb8e30eaf989b55a3b7b0cb1e7dcd11', 'g0/jets.py': 'bd4c1e8aea3986c97ed7aa17947655d3', 'g0/sources.py': '44b8cb1b30ab00905fc0fb41abec94b1', 'g0/appC2_R528_264_40_48.npz': '793bdecf317ae033a859a00e69dad856', 'g0/appC_R528_264_40_48.npz': '078cdcaba5de7993406768c5b6d74859', 'ref/final3_s1.json': '4207c2a640f7a7439870bf61224c3f10', 'ref/final3_s2.json': '8435ce31357ced38a38403f565de65b7', 'eng/ball.py': '379625b6eb9f57ac736cd8fc5f3f0c2c', 'eng/bjet.py': 'b574e018269deee28f1b87ed257d2ad0', 'eng/cells.py': '981202bf6971af4c3b59dc7d11bea68e', 'eng/cells3.py': 'efc7b11c460d82196c18c87707a5fb81', 'eng/che.py': '1ceccc224f4c57463fbf033201bf41d4', 'eng/k3b.py': 'e1793a7905cfffa8127a786621322d67', 'eng/letters.py': 'acf54306059c9ff850b4244bed010233', 'eng/tm.py': 'fce63af4967b3a82170c8e559fdd6b23', 'eng/tmk.py': '2e5430af5691b58f4daf3991910caea9'}                                     # filled by pinf2.py: relative path -> md5 of every file the computation reads
+-WPD_OK = {'1477e3e67e2d9cec31da0fd2adf4995b': 'wpd.py v1 (WP-D)', 'c0bb1c5ac64fe0086fdba0b50f4e2675': 'wpd.py with the WP-L4 patch'}
++WPD_OK = {'1477e3e67e2d9cec31da0fd2adf4995b': 'wpd.py v1 (WP-D)', 'c0bb1c5ac64fe0086fdba0b50f4e2675': 'wpd.py with the WP-L4 patch', '15288c29076a7b9c0b2d9ab6a8e4c9fb': 'wpd.py v1 with the WP-GF hooks', '042da6c7cdcf7400e995ce37e05b01c0': 'wpd.py with the WP-L4 patch and the WP-GF hooks'}
++WPD_GF = {'15288c29076a7b9c0b2d9ab6a8e4c9fb', '042da6c7cdcf7400e995ce37e05b01c0'}   # the two of WPD_OK with WP-GF's hooks
++GF_JETS = '1e5294a6cd539fb42718318bf71e1f88'      # gf/gffix.py, which those install as cell_jets (sidecar meta gf_md5)
+ 
+ 
+ def _md5(fn):
+@@ -89,9 +91,12 @@
+ 
+ 
+ def _wpd_running():
+-    """the wpd.py that runs this process (sys.argv[0] under wpd.py or vm.py), or None"""
++    """loaded by addq (as wpd_extra_NAME): the script that runs this process, whatever its file is called (sys.argv[0]
++    under wpd.py or vm.py; R-WP-CPF2: a copy of wpd.py under another name was not checked); otherwise None"""
++    if not __name__.startswith('wpd_extra_'):
++        return None
+     for f in (sys.argv[0] if sys.argv else None, getattr(sys.modules.get('__main__'), '__file__', None)):
+-        if f and os.path.basename(f) == 'wpd.py' and os.path.exists(f):
++        if f and os.path.isfile(f):
+             return os.path.abspath(f)
+     return None
+ 
+@@ -120,6 +125,8 @@
+                 if got != want:
+                     raise SystemExit('cpfmod2: loaded module %s (%s) has md5 %s, the store records %s' % (mname, f, got, want))
+     w = _wpd_running()
++    if w is None and __name__.startswith('wpd_extra_'):
++        raise SystemExit('cpfmod2: cannot identify the wpd.py running this addq (sys.argv[0] is %r)' % (sys.argv[:1],))
+     if w is not None:
+         got = _md5(w)
+         if got != eng.get('wpd.py') and got not in WPD_OK:
+--- code/cpfcheck2.py	2026-12-12 14:21:33.122476148 +0000
++++ code_fix/cpfcheck2.py	2026-12-12 16:42:30.415333922 +0000
+@@ -4,6 +4,8 @@
+   interior (cpf_interior 1): the cell is a parent of a cell of the level plans (so no reader of leaves reads it),
+                              cpf_mhere = IMAX, the quantities of m <= IMAX finite and positive, those above with Q_raw = +inf
+ and everywhere Q <= Q_raw, a child's Q = min(Q_raw, parent's Q) exactly, FY_m = F_m_0; +inf only at interior cells.
++R-WP-CPF2: cpfmod2.py beside this file must have MODULE_MD5; each sidecar's cpf_wpd must be the store's wpd.py or one of
++cpfmod2's WPD_OK, and its meta gf_md5 GF_JETS when that wpd.py is one of WPD_GF on a production store; one gf_md5 per run.
+ usage: cpfcheck2.py RUN NAME MODULE_MD5 MMAX IMAX SPLIT     (SPLIT: none or aS,aT,MS,MAXSUB[,VMAX[,aX]]; prints JSON; exit 1
+ on a problem)"""
+ import sys, os, json, glob, hashlib, re
+@@ -13,13 +15,25 @@
+ run, name, md5, mmax, imax, split = sys.argv[1], sys.argv[2], sys.argv[3], int(sys.argv[4]), int(sys.argv[5]), sys.argv[6]
+ sp = None if split == 'none' else tuple(float(v) for v in split.split(','))
+ # the split rule is cpfsplit.counts: hold the copy imported here to cpfmod2's PIN
+-pin = re.search(r"PIN = (\{[^\n]*\})", open(os.path.join(HERE, 'cpfmod2.py')).read()).group(1)
+-pin = eval(pin)
++srcb = open(os.path.join(HERE, 'cpfmod2.py'), 'rb').read(); src = srcb.decode('utf-8')
++if hashlib.md5(srcb).hexdigest() != md5:
++    print(json.dumps(dict(problems=['cpfmod2.py here has md5 %s, not the MODULE_MD5 given (%s)'
++                                    % (hashlib.md5(srcb).hexdigest(), md5)]))); sys.exit(1)
++pin = eval(re.search(r"PIN = (\{[^\n]*\})", src).group(1))
++# R-WP-CPF2: the wpd.py that wrote each sidecar (cpf_wpd: the first 12 hex digits of its md5; -1 when cpfmod2 could not
++# identify it) must be the store's recorded wpd.py or one of WPD_OK, and under a WP-GF wpd.py on a production store the
++# sidecar's meta gf_md5 must be GF_JETS (the cell_jets the hooks install)
++WPD_OK = eval(re.search(r"WPD_OK = (\{[^\n]*\})", src).group(1))
++WPD_GF = eval(re.search(r"WPD_GF = (\{[^\n]*\})", src).group(1))
++GF_JETS = re.search(r"GF_JETS = '([0-9a-f]{32})'", src).group(1)
+ got = hashlib.md5(open(os.path.join(HERE, 'cpfsplit.py'), 'rb').read()).hexdigest()
+ if pin.get('cpfsplit.py') != got:
+     print(json.dumps(dict(problems=['cpfsplit.py md5 %s, cpfmod2 pins %s' % (got, pin.get('cpfsplit.py'))]))); sys.exit(1)
+ import cpfsplit
+ cfg = json.load(open(os.path.join(run, 'config.json')))
++_eng = cfg.get('engine') if isinstance(cfg.get('engine'), dict) else {}
++OKW = {float(int(h[:12], 16)): h for h in list(WPD_OK) + [_eng.get('wpd.py') or ''] if h}
++GFSTORE = cfg.get('mode') == 'prod' and not cfg.get('mock')
+ KAPPA = ('p', 'm', 'par', '0')
+ names = [q for m in range(mmax + 1) for q in ['F_%d_%s' % (m, k) for k in KAPPA] + ['FD_%d' % m, 'FY_%d' % m]]
+ if sp is not None and len(sp) == 4:
+@@ -37,6 +51,7 @@
+ 
+ 
+ probs = []; nval = 0; niso = 0; nch = 0; cpu = []; ninf = 0
++WSEEN, GSEEN = set(), set()
+ S = {}; lev = {}
+ parents = set()
+ for f in sorted(glob.glob(os.path.join(run, 'levels', 'L??.npz'))):
+@@ -61,6 +76,14 @@
+                 probs.append('%s: meta %s' % (sc, k))
+         if not np.array_equal(E['id'], Z['id']):
+             probs.append('%s: ids' % sc)
++        wv = sorted(set(E['cpf_wpd'].tolist())) if 'cpf_wpd' in E.files else [None]
++        for x in wv:
++            if x not in OKW:
++                probs.append('%s: cpf_wpd %r is neither the store\'s wpd.py nor one of WPD_OK' % (sc, x))
++            WSEEN.add(OKW.get(x, repr(x)))
++        GSEEN.add(m.get('gf_md5'))
++        if GFSTORE and any(OKW.get(x) in WPD_GF for x in wv) and m.get('gf_md5') != GF_JETS:
++            probs.append('%s: written under a WP-GF wpd.py but meta gf_md5 is %r, not %s' % (sc, m.get('gf_md5'), GF_JETS))
+         for k, v in SET.items():
+             if k not in E.files or not np.all(E[k] == v):
+                 probs.append('%s: setting %s' % (sc, k))
+@@ -93,6 +116,8 @@
+                 probs.append('L%d c%d: split counts (%d, %d, %d), the rule gives (%d, %d, %d)'
+                              % (L, cid, E['cpf_ns'][i], E['cpf_nt'][i], E['cpf_nx'][i], nsx, ntx, nxx))
+             nsplit[nsx * ntx * nxx] = nsplit.get(nsx * ntx * nxx, 0) + 1
++if len(GSEEN) > 1:
++    probs.append('the sidecars were written with different cell_jets (meta gf_md5 %s)' % sorted(map(str, GSEEN)))
+ for (L, cid), d in S.items():
+     for q in names:
+         nval += 1
+@@ -122,6 +147,6 @@
+                 probs.append('L%d c%d %s: %r, want min(raw %r, parent %r)' % (L, cid, q, d[q], d[q + '_raw'], S[pk][q]))
+ print(json.dumps(dict(run=run, name=name, chunks=nch, cells=len(S), leaves=sum(1 for d in S.values() if not d['inter']),
+                       interior=sum(1 for d in S.values() if d['inter']), inf_values_interior=ninf, values=nval, isotony=niso,
+-                      split_sub_boxes=nsplit, problems=probs[:20], nprob=len(probs),
++                      split_sub_boxes=nsplit, wpd=sorted(WSEEN), gf_md5=sorted(map(str, GSEEN)), problems=probs[:20], nprob=len(probs),
+                       cpu_per_cell=[min(cpu), max(cpu), float(np.mean(cpu))] if cpu else None)))
+ sys.exit(1 if probs else 0)
+--- code/cpfself2.py	2026-12-12 14:23:21.769344786 +0000
++++ code_fix/cpfself2.py	2026-12-12 16:42:55.833810220 +0000
+@@ -5,6 +5,8 @@
+   sym       the reflection identity (R) of cpfq: the word inputs h, D^h, D^D^h of every word (cpfp, computed one by one)
+             against the canonical words' read through sgather, on one cell per chart side, m <= 1: midpoints agree to
+             1e-12 and the intervals overlap; control: the sign put on the wrong frame index (f1 for f2) disagrees
++  sym4      (R-WP-CPF2) the same at m <= 3, every word of length <= 4, chart A; controls: one word of length 3, and one
++            of length 4, with a wrong sign, are caught
+   lanes     cpfq.dense012_lanes against cpfp.dense012 on the same words (every value and radius); control: the lanes
+             grouped by q alone (k2 of the key set to 0) disagree
+   route     every compact value (P, a, B, QY) of every word, fast route against cpfp.point_words: midpoints to 1e-12 and
+@@ -25,7 +27,8 @@
+   refuse    cpfmod2 loaded as wpd.py loads it refuses (SystemExit) before any write: no env, NAME mismatch, RUN
+             mismatch, function not F, engine md5, MMAX out of range, WPCPF_FINE set, SPLIT malformed (MS > MMAX, and aX
+             out of range), the second (not the
+-            first) existing sidecar under other settings, a wpd.py not on record, a chunk whose parent chunk is not
++            first) existing sidecar under other settings, a wpd.py not on record (also one not named wpd.py, R-WP-CPF2),
++            a chunk whose parent chunk is not
+             complete, a chunk spanning two elements; control: the consistent call loads and leaves config.json as it was
+   bind      a parent sidecar is used only if bound (NAME, module md5, background, chunk sha256, each of the eight settings);
+             control: the bound one passes
+@@ -130,6 +133,35 @@
+             'compact values: max rel. midpoint difference %.1e, overlap %s; upper ends max rel. %.1e; control %.2e' % (worst, ov, ur, wc))
+ 
+ 
++def t_sym4():
++    """R-WP-CPF2: the sym comparison at m <= 3 (every word of length <= 4, N = 6 as cell_F uses at MMAX 3) on chart A;
++    controls: one non-canonical word of length 3, and one of length 4, with the sign of index 3 flipped"""
++    import cpfp
++    TK.set_order(3)
++    bg, bx, C, V0, Fm, B0 = _chart('A', (-0.0625, -0.3125, -0.5), 10, 6)
++    WS = cpfp.WordSet(4); PL = cpfq.Plan(4)
++    hF = cpfp.word_inputs(C, V0, Fm, B0, WS)
++    hQ = cpfq.word_inputs_q(C, V0, Fm, B0, PL)
++    def cmp():
++        w, ov = 0.0, True
++        for A, Bc, r in zip(hF, hQ, (2, 3, 4)):
++            d, o = cmpT(A, cpfq.fill(Bc, PL, r)); w = max(w, d); ov &= o
++        return w, ov
++    worst, ov = cmp()
++    sg = PL.sg.copy(); ctl = {}
++    try:
++        for ln in (3, 4):
++            i = [j for j in WS.bylen[ln] if PL.rep[j] != j and PL.sg[j, 3] < 0][0]
++            PL.sg[i, 3] *= -1
++            ctl[ln] = cmp()
++            PL.sg[...] = sg
++    finally:
++        PL.sg[...] = sg
++    rec('sym4A', worst < 1e-12 and ov, all(d > 1e-6 or not o for d, o in ctl.values()),
++        '%d words from %d canonical: max rel. midpoint difference %.1e, overlap %s; one wrong sign at length 3: %.2e, at 4: %.2e'
++        % (WS.n, PL.ncan, worst, ov, ctl[3][0], ctl[4][0]))
++
++
+ def t_contain():
+     import ffloat
+     TK.set_order(3)
+@@ -345,12 +377,12 @@
+         cfg = dict(extras={'cpfx': dict(md5='x')}, engine=eng, background='b', K=3)
+         sv = cpfmod2._svec(dict(mmax=3, imax=3, split=None))
+         cases = {}
+-        def case(nm, env=good, av=argv, cf=cfg, prep=None, **kw):
++        def case(nm, env=good, av=argv, cf=cfg, prep=None, main='wpd.py', **kw):
+             run = _store(tmp, cf, **kw)
+             if prep:
+                 prep(run)
+             before = open(os.path.join(run, 'config.json')).read()
+-            rc, tail, _ = _load_as(run, 'cpfx', env, av)
++            rc, tail, _ = _load_as(run, 'cpfx', env, av, main=main)
+             cases[nm] = (rc, tail[:100], open(os.path.join(run, 'config.json')).read() == before)
+         case('no env', env={})
+         case('NAME mismatch', env=dict(WPCPF_RUN='RUN', WPCPF_NAME='other'))
+@@ -366,6 +398,7 @@
+             _sidecar(run, 1, 0, 'cpfx', dict(sv, cpf_imax=0.0), cpfmod2.SELF_MD5)   # the second sidecar differs
+         case('2nd sidecar settings', prep=two)
+         case('wpd.py not on record', cf=dict(cfg, engine=dict(eng, **{'wpd.py': '1' * 32})))
++        case('runner not named wpd.py, not on record', main='wpd_copy.py')       # R-WP-CPF2: was not checked
+         case('parent chunk missing', orphan=True)
+         case('chunk spans 2 elements', two_elem=True)
+         def one(run):
+@@ -425,7 +458,7 @@
+     t0 = time.process_time()
+     kept(); t_cover(); t_counts(); t_meet(); t_pin(); t_refuse(); t_bind(); t_interior()
+     if not quick:
+-        t_sym_lanes_route(); t_contain(); t_split()
++        t_sym_lanes_route(); t_sym4(); t_contain(); t_split()
+     allok = all(v['ok'] and v['control_failed'] for v in RES.values())
+     print(json.dumps(dict(all_pass=allok, cpu=time.process_time() - t0, results=RES)))
+     sys.exit(0 if allok else 1)

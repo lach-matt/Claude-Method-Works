@@ -1,0 +1,27 @@
+### M1 ch22 111
+the scattering calculus is the classical one (after (C8) in [[sec:i-a-2-1]]). The uniformity comes from the proof
+### M2 ch20 563-567
+Ψ^(2𝐬−𝟏+δ𝟏), while the other hypotheses hold as stated, κ < ½, and B₀ has principal symbol w φ Q^(1/2) of the form of
+[[lem:i-b-2-12]] at h = 1, with w an elliptic weight of order 𝐬 and φ a scalar symbol of order 0. Then the conclusion
+holds with the a priori term ‖Gu‖_(𝐬−κ𝟏). The proof is unchanged, except that (e) is bounded by
+C‖v‖²_(𝐬−½𝟏+δ𝟏) ≤ C‖v‖²_(𝐬−κ𝟏) for δ ≤ ½ − κ, and ‖Bu‖_𝐬 ≤ C(‖B₀u‖ + ‖u‖_(−𝐌)) for B microsupported in an open
+set on which φ ≥ c > 0: there, by [[lem:i-b-2-12]] at h = 1, φ′b₀⁻¹ is a symbol of order −𝐬 in the class of (C6) for
+φ′ ∈ S^(0,0)_sc supported in that set, and the microlocal elliptic estimate holds for B₀ at the order 𝐬.
+[[lem:i-a-3-2]] holds with this variant, since its steps have κ ≤ ¼. For
+### M4 ch20 252-254
+amplitude modulo the class of order (m − 1 + δ, 𝗅 − 1 + δ) for every δ > 0; it is multiplicative; σ(A∗) = σ(A)∗; and
+if σ(A) = a Id is scalar, [A, B] has order (m + m′ − 1 + δ, 𝗅 + 𝗅′ − 1 + δ) for every δ > 0, with
+σ(i[A, B]) = H_aσ(B). Operators of order (0, 0) are bounded on L² ([[thm:i-b-2-7]] at h = 1). For constant s, a variable
+order 𝗋,
+### M5a ch20 212-214
+(5.11)–(5.14), p. 17]. For a ∈ S^(m,ℓ)_sc and a′ ∈ S^(m′,ℓ′)_sc, Op(a)Op(a′) = Op(a#a′) by [[thm:i-b-2-4]] at h = 1,
+where a#a′ − Σ_(|α|<N) (1/α!) ∂_ξ^α a D_x^α a′ lies in S^(m+m′−N+δ,ℓ+ℓ′−N+δ)_sc for every N ≥ 1 and δ > 0, each
+seminorm of a#a′ and of this remainder being bounded by a product of seminorms of a and a′; so if a vanishes on an open
+set U, a#a′ and a′#a are of order (−∞, −∞) on every open set with closure in U. If A_j ∈ Ψ^(m−j,ℓ−j)_sc for j ∈ ℕ₀,
+there is A ∈ Ψ^(m,ℓ)_sc with A − Σ_(j<N) A_j ∈ Ψ^(m−N,ℓ−N)_sc for every N [Mel94, Lemma 6, p. 20]; if the A_j depend
+on a parameter b and are bounded in their classes, A can be chosen bounded in Ψ^(m,ℓ)_sc, with A − Σ_(j<N) A_j bounded
+in Ψ^(m−N,ℓ−N)_sc, and continuous in b if the A_j are. A ∈ Ψ^(m,ℓ)_sc ⇒ A∗ ∈ Ψ^(m,ℓ)_sc, with σ(A∗) = σ(A)∗.
+### N3 ch20 194-196
+half-sphere is ℝ̄ⁿ. [Mel94] measures the decay of amplitudes and operators with the sign opposite to ours, while its
+Sobolev orders have our sign. We write S^(m,ℓ)_sc for the amplitudes with |∂_x^α ∂_ξ^β a| ≤ C_αβ ⟨x⟩^(ℓ−|α|) ⟨ξ⟩^(m−|β|),
+Op(a) for the operator with that kernel, and Ψ^(m,ℓ)_sc := Op(S^(m,ℓ)_sc), which is [Mel94]'s Ψ^(m,−ℓ)_scc; and

@@ -1,0 +1,16 @@
+pilot-done 0
+dst 0
+b7st 0
+b7s1A 0
+xitan 0
+done 0 0.0125
+done 1 0.025
+done 2 0.0375
+done 3 0.05
+done 4 0.0625
+done 5 0.075
+done 6 0.0875
+done 7 0.1
+slice exit 0
+chain2 done
+Sun Dec 13 05:41:18 UTC 2026

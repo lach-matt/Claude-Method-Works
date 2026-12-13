@@ -1,0 +1,29 @@
+2026-12-12T16:20:15Z start (11537 MB available): /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rcpf2/scripts/resume.sh /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rcpf2/runs/s1x_v1 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpdp/wpd.py 1 0 10.2,7.35,0,16,1.5,11 10.2,7.35,0,16,0.6,11 store/L01/c00000.cpf2.npz
+== same settings
+extra cpf2: 0 chunks written, 0.0 CPU-s
+[vm] VmHWM 53208 kB, CPU 1.3 s
+rc 0
+config 53750ff9 -> 53750ff9
+== other split 10.2,7.35,0,16,0.6,11
+cpfmod2: /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rcpf2/runs/s1x_v1_resume/store/L00/c00234.cpf2.npz is not this module's work under these settings (settings (cpf_split_vmax)); a resume must use the settings it was written with
+[vm] VmHWM 35864 kB, CPU 0.1 s
+rc 1
+config 53750ff9 -> 53750ff9
+== other IMAX
+cpfmod2: /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rcpf2/runs/s1x_v1_resume/store/L00/c00234.cpf2.npz is not this module's work under these settings (settings (cpf_imax)); a resume must use the settings it was written with
+[vm] VmHWM 35844 kB, CPU 0.1 s
+rc 1
+config 53750ff9 -> 53750ff9
+== split none
+cpfmod2: /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rcpf2/runs/s1x_v1_resume/store/L00/c00234.cpf2.npz is not this module's work under these settings (settings (cpf_split_aS)); a resume must use the settings it was written with
+[vm] VmHWM 35816 kB, CPU 0.1 s
+rc 1
+config 53750ff9 -> 53750ff9
+== removed sidecar store/L01/c00000.cpf2.npz, recomputed
+extra cpf2: 1 chunks written, 126.3 CPU-s
+[vm] VmHWM 416168 kB, CPU 127.4 s
+rc 0
+arrays 42 differ (other than meta, cpf_cpu): [] meta equal: True
+cpfcheck2 after resume: nprob 0 [] chunks 3
+JOB cpu_s 129.6 maxrss_kB 416168 rc 0
+2026-12-12T16:22:55Z end rc=0

@@ -1,0 +1,13 @@
+start 2026-12-12T21:01:19Z avail 11610MB: python3 planner.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov/plan_dry /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov/plan_dry2 --leaf 0,5
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov/prov/planner.py", line 121, in <module>
+    main()
+    ~~~~^^
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov/prov/planner.py", line 105, in main
+    lev, arr, rep = plan(St, named)
+                    ~~~~^^^^^^^^^^^
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov/prov/planner.py", line 64, in plan
+    raise SP.Refusal('plan', 'cell (%d, %d) is not a leaf (R1)' % (l, i))
+storeprov.Refusal: plan: cell (0, 5) is not a leaf (R1)
+CPURUN rc 1 cpu_user 0.3 cpu_sys 0.0 wall 0.7 maxrss_MB 47
+end 2026-12-12T21:01:20Z rc 0

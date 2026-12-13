@@ -1,0 +1,49 @@
+{
+ "s_rho": 38258155634.51533,
+ "s_rho_log": 24.367622593693987,
+ "s_rho_over_stub": 9.310501263713029,
+ "n_cells": 1744,
+ "finite": 1744,
+ "T_nu": 6.078222484422963,
+ "k2z": 9.197631540248933,
+ "x_z": 0.2,
+ "s1": 0.00011636501258745998,
+ "C1rho_max": 247.07493594925657,
+ "k1_range": [
+  2.873044672817717,
+  8.047810388545638
+ ],
+ "lead_k1_term": 1.0,
+ "s_rho_at": {
+  "box": [
+   [
+    -0.14546900987625122,
+    -0.02339315414428711
+   ],
+   [
+    0.0,
+    0.25
+   ],
+   [
+    0.5,
+    0.75
+   ]
+  ],
+  "C1rho": 246.88955862228698,
+  "k1": 5.097027668757479,
+  "Kr": 1.6446965924181298,
+  "Ksharp_Krec": 2.4672311839939427,
+  "CrL2": 0.0021580528632656527,
+  "I": 62328.63363997283
+ },
+ "labels": {
+  "s1": "FLOAT: the dump's k_s1",
+  "x^z": "FLOAT: the evaluator's design x (k_xl)",
+  "fx": "FLOAT: 1/(1 - x^psi_q), x_fx of F's dump (cells meta /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpf1/prov_p1A/cons/wpf/ev/wpfdump_s1_-2.0_mu1e-05_t0.00561258_0.03_sb0.0003_th0.6875_x0.2_s1.npz) (as F)",
+  "q1": "FLOAT: max over the dump nodes (w_q1); the store holds no q1 (87:4486)",
+  "R^3": "FLOAT: max over the dump nodes (w_R)^3; PORT-B keeps no upper end of R",
+  "k_sharp K_rec": "PROVED: ksharp.py (lf3.item4, u = 1, h = 2e-4) per cell, /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpf1/out/ksharp_p70_seam.npz; max with K_rec^r on 0 cells",
+  "zp, r_sharp": "the provider table (supbb proved bounds), from the cells file"
+ }
+}
+CPURUN rc 0 cpu_user 0.3 cpu_sys 0.1 wall 2.6 maxrss_MB 112

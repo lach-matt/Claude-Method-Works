@@ -1,0 +1,138 @@
+2026-12-11T22:47:04Z start (11837 MB available): bash ref/cm/runall.sh
+=== seed 1 fac_K3route_max.json doms AS rule thr deep 1.25
+level 0: half-width 0.0625  level 0:   4080 cells,   1962 fail ( 48.1 %); worst k3 A 131461 (th 21332), S 464479 (th 9217)
+level 1: half-width 0.0312  level 1:  15536 cells,      7 fail (  0.0 %); worst k3 A 4938 (th 21332), S 9959 (th 9217)
+level 2: half-width 0.0156  level 2:     56 cells,      0 fail (  0.0 %); worst k3 A 4180 (th 21332), S 8147 (th 9217)
+total 19672 cells; CPU 4.04e+05 s = 112.4 core-hours; wall-hours: 561.8 at 0.2 core, 249.7 at 0.45, 160.5 at 0.7, 28.1 on 4 free cores
+=== seed 1 fac_K3route_max.json doms AS rule L1.08 deep q
+rule L1.08: references (model sup of k3 over D^kappa nodes) x 1.080: A 3711.8, S 5994.1
+level 0: half-width 0.0625  level 0:   4080 cells,   3370 fail ( 82.6 %); worst k3 A 131461 (th 3712), S 464479 (th 5994)
+level 1: half-width 0.0312  level 1:  26800 cells,   3309 fail ( 12.3 %); worst k3 A 4938 (th 3712), S 9959 (th 5994)
+level 2: half-width 0.0156  level 2:  26472 cells,   1460 fail (  5.5 %); worst k3 A 3830 (th 3712), S 6748 (th 5994)
+level 3: half-width 0.00781  level 3:  11680 cells,      0 fail (  0.0 %); worst k3 A 3576 (th 3712), S 5974 (th 5994)
+total 69032 cells; CPU 1.42e+06 s = 394.3 core-hours; wall-hours: 1971.4 at 0.2 core, 876.2 at 0.45, 563.2 at 0.7, 98.6 on 4 free cores
+=== seed 1 fac_K3route_max.json doms A rule thr deep 1.25
+level 0: half-width 0.0625  level 0:   3712 cells,   1634 fail ( 44.0 %); worst k3 A 131461 (th 21332), S 0 (th 9217)
+level 1: half-width 0.0312  level 1:  12868 cells,      0 fail (  0.0 %); worst k3 A 4938 (th 21332), S 0 (th 9217)
+total 16580 cells; CPU 3.41e+05 s = 94.7 core-hours; wall-hours: 473.5 at 0.2 core, 210.4 at 0.45, 135.3 at 0.7, 23.7 on 4 free cores
+=== seed 1 fac_K3route_max.json doms A rule L1.08 deep q
+rule L1.08: references (model sup of k3 over D^kappa nodes) x 1.080: A 3711.8, S 5994.1
+level 0: half-width 0.0625  level 0:   3712 cells,   3171 fail ( 85.4 %); worst k3 A 131461 (th 3712), S 0 (th 5994)
+level 1: half-width 0.0312  level 1:  24660 cells,   3253 fail ( 13.2 %); worst k3 A 4938 (th 3712), S 0 (th 5994)
+level 2: half-width 0.0156  level 2:  26024 cells,   1365 fail (  5.2 %); worst k3 A 3830 (th 3712), S 0 (th 5994)
+level 3: half-width 0.00781  level 3:  10920 cells,      0 fail (  0.0 %); worst k3 A 3576 (th 3712), S 0 (th 5994)
+total 65316 cells; CPU 1.34e+06 s = 373.0 core-hours; wall-hours: 1865.2 at 0.2 core, 829.0 at 0.45, 532.9 at 0.7, 93.3 on 4 free cores
+=== seed 1 fac_K3route_max.json doms S rule thr deep 1.25
+level 0: half-width 0.0625  level 0:   4080 cells,   1474 fail ( 36.1 %); worst k3 A 0 (th 21332), S 464479 (th 9217)
+level 1: half-width 0.0312  level 1:  11280 cells,      7 fail (  0.1 %); worst k3 A 0 (th 21332), S 9959 (th 9217)
+level 2: half-width 0.0156  level 2:     28 cells,      0 fail (  0.0 %); worst k3 A 0 (th 21332), S 8147 (th 9217)
+total 15388 cells; CPU 3.16e+05 s = 87.9 core-hours; wall-hours: 439.4 at 0.2 core, 195.3 at 0.45, 125.6 at 0.7, 22.0 on 4 free cores
+=== seed 1 fac_K3route_max.json doms S rule L1.08 deep q
+rule L1.08: references (model sup of k3 over D^kappa nodes) x 1.080: A 3711.8, S 5994.1
+level 0: half-width 0.0625  level 0:   4080 cells,   1840 fail ( 45.1 %); worst k3 A 0 (th 3712), S 464479 (th 5994)
+level 1: half-width 0.0312  level 1:  14208 cells,    215 fail (  1.5 %); worst k3 A 0 (th 3712), S 9959 (th 5994)
+level 2: half-width 0.0156  level 2:   1312 cells,     78 fail (  5.9 %); worst k3 A 0 (th 3712), S 6748 (th 5994)
+level 3: half-width 0.00781  level 3:    400 cells,      0 fail (  0.0 %); worst k3 A 0 (th 3712), S 5974 (th 5994)
+total 20000 cells; CPU 4.11e+05 s = 114.2 core-hours; wall-hours: 571.1 at 0.2 core, 253.8 at 0.45, 163.2 at 0.7, 28.6 on 4 free cores
+=== seed 1 fac_K3route_med.json doms AS rule thr deep 1.25
+level 0: half-width 0.0625  level 0:   4080 cells,   1482 fail ( 36.3 %); worst k3 A 77736 (th 21332), S 248070 (th 9217)
+level 1: half-width 0.0312  level 1:  11696 cells,      7 fail (  0.1 %); worst k3 A 4938 (th 21332), S 9959 (th 9217)
+level 2: half-width 0.0156  level 2:     56 cells,      0 fail (  0.0 %); worst k3 A 4180 (th 21332), S 8147 (th 9217)
+total 15832 cells; CPU 3.26e+05 s = 90.4 core-hours; wall-hours: 452.1 at 0.2 core, 200.9 at 0.45, 129.2 at 0.7, 22.6 on 4 free cores
+=== seed 1 fac_K3route_med.json doms AS rule L1.08 deep q
+rule L1.08: references (model sup of k3 over D^kappa nodes) x 1.080: A 3711.8, S 5994.1
+level 0: half-width 0.0625  level 0:   4080 cells,   3017 fail ( 73.9 %); worst k3 A 77736 (th 3712), S 248070 (th 5994)
+level 1: half-width 0.0312  level 1:  23976 cells,   3309 fail ( 13.8 %); worst k3 A 4938 (th 3712), S 9959 (th 5994)
+level 2: half-width 0.0156  level 2:  26472 cells,   1460 fail (  5.5 %); worst k3 A 3830 (th 3712), S 6748 (th 5994)
+level 3: half-width 0.00781  level 3:  11680 cells,      0 fail (  0.0 %); worst k3 A 3576 (th 3712), S 5974 (th 5994)
+total 66208 cells; CPU 1.36e+06 s = 378.1 core-hours; wall-hours: 1890.7 at 0.2 core, 840.3 at 0.45, 540.2 at 0.7, 94.5 on 4 free cores
+=== seed 1 fac_K3route_med.json doms A rule thr deep 1.25
+level 0: half-width 0.0625  level 0:   3712 cells,   1007 fail ( 27.1 %); worst k3 A 77736 (th 21332), S 0 (th 9217)
+level 1: half-width 0.0312  level 1:   8056 cells,      0 fail (  0.0 %); worst k3 A 4938 (th 21332), S 0 (th 9217)
+total 11768 cells; CPU 2.42e+05 s = 67.2 core-hours; wall-hours: 336.1 at 0.2 core, 149.4 at 0.45, 96.0 at 0.7, 16.8 on 4 free cores
+=== seed 1 fac_K3route_med.json doms A rule L1.08 deep q
+rule L1.08: references (model sup of k3 over D^kappa nodes) x 1.080: A 3711.8, S 5994.1
+level 0: half-width 0.0625  level 0:   3712 cells,   2882 fail ( 77.6 %); worst k3 A 77736 (th 3712), S 0 (th 5994)
+level 1: half-width 0.0312  level 1:  22372 cells,   3253 fail ( 14.5 %); worst k3 A 4938 (th 3712), S 0 (th 5994)
+level 2: half-width 0.0156  level 2:  26024 cells,   1365 fail (  5.2 %); worst k3 A 3830 (th 3712), S 0 (th 5994)
+level 3: half-width 0.00781  level 3:  10920 cells,      0 fail (  0.0 %); worst k3 A 3576 (th 3712), S 0 (th 5994)
+total 63028 cells; CPU 1.3e+06 s = 360.0 core-hours; wall-hours: 1799.9 at 0.2 core, 800.0 at 0.45, 514.3 at 0.7, 90.0 on 4 free cores
+=== seed 1 fac_K3route_med.json doms S rule thr deep 1.25
+level 0: half-width 0.0625  level 0:   4080 cells,   1157 fail ( 28.4 %); worst k3 A 0 (th 21332), S 248070 (th 9217)
+level 1: half-width 0.0312  level 1:   8744 cells,      7 fail (  0.1 %); worst k3 A 0 (th 21332), S 9959 (th 9217)
+level 2: half-width 0.0156  level 2:     28 cells,      0 fail (  0.0 %); worst k3 A 0 (th 21332), S 8147 (th 9217)
+total 12852 cells; CPU 2.64e+05 s = 73.4 core-hours; wall-hours: 367.0 at 0.2 core, 163.1 at 0.45, 104.9 at 0.7, 18.4 on 4 free cores
+=== seed 1 fac_K3route_med.json doms S rule L1.08 deep q
+rule L1.08: references (model sup of k3 over D^kappa nodes) x 1.080: A 3711.8, S 5994.1
+level 0: half-width 0.0625  level 0:   4080 cells,   1526 fail ( 37.4 %); worst k3 A 0 (th 3712), S 248070 (th 5994)
+level 1: half-width 0.0312  level 1:  11696 cells,    215 fail (  1.8 %); worst k3 A 0 (th 3712), S 9959 (th 5994)
+level 2: half-width 0.0156  level 2:   1312 cells,     78 fail (  5.9 %); worst k3 A 0 (th 3712), S 6748 (th 5994)
+level 3: half-width 0.00781  level 3:    400 cells,      0 fail (  0.0 %); worst k3 A 0 (th 3712), S 5974 (th 5994)
+total 17488 cells; CPU 3.6e+05 s = 99.9 core-hours; wall-hours: 499.4 at 0.2 core, 222.0 at 0.45, 142.7 at 0.7, 25.0 on 4 free cores
+=== seed 2 fac_K3route_max.json doms AS rule thr deep 1.25
+level 0: half-width 0.0625  level 0:   4080 cells,   1363 fail ( 33.4 %); worst k3 A 882129 (th 71110), S 1980422 (th 30730)
+level 1: half-width 0.0312  level 1:  10886 cells,      0 fail (  0.0 %); worst k3 A 14166 (th 71110), S 22958 (th 30730)
+total 14966 cells; CPU 3.08e+05 s = 85.5 core-hours; wall-hours: 427.4 at 0.2 core, 189.9 at 0.45, 122.1 at 0.7, 21.4 on 4 free cores
+=== seed 2 fac_K3route_max.json doms AS rule L1.08 deep q
+rule L1.08: references (model sup of k3 over D^kappa nodes) x 1.080: A 9043.5, S 12627.8
+level 0: half-width 0.0625  level 0:   4080 cells,   2719 fail ( 66.6 %); worst k3 A 882129 (th 9044), S 1980422 (th 12628)
+level 1: half-width 0.0312  level 1:  21684 cells,   1906 fail (  8.8 %); worst k3 A 14166 (th 9044), S 22958 (th 12628)
+level 2: half-width 0.0156  level 2:  15248 cells,   1820 fail ( 11.9 %); worst k3 A 9650 (th 9044), S 14164 (th 12628)
+level 3: half-width 0.00781  level 3:  14560 cells,      0 fail (  0.0 %); worst k3 A 8704 (th 9044), S 12108 (th 12628)
+total 55572 cells; CPU 1.14e+06 s = 317.4 core-hours; wall-hours: 1587.0 at 0.2 core, 705.3 at 0.45, 453.4 at 0.7, 79.3 on 4 free cores
+=== seed 2 fac_K3route_max.json doms A rule thr deep 1.25
+level 0: half-width 0.0625  level 0:   3712 cells,   1304 fail ( 35.1 %); worst k3 A 882129 (th 71110), S 0 (th 30730)
+level 1: half-width 0.0312  level 1:  10126 cells,      0 fail (  0.0 %); worst k3 A 14166 (th 71110), S 0 (th 30730)
+total 13838 cells; CPU 2.85e+05 s = 79.0 core-hours; wall-hours: 395.2 at 0.2 core, 175.6 at 0.45, 112.9 at 0.7, 19.8 on 4 free cores
+=== seed 2 fac_K3route_max.json doms A rule L1.08 deep q
+rule L1.08: references (model sup of k3 over D^kappa nodes) x 1.080: A 9043.5, S 12627.8
+level 0: half-width 0.0625  level 0:   3712 cells,   2704 fail ( 72.8 %); worst k3 A 882129 (th 9044), S 0 (th 12628)
+level 1: half-width 0.0312  level 1:  20972 cells,   1906 fail (  9.1 %); worst k3 A 14166 (th 9044), S 0 (th 12628)
+level 2: half-width 0.0156  level 2:  15248 cells,   1820 fail ( 11.9 %); worst k3 A 9650 (th 9044), S 0 (th 12628)
+level 3: half-width 0.00781  level 3:  14560 cells,      0 fail (  0.0 %); worst k3 A 8704 (th 9044), S 0 (th 12628)
+total 54492 cells; CPU 1.12e+06 s = 311.2 core-hours; wall-hours: 1556.1 at 0.2 core, 691.6 at 0.45, 444.6 at 0.7, 77.8 on 4 free cores
+=== seed 2 fac_K3route_max.json doms S rule thr deep 1.25
+level 0: half-width 0.0625  level 0:   4080 cells,    661 fail ( 16.2 %); worst k3 A 0 (th 71110), S 1980422 (th 30730)
+level 1: half-width 0.0312  level 1:   4952 cells,      0 fail (  0.0 %); worst k3 A 0 (th 71110), S 22958 (th 30730)
+total 9032 cells; CPU 1.86e+05 s = 51.6 core-hours; wall-hours: 257.9 at 0.2 core, 114.6 at 0.45, 73.7 at 0.7, 12.9 on 4 free cores
+=== seed 2 fac_K3route_max.json doms S rule L1.08 deep q
+rule L1.08: references (model sup of k3 over D^kappa nodes) x 1.080: A 9043.5, S 12627.8
+level 0: half-width 0.0625  level 0:   4080 cells,   1134 fail ( 27.8 %); worst k3 A 0 (th 9044), S 1980422 (th 12628)
+level 1: half-width 0.0312  level 1:   8652 cells,     44 fail (  0.5 %); worst k3 A 0 (th 9044), S 22958 (th 12628)
+level 2: half-width 0.0156  level 2:    288 cells,     16 fail (  5.6 %); worst k3 A 0 (th 9044), S 14164 (th 12628)
+level 3: half-width 0.00781  level 3:     64 cells,      0 fail (  0.0 %); worst k3 A 0 (th 9044), S 12108 (th 12628)
+total 13084 cells; CPU 2.69e+05 s = 74.7 core-hours; wall-hours: 373.6 at 0.2 core, 166.1 at 0.45, 106.8 at 0.7, 18.7 on 4 free cores
+=== seed 2 fac_K3route_med.json doms AS rule thr deep 1.25
+level 0: half-width 0.0625  level 0:   4080 cells,    893 fail ( 21.9 %); worst k3 A 475877 (th 71110), S 901453 (th 30730)
+level 1: half-width 0.0312  level 1:   7130 cells,      0 fail (  0.0 %); worst k3 A 14166 (th 71110), S 22958 (th 30730)
+total 11210 cells; CPU 2.3e+05 s = 64.0 core-hours; wall-hours: 320.1 at 0.2 core, 142.3 at 0.45, 91.5 at 0.7, 16.0 on 4 free cores
+=== seed 2 fac_K3route_med.json doms AS rule L1.08 deep q
+rule L1.08: references (model sup of k3 over D^kappa nodes) x 1.080: A 9043.5, S 12627.8
+level 0: half-width 0.0625  level 0:   4080 cells,   2349 fail ( 57.6 %); worst k3 A 475877 (th 9044), S 901453 (th 12628)
+level 1: half-width 0.0312  level 1:  18744 cells,   1906 fail ( 10.2 %); worst k3 A 14166 (th 9044), S 22958 (th 12628)
+level 2: half-width 0.0156  level 2:  15248 cells,   1820 fail ( 11.9 %); worst k3 A 9650 (th 9044), S 14164 (th 12628)
+level 3: half-width 0.00781  level 3:  14560 cells,      0 fail (  0.0 %); worst k3 A 8704 (th 9044), S 12108 (th 12628)
+total 52632 cells; CPU 1.08e+06 s = 300.6 core-hours; wall-hours: 1503.0 at 0.2 core, 668.0 at 0.45, 429.4 at 0.7, 75.2 on 4 free cores
+=== seed 2 fac_K3route_med.json doms A rule thr deep 1.25
+level 0: half-width 0.0625  level 0:   3712 cells,    768 fail ( 20.7 %); worst k3 A 475877 (th 71110), S 0 (th 30730)
+level 1: half-width 0.0312  level 1:   6076 cells,      0 fail (  0.0 %); worst k3 A 14166 (th 71110), S 0 (th 30730)
+total 9788 cells; CPU 2.01e+05 s = 55.9 core-hours; wall-hours: 279.5 at 0.2 core, 124.2 at 0.45, 79.9 at 0.7, 14.0 on 4 free cores
+=== seed 2 fac_K3route_med.json doms A rule L1.08 deep q
+rule L1.08: references (model sup of k3 over D^kappa nodes) x 1.080: A 9043.5, S 12627.8
+level 0: half-width 0.0625  level 0:   3712 cells,   2345 fail ( 63.2 %); worst k3 A 475877 (th 9044), S 0 (th 12628)
+level 1: half-width 0.0312  level 1:  18164 cells,   1906 fail ( 10.5 %); worst k3 A 14166 (th 9044), S 0 (th 12628)
+level 2: half-width 0.0156  level 2:  15248 cells,   1820 fail ( 11.9 %); worst k3 A 9650 (th 9044), S 0 (th 12628)
+level 3: half-width 0.00781  level 3:  14560 cells,      0 fail (  0.0 %); worst k3 A 8704 (th 9044), S 0 (th 12628)
+total 51684 cells; CPU 1.06e+06 s = 295.2 core-hours; wall-hours: 1475.9 at 0.2 core, 656.0 at 0.45, 421.7 at 0.7, 73.8 on 4 free cores
+=== seed 2 fac_K3route_med.json doms S rule thr deep 1.25
+level 0: half-width 0.0625  level 0:   4080 cells,    449 fail ( 11.0 %); worst k3 A 0 (th 71110), S 901453 (th 30730)
+level 1: half-width 0.0312  level 1:   3284 cells,      0 fail (  0.0 %); worst k3 A 0 (th 71110), S 22958 (th 30730)
+total 7364 cells; CPU 1.51e+05 s = 42.1 core-hours; wall-hours: 210.3 at 0.2 core, 93.5 at 0.45, 60.1 at 0.7, 10.5 on 4 free cores
+=== seed 2 fac_K3route_med.json doms S rule L1.08 deep q
+rule L1.08: references (model sup of k3 over D^kappa nodes) x 1.080: A 9043.5, S 12627.8
+level 0: half-width 0.0625  level 0:   4080 cells,    859 fail ( 21.1 %); worst k3 A 0 (th 9044), S 901453 (th 12628)
+level 1: half-width 0.0312  level 1:   6504 cells,     44 fail (  0.7 %); worst k3 A 0 (th 9044), S 22958 (th 12628)
+level 2: half-width 0.0156  level 2:    288 cells,     16 fail (  5.6 %); worst k3 A 0 (th 9044), S 14164 (th 12628)
+level 3: half-width 0.00781  level 3:     64 cells,      0 fail (  0.0 %); worst k3 A 0 (th 9044), S 12108 (th 12628)
+total 10936 cells; CPU 2.25e+05 s = 62.5 core-hours; wall-hours: 312.3 at 0.2 core, 138.8 at 0.45, 89.2 at 0.7, 15.6 on 4 free cores
+2026-12-11T22:48:40Z end rc=0

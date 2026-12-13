@@ -1,0 +1,32 @@
+11:29:25 started 1 4 -2.0 FKCz 3e-05,1e-05,3e-06 G0V_NWD=0.5 G0V_L0D=0.1 G0V_SUF=_z1
+11:30:00 started 2 4 -2.0 FKCz 0.0001,3e-05,1e-05 G0V_NWD=0.5 G0V_L0D=0.1 G0V_SUF=_z1
+11:31:55 started 1 4 -1.1 FKCz 3e-06,1e-06,3e-07 G0V_NWD=0.5 G0V_L0D=0.1 G0V_SUF=_z1
+11:32:30 started 2 4 -1.1 FKCz 3e-05,1e-05,3e-06 G0V_NWD=0.5 G0V_L0D=0.1 G0V_SUF=_z1
+11:36:36 started 1 4 -2.0 FKCz 3e-05,1e-05,3e-06 G0V_NWD=0.5 G0V_L0D=0.3 G0V_SUF=_z3
+11:37:11 started 2 4 -2.0 FKCz 0.0001,3e-05,1e-05 G0V_NWD=0.5 G0V_L0D=0.3 G0V_SUF=_z3
+11:39:16 started 1 4 -1.1 FKCz 3e-06,1e-06,3e-07 G0V_NWD=0.5 G0V_L0D=0.3 G0V_SUF=_z3
+11:39:51 started 2 4 -1.1 FKCz 3e-05,1e-05,3e-06 G0V_NWD=0.5 G0V_L0D=0.3 G0V_SUF=_z3
+11:44:07 started 1 4 -2.0 pc3 3e-05,1e-05,3e-06 
+11:44:42 started 2 4 -2.0 pc3 0.0001,3e-05,1e-05 
+11:46:27 started 1 4 -1.1 pc3 3e-06,1e-06,3e-07 
+11:47:02 started 2 4 -1.1 pc3 3e-05,1e-05,3e-06 
+11:50:27 started 1 4 -2.0 one3 3e-05,1e-05,3e-06 
+11:51:12 started 2 4 -2.0 one3 0.0001,3e-05,1e-05 
+11:53:08 started 1 4 -1.1 one3 3e-06,1e-06,3e-07 
+11:53:53 started 2 4 -1.1 one3 3e-05,1e-05,3e-06 
+11:57:38 started 1 6 -2.0 FKCz 3e-05,1e-05,3e-06 G0V_NWD=0.5 G0V_L0D=0.1 G0V_SUF=_z1
+11:58:23 started 2 6 -2.0 FKCz 0.0001,3e-05,1e-05 G0V_NWD=0.5 G0V_L0D=0.1 G0V_SUF=_z1
+12:00:18 started 1 6 -1.1 FKCz 3e-06,1e-06,3e-07 G0V_NWD=0.5 G0V_L0D=0.1 G0V_SUF=_z1
+12:01:03 started 2 6 -1.1 FKCz 1e-05,3e-06,1e-06 G0V_NWD=0.5 G0V_L0D=0.1 G0V_SUF=_z1
+12:05:19 started 1 6 -2.0 pc3 3e-05,1e-05,3e-06 
+12:06:04 started 2 6 -2.0 pc3 0.0001,3e-05,1e-05 
+12:07:59 started 1 6 -2.0 one3 3e-05,1e-05,3e-06 
+12:08:44 started 2 6 -2.0 one3 0.0001,3e-05,1e-05 
+12:10:49 started 1 4 -2.0 oneS 3e-05,1e-05,3e-06 G0V_NWD=0.5
+12:11:34 started 2 4 -2.0 oneS 0.0001,3e-05,1e-05 G0V_NWD=0.5
+12:13:20 started 1 6 -2.0 oneS 3e-05,1e-05,3e-06 G0V_NWD=0.5
+12:14:15 started 2 6 -2.0 oneS 0.0001,3e-05,1e-05 G0V_NWD=0.5
+12:16:10 started 1 4 -2.0 cont5 3e-05,1e-05,3e-06 
+12:17:05 started 2 4 -2.0 cont5 0.0001,3e-05,1e-05 
+12:18:30 started 2 4 -1.1 FKC 3e-05,1e-05,3e-06 G0V_NWD=0.5 G0V_SUF=_w5sp G0V_SPL=0.999,0.99,0.97,0.95,0.9,0.85,0.8,0.75,0.72,0.7,0.69,0.68,0.67,0.66,0.65,0.6,0.5,0.4,0.3,0.1,0.03,0.01,0.003,0.001
+12:23:07 qC2.txt done

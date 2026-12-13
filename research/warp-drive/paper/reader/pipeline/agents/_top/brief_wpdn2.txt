@@ -1,0 +1,83 @@
+You are WP-DN2, a builder for the reader's edition of the mathematics paper "Five-Dimensional Vaidya Black Holes as
+High-Frequency Limits of Vacuum Spacetimes". Appendix C's closing lemma (lem:appc-closing in proofs/P-APPC2.md) needs,
+for each case's approximant ĝ, the data checks on the cone N₁ and the wave-gauge conditions (X) and (T) of thm:tl5-xt
+(c), PROVED. A builder, WP-DN1, computed them on (1, D_A) at grid points: ε₀ = 1.61e-47, ε₁ = 5.85e-45, K̄₁ = 0.0731483,
+(9.1)'s left side 1.09e-43 against κ_m = 1/100. Its reader, R-WP-DN1, confirmed the figures and showed that nothing is
+PROVED over N₁ yet: 17 x-nodes cannot resolve ĝ, whose x-degree is M = 184, and the development's truncation is
+measured, not enclosed. The reader's §4 ("The cheapest PROVED route over N₁") gives the route. Your task is to build
+it: PROVED enclosures over N₁ = [1/2, 7/2] × [−1, 1] of ε₀, ε₁, Y₁ (or the (c) route from ε₁), K̄₁ and ξ₁, hence (9.1),
+(X) and (T), for (1, D_A), built so that the D* cases run the moment their productions exist.
+
+Another builder, WP-DN3, is building the N₁ hierarchy Ξ₁…Ξ₄ (B7) at the same time in S/wpdn3/. Its defect form needs
+your cover to enclose d_k over N₁, and its sources need x-jets of g′ − ĝ to order about k + 2 (so K ≥ 7). Build your
+enclosure step so that it takes a field and its x-jets to a given order as input and returns a PROVED sup over N₁, and
+document that interface in your report (§ "Interface for the hierarchy"), so WP-DN3 can call it. Do not wait for WP-DN3.
+
+WHAT EXISTS (read these first):
+- notes/reports/WP-DN1.md (the fixed copy, corrections marked [R-WP-DN1]) and notes/reviews/R-WP-DN1.md (in full: §1
+  findings, §2 K̄₁, §4 the route, §5 the hierarchy's needs). WP-DN1's code is S/wpdn1/ (NOTES.md first); the reader's
+  fixed code is S/rwpdn1/code_fix/ (list S/rwpdn1/code_fix.md5, md5 cef82706): start from the fixed code, not the
+  original. The reader's tests are in S/rwpdn1/tests/ (symcheck.py and others).
+- notes/reports/S-DATA.md, notes/reports/S-DATA-LEMMAS.md (D6 and the definitions) and notes/reviews/R-S-DATA.md.
+- The text by grep and line range, never whole: chapters/87-ten-l5.md (md5 102eaeba): thm:tl5-xt (c) and (9.1),
+  lem:tl5-xt-gauge (a) and (c), lem:tl5-xt-k1, lem:tl5-xt-rho, eq:cone-v, eq:cone-raychaudhuri, eq:tl5-cip-ricci
+  (87:1356–1359), eq:tl5-cip-shift, lem:tl5-cip-jets, eq:tl5-wg-transport, and the brackets for r_s and r_e at
+  87:3062–3066; proofs/P-APPC2.md (md5 a0e95774): def:appc-layouts and lem:appc-closing.
+- (1, D_A)'s production S/prodprep/run_s1A/out/ (case.txt md5 a9c98c15…, digests.txt; read only). WP-DN0's seed module
+  (S/wpdn0/, still running; WP-DN1's copy is S/wpdn1/b1/seed.py f1b599f2).
+
+THE TASK.
+1. Field errors, not norms (R-WP-DN1 §4 step 1): for F ∈ {R, m, n, W, s} and the derivatives the norms need, enclose
+   e_F = F′ − F̂ over N₁.
+2. x by interpolation at n ≥ 185 Chebyshev nodes plus an analytic tail on a Bernstein ellipse E_ρ (ρ < 1 + √2, about 2),
+   with M_ρ from developments run at complex x (acb balls) on a ring of boxes covering ∂E_ρ (about 30–60 boxes using
+   conjugate symmetry). State and check the interpolation bound you use, the Lebesgue constant at your n (bounded, not
+   estimated), and that ĝ's u- and x-jets are polynomials of degree ≤ M in x.
+3. v by Taylor models per development step (ĝ re-expanded on each step ball with a ball remainder).
+4. The development's truncation by a majorant bound for the linear ODEs it solves after r(v), from coefficient bounds on
+   a complex disc around each step; r_s and r_e from interval Newton or the chapter's brackets. Check that every equation
+   after r(v) is linear in its unknown as the reader says, against the chapter.
+5. The norms ε₀, ε₁, Y₁, ξ₁ and K̄₁ in ball arithmetic from the e_F balls, with the singular frame factors at x = ±1
+   cancelled by hand in a regular form (prove each cancellation). K̄₁: R-WP-DN1 §2 shows that once ε₀ and ε₁ are PROVED,
+   K̄₁ ≤ 0.11 follows from lem:tl5-xt-k1 plus a fixed multiple of ε₀ + ε₁; give that multiple explicitly and check it.
+   Then (9.1) in full and in the simplified form 2ε₀ + 20.9ε₁ < 1/100, (X), (T) and η_H, each labelled PROVED only if
+   every input is.
+6. Selftests with negative controls that must fail: a perturbed node value, a lowered tail majorant, a dropped frame
+   factor, a truncation bound set to zero, and a wrong case digest. Bind every output to its inputs by md5 (case.txt,
+   the seed module, the code).
+7. Test on a slice and measure: one seed's development at a few real nodes and a few complex boxes, CPU-s, memory and
+   disk per node and per box; from that, the full cost per seed and per case and the wall time at present load. Then
+   prepare the full runs for (1, D_A) (both seeds, as the case needs) in S/wpdn2/run/ with a procedure (commands, order,
+   resume after interruption, coverage check: every node and box exactly once), without starting them. Prepare the D*
+   commands the same way.
+
+DELIVER a report at S/reader/reports/WP-DN2.md (the route as built, each enclosure and why it holds, the selftests with
+their controls, the slice measurements, the full cost, the run procedure, the interface for the hierarchy, what is
+PROVED and what is not, what is left open), the code under S/wpdn2/code/ with a code.md5, outputs under S/wpdn2/out/
+bound by md5 to their inputs, and notes in S/wpdn2/NOTES.md as you go (the container can restart without warning; the
+notes must let a fresh instance resume).
+
+RULES.
+- Working directory /home/user/Claude-Method-Works/research/warp-drive/paper/reader/, branch ccr-af9edcf6-9a60sz.
+  Absolute paths. Scratchpad S = /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad.
+  Work in S/wpdn2/ only; write the report to S/reader/reports/.
+- p1A is live. NEVER run wpd.py, worker.sh, wpd_run.sh or any program of the run against S/wpdp/runs/p1A, never take or
+  release a claim there, never write anything under S/wpdp/. Never touch S/bsolv/s1C_r. S/prodprep/ is read only.
+- Edit no repository file and commit nothing. Never write in the repository root. Do not read method/, drive/,
+  extracted/ or recovered/. Never use the Workflow tool; spawn no subagents. Never push to GitHub. Never run git fetch.
+- Every other agent's directory is read only (S/wpdn1/, S/rwpdn1/, S/wpdn0/, S/wpdn3/, S/wpdp/, S/wpi/ and the rest):
+  copy what you need into S/wpdn2/. WP-DN0 and WP-DN3 are running: do not run their programs or touch their files. Never
+  signal a process you did not start: never touch the reference rerun (PID 14955, solver_qd_fix), p1A's workers
+  (worker.sh PIDs 11211 and 11213 and their children), or another agent's jobs.
+- Every job: begin with "echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj; ulimit -v 2500000;",
+  nice 19, OMP_NUM_THREADS=OPENBLAS_NUM_THREADS=MKL_NUM_THREADS=1, PYTHONDONTWRITEBYTECODE=1, one at a time, started only
+  if "free -m" shows more than 4,000 MB available, background commands with an explicit timeout under 100 minutes, one
+  background waiter per job, about three CPU-hours in all. All four cores are busy and other agents run jobs too, so
+  yours run slowly (1 CPU-s takes 7–8 s of wall time); costs in CPU-seconds. Keep your files under 500 MB (free disk is
+  about 8 GB and the long runs need it).
+- Run "date -u" before writing any time. Refer to the author as they/them. Plain prose, no AI language.
+
+HAND BACK once, when the report is written, with: what was built (files and md5s); each selftest with its controls; what
+is PROVED on the slice and what the full run would prove; the slice measurements and the full cost; the run procedure in
+brief; the interface for the hierarchy; what is left open; the report's path and md5. If a write to S/reader/reports/ is
+refused, put the whole report in your hand-back text.

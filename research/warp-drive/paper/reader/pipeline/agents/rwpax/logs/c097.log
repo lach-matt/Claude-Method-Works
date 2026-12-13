@@ -1,0 +1,109 @@
+2026-12-12T17:26:34Z mytest_c097 main start; axmod_c097 f99b623619acc2a2b02d8f0e7ea0701b; wpd 042da6c7
+frozen cpfmod2 code: 74 md5s intact
+2026-12-12T17:26:34Z start (12664 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/mods/wpdgf4/wpd.py verify /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/pilot/tB2b
+level 0: 720 cells, 360 chunks, 1 complete and consistent
+gphi element (2,1): not written
+360 chunk files or gphi elements not written: the summary below is over what is written
+case 1A: over 2 leaf cells meeting D^kappa: K3 <= 4048.17 (L 3791.25, threshold 21332.03), k3^psi <= 5.50314, k3^psi(nu) <= 81.4631  [run not finished: partial]
+verify: 0 problems
+2026-12-12T17:26:34Z end rc=0
+2026-12-12T17:26:34Z start (12656 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/cpfmod2gf_p1A/vm.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/mods/wpdgf4/wpd.py addq /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/pilot/tB2b cpf2 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/cpfmod2gf_p1A/code/cpfmod2.py F
+extra cpf2: 1 chunks written, 81.1 CPU-s
+[vm] ball      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/cpfmod2gf_p1A/code/eng/ball.py
+[vm] tmk       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/cpfmod2gf_p1A/code/eng/tmk.py
+[vm] bjet      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/cpfmod2gf_p1A/code/eng/bjet.py
+[vm] cells     /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/cpfmod2gf_p1A/code/eng/cells.py
+[vm] cells3    /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/cpfmod2gf_p1A/code/eng/cells3.py
+[vm] che       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/cpfmod2gf_p1A/code/eng/che.py
+[vm] letters   /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/cpfmod2gf_p1A/code/eng/letters.py
+[vm] prodbg    /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/cpfmod2gf_p1A/code/prodbg.py
+[vm] cpl       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/cpfmod2gf_p1A/code/cpl.py
+[vm] cpf       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/cpfmod2gf_p1A/code/cpf.py
+[vm] cpfp      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/cpfmod2gf_p1A/code/cpfp.py
+[vm] VmHWM 361112 kB, CPU 81.4 s
+2026-12-12T17:27:57Z end rc=0
+2026-12-12T17:27:57Z start (12567 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/cpfmod2gf_p1A/vm.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/mods/wpdgf4/wpd.py addq /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/pilot/tB2b cpf2 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/cpfmod2gf_p1A/code/cpfmod2.py F
+extra cpf2: 0 chunks written, 0.0 CPU-s
+[vm] ball      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/cpfmod2gf_p1A/code/eng/ball.py
+[vm] tmk       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/cpfmod2gf_p1A/code/eng/tmk.py
+[vm] bjet      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/cpfmod2gf_p1A/code/eng/bjet.py
+[vm] cells     /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/cpfmod2gf_p1A/code/eng/cells.py
+[vm] cells3    /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/cpfmod2gf_p1A/code/eng/cells3.py
+[vm] che       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/cpfmod2gf_p1A/code/eng/che.py
+[vm] letters   /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/cpfmod2gf_p1A/code/eng/letters.py
+[vm] prodbg    /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/cpfmod2gf_p1A/code/prodbg.py
+[vm] cpl       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/cpfmod2gf_p1A/code/cpl.py
+[vm] cpf       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/cpfmod2gf_p1A/code/cpf.py
+[vm] cpfp      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/cpfmod2gf_p1A/code/cpfp.py
+[vm] VmHWM 59392 kB, CPU 0.4 s
+2026-12-12T17:27:57Z end rc=0
+2026-12-12T17:27:57Z start (12545 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/cpfmod2gf_p1A/code/cpfcheck2.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/pilot/tB2b cpf2 c097ac5a65143d1109d0bce12a11d4bf 3 0 10.2,7.35,0,16,0.6,11
+{"run": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/pilot/tB2b", "name": "cpf2", "chunks": 1, "cells": 2, "leaves": 2, "interior": 0, "inf_values_interior": 0, "values": 48, "isotony": 0, "split_sub_boxes": {"1": 2}, "wpd": ["042da6c7cdcf7400e995ce37e05b01c0"], "gf_md5": ["1e5294a6cd539fb42718318bf71e1f88"], "problems": [], "nprob": 0, "cpu_per_cell": [40.479172735999995, 40.479172735999995, 40.479172735999995]}
+2026-12-12T17:27:58Z end rc=0
+2026-12-12T17:27:58Z start (12545 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/run/vm.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/mods/wpdgf4/wpd.py addq /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/pilot/tB2b cpl /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/cplmod_p1A/code/cplmod.py both
+extra cpl: 1 chunks written, 31.2 CPU-s
+[vm] VmHWM 203436 kB, CPU 31.5 s
+2026-12-12T17:28:30Z end rc=0
+2026-12-12T17:28:30Z start (12561 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/cplmod_p1A/code/cplcheck.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/pilot/tB2b cpl 2d86d7ddae457d524ffc2a8708bc6b09
+cplcheck tB2b cpl: 1 chunks, 2 cells, 0 problems
+2026-12-12T17:28:30Z end rc=0
+2026-12-12T17:28:30Z start (12559 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/mods/wpdgf4/wpd.py verify /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/pilot/tB2b
+level 0: 720 cells, 360 chunks, 1 complete and consistent
+gphi element (2,1): not written
+360 chunk files or gphi elements not written: the summary below is over what is written
+case 1A: over 2 leaf cells meeting D^kappa: K3 <= 4048.17 (L 3791.25, threshold 21332.03), k3^psi <= 5.50314, k3^psi(nu) <= 81.4631  [run not finished: partial]
+verify: 0 problems
+2026-12-12T17:28:30Z end rc=0
+2026-12-12T17:28:30Z start (12546 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/run/vm.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/mods/wpdgf4/wpd.py addq /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/pilot/tB2b ax /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/code_fix/axmod_c097.py A
+extra ax: 1 chunks written, 0.1 CPU-s
+[vm] VmHWM 51812 kB, CPU 0.3 s
+2026-12-12T17:28:30Z end rc=0
+cpf2 1 sidecar(s); meta {'name': 'cpf2', 'module_md5': 'c097ac5a65143d1109d0bce12a11d4bf', 'gf_md5': '1e5294a6cd539fb42718318bf71e1f88'}
+cpl 1 sidecar(s); meta {'name': 'cpl', 'module_md5': '2d86d7ddae457d524ffc2a8708bc6b09', 'gf_md5': '1e5294a6cd539fb42718318bf71e1f88'}
+ax 1 sidecar(s); meta {'name': 'ax', 'module_md5': 'f99b623619acc2a2b02d8f0e7ea0701b', 'gf_md5': '1e5294a6cd539fb42718318bf71e1f88'}
+ax values {'Maleph': [0.183226, 0.160197], 'A_1_0': [55.6606, 42.9599], 'A_2_0': [957.301, 701.309], 'A_3_0': [22963.2, 17326.2], 'A_3_1': [2923.21, 2140.83], 'Fp_2': [22692.6, 17142.1]}
+2026-12-12T17:28:31Z start (12546 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/code/axcheck.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/pilot/tB2b ax f99b623619acc2a2b02d8f0e7ea0701b cpl cpf2
+axcheck /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/pilot/tB2b ax: 1 chunks, 2 cells, 0 problems
+2026-12-12T17:28:31Z end rc=0
+2026-12-12T17:28:31Z start (12546 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/code_fix/axcheck.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/pilot/tB2b ax f99b623619acc2a2b02d8f0e7ea0701b cpl cpf2
+axcheck /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/pilot/tB2b ax: 1 chunks, 2 cells, 0 problems
+2026-12-12T17:28:31Z end rc=0
+2026-12-12T17:28:31Z start (12546 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/mods/wpdgf4/wpd.py verify /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/pilot/tB2b
+level 0: 720 cells, 360 chunks, 1 complete and consistent
+gphi element (2,1): not written
+360 chunk files or gphi elements not written: the summary below is over what is written
+case 1A: over 2 leaf cells meeting D^kappa: K3 <= 4048.17 (L 3791.25, threshold 21332.03), k3^psi <= 5.50314, k3^psi(nu) <= 81.4631  [run not finished: partial]
+verify: 0 problems
+2026-12-12T17:28:31Z end rc=0
+2026-12-12T17:28:31Z start (12546 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/run/vm.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/mods/wpdgf4/wpd.py addq /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/pilot/tB2b ax /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/code_fix/axmod_c097.py A
+extra ax: 0 chunks written, 0.0 CPU-s
+[vm] VmHWM 51736 kB, CPU 0.2 s
+2026-12-12T17:28:31Z end rc=0
+2026-12-12T17:28:31Z mytest_c097 main done
+2026-12-12T17:28:48Z mytest_c097 refuse start; axmod_c097 f99b623619acc2a2b02d8f0e7ea0701b; wpd 042da6c7
+2026-12-12T17:28:48Z start (12662 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/mods/wpdgf4/wpd.py addq /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/pilot/tB2b_pre ax /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/code/axmod.py A
+axmod: the store has no cpf extra cpf2 of an accepted md5 (c097ac5a65143d1109d0bce12a11d4bf)
+2026-12-12T17:28:49Z end rc=1
+REFUSE [builder's axmod 995444fe, cpf2 by c097ac5a] rc=1 unchanged=yes
+2026-12-12T17:28:49Z start (12638 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/mods/wpdgf4/wpd.py addq /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/pilot/tB2b_pre ax /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/code_fix/axmod.py A
+axmod: the store has no cpf extra cpf2 of an accepted md5 (c097ac5a65143d1109d0bce12a11d4bf)
+2026-12-12T17:28:49Z end rc=1
+REFUSE [axmod 65a3c9af (accepts fb70b41c), cpf2 by c097ac5a] rc=1 unchanged=yes
+2026-12-12T17:28:49Z start (12634 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/mods/wpdgf4/wpd.py addq /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/pilot/tB2b_r1 ax /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/code_fix/axmod_c097.py A
+axmod: the store has no cpf extra cpf2 of an accepted md5 (c097ac5a65143d1109d0bce12a11d4be)
+2026-12-12T17:28:49Z end rc=1
+REFUSE [axmod_c097, config.json registers cpf2 under another md5 (c097...4be)] rc=1 unchanged=yes
+r2: rewrote /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/pilot/tB2b_r2/store/L00/c00100.cpf2.npz meta module_md5 -> 0d7786e5 (another module), sha256 renewed
+2026-12-12T17:28:49Z start (12639 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/mods/wpdgf4/wpd.py addq /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/pilot/tB2b_r2 ax /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/code_fix/axmod_c097.py A
+axmod: cpf sidecar /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/pilot/tB2b_r2/store/L00/c00100.cpf2.npz is not bound to this chunk and an accepted module (module md5 0d7786e5fb4df67c029e2f54ba0efb3d not accepted; config.json registers c097ac5a65143d1109d0bce12a11d4bf for cpf2)
+2026-12-12T17:28:50Z end rc=1
+REFUSE [axmod_c097, the cpf2 sidecar's meta names another md5 (0d7786e5), config.json c097] rc=1 unchanged=yes
+2026-12-12T17:28:50Z start (12615 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/mods/wpdgf4/wpd.py addq /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/pilot/tB2b_pre ax /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/code_fix/axmod_c097.py A
+axmod: the store has no cpf extra cpl of an accepted md5 (2d86d7ddae457d524ffc2a8708bc6b09)
+2026-12-12T17:28:50Z end rc=1
+REFUSE [axmod_c097 with WPAX_CPF=cpl (the cpl sidecar, cplmod 2d86d7dd, as the F input)] rc=1 unchanged=yes
+2026-12-12T17:28:50Z start (12615 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/mods/wpdgf4/wpd.py addq /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/pilot/tB2b_r3 ax /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/code_fix/axmod_c097.py A
+extra ax: 1 chunks written, 0.1 CPU-s
+2026-12-12T17:28:50Z end rc=0
+REFUSE [control: axmod_c097 on the same store, the accepted cpf2 by c097ac5a (must not refuse; written to a copy)] rc=0 unchanged=NO
+2026-12-12T17:28:50Z mytest_c097 refuse done

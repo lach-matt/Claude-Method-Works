@@ -1,0 +1,44 @@
+[
+ {
+  "tag": "ad_wpf",
+  "sw": {
+   "QTOP": 32,
+   "QLEV": 3,
+   "QTOL": 0.002,
+   "QMAX": 14,
+   "COVER": "o2cov_s1_A_base.npz",
+   "O2": "cov",
+   "ZETA1": "zeta1_ev_lJ.npz",
+   "SEL1": "own",
+   "SEL0": "pi1",
+   "CANDS": "fine",
+   "ZETA0": "zeta0_t1e-06.npz",
+   "YF": "1e-06",
+   "FAM1": "L",
+   "LG1": "0.25,0.5,1,2,4,8,16",
+   "JF": 4,
+   "FCANDS": "used",
+   "REFSEL": 1,
+   "LEAF": "wpf_own",
+   "SELFILE": "sel_ad_wpf.npz"
+  },
+  "nodes": "after",
+  "points": true,
+  "ref_steps": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "deep_sw": {
+   "QTOL": 0.0005,
+   "QMAX": 30
+  },
+  "final_covq": true,
+  "final_sw": {
+   "QTOL": 0.0005,
+   "QMAX": 30
+  }
+ }
+]

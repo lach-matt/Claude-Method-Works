@@ -1,0 +1,2 @@
+{"seed": 1, "K": 3, "nparent": 128, "e": 7, "ncells": 1024, "t_jets_list_ms": 71.23051420785487, "t_jets_shared_ms": 35.334189189597964, "t_formula_ms": 3.3907978795468807, "distinct_t": 60, "distinct_ts": 496, "max_rel_diff_upper": 0.0, "max_rel_diff_lower": 0.0}
+JOBEND rc=0 wall=118s maxrss=268MB

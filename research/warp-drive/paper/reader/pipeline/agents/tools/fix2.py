@@ -1,0 +1,14 @@
+p='/home/user/Claude-Method-Works/research/warp-drive/paper/reader/proofs/P-CIVP3.md'
+s=open(p,encoding='utf-8').read()
+a=s.index('#### The background of this chapter on the crossing rectangle {#sec:loc-axis-example}')
+b=s.index('**Remark {#rem:loc-axis-constants}**')
+new='''#### The background of this chapter on the crossing rectangle {#sec:loc-axis-example}
+
+**Corollary {#cor:loc-axis-cones}** (Cone data reaching the axes for the background of [[sec:bg-data]].) Let k ≥ 9 and v_1 > 0, and let V1 be chosen as in [[lem:civp-large-rectangle]]. On 𝒞_out ∩ {v ≤ v_1} let free data (ℓ_1, ℓ_2, ℓ_3) and q_in ≥ 0 be given as in [[prop:loc-cones]], and on 𝒞_in ∩ {u ≤ 7.2} free data and q_out ≥ 0 as in [[lem:loc-cone-in]], with Ω the background's on both cones, b = 0 on 𝒞_in, the values of ϕ, ∂_vϕ, b and ∂_vb at v = 0 on 𝒞_out and of ϕ and ∂_uϕ at u = 0 on 𝒞_in the background's, and the two sets of free data agreeing on S, but with no restriction of their supports in angle: the metrics γ̂ of [[lem:loc-axis-constraints]] (b) that they define are smooth metrics on S³, the densities are smooth through the axes, and these differ from dΩ₃² and from the background's densities by at most ε in C^(m_1 + 3). For ε small the constraints determine cone data through the axes, and their development of [[thm:loc-axis]] exists on [0, 7.2] × [0, v_1] × S³, with (b)–(d) there. So, with v_1 = 4.5, every small perturbation of the shell on 𝒞_out ∩ {3 < v < 4.5} and of the packet on 𝒞_in ∩ {5.7 < u < 7.2}, at once, and every small density added on either cone, the axes included, has a development on the whole rectangle [0, 7.2] × [0, 4.5] in which the two dusts cross.
+
+*Proof.* By [[lem:civp-large-rectangle]] (a) there is δ ∈ (0, 1/2) such that the background is smooth on [0, 7.2 + 2δ] × [0, v_1 + 2δ] and solves [[eq:two-dust-limit]] there, and Ω and R extend to smooth positive functions on [−δ, 7.2 + δ] × [−δ, v_1 + δ]. With δ_1 := min(δ, v_1)/2, σ_e := ln(√2 Ω) and R_e := R there, this is a background on Q1 := [0, 7.2] × [0, v_1] with margin δ_1, Q^♯ lying in [−δ, 7.2 + δ] × [−δ, v_1 + δ] and Q^♯ ∩ F in [0, 7.2 + 2δ] × [0, v_1 + 2δ]. By [[lem:loc-axis-constraints]] (b) the constraints determine Y and b along every generator, the axis generators included. The coefficients of the equation for Y differ from the background's by at most Cε in C^(m_1 + 2), and its initial values are the background's, so Y − R_e is at most Cε in C^(m_1 + 2) and Y > 0 for ε small; then the coefficients and the inhomogeneous term of the equation for W are within Cε of the background's in C^(m_1), and b is at most Cε in C^(m_1). So the cone data are cone data through the axes in the normalised gauge, of size at most Cε in C^(m_1), with nonnegative densities, and [[thm:loc-axis]] applies. ∎
+
+'''
+s=s[:a]+new+s[b:]
+open(p,'w',encoding='utf-8').write(s)
+print('ok')

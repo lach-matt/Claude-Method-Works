@@ -1,0 +1,4 @@
+22:05:18 end W_ad_wpf_V0x rc 0 TIME cpu_user 626.1 cpu_sys 1.6 wall 1151 maxrss_MB 878 rc 0
+22:24:18 end W_ad_wpe_V0x rc 0 TIME cpu_user 608.5 cpu_sys 1.6 wall 1140 maxrss_MB 878 rc 0
+22:26:20 end W_d_wpf rc 0 TIME cpu_user 74.9 cpu_sys 0.3 wall 122 maxrss_MB 491 rc 0
+22:28:16 end W_d_rc7cr rc 0 TIME cpu_user 74.1 cpu_sys 0.3 wall 116 maxrss_MB 490 rc 0

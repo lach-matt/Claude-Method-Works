@@ -1,0 +1,8 @@
+ok   S4 no sidecars: letters only (7 keys)
+ok   S1 cpl:X child/parent = 0.5 at every child {"n": 8, "nonfinite": 0, "min": 0.5, "q10": 0.5, "q50": 0.5, "q90": 0.5, "max": 0.5}
+ok   S1 cpf2:Y child/parent = 0.25 at every child {"n": 8, "nonfinite": 0, "min": 0.25, "q10": 0.25, "q50": 0.25, "q90": 0.25, "max": 0.25}
+ok   S1 the letters' ratios are unchanged by the sidecars 
+ok   S2 a column that is not one value per cell is left out 
+ok   S3 a sidecar off its .sha256 is not read: its children are non-finite {"n": 4, "nonfinite": 4, "min": 0.5, "q10": 0.5, "q50": 0.5, "q90": 0.5, "max": 0.5}
+6 checks, 0 failed
+CPURUN rc 0 cpu_user 0.2 cpu_sys 0.0 wall 0.4 maxrss_MB 42

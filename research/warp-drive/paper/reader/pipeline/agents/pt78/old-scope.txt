@@ -1,0 +1,2 @@
+Explicit values stop upstream of every constant of [[thm:settling]]: the proof fixes the gauge and damping parameters
+only below thresholds whose existence it proves, and the cut-offs and orders of its function spaces only up to

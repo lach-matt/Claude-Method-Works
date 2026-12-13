@@ -1,0 +1,9 @@
+ok   a run that writes its output: rc 0, digests with rc 0 and the output's sha256
+ok   the same pass and name again is refused (exit 8) and the digests are untouched
+ok   an OUTPUT left by an earlier run is refused (exit 8), nothing run
+ok   a NAME without pass_K/ is refused (exit 8)
+ok   an existing log name is refused (exit 8)
+ok   a failed command: drun exits with its rc (4) and records it
+ok   rc 0 but no output: drun exits 1, output_sha256 null
+ok   the store moved during the run: drun exits 1, moved true
+8 checks, 0 failed

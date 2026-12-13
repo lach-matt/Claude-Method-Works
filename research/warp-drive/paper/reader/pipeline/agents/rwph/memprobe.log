@@ -1,0 +1,8 @@
+210 rows: retained by run_case 16.2 kB/row (3.32 MB), traced peak 3.32 MB
+run_blocked: kept 53 rows; distinct f pins over all rows: rule 61 same-floor 31; retained 0.83 MB, peak above start 0.88 MB
+grid estimate at the measured retention: 195300 rows x 16.2 kB = 3.02 GB
+[cpu] rc 0 user 3.92 sys 0.00 cpu 3.93 s; maxrss 24 MB; VmHWM polled 24 MB; wall 24.9 s
+210 rows: retained by run_case 16.2 kB/row (3.33 MB), traced peak 3.33 MB
+run_blocked: kept 98 rows; distinct f pins over all rows: rule 153 same-floor 122; retained 1.55 MB, peak above start 1.59 MB
+grid estimate at the measured retention: 195300 rows x 16.2 kB = 3.02 GB
+[cpu] rc 0 user 3.99 sys 0.01 cpu 4.00 s; maxrss 24 MB; VmHWM polled 24 MB; wall 24.4 s

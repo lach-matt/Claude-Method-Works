@@ -1,0 +1,27 @@
+start 2026-12-12T22:25:24Z avail 12466MB: python3 hbind.py selftest
+ok   stub bind: store none, s1 and targets from the picked row
+ok   stub bind: pins (-20.47, -20.62)
+ok   values at the targets hold
+ok   rho above rho_t fails
+FAIL a certificate naming another set is refused
+ok   another s1 is refused
+ok   a missing value is refused
+ok   a target raised after binding is refused
+ok   an H output not reproduced from its case is refused
+ok   h_conv with a store writes the provider block
+ok   a store-read case bound without --store is refused
+ok   h_conv refuses a store that moved during its read and writes no case file
+ok   bound to the store digest h_conv read
+ok   an input run that read the same digest binds
+ok   an input run whose store moved is refused
+ok   a consumer that used the set's s1 binds
+ok   a consumer that used another s1 is refused
+ok   h_conv --s1 fixes the s1 the set is bound with
+ok   binding after the store moved is refused
+ok   a check after the store moved still holds against its own set, with a note
+FAIL the stub set's certificate is refused against the store set
+ok   a file without its .sha256 is named incomplete and leaves the digest unchanged
+ok   a file whose .sha256 disagrees is named incomplete and leaves the digest unchanged
+23 checks, 2 failed
+CPURUN rc 1 cpu_user 0.9 cpu_sys 0.0 wall 4.5 maxrss_MB 51
+end 2026-12-12T22:25:29Z rc 0

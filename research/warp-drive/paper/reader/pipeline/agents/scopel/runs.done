@@ -1,0 +1,87 @@
+13:42:43 started 1 4 -2.0 q_dDK 1e-05 _LDG (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375 SK_YT=1 SK_YP=1 SK_X1=2 SK_THC=1 SK_JNT=1 SL_DG=1e-05,0.001870858654694431,0.01,3e-4,0.14) [] levelL 29b16ea2
+13:47:11 end 1 4 -2.0 q_dDK_LDG rc 1
+13:47:11 started 2 4 -2.0 q_dDK 3e-05 _LDG (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375 SK_YT=1 SK_YP=1 SK_X1=2 SK_THC=1 SK_JNT=1 SL_DG=3e-05,0.0005612575964083293,0.003,1e-4,0.12) [] levelL 29b16ea2
+13:53:37 chainA (levelL 3934132d) launched
+13:53:37 started 1 4 -2.0 q_dDK 1e-05 _LDG (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375 SK_YT=1 SK_YP=1 SK_X1=2 SK_THC=1 SK_JNT=1 SL_DG=1e-05,0.001870858654694431,0.01,3e-4,0.14) [] levelL 3934132d
+14:09:37 end 1 4 -2.0 q_dDK_LDG rc 0
+14:09:38 started 2 4 -2.0 q_dDK 3e-05 _LDG (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375 SK_YT=1 SK_YP=1 SK_X1=2 SK_THC=1 SK_JNT=1 SL_DG=3e-05,0.0005612575964083293,0.003,1e-4,0.12) [] levelL 3934132d
+14:24:42 end 2 4 -2.0 q_dDK_LDG rc 0
+14:24:42 started 1 4 -2.0 q_dDK 1e-05 _LF5 (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375 SK_YT=1 SK_YP=1 SK_X1=2 SK_THC=1 SK_JNT=1 G0U_SFS=0.5) [] levelL 4adf4f75
+14:39:41 end 1 4 -2.0 q_dDK_LF5 rc 0
+14:39:41 started 2 4 -2.0 q_dDK 3e-05 _LF5 (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375 SK_YT=1 SK_YP=1 SK_X1=2 SK_THC=1 SK_JNT=1 G0U_SFS=0.5) [] levelL 4adf4f75
+14:47:11 chainB/C/D waiting shells (15106 18498 18513, sleeps 19643 19654 19655) stopped by me; queue relaunched as chainE1..E6
+14:49:30 stopped my waiting chainE5 (19729) and chainE6 (19734) by exact PID before they started; relaunched E5/E6/E7 with the L6 _LK0 runs added
+14:54:59 end 2 4 -2.0 q_dDK_LF5 rc 0
+14:54:59 started 1 4 -2.0 q_dDK 1e-05 _LK0 (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375 SK_YT=1 SK_YP=1 SK_X1=2 SK_THC=1 SK_JNT=1 SL_KRS=1e-30) [] levelL 4adf4f75
+15:10:49 end 1 4 -2.0 q_dDK_LK0 rc 0
+15:10:50 started 2 4 -2.0 q_dDK 3e-05 _LK0 (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375 SK_YT=1 SK_YP=1 SK_X1=2 SK_THC=1 SK_JNT=1 SL_KRS=1e-30) [] levelL 4adf4f75
+15:26:45 end 2 4 -2.0 q_dDK_LK0 rc 0
+15:26:45 chainL done
+15:26:49 chainE1 starts
+15:26:49 started 1 4 -2.0 q_dDK 1e-05 _LF0 (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375 SK_YT=1 SK_YP=1 SK_X1=2 SK_THC=1 SK_JNT=1 G0U_SFS=1e-6) [] levelL 4adf4f75
+15:41:42 end 1 4 -2.0 q_dDK_LF0 rc 0
+15:41:42 started 2 4 -2.0 q_dDK 3e-05 _LF0 (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375 SK_YT=1 SK_YP=1 SK_X1=2 SK_THC=1 SK_JNT=1 G0U_SFS=1e-6) [] levelL 4adf4f75
+15:57:23 end 2 4 -2.0 q_dDK_LF0 rc 0
+15:57:23 started 1 4 -2.0 q_dDK 1e-05 _LNW (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375 SK_YT=1 SK_YP=1 SK_X1=2 SK_THC=1 SK_JNT=1 G0V_NW=0.76) [] levelL 4adf4f75
+16:13:42 end 1 4 -2.0 q_dDK_LNW rc 0
+16:13:42 started 1 4 -2.0 q_dDK 1e-05 _LNF (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375 SK_YT=1 SK_YP=1 SK_X1=2 SK_THC=1 SK_JNT=1 G0V_NW=0.76 SL_NWF=1) [] levelL 4adf4f75
+16:14:30 end 1 4 -2.0 q_dDK_LNF rc 143
+16:14:30 chainL done
+16:14:41 chainE2 starts
+16:14:41 started 1 4 -2.0 q_dDK 1e-05 _LNF5 (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375 SK_YT=1 SK_YP=1 SK_X1=2 SK_THC=1 SK_JNT=1 G0V_NW=0.5 SL_NWF=1) [] levelL 4adf4f75
+16:30:24 end 1 4 -2.0 q_dDK_LNF5 rc 0
+16:30:24 started 1 4 -2.0 q_dDK 1e-05 _LLA (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375 SK_YT=1 SK_YP=1 SK_X1=2 SK_THC=1 SK_JNT=1 SL_SCH=2 SL_K1L2=1 SL_DG=1e-05,0.001870858654694431,0.01,3e-4,0.14) [] levelL 4adf4f75
+16:45:37 end 1 4 -2.0 q_dDK_LLA rc 0
+16:45:37 started 2 4 -2.0 q_dDK 3e-05 _LLA (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375 SK_YT=1 SK_YP=1 SK_X1=2 SK_THC=1 SK_JNT=1 SL_SCH=2 SL_K1L2=1 SL_DG=3e-05,0.0005612575964083293,0.003,1e-4,0.12) [] levelL 4adf4f75
+16:58:21 end 2 4 -2.0 q_dDK_LLA rc 0
+16:58:21 started 2 4 -2.0 q_dDK 3e-05 _LNF5 (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375 SK_YT=1 SK_YP=1 SK_X1=2 SK_THC=1 SK_JNT=1 G0V_NW=0.5 SL_NWF=1) [] levelL 4adf4f75
+16:59:47 end 2 4 -2.0 q_dDK_LNF5 rc 143
+16:59:47 started 1 4 -2.0 q_dDK 1e-05 _LNW6 (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375 SK_YT=1 SK_YP=1 SK_X1=2 SK_THC=1 SK_JNT=1 G0V_NW=0.6) [] levelL 4adf4f75
+16:59:55 stopped my redundant _LNF5 L4 s2 D_A run (python 9817) by exact PID: the n rule's inputs carry no mu, and at s1 the run equals K to every digit
+17:01:11 stopped my waiting chainE3 (19719), chainE6 (20113), chainE7 (20123) by exact PID before they started a run; relaunched chainE2b (Lemma A + a uniform S_F cut at the deduced realised fall of S2+S4', L4 D_A s1/s2), chainE3 (waits on E2b), chainE6 (L6 s2 _LLA D_A and D*); the L6 _LK0 runs at s1 D*, s2 D_A, s2 D* dropped (their leads are record)
+17:10:39 end 1 4 -2.0 q_dDK_LNW6 rc 0
+17:10:39 chainL done
+17:10:49 chainE2b starts
+17:10:49 started 1 4 -2.0 q_dDK 1e-05 _LLAc (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375 SK_YT=1 SK_YP=1 SK_X1=2 SK_THC=1 SK_JNT=1 SL_SCH=2 SL_K1L2=1 G0U_SFS=0.6412) [] levelL 4adf4f75
+17:22:12 end 1 4 -2.0 q_dDK_LLAc rc 0
+17:22:12 started 2 4 -2.0 q_dDK 3e-05 _LLAc (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375 SK_YT=1 SK_YP=1 SK_X1=2 SK_THC=1 SK_JNT=1 SL_SCH=2 SL_K1L2=1 G0U_SFS=0.3565) [] levelL 4adf4f75
+17:22:47 stopped my waiting chainE3 (10435) by exact PID before it started a run; launched chainE2c (_LCT: the uniform S_F cut alone, L4 D_A s1/s2) after E2b, and chainE3 again after E2c
+17:33:55 end 2 4 -2.0 q_dDK_LLAc rc 0
+17:33:55 chainL done
+17:34:05 chainE2c starts
+17:34:05 started 1 4 -2.0 q_dDK 1e-05 _LCT (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375 SK_YT=1 SK_YP=1 SK_X1=2 SK_THC=1 SK_JNT=1 G0U_SFS=0.6412) [] levelL 4adf4f75
+17:47:04 end 1 4 -2.0 q_dDK_LCT rc 0
+17:47:04 started 2 4 -2.0 q_dDK 3e-05 _LCT (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375 SK_YT=1 SK_YP=1 SK_X1=2 SK_THC=1 SK_JNT=1 G0U_SFS=0.3565) [] levelL 4adf4f75
+17:58:28 end 2 4 -2.0 q_dDK_LCT rc 0
+17:58:28 chainL done
+17:58:49 chainE3 starts
+17:58:49 started 1 4 -1.1 q_dDK 1e-06 _LKJ (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375 SK_YT=1 SK_YP=1 SK_X1=2 SK_THC=1 SK_JNT=1) [] levelL 4adf4f75
+18:17:20 end 1 4 -1.1 q_dDK_LKJ rc 0
+18:17:20 started 1 4 -1.1 q_dDK 1e-06 _LLA (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375 SK_YT=1 SK_YP=1 SK_X1=2 SK_THC=1 SK_JNT=1 SL_SCH=2 SL_K1L2=1) [] levelL 4adf4f75
+18:37:17 end 1 4 -1.1 q_dDK_LLA rc 0
+18:37:17 started 1 4 -1.1 q_dDK 1e-06 _LK0 (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375 SK_YT=1 SK_YP=1 SK_X1=2 SK_THC=1 SK_JNT=1 SL_KRS=1e-30) [] levelL 4adf4f75
+18:55:48 end 1 4 -1.1 q_dDK_LK0 rc 0
+18:55:48 chainL done
+18:55:56 chainE4 starts
+18:55:56 started 2 4 -1.1 q_dDK 3e-06 _LKJ (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375 SK_YT=1 SK_YP=1 SK_X1=2 SK_THC=1 SK_JNT=1) [] levelL 4adf4f75
+19:15:31 end 2 4 -1.1 q_dDK_LKJ rc 0
+19:15:31 started 2 4 -1.1 q_dDK 3e-06 _LLA (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375 SK_YT=1 SK_YP=1 SK_X1=2 SK_THC=1 SK_JNT=1 SL_SCH=2 SL_K1L2=1) [] levelL 4adf4f75
+19:34:51 end 2 4 -1.1 q_dDK_LLA rc 0
+19:34:51 started 2 4 -1.1 q_dDK 3e-06 _LK0 (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375 SK_YT=1 SK_YP=1 SK_X1=2 SK_THC=1 SK_JNT=1 SL_KRS=1e-30) [] levelL 4adf4f75
+19:35:42 end 2 4 -1.1 q_dDK_LK0 rc 143
+19:35:42 chainL done
+19:35:48 chainE5 starts
+19:35:48 started 1 6 -2.0 q_dDK 1e-05 _LLA (SH_ROT=1 SH_CSTAR=0.375 SK_JNT=1 SL_SCH=2 SL_K1L2=1) [] levelL 4adf4f75
+19:35:50 stopped my _LK0 L4 s2 D* run (python 26469) by exact PID: deduced +0.347 (the lead, under the closing's 0.362; one for one as _LK0 s1 D* met)
+19:46:44 end 1 6 -2.0 q_dDK_LLA rc 0
+19:46:44 started 1 6 -2.0 q_dDK 1e-05 _LK0 (SH_ROT=1 SH_CSTAR=0.375 SK_JNT=1 SL_KRS=1e-30) [] levelL 4adf4f75
+19:56:07 end 1 6 -2.0 q_dDK_LK0 rc 0
+19:56:07 started 1 6 -1.1 q_dDK 1e-06 _LLA (SH_ROT=1 SH_CSTAR=0.375 SK_JNT=1 SL_SCH=2 SL_K1L2=1) [] levelL 4adf4f75
+20:15:09 end 1 6 -1.1 q_dDK_LLA rc 0
+20:15:09 chainL done
+20:15:25 chainE6 starts
+20:15:25 started 2 6 -2.0 q_dDK 3e-05 _LLA (SH_ROT=1 SH_CSTAR=0.375 SL_SCH=2 SL_K1L2=1) [] levelL 4adf4f75
+20:25:07 end 2 6 -2.0 q_dDK_LLA rc 0
+20:25:07 started 2 6 -1.1 q_dDK 3e-06 _LLA (SH_ROT=1 SH_CSTAR=0.375 SK_JNT=1 SL_SCH=2 SL_K1L2=1) [] levelL 4adf4f75
+20:44:36 end 2 6 -1.1 q_dDK_LLA rc 0
+20:44:36 chainL done

@@ -1,0 +1,26 @@
+14:01:09 start avail 11700: /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwdec/scripts/altorder.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwdec/out/altorder_s2.json
+u1 -> opt 10.328705 -0.081847 krec
+ingr1 -> ev 10.248227 -0.080478 krec
+u1 -> u1n 10.248352 0.000125 krec
+fam -> ev 10.076683 -0.17167 g1CSh
+alg1 -> dump 10.076683 0.0 g1CSh
+K -> ev 10.076683 0.0 g1CSh
+z -> ev 10.076683 0.0 g1CSh
+g1 -> ev 10.085196 0.008513 g1CSh
+u0 -> opt 10.021957 -0.063238 g1CSh
+t -> 0.0001 9.91159 -0.110367 krec
+forms -> ev 9.911568 -2.2e-05 krec
+ingr -> ev 9.911575 6e-06 krec
+u0 -> un 9.911575 -0.0 krec
+alg0 -> dump 9.911575 0.0 krec
+{
+ "seed": 2,
+ "B": 10.410552359470014,
+ "E": 9.911574696991387,
+ "end": 9.911574696991387,
+ "end_minus_E": 0.0,
+ "first": -0.325356472132194,
+ "zeroth": -0.17362119034643264
+}
+RUSAGE /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwdec/scripts/altorder.py cpu 5.7 s wall 17.3 s maxrss 78 MB
+14:01:26 end rc 0

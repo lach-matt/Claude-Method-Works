@@ -1,0 +1,26 @@
+**Lemma {#lem:iii-d-7-1}** (tf-admissibility; [Hin26, Lemma 6.8] in dimension 4 + 1.) (a) For e_Υ ∈ [0, ½],
+γ_Υ ∈ [0, ¼], every γ_(Υ,H) and every b ∈ ℬ, the family σ ↦ (□^Υ_b)^(σ) is tf-admissible ([[def:i-c-5-1]]) with every
+weight in the indicial gap (0, ι^Υ_(s1,2)) of [[lem:iii-d-4-1]] (with (0, 2) when e_Υγ_Υ² = 0). (b) There is ϵ > 0
+such that the same holds for e_Υ ∈ [0, ϵ), |γ_Υ| < ϵ, every γ_(Υ,H) and every b ∈ ℬ.
+
+*Proof.* The transition face operator N_tf(e^(iθ)) of [[sec:i-c-4]] is built from the data of the operator at ρ = 0
+only: S_0, the normal operator N(P⁽⁰⁾) and H_0. By [[lem:iii-d-2-1]] (3) these are the model's, independent of b and
+of the horizon modification; so it suffices to consider □̄^Υ. *At γ_Υ = 0.* The model is □̄, which in the Cartesian
+frame has S_0 = 0, N(P⁽⁰⁾) = (−(ρ∂_ρ)² + 2ρ∂_ρ + Δ_𝕊) Id ([[lem:iii-d-2-1]] (3), [[prop:np-10-20]] (i)) and, with the
+standard inner product, H_0 = Id: by [[prop:i-c-5-3]] it is tf-admissible with every weight in (0, 2).
+*(a): γ_Υ > 0.* This is [[prop:tf-gauge-explicit]] (b): for e_Υ ∈ [0, ½] and γ_Υ ∈ (0, ¼], z = 4e_Υγ_Υ² ≤ ⅛ and
+Λ_tf(γ_Υ, e_Υ) ≤ 41/64 < 1 ([[eq:tf-lambda]]). *(b): small |γ_Υ|.*
+Fix the weight β = 1, which lies in the gap for all small parameters ([[lem:iii-d-4-1]]), q = 2 − β, and orders s, α_+,
+𝗋_± as in [[thm:i-c-4-3]], admissible with margins at γ_Υ = 0; as S̄ = O(γ_Υ) ([[lem:iii-d-3-1]]) and the thresholds
+of [[eq:i-a-1-5]] move continuously, they remain admissible for small parameters. The perturbation
+
+    N^γ_tf − N^0_tf = −2ie^(iθ)ρ̂S̄ + γ_Υ ρ̂²M_E(ρ̂∂_ρ̂, ∂_x̂)
+
+([Hin26, (6.18a)] with [[lem:iii-d-3-1]]) is bounded from the space H_(sc,b)^(s,(𝗋+α_+,q)) of 𝒳_(tf,θ) into that of
+𝒴_(tf,θ) with norm O(|γ_Υ|), uniformly in θ: near the end ρ̂ → 0, ρ̂ · (order 0) gains one order of decay and
+ρ̂² Diff_b¹ = ρ̂ Diff_sc¹ gains one order of decay for one sc-derivative; near ρ̂ → ∞ the weights q and q − 2 allow the
+factors ρ̂ and ρ̂². So 𝒳_(tf,θ) is the same space for all small γ_Υ, and by [[cor:i-c-5-2]] (b) at γ_Υ = 0, uniformly
+over the three sectors, ‖w‖ ≤ C‖N^0_tf w‖ ≤ C‖N^γ_tf w‖ + C′|γ_Υ|‖w‖; for C′|γ_Υ| ≤ ½ this gives injectivity of
+N^γ_tf(e^(iθ)) for all θ ∈ [0, π], and the adjoint estimate [[eq:i-c-5-2]] gives that of N^γ_tf(1)^(*h) in the same
+way. So the family of □̄^Υ is tf-admissible with weight 1, and by [[cor:i-c-5-2]] (c) with every weight in the gap.
+The condition e_Υ ≥ 0 makes z ≥ 0, so that [[lem:iii-d-4-1]] describes the gap. ∎

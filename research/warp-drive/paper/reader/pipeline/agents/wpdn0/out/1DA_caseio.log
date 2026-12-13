@@ -1,0 +1,17 @@
+block 1 R p 52 Nt 104 (eff 66) Ns 136 M 184 (eff 139) S2 191 max|C0|/den 1.000e-51 max|C1|/den 3.516e-48
+block 1 W p 52 Nt 104 (eff 68) Ns 136 M 184 (eff 143) S2 -113 max|C0|/den 1.100e-51 max|C1|/den 7.938e-04
+block 1 m p 52 Nt 104 (eff 70) Ns 136 M 184 (eff 135) S2 160853386350977455433771742381615206315791683682485 max|C0|/den 4.536e-02 max|C1|/den 2.699e-02
+block 1 n p 52 Nt 104 (eff 69) Ns 136 M 184 (eff 137) S2 87874605463344172914281023890832346607885287703114 max|C0|/den 2.478e-02 max|C1|/den 3.254e-02
+block 1 s p 52 Nt 104 (eff 66) Ns 136 M 184 (eff 144) S2 -370 max|C0|/den 9.000e-52 max|C1|/den 1.046e-03
+block 2 R p 52 Nt 104 (eff 65) Ns 136 M 184 (eff 150) S2 131 max|C0|/den 1.900e-51 max|C1|/den 2.146e-47
+block 2 W p 52 Nt 104 (eff 67) Ns 136 M 184 (eff 156) S2 -169 max|C0|/den 2.900e-51 max|C1|/den 3.950e-03
+block 2 m p 52 Nt 104 (eff 72) Ns 136 M 184 (eff 146) S2 529232655347032695214331031511559032416926251974889 max|C0|/den 1.258e-01 max|C1|/den 9.313e-02
+block 2 n p 52 Nt 104 (eff 70) Ns 136 M 184 (eff 149) S2 289121117322724614046641648172312855544097603002373 max|C0|/den 6.871e-02 max|C1|/den 7.770e-02
+block 2 s p 52 Nt 104 (eff 67) Ns 136 M 184 (eff 158) S2 -281 max|C0|/den 1.100e-51 max|C1|/den 9.337e-03
+wrote ../out/case_1DA.pkl src md5 a9c98c1523842281c351d7647805a5c0 cpu 3.7 s
+['VmHWM:\t  242004 kB']
+
+real	0m32.216s
+user	0m3.652s
+sys	0m0.289s
+exit 0

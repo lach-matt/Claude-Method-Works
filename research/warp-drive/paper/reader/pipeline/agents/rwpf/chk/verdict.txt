@@ -1,0 +1,15 @@
+**CONFIRMED WITH THE FIXED COPY.**
+
+Every figure I reran reproduces to the last digit: validate and the three bnbw runs at (1, D_A) and (1, D*), the selftest
+at (1, D_A) and the run with the proved letter-free parts at (1, D_A). The three-term split, the record's maximum outside
+D^κ, qm_, the convergence statements and the costs check against WPF's own outputs. The transcription matches the
+chapter, the entry factor is the text's (1 − 𝔵^ψ_q)⁻¹, the branch and bound returns an upper bound and an attained lower
+bound with a true slack, and nothing FLOAT is labelled PROVED.
+
+One finding is graded M. The run with the proved letter-free parts uses 𝔤₁ = 1.0006 in every case, which is the text's
+only at (1, D_A), and the report calls it the text's in all four; at (1, D*) the run's C_P⁰ is 6.07·10⁻⁴ decades below the
+text's. It moves no W: recomputed from WPF's saved cells in all four cases, and rerun at (1, D*) with the fix, every W is
+the same to the last digit. Beside it, one m finding (two validation rows are consistency checks, and a T6 control sits on
+one of them) and seven points of wording or precision. The fixed copy `S/rwpf/WPF.fixed.md` (md5 64974a67) corrects all of
+them and adds the corrected (1, D*) figures; `S/rwpf/code_fix/` carries the code fixes, and the affected runs were
+repeated with them.

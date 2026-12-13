@@ -1,0 +1,138 @@
+You are R-WP-CPF2, an independent line-by-line reader for the reader's edition of the mathematics paper "Five-Dimensional
+Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes". WP-CPF built per-cell enclosures of the sixteen upper
+ends ℱ_(m,ϰ), m = 0..3, as an `addq` module for the jets pass's store (cpfmod.py 58dc59e4); its reader R-WP-CPF
+confirmed it with a fixed copy, and it is frozen for the long run p1A as S/cpfmod_p1A, the fallback. A second builder,
+WP-CPF2, was asked for a revised module settling three things: (A) cost at m ≤ 3, (B) the split in σ and t near v = ½
+that R-WP-CPF's M1 asks for, (C) whether coarse levels' m ≥ 1 values are used. Its main claims:
+- (A) the frozen route spent 259 of 284 profiled CPU-s per cell on per-word work over 781 words; the new route (cpfq.py)
+  computes one word per orbit of the two reflections z ↔ z̄ and φ₂ → −φ₂ (198 canonical words instead of 780), every
+  other word read off with exact signs and unchanged radii; it runs the derivative loops as lanes of one call and batches
+  the frame contractions over words. Claim R, X[w] = d·X[can(w)], is PROVED from che's metric form, che.Chart.field_Z and
+  cpl.frame, and the lanes (P-L) and batching (P-B) are PROVED; cpf.family_bounds, the recovery and the engine are
+  unchanged. Per production cell (computed): m ≤ 3 45.49 CPU-s and 365 MB against 155.36 and 890 MB; m ≤ 2 8.22 against
+  23.28; m = 0 3.75 against 3.46. Unsplit upper ends equal the frozen ones to within [−3.6, +2.2] × 10⁻¹⁵ relative; 675
+  checks on the pilots and 45 in the selftest lie above the independent float;
+- (B) Claim S: the sub-boxes have exact rational ends rounded outward and cover the leaf, and the leaf takes min(own,
+  largest sub-box upper end), PROVED. On the production background at the store's level-5 shape near v = ½ (computed
+  against FLOAT): unsplit excess up to 1.03 %, over the 0.199 % budget only for v < 0.516; four parts in σ bring it to
+  at most 0.072 %; t matters only for ℱ_(0,+); the axis leaf x ∈ [−1, −0.996] is 0.197–0.236 % unsplit and 0.039 % with
+  four parts in x; at m ≥ 1 no split is needed, so it applies at m = 0 only. Recommended WPCPF_SPLIT=10.2,7.35,0,16,0.6,11
+  under the new NAME cpf2, applying where v < 0.6 (about 3 % of leaves), every leaf measured at or under 0.199 %, about
+  6 CPU-s per split leaf and 26 per axis leaf (estimated); a level-0 or level-1 leaf near v = ½ cannot reach the budget
+  with 16 sub-boxes or fewer, so p1A must refine there to level 5;
+- (C) WPE reads only the leaves of the cover; a per-cell minimum with the coupling bound is allowed but buys nothing (ℱ is
+  0.17–0.68 of the coupling bound where measured); a level-0 leaf carrying +∞ at m ≥ 1 does not serve; the meet never
+  bound (0 of 320 child–parent comparisons on the production background at levels 1 to 4, 0 of 144 on s1x). Built:
+  WPCPF_IMAX (IMAX = MMAX full, 0 the COARSE form, −1 leaves only); cpfcheck2.py accepts +∞ only on a cell that is a parent
+  in the level plans and only above IMAX; IMAX 0 recommended (3.75 CPU-s per interior cell);
+- costs: p1A level 0 at m ≤ 3 drops from 124 to 36 CPU-h (estimated); a pass about 45.5 × leaves + 3.75 × interior cells
+  + the split term;
+- modules: cpfmod2.py fb70b41c, cpfq.py fa8bf462, cpfsplit.py f6bb0f21, cpfcheck2.py 0342c86d, cpfself2.py ce4889dc,
+  pinf2.py a53eb5d3, vm.py fb6bcf6e (unchanged); a PIN of 25 files, binding of twelve fields per sidecar, a memory guard,
+  refusals at import before addq registers anything (R-WP-CPF's m5); gram2 and vertex2 kept; selftest 21 of 21 with
+  every control caught (151.7 CPU-s); R-WP-CPF's n8, n9, m5 and m6 answered (m6, the s1x KeyError, is the fixture's own
+  stub); pilots s1, s1x, s2, tB2, tB2b under wpd.py 1477e3e6 and c0bb1c5a: addq and cpfcheck2 return 0 on all 10 runs,
+  verify on 8 (the two s1x runs fail on the fixture's stub); frozen copy S/wpcpf2/cpfmod2_p1A/ (code.md5 000857d8, 74
+  files, quick selftest 3.3 CPU-s);
+- the order on p1A unchanged: R-WP-CPF §2 step 5, alone, after the last refinement pass, then cpfcheck2, verify and finish;
+  the earlier slot is now cheaper, which it leaves to the coordinator.
+Your job is to find out whether these claims are true and whether the module is safe to run on the long run's store in
+place of the frozen one. Nothing WP-CPF2 says counts until you have checked it.
+
+- Working directory: /home/user/Claude-Method-Works/research/warp-drive/paper/reader/, branch ccr-af9edcf6-9a60sz,
+  HEAD 3c165f17. Absolute paths. Scratchpad /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad,
+  written S/ below. Work in S/rcpf2/ only.
+
+WHAT YOU READ.
+- The report: notes/reports/WP-CPF2.md (md5 ad0d60e3; the builder's report rewrapped by the coordinator, content
+  identical to S/reader/reports/WP-CPF2.md 1f0f523d). WP-CPF2's brief: S/brief_wpcpf2.txt. Everything it wrote:
+  S/wpcpf2/ (NOTES.md, code, res/, the frozen copy cpfmod2_p1A/, pilots, logs, scripts).
+- Its predecessor: notes/reports/WP-CPF.md (fixed copy, md5 83324cd3) and notes/reviews/R-WP-CPF.md (md5 7cdcd6fa), every
+  finding (M1, m3-m9, n1-n11) and §2 (the order on p1A and its command lines); the frozen tree S/cpfmod_p1A/code
+  (README.txt there); R-WP-CPF's working files in S/rwpcpf2/ (aniso.py, anisof.py, contctl.py, route, logs).
+- The consumers: notes/reports/WPE.md (§5.3, §6, the input list near l.685) with notes/reviews/R-WPE.md, and
+  notes/reports/WPE-K.md with notes/reviews/R-WPE-K.md. A second consumer is being read now: WP-AX's ax module
+  (notes/reports/WP-AX.md, code S/wpax/code) reads the ℱ sidecar's family norms FD_m, FY_m for m ≤ 2 and binds child to
+  parent; its reader R-WP-AX is running. Say whether ax can read a cpf2 sidecar written with IMAX 0 (interior cells +∞
+  at m ≥ 1) and the split, and under NAME cpf2 rather than cpf, and what ax would need.
+- The couplings beside ℱ: notes/reports/WP-CPL.md, notes/reviews/R-WP-CPL.md, notes/reviews/R-WP-CPL-correction.md (the
+  lessons M1, a radius valid only on the diagonal; M2, precision at one x only; M3, refuse before any write),
+  notes/reports/WP-Z.md and notes/reviews/R-WP-Z.md (cplmod 2d86d7dd, frozen as S/cplmod_p1A).
+- The jets pass: notes/reports/WP-D.md (§3.1-3.5) and notes/reviews/R-WP-D.md; code S/wpdp/ (wpd.py 1477e3e6), read only;
+  WP-L4's fixed patch (S/rwpl4/code_fix/wpd.py.diff, giving wpd.py c0bb1c5a) and notes/reviews/R-WP-L4.md §9. The live
+  run S/wpdp/runs/p1A is stopped between chunks by its STOP file (set 14:17 UTC today) while a diagnostician, WP-GF,
+  fixes the 𝒢^Φ code; that fix may change wpd.py again before the run resumes.
+- The text: chapters/87-ten-l5.md (md5 134adfed), the definitions WP-CPF cites for ℱ_(m,ϰ), ℱ^D_m, ℱ^Y_m and 𝔭_K, and
+  whatever fixes the two reflections as symmetries (the background's metric form, the field Z, the frame).
+
+CHECK:
+1. Claim R, the heart of the speed-up. Rebuild the argument yourself from the code: that z ↔ z̄ and φ₂ → −φ₂ are exact
+   symmetries of every object the per-word computation uses (ĝ + H on the whole cell and torus, field_Z, the frame, the
+   recovery operators, the projections), on the production background read through prodbg and not only on the
+   provisional one; that d is an exact sign for every word and every component, including mixed and odd-order terms;
+   that the radii carried over are valid for the reflected word (R-WP-CPL's M1: a radius proved for one entry used for
+   another). Test it: on a production cell compute a sample of non-canonical words directly with the frozen route and
+   compare signs and values (they should agree to rounding) and radii. A symmetry that holds only approximately is an M
+   finding.
+2. The lanes (P-L) and the batching (P-B): that each is the same arithmetic with the same outward rounding, or say what
+   changed; check the [−3.6, +2.2] × 10⁻¹⁵ new-against-frozen differences are each outward on their own, not just close.
+3. Claim S and the split: exact rational sub-box ends, outward rounding, cover of the leaf (including the axis leaf and
+   the x cut, which the brief did not ask for), min(own, largest sub-box); the setting carried in the sidecars and a
+   resume under another setting refused; the meaning of each field of 10.2,7.35,0,16,0.6,11; that applying it at m = 0
+   only is justified by measurement at m ≥ 1.
+4. The budget figures: reproduce one (the 1.03 % unsplit or the 0.072 % four-part figure, and the axis leaf's 0.197-
+   0.236 %), labelled FLOAT or computed correctly, measured across x (at least x = −0.75, −0.5, −0.047 and the ends), on
+   the production background. Say whether "every leaf I measured" covers the leaves p1A will actually have near v = ½,
+   and whether the v < 0.6 threshold leaves any leaf over budget.
+5. Coarse levels (C): that WPE reads only leaves (check WPE §5.3, §6 and its code, and WPE-K); that +∞ at an interior cell
+   cannot reach any consumer that reads interior cells (WPE, ax, the store's verify); the 0-of-320 and 0-of-144 meet
+   counts; cpfcheck2's acceptance rule. If any consumer reads interior values, IMAX 0 is an M finding for that consumer.
+6. The module and store safety: read cpfmod2.py, cpfq.py, cpfsplit.py, cpfcheck2.py and pinf2.py in full; every refusal
+   before any write (R-WP-CPF's m5: is "at import, before addq registers anything" true under both wpd.py versions?); the
+   PIN's 25 files; the twelve bound fields; memguard; atomic sidecars and resume; the engine check under wpd.py 1477e3e6,
+   c0bb1c5a, and how it would treat a further change to wpd.py by WP-GF's fix. Test on your own fresh copies of the
+   pilots (S/wpcpf/pilot/s1, tB2 or tB2b with production ĝ, and s1x), not on WP-CPF2's copies and never on p1A. Settle
+   the s1x verify failure: the fixture's or the module's.
+7. The selftest: rerun cpfself2.py on a copy in S/rcpf2/ and confirm 21 of 21; for a sample of its negative controls (at
+   least the reflection, the split's cover, the inward rounding, IMAX's +∞ acceptance, gram2 and vertex2) confirm each
+   fails for the right reason, mutating your copy if needed. Report any control that does not kill a wrong formula; in
+   particular say whether any control would catch a wrong sign d on one word.
+8. Costs: reproduce the m ≤ 3 per-cell figure on one production cell if it costs under about 300 CPU-s, and check the
+   36 CPU-h estimate's basis from p1A's levels (read S/wpdp/runs/p1A/levels/ only, run nothing there).
+9. The frozen copy S/wpcpf2/cpfmod2_p1A/: check code.md5 against the files.
+10. The order on p1A. Agreed now: after DONE.json, the coupling addq (cplmod 2d86d7dd) and its check; WP-L4's fixed patch
+   and its L4/CF workers (39-61 h); when they exit, the ℱ addq and its check; verify; finish. WP-AX proposes its ax addq
+   after the ℱ addq. Say whether cpf2 should replace the frozen cpfmod in that slot, whether the cheaper pass should
+   move earlier (and what that would delay), the exact command lines with the frozen copy, and what must happen if the
+   run writes DONE.json at maxlev 5 with hot leaves left or has not refined to level 5 near v = ½.
+11. The report's own statements of fact about files and md5s, checked against the files.
+
+DELIVER a review at S/reader/reviews/R-WP-CPF2.md. Findings graded M (a quantity other than the text's, a bound that does
+not hold, a test that does not prove what it claims, a false figure, a hazard to other processes or to the store, a FLOAT
+labelled proved), m (a gap or mislabel that changes no bound) or n (wording); each with file and line, what is wrong, and
+the fix. A fixed copy of the report at S/rcpf2/WP-CPF2.fixed.md if needed; code changes in a copy under
+S/rcpf2/code_fix/ with md5s, and the affected tests rerun. Verdict: CONFIRMED, CONFIRMED WITH THE FIXED COPY (and fixed
+code), or NOT CONFIRMED with what would settle it. Say plainly whether cpf2 should replace the frozen module on p1A, where
+its addq goes, and with which command lines.
+
+RULES.
+- Edit no repository file and commit nothing; write your review only to S/reader/reviews/ in the scratchpad. Never write
+  in the repository root. Do not read method/, drive/, extracted/ or recovered/. Never use the Workflow tool; spawn no
+  subagents. Never push to GitHub.
+- S/wpcpf2/, S/wpcpf/, S/rwpcpf2/, S/cpfmod_p1A/, S/cplmod_p1A/, S/wpdp/, S/wpd/, S/rwpd/, S/wpcpl/, S/rwpcpl/, S/cplrun/,
+  S/wpz/, S/rwpz/, S/wpl4/, S/rwpl4/, S/wpax/, S/rwpax/, S/wpgf/, S/wpf/, S/wl2/, S/bsolv/ and every other agent's
+  directory are read only; copy what you need into S/rcpf2/. Never signal a process you did not start. In particular
+  never touch the reference rerun (PID 14955, solver_qd_fix) or the jobs of WP-GF and R-WP-AX. NEVER run anything on
+  S/wpdp/runs/p1A, never remove its STOP file, and never write into S/wpdp/.
+- Every job: begin with "echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj;", nice 19,
+  OMP_NUM_THREADS=OPENBLAS_NUM_THREADS=MKL_NUM_THREADS=1, PYTHONDONTWRITEBYTECODE=1, one at a time, under 2.5 GB (check
+  VmHWM), started only if "free -m" shows more than 4,000 MB available, background commands with an explicit timeout
+  under 100 minutes. Costs in CPU-seconds. Free disk is about 5 GB and the long runs need it: keep your files under
+  200 MB.
+- Keep notes in S/rcpf2/NOTES.md as you go; the container restarts without warning. Run "date -u" before writing any
+  time.
+- Refer to the author as they/them. Plain prose, no AI language.
+
+HAND BACK once, when the review is written, with: the verdict; the findings by grade, one line each; whether cpf2
+replaces the frozen module on p1A, where its addq goes and its command lines; the review's path and md5, and the fixed
+copy's and fixed code's if any. If a write to S/reader/reviews/ is refused, put the whole review in your hand-back text.

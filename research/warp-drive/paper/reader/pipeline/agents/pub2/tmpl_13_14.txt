@@ -1,0 +1,47 @@
+### 1.3 What the check of every step found
+
+1. **Two proofs used that Λ ∩ {{Re ≤ 3 + ε_+}} is real.** lem:uc-lambda (c) listed it "in increasing order", and the
+   proof of lem:cs-fourier (b) used reality to decide which zf-terms lie below 1 + ε_K. With the generators 1 + 𝒵 of the
+   repaired Λ that set has non-real elements (R-V-I11 §2). Both are repaired (blocks M9, M15a, M15b): the list is taken
+   in an order of non-decreasing real part, so n(λ_i) ≤ i − 1 and k̄(λ_i) ≤ k̄_0 + J′i, which is all lem:uc-n-iota and
+   lem:cs-fourier use; and lem:cs-fourier needs only (G) and that the elements of Λ of real part 2 are real, which
+   P-UB1's prop:is-lambda gives (every element of real part at most 2.514 is real). The counts N_ι and
+   n_K ≤ N_Λ + N_ι keep their form.
+2. **Nothing else in the chain uses a numerical value of an input except through the formulas of 1.2**, and one
+   inequality between them: T_11 < T_12, that is 4k̄_max + 24 > I_base + 22,119, which lem:uc-small-orders (d) and
+   rem:uc-small-reading use (Steps 4′ and 4 read at an order below T_12). At the choice it holds with a factor
+   {g('T1112')} (X_12 = {g('X12')} against I_base + 22,119 = {g('IB22')}); at N̄_Λ = {g('NL')} it fails for ε_K below
+   about {g('EPSFAIL')}. prop:uc-dependence assumes it (block M12); block M23c prints it at the choice. I_lev, W, the
+   level-2 and level-3 counts, the per-step charges, d_BG and ℓ⁺_tf do not involve ε_K or N_Λ; R_b is ⌊1/Δβ_0⌋ + 2
+   (exact) instead of a rounded constant.
+3. **Slack, proved (new): the levels split.** lem:cs-sharp charged every one of the K ≤ K̄ levels C_lev, but at most
+   L_< ≈ 1/Δβ_0 levels lie in (2, 3), where lem:cs-levels (a) gives 497; only the at most L_> levels in (3, α] cost
+   C_lev (lem:ec-counts (a)). The same split applies to the recursion ρ_k ≤ ρ_(k+1) + 2 + (charge of step k) of
+   rem:uc-small-reading, a step below 3 costing at most 20,565,308,335 with its iterations (the count in the proof of
+   lem:uc-small-orders (d)). This halves D_♭ and D′_*. The crude form D_e + M_c C_* of the old thm:uc-integer is
+   dropped: thm:uc-integer states the sharp D_acc := D_♭ and D_NM := D_♭ + D′_* + d̄_Φ, which covers both readings of
+   the fixed seminorms, and prop:uc-data-order (d) uses D_NM.
+4. No other proved improvement was found that changes the order: C_lev ≈ 2N_ι comes from two counts (n_ι ≤ N_ι in Step 0
+   and n_K ≤ N_ι + N_Λ in Step 7) taken at the bound k̄(λ) for every logarithmic order, which this paper proves no
+   better; the first line D_e is within the factor {g('RATIO')} of the lower bound 3R.
+5. **The lower bounds for the index sets as constructed** are raised to P-UB1's cor:is-lower (3R > 1.2250·10²⁷,
+   N_NM > 2.5725·10²⁸ at every admissible choice; confirmed by P-UB1's reader): blocks M1, M7, M12, M26a, M26b, O1,
+   O2, L2–L5 (section 4.2). Bounds that hold at every point of the proved set, and the bounds at the computational
+   point that do not assume the index sets as constructed, stay (section 4.2). Unchanged and true: cor:uc-two-offsets
+   and rem:uc-offset-d0 (upper bounds on admissible ε_K).
+
+### 1.4 What these texts take from P-UB1 (all met by proofs/P-UB1.md)
+
+- R1. def:uc-choice and lem:uc-admissible keep eq:uc-deltas (Δβ_0 = 0.999²ε_K = 1.6713522747·10⁻¹⁷, Δτ_0 = 0.999ε_Υ),
+  ε ≤ 10⁻³ε_g, ε_Υ = 1.4619·10⁻¹⁰, a♭_K − 2 ≥ Δβ_0, ε_K = 1.6747·10⁻¹⁷ < ε_+ = 1.67478·10⁻¹⁷ < 10⁻¹³, and give (G),
+  (G⁺) and the hypotheses of prop:ec-upper.
+- R2. prop:is-count (a) gives N_Λ ≤ 909,507,124,095,312 (lem:uc-lambda (a)); (b), (c) give k̄_0 = 3, η_0 = 𝔡₁,
+  J_* = 15,000,015, and l_* = 50 stands (cor:sp-lstar): so lem:uc-lambda (b), block M6 and block M8 keep their values.
+- R3. prop:is-lambda: every element of Λ of real part at most 2.514 is real (block M15a cites exactly this).
+- R4. thm:is-gap (label kept): (G) holds if and only if ε_K < μ_Z, 1.6747856·10⁻¹⁷ < μ_Z < 1.6747859·10⁻¹⁷
+  (eq:is-mu-z). Blocks M5–M8 and L2 cite it.
+- R5. The repaired def:iii-i10-1-1 of chapter 41 names the generators 1 + 𝒵 (blocks M6, M7, M13), as P-UB1's T1, T2,
+  T7, T13 do; if that chapter's text names the set otherwise, all these take its name.
+- R6. cor:is-lower (P-UB1's T9): blocks M1, M7, M12, M26a, M26b, O1, O2 and L2–L5 cite it.
+- P-UB1's texts and these do not overlap; thm:uc-reduction (iii) is block M8 only. V-I11 §5.1–5.5 are not applied.
+

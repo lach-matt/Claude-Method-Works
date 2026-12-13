@@ -1,0 +1,16 @@
+Sun Dec 13 06:02:47 UTC 2026
+avail 8725 MB; python3 -I -B /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpi/test_rho1.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpi/code
+element (2,1): xi box -3743/500 161/250 v box 26231/20000 16231/20000 sub -1/1000 899/1000 -21/400 379/400
+rho (2.6, 1.65, 1.38) nH 0.08: rectangle Re H [2.515, 12.270], Im H [-4.065, 4.065]; FLOAT least Re R on the rectangle 1.5275 at H = (2.515-4.065j); FLOAT least Re R on the image of H 1.8921 at H = (2.608+0j); analytic_checks: PASS r_s 1.5235 (12444 H-rectangles); cpu 16.8 s
+rho (2.8, 1.65, 1.38) nH 0.08: rectangle Re H [2.393, 12.724], Im H [-4.506, 4.506]; FLOAT least Re R on the rectangle 1.4243 at H = (2.393-4.506j); FLOAT least Re R on the image of H 1.8529 at H = (2.498+0j); analytic_checks: FAIL RuntimeError: interval Newton for the seed did not contract; cpu 17.9 s
+rho (3.0, 1.65, 1.38) nH 0.08: rectangle Re H [2.271, 13.211], Im H [-4.952, 4.952]; FLOAT least Re R on the rectangle 1.3251 at H = (2.271-4.952j); FLOAT least Re R on the image of H 1.8146 at H = (2.389+0j); analytic_checks: FAIL RuntimeError: interval Newton for the seed did not contract; cpu 20.2 s
+rho (3.0, 1.65, 1.38) nH 0.02: rectangle Re H [2.271, 13.211], Im H [-4.952, 4.952]; FLOAT least Re R on the rectangle 1.3251 at H = (2.271-4.952j); FLOAT least Re R on the image of H 1.8146 at H = (2.389+0j); analytic_checks: FAIL RuntimeError: interval Newton for the seed did not contract; cpu 20.8 s
+rho (3.0, 1.5, 1.38) nH 0.08: rectangle Re H [2.306, 13.177], Im H [-4.871, 4.871]; FLOAT least Re R on the rectangle 1.3493 at H = (2.306-4.871j); FLOAT least Re R on the image of H 1.8266 at H = (2.424+0j); analytic_checks: FAIL RuntimeError: interval Newton for the seed did not contract; cpu 19.9 s
+FLOAT: at rho_2 = 1.65 the least Re R over the rectangle stays above 3/2 up to rho_1 = 2.653
+FLOAT: at rho_2 = 1.65 the least Re R over the image stays above 3/2 up to rho_1 = 4.000
+
+real	20m28.112s
+user	2m37.312s
+sys	0m1.464s
+exit 0
+Sun Dec 13 06:23:15 UTC 2026

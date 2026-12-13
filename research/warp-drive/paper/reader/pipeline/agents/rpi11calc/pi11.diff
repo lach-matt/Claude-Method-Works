@@ -1,0 +1,170 @@
+14,16c14,17
+< Every old text below is copied from the chapters at HEAD d6310fe2 (chapters 40–44, 46, 62, 63, 65 and 71 are the same
+< at dff79ca7) and occurs exactly once, as whole lines. Line numbers are those of HEAD and serve only to find the place.
+< No two items overlap.
+---
+> Every old text below is copied from the chapters at HEAD d8d69f17 (chapters 40–44, 46, 60, 62, 63, 65 and 71 are the
+> same at dff79ca7) and occurs exactly once, as whole lines. Line numbers are those of HEAD and serve only to find the
+> place. No two items overlap. Item 6a and the hypothesis of item 7 on q′ come from the reading notes/reviews/R-P-I11.md
+> (its m1), as do the texts of items 4 and 6 (its n1, n2).
+27c28
+< *The texts.* Items 1–10 are in [[ch:s22]], items 11–13 in [[ch:s23]] and [[ch:s24]]. They follow V-I11 §4.1–§4.9,
+---
+> *The texts.* Items 1–10 and 6a are in [[ch:s22]], items 11–13 in [[ch:s23]] and [[ch:s24]]. They follow V-I11 §4.1–§4.9,
+32,33c33,34
+<    raises. Item 6 says so, including where nothing else contributes at λ (the order is then the multiplicity of the
+<    root less 1, below l_*).
+---
+>    raises. Item 6 says so, including where nothing else contributes at λ (the order is then at most the multiplicity
+>    of the root less 1, so below l_*).
+50,52c51,53
+<    a root with Re μ ∈ [2, 2 + ε_+ − ε) gives a tower of rate above α − 2. Item 9 covers both. The sentence is needed,
+<    not optional: it is the point where Step 6 met the false claim.
+< 6. Three changes the drafts do not have. (a) Item 10: the proof of [[lem:iii-i12-2-3]] (a) says "p_1 ∈ 𝒜^(2−) (the next
+---
+>    a root with Re μ ∈ (2, 2 + ε_+ − ε) gives a tower of rate above α − 2, the root 2 giving the boost row (s1, 3, ·).
+>    Item 9 covers both. The sentence is needed, not optional: it is the point where Step 6 met the false claim.
+> 6. Four changes the drafts do not have. (a) Item 10: the proof of [[lem:iii-i12-2-3]] (a) says "p_1 ∈ 𝒜^(2−) (the next
+57c58,66
+<    [[lem:iii-j1-1-1]] and [[prop:iii-j3-4-3]] still called the orders μ, μ′.
+---
+>    [[lem:iii-j1-1-1]] and [[prop:iii-j3-4-3]] still called the orders μ, μ′. (d) Items 6a and 7: the proof of
+>    [[lem:iii-i11-2-1]] expands up to q′ − 2 by [[lem:iii-a-1-4]], which assumes that q′ − 2 is not the real part of a
+>    root. The old statement allowed every q′ ∈ (q, 5] and is false at q′ = 4 and 5, where q′ − 2 is the root 2, resp. 3
+>    (R-P-I11 m1), values used nowhere; and its sentence "below the real part 3 the only such root is 2" made the orders
+>    q′ − 2 = 2 + ε_+ − ε and 1 + ε_+ − ε of the levels 0 and 1 look safe, while [[eq:iii-f1-2-2]] keeps only the roots
+>    with |μ| ≤ 50 off them. Item 7 states the hypothesis, and its proof says where it is used; item 6a puts the ε at which
+>    it fails at the levels 0 and 1 into the finite set that [[sec:iii-i11-1]] excludes. [[def:iii-i13-1-1]] (c) takes ε
+>    off a finite set "as there", and [[def:uc-choice]] with the conditions that [[sec:iii-i11-1]] places on it, so both
+>    inherit the exclusion; at the levels 2 and 3, q′ − 2 ∈ (0, 1), and in [[ch:s24]] items 12 and 13 verify it at ε = 0.
+110c119,121
+< off that finite set.
+---
+> off that finite set. The ε of [[sec:iii-i11-1]] avoids, besides its finite set, the ε at which 2 + ε_+ − ε or
+> 1 + ε_+ − ε is the real part of an indicial root of L̂_b(0) (item 6a): finitely many, as the roots in the strip
+> |Re ι| ≤ 3 are, by (i).
+240,242c251,253
+< into ℰ^♯_+ and ℰ_++ ⊃ ℰ^♯_+ ∩ {Re < 2} by (H1); 𝒢, 3, 2 + π_1ℰ_col and 1 + 𝒵 have real part at least 2. And π_1ℰ_++ ∩ {Re
+< < 2} is closed under the increments below 2 ([[eq:iii-i8-1-1]]; adding 1 leaves {Re < 2}, as λ_♯ + 1 > 2). So Λ ∩ {Re <
+< 2} = π_1ℳ.
+---
+> into ℰ^♯_+ and ℰ_++ ⊃ ℰ^♯_+ ∩ {Re < 2} by (H1); 𝒢, 3, 2 + π_1ℰ_col and 1 + 𝒵 have real part at least 2. And
+> π_1ℰ_++ ∩ {Re < 2} is closed under the increments below 2 ([[eq:iii-i8-1-1]]; adding 1 leaves {Re < 2}, as
+> λ_♯ + 1 > 2). So Λ ∩ {Re < 2} = π_1ℳ.
+297c308,325
+< being then the multiplicity of the root less 1, below l_* ([[def:iii-i10-1-1]]). As n(λ) ≥ n(λ′) + 1,
+---
+> being then at most the multiplicity of the root less 1, so below l_* ([[def:iii-i10-1-1]]). As n(λ) ≥ n(λ′) + 1,
+> ```
+> 
+> *Item 6a. [[ch:s22]], [[sec:iii-i11-1]], the end of the paragraph on the constants
+> (chapters/41-s22-kerr-face.md:522–523).* Old, the 2 lines:
+> 
+> ```old
+> taken small, with 2ε < ε_+ − η_2, and off a finite set as well. The orders q_j ∈ (2, 3) of the zero energy solves are
+> chosen off the real parts of the exponents at hand.
+> ```
+> 
+> New, the 4 lines.
+> 
+> ```new
+> taken small, with 2ε < ε_+ − η_2, and off a finite set as well; that set contains the ε for which 2 + ε_+ − ε or
+> 1 + ε_+ − ε is the real part of an indicial root of L̂_b(0), finitely many by [[lem:iii-f1-2-4]], as [[lem:iii-i11-2-1]]
+> asks at the levels 0 and 1 below (at the levels 2 and 3, q′ − 2 lies in (0, 1), where there is no root). The orders
+> q_j ∈ (2, 3) of the zero energy solves are chosen off the real parts of the exponents at hand.
+324c352
+< New, the 58 lines. It defines the new label lem:s22-c-roots.
+---
+> New, the 61 lines. It defines the new label lem:s22-c-roots.
+327,328c355,357
+< **Lemma {#lem:iii-i11-2-1}** (Zero energy with expansions.) Let q ∈ (2, 3), q′ ∈ (q, 5], and let F ∈ H^(∞,(E,q′))_b(X̄)
+< be partially polyhomogeneous at ∂X with an index set E, min Re E > q. Then (û, ḃ, S) := L̃_b(0)⁻¹(F, 0, 0)
+---
+> **Lemma {#lem:iii-i11-2-1}** (Zero energy with expansions.) Let q ∈ (2, 3) and q′ ∈ (q, 5], with q′ − 2 not the real
+> part of an indicial root of L̂_b(0), and let F ∈ H^(∞,(E,q′))_b(X̄) be partially polyhomogeneous at ∂X with an index
+> set E, min Re E > q. Then (û, ḃ, S) := L̃_b(0)⁻¹(F, 0, 0)
+344,349c373,380
+< application gave (each gains less than 1), gives the expansion up to q′ − 2. The roots, which do not depend on b ((P2)),
+< enter with real part in (q − 2, q′ − 2) ⊂ (0, 3), as q′ ≤ 5; so they lie in 𝒵. By [[prop:iii-f1-2-3]] (a) none has real
+< part in (0, 1], and its list of the roots after the semicolons gives, below the real part 3, the root 2 for s0 and the
+< roots ι^C_(·,+) − 1 at s0, s1, sl and vl (l ≥ 2), of real part above 1 by (C1) (the bounds in its proof), and nothing
+< else: the other entries are 4 and 1 + ι^Υ_(s0,2) ∈ (3, 3 + z_Υ/3] for s0; 3, 5, 1 + ι^Υ_(s1,2) ∈ (3, 13/4) and
+< 1 + ι^Υ_(s1,3) ∈ (4, 17/4) for s1; 3 and 4 for v1; and, at degree l ≥ 2, l + 2, l + 3, l + 4 and 1 + ι^Υ_(sl,l+j) ∈
+---
+> application gave (each gains less than 1), gives the expansion up to q′ − 2. [[lem:iii-a-1-4]] asks that the order up to
+> which it expands not be the real part of a root: the intermediate orders are chosen so, the roots being finitely many in
+> every strip ([[lem:iii-f1-2-4]]), and q′ − 2 is so by hypothesis. The roots, which do not depend on b ((P2)), enter with
+> real part in (q − 2, q′ − 2) ⊂ (0, 3), as q′ ≤ 5; so they lie in 𝒵. By [[prop:iii-f1-2-3]] (a) none has real part in
+> (0, 1], and its list of the roots after the semicolons gives, below the real part 3, the root 2 for s0 and the roots
+> ι^C_(·,+) − 1 at s0, s1, sl and vl (l ≥ 2), of real part above 1 by (C1) (the bounds in its proof), and nothing else: the
+> other entries are 4 and 1 + ι^Υ_(s0,2) ∈ (3, 3 + z_Υ/3] for s0; 3, 5, 1 + ι^Υ_(s1,2) ∈ (3, 13/4) and 1 + ι^Υ_(s1,3) ∈
+> (4, 17/4) for s1; 3 and 4 for v1; and, at degree l ≥ 2, l + 2, l + 3, l + 4 and 1 + ι^Υ_(sl,l+j) ∈
+352,353c383,384
+< tf-exponent ζ of the forcing; for w = 1 + c, c ∈ π_1ℰ_col, it is 2 + c + j; and for a root μ it is μ + j + 1. As 2 +
+< π_1ℰ_col ⊂ Λ, 1 + 𝒵 ⊂ Λ and Λ + 1 ⊂ Λ ([[def:iii-i10-1-1]]), this gives the last statement. ∎
+---
+> tf-exponent ζ of the forcing; for w = 1 + c, c ∈ π_1ℰ_col, it is 2 + c + j; and for a root μ it is μ + j + 1. As
+> 2 + π_1ℰ_col ⊂ Λ, 1 + 𝒵 ⊂ Λ and Λ + 1 ⊂ Λ ([[def:iii-i10-1-1]]), this gives the last statement. ∎
+529c560,561
+< 2 + ε_+ − ε) meets roots with real part in (q_j − 2, q′ − 2) ⊂ (0, 3), which lie in 𝒵 and give the u-exponents
+---
+> 2 + ε_+ − ε, not the real part of a root: by item 6a at the levels 0 and 1, and as q′ − 2 ∈ (0, 1) at the levels 2 and
+> 3) meets roots with real part in (q_j − 2, q′ − 2) ⊂ (0, 3), which lie in 𝒵 and give the u-exponents
+670,671c702,703
+< | 41:492–523 | sec:iii-i11-1 | Λ, ℰ_par, (G), η_1, η_2, the exclusion set | H (§2 (vi), (vii)) |
+< | 41:571–588 | lem:iii-i11-2-1 | E′, the roots below 3, Λ-valued | I 7; F2 |
+---
+> | 41:492–523 | sec:iii-i11-1 | Λ, ℰ_par, (G), η_1, η_2, the exclusion set, ε | I 6a; H (§2 (vi), (vii)) |
+> | 41:571–588 | lem:iii-i11-2-1 | E′, the roots below 3, q′ − 2 off their real parts, Λ-valued | I 7; F2 |
+734a767
+> | 60:290–295 | proof of thm:settling, *The parameters* | (G⁺), (G), (Ex1)–(Ex2) of row w1 | H (§2 (iii), (v), (viii)) |
+767a801,802
+> - [[def:uc-choice]] (71:2592–2593): the loss ε is taken with "the conditions that [[sec:iii-i11-1]] … place on it",
+>   which now include the finite set of item 6a; this stands.
+810,812c845,849
+< (R-V-I11 §4, *Lower bounds*). proofs/P-UB2.md, the proof file for the upper bound of [[ch:explicit-constants]], already
+< evaluates that chain at provisional inputs of the enlarged Λ (ε_K = 1.6747·10⁻¹⁷, N̄_Λ = 9.1·10¹⁴, R-V-I11's
+< estimates) and drafts the texts of these sites; this file gives none, and none of its items touches these chapters.
+---
+> (R-V-I11 §4, *Lower bounds*). proofs/P-UB1.md proves an admissible choice for the enlarged Λ at the computational
+> point (ε_K = 1.6747·10⁻¹⁷), and proofs/P-UB2.md evaluates the upper-bound chain of [[ch:explicit-constants]] at its
+> proved inputs and drafts the texts of these sites; this file gives none, and none of its items touches these chapters.
+> So this file is to be merged together with those texts, or after them: merged alone, it would leave these sites
+> stating an upper bound that the chapters no longer prove (R-P-I11, o3).
+814,815c851,852
+< - The front matter (chapters/00-front.md:36–37): "1.2497 × 10²⁴ < d < 1.57157 × 10⁵⁰".
+< - [[ch:introduction]] (chapters/01-introduction.md:155–156): "d < 1.57157 × 10⁵⁰ at one admissible choice …
+---
+> - The front matter (chapters/00-front.md:37): "1.2497 × 10²⁴ < d < 1.57157 × 10⁵⁰".
+> - [[ch:introduction]] (chapters/01-introduction.md:156): "d < 1.57157 × 10⁵⁰ at one admissible choice …
+827c864
+<     lem:s22-c-roots	paper/reader/proofs/P-I11.md@PENDING:355	P-I11, Lemma (Roots from box^C below 2)	new: four real roots of L_b(0) in (1, 2) from box^C at gamma_C >= 10^6 (types s0, s1 twice, s2); they lie in Z and in the window of the level-0 zero energy solve
+---
+> lem:s22-c-roots	paper/reader/proofs/P-I11.md@PENDING:386	P-I11, Lemma (Roots from box^C below 2)	new: four real roots of L_b(0) in (1, 2) from box^C at gamma_C >= 10^6 (types s0, s1 twice, s2); they lie in Z and in the window of the level-0 zero energy solve
+834a872,873
+> - crosswalk/41-s22-kerr-face.tsv, sec:iii-i11-1: "eps also off the values at which 2 + eps_+ - eps or 1 + eps_+ - eps
+>   is the real part of an indicial root of L_b(0) (P-I11 item 6a)".
+836c875
+<   Z; u-exponents Lambda-valued through 1 + Z (P-I11 item 7)".
+---
+>   Z; u-exponents Lambda-valued through 1 + Z; q' - 2 assumed off the real parts of the roots (P-I11 item 7)".
+846,852c885,891
+< The reader directory was copied to the scratch directory (no git), items 1–13 were applied there by matching each old
+< text (each occurs exactly once) and replacing it by the new text, and the crosswalk row and notes of Section 7 were
+< added there. Then, in the scratch copy:
+< 
+< - python3 lint.py --chapters: exit 0, "chapters: 62 file(s), 4752 label(s) defined, 0 hit(s)" (4751 labels at HEAD
+<   d6310fe2, and the one new label).
+< - python3 assemble.py --check: exit 0, "labels 4752, computations cited 0, problems 0".
+---
+> The reader directory was copied to the scratch directory (no git), items 1–13 and 6a were applied there by matching
+> each old text (each occurs exactly once) and replacing it by the new text, and the crosswalk row and notes of Section 7
+> were added there. Then, in the scratch copy:
+> 
+> - python3 lint.py --chapters: exit 0, "chapters: 62 file(s), 4834 label(s) defined, 0 hit(s)" (4833 labels at HEAD
+>   d8d69f17, and the one new label).
+> - python3 assemble.py --check: exit 0, "labels 4834, computations cited 0, problems 0".
+854c893
+<   "PAPER.md: 0 hit(s)". In the assembled text [[lem:s22-c-roots]] is Lemma 33.11.
+---
+>   "PAPER.md: 0 hit(s)". In the assembled text [[lem:iii-i11-2-1]] is Lemma 33.10 and [[lem:s22-c-roots]] Lemma 33.11.

@@ -1,0 +1,25 @@
+(8.0959353086·10⁻¹⁴, 8.0959353088·10⁻¹⁴). So on Λ_ℬ the least excess over all windows is μ_G, and the other elements
+of Λ_ℬ ∪ (Λ_ℬ + 𝔡₀) ∪ (Λ_ℬ + 𝔡₁) lie outside (2, 2 + 4.2·10⁻¹³] ∪ (3, 3 + 4.2·10⁻¹³].
+
+*The other elements.* By [[prop:is-lambda]], every element of Λ ∖ Λ_ℬ has real part greater than 2 + 2.932·10⁻⁶, and
+one of real part at most 3 + 10⁻⁸ is ι + p𝔡₀ + q𝔡₁ or its conjugate, with ι ∈ Z₃, of real part
+3 + (p𝔡₀ + q𝔡₁ − y_ι). So no element of Λ ∖ Λ_ℬ lies in the first window when ε_K < 2.932·10⁻⁶, and the third window
+is still contained in the first. By [[lem:is-gap-z]], 3 + μ_Z, which lies in Λ and is real, is the only element of
+Λ ∖ Λ_ℬ with real part in (3, 3 + 1.1076·10⁻¹⁵), and μ_Z < 1.1076·10⁻¹⁵ < μ_G. Hence the least excess of Λ over the
+windows of (G) is μ_Z, attained in the second window: (G) holds if and only if ε_K < μ_Z, and no element of Λ has real
+part in (3, 3 + ε_+] if and only if ε_+ < μ_Z. Finally μ_Z < 10⁻¹⁶ < 1.94·10⁻⁸ < δ_50 by [[lem:s14-delta50]], and
+μ_Z < ε_Υ = 1.4619·10⁻¹⁰, the choice of [[lem:ec-gauge-gap]], so that every ε_K < μ_Z meets the condition ε_K < ε_Υ of
+[[def:iii-i10-1-3]], and ε_+ may be taken in (ε_K, μ_Z), as [[eq:iii-i9-1-1]] and (G⁺) of [[def:iii-j-g-plus]] ask.
+By [[eq:is-mu-z]], 1.6747·10⁻¹⁷ < μ_Z < 1.6416·10⁻¹⁴. ∎
+
+**Corollary {#cor:is-lower}** (The loss for the index sets as constructed.) For ℰ_ind and ℰ^ι_ind as constructed, every
+ε_K with which (G) holds satisfies ε_K < μ_Z < 1.6747859·10⁻¹⁷. For every admissible choice of the weights, the number
+R of [[prop:ec-rounds]] then satisfies R > 4.0836·10²⁶, so that d_NM ≥ d_acc ≥ 3R > 1.2250·10²⁷ and
+N_NM = 21d_NM + 6 > 2.5725·10²⁸; at ε_K = 1.6747·10⁻¹⁷, 3R > 1.2251·10²⁷.
+
+*Proof.* The first assertion is [[thm:is-gap]] with [[eq:is-mu-z]]. By [[prop:ec-rounds]],
+R > (1 − 3ε_K − 2δ̂ − δ̄)/(ε_Kδ̂) with δ̂ = 1.46214·10⁻¹⁰ and δ̄ = 1.94137057·10⁻⁸, and the right side decreases in ε_K.
+At ε_K = 1.6747859·10⁻¹⁷ the numerator exceeds 1 − 1.98·10⁻⁸, as 3ε_K + 2δ̂ + δ̄ < 10⁻¹⁶ + 2.93·10⁻¹⁰ + 1.9414·10⁻⁸,
+and ε_Kδ̂ = 2.448771…·10⁻²⁷ < 2.44878·10⁻²⁷; so R > (1 − 1.98·10⁻⁸)/(2.44878·10⁻²⁷) > 4.0836·10²⁶. By [[thm:loss-d]]
+(ii), d_NM ≥ d_acc ≥ 3R > 1.2250·10²⁷, so N_NM > 21 · 1.2250·10²⁷ = 2.5725·10²⁸. At ε_K = 1.6747·10⁻¹⁷,
+ε_Kδ̂ = 2.448645…·10⁻²⁷ < 2.44865·10⁻²⁷, and 3(1 − 1.98·10⁻⁸)/(2.44865·10⁻²⁷) > 1.2251·10²⁷. ∎

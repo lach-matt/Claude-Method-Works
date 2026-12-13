@@ -1,0 +1,131 @@
+{
+ "points": {
+  "tg": [
+   -0.06
+  ],
+  "sg": [
+   -0.31
+  ],
+  "xg": [
+   -0.93,
+   -0.81,
+   -0.69,
+   -0.56
+  ]
+ },
+ "N": 6,
+ "W_engine_vs_lie5c_max_rel": 8.877618597366654e-11,
+ "N2_seed2_vs_seed1": {
+  "R": {
+   "words": 195,
+   "max_rel": 3.303313870457359,
+   "median_rel": 0.31511252942897205,
+   "min_rel": 0.0934503718158547,
+   "words_off_by_1e_9": 195
+  },
+  "P": {
+   "words": 195,
+   "max_rel": 2.2308192858374194,
+   "median_rel": 0.6012291883150873,
+   "min_rel": 0.11557951019004202,
+   "words_off_by_1e_9": 195
+  },
+  "G1": {
+   "words": 195,
+   "max_rel": 2.0065717944506796,
+   "median_rel": 0.40821954546457806,
+   "min_rel": 0.09200066488080114,
+   "words_off_by_1e_9": 195
+  },
+  "G2": {
+   "words": 195,
+   "max_rel": 2.2252360342916777,
+   "median_rel": 0.31786737215739896,
+   "min_rel": 0.08056738948985424,
+   "words_off_by_1e_9": 195
+  },
+  "G3": {
+   "words": 195,
+   "max_rel": 2.330342196073468,
+   "median_rel": 0.3204947642978981,
+   "min_rel": 0.08241344480581943,
+   "words_off_by_1e_9": 195
+  }
+ },
+ "N1_top6_zeroed_vs_full": {
+  "R": {
+   "words": 195,
+   "max_rel": 0.14754266887418213,
+   "median_rel": 0.027579862055303765,
+   "min_rel": 0.0,
+   "words_off_by_1e_9": 157
+  },
+  "P": {
+   "words": 195,
+   "max_rel": 0.0,
+   "median_rel": 0.0,
+   "min_rel": 0.0,
+   "words_off_by_1e_9": 0
+  },
+  "G1": {
+   "words": 195,
+   "max_rel": 0.0,
+   "median_rel": 0.0,
+   "min_rel": 0.0,
+   "words_off_by_1e_9": 0
+  },
+  "G2": {
+   "words": 195,
+   "max_rel": 0.18952354247381845,
+   "median_rel": 0.03492185180808628,
+   "min_rel": 0.0,
+   "words_off_by_1e_9": 157
+  },
+  "G3": {
+   "words": 195,
+   "max_rel": 0.18865057220990666,
+   "median_rel": 0.03481379230149945,
+   "min_rel": 0.0,
+   "words_off_by_1e_9": 157
+  }
+ },
+ "N1_top5_zeroed_vs_full": {
+  "R": {
+   "words": 195,
+   "max_rel": 1.0426285801574542,
+   "median_rel": 0.0759097431930928,
+   "min_rel": 0.0,
+   "words_off_by_1e_9": 188
+  },
+  "P": {
+   "words": 195,
+   "max_rel": 0.0,
+   "median_rel": 0.0,
+   "min_rel": 0.0,
+   "words_off_by_1e_9": 0
+  },
+  "G1": {
+   "words": 195,
+   "max_rel": 0.8347477719263808,
+   "median_rel": 0.11286661831621066,
+   "min_rel": 0.0,
+   "words_off_by_1e_9": 157
+  },
+  "G2": {
+   "words": 195,
+   "max_rel": 0.7913587985120683,
+   "median_rel": 0.22845354590093267,
+   "min_rel": 0.0,
+   "words_off_by_1e_9": 188
+  },
+  "G3": {
+   "words": 195,
+   "max_rel": 0.7827610835561718,
+   "median_rel": 0.23119199258532291,
+   "min_rel": 0.0,
+   "words_off_by_1e_9": 188
+  }
+ },
+ "cpu": 16.66351232,
+ "vmhwm_mb": 100
+}

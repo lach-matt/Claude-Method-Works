@@ -1,0 +1,3 @@
+17:10:43 end W_z0cb_chk rc 0 TIME cpu_user 176.3 cpu_sys 0.6 wall 576 maxrss_MB 695 rc 0
+17:29:50 end W_a_rc7cr rc 0 TIME cpu_user 341.9 cpu_sys 1.4 wall 1146 maxrss_MB 878 rc 0
+17:39:23 end W_b_rc7cr rc 0 TIME cpu_user 185.4 cpu_sys 1.0 wall 574 maxrss_MB 768 rc 0

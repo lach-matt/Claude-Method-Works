@@ -1,0 +1,57 @@
+{
+ "ready": true,
+ "why": [],
+ "info": {
+  "done": {
+   "level": 0,
+   "leaves": 1,
+   "hot": 0,
+   "tol": "thr",
+   "cases": {
+    "1A": {
+     "k3_upper": 4048.166256955363,
+     "hot": 0,
+     "cells": 1
+    }
+   },
+   "time": "2026-12-12T23:21:09Z",
+   "complete": true
+  },
+  "refine_log_last": {
+   "level": 0,
+   "leaves": 1,
+   "hot": 0,
+   "tol": "thr",
+   "cases": {
+    "1A": {
+     "k3_upper": 4048.166256955363,
+     "hot": 0,
+     "cells": 1
+    }
+   },
+   "time": "2026-12-12T23:21:09Z"
+  },
+  "refine_log_lines": 1,
+  "claims_held": [],
+  "stop_file": false,
+  "levels": [
+   0
+  ],
+  "extras": [
+   "ax",
+   "cpf2",
+   "cpl"
+  ],
+  "l4": {
+   "levels": [
+    0
+   ],
+   "batch": 32,
+   "N": 6,
+   "words": "only4",
+   "mock": false,
+   "letters6_md5": "82e9bb8c5ded60f7282f8f649915e53c",
+   "when": "done"
+  }
+ }
+}

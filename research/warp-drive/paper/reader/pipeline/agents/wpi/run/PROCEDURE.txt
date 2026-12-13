@@ -1,0 +1,83 @@
+S5 run procedure (WP-I) -- prepared, not started.
+
+S  = /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad
+R  = S/wpi/run          (this directory; scripts and plan)
+O  = S/wpi/run/out      (the run directory of case (1, D_A), p = 52: run.json, outputs, logs/)
+C  = S/wpi/code         (the program; code.md5 lists every file; a job refuses to start if any differs)
+
+What runs where.  O/run.json names the production case.txt and digests.txt of S/prodprep/run_s1A/out/ (read only),
+their sha256 (51bac7e8...d235d3, c96e8a09...42601), the case row "1DA" and p = 52.  Every job checks both digests,
+that every block header of case.txt carries p = 52, (N_t, N_s) = (104, 136) and M_e = 184, and that the blocks are the
+five fields of the four elements of layout B; every output records all of it in its binding, and every later step
+refuses an output bound to anything else.  Every job is R/step.sh, which applies the run rules: autogroup 10,
+oom_score_adj 800, nice 19, one thread, python3 -I -B, VmRSS guard 2.4 GB (exit 70), more than 4,000 MB available at
+the start (else exit 3), timeout 95 min per invocation (exit 124), code equal to C/code.md5.
+
+0. When to start.  After the reference rerun s1C_r has ended (PID 14955 gone) and two cores are free.  Check:
+       ps -p 14955 || echo ended;  free -m;  df -h /tmp;  (cd C && md5sum -c --quiet code.md5) && echo code ok
+   Memory: no job above about 1.0 GB (own part 1.01 GB measured; scan 0.39 GB; region 0.33 GB measured, the corner
+   region about twice that; aggregation small), so the two cores together stay near 2 GB.
+   Disk: an element's own part keeps its 63 chunk files (12.2 MB each, 769 MB) until own_ij.json is written; step.sh
+   then deletes them (KEEP_CHUNKS=1 keeps them).  Two own parts in flight need about 1.6 GB.
+   Cost (measured on element (2,1), see the report): scan ~500 CPU-s; own part ~7,800 CPU-s (125 t-nodes x 61.7 s,
+   setup ~6 s, reduction ~60 s); a two-member region ~290 CPU-s, the corner ~600; an aggregation see the report.
+   About 35,000 CPU-s in all: about 5 h of wall time on two free cores, longer while other jobs share them.
+
+1. Start the two cores (each a sequence of jobs, one at a time):
+       cd R
+       nohup ./core_A.sh > out/core_A.log 2>&1 &
+       nohup ./core_B.sh > out/core_B.log 2>&1 &
+   core_A: scan 21, own 21, [partial 21], scan 11, own 11, [sum]
+   core_B: region 4, region 2, region 0, agg 21, [partial 21], region 1, region 3, agg 11, agg 12, agg 22,
+           scan 22, own 22, scan 12, own 12, [sum]
+   (2,1) goes first on both cores: its own part on A and the three regions of its strips and its overlap file on B,
+   so that "partial 21" (the certificate of (2,1) alone, out/partial_21.txt) is read as soon as both exist, before
+   the other elements finish (about 2.3 h on free cores).  [sum] runs on whichever core finishes last (a lock keeps
+   it to one).  The same steps can be run by hand, in that order, with R/step.sh KIND ARG (see its header).
+
+2. Watch:   R/check.sh   (lists every expected output, the chunk count of an own part in flight, stray files)
+            tail out/core_A.log out/core_B.log out/logs/*.log
+
+3. If a job stops.
+   - exit 124 (timeout) or a kill (OOM, reboot): run the same step again (core_X.sh does this itself for a
+     timeout).  An own part resumes at its first missing chunk file of two t-nodes; a chunk cut off mid-write
+     (part_*.npz) is removed; a scan resumes at its first unfinished field (per-field cache scan_ij.partial.json);
+     a region or an aggregation restarts (minutes).  Restarting a core script is safe: finished steps are skipped.
+   - exit 3 (memory): core_X.sh waits 10 min and tries again.
+   - exit 2 (refused: binding, row, p, element, box, rho, N, chunking or code mismatch): read out/logs/<step>.log.
+     Never edit an output; to recompute, remove the step's outputs (own_ij/ and own_ij.json; region_k.json;
+     ovl_ij.json).
+   - exit 70 (memory guard, VmRSS above 2.4 GB): not expected (measured peaks above); read the log.
+
+4. Coverage check.  "step.sh sum" (s5sum.py) refuses unless each of the four elements has exactly one own part and
+   one overlap file, each naming that element and its box; the overlap file holds each of the element's strips
+   (s5layout.strips) exactly once and nothing else; every file is bound to this case.txt and digests.txt with the
+   digests of the blocks it read, and to this run's row, p, (N_t, N_s) and M; no own_??/ovl_?? file names an element
+   outside the layout.  The own part's reduction refuses unless its chunk files cover the t-nodes exactly once.  Its
+   output out/certificates.txt is the S5 result.
+
+5. Targets.  The certificates do not depend on them.  R/targets.txt holds rho_t and f (without it s5sum takes the row's
+   printed targets); 2 G^rho_ij comes from p1A's element records: "step.sh gphi" copies
+   S/wpdp/runs/p1A/store/gphi/el_i_j.npz (+ .sha256) into out/gphi/ (read only at the source) and s5sum reads them
+   (--gphi).  When p1A finishes (2,2), or after a re-pin, run
+       ./step.sh gphi && ./step.sh sum
+   again; nothing else is recomputed.  A rerun of the own parts is needed only if a target comes within about a decade
+   of the tail tolerance tol3 = 1e-28 (plan.tsv; the lowest rho_ij foreseen is about 1e-26.2); then lower tol3 there
+   and rerun "own" for that element (remove its own_ij/ and own_ij.json first; each decade costs about 6 % more nodes).
+
+6. Plan.  R/plan.tsv: per element the candidate rho for the scan, tol3, rho ("best" = the scanned candidate passing
+   lem:appc-analytic (i)-(iii) with the fewest nodes) and N ("auto" = least N with every tail of order <= 3 below
+   tol3).
+
+7. Another row or another p (the D* productions, DECISIONS.md 2026-12-13: p chosen afterwards from the certificates,
+   one S5 run per candidate p).  One run directory per (row, p), e.g. S/wpi/run/out_2Ds_p61/, with its own run.json:
+       {"case": ".../case.txt", "digests": ".../digests.txt", "expect_case": "<sha256>", "expect_digests": "<sha256>",
+        "row": "2Ds", "p": 61}
+   (rows: 1DA, 2DA, 2Ds = (2, D*), 1Ds = (1, D*); "degrees": [N_t, N_s] and "M": [...] only if the production's
+   degrees differ from sec:appc-parameters).  Then
+       S5_OUT=S/wpi/run/out_2Ds_p61 S5_PLAN=<its plan.tsv> S5_TARGETS=<its targets or none> ./step.sh KIND ARG
+   for the steps of that row: scan and own for each element, region k for k = 0 .. (number of regions - 1), agg for
+   each element, then sum (R/check.sh with the same S5_OUT lists the elements and regions; (1, D*) has 6 elements and
+   9 regions).  core_A.sh and core_B.sh are written for (1, D_A); for another row write the two sequences the same
+   way.  Before a D* run: the (1, D*) elements with M_e = 328 need the node pass's memory change of the report (§5),
+   and tol3 must be set below that case's lowest rho_ij.

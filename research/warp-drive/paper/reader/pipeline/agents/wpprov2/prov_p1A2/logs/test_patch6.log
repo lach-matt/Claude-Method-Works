@@ -1,0 +1,11 @@
+# Sun Dec 13 01:25:29 UTC 2026 wdrun2.py 818db39d
+ok   K1 the same inputs give the same key -- 746d0fac99b42842
+ok   K2 another s1 file gives another key
+ok   K3 pure instead of hybrid gives another key
+ok   K4a an identical copy of the store gives the same key (the digest is of content, not path)
+ok   K4b the store with one chunk no longer complete gives another key -- incomplete 1
+ok   K5 another build tag gives another key
+ok   K6 changed build code gives another key -- code md5s keyed: adapters.py, storeprov.py, wdproved.py, wdrun2.py, wpfrun.py
+ok   R1 WD_PHASE=build without a store-bound cache: refused (exit 3), nothing built -- rc 3: REFUSED WD_PHASE=build needs WD_STORE_CACHE=1 and a store run
+test_patch6: 8 checks, 0 failed
+CPURUN rc 0 cpu_user 1.3 cpu_sys 0.3 wall 10.4 maxrss_MB 183

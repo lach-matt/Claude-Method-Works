@@ -1,0 +1,6 @@
+0 < ε_K < ε_+ < min(δ_♯, ε_ind), and 1.6747·10⁻¹⁷ < 1.67478·10⁻¹⁷ < 1.9413·10⁻⁸ < δ_50, while
+δ_♯ = λ_♯ − 3/2 = 0.0099. *(G).* By [[thm:is-gap]], for the set Λ that [[def:iii-i10-1-1]] builds from the index sets
+of [[def:uc-choice]], (G) holds if and only if ε_K < μ_Z, and μ_Z > 1.6747856·10⁻¹⁷ > 1.6747·10⁻¹⁷ = ε_K by
+[[eq:is-mu-z]]. Also ε_K < ε_Υ, as [[def:iii-i10-1-3]] asks. *(G⁺) and the exactness conditions.* By [[thm:is-gap]],
+ι_* + 356327𝔡₀ + 1116082𝔡₁ = 3 + μ_Z has the least real part above 3 of the elements of Λ, and
+ε_+ = 1.67478·10⁻¹⁷ < μ_Z ([[eq:is-mu-z]]); so no λ ∈ Λ has real part in (3, 3 + ε_+], which is (G⁺) of

@@ -1,0 +1,19 @@
+start Sun Dec 13 06:02:12 UTC 2026 avail 9635MB: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpdn1/repro/code/b6.py --selftest
+PASS eps0 = 1e-50 for g1 + 1e-50 (analytic)
+PASS |g^-1 - ghat^-1| = 1e-50 for g1 + 1e-50 (analytic, first order)
+PASS (control detected) control: eps0 = 2e-50 claimed for g1 + 1e-50
+PASS eps0 = 2 sqrt2 1e-50 for W + 1e-50 (analytic, first order)
+PASS (control detected) control: eps0 = 1e-50 claimed for W + 1e-50
+PASS g' = ghat gives eps0 = eps1 = Ups = 0
+PASS K1 formula (a) = K1 definition
+PASS (control detected) control: K1 formula with d_v beta altered vs the unaltered definition
+PASS v(r_s) = 1/2, v(r_e) = 7/2 to 1e-9
+PASS e+^2 <= 0.501384 and e-^2 >= 0.500241
+PASS sqrt2 (8/7)^1/2 (3/2)(5/4)(sqrt5 + 1/4) e+^2/e- <= 4.996 (got [4.9958022 +/- 1.51e-8])
+PASS (control detected) control: the same product <= 4.995
+PASS 3 x 4.996 x e^0.33 <= 20.9 (got [20.847830 +/- 3.10e-7])
+PASS (control detected) control: 3 x 4.996 x e^0.33 <= 20.8
+SELFTEST PASS
+rusage: exit 0 cpu_user 0.1 s cpu_sys 0.0 s maxrss 31 MB wall 0.9 s
+exit 0
+end Sun Dec 13 06:02:14 UTC 2026 wall 2 s

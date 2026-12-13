@@ -1,0 +1,9 @@
+numpy pairwise (as run)    float sum - exact -8.936e-16 (rel)   old (1 + 1e-14)  bound encloses |R^|: clear by 9.43e-15 relative
+numpy pairwise (as run)    float sum - exact -8.936e-16 (rel)   RIG-AUD2         bound encloses |R^|: clear by 6.96e-14 relative
+left to right              float sum - exact -6.240e-14 (rel)   old (1 + 1e-14)  bound MISSES |R^|: short by 2.12e-14 relative
+left to right              float sum - exact -6.240e-14 (rel)   RIG-AUD2         bound encloses |R^|: clear by 3.87e-14 relative
+BLAS dot (a_up . a_up)     float sum - exact -1.560e-15 (rel)   old (1 + 1e-14)  bound encloses |R^|: clear by 9.21e-15 relative
+BLAS dot (a_up . a_up)     float sum - exact -1.560e-15 (rel)   RIG-AUD2         bound encloses |R^|: clear by 6.92e-14 relative
+numpy pairwise (as run)    float sum - exact +8.615e-16 (rel)   lower: old sound, RIG-AUD2 sound
+left to right              float sum - exact +6.859e-14 (rel)   lower: old ABOVE |R^| by 2.43e-14 relative, RIG-AUD2 sound
+BLAS dot (a_lo . a_lo)     float sum - exact +2.638e-15 (rel)   lower: old sound, RIG-AUD2 sound

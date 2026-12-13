@@ -1,0 +1,3 @@
+quadrant Q1 (index 0 of 1234), column 15 of 30, cells 450, solver seconds 33263; config /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/irule/qdref/s1A.cfg
+xi_c = -7.97348993433201760928323235434  u_c = -3.90297053947366770129974569221
+G shape (30, 4, 31, 125, 4)  max|G| per field [0.0009728353867719219, 0.08866577441147593, 0.06178891263732172, 0.001560473093585766]

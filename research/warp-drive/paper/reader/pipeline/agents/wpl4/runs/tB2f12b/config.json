@@ -1,0 +1,103 @@
+{
+ "version": 1,
+ "mode": "prod",
+ "run": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpl4/runs/tB2f12",
+ "K": 3,
+ "N": 5,
+ "words": "full",
+ "chunk": 2,
+ "batch": 2,
+ "keep_jets": true,
+ "tol": "thr",
+ "maxlev": 5,
+ "created": "2026-12-11T22:49:29Z",
+ "case": "1A",
+ "case_dir": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpd/ref/tB2",
+ "cfg": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpd/ref/tB2.cfg",
+ "layout": "1A",
+ "elements": "2,1",
+ "ht": 0.0625,
+ "hs": 0.0625,
+ "hx": 0.0625,
+ "chart": "global",
+ "gphi": false,
+ "gphi_batch": 2,
+ "gphi_grid": null,
+ "param_digest": "1d280788290fb734919526229db07e1898c907ee7a92201c0637954d2054fc20",
+ "background": "prod:7e3031563bce9558462c30329dfc332f3e24cb2069d0ca8a9807a4ffc3f0884f",
+ "engine": {
+  "code/elements.py": "3540b16cd52a1c73b45d519331961795",
+  "code/elemfile.py": "6150d0c5643e2d2feeed1332c9ac3c74",
+  "code/eng/ball.py": "379625b6eb9f57ac736cd8fc5f3f0c2c",
+  "code/eng/bjet.py": "b574e018269deee28f1b87ed257d2ad0",
+  "code/eng/cells.py": "981202bf6971af4c3b59dc7d11bea68e",
+  "code/eng/cells3.py": "efc7b11c460d82196c18c87707a5fb81",
+  "code/eng/che.py": "1ceccc224f4c57463fbf033201bf41d4",
+  "code/eng/k3b.py": "e1793a7905cfffa8127a786621322d67",
+  "code/eng/letters.py": "acf54306059c9ff850b4244bed010233",
+  "code/eng/tm.py": "fce63af4967b3a82170c8e559fdd6b23",
+  "code/eng/tmk.py": "2e5430af5691b58f4daf3991910caea9",
+  "code/phic.py": "22124672fdf976e7f4e34412b41f5f84",
+  "code/prodbg.py": "0cb8e30eaf989b55a3b7b0cb1e7dcd11",
+  "wpd.py": "acca2d4e2680ffddc422c4ae8370008f"
+ },
+ "cases": [
+  "1A"
+ ],
+ "lref": {
+  "1A": 3791.25
+ },
+ "threshold": {
+  "1A": 21332.033333333333
+ },
+ "level0": {
+  "cells": 720,
+  "kept": 720
+ },
+ "cf": {
+  "mu": "1e-5",
+  "kmax": 4,
+  "batch": 12,
+  "slice": 1,
+  "grid": null,
+  "when": "done",
+  "phic": "fast",
+  "phic_md5": "1871c3b74fdd4bd7de196cbdbe73f8f2",
+  "s2batch": 1
+ },
+ "wpl4": [
+  {
+   "time": "2026-12-12T06:01:11Z",
+   "l4": null,
+   "cf": {
+    "mu": "1e-5",
+    "kmax": 4,
+    "batch": 12,
+    "slice": 1,
+    "grid": null,
+    "when": "done",
+    "phic": "fast",
+    "phic_md5": "1871c3b74fdd4bd7de196cbdbe73f8f2",
+    "s2batch": 1
+   },
+   "engine": {
+    "code/elements.py": "3540b16cd52a1c73b45d519331961795",
+    "code/elemfile.py": "6150d0c5643e2d2feeed1332c9ac3c74",
+    "code/eng/ball.py": "379625b6eb9f57ac736cd8fc5f3f0c2c",
+    "code/eng/bjet.py": "b574e018269deee28f1b87ed257d2ad0",
+    "code/eng/cells.py": "981202bf6971af4c3b59dc7d11bea68e",
+    "code/eng/cells3.py": "efc7b11c460d82196c18c87707a5fb81",
+    "code/eng/che.py": "1ceccc224f4c57463fbf033201bf41d4",
+    "code/eng/k3b.py": "e1793a7905cfffa8127a786621322d67",
+    "code/eng/letters.py": "acf54306059c9ff850b4244bed010233",
+    "code/eng/tm.py": "fce63af4967b3a82170c8e559fdd6b23",
+    "code/eng/tmk.py": "2e5430af5691b58f4daf3991910caea9",
+    "code/phic.py": "22124672fdf976e7f4e34412b41f5f84",
+    "code/prodbg.py": "0cb8e30eaf989b55a3b7b0cb1e7dcd11",
+    "wpd.py": "0f8a467ee1951f5651b8288761829f8f"
+   },
+   "wpd_md5": "0f8a467ee1951f5651b8288761829f8f",
+   "letters6_md5": "82e9bb8c5ded60f7282f8f649915e53c"
+  }
+ ]
+}

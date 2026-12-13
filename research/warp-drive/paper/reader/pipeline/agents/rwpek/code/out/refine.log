@@ -1,0 +1,3 @@
+1A: 3895 parents (of 26713 leaves; 6 not splittable skipped), 15563 children | parent R2 max 0.9999996215 | child R2 max 0.9983336831 | children above their parent: 0, by at most 0.000e+00 | children above 1: 0
+1A: rates x 1.01 on the same 3895 parents: R2 max 0.9900986351; lambda(s) - lambda/s in [-9.470e-14, 8.538e-14]
+cpu 36.5 VmHWM 144

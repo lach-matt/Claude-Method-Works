@@ -1,0 +1,9 @@
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/irule/pilot/mine200_compat_injected.out:FNV-1a of the fixed-point state: 23c50a0fe9f55e0b  (pilot readings and D2, 200 sweeps, 3.47 s per sweep)
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/irule/pilot/mine200_compat_injected.out:field 0: max|G - G_qd| = 4.620e-61, max|G_qd| = 5.737e-08, relative 8.054e-54
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/irule/pilot/mine200_compat_injected.out:field 1: max|G - G_qd| = 4.787e-59, max|G_qd| = 2.933e-03, relative 1.632e-56
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/irule/pilot/mine200_compat_injected.out:field 2: max|G - G_qd| = 9.464e-60, max|G_qd| = 9.049e-03, relative 1.046e-57
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/irule/pilot/mine200_compat_injected.out:field 3: max|G - G_qd| = 9.982e-62, max|G_qd| = 3.303e-06, relative 3.022e-56
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/irule/pilot/mine200_compat_injected.out:field 4: max|G - G_qd| = 1.502e-61, max|G_qd| = 1.652e-05, relative 9.089e-57
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/irule/tP64.log:seg 0 diag 0 cells 1: setup 0.7 s, total 217.1 s wall, 214.5 s cpu, sweeps 64; per node and evaluation: 96.7 us wall, 95.5 us cpu (1 threads)
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/irule/chain2.log:stopped chain1 29092 and its tP200 31161
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/irule/pilot/pilotin_ref0.log:reference solve_cell (qd): 95.3 s, outer 8, inner sweeps 199, last 3.73e-63

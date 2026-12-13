@@ -1,0 +1,8 @@
+*The small-data theorem.* [[pending:civp-tier1-theorem]] is used for comparison, in the first paragraph of this
+section, in [[rem:civp-large-domain]] and in [[rem:civp-large-beyond]]; the proof of [[prop:civp-large-corner]] modifies
+its local construction, and what that proposition requires of it is stated before it. What the comparison uses is the
+following statement: for the cone data that [[prop:loc-cones]] and its analogue on 𝒞_in produce from free data near
+the background's, which are cone data in the sense of [[def:civp-large-data]] with Ω the background's on both cones,
+there is a class solution in the gauge [[eq:loc-double-null]] on the explicit past set {uv ≤ δ_*²} ∩ Q1, times S³,
+that induces the data and equals (g0, q̊_in, q̊_out) at the points with ϑ ∉ [η′, π/2 − η′] for some η′ > 0; it comes
+with an estimate of the solution, and its uniqueness is stated near the background only.

@@ -1,0 +1,32 @@
+12:53:32 start avail 11864: /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wdec/wdrun2.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wdec/out/var2A.json
+=== variant def2: {}
+build restored from /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wdec/out/build_s2_A_base.pkl (47313 cover cells)
+built and switched: 47313 cover cells, cpu 0s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 72001552740.15898, "entry_Pi1L2": 72005061075.85612}
+query level 1: {"level": 1, "cells": 624, "infinite": 0, "entry_txtPi1L2": 65746677077.795235, "entry_Pi1L2": 65749880639.45998}
+query level 2: {"level": 2, "cells": 736, "infinite": 0, "entry_txtPi1L2": 52536371048.78763, "entry_Pi1L2": 52538930927.27544}
+query level 3: {"level": 3, "cells": 848, "infinite": 0, "entry_txtPi1L2": 51409648112.90385, "entry_Pi1L2": 51412153090.87707}
+nodes: log10 W 10.479910 at node [23, 24, 0] over 12150 inside nodes; {"CSf3": 0.00448722812230451, "CSh3_g1": 0.0054836095047043065, "C1L2": 0.007772600200842492, "C1G_Pi1L2": 0.012780711180611365, "krec_Pi1L2": 0.013725253988711758}; cpu 4s
+DONE def2 log10W 10.711045 (record 9.846329, +0.8647; WP-F -0.0000) levels 4 cpu 7s (query 2s) wall 11s VmHWM 433 MB; at_W {"CSf3": 0.005164502010588195, "CSh3_g1": 0.006400687759129798, "C1L2": 0.009721168046605763, "C1G_Pi1L2": 0.01576044737849125, "krec_Pi1L2": 0.016909321316679094, "entry_txtPi1L2": 0.017240245033371047}
+=== variant q2: {"QTOP": 32, "QMAX": 14, "QTOL": 0.002}
+build restored from /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wdec/out/build_s2_A_base.pkl (47313 cover cells)
+built and switched: 47313 cover cells, cpu 0s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 72001552740.15898, "entry_Pi1L2": 72005061075.85612}
+query level 1: {"level": 1, "cells": 736, "infinite": 0, "entry_txtPi1L2": 53408971793.91196, "entry_Pi1L2": 53411574190.59871}
+query level 2: {"level": 2, "cells": 960, "infinite": 0, "entry_txtPi1L2": 49559801042.34337, "entry_Pi1L2": 49562215884.97555}
+query level 3: {"level": 3, "cells": 1164, "infinite": 0, "entry_txtPi1L2": 45433722047.591606, "entry_Pi1L2": 45435935843.58416}
+query level 4: {"level": 4, "cells": 1328, "infinite": 0, "entry_txtPi1L2": 45178345632.83406, "entry_Pi1L2": 45180546985.39786}
+query level 5: {"level": 5, "cells": 1504, "infinite": 0, "entry_txtPi1L2": 44400425993.08818, "entry_Pi1L2": 44402589440.868835}
+query level 6: {"level": 6, "cells": 1728, "infinite": 0, "entry_txtPi1L2": 43958609754.87273, "entry_Pi1L2": 43960751674.788765}
+query level 7: {"level": 7, "cells": 1932, "infinite": 0, "entry_txtPi1L2": 43662925165.35228, "entry_Pi1L2": 43665052677.79013}
+query level 8: {"level": 8, "cells": 2072, "infinite": 0, "entry_txtPi1L2": 43481521864.7268, "entry_Pi1L2": 43483640538.137566}
+query level 9: {"level": 9, "cells": 2228, "infinite": 0, "entry_txtPi1L2": 43333427338.267746, "entry_Pi1L2": 43335538795.649216}
+query level 10: {"level": 10, "cells": 2408, "infinite": 0, "entry_txtPi1L2": 43225281574.70356, "entry_Pi1L2": 43227387762.59252}
+query level 11: {"level": 11, "cells": 2552, "infinite": 0, "entry_txtPi1L2": 43084778715.02915, "entry_Pi1L2": 43086878056.79911}
+query level 12: {"level": 12, "cells": 2732, "infinite": 0, "entry_txtPi1L2": 42907996567.980896, "entry_Pi1L2": 42910087295.893326}
+query level 13: {"level": 13, "cells": 2916, "infinite": 0, "entry_txtPi1L2": 42709710051.55791, "entry_Pi1L2": 42711791117.79448}
+query level 14: {"level": 14, "cells": 3136, "infinite": 0, "entry_txtPi1L2": 42564535697.18914, "entry_Pi1L2": 42566609689.684235}
+points: log10 W 10.588530 over 950 points in the top query cells; at [-0.040178602933883666, 0.903125, -0.153125] {"CSf3": 0.004383134463685867, "CSh3_g1": 0.005356402026006415, "C1L2": 0.0075037144210885354, "C1G_Pi1L2": 0.01207184893745873, "krec_Pi1L2": 0.012871575911047265}
+DONE q2 log10W 10.629048 (record 9.846329, +0.7827; WP-F -0.0820) levels 15 cpu 6s (query 5s) wall 12s VmHWM 448 MB; at_W {"CSf3": 0.004841843575133972, "CSh3_g1": 0.006145670315802772, "C1L2": 0.009146024833960197, "C1G_Pi1L2": 0.01473938675231009, "krec_Pi1L2": 0.015714516781643883, "entry_txtPi1L2": 0.016022057587215432}
+RUSAGE /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wdec/wdrun2.py cpu 14.0 s wall 24.4 s maxrss 448 MB
+12:53:57 end rc 0

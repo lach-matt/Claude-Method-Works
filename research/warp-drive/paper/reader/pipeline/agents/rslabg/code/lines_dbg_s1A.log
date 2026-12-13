@@ -1,0 +1,14 @@
+base cells 846 not splittable 36 [(-10.0, -9.999999999999998, 0.5, 0.5057079528623816), (-10.0, -9.999999999999998, 0.5057079528623816, 0.522788370481688), (-10.0, -9.999999999999998, 0.522788370481688, 0.5511112605663975), (-10.0, -9.999999999999998, 0.5511112605663975, 0.5904610688211376), (-10.0, -9.999999999999998, 0.5904610688211376, 0.6405383194450252)]
+split cells with fewer than 4 children 22
+which 1 lines 72 keys whose cells disagree on the upper end: 36
+   key 0.500000: (upper end, depth) [(0.5028539764311908, 1), (0.5057079528623816, 0)]; line height used 0.005708
+   key 0.505708: (upper end, depth) [(0.5142481616720348, 1), (0.522788370481688, 0)]; line height used 0.017080
+   key 0.522788: (upper end, depth) [(0.5369498155240428, 1), (0.5511112605663975, 0)]; line height used 0.028323
+   key 0.551111: (upper end, depth) [(0.5707861646937675, 1), (0.5904610688211376, 0)]; line height used 0.039350
+   key 0.590461: (upper end, depth) [(0.6154996941330814, 1), (0.6405383194450252, 0)]; line height used 0.050077
+   key 0.640538: (upper end, depth) [(0.6707501068841837, 1), (0.7009618943233422, 0)]; line height used 0.060424
+   depth of the base cells at depth 1: {0: 36, 1: 3197}
+which 2 lines 49 keys whose cells disagree on the upper end: 0
+   depth of the base cells at depth 1: {0: 36, 1: 3197}
+RUSAGE cpu 0.9 s wall 3.9 s maxrss 44 MB
+rc 0

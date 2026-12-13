@@ -1,0 +1,7 @@
+h 2^-3: closed form fails: TMK recip: range contains 0
+K=3 h=2^-4: contain-viol 0 | rel width med 1.71 p90 2.85 max 5.97 | abs med 1.57 max 22 | crit pass 0.000 (axis 0.00) | over/true range 2.01 | true rel range 0.872 | 117.2 ms/cell || old: fail TMK recip: range contains 0
+K=3 h=2^-5: contain-viol 0 | rel width med 0.596 p90 1.62 max 2.41 | abs med 0.566 max 10.2 | crit pass 0.030 (axis 0.00) | over/true range 1.46 | true rel range 0.427 | 85.4 ms/cell || old: fail TMK recip: range contains 0
+K=3 h=2^-6: contain-viol 0 | rel width med 0.251 p90 0.684 max 1.56 | abs med 0.239 max 4.25 | crit pass 0.080 (axis -) | over/true range 1.18 | true rel range 0.211 | 97.8 ms/cell || old: fail TMK recip: range contains 0
+K=3 h=2^-7: contain-viol 0 | rel width med 0.114 p90 0.292 max 0.591 | abs med 0.108 max 1.84 | crit pass 0.240 (axis -) | over/true range 1.08 | true rel range 0.106 | 107.7 ms/cell || old: rel med 0.15 max 5.86e+09 crit 0.120 (100 cells)
+K=3 h=2^-8: contain-viol 0 | rel width med 0.0547 p90 0.138 max 0.265 | abs med 0.0509 max 0.871 | crit pass 0.650 (axis -) | over/true range 1.04 | true rel range 0.0531 | 136.0 ms/cell || old: rel med 0.0725 max 26.5 crit 0.480 (100 cells)
+K=3 h=2^-9: contain-viol 0 | rel width med 0.0269 p90 0.0673 max 0.127 | abs med 0.0249 max 0.425 | crit pass 0.920 (axis -) | over/true range 1.02 | true rel range 0.0266 | 171.9 ms/cell || old: rel med 0.0353 max 0.302 crit 0.900 (100 cells)

@@ -1,0 +1,87 @@
+You are R-WPE-K, an independent line-by-line reader for the reader's edition of the mathematics paper "Five-Dimensional
+Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes". A builder, WPE-K, has looked for rates for package E
+of the proved evaluation (the admissible rates for (𝔅_N, E_o^N, E_i^N) of def:tl5-hf-rates) that hold between the nodes
+at less cost in φ than WPE's cell-fitted rates R1c. Its main claims, all FLOAT on the stub inputs, are these:
+- its rates V0 (a τ-LP constrained at every vertex of the grid and knot lines, knots where R1's binding constraints
+  read) pass R-WPE's fixed per-cell test R2 on every cell of an adaptive cover in all four cases, with Φ at or below
+  R1's and 6.5 to 8.0 % below R1c at depth 2;
+- through the evaluator at (1, D_A), V0 gains +0.057 decades in f and ϱ against the evaluator's own rates B0 (V0x, with
+  a 1 % margin, +0.021), where R1c at depth 2 lost 0.195 and 0.320;
+- under R-WPE's two cubic data models V0 fails between the nodes at (2, D_A), (1, D*) and (2, D*) (sup 1.022, 1.012,
+  1.027), and V0c, V0 scaled up to pass all four models, still beats R1c at depth 2 in every case;
+- a floor: at (1, D_A) no rate on these knots that passes R2 on any cover has Φ below 18.059;
+- lemmas 1-4, 7 and 8 and propositions 5 and 6 (§3) are proved, among them that the cell test implies admissibility
+  at every point on the stub and that a pass survives refinement; Lemma 8 gives the budget WP-D's enclosures must meet;
+- κ: rebuilt at a larger κ, Φ falls (−12 % at 1/10, −49 % at 1/4), but D^κ shrinks and about twenty quantities in the
+  evaluator use κ, so the net effect was not priced.
+This decides part of whether case (1, D_A) can be certified. Your job is to find out whether the claims are true and
+whether the lemmas prove what they say. Nothing WPE-K says counts until you have checked it.
+
+- Working directory: /home/user/Claude-Method-Works/research/warp-drive/paper/reader/, branch ccr-af9edcf6-9a60sz,
+  HEAD bdbe175b. Absolute paths. Scratchpad /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad,
+  written S/ below. Work in S/rwpek/ only.
+
+WHAT YOU READ.
+- The report: notes/reports/WPE-K.md (md5 6c584e14; rewrapped by the coordinator from S/reader/reports/WPE-K.md, md5
+  9c3b47b1, content identical). WPE-K's task: S/brief_wpek.txt.
+- The code and records: S/wpek/ (its §12 lists every file; S/wpek/MD5SUMS has full md5s, md5 a3ac2ff2; run
+  "md5sum -c MD5SUMS" there first). NOTES.md is its working log.
+- What it builds on: notes/reports/WPE.md and notes/reviews/R-WPE.md (R-WPE's fixed per-cell test is
+  S/rwpe/code_fix/ratetest.py, md5 a36621f0; WPE-K's copy S/wpek/ratetest.py adds only a library path,
+  dont_write_bytecode and set_kappa: diff them and confirm); WPE's code S/wpe/.
+- The text: chapters/87-ten-l5.md (md5 134adfed): def:tl5-wg-domains (about 2109-2114), sec:tl5-hf-rates (about
+  3826-3975), and wherever φ, κ and κ′ enter the targets.
+- For context on why the margin matters: notes/reports/W-DEC.md and notes/reviews/R-W-DEC.md.
+
+CHECK:
+1. The program (§4.1, §4.2): that V0 is the program the report describes (constraints at every vertex of the grid and
+   knot lines; knot placement), and that its Φ figures reproduce. Rebuild V0 at (1, D_A) from WPE-K's inputs if that is
+   cheap; otherwise check from the stored candidate files.
+2. The lemmas (§3): read every proof line by line. In particular: does a pass of R2 on a cell imply the text's condition
+   at every point of the cell on the stub (rounding direction, leaf pieces, no node value read for a cell value)? Does a
+   pass survive refinement? Are the sign facts Lemma 2 uses (chk_inputs.py) true on all four grids? Is each floor in
+   Props. 5-6 a proved statement or a float LP optimum, and is it labelled so?
+3. Certification on the covers (§4.2, §5): rerun R2 (S/wpek/r2check.py from stored boxes) on V0's cover at (1, D_A) and
+   at one D* case; confirm every cell passes, the interval-Cholesky agreement, the cell counts (26,713; 23,324; 50,239;
+   46,437) and depths. Check that the cover reaches what the text's domain requires (R-WPE noted the evaluator's grid
+   stops 0.023 short of u* in D_A; say whether V0's cover inherits that).
+4. Between the nodes (§5, an7.py): confirm the sups under the four data models, V0c's scale factors (1.0225, 1.0121,
+   1.0272), and that V0c passes all four. Say whether "fails unless WP-D's enclosures sit near the multilinear stub" is
+   the right reading, and what it means for the per-cell proof once real enclosures exist.
+5. The evaluator (§7): rerun the cheapest evaluator run, V0 at (1, D_A) (about 110 CPU-s), or check from the saved
+   records; confirm +0.0571 against B0, +0.2518 / +0.3768 against R1c depth 2, the 1 % margin's cost 0.0365, and that
+   the evaluator kept B0's pair and x. Check that the records renamed from B0 / B0x (ev/cpu.log) are what they claim.
+6. Uniform covers (§4.3): K2's +3.44 % / +3.29 % over R1, against R1c's +6.51 % / +6.09 %.
+7. The split of R1c's cost (§2): 3.0 % from the inner polygons; 9.3 % (depth 1) or 3.4 % (depth 2) from the uniform
+   cover. Check the method.
+8. κ (§6): that the stub's matrices do not depend on κ; the slack lost when κ moves; Φ against κ; whether κ or κ′
+   carries it; and the list of κ-dependent quantities in the evaluator (check it against the evaluator's code and the
+   text). Does the text allow the evaluator to choose κ, and if κ moved what else would have to be recomputed?
+9. Lemma 8 and WP-D (§8): δ = 1.000 %, ε = 0.990 %, and the uniform 0.199 % widening.
+10. Selftests (§9): rerun t_wpek.py in a copy (quick, kelley, wpd); confirm each negative control fails for the right
+    reason; say what is not covered.
+11. Costs (§10): spot-check against jobs.log.
+
+DELIVER a review at S/reader/reviews/R-WPE-K.md. Findings graded M (a quantity other than the text's, a test that does
+not prove what it claims, a false figure, a FLOAT labelled PROVED), m (a gap or mislabel that changes no bound) or n
+(wording); each with file and line, what is wrong, and the fix. A fixed copy at S/rwpek/WPE-K.fixed.md if needed; code
+changes in a copy under S/rwpek/code_fix/ with the affected test rerun. Verdict: CONFIRMED, CONFIRMED WITH THE FIXED
+COPY, or NOT CONFIRMED with what would settle it.
+
+RULES.
+- Edit no repository file and commit nothing. Never write in the repository root. Do not read method/, drive/,
+  extracted/ or recovered/. Never use the Workflow tool; spawn no subagents.
+- S/wpek/, S/wpe/, S/rwpe/, S/wdec/, S/rwdec/, S/wl2/, S/comb27/, S/bsolv/, S/prodprep/ and every other agent's
+  directory are read only; copy what you need into S/rwpek/. Never signal a process you did not start; PIDs 650 and
+  716, and every process of the production run, must never be touched. Another agent (W-L2) is running jobs; do not
+  touch them.
+- Every job: begin with "echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj;", nice 19,
+  OMP_NUM_THREADS=OPENBLAS_NUM_THREADS=MKL_NUM_THREADS=1, PYTHONDONTWRITEBYTECODE=1, one at a time, under 2.5 GB (check
+  VmHWM), started only if "free -m" shows more than 4,000 MB available, background commands with an explicit timeout
+  under 100 minutes. Costs in CPU-seconds. Free disk is about 6 GB and the long runs need it: keep your files under
+  300 MB.
+- Keep notes in S/rwpek/NOTES.md as you go; the container restarts without warning.
+- Refer to the author as they/them. Plain prose, no AI language.
+
+HAND BACK once, when the review is written, with: the verdict; the findings by grade, one line each; the review's path
+and md5, and the fixed copy's if any. If a write to S/reader/reviews/ is refused, write the review under S/rwpek/.

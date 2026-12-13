@@ -1,0 +1,4 @@
+The following lemma reduces existence beyond the seed to an a priori estimate on the whole region and a closing
+condition; the local existence, uniqueness and continuation of the reduced problem in the wave gauge that it uses are
+[[thm:tl5-wg]]. [[thm:tl5-hf]] proves the estimate, with explicit constants, for solutions close to a background, and
+[[thm:tl5-beyond]] gives existence on explicit regions with three explicit backgrounds.

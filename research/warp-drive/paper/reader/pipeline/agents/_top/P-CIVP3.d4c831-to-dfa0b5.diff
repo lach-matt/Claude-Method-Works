@@ -1,0 +1,167 @@
+828,836c828,833
+< source, unindented except where the chapter indents them, each preceded by a line "Old:", "New:" or "New, with the
+< null-shell section:". The old texts are quoted from the chapter sources at the current head, into which the sections of
+< Tiers 1 and 2 are merged ([[sec:loc-cone-proof]] and [[sec:civp-large]], with the texts of their placements); every old
+< text occurs there exactly once, as whole lines. Line numbers are those of the current chapter sources and serve only to
+< find the place. Three sites are also changed by the placement of the section on null shells ([[thm:loc-shells]]): for
+< items 3, 7 and 10 a second new text is given, which replaces at that site both this item and the corresponding item of
+< that placement (its items 8, 3 and 5), so that every site is changed once; the first new text is the one to use without
+< that section. Item 4 ends on the line before the one that the null-shell placement changes in [[rem:loc-cone-scope]]
+< (iii), so the two compose.
+---
+> source, unindented except where the chapter indents them, each preceded by a line ending "Old:" or "New:". The old
+> texts are quoted from the chapter sources at the current head, into which the sections of Tiers 1 and 2 and the section
+> on null shells are merged ([[sec:loc-cone-proof]], [[sec:civp-large]] and [[sec:loc-shells]], with the texts of their
+> placements); every old text occurs there exactly once, as whole lines. Line numbers are those of the current chapter
+> sources and serve only to find the place. Where the text at a site was written by the null-shell placement (items 3, 7
+> and 10), the new text keeps that wording verbatim and adds only what this section adds.
+839,843c836,841
+< [[ch:localised-data]] as a new section immediately after the Tier 2 section, which ends with [[rem:civp-large-beyond]]
+< (line 2389), that is before the heading "### The static Killing field and the charge {#sec:loc-kid}" (line 2391) and
+< before any other section placed between them, with one blank line before and one after. Its heading is of the level of
+< [[sec:civp-large]] and its four subsections of the level below. It defines sec:loc-axis, thm:loc-axis,
+< sec:loc-axis-data, def:loc-axis-data, lem:loc-axis-constraints, eq:loc-axis-cone, lem:loc-axis-jets,
+---
+> [[ch:localised-data]] as a new section between the Tier 2 section and the section on null shells: immediately after the
+> last line of [[rem:civp-large-beyond]], which ends the Tier 2 section with "not explicit and no estimate of the
+> solution is given." (line 2407), and immediately before the heading
+> "### Null shells along the leaves {#sec:loc-shells}" (line 2409), with one blank line before and one after. Its heading
+> is of the level of [[sec:civp-large]] and its four subsections of the level below. It defines sec:loc-axis,
+> thm:loc-axis, sec:loc-axis-data, def:loc-axis-data, lem:loc-axis-constraints, eq:loc-axis-cone, lem:loc-axis-jets,
+864c862
+< 689–705), first its lines 694–695.* A sentence on this section is inserted after the sentence that ends with
+---
+> 702–721), first its lines 707–708.* A sentence on this section is inserted after the sentence that ends with
+882,884c880,882
+< *3, continued: its last two lines (lines 704–705).* The data that the chapter does not develop are now those that
+< differ from the background's near an axis without being near the background's. The null-shell placement (its item 8)
+< replaces the same two lines; the second new text carries both changes. Old:
+---
+> *3, continued: its last five lines (lines 717–721), as the null-shell placement wrote them.* The data that the chapter
+> does not develop are now those that differ from the background's near an axis without being near the background's; the
+> rest of the sentence, with its exception for null shells, is unchanged. Old:
+887c885,888
+< that are not smooth, and no other result of this paper uses these developments.
+---
+> that are not smooth, except finitely many null shells along leaves of the two cones with densities smooth in angle and
+> data that are smooth except across such leaves, where the metric functions are continuous, which [[thm:loc-shells]]
+> develops slab by slab with [[thm:civp-large]] and [[thm:loc-cone-development]]; no result of the other chapters uses
+> these developments.
+892,897d892
+< ([[rem:loc-axis-scope]]), for data of finite regularity or for densities that are not smooth, and no other result of
+< this paper uses these developments.
+< 
+< New, with the null-shell section:
+< 
+< asserted for cone data that differ from the background's near an axis and are not near the background's
+899,901c894,896
+< shells along leaves of the two cones and data that are smooth except across such leaves, which [[thm:loc-shells]]
+< develops slab by slab with [[thm:civp-large]] and [[thm:loc-cone-development]]; no result of the other chapters uses
+< these developments.
+---
+> shells along leaves of the two cones with densities smooth in angle and data that are smooth except across such leaves,
+> where the metric functions are continuous, which [[thm:loc-shells]] develops slab by slab with [[thm:civp-large]] and
+> [[thm:loc-cone-development]]; no result of the other chapters uses these developments.
+903c898
+< *4. [[rem:loc-cone-scope]] (ii), its last two sentences (lines 676–680).* Such data are developed near the background's
+---
+> *4. [[rem:loc-cone-scope]] (ii), its last two sentences (lines 684–688).* Such data are developed near the background's
+905,906c900,901
+< proved no longer holds for double-null rectangles ([[lem:loc-axis-dependence]]). The last old line is the one before
+< the line that the null-shell placement replaces (its item 2). Old:
+---
+> proved no longer holds for double-null rectangles ([[lem:loc-axis-dependence]]). (iii), which begins on the next line,
+> is unchanged. Old:
+924c919
+< *5. [[rem:loc-cone-scope]] (iv) (lines 685–687).* Old:
+---
+> *5. [[rem:loc-cone-scope]] (iv) (lines 698–700).* Old:
+938c933
+< *6. [[rem:loc-cone-local-scope]], its last sentence (lines 1628–1630).* Old:
+---
+> *6. [[rem:loc-cone-local-scope]], its last sentence (lines 1644–1646).* Old:
+952,953c947,948
+< *7. [[rem:civp-large-domain]], its last sentence (lines 2369–2371).* One sentence is appended. The null-shell placement
+< (its item 3) rewrites the same sentence; the second new text is its new text with the same sentence appended. Old:
+---
+> *7. [[rem:civp-large-domain]], its last sentence, as the null-shell placement wrote it (lines 2385–2389).* One sentence
+> is appended. Old:
+956,957c951,954
+< from the background's at the axes are not treated, nor are data of finite regularity or densities that are only bounded
+< or measure-valued.
+---
+> from the background's at the axes are not treated, nor are data of finite regularity, densities that are only bounded,
+> or measure-valued densities other than finitely many null shells along leaves of the two cones with densities smooth in
+> angle; those, and data that are smooth except across finitely many leaves, where the metric functions are continuous,
+> are developed slab by slab with [[thm:civp-large]] in [[thm:loc-shells]].
+962,968d958
+< from the background's at the axes are not treated, nor are data of finite regularity or densities that are only bounded
+< or measure-valued. Cone data near the background's that differ from it at the axes are developed on the whole rectangle
+< by [[thm:loc-axis]].
+< 
+< New, with the null-shell section:
+< 
+< are defined. The data must equal the background's near the axes: the band lies in (0, π/2), and cone data that differ
+971,973c961,963
+< angle; those, and data that are smooth except across finitely many leaves, are developed slab by slab with
+< [[thm:civp-large]] in [[thm:loc-shells]]. Cone data near the background's that differ from it at the axes are developed
+< on the whole rectangle by [[thm:loc-axis]].
+---
+> angle; those, and data that are smooth except across finitely many leaves, where the metric functions are continuous,
+> are developed slab by slab with [[thm:civp-large]] in [[thm:loc-shells]]. Cone data near the background's that differ
+> from it at the axes are developed on the whole rectangle by [[thm:loc-axis]].
+1019,1020c1009,1011
+< *10. [[ch:scope]], the paragraph on localised data, its last two lines (lines 217–218).* The null-shell placement (its
+< item 5) appends a sentence to the same two lines; the second new text carries both changes. Old:
+---
+> *10. [[ch:scope]], the paragraph on localised data, its last seven lines (lines 217–223), as the null-shell placement
+> wrote them.* A sentence on this section is inserted before the sentence on the developments that are not established,
+> which is narrowed accordingly; the sentence on null shells is unchanged. Old:
+1023c1014,1019
+< not established ([[rem:loc-cone-scope]]).
+---
+> not established ([[rem:loc-cone-scope]]). Cone data with finitely many null shells along leaves of the two cones, with
+> densities smooth in angle and supported in a band away from the axes, have developments that are continuous, smooth
+> between the shells and solutions in the sense of distributions, on a neighbourhood of the cones on which the shells do
+> not cross, and a solution continues through a crossing sphere on a small square; general measure-valued densities and
+> shells that are not round at an axis are not treated ([[thm:loc-shells]], [[prop:loc-shell-crossing]],
+> [[rem:loc-shell-scope]]).
+1031,1038d1026
+< [[rem:loc-axis-scope]]).
+< 
+< New, with the null-shell section:
+< 
+< estimate ([[thm:loc-cone-development]]). Cone data near the background's, localised in angle or not, have a development
+< on the whole rectangle of the two cones, [0, 7.2] × [0, 4.5], in which the two dusts cross, with an estimate and unique
+< in the gauge among nearby solutions ([[thm:loc-axis]], [[cor:loc-axis-cones]]). Developments of cone data that differ
+< from the background's near an axis and are not near the background's are not established ([[rem:loc-cone-scope]],
+1056a1045,1063
+> *13. [[ch:localised-data]], the proof of [[prop:bg-slice]], its paragraph *The packet*, a rewrap only (lines
+> 4707–4711).* The section adds numbered statements to the chapter, so the numbers of its later labels grow; with them
+> the line that cites [[prop:bg-rays]] reaches 122 characters after assembly. The words are unchanged; the new lines are
+> at most 121 characters also with every label of the chapter numbered with three digits after the point. Old:
+> 
+> in u (∂_uΨ = G < 0 since f > 0, [[prop:bg-rays]]). It is also decreasing in ρ, since ∂_ρ(Ψ − T) = J − 1/a < 0; hence u_s
+> is decreasing in ρ, and so is the inverse ρ_s(u). For each row [u_a, u_b] of [[sec:tab-bg-slice-packet]], Ψ̃(u_a, ρ_hi) +
+> ε₀ < T(ρ_hi) and Ψ̃(u_b, ρ_lo) − ε₀ > T(ρ_lo) (by direct evaluation; at u_a = u1 take ρ_hi ≥ R_* from [[lem:bg-rstar]],
+> at u_b = u2 take ρ_lo ≤ ρ_u2 from [[prop:bg-seed]] (a)), so the slice points with u_s ∈ [u_a, u_b] have ρ ∈ [ρ_lo,
+> ρ_hi]. On the box [u_a, u_b] × [ρ_lo, ρ_hi]: μ and ℓ_v lie between their values at u_a and u_b (monotone,
+> 
+> New:
+> 
+> in u (∂_uΨ = G < 0 since f > 0, [[prop:bg-rays]]). It is also decreasing in ρ, since ∂_ρ(Ψ − T) = J − 1/a < 0; hence
+> u_s is decreasing in ρ, and so is the inverse ρ_s(u). For each row [u_a, u_b] of [[sec:tab-bg-slice-packet]], Ψ̃(u_a,
+> ρ_hi) + ε₀ < T(ρ_hi) and Ψ̃(u_b, ρ_lo) − ε₀ > T(ρ_lo) (by direct evaluation; at u_a = u1 take ρ_hi ≥ R_* from
+> [[lem:bg-rstar]], at u_b = u2 take ρ_lo ≤ ρ_u2 from [[prop:bg-seed]] (a)), so the slice points with u_s ∈ [u_a, u_b] have
+> ρ ∈ [ρ_lo, ρ_hi]. On the box [u_a, u_b] × [ρ_lo, ρ_hi]: μ and ℓ_v lie between their values at u_a and u_b (monotone,
+> 
+1060,1061c1067,1068
+< rem:civp-large-beyond and before any row of a section placed after this one. Each row is given as one line with its
+< four fields separated by tab characters (label, source, source_name, note). The source is
+---
+> rem:civp-large-beyond and before the row of sec:loc-shells. Each row is given as one line with its four fields
+> separated by tab characters (label, source, source_name, note). The source is
+1097c1104
+< source field "; paper/reader/proofs/P-CIVP3.md@PENDING:975-997", the lines of item 8 above, to its source_name field ";
+---
+> source field "; paper/reader/proofs/P-CIVP3.md@PENDING:965-987", the lines of item 8 above, to its source_name field ";

@@ -1,0 +1,20 @@
+1A uu[0] -9.9999999999999982 uu[-1] -2.0228037521999518 Eo[:,1]==0 True Ei[:,0]==0 True Eo0=Eo2=cO2 0.0 0.0 Ei1=Ei2=O2 0.0 0.0 Eo3>0 True Ei3>0 True
+   cells 846 strip beyond last u node 25 one-ulp column at u=-10 36 ext {'u_lo': 1.7763568394002505e-15, 'u_hi': 0.022803752199951788, 'v_lo': 0.0, 'v_hi': 0.0}
+   evaluator a_o nondecr True a_i worst step -0.234 at v 3.061->3.149 a_i max 7.366 at v 1.869, a_i(v*) 0.868, a_o max 7.54
+   rem:tl5-hf-weight on D^kappa nodes: min (a_o(u) - kap a_i(v)) 0.2645, min (a_i(v) - kap a_o(u)) 0.7801; on the rectangle 0.2645 0.7801
+   R1 a_o nondecr True R1 a_i worst step -0.475 R1 a_o max 7.73, a_i max 7.268, a_i(v*) 0.896
+2A uu[0] -9.9999999999999982 uu[-1] -2.0228037521999518 Eo[:,1]==0 True Ei[:,0]==0 True Eo0=Eo2=cO2 0.0 0.0 Ei1=Ei2=O2 0.0 0.0 Eo3>0 True Ei3>0 True
+   cells 846 strip beyond last u node 25 one-ulp column at u=-10 36 ext {'u_lo': 1.7763568394002505e-15, 'u_hi': 0.022803752199951788, 'v_lo': 0.0, 'v_hi': 0.0}
+   evaluator a_o nondecr True a_i worst step -0.328 at v 2.634->2.750 a_i max 6.729 at v 2.000, a_i(v*) 0.832, a_o max 5.40
+   rem:tl5-hf-weight on D^kappa nodes: min (a_o(u) - kap a_i(v)) 0.2582, min (a_i(v) - kap a_o(u)) 0.7979; on the rectangle 0.2582 0.7783
+   R1 a_o nondecr True R1 a_i worst step -0.577 R1 a_o max 5.31, a_i max 7.338, a_i(v*) 0.852
+1S uu[0] -9.9999999999999982 uu[-1] -1.1000000000000001 Eo[:,1]==0 True Ei[:,0]==0 True Eo0=Eo2=cO2 0.0 0.0 Ei1=Ei2=O2 0.0 0.0 Eo3>0 True Ei3>0 True
+   cells 1485 strip beyond last u node 1 one-ulp column at u=-10 36 ext {'u_lo': 1.7763568394002505e-15, 'u_hi': 8.881784197001253e-17, 'v_lo': 0.0, 'v_hi': 0.0}
+   evaluator a_o nondecr True a_i worst step -0.284 at v 2.750->2.860 a_i max 12.369 at v 1.869, a_i(v*) 2.498, a_o max 158.73
+   rem:tl5-hf-weight on D^kappa nodes: min (a_o(u) - kap a_i(v)) 0.1127, min (a_i(v) - kap a_o(u)) 0.0723; on the rectangle 0.1127 0.0722
+   R1 a_o nondecr False R1 a_i worst step -0.297 R1 a_o max 127.31, a_i max 11.702, a_i(v*) 1.637
+2S uu[0] -9.9999999999999982 uu[-1] -1.1000000000000001 Eo[:,1]==0 True Ei[:,0]==0 True Eo0=Eo2=cO2 0.0 0.0 Ei1=Ei2=O2 0.0 0.0 Eo3>0 True Ei3>0 True
+   cells 1485 strip beyond last u node 1 one-ulp column at u=-10 36 ext {'u_lo': 1.7763568394002505e-15, 'u_hi': 8.881784197001253e-17, 'v_lo': 0.0, 'v_hi': 0.0}
+   evaluator a_o nondecr True a_i worst step -0.406 at v 2.000->2.131 a_i max 12.358 at v 1.869, a_i(v*) 1.547, a_o max 70.65
+   rem:tl5-hf-weight on D^kappa nodes: min (a_o(u) - kap a_i(v)) 0.1080, min (a_i(v) - kap a_o(u)) 1.0575; on the rectangle 0.1080 0.8407
+   R1 a_o nondecr False R1 a_i worst step -0.517 R1 a_o max 61.68, a_i max 13.536, a_i(v*) 1.545

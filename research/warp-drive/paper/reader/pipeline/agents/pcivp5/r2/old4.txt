@@ -1,0 +1,6 @@
+([[thm:std-ctg-neighbourhood]]), which gives neither uniqueness in the gauge nor localisation. No development is
+asserted for cone data that differ from the background's near an axis and are not near the background's
+([[rem:loc-axis-scope]]), for data of finite regularity or for densities that are not smooth, except finitely many null
+shells along leaves of the two cones with densities smooth in angle and data that are smooth except across such leaves,
+where the metric functions are continuous, which [[thm:loc-shells]] develops slab by slab with [[thm:civp-large]] and
+[[thm:loc-cone-development]]; no result of the other chapters uses these developments.

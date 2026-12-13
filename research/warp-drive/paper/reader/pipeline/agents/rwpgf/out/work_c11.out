@@ -1,0 +1,7 @@
+[job] start 2026-12-12T17:26:11Z avail 12995 MB: env OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 python3 -I /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpgf/tree_gf/wpd.py work /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpgf/srun 0 11
+2026-12-12T17:34:24Z L00/c00011 cells 8 cpu 487.5 s (60.94 s/cell) wall 492 s VmHWM 481 MB failed 0 sha b684bfae181dc359
+
+[job] end 2026-12-12T17:34:24Z rc 0 cpu 487.7 s wall 493 s VmHWM(maxrss) 481 MB
+chunk 11: 8 cells, residue 0; stored failed 0 cpu 428.9 wpd 1477e3e6; new failed 0 cpu 487.5 wpd 15288c29 gf 1e5294a6cd539fb42718318bf71e1f88
+  non-residue cells bit-identical in every array: 8 of 8
+  residue cells bit-identical in every array: 0 of 0

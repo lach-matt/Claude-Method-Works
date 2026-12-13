@@ -1,0 +1,58 @@
+{
+ "schema": "WPPROV-HSET/1",
+ "store": {
+  "run": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov/p1Acopy",
+  "digest": "d37aefc588d0a01992fb0be1db99af5d72ba398e3b840e62e1647de1c78c996e"
+ },
+ "inputs": [
+  {
+   "name": "F",
+   "digests": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov/out/F.digests.json",
+   "digests_sha256": "a3c32189595f64a87c616a16f6393781924ef51f6c3d5da1b4f56f69de6543a3",
+   "output": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov/out/wpf_store_p1A_acct.json",
+   "output_sha256": "5c68d07a185e0373407328578b107c048b4e0bf324ffd0eafc406a011d3ac11b"
+  },
+  {
+   "name": "G",
+   "digests": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov/out/G.digests.json",
+   "digests_sha256": "5b1b65ccaae419a3258a2b2dbb88a42315635f0ed10d607ad94921c2e8f62999",
+   "output": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov/logs/g_store_p1A.log",
+   "output_sha256": "88e84cfdd59e8846aa7a2841486423eb2c46880d00f795deb6b3ef5670cbb1fa"
+  }
+ ],
+ "h": {
+  "path": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwph/code_fix/wph/h.py",
+  "md5": "f9c4165bcd35a7f2730c3408ed102fca"
+ },
+ "conv": {
+  "path": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov/out/h_1DA_p1A.json",
+  "sha256": "b8da2edb68bd9d5493f9f97604b9212d6d548ba4c630db3431cc10fc52119225"
+ },
+ "hout": {
+  "path": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov/out/h_1DA_p1A_res.json",
+  "sha256": "c13f8465c40679936b5334896565e4cdb461813bcbd779070f4c28627f7ad0b6"
+ },
+ "picked_row": "th0.6875",
+ "s1": "8586222425339459/73786976294838206464",
+ "s_flat": "5534023222112865/18446744073709551616",
+ "targets": {
+  "rho_t": "470751619318605217174827/1000000000000000000000000000000000000000000000",
+  "f_t": "166748333465853189356561/500000000000000000000000000000000000000000000",
+  "eta0_sharp": "2.12617012606779915559313e-18",
+  "eps_sharp": "1.8818109096275802408112e-17",
+  "pin_rho_t": "-21.33",
+  "pin_f": "-21.48",
+  "label": "FLOAT",
+  "all_hypotheses_hold": true
+ },
+ "elements": [
+  {
+   "id": "1_1",
+   "f_ij": "3.31131121482e-22",
+   "rho_ij": "2.21556926721e-23",
+   "label": "STUB"
+  }
+ ],
+ "s1_used": [],
+ "set_id": "5e3cd323274582e54a7af037dab77d41c931f8e5b0d1632d2a53c4720a221267"
+}

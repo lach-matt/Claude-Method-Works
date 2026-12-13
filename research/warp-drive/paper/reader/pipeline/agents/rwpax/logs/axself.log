@@ -1,0 +1,40 @@
+2026-12-12T16:18:49Z start (12527 MB available): python3 run/vm.py code/axself.py
+rec      PASS; control caught (largest relative difference 3.1e-15)
+outward  PASS; control caught 
+scalar   PASS; control caught (largest relative difference 3.3e-16)
+ineq     FAIL; control NOT CAUGHT (no cmp/cmpax.jsonl)
+memory   PASS; control caught (cap 100 MB: rc 86; cap 2400 MB: rc 0)
+   control isotony    rc 1 (must be 1), problem named: True
+   control outward    rc 1 (must be 1), problem named: True
+   control inputs     rc 1 (must be 1), problem named: True
+   control meet       rc 1 (must be 1), problem named: True
+   control binding    rc 1 (must be 1), problem named: True
+   control parent     rc 1, refused: True
+store    PASS; control caught (6 controls)
+axself: 5 of 6 pass with their controls caught; 2.0 CPU-s
+[vm] VmHWM 40376 kB, CPU 2.1 s
+2026-12-12T16:18:58Z end rc=1
+2026-12-12T16:21:07Z start (12436 MB available): python3 mut/ineq.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax
+ineq     PASS; control caught (2 points)
+2026-12-12T16:21:07Z end rc=0
+2026-12-12T16:21:07Z start (12474 MB available): python3 mut/ineq.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax
+ineq     PASS; control caught (16 points)
+2026-12-12T16:21:08Z end rc=0
+2026-12-12T16:25:14Z start (12979 MB available): python3 mut/fixstore.py
+   control isotony    rc 1 (must be 1), problem named: True
+   control outward    rc 1 (must be 1), problem named: True
+   control inputs     rc 1 (must be 1), problem named: True
+   control meet       rc 1 (must be 1), problem named: True
+   control binding    rc 1 (must be 1), problem named: True
+   control parent     rc 1, refused: True
+store    PASS; control caught (6 controls)
+2026-12-12T16:25:16Z end rc=0
+2026-12-12T16:25:16Z start (12970 MB available): python3 code_fix/axcheck.py pilot/s1x ax 995444fe66510aab0f526104f014d42d cpl cpf
+axcheck /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/pilot/s1x ax: 3 chunks, 16 cells, 0 problems
+2026-12-12T16:25:16Z end rc=0
+2026-12-12T16:25:16Z start (12970 MB available): python3 code_fix/axcheck.py pilot/s1xf ax 995444fe66510aab0f526104f014d42d cpl cpf
+axcheck /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/pilot/s1xf ax: 3 chunks, 16 cells, 0 problems
+2026-12-12T16:25:17Z end rc=0
+2026-12-12T16:25:17Z start (12970 MB available): python3 code_fix/axcheck.py pilot/tB2 ax 995444fe66510aab0f526104f014d42d cpl cpf
+axcheck /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/pilot/tB2 ax: 1 chunks, 2 cells, 0 problems
+2026-12-12T16:25:17Z end rc=0

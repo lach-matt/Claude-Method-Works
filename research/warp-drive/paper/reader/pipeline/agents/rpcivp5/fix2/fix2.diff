@@ -1,0 +1,71 @@
+44c44
+< (ii) *Step 4.* Differentiating [[eq:class-leaf-s]] up to four times in r, z0 and t, each derivative of s_X solves a
+---
+> (ii) *Step 4.* Differentiating [[eq:class-leaf-s]] up to five times in r, z0 and t, each derivative of s_X solves a
+46,49c46,50
+< inhomogeneous term holding derivatives of order at most four of W_X and derivatives of s_X and h_X of lower order. So
+< the derivatives of order at most four of s_X, h_X, ∂_y h_X, 𝔰_X, W_X ∘ Λ_X and of order at most five of g_X ∘ Λ_X are
+< bounded on I × Q̂ by C, and those of η, ∂_y η, δs, δ𝔰, ω ∘ Λ_U and of order at most five of ω_g ∘ Λ_U by C r, which we
+< take at most 1; here the bound ‖W − W̊‖_(C^5) ≤ r replaces [[eq:class-leaf-sup]] and the smallness of 𝒩_k.
+---
+> inhomogeneous term holding derivatives of order at most five of W_X and derivatives of s_X and h_X of lower order. So
+> the derivatives of order at most five of s_X, h_X, ∂_y h_X, 𝔰_X and W_X ∘ Λ_X, of order at most four of ∂_y² h_X and of
+> order at most six of g_X ∘ Λ_X are bounded on I × Q̂ by C, and the same derivatives of η, ∂_y η, δs, δ𝔰, ω ∘ Λ_U, ∂_y² η
+> and ω_g ∘ Λ_U by C r, which we take at most 1; here the bound ‖W − W̊‖_(C^5) ≤ r replaces [[eq:class-leaf-sup]] and the
+> smallness of 𝒩_k.
+103c104,105
+< b, and ‖E_b u‖_(H^σ([b,b+m])) ≤ C_E ‖u‖_(H^σ([b−m,b])), ‖E_b u‖_(L²([b,b+m]×R^d)) ≤ C_E ‖u‖_(L²([b−m,b]×R^d)).
+---
+> b, and, the substitution t ↦ b − (t − b)/l multiplying L² norms by l^(1/2), ‖E_b u‖_(H^σ([b,b+m])) ≤ C_E′
+> ‖u‖_(H^σ([b−m,b])) and ‖E_b u‖_(L²([b,b+m]×R^d)) ≤ C_E′ ‖u‖_(L²([b−m,b]×R^d)), C_E′ := Σ_l |c_l| l^(1/2).
+482c484,486
+< j and ∂_u^i of the fields for i ≤ j − 1, as □_g holds no ∂_u² (g^(uu) = 0). In the equations of [[lem:loc-axis-jets]]
+---
+> j and ∂_u^i of the fields for i ≤ j, as □_g holds no ∂_u² (g^(uu) = 0) and holds the first u-derivatives of the metric
+> in the coefficient of ∂_vu_A; so ∂_u^j q_A is determined after the fields' derivatives of order j. In the equations of
+> [[lem:loc-axis-jets]]
+488,489c492
+< order j and one derivative along N of those of u_A of order at most j, so it lies in C^(m_0−5j−1); ∂_u^(j+1) q_A holds
+< in addition, through Θ_A, the derivative ∂_v ∂_u^(j+1) u_A, so it lies in C^(m_0−5j−2); and the equations of
+---
+> order j and one derivative along N of those of u_A of order at most j, so it lies in C^(m_0−5j−1); the equations of
+493,494c496,499
+< which now hold the stress through these terms, give the fields' derivatives of order j + 1 in C^(m_0−5j−3); each bound
+< is linear in ε, the background's quantities solving the same equations. As m_0 − 5j − 3 ≥ m_0 − 5(j + 1), the bounds
+---
+> which now hold the stress through ∂_u^j q_A and ∂_u^(j+1) u_A, give the fields' derivatives of order j + 1 in
+> C^(m_0−5j−3); and ∂_u^(j+1) q_A holds in addition, through Θ_A, ∂_v ∂_u^(j+1) u_A and the fields' derivatives of order
+> j + 1, so it lies in C^(m_0−5j−3); each bound is linear in ε, the background's quantities solving the same equations.
+> As m_0 − 5j − 3 ≥ m_0 − 5(j + 1), the bounds
+904,906c909,913
+< 𝒯_A be the union of the integral curves of P_1^A in R′ from 𝒦_A″, let the phases of A of U_1 and U_2 be defined on a
+< neighbourhood of 𝒯_A, and let the densities of A of both vanish on R′ ∖ 𝒯_A. If U_2 and U_1 agree, with all their
+< derivatives, on the past faces, the components of each further family A only on 𝒦_A″, then U_2 = U_1 on R′, the
+---
+> 𝒯_A be the union of the integral curves of P_1^A in R′ from 𝒦_A″, let 𝒦_A^+ be a compact G-invariant neighbourhood of
+> 𝒦_A″ in the past faces on which family A of U_1 crosses the face it lies in, let the phases of A of U_1 and U_2 be
+> defined on a neighbourhood of the union of the integral curves of P_1^A in R′ from 𝒦_A^+, and let the densities of A of
+> both vanish on R′ ∖ 𝒯_A. If U_2 and U_1 agree, with all their derivatives, on the past faces, the components of each
+> further family A only on 𝒦_A^+, then U_2 = U_1 on R′, the
+930,931c937,938
+< of δ_2, and a compact neighbourhood of 𝒦_A″ in the faces, from which the curves of P_1^A lie where the phases are
+< defined, in place of 𝒦_A^♯; put κ_A := 1 for an adapted family. For s ≤ 1 let D_(A,t,s) be the union of the arcs of U_1,
+---
+> of δ_2, and 𝒦_A^+ in place of 𝒦_A^♯; put κ_A := 1 for an adapted family. For s ≤ 1 let D_(A,t,s) be the union of the
+> arcs of U_1,
+960,962c967,970
+< D_(A,t,s); along it W − U_1 is at most Cθ in C¹, by the two Taylor bounds. So, by the proof of [[lem:class-leaf-states]]
+< (b), the leaf of W through x lies within Cθ of that of U_1 in C¹, hence in 𝒩_(θ/2) and, for a further family, in {χ̃_A =
+< 1}, where W = U_2; by the uniqueness in [[lem:class-volterra]] it is the leaf of U_2, and σ_A[W] = σ_A[U_2] at x.
+---
+> D_(A,t,s); along it W − U_1 is at most Cθ² in C¹, by the two Taylor bounds, as k ≥ 2 and the derivatives of order j of
+> χ_θ are at most Cθ^(−j). So, by the proof of [[lem:class-leaf-states]] (b), the leaf of W through x lies within Cθ² of
+> that of U_1 in C¹, hence, for θ small, in 𝒩_(θ/2) and, for a further family, in {χ̃_A = 1}, where W = U_2; by the
+> uniqueness in [[lem:class-volterra]] it is the leaf of U_2, and σ_A[W] = σ_A[U_2] at x.
+1031,1032c1039,1041
+< there for U_1, for ε and ε_2 small, as these hold with a margin for the background. The phases of A of U_1 and of U are
+< defined on a neighbourhood of 𝒯_A, the union of the curves of P_1^A in R′ from 𝒦_A″, that of U_1 by the hypothesis on
+---
+> there for U_1, for ε and ε_2 small, as these hold with a margin for the background, and 𝒦_A^+ a compact neighbourhood of
+> 𝒦_A″ in the interior of 𝒦_A′, on which U and the state of g̃ agree with all derivatives. The phases of A of U_1 and of U
+> are defined on a neighbourhood of the union of the curves of P_1^A in R′ from 𝒦_A^+, that of U_1 by the hypothesis on

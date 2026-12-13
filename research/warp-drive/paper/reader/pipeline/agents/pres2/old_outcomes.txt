@@ -1,0 +1,12 @@
+The targets of a case are one tenth of the bounds its closing needs: for the residual f̃_ab and its derivatives of
+order at most 3, unweighted, the target ϱ_t; for the weighted derivatives of order at most 4 of [[sec:appc-norm]], the
+target f. The allocated targets f_ij are [[eq:appc-target]], and B_ij is the largest of the weighted certificates
+[[eq:appc-certificate]] of element (i, j); B^ϱ_ij is the largest of its unweighted certificates of order at most 3.
+
+    case        ϱ_t          f            elements   B^ϱ_ij against ϱ_t; B_ij against f_ij
+    (1, D_A)    10^(−21.67)  10^(−21.75)  2 × 2      ⟨to be entered⟩ [[pending:computational-appc-1a]]
+    (2, D*)     10^(−25.34)  10^(−25.63)  2 × 2      ⟨to be entered⟩ [[pending:computational-appc-2d]]
+    (1, D*)     10^(−28.39)  10^(−28.81)  3 × 2      ⟨to be entered⟩ [[pending:computational-appc-1d]]
+
+The targets are those of the closing conditions of [[thm:tl5-hfpsi4]] at level four with the constants evaluated for the
+three cases [[pending:computational-appc-targets]]; for the case (2, D_A) they are ϱ_t = 10^(−20.46) and f = 10^(−20.57).

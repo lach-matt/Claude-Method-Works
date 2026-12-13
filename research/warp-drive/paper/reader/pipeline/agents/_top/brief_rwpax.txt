@@ -1,0 +1,133 @@
+You are R-WP-AX, an independent line-by-line reader for the reader's edition of the mathematics paper "Five-Dimensional
+Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes". The proved evaluation of chapter 87's continuation
+constants is split into packages (notes/reports/SCOPE-R.md §5-6). Package F (notes/reports/WPF.md) forms W from per-cell
+upper ends that it reads today from float stubs. A builder, WP-AX, has now built per-cell enclosures of those inputs as
+an `addq` module for the jets pass's store. Its main claims:
+- WPF reads 7 numbers per cell: ℳ^ℵ and the six 𝒜^Ξ_(ij′) with j′ < i. The per-word primes change with the torus phase
+  (up to ×1.45, FLOAT), so they are not enclosed at one phase; instead axmod.py starts from phase-independent family
+  norms already enclosed in two sidecars (cplmod's M_m, H_m; cpfmod's FD_m, FY_m) and proves (P-AX1 to P-AX7):
+  ℳ′_m ≤ √7·ℳ_m, ℋ′_m ≤ ℋ_m, ℱ′_m ≤ (FD_m² + FY_m²)^½, ℳ^ℵ ≤ ℳ_0, 𝒜^Ξ by eq:tl5-hfxi-recursion rounded upward, each child
+  ∩ its parent; PROVED at every point of the cell, the axis and every phase included, given cplmod 2d86d7dd and cpfmod
+  58dc59e4. Route B (every word enclosed over the torus) is not built (at most ×2.4 on the off-diagonal 𝒜^Ξ, ×1.18 on
+  ℳ^ℵ). 𝔯₀ ≤ √2·𝔯_♯ is PROVED but 𝔯₀ is not enclosed per cell; a_C^ℵ is not built (worth at most 0.0006 dec);
+- validation (FLOAT): an independent float (axfloat.py) takes the supremum over the phase torus; at 16 evaluator nodes
+  every Route A bound is at least the true value (ratio 1.0000 to 3.31); on 28 store cells at levels 0-5 every one of 31
+  enclosures contains the float at all 40 points (closest 1.0012); at the (1,A) W cell the off-diagonal 𝒜^Ξ width over
+  the true value is ×387, 12.6, 2.3, 1.9, 1.9, 1.9 at levels 0-5, ℳ^ℵ ×1.40 to 1.01;
+- the main finding: WPF's stub is not an upper bound (at the (2,A) W cell the true ℳ^ℵ is 1.31 times the stub, at (1,S)
+  1.21-1.28 times; at v = ½ the true 𝒜^Ξ_20 and 𝒜^Ξ_31 are 2.6 to 128 times the stub, yet ×128 on that row leaves W
+  unchanged to 12 digits);
+- precision (FLOAT, WP-Z's tree with the stub multiplied, 14 runs): ×10 on every off-diagonal 𝒜^Ξ moves (1,A) by 0.046
+  dec; against W-L2's (1,A) margins (smallest 0.2138 dec, nearest pin 0.0016 dec above its rounding step) the level-0
+  enclosures move (1,A) by +0.0075 to +0.027 dec, one more level at the deciding cells by +0.0001; (2,A) +0.014 at level
+  0 and +0.0001 at level 3; (2,S) +0.254 at level 0 (the W cell moves) and +0.0001 at level 3; (1,S) +0.0013 at level 3;
+  the sixth-decimal grade cannot be met by any upper bound because the stub itself is too small; refining one level-0
+  cell by one level, all addqs included, about 416-472 CPU-s (estimated);
+- costs: ax about 0.0015 CPU-s per cell after a plan index, 52 MB, about 21.5 KB of sidecar per 32-cell chunk;
+- modules: axmod.py 995444fe (function A), axmem.py 5c565352, axcheck.py 68140042, axself.py 5aef7edab (6 of 6 claims,
+  every negative control caught); on pilot copies tB2, s1f, s2f axcheck and the store's verify find 0 problems; on s1xf
+  axcheck passes but verify cannot read its hand-made level-1 plan; eleven refusals each left the store byte-identical;
+- the order on p1A it proposes: the coupling addq, then WP-CPF's ℱ addq with WPCPF_MMAX=2, then the ax addq, then WP-L4's
+  fixed patch; after any refinement beyond K₃, rerun cpl, cpf and ax in that order.
+Your job is to find out whether these claims are true, whether the quantities are the text's, and whether the module is
+safe to run on the long run's store when its turn comes. Nothing WP-AX says counts until you have checked it.
+
+- Working directory: /home/user/Claude-Method-Works/research/warp-drive/paper/reader/, branch ccr-af9edcf6-9a60sz,
+  HEAD f08bbee5. Absolute paths. Scratchpad /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad,
+  written S/ below. Work in S/rwpax/ only.
+
+WHAT YOU READ.
+- The report: notes/reports/WP-AX.md (md5 ea7b691c; the builder's report rewrapped by the coordinator, content identical
+  to S/reader/reports/WP-AX.md 362498ab). WP-AX's brief: S/brief_wpax.txt. Everything it wrote: S/wpax/ (NOTES.md, code/,
+  mods/, pilot/, val/, cmp/, wpfx/, logs/, run/, the *.sh scripts, the draft_*.md and rep_*.md drafts).
+- The consumer: notes/reports/WPF.md (§2.1 monotonicity, §2.5 the per-cell inputs and how α^ℵ and the families
+  𝔞_𝔄(B), 𝔞_𝔄(𝔚), 𝔞_𝔄(𝔙) are formed, its float stubs) with notes/reviews/R-WPF.md; notes/reports/W-L2.md with
+  notes/reviews/R-W-L2.md (the lowest proved W at (1, D_A) and its margins); notes/reports/SCOPE-R.md (the ℵ1 row).
+  WPF's and W-L2's code: S/wpf/, S/wl2/code, with WP-Z's fixed copies in S/wpz/wpf and S/wpz/wl2/code, read only.
+- The text: chapters/87-ten-l5.md (md5 134adfed): def:tl5-hfxi-terms (about 10052-10072: ℳ′_m, ℋ′_m, ℱ′_m as largest
+  over words K of length m + 1); lem:tl5-hfxi-couplings (about 10074-10165) with eq:tl5-hfxi-recursion, its (c) and the
+  bound ℳ′_m ≤ 7^(1/2) max_K (…)^(1/2); lem:tl5-hfaleph-level (about 11880-11912: ℳ^ℵ, a_C^ℵ, eq:tl5-hfaleph-alpha,
+  ℳ^ℵ ≤ ℳ′₀, the form of α^ℵ through 𝒜^Ξ); 𝔯₀ (about 4488) and its uses in k₁ (4490, 5313, 5645, 6661);
+  lem:tl5-hf-recovery (about 4216) for ℛ^V, ℛ^L, ℛ^D, ℛ^Y and 𝔭^k_K.
+- The inputs it builds on: notes/reports/WP-CPL.md, notes/reviews/R-WP-CPL.md and R-WP-CPL-correction.md (lessons M1: a
+  radius valid only on the diagonal; M2: precision measured at one x only; M3: refuse before any write);
+  notes/reports/WP-Z.md and notes/reviews/R-WP-Z.md (cplmod 2d86d7dd, frozen for p1A as S/cplmod_p1A/code);
+  notes/reports/WP-CPF.md and notes/reviews/R-WP-CPF.md (CONFIRMED WITH THE FIXED COPY and fixed code: cpfmod.py stays
+  58dc59e4, only cpfself.py was fixed; frozen for p1A as S/cpfmod_p1A; R-WP-CPF's m3 says p1A needs WPCPF_MMAX=3, and
+  its §2 block B gives the command, run after WP-L4's workers exit). WP-AX's report says cpfmod is "still under
+  R-WP-CPF's review"; that is stale. A second ℱ builder, WP-CPF2, is running now and may hand over a faster module with a
+  new md5 that would replace S/cpfmod_p1A if its reader confirms it.
+- The jets pass: notes/reports/WP-D.md (§3.1-3.5) and notes/reviews/R-WP-D.md; its code S/wpdp/ (wpd.py 1477e3e6), read
+  only. notes/reviews/R-WP-L4.md §9 (WP-L4's fixed patch, which installs a changed wpd.py and resumes the workers for
+  39-61 h). The live run S/wpdp/runs/p1A is stopped between chunks by its STOP file (set 14:17 UTC today) while a
+  diagnostician, WP-GF, fixes the 𝒢^Φ code, which will change files under S/wpdp/ before the run resumes.
+
+CHECK:
+1. The quantities: that WPF reads exactly these 7 numbers per cell and nothing else WP-AX was asked to build (check WPF
+   §2.5 and its code); that each bound is on the text's quantity (the norm, the family, the projections, the recursion);
+   that M_m, H_m, FD_m, FY_m in the sidecars are what P-AX1 to P-AX4 need (family norms over every word and every phase,
+   not at one phase). A different quantity is an M finding even if the bound holds.
+2. Outwardness, proof by proof (P-AX1 to P-AX7), against the code: the √7 of P-AX1 (from the text's bound or derived?),
+   ℋ′_m ≤ ℋ_m, the root-sum-square of P-AX3 (why FD and FY combine that way for (D, Y) ↦ 𝔭²_K(ℛ^D D + ℛ^Y Y) + 𝔭¹_K D +
+   𝔭⁰_K Y), ℳ^ℵ ≤ ℳ_0, the recursion's upward rounding and its monotonicity by (c), child ∩ parent and binding. Say
+   whether each holds at every point of the cell including the axis and every phase.
+3. 𝔯₀ ≤ √2·𝔯_♯: check the proof, and whether WP-AX is right that 𝔯₀ enters k₁ only and not W.
+4. The independent float: that axfloat.py is independent of the enclosure code (from the text, another route, the
+   supremum over the torus really taken); rerun a sample of the containment checks (the (1,A) W cell, one cell near
+   v = ½, one at the axis) if each costs under about 300 CPU-s; reproduce one width-over-true figure.
+5. The stub finding: reproduce one of the ratios (1.31 at (2,A), or 2.6-128 at v = ½) and say whether "W unchanged to 12
+   digits" under ×128 is right. Say what the finding means for WPF and W-L2's results (both were confirmed on stub
+   inputs, labelled FLOAT) and what must change in WPF to read ax's outputs.
+6. Precision (the 14 runs): check the method (which inputs multiplied, which tree), reproduce one run, and say whether the
+   conclusions (level 0 not enough at (1,A) and (2,S); one level at the deciding cells, or level 3, enough) follow, with
+   the margins and pin steps quoted correctly from W-L2. Check the 416-472 CPU-s refinement estimate's basis. Measure
+   across x, as R-WP-CPL's M2 asks.
+7. The modules and store safety: read axmod.py, axmem.py and axcheck.py in full; every refusal before any write; what it
+   pins and binds (cplmod's and cpfmod's sidecars: by module md5, by content, or both?) and what happens if the ℱ sidecar
+   was written by WP-CPF2's module instead of cpfmod 58dc59e4, or with WPCPF_MMAX=3 rather than 2; atomic sidecars and
+   resume. Test on your own fresh copies of the pilots (S/wpd/pilot/s1, s2, tB2 and S/rwpcpl/fixrun/pilot/s1x, with the
+   cpl and cpf sidecars added by their frozen modules), not on WP-AX's copies and never on p1A. Settle whether the s1xf
+   verify failure is the pilot's or the module's.
+8. The order of operations on p1A. Already agreed (on R-WP-CPF's recommendation): the coupling addq (cplmod 2d86d7dd) and
+   its check; then WP-L4's fixed patch and its L4/CF workers (39-61 h); when they exit, the ℱ addq with WPCPF_MMAX=3,
+   WPCPF_FINE=3 (R-WP-CPF §2 block B) and cpfcheck; then verify and finish. WP-AX proposes the ℱ addq at MMAX=2 before
+   WP-L4's install, and ax before WP-L4's install. Say where the ax addq goes given the agreed order (it needs the ℱ
+   sidecar, so after the ℱ addq), whether axmod's engine and pin checks accept the patched wpd.py of WP-L4 (and note that
+   WP-GF's fix may change wpd.py again), whether ax is happy with MMAX=3, and give the exact command lines with a frozen
+   copy of the module directory kept for the life of the store and the axcheck call with its md5. Say what to do if the
+   run writes DONE.json at maxlev 5 with hot leaves left, and how the refinement at the cells that decide W should be
+   planned (cells, levels, cost).
+9. The selftest: rerun axself.py on a copy in S/rwpax/ and confirm all pass; for a sample of its negative controls
+   (containment, isotony, binding, refusal) confirm each fails for the right reason, mutating your copy if needed. Report
+   any control that does not kill a wrong formula.
+10. Costs: spot-check against the logs, and the sidecar size.
+11. The report's own statements of fact about files and md5s, checked against the files.
+
+DELIVER a review at S/reader/reviews/R-WP-AX.md. Findings graded M (a quantity other than the text's, a bound that does
+not hold, a test that does not prove what it claims, a false figure, a hazard to other processes or to the store, a FLOAT
+labelled proved), m (a gap or mislabel that changes no bound) or n (wording); each with file and line, what is wrong, and
+the fix. A fixed copy of the report at S/rwpax/WP-AX.fixed.md if needed; code changes in a copy under S/rwpax/code_fix/
+with md5s, and the affected tests rerun. Verdict: CONFIRMED, CONFIRMED WITH THE FIXED COPY (and fixed code), or NOT
+CONFIRMED with what would settle it. Say plainly where the ax addq goes in the order on p1A and with which command lines.
+
+RULES.
+- Edit no repository file and commit nothing; write your review only to S/reader/reviews/ in the scratchpad. Never write
+  in the repository root. Do not read method/, drive/, extracted/ or recovered/. Never use the Workflow tool; spawn no
+  subagents. Never push to GitHub.
+- S/wpax/, S/wpdp/, S/wpd/, S/rwpd/, S/wpcpl/, S/rwpcpl/, S/cplrun/, S/cplmod_p1A/, S/cpfmod_p1A/, S/wpcpf/, S/rwpcpf2/,
+  S/wpcpf2/, S/wpgf/, S/wpz/, S/rwpz/, S/wpl4/, S/rwpl4/, S/wpf/, S/wl2/, S/rwl2/, S/bsolv/ and every other agent's
+  directory are read only; copy what you need into S/rwpax/. Never signal a process you did not start. In particular
+  never touch the reference rerun (PID 14955, solver_qd_fix) or the jobs of WP-CPF2 and WP-GF. NEVER run anything on
+  S/wpdp/runs/p1A, never remove its STOP file, and never write into S/wpdp/.
+- Every job: begin with "echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj;", nice 19,
+  OMP_NUM_THREADS=OPENBLAS_NUM_THREADS=MKL_NUM_THREADS=1, PYTHONDONTWRITEBYTECODE=1, one at a time, under 2.5 GB (check
+  VmHWM), started only if "free -m" shows more than 4,000 MB available, background commands with an explicit timeout
+  under 100 minutes. Costs in CPU-seconds. Free disk is about 5 GB and the long runs need it: keep your files under
+  200 MB.
+- Keep notes in S/rwpax/NOTES.md as you go; the container restarts without warning. Run "date -u" before writing any
+  time.
+- Refer to the author as they/them. Plain prose, no AI language.
+
+HAND BACK once, when the review is written, with: the verdict; the findings by grade, one line each; where the ax addq
+goes on p1A and its command lines; the review's path and md5, and the fixed copy's and fixed code's if any. If a write to
+S/reader/reviews/ is refused, put the whole review in your hand-back text instead.

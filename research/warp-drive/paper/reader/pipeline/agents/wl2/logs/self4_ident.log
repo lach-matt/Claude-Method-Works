@@ -1,0 +1,4 @@
+15:15:12 start self4_ident avail 11149: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/code/wdself4.py ident
+ident {"qcells": 1995, "SEL1F_equals_SEL1": true, "TOP7_equals_FT7L2": true, "terms2_equal": {"C1GL2": true, "C1G_Pi1L2": true, "C1L2": true, "CP0_Pi1": true, "CP0_txt": true, "CSf3": true, "CSh3": true, "CSh3_g1": true, "entry_Pi1L2": true, "entry_txtPi1L2": true, "krec_Pi1L2": true}, "control_JF2_cells_changed": 6, "control_JF2_never_above": true, "ok": true, "cpu_s": 36.1, "VmHWM_MB": 517.453125}
+ALL OK
+TIME cpu_user 35.4 cpu_sys 0.9 wall 98 maxrss_MB 517 rc 0

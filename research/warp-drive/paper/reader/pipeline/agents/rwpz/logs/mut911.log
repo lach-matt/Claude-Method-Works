@@ -1,0 +1,15 @@
+2026-12-12T08:44:00Z start (11940 MB available): python3 run/vm.py mine/mut911.py
+C9 on the real pair (cs.py): True
+C9 with a second changed line (k2p 50 -> 49) -> must be False: False
+C9 with the arguments swapped, logR(Rr, Vt, Ut) -> passes the diff check (C9 does not read the arguments): True
+C9 with the old radius smuggled back on the same line -> passes the diff check: True
+C11 real 1A pair: True  max |dW| = 3.517e-13
+C11 with W + 2e-6 in one key -> must be False: False
+C11 with one query level with one more cell -> must be False: False
+C11 with W cell moved by one cell width in t -> must be False: False
+W-L2 ad_wpf: query 11.435774124 -> 11.435774246 (+1.22e-07), ref0 11.441876184 -> 11.441876293 (+1.09e-07), ref1 11.431354214 -> 11.431354324 (+1.10e-07), ref2 11.418454913 -> 11.418455028 (+1.15e-07), ref3 11.412203695 -> 11.412203941 (+2.46e-07), ref4 11.411552171 -> 11.411552463 (+2.91e-07), deep 11.406814498 -> 11.406814617 (+1.19e-07), covq 11.402180695 -> 11.402180706 (+1.02e-08)
+   covers same True, deep W box same True, covq cells same True
+W-L2 ad_rc7cr: query 11.436498960 -> 11.436499082 (+1.22e-07), ref0 11.442604275 -> 11.442604384 (+1.09e-07), ref1 11.432070554 -> 11.432070665 (+1.10e-07), ref2 11.419183425 -> 11.419183540 (+1.15e-07), ref3 11.412928208 -> 11.412928454 (+2.46e-07), ref4 11.412276363 -> 11.412276654 (+2.91e-07), deep 11.407537533 -> 11.407537652 (+1.19e-07), covq 11.402906096 -> 11.402906106 (+1.02e-08)
+   covers same True, deep W box same True, covq cells same True
+[vm] VmHWM 14636 kB, CPU 0.0 s
+2026-12-12T08:44:00Z end rc=0

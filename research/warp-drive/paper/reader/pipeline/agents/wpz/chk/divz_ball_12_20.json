@@ -1,0 +1,352 @@
+[
+ {
+  "k": 12,
+  "case": "1A",
+  "pt": [
+   -0.03,
+   -0.27,
+   -0.9
+  ],
+  "seed": {
+   "D_lo": -2.0178912860004075e-12,
+   "D_hi": 2.01800230830287e-12,
+   "D_width": 4.0358935943032775e-12,
+   "divZ_lo": 0.2656974644055932,
+   "divZ_hi": 0.2659817506430075,
+   "xterm_float": 0.0,
+   "cov_float": 0.2658396089442243,
+   "contains0": true,
+   "contains_xterm": true,
+   "divZ_contains_cov": true,
+   "cpu": 1.548051058
+  },
+  "approx": {
+   "D_lo": 6.176524354583384e-07,
+   "D_hi": 6.276331283195597e-07,
+   "D_width": 9.980692861221341e-09,
+   "divZ_lo": 0.2671487212547206,
+   "divZ_hi": 0.26743332308644757,
+   "xterm_float": 6.226437548264505e-07,
+   "cov_float": 0.2672910232678822,
+   "contains0": false,
+   "contains_xterm": true,
+   "divZ_contains_cov": true,
+   "cpu": 0.9300901060000002
+  }
+ },
+ {
+  "k": 12,
+  "case": "1A",
+  "pt": [
+   -0.300516,
+   0.232,
+   -0.5
+  ],
+  "seed": {
+   "D_lo": -9.578269265265283e-13,
+   "D_hi": 9.580489711314533e-13,
+   "D_width": 1.9158758976579816e-12,
+   "divZ_lo": 0.13797816990731698,
+   "divZ_hi": 0.13814999121928218,
+   "xterm_float": 0.0,
+   "cov_float": 0.13806407976318572,
+   "contains0": true,
+   "contains_xterm": true,
+   "divZ_contains_cov": true,
+   "cpu": 1.154635656
+  },
+  "approx": {
+   "D_lo": -1.335002429390054e-06,
+   "D_hi": -1.3115338301417636e-06,
+   "D_width": 2.346859924829033e-08,
+   "divZ_lo": 0.13843622367512795,
+   "divZ_hi": 0.13860698533496393,
+   "xterm_float": -1.3232685815367986e-06,
+   "cov_float": 0.1385216037352316,
+   "contains0": false,
+   "contains_xterm": true,
+   "divZ_contains_cov": true,
+   "cpu": 1.203456515
+  }
+ },
+ {
+  "k": 12,
+  "case": "1S",
+  "pt": [
+   0.744248,
+   0.417567,
+   -0.5
+  ],
+  "seed": {
+   "D_lo": -2.243920779073928e-11,
+   "D_hi": 2.2438541656924505e-11,
+   "D_width": 4.4877749447663786e-11,
+   "divZ_lo": 0.8953896831998711,
+   "divZ_hi": 0.8970189873008461,
+   "xterm_float": 0.0,
+   "cov_float": 0.8962043535165651,
+   "contains0": true,
+   "contains_xterm": true,
+   "divZ_contains_cov": true,
+   "cpu": 0.9417577899999996
+  },
+  "approx": {
+   "D_lo": -0.01122072605774723,
+   "D_hi": -0.011187416126887487,
+   "D_width": 3.330993085974218e-05,
+   "divZ_lo": 0.9618077035576078,
+   "divZ_hi": 0.9635701398861374,
+   "xterm_float": -0.011204071381111949,
+   "cov_float": 0.9626889417260184,
+   "contains0": false,
+   "contains_xterm": true,
+   "divZ_contains_cov": true,
+   "cpu": 1.0932270510000004
+  }
+ },
+ {
+  "k": 12,
+  "case": "2A",
+  "pt": [
+   -0.819645,
+   -0.248,
+   -0.5
+  ],
+  "seed": {
+   "D_lo": -3.173102452593588e-13,
+   "D_hi": 3.1732412304716664e-13,
+   "D_width": 6.346343683065255e-13,
+   "divZ_lo": 0.04619397349834551,
+   "divZ_hi": 0.04625450833426369,
+   "xterm_float": -0.0,
+   "cov_float": 0.046224240919258114,
+   "contains0": true,
+   "contains_xterm": true,
+   "divZ_contains_cov": true,
+   "cpu": 1.0855448669999994
+  },
+  "approx": {
+   "D_lo": 2.092913048744473e-12,
+   "D_hi": 2.8310648433461747e-12,
+   "D_width": 7.381517946017017e-13,
+   "divZ_lo": 0.046203500681628,
+   "divZ_hi": 0.046264055748522395,
+   "xterm_float": 2.4619807492175417e-12,
+   "cov_float": 0.046233778218142695,
+   "contains0": false,
+   "contains_xterm": true,
+   "divZ_contains_cov": true,
+   "cpu": 0.8109544570000011
+  }
+ },
+ {
+  "k": 12,
+  "case": "2S",
+  "pt": [
+   -0.661715,
+   0.621,
+   -0.5
+  ],
+  "seed": {
+   "D_lo": -3.017131712774198e-13,
+   "D_hi": 3.0174092685303544e-13,
+   "D_width": 6.034540981304553e-13,
+   "divZ_lo": 0.08349726882071244,
+   "divZ_hi": 0.08358529175665781,
+   "xterm_float": -0.0,
+   "cov_float": 0.08354128027201033,
+   "contains0": true,
+   "contains_xterm": true,
+   "divZ_contains_cov": true,
+   "cpu": 0.8295992569999999
+  },
+  "approx": {
+   "D_lo": -2.426922943118982e-09,
+   "D_hi": -2.4028657647417894e-09,
+   "D_width": 2.4057178377192684e-11,
+   "divZ_lo": 0.08360194965308236,
+   "divZ_hi": 0.08369026773263712,
+   "xterm_float": -2.414894636956388e-09,
+   "cov_float": 0.08364610867491422,
+   "contains0": false,
+   "contains_xterm": true,
+   "divZ_contains_cov": true,
+   "cpu": 0.887914610000001
+  }
+ },
+ {
+  "k": 20,
+  "case": "1A",
+  "pt": [
+   -0.03,
+   -0.27,
+   -0.9
+  ],
+  "seed": {
+   "D_lo": -5.440609608099103e-13,
+   "D_hi": 5.441719831123728e-13,
+   "D_width": 1.0882329439222832e-12,
+   "divZ_lo": 0.26583905397521856,
+   "divZ_hi": 0.26584016391318677,
+   "xterm_float": 0.0,
+   "cov_float": 0.2658396089442243,
+   "contains0": true,
+   "contains_xterm": true,
+   "divZ_contains_cov": true,
+   "cpu": 0.8104708089999999
+  },
+  "approx": {
+   "D_lo": 6.226235438705886e-07,
+   "D_hi": 6.226639659062271e-07,
+   "D_width": 4.042203563858159e-11,
+   "divZ_lo": 0.2672904676765621,
+   "divZ_hi": 0.26729157885916893,
+   "xterm_float": 6.226437548264505e-07,
+   "cov_float": 0.2672910232678822,
+   "contains0": false,
+   "contains_xterm": true,
+   "divZ_contains_cov": true,
+   "cpu": 0.8399400029999988
+  }
+ },
+ {
+  "k": 20,
+  "case": "1A",
+  "pt": [
+   -0.300516,
+   0.232,
+   -0.5
+  ],
+  "seed": {
+   "D_lo": -3.0640929580756825e-13,
+   "D_hi": 3.0640929580756825e-13,
+   "D_width": 6.128185916151365e-13,
+   "divZ_lo": 0.13806374430756932,
+   "divZ_hi": 0.13806441521882654,
+   "xterm_float": 0.0,
+   "cov_float": 0.13806407976318572,
+   "contains0": true,
+   "contains_xterm": true,
+   "divZ_contains_cov": true,
+   "cpu": 1.1970511330000004
+  },
+  "approx": {
+   "D_lo": -1.3233146917177191e-06,
+   "D_hi": -1.323222471313596e-06,
+   "D_width": 9.222040412318024e-11,
+   "divZ_lo": 0.13852127034584863,
+   "divZ_hi": 0.13852193712463814,
+   "xterm_float": -1.3232685815367986e-06,
+   "cov_float": 0.1385216037352316,
+   "contains0": false,
+   "contains_xterm": true,
+   "divZ_contains_cov": true,
+   "cpu": 0.8678910740000028
+  }
+ },
+ {
+  "k": 20,
+  "case": "1S",
+  "pt": [
+   0.744248,
+   0.417567,
+   -0.5
+  ],
+  "seed": {
+   "D_lo": -3.961983761256581e-12,
+   "D_hi": 3.9628719396762815e-12,
+   "D_width": 7.924855700932863e-12,
+   "divZ_lo": 0.8962011734876266,
+   "divZ_hi": 0.8962075335449443,
+   "xterm_float": 0.0,
+   "cov_float": 0.8962043535165651,
+   "contains0": true,
+   "contains_xterm": true,
+   "divZ_contains_cov": true,
+   "cpu": 1.02366241
+  },
+  "approx": {
+   "D_lo": -0.01120413638673302,
+   "D_hi": -0.011204006375481235,
+   "D_width": 1.3001125178518924e-07,
+   "divZ_lo": 0.9626855017961481,
+   "divZ_hi": 0.9626923816552776,
+   "xterm_float": -0.011204071381111949,
+   "cov_float": 0.9626889417260184,
+   "contains0": false,
+   "contains_xterm": true,
+   "divZ_contains_cov": true,
+   "cpu": 0.8708659660000002
+  }
+ },
+ {
+  "k": 20,
+  "case": "2A",
+  "pt": [
+   -0.819645,
+   -0.248,
+   -0.5
+  ],
+  "seed": {
+   "D_lo": -6.48779975620429e-14,
+   "D_hi": 6.48779975620429e-14,
+   "D_width": 1.297559951240858e-13,
+   "divZ_lo": 0.046224122725698216,
+   "divZ_hi": 0.04622435911281789,
+   "xterm_float": -0.0,
+   "cov_float": 0.046224240919258114,
+   "contains0": true,
+   "contains_xterm": true,
+   "divZ_contains_cov": true,
+   "cpu": 1.1393324510000014
+  },
+  "approx": {
+   "D_lo": 2.378212397938826e-12,
+   "D_hi": 2.5457654941518216e-12,
+   "D_width": 1.675530962129957e-13,
+   "divZ_lo": 0.04623365998505275,
+   "divZ_hi": 0.04623389645123251,
+   "xterm_float": 2.4619807492175417e-12,
+   "cov_float": 0.046233778218142695,
+   "contains0": false,
+   "contains_xterm": true,
+   "divZ_contains_cov": true,
+   "cpu": 0.8321237020000005
+  }
+ },
+ {
+  "k": 20,
+  "case": "2S",
+  "pt": [
+   -0.661715,
+   0.621,
+   -0.5
+  ],
+  "seed": {
+   "D_lo": -1.0311004909916527e-13,
+   "D_hi": 1.031378046747809e-13,
+   "D_width": 2.0624785377394616e-13,
+   "divZ_lo": 0.08354110839327011,
+   "divZ_hi": 0.0835414521507511,
+   "xterm_float": -0.0,
+   "cov_float": 0.08354128027201033,
+   "contains0": true,
+   "contains_xterm": true,
+   "divZ_contains_cov": true,
+   "cpu": 0.9653280379999991
+  },
+  "approx": {
+   "D_lo": -2.4150690282909345e-09,
+   "D_hi": -2.414720262436925e-09,
+   "D_width": 3.4876585400947445e-13,
+   "divZ_lo": 0.08364593622010318,
+   "divZ_hi": 0.08364628112972587,
+   "xterm_float": -2.414894636956388e-09,
+   "cov_float": 0.08364610867491422,
+   "contains0": false,
+   "contains_xterm": true,
+   "divZ_contains_cov": true,
+   "cpu": 0.9464875940000006
+  }
+ }
+]

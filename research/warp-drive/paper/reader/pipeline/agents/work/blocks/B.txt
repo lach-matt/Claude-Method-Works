@@ -1,0 +1,26 @@
+*Proof.* On 4 + 1 Minkowski space with c = |x|⁻¹(dt − v dr) this is [[prop:np-10-21]] (i), with S̃, Q and R zero: the
+∂_(t_*)∂_ρ-coefficient is 2 Id, there is no ∂_(t_*) times a tangential derivative, and S̄^C is r/2 times the
+∂_(t_*)-coefficient less (n − 1)/2 = 3/2. (A change of frame by a bundle map depending on x̂ alone, such as
+dt = dt_* + x̂ · dx, commutes with ∂_(t_*) and ρ∂_ρ and preserves each class below.) For g_b and c_C we count as in the
+proof of [[lem:iii-d2-2-1]]. Near ∂X, in the coordinates (t_*, x), the components of g_b, g_b⁻¹, ḡ and ḡ⁻¹ are smooth
+functions on X̄, free of t_*, with g_b − ḡ and g_b⁻¹ − ḡ⁻¹ in ρ²C^∞ ([[eq:iii-d2-2-3]]); c_C and the model's 1-form c̄
+lie in ρC^∞ and differ by ρ³C^∞ ([[sec:iii-e-1]]); and ∂_(x^i) ∈ ρDiff¹_b on functions on X̄. So the Christoffel
+symbols lie in ρC^∞, and those of g_b and ḡ differ by ρ³C^∞. For g ∈ {g_b, ḡ}, each with its 1-form, write the
+factors of □^C = 2δ_gG_g(δ*_g + E^C_g) as polynomials in ∂_(t_*) with stationary coefficients:
+
+    δ*_g + E^C_g = A∂_(t_*) + Δ_g,     δ_g = D_g∂_(t_*) + δ^(0)_g.
+
+Here A, the ∂_(t_*)-part of ω ↦ ½(∂_μω_ν + ∂_νω_μ), is a constant bundle map, the same for both metrics;
+Δ_g ∈ ρDiff¹_b, the Christoffel symbols and the coefficients of E^C_g lying in ρC^∞; D_gk := −k(·, g⁻¹(dt_*, ·)) has
+coefficients in C^∞; and δ^(0)_g ∈ ρDiff¹_b. Each of Δ_(g_b) − Δ_ḡ, G_(g_b) − G_ḡ, D_(g_b) − D_ḡ and
+δ^(0)_(g_b) − δ^(0)_ḡ is a sum of terms each with one factor a difference of components of the metrics, of their
+inverses, of the Christoffel symbols or of the 1-forms; so these differences lie in ρ³Diff⁰_b, ρ²C^∞, ρ²C^∞ and
+ρ³Diff¹_b. As the coefficients are stationary,
+
+    □^C = 2D_gG_gA∂²_(t_*) + 2(D_gG_gΔ_g + δ^(0)_gG_gA)∂_(t_*) + 2δ^(0)_gG_gΔ_g.
+
+For ḡ the first coefficient vanishes and the second is −2ρ(ρ∂_ρ − 3/2 − S̄^C) ([[prop:np-10-21]] (i)). Expand the
+differences into terms with one difference each, and use ρDiff¹_b ∘ ρ²C^∞ ⊂ ρ³Diff¹_b. Then R := 2D_(g_b)G_(g_b)A
+lies in ρ²C^∞; the ∂_(t_*)-coefficient of □^C_b is the model's plus some Q ∈ ρ³Diff¹_b; and
+P^C_b = 2δ^(0)_(g_b)G_(g_b)Δ_(g_b) lies in ρ²Diff²_b, with P^C_b − P̄^C ∈ ρ⁴Diff²_b. This is [[eq:iv4-1-1]] with S̃ := 0:
+the mass enters g_b at ρ², so the part ρ²S̃ of order 0 that [[eq:iv4-1-1]] allows does not arise. ∎

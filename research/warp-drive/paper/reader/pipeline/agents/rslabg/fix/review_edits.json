@@ -1,0 +1,14 @@
+[
+[
+"  not two (report 539–541; n4); it cannot be split and its clamp equals the last row, so it changes nothing.\n",
+"  not two (report 539–541; n4); it cannot be split and its clamp equals the last row, so it changes nothing.\n- **The S-norm's rows** (`Lines`, integrals.py:360–413; `face_sq_up`, 436–455). At line depth 0 the rows are the\n  grid's rows, a face of slab k meets row j only in cells of row j meeting I_k, and Σ_j h_j max_(row j ∩ I_k)[g] bounds\n  ∫_face g dv exactly as the report argues. At depth d ≥ 1 it does not hold as built: the rows are keyed by each base\n  cell's v0 and take the height of the **first** cell with that key. The evaluator's grid starts at uu[0] =\n  −9.999999999999998, one ulp above −10, so `grid_cells` inserts the column [−10, uu[0]]; its 36 cells cannot be split,\n  stay at depth 0, come first in the base, and give every row keyed by a parent's v0 the parent's whole height, while\n  the parent's upper children form a second row over the same upper half (calc/lines_dbg.py: at d = 1 on Σ₁, 36 keys\n  whose cells disagree on their upper end; Σ₂ none). The sum over rows then counts half of every split row twice. Each\n  face point still lies in a row whose height counts it, so the result is **still an upper bound**, but the overlap\n  adds slack where the report (318–320) says the sub-grid removes it, and it grows with d: @@M7_DEPTHS@@ (m7). Every\n  validation run used d = 0, which is exact. Fixed in code_fix/integrals.py (bd46f5fd): the rows are the intervals of\n  the partition refined by every base cell's clipped range, and a cell belongs to every row it covers; at d = 0 this\n  is the grid's rows. @@M7_RES@@\n"
+],
+[
+"- `GridFloatProvider` appears only in `t_leaf` (a 3 × 3 grid of constants): its interpolation, its clamp and the\n  extension column are untested; every selftest grid ends exactly at u*.\n",
+"- `GridFloatProvider` appears only in `t_leaf` (a 3 × 3 grid of constants): its interpolation, its clamp and the\n  extension column are untested; every selftest grid ends exactly at u* and starts exactly at −10, which is why the\n  overlapping rows of m7 (a grid starting one ulp above −10, as the evaluator's does) went unseen.\n"
+],
+[
+"in D_A the closing binds and the pins carry a factor of about 9 (§6), so a slack of 0.01\n  to 0.015 decades costs 2.3–3.5 % of it.",
+"in D_A the closing binds and the pins carry a factor of 8.8 to 9.6 (§6), and a slack of\n  0.01 to 0.015 decades is a factor of 1.02 to 1.04 against it."
+]
+]

@@ -1,0 +1,16 @@
+M1 cinf.py 82-85, 160, 168; wscan.py 226-228; report §4.1 (172), §4.2 (183), §4.3 (200-209): k₁ of C_((∞,ϱ),ν) built from K_rec^r; the text keeps 𝔨_♯K_rec there (87:8790, 8802-8803, 8558-8559, 6865); s_ρ low by 1.26-1.45 on WP-F1's own cells (p70 choice 3.916e10, not 2.918e10); K_rec^r and k₁ labelled PROVED as inputs of the wrong constant. Fix: ksharp.py + fixed cinf/wscan.
+M2 report §7 F1-b, F1-c, Undo: does not run as written against WP-PROV2's drun.sh/wpfrun.py (NAME F_k refused, OUTPUT exists, no WPF_OUT, no cd; cinf refuses every make-h s1 file since store is a dict); undo misses logs, digests, F's outputs in P's tree and ce0_cache.json. Fix: procedure in §5 of the review and fixed cinf.
+m1 report §3.2 (95-96), §9 (419-420): Σ^Π 22 % vs 70 % is the share of cells where ϖ′ fell back to the stub; on served cells ϖ′_lo = -1.5e-323 and _bo_lo takes a NaN sqrt, so Σ^Π fails closed; ℵ letters are never served. Fix: fixed copy; clamp is the provider owner's.
+m2 wscan.py 37: relative WSCAN_OUT splits outputs into the provider's pb/. Fix: absolute OUTD, refused inside the store.
+m3 sufix.py cell_range/selftest: outward rounding untested (break passes), exit 0 on failure; rounding itself holds (exact check). Fix: exact-rational test, exit 1.
+m4 cinf.py selftest: face_int and store() untested (two breaks pass). Fix: 9 added tests, 4 breaks caught.
+m5 sufix.install/wscan/sufix_run: class-wide patch, originals captured once unchecked, never uninstalled, run not verified, output lacks the choice sha256. Fix: per-module originals, refusals, `installed`, finally, output records choice+sha256; test_hooks 12/12.
+m6 report §5, §7 F1-d: W-L2 cannot be hooked (wdrun2 imports wpfrun) and runs at its own s_u; say it is check-only. Fix: sufix_run refuses non-wpfrun scripts; procedure says so.
+m7 sufix.choose: checks only mutual agreement, not D_k, s1^Ξ, PURE, completeness or the candidate set; records no code md5s. Fix: fixed choose.
+m8 sufix.write: any path (wrote /dev/null.sha256, now gone). Fix: refuses existing files and missing directories, tmp+rename.
+m9 report §1 (41): the scans ran with sufix.py a6202297, not the listed 3e7c90d4, and that version is not kept. Fix: fixed copy says so.
+m10 cinf.py: x_z from H's argv and fx source not labelled, hard-coded HERE/../prov_p1A table path. Fix: labels.
+n1 report §3.4 (127-129): add that the one chosen function is used for the whole chain (W, C₁^Π, krec, C_(1,ϱ)^Π, G).
+n2 report §2 (59): "20,000 random points per cell" is 20,000 cells x (16 random points + 8 corners).
+n3 report §7 F1-b: WPPROV_CASE omitted (defaults to 1A).
+n4 report §2 (60): the PON t-level 0.3162 is the evaluator's TLEV lookup (1/8-decade grid), not a picked value; say so.

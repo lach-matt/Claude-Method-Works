@@ -1,0 +1,7 @@
+seed_jets 0.084 ms per (t, sigma) node; node_jets + residual 0.181 ms per node (300 nodes)
+product 245 x 137 x 185: 0.03 s, 4.6 ns per mult-add
+product 245 x 185 x 389: 0.06 s, 3.6 ns per mult-add
+product 245 x 245 x 389: 0.09 s, 3.8 ns per mult-add
+product 245 x 389 x 389: 0.10 s, 2.7 ns per mult-add
+product 6 x 105 x 4000: 0.07 s, 28.1 ns per mult-add
+{'cpu_s': 0.9, 'VmHWM_MB': 120.2, 'VmRSS_MB': 71.6}

@@ -1,0 +1,5 @@
+12:49:48 start avail 11661: /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wdec/wdself2.py cover
+cover {"cells": 24921, "identical_to_base_cover": true, "pairwise_overlap_volume": 0.0, "worst_pair": 0.0, "volume": 3.903754019374901, "dup_control_overlap": 0.00047685764729976654, "drop_control_identical": false, "ok": true, "cpu_s": 66.83470636}
+ALL OK
+RUSAGE /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wdec/wdself2.py cpu 66.9 s wall 199.8 s maxrss 304 MB
+12:53:08 end rc 0

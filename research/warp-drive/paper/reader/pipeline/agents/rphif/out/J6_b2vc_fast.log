@@ -1,0 +1,6 @@
+env: 
+avail at start 9108 MB
+b2 mu 3e-06 mode r4: 1 cells, 33 CPU-s 177 s
+  vc     Gmax 0.0624466 0.333796 0.577574 1.10375 2.11761 | Gw 0.0624466 0.418453 1.14229 3.20457 9.34588
+RUSAGE cpu 32.9 s wall 178.3 s maxrss 951 MB
+EXIT 0 after 179 s

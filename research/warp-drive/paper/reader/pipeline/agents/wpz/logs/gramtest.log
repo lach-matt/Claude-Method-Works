@@ -1,0 +1,10 @@
+2026-12-12T04:00:14Z start (12689 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpz/run/vm.py gramtest_wpz.py
+a=0.5   sampled max 1.309016994  cpl.gram_top 1.309016994 (HOLDS)  fixed 1.309016994 (HOLDS)
+a=0.2   sampled max 1.052461655  cpl.gram_top 1.052461655 (HOLDS)  fixed 1.052461655 (HOLDS)
+a=0.05  sampled max 1.003329650  cpl.gram_top 1.003329650 (HOLDS)  fixed 1.003329650 (HOLDS)
+a=0.01  sampled max 1.000133327  cpl.gram_top 1.000133327 (HOLDS)  fixed 1.000133327 (HOLDS)
+random 7x5, eps 0.05: 200 trials, cpl.gram_top below the sampled max in 0, fixed in 0
+random 7x5, eps 0.20: 200 trials, cpl.gram_top below the sampled max in 0, fixed in 0
+random 7x5, eps 0.50: 200 trials, cpl.gram_top below the sampled max in 0, fixed in 0
+[vm] VmHWM 49372 kB, CPU 2.3 s
+2026-12-12T04:00:18Z end rc=0

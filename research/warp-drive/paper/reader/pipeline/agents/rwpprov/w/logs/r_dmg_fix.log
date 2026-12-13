@@ -1,0 +1,16 @@
+start 2026-12-12T22:22:57Z avail 11632MB: python3 dmg.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpprov/code_fix/prov
+old-chunk    served                       want refuse (engine) or flag L3 served 4892534.763231279; old chunk 4892534.763231279, current 4892534.763231279; meta wpd 1477e3e6 gf None
+overlap-dup  refused plan                 want refused plan           plan: level 1 cell 4 is not a child of its parent's bisection
+overlap-wide refused plan                 want refused plan           plan: level 1 cell 3 is not a child of its parent's bisection
+overlap-L0   refused plan                 want refused plan           plan: element (2, 1) level 0: a cell twice
+gphi-elem    refused binding              want refused (meta.element) binding: gphi record at el_2_1 names kind gphi, element [1, 1]
+gphi-nometa  refused binding              want refused binding        binding: gphi record of element (1, 1) of another background
+gphi-kmax2   refused quantity             want refused quantity       quantity: gphi record of element (1, 1) at mu 1.0, kmax 2 (G_rho is at mu = 1, |J| <= 3)
+gphi-inf     refused quantity             want refused quantity       quantity: gphi record of element (1, 1): Grho is not a finite nonnegative upper end
+gphi-neg     refused quantity             want refused quantity       quantity: gphi record of element (1, 1): Grho is not a finite nonnegative upper end
+empty-sha    refused checksum             want refused checksum       checksum: chunk L00/c00003 fails its checksum
+empty-sha-dg rc 0                         want listed incomplete      {
+ "schema": "WPPROV-DIGEST/1",
+ "run": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038d
+CPURUN rc 0 cpu_user 0.9 cpu_sys 0.1 wall 2.8 maxrss_MB 56
+end 2026-12-12T22:23:00Z rc 0

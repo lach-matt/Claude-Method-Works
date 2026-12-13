@@ -1,0 +1,11 @@
+[job] start 2026-12-12T18:17:24Z avail 12889 MB: python3 -I /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpgf/tree_gf/wpd.py verify /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpgf/srun2
+level 0: 2880 cells, 96 chunks, 44 complete and consistent
+gphi element (1,1): G^rho <= 10.5557 over 1296 cells (mu 1, |J| <= 3), 15005 CPU-s
+gphi element (1,2): not written
+gphi element (2,1): not written
+gphi element (2,2): not written
+55 chunk files or gphi elements not written: the summary below is over what is written
+case 1A: over 1336 leaf cells meeting D^kappa: K3 <= inf (L 3791.25, threshold 21332.03), k3^psi <= inf, k3^psi(nu) <= inf  [run not finished: partial]
+verify: 0 problems
+
+[job] end 2026-12-12T18:17:28Z rc 0 cpu 4.3 s wall 4 s VmHWM(maxrss) 51 MB

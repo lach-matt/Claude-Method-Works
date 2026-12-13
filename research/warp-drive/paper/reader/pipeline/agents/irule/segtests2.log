@@ -1,0 +1,5 @@
+PASS segments run one at a time in separate processes == one run
+PASS tB2: 2 threads, batch 3 == 1 thread, batch 4
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/irule/src/tests/segtests.sh: line 11: kill: (1107) - No such process
+killed after 6 s: 12 cell files, batch checkpoint present: 0
+PASS tR2: killed mid-batch, resumed with 2 threads == uninterrupted

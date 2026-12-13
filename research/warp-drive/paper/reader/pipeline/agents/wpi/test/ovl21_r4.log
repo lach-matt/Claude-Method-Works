@@ -1,0 +1,2 @@
+element (2,1) strip v xi [-7.9550, -6.9077] v [1.9625, 2.0375]: max|dF| 2.96e-47; Lambda by order (t, sigma, x): 0: 6.18e-37 1: 1.60e-33 2: 3.42e-30 3: 6.30e-27 4: 1.02e-23 (R >= 2.76, 1 s)
+resources {'cpu_s': 0.5, 'VmHWM_MB': 54.6, 'VmRSS_MB': 48.4}

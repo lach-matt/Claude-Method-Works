@@ -1,0 +1,18 @@
+{
+ "enclosure_ok": true,
+ "positive": true,
+ "on_seam": 0.125,
+ "far": 2.0,
+ "lipschitz_max": 0.9375000000000125,
+ "lipschitz_bound": 0.9375,
+ "continuity_ok": true,
+ "control_centre_caught": true,
+ "rounding_exact_bad": [
+  0,
+  0
+ ],
+ "rounding_ok": true,
+ "const_ok": true,
+ "pass": true
+}
+CPURUN rc 0 cpu_user 0.9 cpu_sys 0.1 wall 8.4 maxrss_MB 136

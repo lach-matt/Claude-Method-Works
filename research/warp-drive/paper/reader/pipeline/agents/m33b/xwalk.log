@@ -1,0 +1,38 @@
+ADD eq:iv5-2-a	paper/reader/proofs/P-G24b.md@4add0685:391	commutants of [Hin26a, §5.2.2–5.2.5], common form	a = w^-1 phi_1...phi_m chi_0(X|zeta|
+ADD lem:iv5-2-symbols	paper/reader/proofs/P-G24b.md@4add0685:401	[Hin26a] (5.39)-(5.43), (5.54), (5.57), (5.60), (B.38): the symbol decompositio
+ADD eq:iv5-2-leibniz	paper/reader/proofs/P-G24b.md@4add0685:405	[Hin26a] (5.39)-(5.43)	the identity and the definition of f
+ADD eq:iv5-2-iter	paper/reader/proofs/P-G24b.md@4add0685:515	[Hin26a] (5.47)-(5.48)	the estimate before the h^(1/2) iteration; text T41, variant
+ADD eq:iv5-2-adj	paper/reader/proofs/P-G24b.md@4add0685:545	[Hin26a] (5.49)-(5.50)	the adjoint pairing for L_h*, used in prop:iv5-2-1 (2), prop:
+ADD lem:iv5-6-transport	paper/reader/proofs/P-G24b.md@4add0685:754	[Hin26a] (5.77), the fundamental theorem of calculus for L_h, as an identity	
+ADD eq:iv5-6-transport	paper/reader/proofs/P-G24b.md@4add0685:762	[Hin26a] (5.77)	the integrated transport identity
+ADD lem:iv5-6-core	paper/reader/proofs/P-G24b.md@4add0685:790	[Hin26a] (5.70)-(5.78), the energy argument of Proposition 5.16	energy estimate fo
+ADD eq:iv5-6-core	paper/reader/proofs/P-G24b.md@4add0685:804	[Hin26a] (5.74), (5.76), (5.78)	the conclusion of lem:iv5-6-core
+ADD eq:iv5-6-core-1	paper/reader/proofs/P-G24b.md@4add0685:829	[Hin26a] (5.74)-(5.76)	the energy step
+ADD eq:iv5-6-core-2	paper/reader/proofs/P-G24b.md@4add0685:840	[Hin26a] (5.77)-(5.78)	the transport step
+ADD eq:iv6-1-3	paper/reader/proofs/P-G24b.md@4add0685:1118	[Hin26a] (B.28)	the dual estimate, displayed
+ADD eq:iv6-1-4	paper/reader/proofs/P-G24b.md@4add0685:1210	[Hin26a] (B.19)-(B.20), p. 89	the estimate with error term in H^(-M,(-M,-M)), by the 
+ADD eq:iv6-2-e1	paper/reader/proofs/P-G24b.md@4add0685:1281	[Hin26a] (B.34)	energy estimate near X_0 on M, forward
+ADD eq:iv6-2-e2	paper/reader/proofs/P-G24b.md@4add0685:1287	[Hin26a] (B.35)	energy estimate near X_0 on M, adjoint
+ADD eq:iv6-2-ap	paper/reader/proofs/P-G24b.md@4add0685:1433	[Hin26a] (B.41)	the a priori estimate of thm:iv6-2-1 at Sobolev order 1
+NOTE def:iv5-0-1 append | P-G24b: ∂_(z^μ) ∈ ρ_sf𝒱_3b by r⁻¹ ∈ ρ_sf C^∞ (P-G24b text T1)
+NOTE lem:iv5-0-2 empty | P-G24b: (c) proved: classes of ∇, □_g, δ*_g, δ_g (P-G24b text T2)
+NOTE lem:iv5-0-5 empty | P-G24b: δ_r < 1/5 added (P-G24b text T3)
+NOTE prop:iv5-1-3 append | P-G24b: (5.30) and (5.28) displayed (P-G24b texts T42, T43)
+NOTE prop:iv5-7-1 append | P-G24b: the estimates near Σ^♯ on the extended domain need lem:iv5-0-3 (a), (c), lem:iv5-0-4 and the bounds of the proof of prop:iv5-6-1 (P-G24b text T45)
+NOTE sec:iv5-2 empty | P-G24b: cut-off conventions (cut-offs positive on their support) and lem:iv5-2-symbols inserted (P-G24b text T4)
+NOTE prop:iv5-2-1 append | P-G24b: cut-offs defined; b_0, b_R, e from lem:iv5-2-symbols; adjoint pairing eq:iv5-2-adj; (5.47)–(5.48) and the iteration written out as eq:iv5-2-iter (P-G24b texts T5–T7, T41)
+NOTE prop:iv5-3-1 append | P-G24b: cut-offs defined (χ_K now supported in [0, 2δ_r)); symbols from lem:iv5-2-symbols (P-G24b texts T8–T10)
+NOTE prop:iv5-4-1 append | P-G24b: χ_R a cut-off; b_0, e₁, e₂ explicit (P-G24b texts T11–T12)
+NOTE prop:iv5-5-1 empty | P-G24b: χ₂, χ_K defined; b_0, e_R, e_T explicit (P-G24b texts T13–T14)
+NOTE prop:iv5-5-2 append | P-G24b: adjoint pairing cites eq:iv5-2-adj (P-G24b text T15)
+NOTE prop:iv5-5-3 append | P-G24b: adjoint pairing cites eq:iv5-2-adj (P-G24b text T16)
+NOTE cor:iv5-6-energy append | P-G24b: (i) allows k = 3 (P-G24b text T17)
+NOTE prop:iv5-6-1 append | P-G24b: second estimate of (1) needs ω supported at Σ^♯ (P-G24b text T19; counterexample in P-G24b §3); proof rewritten from lem:iv5-6-core, all four estimates and eq:iv5-6-1, every h ∈ (0, 1] (P-G24b text T20)
+NOTE thm:iv5-7-3 append | P-G24b: (b): continuity in τ from eq:iv5-6-core (P-G24b text T21); Cauchy problem via thm:std-bgp-development and thm:std-bgp-cauchy (5) (P-G24b text T22)
+NOTE def:iv6-0-2 empty | P-G24b: admissibility at complex σ only at R_out; admissible at real σ₀; admissible on a set, as in sec:i-a-1-4 (P-G24b text T23)
+NOTE prop:iv6-1-1 append | P-G24b: dual estimate displayed (eq:iv6-1-3), its strong sense with ℓ_1 above the threshold at R_out; shift and sink symbol defined; (B.20), (B.29), pp. 89–90 replaced by the pieces of ch. 20 and the proof of thm:i-c-4-3 (eq:iv6-1-4); uniformity on sets of admissible orders (P-G24b texts T24–T29)
+NOTE thm:iv6-2-1 append | P-G24b: (B.34)–(B.35) displayed (eq:iv6-2-e1, eq:iv6-2-e2); (B.36)–(B.37) as eq:iv5-fib on M; (B.38) symbols from lem:iv5-2-symbols, with 𝔛 = δ_r⁻¹ and χ_cf supported in [0, 4); (B.39)–(B.40) the forward and backward cone estimates, on {τ ≥ (0.75/10)T} and {τ ≥ (2.75/10)T}; (B.41) displayed (eq:iv6-2-ap) (P-G24b texts T30–T38, T44)
+NOTE thm:iv6-3-1 empty | P-G24b: uniformity clause refers to def:iv6-0-2 (P-G24b text T39)
+NOTE thm:iv6-4-1 empty | P-G24b: orders admissible on Θ_± and the middle sector (P-G24b text T40)
+NOTE prop:iv6-1-1 append | P-RI: index 0 by the relative index formula lem:iii-f1-3-1 (localisation at ztf and the Smith-form count rank = order of the zero of the determinant) and lem:iii-f1-2-4, through the invariant G of the proof of prop:iii-f1-3-3 (iii), with gamma_C deformed to 0 in the spectral family of box^C_b; counts at gamma_C = 1/h from lem:iv4-1-3 (a) and prop:np-10-54 (i) with multiplicity, at 0 from the componentwise free operator; replaces the sector argument and the use of [Mel93, Theorem 6.5] outside its hypotheses; theta_in -> vartheta_in and r_mid -> sans-serif r_mid in the rewritten sentence, and its R_in clause restricted to theta in {0, pi} (P-RI text 2)
+NOTE34 lem:iii-f1-3-1 empty | P-RI: s >= 2 added to the hypothesis (Steps 1-2 take the Mellin transform of an element of H^(s-2)_b, defined for weighted L^2 functions); its uses take s large (prop:iii-f1-3-3 (iii)) and s = 2 (prop:iv6-1-1) (P-RI text 3)

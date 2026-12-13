@@ -1,0 +1,50 @@
+**Lemma {#lem:iv4-1-1}** (The fibre algebra; [Hin26a, Lemmas 3.3–3.8] in dimension 4 + 1.) On each fibre, with G(c) < 0,
+B := g⁻¹ − (1 + e)G(c)⁻¹c♯ ⊗ c♯ is positive definite for e > 0, ℓ_(g,c,e)(ζ) of [[eq:s14-ell]] is B-self-adjoint for
+every ζ, and the characteristic polynomial of ½ℓ(ζ) is (ν − G(c)ζ_0)³ times the quadratic
+ν² − (3 − e)G(c)ζ_0ν + 2(1 − e)G(c)²ζ_0² + eG(c)G(ζ) of [Hin26a, (3.8)], where ζ = ζ_0 c + ζ′ with ζ′ ⊥ c. The
+consequences of these facts that the chapter uses from [Hin26a, Lemmas 3.3–3.8 and Corollary 3.6] are stated and
+proved in [[lem:iv4-1-causal]].
+
+*Proof.* The three statements are [[prop:np-10-13]] (i) at D = 5, with ⟨c, ζ⟩ = G(c)ζ_0. ∎
+
+**Lemma {#lem:iv4-1-causal}** (Positivity on causal covectors; the statements of [Hin26a, Lemma 3.5, Corollary 3.6 and
+Lemma 3.7] used in this chapter.) Let g be a Lorentzian inner product on a real vector space V of dimension D, with
+⟨·, ·⟩ and G taken with g⁻¹, let c ∈ V* be timelike, with the time orientation in which c is past timelike, let
+e ∈ (0, 1), and let ℓ := ℓ_(g,c,e) and B be as in [[eq:s14-ell]]. Fix a norm |·| on V*.
+
+(a) For every future causal ζ ≠ 0, ⟨c, ζ⟩ > 0 and B(ℓ(ζ)ω, ω) ≥ 2(1 − e)⟨c, ζ⟩B(ω, ω) for every ω ∈ V*. So ℓ(ζ) is
+B-positive definite, and ℓ(−ζ) = −ℓ(ζ) is B-negative definite.
+
+(b) For every ζ ≠ 0, G(ζ) − iℓ(ζ) is invertible on V* ⊗ ℂ.
+
+(c) There is C > 0 such that Cℓ(ζ)² + G(ζ) is B-positive definite for every ζ ≠ 0.
+
+(d) Let K be a compact set of such pairs (g, c) on V, e being fixed. There are c₁, c₂, C, ε > 0 such that for every
+(g, c) ∈ K, every ω ∈ V* and every ζ ∈ V*: B(ℓ(ζ)ω, ω) ≥ c₁|ζ|B(ω, ω) if |ζ − ζ′| ≤ ε|ζ| for some future causal ζ′,
+in particular if ζ is future causal; and B((Cℓ(ζ)² + G(ζ))ω, ω) ≥ c₂|ζ|²B(ω, ω).
+
+*Proof.* (a) Since c is timelike, c^⊥ is spacelike, so a causal ζ ≠ 0 is not orthogonal to c, and ⟨c, ·⟩ has no zero
+on the connected cone of future causal covectors. That cone contains −c, and ⟨c, −c⟩ = −G(c) > 0; so ⟨c, ζ⟩ > 0 there.
+As ℓ(ζ) is B-self-adjoint ([[prop:np-10-13]] (i)), its eigenvalues are real, and B(ℓ(ζ)ω, ω) is at least the least of
+them times B(ω, ω). By [[prop:np-10-13]] (i), with a := ⟨c, ζ⟩, the eigenvalues of ½ℓ(ζ) are a, D − 2 times, and the
+two roots of ν² − (3 − e)aν + 2(1 − e)a² + eG(c)G(ζ). Its discriminant is (1 + e)²a² − 4eG(c)G(ζ), at most
+(1 + e)²a² since G(c) < 0 and G(ζ) ≤ 0; so both roots are at least ½((3 − e)a − (1 + e)a) = (1 − e)a. Hence every
+eigenvalue of ℓ(ζ) is at least 2(1 − e)a > 0.
+
+(b) Let (G(ζ) − iℓ(ζ))ω = 0, and extend B sesquilinearly. B(ℓ(ζ)ω, ω) is real, ℓ(ζ) being real and B-self-adjoint, so
+the real and imaginary parts of B((G(ζ) − iℓ(ζ))ω, ω) = 0 give G(ζ)B(ω, ω) = 0 and B(ℓ(ζ)ω, ω) = 0. If ω ≠ 0, then
+G(ζ) = 0, so ζ or −ζ is future causal, and (a), applied to the real and imaginary parts of ω, gives B(ℓ(ζ)ω, ω) ≠ 0.
+So ω = 0.
+
+(c) is (d) with K := {(g, c)}.
+
+(d) The set F of the (g, c, ζ) with (g, c) ∈ K, |ζ| = 1 and ζ future causal for (g, c), that is G(ζ) ≤ 0 and
+⟨c, ζ⟩ ≥ 0, is compact, and ⟨c, ζ⟩ > 0 on it by (a); let 2c₀ be its minimum. The least eigenvalue of ℓ(ζ), a
+continuous function of (g, c, ζ), is at least 4(1 − e)c₀ on F by (a); so it is at least c₁ := 2(1 − e)c₀ on a
+neighbourhood of F, which for ε small contains, by compactness, every (g, c, ζ) with |ζ| = 1 and |ζ − ζ′| ≤ 2ε for
+some (g, c, ζ′) ∈ F. Homogeneity gives the first bound. For the second, let Γ_δ be the set of the (g, c, ζ) with
+(g, c) ∈ K, |ζ| = 1 and G(ζ) ≤ δ. On Γ_0, ζ or −ζ is future causal, so B(ℓ(ζ)²ω, ω) = B(ℓ(ζ)ω, ℓ(ζ)ω) ≥ c₁²B(ω, ω), by
+the first bound and the Cauchy–Schwarz inequality; by continuity and compactness this holds with ½c₁² in place of
+c₁² on Γ_δ, for some δ > 0. Let M be the maximum of |G(ζ)| over K × {|ζ| = 1}, and C := 2(M + 1)c₁⁻². Then
+Cℓ(ζ)² + G(ζ) ≥ (M + 1) − M = 1 on Γ_δ, and ≥ G(ζ) > δ off Γ_δ, ℓ(ζ)² being B-positive semidefinite. Homogeneity of
+degree 2 gives c₂ := min(1, δ). ∎

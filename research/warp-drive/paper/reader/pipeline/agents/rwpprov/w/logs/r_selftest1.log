@@ -1,0 +1,65 @@
+start 2026-12-12T21:56:02Z avail 10635MB: python3 selftest.py
+ok   config: the pilot refused against the production case digest -- config: store config of background prod:7e3031563bce9558462c30329dfc332f3e24cb2069d0ca8a9807a4ffc3f0884f / parameter digest 1d280788290fb734919526229db07e1898c907ee7a92201c0637954d2054fc20, expected prod:51bac7e8da23544268f2415448d5a0ff34828dcd1bb3bb6f467b96a3b2d235d3 / e725aa99f65f83b33d2b6c4a37959f6fbbbc1eb420905c6a7e4b46acfb963d13
+ok   config control: accepted with the pilot digest named
+ok   values: max of upper ends / min of lower ends over both meeting leaves, bit for bit -- {"let:L1": 10.94487576905804, "let:H2": 1.5350366619812144, "ax:Maleph": 0.1832263917618939, "ax:A_3_0": 22963.185750448363, "cpl:H_0": 0.07784095774846995, "cpl:Eo_0_1A": 0.2290435958168933, "cpl:T_lo": 0.9572091397641163, "cpf:F_0_0": 55.059836759919875, "cpf:F_3_par": 19722.086056889068}
+ok   values control: x strictly inside cell 200 reads cell 200 only
+ok   closed: a query on the face x = -7/8 meets both cells
+ok   closed: the lower corner of cell 200 meets its unwritten neighbours (refused) -- missing-leaf: chunk L00/c00060 not written
+ok   missing leaf: a box meeting cell 202 (chunk c00101 not written) is refused -- missing-leaf: chunk L00/c00101 not written
+ok   gap: a box in element (1, 1), which this store does not plan, is refused -- gap: part of the box (xi -8.517193231416234..-8.411832725141123, v 1.0..1.1) lies in no element of the store
+ok   tiling: the level-1 plan with 7 of 8 children is accepted with one hole
+ok   gap: a box inside the left-out child is refused (the interior parent is not read) -- gap: a hole of the cover (level 1, element (np.int64(2), np.int64(1)), box [[-0.18028342723846436, -0.000587165355682373], [0.4735177755355835, 0.5787690281867981], [-1.0, -0.9375]]) meets the box inside D^kappa
+ok   gap control: a box inside a present child reads the child (level 1), not the parent -- L1 5.47243788452902 levels [1]
+ok   interior control: with the level-1 plan the box is served from the children; the interior parent is not read -- F_3_par 9861.043028444534
+ok   interior: with the level-1 plan gone, cell 200 looks like a leaf and its interior-flagged record is refused -- interior: L00 cell 200: the cpf2 record is flagged interior but the plans make it a leaf
+ok   md5: a coupling sidecar registered under an unaccepted module md5 is refused -- md5: no sidecar of role cpl from an accepted module (registered: {'cpfm0': '58dc59e4080d7b688c0b69b41508a13d', 'cpf3': '58dc59e4080d7b688c0b69b41508a13d', 'cpf2': 'c097ac5a65143d1109d0bce12a11d4bf', 'cpl': '2367c21d000000000000000000000000', 'ax': 'f99b623619acc2a2b02d8f0e7ea0701b'})
+ok   md5 control: the ax sidecar (accepted) is still served from the same store
+ok   md5: a sidecar whose own meta names another module than the config is refused -- md5: sidecar cpl of L00/c00100 written by module 2367c21d000000000000000000000000, accepted ['2d86d7ddae457d524ffc2a8708bc6b09']
+ok   checksum: a chunk with one bit flipped is refused -- checksum: chunk L00/c00100 fails its checksum
+ok   checksum: a sidecar whose .sha256 was changed is refused -- checksum: sidecar ax of L00/c00100 fails its checksum
+ok   checksum control: the untouched chunk of the same store is served
+ok   binding: a rewritten chunk (consistent checksum) unbinds its old sidecars -- binding: sidecar cpl of L00/c00100 is bound to chunk bytes ddbf8c2d1b52, the chunk is e1ee4108b739
+ok   checksum: a level plan with one bit flipped is refused at load -- checksum: level plan /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpprov/w/test/plantamper/levels/L00.npz fails its checksum
+ok   tiling: a child shifted by 2^-24 off the bisection is refused -- plan: level 1 cell 3 is not a child of its parent's bisection
+ok   tiling: a cell refined twice is refused -- plan: cell (0, 200) refined twice
+ok   tiling control: the exact bisection is accepted
+ok   tiling: a level-0 grid with one cell widened is refused -- plan: element (2, 1) level 0: axis 1 intervals not contiguous
+ok   outward: from_uv's xi interval contains asinh(500 (u + 1)) (400-bit reference) at five u
+ok   outward control: the binary64 point map asinh((u + 1) 500) encloses it at none of the five
+ok   outward: from_chart agrees with the consumer's own chart map (to 1e-12, binary64 reference)
+ok   D^kappa: u = -1.9, v = 1 (tau_1 = -1.895 > u*) is proved outside
+ok   D^kappa control: u = -3, v = 1 is not declared outside
+ok   D^kappa: at u = u* exactly, v = 1/2 the corner is on the boundary and not declared outside
+ok   D^kappa: at u = u*, v = 0.6 (tau_1 = u* + 0.001) it is declared outside
+ok   labels: SlabStore pure is labelled PROVED, hybrid (with a FLOAT stub) FLOAT
+ok   missing leaf: a meeting leaf whose coupling sidecar is not written is refused -- missing-leaf: sidecar cpl of L00/c00100 not written
+ok   missing leaf control: the cpf2 sidecar of the same chunk is served
+ok   L4: a bound, computed, non-mock record of the accepted wpd/letters6 is served (max over the two leaves)
+ok   L4: a mock record is refused -- binding: L4 record of L00/c00100 is a mock
+ok   L4: records by another wpd.py is refused -- md5: L4 records by wpd.py 15288c29000000000000000000000000 / letters6 82e9bb8c5ded60f7282f8f649915e53c, accepted ['042da6c7cdcf7400e995ce37e05b01c0'] / ['82e9bb8c5ded60f7282f8f649915e53c']
+ok   L4: records by another letters6.py is refused -- md5: L4 records by wpd.py 042da6c7cdcf7400e995ce37e05b01c0 / letters6 00000000000000000000000000000000, accepted ['042da6c7cdcf7400e995ce37e05b01c0'] / ['82e9bb8c5ded60f7282f8f649915e53c']
+ok   L4: computed=False at a level the run computes is refused -- binding: L4 record of L00/c00100: computed=False against the run's levels [0]
+ok   L4: a record bound to other chunk bytes is refused -- binding: L4 record of L00/c00100 not bound to its chunk
+ok   L4: a store without WP-L4's install has no L4 to serve (refused) -- missing-leaf: the store has no L4 records (WP-L4 not installed)
+ok   gphi: p1A's element (1, 1) record is served with its stored G_rho -- 10.555642475458704
+ok   gphi: a record of another background (p1A's, placed in the tB2 pilot) is refused -- binding: gphi record of element (2, 1) of another background
+ok   gphi: a NaN G_rho is refused -- quantity: gphi record of element (1, 1): NaN in Grho
+ok   gphi: a record whose .sha256 does not match is refused -- checksum: gphi record of element (1, 1) fails its checksum
+ok   C_f: a record by the accepted phic is served
+ok   C_f: a record by another phic is refused -- md5: C_f record of element (1, 2) by phic ffffffff000000000000000000000000
+ok   C_f: an element without a record is refused (none exists anywhere for p1A yet) -- missing-leaf: cf record of element (2, 2) not written
+ok   K3: k3_sup over cells 200, 201 at (1e-5, 11/16, 1e-4) equals max of the stored k3_1A, psi_1A, psinu_1A -- 4048.1662569553923 5.503136487565808 81.46314609468781
+ok   K3 control: at theta = 5/8 the value differs from the stored k3_1A -- 5946.171578346001
+ok   K3: over the whole of D^kappa the pilot (element (2, 1) only) is refused -- gap: D^kappa is not inside the store's elements
+ok   K3: a theta not exact in binary64 is refused -- quantity: theta must be dyadic
+ok   holes (holeout): refined to level 2, 1 dropped child re-proved outside D^kappa, 0 kept as a hole
+ok   holes control: the cover with the outside child dropped is accepted over D^kappa -- 2890 leaves
+ok   holes (holeboth): refined to level 2, 1 dropped child re-proved outside D^kappa, 1 kept as a hole
+ok   holes: the same chain with one inside child also dropped is refused -- gap: 1 holes of the cover meet D^kappa
+ok   holes control: the whole-domain cover of p1A's level 0 is accepted -- 2880 leaves
+ok   holes: with one inside cell removed the plan loads with exactly one kept hole
+ok   holes: a point at the centre of the removed inside cell is refused -- gap: a hole of the cover (level 0, element (1, 1), box [[-0.9999668598175049, -0.6210607886314392], [-1.0, -0.789497435092926], [-1.0, -0.875]]) meets the box inside D^kappa
+ok   holes: the whole-domain reader (K3, H) refuses the cover with an inside hole -- gap: 1 holes of the cover meet D^kappa
+selftest: 61 checks, 0 failed
+CPURUN rc 0 cpu_user 1.6 cpu_sys 0.1 wall 5.4 maxrss_MB 78
+end 2026-12-12T21:56:07Z rc 0

@@ -1,0 +1,3 @@
+2026-12-11T22:59:37Z start (11829 MB available): python3 wpd.py init pilot/s2 --mode prov --seed 2 --chunk 16 --batch 16
+init /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpd/pilot/s2: mode prov, background prov:793bdecf317ae033a859a00e69dad856, level 0: 4096 cells kept of 4096, 256 chunks
+2026-12-11T22:59:37Z end rc=0

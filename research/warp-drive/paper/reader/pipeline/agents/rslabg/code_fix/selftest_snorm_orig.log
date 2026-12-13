@@ -1,0 +1,12 @@
+integrals.py from /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rslabg/code/integrals.py
+PASS S-norm one-ulp first column u*=-2 weight 1 n=64 depth 0: upper bound  slack o 1.365e-03 i 5.290e-03
+PASS S-norm one-ulp first column u*=-2 weight 1 n=64 depth 1: upper bound  slack o 2.237e-01 i 5.290e-03
+PASS S-norm one-ulp first column u*=-2 weight 1 n=64 depth 2: upper bound  slack o 3.234e-01 i 5.290e-03
+FAIL S-norm one-ulp first column u*=-2: slack does not grow with the line depth  o ['1.365e-03', '2.237e-01', '3.234e-01'], i ['5.290e-03', '5.290e-03', '5.290e-03']
+PASS S-norm one-ulp first column u*=-11/10 weight 1 n=64 depth 0: upper bound  slack o 1.250e-03 i 5.677e-03
+PASS S-norm one-ulp first column u*=-11/10 weight 1 n=64 depth 1: upper bound  slack o 2.233e-01 i 5.677e-03
+PASS S-norm one-ulp first column u*=-11/10 weight 1 n=64 depth 2: upper bound  slack o 3.231e-01 i 5.677e-03
+FAIL S-norm one-ulp first column u*=-11/10: slack does not grow with the line depth  o ['1.250e-03', '2.233e-01', '3.231e-01'], i ['5.677e-03', '5.677e-03', '5.677e-03']
+selftest_snorm FAILED S-norm one-ulp first column u*=-2: slack does not grow with the line depth, S-norm one-ulp first column u*=-11/10: slack does not grow with the line depth in 10.8 s
+RUSAGE cpu 2.5 s wall 11.5 s maxrss 58 MB
+rc 1

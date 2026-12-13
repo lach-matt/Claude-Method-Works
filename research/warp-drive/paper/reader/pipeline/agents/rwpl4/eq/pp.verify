@@ -1,0 +1,6 @@
+level 0: 720 cells, 360 chunks, 1 complete and consistent
+gphi element (2,1): not written
+360 chunk files or gphi elements not written: the summary below is over what is written
+case 1A: over 2 leaf cells meeting D^kappa: K3 <= 4048.17 (L 3791.25, threshold 21332.03), k3^psi <= 5.50314, k3^psi(nu) <= 81.4631  [run not finished: partial]
+verify: 0 problems
+[run.py] rc 0 cpu 0.2 s (user 0.2 sys 0.0) maxrss 42 MB wall 0 s

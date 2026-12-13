@@ -1,0 +1,101 @@
+You are R-WP-CPL, an independent line-by-line reader for the reader's edition of the mathematics paper "Five-Dimensional
+Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes". A builder, WP-CPL, has built per-cell enclosures of
+the couplings ℳ_(m,ϰ), ℳ_m and ℋ_m (m ≤ 3), the ten entries of WPE's bulk matrix 𝔅 per case, the lower ends of Ē_o and
+Ē_i, √cΩ̂³, |T|, λ_M and K_rec^r at 𝔥 = 0, as three functions (`couplings`, `bulk`, `both`) that WP-D's `addq` adds to
+the jets pass's store without recomputing the letters. Its main claims:
+- each quantity is an outward end at every point of the cell (P1 phase reduction, P2 the axis, P3 reality and parity,
+  P4 the families reduce to at most 20 columns, P5 eigenvalue bounds, P6 the bulk matrix as an identity of forms from
+  rem:tl5-hf-blocks, P7 child ∩ parent, P8 K_rec^r monotone);
+- every enclosure contains every point value it was tested against (408 rows at V0x's four tightest cells, a test
+  point, the pilot cell and its children, the real production case of (1, D_A));
+- WPE's budget of 0.199 % per input is met at half-width 2^-10 by 30 of 34 quantities and by all at 2^-11.4, but not at
+  WP-D's K₃ rule (2^-9);
+- the full covers would cost 10^4 to 10^5 CPU-h, two to three orders of magnitude beyond this machine, unless the
+  refinement follows each cell's own budget or the three loose bulk blocks get a tighter bound;
+- ℱ_(m,ϰ) (WPE's tightest input), ℳ′, ℋ′, ℱ′, 𝒜^Ξ, ℳ^ℵ, a_C^ℵ, max|D̂Z|, max|D̂²Z| and 𝔯₀ are not built, so the ℵ1 row is
+  not packaged;
+- finding 2: the true div 𝒵 carries b̂∂_x z̲, which the formula in rem:tl5-hf-blocks omits (an author question);
+- finding 3: production and provisional backgrounds differ in the m = 3 couplings by up to 0.34 %, beyond WPE's budget.
+Your job is to find out whether these claims are true, whether the enclosures are of the text's quantities, and
+whether the modules are safe to run on the jets pass's long-run store. Nothing WP-CPL says counts until you have checked
+it.
+
+- Working directory: /home/user/Claude-Method-Works/research/warp-drive/paper/reader/, branch ccr-af9edcf6-9a60sz,
+  HEAD 34d94fec. Absolute paths. Scratchpad /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad,
+  written S/ below. Work in S/rwpcpl/ only.
+
+WHAT YOU READ.
+- The report: notes/reports/WP-CPL.md (md5 c97fdb08; the builder's hand-back text, saved and rewrapped by the
+  coordinator, content identical). WP-CPL's task: S/brief_wpcpl.txt. Its working log: S/wpcpl/NOTES.md.
+- The code: S/wpcpl/ (W below): code/cpl.py 6ed29f61, code/cplmod.py 9b03fb52, code/cplcheck.py 6fa4d77d,
+  code/selftest.py 2c5cac80, code/bfloat.py d59245cf, code/pin.py, code/prec*.py, code/prodtest.py, code/val936.py,
+  ref/mex/rig/mexact.py bab9e174, wpd.py (R-WP-D's fixed copy, 1477e3e6), logs/, pilot/. The md5s are in report §10.
+- What it builds on: notes/reports/WPE.md, WPE-K.md and their reviews in notes/reviews/ (the 0.199 % budget, WPE-K §8
+  Lemma 3 and Lemma 8, the per-cell budgets); notes/reports/WPF.md, WPP.md, SCOPE-R.md; notes/reports/WP-D.md (R-WP-D's
+  fixed copy) and notes/reviews/R-WP-D.md; S/wpdp/ (the long run's code, wpd.py 1477e3e6) read only.
+- The text: chapters/87-ten-l5.md (md5 134adfed): def:tl5-hf-blocks (about 3837) and rem:tl5-hf-blocks, the weights
+  z and z̲ where they are defined, |T| (4219), eq:tl5-hf-lambda, √cΩ̂³ (4268), eq:tl5-hf-k (4156), def:tl5-hf-triples
+  (4189), lem:tl5-hf-recovery (4216), lem:tl5-hf-fields, K_rec^r (8443-8444), def:tl5-hfxi-terms (about 10052),
+  lem:tl5-hfxi-couplings, eq:tl5-hfxi-recursion.
+
+CHECK:
+1. The quantities: that each enclosed quantity is the text's, with the text's norm (operator norm into the family over
+   the 5·7^m real words of length m+1, the Euclidean family norm, on families with only a ϰ-component; ℋ_m's sum; the
+   bulk blocks' largest eigenvalue on 𝒮_p and the off-diagonal operator norms in the frame norm). A different norm or
+   a different family is an M finding even if the enclosure holds.
+2. The proofs P1-P8, line by line against the code: P1 (the rotation is an isometry of ĝ fixing T, E₀, E₁, K₁₂, K₃₄
+   and acting orthogonally on the rest; the norms invariant; z, z̲ invariant), P2 (the ρ substitution, rho_plan's exact
+   checks, that the jets' remainder covers the composed range), P3, P4 (the Gram matrix through M⁻¹, M diagonal at
+   phase 0, the column lists), P5 (the λ′/(1 ∓ ε) bound, the 2×2 reduction, Gershgorin), P6 (the assembly from the
+   remark's four lines and the change to (w₊, w₋, ξ_∥, Ψ)), P7 (the binding conditions), P8 (the two derivative signs).
+3. Finding 2: adjudicate it against the text. Where does the text define z̲, and does it depend on x? Is the remark's
+   formula for div 𝒵 wrong, or do the evaluator's weights (ref/final3_s<seed>.json) differ from the text's? Say which,
+   with the line, and what it changes (the report gives 1.5e-6 relative in B_3_3).
+4. Independence of the checks: whether mexact and bfloat compute from the definitions independently of cpl.py (the
+   family-index error of finding 1 was caught that way: could a shared error survive?). Rerun the selftest (30 checks)
+   in a copy and confirm each negative control fails for the right reason. Rerun one row group of §3.1 and one bulk
+   check of §3.2 if each costs under about 300 CPU-s.
+5. The budgets: the k(b) figures and the 30-of-34 and 2^-11.4 claims against W/logs/precv_*.log; the caveats (x = −0.5
+   only; 27 sampled points against box corners). Is "met at 2^-10" a measurement, an estimate, or unproved elsewhere in
+   x? Label it.
+6. Affordability: the 146,713 count (S/wpek/r/cov_*_x1.npz), the basis of 10^4-10^5 CPU-h (100 x-cells per sub-box,
+   not measured), and whether WPE and WPE-K require a uniform 0.199 % or allow each cover cell its own budget (Lemma 3;
+   R-WPE-K). Say what the cheapest route to the budget is and what it would cost, as far as the records allow.
+7. Finding 3: check the 0.34 % against W/logs/final/prodtest.log, and whether it means provisional enclosures cannot
+   stand in for production ones.
+8. The modules on the long run's store: cplmod's PIN against S/wpdp/runs/p1A/config.json's engine record; that addq
+   writes only sidecars and can never damage a chunk; the parent binding; cplcheck as the reader-side check (try a
+   mutant sidecar); the command lines of report §5 (env, NAME, timing after DONE.json, repeat until "0 chunks
+   written"). NEVER run addq or anything else on S/wpdp/runs/p1A or write into S/wpdp/: test on copies of W/pilot/
+   (11 MB) in S/rwpcpl/. Do not copy p1A (its block cache is 0.4 GB).
+9. What is not built: confirm that WPE's tightest input ℱ_(0,ϰ) is missing, so the rates cannot be proved from this
+   pass alone; check the list in report §9 against WPE's, WPF's and SCOPE-R's inputs.
+10. Costs (§6): spot-check against the logs; the labels computed, FLOAT and estimated.
+
+DELIVER a review at S/reader/reviews/R-WP-CPL.md. Findings graded M (a quantity other than the text's, a bound that
+does not hold, a test that does not prove what it claims, a false figure, a hazard to other processes or to the store,
+a FLOAT labelled proved), m (a gap or mislabel that changes no bound) or n (wording); each with file and line, what is
+wrong, and the fix. A fixed copy of the report at S/rwpcpl/WP-CPL.fixed.md if needed; code changes in a copy under
+S/rwpcpl/code_fix/ with the affected tests rerun. Verdict: CONFIRMED, CONFIRMED WITH THE FIXED COPY (and fixed code), or
+NOT CONFIRMED with what would settle it. Say plainly whether the modules are safe to run on the long run's store, and
+with which command lines.
+
+RULES.
+- Edit no repository file and commit nothing. Never write in the repository root. Do not read method/, drive/,
+  extracted/ or recovered/. Never use the Workflow tool; spawn no subagents. Never push to GitHub.
+- S/wpcpl/, S/wpdp/, S/wpd/, S/rwpd/, S/wpl4/, S/wpek/, S/bsolv/, S/prodprep/ and every other agent's directory are
+  read only; copy what you need into S/rwpcpl/. Never signal a process you did not start. In particular never touch the
+  reference rerun (PID 9455, or its successor named in S/wpdp/logs/switch.log), the hand-over script S/wpdp/switch.sh,
+  the jets pass's workers under S/wpdp/runs/p1A once they start, or WP-L4's jobs.
+- Every job: begin with "echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj;", nice 19,
+  OMP_NUM_THREADS=OPENBLAS_NUM_THREADS=MKL_NUM_THREADS=1, PYTHONDONTWRITEBYTECODE=1, one at a time, under 2.5 GB (check
+  VmHWM), started only if "free -m" shows more than 4,000 MB available, background commands with an explicit timeout
+  under 100 minutes. The machine is loaded (the reference and the jets pass take most of it), so your jobs run slowly:
+  keep them small. Costs in CPU-seconds. Free disk is about 5 GB and the long runs need it: keep your files under 200 MB.
+- Keep notes in S/rwpcpl/NOTES.md as you go; the container restarts without warning. Run "date -u" before writing any
+  time.
+- Refer to the author as they/them. Plain prose, no AI language.
+
+HAND BACK once, when the review is written, with: the verdict; the findings by grade, one line each; whether the
+modules are safe to run on the long run's store; the review's path and md5, and the fixed copy's if any. If a write to
+S/reader/reviews/ is refused, put the whole review in your hand-back text instead.

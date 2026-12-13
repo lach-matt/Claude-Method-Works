@@ -1,0 +1,2 @@
+21:04:58 start EVV0x avail 11740: sh /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/ev/run1.sh 1 -2.0 1e-05 0.6875 0.03 3e-4 0.99 WV0x WL2_XROWS=1 WPE_PHI=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/r/phi_1A_V0x.npz WPE_PHIMODE=tau
+TIME cpu_user 102.4 cpu_sys 2.3 wall 183 maxrss_MB 1056 rc 0

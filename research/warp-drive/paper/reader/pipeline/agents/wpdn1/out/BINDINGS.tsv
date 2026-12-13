@@ -1,0 +1,58 @@
+output	md5	written by (md5)	inputs (md5)
+out/dev_s1_n17/x00.pkl	d083c38bb18da235e39d3700f8f6b6f1	code/dev_n1.py (7112c01a7184e19424568d3ab09090ec)	out/ricci_sym.pkl (69a5702330dba6d11cff3914cfff72a8); seed 1 x 0.995734176295034521 N 40 h 0.05 K 4 nout 5
+out/dev_s1_n17/x01.pkl	ca83ce6e209e6ff8b5630101417925d7	code/dev_n1.py (7112c01a7184e19424568d3ab09090ec)	out/ricci_sym.pkl (69a5702330dba6d11cff3914cfff72a8); seed 1 x 0.961825643172819070 N 40 h 0.05 K 4 nout 5
+out/dev_s1_n17/x02.pkl	16b2538c77f9a1676a2450a51cf2ad09	code/dev_n1.py (7112c01a7184e19424568d3ab09090ec)	out/ricci_sym.pkl (69a5702330dba6d11cff3914cfff72a8); seed 1 x 0.895163291355062322 N 40 h 0.05 K 4 nout 5
+out/dev_s1_n17/x03.pkl	9eb6de82c1edfb00067ff15c16903ffb	code/dev_n1.py (7112c01a7184e19424568d3ab09090ec)	out/ricci_sym.pkl (69a5702330dba6d11cff3914cfff72a8); seed 1 x 0.798017227280239503 N 40 h 0.05 K 4 nout 5
+out/dev_s1_n17/x04.pkl	6c1c14466b33d9b73f601cf8f4d02cac	code/dev_n1.py (7112c01a7184e19424568d3ab09090ec)	out/ricci_sym.pkl (69a5702330dba6d11cff3914cfff72a8); seed 1 x 0.673695643646557211 N 40 h 0.05 K 4 nout 5
+out/dev_s1_n17/x05.pkl	4edf4963fdbfc088622b278c00df390f	code/dev_n1.py (7112c01a7184e19424568d3ab09090ec)	out/ricci_sym.pkl (69a5702330dba6d11cff3914cfff72a8); seed 1 x 0.526432162877355800 N 40 h 0.05 K 4 nout 5
+out/dev_s1_n17/x06.pkl	93fc241a53ed21db37cbdecd5d942586	code/dev_n1.py (7112c01a7184e19424568d3ab09090ec)	out/ricci_sym.pkl (69a5702330dba6d11cff3914cfff72a8); seed 1 x 0.361241666187152948 N 40 h 0.05 K 4 nout 5
+out/dev_s1_n17/x07.pkl	fd5f2695965bb9617baa1bb805783170	code/dev_n1.py (7112c01a7184e19424568d3ab09090ec)	out/ricci_sym.pkl (69a5702330dba6d11cff3914cfff72a8); seed 1 x 0.183749517816570331 N 40 h 0.05 K 4 nout 5
+out/dev_s1_n17/x08.pkl	94d0f426895b1a9921697668f9c16b1c	code/dev_n1.py (7112c01a7184e19424568d3ab09090ec)	out/ricci_sym.pkl (69a5702330dba6d11cff3914cfff72a8); seed 1 x 2.275692431508564963 N 40 h 0.05 K 4 nout 5
+out/dev_s1_n17/x09.pkl	d28b9c019d51c524d8a383f16b1e5d69	code/dev_n1.py (7112c01a7184e19424568d3ab09090ec)	out/ricci_sym.pkl (69a5702330dba6d11cff3914cfff72a8); seed 1 x -0.18374951781657033 N 40 h 0.05 K 4 nout 5
+out/dev_s1_n17/x10.pkl	eab0523c8d5aa286478318b858490acc	code/dev_n1.py (7112c01a7184e19424568d3ab09090ec)	out/ricci_sym.pkl (69a5702330dba6d11cff3914cfff72a8); seed 1 x -0.36124166618715294 N 40 h 0.05 K 4 nout 5
+out/dev_s1_n17/x11.pkl	11deab568fd4e01ac7e003d0bc07f5e7	code/dev_n1.py (7112c01a7184e19424568d3ab09090ec)	out/ricci_sym.pkl (69a5702330dba6d11cff3914cfff72a8); seed 1 x -0.52643216287735580 N 40 h 0.05 K 4 nout 5
+out/dev_s1_n17/x12.pkl	b806f3c42913b1d823cbafee0cfd543d	code/dev_n1.py (7112c01a7184e19424568d3ab09090ec)	out/ricci_sym.pkl (69a5702330dba6d11cff3914cfff72a8); seed 1 x -0.67369564364655721 N 40 h 0.05 K 4 nout 5
+out/dev_s1_n17/x13.pkl	ead3b95076da8be9aed35621aa2a6134	code/dev_n1.py (7112c01a7184e19424568d3ab09090ec)	out/ricci_sym.pkl (69a5702330dba6d11cff3914cfff72a8); seed 1 x -0.79801722728023950 N 40 h 0.05 K 4 nout 5
+out/dev_s1_n17/x14.pkl	dc26a980507dbc2b3da99e926a71b088	code/dev_n1.py (7112c01a7184e19424568d3ab09090ec)	out/ricci_sym.pkl (69a5702330dba6d11cff3914cfff72a8); seed 1 x -0.89516329135506232 N 40 h 0.05 K 4 nout 5
+out/dev_s1_n17/x15.pkl	1ecacbbbe539492ec165a690bbc7b06e	code/dev_n1.py (7112c01a7184e19424568d3ab09090ec)	out/ricci_sym.pkl (69a5702330dba6d11cff3914cfff72a8); seed 1 x -0.96182564317281907 N 40 h 0.05 K 4 nout 5
+out/dev_s1_n17/x16.pkl	db4327cbe26920885c2f0957f4a52b3c	code/dev_n1.py (7112c01a7184e19424568d3ab09090ec)	out/ricci_sym.pkl (69a5702330dba6d11cff3914cfff72a8); seed 1 x -0.99573417629503452 N 40 h 0.05 K 4 nout 5
+out/dev_s1_slice/x0.pkl	f722e26336f0a92abc3f4862d830eb59	code/dev_n1.py (7112c01a7184e19424568d3ab09090ec)	out/ricci_sym.pkl (69a5702330dba6d11cff3914cfff72a8); seed 1 x 0.0125 N 40 h 0.05 K 4 nout 5
+out/dev_s1_slice/x1.pkl	ed8de0fd3f5d3a9d96c5cdbc8478084e	code/dev_n1.py (7112c01a7184e19424568d3ab09090ec)	out/ricci_sym.pkl (69a5702330dba6d11cff3914cfff72a8); seed 1 x 0.025 N 40 h 0.05 K 4 nout 5
+out/dev_s1_slice/x2.pkl	2a00c8f50ea3ae7e35046dcf5276833c	code/dev_n1.py (7112c01a7184e19424568d3ab09090ec)	out/ricci_sym.pkl (69a5702330dba6d11cff3914cfff72a8); seed 1 x 0.0375 N 40 h 0.05 K 4 nout 5
+out/dev_s1_slice/x3.pkl	e2112fda11b852e11eb58bda01565552	code/dev_n1.py (7112c01a7184e19424568d3ab09090ec)	out/ricci_sym.pkl (69a5702330dba6d11cff3914cfff72a8); seed 1 x 0.05 N 40 h 0.05 K 4 nout 5
+out/dev_s1_slice/x4.pkl	8ae7b590102c2f6fbbbca3d5ffba0a21	code/dev_n1.py (7112c01a7184e19424568d3ab09090ec)	out/ricci_sym.pkl (69a5702330dba6d11cff3914cfff72a8); seed 1 x 0.0625 N 40 h 0.05 K 4 nout 5
+out/dev_s1_slice/x5.pkl	e402b2ad4bf28c476eb5d7ccd92dd946	code/dev_n1.py (7112c01a7184e19424568d3ab09090ec)	out/ricci_sym.pkl (69a5702330dba6d11cff3914cfff72a8); seed 1 x 0.075 N 40 h 0.05 K 4 nout 5
+out/dev_s1_slice/x6.pkl	3b890fa16159125ff4aaf59c2f509cfa	code/dev_n1.py (7112c01a7184e19424568d3ab09090ec)	out/ricci_sym.pkl (69a5702330dba6d11cff3914cfff72a8); seed 1 x 0.0875 N 40 h 0.05 K 4 nout 5
+out/dev_s1_slice/x7.pkl	02a86bc3c06786fc201724d254727f87	code/dev_n1.py (7112c01a7184e19424568d3ab09090ec)	out/ricci_sym.pkl (69a5702330dba6d11cff3914cfff72a8); seed 1 x 0.1 N 40 h 0.05 K 4 nout 5
+out/dev_s2_n9/x00.pkl	b54dabe7a75f8121e4551cd2d3aebedc	code/dev_n1.py (7112c01a7184e19424568d3ab09090ec)	out/ricci_sym.pkl (69a5702330dba6d11cff3914cfff72a8); seed 2 x 0.984807753012208059 N 40 h 0.05 K 4 nout 5
+out/dev_s2_n9/x01.pkl	fd446d335c64ce5ff7fa63fa6d0c8046	code/dev_n1.py (7112c01a7184e19424568d3ab09090ec)	out/ricci_sym.pkl (69a5702330dba6d11cff3914cfff72a8); seed 2 x 0.866025403784438646 N 40 h 0.05 K 4 nout 5
+out/dev_s2_n9/x02.pkl	a4b7391fe899efc3bab816ebe1dd627f	code/dev_n1.py (7112c01a7184e19424568d3ab09090ec)	out/ricci_sym.pkl (69a5702330dba6d11cff3914cfff72a8); seed 2 x 0.642787609686539326 N 40 h 0.05 K 4 nout 5
+out/dev_s2_n9/x03.pkl	52ea12c945b3a6a0df201c5b9ceb7c9a	code/dev_n1.py (7112c01a7184e19424568d3ab09090ec)	out/ricci_sym.pkl (69a5702330dba6d11cff3914cfff72a8); seed 2 x 0.342020143325668733 N 40 h 0.05 K 4 nout 5
+out/dev_s2_n9/x04.pkl	222c943ea97d33f6d351748e8c976c70	code/dev_n1.py (7112c01a7184e19424568d3ab09090ec)	out/ricci_sym.pkl (69a5702330dba6d11cff3914cfff72a8); seed 2 x 2.275692431508564963 N 40 h 0.05 K 4 nout 5
+out/dev_s2_n9/x05.pkl	d942ddf4ec639e6be584c011b79ed84b	code/dev_n1.py (7112c01a7184e19424568d3ab09090ec)	out/ricci_sym.pkl (69a5702330dba6d11cff3914cfff72a8); seed 2 x -0.34202014332566873 N 40 h 0.05 K 4 nout 5
+out/dev_s2_n9/x06.pkl	88c668b01406f94db38c176fa330e8ca	code/dev_n1.py (7112c01a7184e19424568d3ab09090ec)	out/ricci_sym.pkl (69a5702330dba6d11cff3914cfff72a8); seed 2 x -0.64278760968653932 N 40 h 0.05 K 4 nout 5
+out/dev_s2_n9/x07.pkl	1e1c83c22b6ee5ae1f92ca673660102e	code/dev_n1.py (7112c01a7184e19424568d3ab09090ec)	out/ricci_sym.pkl (69a5702330dba6d11cff3914cfff72a8); seed 2 x -0.86602540378443864 N 40 h 0.05 K 4 nout 5
+out/dev_s2_n9/x08.pkl	e9b1b43bf3a6d0d16bea5d0fcb87bbab	code/dev_n1.py (7112c01a7184e19424568d3ab09090ec)	out/ricci_sym.pkl (69a5702330dba6d11cff3914cfff72a8); seed 2 x -0.98480775301220805 N 40 h 0.05 K 4 nout 5
+out/b6_pilot.json	453efdbf734a4e4b90f58c819b4c2e84	code/b6.py (4b32b991fdfe9205961f49dc4e35ab6f at run)	case /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/bsolv/s2A_dd/tab_30_z.pkl (8b1fa491b49e873acbad1f6ab17f2f5a); 9 dev files (md5s in the json)
+out/b6_pilot_assembled.json	e2116ed393063f31f0ff77e8a5e13d1d	code/assemble.py (a35dafbb91abded61049ab232be961f5)	out/b6_pilot.json (453efdbf734a4e4b90f58c819b4c2e84)
+out/b6_s1A.json	767875656ebe3dfbbc0e7c633ca7a1cc	code/b6.py (4b32b991fdfe9205961f49dc4e35ab6f at run)	case /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/prodprep/run_s1A/out (a9c98c1523842281c351d7647805a5c0); 17 dev files (md5s in the json)
+out/b6_s1A_assembled.json	81625e56ccd2ac8ee1910b923166a1a6	code/assemble.py (a35dafbb91abded61049ab232be961f5)	out/b6_s1A.json (767875656ebe3dfbbc0e7c633ca7a1cc)
+out/b6_s1A_slice.json	0a9c3e9f2d9b0682c772aad06d5da53f	code/b6.py (4b32b991fdfe9205961f49dc4e35ab6f at run)	case /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/prodprep/run_s1A/out (a9c98c1523842281c351d7647805a5c0); 8 dev files (md5s in the json)
+out/b7_pilot.json	6f79168e96c4305bc77371f075f87776	code/b7.py (f1184c88ede68188355c0c550f755620 at run)	case /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/bsolv/s2A_dd/tab_30_z.pkl (8b1fa491b49e873acbad1f6ab17f2f5a); out/ricci_full.pkl (edc10b4f295a575a50d430893f118eff)
+out/b7_s1A.json	02442deaca810c2366c56816b02eeaf3	code/b7.py (f1184c88ede68188355c0c550f755620 at run)	case /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/prodprep/run_s1A/out (a9c98c1523842281c351d7647805a5c0); out/ricci_full.pkl (edc10b4f295a575a50d430893f118eff)
+out/xi_tan_s1A.json	38d0fd6b43c3f4d453268efbcad6b8b0	code/xi_tan.py (afc887d239bc68c3ebbd6823c8672037 at run)	out/b6_s1A.json (767875656ebe3dfbbc0e7c633ca7a1cc)
+out/ricci_sym.pkl	69a5702330dba6d11cff3914cfff72a8	code/ricci_sym.py (fb9e5ada408769ec7e80b062d511e73a)	
+out/ricci_full.pkl	edc10b4f295a575a50d430893f118eff	code/b7.py ricci_funcs (cache; sympy, no inputs)	
+out/t2_conv_40.pkl	d2193862f7fadbdbb0c59d1f27122788	code/dev_n1.py (convergence test before the production)	settings in the file name and its .log
+out/t2_conv_56.pkl	66229a8ffb679750f4f4a69fdb7f3b43	code/dev_n1.py (convergence test before the production)	settings in the file name and its .log
+out/t_conv_24_0.025.pkl	0a717a12c4bd32e5799e60296c4f8eff	code/dev_n1.py (convergence test before the production)	settings in the file name and its .log
+out/t_conv_32_0.025.pkl	01f61b453b25c6b4af7c984e0df9d6bc	code/dev_n1.py (convergence test before the production)	settings in the file name and its .log
+out/t_conv_32_0.05.pkl	92e3e8a977837efe0f219f356fa017fd	code/dev_n1.py (convergence test before the production)	settings in the file name and its .log
+out/t_conv_40_0.025.pkl	03b913de1104fc3f52357a8645705335	code/dev_n1.py (convergence test before the production)	settings in the file name and its .log
+out/t_conv_40_0.05.pkl	dd10c2a5e298e6753f93f5e5ac464d13	code/dev_n1.py (convergence test before the production)	settings in the file name and its .log
+out/t_conv_40_0.05b.pkl	a0a52520ddf48b109bc7c1748d9b570d	code/dev_n1.py (convergence test before the production)	settings in the file name and its .log
+out/t_conv_56_0.05.pkl	22e6cc3c07727381388b4398c93ac45a	code/dev_n1.py (convergence test before the production)	settings in the file name and its .log
+out/b6_selftest.log	e471aa07f4abf021c4ad9fa8feb4a50c	selftest log	
+out/b7_selftest.log	16115f105b7c6e2c832f1904d4c10981	selftest log	
+out/dev_selftest.log	a1cbf4736f58ef67551cd4e068726c21	selftest log	
+out/ghat_selftest.log	951e76ade5fade30d1e38f50dfcd7f7c	selftest log	

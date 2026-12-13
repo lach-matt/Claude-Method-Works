@@ -1,0 +1,73 @@
+start 2026-12-13T07:19:19Z avail 9262MB: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpf2/code/seta0.py --selftest
+{
+ "T1_outward_rounding": {
+  "intact": true,
+  "broken_detected": true,
+  "ok": true
+ },
+ "T2a_base_C00_p2": {
+  "intact": false,
+  "broken_detected": true,
+  "ok": false
+ },
+ "T2b_base_C10_p3": {
+  "intact": false,
+  "broken_detected": true,
+  "ok": false
+ },
+ "T3a_ce0_y_meets_provider": {
+  "mine": [
+   0.00014528864617095554,
+   0.0001452886480707135
+  ],
+  "provider": [
+   "0x1.30b11becfa219p-13",
+   "0x1.30b140834f1aap-13"
+  ],
+  "width_rel": 1.3075749490300017e-08,
+  "ok": true
+ },
+ "T3b_weight_yh": {
+  "intact": true,
+  "broken_detected": true,
+  "ok": true
+ },
+ "T3c_factor_T": {
+  "intact": true,
+  "broken_detected": true,
+  "ok": true
+ },
+ "T4_cinf0_formula": {
+  "intact": true,
+  "broken_detected": true,
+  "ok": true
+ },
+ "T5a_n0_cover": {
+  "intact": true,
+  "one_removed_detected": true,
+  "ok": true
+ },
+ "T5b_query_cover": {
+  "intact": true,
+  "one_removed_detected": true,
+  "ok": true,
+  "cells": 15
+ },
+ "T6_n0_sup_probe": {
+  "intact": true,
+  "broken_detected": true,
+  "ok": true
+ },
+ "T7_bindings": {
+  "good": true,
+  "wrong_digest": true,
+  "other_cells": true,
+  "s1_mismatch": true,
+  "ok": true
+ },
+ "PASS": false,
+ "code_md5": "7a34f2e40af87b4fe912f7d7d4db98b7",
+ "text_md5": "102eaeba528380ac7603eeddbef2c08b"
+}
+JOBRUN rc=1 cpu_s=1.2 user_s=1.1 sys_s=0.1 maxrss_MB=75 wall_s=8
+end 2026-12-13T07:19:27Z rc=1

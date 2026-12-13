@@ -1,0 +1,43 @@
+[job] start 2026-12-12T17:16:32Z avail 12819 MB: python3 -I /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpgf/scripts/diag_g.py 2 2 64
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpgf/tree/code/eng/tmk.py:436: RuntimeWarning: overflow encountered in exp
+  fmax = rup(np.exp(hi) / math.factorial(K + 1), 10)  # hi is _hull3's outward-rounded upper end: exp(hi) >= max
+element (2,2) grid (9, 9, 8) cell 64 box t [-0.8990683555603027, -0.69940584897995] sigma [-0.09992587566375732, 0.10004293918609619] x [-1.0, -0.875]
+== original blend
+[orig] cell_jets N=3: 40.7 CPU-s; diag {'ncells': 1, 'strip_cells': 3, 't_poly': 13.901598488, 't_blend': 26.807070285, 't_seed': 0.01698199500000186}
+   neighbour (1, 1): weight max|centre| 0 max rad 1.5e-13 (value: |c| 0 rad 2.22e-16)
+      KEPT: its chart t' [0.7133, 0.9252] sigma' [1.644, 1.855]; max|G' jet centre| {'R': '442', 'm': '161', 'n': '440', 'W': '989', 's': '479'}
+   neighbour (1, 2): weight max|centre| 132 max rad 513 (value: |c| 0.5 rad 0.5)
+      KEPT: its chart t' [0.7133, 0.9252] sigma' [-0.09993, 0.1]; max|G' jet centre| {'R': '0.000335', 'm': '0.00543', 'n': '0.00792', 'W': '0.000823', 's': '0.000839'}
+   neighbour (2, 1): weight max|centre| 0 max rad 1.5e-13 (value: |c| 0 rad 2.22e-16)
+      KEPT: its chart t' [-0.8991, -0.6993] sigma' [1.644, 1.855]; max|G' jet centre| {'R': '8.93e+26', 'm': '7.14e+28', 'n': '1.86e+28', 'W': '1.81e+27', 's': '4.72e+21'}
+   F_R value [-3.17038e+06, 3.17039e+06] rad 3.17e+06
+   F_m value [-6.84545e+07, 6.84545e+07] rad 6.85e+07
+   F_n value [-2.58071e+07, 2.58071e+07] rad 2.58e+07
+   F_W value [-4.41549e+06, 4.41549e+06] rad 4.42e+06
+   F_s value [-0.651284, 0.624649] rad 0.635
+   R^2 value hull [-1.00514e+13, 1.00514e+13]  -> recip refuses
+   recip refused: operand hull [-1.00514e+13, 1.00514e+13] (c0 27.8535, spread 1.005e+13)
+   last pow before it: p = -2.5, input hull [1.91942e+06, 2.52994e+06] c0 2.22468e+06, output hull [8.26712e-17, 1.88262e-16] c0 1.35466e-16
+[orig] gphi_cells REFUSED after 159.9 CPU-s: TMK recip: range contains 0
+     phic.py:1069 in gphi_cells: Sd = Side(Fs, Ut[sel], Xt[sel], N, side, mutant=mutant)
+     phic.py:73 in __init__: C = CH.Chart(F, Ut, Xt, N, side=side)
+     che.py:174 in __init__: iR2 = Rsq.recip()
+     bjet.py:169 in recip: f0 = self.c[0]; r0 = f0.recip()
+     diag_g.py:29 in rec_w: return _rec(self)
+     tmk.py:419 in recip: assert np.all((lo > 0) | (hi < 0)), 'TMK recip: range contains 0'
+== fixed blend (gffix.install all)
+[fix] cell_jets N=3: 24.6 CPU-s; diag {'ncells': 1, 'strip_cells': 1, 't_poly': 14.092755443000016, 't_blend': 10.445502719999979, 't_seed': 0.046001294000006965, 'gf_dropped': 2}
+   neighbour (1, 1): weight max|centre| 0 max rad 1.5e-13 (value: |c| 0 rad 2.22e-16)  -> dropped/zero
+   neighbour (1, 2): weight max|centre| 132 max rad 513 (value: |c| 0.5 rad 0.5)
+      KEPT: its chart t' [0.7133, 0.9252] sigma' [-0.09993, 0.1]; max|G' jet centre| {'R': '0.000335', 'm': '0.00543', 'n': '0.00792', 'W': '0.000823', 's': '0.000839'}
+   neighbour (2, 1): weight max|centre| 0 max rad 1.5e-13 (value: |c| 0 rad 2.22e-16)  -> dropped/zero
+   F_R value [5.03293, 5.52235] rad 2.05e-05
+   F_m value [-0.02407, -0.00952056] rad 9.8e-05
+   F_n value [-0.00971894, 0.00192329] rad 7.26e-05
+   F_W value [-0.324403, -0.315062] rad 4.26e-05
+   F_s value [-0.0165566, -0.0100785] rad 2.65e-05
+   R^2 value hull [25.211, 30.4961]  -> recip ok
+[fix] gphi_cells: 111.4 CPU-s; Gmax per |J| [0.042823319294616594, 0.1720083310222416, 0.6379457048089253, 2.610631385848402]
+gffix.residue_cells: residue 2 genuine 1 per neighbour {(1, 1): (1, 0), (1, 2): (0, 1), (2, 1): (1, 0)}
+
+[job] end 2026-12-12T17:22:11Z rc 0 cpu 336.8 s wall 340 s VmHWM(maxrss) 731 MB

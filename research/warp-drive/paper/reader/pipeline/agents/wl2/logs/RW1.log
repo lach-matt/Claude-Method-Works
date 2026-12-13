@@ -1,0 +1,2 @@
+19:06:02 start RW1 avail 11615: sh /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/ev7/rc7w.sh RW1 0.625,0.6875,0.75 0.99,0.9,0.8 WPE_PHI=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpe/r1/phi_1A_c2p.npz
+TIME cpu_user 387.3 cpu_sys 2.0 wall 1185 maxrss_MB 1057 rc 0

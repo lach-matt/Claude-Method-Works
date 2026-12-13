@@ -1,0 +1,1 @@
+[[sec:tl5-hfphi]] bounds the Lie derivatives of the residual in the frame of its components ([[lem:tl5-hfphi-residual]]).

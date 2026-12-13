@@ -1,0 +1,76 @@
+--- a/chapters/87-ten-l5.md
++++ b/chapters/87-ten-l5.md
+@@ -6013,6 +6013,29 @@
+ ℒ_(∂_γ) A on the leaf through γ_ω(v), and by the two comparisons above; the rest of each proof holds as written. For
+ (c), |f| ≤ |X| |Y| ≤ 𝔴₀^(r_X + r_Y) |X|₀ |Y|₀ ≤ max(1, 𝔴₀)⁶ |X|₀ |Y|₀. ∎
+ 
++The numbers α, β, ρ are fixed face by face, with no condition on how they vary with the face, and so are the forms of
++[[lem:tl5-hfj-face]] (b); so a function of t formed with them, such as 𝔵_r(t) or a supremum over Σ₁(t, v*) of a function
++of the point formed with C_S^E, need not be measurable. From here on the integral of a function F ≥ 0 over an interval
++of t or over a face is its upper integral: the least integral, possibly +∞, of a measurable function G ≥ F. A least one
++exists, as the infimum of a sequence of such functions whose integrals tend to the infimum of all of them is one. For a
++measurable F it is the integral of F, as F is such a G and every such G has at least its integral. It has three
++properties. (i) It is monotone in F and in the interval or the face, positively homogeneous and subadditive, as a
++measurable G ≥ F is one on a smaller set as well and G₁ + G₂ ≥ F₁ + F₂ when G₁ ≥ F₁ and G₂ ≥ F₂. (ii) If f is measurable
++and f ≤ F, then ∫ f ≤ ∫ F, as ∫ f ≤ ∫ G for every measurable G ≥ F. (iii) If f, g ≥ 0 are measurable and f ≤ F g, then
++∫ f ≤ (∫ F²)^(1/2) (∫ g²)^(1/2); and (∫ (F₁ + F₂)²)^(1/2) ≤ (∫ F₁²)^(1/2) + (∫ F₂²)^(1/2) for F₁, F₂ ≥ 0. For let H, H₁
++and H₂ be measurable functions at least F², F₁² and F₂² with the least integrals; then f ≤ H^(1/2) g and (F₁ + F₂)² ≤
++(H₁^(1/2) + H₂^(1/2))², and the inequalities of Cauchy–Schwarz and of Minkowski for these measurable functions give
++both. The proofs above and below use these integrals in no other way: at each t they bound the integral over a face of a
++measurable function through suprema over the face and integrals over it of measurable functions, or through (iii), and
++they integrate the bound over t by (ii) and expand it by (i); 𝒮 is monotone, subadditive and positively homogeneous by
++(i) and (iii); and constants are compared through their integrands at each t, by (i). In the argument of the proof of
++[[prop:tl5-hf-linear]] with a function s ≥ 0 that need not be measurable, as in route (𝔯) of [[def:tl5-hff-constants]],
++the bulk is the integral of a measurable function whose positive part f satisfies f ≤ e^(−φ) 2Ω̂² s (√e_o + √c √e_i).
++Then f is the sum of f √e_o/(√e_o + √c √e_i) and f √c √e_i/(√e_o + √c √e_i), both put 0 where e_o = e_i = 0, which are
++measurable and at most e^(−φ) 2Ω̂² s √e_o and e^(−φ) 2Ω̂² s √c √e_i; and (iii) on the faces Σ₁(t, b′) and Σ₂(a′, t) and
++(ii) in t bound their integrals by Y times the two terms of 𝒮, as there. So the statements above and below hold as
++written with these integrals.
++
+ In what follows, C_S, C_(S,0), C₁, C_(1,ϱ), C_(1,0), C_(0,0) and their variants of [[sec:tl5-hfg]] and [[sec:tl5-hfs]],
+ and at level four 𝔵_r(t), 𝔱_r(t), 𝔪(t) and [𝔳^(2r)]_t, denote either the merged constants or those formed by
+ [[lem:tl5-hft-face]], that is with 6 C_(E,r)² in place of 6 C_(S³)² 𝔭_r (so 258 C_(E,3)² in place of 258 C_(S³)² 𝔭₃ in
+@@ -9909,8 +9932,9 @@
+ the rates is a condition at each point, which a verification on the cells of a covering establishes
+ ([[lem:tl5-hfxi-rates]]). The flux δ_w of the data may be carried as a budget of its own, and it is bounded by the data
+ on N ([[lem:tl5-hfxi-data]]). And of the functions υ, 𝔲₀, 𝔲₁, 𝔲_M and 𝔫 the theorems use their continuity and nothing
+-more ([[lem:tl5-hfxi-choices]]). Of these, the first, the fifth, the sixth and part (c) of the fourth name
+-[[thm:tl5-hfpsi4]] and [[thm:tl5-hfpsi]]; they hold for [[thm:tl5-hftheta4]] and [[thm:tl5-hftheta]] in the forms of
++more, and for N = 4 the weight 𝔲_M may also be a function of τ₁ alone, constant on each of finitely many intervals
++([[lem:tl5-hfxi-choices]]). Of these, the first, the fifth, the sixth and part (c) of the fourth name [[thm:tl5-hfpsi4]]
++and [[thm:tl5-hfpsi]]; they hold for [[thm:tl5-hftheta4]] and [[thm:tl5-hftheta]] in the forms of
+ [[lem:tl5-hfxi-theta]], where the number 𝔰₁ is free and its conditions may be verified from the same bounds, and the
+ others concern objects common to all the theorems. No earlier statement changes. The notation is that of
+ [[sec:tl5-hfpsi]] and, for the constants with index Θ, of [[sec:tl5-hftheta]].
+@@ -10256,7 +10280,9 @@
+ continuity on D̄ and the ranges they state (υ > 0, or υ ∈ [1/7, 7] for N ≥ 6; 𝔲₀, 𝔲₁ and 𝔲_M positive; 𝔫 ∈ [0, 1]), and
+ nothing more. In particular these hypotheses hold for functions fixed before the constants are evaluated that are
+ continuous on D̄ and, on each of finitely many closed cells covering D̄, multilinear in coordinates of the cell, with
+-values at the vertices of the cells in these ranges.
++values at the vertices of the cells in these ranges. For N = 4 these proofs hold as well with 𝔲_M any positive function
++of τ₁ alone that is constant on each of finitely many intervals: it is used only on the faces Σ₁(t, v*), on which
++τ₁ = t, and there it is constant.
+ 
+ *Proof.* The function υ enters through [[lem:tl5-hfr-rec]], [[lem:tl5-hfr-fam]] and [[lem:tl5-hfr-low]]: at each point p
+ at which a bound is formed they are applied with the number υ(p), and they hold for every number υ > 0,
+@@ -10274,9 +10300,17 @@
+ suprema there (the proofs of [[lem:tl5-hfa-c1]] and [[lem:tl5-hfj-face]] use nothing else of them), and that the
+ functions of the point formed with them are bounded, as the suprema in the definitions of the constants need; these need
+ not be continuous (𝔣₂^(o,j) and 𝔣₂^(i,j) of [[lem:tl5-hfj-conv]] are formed with 𝔫 by a choice at each point), and no
+-step uses their continuity. No step differentiates these functions or bounds their differences. Finally, a function that
+-is multilinear on a cell takes at each point of the cell a convex combination of its values at the vertices, so it lies
+-in every interval that contains these. ∎
++step uses their continuity. No step differentiates these functions or bounds their differences. The integrals over t of
++the functions of t formed with these functions are upper integrals (the paragraph after [[lem:tl5-hft-face]]), which ask
++nothing of them. For N = 4, 𝔲_M enters only through [[lem:tl5-hfe-face]] (c), which the proof of [[thm:tl5-hfe]] applies
++at each t with 𝔲 = 𝔲_M, and through the factors 𝔱_(3,0)(t; 𝔲_M) and 𝔱_(3,1)(t; 𝔲_M) of 𝔜^l_(1,t) and 𝔜′^l_(1,t), which
++the later constants and the option ∘ of [[lem:tl5-hfomega-mixed]] keep unchanged; (c) at t, its proof and these two
++suprema take 𝔲 only at the points of Σ₁(t, v*), the term on S_t carrying no weight. If 𝔲_M is a positive function of τ₁
++alone that is constant on each of finitely many intervals, it equals on Σ₁(t, v*) its value 𝔲_M(t) at τ₁ = t; so (c) at
++t holds with 𝔲_M, being (c) for the constant function 𝔲_M(t), and the two suprema are those formed with that constant.
++And 𝔲_M and 𝔲_M⁻¹ are bounded, as they take finitely many values, which is what the bounds of the functions of the point
++formed with 𝔲_M need. Finally, a function that is multilinear on a cell takes at each point of the cell a convex
++combination of its values at the vertices, so it lies in every interval that contains these. ∎
+ 
+ **Lemma {#lem:tl5-hfxi-theta}** (The theorems with index Θ evaluated from bounds.) Let N = 4 or N ≥ 6, let the setting
+ and the choices other than 𝔰₁ be those of [[thm:tl5-hftheta4]] (N = 4) or of [[thm:tl5-hftheta]] (N ≥ 6), let k₃ and

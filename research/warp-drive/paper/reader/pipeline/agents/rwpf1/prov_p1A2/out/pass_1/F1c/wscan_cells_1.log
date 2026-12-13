@@ -1,0 +1,38 @@
+wscan cells_1 start 2026-12-13T05:48:28Z; store /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpf1/store/p70; provider md5s {"wpfrun.py": "903f8356c5afaf8c388aacef948c2df7", "pb/portrun.py": "73617f076ad5cd0e4599156585d915a5", "pb/entry_pi2.py": "00cf51e51fca596e41db6b491f2a2199", "wpf.py": "4fd16db7850157e5f783616fa8306663", "code.md5": "1eed17529ea52e89d727bd8305c99c3a", "storeprov.py": "3fa407903b7e16d4c2aa5f4a57b0c172", "sufix.py": "1e28e98a1c9f49a634948463b029c1dc", "wscan.py": "09ebb797ddb03202741eeba33bce4d3c"}
+meta: s1 0.00011636501258745998 (the dump k_s1) store digest {'digest': '58ae48a0959506fff3b7f2a3c633e9aed5201de31608619de59379956d1b116e', 'n_files': 75, 'incomplete': 0}
+s1 0.000116365 x^psi 0.000660442 x^psi_q 0.0115641; providers: s1 FLOAT (s1 8586222425339459/73786976294838206464 from the dump (k_s1) (the evaluator's letters use HMAX >= s1)); xpsi FLOAT (x R22 at the case's x); xpsiq FLOAT (1 - 1/fx = x R22T3); alphaA FLOAT (store /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpf1/store/p70 (production (1, D_A)), hybrid: stub where the store refuses); varpi FLOAT (store /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpf1/store/p70 (production (1, D_A)), hybrid: stub where the store refuses); aA1 FLOAT (store /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpf1/store/p70 (production (1, D_A)), hybrid: stub where the store refuses); aA7 FLOAT (store /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpf1/store/p70 (production (1, D_A)), hybrid: stub where the store refuses)
+C_(E,0)(y)^2 in [1.452883874713e-04, 1.452886536785e-04], C_(E,0)(y^h)^2 in [2.297315987662e-04, 2.297318724734e-04] (y0 = 1.000000e+10, y1 = 1.000000e+05, y0h = 1.000000e+08); 0s
+cover: 16384 cells, jets + tier2 + terms 346s; If max 0.07194, Ih max 0.07194; branch B (f) on 100.0% of cells; u0 (upper) min/median/max 1.12/1.62/2.07
+face tables: 169 candidate forms x (f, h), 256 slabs x 128 thresholds, 56s; 11 forms selected
+  refine 0: 16384 cells, 2 hot pieces, 5 hot cells, best piece bound exp(4.2542); 2s
+  refine 1: 16419 cells, 2 hot pieces, 5 hot cells, best piece bound exp(4.2284); 9s
+  refine 2: 16454 cells, 2 hot pieces, 45 hot cells, best piece bound exp(4.2072); 16s
+  refine 3: 16753 cells, 2 hot pieces, 173 hot cells, best piece bound exp(4.1869); 31s
+  refine 4: 17906 cells, 2 hot pieces, 1030 hot cells, best piece bound exp(4.1743); 69s
+  refine 5: 24928 cells, 2 hot pieces, 6110 hot cells, best piece bound exp(4.1707); 272s
+  refined face tables: 24928 cover cells, 277s
+Pi face tables (C_1^Pi n = 1 and Gamma at u0): 24928 cover cells, s_u = 0.125, 867s; status FLOAT
+EntryAleph built: 24928 cover cells, su (old tables) 0.125, cpu 206s, wall 1565s, VmHWM 431 MB
+bracket (b7, k_dir^Lambda) at s_u = 2: max log10 1.0010; 28 cover cells within 0.3 decades (the seam set)
+ported tables: 11 forms, s_u 0.125 (k_dir) / 0.125 (k_dir^Lambda in the u1 rule), Sigma^Pi proved on 22.0% (k_dir) / 22.0% (k_dir^Lambda) of 24928 cover cells; 16s
+RW_DIAG v2: with varpi lower clamped at 0, Sigma^Pi on 1.0000 of cover cells (served 1.0000, stub 1.0000); unclamped 0.2199
+RW_DIAG /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpf1/prov_p1A2/out/pass_1/F1c/diag_p70_P2.npz: 24928 cover cells; inL 0.2199; stub share alphaA 1.0000 varpi 0.2199; inL on served nan, on stub 0.2199
+  cinf refine 0: 844 cells, s_rho 6.24464e+10
+  cinf refine 1: 956 cells, s_rho 4.77825e+10
+  cinf refine 2: 1068 cells, s_rho 4.36653e+10
+  cinf refine 3: 1180 cells, s_rho 4.13701e+10
+  cinf refine 4: 1292 cells, s_rho 3.97598e+10
+  cinf refine 5: 1404 cells, s_rho 3.86413e+10
+  cinf refine 6: 1516 cells, s_rho 3.79386e+10
+  cinf refine 7: 1628 cells, s_rho 3.73447e+10
+  cinf refine 8: 1740 cells, s_rho 3.69716e+10
+  cinf refine 9: 1852 cells, s_rho 3.66681e+10
+  cinf refine 10: 1964 cells, s_rho 3.64695e+10
+  cinf refine 11: 2076 cells, s_rho 3.63031e+10
+  cinf refine 12: 2188 cells, s_rho 3.61848e+10
+  cinf refine 13: 2300 cells, s_rho 3.60783e+10
+  cinf refine 14: 2412 cells, s_rho 3.60049e+10
+  cinf refine 15: 2524 cells, s_rho 3.59022e+10
+  cinf refine 16: 2636 cells, s_rho 3.58554e+10
+cand choice: su2 0.125 W 4926889489375.928710938 (log10 12.692573) at [[-0.0539, -0.0234], [0.8125, 0.875], [0.9375, 1.0]] seam False; W_seam 1246287039269.7532 W_off 4926889489375.929; CrL2 max 0.002781; inL 0.220; cpu 11.7s
+DONE wscan cells_1 cpu 218s (build 206s) wall 1653s VmHWM 453 MB

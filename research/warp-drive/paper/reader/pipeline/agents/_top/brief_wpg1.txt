@@ -1,0 +1,65 @@
+You are WP-G1, a builder for the reader's edition of the mathematics paper "Five-Dimensional Vaidya Black Holes as
+High-Frequency Limits of Vacuum Spacetimes". For case (1, D_A), Appendix C's closing chain (H) reads upper ends that G,
+the slab machinery, must form from the jets pass p1A's store, and several have no producer. Your task is G's side:
+(a) task 5 of SCOPE-P's builders' list (notes/reports/SCOPE-P.md, the reader's fixed copy, §4 and §7.3; review
+notes/reviews/R-SCOPE-P.md): G's m1 adapter, i.e. WPF's per-cell forms evaluated on G's cells with the store's letters
+(G's fifteen per-cell inputs and CP0, CP00, R-WP-PROV m1), and the 𝔣 port with Ω̂ enclosed per cell; and (b) the row
+constants G must produce and nothing yet does (R-WP-PROV's "What is missing", item 5; WPH §1.2's table in
+notes/reports/WPH.md): r_Mρ, r_M0, C_ρε, c_εM, and R_ρ, R₀ on proved inputs instead of FLOAT ones. R₀ and r_M0 decide
+η₀^♯ = min(𝔰₁/2, (r/2)/(R₀ + r_M0), 𝔰₁/(4s_η0)) at the rows that matter (WP-PROV §8), and the data checks (S-DATA, being
+built now by WP-DN0 and WP-DN1) compare against η₀^♯ and ε^♯; so these are on the critical path.
+
+WHAT EXISTS (read the reports before the code): SLAB-G (notes/reports/SLAB-G.md: the slab machinery, 𝔯 on τ-slabs, the
+split form ϱR_ϱ + η₀R₀), WPP (notes/reports/WPP.md: G's evaluator, §1.3's monotonicity, validation nodes), WPF
+(notes/reports/WPF.md: the per-cell forms), WPH (notes/reports/WPH.md §1.2, which names the text's sites: 𝔯_w at
+87:4621, 𝔯_M^u at 87:7197–7199, ε^ℵ at 87:6486), WP-PROV and R-WP-PROV (the provider, the store's letters, the run
+plan; the frozen provider S/prov_p1A with README.txt and code.md5), WP-AX and R-WP-AX (WPF's per-cell inputs enclosed;
+S/axmod_p1A), WP-CPL, WP-L4, WP-CPF2 (the couplings, Λ₄, ℱ), P-SLABTXT (𝔲_M per slab). The text: chapters/87-ten-l5.md
+by grep and line range (87:5825–5826 for 𝔣₀, 𝔣₁; 87:6398 for 𝔣₂'s branch), never whole. WP-PROV2, still running, is
+patching F's, W-L2's and G's consumers in its own copy S/wpprov2/prov_p1A2 (to read one exact 𝔰₁^Ξ from a file) and
+H's binding (hbind, h_conv): read S/wpprov2/NOTES.md first, do not duplicate that work, and write your code as modules
+with a documented interface that plugs into the provider at the named hook points, so that integration after both of
+you finish is a mechanical step; list those hook points in your report.
+
+THE TASK.
+1. m1 adapter and 𝔣 port, as SCOPE-P §7.3 task 5 specifies, with its reader's checks built in: 𝔣₀, 𝔣₁ against
+   87:5825–5826; 𝔣₂'s branch decided by outward bounds or 𝔣₂ itself taken (87:6398), Ω̂ enclosed per cell; monotonicity;
+   a selftest against WPP's evaluator values at the validation nodes, and a negative control that must fail.
+2. The row constants r_Mρ, r_M0, C_ρε, c_εM and R_ρ, R₀ as enclosures (upper ends) from the store, each traced to the
+   text's definition with its line, with C_(∞,ϱ), C_(∞,0) taken from F's side where WPH says so (if F's producer does not
+   exist yet, take them as a named input and say so; WP-F1, another builder starting now in S/wpf1/, builds s_ρ, s_η0 and
+   F's C_∞ family). If a definition in the text does not determine a constant, say so with the line, rather than choose.
+3. Test on the store's complete chunks, copied read only from p1A into your directory (an .npz whose sha256 equals its
+   .sha256), and on WP-PROV's 46-chunk copy where useful; measure CPU and memory; give the cost on the full store and
+   after a refinement.
+4. Write the run procedure for the post-pass stage (after p1A's DONE.json and the installs, R-WP-GF §8 and R-WP-PROV's
+   steps), with the exact commands, inputs bound by md5 to one store digest and one 𝔰₁, outputs, and checks.
+
+DELIVER a report at S/reader/reports/WP-G1.md (what was built, each selftest's result, the values on the partial store
+labelled PROVED, computed, FLOAT or estimated, the hook points, cost, the run procedure, what waits and on what, what
+is left open), the code under S/wpg1/code/ with a code.md5, outputs under S/wpg1/out/, and notes in S/wpg1/NOTES.md as
+you go (the container can restart without warning; the notes must let a fresh instance resume).
+
+RULES.
+- Working directory /home/user/Claude-Method-Works/research/warp-drive/paper/reader/, branch ccr-af9edcf6-9a60sz.
+  Absolute paths. Scratchpad S = /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad.
+  Work in S/wpg1/ only; write the report to S/reader/reports/.
+- p1A is live. NEVER run wpd.py, worker.sh, wpd_run.sh or any program of the run against S/wpdp/runs/p1A, never take or
+  release a claim there, never touch its STOP file, never write anything under S/wpdp/. You may list its files, read its
+  logs and config, and copy complete chunks and element records into S/wpg1/. Never touch S/bsolv/s1C_r.
+- Edit no repository file and commit nothing. Never write in the repository root. Do not read method/, drive/,
+  extracted/ or recovered/. Never use the Workflow tool; spawn no subagents. Never push to GitHub. Never run git fetch.
+- Every other agent's directory is read only (S/wpdp/, S/prov_p1A/, S/wpprov2/, S/wpf1/, S/wpi/, S/wpe2/, S/k3dec/,
+  S/wpdn0/, S/wpdn1/, S/scopep/, S/rscopep/ and the rest); copy what you need into S/wpg1/. Never signal a process you
+  did not start: never touch the reference rerun (PID 14955, solver_qd_fix), p1A's workers (worker.sh PIDs 11211 and
+  11213 and their children), or another agent's jobs.
+- Every job: begin with "echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj;", nice 19,
+  OMP_NUM_THREADS=OPENBLAS_NUM_THREADS=MKL_NUM_THREADS=1, PYTHONDONTWRITEBYTECODE=1, one at a time, under 2.5 GB (check
+  VmHWM), started only if "free -m" shows more than 4,000 MB available, background commands with an explicit timeout
+  under 100 minutes, about four CPU-hours in all. All four cores are busy and many agents run jobs, so yours run slowly;
+  costs in CPU-seconds. Keep your files under 400 MB.
+- Run "date -u" before writing any time. Refer to the author as they/them. Plain prose, no AI language.
+
+HAND BACK once, when the report is written, with: what was built (files and md5s); each selftest; the row constants on
+the partial store, labelled; the hook points; the cost and the run procedure in brief; what waits; what is left open;
+the report's path and md5. If a write to S/reader/reports/ is refused, put the whole report in your hand-back text.

@@ -1,0 +1,11 @@
+1477e3e67e2d9cec31da0fd2adf4995b  fix/wpd_fix.py
+49dbfa589cdfe8d4cbb898a2b7e0b284  wpd4/wpd.py
+dfb8bd63bc82750a91ee786b263dc202  fix/worker_fix.sh
+0d51f5e838de81a95b31021bc2004606  wpd4/run/worker.sh
+82e9bb8c5ded60f7282f8f649915e53c  wpd4/l4/letters6.py
+1871c3b74fdd4bd7de196cbdbe73f8f2  wpd4/l4/phic_fast.py
+1871c3b74fdd4bd7de196cbdbe73f8f2  ../rphif/code_fix/phic.py
+5ddaf2fa9aef5f14f74062d3a3324c2d  fix/wpd_run_fix.sh
+5ddaf2fa9aef5f14f74062d3a3324c2d  wpd4/run/wpd_run.sh
+8a6186b3de9030ba258a7198634813c2  patch/wpd.py.diff
+f61c375eba593a4817f01edf86ab1af4  patch/worker.sh.diff

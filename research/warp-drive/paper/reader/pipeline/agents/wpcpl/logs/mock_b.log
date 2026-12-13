@@ -1,0 +1,14 @@
+2026-12-12T00:45:36Z start (12741 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpl/wpd.py addq /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpl/pilot/mock cplb /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpl/code/cplmod.py bulk
+cplmod: cell failed (TMK pow: range reaches 0); written as +inf / 0
+cplmod: cell failed (TMK pow: range reaches 0); written as +inf / 0
+cplmod: cell failed (TMK pow: range reaches 0); written as +inf / 0
+cplmod: cell failed (TMK pow: range reaches 0); written as +inf / 0
+cplmod: cell failed (TMK pow: range reaches 0); written as +inf / 0
+cplmod: cell failed (TMK pow: range reaches 0); written as +inf / 0
+cplmod: cell failed (TMK pow: range reaches 0); written as +inf / 0
+cplmod: cell failed (TMK pow: range reaches 0); written as +inf / 0
+cplmod: every cell of the chunk failed
+2026-12-12T00:45:37Z end rc=1
+2026-12-12T00:45:59Z start (12716 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpl/wpd.py addq /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpl/pilot/mock cplb /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpl/code/cplmod.py bulk
+extra cplb was written by a module of md5 56de70228abcd3fc4e62846d15d1f07b; this one is 6f335139eb3135d1724171623e40da6b
+2026-12-12T00:45:59Z end rc=1

@@ -1,0 +1,38 @@
+74a75,77
+>     if b is None:                       # R-PHI-F: the R^-1 form failed on some cell
+>         nc = a.c.rad.shape[-1]
+>         return a, np.zeros(nc, bool)
+180c183,186
+<             iR = R.recip(); iR2 = mul(iR, iR); irho_b = smul(mul(iR2, iR2), math.sqrt(72.0))
+---
+>             try:                            # R-PHI-F n: either reciprocal may fail; min fails only if both do
+>                 iR = R.recip(); iR2 = mul(iR, iR); irho_b = smul(mul(iR2, iR2), math.sqrt(72.0))
+>             except AssertionError:          # the TMK of R reaches 0 on some cell: the R^4 form everywhere
+>                 irho_b = None
+184a191,192
+>             if irho_a is None and irho_b is None:
+>                 raise AssertionError('TMK recip: range contains 0 (both forms of rho^-1)')
+388a397,400
+>                 if Sd.mutant == 'ball_scramble':    # R-PHI-F negative control: the stacked columns read cell-major
+>                     Lmid[k][wid[k][w], :, c] = np.broadcast_to(m_, (8 * nc,)).reshape(nc, 8).T
+>                     Lrad[k][wid[k][w], :, c] = np.broadcast_to(r_, (8 * nc,)).reshape(nc, 8).T
+>                     continue
+1732a1745,1749
+>         # R-PHI-F m: the one figure that sees a fault in the Ball path itself is fast / full; at these thin cells it is
+>         # within 4e-6 of 1 (the lemma orders neither way), so require it within 1e-3 at every k
+>         near = max(abs(r - 1.0) for r in rat + ratw) <= 1e-3
+>         say('  fast / full within 1e-3 of 1 at every k: %s' % near)
+>         ok &= near
+1736a1754,1765
+>         # R-PHI-F m: a control in the new path (drop_q5 acts in stage 2 and is decided at k1, where no Ball word enters):
+>         # the stacked Ball words stored cell-major instead of q-major must be rejected
+>         say('  negative control (ball_scramble, deep = 2, must be rejected):')
+>         scr = run('ball_scramble', deep=2)
+>         goods, tights = contains(scr)
+>         rs = [float(scr[k]['Gmax'].max() / full_[k]['Gmax'].max()) for k in range(4)] + \
+>              [float(scr[k]['Gw'].max() / full_[k]['Gw'].max()) for k in range(4)]
+>         nears = max(abs(r - 1.0) for r in rs) <= 1e-3
+>         say('  scrambled / full Gmax %s, Gw %s; rejected: %s' % (' '.join('%.6f' % r for r in rs[:4]),
+>                                                              ' '.join('%.6f' % r for r in rs[4:]),
+>                                                              not (goods and tights and nears)))
+>         ok &= not (goods and tights and nears)

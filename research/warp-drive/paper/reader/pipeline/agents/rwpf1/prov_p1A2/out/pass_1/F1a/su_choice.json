@@ -1,0 +1,17 @@
+{
+"W": 4926889489375.929,
+"chosen_by": "sufix.choose: least W over 19 constants of /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpf1/prov_p1A2/out/pass_1/F1a/wscan_p70_wpf1.jsonl",
+"form": "const",
+"log10W": 12.692572821115485,
+"note": "pass_1",
+"provider_code_md5": "1eed17529ea52e89d727bd8305c99c3a",
+"s1": 0.00011636501258745998,
+"scan_code_md5": {
+"storeprov.py": "81e6e73f0442d92250f70f2fade41d7d",
+"sufix.py": "a6202297ce7c498ee7d6b995ba5e071e",
+"wscan.py": "39e1771d7d16070a6eb16a37ace7310c"
+},
+"store": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpf1/store/p1A_b",
+"store_digest": "58ae48a0959506fff3b7f2a3c633e9aed5201de31608619de59379956d1b116e",
+"value": 0.125
+}

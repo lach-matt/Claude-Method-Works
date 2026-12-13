@@ -1,0 +1,96 @@
+{
+ "cpu": 284.420971344,
+ "timing": {
+  "jets": 1.642307392,
+  "rec": 8.368816441,
+  "words": 259.295460386,
+  "gram": 15.11100312100001,
+  "w_P": 74.72605870200002,
+  "w_dense": 129.6405363780002,
+  "w_inputs": 204.536113345,
+  "w_algebra": 54.30961493199999
+ },
+ "vals": {
+  "F_0_p": [
+   1.1896323346150535
+  ],
+  "F_0_m": [
+   3.6484736843807597
+  ],
+  "F_0_par": [
+   5.400377189843993
+  ],
+  "F_0_0": [
+   55.05983675992075
+  ],
+  "FD_0": [
+   8.155529102936129
+  ],
+  "F_1_p": [
+   15.799496290071374
+  ],
+  "F_1_m": [
+   25.48520657354787
+  ],
+  "F_1_par": [
+   40.61525783255073
+  ],
+  "F_1_0": [
+   946.1733332750574
+  ],
+  "FD_1": [
+   68.3058111534469
+  ],
+  "F_2_p": [
+   328.4787099302114
+  ],
+  "F_2_m": [
+   392.40434389762754
+  ],
+  "F_2_par": [
+   764.3317297981406
+  ],
+  "F_2_0": [
+   22659.087087416705
+  ],
+  "FD_2": [
+   1233.1564082949856
+  ],
+  "F_3_p": [
+   8566.423971877904
+  ],
+  "F_3_m": [
+   8989.62927547876
+  ],
+  "F_3_par": [
+   19722.08605688943
+  ],
+  "F_3_0": [
+   668775.1872052507
+  ],
+  "FD_3": [
+   30676.822603931276
+  ]
+ },
+ "box": [
+  [
+   [
+    -0.18028342723846436,
+    0.1791090965270996
+   ],
+   [
+    0.4735177755355835,
+    0.6840202808380127
+   ],
+   [
+    -1.0,
+    -0.875
+   ]
+  ]
+ ],
+ "vmhwm_kB": 852856,
+ "prof": {
+  "tottime": "         149128333 function calls (149114188 primitive calls) in 1452.923 seconds\n\n   Ordered by: internal time\n   List reduced from 1870 to 45 due to restriction <45>\n\n   ncalls  tottime  percall  cumtime  percall filename:lineno(function)\n  1652510  111.530    0.000  464.258    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/tmk.py:343(__mul__)\n  6264569   95.219    0.000   95.219    0.000 {method 'reshape' of 'numpy.ndarray' objects}\n   935219   80.720    0.000  170.877    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/tmk.py:328(_scal)\n   814978   74.104    0.000   74.104    0.000 {built-in method numpy._core._multiarray_umath.c_einsum}\n  5354146   71.905    0.000   71.905    0.000 {method 'reduce' of 'numpy.ufunc' objects}\n   718293   69.617    0.000   76.113    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/tmk.py:152(_cmul)\n  1466380   60.344    0.000   88.348    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/tmk.py:207(_ad)\n   337564   50.857    0.000  178.055    0.001 /usr/local/lib/python3.13/site-packages/numpy/_core/einsumfunc.py:1144(bmm_einsum)\n    14930   50.598    0.003  399.503    0.027 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/tmk.py:521(einsum)\n  2471294   37.945    0.000   67.513    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/tmk.py:220(__getitem__)\n  1679135   36.378    0.000   43.822    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/tmk.py:224(__setitem__)\n   336803   35.982    0.000   81.145    0.000 /usr/local/lib/python3.13/site-packages/numpy/_core/einsumfunc.py:634(einsum_path)\n  1668413   35.430    0.000   35.430    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/tmk.py:143(rupm)\n  5924894   33.242    0.000   48.583    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/tmk.py:173(__init__)\n   185079   28.989    0.000   49.316    0.000 /usr/local/lib/python3.13/site-packages/numpy/lib/_arraysetops_impl.py:350(_unique1d)\n   188383   25.595    0.000  343.488    0.002 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/bjet.py:129(__mul__)\n   465956   24.852    0.000  255.029    0.001 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/bjet.py:213(d)\n   218776   22.118    0.000   40.600    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/tmk.py:312(_lin)\n 12607477   17.383    0.000   17.383    0.000 {built-in method numpy.asarray}\n  4982992   16.550    0.000   56.017    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/tmk.py:198(_like)\n   336803   15.528    0.000   22.579    0.000 /usr/local/lib/python3.13/site-packages/numpy/_core/einsumfunc.py:445(_parse_einsum_input)\n    47478   15.484    0.000   16.102    0.000 /usr/local/lib/python3.13/site-packages/numpy/_core/shape_base.py:378(stack)\n   185075   14.721    0.000   47.801    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/tmk.py:491(segsum)\n   376572   14.311    0.000   31.201    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/bjet.py:45(_nz)\n   403852   14.011    0.000   14.011    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/tmk.py:136(rupz)\n   326161   13.659    0.000   24.452    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/che.py:59(smul)\n   478166   13.372    0.000  287.340    0.001 /usr/local/lib/python3.13/site-packages/numpy/_core/einsumfunc.py:1242(einsum)\n  1124462   13.105    0.000   31.105    0.000 /usr/local/lib/python3.13/site-packages/numpy/lib/_stride_tricks_impl.py:540(broadcast_shapes)\n   555225   13.009    0.000   13.009    0.000 {method 'reduceat' of 'numpy.ufunc' objects}\n 11418415   12.421    0.000   12.452    0.000 {built-in method builtins.isinstance}\n   327746   11.216    0.000  278.343    0.001 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/tmk.py:510(_E)\n  1154685   11.135    0.000   12.281    0.000 /usr/local/lib/python3.13/site-packages/numpy/lib/_stride_tricks_impl.py:520(_broadcast_shape)\n  3087664   10.752    0.000   64.016    0.000 {method 'sum' of 'numpy.ndarray' objects}\n      344   10.065    0.029   24.236    0.070 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/cpl.py:79(tsparse)\n     1326    9.623    0.007    9.633    0.007 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/cpfp.py:66(gather)\n8996293/8995042    9.496    0.000    9.497    0.000 {built-in method builtins.len}\n   185426    8.507    0.000   10.125    0.000 /usr/local/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:1413(diff)\n   654477    8.186    0.000   23.512    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/tmk.py:256(zeros)\n      780    8.141    0.010  503.548    0.646 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/cpfp.py:162(dense012)\n     1096    8.089    0.007   18.236    0.017 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/cpl.py:73(tsum)\n   449792    7.852    0.000   37.137    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/bjet.py:222(trunc)\n  2435926    7.520    0.000    7.520    0.000 {built-in method numpy.empty}\n   263431    7.205    0.000  393.546    0.001 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/che.py:43(mul)\n   903757    7.007    0.000    7.007    0.000 {method 'copy' of 'numpy.ndarray' objects}\n  1883247    6.905    0.000   32.754    0.000 {method 'any' of 'numpy.ndarray' objects}\n\n\n",
+  "cumulative": "         149128333 function calls (149114188 primitive calls) in 1452.923 seconds\n\n   Ordered by: cumulative time\n   List reduced from 1870 to 45 due to restriction <45>\n\n   ncalls  tottime  percall  cumtime  percall filename:lineno(function)\n        1    0.003    0.003 1452.924 1452.924 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/cpfp.py:380(cell_F)\n        1    0.003    0.003 1452.921 1452.921 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/cpfp.py:350(side_F)\n        1    0.396    0.396 1337.767 1337.767 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/cpfp.py:337(point_words)\n        1    0.205    0.205 1085.564 1085.564 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/cpfp.py:239(word_inputs)\n      780    8.141    0.010  503.548    0.646 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/cpfp.py:162(dense012)\n  1652510  111.530    0.000  464.258    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/tmk.py:343(__mul__)\n    14930   50.598    0.003  399.503    0.027 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/tmk.py:521(einsum)\n 1555/780    0.082    0.000  394.412    0.506 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/letters.py:36(get)\n      780    4.490    0.006  394.330    0.506 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/che.py:306(lie)\n   263431    7.205    0.000  393.546    0.001 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/che.py:43(mul)\n   582364    5.696    0.000  383.389    0.001 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/che.py:237(der)\n   188383   25.595    0.000  343.488    0.002 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/bjet.py:129(__mul__)\n   135302    1.578    0.000  328.895    0.002 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/che.py:230(tmul)\n   478166   13.372    0.000  287.340    0.001 /usr/local/lib/python3.13/site-packages/numpy/_core/einsumfunc.py:1242(einsum)\n   327746   11.216    0.000  278.343    0.001 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/tmk.py:510(_E)\n   465956   24.852    0.000  255.029    0.001 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/bjet.py:213(d)\n        1    0.083    0.083  249.158  249.158 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/cpfp.py:260(algebra)\n       16    2.425    0.152  235.392   14.712 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/cpfp.py:96(conv)\n   337564   50.857    0.000  178.055    0.001 /usr/local/lib/python3.13/site-packages/numpy/_core/einsumfunc.py:1144(bmm_einsum)\n   935219   80.720    0.000  170.877    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/tmk.py:328(_scal)\n   559049    6.468    0.000  159.290    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/cpfp.py:157(val)\n  6264569   95.219    0.000   95.219    0.000 {method 'reshape' of 'numpy.ndarray' objects}\n      780    0.555    0.001   95.165    0.122 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/cpfp.py:199(cov2)\n     2341    0.366    0.000   90.182    0.039 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/cpfp.py:226(tocov)\n  1466380   60.344    0.000   88.348    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/tmk.py:207(_ad)\n   336803   35.982    0.000   81.145    0.000 /usr/local/lib/python3.13/site-packages/numpy/_core/einsumfunc.py:634(einsum_path)\n   718293   69.617    0.000   76.113    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/tmk.py:152(_cmul)\n   814978   74.104    0.000   74.104    0.000 {built-in method numpy._core._multiarray_umath.c_einsum}\n        4    0.051    0.013   72.166   18.041 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/cpf.py:535(family_bounds)\n  5354146   71.905    0.000   71.905    0.000 {method 'reduce' of 'numpy.ufunc' objects}\n  2471294   37.945    0.000   67.513    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/tmk.py:220(__getitem__)\n  1178904    5.657    0.000   66.362    0.000 /usr/local/lib/python3.13/site-packages/numpy/_core/fromnumeric.py:48(_wrapfunc)\n  3087664   10.752    0.000   64.016    0.000 {method 'sum' of 'numpy.ndarray' objects}\n   978279    3.703    0.000   62.117    0.000 /usr/local/lib/python3.13/site-packages/numpy/_core/fromnumeric.py:207(reshape)\n    47068    0.454    0.000   59.155    0.001 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/che.py:251(dA)\n  4982992   16.550    0.000   56.017    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/tmk.py:198(_like)\n  3087664    6.868    0.000   53.264    0.000 /usr/local/lib/python3.13/site-packages/numpy/_core/_methods.py:47(_sum)\n   185079    2.813    0.000   52.965    0.000 /usr/local/lib/python3.13/site-packages/numpy/lib/_arraysetops_impl.py:145(unique)\n   185079   28.989    0.000   49.316    0.000 /usr/local/lib/python3.13/site-packages/numpy/lib/_arraysetops_impl.py:350(_unique1d)\n  5924894   33.242    0.000   48.583    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/tmk.py:173(__init__)\n   185075   14.721    0.000   47.801    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/tmk.py:491(segsum)\n      172    0.348    0.002   43.902    0.255 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/cpf.py:550(chunk_F)\n  1679135   36.378    0.000   43.822    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/tmk.py:224(__setitem__)\n   230572    2.326    0.000   42.637    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/che.py:52(add)\n   218776   22.118    0.000   40.600    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/tmk.py:312(_lin)\n\n\n"
+ }
+}

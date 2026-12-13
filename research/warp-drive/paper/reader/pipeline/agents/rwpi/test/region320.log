@@ -1,0 +1,13 @@
+Sun Dec 13 06:50:01 UTC 2026
+avail 11439 MB; python3 -I -B /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpi/code/s5ovl.py region /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpi/prod 4 --prec 320
+  region 4 (v) field R: 329 s {'cpu_s': 56.4, 'VmHWM_MB': 316.2, 'VmRSS_MB': 173.8}
+  region 4 (v) field m: 359 s {'cpu_s': 114.5, 'VmHWM_MB': 337.0, 'VmRSS_MB': 175.4}
+  region 4 (v) field n: 352 s {'cpu_s': 170.9, 'VmHWM_MB': 358.7, 'VmRSS_MB': 176.6}
+  region 4 (v) field W: 344 s {'cpu_s': 229.0, 'VmHWM_MB': 359.9, 'VmRSS_MB': 178.0}
+  region 4 (v) field s: 369 s {'cpu_s': 288.3, 'VmHWM_MB': 360.4, 'VmRSS_MB': 178.4}
+
+real	29m15.605s
+user	3m46.764s
+sys	1m1.613s
+exit 0
+Sun Dec 13 07:19:16 UTC 2026

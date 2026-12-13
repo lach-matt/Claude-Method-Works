@@ -1,0 +1,28 @@
+1. letters6: the word tree of the order-six targets is suffix-closed (157 R words |w| = 4, 157 words |w| = 3)
+2. letters6 only4: the words normed are every column of the two new real-word matrices on both chart sides (195 and 195 labels); negative control: the words of full length alone miss 38 and 38 of them (K12, K34 shorten words)
+3. letters6: the matrix form of the real-word bound of P (|B| = 3) is >= the term-by-term sum and within 1e-11
+4. negative control: dropping the largest term of the maximal real word lowers the P bound
+5. letters6: the matrix form of the real-word bound of R (|B| = 4) is >= the term-by-term sum and within 1e-11
+6. negative control: dropping the largest term of the maximal real word lowers the R bound
+7. enable: Lambda_4 switched on in a written run (levels [0]); negative control: a level list without 0 is refused
+8. negative control: enabling Lambda_4 twice is refused
+9. next: with the letters not DONE and no letters job claimable, when = 'done' (enable's default) gives 'WAIT'; negative control: when = 'idle' gives 'L4 0 0'
+10. next: with the letters DONE it gives "L4 0 0" first, and WAITs (not "L4 1 c") while level 1's parents have no record ('L4 0 0', 'WAIT')
+11. l4: level 0 computed, level 1 takes its parent's values (child cap parent with +inf raw ends), L4 = max(L3, L4x) (['L4 1 0', 'L4 1 1'])
+12. verify: every Lambda_4 record complete, bound and consistent (['Lambda_4 records (levels computed: [0]): 3 complete and consistent, 0 pending; MOCK values'])
+13. next: DONE once the letters, G^rho and every Lambda_4 record are written
+14. negative control: one Lambda_4 record missing -> not DONE, that chunk is handed out again ('L4 1 1')
+15. negative controls: a record not intersected with its parent, one with L4 below max(L3, L4x), and one whose letters chunk was rewritten each fail verify
+16. negative control: records taken from the parents where the run says "computed" fail verify (they pass under levels [0])
+17. mu_up: the binary64 mu is at or above the decimal (1e-6 -> next float up, 1e-5 unchanged); negative control: binary64 1e-6 is below 10^-6
+18. cf: three one-batch slices resume one checkpoint and write one record at mu_up(1e-6), kmax 4 (['CF 2 1', 'CF 2 1', 'CF 2 1'])
+19. next: DONE once the C_f record is written
+20. the CF gate: when 'done' (and a record without the field) only once the letters are DONE; negative control: 'idle' also before ([False, True, True, True])
+21. negative controls: a C_f record at binary64 1e-6 (below the case mu) and one with kmax 3 each fail (mu 1e-06 is not at or above the case mu 1e-6; kmax 3, the run wants 4)
+22. cf: a G^Phi that phic returns as NaN is recorded as +inf (Gw_2 = inf, finite = False) and the record passes check_cf; negative control: a record carrying a NaN fails it (a NaN in GJ, Gw or Gmax (each value must be an upper end or +inf))
+23. enable --cf-phic fast records the fast phic and its md5 (1871c3b74fdd4bd7de196cbdbe73f8f2); the default records none
+24. enable: --cf-batch 0 (the default) gives 12 cells per batch with the fast phic and 2 with the adopted one ([12, 2]); an explicit batch is kept (2)
+25. the fast phic installs as "phic" before prodbg in a fresh process and prodbg serves it (installed True True True)
+26. negative controls: a wrong md5 and a second installation are refused (md5-refused True; second-refused True)
+27. enable --cf-phic fast records s2batch 1 (PHI-F's case-mu setting) and gphi_cells as prodbg calls it then runs stage 2 in sub-batches of 1 unless told otherwise (True 1 5); negative control: installed without it, gphi_cells is phic's own (False - -)
+28. negative control: a C_f record written under the adopted phic fails check_cf in a run naming the fast one (written with the adopted phic, the run names the fast one); it passes in its own run

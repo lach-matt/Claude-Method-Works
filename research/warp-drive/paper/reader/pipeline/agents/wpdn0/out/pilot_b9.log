@@ -1,0 +1,59 @@
+hierarchy: nA 17 NX 81 K 10 nodes 527; case Nt 37 M 80 MX 88
+element 1 carried values at 293 nodes (cpu 4 s)
+element 2 carried values at 292 nodes (cpu 7 s)
+(1) carried - hierarchy at jetcheck.py's sample (B-SOLV jetcheck_p30.out in brackets):
+   order 4 R: max |carried - hierarchy| = 1.185e-28 (max |a| = 2.12e-33)  [1.18e-28]
+   order 4 W: max |carried - hierarchy| = 1.913e-28 (max |a| = 1.00e-33)  [1.91e-28]
+   order 4 m: max |carried - hierarchy| = 3.061e-28 (max |a| = 8.08e-04)  [3.06e-28]
+   order 4 n: max |carried - hierarchy| = 2.134e-28 (max |a| = 7.81e-02)  [2.13e-28]
+   order 4 s: max |carried - hierarchy| = 1.788e-28 (max |a| = 0.00e+00)  [1.79e-28]
+   order 5 R: max |carried - hierarchy| = 1.019e-26 (max |a| = 6.69e-31)  [1.02e-26]
+   order 5 W: max |carried - hierarchy| = 1.109e-26 (max |a| = 6.70e-03)  [1.11e-26]
+   order 5 m: max |carried - hierarchy| = 5.587e-26 (max |a| = 2.52e-01)  [5.59e-26]
+   order 5 n: max |carried - hierarchy| = 3.425e-26 (max |a| = 5.24e-02)  [3.42e-26]
+   order 5 s: max |carried - hierarchy| = 1.422e-26 (max |a| = 2.19e-02)  [1.42e-26]
+side 0: 30 columns of [17] nodes
+side 0: 30 of 30 columns reach u <= u*; the last spans xi -6.9174 .. -6.8420 (xi* -6.9078)
+(2) on N0, u in [-10, -2]: max |G^R| = 1.605e-28, max |G^s| = 1.788e-28 (carried, p = 30 integers, blended); hierarchy order 4: max |R| = 7.978e-33, |s| = 0.000e+00, |W| = 3.806e-33
+    first side-0 node: xi = [-9.1049798686640352186 +/- 3.36e-20], xi0 = [-9.1049798686640352186 +/- 3.36e-20]
+(3) corner: max_x |hierarchy a_4(xi0, x) - eq:cone-data rho^N| over m, n = 4.505e-34
+(4) Pi on N0 (u <= -2), max over nodes: |Pi_vv| = 1.341e-26, |Pi_vx| = 6.468e-26;  D1 (E from the hierarchy) - D3 (3.6): vv 4.567e-31, vx 1.052e-56;  with the hierarchy's R, s order 4 set to 0: vv 1.124e-57, vx 1.052e-56
+   column 0 done (cpu 12 s)
+   column 1 done (cpu 13 s)
+   column 2 done (cpu 13 s)
+   column 3 done (cpu 13 s)
+   column 4 done (cpu 14 s)
+   column 5 done (cpu 14 s)
+   column 6 done (cpu 15 s)
+   column 7 done (cpu 15 s)
+   column 8 done (cpu 15 s)
+   column 9 done (cpu 16 s)
+   column 10 done (cpu 16 s)
+   column 11 done (cpu 17 s)
+   column 12 done (cpu 17 s)
+   column 13 done (cpu 17 s)
+   column 14 done (cpu 18 s)
+   column 15 done (cpu 18 s)
+   column 16 done (cpu 19 s)
+   column 17 done (cpu 19 s)
+   column 18 done (cpu 20 s)
+   column 19 done (cpu 20 s)
+   column 20 done (cpu 20 s)
+   column 21 done (cpu 21 s)
+   column 22 done (cpu 21 s)
+   column 23 done (cpu 22 s)
+   column 24 done (cpu 22 s)
+   column 25 done (cpu 22 s)
+   column 26 done (cpu 23 s)
+   column 27 done (cpu 23 s)
+   column 28 done (cpu 24 s)
+   column 29 done (cpu 24 s)
+(5) on the hierarchy's jets: max |S3| = 5.230e-31 (term scale 5.230e-31), max |S4| = 4.509e-27 (term scale 2.476e+01); carried: max |S4| = 1.951e-23, max |S4[carried] - S4[hier]| = 1.951e-23; max |S4[carried]|/b3 enclosure = 0.374
+(6) max over nodes of |Pi|_k (FLOAT, D1 from the jets) / b5 enclosure of |Pi|_k: 2.132e-02 (must be <= 1)
+wrote ../out/b9_pilot.pkl cpu 24.7 s
+['VmHWM:\t  360188 kB']
+
+real	2m41.709s
+user	0m24.894s
+sys	0m0.179s
+exit 0

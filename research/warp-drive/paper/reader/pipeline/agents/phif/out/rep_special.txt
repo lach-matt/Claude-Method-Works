@@ -1,0 +1,230 @@
+### u1_mu1 (site u1, mu 1, k <= 3)
+  rinv4/r4 thin   k3 1.0000 ; 1.0000   max over k>=1 1.0000 ; 1.0000
+  rinv4/r4 vc     k3 0.9987 ; 0.9928   max over k>=1 0.9994 ; 0.9990
+  rinv4/r4 d00    k3 0.9954 ; 0.9784   max over k>=1 0.9979 ; 0.9958
+  rinv4/r4 d01    k3 0.9954 ; 0.9797   max over k>=1 0.9979 ; 0.9958
+  rinv4/r4 d02    k3 0.9951 ; 0.9786   max over k>=1 0.9977 ; 0.9961
+  rinv4/r4 d03    k3 0.9948 ; 0.9793   max over k>=1 0.9977 ; 0.9960
+  rinv4/r4 d04    k3 0.9941 ; 0.9722   max over k>=1 0.9976 ; 0.9958
+  rinv4/r4 d05    k3 0.9940 ; 0.9739   max over k>=1 0.9975 ; 0.9958
+  rinv4/r4 d06    k3 0.9939 ; 0.9731   max over k>=1 0.9974 ; 0.9955
+  rinv4/r4 d07    k3 0.9936 ; 0.9742   max over k>=1 0.9974 ; 0.9955
+  rinv4/r4 t4     k3 0.9611 ; 0.8447   max over k>=1 0.9809 ; 0.9626
+  rinv4/r4 s3     k3 0.9792 ; 0.9240   max over k>=1 0.9881 ; 0.9797
+  rinv4/r4 x3     k3 0.9929 ; 0.9726   max over k>=1 0.9970 ; 0.9948
+  rinv4/r4 sx3    k3 0.9646 ; 0.9176   max over k>=1 0.9835 ; 0.9718
+  rinv4/r4 t4sx3  k3 0.8291 ; 0.6886   max over k>=1 0.8939 ; 0.8453
+  min/r4 thin   k3 1.0000 ; 1.0000   max over k>=1 1.0000 ; 1.0000
+  min/r4 vc     k3 0.9987 ; 0.9928   max over k>=1 0.9994 ; 0.9990
+  min/r4 d00    k3 0.9954 ; 0.9784   max over k>=1 0.9979 ; 0.9958
+  min/r4 d01    k3 0.9954 ; 0.9797   max over k>=1 0.9979 ; 0.9958
+  min/r4 d02    k3 0.9951 ; 0.9786   max over k>=1 0.9977 ; 0.9961
+  min/r4 d03    k3 0.9948 ; 0.9793   max over k>=1 0.9977 ; 0.9960
+  min/r4 d04    k3 0.9941 ; 0.9722   max over k>=1 0.9976 ; 0.9958
+  min/r4 d05    k3 0.9940 ; 0.9739   max over k>=1 0.9975 ; 0.9958
+  min/r4 d06    k3 0.9939 ; 0.9731   max over k>=1 0.9974 ; 0.9955
+  min/r4 d07    k3 0.9936 ; 0.9742   max over k>=1 0.9974 ; 0.9955
+  min/r4 t4     k3 0.9611 ; 0.8447   max over k>=1 0.9809 ; 0.9626
+  min/r4 s3     k3 0.9792 ; 0.9240   max over k>=1 0.9881 ; 0.9797
+  min/r4 x3     k3 0.9929 ; 0.9726   max over k>=1 0.9970 ; 0.9948
+  min/r4 sx3    k3 0.9646 ; 0.9176   max over k>=1 0.9835 ; 0.9718
+  min/r4 t4sx3  k3 0.8291 ; 0.6886   max over k>=1 0.8939 ; 0.8453
+  loss[r4] t4     Gmax 1.009 1.031 1.071 1.080 ; Gw 1.009 1.072 1.190 1.354
+  loss[r4] s3     Gmax 1.011 1.367 1.867 2.583 ; Gw 1.011 1.419 2.042 3.195
+  loss[r4] x3     Gmax 1.008 1.042 1.077 1.124 ; Gw 1.008 1.066 1.151 1.336
+  loss[r4] sx3    Gmax 1.026 1.493 2.159 3.115 ; Gw 1.026 1.657 2.694 4.968
+  loss[r4] t4sx3  Gmax 1.071 1.827 2.940 4.242 ; Gw 1.071 2.295 4.743 9.973
+  loss[rinv4] t4     Gmax 1.001 1.013 1.030 1.043 ; Gw 1.001 1.036 1.096 1.169
+  loss[rinv4] s3     Gmax 1.007 1.354 1.831 2.541 ; Gw 1.007 1.396 1.963 3.017
+  loss[rinv4] x3     Gmax 1.007 1.041 1.073 1.121 ; Gw 1.007 1.065 1.145 1.328
+  loss[rinv4] sx3    Gmax 1.020 1.471 2.096 3.019 ; Gw 1.020 1.617 2.553 4.659
+  loss[rinv4] t4sx3  Gmax 1.030 1.636 2.467 3.533 ; Gw 1.030 1.948 3.522 7.019
+  loss[min] t4     Gmax 1.001 1.013 1.030 1.043 ; Gw 1.001 1.036 1.096 1.169
+  loss[min] s3     Gmax 1.007 1.354 1.831 2.541 ; Gw 1.007 1.396 1.963 3.017
+  loss[min] x3     Gmax 1.007 1.041 1.073 1.121 ; Gw 1.007 1.065 1.145 1.328
+  loss[min] sx3    Gmax 1.020 1.471 2.096 3.019 ; Gw 1.020 1.617 2.553 4.659
+  loss[min] t4sx3  Gmax 1.030 1.636 2.467 3.533 ; Gw 1.030 1.948 3.522 7.019
+  picks[min] cells taking the R^-1 form: {'sideA': 15} of 15
+  floats[r4] smallest cell/float over the cells containing the vc: 1.0009 at vc k0 Gmax
+  floats[rinv4] smallest cell/float over the cells containing the vc: 1.0006 at vc k0 Gmax
+  floats[min] smallest cell/float over the cells containing the vc: 1.0006 at vc k0 Gmax
+  cost[r4] 15 cells 127.9 CPU-s
+  cost[rinv4] 15 cells 129.2 CPU-s
+  cost[min] 15 cells 116.3 CPU-s
+### u2_mu1 (site u2, mu 1, k <= 3)
+  rinv4/r4 thin   k3 1.0000 ; 1.0000   max over k>=1 1.0000 ; 1.0000
+  rinv4/r4 vc     k3 0.9996 ; 0.9978   max over k>=1 0.9999 ; 0.9998
+  rinv4/r4 d00    k3 0.9981 ; 0.9910   max over k>=1 0.9996 ; 0.9993
+  rinv4/r4 d01    k3 0.9985 ; 0.9923   max over k>=1 0.9996 ; 0.9985
+  rinv4/r4 d02    k3 0.9973 ; 0.9877   max over k>=1 0.9995 ; 0.9990
+  rinv4/r4 d03    k3 0.9978 ; 0.9899   max over k>=1 0.9995 ; 0.9991
+  rinv4/r4 d04    k3 0.9973 ; 0.9863   max over k>=1 0.9995 ; 0.9990
+  rinv4/r4 d05    k3 0.9978 ; 0.9892   max over k>=1 0.9995 ; 0.9991
+  rinv4/r4 d06    k3 0.9961 ; 0.9819   max over k>=1 0.9993 ; 0.9987
+  rinv4/r4 d07    k3 0.9969 ; 0.9854   max over k>=1 0.9993 ; 0.9987
+  rinv4/r4 t4     k3 0.8301 ; 0.9261   max over k>=1 0.9972 ; 0.9947
+  rinv4/r4 s3     k3 0.9820 ; 0.9320   max over k>=1 0.9967 ; 0.9897
+  rinv4/r4 x3     k3 0.9981 ; 0.9914   max over k>=1 0.9996 ; 0.9993
+  rinv4/r4 sx3    k3 0.9819 ; 0.9355   max over k>=1 0.9923 ; 0.9930
+  rinv4/r4 t4sx3  k3 0.6761 ; 0.7635   max over k>=1 0.9831 ; 0.9710
+  min/r4 thin   k3 1.0000 ; 1.0000   max over k>=1 1.0000 ; 1.0000
+  min/r4 vc     k3 0.9996 ; 0.9978   max over k>=1 0.9999 ; 0.9998
+  min/r4 d00    k3 0.9981 ; 0.9910   max over k>=1 0.9996 ; 0.9993
+  min/r4 d01    k3 0.9985 ; 0.9923   max over k>=1 0.9996 ; 0.9985
+  min/r4 d02    k3 0.9973 ; 0.9877   max over k>=1 0.9995 ; 0.9990
+  min/r4 d03    k3 0.9978 ; 0.9899   max over k>=1 0.9995 ; 0.9991
+  min/r4 d04    k3 0.9973 ; 0.9863   max over k>=1 0.9995 ; 0.9990
+  min/r4 d05    k3 0.9978 ; 0.9892   max over k>=1 0.9995 ; 0.9991
+  min/r4 d06    k3 0.9961 ; 0.9819   max over k>=1 0.9993 ; 0.9987
+  min/r4 d07    k3 0.9969 ; 0.9854   max over k>=1 0.9993 ; 0.9987
+  min/r4 t4     k3 0.8301 ; 0.9261   max over k>=1 0.9972 ; 0.9947
+  min/r4 s3     k3 0.9820 ; 0.9320   max over k>=1 0.9967 ; 0.9897
+  min/r4 x3     k3 0.9981 ; 0.9914   max over k>=1 0.9996 ; 0.9993
+  min/r4 sx3    k3 0.9819 ; 0.9355   max over k>=1 0.9923 ; 0.9930
+  min/r4 t4sx3  k3 0.6761 ; 0.7635   max over k>=1 0.9831 ; 0.9710
+  loss[r4] t4     Gmax 1.005 1.013 1.023 1.294 ; Gw 1.005 1.042 1.103 1.284
+  loss[r4] s3     Gmax 1.007 1.021 1.049 1.107 ; Gw 1.007 1.053 1.127 1.424
+  loss[r4] x3     Gmax 1.002 1.029 1.062 1.173 ; Gw 1.002 1.055 1.112 1.244
+  loss[r4] sx3    Gmax 1.010 1.060 1.198 1.343 ; Gw 1.010 1.118 1.270 1.791
+  loss[r4] t4sx3  Gmax 1.041 1.106 1.286 2.084 ; Gw 1.041 1.199 1.506 2.628
+  loss[rinv4] t4     Gmax 1.004 1.011 1.017 1.076 ; Gw 1.004 1.037 1.083 1.200
+  loss[rinv4] s3     Gmax 1.005 1.018 1.042 1.089 ; Gw 1.005 1.043 1.106 1.339
+  loss[rinv4] x3     Gmax 1.002 1.029 1.061 1.173 ; Gw 1.002 1.055 1.112 1.244
+  loss[rinv4] sx3    Gmax 1.008 1.052 1.184 1.321 ; Gw 1.008 1.111 1.245 1.691
+  loss[rinv4] t4sx3  Gmax 1.032 1.087 1.225 1.411 ; Gw 1.032 1.165 1.367 2.025
+  loss[min] t4     Gmax 1.004 1.011 1.017 1.076 ; Gw 1.004 1.037 1.083 1.200
+  loss[min] s3     Gmax 1.005 1.018 1.042 1.089 ; Gw 1.005 1.043 1.106 1.339
+  loss[min] x3     Gmax 1.002 1.029 1.061 1.173 ; Gw 1.002 1.055 1.112 1.244
+  loss[min] sx3    Gmax 1.008 1.052 1.184 1.321 ; Gw 1.008 1.111 1.245 1.691
+  loss[min] t4sx3  Gmax 1.032 1.087 1.225 1.411 ; Gw 1.032 1.165 1.367 2.025
+  picks[min] cells taking the R^-1 form: {'sideA': 15} of 15
+  floats[r4] smallest cell/float over the cells containing the vc: 1.0005 at vc k0 Gmax
+  floats[rinv4] smallest cell/float over the cells containing the vc: 1.0004 at vc k0 Gmax
+  floats[min] smallest cell/float over the cells containing the vc: 1.0004 at vc k0 Gmax
+  cost[r4] 15 cells 128.8 CPU-s
+  cost[rinv4] 15 cells 127.9 CPU-s
+  cost[min] 15 cells 128.4 CPU-s
+### b2_mu1 (site b2, mu 1, k <= 3)
+  rinv4/r4 thin   k3 1.0000 ; 1.0000   max over k>=1 1.0000 ; 1.0000
+  rinv4/r4 vc     k3 0.9226 ; 0.7581   max over k>=1 0.9858 ; 0.9765
+  rinv4/r4 d00    k3 0.9226 ; 0.7581   max over k>=1 0.9858 ; 0.9765
+  rinv4/r4 d01    k3 0.9337 ; 0.7900   max over k>=1 0.9864 ; 0.9768
+  rinv4/r4 d02    k3 0.9291 ; 0.7717   max over k>=1 0.9869 ; 0.9794
+  rinv4/r4 d03    k3 0.9392 ; 0.8020   max over k>=1 0.9875 ; 0.9781
+  rinv4/r4 d04    k3 0.9346 ; 0.7861   max over k>=1 0.9879 ; 0.9807
+  rinv4/r4 d05    k3 0.9439 ; 0.8147   max over k>=1 0.9884 ; 0.9810
+  rinv4/r4 d06    k3 0.9401 ; 0.7990   max over k>=1 0.9889 ; 0.9823
+  rinv4/r4 d07    k3 0.9486 ; 0.8258   max over k>=1 0.9893 ; 0.9826
+  rinv4/r4 t4     k3 0.1541 ; 0.0678   max over k>=1 0.5593 ; 0.4451
+  rinv4/r4 s3     k3 0.8291 ; 0.5881   max over k>=1 0.9669 ; 0.9367
+  rinv4/r4 x3     k3 0.9190 ; 0.7812   max over k>=1 0.9850 ; 0.9696
+  rinv4/r4 sx3    k3 0.8149 ; 0.6185   max over k>=1 0.9652 ; 0.9411
+  rinv4/r4 t4sx3  k3 0.0836 ; 0.0421   max over k>=1 0.3541 ; 0.2656
+  min/r4 thin   k3 1.0000 ; 1.0000   max over k>=1 1.0000 ; 1.0000
+  min/r4 vc     k3 0.9226 ; 0.7581   max over k>=1 0.9858 ; 0.9765
+  min/r4 d00    k3 0.9226 ; 0.7581   max over k>=1 0.9858 ; 0.9765
+  min/r4 d01    k3 0.9337 ; 0.7900   max over k>=1 0.9864 ; 0.9768
+  min/r4 d02    k3 0.9291 ; 0.7717   max over k>=1 0.9869 ; 0.9794
+  min/r4 d03    k3 0.9392 ; 0.8020   max over k>=1 0.9875 ; 0.9781
+  min/r4 d04    k3 0.9346 ; 0.7861   max over k>=1 0.9879 ; 0.9807
+  min/r4 d05    k3 0.9439 ; 0.8147   max over k>=1 0.9884 ; 0.9810
+  min/r4 d06    k3 0.9401 ; 0.7990   max over k>=1 0.9889 ; 0.9823
+  min/r4 d07    k3 0.9486 ; 0.8258   max over k>=1 0.9893 ; 0.9826
+  min/r4 t4     k3 0.1541 ; 0.0678   max over k>=1 0.5593 ; 0.4451
+  min/r4 s3     k3 0.8291 ; 0.5881   max over k>=1 0.9669 ; 0.9367
+  min/r4 x3     k3 0.9190 ; 0.7812   max over k>=1 0.9850 ; 0.9696
+  min/r4 sx3    k3 0.8149 ; 0.6185   max over k>=1 0.9652 ; 0.9411
+  min/r4 t4sx3  k3 0.0836 ; 0.0421   max over k>=1 0.3541 ; 0.2656
+  loss[r4] t4     Gmax 1.331 1.811 3.415 6.784 ; Gw 1.331 2.440 5.996 16.407
+  loss[r4] s3     Gmax 1.010 1.028 1.073 1.175 ; Gw 1.010 1.063 1.170 1.449
+  loss[r4] x3     Gmax 1.005 1.054 1.083 1.170 ; Gw 1.005 1.105 1.161 1.268
+  loss[r4] sx3    Gmax 1.015 1.087 1.191 1.408 ; Gw 1.015 1.181 1.355 1.821
+  loss[r4] t4sx3  Gmax 1.716 3.158 7.658 17.358 ; Gw 1.716 4.743 14.695 44.561
+  loss[rinv4] t4     Gmax 1.001 1.025 1.069 1.118 ; Gw 1.001 1.108 1.204 1.415
+  loss[rinv4] s3     Gmax 1.000 1.008 1.023 1.056 ; Gw 1.000 1.020 1.053 1.124
+  loss[rinv4] x3     Gmax 1.005 1.053 1.081 1.165 ; Gw 1.005 1.098 1.156 1.306
+  loss[rinv4] sx3    Gmax 1.005 1.064 1.111 1.243 ; Gw 1.005 1.138 1.235 1.486
+  loss[rinv4] t4sx3  Gmax 1.007 1.132 1.326 1.553 ; Gw 1.007 1.285 1.605 2.384
+  loss[min] t4     Gmax 1.001 1.025 1.069 1.118 ; Gw 1.001 1.108 1.204 1.415
+  loss[min] s3     Gmax 1.000 1.008 1.023 1.056 ; Gw 1.000 1.020 1.053 1.124
+  loss[min] x3     Gmax 1.005 1.053 1.081 1.165 ; Gw 1.005 1.098 1.156 1.306
+  loss[min] sx3    Gmax 1.005 1.064 1.111 1.243 ; Gw 1.005 1.138 1.235 1.486
+  loss[min] t4sx3  Gmax 1.007 1.132 1.326 1.553 ; Gw 1.007 1.285 1.605 2.384
+  picks[min] cells taking the R^-1 form: {'sideB': 15} of 15
+  floats[r4] smallest cell/float over the cells containing the vc: 1.0092 at vc k0 Gmax
+  floats[rinv4] smallest cell/float over the cells containing the vc: 1.0018 at vc k0 Gmax
+  floats[min] smallest cell/float over the cells containing the vc: 1.0018 at vc k0 Gmax
+  cost[r4] 15 cells 128.4 CPU-s
+  cost[rinv4] 15 cells 120.8 CPU-s
+  cost[min] 15 cells 112.7 CPU-s
+### u1_case (site u1, mu 1e-06, k <= 4)
+  min/r4 thin   k4 1.0000 ; 1.0000   max over k>=1 1.0000 ; 1.0000
+  min/r4 vc     k4 0.9992 ; 0.9974   max over k>=1 0.9995 ; 0.9993
+  min/r4 t4     k4 0.9713 ; 0.9379   max over k>=1 0.9843 ; 0.9699
+  rinv4/r4 thin   k4 1.0000 ; 1.0000   max over k>=1 1.0000 ; 1.0000
+  rinv4/r4 vc     k4 0.9992 ; 0.9974   max over k>=1 0.9995 ; 0.9993
+  rinv4/r4 t4     k4 0.9713 ; 0.9379   max over k>=1 0.9843 ; 0.9699
+  loss[min] t4     Gmax 1.001 1.010 1.046 1.135 1.236 ; Gw 1.001 1.031 1.076 1.165 1.262
+  loss[min] s3     Gmax 1.007 1.145 1.159 1.178 1.192 ; Gw 1.007 1.193 1.259 1.338 1.410
+  loss[min] x3     Gmax 1.007 1.037 1.046 1.055 1.063 ; Gw 1.007 1.053 1.098 1.172 1.256
+  loss[min] sx3    Gmax 1.020 1.239 1.272 1.312 1.342 ; Gw 1.020 1.363 1.537 1.769 2.043
+  loss[min] t4sx3  Gmax 1.030 1.370 1.518 1.696 1.889 ; Gw 1.030 1.626 2.032 2.576 3.243
+  picks[min] cells taking the R^-1 form: {'sideA': 15} of 15
+  floats[min] smallest cell/float over the cells containing the vc: 1.0006 at vc k0 Gmax
+  floats[r4] smallest cell/float over the cells containing the vc: 1.0009 at vc k0 Gmax
+  floats[rinv4] smallest cell/float over the cells containing the vc: 1.0006 at vc k0 Gmax
+  cost[min] 15 cells 472.5 CPU-s
+  cost[r4] 3 cells 132.1 CPU-s
+  cost[rinv4] 3 cells 126.6 CPU-s
+### u2_case (site u2, mu 3e-06, k <= 4)
+  min/r4 thin   k4 1.0000 ; 1.0000   max over k>=1 1.0000 ; 1.0000
+  min/r4 vc     k4 0.9999 ; 0.9996   max over k>=1 0.9999 ; 0.9999
+  min/r4 t4     k4 0.9958 ; 0.9899   max over k>=1 0.9978 ; 0.9968
+  rinv4/r4 thin   k4 1.0000 ; 1.0000   max over k>=1 1.0000 ; 1.0000
+  rinv4/r4 vc     k4 0.9999 ; 0.9996   max over k>=1 0.9999 ; 0.9999
+  rinv4/r4 t4     k4 0.9958 ; 0.9899   max over k>=1 0.9978 ; 0.9968
+  loss[min] t4     Gmax 1.004 1.009 1.008 1.010 1.058 ; Gw 1.004 1.027 1.059 1.100 1.173
+  loss[min] s3     Gmax 1.005 1.013 1.012 1.014 1.013 ; Gw 1.005 1.033 1.047 1.066 1.088
+  loss[min] x3     Gmax 1.002 1.025 1.040 1.068 1.079 ; Gw 1.002 1.033 1.066 1.132 1.215
+  loss[min] sx3    Gmax 1.008 1.040 1.056 1.085 1.094 ; Gw 1.008 1.079 1.130 1.219 1.323
+  loss[min] t4sx3  Gmax 1.032 1.052 1.068 1.098 1.127 ; Gw 1.032 1.122 1.213 1.376 1.558
+  picks[min] cells taking the R^-1 form: {'sideA': 15} of 15
+  floats[min] smallest cell/float over the cells containing the vc: 1.0004 at vc k0 Gmax
+  floats[r4] smallest cell/float over the cells containing the vc: 1.0005 at vc k0 Gmax
+  floats[rinv4] smallest cell/float over the cells containing the vc: 1.0004 at vc k0 Gmax
+  cost[min] 15 cells 508.4 CPU-s
+  cost[r4] 3 cells 134.7 CPU-s
+  cost[rinv4] 3 cells 139.2 CPU-s
+### b2_case (site b2, mu 3e-06, k <= 4)
+  min/r4 thin   k4 1.0000 ; 1.0000   max over k>=1 1.0000 ; 1.0000
+  min/r4 vc     k4 0.9864 ; 0.9428   max over k>=1 0.9881 ; 0.9816
+  min/r4 t4     k4 0.5798 ; 0.2601   max over k>=1 0.6125 ; 0.5099
+  rinv4/r4 thin   k4 1.0000 ; 1.0000   max over k>=1 1.0000 ; 1.0000
+  rinv4/r4 vc     k4 0.9864 ; 0.9428   max over k>=1 0.9881 ; 0.9816
+  rinv4/r4 t4     k4 0.5798 ; 0.2601   max over k>=1 0.6125 ; 0.5099
+  loss[min] t4     Gmax 1.001 1.021 1.029 1.034 1.031 ; Gw 1.001 1.093 1.120 1.169 1.239
+  loss[min] s3     Gmax 1.000 1.007 1.009 1.010 1.009 ; Gw 1.000 1.016 1.030 1.042 1.056
+  loss[min] x3     Gmax 1.005 1.052 1.062 1.174 1.153 ; Gw 1.005 1.091 1.157 1.284 1.418
+  loss[min] sx3    Gmax 1.005 1.060 1.073 1.188 1.166 ; Gw 1.005 1.124 1.197 1.341 1.500
+  loss[min] t4sx3  Gmax 1.007 1.107 1.138 1.260 1.237 ; Gw 1.007 1.249 1.397 1.672 2.001
+  picks[min] cells taking the R^-1 form: {'sideB': 15} of 15
+  floats[min] smallest cell/float over the cells containing the vc: 1.0018 at vc k0 Gmax
+  floats[r4] smallest cell/float over the cells containing the vc: 1.0092 at vc k0 Gmax
+  floats[rinv4] smallest cell/float over the cells containing the vc: 1.0018 at vc k0 Gmax
+  cost[min] 15 cells 548.1 CPU-s
+  cost[r4] 3 cells 109.8 CPU-s
+  cost[rinv4] 3 cells 122.1 CPU-s
+### summary of losses (k = kmax): per wide cell, range over files, Gmax ; Gw
+  t4     [min] n=6 Gmax 1.031..1.236 (max u1_case) ; Gw 1.169..1.415 (max b2_mu1); median Gmax 1.076
+  t4     [r4] n=3 Gmax 1.080..6.784 (max b2_mu1) ; Gw 1.284..16.407 (max b2_mu1); median Gmax 1.294
+  s3     [min] n=6 Gmax 1.009..2.541 (max u1_mu1) ; Gw 1.056..3.017 (max u1_mu1); median Gmax 1.089
+  s3     [r4] n=3 Gmax 1.107..2.583 (max u1_mu1) ; Gw 1.424..3.195 (max u1_mu1); median Gmax 1.175
+  x3     [min] n=6 Gmax 1.063..1.173 (max u2_mu1) ; Gw 1.215..1.418 (max b2_case); median Gmax 1.153
+  x3     [r4] n=3 Gmax 1.124..1.173 (max u2_mu1) ; Gw 1.244..1.336 (max u1_mu1); median Gmax 1.170
+  sx3    [min] n=6 Gmax 1.094..3.019 (max u1_mu1) ; Gw 1.323..4.659 (max u1_mu1); median Gmax 1.321
+  sx3    [r4] n=3 Gmax 1.343..3.115 (max u1_mu1) ; Gw 1.791..4.968 (max u1_mu1); median Gmax 1.408
+  t4sx3  [min] n=6 Gmax 1.127..3.533 (max u1_mu1) ; Gw 1.558..7.019 (max u1_mu1); median Gmax 1.553
+  t4sx3  [r4] n=3 Gmax 2.084..17.358 (max b2_mu1) ; Gw 2.628..44.561 (max b2_mu1); median Gmax 4.242
+### summary of min/r4 and rinv4/r4 (k = kmax and worst over k >= 1)
+  min/r4: n=54 cells; largest over cells and k>=1: Gmax 1.0000, Gw 1.0000; smallest at kmax: Gmax 0.0836, Gw 0.0421
+  rinv4/r4: n=54 cells; largest over cells and k>=1: Gmax 1.0000, Gw 1.0000; smallest at kmax: Gmax 0.0836, Gw 0.0421

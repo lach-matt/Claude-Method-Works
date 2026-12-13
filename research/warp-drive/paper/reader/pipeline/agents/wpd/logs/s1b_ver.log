@@ -1,0 +1,6 @@
+2026-12-11T23:28:27Z start (12401 MB available): python3 wpd.py verify pilot/s1
+level 0: 4096 cells, 1024 chunks, 1 complete and consistent
+case 1A: over 4 leaf cells meeting D^kappa: K3 <= 5624.45 (L 3791.25, threshold 21332.03), k3^psi <= 5.99657, k3^psi(nu) <= 114.554  [run not finished: partial]
+case 1S: over 4 leaf cells meeting D^kappa: K3 <= 2150.21 (L 6944.90, threshold 9217.45), k3^psi <= 1.55211, k3^psi(nu) <= 13.2418  [run not finished: partial]
+verify: 0 problems
+2026-12-11T23:28:28Z end rc=0

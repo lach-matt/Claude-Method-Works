@@ -1,0 +1,443 @@
+[
+ {
+  "name": "present pin (XSC x .2), ev rates",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwph/code_fix/wph/rec/levelV_s1_4_-2.0_vq_dDK_XSC.json",
+  "table": "rule_th",
+  "row": "1|-|0.6875|1",
+  "W": 11.402181,
+  "W_tag": "ad_wpf",
+  "W_stage": "covq",
+  "pins": [
+   "-20.47",
+   "-20.62"
+  ],
+  "W_old": 11.402181,
+  "W_how": "computed",
+  "W_unrounded": 11.40218070555709,
+  "W_old_unrounded": 11.402180695328438
+ },
+ {
+  "name": "present pin (XSC x .2), ev rates [deep stage W]",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwph/code_fix/wph/rec/levelV_s1_4_-2.0_vq_dDK_XSC.json",
+  "table": "rule_th",
+  "row": "1|-|0.6875|1",
+  "W": 11.406815,
+  "W_tag": "ad_wpf",
+  "W_stage": "deep query",
+  "pins": [
+   "-20.47",
+   "-20.62"
+  ],
+  "W_old": 11.406815,
+  "W_how": "computed",
+  "W_unrounded": 11.406814616702363,
+  "W_old_unrounded": 11.406814498097589
+ },
+ {
+  "name": "present pin (XSC x .2), ev rates [record W]",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwph/code_fix/wph/rec/levelV_s1_4_-2.0_vq_dDK_XSC.json",
+  "table": "rule_th",
+  "row": "1|-|0.6875|1",
+  "W": null,
+  "pins": [
+   "-20.47",
+   "-20.62"
+  ]
+ },
+ {
+  "name": "present pin (B0 x .2), ev rates",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/ev/levelV_s1_4_-2.0_vq_dDK_WB0x.json",
+  "table": "rule_thx",
+  "row": "1|-|0.6875|1|0.2",
+  "W": 11.402181,
+  "W_tag": "ad_wpf",
+  "W_stage": "covq",
+  "pins": [
+   "-20.47",
+   "-20.62"
+  ],
+  "W_old": 11.402181,
+  "W_how": "computed",
+  "W_unrounded": 11.40218070555709,
+  "W_old_unrounded": 11.402180695328438
+ },
+ {
+  "name": "present pin (B0 x .2), ev rates [deep stage W]",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/ev/levelV_s1_4_-2.0_vq_dDK_WB0x.json",
+  "table": "rule_thx",
+  "row": "1|-|0.6875|1|0.2",
+  "W": 11.406815,
+  "W_tag": "ad_wpf",
+  "W_stage": "deep query",
+  "pins": [
+   "-20.47",
+   "-20.62"
+  ],
+  "W_old": 11.406815,
+  "W_how": "computed",
+  "W_unrounded": 11.406814616702363,
+  "W_old_unrounded": 11.406814498097589
+ },
+ {
+  "name": "present pin (B0 x .2), ev rates [record W]",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/ev/levelV_s1_4_-2.0_vq_dDK_WB0x.json",
+  "table": "rule_thx",
+  "row": "1|-|0.6875|1|0.2",
+  "W": null,
+  "pins": [
+   "-20.47",
+   "-20.62"
+  ]
+ },
+ {
+  "name": "present pin (x .2), c2p rates",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/ev/levelV_s1_4_-2.0_vq_dDK_WR1x.json",
+  "table": "rule_thx",
+  "row": "1|-|0.6875|1|0.2",
+  "W": 11.578594,
+  "W_tag": "ad_wpf_c2p",
+  "W_stage": "covq",
+  "pins": [
+   "-20.47",
+   "-20.62"
+  ],
+  "W_old": 11.578594,
+  "W_how": "estimated (shift of ad_wpf, +1.023e-08)",
+  "W_unrounded": 11.578593568694755,
+  "W_old_unrounded": 11.578593558466103
+ },
+ {
+  "name": "present pin (x .2), c2p rates [deep stage W]",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/ev/levelV_s1_4_-2.0_vq_dDK_WR1x.json",
+  "table": "rule_thx",
+  "row": "1|-|0.6875|1|0.2",
+  "W": 11.583228,
+  "W_tag": "ad_wpf_c2p",
+  "W_stage": "deep query",
+  "pins": [
+   "-20.47",
+   "-20.62"
+  ],
+  "W_old": 11.583228,
+  "W_how": "estimated (shift of ad_wpf, +1.186e-07)",
+  "W_unrounded": 11.583227479840028,
+  "W_old_unrounded": 11.583227361235254
+ },
+ {
+  "name": "present pin (x .2), c2p rates [record W]",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/ev/levelV_s1_4_-2.0_vq_dDK_WR1x.json",
+  "table": "rule_thx",
+  "row": "1|-|0.6875|1|0.2",
+  "W": null,
+  "pins": [
+   "-20.47",
+   "-20.62"
+  ]
+ },
+ {
+  "name": "rule row (RC7cr th .75 x .17), ev",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rpflt/run/levelV_s1_4_-2.0_vq_dDK_RC7cr.json",
+  "table": "rule_th",
+  "row": "1|-|0.75|1",
+  "W": 11.402907,
+  "W_tag": "ad_rc7cr",
+  "W_stage": "covq",
+  "pins": null,
+  "W_old": 11.402907,
+  "W_how": "computed",
+  "W_unrounded": 11.402906105868919,
+  "W_old_unrounded": 11.402906095648673
+ },
+ {
+  "name": "rule row (RC7cr th .75 x .17), ev [deep stage W]",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rpflt/run/levelV_s1_4_-2.0_vq_dDK_RC7cr.json",
+  "table": "rule_th",
+  "row": "1|-|0.75|1",
+  "W": 11.407538,
+  "W_tag": "ad_rc7cr",
+  "W_stage": "deep query",
+  "pins": null,
+  "W_old": 11.407538,
+  "W_how": "computed",
+  "W_unrounded": 11.407537651816174,
+  "W_old_unrounded": 11.407537533308778
+ },
+ {
+  "name": "rule row (RC7cr th .75 x .17), ev [record W]",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rpflt/run/levelV_s1_4_-2.0_vq_dDK_RC7cr.json",
+  "table": "rule_th",
+  "row": "1|-|0.75|1",
+  "W": null,
+  "pins": null
+ },
+ {
+  "name": "rule row (RW1: th .75 x .2), c2p",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/ev7/levelV_s1_4_-2.0_vq_dDK_RW1.json",
+  "table": "rule_th",
+  "row": "1|-|0.75|1",
+  "W": 11.581451,
+  "W_tag": "ad_rw1_c2p",
+  "W_stage": "covq",
+  "pins": null,
+  "W_old": 11.581451,
+  "W_how": "estimated (shift of ad_rc7cr, +1.022e-08)",
+  "W_unrounded": 11.581450327084205,
+  "W_old_unrounded": 11.58145031686396
+ },
+ {
+  "name": "rule row (RW1: th .75 x .2), c2p [deep stage W]",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/ev7/levelV_s1_4_-2.0_vq_dDK_RW1.json",
+  "table": "rule_th",
+  "row": "1|-|0.75|1",
+  "W": 11.586071,
+  "W_tag": "ad_rw1_c2p",
+  "W_stage": "deep query",
+  "pins": null,
+  "W_old": 11.586071,
+  "W_how": "estimated (shift of ad_rc7cr, +1.185e-07)",
+  "W_unrounded": 11.58607017943652,
+  "W_old_unrounded": 11.586070060929124
+ },
+ {
+  "name": "rule row (RW1: th .75 x .2), c2p [record W]",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/ev7/levelV_s1_4_-2.0_vq_dDK_RW1.json",
+  "table": "rule_th",
+  "row": "1|-|0.75|1",
+  "W": null,
+  "pins": null
+ },
+ {
+  "name": "WPE leaf (x .25), ev rates",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/ev/levelV_s1_4_-2.0_vq_dDK_WB0x.json",
+  "table": "rule_thx",
+  "row": "1|-|0.6875|1|0.25",
+  "W": 11.405019,
+  "W_tag": "ad_wpe",
+  "W_stage": "covq",
+  "pins": null,
+  "W_old": 11.405019,
+  "W_how": "estimated (largest shift of the leaves run, ad_wpf, +1.023e-08)",
+  "W_unrounded": 11.405018122614944,
+  "W_old_unrounded": 11.405018112386292
+ },
+ {
+  "name": "WPE leaf (x .25), ev rates [deep stage W]",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/ev/levelV_s1_4_-2.0_vq_dDK_WB0x.json",
+  "table": "rule_thx",
+  "row": "1|-|0.6875|1|0.25",
+  "W": 11.409637,
+  "W_tag": "ad_wpe",
+  "W_stage": "deep query",
+  "pins": null,
+  "W_old": 11.409636,
+  "W_how": "estimated (largest shift of the leaves run, ad_wpf, +1.186e-07)",
+  "W_unrounded": 11.409636059317183,
+  "W_old_unrounded": 11.409635940712409
+ },
+ {
+  "name": "WPE leaf (x .25), ev rates [record W]",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/ev/levelV_s1_4_-2.0_vq_dDK_WB0x.json",
+  "table": "rule_thx",
+  "row": "1|-|0.6875|1|0.25",
+  "W": null,
+  "pins": null
+ },
+ {
+  "name": "WPE leaf (R1c2p x .25), c2p",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpe/ev/levelV_s1_4_-2.0_vq_dDK_R1c2p.json",
+  "table": "rule_th",
+  "row": "1|-|0.6875|1",
+  "W": 11.581431,
+  "W_tag": "ad_wpe_c2p",
+  "W_stage": "covq",
+  "pins": null,
+  "W_old": 11.581431,
+  "W_how": "estimated (largest shift of the leaves run, ad_wpf, +1.023e-08)",
+  "W_unrounded": 11.581430985752611,
+  "W_old_unrounded": 11.58143097552396
+ },
+ {
+  "name": "WPE leaf (R1c2p x .25), c2p [deep stage W]",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpe/ev/levelV_s1_4_-2.0_vq_dDK_R1c2p.json",
+  "table": "rule_th",
+  "row": "1|-|0.6875|1",
+  "W": 11.586049,
+  "W_tag": "ad_wpe_c2p",
+  "W_stage": "deep query",
+  "pins": null,
+  "W_old": 11.586049,
+  "W_how": "estimated (largest shift of the leaves run, ad_wpf, +1.186e-07)",
+  "W_unrounded": 11.586048922454848,
+  "W_old_unrounded": 11.586048803850074
+ },
+ {
+  "name": "WPE leaf (R1c2p x .25), c2p [record W]",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpe/ev/levelV_s1_4_-2.0_vq_dDK_R1c2p.json",
+  "table": "rule_th",
+  "row": "1|-|0.6875|1",
+  "W": null,
+  "pins": null
+ },
+ {
+  "name": "V0 rule row = present pin leaf (x .2), V0",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/ev/levelV_s1_4_-2.0_vq_dDK_WV0.json",
+  "table": "rule_th",
+  "row": "1|-|0.6875|1",
+  "W": 11.29368,
+  "W_tag": "ad_wpf_V0",
+  "W_stage": "covq",
+  "pins": [
+   "-20.47",
+   "-20.62"
+  ],
+  "W_old": 11.29368,
+  "W_how": "estimated (shift of ad_wpf, +1.023e-08)",
+  "W_unrounded": 11.293679713478024,
+  "W_old_unrounded": 11.293679703249373
+ },
+ {
+  "name": "V0 rule row = present pin leaf (x .2), V0 [deep stage W]",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/ev/levelV_s1_4_-2.0_vq_dDK_WV0.json",
+  "table": "rule_th",
+  "row": "1|-|0.6875|1",
+  "W": 11.298314,
+  "W_tag": "ad_wpf_V0",
+  "W_stage": "deep query",
+  "pins": [
+   "-20.47",
+   "-20.62"
+  ],
+  "W_old": 11.298314,
+  "W_how": "estimated (shift of ad_wpf, +1.186e-07)",
+  "W_unrounded": 11.298313624623297,
+  "W_old_unrounded": 11.298313506018523
+ },
+ {
+  "name": "V0 rule row = present pin leaf (x .2), V0 [record W]",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/ev/levelV_s1_4_-2.0_vq_dDK_WV0.json",
+  "table": "rule_th",
+  "row": "1|-|0.6875|1",
+  "W": null,
+  "pins": [
+   "-20.47",
+   "-20.62"
+  ]
+ },
+ {
+  "name": "WPE leaf (x .25), V0",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/ev/levelV_s1_4_-2.0_vq_dDK_WV0.json",
+  "table": "rule_thx",
+  "row": "1|-|0.6875|1|0.25",
+  "W": 11.296518,
+  "W_tag": "ad_wpe_V0",
+  "W_stage": "covq",
+  "pins": null,
+  "W_old": 11.296518,
+  "W_how": "estimated (largest shift of the leaves run, ad_wpf, +1.023e-08)",
+  "W_unrounded": 11.29651713053588,
+  "W_old_unrounded": 11.296517120307229
+ },
+ {
+  "name": "WPE leaf (x .25), V0 [deep stage W]",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/ev/levelV_s1_4_-2.0_vq_dDK_WV0.json",
+  "table": "rule_thx",
+  "row": "1|-|0.6875|1|0.25",
+  "W": 11.301136,
+  "W_tag": "ad_wpe_V0",
+  "W_stage": "deep query",
+  "pins": null,
+  "W_old": 11.301135,
+  "W_how": "estimated (largest shift of the leaves run, ad_wpf, +1.186e-07)",
+  "W_unrounded": 11.301135067238118,
+  "W_old_unrounded": 11.301134948633344
+ },
+ {
+  "name": "WPE leaf (x .25), V0 [record W]",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/ev/levelV_s1_4_-2.0_vq_dDK_WV0.json",
+  "table": "rule_thx",
+  "row": "1|-|0.6875|1|0.25",
+  "W": null,
+  "pins": null
+ },
+ {
+  "name": "V0x rule row = present pin leaf (x .2), V0x",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/ev/levelV_s1_4_-2.0_vq_dDK_WV0x.json",
+  "table": "rule_th",
+  "row": "1|-|0.6875|1",
+  "W": 11.334442,
+  "W_tag": "ad_wpf_V0x",
+  "W_stage": "covq",
+  "pins": [
+   "-20.47",
+   "-20.62"
+  ],
+  "W_old": 11.334442,
+  "W_how": "estimated (shift of ad_wpf, +1.023e-08)",
+  "W_unrounded": 11.334441425872495,
+  "W_old_unrounded": 11.334441415643843
+ },
+ {
+  "name": "V0x rule row = present pin leaf (x .2), V0x [deep stage W]",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/ev/levelV_s1_4_-2.0_vq_dDK_WV0x.json",
+  "table": "rule_th",
+  "row": "1|-|0.6875|1",
+  "W": 11.339076,
+  "W_tag": "ad_wpf_V0x",
+  "W_stage": "deep query",
+  "pins": [
+   "-20.47",
+   "-20.62"
+  ],
+  "W_old": 11.339076,
+  "W_how": "estimated (shift of ad_wpf, +1.186e-07)",
+  "W_unrounded": 11.339075337017768,
+  "W_old_unrounded": 11.339075218412994
+ },
+ {
+  "name": "V0x rule row = present pin leaf (x .2), V0x [record W]",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/ev/levelV_s1_4_-2.0_vq_dDK_WV0x.json",
+  "table": "rule_th",
+  "row": "1|-|0.6875|1",
+  "W": null,
+  "pins": [
+   "-20.47",
+   "-20.62"
+  ]
+ },
+ {
+  "name": "WPE leaf (x .25), V0x",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/ev/levelV_s1_4_-2.0_vq_dDK_WV0x.json",
+  "table": "rule_thx",
+  "row": "1|-|0.6875|1|0.25",
+  "W": 11.337279,
+  "W_tag": "ad_wpe_V0x",
+  "W_stage": "covq",
+  "pins": null,
+  "W_old": 11.337279,
+  "W_how": "estimated (largest shift of the leaves run, ad_wpf, +1.023e-08)",
+  "W_unrounded": 11.337278842930349,
+  "W_old_unrounded": 11.337278832701697
+ },
+ {
+  "name": "WPE leaf (x .25), V0x [deep stage W]",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/ev/levelV_s1_4_-2.0_vq_dDK_WV0x.json",
+  "table": "rule_thx",
+  "row": "1|-|0.6875|1|0.25",
+  "W": 11.341897,
+  "W_tag": "ad_wpe_V0x",
+  "W_stage": "deep query",
+  "pins": null,
+  "W_old": 11.341897,
+  "W_how": "estimated (largest shift of the leaves run, ad_wpf, +1.186e-07)",
+  "W_unrounded": 11.341896779632588,
+  "W_old_unrounded": 11.341896661027814
+ },
+ {
+  "name": "WPE leaf (x .25), V0x [record W]",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/ev/levelV_s1_4_-2.0_vq_dDK_WV0x.json",
+  "table": "rule_thx",
+  "row": "1|-|0.6875|1|0.25",
+  "W": null,
+  "pins": null
+ }
+]

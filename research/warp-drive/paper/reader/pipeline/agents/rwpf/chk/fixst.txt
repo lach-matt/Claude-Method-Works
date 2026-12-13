@@ -1,0 +1,2 @@
+rerun at (1, D_A), the mutant is caught on the independent row (deviation 3.4·10⁻⁶ decades against a tolerance of
+1.2·10⁻¹⁵), and every other key of the selftest output is unchanged.

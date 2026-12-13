@@ -1,0 +1,10 @@
+[job] start 2026-12-12T18:20:10Z avail 13104 MB: python3 -I /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpgf/scripts/psinu_an.py
+k3: cold non-residue max 2472.46; standing cold residue cells above it: 3 [(39, 1200, 3184.628), (27, 847, 2580.612), (39, 1201, 2571.4)]
+psi: cold non-residue max 4.37509; standing cold residue cells above it: 0 []
+psinu: cold non-residue max 49.1742; standing cold residue cells above it: 4 [(39, 1200, 65.154), (27, 847, 52.684), (39, 1201, 52.124), (39, 1207, 50.926)]
+c00036 v1 residue cells: max k3 1440.47 psi 3.64491 psinu 28.0123
+c00036 fix residue cells: max k3 1440.47 psi 3.64491 psinu 28.0123
+c00039 v1 residue cells: max k3 3184.63 psi 4.27097 psinu 65.1538
+c00039 fix residue cells: max k3 1502.62 psi 3.652 psinu 29.3049
+
+[job] end 2026-12-12T18:20:11Z rc 0 cpu 0.4 s wall 0 s VmHWM(maxrss) 31 MB

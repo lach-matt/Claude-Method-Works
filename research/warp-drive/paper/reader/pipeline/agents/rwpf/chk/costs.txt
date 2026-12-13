@@ -1,0 +1,6 @@
+- validate (1, D_A) 0.9 and (1, D*) 1.9; selftest (1, D_A) 16.8; bnbw ×3 at (1, D_A) 4.6 and at (1, D*) 9.6;
+- wpfrun (1, D_A) 150.9 (837.8 s wall, 429 MB);
+- with the fixes (`code_fix`): validate (1, D_A) 0.9, selftest (1, D_A) 17.2, wpfrun (1, D*) at six levels with 1,000
+  nodes 120.8 (671.6 s wall, 591 MB); the qm_ check 0.2;
+- metered total 323.8 CPU-s. The checks `chk/g1chk.py`, `chk/argmax_out.py` and `chk/bnbw_txt.py` were not metered;
+  each is a few CPU-seconds (`bnbw_txt.py` runs bnbw four times). Peak RSS stayed at or below 591 MB throughout.

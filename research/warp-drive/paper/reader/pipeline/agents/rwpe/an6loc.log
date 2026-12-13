@@ -1,0 +1,12 @@
+1A top (-2.0228, 2.4506) lam 1.04929 on u node True; tau2 2.5304 in knots [2.513, 2.634] (R1 a_i 2.579, 4.276); nearest knot 2.513 a_i 2.579, neighbours 4.910 / 4.276, local min True, dip below neighbours chord 78%
+    R1 a_i: 6 of 35 interior knots are strict local minima (evaluator a_i: 2); R1 a_o: 0 (of 22); largest dips ['2.513:78%', '1.612:41%', '2.260:28%', '1.366:15%']
+    tau1 -2.0033 vs u* -2.0 and last u node -2.0228
+2A top (-2.4341, 2.4506) lam 1.09258 on u node False; tau2 2.5263 in knots [2.513, 2.634] (R1 a_i 2.895, 4.206); nearest knot 2.513 a_i 2.895, neighbours 5.284 / 4.206, local min True, dip below neighbours chord 64%
+    R1 a_i: 5 of 35 interior knots are strict local minima (evaluator a_i: 1); R1 a_o: 0 (of 22); largest dips ['2.750:67%', '2.513:64%', '2.260:53%', '1.250:12%']
+    tau1 -2.4146 vs u* -2.0 and last u node -2.0228
+1S top (-1.1215, 2.1956) lam 1.14582 on u node False; tau2 2.2844 in knots [2.260, 2.388] (R1 a_i 8.439, 11.133); nearest knot 2.260 a_i 8.439, neighbours 10.131 / 11.133, local min True, dip below neighbours chord 26%
+    R1 a_i: 3 of 35 interior knots are strict local minima (evaluator a_i: 3); R1 a_o: 2 (of 46); largest dips ['1.612:29%', '2.260:26%', '1.366:15%', '2.964:14%']
+    tau1 -1.1045 vs u* -1.1 and last u node -1.1000
+2S top (-1.1148, 1.7720) lam 1.17616 on u node False; tau2 1.8609 in knots [1.740, 1.869] (R1 a_i 6.172, 7.479); nearest knot 1.869 a_i 7.479, neighbours 6.172 / 13.536, local min False, dip below neighbours chord 32%
+    R1 a_i: 10 of 35 interior knots are strict local minima (evaluator a_i: 2); R1 a_o: 1 (of 46); largest dips ['2.260:82%', '1.869:32%', '2.860:29%', '3.061:23%']
+    tau1 -1.1021 vs u* -1.1 and last u node -1.1000

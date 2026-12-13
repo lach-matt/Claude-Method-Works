@@ -1,0 +1,9 @@
+K13 Killing on S^3: True
+K13 = x1 d3 - x3 d1 on the embedding: True
+L_K P and D_A L_K P built (3 s)
+LK2 terms 6 (5 s)
+
+real	95m0.364s
+user	12m37.474s
+sys	0m1.862s
+exit 124

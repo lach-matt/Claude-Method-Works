@@ -1,0 +1,12 @@
+[job] start 2026-12-12T17:24:21Z avail 13081 MB: python3 -I /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpgf/scripts/rerun_g.py 1 1 111 fix
+element (1,1) batch 111 cells [488, 489, 490, 491, 492, 493, 494, 495] mode fix: 108.9 CPU-s
+  k0 Gw 0.0145665  max GJ 0.0145665  Gmax_cells ['0.01457', '0.01453', '0.01441', '0.01421', '0.01392', '0.01354', '0.01307', '0.01248']
+      stored Gw 0.0145665 max GJ 0.0145665; bit-identical GJ/Gw/Gmax_cells (True, True, True); max-cell ratio new/stored 1; every word new<=stored True
+  k1 Gw 0.115333  max GJ 0.0893654  Gmax_cells ['0.08937', '0.08886', '0.08665', '0.08345', '0.07869', '0.07215', '0.06378', '0.04887']
+      stored Gw 0.115333 max GJ 0.0893654; bit-identical GJ/Gw/Gmax_cells (True, True, True); max-cell ratio new/stored 1; every word new<=stored True
+  k2 Gw 0.690538  max GJ 0.256213  Gmax_cells ['0.2537', '0.2562', '0.2499', '0.2387', '0.2239', '0.2062', '0.1905', '0.1776']
+      stored Gw 0.690538 max GJ 0.256213; bit-identical GJ/Gw/Gmax_cells (True, True, True); max-cell ratio new/stored 1; every word new<=stored True
+  k3 Gw 8.27274  max GJ 1.42272  Gmax_cells ['1.423', '1.305', '1.209', '1.108', '1.007', '0.9002', '0.7946', '0.7114']
+      stored Gw 8.27274 max GJ 1.42272; bit-identical GJ/Gw/Gmax_cells (True, True, True); max-cell ratio new/stored 1; every word new<=stored True
+
+[job] end 2026-12-12T17:26:11Z rc 0 cpu 109.0 s wall 110 s VmHWM(maxrss) 1371 MB

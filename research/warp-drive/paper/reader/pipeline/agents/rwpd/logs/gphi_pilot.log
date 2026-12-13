@@ -1,0 +1,5 @@
+2026-12-12T00:58:41Z start (12019 MB available): python3 w/wpd.py gphi pilot_tB2 2 1 --pilot 1 --grid 9,9,8 --batch 4
+  element (2,1) mu 1: batch 1/324 (4 cells) 43 CPU-s; 75 s
+element (2,1) PILOT, PARTIAL (not stored): G^rho >= 8.267321140779895 over 4 of 1296 cells (grid (9, 9, 8)), 43.2 CPU-s, VmHWM 927 MB; per k (Gmax, Gw): [(0, 0.12076122355188106, 0.12076122355188106), (1, 0.6664397399873444, 0.888906864288904), (2, 1.8782047654427572, 4.596058507656125), (3, 8.267321140779895, 35.96639160165513)]
+RUSAGE rc=0 cpu_user=41.8 cpu_sys=1.6 maxrss_mb=927 wall=75
+2026-12-12T00:59:57Z end rc=0

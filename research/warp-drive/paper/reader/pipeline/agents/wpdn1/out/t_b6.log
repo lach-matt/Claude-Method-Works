@@ -1,0 +1,50 @@
+start Sun Dec 13 03:14:38 UTC 2026 avail 9230MB: python3 b6.py --dev ../out/t_conv_40_0.05b.pkl --out ../out/t_b6.json
+x 0.300000 eps0 nan eps1 nan dinv nan e2WUps nan K1f 0.0731 K1d 0.0731 xi 1.98e-47
+{
+ "eps0": [
+  "nan",
+  [
+   0.3,
+   0.5
+  ]
+ ],
+ "eps1": [
+  "nan",
+  [
+   0.3,
+   0.5
+  ]
+ ],
+ "dinv": [
+  "nan",
+  [
+   0.3,
+   0.5
+  ]
+ ],
+ "e2WUps": [
+  "nan",
+  [
+   0.3,
+   0.5
+  ]
+ ],
+ "K1f": [
+  "[0.073148292 +/- 2.01e-10]",
+  [
+   0.3,
+   0.5
+  ]
+ ],
+ "K1d": [
+  "[0.073148292 +/- 2.01e-10]",
+  [
+   0.3,
+   0.5
+  ]
+ ],
+ "xi_prime": "[1.9847885e-47 +/- 1.70e-55]"
+}
+rusage: exit 0 cpu_user 4.1 s cpu_sys 0.3 s maxrss 253 MB wall 37.1 s
+exit 0
+end Sun Dec 13 03:15:16 UTC 2026 wall 38 s

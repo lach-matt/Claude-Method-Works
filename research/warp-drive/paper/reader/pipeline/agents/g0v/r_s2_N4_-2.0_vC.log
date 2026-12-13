@@ -1,0 +1,17 @@
+[s2] geometry, extras, growth 26 s
+[s2] cached rates: 172
+[s2] u* -2.00 E faces 8 s: kappa {'point_seed_max': 1.069, 'point_seed_med': 1.002, 'face_seed_max': 1.591, 'face_seed_med': 1.122, 'face_opt_CS_max': 1.591, 'face_opt_CS_med': 1.122, 'face_opt_pure_max': 1.591, 'face_opt_pure_med': 1.124, 'face4_max': 1.591, 'face4_med': 1.244, 'edges': 0, 'merged_w4v4_max': 6.044, 'E_w4v4_max': 0.116, 'merged_w4v4_med': 5.117, 'E_w4v4_med': 0.016, 'CS_ratio': -3.697, 'C00_ratio': -4.067}
+[G0v] n rule w 0.5: dominated 1.0000; n quantiles [0.0065728726844564945, 0.007170344794569404, 0.009802935736944796, 0.020658432720772606, 0.06021867420203429, 0.16447054349183368, 0.3078868486205903]; log10 fo/f2o -1.200 -1.181 -1.110 -0.941 -0.700 -0.481 -0.347; fi/f2i -0.852 -0.841 -0.799 -0.748 -0.702 -0.657 -0.644
+[s2] u* -2.00: cap per unit vartheta: Sigma_1 1.034e-02 Sigma_2 1.966e-03; c_* kappa/2 1.89e-03; 12 pairs
+[G0u] A1 True A0 True B1 True B0 True W1 reb W0 reb U1RF True GEN False SFS 1 KAP 1/1 exact False/False
+[s2] u* -2.00 N 4: C1^z/C1^x at x 0.05: -1.20 -1.18 -1.16; share_k 0.94 0.94 0.93; ell 4.11 3.93 3.84; k1z 2.545 2.409 2.340
+[s2] u* -2.00 N 4: E constants 44 s
+[s2] u* -2.00 N 4: G0r brackets 9 s
+[s2] u* -2.00 N 4: G0r C_S^f, C_S^h 10 s: mu 0.0001 t 0.1 rho 1.164 f -0.32 h -0.25; mu 3e-05 t 0.03 rho 1.222 f -0.48 h -0.39; mu 1e-05 t 0.01 rho 1.257 f -0.62 h -0.52;
+[s2] u* -2.00 N 4: G0v one family 5 s: mu 0.0001 L 0:1.00 c 0.61 0.39 0.01 G +0.000 w.66 +0.000 r +0.115 | mu 3e-05 L 0:1.00 c 0.61 0.38 0.00 G +0.000 w.66 +0.000 r +0.115 | mu 1e-05 L 0:1.00 c 0.56 0.35 0.08 G +0.000 w.66 +0.000 r +0.115
+[s2] u* -2.00 N 4 mu 0.0001: rays + LPs 6 s
+[s2] u* -2.00 N 4 mu 0.0001: rule best so far -20.27 (f -20.27 rho -20.16) th 0.875 t2 0.01 sb 0.0001 mu 0.0001 split 0.95 x 0.0851
+[s2] u* -2.00 N 4 mu 3e-05: rays + LPs 7 s
+[s2] u* -2.00 N 4 mu 3e-05: rule best so far -20.02 (f -20.02 rho -19.98) th 0.875 t2 0.01 sb 0.0001 mu 3e-05 split 0.95 x 0.0466
+[s2] u* -2.00 N 4 mu 1e-05: rays + LPs 7 s
+[s2] u* -2.00 N 4 mu 1e-05: rule best so far -20.02 (f -20.02 rho -19.98) th 0.875 t2 0.01 sb 0.0001 mu 3e-05 split 0.95 x 0.0466

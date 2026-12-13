@@ -1,0 +1,17 @@
+All in `S/rwpf/` unless stated; md5 at hand-back.
+- `S/reader/reviews/R-WPF.md`: this review.
+- `WPF.fixed.md` (64974a67): the fixed copy, built from `notes/reports/WPF.md` (8117a7a4) by `chk/fixcopy.py` (18c1b247)
+  with `chk/g1_s1.txt` (73d9b0e2); every changed passage marked [R-WPF].
+- `code_fix/`: WPF's code with four files changed: `wpfrun.py` (d803d977) and `wpfnodes.py` (f8cf1ad1) pass the case's
+  𝔰_♭ (M1); `selftest.py` (2f6767ea) measures the k₁^p mutant on the independent row (m1); `prov4.py` (f8625ee7) cites
+  levelM_dz 806 (n2). Outputs: `code_fix/out/wpfrun_s1_S.json` (c2ac760d), `code_fix/out/selftest_s1_A.json` (f1a10f37).
+- `code/`: WPF's code copied unaltered (md5s as report §7); outputs of the reruns in `code/out/`, among them
+  `wpfrun_s1_A.json` (49f4a755).
+- `chk/g1chk.py` (6e8eaebe): W per query cell recomputed from WPF's saved cells, with the run's and the text's 𝔤₁.
+- `chk/argmax_out.py` (2623bbc1): the record's maximising node against D^κ, exact τ.
+- `chk/bnbw_txt.py` (89595cdc), output `chk/bnbw_txt.out` (409198e4): bnbw with the text's 𝔤₁ and the leaf 𝔰₁ as 𝔥.
+- `chk/qmchk.py` (c23c0534) over `chk/ceq_copy.py` (4e52c6af, the evaluator's `ceq.py`), output `chk/qmchk.out` (67f6c185).
+- `chk/cmpjson.py` (858a7cc7): key-by-key comparison of two outputs, cost keys skipped.
+- `run.sh` (4c29b27d), `run_fix.sh` (4d309f7d), `chain.sh` (e245bfec): WPF's `run_case2.sh` pointed at `code/` and
+  `code_fix/`, and the chain that ran the fixed jobs one after another.
+- `NOTES.md`: the working notes.

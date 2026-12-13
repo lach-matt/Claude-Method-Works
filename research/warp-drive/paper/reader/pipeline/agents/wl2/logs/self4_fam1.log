@@ -1,0 +1,4 @@
+15:23:46 start self4_fam1 avail 11740: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/code/wdself4.py fam1
+fam1 {"qcells": 60, "pieces": 159304, "table_below_direct": 0, "deep_sets_value": 22927, "terms2_below_direct": 0, "L_brackets_ge_L0": true, "L4_bracket_rise_median": 0.025232263937647215, "control_deep_at_bi": 22927, "control_decay_at_t2lo": 117554, "control_no_deep": 22927, "control_terms2_overdecay": 8, "L_shares": {"0": 0.2607879638671875, "1": 0.5675430297851562, "4": 0.156402587890625, "16": 0.01526641845703125}, "ok": true, "cpu_s": 42.4, "VmHWM_MB": 496.07421875}
+ALL OK
+TIME cpu_user 42.3 cpu_sys 0.4 wall 154 maxrss_MB 496 rc 0

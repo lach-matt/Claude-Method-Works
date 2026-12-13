@@ -1,0 +1,6 @@
+MOCK RUN: synthetic letters for a launcher test; nothing here is an enclosure
+level 0: 64 cells, 8 chunks, 8 complete and consistent
+level 1: 8 cells, 1 chunks, 1 complete and consistent
+case 1A: over 39 leaf cells meeting D^kappa: K3 <= 16995.6 (L 3791.25, threshold 21332.03), k3^psi <= 9.38268, k3^psi(nu) <= 356.405
+case 1S: over 71 leaf cells meeting D^kappa: K3 <= 3734.97 (L 6944.90, threshold 9217.45), k3^psi <= 2.03213, k3^psi(nu) <= 24.3656
+verify: 0 problems

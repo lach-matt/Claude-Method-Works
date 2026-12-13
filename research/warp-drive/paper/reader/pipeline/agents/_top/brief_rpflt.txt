@@ -1,0 +1,48 @@
+You are R-PREFLIGHT, an independent line-by-line reader for the reader's edition of the mathematics paper "Five-Dimensional Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes". A builder, PREFLIGHT (work package A of SCOPE-R), measured in floating point where Appendix C's targets will land once the proved route replaces the evaluator's floats: K₃ floored at its proved lower bounds, f formed with the numbers 𝒢^Φ, the faces on τ-slabs with one option per slab, a finer x grid, all four together with a slack, the offset SCOPE-R could not trace, and the running production's margin against the result. Its headline: every f pin moves down by 0.43–0.61 decades, almost all of it 𝒢^Φ; and at the new "rule row" the production's worst element in (1, D_A) keeps only 0.64 decades (0.06 if a chart factor ×3.8 applies). Nothing it says counts until you have checked it. These figures will decide the one re-pin of the targets and possibly the production's parameters, so the check matters.
+
+- **Working directory:** /home/user/Claude-Method-Works/research/warp-drive/paper/reader/, branch ccr-af9edcf6-9a60sz, HEAD 04c33b08. Use absolute paths.
+- **Scratchpad:** /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad, written S/ below. Work in S/rpflt/.
+
+**What you read.**
+- **The report:** notes/reports/PREFLIGHT.md (rewrapped; original S/reader/reports/PREFLIGHT.md, md5 bace7eee).
+- **Its work:** S/pflt/ (read only): NOTES.md, k3scan/, probe/, run/ (every run's config, record and log; runs.done), draft/, item8.py, and the files of its §10 with md5s.
+- **The evaluator and its record:** S/comb27/levelM_dz.py (md5 38c26247), S/comb27/levelV_s{1,2}_4_{-2.0,-1.1}_vq_dDK_XSC.json; notes/reports/COMB27.md.
+- **The plan and the inputs it cites:** notes/reports/SCOPE-R.md, RIG-LIE2.md, P-RES2.md (with S/pres2/meas_tables.md), B-SOLV.md, PHI-C.md and notes/reviews/R-PHI-C.md (which corrects PHI-C's F2 and measures how far P-RES2's floats sit below the text), SLAB-G.md (the face integrals on τ-slabs, whose validation found the evaluator's S_F and S_M below the text's integral at (1, D_A)).
+- **The text:** chapters/87-ten-l5.md (md5 6a21e38a), in particular sec:tl5-hfxi (lem:tl5-hfxi-residual 10121–10175), lem:tl5-hfphi-residual 10509–10596, sec:tl5-hfaleph (thm:tl5-hfaleph4 11929); proofs/P-APPC2.md (md5 443c510e): sec:appc-outcomes, the targets and their rule (bound/10, rounded down), lines 1205–1256 (f_ij, ϱ_ij, 𝒢^ϱ_ij, the re-forming of f with 𝒢^Φ).
+- **The production:** S/prodprep/cfg/s1A.cfg, S/prodprep/run_s1A/check_00/ACCEPTED.md (read only; never touch S/prodprep or S/bsolv otherwise).
+
+**Check:**
+1. **Each change is the text's (§1–§6).** For each change say whether the evaluator copy PREFLIGHT ran implements exactly what the text (or SCOPE-R's plan, where that is the brief) says, from the diffs of its evaluator copies against levelM_dz.py: K₃ floored at L and replaced by L; 𝒢^Φ in place of the program's conversion (which 𝒢^Φ numbers were used, from where, chart e and chart g, at which μ; P-RES2's floats are below the text by up to +0.042 decades per R-PHI-C, so say how that carries); the faces on τ-slabs with the strip; one option per slab; the finer x grid and the cap level 0.753451 in (1, D*) that "misses the present f pin −27.70 by 0.0006" (explain what that means for the present pin: was it formed on another grid, or is it not reachable, and does any printed figure rest on it?).
+2. **The offset (§3).** Re-derive it: do HMAX, R22, R22Q and G1X, set to their list values, reproduce the XSC records exactly in all four cases (re-run at least one case), and does the text form each with the row's own 𝔰₁, s_b and θ (give the lines)? Then the claim that the records are conservative by 0.008–0.016 at their own rows.
+3. **The provisional targets (§7, §0).** Re-run C7 in at least one D_A case and one D* case (the cheapest settings that reproduce the quoted rows; runs take up to 45 minutes under the present load) and reproduce the rule row and the same-floor row. Check the rounding and the rule (bound/10, rounded down) against P-APPC2. Check the slack rows. Check "the same-floor row": what it is, whether the text's rule picks it or the rule row, and what each costs.
+4. **The production's margin (§8).** Check every figure of the (1, D_A) table against its sources (B-SOLV §12, P-RES2's per-element factors, the chart factor ×3.8 and where it comes from), and whether P-RES2's layout-A factors at nodes can stand in for layout B's (the running production is layout B; PHI-G is computing the per-element numbers on it). Check the D* table and the p sizing (Λ₃/q, B-SOLV §12.L). Say plainly what is measured, what deduced and what estimated, and whether the conclusion "p = 52 suffices; the own part of (2,1) is what is at stake" follows.
+5. **What follows, for the coordinator.** Without choosing, set out the options for the one re-pin in (1, D_A) — rule row, same-floor row, chart g, a row lower on the front — each with its targets, the production's margin at (2,1), and what would have to be measured to settle it (the own part of (2,1) at M = 184; the chart factor; layout-B factors). Say which of PREFLIGHT's "could not be settled" items (§9) blocks the re-pin and which does not.
+6. **Consistency.** Every figure in §0 against the section it comes from; every "computed" figure against a run record; labels (computed, deduced, estimated, read) used as defined.
+
+**Deliver** a review at S/reader/reviews/R-PREFLIGHT.md.
+- Findings are graded M (a figure that is wrong in a direction that could mislead the re-pin or the production, a change that is not the text's, a label that claims more than was done), m (a gap or mislabel that does not change a conclusion) or n (wording).
+- Each finding gives its file and line, what is wrong, and the fix.
+- If the report needs fixes, write a fixed copy at S/rpflt/PREFLIGHT.fixed.md.
+- End with a verdict: CONFIRMED, CONFIRMED WITH THE FIXED COPY, or NOT CONFIRMED with what would settle it.
+
+**Rules.**
+- Edit no repository file and commit nothing. Never write in the repository root.
+- Do not read method/, drive/, extracted/ or recovered/.
+- Never use the Workflow tool, and spawn no subagents.
+- **Computation.** Four cores, about 3.3 of them held by a production run and a reference solve that must not be slowed; other agents run beside you.
+  - Prefix every job with `echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj;`.
+  - Run each job at nice 19 with OMP_NUM_THREADS=OPENBLAS_NUM_THREADS=MKL_NUM_THREADS=1, under 2.5 GB, one at a time.
+  - Start a job only if `free -m` shows more than 4,000 MB available.
+  - Give every background command an explicit timeout under 100 minutes.
+  - Set PYTHONDONTWRITEBYTECODE=1.
+- Never touch S/bsolv/, S/prodprep/ (beyond reading the two files named) or any running process you did not start. S/pflt/, S/comb27/, S/pres2/, S/rig* and S/scoper/ are read only; copy what you need into S/rpflt/.
+- Keep notes in S/rpflt/NOTES.md as you go; the container restarts without warning.
+- Refer to the author as they/them.
+
+**Hand back** with:
+- the verdict;
+- the findings by grade, with one line each;
+- the options of item 5 in a short table;
+- the review's path and md5, and the fixed copy's if any.
+
+If a write to S/reader/reviews/ is refused, put the whole review in your final answer and say so at the top.

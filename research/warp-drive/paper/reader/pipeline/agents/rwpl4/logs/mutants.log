@@ -1,0 +1,16 @@
+start 2026-12-12T07:02:30Z avail 10496 MB: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpl4/tools/mutants.py
+safe4_one                    rc 0  FAIL 0    selftest: 62 of 62 passed, 5.8 CPU-s
+safe4_below                  rc 1  FAIL 2    FAIL letters6: the matrix form of the real-word bound of P (|B| = 3) is >= the term-by-term sum and within 1e-
+l4_no_parent_min             rc 1  FAIL 4    FAIL l4: level 0 computed, level 1 takes its parent's values (child cap parent with +inf raw ends), L4 = max(L
+l4_L4_is_L4x                 rc 0  FAIL 0    selftest: 62 of 62 passed, 5.8 CPU-s
+l4_raw_parent_when_computed  rc 1  FAIL 1    FAIL l4: level 0 computed, level 1 takes its parent's values (child cap parent with +inf raw ends), L4 = max(L
+mu_up_no_round               rc 1  FAIL 0  TRACEBACK  AssertionError
+check_cf_no_mu               rc 1  FAIL 1    FAIL negative controls: a C_f record at binary64 1e-6 (below the case mu) and one with kmax 3 each fail (; kma
+check_l4_no_parent           rc 1  FAIL 1    FAIL negative controls: a record not intersected with its parent, one with L4 below max(L3, L4x), and one whos
+gate_always                  rc 1  FAIL 2    FAIL next: with the letters not DONE and no letters job claimable, when = 'done' (enable's default) gives 'L4 
+next_l4_no_parent_wait       rc 1  FAIL 1  TRACEBACK  FAIL next: with the letters DONE it gives "L4 0 0" first, and WAITs (not "L4 1 c") while level 1's parents hav
+cf_nan_kept                  rc 1  FAIL 1    FAIL cf: a G^Phi that phic returns as NaN is recorded as +inf (Gw_2 = nan, finite = False) and the record pass
+real_level_no_inf            rc 0  FAIL 0    selftest: 62 of 62 passed, 5.7 CPU-s
+check_l4_no_L4max            rc 1  FAIL 1    FAIL negative controls: a record not intersected with its parent, one with L4 below max(L3, L4x), and one whos
+[run.py] rc 0 cpu 84.5 s (user 82.6 sys 1.9) maxrss 79 MB wall 489 s
+rc 0 end 2026-12-12T07:10:40Z

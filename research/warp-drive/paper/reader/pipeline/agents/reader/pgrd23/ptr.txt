@@ -1,0 +1,1 @@
+[[sec:tl5-hftheta]] enlarges the smallness 𝔰₁^v of the bootstrap ([[thm:tl5-hftheta4]], [[thm:tl5-hftheta]]).

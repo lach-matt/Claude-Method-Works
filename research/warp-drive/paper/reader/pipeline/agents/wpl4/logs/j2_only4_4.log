@@ -1,0 +1,19 @@
+2026-12-12T01:09:59Z start (12467 MB available): python3 meas6.py only4 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpl4/meas/j2_only4_4.json /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpd/pilot/s1/store/L00/c00234.npz
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpl4/meas/meas6.py", line 86, in <module>
+    main()
+    ~~~~^^
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpl4/meas/meas6.py", line 65, in main
+    out, tm = L6.cell_letters6(bg, bx, N, 'tmk', words=words)
+              ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpl4/wpd2/code/eng/letters6.py", line 273, in cell_letters6
+    full[side] = (sel, real_bounds6(vals, side == 'B', len(sel), words))
+                       ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpl4/wpd2/code/eng/letters6.py", line 230, in real_bounds6
+    lev3 = {k: real_level(k, 3, CH.ZR, vals, swap, nc) for k in KINDS}
+               ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpl4/wpd2/code/eng/letters6.py", line 208, in real_level
+    V = np.stack([vals[(kind,) + lab] for lab in labs])          # (ncols, nc), every entry >= 0
+                  ~~~~^^^^^^^^^^^^^^^
+KeyError: ('P', 0, (0, 1))
+2026-12-12T01:47:56Z end rc=1

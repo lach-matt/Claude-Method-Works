@@ -1,0 +1,11 @@
+conv: 17 chunk files -> cv/2A_v0e (lattice sub2xA)
+conv: 43 chunk files -> cv/2D_v0e (lattice sub2x)
+conv: 17 chunk files -> cv/2A_v2e (lattice sub2xA)
+conv: 43 chunk files -> cv/2D_v2e (lattice sub2x)
+conv: 17 chunk files -> cv/2A_v3e (lattice sub2xA)
+conv: 43 chunk files -> cv/2D_v3e (lattice sub2x)
+conv: 17 chunk files -> cv/2A_v4e (lattice sub2xA)
+conv: 43 chunk files -> cv/2D_v4e (lattice sub2x)
+conv: 17 chunk files -> cv/2A_v4we (lattice sub2xA)
+conv: 43 chunk files -> cv/2D_v4we (lattice sub2x)
+runs3 rc 0

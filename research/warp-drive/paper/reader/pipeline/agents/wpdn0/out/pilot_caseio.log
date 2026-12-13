@@ -1,0 +1,17 @@
+block 1 R p 30 Nt 33 (eff 33) Ns 62 M 80 (eff 80) S2 -13787984061697453667906 max|C0|/den 4.115e-30 max|C1|/den 3.381e-28
+block 1 W p 30 Nt 35 (eff 35) Ns 60 M 80 (eff 80) S2 639573791348938688063806 max|C0|/den 4.238e-30 max|C1|/den 6.763e-04
+block 1 m p 30 Nt 36 (eff 36) Ns 62 M 80 (eff 80) S2 1369795302628148017056788516 max|C0|/den 1.647e-04 max|C1|/den 4.327e-02
+block 1 n p 30 Nt 36 (eff 36) Ns 62 M 80 (eff 80) S2 5148525974806990007613617993 max|C0|/den 1.593e-02 max|C1|/den 2.955e-03
+block 1 s p 30 Nt 33 (eff 33) Ns 61 M 80 (eff 80) S2 1943658715664636100780017 max|C0|/den 4.286e-30 max|C1|/den 8.823e-04
+block 2 R p 30 Nt 32 (eff 32) Ns 68 M 80 (eff 80) S2 432753809575530843906405 max|C0|/den 5.000e-30 max|C1|/den 3.986e-28
+block 2 W p 30 Nt 34 (eff 34) Ns 76 M 80 (eff 80) S2 -30643900310679813949977375 max|C0|/den 5.867e-30 max|C1|/den 3.336e-03
+block 2 m p 30 Nt 36 (eff 36) Ns 85 M 80 (eff 80) S2 4958553148515936757034974311 max|C0|/den 4.687e-04 max|C1|/den 1.244e-01
+block 2 n p 30 Nt 37 (eff 37) Ns 84 M 80 (eff 80) S2 18637517787648182362528326459 max|C0|/den 4.532e-02 max|C1|/den 1.425e-02
+block 2 s p 30 Nt 33 (eff 33) Ns 74 M 80 (eff 80) S2 38740544978571455815711652 max|C0|/den 5.351e-30 max|C1|/den 7.887e-03
+wrote ../out/case_pilot.pkl src md5 8b1fa491b49e873acbad1f6ab17f2f5a cpu 0.9 s
+['VmHWM:\t  137200 kB']
+
+real	0m8.281s
+user	0m0.940s
+sys	0m0.083s
+exit 0

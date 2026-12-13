@@ -1,0 +1,12 @@
+start 2026-12-12T07:44:41Z avail 12000 MB: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpl4/val/meas/val6dense.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpl4/val/out/val6dense.json /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpl4/meas/j1_full6_4.npz
+cell 0 (27 points): LR4 7947.2/1142.6=6.96  lev_P_3 34.8/17.8=1.95  lev_G1_3 528.2/171.3=3.08  lev_G2_3 7996.6/1032.7=7.74  lev_G3_3 7670.2/1031.4=7.44
+   neg: L2 62.3 vs 1032.7 fails True; LR2 63.1 vs 1142.6 fails True
+cell 1 (27 points): LR4 8300.5/1097.0=7.57  lev_P_3 34.3/17.8=1.93  lev_G1_3 544.2/166.3=3.27  lev_G2_3 8395.0/811.5=10.34  lev_G3_3 8042.6/851.9=9.44
+   neg: L2 64.5 vs 851.9 fails True; LR2 64.4 vs 1097.0 fails True
+cell 2 (27 points): LR4 8904.8/1047.7=8.50  lev_P_3 34.6/17.7=1.95  lev_G1_3 573.0/159.3=3.60  lev_G2_3 9091.4/774.6=11.74  lev_G3_3 8692.2/812.9=10.69
+   neg: L2 68.0 vs 812.9 fails True; LR2 67.3 vs 1047.7 fails True
+cell 3 (27 points): LR4 9823.0/1004.3=9.78  lev_P_3 35.4/17.5=2.03  lev_G1_3 618.4/151.5=4.08  lev_G2_3 10166.1/747.1=13.61  lev_G3_3 9690.8/782.0=12.39
+   neg: L2 73.3 vs 782.0 fails True; LR2 72.4 vs 1004.3 fails True
+all contained: True; negative control fails at every cell: True; cpu 23.9 vmhwm 231
+[run.py] rc 0 cpu 24.6 s (user 23.4 sys 1.2) maxrss 231 MB wall 124 s
+rc 0 end 2026-12-12T07:46:45Z

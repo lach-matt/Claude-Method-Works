@@ -1,0 +1,16 @@
+{
+ "schema": "RWPG1-K0/1",
+ "Z_LO": 3.2247250523076576,
+ "boxes": 19833,
+ "o1": "sup_s1_A_o1.npz",
+ "o1_sha256": "513131ba89e3931215ecda7a2adb4408f0b97cebe9a72c49c667091755e60bf0",
+ "nodes": 13320,
+ "kA_max": 2.719788199303605,
+ "kB_min": 3.3596905172177687,
+ "kA_over_kB_max": 0.7727953044636027,
+ "ratio_max": 0.6618918853987731,
+ "kA_max_le_Z_LO": true,
+ "margin_dec": 0.0739576064572376,
+ "label": "computed",
+ "wppdump_sha256": "8dc6ed0fad8778c6cb7b76650121794527e5a9acefe347796da895df5040a65c"
+}

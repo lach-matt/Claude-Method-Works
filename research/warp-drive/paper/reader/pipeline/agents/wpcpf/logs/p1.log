@@ -1,0 +1,34 @@
+2026-12-12T04:13:46Z start (12161 MB available): python3 code/prof1.py 2
+init 14.838997632
+level0 2.6867148100000016
+vals0 0.028160631999998742
+step 3.402224186999998
+vals1 0.03894458400000289
+{'P': 25, 'a': 5, 'B': 125, 'c': 25, 'G': 625} {'P': 3, 'a': 2, 'B': 2, 'c': 1, 'G': 1}
+         1887761 function calls in 7.000 seconds
+
+   Ordered by: cumulative time
+   List reduced from 120 to 18 due to restriction <18>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.004    0.004    7.000    7.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf/code/cpf.py:300(step)
+     9077    0.041    0.000    6.043    0.001 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf/code/eng/che.py:43(mul)
+     6980    0.010    0.000    6.024    0.001 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf/code/eng/che.py:230(tmul)
+     9077    0.438    0.000    5.868    0.001 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf/code/eng/bjet.py:129(__mul__)
+        5    0.061    0.012    3.612    0.722 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf/code/eng/che.py:306(lie)
+        6    0.028    0.005    3.294    0.549 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf/code/cpf.py:43(cprod)
+    11799    0.473    0.000    2.230    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf/code/eng/tmk.py:343(__mul__)
+     9077    0.508    0.000    0.800    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf/code/eng/tmk.py:152(_cmul)
+     9077    0.200    0.000    0.753    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf/code/eng/tmk.py:491(segsum)
+     9077    0.039    0.000    0.732    0.000 /usr/local/lib/python3.13/site-packages/numpy/lib/_arraysetops_impl.py:145(unique)
+     9077    0.325    0.000    0.686    0.000 /usr/local/lib/python3.13/site-packages/numpy/lib/_arraysetops_impl.py:350(_unique1d)
+    18154    0.199    0.000    0.684    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf/code/eng/bjet.py:45(_nz)
+   103658    0.672    0.000    0.672    0.000 {method 'reduce' of 'numpy.ufunc' objects}
+    30481    0.538    0.000    0.661    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf/code/eng/tmk.py:220(__getitem__)
+    72616    0.591    0.000    0.591    0.000 {method 'reshape' of 'numpy.ndarray' objects}
+    18154    0.259    0.000    0.551    0.000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf/code/eng/tmk.py:207(_ad)
+    48107    0.064    0.000    0.508    0.000 {method 'any' of 'numpy.ndarray' objects}
+    48107    0.039    0.000    0.443    0.000 /usr/local/lib/python3.13/site-packages/numpy/_core/_methods.py:55(_any)
+
+
+2026-12-12T04:14:30Z end rc=0

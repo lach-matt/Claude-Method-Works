@@ -1,0 +1,20 @@
+2026-12-12T01:03:20Z start (12767 MB available): bash -c python3 optest.py 1 1S 0.744248,0.417567,-0.5 8; python3 optest.py 2 2A -0.819645,-0.248,-0.5 10; python3 optest.py 1 1A -0.300516,0.232,-0.5 8
+B_0_1_1S dilation 0.182557  gram 0.182555
+B_0_2_1S dilation 0.802333  gram 0.822433
+B_0_3_1S dilation 4.895105  gram 4.905944
+B_1_2_1S dilation 0.800645  gram 0.822433
+B_1_3_1S dilation 5.278969  gram 5.292133
+B_2_3_1S dilation 4.175955  gram 4.186603
+B_0_1_2A dilation 0.000018  gram 0.000018
+B_0_2_2A dilation 0.009483  gram 0.009599
+B_0_3_2A dilation 0.236402  gram 0.236418
+B_1_2_2A dilation 0.009471  gram 0.009603
+B_1_3_2A dilation 0.128777  gram 0.128901
+B_2_3_2A dilation 0.134256  gram 0.134269
+B_0_1_1A dilation 0.007092  gram 0.007092
+B_0_2_1A dilation 0.155210  gram 0.156498
+B_0_3_1A dilation 0.377242  gram 0.381672
+B_1_2_1A dilation 0.155290  gram 0.156538
+B_1_3_1A dilation 0.216127  gram 0.217725
+B_2_3_1A dilation 0.201733  gram 0.197953
+2026-12-12T01:03:27Z end rc=0

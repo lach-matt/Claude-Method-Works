@@ -1,0 +1,10 @@
+Sun Dec 13 06:49:57 UTC 2026
+avail 11574 MB; python3 -I -B /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpi/test/ovl_one.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpi/prod_w 2 1 4
+element (2,1) strip v xi [-7.9550, -6.9077] v [1.9625, 2.0375]: max|dF| 2.96e-47; Lambda by order (t, sigma, x): 0: 6.18e-37 1: 1.60e-33 2: 3.42e-30 3: 6.30e-27 4: 1.02e-23 (R >= 2.76, 0 s)
+resources {'cpu_s': 0.6, 'VmHWM_MB': 53.5, 'VmRSS_MB': 48.4}
+
+real	0m3.380s
+user	0m0.435s
+sys	0m0.189s
+exit 0
+Sun Dec 13 06:50:01 UTC 2026

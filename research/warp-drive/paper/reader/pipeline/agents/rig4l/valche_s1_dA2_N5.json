@@ -1,0 +1,4322 @@
+{
+ "seed": 1,
+ "nodes": "dA2",
+ "N": 5,
+ "npts": 102,
+ "t_ref_s": 29.635687112808228,
+ "t_eng_s": 1253.1967747211456,
+ "kinds": {
+  "P": {
+   "n_words": 105,
+   "max_rel_absx_le_0.99": 0.04762764313288092,
+   "max_rel_absx_gt_0.99": 0.9999999999984927,
+   "worst_word": "('P', 1, (4, 1))"
+  },
+  "G1": {
+   "n_words": 105,
+   "max_rel_absx_le_0.99": 4.801279479814792e-06,
+   "max_rel_absx_gt_0.99": 0.9999999950092501,
+   "worst_word": "('G1', 1, (3, 3))"
+  },
+  "G2": {
+   "n_words": 30,
+   "max_rel_absx_le_0.99": 3.1584059084119334e-08,
+   "max_rel_absx_gt_0.99": 0.9980424788196303,
+   "worst_word": "('G2', 1, (2,))"
+  },
+  "G3": {
+   "n_words": 100,
+   "max_rel_absx_le_0.99": 6.624991313115075e-08,
+   "max_rel_absx_gt_0.99": 0.9999999989495849,
+   "worst_word": "('G3', 1, (3, 2))"
+  },
+  "R": {
+   "n_words": 81,
+   "max_rel_absx_le_0.99": 6.634450989482655e-08,
+   "max_rel_absx_gt_0.99": 0.9999999996727751,
+   "worst_word": "('R', 0, (3, 1, 4))"
+  },
+  "H": {
+   "n_words": 80,
+   "max_rel_absx_le_0.99": 0.00241322157142414,
+   "max_rel_absx_gt_0.99": 0.0009806070902117485,
+   "worst_word": "('H', 1, (2, 0))"
+  }
+ },
+ "arbitration": [
+  {
+   "word": "('P', 0, ())",
+   "n_disagree": 50,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 7.906763828258467e-09,
+   "max_ball_relwidth": 0.00010899205051867007
+  },
+  {
+   "word": "('P', 0, (0,))",
+   "n_disagree": 19,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 5.054253104231869e-10,
+   "max_ball_relwidth": 1.8862285630426085e-06
+  },
+  {
+   "word": "('P', 0, (1, 0))",
+   "n_disagree": 28,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 1.4034600049545321e-09,
+   "max_ball_relwidth": 7.585305315657414e-06
+  },
+  {
+   "word": "('P', 0, (2, 0))",
+   "n_disagree": 28,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 1.4034600049545321e-09,
+   "max_ball_relwidth": 7.585305315657414e-06
+  },
+  {
+   "word": "('P', 0, (3, 0))",
+   "n_disagree": 28,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 1.4034600049545321e-09,
+   "max_ball_relwidth": 7.585305315657414e-06
+  },
+  {
+   "word": "('P', 0, (4, 0))",
+   "n_disagree": 28,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 1.4034600049545321e-09,
+   "max_ball_relwidth": 7.585305315657414e-06
+  },
+  {
+   "word": "('P', 0, (1,))",
+   "n_disagree": 46,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 1.1508614049640116e-08,
+   "max_ball_relwidth": 0.0002587271818837334
+  },
+  {
+   "word": "('P', 0, (0, 1))",
+   "n_disagree": 28,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 1.4034600049545321e-09,
+   "max_ball_relwidth": 7.585305309305685e-06
+  },
+  {
+   "word": "('P', 0, (1, 1))",
+   "n_disagree": 56,
+   "n_float_outside_ball": 10,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 9.895124532259039e-05,
+   "max_ball_relwidth": 0.0023691437382434206
+  },
+  {
+   "word": "('P', 0, (2, 1))",
+   "n_disagree": 57,
+   "n_float_outside_ball": 9,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.00032236837540078,
+   "max_ball_relwidth": 0.01786393135491473
+  },
+  {
+   "word": "('P', 0, (3, 1))",
+   "n_disagree": 57,
+   "n_float_outside_ball": 10,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.00044280203160756233,
+   "max_ball_relwidth": 0.008657865591836598
+  },
+  {
+   "word": "('P', 0, (4, 1))",
+   "n_disagree": 55,
+   "n_float_outside_ball": 10,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 9.913875113048797e-05,
+   "max_ball_relwidth": 0.0017843626898553758
+  },
+  {
+   "word": "('P', 0, (2,))",
+   "n_disagree": 46,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 1.1508614049640116e-08,
+   "max_ball_relwidth": 0.0002587271818837334
+  },
+  {
+   "word": "('P', 0, (0, 2))",
+   "n_disagree": 28,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 1.4034600049545321e-09,
+   "max_ball_relwidth": 7.585305309305685e-06
+  },
+  {
+   "word": "('P', 0, (1, 2))",
+   "n_disagree": 57,
+   "n_float_outside_ball": 9,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.00032236837540078,
+   "max_ball_relwidth": 0.01786393135491473
+  },
+  {
+   "word": "('P', 0, (2, 2))",
+   "n_disagree": 56,
+   "n_float_outside_ball": 10,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 9.895124532259039e-05,
+   "max_ball_relwidth": 0.0023691437382434206
+  },
+  {
+   "word": "('P', 0, (3, 2))",
+   "n_disagree": 55,
+   "n_float_outside_ball": 10,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 9.913875113048797e-05,
+   "max_ball_relwidth": 0.0017843626898553758
+  },
+  {
+   "word": "('P', 0, (4, 2))",
+   "n_disagree": 57,
+   "n_float_outside_ball": 10,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.00044280203160756233,
+   "max_ball_relwidth": 0.008657865591836598
+  },
+  {
+   "word": "('P', 0, (3,))",
+   "n_disagree": 46,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 1.1508614049640116e-08,
+   "max_ball_relwidth": 0.0002587271818837334
+  },
+  {
+   "word": "('P', 0, (0, 3))",
+   "n_disagree": 28,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 1.4034600049545321e-09,
+   "max_ball_relwidth": 7.585305309305685e-06
+  },
+  {
+   "word": "('P', 0, (1, 3))",
+   "n_disagree": 57,
+   "n_float_outside_ball": 10,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.00044280203160756233,
+   "max_ball_relwidth": 0.008657865591836598
+  },
+  {
+   "word": "('P', 0, (2, 3))",
+   "n_disagree": 55,
+   "n_float_outside_ball": 10,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 9.913875113048797e-05,
+   "max_ball_relwidth": 0.0017843626898553758
+  },
+  {
+   "word": "('P', 0, (3, 3))",
+   "n_disagree": 56,
+   "n_float_outside_ball": 10,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 9.895124532259039e-05,
+   "max_ball_relwidth": 0.0023691437382434206
+  },
+  {
+   "word": "('P', 0, (4, 3))",
+   "n_disagree": 57,
+   "n_float_outside_ball": 9,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.00032236837540078,
+   "max_ball_relwidth": 0.01786393135491473
+  },
+  {
+   "word": "('P', 0, (4,))",
+   "n_disagree": 46,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 1.1508614049640116e-08,
+   "max_ball_relwidth": 0.0002587271818837334
+  },
+  {
+   "word": "('P', 0, (0, 4))",
+   "n_disagree": 28,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 1.4034600049545321e-09,
+   "max_ball_relwidth": 7.585305309305685e-06
+  },
+  {
+   "word": "('P', 0, (1, 4))",
+   "n_disagree": 55,
+   "n_float_outside_ball": 10,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 9.913875113048797e-05,
+   "max_ball_relwidth": 0.0017843626898553758
+  },
+  {
+   "word": "('P', 0, (2, 4))",
+   "n_disagree": 57,
+   "n_float_outside_ball": 10,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.00044280203160756233,
+   "max_ball_relwidth": 0.008657865591836598
+  },
+  {
+   "word": "('P', 0, (3, 4))",
+   "n_disagree": 57,
+   "n_float_outside_ball": 9,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.00032236837540078,
+   "max_ball_relwidth": 0.01786393135491473
+  },
+  {
+   "word": "('P', 0, (4, 4))",
+   "n_disagree": 56,
+   "n_float_outside_ball": 10,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 9.895124532259039e-05,
+   "max_ball_relwidth": 0.0023691437382434206
+  },
+  {
+   "word": "('P', 1, ())",
+   "n_disagree": 51,
+   "n_float_outside_ball": 6,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999709805988484,
+   "max_ball_relwidth": 502.19300302818533
+  },
+  {
+   "word": "('P', 1, (0,))",
+   "n_disagree": 46,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 1.1563860569265426e-08,
+   "max_ball_relwidth": 8.65728798117394e-05
+  },
+  {
+   "word": "('P', 1, (0, 0))",
+   "n_disagree": 30,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 1.3617419676130613e-09,
+   "max_ball_relwidth": 3.8139123373063415e-06
+  },
+  {
+   "word": "('P', 1, (1, 0))",
+   "n_disagree": 56,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 9.031345786903343e-05,
+   "max_ball_relwidth": 0.000533057262010108
+  },
+  {
+   "word": "('P', 1, (2, 0))",
+   "n_disagree": 56,
+   "n_float_outside_ball": 10,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.0002942385824956988,
+   "max_ball_relwidth": 0.004354309224401176
+  },
+  {
+   "word": "('P', 1, (3, 0))",
+   "n_disagree": 56,
+   "n_float_outside_ball": 10,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.00037270014070944497,
+   "max_ball_relwidth": 0.0017429200970439929
+  },
+  {
+   "word": "('P', 1, (4, 0))",
+   "n_disagree": 53,
+   "n_float_outside_ball": 9,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 8.556616529959385e-05,
+   "max_ball_relwidth": 0.000434438137568681
+  },
+  {
+   "word": "('P', 1, (1,))",
+   "n_disagree": 57,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999999941369871,
+   "max_ball_relwidth": 1850.1461601835817
+  },
+  {
+   "word": "('P', 1, (0, 1))",
+   "n_disagree": 56,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 9.031345786903343e-05,
+   "max_ball_relwidth": 0.0005330572620102353
+  },
+  {
+   "word": "('P', 1, (1, 1))",
+   "n_disagree": 62,
+   "n_float_outside_ball": 21,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.999999999994495,
+   "max_ball_relwidth": 276.40580284847573
+  },
+  {
+   "word": "('P', 1, (2, 1))",
+   "n_disagree": 60,
+   "n_float_outside_ball": 17,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999999999948718,
+   "max_ball_relwidth": 369.10215627407877
+  },
+  {
+   "word": "('P', 1, (3, 1))",
+   "n_disagree": 60,
+   "n_float_outside_ball": 19,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999999999984895,
+   "max_ball_relwidth": 262.5772860945147
+  },
+  {
+   "word": "('P', 1, (4, 1))",
+   "n_disagree": 57,
+   "n_float_outside_ball": 15,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999999927764625,
+   "max_ball_relwidth": 298.48034609268944
+  },
+  {
+   "word": "('P', 1, (2,))",
+   "n_disagree": 57,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999999942609545,
+   "max_ball_relwidth": 1890.102336409146
+  },
+  {
+   "word": "('P', 1, (0, 2))",
+   "n_disagree": 56,
+   "n_float_outside_ball": 10,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.00029423858249584024,
+   "max_ball_relwidth": 0.004354309224362062
+  },
+  {
+   "word": "('P', 1, (1, 2))",
+   "n_disagree": 60,
+   "n_float_outside_ball": 17,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999999999948718,
+   "max_ball_relwidth": 349.7578216779488
+  },
+  {
+   "word": "('P', 1, (2, 2))",
+   "n_disagree": 60,
+   "n_float_outside_ball": 18,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999999999948698,
+   "max_ball_relwidth": 349.7489942895313
+  },
+  {
+   "word": "('P', 1, (3, 2))",
+   "n_disagree": 58,
+   "n_float_outside_ball": 16,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999999927722145,
+   "max_ball_relwidth": 284.4676548151736
+  },
+  {
+   "word": "('P', 1, (4, 2))",
+   "n_disagree": 57,
+   "n_float_outside_ball": 16,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999999946272962,
+   "max_ball_relwidth": 284.462404869623
+  },
+  {
+   "word": "('P', 1, (3,))",
+   "n_disagree": 58,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.999999981599639,
+   "max_ball_relwidth": 616.5321741800466
+  },
+  {
+   "word": "('P', 1, (0, 3))",
+   "n_disagree": 56,
+   "n_float_outside_ball": 10,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.00037270014070930717,
+   "max_ball_relwidth": 0.0017429200970295409
+  },
+  {
+   "word": "('P', 1, (1, 3))",
+   "n_disagree": 60,
+   "n_float_outside_ball": 19,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999999999984895,
+   "max_ball_relwidth": 264.9035804786051
+  },
+  {
+   "word": "('P', 1, (2, 3))",
+   "n_disagree": 58,
+   "n_float_outside_ball": 16,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999999927722145,
+   "max_ball_relwidth": 300.3186922461185
+  },
+  {
+   "word": "('P', 1, (3, 3))",
+   "n_disagree": 60,
+   "n_float_outside_ball": 19,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999999999984927,
+   "max_ball_relwidth": 264.8918146521508
+  },
+  {
+   "word": "('P', 1, (4, 3))",
+   "n_disagree": 59,
+   "n_float_outside_ball": 16,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.999999997128856,
+   "max_ball_relwidth": 300.3056406983028
+  },
+  {
+   "word": "('P', 1, (4,))",
+   "n_disagree": 58,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999982917842287,
+   "max_ball_relwidth": 346.6861947535846
+  },
+  {
+   "word": "('P', 1, (0, 4))",
+   "n_disagree": 55,
+   "n_float_outside_ball": 10,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 8.556616529959385e-05,
+   "max_ball_relwidth": 0.00043443813756749406
+  },
+  {
+   "word": "('P', 1, (1, 4))",
+   "n_disagree": 57,
+   "n_float_outside_ball": 15,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.999999992754464,
+   "max_ball_relwidth": 285.05651575341864
+  },
+  {
+   "word": "('P', 1, (2, 4))",
+   "n_disagree": 57,
+   "n_float_outside_ball": 16,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999999946272962,
+   "max_ball_relwidth": 285.0761239729886
+  },
+  {
+   "word": "('P', 1, (3, 4))",
+   "n_disagree": 59,
+   "n_float_outside_ball": 16,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.999999997128856,
+   "max_ball_relwidth": 285.07004772151214
+  },
+  {
+   "word": "('P', 1, (4, 4))",
+   "n_disagree": 57,
+   "n_float_outside_ball": 16,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999999971217772,
+   "max_ball_relwidth": 285.0398713098971
+  },
+  {
+   "word": "('P', 2, ())",
+   "n_disagree": 51,
+   "n_float_outside_ball": 6,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999709805988484,
+   "max_ball_relwidth": 502.19300302818533
+  },
+  {
+   "word": "('P', 2, (0,))",
+   "n_disagree": 46,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 1.1563860569265426e-08,
+   "max_ball_relwidth": 8.65728798117394e-05
+  },
+  {
+   "word": "('P', 2, (1,))",
+   "n_disagree": 57,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999999942609545,
+   "max_ball_relwidth": 1890.102336409146
+  },
+  {
+   "word": "('P', 2, (2,))",
+   "n_disagree": 57,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999999941369871,
+   "max_ball_relwidth": 1850.1461601835817
+  },
+  {
+   "word": "('P', 2, (3,))",
+   "n_disagree": 58,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999982917842287,
+   "max_ball_relwidth": 346.6861947535846
+  },
+  {
+   "word": "('P', 2, (4,))",
+   "n_disagree": 58,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.999999981599639,
+   "max_ball_relwidth": 616.5321741800466
+  },
+  {
+   "word": "('P', 3, ())",
+   "n_disagree": 51,
+   "n_float_outside_ball": 6,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999709805988484,
+   "max_ball_relwidth": 502.19300302818533
+  },
+  {
+   "word": "('P', 3, (0,))",
+   "n_disagree": 46,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 1.1563860569265426e-08,
+   "max_ball_relwidth": 8.65728798117394e-05
+  },
+  {
+   "word": "('P', 3, (0, 0))",
+   "n_disagree": 30,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 1.3617419676130613e-09,
+   "max_ball_relwidth": 3.8139123373063415e-06
+  },
+  {
+   "word": "('P', 3, (1, 0))",
+   "n_disagree": 56,
+   "n_float_outside_ball": 10,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.00037270014070944497,
+   "max_ball_relwidth": 0.0017429200970439929
+  },
+  {
+   "word": "('P', 3, (2, 0))",
+   "n_disagree": 53,
+   "n_float_outside_ball": 9,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 8.556616529959385e-05,
+   "max_ball_relwidth": 0.000434438137568681
+  },
+  {
+   "word": "('P', 3, (3, 0))",
+   "n_disagree": 56,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 9.031345786903343e-05,
+   "max_ball_relwidth": 0.000533057262010108
+  },
+  {
+   "word": "('P', 3, (4, 0))",
+   "n_disagree": 56,
+   "n_float_outside_ball": 10,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.0002942385824956988,
+   "max_ball_relwidth": 0.004354309224401176
+  },
+  {
+   "word": "('P', 3, (1,))",
+   "n_disagree": 58,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.999999981599639,
+   "max_ball_relwidth": 616.5321741800466
+  },
+  {
+   "word": "('P', 3, (0, 1))",
+   "n_disagree": 56,
+   "n_float_outside_ball": 10,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.00037270014070930717,
+   "max_ball_relwidth": 0.0017429200970295409
+  },
+  {
+   "word": "('P', 3, (1, 1))",
+   "n_disagree": 60,
+   "n_float_outside_ball": 19,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999999999984927,
+   "max_ball_relwidth": 264.8918146521508
+  },
+  {
+   "word": "('P', 3, (2, 1))",
+   "n_disagree": 59,
+   "n_float_outside_ball": 16,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.999999997128856,
+   "max_ball_relwidth": 300.3056406983028
+  },
+  {
+   "word": "('P', 3, (3, 1))",
+   "n_disagree": 60,
+   "n_float_outside_ball": 19,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999999999984895,
+   "max_ball_relwidth": 264.9035804786051
+  },
+  {
+   "word": "('P', 3, (4, 1))",
+   "n_disagree": 58,
+   "n_float_outside_ball": 16,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999999927722145,
+   "max_ball_relwidth": 300.3186922461185
+  },
+  {
+   "word": "('P', 3, (2,))",
+   "n_disagree": 58,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999982917842287,
+   "max_ball_relwidth": 346.6861947535846
+  },
+  {
+   "word": "('P', 3, (0, 2))",
+   "n_disagree": 55,
+   "n_float_outside_ball": 10,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 8.556616529959385e-05,
+   "max_ball_relwidth": 0.00043443813756749406
+  },
+  {
+   "word": "('P', 3, (1, 2))",
+   "n_disagree": 59,
+   "n_float_outside_ball": 16,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.999999997128856,
+   "max_ball_relwidth": 285.07004772151214
+  },
+  {
+   "word": "('P', 3, (2, 2))",
+   "n_disagree": 57,
+   "n_float_outside_ball": 16,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999999971217772,
+   "max_ball_relwidth": 285.0398713098971
+  },
+  {
+   "word": "('P', 3, (3, 2))",
+   "n_disagree": 57,
+   "n_float_outside_ball": 15,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.999999992754464,
+   "max_ball_relwidth": 285.05651575341864
+  },
+  {
+   "word": "('P', 3, (4, 2))",
+   "n_disagree": 57,
+   "n_float_outside_ball": 16,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999999946272962,
+   "max_ball_relwidth": 285.0761239729886
+  },
+  {
+   "word": "('P', 3, (3,))",
+   "n_disagree": 57,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999999941369871,
+   "max_ball_relwidth": 1850.1461601835817
+  },
+  {
+   "word": "('P', 3, (0, 3))",
+   "n_disagree": 56,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 9.031345786903343e-05,
+   "max_ball_relwidth": 0.0005330572620102353
+  },
+  {
+   "word": "('P', 3, (1, 3))",
+   "n_disagree": 60,
+   "n_float_outside_ball": 19,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999999999984895,
+   "max_ball_relwidth": 262.5772860945147
+  },
+  {
+   "word": "('P', 3, (2, 3))",
+   "n_disagree": 57,
+   "n_float_outside_ball": 15,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999999927764625,
+   "max_ball_relwidth": 298.48034609268944
+  },
+  {
+   "word": "('P', 3, (3, 3))",
+   "n_disagree": 62,
+   "n_float_outside_ball": 21,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.999999999994495,
+   "max_ball_relwidth": 276.40580284847573
+  },
+  {
+   "word": "('P', 3, (4, 3))",
+   "n_disagree": 60,
+   "n_float_outside_ball": 17,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999999999948718,
+   "max_ball_relwidth": 369.10215627407877
+  },
+  {
+   "word": "('P', 3, (4,))",
+   "n_disagree": 57,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999999942609545,
+   "max_ball_relwidth": 1890.102336409146
+  },
+  {
+   "word": "('P', 3, (0, 4))",
+   "n_disagree": 56,
+   "n_float_outside_ball": 10,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.00029423858249584024,
+   "max_ball_relwidth": 0.004354309224362062
+  },
+  {
+   "word": "('P', 3, (1, 4))",
+   "n_disagree": 58,
+   "n_float_outside_ball": 16,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999999927722145,
+   "max_ball_relwidth": 284.4676548151736
+  },
+  {
+   "word": "('P', 3, (2, 4))",
+   "n_disagree": 57,
+   "n_float_outside_ball": 16,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999999946272962,
+   "max_ball_relwidth": 284.462404869623
+  },
+  {
+   "word": "('P', 3, (3, 4))",
+   "n_disagree": 60,
+   "n_float_outside_ball": 17,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999999999948718,
+   "max_ball_relwidth": 349.7578216779488
+  },
+  {
+   "word": "('P', 3, (4, 4))",
+   "n_disagree": 60,
+   "n_float_outside_ball": 18,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999999999948698,
+   "max_ball_relwidth": 349.7489942895313
+  },
+  {
+   "word": "('P', 4, ())",
+   "n_disagree": 51,
+   "n_float_outside_ball": 6,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999709805988484,
+   "max_ball_relwidth": 502.19300302818533
+  },
+  {
+   "word": "('P', 4, (0,))",
+   "n_disagree": 46,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 1.1563860569265426e-08,
+   "max_ball_relwidth": 8.65728798117394e-05
+  },
+  {
+   "word": "('P', 4, (1,))",
+   "n_disagree": 58,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999982917842287,
+   "max_ball_relwidth": 346.6861947535846
+  },
+  {
+   "word": "('P', 4, (2,))",
+   "n_disagree": 58,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.999999981599639,
+   "max_ball_relwidth": 616.5321741800466
+  },
+  {
+   "word": "('P', 4, (3,))",
+   "n_disagree": 57,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999999942609545,
+   "max_ball_relwidth": 1890.102336409146
+  },
+  {
+   "word": "('P', 4, (4,))",
+   "n_disagree": 57,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999999941369871,
+   "max_ball_relwidth": 1850.1461601835817
+  },
+  {
+   "word": "('G1', 0, ())",
+   "n_disagree": 18,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 5.09676197317573e-10,
+   "max_ball_relwidth": 3.4299755077833924e-06
+  },
+  {
+   "word": "('G1', 0, (1, 0))",
+   "n_disagree": 11,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 2.836084499469884e-10,
+   "max_ball_relwidth": 5.882459834031117e-06
+  },
+  {
+   "word": "('G1', 0, (2, 0))",
+   "n_disagree": 11,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 2.836084499469884e-10,
+   "max_ball_relwidth": 5.882459834031117e-06
+  },
+  {
+   "word": "('G1', 0, (3, 0))",
+   "n_disagree": 11,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 2.836084499469884e-10,
+   "max_ball_relwidth": 5.882459834031117e-06
+  },
+  {
+   "word": "('G1', 0, (4, 0))",
+   "n_disagree": 11,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 2.836084499469884e-10,
+   "max_ball_relwidth": 5.882459834031117e-06
+  },
+  {
+   "word": "('G1', 0, (1,))",
+   "n_disagree": 24,
+   "n_float_outside_ball": 2,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 3.0376930622265043e-09,
+   "max_ball_relwidth": 1.606622962757742e-05
+  },
+  {
+   "word": "('G1', 0, (0, 1))",
+   "n_disagree": 11,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 2.8360884130307403e-10,
+   "max_ball_relwidth": 5.8827735678136626e-06
+  },
+  {
+   "word": "('G1', 0, (1, 1))",
+   "n_disagree": 42,
+   "n_float_outside_ball": 3,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 4.983826126397224e-08,
+   "max_ball_relwidth": 0.00023619392123186935
+  },
+  {
+   "word": "('G1', 0, (2, 1))",
+   "n_disagree": 64,
+   "n_float_outside_ball": 4,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 1.4237708738366217e-07,
+   "max_ball_relwidth": 0.0016198701181837046
+  },
+  {
+   "word": "('G1', 0, (3, 1))",
+   "n_disagree": 59,
+   "n_float_outside_ball": 4,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 3.746924116481558e-07,
+   "max_ball_relwidth": 0.000758298949578071
+  },
+  {
+   "word": "('G1', 0, (4, 1))",
+   "n_disagree": 59,
+   "n_float_outside_ball": 3,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 1.0860335641914449e-07,
+   "max_ball_relwidth": 0.00015481057566557073
+  },
+  {
+   "word": "('G1', 0, (2,))",
+   "n_disagree": 24,
+   "n_float_outside_ball": 2,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 3.0376930622265043e-09,
+   "max_ball_relwidth": 1.606622962757742e-05
+  },
+  {
+   "word": "('G1', 0, (0, 2))",
+   "n_disagree": 11,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 2.8360884130307403e-10,
+   "max_ball_relwidth": 5.8827735678136626e-06
+  },
+  {
+   "word": "('G1', 0, (1, 2))",
+   "n_disagree": 64,
+   "n_float_outside_ball": 4,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 1.4237708738366217e-07,
+   "max_ball_relwidth": 0.0016198701181837046
+  },
+  {
+   "word": "('G1', 0, (2, 2))",
+   "n_disagree": 42,
+   "n_float_outside_ball": 3,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 4.983826126397224e-08,
+   "max_ball_relwidth": 0.00023619392123186935
+  },
+  {
+   "word": "('G1', 0, (3, 2))",
+   "n_disagree": 59,
+   "n_float_outside_ball": 3,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 1.0860335641914449e-07,
+   "max_ball_relwidth": 0.00015481057566557073
+  },
+  {
+   "word": "('G1', 0, (4, 2))",
+   "n_disagree": 59,
+   "n_float_outside_ball": 4,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 3.746924116481558e-07,
+   "max_ball_relwidth": 0.000758298949578071
+  },
+  {
+   "word": "('G1', 0, (3,))",
+   "n_disagree": 24,
+   "n_float_outside_ball": 2,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 3.0376930622265043e-09,
+   "max_ball_relwidth": 1.606622962757742e-05
+  },
+  {
+   "word": "('G1', 0, (0, 3))",
+   "n_disagree": 11,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 2.8360884130307403e-10,
+   "max_ball_relwidth": 5.8827735678136626e-06
+  },
+  {
+   "word": "('G1', 0, (1, 3))",
+   "n_disagree": 59,
+   "n_float_outside_ball": 4,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 3.746924116481558e-07,
+   "max_ball_relwidth": 0.000758298949578071
+  },
+  {
+   "word": "('G1', 0, (2, 3))",
+   "n_disagree": 59,
+   "n_float_outside_ball": 3,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 1.0860335641914449e-07,
+   "max_ball_relwidth": 0.00015481057566557073
+  },
+  {
+   "word": "('G1', 0, (3, 3))",
+   "n_disagree": 42,
+   "n_float_outside_ball": 3,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 4.983826126397224e-08,
+   "max_ball_relwidth": 0.00023619392123186935
+  },
+  {
+   "word": "('G1', 0, (4, 3))",
+   "n_disagree": 64,
+   "n_float_outside_ball": 4,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 1.4237708738366217e-07,
+   "max_ball_relwidth": 0.0016198701181837046
+  },
+  {
+   "word": "('G1', 0, (4,))",
+   "n_disagree": 24,
+   "n_float_outside_ball": 2,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 3.0376930622265043e-09,
+   "max_ball_relwidth": 1.606622962757742e-05
+  },
+  {
+   "word": "('G1', 0, (0, 4))",
+   "n_disagree": 11,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 2.8360884130307403e-10,
+   "max_ball_relwidth": 5.8827735678136626e-06
+  },
+  {
+   "word": "('G1', 0, (1, 4))",
+   "n_disagree": 59,
+   "n_float_outside_ball": 3,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 1.0860335641914449e-07,
+   "max_ball_relwidth": 0.00015481057566557073
+  },
+  {
+   "word": "('G1', 0, (2, 4))",
+   "n_disagree": 59,
+   "n_float_outside_ball": 4,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 3.746924116481558e-07,
+   "max_ball_relwidth": 0.000758298949578071
+  },
+  {
+   "word": "('G1', 0, (3, 4))",
+   "n_disagree": 64,
+   "n_float_outside_ball": 4,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 1.4237708738366217e-07,
+   "max_ball_relwidth": 0.0016198701181837046
+  },
+  {
+   "word": "('G1', 0, (4, 4))",
+   "n_disagree": 42,
+   "n_float_outside_ball": 3,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 4.983826126397224e-08,
+   "max_ball_relwidth": 0.00023619392123186935
+  },
+  {
+   "word": "('G1', 1, ())",
+   "n_disagree": 54,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.0500232219796771,
+   "max_ball_relwidth": 0.00010533625927918606
+  },
+  {
+   "word": "('G1', 1, (0,))",
+   "n_disagree": 31,
+   "n_float_outside_ball": 4,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 1.2377447672133643e-08,
+   "max_ball_relwidth": 3.4147628205369987e-06
+  },
+  {
+   "word": "('G1', 1, (0, 0))",
+   "n_disagree": 9,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 3.5456828304564674e-10,
+   "max_ball_relwidth": 2.4464790552817733e-06
+  },
+  {
+   "word": "('G1', 1, (1, 0))",
+   "n_disagree": 42,
+   "n_float_outside_ball": 6,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 7.469977069385762e-07,
+   "max_ball_relwidth": 6.7831805304257e-05
+  },
+  {
+   "word": "('G1', 1, (2, 0))",
+   "n_disagree": 63,
+   "n_float_outside_ball": 5,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 1.0806896653787846e-05,
+   "max_ball_relwidth": 0.000431797206195863
+  },
+  {
+   "word": "('G1', 1, (3, 0))",
+   "n_disagree": 60,
+   "n_float_outside_ball": 6,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 1.3637293152628922e-06,
+   "max_ball_relwidth": 0.00018373593925627435
+  },
+  {
+   "word": "('G1', 1, (4, 0))",
+   "n_disagree": 52,
+   "n_float_outside_ball": 4,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 1.2772137754293478e-07,
+   "max_ball_relwidth": 4.706134404128862e-05
+  },
+  {
+   "word": "('G1', 1, (1,))",
+   "n_disagree": 56,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9908118545958529,
+   "max_ball_relwidth": 0.000691355491842773
+  },
+  {
+   "word": "('G1', 1, (0, 1))",
+   "n_disagree": 42,
+   "n_float_outside_ball": 7,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 9.764620473237362e-07,
+   "max_ball_relwidth": 6.783180529383961e-05
+  },
+  {
+   "word": "('G1', 1, (1, 1))",
+   "n_disagree": 61,
+   "n_float_outside_ball": 16,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999999612196271,
+   "max_ball_relwidth": 0.014748711574936495
+  },
+  {
+   "word": "('G1', 1, (2, 1))",
+   "n_disagree": 60,
+   "n_float_outside_ball": 14,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.999999979136074,
+   "max_ball_relwidth": 0.025461854720703204
+  },
+  {
+   "word": "('G1', 1, (3, 1))",
+   "n_disagree": 60,
+   "n_float_outside_ball": 16,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999999950092501,
+   "max_ball_relwidth": 0.028290181036619764
+  },
+  {
+   "word": "('G1', 1, (4, 1))",
+   "n_disagree": 60,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999912054240179,
+   "max_ball_relwidth": 0.0059283556859036236
+  },
+  {
+   "word": "('G1', 1, (2,))",
+   "n_disagree": 58,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9971792888465509,
+   "max_ball_relwidth": 0.005070808630440082
+  },
+  {
+   "word": "('G1', 1, (0, 2))",
+   "n_disagree": 63,
+   "n_float_outside_ball": 5,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 1.4847035562568248e-05,
+   "max_ball_relwidth": 0.00043179720609071794
+  },
+  {
+   "word": "('G1', 1, (1, 2))",
+   "n_disagree": 60,
+   "n_float_outside_ball": 14,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.999999979136074,
+   "max_ball_relwidth": 0.02417048199617718
+  },
+  {
+   "word": "('G1', 1, (2, 2))",
+   "n_disagree": 61,
+   "n_float_outside_ball": 14,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999999791360553,
+   "max_ball_relwidth": 0.024170481992499573
+  },
+  {
+   "word": "('G1', 1, (3, 2))",
+   "n_disagree": 60,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999961025860034,
+   "max_ball_relwidth": 0.01846989840816444
+  },
+  {
+   "word": "('G1', 1, (4, 2))",
+   "n_disagree": 60,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999982235228414,
+   "max_ball_relwidth": 0.018500344575288506
+  },
+  {
+   "word": "('G1', 1, (3,))",
+   "n_disagree": 57,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9985520296577394,
+   "max_ball_relwidth": 0.0019876217114899782
+  },
+  {
+   "word": "('G1', 1, (0, 3))",
+   "n_disagree": 60,
+   "n_float_outside_ball": 6,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 1.7907133214535281e-06,
+   "max_ball_relwidth": 0.0001837359392120601
+  },
+  {
+   "word": "('G1', 1, (1, 3))",
+   "n_disagree": 60,
+   "n_float_outside_ball": 16,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999999950092501,
+   "max_ball_relwidth": 0.028275766251478453
+  },
+  {
+   "word": "('G1', 1, (2, 3))",
+   "n_disagree": 60,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999961025860034,
+   "max_ball_relwidth": 0.01732786771382123
+  },
+  {
+   "word": "('G1', 1, (3, 3))",
+   "n_disagree": 61,
+   "n_float_outside_ball": 16,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999999950092456,
+   "max_ball_relwidth": 0.028275764332914382
+  },
+  {
+   "word": "('G1', 1, (4, 3))",
+   "n_disagree": 61,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999982234048755,
+   "max_ball_relwidth": 0.017327867735065054
+  },
+  {
+   "word": "('G1', 1, (4,))",
+   "n_disagree": 57,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9936506798216421,
+   "max_ball_relwidth": 0.0005076389292511546
+  },
+  {
+   "word": "('G1', 1, (0, 4))",
+   "n_disagree": 52,
+   "n_float_outside_ball": 4,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 1.7103968243151422e-07,
+   "max_ball_relwidth": 4.706134403288225e-05
+  },
+  {
+   "word": "('G1', 1, (1, 4))",
+   "n_disagree": 60,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.999974615436421,
+   "max_ball_relwidth": 0.004109062897830561
+  },
+  {
+   "word": "('G1', 1, (2, 4))",
+   "n_disagree": 60,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999982235228414,
+   "max_ball_relwidth": 0.017369847750228037
+  },
+  {
+   "word": "('G1', 1, (3, 4))",
+   "n_disagree": 61,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999982234048755,
+   "max_ball_relwidth": 0.01734019068313402
+  },
+  {
+   "word": "('G1', 1, (4, 4))",
+   "n_disagree": 60,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999884295101484,
+   "max_ball_relwidth": 0.004163200463745385
+  },
+  {
+   "word": "('G1', 2, ())",
+   "n_disagree": 54,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.0500232219796771,
+   "max_ball_relwidth": 0.00010533625927918606
+  },
+  {
+   "word": "('G1', 2, (0,))",
+   "n_disagree": 31,
+   "n_float_outside_ball": 4,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 1.2377447672133643e-08,
+   "max_ball_relwidth": 3.4147628205369987e-06
+  },
+  {
+   "word": "('G1', 2, (1,))",
+   "n_disagree": 58,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9971792888465509,
+   "max_ball_relwidth": 0.005070808630440082
+  },
+  {
+   "word": "('G1', 2, (2,))",
+   "n_disagree": 56,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9908118545958529,
+   "max_ball_relwidth": 0.000691355491842773
+  },
+  {
+   "word": "('G1', 2, (3,))",
+   "n_disagree": 57,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9936506798216421,
+   "max_ball_relwidth": 0.0005076389292511546
+  },
+  {
+   "word": "('G1', 2, (4,))",
+   "n_disagree": 57,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9985520296577394,
+   "max_ball_relwidth": 0.0019876217114899782
+  },
+  {
+   "word": "('G1', 3, ())",
+   "n_disagree": 54,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.0500232219796771,
+   "max_ball_relwidth": 0.00010533625927918606
+  },
+  {
+   "word": "('G1', 3, (0,))",
+   "n_disagree": 31,
+   "n_float_outside_ball": 4,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 1.2377447672133643e-08,
+   "max_ball_relwidth": 3.4147628205369987e-06
+  },
+  {
+   "word": "('G1', 3, (0, 0))",
+   "n_disagree": 9,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 3.5456828304564674e-10,
+   "max_ball_relwidth": 2.4464790552817733e-06
+  },
+  {
+   "word": "('G1', 3, (1, 0))",
+   "n_disagree": 60,
+   "n_float_outside_ball": 6,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 1.3637293152628922e-06,
+   "max_ball_relwidth": 0.00018373593925627435
+  },
+  {
+   "word": "('G1', 3, (2, 0))",
+   "n_disagree": 52,
+   "n_float_outside_ball": 4,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 1.2772137754293478e-07,
+   "max_ball_relwidth": 4.706134404128862e-05
+  },
+  {
+   "word": "('G1', 3, (3, 0))",
+   "n_disagree": 42,
+   "n_float_outside_ball": 6,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 7.469977069385762e-07,
+   "max_ball_relwidth": 6.7831805304257e-05
+  },
+  {
+   "word": "('G1', 3, (4, 0))",
+   "n_disagree": 63,
+   "n_float_outside_ball": 5,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 1.0806896653787846e-05,
+   "max_ball_relwidth": 0.000431797206195863
+  },
+  {
+   "word": "('G1', 3, (1,))",
+   "n_disagree": 57,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9985520296577394,
+   "max_ball_relwidth": 0.0019876217114899782
+  },
+  {
+   "word": "('G1', 3, (0, 1))",
+   "n_disagree": 60,
+   "n_float_outside_ball": 6,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 1.7907133214535281e-06,
+   "max_ball_relwidth": 0.0001837359392120601
+  },
+  {
+   "word": "('G1', 3, (1, 1))",
+   "n_disagree": 61,
+   "n_float_outside_ball": 16,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999999950092456,
+   "max_ball_relwidth": 0.028275764332914382
+  },
+  {
+   "word": "('G1', 3, (2, 1))",
+   "n_disagree": 61,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999982234048755,
+   "max_ball_relwidth": 0.017327867735065054
+  },
+  {
+   "word": "('G1', 3, (3, 1))",
+   "n_disagree": 60,
+   "n_float_outside_ball": 16,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999999950092501,
+   "max_ball_relwidth": 0.028275766251478453
+  },
+  {
+   "word": "('G1', 3, (4, 1))",
+   "n_disagree": 60,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999961025860034,
+   "max_ball_relwidth": 0.01732786771382123
+  },
+  {
+   "word": "('G1', 3, (2,))",
+   "n_disagree": 57,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9936506798216421,
+   "max_ball_relwidth": 0.0005076389292511546
+  },
+  {
+   "word": "('G1', 3, (0, 2))",
+   "n_disagree": 52,
+   "n_float_outside_ball": 4,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 1.7103968243151422e-07,
+   "max_ball_relwidth": 4.706134403288225e-05
+  },
+  {
+   "word": "('G1', 3, (1, 2))",
+   "n_disagree": 61,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999982234048755,
+   "max_ball_relwidth": 0.01734019068313402
+  },
+  {
+   "word": "('G1', 3, (2, 2))",
+   "n_disagree": 60,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999884295101484,
+   "max_ball_relwidth": 0.004163200463745385
+  },
+  {
+   "word": "('G1', 3, (3, 2))",
+   "n_disagree": 60,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.999974615436421,
+   "max_ball_relwidth": 0.004109062897830561
+  },
+  {
+   "word": "('G1', 3, (4, 2))",
+   "n_disagree": 60,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999982235228414,
+   "max_ball_relwidth": 0.017369847750228037
+  },
+  {
+   "word": "('G1', 3, (3,))",
+   "n_disagree": 56,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9908118545958529,
+   "max_ball_relwidth": 0.000691355491842773
+  },
+  {
+   "word": "('G1', 3, (0, 3))",
+   "n_disagree": 42,
+   "n_float_outside_ball": 7,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 9.764620473237362e-07,
+   "max_ball_relwidth": 6.783180529383961e-05
+  },
+  {
+   "word": "('G1', 3, (1, 3))",
+   "n_disagree": 60,
+   "n_float_outside_ball": 16,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999999950092501,
+   "max_ball_relwidth": 0.028290181036619764
+  },
+  {
+   "word": "('G1', 3, (2, 3))",
+   "n_disagree": 60,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999912054240179,
+   "max_ball_relwidth": 0.0059283556859036236
+  },
+  {
+   "word": "('G1', 3, (3, 3))",
+   "n_disagree": 61,
+   "n_float_outside_ball": 16,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999999612196271,
+   "max_ball_relwidth": 0.014748711574936495
+  },
+  {
+   "word": "('G1', 3, (4, 3))",
+   "n_disagree": 60,
+   "n_float_outside_ball": 14,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.999999979136074,
+   "max_ball_relwidth": 0.025461854720703204
+  },
+  {
+   "word": "('G1', 3, (4,))",
+   "n_disagree": 58,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9971792888465509,
+   "max_ball_relwidth": 0.005070808630440082
+  },
+  {
+   "word": "('G1', 3, (0, 4))",
+   "n_disagree": 63,
+   "n_float_outside_ball": 5,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 1.4847035562568248e-05,
+   "max_ball_relwidth": 0.00043179720609071794
+  },
+  {
+   "word": "('G1', 3, (1, 4))",
+   "n_disagree": 60,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999961025860034,
+   "max_ball_relwidth": 0.01846989840816444
+  },
+  {
+   "word": "('G1', 3, (2, 4))",
+   "n_disagree": 60,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999982235228414,
+   "max_ball_relwidth": 0.018500344575288506
+  },
+  {
+   "word": "('G1', 3, (3, 4))",
+   "n_disagree": 60,
+   "n_float_outside_ball": 14,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.999999979136074,
+   "max_ball_relwidth": 0.02417048199617718
+  },
+  {
+   "word": "('G1', 3, (4, 4))",
+   "n_disagree": 61,
+   "n_float_outside_ball": 14,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999999791360553,
+   "max_ball_relwidth": 0.024170481992499573
+  },
+  {
+   "word": "('G1', 4, ())",
+   "n_disagree": 54,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.0500232219796771,
+   "max_ball_relwidth": 0.00010533625927918606
+  },
+  {
+   "word": "('G1', 4, (0,))",
+   "n_disagree": 31,
+   "n_float_outside_ball": 4,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 1.2377447672133643e-08,
+   "max_ball_relwidth": 3.4147628205369987e-06
+  },
+  {
+   "word": "('G1', 4, (1,))",
+   "n_disagree": 57,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9936506798216421,
+   "max_ball_relwidth": 0.0005076389292511546
+  },
+  {
+   "word": "('G1', 4, (2,))",
+   "n_disagree": 57,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9985520296577394,
+   "max_ball_relwidth": 0.0019876217114899782
+  },
+  {
+   "word": "('G1', 4, (3,))",
+   "n_disagree": 58,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9971792888465509,
+   "max_ball_relwidth": 0.005070808630440082
+  },
+  {
+   "word": "('G1', 4, (4,))",
+   "n_disagree": 56,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9908118545958529,
+   "max_ball_relwidth": 0.000691355491842773
+  },
+  {
+   "word": "('G2', 0, ())",
+   "n_disagree": 2,
+   "n_float_outside_ball": 1,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 0.99999,
+   "max_rel": 6.404065684959974e-10,
+   "max_ball_relwidth": 8.031907312104624e-09
+  },
+  {
+   "word": "('G2', 0, (1,))",
+   "n_disagree": 12,
+   "n_float_outside_ball": 2,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 4.7479327759666005e-09,
+   "max_ball_relwidth": 5.390915980122844e-06
+  },
+  {
+   "word": "('G2', 0, (2,))",
+   "n_disagree": 12,
+   "n_float_outside_ball": 2,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 4.7479327759666005e-09,
+   "max_ball_relwidth": 5.390915980122844e-06
+  },
+  {
+   "word": "('G2', 0, (3,))",
+   "n_disagree": 12,
+   "n_float_outside_ball": 2,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 4.7479327759666005e-09,
+   "max_ball_relwidth": 5.390915980122844e-06
+  },
+  {
+   "word": "('G2', 0, (4,))",
+   "n_disagree": 12,
+   "n_float_outside_ball": 2,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 4.7479327759666005e-09,
+   "max_ball_relwidth": 5.390915980122844e-06
+  },
+  {
+   "word": "('G2', 1, ())",
+   "n_disagree": 30,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.016629059289060458,
+   "max_ball_relwidth": 3.380592665409749e-06
+  },
+  {
+   "word": "('G2', 1, (0,))",
+   "n_disagree": 9,
+   "n_float_outside_ball": 2,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 7.3115884220082866e-09,
+   "max_ball_relwidth": 1.9416050120985757e-06
+  },
+  {
+   "word": "('G2', 1, (1,))",
+   "n_disagree": 37,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9875102013500543,
+   "max_ball_relwidth": 6.738804560553004e-05
+  },
+  {
+   "word": "('G2', 1, (2,))",
+   "n_disagree": 57,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9962773674704752,
+   "max_ball_relwidth": 0.00042898869358350594
+  },
+  {
+   "word": "('G2', 1, (3,))",
+   "n_disagree": 56,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9980424788196303,
+   "max_ball_relwidth": 0.00018253544405752987
+  },
+  {
+   "word": "('G2', 1, (4,))",
+   "n_disagree": 49,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9911893858681041,
+   "max_ball_relwidth": 4.674843088827344e-05
+  },
+  {
+   "word": "('G2', 2, ())",
+   "n_disagree": 30,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.016629059289060458,
+   "max_ball_relwidth": 3.380592665409749e-06
+  },
+  {
+   "word": "('G2', 2, (0,))",
+   "n_disagree": 9,
+   "n_float_outside_ball": 2,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 7.3115884220082866e-09,
+   "max_ball_relwidth": 1.9416050120985757e-06
+  },
+  {
+   "word": "('G2', 2, (1,))",
+   "n_disagree": 57,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9962773674704752,
+   "max_ball_relwidth": 0.00042898869358350594
+  },
+  {
+   "word": "('G2', 2, (2,))",
+   "n_disagree": 37,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9875102013500543,
+   "max_ball_relwidth": 6.738804560553004e-05
+  },
+  {
+   "word": "('G2', 2, (3,))",
+   "n_disagree": 49,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9911893858681041,
+   "max_ball_relwidth": 4.674843088827344e-05
+  },
+  {
+   "word": "('G2', 2, (4,))",
+   "n_disagree": 56,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9980424788196303,
+   "max_ball_relwidth": 0.00018253544405752987
+  },
+  {
+   "word": "('G2', 3, ())",
+   "n_disagree": 30,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.016629059289060458,
+   "max_ball_relwidth": 3.380592665409749e-06
+  },
+  {
+   "word": "('G2', 3, (0,))",
+   "n_disagree": 9,
+   "n_float_outside_ball": 2,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 7.3115884220082866e-09,
+   "max_ball_relwidth": 1.9416050120985757e-06
+  },
+  {
+   "word": "('G2', 3, (1,))",
+   "n_disagree": 56,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9980424788196303,
+   "max_ball_relwidth": 0.00018253544405752987
+  },
+  {
+   "word": "('G2', 3, (2,))",
+   "n_disagree": 49,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9911893858681041,
+   "max_ball_relwidth": 4.674843088827344e-05
+  },
+  {
+   "word": "('G2', 3, (3,))",
+   "n_disagree": 37,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9875102013500543,
+   "max_ball_relwidth": 6.738804560553004e-05
+  },
+  {
+   "word": "('G2', 3, (4,))",
+   "n_disagree": 57,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9962773674704752,
+   "max_ball_relwidth": 0.00042898869358350594
+  },
+  {
+   "word": "('G2', 4, ())",
+   "n_disagree": 30,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.016629059289060458,
+   "max_ball_relwidth": 3.380592665409749e-06
+  },
+  {
+   "word": "('G2', 4, (0,))",
+   "n_disagree": 9,
+   "n_float_outside_ball": 2,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 7.3115884220082866e-09,
+   "max_ball_relwidth": 1.9416050120985757e-06
+  },
+  {
+   "word": "('G2', 4, (1,))",
+   "n_disagree": 49,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9911893858681041,
+   "max_ball_relwidth": 4.674843088827344e-05
+  },
+  {
+   "word": "('G2', 4, (2,))",
+   "n_disagree": 56,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9980424788196303,
+   "max_ball_relwidth": 0.00018253544405752987
+  },
+  {
+   "word": "('G2', 4, (3,))",
+   "n_disagree": 57,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9962773674704752,
+   "max_ball_relwidth": 0.00042898869358350594
+  },
+  {
+   "word": "('G2', 4, (4,))",
+   "n_disagree": 37,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9875102013500543,
+   "max_ball_relwidth": 6.738804560553004e-05
+  },
+  {
+   "word": "('G3', 0, (1,))",
+   "n_disagree": 11,
+   "n_float_outside_ball": 1,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 4.7553243430026205e-09,
+   "max_ball_relwidth": 5.390050790136167e-06
+  },
+  {
+   "word": "('G3', 0, (1, 1))",
+   "n_disagree": 42,
+   "n_float_outside_ball": 8,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 4.575550659840053e-05,
+   "max_ball_relwidth": 9.166611741956066e-05
+  },
+  {
+   "word": "('G3', 0, (2, 1))",
+   "n_disagree": 61,
+   "n_float_outside_ball": 7,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 2.4024456394689425e-05,
+   "max_ball_relwidth": 0.00022470742762583499
+  },
+  {
+   "word": "('G3', 0, (3, 1))",
+   "n_disagree": 57,
+   "n_float_outside_ball": 8,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.00022666278331614985,
+   "max_ball_relwidth": 0.00018512360567531113
+  },
+  {
+   "word": "('G3', 0, (4, 1))",
+   "n_disagree": 56,
+   "n_float_outside_ball": 5,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 2.0061188457707047e-05,
+   "max_ball_relwidth": 6.0437787602146436e-05
+  },
+  {
+   "word": "('G3', 0, (2,))",
+   "n_disagree": 11,
+   "n_float_outside_ball": 1,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 4.7553243430026205e-09,
+   "max_ball_relwidth": 5.390050790136167e-06
+  },
+  {
+   "word": "('G3', 0, (1, 2))",
+   "n_disagree": 61,
+   "n_float_outside_ball": 7,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 2.4024456394689425e-05,
+   "max_ball_relwidth": 0.00022470742762583499
+  },
+  {
+   "word": "('G3', 0, (2, 2))",
+   "n_disagree": 42,
+   "n_float_outside_ball": 8,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 4.575550659840053e-05,
+   "max_ball_relwidth": 9.166611741956066e-05
+  },
+  {
+   "word": "('G3', 0, (3, 2))",
+   "n_disagree": 56,
+   "n_float_outside_ball": 5,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 2.0061188457707047e-05,
+   "max_ball_relwidth": 6.0437787602146436e-05
+  },
+  {
+   "word": "('G3', 0, (4, 2))",
+   "n_disagree": 57,
+   "n_float_outside_ball": 8,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.00022666278331614985,
+   "max_ball_relwidth": 0.00018512360567531113
+  },
+  {
+   "word": "('G3', 0, (3,))",
+   "n_disagree": 11,
+   "n_float_outside_ball": 1,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 4.7553243430026205e-09,
+   "max_ball_relwidth": 5.390050790136167e-06
+  },
+  {
+   "word": "('G3', 0, (1, 3))",
+   "n_disagree": 57,
+   "n_float_outside_ball": 8,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.00022666278331614985,
+   "max_ball_relwidth": 0.00018512360567531113
+  },
+  {
+   "word": "('G3', 0, (2, 3))",
+   "n_disagree": 56,
+   "n_float_outside_ball": 5,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 2.0061188457707047e-05,
+   "max_ball_relwidth": 6.0437787602146436e-05
+  },
+  {
+   "word": "('G3', 0, (3, 3))",
+   "n_disagree": 42,
+   "n_float_outside_ball": 8,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 4.575550659840053e-05,
+   "max_ball_relwidth": 9.166611741956066e-05
+  },
+  {
+   "word": "('G3', 0, (4, 3))",
+   "n_disagree": 61,
+   "n_float_outside_ball": 7,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 2.4024456394689425e-05,
+   "max_ball_relwidth": 0.00022470742762583499
+  },
+  {
+   "word": "('G3', 0, (4,))",
+   "n_disagree": 11,
+   "n_float_outside_ball": 1,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 4.7553243430026205e-09,
+   "max_ball_relwidth": 5.390050790136167e-06
+  },
+  {
+   "word": "('G3', 0, (1, 4))",
+   "n_disagree": 56,
+   "n_float_outside_ball": 5,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 2.0061188457707047e-05,
+   "max_ball_relwidth": 6.0437787602146436e-05
+  },
+  {
+   "word": "('G3', 0, (2, 4))",
+   "n_disagree": 57,
+   "n_float_outside_ball": 8,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.00022666278331614985,
+   "max_ball_relwidth": 0.00018512360567531113
+  },
+  {
+   "word": "('G3', 0, (3, 4))",
+   "n_disagree": 61,
+   "n_float_outside_ball": 7,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 2.4024456394689425e-05,
+   "max_ball_relwidth": 0.00022470742762583499
+  },
+  {
+   "word": "('G3', 0, (4, 4))",
+   "n_disagree": 42,
+   "n_float_outside_ball": 8,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 4.575550659840053e-05,
+   "max_ball_relwidth": 9.166611741956066e-05
+  },
+  {
+   "word": "('G3', 1, (0,))",
+   "n_disagree": 9,
+   "n_float_outside_ball": 2,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 7.35593746581375e-09,
+   "max_ball_relwidth": 1.9415461317714807e-06
+  },
+  {
+   "word": "('G3', 1, (1, 0))",
+   "n_disagree": 38,
+   "n_float_outside_ball": 10,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.00010720132556711796,
+   "max_ball_relwidth": 3.827238517660984e-05
+  },
+  {
+   "word": "('G3', 1, (2, 0))",
+   "n_disagree": 65,
+   "n_float_outside_ball": 8,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 3.0607968314363364e-05,
+   "max_ball_relwidth": 0.0001493158477006171
+  },
+  {
+   "word": "('G3', 1, (3, 0))",
+   "n_disagree": 58,
+   "n_float_outside_ball": 8,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 8.579913534802605e-05,
+   "max_ball_relwidth": 9.382027258076138e-05
+  },
+  {
+   "word": "('G3', 1, (4, 0))",
+   "n_disagree": 52,
+   "n_float_outside_ball": 7,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 2.630520668457622e-05,
+   "max_ball_relwidth": 2.4194230014978827e-05
+  },
+  {
+   "word": "('G3', 1, (1,))",
+   "n_disagree": 37,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.987510201349566,
+   "max_ball_relwidth": 6.73878562897021e-05
+  },
+  {
+   "word": "('G3', 1, (0, 1))",
+   "n_disagree": 38,
+   "n_float_outside_ball": 10,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.00013522581059371153,
+   "max_ball_relwidth": 3.8273795687839365e-05
+  },
+  {
+   "word": "('G3', 1, (1, 1))",
+   "n_disagree": 69,
+   "n_float_outside_ball": 15,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.999999990178572,
+   "max_ball_relwidth": 0.0017729900780617935
+  },
+  {
+   "word": "('G3', 1, (2, 1))",
+   "n_disagree": 72,
+   "n_float_outside_ball": 14,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999999662045629,
+   "max_ball_relwidth": 0.0024940331879513655
+  },
+  {
+   "word": "('G3', 1, (3, 1))",
+   "n_disagree": 67,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999999989495849,
+   "max_ball_relwidth": 0.0026412646625102927
+  },
+  {
+   "word": "('G3', 1, (4, 1))",
+   "n_disagree": 69,
+   "n_float_outside_ball": 13,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999894365080192,
+   "max_ball_relwidth": 0.0008063793799181236
+  },
+  {
+   "word": "('G3', 1, (2,))",
+   "n_disagree": 57,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.996277367470964,
+   "max_ball_relwidth": 0.0004289852833248483
+  },
+  {
+   "word": "('G3', 1, (0, 2))",
+   "n_disagree": 65,
+   "n_float_outside_ball": 8,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 3.769392488707455e-05,
+   "max_ball_relwidth": 0.00014932853502467244
+  },
+  {
+   "word": "('G3', 1, (1, 2))",
+   "n_disagree": 72,
+   "n_float_outside_ball": 14,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999999662045629,
+   "max_ball_relwidth": 0.0024277992184869174
+  },
+  {
+   "word": "('G3', 1, (2, 2))",
+   "n_disagree": 72,
+   "n_float_outside_ball": 14,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.999999966204538,
+   "max_ball_relwidth": 0.0024277992184869976
+  },
+  {
+   "word": "('G3', 1, (3, 2))",
+   "n_disagree": 72,
+   "n_float_outside_ball": 13,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999953890032519,
+   "max_ball_relwidth": 0.001946956145073155
+  },
+  {
+   "word": "('G3', 1, (4, 2))",
+   "n_disagree": 72,
+   "n_float_outside_ball": 13,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999981323885111,
+   "max_ball_relwidth": 0.0019469561450732675
+  },
+  {
+   "word": "('G3', 1, (3,))",
+   "n_disagree": 56,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9980424788198909,
+   "max_ball_relwidth": 0.0001825348134499764
+  },
+  {
+   "word": "('G3', 1, (0, 3))",
+   "n_disagree": 58,
+   "n_float_outside_ball": 8,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.00011506911863062718,
+   "max_ball_relwidth": 9.382906666963878e-05
+  },
+  {
+   "word": "('G3', 1, (1, 3))",
+   "n_disagree": 67,
+   "n_float_outside_ball": 13,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999999989495849,
+   "max_ball_relwidth": 0.002646177756005144
+  },
+  {
+   "word": "('G3', 1, (2, 3))",
+   "n_disagree": 72,
+   "n_float_outside_ball": 13,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999953890032519,
+   "max_ball_relwidth": 0.002004785622884318
+  },
+  {
+   "word": "('G3', 1, (3, 3))",
+   "n_disagree": 66,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999999989495841,
+   "max_ball_relwidth": 0.0026240092740311754
+  },
+  {
+   "word": "('G3', 1, (4, 3))",
+   "n_disagree": 69,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999981393343927,
+   "max_ball_relwidth": 0.002012925015987228
+  },
+  {
+   "word": "('G3', 1, (4,))",
+   "n_disagree": 49,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9911893858682901,
+   "max_ball_relwidth": 4.6748007308532015e-05
+  },
+  {
+   "word": "('G3', 1, (0, 4))",
+   "n_disagree": 52,
+   "n_float_outside_ball": 7,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 3.553791585512552e-05,
+   "max_ball_relwidth": 2.4195666677501864e-05
+  },
+  {
+   "word": "('G3', 1, (1, 4))",
+   "n_disagree": 66,
+   "n_float_outside_ball": 13,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999690316311745,
+   "max_ball_relwidth": 0.0005838109957190697
+  },
+  {
+   "word": "('G3', 1, (2, 4))",
+   "n_disagree": 72,
+   "n_float_outside_ball": 13,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999981323885111,
+   "max_ball_relwidth": 0.0019475488416620442
+  },
+  {
+   "word": "('G3', 1, (3, 4))",
+   "n_disagree": 69,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999981393343927,
+   "max_ball_relwidth": 0.0019555009195317916
+  },
+  {
+   "word": "('G3', 1, (4, 4))",
+   "n_disagree": 64,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999875044123099,
+   "max_ball_relwidth": 0.0005893722770380328
+  },
+  {
+   "word": "('G3', 2, (0,))",
+   "n_disagree": 9,
+   "n_float_outside_ball": 2,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 7.35593746581375e-09,
+   "max_ball_relwidth": 1.9415461317714807e-06
+  },
+  {
+   "word": "('G3', 2, (1,))",
+   "n_disagree": 57,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.996277367470964,
+   "max_ball_relwidth": 0.0004289852833248483
+  },
+  {
+   "word": "('G3', 2, (2,))",
+   "n_disagree": 37,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.987510201349566,
+   "max_ball_relwidth": 6.73878562897021e-05
+  },
+  {
+   "word": "('G3', 2, (3,))",
+   "n_disagree": 49,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9911893858682901,
+   "max_ball_relwidth": 4.6748007308532015e-05
+  },
+  {
+   "word": "('G3', 2, (4,))",
+   "n_disagree": 56,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9980424788198909,
+   "max_ball_relwidth": 0.0001825348134499764
+  },
+  {
+   "word": "('G3', 3, (0,))",
+   "n_disagree": 9,
+   "n_float_outside_ball": 2,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 7.35593746581375e-09,
+   "max_ball_relwidth": 1.9415461317714807e-06
+  },
+  {
+   "word": "('G3', 3, (1, 0))",
+   "n_disagree": 58,
+   "n_float_outside_ball": 8,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 8.579913534802605e-05,
+   "max_ball_relwidth": 9.382027258076138e-05
+  },
+  {
+   "word": "('G3', 3, (2, 0))",
+   "n_disagree": 52,
+   "n_float_outside_ball": 7,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 2.630520668457622e-05,
+   "max_ball_relwidth": 2.4194230014978827e-05
+  },
+  {
+   "word": "('G3', 3, (3, 0))",
+   "n_disagree": 38,
+   "n_float_outside_ball": 10,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.00010720132556711796,
+   "max_ball_relwidth": 3.827238517660984e-05
+  },
+  {
+   "word": "('G3', 3, (4, 0))",
+   "n_disagree": 65,
+   "n_float_outside_ball": 8,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 3.0607968314363364e-05,
+   "max_ball_relwidth": 0.0001493158477006171
+  },
+  {
+   "word": "('G3', 3, (1,))",
+   "n_disagree": 56,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9980424788198909,
+   "max_ball_relwidth": 0.0001825348134499764
+  },
+  {
+   "word": "('G3', 3, (0, 1))",
+   "n_disagree": 58,
+   "n_float_outside_ball": 8,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.00011506911863062718,
+   "max_ball_relwidth": 9.382906666963878e-05
+  },
+  {
+   "word": "('G3', 3, (1, 1))",
+   "n_disagree": 66,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999999989495841,
+   "max_ball_relwidth": 0.0026240092740311754
+  },
+  {
+   "word": "('G3', 3, (2, 1))",
+   "n_disagree": 69,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999981393343927,
+   "max_ball_relwidth": 0.002012925015987228
+  },
+  {
+   "word": "('G3', 3, (3, 1))",
+   "n_disagree": 67,
+   "n_float_outside_ball": 13,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999999989495849,
+   "max_ball_relwidth": 0.002646177756005144
+  },
+  {
+   "word": "('G3', 3, (4, 1))",
+   "n_disagree": 72,
+   "n_float_outside_ball": 13,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999953890032519,
+   "max_ball_relwidth": 0.002004785622884318
+  },
+  {
+   "word": "('G3', 3, (2,))",
+   "n_disagree": 49,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9911893858682901,
+   "max_ball_relwidth": 4.6748007308532015e-05
+  },
+  {
+   "word": "('G3', 3, (0, 2))",
+   "n_disagree": 52,
+   "n_float_outside_ball": 7,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 3.553791585512552e-05,
+   "max_ball_relwidth": 2.4195666677501864e-05
+  },
+  {
+   "word": "('G3', 3, (1, 2))",
+   "n_disagree": 69,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999981393343927,
+   "max_ball_relwidth": 0.0019555009195317916
+  },
+  {
+   "word": "('G3', 3, (2, 2))",
+   "n_disagree": 64,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999875044123099,
+   "max_ball_relwidth": 0.0005893722770380328
+  },
+  {
+   "word": "('G3', 3, (3, 2))",
+   "n_disagree": 66,
+   "n_float_outside_ball": 13,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999690316311745,
+   "max_ball_relwidth": 0.0005838109957190697
+  },
+  {
+   "word": "('G3', 3, (4, 2))",
+   "n_disagree": 72,
+   "n_float_outside_ball": 13,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999981323885111,
+   "max_ball_relwidth": 0.0019475488416620442
+  },
+  {
+   "word": "('G3', 3, (3,))",
+   "n_disagree": 37,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.987510201349566,
+   "max_ball_relwidth": 6.73878562897021e-05
+  },
+  {
+   "word": "('G3', 3, (0, 3))",
+   "n_disagree": 38,
+   "n_float_outside_ball": 10,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.00013522581059371153,
+   "max_ball_relwidth": 3.8273795687839365e-05
+  },
+  {
+   "word": "('G3', 3, (1, 3))",
+   "n_disagree": 67,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999999989495849,
+   "max_ball_relwidth": 0.0026412646625102927
+  },
+  {
+   "word": "('G3', 3, (2, 3))",
+   "n_disagree": 69,
+   "n_float_outside_ball": 13,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999894365080192,
+   "max_ball_relwidth": 0.0008063793799181236
+  },
+  {
+   "word": "('G3', 3, (3, 3))",
+   "n_disagree": 69,
+   "n_float_outside_ball": 15,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.999999990178572,
+   "max_ball_relwidth": 0.0017729900780617935
+  },
+  {
+   "word": "('G3', 3, (4, 3))",
+   "n_disagree": 72,
+   "n_float_outside_ball": 14,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999999662045629,
+   "max_ball_relwidth": 0.0024940331879513655
+  },
+  {
+   "word": "('G3', 3, (4,))",
+   "n_disagree": 57,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.996277367470964,
+   "max_ball_relwidth": 0.0004289852833248483
+  },
+  {
+   "word": "('G3', 3, (0, 4))",
+   "n_disagree": 65,
+   "n_float_outside_ball": 8,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 3.769392488707455e-05,
+   "max_ball_relwidth": 0.00014932853502467244
+  },
+  {
+   "word": "('G3', 3, (1, 4))",
+   "n_disagree": 72,
+   "n_float_outside_ball": 13,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999953890032519,
+   "max_ball_relwidth": 0.001946956145073155
+  },
+  {
+   "word": "('G3', 3, (2, 4))",
+   "n_disagree": 72,
+   "n_float_outside_ball": 13,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999981323885111,
+   "max_ball_relwidth": 0.0019469561450732675
+  },
+  {
+   "word": "('G3', 3, (3, 4))",
+   "n_disagree": 72,
+   "n_float_outside_ball": 14,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999999662045629,
+   "max_ball_relwidth": 0.0024277992184869174
+  },
+  {
+   "word": "('G3', 3, (4, 4))",
+   "n_disagree": 72,
+   "n_float_outside_ball": 14,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.999999966204538,
+   "max_ball_relwidth": 0.0024277992184869976
+  },
+  {
+   "word": "('G3', 4, (0,))",
+   "n_disagree": 9,
+   "n_float_outside_ball": 2,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 7.35593746581375e-09,
+   "max_ball_relwidth": 1.9415461317714807e-06
+  },
+  {
+   "word": "('G3', 4, (1,))",
+   "n_disagree": 49,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9911893858682901,
+   "max_ball_relwidth": 4.6748007308532015e-05
+  },
+  {
+   "word": "('G3', 4, (2,))",
+   "n_disagree": 56,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9980424788198909,
+   "max_ball_relwidth": 0.0001825348134499764
+  },
+  {
+   "word": "('G3', 4, (3,))",
+   "n_disagree": 57,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.996277367470964,
+   "max_ball_relwidth": 0.0004289852833248483
+  },
+  {
+   "word": "('G3', 4, (4,))",
+   "n_disagree": 37,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.987510201349566,
+   "max_ball_relwidth": 6.73878562897021e-05
+  },
+  {
+   "word": "('R', 0, ())",
+   "n_disagree": 12,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 0.99999,
+   "max_rel": 4.82916519422514e-07,
+   "max_ball_relwidth": 4.18499505584202e-09
+  },
+  {
+   "word": "('R', 0, (0,))",
+   "n_disagree": 4,
+   "n_float_outside_ball": 2,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 0.99999,
+   "max_rel": 1.4427770828829778e-09,
+   "max_ball_relwidth": 1.4841758196900497e-08
+  },
+  {
+   "word": "('R', 0, (1, 0))",
+   "n_disagree": 12,
+   "n_float_outside_ball": 2,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 6.5861791577138755e-09,
+   "max_ball_relwidth": 1.9094953578042147e-06
+  },
+  {
+   "word": "('R', 0, (1, 1, 0))",
+   "n_disagree": 45,
+   "n_float_outside_ball": 8,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 3.3152869016203234e-07,
+   "max_ball_relwidth": 3.932254937928509e-05
+  },
+  {
+   "word": "('R', 0, (2, 1, 0))",
+   "n_disagree": 70,
+   "n_float_outside_ball": 7,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 6.835900523801438e-05,
+   "max_ball_relwidth": 0.0001935172258549155
+  },
+  {
+   "word": "('R', 0, (3, 1, 0))",
+   "n_disagree": 62,
+   "n_float_outside_ball": 9,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 4.167785102668722e-05,
+   "max_ball_relwidth": 0.00010211333918595628
+  },
+  {
+   "word": "('R', 0, (4, 1, 0))",
+   "n_disagree": 55,
+   "n_float_outside_ball": 6,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 4.0392435732666476e-05,
+   "max_ball_relwidth": 2.459613883678221e-05
+  },
+  {
+   "word": "('R', 0, (2, 0))",
+   "n_disagree": 12,
+   "n_float_outside_ball": 2,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 6.5861791577138755e-09,
+   "max_ball_relwidth": 1.9094953578042147e-06
+  },
+  {
+   "word": "('R', 0, (3, 0))",
+   "n_disagree": 12,
+   "n_float_outside_ball": 2,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 6.5861791577138755e-09,
+   "max_ball_relwidth": 1.9094953578042147e-06
+  },
+  {
+   "word": "('R', 0, (4, 0))",
+   "n_disagree": 12,
+   "n_float_outside_ball": 2,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 6.5861791577138755e-09,
+   "max_ball_relwidth": 1.9094953578042147e-06
+  },
+  {
+   "word": "('R', 0, (1,))",
+   "n_disagree": 31,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.006344514894011375,
+   "max_ball_relwidth": 3.337399094450494e-06
+  },
+  {
+   "word": "('R', 0, (0, 1))",
+   "n_disagree": 13,
+   "n_float_outside_ball": 2,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 1.0110589727488362e-08,
+   "max_ball_relwidth": 1.909008154945766e-06
+  },
+  {
+   "word": "('R', 0, (1, 0, 1))",
+   "n_disagree": 45,
+   "n_float_outside_ball": 8,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 3.315407270575825e-07,
+   "max_ball_relwidth": 3.9302216484502854e-05
+  },
+  {
+   "word": "('R', 0, (2, 0, 1))",
+   "n_disagree": 70,
+   "n_float_outside_ball": 8,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 9.241951372228295e-05,
+   "max_ball_relwidth": 0.0001932862419230381
+  },
+  {
+   "word": "('R', 0, (3, 0, 1))",
+   "n_disagree": 62,
+   "n_float_outside_ball": 9,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 9.831322949299394e-05,
+   "max_ball_relwidth": 0.00010207178175473663
+  },
+  {
+   "word": "('R', 0, (4, 0, 1))",
+   "n_disagree": 55,
+   "n_float_outside_ball": 7,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 5.5684320453575226e-05,
+   "max_ball_relwidth": 2.458035727940264e-05
+  },
+  {
+   "word": "('R', 0, (1, 1))",
+   "n_disagree": 38,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9812476272250681,
+   "max_ball_relwidth": 6.471303795101656e-05
+  },
+  {
+   "word": "('R', 0, (0, 1, 1))",
+   "n_disagree": 45,
+   "n_float_outside_ball": 8,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 9.50713932396057e-07,
+   "max_ball_relwidth": 3.93002788026721e-05
+  },
+  {
+   "word": "('R', 0, (1, 1, 1))",
+   "n_disagree": 69,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999999972152199,
+   "max_ball_relwidth": 0.0017179077152314638
+  },
+  {
+   "word": "('R', 0, (2, 1, 1))",
+   "n_disagree": 74,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.999999944227843,
+   "max_ball_relwidth": 0.002444747483882884
+  },
+  {
+   "word": "('R', 0, (3, 1, 1))",
+   "n_disagree": 74,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999999996727751,
+   "max_ball_relwidth": 0.0025720732512827024
+  },
+  {
+   "word": "('R', 0, (4, 1, 1))",
+   "n_disagree": 71,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999856002497398,
+   "max_ball_relwidth": 0.000779674091391072
+  },
+  {
+   "word": "('R', 0, (2, 1))",
+   "n_disagree": 58,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9944103534141169,
+   "max_ball_relwidth": 0.0004226519608515738
+  },
+  {
+   "word": "('R', 0, (3, 1))",
+   "n_disagree": 63,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9955981574486473,
+   "max_ball_relwidth": 0.00018033533305314133
+  },
+  {
+   "word": "('R', 0, (4, 1))",
+   "n_disagree": 49,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.98018956856728,
+   "max_ball_relwidth": 4.586400298657966e-05
+  },
+  {
+   "word": "('R', 0, (2,))",
+   "n_disagree": 31,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.006344514894011375,
+   "max_ball_relwidth": 3.337399094450494e-06
+  },
+  {
+   "word": "('R', 0, (0, 2))",
+   "n_disagree": 13,
+   "n_float_outside_ball": 2,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 1.0110589727488362e-08,
+   "max_ball_relwidth": 1.909008154945766e-06
+  },
+  {
+   "word": "('R', 0, (1, 0, 2))",
+   "n_disagree": 70,
+   "n_float_outside_ball": 8,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 9.241951372228295e-05,
+   "max_ball_relwidth": 0.0001932862419230381
+  },
+  {
+   "word": "('R', 0, (2, 0, 2))",
+   "n_disagree": 45,
+   "n_float_outside_ball": 8,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 3.315407270575825e-07,
+   "max_ball_relwidth": 3.9302216484502854e-05
+  },
+  {
+   "word": "('R', 0, (3, 0, 2))",
+   "n_disagree": 55,
+   "n_float_outside_ball": 7,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 5.5684320453575226e-05,
+   "max_ball_relwidth": 2.458035727940264e-05
+  },
+  {
+   "word": "('R', 0, (4, 0, 2))",
+   "n_disagree": 62,
+   "n_float_outside_ball": 9,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 9.831322949299394e-05,
+   "max_ball_relwidth": 0.00010207178175473663
+  },
+  {
+   "word": "('R', 0, (1, 2))",
+   "n_disagree": 58,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9944103534141169,
+   "max_ball_relwidth": 0.0004226519608515738
+  },
+  {
+   "word": "('R', 0, (0, 1, 2))",
+   "n_disagree": 70,
+   "n_float_outside_ball": 8,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.00011611997292713373,
+   "max_ball_relwidth": 0.00019327593466939575
+  },
+  {
+   "word": "('R', 0, (1, 1, 2))",
+   "n_disagree": 74,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.999999944227843,
+   "max_ball_relwidth": 0.002379612478489424
+  },
+  {
+   "word": "('R', 0, (2, 1, 2))",
+   "n_disagree": 74,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.999999944227843,
+   "max_ball_relwidth": 0.002379612478489424
+  },
+  {
+   "word": "('R', 0, (3, 1, 2))",
+   "n_disagree": 75,
+   "n_float_outside_ball": 13,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999937474527172,
+   "max_ball_relwidth": 0.0018998927861239652
+  },
+  {
+   "word": "('R', 0, (4, 1, 2))",
+   "n_disagree": 75,
+   "n_float_outside_ball": 13,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999937474527172,
+   "max_ball_relwidth": 0.00189989278612409
+  },
+  {
+   "word": "('R', 0, (2, 2))",
+   "n_disagree": 38,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9812476272250681,
+   "max_ball_relwidth": 6.471303795101656e-05
+  },
+  {
+   "word": "('R', 0, (3, 2))",
+   "n_disagree": 49,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.98018956856728,
+   "max_ball_relwidth": 4.586400298657966e-05
+  },
+  {
+   "word": "('R', 0, (4, 2))",
+   "n_disagree": 63,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9955981574486473,
+   "max_ball_relwidth": 0.00018033533305314133
+  },
+  {
+   "word": "('R', 0, (3,))",
+   "n_disagree": 31,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.006344514894011375,
+   "max_ball_relwidth": 3.337399094450494e-06
+  },
+  {
+   "word": "('R', 0, (0, 3))",
+   "n_disagree": 13,
+   "n_float_outside_ball": 2,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 1.0110589727488362e-08,
+   "max_ball_relwidth": 1.909008154945766e-06
+  },
+  {
+   "word": "('R', 0, (1, 0, 3))",
+   "n_disagree": 62,
+   "n_float_outside_ball": 9,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 9.831322949299394e-05,
+   "max_ball_relwidth": 0.00010207178175473663
+  },
+  {
+   "word": "('R', 0, (2, 0, 3))",
+   "n_disagree": 55,
+   "n_float_outside_ball": 7,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 5.5684320453575226e-05,
+   "max_ball_relwidth": 2.458035727940264e-05
+  },
+  {
+   "word": "('R', 0, (3, 0, 3))",
+   "n_disagree": 45,
+   "n_float_outside_ball": 8,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 3.315407270575825e-07,
+   "max_ball_relwidth": 3.9302216484502854e-05
+  },
+  {
+   "word": "('R', 0, (4, 0, 3))",
+   "n_disagree": 70,
+   "n_float_outside_ball": 8,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 9.241951372228295e-05,
+   "max_ball_relwidth": 0.0001932862419230381
+  },
+  {
+   "word": "('R', 0, (1, 3))",
+   "n_disagree": 63,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9955981574486473,
+   "max_ball_relwidth": 0.00018033533305314133
+  },
+  {
+   "word": "('R', 0, (0, 1, 3))",
+   "n_disagree": 62,
+   "n_float_outside_ball": 10,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.00016097948162239646,
+   "max_ball_relwidth": 0.0001020805103872278
+  },
+  {
+   "word": "('R', 0, (1, 1, 3))",
+   "n_disagree": 74,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999999996727751,
+   "max_ball_relwidth": 0.002577489741931961
+  },
+  {
+   "word": "('R', 0, (2, 1, 3))",
+   "n_disagree": 75,
+   "n_float_outside_ball": 13,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999937474527194,
+   "max_ball_relwidth": 0.0019561582158699182
+  },
+  {
+   "word": "('R', 0, (3, 1, 3))",
+   "n_disagree": 74,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999999996727751,
+   "max_ball_relwidth": 0.002576753112258038
+  },
+  {
+   "word": "('R', 0, (4, 1, 3))",
+   "n_disagree": 75,
+   "n_float_outside_ball": 13,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999937474527172,
+   "max_ball_relwidth": 0.0019564647195594565
+  },
+  {
+   "word": "('R', 0, (2, 3))",
+   "n_disagree": 49,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.98018956856728,
+   "max_ball_relwidth": 4.586400298657966e-05
+  },
+  {
+   "word": "('R', 0, (3, 3))",
+   "n_disagree": 38,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9812476272250681,
+   "max_ball_relwidth": 6.471303795101656e-05
+  },
+  {
+   "word": "('R', 0, (4, 3))",
+   "n_disagree": 58,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9944103534141169,
+   "max_ball_relwidth": 0.0004226519608515738
+  },
+  {
+   "word": "('R', 0, (4,))",
+   "n_disagree": 31,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.006344514894011375,
+   "max_ball_relwidth": 3.337399094450494e-06
+  },
+  {
+   "word": "('R', 0, (0, 4))",
+   "n_disagree": 13,
+   "n_float_outside_ball": 2,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 1.0110589727488362e-08,
+   "max_ball_relwidth": 1.909008154945766e-06
+  },
+  {
+   "word": "('R', 0, (1, 0, 4))",
+   "n_disagree": 55,
+   "n_float_outside_ball": 7,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 5.5684320453575226e-05,
+   "max_ball_relwidth": 2.458035727940264e-05
+  },
+  {
+   "word": "('R', 0, (2, 0, 4))",
+   "n_disagree": 62,
+   "n_float_outside_ball": 9,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 9.831322949299394e-05,
+   "max_ball_relwidth": 0.00010207178175473663
+  },
+  {
+   "word": "('R', 0, (3, 0, 4))",
+   "n_disagree": 70,
+   "n_float_outside_ball": 8,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 9.241951372228295e-05,
+   "max_ball_relwidth": 0.0001932862419230381
+  },
+  {
+   "word": "('R', 0, (4, 0, 4))",
+   "n_disagree": 45,
+   "n_float_outside_ball": 8,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 3.315407270575825e-07,
+   "max_ball_relwidth": 3.9302216484502854e-05
+  },
+  {
+   "word": "('R', 0, (1, 4))",
+   "n_disagree": 49,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.98018956856728,
+   "max_ball_relwidth": 4.586400298657966e-05
+  },
+  {
+   "word": "('R', 0, (0, 1, 4))",
+   "n_disagree": 55,
+   "n_float_outside_ball": 8,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 7.631783927595531e-05,
+   "max_ball_relwidth": 2.4581156800025e-05
+  },
+  {
+   "word": "('R', 0, (1, 1, 4))",
+   "n_disagree": 65,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999577848559372,
+   "max_ball_relwidth": 0.0005645410054507397
+  },
+  {
+   "word": "('R', 0, (2, 1, 4))",
+   "n_disagree": 75,
+   "n_float_outside_ball": 13,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999937474527194,
+   "max_ball_relwidth": 0.0019001906165986376
+  },
+  {
+   "word": "('R', 0, (3, 1, 4))",
+   "n_disagree": 75,
+   "n_float_outside_ball": 13,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999937474527172,
+   "max_ball_relwidth": 0.001900489192883249
+  },
+  {
+   "word": "('R', 0, (4, 1, 4))",
+   "n_disagree": 65,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9999577848559175,
+   "max_ball_relwidth": 0.000564800660298301
+  },
+  {
+   "word": "('R', 0, (2, 4))",
+   "n_disagree": 63,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9955981574486473,
+   "max_ball_relwidth": 0.00018033533305314133
+  },
+  {
+   "word": "('R', 0, (3, 4))",
+   "n_disagree": 58,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9944103534141169,
+   "max_ball_relwidth": 0.0004226519608515738
+  },
+  {
+   "word": "('R', 0, (4, 4))",
+   "n_disagree": 38,
+   "n_float_outside_ball": 12,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.9812476272250681,
+   "max_ball_relwidth": 6.471303795101656e-05
+  },
+  {
+   "word": "('H', 0, ())",
+   "n_disagree": 44,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 1.0221994673491798e-06,
+   "max_ball_relwidth": 0.002272631894219354
+  },
+  {
+   "word": "('H', 0, (0,))",
+   "n_disagree": 50,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 1.3353099574813364e-06,
+   "max_ball_relwidth": 0.007731307837112579
+  },
+  {
+   "word": "('H', 0, (0, 0))",
+   "n_disagree": 60,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 1.2745791527699794e-07,
+   "max_ball_relwidth": 8.609697491632947e-05
+  },
+  {
+   "word": "('H', 0, (1, 0))",
+   "n_disagree": 59,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 2.348084343412503e-05,
+   "max_ball_relwidth": 0.04006871740185704
+  },
+  {
+   "word": "('H', 0, (2, 0))",
+   "n_disagree": 59,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 2.348084343412503e-05,
+   "max_ball_relwidth": 0.04006871740185704
+  },
+  {
+   "word": "('H', 0, (3, 0))",
+   "n_disagree": 59,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 2.348084343412503e-05,
+   "max_ball_relwidth": 0.04006871740185704
+  },
+  {
+   "word": "('H', 0, (4, 0))",
+   "n_disagree": 59,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 2.348084343412503e-05,
+   "max_ball_relwidth": 0.04006871740185704
+  },
+  {
+   "word": "('H', 0, (1,))",
+   "n_disagree": 51,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.0004307555618464158,
+   "max_ball_relwidth": 1.5336098873091168
+  },
+  {
+   "word": "('H', 0, (0, 1))",
+   "n_disagree": 59,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 2.348084343452455e-05,
+   "max_ball_relwidth": 0.0400687174018575
+  },
+  {
+   "word": "('H', 0, (1, 1))",
+   "n_disagree": 58,
+   "n_float_outside_ball": 4,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.0006630823309707836,
+   "max_ball_relwidth": 8.02951699328121
+  },
+  {
+   "word": "('H', 0, (2, 1))",
+   "n_disagree": 54,
+   "n_float_outside_ball": 2,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.002413221571420761,
+   "max_ball_relwidth": 8.432896707116436
+  },
+  {
+   "word": "('H', 0, (3, 1))",
+   "n_disagree": 54,
+   "n_float_outside_ball": 2,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.0008460161702730377,
+   "max_ball_relwidth": 3.4606571395606234
+  },
+  {
+   "word": "('H', 0, (4, 1))",
+   "n_disagree": 51,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.0021804578959557634,
+   "max_ball_relwidth": 22.27213513850118
+  },
+  {
+   "word": "('H', 0, (2,))",
+   "n_disagree": 51,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.0004307555618464158,
+   "max_ball_relwidth": 1.5336098873091168
+  },
+  {
+   "word": "('H', 0, (0, 2))",
+   "n_disagree": 59,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 2.348084343452455e-05,
+   "max_ball_relwidth": 0.0400687174018575
+  },
+  {
+   "word": "('H', 0, (1, 2))",
+   "n_disagree": 54,
+   "n_float_outside_ball": 2,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.002413221571420761,
+   "max_ball_relwidth": 8.432896707116436
+  },
+  {
+   "word": "('H', 0, (2, 2))",
+   "n_disagree": 58,
+   "n_float_outside_ball": 4,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.0006630823309707836,
+   "max_ball_relwidth": 8.02951699328121
+  },
+  {
+   "word": "('H', 0, (3, 2))",
+   "n_disagree": 51,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.0021804578959557634,
+   "max_ball_relwidth": 22.27213513850118
+  },
+  {
+   "word": "('H', 0, (4, 2))",
+   "n_disagree": 54,
+   "n_float_outside_ball": 2,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.0008460161702730377,
+   "max_ball_relwidth": 3.4606571395606234
+  },
+  {
+   "word": "('H', 0, (3,))",
+   "n_disagree": 51,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.0004307555618464158,
+   "max_ball_relwidth": 1.5336098873091168
+  },
+  {
+   "word": "('H', 0, (0, 3))",
+   "n_disagree": 59,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 2.348084343452455e-05,
+   "max_ball_relwidth": 0.0400687174018575
+  },
+  {
+   "word": "('H', 0, (1, 3))",
+   "n_disagree": 54,
+   "n_float_outside_ball": 2,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.0008460161702730377,
+   "max_ball_relwidth": 3.4606571395606234
+  },
+  {
+   "word": "('H', 0, (2, 3))",
+   "n_disagree": 51,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.0021804578959557634,
+   "max_ball_relwidth": 22.27213513850118
+  },
+  {
+   "word": "('H', 0, (3, 3))",
+   "n_disagree": 58,
+   "n_float_outside_ball": 4,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.0006630823309707836,
+   "max_ball_relwidth": 8.02951699328121
+  },
+  {
+   "word": "('H', 0, (4, 3))",
+   "n_disagree": 54,
+   "n_float_outside_ball": 2,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.002413221571420761,
+   "max_ball_relwidth": 8.432896707116436
+  },
+  {
+   "word": "('H', 0, (4,))",
+   "n_disagree": 51,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.0004307555618464158,
+   "max_ball_relwidth": 1.5336098873091168
+  },
+  {
+   "word": "('H', 0, (0, 4))",
+   "n_disagree": 59,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 2.348084343452455e-05,
+   "max_ball_relwidth": 0.0400687174018575
+  },
+  {
+   "word": "('H', 0, (1, 4))",
+   "n_disagree": 51,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.0021804578959557634,
+   "max_ball_relwidth": 22.27213513850118
+  },
+  {
+   "word": "('H', 0, (2, 4))",
+   "n_disagree": 54,
+   "n_float_outside_ball": 2,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.0008460161702730377,
+   "max_ball_relwidth": 3.4606571395606234
+  },
+  {
+   "word": "('H', 0, (3, 4))",
+   "n_disagree": 54,
+   "n_float_outside_ball": 2,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.002413221571420761,
+   "max_ball_relwidth": 8.432896707116436
+  },
+  {
+   "word": "('H', 0, (4, 4))",
+   "n_disagree": 58,
+   "n_float_outside_ball": 4,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.0006630823309707836,
+   "max_ball_relwidth": 8.02951699328121
+  },
+  {
+   "word": "('H', 1, ())",
+   "n_disagree": 68,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.0003066963695964874,
+   "max_ball_relwidth": 5455.524326114128
+  },
+  {
+   "word": "('H', 1, (0,))",
+   "n_disagree": 51,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.00043075556184569346,
+   "max_ball_relwidth": 1.5340876914114383
+  },
+  {
+   "word": "('H', 1, (0, 0))",
+   "n_disagree": 59,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 2.3480843434924074e-05,
+   "max_ball_relwidth": 0.04007278006301428
+  },
+  {
+   "word": "('H', 1, (1, 0))",
+   "n_disagree": 58,
+   "n_float_outside_ball": 4,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.0006630823309707836,
+   "max_ball_relwidth": 8.030500933193144
+  },
+  {
+   "word": "('H', 1, (2, 0))",
+   "n_disagree": 54,
+   "n_float_outside_ball": 2,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.00241322157142414,
+   "max_ball_relwidth": 8.434055273070447
+  },
+  {
+   "word": "('H', 1, (3, 0))",
+   "n_disagree": 54,
+   "n_float_outside_ball": 2,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.000846016170272841,
+   "max_ball_relwidth": 3.4609979894191127
+  },
+  {
+   "word": "('H', 1, (4, 0))",
+   "n_disagree": 51,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.00218045789595734,
+   "max_ball_relwidth": 22.275800897947484
+  },
+  {
+   "word": "('H', 1, (1,))",
+   "n_disagree": 72,
+   "n_float_outside_ball": 4,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.0005954849527474822,
+   "max_ball_relwidth": 1875.3516323605681
+  },
+  {
+   "word": "('H', 1, (0, 1))",
+   "n_disagree": 58,
+   "n_float_outside_ball": 4,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.0006630823309707836,
+   "max_ball_relwidth": 8.030500933193093
+  },
+  {
+   "word": "('H', 1, (1, 1))",
+   "n_disagree": 72,
+   "n_float_outside_ball": 6,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.0013804482166936665,
+   "max_ball_relwidth": 131.38438431600687
+  },
+  {
+   "word": "('H', 1, (2, 1))",
+   "n_disagree": 70,
+   "n_float_outside_ball": 3,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.0010560486129125833,
+   "max_ball_relwidth": 1709.7882405241476
+  },
+  {
+   "word": "('H', 1, (3, 1))",
+   "n_disagree": 70,
+   "n_float_outside_ball": 3,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.000988073061109935,
+   "max_ball_relwidth": 407.11149561920706
+  },
+  {
+   "word": "('H', 1, (4, 1))",
+   "n_disagree": 68,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.0009181487454516097,
+   "max_ball_relwidth": 283.1624178029303
+  },
+  {
+   "word": "('H', 1, (2,))",
+   "n_disagree": 70,
+   "n_float_outside_ball": 2,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.0003807938261407465,
+   "max_ball_relwidth": 493.25380762705413
+  },
+  {
+   "word": "('H', 1, (0, 2))",
+   "n_disagree": 54,
+   "n_float_outside_ball": 2,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.0024132215714230635,
+   "max_ball_relwidth": 8.434055273070328
+  },
+  {
+   "word": "('H', 1, (1, 2))",
+   "n_disagree": 72,
+   "n_float_outside_ball": 5,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.0010560486129125833,
+   "max_ball_relwidth": 1726.6725996518328
+  },
+  {
+   "word": "('H', 1, (2, 2))",
+   "n_disagree": 72,
+   "n_float_outside_ball": 5,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.0010560486129125833,
+   "max_ball_relwidth": 1726.6725996523348
+  },
+  {
+   "word": "('H', 1, (3, 2))",
+   "n_disagree": 70,
+   "n_float_outside_ball": 2,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.0007497270255227088,
+   "max_ball_relwidth": 1209.0566990848617
+  },
+  {
+   "word": "('H', 1, (4, 2))",
+   "n_disagree": 70,
+   "n_float_outside_ball": 2,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.0007497270255227088,
+   "max_ball_relwidth": 1209.0566990852642
+  },
+  {
+   "word": "('H', 1, (3,))",
+   "n_disagree": 70,
+   "n_float_outside_ball": 2,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.0002418091289427384,
+   "max_ball_relwidth": 245.4392556203837
+  },
+  {
+   "word": "('H', 1, (0, 3))",
+   "n_disagree": 54,
+   "n_float_outside_ball": 2,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.0008460161702726441,
+   "max_ball_relwidth": 3.460997989419075
+  },
+  {
+   "word": "('H', 1, (1, 3))",
+   "n_disagree": 72,
+   "n_float_outside_ball": 5,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.0009880730611099343,
+   "max_ball_relwidth": 381.7073550050197
+  },
+  {
+   "word": "('H', 1, (2, 3))",
+   "n_disagree": 70,
+   "n_float_outside_ball": 2,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.0007497270255227602,
+   "max_ball_relwidth": 1157.7108821784284
+  },
+  {
+   "word": "('H', 1, (3, 3))",
+   "n_disagree": 72,
+   "n_float_outside_ball": 5,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.0009880730611098723,
+   "max_ball_relwidth": 381.7073550050197
+  },
+  {
+   "word": "('H', 1, (4, 3))",
+   "n_disagree": 70,
+   "n_float_outside_ball": 2,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.0007497270255227602,
+   "max_ball_relwidth": 1157.7108821784284
+  },
+  {
+   "word": "('H', 1, (4,))",
+   "n_disagree": 68,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.00024180912888198484,
+   "max_ball_relwidth": 2142.0413404391156
+  },
+  {
+   "word": "('H', 1, (0, 4))",
+   "n_disagree": 51,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.0021804578959565522,
+   "max_ball_relwidth": 22.275800897947384
+  },
+  {
+   "word": "('H', 1, (1, 4))",
+   "n_disagree": 72,
+   "n_float_outside_ball": 4,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.00074972702552276,
+   "max_ball_relwidth": 1157.7108821784022
+  },
+  {
+   "word": "('H', 1, (2, 4))",
+   "n_disagree": 72,
+   "n_float_outside_ball": 4,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.00074972702552276,
+   "max_ball_relwidth": 1157.7108821788042
+  },
+  {
+   "word": "('H', 1, (3, 4))",
+   "n_disagree": 72,
+   "n_float_outside_ball": 4,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.00074972702552276,
+   "max_ball_relwidth": 1157.7108821784022
+  },
+  {
+   "word": "('H', 1, (4, 4))",
+   "n_disagree": 72,
+   "n_float_outside_ball": 4,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.00074972702552276,
+   "max_ball_relwidth": 1157.7108821788042
+  },
+  {
+   "word": "('H', 2, ())",
+   "n_disagree": 68,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.0003066963695964874,
+   "max_ball_relwidth": 5455.524326114128
+  },
+  {
+   "word": "('H', 2, (0,))",
+   "n_disagree": 51,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.00043075556184569346,
+   "max_ball_relwidth": 1.5340876914114383
+  },
+  {
+   "word": "('H', 2, (1,))",
+   "n_disagree": 70,
+   "n_float_outside_ball": 2,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.0003807938261407465,
+   "max_ball_relwidth": 493.25380762705413
+  },
+  {
+   "word": "('H', 2, (2,))",
+   "n_disagree": 72,
+   "n_float_outside_ball": 4,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.0005954849527474822,
+   "max_ball_relwidth": 1875.3516323605681
+  },
+  {
+   "word": "('H', 2, (3,))",
+   "n_disagree": 68,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.00024180912888198484,
+   "max_ball_relwidth": 2142.0413404391156
+  },
+  {
+   "word": "('H', 2, (4,))",
+   "n_disagree": 70,
+   "n_float_outside_ball": 2,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.0002418091289427384,
+   "max_ball_relwidth": 245.4392556203837
+  },
+  {
+   "word": "('H', 3, ())",
+   "n_disagree": 68,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.0003066963695964874,
+   "max_ball_relwidth": 5455.524326114128
+  },
+  {
+   "word": "('H', 3, (0,))",
+   "n_disagree": 51,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.00043075556184569346,
+   "max_ball_relwidth": 1.5340876914114383
+  },
+  {
+   "word": "('H', 3, (1,))",
+   "n_disagree": 70,
+   "n_float_outside_ball": 2,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.0002418091289427384,
+   "max_ball_relwidth": 245.4392556203837
+  },
+  {
+   "word": "('H', 3, (2,))",
+   "n_disagree": 68,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.00024180912888198484,
+   "max_ball_relwidth": 2142.0413404391156
+  },
+  {
+   "word": "('H', 3, (3,))",
+   "n_disagree": 72,
+   "n_float_outside_ball": 4,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.0005954849527474822,
+   "max_ball_relwidth": 1875.3516323605681
+  },
+  {
+   "word": "('H', 3, (4,))",
+   "n_disagree": 70,
+   "n_float_outside_ball": 2,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.0003807938261407465,
+   "max_ball_relwidth": 493.25380762705413
+  },
+  {
+   "word": "('H', 4, ())",
+   "n_disagree": 68,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.0003066963695964874,
+   "max_ball_relwidth": 5455.524326114128
+  },
+  {
+   "word": "('H', 4, (0,))",
+   "n_disagree": 51,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.00043075556184569346,
+   "max_ball_relwidth": 1.5340876914114383
+  },
+  {
+   "word": "('H', 4, (1,))",
+   "n_disagree": 68,
+   "n_float_outside_ball": 0,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.00024180912888198484,
+   "max_ball_relwidth": 2142.0413404391156
+  },
+  {
+   "word": "('H', 4, (2,))",
+   "n_disagree": 70,
+   "n_float_outside_ball": 2,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.0002418091289427384,
+   "max_ball_relwidth": 245.4392556203837
+  },
+  {
+   "word": "('H', 4, (3,))",
+   "n_disagree": 70,
+   "n_float_outside_ball": 2,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.0003807938261407465,
+   "max_ball_relwidth": 493.25380762705413
+  },
+  {
+   "word": "('H', 4, (4,))",
+   "n_disagree": 72,
+   "n_float_outside_ball": 4,
+   "max_abs_x": 0.99999,
+   "min_abs_x": 2.83276944882399e-16,
+   "max_rel": 0.0005954849527474822,
+   "max_ball_relwidth": 1875.3516323605681
+  }
+ ],
+ "ball_relwidth_max_by_kind": {
+  "P": 1890.102336409146,
+  "G1": 0.028290181036619764,
+  "G2": 0.00042898869358350594,
+  "G3": 0.002646177756005144,
+  "R": 0.002577489741931961,
+  "H": 5455.524326114128
+ }
+}

@@ -1,0 +1,17 @@
+00:27:32 started 1 6 -2.0 half  
+00:27:52 started 2 6 -2.0 half  
+00:30:42 started 1 6 -1.1 half  
+00:31:02 started 2 6 -1.1 half  
+00:36:37 started 1 4 -2.0 half  
+00:36:57 started 2 4 -2.0 half  
+00:39:32 started 1 4 -1.1 half  
+00:39:52 started 2 4 -1.1 half  
+00:44:43 started 1 6 -2.0 chkg 1e-5 
+00:45:18 started 2 6 -2.0 chkg 3e-5 
+00:46:08 started 1 6 -1.1 chkg 1e-6 
+00:46:43 started 2 6 -1.1 chkg 3e-6 
+00:48:18 started 1 4 -2.0 chkg 3e-6 
+00:48:53 started 2 4 -2.0 chkg 3e-5 
+00:49:43 started 1 4 -1.1 chkg 1e-6 
+00:50:18 started 2 4 -1.1 chkg 3e-6 
+00:52:16 jobsB.txt done

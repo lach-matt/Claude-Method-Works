@@ -1,0 +1,10 @@
+start 2026-12-13T05:36:39Z free 9503: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpprov2/tools/t_refusal.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpprov2/w
+baseline refusals: ["K3 row th0.5: gap: D^kappa is not inside the store's elements", "K3 row th0.625: gap: D^kappa is not inside the store's elements", "K3 row th0.6875: gap: D^kappa is not inside the store's elements", "K3 row th0.75: gap: D^kappa is not inside the store's elements"] n 15
+row K3 labels: [('th0.5', 'hand'), ('th0.625', 'hand'), ('th0.6875', 'hand'), ('th0.75', 'hand'), ('th0.8125', 'hand'), ('th0.875', 'hand'), ('th1.0', 'hand')]
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpprov2/tools/t_refusal.py", line 17, in <module>
+    g = sorted(os.listdir(os.path.join(run, 'store', 'gphi')))
+               ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpprov2/w/test/tref_12691/tB2b/store/gphi'
+CPURUN rc 1 cpu_user 0.2 cpu_sys 0.0 wall 2.0 maxrss_MB 46
+end 2026-12-13T05:36:41Z rc 1

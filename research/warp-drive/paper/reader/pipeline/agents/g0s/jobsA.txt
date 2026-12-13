@@ -1,0 +1,12 @@
+1 6 -2.0 main
+2 6 -2.0 main
+1 6 -1.1 main
+2 6 -1.1 main
+1 4 -2.0 main
+2 4 -2.0 main
+1 4 -1.1 main
+2 4 -1.1 main
+1 6 -2.0 off 1e-5
+2 6 -2.0 off 3e-5
+1 6 -1.1 off 1e-6
+2 6 -1.1 off 3e-6

@@ -1,0 +1,177 @@
+R-K3-DEC hand-back. S = /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad
+
+VERDICT: CONFIRMED WITH THE FIXED COPY.
+
+B stands as the plan for now: let 'thr' run to DONE.json, at no cost.
+
+Everything B rests on that I could measure reproduces:
+- the census, now on the complete level 0 (2,880 cells, all 96 chunks), with k3 recomputed bit for bit and 320 hot leaves, which are exactly the blend-strip σ rows;
+- R-SCOPE-P's 31;
+- the K₃ table;
+- the evaluator line, rerun in my copy:
+  - at K₃ 21,380 it equals Bhighr to 5 decimals at all 12 x;
+  - at 3,801 it equals RC7cr;
+  - so f is lower by 0.7501 and ϱ_t is identical;
+- the cost model, rerun on the complete census: A is within 3 % of §4.3.
+
+What does not stand is the DONE.json machinery:
+- The rule is wrong and cannot be evaluated as written.
+- Two procedure steps are wrong.
+- The rule cannot see the row constants that H will take from G and F. G's R_ρ can decide the rule before K₃ does (M7).
+
+FINDINGS (line numbers are those of notes/reports/K3-DEC.md)
+
+M1. "288 hot leaves" (l.58) matches no census state. It is 272 at §2.1's 2,384 cells and 320 at complete level 0 (now confirmed by refine.log).
+M2. Rule (2)'s threshold 2.77 (l.360) takes M2 as 0.75, not the rule's own worst case of 0.89. The correct bounds are F ≤ 2.63 at the front maximum and F ≤ 2.45 at the floor −0.10 row, and they apply to the binding element, not to (2,2) alone.
+M3. Rule (2) cannot be evaluated at DONE (l.355–359), for three reasons:
+- S5's row is usually not yet known;
+- S_F 0.86 is partial until G has run on all four elements after the post-passes;
+- there is no f condition.
+On top of that, §7 forbids the retol that a later failure would need.
+M4. §7 step 2 reads 𝒢^ρ from RUN/gphi/el_*.json (l.386). Those are batch checkpoints with no 𝒢^ρ in them. Read store/gphi/el_i_j.npz after the sha256 check (code_fix/grho.py). With all four records: F = 2.3024 ((2,1)); (2,2) = 1.9883, written 06:14:11 UTC.
+M5. A's calendar (l.282–283) is false on the report's own model: 36–46 days at c 16 and 12–14 at c 64, not 36–55 and 14–20.
+M6. Rule (3) (l.361–363) has three faults:
+- it has no exit when no tolerance passes (K₃ ≥ L ≈ 3,791);
+- it aims at zero pass-through;
+- it reads c from level 1 as a whole.
+M7. The rule reads ϱ_t with the case file's R_ρ and R₀, but H will take G's (WP-G1 §4 item 4).
+- G's R_ρ on the stub alone is 3.54 times the case file's per cell and 13.7 times factored.
+- ϱ_t falls by up to log₁₀ of that; RBG measured a fall of 2.62–2.77 decades at 694 times.
+- B's item-1 margins give only 0.33 and 0.15 decade before the 0.5 margin is touched.
+- The same holds for s_ρ (R-WP-F1): @@RBSLINE@@
+m1. The margins labelled FLOAT (l.85, l.317) are estimated, because they go through B₃.
+m2. "Firm to 0.13 %" (l.198): the spread is 0.31 %, so the range is 21,350–21,420.
+m3. B's K₃ at θ 5/8 (l.194, l.334) can reach 60,750, so the f loss is 0.80–1.04, not 0.80–1.00.
+m4. "Intermediates cost nearly as much as A" (l.83, l.349–350) is contradicted by §4.3.
+m5. "Passes A needs" and --maxlev (l.251–257, l.397): wpd counts refine iterations, not depth.
+m6. The (2,2) projection of 7,000–7,400 is refuted. The value is 8,246.57 = 2.175 L at L0/2463, still the largest on the complete level 0. Counts above L/1.05/1.08/1.25/1.5/1.8/2 L: 129/102/94/41/7/3/1.
+m7. §7 step 0's check of claims/L* never passes. Use the find of wpd_run.sh (l.41).
+m8. S5's tail tolerance −20.8 (l.421–423) holds against the case target at the front maximum. Against the element targets it is about −23.3 at the floor row and −23.1 at the front maximum. Lower it further by log₁₀ q_ρ once H takes G's R_ρ.
+m9. §7 step 4's stop inside a level saves nothing. Raise --maxlev one level at a time.
+m10. Step 1a departs from the order in R-WP-PROV's table. It is right to, but it does not say so.
+n1. l.146: the brackets on (3,938.9, 4,018.4] are the wrong way round.
+n2. l.95: the 224 (2,2) cells are described wrongly.
+n3. Each retol replaces DONE.json.tol_<old>.
+n4. §7's commands carry no job rules.
+n5. The pgrep pattern also matches read-only copies.
+n6. l.192: the hot-leaf ratios come from a different census.
+n7. l.223: 16–25 CPU-s per cell is the bulk of the chunks, not the range, which is 15.9–55.1.
+
+ANSWERS TO THE THREE ADDED QUESTIONS
+
+1-2. WP-G1's R₀ bands and R-WP-G1.
+The bands are the stub cells that straddle the hot rows' outer edges. 0.127 of each band cell's height is neighbour row and 0.0026 is hot row. The store provider takes the max over every leaf a piece meets, so the hot leaf's letters, entering through the sliver, carry 60–80 % of the excess in decades. The rest is the neighbour rows' own excess, which 'thr' never refines.
+
+The strip is [1.9625, 2.0375]. 1.8769 and 2.1231, which R-WP-G1 takes as the strip edges, are the edges of the element chart boxes. So the leaves along the slivers hold no strip point from level 1 on.
+
+Measured on p1A's first two level-1 chunks (complete at 07:01 UTC): those children's letters are at or below the neighbour row's (L3 0.27–1.06 decades below, 5.3–5.8 below the parent), with k3 1,269–1,326. So model B holds at the first refine.
+
+What remains after 'thr': the neighbour rows' 0.6–1.4 decades, very roughly 3–8 times G's stub (estimated), plus G's own looseness.
+
+Where I agree with R-WP-G1:
+- the location of the hot letters;
+- the sliver;
+- 'thr' refines those leaves;
+- η₀^♯'s middle term binds;
+- a tighter K₃ tolerance is not the remedy.
+
+Where I disagree:
+- the strip edges, and so the level at which model B applies;
+- model B's floor, which leaves out the neighbour rows;
+- edge alignment, which only isolates a hot leaf in a thin cell;
+- the test, which belongs on R_ρ (in ϱ_t), not R₀;
+- "10 times the stub", which is not the threshold.
+
+The rule should carry the test. Define q_ρ and q₀ as G's R_ρ and R₀ on a copy of the store at DONE, in the form H takes, divided by the case file's 1.65172e15 and 2.35164e14.
+
+Item 1 uses ϱ_t(q_ρ) ≥ ϱ_t(1) − log₁₀ q_ρ (measured). So no evaluator rerun is needed if log₁₀ q_ρ ≤ m₁ − 0.5:
+
+| | front maximum | floor row |
+|---|---|---|
+| B (M 0.89) | q_ρ ≤ 2.1 | q_ρ ≤ 1.4 |
+| A (M 0.17) | q_ρ ≤ 11 | q_ρ ≤ 7.4 |
+
+Each bound is multiplied by 10^(0.89 − M) once the H run gives M.
+
+Item 2a: log₁₀ η₀^♯(q₀) ≥ log₁₀ η₀ + 0.5. It holds for q₀ up to about 10¹³ on S-DATA's estimate. It is a check, not a B/A criterion.
+
+On G's stub figures alone:
+- with per-cell R_ρ, B keeps the floor row only if M ≤ 0.49;
+- with factored R_ρ, neither B nor A keeps it.
+So two things must be settled before DONE: which form of R_ρ H takes, and the H run that gives M.
+
+3. s_η0, s_ρ and Σ^Π (R-WP-F1).
+The B/retol decision, items 1 and 2, does not depend on s_η0.
+- η₀^♯ enters ϱ only as e_Mc·η₀^♯ in rt1's denominator (l.2780). There a larger s_η0 can only help, and the term is about 10⁻¹⁰ of the other.
+- f contains no η₀^♯.
+- @@RBSETA@@
+
+s_η0 enters only item 2a, η₀ ≤ η₀^♯. Once the third term binds, that couples to K₃, because 𝔰₁ ∝ 1/K₃ and B's η₀^♯ is then 0.72–0.75 decade below A's. The third term binds on the B line for s_η0 > 4.4·10¹⁰ at the front maximum and 2.6·10¹² at the floor row. But 2a fails only for s_η0 > 𝔰₁/(4·10^0.5·η₀): about 3·10²³ at the front maximum, or 1.8·10²² at R-SCOPE-W's maxlev 𝔰₁, with S-DATA's η₀ ≈ 10⁻³¹. That is 13–15 decades above the stub.
+
+So do not wait for WP-F2. Apply the rule conditionally, keeping B subject to s_η0 ≤ 𝔰₁(r)/(4·10^0.5·η₀), and check that inequality when WP-F2 reports. If it ever failed, 2a would become a K₃ criterion: a retol raises η₀^♯ by log₁₀(K₃_B/K₃_tol), and item 3 takes the loosest tolerance at which 2a also holds.
+
+s_ρ does enter the decision through rt3 = log(𝔰₁/(4 s_ρ)), which falls with K₃: @@RBSRHO2@@
+
+Σ^Π is not an input of the rule. The runs that feed its inputs on store cells (step 2g, step 5.9) need the clamped provider.
+
+DECISION RULE AT DONE.json (fixed copy §6)
+
+Preconditions:
+(a) DONE.json has complete: true and refine.log's last line has hot: 0.
+(b) Both workers have exited, and there is no c?????, refine_L?? or el_*_* directory under claims/.
+(c) All four store/gphi/el_i_j.npz match their .sha256 (grho.py exits 0). This is already true; F = 2.3024.
+(d) The owner's wpd.py verify reports no missing chunk.
+
+Inputs:
+- K₃(θ) from wpd.py k3at at each candidate θ;
+- F;
+- q_ρ and q₀ (G on a copy, in the form H takes);
+- q_s = s_ρ as H takes it / 4.109·10⁹;
+- ϱ_t(r) and f(r) from the evaluator with K₃(θ_r), q_ρ, q₀ and q_s (eval/scrS.sh);
+- S = 0.86 (partial) until G has run on all four elements;
+- M from the H run, else log₁₀(K₃/2,749.65) = 0.89;
+- B₃ ≈ 1.2·10⁻²⁴.
+
+Row r: the row S5 picked; else the worst row it may still pick; by default the floor −0.10 row.
+
+Keep B if all of these hold at r:
+1. ϱ_t(r) + 23.92 − F − S − M ≥ 0.5. Without a rerun, this holds if log₁₀ q_ρ ≤ m₁ − 0.5 (bounds above) @@RBSRULE@@.
+2. f(r) − S − M ≥ log₁₀(1.7·10⁻²⁹) + 0.5. It holds with 2.8 decades to spare at the front maximum and 4.6 at the floor row.
+2a. log₁₀ η₀^♯(q₀, s_η0) ≥ log₁₀ η₀ + 0.5. This is conditional on WP-F2's s_η0 ≤ 𝔰₁(r)/(4·10^0.5·η₀), and on lem:appc-data's η₀.
+
+The rule is provisional on S, q_ρ, q₀ and q_s. Hold finish until G and F have run on all four elements and WP-G1 §6 has given the definitive q, then read the rule again. After any retol, run G again on a new copy.
+
+If B fails:
+3. Retol at the loosest tolerance for which 1, 2 and 2a hold, with M = max(0, log₁₀(K₃_tol/2,749.65) − g). If none holds down to 0.08, no K₃ option saves the row: change the row, or refine F and G (for example a b₀ₒ-driven refinement of the strip edges, per WP-PROV2 step 4, per-cell R_ρ, or the narrowing of s_ρ by PORT-B).
+4. Price the retol at the c from contraction.py over every level, using strip parents below ten times the threshold. On level 1's first chunks c is about 64 or more (estimated). Choose A only if c ≥ 32 or the margin demands it.
+
+PROCEDURE AT DONE.json (fixed copy §7)
+RUN = S/wpdp/runs/p1A, P = S/wpdp. The owner runs every step under the job rules.
+
+0. Check that pgrep for worker.sh and wpd.py on p1A is empty, and that the find on claims/ (wpd_run.sh l.41) is empty.
+1. Read DONE.json and refine.log's last line; you need complete: true and hot: 0.
+1a. If step 1 fails: wpd.py retol RUN thr --maxlev <maxlev+1>, then wpd_run.sh resume RUN 2, then go back to step 0. Do this before any addq.
+2. Run grho.py on RUN (exit 0) and the owner's wpd.py verify. Read refine.log's k3_upper. Run k3at for θ = 5/8, 11/16 and 3/4; k3at at --sb 1e-4 --theta 11/16 must equal k3_upper and be below 21,332.03.
+2g. Get provisional q_ρ and q₀:
+- copy config.json, levels/ and every sha256-complete chunk to a new directory outside S/wpdp;
+- in S/wpg1, run diag_store.py (13 CPU-s), then G with NAMES=0,phi at K = 50 (300–400 CPU-s; 600–700 with per-cell R_ρ);
+- check that the store digest is unchanged and that SHA256SUMS verifies.
+q_s comes from F1c's cinf_k.json.
+3. Apply the rule. If the row, K₃ or any q differs from the runs here, rerun eval/scrS.sh B θ split SUF q_ρ q₀ q_s q_η (in a copy of S/rk3dec/eval; 35 minutes, 4 CPU-min).
+4. Only if the rule chose a retol, and with the workers exited: one level at a time, wpd.py retol RUN <tol> --maxlev <last+1>, then resume, then read refine.log at each DONE.json. To stop, run retol RUN thr (no --maxlev) and resume.
+5.1–5.8. Run R-WP-GF §8 steps 1, 2 (cpl), 4 (042da6c7: selftest, enable, resume), 5, 6 (cpf2), 7 (ax) and 8. Skip finish (step 3).
+5.9. Run R-WP-PROV's float budget pass (full S_F, the M2 gap) and WP-G1 §6's G with rowc hconv (definitive q_ρ and q₀), on the clamped provider. Then read the rule again, including the 2a check with WP-F2's s_η0 if it has reported.
+5.10. If it passes, finish.
+5.9′. If it fails: retol per step 4, then every addq again until each writes 0 chunks, then verify, then finish.
+
+Timing: level 1 has 2,560 cells in 80 chunks, about 7.5 hours on two workers. No child on its first chunks is hot. So DONE.json may come on 13 or 14 Dec (estimated), not 14–16 Dec, and the inputs above should be ready by then: S5's row, the H run's M, and the form of R_ρ H takes.
+
+FILES
+- Review: S/reader/reviews/R-K3-DEC.md, md5 @@REVMD5@@
+- Fixed copy: S/rk3dec/K3-DEC.fixed.md, md5 @@FIXMD5@@. It is reproduced exactly from notes/reports/K3-DEC.md (1fa137f7) by S/rk3dec/fix/K3-DEC.diff, md5 @@DIFFMD5@@.
+- Code fixes, all in S/rk3dec/code_fix/:
+  - grho.py: 5e904c9336f1cdb87c6165759d8cd773. A read-only 𝒢^ρ reader of store/gphi; it exits 2 unless all four records are complete.
+  - levelM_pf7c_rrow.py: 8c6918a68c48f57487346e310f85e286. The evaluator 265be42a with PF_RRHO and PF_RR0.
+  - levelM_pf7c_rs.py: @@RSMD5@@. The same, adding PF_SRHO and PF_SETA0.
+- Runners: eval/scrG.sh 2714a938 and eval/scrS.sh 1d990693.
+- Workspace: S/rk3dec. NOTES.md there has the log.

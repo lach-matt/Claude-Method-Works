@@ -1,0 +1,56 @@
+You are P-CONT, a writer for the reader's edition of the mathematics paper "Five-Dimensional Vaidya Black Holes as
+High-Frequency Limits of Vacuum Spacetimes". Read WRITER-BRIEF.md and STYLE.md in the working directory first; they
+govern everything you write.
+
+THE TASK. Draft the continuation statement: the theorem (or corollary) that states existence of the vacuum spacetime
+beyond the strip of thm:ten-l5 (b), for the three cases (1, D_A), (2, D*) and (1, D*), resting on Appendix C's
+certificates. The author decided on 2026-12-13 (notes/DECISIONS.md, the entry of that date) that it concludes about the
+background and the vacuum family, with the approximant ĝ an instrument of the proof and not the subject of the
+conclusion, and that the double-null form is not claimed (a separate agent parks that work). SCOPE-W's item C10 (b)
+(notes/reports/SCOPE-W.md, the reader's fixed copy; notes/reviews/R-SCOPE-W.md) lists the sites: a new theorem or
+corollary in sec:tl5-beyond (chapters/87-ten-l5.md, about line 3542), rem:tl5-beyond (about 3617, which now says no
+existence is claimed beyond the strip, and why), the sentences at about 87:22 and 87:603, the last sentence of
+rem:tl5-hfaleph-what (about 12065), chapter 01's sentence (chapters/01-introduction.md; Appendix C's Placement item 3,
+proofs/P-APPC2.md about line 1354), and possibly the abstract (chapters/00-front.md) and thm:ten-l5's statement
+(chapters/03-theorems.md or wherever it sits). Read every file by grep and line range, never whole.
+
+WHAT THE STATEMENT MUST DO.
+1. State exactly what is proved, and nothing more: on which region (D^κ(D) for each case's domain, with κ, κ′, v*, u*
+   as fixed), in what class, in what gauge (the wave gauge), with which uniqueness, and in what sense the spacetime is
+   the high-frequency limit's vacuum member. State the restriction from D* to D_A (D^κ(D_A) ⊂ D^κ(D*), SCOPE-W Q2(c))
+   and that (2, D*) serves on D_A (P-APPC2's own statement), so that the cases the paper names are all covered.
+2. Prove it in full from what the paper proves: lem:tl5-continuation with (H1)–(H4) from thm:tl5-hf (or thm:tl5-hf4 at
+   level four), Appendix C's closing lemma lem:appc-closing and its hypotheses, the data checks η₀ ≤ η₀^♯ and
+   δ_w ≤ ε^♯ (S-DATA's proposed lem:appc-data; notes/reports/S-DATA.md and S-DATA-LEMMAS.md, the fixed copies), and the
+   wave-gauge conditions (X), (T) of thm:tl5-xt (c) so that G^♯ is wave-gauge data. Every step cites a label; nothing
+   is assumed that the paper does not prove. Where a hypothesis rests on a computation not yet certified, cite it by
+   the marker that Appendix C already carries for it, or propose a new marker in the existing form
+   ([[pending:computational-...]], [[pending:lem-...]]), and list every marker the statement depends on. The statement
+   is merged only when those markers close; write it so that it is true as stated once they do.
+3. Rewrite rem:tl5-beyond and the other sites so the paper is consistent with the new statement: what is now claimed
+   beyond the strip, on which regions, and what is still not (for example, regions other than the D^κ of the three
+   cases; the double-null form, with one sentence saying it would need thm:tl5-dn's hypotheses for ĝ, which are not
+   established).
+4. Give each site's old text and new text in full, with its line range and the file's md5, so the merge is mechanical.
+
+DELIVER the draft at S/pcont/P-CONT.md: a short head (what it is, the decision it implements, the files and md5s it was
+written against), the new statement and its proof, every site's old and new text, the markers it depends on, and an
+honest list of what you could not settle (where a hypothesis's verification is not stated anywhere, say so with the
+line; do not paper over it). Notes in S/pcont/NOTES.md as you go. A reader will check it independently before anything
+is merged.
+
+RULES.
+- Working directory /home/user/Claude-Method-Works/research/warp-drive/paper/reader/, branch ccr-af9edcf6-9a60sz.
+  Absolute paths. Scratchpad S = /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad.
+  Work in S/pcont/ only.
+- Chapter text: lines of at most 120 characters; lowercase labels; no file or program names, no code, no AI language;
+  plain mathematical prose in the paper's register (STYLE.md).
+- Edit no repository file and commit nothing. Never write in the repository root. Do not read method/, drive/,
+  extracted/ or recovered/. Never use the Workflow tool; spawn no subagents. Never push to GitHub. Never run git fetch.
+  Never run assemble.py (its --check mode only, if at all).
+- Every other agent's directory is read only (S/sdn/, S/wpdn0/, S/wpdn1/, S/wpi/ and the rest). Never touch
+  S/wpdp/runs/p1A or S/bsolv/s1C_r, and never signal a process you did not start. You need no computation.
+- Run "date -u" before writing any time. Refer to the author as they/them.
+
+HAND BACK once, when the draft is written, with: the statement in full; the outline of its proof with the labels it
+rests on; the sites changed; the markers it depends on; what you could not settle; the draft's path and md5.

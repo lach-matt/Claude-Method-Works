@@ -1,0 +1,178 @@
+{
+ "exact_port": {
+  "ok": true,
+  "points": 3200,
+  "misses": {
+   "f0": 0,
+   "f1": 0,
+   "f2": 0,
+   "f2o": 0,
+   "f2i": 0,
+   "f2oj": 0,
+   "f2ij": 0
+  },
+  "branch_misses": 0,
+  "first_miss": null,
+  "branch_counts": {
+   "-1": 2,
+   "0": 337,
+   "1": 61
+  },
+  "dominated": 255
+ },
+ "point_twin_maxrel": 4.343910193309982e-16,
+ "point_twin_ok": true,
+ "mutations": {
+  "M1_f0_without_1_over_c": {
+   "caught": true,
+   "misses": {
+    "f0": 3176,
+    "f1": 0,
+    "f2": 0,
+    "f2o": 0,
+    "f2i": 0,
+    "f2oj": 0,
+    "f2ij": 0
+   },
+   "branch_misses": 0,
+   "error": null,
+   "first_miss": {
+    "box": 0,
+    "name": "f0",
+    "lo": 65.08878654302343,
+    "hi": 65.08878654302355,
+    "value": 69.67885626109036
+   }
+  },
+  "M2_h_without_half": {
+   "caught": true,
+   "misses": {
+    "f0": 2225,
+    "f1": 2203,
+    "f2": 0,
+    "f2o": 0,
+    "f2i": 0,
+    "f2oj": 0,
+    "f2ij": 0
+   },
+   "branch_misses": 0,
+   "error": null,
+   "first_miss": {
+    "box": 0,
+    "name": "f0",
+    "lo": 132.00380219384596,
+    "hi": 132.00380219384616,
+    "value": 69.67885626109036
+   }
+  },
+  "M3_f2_without_1": {
+   "caught": true,
+   "misses": {
+    "f0": 0,
+    "f1": 0,
+    "f2": 2781,
+    "f2o": 2728,
+    "f2i": 2287,
+    "f2oj": 939,
+    "f2ij": 506
+   },
+   "branch_misses": 0,
+   "error": null,
+   "first_miss": {
+    "box": 0,
+    "name": "f2",
+    "lo": 73.82195648498153,
+    "hi": 73.82195648498161,
+    "value": 74.20628988910897
+   }
+  },
+  "M4_branch_on_lower_end": {
+   "caught": true,
+   "misses": {
+    "f0": 0,
+    "f1": 0,
+    "f2": 0,
+    "f2o": 0,
+    "f2i": 7,
+    "f2oj": 0,
+    "f2ij": 5
+   },
+   "branch_misses": 7,
+   "error": null,
+   "first_miss": {
+    "box": 28,
+    "name": "f2i",
+    "lo": 0.10051117487359314,
+    "hi": 0.11518888534009508,
+    "value": 0.3431676829013547
+   }
+  },
+  "M5_ki_with_zb": {
+   "caught": true,
+   "misses": {
+    "f0": 0,
+    "f1": 0,
+    "f2": 0,
+    "f2o": 0,
+    "f2i": 0,
+    "f2oj": 439,
+    "f2ij": 1488
+   },
+   "branch_misses": 0,
+   "error": null,
+   "first_miss": {
+    "box": 1,
+    "name": "f2oj",
+    "lo": 0.1450072133840385,
+    "hi": 0.14500721338403885,
+    "value": 0.14778354095994517
+   }
+  },
+  "M6_dom_on_wrong_ends": {
+   "caught": true,
+   "misses": {
+    "f0": 0,
+    "f1": 0,
+    "f2": 0,
+    "f2o": 0,
+    "f2i": 0,
+    "f2oj": 142,
+    "f2ij": 0
+   },
+   "branch_misses": 0,
+   "error": null,
+   "first_miss": {
+    "box": 20,
+    "name": "f2oj",
+    "lo": 6.014907304416174,
+    "hi": 7.7249054634144585,
+    "value": 8.055324364031085
+   }
+  },
+  "M7_add_not_outward": {
+   "caught": true,
+   "misses": {
+    "f0": 0,
+    "f1": 787,
+    "f2": 0,
+    "f2o": 0,
+    "f2i": 0,
+    "f2oj": 0,
+    "f2ij": 0
+   },
+   "branch_misses": 0,
+   "error": null,
+   "first_miss": {
+    "box": 4,
+    "name": "f1",
+    "lo": 3.5951623062671993,
+    "hi": 3.595169496660701,
+    "value": 3.595169496660701
+   }
+  }
+ },
+ "all_pass": true,
+ "cpu": 2.981784416,
+ "code": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpg1/code_orig",
+ "fport_md5": "c8fd0ca4494190b3e318ecff8c00b702"
+}

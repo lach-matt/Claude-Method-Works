@@ -1,0 +1,74 @@
+start Sun Dec 13 06:06:35 UTC 2026 avail 9670MB: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpdn1/repro/code/b6.py --case /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/prodprep/run_s1A/out --layout 1A --dev /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpdn1/repro/out/dev_s1_n17/x*.pkl --out /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpdn1/repro/out/b6_s1A.json
+x 0.995734 eps0 5.76e-48 eps1 2.40e-45 dinv 5.76e-48 e2WUps 4.98e-47 K1f 0.0731 K1d 0.0731 Xi1p 2.40e-45 xi 1.04e-47
+x 0.961826 eps0 4.59e-48 eps1 1.79e-45 dinv 4.59e-48 e2WUps 7.47e-47 K1f 0.0731 K1d 0.0731 Xi1p 1.79e-45 xi 4.45e-48
+x 0.895163 eps0 5.15e-48 eps1 2.05e-45 dinv 5.15e-48 e2WUps 1.07e-46 K1f 0.0731 K1d 0.0731 Xi1p 2.03e-45 xi 5.55e-48
+x 0.798017 eps0 5.95e-48 eps1 1.52e-45 dinv 5.95e-48 e2WUps 2.33e-46 K1f 0.0731 K1d 0.0731 Xi1p 1.51e-45 xi 4.24e-48
+x 0.673696 eps0 8.32e-48 eps1 3.65e-45 dinv 8.32e-48 e2WUps 2.09e-46 K1f 0.0731 K1d 0.0731 Xi1p 3.65e-45 xi 5.67e-48
+x 0.526432 eps0 8.68e-48 eps1 2.58e-45 dinv 8.68e-48 e2WUps 2.25e-46 K1f 0.0731 K1d 0.0731 Xi1p 2.49e-45 xi 1.37e-47
+x 0.361242 eps0 1.46e-47 eps1 3.51e-45 dinv 1.46e-47 e2WUps 3.97e-46 K1f 0.0731 K1d 0.0731 Xi1p 3.49e-45 xi 1.06e-47
+x 0.183750 eps0 1.14e-47 eps1 3.84e-45 dinv 1.14e-47 e2WUps 3.53e-46 K1f 0.0731 K1d 0.0731 Xi1p 3.82e-45 xi 8.51e-48
+x 0.000000 eps0 9.14e-48 eps1 5.85e-45 dinv 9.14e-48 e2WUps 4.20e-46 K1f 0.0731 K1d 0.0731 Xi1p 5.72e-45 xi 7.94e-48
+x -0.183750 eps0 1.61e-47 eps1 4.53e-45 dinv 1.61e-47 e2WUps 3.87e-46 K1f 0.0731 K1d 0.0731 Xi1p 4.46e-45 xi 4.87e-48
+x -0.361242 eps0 1.35e-47 eps1 3.66e-45 dinv 1.35e-47 e2WUps 2.37e-46 K1f 0.0731 K1d 0.0731 Xi1p 3.61e-45 xi 8.35e-48
+x -0.526432 eps0 7.37e-48 eps1 2.12e-45 dinv 7.37e-48 e2WUps 1.90e-46 K1f 0.0731 K1d 0.0731 Xi1p 2.12e-45 xi 6.47e-48
+x -0.673696 eps0 1.07e-47 eps1 2.61e-45 dinv 1.07e-47 e2WUps 2.33e-46 K1f 0.0731 K1d 0.0731 Xi1p 2.60e-45 xi 5.50e-48
+x -0.798017 eps0 7.46e-48 eps1 2.30e-45 dinv 7.46e-48 e2WUps 1.54e-46 K1f 0.0731 K1d 0.0731 Xi1p 2.30e-45 xi 1.20e-47
+x -0.895163 eps0 5.79e-48 eps1 2.60e-45 dinv 5.79e-48 e2WUps 1.08e-46 K1f 0.0731 K1d 0.0731 Xi1p 2.58e-45 xi 7.06e-48
+x -0.961826 eps0 4.53e-48 eps1 1.61e-45 dinv 4.53e-48 e2WUps 9.66e-47 K1f 0.0731 K1d 0.0731 Xi1p 1.61e-45 xi 1.23e-47
+x -0.995734 eps0 4.68e-48 eps1 1.39e-45 dinv 4.68e-48 e2WUps 4.80e-47 K1f 0.0731 K1d 0.0731 Xi1p 1.37e-45 xi 5.79e-48
+{
+ "eps0": [
+  "[1.6144546e-47 +/- 3.54e-55]",
+  [
+   -0.18374951781657034,
+   3.41
+  ]
+ ],
+ "eps1": [
+  "[5.8467241e-45 +/- 2.75e-53]",
+  [
+   2.275692431508565e-77,
+   3.5
+  ]
+ ],
+ "dinv": [
+  "[1.6144546e-47 +/- 3.54e-55]",
+  [
+   -0.18374951781657034,
+   3.41
+  ]
+ ],
+ "e2WUps": [
+  "[4.2048057e-46 +/- 2.76e-55]",
+  [
+   2.275692431508565e-77,
+   3.5
+  ]
+ ],
+ "K1f": [
+  "[0.073148292 +/- 2.01e-10]",
+  [
+   0.9957341762950345,
+   0.5
+  ]
+ ],
+ "K1d": [
+  "[0.073148292 +/- 2.01e-10]",
+  [
+   0.9957341762950345,
+   0.5
+  ]
+ ],
+ "Xi1p": [
+  "[5.7247916e-45 +/- 3.65e-53]",
+  [
+   2.275692431508565e-77,
+   3.5
+  ]
+ ],
+ "xi_prime": "[1.3704817e-47 +/- 8.49e-56]",
+ "T_lhs_direct": "[3.6054576e-47 +/- 3.99e-55]"
+}
+rusage: exit 0 cpu_user 20.6 s cpu_sys 0.5 s maxrss 465 MB wall 159.5 s
+exit 0
+end Sun Dec 13 06:09:14 UTC 2026 wall 159 s

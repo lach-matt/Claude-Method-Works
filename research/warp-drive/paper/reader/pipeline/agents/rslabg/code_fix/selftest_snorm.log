@@ -1,0 +1,31 @@
+integrals.py from /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rslabg/code_fix/integrals.py
+PASS S-norm closed form u*=-2 e^-phi n=16 depth 0: upper bound  slack o 4.876e-02 i 8.088e-02
+PASS S-norm closed form u*=-2 e^-phi n=64 depth 1: upper bound  slack o 2.553e-02 i 4.176e-02
+PASS S-norm closed form u*=-2 e^-phi n=256 depth 3: upper bound  slack o 8.601e-03 i 1.137e-02
+PASS S-norm u*=-2 e^-phi: slack falls with n and the line depth  o 4.88e-02 -> 8.60e-03, i 8.09e-02 -> 1.14e-02
+PASS S-norm closed form u*=-2 weight 1 n=16 depth 0: upper bound  slack o 1.680e-03 i 9.033e-03
+PASS S-norm closed form u*=-2 weight 1 n=64 depth 1: upper bound  slack o 1.365e-03 i 5.290e-03
+PASS S-norm closed form u*=-2 weight 1 n=1024 depth 3: upper bound  slack o 3.963e-04 i 4.544e-04
+PASS S-norm u*=-2 weight 1: slack falls with n and the line depth  o 1.68e-03 -> 3.96e-04, i 9.03e-03 -> 4.54e-04
+PASS negative control S-norm line heights halved rejected (bound below the exact value)  relative -2.584e-01
+PASS S-norm closed form u*=-11/10 e^-phi n=16 depth 0: upper bound  slack o 4.889e-02 i 8.957e-02
+PASS S-norm closed form u*=-11/10 e^-phi n=64 depth 1: upper bound  slack o 2.557e-02 i 4.605e-02
+PASS S-norm closed form u*=-11/10 e^-phi n=256 depth 3: upper bound  slack o 8.592e-03 i 1.243e-02
+PASS S-norm u*=-11/10 e^-phi: slack falls with n and the line depth  o 4.89e-02 -> 8.59e-03, i 8.96e-02 -> 1.24e-02
+PASS S-norm closed form u*=-11/10 weight 1 n=16 depth 0: upper bound  slack o 1.601e-03 i 1.005e-02
+PASS S-norm closed form u*=-11/10 weight 1 n=64 depth 1: upper bound  slack o 1.250e-03 i 5.677e-03
+PASS S-norm closed form u*=-11/10 weight 1 n=1024 depth 3: upper bound  slack o 3.839e-04 i 4.566e-04
+PASS S-norm u*=-11/10 weight 1: slack falls with n and the line depth  o 1.60e-03 -> 3.84e-04, i 1.00e-02 -> 4.57e-04
+PASS negative control S-norm line heights halved rejected (bound below the exact value)  relative -2.583e-01
+t_Snorm: passed in 161.9 s
+PASS S-norm one-ulp first column u*=-2 weight 1 n=64 depth 0: upper bound  slack o 1.365e-03 i 5.290e-03
+PASS S-norm one-ulp first column u*=-2 weight 1 n=64 depth 1: upper bound  slack o 1.365e-03 i 5.290e-03
+PASS S-norm one-ulp first column u*=-2 weight 1 n=64 depth 2: upper bound  slack o 1.365e-03 i 5.290e-03
+PASS S-norm one-ulp first column u*=-2: slack does not grow with the line depth  o ['1.365e-03', '1.365e-03', '1.365e-03'], i ['5.290e-03', '5.290e-03', '5.290e-03']
+PASS S-norm one-ulp first column u*=-11/10 weight 1 n=64 depth 0: upper bound  slack o 1.250e-03 i 5.677e-03
+PASS S-norm one-ulp first column u*=-11/10 weight 1 n=64 depth 1: upper bound  slack o 1.250e-03 i 5.677e-03
+PASS S-norm one-ulp first column u*=-11/10 weight 1 n=64 depth 2: upper bound  slack o 1.250e-03 i 5.677e-03
+PASS S-norm one-ulp first column u*=-11/10: slack does not grow with the line depth  o ['1.250e-03', '1.250e-03', '1.250e-03'], i ['5.677e-03', '5.677e-03', '5.677e-03']
+selftest_snorm passed in 173.7 s
+RUSAGE cpu 34.3 s wall 173.9 s maxrss 97 MB
+rc 0

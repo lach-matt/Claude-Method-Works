@@ -1,0 +1,61 @@
+ref done 38.6s, 13 words
+side A 48 pts
+side A done 59.9s
+side B 54 pts
+side B done 126.5s
+{
+ "seed": 1,
+ "nodes": "dA2",
+ "N": 5,
+ "npts": 102,
+ "t_ref_s": 38.57767581939697,
+ "t_eng_s": 126.54347848892212,
+ "kinds": {
+  "P": {
+   "n_words": 1,
+   "max_rel_absx_le_0.99": 1.1508614049640116e-08,
+   "max_rel_absx_gt_0.99": 3.0439033230050174e-09,
+   "worst_word": "('P', 0, (4,))"
+  },
+  "G1": {
+   "n_words": 1,
+   "max_rel_absx_le_0.99": 4.728448024866676e-06,
+   "max_rel_absx_gt_0.99": 0.9999999950092501,
+   "worst_word": "('G1', 1, (1, 3))"
+  },
+  "G2": {
+   "n_words": 1,
+   "max_rel_absx_le_0.99": 3.1584059084119334e-08,
+   "max_rel_absx_gt_0.99": 0.9962773674704752,
+   "worst_word": "('G2', 1, (2,))"
+  },
+  "G3": {
+   "n_words": 1,
+   "max_rel_absx_le_0.99": 7.768683002811476e-09,
+   "max_rel_absx_gt_0.99": 0.00022666278331614985,
+   "worst_word": "('G3', 0, (3, 1))"
+  },
+  "R": {
+   "n_words": 6,
+   "max_rel_absx_le_0.99": 6.634450976670887e-08,
+   "max_rel_absx_gt_0.99": 0.9999937474527194,
+   "worst_word": "('R', 0, (3, 1, 2))"
+  },
+  "H": {
+   "n_words": 3,
+   "max_rel_absx_le_0.99": 0.00043075556184569346,
+   "max_rel_absx_gt_0.99": 5.63717163873629e-05,
+   "worst_word": "('H', 1, (0,))"
+  }
+ },
+ "ball_relwidth_max_by_kind": {
+  "P": 0.0003072579327486681,
+  "G1": 0.028275766251478453,
+  "G2": 0.00042898869358350594,
+  "G3": 0.00018512360567531113,
+  "R": 0.0019001906165986376,
+  "H": 1.5340876914114383
+ }
+}
+arbitration: 13 words with disagreements > 1e-10; float outside the engine ball at 110 points; max |x| there 0.99999
+JOBEND rc=0 wall=170s maxrss=269MB

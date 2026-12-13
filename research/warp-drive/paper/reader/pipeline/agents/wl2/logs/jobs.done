@@ -1,0 +1,93 @@
+15:06:06 start probe1 avail 11408: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/scripts/probe1.py
+15:06:07 end probe1 rc 0 TIME cpu_user 0.1 cpu_sys 0.2 wall 1 maxrss_MB 268 rc 0
+15:15:12 start self4_ident avail 11149: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/code/wdself4.py ident
+15:16:50 end self4_ident rc 0 TIME cpu_user 35.4 cpu_sys 0.9 wall 98 maxrss_MB 517 rc 0
+15:16:55 start self4_rest avail 11556: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/code/wdself4.py fam1 zeta1 covq leaf
+15:23:22 end self4_rest rc 0 TIME cpu_user 120.7 cpu_sys 1.2 wall 387 maxrss_MB 552 rc 0
+15:23:46 start self4_fam1 avail 11740: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/code/wdself4.py fam1
+15:26:20 end self4_fam1 rc 0 TIME cpu_user 42.3 cpu_sys 0.4 wall 154 maxrss_MB 496 rc 0
+15:26:41 start a0_wpf avail 11537: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/code/wdrun2.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/code/out/var_a0.json
+15:36:17 end a0_wpf rc 0 TIME cpu_user 187.5 cpu_sys 0.4 wall 576 maxrss_MB 562 rc 0
+15:38:05 start mkz2_wpf avail 11882: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/code/wdmkz2.py wpf zeta1_o2_wpf.npz
+15:39:50 end mkz2_wpf rc 0 TIME cpu_user 38.1 cpu_sys 0.3 wall 105 maxrss_MB 463 rc 0
+15:39:50 start mkz2_rc7cr avail 11748: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/code/wdmkz2.py rc7cr zeta1_o2_rc7cr.npz
+15:42:08 end mkz2_rc7cr rc 0 TIME cpu_user 41.6 cpu_sys 0.3 wall 138 maxrss_MB 460 rc 0
+15:42:09 start mkz2_wpe avail 11583: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/code/wdmkz2.py wpe zeta1_o2_wpe.npz
+15:44:24 end mkz2_wpe rc 0 TIME cpu_user 41.6 cpu_sys 0.3 wall 135 maxrss_MB 462 rc 0
+15:45:13 start J1_wpf avail 11592: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/code/wdrun2.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/code/out/var_J1_wpf.json
+16:15:42 end J1_wpf rc 0 TIME cpu_user 566.1 cpu_sys 2.2 wall 1828 maxrss_MB 878 rc 0
+16:15:48 start EVX avail 11610: sh /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/ev/run1.sh 1 -2.0 1e-05 0.6875 0.03 3e-4 0.99 WB0x WL2_XROWS=1
+16:22:07 end EVX rc 0 TIME cpu_user 117.5 cpu_sys 2.7 wall 379 maxrss_MB 1056 rc 0
+16:22:07 start EVXc avail 11510: sh /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/ev/run1.sh 1 -2.0 1e-05 0.6875 0.03 3e-4 0.99 WR1x WL2_XROWS=1 WPE_PHI=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpe/r1/phi_1A_c2p.npz WPE_PHIMODE=tau
+16:28:19 end EVXc rc 0 TIME cpu_user 112.7 cpu_sys 2.5 wall 371 maxrss_MB 1056 rc 0
+16:28:19 chain1 done
+16:28:33 start self_leafown avail 11437: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/code/wdself4.py leafown
+16:31:57 end self_leafown rc 0 TIME cpu_user 65.1 cpu_sys 0.7 wall 204 maxrss_MB 470 rc 0
+16:31:57 start RW0 avail 11569: sh /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/ev7/rc7w.sh RW0 0.75 0.99 WPE_PHI=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpe/r1/phi_1A_ev.npz WL2_RATEEXIT=1
+16:37:57 end RW0 rc 0 TIME cpu_user 112.6 cpu_sys 2.4 wall 360 maxrss_MB 1057 rc 0
+16:37:57 chain2 done
+16:38:14 start zcell_wpf avail 11718: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/code/wdzcell.py wpf zeta1_ev_lJ.npz zeta1_o2_wpf.npz
+16:38:42 end zcell_wpf rc 0 TIME cpu_user 11.1 cpu_sys 0.4 wall 28 maxrss_MB 445 rc 0
+16:38:42 start W_ab_wpf avail 11609: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/code/wdrun2.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/code/out/var1_ab_wpf.json
+17:00:57 end W_ab_wpf rc 0 TIME cpu_user 419.2 cpu_sys 1.7 wall 1335 maxrss_MB 878 rc 0
+17:00:57 chain3 done
+17:01:07 start W_z0cb_chk avail 11573: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/code/wdrun2.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/code/out/var1_z0cb_chk.json
+17:10:43 end W_z0cb_chk rc 0 TIME cpu_user 176.3 cpu_sys 0.6 wall 576 maxrss_MB 695 rc 0
+17:10:43 start W_a_rc7cr avail 11392: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/code/wdrun2.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/code/out/var1_a_rc7cr.json
+17:29:50 end W_a_rc7cr rc 0 TIME cpu_user 341.9 cpu_sys 1.4 wall 1146 maxrss_MB 878 rc 0
+17:29:50 start W_b_rc7cr avail 11163: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/code/wdrun2.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/code/out/var1_b_rc7cr.json
+17:39:23 end W_b_rc7cr rc 0 TIME cpu_user 185.4 cpu_sys 1.0 wall 574 maxrss_MB 768 rc 0
+17:39:23 chain4 done
+17:39:32 start H_rec2 avail 10301: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/h/jointH.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/h/spec_rec2.json /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/h/out_rec2.json
+17:39:33 end H_rec2 rc 0 TIME cpu_user 0.2 cpu_sys 0.0 wall 1 maxrss_MB 15 rc 0
+17:39:38 start W_ad_rc7cr avail 10348: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/code/wdrun2.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/code/out/var1_ad_rc7cr.json
+18:20:57 end W_ad_rc7cr rc 0 TIME cpu_user 833.1 cpu_sys 1.8 wall 2479 maxrss_MB 879 rc 0
+18:21:05 start W_ad_wpf avail 11194: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/code/wdrun2.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/code/out/var1_ad_wpf.json
+19:05:44 end W_ad_wpf rc 0 TIME cpu_user 841.7 cpu_sys 1.7 wall 2679 maxrss_MB 881 rc 0
+19:06:02 start RW1 avail 11615: sh /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/ev7/rc7w.sh RW1 0.625,0.6875,0.75 0.99,0.9,0.8 WPE_PHI=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpe/r1/phi_1A_c2p.npz
+19:25:47 end RW1 rc 0 TIME cpu_user 387.3 cpu_sys 2.0 wall 1185 maxrss_MB 1057 rc 0
+19:26:55 start self_leafown2 avail 11197: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/code/wdself4.py leafown
+19:31:21 end self_leafown2 rc 0 TIME cpu_user 87.5 cpu_sys 0.9 wall 265 maxrss_MB 473 rc 0
+19:31:33 start W_ad_rw1_c2p avail 10950: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/code/wdrun2.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/code/out/var1_ad_rw1_c2p.json
+19:59:17 end W_ad_rw1_c2p rc 0 TIME cpu_user 744.8 cpu_sys 2.0 wall 1664 maxrss_MB 878 rc 0
+19:59:38 start W_ad_wpf_c2p avail 11743: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/code/wdrun2.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/code/out/var1_ad_wpf_c2p.json
+20:32:30 end W_ad_wpf_c2p rc 0 TIME cpu_user 683.9 cpu_sys 1.8 wall 1972 maxrss_MB 878 rc 0
+20:32:36 start W_ad_wpe avail 11859: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/code/wdrun2.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/code/out/var1_ad_wpe.json
+21:01:30 end W_ad_wpe rc 0 TIME cpu_user 841.5 cpu_sys 1.9 wall 1734 maxrss_MB 878 rc 0
+21:01:45 start EVV0 avail 11925: sh /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/ev/run1.sh 1 -2.0 1e-05 0.6875 0.03 3e-4 0.99 WV0 WL2_XROWS=1 WPE_PHI=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/r/phi_1A_V0.npz WPE_PHIMODE=tau
+21:04:58 end EVV0 rc 0 TIME cpu_user 102.8 cpu_sys 2.1 wall 193 maxrss_MB 1056 rc 0
+21:04:58 start EVV0x avail 11740: sh /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/ev/run1.sh 1 -2.0 1e-05 0.6875 0.03 3e-4 0.99 WV0x WL2_XROWS=1 WPE_PHI=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/r/phi_1A_V0x.npz WPE_PHIMODE=tau
+21:08:01 end EVV0x rc 0 TIME cpu_user 102.4 cpu_sys 2.3 wall 183 maxrss_MB 1056 rc 0
+21:08:01 start W_ad_wpe_c2p avail 11721: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/code/wdrun2.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/code/out/var1_ad_wpe_c2p.json
+21:26:35 end W_ad_wpe_c2p rc 0 TIME cpu_user 633.2 cpu_sys 1.7 wall 1114 maxrss_MB 879 rc 0
+21:26:35 chain5 done
+21:26:44 start W_ad_wpf_V0 avail 12510: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/code/wdrun2.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/code/out/var1_ad_wpf_V0.json
+21:26:46 end W_ad_wpf_V0 rc 1 TIME cpu_user 0.8 cpu_sys 0.1 wall 1 maxrss_MB 179 rc 1
+21:26:46 start W_ad_wpe_V0 avail 12465: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/code/wdrun2.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/code/out/var1_ad_wpe_V0.json
+21:26:48 end W_ad_wpe_V0 rc 1 TIME cpu_user 0.8 cpu_sys 0.1 wall 2 maxrss_MB 179 rc 1
+21:26:48 chain6 done
+21:27:22 start W_ad_wpf_V0 avail 12697: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/code/wdrun2.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/code/out/var1_ad_wpf_V0.json
+21:35:22 end W_ad_wpf_V0 rc 0 TIME cpu_user 267.2 cpu_sys 1.4 wall 480 maxrss_MB 878 rc 0
+21:35:22 start W_ad_wpe_V0 avail 12433: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/code/wdrun2.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/code/out/var1_ad_wpe_V0.json
+21:43:35 end W_ad_wpe_V0 rc 0 TIME cpu_user 290.5 cpu_sys 1.5 wall 493 maxrss_MB 881 rc 0
+21:43:35 chain6 done
+21:43:52 start v0chk avail 12406: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/code/wdv0chk.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/r/phi_1A_V0.npz /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/r/phi_1A_V0x.npz
+21:43:54 end v0chk rc 0 TIME cpu_user 0.3 cpu_sys 0.0 wall 2 maxrss_MB 35 rc 0
+21:46:08 start W_ad_wpf_V0x avail 12395: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/code/wdrun2.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/code/out/var1_ad_wpf_V0x.json
+22:05:18 end W_ad_wpf_V0x rc 0 TIME cpu_user 626.1 cpu_sys 1.6 wall 1151 maxrss_MB 878 rc 0
+22:05:18 start W_ad_wpe_V0x avail 12513: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/code/wdrun2.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/code/out/var1_ad_wpe_V0x.json
+22:24:18 end W_ad_wpe_V0x rc 0 TIME cpu_user 608.5 cpu_sys 1.6 wall 1140 maxrss_MB 878 rc 0
+22:24:18 start W_d_wpf avail 12370: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/code/wdrun2.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/code/out/var1_d_wpf.json
+22:26:20 end W_d_wpf rc 0 TIME cpu_user 74.9 cpu_sys 0.3 wall 122 maxrss_MB 491 rc 0
+22:26:20 start W_d_rc7cr avail 12273: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/code/wdrun2.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/code/out/var1_d_rc7cr.json
+22:28:16 end W_d_rc7cr rc 0 TIME cpu_user 74.1 cpu_sys 0.3 wall 116 maxrss_MB 490 rc 0
+22:28:16 chain7 done
+22:28:27 start W_ad_wpf_V0 avail 12326: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/code/wdrun2.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/code/out/var1_ad_wpf_V0.json
+22:54:35 end W_ad_wpf_V0 rc 0 TIME cpu_user 634.5 cpu_sys 1.5 wall 1568 maxrss_MB 878 rc 0
+22:54:35 start W_ad_wpe_V0 avail 12334: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/code/wdrun2.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/code/out/var1_ad_wpe_V0.json
+23:28:15 end W_ad_wpe_V0 rc 0 TIME cpu_user 632.5 cpu_sys 1.6 wall 2020 maxrss_MB 878 rc 0
+23:28:15 start H_spec avail 12078: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/h/mkspec.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/h/spec_final.json
+23:28:16 end H_spec rc 0 TIME cpu_user 0.0 cpu_sys 0.0 wall 0 maxrss_MB 14 rc 0
+23:28:16 start H_final avail 12081: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/h/jointH.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/h/spec_final.json /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/h/out_final.json
+23:28:23 end H_final rc 0 TIME cpu_user 1.9 cpu_sys 0.0 wall 6 maxrss_MB 15 rc 0
+23:28:23 chain8 done

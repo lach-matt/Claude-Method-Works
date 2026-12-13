@@ -1,0 +1,29 @@
+warning: remote HEAD refers to nonexistent ref, unable to checkout
+== move (race_lsr) with /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/w/run/wpd_run.sh
+pushed to ccr-test-ckpt (4eaef84)
+moved: local parts removed after the check
+rc=0
+== after
+clone objects: 42124 KB; alternates: /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/git/race_lsr.w/session/.git/objects
+worktree files: ./jets/t1/README.md ./jets/t1/config.json ./jets/t1/parts.sha256 ./jets/t1/verify.out ./jets/t1/wpd_t1.tar.sha256 
+local parts left: parts.sha256 wpd_t1.tar.sha256 
+- wpd_t1.tar  d7623b4b60b62a88536a2fd1e6710185308d7362ecca39675c061e2878a1bdfa  moved 2026-12-12T00:54:35Z (branch ccr-test-ckpt at 4eaef84)
+origin head: 4eaef84 WP-D jets pass t1: per-cell letter enclosures in 95 MB parts|c4707b1 B|2ba64b9 A|
+parts in origin head: 3
+big.bin in clone's own objects: packed
+== rerun
+cp: cannot stat '/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/git/race_lsr.w/t1/pack/wpd_t1.tar.part*': No such file or directory
+On branch ccr-test-ckpt
+Your branch is ahead of 'origin/ccr-test-ckpt' by 1 commit.
+  (use "git push" to publish your local commits)
+
+You are in a sparse checkout with 73% of tracked files present.
+
+nothing to commit, working tree clean
+nothing to commit?
+pushed to ccr-test-ckpt (4eaef84)
+moved: local parts removed after the check
+rc=0
+local parts left: parts.sha256 wpd_t1.tar.sha256 
+parts in origin head: 3
+165M	/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/git/race_lsr.w

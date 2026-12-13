@@ -1,0 +1,15 @@
+{
+"BREAKA": "P2 FAILS: the bounds differ from cert3's by up to a relative 3.9·10⁴, and some fall below them. The other 33 pass, P4, P4b, P7 and P9 among them, and the selftest exits 1. 75.7 CPU-s",
+"ASHORT": "s5own's index order reversed in a copy, which P2 refuses",
+"BREAKB": "40 of the 41 controls pass on it, all 34 of the original among them, and only the new P4c fails (S/rwpi/test/selftest_breakB.log).",
+"FIX": "41 of 41 PASS: the 34, plus P4c, N5c–N5f, N7a and N7b. 525 s, 76.7 CPU-s, VmHWM 70.1 MB. N7a and N7b are both refused at the K check; the α-list check is not exercised on its own",
+"FIXCOUNT": "41 of 41",
+"P2B": "(1,2): M agrees to a relative 7.3·10⁻¹⁵, and the bounds agree within 6.8·10⁻⁸, never below cert3's. (2,2): M to 1.5·10⁻¹⁴, the bounds within 2.7·10⁻⁷, never below. All orders 0–4 and 8 components. 14.3 CPU-s",
+"OVLW": "max\\|δF\\| = 2.96·10⁻⁴⁷; Λ by order 6.18·10⁻³⁷, 1.60·10⁻³³, 3.42·10⁻³⁰, 6.30·10⁻²⁷, 1.02·10⁻²³; Re R ≥ 2.76. Every Λ, β and Λ-by-order value is bit-identical to WP-I's test_ovl_21_region4.json. 0.6 CPU-s",
+"OVLREPRO": "reproduced bit for bit from WP-I's region file",
+"CPU_A": "75.7", "WALL_A": "9 min 18 s",
+"CPU_F": "76.7", "WALL_F": "8 min 47 s",
+"CPU_B": "73.3", "WALL_B": "7 min 17 s",
+"CPU_P": "14.3", "WALL_P": "1 min 2 s",
+"CPU_W": "0.6", "WALL_W": "3 s"
+}

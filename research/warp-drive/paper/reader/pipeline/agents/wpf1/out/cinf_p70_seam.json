@@ -1,0 +1,118 @@
+{
+ "cells": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpf1/out/wscan_p70_seam_cells.npz",
+ "cells_md5": "d9363954be01533cd699ac5bd3acfd81",
+ "meta": {
+  "TAG": "p70",
+  "s1": 0.00011636501258745998,
+  "s1_hex": "0x1.e811fb19ff643p-14",
+  "s1_used": {},
+  "mu": 1e-05,
+  "x": 0.2,
+  "fx": 1.0116993859736405,
+  "xpsi": 0.0006604418492067668,
+  "xpsiq": 0.011564093184045166,
+  "store": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpf1/store/p1A_b",
+  "store_digest": {
+   "digest": "58ae48a0959506fff3b7f2a3c633e9aed5201de31608619de59379956d1b116e",
+   "n_files": 75,
+   "incomplete": 0
+  },
+  "provider_md5": {
+   "wpfrun.py": "708dc04bc8179787e89485162629f7c5",
+   "pb/portrun.py": "73617f076ad5cd0e4599156585d915a5",
+   "pb/entry_pi2.py": "00cf51e51fca596e41db6b491f2a2199",
+   "wpf.py": "4fd16db7850157e5f783616fa8306663",
+   "code.md5": "1eed17529ea52e89d727bd8305c99c3a",
+   "storeprov.py": "81e6e73f0442d92250f70f2fade41d7d",
+   "sufix.py": "a6202297ce7c498ee7d6b995ba5e071e",
+   "wscan.py": "39e1771d7d16070a6eb16a37ace7310c"
+  },
+  "dump": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpf1/prov_p1A/cons/wpf/ev/wpfdump_s1_-2.0_mu1e-05_t0.00561258_0.03_sb0.0003_th0.6875_x0.2_s1.npz",
+  "cand": "seam",
+  "su2": 4.0,
+  "W": 14303242593728.445,
+  "tab": "sup_s1_S_o2.npz"
+ },
+ "theta": 0.6875,
+ "mu": 1e-05,
+ "nu": 0.0003651741272548377,
+ "y0": 9999999999.999998,
+ "y1": 99999.99999999999,
+ "s1": 0.00011636501258745998,
+ "x_z": 0.2,
+ "fx": 1.0116993859736405,
+ "q1_sup": 9.196561257738974,
+ "R3_sup": 1615.1434612128487,
+ "k2z": 9.197631540248933,
+ "T_nu": 6.078222484422963,
+ "n_cells": 1744,
+ "finite": 1744,
+ "s_rho": 28386496025.060005,
+ "s_rho_log": 24.069179376956015,
+ "s_rho_at": {
+  "box": [
+   [
+    -0.09969055652618408,
+    -0.08443105220794678
+   ],
+   [
+    0.1875,
+    0.21875
+   ],
+   [
+    -0.09375,
+    -0.0625
+   ]
+  ],
+  "C1rho": 148.282474229936,
+  "k1": 6.29276614091458,
+  "Kr": 1.5565758596387451,
+  "CrL2": 0.0013124619851991677,
+  "I": 60787.25041565838
+ },
+ "lead_k1_term": 1.0,
+ "C1rho_max": 247.07493594925657,
+ "k1_range": [
+  1.8427865124420777,
+  6.393609853489467
+ ],
+ "s_eta0": null,
+ "s_eta0_status": "NOT BUILT on the store: C_(0,0), C_(0,0)^h and C_(1,0)(nu) (87:4506, 4348, 7962-7972, 6243) have no producer; the evaluator stub value is below (FLOAT)",
+ "stub": {
+  "mu": 1e-05,
+  "nu": 0.0003651741272548377,
+  "theta": 0.6875,
+  "T_nu": 6.078222484422959,
+  "q2": 0.04080667603658461,
+  "q3": 0.04080667603658461,
+  "t_level": 0.31622776601683833,
+  "ts": 0.24803205580013213,
+  "t0s": 0.24803205580013213,
+  "fx": 1.0116993859736405,
+  "lrs": 23.52277402354433,
+  "les_lower": 21.00944334771929,
+  "s_rho": 4109140265.4788933,
+  "s_eta0_lower": 332832189.8688625,
+  "q1_sup": 9.196561257738974,
+  "R_sup": 11.732854937446088,
+  "x": 0.2,
+  "s1": 0.00011636501258745998,
+  "k2_eval_max": 9.203463758491425,
+  "dump": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpf/ev/wpfdump_s1_-2.0_mu1e-05_t0.00561258_0.03_sb0.0003_th0.6875_x0.2_s1.npz",
+  "dump_md5": "c0c6756356ce3bd638696b615cf251e4",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpf/ev/levelV_s1_4_-2.0_vq_dDK_WPF.json",
+  "record_md5": "b077fec64a4241ec9a2e5446d1439fd3"
+ },
+ "s_rho_over_stub": 6.908135082059981,
+ "labels": {
+  "s1": "FLOAT: the dump's k_s1",
+  "x^z": "FLOAT: the evaluator's design x (k_xl)",
+  "fx": "FLOAT: 1/(1 - x^psi_q), the dump x_fx (as F)",
+  "q1": "FLOAT: max over the dump nodes (w_q1); the store holds no q1 (87:4486)",
+  "R^3": "FLOAT: max over the dump nodes (w_R)^3; PORT-B keeps no upper end of R",
+  "zp, r_sharp": "the provider table (supbb proved bounds), from the cells file"
+ },
+ "label_s_rho": "FLOAT (letter-free part PROVED as PORT-B; q1, R^3, x^z, s1 and fx FLOAT)",
+ "text_md5": "102eaeba528380ac7603eeddbef2c08b",
+ "code_md5": "026610dcdc8b11b496c57e8c435ef74a"
+}

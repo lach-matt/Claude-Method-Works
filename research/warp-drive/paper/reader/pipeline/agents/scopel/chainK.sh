@@ -1,0 +1,15 @@
+#!/bin/sh
+# SCOPE-K: usage [JT=secs] chainK.sh WAITPID "SUF|ENV|S N U MU|PRE" ...  waits for my own PID (or 'none'), then runs levelK.py jobs one at a time.
+# PRE: variables exported to runK.sh itself (G0V_SB, G0V_SPL, G0V_TH, G0V_TH2), space-separated.
+G=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/scopel
+cd "$G" || exit 1
+echo 800 > /proc/self/oom_score_adj
+W=$1; shift
+while kill -0 "$W" 2>/dev/null; do sleep 20; done
+for a in "$@"; do
+  SUF=$(echo "$a" | cut -d'|' -f1); ENVS=$(echo "$a" | cut -d'|' -f2); ARGS=$(echo "$a" | cut -d'|' -f3); PRE=$(echo "$a" | cut -d'|' -f4)
+  set -- $ARGS
+  echo "$(date +%T) started $1 $2 $3 q_dDK $4 $SUF ($ENVS) [$PRE] levelK $(md5sum levelK.py | cut -c1-8)" >> runs.done
+  env $PRE G0V_ENV="$ENVS" G0V_SUF=$SUF timeout ${JT:-1800} ./runK.sh $1 $2 $3 q_dDK $4
+done
+echo "$(date +%T) chainK done" >> runs.done

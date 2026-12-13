@@ -1,0 +1,361 @@
+30a31,45
+> W-L2 switches (each 'off' by default; the default reproduces W-DEC's figures bit for bit):
+>   FAM1   'off' (default: the first-order forms constant along the curves, l_gamma = 0, the face table at the 128 thresholds)
+>          |  'L': the first-order family of lem:tl5-hfj-face (b) with non-constant forms: per fine piece (slab k, fine
+>          threshold i) a form c of the candidates and a number L >= 0, the forms lambda(v)^2 h0^c with lambda(v) =
+>          exp((L/6)(1 - kappa kappa')(v_p - v)) along the face of p, so l_gamma = (L/6)(1 - kappa kappa') <= L/6, v0^6 ->
+>          v0^6 exp(-L (tau2(p) - tau2(q))) on the face, w0(p) unchanged; the bracket carries 6 l_gamma <= L (lgam = L/6
+>          rounded up).  The face table becomes two tables on a grid of JF x 128 thresholds b'_i: TOP[k, i], the largest
+>          cell value over the cells that meet slab k with t2lo <= b'_i and t2hi >= b'_(i-1) (undecayed), and DEEP[k, i],
+>          the largest g e^(-L (b'_(i-1) - t2hi)) over those with t2hi < b'_(i-1); the query multiplies DEEP by
+>          exp(-L (lo - b'_(i-1))) <= 1, lo = max(t2lo, b'_(i-1)).  LG1 is the list of L > 0 scanned (L = 0 always in),
+>          JF the threshold refinement, FCANDS the forms scanned ('used': those of SEL and SEL1; 'used1': SEL1's), REFSEL 1
+>          re-selects after each refine_ent (0: keeps the selection, re-forms the tables).  With LG1 '0' and JF 1 the
+>          selection and every query value equal SEL1 'own''s bit for bit (wdself4.py).
+>   SELFILE 'off' (default) | FILE: the scans' selections (SEL, SEL1, and FAM1's per-piece form and L) are read from FILE if
+>          it exists, else computed and written there (a cache of float choices: any selection is admissible).
+107a123,139
+> EPI = EP2.EPI
+> EXPU = 1.0 + 2.0 ** -40          # np.exp's error (a few ulp) and the product's rounding, with room
+> 
+> 
+> def yup(x):
+>     """an upper bound of the real number of which x is the float of one operation (|x - exact| <= U |exact|)"""
+>     return x + np.abs(x) * (2 * U53) + 1e-300
+> 
+> 
+> def ydn(x):
+>     """a lower bound, likewise"""
+>     return x - np.abs(x) * (2 * U53) - 1e-300
+> 
+> 
+> def exp_up(y):
+>     """an upper bound of e^y for a float y (y itself already an upper bound of the exponent)"""
+>     return np.exp(y) * EXPU
+109c141,142
+<            QTOL=0.0, O2='off', CANDS='pb', ZETA0='off', YF='pb', ZETA1='off', O2FILE='o2cov_s1_A_base.npz')
+---
+>            QTOL=0.0, O2='off', CANDS='pb', ZETA0='off', YF='pb', ZETA1='off', O2FILE='o2cov_s1_A_base.npz',
+>            FAM1='off', LG1='0.5,1,2,4,8', JF=4, FCANDS='used', REFSEL=1, SELFILE='off')
+112c145,161
+< LEAVES = dict(wpf=None, rc7cr=dict(x=0.17, s1=9.690654421936087e-05))
+---
+> LEAVES = dict(wpf=None, rc7cr=dict(x=0.17, s1=9.690654421936087e-05),
+>               # W-L2: the leaf WPE's depth-2 rule picks (wpe/ev/levelV_s1_4_-2.0_vq_dDK_R1c2p.json, rule row: theta 0.6875,
+>               # x 0.25, s1 field 13); same pair, s_b, mu; R22, R22Q as WP-F's (the list maxima, as for rc7cr)
+>               wpe=dict(x=0.25, s1=1.454520343523729e-4),
+>               # W-L2 lever (d): the same leaves with x^psi, x^psi_q formed with the row's own theta and s_b (as the text forms
+>               # them; PREFLIGHT item 3) instead of the list maxima: R22, R22Q of the evaluator run restricted to theta 0.6875,
+>               # s_b 3e-4 (wpe/ev/levelV_s1_4_-2.0_vq_dDK_B0.json and _R1c2p.json 'p22', equal in both; FLOAT like the rest)
+>               wpf_own=dict(x=None, s1=None, R22=0.0016917370257622045, R22Q=0.019903782963504018),
+>               wpe_own=dict(x=0.25, s1=1.454520343523729e-4, R22=0.0016917370257622045, R22Q=0.019903782963504018),
+>               # rc7cr's row (theta 0.75): R22 its own (rpflt/run/levelV_s1_4_-2.0_vq_dDK_RC7cr.json p22 rec '1e-05|0.0003|0.75'
+>               # ratio); R22Q the record's maximum over its three theta rows (p22 R22Q; the per-theta value is not kept), so
+>               # an upper value of the row's own -- still below the list maximum 0.0578 that PF_R22Q gave the run
+>               rc7cr_own=dict(x=0.17, s1=9.690654421936087e-05, R22=0.002124250760374875, R22Q=0.0284082164954036),
+>               # W-L2: the rule row of RC7cr's settings with WPE's depth-2 rates (wl2/ev7/levelV_s1_4_-2.0_vq_dDK_RW1.json,
+>               # rule row 1|-|0.75|1: theta 0.75, x 0.2, s1 field 13); its p22 equals RC7cr's (rates-independent), so R22, R22Q
+>               # are rc7cr_own's
+>               rw1_own=dict(x=0.2, s1=0.00011400574945162446, R22=0.002124250760374875, R22Q=0.0284082164954036))
+173a223,393
+>     # ------------------------------------------------------------ W-L2: the first-order family with L per piece (FAM1)
+>     def _bf(self, JF):
+>         """the fine thresholds: JF x 128, nesting the coarse ones exactly (coarse j = fine JF (j + 1) - 1)"""
+>         b = self.bgrid
+>         n = JF * len(b)
+>         bf = np.concatenate([np.linspace(0.5, self.dom.VSTAR, n + 1)[1:-1], [self.dom.VSTAR + 1e-9]])
+>         assert np.array_equal(bf[JF - 1::JF], b), 'the fine thresholds do not nest the coarse ones'
+>         return bf
+> 
+>     def _fgeom(self, bf):
+>         """per cover and threshold grid: the (cell, slab, fine piece) incidences of TOP, and per slab the cells sorted by
+>         t2hi with the counts below each b'_(i-1) (DEEP).  Slab membership is FC.FaceTable's: t1hi >= A_k and t1lo <= A_(k+1)."""
+>         g = getattr(self, '_fg', None)
+>         if g is not None and g['cover'] is self.cover and g['NI'] == len(bf):
+>             return g
+>         bx = self.cover; A = self.slabs; K = len(A) - 1; NI = len(bf); n = len(bx)
+>         t1lo, t1hi, t2lo, t2hi = FC.tau_ranges(bx)[:4]
+>         ka = np.searchsorted(A[1:], t1lo, side='left'); kb = np.searchsorted(A[:-1], t1hi, side='right') - 1
+>         ia = np.searchsorted(bf, t2lo, side='left')                      # first i with b'_i >= t2lo
+>         ib = np.minimum(np.searchsorted(bf, t2hi, side='right'), NI - 1)  # last i with b'_(i-1) <= t2hi
+>         nk = np.maximum(kb - ka + 1, 0); ni = np.maximum(ib - ia + 1, 0); cnt = nk * ni
+>         rep = np.repeat(np.arange(n), cnt)
+>         off = np.arange(int(cnt.sum())) - np.repeat(np.cumsum(cnt) - cnt, cnt)
+>         kk = ka[rep] + off // ni[rep]; ii = ia[rep] + off % ni[rep]
+>         bfm = np.concatenate([[-np.inf], bf[:-1]])
+>         order = np.argsort(t2hi, kind='stable')
+>         sl = []
+>         for k in range(K):
+>             m = (t1hi[order] >= A[k]) & (t1lo[order] <= A[k + 1])
+>             idx = order[m]
+>             sl.append((idx, np.searchsorted(t2hi[idx], bfm, side='left')))  # cells with t2hi < b'_(i-1)
+>         self._fg = dict(cover=self.cover, NI=NI, rep=rep, flat=kk * NI + ii, sl=sl, t2hi=t2hi, bfm=bfm, K=K)
+>         return self._fg
+> 
+>     def _ftLw(self, g, L, bf):
+>         """(TOP, DEEP) of the cell values g (upper bounds, one per cover cell) for the decay rate L on the grid bf"""
+>         assert np.all(np.isfinite(g)), 'a face table entry is infinite (a cell enclosure failed)'
+>         G = self._fgeom(bf); K, NI = G['K'], G['NI']
+>         if L == 0:
+>             return FC.FaceTable(self.cover, g, self.slabs, bf).FT, None
+>         top = np.zeros(K * NI)
+>         np.maximum.at(top, G['flat'], g[G['rep']])
+>         top = top.reshape(K, NI)
+>         gE = rup(g * exp_up(yup(L * G['t2hi'])), 2)                    # g e^(L t2hi), upward
+>         Gm = np.zeros(NI); Gm[1:] = exp_up(-ydn(L * G['bfm'][1:]))     # e^(-L b'_(i-1)), upward (i = 0: no deep cells)
+>         deep = np.zeros((K, NI))
+>         for k, (idx, pos) in enumerate(G['sl']):
+>             if len(idx) == 0: continue
+>             cm = np.maximum.accumulate(gE[idx])
+>             deep[k] = np.where(pos > 0, cm[np.maximum(pos - 1, 0)], 0.0)
+>         return top, rup(deep * Gm[None, :], 2)
+> 
+>     def _bracketsL(self, L):
+>         """the first-order brackets (n = 1, n = 7) on the cover with lgam = L/6 rounded up (>= l_gamma); L = 0: b1L2, b7L2"""
+>         if L == 0:
+>             return self.b1L2, self.b7L2
+>         I = self.Iface
+>         e1, e7 = self._ells(I)
+>         kL = I['kdirL']
+>         u1, u1i = self._u1(I, kL, self.su2)
+>         lg = rup(L / 6.0, 4)
+>         out = []
+>         for ee in (e1, e7):
+>             lD, lJ, lDP, lJP = ee
+>             J = dict(iR3=I['iR3'], Ddg=I['Ddg'], dgam=I['dgam'], varpi=I['varpi'], kdir=kL[0], k2p=I['k2p'][0], k2j=I['k2j'],
+>                      u1=u1, u1inv=u1i, v0=1.0, lgam=lg, lD=lD, lJ=lJ, lDd=lDP, lJd=lJP)
+>             out.append(rup(EPI.integrand_C1(J, self.mu_up), 64))
+>         return tuple(out)
+> 
+>     def _hot_fam1(self, phi_sup, rtol, Q, k0, k1, j0, j1, Kr2c, used0):
+>         """refine_ent's target with FAM1 'L': per fine piece the squared bound of each entry term (zeroth order from the
+>         coarse tables of SEL, first order from TOP/DEEP of the piece's (form, L)), weighted by e^phi at the piece's corner;
+>         the pieces within rtol of the largest; the cells whose (decayed) value is within rtol of the piece's table value.
+>         Float heuristic (where to refine); every table stays an upper bound."""
+>         K, J = self.SEL.shape; bf = self.bf; NI = len(bf); JF = self.JF; Ls = self.LGv
+>         A1 = np.repeat(self.slabs[1:][:, None], NI, axis=1); B1 = np.repeat(bf[None, :], K, axis=0)
+>         ph = np.asarray(phi_sup(np.minimum(A1.ravel(), self.dom.US_HI), np.minimum(B1.ravel(), self.dom.VSTAR)), float).reshape(K, NI)
+>         rep = lambda X: np.repeat(X, JF, axis=1)
+>         Fm = np.zeros((K, NI)); zent = {}
+>         for c in used0:
+>             v0sq, w0sq, _, _ = cs3.form_v0w0(Q, *self.cands[c])
+>             v4 = rup(v0sq * v0sq, 2); w4 = self._piece_max(rup(w0sq * w0sq, 2), k0, k1, j0, j1)
+>             m0 = rep(self.SEL == c)
+>             for nm, v, wgt in (('f', rup(v4 * Q['If3'], 2), self.CE0f[1] * w4), ('h', rup(v4 * Q['Ih3'], 2), self.g1 ** 2 * self.CE0h[1] * w4)):
+>                 ft = rep(self._ft(v)); wr = rep(wgt)
+>                 Fm = np.maximum(Fm, np.where(m0, wr * ft, 0.0))
+>                 zent[(c, nm)] = (v, ft, wr, m0)
+>         T = self.F1T; Kr2 = rep(Kr2c)
+>         W6c = {}
+>         for c in np.unique(self.SEL1F):
+>             w0sq = cs3.form_v0w0(Q, *self.cands[int(c)])[1]
+>             W6c[int(c)] = rep(self._piece_max(rup(w0sq ** 3, 3), k0, k1, j0, j1))
+>         W6 = np.zeros((K, NI))
+>         for c, w in W6c.items():
+>             W6 = np.where(self.SEL1F == c, w, W6)
+>         V1 = np.maximum(T['TOP1'], T['DEEP1']); V7 = np.maximum(T['TOP7'], T['DEEP7'])
+>         F1 = self.CE0f[1] * W6 * V1; F7 = self.CE0f[1] * W6 * Kr2 * V7
+>         Fm = np.maximum(Fm, np.maximum(F1, F7))
+>         sc = 0.5 * ph + 0.5 * np.log(np.maximum(Fm, 1e-300))
+>         hp = np.argwhere(sc >= sc.max() - math.log1p(rtol))
+>         tr = FC.tau_ranges(self.cover)
+>         hot = np.zeros(len(self.cover), bool)
+>         gc = {}
+>         tol = (1 + rtol) ** 2
+>         for (k, i) in hp:
+>             ms = (tr[1] >= self.slabs[k]) & (tr[0] <= self.slabs[k + 1])
+>             for (c, nm), (v, ft, wr, m0) in zent.items():
+>                 if not m0[k, i] or wr[k, i] * ft[k, i] < Fm[k, i] / tol: continue
+>                 hot |= ms & (tr[2] <= self.bgrid[i // JF]) & (v >= ft[k, i] / tol)
+>             c = int(self.SEL1F[k, i]); li = int(self.LF[k, i]); L = float(Ls[li])
+>             for n_, Fx, Vx in ((0, F1, V1), (1, F7, V7)):
+>                 if Fx[k, i] < Fm[k, i] / tol: continue
+>                 if (c, li) not in gc:
+>                     v0sq = cs3.form_v0w0(Q, *self.cands[c])[0]
+>                     v6 = rup(v0sq * v0sq * v0sq, 3); b1, b7 = self._bracketsL(L)
+>                     gc[(c, li)] = (rup(v6 * b1, 2), rup(v6 * b7, 2))
+>                 g = gc[(c, li)][n_]
+>                 bm = bf[i - 1] if i > 0 else -np.inf
+>                 val = np.where(tr[3] >= bm, g, g * np.exp(-L * np.maximum(0.0, bm - tr[3])))
+>                 hot |= ms & (tr[2] <= bf[i]) & (val >= Vx[k, i] / tol)
+>         return hot, len(hp), float(sc.max())
+> 
+>     def _fam1(self, log=print, select=True):
+>         """FAM1 'L': choose per fine piece a (form, L) among FCANDS x ({0} + LG1) minimising the piece's w0^6 max(F1, Kr^2 F7)
+>         (float heuristic; every choice is valid), then form the four tables TOP1, DEEP1, TOP7, DEEP7 of the choices"""
+>         T = time.time()
+>         JF = int(self.sw['JF']); bf = self._bf(JF); self.bf = bf; self.JF = JF
+>         Ls = [0.0] + [float(x) for x in str(self.sw['LG1']).split(',') if float(x) > 0]
+>         self.LGv = np.array(Ls)
+>         Q, bx = self.Qcover, self.cover
+>         K, J = self.SEL.shape; NI = len(bf)
+>         k0, k1, j0, j1 = self._cell_pieces(bx)
+>         br = {L: self._bracketsL(L) for L in Ls}
+>         v6c = {}
+>         def v6w6(c):
+>             if c not in v6c:
+>                 v0sq, w0sq, _, _ = cs3.form_v0w0(Q, *self.cands[c])
+>                 v6c[c] = (rup(v0sq * v0sq * v0sq, 3), rup(w0sq * w0sq * w0sq, 3))
+>             return v6c[c]
+>         if select:
+>             fc = self.sw['FCANDS']
+>             CF = sorted(set(int(c) for c in np.unique(self.SEL1)) | (set(int(c) for c in np.unique(self.SEL)) if fc == 'used' else set()))
+>             if fc == 'all':
+>                 CF = list(range(len(self.cands)))
+>             Kr = np.asarray(self.Iface['K'], float)
+>             Kr2 = np.repeat(self._piece_max(np.where(np.isfinite(Kr), Kr, 0.0) ** 2, k0, k1, j0, j1), JF, axis=1)
+>             best = np.full((K, NI), np.inf); SF = np.zeros((K, NI), int); LF = np.zeros((K, NI), int)
+>             for c in CF:
+>                 v6, w6 = v6w6(c)
+>                 W6 = np.repeat(self._piece_max(w6, k0, k1, j0, j1), JF, axis=1)
+>                 for li, L in enumerate(Ls):
+>                     t1, d1 = self._ftLw(rup(v6 * br[L][0], 2), L, bf); t7, d7 = self._ftLw(rup(v6 * br[L][1], 2), L, bf)
+>                     F1 = t1 if d1 is None else np.maximum(t1, d1); F7 = t7 if d7 is None else np.maximum(t7, d7)
+>                     score = W6 * np.maximum(F1, Kr2 * F7)
+>                     b_ = score < best; best[b_] = score[b_]; SF[b_] = c; LF[b_] = li
+>             self.SEL1F, self.LF = SF, LF
+>             log('FAM1 L: JF %d, L in %s, %d forms scanned; chosen: %d forms, L shares %s; %.0fs' % (
+>                 JF, Ls, len(CF), len(np.unique(SF)), json.dumps({'%g' % L: round(float(np.mean(LF == li)), 4) for li, L in enumerate(Ls)}),
+>                 time.time() - T))
+>         SF, LF = self.SEL1F, self.LF
+>         TOP1 = np.zeros((K, NI)); DEEP1 = np.zeros((K, NI)); TOP7 = np.zeros((K, NI)); DEEP7 = np.zeros((K, NI))
+>         pairs = sorted(set(zip(SF.ravel().tolist(), LF.ravel().tolist())))
+>         for (c, li) in pairs:
+>             m = (SF == c) & (LF == li)
+>             L = Ls[li]; v6, _ = v6w6(c)
+>             t1, d1 = self._ftLw(rup(v6 * br[L][0], 2), L, bf); t7, d7 = self._ftLw(rup(v6 * br[L][1], 2), L, bf)
+>             TOP1[m] = t1[m]; TOP7[m] = t7[m]
+>             if d1 is not None: DEEP1[m] = d1[m]; DEEP7[m] = d7[m]
+>         self.F1T = dict(TOP1=TOP1, DEEP1=DEEP1, TOP7=TOP7, DEEP7=DEEP7)
+>         log('FAM1 L: tables of %d (form, L) pairs on %d cover cells; %.0fs' % (len(pairs), len(bx), time.time() - T))
+> 
+201c421,429
+<         if self.sw['SEL0'] == 'pi1':
+---
+>         sf = self.sw.get('SELFILE', 'off')
+>         sfp = None if sf == 'off' else os.path.join(WR.OUT, sf)
+>         cached = dict(np.load(sfp)) if sfp and os.path.exists(sfp) else None
+>         if cached is not None:
+>             assert int(cached['ncands']) == len(self.cands), 'SELFILE %s was made with %d candidates' % (sf, int(cached['ncands']))
+>             log('SELFILE %s: the selections read (%s)' % (sf, ', '.join(sorted(k for k in cached if k != 'ncands'))))
+>         if cached is not None and self.sw['SEL0'] == 'pi1' and 'SEL' in cached:
+>             self.SEL = cached['SEL']
+>         elif self.sw['SEL0'] == 'pi1':
+212c440,442
+<         if self.sw['SEL1'] == 'own':
+---
+>         if cached is not None and self.sw['SEL1'] == 'own' and 'SEL1' in cached:
+>             self.SEL1 = cached['SEL1']
+>         elif self.sw['SEL1'] == 'own':
+229a460,472
+>         if self.sw.get('FAM1', 'off') == 'L':
+>             if cached is not None and 'SEL1F' in cached and int(cached['JF']) == int(self.sw['JF']) and str(cached['LG1']) == str(self.sw['LG1']):
+>                 self.SEL1F, self.LF = cached['SEL1F'], cached['LF']
+>                 self._fam1(log, select=False)
+>             else:
+>                 self._fam1(log, select=True)
+>         if sfp:                                           # W-L2: also completes a file seeded with SEL alone
+>             D = dict(ncands=len(self.cands), SEL=self.SEL, SEL1=self.SEL1)
+>             if self.sw.get('FAM1', 'off') == 'L':
+>                 D.update(SEL1F=self.SEL1F, LF=self.LF, JF=int(self.sw['JF']), LG1=str(self.sw['LG1']))
+>             if cached is None or any(k not in cached for k in D):
+>                 np.savez(sfp, **D)
+>                 log('SELFILE %s written' % sf)
+285a529,533
+>             if self.sw.get('FAM1', 'off') == 'L':                # W-L2: the hot cells of the FAM1 tables (fine pieces)
+>                 hot, nhp, scm = self._hot_fam1(phi_sup, rtol, Q, k0, k1, j0, j1, Kr2, used0)
+>                 log('  refine_ent %d (FAM1): %d cells, %d hot fine pieces, %d hot cells, best piece bound exp(%.4f); %.0fs' % (
+>                     r, len(bx), nhp, hot.sum(), scm, time.time() - T))
+>                 used0 = []; used1 = []
+306,317c554,566
+<             sc = 0.5 * ph + 0.5 * np.log(np.maximum(Fm, 1e-300))
+<             hp = np.argwhere(sc >= sc.max() - math.log1p(rtol))
+<             tr = FC.tau_ranges(bx)
+<             hot = np.zeros(len(bx), bool)
+<             for (k, j) in hp:
+<                 m = (tr[1] >= self.slabs[k]) & (tr[0] <= self.slabs[k + 1]) & (tr[2] <= self.bgrid[j])
+<                 for (c, nm), (v, ft, wgt, msk) in cellv.items():
+<                     if not msk[k, j]: continue
+<                     if wgt[k, j] * ft[k, j] < Fm[k, j] / (1 + rtol) ** 2: continue
+<                     hot |= m & (v >= ft[k, j] / (1 + rtol) ** 2)
+<             log('  refine_ent %d: %d cells, %d hot pieces, %d hot cells, best piece bound exp(%.4f); %.0fs' % (
+<                 r, len(bx), len(hp), hot.sum(), sc.max(), time.time() - T))
+---
+>             if self.sw.get('FAM1', 'off') != 'L':
+>                 sc = 0.5 * ph + 0.5 * np.log(np.maximum(Fm, 1e-300))
+>                 hp = np.argwhere(sc >= sc.max() - math.log1p(rtol))
+>                 tr = FC.tau_ranges(bx)
+>                 hot = np.zeros(len(bx), bool)
+>                 for (k, j) in hp:
+>                     m = (tr[1] >= self.slabs[k]) & (tr[0] <= self.slabs[k + 1]) & (tr[2] <= self.bgrid[j])
+>                     for (c, nm), (v, ft, wgt, msk) in cellv.items():
+>                         if not msk[k, j]: continue
+>                         if wgt[k, j] * ft[k, j] < Fm[k, j] / (1 + rtol) ** 2: continue
+>                         hot |= m & (v >= ft[k, j] / (1 + rtol) ** 2)
+>                 log('  refine_ent %d: %d cells, %d hot pieces, %d hot cells, best piece bound exp(%.4f); %.0fs' % (
+>                     r, len(bx), len(hp), hot.sum(), sc.max(), time.time() - T))
+347a597,599
+>         if self.sw.get('FAM1', 'off') == 'L':
+>             self._fg = None
+>             self._fam1(log, select=bool(int(self.sw.get('REFSEL', 1))))
+359c611,612
+<         if self.SEL1 is self.SEL and sw.get('O2', 'off') != 'covq' and sw.get('CANDS', 'pb') == 'pb':
+---
+>         fam = sw.get('FAM1', 'off') == 'L'
+>         if self.SEL1 is self.SEL and sw.get('O2', 'off') != 'covq' and sw.get('CANDS', 'pb') == 'pb' and not fam:
+380a634,635
+>             if fam:                                           # FAM1 'L': the first-order terms on the fine pieces
+>                 self._fam1_query(i, t1lo[i], t1hi[i], t2lo[i], t2hi[i], Q, cache, o)
+382c637
+<                 for spec, SELx in ((spec0, self.SEL), (spec1, self.SEL1)):
+---
+>                 for spec, SELx in (((spec0, self.SEL),) if fam else ((spec0, self.SEL), (spec1, self.SEL1))):
+407a663,703
+> def _fam1_query(self, i, a, b, lo, hi, Q, cache, o):
+>     """C1L2, C1GL2 of query cell i (tau1 in [a, b], tau2 in [lo, hi]) on the fine pieces: for p in it with tau2(p) in
+>     (b'_(i'-1), b'_i'], the face of p is bounded by max(TOP[k, i'], DEEP[k, i'] e^(-L (max(lo, b'_(i'-1)) - b'_(i'-1)))),
+>     TOP undecayed (cells reaching above b'_(i'-1)), DEEP decayed to b'_(i'-1) <= tau2(p)"""
+>     K = self.SEL.shape[0]; bf = self.bf; NI = len(bf)
+>     k0 = int(np.clip(np.searchsorted(self.slabs, a, side='right') - 1, 0, K - 1))
+>     k1 = int(np.clip(np.searchsorted(self.slabs, min(b, self.dom.US_HI), side='left') - 1, 0, K - 1))
+>     i0 = int(np.clip(np.searchsorted(bf, lo, side='left'), 0, NI - 1))
+>     i1 = int(np.clip(np.searchsorted(bf, min(hi, self.dom.VSTAR), side='left'), 0, NI - 1))
+>     T = self.F1T; ce = self.CE0f[1]
+>     for ii in range(i0, i1 + 1):
+>         qf = {}
+>         for k in range(k0, k1 + 1):
+>             c = int(self.SEL1F[k, ii]); li = int(self.LF[k, ii]); L = float(self.LGv[li])
+>             if c not in cache:
+>                 cache[c] = cs3.form_v0w0(Q, *self.cands[c])[1]
+>             w2 = cache[c][i]
+>             w6 = w2 ** 3 * (1 + 6 * U53)
+>             if L > 0 and li not in qf:
+>                 q_ = 1.0
+>                 if ii > 0 and lo > bf[ii - 1]:
+>                     d = lo - bf[ii - 1]
+>                     d = d - d * 2 * U53 - 1e-300                     # a lower bound of lo - b'_(i'-1)
+>                     if d > 0:
+>                         y = L * d; y = y - y * 2 * U53 - 1e-300         # a lower bound of L (lo - b'_(i'-1))
+>                         q_ = min(1.0, math.exp(-y) * EXPU)
+>                 qf[li] = q_
+>             for key, tk, dk in (('C1L2', 'TOP1', 'DEEP1'), ('C1GL2', 'TOP7', 'DEEP7')):
+>                 val = T[tk][k, ii]
+>                 if L > 0:
+>                     dv = T[dk][k, ii]
+>                     if dv > 0:
+>                         val = max(val, float(rup(dv * qf[li], 2)))
+>                 v = ce * w6 * val
+>                 s_ = math.sqrt(v) * (1 + 4 * U53) if v >= 0 else np.inf
+>                 o[key][i] = max(o[key][i], s_)
+> 
+> 
+> EntryW._fam1_query = _fam1_query
+> 
+> 
+414,415c710,712
+<     R22 = st.scal('w_R22'); R22Q = (1.0 - 1.0 / st.scal('x_fx')) / st.x
+<     x, s1 = L['x'], L['s1']
+---
+>     R22 = L.get('R22', st.scal('w_R22')); R22Q = L.get('R22Q', (1.0 - 1.0 / st.scal('x_fx')) / st.x)
+>     x = st.x if L['x'] is None else L['x']
+>     s1 = st.scal('k_s1') if L['s1'] is None else L['s1']

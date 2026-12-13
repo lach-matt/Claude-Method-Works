@@ -1,0 +1,19 @@
+9f31d490b1a325e67bbc910c555028ae  ./prov/adapters.py
+30ac33e137c85835da7d28420341a5d2  ./prov/contract.py
+a50d1114e553c807dffb27e5b4127a7c  ./prov/rundigest.py
+3bb6742b8bad8e38a4253a0b0f49868d  ./prov/s1file.py
+3fa407903b7e16d4c2aa5f4a57b0c172  ./prov/storeprov.py
+533039ab172ef887d3112653e6c0b87b  ./wpp/lib/aleph.py
+379625b6eb9f57ac736cd8fc5f3f0c2c  ./wpp/lib/ball.py
+62a4039663eb18293e5890c73960e5dc  ./wpp/lib/cg.py
+a5736a32d0b7063220bdc58303dae69d  ./wpp/lib/cg2.py
+bd46f5fdc3f8c621585260df7e3e296a  ./wpp/lib/integrals.py
+e1793a7905cfffa8127a786621322d67  ./wpp/lib/k3b.py
+82d0cd910565efdbca802075e59a26c4  ./wpp/lib/phi.py
+1e8ab12f6d903c02e2c92a7fbe857f4e  ./wpp/lib/provider.py
+7698b6af24d37d8a6e8bcfc95b8c40b2  ./wpp/lib/sg_validate.py
+1b490b284950ce1b3ddd049866498690  ./wpp/lib/slabg.py
+616559af6e6bff6787df08a5933a2870  ./wpp/wpp.py
+30fd2b4b3ff91c6737e1fea875b3f91a  ./wpp/wpp_e2e.py
+20fde3a6efc690b4cab66c94024fda4b  ./wpp/wpp_validate.py
+from /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov2/prov_p1A2/cons/wpp and /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov2/prov_p1A2/prov at 2026-12-13T02:47:38Z

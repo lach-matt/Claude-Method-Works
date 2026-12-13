@@ -1,0 +1,15 @@
+start 2026-12-13T03:52:34Z avail 9006MB: python3 sufix.py
+{
+ "enclosure_ok": true,
+ "positive": true,
+ "on_seam": 0.125,
+ "far": 2.0,
+ "lipschitz_max": 0.9375000000000125,
+ "lipschitz_bound": 0.9375,
+ "continuity_ok": true,
+ "control_centre_caught": true,
+ "const_ok": true,
+ "pass": true
+}
+CPURUN rc 0 cpu_user 0.3 cpu_sys 0.1 wall 3.3 maxrss_MB 136
+end 2026-12-13T03:52:38Z rc 0

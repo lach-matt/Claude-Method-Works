@@ -1,0 +1,111 @@
+You are R-WP-PROV2, an independent line-by-line reader for the reader's edition of the mathematics paper
+"Five-Dimensional Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes". For case (1, D_A) the jets pass p1A
+(S/wpdp/runs/p1A, live) builds a store of per-cell enclosures; a provider (S/prov_p1A, frozen after R-WP-PROV) serves
+that store to the consumers F, W-L2 and G, and hbind and h_conv bind their outputs into H, whose figures Appendix C's
+closing chain reads. R-WP-PROV (notes/reviews/R-WP-PROV.md) confirmed the provider with a fixed copy but left gaps in the
+run plan (its m2–m9, m11, n2–n4). A builder, WP-PROV2, was asked to close them in a new copy S/wpprov2/prov_p1A2. Its
+main claims (notes/reports/WP-PROV2.md, md5 18e0a7e4 rewrapped from S/reader/reports/WP-PROV2.md 8dece1a7; code.md5
+50e9f35f over 240 files):
+- item 2 (m4, m5): prov/s1file.py holds 𝔰₁ as an exact binary64 p/q with its sha256, an id and the digest of the H run
+  or dump it came from (selftest 19/19); F, W-L2 and G read it and print the exact 𝔰₁ used; at the dump's 𝔰₁, F on the
+  stub 11.928497971430534 and on the p1A copy in hybrid mode 12.321921895471224, G's SF_o 15.69463915381859 and SF_i
+  15.335546470780345, and W-L2 on the stub, all bit for bit with the earlier runs; at another 𝔰₁ (2.30939e-8, a real H
+  run, demonstration only) F moves −0.00131 decade, and G refuses because SLAB-G fixes 𝔰₁ inside its own run;
+- item 3 (m3): h_conv and hbind require --input and --s1-used, bind F and G by digest, rc and output sha256, and bind
+  eps_sharp to ε̄ only under delta = eps_bar (selftests 14/14 and 37/37);
+- item 4 (m6, m2): prov/precheck.py checks DONE.json's complete flag, refine.log's last line, claims, plans and
+  installs (15/15); drun writes only under pass_k/NAME and never overwrites (8/8); every plan step has an undo;
+- item 5 (m9): each chunk's engine is read from its record, with superseded.tsv and chunks.log where a record is
+  missing; wpd.py 1477e3e6 (v1) is accepted only on level-0 chunks that are residue-free by WP-GF's census and not
+  superseded (selftest 90/90 with damaged copies); on the p1A copy c00000–c00023 are v1, 768 cells, ids 0–767, all
+  element (1,1), 0 residue cells, all accepted; c00024–c00044 are gf;
+- item 6 (m11): W-L2's final W through the provider on the p1A copy (FLOAT): query 11.730099, REF 1–5 11.722616 to
+  11.714308, points floor 11.669844, nodes floor 11.633350, deep 11.688213 (stub 11.406814); 0.634 decade below F's W
+  through the provider (0.522 on the stub); the final covq query not reached;
+- item 8: prov/contract.py, read only, reports child/parent quantiles for Λ₁–Λ₃, Λ^R_0–Λ^R_3, cpl and cpf2, and for the
+  letters child/point and parent/point; tested on R-WP-D's s1 store (8 children), median child/parent 0.36 (Λ₃) to 0.79
+  (Λ^R_1), child/point 1.11–1.23 (1.89 for Λ^R_0); cpl and cpf2 tested only on synthetic sidecars;
+- item 9 (m7, m8): prov/refine_named.py (wpd.py unchanged at 042da6c7) passes 21/21; P10 catches an R5 ordering bug,
+  fixed; the pilot's pass 0 ran end to end; refine-named ran live on the pilot, wrote L01 (8 children, 4 chunks)
+  through wpd.write_level and set DONE.json aside, and wpd's next hands the level out; the level-1 chunks were not
+  computed (about 2,100 CPU-s);
+- the run plan of its §10 (I, 0, 1a, 1, 2, 2b, 2c, 3, 4, 5, 5b, 6, 7, 8, 9), each step with precondition, command,
+  check, writes and undo, a pass redone as pass k+1 if the digest moves; and what is left (its §12).
+Your job is to find out whether these claims are true, whether each gap of R-WP-PROV is really closed, and whether the
+run plan is safe to run on p1A after DONE.json. Nothing WP-PROV2 says counts until you have checked it.
+
+- Working directory: /home/user/Claude-Method-Works/research/warp-drive/paper/reader/, branch ccr-af9edcf6-9a60sz.
+  Absolute paths. Scratchpad /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad,
+  written S/ below. Work in S/rwpprov2/ only.
+
+WHAT YOU READ.
+- The report notes/reports/WP-PROV2.md; WP-PROV2's brief S/brief_wpprov2.txt; everything it wrote, S/wpprov2/
+  (NOTES.md first; prov_p1A2/ with code.md5; the pilot, the patches and the run outputs).
+- What it rests on: notes/reviews/R-WP-PROV.md (all of it, above all §1's findings and §3's plan) and
+  notes/reports/WP-PROV.md; the frozen provider S/prov_p1A (README.txt, code.md5; also in the repository at
+  pipeline/prov/); the consumers' adopted code and reports as WP-PROV cites them (WPF, W-L2, WPP, SLAB-G, WPH, and their
+  notes/reviews/R-*.md); the store's code and reports, read only: notes/reports/WP-D.md, WP-GF.md, WP-L4.md, WP-AX.md,
+  WP-CPF2.md, WP-Z.md and their reviews, pipeline/README.md, S/wpdp/wpd.py (15288c29) and S/wpdp/gf/; K3-DEC's report
+  notes/reports/K3-DEC.md §7 (its procedure at DONE.json, which the run plan must agree with).
+- The live run, read only: S/wpdp/runs/p1A/ (config.json, levels/, store/, workers/*.log, chunks.log,
+  superseded_gf/). You may list it and copy complete chunks (an .npz whose sha256 equals its .sha256) into S/rwpprov2/;
+  nothing else.
+
+CHECK:
+1. The copy: code.md5 verifies; diff prov_p1A2 against S/prov_p1A file by file and account for every change.
+2. Item 2. Read s1file.py in full: is the binary64 exact and its round trip lossless, is the binding to its source
+   sound, do F, W-L2 and G each really read the file (not a default or the dump) and refuse a mismatch? Rerun at least
+   F on the stub and G on the p1A copy at the dump's 𝔰₁ and confirm the bit-for-bit figures. G's refusal at a new 𝔰₁:
+   say exactly what SLAB-G must change and whether the plan can run without it.
+3. Item 3: read the binding code in h_conv and hbind; break one binding yourself in a copy (a changed output byte, a
+   wrong 𝔰₁, an rc ≠ 0) and confirm it is refused. Check that eps_sharp is bound to ε̄ only under delta = eps_bar, and
+   say what happens otherwise.
+4. Item 4: precheck's conditions against what wpd.py writes at DONE.json and refine.log, and drun's no-overwrite rule;
+   find any path that writes outside pass_k/NAME. Every undo: does it restore the state exactly?
+5. Item 5: read the engine-binding code; check the claim that c00000–c00023 are v1, residue-free and not superseded
+   against the chunk records, superseded.tsv and WP-GF's census; check that a superseded chunk or a v1 chunk with a
+   residue cell is refused (rerun the damaged-copy tests). Is accepting v1 there sound, given what WP-GF's fix changed?
+6. Item 6: W-L2's figures through the provider: rerun one (the query or a REF line) and check the status labels; say
+   whether the 0.634 gap to F's W is an artefact or real, and what the missing covq query will add.
+7. Item 8: read contract.py in full; check it is read-only on any store; check the quantiles on R-WP-D's s1 store by
+   recomputing one; is child/point measured at the right point? Say whether it is ready for p1A's level 1 (the K3-DEC
+   decision and the strip contraction both need it), and what it lacks for cpl and cpf2.
+8. Item 9: read refine_named.py in full against wpd.py's write_level and next; check the R5 ordering bug and its test;
+   check what it does to DONE.json and whether that is safe on p1A after DONE.json (it must never lose a level or a
+   chunk). Do not compute the pilot's level 1 (about 2,100 CPU-s); say what that computation must show and how.
+9. The run plan (§10) step by step as the coordinator will run it on p1A after DONE.json: the order against K3-DEC's
+   §7 procedure and the post-DONE order already fixed (the couplings pass, WP-GF's Λ_4 module with WP-L4, the ℱ pass
+   with cpf2, the per-cell inputs pass, the float budget check); preconditions, exact commands, bindings (store digest
+   D_k, the 𝔰₁ file, F's and G's output sha256), checks, writes and undo. Say what is missing for it to be a matter
+   of running it, and give the plan the coordinator should use.
+10. The report's statements of fact about files, md5s, counts and costs, checked against the files.
+
+DELIVER a review at S/reader/reviews/R-WP-PROV2.md. Findings graded M (a binding that can be fooled, a test that does
+not prove what it claims, a false figure, a hazard to the store or to other processes, a step that could lose or
+corrupt data, a FLOAT labelled proved), m (a gap or mislabel that changes no figure) or n (wording); each with file and
+line, what is wrong, and the fix. A fixed copy of the report at S/rwpprov2/WP-PROV2.fixed.md if needed; code changes in a
+copy under S/rwpprov2/code_fix/ with md5s, and the affected tests rerun. Verdict: CONFIRMED, CONFIRMED WITH THE FIXED COPY
+(and fixed code), or NOT CONFIRMED with what would settle it.
+
+RULES.
+- Edit no repository file and commit nothing; write your review only to S/reader/reviews/ in the scratchpad. Never write
+  in the repository root. Do not read method/, drive/, extracted/ or recovered/. Never use the Workflow tool; spawn no
+  subagents. Never push to GitHub. Never run git fetch.
+- p1A is live. NEVER run wpd.py, worker.sh, wpd_run.sh, refine-named or any program of the run against
+  S/wpdp/runs/p1A, never take or release a claim there, never touch its STOP file, and never write anything under
+  S/wpdp/. Never touch S/bsolv/s1C_r.
+- S/wpprov2/ and every other agent's directory are read only (S/prov_p1A/, S/wpdp/, S/wpi/, S/wpe2/, S/wpdn0/,
+  S/wpdn1/, S/wpg1/, S/k3dec/, S/rk3dec/, S/wpf1/, S/rwpf1/ and the rest); copy what you need into S/rwpprov2/. Never
+  signal a process you did not start: never touch the reference rerun (PID 14955, solver_qd_fix), p1A's workers
+  (worker.sh PIDs 11211 and 11213 and their children), or another agent's jobs.
+- Every job: begin with "echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj; ulimit -v 2500000;",
+  nice 19, OMP_NUM_THREADS=OPENBLAS_NUM_THREADS=MKL_NUM_THREADS=1, PYTHONDONTWRITEBYTECODE=1, one at a time, started only
+  if "free -m" shows more than 4,000 MB available, background commands with an explicit timeout under 100 minutes, about
+  two CPU-hours in all. All four cores are busy and other agents run jobs, so yours run slowly; costs in CPU-seconds.
+  Keep your files under 400 MB. One background waiter per job, not several.
+- Keep notes in S/rwpprov2/NOTES.md as you go; the container restarts without warning, so the notes must let a fresh
+  instance resume. Run "date -u" before writing any time. Refer to the author as they/them. Plain prose, no AI language.
+
+HAND BACK once, when the review is written, with: the verdict; the findings by grade, one line each; the run plan the
+coordinator should use on p1A after DONE.json, step by step; the review's path and md5, and the fixed copy's and fixed
+code's if any. If a write to S/reader/reviews/ is refused, put the whole review in your hand-back text instead.

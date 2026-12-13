@@ -1,0 +1,105 @@
+You are R-K3-DEC, an independent reader for the reader's edition of the mathematics paper "Five-Dimensional Vaidya
+Black Holes as High-Frequency Limits of Vacuum Spacetimes". For case (1, D_A) the jets pass p1A (S/wpdp/runs/p1A, live)
+builds a cover of the strip by cells and stores, per cell, proved enclosures of the letters; K₃ is the largest k3 over
+the cover, and Appendix C's targets depend on it. The pass refines cells whose k3 exceeds a tolerance ('thr'), and
+leaves the hot cells (the blend-strip σ rows) to their descendants. A builder, K3-DEC, was asked to take a census of
+k3 on p1A's level 0, to say what K₃ 'thr' leaves at DONE.json, to price the alternatives, and to fix in advance the
+rule by which the coordinator decides at DONE.json. Its main claims (notes/reports/K3-DEC.md, §1 and §6):
+- census (PROVED about p1A's background, as stored): largest non-hot k3 2,472.46 on (1,1), 2,568.33 on (1,2),
+  6,788.56 on (2,1) at L0/1791 (1.7906 L), 4,153.10 on (2,2) with 224 of 720 cells read; non-hot leaves above 1.08 L
+  53 (52 in (2,1)), above 1.25 L 20, above 1.5 L 2, above 1.8 L none; the 288 hot leaves are exactly the blend-strip
+  σ rows, k3 up to 2.60·10⁷; k3 recomputed from the stored letters equals the stored value at 2,384 of 2,384 cells;
+- under 'thr' K₃ is about 21,300 at the run's constants (estimated), set by the strip descendants, not by L0/1791;
+- the price of B (keep 'thr'), measured with the evaluator at (θ 0.6875, split 0.8) with K₃ 21,380 against RC7cr's
+  3,801 (FLOAT): ϱ_t unchanged to 5 decimals at fixed x ≤ 0.2, f 0.750 decade lower; B costs 0.65–0.75 decade of f
+  and no ϱ_t margin; open risk R-SCOPE-W M2's interaction with the S_F rise, 0.02–0.89 decade (estimated);
+- the cost of A (refine to a tight K₃) set by the strip tree and the serial post-passes and by the strip contraction
+  c, which nothing measures yet: 175–226 CPU-h at c = 64, 740–1,007 at 16, 2,550–3,760 at 8, beyond the model at 4;
+  intermediate tolerances cost nearly as much as A;
+- recommendation B, and a decision rule at DONE.json (its §6 and §7): (1) the run is complete; (2) the chosen front
+  row keeps at least half a decade after the binding element, (2,2) included, with S_F 0.86 and the M2 term, that is
+  log₁₀(2𝒢^ρ) at (2,2) ≤ 2.77; (3) otherwise retolerance at the loosest tolerance that passes, priced at the
+  contraction measured on level 1; under B the tail tolerance S5 needs is about −20.8;
+- R-SCOPE-P's count of 34 leaves above 1.08 L on (2,1)'s x ≤ 0 side is not reproduced: 31 at s_b 10⁻⁴ and at 3·10⁻⁴.
+K3-DEC also reports, first, an incident: at 02:21 UTC one of its model scripts (tools/striptree.py) ran with no memory
+cap, grew to 11.5 GB, and the out-of-memory killer took processes of p1A and of three other agents. Its later jobs
+were capped. Your job is to find out whether these claims are true and whether the decision rule is sound and can be
+run. Nothing K3-DEC says counts until you have checked it.
+
+- Working directory: /home/user/Claude-Method-Works/research/warp-drive/paper/reader/, branch ccr-af9edcf6-9a60sz.
+  Absolute paths. Scratchpad /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad,
+  written S/ below. Work in S/rk3dec/ only.
+
+WHAT YOU READ.
+- The report: notes/reports/K3-DEC.md (md5 1fa137f7; K3-DEC's hand-back text rewrapped by the coordinator, because its
+  own write was refused; S/reader/reports/K3-DEC.md 5550a210 is the unwrapped copy). Its brief: S/brief_k3dec.txt (if
+  absent, K3-DEC's entry in S/briefs.txt). Everything it wrote: S/k3dec/ (NOTES.md first; tools/, eval/, the json
+  outputs, p1Acopy/ with its sha256-checked copies of the store). S/k3dec/draft_K3-DEC.md is superseded.
+- What it rests on, with their readers: notes/reports/SCOPE-P.md, SCOPE-W.md, RIG-LIE2.md, PREFLIGHT.md, WP-GF.md,
+  WP-PROV.md and notes/reviews/R-SCOPE-P.md, R-SCOPE-W.md (its M2), R-PREFLIGHT.md, R-WP-GF.md, R-WP-PROV.md; the pass's
+  code S/wpdp/wpd.py (md5 15288c29) and S/wpdp/gf/, read only, for how k3, 'thr', the hot cells and refinement are
+  defined; the evaluator K3-DEC ran (S/k3dec/eval/, scr.sh).
+- The text where a definition matters: chapters/87-ten-l5.md and proofs/P-APPC2.md by grep and line range, never
+  whole: K₃ and k3, the letters, S_F, the targets.
+- The live run, read only: S/wpdp/runs/p1A/ (config.json, levels/, store/, workers/*.log, chunks.log). You may list it
+  and copy complete chunks (an .npz whose sha256 equals its .sha256) into S/rk3dec/; nothing else.
+
+CHECK:
+1. The census. Recompute, from your own sha256-checked copies of complete level-0 chunks, the largest non-hot k3 per
+   element, the counts above 1.08, 1.25, 1.5 and 1.8 L, and the hot set; check that 'hot' is defined in the pass's code
+   exactly as the report uses it, and that the 288 hot leaves are exactly the blend-strip σ rows. Since K3-DEC read
+   (2,2) at 224 of 720 cells and level 0 has advanced since, redo (2,2) on what is complete now and say whether its
+   largest non-hot k3 or the counts move. Check the recomputation of k3 from the stored letters at a sample of your own
+   choosing, including cells K3-DEC did not use. Settle the 34 against 31: rerun R-SCOPE-P's count as R-SCOPE-P
+   defined it and say which is right and why.
+2. What 'thr' leaves. Trace from wpd.py what K₃ is at DONE.json under 'thr' (which cells refine, to what depth, which
+   descendants' k3 enters K₃) and check the estimate of about 21,300 and that it is set by the strip descendants. An
+   estimate labelled computed or PROVED is an M finding.
+3. The price of B. Rerun at least one evaluator line (θ 0.6875, split 0.8) at K₃ 21,380 and at 3,801, in your own copy,
+   and check ϱ_t and f as reported; check that the evaluator's K₃ input enters as the text says it does. Check the
+   0.65–0.75 decade and the margins 2.40–2.58 before S_F and 0.65–1.72 after S_F and M2 against their sources, and the
+   status of each (FLOAT or estimated).
+4. The cost model of A (tools/striptree2.py, optcost.py, in full): its assumptions, its unit costs against the logs,
+   and its dependence on the contraction c. Say what measurement on level 1 fixes c, how, and what the model then
+   predicts. Run the model only under a memory cap (ulimit -v 2500000): its uncapped predecessor caused the incident.
+5. The decision rule. Is each condition well defined and checkable at DONE.json from files that exist then? Is the
+   threshold 2.77 derived correctly from the half-decade margin, S_F 0.86 and the M2 term, and from which row? Does
+   rule (2) cover every element that can bind, and what happens if (2,2) is still running or a level is incomplete?
+   Is rule (3) sound, and does it say how the retolerance is run on a live store without losing data? The S5 tail
+   tolerance −20.8 under B: check it.
+6. The procedure at DONE.json (§7) step by step as the coordinator will run it: preconditions, exact commands, what
+   writes where, the checks after each step, and how each step is undone. It must not touch the store before DONE.json
+   and must agree with the post-DONE order already fixed (couplings pass, WP-GF's Λ_4 module with WP-L4, the ℱ pass with
+   cpf2, the per-cell inputs pass, the float budget check). Say what is missing for it to be a matter of running it.
+7. The incident account (§0): check its table against the owners' logs (read only): p1A's workers/w0.log and w1.log
+   around 02:21 UTC, and the other agents' notes it cites. Say whether anything of p1A's was lost beyond what it says.
+8. The report's statements of fact about files, md5s, counts and costs, checked against the files.
+
+DELIVER a review at S/reader/reviews/R-K3-DEC.md. Findings graded M (a false figure, a bound or status that does not
+hold, a decision rule that can decide wrongly or cannot be evaluated, a step that could lose or corrupt data, a hazard
+to the store or to other processes), m (a gap or mislabel that changes no decision) or n (wording); each with file and
+line, what is wrong, and the fix. A fixed copy of the report at S/rk3dec/K3-DEC.fixed.md if needed; code changes in a
+copy under S/rk3dec/code_fix/ with md5s. Verdict: CONFIRMED, CONFIRMED WITH THE FIXED COPY, or NOT CONFIRMED with what
+would settle it. Give the decision rule and the procedure the coordinator should use at DONE.json.
+
+RULES.
+- Edit no repository file and commit nothing; write your review only to S/reader/reviews/ in the scratchpad. Never write
+  in the repository root. Do not read method/, drive/, extracted/ or recovered/. Never use the Workflow tool; spawn no
+  subagents. Never push to GitHub. Never run git fetch.
+- p1A is live. NEVER run wpd.py, worker.sh, wpd_run.sh or any other program against S/wpdp/runs/p1A, never take or
+  release a claim there, never touch its STOP file, and never write anything under S/wpdp/. Never touch S/bsolv/s1C_r.
+- S/k3dec/ and every other agent's directory are read only; copy what you need into S/rk3dec/. Never signal a process
+  you did not start: never touch the reference rerun (PID 14955, solver_qd_fix), p1A's workers (worker.sh PIDs 11211
+  and 11213 and their children), or another agent's jobs.
+- Every job, pure-Python models included: begin with "echo 10 > /proc/self/autogroup; echo 800 >
+  /proc/self/oom_score_adj; ulimit -v 2500000;", nice 19, OMP_NUM_THREADS=OPENBLAS_NUM_THREADS=MKL_NUM_THREADS=1,
+  PYTHONDONTWRITEBYTECODE=1, one at a time, started only if "free -m" shows more than 4,000 MB available, background
+  commands with an explicit timeout under 100 minutes, about two CPU-hours in all. All four cores are busy and other
+  agents run jobs, so yours run slowly; costs in CPU-seconds. Keep your files under 400 MB. One background waiter per
+  job, not several.
+- Keep notes in S/rk3dec/NOTES.md as you go; the container restarts without warning, so the notes must let a fresh
+  instance resume. Run "date -u" before writing any time. Refer to the author as they/them. Plain prose, no AI language.
+
+HAND BACK once, when the review is written, with: the verdict; the findings by grade, one line each; the decision rule
+and the procedure at DONE.json, step by step; the review's path and md5, and the fixed copy's and fixed code's if any.
+If a write to S/reader/reviews/ is refused, put the whole review in your hand-back text instead.

@@ -1,0 +1,5 @@
+13:55:02 start avail 11884: /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwdec/code_fix/wdself3.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwdec/code
+{"samples": 20000, "u1_up_violations": 10025, "u1i_up_violations": 9947, "control_nearest_u1": 10025, "control_nearest_u1i": 9947, "rup1_is_identity": true, "code": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwdec/code", "ok": false, "cpu_s": 0.21403093}
+FAIL
+RUSAGE /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwdec/code_fix/wdself3.py cpu 0.4 s wall 1.8 s maxrss 53 MB
+13:55:04 end rc 0

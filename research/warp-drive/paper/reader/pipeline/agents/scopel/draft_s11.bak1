@@ -1,0 +1,71 @@
+## 1. What each part is made of, and what in it is wasted
+
+### 1.1 S_F at level four D_A after K (task 1; computed, then deduced)
+
+**What it is.** S_F is S_(F,s) of def:tl5-hfs-constants (87:5832–5833) in its forms with index d and j: 𝔤_(𝒥,s) 𝔎 is
+replaced by 𝔎^D (def:tl5-hfd-constants, 87:7369–7371) and 𝔣₂ by 𝔣₂^(o,j), 𝔣₂^(i,j) (def:tl5-hfj-constants,
+87:9235–9238). So
+
+    S_F = μ^(−3/2) (∫_(−10)^(u*) sup_(Σ₁(t,v*)) (𝔞_o e^(φ/2)) dt + ∫_(1/2)^(v*) sup_(Σ₂(u*,t)) (𝔞_i e^(φ/2)) dt),
+    𝔞_o = 𝔣₀ C_P + 𝔣₂^(o,j) 𝔎^D,   𝔞_i = 𝔣₁ C_P + 𝔣₂^(i,j) 𝔎^D,
+    𝔎^D = (Σ_(j≤4) (Σ_(j′≤j) μ^((j−j′)/2) 𝔮_(jj′) (𝔠^(D,7)_(j′) C_P + 7^(j′/2) (𝔠^♮_(j′) − 𝔠^D_(j′) + 1) 𝔎))²)^(1/2),
+
+with 𝔎 = max(2C_S 𝔨_A, C_P 𝔨_B) (87:5828) and C_P = C_P^v, the largest of C_P⁰, C₁ and 𝔨_rec (the entries of 𝔰_\* at
+N = 4). In the program 𝔎 = C_P 𝔨_B everywhere (2C_S 𝔨_A leads at no point of either lattice), so 𝔎^D = C_P g_D with
+g_D := (Σ_j (a_j + b_j 𝔨_B)²)^(1/2), a_j the type-D sums and b_j the word-by-word sums.
+
+**Term by term (computed, P13 at K's optimum; decades of S_F, o / i / total).** Each row removes one part alone and
+keeps every other part and the optimum's parameters (s1: μ 10⁻⁵, θ₁ 0.00187, θ₂ 0.01, 𝔰_♭ 3 × 10⁻⁴, x 0.14; s2: μ 3 ×
+10⁻⁵, θ₁ 5.6 × 10⁻⁴, θ₂ 0.003, 𝔰_♭ 10⁻⁴, x 0.12):
+
+| removed | s1: o / i / total | s2: total | what it is |
+|---|---|---|---|
+| the linear parts 𝔣₀C_P, 𝔣₁C_P | −0.0002 / −0.0001 / −0.0001 | −0.0001 | 3.6 decades below the rest |
+| the quadratic parts 𝔣₂ 𝔎^D | −3.354 / −3.745 / −3.615 | −3.880 | S_F is these alone |
+| the type-D sums a_j | −0.014 / −0.014 / −0.014 | −0.009 | 𝔠^(D,7) C_P: 3 % of g_D |
+| the word-by-word sums b_j | −1.306 / −1.419 / **−1.389** | **−1.632** | 7^(j′/2) (𝔠^♮ − 𝔠^D + 1) 𝔨_B C_P: 97 % of g_D |
+| 𝔨_B → 1 + 2𝔰_♭ (𝔷 out) | −0.429 / −0.468 / **−0.459** | **−0.576** | 𝔷 = 5.46 / 4.68 at the peak |
+| 𝔨_rec from C_P | −0.107 / −0.169 / **−0.153** | **−0.229** | then C_P⁰ (s1) or C₁ (s2) leads |
+| C_P := C_P⁰ only / C₁ only | −0.160 / −0.237 | −0.374 / −0.245 | |
+| fx → 1 | −0.0035 | −0.004 | |
+| 𝔣₂^(·,j) → 𝔣₂ of lem:tl5-hfv-conv | +0.616 / +0.711 / +0.690 | +0.668 | what the n rule already gains |
+
+**Where the suprema sit.** Both integrals peak at one point: u = u\* = −2.02, v = 2.75 (s1) / 2.26 (s2), at the x slot
+of the lattice the rule calls ix 2. The o integrand rises along t to its last value at u\* (half of the integral lies in
+t > −2.22 at s1), and the i integral's supremum over Σ₂(u\*, t) sits at the last u for every t. The i integral leads the o
+integral by 0.50 / 0.24 decade, so S_F is mostly the i part: 76 % / 63 %. At the peak:
+- C_P is 𝔨_rec, leading C_P⁰ by 0.170 / 0.252 decade (at 𝔰_\*'s supremum, v = 3.30 / 2.63, by 0.086 / 0.241);
+- g_D = 10^4.901 / 10^5.434 is the level-four term alone (the level-three term is 0.75 / 0.83 decade below and adds
+  0.007 in the Euclidean sum);
+- within level four the type-D term is 10^3.40 / 10^3.55 and the word-by-word term 10^4.889 / 10^5.43, 31× / 76× larger;
+- 𝔠^♮_4 (median over the lattice at s1) is 1,354, of which the type-D monomials carry 𝔠^D_4 = 1,283 (95 %) and the
+  others 71. The type-D part is bounded with 𝔠^(D,7)_4 = 1,871, which is 0.030 of 7²𝔠^D_4 and carries no 𝔨_B; the other
+  5 % of the monomials are bounded with 7² · 72 · 𝔨_B = 19,260 (𝔨_B = 5.46).
+
+So **97 % of S_F is the 5 % of the quadratic monomials that lem:tl5-hfd-words bounds word by word.**
+
+**What is wasted (deduced).** In the term 7^(n/2) (𝔠^♮_n − 𝔠^D_n) 𝔓 of eq:tl5-hfd-words (87:7324–7327) three factors
+are paid that the type-D term does not pay:
+1. **7^(n/2) = 49**: "the Euclidean norm over the 7^n words I is at most 7^(n/2) times the largest" (87:7341–7342).
+   The type-D monomials avoid it by Minkowski over the decompositions, with each of the four subwords running freely
+   over its own words (87:7349–7357): the low factor pays 7^(k_P/2), the background factors λ̂^♮(7μ), and the high
+   factor sits in 𝒥_g with no factor at all. That bought 0.030 on the type-D part.
+2. **𝔨_B = 𝔷 = 5.46 on every such monomial.** 𝔨_B = max(𝔷, 2) is the factor of the high factor Φ₂ in (∗)
+   (87:5382–5386, used at 87:5778–5780): 2 for H, 1 for h and D̂Ψ_C, and 𝔷 only for Φ₂ = Ψ_C = ℒ_ZΨ_(C′) with |C| ≥ 1,
+   through |Ψ_C| ≤ |Z||D̂Ψ_(C′)| + 2|D̂Z||Ψ_(C′)|. The lemma takes the largest for every monomial.
+3. **𝔠^♮_n − 𝔠^D_n itself**, the count of lem:tl5-hfs-quadratic (b) less its type-D part; its split by kind is
+   {{P13b}}.
+
+The rest is not wasted: the linear parts, fx, the type-D sums and the levels below four together move S_F by under
+0.02 decade.
+
+**The levers on S_F, with their ceilings (computed) and what they would take.**
+
+| lever | what it changes | ceiling on S_F, s1 / s2 (decade) | text |
+|---|---|---|---|
+| S1: products over the words for every monomial | 7^(n/2) on the word-by-word part | −1.389 / −1.632 (b_j → 0); about −1.2 / −1.4 if they gain as the type-D part did (deduced) | a new lemma replacing the second half of lem:tl5-hfd-words |
+| S2: 𝔨_B by the kind of Φ₂ | 𝔷 only where Φ₂ = Ψ_C | −0.459 / −0.576 (𝔨_B → 1 + 2𝔰_♭) | a count of 𝔠^♮ − 𝔠^D by the kind of Φ₂ |
+| S3: the n rule's weight | 𝔫 chosen with w = 0.76 / 0.64 | {{LNW}} | none: 𝔫 is free in lem:tl5-hfj-conv |
+| S3′: the n rule without domination | 𝔣₂^(·,j) := 𝔣^· everywhere | {{LNF}} | the definition at 87:9200–9202 and the comparison |
+| S4: the recovery entry in C_P | 𝔨_rec | −0.153 / −0.229 (𝔨_rec → 0) | item 3 (§1.3) |
+| all of S_F | | S_F → 0 | |

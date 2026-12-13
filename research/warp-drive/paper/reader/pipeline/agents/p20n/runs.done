@@ -1,0 +1,35 @@
+04:56:16 end 1 4 -2.0 main rc 0
+04:58:26 end 1 4 -2.0 conv rc 0
+05:00:37 end 2 4 -2.0 main rc 0
+05:02:46 end 2 4 -2.0 conv rc 0
+05:04:48 end 1 6 -2.0 main rc 0
+05:06:50 end 1 6 -2.0 tip rc 0
+05:09:12 end 1 4 -2.0 tip rc 0
+05:09:12 end 1 4 -2.0 tip rc 127
+05:09:12 queue q1.txt done
+05:11:51 end 1 6 -2.0 L100 rc 0
+05:14:20 end 1 6 -2.0 L30 rc 0
+05:16:53 end 1 4 -2.0 k0conv rc 0
+05:19:28 end 2 4 -2.0 k0conv rc 0
+05:22:05 end 1 4 -2.0 L100 rc 0
+05:24:18 end 1 6 -2.0 k0conv rc 0
+05:24:18 queue q2.txt done
+05:26:36 end 1 6 -2.0 all30 rc 0
+05:29:37 end 1 4 -2.0 all30 rc 0
+05:32:16 end 2 4 -2.0 all30 rc 0
+05:34:58 end 1 4 -2.0 Lconv rc 0
+05:37:19 end 2 6 -2.0 main rc 0
+05:39:47 end 2 6 -2.0 all30 rc 0
+05:43:59 end 1 6 -1.1 main rc 0
+05:48:33 end 1 6 -1.1 all30 rc 0
+05:52:47 end 2 6 -1.1 main rc 0
+05:57:18 end 2 6 -1.1 all30 rc 0
+06:01:18 end 1 4 -1.1 main rc 0
+06:05:24 end 1 4 -1.1 all30 rc 0
+06:09:04 end 2 4 -1.1 main rc 0
+06:12:58 end 2 4 -1.1 all30 rc 0
+06:15:29 end 1 4 -2.0 L30 rc 0
+06:18:01 end 2 4 -2.0 L30 rc 0
+06:20:20 end 2 6 -2.0 L30 rc 0
+06:22:36 end 1 6 -2.0 k0 rc 0
+06:22:36 queue q3.txt done

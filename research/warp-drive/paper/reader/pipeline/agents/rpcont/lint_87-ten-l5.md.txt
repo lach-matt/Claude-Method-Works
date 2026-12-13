@@ -1,0 +1,126 @@
+chapters/87-ten-l5.md:3659  [pending: an open issue the coordinator must resolve]  ([[sec:appc-parameters]]) [[pending:computational-appc-parameters]], are defined and smooth on {u < −1}
+chapters/87-ten-l5.md:3668  [pending: an open issue the coordinator must resolve]  [[sec:appc-spot]] [[pending:computational-appc-1a]] [[pending:computational-appc-2d]] [[pending:computational-
+chapters/87-ten-l5.md:3669  [pending: an open issue the coordinator must resolve]  [[pending:computational-appc-spot]]; so the field R of F_ij, R_s + (v − 1/2)⁴ G^R_ij, is at least r_s − q_R > 
+chapters/87-ten-l5.md:3684  [pending: an open issue the coordinator must resolve]  the case satisfies 2ε₀ + 4.996 · 3 · e^(3K̄₁) ε₁ < 1/100 [[pending:computational-appc-gauge-1a]]
+chapters/87-ten-l5.md:3685  [pending: an open issue the coordinator must resolve]  [[pending:computational-appc-gauge-2d]] [[pending:computational-appc-gauge-1d]]. This is [[eq:tl5-xt-condition
+chapters/87-ten-l5.md:3695  [pending: an open issue the coordinator must resolve]  [[def:tl5-hftheta-constants]], all of which are entered with the targets [[pending:computational-appc-targets]
+chapters/87-ten-l5.md:3699  [pending: an open issue the coordinator must resolve]  lies below its allocated target [[pending:computational-appc-1a]] [[pending:computational-appc-2d]]
+chapters/87-ten-l5.md:3700  [pending: an open issue the coordinator must resolve]  [[pending:computational-appc-1d]]: by [[sec:appc-norm]] this gives ϱ ≤ ϱ_t and 𝒮[s₄[2R̂ic]] ≤ 2f 𝒮₀[𝒢], and ϱ_
+chapters/87-ten-l5.md:3702  [pending: an open issue the coordinator must resolve]  [[pending:lem-appc-data]], with the enclosures of η₀ and δ_w of the case [[pending:computational-appc-data-1a]
+chapters/87-ten-l5.md:3703  [pending: an open issue the coordinator must resolve]  [[pending:computational-appc-data-2d]] [[pending:computational-appc-data-1d]], η₀ and δ_w being formed with th
+chapters/87-ten-l5.md:3706  [pending: an open issue the coordinator must resolve]  rates on the sets of a finite covering of D^κ, which holds for the case [[pending:computational-appc-rates-1a]
+chapters/87-ten-l5.md:3707  [pending: an open issue the coordinator must resolve]  [[pending:computational-appc-rates-2d]] [[pending:computational-appc-rates-1d]]. As the left side of
+chapters/87-ten-l5.md:0  [reference to undefined label]  rem:envelope-regularity
+chapters/87-ten-l5.md:0  [reference to undefined label]  def:lambda0-point
+chapters/87-ten-l5.md:0  [reference to undefined label]  app:approximant
+chapters/87-ten-l5.md:0  [reference to undefined label]  def:lambda0-point
+chapters/87-ten-l5.md:0  [reference to undefined label]  prop:vaidya
+chapters/87-ten-l5.md:0  [reference to undefined label]  sec:main-statement
+chapters/87-ten-l5.md:0  [reference to undefined label]  sec:cone-tables
+chapters/87-ten-l5.md:0  [reference to undefined label]  lem:envelope-constant
+chapters/87-ten-l5.md:0  [reference to undefined label]  sec:cone-table-c1
+chapters/87-ten-l5.md:0  [reference to undefined label]  sec:cone-table-c2
+chapters/87-ten-l5.md:0  [reference to undefined label]  sec:cone-table-constants
+chapters/87-ten-l5.md:0  [reference to undefined label]  sec:cone-table-n1
+chapters/87-ten-l5.md:0  [reference to undefined label]  sec:cone-table-n2
+chapters/87-ten-l5.md:0  [reference to undefined label]  sec:cone-tables
+chapters/87-ten-l5.md:0  [reference to undefined label]  sec:cone-table-n1
+chapters/87-ten-l5.md:0  [reference to undefined label]  sec:cone-table-n2
+chapters/87-ten-l5.md:0  [reference to undefined label]  sec:cone-table-jumps
+chapters/87-ten-l5.md:0  [reference to undefined label]  eq:vr-form
+chapters/87-ten-l5.md:0  [reference to undefined label]  prop:vaidya
+chapters/87-ten-l5.md:0  [reference to undefined label]  eq:vr-form
+chapters/87-ten-l5.md:0  [reference to undefined label]  sec:tab-d-coefficients
+chapters/87-ten-l5.md:0  [reference to undefined label]  sec:tab-d-points
+chapters/87-ten-l5.md:0  [reference to undefined label]  sec:tab-d-boxes
+chapters/87-ten-l5.md:0  [reference to undefined label]  sec:tab-d-coefficients
+chapters/87-ten-l5.md:0  [reference to undefined label]  eq:class-metric
+chapters/87-ten-l5.md:0  [reference to undefined label]  lem:warped-ricci
+chapters/87-ten-l5.md:0  [reference to undefined label]  lem:warped-ricci
+chapters/87-ten-l5.md:0  [reference to undefined label]  sec:tab-d-constants
+chapters/87-ten-l5.md:0  [reference to undefined label]  sec:tab-d-boxes
+chapters/87-ten-l5.md:0  [reference to undefined label]  sec:tab-d-points
+chapters/87-ten-l5.md:0  [reference to undefined label]  sec:tab-d-points
+chapters/87-ten-l5.md:0  [reference to undefined label]  sec:tab-d-points
+chapters/87-ten-l5.md:0  [reference to undefined label]  sec:tab-d-boxes
+chapters/87-ten-l5.md:0  [reference to undefined label]  sec:tab-d-points
+chapters/87-ten-l5.md:0  [reference to undefined label]  sec:tab-d-boxes
+chapters/87-ten-l5.md:0  [reference to undefined label]  sec:tab-d-boxes
+chapters/87-ten-l5.md:0  [reference to undefined label]  sec:tab-d-points
+chapters/87-ten-l5.md:0  [reference to undefined label]  sec:tab-d-worked
+chapters/87-ten-l5.md:0  [reference to undefined label]  sec:tab-d-tables
+chapters/87-ten-l5.md:0  [reference to undefined label]  thm:std-ctg-neighbourhood
+chapters/87-ten-l5.md:0  [reference to undefined label]  sec:class
+chapters/87-ten-l5.md:0  [reference to undefined label]  lem:warped-ricci
+chapters/87-ten-l5.md:0  [reference to undefined label]  eq:loc-double-null
+chapters/87-ten-l5.md:0  [reference to undefined label]  eq:loc-cone
+chapters/87-ten-l5.md:0  [reference to undefined label]  lem:warped-ricci
+chapters/87-ten-l5.md:0  [reference to undefined label]  eq:loc-double-null
+chapters/87-ten-l5.md:0  [reference to undefined label]  thm:std-seeley
+chapters/87-ten-l5.md:0  [reference to undefined label]  thm:std-bgp-development
+chapters/87-ten-l5.md:0  [reference to undefined label]  thm:std-bgp-causal
+chapters/87-ten-l5.md:0  [reference to undefined label]  thm:std-bgp-causal
+chapters/87-ten-l5.md:0  [reference to undefined label]  def:std-normally-hyperbolic
+chapters/87-ten-l5.md:0  [reference to undefined label]  thm:std-bgp-cauchy
+chapters/87-ten-l5.md:0  [reference to undefined label]  thm:std-bgp-development
+chapters/87-ten-l5.md:0  [reference to undefined label]  thm:std-bgp-cauchy
+chapters/87-ten-l5.md:0  [reference to undefined label]  thm:std-cbcm-reduced
+chapters/87-ten-l5.md:0  [reference to undefined label]  thm:std-bgp-development
+chapters/87-ten-l5.md:0  [reference to undefined label]  thm:std-ctg-neighbourhood
+chapters/87-ten-l5.md:0  [reference to undefined label]  thm:std-cp-rendall
+chapters/87-ten-l5.md:0  [reference to undefined label]  thm:std-ctg-neighbourhood
+chapters/87-ten-l5.md:0  [reference to undefined label]  thm:std-ctg-neighbourhood
+chapters/87-ten-l5.md:0  [reference to undefined label]  thm:std-cp-rendall
+chapters/87-ten-l5.md:0  [reference to undefined label]  thm:std-ctg-neighbourhood
+chapters/87-ten-l5.md:0  [reference to undefined label]  prop:reduction
+chapters/87-ten-l5.md:0  [reference to undefined label]  thm:std-ctg-neighbourhood
+chapters/87-ten-l5.md:0  [reference to undefined label]  thm:std-bgp-cauchy
+chapters/87-ten-l5.md:0  [reference to undefined label]  rem:envelope-regularity
+chapters/87-ten-l5.md:0  [reference to undefined label]  thm:std-cbcm-reduced
+chapters/87-ten-l5.md:0  [reference to undefined label]  thm:std-bgp-development
+chapters/87-ten-l5.md:0  [reference to undefined label]  sec:ue-existence
+chapters/87-ten-l5.md:0  [reference to undefined label]  sec:ue-existence
+chapters/87-ten-l5.md:0  [reference to undefined label]  thm:std-ds-existence
+chapters/87-ten-l5.md:0  [reference to undefined label]  thm:std-ds-stability
+chapters/87-ten-l5.md:0  [reference to undefined label]  thm:std-bh-manifold
+chapters/87-ten-l5.md:0  [reference to undefined label]  thm:std-ds-continuation
+chapters/87-ten-l5.md:0  [reference to undefined label]  sec:ue-existence
+chapters/87-ten-l5.md:0  [reference to undefined label]  lem:ii-f-1-3
+chapters/87-ten-l5.md:0  [reference to undefined label]  lem:ii-f-1-3
+chapters/87-ten-l5.md:0  [reference to undefined label]  lem:ii-f-1-3
+chapters/87-ten-l5.md:0  [reference to undefined label]  thm:std-ctg-neighbourhood
+chapters/87-ten-l5.md:0  [reference to undefined label]  app:approximant
+chapters/87-ten-l5.md:0  [reference to undefined label]  eq:appc-regions
+chapters/87-ten-l5.md:0  [reference to undefined label]  def:appc-approximant
+chapters/87-ten-l5.md:0  [reference to undefined label]  sec:appc-parameters
+chapters/87-ten-l5.md:0  [reference to undefined label]  def:appc-approximant
+chapters/87-ten-l5.md:0  [reference to undefined label]  app:approximant
+chapters/87-ten-l5.md:0  [reference to undefined label]  sec:appc-norm
+chapters/87-ten-l5.md:0  [reference to undefined label]  def:appc-layouts
+chapters/87-ten-l5.md:0  [reference to undefined label]  prop:appc-element-bound
+chapters/87-ten-l5.md:0  [reference to undefined label]  lem:appc-analytic
+chapters/87-ten-l5.md:0  [reference to undefined label]  sec:appc-spot
+chapters/87-ten-l5.md:0  [reference to undefined label]  sec:appc-box
+chapters/87-ten-l5.md:0  [reference to undefined label]  eq:appc-seedform
+chapters/87-ten-l5.md:0  [reference to undefined label]  lem:appc-pou
+chapters/87-ten-l5.md:0  [reference to undefined label]  eq:appc-seedform
+chapters/87-ten-l5.md:0  [reference to undefined label]  lem:appc-approximant
+chapters/87-ten-l5.md:0  [reference to undefined label]  lem:appc-approximant
+chapters/87-ten-l5.md:0  [reference to undefined label]  sec:appc-outcomes
+chapters/87-ten-l5.md:0  [reference to undefined label]  eq:appc-split
+chapters/87-ten-l5.md:0  [reference to undefined label]  lem:appc-closing
+chapters/87-ten-l5.md:0  [reference to undefined label]  sec:appc-norm
+chapters/87-ten-l5.md:0  [reference to undefined label]  sec:appc-outcomes
+chapters/87-ten-l5.md:0  [reference to undefined label]  lem:appc-data
+chapters/87-ten-l5.md:0  [reference to undefined label]  lem:appc-closing
+chapters/87-ten-l5.md:0  [reference to undefined label]  rem:envelope-regularity
+chapters/87-ten-l5.md:0  [reference to undefined label]  app:approximant
+chapters/87-ten-l5.md:0  [reference to undefined label]  sec:appc-norm
+chapters/87-ten-l5.md:0  [reference to undefined label]  lem:appc-closing
+chapters/87-ten-l5.md:0  [reference to undefined label]  rem:envelope-regularity
+chapters/87-ten-l5.md:0  [reference to undefined label]  prop:reduction
+chapters/87-ten-l5.md:0  [reference to undefined label]  lem:warped-ricci
+chapters/87-ten-l5.md:0  [reference to undefined label]  lem:warped-ricci
+chapters/87-ten-l5.md:0  [reference to undefined label]  app:approximant
+chapters/87-ten-l5.md:0  [reference to undefined label]  app:approximant
+chapters: 1 file(s), 661 label(s) defined, 125 hit(s)

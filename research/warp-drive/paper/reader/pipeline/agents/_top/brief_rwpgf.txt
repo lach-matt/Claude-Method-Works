@@ -1,0 +1,130 @@
+You are R-WP-GF, an independent line-by-line reader for the reader's edition of the mathematics paper "Five-Dimensional
+Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes". The jets pass p1A (the K₃ cover of case (1, D_A) on
+the production background, with couplings and four 𝒢^Φ elements at μ = 1) ran from 04:41 UTC on 2026-12-12 with two
+workers. Three of its four 𝒢^Φ elements failed and were given up with their claims kept, and nine level-0 chunks wrote
+96 failed letter cells. The coordinator stopped the workers between chunks with the run's STOP file at 14:17 UTC; both
+exited by 14:30, with 44 of 96 level-0 chunks written. A diagnostician and builder, WP-GF, was asked to find the cause,
+build a proved fix and hand over an exact plan to complete p1A. Its main claims:
+- cause, in every case overestimation and not a true zero: prodbg's cell_jets forms the blend weight χ = 1 − Φ as
+  Φ·(−1) + 1 in Taylor-model arithmetic, so where Φ is exactly 1 on a cell the weight is 0 ± 2.2 × 10⁻¹⁶ rather than 0;
+  nz_cells then keeps the neighbour, whose Chebyshev polynomial (degree 104-184) is evaluated far outside its own box,
+  where it reaches 10¹² to 10²²: junk radius with the centres unchanged, so every stored value is a valid but loose
+  bound. (1,2) and (2,2) refuse at che.py:174 (R²'s reciprocal); (2,1) at phic.py:150, where the operand is positive,
+  [2.89, 20.73], but TMK's square root returns [−4.23, 11.10]. PROVED that R² and R²(1−x)e^{2Q} are nonzero on all 24
+  failing 𝒢^Φ cells (FLOAT puts R² in [9.5, 137.6]). The exp overflow appears only in (2,2)'s tries. The even-chunk
+  pattern is the layout (nine 8-cell blocks per t row is 2¼ chunks); c00034's 32 cells are a second residue neighbour;
+  c00042 failed at positions 16-23 as predicted (the coordinator confirmed this from the store);
+- fix: gffix.py drops a neighbour on a cell where phi_jet's own outward hull test shows Φ_{l−1} = Φ_l constant there,
+  PROVED to enclose the true jets at every point of every cell from the flatness of Φ outside (0, 1) with Faà di Bruno
+  and Leibniz; gphi_gf.Robust halves a failing batch and splits a failing cell into 8 closed sub-boxes down to depth 2,
+  taking the max, PROVED given the engine's per-cell claim (never needed on a real batch); a patched wpd.py with six
+  hooks, v1 1477e3e6 → 15288c29 and WP-L4's c0bb1c5a → 042da6c7; S/wpdp/code is untouched;
+- tests (computed): selftest_gf 39 of 39 with 13 negative controls; the patched selftests 34 of 34 (v1) and 65 of 65
+  (WP-L4); the three failing batches complete (max Gmax: (1,2) b8 0.2196, (2,1) b62 31.06, (2,2) b4 4.297); nothing
+  changes where nothing failed (bit for bit on (1,1) b0, 436 floats; on c00000 recomputed whole, 41 of 41 arrays; on
+  c00033's 8 non-residue cells; on residue cells the centres bit for bit and every radius no larger); (2,1) b54 under the
+  fix gives the stored float; an integration run in a scratch copy of the run passes; under v1 the failed cells' children
+  never recover, under the fix c00032's row 1000-1007, cell 1000's descendants, c00034's row and cell 784 are cold and
+  every letter is no larger than stored;
+- cost (estimated): policy A (keep finished batches, redo only the junk ones: (1,2) b7, (2,1) b53, (2,2) b3)
+  52,500-65,700 CPU-s; policy B (keep only residue-free batches) 60,000-74,000; the L00 chunks still to write about
+  44,000 CPU-s;
+- plan (report §7), after a reader confirms and before any resume: check no process of the run is alive and the claims;
+  check the frozen md5s and run selftest_gf; install (keep v1 as wpd.py.v1, create $P/gf/, copy in the patched wpd.py,
+  run its selftest); supersede.py --move, moving 12 chunks [25, 26, 28, 30, 32, 33, 34, 35, 37, 38, 40, 42] to
+  RUN/superseded_gf/ with a sha256 ledger (chunks whose residue cells failed or came out hot); seed policy A with
+  `gphi_gf.py seed RUN I J --seed keep --redo N` per element; `WPD_AUTOGROUP=0 WPD_NICE=5 wpd_run.sh resume RUN 2`;
+  after DONE, WP-L4's install takes 042da6c7 instead of c0bb1c5a (old file saved as wpd.py.v1gf), the coupling addq runs
+  under the fix, and the ℱ addq's md5 check must read 042da6c7;
+- left: Λ₄ and 𝒞_f under the fix untested on real data; 152 blend-strip hot cells not examined; (2,1)'s G^ρ at least
+  62.33 with its tightness unknown; the policy choice; Robust's split never exercised on a real cell; refinement cost.
+Your job is to find out whether these claims are true and whether the plan is safe to carry out on the live store.
+Nothing WP-GF says counts until you have checked it.
+
+- Working directory: /home/user/Claude-Method-Works/research/warp-drive/paper/reader/, branch ccr-af9edcf6-9a60sz,
+  HEAD d9ee721e. Absolute paths. Scratchpad /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad,
+  written S/ below. Work in S/rwpgf/ only.
+
+WHAT YOU READ.
+- The report: notes/reports/WP-GF.md (md5 457a8929; the builder's report rewrapped by the coordinator, content identical
+  to S/reader/reports/WP-GF.md 2c574c86). WP-GF's brief: S/brief_wpgf.txt. Everything it wrote: S/wpgf/ (NOTES.md,
+  diag/, fix/gf/ with gffix.py, gphi_gf.py, supersede.py, selftest_gf.py, make_patch.py; patch/ with wpd_v1_gf.py and
+  wpd_l4_gf.py and their diffs; ptree/, ptree_l4/, srun/, tests/, orig/ and orig_md5.txt, run.sh).
+- The code the workers run, read only: S/wpdp/wpd.py (1477e3e6: cmd_gphi, cmd_next, cmd_work, letters_cells, verify,
+  progress), S/wpdp/run/worker.sh and wpd_run.sh (resume releases every stale claim, including claims/gphi/el_*),
+  S/wpdp/code/prodbg.py (cell_jets, nz_cells, phi_jet, gphi_element_prod), phic.py, eng/che.py, eng/bjet.py, eng/tmk.py,
+  eng/letters.py as needed.
+- The reports and reviews behind that code: notes/reports/PHI-C.md, PHI-G.md, PHI-F.md with notes/reviews/R-PHI-C.md,
+  R-PHI-G.md, R-PHI-F.md, R-PHI-F-addendum.md; notes/reports/WP-D.md and notes/reviews/R-WP-D.md: the blend Φ and its
+  flatness, the chart's validity, the element grid.
+- The run, read only: S/wpdp/runs/p1A/ (workers/*.log, launcher.log, chunks.log, config.json, gphi/el_*.json
+  checkpoints, store/L00/*.npz, levels/, claims/, STOP). You may list and read these from your own scripts, but NEVER run
+  wpd.py, worker.sh, wpd_run.sh, supersede.py, gphi_gf.py or any other program against S/wpdp/runs/p1A, never take or
+  release a claim there, never remove STOP, and never write anything under S/wpdp/.
+- What comes after: notes/reviews/R-WP-L4.md §9 (WP-L4's fixed patch, S/rwpl4/code_fix/wpd.py.diff, and its L4/CF
+  workers), notes/reviews/R-WP-Z.md (the coupling addq, cplmod 2d86d7dd frozen as S/cplmod_p1A), notes/reviews/R-WP-CPF.md
+  §2 (the ℱ addq, cpfmod 58dc59e4 frozen as S/cpfmod_p1A); and three modules under review now: WP-CPF2's cpfmod2
+  (notes/reports/WP-CPF2.md, frozen copy S/wpcpf2/cpfmod2_p1A), WP-AX's axmod (notes/reports/WP-AX.md, S/wpax/code).
+
+CHECK:
+1. The diagnosis: reproduce it yourself on one 𝒢^Φ cell of each failing element and on one failed letter cell (the
+   0 ± 2.2 × 10⁻¹⁶ weight, the neighbour kept, the out-of-box Chebyshev values, the refusal site); check (2,1)'s square
+   root claim; check the proof that R² and R²(1−x)e^{2Q} are nonzero on the 24 cells; check the chunk-layout explanation
+   against levels/L00.npz.
+2. The fix, gffix.py, the heart of it: that Φ is exactly constant, with every derivative zero, wherever the hull test says
+   so (is the test outward, so that "constant" is proved and not floated; what happens on a cell where Φ reaches 1 on
+   part of the cell only); that dropping the neighbour there leaves an enclosure of the true jets of the blended field
+   at every point and every order the letters and 𝒢^Φ use; the Faà di Bruno and Leibniz step. A test that is not
+   outward, or a drop on a cell where the weight is not identically 0, is an M finding.
+3. gphi_gf.Robust: the halving and the 8-sub-box split, outward sub-box ends, cover of the cell, max over sub-boxes, the
+   depth limit and what happens beyond it (no +∞ standing for a 𝒢^Φ cell), and the claim that it never triggered.
+4. No change where nothing failed: rerun a sample of the bit-for-bit claims (one (1,1) batch and one finished L00 chunk,
+   each under about 1,500 CPU-s, in your own copy), and check "every radius no larger" on residue cells.
+5. The patched wpd.py: read both diffs in full (v1 → 15288c29, WP-L4's → 042da6c7); what each of the six hooks does; that
+   the WP-L4 version is WP-L4's fixed patch plus the same hooks and nothing else; the two selftests; the records written
+   (gf_md5, wpd_md5) and how verify and status treat a store mixing v1 and fixed records (WP-GF says no code md5 is bound
+   and status double-counts superseded chunks).
+6. supersede.py and the choice of chunks: that the 12 are exactly the chunks with a residue cell that failed or came out
+   hot; whether residue cells that came out cold under v1 may stand (sound but loose: what that costs W or K₃ later);
+   whether chunks 36, 39, 41 and 43 carry residue; the refusals, the ledger, atomicity.
+7. gphi_gf seed, policies A and B: that keeping a finished v1 batch is sound (cite the report's §1.3 and check it); the
+   junk-batch choice per element; the lock; how the patched cmd_gphi resumes from the seeded checkpoint; the release of
+   the three kept claims by resume; that the workers then exit at DONE.json with all four el_*.npz. Recommend a policy.
+8. The plan, §7, step by step as the coordinator will run it: preconditions, exact commands, what to check after each
+   step, and how to roll back each step if it goes wrong. Then the changed order after DONE.json: list every frozen module
+   that will run on p1A (cplmod 2d86d7dd, cpfmod 58dc59e4, cpfmod2 fb70b41c, axmod 995444fe) and say what its engine or pin
+   check does under wpd.py 15288c29 and 042da6c7: accepts, refuses, or needs a one-line change (say which).
+9. Λ₄ and 𝒞_f under the fix: whether the hooks touch WP-L4's L4/CF computation at all; if they do, a small test.
+10. The 152 blend-strip hot cells: are they residue cells (loose under v1, cold under the fix)? A sample of 8.
+11. (2,1)'s G^ρ ≥ 62.33: which constant it feeds, and whether that matters for W (read SCOPE-R and WPE as needed).
+12. The costs and the report's own statements of fact about files and md5s, checked against the files.
+
+DELIVER a review at S/reader/reviews/R-WP-GF.md. Findings graded M (a bound that does not hold, a test that does not
+prove what it claims, a false figure, a hazard to the store or to other processes, a step of the plan that could lose or
+corrupt data, a FLOAT labelled proved), m (a gap or mislabel that changes no bound) or n (wording); each with file and
+line, what is wrong, and the fix. A fixed copy of the report at S/rwpgf/WP-GF.fixed.md if needed; code changes in a copy
+under S/rwpgf/code_fix/ with md5s, and the affected tests rerun. Verdict: CONFIRMED, CONFIRMED WITH THE FIXED COPY (and
+fixed code), or NOT CONFIRMED with what would settle it. Give the plan the coordinator should run, step by step, with the
+policy you recommend.
+
+RULES.
+- Edit no repository file and commit nothing; write your review only to S/reader/reviews/ in the scratchpad. Never write
+  in the repository root. Do not read method/, drive/, extracted/ or recovered/. Never use the Workflow tool; spawn no
+  subagents. Never push to GitHub.
+- S/wpgf/, S/wpdp/, S/wpd/, S/rwpd/, S/wpl4/, S/rwpl4/, S/cplmod_p1A/, S/cpfmod_p1A/, S/wpcpf/, S/rwpcpf2/, S/wpcpf2/,
+  S/rcpf2/, S/wpax/, S/rwpax/, S/wpz/, S/rwpz/, S/bsolv/ and every other agent's directory are read only; copy what you
+  need into S/rwpgf/. Never signal a process you did not start. In particular never touch the reference rerun (PID
+  14955, solver_qd_fix) or the jobs of the readers R-WP-AX and R-WP-CPF2.
+- Every job: begin with "echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj;", nice 19,
+  OMP_NUM_THREADS=OPENBLAS_NUM_THREADS=MKL_NUM_THREADS=1, PYTHONDONTWRITEBYTECODE=1, one at a time, under 2.5 GB (check
+  VmHWM), started only if "free -m" shows more than 4,000 MB available, background commands with an explicit timeout
+  under 100 minutes. Costs in CPU-seconds. Free disk is about 4.8 GB and the long runs need it: keep your files under
+  300 MB (a scratch copy of the run's store is about 410 MB in all, so copy only the chunks and checkpoints you need).
+- Keep notes in S/rwpgf/NOTES.md as you go; the container restarts without warning. Run "date -u" before writing any
+  time.
+- Refer to the author as they/them. Plain prose, no AI language.
+
+HAND BACK once, when the review is written, with: the verdict; the findings by grade, one line each; the plan step by step
+with the recommended policy; what each frozen module needs under the patched wpd.py; the review's path and md5, and the
+fixed copy's and fixed code's if any. If a write to S/reader/reviews/ is refused, put the whole review in your hand-back
+text instead.

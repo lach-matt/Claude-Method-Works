@@ -1,0 +1,14 @@
+J2_new_oldsettings_selftest 3000 PHIC_IRHO=r4 PHIC_DEEP=off PHIC_ADY=0 PHIC_STACKQ=0 PHIC_S2ROWS=0 -- new/phic.py --selftest
+J3_new_defaults_selftest 3000 -- new/phic.py --selftest
+J4a_u2_mu1 3000 -- t1w.py u2 1 3 r4,min out/J4a_u2_mu1.json thin,vc,t4
+J4b_b2_mu1 3000 -- t1w.py b2 1 3 r4,min out/J4b_b2_mu1.json thin,d00,d04,t4
+J5a_b2_s2none 3000 -- t1w.py b2 1 3 min out/J5a_b2_s2none.json d00,d01,d04 auto none
+J5b_b2_s2one 3000 -- t1w.py b2 1 3 min out/J5b_b2_s2one.json d00,d01,d04 auto 1
+J6_b2vc_fast 3000 -- t1w.py b2 case 4 r4 out/J6_b2vc_fast.json vc 2
+J7_b2vc_full 4500 -- t1w.py b2 case 4 r4 out/J7_b2vc_full.json vc off
+J8a_dump_adopt 3000 -- dump.py adopt out/J8a_adopt.npz
+J8b_dump_new_old 3000 PHIC_IRHO=r4 PHIC_DEEP=off PHIC_ADY=0 PHIC_STACKQ=0 PHIC_S2ROWS=0 -- dump.py new out/J8b_new_old.npz
+J9_counts 600 -- counts2.py
+J10_fix_selftest_new 3000 -- code_fix/phic.py --selftest
+J11_fix_selftest_old 3000 PHIC_IRHO=r4 PHIC_DEEP=off PHIC_ADY=0 PHIC_STACKQ=0 PHIC_S2ROWS=0 -- code_fix/phic.py --selftest
+J12_u2_mu1_min15 3000 -- t1w.py u2 1 3 min out/J12_u2_mu1_min15.json all

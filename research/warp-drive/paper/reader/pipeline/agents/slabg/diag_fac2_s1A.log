@@ -1,0 +1,31 @@
+S_M 292.9 s
+Om  log10(B_k / max_(t in I_k) T(t)): min +0.0000 median +0.0001 mean +0.0003 max +0.0040
+m   log10(B_k / max_(t in I_k) T(t)): min +0.0000 median +0.0004 mean +0.0006 max +0.0068
+X1  log10(B_k / max_(t in I_k) T(t)): min +0.0002 median +0.0018 mean +0.0021 max +0.0088
+Y1  log10(B_k / max_(t in I_k) T(t)): min +0.0007 median +0.0015 mean +0.0024 max +0.0106
+X2  log10(B_k / max_(t in I_k) T(t)): min +0.0005 median +0.0045 mean +0.0054 max +0.0136
+Y2  log10(B_k / max_(t in I_k) T(t)): min +0.0006 median +0.0099 mean +0.0150 max +0.0562
+Om  log10(max/min within slab): median 0.0001 mean 0.0003
+m   log10(max/min within slab): median 0.0019 mean 0.0046
+X1  log10(max/min within slab): median 0.0037 mean 0.0053
+Y1  log10(max/min within slab): median 0.0038 mean 0.0054
+X2  log10(max/min within slab): median 0.0039 mean 0.0063
+Y2  log10(max/min within slab): median 0.0027 mean 0.0037
+part A: total log10(sum B / sum T) +0.0528; share-weighted mean log10 ratio +0.0534
+  slab 192 [-2.320, -2.280] share 0.037 log10(B/T) +0.0480  per factor {'Om': 0.0013, 'm': 0.0028, 'X1': 0.0018, 'Y1': 0.0074}
+  slab 193 [-2.280, -2.240] share 0.044 log10(B/T) +0.0516  per factor {'Om': 0.004, 'm': 0.0035, 'X1': 0.0025, 'Y1': 0.0085}
+  slab 194 [-2.240, -2.200] share 0.050 log10(B/T) +0.0487  per factor {'Om': 0.0021, 'm': 0.0028, 'X1': 0.0037, 'Y1': 0.0079}
+  slab 195 [-2.200, -2.160] share 0.066 log10(B/T) +0.0737  per factor {'Om': 0.0026, 'm': 0.0049, 'X1': 0.0019, 'Y1': 0.0077}
+  slab 196 [-2.160, -2.120] share 0.091 log10(B/T) +0.0835  per factor {'Om': 0.0028, 'm': 0.0068, 'X1': 0.0014, 'Y1': 0.0096}
+  slab 197 [-2.120, -2.080] share 0.108 log10(B/T) +0.0723  per factor {'Om': 0.001, 'm': 0.0005, 'X1': 0.0023, 'Y1': 0.0092}
+  slab 198 [-2.080, -2.040] share 0.129 log10(B/T) +0.0774  per factor {'Om': 0.0027, 'm': 0.0025, 'X1': 0.0033, 'Y1': 0.0106}
+  slab 199 [-2.040, -2.000] share 0.136 log10(B/T) +0.0505  per factor {'Om': 0.0001, 'm': 0.0, 'X1': 0.0026, 'Y1': 0.0105}
+part B: total log10(sum B / sum T) +0.0961; share-weighted mean log10 ratio +0.0973
+  slab 192 [-2.320, -2.280] share 0.036 log10(B/T) +0.0882  per factor {'Om': 0.0013, 'm': 0.0028, 'X2': 0.0101, 'Y2': 0.039}
+  slab 193 [-2.280, -2.240] share 0.043 log10(B/T) +0.0967  per factor {'Om': 0.004, 'm': 0.0035, 'X2': 0.0108, 'Y2': 0.0464}
+  slab 194 [-2.240, -2.200] share 0.050 log10(B/T) +0.1034  per factor {'Om': 0.0021, 'm': 0.0028, 'X2': 0.0116, 'Y2': 0.0562}
+  slab 195 [-2.200, -2.160] share 0.065 log10(B/T) +0.1231  per factor {'Om': 0.0026, 'm': 0.0049, 'X2': 0.0093, 'Y2': 0.0491}
+  slab 196 [-2.160, -2.120] share 0.089 log10(B/T) +0.1303  per factor {'Om': 0.0028, 'm': 0.0068, 'X2': 0.0109, 'Y2': 0.0471}
+  slab 197 [-2.120, -2.080] share 0.107 log10(B/T) +0.1232  per factor {'Om': 0.001, 'm': 0.0005, 'X2': 0.0134, 'Y2': 0.0487}
+  slab 198 [-2.080, -2.040] share 0.127 log10(B/T) +0.1283  per factor {'Om': 0.0027, 'm': 0.0025, 'X2': 0.013, 'Y2': 0.0511}
+  slab 199 [-2.040, -2.000] share 0.134 log10(B/T) +0.1053  per factor {'Om': 0.0001, 'm': 0.0, 'X2': 0.0119, 'Y2': 0.0533}

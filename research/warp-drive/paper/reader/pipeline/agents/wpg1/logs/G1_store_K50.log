@@ -1,0 +1,6 @@
+G s1 used: 8586222425339459/73786976294838206464 = 0.00011636501258745998 (0x1.e811fb19ff643p-14) from /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpg1/data/s1_dump.json [sha256 9b9ca592090c2364, id 1a1d68d1ff6cb29c, source evaluator-dump]; equal to the dump's k_s1 0.00011636501258745998
+{"0": {"R": 6.562567295530492e+17, "R_hex": "0x1.236fc097cf02dp+59", "o": 17781347792.97808, "i": 2971312159.0296054, "nref": [450, 1454], "label": "FLOAT", "cells": 5615, "cpu": 238.732154294, "builds": 1195, "built_cells": 5615}}
+{"phi": {"R": 3.1304708044265036e+16, "R_hex": "0x1.bcdddd4b1a593p+54", "o": 844796862.9027592, "i": 145144926.16196737, "nref": [1319, 684], "label": "FLOAT", "cells": 6387, "cpu": 39.59443549500003, "builds": 193, "built_cells": 772}}
+{"r_w": {"0": {"R": 6.562567295530492e+17, "R_hex": "0x1.236fc097cf02dp+59", "o": 17781347792.97808, "i": 2971312159.0296054, "nref": [450, 1454], "label": "FLOAT", "cells": 5615, "cpu": 238.732154294, "builds": 1195, "built_cells": 5615}, "phi": {"R": 3.1304708044265036e+16, "R_hex": "0x1.bcdddd4b1a593p+54", "o": 844796862.9027592, "i": 145144926.16196737, "nref": [1319, 684], "label": "FLOAT", "cells": 6387, "cpu": 39.59443549500003, "builds": 193, "built_cells": 772}}, "cpu_total": 279.52246388400005, "VmHWM_MB": 351}
+rc 0
+Sun Dec 13 05:06:05 UTC 2026

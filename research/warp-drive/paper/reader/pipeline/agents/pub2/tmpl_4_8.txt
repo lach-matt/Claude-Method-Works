@@ -1,0 +1,157 @@
+## 4. Every site that quotes the upper bound or a changed number
+
+### 4.1 The upper bound and the chain (drafted in section 5)
+
+| site | block |
+|---|---|
+| chapters/00-front.md:37 | O1 (also the lower bound) |
+| chapters/01-introduction.md:155–156 | O2 (also the lower bound) |
+| chapters/03-theorems.md:318–319 | O3 |
+| chapters/90-scope.md:77–79 | O4 |
+| 71:23–28 and 33 (chapter summary) | M1 (also the lower bound), M2 |
+| 71:1497–1499 (thm:loss-d, last sentence of the statement) | M3 |
+| 71:1810 (rem:ec-lb-unbounded; h ≤ 4.48·10⁻²⁶ becomes h ≤ {g('H0')}) | M4 |
+| 71:2206–2215 rem:ec-upper-point; 2217–2242 rem:ec-upper-open | M5, M6 |
+| 71:2246–2263 sec:uc-close, opening paragraph | M7 (also the lower bound) |
+| 71:2559–2564 thm:uc-reduction (iii) | M8 |
+| 71:2662–2680 lem:uc-lambda; 2682–2700 lem:uc-n-iota; 2702–2738 prop:uc-explicit | M9, M10, M11 |
+| 71:2759–2796 thm:uc-integer (eq:uc-lower too), and the new prop:uc-dependence after it | M12 |
+| 71:2798–2823 rem:uc-missing; 4094–4112 sec:cs, opening | M13, M14 |
+| 71:4396–4398 and 4402–4406 lem:cs-fourier (b), proof (reality of Λ) | M15a, M15b |
+| 71:4417 lem:cs-levels (b); 4488–4492 lem:cs-iterations; 4524 and 4573 lem:cs-rest | M16, M17, M18, M19 |
+| 71:4592–4622 prop:cs-cstar, rem:cs-sharpness; 4635–4640 sec:cs-small notation (K̄ removed) | M20, M21 |
+| 71:4652–4683 lem:cs-sharp | M22 |
+| 71:4698–4700, 4715, 4769–4772, 4795, 4830–4842 lem:uc-small-orders (b), (e), proofs | M23a–e |
+| 71:4844–4862 rem:uc-small-reading | M24 |
+| 71:4876–4884, 4906–4920, 4922–4924 prop:uc-d-small and after | M25a–c |
+| 71:5122–5130 and 5209–5230 prop:uc-data-order (d) | M26a, M26b (also the lower bounds) |
+
+P-UB1's (not drafted here; they quote changed numbers): rem:gap-sums last sentence (71:169–170), the opening of sec:is,
+prop:is-lambda, thm:is-gap (with cor:is-lower), prop:is-count, rem:is-summary, def:uc-choice, lem:uc-admissible.
+Outside chapters/ (not part of the edition's text): PAPER.md (assembled; regenerate), STATUS.md and INTEGRATION.md
+(records of the old bound), proofs/P-TR.md (thm:tr-transfer (ii) quotes C_* = 6.4368·10³⁵, D_acc < 1.57157·10⁵⁰ and
+N_NM < 3.30029·10⁵¹; prop:tr-fail uses D_acc; its claim that N_Λ, k̄_0, J_*, η_0 do not move with h fails for the
+repaired Λ, whose generators 1 + 𝒵 move with h).
+
+### 4.2 The lower bounds: which change and which stay
+
+cor:is-lower holds at the computational point, for the index sets as constructed, at every admissible choice of the
+weights. Every site that quotes 1.2497·10²⁴, 2.624·10²⁵ (N_NM), 2.7493·10²⁵ (K) or 1.0078·10⁵¹ (K*) under those
+hypotheses takes the new bound (3R > 1.2250·10²⁷, N_NM > 2.5725·10²⁸, K > 22d > 2.695·10²⁸, K* > 9.684·10⁵⁶):
+
+| site (HEAD) | old | block |
+|---|---|---|
+| 00-front.md:37 | 1.2497 × 10²⁴ < d | O1 |
+| 01-introduction.md:155 | d > 1.2497 × 10²⁴ at every admissible choice, index sets as constructed | O2 |
+| 71:23–24 (summary) | larger than 1.2497 × 10²⁴ and 2.624 × 10²⁵ ([[cor:uc-two-offsets]]) | M1 |
+| 71:1491–1492 (thm:loss-d, closing paragraph) | the lower bound rises to 3R > 1.2497 × 10²⁴; (G) asks ε_K < μ_G | L2 |
+| 71:1814–1816 (rem:ec-lb-unbounded) | "The bound 1.2497·10²⁴ of [[cor:uc-two-offsets]] rests on …" | L3 |
+| 71:2263 area (sec:uc-close) | "against the lower bound 1.2497·10²⁴" | M7 |
+| 71:2566–2568 (thm:uc-reduction, closing) | raised to 3R > 1.2497·10²⁴ ([[cor:uc-two-offsets]]) | L4 |
+| 71:2797 eq:uc-lower and its proof (thm:uc-integer) | 3R > 1.2497·10²⁴, N_NM > 2.624·10²⁵ | M12 |
+| 71:5122–5130, 5209–5230 (prop:uc-data-order (d)) | K > 22d > 2.7493·10²⁵, 1.0078·10⁵¹ < K* | M26a, M26b |
+| 90-scope.md:73–74 | d > 1.2497 × 10²⁴ and N_NM > 2.624 × 10²⁵ | L5 |
+
+These stay, and why:
+
+- **cor:uc-two-offsets** (71:2368–2391: R > 4.1659·10²³, 1.2497·10²⁴, 2.624·10²⁵) and **rem:uc-offset-d0**: their
+  hypothesis is weaker (both offsets increments, at every admissible choice); the statements are true, and L3 now
+  names both bounds.
+- **thm:loss-d (ii)** (1.403·10²⁰, 2.946·10²¹), **prop:ec-delta-cap** (log₁₀ δ < −1.351·10²¹), **rem:ec-lb-conditions**
+  (1.4032·10²⁰), the summaries that quote them (71:21–23, 90:72–73, 03), and **rem:ec-lb-unbounded**'s 1.4032·10²⁰:
+  at the computational point but for every admissible choice and any index sets (only ε_K < ε_Υ), so cor:is-lower,
+  which assumes the index sets as constructed, does not apply.
+- **thm:ec-lb-proved, cor:ec-lb-delta, lem:ec-lb-gauge, lem:ec-lb-ind, lem:ec-lb-rounds** and every quote of them
+  (d > 3(1 − 2·10⁻⁵) max(g(z)⁻², (13γ_C/40)²), d > 2.2456 × 10⁹ z⁻²(1 + 25.15z)⁻², d > 0.3168 γ_C², N_NM >
+  4.7158 × 10¹⁰ z⁻²(1 + 25.15z)⁻², N_NM > 6.654 γ_C², the log₁₀ δ bounds; 00-front:31–35, 01:152–154, 03:313–316,
+  90:66–71, 71:13–21, rem:ec-lb-unbounded's 0.3168h⁻²): they hold at every point of the proved set with h ≤ 10⁻⁶,
+  not only at the computational point, so they stay as they are.
+- The lower bound 3R > {g('R3x')} at the choice itself (thm:uc-integer, rem:ec-upper-point) is unchanged.
+
+## 5. The main set of texts
+
+The rule of the numbers: every number below that depends on ε_K, ε_+ or N̄_Λ was produced by the evaluation step of
+section 3 at the inputs stated at the top of this file. Blocks M23d and M23e only rename k̄_0 to k̂_0 in two lines of
+lem:uc-small-orders that no other block touches.
+
+{main}
+
+## 6. The fallback set: retired
+
+The fallback set of the earlier versions (blocks F1–F9 and FO1–FO7, and a rule for the other blocks), which withdrew
+the upper bound in case no admissible choice were proved, is **retired** by the coordinator's decision: P-UB1 proves an
+admissible choice (proofs/P-UB1.md, its reader confirming it), and R-P-UB2 Major 2 found the set not usable as drafted
+(its rule left about twenty blocks citing P-UB1's results, some sentences false and some definitions dangling). Its
+texts are no longer part of this file; they remain in the history of this file (md5 69990efadbb064fb43ca5679c0b9d705
+and earlier).
+
+## 7. Checks (on scratch copies; nothing run in the repository)
+
+- **The formulas reproduce the old chain.** Evaluated at the old inputs (ε_K = 1.6416·10⁻¹⁴, ε_+ = 1.64160217·10⁻¹⁴,
+  N̄_Λ = 16,747,199,999,999, R_b = 61,038,200,000,000 as printed), they give exactly the printed N_ι, k̄_max, d_Φ, C_lev,
+  I_lev, I_base, X_12, T_12, the c_0 bound of eq:cs-cstar, R_base, 2R_base + 16, K̄, D_♭, D′_*, the integers of
+  prop:uc-d-small (b) and (c), D_acc = D_e + M_c C_*, and the first line below 1.2587·10²⁴ with windows below
+  4.30775·10²¹. So no formula of section 1.2 is misread from the chapter.
+- **Exact arithmetic.** Every value of section 3 and every number in the texts was computed with exact rationals; each
+  decimal is checked to bound its quantity in the stated direction (upper bounds strictly above, lower strictly below),
+  the floors L_<, ⌊(1 + ε_K)/Δβ_0⌋ by the printed integer products, the inequalities 2R_base + 16 < T_12,
+  X_12 > R_base + 22 (T_11 < T_12), k̂_0 + 5 < R_base, k̄ > {g('KBE')} with 48k̄ + 109 < {g('KBF')}k̄² (the exponents
+  derived from k̄), {g('RATIO')}·3R > D_e (the factor derived) and 0.3168h⁻² > D_NM at the printed h, the identity of
+  lem:uc-n-iota (branching on the parity of N̄_Λ; N̄_Λ is even, so the display uses N̄_Λ/2 times N̄_Λ + 1), the
+  identities C_* = 6N_ι + 3N̄_Λ + (seven numbers) and c_0-bound = 20,183 + 1,914 + T_11 + 2T_12 + 11 + d_Φ +
+  (N̄_Λ + 2)(d_Φ + 30), and Option L's 22 · 1.2250·10²⁷ = 2.695·10²⁸, (2.695·10²⁸)² = 7.263025·10⁵⁶,
+  (4/3) · 7.263025·10⁵⁶ > 9.684·10⁵⁶ and 21 · 1.2250·10²⁷ + 6 > 2.5725·10²⁸.
+- **prop:uc-dependence** is R-P-UB2's replacement text, checked: its new hypothesis 4k̄_max + 24 > I_base + 22,119 is
+  T_11 < T_12 (T_11 − T_12 = 20,183 + 1,914 + 22 + I_base − X_12 = I_base + 22,119 − 4k̄_max − 24); with it every order
+  of the smallness conditions under the reading of lem:uc-small-orders (d) is at most max(2R_base + 16, T_12 + 14,
+  C_lev + I_lev + R_base + 5), each term of which is at most D′_* = T_12 + 18 + 20,565,308,337L_< + (C_lev + I_lev −
+  9)L_> + 2R_base (L_> ≥ 1), so D_NM covers both readings without 2R_base + 16 < T_12; and "the hypotheses of
+  prop:ec-upper and of eq:ec-upper-counts hold with Δβ_0 := 0.999²ε_K" supplies the spacings the proof uses.
+- **Form.** Every new line is at most 121 characters both as written and with every label resolved to its number in
+  the merged assembly plus one character per label; no wrapped line starts with "+ ", "- ", "* ", "> ", "#", "=", "|"
+  or "− "; a number "a × 10ⁿ" is never split across lines; labels lowercase; no unfilled placeholder; each old text
+  occurs exactly once as whole lines.
+- **Scratch merge from a git archive of HEAD {HEADID}** (nothing run in the repository): P-UB1's 14 texts T1–T14
+  (located by their old texts) and the {rep['n_mine']} main blocks applied together, disjoint. Results:
+  lint --chapters: "{rep['lint_chapters']}";
+  assemble --check: "{rep['assemble_check']}";
+  assemble: "{rep['assemble']}";
+  lint --paper on the scratch PAPER.md: "{rep['lint_paper']}".
+- **Not checked here:** P-UB1's texts (sec:is, def:uc-choice, lem:uc-admissible, cor:is-lower) and their numbers; the
+  crosswalk rows (crosswalk/71-explicit-constants.tsv needs rows for prop:uc-dependence and eq:uc-levels and notes for
+  the blocks); the real PAPER.md (regenerate after the merge).
+
+## 8. What changed
+
+### 8.1 Since md5 69990efadbb064fb43ca5679c0b9d705 (the version read in R-P-UB2)
+
+1. **Major 1 (prop:uc-dependence, M12):** the statement and proof are R-P-UB2's replacement: the hypotheses now say that
+   the hypotheses of prop:ec-upper and eq:ec-upper-counts hold with Δβ_0 := 0.999²ε_K, Δτ_0 := 0.999ε_Υ; that
+   lem:uc-lambda (c) holds (not "(b) and (c)"); and that 4k̄_max + 24 > I_base + 22,119 (T_11 < T_12). The proof says
+   where the inequality is used and why D_NM covers both readings without 2R_base + 16 < T_12. M23c (lem:uc-small-orders
+   (e)) now ends "exceeds R_base + 22, so that also T_11 < T_12 in (d)" (the reader's optional change).
+2. **Major 2:** the fallback set is retired (section 6); every reference to it is removed from §§1.4, 4, 7.
+3. **minor 1 (M10):** N̄_Λ = 909,507,124,095,312 is even, so the display of lem:uc-n-iota now reads "where N̄_Λ/2 =
+   {g('NLHALF')}" and "4 · {g('NL')} + 765,000,816 · {g('NLHALF')} · {g('NLP1')} = N_ι"; the generator
+   branches on the parity. N_ι itself is unchanged.
+4. **Nits.** M3: no number "a × 10ⁿ" is split across lines (the wrapper keeps " × 10" together; M3 now ends "and N_NM at
+   most one below" / "1.59022 × 10⁵⁷."). M25a: "with D_NM := …" → "with D_NM = …". k̄_0 of lem:uc-small-orders (b),
+   (c) renamed k̂_0 (M23a, and the new rename blocks M23d, M23e for its proof lines at HEAD 4769–4772 and 4795). The
+   generator derives the exponents of M26b (k̄ > {g('KBE')}, {g('KBF')}) and the factor {g('RATIO')} of M5, M12 instead of
+   printing fixed ones. Header md5s are those of HEAD {HEADID}. The FO-nits are moot (fallback retired); no kept block
+   has the same defects.
+5. **Option L applied** (cor:is-lower confirmed and kept): M12's eq:uc-lower "3R > 1.2250·10²⁷, N_NM > 2.5725·10²⁸",
+   its proof "[[eq:uc-lower]] is [[cor:is-lower]]."; M7 "against the lower bound 1.2250·10²⁷ ([[cor:is-lower]])";
+   M26a/M26b "K > 22d > 2.695·10²⁸", "9.684·10⁵⁶ < K*(a, M, k1)", proof "(4/3) · 7.263025·10⁵⁶ > 9.684·10⁵⁶". New or
+   extended blocks for the other lower-bound sites (section 4.2): M1 now starts at 71:23 ("larger than 1.2250 × 10²⁷ and
+   2.5725 × 10²⁸ … ([[cor:is-lower]])"), O1 ("1.2250 × 10²⁷ < d"), O2 now 01:155–156 ("d > 1.2250 × 10²⁷ …
+   ([[cor:is-lower]])"), L2 (thm:loss-d: "(G) asks ε_K < μ_Z", "3R > 1.2250 × 10²⁷ ([[cor:is-lower]])"), L3
+   (rem:ec-lb-unbounded: both bounds named, the second also at h = 10⁻⁶), L4 (thm:uc-reduction, closing), L5 (90-scope:
+   "d > 1.2250 × 10²⁷ and N_NM > 2.5725 × 10²⁸ … ([[cor:is-lower]])").
+6. **Numbers:** unchanged except those Option L sets; the upper bounds are the same integers as in 69990efa.
+
+### 8.2 Before (eb5f55fc → 69990efa), in brief
+
+Final inputs of P-UB1 instead of R-V-I11's placeholders; the gap bound sharpened to 1.6747859·10⁻¹⁷; M6, M7, M8 state
+"(G) holds exactly for ε_K < μ_Z" ([[thm:is-gap]], [[eq:is-mu-z]]); M15a cites prop:is-lambda's "real part at most
+2.514 are real"; lines measured with labels resolved; FO4's indentation and a line starting with "− " fixed.

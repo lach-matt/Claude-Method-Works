@@ -1,0 +1,58 @@
+2026-12-12T03:47:01Z start (12797 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpz/run/vm.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpz/addq/wpdlike/wpd.py addq /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpz/run/pilot/s1x cplc /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpz/run/code/cplmod.py couplings
+extra cplc: 3 chunks written, 101.7 CPU-s
+[vm] VmHWM 639876 kB, CPU 101.9 s
+2026-12-12T03:49:43Z end rc=0
+2026-12-12T03:49:43Z start (12931 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpz/run/code/cplcheck.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpz/run/pilot/s1x cplc 2d86d7ddae457d524ffc2a8708bc6b09
+cplcheck s1x cplc: 3 chunks, 16 cells, 0 problems
+2026-12-12T03:49:43Z end rc=0
+2026-12-12T03:49:43Z start (12946 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpz/run/vm.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpz/addq/wpdlike/wpd.py addq /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpz/run/pilot/s1x cplb /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpz/run/code/cplmod.py bulk
+extra cplb: 3 chunks written, 7.2 CPU-s
+[vm] VmHWM 201676 kB, CPU 7.4 s
+2026-12-12T03:49:54Z end rc=0
+2026-12-12T03:49:54Z start (12959 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpz/run/code/cplcheck.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpz/run/pilot/s1x cplb 2d86d7ddae457d524ffc2a8708bc6b09
+cplcheck s1x cplb: 3 chunks, 16 cells, 0 problems
+2026-12-12T03:49:54Z end rc=0
+2026-12-12T03:49:54Z start (12962 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpz/run/vm.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpz/addq/wpdlike/wpd.py addq /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpz/run/pilot/s1x cpl /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpz/run/code/cplmod.py both
+extra cpl: 3 chunks written, 106.9 CPU-s
+[vm] VmHWM 647976 kB, CPU 107.2 s
+2026-12-12T03:53:01Z end rc=0
+2026-12-12T03:53:01Z start (12719 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpz/run/code/cplcheck.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpz/run/pilot/s1x cpl 2d86d7ddae457d524ffc2a8708bc6b09
+cplcheck s1x cpl: 3 chunks, 16 cells, 0 problems
+2026-12-12T03:53:01Z end rc=0
+2026-12-12T03:53:01Z start (12729 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpz/run/vm.py selftest.py
+PASS  frame: g(F_A, F_B) encloses eta_AB over a cell of half-width 2^-10
+PASS  negative control: f_1 scaled by 1 + 1e-6 no longer encloses eta
+PASS  containment: 20 coupling enclosures on the 2^-12 box hold mexact at its 27 points
+PASS  containment: 20 coupling enclosures on the 2^-16 box hold mexact at the centre
+PASS  negative control: enclosures lowered by 0.2 % (2^-12) / 0.05 % (2^-16) miss a point
+PASS  containment: 26 bulk / weight / scalar enclosures hold the independent float at 9 points
+PASS  negative control: the same enclosures moved 0.05 % inward miss the centre
+PASS  eigen bounds: gram_top, sym_top, opnorm_top above the sampled maxima of 5 random TMK matrices each
+PASS  negative control: the centre value alone is not an upper end over the cell
+PASS  eigen bounds: gram_top above the maximum of [[1, 0], [a d, 1/2]] (a = 0.5, 0.05), where off-diagonal radii decide
+PASS  negative control: 1 + a^2 (the bound the one-sided radius gives) is below that maximum
+PASS  rho cover: [rho_c - k, rho_c + k] covers rho over 5 cells (axis, interior, x = 0 faces) exactly
+PASS  negative control: k shrunk by 0.999 no longer covers
+PASS  isotony: cplc at level 1 of the fixture: child <= its raw end and <= the parent (>= for lower ends), 192 values
+PASS  isotony: cplb at level 1 of the fixture: child <= its raw end and <= the parent (>= for lower ends), 288 values
+PASS  isotony: cpl at level 1 of the fixture: child <= its raw end and <= the parent (>= for lower ends), 448 values
+PASS  negative control: a child raised above its parent is flagged
+PASS  intersection: min with the parent for upper ends, max for lower, +inf for a failed cell
+PASS  negative control: a parent sidecar written by another module md5 is refused (independent of wpd.py verify)
+PASS  negative control: a parent sidecar whose checksum does not match is refused
+PASS  negative control: the module refuses to run without WPCPL_RUN / WPCPL_NAME
+PASS  negative control: the module refuses a chunk whose cells lie in two elements
+PASS  binding: every sidecar names its chunk's sha256 and the chunk's cell ids (6 sidecars)
+PASS  negative control: a changed chunk is no longer bound
+PASS  cplcheck: cplc in the fixture: registered md5 = this module, every sidecar complete, bound, isotone
+PASS  cplcheck: cplb in the fixture: registered md5 = this module, every sidecar complete, bound, isotone
+PASS  cplcheck: cpl in the fixture: registered md5 = this module, every sidecar complete, bound, isotone
+PASS  negative control: cplcheck flags a sidecar (checksum rewritten) whose meta names another module md5, and its child above its parent
+PASS  negative control: cplcheck flags a registered md5 other than the one expected
+PASS  both (one pass) equals couplings and bulk run apart, 372 arrays compared exactly  [0 differ]
+PASS  K_rec^r (h = 0) closed form nondecreasing in a = |T|^-2 and b = 1/lambda_M on a 60 x 60 grid
+PASS  negative control: a form decreasing in b (sqrt(a^2 - ab + 4b^2) - b) is caught by the same check
+selftest: 32 checks, 0 failed
+[vm] VmHWM 305996 kB, CPU 34.9 s
+2026-12-12T03:53:55Z end rc=0
+2026-12-12T03:53:55Z fixchain done rc=0

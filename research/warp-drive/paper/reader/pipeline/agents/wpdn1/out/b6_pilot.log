@@ -1,0 +1,66 @@
+start Sun Dec 13 05:05:28 UTC 2026 avail 9376MB: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpdn1/code/b6.py --case /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/bsolv/s2A_dd/tab_30_z.pkl --layout pilot --dev /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpdn1/out/dev_s2_n9/x*.pkl --out /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpdn1/out/b6_pilot.json
+x 0.984808 eps0 1.43e-26 eps1 6.23e-25 dinv 1.43e-26 e2WUps 1.07e-25 K1f 0.0731 K1d 0.0731 Xi1p 9.15e-26 xi 8.75e-27
+x 0.866025 eps0 2.13e-26 eps1 9.72e-25 dinv 2.13e-26 e2WUps 2.22e-25 K1f 0.0731 K1d 0.0731 Xi1p 1.08e-25 xi 6.23e-27
+x 0.642788 eps0 2.36e-26 eps1 7.87e-25 dinv 2.36e-26 e2WUps 2.52e-25 K1f 0.0731 K1d 0.0731 Xi1p 1.42e-25 xi 1.36e-26
+x 0.342020 eps0 3.29e-26 eps1 1.44e-24 dinv 3.29e-26 e2WUps 4.97e-25 K1f 0.0731 K1d 0.0731 Xi1p 3.31e-25 xi 1.63e-26
+x 0.000000 eps0 1.80e-26 eps1 7.52e-25 dinv 1.80e-26 e2WUps 2.59e-25 K1f 0.0731 K1d 0.0731 Xi1p 2.57e-25 xi 8.29e-27
+x -0.342020 eps0 3.85e-26 eps1 1.19e-24 dinv 3.85e-26 e2WUps 4.35e-25 K1f 0.0731 K1d 0.0731 Xi1p 1.52e-25 xi 2.05e-26
+x -0.642788 eps0 1.64e-26 eps1 1.13e-24 dinv 1.64e-26 e2WUps 3.16e-25 K1f 0.0731 K1d 0.0731 Xi1p 1.20e-25 xi 8.70e-27
+x -0.866025 eps0 1.69e-26 eps1 7.57e-25 dinv 1.69e-26 e2WUps 2.08e-25 K1f 0.0731 K1d 0.0731 Xi1p 1.10e-25 xi 8.43e-27
+x -0.984808 eps0 1.05e-26 eps1 4.22e-25 dinv 1.05e-26 e2WUps 8.07e-26 K1f 0.0731 K1d 0.0731 Xi1p 9.65e-26 xi 3.04e-27
+{
+ "eps0": [
+  "[3.8456450e-26 +/- 1.16e-34]",
+  [
+   -0.3420201433256687,
+   3.4
+  ]
+ ],
+ "eps1": [
+  "[1.4424813e-24 +/- 3.40e-32]",
+  [
+   0.3420201433256687,
+   3.48
+  ]
+ ],
+ "dinv": [
+  "[3.8456450e-26 +/- 1.16e-34]",
+  [
+   -0.3420201433256687,
+   3.4
+  ]
+ ],
+ "e2WUps": [
+  "[4.9730929e-25 +/- 3.60e-33]",
+  [
+   0.3420201433256687,
+   3.48
+  ]
+ ],
+ "K1f": [
+  "[0.073148292 +/- 2.01e-10]",
+  [
+   0.984807753012208,
+   0.5
+  ]
+ ],
+ "K1d": [
+  "[0.073148292 +/- 2.01e-10]",
+  [
+   0.984807753012208,
+   0.5
+  ]
+ ],
+ "Xi1p": [
+  "[3.3100731e-25 +/- 2.35e-33]",
+  [
+   0.3420201433256687,
+   3.48
+  ]
+ ],
+ "xi_prime": "[2.0523821e-26 +/- 1.57e-36]",
+ "T_lhs_direct": "[7.9448714e-26 +/- 1.42e-34]"
+}
+rusage: exit 0 cpu_user 7.5 s cpu_sys 0.2 s maxrss 188 MB wall 61.8 s
+exit 0
+end Sun Dec 13 05:06:31 UTC 2026 wall 63 s

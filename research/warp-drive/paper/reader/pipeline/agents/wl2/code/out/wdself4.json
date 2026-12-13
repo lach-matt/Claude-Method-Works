@@ -1,0 +1,56 @@
+{
+ "leafown": {
+  "stub_R22_is_list_max": true,
+  "stub_R22Q_is_list_max": true,
+  "wpf_own": {
+   "s1": true,
+   "xpsi": true,
+   "xpsiq": true,
+   "b7_by_hand_equal": true,
+   "control_list_xpsi_b7_differs": 24921,
+   "b7_own_le_list_same_s1": true,
+   "b7_own_le_wpf": true,
+   "entry_factor_own": true,
+   "control_list_factor_cells": 660,
+   "ok": true
+  },
+  "wpe_own": {
+   "s1": true,
+   "xpsi": true,
+   "xpsiq": true,
+   "b7_by_hand_equal": true,
+   "control_list_xpsi_b7_differs": 24921,
+   "b7_own_le_list_same_s1": true,
+   "entry_factor_own": true,
+   "control_list_factor_cells": 660,
+   "ok": true
+  },
+  "rc7cr_own": {
+   "s1": true,
+   "xpsi": true,
+   "xpsiq": true,
+   "b7_by_hand_equal": true,
+   "control_list_xpsi_b7_differs": 24921,
+   "b7_own_le_list_same_s1": true,
+   "entry_factor_own": true,
+   "control_list_factor_cells": 661,
+   "leaf_is_record_row": true,
+   "ok": true
+  },
+  "rw1_own": {
+   "s1": true,
+   "xpsi": true,
+   "xpsiq": true,
+   "b7_by_hand_equal": true,
+   "control_list_xpsi_b7_differs": 24921,
+   "b7_own_le_list_same_s1": true,
+   "entry_factor_own": true,
+   "control_list_factor_cells": 662,
+   "leaf_is_record_row": true,
+   "ok": true
+  },
+  "ok": true,
+  "cpu_s": 88.2,
+  "VmHWM_MB": 473.15234375
+ }
+}

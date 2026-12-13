@@ -1,0 +1,18 @@
+case 1DA pieces 24 u from -10.0 to -2.0 mu 1/100000
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpdn0/code/b5.py", line 388, in <module>
+    main()
+    ~~~~^^
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpdn0/code/b5.py", line 363, in main
+    row = dict(u=P['u'], kind=P['kind'], e=[ex(e1), ex(e2), ex(e3), ex(e4), ex(e5)], eta=ex(etap),
+                                                                    ~~^^^^
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpdn0/code/b5.py", line 66, in ex
+    return tuple(int(q) for q in x.abs_upper().mid().man_exp())
+                                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "flint/types/arb.pyx", line 252, in flint.types.arb.arb.man_exp
+ValueError: man_exp requires an exact, finite value
+
+real	0m5.532s
+user	0m0.710s
+sys	0m0.057s
+exit 1

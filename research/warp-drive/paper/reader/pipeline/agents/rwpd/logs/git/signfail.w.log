@@ -1,0 +1,25 @@
+warning: remote HEAD refers to nonexistent ref, unable to checkout
+== move (signfail) with /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/w/run/wpd_run.sh
+error: 
+fatal: failed to write commit object
+nothing to commit?
+error: cannot rebase: Your index contains uncommitted changes.
+error: Please commit or stash them.
+error: cannot rebase: Your index contains uncommitted changes.
+error: Please commit or stash them.
+error: cannot rebase: Your index contains uncommitted changes.
+error: Please commit or stash them.
+error: cannot rebase: Your index contains uncommitted changes.
+error: Please commit or stash them.
+error: cannot rebase: Your index contains uncommitted changes.
+error: Please commit or stash them.
+push failed five times: the commit is in /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/git/signfail.w/t1/ckpt_clone; push it by hand
+rc=1
+== after
+clone objects: 42116 KB; alternates: /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/git/signfail.w/session/.git/objects
+worktree files: ./jets/t1/README.md ./jets/t1/config.json ./jets/t1/parts.sha256 ./jets/t1/verify.out ./jets/t1/wpd_t1.tar.part00 ./jets/t1/wpd_t1.tar.part01 ./jets/t1/wpd_t1.tar.part02 ./jets/t1/wpd_t1.tar.sha256 
+local parts left: parts.sha256 wpd_t1.tar.part00 wpd_t1.tar.part01 wpd_t1.tar.part02 wpd_t1.tar.sha256 
+origin head: 80e82ce B|3c224dd A|
+parts in origin head: 0
+big.bin in clone's own objects: packed
+167M	/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/git/signfail.w

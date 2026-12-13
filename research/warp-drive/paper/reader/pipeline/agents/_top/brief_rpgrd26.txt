@@ -1,0 +1,88 @@
+You are the independent reader of P-GRD26. It is a new section drafted for chapter 87 of the reader's edition of "Five-Dimensional Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes". You did not write it. Check it line by line, and try to break it.
+
+**Be sceptical.** The section is sec:tl5-hflambda, index Λ (Section 57.42). It sharpens round 25 (sec:tl5-hfomega, index Ω) in three ways, at both levels (N = 4 and N ≥ 6), and each is a place where a proof can go wrong:
+- **J:** the column of ∂_γ bounded through its Gram matrix. A 5 × 5 Gram matrix G_Λ = L_Λ L_Λᵀ in the scalar product of the weighted components of P₁ is claimed block diagonal, giving 𝔨_ℓ^Λ and 𝔨_dir^Λ = max(λ_Λ, λ_M⁻¹𝔨_γ) with λ_Λ the larger eigenvalue of a 2 × 2 matrix, the bound attained at each point, and 𝔨_dir^Λ ≤ 𝔨_dir.
+- **P and X, level four:** a split 𝒥_g² = 𝒟_g² + 𝒱_g² with 𝒟_g + ϖ₁^(1/2)𝒱_g ≤ (𝔨₂′ + ϖ₁𝔨₀^j)^(1/2)((1 − κκ′)ε_g)^(1/2), a new factor 𝔛^Λ₁, and a new condition "admissible in products" stated on the products 𝔛𝔜 and 𝔛𝔜′ rather than on 𝔜 and 𝔜′ separately. The theorem is claimed for every choice of options, with containment of round 25 for every choice and of round 24 (index Π) for a choice admissible in products.
+- **U, level six:** the range of υ widened from [1/7, 7] to [9 − √79, 7], through a new form of 𝔨_♯² and lem:tl5-hfr-low on the wider range. The writer says fourteen sites of [1/7, 7] in the chapter are each accounted for, none edited.
+
+Decide whether each of these is proved in the text, not just asserted.
+
+The working directory is /home/user/Claude-Method-Works/research/warp-drive/paper/reader/. The branch is ccr-af9edcf6-9a60sz, at HEAD f490cdae. Chapter 87 is chapters/87-ten-l5.md: md5 b6e4459e25082e3e641782b4d72aae68, 11,410 lines, unchanged since b5a3b43b. The writer quoted lines against 928c49a5, where chapter 87 is the same file. Use absolute paths.
+
+**Read.**
+- proofs/P-GRD26.md (md5 f180055a317339a37035d78d6727011b, 693 lines):
+  - chapter text at lines 1–301 (14 labels);
+  - ### Placement from 303;
+  - ### Comparison and the factors for the evaluation from 364;
+  - ### Crosswalk rows from 678.
+- notes/reports/P-GRD26.md: the writer's report (saved by the coordinator from the writer's hand-back).
+- notes/reports/SCOPE-K.md: the scope it follows (recommendations 1 to 3: K at level four D_A, J at both levels, U). The scope's evaluator is scratchpad/scopek/levelK.py (md5 c0793d46); the writer's copy is scratchpad/pgrd26/levelK.py (md5 df5cb01d, adds a diagnostic P10x block). The writer's records are in scratchpad/pgrd26/ (NOTES.md, runs.done, the .json and .log files). Read them only.
+- Chapter 87, in parts. Labels the section builds on, at this HEAD:
+  - lem:tl5-hfz-rec at 87:6581 (where 𝔨_♯ is defined);
+  - sec:tl5-hfr at 87:8404, lem:tl5-hfr-low at 87:8588;
+  - sec:tl5-hfj at 87:9079, lem:tl5-hfj-face at 87:9146 (the split is drawn from the proof of its part (a));
+  - sec:tl5-hfxi at 87:9897, lem:tl5-hfxi-theta at 87:10281;
+  - sec:tl5-hfpi at 87:10617: lem:tl5-hfpi-column at 10698 (𝔨_dir at 87:10718), lem:tl5-hfpi-words at 10772, lem:tl5-hfpi-c1 at 10816;
+  - sec:tl5-hfomega at 87:11022–11410: lem:tl5-hfomega-fam 11166, lem:tl5-hfomega-mixed 11221, def:tl5-hfomega-constants 11297, thm:tl5-hfomega4 11314, thm:tl5-hfomega 11355, rem:tl5-hfomega-what 11373. The new section extends these theorems.
+- notes/reviews/R-P-GRD25.md: the form of your review, and its finding n3 (the 𝔜 half of admissibility checked only in the evaluator's forms), which the writer says does not arise now.
+
+**Check every step, in particular:**
+1. **lem:tl5-hflambda-dir and eq:tl5-hflambda-kdir (J).**
+   - Derive the Gram matrix yourself from the definitions of P₁, the column of ∂_γ and lem:tl5-hfpi-column. Is it block diagonal, and are the blocks right?
+   - λ_Λ as the larger eigenvalue of |T|⁻²[[𝔨_γ, 1 − κ′/c], [1 − κ′/c, 𝔨̃_γ + |T|²𝔨_ℓ^Λ]]: check it symbolically, including signs and the factor |T|⁻².
+   - (a) attained at each point; (b) 𝔨_ℓ^Λ ≤ 𝔨_ℓ and 𝔨_dir^Λ ≤ 𝔨_dir, pointwise; (c) the words, c1, fam and mixed lemmas with 𝔨_dir^Λ, and the claim that everything formed with it falls while Σ^Π rises. Check that Σ^Π rising is the favourable direction at every site it enters, and that 𝔟_Π, s_Π and C_(1,ϱ)^Π move the right way.
+2. **lem:tl5-hflambda-split (X).** The identity 𝒥_g² = 𝒟_g² + 𝒱_g², the inequality from the proof of lem:tl5-hfj-face (a) and Cauchy–Schwarz in R², and the bound (𝔨₂′ + ϖ₁𝔨₀^j)^(1/2) ≤ 𝔨₂′^(1/2) + ϖ₁^(1/2)(𝔨₂^j)^(1/2) (note 𝔨₀^j against 𝔨₂^j).
+3. **lem:tl5-hflambda-mixed and eq:tl5-hflambda-factors (P, X).**
+   - (a) μ²𝔛₁ ≤ 𝔛^Λ₁ Y through 𝒱_g, and μ^(3/2)𝔜₁ ≤ 𝔜^Λ_(o,t)Y + 𝔜′_(o,t)ϱ + 𝔜″^u₁η₀ for every option.
+   - (b) Λ ≤ Ω for every choice; round-25-admissible choices and ∘ admissible in products; Λ ≤ Π for a choice admissible in products.
+   - **The central question:** the theorem is claimed for every choice of options. Does any step silently use the old factor-wise inequalities? Is "admissible in products" enough for S_M^Λ ≤ S_M^Π and 𝔯_M^Λ ≤ 𝔯_M^Π, given that a choice enters only through 𝔛₁𝔜₁ and 𝔛₁(𝔜′₁ϱ + 𝔜″₁η₀) with nonnegative coefficients (87:11241–11244, 7153–7156)? Check that claim at every site.
+4. **lem:tl5-hflambda-low (U).**
+   - υ_Λ = 9 − √79: where does it come from, and is it the exact end of the range the proof supports?
+   - (a) 𝔨_♯² = 5𝔨_tr² + 𝔥(3𝔥 + 3/√2 − 2)/(1 − 𝔥)²: derive it from lem:tl5-hfz-rec.
+   - (b) lem:tl5-hfr-low on [υ_Λ, 7]: redo its proof on the wider range.
+   - (c) the seven theorems on [υ_Λ, 7]. Grep every occurrence of 1/7 (and of υ's range) in chapter 87, and decide for each whether the widening is harmless there. The writer says there are fourteen.
+5. **def:tl5-hflambda-constants, thm:tl5-hflambda4, thm:tl5-hflambda, eq:tl5-hflambda-closing4 and eq:tl5-hflambda-closing.**
+   - Route (𝔰) at N = 4; either route and option at N ≥ 6.
+   - That the hypotheses of the Ω (and, for a choice admissible in products, Π) theorems imply theirs.
+   - Containment: Y_Λ ≤ Y_Ω and 𝔰_*^Λ ≤ 𝔰_*^Ω with the same choices; equality when 𝔨_dir and 𝔛^Ω₁ are taken.
+   - Monotonicity of every constant in its inputs.
+6. **rem:tl5-hflambda-what.** That it states exactly what is proved. In particular the carry-over of lem:tl5-hfxi-theta: (c) with s_Π formed with 𝔨_dir^Λ, (d) at level four for a choice admissible in products, (g) with [υ_Λ, 7]. Is it proved or asserted by analogy? If a gap is real, say so.
+7. **The Comparison.**
+   - Every figure, from the writer's records in scratchpad/pgrd26/.
+   - The switches SK_JNT, SK_X1=2, SK_YP, SK_YT and SK_ULO=0.11181: that each computes, or bounds from above, the text's constant, so the gains are not overstated. In particular that SK_ULO = 0.11181 ≥ 9 − √79 keeps the grid inside [υ_Λ, 7], and that the evaluator's 𝔛₁ is at least 𝔛^Λ.
+   - The new finding that U acts at level-six seed 2 D_A (+0.0038, the υ at the supremum moving from 0.155 to 0.11181): check it from the records.
+   - That the 𝔜′ test is in the text's forms, and whether the "admissible in products" figures really are figures of a choice admissible in products in the text's sense.
+   - Computed figures against deduced ones, and the "every supremum at one point" assumption.
+   - You may re-run one or two short cases to spot-check (each run takes 13–31 minutes), but this is not required.
+8. **Form.**
+   - Index Λ and the proof-local names. Check that no new symbol clashes with chapter 87 (Λ occurs on 143 lines there as background coefficients; the writer renamed λ̂, y₃/X³, a(X), L, G).
+   - Lines ≤ 121 characters, also after labels resolve. New lines ≤ 120. Labels lowercase.
+   - No wrapped line starts with "+ ", "- ", "* ", "> ", "#", "=" or "|".
+   - No file or program names, no code and no AI language in the chapter text.
+   - The Placement at the end of chapter 87 after rem:tl5-hfomega-what, with its pointer line, and the crosswalk rows.
+   - On a scratch tree from HEAD with the section merged, run:
+     - `python3 lint.py --chapters`
+     - `python3 assemble.py --check`
+     - the in-memory check, `python3 -c "import sys; sys.path.insert(0,'.'); import assemble as a, lint; n,l,p1=a.number(a.load()); f,c,o,p2=a.resolve(n,l); print(p1+p2, lint.report('PAPER.md', lint.scan_text('PAPER.md','\n'.join(f),assembled=True)))"`.
+
+     Build the scratch tree with `rm -rf DIR && mkdir -p DIR && git -C /home/user/Claude-Method-Works archive HEAD research/warp-drive/paper/reader | tar -x -C DIR`, with DIR under scratchpad/rpgrd26/. Never run plain assemble.py.
+
+**Output.**
+- Write the review to /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/reader/reviews/R-P-GRD26.md. If that write is refused, put the full review in your hand-back. Grade findings M, m or n.
+- If fixes are needed, give a tested fixed copy at scratchpad/rpgrd26/P-GRD26.fixed.md with its md5. "Tested" means lint, assemble --check and the in-memory check on a scratch tree with it merged. Keep the file's structure: chapter text, then ### Placement, ### Comparison and ### Crosswalk rows.
+- Give the verdict: CONFIRMED, CONFIRMED WITH THE FIXED COPY, or NOT CONFIRMED.
+
+**Rules.**
+- Edit no repository file and commit nothing. Never write in the repository root.
+- Do not read method/, drive/, extracted/ or recovered/.
+- Never use the Workflow tool, and spawn no subagents.
+- Computations:
+  - prefix each with `echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj;`;
+  - run at nice 19, single-threaded BLAS, one at a time;
+  - start a job only if `free -m` shows more than 4,000 MB available;
+  - keep each background command under 100 minutes, with an explicit timeout;
+  - keep a job under about 2 GB, since memory is shared (15 GB in all).
+- Never touch scratchpad/bsolv/, scratchpad/prodprep/, rig4l/, rig4l2/, rig5w/, scopel/, dzfix/, or the running solver_qd_fix, rule and other agents' processes. Kill only by exact PID, and only your own.
+- Refer to the author as they/them.
+
+Hand back with the verdict, the counts, a one-line summary of each finding, and the fixed copy's md5 if there is one.

@@ -1,0 +1,7 @@
+(F3_W) requires, and (H1), (H2) and (H4) are used only for solutions with y_σ ≤ 2A for all σ. By [[thm:tl5-wg]] (F4_W)
+the solution is a G-invariant vacuum metric in the wave gauge, and, where the hypotheses of [[thm:tl5-dn]] hold, that
+theorem puts it into the gauge of [[sec:cone-constraint]] on a region D′ whose loss against D̄ is the tilt plus an
+explicit multiple of the C²-distance of g to ĝ on the slice. For the problem of [[def:tl5-problem]] with u* < u₀ the
+data of the first stage of [[cor:tl5-cip-staged]] (a), with v* ≤ 7/2, are such data g_N, and
+[[cor:tl5-wg-data-first-stage]] gives data in the wave gauge for them under two explicit conditions on the background
+along N⁺.

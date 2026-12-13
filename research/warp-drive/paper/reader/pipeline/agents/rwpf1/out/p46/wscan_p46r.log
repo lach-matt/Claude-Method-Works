@@ -1,0 +1,21 @@
+wscan p46r start 2026-12-13T05:22:04Z; store /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpf1/store/p46; provider md5s {"wpfrun.py": "708dc04bc8179787e89485162629f7c5", "pb/portrun.py": "73617f076ad5cd0e4599156585d915a5", "pb/entry_pi2.py": "00cf51e51fca596e41db6b491f2a2199", "wpf.py": "4fd16db7850157e5f783616fa8306663", "code.md5": "1eed17529ea52e89d727bd8305c99c3a", "storeprov.py": "81e6e73f0442d92250f70f2fade41d7d", "sufix.py": "3e7c90d4d6b8363d788ce7a55320b3b9", "wscan.py": "39e1771d7d16070a6eb16a37ace7310c"}
+meta: s1 0.00011636501258745998 (the dump k_s1) store digest {'digest': '344387bc8e16e884f8307284a689ca71dad413441e782ebe15b2fa652cfcd080', 'n_files': 49, 'incomplete': 0}
+s1 0.000116365 x^psi 0.000660442 x^psi_q 0.0115641; providers: s1 FLOAT (the evaluator's s1 at the record leaf (k_s1; its letters use HMAX >= s1)); xpsi FLOAT (x R22 at the case's x); xpsiq FLOAT (1 - 1/fx = x R22T3); alphaA FLOAT (store /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpf1/store/p46 (production (1, D_A)), hybrid: stub where the store refuses); varpi FLOAT (store /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpf1/store/p46 (production (1, D_A)), hybrid: stub where the store refuses); aA1 FLOAT (store /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpf1/store/p46 (production (1, D_A)), hybrid: stub where the store refuses); aA7 FLOAT (store /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpf1/store/p46 (production (1, D_A)), hybrid: stub where the store refuses)
+C_(E,0)(y)^2 in [1.452883874713e-04, 1.452886536785e-04], C_(E,0)(y^h)^2 in [2.297315987662e-04, 2.297318724734e-04] (y0 = 1.000000e+10, y1 = 1.000000e+05, y0h = 1.000000e+08); 0s
+cover: 16384 cells, jets + tier2 + terms 384s; If max 0.07194, Ih max 0.07194; branch B (f) on 100.0% of cells; u0 (upper) min/median/max 1.12/1.62/2.07
+face tables: 169 candidate forms x (f, h), 256 slabs x 128 thresholds, 55s; 11 forms selected
+  refine 0: 16384 cells, 2 hot pieces, 5 hot cells, best piece bound exp(4.2542); 3s
+  refine 1: 16419 cells, 2 hot pieces, 5 hot cells, best piece bound exp(4.2284); 9s
+  refine 2: 16454 cells, 2 hot pieces, 45 hot cells, best piece bound exp(4.2072); 16s
+  refine 3: 16753 cells, 2 hot pieces, 173 hot cells, best piece bound exp(4.1869); 32s
+  refine 4: 17906 cells, 2 hot pieces, 1030 hot cells, best piece bound exp(4.1743); 75s
+  refine 5: 24928 cells, 2 hot pieces, 6110 hot cells, best piece bound exp(4.1707); 288s
+  refined face tables: 24928 cover cells, 293s
+Pi face tables (C_1^Pi n = 1 and Gamma at u0): 24928 cover cells, s_u = 0.125, 725s; status FLOAT
+EntryAleph built: 24928 cover cells, su (old tables) 0.125, cpu 209s, wall 1476s, VmHWM 434 MB
+bracket (b7, k_dir^Lambda) at s_u = 2: max log10 0.4512; 49 cover cells within 0.3 decades (the seam set)
+ported tables: 11 forms, s_u 0.125 (k_dir) / 0.125 (k_dir^Lambda in the u1 rule), Sigma^Pi proved on 70.0% (k_dir) / 70.0% (k_dir^Lambda) of 24928 cover cells; 12s
+RW_DIAG v2: with varpi lower clamped at 0, Sigma^Pi on 1.0000 of cover cells (served 1.0000, stub 1.0000); unclamped 0.6999
+RW_DIAG /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpf1/out/p46/diag_p46.npz: 24928 cover cells; inL 0.6999; stub share alphaA 1.0000 varpi 0.6999; inL on served nan, on stub 0.6999
+cand auto: su2 0.125 W 2961881928539.079101562 (log10 12.471568) at [[-0.0539, -0.0234], [0.875, 0.9375], [0.8125, 0.875]] seam False; W_seam 66033557027.69955 W_off 2961881928539.079; CrL2 max 0.002017; inL 0.700; cpu 6.7s
+DONE wscan p46r cpu 215s (build 209s) wall 1523s VmHWM 449 MB

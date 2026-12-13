@@ -1,0 +1,13 @@
+h⁻¹Im⟨P_hω, a²L_hω⟩ = ⟨𝒞ω, ω⟩ − h⁻¹‖aL_hω‖². The principal symbol of 𝒞 is aT_(G,da,ℓ) − a²E in the notation of
+[Hin26a, (5.61)], since H_Ga = 2g⁻¹(ζ, da). This leads to the decomposition [Hin26a, (5.71)], whose derivation only
+expands (i/2)(□_h*bL_h − L_h*b□_h) in local coordinates with b = a². Then a da is [Hin26a, (5.72)], and the weight
+identity [Hin26a, (5.73)] holds: aT_(G,−da,ℓ) = ρ_sf⁴T_(ρ_sf⁻²G, −a da, ρ_sf⁻²ℓ), by bilinearity, free of the dimension.
+
+−a da is past timelike for 𝔛 large, since dτ is past timelike with r²g⁻¹(dτ, dτ) ≤ −¾ ([[lem:iv5-0-3]] (b)) and the
+δ(r − r_♯)-part of −a da is a positive multiple of −dr, past timelike ([[lem:iv5-0-3]] (c)). So [Hin26a, Corollary
+5.15] is integrated over {r ≥ r_♯, 0 ≤ τ ≤ T_0} twice: with dτ and φ² = 𝔛a² + ρ_sf^(−2α_sf−4)e^(−2𝔛τ)δ(T_0 − τ), and
+with −dr and φ² = ρ_sf^(−2α_sf−4)e^(−2𝔛τ)δ(r − r_♯). Here the level sets of τ carry r⁴|dr d𝑔̸|,
+which tensored with |dτ| is |dg| ([[lem:iv5-0-2]] (b)). This gives [Hin26a, (5.74)].
+
+The other terms of [Hin26a, (5.71)] carry the total weight ρ_sf⁴ of ∇*T∇ and are bounded by [Hin26a, (5.75)] and its
+companions. The left side

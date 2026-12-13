@@ -1,0 +1,52 @@
+# WP-DN2 code.md5, written 2026-12-13T07:39Z. Code files, then small result files and inputs held here.
+# code
+bdaf26878e2829eed7a28d3635f8df67  assemble.py
+a135a89cb83e2ce1eaaa5cc3f1b5e60e  cheb.py
+9ac60ef34380606ee4e3d5c7c494bf3b  devr.py
+ee5fc3888daa8053e194d0d196945bbb  ghatr.py
+7bc9ec5b3014f0cb29018c1bc44fe315  norms.py
+5c88bf1e6aa368cea7d5d87e1a015fef  rusage.py
+46c0a53bb93951c08c4dfe0376161425  t_cmp.py
+7c84bba8134004742cbe956b0fb8b4e2  t_dbg.py
+930cb58db53db8c69b3cb374a8f2e4d0  t_dbg2.py
+b22f2f616519d19fc9bdc13bb9163839  t_dbg3.py
+3fa6729d2bf8a303fce8e63c1776abf5  t_rem.py
+e0823486d6e23df0adf2e4cba393d33e  xj.py
+32b51ae2b0caf735415e177d377aef17  job.sh
+fbed6588134a5691522c3492a55a7b9b  ext/seed.py
+cef827062e67b60107eeea80fefceb6a  base.code_fix.md5
+a35dafbb91abded61049ab232be961f5  base/assemble.py
+f98193ed7d88f63e2bd1c58a42cae92b  base/b6.py
+f1184c88ede68188355c0c550f755620  base/b7.py
+86552016488bc4cdb29bf05c6a3582d0  base/bind.py
+817e583518f451623143ce4d944274e4  base/conv_s2.sh
+7112c01a7184e19424568d3ab09090ec  base/dev_n1.py
+94e009fad055538f4b446ab875b6969b  base/dev_selftest.py
+36fcd8d7dea100618a61d23ecd5f1388  base/ghat.py
+52236ed3b19810e812a41c2983148546  base/job.sh
+fb9e5ada408769ec7e80b062d511e73a  base/ricci_sym.py
+92fa1e781bd97960c6e8092466e60969  base/run_case.sh
+8d6eb697b5c61257cdbc0bc8f5051b70  base/run_dev.py
+5c88bf1e6aa368cea7d5d87e1a015fef  base/rusage.py
+203220ddca4221bf073e34a61e57f27b  base/slice_dev.sh
+afc887d239bc68c3ebbd6823c8672037  base/xi_tan.py
+e61673ec81a6151e519354c57a1c4273  base/xjet.py
+# equations and hat prep (large, listed for binding)
+69a5702330dba6d11cff3914cfff72a8  code/ricci_sym.pkl
+a22e722f49eb262812875417780dca6b  out/hat/prep_1A.pkl
+# small results
+f8e940931cc2f6bbfe8935f64dab5c50  out/hat/prep_1A.log
+72eff1afacf35ca073bf6a67134ebc06  out/test/box0.json
+a5c0dafd362f1700276513eacd384e87  out/test/box0.log
+07752919a86a16b81449d22617f31800  out/test/node95_short.json
+6ba36177fdf73b6cdfa72c4286c07a1b  out/test/node95_short.log
+dd8e29990455edbfa2ce083506aa7f02  out/test/t_cmp.log
+a63501d9f2154d87399defcf5da37bb6  out/test/t_dbg.log
+de51238665759b6652b7f011f4d68167  out/test/t_dbg2.log
+0e6ae419c1e70c2c1dbff7aa096211be  out/test/t_dbg3.log
+14c7a71940552d56499dca5779bda02f  out/test/t_rem.log
+9d56c2f322b0b3a63d3455bd05ac73fc  out/slice/node_190_095.log
+# notes and report
+3cf822984a771bd20855498877a93e2e  NOTES.md
+07ac68dd03c5d7a85ca50b05aa9b8a55  NOTES-RESUME.md
+bfdb38b58502401bf4c8ff73c117cdba  ../reader/reports/WP-DN2.md

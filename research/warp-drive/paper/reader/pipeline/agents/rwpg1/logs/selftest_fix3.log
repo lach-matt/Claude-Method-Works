@@ -1,0 +1,22 @@
+PASS   S0_text {"failures": [], "md5": "102eaeba528380ac7603eeddbef2c08b"}
+PASS   S1_c {"maxrel": 0.0}
+PASS   S2_T_eq_2sqrtc_Om {"maxrel": 2.444613388248586e-16, "note": "|T| = 2 sqrt(c) Om (87:4562); nX = the evaluator |T|"}
+PASS   S3_weights_seedR {"zlb_maxrel": 5.771787648363121e-16, "zl_maxrel": 2.1377660846443357e-16}
+PASS   S4_weights_box {"points": 200000, "misses": 0}
+PASS   S5_cover {"volume": 3.906339840577857, "rect": 3.9064272805330984, "deficit_rel": 2.2383612688001905e-05, "tstar": -0.02339317986672543, "points": 20000, "uncovered": 0, "uncovered_inside_Dkappa": 0, "max_boxes_per_point": 1, "note": "D^kappa is the rectangle clipped by the tau half-planes (slabg.Domain.poly
+PASS   S6_portb_at_nodes {"nodes": 13320, "nT_in": 1.0, "zfr_up_ge": 1.0, "kap0_up_ge": 1.0, "kap0_margin_dec_median": 0.005490467221524993}
+PASS   S7_port_nodes {"f0_maxrel": 3.327698714038798e-16, "f1_maxrel": 2.1739034912231013e-16, "branch_test_min": 36.519357439521166, "j_maxrel": 4.811213846649277e-16, "note": "fpoint/fjpoint, the float twins, not fport: f0, f1 only reproduce the inputs backed out of them (consistency); j-forms with n = min(zb/c, 1) ag
+PASS   S8_m1_cells_ge_eval {"cells": 555, "dropped_outside_Dkappa": 45, "x_nodes": 15, "per": {"f2o": {"ge": 1.0, "dec_median": 0.0006306012585415526, "dec_max": 0.009418593834411492}, "f2i": {"ge": 1.0, "dec_median": 0.000630901115161387, "dec_max": 0.00941928222807233}, "zfr": {"ge": 1.0, "dec_median": 0.024272499249319183,
+PASS   S8b_m1_box_lookup {"cells": 40, "cells_meeting_several_boxes": 40, "point_x_pairs": 14400, "misses": {"kap": 0, "nTu": 0, "nTl": 0, "zfr": 0}}
+PASS   S9_monotone {"child_minus_parent_max": 0.0, "port_monotone": true}
+PASS   S10_C0_producer {"boxes": 12, "node_box_pairs": 43, "min_margin": 0.03625894817130246, "looseness_median": 1.9740435869108381, "looseness_max": 5.945684425066365, "cpu": 1.603464196000001, "cpu_per_box": 0.1336220163333334, "C1_over_C0_max": 1.031571616811423, "frame_dev_max": 0.0017848738025083657}
+PASS   S11_port_exact {"points": 3200, "misses": {"f0": 0, "f1": 0, "f2": 0, "f2o": 0, "f2i": 0, "f2oj": 0, "f2ij": 0}, "branch_misses": 0, "first_miss": null, "branch_counts": {"-1": 2, "0": 337, "1": 61}, "dominated": 255}
+PASS   NC1p_port_f0_without_1_over_c {"passed_when_it_must_fail": false}
+PASS   NC5_m1_nT_up_reduced_by_min {"passed_when_it_must_fail": false}
+PASS   NC6_m1_meet_without_t_margin {"passed_when_it_must_fail": false}
+PASS   NC1d_dump_f0_without_1_over_c {"passed_when_it_must_fail": false}
+PASS   NC2_m1_with_low_nT {"passed_when_it_must_fail": false}
+PASS   NC3_j_with_n_half {"passed_when_it_must_fail": false}
+PASS   NC4_other_weight_par {"passed_when_it_must_fail": false}
+ALL PASS cpu 16.9
+rc=0

@@ -1,0 +1,19 @@
+2026-12-12T02:50:17Z start (12728 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpl/orig/vm.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpl/addq/refuse.py
+fixed: engine record differs           2367c21d rc=1  config.json unchanged  extras=['cpl']  sidecars=6  | cplmod: prodbg.py here has md5 0cb8e30eaf989b55a3b7b0cb1e7dcd11, the store records 00000000000000000000000000000000
+fixed: WPCPL_NAME differs from NAME    2367c21d rc=1  config.json unchanged  extras=['cpl']  sidecars=6  | cplmod: WPCPL_NAME=cplx but addq is adding cpl
+fixed: WPCPL_RUN differs from RUN      2367c21d rc=1  config.json unchanged  extras=['cpl']  sidecars=6  | cplmod: WPCPL_RUN=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpl/addq/s1x_fresh but addq is addin
+fixed: no environment                  2367c21d rc=1  config.json unchanged  extras=['cpl']  sidecars=6  | cplmod: set WPCPL_RUN to the store and WPCPL_NAME to the addq NAME (child-parent intersection)
+original: WPCPL_RUN differs from RUN   9b03fb52 rc=0  config.json CHANGED  extras=['cpl']  sidecars=6  | 
+original: no environment               9b03fb52 rc=0  config.json CHANGED  extras=['cpl']  sidecars=6  | 
+[vm] VmHWM 16628 kB, CPU 0.1 s
+2026-12-12T02:50:20Z end rc=0
+--- rerun 2026-12-12T02:50:40Z
+2026-12-12T02:50:40Z start (12859 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpl/orig/vm.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpl/addq/refuse.py
+fixed: engine record differs           2367c21d rc=1  config.json unchanged  extras=[]  sidecars=0  | cplmod: prodbg.py here has md5 0cb8e30eaf989b55a3b7b0cb1e7dcd11, the store records 00000000000000000000000000000000
+fixed: WPCPL_NAME differs from NAME    2367c21d rc=1  config.json unchanged  extras=[]  sidecars=0  | cplmod: WPCPL_NAME=cplx but addq is adding cpl
+fixed: WPCPL_RUN differs from RUN      2367c21d rc=1  config.json unchanged  extras=[]  sidecars=0  | cplmod: WPCPL_RUN=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpl/addq/s1x_clean but addq is addin
+fixed: no environment                  2367c21d rc=1  config.json unchanged  extras=[]  sidecars=0  | cplmod: set WPCPL_RUN to the store and WPCPL_NAME to the addq NAME (child-parent intersection)
+original: WPCPL_RUN differs from RUN   9b03fb52 rc=1  config.json CHANGED  extras=['cpl']  sidecars=0  | cplmod: WPCPL_NAME=cpl is not the extra being added to /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rw
+original: no environment               9b03fb52 rc=1  config.json CHANGED  extras=['cpl']  sidecars=0  | cplmod: set WPCPL_RUN to the store and WPCPL_NAME to the addq NAME (child-parent intersection)
+[vm] VmHWM 16648 kB, CPU 0.0 s
+2026-12-12T02:50:42Z end rc=0

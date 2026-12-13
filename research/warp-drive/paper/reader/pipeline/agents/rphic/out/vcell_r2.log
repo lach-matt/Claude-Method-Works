@@ -1,0 +1,15 @@
+== v2_S210_0 cell [[0.9375, 1.0], [-1.0, -0.9375], [-0.25, -0.1875]] u [-1.1151010716126162, -1.1] v [0.5, 0.59375]
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rphic/code/fl/gres5.py:433: RuntimeWarning: All-NaN slice encountered
+  [round(float(np.log10(np.nanmax(g1[v + '_Gmax'][:4]))), 3) for v in ('v0', 'v1', 'v2', 'v3', 'v4', 'v5')]), flush=True)
+gres5 cell 0: 184 s
+  gres 184 s, nodes in element 9
+  phic mu 1 nb 4: 66 s [44.81788947168428, 136.803460469131, 371.9062082409052, 1603.9671198413762] [44.81788947168428, 182.34454821519626, 806.0861249875777, 4288.301812030513]
+  phic mu 3e-06 nb 4: 455 s [44.81788947168435, 133.77326464450906, 267.6906241453119, 545.9740202710408, 1093.5283277985047] [44.81788947168435, 174.36391499190344, 538.5850293213277, 1655.3498856472195, 5163.051432551574]
+== v2_S201_1 cell [[-0.4913167357444763, -0.4288167357444763], [0.4375, 0.5625], [0.5, 0.625]] u [-3.865551878292539, -3.4896571038343516] v [2.65625, 2.84375]
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rphic/code/fl/gres5.py:433: RuntimeWarning: All-NaN slice encountered
+  [round(float(np.log10(np.nanmax(g1[v + '_Gmax'][:4]))), 3) for v in ('v0', 'v1', 'v2', 'v3', 'v4', 'v5')]), flush=True)
+gres5 cell 0: 183 s
+  gres 183 s, nodes in element 9
+  phic mu 1 nb 4: 64 s [0.062446605718021964, 0.3504864648095091, 0.97845152181534, 4.335046276406254] [0.062446605718021964, 0.4500292988462642, 2.204384447543217, 15.409359774055552]
+RUSAGE cpu 317.8 s wall 952.4 s maxrss 1155 MB
+EXIT 0 after 952 s

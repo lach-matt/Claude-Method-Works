@@ -1,0 +1,42 @@
+grid (p_xi 6, p_v 9, M 12) built in 0.0 s
+data on N1: 3 rows in 0.0 s
+  cell (0,0) max|r| per outer step: 1.62e-02 1.85e-05 3.70e-07 2.96e-10
+seg 0 diag 0 cells 1: setup 0.0 s, total 0.3 s wall, 0.3 s cpu; per node: 265 us cpu for (N_o, N_i) = (4, 6) [1 threads]
+  so far: c_P = 58.3 us cpu per node per evaluation of P (320-bit), c_I = 0.82 us cpu per node per inner sweep (binary64)
+  cell (0,1) max|r| per outer step: 1.24e-03 3.09e-05 5.65e-06 1.95e-08
+  cell (1,0) max|r| per outer step: 2.98e-02 6.16e-05 2.24e-06 3.35e-09
+seg 0 diag 1 cells 2: setup 0.1 s, total 0.6 s wall, 0.6 s cpu; per node: 286 us cpu for (N_o, N_i) = (4, 6) [1 threads]
+  so far: c_P = 61.8 us cpu per node per evaluation of P (320-bit), c_I = 0.82 us cpu per node per inner sweep (binary64)
+  cell (0,2) max|r| per outer step: 1.30e-04 4.22e-06 3.02e-07 4.16e-10
+  cell (1,1) max|r| per outer step: 2.12e-03 1.83e-05 1.07e-06 1.33e-07
+seg 0 diag 2 cells 2: setup 0.1 s, total 0.6 s wall, 0.6 s cpu; per node: 283 us cpu for (N_o, N_i) = (4, 6) [1 threads]
+  so far: c_P = 62.4 us cpu per node per evaluation of P (320-bit), c_I = 0.82 us cpu per node per inner sweep (binary64)
+  cell (1,2) max|r| per outer step: 2.42e-04 3.01e-06 1.49e-06 9.14e-10
+seg 0 diag 3 cells 1: setup 0.0 s, total 0.3 s wall, 0.3 s cpu; per node: 292 us cpu for (N_o, N_i) = (4, 6) [1 threads]
+  so far: c_P = 62.8 us cpu per node per evaluation of P (320-bit), c_I = 0.83 us cpu per node per inner sweep (binary64)
+hand-off of segment 0: digest deec6b14437b8403880a512c0796d48907908f6bd97d57bd358ce9e910aad8a6 (canonical string 149854 bytes; stored 62834 bytes)
+segment 0 done: 6 cells in 1.9 s; element file 306547 bytes
+grid (p_xi 6, p_v 9, M 14) built in 0.0 s
+  cell (2,0) max|r| per outer step: 4.85e-02 1.78e-04 3.62e-07 3.64e-09
+seg 1 diag 0 cells 1: setup 0.1 s, total 0.4 s wall, 0.3 s cpu; per node: 284 us cpu for (N_o, N_i) = (4, 6) [1 threads]
+  so far: c_P = 62.9 us cpu per node per evaluation of P (320-bit), c_I = 0.83 us cpu per node per inner sweep (binary64)
+  cell (2,1) max|r| per outer step: 3.26e-03 6.12e-05 1.57e-05 5.97e-07
+seg 1 diag 1 cells 1: setup 0.0 s, total 0.4 s wall, 0.4 s cpu; per node: 295 us cpu for (N_o, N_i) = (4, 6) [1 threads]
+  so far: c_P = 63.3 us cpu per node per evaluation of P (320-bit), c_I = 0.83 us cpu per node per inner sweep (binary64)
+  cell (2,2) max|r| per outer step: 6.09e-04 1.46e-05 2.59e-06 4.16e-08
+seg 1 diag 2 cells 1: setup 0.0 s, total 0.4 s wall, 0.4 s cpu; per node: 297 us cpu for (N_o, N_i) = (4, 6) [1 threads]
+  so far: c_P = 63.6 us cpu per node per evaluation of P (320-bit), c_I = 0.83 us cpu per node per inner sweep (binary64)
+hand-off of segment 1: digest 417d38d6d2d029544cfa4c4c02f6df55b371676c105e0dad9812be91c8a5dabb (canonical string 173330 bytes; stored 72550 bytes)
+segment 1 done: 3 cells in 1.1 s; element file 90543 bytes
+grid (p_xi 6, p_v 9, M 16) built in 0.0 s
+  cell (3,0) max|r| per outer step: 6.83e-02 3.91e-04 7.79e-07 9.67e-08
+seg 2 diag 0 cells 1: setup 0.0 s, total 0.4 s wall, 0.4 s cpu; per node: 288 us cpu for (N_o, N_i) = (4, 6) [1 threads]
+  so far: c_P = 63.7 us cpu per node per evaluation of P (320-bit), c_I = 0.84 us cpu per node per inner sweep (binary64)
+  cell (3,1) max|r| per outer step: 5.18e-03 1.77e-04 7.31e-05 1.32e-05
+seg 2 diag 1 cells 1: setup 0.0 s, total 0.4 s wall, 0.4 s cpu; per node: 295 us cpu for (N_o, N_i) = (4, 6) [1 threads]
+  so far: c_P = 64.0 us cpu per node per evaluation of P (320-bit), c_I = 0.84 us cpu per node per inner sweep (binary64)
+  cell (3,2) max|r| per outer step: 1.28e-03 3.88e-04 2.39e-04 2.86e-05
+seg 2 diag 2 cells 1: setup 0.0 s, total 0.4 s wall, 0.4 s cpu; per node: 307 us cpu for (N_o, N_i) = (4, 6) [1 threads]
+  so far: c_P = 64.3 us cpu per node per evaluation of P (320-bit), c_I = 0.86 us cpu per node per inner sweep (binary64)
+hand-off of segment 2: digest c7a43228b6167f1b9b0ab3fbe6047df1de970f7073bbe5d9ff354ff0ec976f87 (canonical string 196705 bytes; stored 82389 bytes)
+segment 2 done: 3 cells in 1.2 s; element file 144853 bytes

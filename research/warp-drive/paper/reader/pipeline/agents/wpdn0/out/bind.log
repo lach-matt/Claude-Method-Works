@@ -1,0 +1,43 @@
+b2_1DA.pkl         904c057a  case pkl  case_1DA.pkl     750a658f7d0aa993ce836d1a6ad7dd92 MATCH
+b2_1DA.pkl         904c057a  source    (production)     a9c98c1523842281c351d7647805a5c0 
+b2_pilot.pkl       51cb50d1  case pkl  case_pilot.pkl   b3a4c01f87b6d93f037c1087ef665e6d MATCH
+b2_pilot.pkl       51cb50d1  source    (production)     8b1fa491b49e873acbad1f6ab17f2f5a 
+b3_1DA.pkl         291d7e28  case pkl  case_1DA.pkl     750a658f7d0aa993ce836d1a6ad7dd92 MATCH
+b3_1DA.pkl         291d7e28  source    (production)     a9c98c1523842281c351d7647805a5c0 
+b3_1DA.pkl         291d7e28  code      b3.py            1e506629600d1c5da508f59ec4dea219 MATCH
+b3_1DA.pkl         291d7e28  code      gen_n0.py        3e2cce72ec3e7de5d3b2ba87d25530b5 MATCH
+b3_1DA.pkl         291d7e28  code      gen_u.py         eeeba6e07c6292791b5e507ccc5acc95 MATCH
+b3_1DA.pkl         291d7e28  code      seed.py          fbed6588134a5691522c3492a55a7b9b MATCH
+b3_1DA.pkl         291d7e28  code      tm.py            884270b4600a693b952843d370e45b56 MATCH
+b3_pilot.pkl       5b62f3bd  case pkl  case_pilot.pkl   b3a4c01f87b6d93f037c1087ef665e6d MATCH
+b3_pilot.pkl       5b62f3bd  source    (production)     8b1fa491b49e873acbad1f6ab17f2f5a 
+b3_pilot.pkl       5b62f3bd  code      b3.py            1e506629600d1c5da508f59ec4dea219 MATCH
+b3_pilot.pkl       5b62f3bd  code      gen_n0.py        3e2cce72ec3e7de5d3b2ba87d25530b5 MATCH
+b3_pilot.pkl       5b62f3bd  code      gen_u.py         eeeba6e07c6292791b5e507ccc5acc95 MATCH
+b3_pilot.pkl       5b62f3bd  code      seed.py          fbed6588134a5691522c3492a55a7b9b MATCH
+b3_pilot.pkl       5b62f3bd  code      tm.py            884270b4600a693b952843d370e45b56 MATCH
+b5_1DA.pkl         f001bf04  b3        b3_1DA.pkl       291d7e289c8e95cbca4b7386122e741b MATCH
+b5_1DA.pkl         f001bf04  b2        b2_1DA.pkl       904c057a5851cdbdb1f1ca90cf47d525 MATCH
+b5_1DA.pkl         f001bf04  source    (production)     a9c98c1523842281c351d7647805a5c0 
+b5_1DA.pkl         f001bf04  code      gen_n0.py        3e2cce72ec3e7de5d3b2ba87d25530b5 MATCH
+b5_1DA.pkl         f001bf04  code      gen_k.py         7202b5a8fe30244c4e3eb7e44168aba4 MATCH
+b5_1DA.pkl         f001bf04  code      gen_u.py         eeeba6e07c6292791b5e507ccc5acc95 MATCH
+b5_pilot.pkl       00ad13cc  b3        b3_pilot.pkl     5b62f3bdfb0e054ae2620af8bb5990a2 MATCH
+b5_pilot.pkl       00ad13cc  b2        b2_pilot.pkl     51cb50d17bceec74267db1a1a4371560 MATCH
+b5_pilot.pkl       00ad13cc  source    (production)     8b1fa491b49e873acbad1f6ab17f2f5a 
+b5_pilot.pkl       00ad13cc  code      gen_n0.py        3e2cce72ec3e7de5d3b2ba87d25530b5 MATCH
+b5_pilot.pkl       00ad13cc  code      gen_k.py         7202b5a8fe30244c4e3eb7e44168aba4 MATCH
+b5_pilot.pkl       00ad13cc  code      gen_u.py         eeeba6e07c6292791b5e507ccc5acc95 MATCH
+b9_pilot.pkl       429a559b  case pkl  case_pilot.pkl   b3a4c01f87b6d93f037c1087ef665e6d MATCH
+b9_pilot.pkl       429a559b  b3        b3_pilot.pkl     5b62f3bdfb0e054ae2620af8bb5990a2 MATCH
+b9_pilot.pkl       429a559b  b5        b5_pilot.pkl     00ad13cc9428556fc738675e7b80e0b6 MATCH
+b9_pilot.pkl       429a559b  hierarchy s2A_hier.bin     696d7c7c891a5fe48210f4fb623c1239 MATCH
+b9_pilot.pkl       429a559b  code      gen_n0.py        3e2cce72ec3e7de5d3b2ba87d25530b5 MATCH
+case_1DA.pkl       750a658f  source    case.txt         a9c98c1523842281c351d7647805a5c0 MATCH
+case_pilot.pkl     b3a4c01f  source    tab_30_z.pkl     8b1fa491b49e873acbad1f6ab17f2f5a MATCH
+STALE or changed bindings: 0
+
+real	0m3.016s
+user	0m0.295s
+sys	0m0.128s
+exit 0

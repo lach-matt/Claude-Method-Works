@@ -1,0 +1,17 @@
+2026-12-12T16:35:37Z start (12374 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rcpf2/scripts/sym4.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rcpf2/res/sym4.json
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rcpf2/scripts/sym4.py", line 15, in <module>
+    hF = cpfp.word_inputs(C, V0, Fm, B0, WS); t1 = time.process_time()
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rcpf2/code/cpfp.py", line 251, in word_inputs
+    h0, h1, h2 = dense012(C, V0, T)
+                 ~~~~~~~~^^^^^^^^^^
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rcpf2/code/cpfp.py", line 169, in dense012
+    assert F.N >= 2, ('order', F.N)
+           ^^^^^^^^
+AssertionError: ('order', 1)
+JOB cpu_s 20.8 maxrss_kB 275292 rc 1
+2026-12-12T16:36:07Z end rc=1
+2026-12-12T16:36:31Z start (12490 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rcpf2/scripts/sym4.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rcpf2/res/sym4.json
+A {"words": 781, "cpu_frozen": 111.17244377799999, "cpu_q": 12.758657674000005, "true": [1.92885590426899e-16, true], "flip_len3": {"word": [0, 0, 3], "cmp": [0.15674507175977992, false]}, "flip_len4": {"word": [0, 0, 0, 3], "cmp": [0.9386206958416646, false]}, "outermost": {"rows_changed": 552, "cmp": [0.9128580021360374, false]}}
+JOB cpu_s 125.7 maxrss_kB 638736 rc 0
+2026-12-12T16:39:16Z end rc=0

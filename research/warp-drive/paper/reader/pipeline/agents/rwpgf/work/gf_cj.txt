@@ -1,0 +1,79 @@
+def cell_jets_gf(self, cells, N, M=(8, 8, 7)):
+    PB = sys.modules['prodbg']                                                                          # GF
+    LAYOUTS, VLAY, C3, BJet, qball, A_Q, FIELDS = PB.LAYOUTS, PB.VLAY, PB.C3, PB.BJet, PB.qball, PB.A_Q, PB.FIELDS  # GF
+    phi_jet, nz_cells, seed_jets, MUTANT = PB.phi_jet, PB.nz_cells, PB.seed_jets, PB.MUTANT                    # GF
+    t0 = time.process_time()
+    cells = np.asarray(cells, float)
+    nc = len(cells)
+    L = LAYOUTS[self.case.lay]; E = self.E
+    t, s, x = C3.cell_vars(cells)
+    XI = qball(E['m'])
+    XI = t * qball(E['h']) + qball(E['m'])
+    Ut = XI.sinh() * qball(A_Q) + (-1.0)
+    Vt = s * qball(E['hv']) + qball(E['mv'])
+    uj = BJet.var(0, Ut, N); vj = BJet.var(1, Vt, N); xj = BJet.var(2, x, N)
+    w = (uj + 1.0) * (-500.0)
+    xij = -((w + (w * w + 1.0).sqrt()).log())
+    tj, sj = self.chart_jets(self.i, self.j, xij, vj)
+    P = self.poly_own(cells, N, M, tj, sj, xj)
+    G0 = {k: BJet(P[k].c.copy(), N) for k in FIELDS}             # G_ij on the cells, kept apart from the sum P
+    t1 = time.process_time()
+    # the partition: Phi_l in xi (l = 1..nxi-1) and in v
+    Phx = [None]
+    Kx = [None]                                                  # GF: Kx, Kv the exact constants of Phi_l per cell
+    for l in range(1, len(L['c']) + 1):
+        cl, d = L['c'][l - 1], L['d']
+        sT = (XI + qball(-(cl - d))) * qball(1 / (2 * d))
+        sJ = (xij + qball(-(cl - d))) * qball(1 / (2 * d))
+        Phx.append(phi_jet(sT, sJ, N))
+        Kx.append(phi_const(sT))                                 # GF
+    Phv = [None]
+    Kv = [None]                                                  # GF
+    for l in range(1, len(VLAY['c']) + 1):
+        cl, d = VLAY['c'][l - 1], VLAY['d']
+        sT = (Vt + qball(-(cl - d))) * qball(1 / (2 * d))
+        sJ = (vj + qball(-(cl - d))) * qball(1 / (2 * d))
+        Phv.append(phi_jet(sT, sJ, N))
+        Kv.append(phi_const(sT))                                 # GF
+    nxi, nv = len(L['c']) + 1, len(VLAY['c']) + 1
+
+    def chi(Ph, l, n):
+        a = None if l - 1 == 0 else Ph[l - 1]
+        b = None if l == n else Ph[l]
+        if a is None and b is None:
+            return 'one'
+        if a is None:
+            return b * (-1.0) + 1.0
+        if b is None:
+            return a
+        return a - b
+    nstrip = 0
+    nzero = 0                                                    # GF: the (neighbour, cell) pairs dropped
+    for i2 in range(1, nxi + 1):
+        for j2 in range(1, nv + 1):
+            if (i2, j2) == (self.i, self.j) or MUTANT == 'noblend':
+                continue
+            cx, cv = chi(Phx, i2, nxi), chi(Phv, j2, nv)
+            wgt = cv if isinstance(cx, str) else (cx if isinstance(cv, str) else cx * cv)
+            sel = nz_cells(wgt)
+            zw = (chi_zero(Kx, i2, nxi, nc) if nxi > 1 else np.zeros(nc, bool)) | (chi_zero(Kv, j2, nv, nc) if nv > 1 else np.zeros(nc, bool))  # GF
+            nzero += int(np.isin(sel, np.nonzero(zw)[0]).sum())                                                                   # GF
+            sel = sel[~zw[sel]]                                                                                                    # GF
+            if len(sel) == 0:
+                continue
+            nstrip += len(sel)
+            t2j, s2j = self.chart_jets(i2, j2, xij, vj, sel)
+            xjs = BJet(xj.c[:, sel], N)
+            G2 = self.poly_other(i2, j2, cells[sel], N, M, t2j, s2j, xjs)
+            ws = BJet(wgt.c[:, sel], N)
+            for k in FIELDS:
+                own = BJet(G0[k].c[:, sel], N)                 # G_ij itself, not P (which holds earlier terms)
+                cur = BJet(P[k].c[:, sel], N)
+                P[k].c[:, sel] = (cur + ws * (G2[k] - own)).c
+    t2 = time.process_time()
+    Rs, Ws, info = seed_jets(Ut, Vt, uj, N)
+    e = vj + (-0.5); e2 = e * e; e4 = e2 * e2
+    F = {'R': Rs + e4 * P['R'], 'W': Ws + e4 * P['W'], 'm': e4 * P['m'], 'n': e4 * P['n'], 's': e4 * P['s']}
+    self.diag = dict(ncells=nc, strip_cells=nstrip, t_poly=t1 - t0, t_blend=t2 - t1, t_seed=time.process_time() - t2, seed=info)
+    self.diag['gf_dropped'] = nzero                              # GF
+    return F, (Ut, Vt, x)

@@ -1,0 +1,14 @@
+2026-12-12T11:14:15Z start (12082 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/addq/vm.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/scripts/axis.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf/val/va_s1.json /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/axis/axis.json
+cell 21 j=16 corner (-1,-1): max value/U 0.9261 (F_0_m); F_0_0 5.03718 F_1_0 29.5614
+cell 21 j=16 corner (-1,+1): max value/U 0.9118 (F_0_0); F_0_0 5.39521 F_1_0 27.5532
+cell 21 j=16 corner (+1,-1): max value/U 0.9846 (F_0_m); F_0_0 5.37872 F_1_0 31.4388
+cell 21 j=16 corner (+1,+1): max value/U 0.9727 (F_0_0); F_0_0 5.75509 F_1_0 29.3039
+cell 21 j=22 corner (+1,-1): max value/U 0.9846 (F_0_m); F_0_0 5.37868 F_1_0 31.4385
+cell 21 j=26 corner (+1,-1): max value/U 6.2864 (F_1_0); F_0_0 5.37868 F_1_0 216.055
+cell 21 j=28 corner (+1,-1): max value/U 68196545.6889 (F_1_0); F_0_0 19854.2 F_1_0 2.34381e+09
+cell 21 j=30 corner (+1,-1): max value/U 272785278.1149 (F_1_0); F_0_0 39708.5 F_1_0 9.37521e+09
+cell  0 j=16 corner (+1,-1): max value/U 0.9806 (F_1_m); F_0_0 7.39996 F_1_0 31.2911
+cell  0 j=30 corner (+1,-1): max value/U 283016518.2196 (F_1_0); F_0_0 42854.4 F_1_0 1.0118e+10
+cpu 44.6
+[vm] VmHWM 180888 kB, CPU 44.7 s
+2026-12-12T11:17:43Z end rc=0

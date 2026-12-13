@@ -1,0 +1,339 @@
+# Draft lemmas for the data checks of Appendix C (S-DATA)
+
+Status: draft, written 2026-12-13 by S-DATA. Not reader-checked. Nothing here is in the paper. Each proof is a draft
+proof in the paper's notation; the points a reader must check are collected in §11. Labels: PROVED (draft) means a
+proof is written out below and has not been checked by a second reader; computed, FLOAT and estimated as in the report.
+
+## 0. Setting, notation and the facts used
+
+Chapter 87's notation throughout. N₀ = {v = 1/2}, N₁ = {u = −10}, S = N₀ ∩ N₁, D^κ the tilted domain with κ = κ′ =
+1/100 (Appendix C), v* = 7/2, u* = −2 for D_A and −11/10 for D*. ĝ is Appendix C's approximant (def:appc-approximant,
+contact order κ = 4), g_s the seed, g_N the cone data of eq:cone-data on N₁ (and the seed's data on N₀), g′ the
+double-null development (lem:tl5-wg-lchart), Ψ the wave map of lem:tl5-wg-wavemap, ξ′ := dΨ(∂_u) − ∂_u on N₁
+(lem:tl5-wg-tension (b)), G^♯ = (Ψ⁻¹)*g′, and h := G^♯ − ĝ on N; by lem:tl5-wg-jets the solution g of the reduced
+problem agrees with G^♯ to all orders on N, so h = g − ĝ to all orders there. H := g⁻¹ − ĝ⁻¹.
+
+Frame and norms (87:3650ff, 3764ff): ê₃ = ∂_u + b^A ∂_A, ê₄ = ∂_v, ĝ(ê₃, ê₄) = −2Ω̂², c(u) = f(−u)/2 with f(r) =
+1 − r⁻², T = ê₄ + c ê₃, and
+
+    E₀ = (ê₄ + c ê₃)/(2√c Ω̂),   E₁ = (ê₄ − c ê₃)/(2√c Ω̂),   f₁, f₂, f₃ orthonormal on the spheres,       (0.1)
+
+which is the frame of lem:tl5-hf-densities (D̂_(ê₄)Ψ = √c Ω̂ w₊, D̂_(ê₃)Ψ = (Ω̂/√c) w₋, w_± = D̂_(E₀)Ψ ± D̂_(E₁)Ψ).
+The k-norm of a 2-tensor A is |A|² = Σ_(M,N) A(F_M, F_N)², (F_M) = (E₀, E₁, f₁, f₂, f₃). Then |T| = 2√c Ω̂,
+|dv| = (2c)^(−1/2) Ω̂⁻¹, |du| = (c/2)^(1/2) Ω̂⁻¹.
+
+Facts used, with their source.
+
+(F1) The seed is static: with U(u) := 2u − log((u + 1)/(u − 1)) the seed's null coordinates are (U, v) and
+U′(u) = 2u²/(u² − 1) = 2/f(−u), so T = ∂_v + c(u) ∂_u is the static Killing field of g_s (an identity, checked here);
+the rotations K_ab are Killing for g_s.
+
+(F2) ĝ − g_s vanishes to order 3 on N₀ (lem:appc-approximant (b)); so on N₀ every quantity built from the jets of ĝ of
+order at most 3 is the seed's, b = 0, ê₃ = ∂_u, and π^T := ℒ_T ĝ = O((v − 1/2)³), π^K := ℒ_K ĝ = O((v − 1/2)⁴).
+
+(F3) On N₀ for the seed, R = R_s(u, 1/2), ∂_u R_s = −2e^(2W_s), ∂_v R_s = f(R_s)/2 (G′(R) = 2/f(R)), D_(ê₃)ê₄ = 0,
+D_(ê₃)f_j = 0 for f_j = R_s⁻¹ e_j with (e_j) a frame of the unit S³, D_(ê₃)ê₃ = λ ê₃ with λ := ∂_u log Ω̂_s², and the
+normal part of D_(f)f for a unit angular f is (∂_vR_s/(2Ω̂²R_s)) ê₃ + (∂_uR_s/(2Ω̂²R_s)) ê₄. These are Christoffel
+symbols of a metric −2Ω̂²(du ⊗ dv + dv ⊗ du) + R² γ_(S³) (checked here; the reader checks them against the seed's form
+in chapter 87).
+
+(F4) The reduced equation in the form −2Ric^W(g) = −2R̂ic + L̂h + N(h), L̂ = □̂ + 2𝓡̂ (87, sec:tl5-hf), so on N, to all
+orders, L̂h + N(h) = 2R̂ic, and its Lie derivatives along words of Γ hold there with the commutator terms of
+lem:tl5-hf-system.
+
+(F5) η₀ at level four (lem:tl5-hf4-mixed, 87:4931): η₀ ≥ max(𝔰, |Ψ_C| (|C| ≤ 4), |D̂Ψ_C| (|C| ≤ 3)) on N₀ ∩ Q(t, b),
+with 𝔰 = max(|H|, |Ψ_B| (|B| ≤ 2), |D̂Ψ_B| (|B| ≤ 1), |D̂²h|) (def:tl5-hf4-levels). No weight multiplies η₀.
+
+(F6) δ_w² = Σ_(|I|≤N) μ^|I| (∫_(N₁) e^(−φ)(e_o[Ψ_I] + 2Ω̂²|du(𝔟[Ψ_I])|) dμ dv + ∫_(N₀) e^(−φ)(e_i[Ψ_I] + 2Ω̂²|dv(𝔟[Ψ_I])|)
+dμ du) (def:tl5-hf-constants), e^(−φ) ≤ 1 (proof of lem:tl5-hfxi-data (b)), e_i[Ψ] = c|D̂_(ê₃)Ψ|² + Ω̂²|∇̸Ψ|² +
+2Ω̂² z|Ψ|², e_o[Ψ] = |D̂_(ê₄)Ψ|² + cΩ̂²|∇̸Ψ|² + 2Ω̂² z̲|Ψ|² (lem:tl5-hf-densities), |du(𝔟[Ψ])| ≤ (√2 + 1/2) c|H||D̂Ψ|²,
+|dv(𝔟[Ψ])| ≤ (√2 + 1/2)|H||D̂Ψ|² (proof of lem:tl5-hfxi-data (b)).
+
+(F7) On N₁: G^♯⁻¹ = g_N⁻¹ − (e^(−2W)/2)(ξ′ ⊗ e₄ + e₄ ⊗ ξ′) (thm:tl5-wg-data), ξ′ = 0 on S and
+∇̂_(e₄)ξ′ + (1/2) trχ ξ′ = −e^(2W) Υ(g′) on N₁ (eq:tl5-wg-transport with τ(Ψ) = 0), |ξ′| ≤ ξ₁ = Y₁(v* − 1/2)e^(K₁(v* − 1/2)),
+Y₁ ≤ (3/2)(1 + 2ε₀)(√5 + 2ε₀) e₊² ε₁ (lem:tl5-xt-gauge (b)), ε₀ := max_(N₁)|g_N − ĝ|, ε₁ := max_(N₁)|D̂(g′ − ĝ)|.
+
+## 1. The order of contact on N₀⁺
+
+**Lemma D1** (Contact of G^♯ with Appendix C's background.) On N₀⁺, h = G^♯ − ĝ vanishes with its derivatives of order
+at most 2. Its third transverse derivative is
+
+    ∂_v³ h = −(dv ⊗ g′(J₄, ·) + g′(J₄, ·) ⊗ dv)   on N₀⁺,                                             (1.1)
+
+where J₄ := ∂_v⁴Ψ (the jet J⁰₄ of lem:tl5-wg-wavemap) solves 2g′^(uv) ê₃(J₄) + M₄ J₄ = ∂_v³Υ(g′) along the generators
+with J₄ = 0 on S. ∂_v³Υ(g′) is a linear function of E := ∂_v⁴(g′ − ĝ) on N₀⁺ with the seed's coefficients, and E is
+4! times the difference of the development's fourth v-coefficient and the values of Appendix C's G on N₀. So h vanishes
+to order 3 on N₀⁺ only if G carries the development's fourth v-derivatives exactly; for Appendix C's rule it does not
+(B-SOLV: agreement to ≤ 5·10⁻²⁸ at order 4 on the pilot, FLOAT), and h has order exactly 2 there in general.
+
+*Proof.* g′ and ĝ agree with the seed to order 3 on N₀⁺ (lem:tl5-xt-seed-jets (a), lem:appc-approximant (b)), so
+ĝ − g′ vanishes to order 3, and lem:tl5-xt-order (c) with m = 3 gives the first claim (also cor:tl5-xt-data and
+rem:tl5-xt-background, which state it). For (1.1): Υ(g′) involves one derivative of g′ − ĝ, so it vanishes with its
+v-derivatives of order ≤ 2 on N₀⁺; the jets J⁰_k (k ≤ 3) solve homogeneous linear equations along the generators with
+zero value on S (Ψ = id on N₁), so they vanish, and Ψ − id vanishes to order 3 on N₀⁺. In the chart,
+Ψ(p) = p + (v − 1/2)⁴ J₄/4! + O((v − 1/2)⁵), d(Ψ⁻¹) = id − ((v − 1/2)³/3!) J₄ ⊗ dv + O((v − 1/2)⁴), and
+G^♯ = (Ψ⁻¹)*g′ = g′ − ((v − 1/2)³/3!)(dv ⊗ g′(J₄, ·) + g′(J₄, ·) ⊗ dv) + O((v − 1/2)⁴), the shift of the base point
+contributing O((v − 1/2)⁴). Differentiating three times in v gives (1.1), since
+∂_v³(g′ − ĝ) = 0 on N₀⁺. The equation for J₄ is the k = 4 instance of ∂_v^(k−1)τ(Ψ) = 0 (lem:tl5-wg-wavemap), whose
+source is −∂_v³τ(id) = ∂_v³Υ(g′); every other term contains a jet J⁰_j with j ≤ 3. Υ(g′) = g′^(αβ)(Γ(g′) − Γ̂)_(αβ), and
+on N₀⁺ the only third v-derivative of Γ(g′) − Γ̂ that survives is the one with all derivatives on g′ − ĝ and the free
+derivative equal to ∂_v, as ∂_u∂_v³(g′ − ĝ) and ∂_A∂_v³(g′ − ĝ) vanish on N₀⁺ (tangential derivatives of a function
+vanishing there); this gives linearity in E with the seed's coefficients. ∎
+
+Remark. R-SCOPE-W M3 ("h vanishes to order 3 on N₀") applies to g′ − ĝ, not to G^♯ − ĝ. At level four, 𝔰 = 0 on N₀
+(each entry of 𝔰 involves at most two derivatives of h), so η₀ is formed from the derivatives of order 3 and 4 only.
+
+## 2. The wave operator restricted to a null cone
+
+**Lemma D2** (Restriction to N₀ and to N₁.) Let Ψ be a C² symmetric 2-tensor field near N₀ with P := Ψ|_(N₀) and
+Φ := D̂_(ê₄)Ψ|_(N₀). For X tangent to D̄ put X^∥ := X − dv(X) ê₄, tangent to N₀. Then on N₀
+
+    □̂Ψ = −Ω̂⁻² D̂_(ê₃)Φ + (□̂v) Φ + 𝔗₀[P],                                                              (2.1)
+    𝔗₀[P] := Ω̂⁻² D̂_((D̂_(ê₃)ê₄)^∥) P − (1/2) Ω̂⁻² 𝒞(ê₄, ê₃) P + Σ_j (D̂_(f_j)(D̂_(f_j)P) − D̂_((D̂_(f_j)f_j)^∥) P),
+    □̂v = Ω̂⁻² dv(D̂_(ê₃)ê₄) − Σ_j dv(D̂_(f_j)f_j),
+
+with 𝒞 the curvature operator of 87 (D̂²Ψ(ê₄, ê₃) − D̂²Ψ(ê₃, ê₄) = 𝒞(ê₄, ê₃)Ψ). 𝔗₀[P] involves only P and its
+derivatives along N₀. If P = 0, 𝔗₀[P] = 0. The same holds on N₁ with u and v, ê₃ and ê₄ exchanged:
+□̂Ψ = −Ω̂⁻² D̂_(ê₄)Ξ + (□̂u) Ξ + 𝔗₁[Ψ|_(N₁)] with Ξ := D̂_(ê₃)Ψ|_(N₁) and X^∥ := X − du(X) ê₃.
+
+*Proof.* ĝ⁻¹ = −(ê₃ ⊗ ê₄ + ê₄ ⊗ ê₃)/(2Ω̂²) + Σ_j f_j ⊗ f_j (proof of lem:tl5-hf-densities), so
+□̂Ψ = −(2Ω̂²)⁻¹(D̂²Ψ(ê₃, ê₄) + D̂²Ψ(ê₄, ê₃)) + Σ_j D̂²Ψ(f_j, f_j) = −Ω̂⁻² D̂²Ψ(ê₃, ê₄) − (2Ω̂²)⁻¹ 𝒞(ê₄, ê₃)Ψ +
+Σ_j D̂²Ψ(f_j, f_j), with D̂²Ψ(X, Y) = D̂_X(D̂_YΨ) − D̂_(D̂_XY)Ψ. On N₀, D̂_YΨ = dv(Y) Φ + D̂_(Y^∥) P. As ê₃ and f_j are
+tangent to N₀, D̂_(ê₃)(D̂_(ê₄)Ψ) = D̂_(ê₃)Φ and D̂_(f_j)(D̂_(f_j)Ψ) = D̂_(f_j)(D̂_(f_j)P) there. Collecting the terms with Φ
+gives the coefficient Ω̂⁻² dv(D̂_(ê₃)ê₄) − Σ_j dv(D̂_(f_j)f_j), and the same computation applied to the function v
+(D̂²v(X, Y) = −dv(D̂_XY) as v's second derivatives along N₀ vanish and ê₃(dv(ê₄)) = 0) gives □̂v = that coefficient, using
+dv([ê₄, ê₃]) = dv(∂_v b) = 0. On N₁ the computation is the same with dv replaced by du and du([ê₃, ê₄]) = 0. ∎
+
+## 3. Transport of the third and fourth transverse derivatives along N₀
+
+Put, on N₀,
+
+    Π := ℒ_T³ h|_(N₀) = D̂_(ê₄)(ℒ_T²h)|_(N₀),      Φ₄ := D̂_(ê₄)(ℒ_T³h)|_(N₀),
+    S₃ := ℒ_T²(2R̂ic)|_(N₀),                       S₄ := ℒ_T³(2R̂ic)|_(N₀),                              (3.1)
+    a(u) := 3e^(2W_s)/R_s = −(3/2) ∂_u log R_s     (on N₀),
+
+the second equality of the first line because ℒ_T²h vanishes on N₀ (Lemma D1), so its Lie and covariant derivatives
+along T agree there and T's ê₃-part differentiates along N₀.
+
+**Lemma D3** (The transport on N₀.) On N₀⁺, along each generator (ê₃ = ∂_u there):
+
+(a) D̂_(ê₃)Π = a Π − Ω̂² S₃, and Π = 0 on S.
+
+(b) For each rotation K: D̂_(ê₃)(ℒ_KΠ) = a ℒ_KΠ − Ω̂² ℒ_K S₃, and ℒ_KΠ = 0 on S; likewise for ℒ_Kℒ_(K′)Π with
+ℒ_Kℒ_(K′)S₃. ℒ_(K₁₂)Π = ℒ_(K₃₄)Π = 0.
+
+(c) D̂_(ê₃)Φ₄ = a Φ₄ + Ω̂² (𝔗₀[Π] + 2𝓡̂Π − S₄), where for the seed
+
+    𝔗₀[P] = ∆̸P − (3 f(R_s)/(4 Ω̂² R_s)) D̂_(ê₃)P − (1/2) Ω̂⁻² 𝒞(ê₄, ê₃) P,
+    ∆̸P := Σ_j (D̂_(f_j)D̂_(f_j)P − D̂_(∇^(S³)_(f_j) f_j) P),                                             (3.2)
+
+and Φ₄ = 𝔐(E₄) on S, where E₄ := ∂_v⁴(g_N − ĝ)(S) and
+
+    𝔐(E₄) := E₄ − (g_s(ξ₄, ·) ⊗ du + du ⊗ g_s(ξ₄, ·)),   ξ₄ := −e^(2W_s) Υ₃,
+    Υ₃^μ := g_s^(μν) g_s^(vu) (E₄)_(νu) − (1/2) g_s^(μv) tr_(g_s) E₄,                                     (3.3)
+
+all evaluated at S.
+
+*Proof.* (a) By (F4) applied to the word TT, on N₀: □̂(ℒ_T²h) + 2𝓡̂(ℒ_T²h) + C_TT + ℒ_T²N(h) = S₃, with C_TT the
+commutator terms of lem:tl5-hf-system for the word TT. C_TT is a sum of terms (ℒ_T^a 𝒦[π^T]) ℒ_T^b h with a + b = 1, so
+each monomial is a derivative of order j of π^T times a derivative of order k of ℒ_T^b h with j + k = 3 − b; for j ≤ 2
+the first factor vanishes on N₀ (F2), and for j = 3 the second is h itself (b = k = 0), which vanishes; so C_TT = 0 there. N(h) has at least two factors of h and its derivatives of order
+≤ 2, each O((v − 1/2)), with total vanishing order ≥ 4 (h = O((v − 1/2)³)), so ℒ_T²N(h) = 0 on N₀. 2𝓡̂(ℒ_T²h) = 0 on
+N₀. Lemma D2 with Ψ = ℒ_T²h, P = 0, Φ = Π gives −Ω̂⁻²D̂_(ê₃)Π + (□̂v)Π = S₃, and by (F3)
+□̂v = −Σ_j dv(D_(f_j)f_j) = −3 ∂_uR_s/(2Ω̂²R_s) = 3e^(2W_s)/(Ω̂² R_s) (D_(ê₃)ê₄ = 0). Π = 0 on S: along N₁, h = (g_N − ĝ) −
+(g_s(ξ′, ·) ⊗ du + sym) + O(|ξ′|²) by (F7); g_N − ĝ = O((v − 1/2)⁴) (both are the seed plus (v − 1/2)⁴ times a smooth
+function, def:appc-rule-data and def:appc-approximant), and ξ′ = O((v − 1/2)⁴) because its source Υ(g′) is O((v − 1/2)³)
+on N₁ near S (g′ − ĝ = O((v − 1/2)⁴) near S); so h = O((v − 1/2)⁴) along N₁ and ∂_v³h(S) = 0.
+(b) K is Killing for g_s and [K, ê₃] = 0 on N₀ (b = 0), so ℒ_K commutes with D̂_(ê₃) there, a is constant on spheres, and
+the commutator terms for words with K vanish on N₀ as in (a) (π^K = O((v − 1/2)⁴)). ℒ_(K₁₂) and ℒ_(K₃₄) annihilate
+T²-invariant tensors, and h is T²-invariant.
+(c) By (F4) for the word TTT: □̂(ℒ_T³h) + 2𝓡̂(ℒ_T³h) + C_TTT + ℒ_T³N(h) = S₄ on N₀. C_TTT is a sum of terms (ℒ_T^a 𝒦[π^T]) ℒ_T^b h with a + b = 2,
+𝒦 of second order, so each monomial is a derivative of order j of π^T times a derivative of order k of ℒ_T^b h with
+j + k = 2 + a = 4 − b. If j ≤ 2 the first factor vanishes on N₀ (F2); if j ≥ 3 then k ≤ 1 − b, so b + k ≤ 1 and the
+second factor vanishes on N₀ (Lemma D1: a derivative of order k of ℒ_T^b h vanishes there when b + k ≤ 2). The same
+count for the word TT (a + b = 1, j + k = 3 − b) is the one used in (a). ℒ_T³N(h) = 0 on N₀ (vanishing order ≥ 4 − 3 = 1). Lemma D2 with Ψ = ℒ_T³h, P = Π,
+Φ = Φ₄ gives (c), and (3.2) is (2.1) for the seed: D_(ê₃)ê₄ = 0 removes the first term of 𝔗₀; the normal part of D_(f)f
+(F3) contributes −Σ_j du(D_(f_j)f_j) D̂_(ê₃)P = −(3∂_vR_s/(2Ω̂²R_s)) D̂_(ê₃)P with ∂_vR_s = f(R_s)/2; the angular part
+gives ∆̸. The coefficients are the seed's because they involve at most three derivatives of ĝ (F2).
+Φ₄ on S: along N₁ the derivatives of h of order ≤ 3 in v vanish at S (proof of (a)), so Φ₄(S) = ∂_v⁴h(S) =
+E₄ − (g_s(∂_v⁴ξ′(S), ·) ⊗ du + sym). From (F7), ∂_v⁴ξ′(S) = −e^(2W_s)∂_v³Υ(g′)(S), the other terms carrying v-derivatives of
+ξ′ or Υ of lower order, which vanish at S. ∂_v³Υ(g′)(S) is given by the computation of Lemma D1's proof at S, where
+g′ − ĝ has the single nonzero fourth derivative ∂_v⁴(g′ − ĝ)(S) = E₄ (g′ = g_N on N₁) and g_s^(vv) = g_s^(vA) = 0:
+∂_v³(Γ(g′) − Γ̂)^μ_(αβ) = (1/2) g_s^(μν)(δ^v_α E_(νβ) + δ^v_β E_(να) − δ^v_ν E_(αβ)), and contracting with g_s^(αβ) gives Υ₃. ∎
+
+**Corollary D3′** (Closed form.) In the chart (u, v, ϑ) with ϑ = (x, φ₁, φ₂), let n_u(μν) and n_A(μν) be the numbers
+of the indices μ, ν equal to u and angular. Put
+
+    F_(μν)(s, u) := (R_s(s)/R_s(u))^(3/2) (Ω̂_s²(u)/Ω̂_s²(s))^(n_u(μν)) (R_s(u)/R_s(s))^(n_A(μν)),             (3.4)
+
+with R_s, Ω̂_s on N₀. Then for u ∈ [−10, u*] and every x,
+
+    Π_(μν)(u, x) = −∫_(−10)^u F_(μν)(s, u) Ω̂_s²(s) (S₃)_(μν)(s, x) ds,
+    Φ_(4,μν)(u, x) = F_(μν)(−10, u) 𝔐(E₄)_(μν)(x) + ∫_(−10)^u F_(μν)(s, u) Ω̂_s²(s) (𝔗₀[Π] + 2𝓡̂Π − S₄)_(μν)(s, x) ds,  (3.5)
+
+and ∂_x^j of both are given by the same formulas with ∂_x^j applied to the sources and to 𝔐(E₄).
+
+*Proof.* On N₀ the seed's Christoffel symbols with a lower index u are Γ^u_(uu) = λ, Γ^A_(uB) = (∂_uR_s/R_s)δ^A_B and
+zero otherwise (F3), all independent of ϑ. So (D̂_(∂_u)P)_(μν) = ∂_uP_(μν) − (n_u λ + n_A ∂_uR_s/R_s) P_(μν), and Lemma D3 (a)
+and (c) become scalar linear equations for each component; exp∫_s^u (a + n_u λ + n_A ∂_uR_s/R_s) = F_(μν)(s, u) by
+a = −(3/2)∂_u log R_s. The x-derivatives commute with the equations as their coefficients do not depend on ϑ. ∎
+
+(computed, FLOAT, sdata/seedgrowth.py: r_s = 10.2475603902, R_s(−2, 1/2) = 2.19295, R_s(−1.1, 1/2) = 1.15222, so the
+factor (R_s(−10)/R_s(u))^(3/2) is 10.10 at u* = −2 and 26.52 at u* = −11/10.)
+
+## 4. η₀ at level four
+
+**Lemma D4** (η₀ from the residual on N₀ and the corner jet.) Let N = 4. Then 𝔰 = 0 on N₀, and
+
+    η₀ := sup_(u ∈ [−10, u*], x) max( |Π|, |dv||Π|, |Φ₄ + c D̂_(ê₃)Π| + 2‖D̂T‖|Π|, max_K (|ℒ_KΠ|, |dv||ℒ_KΠ|),
+                                       ((|Φ₄|² + c²|D̂_(ê₃)Π|²)/(2cΩ̂²) + |∇̸Π|²)^(1/2) )                      (4.1)
+
+satisfies the hypothesis of lem:tl5-hf4-mixed (and of lem:tl5-hf4-linfty, thm:tl5-hfaleph4 (a)) on every Q(t, b), the
+maxima over K ∈ {K₁₃, K₁₄, K₂₃, K₂₄}, with D̂_(ê₃)Π = aΠ − Ω̂²S₃ and ‖D̂T‖ the operator norm in the k-norm of the seed's
+D̂T on N₀ (T Killing). All norms are k-norms of tensors whose frame components (0.1) follow from (3.5).
+
+*Proof.* N₀ ∩ D^κ = [−10, u*] × {1/2} × S³, as τ₁ = u on N₀ and τ₂ = 1/2 + κ(u + 10) ≤ v* there. By Lemma D1, every
+word B with |B| ≤ 2 has Ψ_B = 0 and D̂Ψ_B = 0 (|B| ≤ 1) on N₀, D̂²h = 0 and H = 0; so 𝔰 = 0. For |C| ≤ 4, Ψ_C ≠ 0 on N₀
+only if C has at least three letters T: a K is tangent to N₀ and preserves the order of vanishing, and [K, T] =
+O((v − 1/2)⁴) on N₀ (F2), so all orders of the letters agree on N₀. The surviving words are TTT (Ψ = Π), TTTT
+(Ψ = ℒ_TΠ̃ with Π̃ = ℒ_T³h, and ℒ_TΠ̃ = D̂_TΠ̃ + Π̃(D̂T ·, ·) + Π̃(·, D̂T ·), D̂_TΠ̃ = Φ₄ + c D̂_(ê₃)Π on N₀) and the words with
+three T and one K (Ψ = ℒ_KΠ). For |C| ≤ 3, D̂Ψ_C ≠ 0 on N₀ only for C ∈ {TT, TTT} and the words with two T and one K; on
+N₀, D̂(ℒ_T²h) = dv ⊗ Π, D̂(ℒ_Kℒ_T²h) = dv ⊗ ℒ_KΠ, and D̂(ℒ_T³h) has the components D̂_(ê₄) = Φ₄, D̂_(ê₃) = D̂_(ê₃)Π and the
+angular ones ∇̸Π, whose k-norm is the last entry of (4.1) by eq:tl5-hf-coercive's identity Σ_M|D̂_(F_M)Ψ|² =
+(|w₊|² + |w₋|²)/2 + |∇̸Ψ|². So (4.1) is the supremum of the quantities of (F5). ∎
+
+Inputs of (4.1): S₃ and S₄ on N₀, with ∂_x S₃ (for ℒ_KΠ, ∇̸Π) and ∂_x² S₃ (for ∆̸Π in 𝔗₀[Π]); that is the derivatives of
+R̂ic of order ≤ 4 on N₀ (two T and two angular, or three T and one angular), beyond the order ≤ 3 that ϱ uses; and E₄.
+
+Estimated size (estimated, from FLOAT inputs): with F ≲ 10 on D_A and ≲ 27 on D* (times the frame factors (2c)^(−1/2)
+of |dv|, c(−2) = 0.375, c(−11/10) = 0.0868), η₀ ≈ (10 to 10²) × (u* + 10) × sup Ω̂²|S₃, S₄| + F |𝔐(E₄)|.
+
+## 5. δ_w on N₀
+
+**Lemma D5** (The flux of the data on N₀.) On N₀, H = 0, so 𝔟 = 0, and
+
+    Σ_(|I|≤4) μ^|I| ∫_(N₀) e^(−φ) e_i[Ψ_I] dμ du ≤ μ³ 𝒥₃ + μ⁴ 𝒥₄,
+    𝒥₃ := ∫_(N₀) (c|D̂_(ê₃)Π|² + Ω̂²|∇̸Π|² + 2Ω̂² z |Π|²) dμ du,
+    𝒥₄ := ∫_(N₀) (c|D̂_(ê₃)Ψ₄|² + Ω̂²|∇̸Ψ₄|² + 2Ω̂² z|Ψ₄|²) dμ du + 4 Σ_K ∫_(N₀) (c|D̂_(ê₃)ℒ_KΠ|² + Ω̂²|∇̸ℒ_KΠ|² + 2Ω̂² z|ℒ_KΠ|²) dμ du,
+
+with Ψ₄ := ℒ_TΠ̃|_(N₀) as in Lemma D4, D̂_(ê₃)Ψ₄ from Lemma D3 (c) and the derivative of D̂T, and the factor 4 the number
+of positions of K in a word of length four with three T.
+
+*Proof.* (F6) with e^(−φ) ≤ 1; on N₀ only the words of Lemma D4's proof are nonzero, each word counted with its
+multiplicity; e_i involves only derivatives along N₀ (ê₃ and angular), which act on Ψ_I|_(N₀). ∎
+
+Only tangential derivatives enter: δ_w's part on N₀ needs no derivative of h of order 5, and lem:tl5-hfxi-data (b)'s
+|D̂Ψ_I| is an over-bound there. With μ ≤ 3·10⁻⁵, μ³ ≤ 2.7·10⁻¹⁴, so this part is small against ε^♯ whenever |Π| and its
+tangential derivatives are below about 10⁻¹¹ (estimated).
+
+## 6. h and H on N₁
+
+**Lemma D6** (The data part.) On N₁, if 2ε₀ + e^(−2W)|e₄| ξ₁ < 1, then
+
+    |H| ≤ η_H := 2ε₀ + e^(−2W)|e₄| ξ₁,      |h| ≤ η_H/(1 − η_H),                                          (6.1)
+
+and the tangential derivatives of h along N₁ are those of g_N − ĝ (explicit functions, enclosed directly) and of the
+ξ′-term, whose derivative along e₄ is given by (F7): ∇̂_(e₄)ξ′ = −(1/2)trχ ξ′ − e^(2W)Υ(g′), and whose angular derivatives
+solve the x-differentiated equation with zero value on S.
+
+*Proof.* H = (g_N⁻¹ − ĝ⁻¹) − (e^(−2W)/2)(ξ′ ⊗ e₄ + e₄ ⊗ ξ′) by (F7); |g_N⁻¹ − ĝ⁻¹| ≤ 2ε₀ for ε₀ ≤ 1/4 (lem:tl5-xt-gauge) and
+|ξ′ ⊗ e₄ + e₄ ⊗ ξ′| ≤ 2|ξ′||e₄|. h = −G^♯ H ĝ (as matrices with indices lowered), and |ĝ(X, ·)| ≤ |X|, |G^♯(X, ·)| ≤
+|X| + |h||X| in the k-norm, so |h| ≤ |H|(1 + |h|), which gives (6.1). ∎
+
+The left side of (T) on N₁ is η_H; δ_w needs η_H ≲ ε^♯ (§8), (X) and (T) need η_H < κ_m.
+
+## 7. The transverse jets on N₁
+
+Let L := G^♯^(uα)∂_α, the G^♯-null generator of N₁ (G^♯^(uu) = 0 by (F7), as g_N^(uu) = 0 and e₄^u = 0), and
+L̃ := L/L^v = ∂_v + β^A∂_A with β^A := H^(uA)/(ĝ^(uv) + H^(uv)), |β| ≤ |H|/(|ĝ^(uv)| − |H|) in the chart (ĝ^(uA) = 0).
+Put Ξ_k := (D̂_(ê₃))^k h|_(N₁), k ≥ 1.
+
+**Lemma D7** (The hierarchy on N₁.) For k ≥ 1, along the integral curves of L̃ (which start on S and lie in N₁),
+
+    D̂_(L̃) Ξ_k = 𝔞_k Ξ_k + 𝔉_k,     Ξ_k = 0 on S,                                                          (7.1)
+
+where 𝔞_k is a linear map built from ĝ's jets of order ≤ 2 on N₁, from H and from Ξ₁ (for k ≥ 2), and 𝔉_k is built from
+(i) (ℒ_(ê₃))^(k−1)(2R̂ic)|_(N₁), (ii) Ξ_j, j < k, and their derivatives along N₁ of order ≤ 2, (iii) h|_(N₁) and its
+derivatives along N₁ of order ≤ k + 1, and (iv) the nonlinear terms, at least quadratic in (h, Ξ_j), all of them on N₁.
+Consequently, with 𝔄_k ≥ |𝔞_k| + 2|ω(L̃)| and 𝔅_k ≥ |𝔉_k| on N₁ (k-norm, sup over the spheres),
+
+    sup_(N₁ ∩ {v ≤ σ}) |Ξ_k| ≤ ∫_(1/2)^σ exp(∫_s^σ 𝔄_k) 𝔅_k(s) ds,                                           (7.2)
+
+and with an approximate solution Ξ̃_k (for example a high-precision floating-point solution) and its defect
+d_k := D̂_(L̃)Ξ̃_k − 𝔞_kΞ̃_k − 𝔉_k enclosed, |Ξ_k − Ξ̃_k| is bounded by (7.2) with |d_k| in place of 𝔅_k.
+
+*Proof.* (F4) holds to all orders on N₁. Write N(h) = H^(αβ)D̂_αD̂_βh + Q(h) with Q of first order, as in
+lem:tl5-hf-quasilinear. Then (ĝ^(αβ) + H^(αβ))D̂²h(α, β) restricted to N₁ contains no second ê₃-derivative, as
+G^♯^(uu) = 0 there; by the computation of Lemma D2 (on N₁), the terms with one ê₃-derivative and one tangential
+derivative are 2 D̂_L Ξ₁ up to a multiple of Ξ₁, and the rest involves h|_(N₁) and its derivatives along N₁ of order ≤ 2.
+This is (7.1) for k = 1 after division by L^v = ĝ^(uv) + H^(uv) ≠ 0. For k ≥ 2 apply (ℒ_(ê₃))^(k−1): the term
+(∂_uH^(uu)) D̂²_(ê₃ê₃)(ℒ_(ê₃)^(k−2)h) is the only one with Ξ_k other than 2D̂_LΞ_k, and ∂_uH^(uu) is linear in Ξ₁ on N₁
+(H^(uu) = G^♯^(uu) − ĝ^(uu) and ĝ^(uu) ≡ 0); it enters 𝔞_k. All other terms involve Ξ_j with j < k. Ξ_k = 0 on S because h
+vanishes on N₀ ⊃ S and ê₃ is tangent to N₀. (7.2) follows from eq:tl5-hf-dk, |𝔇_V(A, A)| ≤ 4|ω(V)||A|² and
+d|A|/dv ≤ (|𝔞_k| + 2|ω(L̃)|)|A| + |𝔉_k| along the curves; the bound on 𝔇: 𝔇_V(A, A) = 8 Σ_i ω_i(V) Σ_N A_(iN)A_(0N), so
+|𝔇_V(A, A)| ≤ 8|ω(V)| (Σ_i|A_(i·)|²)^(1/2)|A_(0·)| ≤ 4|ω(V)| |A|². The defect form is the same inequality for Ξ_k − Ξ̃_k. ∎
+
+The orders needed at level four: Ξ₁ to Ξ₄ (with their derivatives along N₁ up to total order 4 and, in e_o, 5), and Ξ₅
+only inside 𝔟, multiplied by |H|. The derivatives of R̂ic that enter are of order ≤ 4 on N₁ (within certificates with
+K = 4). The weights μ^|I| of δ_w set the accuracy: a word with k letters T needs |Ξ_k| below about ε^♯ μ^(−k/2) (§8).
+
+## 8. δ_w on N₁
+
+**Lemma D8** (The flux of the data on N₁.) With e^(−φ) ≤ 1,
+
+    Σ_(|I|≤4) μ^|I| ∫_(N₁) e^(−φ)(e_o[Ψ_I] + 2Ω̂²|du(𝔟[Ψ_I])|) dμ dv
+        ≤ Σ_(|I|≤4) μ^|I| ∫_(N₁) (|D̂_(ê₄)Ψ_I|² + cΩ̂²|∇̸Ψ_I|² + 2Ω̂² z̲|Ψ_I|² + 2(√2 + 1/2) c Ω̂² η_H |D̂Ψ_I|²) dμ dv,   (8.1)
+
+and on N₁ each Ψ_I is a polynomial in the derivatives of h along N₁ and the Ξ_k, k ≤ |I| (T = ê₄ + c ê₃), with the seed's
+or ĝ's coefficients (the Lie derivatives of the frame), so (8.1) is bounded by Lemmas D6 and D7. The word I = ∅ carries
+weight 1:
+
+    μ⁰-part = ∫_(N₁) (|D̂_(ê₄)h|² + cΩ̂²|∇̸h|² + 2Ω̂² z̲|h|² + 2(√2 + 1/2)cΩ̂² η_H |D̂h|²) dμ dv,                  (8.2)
+
+which involves h|_(N₁) (ε₀ and ξ′) and, through |D̂h|, Ξ₁ multiplied by η_H.
+
+*Proof.* (F6) and Lemma D6 (|H| ≤ η_H). ∎
+
+So δ_w ≤ ε^♯ needs, at the least, η_H and the derivatives of h along N₁ below about ε^♯ (|N₁|)^(−1/2) in the measure
+dμ dv (|N₁| = 3 × the area of the spheres, weighted by 2Ω̂² z̲), and |Ξ_k| below about ε^♯ μ^(−k/2).
+
+## 9. (X) and (T) for Appendix C's backgrounds
+
+**Lemma D9.** For each case, (X) and (T) of thm:tl5-wg-data hold on N₀⁺ by thm:tl5-xt (a) (ĝ has the seed's 1-jet on
+N₀⁺ by lem:appc-approximant (b)), and on N₁ by thm:tl5-xt (c) if, with ε₀, ε₁ as in (F7) and K̄₁ ≥ K₁ (the formula of
+lem:tl5-xt-gauge (a) evaluated with ĝ's fields on N₁),
+
+    ε₀ ≤ 1/4,   2ε₀ + 4.996 (v* − 1/2) e^(K̄₁(v* − 1/2)) ε₁ < κ_m;  at v* = 7/2, K̄₁ ≤ 0.11:  2ε₀ + 20.9 ε₁ < 1/100.   (9.1)
+
+ε₀ is a supremum over N₁ of an explicit difference (the cone data of eq:cone-data, with R from the Raychaudhuri equation
+eq:cone-raychaudhuri, against the left edges of the cells (0, j)); ε₁ needs the development's first transverse
+derivatives on N₁ (lem:tl5-cip-jets (b): ∂_uR′ = ρ by one quadrature, lem:tl5-xt-rho; ∂_uγ′, ∂_uW′ by linear equations
+along v) against ĝ's on the left edges.
+
+*Proof.* thm:tl5-xt as stated (87:3100–3140); 4.996·3·e^(0.33) = 20.85 (computed). ∎
+
+## 10. Level six
+
+At N = 6, 𝔰 = max(|H|, |Ψ_B| (|B| ≤ 4), |D̂Ψ_B| (|B| ≤ 3), |D̂²Ψ_B| (|B| ≤ 2)) (def:tl5-hf-levels), which no longer
+vanishes on N₀: it contains Π and the order-4 quantities. η₀ ≥ max(𝔰, |Ψ_C| (|C| ≤ 6), |D̂Ψ_C| (|C| ≤ 5)) on N₀ needs the
+transverse derivatives of h of orders 3 to 6. Lemma D3 extends: the equations for ℒ_T^m h|_(N₀), m = 5, 6, are (2.1) with
+P the previous order and sources ℒ_T^(m−1)(2R̂ic); from m = 5 on, the commutator terms with π^T's third derivative and
+N(h) contribute products of lower jets (quadratic in Π at m = 5; Π² ~ 10⁻³⁶, estimated), and the coefficients involve
+the jets of ĝ of order 4 and 5 on N₀, which are G's and no longer the seed's. On N₁, Ξ_k to k = 6 (7 in 𝔟). R̂ic is needed
+to order 6 (certificates with K = 6). The closed form of Corollary D3′ survives for m ≤ 4 only; for m = 5, 6 the
+coefficients depend on x and the components couple, and (7.2)'s Gronwall form is used on N₀ as well.
+
+## 11. What a reader must check
+
+1. (F3): the seed's Christoffel symbols on N₀ in chapter 87's form of the seed metric (Ω̂ against W), and that ê₃ = ∂_u
+   (b = 0) on N₀.
+2. Lemma D1's expansion of (Ψ⁻¹)*g′ to the order used, and the form of the J₄ equation against lem:tl5-wg-wavemap.
+3. The commutator bookkeeping in Lemma D3 (a), (c): the orders of the derivatives of π^T in lem:tl5-hf-system's
+   monomials for words of length 2 and 3.
+4. The sign and slot order of 𝒞 in (2.1) against 87's (𝒞_αβ h)_μν = −R̂^ρ_μαβ h_ρν − R̂^ρ_ναβ h_μρ.
+5. That on N₀ ∩ D^κ the supremum in (4.1) may be taken over u ≤ u* (τ₁ = u on N₀).
+6. Lemma D7's claim that ∂_uH^(uu) is the only coefficient of Ξ_k other than the transport term, and the form
+   N(h) = H^(αβ)D̂_αD̂_βh + Q(h) against lem:tl5-hf-quasilinear.
+7. That lem:tl5-hfxi-residual (d) converts chart derivatives of order 4 of the f̃_ab into the bounds of |ℒ^J R̂ic|,
+   |J| = 4, that Lemma D4 needs (it is stated for order ≤ N − 1 = 3).
+8. The frame identity |𝔇_V(A, A)| ≤ 4|ω(V)||A|² (proof of Lemma D7).

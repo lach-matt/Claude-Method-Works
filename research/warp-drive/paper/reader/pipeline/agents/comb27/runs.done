@@ -1,0 +1,104 @@
+02:00:55 chainC start (budget 5700 s, pid 27297)
+02:00:55 started 1 4 -2.0 q_dDK 1e-05 _C1 (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375 SK_YT=1 SK_YP=1 SK_X1=2 SK_JNT=1 P27_S4=1 P27_S2=1 SL_SCH=2 SL_K1L2=1) levelM_dz.py 38c26247 [timeout 5700, avail 12381 MB]
+02:00:55 pid 27322 1 4 -2.0 q_dDK_C1
+02:01:45 end 1 4 -2.0 q_dDK_C1 rc 1 peakRSS_MB 1054
+02:01:46 started 1 4 -2.0 q_dDK 1e-05 _C2 (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_CSTAR=0.375 DZ_PATCH=dz1pt,ztpt,dz2,zfrmax) levelM_dz.py 38c26247 [timeout 5649, avail 12397 MB]
+02:01:46 pid 27433 1 4 -2.0 q_dDK_C2
+02:02:47 chainC start (budget 5700 s, pid 27567)
+02:02:47 started 1 4 -2.0 q_dDK 1e-05 _C1 (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375 SK_YT=1 SK_YP=1 SK_X1=2 SK_JNT=1 P27_S4=1 P27_S2=1 SL_SCH=2 SL_K1L2=1) levelM_dz.py 38c26247 [timeout 5700, avail 12398 MB]
+02:02:47 pid 27592 1 4 -2.0 q_dDK_C1
+02:06:18 end 1 4 -2.0 q_dDK_C1 rc 0 peakRSS_MB 1054
+02:06:18 started 1 4 -2.0 q_dDK 1e-05 _C2 (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_CSTAR=0.375 DZ_PATCH=dz1pt,ztpt,dz2,zfrmax) levelM_dz.py 38c26247 [timeout 5489, avail 12311 MB]
+02:06:18 pid 27917 1 4 -2.0 q_dDK_C2
+02:09:19 end 1 4 -2.0 q_dDK_C2 rc 0 peakRSS_MB 1055
+02:09:19 started 1 4 -1.1 q_dDK 1e-06 _C2G (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_CSTAR=0.375 DZ_PATCH=dz1pt,ztpt,dz2,zfr) levelM_dz.py 38c26247 [timeout 5308, avail 12265 MB]
+02:09:19 pid 28113 1 4 -1.1 q_dDK_C2G
+02:14:10 end 1 4 -1.1 q_dDK_C2G rc 0 peakRSS_MB 1846
+02:14:10 chainC done
+02:14:30 chainC start (budget 5700 s, pid 28395)
+02:14:30 started 1 4 -2.0 q_dDK 1e-05 _XSC (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_CSTAR=0.375 SK_YT=1 SK_YP=1 SK_X1=2 SK_JNT=1 P27_S4=1 P27_S2=1 SL_SCH=2 SL_K1L2=1 DZ_PATCH=dz1pt,ztpt,dz2,zfr) levelM_dz.py 38c26247 [timeout 5700, avail 12220 MB]
+02:14:30 pid 28420 1 4 -2.0 q_dDK_XSC
+02:17:11 end 1 4 -2.0 q_dDK_XSC rc 0 peakRSS_MB 1055
+02:17:11 started 2 4 -2.0 q_dDK 3e-05 _XSC (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_CSTAR=0.375 SK_YT=1 SK_YP=1 SK_X1=2 SK_JNT=1 P27_S4=1 P27_S2=1 SL_SCH=2 SL_K1L2=1 DZ_PATCH=dz1pt,ztpt,dz2,zfr) levelM_dz.py 38c26247 [timeout 5539, avail 12303 MB]
+02:17:11 pid 28618 2 4 -2.0 q_dDK_XSC
+02:19:51 end 2 4 -2.0 q_dDK_XSC rc 0 peakRSS_MB 1055
+02:19:51 started 1 4 -1.1 q_dDK 1e-06 _XSC (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_CSTAR=0.375 SK_YT=1 SK_YP=1 SK_X1=2 SK_JNT=1 P27_S4=1 P27_S2=1 SL_SCH=2 SL_K1L2=1 DZ_PATCH=dz1pt,ztpt,dz2,zfr) levelM_dz.py 38c26247 [timeout 5379, avail 12418 MB]
+02:19:51 pid 28813 1 4 -1.1 q_dDK_XSC
+02:24:42 end 1 4 -1.1 q_dDK_XSC rc 0 peakRSS_MB 1846
+02:24:42 started 2 4 -1.1 q_dDK 3e-06 _XSC (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_CSTAR=0.375 SK_YT=1 SK_YP=1 SK_X1=2 SK_JNT=1 P27_S4=1 P27_S2=1 SL_SCH=2 SL_K1L2=1 DZ_PATCH=dz1pt,ztpt,dz2,zfr) levelM_dz.py 38c26247 [timeout 5088, avail 12283 MB]
+02:24:42 pid 29093 2 4 -1.1 q_dDK_XSC
+02:29:33 end 2 4 -1.1 q_dDK_XSC rc 0 peakRSS_MB 1845
+02:29:33 started 1 4 -2.0 q_dDK 1e-05 _XSY (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375 SK_YT=1 SK_YP=1 SK_X1=2 SK_JNT=1 P27_S4=1 P27_S2=1 SL_SCH=2 SL_K1L2=1 DZ_PATCH=dz1pt,ztpt,dz2,zfr) levelM_dz.py 38c26247 [timeout 4797, avail 12377 MB]
+02:29:33 pid 29423 1 4 -2.0 q_dDK_XSY
+02:32:24 end 1 4 -2.0 q_dDK_XSY rc 0 peakRSS_MB 1055
+02:32:24 started 2 4 -2.0 q_dDK 3e-05 _XSY (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375 SK_YT=1 SK_YP=1 SK_X1=2 SK_JNT=1 P27_S4=1 P27_S2=1 SL_SCH=2 SL_K1L2=1 DZ_PATCH=dz1pt,ztpt,dz2,zfr) levelM_dz.py 38c26247 [timeout 4626, avail 12263 MB]
+02:32:24 pid 29602 2 4 -2.0 q_dDK_XSY
+02:35:15 end 2 4 -2.0 q_dDK_XSY rc 0 peakRSS_MB 1055
+02:35:15 started 1 4 -1.1 q_dDK 1e-06 _XSY (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375 SK_YT=1 SK_YP=1 SK_X1=2 SK_JNT=1 P27_S4=1 P27_S2=1 SL_SCH=2 SL_K1L2=1 DZ_PATCH=dz1pt,ztpt,dz2,zfr) levelM_dz.py 38c26247 [timeout 4455, avail 12204 MB]
+02:35:15 pid 29791 1 4 -1.1 q_dDK_XSY
+02:40:36 end 1 4 -1.1 q_dDK_XSY rc 0 peakRSS_MB 1846
+02:40:36 started 2 4 -1.1 q_dDK 3e-06 _XSY (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375 SK_YT=1 SK_YP=1 SK_X1=2 SK_JNT=1 P27_S4=1 P27_S2=1 SL_SCH=2 SL_K1L2=1 DZ_PATCH=dz1pt,ztpt,dz2,zfr) levelM_dz.py 38c26247 [timeout 4134, avail 12169 MB]
+02:40:36 pid 30243 2 4 -1.1 q_dDK_XSY
+02:45:57 end 2 4 -1.1 q_dDK_XSY rc 0 peakRSS_MB 1846
+02:45:57 chainC done
+02:46:18 chainC start (budget 4800 s, pid 30594)
+02:46:18 started 1 6 -2.0 q_dDK 1e-05 _XLU (SH_ROT=1 SH_CSTAR=0.375 SK_JNT=1 SK_ULO=0.11181 SL_SCH=2 SL_K1L2=1 DZ_PATCH=dz1pt,ztpt,dz2,zfr) levelM_dz.py 38c26247 [timeout 4800, avail 12383 MB]
+02:46:18 pid 30619 1 6 -2.0 q_dDK_XLU
+02:49:09 end 1 6 -2.0 q_dDK_XLU rc 0 peakRSS_MB 1055
+02:49:09 started 2 6 -2.0 q_dDK 3e-05 _XLU (SH_ROT=1 SH_CSTAR=0.375 SK_JNT=1 SK_ULO=0.11181 SL_SCH=2 SL_K1L2=1 DZ_PATCH=dz1pt,ztpt,dz2,zfr) levelM_dz.py 38c26247 [timeout 4629, avail 12216 MB]
+02:49:09 pid 30832 2 6 -2.0 q_dDK_XLU
+02:52:10 end 2 6 -2.0 q_dDK_XLU rc 0 peakRSS_MB 1055
+02:52:10 started 1 6 -1.1 q_dDK 1e-06 _XLU (SH_ROT=1 SH_CSTAR=0.375 SK_JNT=1 SK_ULO=0.11181 SL_SCH=2 SL_K1L2=1 DZ_PATCH=dz1pt,ztpt,dz2,zfr) levelM_dz.py 38c26247 [timeout 4448, avail 12191 MB]
+02:52:10 pid 31079 1 6 -1.1 q_dDK_XLU
+02:57:11 end 1 6 -1.1 q_dDK_XLU rc 0 peakRSS_MB 1846
+02:57:11 started 2 6 -1.1 q_dDK 3e-06 _XLU (SH_ROT=1 SH_CSTAR=0.375 SK_JNT=1 SK_ULO=0.11181 SL_SCH=2 SL_K1L2=1 DZ_PATCH=dz1pt,ztpt,dz2,zfr) levelM_dz.py 38c26247 [timeout 4147, avail 12226 MB]
+02:57:11 pid 31714 2 6 -1.1 q_dDK_XLU
+03:02:12 end 2 6 -1.1 q_dDK_XLU rc 0 peakRSS_MB 1846
+03:02:12 started 1 4 -2.0 q_dDK 1e-05 _LSC (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_CSTAR=0.375 SK_YT=1 SK_YP=1 SK_X1=2 SK_JNT=1 P27_S4=1 P27_S2=1 SL_SCH=2 SL_K1L2=1) levelM_dz.py 38c26247 [timeout 3846, avail 12409 MB]
+03:02:12 pid 32476 1 4 -2.0 q_dDK_LSC
+03:04:53 end 1 4 -2.0 q_dDK_LSC rc 0 peakRSS_MB 1054
+03:04:53 started 2 4 -2.0 q_dDK 3e-05 _LSC (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_CSTAR=0.375 SK_YT=1 SK_YP=1 SK_X1=2 SK_JNT=1 P27_S4=1 P27_S2=1 SL_SCH=2 SL_K1L2=1) levelM_dz.py 38c26247 [timeout 3685, avail 12326 MB]
+03:04:53 pid 32655 2 4 -2.0 q_dDK_LSC
+03:07:33 end 2 4 -2.0 q_dDK_LSC rc 0 peakRSS_MB 1054
+03:07:33 started 1 4 -1.1 q_dDK 1e-06 _LSC (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_CSTAR=0.375 SK_YT=1 SK_YP=1 SK_X1=2 SK_JNT=1 P27_S4=1 P27_S2=1 SL_SCH=2 SL_K1L2=1) levelM_dz.py 38c26247 [timeout 3525, avail 12361 MB]
+03:07:33 pid 362 1 4 -1.1 q_dDK_LSC
+03:12:24 end 1 4 -1.1 q_dDK_LSC rc 0 peakRSS_MB 1844
+03:12:24 started 2 4 -1.1 q_dDK 3e-06 _LSC (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_CSTAR=0.375 SK_YT=1 SK_YP=1 SK_X1=2 SK_JNT=1 P27_S4=1 P27_S2=1 SL_SCH=2 SL_K1L2=1) levelM_dz.py 38c26247 [timeout 3234, avail 12714 MB]
+03:12:24 pid 689 2 4 -1.1 q_dDK_LSC
+03:16:55 end 2 4 -1.1 q_dDK_LSC rc 0 peakRSS_MB 1844
+03:16:55 started 1 4 -2.0 q_dDK 1e-05 _PSC (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_CSTAR=0.375 DZ_PATCH=dz1pt,ztpt,dz2,zfr) levelM_dz.py 38c26247 [timeout 2963, avail 12517 MB]
+03:16:55 pid 1229 1 4 -2.0 q_dDK_PSC
+03:19:36 end 1 4 -2.0 q_dDK_PSC rc 0 peakRSS_MB 1055
+03:19:36 started 2 4 -2.0 q_dDK 3e-05 _PSC (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_CSTAR=0.375 DZ_PATCH=dz1pt,ztpt,dz2,zfr) levelM_dz.py 38c26247 [timeout 2802, avail 12406 MB]
+03:19:36 pid 1810 2 4 -2.0 q_dDK_PSC
+03:22:17 end 2 4 -2.0 q_dDK_PSC rc 0 peakRSS_MB 1055
+03:22:17 started 1 4 -2.0 q_dDK 1e-05 _PSY (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375 DZ_PATCH=dz1pt,ztpt,dz2,zfr) levelM_dz.py 38c26247 [timeout 2641, avail 12304 MB]
+03:22:17 pid 1989 1 4 -2.0 q_dDK_PSY
+03:24:57 end 1 4 -2.0 q_dDK_PSY rc 0 peakRSS_MB 1055
+03:24:57 started 2 4 -2.0 q_dDK 3e-05 _PSY (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375 DZ_PATCH=dz1pt,ztpt,dz2,zfr) levelM_dz.py 38c26247 [timeout 2481, avail 11940 MB]
+03:24:57 pid 2222 2 4 -2.0 q_dDK_PSY
+03:27:48 end 2 4 -2.0 q_dDK_PSY rc 0 peakRSS_MB 1055
+03:27:48 started 1 4 -1.1 q_dDK 1e-06 _PSY (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375 DZ_PATCH=dz1pt,ztpt,dz2,zfr) levelM_dz.py 38c26247 [timeout 2310, avail 11830 MB]
+03:27:48 pid 2638 1 4 -1.1 q_dDK_PSY
+03:33:09 end 1 4 -1.1 q_dDK_PSY rc 0 peakRSS_MB 1846
+03:33:09 started 2 4 -1.1 q_dDK 3e-06 _PSY (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375 DZ_PATCH=dz1pt,ztpt,dz2,zfr) levelM_dz.py 38c26247 [timeout 1989, avail 11983 MB]
+03:33:09 pid 3174 2 4 -1.1 q_dDK_PSY
+03:38:40 end 2 4 -1.1 q_dDK_PSY rc 0 peakRSS_MB 1845
+03:38:40 chainC done
+03:38:45 chainR start (budget 2400 s, pid 3687)
+03:38:45 started 1 4 -2.0 q_dDK 1e-05 _B0 (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_CSTAR=0.375) [] levelM_dz.py 38c26247 [timeout 2400, avail 11906 MB]
+03:38:45 pid 3715 1 4 -2.0 q_dDK_B0
+03:41:36 end 1 4 -2.0 q_dDK_B0 rc 0 peakRSS_MB 1054
+03:41:36 started 1 4 -2.0 q_dDK 1e-05 _BF (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_CSTAR=0.375) [G0V_TH=0.6875 G0V_TH2=0.03 G0V_SB=3e-4 G0V_SPL=0.99] levelM_dz.py 38c26247 [timeout 2229, avail 11771 MB]
+03:41:36 pid 3958 1 4 -2.0 q_dDK_BF
+03:44:16 end 1 4 -2.0 q_dDK_BF rc 0 peakRSS_MB 1054
+03:44:16 started 1 4 -2.0 q_dDK 1e-05 _PF (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_CSTAR=0.375 DZ_PATCH=dz1pt,ztpt,dz2,zfr) [G0V_TH=0.6875 G0V_TH2=0.03 G0V_SB=3e-4 G0V_SPL=0.99] levelM_dz.py 38c26247 [timeout 2069, avail 11752 MB]
+03:44:17 pid 4188 1 4 -2.0 q_dDK_PF
+03:46:57 end 1 4 -2.0 q_dDK_PF rc 0 peakRSS_MB 1055
+03:46:57 started 2 4 -2.0 q_dDK 3e-05 _BF (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_CSTAR=0.375) [G0V_TH=0.75 G0V_TH2=0.01 G0V_SB=1e-4 G0V_SPL=0.99] levelM_dz.py 38c26247 [timeout 1908, avail 11947 MB]
+03:46:57 pid 4402 2 4 -2.0 q_dDK_BF
+03:49:28 end 2 4 -2.0 q_dDK_BF rc 0 peakRSS_MB 1054
+03:49:28 started 2 4 -2.0 q_dDK 3e-05 _PF (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_CSTAR=0.375 DZ_PATCH=dz1pt,ztpt,dz2,zfr) [G0V_TH=0.75 G0V_TH2=0.01 G0V_SB=1e-4 G0V_SPL=0.99] levelM_dz.py 38c26247 [timeout 1757, avail 11826 MB]
+03:49:28 pid 4620 2 4 -2.0 q_dDK_PF
+03:52:08 end 2 4 -2.0 q_dDK_PF rc 0 peakRSS_MB 1055
+03:52:08 chainR done

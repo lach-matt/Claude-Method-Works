@@ -1,0 +1,56 @@
+{
+ "case": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwph/code_fix/wph/cases/1DA_form_cr1.json",
+ "rows": [
+  {
+   "id": "th0.5",
+   "W_case": 221938169341.96136,
+   "W_moved_by_dec": 0.5431,
+   "S_F_case": 43043299893529.1,
+   "S_F_moved_by_dec": 1.5985
+  },
+  {
+   "id": "th0.625",
+   "W_case": 203103959781.0499,
+   "W_moved_by_dec": 0.5431,
+   "S_F_case": 42977268807497.45,
+   "S_F_moved_by_dec": 1.5985
+  },
+  {
+   "id": "th0.6875",
+   "W_case": 198193528799.7442,
+   "W_moved_by_dec": 0.5431,
+   "S_F_case": 42960893768231.32,
+   "S_F_moved_by_dec": 1.5985
+  },
+  {
+   "id": "th0.75",
+   "W_case": 196684100036.84964,
+   "W_moved_by_dec": 0.5431,
+   "S_F_case": 42955976678870.72,
+   "S_F_moved_by_dec": 1.5985
+  },
+  {
+   "id": "th0.8125",
+   "W_case": 195213639758.63522,
+   "W_moved_by_dec": 0.5431,
+   "S_F_case": 42951064669461.086,
+   "S_F_moved_by_dec": 1.5985
+  },
+  {
+   "id": "th0.875",
+   "W_case": 193251525768.20175,
+   "W_moved_by_dec": 0.5431,
+   "S_F_case": 39064453932543.09,
+   "S_F_moved_by_dec": 1.5985
+  },
+  {
+   "id": "th1.0",
+   "W_case": 170403116824.98404,
+   "W_moved_by_dec": 0.5431,
+   "S_F_case": 35298769663190.516,
+   "S_F_moved_by_dec": 1.5985
+  }
+ ],
+ "elements": [],
+ "refusals": []
+}

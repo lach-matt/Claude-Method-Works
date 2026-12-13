@@ -1,0 +1,4 @@
+2026-12-05: RIG-AUD2's fixed copies of tmk.py, ball.py and rhat.py adopted verbatim from aud2/fix/
+(m1 broadcast guard in _spein, m2 outward rounding of rhat's sum, n1 non-finite guards).
+Originals kept in pre_aud2/. Review: notes/reviews/R-RIG-AUD2.md (commit 71fce03d).
+Effect measured by the auditor: benchmark bit-identical; pilot interval moves 6e-14 relative (m2).

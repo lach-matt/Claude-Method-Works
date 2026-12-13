@@ -1,0 +1,29 @@
+mons = {1, u, v, x, u^2, u v, u x, v^2, v x, x^2};
+X = {u, v, x, p1, p2};
+rnorm[coef_, pt_] := Module[{R, m, n, W, s, P, Q, w, Gx, b, g, dg, ddg, rule, gp, gpi, dgp, ddgp, dgi, Gam, dGam, Rup, Rlo, cc, Om, T, E0, kinv, Rr, prec = 120},
+  {R, m, n, W, s} = coef . mons;
+  P = (2 (1 + x) m - (1 - x) n)/3; Q = (2 (1 - x) n - (1 + x) m)/3; w = 1 - x^2;
+  Gx = R^2 Exp[-2 (P + Q)]/(4 w); b = w s;
+  g = ConstantArray[0, {5, 5}];
+  g[[1, 2]] = -2 Exp[2 W]; g[[2, 1]] = -2 Exp[2 W];
+  g[[1, 1]] = Gx b^2; g[[1, 3]] = -Gx b; g[[3, 1]] = -Gx b; g[[3, 3]] = Gx;
+  g[[4, 4]] = R^2 (1 + x) Exp[2 P]/2; g[[5, 5]] = R^2 (1 - x) Exp[2 Q]/2;
+  dg = Table[D[g, X[[d]]], {d, 5}];
+  ddg = Table[D[g, X[[d]], X[[e]]], {d, 5}, {e, 5}];
+  rule = Thread[{u, v, x} -> pt];
+  gp = N[g /. rule, prec]; dgp = N[dg /. rule, prec]; ddgp = N[ddg /. rule, prec];
+  gpi = Inverse[gp];
+  dgi = Table[-gpi . dgp[[d]] . gpi, {d, 5}];
+  (* second-kind Christoffels and their derivatives *)
+  Gam = Table[1/2 Sum[gpi[[a, e]] (dgp[[cI, e, bI]] + dgp[[bI, e, cI]] - dgp[[e, bI, cI]]), {e, 5}], {a, 5}, {bI, 5}, {cI, 5}];
+  dGam = Table[1/2 Sum[dgi[[d, a, e]] (dgp[[cI, e, bI]] + dgp[[bI, e, cI]] - dgp[[e, bI, cI]]) + gpi[[a, e]] (ddgp[[d, cI, e, bI]] + ddgp[[d, bI, e, cI]] - ddgp[[d, e, bI, cI]]), {e, 5}], {d, 5}, {a, 5}, {bI, 5}, {cI, 5}];
+  (* R^a_bcd = d_c Gam^a_db - d_d Gam^a_cb + Gam^a_ce Gam^e_db - Gam^a_de Gam^e_cb *)
+  Rup = Table[dGam[[cI, a, dI, bI]] - dGam[[dI, a, cI, bI]] + Sum[Gam[[a, cI, e]] Gam[[e, dI, bI]] - Gam[[a, dI, e]] Gam[[e, cI, bI]], {e, 5}], {a, 5}, {bI, 5}, {cI, 5}, {dI, 5}];
+  Rlo = Table[Sum[gp[[a, e]] Rup[[e, bI, cI, dI]], {e, 5}], {a, 5}, {bI, 5}, {cI, 5}, {dI, 5}];
+  cc = N[(1 - 1/pt[[1]]^2)/2, prec]; Om = Exp[W /. rule]; Om = N[Om, prec];
+  T = {cc, 1, cc (b /. rule), 0, 0}; T = N[T, prec];
+  E0 = T/(2 Sqrt[cc] Om);
+  kinv = gpi + 2 Outer[Times, E0, E0];
+  Rr = Nest[Transpose[kinv . #, {4, 1, 2, 3}] &, Rlo, 4]; N[Total[Rlo Rr, 4], 40]];
+res = {rnorm[{{(127/20),(1/4),(0/1),(3/20),(-3/10),(-3/10),(1/5),(0/1),(1/20),(3/20)},{(1/4),(-3/5),(0/1),(1/20),(0/1),(1/20),(-1/10),(-1/4),(-1/10),(-9/20)},{(9/20),(0/1),(-1/2),(3/20),(1/20),(-1/2),(7/20),(3/10),(-3/5),(1/5)},{(1/4),(-1/20),(3/10),(1/5),(3/20),(1/10),(3/20),(1/5),(3/10),(1/10)},{(1/20),(-3/20),(-1/4),(-3/10),(-1/20),(1/20),(0/1),(-3/10),(-3/20),(-1/5)}}, {(-38/5),(11/5),(-71/100)}]};
+ToString[CForm /@ res]

@@ -1,0 +1,93 @@
+{
+ "schema": "WPG1-ROWC/1",
+ "G": {
+  "given": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpg1/ctl/e2e_K3/G1_store_K3.json",
+  "given_sha256": "65f79e0aedddfc9d2347db537542a6f7511559679edefa0f35eed0ce4aaafa17"
+ },
+ "G_K": 3,
+ "G_base": "SlabStore",
+ "G_m1": true,
+ "s1": {
+  "path": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpg1/data/s1_dump.json",
+  "sha256": "9b9ca592090c2364c97d4671318d3da298e53dec1e4e9f1227c494befe4abea3",
+  "id": "1a1d68d1ff6cb29cdedf3f41cee483e217b8211f74e41b41446047163794322b",
+  "s1": "8586222425339459/73786976294838206464",
+  "s1_hex": "0x1.e811fb19ff643p-14",
+  "s1_repr": "0.00011636501258745998",
+  "source": "evaluator-dump",
+  "run_digest": null,
+  "case": [
+   1,
+   "A"
+  ],
+  "equal_to_dump": true,
+  "dump_k_s1": "0.00011636501258745998",
+  "dumps_k_s1": {
+   "sgdump": "0.00011636501258745998"
+  }
+ },
+ "store_digest": "f10569a9910bec4aa1943af9eb54b74e7e45b912b44060ca4166d5aeee1e33c7",
+ "theta": "0.6875",
+ "mu": "1e-05",
+ "s_flat": "0.0003",
+ "rows": {
+  "Phi": {
+   "hi": "180806499834044128",
+   "float": 1.8080649983404413e+17,
+   "label": "FLOAT",
+   "src": "G r_w(Pho, Phi), K=3",
+   "text": "87:5833-5837 (r_(w,s), b_(o,s), b_(i,s)); r_w 4621-4622; aleph form 11990 with K^D kept 11985"
+  },
+  "R_rho": {
+   "hi": "90915464972367167488",
+   "float": 9.091546497236717e+19,
+   "label": "FLOAT",
+   "text": "87:5833-5837 (r_(w,s), b_(o,s), b_(i,s)); r_w 4621-4622; aleph form 11990 with K^D kept 11985",
+   "src": "sup C_(inf,rho) * Phi with C_(inf,rho) = 502.83294602691393 (FLOAT), a named input from F's side"
+  },
+  "R_0": {
+   "hi": "7425963226041665536",
+   "float": 7.425963226041666e+18,
+   "label": "FLOAT",
+   "text": "87:5833-5837; 4621-4622; 11990",
+   "src": "sup C_(inf,0) * Phi with C_(inf,0) = 41.0713289226753 (FLOAT), a named input from F's side",
+   "per_cell": {
+    "hi": "3120707472886244352",
+    "float": 3.1207074728862444e+18,
+    "label": "FLOAT",
+    "src": "G r_w(b_0o, b_0i) with the base's per-cell C_(P,0)^v"
+   },
+   "condition_label": "FLOAT",
+   "condition_src": "measured at the dump nodes only (k0check.py --nodes); not proved on G's cells",
+   "condition": "K_0 = C_(P,0)^v k_B, i.e. C_(P,0)^0 k_A <= C_(P,0)^v k_B on D^kappa (at every node of the WPP dump the ratio is at most 0.66, with the evaluator's k_A)"
+  },
+  "r_Mrho": {
+   "hi": "76521669998279.25",
+   "float": 76521669998279.25,
+   "label": "FLOAT",
+   "text": "87:7197-7198 (r_M^u); r_M 4993",
+   "src": "NOT BUILT: SLAB-G r_M needs S_M's point functions (Om, m, v6R3, v8R3, kk2, k2p, k0u, kmu, w1, w2, lG, lJG, LP2, D, dg2, kg, l2, v4R3, v6, v4, k2z, vol): no producer on the store or from PORT-B; the case file's value carried"
+  },
+  "r_M0": {
+   "hi": "739577720.48051035404205322265625",
+   "float": 739577720.4805104,
+   "label": "FLOAT",
+   "text": "87:7197-7198 (r_M^u); r_M 4993",
+   "src": "NOT BUILT: as r_Mrho; the case file's value carried"
+  },
+  "C_rho_eps": {
+   "hi": "39.9746030050023222202071337960660457611083984375",
+   "float": 39.97460300500232,
+   "label": "FLOAT",
+   "text": "87:6486 (eps^w)",
+   "src": "NOT BUILT: SLAB-G S_norm (conv_r) on the same family (k2, g_rho^v): no producer; the case file's value carried"
+  },
+  "c_epsM": {
+   "hi": "52546577.74960513412952423095703125",
+   "float": 52546577.749605134,
+   "label": "FLOAT",
+   "text": "87:7199 (eps_M^u); eps_M 4994",
+   "src": "NOT BUILT: as r_Mrho (eps_M^u from the same sums); the case file's value carried"
+  }
+ }
+}

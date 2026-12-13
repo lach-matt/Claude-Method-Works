@@ -1,0 +1,8 @@
+16:15:48 started 1 4 -2.0 q_dDK 1e-05 _WB0x [TH=0.6875 TH2=0.03 SB=3e-4 SPL=0.99 EXTRA=WL2_XROWS=1] avail 11619 MB
+16:22:07 end 1 4 -2.0 q_dDK_WB0x rc 0
+16:22:08 started 1 4 -2.0 q_dDK 1e-05 _WR1x [TH=0.6875 TH2=0.03 SB=3e-4 SPL=0.99 EXTRA=WL2_XROWS=1 WPE_PHI=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpe/r1/phi_1A_c2p.npz WPE_PHIMODE=tau] avail 11505 MB
+16:28:18 end 1 4 -2.0 q_dDK_WR1x rc 0
+21:01:45 started 1 4 -2.0 q_dDK 1e-05 _WV0 [TH=0.6875 TH2=0.03 SB=3e-4 SPL=0.99 EXTRA=WL2_XROWS=1 WPE_PHI=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/r/phi_1A_V0.npz WPE_PHIMODE=tau] avail 11924 MB
+21:04:58 end 1 4 -2.0 q_dDK_WV0 rc 0
+21:04:58 started 1 4 -2.0 q_dDK 1e-05 _WV0x [TH=0.6875 TH2=0.03 SB=3e-4 SPL=0.99 EXTRA=WL2_XROWS=1 WPE_PHI=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/r/phi_1A_V0x.npz WPE_PHIMODE=tau] avail 11736 MB
+21:08:01 end 1 4 -2.0 q_dDK_WV0x rc 0

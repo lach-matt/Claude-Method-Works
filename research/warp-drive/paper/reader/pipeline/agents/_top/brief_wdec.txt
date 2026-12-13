@@ -1,0 +1,66 @@
+You are W-DEC, a builder for the reader's edition of the mathematics paper "Five-Dimensional Vaidya Black Holes as
+High-Frequency Limits of Vacuum Spacetimes". The question you answer decides whether case (1, D_A) can be certified at
+its present targets, so measure carefully and say plainly what you find.
+
+THE PROBLEM. W is the coefficient of 𝔜 in 𝔰_*^ℵ[𝔜] (chapters/87-ten-l5.md, about line 7808), the constant of the
+closing at index ℵ. WP-F (notes/reports/WPF.md, §4.1a) found that at (1, D_A), with PORT-B's proved letter-free parts in
+place of the evaluator's floats (letters still stub), log10 W rises from 11.297089 (the record) to 11.928498: +0.6314
+decades. WPH (notes/reports/WPH.md, §4.7) found that in D_A the closing binds by only 0.011 decades, so the rise passes
+almost wholly into the targets: the (1, D_A) pins fall from (−20.47, −20.62) to about (−21.09, −21.24) (FLOAT what-if).
+The pre-flight (notes/reports/PREFLIGHT.md, lines 74-82) gives the running production 0.78 decades on ϱ at element
+(2,1) at the rule row, less up to 0.27 for an allowance; a fall of 0.62 would leave little or nothing. The rise was not
+decomposed. Its pieces are visible: at 1,000 evaluator nodes taken as degenerate chart boxes (so no cell width at all),
+every first-order quantity already sits 0.08 to 0.59 decades above the evaluator's (C_S^f +0.20..+0.59, C_S^h
++0.28..+0.56, C_P⁰ +0.27..+0.55, C₁ +0.08..+0.57, 𝔨_rec +0.09..+0.57, the entry +0.12..+0.57); on cells the proved
+upper end is a further 2.2 to 5.8 times the largest node value in the cell. WP-F attributes the node part to the
+choices: the evaluator optimises 𝔲₀ per node, takes the best of its candidate face forms, and picks t for 𝔶₀^h from a
+list per μ; PORT-B uses its 𝔲₀ rule, 11 forms, 𝔶₀^h = 0.01μ⁻², 𝔥 = 2·10⁻⁴; the proved run uses the leaf 𝔰₁ =
+1.16365·10⁻⁴ where the evaluator's HMAX is 7.49989·10⁻⁴. PORT-B's own cell/point ratios for the face integrals explain
+at most 0.045 decades.
+
+YOUR TASK, in order (work in S/wdec/; S = /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad).
+1. Read: WPF.md (§§1, 2.2-2.4, 4.1, 4.1a) and its code S/wpf/ (wpfrun.py, wpfnodes.py, prov4.py, wpf.py, provider.py,
+   NOTES.md); PORT-B (notes/reports/PORT-B.md, its review notes/reviews/R-PORT-B.md, the code S/portb/, and the
+   review's fixes in S/rportb/ if any); the evaluator S/comb27/levelM_dz.py (md5 38c26247; the lines WPF cites:
+   805-835, 1446-1449, 2265, 2513, 2539-2586); WPH.md §§1.3-1.5 and 4.7; and in chapter 87 (md5 134adfed) the
+   definitions of every quantity above at index ℵ and of the free choices (𝔲₀, the face forms, 𝔶₀^h ∈ (0, μ⁻²] at
+   about 7914, 𝔥, 𝔰₁ and its conditions at 9969-9970).
+2. Decompose the node part. At WPF's 1,000 nodes, for each quantity, switch PORT-B's choices one at a time to the
+   evaluator's (𝔰₁/HMAX, 𝔲₀, face form, 𝔶₀^h and t, 𝔥, 𝔤₁, and any other difference you find) in a copy of the proved
+   code, and measure the shift of each quantity and of W, signed and sized, with what remains unexplained. Then all
+   together: does the proved code at the evaluator's choices reproduce the evaluator's node values to rounding? If not,
+   find the difference and attribute it (to the text, the evaluator or PORT-B).
+3. Admissibility. For each choice, say whether the text lets the proved evaluation make it per cell (it must be one
+   value over a cell, or a rule whose bound holds over the cell), and whether the evaluator's choice is admissible
+   under the text at all. If the evaluator uses a choice the text does not allow (for instance an 𝔰₁ or 𝔥 that the
+   text's conditions forbid at that row), the record's W is too low, and that is a finding about the record, not a
+   loss to recover; size it.
+4. The cell part. At the cells that set the maximum of the proved W (WPF found the lead in 𝔨_rec, 64.5 %, and
+   𝔤₁C_S^h, 35.5 %), measure how the proved upper end falls with finer cells (cover and query levels) and with per-cell
+   choices, and estimate where it settles.
+5. The answer: the lowest proved W at (1, D_A) you can reach with admissible choices, as log10 and in decades over the
+   record, with its cost (CPU-s, peak memory) and what it would take to run it over the whole cover; and by WPH's
+   relation (0.6314 decades of W cost 0.618 of each target) what targets it gives, labelled FLOAT where the letters or
+   other inputs are still floats or stubs. If you implement improved choices, keep them behind switches whose old
+   setting reproduces PORT-B and WPF exactly, prove any new bound you rely on in the report, and give selftests with
+   negative controls.
+
+Write the report to S/reader/reports/W-DEC.md (shape: summary first, then sections, then "What is left", then files
+with md5s), and keep S/wdec/NOTES.md as you go.
+
+RULES.
+- Edit no repository file and commit nothing. Never write in the repository root. Do not read method/, drive/,
+  extracted/ or recovered/. Never use the Workflow tool; spawn no subagents.
+- S/wpf/ is in use by WP-F (it is running more cases there); S/portb/, S/rportb/, S/comb27/, S/wph/, S/bsolv/,
+  S/prodprep/ and every other agent's directory are read only; copy what you need into S/wdec/. Never signal a process
+  you did not start; PIDs 650 (reference), 673 (production) and 716 (its watcher) must never be touched.
+- Every job: begin with `echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj;`, nice 19,
+  OMP_NUM_THREADS=OPENBLAS_NUM_THREADS=MKL_NUM_THREADS=1, PYTHONDONTWRITEBYTECODE=1, one at a time, under 2.5 GB (check
+  VmHWM on a pilot), started only if `free -m` shows more than 4,000 MB available, background commands with an explicit
+  timeout under 100 minutes. Four cores, shared with two long runs and six other agents: costs in CPU-seconds.
+- Nothing is a result unless proved or rigorously enclosed; floats are labelled FLOAT. State what you checked and how.
+- Refer to the author as they/them. Plain prose, no AI language.
+
+HAND BACK (once, when done or genuinely blocked) with: a five-line summary; the decomposition table (choice → shift of
+W, signed); the admissibility verdict per choice; the lowest proved W reached and the targets it gives; costs; the
+report's path and md5.

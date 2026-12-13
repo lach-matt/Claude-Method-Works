@@ -1,0 +1,11 @@
+2026-12-12T01:50:35Z start (13041 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpl4/wpd4/wpd.py l4 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpl4/runs/tB2 0 100
+2026-12-12T02:22:14Z l4 L00/c00100 cells 2 computed cpu 1452.0 s (726.00 s/cell) VmHWM 129 MB failed 0 sha 9588682649da98e8
+2026-12-12T02:22:15Z end rc=0
+2026-12-12T02:22:15Z start (13048 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpl4/wpd4/wpd.py verify /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpl4/runs/tB2
+level 0: 720 cells, 360 chunks, 1 complete and consistent
+Lambda_4 records (levels computed: [0]): 1 complete and consistent, 0 pending
+cf element (2,1): not written
+359 chunk files or gphi elements not written: the summary below is over what is written
+case 1A: over 2 leaf cells meeting D^kappa: K3 <= 4048.17 (L 3791.25, threshold 21332.03), k3^psi <= 5.50314, k3^psi(nu) <= 81.4631  [run not finished: partial]
+verify: 0 problems
+2026-12-12T02:22:15Z end rc=0

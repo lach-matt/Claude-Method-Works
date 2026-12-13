@@ -1,0 +1,8 @@
+synthetic blocks: 20 of shape (105, 137, 185), 406 MB of quotients; RSS 477 MB
+side A: 8 cells, gphi_cells 160.9 CPU-s (20.1 per cell); background cell_jets: 2 calls, 40 cell evaluations, 41.0 CPU-s; phic timing (wall) {'jets': 104.4, 'ptab': 112.1, 'sideA_total': 585.6, 'total': 802.0}; Gmax k3 2.259; peak RSS 1684 MB
+   cell_jets: 8 cells, N 3, 19.2 CPU-s; t_poly 19.2 t_blend 0.0
+   cell_jets: 32 cells, N 3, 21.8 CPU-s; t_poly 21.7 t_blend 0.0
+side B: 8 cells, gphi_cells 141.0 CPU-s (17.6 per cell); background cell_jets: 2 calls, 40 cell evaluations, 37.2 CPU-s; phic timing (wall) {'jets': 99.1, 'ptab': 100.8, 'sideB_total': 544.5, 'total': 744.4}; Gmax k3 2.257; peak RSS 1770 MB
+   cell_jets: 8 cells, N 3, 18.5 CPU-s; t_poly 18.5 t_blend 0.0
+   cell_jets: 32 cells, N 3, 18.7 CPU-s; t_poly 18.7 t_blend 0.0
+[cpujob] exit 0, wall 1555.7 s, cpu 303.9 s (user 246.1, sys 57.7), maxrss 1786 MB

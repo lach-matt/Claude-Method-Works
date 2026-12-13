@@ -1,0 +1,7 @@
+21:58:09 guard: /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pres2/runs2b.sh 51 65 rc 0 peak 0 MB
+21:58:30 guard: python3 -c import numpy as np, time; a=np.ones(20_000_000); time.sleep(6) over 50 MB (181 MB), killing 20906
+21:58:30 guard: python3 -c import numpy as np, time; a=np.ones(20_000_000); time.sleep(6) rc 143 peak 181 MB
+22:12:14 guard: /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pres2/runrow2.sh rc 0 peak 0 MB
+22:23:48 guard: ./runC.sh 2 -2.0 3e-5 ../rig/gres/s2_sub2x_c*.npz|sub2x.npz res_2A.json cv/2A_v0e/s2_sub2xA_c*.npz|sub2xA.npz;cv/2A_v2e/s2_sub2xA_c*.npz|sub2xA.npz;cv/2A_v3e/s2_sub2xA_c*.npz|sub2xA.npz;cv/2A_v4e/s2_sub2xA_c*.npz|sub2xA.npz;cv/2A_v4we/s2_sub2xA_c*.npz|sub2xA.npz rc 0 peak 976 MB
+22:43:45 guard: ./runC.sh 2 -1.1 3e-6 ../rig/gres/s2_sub2x_c*.npz|sub2x.npz res_2D.json cv/2D_v0e/s2_sub2x_c*.npz|sub2x.npz;cv/2D_v2e/s2_sub2x_c*.npz|sub2x.npz;cv/2D_v3e/s2_sub2x_c*.npz|sub2x.npz;cv/2D_v4e/s2_sub2x_c*.npz|sub2x.npz;cv/2D_v4we/s2_sub2x_c*.npz|sub2x.npz rc 0 peak 1823 MB
+23:39:33 guard: /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pres2/rundiag.sh rc 0 peak 2386 MB

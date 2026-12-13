@@ -1,0 +1,19 @@
+{
+ "served": {},
+ "fell_back": {
+  "alphaA": 25128,
+  "aA1": 25128,
+  "aA7": 25128,
+  "varpi": 25128
+ },
+ "refusals": {
+  "missing-leaf": 24752,
+  "gap": 25480,
+  "empty": 24
+ },
+ "store": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov/pilot/tB2b",
+ "levels": 1,
+ "leaves": 720,
+ "label": "FLOAT",
+ "trace": []
+}

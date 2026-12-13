@@ -1,0 +1,14 @@
+== p1Asnap
+NOT READY
+  - no DONE.json: the run has not finished (workers may still be at work)
+  - no refine.log
+  - installs not registered: cpl, cpf2, ax (registered: none)
+  - L4 not enabled
+  levels [0], extras [], l4 off, claims held 0, STOP False
+rc 1
+== pilot/pq
+NOT READY
+  - claims held (a worker at work): claims/l4_L00/c00000
+  - installs not registered: cpf2, ax (registered: cpl)
+  levels [0], extras ['cpl'], l4 on, claims held 1, STOP False
+rc 1

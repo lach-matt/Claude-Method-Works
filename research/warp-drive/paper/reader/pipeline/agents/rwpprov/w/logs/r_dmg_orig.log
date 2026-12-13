@@ -1,0 +1,14 @@
+start 2026-12-12T22:22:27Z avail 11053MB: python3 dmg.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpprov/w/prov
+old-chunk    served                       want refuse (engine) or flag L3 served 4892534.763231279; old chunk 4892534.763231279, current 4892534.763231279; meta wpd 1477e3e6 gf None
+overlap-dup  refused plan                 want refused plan           plan: level 1 cell 4 is not a child of its parent's bisection
+overlap-wide refused plan                 want refused plan           plan: level 1 cell 3 is not a child of its parent's bisection
+overlap-L0   refused plan                 want refused plan           plan: element (2, 1) level 0: a cell twice
+gphi-elem    served                       want refused (meta.element) Grho 10.555642475458704, meta.element [1, 1]
+gphi-nometa  served                       want refused binding        Grho 10.555642475458704
+gphi-kmax2   served                       want refused quantity       Grho 2.014918323504648 (true record 10.5556)
+gphi-inf     served                       want refused quantity       Grho inf
+gphi-neg     served                       want refused quantity       Grho -1.0
+empty-sha    refused checksum             want refused checksum       checksum: chunk L00/c00003 fails its checksum
+empty-sha-dg rc 1                         want listed incomplete      IndexError: list index out of range
+CPURUN rc 0 cpu_user 1.2 cpu_sys 0.1 wall 4.5 maxrss_MB 57
+end 2026-12-12T22:22:32Z rc 0

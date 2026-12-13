@@ -1,0 +1,25 @@
+RESUME NOTICE (2026-12-11). Your earlier session on this task was stopped by the coordinator at the weekly usage pause
+(2026-12-06, about 21:10 UTC), and the machine has since been restarted. Your directory, its files and its NOTES.md are
+intact. None of your jobs is running, and the outputs of jobs that were running at the stop (see the end of your
+NOTES.md) may be incomplete: check that a file is complete (its log ends normally, its record count is right) before
+using it, and rerun what was cut off.
+
+1. Read your brief in full, then your NOTES.md in full, then continue from where the notes end. Do not redo work the
+   notes record as done and checked; do re-check anything the notes mark as running or unverified at the stop.
+2. Changes since your brief was written:
+   - The production is now PID 673 (`rule run`, segment 1 of (1, D_A)), its watcher PID 716, and the reference solve
+     PID 650 (`solver_qd_fix s1C.cfg`). They replace the PIDs 1265, 1372 and 360 in the briefs. Never signal them or
+     touch their files or directories.
+   - The chapter is unchanged (chapters/87-ten-l5.md, md5 134adfed).
+   - S/reader/ now holds only reports/, reviews/ and pgrd23/ (November's review trees were deleted with the author's
+     approval). Nothing you wrote is affected.
+   - Five agents run at once (WPF, WPP, WPE, WPH, PHI-F) beside the two runs, on 4 cores and 16 GB. Keep every job at
+     most 2.5 GB resident: measure VmHWM (/proc/<pid>/status) on a pilot before a full run and record the peaks in your
+     report's costs. One job at a time; start one only when `free -m` shows more than 4,000 MB available.
+3. All other ground rules of your brief stand: the repository is read-only for you, never plain assemble.py, never
+   read method/, drive/, extracted/ or recovered/, `echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj;`
+   then nice 19 and single-threaded BLAS for every job, explicit timeouts under 100 minutes, no Workflow tool, no
+   subagents, notes kept current in NOTES.md, the author referred to as they/them.
+4. Write your final report to the path your brief names (S/reader/reports/<NAME>.md; if you wrote an interim version,
+   update it in place) and hand back as your brief asks. If the write is refused, put the whole report in your final
+   answer and say so at the top.

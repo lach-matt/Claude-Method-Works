@@ -1,0 +1,8 @@
+start Sun Dec 13 07:29:30 UTC 2026 avail 9507MB: python3 devr.py --mode node --seed 1 --n 190 --i 95 --N 40 --K 4 --hat /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpdn2/out/hat/prep_1A.pkl --vstop 0.6 --out /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpdn2/out/test/node95_short.json
+step 0 [1/2,439/800] it 3 cpu 0.9 r [10.2717038205 +/- 5.20e-12]
+step 1 [439/800,239/400] it 2 cpu 0.9 r [10.2958483369 +/- 1.67e-11]
+step 2 [239/400,517/800] it 2 cpu 0.9 r [10.3199939318 +/- 2.47e-11]
+done cpu 5.0
+rusage: exit 0 cpu_user 5.4 s cpu_sys 0.1 s maxrss 110 MB wall 39.8 s
+exit 0
+end Sun Dec 13 07:30:11 UTC 2026 wall 41 s

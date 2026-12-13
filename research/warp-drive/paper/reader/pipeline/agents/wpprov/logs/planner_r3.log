@@ -1,0 +1,19 @@
+start 2026-12-12T21:01:20Z avail 11585MB: python3 planner.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov/plan_dry /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov/plan_dry2 --leaf 1,0
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov/prov/planner.py", line 121, in <module>
+    main()
+    ~~~~^^
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov/prov/planner.py", line 105, in main
+    lev, arr, rep = plan(St, named)
+                    ~~~~^^^^^^^^^^^
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov/prov/planner.py", line 68, in plan
+    q.append(St.value_at(l, i, 'let:' + nm)[0])              # R3: refuses when the parent's chunk is not written
+             ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov/prov/storeprov.py", line 521, in value_at
+    self._chunk(lev, c)
+    ~~~~~~~~~~~^^^^^^^^
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov/prov/storeprov.py", line 405, in _chunk
+    raise Refusal('missing-leaf', 'chunk L%02d/c%05d not written' % (lev, c))
+storeprov.Refusal: missing-leaf: chunk L01/c00000 not written
+CPURUN rc 1 cpu_user 0.3 cpu_sys 0.1 wall 0.9 maxrss_MB 47
+end 2026-12-12T21:01:21Z rc 0

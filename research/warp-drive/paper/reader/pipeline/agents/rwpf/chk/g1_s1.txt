@@ -1,0 +1,3 @@
+- the evaluator's C_P⁰ is T_CP0S·max(G1X·C_S^h, C_S^f) at every sampled node (log10 0.0e+00 … 0.0e+00), G1X = 1.02; the
+  text's 𝔤₁ = 1 + 2𝔰_♭ = 1.002. The run used 1.0006 (sflat 3·10⁻⁴), 6.07·10⁻⁴ decades below the text's on the 𝔤₁C_S^h
+  branch, so every C_P⁰ figure of this section is short by that much; the rerun with 1.002 closes the section [R-WPF].

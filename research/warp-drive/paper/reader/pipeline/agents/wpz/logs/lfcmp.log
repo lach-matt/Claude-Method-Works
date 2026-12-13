@@ -1,0 +1,38 @@
+2026-12-12T04:36:19Z start (12820 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpz/run/vm.py lfcmp.py 1 0.744248,0.417567,-0.5;-0.03,-0.27,-0.9 1S
+B_0_0 exact 0.670554  lemmaF(full) 1.122149  exact <= lemmaF: True
+B_1_1 exact 0.933344  lemmaF(full) 1.122149  exact <= lemmaF: True
+B_0_1 exact 0.178212  lemmaF(full) 0.178212  exact <= lemmaF: True
+B_0_3 exact 4.805019  lemmaF(full) 5.481414  exact <= lemmaF: True
+B_1_3 exact 5.130180  lemmaF(full) 5.977760  exact <= lemmaF: True
+B_3_3 exact 5.129138  lemmaF(full) 5.129138  exact <= lemmaF: True
+B_0_2 exact 0.744655  lemmaF(full) 0.826854  exact <= lemmaF: True
+B_2_3 exact 3.992192  lemmaF(full) 4.930179  exact <= lemmaF: True
+B_0_0 exact 0.058480  lemmaF(full) 0.135809  exact <= lemmaF: True
+B_1_1 exact 0.132440  lemmaF(full) 0.135809  exact <= lemmaF: True
+B_0_1 exact 0.006185  lemmaF(full) 0.006185  exact <= lemmaF: True
+B_0_3 exact 0.845963  lemmaF(full) 0.977309  exact <= lemmaF: True
+B_1_3 exact 0.673225  lemmaF(full) 0.737448  exact <= lemmaF: True
+B_3_3 exact 0.556914  lemmaF(full) 0.556914  exact <= lemmaF: True
+B_0_2 exact 0.164961  lemmaF(full) 0.196485  exact <= lemmaF: True
+B_2_3 exact 0.674764  lemmaF(full) 0.754423  exact <= lemmaF: True
+[vm] VmHWM 79572 kB, CPU 0.5 s
+2026-12-12T04:36:20Z end rc=0
+2026-12-12T04:36:20Z start (12786 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpz/run/vm.py lfcmp.py 1 0.744248,0.417567,-0.5;-0.03,-0.27,-0.9 1S
+B_0_0 exact 0.670554  lemmaF(full) 1.122149  exact <= lemmaF: True
+B_1_1 exact 0.933344  lemmaF(full) 1.122149  exact <= lemmaF: True
+B_0_1 exact 0.178212  lemmaF(full) 0.178212  exact <= lemmaF: True
+B_0_3 exact 4.810636  lemmaF(full) 5.490853  exact <= lemmaF: True
+B_1_3 exact 5.179237  lemmaF(full) 6.046578  exact <= lemmaF: True
+B_3_3 exact 5.393990  lemmaF(full) 5.426335  exact <= lemmaF: True
+B_0_2 exact 0.744655  lemmaF(full) 0.826854  exact <= lemmaF: True
+B_2_3 exact 3.992192  lemmaF(full) 4.930179  exact <= lemmaF: True
+B_0_0 exact 0.058480  lemmaF(full) 0.135809  exact <= lemmaF: True
+B_1_1 exact 0.132440  lemmaF(full) 0.135809  exact <= lemmaF: True
+B_0_1 exact 0.006185  lemmaF(full) 0.006185  exact <= lemmaF: True
+B_0_3 exact 0.846114  lemmaF(full) 0.977494  exact <= lemmaF: True
+B_1_3 exact 0.673369  lemmaF(full) 0.737702  exact <= lemmaF: True
+B_3_3 exact 0.558597  lemmaF(full) 0.558596  exact <= lemmaF: False
+B_0_2 exact 0.164961  lemmaF(full) 0.196485  exact <= lemmaF: True
+B_2_3 exact 0.674764  lemmaF(full) 0.754423  exact <= lemmaF: True
+[vm] VmHWM 79308 kB, CPU 0.5 s
+2026-12-12T04:36:20Z end rc=0

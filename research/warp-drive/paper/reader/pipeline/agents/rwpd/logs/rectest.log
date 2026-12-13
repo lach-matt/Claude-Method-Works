@@ -1,0 +1,50 @@
+== A. baseline verify and validate (original)
+level 1: 8 cells, 2 chunks, 2 complete and consistent
+case 1A: over 11 leaf cells meeting D^kappa: K3 <= 5496.35 (L 3791.25, threshold 21332.03), k3^psi <= 5.94235, k3^psi(nu) <= 111.878
+case 1S: over 11 leaf cells meeting D^kappa: K3 <= 2126.41 (L 6944.90, threshold 9217.45), k3^psi <= 1.54344, k3^psi(nu) <= 13.0791
+verify: 0 problems
+1A cell [[-0.125, 0.0], [-0.375, -0.25], [-1.0, -0.875]] level 0: containment PASS (k3 upper 5624.45 >= L 3791.25: True); widths: k3 upper / k3 at p (upp) = 1.4683; letters upper / upp: {'L1': 1.367, 'L2': 2.035, 'L3': 2.988, 'LR0': 2.171, 'LR1': 1.299, 'LR2': 1.739, 'LR3': 2.604, 'H0': 1.743, 'H1': 1.488, 'H2': 1.794}; negative control (low x 0.999): k3 3787.50 < L: True
+1A cell [[-0.0625, 0.0], [-0.375, -0.3125], [-1.0, -0.9375]] level 1: containment PASS (k3 upper 4214.15 >= L 3791.25: True); widths: k3 upper / k3 at p (upp) = 1.1002; letters upper / upp: {'L1': 1.095, 'L2': 1.101, 'L3': 1.118, 'LR0': 1.143, 'LR1': 1.097, 'LR2': 1.099, 'LR3': 1.116, 'H0': 1.148, 'H1': 1.111, 'H2': 1.223}; negative control (low x 0.999): k3 3787.50 < L: True
+validate: 2 cells checked, 0 problems
+== B. one byte flipped in L01/c00001 (original verify)
+  L01/c00001: CHECKSUM MISMATCH
+verify: 1 problems
+== C. addq, then a chunk rewritten under a fresh checksum
+extra tw: 3 chunks written, 0.0 CPU-s
+verify: 0 problems
+rewritten, complete: True
+verify: 1 problems
+   restored:
+verify: 0 problems
+== D. L01/c00001 missing (with DONE.json present)
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/runs/s1x/DONE.json
+-- original verify:
+level 0: 4 cells, 1 chunks, 1 complete and consistent
+level 1: 8 cells, 2 chunks, 1 complete and consistent
+case 1A: over 7 leaf cells meeting D^kappa: K3 <= 5496.35 (L 3791.25, threshold 21332.03), k3^psi <= 5.94235, k3^psi(nu) <= 111.878
+case 1S: over 7 leaf cells meeting D^kappa: K3 <= 2126.41 (L 6944.90, threshold 9217.45), k3^psi <= 1.54344, k3^psi(nu) <= 13.0791
+verify: 0 problems
+-- fixed verify:
+level 1: 8 cells, 2 chunks, 1 complete and consistent
+1 chunk files or gphi elements not written: the summary below is over what is written
+  DONE.json is present, so they are problems
+case 1A: over 7 leaf cells meeting D^kappa: K3 <= 5496.35 (L 3791.25, threshold 21332.03), k3^psi <= 5.94235, k3^psi(nu) <= 111.878  [run not finished: partial]
+case 1S: over 7 leaf cells meeting D^kappa: K3 <= 2126.41 (L 6944.90, threshold 9217.45), k3^psi <= 1.54344, k3^psi(nu) <= 13.0791  [run not finished: partial]
+verify: 1 problems
+-- original k3at:
+RuntimeError: chunk /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/runs/s1x/store/L01/c00001.npz missing or damaged
+== E. k3at, original and fixed; DONE.json
+{ "level": 1, "leaves": 11, "hot": 0, "tol": 0.47, "cases": {  "1A": {   "k3_upper": 5496.347419375821,   "hot": 0,   "cells": 11  },  "1S": {   "k3_upper": 2126.4080944605344,   "hot": 0,   "cells": 11  } }, "time": "2026-12-12T00:44:31Z", "complete": true}
+
+{"case": "1A", "sb": "1e-4", "mu": "1e-5", "theta": "11/16", "background": "prov:078cdcaba5de7993406768c5b6d74859", "complete": true, "k3": 5496.347419375821, "psi": 5.94234933621436, "psinu": 111.87778434544212, "cells": 11}
+{"case": "1A", "sb": "1e-4", "mu": "1e-5", "theta": "11/16", "background": "prov:078cdcaba5de7993406768c5b6d74859", "refinement_finished": true, "complete": true, "hot_left": 0, "k3": 5496.347419375821, "psi": 5.94234933621436, "psinu": 111.87778434544212, "cells": 11}
+-- after retol 0.0 and refine of level 1 at maxlev 1 (hot leaves left):
+rule 0.47 -> 0.0; maxlev 1; the next refine (of level 1) applies it to every leaf
+DONE (maxlev reached with 9 hot leaves)
+{ "level": 1, "leaves": 11, "hot": 9, "tol": 0.0, "cases": {  "1A": {   "k3_upper": 5496.347419375821,   "hot": 9,   "cells": 11  },  "1S": {   "k3_upper": 2126.4080944605344,   "hot": 0,   "cells": 11  } }, "time": "2026-12-12T00:45:56Z", "complete": false}
+
+{"case": "1A", "sb": "1e-4", "mu": "1e-5", "theta": "11/16", "background": "prov:078cdcaba5de7993406768c5b6d74859", "complete": true, "k3": 5496.347419375821, "psi": 5.94234933621436, "psinu": 111.87778434544212, "cells": 11}
+{"case": "1A", "sb": "1e-4", "mu": "1e-5", "theta": "11/16", "background": "prov:078cdcaba5de7993406768c5b6d74859", "refinement_finished": true, "complete": false, "hot_left": 9, "k3": 5496.347419375821, "psi": 5.94234933621436, "psinu": 111.87778434544212, "cells": 11}
+case 1A: over 11 leaf cells meeting D^kappa: K3 <= 5496.35 (L 3791.25, threshold 21332.03), k3^psi <= 5.94235, k3^psi(nu) <= 111.878
+case 1S: over 11 leaf cells meeting D^kappa: K3 <= 2126.41 (L 6944.90, threshold 9217.45), k3^psi <= 1.54344, k3^psi(nu) <= 13.0791
+verify: 0 problems

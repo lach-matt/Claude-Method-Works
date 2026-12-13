@@ -1,0 +1,62 @@
+**Lemma {#lem:is-gap-z}** (The least excesses of Z₃.) For ι ∈ Z₃ ([[lem:is-z3]]) let y_ι := 3 − Re ι, and let m be
+the function of [[lem:is-reduction]]. Let ι_* be the root of P_390 in (r_*, r_* + 10⁻²⁴), where
+r_* := 2.152870531513212732616134. Then
+
+    m(y_(ι_*)) = μ_Z := ι_* + 356327𝔡₀ + 1116082𝔡₁ − 3,      1.6747856·10⁻¹⁷ < μ_Z < 1.6747859·10⁻¹⁷,      {#eq:is-mu-z}
+
+and m(y_ι) ≥ 1.1076·10⁻¹⁵ for every other ι ∈ Z₃. Moreover, if ι ∈ Z₃ and p, q ∈ ℕ₀ satisfy
+0 < p𝔡₀ + q𝔡₁ − y_ι < 1.1076·10⁻¹⁵, then ι = ι_*, p = 356327 and q = 1116082.
+
+*Proof.* *The rows.* For a row (l, j, r) of the first table of [[sec:tab-is]], y_ι lies in (3 − r − 10⁻²¹, 3 − r); for
+a row (l, a, b) of the second, y_ι and y_ῑ lie in (3 − a − 10⁻²¹, 3 − a + 10⁻²¹) ([[lem:is-z3]] (b)). In every row,
+dividing the two ends of this interval by the bounds for 𝔡₁ and for 𝔡₀/4 of [[lem:is-offsets]] (b) gives the same
+integer parts at both ends; so n⁺ = ⌊y_ι/𝔡₁⌋ and n⁻ = ⌊4y_ι/𝔡₀⌋ are determined, n⁺ − n⁻ ≤ 2, and y_ι/𝔡₁ and 4y_ι/𝔡₀
+are not integers. For each integer n with n⁻ < n ≤ n⁺, dividing the ends of the interval for θ_n = y_ι − n𝔡₁ by the
+bounds for ε₀ gives the same integer part, so p_n is determined. [[lem:is-reduction]] then gives m(y_ι) as the least
+of at most three numbers, each bounded from below and from above by the bounds of [[lem:is-offsets]] (b). In every row
+the least of them is attained at the printed pair (p, q) (with p = 0 and q = n⁺ + 1 when it is (n⁺ + 1)𝔡₁ − y_ι), it is
+at least the printed number m, and the others are larger than m. Every printed m is at least 1.1076·10⁻¹⁵, except in
+the row l = 390, j = 1 of the first table, whose m is 1.6747·10⁻¹⁷, at (p, q) = (356327, 1116082).
+
+*The root ι_*.* With the coefficients of [[sec:tab-a-sextic]] at κ = 390·392 = 152880,
+
+    𝒫_390(ι) = −64ι⁶ − 255998991ι⁵ − 319994620649555ι⁴ − 127994684740759511215ι³
+               + 944903378469873089619ι² − 2546096242636821502034ι + 2379096657426967221840,
+
+and 10¹⁴⁴𝒫_390(r_*) and 10¹⁴⁴𝒫_390(r_* + 10⁻²⁴) are integers, with 𝒫_390(r_*) > 2.155·10⁻⁴ and
+𝒫_390(r_* + 10⁻²⁴) < −4.17·10⁻⁵. So P_390 has a root in (r_*, r_* + 10⁻²⁴); this interval lies in the interval of the
+row l = 390, j = 1, which holds exactly one root ([[lem:is-z3]] (b)); so ι_* is the element of Z₃ of that row. Then
+y_(ι_*) lies in (0.847129468486787267383865, 0.847129468486787267383866), and the reduction there has n⁺ = 2541390 and
+n⁻ = 2541389, the single n = 2541390, and θ_n/ε₀ ∈ (356326, 356327), so p_n = 356327 and n − 4p_n = 1116082; the other
+number of the minimum is 2541391𝔡₁ − y_(ι_*) > 1.35·10⁻⁷. By [[lem:is-offsets]] (b), multiplying the bounds exactly,
+
+    0.4751024555101136205980347542 < 356327𝔡₀ < 0.4751024555101136205980347550,
+    0.3720270129766736635336878158 < 1116082𝔡₁ < 0.3720270129766736635336889319,
+
+so 0.84712946848678728413172257 < 356327𝔡₀ + 1116082𝔡₁ < 0.84712946848678728413172369, and subtracting the bounds
+for y_(ι_*) gives μ_Z ∈ (1.674785657·10⁻¹⁷, 1.674785869·10⁻¹⁷), which is [[eq:is-mu-z]]; it is the least of the two
+numbers, so m(y_(ι_*)) = μ_Z.
+
+*The last assertion.* By the proof of [[lem:is-reduction]], a positive number p𝔡₀ + q𝔡₁ − y with n := 4p + q ≤ n⁺
+is at least p_nε₀ − θ_n, with equality only for p = p_n, and otherwise exceeds ε₀ > 5.5·10⁻¹³; one with n > n⁺ is at
+least (n⁺ + 1)𝔡₁ − y, with equality only for (p, q) = (0, n⁺ + 1). So every positive number p𝔡₀ + q𝔡₁ − y_ι below
+1.1076·10⁻¹⁵ is one of the numbers of the minimum of [[lem:is-reduction]] for y_ι, and by the rows the only such number
+below 1.1076·10⁻¹⁵ is μ_Z, at ι_* and (356327, 1116082). ∎
+
+**Theorem {#thm:is-gap}** (The admissible ε_K.) For Λ of [[def:iii-i10-1-1]] (ℰ_ind and ℰ^ι_ind as constructed), (G)
+of [[def:iii-i10-1-3]] holds if and only if ε_K < μ_Z, and (G⁺) of [[def:iii-j-g-plus]] holds if and only if
+ε_+ < μ_Z, with μ_Z of [[eq:is-mu-z]]; in particular every ε_K with which (G) holds, and every ε_+ with which (G⁺)
+holds, is below 1.6747859·10⁻¹⁷. The real number 3 + μ_Z = ι_* + 356327𝔡₀ + 1116082𝔡₁ is the only element of Λ with
+real part in (3, 3 + 1.1076·10⁻¹⁵). On the part Λ_ℬ of [[prop:is-lambda]] the least excess over the windows of (G) is
+
+    μ_G := λ_♯ + 1109655𝔡₀ + 31682𝔡₁ − 3,
+
+which satisfies [[eq:is-mu]]; the next smallest excesses there are 2.3181480·10⁻¹⁴ (above 3, from λ_♯ + 1 + δ′₁) and
+8.0959353·10⁻¹⁴ (from λ_♯ + 1 + δ₂), and every other element of Λ_ℬ ∪ (Λ_ℬ + 𝔡₀) ∪ (Λ_ℬ + 𝔡₁) lies outside
+(2, 2 + 4.2·10⁻¹³] ∪ (3, 3 + 4.2·10⁻¹³]. As μ_Z < δ_50 = ε_ind and μ_Z < ε_Υ for the admissible choice
+ε_Υ = 1.4619·10⁻¹⁰ of [[lem:ec-gauge-gap]], the other conditions of [[def:iii-i10-1-3]] on ε_K leave every
+ε_K ∈ (0, μ_Z) available, with ε_+ ∈ (ε_K, μ_Z); ε_K = 1.6747·10⁻¹⁷ is admissible, and ε_K = 1.6416·10⁻¹⁴ is not.
+
+*Proof.* *The part Λ_ℬ.* By [[prop:is-lambda]] every element of Λ_ℬ below 3 + 10⁻⁸ is β + p𝔡₀ + q𝔡₁ with β ∈ ℬ. As 𝔡₀
+and 𝔡₁ are increments, Λ + 𝔡₀ and Λ + 𝔡₁ lie in Λ, and Λ_ℬ + 𝔡₀ and Λ_ℬ + 𝔡₁ in Λ_ℬ, so the third window of (G) is
+contained in the first. An element of Λ_ℬ in

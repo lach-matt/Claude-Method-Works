@@ -1,0 +1,36 @@
+You are COMB27, an evaluator for the reader's edition of "Five-Dimensional Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes". The working directory is /home/user/Claude-Method-Works/research/warp-drive/paper/reader/, branch ccr-af9edcf6-9a60sz, HEAD 142bb5f6. Use absolute paths. S below means /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad.
+
+**The task.** Evaluate the level-four targets of chapter 87 with everything that is now proved, in all four cases (seed 1 D_A, seed 2 D_A, seed 1 D*, seed 2 D*), so that Appendix C can be re-pinned once. Two pieces of work were measured apart and must now be measured together:
+- **Rounds 26 and 27, merged.** sec:tl5-hflambda (Section 57.42) and sec:tl5-hfaleph (Section 57.43, merged at 142bb5f6). Read notes/reports/P-GRD27.md (and notes/reviews/R-P-GRD27.md, CONFIRMED WITH THE FIXED COPY; its m1 says the evaluator already forms 𝔎₀ the way the fixed text does). Round 27's evaluator is S/pgrd27/levelM.py (md5 53d00325), a copy of S/scopel/levelL.py with the switches P27_S4 and P27_S2; Lemma A is SL_SCH=2 SL_K1L2=1; round 26's switches are SK_YT=1 SK_YP=1 SK_X1=2 SK_JNT=1 (see S/pgrd27/env_LA.txt, cases.sh, chainM*.sh, NOTES.md and runs.done for the exact environments, the optima and μ). Its records are S/pgrd27/levelV_*_MA.json (level four) and _LUA.json (level six).
+- **The proved inputs (DZ-FIX, DZ-FIX2).** Read notes/reports/DZ-FIX.md and notes/reports/DZ-FIX2.md. DZ1, ZT, DZ2 and the Gram 𝔷 replaced by proved values through the patch module S/dzfix/dzpatch.py (md5 80bdeab0; data S/dzfix/encl_s1.npz, encl_s2.npz), gated by DZ_PATCH. DZ-FIX2 found that the text takes DZ1 and ZT at each point of D^κ, so the per-point set PTG (DZ_PATCH=dz1pt,ztpt,dz2,zfr) is valid at every point the evaluation looks at in all four cases; it applied the patch to levelL.py (→ S/dzfix/levelL_dz.py, f50425ca) and to levelJ. Its runs and environments are in S/dzfix/runs.done and NOTES.md.
+
+**Build.** In S/comb27/, copy levelM.py and apply dzpatch.py to the copy exactly as DZ-FIX2 applied it to levelL.py (every anchor must occur exactly once; if one does not occur in levelM.py, port that hunk minimally and say exactly what you changed). Copy what the runners need. Patch only your copies.
+
+**Checks first, before any new figure.**
+1. With DZ_PATCH empty, the patched levelM reproduces round 27's _MA record at level four, seed 1 D_A, to every printed digit (f −20.0439 as log10 of the bound; compare all leaves, only diagnostic keys may differ).
+2. With round 26's and 27's switches off and DZ_PATCH=dz1pt,ztpt,dz2,zfr in DZ-FIX2's configuration, it reproduces DZ-FIX2's record for the same case (its ZSC_PT/PTG records: f/10 −20.75729 or as printed there, rule identical).
+If either fails, stop and report why.
+
+**Runs.** Level four, all four cases, with every lever of rounds 26 and 27 on and DZ_PATCH=dz1pt,ztpt,dz2,zfr, each at round 26/27's μ with the rest of the optimum chosen again as the earlier rounds did. Do it in two configurations of the choice of options:
+- ZSC (SH_YCON off), the free choice the present pins use; thm:tl5-hfaleph4 holds for every choice of options;
+- ZSY (SH_YCON=1), the configuration round 26's and 27's level-four D_A records were run in.
+Then level six, all four cases (round 27's _LUA settings with the patch), for the record.
+Estimated cost: level four 10–20 minutes per run (D_A about 10, D* about 19), level six 15–30.
+
+**Report** to S/reader/reports/COMB27.md, in the form of notes/reports/DZ-FIX.md:
+- for each case the new level-four figures ρ/10 and f/10 (log10, the bound divided by ten) and both rounded down to two decimals, at the better of the two configurations, with the choice of options stated in full (θ, θ₂, s_b, split, x, μ and every switch), next to the present pins of Appendix C: ϱ_t / f = −20.79 / −21.17 for (1, D_A), −24.88 / −24.92 for (2, D*), −27.87 / −28.04 for (1, D*), −20.14 / −20.18 for (2, D_A); and round 24's (2, D*) pair −24.75 / −24.96;
+- the movement against the pins, against DZ-FIX2's figures alone and against round 27's alone, and whether the gains add, cancel or overlap (and why, from the leaves);
+- what binds in each case after the combination, and the runner-up;
+- level six figures for the record;
+- every figure labelled computed or deduced; the caveats DZ-FIX2 states (a maximum over grid points of proved point values is not a proved supremum over the set; the approximant's own |D̂T| used in three places) carried, not repeated in detail;
+- the exact commands, environments and record names, so a writer can cite them.
+
+**Rules.**
+- Edit no repository file and commit nothing. Never write in the repository root.
+- Do not read method/, drive/, extracted/ or recovered/.
+- Never use the Workflow tool, and spawn no subagents.
+- Computations: prefix each with `echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj;`; run at nice 19 with OMP_NUM_THREADS=OPENBLAS_NUM_THREADS=MKL_NUM_THREADS=1, one at a time; start a job only if `free -m` shows more than 4,000 MB available; keep each background command under 100 minutes with an explicit timeout; keep a job under about 2 GB.
+- Never touch S/bsolv/, S/prodprep/ (including S/prodprep/conv1/), S/rig4l2/, or the running solver_qd_fix and rule processes and other agents' processes. S/pgrd27/, S/dzfix/ and S/scopel/ are read only. Kill only by exact PID, and only your own.
+- Keep notes in S/comb27/NOTES.md. Refer to the author as they/them.
+
+Hand back with the four new target pairs, the configuration and choice behind each, the two checks, what binds, and the report's path and md5.

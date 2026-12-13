@@ -1,0 +1,5 @@
+rig3f record               [3.9330716208434384, 3.9721457522495087] cells 3197 computed 3396 cpu 5.3s
+aud2 code (unfixed copy)   [3.9330716208434384, 3.9721457522495087] cells 3197 computed 3396 cpu 5.2s
+aud2 fix                   [3.9330716208434384, 3.9721457522495087] cells 3197 computed 3396 cpu 5.3s
+unfixed vs fix   final cells and every bound bit-identical: True; per-level intervals identical: True
+record vs fix    final cells and every bound bit-identical: True; per-level intervals identical: True

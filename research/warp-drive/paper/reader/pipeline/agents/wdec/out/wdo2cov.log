@@ -1,0 +1,25 @@
+07:40:33 start avail 9538: /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wdec/wdo2cov.py 0.15
+region tau1_hi >= -2.15: 9817 cells; done 0; todo 9817
+512/9817 cells, cpu 46 s, wall 262 s, VmHWM 262 MB
+1024/9817 cells, cpu 90 s, wall 520 s, VmHWM 262 MB
+1536/9817 cells, cpu 131 s, wall 735 s, VmHWM 262 MB
+2048/9817 cells, cpu 173 s, wall 963 s, VmHWM 262 MB
+2560/9817 cells, cpu 215 s, wall 1194 s, VmHWM 262 MB
+3072/9817 cells, cpu 256 s, wall 1422 s, VmHWM 262 MB
+3584/9817 cells, cpu 299 s, wall 1653 s, VmHWM 262 MB
+4096/9817 cells, cpu 342 s, wall 1891 s, VmHWM 262 MB
+4608/9817 cells, cpu 386 s, wall 2139 s, VmHWM 262 MB
+5120/9817 cells, cpu 431 s, wall 2384 s, VmHWM 262 MB
+5632/9817 cells, cpu 476 s, wall 2609 s, VmHWM 262 MB
+6144/9817 cells, cpu 515 s, wall 2822 s, VmHWM 262 MB
+6656/9817 cells, cpu 558 s, wall 3046 s, VmHWM 262 MB
+7168/9817 cells, cpu 599 s, wall 3266 s, VmHWM 262 MB
+7680/9817 cells, cpu 644 s, wall 3511 s, VmHWM 262 MB
+8192/9817 cells, cpu 688 s, wall 3748 s, VmHWM 262 MB
+8704/9817 cells, cpu 734 s, wall 3995 s, VmHWM 262 MB
+9216/9817 cells, cpu 780 s, wall 4254 s, VmHWM 262 MB
+9728/9817 cells, cpu 827 s, wall 4514 s, VmHWM 262 MB
+9817/9817 cells, cpu 837 s, wall 4570 s, VmHWM 262 MB
+{"cells": 9817, "cpu_s": 836.9539900020001, "inf": 0}
+RUSAGE /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wdec/wdo2cov.py cpu 837.2 s wall 4571.1 s maxrss 262 MB
+08:56:45 end rc 0
