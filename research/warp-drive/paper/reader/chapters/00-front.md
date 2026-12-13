@@ -2,7 +2,7 @@
 
 ### Large data, T² symmetry, and settling to Schwarzschild–Tangherlini
 
-**Matthew Lach** · Independent Researcher · November 2026
+**Matthew Lach** · Independent Researcher · December 2026
 
 ## Abstract
 

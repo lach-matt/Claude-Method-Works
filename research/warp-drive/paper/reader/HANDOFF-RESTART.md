@@ -1,5 +1,8 @@
 # Handoff after the container restart (2026-11-14)
 
+> **Concluded (2026-12-13).** The author concluded the edition at its merged text (notes/DECISIONS.md). Read
+> OPEN-WORK.md for what it leaves and how to resume it, and STATUS.md from its top for the record.
+
 > **Done (2026-11-20).** The five relaunched tasks and every item of "Next after those" are complete, and every chapter is
 > confirmed (STATUS.md). The assembled paper is PAPER.md, and the PDF is ../pdf/FIVE-DIMENSIONAL-VAIDYA-READERS-EDITION.pdf.
 
