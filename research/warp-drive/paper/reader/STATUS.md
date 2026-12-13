@@ -4,7 +4,7 @@
 entry of that date): the commission is met and the warp work needs nothing beyond it (notes/reports/WARP-553.md). The
 edition is the chapters and appendices A and B as merged; Appendix C (proofs/P-APPC2.md), the beyond-the-seed theorem
 (proofs/P-CONT.md) and the proved evaluation at (1, D_A) behind them are open work, indexed with how to resume them in
-OPEN-WORK.md (md5 9aa60117). assemble.py --check: 0 problems, 5,511 labels; lint.py --chapters: 0 hits. Asked at 07:34
+OPEN-WORK.md (md5 a4449bdf). assemble.py --check: 0 problems, 5,511 labels; lint.py --chapters: 0 hits. Asked at 07:34
 UTC to stop and hand back: R-K3-DEC, CONFIRMED WITH THE FIXED COPY but PARTIAL (notes/reviews/R-K3-DEC.md; the fixed
 copy adopted as notes/reports/K3-DEC.md; the DONE rule does not wait for WP-F2, s_η0 entering only the data check 2a);
 R-WP-DN0, PARTIAL with no verdict and no M against WP-DN0 (notes/reviews/R-WP-DN0.md; the pilot's 𝒢 is 1.2–1.8 × 10⁻²⁸,
@@ -12,10 +12,10 @@ not S-DATA's 10⁻³¹, and η₀ ≤ 3.02 × 10⁻²⁷ sits 8.8 decades below 
 M, chiefly that the binding of F's and G's outputs into H can be fooled (notes/reviews/R-WP-PROV2.md; the fixed copy
 adopted as notes/reports/WP-PROV2.md, its fixed code untested in S/rwpprov2/code_fix/, its run plan in the review's
 §11); WP-F2, PARTIAL: the producer of s_η0 built and selftested, no value (notes/reports/WP-F2.md); WP-DN3, PARTIAL: no
-Ξ_k computed (notes/reports/WP-DN3.md); WP-DN2 awaited. The message to WP-E2 was refused by the session's permission
-check, so WP-E2, the jets pass p1A (level 1 at chunk 7 of 80) and the reference rerun s1C_r (23 of 30 columns) run on
-until the author confirms stopping them; the preservation of the agents' directories and run states, and the final
-build, follow that.
+Ξ_k computed (notes/reports/WP-DN3.md); WP-DN2, PARTIAL: the validated development over N₁ built, nothing proved
+(notes/reports/WP-DN2.md). The message to WP-E2 was refused by the session's permission check, so WP-E2, the jets pass
+p1A (level 1 at chunk 7 of 80) and the reference rerun s1C_r (23 of 30 columns) run on until the author confirms
+stopping them; the preservation of the agents' directories and run states, and the final build, follow that.
 
 **Final build (2026-11-20).** Every chapter CONFIRMED. PAPER.md assembled (4,579 labels, 0 problems; paper lint 0 hits; md5 ed137936047ddf5c5bd45a2fe9fe4fa3); PDF 1,948 A4 pages, no element over the measure, committed as research/warp-drive/paper/pdf/FIVE-DIMENSIONAL-VAIDYA-READERS-EDITION.pdf.
 

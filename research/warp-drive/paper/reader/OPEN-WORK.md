@@ -60,22 +60,30 @@ edition and is indexed below.
   costs are in `notes/reports/SCOPE-P.md` and `notes/reports/I-RULE.md`):
   1. the jets pass on the case (store `S/wpdp/runs/p1A`, code `pipeline/wpd/`), to DONE.json: level 0 done at 06:48 UTC
      on 2026-12-13, level 1 (80 chunks of 32 cells, about 12 minutes each on two workers) at chunk 7 of 80 at 07:36 UTC;
-     the K₃ decision at DONE.json by K3-DEC's rule B (`notes/reports/K3-DEC.md`);
+     the K₃ decision at DONE.json by K3-DEC's rule B, with the rule and procedure of its reader's fixed copy, §6–§7
+     (`notes/reports/K3-DEC.md`; `notes/reviews/R-K3-DEC.md`, partial: the rule does not wait for s_η0, which enters
+     only the data check 2a);
   2. the post-passes, one at a time: couplings (`pipeline/cplmod/`), WP-GF's Λ₄ module with WP-L4 (`pipeline/gf/`,
      `pipeline/l4/`), ℱ with the faster module (`pipeline/cpf2/`), the per-cell inputs (`pipeline/axmod/`), the float
      budget check; the order is `notes/reports/WP-GF.md` §7;
   3. the provider and its builders (`pipeline/prov/`, `notes/reports/WP-PROV.md`, `notes/reports/WP-PROV2.md`), with the
-     ϖ′ clamp at 0 (coordinator's decision, 2026-12-13);
+     ϖ′ clamp at 0 (coordinator's decision, 2026-12-13); R-WP-PROV2 (partial, 6 M) found that the binding of F's and G's
+     outputs into H can be fooled and that WP-PROV2's §10 plan is unsafe after DONE.json, so its fixed code (untested)
+     and its run plan, the review's §11 in phases A to C, replace them (`notes/reviews/R-WP-PROV2.md`, the fixed copy
+     adopted as `notes/reports/WP-PROV2.md`);
   4. S5 on the case's elements (`notes/reports/WP-I.md`, confirmed; margins ϱ_ij = 10^−21.79, −21.52, −22.77, −22.46),
      once the reference run frees its cores;
-  5. the data checks on N₀ and N₁ (`notes/reports/WP-DN0.md`: η₀ ≤ 3.02 × 10⁻²⁷ computed, not proved; WP-DN1 confirmed;
-     WP-DN2, the proved cover over N₁, and WP-DN3, the hierarchy Ξ₁…Ξ₄, handed back partial);
+  5. the data checks on N₀ and N₁ (`notes/reports/WP-DN0.md`: η₀ ≤ 3.02 × 10⁻²⁷ computed, not proved; R-WP-DN0, partial,
+     found no M against it and corrected S-DATA's 10⁻³¹ to 1.2–1.8 × 10⁻²⁸, `notes/reviews/R-WP-DN0.md`; WP-DN1
+     confirmed; WP-DN2, the validated development over N₁, built with nothing yet proved, a full run about 3.7 CPU-h at
+     K = 4, `notes/reports/WP-DN2.md`; WP-DN3, the hierarchy Ξ₁…Ξ₄, its operator checks written and not run, no Ξ_k,
+     `notes/reports/WP-DN3.md`);
   6. E, F, G and H at (1, D_A): E's enclosures (WP-E2: the vertex bound and E's per-cell driver; census about 430,000
      fine and 17,800 coarse boxes, of the order of 900 CPU-h before refinement, central estimate 1,100–1,400 CPU-h); F
      (`notes/reports/WP-F1.md`, confirmed with fixed code: s_ρ = 3.586 × 10¹⁰ in floating point, 8.7 times the stub
      4.109 × 10⁹, a gap not closable soundly today, the cheapest narrowing an upper end of R per cell in PORT-B; WP-F2,
-     the producer of s_η0 on N₀, handed back partial); G (`notes/reports/WP-G1.md`, confirmed); H
-     (`notes/reports/WPH.md`);
+     the producer of s_η0 on N₀, built and selftested with no value yet, a full run 150–300 CPU-s,
+     `notes/reports/WP-F2.md`); G (`notes/reports/WP-G1.md`, confirmed); H (`notes/reports/WPH.md`);
   7. the 𝒮₀ step, the row constants, B₃ and the φ_ij wiring (SCOPE-W §1, item 5);
   8. the one re-pin of Appendix C from proved figures, its text merged before its numbers, then thm:tl5-beyond in
      variant A, then the rebuild of PAPER.md and the PDF.
