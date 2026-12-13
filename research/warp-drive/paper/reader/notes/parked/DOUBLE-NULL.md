@@ -6,8 +6,13 @@ beyond the strip. The author is not sure whether their warp work will need that 
 and resumable from the repository, by the warp session or by the paper's own session. The decision is recorded in
 `notes/DECISIONS.md` (the entry of 2026-12-13).
 
-**This file is a placeholder.** A scoping analyst (S-DN) is writing the full parking document. Once an independent
-reader has confirmed it, it replaces this file at this path. It will give:
+**This file is a placeholder.** The scoping analyst S-DN finished the full parking document on 2026-12-13 at 04:39 UTC:
+it is `notes/reports/S-DN-DOUBLE-NULL.md` (md5 49d366f9), with S-DN's short report `notes/reports/S-DN.md`, and its
+code, results and the two float interpolants it reads are in `notes/parked/dn/` (`MD5SUMS` there). Its main finding is
+that, as `thm:tl5-dn` and its conversion stand, the closeness the theorem needs is out of reach by about 13 decades for
+(1, D_A) and by more than 100 for the D* cases (a float measurement, not an enclosure), so resuming starts with text,
+not with a run. The document is under independent reading (R-S-DN, started 04:42 UTC). Once an independent reader has
+confirmed it, it replaces this file at this path. It will give:
 
 - the statement the double-null form would add;
 - each hypothesis of the theorem it rests on, case by case, and which the present pipeline already meets;

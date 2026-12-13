@@ -694,7 +694,12 @@ for killed children. P-CONT handed back by 04:29 UTC: the draft of the continuat
 tilted domain of each region, in the wave gauge, with uniqueness, the D* result restricting to D_A at both seeds, and
 gives old and new text for 12 sites in five files. It is merged only when its markers close, after Appendix C and
 S-DATA's lem:appc-data; one gap is open, that the rate hypothesis of thm:tl5-hfaleph4 has no certificate for the D*
-cases. Its reader R-P-CONT and K3-DEC's reader R-K3-DEC started at 04:30 UTC.
+cases. Its reader R-P-CONT and K3-DEC's reader R-K3-DEC started at 04:30 UTC. S-DN handed back at 04:40 UTC: the parking
+document for the double-null form (notes/reports/S-DN-DOUBLE-NULL.md, md5 49d366f9, with notes/reports/S-DN.md; its
+code, results and G0's two interpolants copied to notes/parked/dn/). It would add a corollary after thm:tl5-beyond,
+lists thirteen obligations per case, and measures (FLOAT) that as thm:tl5-dn and its conversion stand the closeness
+needed is out of reach by about 13 decades for (1, D_A) and by more than 100 for D*, so a resumption starts with text.
+Its reader R-S-DN started at 04:42 UTC; its fixed copy will replace notes/parked/DOUBLE-NULL.md.
 
 The runs:
 - The reference rerun s1C_r (layout B, M = 184): 20 of 30 columns done (the twentieth at 10:18 UTC on 2026-12-12, with
