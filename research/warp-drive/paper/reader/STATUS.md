@@ -729,7 +729,15 @@ refuses another 𝔰₁ until SLAB-G is changed), H bound to F's and G's outputs
 engine check that accepts the first 24 chunks (written before WP-GF's fix, all on element (1,1) with no residue cells),
 W-L2's final W through the provider (FLOAT, deep figure 11.688, 0.63 decade below F's W; its final query not reached), a
 read-only tool for the strip contraction on level 1, and refine-named tested on a pilot up to writing level 1 (its
-level-1 chunks, about 2,100 CPU-s, not computed). Its reader R-WP-PROV2 started at 05:18 UTC.
+level-1 chunks, about 2,100 CPU-s, not computed). Its reader R-WP-PROV2 started at 05:18 UTC. WP-G1 handed back by 05:19
+UTC (notes/reports/WP-G1.md, md5 0dc97a23, taken verbatim from its hand-back since its write was refused): G's m1
+adapter and 𝔣 port are built and pass their selftests, and R_ρ and R₀ run end to end, but nothing is proved yet (F's two
+constants, f0/f1 and the letters are stand-ins, so FLOAT). On the stub R₀ = 1.85·10¹⁵, 7.9 times the case file's; on the
+level-0 store about 600 times the stub, all of it from the level-0 letter enclosures in two bands (v in [1.74, 1.87] and
+[2.13, 2.26]), so whether refinement brings them down decides η₀^♯'s middle term. r_M0 is below 10⁻⁶ of R₀, so its label
+does not matter; r_Mρ, r_M0, C_ρε and c_εM are not built (no producers of their point functions). The factored R₀ rests
+on a condition measured but not proved. Its reader R-WP-G1 started at 05:20 UTC, and R-K3-DEC was asked whether the two
+bands are the blend-strip cells 'thr' refines.
 
 The runs:
 - The reference rerun s1C_r (layout B, M = 184): 20 of 30 columns done (the twentieth at 10:18 UTC on 2026-12-12, with
