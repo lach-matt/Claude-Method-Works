@@ -3,6 +3,11 @@
 Written by P-CONT on 2026-12-13, finished 04:27 UTC (`date -u`). A draft in the scratchpad: no repository file has been
 edited and nothing is committed. It is to be checked independently before anything is merged.
 
+**Fixed copy.** This is R-P-CONT's fixed copy of that draft (2026-12-13, finished 05:05 UTC), with every finding of
+the review `S/reader/reviews/R-P-CONT.md` applied; the review lists each change by finding. Elsewhere the text is
+P-CONT's draft, md5 78999e4d365dcfd76a063bcf4cfdbfad (the copy committed as `proofs/P-CONT.md` at eeb34c03, md5
+606cabd51dcfa6fb5bf0912f56390b26, is the same draft with five long instruction lines rewrapped).
+
 ## 0. Head
 
 **What it is.** A new theorem, `thm:tl5-beyond`, with a lead paragraph and a full proof, stating existence of the vacuum
@@ -20,12 +25,15 @@ claimed (parked in `notes/parked/DOUBLE-NULL.md`), and the remark says in one se
 item 1 of section 5: part (a) of the theorem names only the seed, the problem's data and the vacuum metric; ĝ enters
 only parts (b) and (c), as the reference metric of the gauge and of uniqueness, which the brief asks to be stated.
 
-**Merge condition (the decision's own):** merged only when the certificates it rests on are complete, that is when the
-markers of section 4 close. Before that it also needs, in the tree: Appendix C (`proofs/P-APPC2.md`) merged as
-`app:approximant`, with `P-APPCPEND` before or with it (Appendix C's Placement items 1 to 3); and S-DATA's
-`lem:appc-data` merged into Appendix C with its markers admitted (`notes/reports/S-DATA.md` l.355 and l.424–447). Of the
-61 labels the new text cites, 59 are defined at the md5s below (in chapters/ or in `proofs/P-APPC2.md`);
-`thm:tl5-beyond` is defined here, and `lem:appc-data` is S-DATA's proposed label.
+**Merge condition (the decision's own):** merged only when the certificates it rests on are complete, that is when every
+marker of section 4 closes for every case the theorem states (section 6 gives the text if the cases close at different
+times). Before that it also needs, in the tree: Appendix C (`proofs/P-APPC2.md`) merged as `app:approximant` by its
+Placement items 1 to 3, with the change of site 2.14 made in it before or at its merge
+(the three rate markers, and what the targets marker must close with); and S-DATA's `lem:appc-data` merged into Appendix
+C with its markers admitted (`notes/reports/S-DATA.md` l.355 and l.424–447). `P-APPCPEND`, which the draft listed as a
+prerequisite, is already merged (commit 56924576). Of the 71 labels the new text cites, 69 are defined at
+the md5s below (in chapters/ or in `proofs/P-APPC2.md`); `thm:tl5-beyond` is defined here, and `lem:appc-data` is
+S-DATA's proposed label.
 
 **Written against** (branch ccr-af9edcf6-9a60sz; HEAD 1699697a when finished; the md5s of these files were the same at
 712a9292 and 9e501f27, when the reading began):
@@ -50,7 +58,8 @@ markers of section 4 close. Before that it also needs, in the tree: Appendix C (
 new text has lines of at most 120 characters and passes `lint.py` with no hit other than references to labels defined
 elsewhere and the pending markers of section 4. In chapters/87-ten-l5.md apply the changes from the bottom up, so the
 line numbers hold: 12092–12093, 4766–4773, 3617–3631, the insertion after 3615, 3574–3579, 3544–3546, 2548–2549,
-602–604, 21–23. The other four files have one site each. If a file's md5 differs at merge, locate each site by its old
+2010–2013 (site 2.15), 602–604, 21–23. The other four files have one site each, and Appendix C's change (site 2.14) is
+made in `proofs/P-APPC2.md` before or at its merge. If a file's md5 differs at merge, locate each site by its old
 text. Optional bookkeeping (OUTLINE.md, crosswalk) is at the end of section 2.
 
 ## 1. The new statement and its proof (insertion)
@@ -66,17 +75,17 @@ Line 3615 as it stands (unchanged, for location):
 is the closing condition [[eq:tl5-hf-closing]], linear in that amplification.
 ```
 
-Inserted text (101 lines):
+Inserted text (105 lines):
 
 ```text
-For three explicit backgrounds the hypotheses of the level-four existence theorem [[thm:tl5-hfaleph4]] hold, and it
-gives, through [[lem:tl5-continuation]], a vacuum metric on the first stage for u ≤ −11/10, less two thin slivers cut
-off by the tilts. The backgrounds are the approximants of [[app:approximant]], one for each of the cases (1, D_A),
-(2, D*) and (1, D*) named there by the seed of [[def:tl5-seeds]] and by one of the regions D_A = [−10, −2] × [1/2, 7/2]
-and D* = [−10, −11/10] × [1/2, 7/2] in (u, v) of [[eq:appc-regions]]. For D one of these regions let u* be its upper end
-in u, so that u* = −2 or u* = −11/10, put v* := 7/2 and κ = κ′ := 1/100, so that κ_m = 1/100, let
-N₀ := [−10, u*] × {1/2} × S³ and N₁ := {−10} × [1/2, 7/2] × S³, and let D^κ(D) be the tilted domain D^κ of
-[[def:tl5-wg-domains]], the set of points of [−10, u*] × [1/2, 7/2] × S³ with τ₁ := u + (v − 1/2)/100 ≤ u* and
+For three explicit backgrounds the hypotheses of the last of the level-four existence theorems, [[thm:tl5-hfaleph4]],
+hold, and it gives, through [[lem:tl5-continuation]], a vacuum metric on the first stage for −10 ≤ u ≤ −11/10, less two
+thin slivers cut off by the tilts. The backgrounds are the approximants of [[app:approximant]], one for each of the
+cases (1, D_A), (2, D*) and (1, D*) named there by the seed of [[def:tl5-seeds]] and by one of the regions
+D_A = [−10, −2] × [1/2, 7/2] and D* = [−10, −11/10] × [1/2, 7/2] in (u, v) of [[eq:appc-regions]]. For D one of these
+regions let u* be its upper end in u, so that u* = −2 or u* = −11/10, put v* := 7/2 and κ = κ′ := 1/100, so that
+κ_m = 1/100, let N₀ := [−10, u*] × {1/2} × S³ and N₁ := {−10} × [1/2, 7/2] × S³, and let D^κ(D) be the tilted domain D^κ
+of [[def:tl5-wg-domains]], the set of points of [−10, u*] × [1/2, 7/2] × S³ with τ₁ := u + (v − 1/2)/100 ≤ u* and
 τ₂ := v + (u + 10)/100 ≤ 7/2, and D^κ_s(D) := D^κ(D) ∩ {τ₂ ≤ s}. The tilts satisfy the two conditions of that
 definition, as 3/100 < u* + 10 and (u* + 10)/100 < 3 = v* − 1/2; so N₀ ∪ N₁ ⊂ D^κ(D), and D^κ(D) is D × S³ less two
 slivers, of width at most 3/100 in u along u = u* and at most 9/100 in v along v = 7/2. As τ₁ ≤ −2 implies τ₁ ≤ −11/10
@@ -106,22 +115,22 @@ and 𝒪̂ and the quantities η₀, δ_w, ϱ and the others are those of the re
 *Step 1 (ĝ is a background on a set containing D̄ and N⁺).* The fields of ĝ, formed with the parameters of the case
 ([[sec:appc-parameters]]) [[pending:computational-appc-parameters]], are defined and smooth on {u < −1}
 ([[def:appc-approximant]]). Let 𝒪 be the set of (u, v) with u < −1, that is ξ < 0 in the chart of [[app:approximant]],
-at which R > 0 for every x ∈ [−1, 1]; it is open, as R is continuous and [−1, 1] is compact. It contains D. Indeed, an
-element (i, j) of the case needs a certificate when its use interval U_ij has a point in D^κ ([[sec:appc-norm]]), and
-every element does: at the corner of U_ij of least ξ and least v, u = −10 for the first elements in ξ and
+at which R > 0 for every x ∈ [−1, 1]; it is open, as R is continuous and [−1, 1] is compact. It contains D. Indeed,
+every element (i, j) of the case has a point of its use interval U_ij in D^κ, and so carries targets and a certificate
+([[sec:appc-norm]]): at the corner of U_ij of least ξ and least v, u = −10 for the first elements in ξ and
 u = −1 + sinh(c_(i−1) − d)/500 for the others, which is less than −4.18 in the case (1, D_A) and less than −1.48 in the
 cases (2, D*) and (1, D*), and v ≤ 2 − 3/80 ([[def:appc-layouts]]); so τ₁ < −4.16 < −2 in the first case and
 τ₁ < −1.46 < −11/10 in the other two, and τ₂ < 2.05 < 7/2, there. The certificate of each element is given by
 [[prop:appc-element-bound]] under the hypotheses of [[lem:appc-analytic]], which hold with the numbers r_s and q_R of
 [[sec:appc-spot]] [[pending:computational-appc-1a]] [[pending:computational-appc-2d]] [[pending:computational-appc-1d]]
 [[pending:computational-appc-spot]]; so the field R of F_ij, R_s + (v − 1/2)⁴ G^R_ij, is at least r_s − q_R > 0 on the
-box 𝔅 of [[sec:appc-box]], which contains U_ij, for every x ∈ [−1, 1]. At a point of D, R = Σ χ_i ψ_j (R_s + (v − 1/2)⁴
-G^R_ij) by [[eq:appc-seedform]] and Σ χ_i ψ_j = 1, and by [[lem:appc-pou]] (b) the weights χ_i ψ_j are nonnegative and
-vanish unless the point lies in U_ij; so R > 0 there. On N₀⁺, v = 1/2 and so R = R_s by [[eq:appc-seedform]], and
-R_s > 0 at (u, 1/2) for every u ≤ −1 ([[lem:tl5-seed]] (a)); so [−10, u⁺] × {1/2} ⊂ 𝒪, as u⁺ < −1. Hence 𝒪̂ := 𝒪 × S³ is
-a G-invariant open set that contains D̄ and N⁺, and by [[lem:appc-approximant]] (a), applied with this 𝒪, ĝ is a smooth
-Lorentzian metric of the class on 𝒪̂ in double-null form, invariant under the T² action and the two reflections, that is
-under G: a background ([[def:tl5-wg-background]]) with u* < −1 and N⁺ ⊂ 𝒪̂.
+box 𝔅 of [[sec:appc-box]], which contains U_ij, for every x ∈ [−1, 1]. At a point of D, R = Σ χ_i ψ_j
+(R_s + (v − 1/2)⁴ G^R_ij) by [[eq:appc-seedform]] and Σ χ_i ψ_j = 1, and by [[lem:appc-pou]] (b) the weights χ_i ψ_j are
+nonnegative and vanish unless the point lies in U_ij; so R > 0 there. On N₀⁺, v = 1/2 and so R = R_s by
+[[eq:appc-seedform]], and R_s > 0 at (u, 1/2) for every u ≤ −1 ([[lem:tl5-seed]] (a)); so [−10, u⁺] × {1/2} ⊂ 𝒪, as
+u⁺ < −1. Hence 𝒪̂ := 𝒪 × S³ is a G-invariant open set that contains D̄ and N⁺, and by [[lem:appc-approximant]] (a),
+applied with this 𝒪, ĝ is a smooth Lorentzian metric of the class on 𝒪̂ in double-null form, invariant under the T²
+action and the two reflections, that is under G: a background ([[def:tl5-wg-background]]) with u* < −1 and N⁺ ⊂ 𝒪̂.
 
 *Step 2 (G^♯ is data in the wave gauge).* As u* < u⁺ < −1 < u₀ ([[lem:tl5-seed]] (a)) and v* = 7/2,
 [[cor:tl5-wg-data-first-stage]] applies: g_N is smooth data in the gauge on N⁺ satisfying the constraints, and G^♯ is
@@ -137,39 +146,43 @@ whose hypotheses on these objects are those of [[thm:tl5-wg]].
 
 *Step 3 (the hypotheses of [[thm:tl5-hfaleph4]]).* Take N = 4 and the setting of that theorem with the data and the
 choice of options of the case ([[sec:appc-outcomes]]): the μ of the case, Θ_Ω, U_Ω and the choice of options stated
-there, and the exponent θ, ϑ₁, ϑ₂, 𝔰₁, 𝔰_♭, 𝔵^(z,Ξ), the rates a_o, a_i, the free functions of [[lem:tl5-hfxi-choices]],
-the numbers of [[eq:appc-split]], r_ℵ and s_ℵ, which are entered with the targets
-[[pending:computational-appc-targets]]. By [[lem:appc-closing]], (a) and (c) of [[thm:tl5-hfaleph4]] hold if ϱ ≤ ϱ^♯/10,
-𝒮[s₄[2R̂ic]] ≤ s_ℵ ε^♯/10, δ_w ≤ ε^♯ and η₀ ≤ η₀^♯. The first two hold because every certificate of the case lies below
-its allocated target [[pending:computational-appc-1a]] [[pending:computational-appc-2d]]
+there, fixed with the other choices, and the exponent θ, ϑ₁, ϑ₂, 𝔰₁, 𝔰_♭, 𝔵^(z,Ξ), the rates a_o, a_i, the free
+functions of [[lem:tl5-hfxi-choices]], the numbers of [[eq:appc-split]], r_ℵ and s_ℵ, and numbers k₃^Ξ ≥ sup_(D^κ) k₃
+and 𝔰_θ^Ξ ∈ (0, 𝔰_(θ,Θ)] with 𝔰₁ ≤ min(𝔰_♭, c_* κ_m/2, 𝔰_θ^Ξ) and 𝔰₁ < 8/(8 + 5k₃^Ξ), k₃ and 𝔰_(θ,Θ) being as in
+[[def:tl5-hftheta-constants]], all of which are entered with the targets [[pending:computational-appc-targets]]. By (b)
+of [[lem:tl5-hfxi-theta]], which holds in the setting of [[thm:tl5-hfaleph4]] ([[rem:tl5-hfaleph-what]]), 𝔰₁ satisfies
+[[eq:tl5-hftheta-s1]], as that setting asks. By [[lem:appc-closing]], (a) and (c) of [[thm:tl5-hfaleph4]] hold if
+ϱ ≤ ϱ^♯/10, 𝒮[s₄[2R̂ic]] ≤ s_ℵ ε^♯/10, δ_w ≤ ε^♯ and η₀ ≤ η₀^♯. The first two hold because every certificate of the case
+lies below its allocated target [[pending:computational-appc-1a]] [[pending:computational-appc-2d]]
 [[pending:computational-appc-1d]]: by [[sec:appc-norm]] this gives ϱ ≤ ϱ_t and 𝒮[s₄[2R̂ic]] ≤ 2f 𝒮₀[𝒢], and ϱ_t ≤ ϱ^♯/10
 and 2f 𝒮₀[𝒢] ≤ s_ℵ ε^♯/10 by the definition of the targets ([[sec:appc-outcomes]]). The last two are [[lem:appc-data]]
 [[pending:lem-appc-data]], with the enclosures of η₀ and δ_w of the case [[pending:computational-appc-data-1a]]
 [[pending:computational-appc-data-2d]] [[pending:computational-appc-data-1d]], η₀ and δ_w being formed with the G^♯ of
 Step 2. Hypothesis (b), that (1 − ϑ₁) a_o and (1 − ϑ₂) a_i are admissible for (𝔅_N, E_o^N, E_i^N), follows by (a) of
 [[lem:tl5-hfxi-rates]], as in its (c), from the positive semidefiniteness of the matrices 𝔘_ℓ formed there with these
-rates on the sets of a finite covering of D^κ [[pending:computational-appc-targets]].
+rates on the sets of a finite covering of D^κ, which holds for the case [[pending:computational-appc-rates-1a]]
+[[pending:computational-appc-rates-2d]] [[pending:computational-appc-rates-1d]]. As the left side of
+[[eq:tl5-hf-admissible]] is nondecreasing in the rates, E_o^N and E_i^N being nonnegative, and 0 < 1 − ϑ₁ < 1
+and 0 < 1 − ϑ₂ < 1, a_o and a_i are then admissible for (𝔅_N, E_o^N, E_i^N), as the setting asks.
 
 *Step 4 (the solution).* By [[thm:tl5-hfaleph4]] the reduced problem has a solution g on D^κ, with Y_σ(g) ≤ Y_ℵ for
 every σ ∈ [1/2, 7/2], and the other conclusions of [[thm:tl5-hf4]] hold with 𝔰_*^ℵ in place of 𝔰_*: g is a G-invariant
 vacuum metric in the wave gauge, with |g − ĝ|_k̂ < κ_m/2 and 𝔰 ≤ 𝔰_*^ℵ ≤ (31/40) 𝔰₁ on D^κ ([[lem:appc-closing]]).
-Through the proofs that it repeats, back to those of [[thm:tl5-hfc]] and [[thm:tl5-hf4]], the solution is given by
+Through the proofs it repeats, back to those of [[thm:tl5-hfc]] and [[thm:tl5-hf4]], that theorem obtains g from
 [[lem:tl5-hfc-cont]], the form of [[lem:tl5-continuation]] with a threshold below 2A, applied with y_σ the weighted norm
-Y_σ of [[def:tl5-hf-norm]]: (H1), (H2) and (H4) are given by the a priori estimate at level four and the persistence of
-its bounds, and (H3) by the closing condition [[eq:tl5-hfaleph-closing4]] and Y_(1/2) = 0. By (F4_W) of [[thm:tl5-wg]],
-g has on N₀ ∪ N₁ = N⁺ ∩ D^κ the partial derivatives of all orders of G^♯ and satisfies (a)–(c) of
-[[def:tl5-cip-development]] there with ι the inclusion, for the data g_N, which are the seed's on N₀ and those of
-[[def:tl5-problem]] on N₁. So g is a metric as in (a), and (b) holds, since by (F2_W) every solution on a D^κ_s
-coincides there with g.
+Y_σ of [[def:tl5-hf-norm]]. By (F4_W) of [[thm:tl5-wg]], g has on N₀ ∪ N₁ = N⁺ ∩ D^κ the partial derivatives of all
+orders of G^♯ and satisfies (a)–(c) of [[def:tl5-cip-development]] there with ι the inclusion, for the data g_N, which
+are the seed's on N₀ and those of [[def:tl5-problem]] on N₁. So g is a metric as in (a), and (b) holds, since by (F2_W)
+every solution on a D^κ_s coincides there with g.
 
 *Step 5 (the region D_A).* Let D = D*, and keep ĝ, u⁺ ∈ (−11/10, −1), g_N and G^♯. With u* = −2 the same tilts satisfy
 the conditions of [[def:tl5-wg-domains]], ĝ is a background, as 𝒪̂ contains D̄ for D* and so for D_A, and u⁺ lies in
 (−2, −1). G^♯ is formed from ĝ and from g_N on N⁺ alone ([[thm:tl5-wg-data]]), and N⁺ and g_N do not depend on u*; and
-(W1)–(W4) of [[def:tl5-wg-data]] are conditions at the points of N⁺ and of N₀ ∪ N₁, which for u* = −2 is part of N₀ ∪ N₁
-for u* = −11/10. So G^♯ is data in the wave gauge for g_N with u* = −2 as well, and [[thm:tl5-wg]] applies in that
-setting. The restriction of g to D^κ(D_A) ⊂ D^κ(D*) is smooth and tilted, satisfies Ric^W = 0, and equals G^♯ at the
-points of N₀ ∪ N₁ for u* = −2: it is a solution of the reduced problem on D^κ(D_A). By (F4_W) it is a metric as in (a)
-for D_A, and by (F2_W) every solution on a D^κ_s(D_A) is its restriction. ∎
+(W1)–(W4) of [[def:tl5-wg-data]], stated there with N₀⁺ and N⁺ in place of N₀ and N, are conditions at the points of N⁺
+alone. So G^♯ is data in the wave gauge for g_N with u* = −2 as well, and [[thm:tl5-wg]] applies in that setting. The
+restriction of g to D^κ(D_A) ⊂ D^κ(D*) is smooth and tilted, satisfies Ric^W = 0, and equals G^♯ at the points of
+N₀ ∪ N₁ for u* = −2: it is a solution of the reduced problem on D^κ(D_A). By (F4_W) it is a metric as in (a) for D_A,
+and by (F2_W) every solution on a D^κ_s(D_A) is its restriction. ∎
 ```
 
 ## 2. The sites, old and new text
@@ -291,8 +304,8 @@ along N⁺.
 
 ### 2.6. chapters/87-ten-l5.md, lines 3617–3631 (md5 102eaeba528380ac7603eeddbef2c08b)
 
-`rem:tl5-beyond`, rewritten in full: what is claimed beyond the strip, on which regions, and what is not claimed (other
-regions, the double-null form, the relation to the strip solution, the family of `thm:main`).
+`rem:tl5-beyond`, rewritten in full: what is claimed beyond the strip, on which regions, and what is not claimed
+(other regions, the double-null form, the relation to the strip solution, the family of `thm:main`).
 
 Old (lines 3617–3631, 15 lines):
 
@@ -314,7 +327,7 @@ established in this paper for no background at 10 l5, and no existence is claime
 whose width is not estimated.
 ```
 
-New (32 lines):
+New (33 lines):
 
 ```text
 **Remark {#rem:tl5-beyond}** (What is claimed beyond the strip.) [[lem:tl5-continuation]] concerns smooth data, for
@@ -330,9 +343,10 @@ a truncated domain of dependence that avoids the axes would not give (H1): no su
 D^κ_s, since D^κ_s contains the axes. The residual bounds of [[sec:tl5-residuals]] hold at points and on boxes of the
 region Π of [[eq:tl5-region]], which is not of the form D^κ_s, and are not bounds of the quantities ε_w and ϱ of
 [[def:tl5-hf-constants]] over a region D^κ_s. Those of [[app:approximant]] hold on boxes that cover the regions of its
-cases, axes included, and bound the corresponding quantities of [[thm:tl5-hfaleph4]] over D^κ ([[lem:appc-closing]]);
-this is what [[thm:tl5-beyond]] uses. Its proof gives more than it states: the solution of its part (b) lies within an
-explicit distance of the explicit metric ĝ, |g − ĝ|_k̂ < κ_m/2 and 𝔰 ≤ (31/40) 𝔰₁ on D^κ(D).
+cases, axes included, and bound the corresponding quantities of [[thm:tl5-hfaleph4]] over D^κ
+([[sec:appc-norm]], [[lem:appc-closing]]); this is what [[thm:tl5-beyond]] uses. Its proof gives more than it states:
+the solution of its part (b) lies within an explicit distance of the explicit metric ĝ, |g − ĝ|_k̂ < κ_m/2 and
+𝔰 ≤ (31/40) 𝔰₁ on D^κ(D), 𝔰 being the quantity that [[thm:tl5-hf4]] bounds.
 
 Beyond the strip of [[thm:ten-l5]] (b), existence is claimed on the regions of [[thm:tl5-beyond]] and on no others: not
 at points with u > −11/10, nor in the two slivers along u = u* and v = 7/2 that the tilts remove, nor beyond v = 7/2, on
@@ -342,13 +356,13 @@ claimed to be a solution of [[def:tl5-problem]], nor to agree after a change of 
 [[thm:ten-l5]] (b) where both are defined, nor to join the seed across v = 1/2 in a common chart. The two metrics that
 the theorem gives on D^κ(D_A) at the first seed, from (1, D_A) and from (1, D*), are in the wave gauges of different
 backgrounds and are not claimed to be isometric. The hypotheses verified are those of [[thm:tl5-hfaleph4]] at level
-four, whose constants are at most those of the theorems it sharpens, so that their hypotheses imply its and not
-conversely; the hypotheses of [[thm:tl5-hf]], at a level N ≥ 6, and those of [[thm:tl5-hf4]] are established in this
-paper for no background at 10 l5. Finally, the metric is a vacuum spacetime for the problem at the prescribed
-wavelength, with the seed on N₀ and the incoming waves of [[eq:cone-data]] at λ = 10 l5 on N₁. It is not asserted to be
-a member of the family of [[thm:main]], whose envelopes are smooth ([[rem:envelope-regularity]]); at 10 l5 there is no
-separation of scales ([[thm:ten-l5]] (a)); and no estimate of its distance to a Vaidya metric, and none uniform in λ, is
-asserted.
+four, whose constants are at most those of [[thm:tl5-hflambda4]] with the same choice of options, so that the hypotheses
+of that theorem imply its, the converse not being asserted; the hypotheses of [[thm:tl5-hf]], at a level N ≥ 6, and
+those of [[thm:tl5-hf4]] are established in this paper for no background at 10 l5. Finally, the metric is a vacuum
+spacetime for the problem at the prescribed wavelength, with the seed on N₀ and the incoming waves of [[eq:cone-data]]
+at λ = 10 l5 on N₁. It is not asserted to be a member of the family of [[thm:main]], whose envelopes are smooth
+([[rem:envelope-regularity]]); at 10 l5 there is no separation of scales ([[thm:ten-l5]] (a)); and no estimate of its
+distance to a Vaidya metric, and none uniform in λ, is asserted.
 ```
 
 ### 2.7. chapters/87-ten-l5.md, lines 4766–4773 (md5 102eaeba528380ac7603eeddbef2c08b)
@@ -421,7 +435,7 @@ New (5 lines):
 high-frequency theorem, whose expansion parameter is the wavelength over the curvature length, does not apply at a
 prescribed wavelength of 10 l5; there existence holds where the solution is the seed and on a strip beyond it whose
 width is not estimated ([[thm:ten-l5]]), and, at either seed, on the region {−10 ≤ u ≤ −11/10, 1/2 ≤ v ≤ 7/2} less two
-slivers of width at most 3/100 in u and 9/100 in v, in the wave gauge relative to an explicit background
+slivers of width at most 3/100 in u and 9/100 in v, in the wave gauge relative to an explicit reference metric
 ([[thm:tl5-beyond]]). [[ch:scope]] collects these statements.
 ```
 
@@ -441,7 +455,7 @@ New (3 lines):
 ```text
 curves of g_λ cross the boundary in a layer whose width tends to zero with λ; and at the physical wavelength 10 l5 there
 is no separation of scales, existence holding where the solution is the seed, on a strip beyond it, and, in the wave
-gauge relative to an explicit background, on an explicit region crossed by the incoming wave.
+gauge relative to an explicit reference metric, on an explicit region crossed by the incoming wave.
 ```
 
 ### 2.11. chapters/03-theorems.md, lines 401–404 (md5 96b8f1503762381ac56b273b9ce5a9e6)
@@ -464,7 +478,7 @@ New (5 lines):
   the first stage's mean correction there ([[prop:lambda0]], [[rem:m22-value]]); at the prescribed wavelength 10 l5
   there is no separation of scales, and existence holds where the solution is the seed, on a strip beyond it whose width
   is not estimated ([[thm:ten-l5]]), and at either seed on the tilted domain of {−10 ≤ u ≤ −11/10, 1/2 ≤ v ≤ 7/2}, in
-  the wave gauge relative to an explicit background ([[thm:tl5-beyond]]).
+  the wave gauge relative to an explicit reference metric ([[thm:tl5-beyond]]).
 ```
 
 ### 2.12. chapters/90-scope.md, lines 260–266 (md5 6c2ae85849c0545e8bcda3128e836eee)
@@ -489,16 +503,16 @@ New (13 lines):
 ([[cor:tl5-cip-staged]]). So the regularity of the data is no obstruction. Beyond the strip the continuation lemma,
 which applies stage by stage, needs an a priori estimate on a whole region, the axes included, and a closing condition
 ([[lem:tl5-continuation]]). The residual bounds proved for the two explicit metrics of [[sec:tl5-residuals]] hold at
-points and on boxes of a region not of that form; those of the explicit backgrounds of [[app:approximant]] hold on boxes
-that cover the region, and with them the hypotheses of the last existence theorem of the chapter at level four hold. So
-at either seed a smooth vacuum metric that induces the data exists on the tilted domain of {−10 ≤ u ≤ −11/10,
-1/2 ≤ v ≤ 7/2}, the region less two slivers of width at most 3/100 in u and 9/100 in v, in the wave gauge relative to
-such a background ([[thm:tl5-beyond]]). It is not claimed in the double-null gauge, which would need the hypotheses of
-[[thm:tl5-dn]] for the background, nor on any other region beyond the strip ([[rem:tl5-beyond]]). Beyond v = 1/2 the
-shift on the outgoing data cone is the solution of its constraint ([[lem:tl5-cip-shift]]). The size of the constant of a
-linear estimate on a numerical solution at the first seed, and with it how far the closing condition of the continuation
-lemma lies from the residual bounds of [[sec:tl5-residuals]], is a numerical observation that no proof uses
-([[rem:tl5-constants]]).
+points and on boxes of a region not of that form; those of the explicit reference metrics of [[app:approximant]] hold on
+boxes that cover the region, and with them the hypotheses of the last existence theorem at level four of [[ch:ten-l5]]
+hold. So at either seed a smooth vacuum metric that induces the data exists on the tilted domain
+of {−10 ≤ u ≤ −11/10, 1/2 ≤ v ≤ 7/2}, the region less two slivers of width at most 3/100 in u and 9/100 in v, in the
+wave gauge relative to such a metric ([[thm:tl5-beyond]]). It is not claimed in the double-null gauge, which would need
+the hypotheses of [[thm:tl5-dn]] for the reference metric, nor on any other region beyond the strip
+([[rem:tl5-beyond]]). Beyond v = 1/2 the shift on the outgoing data cone is the solution of its constraint
+([[lem:tl5-cip-shift]]). The size of the constant of a linear estimate on a numerical solution at the first seed, and
+with it how far the closing condition of the continuation lemma lies from the residual bounds of [[sec:tl5-residuals]],
+is a numerical observation that no proof uses ([[rem:tl5-constants]]).
 ```
 
 ### 2.13. Optional bookkeeping (not chapter text)
@@ -512,6 +526,79 @@ lemma lies from the residual bounds of [[sec:tl5-residuals]], is a numerical obs
   suggested note: "new: existence beyond the strip for (1, D_A), (2, D*), (1, D*), wave gauge; DECISIONS 2026-12-13".
   Update row 191's note to "rewritten: what is claimed beyond the strip".
 
+### 2.14. proofs/P-APPC2.md, lines 1316–1320 and Placement item 2 (md5 a0e957744ba5f030344d021d992104e3)
+
+Appendix C, before or at its merge (review findings M1 and M2): hypothesis (b) of `thm:tl5-hfaleph4` gets markers of its
+own, and the closing of the targets marker names the numbers through which Step 3 shows the condition on 𝔰₁.
+Lines 1316–1320 are appendix text (the paragraph after `lem:appc-closing`); Placement item 2 is merge instruction.
+
+Old (lines 1316–1320, 5 lines):
+
+```text
+The certificates, held against their targets as in [[sec:appc-norm]], give the first two hypotheses of
+[[lem:appc-closing]], since the printed ϱ_t is at most ϱ^♯/10 and the printed f gives 2f 𝒮₀[𝒢] ≤ s_ℵ ε^♯/10. The other
+two are conditions on the data of [[thm:tl5-hfaleph4]]. Its hypothesis (b), on the rates, is not shown by the
+certificates: it is a condition on the rates of the case, which follows by (a) of [[lem:tl5-hfxi-rates]] from one on
+each set of a finite covering of D^κ, and the rates are entered with the targets [[pending:computational-appc-targets]].
+```
+
+New (7 lines):
+
+```text
+The certificates, held against their targets as in [[sec:appc-norm]], give the first two hypotheses of
+[[lem:appc-closing]], since the printed ϱ_t is at most ϱ^♯/10 and the printed f gives 2f 𝒮₀[𝒢] ≤ s_ℵ ε^♯/10. The other
+two are conditions on the data of [[thm:tl5-hfaleph4]]. Its hypothesis (b), on the rates, is not shown by the
+certificates: it is a condition on the rates of the case, which follows by (a) of [[lem:tl5-hfxi-rates]] from one on
+each set of a finite covering of D^κ. The rates are entered with the targets [[pending:computational-appc-targets]], and
+that condition is shown for each case on a covering of its tilted domain [[pending:computational-appc-rates-1a]]
+[[pending:computational-appc-rates-2d]] [[pending:computational-appc-rates-1d]].
+```
+
+Placement item 2: at the end of the bullet of `[[pending:computational-appc-targets]]`, which ends at line 1472
+("... and the numbers 𝒢^ϱ_ij are entered with the certificates."), add:
+
+```text
+  The marker closes only with, for each case, numbers k₃^Ξ ≥ sup_(D^κ) k₃ and 𝔰_θ^Ξ ∈ (0, 𝔰_(θ,Θ)] bounded as in
+  [[lem:tl5-hfxi-theta]] (b), with 𝔰₁ ≤ min(𝔰_♭, c_* κ_m/2, 𝔰_θ^Ξ) and 𝔰₁ < 8/(8 + 5k₃^Ξ), so that 𝔰₁ satisfies
+  [[eq:tl5-hftheta-s1]], and with the numbers of [[eq:appc-split]] proved bounds of the constants with index ℵ.
+```
+
+and after that bullet, before the bullet of `[[pending:computational-appc-1a]]` (line 1473), insert:
+
+```text
+- [[pending:computational-appc-rates-1a]], [[pending:computational-appc-rates-2d]] and
+  [[pending:computational-appc-rates-1d]]: hypothesis (b) of [[thm:tl5-hfaleph4]] for each case, which the certificates
+  of the residual do not give. For each case: a finite covering 𝒰₁, …, 𝒰_L of the tilted domain, and on each set the
+  matrices 𝔐̄_ℓ, Ē_(o,ℓ), Ē_(i,ℓ) and the numbers α_ℓ, β_ℓ of [[lem:tl5-hfxi-rates]] for 𝔐 := 𝔅_N, ℰ_o := E_o^N,
+  ℰ_i := E_i^N with N = 4 and the rates (1 − ϑ₁) a_o and (1 − ϑ₂) a_i of the case, each bound proved, with 𝔘_ℓ positive
+  semidefinite on every set. For (1, D_A) the inputs are the enclosures of the rate test that the author's decision
+  of 2026-12-13 runs (E); for (2, D*) and (1, D*) no run is planned yet.
+```
+
+### 2.15. chapters/87-ten-l5.md, lines 2010–2013 (md5 102eaeba528380ac7603eeddbef2c08b)
+
+The overview of `sec:tl5-wg` (review finding n). The passage to the double-null gauge is said to hold under conditions,
+as at sites 2.3 and 2.5. Recommended: the solution of `thm:tl5-beyond` is close to ĝ, and the sentence as it stands
+reads as putting every solution close to ĝ into the double-null gauge.
+
+Old (lines 2010–2013, 4 lines):
+
+```text
+[[sec:tl5-dn]] then puts a solution close to ĝ into the double-null gauge of [[sec:cone-constraint]] on an explicit
+region ([[thm:tl5-dn]]). We use the notation of [[sec:tl5-cip-form]]: 𝒬 = ℝ² × S³, the group G = O(2) × O(2)
+acting on S³, charts y of S³ with indices A, B, C running over 1, 2, 3, the regions N₀, N₁, N = N₀ ∪ N₁ and
+S = N₀ ∩ N₁ of [[def:tl5-cip-data]], and D̄:
+```
+
+New (4 lines):
+
+```text
+[[sec:tl5-dn]] then puts a solution close to ĝ into the double-null gauge of [[sec:cone-constraint]] on an explicit
+region, under explicit conditions on the two metrics ([[thm:tl5-dn]]). We use the notation of [[sec:tl5-cip-form]]:
+𝒬 = ℝ² × S³, the group G = O(2) × O(2) acting on S³, charts y of S³ with indices A, B, C running over 1, 2, 3, the
+regions N₀, N₁, N = N₀ ∪ N₁ and S = N₀ ∩ N₁ of [[def:tl5-cip-data]], and D̄:
+```
+
 ## 3. The proof in outline, with the labels it rests on
 
 - **Lead paragraph.** The regions are `eq:appc-regions`; the tilted domain is `def:tl5-wg-domains` with
@@ -520,8 +607,9 @@ lemma lies from the residual bounds of [[sec:tl5-residuals]], is a numerical obs
 - **Step 1: ĝ is a background on 𝒪̂ ⊃ D̄ ∪ N⁺.** ĝ is defined by `def:appc-approximant`, with the parameters of
   `sec:appc-parameters`. R > 0 on D follows from three things:
   - `lem:appc-analytic` (Re R ≥ r_s − q_R > 0 on each element's box), through `prop:appc-element-bound`, `sec:appc-box`
-    and `sec:appc-spot`, for every element. Every element's use interval meets D^κ, by `def:appc-layouts` and
-    `sec:appc-norm`.
+    and `sec:appc-spot`, for every element. Every element's use interval meets D^κ, by `def:appc-layouts`, so every
+    element carries targets and a certificate (`sec:appc-norm`). The corners, recomputed by the reader with rational
+    bounds, are u = −4.181156, −2.066352, −3.175470 and −1.485411.
   - `eq:appc-seedform`, with Σ χ_i ψ_j = 1.
   - `lem:appc-pou` (b): the weights are nonnegative and supported in U_ij.
 
@@ -533,30 +621,32 @@ lemma lies from the residual bounds of [[sec:tl5-residuals]], is a numerical obs
   κ_m = 1/100 with ε₀ and ε₁ of `lem:tl5-xt-gauge` (c), under the gauge markers. So `thm:tl5-wg` and
   `lem:tl5-continuation` apply.
 - **Step 3: the hypotheses of `thm:tl5-hfaleph4`, at N = 4, in the setting of `sec:appc-outcomes`.**
+  - The setting: 𝔰₁ satisfies `eq:tl5-hftheta-s1` by `lem:tl5-hfxi-theta` (b), which `rem:tl5-hfaleph-what` carries
+    to `thm:tl5-hfaleph4`, with k₃^Ξ and 𝔰_θ^Ξ entered with the targets.
   - `lem:appc-closing` gives (a) and (c) from four inputs. The first two are ϱ ≤ ϱ^♯/10 and
     𝒮[s₄[2R̂ic]] ≤ s_ℵ ε^♯/10, from the certificates held against their targets (`sec:appc-norm`). The last two are
     δ_w ≤ ε^♯ and η₀ ≤ η₀^♯, from `lem:appc-data`.
   - (b), on the rates, comes from `lem:tl5-hfxi-rates` (a): the matrices 𝔘_ℓ are positive semidefinite on a finite
-    covering. This is entered with the targets.
+    covering, under the rate markers of site 2.14. (b) also gives the admissibility of a_o, a_i that the setting asks,
+    the condition being nondecreasing in the rates.
 - **Step 4: the solution.**
   - `thm:tl5-hfaleph4` gives the solution, with the other conclusions of `thm:tl5-hf4`; `lem:appc-closing` gives
     𝔰 ≤ 𝔰_*^ℵ ≤ (31/40) 𝔰₁.
-  - The proof chain behind it is `thm:tl5-hfc`, then `lem:tl5-hfc-cont`, then `lem:tl5-continuation`, with y_σ = Y_σ of
-    `def:tl5-hf-norm`. (H1), (H2) and (H4) come from the a priori estimate and persistence; (H3) comes from
-    `eq:tl5-hfaleph-closing4` and Y_(1/2) = 0.
+  - Through the proofs it repeats, back to `thm:tl5-hfc` and `thm:tl5-hf4`, it obtains g from `lem:tl5-hfc-cont`,
+    the form of `lem:tl5-continuation` with a threshold below 2A, with y_σ = Y_σ of `def:tl5-hf-norm`.
   - `thm:tl5-wg` (F4_W) gives (a)–(c) of `def:tl5-cip-development` on N₀ ∪ N₁ = N⁺ ∩ D^κ, which is part (a). (F2_W)
     gives the uniqueness of (b).
 - **Step 5: the region D_A.**
   - The same ĝ, u⁺ ∈ (−11/10, −1), g_N and G^♯ serve with u* = −2. G^♯ depends only on ĝ and g_N on N⁺
-    (`thm:tl5-wg-data`), and (W1)–(W4) of `def:tl5-wg-data` are pointwise conditions on N⁺ and N₀ ∪ N₁.
+    (`thm:tl5-wg-data`), and (W1)–(W4) of `def:tl5-wg-data`, stated with N₀⁺ and N⁺, are pointwise conditions on N⁺
+    alone.
   - The restriction is therefore a solution of the reduced problem on D^κ(D_A). (F4_W) gives part (a) for D_A, and
     (F2_W) gives its uniqueness.
 
 ## 4. The markers the statement depends on
 
-The theorem is written to be true as stated once every marker below closes, the two prerequisite merges of section 0
-are made, and the closing of `[[pending:computational-appc-targets]]` includes the rate test of item 2 in section 5.
-It proposes no new marker, but item 2 of section 5 may need one.
+The theorem is written to be true as stated once every marker below closes and the prerequisite merges of section 0 are
+made. It proposes three new markers, the rate markers of site 2.14, which Appendix C carries once that change is made.
 
 Already carried by Appendix C (`proofs/P-APPC2.md`, a0e95774):
 
@@ -565,7 +655,7 @@ Already carried by Appendix C (`proofs/P-APPC2.md`, a0e95774):
 | `[[pending:computational-appc-parameters]]` | Step 1 | the parameters with which the rule defines each case's ĝ |
 | `[[pending:computational-appc-1a]]`, `-2d`, `-1d` | Steps 1 and 3 | every element certified for each case: R > 0 on D (Step 1); the first two hypotheses of `lem:appc-closing` (Step 3) |
 | `[[pending:computational-appc-spot]]` | Step 1 | r_s and q_R, which are the parameters of the certificates |
-| `[[pending:computational-appc-targets]]` | Step 3 (twice) | the setting of `thm:tl5-hfaleph4` (rates, 𝔰₁, ϑ₁, ϑ₂, r_ℵ, s_ℵ, the split), and its hypothesis (b) |
+| `[[pending:computational-appc-targets]]` | Step 3 | the setting of `thm:tl5-hfaleph4` (rates, 𝔰₁ with k₃^Ξ and 𝔰_θ^Ξ, ϑ₁, ϑ₂, r_ℵ, s_ℵ, the split) |
 
 Proposed by S-DATA in the form R-S-DATA asked for (`notes/reports/S-DATA.md` l.424–435), not yet in the tree:
 
@@ -575,9 +665,15 @@ Proposed by S-DATA in the form R-S-DATA asked for (`notes/reports/S-DATA.md` l.4
 | `[[pending:computational-appc-data-1a]]`, `-2d`, `-1d` | Step 3 | enclosures of η₀ and δ_w for each case (η₀ ≤ η₀^♯, δ_w ≤ ε^♯) |
 | `[[pending:computational-appc-gauge-1a]]`, `-2d`, `-1d` | Step 2 | enclosures of ε₀, ε₁ and K̄₁ for each case, and the condition of `thm:tl5-xt` (c) |
 
+Proposed by this fixed copy (site 2.14), to be added to Appendix C:
+
+| marker | used in | for |
+|---|---|---|
+| `[[pending:computational-appc-rates-1a]]`, `-2d`, `-1d` | Step 3 | hypothesis (b) of `thm:tl5-hfaleph4` for each case: 𝔘_ℓ positive semidefinite on a finite covering of D^κ |
+
 **Which markers each part needs.** Each case of parts (a) and (b) needs `parameters`, `targets`, `spot` and
-`lem-appc-data`, together with that case's three suffixed markers (`-1a` for (1, D_A), `-2d` for (2, D*), `-1d` for
-(1, D*)).
+`lem-appc-data`, together with that case's suffixed markers in the four families `appc`, `appc-data`, `appc-gauge` and
+`appc-rates` (`-1a` for (1, D_A), `-2d` for (2, D*), `-1d` for (1, D*)).
 
 Part (c) uses only the D* cases. At the first seed it needs `-1d`, not `-1a`; at the second seed it needs `-2d`. So
 D_A is covered at both seeds even if (1, D_A) never closes, and (1, D_A) is then a second, independent route at the
@@ -604,6 +700,9 @@ first seed.
      include the rate test for every case, or Appendix C should admit a marker of its own for it, for example
      `[[pending:computational-appc-rates]]` with the three suffixes. If so, Step 3's second citation of the targets
      marker becomes that marker.
+   - *Settled by the review (M1).* No certificate covers (b) for any case. The fixed copy adds
+     `[[pending:computational-appc-rates-1a]]`, `-2d` and `-1d` (site 2.14), and Step 3 cites them. SCOPE-W does plan
+     E per case for D* (l.95–150), but no decision runs it.
 3. **R > 0 on the region is used but not stated in Appendix C.**
    - `lem:appc-approximant` assumes R > 0 on an open 𝒪 ⊂ {ξ < 0} containing the region. Step 1 derives that from the
      element bounds of `lem:appc-analytic` and the partition of unity.
@@ -617,15 +716,23 @@ first seed.
      adds an element near u*, the claim "every element" must be checked again.
    - A one-line corollary in Appendix C ("under the certificates, R ≥ min(r_s − q_R) > 0 on the region") would let
      Step 1 cite it instead.
+   - *The review* recomputed the corners with rational bounds: −4.181156, −2.066352, −3.175470, −1.485411; τ₁ is at
+     most −4.1665 and −1.4708 there and τ₂ at most 2.0477. "Meets" is what is needed: each certificate covers its whole
+     box 𝔅 ⊃ U_ij, and the U_ij cover the region.
 4. **K̄₁ is enclosed per case, not taken from `lem:tl5-xt-k1`.** That lemma bounds K₁ only when ĝ = g_N on N₁, which is
    false for an approximant. Step 2 takes K̄₁ ≥ K₁ from the gauge markers, which S-DATA (l.431–432, B6 at l.495) lists
    as enclosing ε₀, ε₁ and K̄₁. I did not check how K̄₁ is defined in `thm:tl5-xt` beyond what the brief and S-DATA say.
+   *Settled by the review.* `thm:tl5-xt` (c) itself takes any K̄₁ ≥ K₁, K₁ given by the formula of `lem:tl5-xt-gauge`
+   (a); Step 2 is right as written.
 5. **u⁺ is fixed below −1.**
    - Appendix C's fields are defined only for u < −1, so the theorem takes u⁺ ∈ (u*, −1). That is S-DATA's
      (u*, min(u₀, −1)), since u₀ > −0.77.
    - For D* this leaves (−11/10, −1). The data and gauge enclosures must be formed with a u⁺ in that interval.
    - I did not establish that G^♯ on N₀ ∪ N₁ is independent of u⁺, so the uniqueness in (b) and (c) is stated for a
      fixed u⁺.
+   - *Settled by the review.* G^♯ at the points of N is given by `thm:tl5-wg-data` from ĝ and g_N on N⁺ alone, and
+     (W1)–(W4) are conditions on N⁺ alone; so the solution does not depend on the choice of u⁺ ∈ (u*, −1), and the
+     statement may keep "u⁺ ∈ (u*, −1)" as it is.
 6. **Uniqueness is within the reduced problem relative to ĝ, and nothing geometric across gauges is claimed.** The
    remark says plainly that each of the following is not claimed:
    - the metric is not claimed to be a solution in the sense of `def:tl5-problem`, which asks for the double-null form;
@@ -649,12 +756,15 @@ first seed.
      `thm:tl5-beyond`.
    - If the coordinator prefers no forward reference, the theorem can stand as a corollary after `rem:tl5-hfaleph-what`
      (after l.12093). The sentence at 87:3544–3546 would then point forward to it, and nothing else changes.
+   - *Settled by the review.* The decision places the statement in sec:tl5-beyond; the placement after l.12093
+     would not follow it and is not proposed.
 9. **If the cases close at different times.**
    - The summary sites (the abstract, 01, 03, 87:21 and 87:602, 90) are written for both D* cases, "at either seed …
      {−10 ≤ u ≤ −11/10, …}".
    - The decision merges the statement "only when the certificates it rests on are complete". If that is read case by
      case and (1, D_A) closes first, the theorem must be cut to that case. The summary sites would then read "at the
      first seed, on the tilted domain of {−10 ≤ u ≤ −2, 1/2 ≤ v ≤ 7/2}". I have not drafted that variant.
+   - *Drafted by the review:* section 6 below.
 10. **Provisional numbers.**
     - The targets, the parameters (P-APPC2 l.1374) and η₀^♯ (a model value until R₀, r_M0 and L_η are built, S-DATA
       §1.6) are provisional.
@@ -664,9 +774,10 @@ first seed.
 11. **Sites checked and left unchanged.** Each still reads true with the new theorem:
     - the 24 sentences, other than 87:3630 and 12093 (both rewritten), saying that the hypotheses of a theorem of the
       hf chain "are established in this paper for no background at 10 l5": 87:5183, 5599, 5934, 6193, 6470, 6512, 6608,
-      6815, 7099, 7293, 7481, 7720, 7858, 8053, 8254, 8444, 8805, 9119, 9379, 9684, 9936, 11085, 11476, 11779. None
-      names `thm:tl5-hfaleph4`. They stay true: the theorems they name have constants at least the ℵ ones, so their
-      hypotheses are stronger, and the paper establishes them for no background;
+      6815, 7099, 7293, 7481,
+      7720, 7858, 8053, 8254, 8444, 8805, 9119, 9379, 9684, 9936, 11085, 11476, 11779. None names
+      `thm:tl5-hfaleph4`. They stay true: the theorems they name have constants at least the ℵ ones, so their hypotheses
+      are stronger, and the paper establishes them for no background;
     - 87:1997, which cites `rem:tl5-beyond` for what the lemma needs; the new remark keeps that paragraph;
     - 87:2010–2011, which describes what `thm:tl5-dn` does under its hypotheses;
     - 87:4747–4751 and 5155–5160, where the passage to the double-null gauge is already conditional ("If moreover the
@@ -681,3 +792,75 @@ first seed.
       example "*Step 1 (a metric near q).*" at 87:2424.
     - Whether `assemble.py --check` passes with the insertion. I did not run it, since the prerequisite labels are not
       yet in the tree.
+
+## 6. If the cases close at different times (added by the review)
+
+The decision merges the statement only when the certificates it rests on are complete. Read case by case, the theorem is
+merged with the cases whose markers have all closed, and the text changes as below. In every variant the abstract
+(site 2.10), sites 2.3, 2.5, 2.14 and 2.15, and the parts of the remark on the double-null form, the strip solution, the
+seed and `thm:main` stand as they are. When the remaining cases close, the text becomes the fixed copy as it stands.
+
+**Variant A: (1, D_A) alone.** Markers: `parameters`, `spot`, `targets`, `lem-appc-data`, and the `-1a` marker of each
+of the families `appc`, `appc-data`, `appc-gauge` and `appc-rates`.
+
+- Lead paragraph, as chapter text:
+
+```text
+For an explicit background the hypotheses of the last of the level-four existence theorems, [[thm:tl5-hfaleph4]], hold,
+and it gives, through [[lem:tl5-continuation]], a vacuum metric on the first stage at the first seed for
+−10 ≤ u ≤ −2, less two thin slivers cut off by the tilts. The background is the approximant of [[app:approximant]] of
+the case (1, D_A), named there by the first seed of [[def:tl5-seeds]] and the region D_A = [−10, −2] × [1/2, 7/2] in
+(u, v) of [[eq:appc-regions]]. Put u* := −2, v* := 7/2 and κ = κ′ := 1/100, so that κ_m = 1/100, let
+N₀ := [−10, −2] × {1/2} × S³ and N₁ := {−10} × [1/2, 7/2] × S³, and let D^κ(D_A) be the tilted domain D^κ of
+[[def:tl5-wg-domains]], the set of points of [−10, −2] × [1/2, 7/2] × S³ with τ₁ := u + (v − 1/2)/100 ≤ −2 and
+τ₂ := v + (u + 10)/100 ≤ 7/2, and D^κ_s(D_A) := D^κ(D_A) ∩ {τ₂ ≤ s}. The tilts satisfy the two conditions of that
+definition, as 3/100 < 8 and 8/100 < 3; so N₀ ∪ N₁ ⊂ D^κ(D_A), and D^κ(D_A) is D_A × S³ less two slivers, of width at
+most 3/100 in u along u = −2 and at most 8/100 in v along v = 7/2.
+```
+
+- Theorem: "Let (σ, D) be one of the cases (1, D_A), (2, D*) and (1, D*), and u*, N₀, N₁ and D^κ(D) as above."
+  becomes "Let σ be the first seed and D = D_A, and u*, N₀, N₁ and D^κ(D_A) as above."; (a) and (b) stand with D = D_A;
+  (c) is deleted.
+- Proof: in Step 1 the corner clause keeps the case (1, D_A) only ("which is less than −4.18; so τ₁ < −4.16 < −2 and τ₂
+  < 2.05 < 7/2, there"); the `-2d` and `-1d` markers are deleted in Steps 1 to 3; Step 5 is deleted.
+- Sites 2.1, 2.2, 2.9, 2.11 and 2.12: "at either seed" becomes "at the first seed", "{−10 ≤ u ≤ −11/10, 1/2 ≤ v ≤ 7/2}"
+  becomes "{−10 ≤ u ≤ −2, 1/2 ≤ v ≤ 7/2}", and "9/100 in v" becomes "8/100 in v".
+- Site 2.4: "gives existence on explicit regions with three explicit backgrounds" becomes "gives existence on an
+  explicit region with an explicit background".
+- Site 2.6: "not at points with u > −11/10" becomes "not at the second seed, nor at points with u > −2"; the
+  sentence "The two metrics that the theorem gives on D^κ(D_A) … are not claimed to be isometric." is deleted; "on
+  D^κ(D)" becomes "on D^κ(D_A)".
+- Site 2.7: "the backgrounds of [[app:approximant]]" becomes "the background of the case (1, D_A) of
+  [[app:approximant]]".
+- Site 2.8: "for the three backgrounds of [[app:approximant]], with the data and the choices of their cases"
+  becomes "for the background of the case (1, D_A) of [[app:approximant]], with the data and the choices of that case".
+- Site 2.12 also: "those of the explicit reference metrics of [[app:approximant]] hold on boxes that cover the region"
+  becomes "those of an explicit reference metric of [[app:approximant]] at the first seed hold on boxes that cover such
+  a region".
+
+**Variant B: (2, D*) and (1, D*), before (1, D_A).** Markers: `parameters`, `spot`, `targets`, `lem-appc-data`, and
+the `-2d` and `-1d` markers of the four families. Part (c) then carries D_A at both seeds.
+
+- Lead: "For three explicit backgrounds" becomes "For two explicit backgrounds", and "one for each of the cases
+  (1, D_A), (2, D*) and (1, D*)" becomes "one for each of the cases (2, D*) and (1, D*)"; the rest stands, D_A staying
+  defined for part (c).
+- Theorem: "one of the cases (1, D_A), (2, D*) and (1, D*)" becomes "one of the cases (2, D*) and (1, D*)"; (a) to (c)
+  stand.
+- Proof: in Step 1 the corner clause keeps the D* cases only; the `-1a` markers are deleted.
+- Sites 2.1, 2.2, 2.7, 2.9, 2.11 and 2.12 stand. Site 2.4: "three" becomes "two". Site 2.8: "the three backgrounds of
+  [[app:approximant]], with the data and the choices of their cases" becomes "the backgrounds of the cases (2, D*) and
+  (1, D*) of [[app:approximant]], with the data and the choices of those cases".
+- Site 2.6: the sentence on the two metrics on D^κ(D_A) at the first seed is deleted, as there is then one, from
+  (1, D*).
+
+**Variant C: one D* case, alone or with (1, D_A).** As Variant B with the one D* case, and:
+
+- (2, D*) alone: the summary sites say "at the second seed" for "at either seed"; the remark adds "nor at the first
+  seed"; part (c) holds at the second seed only, "At each seed" becoming "At the second seed".
+- (1, D*) alone: as the line above with the seeds exchanged; part (c) holds at the first seed.
+- (1, D_A) and (2, D*): the summary sites say "at the first seed on the tilted domain of {−10 ≤ u ≤ −2, 1/2 ≤ v ≤ 7/2}
+  and at the second on that of {−10 ≤ u ≤ −11/10, 1/2 ≤ v ≤ 7/2}", the slivers "at most 3/100 in u and 9/100 in v"; part
+  (c) holds at the second seed only; the remark says "not at points with u > −2 at the first seed, nor with u > −11/10
+  at the second", and the sentence on the two metrics is deleted.
+- (1, D_A) and (1, D*): the summary sites say "at the first seed" for "at either seed"; part (c) holds at the first
+  seed, and the sentence on the two metrics stands; the remark adds "nor at the second seed".

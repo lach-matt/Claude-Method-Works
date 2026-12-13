@@ -706,7 +706,18 @@ worker and launcher), WP-L4's patch and its base, the frozen coupling, ℱ, per-
 builders F, P, E, E-K and H with their readers' fixes, the production ĝ provider, and the production and reference
 configurations; pipeline/README.md lists each component, the version in force and the report that fixed it. No run
 store, .npz or file over 1 MB is in it; those stay on the checkpoint branch or in the scratchpad. The running agents'
-directories, and the post-DONE install, are staged in a second pass after they hand back.
+directories, and the post-DONE install, are staged in a second pass after they hand back. R-P-CONT handed back at 05:06
+UTC: CONFIRMED WITH THE FIXED COPY (notes/reviews/R-P-CONT.md; 2 M, 4 m, 9 n), adopted verbatim as proofs/P-CONT.md (md5
+c59b09d2). The two major findings are closed in the text: hypothesis (b) of thm:tl5-hfaleph4 (the rates) had a
+certificate for no case, so a new marker family computational-appc-rates-1a, -2d and -1d is added (with a site in
+Appendix C); and the setting's condition on 𝔰₁ and the admissibility of a_o and a_i were not shown, now taken from
+numbers k₃^Ξ and 𝔰_θ^Ξ entered with the targets. All 14 old texts match their files; the check of the assembled tree
+with the copy applied finds one undefined label, S-DATA's lem:appc-data, which the merge condition already requires. The
+copy also gives the text for merging the cases one at a time (variant A, (1, D_A) alone; B, the D* cases first; C, one
+D* case). The merge condition: for each case stated, the markers parameters, spot, targets (closing with k₃^Ξ, 𝔰_θ^Ξ and
+the split bounds), lem-appc-data, and the case's suffix in the four families (the elements, data, gauge and rates) all
+close; Appendix C merged with the new site; S-DATA's lemma merged. Since only (1, D_A)'s rate test is scheduled (E),
+only variant A can close until the author schedules the rate test for the D* cases.
 
 The runs:
 - The reference rerun s1C_r (layout B, M = 184): 20 of 30 columns done (the twentieth at 10:18 UTC on 2026-12-12, with
