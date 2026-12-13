@@ -536,6 +536,11 @@ python3 research/warp-drive/warpdrive.py --selftest   # 104 fixtures
 python3 research/warp-drive/warpdrive.py              # the full report
 ```
 
+**Parked, resumable:** `paper/reader/` holds the reader's edition of the five-dimensional Vaidya
+paper. Its double-null form of the continuation theorem is **parked by the author's decision of
+2026-12-13** and not claimed. `paper/reader/notes/parked/DOUBLE-NULL.md` says where that work stands
+and how to resume it; the decision itself is in `paper/reader/notes/DECISIONS.md`.
+
 `WARP-DRIVE.md` answers the question from the index and the literature. `ENGINE-ASSESSMENT.md`
 reviews `drive/The Method Materials/warp drive theory.pdf` — the design deliverable, seated in the
 mirror by `drive_sync.py --adopt` at status `ok-adopted` — against the same physics, and computes
