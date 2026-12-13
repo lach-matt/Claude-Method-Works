@@ -545,7 +545,7 @@ stored upper ends contract per level, child against parent and against the point
 own K₃ pass writes level 1 under its roughly 330 hot leaves, and one planner level on about 20 named leaves under the
 cells that decide E, F and G (about 3.5 CPU-h) closes the rest.
 
-**Running (2026-12-13, 01:49 UTC).** SCOPE-P, a scoping analyst started at 22:45 UTC, handed back at 00:54 UTC
+**Running (2026-12-13, 01:51 UTC).** SCOPE-P, a scoping analyst started at 22:45 UTC, handed back at 00:54 UTC
 (notes/reports/SCOPE-P.md, the reader's fixed copy; notes/reviews/R-SCOPE-P.md: CONFIRMED WITH THE FIXED COPY, 3 M, 6 m,
 7 n, at 01:46 UTC). Its main finding: at level 0 the leaves on either side of the seam between elements (1, 1) and (1,
 2), hot under K₃, set 𝔰₁, carry all of G's rise and, through the one global scale of 𝔲₁ that WPF chooses, all of F's; if
@@ -565,57 +565,61 @@ sum of the two faces (a rise of 1.237 decades, not 1.60); E needs the rate test'
 and S5 needs the cores the plan gave to the measurements. Corrected: E 390 to 4,100 CPU-h (central about 1,100 to
 1,400), F 0.5 to 35 (central about 1), G 1 to 60 (central about 3), in all about 400 to 4,200 CPU-h, central 1,100 to
 1,450, finishing about 1 to 5 January at the central figure; a decision on K₃ (retol or keep K₃ and re-choose x) at
-DONE.json, before the post-passes; still no change to the text. WP-PROV2, a builder started at 22:46 UTC, closes the
-gaps in R-WP-PROV's run plan that do not depend on the route: F, W-L2's final W and G at one exact 𝔰₁^Ξ read from a
-file; H taking W and S_F from their output files, bound; the engine of each chunk checked; W-L2's final W through the
-provider; a read-only tool that measures how the stored upper ends contract per level, for when p1A writes level 1; and
-the refine-named program, separate from wpd.py, tested on a pilot copy only. SCOPE-W, a scoping analyst started at 23:24
-UTC at the author's request, re-evaluated all the outstanding work other than SCOPE-P's question and handed back at
-23:54 UTC (notes/reports/SCOPE-W.md, the reader's fixed copy; notes/reviews/R-SCOPE-W.md: CONFIRMED WITH THE FIXED COPY,
-4 M, 10 m, 5 n, at 00:36 UTC): the largest change it finds comes from completed work, a choice of (1, D_A)'s re-pin row
-on PREFLIGHT's front of f against ϱ_t, which with S5 run first, before the re-pin, could spare most of F's and G's
-refinement; it finds that the reference rerun provides nothing on the proof path, and three obligations missing from the
-list (the data checks η₀ ≤ η₀^♯ and δ_w ≤ ε^♯, the statement of the continuation result, thm:tl5-dn's hypotheses). The
-reader confirms the plan's structure, S5 before the re-pin, the re-pin split by case, the early merge of Appendix C's
-text, and that the reference rerun is on no proof path, but not the headline: the losses of S_F and W were measured on
-one element of four, pass into the targets through a sum and not one for one, and depend on K₃ and so on 𝔰₁, which p1A
-has not finished; so the saving on F and G is a forecast conditional on S5's margin, the full proved inputs and K₃, and
-on the record's partial figures the adopted rule row's margin at element (2,1) turns negative once the proved inputs
-land, so the front row is needed. It adds two obligations: the data check on N₀ needs a validated enclosure (the
-solution's transverse jets there differ from the seed's) and a lemma, and the wave-gauge conditions (X) and (T) of
-cor:tl5-wg-data-first-stage must hold for each ĝ (by thm:tl5-xt (c)), which no list held. Nothing in it was acted on
-before its reader confirmed it, except the disk: free disk stood at 4.5 GB against an end-of-run write of about 4 GB by
-the reference rerun, so at 23:58 UTC the coordinator removed the production's local clone of the checkpoint branch (4.4
-GB) after checking that GitHub's branch is at its head cbc0bcb with a clean tree and that no running program used it,
-under the decision of 2026-12-11. A verification fetch of that branch into the working repository had added a 2.97 GB
-pack, reachable only through the restored tracking reference; it was removed after checking that every object a
-reference reaches is held elsewhere, and git fsck passes. Free disk is now 8.9 GB. Decided by the coordinator on
-R-SCOPE-W's corrected list (the author may overrule it): S5 runs before the re-pin, as soon as the reference rerun frees
-its cores, since the certificates do not depend on the targets (C1); the re-pin is made case by case, (1, D_A) first,
-and its row is chosen on PREFLIGHT's front from S5's measured margin (C2, C4); the reference rerun runs to its end but
-its post-processing and the v-strip check against ϱ_t are dropped (C6); P-GRD21 stays unmerged (C11); Appendix C's text
-is merged before its numbers once it carries markers for the data checks and for (X) and (T) (C5); the post-passes stay
-one at a time (C12 not proved). Whether to skip the D* references and pilots (C7) and the form of the continuation
-statement (C10 (b), (c)) are put to the author. WP-I, a builder started at 00:38 UTC, builds and tests S5 on the
-production's case so that it can start the moment cores free; S-DATA, started at 00:38 UTC, specified, proved in draft
-and costed the data checks on N₀ and N₁ and (X) and (T) for each ĝ, and handed back at 01:16 UTC
-(notes/reports/S-DATA.md, with draft lemmas D1 to D9 in notes/reports/S-DATA-LEMMAS.md; its reader R-S-DATA started at
-01:18 UTC). It finds that G^♯ − ĝ meets ĝ on N₀⁺ only to order 2, not 3 (lem:tl5-xt-order (c)), so η₀ at level four is
-built from orders 3 and 4 there; that η₀ carries no weight in μ; that on N₀ the bound needs only quadrature of a
-diagonal linear transport with a closed-form factor, since G^♯ solves the reduced equation to all orders on N, and on N₁
-a triangular transport bounded by a defect Gronwall; that (X) and (T) reduce on N₁ to 2ε₀ + 20.9 ε₁ < 1/100 with a large
-margin; about 6 to 30 CPU-h a case (estimated); and nine further obligations, the likeliest to bind being δ_w's part on
-N₁, which needs the development's first transverse derivatives near 10⁻²¹. The jets pass's long run on the assembled
-case of (1, D_A) started at 04:41 UTC with R-WP-D's fixed code and two workers at the share production had (the author's
-decision of 2026-12-05): 2,880 level-0 cells in 96 chunks, the case bound to the configuration by its parameter digest
-e725aa99…, and the hand-over script returned the reference to two threads from column 19's checkpoint first. By 14:05
-UTC 42 of the 96 chunks were written (1,272 cells at 31.0 CPU-s each; about 13.8 core-hours still owed at level 0), and
-288 of the 1,272 (22.6 %) are hot under the run's threshold rule; at least one cell's level-0 upper end of k₃ is not
-finite, which the run records as +inf and refines like any hot cell. Eight chunks have failed cells, 88 in all, from
-09:40 UTC on: 26, 28, 30, 32, 38 and 40 each lost 8 of 32, chunk 35 all 8 of its 8, and chunk 34 all 32 of 32 at 178
-CPU-s per cell; apart from 35 each is even-numbered. The code gives a failing single cell +inf, so it is hot and its
-children are computed; WP-GF has all eight. The four 𝒢^Φ elements at μ = 1 (about 4.2 CPU-h each) share the workers: (1,
-1) finished at 08:54 UTC with G^ρ ≤ 10.5557 over its 1,296 cells, but (1, 2), (2, 1) and (2, 2) failed on their 9th,
+DONE.json, before the post-passes; still no change to the text. Two builders from the reader's task list started at
+01:51 UTC: K3-DEC reads K₃ from every complete level-0 chunk, all four elements, at each candidate row, and prices the
+two options at DONE.json (retol 0.08, or intermediate tolerances, against keeping K₃ and re-choosing x), with the
+procedure for either; WP-E2 proves and implements the vertex bound in the couplings and builds E's per-cell driver on
+the rate test's cells, measures the cost per box, and prepares the enclosure run without starting it. WP-PROV2, a
+builder started at 22:46 UTC, closes the gaps in R-WP-PROV's run plan that do not depend on the route: F, W-L2's final W
+and G at one exact 𝔰₁^Ξ read from a file; H taking W and S_F from their output files, bound; the engine of each chunk
+checked; W-L2's final W through the provider; a read-only tool that measures how the stored upper ends contract per
+level, for when p1A writes level 1; and the refine-named program, separate from wpd.py, tested on a pilot copy only.
+SCOPE-W, a scoping analyst started at 23:24 UTC at the author's request, re-evaluated all the outstanding work other
+than SCOPE-P's question and handed back at 23:54 UTC (notes/reports/SCOPE-W.md, the reader's fixed copy;
+notes/reviews/R-SCOPE-W.md: CONFIRMED WITH THE FIXED COPY, 4 M, 10 m, 5 n, at 00:36 UTC): the largest change it finds
+comes from completed work, a choice of (1, D_A)'s re-pin row on PREFLIGHT's front of f against ϱ_t, which with S5 run
+first, before the re-pin, could spare most of F's and G's refinement; it finds that the reference rerun provides nothing
+on the proof path, and three obligations missing from the list (the data checks η₀ ≤ η₀^♯ and δ_w ≤ ε^♯, the statement
+of the continuation result, thm:tl5-dn's hypotheses). The reader confirms the plan's structure, S5 before the re-pin,
+the re-pin split by case, the early merge of Appendix C's text, and that the reference rerun is on no proof path, but
+not the headline: the losses of S_F and W were measured on one element of four, pass into the targets through a sum and
+not one for one, and depend on K₃ and so on 𝔰₁, which p1A has not finished; so the saving on F and G is a forecast
+conditional on S5's margin, the full proved inputs and K₃, and on the record's partial figures the adopted rule row's
+margin at element (2,1) turns negative once the proved inputs land, so the front row is needed. It adds two obligations:
+the data check on N₀ needs a validated enclosure (the solution's transverse jets there differ from the seed's) and a
+lemma, and the wave-gauge conditions (X) and (T) of cor:tl5-wg-data-first-stage must hold for each ĝ (by thm:tl5-xt
+(c)), which no list held. Nothing in it was acted on before its reader confirmed it, except the disk: free disk stood at
+4.5 GB against an end-of-run write of about 4 GB by the reference rerun, so at 23:58 UTC the coordinator removed the
+production's local clone of the checkpoint branch (4.4 GB) after checking that GitHub's branch is at its head cbc0bcb
+with a clean tree and that no running program used it, under the decision of 2026-12-11. A verification fetch of that
+branch into the working repository had added a 2.97 GB pack, reachable only through the restored tracking reference; it
+was removed after checking that every object a reference reaches is held elsewhere, and git fsck passes. Free disk is
+now 8.9 GB. Decided by the coordinator on R-SCOPE-W's corrected list (the author may overrule it): S5 runs before the
+re-pin, as soon as the reference rerun frees its cores, since the certificates do not depend on the targets (C1); the
+re-pin is made case by case, (1, D_A) first, and its row is chosen on PREFLIGHT's front from S5's measured margin (C2,
+C4); the reference rerun runs to its end but its post-processing and the v-strip check against ϱ_t are dropped (C6);
+P-GRD21 stays unmerged (C11); Appendix C's text is merged before its numbers once it carries markers for the data checks
+and for (X) and (T) (C5); the post-passes stay one at a time (C12 not proved). Whether to skip the D* references and
+pilots (C7) and the form of the continuation statement (C10 (b), (c)) are put to the author. WP-I, a builder started at
+00:38 UTC, builds and tests S5 on the production's case so that it can start the moment cores free; S-DATA, started at
+00:38 UTC, specified, proved in draft and costed the data checks on N₀ and N₁ and (X) and (T) for each ĝ, and handed
+back at 01:16 UTC (notes/reports/S-DATA.md, with draft lemmas D1 to D9 in notes/reports/S-DATA-LEMMAS.md; its reader
+R-S-DATA started at 01:18 UTC). It finds that G^♯ − ĝ meets ĝ on N₀⁺ only to order 2, not 3 (lem:tl5-xt-order (c)), so
+η₀ at level four is built from orders 3 and 4 there; that η₀ carries no weight in μ; that on N₀ the bound needs only
+quadrature of a diagonal linear transport with a closed-form factor, since G^♯ solves the reduced equation to all orders
+on N, and on N₁ a triangular transport bounded by a defect Gronwall; that (X) and (T) reduce on N₁ to 2ε₀ + 20.9 ε₁ <
+1/100 with a large margin; about 6 to 30 CPU-h a case (estimated); and nine further obligations, the likeliest to bind
+being δ_w's part on N₁, which needs the development's first transverse derivatives near 10⁻²¹. The jets pass's long run
+on the assembled case of (1, D_A) started at 04:41 UTC with R-WP-D's fixed code and two workers at the share production
+had (the author's decision of 2026-12-05): 2,880 level-0 cells in 96 chunks, the case bound to the configuration by its
+parameter digest e725aa99…, and the hand-over script returned the reference to two threads from column 19's checkpoint
+first. By 14:05 UTC 42 of the 96 chunks were written (1,272 cells at 31.0 CPU-s each; about 13.8 core-hours still owed
+at level 0), and 288 of the 1,272 (22.6 %) are hot under the run's threshold rule; at least one cell's level-0 upper end
+of k₃ is not finite, which the run records as +inf and refines like any hot cell. Eight chunks have failed cells, 88 in
+all, from 09:40 UTC on: 26, 28, 30, 32, 38 and 40 each lost 8 of 32, chunk 35 all 8 of its 8, and chunk 34 all 32 of 32
+at 178 CPU-s per cell; apart from 35 each is even-numbered. The code gives a failing single cell +inf, so it is hot and
+its children are computed; WP-GF has all eight. The four 𝒢^Φ elements at μ = 1 (about 4.2 CPU-h each) share the workers:
+(1, 1) finished at 08:54 UTC with G^ρ ≤ 10.5557 over its 1,296 cells, but (1, 2), (2, 1) and (2, 2) failed on their 9th,
 63rd and 5th batch of 162 (at 09:11, 11:34 and 12:03 UTC), each five times from its checkpoint with the same error, a
 Taylor-model reciprocal of the chart's R² whose range contains 0 after an overflow in exp, and were given up with their
 claims kept. The coordinator read only the status line's tail and missed the first of these until 12:19. Since a worker
