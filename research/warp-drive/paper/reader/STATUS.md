@@ -545,7 +545,7 @@ stored upper ends contract per level, child against parent and against the point
 own K₃ pass writes level 1 under its roughly 330 hot leaves, and one planner level on about 20 named leaves under the
 cells that decide E, F and G (about 3.5 CPU-h) closes the rest.
 
-**Running (2026-12-13, 02:10 UTC).** SCOPE-P, a scoping analyst started at 22:45 UTC, handed back at 00:54 UTC
+**Running (2026-12-13, 02:09 UTC).** SCOPE-P, a scoping analyst started at 22:45 UTC, handed back at 00:54 UTC
 (notes/reports/SCOPE-P.md, the reader's fixed copy; notes/reviews/R-SCOPE-P.md: CONFIRMED WITH THE FIXED COPY, 3 M, 6 m,
 7 n, at 01:46 UTC). Its main finding: at level 0 the leaves on either side of the seam between elements (1, 1) and (1,
 2), hot under K₃, set 𝔰₁, carry all of G's rise and, through the one global scale of 𝔲₁ that WPF chooses, all of F's; if
@@ -621,7 +621,7 @@ ten decades too coarse at order four, so a new lemma D3″ evaluates the sources
 expressions in the rule's integers, which also supplies the order-5 inputs δ_w needs there. N₀ now costs about 1 CPU-h
 or less; 6 to 30 CPU-h a case in all, mostly N₁; the comparisons wait for K₃ and for the producers of R₀, r_M0 (WP-G)
 and s_η0 (WP-F). Appendix C's lem:appc-closing has no producer or marker for η₀ ≤ η₀^♯ and δ_w ≤ ε^♯; the proposed
-lem:appc-data and its markers repair that at merge. Two builders started at 02:10 UTC on the reader's order: WP-DN0 on
+lem:appc-data and its markers repair that at merge. Two builders started at 02:09 UTC on the reader's order: WP-DN0 on
 N₀ (the seed coefficients in interval arithmetic, the sources by D3″, the corner, η₀ and δ_w's part there, and the pilot
 cross-check) and WP-DN1 on N₁ (the development side, ε₀, ε₁, K̄₁ and (X), (T), and the transverse hierarchy by the
 defect method), each on (1, D_A) and the pilot, the D* cases prepared. The jets pass's long run on the assembled case of
