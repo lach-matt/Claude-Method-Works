@@ -1,0 +1,900 @@
+                                              STRONGLY HYPERBOLIC QUASILINEAR SYSTEMS REVISITED, WITH
+                                                    APPLICATIONS TO RELATIVISTIC FLUID DYNAMICS
+
+                                                                         MARCELO M. DISCONZI∗#, YUANZHEN SHAO∗∗†
+arXiv:2308.09851v1 [math.AP] 18 Aug 2023
+
+
+
+
+                                                   Abstract. We revisit the theory of first-order quasilinear systems with diagonalizable principal
+                                                   part and only real eigenvalues, what is commonly referred to as strongly hyperbolic systems. We
+                                                   provide a self-contained and simple proof of local well-posedness, in the Hadamard sense, of the
+                                                   Cauchy problem. Our regularity assumptions are very minimal. As an application, we apply our
+                                                   results to systems of ideal and viscous relativistic fluids, where the theory of strongly hyperbolic
+                                                   equations has been systematically used to study several systems of physical interest.
+
+                                                   Keywords: Strong hyperbolicity, first-order quasilinear systems, relativistic fluids.
+
+                                                   Mathematics Subject Classification (2020): Primary: 35L60; Secondary: 35Q35, 35Q75.
+
+
+
+
+                                                                                              Contents
+                                             1. Introduction                                                                                                 1
+                                             2. Preliminaries and the Main Results                                                                           3
+                                             2.1. Preliminaries                                                                                              3
+                                             2.2. Main Results                                                                                               4
+                                             3. Theory of the associated linear system                                                                       5
+                                             4. Local existence and uniqueness of the quasilinear system                                                     7
+                                             4.1. Approximating sequence                                                                                     7
+                                             4.2. Convergence                                                                                                8
+                                             4.3. Uniqueness                                                                                                 9
+                                             4.4. Continuity of solution                                                                                    10
+                                             4.5. Energy estimate                                                                                           11
+                                             4.6. Continuous dependence on initial data                                                                     11
+                                             4.7. Continuation Criterion                                                                                    13
+                                             5. Applications                                                                                                14
+                                             5.1. The relativistic Euler equations                                                                          14
+                                             5.2. Out-of-equilibrium relativistic bulk dynamics                                                             14
+                                             5.3. First-order causal relativistic viscous fluids                                                            15
+                                             References                                                                                                     16
+
+
+
+                                                                                         1. Introduction
+                                             We will study the Cauchy problem for a first-order quasilinear hyperbolic system of the form
+                                                                    ∂t u + Ai (u)∂i u = R(u),       u(0) = u0 ,    i = 1, 2, · · · , N,                   (1.1)
+                                             #
+                                               MMD gratefully acknowledges support from NSF grant DMS-2107701, from a Chancellor’s Faculty Fellowship,
+                                           and a Vanderbilt’s Seeding Success grant.
+                                             †
+                                               YS gratefully acknowledges support from NSF grant DMS-2306991.
+                                             ∗
+                                               Vanderbilt University, Nashville, TN, USA. marcelo.disconzi@vanderbilt.edu.
+                                             ∗∗
+                                                The University of Alabama, Tuscaloosa, AL, USA. yshao8@ua.edu.
+
+
+                                                                                                    1
+2                                          Strongly hyperbolic systems
+                                      2
+where Ai : R × TN × Rm → Rm , R : R × TN × Rm → Rm , u : R × TN → Rm , and
+                                N (u)(t, x) = N (t, x, u(t, x)),      N ∈ {Ai , R},
+where (t, x) ∈ R × TN . Here and throughout, we use the summation convention so that repeated
+indices are summed over their range. By hyperbolicity of (1.1), we mean that the m × m matrix
+                                A(t, x, ζ, ξ) = Ai (t, x, ζ)ξi ,   ξ = (ξ1 , · · · , ξN )
+is diagonalizable and has only real eigenvalues for all (t, x, ζ, ξ) ∈ R × TN × U × SN −1 for some
+non-empty open set U ⊂ Rm .
+   In this article, we restrict our discussion to TN for simplicity, though, with minor modifications,
+all results can be generalized to Cauchy problems on any compact manifold M without boundary
+or RN with compactly supported initial data. Moreover, for most systems of interest, solutions
+enjoy a domain-of-dependence property, so that the problem can be localized and global-in-space
+solutions constructed out of our results in TN . In this case, one can also easily adapt our results
+for the case where Sobolev spaces are replaced by uniformly local Sobolev spaces.
+   The theory of symmetric and symmetrizable hyperbolic systems, i.e. in (1.1) the matrix A(t, x, ζ, ξ)
+is symmetric or there exists a symmetrizer S(t, x, ζ, ξ) such that
+                                     S(t, x, ζ, ξ)A(t, x, ζ, ξ) is symmetric,
+serves as a powerful tool for studying many important problems in mathematical physics such as the
+Einstein field equations of general relativity [13, 17, 26], the compressible magnetohydrodynamics
+equations [9], the Euler equation of gas dynamics [24], and the relativistic Euler equations and
+relativistic magnetohydrodynamic Equations [1], to cite only a few well-known examples. As a
+theoretical foundation of these problems, the local well-posedness theory for the Cauchy problem
+of symmetric and symmetrizable hyperbolic systems has been studied by numerous authors; it is
+not feasible here to review the large literature on this topic, so we restrict ourselves to point out
+the following classical papers and monographs [10, 12, 14, 20, 22–24, 28–30]. In the classic theory, it
+is known that, for every initial datum u0 belonging to the L2 -based Sobolev space H s = H s (TN )
+with integer order s > n/2 + 1, a quasilinear symmetric or symmetrizable system admits a unique
+solution u ∈ C([−T, T ], H s ) ∩ C 1 ([−T, T ], H s−1 ) for some T > 0.
+   We notice that some techniques in the study of symmetric and symmetrizable hyperbolic systems
+can be modified and generalized to a large class of hyperbolic systems, in which only some mild
+regularity condition on the eigenvalues of A(x, ζ, ξ) is assumed, see Assumption (A4) in Section 2.
+Such a structural assumption on (1.1), to the best of our knowledge, is in some sense minimal1. It
+is the goal of this article to develop the well-posedness theory for hyperbolic systems under such
+a condition. This theory has been implicitly stated in our previous work [7] (see also [3]) and was
+used to establish the local well-posedness of a relativistic viscous fluid model in Sobolev spaces,
+and some variant of it is also implicit in classical works such as [27–30]. We nevertheless find it
+of particular interest to systematically develop the theory and conduct a complete study of the
+related results, providing a simple and self-contained proof of local well-posedness.
+   The rest of the paper is organized as follows. In Section 2, we collect some preliminaries and
+state the main results of the paper. The theoretical foundation of our proofs is a novel energy
+estimate for the linear system associated to (1.1), which will be derived in Section 3. Then the
+existence and uniqueness of a solution to the quasilinear system (1.1) can be obtained by modifying
+the approximation argument in the classic approach to symmetric hyperbolic systems. These ideas
+will be explained in details in Section 4. Some supplemental results such as continuation criterion
+will be stated in the same section. To illustrate these results, we will give applications in Section 5.
+   Notations: Before stating our main results, we set down some notations.
+   1See [11, 31–33] for low-regularity results for the compressible and relativistic Euler equations, where additional
+regularity for the vorticity needs to be assumed.
+                                                 Disconzi, Shao                                                 3
+                                                                                              1
+  In this article, r, s, k, n, m ∈ N and R+ = (0, ∞). In addition, h∇i := (1 − ∆) 2 .
+  For any finite-dimensional Banach space E, we denote the E-valued L2 based Sobolev space of
+order r defined on TN by H r (TN ; E), with norm k · kr . In particular, k · k0 stands for the L2 -norm.
+When the domain and the range of the space H r (TN ; E) is clear from the context, we will simply
+denote it by H r .
+  Let I = [−T, T ] for some T > 0 and
+                                        B(I) = C(I; C 1 ) ∩ C 1 (I; C),
+where C k = C k (E) is the space of k-times continuously differentible functions on E with its standard
+norm and we denote C = C 0 . For any s ∈ N, set
+                                      Es (I) = C(I; H s ) ∩ C 1 (I; H s−1 ).
+FI : R+ → R+ (CI , resp.) denotes a continuous increasing function (a positive constant, resp.)
+depending on the structure of Ai and R such that
+                             FI1 ≤ FI2 (CI1 ≤ CI2 , resp.) whenever I1 ⊂ I2 .
+  We denote by fb the Fourier transform2 of f : TN → Rm ,
+                                     Z
+                              b
+                             f (ξ) =       e−ix·ξ f (x) dx, ξ ∈ ZN ,
+                                             x∈TN
+where · is the standard Euclidean inner product.
+  If M is a (possibly complex-valued) matrix, M ∗ denotes its adjoint. We denote by L(H) the
+space of continuous linear maps from a Banach space H into itself with its usual norm. We denote
+the L2 -inner product by (·, ·).
+
+                              2. Preliminaries and the Main Results
+2.1. Preliminaries. Throughout this article, we assume that there exists a non-empty open set
+U ⊂ Rm such that the following conditions on Ai and R hold.
+                                  2
+  (A1) Ai ∈ C ∞ (R × TN × U ; Rm ) satisfies that for any multi-indices k ∈ N, α ∈ Nn and β ∈ Nm ,
+                                                   i
+       there is a continuous increasing function fk,α,β such that
+                                      |∂tk ∂xα ∂ζβ Ai (t, x, ζ)| ≤ fk,α,β
+                                                                    i
+                                                                          (|ζ|).
+  (A2) R ∈ C ∞ (R × TN × U ; Rm ) satisfies that for any multi-indices k ∈ N, α ∈ Nn and β ∈ Nm ,
+       there is a continuous increasing function hk,α,β such that
+                                      |∂tk ∂xα ∂ζβ R(t, x, ζ)| ≤ hk,α,β (|ζ|).
+  (A3) For any ξ = (ξ1 , · · · , ξN ) ∈ RN \ {0} and ζ ∈ U , the matrix A = A(t, x, ζ, ξ) = Ai (t, x, ζ)ξi
+       is diagonalizable and has only real eigenvalues, i.e. there exist a diagonal matrix D =
+       D(t, x, ζ, ξ) with real numbers on its diagonal and a real invertible matrix S = S(t, x, ζ, ξ)
+       such that
+                                                 SA = DS.
+       Note that we can always normalize the rows of S so that it is homogeneous of degree 0 in
+       ξ. In addition, we set S(t, x, ζ, 0) = Im for all (t, x, ζ) ∈ R × TN × U .
+  (A4) The distinct eigenvalues,
+                                             λ1 < λ2 < · · · < λl ,
+       of A satisfy λi ∈ C    1,0,1,0 (R × T × U × (RN \ {0})) and the λi ’s do not meet each other on
+                                            N
+             N             N
+       R × T × U × (R \ {0}), i = 1, 2, · · · , l, i.e., λi (t, x, ζ, ξ) 6= λj (t, x, ζ, ξ) for all (t, x, ζ, ξ) ∈
+       R × TN × U × (RN \ {0}) if i 6= j, i, j = 1, . . . , l.
+  2If adapting our results for RN , ξ ∈ RN and a normalization factor introduced, in the usual fashion.
+4                                       Strongly hyperbolic systems
+
+Remark 2.1. The differentiability conditions (A1) and (A2) are standard in the study of quasi-
+linear hyperbolic equations, cf. [26]. (A3) is basically a restatement of the hyperbolicity of Sys-
+tem (1.1).
+Lemma 2.2. The matrix P = P(t, x, ζ, ξ) := (S ∗ S)(t, x, ζ, ξ) is homogeneous of degree 0 in ξ and
+satisfies
+                                                                     2
+                      P ∈ C 1,0,1,0 (R × TN × U × (RN \ {0}); Rm ).
+Proof. First, note that all eigenvalues λi (t, x, ζ, ξ) are homogeneous of degree 1 in ξ for all (t, x, ζ) ∈
+R × TN × U . The orthogonal projection onto the eigenspace of λi is given by
+                                           Z
+                                        1
+                Pi = Pi (t, x, ζ, ξ) =         (z − A(t, x, ζ, ξ))−1 dz, i = 1, 2, · · · , l,
+                                       2πi γi
+where γi = γi (t, x, ζ, ξ) is a Jordan contour enclosing only one pole λi homogeneous of degree 1 in
+ξ. We can thus infer that Pi is homogeneous of degree 0 in ξ.
+   For every fixed (t0 , x0 , ζ0 , ξ0 ) ∈ R × TN × U × (RN \ {0}), by the Cauchy integral theorem, γi can
+be uniformly chosen for all (t, x, ζ, ξ) in a neighborhood of (t0 , x0 , ζ0 , ξ0 ). Based on this assumption,
+one can easily verify that
+                                                                                  2
+                             Pi ∈ C 1,0,1,0 (R × TN × U × (RN \ {0}); Rm ).
+                                                                     P
+                                                                     l
+The assertion follows immediately due to the fact that P =                 Pi .                            
+                                                                     i=1
+Remark 2.3. (i) Based on (A1) and (A2), following a standard argument, given any compact
+interval I ⊂ R and s > N/2, it holds for any u ∈ H s such that
+                            kN (u)ks ≤ CI + FI (kuk∞ )kuks ,        N ∈ {Ai , R};
+and given any k ∈ N, it holds for any u ∈ C k that
+                            kN (u)kk,∞ ≤ FI (kuk∞ )kukk,∞ ,         N ∈ {Ai , R}.
+  (ii) By Lemma 2.2, the smallest eigenvalues of P(t, x, ζ, ξ) depends continuously on (t, x, ζ, ξ) ∈
+R×TN ×U ×(RN \{0}). Therefore, there exists a continuous and increasing function Λ0 : R+ → R+
+depending on U only such that for any ζ ∈ Rm
+           Λ0 (R)|ζ|2 ≤ ζT P(t, x, ζ, ξ)ζ ≤ Λ1 |ζ|2 ,    (t, x, ζ, ξ) ∈ R × TN × (U ∩ BR ) × RN ,      (2.1)
+where BR = {ζ ∈ Rm : |ζ| ≤ R} and Λ1 is a constant.
+2.2. Main Results.
+Theorem 2.4. Let r > N/2 + 1. Assume that (A1)-(A4) are satisfied on some U ⊂ Rm open.
+Then, for any u0 ∈ H r with Mf = dist(U c , Im(u0 )) > 0, there exists some T > 0 depending on
+ku0 kr and Mf such that (1.1) has a unique solution u ∈ B(I) on I = [−T, T ]. Moreover, the
+solution satisfies
+                                        u ∈ C(I; H r ) ∩ C 1 (I; H r−1 )                               (2.2)
+and for t ∈ [−T, T ]
+                                                                                            
+                    ku(t)k2r ≤ FI (kukC(I×TN ) )e|t|FI (kukB(I) ) ku0 k2r + |t|FI (kukB(I) )           (2.3)
+and for some continuously differentiable and strictly increasing function KI : R+ → R+
+                                                                                    
+                ku(t)k2r ≤ KI−1 KI (FI (kukC(I×TN ) )ku0 k2r ) + |t|FI (kukC(I×TN ) )                  (2.4)
+and
+                                              [
+                                                    Im(u(t)) ⊂ U.                                      (2.5)
+                                              t∈I
+                                              Disconzi, Shao                                            5
+
+Theorem 2.5. Let r > N/2 + 1. Assume that (A1)-(A4) are satisfied on some U ⊂ Rm open.
+The solution asserted in Theorem 2.4 depends continuously on the initial data in the following
+sense. Assume that u0 ∈ H r with M     f = dist(U c , Im(u0 )) > 0 and u is the solution asserted in
+Theorem 2.4 with initial datum u0 on the interval I = [−T, T ]. If u0,n → u0 in H r as n → ∞, then
+for sufficiently large n, the solutions un corresponding to the initial data u0,n also exist on I and
+un → u in C(I, H r ).
+
+Theorem 2.6. Let r > N/2 + 1. Assume that (A1)-(A4) are satisfied on some U ⊂ Rm open.
+Given any I = [0, T ] for some T > 0, if u ∈ B(I) satisfying (2.5) is a solution to (1.1) with u0 ∈ H r ,
+then u satisfies (2.2) and (2.3).
+   Let T ∗ be the supremum times T such that there is a solution u ∈ B(I) to (1.1) on I = [0, T ]
+satisfying (2.5). Then one and only one of the following statements holds.
+     • T∗ = ∞
+     • inf ∗ dist(U c , Imu(t)) = 0
+        0≤t<T
+     • lim ∗ kukB([0,T ]) = +∞
+        T →T−
+
+Similar results holds on [−T, 0].
+
+Remark 2.7. The techniques used to prove Theorems 2.4 and 2.6 are not completely new. They
+are essentially an improvement of the standard approach to symmetrizable systems, cf. [28, Sec-
+tion 16.2]. However, since these results have never been systematically studied or explicitly stated
+in previous literature, we find it of independent interest to give an self-contained proof for the
+assertions in Theorems 2.4 and 2.6.
+
+
+                          3. Theory of the associated linear system
+  In this section, we first consider the linear system associated with (1.1). Given v ∈ H r , define
+the operators U by U(v)u = −Ai (v)∂i u. With this notation, (1.1) can be recast as
+
+                                    ∂t u − U(u)u = R(u),          u(0) = u0 ,                        (3.1)
+
+  Our main goal of this section is to prove the following energy estimates.
+                                                                                    ∞      N
+          S 3.1. Let s > N/2 + 1, I = [0, T ] ⊂ R for some T > 0. Given any u, v ∈ C (I × T )
+Proposition
+satisfying t∈I Im(v(t)) ⊂ U and
+
+                                    ∂t u − U(v)u = R(v),          u(0) = u0 ,                        (3.2)
+
+the following energy estimate holds for all t ∈ I
+                                                            Z t                                
+                                                                                             
+         ku(t)k2s ≤ FI (kv(t)k∞ )etFI (kvkEs (I) ) ku0 k2s +     CI + FI (kv(τ )k∞ )kv(τ )k2s dτ .   (3.3)
+                                                              0
+
+Similar results holds on [−T, 0].
+
+Proof. Note that the operator S = S(v) := Op(S ∗ S) ∈ L(H 0 ) is self-adjoint, where
+                                             X
+                         Op(S ∗ S)f (x) :=          eix·ξ (S ∗ S)(t, x, v(t, x), ξ)fb(ξ).
+                                             ξ∈ZN
+6                                        Strongly hyperbolic systems
+
+Put Ns := Ns (v) = h∇is S(v)h∇is , ũ = h∇is u, and R̃ = h∇is R. We compute
+                   d
+                      (Ns u, u) =(Sh∇is ∂t u, h∇is u) + (Sh∇is u, h∇is ∂t u) + (Ns′ u, u)
+                   dt
+                                =(Sh∇is Uu, h∇is u) + (Sh∇is R, h∇is u)
+                                  + (Sh∇is u, h∇is Uu) + (Sh∇is u, h∇is R) + (Ns′ u, u)
+                                =(Uũ, Sũ) + (Sũ, Uũ) + (SR̃, ũ) + (Sũ, R̃)
+                                  + (Ru, Sũ) + (Sũ, Ru) + (Ns′ u, u),
+            d       d
+where Ns′ = dt Ns = dt Ns (t, v(t)) and R = R(v) = [h∇is , U(v)]. We infer from (A1) and Remark 2.3
+that
+                  kR(v)uk0 ≤ (CI + FI (kvk∞ )kvks )kuk1,∞ + FI (kvk∞ )kvk1,∞ kuks .
+
+By Plancherel’s Theorem, we have
+                                         b̃ S ∗ S u)
+                         (Uũ, Sũ) = i(Au,       b̃ = i(S ∗ SAu,
+                                                               b̃ u)
+                                                                  b̃ = i(S ∗ DS u,
+                                                                                b̃ u)
+                                                                                   b̃
+
+and
+                                      b̃ iS ∗ DS u)
+                        (Sũ, Uũ) = (u,         b̃ = −i(S ∗ DS u,
+                                                                b̃ u)
+                                                                   b̃ = −(Uũ, Sũ).
+
+Further, by Plancherel’s Theorem, Hölder’s and Young’s inequalities, and Lemma 2.2,
+                                                                     
+                             (SR̃, ũ) ≤ FI (kvk∞ ) kR(v)k2s + kuk2s
+and
+        (Ru, Sũ) ≤FI (kvkC(I;C 1 ) )kuk2s + FI (kvk∞ )kuk1,∞ kuks + FI (kvk∞ )kvks kuk1,∞ kuks
+                    ≤FI (kvkC(I;C 1 ) )kuk2s + FI (kvk∞ )kuk21,∞ + FI (kvk∞ )kvk2s kuk21,∞ .
+
+The terms (Sũ, R̃) and (Sũ, Ru) can be treated in an analogous way.
+  It follows from the Plancherel Theorem, the dominated convergence theorem and Lemma 2.2
+that
+                                            b̃ u)
+                     (Ns′ u, u) =(∂t (S ∗ S)u, b̃ ≤ FI (kvk∞ )(1 + k∂t vkC(I×TN ) )kuk2s .
+
+Summarizing the above computations yield
+          d
+             (Ns u, u)
+          dt                                                                                                   (3.4)
+         ≤FI (kvkB(I) )kuk2s + FI (kvk∞ )kuk21,∞ + FI (kvk∞ )kR(v)k2s + FI (kvk∞ )kvk2s kuk21,∞ .
+Finally, it follows from (3.4), the Grönwall’s inequality and the Sobolev embedding that
+                                                                                      Z t               
+                                tFI (kvkEs (I) )                                                     2
+       (Ns (v(t))u(t), u(t)) ≤ e                   (Ns (v(0))u0 , u0 ) + FI (kv(t)k∞ )     kR(v(τ ))ks dτ (3.5)
+                                                                                               0
+
+and further by (2.1)
+                                                                              Z t                     
+                   ku(t)k2s ≤ FI (kv(t)k∞ )etFI (kvkEs (I) )       ku0 k2s +         kR(v(τ ))k2s dτ       .   (3.6)
+                                                                                0
+
+The proof is completed by applying Remark 2.3 to (3.6).                                                           
+                                               Disconzi, Shao                                            7
+
+Remark 3.2. In the special case s = 0, we have R = 0. Then (3.4) becomes
+                        d
+                           (N0 u, u) ≤FI (kv(t)kB(I) )kuk20 + FI (kvk∞ )kR(v)k20 .                    (3.7)
+                        dt
+It follows from the Grönwall’s inequality that
+                                                                    Z t               
+                           2               tFI (kvkB(I) )        2                 2
+                   ku(t)k0 ≤ FI (kvk∞ )e                    ku0 k0 +     kR(v(τ ))k0 dτ .             (3.8)
+                                                                    0
+This energy inequality applies to all u, v ∈ B(I) and will be used to prove uniqueness of solutions.
+
+Remark 3.3. The necessity of the condition s > N/2+1 in Proposition 3.1 stems from the estimate
+of the commutator R(v).
+
+   The following corollary can be proved in a similar way to symmetric hyperbolic systems (see,
+e.g., [18, 19]).
+                                                                              S
+Corollary 3.4. Let T > 0 and I = [−T, T ]. Given v ∈ C ∞ (I × TN ) with t∈I Im(v(t)) ⊂ U and
+u0 ∈ C ∞ (TN ), there exists a unique solution u ∈ C ∞ (I × TN ) solving (1.1).
+
+              4. Local existence and uniqueness of the quasilinear system
+   In this section, the notation I always denotes a closed bounded interval [−T, T ] for some T > 0.
+t is assume to be in [0, T ] unless mentioned otherwise. All the estimates established for t ∈ [0, T ]
+hold in [−T, 0] simply by time reversal.
+4.1. Approximating sequence. We take a sequence of smooth initial data u0,n → u0 in H r with
+                f := dist(U c , Im(u0 )) > 0. Then we inductively study
+r > N/2 + 1 and M
+                             ∂t un − U(un−1 )un = R(un−1 ), un (0) = u0,n .                    (4.1)
+                                                           S
+By Corollary 3.4, un ∈ C ∞ (I ×TN ) for T > 0 so small that t∈I Im(un−1 (t)) ⊂ U . In the following,
+we will show that the existence time T is uniform for all n.
+  Let ku0 kr ≤ K. Without loss of generality, we may assume
+                                                    Mf
+                                            ku0,n − u0 kr <
+                                                        ,                                (4.2)
+                                                    2C
+where C is the embedding constant of H r−1 into C(TN ). We make the inductive assumption
+      H(k) : uk ∈ C ∞ (I × TN ) solves (4.1) and kuk kC(I;H r ) ≤ C1 and k∂t uk kC(I;H r−1 ) ≤ C2 .
+for k = 1, 2, · · · , n − 1. Let C = 2C1 + C2 . H(k) and the Sobolev embedding theorem show that, for
+all k = 1, 2, · · · , n − 1
+                          kuk − u0,k kC(I×TN ) ≤ CT k∂t uk kC(I;H r−1 ) ≤ CT C2 ;
+and in view of (4.2), by taking T sufficiently small, we can make
+                 Im(uk ) ⊂ U                              f,
+                                 and kuk kC(I×TN ) ≤ CK + M             k = 1, 2, · · · , n − 1.
+As a consequence, un ∈ C ∞ (I × TN ) and (3.3) becomes
+                                                   Z t                               
+               2            f
+       kun (t)kr ≤ FI (CK + M )etFI (C)         2
+                                         ku0,n kr +                   f             2
+                                                        CI + FI (CK + M )kun−1 (τ )kr dτ . (4.3)
+                                                         0
+  Furthermore, we choose C1 in H(k) in such a way that
+                      q
+                        FI (CK + Mf)(2K 2 + 2MfK/C + 2Mf2 /C 2 ) = C1 .                               (4.4)
+8                                         Strongly hyperbolic systems
+
+We will specify the choice of C2 later. We would like to point out this will not cause any problem
+as long as we are willing make T sufficiently small.
+   Now we will use (4.3) to estimate
+                                           h                                         i
+           kun (t)k2r ≤FI (CK + M                f/2C)2 + t CI + FI (CK + M
+                                 f)etFI (C) (K + M                              f)C 2 .
+                                                                                    1
+
+By choosing T small enough, we can control
+                                            f)(2K 2 + 2M
+                      kun (t)k2r ≤ FI (CK + M          fK/C + 2M
+                                                               f2 /C 2 ) = C12 ,
+
+which gives kun kC(I;H r ) ≤ C1 . We plug this estimate into (4.1) and thus obtain
+        k∂t un (t)kr−1 ≤(CI + FI (kun−1 (t)k∞ )kun (t)kr−1 )C1 + CI + FI (kun−1 (t)k∞ )kun (t)kr−1
+                                                                                                                              (4.5)
+                                         f)C12 + CI + FI (CK + M
+                       ≤CI C1 + FI (CK + M                     f)C1 =: C2 .
+
+This completes the verification of H(n). One thus infers that
+                                        kun kEr (I) ≤ C         for all n ∈ N.                                                (4.6)
+
+4.2. Convergence. The theoretical basis of the convergence of un is the following lemma on an
+energy estimate for the difference of two solutions to (3.2).
+Lemma 4.1. Assume that vi , hi ∈ Er (I) and v0,i ∈ H r with i = 1, 2 satisfy
+                                   ∂t vi − U(hi )vi = R(hi ),          vi (0) = v0,i .
+Then their difference w = v1 − v2 satisfies the estimate
+                                                             h
+        kwk2C(I;H 0 ) ≤ FI (kh1 kC(I×TN ) )eT FI (kh1 kB(I) ) kv0,1 − v0,2 k20
+                                                                                                     i                       (4.7)
+                        + T FI kh1 kC(I;H 0 ) + kh2 kC(I;H 0 ) + kv2 kC(I;H r ) k(h1 − h2 )k2C(I;H 0 ) .
+
+Proof. First, note that w solves
+                                  ∂t w = U(h1 )w + F,            w(0) = v0,1 − v0,2 ,                                         (4.8)
+where
+                         F := F(h1 , h2 , v2 ) = [U(h2 ) − U(h1 )]v2 + R(h1 ) − R(h2 ).
+By (3.8), we have
+                                                                                Z t                                 
+          kw(t)k20 ≤ FI (kh1 (t)k∞ )etFI (kh1 kB(I) )       kv0,1 − v0,2 k20 +         kF(h1 , h2 , v2 )(τ )k20 dτ       .
+                                                                                  0
+
+Based on (A1) and (A2), it follows from (4.2) and (4.6) that
+                     k[U(h2 ) − U(h1 )]v2 k0 ≤FI (kh1 k∞ + kh2 k∞ )kh1 − h2 k0 kv2 k1,∞ ,                                     (4.9)
+and
+                          kR(h2 ) − R(h2 )k0 ≤ FI (kh1 k∞ + kh2 k∞ )kh1 − h2 k0 .                                            (4.10)
+We infer from (4.9) and (4.10) that
+                                                    h
+          kw(t)k20 ≤FI (kh1 (t)k∞ )etFI (kh1 kB(I) ) kv0,1 − v0,2 k20
+                       Z t                                                                       i
+                    +      FI (kh1 (τ )k∞ + kh2 (τ )k∞ )k(h1 − h2 )(τ )k20 (kv2 (τ )k1,∞ + 1)2 dτ .
+                           0
+Taking supremum on both sides over I yields (4.7).                                                                               
+                                                   Disconzi, Shao                                  9
+
+  Taking w = un − un−1 , v1 = un , v2 = h1 = un−1 and h2 = un−2 in (4.7) yields
+                                       T
+                                                                  √                         
+       kun − un−1 kC(I;H 0 ) ≤ FI (C)e 2 FI (C) ku0,n − u0,n−1 k0 + T kun−1 − un−2 kC(I;H 0 ) .
+In the above, we have used the fact that FI (kuk kB(I) ) can be made uniformly bounded by FI (C).
+By taking T sufficiently small and choosing {u0,n }∞
+                                                   n=1 properly, we can make
+                                   1                          n−1       1
+      kun − un−1 kC(I;H 0 ) ≤ 2−n + kun−1 − un−2 kC(I;H 0 ) ≤       + n−1 ku1 − u0 kC(I;H 0 ) .
+                                   2                            2n    2
+One can infer from the above inequality that {un }∞                        0
+                                                   n=1 is Cauchy in C(I, H ). By the interpolation
+                                                     ∞
+theory and (4.6), one can further conclude that {un }n=1 is Cauchy in C(I, H r−1 ). Using (4.8), we
+get
+                k∂t (un − un−1 )(t)k0 ≤ C (k(un − un−1 )(t)k1 + k(un−1 − un−2 )(t)k1 ) .
+This implies that {un }∞                 1
+                       n=1 is Cauchy in E (I). Using the interpolation theory and (4.6) once more,
+                            ∞
+one can conclude that {un }n=1 is Cauchy in Er−1 (I) and thus
+                                             un → u        in Er−1 (I)
+for some u ∈ Er−1 (I). We can let n → ∞ in (4.1) and thus u satisfies
+                                    ∂t u − U(u)u = R(u),            u(0) = u0 .
+Next, notice that it follows from (4.6) that
+                                                   kukEr (I) ≤ C.
+
+Remark 4.2. An important observation is that by our choice of C1 and C2 in (4.4) and (4.5), they
+depends only on ku0 kr and dist(U c , Im(u0 )). Consequently, the existence time T and the bound C
+is determined by ku0 kr and dist(U c , Im(u0 )).
+Remark 4.3. If we directly estimate kun − un−1 kE1 (I) as in the symmetric case, the following
+estimate similar to (3.7):
+                           d
+                              (N1 u, u) ≤FI (kv(t)kB(I) )kuk21 + FI (kvk∞ )kFk21
+                           dt
+can be used to estimate kun − un−1 kC(I,H 1 ) , which yields
+                                                                      Z t            
+                             2               tFI (kvkB(I) )        2              2
+                     ku(t)k1 ≤ FI (kvk∞ )e                    ku0 k1 +     kF(τ )k1 dτ .
+                                                                             0
+In this approach, we will have to bound kF(τ )k1 by kv2 k2,∞ , which enforces r > n/2 + 2. In [7],
+(3.3) was used, which again requires r > n/2 + 2. Here, instead of estimating kun − un−1 kE1 (I)
+directly, we first bounded kun − un−1 kC(I,H 0 ) by using (3.7) and then prove {un } is Cauchy in
+C(I, H r−1 ) by using interpolation theory. This further implies that {un } is Cauchy in Er−1 (I).
+4.3. Uniqueness. Assume that ũ ∈ B(I) is another solution to (1.1). Then w = u − ũ solves
+                                         ∂t w = U(u)w + F,         w(0) = 0
+with F = [U(u) − U(ũ)]ũ + R(u) − R(ũ). Put C3 = kukB(I) + kũkB(I) . From Remark 3.2 and a similar
+argument leading to (4.9) and (4.10), we derive that
+                                            Z t
+                      2           tFI (C3 )
+              kw(t)k0 ≤ FI (C3 )e               kF(τ )k20 dτ ≤ tFI (C3 )etFI (C3 ) kwk2C([0,t];H 0 )
+                                               0
+for all t ∈ [0, T ]. This implies that
+                              kwk2C([0,t];H 0 ) ≤ tFI (C3 )etFI (C3 ) kwk2C([0,t];H 0 ) .
+10                                         Strongly hyperbolic systems
+
+Choosing T0 sufficiently small so that T0 FI (C3 )eT0 FI (C3 ) < 1 shows that u(t) = ũ(t) for t ∈ [0, T0 ].
+Now we can apply the same strategy for w(t) = u(T0 + t) − ũ(T0 + t). Repeating this argument for
+finitely many times and using time reversal reveal that u(t) = ũ(t) on I.
+4.4. Continuity of solution. The fact that the solution u ∈ Er (I) is an immediate consequence
+of the following proposition.
+Proposition 4.4. Suppose that vn , wn ∈ C ∞ (I × TN ) and w0,n ∈ H r such that
+                                  ∂t wn − U(vn )wn = R(vn ),       wn (0) = w0,n .
+                         S
+Assume further that            Im(vn (t)) ⊂ U and
+                         t∈I
+                                           kvn kEr (I) + kwn kEr (I) ≤ CI                               (4.11)
+and as n → ∞
+                  wn → w, vn → v         in Er−1 (I)   and    w0,n → w0 , vn (0) → v0        in H r .   (4.12)
+Then
+                                       ∂t w − U(v)w = R(v),        w(0) = w0                            (4.13)
+and w ∈ Er (I).
+Proof. It is clear that w solves (4.13). It remains to show that w ∈ Er (I). The weak continuity
+of [t → w(t)] can be proved by a similar argument to that of quasilinear wave equations, since
+in that proof the structure of the equation is not necessary but only the convergence wn → w in
+C(I; H r−1 ) ∩ C 1 (I; H r−2 ) and an estimate of the form (4.11) matter. This implies that the map
+[t → Nr (v0 )w(t)] is weakly continuous in H −r . Given any φ ∈ H r ,
+                        (Nr (v(t))w(t) − Nr (v0 )w0 , φ)
+                      =(Nr (v0 )w(t) − Nr (v0 )w0 , φ) + ((Nr (v(t)) − Nr (v0 ))w(t), φ).
+Due to the Plancherel Theorem, Lemma 2.2, (4.11), (4.12) and the fact that v ∈ Er−1 (I), the
+second term on the right tends to 0 and t → 0. Thus [t → Nr (v(t))w(t)] is weakly continuous in
+H −r at t = 0.
+   Next, (3.5) implies that
+                  (Nr (vn (t))wn (t), wn (t)) ≤ etFI (CI ) [(Nr (vn (0))w0,n , w0,n ) + tFI (CI )] .    (4.14)
+Observe that, for any t ∈ I, [f → (Nr (v(t)f, f )] defines an equivalent norm on H r . Consequently,
+                           (Nr (v(t))w(t), w(t)) ≤ lim inf (Nr (v(t))wn (t), wn (t)).                   (4.15)
+                                                        n→∞
+On the other hand, Lemma 2.2 and (4.12) show
+                           (Nr (v(t))wn (t), wn (t)) = lim (Nr (vk (t))wn (t), wn (t))                  (4.16)
+                                                         k→∞
+uniformly with respect to n. Taking n → ∞ in (4.14) yields
+                        (Nr (v(t))w(t), w(t)) ≤ etFI (CI ) [(Nr (v0 )w0 , w0 ) + tFI (CI )]
+and by further pushing t → 0+
+                                 lim sup(Nr (v(t))w(t), w(t)) ≤ (Nr (v0 )w0 , w0 ).                     (4.17)
+                                  t→0+
+Direct computations show
+       lim sup(Nr (v0 )(w(t) − w0 ), w(t) − w0 )
+        t→0+
+     ≤ lim sup((Nr (v0 ) − Nr (v(t)))w(t), w(t) − w0 ) + lim sup(Nr (v(t))w(t) − Nr (v0 )w0 , w(t) − w0 ).
+        t→0+                                                  t→0+
+                                                 Disconzi, Shao                                               11
+
+It again follows from the Plancherel Theorem, Lemma 2.2, (4.11), (4.12) and v ∈ Er−1 (I) that the
+first term on the right is zero. Meanwhile, (4.17) implies that
+                             lim sup(Nr (v(t))w(t) − Nr (v0 )w0 , w(t) − w0 ) ≤ 0.
+                              t→0+
+By (2.1), it follows that
+             lim sup kw(t) − w0 k2r ≤ FI (CI ) lim sup(Nr (v0 )(w(t) − w0 ), w(t) − w0 ) = 0.
+               t→0+                                 t→0+
+This shows the right continuity of [t → w(t)] at t = 0 in H r . Then the continuity of [t → w(t)] on
+I in H r follows from the time reversal and the uniqueness of solutions (which we use upon setting
+up the problem with data at a time different than zero). Hence, we infer that w ∈ C(I; H r ). Using
+this fact and equation (4.13), we immediately conclude that w ∈ Er (I).                            
+4.5. Energy estimate. In (4.1), applying Remark 2.3 to (3.4) yields
+                 d
+                    (Nr (un−1 )un , un )
+                 dt
+                ≤FI (kun−1 kB(I) )kun k2r + FI (kun−1 kB(I) )kun k21,∞ + FI (kun−1 kB(I) )
+                   + FI (kun−1 k∞ )(kun k21,∞ + 1)kun−1 k2r
+                                                                                          
+                ≤FI (kun−1 kB(I) )kun k2r + FI (kun−1 kB(I) )FI (kun kB(I) ) kun−1 k2r + 1 .
+We have suppressed the time variable t in the above estimate. This implies that
+                      fn (t) ≤fn (0) + tFI (kun−1 kB(I) )FI (kun kB(I) )
+                                                                 Z t
+                              + FI (kun−1 kB(I) )FI (kun kB(I) )     (fn (τ ) + fn−1 (τ )) dτ,
+                                                                   0
+where fn (t) = (Nr (un−1 (t))un (t), un (t)). Since
+           lim FI (kun kB(I) ) = FI (kukB(I) ),      lim (Nr (u0,n−1 )u0,n , u0,n ) = (Nr (u0 )u0 , u0 ),
+          n→∞                                        n→∞
+we conclude that
+                                                                                  Z t
+           lim sup fn (t) ≤(Nr (u0 )u0 , u0 ) + tFI (kukB(I) ) + FI (kukB(I) )          lim sup fn (τ ) dτ.
+            n→∞                                                                    0     n→∞
+Combining with (4.15), (4.16) and the Grönwall’s inequality, this implies that
+                        (Nr (u(t))u(t), u(t))
+                                                                                           
+                      ≤ lim sup fn (t) ≤ etFI (kukB(I) ) (Nr (u0 )u0 , u0 ) + tFI (kukB(I) ) .
+                          n→∞
+In view of (2.1), we obtain the energy estimate (2.3).
+   To prove the estimate (2.4), we start with (3.4), which implies
+                                                                            Z t
+                ku(t)k2r ≤ FI (kukC(I×TN ) )ku0 k2r + FI (kukC(I×TN ) )           FI (ku(τ )k2r ) dτ
+                                                                              0
+in virtue of (2.1). Then (2.4) follows from the generalized Grönwall inequality, cf. [8].
+4.6. Continuous dependence on initial data. In this subsection, we will give the proof of
+Theorem 2.5. For simplicity, we will only consider the case I = [0, T ]. The argument on the interval
+[−T, 0] follows simply by time reversal. The proof can be obtained by an analogous argument to that
+in [20, Section 4.5], where the author dealt with symmetric hyperbolic systems. The only necessary
+change for the system (1.1) is to show that the family of operators {−U(u(t))}t∈I , c.f. (3.1), where
+u(t) is the solution corresponding to an initial datum u0 ∈ H r with M   f = dist(U c , Im(u0 )) > 0, is
+                   0
+quasi-stable in H in the following sense.
+12                                         Strongly hyperbolic systems
+
+Definition 4.5 (Kato, [19]). Let E be a Banach space. A family of closed operators {A(t)}t∈I in
+E is called quasi-stable in E with stability index (M, ω) for some constant M > 0 and (Lebesgue)
+upper-integrable function ω : I → R if
+                                          (ω(t), ∞) ⊂ ρ(A(t)),              t∈I
+and
+                                                    k
+                                                    Y
+                                 k(αj − ω(tj )) k
+                                                             (αj + A(tj ))−1 kL(E) ≤ M,
+                                                    j=1
+
+for every finite family of real numbers {tj , αj }kj=1 such that 0 ≤ t1 ≤ t2 ≤ · · · ≤ tk ≤ T and
+αj > ω(tj ), where ρ(A(t)) is the resolvent set of A(t). The above product is time-ordered, i.e. a
+factor with larger tj stands to the left of the ones with smaller tj .
+                                                                                              f.
+     In the rest of this subsection, we assume that the constant M depends only on ku0 kr and M
+Lemma 4.6. The family {−U(u(t))}t∈I is quasi-stable in H 0 .
+Proof. For notational brevity, we set
+                                     N (u) = N (x, u, ξ),           N ∈ {A, S, D},
+see (A3). If (λ − U(u(t)))v = f ∈ H 0 , (A3) implies that
+                                                           v = S(u(t))fb.
+                                      (λ − iD(u(t)))S(u(t))b
+one can easily show that {A(u(t)}t∈I satisfies
+                                    k(λ − U(u(t)))−1 kL(Xt ) ≤ λ−1 ,               λ > 0,
+where Xt    = H 0 equipped with the norm
+                                             kvkXt := kS(u(t))b
+                                                              v k0 .
+                          d
+Given any v ∈ H 0 , since dt (N0 (u(t))v, v) = (N0′ (u(t))v, v), where the operator N0 is defined in the
+proof of Proposition 3.1, we infer that
+                                  d
+                                     (N0 (u(t))v, v) ≤ M (N0 (u(t))v, v).
+                                  dt
+This implies that
+                                   kvkXt ≤ kvkXs eM (t−s) ,           0 ≤ s ≤ t ≤ T.
+Given any f ∈ H 0 , 0 ≤ t1 ≤ t2 ≤ · · · ≤ tk ≤ T and λj > 0, we have
+                    k
+                    Y                                                 k
+                                                                      Y
+                k       (λj − U(u(tj )))−1 f kXT ≤eM (T −tk ) k           (λj − U(u(tj )))−1 f kXtk
+                    j=1                                               j=1
+                                                                            k−1
+                                                                            Y
+                                                    ≤eM (T −tk ) λ−1
+                                                                  k k             (λj − U(u(tj )))−1 f kXtk
+                                                                            j=1
+                                                        ..
+                                                         .
+                                                                                              k
+                                                                                              Y
+                                                    ≤eM (T −tk ) eM (tk −tk−1 ) · · · eM t1         λ−1
+                                                                                                     j kf k0
+                                                                                              j=1
+                                                         k
+                                                         Y
+                                                    ≤          λ−1
+                                                                j e
+                                                                   MT
+                                                                      kf k0 .
+                                                         j=1
+                                                 Disconzi, Shao                                            13
+
+In view of (2.1), this shows that {−U(u(t))}t∈I is quasi-stable in H 0 with stability index (M, 0) for
+some M > 0.                                                                                         
+  Let u0,n → u0 in H r as n → ∞ and un be the solution of (1.1) with initial data u0,n asserted by
+Theorem 2.4. Put
+             B(t) = U(u(t)) − h∇ir U(u(t))h∇i−r ,      Bn (t) = U(un (t)) − h∇ir U(un (t))h∇i−r .
+Observe that for sufficiently large n, kB(t)kL(H 0 ) ≤ M and kBn (t)kL(H 0 ) ≤ M . Moreover,
+        kR(u(t)) − R(un (t))kr ≤ M ku(t) − un (t)kr ,     kB(t) − Bn (t)kL(H 0 ) ≤ M ku(t) − un (t)kr .
+Now, the rest of the proof follows the argument in [20, Section 4.5] line by line.
+
+4.7. Continuation Criterion. In this subsection, we will prove Theorem 2.6. Given I = [0, T ], if
+u ∈ B(I) satisfying (2.5) is a solution to (1.1) with u0 ∈ H r . Let Ω ⊂ I be the set of T0 such that u
+satisfies (2.2) and (2.3) on [0, T0 ]. First, Theorem 2.4 shows that Ω contains an open neighborhood
+of 0 in I and thus is nonempty. We will show that Ω is both open and closed in I. To show the
+openness, pick an arbitrary T0 ∈ Ω \ {0}. By Theorem 2.4, there exists some ε > 0 such that (1.1)
+has a solution u on [T0 , T0 + ε] satisfying (2.2) and (2.3). Put
+                                     I0 = [0, T0 ],   Iε = [T0 , T0 + ε].
+It is obvious that u solves (1.1) and satisfies (2.2) on [T0 , T0 + ε]. Further, using (2.3) on [0, T0 + ε]
+and [0, T0 ] yields
+                                                                                                
+       ku(t)k2r ≤FIε (kukB(Iε ) )e(t−T0 )FIε (kukB(Iε ) ) ku(T0 )k2r + (t − T0 )FIε (kukB(Iε ) )
+                                                   h                                                         
+                ≤FI (kukB(I) )e(t−T0 )FI (kukB(I) ) FI (kukB(I) )eT0 FI (kukB(I) ) ku0 k2r + T0 FI (kukB(I) )
+                                             i
+                   + (t − T0 )FI (kukB(I) )
+                                                                         
+                ≤FI (kukB(I) )etFI (kukB(I) ) ku0 k2r + tFI (kukB(I) )
+for any t ∈ Iε . Therefore, u satisfies (2.3) on [0, T0 + ε] and thus Ω is open in I. To show the
+closedness of Ω, assume that T0 ∈ Ω. Pick T0 > Tn ∈ Ω such that Tn → T0 . Consequently, both
+(2.2) and (2.3) hold on In = [0, Tn ] for all n. Since kukB(I) < ∞, we infer from (2.3) and the
+structure of (1.1) that
+                                         sup kukEr (In ) < ∞.
+                                             n
+By Theorem 2.4, the existence time depends only on the H r -norm of the initial data and the
+distance between ∂U and the image of the initial data. We can thus extend the solution u beyond
+T0 . Therefore, T0 ∈ Ω.
+   Now let us prove the second part of Theorem 2.6. When T ∗ 6= +∞, assume that M =
+  inf ∗ dist(∂U, Imu(t)) > 0 and
+0≤t<T
+                                            lim kukB([0,T ]) < ∞.
+                                              ∗
+                                          T →T−
+
+Pick arbitrary positive increasing sequence Tn → T−∗ and set In = [0, Tn ]. Then, for any n,
+                                       dist(∂U, Imu(Tn )) ≥ M > 0.
+Moreover, we infer from (2.3) that
+                                          kukC(In ;H r ) < C < ∞
+for some C independent of n. By Theorem 2.4, we can extend the solution u beyond T ∗ . A
+contradiction.
+14                                        Strongly hyperbolic systems
+
+                                               5. Applications
+   The theorems developed in previous sections are applicable to a variety of hyperbolic systems,
+including symmetrizable ones. To illustrate how Theorems 2.4 and 2.6 can be applied to systems of
+interest, we will consider three examples from relativistic fluid dynamics. We focus on relativistic
+fluids because seeking to cast the equations of motion in strongly hyperbolic form has been a
+common theme in relativity, see, e.g., [2, 25], and also because it was through diagonalization that
+some of the results below had been first proven. Since our goal is to simply illustrate the usage of
+Theorems 2.4 and 2.6 rather then presenting new results3 about relativistic fluids (the results below
+can be found in the cited literature), for the sake of brevity we will not state detailed theorems
+nor spend much time introducing notation and background, following instead the notation and
+convention of the references [1, 6, 15]. In what follows, we assume familiarity with relativity theory,
+including its standard conventions.
+
+5.1. The relativistic Euler equations. Following [1], we consider the relativistic Euler equations
+                                                  Aα ∂α Φ = 0,
+where Φ is the six-component vector Φ = (uλ , ̺, s) and the matrices Aα are given by
+                                                                         
+                              (p + ̺)uα δβλ 4×4 Πβα ∂p ∂̺ 4×1 Πβα ∂p
+                                                                   ∂s 4×1
+                                                                         
+                       Aα =  (p + ̺)δαλ            u α
+                                                        1×1      0 1×1    ,
+                                          1×4
+                                    0 1×4            0 1×1        α
+                                                                u 1×1
+where we indicated with subscripts and different color the size of each submatrix (observe that
+the index α labels the matrices and not their entries). Here, u, ̺, and s, correspond to the (four-
+)velocity, (energy) density, and entropy of the fluid, respectively, and Π is the projection onto
+the space orthogonal (with respect to the Minkowski metric, assumed for the spacetime) to u;
+p = p(̺, s) is the fluid’s pressure.
+  In [1], it is proven that:
+             For any timelike vector ξ, det(Aα ξα ) 6= 0, and for any spacelike vector χ,
+             the eigenvalue problem Aα (χα + λξα )V = 0 has only real eigenvalues λ and                     (Diag)
+             a complete set of eigenvectors V ,
+                                                                                                q
+provided that 0 < ∂p
+                   ∂̺ ≤  1 and p + ̺ > 0, which are physically natural assumptions (recall that   ∂p
+                                                                                                  ∂̺
+corresponds to the fluid’s sound speed). Taking ξ = (1, 0, 0, 0) and χ tangent to {t = constant},
+it follows that the system can be put in the form (1.1) and satisfies the assumptions of Theorem
+2.4. The diagonalization (Diag) and the applicability of Theorem 2.4 can be shown to hold if the
+metric is not Minkowski and also with coupling to Einstein’s equations.
+
+5.2. Out-of-equilibrium relativistic bulk dynamics. This theory was recently introduced in
+[15] as a promising way of modeling effects of bulk viscosity in mergers of neutron stars. For this,
+one needs to consider the fluid equations coupled to Einstein’s equations, but here we focus on the
+fluid part only. The equations of motion are
+                                                             ∂µ Tνµ = 0,
+                                                          ∂µ (nuµ ) = 0,
+                                          τuµ ∂µ Π + Π + ζ∂µ uµ = 0,
+
+   3Strictly speaking the regularity that can obtained for the equations of Section 5.3 is new, in that the previous
+result, based on [7] (see also [3]) considered a version of Theorem 2.4 with r > N/2 + 2, but this is a minor point
+that does not warrant a full technical statement of the results.
+                                                Disconzi, Shao                                               15
+
+where Tµν is the energy-momentum tensor
+                                        Tµν = ̺uµ uν + (p + Π)Πµν ,
+where u, ̺, p, and Π are as in Section 5.1, except that now p = p(̺, n), n is the fluid’s baryon
+density, Π is the fluid’s bulk viscosity, τ = τ(̺, n, Π) and ζ = ζ(̺, n, Π) are the relaxation-time
+coefficient and coefficient of bulk viscosity, respectively. Using that for a relativistic fluid the velocity
+is normalized, uµ uµ = −1, decomposing ∂µ Tνµ = 0 into the directions parallel and orthogonal to
+u, and writing the resulting system in the form Aα ∂α Φ = R(Φ), where Φ is the seven-component
+vector Φ = (uλ , ̺, n, Π), we find that (Diag) holds for this system upon taking ξ = (1, 0, 0, 0) and χ
+tangent to {t = constant}, and thus Theorem 2.4 applies, provided that ̺+p+Π, n, ∂p               ∂p
+                                                                                             ∂̺ , ∂n , τ, ζ > 0,
+∂p     n   ∂p
+∂̺ + ̺+p+Π ∂n ≥ 0, and
+                                                            
+                                       1              ∂p ζ              ∂p
+                                                    n   +         ≤1−      .
+                                     ̺+p+Π            ∂n τ              ∂̺
+The diagonalization (Diag) and the applicability of Theorem 2.4 can be shown to hold if the metric
+is not Minkowski and also with coupling to Einstein’s equations.
+
+5.3. First-order causal relativistic viscous fluids. This theory is the result of the works [4–6,
+16, 21] and introduces a model of relativistic viscous fluids that contains all viscous contributions
+from shear and bulk viscosity and heat conduction. The equations of motion are
+                                                    ∂µ Tνµ = 0,
+                                                ∂µ (nuµ ) = 0,
+where Tµν is the energy-momentum tensor
+                      Tαβ := (̺ + R)uα uβ + (p + P)Παβ + παβ + Qα uβ + Qβ uα ,
+with
+                      R := τR (uµ ∂µ ̺ + (p + ̺)∂µ uµ ),
+                     P := −ζ∂α uα + τP (uµ ∂µ ̺ + (p + ̺)∂µ uµ ),
+                                                     2
+                    παβ := −ηΠµα Πνβ (∂µ uν + ∂ν uµ − ∂λ uλ gµν ),
+                                                     3
+                    Qα := τQ (p + ̺)u ∂µ uα + βQ Πα ∂µ ̺ + β̺ Πµα ∂µ ̺ + βn Πµα ∂µ n,
+                                       µ             µ
+
+                    Jα := 0,
+where u, ̺, p, and Π are as in Section 5.1, except that now p = p(̺, n), n is the fluid’s baryon
+density, g is the spacetime metric, which we are taking as Minkowski for simplicity,
+                                              ∂p         ∂(µ/θ)
+                                     β̺ := τQ      + κθh        ,
+                                              ∂̺ n         ∂̺ n
+                                              ∂p         ∂(µ/θ)
+                                     βn := τQ      + κθh        ,
+                                              ∂n ̺         ∂n ̺
+where θ = θ(̺, n) is the fluid’s temperature, µ is the chemical potential determined by the ther-
+modynamic relation
+                                     dp     dθ      nθ  µ 
+                                         =     +        d     ,
+                                    p+̺      θ    p+̺     θ
+τR , τP , τQ , ζ, η, κ are transport coefficients that are known functions of ̺ and n, with τR , τP , τQ
+called relaxation times and ζ, η, κ being the coefficients of bulk and shear viscosity and heat con-
+ductivity, respectively. Finally, one continues to assume that the velocity satisfies the constraint
+16                                         Strongly hyperbolic systems
+
+uµ uµ = −1, which we use to decompose ∂µ Tνµ = 0 in the directions parallel and perpendicular to
+u.
+   Observe that the equations of motion ∂µ Tνµ = 0 are second-order. In order to apply Theorem
+2.4, we have to rewrite them as a system of first-order equations. Observe also that ∂µ (nuµ ) = 0
+is a constraint, since n, u, and their first-order derivatives are prescribed as data. This constraint
+is propagated by taking uµ ∂µ of ∂µ (nuµ ) = 0 and considering the resulting equation as part of the
+system.
+   Upon writing the system as a first-order system of the form Aα ∂α Φ = R(Φ), for the quantities
+uµ ∂µ ̺, Παµ ∂µ ̺, uµ ∂µ n, Παµ ∂µ n, uµ ∂µ uα , and Πβµ ∂µ uα , we find that (Diag) holds for this system
+upon taking ξ = (1, 0, 0, 0) and χ tangent to {t = constant}, and thus Theorem 2.4 applies,
+provided that the transport coefficients and the scalars in the problem satisfy a series of inequalities.
+These inequalities are like the ones in the above two Sections but will not be presented here for
+simplicity, as the complete list of inequalities is long and cumbersome (see [6]). Solutions to the
+original, second-order system of equations, are obtained by a standard approximation by analytic
+functions and use of the Cauchy-Kovalevskaya theorem; see [6] for details. The diagonalization
+(Diag) and the applicability of Theorem 2.4 can be shown to hold if the metric is not Minkowski
+and also with coupling to Einstein’s equations.
+
+                                                   References
+ [1] A. M. Anile. Relativistic Fluids and Magneto-fluids: With Applications in Astrophysics and Plasma Physics
+     (Cambridge Monographs on Mathematical Physics). Cambridge University Press; 1 edition, 1990.
+ [2] Thomas W. Baumgarte and Stuart L. Shapiro. Numerical Relativity: Solving Einstein’s Equations on the Com-
+     puter. Cambridge University Press, 2010.
+ [3] Fabio S. Bemfica, Marcelo M. Disconzi, and P. Jameson Graber. Local well-posedness in Sobolev spaces for
+     first-order barotropic causal relativistic viscous hydrodynamics. Commun. Pure Appl. Anal., 20(9):2885–, 2021.
+ [4] Fábio S. Bemfica, Marcelo M. Disconzi, and Jorge Noronha. Causality and existence of solutions of relativistic
+     viscous fluid dynamics with gravity. Phys. Rev. D, 98(10):104064, 26, 2018.
+ [5] Fábio S. Bemfica, Marcelo M. Disconzi, and Jorge Noronha. Nonlinear causality of general first-order relativistic
+     viscous hydrodynamics. Phys. Rev. D, 100(10):104020, 13, 2019.
+ [6] Fabio S. Bemfica, Marcelo M. Disconzi, and Jorge Noronha. First-Order General-Relativistic Viscous Fluid
+     Dynamics. Phys. Rev. X, 12(2):021044, 2022.
+ [7] Fabio Sperotto Bemfica, Marcelo Mendes Disconzi, Casey Rodriguez, and Yuanzhen Shao. Local existence and
+     uniqueness in Sobolev spaces for first-order conformal causal relativistic viscous hydrodynamics. Commun. Pure
+     Appl. Anal., 20(6):2279–2290, 2021.
+ [8] I. Bihari. A generalization of a lemma of Bellman and its application to uniqueness problems of differential
+     equations. Acta Math. Acad. Sci. Hungar., 7:81–94, 1956.
+ [9] S. Chandrasekhar. Hydrodynamic and hydromagnetic stability. Clarendon Press, Oxford, 1961.
+[10] R. Courant and D. Hilbert. Methods of mathematical physics. Vol. II. Wiley Classics Library. John Wiley &
+     Sons, Inc., New York, 1989. Partial differential equations, Reprint of the 1962 original, A Wiley-Interscience
+     Publication.
+[11] Marcelo M. Disconzi, Chenyun Luo, Giusy Mazzone, and Jared Speck. Rough sound waves in 3D compressible
+     Euler flow with vorticity. Selecta Math. (N.S.), 28(2):Paper No. 41, 153, 2022.
+[12] Nelson Dunford and Jacob T. Schwartz. Linear Operators. I. General Theory, volume Vol. 7. Interscience Pub-
+     lishers, Inc., New York; Interscience Publishers Ltd., London, 1958. With the assistance of W. G. Bade and R.
+     G. Bartle.
+[13] Arthur E. Fischer and Jerrold E. Marsden. The Einstein evolution equations as a first-order quasi-linear sym-
+     metric hyperbolic system. I. Comm. Math. Phys., 28:1–38, 1972.
+[14] K. O. Friedrichs. Symmetric hyperbolic linear differential equations. Comm. Pure Appl. Math., 7:345–392, 1954.
+[15] Lorenzo Gavassino and Jorge Noronha. Relativistic bulk-viscous dynamics far from equilibrium.
+     arXiv:2305.04119 [gr-qc], 5 2023.
+[16] Raphael E. Hoult and Pavel Kovtun. Stable and causal relativistic Navier-Stokes equations. JHEP, 06:067, 2020.
+[17] Thomas J. R. Hughes, Tosio Kato, and Jerrold E. Marsden. Well-posed quasi-linear second-order hyperbolic sys-
+     tems with applications to nonlinear elastodynamics and general relativity. Arch. Rational Mech. Anal., 63(3):273–
+     294, 1976.
+[18] Tosio Kato. Linear evolution equations of “hyperbolic” type. J. Fac. Sci. Univ. Tokyo Sect. I, 17:241–258, 1970.
+                                                   Disconzi, Shao                                                    17
+
+[19] Tosio Kato. Linear evolution equations of “hyperbolic” type. II. J. Math. Soc. Japan, 25:648–666, 1973.
+[20] Tosio Kato. The Cauchy problem for quasi-linear symmetric hyperbolic systems. Arch. Rational Mech. Anal.,
+     58(3):181–205, 1975.
+[21] Pavel Kovtun. First-order relativistic hydrodynamics is stable. JHEP, 10:034, 2019.
+[22] Peter D. Lax. On Cauchy’s problem for hyperbolic equations and the differentiability of solutions of elliptic
+     equations. Comm. Pure Appl. Math., 8:615–633, 1955.
+[23] Peter D. Lax. Hyperbolic systems of conservation laws and the mathematical theory of shock waves. Society for
+     Industrial and Applied Mathematics, Philadelphia, Pa., 1973. Conference Board of the Mathematical Sciences
+     Regional Conference Series in Applied Mathematics, No. 11.
+[24] A. Majda. Compressible fluid flow and systems of conservation laws in several space variables, volume 53 of
+     Applied Mathematical Sciences. Springer-Verlag, New York, 1984.
+[25] Luciano Rezzolla and Olindo Zanotti. Relativistic Hydrodynamics. Oxford University Press, New York, 2013.
+[26] Hans Ringström. The Cauchy problem in general relativity. ESI Lectures in Mathematics and Physics. European
+     Mathematical Society (EMS), Zürich, 2009.
+[27] Michael E. Taylor. Pseudodifferential operators and nonlinear PDE, volume 100 of Progress in Mathematics.
+     Birkhäuser Boston, Inc., Boston, MA, 1991.
+[28] Michael E. Taylor. Partial differential equations. I, volume 115 of Applied Mathematical Sciences. Springer-Verlag,
+     New York, 1996. Basic theory.
+[29] Michael E. Taylor. Partial differential equations. II, volume 116 of Applied Mathematical Sciences. Springer-
+     Verlag, New York, 1996. Qualitative studies of linear equations.
+[30] Michael E. Taylor. Partial differential equations. III, volume 117 of Applied Mathematical Sciences. Springer-
+     Verlag, New York, 1997. Nonlinear equations, Corrected reprint of the 1996 original.
+[31] Qian Wang. Rough solutions of the 3-D compressible Euler equations. Ann. of Math. (2), 195(2):509–654, 2022.
+[32] Dongxiao Yu. Nontrivial global solutions to some quasilinear wave equations in three space dimensions.
+     arXiv:2204.12870v1 [math.AP], 2022.
+[33] Huali Zhang and Lars Andersson. Improvement on the rough solutions of 3D compressible Euler equations.
+     arXiv:2208.10132 [math.AP], 2022.
+

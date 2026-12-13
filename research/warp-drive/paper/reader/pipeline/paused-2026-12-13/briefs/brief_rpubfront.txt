@@ -1,0 +1,67 @@
+R-PUB-FRONT — adversarial second reading of the front-matter and scope audit
+
+WHAT YOU ARE CHECKING
+Paper: "Five-Dimensional Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes", reader's edition.
+Sources: P/chapters/, where P = /home/user/Claude-Method-Works/research/warp-drive/paper/reader/.
+An auditor (PUB-FRONT) read the abstract, the introduction, the theorem chapter and the scope chapter against the body.
+It also checked every internal reference phrase in the paper.
+
+It reports M 0, m 8, n 8, in:
+- the report: S/pubaudit/PUB-FRONT.md (md5 1d3bd23b);
+- fixed copies of seven chapter files: S/pubaudit/front/*.md;
+- one unified diff of those copies against P/chapters/: S/pubaudit/front/DIFF.patch (md5 01927015).
+
+S = /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad.
+
+The front matter is what a reader, an editor and a search engine see first. It must claim nothing the body does not
+prove, and leave out no hypothesis the body needs. Your task is to try to break the audit and its fixes.
+
+DO
+1. For each of the sixteen findings, return CONFIRMED, REFUTED or MODIFIED, with the evidence at file:line in
+   P/chapters/.
+   - For m1–m3, read thm:ten-l5, lem:tl5-seed, rem:tl5-beyond and the December sections of 87-ten-l5.md
+     (Chapter 57). Then decide:
+     - whether the front as it stands overclaims;
+     - whether the auditor's replacement states the hypothesis u* < u₀ correctly and in the body's own terms;
+     - whether the replacement now overclaims or underclaims in any way.
+   - Check m4–m6 and n5 against the theorem statements they cite.
+   - Check m8 by finding the propositions the two hand-written headings mean.
+2. Check every hunk of DIFF.patch:
+   - it does what its finding says, and nothing else;
+   - every new [[key]] resolves to the right kind of item;
+   - new lines are at most 120 characters, and there are no file or program names and no code in the text.
+3. Look for what the auditor missed in the four front chapters: 00-front.md, 01-introduction.md, 03-theorems.md and
+   90-scope.md. In particular:
+   - every number in the abstract, held against its proof;
+   - every theorem in Chapter 3 that the abstract or introduction states, held against its statement in the body;
+   - anything stated as proved that the body proves only under a hypothesis.
+   Grade what you find as M (breaks a proof or a statement, or a claim stronger than proved), m (imprecise or
+   inconsistent, but breaks no result) or n (a slip).
+4. If any fix needs changing, or you find new problems, write corrected copies of the affected files to
+   S/pubaudit/front-r/. Start each from S/pubaudit/front/ where a copy exists there, and from P/chapters/ otherwise.
+   Write S/pubaudit/front-r/DIFF.patch against P/chapters/ covering ALL changes (the auditor's that you keep, plus
+   yours).
+   - Check that the paper still assembles. Run P/assemble.py --check from a temporary copy of P/ with your files in
+     place, never on P itself; never run plain assemble.py.
+   - Check P/lint.py --chapters on the copy.
+5. Write your review to S/pubaudit/R-PUB-FRONT.md. Head it with the verdict: CONFIRMED, CONFIRMED WITH THE FIXED COPY,
+   or NOT CONFIRMED. Then give per-finding verdicts, your own findings and the checks you ran.
+
+LIMITS
+- Read P/chapters/, P/PAPER.md, the audit's files and the paper's own tools. Do not read P/notes/, P/proofs/, P/STATUS.md,
+  P/OPEN-WORK.md or P/pipeline/. Do not read method/, drive/, extracted/ or recovered/.
+- Write only under S/pubaudit/front-r/ and S/pubaudit/R-PUB-FRONT.md. Never write in the repository, and never commit,
+  push or fetch.
+- Spawn no subagents. Never use the Workflow tool.
+- If a write is refused, do not try another route: put the full text in your final message.
+- Prefix every job with "echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj; ulimit -v 2500000;".
+  Run jobs at nice 19, with single-thread BLAS and PYTHONDONTWRITEBYTECODE=1.
+- Run "date -u" before writing a time. Refer to the author as they/them.
+- Budget: about 2 hours.
+
+HAND BACK
+At most 250 words:
+- the verdict;
+- the per-finding verdicts in one line each;
+- your new findings by grade;
+- the paths and md5s of the review and of the corrected diff, if you wrote one.

@@ -1,0 +1,180 @@
+143 01-introduction.md:103 ['kind theorem 4.2 is Lemma'] | - *Background.* HL: small, near Minkowski (the smallness condition of Theorem 4.2). T: small, his (2.9), with an   asymptotically p
+8722 22-s03-spectral-low.md:13 ['missing theorem 9.36', 'missing theorem 9.41'] | shift of [Hin26c, Lemma 3.11] is n/2 = 2, so α + 3/2 becomes α + 2 in Theorems 9.36 and 9.41 and in Corollary 9.43 of [Hin26c], and H_b^(∞,β−3
+8724 22-s03-spectral-low.md:15 ['missing proposition 9.40'] | (n − 1)/2 = 3/2, n/2 = 2 and −n + 2 + β = −2 + β. The Bessel order in Proposition 9.40 is ℓ + 1 and its weights are (0, 2). Theorem 13.2
+10487 23-s04-compactified.md:351 ['missing remark 3.47'] | ww′H^((s−m;k))_(𝒱;𝒲) boundedly, with norm bounded by a seminorm of A (Remark 3.47). The classes wρ^(−l)Ψ^m_𝒱 are closed under adjoi
+10520 23-s04-compactified.md:384 ['missing remark 3.56'] |  verbatim. P may be replaced by a subset, such as a sequence h_j ↘ 0 (Remark 3.56); the ℬ^(p,×) for different p may be strongly com
+10522 23-s04-compactified.md:386 ['missing remark 3.57'] | ces agree as sets while their norms need not be uniformly equivalent (Remark 3.57). By Remark 4.9 the variable orders of (S8), with
+10522 23-s04-compactified.md:386 ['kind remark 4.9 is Lemma'] |  while their norms need not be uniformly equivalent (Remark 3.57). By Remark 4.9 the variable orders of (S8), with their operators
+10534 23-s04-compactified.md:398 ['missing theorem 3.44'] | , the principal symbol being taken modulo ⋂_δ ρ^(−𝗅+1−2δ) S^(𝗆−1+2δ). Theorem 3.44 there is the boundedness theorem; the statement c
+10556 23-s04-compactified.md:420 ['missing proposition 4.18'] | 24a)–(4.24b)], stated there with the remark that the proof is that of Proposition 4.18; [Hin26c] cites them as (4.25a–b)). Section 14.5 
+10587 23-s04-compactified.md:451 ['missing remark 3.46'] | antizations of symbols in the local charts and of residual operators (Remark 3.46). 
+10595 23-s04-compactified.md:459 ['missing lemma 3.42'] | _(α_i), where L(β) is the Euclidean length of a curve β in (−2, 2)^n. Lemma 3.42 (Off-diagonal behavior of quantizations): "Let ϵ 
+10609 23-s04-compactified.md:473 ['missing definition 3.34'] | Here "ad_(W_1) = [W_1, ·] is the commutator" (p. 75), and Definition 3.34 is the definition of the residual operators in (S
+10610 23-s04-compactified.md:474 ['missing proposition 4.22'] |  Definition 3.34 is the definition of the residual operators in (S4). Proposition 4.22 (Sharper ps.d.o. algebra), p. 75: "Assume that (4
+10621 23-s04-compactified.md:485 ['missing proposition 3.39'] |  orders. In the proof of Proposition 4.22 (p. 75): "the conclusion in Proposition 3.39 can be strengthened to membership in wρ^∞Ψ^(−∞)_(
+10622 23-s04-compactified.md:486 ['missing lemma 3.42'] | ^∞Ψ^(−∞)_(𝒱,[ ])(M) (which then implies an analogous strengthening of Lemma 3.42)". 
+14627 24-s05-dynamics.md:1718 ['missing definition 5.15'] | I−2,ℓ₊−2,ℓ_K))_(e3b;b) (Definition 15.33). On [Hin26c, p. 107], after Definition 5.15, the section   x_I⁻²ρ₊⁻²(g_(m,a) + h) should read
+15227 25-s06-regularity.md:571 ['kind proposition 7.1 is Theorem'] | c] only for control near R at finite times, in Step 1 of its proof of Proposition 7.1, which Section 16.5 does without. 
+18200 27-s08-iota-normal.md:249 ['form theorem 3.1.1'] | following from [BGP], whose pages are cited from its arXiv version 1. Theorem 3.1.1 (p. 68): on a connected time-oriented Lorentzian 
+18202 27-s08-iota-normal.md:251 ['form remark 3.1.3'] | ture compact support solving Pu = 0, P normally hyperbolic, vanishes. Remark 3.1.3 (p. 72): these assumptions hold on globally hyper
+18203 27-s08-iota-normal.md:252 ['form definition 1.3.8'] | 1.3 (p. 72): these assumptions hold on globally hyperbolic manifolds. Definition 1.3.8 (p. 23): global hyperbolicity is strong causality
+18206 27-s08-iota-normal.md:255 ['form definition 1.3.5'] |  set of points through which every inextendible causal curve meets S (Definition 1.3.5, p. 22), and the causal future of a Cauchy hypers
+18207 27-s08-iota-normal.md:256 ['form lemma A.5.9'] | d the causal future of a Cauchy hypersurface is past compact (p. 22). Lemma A.5.9 (p. 176): for an acausal hypersurface S, D(S) is 
+18209 27-s08-iota-normal.md:258 ['form lemma A.5.9'] | bset; and S is a Cauchy hypersurface of D(S) (the end of the proof of Lemma A.5.9, p. 176). P or −P is normally hyperbolic in the s
+19047 27-s08-iota-normal.md:1096 ['kind proposition 3.1 is Theorem'] | #### 18.3.6 Proof of Proposition 3.1
+19615 27-s08-iota-normal.md:1664 ['kind proposition 5.1 is Lemma'] | #### 18.5.6 Proof of Proposition 5.1
+34360 34-s15-linearised.md:1179 ['kind proposition 8.8 is Remark'] |  five-dimensional Myers–Perry family; it is needed where [Hin26] uses Proposition 8.8 (the contour deformation before [Hin26, (10.3)], 
+34367 34-s15-linearised.md:1186 ['missing proposition 8.9', 'missing corollar 8.13'] | This section and the next three carry [Hin26, Section 8.4] from Proposition 8.9 to Corollary 8.13 (pp. 154–158): the linearised Myers–Perry metrics
+34779 34-s15-linearised.md:1598 ['missing lemma 8.12'] | pp. 158–163) that the expansion at low energies needs. [Hin26] proves Lemma 8.12 by reducing each pairing to a pairing at infinity
+34781 34-s15-linearised.md:1600 ['missing lemma 8.15'] | gs at infinity are computed (Lemma 25.35). The vector type pairing of Lemma 8.15 is obtained on all of 𝔰𝔬(4) from Remark 25.28 and
+35157 35-s16-iota-plus.md:19 ['kind proposition 9.2 is Lemma', 'kind definition 9.3 is Lemma', 'kind proposition 9.4 is Lemma', 'kind definition 9.6 is Lemma', 'kind remark 9.7 is Lemma', 'kind definition 9.8 is Lemma', 'kind definition 9.10 is Theorem', 'kind proposition 9.9 is Lemma', 'kind corollar 9.12 is Proposition'] | These results are [Hin26, Section 9.1] in dimension 4 + 1: Proposition 9.2, Definition 9.3, Proposition 9.4, Definition 9.6 and Remark 9.7, Definitions 9.8 and 9.10, Propositions 9.9 and 9.11 and Corollary 9.12 (pp. 164–179). The 
+36959 36-s17-null-infinity.md:11 ['missing lemma 5.16', 'missing theorem 5.17', 'missing theorem 5.21', 'missing theorem 5.23', 'missing proposition 5.25'] | 5.8, Corollaries 5.9–5.10] that these use. [Hin26, Sections 5.4–5.7] (Lemma 5.16, Theorems 5.17, 5.21 and 5.23, Proposition 5.25) and the edge-b form (5.26b) that their energy es
+36966 36-s17-null-infinity.md:18 ['kind lemma 9.13 is Proposition', 'missing proposition 9.15', 'missing definition 9.16'] | 36). This is [Hin26, Section 9.1.3] (pp. 180–186) in dimension 4 + 1: Lemmas 9.13–9.14, Proposition 9.15, Definition 9.16 with (9.49), Remark 9.17, Corollary 9.18, Definit
+36966 36-s17-null-infinity.md:18 ['missing remark 9.17', 'missing corollar 9.18', 'missing definition 9.19', 'missing remark 9.20', 'missing lemma 9.21'] | + 1: Lemmas 9.13–9.14, Proposition 9.15, Definition 9.16 with (9.49), Remark 9.17, Corollary 9.18, Definition 9.19, Remark 9.20, Lemma 9.21, (9.54)–(9.55), Proposition 9.22 and Remarks 9.23
+36967 36-s17-null-infinity.md:19 ['missing proposition 9.22', 'missing remark 9.23', 'missing remark 9.24'] | ollary 9.18, Definition 9.19, Remark 9.20, Lemma 9.21, (9.54)–(9.55), Proposition 9.22 and Remarks 9.23–9.24. [Hin26] uses this material only in its Section 1
+36971 36-s17-null-infinity.md:23 ['missing definition 9.25'] | al solutions at the corner ztf of the transition face ((9.57)–(9.61), Definition 9.25), the expansion at r̂ = 0 of the inverse of the t
+36972 36-s17-null-infinity.md:24 ['missing lemma 9.26', 'missing remark 9.27', 'missing remark 9.28'] | 5), the expansion at r̂ = 0 of the inverse of the tf-normal operator (Lemma 9.26, Remarks 9.27–9.28), the grafting of tf-solutions into the low-energ
+36973 36-s17-null-infinity.md:25 ['missing definition 9.29'] | s 9.27–9.28), the grafting of tf-solutions into the low-energy space (Definition 9.29, (9.72), Proposition 9.30, Remarks 9.31–9.34) and
+36973 36-s17-null-infinity.md:25 ['missing proposition 9.30', 'missing remark 9.31', 'missing remark 9.34'] | g of tf-solutions into the low-energy space (Definition 9.29, (9.72), Proposition 9.30, Remarks 9.31–9.34) and its conormal version (Proposition 9.35). [Hi
+36973 36-s17-null-infinity.md:25 ['missing proposition 9.35'] | 9.72), Proposition 9.30, Remarks 9.31–9.34) and its conormal version (Proposition 9.35). [Hin26] uses these results from its Section 11.
+37546 36-s17-null-infinity.md:598 ['missing corollar 5.15'] | [Hin26] states Corollary 5.15 with g = g_b + h and writes P(g_b + h, g₀) throug
+44874 40-s21-parameters.md:1310 ['missing definition 11.56'] | Chapter 33 fixes it (it is [Hin26]'s ℰ̃′_++ of Definition 11.56, built after Theorem 11.59); here it is any such 
+44874 40-s21-parameters.md:1310 ['missing theorem 11.59'] |  33 fixes it (it is [Hin26]'s ℰ̃′_++ of Definition 11.56, built after Theorem 11.59); here it is any such set. 
+48198 43-s24-tame.md:42 ['form part 4'] | closed endpoint of (G⁺) every map is exact (Proposition 35.23), as in Part 4 of the proof of [Hin26, Theorem 11.59, pp. 289–29
+50023 45-s26-exterior.md:7 ['missing lemma 5.16', 'missing theorem 5.17'] | l, and describes the solution there. It is [Hin26, Sections 5.4–5.7] (Lemma 5.16, Theorem 5.17 with (5.52)–(5.53), Remarks 5.18 and 5.20, Theore
+50023 45-s26-exterior.md:7 ['missing remark 5.18', 'missing remark 5.20', 'missing theorem 5.21'] | in26, Sections 5.4–5.7] (Lemma 5.16, Theorem 5.17 with (5.52)–(5.53), Remarks 5.18 and 5.20, Theorem 5.21 with Remark 5.22, Theorem 5.23 with the cut-off g
+50023 45-s26-exterior.md:7 ['missing remark 5.22', 'missing theorem 5.23'] | rem 5.17 with (5.52)–(5.53), Remarks 5.18 and 5.20, Theorem 5.21 with Remark 5.22, Theorem 5.23 with the cut-off gauge (5.75)–(5.76), Remark 5.24
+50024 45-s26-exterior.md:8 ['missing remark 5.24', 'missing proposition 5.25', 'missing section 5.7.1', 'missing remark 5.26'] |  with Remark 5.22, Theorem 5.23 with the cut-off gauge (5.75)–(5.76), Remark 5.24, Proposition 5.25, Section 5.7.1, Remark 5.26 and Example 5.27; pp. 99–113) in dimension 4 + 1,
+50534 45-s26-exterior.md:518 ['missing proposition 3.29', 'missing lemma 3.33', 'missing lemma 3.34', 'missing proposition 3.32'] | Section 37.8–Section 37.10 carry [Hin23a, Sections 3.4–3.5] (Proposition 3.29, Lemmas 3.33–3.34, Proposition 3.32; pp. 18–30) to the gauge-fixed operator of Sectio
+50539 45-s26-exterior.md:523 ['missing lemma 3.23', 'missing lemma 3.28'] | m and the sharp weights. [Hin23a, Section 3.3] (metric perturbations, Lemmas 3.23–3.28) is Section 27.2–Section 27.5 in dimension 4 + 1,
+50641 45-s26-exterior.md:625 ['missing proposition 3.32'] | The term A⁰_h of [Hin23a], for which its proof of Proposition 3.32 uses [Hin23a, Lemma 3.33], does not arise (Propos
+50796 45-s26-exterior.md:780 ['missing theorem 3.35', 'missing corollar 3.36'] | Section 37.11–Section 37.17 carry [Hin23a, Section 3.6] (Theorem 3.35, Corollary 3.36; pp. 30–32) to the gauge-fixed operator of Sectio
+51696 45-s26-exterior.md:1680 ['missing theorem 5.23'] | Section 37.19–Section 37.21 are [Hin26, Sections 5.6–5.7] (Theorem 5.23 with the cut-off gauge (5.76), Remark 5.24, Propo
+51696 45-s26-exterior.md:1680 ['missing remark 5.24', 'missing proposition 5.25', 'missing section 5.7.1', 'missing remark 5.26'] | Hin26, Sections 5.6–5.7] (Theorem 5.23 with the cut-off gauge (5.76), Remark 5.24, Proposition 5.25, Section 5.7.1, Remark 5.26 and Example 5.27; pp. 108–113) in dimension 4 + 1
+60014 64-rw-gauge.md:623 ['form lemma 11'] | Σ_τ), Ě^N_Ψ(Σ_τ) := ∫_(Σ_τ) Ť_ab[Ψ]n^a_(Σ_τ)N^b dVol_(Σ_τ)" (115); by Lemma 11, E^N_Ψ(Σ_τ) ≈ Ě^N_Ψ(Σ_τ) (p. 39). 
+60018 64-rw-gauge.md:627 ['form theorem 18'] | Theorems 12 and 18, which assume their T-energy comparison (111), and Theorem 18 also their Morawetz estimate (Lemma 13) with k an
+60019 64-rw-gauge.md:628 ['form lemma 13'] | energy comparison (111), and Theorem 18 also their Morawetz estimate (Lemma 13) with k and R_1 chosen as in their Proposition 15
+60020 64-rw-gauge.md:629 ['form theorem 22'] | er hypothesis in [HKW18, Theorem 2, (6)–(7), p. 4] (Theorem A.27) and Theorem 22, (183)–(184), pp. 68–69, and it is in this form t
+60021 64-rw-gauge.md:630 ['form lemma 11'] | 3)–(184), pp. 68–69, and it is in this form that they are used below. Lemma 11 assumes (111), and Theorem 16 below assumes (111)
+60021 64-rw-gauge.md:630 ['form theorem 16'] | is in this form that they are used below. Lemma 11 assumes (111), and Theorem 16 below assumes (111) and Lemma 13 with that choice
+60021 64-rw-gauge.md:630 ['form lemma 13'] | below. Lemma 11 assumes (111), and Theorem 16 below assumes (111) and Lemma 13 with that choice of k and R_1; for the master equ
+60023 64-rw-gauge.md:632 ['form lemma 11'] |  pp. 49–67], with R_1 and k chosen for all three at once (p. 46), and Lemma 11 and (128) are used below for master quantities on
+60031 64-rw-gauge.md:640 ['form theorem 16'] |  an exponent k ≥ 0 fixed in their Proposition 15, which we write k_H. Theorem 16: "For 1 ≤ p ≤ 2 and τ_1 < τ_2, we have the r^p-es
+60162 64-rw-gauge.md:771 ['form lemma 11'] | ‖² ≤ C𝒟_l(1 + w)⁻²/‖𝒴‖², by Lemma 45.15 and (B) of Theorem 45.13 with Lemma 11. 
+60218 64-rw-gauge.md:827 ['form lemma 11'] | smooth across {r = r_h} in the chart (v, r) (Theorem A.4). So (B) and Lemma 11 hold for Ψ_n and for each difference Ψ_n − Ψ_m. 
+60239 64-rw-gauge.md:848 ['form lemma 11'] | the last by Lemma 11 at Σ_0, a comparison of two quadratic forms in th
+60263 64-rw-gauge.md:872 ['form lemma 11'] | uantities of [HKW18] are Ψ = r^(1/2)Φ𝒴, and (B) of Theorem 45.13 with Lemma 11 gives Ě^N_(XΨ)(Σ_τ) ≤ CI_(XΨ)(Σ_0)(1 + τ)⁻² for e
+60486 64-rw-gauge.md:1095 ['form lemma 11'] |  ϱ^(2−p)(ϱ²)^(p−1), E^p ≤ (E¹)^(2−p)(E²)^(p−1). By (128) at p = 2 and Lemma 11, E²_(T^aΨ)(Σ_τ) ≤ E²_(T^aΨ)(Σ_0) + CĚ^N_(T^aΨ)(Σ_0) 
+63628 70-resolvent-bounds.md:751 ['missing proposition 3.7436'] | 36 · 48/23 < 7.8128. The entries at l = 0 are B_0(0+) and B_0(1/2) of Proposition 48.16 and 3.7436|σ|/(σ² − 25/48) at |σ| = 1, 2, 3, 10, rounded up.
+66823 71-explicit-constants.md:1836 ['missing corollar 1.2250'] | ound d_NM > 0.3168γ_C² when h < 4.75·10⁻¹¹. The bounds 1.2497·10²⁴ of Corollary 49.53 and 1.2250·10²⁷ of Corollary 49.85 rest on the gap condition
+71598 71-explicit-constants.md:6611 ['missing theorem 0.4901'] |  30 numbers 3 − β, β ∈ ℬ♭ ∖ {3}, are the 28 numbers y of the table of Theorem 49.84 and 0.4901 − 𝔡₀ and 0.4901 − 2𝔡₀. By the column "frac" of th
+78640 83-localised-data.md:496 ['form lemma 27'] | age over G of (E(f ∘ ψ_s)) ∘ ψ_s⁻¹. By Theorem A.38 and Theorem A.37 (Lemma 27 there), 𝔼_s is bounded on L² and on H^(k−1), the 
+102372 95-standard-results.md:19 ['form definition 1.3.8'] | (1) Definition 1.3.8: "A connected timeoriented Lorentzian manifold is
+102375 95-standard-results.md:22 ['form corollar 1.3.12'] | (2) Corollary 1.3.12: "On every globally hyperbolic Lorentzian manifol
+102380 95-standard-results.md:27 ['form theorem 1.3.13'] | (3) Theorem 1.3.13: "Let M be a globally hyperbolic manifold and S b
+102383 95-standard-results.md:30 ['form corollar A.5.4'] | (4) Corollary A.5.4: "Let S be a Cauchy hypersurface in a globally hy
+102386 95-standard-results.md:33 ['form lemma A.5.6'] | (5) Lemma A.5.6: "Let M be a timeoriented Lorentzian manifold and
+102389 95-standard-results.md:36 ['form lemma A.5.9'] | (6) Lemma A.5.9 is Theorem A.2. 
+102410 95-standard-results.md:57 ['form theorem 3.1.1'] | (2) Theorem 3.1.1: "Let M be a connected timeoriented Lorentzian ma
+102414 95-standard-results.md:61 ['form remark 3.1.3'] | support solving the equation Pu = 0 must vanish identically on M." By Remark 3.1.3 these assumptions "hold for convex Lorentzian man
+102416 95-standard-results.md:63 ['form corollar 3.2.4'] | (3) Corollary 3.2.4: "Let E be a vector bundle over a globally hyperb
+102421 95-standard-results.md:68 ['form proposition 3.2.5'] | (4) Proposition 3.2.5 (local solvability on RCCSV-domains). For each RC
+102426 95-standard-results.md:73 ['form theorem 3.2.11'] | (5) Theorem 3.2.11: "Let M be a globally hyperbolic Lorentzian manif
+102461 95-standard-results.md:108 ['form corollar 3.4.3'] | (M, E) instead of (iii) is called a retarded Green's operator for P." Corollary 3.4.3: "Let M be a globally hyperbolic Lorentzian manif
+102469 95-standard-results.md:116 ['form definition 7'] | ), and H^k(Σ_s) is the Sobolev space of [BW15, Section 1.6, pp. 6–8]. Definition 7: "Given a Cauchy temporal function t, we briefly 
+102474 95-standard-results.md:121 ['form theorem 8'] | Theorem 8: "Let [T0, T1] ⊂ t(M), let K ⊂ M be compact, and 
+102616 95-standard-results.md:263 ['missing remark 1.2'] | , [AO14, Section 4.2, p. 22], assumes ‖U‖_(W^(1,∞)((0,T)×ℝⁿ)) ≤ K. By Remark 1.2 (i)(a) A, F and H may "depend explicitly on x", a
+102617 95-standard-results.md:264 ['missing remark 1.2'] |  By Remark 1.2 (i)(a) A, F and H may "depend explicitly on x", and by Remark 1.2 (ii)(b) "Theorem 1.1 is also valid for quasi-line
+102650 95-standard-results.md:297 ['kind definition 2.1 is Lemma'] | (1) Definition 2.1: "A globally hyperbolic development (GHD) (M, g, 
+102655 95-standard-results.md:302 ['kind definition 2.2 is Lemma'] | (2) Definition 2.2: "Given two GHDs (M, g, ι) and (M′, g′, ι′) of th
+102658 95-standard-results.md:305 ['kind definition 2.4 is Lemma'] | g is an isometric immersion that is a diffeomorphism onto its image." Definition 2.4: "Given two GHDs (M, g, ι) and (M′, g′, ι′) of in
+102662 95-standard-results.md:309 ['kind theorem 2.6 is Lemma'] | (3) Theorem 2.6: "Given initial data for the vacuum Einstein equa
+102663 95-standard-results.md:310 ['kind theorem 2.7 is Lemma'] |  and for any two GHDs of the same initial data, there exists a CGHD." Theorem 2.7 (Global uniqueness): "Given two GHDs M and M′ of 
+102666 95-standard-results.md:313 ['kind theorem 3.4 is Proposition'] | (4) Theorem 3.4 (Existence of MCGHD): "Given two GHDs M and M′ of
+102671 95-standard-results.md:318 ['kind definition 3.5 is Proposition'] | (5) Definition 3.5: "Let U be a CGHD of M and M′, and let us denote 
+102673 95-standard-results.md:320 ['missing theorem 3.13'] |  and for all neighbourhoods V′ of p′ one has ψ⁻¹(V′ ∩ ψ(U)) ∩ V ≠ ∅." Theorem 3.13: "Let M and M′ be GHDs of the same initial data, 
+102676 95-standard-results.md:323 ['kind theorem 2.7 is Lemma'] | (6) The proof of Theorem 2.7 (pp. 20–22) glues M and M′ along U: M̃ := (M ⊔ M′
+102677 95-standard-results.md:324 ['missing theorem 3.13'] | lues M and M′ along U: M̃ := (M ⊔ M′)/∼, where p ∼ ψ(p) for p ∈ U. By Theorem 3.13 the quotient is Hausdorff (p. 21), and "(M̃, g̃, 
+102681 95-standard-results.md:328 ['kind theorem 2.8 is Lemma'] | (7) Theorem 2.8 (Existence of MGHD): "Given initial data there ex
+102724 95-standard-results.md:371 ['kind lemma 4.1 is Definition'] | Lemma 4.1: "Assume that κ · K^l_l < 0 holds in a subset of 
+102727 95-standard-results.md:374 ['kind theorem 4.3 is Definition'] | Theorem 4.3: "Assume that the freely specifiable part of data
+102794 95-standard-results.md:441 ['missing theorem 5.9'] | Theorem 5.9, p. 25; Proposition 5.10, p. 26; Corollary 5.11, p. 27].) Theorem 5.9: "Let M be a compact manifold with boundary, let 
+102806 95-standard-results.md:453 ['missing proposition 5.10'] | Proposition 5.10 (p. 26) and Corollary 5.11 (p. 27): let k ≥ k0 :=
+102806 95-standard-results.md:453 ['missing corollar 5.11'] | Proposition 5.10 (p. 26) and Corollary 5.11 (p. 27): let k ≥ k0 := ⌊n/2⌋ + 1 and let g0 have 
+102807 95-standard-results.md:454 ['missing proposition 5.10'] | d let g0 have (C^(k+4,α)_(x²,1), k + 5)–behaviour at ∂M, with (5.10). Proposition 5.10 then reads: "there exists ε > 0 such that if (K, 
+102812 95-standard-results.md:459 ['missing corollar 5.11'] | is in x² C^(k0+2,α)_(x²,e^(t/x))(g) × x⁴ C^(k0+2,α)_(x²,e^(t/x))(g)." Corollary 5.11: "Under the hypotheses of the preceding propositi
+102815 95-standard-results.md:462 ['missing corollar 5.11'] | ^∞(M̄). In fact (δK, δg) can be smoothly extended by zero across ∂M." Corollary 5.11 thus carries both smallness conditions of Proposi
+102816 95-standard-results.md:463 ['missing proposition 5.10'] |  across ∂M." Corollary 5.11 thus carries both smallness conditions of Proposition 5.10. 
+102859 95-standard-results.md:506 ['form section 4'] | tended to higher dimensions in [2]", [2] being [CBCM10]. Their proof (Section 4, p. 10) is the argument of [CCTW16, Theorem 5.3],
+102978 95-standard-results.md:625 ['form lemma 11'] | W18, Section 7]: the red-shift energy Ě^N_Ψ is comparable to E^N_Ψ by Lemma 11 (p. 39); the bounds (6)–(7) are Theorem 12, (116)
+102979 95-standard-results.md:626 ['form theorem 12'] | _Ψ is comparable to E^N_Ψ by Lemma 11 (p. 39); the bounds (6)–(7) are Theorem 12, (116), p. 39, and Theorem 18, (130), p. 47; and 
+102979 95-standard-results.md:626 ['form theorem 18'] | emma 11 (p. 39); the bounds (6)–(7) are Theorem 12, (116), p. 39, and Theorem 18, (130), p. 47; and I_Ψ(Σ0) is defined after (130)
+103151 95-standard-results.md:798 ['form theorem 1'] |  A.37** ([LY22, Theorem 1, pp. 1–2; Theorem 26 and Lemma 27, p. 16].) Theorem 1: "(i) There exists an extension operator E : C⁰(ℝ
+103193 95-standard-results.md:840 ['form definition 1'] | (2) Definition 1, p. 13: "The space Ψ^(m,l)_scc(S^n_+) consists of
+103197 95-standard-results.md:844 ['form definition 2'] | +) → 𝒮(ℝⁿ) "is a isomorphism, with Ċ^∞(X) = ⋂_k x^k C^∞(X)" (4.3). By Definition 2 (p. 14) the classical subspace Ψ^(m,l)_sc(S^n_+) 
+103208 95-standard-results.md:855 ['form proposition 3'] | X), B ∈ Ψ^(m2,l2)_sk(X), with values in commutative algebras" (5.14). Proposition 3 states the sequence for the classical calculus "f
+103212 95-standard-results.md:859 ['form proposition 4'] | (5) Proposition 4, p. 18: "The Poisson bracket on T^∗X extends by c
+103214 95-standard-results.md:861 ['form lemma 5'] |  j_(sc,m2,l2)(B)} ∀ A ∈ Ψ^(m1,l1)_sk(X), B ∈ Ψ^(m2,l2)_sk(X)" (5.16). Lemma 5, p. 18: "If a ∈ C^∞(^(sc)T̄^∗X; S^(m,l)) the Hami
+103224 95-standard-results.md:871 ['form proposition 5'] | (7) Proposition 5, p. 20: "For any m, l, M, L ∈ ℝ each A ∈ Ψ^(m,l)_
+103227 95-standard-results.md:874 ['form lemma 6'] | (8) Lemma 6, p. 20: "If A_j ∈ Ψ^(m−j,l)_sk(X), B_j ∈ Ψ^(m,l+j
+103247 95-standard-results.md:894 ['kind definition 3.8 is Theorem'] |  Definition 3.8, p. 16; Proposition 4.1, p. 20; Theorem 4.8, p. 26].) Definition 3.8: "For P ∈ Ψ^m(X, E ⊗ Ω^(1/2)) with scalar princip
+103255 95-standard-results.md:902 ['kind proposition 4.1 is Definition'] | Proposition 4.1, in the setting of [Hin17, Section 4, p. 20]: "Le
+103263 95-standard-results.md:910 ['kind theorem 4.8 is Lemma'] | After Theorem 4.8 (p. 26): "By restriction, the analogous statement
+103284 95-standard-results.md:931 ['missing proposition 3.19'] | m 3.21, pp. 34–39]. The spaces are w H^s_𝒱(M) and w H^(s;k)_(𝒱;𝒲)(M). Proposition 3.19: every P ∈ w Diff^m_𝒱(M) maps w′ H^(s;k)_(𝒱;𝒲)(M)
+103285 95-standard-results.md:932 ['missing theorem 3.21'] | ^m_𝒱(M) maps w′ H^(s;k)_(𝒱;𝒲)(M) → w w′ H^(s−m;k)_(𝒱;𝒲)(M) boundedly. Theorem 3.21: "Let w, w′ ∈ C^∞(M) be weights on (M, 𝓑) with w/
+103288 95-standard-results.md:935 ['missing proposition 3.22'] | inclusion map w H^(s;k)_(𝒱;𝒲)(M) ↪ w′ H^(s′;k′)_(𝒱;𝒲)(M) is compact." Proposition 3.22: duality through a uniformly positive 𝒱-density. 
+103296 95-standard-results.md:943 ['missing theorem 3.44'] |  52, Theorem 3.51 p. 55, Theorem 3.52 p. 56, Proposition 3.55 p. 57]. Theorem 3.44: "Let w, w′ ∈ C^∞(M) be weights on (M, 𝓑); let s,
+103298 95-standard-results.md:945 ['missing remark 3.47'] | erally w′ H^(s;k)_(𝒱;𝒲)(M) → w w′ H^(s−m;k)_(𝒱;𝒲)(M) for all k ∈ ℕ₀." Remark 3.47 gives the seminorms of w Ψ^m_𝒱(M). Theorem 3.51: 
+103299 95-standard-results.md:946 ['missing theorem 3.51'] | 𝒲)(M) for all k ∈ ℕ₀." Remark 3.47 gives the seminorms of w Ψ^m_𝒱(M). Theorem 3.51: closure under adjoints and compositions in w ρ^(
+103300 95-standard-results.md:947 ['missing theorem 3.52'] | ρ^(−l) Ψ^m_𝒱(M), with σ(A*) = σ(A)‾ and σ(A_1 ∘ A_2) = σ(A_1) σ(A_2). Theorem 3.52: "Suppose 𝒱 is fully symbolic. Let P ∈ w Ψ^m_𝒱(M)
+103311 95-standard-results.md:958 ['missing definition 1.9'] | fter them, with footnote 13, p. 59; p. 64; Remark 4.9, p. 67; p. 74]. Definition 1.9 defines a parameterized scaled bounded geometry s
+103317 95-standard-results.md:964 ['missing remark 3.56'] | = ⊔_(p∈P) {p} × M is considered "with P given the discrete topology". Remark 3.56 (Subsets of P): "In applications, one often only 
+103321 95-standard-results.md:968 ['missing definition 3.58'] | xplicitly allow for symbols to be defined only on subsets of P here." Definition 3.58: "Let w = (w_p)_(p∈P) be a weight on (P × M, 𝓑^×)
+103324 95-standard-results.md:971 ['missing definition 3.59'] | ,β) for α, β ∈ 𝒜_p with U_(p,α) ∩ U_(p,β) ≠ ∅ are uniformly bounded." Definition 3.59: "In the notation of Definition 3.58, a 𝒱-pseudod
+103343 95-standard-results.md:990 ['missing remark 3.57'] | ents a_(p,α,β) are uniformly (in p ∈ P, α ∈ 𝒜_p, β ∈ ℕ^n_0) bounded." Remark 3.57 (Compatibility of different scaled b.g. structure
+103349 95-standard-results.md:996 ['kind remark 4.9 is Lemma'] | caled b.g. setting. … We leave the details to the interested reader." Remark 4.9 (Parameterized version), p. 67, in the section on
+103388 95-standard-results.md:1035 ['missing definition 1.3'] | _1)^(γ_1) ⋯ (ρ_(α,n)∂_n)^(γ_n)((φ_α)_* V)^j for any fixed γ ∈ ℕ^n_0" (Definition 1.3 (4)), the components being those of (φ_α)_* V = Σ
+103389 95-standard-results.md:1036 ['kind definition 3.1 is Theorem'] |  (4)), the components being those of (φ_α)_* V = Σ V^i_α ρ_(α,i) ∂_i. Definition 3.1: "Two scaled b.g. structures 𝓑^× = {(U_α, φ_α, ρ_
+103414 95-standard-results.md:1061 ['missing remark 3.48'] |  Lie algebra 𝒱′ from Definition 1.3, we have H^s_(𝒱′)(M) = H^s_𝒱(M)." Remark 3.48: "Recall Proposition 3.3, and define Ψ^m_(𝒱′)(M) 
+103420 95-standard-results.md:1067 ['missing remark 3.13'] | ndles [Hin26d, Remark 3.13, p. 34; (3.8), p. 32; Remark 3.46, p. 52]. Remark 3.13: "The vector bundles of interest are vector bundl
+103443 95-standard-results.md:1090 ['missing lemma 3.42'] | in U_(α_i), L(β) being the Euclidean length of a curve β in (−2, 2)ⁿ; Lemma 3.42 writes it d_𝓑. Lemma 3.42 (Off-diagonal behavior 
+103443 95-standard-results.md:1090 ['missing lemma 3.42'] |  Euclidean length of a curve β in (−2, 2)ⁿ; Lemma 3.42 writes it d_𝓑. Lemma 3.42 (Off-diagonal behavior of quantizations): "Let ϵ 
+103453 95-standard-results.md:1100 ['missing proposition 4.22'] |  𝒲_[𝒱]" (4.27). Here "ad_(W_1) = [W_1, ·] is the commutator" (p. 75). Proposition 4.22 defines ρ^(−l) Ψ^m_(𝒱,[ ])(M) ⊂ ρ^(−l) Ψ^m_𝒱(M) (
+103461 95-standard-results.md:1108 ['missing lemma 3.18'] | 1; Theorem 3.51, p. 55; Definition 3.54 and Proposition 3.55, p. 57]. Lemma 3.18 (Towards a norm): "There exists a finite subset W
+103463 95-standard-results.md:1110 ['missing lemma 3.20'] | wH^(s;k)_(𝒱;𝒲)) := Σ_(j=0)^k Σ_(W_1,…,W_j∈W) ‖W_1 ⋯ W_ju‖²_(wH^s_𝒱)." Lemma 3.20 (Density): "The space C_c^∞(M) is dense in wH^s_𝒱
+103464 95-standard-results.md:1111 ['missing proposition 3.22'] | ) on (M, 𝓑) and s ∈ ℝ, and also in wH^(s;k)_(𝒱;𝒲)(M) for all k ∈ ℕ₀." Proposition 3.22 (Duality): "Fix a uniformly positive 𝒱-density μ 
+103468 95-standard-results.md:1115 ['missing lemma 3.24'] | × w⁻¹H^(−s)_𝒱(M) → ℂ, and thus (wH^s_𝒱(M))* = w⁻¹H^(−s)_𝒱(M). (3.19)" Lemma 3.24 (1): "S⁰(𝒱T*M) = C^∞_(uni,𝓑*)(𝒱T*M)", 𝓑* being th
+103469 95-standard-results.md:1116 ['missing definition 3.25'] | C^∞_(uni,𝓑*)(𝒱T*M)", 𝓑* being the phase space b.g. structure of (S8). Definition 3.25 uses the uniform compactification u𝒱T*M of (𝒱T*M,
+103474 95-standard-results.md:1121 ['missing definition 3.31'] |  wρ^∞S^(−∞) = ⋂_(m,l) wρ^lS^m"; here χ(ϖ) is the value of j(χ). After Definition 3.31 (the quantization Op_𝒱 of (S4)): "By property (1)
+103477 95-standard-results.md:1124 ['missing definition 3.34'] | → ww′C^∞_(uni,𝓑)(M) for any weight w′. (Thus, they can be composed.)" Definition 3.34 (Residual operators): "Let w ∈ C^∞(M) be a weight
+103482 95-standard-results.md:1129 ['missing definition 3.43'] | ²(M; μ)-adjoint R* of R is bounded as a map (3.30) for all w′, N, k." Definition 3.43: "Let m ∈ ℝ, and let w ∈ C^∞(M) be a weight on (M
+103487 95-standard-results.md:1134 ['missing theorem 3.51'] | wρΨ^(m−1)_𝒱(M) ↪ wΨ^m_𝒱(M) →^(σ^m_𝒱) wS^m(𝒱T*M)/wρS^(m−1)(𝒱T*M) → 0." Theorem 3.51, whose first part is stated in (S5), is stated fo
+103489 95-standard-results.md:1136 ['missing definition 3.54'] | 1)_𝒱(M) is the Poisson bracket of the principal symbols of A_1, A_2." Definition 3.54 (𝒱-Sobolev wave front set): "Let w ∈ C^∞(M) be a 
+103493 95-standard-results.md:1140 ['missing proposition 3.55'] |  A ∈ Ψ⁰_𝒱(M) which is elliptic at ϖ and for which Au ∈ wρ^lH^m_𝒱(M)." Proposition 3.55 (Properties of the 𝒱-Sobolev wave front set): "Le
+103498 95-standard-results.md:1145 ['missing definition 3.43'] | tic set stand for those of A, m′ and w′.) The elliptic set is that of Definition 3.43, "Ell^(m,w)_𝒱(A) := Ell^(wλ^(−m))_𝔐(σ^(m,w)_𝒱(A))
+103498 95-standard-results.md:1145 ['missing definition 3.25'] | nition 3.43, "Ell^(m,w)_𝒱(A) := Ell^(wλ^(−m))_𝔐(σ^(m,w)_𝒱(A))", where Definition 3.25 reads: "Let w ∈ C^∞(𝒱T*M) be a weight on (𝒱T*M, 𝓑
+103502 95-standard-results.md:1149 ['missing definition 1.1', 'missing definition 1.3', 'missing definition 1.9'] | ) are those of arXiv version 1 of [Hin26d]. In the published version, Definitions 1.1, 1.3 and 1.9 and (1.6) are Definitions 1.2, 1.4 and 1.10 and (
+103503 95-standard-results.md:1150 ['missing definition 1.2', 'missing definition 1.4', 'missing definition 1.10'] |  In the published version, Definitions 1.1, 1.3 and 1.9 and (1.6) are Definitions 1.2, 1.4 and 1.10 and (1.11); Proposition 2.3 is Proposition 2.4, w
+103503 95-standard-results.md:1150 ['kind proposition 2.4 is Lemma'] | 1.6) are Definitions 1.2, 1.4 and 1.10 and (1.11); Proposition 2.3 is Proposition 2.4, with (2.3) and (2.6) for (2.3) and (2.5); in Sec
+103504 95-standard-results.md:1151 ['form section 3'] |  2.3 is Proposition 2.4, with (2.3) and (2.6) for (2.3) and (2.5); in Section 3 the displays and the items up to Definition 3.34 
+103504 95-standard-results.md:1151 ['missing definition 3.34'] | 6) for (2.3) and (2.5); in Section 3 the displays and the items up to Definition 3.34 keep their numbers, and from Lemma 3.36 to Defini
+103505 95-standard-results.md:1152 ['missing lemma 3.36', 'missing definition 3.61'] | lays and the items up to Definition 3.34 keep their numbers, and from Lemma 3.36 to Definition 3.61 each number is increased by one, so that Proposit
+103505 95-standard-results.md:1152 ['missing proposition 3.39', 'missing lemma 3.42', 'missing definition 3.43', 'missing theorem 3.44', 'missing theorem 3.51', 'missing theorem 3.52', 'missing remark 3.46', 'missing remark 3.48', 'missing definition 3.54', 'missing proposition 3.55', 'missing remark 3.56', 'missing remark 3.57', 'missing definition 3.58', 'missing definition 3.59'] | emma 3.36 to Definition 3.61 each number is increased by one, so that Proposition 3.39, Lemma 3.42, Definition 3.43, Theorems 3.44, 3.51 and 3.52, Remarks 3.46–3.48, Definition 3.54, Proposition 3.55, Remarks 3.56 and 3.57 and Def
+103507 95-standard-results.md:1154 ['missing proposition 3.40', 'missing lemma 3.43', 'missing definition 3.44', 'missing theorem 3.45', 'missing theorem 3.52', 'missing theorem 3.53', 'missing remark 3.47', 'missing remark 3.49', 'missing definition 3.55', 'missing proposition 3.56', 'missing remark 3.57', 'missing remark 3.58', 'missing definition 3.59', 'missing definition 3.60'] | osition 3.55, Remarks 3.56 and 3.57 and Definitions 3.58 and 3.59 are Proposition 3.40, Lemma 3.43, Definition 3.44, Theorems 3.45, 3.52 and 3.53, Remarks 3.47–3.49, Definition 3.55, Proposition 3.56, Remarks 3.57 and 3.58 and Def
+103510 95-standard-results.md:1157 ['form section 4'] | d Definitions 3.59 and 3.60 there; footnote 13 is footnote 22; and in Section 4, Proposition 4.2 and Definition 4.6 keep their numbers, Definitions 4.11, 4.14 and 4.
+103510 95-standard-results.md:1157 ['kind definition 4.11 is Theorem', 'missing definition 4.14', 'missing definition 4.20', 'missing proposition 4.15', 'missing proposition 4.17', 'missing proposition 4.18', 'missing proposition 4.22'] |  in Section 4, Proposition 4.2 and Definition 4.6 keep their numbers, Definitions 4.11, 4.14 and 4.20 and Propositions 4.15, 4.17, 4.18 and 4.22 are Definitions 4.12, 4.15 and 4.21 and Propositi
+103511 95-standard-results.md:1158 ['kind definition 4.12 is Remark', 'missing definition 4.15', 'missing definition 4.21', 'missing proposition 4.16', 'missing proposition 4.18', 'missing proposition 4.19', 'missing proposition 4.23'] | ns 4.11, 4.14 and 4.20 and Propositions 4.15, 4.17, 4.18 and 4.22 are Definitions 4.12, 4.15 and 4.21 and Propositions 4.16, 4.18, 4.19 and 4.23, and each display (4.n) is (4.n + 1). 
+103516 95-standard-results.md:1163 ['missing definition 3.14'] | ; H^s(ℝⁿ) is normed by ‖u‖_(H^s(ℝⁿ)) := ‖⟨ξ⟩^s û‖_(L²(ℝⁿ_ξ)) (p. 34). Definition 3.14: "Let s ∈ ℝ, and let w ∈ C^∞(M) be a weight on (M
+103526 95-standard-results.md:1173 ['missing remark 3.15'] | Remark 3.15 ("Uniform Sobolev spaces") states: "In the case t
+103555 95-standard-results.md:1202 ['missing definition 1.2'] | (2) Definition 1.2 (p. 5). "Let α ∈ ℝ, and let P ∈ Ψ^m_0(X; ⁰Ω^(1/2)
+103564 95-standard-results.md:1211 ['kind proposition 2.7 is Lemma'] | (3) Proposition 2.7 (p. 11): composition in the 0-calculus with bound
+103566 95-standard-results.md:1213 ['kind corollar 3.3 is Proposition'] | (4) Corollary 3.3 (p. 31): "Suppose X is compact. Let P ∈ Ψ^m_0(X; 
+103572 95-standard-results.md:1219 ['kind theorem 3.4 is Proposition'] | (5) Theorem 3.4 (p. 33): "Let α0 < α1. Let P ∈ Ψ^m_0(X; ⁰Ω^(1/2)X
+103580 95-standard-results.md:1227 ['kind remark 3.5 is Proposition'] | (6) Remark 3.5 (p. 33): "When X is compact and P is fully ellipt
+103583 95-standard-results.md:1230 ['kind corollar 3.6 is Lemma'] | (7) Corollary 3.6 (p. 34): "Suppose X is compact, and let P be an o
+103593 95-standard-results.md:1240 ['kind definition 2.1 is Lemma'] |  → X² the blow-down map and β_(0,R) the lift of the right projection. Definition 2.1: "Let m ∈ ℝ. We denote by Ψ^m_0(X) the space of o
+103705 95-standard-results.md:1352 ['missing theorem 1.1'] | f : Ω → X is called locally L¹-bounded if {f} is locally L¹-bounded." Theorem 1.1: "Let X be a Banach space and Ω ⊂ ℂ (Ω ⊂ ℝ^d) be 
+103779 95-standard-results.md:1426 ['kind theorem 8.1 is Remark'] | (2) Theorem 8.1 (p. 57): "Let a function f analytic in [−1,1] be 
+103781 95-standard-results.md:1428 ['kind theorem 8.2 is Lemma'] | hev coefficients satisfy |a₀| ≤ M and |a_k| ≤ 2Mρ^(−k), k ≥ 1. (8.1)" Theorem 8.2 (p. 57): "If f has the properties of Theorem 8.1,
+103791 95-standard-results.md:1438 ['kind theorem 15.2 is Lemma'] | (4) Theorem 15.2 (p. 109): "The Lebesgue constants Λ_n for degree 
+103801 95-standard-results.md:1448 ['form theorem III'] | 41], T_n(x) = cos(n cos⁻¹ x) is "the Tchebychef polynomial" (p. 517). Theorem III: "Let f(z) be a polynomial of degree n satisfying

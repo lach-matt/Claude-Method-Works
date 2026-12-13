@@ -1,0 +1,20 @@
+[
+ {
+  "id": "RR54-n1",
+  "file": "86-lambda0.md",
+  "old": "g̃ with |g̃ − g0| ≤ ε1 on Ω is nondegenerate, as [[lem:lorentz-margin]] requires of it, and let M_22 be the (x2, x2)\nCartesian component of the mean m1(X*) of g1 at X*. Then:",
+  "new": "g̃ with |g̃ − g0| ≤ ε1 on Ω is nondegenerate (in the operator norm, [[lem:lorentz-margin]] gives this for every\nε1 < s0), and let M_22 be the (x2, x2) Cartesian component of the mean m1(X*) of g1 at X*. Then:"
+ },
+ {
+  "id": "RR54-n2",
+  "file": "86-lambda0.md",
+  "old": "so it bounds both the operator norm and the largest absolute entry, and its supremum over ψ is |M_22| + (4/3) α*.",
+  "new": "so its absolute value is at most both the operator norm and the largest absolute entry, and the supremum of\nthat absolute value over ψ is |M_22| + (4/3) α*."
+ },
+ {
+  "id": "RR54-n3",
+  "file": "86-lambda0.md",
+  "old": "gives them: for an approximant g_app of [[thm:approximant]]",
+  "new": "gives them: for one approximant g_app of [[thm:approximant]]"
+ }
+]
