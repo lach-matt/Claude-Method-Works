@@ -763,7 +763,16 @@ fixed with an exact test), and h_conv drops G's row constants from hbind's bound
 R-WP-PROV2 was asked whether hbind should bind them). The hot letters sit on the blend-strip leaves 'thr' refines. After
 refinement R₀ is estimated at 1.1·10¹⁵ to 7·10¹⁶ per cell, 4.7 to 280 times the record's, so η₀^♯'s middle term stays
 0.7 to 2.5 decades below the record's. It recommends one G run on a copy at DONE.json and a check of η₀^♯ against H's
-budget before keeping K3-DEC's option B; this was passed to R-K3-DEC.
+budget before keeping K3-DEC's option B; this was passed to R-K3-DEC. R-WP-DN1 handed back by 06:33 UTC: CONFIRMED WITH
+THE FIXED COPY AND FIXED CODE (2 M, 6 m, 11 n). The fixed copy replaces notes/reports/WP-DN1.md and the review is
+notes/reviews/R-WP-DN1.md; the fixed code is S/rwpdn1/code_fix (list md5 cef82706). Both M findings were claims of proof
+that were not proofs as written (the symbolic check tested the chapter's lines rather than the forms integrated; the two
+arb constants were checked at truncated points); the reader supplied both checks and both claims hold. K̄₁ is settled:
+the reported 0.0731483 is the theorem's quantity evaluated with ĝ's fields, a grid maximum; once ε₀ and ε₁ are proved,
+K̄₁ ≤ 0.11 follows from lem:tl5-xt-k1 at no extra cost. The cheapest proved route over N₁ encloses the field errors on
+at least 185 Chebyshev x-nodes with an analytic tail from complex-x developments, Taylor models in v and a majorant for
+the truncation: about a day to build and 2–2.5 CPU-h per seed. The hierarchy needs x-jets to order 7 and its demand at
+(1, D_A) is 2.0·10⁻¹⁷ at k = 1 to 6.3·10⁻¹⁰ at k = 4, with the crude estimates 23–24 decades under.
 
 The runs:
 - The reference rerun s1C_r (layout B, M = 184): 20 of 30 columns done (the twentieth at 10:18 UTC on 2026-12-12, with

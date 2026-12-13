@@ -6,11 +6,15 @@ Report of WP-DN1, written 2026-12-13 (UTC). Code in `S/wpdn1/code/` (md5s in `co
 repository was edited, nothing was committed, nothing under `S/wpdp/`, `S/prodprep/` or `S/bsolv/` was written, and
 none of method/, drive/, extracted/ or recovered/ was read.
 
+[R-WP-DN1] This is the reviewed copy (review: `S/reader/reviews/R-WP-DN1.md`). Corrections are marked [R-WP-DN1]. The
+fixed code is in `S/rwpdn1/code_fix/`, with md5s in the review's §6.
+
 Labels.
 - **PROVED**: a mathematical argument, or a ball-arithmetic check of a stated inequality between explicit numbers.
 - **computed**: ball arithmetic (python-flint arb, 256 bits) at the points of a grid. The development's own
   truncation error is measured (≤ 3·10⁻⁶⁴ at seed 1, ≤ 5·10⁻⁶⁰ at seed 2) but not enclosed, and a grid maximum is
-  not a maximum over N₁ (§7).
+  not a maximum over N₁ (§7). [R-WP-DN1] r_s enters the development as a midpoint (radius dropped), and ξ′ comes from RK4
+  with no remainder bound.
 - **FLOAT**: as computed, but on the pilot, whose tables come from a double-double solver run.
 - **estimated**: an argument about size that is not a bound.
 
@@ -18,13 +22,15 @@ Labels.
 
 B4 and B6 are built and validated, and B6 has run on (1, D_A) and on the pilot. On (1, D_A), with ĝ read from PROD-PREP's
 production (`S/prodprep/run_s1A/out/case.txt`, md5 a9c98c15…), the grid values are ε₀ = 1.61·10⁻⁴⁷, ε₁ = 5.85·10⁻⁴⁵
-and K̄₁ = 0.0731483 (computed), so the left side of (9.1) is 1.09·10⁻⁴³ against κ_m = 1/100. The margin is 0.0100000,
-a factor 9·10⁴⁰ (computed). It stays that size under any plausible correction of the grid maxima: a slice of eight
-extra x-nodes found the 17-node grid under-reading by at most a factor of 1.5 (§7). The
-hypotheses of thm:tl5-xt (c) hold: ε₀ ≤ 1/4, and K̄₁ ≤ 0.11 with K̄₁ = 0.0731483 (computed; R-S-DATA m6). The
-obligation u⁺ < −1 of R-S-DATA m4 is satisfiable, by u⁺ ∈ (−2, −1) for D_A and u⁺ ∈ (−1.1, −1) for D* (PROVED,
-elementary). On the pilot the same quantities are about 10⁻²⁶–10⁻²⁴ (FLOAT). This is S-DATA §8 item 2's comparison: the
-solver's ∂_u at u = −10 agrees with the development's to |D̂_ê₃(g′ − ĝ)| ≤ 3.3·10⁻²⁵.
+and K̄₁ = 0.0731483 (computed; the formula of lem:tl5-xt-gauge (a) with ĝ's fields), so the left side of (9.1) is
+1.09·10⁻⁴³ against κ_m = 1/100. The margin is 0.0100000, a factor 9·10⁴⁰ (computed). It stays that size under any
+plausible correction of the grid maxima: a slice of eight extra x-nodes found the 17-node grid under-reading by at most
+a factor of 1.5 (§7). The hypotheses of thm:tl5-xt (c) hold: ε₀ ≤ 1/4, and K̄₁ ≤ 0.11 with K̄₁ = 0.0731483 (computed;
+R-S-DATA m6). [R-WP-DN1] A PROVED K̄₁ = 0.11 follows from lem:tl5-xt-k1 (𝔎 = 0.1038 for g_N) plus a multiple of ε₀ + ε₁,
+once those are PROVED (review §2). The obligation u⁺ < −1 of R-S-DATA m4 is satisfiable, by u⁺ ∈ (−2, −1) for D_A and u⁺
+∈ (−1.1, −1) for D* (PROVED, elementary, with u₀ ∈ (−0.7698, −0.7697) from 87:523 [R-WP-DN1]). On the pilot the same
+quantities are about 10⁻²⁶–10⁻²⁴ (FLOAT). This is S-DATA §8 item 2's comparison: the solver's ∂_u at u = −10 agrees with
+the development's to |D̂_ê₃(g′ − ĝ)| ≤ 3.3·10⁻²⁵.
 
 Of B7, I built the left-edge residual jets of order ≤ 4 and ĝ's jets of order ≤ 6 on u = −10, by direct evaluation, and
 ran them on both cases. I also built ξ′ and its tangential derivatives, the derivative along N₁ by the transport and the
@@ -53,7 +59,7 @@ All files are under `S/wpdn1/`. The md5s are those in `code/code.md5` at the end
 | `code/xi_tan.py` | B7 | Tangential derivatives of ξ′ from b6's samples (estimated, §6.3). |
 | `code/run_case.sh` | B6, B7 | `run_case.sh LABEL CASE LAYOUT SEED USTAR` runs b6, assemble and b7 for one case. The D* commands are written in its header. |
 | `code/slice_dev.sh` | §7 | The resolution slice: the development at 8 extra x between two production nodes, then b6. |
-| `code/conv_s2.sh` | B4 | The seed-2 convergence runs (N = 40 against N = 56). |
+| `code/conv_s2.sh` | B4 | The seed-2 convergence runs (N = 40 against N = 56). [R-WP-DN1] It compared the last row only; `S/rwpdn1/code_fix/conv_s2.sh` compares every row. |
 | `code/job.sh`, `code/rusage.py` | — | The job wrapper: autogroup 10, oom 800, nice 19, single-threaded BLAS, a refusal below 4,000 MB available, a timeout, and CPU time and VmHWM reported. |
 | `code/bind.py` | — | Writes `code/code.md5` and `out/BINDINGS.tsv`. |
 
@@ -75,16 +81,24 @@ All pass. Logs are in `out/`. The dev and b7 selftests were rerun at the end, af
 on exact upper bounds: Python's max() on overlapping arb balls returns the first ball, which had made the earlier
 printed maxima unreliable, though not the PASS verdicts, which compare whole balls.
 
-- **ricci_sym** (`out/ricci_sym.log`). The symbolic inverse checks (G·G⁻¹ = 1). Ric_vv minus eq:cone-raychaudhuri's
-  form is 0, and Ric_vx minus eq:tl5-cip-shift's form is 0, both identically. The lines E5 (Ric_AB), E6 (Ric(e₃, e₄)) and
-  E3u (∂_u Ric_vx) contain exactly the u-derivatives that lem:tl5-cip-jets (b) says they do, and E3 and E1 none.
+- **ricci_sym** (`out/ricci_sym.log`). The symbolic inverse checks (G·G⁻¹ = 1). [R-WP-DN1] Ric_vv minus the first line
+  of eq:tl5-cip-ricci, and Ric_vx minus its third line, both in the log variables, are 0 identically. The forms the
+  development integrates were not checked by ricci_sym. R-WP-DN1's `S/rwpdn1/tests/symcheck.py` substitutes them into
+  E1 and E3 and finds E1 = −(3/R)(R″ − 2W′R′ + (R/3)(P′² + Q′² + (P′ + Q′)²)), which is eq:cone-raychaudhuri, and
+  E3 = (1/(16R³))(∂_v(R⁵e^(−2W−2(P+Q))∂_v s) − 16R³𝔣), identically for general R, m, n of (v, x) and W of v. The lines
+  E5 (Ric_AB), E6 (Ric(e₃, e₄)) and E3u (∂_u Ric_vx) contain exactly the u-derivatives that lem:tl5-cip-jets (b) says
+  they do, and E3 and E1 none.
 - **ghat --selftest** (`out/ghat_selftest.log`). For all ten blocks of (1, D_A)'s first ξ-element, the line sums and
   sha256 agree with the production's. ξ₀ = −arsinh 4500 to 25 digits, and t₀ = −0.99996683470187… Negative control: one
   integer changed by 1 is detected.
 - **b6 --selftest** (`out/b6_selftest.log`). For g1 + 10⁻⁵⁰, ε₀ = \|g⁻¹ − ĝ⁻¹\| = 10⁻⁵⁰. For W + 10⁻⁵⁰,
   ε₀ = 2√2·10⁻⁵⁰. For g′ = ĝ, ε₀ = ε₁ = Υ = 0. The K₁ formula of lem:tl5-xt-gauge (a) equals the definition. v(r_s) = 1/2
   and v(r_e) = 7/2. e₊² ≤ 0.501384 and e₋² ≥ 0.500241. √2(8/7)^½(3/2)(5/4)(√5 + 1/4)e₊²/e₋ = 4.9958022 ≤ 4.996, and
-  3 × 4.996 × e^0.33 = 20.847830 ≤ 20.9 (PROVED in arb). Five negative controls are detected: a doubled ε₀ claimed, the
+  3 × 4.996 × e^0.33 = 20.847830 ≤ 20.9. [R-WP-DN1] The selftest as run evaluated the first product at the truncated
+  points r_s = 10.2475603901, r_e = 11.7350863591, which does not prove it, since r_e lies above that point and e₊²
+  increases with r. `S/rwpdn1/code_fix/b6.py` certifies the brackets of 87:3062–3064 by the sign of v − 1/2 and v − 7/2
+  at their ends and evaluates both products on them. With that, both are PROVED in arb (same digits). The second was a
+  proof as run. Five negative controls are detected: a doubled ε₀ claimed, the
   W-case value claimed for g1, K₁ with ∂_vβ altered, the product ≤ 4.995, and the product ≤ 20.8.
 - **dev_selftest** (`out/dev_selftest.log`, 16 CPU-s).
   - amp = 0 (the seed itself) against B1 over 21 rows: R, R_u, W_u, ρ, β_u and the residuals E3, E1 and the regular
@@ -108,12 +122,19 @@ Equations, each checked against the lemma it cites.
   m, n = hφ cos, sin θ with h = (2/(1 + x²))^½, φ = (λ/2)r^(−3/2) sin⁴(π(v − ½)/3), θ = v/λ; λ = 1 at seed 1 and
   10^(−½) at seed 2.
 - R by eq:cone-raychaudhuri in its v-form, R″ = 2W′R′ − (R/3)(P′² + Q′² + (P′ + Q′)²), with R = r_s and R′ = f(r_s)/2
-  on S. The form was checked symbolically against Ric_vv (residual 0).
-- The shift s (b = (1 − x²)s) by eq:tl5-cip-shift in the regular form ∂_v(R⁵e^(−2W−2(P+Q))∂_v s) = 16R³𝔣. Symbolic
-  check against Ric_vx: residual 0. Numerical E3 on every row: ~10⁻⁷³.
+  on S. [R-WP-DN1] The form agrees identically with Ric_vv of the class (`S/rwpdn1/tests/symcheck.py`, see §2).
+- The shift s (b = (1 − x²)s) by eq:tl5-cip-shift in the regular form ∂_v(R⁵e^(−2W−2(P+Q))∂_v s) = 16R³𝔣. [R-WP-DN1]
+  It agrees identically with Ric_vx (`S/rwpdn1/tests/symcheck.py`, see §2). Numerical E3 on every row: ~10⁻⁷³.
 - The transverse jets of lem:tl5-cip-jets (b). (∂_ug1, ∂_ug2, ∂_ug3) from Ric_AB = 0 (E5); ∂_uW from Ric(e₃, e₄) = 0
   (E6); Z = ∂_v∂_u b from ∂_u Ric_vx = 0 (E3u), with ∂_u b = ∫Z. Initial values on S are the seed's. The lemma as fixed
   gives exactly these as linear ODEs along the generators, and the symbolic dependence check above confirms it.
+  [R-WP-DN1] No per-row check tests the W_u and ∂_u b′ solves on their own (ρ − R_u tests the trace of the ∂_uγ solve).
+  R-WP-DN1 evaluated the fourth line of eq:tl5-cip-ricci, Ric(e₃, ∂_x), which the construction never imposes and which
+  must vanish on N₁ once the imposed lines hold. On seed-1 developments to v = 7/2 it is at most 2.1·10⁻⁶³ (value) and
+  1.3·10⁻⁶² (x-coefficient) at x = 0.3 and 6.7·10⁻⁶³ and 4.5·10⁻⁶³ at x = 0.9, the development's truncation level;
+  scaling the W_u source by 1 + 10⁻³⁰ raises it to 2.4·10⁻³⁴ and scaling the Z source by 1 + 10⁻³⁰ to 2.9·10⁻³³, while
+  E1 and E3 do not move. (Scaling the initial W_u does not move it, correctly: that is the reparametrisation u ↦ U(u).)
+  It is an independent check of the W_u and ∂_u b′ solves (`S/rwpdn1/tests/dev_e4.py`, logs `S/rwpdn1/out/e4_*.log`).
   **ε₁ needs ∂_u b′ as well as ∂_uγ′ and ∂_uW′.** The brief's list for B4 does not name it, but lem:tl5-cip-jets (b)
   provides it (E3u), and it is built.
 - ρ = ∂_uR′ by the quadrature of lem:tl5-xt-rho (b) (87:2990), compared on every row with R_u = R(g1_u + g2_u + g3_u)/6
@@ -127,8 +148,11 @@ Production.
 - Seed 2: 9 nodes, `out/dev_s2_n9/`, 242 CPU-s.
 - Rows every 0.01 in v, 301 rows from v = 1/2 to 7/2, each row holding the fields with x-jets of order 4 and
   v-derivatives.
-- Convergence at x = 0.3 (seed 1): N = 40, h = 0.05 against N = 56 and against h = 0.025 agree to 3·10⁻⁶⁴. At seed 2,
-  N = 40 against N = 56 agree to 5·10⁻⁶⁰.
+- Convergence at x = 0.3 (seed 1): N = 40, h = 0.05 against N = 56 and against h = 0.025 agree to 7.2·10⁻⁶⁴ over all
+  61 rows (the largest in Z at v = 1.50; R agrees to 3.3·10⁻⁶⁴ at v = 7/2). At seed 2, N = 40 against N = 56 agree to
+  9.3·10⁻⁶⁰ over all 61 rows (Z at v = 1.95; R 5.4·10⁻⁶⁰ at v = 7/2). [R-WP-DN1] The figures first given here, 3·10⁻⁶⁴
+  and 5·10⁻⁶⁰, were the last row's; the all-row maxima are from `S/rwpdn1/tests/conv_all.py`. The flux variable q =
+  R⁵e^(−2W−2(P+Q))∂_v s, of size up to 413, differs by 3.5·10⁻⁶⁰ and 7.9·10⁻⁵⁶, about 10⁻⁶¹ in ∂_v s.
 - The node counts (17 and 9, not 25 and 13) were set by wall time. With all four cores busy, a node took 3–4 minutes of
   wall time for 23 CPU-s.
 
@@ -159,7 +183,7 @@ Outputs: `out/b6_s1A.json` (md5 767875656ebe3dfbbc0e7c633ca7a1cc) and `out/b6_s1
 | (9.1) left side with the cover estimate (×(1 + 2·step)) | 2.37·10⁻⁴³ | — | estimated |
 | (T) on N₁, thm (c) route: 2ε₀ + √2(1 − ε₀)^(−½)ξ₁/e₋ | 7.35·10⁻⁴⁴ | — | computed |
 | (T) on N₁ with ξ₁ from the computed Y₁ | 3.16·10⁻⁴⁵ | — | computed |
-| (T) on N₁ directly: \|g_N⁻¹ − ĝ⁻¹\| + e^(−2W)\|e₄\|\|ξ′\| | 3.61·10⁻⁴⁷ | — | computed |
+| (T) on N₁ directly: \|g_N⁻¹ − ĝ⁻¹\| + e^(−2W)\|e₄\|\|ξ′\| | 3.61·10⁻⁴⁷ | — | computed (a diagnostic with \|ξ′\| for ξ₁; not (T) as stated) [R-WP-DN1] |
 | (X): ξ₁ < √2 min Ω̂ | holds; min Ω̂ = 0.70728 | — | computed |
 | η_H = 2ε₀/c(−10) + √2e^(−2W)Ω̂ξ₁ (k-norm, LEMMAS D6 fixed) | 7.35·10⁻⁴⁴ ((c) route), 3.21·10⁻⁴⁵ (computed Y₁) | — | computed |
 | Ξ₁ proxy \|D̂_ê₃(g′ − ĝ)\| | 5.72·10⁻⁴⁵ | (0, 3.50) | computed (a proxy, not Ξ₁: §6.4) |
@@ -167,20 +191,26 @@ Outputs: `out/b6_s1A.json` (md5 767875656ebe3dfbbc0e7c633ca7a1cc) and `out/b6_s1
 | u⁺ < −1 (m4) | u⁺ ∈ (−2, −1) | — | PROVED |
 
 Reading of the table.
-- **(X) and (T) on N₁.** (9.1) holds with margin 0.0100000. Every route to the left side of (T), from the theorem's
-  down to the direct one, gives 10⁻⁴⁷ to 10⁻⁴³ against 1/100.
+- **(X) and (T) on N₁.** (9.1) holds with margin 0.0100000. Both routes to the left side of (T), and the diagnostic
+  with \|ξ′\| [R-WP-DN1], give 10⁻⁴⁷ to 10⁻⁴³ against 1/100.
 - **The constants.** The (c) route's bound on Y₁ is conservative by a factor of 23 here (9.83·10⁻⁴⁵ against
   4.20·10⁻⁴⁶). S-DATA's "ξ₁ ≈ 7ε₁" agrees with the (c) route (ξ₁/ε₁ = 6.3).
 - **K̄₁.** The maximum over the grid is at v = 1/2, where the data agree with the seed's to third order (the envelope
-  vanishes to fourth order there), and its value 0.0731483 is the seed's own K₁ at R = r_s, √2/(2r_s³) + 3f(r_s)/(4r_s).
-  Away from v = 1/2 the grid values are smaller. The m6 hypothesis K̄₁ ≤ 0.11 is therefore met
-  with room, but as a computed grid value, not a proof.
+  vanishes to fourth order there), and its value 0.0731483 equals the seed's value at R = r_s, √2/(2r_s³) +
+  3f(r_s)/(4r_s). [R-WP-DN1] The quantity is the formula of lem:tl5-xt-gauge (a) with ĝ's fields, as m6 asks; it takes
+  the seed's value because its maximum sits where ĝ agrees with the seed. Away from v = 1/2 the grid values are smaller.
+  The m6 hypothesis K̄₁ ≤ 0.11 is therefore met with room, but as a computed grid value, not a proof. [R-WP-DN1] A proof
+  costs nothing extra: the (3/2)∂_vR/R term is the data's in both K₁(ĝ) and K₁(g_N), lem:tl5-xt-k1 gives K₁(g_N) ≤
+  0.1038, and the rest differs by a multiple of ε₀ + ε₁, so K̄₁ = 0.11 is PROVED once ε₀ and ε₁ are, and (9.1) is used
+  in its form 2ε₀ + 20.9ε₁.
 - **u⁺.** R-S-DATA m4 asks for u⁺ ∈ (u*, min(u₀, −1)) with u₀ ≈ −0.7698. For D_A (u* = −2) this is (−2, −1), and for D*
   (u* = −1.1) it is (−1.1, −1). Both are nonempty, and N₁ = {u = −10} lies in 𝒪̂ in every case. The choice of u⁺ fixes
   the range of N₀⁺, which is WP-DN0's side.
-- **Where the maxima sit.** ε₀, ε₁, Y₁ and the proxy all peak at v ≈ 3.3–3.5 for every x, next to v* = 7/2. The data's
-  envelope ends there with a fourth-order zero, so the data are C³ and not C⁴ across v* in the second v-box, which runs
-  to 3.5855; the Chebyshev representation converges more slowly near that point (estimated, from the location alone).
+- **Where the maxima sit.** ε₀, ε₁, Y₁ and the proxy all peak at v ≈ 3.3–3.5 for every x, next to v* = 7/2.
+  [R-WP-DN1] D_A ends at v = 7/2 (P-APPC2:24), inside the second v-box (σ = 0.90), so ĝ is unconstrained on
+  (7/2, 3.5855], and its error grows towards that end (estimated). A fit across the data's C³ point would err near 10⁻⁹,
+  not 10⁻⁴⁷, so the C³ envelope is not the cause. The development is unaffected: its last step ends exactly at v = 7/2,
+  and on every step it uses sin⁴, which is analytic.
 
 ## 5. The pilot (FLOAT)
 
@@ -268,7 +298,9 @@ about 2·10⁻⁴⁶ (estimated).
 **What D7 (fixed) needs, and what exists.** Ξ_k = (D̂_ê₃)^k h|N₁ with h = g − ĝ, where g is the solution in the wave
 gauge. On each generator, D̂_L̃Ξ_k = 𝔞_kΞ_k + 𝔉_k with Ξ_k = 0 on S. For k = 1 the quadratic terms 𝔮₁(Ξ₁)Ξ₁ force the
 continuity argument (7.3) with a computed X₁ (R-S-DATA M4). The ingredients and their state:
-- (i) the sources (ℒ_ê₃)^(k−1)(2R̂ic)|N₁: computed for k − 1 ≤ 4 (§6.1);
+- (i) the sources (ℒ_ê₃)^(k−1)(2R̂ic)|N₁: [R-WP-DN1] not computed. §6.1 computes the chart derivatives
+  ∂_u^(k−1)R̂ic, k − 1 ≤ 4, a stand-in that omits the b̂∂_x and index terms of ℒ_ê₃. A PROVED bound comes from the
+  solver's certificates (P-APPC2:1216–1227, lem:tl5-hfxi-residual (a), the case's μ);
 - ĝ's jets of order ≤ 2 on N₁, from which 𝔞_k is built: computed up to u-order 6 (§6.2);
 - (iii) h|N₁ and its derivatives along N₁: ε₀ and ξ′ are computed, ∂_vξ′ is bounded, and ∂_xξ′ is estimated;
 - the tangential derivatives of h inside 𝔞₁ (m5): available from b6's g_N − ĝ with the x-jets, at the nodes;
@@ -277,6 +309,9 @@ continuity argument (7.3) with a computed X₁ (R-S-DATA M4). The ingredients an
   proof splits it, and from it 𝔞_k, 𝔮₁, q₁, 𝔉_k's terms (ii) and (iv), and 𝔄_k ≥ \|𝔞_k\| + 2\|ω(L̃)\| in the k-norm.
   Then the defect solves: Ξ̃_k by the same Taylor-in-v method as the development, the defects d_k enclosed, and (7.3)
   checked for a chosen X₁.
+- [R-WP-DN1] missing too: x-jets of high enough order. (ii) needs Ξ_j with two tangential derivatives and (iii) needs
+  h|N₁ to order k + 1 = 5, with the angular derivatives of ξ′ from ∂_x^jΥ(g′). The stored rows carry the data to x-order
+  4 and g_u, W_u to order 2, Z and ∂_u b to order 1. The hierarchy needs a development with K ≥ 7 or so.
 
 **Estimate of size (estimated).** The proxy \|D̂_ê₃(g′ − ĝ)\| = 5.7·10⁻⁴⁵ is Ξ₁ without the gauge part. The gauge part
 is D̂_ê₃ of the ξ-terms of G^♯, which needs ∂_uξ, the second transverse jet of the wave map. Its source ∂_uΥ(g′) contains
@@ -289,15 +324,17 @@ that is, on (1, D_A): Ξ₁ ≲ 1.5·10⁻⁴¹, Ξ₂ ≲ 6·10⁻³⁹, Ξ₃ 
 𝔄_k ≤ 1 is an assumption; for Tangherlini at r ≈ 10 the Christoffel symbols in the frame are ~0.1 and K₁ = 0.073.
 The terms (ii), the Ξ_j with j < k differentiated twice along N₁, carry the same x-amplification as §6.2 and are
 assumed of the same order. S-DATA's demand is \|Ξ_k\| ≲ ε^♯μ^(−k/2)/300, about 6·10⁻²⁰ at the p1A set's ε^♯ = 1.88·10⁻¹⁷
-for μ = 1. These estimates sit 21 (k = 1) to 13 (k = 4) decades below it. On the pilot the same estimate gives
-Ξ₄ ~ 2·10⁻¹⁸, which does not meet it. The pilot is a p = 30 double-double run, not a production, so this says only
-that the high-order left-edge jets are the first N₁ quantities to bind when ĝ is coarse.
+for μ = 1. These estimates sit 21 (k = 1) to 13 (k = 4) decades below it. [R-WP-DN1] With the case's μ (10⁻⁵ for
+(1, D_A)) the demand is 2.0·10⁻¹⁷ at k = 1 and 6.3·10⁻¹⁰ at k = 4, and the estimates sit 24 and 23 decades below. On the
+pilot the same estimate gives Ξ₄ ~ 2·10⁻¹⁸. That is above the μ = 1 figure, but meets the k = 4 demand at any case μ
+(6·10⁻¹⁰ to 6·10⁻⁸) by eight decades or more, so the pilot does not show the left-edge jets binding.
 
 **What it costs to build.** Deriving the reduced operator for the eight-function class and its N₁ split by sympy is
 build time (about a day), not CPU. Running it: per node and order, the linear transverse ODEs for the components of h
 should cost one to three times the development (23 CPU-s per node at N = 40). That gives 0.5–1.5 CPU-h per case on 17
-nodes, and 6–20 CPU-h on the 185–256 nodes that a resolved x-cover needs (§7) (estimated). The latter is S-DATA's
-5–25 CPU-h for the N₁ line.
+nodes, and 6–20 CPU-h on the 185–256 nodes that a resolved x-cover needs (§7) (estimated). [R-WP-DN1] Raising the
+x-jet order to K ≈ 7 multiplies the per-node cost by about 2.6 (products scale as K²), so the latter is nearer 15–50
+CPU-h. The latter is S-DATA's 5–25 CPU-h for the N₁ line.
 
 ## 7. Resolution: grid maxima are not maxima over N₁
 
@@ -334,10 +371,17 @@ Y₁ = 5.88·10⁻⁴⁶, ξ₁ by its definition is 2.2·10⁻⁴⁵ and (T) on
   fall to 10⁻⁵⁰ by degree ~130 (estimated). A PROVED tail bound needs g′ on a Bernstein ellipse, that is, the
   development at complex x (acb), which is not built.
 - In v: per development step, ĝ on the step re-expanded as a Taylor polynomial and the difference bounded on the step.
-  This is rigorous apart from the development's own truncation.
-- Cost: 185–256 real nodes × 23 CPU-s ≈ 1.2–1.6 CPU-h per seed, plus the complex-x part (estimated ≈ the same again).
-  At this machine's present load that is 12–17 h of wall time per seed. Prepared, not started: `run_dev.py --seed 1
-  --n 256` is resumable as it stands, and b6 accepts any set of nodes.
+  This is rigorous apart from the development's own truncation. [R-WP-DN1] That truncation can be enclosed by a
+  majorant bound, because every equation after r(v) is linear.
+- [R-WP-DN1] The interpolation argument applies to the field errors (δR, δm, δn, δW, δs and their first derivatives),
+  not to the k̂-norms, which are nonlinear in them and carry frame factors singular at x = ±1 that cancel only
+  analytically. b6 needs a new step that bounds the field errors by interpolation plus tail and evaluates the norms on
+  those balls in a regular form.
+- Cost: 185–256 real nodes × 25.6 CPU-s ≈ 1.3–1.8 CPU-h per seed [R-WP-DN1], plus the complex-x part (estimated
+  0.25–0.5 CPU-h for 30–60 complex boxes on one ellipse [R-WP-DN1]). At this machine's present load that is 12–17 h of
+  wall time per seed. [R-WP-DN1] Prepared, not started: the real-node developments only (`run_dev.py --seed 1 --n 256`
+  is resumable as it stands). The b6 enclosure step, the complex-x tail and the v-remainder are not built, and the run
+  proves nothing by itself.
 
 With every grid maximum multiplied by a factor of ten, (9.1) on (1, D_A) still holds by 40 decades. The resolution
 question bears on what can be labelled PROVED, not on whether (X) and (T) hold.
@@ -368,23 +412,27 @@ CPU seconds, measured by rusage, all jobs single-threaded at nice 19, peak memor
   - `run_case.sh s1S <(1, D*) production out dir> 1S 1 -1.1`
 
   They need only the directory holding the production's `case.txt` (the layouts 2S, 1S are in b6 from def:appc-layouts).
-  Each costs about 35 CPU-s at the present node counts. If a D* production's x-degree exceeds 184, §7 applies with more
+  Each costs about 35 CPU-s at the present node counts. [R-WP-DN1] They run unchanged when run by WP-DN1, whose
+  directories they hard-code. `job.sh` returns 0 whenever a job starts, so a failed b6 does not stop assemble or b7.
+  `S/rwpdn1/code_fix/` has scripts that stop on a failed step and take their directories from their own location
+  (`OUT` overrides). If a D* production's x-degree exceeds 184, §7 applies with more
   force.
 - **The hierarchy Ξ₁…Ξ₄**: waits on the operator derivation of §6.4. Nothing outside WP-DN1 blocks it.
-- **A PROVED enclosure** of ε₀, ε₁, K̄₁ and ξ₁ over N₁: waits on the resolved x-cover of §7, which is prepared and not
-  run.
+- **A PROVED enclosure** of ε₀, ε₁, K̄₁ and ξ₁ over N₁: waits on the resolved x-cover of §7. [R-WP-DN1] Only its
+  real-node developments are prepared.
 - **B8** (δ_w's N₁ part) is not my task. Its N₁ inputs are here: ε₀, ξ′, η_H, the estimates of Ξ_k, and the residual
   jets.
 
 ## 10. Findings against the lemmas, and observations
 
 No lemma as fixed failed a check, and no constant disagreed.
-- thm:tl5-xt (c): 4.996 and 20.9 PROVED in arb (4.9958022, 20.847830).
+- thm:tl5-xt (c): 4.996 and 20.9 PROVED in arb (4.9958022, 20.847830). [R-WP-DN1] 4.996 is PROVED only with the bracket
+  check of `S/rwpdn1/code_fix/b6.py`, not by the selftest as run (§2).
 - lem:tl5-xt-gauge: (a)'s formula equals the definition of K₁, analytically and on every grid point; (c)'s bounds hold
   on the grid (\|g_N⁻¹ − ĝ⁻¹\| ≤ 2ε₀ with equality to first order, and Y₁ below its bound by a factor of 23).
 - lem:tl5-xt-rho (b): agrees with R_u to 10⁻⁶⁵.
 - eq:cone-raychaudhuri, eq:tl5-cip-shift (regular form) and the structure of lem:tl5-cip-jets (b): all agree,
-  symbolically and on every row.
+  identically (R-WP-DN1's `tests/symcheck.py` for the two forms; ricci_sym for the structure) and on every row.
 - LEMMAS D6 (fixed): η_H as written is computed, in both routes.
 
 Findings about the method, each with its evidence:
@@ -395,12 +443,15 @@ Findings about the method, each with its evidence:
    same point (0, 3.5), and ε₁/ε₀ = 362. The transverse derivative of ĝ is a t-derivative at t₀ = −0.99997, the end of
    the first ξ-element, where Chebyshev derivatives are largest (finding 3). On the pilot, where t₀ = −0.90, the
    transverse part is 23 % of ε₁ and ε₁/ε₀ = 37.5. A first ξ-box that started a little left of ξ₀ would lower ε₁ and
-   every transverse jet (estimated).
+   every transverse jet (estimated). [R-WP-DN1] "A little" is about 0.003 in ξ (t₀ ≈ −0.995) for one decade per
+   transverse order. At t₀ = −0.99997 the interior factor N/√(1 − t²) ≈ 12,800 already exceeds N², and no demand needs
+   the change.
 3. **The left-edge jets grow by Chebyshev end effects** (§6.1): a factor of 250–570 per u-order on (1, D_A), where u =
    −10 is the left end of the first ξ-element, against 4–13 on the pilot, where it is interior. For Ξ₄ and Ξ₅ at
    production accuracy this costs 10 decades and is harmless. For a coarse ĝ it is what binds first.
 4. **ε₁ needs ∂_u b′**, which the brief's list for B4 omits; lem:tl5-cip-jets (b) supplies it, and it is built (§3).
-5. **The maxima sit next to v* = 7/2**, where the data are C³ (§4).
+5. **The maxima sit next to v* = 7/2**, where D_A ends inside the second v-box (§4) [R-WP-DN1: not because the data
+   are C³ there].
 
 ## 11. What is left open
 
@@ -457,4 +508,5 @@ The developments: `out/dev_s1_n17/x00…x16.pkl` (seed 1, 17 nodes), `out/dev_s2
 `out/dev_s1_slice/x0…x7.pkl` (the slice), each about 2 MB, with md5s in BINDINGS.tsv. Inputs read: (1, D_A)'s
 `case.txt` md5 a9c98c1523842281c351d7647805a5c0; the pilot's `tab_30_z.pkl` md5 8b1fa491b49e873acbad1f6ab17f2f5a.
 Selftest logs: `out/ricci_sym.log`, `out/ghat_selftest.log`, `out/b6_selftest.log`, `out/dev_selftest.log`,
-`out/b7_selftest.log`. Disk used in `S/wpdn1/`: 76 MB.
+`out/b7_selftest.log`. [R-WP-DN1] `out/b6_selftest.log` was written before the final `b6.py`; rerun on the final file
+it is identical (`S/rwpdn1/repro/out/b6_selftest.log`). Disk used in `S/wpdn1/`: 76 MB.
