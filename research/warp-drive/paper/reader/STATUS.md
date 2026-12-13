@@ -545,7 +545,7 @@ stored upper ends contract per level, child against parent and against the point
 own K₃ pass writes level 1 under its roughly 330 hot leaves, and one planner level on about 20 named leaves under the
 cells that decide E, F and G (about 3.5 CPU-h) closes the rest.
 
-**Running (2026-12-13, 01:51 UTC).** SCOPE-P, a scoping analyst started at 22:45 UTC, handed back at 00:54 UTC
+**Running (2026-12-13, 02:04 UTC).** SCOPE-P, a scoping analyst started at 22:45 UTC, handed back at 00:54 UTC
 (notes/reports/SCOPE-P.md, the reader's fixed copy; notes/reviews/R-SCOPE-P.md: CONFIRMED WITH THE FIXED COPY, 3 M, 6 m,
 7 n, at 01:46 UTC). Its main finding: at level 0 the leaves on either side of the seam between elements (1, 1) and (1,
 2), hot under K₃, set 𝔰₁, carry all of G's rise and, through the one global scale of 𝔲₁ that WPF chooses, all of F's; if
@@ -641,7 +641,11 @@ worker) and the three elements 52,500 to 65,700 (15 to 18 hours on the other), e
 the run stops at level 5 and writes DONE.json then even if hot cells are left, in which case they need a further pass
 before K₃ is read. At 23:23 UTC element (1, 2) was complete, G^ρ ≤ 5.59207 over its 1,296 cells (18,242 CPU-s, no
 refusal), and worker 0 went on to (2, 1); level 0 then stood at 49 of 96 chunks, every one since the fix with no failed
-cell.
+cell. At 01:58 UTC element (2, 1) was complete, G^ρ ≤ 100.323 over its 1,296 cells (16,968 CPU-s, no refusal, PROVED
+about p1A's background), so log₁₀(2𝒢^ρ_21) = 2.3024, 0.115 decade above the float that P-RES2's margins used, where (1,
+1) and (1, 2) stand 0.80 and 0.72 decade above theirs: the element that binds S5's margin may now be (1, 1) or (1, 2);
+WP-I and K3-DEC were told. Worker 0 went on to (2, 2), the last element; level 0 stood at 65 of 96 chunks at 01:57 UTC,
+at 16 to 17 CPU-s per cell.
 
 The runs:
 - The reference rerun s1C_r (layout B, M = 184): 20 of 30 columns done (the twentieth at 10:18 UTC on 2026-12-12, with
