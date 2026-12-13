@@ -677,7 +677,24 @@ WP-I and K3-DEC were told. Worker 0 went on to (2, 2), the last element; level 0
 at 16 to 17 CPU-s per cell. WP-F1 handed back by 04:23 UTC (notes/reports/WP-F1.md, md5 b25e79c6): the W-minimising s_u
 moves with the store (4 on the 46-chunk copy, 0.125 on the 70 complete chunks), so it is chosen per pass on the complete
 store, provisionally 0.125; s_ρ = 2.918·10¹⁰ on the 70 chunks, FLOAT; s_η0 cannot be built, since nothing produces
-C_(0,0), C_(0,0)^h or C_(1,0)(ν). Its reader R-WP-F1 started at 04:23 UTC.
+C_(0,0), C_(0,0)^h or C_(1,0)(ν). Its reader R-WP-F1 started at 04:23 UTC. K3-DEC handed back by 04:25 UTC
+(notes/reports/K3-DEC.md, md5 1fa137f7; its own write was refused, so the report was taken verbatim from its hand-back).
+It recommends B: K₃ is kept under 'thr' (about 21,300, against 6,788.6 on level 0's non-hot cells), and the decision is
+taken at DONE.json by a rule fixed in advance. B passes if the run is complete, and if the chosen front row keeps half a
+decade over the binding element, (2, 2) included, with S_F 0.86 and the M2 term, that is if log₁₀(2𝒢^ρ) at (2, 2) is at
+most 2.77. Otherwise the run is retoleranced at the loosest tolerance, priced at the strip contraction measured on level
+1 (expected about 07:30 to 08:00 UTC). Under B the tail tolerance S5 needs is about −20.8. An incident at 02:21 UTC: one
+of K3-DEC's model scripts ran without a memory cap and grew to 11.5 GB, and the kernel's out-of-memory killer stopped
+p1A worker 1's chunk L0/67 (retried, complete at 02:31:20 UTC), worker 0's 𝒢^Φ at (2, 2) (resumed at batch 19 of 162 and
+running), WP-PROV2's WL2 stub run (lost at level 18 of 21, to be repeated), a WP-I scan and a WP-E2 job (both rerun),
+and K3-DEC's own processes. The reference run and both worker loops survived; p1A lost about 9 CPU-minutes. Every agent
+job now carries a memory cap (ulimit -v), pure-Python models included, and the keep-alive also watches the worker logs
+for killed children. P-CONT handed back by 04:29 UTC: the draft of the continuation statement (proofs/P-CONT.md, md5
+606cabd5, the writer's draft rewrapped) adds thm:tl5-beyond after 87:3615 with a full proof, for the three cases on the
+tilted domain of each region, in the wave gauge, with uniqueness, the D* result restricting to D_A at both seeds, and
+gives old and new text for 12 sites in five files. It is merged only when its markers close, after Appendix C and
+S-DATA's lem:appc-data; one gap is open, that the rate hypothesis of thm:tl5-hfaleph4 has no certificate for the D*
+cases. Its reader R-P-CONT and K3-DEC's reader R-K3-DEC started at 04:30 UTC.
 
 The runs:
 - The reference rerun s1C_r (layout B, M = 184): 20 of 30 columns done (the twentieth at 10:18 UTC on 2026-12-12, with
@@ -861,11 +878,16 @@ nothing left. RIG-LIE2 (notes/reports/RIG-LIE2.md): proved lower bounds of K₃ 
 costs 26–130 core-hours per seed. By the author's decision of 2026-12-05 (notes/DECISIONS.md) the cores go, after
 segment 0, to production segments 1 to 5 and then to the cover, s1C_r keeping its share.
 
-**Next, in order.** PREFLIGHT and PORT-B beside production; then, still beside it, the slab machinery for the face
-integrals and the first-order code with stub letters. Production segments 1 to 5, then the jets pass (the K₃ cover with
-the couplings and 𝒢^Φ); the rates on τ, the first order, the products and face integrals with proved inputs, the
-aggregate and the one re-pin; S5 on the production's elements; the post-processing of s1C_r and the v-strip against the
-target; the D* pilots; the merge of Appendix C; then the rebuild of PAPER.md and the PDF.
+**Next, in order (2026-12-13, 04:29 UTC).** p1A runs to DONE.json: level 0's last chunks, then level 1, where the strip
+contraction is measured, and the K₃ decision by K3-DEC's rule once its reader has confirmed it. After DONE.json, one at
+a time: the couplings pass, WP-GF's Λ_4 module installed with WP-L4, the ℱ pass with the faster module, the per-cell
+inputs pass, and the float budget check; then the run's files go to the checkpoint branch. Beside it the hand-backs now
+running are read and adopted: WP-PROV2, WP-I, WP-E2, WP-DN0, WP-DN1, WP-G1, S-DN, P-CONT, and the readers of WP-F1 and
+K3-DEC. When s1C_r ends (late on 14 December) it runs to its end without its post-processing, and S5 takes its cores on
+the production of (1, D_A). E's enclosures run from about 17 December, after WP-E2's reader. The re-pin of Appendix C
+then goes case by case, (1, D_A) first, with Appendix C's text merged before its numbers; the D* productions follow, p
+chosen after each with one more S5 run per candidate. Last come the 𝒮₀ step, the row constants, B3 and B8, and the
+rebuild of PAPER.md and the PDF.
 
 ## Earlier record (superseded by the section above)
 
