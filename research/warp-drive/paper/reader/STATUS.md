@@ -755,7 +755,15 @@ is not built (its operator needs about a day); estimated, it sits 13 to 21 decad
 as the seed's own value, where R-S-DATA asked for ĝ's; the reader is to settle that. Its reader R-WP-DN1 started at
 05:46 UTC. p1A wrote element (2,2)'s 𝒢^Φ record at 06:14 UTC (𝒢^ρ ≤ 48.6703, 15,305 CPU-s), so all four elements now
 have their records: 10.5557 for (1,1), 5.59207 for (1,2), 100.323 for (2,1) and 48.6703 for (2,2). R-WP-I was told, and
-is to include (2,2)'s ϱ_ij in its figures. Level 0 stood at 87 of 96 chunks.
+is to include (2,2)'s ϱ_ij in its figures. Level 0 stood at 87 of 96 chunks. R-WP-G1 handed back by 06:21 UTC: CONFIRMED
+WITH THE FIXED COPY AND FIXED CODE (2 M, 13 m, 8 n). The fixed copy replaces notes/reports/WP-G1.md (md5 d8a1c514) and
+the review is notes/reviews/R-WP-G1.md (fd45317b); the fixed code is S/rwpg1/code_fix (code.md5 dfd341fe). Its figures
+reproduce bit for bit and the 𝔣 port is a correct transcription, but the selftest never tested the port itself (M1,
+fixed with an exact test), and h_conv drops G's row constants from hbind's bound set (M2, fixed for now on G's side;
+R-WP-PROV2 was asked whether hbind should bind them). The hot letters sit on the blend-strip leaves 'thr' refines. After
+refinement R₀ is estimated at 1.1·10¹⁵ to 7·10¹⁶ per cell, 4.7 to 280 times the record's, so η₀^♯'s middle term stays
+0.7 to 2.5 decades below the record's. It recommends one G run on a copy at DONE.json and a check of η₀^♯ against H's
+budget before keeping K3-DEC's option B; this was passed to R-K3-DEC.
 
 The runs:
 - The reference rerun s1C_r (layout B, M = 184): 20 of 30 columns done (the twentieth at 10:18 UTC on 2026-12-12, with
