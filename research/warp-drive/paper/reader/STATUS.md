@@ -746,6 +746,14 @@ about 34,700 CPU-s, about 5 hours on two cores, prepared in S/wpi/run and not st
 production it costs 83,000–95,000 CPU-s for (2, D*) and 190,000–270,000 for (1, D*), the latter needing about 3 GB and a
 change not built. It reports that p1A's records put 2𝒢^ρ for (1,1) and (1,2) below P-RES2's float factor, not above it
 as the coordinator's message said; the reader is to settle which is right. Its reader R-WP-I started at 05:43 UTC.
+WP-DN1 handed back by 05:44 UTC (notes/reports/WP-DN1.md, md5 d9fbee8d; code S/wpdn1/code, code.md5 74b147b1): the N₁
+side of the data checks, B4 and B6 in full and B7 in part. On (1, D_A), at the grid points, ε₀ = 1.6·10⁻⁴⁷, ε₁ =
+5.9·10⁻⁴⁵ and (9.1)'s left side 1.1·10⁻⁴³ against κ_m = 1/100, so (X) and (T) hold with room of about 40 decades; the
+obligation u⁺ < −1 is proved. None of it is yet proved over N₁: 17 x-nodes cannot resolve ĝ, whose x-degree is 184, so a
+proved enclosure needs a resolved cover (prepared, about 1.6 CPU-h, not started) and a tail bound. The hierarchy Ξ₁…Ξ₄
+is not built (its operator needs about a day); estimated, it sits 13 to 21 decades below S-DATA's budget. It reports K̄₁
+as the seed's own value, where R-S-DATA asked for ĝ's; the reader is to settle that. Its reader R-WP-DN1 started at
+05:46 UTC.
 
 The runs:
 - The reference rerun s1C_r (layout B, M = 184): 20 of 30 columns done (the twentieth at 10:18 UTC on 2026-12-12, with
