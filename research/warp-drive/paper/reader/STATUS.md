@@ -788,7 +788,18 @@ soundly today; the cheapest sound narrowing is an upper end of R per cell in POR
 procedure did not run against WP-PROV2's drun.sh; the reader wrote one that does and tested it end to end (W at the
 choice equal bit for bit). m1: Σ^Π failed closed on every store-served cell, because ϖ′'s lower end rounds to
 −1.5·10⁻³²³; clamped at 0, which is valid since ϖ′ ≥ 0, it holds on every cover cell. s_η0 has no producer, and without
-one η₀^♯ cannot be bounded: at the maxlev 𝔰₁ its third term binds once s_η0 exceeds 8.2 times the stub.
+one η₀^♯ cannot be bounded: at the maxlev 𝔰₁ its third term binds once s_η0 exceeds 8.2 times the stub. The warp session
+answered the scope question at about 07:00 UTC (its item 553; notes/reports/WARP-553.md, md5 04dd859f): its work depends
+on no variant of thm:tl5-beyond, the region −10 ≤ u ≤ −2 at the first seed is enough, the double-null form is not
+needed, and it sets no date. The author then decided (notes/DECISIONS.md, 2026-12-13): thm:tl5-beyond is certified for
+(1, D_A) alone now, in P-CONT's variant A; the D* preparation stops; a second point, (2, D_A) or a heavier third seed on
+D_A after a float pilot, is chosen once (1, D_A) is certified. Chapter 57's two seeds are unchanged. WP-DN0 handed back
+at 07:09 UTC (notes/reports/WP-DN0.md, md5 ed190402; code S/wpdn0/code/, code.md5 ec32b717): on (1, D_A) η₀ ≤ 3.02·10⁻²⁷
+and the D5 sum ≤ 6.5·10⁻⁷¹ + z·2.5·10⁻⁷¹ (computed, interval arithmetic, not yet PROVED), set by its Taylor models'
+truncation rather than by the sources. Its first seed module cut every series at ten terms (a python-flint default),
+fixed in fbed6588. Two findings against the lemmas: the pilot's 𝒢^R and 𝒢^s are about 1.6·10⁻²⁸ to 1.8·10⁻²⁸ on its
+printed integers, not the 10⁻³¹ S-DATA and its reader carried; and D5's remark does not bound ∇̸Φ₄ at the poles without
+the regular variables U2 and U3, which its code uses.
 
 The runs:
 - The reference rerun s1C_r (layout B, M = 184): 20 of 30 columns done (the twentieth at 10:18 UTC on 2026-12-12, with
@@ -972,17 +983,18 @@ nothing left. RIG-LIE2 (notes/reports/RIG-LIE2.md): proved lower bounds of K₃ 
 costs 26–130 core-hours per seed. By the author's decision of 2026-12-05 (notes/DECISIONS.md) the cores go, after
 segment 0, to production segments 1 to 5 and then to the cover, s1C_r keeping its share.
 
-**Next, in order (2026-12-13, 04:29 UTC).** p1A runs to DONE.json: level 0's last chunks, then level 1, where the strip
-contraction is measured, and the K₃ decision by K3-DEC's rule once its reader has confirmed it. After DONE.json, one at
-a time: the couplings pass, WP-GF's Λ_4 module installed with WP-L4, the ℱ pass with the faster module, the per-cell
-inputs pass, and the float budget check; then the run's files go to the checkpoint branch. Beside it the hand-backs now
-running are read and adopted: WP-PROV2, WP-I, WP-E2, WP-DN0, WP-DN1, WP-G1, S-DN, P-CONT, and the readers of WP-F1 and
-K3-DEC. When s1C_r ends (late on 14 December) it runs to its end without its post-processing, and S5 takes its cores on
-the production of (1, D_A). E's enclosures run from about 17 December, after WP-E2's reader. The re-pin of Appendix C
-then goes case by case, (1, D_A) first, with Appendix C's text merged before its numbers; the D* productions follow, p
-chosen after each with one more S5 run per candidate. Last come the 𝒮₀ step, the row constants, B3 and B8, and the
-rebuild of PAPER.md and the PDF. Before H: a producer of s_η0 on N₀ (WP-F2, the S_a constants C_(0,0), C_(0,0)^h and
-C_(1,0)(ν)), with its reader, and the ϖ′ clamp in the provider (coordinator's decision, 2026-12-13).
+**Next, in order (2026-12-13, 07:10 UTC).** p1A runs to DONE.json: level 1, where the strip contraction is measured, and
+the K₃ decision by K3-DEC's rule once its reader has confirmed it. After DONE.json, one at a time: the couplings pass,
+WP-GF's Λ_4 module installed with WP-L4, the ℱ pass with the faster module, the per-cell inputs pass, and the float
+budget check; then the run's files go to the checkpoint branch. Beside it the hand-backs now running are read and
+adopted: the builders WP-E2, WP-DN2, WP-DN3 and WP-F2, WP-DN0's reader, and the readers of WP-PROV2, WP-I and K3-DEC.
+Before H: WP-F2's producer of s_η0 on N₀ (the S_a constants C_(0,0), C_(0,0)^h and C_(1,0)(ν)), with its reader, and the
+ϖ′ clamp in the provider (coordinator's decision, 2026-12-13). When s1C_r ends (late on 14 December) it runs to its end
+without its post-processing, and S5 takes its cores on the production of (1, D_A). E's enclosures run from about 15 to
+17 December, after WP-E2's reader. Then F, G and H at (1, D_A), the re-pin of Appendix C for (1, D_A) with its text
+merged before its numbers, and thm:tl5-beyond merged in P-CONT's variant A (the author's decision of 2026-12-13: (1,
+D_A) alone; no D* work; the second point chosen after (1, D_A) is certified). Last come the 𝒮₀ step, the row constants,
+B3 and B8, and the rebuild of PAPER.md and the PDF.
 
 ## Earlier record (superseded by the section above)
 

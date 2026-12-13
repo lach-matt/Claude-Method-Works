@@ -97,6 +97,33 @@ question, criterion and stop, its result deciding whether the next one runs.
 Asked whether seed 1 on D* should be computed and certified too (under the rule it is a question of cost, not of reach),
 the author: "Yes, include it". So all three cases are certified: seed 1 on D_A and on D*, seed 2 on D*.
 
+## 2026-12-13: the beyond-the-seed theorem at (1, D_A) alone; D* stopped; the second point chosen later
+
+The warp session answered the scope question put to it the same day (its item 553, pushed there in b3e51fea; kept
+verbatim in notes/reports/WARP-553.md). The warp work depends on no variant of thm:tl5-beyond. Its one open step at the
+physical wavelength is the passage through the seed's interior, inside the horizon at u = −1, which neither region
+reaches. The region −10 ≤ u ≤ −2 at the first seed is enough for it, it could use at most part (a) and nothing rests on
+that, the double-null form is not needed, and it sets no date.
+
+The author then asked what a second seed adds, whether a heavier seed nearer the high-frequency limit would show the
+range and the bound of the limit, and why the threshold λ0 of thm:main is not computed. The answers given: a further
+point shows range only, on the region of the theorem. The bound cannot be shown, because λ0 is not evaluated:
+prop:lambda0 bounds it above by 0.0024433 at the numerical point, rem:layer-threshold-size bounds λ_L below 2.71·10⁻¹²,
+and the seeds keep λ = 10 l5 while thm:main fixes l5. Evaluating λ0 would not shorten the certification at the physical
+wavelength, where the waves are not high-frequency on the domain (λ > l5/10).
+
+The author chose:
+
+- **thm:tl5-beyond is certified for (1, D_A) alone now**, in P-CONT's variant A (parts (a) and (b)), and every agent and
+  core goes to (1, D_A);
+- **the D* preparation stops**;
+- **a second point is chosen after (1, D_A) is certified**, from (2, D_A) (the existing second seed on the region D_A)
+  or a heavier third seed on D_A once a float pilot has measured its cost.
+
+Chapter 57's two seeds and everything proved at them are unchanged. Until the second point is chosen this supersedes the
+three cases of 2026-11-27 and the D* clauses of the entries of 2026-11-20 and of the first 2026-12-13 entry below (C7, p
+chosen after each D* production). Evaluating λ0 is a possible later strengthening of thm:main, not part of this work.
+
 ## 2026-12-13: E's enclosures here, no D* references or pilots, the statement on the background, double-null parked
 
 Asked for the decisions the outstanding work needs (SCOPE-W's C7 and C10, notes/reports/SCOPE-W.md; SCOPE-P's budget,
