@@ -779,7 +779,16 @@ WP-DN3 the hierarchy Ξ₁…Ξ₄ by the defect method (the eight-function oper
 development with x-jets to order 7), with an interface between them so that WP-DN2's enclosures replace WP-DN3's grid
 maxima. p1A finished level 0 at 06:48 UTC (96 of 96 chunks): under 'thr' 320 of the 2,880 leaves are hot, with K₃ ≤
 2.60·10⁷ on level 0, and level 1 was written with 2,560 cells (80 chunks, about 7 hours on two workers at level 0's
-rate). The strip contraction is measured on level 1 when its chunks are done.
+rate). The strip contraction is measured on level 1 when its chunks are done. R-WP-F1 handed back at 06:49 UTC: WP-F1
+CONFIRMED WITH THE FIXED COPY AND THE FIXED CODE (2 M, 10 m, 4 n; notes/reports/WP-F1.md md5 cba215db,
+notes/reviews/R-WP-F1.md md5 3e10ab79; fixed code in S/rwpf1/code_fix/, with a new ksharp.py). M1: k₁ of C_((∞,ϱ),ν) was
+built from K_rec^r where the text keeps 𝔨_♯K_rec, so s_ρ came out low by a factor of 1.26 to 1.45. With the text's k₁,
+on cells refined by the corrected constant, s_ρ = 3.586·10¹⁰ (FLOAT), 8.7 times the stub, and the gap cannot be closed
+soundly today; the cheapest sound narrowing is an upper end of R per cell in PORT-B (about 175 CPU-s). M2: the run
+procedure did not run against WP-PROV2's drun.sh; the reader wrote one that does and tested it end to end (W at the
+choice equal bit for bit). m1: Σ^Π failed closed on every store-served cell, because ϖ′'s lower end rounds to
+−1.5·10⁻³²³; clamped at 0, which is valid since ϖ′ ≥ 0, it holds on every cover cell. s_η0 has no producer, and without
+one η₀^♯ cannot be bounded: at the maxlev 𝔰₁ its third term binds once s_η0 exceeds 8.2 times the stub.
 
 The runs:
 - The reference rerun s1C_r (layout B, M = 184): 20 of 30 columns done (the twentieth at 10:18 UTC on 2026-12-12, with
@@ -972,7 +981,8 @@ K3-DEC. When s1C_r ends (late on 14 December) it runs to its end without its pos
 the production of (1, D_A). E's enclosures run from about 17 December, after WP-E2's reader. The re-pin of Appendix C
 then goes case by case, (1, D_A) first, with Appendix C's text merged before its numbers; the D* productions follow, p
 chosen after each with one more S5 run per candidate. Last come the 𝒮₀ step, the row constants, B3 and B8, and the
-rebuild of PAPER.md and the PDF.
+rebuild of PAPER.md and the PDF. Before H: a producer of s_η0 on N₀ (WP-F2, the S_a constants C_(0,0), C_(0,0)^h and
+C_(1,0)(ν)), with its reader, and the ϖ′ clamp in the provider (coordinator's decision, 2026-12-13).
 
 ## Earlier record (superseded by the section above)
 
