@@ -97,6 +97,36 @@ question, criterion and stop, its result deciding whether the next one runs.
 Asked whether seed 1 on D* should be computed and certified too (under the rule it is a question of cost, not of reach),
 the author: "Yes, include it". So all three cases are certified: seed 1 on D_A and on D*, seed 2 on D*.
 
+## 2026-12-13: the edition concludes at its merged text; the open work is indexed
+
+The author wrote, on 2026-12-13 before 07:30 UTC, after the warp session's answer (notes/reports/WARP-553.md) and a
+question on what the timeline assumed (verbatim, its spelling kept):
+
+> "I'm not concerned the work needs to be done. I am though considering what is left to actually do for the warp work.
+> It would seem nothing. So, if we have completed product/paper that meets the commission set forth byvthe warp
+> project, and the commissioned paper is proved, then I think we can determine a coherent and logical place to
+> conclude the paper, redefine the scope if necessary, and then formalize it. And all work including unfinished and
+> other proposed tasks gets indexe and placed in the repo incase we need to revisit or expand on it in an way."
+
+Determined by the coordinator on that instruction (the author may overrule it):
+
+- The commission (../INSTRUCTIONS-N1STAR-AND-HL-RESPONSE.md, item 522) is the counterpart theorem on D_T with N1*. The
+  merged edition proves it (thm:main, Chapter 3) and more. Every chapter is confirmed, no chapter carries a pending
+  marker, and on 2026-12-13 at 07:33 UTC assemble.py --check found 0 problems among 5,511 labels and lint.py --chapters
+  0 hits. The warp work depends on no variant of the beyond-the-seed theorem (WARP-553). So the condition the author set
+  holds.
+- The conclusion point is the merged text. Chapter 57 (chapters/87-ten-l5.md) ends with existence on the seed and a
+  strip, the continuation lemma, the a priori estimates with explicit constants and rem:tl5-beyond, which says why no
+  existence is claimed beyond the strip; the abstract, the introduction and the scope chapter already say exactly this.
+  No change of scope is needed in the mathematics.
+- Appendix C (proofs/P-APPC2.md), the beyond-the-seed theorem (proofs/P-CONT.md), both confirmed and unmerged, and the
+  proved evaluation at (1, D_A) behind them leave the edition and become open work, indexed with how to resume it in
+  OPEN-WORK.md. The decisions of 2026-12-13 below, and those they rest on, are suspended with that work, not withdrawn.
+- At 07:34 UTC six of the seven running agents were asked to stop and hand back their state with notes for resuming; the
+  message to the seventh, WP-E2 (E's enclosures, which the author approved earlier on 2026-12-13), was refused by the
+  session's permission check, and stopping it and the two runs (the jets pass p1A and the reference rerun s1C_r) waits
+  for the author's confirmation.
+
 ## 2026-12-13: the beyond-the-seed theorem at (1, D_A) alone; D* stopped; the second point chosen later
 
 The warp session answered the scope question put to it the same day (its item 553, pushed there in b3e51fea; kept

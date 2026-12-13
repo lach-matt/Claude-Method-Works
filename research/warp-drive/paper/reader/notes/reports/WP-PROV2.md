@@ -1,5 +1,10 @@
 # WP-PROV2: R-WP-PROV's run-plan gaps closed in a new copy of the provider
 
+> **Reader's fixed copy** (R-WP-PROV2, review `S/reader/reviews/R-WP-PROV2.md`, PARTIAL: the review was stopped before
+the fixed code was tested). The text is WP-PROV2's, unchanged except for corrections in square brackets marked
+[R-WP-PROV2 …] beside what they correct. The code they name is in `S/rwpprov2/code_fix/`; the run plan to use is the
+review's §11, which replaces §10 here.
+
 Work ran from 22:46Z on 2026-12-12 to 05:17Z on 2026-12-13 (UTC), when this report was assembled.
 
 **Ground rules held.**
@@ -42,12 +47,18 @@ Work ran from 22:46Z on 2026-12-12 to 05:17Z on 2026-12-13 (UTC), when this repo
     dump. G refuses (exit 3), because SLAB-G's dump is at the old s1.
   - Step 5 now hashes F's W file and step 6's G output exists.
 - **m3.** hbind and h_conv bind F's and G's output files by digest, rc and sha256, require `--input` and `--s1-used`,
-  and bind eps_sharp to ε̄ only under policy delta = eps_bar. Selftests: h_conv 14/14, hbind 37/37.
+  and bind eps_sharp to ε̄ only under policy delta = eps_bar. Selftests: h_conv 14/14, hbind 37/37. [R-WP-PROV2 M1–M4,
+  M6: the binding could be fooled — `--F-base`/`--G-base` with `--store` put the hand value into the row; rows edited
+  after h_conv were bound; a conversion the provider refused still wrote and bound a case with hand K₃; the W label was
+  typed; G's row constants set by rowc.py (consumers.rowc) were bound to nothing (R-WP-G1's M2). Fixed in code_fix
+  (h_conv 103eecff, hbind 78a31760; hbind `--rowc`), untested in that final form.]
 - **m6, m2.** `prov/precheck.py` (15/15) checks DONE.json's complete flag and refine.log's last line before step 1.
-  drun writes only to `out/pass_k/` and never overwrites (8/8). Every plan step has an undo.
+  drun writes only to `out/pass_k/` and never overwrites (8/8). [R-WP-PROV2 m4: a NAME with `..` and an unchecked
+  LOGNAME could write outside; fixed, drun 0cbb06e3, untested.] Every plan step has an undo.
 - **m9.** Chunk engine records are bound. On the p1A copy, c00000–c00023 are v1 (1477e3e6), all residue-free and
   unsuperseded, so they are accepted; c00024–c00044 are gf. No chunk is refused. Damaged copies are refused (provider
-  selftest 90/90).
+  selftest 90/90). [R-WP-PROV2 m2: §19 pins 45 chunks; on a later copy of p1A (85 chunks) it is 89/90 until the pin is
+  `>= 45`.]
 - **m11.** W-L2's ad_wpf through the provider, on the p1A copy in hybrid mode, at `s1_dump.json`: query 11.730099,
   REF step 5 11.714308, deep 11.688213 (all FLOAT). F's W through the provider is 12.321921895471224. W-L2's deep figure
   stands 0.634 decades below F's, against 0.522 on the stub. The final covq query was not reached: at the 7 CPU-s a
@@ -58,10 +69,12 @@ Work ran from 22:46Z on 2026-12-12 to 05:17Z on 2026-12-13 (UTC), when this repo
   child's centre. It was tested on a real level 1, R-WP-D's s1 store, which wpd itself refined and computed: 6/6 with
   one point (226 CPU-s). Median child/parent there runs from 0.36 (Λ₃) to 0.79 (Λ^R_1). The cpl and cpf2 columns are
   tested on synthetic sidecars (6/6), because no store here has a computed level 1 with sidecars.
-- **refine-named** (`prov/refine_named.py`; wpd.py unchanged at 042da6c7). Selftest 21/21. Run live on the pilot: it
-  wrote level 1 through `wpd.write_level` and set DONE.json aside, and wpd's own `next` hands that level out. The
-  pilot's pass 0 had run end to end with the frozen post-passes. The level-1 chunks (about 2,100 CPU-s), their
-  post-passes, the tiling check on the refined pilot and the contraction there were not run (§9, §12).
+- **refine-named** (`prov/refine_named.py`; wpd.py unchanged at 042da6c7). Selftest 21/21. [R-WP-PROV2 m5, m6: a refusal
+  or kill between `write_level` and the rename left the plan beside DONE.json with no log record, a state no command
+  could leave; P5 never compared its snapshot. Fixed: refine_named bf64bf39, untested.] Run live on the pilot: it wrote
+  level 1 through `wpd.write_level` and set DONE.json aside, and wpd's own `next` hands that level out. The pilot's pass
+  0 had run end to end with the frozen post-passes. The level-1 chunks (about 2,100 CPU-s), their post-passes, the
+  tiling check on the refined pilot and the contraction there were not run (§9, §12).
 
 ## 1. Item 1: the copy
 
@@ -114,7 +127,9 @@ In every consumer, `s1file.for_consumer` prints one line, for example:
 The reader refuses:
 - an s1 above the evaluator's HMAX (0.000749989), because the dump's letters do not cover it;
 - a pure store run (`WPPROV_PURE=1`) with no s1 file;
-- a file off its `.sha256`, off its id, for another case, or whose H run does not reproduce.
+- a file off its `.sha256`, off its id, for another case, or whose H run does not reproduce. [R-WP-PROV2 m10: `make-h`
+  recorded `--k3-source` and `--store-digest` and checked neither; the fixed s1file refuses a K₃ below the served K₃ of
+  `--k3-source` and `load_dict` checks it again. n2: a file with no id was refused by a KeyError; now by name.]
 
 **Tests.** `s1file.py selftest`: 19/19 (`prov_p1A2/logs/s1file_selftest.log`).
 
@@ -163,8 +178,12 @@ leaf of its output against the adopted output file, with timings and memory left
 | G_s1h | p1A copy not reached | s1_h_demo | — | refused, exit 3 | — | **refused**: G needs SLAB-G's dump at that s1 (§12) |
 | G_stub | none (stub) | s1_dump | wpp.SF_o | not run | 14.560788566205085 | not run: about 640 CPU-s, and G_p1A already shows the s1 file reproducing G bit for bit |
 
-Labels: every W and S_F value is FLOAT, the label each consumer prints for a hybrid or stub run. A "bit for bit" verdict
-is computed: an exact comparison of binary64s.
+Labels: every W and S_F value is FLOAT, the label each consumer prints for a hybrid or stub run. [R-WP-PROV2 m23
+(R-WP-F1's m1): F_p1A proves Σ^Π on 82.6 % of 24,928 cover cells against 100.0 % on the stub, because ϖ′'s lower end
+arrives from the store as −1.5e-323 and its square root is NaN, so Σ^Π fails closed there. With ϖ′'s lower end clamped
+at 0 (code_fix wpfrun dd45c6a6, the coordinator's decision) Σ^Π should hold on every cell; that run was stopped before
+its result. m11: F's `status` says "through the stub" in store runs too.] A "bit for bit" verdict is computed: an exact
+comparison of binary64s.
 
 **How the moved run is labelled.** F_s1h printed `F s1 used: 6979702996399571/302231454903657293676544 = 2.30939e-08
 (0x1.8cc00bdbcf5d3p-26) from …/s1_h_demo.json [sha256 9413267ba0d19d40, id 588fda120eab5dc2, source h-run, H run
@@ -212,12 +231,18 @@ h_conv:
   default). Each digests file must say `rc 0`, its `before` and `after` must be equal and not moved, `before` must be the
   store digest h_conv reads itself, and the output's sha256 must equal the digests' `output_sha256`.
 - `--F-base` / `--G-base` name a second output. Then the row's W or S_F moves by the difference of the two (in
-  decades), and `moved_by_dec` is recorded.
+  decades), and `moved_by_dec` is recorded. [R-WP-PROV2 M1: with `--store` this put the hand case's value, moved by the
+  difference to an unbound file, into the row, and hbind bound it (F's own output as base: H's row W stayed at the hand
+  log10 11.346 while the set recorded F's 12.322). The fixed h_conv refuses a base with `--store`; the form is for the
+  stub only.]
 - With `--store`, a typed `--W`, `--SF`, `--dW` or `--dSF` is refused. So is a value given both from a file and by hand.
 - `--s1` is required whenever a consumer file is named, and it must equal the s1 each consumer's output records
   (F's `s1_exact`, G's `s1_used.s1`), the base outputs included.
 - The case file gets a `consumers` block: per consumer, the digests path and sha256, the output path and sha256, the
   key, the value and the s1.
+  [R-WP-PROV2 M4: the W and S_F labels were typed (`--W-label`, default FLOAT); the fixed h_conv takes them from the
+  output with `--store` and refuses a typed one that differs. M2: the fixed h_conv also records its arguments in the
+  provider block, so hbind can redo the conversion.]
 
 hbind:
 - With `--store`, `--input F`, `--input G`, `--s1-used F` and `--s1-used G` are all required.
@@ -229,6 +254,8 @@ hbind:
   `targets.eps_sharp_is`.
 - n4: `set_id` is computed with every path field (`path`, `run`, `digests`, `output`, `given`) removed, so it depends
   on content and sha256s only.
+- [R-WP-PROV2 M2: hbind did not compare the case file's rows with what h_conv writes: rows' W edited to 1000 after
+  h_conv were BOUND. The fixed hbind redoes the conversion from the recorded arguments and refuses any difference.]
 
 **Tests.**
 - `h_conv.py selftest`: 14/14 (`prov_p1A2/logs/h_conv_selftest.log`).
@@ -250,7 +277,10 @@ hbind:
   - a case with policy `delta = 1e-40`;
   - binding after the store moved.
 - The controls that must pass did: bound with F and G (store digest, both outputs' sha256 and values in the set), and
-  eps_sharp bound as ε̄ under the default policy.
+  eps_sharp bound as ε̄ under the default policy. [R-WP-PROV2 M3: that set was made on the tB2b pilot, whose provider
+  refuses every row's K₃ and every 𝒢^ρ; h_conv wrote it with the hand K₃ all the same, so the control did not show
+  served values reaching H. The fixed h_conv writes no case file on such a refusal, and the positive controls run on
+  served values through a fixture.]
 
 ## 4. Item 4 (m6 and m2's follow-through)
 
@@ -263,6 +293,9 @@ READY or 1 NOT READY with every reason printed. It checks:
 - every level plan matches its `.sha256`, and DONE's level is the last level;
 - the registered extras include cpl, cpf2 and ax (`--need` changes the list);
 - L4 is enabled (unless `--no-l4`).
+- [R-WP-PROV2 M5, m9: at K3-DEC §7 step 1 it runs as `--need '' --no-l4`; after the post-passes with the defaults. An
+  addq takes no claim, so the fixed precheck also refuses while any process names RUN; and "registered" is not
+  "complete" — the provider's census at step 1 is what shows the sidecars are there.]
 
 The STOP file is reported, not refused, because it is the owner's.
 
@@ -280,7 +313,9 @@ On the real trees: `p1Asnap` is NOT READY (no DONE, no refine.log, no installs: 
 
 **drun (`drun.sh`, 83586c13 → 8343db35).**
 - usage: `drun.sh RUN pass_K/NAME OUTPUT LOGNAME TIMEOUT cmd…`. NAME must have the form `pass_K/…`, and the digests go
-  to `out/pass_K/NAME.{digests,before,after}.json`.
+  to `out/pass_K/NAME.{digests,before,after}.json`. [R-WP-PROV2 m4: the form was tested as a glob prefix, so
+  `pass_1/a/../../escaped` was accepted and wrote into `out/`; LOGNAME was not tested. The fixed drun matches both
+  whole: drun 0cbb06e3, untested. m17: drun's `P` defaults to this directory; set `WPPROV_HOME` on every call.]
 - It refuses (exit 8, nothing run) when any of those, the log or OUTPUT already exists. So a rerun can never overwrite
   an earlier pass's digests or hash an earlier run's output.
 - The rc and missing-output logic of R-WP-PROV's fix is kept.
@@ -326,8 +361,10 @@ The `v1-residue-free` route:
 - every one of its cells has 0 residue neighbours in WP-GF's census `d5_residue.npz`. The census is vendored with its
   md5 (ab1e3bc7) pinned, and it is bound to p1A's level-0 plan by the plan's sha256 (4202f8bf…).
 
-In both routes the chunk's `meta.engine` must equal the run's `config.engine`. Anything else is refused with kind
-`engine`. The other records are bound too:
+In both routes the chunk's `meta.engine` must equal the run's `config.engine`. [R-WP-PROV2 m3: wpd copies config's
+engine record into each chunk's meta, so this shows only that config was not changed under the chunk; what names the
+code that computed it is meta's wpd field.] Anything else is refused with kind `engine`. The other records are bound
+too:
 - Sidecars (cpl, cpf, ax), L4 and C_f records of the production store must carry `gf_md5` 1e5294a6.
 - A gphi record is accepted with WP-GF's `gf` block (gffix 1e5294a6), or without it only for an element whose 𝒢^Φ
   cover has no residue cell in the census. That is element (1,1).
@@ -337,7 +374,7 @@ In both routes the chunk's `meta.engine` must equal the run's `config.engine`. A
 - §1.3 PROVES that every finite value v1 wrote is a valid bound, given TMK's soundness and `phi_jet`'s exact
   constants. The residue only loosens it.
 - §4.3 computes that the fix changes nothing on a cell with no residue neighbour. On p1A's c00000, recomputed whole,
-  41 of 41 stored arrays are bit for bit.
+  41 of 41 stored arrays are bit for bit [R-WP-PROV2 n1: that test is WP-GF §5's].
 
 The rule accepts v1 where both hold: on residue-free level-0 cells, a v1 value is what the fixed engine writes. It
 refuses v1 wherever only §1.3 holds. That covers residue cells, the copies WP-GF moved aside, and any level ≥ 1, where
@@ -357,15 +394,16 @@ prefers it. On p1A as it stands the two readings serve the same chunks.
 
 **What it found about chunks 0–23.**
 - All 24 were written by v1 (wpd.py 1477e3e6) with no `gf_md5`, between 04:51 and 08:47Z on 2026-12-12. Their ids
-  are 0–719, which is the whole of element (1,1): 23 chunks of 32 cells and c00023 with the last 8.
+  are 0–719, which is the whole of element (1,1): 23 chunks of 32 cells and c00023 with the last 8 [R-WP-PROV2 m1: 22
+  chunks of 32 cells and two of 8, c00011 and c00023; 22·32 + 2·8 = 720].
 - WP-GF's census gives element (1,1) 0 residue cells of 720.
 - None is listed in `superseded.tsv`, whose 20 rows are c00024–c00043.
 - Every one's `meta.engine` equals `config.engine`.
 
-So all 24 are accepted under the stricter reading, and WP-GF §4.3's whole-chunk recomputation of c00000 (41 of 41
-arrays bit for bit) is the computed witness for that route. The chunks of element (1,2) now in the store (c00024–c00044)
-are the gf rewrites. The v1 copies they replaced are refused wherever they appear (below). 1477e3e6 is therefore
-accepted for exactly c00000–c00023 and for no other chunk.
+So all 24 are accepted under the stricter reading, and WP-GF §4.3's [R-WP-PROV2 n1: §5's] whole-chunk recomputation of
+c00000 (41 of 41 arrays bit for bit) is the computed witness for that route. The chunks of element (1,2) now in the
+store (c00024–c00044) are the gf rewrites. The v1 copies they replaced are refused wherever they appear (below).
+1477e3e6 is therefore accepted for exactly c00000–c00023 and for no other chunk.
 
 **Damaged copies** (provider selftest §19, 90/90). Each damage is refused with kind `engine`:
 - p1A's superseded v1 copy of c00024 put back with its own `.sha256` (24 residue cells; listed in `superseded.tsv`).
@@ -405,6 +443,8 @@ optional store-bound build cache (53350fa6 → 818db39d):
   `adapters.py`.
 - `WD_PHASE=build` stops after the build.
 - The result records `build_cache` (path, sha256, key and what it is the key of).
+- [R-WP-PROV2 m13: the key leaves out the input files (cover, ζ₀, ζ₁, selections) and the PORT-B modules the build
+  imports; compare the build's sha256 with its record as well.]
 
 `tools/test_patch6.py`: 8/8 (`prov_p1A2/logs/test_patch6.log`).
 - The key is the same for the same inputs, and the same for an identical copy of the store (the digest is of content,
@@ -432,8 +472,9 @@ OUTPUT, with the store digest d37aefc588d0a019 before and after, so `moved: fals
 md5 51071bcb). The process was mine: wdrun2.py under my own drun.sh.
 
 **The figures, through the provider beside the stub.** Every value is FLOAT, the label wpfrun prints for a hybrid run
-(the build log prints `status FLOAT`). The stub column is W-L2 run 1, which equals W-L2's adopted record bit for bit
-(item 2). Both runs read the s1 file `s1_dump.json` and print `W-L2 s1 used: 8586222425339459/73786976294838206464`.
+(the build log prints `status FLOAT`). [R-WP-PROV2 m21: the partial record itself carries no status, s1 or store
+account; the label is the log's.] The stub column is W-L2 run 1, which equals W-L2's adopted record bit for bit (item
+2). Both runs read the s1 file `s1_dump.json` and print `W-L2 s1 used: 8586222425339459/73786976294838206464`.
 
 | W-L2 ad_wpf figure (log10 W) | stub | p1A copy, hybrid | provider − stub | stub − F stub | provider − F p1A |
 |---|---|---|---|---|---|
@@ -457,7 +498,8 @@ The full binary64s through the provider: query 11.73009857048117 (0x1.775cf7ad62
 - F's W rises by 0.393 decades from stub to provider (11.928497971430534 → 12.321921895471224);
 - W-L2's figures rise by 0.256 to 0.311 decades;
 - W-L2's deep query through the provider stands 0.634 decades below F's W through the provider, against 0.522 decades on
-  the stub.
+  the stub. [R-WP-PROV2 m12: the output field `vs_WPF` compares with the hard-coded stub F even in provider runs; this
+  table is right, that field is not.]
 
 All of that is computed, from FLOAT figures. "points" and "nodes" are W-L2's floors: by wdrun2's own definition no finer
 query with this cover and these choices can take W below them, except that the points are a sample. Through the provider
@@ -534,7 +576,9 @@ the point column requires.
 0.3 CPU-s (`logs/contract_selftest_rwpd_s1_nopts.log`).
 
 The figures, over the 8 children of 1 parent. Ratios of stored values are computed. The point columns are FLOAT: the
-point value is the engine's float path at the child's centre, at one child.
+point value is the engine's float path at the child's centre, at one child. [R-WP-PROV2 m19: the point column takes the
+first m cells in plan order; m20: contract.py has no k₃ column and no strip/beside/interior split, so it is not the
+instrument of K3-DEC's decision, which is K3-DEC's own `tools/contraction.py`.]
 
 | letter | child/parent (stored): min / median / max | child/point | parent/point |
 |---|---|---|---|
@@ -642,9 +686,18 @@ directories.
   that is 2.5 to 5 hours. Under the one-job rule it would also have kept the consumer runs of items 2 and 6 off the
   machine. So the run has not been taken past refine-named's level. The level-1 post-passes, the provider's tiling check
   on the refined pilot, and the contraction tool on it follow from that (§12). L4 is enabled for level 0 only
-  (`l4.levels: [0]`), so level 1 has no L4 jobs.
+  (`l4.levels: [0]`), so level 1 has no L4 jobs [R-WP-PROV2 m7: false for wpd 042da6c7 — `next` hands out an L4 job for
+  every chunk of every level present, and a level outside `l4.levels` takes its records from the parents].
 
 ## 10. The run plan, updated (R-WP-PROV §3 with m2–m9 and m11 closed)
+
+[R-WP-PROV2: superseded by the review's §11. Faults of this table: step 1a joins K3-DEC §7 step 1 and the check after
+the post-passes and offers a retol K3-DEC forbids there, with no check that sees an addq (M5); the plan never names
+K3-DEC §7, the post-pass order or the float budget check, and step 4 sits inside the pass (m8); G's row constants are
+bound nowhere (M6); 2b types K₃ (m15); 2c blocks steps 6–9, which wait for SLAB-G and the evaluator's wpp dump at 𝔰₁^Ξ
+(m16); the drun calls do not set `WPPROV_HOME` (m17); 5b's result is bound into nothing (m14); `WPPROV_CASE`'s default
+1A is compared with no consumer's own case (m22; every command sets it); the post-DONE passes and the float budget check
+come before step 1a.]
 
 **Conventions.**
 - `RUN = S/wpdp/runs/p1A` (the owner's live store), `P = S/wpprov2/prov_p1A2` (or wherever it is installed),
@@ -781,7 +834,7 @@ regenerated over every program of the copy: 240 files, the `.py` and `.sh` files
      workers compute the 4 chunks, about 2,100 CPU-s in all (estimated). The worker's timeout of 5,400 s loses at most
      the chunk in hand.
    - `postpass.sh … cpl`, `… cpf2`, `… ax`: the frozen modules' addq on level 1, each to 0 chunks, each checked. There
-     are no L4 jobs at level 1.
+     are no L4 jobs at level 1. [R-WP-PROV2 m7: there are; see §9.]
    - `postpass.sh … checks` (wpd verify, progress);
    - `python3 $W/prov_p1A2/prov/storeprov.py check $W/pilot/pq --expect tB2`: the provider's tiling check on the
      refined store;
