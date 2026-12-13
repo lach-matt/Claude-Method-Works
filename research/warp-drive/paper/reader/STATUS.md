@@ -674,7 +674,10 @@ cell. At 01:58 UTC element (2, 1) was complete, G^ρ ≤ 100.323 over its 1,296 
 about p1A's background), so log₁₀(2𝒢^ρ_21) = 2.3024, 0.115 decade above the float that P-RES2's margins used, where (1,
 1) and (1, 2) stand 0.80 and 0.72 decade above theirs: the element that binds S5's margin may now be (1, 1) or (1, 2);
 WP-I and K3-DEC were told. Worker 0 went on to (2, 2), the last element; level 0 stood at 65 of 96 chunks at 01:57 UTC,
-at 16 to 17 CPU-s per cell.
+at 16 to 17 CPU-s per cell. WP-F1 handed back by 04:23 UTC (notes/reports/WP-F1.md, md5 b25e79c6): the W-minimising s_u
+moves with the store (4 on the 46-chunk copy, 0.125 on the 70 complete chunks), so it is chosen per pass on the complete
+store, provisionally 0.125; s_ρ = 2.918·10¹⁰ on the 70 chunks, FLOAT; s_η0 cannot be built, since nothing produces
+C_(0,0), C_(0,0)^h or C_(1,0)(ν). Its reader R-WP-F1 started at 04:23 UTC.
 
 The runs:
 - The reference rerun s1C_r (layout B, M = 184): 20 of 30 columns done (the twentieth at 10:18 UTC on 2026-12-12, with
