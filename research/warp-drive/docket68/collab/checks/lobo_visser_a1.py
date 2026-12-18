@@ -6,10 +6,11 @@ Four parts, sympy only:
      composite function (no chain-rule rules): the ten transcribed formulas must hold exactly;
   B  their axes, v(t) general, z0' = v, chain rule with the vdot term kept: which components acquire vdot terms;
      B2 the same with z0 = a t^2/2 as a composite function, no chain-rule rules: the vdot terms must agree;
+  E  our axes, F(x - a t^2/2, y, z) with v = a t, against the .wl table plus the Delta T of c906e3c;
   C  the axis map LV (x, y, z) -> ours (y, z, x) applied to the transcribed formulas, divided by 8 pi, against the
      ten entries of `expectedMovingProfileStress` transcribed from the .wl at 610d0cd;
   D  our axes, f = F(x - v t, y, z) as a composite function, the full frame tensor against the same ten entries.
-python3 lobo_visser_a1.py   (exits 1 if A, B2, C or D leaves a nonzero residual)"""
+python3 lobo_visser_a1.py   (exits 1 if A, B2, C, D or E leaves a nonzero residual)"""
 import sys
 import sympy as sp
 
@@ -82,6 +83,8 @@ fz, fzz = sp.diff(fB, z), sp.diff(fB, z, 2)
 chain = {sp.diff(fB, t, 2): -vd*fz + V**2*fzz,            # f = F(x, y, z - z0(t)), z0' = V
          sp.diff(fB, t, x): -V*sp.diff(fB, x, z), sp.diff(fB, t, y): -V*sp.diff(fB, y, z),
          sp.diff(fB, t, z): -V*fzz}
+assert not GB.has(sp.Derivative(V, (t, 2))), "the frame tensor depends on vddot"
+print("B  the general-v(t) frame tensor contains no second derivative of v: True")
 GBc = GB.subs(chain).subs(sp.diff(fB, t), -V*fz)
 assert not GBc.has(sp.Derivative(fB, t)), "a t-derivative of f survived the chain rule"
 d1, d2 = derivs(fB, (x, y, z))
@@ -149,6 +152,23 @@ resD = sp.simplify(TD - wlD)
 print("D  our axes, F(x - v t, y, z) composite, full frame tensor minus the .wl table: zero matrix =",
       resD == sp.zeros(4, 4))
 ok &= resD == sp.zeros(4, 4)
+
+# ---- E: our axes, accelerating composite F(x - a t^2/2, y, z), v = a t, against the .wl table plus Delta T -----------
+# Delta T as committed at c906e3c (`accelerationCorrection`, verify_alcubierre_eulerian_4d.wl), transcribed
+fE = Fn(x - a*t**2/2, y, z)
+TE = frame_einstein(fE, a*t, 1)/(8*pi)
+d1E, d2E = derivs(fE, (x, y, z))
+wlE = wl.subs({fxx: d2E[0, 0], fyy: d2E[1, 1], fzz: d2E[2, 2], fxy: d2E[0, 1], fxz: d2E[0, 2]})
+wlE = wlE.subs({fx_: d1E[0], fy_: d1E[1], fz_: d1E[2]}).subs(ff, fE).subs(v0, a*t)
+dT = sp.Matrix([[0, 0, 0, 0], [0, 0, a*d1E[1]/(16*pi), a*d1E[2]/(16*pi)],
+                [0, a*d1E[1]/(16*pi), -a*d1E[0]/(8*pi), 0], [0, a*d1E[2]/(16*pi), 0, -a*d1E[0]/(8*pi)]])
+resE = sp.simplify(TE - wlE - dT)
+print("E  our axes, F(x - a t^2/2, y, z), v = a t: frame tensor - (.wl table + Delta T) is zero:",
+      resE == sp.zeros(4, 4))
+ok &= resE == sp.zeros(4, 4)
+resE0 = sp.simplify(TE - wlE)
+print("   control, Delta T omitted: residual nonzero at",
+      [(i, j) for i in range(4) for j in range(i, 4) if resE0[i, j] != 0])
 
 print("PASS" if ok else "FAIL")
 sys.exit(0 if ok else 1)
