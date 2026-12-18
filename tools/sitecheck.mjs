@@ -199,7 +199,7 @@ for (const vp of [DESK, PHONE]) scenario('papers', `the reader's edition from th
   ok('Read opens it at its own address on its title block, abstract and contents, one entry for each Part, chapter, appendix and the references',
     f.open && f.hash === '#paper=vaidya' && f.h1 === VD && f.abstract && r.toc === r.contents && r.contents === 73 && r.by === 'Matthew Lach · Independent Researcher · December 2026', { f, toc: r.toc, contents: r.contents, by: r.by });
   ok('no chapter is loaded until one is opened, and the record carries no chapter\'s text', f.loaded.length === 0 && f.injected.length === 0 && r.record < 65536, { loaded: f.loaded, injected: f.injected, record: r.record });
-  ok('its PDF is served, the repository\'s render, and no released copy is claimed', r.pdf === 200 && r.pdfBytes === 20047528 && /the repository's render at/.test(r.note) && !/released copy/.test(r.note), { pdf: r.pdf, pdfBytes: r.pdfBytes });
+  ok('its PDF is served, the repository\'s render, and no released copy is claimed', r.pdf === 200 && r.pdfBytes === 20143726 && /the repository's render at/.test(r.note) && !/released copy/.test(r.note), { pdf: r.pdf, pdfBytes: r.pdfBytes });
   ok('focus on the paper body, and no horizontal scroll', f.active === 'papers-body' && !f.hscroll, f);
   await p.click('.paper-toc a[data-ch="chapter-1"]:not(.toc-part)'); await W(p, 2500);
   const c = await edState(p);

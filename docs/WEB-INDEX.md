@@ -1339,9 +1339,9 @@ everything the site holds of it is regenerated from `PAPER.md` by one command,
   references headings and join to the source byte for byte (`edition_split`, asserted). The record
   carries pandoc's version, the renderer's path, md5 and last commit.
 - **Its PDF** is copied beside its page, `data/papers/vaidya/FIVE-DIMENSIONAL-VAIDYA-READERS-EDITION.pdf`
-  (2,454 pages, 20,047,528 bytes, md5 `1a6341921bcab1e599e2f6065a155931`). No copy was released to
+  (2,461 pages, 20,143,726 bytes, md5 `882a35b269c528babb05eb11e981a4b0`). No copy was released to
   the Prints & Proofs folder, so **the PDF is the repository's render at the commit that last
-  changed it** (`0c1823e4`), the record says so, and no witness is looked for or claimed: neither
+  changed it** (`b116d141`), the record says so, and no witness is looked for or claimed: neither
   the plate nor the page says "matches the released copy".
 - **The guard** passes on every string shipped: the source, the title block and all 61 rendered
   chapters. Three of its terms are this paper's own and are excused only where a narrower pattern

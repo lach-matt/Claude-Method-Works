@@ -1780,7 +1780,7 @@ def _paper_byline(text):
 
 
 # --- a paper read in chapters: the reader's edition -----------------------------------------------
-# The reader's edition of the five-dimensional Vaidya paper is 10.6 MB of text, 2,454 pages in print, where
+# The reader's edition of the five-dimensional Vaidya paper is 10.6 MB of text, 2,461 pages in print, where
 # data/papers.js carried 1.57 MB for the seventeen papers before it. Its record there therefore holds the
 # title block, the abstract and the contents alone, and its text is one script file per chapter under
 # data/papers/<slug>/, loaded when a reader opens that chapter by the protocol the rest of data/ uses (a
@@ -6024,7 +6024,7 @@ def selftest(warp_root=WARP_ROOT):
         check("papers: its PDF is the file beside its page, the repository's render at the commit that last changed it, and no witness is claimed",
               (vd_full["pdf"]["file"], vd_full["pdf"]["bytes"], vd_full["pdf"]["md5"], vd_pmd5, vd_full["pdf"]["commit"], "witness" in vd_full["pdf"],
                vd_full["pdf"]["release"].startswith("the repository's render, at the commit that last changed it")),
-              ("papers/vaidya/FIVE-DIMENSIONAL-VAIDYA-READERS-EDITION.pdf", 20047528, "1a6341921bcab1e599e2f6065a155931", "1a6341921bcab1e599e2f6065a155931",
+              ("papers/vaidya/FIVE-DIMENSIONAL-VAIDYA-READERS-EDITION.pdf", 20143726, "882a35b269c528babb05eb11e981a4b0", "882a35b269c528babb05eb11e981a4b0",
                _git_last_commit(vd_pdf), False, True))
         vd_own = RESEARCH_PAPERS[vd_src]["own_terms"]
         check("papers: its card says what the text is -- the reader's edition as assembled -- and not that the author wrote it so",
