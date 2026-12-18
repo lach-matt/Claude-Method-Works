@@ -195,7 +195,7 @@ the adopt path only. Everything else here is checked by an instrument's own `--s
 test file — **except the site's behaviour in a browser**, which no selftest can press a button on:
 `tools/sitecheck.mjs` (Node and Playwright with Chromium, both in this environment; not stdlib) opens
 `public/` at the site's own address in headless Chromium and clicks through the Papers dialog, the
-cite addresses, history and focus, and the solver suite as a reader uses it, each caveat repair where a reader meets it, and the papers' plain pages with scripting off — 38 scenarios, 213 checks, about eight minutes. `--target worktree`
+cite addresses, history and focus, and the solver suite as a reader uses it, each caveat repair where a reader meets it, and the papers' plain pages with scripting off, the reader's edition's with it on — 44 scenarios, 274 checks, about ten minutes. `--target worktree`
 (default) serves this checkout, `--target commit` the deployed `main` held against the copy GitHub
 serves, `--target live` the network where the proxy allows it. **Run it after any change to
 `public/script.js`'s routing, the papers' render or the solver suite.** See `docs/SITECHECK.md`.
