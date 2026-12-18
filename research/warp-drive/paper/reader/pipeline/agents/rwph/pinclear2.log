@@ -1,0 +1,5 @@
+('all', False) (0.0001527918988502289, '2DA_cr1.json', 'th0.5', 'rho')
+('all', True) (0.0001577870088229357, '1DA_cr0.1.json', 'th0.8125', 'rho')
+('pick', False) (0.0005290421396466909, '1DA_cr1.json', 'th0.625', 'f')
+('pick', True) (0.0008081715552772162, '1Ds_cr0.1.json', 'th0.75', 'f')
+[cpu] rc 0 user 0.17 sys 0.00 cpu 0.18 s; maxrss 17 MB; VmHWM polled 17 MB; wall 1.6 s

@@ -1,0 +1,17 @@
+RR11-M1      26-s07-energy.md         occ(orig)=1 occ(seq)=1 long=[] refs=[] unresolved=[] forbidden=[] OK
+RR11-M1      26-s07-energy.md         occ(orig)=1 occ(seq)=1 long=[] refs=['eq:ii-b-7-4'] unresolved=[] forbidden=[] OK
+RR11-M1      26-s07-energy.md         occ(orig)=1 occ(seq)=1 long=[] refs=[] unresolved=[] forbidden=[] OK
+RR11-m1      26-s07-energy.md         occ(orig)=1 occ(seq)=1 long=[] refs=[] unresolved=[] forbidden=[] OK
+RR11-m2      26-s07-energy.md         occ(orig)=1 occ(seq)=1 long=[] refs=[] unresolved=[] forbidden=[] OK
+RR11-m3      26-s07-energy.md         occ(orig)=1 occ(seq)=1 long=[] refs=['lem:ii-e-1-2', 'lem:ii-e-1-2'] unresolved=[] forbidden=[] OK
+RR11-n1      26-s07-energy.md         occ(orig)=1 occ(seq)=1 long=[] refs=['prop:ii-d-3-6'] unresolved=[] forbidden=[] OK
+RR11-r2-1    26-s07-energy.md         occ(orig)=1 occ(seq)=1 long=[] refs=[] unresolved=[] forbidden=[] OK
+8 patches, 0 bad
+--- assemble.py --check: unpatched exit 0, patched exit 0
+   patched: labels 5511, computations cited 0, problems 0
+   lines only in the patched run: 0; only in the unpatched run: 0
+--- lint.py --chapters: unpatched exit 0, patched exit 0
+   patched: chapters: 62 file(s), 5511 label(s) defined, 0 hit(s)
+   lines only in the patched run: 0; only in the unpatched run: 0
+patched copy kept at /tmp/claude-0/s/973586964190/scratchpad/fullread/R2-D/tmp/RR11
+EXIT 0 (89 s)

@@ -1,0 +1,45 @@
+R(e4,A)e4 0 0
+tr R(C,A)e4 0 0
+R(e3,A)e3 0 0
+tr R(C,A)e3 0 0
+R(e4,A)e4 1 0
+tr R(C,A)e4 1 0
+R(e3,A)e3 1 0
+tr R(C,A)e3 1 0
+R(e4,A)e4 2 0
+tr R(C,A)e4 2 0
+R(e3,A)e3 2 0
+tr R(C,A)e3 2 0
+th4 R(e4,A)B (0, 0) 0
+th3 R(e3,A)B (0, 0) 0
+tr R(C,A)B (0, 0) 0
+th4 R(e4,A)B (0, 1) 0
+th3 R(e3,A)B (0, 1) 0
+tr R(C,A)B (0, 1) 0
+th4 R(e4,A)B (0, 2) 0
+th3 R(e3,A)B (0, 2) 0
+tr R(C,A)B (0, 2) 0
+th4 R(e4,A)B (1, 0) 0
+th3 R(e3,A)B (1, 0) 0
+tr R(C,A)B (1, 0) 0
+th4 R(e4,A)B (1, 1) 0
+th3 R(e3,A)B (1, 1) 0
+tr R(C,A)B (1, 1) 0
+th4 R(e4,A)B (1, 2) 0
+th3 R(e3,A)B (1, 2) 0
+tr R(C,A)B (1, 2) 0
+th4 R(e4,A)B (2, 0) 0
+th3 R(e3,A)B (2, 0) 0
+tr R(C,A)B (2, 0) 0
+th4 R(e4,A)B (2, 1) 0
+th3 R(e3,A)B (2, 1) 0
+tr R(C,A)B (2, 1) 0
+th4 R(e4,A)B (2, 2) 0
+th3 R(e3,A)B (2, 2) 0
+tr R(C,A)B (2, 2) 0
+th4 R(e4,e3)e4 0 0
+tr R(C,e3)e4 0 0
+
+real	2m47.016s
+user	2m18.897s
+sys	0m0.508s

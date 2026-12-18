@@ -1,0 +1,12 @@
+1A kelley d1 r 0 rows   83999 | LP bound 20.28397 | rate pairs (float): max lam 1.024371, 321 cells > 1 | cpu 56 VmHWM 256
+1A kelley d1 r 1 rows   84320 | LP bound 20.40929 | rate pairs (float): max lam 1.002230, 89 cells > 1 | cpu 62 VmHWM 260
+1A kelley d1 r 2 rows   84409 | LP bound 20.41630 | rate pairs (float): max lam 1.000524, 64 cells > 1 | cpu 68 VmHWM 262
+1A kelley d1 r 3 rows   84473 | LP bound 20.42019 | rate pairs (float): max lam 1.000048, 60 cells > 1 | cpu 73 VmHWM 262
+1A kelley d1 final: 3233 cells, scale 1.000048, R2 max lam 1.000000, 0 fail | Phi 9.8007 + 10.6205 = 20.4212 | LP bound 20.42019 (round 0 20.28397), objective 20.42118, gap 0.0048 % | cpu {'rays': 49.9, 'lp': 8.4, 'cuts': 14.4, 'test': 8.7} VmHWM 262
+kelley round 0 = the tangent bound of r1ca --outer (20.28397) PASS  20.283966
+kelley: LP bounds nondecreasing over the rounds            PASS  20.28397 20.40929 20.41630 20.42019
+kelley: the final rates pass R2 on every cell              PASS  max lam 0.999999900, 3233 cells
+kelley: objective >= LP bound (the gap is >= 0)            PASS  obj 20.42118 bound 20.42019 gap 0.0048 %
+negative control: those rates scaled below the LP bound fail R2 PASS  max lam 1.0010, 95 cells
+    (kelley d1 Phi 20.42118 against WPE R1c d1 21.04291)
+5 of 5 PASS, cpu 86.3 s, VmHWM 262 MB

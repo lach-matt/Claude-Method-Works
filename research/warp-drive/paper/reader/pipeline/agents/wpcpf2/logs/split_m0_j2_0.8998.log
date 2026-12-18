@@ -1,0 +1,21 @@
+2026-12-12T15:21:59Z start (11351 MB available): python3 vm.py scripts/splitmeas.py pilot/tB2b res/split_m0_j2_0.8998.json 0 -0.999,-0.048,0.999 1,1;4,1 0.7442 5 9 0.8998
+x -0.9990 (1,1) cpu 4.6  F_0_p 0.979%  F_0_m 0.053%  F_0_par 0.190%  F_0_0 0.175%  FD_0 0.301%
+x -0.9990 (4,1) cpu 10.6  F_0_p 0.908%  F_0_m 0.052%  F_0_par 0.192%  F_0_0 0.146%  FD_0 0.183%
+x -0.0480 (1,1) cpu 5.2  F_0_p 0.064%  F_0_m 0.000%  F_0_par 0.019%  F_0_0 0.015%  FD_0 0.022%
+x -0.0480 (4,1) cpu 12.2  F_0_p 0.009%  F_0_m 0.000%  F_0_par 0.003%  F_0_0 0.004%  FD_0 0.004%
+x 0.9990 (1,1) cpu 5.1  F_0_p 0.445%  F_0_m 0.015%  F_0_par 0.273%  F_0_0 0.186%  FD_0 0.262%
+x 0.9990 (4,1) cpu 11.2  F_0_p 0.406%  F_0_m 0.009%  F_0_par 0.265%  F_0_0 0.140%  FD_0 0.246%
+done
+[vm] ball      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/ball.py
+[vm] tmk       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/tmk.py
+[vm] bjet      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/bjet.py
+[vm] cells     /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/cells.py
+[vm] cells3    /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/cells3.py
+[vm] che       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/che.py
+[vm] letters   /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/letters.py
+[vm] prodbg    /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/prodbg.py
+[vm] cpl       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/cpl.py
+[vm] cpf       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/cpf.py
+[vm] cpfp      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/cpfp.py
+[vm] VmHWM 274760 kB, CPU 106.6 s
+2026-12-12T15:24:20Z end rc=0

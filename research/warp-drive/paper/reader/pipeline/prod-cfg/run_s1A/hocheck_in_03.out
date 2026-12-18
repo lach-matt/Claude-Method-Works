@@ -1,0 +1,5 @@
+file sha256 22bd8bb4ff65b194fc2fcc45a7eb7a9f8ac95582707ec785763e9bffd252b0ba: matches .sha256
+header: case e725aa99f65f83b33d2b6c4a37959f6fbbbc1eb420905c6a7e4b46acfb963d13 seg 3 col 30 nr 30 pv 39 M 184 digest e6ad772d222d0d93e5e4d76b8d5472c3606ff624bd404cd923bf10ad33b71ebe
+integers: 888000 parsed, 0 trailing bytes
+canonical string sha256 e6ad772d222d0d93e5e4d76b8d5472c3606ff624bd404cd923bf10ad33b71ebe: equals the header digest
+ALL CHECKS PASS

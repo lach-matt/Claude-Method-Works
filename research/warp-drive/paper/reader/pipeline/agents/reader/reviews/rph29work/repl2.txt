@@ -1,0 +1,28 @@
+**Lemma {#lem:tl5-wg-nullfn}** (Null functions near N.) Let G be a smooth Lorentzian metric on an open set 𝒱 ⊂ 𝒪̂, and
+q ∈ 𝒱 ∩ N₁ with v(q) < v*. Suppose that the tangent spaces of N₁ ∩ 𝒱 are degenerate for G with kernel spanned by ∂_v,
+and that du(V) ≥ 0 for every future directed G-causal vector V at points of N₁ ∩ 𝒱. Then there are an open
+neighbourhood U ⊂ 𝒱 of q that is a coordinate box (u(q) − a, u(q) + a) × (v(q) − a, v(q) + a) × U′, U′ open in S³, and
+a smooth function ũ on U with G⁻¹(dũ, dũ) = 0, ∂_uũ > 0, ũ = −10 on U ∩ N₁ and dũ(V) ≥ 0 for every future directed
+G-causal V on U; so ũ does not increase along past directed G-causal curves in U, {ũ < −10} is a past set in U, and on
+U ∩ {v ≥ 1/2} the sign of ũ + 10 is that of u + 10. If v(q) > 1/2, U may be taken in {v > 1/2}, and then
+{ũ < −10} = U ∩ {u < −10} and {ũ = −10} = U ∩ N₁. Likewise, let q ∈ 𝒱 ∩ N₀⁺ with u(q) < u⁺, let the tangent spaces of
+N₀⁺ ∩ 𝒱 be degenerate for G with kernel spanned by a vector field e with du(e) = 1, and let dv(V) ≥ 0 for every future
+directed G-causal V at points of N₀⁺ ∩ 𝒱. Then there are such a box U and a smooth function ṽ on U with
+G⁻¹(dṽ, dṽ) = 0, ∂_vṽ > 0, ṽ = 1/2 on U ∩ N₀⁺ and dṽ(V) ≥ 0 for every future directed G-causal V on U; so
+{ṽ < 1/2} is a past set in U, and on U ∩ {u ≥ −10} the sign of ṽ − 1/2 is that of v − 1/2. If u(q) > −10, U may be
+taken in {u > −10}, and then {ṽ < 1/2} = U ∩ {v < 1/2} and {ṽ = 1/2} = U ∩ N₀⁺.
+---
+**Remark {#rem:tl5-wg-continuation}** (Use in the continuation argument.) The proof of [[lem:tl5-continuation]] uses of
+the regions D_s only that they increase with s, that a solution on D_s restricts to solutions on D_σ, σ < s, that
+D_(s̄) is the closure of ⋃_(s<s̄) D_s and a smooth function on that union whose derivatives of every order are bounded
+extends smoothly to D_(s̄), that the conditions defining a solution pass to such limits, and (F1)–(F3). The regions
+D^κ_s and the solutions of the reduced problem have these properties, the tilt |g⁻¹ − ĝ⁻¹| ≤ κ_m being a closed
+condition, and [[thm:tl5-wg]] supplies (F1)–(F3), with the strict tilt in (F3_W) as an extra hypothesis that an a priori
+---
+future directed null at p, and du(V) ≥ 0 for every future directed g-causal vector V at p. Likewise, if p ∈ X lies on
+{v = 1/2} and the tangent space of {v = 1/2} at p is degenerate for g with kernel spanned by a vector e with
+du(e) = 1, then e is future directed null at p and dv(V) ≥ 0 for every future directed g-causal V at p.
+---
+1/(8Ω̂²) and ĝ^(uv) = −1/(2Ω̂²), λ < 0. For future directed causal V, g(∂_v, V) ≤ 0, so du(V) = λ g(∂_v, V) ≥ 0. At
+a point of {v = 1/2} the same argument with e, for which dτ₂(e) = κ > 0, with g⁻¹(dv) = g^(uv) e and dv(V) =
+g^(uv) g(e, V), gives the second statement.

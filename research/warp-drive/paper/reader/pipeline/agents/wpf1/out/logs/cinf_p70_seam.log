@@ -1,0 +1,49 @@
+start 2026-12-13T03:50:32Z avail 9149MB: python3 cinf.py store /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpf1/out/wscan_p70_seam_cells.npz /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpf1/out/cinf_p70_seam
+{
+ "s_rho": 28386496025.060005,
+ "s_rho_log": 24.069179376956015,
+ "s_rho_over_stub": 6.908135082059981,
+ "n_cells": 1744,
+ "finite": 1744,
+ "T_nu": 6.078222484422963,
+ "k2z": 9.197631540248933,
+ "x_z": 0.2,
+ "s1": 0.00011636501258745998,
+ "C1rho_max": 247.07493594925657,
+ "k1_range": [
+  1.8427865124420777,
+  6.393609853489467
+ ],
+ "lead_k1_term": 1.0,
+ "s_rho_at": {
+  "box": [
+   [
+    -0.09969055652618408,
+    -0.08443105220794678
+   ],
+   [
+    0.1875,
+    0.21875
+   ],
+   [
+    -0.09375,
+    -0.0625
+   ]
+  ],
+  "C1rho": 148.282474229936,
+  "k1": 6.29276614091458,
+  "Kr": 1.5565758596387451,
+  "CrL2": 0.0013124619851991677,
+  "I": 60787.25041565838
+ },
+ "labels": {
+  "s1": "FLOAT: the dump's k_s1",
+  "x^z": "FLOAT: the evaluator's design x (k_xl)",
+  "fx": "FLOAT: 1/(1 - x^psi_q), the dump x_fx (as F)",
+  "q1": "FLOAT: max over the dump nodes (w_q1); the store holds no q1 (87:4486)",
+  "R^3": "FLOAT: max over the dump nodes (w_R)^3; PORT-B keeps no upper end of R",
+  "zp, r_sharp": "the provider table (supbb proved bounds), from the cells file"
+ }
+}
+CPURUN rc 0 cpu_user 0.3 cpu_sys 0.1 wall 3.1 maxrss_MB 111
+end 2026-12-13T03:50:36Z rc 0

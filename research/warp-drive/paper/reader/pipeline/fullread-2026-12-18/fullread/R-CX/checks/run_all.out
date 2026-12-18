@@ -1,0 +1,109 @@
+#### gap_spheres.py
+PASS A1 div(nu) = -(h2/N^3 + h1/(r N)) for profile r**4/7 + r**2/3
+PASS A1 div(nu) = -(h2/N^3 + h1/(r N)) for profile sin(r)**2/2
+PASS A1 div(nu) = -(h2/N^3 + h1/(r N)) for profile log(r**2 + 1)
+PASS A1n negative control: -(h2/N^3 - h1/(r N)) fails
+PASS A2 E_L = q^3 (no second derivative left)
+PASS A3 sphere cap solves (r h1)' = G with H = -2/R
+PASS A3n negative control: H = +2/R does not solve it
+PASS A4 mean curvature of the cap is -2/R
+PASS B1 d phi/dR = 1 - R/sqrt(R^2-r^2) < 0
+PASS B2 exact phi_a(24) = 4, phi_b(24) = 2
+PASS B3 x = (3, 24) lies in Omega_U = {z < phi_a(r)}
+PASS B4 its level set meets the axis at c = 1 > z_B = 0, outside Omega_U
+PASS B5 the level set crosses B_U at one radius r_c in (0, 24)
+     r_c = 7*sqrt(13871)/48 = 17.175551402275917099
+PASS B6 the leaf of U through x stays in Omega_U (it is phi_a - 1)
+PASS B7 negative control: R_a >= R_b leaves no sliver
+PASS B8 R_a < R_b: sliver of positive width at every radius tested
+PASS B9 width = (1/(2R_a) - 1/(2R_b)) r^2 + O(r^4)
+     e = 0.0     axis point of the arc of U' = 1.0, sigma[U'](x) - sigma_u(x) = -1.79653e-23
+     e = 0.002   axis point of the arc of U' = 1.25910983997, sigma[U'](x) - sigma_u(x) = -0.00112022
+     e = 0.004   axis point of the arc of U' = 1.53053762073, sigma[U'](x) - sigma_u(x) = -0.00240803
+     e = -0.002  axis point of the arc of U' = 0.76011712042, sigma[U'](x) - sigma_u(x) = 0.00091781
+PASS C1 e = 0: the arc of U' is the level set (axis point 1) and sigma[U'] = sigma_u
+PASS C2 e != 0: same data on Omega_U, sigma[U'](x) != sigma_u(x)
+PASS C3 the discrepancy grows with e (not bounded by data on Omega_U)
+PASS C4 and changes sign with e
+0 checks failed
+#### slope_identity.py
+PASS A1 (r q)' = G(r,h,h') - G'(r,h,w) - r S_z q, generic polynomial S (deg 3) and h (deg 4)
+PASS A2 negative control: + r S_z q fails
+PASS B1 the level sets of u solve the leaf equation of U' with H = H_V (PDE holds)
+PASS B1b the model has S_z != 0
+PASS B1n negative control: H_V + 1/10 violates the PDE
+     max |(h' - S(r,h)) - q| over the run = 7.0188e-18
+PASS B2 the q-equation integrates to h' - S(r, h) (identity holds along a real U-leaf)
+     with G'(r,h,h') in place of G'(r,h,w): max |(h' - S(r,h)) - q| = 0.0025849
+PASS A3 negative control: G'(r,h,h') in place of G'(r,h,w) breaks the identity
+     sup|A| = 0.70119  sup|q|/r = 0.041558  Gronwall bound = 0.073163
+PASS B3a |sigma_U - sigma_u| <= |d| + 2|q|/r at every sample
+PASS B3b |q|/r <= sup|d| N^3/(2 - sup|A|) at every sample (sup|A| < 2)
+     shear difference at r = 0.4: d0 = 0.0078639216 , d0/2 = 0.0039522666 , ratio = 1.9897245
+PASS B3c the shear difference is linear in d to first order (ratio within 2 +- 0.05)
+PASS B3d d = 0: the U-leaf is the level set (q = 0 throughout)
+PASS B4 negative control: q(0) != 0 gives |q|/r far above the Gronwall bound near the axis
+0 checks failed
+#### constants_order.py
+PASS order exists: u0, (M,c), r_1, delta_B, C_L, K_B, r_B, zeta, L, delta1, delta_*, partition, eps, N_cover, C_gronwall
+PASS negative control delta1 <- delta_* detected (cycle: delta1 <- delta_* <- delta1)
+PASS negative control zeta <- delta_* detected (cycle: zeta <- delta_* <- delta1 <- zeta)
+PASS negative control L <- eps detected (cycle: L <- eps <- delta_* <- L)
+PASS negative control r_B <- eps detected (cycle: r_B <- eps <- delta_* <- delta1 <- zeta <- r_B)
+0 checks failed
+#### build_final.py
+wrote /tmp/claude-0/s/973586964190/scratchpad/fullread/R-CX/patches.final.json (8 entries); RR45-M1 new: 50 lines, 5805 chars (C-X: 5424 chars)
+entries 2-7 identical to C-X; entry 8 (Chapter 52):
+which a boundary B is adapted vanishing on the sets 𝒰_(r_B), r_B ≤ δ_B ≤ δ/4, about the points where B meets an axis,
+and the cut-off of that family equal to 1 near the set 𝒦̊_B of that step; here the sets 𝒱_B of [[def:class-adapted]] are
+taken within δ of the axes and δ_B ≤ δ/4 for the δ of (V2), which that definition allows, as it fixes both only by
+conditions of smallness. The cut-offs of the labels, the ζ′_A, vanish within δ of the axes, so they meet this, no
+boundary being adapted to a label, and those of the pair meet it by the packet hypothesis, as in [[cor:class-two-dust]].
+#### check_patches.py (R-CX set)
+PASS 8 entries, house rules
+PASS negative control fires: a line of 121 characters
+PASS negative control fires: a wrapped line starting with "="
+PASS negative control fires: a wrapped line starting with "3."
+PASS negative control fires: a file name
+PASS negative control fires: a program word
+PASS negative control fires: an undefined label
+PASS negative control fires: an old string that does not occur
+PASS negative control fires: an old string that occurs twice
+0 checks failed
+#### check_patches.py (C-X set, for comparison)
+0 checks failed
+#### run_final.sh
+== base: C-X's set (merge as run.sh) ==
+# 75 lists, 366 applied, 0 conflicts, 2 skipped ids; new lines >120: []
+7
+labels 5511, computations cited 0, problems 0
+assemble rc=0
+chapters: 62 file(s), 5511 label(s) defined, 0 hit(s)
+lint rc=0
+== final: R-CX's set ==
+# 75 lists, 367 applied, 0 conflicts, 2 skipped ids; new lines >120: []
+APPLIED	RR45	RR45-M1	81-class-system.md
+APPLIED	RR45	RR45-M1-s6	81-class-system.md
+APPLIED	RR45	RR45-m1	81-class-system.md
+APPLIED	RR45	RR45-m2	81-class-system.md
+APPLIED	RR45	RR45-n1	81-class-system.md
+APPLIED	RR45	RR45-n2	81-class-system.md
+APPLIED	RR45	RR45-r2-1	83-localised-data.md
+APPLIED	RR45	RR45-RCX-n5	82-vlasov.md
+0
+labels 5511, computations cited 0, problems 0
+assemble rc=0
+chapters: 62 file(s), 5511 label(s) defined, 0 hit(s)
+lint rc=0
+== the two merges differ only in chapters 81 and 82 ==
+Files /tmp/claude-0/s/973586964190/scratchpad/fullread/R-CX/base2/81-class-system.md and /tmp/claude-0/s/973586964190/scratchpad/fullread/R-CX/final/81-class-system.md differ
+Files /tmp/claude-0/s/973586964190/scratchpad/fullread/R-CX/base2/82-vlasov.md and /tmp/claude-0/s/973586964190/scratchpad/fullread/R-CX/final/82-vlasov.md differ
+== base2 equals the base built earlier by merge/run.sh ==
+identical
+#### compose_check.py
+PASS every entry of RR45, RR48, RR49, RR51, R2-V xunit and R-W-RR49 survives intact (367 applied entries checked, 0 rewritten later by a chained repair)
+PASS all 8 RR45 entries applied (8)
+PASS no other entry rewrites or repeats a line of RR45's new text 
+PASS negative control: a planted entry rewriting a line of RR45-M1 is detected
+0 checks failed
+#### overall rc=0

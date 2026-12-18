@@ -1,0 +1,26 @@
+*The small-data theorem.* [[pending:civp-tier1-theorem]] is used for comparison, in the first paragraph of this
+section, in [[rem:civp-large-domain]] and in [[rem:civp-large-beyond]]; its local construction, which the proof of
+[[prop:civp-large-corner]] modifies, is stated before that proposition. What the comparison uses is the following
+statement: for the cone data that [[prop:loc-cones]] and its analogue on 𝒞_in produce from free data near the
+background's, which are cone data in the sense of [[def:civp-large-data]] with Ω the background's on both cones, there
+is a class solution in the gauge [[eq:loc-double-null]] on the explicit past set {uv ≤ δ_*²} ∩ Q1, times S³, that
+induces the data and equals (g0, q̊_in, q̊_out) at the points with ϑ ∉ [η′, π/2 − η′] for some η′ > 0; it comes with
+an estimate of the solution, and its uniqueness is stated near the background only.
+----
+background's outside a compact subset of [0, u_1] × (ϑ_a, ϑ_b), with b = 0, Ω the background's on 𝒞_in and ∂_uϕ the
+background's at S, the constraint Ric(∂_u, ∂_u) = q_out determines γ_ϑ, A_c, A_s on every generator on which e^ϕ stays
+positive, and the result is the background's at every ϑ outside the band. No step of the proof of [[thm:civp-large]]
+uses it, the theorem taking cone data as given. Data with q_in = q_out = 0 are vacuum data.
+----
+with b = 0 on N_i; densities q_in, q_out ≥ 0; no smallness of the data; and σ depending only on the bound Λ, the
+margin κ, m and the background on a neighbourhood of Q1 × S³, uniformly in the corner and in the lengths of the edges.
+----
+of [[sec:two-dust-background]] with the explicit characteristic data of [[sec:bg-data]], and data are taken on its
+slice Σ_τ0, τ0 = −0.68, on a slice bent from it, or on the two null cones through its corner sphere.
+----
+the gauge among solutions that equal the background near the axes; δ depends on the data, and a neighbourhood is
+explicit only for data near the background's ([[thm:civp-large]], [[pending:civp-tier1-theorem]]). Developments of
+cone data that differ from the background's near an axis are not established.
+----
+q_in at the point of {u = 0} on its integral curve, which is the data's and nonnegative, times a positive factor, and
+q_out is likewise the data's at v = 0 along {u = const, ϑ = const}. So q_in, q_out ≥ 0 on 𝒮_δ × (0, π/2).

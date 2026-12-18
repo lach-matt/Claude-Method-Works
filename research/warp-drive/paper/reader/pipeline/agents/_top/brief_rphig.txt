@@ -1,0 +1,46 @@
+You are R-PHI-G, an independent line-by-line reader for the reader's edition of the mathematics paper "Five-Dimensional Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes". A builder, PHI-G, wrote an adapter, prodbg.py, that presents the production's approximant ĝ (Appendix C's approximant as the program `rule` computes it: case integers z, seed, blend, element charts) to the 𝒢^Φ code phic.py as its background, with rigorous enclosures per cell in each element's own chart. It tested it on a small complete case of the rule (config tB2) and on segment 0's real element file, and it listed, per case, the elements that need targets. The full run of 𝒢^ϱ_ij on the production's ĝ will rest on this adapter once the production's case.txt exists (after segment 5, about Dec 11). Nothing it says counts until you have checked it.
+
+- **Working directory:** /home/user/Claude-Method-Works/research/warp-drive/paper/reader/, branch ccr-af9edcf6-9a60sz, HEAD 34d24ea8. Use absolute paths.
+- **Scratchpad:** /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad, written S/ below. Work in S/rphig/.
+
+**What you read.**
+- **The report:** notes/reports/PHI-G.md (rewrapped; original S/reader/reports/PHI-G.md, md5 06200aa7).
+- **Its work:** S/phig/ (read only): prodbg.py (md5 a55e57a0...), its tests, the tB2 run and its outputs, NOTES.md, and the copy of phic it imports.
+- **The 𝒢^Φ code it serves:** S/rphic/code_fix/phic.py (md5 22124672...) and its engine S/rphic/code_fix/eng/ (cells.py, cells3.py and the rest); notes/reports/PHI-C.md and notes/reviews/R-PHI-C.md.
+- **The rule:** reader/rule/rule.cpp (the assemble step, the canonical string of case.txt, the element-file format RULEEL2), reader/rule/README.md, reader/rule/cfg/tB2.cfg; the production's config S/prodprep/run_s1A/s1A.cfg and element file S/prodprep/run_s1A/out/elem_00.bin with its .sha256 (read only; memory-map it, never copy it).
+- **The text:** proofs/P-APPC2.md (md5 443c510e): the approximant, eq:appc-seedform, the blend, eq:appc-element, def:appc-layouts, sec:appc-parameters, U_ij (line 38 ff.), prop:appc-overlap (1166–1194), lines 1205–1256 (the targets, 𝒢^ϱ_ij on int U_ij in the element's chart with μ = 1, the tilted domain, "an element with no point of U_ij in the tilted domain needs no targets"); chapters/87-ten-l5.md (md5 6a21e38a): def:tl5-wg-domains (the tilted domain and φ) and lem:tl5-hfphi-residual 10509–10596.
+
+**Check:**
+1. **What ĝ is (§1).** Derive it yourself from P-APPC2 and rule.cpp before reading PHI-G's §1, then compare symbol by symbol: the seed form, (v − 1/2)⁴, the blend G_ij + χψ(G_i′j′ − G_ij) and where it acts, the element charts (t from ξ = arsinh(500(u + 1)) or whatever the text states, σ, the rational m_i, h_i, m′_j, h′_j), the Chebyshev conventions (node order, which index runs with which coordinate, x_k = cos(πk/M)), the field order, z·10⁻ᵖ with p = 52. Any discrepancy is M.
+2. **Rigour of prodbg (§2).** Every piece: the conversion of the integers to Balls and its rounding radius; the chart maps and their derivatives enclosed (arsinh, the affine maps, fl(1/500) and its error, corrected in the report to exactly 0.1875 U — check it); the Chebyshev evaluation and derivative recurrences over a cell; the seed and its derivatives; the blend functions χ, ψ and their derivatives; the jets phic asks for, to the order it asks. Then the dispatcher: phic reads the background through cells3.cell_jets_tmk_shared; is that the only route (search phic.py and eng/ for every other read of CL.CHART, CL.Background, the provisional table, the chart objects), so that no path still reads the provisional global chart? Are C1–C3 (the changes phic itself would need) correct and complete?
+3. **Tests (§3, §4).** Re-run the tB2 tests (a) node values against rule's to the rounding bound, (b) derivatives against finite differences and an independent float evaluation, with the negative control, and (c) phic on production's ĝ against gres5's floats; (c) was not re-run after PHI-G's later memory changes, so re-run it on the final code. Re-check segment 0's element file: sha256, header digest e725aa99… against `rule params` on s1A.cfg, 30,414 records against the node ownership, and the float agreement with the provisional background.
+4. **The checkpoint fix (report's closing notes).** Read the resume logic: does it now refuse every mismatch (case, cover, batch size, parameters) and count an element complete only when every cell is covered? Try one mismatch yourself on tB2.
+5. **The elements that need targets (§6).** Which tilt κ, κ′ does the text or the appendix fix for each case (PHI-G gives results at 1/100, "the program's", and at 1/4)? Recompute the list exactly at the tilt the text fixes. Check "φ_ij cannot be computed because the text fixes no rates; certifying B ≤ f suffices since φ_ij ≥ 0": is φ ≥ 0 on the tilted domain by the text's definition, and is f_ij ≥ f then a valid reduction for every element? Check the cell counts at PHI-C's widths.
+6. **Costs (§5, §6).** Check 18–23 CPU-s per cell against PHI-C's 9–10, and trace if you can the untraced excess in phic's own stages (13–15 s against 10–12). Check the totals and the recipe of §7 (one command, resumable, the pre-run checks and pilots).
+
+**Deliver** a review at S/reader/reviews/R-PHI-G.md.
+- Findings are graded M (an enclosure that is not a bound, a ĝ that is not the appendix's, a test that does not test what it says, an element list that drops an element that needs targets), m (a gap or mislabel that does not change a bound) or n (wording).
+- Each finding gives its file and line, what is wrong, and the fix.
+- If the report needs fixes, write a fixed copy at S/rphig/PHI-G.fixed.md. Where code must change, make it in a copy under S/rphig/code_fix/ and re-run the affected test.
+- End with a verdict: CONFIRMED, CONFIRMED WITH THE FIXED COPY, or NOT CONFIRMED with what would settle it.
+
+**Rules.**
+- Edit no repository file and commit nothing. Never write in the repository root.
+- Do not read method/, drive/, extracted/ or recovered/.
+- Never use the Workflow tool, and spawn no subagents.
+- **Computation.** Four cores, about 3.3 of them held by a production run and a reference solve that must not be slowed; other agents run beside you (one of them, PHI-F, is changing a copy of phic in S/phif/; leave it alone).
+  - Prefix every job with `echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj;`.
+  - Run each job at nice 19 with OMP_NUM_THREADS=OPENBLAS_NUM_THREADS=MKL_NUM_THREADS=1, under 2.5 GB, one at a time.
+  - Start a job only if `free -m` shows more than 4,000 MB available.
+  - Give every background command an explicit timeout under 100 minutes.
+  - Set PYTHONDONTWRITEBYTECODE=1.
+- Never touch S/bsolv/, S/prodprep/ (beyond reading the files named) or any running process you did not start. S/phig/, S/phic/, S/rphic/, S/phif/ and S/rig* are read only; copy what you need into S/rphig/.
+- Keep notes in S/rphig/NOTES.md as you go; the container restarts without warning.
+- Refer to the author as they/them.
+
+**Hand back** with:
+- the verdict;
+- the findings by grade, with one line each;
+- the review's path and md5, and the fixed copy's if any.
+
+If a write to S/reader/reviews/ is refused, put the whole review in your final answer and say so at the top.

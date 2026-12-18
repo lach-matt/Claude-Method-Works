@@ -1,0 +1,61 @@
+07:21:46 started 1 4 -2.0 q_dDK 1e-05 _ZSY (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375) levelJ f8fc0999 runJ sb+nw0.5
+07:34:03 end 1 4 -2.0 q_dDK_ZSY rc 0
+07:34:03 started 1 6 -2.0 q_dDK 1e-05 _ZC (SH_ROT=1 SH_CSTAR=0.375) levelJ f8fc0999 runJ sb+nw0.5
+07:46:07 end 1 6 -2.0 q_dDK_ZC rc 0
+07:46:07 chainR done
+07:46:11 started 1 4 -2.0 q_dDK 1e-05 _KR0 (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375  G0L_XL=0.05,0.08) [G0V_TH=0.75 G0V_TH2=0.01 G0V_SB=1e-4 G0V_SPL=0.99] levelK f429af9a
+07:55:57 end 1 4 -2.0 q_dDK_KR0 rc 0
+07:55:57 started 1 6 -2.0 q_dDK 1e-05 _KR0 (SH_ROT=1 SH_CSTAR=0.375  G0L_XL=0.05,0.95) [G0V_TH2=0.03 G0V_SB=3e-4 G0V_SPL=0.999] levelK 25e8c952
+07:57:10 started 1 6 -2.0 q_dDK 1e-05 _KJ1 (SH_ROT=1 SH_CSTAR=0.375 SK_JNT=1) [] levelK 52c57d10
+08:11:23 end 1 6 -2.0 q_dDK_KJ1 rc 0
+08:11:31 started 2 4 -2.0 q_dDK 3e-05 _KD (SH_ROT=1 SH_CSTAR=0.375 SK_JNT=1 P21DIAG=1) [] levelK 6da656ac
+08:15:23 end 2 4 -2.0 q_dDK_KD rc 0
+08:15:23 started 1 4 -1.1 q_dDK 1e-06 _KD (SH_ROT=1 SH_CSTAR=0.375 SK_JNT=1 P21DIAG=1) [] levelK bd73ecb2
+08:20:33 end 1 4 -1.1 q_dDK_KD rc 0
+08:20:33 started 2 4 -1.1 q_dDK 3e-06 _KD (SH_ROT=1 SH_CSTAR=0.375 SK_JNT=1 P21DIAG=1) [] levelK bd73ecb2
+08:25:36 end 2 4 -1.1 q_dDK_KD rc 0
+08:25:36 started 1 4 -2.0 q_dDK 1e-05 _KJ1 (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375 SK_JNT=1) [] levelK bd73ecb2
+08:37:51 end 1 4 -2.0 q_dDK_KJ1 rc 0
+08:37:51 started 1 4 -2.0 q_dDK 1e-05 _KYB (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375 SK_YT=1 SK_YP=1) [] levelK bd73ecb2
+08:47:54 end 1 4 -2.0 q_dDK_KYB rc 0
+08:47:54 started 1 4 -2.0 q_dDK 1e-05 _KX2 (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375 SK_X1=2) [] levelK bd73ecb2
+08:59:28 end 1 4 -2.0 q_dDK_KX2 rc 0
+08:59:28 started 1 4 -2.0 q_dDK 1e-05 _KTH (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375 SK_THC=1) [] levelK 84e4181f
+09:16:24 end 1 4 -2.0 q_dDK_KTH rc 0
+09:16:24 chainK done
+09:16:28 started 1 4 -2.0 q_dDK 1e-05 _KPK (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375 SK_YT=1 SK_YP=1 SK_X1=2 SK_THC=1 SK_JNT=1) [] levelK 84e4181f
+09:30:07 end 1 4 -2.0 q_dDK_KPK rc 0
+09:30:07 started 2 4 -2.0 q_dDK 3e-05 _KPK (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375 SK_YT=1 SK_YP=1 SK_X1=2 SK_THC=1 SK_JNT=1) [] levelK 84e4181f
+09:34:26 chain 4 killed at 09:34 by the 30-min default background limit (no timeout given); _KPK s2 lost. chain 4b follows.
+09:34:26 started 2 4 -2.0 q_dDK 3e-05 _KPK (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375 SK_YT=1 SK_YP=1 SK_X1=2 SK_THC=1 SK_JNT=1) [] levelK 84e4181f
+09:48:43 end 2 4 -2.0 q_dDK_KPK rc 0
+09:48:43 started 1 6 -2.0 q_dDK 1e-05 _KUL (SH_ROT=1 SH_CSTAR=0.375 SK_ULO=0.11181) [] levelK 84e4181f
+10:02:10 end 1 6 -2.0 q_dDK_KUL rc 0
+10:02:10 started 1 4 -1.1 q_dDK 1e-06 _KJ1 (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375 SK_JNT=1) [] levelK 84e4181f
+10:24:51 end 1 4 -1.1 q_dDK_KJ1 rc 0
+10:24:51 started 2 4 -2.0 q_dDK 3e-05 _KYB (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375 SK_YT=1 SK_YP=1) [] levelK 84e4181f
+10:38:01 end 2 4 -2.0 q_dDK_KYB rc 0
+10:38:01 chainK done
+10:38:03 started 2 4 -2.0 q_dDK 3e-05 _KZY (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375) [] levelK 84e4181f
+10:51:43 end 2 4 -2.0 q_dDK_KZY rc 0
+10:51:43 started 1 4 -2.0 q_dDK 1e-05 _KYT (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375 SK_YT=1) [] levelK 84e4181f
+11:04:30 end 1 4 -2.0 q_dDK_KYT rc 0
+11:04:30 started 1 4 -2.0 q_dDK 1e-05 _KDD (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375 SH_DDF=0) [] levelK 84e4181f
+11:17:52 end 1 4 -2.0 q_dDK_KDD rc 0
+11:17:52 started 1 6 -1.1 q_dDK 1e-06 _KJ1 (SH_ROT=1 SH_CSTAR=0.375 SK_JNT=1) [] levelK bc0651f4
+11:43:11 end 1 6 -1.1 q_dDK_KJ1 rc 0
+11:43:11 started 2 6 -1.1 q_dDK 3e-06 _KJ1 (SH_ROT=1 SH_CSTAR=0.375 SK_JNT=1) [] levelK bc0651f4
+12:04:06 started 2 4 -2.0 q_dDK 3e-05 _KYT (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375 SK_YT=1) [] levelK bc0651f4
+12:08:42 end 2 6 -1.1 q_dDK_KJ1 rc 0
+12:20:25 end 2 4 -2.0 q_dDK_KYT rc 0
+12:20:25 chainK done
+12:20:28 started 1 4 -2.0 q_dDK 1e-05 _KNC (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375 SK_YT=1 SK_YP=1 SK_X1=2 SK_THC=1 SK_JNT=1 SK_NOCL=1) [] levelK bc0651f4
+12:33:26 end 1 4 -2.0 q_dDK_KNC rc 0
+12:33:26 started 2 4 -2.0 q_dDK 3e-05 _KNC (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375 SK_YT=1 SK_YP=1 SK_X1=2 SK_THC=1 SK_JNT=1 SK_NOCL=1) [] levelK bc0651f4
+12:46:18 end 2 4 -2.0 q_dDK_KNC rc 0
+12:46:18 chainK done
+12:46:29 started 1 4 -2.0 q_dDK 1e-05 _KNS (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375 SK_YT=1 SK_YP=1 SK_X1=2 SK_THC=1 SK_JNT=1 SK_NOSM=1) [] levelK c0793d46
+12:59:21 end 1 4 -2.0 q_dDK_KNS rc 0
+12:59:21 started 2 4 -2.0 q_dDK 3e-05 _KNS (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375 SK_YT=1 SK_YP=1 SK_X1=2 SK_THC=1 SK_JNT=1 SK_NOSM=1) [] levelK c0793d46
+13:12:39 end 2 4 -2.0 q_dDK_KNS rc 0
+13:12:39 chainK done

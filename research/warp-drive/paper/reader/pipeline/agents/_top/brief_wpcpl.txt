@@ -1,0 +1,77 @@
+You are WP-CPL, a builder for the reader's edition of the mathematics paper "Five-Dimensional Vaidya Black Holes as
+High-Frequency Limits of Vacuum Spacetimes". The proved evaluation of chapter 87's continuation constants is split into
+packages (notes/reports/SCOPE-R.md §5-6). Package D, the jets pass (notes/reports/WP-D.md), stores per-cell outward
+upper ends of the letters and 𝒢^ρ over an adaptive cover, but found (its F2, F3) that no code anywhere encloses the
+couplings or ℵ1 over a cell, so packages E (rates), F (W) and the ℵ1 row still run on float stubs, and case (1, D_A)
+cannot be certified until they are enclosed. Your job is to build those enclosures: per-cell outward enclosures, in
+Ball arithmetic from jets on the cell, of every coupling and per-cell quantity packages E and F read, as modules that
+WP-D's `addq` adds to its store without recomputing the letters; validate them, meet the precision budget, cost them,
+and hand over code ready for a reader.
+
+- Working directory: /home/user/Claude-Method-Works/research/warp-drive/paper/reader/, branch ccr-af9edcf6-9a60sz,
+  HEAD 817ed4e0. Absolute paths. Scratchpad S = /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad.
+  Work in S/wpcpl/ only.
+
+WHAT YOU READ (before you write code):
+- notes/reports/WP-D.md: F1-F3, §2 (the inventory: which quantity, where in chapter 87, which reader, which end, which
+  precision), §3.1-3.5 (cells, record, the `addq` interface FUNC(bg, boxes, elems, jets)), §4.2 (production ĝ via
+  prodbg). Its code is S/wpd/ (read only; another agent is reviewing it): wpd.py, code/eng/ (ball, bjet, cells3, tmk,
+  letters, k3b), code/prodbg.py.
+- What the consumers need:
+  - Package E: notes/reports/WPE.md (§2, §5.3, §6: 43 upper ends, 27 in the reduced form, and 6 lower ends: the ten
+    entries of 𝔅, √cΩ̂³, ℳ_(m,ϰ), ℱ_(m,ϰ), ℋ_m for m ≤ 3, Ē_o, Ē_i), notes/reviews/R-WPE.md (which of ℳ′, ℱ′, ℋ′,
+    𝒜^Ξ, 𝒬^Ξ, 𝔮^Ξ are not needed); notes/reports/WPE-K.md §3 Lemmas 3 and 8 and §8, with notes/reviews/R-WPE-K.md
+    m4 (enclosures inclusion-isotone or child ∩ parent) and m7 (the budget: a uniform 0.199 % widening of every upper
+    end at V0x's tightest cell).
+  - Package F and the ℵ rows: notes/reports/WPF.md (its list of per-cell needs: ℳ^ℵ, 𝒜^Ξ_(ij′), K_rec or the lower
+    ends of |T| and λ_M, max|D̂Z|, max|D̂²Z|, 𝔯₀), notes/reports/PORT-B.md (ℳ^ℵ, a_C^ℵ), SCOPE-R §2.1 rows ℵ1 and ℵ3,
+    notes/reports/W-L2.md (K_rec^r per query cell, and its closed form).
+  - Package P: notes/reports/WPP.md (H0-H3 are the couplings ℋ_m).
+  - The floats that exist: S/rig/mexact.py (RIG-S1: ℳ_(m,ϰ), ℳ_m, ℳ′_m, ℋ_m, ℋ′_m as operator norms at nodes),
+    S/g0/lemmaF.py (𝔅 in float), notes/reports/RIG-S3.md rows R1 and R2.
+- The text: chapters/87-ten-l5.md (md5 134adfed): def:tl5-hf-blocks (about 3837), lem:tl5-hf-allocation (3891),
+  eq:tl5-hf-bn (4265) and √cΩ̂³ (4268), def:tl5-hfxi-terms (about 10008-10052), lem:tl5-hfxi-couplings (10030),
+  lem:tl5-hfxi-rates (10193), eq:tl5-hfaleph-alpha (about 11836) and eq:tl5-hfaleph-family, K_rec^r (8443-8444), and
+  the recovery map ℛ_p with its parts ℛ^V, ℛ^L, ℛ^D, ℛ^Y and the projections 𝔭^k_K where they are defined.
+
+BUILD:
+1. An inventory, quantity by quantity: the defining formula in chapter 87, the consumer, the end (upper or lower), the
+   precision the consumer needs (with the reason), and what jets and what order it needs. Say which are operator norms
+   and on which family (the Euclidean family per cell).
+2. Enclosures over a cell: an outward upper end of each operator norm (or lower end, for Ē_o, Ē_i, |T|, λ_M) valid at
+   every point of the cell, from jets on the cell in Ball arithmetic. Choose the norm bound (for example a residual-
+   certified power iteration, or Gershgorin on a Gram matrix, or a Frobenius bound) by what meets the budget, and
+   prove in your report that each enclosure holds at every point of the cell. Make each child ∩ its parent.
+3. Validation: containment of the float values (mexact's ℳ and ℋ, lemmaF's 𝔅) at points inside each test cell; for
+   ℱ_(m,ϰ), where no float exists, build an independent float at points and check containment; widths against the
+   point values, per level of refinement.
+4. Precision: measure, per quantity, the cell width at which the enclosure meets its consumer's budget (0.199 % for
+   what WPE reads at V0x's tightest cell; say what the others need), and so what refinement the store needs beyond
+   WP-D's K₃ rule. If a budget cannot be met at any affordable width, say so with the numbers.
+5. The modules as `addq` functions on WP-D's store; test them on copies of WP-D's pilot stores (S/wpd/pilot/s1, s2,
+   tB2), including production ĝ on tB2 through prodbg.
+6. Costs per cell (CPU-s, memory) and for the full covers (FLOAT), and the store size the sidecars add.
+7. A selftest with negative controls for every claim of containment, isotony and binding.
+
+HAND OVER a report at S/reader/reports/WP-CPL.md (if that write is refused, put the whole report in your hand-back
+text): inventory, the proofs that the enclosures hold, validation tables, precision against each budget, costs, the
+run instructions (what `addq` command adds what), what is left, and every file with its md5. Label every figure
+PROVED (with the inputs it is proved about), computed, FLOAT or estimated.
+
+RULES.
+- Edit no repository file and commit nothing. Never write in the repository root. Do not read method/, drive/,
+  extracted/ or recovered/. Never use the Workflow tool; spawn no subagents.
+- S/wpd/ and every other agent's directory are read only; copy what you need into S/wpcpl/. Never signal a process
+  you did not start; PIDs 650 and 716, and every process of the production run, must never be touched. Other agents
+  are running jobs; do not touch them.
+- Every job: begin with "echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj;", nice 19,
+  OMP_NUM_THREADS=OPENBLAS_NUM_THREADS=MKL_NUM_THREADS=1, PYTHONDONTWRITEBYTECODE=1, one at a time, under 2.5 GB (check
+  VmHWM), started only if "free -m" shows more than 4,000 MB available, background commands with an explicit timeout
+  under 100 minutes. Costs in CPU-seconds. Free disk is about 6 GB and the long runs need it: keep your files under
+  500 MB.
+- Keep notes in S/wpcpl/NOTES.md as you go; the container restarts without warning. Run "date -u" before writing any
+  time.
+- Refer to the author as they/them. Plain prose, no AI language.
+
+HAND BACK once, when the report is written, with a short summary: what is enclosed, whether each budget is met, the
+cost, what is left, and the report's path and md5.

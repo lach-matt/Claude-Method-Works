@@ -1,0 +1,19 @@
+{
+ "case": [
+  1,
+  "A"
+ ],
+ "id": "1a1d68d1ff6cb29cdedf3f41cee483e217b8211f74e41b41446047163794322b",
+ "s1": "8586222425339459/73786976294838206464",
+ "s1_dec": "0.000116365012587459979299768508820278611892717890441417694091796875",
+ "s1_hex": "0x1.e811fb19ff643p-14",
+ "s1_repr": "0.00011636501258745998",
+ "schema": "WPPROV-S1/1",
+ "source": {
+  "key": "k_s1",
+  "kind": "evaluator-dump",
+  "note": "not an H run: the value every consumer takes today",
+  "path": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov2/prov_p1A2/cons/wpf/ev/wpfdump_s1_-2.0_mu1e-05_t0.00561258_0.03_sb0.0003_th0.6875_x0.2_s1.npz",
+  "sha256": "605e4f525a02800b5fd2cff368bb4bcff2e242f43e91e5ee8e63dbbe292c6182"
+ }
+}

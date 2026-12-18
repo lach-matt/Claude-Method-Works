@@ -1,0 +1,20 @@
+{
+ "before": {
+  "schema": "WPPROV-DIGEST/1",
+  "run": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov/p1Acopy",
+  "digest": "d37aefc588d0a01992fb0be1db99af5d72ba398e3b840e62e1647de1c78c996e",
+  "n_files": 32,
+  "incomplete": []
+ },
+ "after": {
+  "schema": "WPPROV-DIGEST/1",
+  "run": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov/p1Acopy",
+  "digest": "d37aefc588d0a01992fb0be1db99af5d72ba398e3b840e62e1647de1c78c996e",
+  "n_files": 32,
+  "incomplete": []
+ },
+ "output": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov/logs/g_store_p1A.log",
+ "output_sha256": "88e84cfdd59e8846aa7a2841486423eb2c46880d00f795deb6b3ef5670cbb1fa",
+ "moved": false,
+ "reconstructed": "G ran 20:15:41-20:36:50 UTC before drun.sh existed; no digest was taken around it. Every file of the store has mtime and ctime at or before 19:40:53 UTC, so the store G read is the one whose digest F.before took at 20:38 UTC; that digest is entered as before and after."
+}

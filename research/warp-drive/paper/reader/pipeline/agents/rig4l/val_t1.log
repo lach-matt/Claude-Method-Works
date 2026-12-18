@@ -1,0 +1,52 @@
+ref done 15.4s, 501 words
+side A 8 pts
+side A done 666.5s
+side B 9 pts
+side B done 1471.7s
+{
+ "seed": 1,
+ "nodes": "dA2",
+ "N": 5,
+ "npts": 17,
+ "t_ref_s": 15.382243633270264,
+ "t_eng_s": 1471.6665074825287,
+ "kinds": {
+  "P": {
+   "n_words": 105,
+   "max_rel_absx_le_0.99": 0.3912030003333873,
+   "max_rel_absx_gt_0.99": 0.9999999999984908,
+   "worst_word": "('P', 1, (4,))"
+  },
+  "G1": {
+   "n_words": 105,
+   "max_rel_absx_le_0.99": 2.5864043959630225e-06,
+   "max_rel_absx_gt_0.99": 0.9999999950132202,
+   "worst_word": "('G1', 1, (1, 3))"
+  },
+  "G2": {
+   "n_words": 30,
+   "max_rel_absx_le_0.99": 1.1356329437287115e-08,
+   "max_rel_absx_gt_0.99": 0.9965723879965881,
+   "worst_word": "('G2', 1, (2,))"
+  },
+  "G3": {
+   "n_words": 100,
+   "max_rel_absx_le_0.99": 6.639254934635795e-08,
+   "max_rel_absx_gt_0.99": 0.9999999905691904,
+   "worst_word": "('G3', 1, (4, 2))"
+  },
+  "R": {
+   "n_words": 81,
+   "max_rel_absx_le_0.99": 6.648591979703377e-08,
+   "max_rel_absx_gt_0.99": 0.999999984303051,
+   "worst_word": "('R', 0, (2, 1, 4))"
+  },
+  "H": {
+   "n_words": 80,
+   "max_rel_absx_le_0.99": 0.28352108907874796,
+   "max_rel_absx_gt_0.99": 0.03888559388410604,
+   "worst_word": "('H', 1, (1,))"
+  }
+ }
+}
+JOBEND rc=0 wall=1495s maxrss=218MB

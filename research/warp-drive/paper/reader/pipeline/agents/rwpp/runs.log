@@ -1,0 +1,43 @@
+09:34:12 start selftest avail 10797
+09:36:02 end selftest rc 0 rc 0 cpu_user 23.06 cpu_sys 0.01 wall 109.0 maxrss_MB 55
+09:36:50 start val_s1_-2.0 avail 10443
+09:37:07 end val_s1_-2.0 rc 0 rc 0 cpu_user 3.05 cpu_sys 0.22 wall 16.8 maxrss_MB 135
+09:37:47 start val_s1_-1.1 avail 9604
+09:38:25 end val_s1_-1.1 rc 0 rc 0 cpu_user 6.39 cpu_sys 0.88 wall 37.8 maxrss_MB 233
+09:38:25 start val_s2_-1.1 avail 9835
+09:38:49 end val_s2_-1.1 rc 0 rc 0 cpu_user 6.52 cpu_sys 0.94 wall 23.4 maxrss_MB 233
+09:38:49 start val_s2_-2.0 avail 10616
+09:39:00 end val_s2_-2.0 rc 0 rc 0 cpu_user 3.20 cpu_sys 0.24 wall 10.3 maxrss_MB 134
+09:40:09 start e2e_s2_-2.0_K50_SF avail 10550
+09:56:16 end e2e_s2_-2.0_K50_SF rc 0 rc 0 cpu_user 220.22 cpu_sys 1.09 wall 966.5 maxrss_MB 290
+09:56:43 start zfr avail 10126
+09:56:44 end zfr rc 0 rc 0 cpu_user 0.09 cpu_sys 0.00 wall 0.3 maxrss_MB 32
+09:56:57 start strict avail 10562
+09:57:00 end strict rc 0 rc 0 cpu_user 0.95 cpu_sys 0.03 wall 2.7 maxrss_MB 54
+09:57:26 start effects_s2_-2.0 avail 10446
+09:57:40 end effects_s2_-2.0 rc 0 rc 0 cpu_user 2.62 cpu_sys 0.06 wall 14.1 maxrss_MB 108
+09:58:06 start effects_s2_-2.0 avail 10245
+09:58:06 end effects_s2_-2.0 rc 1 rc 1 cpu_user 0.02 cpu_sys 0.00 wall 0.2 maxrss_MB 13
+09:58:06 start effects_s2_-1.1 avail 10239
+09:58:07 end effects_s2_-1.1 rc 1 rc 1 cpu_user 0.02 cpu_sys 0.01 wall 0.3 maxrss_MB 13
+09:58:15 start effects_s2_-2.0 avail 10214
+09:58:25 end effects_s2_-2.0 rc 0 rc 0 cpu_user 2.56 cpu_sys 0.06 wall 10.3 maxrss_MB 108
+09:58:25 start effects_s2_-1.1 avail 10317
+09:58:47 end effects_s2_-1.1 rc 0 rc 0 cpu_user 5.36 cpu_sys 0.11 wall 21.3 maxrss_MB 183
+09:59:18 start idreuse_code avail 10326
+09:59:21 end idreuse_code rc 0 rc 0 cpu_user 0.72 cpu_sys 0.04 wall 3.2 maxrss_MB 78
+09:59:21 start idreuse_fix avail 10308
+09:59:25 end idreuse_fix rc 0 rc 0 cpu_user 0.73 cpu_sys 0.02 wall 3.4 maxrss_MB 78
+09:59:38 start idreuse_code avail 10341
+09:59:40 end idreuse_code rc 0 rc 0 cpu_user 0.43 cpu_sys 0.01 wall 2.1 maxrss_MB 37
+10:00:09 start idreuse_code avail 10329
+10:02:35 start idreuse_code avail 10272
+10:03:35 end idreuse_code rc 0 rc 0 cpu_user 16.26 cpu_sys 0.01 wall 60.1 maxrss_MB 37
+10:04:05 start idreuse_fix avail 10821
+10:05:52 end idreuse_fix rc 0 rc 0 cpu_user 24.59 cpu_sys 0.01 wall 106.0 maxrss_MB 37
+10:06:05 start selftest_fix avail 10171
+10:07:39 end selftest_fix rc 0 rc 0 cpu_user 23.63 cpu_sys 0.06 wall 93.6 maxrss_MB 55
+10:08:00 start chunk avail 10291
+10:08:18 end chunk rc 0 rc 0 cpu_user 3.96 cpu_sys 0.01 wall 17.4 maxrss_MB 56
+10:08:46 start costs_rw avail 10375
+10:08:47 end costs_rw rc 0 rc 0 cpu_user 0.02 cpu_sys 0.00 wall 0.3 maxrss_MB 13

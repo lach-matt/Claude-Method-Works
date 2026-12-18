@@ -1,0 +1,4 @@
+WPE 1S depth 1: 5738 cells, max lam 0.9999990003437, 0 fail, cpu 8.3 s
+fix 1S depth 1: 5738 cells, max lam 0.9999990003437, 0 fail, cpu 16.0 s
+lam fix - WPE: min -6.743e-13 max 9.203e-13, 3875 cells differ | alpha differs in 3434 cells (min diff -3.268e-13), beta in 2597 (min -3.553e-15)
+cpu 16.0 s, VmHWM 140 MB

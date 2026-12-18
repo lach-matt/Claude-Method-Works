@@ -1,0 +1,26 @@
+2026-12-12T07:08:43Z start (10882 MB available): python3 addq/vm.py code/cpfself.py
+weights  PASS  control caught  theta/U {"Wk": 2.0, "WG": 2.0, "WB": 2.0, "WR": 2.0}; control Wk 10.00
+gram     PASS  control caught  bound 1.250000 >= 1.25; without the off-diagonal radius 1.000000
+vertex   PASS  control caught  bound 1.762310562561776, sampled max 1.759438958160799; without degree >= 2: 1.512311; centre for vertices: 1.250000
+meet     PASS  control caught  2000 random pairs; max(raw, parent) exceeds the parent
+pin      PASS  control caught  23 files pinned
+refuse   PASS  control caught  no env: rc 1; NAME mismatch: rc 1; RUN mismatch: rc 1; function not F: rc 1; engine md5: rc 1; MMAX out of range: rc 1; consistent call: rc 0 LOADED
+bind     PASS  control caught  refused: name, md5, background, chunk, settings; bound sidecar accepted
+route    PASS  control caught  max rel. midpoint difference 5.30e-15, overlap True; control 1.00e-06
+containA PASS  control caught  m <= 1, 10 quantities x 3 points; centre agreement 1.3e-11
+phase    PASS  control caught  q = 7 against q = 0: max rel. 8.9e-16 (FLOAT; no control: an invariance)
+parity   PASS  control NOT CAUGHT  rule: agreement 1.3e-11; flipped rule: 1.35e-11
+containB PASS  control caught  m <= 0, 5 quantities x 3 points; centre agreement 1.1e-11
+{"all_pass": false, "cpu": 72.99162186299999, "results": {"weights": {"ok": true, "control_failed": true, "info": "theta/U {\"Wk\": 2.0, \"WG\": 2.0, \"WB\": 2.0, \"WR\": 2.0}; control Wk 10.00"}, "gram": {"ok": true, "control_failed": true, "info": "bound 1.250000 >= 1.25; without the off-diagonal radius 1.000000"}, "vertex": {"ok": true, "control_failed": true, "info": "bound 1.762310562561776, sampled max 1.759438958160799; without degree >= 2: 1.512311; centre for vertices: 1.250000"}, "meet": {"ok": true, "control_failed": true, "info": "2000 random pairs; max(raw, parent) exceeds the parent"}, "pin": {"ok": true, "control_failed": true, "info": "23 files pinned"}, "refuse": {"ok": true, "control_failed": true, "info": "no env: rc 1; NAME mismatch: rc 1; RUN mismatch: rc 1; function not F: rc 1; engine md5: rc 1; MMAX out of range: rc 1; consistent call: rc 0 LOADED"}, "bind": {"ok": true, "control_failed": true, "info": "refused: name, md5, background, chunk, settings; bound sidecar accepted"}, "route": {"ok": true, "control_failed": true, "info": "max rel. midpoint difference 5.30e-15, overlap True; control 1.00e-06"}, "containA": {"ok": true, "control_failed": true, "info": "m <= 1, 10 quantities x 3 points; centre agreement 1.3e-11"}, "phase": {"ok": true, "control_failed": true, "info": "q = 7 against q = 0: max rel. 8.9e-16 (FLOAT; no control: an invariance)"}, "parity": {"ok": true, "control_failed": false, "info": "rule: agreement 1.3e-11; flipped rule: 1.35e-11"}, "containB": {"ok": true, "control_failed": true, "info": "m <= 0, 5 quantities x 3 points; centre agreement 1.1e-11"}}}
+[vm] ball      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf/code/eng/ball.py
+[vm] tmk       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf/code/eng/tmk.py
+[vm] bjet      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf/code/eng/bjet.py
+[vm] cells     /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf/code/eng/cells.py
+[vm] cells3    /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf/code/eng/cells3.py
+[vm] che       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf/code/eng/che.py
+[vm] letters   /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf/code/eng/letters.py
+[vm] cpl       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf/code/cpl.py
+[vm] cpf       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf/code/cpf.py
+[vm] cpfp      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf/code/cpfp.py
+[vm] VmHWM 346860 kB, CPU 73.1 s
+2026-12-12T07:15:41Z end rc=1

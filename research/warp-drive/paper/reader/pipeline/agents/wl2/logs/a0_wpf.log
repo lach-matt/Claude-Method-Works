@@ -1,0 +1,31 @@
+15:26:41 start a0_wpf avail 11537: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/code/wdrun2.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/code/out/var_a0.json
+=== variant a0_wpf: {"COVER": "o2cov_s1_A_base.npz", "SEL1": "own", "SEL0": "pi1", "QTOP": 32, "QMAX": 14, "QTOL": 0.002, "O2": "cov", "CANDS": "fine", "ZETA0": "zeta0_t1e-06.npz", "YF": "1e-06", "ZETA1": "zeta1_ev_lJ.npz", "FAM1": "L", "LG1": "0.25,0.5,1,2,4,8,16", "REFSEL": 0, "SELFILE": "sel_wpf_a.npz"}
+zeroth-order choices: u0 = zeta0 x rule C (zeta0 t=1e-06), y0^h = 1e-06 mu^-2
+build restored from /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/code/out/build_s1_A_zeta0_t1e-06_yf1e-06_cvbase.pkl (24921 cover cells)
+O2 cov: 9817 of 24921 cover cells inside a source cell (9817 sources); on them frak z' median -0.225 dec, r_sharp median -1.192 dec below the table; 5s
+ZETA1 zeta1 ev_lJ: u1 = zeta1 x PORT-B rule; zeta1 on the cover cells in [0.4532, 0.8963], median spread zhi/zlo 1.0743
+CANDS fine: 1850 candidate forms (PORT-B 169)
+SEL0 pi1: 63 forms selected on If3/Ih3 among 1850; 211s
+SEL1 own: 65 first-order forms selected among 1850 (zeroth order keeps 63); 450s
+FAM1 L: JF 4, L in [0.0, 0.25, 0.5, 1.0, 2.0, 4.0, 8.0, 16.0], 66 forms scanned; chosen: 65 forms, L shares {"0": 0.3595, "0.25": 0.1726, "0.5": 0.1342, "1": 0.1591, "2": 0.1047, "4": 0.045, "8": 0.018, "16": 0.0069}; 48s
+FAM1 L: tables of 433 (form, L) pairs on 24921 cover cells; 83s
+SELFILE sel_wpf_a.npz written
+built and switched: 24921 cover cells, cpu 179s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 698209798684.5204, "entry_Pi1L2": 698291055331.964}
+query level 1: {"level": 1, "cells": 736, "infinite": 0, "entry_txtPi1L2": 364013185686.43787, "entry_Pi1L2": 364055549014.98157}
+query level 2: {"level": 2, "cells": 960, "infinite": 0, "entry_txtPi1L2": 324290204868.0279, "entry_Pi1L2": 324327945293.4645}
+query level 3: {"level": 3, "cells": 1184, "infinite": 0, "entry_txtPi1L2": 306350993032.63873, "entry_Pi1L2": 306386645718.5244}
+query level 4: {"level": 4, "cells": 1392, "infinite": 0, "entry_txtPi1L2": 299473591890.8776, "entry_Pi1L2": 299508444194.7565}
+query level 5: {"level": 5, "cells": 1604, "infinite": 0, "entry_txtPi1L2": 295238373114.6123, "entry_Pi1L2": 295272732529.85}
+query level 6: {"level": 6, "cells": 1820, "infinite": 0, "entry_txtPi1L2": 293203677937.18866, "entry_Pi1L2": 293237800557.5417}
+query level 7: {"level": 7, "cells": 2032, "infinite": 0, "entry_txtPi1L2": 288747231283.73566, "entry_Pi1L2": 288780835269.26685}
+query level 8: {"level": 8, "cells": 2180, "infinite": 0, "entry_txtPi1L2": 285444528972.81006, "entry_Pi1L2": 285477748594.6188}
+query level 9: {"level": 9, "cells": 2306, "infinite": 0, "entry_txtPi1L2": 284083503913.27277, "entry_Pi1L2": 284116565140.9518}
+query level 10: {"level": 10, "cells": 2434, "infinite": 0, "entry_txtPi1L2": 283360959720.635, "entry_Pi1L2": 283393936859.6649}
+query level 11: {"level": 11, "cells": 2562, "infinite": 0, "entry_txtPi1L2": 282462069437.8992, "entry_Pi1L2": 282494941965.3769}
+query level 12: {"level": 12, "cells": 2688, "infinite": 0, "entry_txtPi1L2": 281272648347.7394, "entry_Pi1L2": 281305382452.1094}
+query level 13: {"level": 13, "cells": 2838, "infinite": 0, "entry_txtPi1L2": 280630423158.1329, "entry_Pi1L2": 280663082521.26337}
+query level 14: {"level": 14, "cells": 2994, "infinite": 0, "entry_txtPi1L2": 279845089464.08856, "entry_Pi1L2": 279877657431.2185}
+points: log10 W 11.417749 over 500 points in the top query cells; at [-0.037126708030700686, 0.871875, 0.465625] {"CSf3": 0.0009811027055095802, "CSh3_g1": 0.0013007441178900436, "C1L2": 0.0010824866089344522, "C1G_Pi1L2": 0.001725234480445137, "krec_Pi1L2": 0.0017947852565358248}
+DONE a0_wpf log10W 11.446918 (record 11.297089, +0.1498; WP-F -0.4816) levels 15 cpu 187s (query 8s) wall 573s VmHWM 562 MB; at_W {"CSf3": 0.0010125973715144894, "CSh3_g1": 0.001342499686721667, "C1L2": 0.0011369752627132643, "C1G_Pi1L2": 0.0018183383635853537, "krec_Pi1L2": 0.0018913820047345583, "entry_txtPi1L2": 0.0019135100128315464}
+TIME cpu_user 187.5 cpu_sys 0.4 wall 576 maxrss_MB 562 rc 0

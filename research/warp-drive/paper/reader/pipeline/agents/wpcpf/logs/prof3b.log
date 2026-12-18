@@ -1,0 +1,35 @@
+2026-12-12T05:16:24Z start (10354 MB available): python3 code/prof3.py 1 -0.0625,-0.3125,-0.9375 10 2 4
+begin                                                   cur      0 MB  peak-in-step      0 MB
+L1 """compact operators (P, a, B, c, G) in              cur      0 MB  peak-in-step      0 MB
+L2 eta = cpl.tzeros((5, 5, nc))                         cur      0 MB  peak-in-step      0 MB
+L6 Hq = raise_ax(h, 1)                                  cur      2 MB  peak-in-step      2 MB
+L7 Q = conv_seq(WS, Hq, None, 'abp,bcp->acp             cur      5 MB  peak-in-step     90 MB
+L8 L = tadd((1, tr1('wbcmp->wmbcp', Dh)), (             cur     17 MB  peak-in-step     54 MB
+L9 C = conv(WS, Q, L, 'lmp,mbcp->lbcp', Tru             cur     30 MB  peak-in-step    133 MB
+L10 T1 = conv(WS, Q, Dh, 'lsp,astp->altp', T            cur     42 MB  peak-in-step    146 MB
+L11 DQ = conv(WS, T1, Q, 'altp,tmp->almp', F            cur     55 MB  peak-in-step    158 MB
+L12 del T1                                              cur     42 MB  peak-in-step     55 MB
+L13 DL = tadd((1, tr1('wabcmp->wambcp', DDh)            cur    105 MB  peak-in-step    289 MB
+L14 DC = tadd((1, conv(WS, DQ, L, 'almp,mbcp            cur    167 MB  peak-in-step    370 MB
+L15 DC = DC * 0.5                                       cur    167 MB  peak-in-step    292 MB
+L16 del DQ, DL                                          cur     92 MB  peak-in-step    167 MB
+L17 CC = conv(WS, C, C, 'lbsp,snmp->lbnmp',             cur    155 MB  peak-in-step    277 MB
+L20 del CC                                              cur    155 MB  peak-in-step    402 MB
+L21 Rup[0] = B0.Rup                                     cur    155 MB  peak-in-step    155 MB
+L22 Ric = tr1('wrsrnp->wsnp', Rup)                      cur    157 MB  peak-in-step    220 MB
+L23 gpl = h.copy(); gpl[0] = eta                        cur    160 MB  peak-in-step    160 MB
+L24 Rlow = conv(WS, gpl, Rup, 'alp,lmbnp->am            cur    222 MB  peak-in-step    374 MB
+L25 del Rup                                             cur    160 MB  peak-in-step    222 MB
+L26 Gam = conv(WS, Q, C, 'bcp,abcp->ap', Tru            cur    160 MB  peak-in-step    212 MB
+L27 KQ = conv(WS, Q, C, 'abp,ramp->brmp', Tr            cur    173 MB  peak-in-step    277 MB
+L30 del DC                                              cur    113 MB  peak-in-step    281 MB
+L31 G1 = conv(WS, KQ, C, 'brmp,sbnp->rsmnp',            cur    175 MB  peak-in-step    298 MB
+L32 T2 = conv(WS, Rlow, Q, 'mxnyp,xrp->rmnyp            cur    238 MB  peak-in-step    390 MB
+L33 del Rlow                                            cur    176 MB  peak-in-step    238 MB
+L34 G2 = conv(WS, T2, Q, 'rmnyp,ysp->rsmnp',            cur    238 MB  peak-in-step    390 MB
+L35 del T2                                              cur    176 MB  peak-in-step    238 MB
+L36 G = (G1 + G2) * 2.0                                 cur    238 MB  peak-in-step    363 MB
+L37 a = -Gam                                            cur    239 MB  peak-in-step    239 MB
+L38 B = KQ * -2.0                                       cur    251 MB  peak-in-step    264 MB
+end                                                     cur     81 MB  peak-in-step    251 MB
+2026-12-12T05:20:50Z end rc=0

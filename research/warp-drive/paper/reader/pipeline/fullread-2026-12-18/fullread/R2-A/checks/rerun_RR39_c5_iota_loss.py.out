@@ -1,0 +1,4 @@
+disagreements with delta < 1/2: 0
+disagreements with delta > 1/2: 3837 e.g. [(3.01, 0.51, -3.0927835051546393, 22, 21), (3.01, 0.51, -3.082474226804124, 22, 21), (3.01, 0.51, -3.0721649484536084, 22, 21)]
+sup d_iota = 12 and l' = 30 confirmed on the grid
+exit 0

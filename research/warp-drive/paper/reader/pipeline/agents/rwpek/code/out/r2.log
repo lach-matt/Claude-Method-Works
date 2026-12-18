@@ -1,0 +1,2 @@
+1A cov_1A_cand_1A_VL4~kc_x1.npz x1 cover own  cells  26713 | R2 max lam 1.000000, 0 fail | q50/90/99 0.9872 0.9975 0.9996 | chol pass 26713 disagree 0 | cpu 84.3 VmHWM 129
+1S cov_1S_cand_1S_V~kc_x1.npz x1 cover own  cells  50239 | R2 max lam 1.000000, 0 fail | q50/90/99 0.9898 0.9984 0.9998 | chol pass 50239 disagree 0 | cpu 153.4 VmHWM 171

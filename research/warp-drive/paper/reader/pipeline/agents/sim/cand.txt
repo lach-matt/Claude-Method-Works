@@ -1,0 +1,23 @@
+[[lem:iii-k-2-3]], with which that proof obtains [[eq:iii-j2-4-1]], and let d_* be the largest of the orders that
+[[lem:uc-small-orders]] (a)–(d) give to the smallness conditions named in the proof of [[lem:iii-j2-2-3]], the fixed
+seminorms being those of [[lem:uc-small-orders]] (d), or those of [[rem:uc-small-reading]] where this is said. Then:
+(b) d_NM ≤ D_♭ + D_* + 1,038,326,399,999,940 = 26,192,562,436,216,086,593,489,752,012,524,648,819,225,884,778,644,
+so d_NM < 2.6193·10⁴⁹, and N_NM = 21d_NM + 6 ≤ 550,043,811,160,537,818,463,284,792,263,017,625,203,743,580,351,530
+< 5.5005·10⁵⁰;
+(c) with the fixed seminorms of [[rem:uc-small-reading]], whose orders are at most D′_*, d_NM ≤ D_♭ + D′_* +
+1,038,326,399,999,940 = 52,385,124,872,431,314,948,189,146,848,603,890,726,471,509,831,693 < 5.2386·10⁴⁹, and
+N_NM < 1.10009·10⁵¹;
+(d) are at most ρ + 14 < T_12 + 14. A read at a reference point (0, p⃗_b) with b ≠ b₀ occurs only at a level: Step 4′
+is a step of [[thm:iii-i14-3-1]], at b₀, and at a rotating b [[prop:iii-i15-2-5]] has no Step 4′, its rotation
+coordinates being the A_b read at the levels and its A_k being bounded directly. So ρ ≤ C_lev − 11 + I_lev there, and
+ρ + R_base + 16 ≤ C_lev + I_lev + R_base + 5 < T_12 + 14, as
+X_12 = 51,246,486,662,857,739,996,772 exceeds R_base. So every order is at most D_*, and so is their largest, d_*. The
+conventions "h small" of [[sec:iii-i7-1]] and [[sec:iii-i8-1]] and "q small" of [[sec:iii-i14-1]] each fix one order for
+all their uses, the largest of the orders that those uses ask, which (a)–(d) bound; so they too have order at most D_*.
+The
+of [[lem:uc-phi-loss]]); and at ℐ⁺ through [[cor:iii-i-4-2]] for Φ(U) ([[thm:iii-j-2-4]]), which asks the order 3 of
+h + h_rem(q) + h_tot(p⃗), and through [[cor:iii-c-5-3]] for Ψ(U) ([[lem:iii-k-2-2]] (c)), read at its order 5.
+the logarithmic orders that the level steps produce, which this paper bounds only by k̄(λ) ([[rem:cs-sharpness]]). The
+bound for d_NM rests besides on the orders of the smallness conditions, which [[lem:uc-small-orders]] bounds for the
+fixed seminorms of its (d) and [[rem:uc-small-reading]] for the larger ones that [[sec:iii-i8-1]] describes
+([[prop:uc-d-small]]).

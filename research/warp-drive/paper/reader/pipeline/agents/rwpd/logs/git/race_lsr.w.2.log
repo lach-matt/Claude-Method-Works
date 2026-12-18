@@ -1,0 +1,27 @@
+warning: remote HEAD refers to nonexistent ref, unable to checkout
+== move (race_lsr) with /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/w/run/wpd_run.sh
+pushed to ccr-test-ckpt (4445556)
+NOT moved (remote d6af26d, local 4445556, parts 2990f0b89542, recorded 2990f0b89542); local copies kept
+rc=0
+== after
+clone objects: 42124 KB; alternates: /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/git/race_lsr.w/session/.git/objects
+worktree files: ./jets/t1/README.md ./jets/t1/config.json ./jets/t1/parts.sha256 ./jets/t1/verify.out ./jets/t1/wpd_t1.tar.part00 ./jets/t1/wpd_t1.tar.part01 ./jets/t1/wpd_t1.tar.part02 ./jets/t1/wpd_t1.tar.sha256 
+local parts left: parts.sha256 wpd_t1.tar.part00 wpd_t1.tar.part01 wpd_t1.tar.part02 wpd_t1.tar.sha256 
+origin head: d6af26d P|4445556 WP-D jets pass t1: per-cell letter enclosures in 95 MB parts|99ee06a B|
+parts in origin head: 3
+big.bin in clone's own objects: packed
+== rerun
+On branch ccr-test-ckpt
+Your branch is ahead of 'origin/ccr-test-ckpt' by 2 commits.
+  (use "git push" to publish your local commits)
+
+You are in a sparse checkout with 75% of tracked files present.
+
+nothing to commit, working tree clean
+nothing to commit?
+pushed to ccr-test-ckpt (d6af26d)
+moved: local parts removed after the check
+rc=0
+local parts left: parts.sha256 wpd_t1.tar.sha256 
+parts in origin head: 3
+171M	/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/git/race_lsr.w

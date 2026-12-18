@@ -1,0 +1,17 @@
+2026-12-12T12:58:27Z start (10374 MB available): python3 vm.py scripts/prodtime.py pilot/tB2b pilot/tB2b/store/L00/c00100.npz 3 1 res/prod_m3_b1.json cpf3
+mode lanes mmax 3 batch 1 cells 2 cpu 91.0 (45.49 per cell) VmHWM 365480 kB
+{"jets": 1.7336605509999994, "rec": 9.913172029000005, "words": 51.652690418000006, "gram": 27.67582813699999, "w_P": 22.207619302000005, "w_dense": 3.070715768999996, "w_inputs": 25.418024372, "w_algebra": 24.950349143999993, "w_vals": 0.7114157990000081}
+relative to the frozen values: [-1.887379141862766e-15, 1.5543122344752192e-15]
+[vm] ball      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/ball.py
+[vm] tmk       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/tmk.py
+[vm] bjet      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/bjet.py
+[vm] cells     /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/cells.py
+[vm] cells3    /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/cells3.py
+[vm] che       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/che.py
+[vm] letters   /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/letters.py
+[vm] prodbg    /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/prodbg.py
+[vm] cpl       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/cpl.py
+[vm] cpf       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/cpf.py
+[vm] cpfp      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/cpfp.py
+[vm] VmHWM 365480 kB, CPU 91.3 s
+2026-12-12T13:06:41Z end rc=0

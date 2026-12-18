@@ -1,0 +1,5 @@
+2026-12-12T00:30:36Z start (7781 MB available): python3 mexact.py 1 grid_c1.npz 0 3
+[s1] mexact chunk 0 (t 0, s 0..2): P 9; words 6 s, families 5 s; max Mf [0.14  0.538 2.22  8.13 ] H [0.067 0.253 0.747 8.918]
+[s1] mexact chunk 1 (t 1, s 0..2): P 9; words 2 s, families 8 s; max Mf [0.14  0.539 2.221 8.134] H [0.067 0.253 0.747 8.924]
+[s1] mexact chunk 2 (t 2, s 0..2): P 9; words 2 s, families 9 s; max Mf [0.14  0.539 2.222 8.138] H [0.067 0.253 0.748 8.93 ]
+2026-12-12T00:31:08Z end rc=0

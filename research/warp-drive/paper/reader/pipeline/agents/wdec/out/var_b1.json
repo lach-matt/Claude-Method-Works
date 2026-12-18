@@ -1,0 +1,63 @@
+[
+ {
+  "tag": "def",
+  "sw": {}
+ },
+ {
+  "tag": "q",
+  "sw": {
+   "QTOP": 32,
+   "QLEV": 3,
+   "QTOL": 0.002,
+   "QMAX": 14
+  }
+ },
+ {
+  "tag": "o2",
+  "sw": {
+   "QTOP": 32,
+   "QLEV": 3,
+   "QTOL": 0.002,
+   "QMAX": 14,
+   "O2": "cov"
+  }
+ },
+ {
+  "tag": "o2s1",
+  "sw": {
+   "QTOP": 32,
+   "QLEV": 3,
+   "QTOL": 0.002,
+   "QMAX": 14,
+   "O2": "cov",
+   "SEL1": "own",
+   "CANDS": "fine"
+  }
+ },
+ {
+  "tag": "o2s1s0",
+  "sw": {
+   "QTOP": 32,
+   "QLEV": 3,
+   "QTOL": 0.002,
+   "QMAX": 14,
+   "O2": "cov",
+   "SEL0": "pi1",
+   "SEL1": "own",
+   "CANDS": "fine"
+  }
+ },
+ {
+  "tag": "o2s1z1",
+  "sw": {
+   "QTOP": 32,
+   "QLEV": 3,
+   "QTOL": 0.002,
+   "QMAX": 14,
+   "O2": "cov",
+   "ZETA1": "zeta1_ev_lJ.npz",
+   "SEL1": "own",
+   "CANDS": "fine"
+  }
+ }
+]

@@ -1,0 +1,247 @@
+8	Hin26	[Hin26, Section 7 to Proposition 7.4] in dimension 4 + 1, resting on [Hin26a, Sections 3–6 and Appendices A–B], which
+8	Hin26a	[Hin26, Section 7 to Proposition 7.4] in dimension 4 + 1, resting on [Hin26a, Sections 3–6 and Appendices A–B], which
+12	Hin26a	dimension D = 5, the value for which the damping symbol keeps the form of [Hin26a, Lemma 3.2]. The top of the strip of
+49	Hin26	([Hin26, (7.11)]), as δ_g = (δ*_g)* and G_g is symmetric. On stationary sections the spectral family of (□^C_b)* at zero
+54	Hin26	**Theorem {#thm:iii-e-1-1}** (The constraint propagation operator; [Hin26, Theorem 7.1] in dimension 4 + 1.) Let
+79	Hin26	The structure near infinity is that of [Hin26, (7.3)–(7.6)] with the shift 3/2:
+88	Hin26	near ∂X*, as in [Hin26, Section 7.2], unless the Euclidean density is named; for it, H̄_b^(k,β)(|dx|) =
+97	Hin26a	is the modification C_(g,c,e,h) of [Hin26a, (3.1)] with the trace weight 2/3 in place of 1, and □^C_b = □^(C_h)_g of
+98	Hin26a	[Hin26a, (3.2)], with
+126	Hin26	statements of [Hin26, Theorem 7.1] "for v_C ∈ (0, 1), C_0 > 0 and all sufficiently large γ_C" are proved here at this
+340	Hin26a	the semiclassical principal symbol of L_(g,c,e,h) in [[eq:s14-lh]] ([Hin26a, Lemma 3.2]).
+356	Hin26a	So S is B-self-adjoint, and S(λc) = λS(c) for λ > 0; it is the map S of [Hin26a, Lemma 3.9]. On 4 + 1 Minkowski
+551	Hin26a	(v) the condition 2(1 − e)(v − ρ)²/(e(1 − v²)) > 1 − ρ² of [Hin26a, (5.8)] holds for ρ = r/t in
+554	Hin26a	Moreover: (a) conditions (4)–(5) of [Hin26a, Proposition 5.1], which [[lem:iv4-1-4]] restates, off 𝗌𝖿, for
+556	Hin26a	model by terms in ρ_sf C^∞ ([Hin26a, p. 39]);
+559	Hin26a	(ii), which involve only the 1-form and not its derivatives ([Hin26a, p. 41]); (c) in the static time t_s the outer
+780	Hin26c	[[eq:s14-ell]], P_0 := 2δ_gG_gδ*_g, and let the threshold ϑ_ℋ be defined as in [[sec:i-a-1]] ([Hin26c, (5.17)]) with
+784	Hin26c	[Hin26c, (5.17)] is r_h/2; (dr)♯ = ∂_t, dr is future null, and a := ⟨c, dr⟩ = c_t(r_h) = (2r_0)⁻¹;
+1036	Hin26a	**Lemma {#lem:iv4-1-1}** (The fibre algebra; [Hin26a, Lemmas 3.3–3.8] in dimension 4 + 1.) On each fibre, with G(c) < 0,
+1039	Hin26a	ν² − (3 − e)G(c)ζ_0ν + 2(1 − e)G(c)²ζ_0² + eG(c)G(ζ) of [Hin26a, (3.8)], where ζ = ζ_0 c + ζ′ with ζ′ ⊥ c. The
+1040	Hin26a	consequences of these facts that the chapter uses from [Hin26a, Lemmas 3.3–3.8 and Corollary 3.6] are stated and
+1045	Hin26a	**Lemma {#lem:iv4-1-causal}** (Positivity on causal covectors; the statements of [Hin26a, Lemma 3.5, Corollary 3.6 and
+1087	Hin26a	**Lemma {#lem:iv4-1-2}** (The structure at infinity; [Hin26a, (6.4)] in dimension 4 + 1.) Near ∂X, in t_*, ρ and
+1122	Hin26a	**Lemma {#lem:iv4-1-3}** (The indicial roots; [Hin26a, Theorem 4.9] in dimension 4 + 1.) Let h ∈ (0, 10⁻⁶] and b near
+1134	Hin26a	b: g_b − ḡ ∈ ρ²C^∞ and the deviation of c_C are of lower order ([[lem:iv4-1-2]]; [Hin26a, p. 29]: the indicial roots are
+1159	Hin26a	**Lemma {#lem:iv4-1-4}** (The 1-form; [Hin26a, Proposition 5.1] in dimension 4 + 1.) With the weights
+1163	Hin26a	w := ρ_sf^(α_sf+1)ρ_K^(α_K) and w′ := ρ_sf^(α_sf+1), c_C satisfies the conditions (1)–(6) of [Hin26a, Proposition 5.1]
+1165	Hin26a	saddle (the r_0 of [Hin26a]) and r_♯ the inner radius ([[sec:iv5-0]]), these conditions are: (1) r c is past timelike on
+1170	Hin26a	[r_c + r_ce^(1/2)/v, ∞), and on 𝗌𝖿 the two conditions of [Hin26a, (5.8)] hold: −r²ℓ(d(r/t)) is positive definite for
+1183	Hin26a	terms ([[prop:np-10-14]] (a); [Hin26a, p. 39]). [Hin26a, (5.8)] holds outside an interval about v of half-width below
+1183	Hin26a	terms ([[prop:np-10-14]] (a); [Hin26a, p. 39]). [Hin26a, (5.8)] holds outside an interval about v of half-width below
+1220	Hin26a	This section proves [Hin26a, Theorem 5.2] in dimension 4 + 1 ([[thm:iv5-7-3]]) for the constraint propagation operator
+1224	Hin26a	with h_0 uniform in b. [Hin26a, Section 5.2] is a chain of semiclassical estimates, each an identity of symbols or a
+1228	Hin26a	([[lem:iv5-0-5]]). Three families of estimates that [Hin26a] uses without stating them, the propagation through the
+1230	Hin26a	and proved in [[prop:iv5-5-2]] and [[prop:iv5-5-3]]. We follow [Hin26a, pp. 12–17, 25–28, 37–39, 41–66].
+1235	Hin26a	Let r_♯ := r_♭ ∈ (0, ½R₁] be the inner radius of [[ch:s11]] (the inner radius of [Hin26a, Section 5]), r̂ := ¾R₁,
+1236	Hin26a	and r_c := 100R₁ the radius of the saddle point of c_C (the radius r_0 of [Hin26a]; the r_0 = 100 of
+1251	Hin26a	**Definition {#def:iv5-0-1}** (The compactification and the spaces; [Hin26a, Definitions 2.1, 2.2, 2.5, (2.2)–(2.3),
+1270	Hin26a	Diff^k_3b with weights; ∂_(z^μ) ∈ ρ_sf 𝒱_3b(M^♭) by [Hin26a, Section 2];
+1280	Hin26a	([Hin26a, (5.19)]), normed with the density |dg| and the fibre inner product B of [[lem:iv5-0-4]]. On Ω there are three
+1282	Hin26a	and extendible at Σ^♯; (·)^(−,•), extendible at X_0 and supported at Σ^♯; and H̄, extendible at both ([Hin26a,
+1285	Hin26a	**Proposition {#prop:np-10-65-a}** (The calculus in every dimension.) The semiclassical 3b-calculus of [Hin26a,
+1286	Hin23d	Section 2.3] is constructed on ℝ_t × ℝ^(N−1)_x for every N ([Hin23d, pp. 3, 7, 10–12, and Proposition 5.10, p. 109],
+1287	Shu92	N the spacetime dimension), as bounded geometry pseudodifferential operators in the sense of [Shu92] ([Hin23d, p. 12]),
+1287	Hin23d	N the spacetime dimension), as bounded geometry pseudodifferential operators in the sense of [Shu92] ([Hin23d, p. 12]),
+1288	Hin26d	and its bounded geometry construction is that of [Hin26d] for a smooth manifold of any dimension ([Hin26d, Definitions
+1288	Hin26d	and its bounded geometry construction is that of [Hin26d] for a smooth manifold of any dimension ([Hin26d, Definitions
+1289	Hin26d	1.3 and 1.9 and Section 3], with the 3b-algebra among its examples in every dimension, [Hin26d, p. 14, example (10)]).
+1294	Hin26a	**Lemma {#lem:iv5-0-2}** (The metric and the 1-form as 3sc-objects; [Hin26a, Lemmas 2.3–2.4, (2.12)–(2.14), Lemma 5.3]
+1321	Hin26a	because ∂_(z^μ) ∈ ρ_sf 𝒱_3b. The rest is [Hin26a, (2.13)–(2.14)], with the same proof. (On Tangherlini space,
+1326	Hin26a	hG_gE^C the form of [Hin26a], so L_h = 4ih δ_g(c ⊗_s ·) + 2ihe dι_(c♯) is [Hin26a, (3.2)]. Now δ_g and d lie in
+1326	Hin26a	hG_gE^C the form of [Hin26a], so L_h = 4ih δ_g(c ⊗_s ·) + 2ihe dι_(c♯) is [Hin26a, (3.2)]. Now δ_g and d lie in
+1328	Hin26a	symbols are [Hin26a, Lemma 3.2], a pointwise identity free of the dimension ([[prop:np-10-13]] (i)). ∎
+1330	Hin26a	**Lemma {#lem:iv5-0-3}** (The causal facts; [Hin26a, p. 15] and the uses in [Hin26a, Propositions 5.6, 5.16] in
+1330	Hin26a	**Lemma {#lem:iv5-0-3}** (The causal facts; [Hin26a, p. 15] and the uses in [Hin26a, Propositions 5.6, 5.16] in
+1344	Hin26a	*Proof.* (a) The time orientation is the one in which dt is past timelike ([Hin26a, p. 14]). By [[lem:iii-b-3-3]] (e),
+1360	Hin26a	**Lemma {#lem:iv5-0-4}** (The fibre algebra and the subprincipal symbol; [Hin26a, Lemmas 3.3–3.9, Corollary 3.6] in
+1363	Hin26a	bundle map of [[eq:s14-s]], which is [Hin26a, Lemma 3.9] in dimension 4 + 1. There is C > 0, uniform for b ∈ U, such that
+1377	Hin26a	**Lemma {#lem:iv5-0-5}** (The 1-form; [Hin26a, Proposition 5.1] in dimension 4 + 1.) Let (α_sf, α_K) = (−C_0 − 5/2, 1)
+1380	Hin26a	[[lem:iv4-1-4]] ([Hin26a, Proposition 5.1] with r_c for r_0 and r_♯ for its inner radius). The positivity statements
+1387	Hin26a	*Notation* ([Hin26a, (5.19)]). P_h = □_h − iL_h with □_h := h²□_g; ℓ, B and S are as above. ⟨·, ·⟩ is the
+1393	Hin26a	definite field, or is positive definite; [Hin26a] arranges this through the cut-off conditions (∓χχ′)^(1/2) ∈ C^∞.
+1397	Hin26a	**Lemma {#lem:iv5-1-1}** ([Hin26a, Lemma 5.4].) The semiclassical 3b-characteristic set of ρ_sf⁻²P_h is ∂Σ ∪ o.
+1403	Hin26a	*Cut-offs.* With T := T_0 of [[lem:iv5-0-3]] and r̂ for the radius r₊ of [Hin26a], let χ_(τ,j)(τ) and χ_(r,j)(r),
+1404	Hin26a	j = 0, 1, 2, be those of [Hin26a, (5.20)]: χ_(τ,j) = 0 for τ ≤ ((j + ¼)/10)T and χ_(τ,j) = 1 for τ ≥ ((j + ¾)/10)T;
+1409	Hin26a	**Proposition {#prop:iv5-1-2}** ([Hin26a, Proposition 5.5].) Let B_0, B_1 ∈ Ψ⁰_(3b,ħ)(M^♭) with
+1422	Hin26a	**Proposition {#prop:iv5-1-3}** ([Hin26a, Proposition 5.6].) Let B_0, B_1 ∈ Ψ⁰_(3b,ħ)(M^♭) be elliptic at ∂Σ over
+1435	Hin26a	[Hin26a, (5.21) and (5.22)]; the first is a forward, the second a backward propagation estimate.
+1437	Hin26a	*Proof.* We prove [Hin26a, (5.21)] for ω ∈ H^(s,(α_sf,α_K))_(3b,h); the strong sense follows by the standard
+1438	Hin26a	regularisation ([Hin26a, p. 45]). By [[prop:iv5-1-2]] it suffices to work in an h-independent neighbourhood of ∂Σ_±;
+1440	Hin26a	localise near ∂Σ_±. Take the commutant [Hin26a, (5.24)],
+1444	Hin26a	and a quantisation A = A* with WF′(A) = supp a. Then [Hin26a, (5.25)] holds:
+1451	Hin26a	subprincipal, □_h having real scalar principal symbol. This gives [Hin26a, (5.26)]:
+1454	Hin26a	*The commutator and the cut-offs.* ∓(i/2)[P_h, A²] has principal symbol ∓aH_Ga at order h ([Hin26a, (5.27)]). In
+1455	Hin26a	[Hin26a, (5.29)] it is split as follows. Differentiation of χ_± and of χ(𝔛Ĝ) lands off the characteristic set, so these
+1462	Hin26a	*Conclusion.* Cauchy–Schwarz on the left of [Hin26a, (5.25)] gives [Hin26a, (5.30)]. Drop ‖E_Rω‖², which has the sign
+1462	Hin26a	*Conclusion.* Cauchy–Schwarz on the left of [Hin26a, (5.25)] gives [Hin26a, (5.30)]. Drop ‖E_Rω‖², which has the sign
+1464	Hin26a	h^(1/2)‖B̃′_0ω‖, whose wave front set lies near supp a. This proves [Hin26a, (5.21)]; the a priori term is h^(1/2)‖E_Tω‖,
+1467	Hin26a	For [Hin26a, (5.22)], P_h* = □_h* + iL_h* with □_h* − □_h ∈ hDiff¹ and L_h* − L_h ∈ hDiff⁰, and [Hin26a, (5.28)] has
+1467	Hin26a	For [Hin26a, (5.22)], P_h* = □_h* + iL_h* with □_h* − □_h ∈ hDiff¹ and L_h* − L_h ∈ hDiff⁰, and [Hin26a, (5.28)] has
+1468	Hin26a	main term ∓ρ_sf⁻²ℓ, now negative definite. The weights in a become (−α_sf − 2, −α_K). [Hin26a, (5.29)] holds for P_h*,
+1474	Hin26a	By [[lem:iv5-0-4]] there is C with C(ρ_sf⁻²ℓ)² + ρ_sf⁻²G > 0 on ³ᵇT*_Ω M^♭ ∖ o. As in [Hin26a, (5.31)–(5.32)], define
+1485	Hin26a	**Proposition {#prop:iv5-2-1}** ([Hin26a, Proposition 5.8].) Near K⁺ let ρ_K := t⁻¹; the weight at 𝗌𝖿 and the
+1500	Hin26a	These are [Hin26a, (5.33) and (5.34)] with r_c for r_0; (1) propagates control forward into the saddle, (2) backward
+1503	Hin26a	*Proof.* (1) By [[prop:iv5-1-2]] and the ellipticity of 1 + iCL_h*ρ_sf⁻² it suffices to prove [Hin26a, (5.33)] with 𝓛_h
+1504	Hin26a	for P_h, near o. With χ_0, χ_K and ψ as in [Hin26a, (5.35)] (r_c for r_0), take the commutant [Hin26a, (5.36)],
+1504	Hin26a	for P_h, near o. With χ_0, χ_K and ψ as in [Hin26a, (5.35)] (r_c for r_0), take the commutant [Hin26a, (5.36)],
+1505	Hin26a	a = ρ_K^(−α_K)ψ(r)χ_K(𝔛ρ_K)χ_0(𝔛|ζ|), and A = A*. The pairing is [Hin26a, (5.37)–(5.38)]:
+1510	Hin26a	M^♭. This gives [Hin26a, (5.39)], aH_(−ℓ+j)a − Sa² = −c_0a² − b_0² − b_R² + e² + f, with b_0, b_R, e and f those of
+1511	Hin26a	[Hin26a, (5.40)–(5.43)]. Their square roots exist for the following reasons.
+1525	Hin26a	R ∈ Ψ^(−∞)_3b, which is [Hin26a, (5.44)]; the symbol of h⁻¹h³Q_1 vanishes quadratically at o, so it is O(𝔛⁻²) on
+1526	Hin26a	supp a, which gives [Hin26a, (5.45)] by Gårding; and the double commutator lies in hΨ and gives [Hin26a, (5.46)].
+1526	Hin26a	supp a, which gives [Hin26a, (5.45)] by Gårding; and the double commutator lies in hΨ and gives [Hin26a, (5.46)].
+1527	Hin26a	Collecting, fix 𝔛 large and then h small to absorb ‖Aω‖². Then [Hin26a, (5.47)], with WF′(F) ⊂ Ell(𝓛_h), gives
+1528	Hin26a	[Hin26a, (5.48)], and finitely many iterations in h^(1/2) give [Hin26a, (5.33)], with δ := 𝔛⁻¹.
+1528	Hin26a	[Hin26a, (5.48)], and finitely many iterations in h^(1/2) give [Hin26a, (5.33)], with δ := 𝔛⁻¹.
+1532	Hin26a	e, f of [Hin26a]. The same three facts give the square roots, now with b_K from the sign of −ℓ(dt) and e from
+1533	Hin26a	[[lem:iv5-0-5]] (6) on supp ψ′. Q enters with a lower bound by [Hin26a, (5.44)–(5.45)], and the iteration is the same. ∎
+1539	Hin26a	**Proposition {#prop:iv5-3-1}** ([Hin26a, Proposition 5.9].) Let (α_sf, α_K) and δ_r be those of [[lem:iv5-0-5]].
+1554	Hin26a	These are [Hin26a, (5.51) and (5.52)].
+1556	Hin26a	*Proof.* (1) Replace P_h by 𝓛_h. With χ_sf, χ_K and χ_0 as in [Hin26a], take the commutant [Hin26a, (5.53)],
+1556	Hin26a	*Proof.* (1) Replace P_h by 𝓛_h. With χ_sf, χ_K and χ_0 as in [Hin26a], take the commutant [Hin26a, (5.53)],
+1557	Hin26a	a = w⁻¹χ_sf(𝔛ρ_sf)χ_K(ρ_K)χ_0(𝔛|ζ|). Then 𝒞 ∈ ρ_sf^(−2α_sf)ρ_K^(−2α_K)Ψ_3b, and [Hin26a, (5.54)] holds:
+1558	Hin26a	aH_(−ℓ+j)a − Sa² = −c_0ρ_sf²a² − b_0² − b_sf² + e² + f, with the b_0, b_sf, e and f of [Hin26a]. Their square roots
+1571	Hin26a	c_0⁻¹h⁻²‖ρ_sf⁻¹A𝓛_hω‖² + ¼c_0‖ρ_sfAω‖² produces the weights of [Hin26a, (5.51)]. The rest is the proof of
+1575	Hin26a	aH_(−ℓ+j)a + Sa² = c_0ρ_sf²a² + b_0² + b_K² − e² + f, with the symbols of [Hin26a]. These are those of (1) with
+1580	Hin26a	**Proposition {#prop:iv5-4-1}** ([Hin26a, Proposition 5.11].) Let α_sf, δ_r and δ_sf be those of [[lem:iv5-0-5]];
+1596	Hin26a	These are [Hin26a, (5.55) and (5.56)], with the weight w′ = ρ_sf^(α_sf+1) in the commutant.
+1599	Hin26a	(−2δ_sf, 2δ_sf) and equal to 1 on [−(5/4)δ_sf, (5/4)δ_sf]. Then [Hin26a, (5.57)] holds:
+1613	Hin26a	term except f, which is elliptic, has the sign of the main term, by the same three facts. So [Hin26a, (5.56)] carries no
+1618	Hin26a	**Proposition {#prop:iv5-5-1}** ([Hin26a, Proposition 5.12].) Near K⁺ let ρ_K := t⁻¹; the weight at 𝗌𝖿 and the
+1634	Hin26a	These are [Hin26a, (5.58) and (5.59)]: (1) propagates control from the saddle towards the inner boundary, (2) from
+1638	Hin26a	χ₁′(x) = 𝔛x⁻²χ₁(x). Then [Hin26a, (5.60)] holds: aH_(−ℓ+j)a − Sa² = −a² − b_0² + e_R² + e_T² + f, with the b_0, e_R,
+1639	Hin26a	e_T and f of [Hin26a]. The square roots exist for the following reasons.
+1653	Hin26a	[Hin26a, pp. 57–58] states the next propagation estimates as analogous to [[prop:iv5-5-1]]. They are stated and proved
+1658	Hin26a	Each item asserts an estimate (1) for P_h of the form [Hin26a, (5.58)] and an estimate (2) for P_h* of the form
+1659	Hin26a	[Hin26a, (5.59)]. In (b)–(c) the 𝗌𝖿-weight ρ_sf^(α_sf) (resp. ρ_sf^(−α_sf−2)) is included, and P_hω carries two more
+1660	Hin26a	powers of ρ_sf as in [Hin26a, (5.55)].
+1707	Hin26a	is the proof of [[prop:iv5-2-1]]: 𝓛_h, the Q-terms [Hin26a, (5.44)–(5.46)], and the iteration.
+1710	Hin26a	H_(−ℓ)χ₁(φ − φ_1) = χ₁′(−ℓ(dφ)) is now positive, the sign the adjoint pairing [Hin26a, (5.49)] needs. The χ_⋆-terms,
+1747	Hin26a	the adjoint pairing [Hin26a, (5.49)] the main term must be positive. The terms are signed as follows:
+1755	Hin26a	The energy estimates rest on a quadratic form built from G, a covector η and ℓ, which [Hin26a, (5.61)] writes
+1756	Hin26a	T_(G,η,ℓ), on its positivity ([Hin26a, Lemma 5.14]) and on an integrated inequality drawn from it ([Hin26a, Corollary
+1756	Hin26a	T_(G,η,ℓ), on its positivity ([Hin26a, Lemma 5.14]) and on an integrated inequality drawn from it ([Hin26a, Corollary
+1759	Hin26a	**Lemma {#lem:iv5-6-tform}** (The form T_(G,η,ℓ) of [Hin26a, (5.61)] and its positivity, in place of [Hin26a, Lemma
+1759	Hin26a	**Lemma {#lem:iv5-6-tform}** (The form T_(G,η,ℓ) of [Hin26a, (5.61)] and its positivity, in place of [Hin26a, Lemma
+1831	Hin26a	**Corollary {#cor:iv5-6-energy}** (The energy identity and the integrated inequality, in place of [Hin26a, Corollary
+1901	Hin26a	**Proposition {#prop:iv5-6-1}** ([Hin26a, Proposition 5.16] in dimension 4 + 1.) Let α_sf, α_K ∈ ℝ.
+1923	Hin26a	These four estimates are [Hin26a, (5.66)–(5.69)], with T := T_0 and with the radii r_1 < r_2 < r_3 < r₊ of [Hin26a],
+1923	Hin26a	These four estimates are [Hin26a, (5.66)–(5.69)], with T := T_0 and with the radii r_1 < r_2 < r_3 < r₊ of [Hin26a],
+1932	Hin26a	*Proof.* [Hin26a, (5.66)]. Take the multiplier a²L_h with a = ρ_sf^(−α_sf−2)e^(−𝔛τ)H(T_0 − τ)H(r − r_♯) (H the
+1933	Hin26a	Heaviside function), and the pairing [Hin26a, (5.70)],
+1935	Hin26a	[[eq:iv5-6-t]], since H_Ga = 2g⁻¹(ζ, da). This leads to the decomposition [Hin26a, (5.71)], whose derivation only
+1939	Hin26a	term being continuous in the norm of ρ_sf^(α_sf)H²_(3b,h)). Then a da is [Hin26a, (5.72)], and the weight identity
+1940	Hin26a	[Hin26a, (5.73)] holds: aT_(G,−da,ℓ) = ρ_sf⁴T_(ρ_sf⁻²G, −a da, ρ_sf⁻²ℓ), as T is linear in each of its three arguments,
+1955	Hin26a	is |dg| ([[lem:iv5-0-2]] (b)). This gives [Hin26a, (5.74)].
+1957	Hin26a	The other terms of [Hin26a, (5.71)] carry the total weight ρ_sf⁴ of ∇*T∇ and are bounded by [Hin26a, (5.75)] and its
+1957	Hin26a	The other terms of [Hin26a, (5.71)] carry the total weight ρ_sf⁴ of ∇*T∇ and are bounded by [Hin26a, (5.75)] and its
+1960	Hin26a	[Hin26a, (5.70)] is at least −½h⁻¹(‖aP_hω‖² + ‖aL_hω‖²), which gives [Hin26a, (5.76)]. The fundamental theorem of
+1960	Hin26a	[Hin26a, (5.70)] is at least −½h⁻¹(‖aP_hω‖² + ‖aL_hω‖²), which gives [Hin26a, (5.76)]. The fundamental theorem of
+1961	Hin26a	calculus for L_h, [Hin26a, (5.77)], uses [[lem:iv5-0-4]] ([[lem:iv4-1-causal]] (a)) for the future timelike covector
+1962	Hin26a	ρ_sf a d(ρ_sf a). It gives the bulk term C𝔛ρ_sf⁴a² and the two positive δ-terms, hence [Hin26a, (5.78)]. Adding
+1963	Hin26a	[Hin26a, (5.76)] and (5.78) and absorbing for h small gives [Hin26a, (5.66)].
+1963	Hin26a	[Hin26a, (5.76)] and (5.78) and absorbing for h small gives [Hin26a, (5.66)].
+1965	Hin26a	[Hin26a, (5.68)] follows by the same argument with a = ρ_K^(−α_K)e^(𝔛r)H(r − r_1), applied to χω (χ = 1 on r ≤ r_2,
+1967	Hin26a	f_1 = r_1 − r and w = ρ_K^(−α_K)e^(𝔛r). [Hin26a, (5.67) and (5.69)] are the same arguments for P_h* = □_h* + iL_h*,
+1968	Hin26a	whose damping acts backwards, as in [Hin26a]; its damping symbol is −ℓ, for which [[cor:iv5-6-energy]] holds with the
+1971	Hin26a	[[eq:iv5-6-1]]. Run the proof of [Hin26a, (5.66)] at fixed h with a multiplied by H(τ). The boundary τ = 0 then adds to
+1972	Hin26a	[Hin26a, (5.74) and (5.77)] the terms of the boundary τ = T_0 with the opposite sign. Each is a quadratic form in
+1977	Hin26a	#### Combination: [Hin26a, Theorem 5.2] in dimension 4 + 1 {#sec:iv5-7}
+1981	Hin26a	**Proposition {#prop:iv5-7-1}** ([Hin26a, Proposition 5.17] in dimension 4 + 1.) For s ≥ 1 there are h_0 > 0 and C such
+1990	Hin26a	(i) [Hin26a, (5.66)] on τ⁻¹([0, T_0]).
+1992	Hin26a	(ii) [[prop:iv5-1-2]] and [[prop:iv5-1-3]] off o; the a priori term of [Hin26a, (5.21)] lies in
+2018	Hin26a	Together this is the first form of [Hin26a, (5.80)]:
+2023	Hin26a	Then [Hin26a, (5.68)] with r_1 = r_♯, r_2 := r_♯ + (2.75/10)(r̂ − r_♯) and r_3 := ½(r_2 + r̂) estimates ω on
+2024	Hin26a	r⁻¹([r_♯, r_2]) by the region just controlled. This gives [Hin26a, (5.80)], and absorbing the h^N term for h small gives
+2027	Hin26a	For s > 1, the energy estimates are the only step restricted to s = 1, and we extend and restrict, as in [Hin26a].
+2032	Hin26a	[[lem:iv5-0-5]] (6) holds. On {¾r_♯ ≤ r ≤ r_3}, r_3 < r̂, the estimates [Hin26a, (5.68)–(5.69)] of
+2042	Hin26a	**Proposition {#prop:iv5-7-2}** (The adjoint estimate [Hin26a, (5.81)] in dimension 4 + 1.) For s′ ≥ 1 there are h_0 > 0
+2061	Hin26a	(v) [Hin26a, (5.69)] near Σ^♯, which has no a priori term on supported spaces.
+2076	Hin26a	(ix) [[prop:iv5-1-2]] and [[prop:iv5-1-3]] (the adjoint estimate [Hin26a, (5.22)]) off o; the a priori term is near
+2079	Hin26a	(x) [Hin26a, (5.67)] on τ⁻¹([0, ½T_0]), from τ⁻¹([½T_0, T_0]), which is covered by (ii) near 𝗌𝖿, by (viii) elsewhere,
+2084	Hin26a	**Theorem {#thm:iv5-7-3}** ([Hin26a, Theorem 5.2] in dimension 4 + 1.) Let (α_sf, α_K) be as in [[lem:iv5-0-5]] and
+2089	Hin26a	weights ([Hin26a, (5.18)]);
+2106	Hin26a	H^(s,(α_sf,α_K))(Ω)^(•,−) and H^(−s,(−α_sf,−α_K))(Ω)^(−,•) ([Hin26a, Section 2.3]). So the Hahn–Banach theorem gives
+2107	Hin26a	ω ∈ H^(s,(α_sf,α_K))_(3b,h)(Ω)^(•,−) with P_hω = h²f and the bound [Hin26a, (5.18)]. *s > 0.* Higher regularity follows
+2116	Hin26a	dτ to |dg|; the shift ½ does not depend on the dimension ([Hin26a, p. 65]). *Smooth data.* Take f and data smooth with
+2121	Hin26a	linear wave equations with scalar principal symbol applies ([Hin26a, p. 42]). By finite speed of propagation, ω
+2132	Hin26a	C([0, T_0]_τ; ρ_sf^(α_sf)H̄¹_b) ∩ C¹([0, T_0]_τ; ρ_sf^(α_sf)H̄⁰_b): the boundary term at τ = T of [Hin26a, (5.74) and
+2165	Hin26a	[Hin26a, Theorem B.1] in dimension 4 + 1 ([[thm:iv6-3-1]]): the invertibility of the spectral family of the
+2167	Hin26a	three steps, as in [Hin26a, Appendix B, pp. 85–98]: the Fredholm property and index 0 ([[sec:iv6-1]]), by radial
+2169	Hin26a	([[sec:iv6-2]]), by the arguments of [[sec:iv5]]; and the kernel argument of [Hin26a, Section B.4] ([[sec:iv6-3]]).
+2175	Hin26a	η = −dt² + dr² + r²𝑔̸, 𝑔̸ the round metric of 𝕊³. Let c := r⁻¹(dt − v dr) ([Hin26a, (B.1)]) and
+2177	Hin26a	h²□^C = 2h²δGδ* − iL_h with L_h = 4ihδ(c ⊗_s ·) + 2ihe dι_(c♯). Let M := [ℝ̄^(1+4); {r = 0}] ([Hin26a, (B.3)]), with
+2220	Hin26a	**Lemma {#lem:iv6-0-1}** (The structure; [Hin26a, (B.7)–(B.12)] in dimension 4 + 1.)
+2257	Hin26a	**Lemma {#lem:iv6-0-flow}** (The scattering Hamilton flow over ρ = 0; [Hin26a, (B.15)–(B.18) and (B.23)] in dimension
+2313	Hin26a	**Definition {#def:iv6-0-2}** (Admissible orders; [Hin26a, (B.13)] in dimension 4 + 1.) (s, ℓ, β) is *admissible at σ*
+2319	Hin26a	**Proposition {#prop:iv6-1-1}** ([Hin26a, Proposition B.2] in dimension 4 + 1.) For (s, ℓ, β) admissible at
+2330	Hin26a	(for admissible s_0 < s, ℓ_0 < ℓ, β_0 < β, in the strong sense) and its dual ([Hin26a, (B.28)]) hold uniformly for σ in
+2336	Hin26a	- *Sink R_out.* With the commutant [Hin26a, (B.21)], a = ρ^(−ℓ−½)χ_0(ρ)χ₁(|η|²)χ₂(ξ), the principal symbol of
+2337	Hin26a	(i/2)[(□^C)^(σ), A²] is aH_(G_σ)a = ρa𝖧_(p_σ)a, given by [[lem:iv6-0-flow]] (c) ([Hin26a, (B.23)]). That of
+2338	Hin26a	(2i)⁻¹((□^C)^(σ) − (□^C)^(σ)*)A² adds at the zero section the shift [Hin26a, (B.24)]. By [[lem:iv6-0-1]] the shift
+2342	Hin26a	([[lem:iv6-0-1]] (b)), the shift is −2h⁻¹S̄, which gives [Hin26a, (B.25)].
+2344	Hin26a	ℓ < −½ + h⁻¹ min spec S̄ = −½ + h⁻¹(1 − e)(1 − v); this is [Hin26a, (B.26)].
+2348	Hin26a	e^(2iσr)(□^C)^(σ)e^(−2iσr) is the pullback of the spectral family at −σ of that operator ([Hin26a, (B.27)]): with
+2357	Hin26a	The regularisation argument gives the strong form, and this proves [Hin26a, (B.20)], whose error term carries the
+2362	Hin26a	inverse Mellin transform of the normal operator gives [[eq:iv6-1-2]] from [Hin26a, (B.20)] ([[lem:s14-tf-inputs]]
+2363	Hin26a	(ii); [Hin26a, p. 89]). The dual estimate is the same with the propagation reversed.
+2366	Hin26a	[Hin26a, (B.29)], with Q_0 = 2ρh⁻¹S̄, P_1 = Re 2i(ρ²∂_ρ − (3/2)ρ), and Q_3 = (Im σ)Re (□^C)^(0) a nonnegative
+2369	Hin26a	T_j ∈ ρDiff¹_b and R ∈ ρ²Diff¹_b. The rest is subprincipal or elliptic ([Hin26a, p. 90]).
+2409	Mel93	part lies in [β₁ − 2, β − 2). This is Melrose's relative index theorem [Mel93, Theorem 6.5], a theorem on b-operators
+2410	Hin26a	in every dimension ([Hin26a, p. 91]). These are the roots −ι with Re ι ≥ 2: two in the scalar sector l = 0, three in
+2436	Hin26a	**Theorem {#thm:iv6-2-1}** ([Hin26a, Theorem B.4] in dimension 4 + 1.) Let α_sf < b* − 1 and α_cf > 1 − b*, with
+2455	Hin26a	[[prop:iv5-6-1]], with the level-set density r⁴|dr d𝑔̸|, gives [Hin26a, (B.34) and (B.35)] at T := ½, with
+2463	Hin26a	*Nonzero and infinite frequencies.* [Hin26a, (B.37)] is [[prop:iv5-1-3]] with the cut-offs χ_j(τ) of
+2464	Hin26a	[Hin26a, (B.36)] and no cut-off in r. There is no E_r term; the E_τ term is a negative square because ±H_Gτ > 0 at
+2469	Hin26a	a = w⁻¹χ_cf(𝔛ρ_cf)χ_0(𝔛|ζ|)χ₁(t/r), w := ρ_sf^(α_sf+1)ρ_cf^(α_cf−1). The symbol identity is [Hin26a, (B.38)]:
+2485	Hin26a	This gives [Hin26a, (B.39)], whose a priori term lies in τ ≤ (2.75/10)T, covered by [Hin26a, (B.34)]; and
+2485	Hin26a	This gives [Hin26a, (B.39)], whose a priori term lies in τ ≤ (2.75/10)T, covered by [Hin26a, (B.34)]; and
+2486	Hin26a	[Hin26a, (B.40)] for P_h* likewise.
+2496	Hin26a	(a) [Hin26a, (B.39) and (B.40)] hold on {ρ_cf ≤ 4δ_r} ∩ {τ ≥ T/40}, globally in t, with a priori sets in
+2509	Hin26a	*Combination.* *Forward*: [Hin26a, (B.34)] on {τ ≤ ½} and [Hin26a, (B.37)]; (a) forward; (c) (1) on every compact
+2509	Hin26a	*Combination.* *Forward*: [Hin26a, (B.34)] on {τ ≤ ½} and [Hin26a, (B.37)]; (a) forward; (c) (1) on every compact
+2510	Hin26a	subset of Ω ∩ {ρ_cf ≥ 2δ_r}, from [Hin26a, (B.34)] and (a), with ε_X ≤ δ_rT so that its set {½ε_X ≤ t ≤ ε_X} lies
+2511	Hin26a	under [Hin26a, (B.34)], as τ ≤ ε_X/δ_r on {ρ_cf ≥ δ_r}; (b) along 𝗌𝖿 from s ∈ [2δ_r, 3δ_r] (by (a), as
+2512	Hin26a	ρ_cf = s/(1 + s) + O(ρ_sf) near 𝗌𝖿) and from s ∈ [5, 10] (by [Hin26a, (B.34)]), their interior a priori sets by (c);
+2514	Hin26a	[Hin26a, (B.34)], near 𝗌𝖿 by (a), (b), the sink and [Hin26a, (B.34)], and the compact rest by (c). This gives
+2514	Hin26a	[Hin26a, (B.34)], near 𝗌𝖿 by (a), (b), the sink and [Hin26a, (B.34)], and the compact rest by (c). This gives
+2515	Hin26a	[Hin26a, (B.41)] at the Sobolev order 1, and at every order ≥ 1 by extension and restriction. *Adjoint*: the sink,
+2518	Hin26a	t_1 < δ_r/9, as ρ_cf ≥ 2δ_r gives r ≥ 2δ_r), which contains the a priori set of [Hin26a, (B.40)], its χ₂(τ) being
+2520	Hin26a	κ = 1/9, covered by the previous two steps; (a) adjoint, that is [Hin26a, (B.40)], its a priori set
+2521	Hin26a	{(5/2)δ_r ≤ ρ_cf ≤ 4δ_r} covered by (c) (2) and, near 𝗌𝖿, by (b) (2); and [Hin26a, (B.35)], its a priori set
+2532	Hin26a	localisation in (t − 1)/r), together with [Hin26a, (B.37) and (B.39)]. So a solution with zero forcing that is supported
+2536	Hin26a	#### The kernel and [Hin26a, Theorem B.1] in dimension 4 + 1 {#sec:iv6-3}
+2538	Hin26a	**Theorem {#thm:iv6-3-1}** ([Hin26a, Theorem B.1] in dimension 4 + 1.) There is h_tf > 0 such that for h ∈ (0, h_tf),
+2548	Hin26a	:= (e^(iσr)ω_0, −iσre^(iσr)ω_0) at t = 0 ([Hin26a, (B.44)]). As Im σ ≥ 0, |e^(iσr)| ≤ 1, and the scattering derivatives
+2568	Hin26a	**Theorem {#thm:iv4-2-1}** ([[thm:iii-e-1-1]] (1)–(3); [Hin26a, Theorem 6.2] in dimension 4 + 1.) With the constants
+2582	Hin26a	as in [Hin26a, p. 67].
+2585	Hin26a	the sense of [Hin26a, Definition 6.1]: t_* = t − ψ(|x|) with ψ(r) = r − C_ψ + 8m₀r⁻¹ for large r ([[eq:iii-b-3-6]]), and
+2630	Hin26a	**Remark {#rem:s14-other-routes}** (Other routes to surjectivity.) [Hin26a] has two further routes to the
+2631	Hin26a	surjectivity: the index 0 from [Hin26a, Theorem B.1] with
+2632	Hin26a	[[cor:i-c-6-6]], and the radial ordinary differential operators of a static metric with [Hin26a, Theorem 4.9 (3)]. They
+2663	Hin26	[Hin26, proof of Theorem 7.1 (4)] applies [Hin26a, Theorem B.1] at β′ = −β + 3/2 − ε, with the kernel taken on the
+2663	Hin26a	[Hin26, proof of Theorem 7.1 (4)] applies [Hin26a, Theorem B.1] at β′ = −β + 3/2 − ε, with the kernel taken on the
+2664	Hin26c	conormal spaces 𝒜^(a,−β)(tf) of [Hin26c, Definition 5.10], and the adjoint half through [Hin26c, (9.115)].
+2664	Hin26c	conormal spaces 𝒜^(a,−β)(tf) of [Hin26c, Definition 5.10], and the adjoint half through [Hin26c, (9.115)].
+2670	Hin26	**Lemma {#lem:iii-e-2-1}** ([Hin26, Lemma 7.2] in dimension 4 + 1.) (1) (*Invertibility.*) For α ∈ (0, C_0 + 2] and
+2688	Hin26	the identity [Hin26, (7.10)] reads in dimension 4 + 1
+2740	Hin26	**Proposition {#prop:iii-e-3-1}** ([Hin26, Proposition 7.3] in dimension 4 + 1.) Assume (Dyn). (1) (*States.*) There
+2803	Hin26	polyhomogeneity near ∂X, as in [Hin26]; only the remainder weight C_0 + 2, with C_0 large, is used later.
+2807	Hin26	This section proves, for the Myers–Perry metrics g_b with b near b₀, what [Hin26, Section 7.2.1, pp. 140–144]
+2808	Hin26	establishes in dimension 3 + 1: the Lie derivative of g_b along the rotation vector fields ([Hin26, Lemma 7.5]) and the
+2809	Hin26	structure of the vector type 1 dual states ([Hin26, Proposition 7.4]), whose leading term depends on the rotation only
+2811	Hin26	a(b) × a(V) becomes the bracket W = [A, A_V]. [Hin26, Lemma 7.5] becomes an exact identity, δ*_(g_b)V_b = ½D_Ag_b(W),
+2815	Hin26	dimension 6, 4 or 2. [Hin26, (7.19)] holds in a stronger form: D_(g_b)Ric(0)*h♯ vanishes near ∂X, by the
+2816	Hin26	self-adjointness of G D Ric; the argument of [Hin26] uses G² = Id, which fails in dimension 4 + 1.
+2843	Hin26	**Lemma {#lem:iii-e1-2-2}** ([Hin26, Lemma 7.5] in dimension 4 + 1.) Let b = (m, A), A_V ∈ 𝔰𝔬(4), V := V(A_V),
+2876	Hin26	In dimension 3 + 1, [Hin26, (7.20)] has in addition the term −δ*_(g_b)(ρS(a)S′dr + ½d̸(S(a)S′)) at leading order. That
+2880	Hin26	[Hin26, Lemma 7.5].
+2894	Hin26	So the rotations for which [Hin26, (7.16)] holds, here h*_(b,v1)(V) ∈ Ḣ_b^(0,C_0+3) ([[prop:iii-e-3-1]] (2)), form a
+2904	Hin26	**Proposition {#prop:iii-e1-3-1}** ([Hin26, Proposition 7.4] in dimension 4 + 1.) Assume (Dyn). Write A(b) := A for
+3004	Hin26	**Remark {#rem:s14-dim3}** (Comparison with dimension 3 + 1.) [Hin26, (7.31) and (7.18)] are the counterparts in
+3006	Hin26	of [Hin26] enters as 2m_K|x|⁻¹), ρ³ ↔ ρ² and the bracket for the cross product, the same coefficients 1 + 2(v_C ∓ 1)γ_C
+3008	Hin26	2 + 4γ_Cv_C. In [Hin26] the term ρS(a)S′dr + ½d̸(S(a)S′) of the ansatz cancels the pure gauge term of [Hin26, (7.20)];
+3008	Hin26	2 + 4γ_Cv_C. In [Hin26] the term ρS(a)S′dr + ½d̸(S(a)S′) of the ansatz cancels the pure gauge term of [Hin26, (7.20)];
+3017	Hin26	condition [Hin26, (8.13)]. Throughout, (v, e) = (1/2, 1/102400), and
+3031	Hin26	**Proposition {#prop:np-10-52}** (Simplicity and [Hin26, (8.13)] for every l.) (i) For l ≥ 1 put u := l + 1. The four

@@ -484,8 +484,9 @@ occurs only as the root 0 at s0 and as 2 − l at l = 2; every other entry there
 *(e) Simplicity.* Within the roots that do not come from □^C the entries of each type are distinct by the bounds: they
 lie in pairwise disjoint intervals, for instance at sl,
 −l − ¼ < 2 − ι^Υ_(sl,l+2) < −l < 1 − l − ¼ < 2 − ι^Υ_(sl,l+1) < 1 − l < 2 − l, and on the other side
-l + 2 < 1 + ι^Υ_(sl,l+1) < l + 9/4 < l + 3 < 1 + ι^Υ_(sl,l+2) < l + 13/4 < l + 4 (at z = 0 the first and third pairs
-would meet, which is why z > 0 is assumed). The roots from □^C are distinct among themselves by (C2), and at v1 the
+l + 2 < 1 + ι^Υ_(sl,l+1) < l + 9/4 < l + 3 < 1 + ι^Υ_(sl,l+2) < l + 13/4 < l + 4 (at z = 0, 2 − ι^Υ_(sl,l+2)
+would meet −l and 1 + ι^Υ_(sl,l+1) would meet l + 2, which is why z > 0 is assumed).
+The roots from □^C are distinct among themselves by (C2), and at v1 the
 four are distinct as γ_C v_C > 0. A root from □^C equals an integer entry of its type exactly when □^C has a root at
 that integer plus 1: at scalar type l the integer entries are −l, 2 − l, l + 2, l + 4 (with 0, 2, 4 at s0 and −1, 3, 5
 at s1), so these coincidences are the points of (C3) (the root 2 of □^C at s0 and s1 being the one D removes); at
@@ -812,8 +813,9 @@ y := c_v γ_(Υ,H) r_h. At N*ℋ, ζ = ξ dr, the subprincipal symbol of 2L_(b_0
 So the threshold quantity ϑ_ℋ of [[sec:i-a-1]], in a suitable fibre inner product, is any number above
 ϑ_L := max{0, 1 − x, 2 − 2x, −(1 − e_C)x, y, y − 1, 2y − 2}, and the regularity condition is s > ½ + ϑ_L. With the
 choice c_(Υ,H) = −½χ dr of [[sec:iii-d1-1]] (y = 0), x = a_v γ_C r_h > 0, and e_C ∈ (0, 1) makes −(1 − e_C)x < 0; so
-ϑ_L = max(0, 2 − 2x): it is 0 when a_v γ_C r_h ≥ 1, and below 2 always; 2, the threshold s > 5/2 of [Hin26, footnote
-78], is its value without the damping (γ_C = 0). For every δ > 0 there is a neighbourhood of b_0 (and of the
+ϑ_L = max(0, 2 − 2x): it is 0 when a_v γ_C r_h ≥ 1, and below 2 always; 2 is its value without the
+damping (γ_C = 0), which gives the s > 5/2 of [Hin26, footnote 78], stated there for γ_(Υ,H) = 0.
+For every δ > 0 there is a neighbourhood of b_0 (and of the
 modification parameters, in a compact set) on which ϑ_ℋ < ϑ_L + δ in a fixed fibre inner product.
 
 *Proof.* *The terms.* Only the first-order part of 2L_(b_0) = □ + 2E^C δG + 2δ*_(E_C) E^Υ G + 2R ([[eq:iii-f-1-2]])
@@ -872,12 +874,14 @@ the background's 2, 1, 1, 1, 0 lowered by x · (2, 1, 1, 1, 1 − e_C), and the 
 background's −2, −1, −1, −1, 0 raised by y · (2, 1, 1, 1, 1); the other five are 0. The value of x is fixed with c_C in
 [[sec:iv4-0]]; the regularity s is chosen accordingly, once.
 
-**Corollary {#cor:iii-f2-1-2}** (The hypotheses of the spectral theory.) For b near b_0 and the parameters of
-[[sec:iii-f1-1]], L_b^(·) satisfies, with (Dyn), the hypotheses (H1)–(H5) of [[sec:i-a-1]], with ϑ_ℋ < ϑ_L + δ, and
+**Corollary {#cor:iii-f2-1-2}** (The hypotheses of the spectral theory.) Let δ > 0. For b in a neighbourhood
+of b_0 that depends on δ, and the parameters of [[sec:iii-f1-1]], L_b^(·) satisfies, with (Dyn), the
+hypotheses (H1)–(H5) of [[sec:i-a-1]], with ϑ_ℋ < ϑ_L + δ, and
 (H6)–(H7) of [[ch:s02]]: (H1), (H2) and the operator part of (H6) by [[lem:iii-f-2-1]], the threshold at infinity by
 [[eq:iii-f-3-1]] (min spec S̄ = 0), (H7) by [[prop:iii-f-4-1]], and the horizon by [[lem:iii-f2-1-1]], the remaining
 items concerning the metric alone and holding as for □^Υ_b ([[sec:iii-d-2]]–[[sec:iii-d-5]]). Hence, for
-s > ½ + ϑ_L and admissible orders: L_b^(σ) : 𝒳_σ → 𝒴_σ is Fredholm of index 0 for σ ≠ 0, Im σ ≥ 0 ([[thm:i-a-7-2]] (3),
+s > ½ + ϑ_L, with δ < s − ½ − ϑ_L, so that the neighbourhood depends on s, and admissible orders:
+L_b^(σ) : 𝒳_σ → 𝒴_σ is Fredholm of index 0 for σ ≠ 0, Im σ ≥ 0 ([[thm:i-a-7-2]] (3),
 [[thm:i-b-1-3]] (3)); there is C_hf with L_b^(σ) invertible for |σ| ≥ C_hf, Im σ ≥ 0 ([[thm:i-b-1-3]], as
 [[prop:iii-d-6-1]] for □^Υ_b); and the constants and the openness of invertibility are uniform in b ([[thm:i-a-8-1]]).
 The same holds for P′, whose horizon matrix is [[eq:iii-f2-1-1]] at x = 0.
@@ -1797,7 +1801,7 @@ orthonormal) and 2π²m Id_(𝔰𝔬(4)) (the E_ij being orthonormal). ∎
 
 The values of [Hin26] ([Hin24b]'s normalisation 2L, and dt for the s0 dual state) are −16πṁ_K, −16πm_K(q · ȧ) and
 8πm_K(q · c), m_K the Kerr mass; in each dimension the three are ∓8π times the mass and angular momentum and 4π times the
-mass times the centre of mass, in the normalisations used.
+mass times the centre of mass, with L normalised as here; in the normalisation 2L of [Hin26] they are twice these.
 
 ### [Hin26, Lemma 8.15] in dimension 4 + 1 {#sec:iii-f4-4}
 
@@ -1950,7 +1954,8 @@ companions in [Hin26, Step 4 of the proof of Proposition 8.14] would need −3 n
 
 *Remarks on [Hin26].* (a) [Hin26, (8.25)], L* = G ∘ D Ric ∘ G − …, uses G² = Id, which holds in dimension 3 + 1 only;
 in dimension 4 + 1 it is [[eq:iii-f3-4-4]], with G⁻¹ = Id − ⅓g tr, and the inclusion G δ* ker(□^C)* ⊂ ker L* holds as
-there. (b) The threshold s > 5/2 of [Hin26, footnote 78] is that of the operator without constraint damping;
-[[lem:iii-f2-1-1]] gives the threshold with it. (c) In the proof of [Hin26, Proposition 8.14], the printed
+there. (b) [Hin26, footnote 78] takes s > 5/2, stated there for γ_(Υ,H) = 0; here this is the threshold
+without constraint damping, and [[lem:iii-f2-1-1]] gives the lower threshold with it.
+(c) In the proof of [Hin26, Proposition 8.14], the printed
 "−8πm a(V_1) = v_b" has the sign reversed against [Hin26, (8.33)], and [Hin26, (8.35)] prints the scalar type 1
 functional where the vector type 1 functional is meant.

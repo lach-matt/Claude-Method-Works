@@ -1,0 +1,14 @@
+## RIG-S1.6 The rate margin δ (computed)
+
+Every rate times (1 + δ) after the LP (on G0w's grid, where the rates are the piecewise-linear interpolants of the LP's node values,
+φ their exact integral, as in G0w):
+
+| case | δ = 0.1 % | 0.5 % | 1 % | per 1 % |
+|---|---|---|---|---|
+| (1, D_A), the program (G0w) | −0.0045 | −0.0225 | −0.0451 | 0.045 (S-RIG E5: 0.045) |
+| (1, D_A), everything on (allP) | −0.0037 | −0.0183 | −0.0366 | 0.037 (the closing binds there) |
+DELTA-MORE
+
+The cost is linear in δ and small for δ ≤ 1 %. (The δ runs with everything on predate the ratio interpolation of 𝒢 (§4), which moved
+those rows by ≤ 0.007 in f; the costs are differences at fixed everything else and stand.) What δ the fixed-in-advance rates need between G0w's nodes is the dense grid's
+measurement (§7): the admissibility factor at the dense nodes of the rates interpolated from G0w's LP.

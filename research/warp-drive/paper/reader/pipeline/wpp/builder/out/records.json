@@ -1,0 +1,26 @@
+{
+ "(1, '-2.0')": {
+  "numeric_leaves": 5655,
+  "differing": 0,
+  "timing_like": 0,
+  "non_timing": []
+ },
+ "(2, '-2.0')": {
+  "numeric_leaves": 5655,
+  "differing": 0,
+  "timing_like": 0,
+  "non_timing": []
+ },
+ "(1, '-1.1')": {
+  "numeric_leaves": 5655,
+  "differing": 0,
+  "timing_like": 0,
+  "non_timing": []
+ },
+ "(2, '-1.1')": {
+  "numeric_leaves": 5655,
+  "differing": 0,
+  "timing_like": 0,
+  "non_timing": []
+ }
+}

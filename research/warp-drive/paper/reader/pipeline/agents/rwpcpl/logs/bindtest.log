@@ -1,0 +1,11 @@
+2026-12-12T02:27:34Z start (12737 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpl/addq/bindtest.py
+md5      addq rc=1  out:   err: cplmod: parent sidecar /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpl/addq/bind_md5/store/L00/c00234.cpl.np
+md5      cplcheck rc=1    /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpl/addq/bind_md5/store/L01/c00000.cpl.npz: sidecar missing or checksum wrong 
+lowered  addq rc=0  out: extra cpl: 1 chunks written, 38.6 CPU-s  err: 
+lowered  cplcheck rc=0  cplcheck bind_lowered cpl: 3 chunks, 16 cells, 0 problems 
+lowered  child M_0 before [0.17114734 0.19752323 0.17475532 0.19816461 0.16504221 0.18881902
+ 0.16351043 0.19040657]
+         child M_0 after  [0.15978065 0.15978065 0.15978065 0.15978065 0.15978065 0.15978065
+ 0.15978065 0.15978065] (raw [0.17114734 0.19752323 0.17475532 0.19816461 0.16504221 0.18881902
+ 0.16351043 0.19040657])
+2026-12-12T02:29:40Z end rc=0

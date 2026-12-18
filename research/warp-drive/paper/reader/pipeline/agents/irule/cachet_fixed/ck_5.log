@@ -1,0 +1,46 @@
+grid (p_xi 3, p_v 4, M 4) built in 0.0 s
+data on N1: 3 rows in 0.0 s
+  batch checkpoint ignored (short or damaged: checksum); the batch starts from B
+  cell (0,0) max|r| per outer step: 1.59e-02 1.44e-04
+seg 0 diag 0 cells 1: setup 0.0 s, total 0.0 s wall, 0.0 s cpu; per node: 160 us cpu for (N_o, N_i) = (2, 3) [1 threads]
+  so far: c_P = 66.6 us cpu per node per evaluation of P (320-bit), c_I = 1.26 us cpu per node per inner sweep (binary64)
+  cell (0,1) max|r| per outer step: 1.18e-03 5.61e-05
+  cell (1,0) max|r| per outer step: 2.92e-02 3.73e-04
+seg 0 diag 1 cells 2: setup 0.0 s, total 0.1 s wall, 0.1 s cpu; per node: 169 us cpu for (N_o, N_i) = (2, 3) [1 threads]
+  so far: c_P = 70.1 us cpu per node per evaluation of P (320-bit), c_I = 1.16 us cpu per node per inner sweep (binary64)
+  cell (0,2) max|r| per outer step: 1.28e-04 1.21e-05
+  cell (1,1) max|r| per outer step: 1.98e-03 2.33e-04
+seg 0 diag 2 cells 2: setup 0.0 s, total 0.0 s wall, 0.0 s cpu; per node: 134 us cpu for (N_o, N_i) = (2, 3) [1 threads]
+  so far: c_P = 65.2 us cpu per node per evaluation of P (320-bit), c_I = 1.03 us cpu per node per inner sweep (binary64)
+  cell (1,2) max|r| per outer step: 2.79e-04 5.41e-05
+seg 0 diag 3 cells 1: setup 0.0 s, total 0.0 s wall, 0.0 s cpu; per node: 136 us cpu for (N_o, N_i) = (2, 3) [1 threads]
+  so far: c_P = 64.2 us cpu per node per evaluation of P (320-bit), c_I = 1.00 us cpu per node per inner sweep (binary64)
+hand-off of segment 0: digest 4da012dbf88985cee049421f23d7e878aeb6b2434fd969be163f097633d85ec6 (canonical string 29235 bytes; stored 12235 bytes)
+segment 0 done: 6 cells in 0.1 s; element file 150173 bytes
+grid (p_xi 3, p_v 4, M 6) built in 0.0 s
+  cell (2,0) max|r| per outer step: 4.72e-02 3.01e-04
+seg 1 diag 0 cells 1: setup 0.0 s, total 0.0 s wall, 0.0 s cpu; per node: 130 us cpu for (N_o, N_i) = (2, 3) [1 threads]
+  so far: c_P = 62.7 us cpu per node per evaluation of P (320-bit), c_I = 0.97 us cpu per node per inner sweep (binary64)
+  cell (2,1) max|r| per outer step: 3.14e-03 6.47e-05
+seg 1 diag 1 cells 1: setup 0.0 s, total 0.0 s wall, 0.0 s cpu; per node: 135 us cpu for (N_o, N_i) = (2, 3) [1 threads]
+  so far: c_P = 62.2 us cpu per node per evaluation of P (320-bit), c_I = 0.95 us cpu per node per inner sweep (binary64)
+  cell (2,2) max|r| per outer step: 5.06e-04 2.39e-05
+seg 1 diag 2 cells 1: setup 0.0 s, total 0.0 s wall, 0.0 s cpu; per node: 133 us cpu for (N_o, N_i) = (2, 3) [1 threads]
+  so far: c_P = 61.7 us cpu per node per evaluation of P (320-bit), c_I = 0.94 us cpu per node per inner sweep (binary64)
+hand-off of segment 1: digest 7cd3ef244c3ec07e75f9b74e26847114b3b8f45686ef4cbf26562519dc4268e7 (canonical string 40812 bytes; stored 17069 bytes)
+segment 1 done: 3 cells in 0.1 s; element file 45619 bytes
+grid (p_xi 3, p_v 4, M 8) built in 0.0 s
+  cell (3,0) max|r| per outer step: 6.62e-02 5.68e-04
+seg 2 diag 0 cells 1: setup 0.0 s, total 0.0 s wall, 0.0 s cpu; per node: 126 us cpu for (N_o, N_i) = (2, 3) [1 threads]
+  so far: c_P = 60.9 us cpu per node per evaluation of P (320-bit), c_I = 0.92 us cpu per node per inner sweep (binary64)
+  cell (3,1) max|r| per outer step: 4.40e-03 2.21e-04
+seg 2 diag 1 cells 1: setup 0.0 s, total 0.0 s wall, 0.0 s cpu; per node: 134 us cpu for (N_o, N_i) = (2, 3) [1 threads]
+  so far: c_P = 60.7 us cpu per node per evaluation of P (320-bit), c_I = 0.91 us cpu per node per inner sweep (binary64)
+  cell (3,2) max|r| per outer step: 1.11e-03 4.78e-05
+seg 2 diag 2 cells 1: setup 0.0 s, total 0.0 s wall, 0.0 s cpu; per node: 133 us cpu for (N_o, N_i) = (2, 3) [1 threads]
+  so far: c_P = 60.5 us cpu per node per evaluation of P (320-bit), c_I = 0.90 us cpu per node per inner sweep (binary64)
+hand-off of segment 2: digest 1a1addc9827fa26c03950c5ec82a4885f63a15c3c9c9d9f0827cfd2842025ed6 (canonical string 52421 bytes; stored 21954 bytes)
+segment 2 done: 3 cells in 0.1 s; element file 77153 bytes
+grid (p_xi 3, p_v 4, M 4) built in 0.0 s
+data on N1: 3 rows in 0.0 s
+case sha256 7e3031563bce9558462c30329dfc332f3e24cb2069d0ca8a9807a4ffc3f0884f

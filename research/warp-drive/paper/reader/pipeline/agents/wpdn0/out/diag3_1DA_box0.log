@@ -1,0 +1,27 @@
+box 0 elem 1 xi -9.105 -9.010454545454545 pure K 16
+J_R_v0_u0_x0     q 0  sup|a| 9.600e+01  ea 0.000e+00 | sup|J| 9.843e-46  J.eps 0.000e+00 | term poly 9.450e-44  term eps 0.000e+00  (ea*supJ 0.000e+00, supa*Jeps 0.000e+00)
+J_R_v0_u1_x0     q 0  sup|a| 5.528e+01  ea 0.000e+00 | sup|J| 1.588e-43  J.eps 0.000e+00 | term poly 8.739e-42  term eps 1.242e-59  (ea*supJ 0.000e+00, supa*Jeps 0.000e+00)
+J_m_v0_u0_x0     q 0  sup|a| 4.919e+02  ea 0.000e+00 | sup|J| 2.575e-02  J.eps 0.000e+00 | term poly 1.166e+01  term eps 8.394e-31  (ea*supJ 0.000e+00, supa*Jeps 0.000e+00)
+J_m_v0_u0_x0     q 1  sup|a| 4.919e+02  ea 0.000e+00 | sup|J| 2.575e-02  J.eps 0.000e+00 | term poly 1.166e+01  term eps 8.394e-31  (ea*supJ 0.000e+00, supa*Jeps 0.000e+00)
+J_m_v0_u1_x0     q 0  sup|a| 3.732e+02  ea 0.000e+00 | sup|J| 3.354e-02  J.eps 0.000e+00 | term poly 1.166e+01  term eps 5.804e-31  (ea*supJ 0.000e+00, supa*Jeps 0.000e+00)
+J_m_v0_u1_x0     q 1  sup|a| 3.732e+02  ea 0.000e+00 | sup|J| 3.354e-02  J.eps 0.000e+00 | term poly 1.166e+01  term eps 5.804e-31  (ea*supJ 0.000e+00, supa*Jeps 0.000e+00)
+J_n_v0_u0_x0     q 0  sup|a| 2.459e+02  ea 0.000e+00 | sup|J| 1.407e-02  J.eps 0.000e+00 | term poly 3.185e+00  term eps 2.293e-31  (ea*supJ 0.000e+00, supa*Jeps 0.000e+00)
+J_n_v0_u0_x0     q 1  sup|a| 2.459e+02  ea 0.000e+00 | sup|J| 1.407e-02  J.eps 0.000e+00 | term poly 3.185e+00  term eps 2.293e-31  (ea*supJ 0.000e+00, supa*Jeps 0.000e+00)
+J_n_v0_u1_x0     q 0  sup|a| 1.866e+02  ea 0.000e+00 | sup|J| 1.832e-02  J.eps 0.000e+00 | term poly 3.185e+00  term eps 1.585e-31  (ea*supJ 0.000e+00, supa*Jeps 0.000e+00)
+J_n_v0_u1_x0     q 1  sup|a| 1.866e+02  ea 0.000e+00 | sup|J| 1.832e-02  J.eps 0.000e+00 | term poly 3.185e+00  term eps 1.585e-31  (ea*supJ 0.000e+00, supa*Jeps 0.000e+00)
+J_s_v0_u0_x0     q 0  sup|a| 1.260e+03  ea 0.000e+00 | sup|J| 9.012e-46  J.eps 0.000e+00 | term poly 1.093e-42  term eps 4.647e-56  (ea*supJ 0.000e+00, supa*Jeps 0.000e+00)
+J_s_v0_u0_x0     q 1  sup|a| 1.260e+03  ea 0.000e+00 | sup|J| 9.012e-46  J.eps 0.000e+00 | term poly 1.093e-42  term eps 4.647e-56  (ea*supJ 0.000e+00, supa*Jeps 0.000e+00)
+SUM: poly part l1 3.044e-15 (of which ball radii 3.119e-63)  remainder 3.615e-30
+seed R      thin |c_K| 0.000e+00  thick |c_(K+1)| 0.000e+00  thick |c_K| 0.000e+00
+seed Om2    thin |c_K| 0.000e+00  thick |c_(K+1)| 0.000e+00  thick |c_K| 0.000e+00
+seed a      thin |c_K| 0.000e+00  thick |c_(K+1)| 0.000e+00  thick |c_K| 0.000e+00
+seed dxidu  thin |c_K| 0.000e+00  thick |c_(K+1)| 0.000e+00  thick |c_K| 0.000e+00
+jet m tau-coefficient l1 by row 14:0.00e+00 16:0.00e+00 17:0.00e+00 20:0.00e+00 26:0.00e+00
+jet n tau-coefficient l1 by row 14:0.00e+00 16:0.00e+00 17:0.00e+00 20:0.00e+00 26:0.00e+00
+jet R tau-coefficient l1 by row 14:0.00e+00 16:0.00e+00 17:0.00e+00 20:0.00e+00 26:0.00e+00
+jet s tau-coefficient l1 by row 14:0.00e+00 16:0.00e+00 17:0.00e+00 20:0.00e+00 26:0.00e+00
+
+real	0m6.576s
+user	0m0.776s
+sys	0m0.065s
+exit 0

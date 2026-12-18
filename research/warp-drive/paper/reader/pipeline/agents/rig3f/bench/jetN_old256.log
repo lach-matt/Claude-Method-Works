@@ -1,0 +1,3 @@
+RESULT old N=2 cells=256 jets cold 10.068 warm 7.607 ms/cell; jet product 0.025 ms/cell; median rad of W-jet coefficients 2.142e-09
+RESULT old N=3 cells=256 jets cold 29.490 warm 32.167 ms/cell; jet product 0.093 ms/cell; median rad of W-jet coefficients 3.485e-09
+RESULT old N=4 cells=256 jets cold 125.519 warm 146.966 ms/cell; jet product 0.261 ms/cell; median rad of W-jet coefficients 5.320e-09

@@ -1,0 +1,6 @@
+== (2,1) batch 54 under the fix 16:18:47
+  element (2,1): batch 54 (8 cells) 94.0 CPU-s, max G 62.3321
+VmHWM 1314 MB
+== end 16:20:33
+
+[run.sh] rc 0 cpu 94.2 s wall 107 s maxrss 1314 MB

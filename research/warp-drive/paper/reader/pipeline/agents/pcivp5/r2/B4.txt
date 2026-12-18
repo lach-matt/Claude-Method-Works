@@ -1,0 +1,83 @@
+#### Dependence on the past and the constraints {#sec:loc-t5-dependence}
+
+**Lemma {#lem:loc-t5-energy}** (Energy with an integrated non-local term.) Let 𝒟, B_0, B_1, 𝐀^μ, M and 𝒟_s be as in
+[[lem:loc-cone-energy]], in a chart (t, x) whose slices are spacelike for the systems concerned and without the condition
+that the pieces of B_1 meet the slices transversally, and let z ∈ C¹(𝒟) solve 𝐀^μ ∂_μ z = Mz + 𝔫 on 𝒟, with z = 0 on B_0
+and 𝔫 measurable with ∫_(𝒟_s) |𝔫|² ≤ C_𝔫 ∫_(𝒟_s) |z|² for every s. Then z = 0 on 𝒟.
+
+*Proof.* As in the proof of [[lem:loc-axis-energy]], the divergence theorem on the Lipschitz domains 𝒟_s gives e(s) ≤
+∫_(𝒟_s) (C |z|² + 2 |z| |𝔫|) ≤ (C + 1 + C_𝔫) ∫_(𝒟_s) |z|² ≤ C′ ∫_(t_0)^s e, t_0 the least time on 𝒟, the integral over B_1
+being nonnegative and that over B_0 zero; Gronwall's inequality gives e = 0. ∎
+
+**Lemma {#lem:loc-t5-past}** (The past of the edges.) U = Û on P ∩ 𝒰^♭. So U − Û vanishes with all its derivatives on N
+∩ 𝒰^♭, g, the densities and the further phases induce the data there, and near the points where an edge meets an axis the
+edge sections of the slices of t_A are leaves of U for every family A whose closure is used there.
+
+*Proof.* On P, 𝔄_χ(𝐔) = F̃ = 𝔄_χ(Û) ([[lem:loc-t5-residual]] (a)). As in the proof of [[lem:loc-axis-past]], z := 𝐔 − 𝐔̂
+satisfies on 𝒟 := the closure of P ∩ 𝒰^♭ a system 𝐀^μ ∂_μ z = Mz + 𝔫, with 𝐀^μ at 𝐔̂, M bounded and 𝔫 the difference of
+the terms in σ_A, times bounded factors. Let B_0 := 𝒟 ∩ {τ = τ_init}, where z = 0, and B_1 the pieces of N and of the
+far cuts; there the outward conormals are du, dv, du + κdv and dv + κdu, future causal for Ĝ and nonnegative on the
+transport fields, which are future causal or, where ξ_A < 1, convex combinations of P_A and P̄_A; so the boundary matrix
+is nonnegative (the paragraph after [[lem:loc-cone-energy]]). Let x ∈ 𝒟_s at which the closure of a family A is used, so
+ρ_i(x) < δ_♮/2 for an axis i and, for a further family, ξ_A(x) ≠ 0, and let D := (𝒟 ∪ {τ ≤ τ_init}) ∩ {t_A = t_A(x)} ∩
+{τ ≤ s}. Every point y of D near the axis has its arc of Û in D: in {τ ≤ τ(y)} by [[lem:loc-t5-times]] (c); in the closure
+of P, since near a point where an edge meets axis i the edge section of the slice is a leaf of Û for A
+([[lem:loc-t5-faces]]), A crossing that edge there, ξ_A vanishing near the tangency sets, or A being adapted; away from
+the edges and from the far cuts, the arc being within C_L δ_♮² of y, for δ_♮ small; and ξ_A vanishing near the far cuts,
+whose slices are unions of spheres, the leaves of the adapted families. The arcs in {τ ≤ τ_init} lie where z = 0.
+[[lem:class-leaf-arc]] (c), with V := Û and U := U, gives ‖σ_A[U] − σ_A[Û]‖_(L²(D∩𝒰_(δ′/2)(p))) ≤ C ‖z‖_(L²(D∩𝒰_(δ′)(p)))
+at every point p of the axis; squaring and integrating over t_A(x), by Fubini's theorem in the chart (t_A, y), ∫_(𝒟_s)
+|𝔫|² ≤ C ∫_(𝒟_s) |z|². [[lem:loc-t5-energy]] gives z = 0. The last claim is [[lem:loc-t5-faces]] with V := U. ∎
+
+**Lemma {#lem:loc-t5-constraints}** (The constraints.) Let 𝒦_A″ ⊃ 𝒦_A′ be the compact set defined in the proof, and 𝒯_A
+the union of the integral curves of P_A in 𝒯 = F ∩ {τ ≤ s*} from 𝒦_A″. On 𝒯, g⁻¹(p_A, p_A) = 0, dp_A = 0 and Θ_A = div_g
+P_A for the adapted families, and on 𝒯_A for every further family A, and D(g) = 0. There are smooth G-invariant functions
+u_in, u_out on 𝒰′ := (P ∩ 𝒰^♭) ∪ 𝒯 and u_A on a neighbourhood of 𝒯_A with p_in = −du_in, p_out = −du_out, p_A = −du_A,
+u_in = v and u_out = u on P ∩ 𝒰^♭ and u_A = û_A on P near 𝒦_A″; q_A vanishes on 𝒯 ∖ 𝒯_A; and (g, u_in, u_out, u_A,
+q_in, q_out, q_A) solves [[eq:class-system]] with N_f families on 𝒯, with Ric(g) = Σ_A q_A du_A ⊗ du_A, in the gauge D(g)
+= 0 relative to Ĝ, and with q_A ≥ 0 on Q1 for every family.
+
+*Proof.* *The sets.* Let δ_2 > 0. Near the generator of the edge that A crosses at axis i, let 𝒦_A″ consist of 𝒦_A′ and
+of the caps {ρ_i ≤ δ_2} of the A-sections that meet 𝒦_A′ ∩ {ρ_i ≤ δ_2}. For δ_2 small, 𝒦_A″ satisfies (F-a) and (F-b),
+and we choose 𝒦_A′ and ξ_A for 𝒦_A″ from the start, as we may, so that the curves from 𝒦_A″ lie in {ξ_A = 1}
+([[lem:loc-t5-existence]]). By [[lem:loc-t5-past]] the quantities below vanish, with all their derivatives, on N ∩ 𝒰^♭,
+as they do for Û, on N ∩ {ζ_A = 1} for a further family. Every point of 𝒯 (of 𝒯_A) lies on an integral curve of P_A that,
+followed backwards, stays in 𝒯 (in 𝒯_A ⊂ {ξ_A = 1}) until it reaches N: τ decreases along it at a rate bounded below,
+and it cannot leave 𝒯 through its slice in {τ = s*}. *The phases.* For the adapted families this is the paragraph *The
+phases* of the proof of [[lem:loc-axis-propagation]], with 𝒯 and 𝒰′ in place of 𝔗(s*) and its 𝒰′. For a further family,
+on 𝒯_A, where ξ_A = 1, (Aug2) holds, and P_A(ν_A) = 0, ℒ_(P_A) dp_A = d(i_(P_A) dp_A) = 0 where ν_A = 0
+([[prop:class-augmented]] (b)), ν_A := g⁻¹(p_A, p_A); so ν_A = 0 and dp_A = 0 on 𝒯_A, these vanishing on N. Then ℒ_(P_A)
+p_A = d(i_(P_A) p_A) = dν_A = 0. Let u_A be constant along the integral curves of P_A and equal to û_A on N near 𝒦_A″;
+then ℒ_(P_A) du_A = 0 and du_A = −p_A on N, so p_A = −du_A on 𝒯_A, and on a neighbourhood of it on which the curves are
+defined. *The gauge and the expansions.* Let U′ be U with each Θ_A replaced by div_g P_A = □_g(−u_A) where u_A is
+defined. For an eikonal u_A the level sets of u_A in a slice of t_A, near an axis, are leaves of U′, by
+[[lem:loc-axis-leaf]] (ii): p_A vanishes on them, and their expansion is □_g(−u_A), as in the proof of its part (iii).
+For s ≤ s* and a further family put D_(A,t,s) := 𝒯_A ∩ {t_A = t} ∩ {τ ≤ s}, and D_(A,t,s) := 𝒯 ∩ {t_A = t} ∩ {τ ≤ s} for
+the adapted ones. Every point of D_(A,t,s) within δ_♮/2 of an axis has its arc of U′ in D_(A,t,s): in {τ ≤ s} by
+[[lem:loc-t5-times]] (c); in F, the edge sections being leaves of U′ near the points where an edge meets the axis
+([[lem:loc-t5-past]], [[lem:loc-axis-leaf]] (iii)) and leaves not crossing; and, for a further family, in 𝒯_A: the arc
+lies in the level set of u_A through the point, whose points near the axis lie on integral curves of P_A from the cap of
+that level set in the edge, contained in 𝒦_A″ for δ_♮ e^(L(s*−τ_c)) ≤ δ_2, L a Lipschitz constant of the flow of P_A,
+the axis being invariant under the flow as [P_A, K_i] = 0. With Δ_A := Θ_A − div_g P_A, subtracting the equation of
+[[eq:class-raychaudhuri]] for the eikonal from the closure row, as in the proof of [[lem:loc-axis-propagation]] and with
+[[eq:class-defect]] off the axes and [[prop:class-augmented]] (e),
+
+    P_A(Δ_A) = −Δ_A ((1 − ψ_♮)(Θ_A + div_g P_A − 2κ_A1 − 2κ_A2) + ½ ψ_♮ (Θ_A + div_g P_A − 2κ_A⊥))
+               − ½ ψ_♮ (σ_A[U]² − σ_A[U′]²) + g(∇_(P_A) D, P_A) + L(P_A, P_A),
+
+and D solves [[eq:class-gauge-wave]] with B_g T = Σ_A Δ_A q_A p_A. U′ has bounds (M, c) on the slices, the norm of
+[[lem:loc-t5-existence]] controlling div_g P_A at the order k − 1, as in Step 10 of the proof of [[thm:class-stability]].
+[[lem:class-leaf-arc]] (c) with V := U′, U − U′ having the components Δ_A only, bounds the term in σ_A in
+L²(D_(A,t,s) ∩ 𝒰_(δ′/2)(p)) by C ‖Δ_A‖_(L²(D_(A,t,s))). On 𝒯 ∩ {τ ≤ s} the edges are the past boundary, where D, ∂D
+and Δ_A vanish; the lateral boundary of 𝒯_A is ruled by integral curves of P_A, so the transport of Δ_A has no flux
+through it, and Δ_A is estimated on 𝒯_A only, as q_A, the only other entry of family A in the equations of D, vanishes
+on 𝒯 ∖ 𝒯_A (below); and {τ = s} is spacelike. So the first-order variables of D and the Δ_A satisfy, on 𝒯, a system
+of the form of [[lem:loc-t5-energy]], the non-local terms being bounded after integration over t by Fubini's theorem,
+and D = 0, Δ_A = 0. Then (Aug1) is Ric(g) = Σ_A q_A p_A ⊗ p_A and (Aug4) the conservation law, as in the proof of
+[[lem:loc-cone-constraints]]. *The densities.* The row of q_A is ξ_A (P_A(q_A) + Θ_A q_A) + (1 − ξ_A) P̄_A(q_A − q̂_A) =
+0, and q̂_A vanishes where ξ_A < 1, its support lying in the interior of {ξ_A = 1}; so q_A is transported along the
+integral curves of ξ_A P_A + (1 − ξ_A) P̄_A, which on 𝒯 start on N, homogeneously, and vanishes along those that do not
+start in 𝒦_A, where q_A = q̂_A = 0 on N. The curves from 𝒦_A lie in 𝒯_A, where ξ_A = 1. So q_A vanishes on 𝒯 ∖ 𝒯_A, and
+along each curve keeps the sign of its value on N; a curve that reaches Q1 starts on N ∩ Q1, where the densities are
+nonnegative, u and v not decreasing along it. ∎
+

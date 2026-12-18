@@ -1,0 +1,127 @@
+2026-12-12T16:48:55Z start (12749 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/run/vm.py wpfrun.py 1 A
+case (1, A) mu 1e-05: s1 (leaf) 0.000116365 (evaluator HMAX 0.000749989, PORT-B stand-in 7.49989e-05), x^psi 0.000660442, x^psi_q 0.0115641; h = 2e-4 >= s1
+chart-cell stub at 200 node boxes reproduces the node values: True
+C_(E,0)(y)^2 in [1.452883874713e-04, 1.452886536785e-04], C_(E,0)(y^h)^2 in [2.297315987662e-04, 2.297318724734e-04] (y0 = 1.000000e+10, y1 = 1.000000e+05, y0h = 1.000000e+08); 0s
+cover: 16384 cells, jets + tier2 + terms 47s; If max 0.07194, Ih max 0.07194; branch B (f) on 100.0% of cells; u0 (upper) min/median/max 1.12/1.62/2.07
+face tables: 169 candidate forms x (f, h), 256 slabs x 128 thresholds, 9s; 11 forms selected
+  refine 0: 16384 cells, 2 hot pieces, 5 hot cells, best piece bound exp(4.2542); 0s
+  refine 1: 16419 cells, 2 hot pieces, 5 hot cells, best piece bound exp(4.2284); 1s
+  refine 2: 16454 cells, 2 hot pieces, 45 hot cells, best piece bound exp(4.2072); 2s
+  refine 3: 16753 cells, 2 hot pieces, 173 hot cells, best piece bound exp(4.1869); 5s
+  refine 4: 17906 cells, 2 hot pieces, 1030 hot cells, best piece bound exp(4.1743); 10s
+  refine 5: 24928 cells, 2 hot pieces, 6110 hot cells, best piece bound exp(4.1707); 35s
+  refined face tables: 24928 cover cells, 36s
+Pi face tables (C_1^Pi n = 1 and Gamma at u0): 24928 cover cells, s_u = 2, 117s; status FLOAT
+EntryAleph built: 24928 cover cells, 212s wall
+ported tables: 11 forms, s_u 2 (k_dir) / 2 (k_dir^Lambda in the u1 rule), Sigma^Pi proved on 100.0% (k_dir) / 100.0% (k_dir^Lambda) of 24928 cover cells; 5s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 1393694455522.6472, "entry_txtPi1L": 1388523145816.8306, "entry_Pi1L2": 1393856651669.464, "entry_Pi1L": 1388684740134.0967, "entry_txtold": 1391944826494.506, "entry_old": 1392106819022.025}
+query level 1: {"level": 1, "cells": 624, "infinite": 0, "entry_txtPi1L2": 1006643096796.2941, "entry_txtPi1L": 1002906159831.4901, "entry_Pi1L2": 1006760248465.2794, "entry_Pi1L": 1003022876601.1514, "entry_txtold": 1005344476333.5552, "entry_old": 1005461476870.9675}
+query level 2: {"level": 2, "cells": 736, "infinite": 0, "entry_txtPi1L2": 912024488792.6627, "entry_txtPi1L": 908639143447.2047, "entry_Pi1L2": 912130628884.7745, "entry_Pi1L": 908744889557.717, "entry_txtold": 910855950236.1471, "entry_old": 910961954335.4302}
+query level 3: {"level": 3, "cells": 848, "infinite": 0, "entry_txtPi1L2": 862943813930.1139, "entry_txtPi1L": 859740453143.1613, "entry_Pi1L2": 863044242084.2076, "entry_Pi1L": 859840508494.7556, "entry_txtold": 861824003447.0592, "entry_old": 861924301279.2272}
+cell over evaluator nodes: {"krec_Pi1L2/x_krec": {"cells": 645, "min": 0.091354925823281, "med": 0.14376651611575125, "max": 0.21123898478360476, "below_1": 645}, "C1L2/x_C1": {"cells": 645, "min": 0.09084162576248614, "med": 0.14079056427469097, "max": 0.20563056936597934, "below_1": 645}, "CP0_txt/x_CP0v": {"cells": 645, "min": 0.10849277638962967, "med": 0.16213112891219525, "max": 0.23693407216080684, "below_1": 645}, "entry_txtPi1L2/x_CP": {"cells": 645, "min": 0.09135492582328102, "med": 0.15627877134391988, "max": 0.2369340721608069, "below_1": 645}}
+W sup: {"entry_txtPi1L2": 11.93598251982358, "entry_txtPi1L": 11.934367361963938, "entry_Pi1L2": 11.936033059447013, "entry_Pi1L": 11.93441790158737, "entry_txtold": 11.935418585852872, "entry_old": 11.935469125476304}
+DONE (1, A) cpu 182s wall 223s VmHWM 428 MB
+[vm] VmHWM 438144 kB, CPU 182.1 s
+2026-12-12T16:52:38Z end rc=0
+2026-12-12T16:52:38Z start (12308 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/run/vm.py wpfrun.py 1 A
+case (1, A) mu 1e-05: s1 (leaf) 0.000116365 (evaluator HMAX 0.000749989, PORT-B stand-in 7.49989e-05), x^psi 0.000660442, x^psi_q 0.0115641; h = 2e-4 >= s1
+chart-cell stub at 200 node boxes reproduces the node values: True
+C_(E,0)(y)^2 in [1.452883874713e-04, 1.452886536785e-04], C_(E,0)(y^h)^2 in [2.297315987662e-04, 2.297318724734e-04] (y0 = 1.000000e+10, y1 = 1.000000e+05, y0h = 1.000000e+08); 0s
+cover: 16384 cells, jets + tier2 + terms 63s; If max 0.07194, Ih max 0.07194; branch B (f) on 100.0% of cells; u0 (upper) min/median/max 1.12/1.62/2.07
+face tables: 169 candidate forms x (f, h), 256 slabs x 128 thresholds, 8s; 11 forms selected
+  refine 0: 16384 cells, 2 hot pieces, 5 hot cells, best piece bound exp(4.2542); 0s
+  refine 1: 16419 cells, 2 hot pieces, 5 hot cells, best piece bound exp(4.2284); 1s
+  refine 2: 16454 cells, 2 hot pieces, 45 hot cells, best piece bound exp(4.2072); 2s
+  refine 3: 16753 cells, 2 hot pieces, 173 hot cells, best piece bound exp(4.1869); 4s
+  refine 4: 17906 cells, 2 hot pieces, 1030 hot cells, best piece bound exp(4.1743); 9s
+  refine 5: 24928 cells, 2 hot pieces, 6110 hot cells, best piece bound exp(4.1707); 36s
+  refined face tables: 24928 cover cells, 36s
+Pi face tables (C_1^Pi n = 1 and Gamma at u0): 24928 cover cells, s_u = 2, 100s; status FLOAT
+EntryAleph built: 24928 cover cells, 211s wall
+ported tables: 11 forms, s_u 2 (k_dir) / 2 (k_dir^Lambda in the u1 rule), Sigma^Pi proved on 100.0% (k_dir) / 100.0% (k_dir^Lambda) of 24928 cover cells; 3s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 1421701951433.7747, "entry_txtPi1L": 1416247435464.776, "entry_Pi1L2": 1421867407052.4941, "entry_Pi1L": 1416412256294.8086, "entry_txtold": 1419688679576.204, "entry_old": 1419853900893.2542}
+query level 1: {"level": 1, "cells": 624, "infinite": 0, "entry_txtPi1L2": 1026924851614.1234, "entry_txtPi1L": 1022982842390.0737, "entry_Pi1L2": 1027044363644.4269, "entry_Pi1L": 1023101895655.04, "entry_txtold": 1025435320975.2948, "entry_old": 1025554659656.1749}
+query level 2: {"level": 2, "cells": 736, "infinite": 0, "entry_txtPi1L2": 930395926631.6852, "entry_txtPi1L": 926824823936.7933, "entry_Pi1L2": 930504204765.1854, "entry_Pi1L": 926932686470.5223, "entry_txtold": 929054459135.653, "entry_old": 929162581151.1044}
+query level 3: {"level": 3, "cells": 848, "infinite": 0, "entry_txtPi1L2": 880327935170.6748, "entry_txtPi1L": 876948800074.1061, "entry_Pi1L2": 880430386463.6782, "entry_Pi1L": 877050858108.2499, "entry_txtold": 879044489333.8044, "entry_old": 879146791261.236}
+cell over evaluator nodes: {"krec_Pi1L2/x_krec": {"cells": 645, "min": 0.09275419000753972, "med": 0.14580460764129619, "max": 0.21567902882402276, "below_1": 645}, "C1L2/x_C1": {"cells": 645, "min": 0.09092919264271601, "med": 0.1413614534549651, "max": 0.20738323424453087, "below_1": 645}, "CP0_txt/x_CP0v": {"cells": 645, "min": 0.10849277638962967, "med": 0.16213112891219525, "max": 0.23693407216080684, "below_1": 645}, "entry_txtPi1L2/x_CP": {"cells": 645, "min": 0.09275419000753972, "med": 0.1575165548645109, "max": 0.2369340721608069, "below_1": 645}}
+W sup: {"entry_txtPi1L2": 11.944644483405728, "entry_txtPi1L": 11.942974238184298, "entry_Pi1L2": 11.94469502302916, "entry_Pi1L": 11.94302477780773, "entry_txtold": 11.94401085571453, "entry_old": 11.944061395337963}
+DONE (1, A) cpu 201s wall 219s VmHWM 428 MB
+[vm] VmHWM 438068 kB, CPU 200.9 s
+2026-12-12T16:56:17Z end rc=0
+2026-12-12T16:56:17Z start (12842 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/run/vm.py wpfrun.py 1 A
+case (1, A) mu 1e-05: s1 (leaf) 0.000116365 (evaluator HMAX 0.000749989, PORT-B stand-in 7.49989e-05), x^psi 0.000660442, x^psi_q 0.0115641; h = 2e-4 >= s1
+chart-cell stub at 200 node boxes reproduces the node values: True
+C_(E,0)(y)^2 in [1.452883874713e-04, 1.452886536785e-04], C_(E,0)(y^h)^2 in [2.297315987662e-04, 2.297318724734e-04] (y0 = 1.000000e+10, y1 = 1.000000e+05, y0h = 1.000000e+08); 0s
+cover: 16384 cells, jets + tier2 + terms 42s; If max 0.07194, Ih max 0.07194; branch B (f) on 100.0% of cells; u0 (upper) min/median/max 1.12/1.62/2.07
+face tables: 169 candidate forms x (f, h), 256 slabs x 128 thresholds, 8s; 11 forms selected
+  refine 0: 16384 cells, 2 hot pieces, 5 hot cells, best piece bound exp(4.2542); 0s
+  refine 1: 16419 cells, 2 hot pieces, 5 hot cells, best piece bound exp(4.2284); 1s
+  refine 2: 16454 cells, 2 hot pieces, 45 hot cells, best piece bound exp(4.2072); 2s
+  refine 3: 16753 cells, 2 hot pieces, 173 hot cells, best piece bound exp(4.1869); 4s
+  refine 4: 17906 cells, 2 hot pieces, 1030 hot cells, best piece bound exp(4.1743); 9s
+  refine 5: 24928 cells, 2 hot pieces, 6110 hot cells, best piece bound exp(4.1707); 34s
+  refined face tables: 24928 cover cells, 35s
+Pi face tables (C_1^Pi n = 1 and Gamma at u0): 24928 cover cells, s_u = 2, 89s; status FLOAT
+EntryAleph built: 24928 cover cells, 176s wall
+ported tables: 11 forms, s_u 2 (k_dir) / 2 (k_dir^Lambda in the u1 rule), Sigma^Pi proved on 100.0% (k_dir) / 100.0% (k_dir^Lambda) of 24928 cover cells; 3s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 1748622935996.94, "entry_txtPi1L": 1740073782310.2039, "entry_Pi1L2": 1748826438207.4355, "entry_Pi1L": 1740276289582.5474, "entry_txtold": 1743673896122.207, "entry_old": 1743876822370.5935}
+query level 1: {"level": 1, "cells": 624, "infinite": 0, "entry_txtPi1L2": 1263676342189.0723, "entry_txtPi1L": 1257493513900.7559, "entry_Pi1L2": 1263823407015.7383, "entry_Pi1L": 1257639859178.7998, "entry_txtold": 1260060952683.874, "entry_old": 1260207596756.734}
+query level 2: {"level": 2, "cells": 736, "infinite": 0, "entry_txtPi1L2": 1144847546639.1418, "entry_txtPi1L": 1139246676589.1719, "entry_Pi1L2": 1144980782342.2917, "entry_Pi1L": 1139379260471.1587, "entry_txtold": 1141580448220.2253, "entry_old": 1141713303703.1821}
+query level 3: {"level": 3, "cells": 848, "infinite": 0, "entry_txtPi1L2": 1083254574325.1871, "entry_txtPi1L": 1077954756607.1636, "entry_Pi1L2": 1083380641927.2222, "entry_Pi1L": 1078080207424.0708, "entry_txtold": 1080148985265.6144, "entry_old": 1080274691443.6824}
+cell over evaluator nodes: {"krec_Pi1L2/x_krec": {"cells": 645, "min": 0.11247556795984548, "med": 0.1688438539693673, "max": 0.2682906124035601, "below_1": 645}, "C1L2/x_C1": {"cells": 645, "min": 0.09632399291388093, "med": 0.15097881411246436, "max": 0.22750148429849143, "below_1": 645}, "CP0_txt/x_CP0v": {"cells": 645, "min": 0.10849277638962967, "med": 0.16213112891219525, "max": 0.23693407216080684, "below_1": 645}, "entry_txtPi1L2/x_CP": {"cells": 645, "min": 0.11247556795984548, "med": 0.1754829634148851, "max": 0.26829061240356017, "below_1": 645}}
+W sup: {"entry_txtPi1L2": 12.034730531632093, "entry_txtPi1L": 12.03260053323644, "entry_Pi1L2": 12.034781071255525, "entry_Pi1L": 12.032651072859872, "entry_txtold": 12.033483661983478, "entry_old": 12.03353420160691}
+DONE (1, A) cpu 180s wall 183s VmHWM 428 MB
+[vm] VmHWM 438356 kB, CPU 180.7 s
+2026-12-12T16:59:21Z end rc=0
+2026-12-12T16:59:21Z start (12955 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/run/vm.py wpfrun.py 1 A
+case (1, A) mu 1e-05: s1 (leaf) 0.000116365 (evaluator HMAX 0.000749989, PORT-B stand-in 7.49989e-05), x^psi 0.000660442, x^psi_q 0.0115641; h = 2e-4 >= s1
+chart-cell stub at 200 node boxes reproduces the node values: True
+C_(E,0)(y)^2 in [1.452883874713e-04, 1.452886536785e-04], C_(E,0)(y^h)^2 in [2.297315987662e-04, 2.297318724734e-04] (y0 = 1.000000e+10, y1 = 1.000000e+05, y0h = 1.000000e+08); 0s
+cover: 16384 cells, jets + tier2 + terms 48s; If max 0.07194, Ih max 0.07194; branch B (f) on 100.0% of cells; u0 (upper) min/median/max 1.12/1.62/2.07
+face tables: 169 candidate forms x (f, h), 256 slabs x 128 thresholds, 8s; 11 forms selected
+  refine 0: 16384 cells, 2 hot pieces, 5 hot cells, best piece bound exp(4.2542); 0s
+  refine 1: 16419 cells, 2 hot pieces, 5 hot cells, best piece bound exp(4.2284); 2s
+  refine 2: 16454 cells, 2 hot pieces, 45 hot cells, best piece bound exp(4.2072); 3s
+  refine 3: 16753 cells, 2 hot pieces, 173 hot cells, best piece bound exp(4.1869); 5s
+  refine 4: 17906 cells, 2 hot pieces, 1030 hot cells, best piece bound exp(4.1743); 9s
+  refine 5: 24928 cells, 2 hot pieces, 6110 hot cells, best piece bound exp(4.1707); 32s
+  refined face tables: 24928 cover cells, 32s
+Pi face tables (C_1^Pi n = 1 and Gamma at u0): 24928 cover cells, s_u = 2, 97s; status FLOAT
+EntryAleph built: 24928 cover cells, 188s wall
+ported tables: 11 forms, s_u 2 (k_dir) / 2 (k_dir^Lambda in the u1 rule), Sigma^Pi proved on 100.0% (k_dir) / 100.0% (k_dir^Lambda) of 24928 cover cells; 4s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 1372521882406.7764, "entry_txtPi1L": 1367567083296.4365, "entry_Pi1L2": 1372681614520.129, "entry_Pi1L": 1367726238777.4285, "entry_txtold": 1370973085756.209, "entry_old": 1371132637622.8455}
+query level 1: {"level": 1, "cells": 624, "infinite": 0, "entry_txtPi1L2": 991310269394.6367, "entry_txtPi1L": 987730117981.2019, "entry_Pi1L2": 991425636651.3254, "entry_Pi1L": 987845068585.0425, "entry_txtold": 990157083607.513, "entry_old": 990272316658.1061}
+query level 2: {"level": 2, "cells": 736, "infinite": 0, "entry_txtPi1L2": 898135874164.3586, "entry_txtPi1L": 894892546982.6205, "entry_Pi1L2": 898240397919.5693, "entry_Pi1L": 894996693284.1003, "entry_txtold": 897099071896.5419, "entry_old": 897203474990.2028}
+query level 3: {"level": 3, "cells": 848, "infinite": 0, "entry_txtPi1L2": 849801596462.7815, "entry_txtPi1L": 846732621498.8837, "entry_Pi1L2": 849900495144.5972, "entry_Pi1L": 846831163017.8279, "entry_txtold": 848806442511.7908, "entry_old": 848905225379.0277}
+cell over evaluator nodes: {"krec_Pi1L2/x_krec": {"cells": 645, "min": 0.09029706073593233, "med": 0.14221621176227872, "max": 0.20789158868229046, "below_1": 645}, "C1L2/x_C1": {"cells": 645, "min": 0.09077975792984098, "med": 0.14014060891243033, "max": 0.204337248437581, "below_1": 645}, "CP0_txt/x_CP0v": {"cells": 645, "min": 0.10849277638962967, "med": 0.16213112891219525, "max": 0.23693407216080684, "below_1": 645}, "entry_txtPi1L2/x_CP": {"cells": 645, "min": 0.09029706073593234, "med": 0.15539837217772448, "max": 0.2369340721608069, "below_1": 645}}
+W sup: {"entry_txtPi1L2": 11.929317542632909, "entry_txtPi1L": 11.92774629186572, "entry_Pi1L2": 11.92936808225634, "entry_Pi1L": 11.927796831489152, "entry_txtold": 11.928808667237185, "entry_old": 11.928859206860617}
+DONE (1, A) cpu 196s wall 199s VmHWM 428 MB
+[vm] VmHWM 438572 kB, CPU 196.2 s
+2026-12-12T17:02:40Z end rc=0
+2026-12-12T17:02:40Z runw done: 1 A 3 1.544 1 _XSL1 - 20=4.11,30=26.81,31=4.101
+2026-12-12T17:03:29Z start (12761 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/run/vm.py wpfrun.py 1 A
+[R-WP-AX] WPAX_BOX: 12 of 13320 nodes inside
+case (1, A) mu 1e-05: s1 (leaf) 0.000116365 (evaluator HMAX 0.000749989, PORT-B stand-in 7.49989e-05), x^psi 0.000660442, x^psi_q 0.0115641; h = 2e-4 >= s1
+chart-cell stub at 200 node boxes reproduces the node values: True
+C_(E,0)(y)^2 in [1.452883874713e-04, 1.452886536785e-04], C_(E,0)(y^h)^2 in [2.297315987662e-04, 2.297318724734e-04] (y0 = 1.000000e+10, y1 = 1.000000e+05, y0h = 1.000000e+08); 0s
+cover: 16384 cells, jets + tier2 + terms 45s; If max 0.07194, Ih max 0.07194; branch B (f) on 100.0% of cells; u0 (upper) min/median/max 1.12/1.62/2.07
+face tables: 169 candidate forms x (f, h), 256 slabs x 128 thresholds, 7s; 11 forms selected
+  refine 0: 16384 cells, 2 hot pieces, 5 hot cells, best piece bound exp(4.2542); 0s
+  refine 1: 16419 cells, 2 hot pieces, 5 hot cells, best piece bound exp(4.2284); 1s
+  refine 2: 16454 cells, 2 hot pieces, 45 hot cells, best piece bound exp(4.2072); 2s
+  refine 3: 16753 cells, 2 hot pieces, 173 hot cells, best piece bound exp(4.1869); 4s
+  refine 4: 17906 cells, 2 hot pieces, 1030 hot cells, best piece bound exp(4.1743); 10s
+  refine 5: 24928 cells, 2 hot pieces, 6110 hot cells, best piece bound exp(4.1707); 38s
+  refined face tables: 24928 cover cells, 38s
+Pi face tables (C_1^Pi n = 1 and Gamma at u0): 24928 cover cells, s_u = 2, 105s; status FLOAT
+EntryAleph built: 24928 cover cells, 198s wall
+ported tables: 11 forms, s_u 2 (k_dir) / 2 (k_dir^Lambda in the u1 rule), Sigma^Pi proved on 100.0% (k_dir) / 100.0% (k_dir^Lambda) of 24928 cover cells; 3s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 1748622935996.94, "entry_txtPi1L": 1740073782310.2039, "entry_Pi1L2": 1748826438207.4355, "entry_Pi1L": 1740276289582.5474, "entry_txtold": 1743673896122.207, "entry_old": 1743876822370.5935}
+query level 1: {"level": 1, "cells": 624, "infinite": 0, "entry_txtPi1L2": 1263676342189.0723, "entry_txtPi1L": 1257493513900.7559, "entry_Pi1L2": 1263823407015.7383, "entry_Pi1L": 1257639859178.7998, "entry_txtold": 1260060952683.874, "entry_old": 1260207596756.734}
+query level 2: {"level": 2, "cells": 736, "infinite": 0, "entry_txtPi1L2": 1144847546639.1418, "entry_txtPi1L": 1139246676589.1719, "entry_Pi1L2": 1144980782342.2917, "entry_Pi1L": 1139379260471.1587, "entry_txtold": 1141580448220.2253, "entry_old": 1141713303703.1821}
+query level 3: {"level": 3, "cells": 848, "infinite": 0, "entry_txtPi1L2": 1083254574325.1871, "entry_txtPi1L": 1077954756607.1636, "entry_Pi1L2": 1083380641927.2222, "entry_Pi1L": 1078080207424.0708, "entry_txtold": 1080148985265.6144, "entry_old": 1080274691443.6824}
+cell over evaluator nodes: {"krec_Pi1L2/x_krec": {"cells": 645, "min": 0.11247556795984548, "med": 0.1688438539693673, "max": 0.2682906124035601, "below_1": 645}, "C1L2/x_C1": {"cells": 645, "min": 0.09632399291388093, "med": 0.15097881411246436, "max": 0.22750148429849143, "below_1": 645}, "CP0_txt/x_CP0v": {"cells": 645, "min": 0.10849277638962967, "med": 0.16213112891219525, "max": 0.23693407216080684, "below_1": 645}, "entry_txtPi1L2/x_CP": {"cells": 645, "min": 0.11247556795984548, "med": 0.1754829634148851, "max": 0.26829061240356017, "below_1": 645}}
+W sup: {"entry_txtPi1L2": 12.034730531632093, "entry_txtPi1L": 12.03260053323644, "entry_Pi1L2": 12.034781071255525, "entry_Pi1L": 12.032651072859872, "entry_txtold": 12.033483661983478, "entry_old": 12.03353420160691}
+DONE (1, A) cpu 203s wall 206s VmHWM 428 MB
+[vm] VmHWM 437868 kB, CPU 203.7 s
+2026-12-12T17:06:55Z end rc=0

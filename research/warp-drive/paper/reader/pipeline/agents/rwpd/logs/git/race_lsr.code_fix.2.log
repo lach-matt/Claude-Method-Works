@@ -1,0 +1,20 @@
+warning: remote HEAD refers to nonexistent ref, unable to checkout
+== move (race_lsr) with /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/code_fix/run/wpd_run.sh
+pushed to ccr-test-ckpt (2d2dcd7)
+[shim] production pushed before our fetch
+moved: local parts removed after the check
+rc=0
+== after
+clone objects: 3068 KB; alternates: /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/git/race_lsr.code_fix/session/.git/objects
+worktree files: ./jets/t1/README.md ./jets/t1/config.json ./jets/t1/parts.sha256 ./jets/t1/verify.out ./jets/t1/wpd_t1.tar.sha256 
+local parts left: parts.sha256 wpd_t1.tar.sha256 
+- wpd_t1.tar  990b7a3ec2c76f99ad6c9c76450b56464d24177819eb6ff1a9f09ef8f0eb532c  moved 2026-12-12T00:57:33Z (branch ccr-test-ckpt at e6bfbc5 holds 2d2dcd7, 5 files checked by blob id)
+origin head: e6bfbc5 P|2d2dcd7 WP-D jets pass t1: per-cell letter enclosures in 95 MB parts|6527b80 B|
+parts in origin head: 3
+big.bin in clone's own objects: no
+== rerun
+no parts in /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/git/race_lsr.code_fix/t1/pack: already moved? (see /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/git/race_lsr.code_fix/t1/MOVED.md)
+rc=1
+local parts left: parts.sha256 wpd_t1.tar.sha256 
+parts in origin head: 3
+132M	/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/git/race_lsr.code_fix

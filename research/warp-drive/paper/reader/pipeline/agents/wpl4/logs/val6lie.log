@@ -1,0 +1,21 @@
+2026-12-12T05:43:48Z start (11478 MB available): python3 val6lie.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpl4/meas/val6lie.json
+N2_seed2_vs_seed1
+  R   words 195  rel max 3.3 median 0.315 min 0.0935  off by >1e-9: 195
+  P   words 195  rel max 2.23 median 0.601 min 0.116  off by >1e-9: 195
+  G1  words 195  rel max 2.01 median 0.408 min 0.092  off by >1e-9: 195
+  G2  words 195  rel max 2.23 median 0.318 min 0.0806  off by >1e-9: 195
+  G3  words 195  rel max 2.33 median 0.32 min 0.0824  off by >1e-9: 195
+N1_top6_zeroed_vs_full
+  R   words 195  rel max 0.148 median 0.0276 min 0  off by >1e-9: 157
+  P   words 195  rel max 0 median 0 min 0  off by >1e-9: 0
+  G1  words 195  rel max 0 median 0 min 0  off by >1e-9: 0
+  G2  words 195  rel max 0.19 median 0.0349 min 0  off by >1e-9: 157
+  G3  words 195  rel max 0.189 median 0.0348 min 0  off by >1e-9: 157
+N1_top5_zeroed_vs_full
+  R   words 195  rel max 1.04 median 0.0759 min 0  off by >1e-9: 188
+  P   words 195  rel max 0 median 0 min 0  off by >1e-9: 0
+  G1  words 195  rel max 0.835 median 0.113 min 0  off by >1e-9: 157
+  G2  words 195  rel max 0.791 median 0.228 min 0  off by >1e-9: 188
+  G3  words 195  rel max 0.783 median 0.231 min 0  off by >1e-9: 188
+cpu 16.7 vmhwm 100
+2026-12-12T05:45:23Z end rc=0

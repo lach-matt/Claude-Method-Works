@@ -163,8 +163,9 @@ by a constant times those of P − P_0;
 (iii) near ℐ⁺, P^ext has the form [[eq:ii-e-1-1]] with the data p_0, p̃_1 extended to t_* ∈ [1/2, 1], and
 [[eq:ii-e-1-2]] holds for t_* ∈ [1 − η_0, 1] with 2δ′ in place of δ′, for some η_0 > 0;
 
-(iv) t^♭ extends to {r ≥ r^♯, t_* ≥ 1/2}, and for ε_P small there is δ_♮ > 0 such that, after shrinking η_0 (we take
-η_0 ≤ 1/2): dt^♭ is past timelike for the metric of P^ext on the region Ω⁻_*, the union of {t^♭ ≥ 1, r ≥ r^♯} and of
+(iv) t^♭ extends to {r ≥ r^♯, t_* ≥ 1/2}, with C′t_* ≤ t^♭ ≤ t_* there, and for ε_P small there is δ_♮ > 0 such that,
+after shrinking η_0 (we take η_0 ≤ 1/2): dt^♭ is past timelike for the metric of P^ext on the region Ω⁻_*, the union of
+{t^♭ ≥ 1, r ≥ r^♯} and of
 the collar {1 − η_0 ≤ t^♭ ≤ 1} below its face {t^♭ = 1} (in the collar coordinates of [[sec:ii-e-1-5]]), which lies in
 {t_* > 1/2}; and dr is future timelike on Ω⁻_* ∩ {r^♯ ≤ r ≤ r^♮ + δ_♮}.
 
@@ -182,6 +183,8 @@ what is used below. On {t_* ≥ 1/2} it is defined by the gluing formulae of the
 constant C there taken ≥ 4(r′_0 + 1), so that the overlap {r′_0 + 1 ≤ r ≤ C t_*/2} of the regions being glued is
 non-empty for every t_* ≥ 1/2; the formulae make sense for t_* > 0. In particular t^♭ = t_*(1 − (t_*/r)^(ℓ_I)) near ℐ⁺
 ([[lem:ii-c-3-2]] (a)) and t^♭ = C′(t_* + r′_0) for r ≤ r′_0 − 1 ([[lem:ii-c-3-2]] (c)), on all of {t_* ≥ 1/2}.
+The bound C′t_* ≤ t^♭ ≤ t_* of [[lem:ii-c-3-2]] (b) holds there too: its proof applies, the step
+C′(t_* + r′_0 + r) ≤ t_* on {r ≤ C t_*/2} needing only r′_0 ≤ C t_*/2, and r′_0 < C/4 ≤ C t_*/2 for t_* ≥ 1/2.
 
 *dr.* By [[lem:ii-c-3-2]] (1) with h = 0, dr is future timelike for g_0 on {r_0 ≤ r ≤ r^♮}; g_0 is stationary and the
 range of x is compact, so by continuity this holds on {r^♯ ≤ r ≤ r^♮ + δ_♮} for r^♯ close to r_0 and δ_♮ small, and for
@@ -195,7 +198,7 @@ applies with larger constants. On the rest of {t^♭ ≤ T}, namely {x_I ≥ c, 
 t_* (and t_* ≤ T/C′ on {t^♭ ≤ T} ∩ Ω by [[lem:ii-c-3-2]] (b)), dt^♭ is past timelike on Ω_* with a margin, hence on a
 neighbourhood, by continuity.
 
-*The collar.* Near the face {t^♭ = 1}, which lies in {t_* ≥ 1} by [[lem:ii-c-3-2]] (b), dt^♭ is past timelike, so the
+*The collar.* Near the face {t^♭ = 1}, which lies in {t_* ≥ 1} as t^♭ ≤ t_*, dt^♭ is past timelike, so the
 field Z/(−Z t^♭) of [[sec:ii-e-1-5]] is defined there; its flow from the face for times at most η_0 sweeps the collar,
 which for η_0 small lies in the neighbourhood just obtained and in {t_* > 1/2}: near ℐ⁺ the flow is translation in t_*
 by at most 2η_0, and elsewhere at bounded times it stays in a compact set. ∎
@@ -531,7 +534,7 @@ We use the eb-coordinates of [[sec:ii-b-7]] near ℐ⁺: ρ_+ = t_*⁻¹, x′_I
 x′_I^(2ℓ_I) has bounded eb-derivatives of every order, so functions of F are admissible factors of a commutant.
 
 **Lemma {#lem:ii-e-3-1}** (A time function adapted to R.) Let t̄ > 1. There are κ, x_0 > 0 and C, depending on t̄,
-such that on U_F := {|ξ̂| ≤ 1/2, x′_I ≤ x_0, 1/2 ≤ t_* ≤ t̄} in ^(eb)S*M, for P with ε_P ≤ 1,
+such that on U_F := {|ξ̂| ≤ 1/2, |η̂| ≤ 1/2, x′_I ≤ x_0, 1/2 ≤ t_* ≤ t̄} in ^(eb)S*M, for P with ε_P ≤ 1,
 
     𝖧F = h_F − t_* ρ² ℓ,     h_F = t_* ((1/2) ξ̂² + |η̂|² + (1/4) x′_I² ξ̂²) + x′_I^(2ℓ_I) h̃_F,     h̃_F ≥ (1/2) κ ℓ_I,
                                                                                                      {#eq:ii-e-3-1}
@@ -549,7 +552,7 @@ Put d := ℓ − Ḡ_eb; by [[eq:ii-c-5-1]] and [[lem:ii-c-4-1]] (a), d ∈ x′
 
     𝖧t_* = t_* ((1/2) ξ̂² + |η̂|² + (1/4) x′_I² ξ̂²) − t_* ρ² ℓ + t_* (ρ² d − ρ ∂_σ d),
 
-and the last term is x′_I^(2ℓ_I) times a function bounded by C_d t_* on the cosphere bundle. By [[eq:ii-b-7-4]] and
+and the last term is x′_I^(2ℓ_I) times a function bounded by C_d t_* on U_F. By [[eq:ii-b-7-4]] and
 [[eq:ii-c-5-1]], x′_I⁻¹ 𝖧x′_I = ξ̂ − 1 + O(x′_I^(2ℓ_I)), so 𝖧(x′_I^(2ℓ_I)) = 2ℓ_I x′_I^(2ℓ_I)(ξ̂ − 1 + O(x′_I^(2ℓ_I))).
 Therefore [[eq:ii-e-3-1]] holds with
 
@@ -605,7 +608,7 @@ Given U with Γ ⊂ U ⊂ U_0, take λ ∈ (0, ω_0/4], and let the commutant be
 
 η_t as in [[prop:ii-d-3-6]]. As η_t = 0 on (−∞, −1/2], η_t = 1 on [−1/4, ∞) and η_t′ ≠ 0 only on (−1/2, −1/4), the
 time factors equal 1 on Γ and vanish unless T_− − λ/2 ≤ F ≤ t_+ + λ/2, resp. t_− − λ/2 ≤ F ≤ T_+ + λ/2. For
-𝔐_R ≥ 4 and 𝔐 ≥ x_1⁻¹, on supp ψ(𝔐_R q) ψ(𝔐 x′_I) we have |ξ̂| ≤ 1/2, x′_I ≤ x_1 and
+𝔐_R ≥ 4 and 𝔐 ≥ x_1⁻¹, on supp ψ(𝔐_R q) ψ(𝔐 x′_I) we have |ξ̂| ≤ 1/2, |η̂| ≤ 1/2, x′_I ≤ x_1 and
 0 ≤ t_* − F = κ x′_I^(2ℓ_I) ≤ ω_0/8, so that supp Ψ lies in U_F ∩ {t_− − 3ω_0/8 ≤ t_* ≤ t_+ + ω_0/2}, which is compact.
 On R, q = x′_I = 0, F = t_* and ℓ = 0, R lying in the characteristic set; so Ψ = 1 on Γ ⊃ R_([t_−,t_+]). The closed sets
 supp ψ(𝔐_Σ ρ²ℓ) ψ(𝔐_R q) ψ(𝔐 x′_I) ψ_−(F) ψ_+(F) at fibre infinity decrease, as λ → 0 and 𝔐_Σ, 𝔐_R, 𝔐 → ∞, to the
@@ -649,7 +652,8 @@ Im_h P* = −Im_h P), so [[eq:ii-d-3-1]] gives
 At R, ρ⁻¹𝖧ρ = 0, 𝔭′ = −2 Re_(h_I) p_1 ([[lem:ii-d-3-4]]), 𝖧 log W′ = 2x′_I⁻¹ 𝖧x′_I + 2ρ_+⁻¹ 𝖧ρ_+ = −2 and
 𝖧 log w* = −2α* = 2α + 2 ([[eq:ii-b-7-4]]). So Q*_ε = 4A⁻¹(Re_(h_I) p_1)A + 2 − 4α − 4, the same quantity as Q_ε in
 [[eq:ii-e-3-2]], and positive; near R the term with ρ⁻¹𝖧ρ is small, as in [[sec:ii-d-3]]. Now the localisers enter
-with the opposite sign. As 𝖧q ≤ −q and 𝖧x′_I ≤ −x′_I/2 near R ([[prop:ii-d-3-6]]), the factors ψ(𝔐_R q) and
+with the opposite sign. As 𝖧q ≤ −(4𝔐_R)⁻¹ on supp ψ′(𝔐_R q) within the support of the other factors (on the
+characteristic set 𝖧q ≤ −q) and 𝖧x′_I ≤ −x′_I/2 near R ([[prop:ii-d-3-6]]), the factors ψ(𝔐_R q) and
 ψ(𝔐 x′_I) give −b′*b′ terms: for −𝖧 the set R is a radial source, and no error term arises from them.
 ψ(𝔐_Σ ρ²ℓ) gives j_ε ℓ. Of the time factors, ψ_− gives −b′*b′ and ψ_+ gives +e_+*e_+, supported where
 T_+ + λ/4 < F < T_+ + λ/2, hence in {t_* > t_+ + ω_0/4}, as t_* ≥ F; this is E_+. The localiser φ_E is taken
@@ -712,19 +716,20 @@ The constants are uniform for ε_P small, with d_0 depending only on the orders.
 Let U_2 be the union of the interior of Ω_2 relative to its final faces and of {t^♭ < T_0}, near the slab. On U_2,
 Pũ = f: U_2 is the open set to which the spaces of Ω_2 restrict, and this is what Pu ∈ H^(𝗌−1,2α+2)(Ω_2)^(•,−) means. So
 for operators with Schwartz kernels in U_2 × U_2 the microlocal estimates below see Pũ only through f. Let ω_0 be as
-below; fix a cut-off χ_1 equal to 1 near Ω_1 and supported in U_2 ∩ {t^♭ > T_0 − ω_0/2}, and let all operators be
+below, and T_1 the final time of Ω_1; fix a cut-off χ_1 equal to 1 near Ω_1 and supported in
+U_2 ∩ {T_0 − ω_0/2 < t^♭ < T_1 + δ/2}, and let all operators be
 carried by such cut-offs. We control ũ microlocally at order 𝗌 at every point of ^(e3b)S*M over supp χ_1 (a compact
 set in the compactified bundle).
 
 Off the characteristic set we use the elliptic estimate ([[thm:ii-a1-3-1]]). On it over M°: by [[prop:ii-c-4-2]] and
 [[lem:ii-e-1-2]] (iv), the backward curve reaches {t^♭ < T_0}, where ũ = 0, in finite time, and stays in
-{r > r_0 − δ}, as dr is future timelike near {r = r_0}, so that r cannot decrease along a backward curve there.
-Propagation ([[thm:ii-a1-5-4]], at the order 𝗌, with 𝖧𝗌 ≤ 0) controls ũ there. Over ℐ⁺ off R: the curves of
+U_2, as dr is future timelike near {r = r_0}, so that r cannot decrease along a backward curve there.
+Propagation ([[thm:ii-a1-5-4]], at the order 𝗌, with ±𝖧𝗌 ≤ 0 on ∂Σ^±) controls ũ there. Over ℐ⁺ off R: the curves of
 [[lem:ii-b-7-2]] (1) (i), (iii) reach {t_* < T_0} backward (below t_* = 1 the flow over ℐ⁺ is still given by
 [[eq:ii-b-7-5]], the normal form of P^ext being that of P_0 there); propagation applies as before. At
 R_([T_0, T_1+δ/2]) we use [[prop:ii-e-3-2]], [[eq:ii-e-3-2]], with
 
-    t_− := T_0 − ω_0/2,     t_+ := T_1 + δ/2,     ω_0 := min(δ/2, η_0/4),
+    t_− := T_0 − ω_0/2,     t_+ := T_1 + δ/2,     ω_0 := min(δ/4, η_0/4),
 
 at the constant value of 𝗌 near R. Its E_− quantises e_−, whose symbol is supported in {t_* ≤ t_−} (proof of
 [[prop:ii-e-3-2]]), and its Schwartz kernel lies in 𝒦 × 𝒦, which does not place it in {t^♭ < T_0}². So quantise e_−
@@ -1252,8 +1257,10 @@ with bounded coefficients. [[lem:ii-e-2-3]] in the reverse direction, with the w
 
 #### Solvability, uniqueness and continuation {#sec:ii-e-5-3}
 
-A **slab order on an r-slab** is 𝗌 ∈ C^∞(^(e3b)S*M) with ±𝖧𝗌 ≤ 0 on ∂Σ^± over it. Admissible order functions are slab
-orders on the r-slabs inside Ω_*, by [[prop:ii-c-5-1]] (2); so are constants.
+A **slab order on an r-slab** is 𝗌 ∈ C^∞(^(e3b)S*M) with ±𝖧𝗌 ≤ 0 on ∂Σ^± over it and near its initial
+faces, across which the backward curves of [[lem:ii-e-5-3]] leave it. Admissible order functions are slab orders on
+the r-slabs, by [[prop:ii-c-5-1]] (2) over Ω_* and by *The order on the extension region* in [[sec:ii-e-3-2]] over
+{t_* ≥ 1/2} outside Ω_*; so are constants.
 
 **Lemma {#lem:ii-e-5-2}** (The flow in the interior.) There is c > 0 such that, over
 {r^♯ ≤ r ≤ r^♮ + δ_♮} ∩ {t^♭ ≥ 1 − η_0}, up to K⁺ and for ε_P small, 𝖧r ≤ −c on ∂Σ^+ and 𝖧r ≥ c on ∂Σ^−. So r
@@ -1284,7 +1291,8 @@ H^(𝗌−1,α_K)(Ω_2)^(•,−) means Pũ = f on U_2 := M° ∩ {r > a′}, wh
 the characteristic set use the elliptic estimate ([[thm:ii-a1-3-1]]). On it, by [[lem:ii-e-5-2]], the backward curve
 from any point over supp χ_1 has r increasing at a rate at least c, so within parameter time (b − a′ + 1)/c it reaches
 {r > b} or, earlier, {t^♭ < T_0}, where ũ = 0, staying in {r > (a + a′)/2}; this holds also over K⁺. Propagation
-([[thm:ii-a1-5-4]], at the order 𝗌, with 𝖧𝗌 ≤ 0 along the future field) controls ũ at every such point. Finitely many
+([[thm:ii-a1-5-4]], at the order 𝗌, with ±𝖧𝗌 ≤ 0 on ∂Σ^±, the second form of its (B)) controls ũ at every
+such point. Finitely many
 of these operators are jointly elliptic over supp χ_1, and [[lem:ii-a-8-4]] (c) gives
 
     ‖χ_1 ũ‖_𝗌 ≤ C (‖χ_1′ f‖_(𝗌−1) + ‖χ_1′ ũ‖_(𝗌_0))
@@ -1387,8 +1395,9 @@ there, there is d ∈ ℕ, depending only on 𝗌, such that for all k and P of 
 
 with the spaces of [[eq:ii-e-5-5]], the superscript marking the norm on Ω^K_([a⁺,b]), and C_k depending on P only
 through a bound for ε_(P,d). Here ε_(P,k) may be the norm of P − P_0 over Ω^K_([a,b]) alone: on the room below
-{r = a} used in the proof, P is replaced by the operator whose coefficients are the Seeley extensions across {r = a}
-of those on Ω^K_([a,b]) (as in [[lem:ii-e-1-2]]), which agrees with P on the r-slab.
+{r = a} used in the proof, P is replaced by P_0 plus the operator whose coefficients are the Seeley extensions
+across {r = a} of those of P − P_0 on Ω^K_([a,b]) (as in [[lem:ii-e-1-2]]); it agrees with P on the r-slab and
+differs from P_0 below it by O(ε_P), so that dr stays timelike there ([[lem:ii-e-1-2]] (iv)).
 
 This is [Hin26c, Propositions 8.12 and 8.13] in dimension 4 + 1.
 

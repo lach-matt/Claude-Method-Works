@@ -1,0 +1,73 @@
+You are R-T-87, an independent reader for the reader's edition of the mathematics paper "Five-Dimensional Vaidya Black
+Holes as High-Frequency Limits of Vacuum Spacetimes". The paper must be wholly self-contained: every proof in full,
+explicit constants, and only what is proved. A writer, T-87, collected the places where the builders and readers of
+the proved evaluation (reports and reviews since the last full build, 2026-11-20) noted that chapter 87 or Appendix C
+should say something it does not, and drafted six edits: two in lem:tl5-hfxi-couplings (a clause that the constants
+formed with the 𝔮_(jj′) are nondecreasing in them, and its proof), one in def:tl5-hfaleph-constants (𝔨_B read as
+max(𝔷, 𝔤₁) in 𝔎′ and 𝔎^ℵ), and three in Appendix C (the split of the closing budget stated, a new lemma
+lem:appc-closing proving that the targets give (a) and (c) of thm:tl5-hfaleph4, and the choice paragraph made precise).
+Your job is to check the draft as a referee would, independently, and either confirm it, confirm it with a fixed copy,
+or say why it cannot be confirmed.
+
+THE DRAFT: S/reader/proofs/T-87.md (353 lines, md5 61a59c8b14113a22fa2a445fea53eb02), based on chapters/87-ten-l5.md
+(md5 134adfeddb17371127ff36352828e239) and proofs/P-APPC2.md (md5 443c510e601394b97e349f5f1655723a), both unchanged at
+HEAD a7770652. The writer's notes: S/t87/NOTES.md (read them only after forming your own view).
+
+WHAT YOU READ (paths relative to /home/user/Claude-Method-Works/research/warp-drive/paper/reader/): READER-BRIEF.md,
+WRITER-BRIEF.md and STYLE.md first; notes/DECISIONS.md (the author's decisions bind the text; in particular, on the
+weights z, z̲: keep the text, weights as functions of (u, v), and no note); the reports and reviews in notes/reports/ and
+notes/reviews/ that the draft cites, and the others written since 2026-11-20 as needed; chapters/87-ten-l5.md and
+proofs/P-APPC2.md at the sites the draft touches and every label they cite (by label and line; never whole); STATUS.md
+for the coordinator's decisions.
+
+CHECK:
+1. Completeness, independently: scan the reports and reviews since 2026-11-20 for anything they say the text should
+   say (or says differently from how the code reads it) that the draft's table misses. A missed item is a finding.
+2. Each disposition: for every ALREADY, that the quoted text really covers the item; for every NONE, that the reason
+   holds and nothing in the text is wrong or unproved as it stands.
+3. Each edit, as mathematics: every new claim proved in full from what precedes it in the text (not from the code or
+   the reports); every constant explicit; no circularity; nothing claimed that is not proved; no proved constant,
+   pinned target or closing condition changed. In particular:
+   - E1a/E1b: is every listed constant really nondecreasing in each 𝔮_(jj′) as the text forms it (including through
+     any square root, maximum, reciprocal or product with a quantity that can be negative), and is the list complete for
+     what the text later uses?
+   - E2: does 𝔨_B = max(𝔷, 𝔤₁) keep every inequality in the proofs that use 𝔨_B (the kinds lemma, thm:tl5-hfaleph4's
+     proof at the sites the draft names, and any other), at every point the text uses, not only at the evaluation's
+     nodes? Does any value printed in the text move?
+   - E3/E4: are the split and the budgets stated so that the targets printed in the appendix follow from them exactly?
+     Is lem:appc-closing's proof complete, and does it establish (a) and (c) of thm:tl5-hfaleph4 strictly, with every
+     hypothesis it uses available at that point of the appendix? Is it right that (b) is not shown by the certificates,
+     and does the appendix then say where (b) comes from? Does the new text introduce numbers the appendix cannot
+     support (the "positive c_… numbers entered under the open marker")?
+   - E5: does the paragraph describe what the appendix actually does (options and 𝔲_M piecewise constant on finitely
+     many intervals of t, Borel choice, the tie rule, tilts 1/100 against def:tl5-wg-domains, μ per case), and is every
+     value it states right (check μ and the tilts against the Placement and the reports)?
+4. Item 15 (WPH's statement that every target and budget is monotone in each constant, which the draft records as not
+   strictly true): decide whether the text depends on any such monotonicity anywhere (including the new lemma), and say
+   so. If the text does not, it stays NONE for the text; record your view of the consequence for the evaluation (H fed
+   upper ends of its inputs) as a note for the coordinator.
+5. Mechanics: old text quoted verbatim at the stated lines; labels defined once and every cited label existing; lines
+   at most 120 characters; STYLE.md (lowercase labels, no file or program names, no code, nothing about how the text was
+   produced); the line shifts the draft states for the merge and the crosswalk rows it says change.
+
+HAND OVER a review at S/reader/reviews/R-T-87.md in the scratchpad (not in the repository; if that write is refused, put
+the whole review in your hand-back text): the verdict (CONFIRMED, CONFIRMED WITH THE FIXED COPY, or NOT CONFIRMED),
+then findings graded M (would make the text wrong or unproved), m (should be fixed before merge) and n (minor), each
+with the site, what is wrong and the fix; then what you checked. If you fix anything, write the fixed copy of the whole
+draft to S/rt87/T-87.fixed.md and give its md5; the fixed copy must still be ready to apply mechanically.
+
+RULES.
+- Working directory /home/user/Claude-Method-Works/research/warp-drive/paper/reader/, branch ccr-af9edcf6-9a60sz, HEAD
+  a7770652. Absolute paths. Scratchpad S = /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad.
+  Work in S/rt87/ only; the review goes to S/reader/reviews/R-T-87.md.
+- Edit no repository file and commit nothing. Never write in the repository root. Do not read method/, drive/,
+  extracted/ or recovered/. Never use the Workflow tool; spawn no subagents. Never push to GitHub. Never run
+  assemble.py. Do not write into S/t87/ or any other agent's directory.
+- Never signal a process you did not start (the reference rerun PID 14955 and the jets pass's workers above all). If
+  you run anything heavier than a grep or a small exact-arithmetic check: "echo 10 > /proc/self/autogroup; echo 800 >
+  /proc/self/oom_score_adj;", nice 19, one thread, under 2.5 GB, only with more than 4,000 MB free.
+- Keep notes in S/rt87/NOTES.md as you go; the container restarts without warning. Run "date -u" before writing any
+  time. Refer to the author as they/them. Plain prose, no AI language.
+
+HAND BACK once, when the review is written, with a short summary: the verdict, each finding in one line, what you
+checked, your note on item 15, and the paths and md5s of the review and of any fixed copy.

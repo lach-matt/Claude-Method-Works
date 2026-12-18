@@ -1,0 +1,12 @@
+line 60 with t_s:  r^-2 dt_s + r_h r^-3 f^-1 dr = W*: True
+line 60 with t of sec:iii-b-3 on r >= 3R_1 : equal to W*: False ; difference (dr part): -r_h**2/(r**2*(r - r_h)*(r + r_h))
+   d(t - t_s)/dr on r >= 3R_1 = -r_h**2/((r - r_h)*(r + r_h)) (not zero: t - t_s is not constant)
+line 60 with t of sec:iii-b-3 on r <= 2R_1 : equal to W*: False ; difference (dr part): r_h**2/(r**2*(r - r_h)*(r + r_h))
+   d(t - t_s)/dr on r <= 2R_1 = r_h**2/((r - r_h)*(r + r_h)) (not zero: t - t_s is not constant)
+line 106: (d_v)^flat = -f dt_s: True
+line 106: (d_v)^flat = -f dt (sec:iii-b-3, r >= 3R_1): False
+line 106: -f dt_s = -dt_s + m0 r^-2 dt_s: True
+line 106: dt_s + r_h^3 r^-3 f^-1 dr = m0 W* - (d_v)^flat: True
+lines 102-104: the dv part is A: True ; the dr part times f is -(a_0*r**3 + a_2*r - b_3)/r**3
+   it vanishes at r = r_h iff [r_h*(a_0*r_h**2 + a_2)] = r_h^3(a_0 + a_2 r_h^-2)
+   W* from a_0 = 0, a_2 = 1: True

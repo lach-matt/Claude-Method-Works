@@ -1,0 +1,4 @@
+start 2026-12-12T19:43:53Z avail 12280MB: python3 e_run.py 1A 1 --prov store --pure --out /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov/out/e_pure_tB2b.json
+REFUSED gap: gap: part of the box (xi -9.104979868664035..-9.104979868664035, v 0.5..0.5057079528623816) lies in no element of the store  (cpu 0.9 s)
+CPURUN rc 3 cpu_user 1.0 cpu_sys 0.1 wall 3.5 maxrss_MB 85
+end 2026-12-12T19:43:56Z rc 0

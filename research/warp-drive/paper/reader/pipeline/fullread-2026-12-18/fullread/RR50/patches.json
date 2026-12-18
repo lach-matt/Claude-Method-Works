@@ -1,0 +1,8 @@
+[
+ {
+  "id": "RR50-n1",
+  "file": "chapters/83-localised-data.md",
+  "old": "(b) By [[eq:loc-shell-einstein]] off the leaves, Ric(∂_ϑ, ∂_ϑ) = Ric(K_i, K_i) = 0 on each closed cell, so the left side",
+  "new": "(b) As in (a), dv and du vanish on ∂_ϑ and K_i, so Ric(∂_ϑ, ∂_ϑ) = Ric(K_i, K_i) = 0 on each closed cell; the left side"
+ }
+]

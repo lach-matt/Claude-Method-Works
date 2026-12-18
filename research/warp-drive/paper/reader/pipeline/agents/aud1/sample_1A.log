@@ -1,0 +1,9 @@
+global grid 61 x 31 x 33: max 3.946525 at u, v, x = (-2.0372992534851777, 1.8, -1.0)  (22s)
+face grid 5720 points: max 4.087761 at (-2.0135, 1.85, -1.0)  (183s)
+  local max 4.088063561062 at u=-2.0134684132 v=1.8468413166 x=-1.0000000000  feasible=False  (start 3.979245)
+  local max 4.088063561060 at u=-2.0134684131 v=1.8468413141 x=-1.0000000000  feasible=False  (start 4.037774)
+  local max 4.088063561060 at u=-2.0134684131 v=1.8468413140 x=-1.0000000000  feasible=False  (start 3.868050)
+  local max 4.088063561060 at u=-2.0134684131 v=1.8468413142 x=-1.0000000000  feasible=False  (start 3.857677)
+  local max 4.088063561060 at u=-2.0134684132 v=1.8468413167 x=-1.0000000000  feasible=False  (start 3.979779)
+  local max 4.088063561060 at u=-2.0134684132 v=1.8468413154 x=-1.0000000000  feasible=False  (start 4.021517)
+total 196.5s

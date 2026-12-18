@@ -1,0 +1,12 @@
+dimension 4 + 1.) At every point of M^♭, [Hin26a, Lemmas 3.3–3.8 and Corollary 3.6] hold for (g, c, e), with
+B := g⁻¹ − (1 + e)G(c)⁻¹c♯ ⊗ c♯. The skew-adjoint part S := (2ih)⁻¹(L_h − L_h*), adjoint for |dg| and B, is the bundle
+map of [[eq:s14-s]], which is [Hin26a, Lemma 3.9] in dimension 4 + 1. There is C > 0, uniform for b ∈ U, such that
+C(ρ_sf⁻²ℓ(ζ))² + ρ_sf⁻²G(ζ) is B-positive definite for 0 ≠ ζ ∈ ³ᵇT*_Ω M^♭.
+
+*Proof.* [Hin26a, Lemmas 3.3–3.8] are [[lem:iv4-1-1]]; [Hin26a, Corollary 3.6] follows from [Hin26a, Lemma 3.5] on
+one fibre, as there. As (2ih)⁻¹(L_h − L_h*) = A + A* with
+A = (2ih)⁻¹L_h, the formula for S is [[prop:np-10-13]] (ii), proved there on a Lorentzian manifold of any dimension
+with the adjoint taken for |dg| and B.
+For the uniform C, note that ρ_sf⁻²G and ρ_sf⁻²ℓ are smooth homogeneous functions on ³ᵇT*M^♭ ([[lem:iv5-0-2]] (a),
+(d)), and B is continuous on the compact Ω, K⁺ and 𝗌𝖿 included. [Hin26a, Corollary 3.6] at each point and compactness
+of the unit sphere bundle over Ω give one C ([Hin26a, p. 47]), and continuity in b gives it for b ∈ U, shrinking U. ∎

@@ -1,0 +1,8 @@
+[job] start 2026-12-12T18:14:41Z avail 12853 MB: python3 -I /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpgf/scripts/rerun_g.py 2 2 4 fix
+element (2,2) batch 4 cells [64, 65, 66, 67, 68, 69, 70, 71] mode fix: 148.3 CPU-s
+  k0 Gw 0.0505806  max GJ 0.0505806  Gmax_cells ['0.04282', '0.04484', '0.04652', '0.04789', '0.04897', '0.04977', '0.05031', '0.05058']
+  k1 Gw 0.393354  max GJ 0.316079  Gmax_cells ['0.172', '0.2265', '0.2563', '0.2795', '0.2962', '0.3074', '0.3134', '0.3161']
+  k2 Gw 2.07074  max GJ 0.887732  Gmax_cells ['0.6379', '0.6788', '0.7321', '0.7959', '0.8411', '0.8621', '0.8877', '0.8746']
+  k3 Gw 17.51  max GJ 4.29682  Gmax_cells ['2.611', '2.951', '3.328', '3.63', '3.852', '4.062', '4.216', '4.297']
+
+[job] end 2026-12-12T18:17:11Z rc 0 cpu 148.5 s wall 150 s VmHWM(maxrss) 1276 MB

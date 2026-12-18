@@ -1,0 +1,10 @@
+code TMK  product (n = 1786, large path) c0 -inf, radius 1.1102230246251672e+295, spread 1.1102230246251703e+295
+code TMK  upper() of the -inf product nan ; lower() of the +inf product nan ; abslo() nan nan
+code Ball product mid -inf rad inf: upper() nan ; lower() of the +inf product nan ; abslo() nan ; absup() inf
+code nan bounds returned: 7 of 7
+python max(3.9, nan, 4.0) = 4.0 ; max(nan, 3.9) = nan ; max(3.9, nan) = 3.9
+fix TMK  product (n = 1786, large path) c0 -inf, radius 1.1102230246251672e+295, spread 1.1102230246251703e+295
+fix TMK  upper() of the -inf product inf ; lower() of the +inf product -inf ; abslo() 0.0 0.0
+fix Ball product mid -inf rad inf: upper() inf ; lower() of the +inf product -inf ; abslo() 0.0 ; absup() inf
+fix nan bounds returned: 0 of 7
+python max(3.9, nan, 4.0) = 4.0 ; max(nan, 3.9) = nan ; max(3.9, nan) = 3.9

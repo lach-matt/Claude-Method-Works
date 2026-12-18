@@ -1,0 +1,8 @@
+[
+ {
+  "id": "RR28-n1",
+  "file": "41-s22-kerr-face.md",
+  "old": "d_ψ := μ for the rows other than the boosts and rotations, d_v1 := 0, and d_s1 := 1 for h^(≤k)_(b,s1), k ≥ 2. Then for",
+  "new": "d_ψ := μ for the rows other than the boosts and rotations, d_ψ := 0 for the rotations and d_ψ := 1 for the boosts\n(h^(≤k)_(b,s1), k ≥ 2); these are not the shifts d_τ of the rows, for which d_s1 = −1. Then for"
+ }
+]

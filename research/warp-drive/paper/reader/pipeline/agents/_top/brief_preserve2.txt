@@ -1,0 +1,65 @@
+PRESERVE-2: the scratchpad's work made recoverable from the repository, at the edition's conclusion
+
+Context. You serve the coordinator of the reader's edition of "Five-Dimensional Vaidya Black Holes as High-Frequency
+Limits of Vacuum Spacetimes". The repository is /home/user/Claude-Method-Works; the edition is
+P = /home/user/Claude-Method-Works/research/warp-drive/paper/reader. On 2026-12-13 the author concluded the edition at its merged text
+and asked that "all work including unfinished and other proposed tasks gets indexe and placed in the repo incase we need
+to revisit or expand on it". The author's standing rule is that files are moved into the repository so that they can be
+used for verification, never deleted. The session's scratchpad
+S = /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad
+(646 top-level entries, about 17 GB) is lost when the container is reclaimed, and no other session can see it.
+
+Read first: P/OPEN-WORK.md (the index of open work, which you are feeding), P/pipeline/README.md (the first preservation
+pass, 2026-12-13 04:43-05:01 UTC: its rules and table format, which you follow), and the tail of S/briefs.txt.
+
+## Your job, in two parts
+
+### Part 1: the small pass (do it)
+
+Copy into a new tree P/pipeline/agents/ the code and small text records of every scratchpad entry that is not yet
+recoverable from the repository, one subdirectory per scratchpad entry (P/pipeline/agents/<entry>/...), keeping the
+relative paths inside it. Rules:
+- cp -p, never mv; check each copy's md5 against its source.
+- Include: source code (.py, .sh, .c, .cpp, .h, .mjs, Makefile, .cfg, .json and .tsv configurations), notes and reports
+  (.md, .txt, .log, .diff, .patch), md5 lists, and small results (.json, .tsv, .txt) - each at most 1 MB.
+- Exclude, and record why: any file over 1 MB; .npz, .npy, .bin, .ckpt, .pkl, .pickle, stores and element files
+  (record them for Part 2); __pycache__ and .pyc (DERIVED); compiled binaries and object files whose sources are in the
+  repository (DERIVED, name the source); files byte-identical to a file already tracked in the repository (DUP, name
+  the tracked path - use `git -C /home/user/Claude-Method-Works ls-files -s` hashes or md5 over the candidate tracked paths, never a
+  scan of the whole tree; P/pipeline/MD5SUMS covers the first pass); copies of the edition's own chapters, PAPER.md or
+  repository files kept as snapshots (DUP if identical; if they differ, they are earlier versions: include them only if
+  at most 1 MB and git history does not hold that version - check with `git log --format=%H -- <path>` and `git show
+  <rev>:<path> | md5sum` on the few revisions concerned, and otherwise record SNAPSHOT-IN-HISTORY with the commit).
+- EXCLUDE ENTIRELY for now (still in use; the coordinator stages them later): S/wpe2 (WP-E2, still running), S/wpdp (the jets pass p1A is running in S/wpdp/runs/p1A with code in S/wpdp/run), S/bsolv
+  (the reference rerun runs in S/bsolv/s1C_r), S/conclude, S/preview (the live preview's state), and the keep-alive
+  script's output. List them in the inventory as RUNNING-EXCLUDED.
+- The agents that handed back today and are the priority: rk3dec, rwpdn0, rwpprov2, wpf2, wpdn3, rwpf1, rwpi, wpdn0,
+  wpdn1, wpg1, wpprov2, rwpg1, rwpdn1, sdata, rsdata, sdn, rsdn, k3dec, wpi, wpf1, scopew, rscopew, pcont, rpcont,
+  wpdn2, prov_p1A (check against P/pipeline/prov first), and every reader workspace under S/reader. Then everything else.
+- If P/pipeline/agents/ would exceed 300 MB, stop copying, finish the inventory, and say so.
+Write P/pipeline/agents/README.md (what the tree is, the rules above, a table: entry, files, bytes, what it holds in a
+few words, its report in P/notes/reports or P/notes/reviews if any) and P/pipeline/agents/MD5SUMS (every file, relative
+paths, README included, MD5SUMS itself not), and check `md5sum -c MD5SUMS` passes from that directory.
+
+### Part 2: the large files (inventory and proposal only)
+
+Write P/pipeline/agents/INVENTORY.tsv with one row per top-level scratchpad entry: entry, bytes, files, disposition
+(PRESERVED-SMALL, PARTLY-PRESERVED, DUP-OF-REPO, DERIVED, SNAPSHOT-IN-HISTORY, LARGE-PROPOSED, LARGE-NOT-PROPOSED,
+RUNNING-EXCLUDED), and a note. Then list in P/pipeline/agents/LARGE.tsv every excluded file over 1 MB (or excluded store
+or .npz) with path, bytes, md5, what it is, whether it is already on the checkpoint branch (the branch
+ccr-af9edcf6-checkpoint, head cbc0bcb6; its contents are described in P/STATUS.md and the hand-off records - DO NOT
+fetch or clone it; say "unknown" where the record does not settle it), whether it can be regenerated and at what cost,
+and your recommendation: KEEP (needed to resume or verify and not cheaply regenerated) or REGENERABLE. Total the KEEP
+bytes. Do not push anything anywhere.
+
+## Rules
+- Write only under P/pipeline/agents/ (new) and your own scratch directory S/preserve2/. Never write in the repository
+  root or elsewhere in the repository; never commit or push (the coordinator does).
+- Never signal any process. Never read or modify the running directories above beyond `du` and `ls`.
+- Disk: free space is about 8 GB; check `df` before Part 1 and stop if it falls below 3 GB.
+- Do not read large files wholesale; md5sum and ls are enough for them.
+- Do not scan or cite method/, drive/, extracted/ or recovered/.
+- Jobs: prefix shell work that takes more than a minute with nice -n 19; one at a time.
+- No model identifiers in anything you write. The user's email is private.
+- Hand back: the counts and bytes per disposition, the README's table, the KEEP total in LARGE.tsv with its top items,
+  anything you could not decide, and the md5 of README.md, MD5SUMS, INVENTORY.tsv and LARGE.tsv.

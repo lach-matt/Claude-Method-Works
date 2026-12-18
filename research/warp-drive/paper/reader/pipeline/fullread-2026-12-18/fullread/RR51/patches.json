@@ -1,0 +1,8 @@
+[
+ {
+  "id": "RR51-m1",
+  "file": "83-localised-data.md",
+  "old": "every mode is gauge, that is when δ is gauge. ∎",
+  "new": "every mode is gauge, that is when δ is gauge: by [[lem:loc-harmonics]] (a) on each sphere R = const, the\nh_(R·) part and the (D̂D̂ − (1/3)γ̂Δ̂) parts of h|_(S³) and k|_(S³) have smooth potentials, zero where δ is zero,\nwhose harmonic components are, up to powers of R, the b, e and z of the modes; so the generators of\n[[lem:loc-scalar-reduction]] (a), summed over the modes, and that of (d) add to one smooth generator, zero beyond\nsupp δ and a constant multiple of N_s n = ξ on its inner side. ∎"
+ }
+]

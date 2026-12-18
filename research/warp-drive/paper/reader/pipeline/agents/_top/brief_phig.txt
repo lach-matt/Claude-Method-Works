@@ -1,0 +1,52 @@
+PHI-G: production's ĝ as the background of the 𝒢^Φ code, and the list of elements that need targets.
+
+CONTEXT. The 𝒢^Φ code (notes/reports/PHI-C.md, review notes/reviews/R-PHI-C.md) proves upper bounds for 𝒢^Φ_J of
+lem:tl5-hfphi-residual (chapters/87-ten-l5.md, lines 10509-10596) over a cell, in an element's chart. Its adopted
+copy is S/rphic/code_fix/phic.py (md5 22124672...; engine in S/rphic/code_fix/eng/). Its background is
+eng/cells.py's `Background(seed)`: one global Chebyshev tensor per field read from a provisional table
+(g0/appC_R528_264_40_48.npz). PHI-C's finding F1: the numbers depend on the background ĝ, and the paper's ĝ is the
+approximant of proofs/P-APPC2.md (md5 443c510e) as production computes it: case (1, D_A), layout B, four elements
+(1,1), (1,2), (2,1), (2,2), each with its own chart (t, σ, x) (eq:appc-element), and on each U_ij the blended ĝ of
+prop:appc-overlap (the element's F_ij plus δF from the blend; read P-APPC2 for the exact definition: the seed form
+eq:appc-seedform, the blend, def:appc-layouts, sec:appc-parameters).
+
+Production is the `rule` program (reader/rule/rule.cpp, README reader/rule/README.md; built binary
+S/prodprep/build/rule; config S/prodprep/run_s1A/s1A.cfg). It writes per segment an element file of node values
+(S/prodprep/run_s1A/out/elem_00.bin, format RULEEL2, 1.12 GB, with .sha256) and, after the last segment,
+`rule assemble` forms the case's Chebyshev coefficients as integers z = floor(10^p C + 1/2), p = 52, and writes
+DIR/case.txt (the canonical string) and DIR/digests.txt. Segments 1-5 are still running (until about Dec 11), so the
+real case.txt does not exist yet. reader/solver/bsio.py and approx.py are older readers of the older solver's formats
+(BSOLE, .coef); they show conventions (G = (F - F_seed)/(v - 1/2)^4, node order, fields R, m, n, W, s) but check every
+convention against rule.cpp and P-APPC2, which govern.
+
+TASKS.
+1. Read P-APPC2's definition of ĝ (approximant, seed form, blend, element charts, U_ij, the tilted domain via
+   def:tl5-wg-domains in chapter 87) and rule.cpp's assemble step and canonical string. Write down, in your notes,
+   exactly what ĝ is on U_ij in terms of the integers in case.txt and the seed, with every chart map.
+2. Write a module S/phig/prodbg.py (do not modify phic.py or eng/; import them from a copy in S/phig/) that presents
+   production's ĝ to phic through the interface phic actually uses (find every use of the background and of the chart
+   objects: CL.Background's dcoef/enclose/C/deg, CL.CHART, chart_h/chart_hv, element_grid/lay, whatever gphi_cells and
+   gphi_element touch), per element in that element's own chart, with rigorous Ball enclosures of every field and
+   derivative phic asks for. The integers are exact; their conversion to Balls must carry its rounding radius. If
+   phic's interface cannot express the blended ĝ (for example, if it assumes one global tensor), say so precisely and
+   build the smallest adapter that is still rigorous; list any change phic itself would need, without making it.
+3. Test end to end on a complete small case: run `rule run` and `rule assemble` on one of reader/rule/cfg's test
+   configs (copy the config into S/phig/, out= into S/phig/; pick the smallest that has layout B or two elements;
+   check its cost first with the README's tests, under the job rules), read its case.txt with prodbg.py, and check
+   (a) the enclosures contain the values rule's own reference (rule_ref.py, or the assemble step's spot values and
+   digests) gives at nodes, (b) derivatives against finite differences of the float evaluation, (c) a gphi_cells
+   call on one cell completes and its enclosure contains gres-style float samples of the same quantity (reuse
+   S/rphic/code_fix/fl/gres5.py's construction if it can take the new background; otherwise a float sampler of your
+   own, labelled as such). Also parse segment 0's real element file read-only (memory-map it; do not copy 1.12 GB):
+   check its checksum and header against the case digest, record counts per element, and that node values agree with
+   the canonical conventions you wrote down (spot-check a few nodes against S/prodprep/run_s1A/check_00/ if it holds
+   comparable values).
+4. The list of elements with a point of U_ij in the tilted domain (P-APPC2 line 1219-1222: those need targets; the
+   others need none), for each case (1, D_A), (2, D*), (1, D*), from P-APPC2's layouts and parameters (the D* rows are
+   provisional; say so) and chapter 87's def:tl5-wg-domains, with the check done exactly (rational arithmetic) and
+   each element's φ_ij range if it is cheap. Give the cell counts per element at PHI-C's cell sizes (t half-width 2⁻⁵,
+   σ and x 2⁻⁴) for the elements that need targets, and the cost of 𝒢^ϱ_ij over them at PHI-C's measured CPU-s per cell.
+5. Report: what ĝ is (task 1), the module and its tests, what is ready for the real case.txt when segments 1-5 end
+   (a one-command recipe), the element list, and what is left.
+
+Directory: S/phig/. Report name: PHI-G.

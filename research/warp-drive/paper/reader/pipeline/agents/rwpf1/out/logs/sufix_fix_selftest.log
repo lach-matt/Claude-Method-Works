@@ -1,0 +1,17 @@
+{
+ "enclosure_ok": true,
+ "positive": true,
+ "on_seam": 0.125,
+ "far": 2.0,
+ "lipschitz_max": 0.9375000000000125,
+ "lipschitz_bound": 0.9375,
+ "continuity_ok": true,
+ "control_centre_caught": true,
+ "rounding_exact_bad": [
+  0,
+  0
+ ],
+ "rounding_ok": true,
+ "const_ok": true,
+ "pass": true
+}

@@ -1,0 +1,77 @@
+== init
+init /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpd/pilot/mock: mode prov, background prov:078cdcaba5de7993406768c5b6d74859, level 0: 64 cells kept of 64, 8 chunks
+== start (each chunk sleeps 20 s)
+2026-12-11T23:28:35Z start: 2 workers; 0 stale claims released
+  worker 0: pid 23142 (session leader; its chunks run in its process group)
+  worker 1: pid 23145 (session leader; its chunks run in its process group)
+== status
+w0: alive (pid 23142)
+w1: alive (pid 23145)
+L00: 2 of 8 chunks written
+chunks.log: 2 chunks, 16 cells, 0 CPU-s (0.01 CPU-s per cell)
+2026-12-11T23:28:55Z L00/c00000 cells 8 cpu 0.1 s (0.01 s/cell) wall 20 s VmHWM 52 MB failed 0 sha c785c50335a493b9
+2026-12-11T23:28:56Z L00/c00001 cells 8 cpu 0.1 s (0.01 s/cell) wall 20 s VmHWM 52 MB failed 0 sha ab2dc0af8188fef3
+L00: 2 of 8 chunks, 16 of 64 cells, 0.0 CPU-s/cell; still owed at this level 0.0 core-hours
+   1A: 16 cells may meet D^kappa, 1 hot under rule 0.08 (6.2 %), largest k3 upper 45761.79
+   1S: 16 cells may meet D^kappa, 0 hot under rule 0.08 (0.0 %), largest k3 upper 6704.35
+2026-12-11T23:28:56Z L00/c00001 cells 8 cpu 0.1 s (0.01 s/cell) wall 20 s VmHWM 52 MB failed 0 sha ab2dc0af8188fef3
+2026-12-11T23:28:55Z L00/c00000 cells 8 cpu 0.1 s (0.01 s/cell) wall 20 s VmHWM 52 MB failed 0 sha c785c50335a493b9
+memory available: 12313 MB
+disk available:  6.1G
+run directory: 140K	/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpd/pilot/mock
+== stop in mid-chunk
+stopped worker w0 (process group 23142 and its chunk)
+stopped worker w1 (process group 23145 and its chunk)
+processes of this run left: 0 (worker.sh: 0)
+chunks written: 2, with checksum: 2, tmp files: 0
+claims left: 2
+== resume
+2026-12-11T23:29:09Z start: 2 workers; 2 stale claims released
+  worker 0: pid 23341 (session leader; its chunks run in its process group)
+  worker 1: pid 23343 (session leader; its chunks run in its process group)
+== status after DONE
+w0: not running
+w1: not running
+DONE: { "level": 1, "leaves": 71, "hot": 8, "tol": 0.08, "cases": {  "1A": {   "k3_upper": 16995.55795308779,   "hot": 8,   "cells": 39  },  "1S": {   "k3_upper": 3734.9669166879175,   "hot": 0,   "cells": 71  } }, "time": "2026-12-11T23:29:16Z", "complete": false}
+L00: 8 of 8 chunks written
+L01: 1 of 1 chunks written
+chunks.log: 9 chunks, 72 cells, 1 CPU-s (0.01 CPU-s per cell)
+2026-12-11T23:29:13Z L00/c00006 cells 8 cpu 0.1 s (0.01 s/cell) wall 0 s VmHWM 52 MB failed 0 sha b7b4ece25dfbfb2c
+2026-12-11T23:29:14Z L00/c00007 cells 8 cpu 0.1 s (0.01 s/cell) wall 1 s VmHWM 52 MB failed 0 sha ae1f9c605e87da37
+2026-12-11T23:29:15Z L01/c00000 cells 8 cpu 0.1 s (0.01 s/cell) wall 0 s VmHWM 52 MB failed 0 sha 06b2e0147400bcff
+L00: 8 of 8 chunks, 64 of 64 cells, 0.0 CPU-s/cell; still owed at this level 0.0 core-hours
+   1A: 32 cells may meet D^kappa, 1 hot under rule 0.08 (3.1 %), largest k3 upper 45761.79
+   1S: 64 cells may meet D^kappa, 0 hot under rule 0.08 (0.0 %), largest k3 upper 6704.35
+L01: 1 of 1 chunks, 8 of 8 cells, 0.0 CPU-s/cell; still owed at this level 0.0 core-hours
+   1A: 8 cells may meet D^kappa, 8 hot under rule 0.08 (100.0 %), largest k3 upper 16995.56
+   1S: 8 cells may meet D^kappa, 0 hot under rule 0.08 (0.0 %), largest k3 upper 3734.97
+DONE.json present: the letters are finished under rule 0.08
+{"level": 0, "leaves": 64, "hot": 1, "tol": 0.08, "cases": {"1A": {"k3_upper": 45761.790767569764, "hot": 1, "cells": 32}, "1S": {"k3_upper": 6704.346912419309, "hot": 0, "cells": 64}}, "time": "2026-12-11T23:29:15Z"}
+{"level": 1, "leaves": 71, "hot": 8, "tol": 0.08, "cases": {"1A": {"k3_upper": 16995.55795308779, "hot": 8, "cells": 39}, "1S": {"k3_upper": 3734.9669166879175, "hot": 0, "cells": 71}}, "time": "2026-12-11T23:29:16Z"}
+2026-12-11T23:29:17Z w0 run complete (DONE.json): exit
+2026-12-11T23:29:45Z w1 run complete (DONE.json): exit
+memory available: 12365 MB
+disk available:  6.1G
+run directory: 280K	/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpd/pilot/mock
+== worker logs
+tail: option used in invalid context -- 4
+== refine.log
+{"level": 0, "leaves": 64, "hot": 1, "tol": 0.08, "cases": {"1A": {"k3_upper": 45761.790767569764, "hot": 1, "cells": 32}, "1S": {"k3_upper": 6704.346912419309, "hot": 0, "cells": 64}}, "time": "2026-12-11T23:29:15Z"}
+{"level": 1, "leaves": 71, "hot": 8, "tol": 0.08, "cases": {"1A": {"k3_upper": 16995.55795308779, "hot": 8, "cells": 39}, "1S": {"k3_upper": 3734.9669166879175, "hot": 0, "cells": 71}}, "time": "2026-12-11T23:29:16Z"}
+== finish
+MOCK RUN: synthetic letters for a launcher test; nothing here is an enclosure
+level 0: 64 cells, 8 chunks, 8 complete and consistent
+level 1: 8 cells, 1 chunks, 1 complete and consistent
+case 1A: over 39 leaf cells meeting D^kappa: K3 <= 16995.6 (L 3791.25, threshold 21332.03), k3^psi <= 9.38268, k3^psi(nu) <= 356.405
+case 1S: over 71 leaf cells meeting D^kappa: K3 <= 3734.97 (L 6944.90, threshold 9217.45), k3^psi <= 2.03213, k3^psi(nu) <= 24.3656
+verify: 0 problems
+packed: parts.sha256
+wpd_mock.tar.part00
+wpd_mock.tar.sha256
+17bbbae6d6e025385fdfb4b9367ac6617518173eea6f99da1d0274fb5dc4889a  wpd_mock.tar.part00
+== parts check
+wpd_mock.tar.part00: OK
+17bbbae6d6e025385fdfb4b9367ac6617518173eea6f99da1d0274fb5dc4889a
+17bbbae6d6e025385fdfb4b9367ac6617518173eea6f99da1d0274fb5dc4889a
+processes of this run left: 0
+chain4 done

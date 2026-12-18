@@ -70,6 +70,7 @@ const SCENARIOS = [];
 const scenario = (suite, name, fn) => SCENARIOS.push({ suite, name, fn });
 const B = SITE;
 const LO = /LÖWDIN/;
+const VD = 'Five-Dimensional Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes';
 const DESK = { width: 1400, height: 900 }, PHONE = { width: 390, height: 844 };
 
 // ---- papers: the Papers dialog, the reader and the renderer
@@ -78,7 +79,7 @@ for (const vp of [DESK, PHONE]) scenario('papers', `the Papers dialog and Everyt
   await p.click('#btn-papers'); await W(p, 2500);
   const cards = await p.$$eval('.paper-card h3', (hs) => hs.map((h) => h.textContent));
   const held = await p.evaluate(() => (window.__mi.papers || []).filter((x) => x.held).length);
-  ok('every held paper has a card, Everything Is Relative the fifteenth, the twenty-six constants paper the sixteenth and the positive-geometry index paper last', cards.length === held && held >= 17 && cards[14] === 'Everything Is Relative' && /^Dynamical and Law-Deduced Hierarchy of the 26 Dimensionless Fundamental Constants/.test(cards[15]) && /^A Structural Index and Consistency Ledger of Positive Geometries/.test(cards[cards.length - 1]), { cards: cards.length, held, fifteenth: cards[14], sixteenth: cards[15], last: cards[cards.length - 1] });
+  ok('every held paper has a card, Everything Is Relative the fifteenth, the twenty-six constants paper the sixteenth, the positive-geometry index paper the seventeenth and the reader\'s edition last', cards.length === held && held >= 18 && cards[14] === 'Everything Is Relative' && /^Dynamical and Law-Deduced Hierarchy of the 26 Dimensionless Fundamental Constants/.test(cards[15]) && /^A Structural Index and Consistency Ledger of Positive Geometries/.test(cards[16]) && cards[cards.length - 1] === VD, { cards: cards.length, held, fifteenth: cards[14], sixteenth: cards[15], seventeenth: cards[16], last: cards[cards.length - 1] });
   await p.click('button[data-paper="everything-is-relative"]'); await W(p, 1500);
   const r = await p.evaluate(async () => {
     const a = document.querySelector('#paper-article'), pp = window.__mi.papers.find((x) => x.slug === 'everything-is-relative');
@@ -174,6 +175,48 @@ for (const vp of [DESK, PHONE]) scenario('papers', `the positive-geometry index 
     r.ledger.prose === 32 && r.ledger.heads === 4 && r.ledger.wraps === 'normal' && r.ledger.label === 'nowrap' && r.ledger.lines > 1 && (vp.width <= 720 || r.ledger.frame[1] <= r.ledger.frame[0] + 1), r.ledger);
   ok('no horizontal scroll', !r.hscroll, r.hscroll);
   ok('its text fits the dialog, and a table wider than the text scrolls in its own frame', f.body[0] <= f.body[1] + 1 && f.article <= f.edge && f.tables === 7 && (vp.width > 720 || f.scrolling > 0), f);
+});
+// the eighteenth paper: the reader's edition, 10.6 MB of text read a chapter at a time -- its record carries the
+// title block, the abstract and the contents, and each chapter, appendix and the references is a file of its own,
+// loaded when the reader opens it
+const edState = (p) => p.evaluate(() => { const a = document.querySelector('#paper-article'), b = document.querySelector('#papers-body');
+  return { open: document.querySelector('#dlg-papers').open, hash: location.hash, h1: (a.querySelector('h1') || {}).textContent || null, h2: (a.querySelector('h2') || {}).textContent || null,
+    abstract: /Huneau and Luk proved/.test(a.textContent), loaded: Object.keys(window.__mi.chapter || {}).sort(),
+    injected: performance.getEntriesByType('resource').map((x) => x.name.replace(/\?.*$/, '')).filter((x) => /\/papers\/vaidya\/[^/]+\.js$/.test(x)),
+    current: (document.querySelector('.paper-toc a.is-current') || {}).textContent || null, prev: (document.querySelector('.ed-steps .ed-prev') || {}).textContent || null,
+    next: (document.querySelector('.ed-steps .ed-next') || {}).textContent || null, note: [...a.querySelectorAll('.note')].map((n) => n.textContent).join(' | '),
+    active: document.activeElement && (document.activeElement.id || document.activeElement.tagName), body: [b.scrollWidth, b.clientWidth],
+    hscroll: document.documentElement.scrollWidth > document.documentElement.clientWidth }; });
+for (const vp of [DESK, PHONE]) scenario('papers', `the reader's edition from the Papers dialog, a chapter at a time, at ${vp.width} px`, async ({ open, ok, W }) => {
+  const p = await open(vp); await p.goto(B); await W(p, 2500);
+  await p.click('#btn-papers'); await W(p, 2500);
+  await p.click('button[data-paper="vaidya"]'); await W(p, 1500);
+  const f = await edState(p);
+  const r = await p.evaluate(async () => { const pp = window.__mi.papers.find((x) => x.slug === 'vaidya'), toc = document.querySelector('.paper-toc');
+    const pdf = [...toc.querySelectorAll('a')].find((x) => x.textContent === 'PDF');
+    return { toc: toc.querySelectorAll('a[data-ch]').length, contents: pp.contents.length, record: JSON.stringify(pp).length, by: pp.subtitle, note: toc.textContent,
+      pdf: pdf ? await fetch(pdf.getAttribute('href'), { method: 'HEAD' }).then((x) => x.status) : null, pdfBytes: pp.pdf && pp.pdf.bytes }; });
+  ok('Read opens it at its own address on its title block, abstract and contents, one entry for each Part, chapter, appendix and the references',
+    f.open && f.hash === '#paper=vaidya' && f.h1 === VD && f.abstract && r.toc === r.contents && r.contents === 73 && r.by === 'Matthew Lach · Independent Researcher · December 2026', { f, toc: r.toc, contents: r.contents, by: r.by });
+  ok('no chapter is loaded until one is opened, and the record carries no chapter\'s text', f.loaded.length === 0 && f.injected.length === 0 && r.record < 65536, { loaded: f.loaded, injected: f.injected, record: r.record });
+  ok('its PDF is served, the repository\'s render, and no released copy is claimed', r.pdf === 200 && r.pdfBytes === 20143726 && /the repository's render at/.test(r.note) && !/released copy/.test(r.note), { pdf: r.pdf, pdfBytes: r.pdfBytes });
+  ok('focus on the paper body, and no horizontal scroll', f.active === 'papers-body' && !f.hscroll, f);
+  await p.click('.paper-toc a[data-ch="chapter-1"]:not(.toc-part)'); await W(p, 2500);
+  const c = await edState(p);
+  ok('a chapter chosen from the contents loads its own file and no other, at its own address', c.hash === '#paper=vaidya/chapter-1' && /^1\. Introduction/.test(c.h2 || '') && /^Part I\./.test(c.h1 || '')
+    && JSON.stringify(c.loaded) === '["vaidya/chapter-1"]' && c.injected.length === 1 && /data\/papers\/vaidya\/chapter-1\.js$/.test(c.injected[0]), c);
+  ok('the contents mark it, the way back is to the title block and the way on is Chapter 2', /Chapter 1\. Introduction|Introduction/.test(c.current || '') && /title, abstract and contents/.test(c.prev || '') && /^Chapter 2\. Setting/.test(c.next || ''), c);
+  ok('focus stays on the paper body, and its text fits the dialog', c.active === 'papers-body' && c.body[0] <= c.body[1] + 1 && !c.hscroll, c);
+  await p.click('.ed-steps .ed-next'); await W(p, 2500);
+  const d = await edState(p);
+  ok('the next button loads Chapter 2 in its place, and the address follows', d.hash === '#paper=vaidya/chapter-2' && /^2\. Setting/.test(d.h2 || '') && d.loaded.includes('vaidya/chapter-2') && d.active === 'papers-body', d);
+  await p.click('.paper-toc a[data-ch="appendix-b"]'); await W(p, 3500);
+  const t = await p.evaluate(() => { const a = document.querySelector('#paper-article'), b = document.querySelector('#papers-body'), tb = [...a.querySelectorAll('table')], pre = [...a.querySelectorAll('pre')];
+    return { hash: location.hash, h2: (a.querySelector('h2') || {}).textContent, tables: tb.length, pres: pre.length, body: [b.scrollWidth, b.clientWidth],
+      own: tb.filter((x) => x.scrollWidth > x.clientWidth + 1).length + pre.filter((x) => x.scrollWidth > x.clientWidth + 1).length,
+      overflow: [...tb, ...pre].filter((x) => x.getBoundingClientRect().right > b.getBoundingClientRect().right + 1).length,
+      hscroll: document.documentElement.scrollWidth > document.documentElement.clientWidth }; });
+  ok('Appendix B, its tables and display blocks drawn, fits the dialog: what is wider than the text scrolls in its own frame', t.hash === '#paper=vaidya/appendix-b' && /^Appendix B\. Tables/.test(t.h2 || '') && t.tables + t.pres > 0 && t.body[0] <= t.body[1] + 1 && t.overflow === 0 && !t.hscroll, t);
 });
 scenario('papers', 'what the renderer must get right in the papers', async ({ open, ok, W }) => {
   const p = await open(DESK); await p.goto(B + '#paper=everything-is-relative'); await W(p, 3000);
@@ -301,6 +344,38 @@ scenario('routing', 'Back and Forward through a citation', async ({ open, st, ok
   await p.goBack(); await W(p, 1500); s = await st(p); ok('Back to the citation reopens it', s.open && LO.test(s.h1) && s.hash === '#paper=lowdin', s);
   await p.keyboard.press('Escape'); await W(p, 1200); s = await st(p); ok('closing it steps forward to #/Cu, no copy', !s.open && s.hash === '#/Cu', s);
   await p.goBack(); await W(p, 1500); s = await st(p); ok('Back from there reopens the citation', s.open && LO.test(s.h1), s, { nav: true });
+});
+// a chapter of the reader's edition has an address of its own, and Back and Forward treat it as they treat a
+// paper: moving between chapters inside the dialog keeps the paper's one entry in step, and an address typed or
+// followed is an entry of its own
+for (const vp of [DESK, PHONE]) scenario('routing', `a chapter's address in the reader's edition: deep link, Back and Forward at ${vp.width} px`, async ({ open, ok, W }) => {
+  const p = await open(vp); await p.goto(B + '#paper=vaidya/chapter-12'); await W(p, 4000);
+  let s = await edState(p);
+  ok('a chapter\'s address opens the paper on that chapter, its file loaded, focus on the paper body', s.open && s.hash === '#paper=vaidya/chapter-12' && /^12\. The spectral family/.test(s.h2 || '') && s.loaded.includes('vaidya/chapter-12') && s.active === 'papers-body' && !s.hscroll, s);
+  await p.evaluate(() => { location.hash = '#paper=vaidya/appendix-a'; }); await W(p, 2500); s = await edState(p);
+  ok('an address followed from there opens Appendix A', s.open && s.hash === '#paper=vaidya/appendix-a' && /^Appendix A\./.test(s.h2 || ''), s);
+  await p.goBack(); await W(p, 2500); s = await edState(p);
+  ok('Back returns to Chapter 12', s.open && s.hash === '#paper=vaidya/chapter-12' && /^12\./.test(s.h2 || ''), s);
+  await p.goForward(); await W(p, 2500); s = await edState(p);
+  ok('Forward returns to Appendix A', s.open && s.hash === '#paper=vaidya/appendix-a' && /^Appendix A\./.test(s.h2 || ''), s);
+  await p.goto(B + '#/Fe'); await W(p, 3000);
+  await p.evaluate(() => { location.hash = '#paper=vaidya/chapter-12'; }); await W(p, 3000);
+  await p.click('.ed-steps .ed-next'); await W(p, 2500); s = await edState(p);
+  ok('the next button moves to Chapter 13 in the same entry', s.open && s.hash === '#paper=vaidya/chapter-13' && /^13\./.test(s.h2 || ''), s);
+  await p.goBack(); await W(p, 2000); s = await edState(p);
+  const fe = await p.evaluate(() => [...document.querySelectorAll('#crumbs button')].map((x) => x.textContent).join(' › '));
+  ok('Back closes the paper onto the explorer at Fe, as it does for every paper', !s.open && s.hash === '#/Fe' && /Fe$/.test(fe), { s, fe });
+  await p.goForward(); await W(p, 3000); s = await edState(p);
+  ok('Forward reopens it on the chapter the reader left', s.open && s.hash === '#paper=vaidya/chapter-13' && /^13\./.test(s.h2 || ''), s);
+  await p.reload(); await W(p, 4000); s = await edState(p);
+  ok('a reload shows the same chapter', s.open && s.hash === '#paper=vaidya/chapter-13' && /^13\./.test(s.h2 || ''), s);
+  await p.evaluate(() => { location.hash = '#paper=vaidya/part-v'; }); await W(p, 3000); s = await edState(p);
+  const opens = await p.evaluate(() => window.__mi.papers.find((x) => x.slug === 'vaidya').contents.find((x) => x.id === 'part-v').opens);
+  ok('a Part\'s address opens the chapter it opens, and names that chapter', s.open && s.hash === '#paper=vaidya/' + opens && /^Part V\./.test(s.h1 || ''), { s, opens });
+  await p.evaluate(() => { location.hash = '#paper=vaidya/chapter-99'; }); await W(p, 2500); s = await edState(p);
+  ok('an address the contents do not hold says so over the title block, its address kept', s.open && s.hash === '#paper=vaidya/chapter-99' && /No page named “chapter-99”/.test(s.note) && s.h1 === VD, s);
+  await p.keyboard.press('Escape'); await W(p, 800); s = await edState(p);
+  ok('Escape closes it and gives the explorer its address back', !s.open && !/^#paper=/.test(s.hash), s);
 });
 scenario('routing', 'a pasted citation, then the list, the button or Back (with a page before the site)', async ({ open, st, ok, W, onSite }) => {
   const off = (p) => onSite(p) ? null : { url: p.url() };
@@ -497,7 +572,7 @@ for (const vp of [DESK, PHONE]) scenario('pages', `the papers as plain pages, sc
     right: Math.round(document.querySelector('.plain-list').getBoundingClientRect().right), vw: document.documentElement.clientWidth,
     hscroll: document.documentElement.scrollWidth > document.documentElement.clientWidth }));
   ok('the list page is served with no script, names itself as canonical, and lists every held paper in the explorer\'s order, each linked to its page',
-    resp.status() === 200 && l.h1 === 'Papers' && l.scripts === 0 && l.canonical === B + PAPER_DIR + 'index.html' && l.list.length === 17 && JSON.stringify(l.list) === JSON.stringify(held.list), { status: resp.status(), h1: l.h1, scripts: l.scripts, canonical: l.canonical, n: l.list.length, first: l.list[0], want: held.list[0] });
+    resp.status() === 200 && l.h1 === 'Papers' && l.scripts === 0 && l.canonical === B + PAPER_DIR + 'index.html' && l.list.length === 18 && JSON.stringify(l.list) === JSON.stringify(held.list), { status: resp.status(), h1: l.h1, scripts: l.scripts, canonical: l.canonical, n: l.list.length, first: l.list[0], want: held.list[0] });
   ok('every link on the list is served: a title and a Read for each paper, a PDF for each that has one', l.status.length === 2 * held.list.length + held.pdfs && l.status.every((x) => x === 200), { n: l.status.length, want: 2 * held.list.length + held.pdfs, bad: l.status.filter((x) => x !== 200) });
   ok('the list fits the window', !l.hscroll && l.right <= l.vw, { hscroll: l.hscroll, right: l.right, vw: l.vw });
   await Promise.all([p.waitForNavigation(), p.click('.plain-list h2 a[href="pirm/index.html"]')]); await W(p, 800);
@@ -542,14 +617,17 @@ scenario('pages', 'the sitemap, and the way between the explorer and the plain p
   const p = await open(DESK); await p.goto(B + '#paper=pirm'); await W(p, 3000);
   const s = await p.evaluate(async (base) => { const xml = await fetch('sitemap.xml').then((r) => r.text()), robots = await fetch('robots.txt').then((r) => r.text());
     const locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]), want = [base, base + 'data/papers/index.html'];
-    for (const x of window.__mi.papers.filter((y) => y.held)) { want.push(base + 'data/' + x.page); if (x.pdf) want.push(base + 'data/' + x.pdf.file); }
+    for (const x of window.__mi.papers.filter((y) => y.held)) { want.push(base + 'data/' + x.page); if (x.pdf) want.push(base + 'data/' + x.pdf.file); for (const e of (x.contents || []).filter((c) => c.kind !== 'part')) want.push(base + 'data/' + e.page); }
     const plain = [...document.querySelectorAll('.paper-toc a')].find((x) => x.textContent === 'plain page'), pages = document.querySelector('#dlg-papers .dlg-pages');
     const own = await fetch('google0ea082f8acaf644f.html').then(async (r) => [r.status, await r.text()]);
-    return { own, locs: locs.length, same: JSON.stringify(locs) === JSON.stringify(want), xml: xml.startsWith('<?xml'), status: await Promise.all(locs.map((u) => fetch(u).then((r) => r.status))),
+    const dates = [...xml.matchAll(/<url><loc>([^<]+)<\/loc>(?:<lastmod>([^<]+)<\/lastmod>)?<\/url>/g)].map((m) => [m[1], m[2] || null]);
+    return { own, locs: locs.length, same: JSON.stringify(locs) === JSON.stringify(want), xml: xml.startsWith('<?xml'), status: await Promise.all(locs.map((u) => fetch(u, { method: 'HEAD' }).then((r) => r.status))),
+      undated: dates.slice(0, 2).map((d) => d[1]), lastmod: dates.filter((d) => d[1]).every((d) => /^\d{4}-\d{2}-\d{2}$/.test(d[1])), every: dates.length === locs.length,
       robots: (/^Sitemap: (.+)$/m.exec(robots) || [])[1], plain: plain && plain.href, pages: pages && pages.href, pdf: [...document.querySelectorAll('.paper-toc a')].filter((x) => x.textContent === 'PDF').length,
       canonical: (document.querySelector('link[rel=canonical]') || {}).href }; }, B);
-  ok('the sitemap names the explorer, the list, every paper\'s page and every PDF, in that order and nothing else, and each address is served',
-    s.xml && s.same && s.locs === 33 && s.status.every((x) => x === 200), { xml: s.xml, same: s.same, locs: s.locs, bad: s.status.filter((x) => x !== 200) });
+  ok('the sitemap names the explorer, the list, every paper\'s page, every PDF and every chapter\'s page, in that order and nothing else, and each address is served',
+    s.xml && s.same && s.locs === 96 && s.status.every((x) => x === 200), { xml: s.xml, same: s.same, locs: s.locs, bad: s.status.filter((x) => x !== 200) });
+  ok('the explorer and the list carry no lastmod, and every lastmod is a W3C date', s.every && JSON.stringify(s.undated) === '[null,null]' && s.lastmod, { every: s.every, undated: s.undated, lastmod: s.lastmod });
   // Search Console reads this file at the site's root for as long as the site stays verified: removing it un-verifies the site
   ok('the ownership file Google gave the author is served at the site\'s root, as given', s.own[0] === 200 && s.own[1] === 'google-site-verification: google0ea082f8acaf644f.html', s.own);
   ok('the robots file names the sitemap at its address, and the explorer names its own address as canonical', s.robots === B + 'sitemap.xml' && s.canonical === B, { robots: s.robots, canonical: s.canonical });
@@ -562,9 +640,48 @@ scenario('pages', 'the sitemap, and the way between the explorer and the plain p
   ok('and its link back opens the explorer on the same paper', b.url === B + 'index.html#paper=pirm' && b.open && /^A Structural Index and Consistency Ledger/.test(b.h1 || ''), b);
   await Promise.all([p.waitForNavigation(), p.click('#dlg-papers .dlg-pages')]); await W(p, 800);
   const c = await p.evaluate(() => ({ url: location.href, n: document.querySelectorAll('.plain-list > li').length }));
-  ok('the dialog\'s link opens the list of all seventeen', c.url === B + 'data/papers/index.html' && c.n === 17, c);
+  ok('the dialog\'s link opens the list of all eighteen', c.url === B + 'data/papers/index.html' && c.n === 18, c);
 });
 
+// the reader's edition as plain pages: its own page is the one a scholarly index reads; each chapter's page is a
+// page of its own with no bibliographic tag. Opened with scripting on, so a script error on either would be caught
+for (const vp of [DESK, PHONE]) scenario('pages', `the reader's edition as plain pages, its own and a chapter's, at ${vp.width} px`, async ({ open, ok, W }) => {
+  const p = await open(vp); const resp = await p.goto(B + PAPER_DIR + 'vaidya/index.html'); await W(p, 600);
+  const r = await p.evaluate(async () => { const m = (n) => [...document.querySelectorAll(`meta[name="${n}"]`)].map((x) => x.content);
+    const links = [...document.querySelectorAll('nav.ed-contents a')].map((x) => x.getAttribute('href'));
+    return { canonical: (document.querySelector('link[rel=canonical]') || {}).href, og: (document.querySelector('meta[property="og:url"]') || {}).content, h1: (document.querySelector('article h1') || {}).textContent,
+      title: m('citation_title'), author: m('citation_author'), date: m('citation_publication_date'), online: m('citation_online_date'), pdfUrl: m('citation_pdf_url'),
+      ld: [...document.querySelectorAll('script[type="application/ld+json"]')].map((x) => { const j = JSON.parse(x.textContent); return [j['@type'], j.name, j.datePublished, j.author && j.author.name]; }),
+      scripts: document.querySelectorAll('script:not([type="application/ld+json"])').length, abstract: /Huneau and Luk proved/.test(document.querySelector('article').textContent),
+      links: links.length, distinct: new Set(links).size, status: await Promise.all([...new Set(links)].map((h) => fetch(h, { method: 'HEAD' }).then((x) => x.status))),
+      pdf: m('citation_pdf_url').length ? await fetch(m('citation_pdf_url')[0], { method: 'HEAD' }).then((x) => x.status) : null,
+      hscroll: document.documentElement.scrollWidth > document.documentElement.clientWidth }; });
+  const here = B + PAPER_DIR + 'vaidya/';
+  ok('its own page names itself as canonical and carries the tags a scholarly index reads: the title, the author, the year, and the PDF beside it',
+    resp.status() === 200 && r.canonical === here + 'index.html' && r.og === r.canonical && r.h1 === VD && JSON.stringify(r.title) === JSON.stringify([VD]) && JSON.stringify(r.author) === '["Matthew Lach"]'
+    && JSON.stringify(r.date) === '["2026"]' && r.online.length === 0 && JSON.stringify(r.pdfUrl) === JSON.stringify([here + 'FIVE-DIMENSIONAL-VAIDYA-READERS-EDITION.pdf']) && r.pdf === 200, r);
+  ok('its JSON-LD names a ScholarlyArticle of December 2026, and it runs no script', JSON.stringify(r.ld) === JSON.stringify([['ScholarlyArticle', VD, '2026-12', 'Matthew Lach']]) && r.scripts === 0, { ld: r.ld, scripts: r.scripts });
+  ok('its body is the title block, the abstract and the contents, every entry linked to a page that is served', r.abstract && r.links === 73 && r.distinct === 61 && r.status.every((x) => x === 200), { links: r.links, distinct: r.distinct, bad: r.status.filter((x) => x !== 200) });
+  ok('no horizontal scroll', !r.hscroll, r.hscroll);
+  await Promise.all([p.waitForNavigation(), p.click('nav.ed-contents a[href="chapter-12/index.html"]')]); await W(p, 800);
+  const c = await p.evaluate(async () => { const a = document.querySelector('article'), lk = (rel) => [...document.querySelectorAll(`a[rel="${rel}"]`)].map((x) => x.getAttribute('href'));
+    return { url: location.href, canonical: [...document.querySelectorAll('link[rel=canonical]')].map((x) => x.href), cites: document.querySelectorAll('meta[name^="citation_"]').length,
+      scripts: document.scripts.length, h2: (a.querySelector('h2') || {}).textContent, up: lk('up'), prev: lk('prev'), next: lk('next'),
+      served: await Promise.all([...new Set([...lk('prev'), ...lk('next'), ...lk('up')])].map((h) => fetch(h, { method: 'HEAD' }).then((x) => x.status))),
+      explorer: ([...document.querySelectorAll('.plain-head nav a')].find((x) => x.textContent === 'Open in the explorer') || {}).href,
+      wide: [...a.querySelectorAll('pre, table')].filter((x) => x.getBoundingClientRect().right > document.documentElement.clientWidth + 1).length,
+      hscroll: document.documentElement.scrollWidth > document.documentElement.clientWidth }; });
+  ok('a chapter opens from the contents at an address of its own, which it names as canonical', c.url === here + 'chapter-12/index.html' && JSON.stringify(c.canonical) === JSON.stringify([c.url]) && /^12\. The spectral family/.test(c.h2 || ''), c);
+  ok('it carries no bibliographic tag and no script at all: the paper is one article, and its page is the one an index reads', c.cites === 0 && c.scripts === 0, { cites: c.cites, scripts: c.scripts });
+  ok('it links up to the paper\'s page, back to Chapter 11 and on to Chapter 13, each served', c.up.every((h) => h === '../index.html') && c.up.length >= 1 && c.prev.every((h) => h === '../chapter-11/index.html') && c.next.every((h) => h === '../chapter-13/index.html')
+    && c.prev.length >= 1 && c.next.length >= 1 && c.served.every((x) => x === 200), c);
+  ok('no horizontal scroll: a display block or table wider than the text scrolls in its own frame', !c.hscroll && c.wide === 0, { hscroll: c.hscroll, wide: c.wide });
+  await Promise.all([p.waitForNavigation(), p.click('a[rel="next"] >> nth=0')]); await W(p, 600);
+  ok('the next link opens Chapter 13', await p.evaluate(() => location.pathname.endsWith('/vaidya/chapter-13/index.html') && /^13\./.test((document.querySelector('article h2') || {}).textContent || '')), null);
+  await Promise.all([p.waitForNavigation(), p.click('.plain-head nav a:text-is("Open in the explorer")')]); await W(p, 4000);
+  const e = await p.evaluate(() => ({ url: location.href, open: document.querySelector('#dlg-papers').open, h2: (document.querySelector('#paper-article h2') || {}).textContent }));
+  ok('and its link to the explorer opens the paper there on the same chapter', e.url === B + 'index.html#paper=vaidya/chapter-13' && e.open && /^13\./.test(e.h2 || ''), e);
+});
 // ---------------------------------------------------------------- suites
 const KNOWN = [...new Set(SCENARIOS.map((x) => x.suite))];
 if (SUITES.has('all')) SUITES = new Set(KNOWN);

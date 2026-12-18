@@ -1,0 +1,16 @@
+python3 ../g0c/pages.py s1A 2_2 4 1e-05 -31.1 - 9.26
+python3 ../g0c/pages.py s1A 2_2 4 1e-05 -31.1 -37.7 9.26
+python3 ../g0c/pages.py s2A 2_2 4 3e-05 -30.0 - 7.50
+python3 ../g0c/pages.py s2A 2_2 4 3e-05 -30.0 -36.3 7.50
+python3 ../g0c/pages.py s1D 3_2 4 1e-06 -39.8 - 17.61
+python3 ../g0c/pages.py s1D 3_2 4 1e-06 -39.8 -46.6 17.61
+python3 ../g0c/pages.py s2D 2_2 4 1e-05 -36.0 - 13.87
+python3 ../g0c/pages.py s2D 2_2 4 1e-05 -36.0 -42.1 13.87
+python3 ../g0c/pages.py s1A 2_2 6 1e-05 -37.2 - 10.99
+python3 ../g0c/pages.py s1A 2_2 6 1e-05 -37.2 -46.1 10.99
+python3 ../g0c/pages.py s2A 2_2 6 3e-05 -34.6 - 8.48
+python3 ../g0c/pages.py s2A 2_2 6 3e-05 -34.6 -42.7 8.48
+python3 ../g0c/pages.py s1D 3_2 6 3e-06 -46.6 - 23.51
+python3 ../g0c/pages.py s1D 3_2 6 3e-06 -46.6 -56.6 23.51
+python3 ../g0c/pages.py s2D 2_2 6 1e-05 -41.2 - 15.75
+python3 ../g0c/pages.py s2D 2_2 6 1e-05 -41.2 -49.4 15.75

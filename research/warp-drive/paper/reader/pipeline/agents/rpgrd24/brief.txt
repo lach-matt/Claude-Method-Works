@@ -1,0 +1,49 @@
+
+**Be sceptical.** It claims a stronger form of the first-order step than its scope recorded, an attained directional constant 𝔨_γ of 0.34–0.37 of 𝔨₁, a closed form for 𝔨_dir, an exact count of the column of E₁ that drops a factor (1 − 𝔰₁)⁻¹, and a point-by-point choice of bracket through a selection set Σ^Π. Each of these is a place where a proof can go wrong.
+
+The working directory is /home/user/Claude-Method-Works/research/warp-drive/paper/reader/, branch ccr-af9edcf6-9a60sz, HEAD 453f8e61 (chapter 87 is that of dc40126f, md5 bc1425ddf99bb7ab2a82a14d062f36eb, 10,466 lines). Use absolute paths.
+
+**Read.**
+- proofs/P-GRD24.md (md5 ca2a15915036fce4b6747578420710d0, 693 lines): chapter text 1–403 (18 labels), Placement from 405, Comparison from 472, crosswalk rows from 674.
+- notes/reports/P-GRD24.md: the writer's report.
+- notes/reports/SCOPE-D.md: the scope it follows (§3 the drafting; its evaluator scratchpad/scoped/levelD.py).
+- Chapter 87, in parts. The writer cites lines at this HEAD:
+  - lem:tl5-hf-sobolev and its constant 𝔨₁ (every line where 𝔨₁ occurs: the writer says 49 lines, each as the constant of |D̂_(∂_γ)Ψ|²);
+  - lem:tl5-hfj-forms (a) and (b), sec:tl5-hfj;
+  - the first-order step of round 23 and sec:tl5-hfpsi, and def:tl5-hftheta-constants, thm:tl5-hftheta4, thm:tl5-hftheta (sec:tl5-hftheta, 87:9644–9896);
+  - sec:tl5-hfxi (87:9897–10466), in particular lem:tl5-hfxi-theta at 87:10281–10442 with (iii) and (iv) of its proof at 87:10350–10362.
+- notes/reviews/R-P-GRD23.md: the form of your review.
+
+**Check every step, in particular:**
+1. **lem:tl5-hfpi-transport.** The rank-r transport form (𝔲 + 2r|D̂∂_γ| + 2r ℓ_γ)|ℒ^J A|² + 𝔲⁻¹|D̂_(∂_γ)ℒ^J A|²: that it is at most lem:tl5-hfj-forms (a), that r = 2 gives (b), and that the first-order step may apply it with r = 3 to A_B = D̂Ψ_B.
+2. **lem:tl5-hfpi-dir.** The frame components of ∂_γ, the vector ∂̃_γ = ê₄ + κ′ê₃, the constant 𝔨_γ = 1 + κ′/c + κ′²b̂²e^(2ζ)/((c+κ′)Ω̂²) and the claim that it is attained; 𝔨₁/3 ≤ 𝔨_γ ≤ 𝔨₁; and the claim that every statement with 𝔨₁ holds with 𝔨_γ in its place. Grep every occurrence of 𝔨₁ in chapter 87 and check that each is the constant of |D̂_(∂_γ)Ψ|² and enters with a nonnegative coefficient.
+3. **lem:tl5-hfpi-column.** The column D̂²Ψ(∂_γ, ·) of the recovery at a point. Check the closed form of 𝔨_dir (the larger eigenvalue of a 2×2 matrix) yourself, symbolically, and compare it with SCOPE-D's bisection on a few points. Check that the entries (1, 0) and (0, 0) really combine into one derivative along ∂̃_γ, so column 1 does not keep 𝔨₂′. Check which terms keep the whole gradient (the couplings, the residual, the nonlinear terms and H) and that ∂_γ^1 may replace |∂_γ| in them.
+4. **lem:tl5-hfpi-words.** 𝒟_γ(𝔚)² ≤ 𝔨_dir(1 − κκ′)ε_g; the definitions of 𝔩_D^Π and 𝔩_J^Π; the exact count 𝔵^Π := 𝔵^ψ + 𝔰₁(1 − 𝔵^ψ) without (1 − 𝔰₁)⁻¹; and the ϱ parts adding up to P_C through (1−𝔰₁)(1−𝔵^z) + (1−𝔰₁)𝔵^z + 𝔰₁ = 1.
+5. **lem:tl5-hfpi-c1.** The bracket min(𝔟_o, 𝔟_Π) taken point by point, and C_(1,ϱ)^Π with s_Π = ∂_γ^1 on Σ^Π. Check that Σ^Π and s_Π are well defined and not circular (Σ^Π depends on the constants it helps to define), and that each constant is at most its index-Θ counterpart.
+6. **def:tl5-hfpi-constants, thm:tl5-hfpi4, thm:tl5-hfpi and the closings.** 𝔨_γ in place of 𝔨₁ in C_S^j, C_S^(f,j), C_S^(h,j); η_Π, A_Π, B_Π, Y_Π, 𝔰_*^Π; Y_σ ≤ Y_Π; that the hypotheses of the Θ theorems imply theirs; equality with the Θ constants when 𝔨₁ is taken for 𝔨_γ and 𝔟_o for the minimum; monotonicity of every constant in its inputs; both levels.
+7. **rem:tl5-hfpi-what.** That it states exactly what is proved. In particular the carry-over of lem:tl5-hfxi-theta with index Π: (a) with 𝔵^Π formed from 𝔵^(ψ,Ξ); the closing of lem:tl5-hfpi-words with 𝔵^(ψ,Ξ), 𝔵^(z,Ξ) and X^(Θ,Ξ); and the one change in (c), where s_Π need not be monotone and is replaced by an admissible s. Check that sentence against 87:10281–10442. Is everything claimed for index Π actually proved, or only asserted by analogy? If a carry-over is asserted rather than proved, say whether the gap is real.
+8. **The Comparison.** Every figure from the writer's records (scratchpad/p24n/, read only; runs.done, the records `_vq_d_w5s`); computed against deduced; the "every supremum at one point" assumption; that the evaluator's bracket and its form of the column of E₁ bound the text's from above, so the computed gains are not overstated by the evaluator; HMAX at least every 𝔰₁ taken.
+9. **Form.**
+   - The index Π and the proof-local names; that no new symbol clashes with chapter 87.
+   - Lines ≤ 121 characters, also after labels resolve. Labels lowercase.
+   - No wrapped line starts with "+ ", "- ", "* ", "> ", "#", "=" or "|".
+   - No file or program names, no code and no AI language in the chapter text.
+   - The Placement at the end of chapter 87 after rem:tl5-hfxi-what, with its pointer line; the crosswalk rows.
+   - On a scratch tree from HEAD with the section merged, run `python3 lint.py --chapters`, `python3 assemble.py --check` and the in-memory check (`python3 -c "import sys; sys.path.insert(0,'.'); import assemble as a, lint; n,l,p1=a.number(a.load()); f,c,o,p2=a.resolve(n,l); print(p1+p2, lint.report('PAPER.md', lint.scan_text('PAPER.md','\n'.join(f),assembled=True)))"`). Never run plain assemble.py.
+
+A further section (P-RES2, the residual conversion sharpened) may be merged before this one; if so the coordinator will move the pointer line. Read against HEAD as it is.
+
+**Output.**
+- The review goes to scratchpad/reader/reviews/R-P-GRD24.md, or into your hand-back if the write is refused. Grade findings M, m or n.
+- If fixes are needed, give a tested fixed copy at scratchpad/rpgrd24/P-GRD24.fixed.md with its md5 (tested: lint, assemble --check and the in-memory check on a scratch tree with it merged).
+- The verdict: CONFIRMED, CONFIRMED WITH THE FIXED COPY, or NOT CONFIRMED.
+
+**Rules.**
+- Edit no repository file and commit nothing. Never write in the repository root.
+- Do not read method/, drive/, extracted/ or recovered/.
+- Never use the Workflow tool, and spawn no subagents.
+- Computations: prefix them with `echo 10 > /proc/self/autogroup;`, run them at nice 19, one at a time, each background command under 100 minutes. Memory is shared and tight (15 GB, two out-of-memory kills today): keep a job under about 2 GB.
+- Never touch scratchpad/bsolv/, scratchpad/prodprep/, scratchpad/g0x/ or the running solver, rule, levelX2 and gres3 processes. Kill only by exact PID.
+- Refer to the author as they/them.
+
+Hand back with the verdict, the counts, a one-line summary of each finding, and the fixed copy's md5 if there is one.

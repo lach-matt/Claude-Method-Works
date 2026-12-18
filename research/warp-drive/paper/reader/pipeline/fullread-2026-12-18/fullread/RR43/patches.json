@@ -1,0 +1,14 @@
+[
+ {
+  "id": "RR43-M1",
+  "file": "80-two-dusts.md",
+  "old": "For every N ≥ 1 and every smooth",
+  "new": "For every N ≥ 2 and every smooth"
+ },
+ {
+  "id": "RR43-m1",
+  "file": "80-two-dusts.md",
+  "old": "the λ* of [[lem:sphere-two-scale]] the bounds hold with a larger C, as in the proof of [[prop:mean-mass]]. ∎",
+  "new": "the λ* of [[lem:sphere-two-scale]] the bounds hold with a larger C, as in the proof of [[prop:mean-mass]], with\n[[lem:two-dust-domain]] (e) in place of [[lem:eigen]]: Σ_τ, and so each sphere in it, is spacelike for g_λ. ∎"
+ }
+]

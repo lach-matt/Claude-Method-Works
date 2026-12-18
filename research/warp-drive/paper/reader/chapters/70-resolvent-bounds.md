@@ -879,8 +879,8 @@ resolvent at l = 1 and about 117.3 for the constant of ‖u′‖_I at l = 0, ab
 
 At b_0 we take the 1-forms c_Υ, c_(Υ,H) and c_C that enter L_(b_0) to be combinations of dt and dr with coefficients
 depending on r alone. This is a choice: [[def:iii-b-6-1]] fixes c_Υ and c_C only for large r, as r⁻¹dt and
-r⁻¹(dt − v_C dr), and c_(Υ,H) only through its support; the choices c_(Υ,H) = −½χ(r)dr of [[sec:iii-d1-1]] and c_C of
-[[sec:iv4-0]], built from [[eq:s14-cform]], are of this form.
+r⁻¹(dt − v_C dr) + a_C(r) dr, and c_(Υ,H) only through its support; the choices c_(Υ,H) = −½χ(r)dr of
+[[sec:iii-d1-1]] and c_C of [[sec:iv4-0]], built from [[eq:s14-cform]], are of this form.
 
 **Lemma {#lem:rb-scalar}** (The scalar spectral family.) Let □ = δd = −∇^μ∇_μ act on functions on g_(b_0) (the
 operator □_0 of [[ch:s13]]), and let □̂(σ) := e^(iσt_*)□e^(−iσt_*) be its spectral family, acting on stationary
@@ -1551,8 +1551,10 @@ for h < h_1 := min(h_c, (4C)^(−1/M), (4CC_K)⁻¹).
 
 (c) In the proof of [[thm:i-b-1-3]] (3) ([[sec:i-b-8-4]]), let C be the largest of the constants of the display
 [[eq:i-b-8-chain]] before absorption in the proof of [[prop:i-b-8-1]], in its parts (a)–(c) (with δ = 0 in (b) and
-(c)), h_c the least of their thresholds, C_K the constant of the absorption step [[eq:i-b-8-absorb]] there, h_1 as in
-(b), and C_0 := h_1⁻¹(1 − ν′²)^(−1/2), where ν′ ∈ (0, 1) is the constant of [[thm:i-b-1-3]] (2) used in
+(c), and in (b) with ν := max(ν_1, 2ν′), ν_1 being that of its part (a)), for z_0 = 1 and z_0 = −1 and the orders
+of [[sec:i-b-8-4]], so that they cover every z there, with one M that the absorption step [[eq:i-b-8-absorb]] allows
+for all these orders, h_c the least of their thresholds, C_K the largest of the constants of that step, h_1 as in
+(b), and C_0 := h_1⁻¹(1 − ν′²)^(−1/2), where ν′ ∈ (0, √3/2] is the constant of [[thm:i-b-1-3]] (2) used in
 [[sec:i-b-8-4]]. Then for Im σ ≥ 0 and |σ| ≥ C_0, with h = h(σ) and z = hσ as in [[sec:i-b-8-4]], ‖·‖_𝐨 and ‖·‖_(𝐨′)
 the semiclassical norms at that h, and δ ∈ [0, 1] the loss of [[eq:i-b-8-1]] at z,
 

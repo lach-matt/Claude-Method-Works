@@ -1,0 +1,20 @@
+A0 dr_*/dr = 1/f: True
+A0 exp(2 r_*/r_h) = F(r): True
+A0 F'(r) as printed: True
+A0 the two forms of c agree: True
+A1 dU dV = (-U V/r_h^2) du dv: True
+A1 c dU dV = -(1/4) V du dv: True
+A1 at fixed u, dv = (2/f) dr: True
+A2 Bernstein coefficient 0 = (k + 5)**2*(4*k + 35)
+A2 Bernstein coefficient 1 = 2*(k + 5)*(k + 11)*(2*k + 7)
+A2 Bernstein coefficient 2 = (k + 11)*(4*k**2 + 37*k + 83)
+A2 Bernstein coefficient 3 = 4*(k + 11)*(k**2 + 10*k + 37)
+A2 4H^2 r^2 W_S > 0 for s in [0,1], k^2 >= 8 (all Bernstein coefficients positive): True
+A2 H > 0 there: k + 6*s + 5 (>= 5)
+A3 r^2 W_S at s = 0 (r -> oo): K + 3/4 ; W_S = O(r^-2), continuous on [r_h, oo)
+A3 r^2 W_S at the horizon (s = 1): ((K - 9)*(K + 3) + 48)/(K + 3) ; at k^2 = 8: 37/11
+B  ∫_(r_h)^∞ W_S dr (l = 2, r_h = 1) = 5.5 ;  I = (1/2)(u_1 - u_0)∫W_S dr = 5.5
+C  v_max =    20: sup|Phi| = 3.359023 (C e^I = 634.7294), sup|T Phi| = 5.166485 (C e^I = 734.0758), max|T Phi(solve) - (d_u+d_v)Phi| = 5.90e-04, log10 of the Step 2 bound at V_max: 11997.1
+C  v_max =    60: sup|Phi| = 3.926061 (C e^I = 634.7294), sup|T Phi| = 6.233001 (C e^I = 734.0758), max|T Phi(solve) - (d_u+d_v)Phi| = 7.56e-04, log10 of the Step 2 bound at V_max: 5.82189e+12
+C  v_max =   120: sup|Phi| = 4.080756 (C e^I = 634.7294), sup|T Phi| = 6.527586 (C e^I = 734.0758), max|T Phi(solve) - (d_u+d_v)Phi| = 8.07e-04, log10 of the Step 2 bound at V_max: 6.22155e+25
+C  negative control (horizon datum +U g'(U)): max discrepancy = 10.031 (must be large)

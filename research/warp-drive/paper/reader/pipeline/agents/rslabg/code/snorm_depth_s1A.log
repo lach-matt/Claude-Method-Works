@@ -1,0 +1,12 @@
+depth 0: o 4054 i 2424.1 S 6478.1 | lines 36 / 25, base cells 846 / 846
+depth 1: o 4733.08 i 2310.88 S 7043.96 | lines 72 / 49, base cells 3233 / 3233
+depth 2: o 4996.55 i 2256.31 S 7252.86 | lines 144 / 97, base cells 12743 / 12743
+slab 16 of 50 [-3.97155, -3.78283] face sq bound by depth: [498090.8349534351, 637805.8742009691, 685014.5303472974]
+ depth 0: 33 lines meet the slab; top: ['3.229:0.0703*6.4e+04', '3.299:0.0604*6.21e+04', '3.359:0.0501*6.05e+04', '3.410:0.0305*5.92e+04']
+   cells meeting the slab: 51; u-range -4.1835..-3.4459
+ depth 1: 66 lines meet the slab; top: ['3.359:0.0501*6.05e+04', '3.385:0.025*5.98e+04', '3.410:0.0305*5.92e+04', '3.429:0.0108*5.87e+04']
+   cells meeting the slab: 126; u-range -4.1835..-3.6215
+ depth 2: 132 lines meet the slab; top: ['3.410:0.0305*5.92e+04', '3.419:0.00984*5.89e+04', '3.429:0.00984*5.87e+04', '3.439:0.000958*5.38e+04']
+   cells meeting the slab: 382; u-range -4.0869..-3.7094
+RUSAGE cpu 4.3 s wall 18.3 s maxrss 74 MB
+rc 0

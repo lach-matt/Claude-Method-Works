@@ -1,0 +1,23 @@
+W-DEC wdnodes (2, A) tag base switches {"COVER": "own", "SEL1": "same", "SEL0": "old", "U1": "pb", "REF": 0, "MAXC": 60000, "RTOL": 0.02, "QLEV": 3, "QTOP": 16, "QMAX": 8, "RTARGET": "ent", "LEAF": "wpf", "QTOL": 0.0, "O2": "off", "CANDS": "pb", "ZETA0": "off", "YF": "pb", "ZETA1": "off", "O2FILE": "o2cov_s1_A_base.npz"}
+C_(E,0)(y)^2 in [2.516495707915e-04, 2.516498464455e-04], C_(E,0)(y^h)^2 in [3.756638294416e-04, 3.756641161102e-04] (y0 = 1.111111e+09, y1 = 3.333333e+04, y0h = 3.333333e+07); 0s
+cover: 16384 cells, jets + tier2 + terms 120s; If max 0.1356, Ih max 0.1356; branch B (f) on 100.0% of cells; u0 (upper) min/median/max 0.645/0.932/1.14
+face tables: 169 candidate forms x (f, h), 256 slabs x 128 thresholds, 10s; 10 forms selected
+  refine 0: 16384 cells, 3 hot pieces, 16 hot cells, best piece bound exp(3.0034); 1s
+  refine 1: 16496 cells, 3 hot pieces, 94 hot cells, best piece bound exp(2.9870); 4s
+  refine 2: 17126 cells, 3 hot pieces, 546 hot cells, best piece bound exp(2.9798); 10s
+  refine 3: 20944 cells, 3 hot pieces, 3767 hot cells, best piece bound exp(2.9763); 25s
+  refine 4: 47313 cells, 3 hot pieces, 27483 hot cells, best piece bound exp(2.9745); 217s
+  refined face tables: 47313 cover cells, 219s
+Pi face tables (C_1^Pi n = 1 and Gamma at u0): 47313 cover cells, s_u = 1, 364s; status FLOAT
+ported tables: 10 forms, s_u 1 (k_dir) / 1 (k_dir^Lambda in the u1 rule), Sigma^Pi proved on 100.0% (k_dir) / 100.0% (k_dir^Lambda) of 47313 cover cells; 13s
+build cached in /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wdec/out/build_s2_A_base.pkl
+built: 47313 cover cells, 735s wall, cpu 277s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 72001552740.15898, "entry_Pi1L2": 72005061075.85612}
+query level 1: {"level": 1, "cells": 624, "infinite": 0, "entry_txtPi1L2": 65746677077.795235, "entry_Pi1L2": 65749880639.45998}
+query level 2: {"level": 2, "cells": 736, "infinite": 0, "entry_txtPi1L2": 52536371048.78763, "entry_Pi1L2": 52538930927.27544}
+query level 3: {"level": 3, "cells": 848, "infinite": 0, "entry_txtPi1L2": 51409648112.90385, "entry_Pi1L2": 51412153090.87707}
+query: log10 W 10.711045 (text factor) {"entry_txtPi1L2": 10.711044631232388, "entry_Pi1L2": 10.711065792077628}; at_W {"CSf3": 0.005164502010588195, "CSh3_g1": 0.006400687759129798, "C1L2": 0.009721168046605763, "C1G_Pi1L2": 0.01576044737849125, "krec_Pi1L2": 0.016909321316679094, "entry_txtPi1L2": 0.017240245033371047}
+terms2 at 12150 inside nodes: cpu 4s
+ingredients at 13320 nodes: cpu 50s, failed 0
+C_1 face terms at 12150 nodes: cpu 34s
+DONE {"tag": "base", "switches": {"COVER": "own", "SEL1": "same", "SEL0": "old", "U1": "pb", "REF": 0, "MAXC": 60000, "RTOL": 0.02, "QLEV": 3, "QTOP": 16, "QMAX": 8, "RTARGET": "ent", "LEAF": "wpf", "QTOL": 0.0, "O2": "off", "CANDS": "pb", "ZETA0": "off", "YF": "pb", "ZETA1": "off", "O2FILE": "o2cov_s1_A_base.npz"}, "query": 0, "cover": 47313, "nodes_inside": 12150, "wall_s": 913.4332456588745, "cpu_s": 367.909679301, "VmHWM_MB": 626.62109375, "file": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wdec/out/wdnodes_s2_A_base.npz"}

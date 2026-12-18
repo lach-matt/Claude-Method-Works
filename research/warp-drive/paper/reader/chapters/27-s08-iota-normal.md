@@ -197,9 +197,9 @@ time frequency ∓1 ([Hin26c, Section 10.1.1]). Its radial sets are
     R_(cf,±1,in) := {R = 0, ξ_cħ = ∓2, η_cħ = 0},    R_(cf,out) := {R = 0, ξ_cħ = 0, η_cħ = 0},   {#eq:ii-f-1-14}
 
 all over sf. At z = 1: on {x_I = 0}, G_(ι,1)/x_I² = ½(ξ − 1)² − ½ + |η|²; its Hamilton field in the coordinates (x_I, ω;
-ξ, η) is
+ξ, η), divided by h, is
 
-    𝖧_I := H_(x_I⁻²G_(ι,1)) = (ξ − 1)(x_I∂_(x_I) + η·∂_η) − 2|η|²∂_ξ + x_I H_(|η|²)
+    𝖧_I := h⁻¹H_(x_I⁻²G_(ι,1)) = (ξ − 1)(x_I∂_(x_I) + η·∂_η) − 2|η|²∂_ξ + x_I H_(|η|²)
            at x_I = 0 to first order,                                                                     {#eq:ii-f-1-15}
 
 with H_(|η|²) = 2η·∂_ω at the centre of normal coordinates ([Hin26c, Section 10.1.2]; the evaluation is that of
@@ -225,7 +225,8 @@ to positive factors), runs from R_(cf,out), now a source, to the sink R_(ℐ⁺,
 [Hin26c, Section 10.1.1] (by pull-back along the identifications above) it induces a differential order 𝗌_(0,b) on
 ^(0,b)S*ι⁺, a differential order 𝗌_(0ħ,cħ) at fibre infinity of the semiclassical phase space, and semiclassical orders
 𝖻_± on the face sf for σ → ±∞ ([Hin26c, (10.12)–(10.13)]). By [[prop:ii-c-5-1]] and [[def:ii-c-2-4]], pulled back: 𝖻_±
-is non-increasing along the future flow over sf, constant near the radial sets [[eq:ii-f-1-14]], and
+is non-increasing along the future flow on the characteristic set of G_(ι,±1) over sf (off it no sign is
+assumed), constant near the radial sets [[eq:ii-f-1-14]], and
 
     𝖻_± + α_+ > ½(−1 + ϑ_in) at R_(cf,±1,in),    𝖻_± + α_+ < −½ + S̄ at R_(cf,out),   {#eq:ii-f-1-17}
 
@@ -376,15 +377,16 @@ uniformly in h. (c) P_(ι,h,z) ∈ ρ_0f²ρ_cf⁻²Diff²_(𝒱_ħ), with coeff
 and h ∈ (0, 1].
 
 *Proof.* (a) On U_(2,jk±), ρ_K ∈ (2^(−j−2), 2^(−j+2)), so h/(h + 2^(−j)) and ρ_sf agree up to a factor in [¼, 4]. On
-U_(3,jk±) the largest scaling is h, and ρ_K ∈ [½, 1] there, so h ≤ 2ρ_sf ≤ 2h; likewise on the interior cells. (b) Note
+U_(3,jk±) the largest scaling is h, and ρ_K ∈ [½, 1] there, so h ≤ 2ρ_sf ≤ 4h; likewise on the interior cells. (b) Note
 ρ_cf = ρ_K/(h + ρ_K) ∈ [0, 1]. Then ρ_K∂_(ρ_K) log ρ_tf = ρ_cf, ρ_K∂_(ρ_K) log ρ_cf = 1 − ρ_cf, ρ_K∂_(ρ_K) log ρ_sf =
 −ρ_cf and ρ_K∂_(ρ_K)ρ_cf = ρ_cf(1 − ρ_cf), so every derivative of the logarithms of these functions along C^∞_b𝒱_b(ι⁺)
 is a polynomial in ρ_cf with coefficients bounded uniformly in h; log ρ_0f is log x_I plus a smooth function near ℐ⁺,
 and x_I∂_(x_I) log x_I = 1. So Ww/w ∈ C^∞_uni uniformly for each of these w and every W in the coefficient Lie algebra.
 (c) Near ι⁺ ∩ K⁺ (where we may use R in place of ρ_K, the two being smooth multiples of each other) put V_1 := (h/(h +
 R))R∂_R and V_ω := (h/(h + R))∂_ω. Then hR∂_R = (h + R)V_1, R⁻¹(h + R) = ρ_cf⁻¹ and R⁻¹h = ρ_sfρ_cf⁻¹ up to smooth
-positive factors, and V_1(h + R) = ρ_sfR; so in [[eq:ii-f-1-12]], R⁻¹(iz + hR∂_R) ∈ ρ_cf⁻¹Diff¹_(𝒱_ħ), hR∂_R + h(c +
-S_0) ∈ Diff¹_(𝒱_ħ) and h²R⁻²P⁽⁰⁾(0, ω, −R∂_R, ∂_ω) ∈ ρ_cf⁻²Diff²_(𝒱_ħ). Near ι⁺ ∩ ℐ⁺, [[eq:ii-f-1-11]] is x_I² times a
+positive factors, and V_1(h + R) = ρ_sfR; so in [[eq:ii-f-1-12]], hR∂_R + h(c + S_0) = (h + R)(V_1 + ρ_sf(c + S_0))
+and R⁻¹(iz + hR∂_R)(h + R) = ρ_cf⁻¹(iz + (h + R)V_1) + h ∈ ρ_cf⁻¹Diff¹_(𝒱_ħ), so the first term lies in
+ρ_cf⁻¹Diff²_(𝒱_ħ), and h²R⁻²P⁽⁰⁾(0, ω, −R∂_R, ∂_ω) ∈ ρ_cf⁻²Diff²_(𝒱_ħ). Near ι⁺ ∩ ℐ⁺, [[eq:ii-f-1-11]] is x_I² times a
 polynomial of degree 2 in hx_I∂_(x_I), hx_I∂_ω with coefficients bounded uniformly (h²x_I²(x_I∂_(x_I))² =
 x_I²(hx_I∂_(x_I))², h²x_I²∂_ω² = (hx_I∂_ω)², h²x_I²∂_ω = hx_I·hx_I∂_ω). ∎
 
@@ -587,8 +589,10 @@ replaced by this statement, which is checked in [[sec:ii-f-3-2]].
 proofs of [[prop:i-b-4-5]] and [[lem:i-b-5-1]], the term 2(𝗋 + ½)ς𝖧 log⟨x⟩ of β becomes 2Σ_F k_Fς𝖧 log ρ_F⁻¹ + 2𝖻_𝐤ς𝖧
 log ρ_sf⁻¹ (the sum over 0f, cf, tf), smooth near 𝒫_ι by (D6); the weights a, c, l are constants, so the term (𝖧𝗋)
 log⟨x⟩ and the nonnegative term built from it in the proof of [[prop:i-b-4-5]] are absent; and log(1/h) is log ρ_sf⁻¹,
-so the nonnegative term built from 𝖻 there becomes −2χ̃(ς𝖧𝖻) log ρ_sf⁻¹ ≥ 0, which satisfies the hypotheses of
-[[lem:ii-f-2-2]] (e).
+so the nonnegative term built from 𝖻 there is built as the one from the decay order: ς𝖧𝖻 is smooth near 𝒫_ι and ≤ 0 on
+U_0 ⊂ 𝒫_ι, so ς𝖧𝖻 ≤ C_bρ_sf on Ū_1, and κ_b := 2χ̃(C_bρ_sf − ς𝖧𝖻) log ρ_sf⁻¹ ≥ 0 satisfies the hypotheses of
+[[lem:ii-f-2-2]] (e), the rest 2χ̃C_bρ_sf log ρ_sf⁻¹ being bounded and part of β. [[prop:ii-f-2-5]] applies the same
+device to a part of ς𝖧_z𝖻 only.
 
 (D8) The principal symbol G_(ι,z) of P_(ι,h,z) is affine in z ([[eq:ii-f-1-13]]), so the field of Re G_(ι,z) depends
 only on Re z: 𝖧_z = 𝖧_(Re z) in [[eq:i-b-4-1]], and the term c_b of [[prop:i-b-4-5]] vanishes.
@@ -677,9 +681,19 @@ lowered orders is the hypothesis on J. ∎
 
 **Proposition {#prop:ii-f-2-5}** (Propagation; [[prop:i-b-4-5]], [[cor:i-b-4-6]] and [[rem:i-b-4-7]].) Let ς be a sign,
 z_* ∈ Z, and γ : [−T, 0] → 𝒫_ι an integral curve of ς𝖧_(z_*), at finite frequencies, on which 𝖧_(z_*) ≠ 0, where 𝖧_z :=
-w_(𝐦−𝐞)⁻¹H_(Re(c_zG_(ι,z))). Let U_0 be a neighbourhood of γ([−T, 0]) on which ς𝖧_z𝖻 ≤ 0 for z ∈ Z. Suppose Im 𝐏 =
-ε_♭(𝒫_1 − ℓ𝒜) as in (D3) with either |ℓ| ≤ Ch (then ℓ𝒜 ∈ Ψ^(𝐦−𝐞), as h ≤ 2ρ_sf, and is part of 𝒫_1), or (A) of
-[[prop:ii-f-2-4]] on U_0, or (B) of [[prop:ii-f-2-4]] on U_0. Then for every neighbourhood W of γ(−T) there are a
+w_(𝐦−𝐞)⁻¹H_(Re(c_zG_(ι,z))). Let U_0 ⊂ 𝒫_ι be a neighbourhood of
+γ([−T, 0]) with compact closure at finite frequencies on which, for z ∈ Z, the *monotonicity condition*
+
+    ς𝖧_z𝖻 ≤ g_z Re(λ_zw_𝐦⁻¹𝐠_z) + ℓr_z
+
+holds, where 𝐠_z is the principal symbol of 𝐏, λ_z ∈ ℂ, g_z and r_z are real and smooth near Ū_0, all continuous
+in z, and ℓ is as below; r_z = 0 unless |ℓ| ≤ Ch, or (B) holds with M̃ real and scalar, Ū_0 lies over a compact
+subset of (ι⁺)° and r_z = Σ_(j,k) c_jM̃_(jk) Im σ(W_k) with c_j real, smooth near Ū_0 and continuous in z. (For
+g_z = r_z = 0 the condition is ς𝖧_z𝖻 ≤ 0.) Suppose Im 𝐏 =
+ε_♭(𝒫_1 − ℓ𝒜) as in (D3) with either |ℓ| ≤ Ch (then ℓ𝒜 ∈ Ψ^(𝐦−𝐞) microlocally at finite
+frequencies, as h ≤ 2ρ_sf, also when 𝒜 ∈ Ψ^𝐦 is of second order, and is part of 𝒫_1 there, U_0 being taken at
+finite frequencies), or (A) of [[prop:ii-f-2-4]] on U_0, or (B) of [[prop:ii-f-2-4]] on U_0. Then for every
+neighbourhood W of γ(−T) there are a
 neighbourhood Z_0 of z_* in Z, a neighbourhood U_* of γ(0) and a compact K_E ⊂ W such that for all J, K, B_*
 microsupported in U_*, E′ elliptic on K_E, G elliptic on Ū_0, z ∈ Z_0, h < h_0 and u ∈ C^∞_c((ι⁺)°),
 
@@ -689,7 +703,34 @@ microsupported in U_*, E′ elliptic on K_E, G elliptic on Ū_0, z ∈ Z_0, h < 
 (a) for |ℓ| ≤ Ch and (b) for case (B). In case (A) the hypothesis ε_♭ςq̂_(z_*) > 0 of [[prop:i-b-4-5]] is the positivity
 in (A). By (D8), 𝖧_z depends on z only through Re z when c_z = 1; when c_z = z⁻¹ it is a polynomial in Re z⁻¹ and Im
 z⁻¹, smooth in z, and the flow boxes of [[lem:i-b-4-3]] are taken with the parameter (Re z, Im z), as there. The
-monotonicity is needed for 𝖻 only, the weights being constant (D7). ∎
+monotonicity is needed for 𝖻 only, the weights being constant (D7). It enters through the term
+2(ς𝖧_z𝖻) log ρ_sf⁻¹ of the factor multiplying w_(2𝐨)φ² in the principal symbol of ςC. Write ς𝖧_z𝖻 = f_z +
+g_z Re(λ_zw_𝐦⁻¹𝐠_z) + ℓr_z, so that f_z ≤ 0 on U_0, and let χ̃ and U_1 be as in the proof of [[prop:i-b-4-5]].
+(1) f_z is smooth near 𝒫_ι and ≤ 0 on U_0 ⊂ {ρ_sf = 0}, so f_z ≤ C_fρ_sf on Ū_1, uniformly in z. As for the decay
+order in that proof, 2χ̃f_z log ρ_sf⁻¹ = −κ_b + 2χ̃C_fρ_sf log ρ_sf⁻¹ with κ_b := 2χ̃(C_fρ_sf − f_z) log ρ_sf⁻¹ ≥ 0,
+which satisfies the hypotheses of [[lem:ii-f-2-2]] (e); the last term is bounded (ρ_sf log ρ_sf⁻¹ ≤ e⁻¹) and is
+part of β. (2) Let q := 2w_(2𝐨)w_𝐦⁻¹φ²g_z log ρ_sf⁻¹, which lies in S^(2𝐨−𝐦+ϵ𝐞) for every ϵ > 0, and T :=
+½(Op(q)λ_z𝐏 + (Op(q)λ_z𝐏)*). By [[lem:ii-f-2-2]] (b) the principal symbol of T is q Re(λ_z𝐠_z), the part of the
+term above that comes from g_z, so T is one more term of the decomposition of ςC, with an error of the class of
+the remainders, and the identity for ‖Bu‖² in the proof of [[lem:i-b-3-3]] has the further term ⟨Tu, u⟩. It is
+bounded as follows. Op(q)* maps H^(𝐨−(1−ϵ)𝐞) to H^(−𝐨+𝐦−𝐞), so by [[lem:ii-f-2-2]] (a), (c) and (h), with G
+elliptic on Ū_0 and ϵ ≤ ½,
+
+    ⟨Tu, u⟩ = Re⟨λ_z𝐏u, Op(q)*u⟩ ≤ C‖G𝐏u‖²_(𝐨−𝐦+𝐞) + C‖Gu‖²_(𝐨−½𝐞) + C‖u‖²_(𝐨−K𝐞):
+
+the term ‖G𝐏u‖_(𝐨−𝐦+𝐞) of [[eq:ii-f-2-5]] has one 𝐞 to spare, and the logarithm uses ϵ of it. (3) If |ℓ| ≤ Ch,
+then |2ℓr_z log ρ_sf⁻¹| ≤ 4C|r_z|ρ_sf log ρ_sf⁻¹ (h ≤ 2ρ_sf) is bounded and is part of β. In case (B), Ū_0 lies
+over a compact subset of (ι⁺)°, where only the sf order matters and w_(𝐦−𝐞) ≍ ρ_sf at finite frequencies. As
+w_(2𝐨) = w_(𝐦−𝐞)w_𝐤² (D6), the part 2ℓw_(2𝐨)φ²r_z log ρ_sf⁻¹ = 2ℓǎ²Σ_(j,k)d_jM̃_(jk) Im σ(W_k), with d_j :=
+χ̃w_(𝐦−𝐞)c_j log ρ_sf⁻¹, is the principal symbol of T_r := 2ℓ Re Σ_(j,k)(D_jǍ)*M̃_(jk)W_kǍ, D_j := Op(id_j),
+which lies in Ψ^(−(1−ϵ)𝐞) there. By the Cauchy–Schwarz inequality for the form M̃ ≥ 0,
+
+    ⟨T_ru, u⟩ ≤ ℓΣ_(j,k)⟨M̃_(jk)W_kǍu, W_jǍu⟩ + ℓΣ_(j,k)⟨M̃_(jk)D_kǍu, D_jǍu⟩.
+
+The first sum is at most ½⟨F_Bu, u⟩, where F_B := 2ℓǍ(𝒜 − 𝒜_1)Ǎ is the absorbing term of case (B), which enters
+ςC with the sign − and has ⟨F_Bu, u⟩ ≥ 2ℓΣ_(j,k)⟨M̃_(jk)W_kǍu, W_jǍu⟩ ([[rem:i-b-4-7]] (b)); so ½F_B is left,
+with its sign. The second sum is ⟨R_Du, u⟩ with R_D ∈ Ψ^(2𝐨−𝐞+2ϵ𝐞), a remainder of the class of
+[[prop:ii-f-2-3]]. Nothing in (1)–(3) depends on the order, so the iteration (D5) and the chaining are unchanged. ∎
 
 **Proposition {#prop:ii-f-2-6}** (Elliptic estimate; [[prop:i-b-4-2]].) If K_0 ⊂ 𝒫_ι is compact, w_𝐦⁻¹c_zG_(ι,z) is
 bounded away from 0 on K_0 for z ∈ Z, WF′(B) ⊂ K_0 and G is elliptic on K_0, then ‖Bu‖_𝐨 ≤ C(‖G𝐏u‖_(𝐨−𝐦) + ‖u‖_(𝐨−K𝐞)),
@@ -735,7 +776,7 @@ H^(𝗌′−2,(2γ_I+2,γ_cf−2))_(0,b)(ι⁺) is invertible (for fixed h thes
 **Remark {#rem:ii-f-families}** [Hin26c, Proposition 10.6 (2)] is stated for all |z| ∈ [½, 2] with Im z ≥ −hγ_+, with
 𝖻 = 𝖻_± where |z ∓ 1| ≤ ½ and 𝖻 "an arbitrary constant otherwise". The argument given there does not reach that
 statement. 𝖻_± is adapted to the radial sets of the real part at Re z = ±1, [[eq:ii-f-1-14]]; for real z ≠ ±1 these sets
-lie at ξ_cħ = ∓2z, where 𝖻_± need be neither constant nor monotone (the order adapted there is 𝖻_± dilated by z, by the
+lie at ξ_cħ = −2z, where 𝖻_± need be neither constant nor monotone (the order adapted there is 𝖻_± dilated by z, by the
 scaling P_(ι,h,z) = z²P_(ι,h/z,1), z > 0). And a constant order must satisfy the threshold at R_(cf,out), which for Im z
 ≥ ν is, for the flow on the zero section, a source; see [[lem:ii-f-3-3]] (R4). The families [[eq:ii-f-3-2]] keep Re z =
 ±1 near the real axis and cover every σ; this is what [[sec:ii-f-6]] uses.
@@ -793,7 +834,7 @@ With V_1 := (h/(h + R))R∂_R and V_a := (h/(h + R))Z_a, Z_a the six rotation fi
 and M̃ = diag((1 + 2R)ρ_cf⁻², ρ_cf⁻², …) ≥ 0, modulo terms in which a derivative falls on a coefficient or on the matrix
 of 𝔢 (in W_j*); these are first-order operators with an extra factor ρ_sf, in Ψ^(𝐦−𝐞), with symbols linear in (ξ_cħ,
 η_cħ). The other two terms are h times first-order semiclassical operators, also linear in the fibre variables at the
-level 𝐦 − 𝐞 (the term −2h²R⁻¹R∂_R(c + S_0) = −2ĥR(1 + ĥ)iV_1(…) even vanishes at R = 0), plus zeroth-order terms in
+level 𝐦 − 𝐞 (the term −2h²R⁻¹R∂_R(c + S_0) = −2ĥR(1 + ĥ)V_1(…) even vanishes at R = 0), plus zeroth-order terms in
 Ψ^(𝐦−2𝐞). The real part of all this is 𝒜′. Near ℐ⁺ the same holds with [[eq:ii-f-1-11]]: h²x_I²[−½(x_I∂_(x_I))² +
 x_I²(−¼(x_I∂_(x_I))² + Δ)] is a sum of squares of hx_I∂_(x_I), hx_IZ_a with the factors x_I²(½ + ¼x_I²), x_I².
 
@@ -893,7 +934,8 @@ positive by [[eq:ii-f-3-1]]. [Hin26c, Section 10.1.2] has the total −4x_I^(−
 
 (R2) ϱ = x_I, p = x_I²g with g := −ξ + Re(z⁻¹)(½ξ² + |η|² + ¼x_I²ξ²), Λ = {x_I = 0, ξ = η = 0}, and β_ϱ = ∂_ξg → −1: a
 ϱ-sink. (ii): by [[eq:ii-f-3-6]] and [[lem:ii-f-3-2]] (c), Im P̃ = (𝒫̃_1 − ℓ𝒜′) − ℓΣ W_j*M̃_(jk)W_k with ℓ := Im z/|z|²:
-case (B) when ℓ ≥ 0; when ℓ < 0, |ℓ| ≤ hγ_+ and ℓ𝒜 is part of 𝒫_1, its symbol (ℓ/h)ϖ·½ξ² + … vanishing at Λ. In both
+case (B) when ℓ ≥ 0; when ℓ < 0, |ℓ| ≤ hγ_+ and ℓ𝒜 is part of 𝒫_1 near Λ (at finite frequencies, as in
+[[prop:ii-f-2-5]]), its symbol (ℓ/h)ϖ·½ξ² + … vanishing at Λ. In both
 cases ℓ𝒜′ lies in Ψ^(𝐦−𝐞) with symbol vanishing at Λ. (iii): |x_I⁻²z⁻¹G_(ι,z)| ≥ |g|, and ϕ := ξ² + |η|². At x_I = 0,
 𝖧 = ∂_ξg(x_I∂_(x_I) + η·∂_η) − (η·∂_ηg + 2g)∂_ξ by [[eq:ii-f-3-9]], and 𝖧ϕ = −4ξ Re(z⁻¹)|η|² − 4ξg + 2∂_ξg|η|² =
 −2|η|² + O(|ξ||η|²) − 4ξg. From ξ = Re(z⁻¹)(½ξ² + |η|²) − g, |ξ| ≤ C(|η|² + |g|) near Λ (Re(z⁻¹) ∈ [−½, 1]), so 𝖧ϕ ≤
@@ -960,10 +1002,23 @@ quadratic in (ξ, η)). The curves from R_(cf,1,in) to R_(cf,out) lie in F_K. Fo
 Re(z⁻¹G_(ι,z)) on o_sf is the same, 2R∂_R, resp. −x_I∂_(x_I), since the quadratic part does not contribute there.
 
 (c) *Propagation.* Along curves in Σ_1 ∖ o_sf use [[prop:ii-f-2-5]] for 𝐏 = P, ς = +1: for y ≤ hν_1 with |ℓ| ≤ Ch (the
-term −yQ_1 in 𝒫_1), for y ∈ [hν_1, ν] with (A), ℓ = y and 𝒜 = Q_1, as q > 0 there; 𝖻_+ is non-increasing along 𝖧 on a
-neighbourhood of these curves by [[eq:ii-f-1-17]] ([[def:ii-c-2-4]] (1) pulled back). Along o_sf use [[prop:ii-f-2-5]]
-for 𝐏 = P̃, ς = +1, with (B) for Im z ≥ 0 and |ℓ| ≤ Ch for Im z < 0 ([[lem:ii-f-3-3]], the proof of (R2)); 𝖻_+ is
-non-increasing along 𝖧 = 2R∂_R on o_sf (the same flow as at z = 1), and 𝖻_mid is constant.
+term −yQ_1 in 𝒫_1), for y ∈ [hν_1, ν] with (A), ℓ = y and 𝒜 = Q_1, as q > 0 there. Along o_sf use [[prop:ii-f-2-5]]
+for 𝐏 = P̃, ς = +1, with (B) for Im z ≥ 0 and |ℓ| ≤ Ch for Im z < 0 ([[lem:ii-f-3-3]], the proof of (R2)), on
+segments of o_sf over compact subsets of (ι⁺)°. 𝖻_mid is constant. For 𝖻_+, [[eq:ii-f-1-17]] ([[def:ii-c-2-4]] (1)
+pulled back) gives 𝖧𝖻_+ ≤ 0 on Σ_1 only, 𝖧 being the field of G_(ι,1); the monotonicity condition of
+[[prop:ii-f-2-5]] holds as follows. Over sf at finite frequencies, G_(ι,1) = −σ(Q_1) + σ(𝒜) ([[lem:ii-f-3-2]] (c)), and
+p̂ := w_𝐦⁻¹G_(ι,1) is in each fibre a positive function times 2ξ_cħ + σ(𝒜) near F_K and times −ξ + x_I⁻²σ(𝒜) near F_I
+(where G_(ι,1) itself vanishes in the fibre at x_I = 0): a linear form that is not 0 plus a positive definite form,
+whose fibre differential vanishes only at its minimum, where it is negative. So p̂ is a defining function of Σ_1 there.
+For a smooth retraction π of a neighbourhood of Σ_1 onto Σ_1, Hadamard's lemma gives 𝖧𝖻_+ − (𝖧𝖻_+)∘π = g p̂ with g
+smooth, and (𝖧𝖻_+)∘π ≤ 0, so 𝖧𝖻_+ ≤ g p̂ near Σ_1. For 𝐏 = P, Re G_(ι,z) = G_(ι,1) (Re z = 1), so 𝖧_z = 𝖧 and the
+condition holds with g_z = g, λ_z = 1 and r_z = 0. For 𝐏 = P̃ and z = 1 + iy (also for y ∈ [ν, 1] in (e)),
+Re z⁻¹ − 1 = −yℓ gives Re(z⁻¹G_(ι,z)) = G_(ι,1) − yℓσ(𝒜), so 𝖧_z𝖻_+ = 𝖧𝖻_+ + ℓr_z with r_z := −yw_(𝐦−𝐞)⁻¹H_(σ(𝒜))𝖻_+,
+and Re(zw_𝐦⁻¹z⁻¹G_(ι,z)) = p̂: the condition holds with g_z = g and λ_z = z. As σ(𝒜) vanishes to second order on o_sf,
+r_z vanishes there; over a compact subset of (ι⁺)° the symbols Im σ(W_k) of the fields of [[lem:ii-f-3-2]] (c) span the
+fibre-linear functions (R∂_R and the Z_a span the tangent space, as in [[sec:ii-f-4-1]]) and M̃ is diagonal, scalar and
+positive, so Hadamard's lemma gives r_z = Σ_(j,k) c_jM̃_(jk) Im σ(W_k) with c_j smooth, as (B) requires; for Im z < 0
+any r_z is allowed. On o_sf itself 𝖧_z = 𝖧 = 2R∂_R, the same flow as at z = 1.
 
 (d) *Assembly for y ≤ ν.* Cover the compact set Σ_1 over sf by finitely many open sets in which [[eq:ii-f-2-4]] or
 [[eq:ii-f-2-5]] holds, in this order. (1) A neighbourhood U_1 of R_(ℐ⁺,1,in), by (R1), with no control term. (2) For
@@ -986,7 +1041,8 @@ give them on neighbourhoods of each z_* in the compact set {1 + iy : 0 ≤ y ≤
 are covered by the case |ℓ| ≤ Ch near y = 0).
 
 (e) *Assembly for Im z ≥ ν and on 𝒵^i.* The characteristic set is o_sf: (R4) at R_(cf,out) with its K_E in the elliptic
-set, [[prop:ii-f-2-5]] for P̃ with (B) along o_sf, (R2) at R_(ℐ⁺,out), and the elliptic estimate elsewhere, uniformly
+set, [[prop:ii-f-2-5]] for P̃ with (B) along o_sf (its monotonicity condition as in (c)), (R2) at R_(ℐ⁺,out),
+and the elliptic estimate elsewhere, uniformly
 for z in the compact sets {1 + iy : ν ≤ y ≤ 1} and 𝒵^i.
 
 Finally ‖u‖_(𝐨−K𝐞) ≤ ‖u‖_((−M;…;𝖻−1/4)) for K ≥ max(M + sup 𝗌′, ¼). ∎
@@ -1026,8 +1082,9 @@ uniformly in σ̂ in each family.
 same fibre variables, and at R = 0 the symbol [[eq:ii-f-1-13]] is 2σ̂ξ + ξ² + |η|², the boundary symbol of
 [[lem:i-b-4-1]] at σ = σ̂. So for σ̂ = ±1 + iy the real part of the symbol is that at σ_0 = ±1, and 𝗋 is a decay order
 admissible at σ_0 = ±1 with weight α_+ in the sense of [[sec:i-a-1-4]]: non-increasing along the boundary flow (the
-restriction to F_K of the flow over sf) and constant near R_in, R_out with the thresholds 𝗋 + α_+ > ½(−1 + ϑ_in), 𝗋 +
-α_+ < −½ + S̄, which are [[eq:ii-f-1-17]] at F_K. *Fredholm estimates.* The proof of [[thm:i-c-4-3]] (1) with σ̂ in
+restriction to F_K of the flow over sf) on its characteristic set, which is what (O2) of [[def:i-a-admissible]] asks,
+and constant near R_in, R_out with the thresholds 𝗋 + α_+ > ½(−1 + ϑ_in), 𝗋 + α_+ < −½ + S̄, which are [[eq:ii-f-1-17]]
+at F_K. *Fredholm estimates.* The proof of [[thm:i-c-4-3]] (1) with σ̂ in
 place of e^(iθ): near sctf it uses [[thm:i-a-7-2]] (1), which applies with I = {±1}, ν = 1 and the order pair (s, 𝗋),
 admissible for σ_0 = ±1, to σ = ±1 + iy; near ztf [[lem:i-c-2-5]]–[[lem:i-c-2-6]], which hold for σ̂ in compact sets; in
 the interior, ellipticity. So [[eq:i-c-4-3]]–[[eq:i-c-4-4]] hold uniformly for y ∈ [0, 1]. For σ̂ ∈ 𝒵^i, Im σ̂ = 1 and
@@ -1083,9 +1140,10 @@ are the b-weights (q − 4, 𝗋 + α_+ + 3) = (γ_cf − 2, 𝗋 − γ_cf + 1)
 *From N_tf to P.* N_tf(σ̂)χ_tfu = χ_tfPu + [P, χ_tf]u − (P − N_tf(z))χ_tfu + (N_tf(σ̂) − N_tf(z))χ_tfu. (1)
 ‖χ_tfPu‖_(Y_♭) ≤ C‖Pu‖_(Y_𝐨), as Y_♭ has lower orders. (2) By [[eq:ii-f-3-14]], P − N_tf(z) ∈ ρ_tfρ_cf⁻¹Diff²_(𝒱_ħ), so
 its contribution is bounded by C‖χ_tfu‖_((−M; ·, γ_cf−1, γ_cf−1; 𝖻_♭+1)). On supp χ_tf, ρ_tf < ρ_sf, so
-ρ_tfρ_sf^(2δ_♭−1) = ρ_tf^(2δ_♭)ρ_tf^(1−2δ_♭)ρ_sf^(2δ_♭−1) ≤ (ρ_tfρ_sf)^(2δ_♭) = h^(2δ_♭), and ρ_cf ≤ 1; the weight of
-this norm divided by that of 𝐨 is ρ_cfρ_tfρ_sf^(2δ_♭−1) ≤ h^(2δ_♭), and, as for m_h above, the contribution is bounded
-by Ch^(2δ_♭)‖u‖_𝐨. (3) χ_tf = 1 near cf, and the derivatives of χ_tf along 𝒱_ħ = ρ_sfC^∞_b𝒱_b are ρ_sf times bounded
+ρ_tfρ_sf^(2δ_♭−1) = ρ_tf^(2δ_♭)(ρ_tf/ρ_sf)^(1−2δ_♭) ≤ ρ_tf^(2δ_♭) ≤ (ρ_tfρ_sf)^(δ_♭) = h^(δ_♭), as ρ_tf² < ρ_tfρ_sf,
+and ρ_cf ≤ 1; the weight of this norm divided by that of 𝐨 is ρ_cfρ_tfρ_sf^(2δ_♭−1) ≤ h^(δ_♭), and, as for m_h above,
+the contribution is bounded by Ch^(δ_♭)‖u‖_𝐨. (3) χ_tf = 1 near cf, and the derivatives of χ_tf along
+𝒱_ħ = ρ_sfC^∞_b𝒱_b are ρ_sf times bounded
 functions supported where ρ_tf ∈ [½, 1] (there ρ_sf ≤ 2h) or ρ_tf/ρ_sf ∈ [½, 1] (there ρ_sf² ≤ 2h). So [P, χ_tf] ∈
 ρ_sfDiff¹_(𝒱_ħ) with coefficients supported there and vanishing near cf, and its contribution is at most
 C‖ρ_sf^(2δ_♭)χ̃u‖_((−M;…;𝖻)) ≤ C(2h)^(δ_♭)‖u‖_𝐨, χ̃ a cut-off to that support. (4) If Im z < 0, N_tf(σ̂) − N_tf(z) = −i
@@ -1093,7 +1151,7 @@ Im z ∂_zN_tf with |Im z| ≤ γ_+h = γ_+ρ_tfρ_sf and ∂_zN_tf = −2iR̂�
 weight ρ_cf⁻¹; its contribution is bounded by C‖χ_tfu‖_((−M+1; ·, γ_cf−1, γ_cf−1; 𝖻_♭)), and ρ_cfρ_tfρ_sf^(2δ_♭) ≤
 h^(2δ_♭) (ρ_tf ≤ ρ_tf^(2δ_♭)). Summing, ‖u‖_(𝐨_♭) ≤ ‖χ_tfu‖_(𝐨_♭) + ‖(1 − χ_tf)u‖_(𝐨_♭) gives [[eq:ii-f-3-16]]. ∎
 
-#### Proof of Proposition 3.1 {#sec:ii-f-3-6}
+#### Proof of [[prop:ii-f-3-1]] {#sec:ii-f-3-6}
 
 *Proof of [[prop:ii-f-3-1]].* By [[lem:ii-f-3-4]] and [[lem:ii-f-3-6]], ‖u‖_𝐨 ≤ C‖Pu‖_(Y_𝐨) + Ch^(δ_♭)‖u‖_𝐨 for u ∈
 C^∞_c((ι⁺)°), and for h small the last term is absorbed: this is [[eq:ii-f-3-4]] for such u, and by [[lem:ii-f-2-2]] (g)
@@ -1108,8 +1166,11 @@ infinity, and [[lem:ii-f-2-2]] (g) at the two orders, with a microlocal partitio
 
 Every radial estimate of [[lem:ii-f-3-3]] holds for 𝐏* (ε_♭ = −1) with ς ↦ −ς at the dual order: the dual of the order 𝐤
 of (D3) is −𝐤, so κ̃ ↦ −κ̃, while β_ϱ ↦ −β_ϱ and ςε_♭ is unchanged; so 𝒯 is the same, and sources and sinks (in ϱ and in
-ϕ) are interchanged. The absorbing terms keep their sign (ε_♭ς unchanged); the dual sf order −𝖻 − 1 is non-increasing
-along −𝖧. So the assembly runs backwards: from R_(ℐ⁺,out) (now a source), along o_sf and Σ_1 ∖ o_sf backwards, to
+ϕ) are interchanged. The absorbing terms keep their sign (ε_♭ς unchanged); the dual sf order −𝖻 − 1
+meets the monotonicity condition of [[prop:ii-f-2-5]] for ς = −1 with the g_z and r_z of (c) in the proof of
+[[lem:ii-f-3-4]] and with λ_z replaced by its conjugate, as −𝖧_z(−𝖻 − 1) = 𝖧_z𝖻 and the principal symbol of 𝐏* is
+the conjugate of that of 𝐏. So the assembly runs backwards: from R_(ℐ⁺,out) (now a source), along o_sf and
+Σ_1 ∖ o_sf backwards, to
 R_(cf,out), R_(cf,1,in) and R_(ℐ⁺,1,in); at the saddles the roles of ϱ and ϕ interchange, and the control sets are the
 unstable manifolds, reached from the earlier steps. In Step 2 the second estimate of [[eq:ii-f-3-15]] replaces the
 first, with [P*, χ_tf] and P* − N_tf(z)* bounded as before; Y_♭ and 𝐨_♭ are replaced by their duals shifted in the same
@@ -1661,7 +1722,7 @@ converse of [[thm:i-c-4-3]] (5)); near ztf, (1 − φ_∞)w^♭_± ∈ 𝒜^(−
 so its inverse transform ⟨u^♯, ψ⟩_(𝕊³) is a polynomial in v. It vanishes on {v < 0}, so it vanishes identically. As ψ is
 arbitrary, u^♯ = 0, and u = 0. ∎
 
-#### Proof of Proposition 5.1 {#sec:ii-f-5-6}
+#### Proof of [[prop:ii-f-5-1]] {#sec:ii-f-5-6}
 
 *Proof of [[prop:ii-f-5-1]].* For k = 0, [[lem:ii-f-5-6]] (b) gives the Fredholm property with index 0, and if also Im
 σ > −1 − β_+, [[lem:ii-f-5-8]] gives a trivial kernel, so [[eq:ii-f-5-2]] is invertible. Let k ≥ 1. By [[lem:ii-f-5-6]]

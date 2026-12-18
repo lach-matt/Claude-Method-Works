@@ -53,8 +53,10 @@ large outputs live outside the repository (scratchpad `bsolv/`); only code and s
 
 CASE is s1A, s2A, s2D or s1D (rep.py's names: seed, region). NCOL1/NROW1: cells from the corner (−10, ½) toward
 larger ξ / v; NCOL2/NROW2 the other side (u < −10, v < ½). NT, NS: Lobatto degrees at which the element boxes are
-sampled. Useful keys: `tol` (outer tolerance, relative; 1e-31 dd, 1e-42 qd), `floor` (stop the outer loop below this
-residual; 1e-28 dd, 1e-39 qd production), `lowswitch` (qd builds: outer steps with a residual above it are
+sampled. Useful keys: `n1tol` (the N₁ Raychaudhuri sweeps stop below this relative change; default 1e-62 qd, 1e-34 dd.
+Runs before 2026-11-30 used 1e-34 in qd too, which left G_R on N₁ unconverged and floored the σ-tails near 1e-48; set
+`n1tol 1e-34` to reproduce them), `tol` (outer tolerance, relative; 1e-31 dd, 1e-42 qd), `floor` (stop the outer loop
+below this residual; 1e-28 dd, 1e-39 qd production), `lowswitch` (qd builds: outer steps with a residual above it are
 evaluated in dd; 1e-24), `incref` (qd builds, default 1: after the one qd residual at the dd floor, the later outer
 residuals are r(G) = r(G_ref) + I[Psi(G) - Psi(G_ref)] - (G - G_ref) with the bracket in dd difference arithmetic about
 the qd reference state; checked against `incref 0` to 3.5e-57 relative, ≈ 1.8× faster per cell; its own floor ≈ 1e-57),
@@ -72,6 +74,11 @@ end of every quadrant; rerunning the same command continues from it. `PREFIX.log
 | PREFIX.jets | Taylor coefficients of G at v = ½ from the first-row cells (`bsio.read_jets`) |
 | PREFIX.coef | `coef_dd PREFIX.elem PREFIX.coef`: Chebyshev coefficients per element and field (`approx.read_coef`) |
 | PREFIX.log, PREFIX.ckpt | progress (one line per column) and the checkpoint |
+
+`ckptline.py RUN.cfg RUN.ckpt OUT.npz` extracts from a checkpoint the state on the line where its last column ended
+(G of R, m, n, W at the rows' v-nodes and the x-nodes, all double parts, with the coordinates, following the quadrant
+being marched and any explicit `xibreaks`/`vbreaks`); `test_ckptline.py` is its regression test (synthetic checkpoints
+in Q1 with explicit breakpoints and in Q4).
 
 Post-processing: `tables.py` (quanta, printed blocks with line checks and block sums, read back, page count,
 `_approx.txt` for evalres, `_z.pkl` for the certification), `evalres_*` (the residual of a printed or unquantized

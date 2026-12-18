@@ -1,0 +1,44 @@
+[
+ {
+  "tag": "z0",
+  "sw": {
+   "QTOP": 32,
+   "QLEV": 3,
+   "QTOL": 0.002,
+   "QMAX": 14,
+   "ZETA0": "zeta0_t1e-06.npz",
+   "YF": "1e-06"
+  }
+ },
+ {
+  "tag": "z0all",
+  "sw": {
+   "QTOP": 32,
+   "QLEV": 3,
+   "QTOL": 0.002,
+   "QMAX": 14,
+   "O2": "cov",
+   "ZETA1": "zeta1_ev_lJ.npz",
+   "SEL1": "own",
+   "CANDS": "fine",
+   "ZETA0": "zeta0_t1e-06.npz",
+   "YF": "1e-06"
+  }
+ },
+ {
+  "tag": "z0allp",
+  "sw": {
+   "QTOP": 32,
+   "QLEV": 3,
+   "QTOL": 0.002,
+   "QMAX": 14,
+   "O2": "cov",
+   "ZETA1": "zeta1_ev_lJ.npz",
+   "SEL1": "own",
+   "CANDS": "fine",
+   "ZETA0": "zeta0_t1e-06.npz",
+   "YF": "1e-06",
+   "SEL0": "pi1"
+  }
+ }
+]

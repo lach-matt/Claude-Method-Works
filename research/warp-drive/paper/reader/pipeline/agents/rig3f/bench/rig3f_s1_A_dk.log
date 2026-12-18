@@ -1,0 +1,7 @@
+level 0: 2048 cells (2048 computed, 0 dropped as outside), sup |R^| in [3.597091, 4.674489] (gap 0.3; cells 2.136391, point 3.597091), 23 hot, 0 failed; 16s
+level 1: 2209 cells (2232 computed, 0 dropped as outside), sup |R^| in [3.894575, 4.240645] (gap 0.0889; cells 3.514529, point 3.894575), 13 hot, 0 failed; 18s
+level 2: 2300 cells (2336 computed, 0 dropped as outside), sup |R^| in [4.007870, 4.162517] (gap 0.0386; cells 3.847007, point 4.007870), 13 hot, 0 failed; 19s
+level 3: 2391 cells (2440 computed, 0 dropped as outside), sup |R^| in [4.070325, 4.135103] (gap 0.0159; cells 4.004498, point 4.070325), 6 hot, 0 failed; 20s
+level 4: 2433 cells (2488 computed, 0 dropped as outside), sup |R^| in [4.084310, 4.131873] (gap 0.0116; cells 4.065874, point 4.084310), 6 hot, 0 failed; 21s
+level 5: 2451 cells (2512 computed, 24 dropped as outside), sup |R^| in [4.084310, 4.122188] (gap 0.00927; cells 4.072297, point 4.084310), 0 hot, 0 failed; 22s
+RESULT bnbfull_s1_A_K3_dk: sup |R^| over D^kappa in [4.084310, 4.122188] (gap 0.00927), 2512 cells computed, 22s, complete

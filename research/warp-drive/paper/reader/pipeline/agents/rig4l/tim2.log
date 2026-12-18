@@ -1,0 +1,14 @@
+level-0 cells in D^kappa filter: 2048; evaluating 256 cells (sub 1), mode tmk K 1
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rig4l/ball.py:127: RuntimeWarning: invalid value encountered in multiply
+  r = np.abs(self.mid) * o.rad + self.rad * (np.abs(o.mid) + o.rad) + e * np.abs(m)
+time 63.0s (0.25 s/cell); timing {"jets": 4.275310516357422, "sideA": {"R": 4.46636176109314, "H": 1.6871569156646729, "P": 0.13446831703186035, "G13": 4.165029287338257, "G2": 25.575473308563232}, "sideB": {"R": 3.8310394287109375, "H": 1.6284666061401367, "P": 0.11338353157043457, "G13": 2.1662442684173584, "G2": 13.691293716430664}, "total": 63.02553200721741}; maxrss 139 MB
+[[-0.1455, -0.0234], [0.625, 0.75], [0.125, 0.25]] k3 inf psi inf psinu inf L [89.821, inf, inf] LR [9.39, inf, inf, inf] H [0.175, inf, inf]
+[[-0.8779, -0.7558], [-0.375, -0.25], [0.875, 1.0]] k3 inf psi inf psinu inf L [3.705, inf, inf] LR [1.17, inf, inf, inf] H [0.008, inf, inf]
+[[-0.7558, -0.6338], [0.375, 0.5], [0.375, 0.5]] k3 inf psi inf psinu inf L [12.399, inf, inf] LR [1.97, inf, inf, inf] H [0.035, inf, inf]
+[[-0.1455, -0.0234], [-1.0, -0.875], [0.0, 0.125]] k3 inf psi inf psinu inf L [131.066, inf, inf] LR [13.39, inf, inf, inf] H [0.04, inf, inf]
+[[-0.7558, -0.6338], [0.25, 0.375], [0.375, 0.5]] k3 inf psi inf psinu inf L [14.973, inf, inf] LR [2.47, inf, inf, inf] H [0.035, inf, inf]
+[[-0.2675, -0.1455], [-0.375, -0.25], [0.0, 0.125]] k3 inf psi inf psinu inf L [165.816, inf, inf] LR [14.46, inf, inf, inf] H [0.063, inf, inf]
+[[-0.8779, -0.7558], [-0.125, 0.0], [0.0, 0.125]] k3 inf psi inf psinu inf L [40.282, inf, inf] LR [3.92, inf, inf, inf] H [0.02, inf, inf]
+[[-0.3896, -0.2675], [-0.75, -0.625], [-0.875, -0.75]] k3 inf psi inf psinu inf L [14.54, inf, inf] LR [3.7, inf, inf, inf] H [0.022, inf, inf]
+max k3 upper over the sample inf; median inf; letters max {'L': [237.345, inf, inf], 'LR': [19.733, inf, inf, inf], 'H': [0.292, inf, inf]}
+JOBEND rc=0 wall=65s maxrss=140MB

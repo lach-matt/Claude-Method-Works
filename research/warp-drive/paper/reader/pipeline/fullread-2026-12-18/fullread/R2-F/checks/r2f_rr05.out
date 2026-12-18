@@ -1,0 +1,21 @@
+PASS m1: 1 + nu^2 <= 4 on [0, oo) is exactly [0, sqrt3]
+PASS m2: d/dt Im z > 0 and d/dt |z| > 0 on (0,1) (so the sup over case 1 is the value at t = nu')
+PASS m2: nu'/sqrt(1-nu'^2) <= 2 nu' on (0,1) exactly for nu' <= sqrt3/2
+PASS m2: |s|^2 = 10000 exactly
+PASS m2: Im s = 94 < (19/20)|s| = 95 (case 'Otherwise' applies)
+PASS m2: Im z = 94/sqrt1164 > 2 nu' = 19/10 (exact: 94^2 > (19/10)^2 1164)
+PASS m2: |z|^2 = 10000/1164 > 4, and Im z > sqrt3 (outside the family under m1)
+PASS m2: the counterexample is invariant under s -> lam s (so it exists with |s| >= C0 for any C0)
+PASS m2: for 49 values nu' in (sqrt3/2,1) some s of case 1 gives |z| > 2
+PASS Ch 48 (c), 400 exact samples with nu' <= 0.866: h < h1, z in z0 + i[0, 2nu'], |z| <= 2
+PASS Ch 48 (c): with nu' <= sqrt3/2 the factor (1-nu'^2)^(-(1-delta)/2) <= 2 and C0 <= 2/h1
+PASS Ch 48 (c) as printed, nu' = 19/20: some |s| >= C0 in case 1 has Im z > sqrt3 and > 2 nu'
+PASS m3: (beta'-eta)/(beta'-beta) = delta_Gamma(eta - eps) on [beta, beta'] for every eps > 0 (300 exact samples)
+PASS m3: beta = gm + eps < gp fails exactly for eps >= gp - gm (200 exact samples)
+PASS m3: for eps >= gp-gm, (6-11) with beta = gm+eps', beta' = gp+eps gives exponent <= delta_Gamma(eta-eps)
+PASS m3: delta_Gamma non-increasing (300 exact samples)
+PASS n1 z0=+1: change = h^-1 Im G_z Id + (Im z)(Re_h T - h^-1 tau1) exactly
+PASS n1 z0=+1: the extra term is not a multiple of Id for this T0
+PASS n1 z0=-1: change = h^-1 Im G_z Id + (Im z)(Re_h T - h^-1 tau1) exactly
+PASS n1 z0=-1: the extra term is not a multiple of Id for this T0
+DONE, failures: 0

@@ -41,6 +41,14 @@ static const Mat& C_(const std::string& n) {
 
 // ------------------------------------------------------------------------------------------------ configuration
 struct Elem { Real xlo, xhi, vlo, vhi; int Nt, Ns; std::vector<Real> xin, vin; };
+// The N1 Raychaudhuri sweeps stop when the relative change falls below n1tol. It must follow the working precision:
+// the old fixed 1e-34 (a double-double value) left G_R on N1 unconverged in qd builds, with kinks at the row
+// boundaries that set a floor near 1e-48 in the coefficient tails. Runs made before this default set n1tol 1e-34.
+#ifdef USE_QD
+static const double N1TOL_DEFAULT = 1e-62;
+#else
+static const double N1TOL_DEFAULT = 1e-34;
+#endif
 struct Config {
   Real lam = 1.0, amp = 1.0; int pxi = 12, pv = 16, M = 32;
   std::string consts, out; Real xi_lo, xi_hi, v_lo, v_hi;
@@ -49,6 +57,7 @@ struct Config {
   std::vector<Elem> el; int maxit = 80; double tol = 1e-33; double ckpt_min = 20; std::string quads = "1234";
   int threads = 4; int stopcol = -1; int stopcells = -1; double floor = 1e-28; double lowswitch = 1e-24;
   int incref = 1;                                  // qd builds: later outer residuals incrementally (see residual_inc)
+  double n1tol = N1TOL_DEFAULT;                    // N1 Raychaudhuri sweeps: stop below this relative change
 };
 static Config CF;
 static Real A_CH;                                   // 1/500
@@ -71,7 +80,7 @@ static void read_config(const std::string& fn) {
     else if (k == "elem") { Elem e; is >> a >> b >> c >> d >> e.Nt >> e.Ns; e.xlo = R_from_string(a.c_str());
       e.xhi = R_from_string(b.c_str()); e.vlo = R_from_string(c.c_str()); e.vhi = R_from_string(d.c_str()); CF.el.push_back(e); }
     else if (k == "maxit") is >> CF.maxit; else if (k == "tol") is >> CF.tol; else if (k == "ckpt_minutes") is >> CF.ckpt_min;
-    else if (k == "quadrants") is >> CF.quads; else if (k == "threads") is >> CF.threads; else if (k == "stopcol") is >> CF.stopcol; else if (k == "stopcells") is >> CF.stopcells; else if (k == "floor") is >> CF.floor; else if (k == "lowswitch") is >> CF.lowswitch; else if (k == "incref") is >> CF.incref;
+    else if (k == "quadrants") is >> CF.quads; else if (k == "threads") is >> CF.threads; else if (k == "stopcol") is >> CF.stopcol; else if (k == "stopcells") is >> CF.stopcells; else if (k == "floor") is >> CF.floor; else if (k == "lowswitch") is >> CF.lowswitch; else if (k == "incref") is >> CF.incref; else if (k == "n1tol") is >> CF.n1tol;
   }
 }
 
@@ -536,7 +545,7 @@ static void n1_row(const Geom& g, const std::vector<Real>& bottomGR, const std::
       dm = std::max(dm, std::fabs((val - GR[(size_t)b * NX + k]).hi)); mx = std::max(mx, std::fabs(val.hi));
     }
     GR.swap(GRn);
-    if (dm < 1e-34 * mx || dm == 0) break;
+    if (dm < CF.n1tol * mx || dm == 0) break;
   }
   for (int b = 0; b < nB; b++) for (int k = 0; k < NX; k++) out.G[((size_t)FR * nB + b) * NX + k] = GR[(size_t)b * NX + k];
   // top: G_R at the end node and D_R,v there (D_R,v(end) = D_R,v(bottom) + int rhs dv)

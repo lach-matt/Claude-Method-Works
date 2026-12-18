@@ -1,0 +1,27 @@
+k= 0  roots in (0,1): grid 0, Sturm 0   sup|phi^(k)| = 0.367879441171
+k= 1  roots in (0,1): grid 1, Sturm 1   sup|phi^(k)| = 0.798429751834
+k= 2  roots in (0,1): grid 2, Sturm 2   sup|phi^(k)| = 7.74970494169
+k= 3  roots in (0,1): grid 3, Sturm 3   sup|phi^(k)| = 186.399921319
+k=25  roots in (0,1): grid 23, Sturm 23   sup|phi^(k)| = 2.67850632525e+63
+k=26  roots in (0,1): grid 24, Sturm 24   sup|phi^(k)| = 6.86231610517e+66
+log10 B_26 = 66.8366402715
+I_phi = 0.133086120844994  (second quadrature 0.133086120844994 )
+offset log10(27 B_26/I_phi) = 69.1438712691
+delta=0.1 E=    100 n=  27 value=     221.451035181 nearest=     221 printed=     221  agree
+delta=0.1 E=   1000 n=  85 value=    -85.9590371652 nearest=     -86 printed=     -86  agree
+delta=0.1 E=  10000 n= 268 value=    -6543.58059212 nearest=   -6544 printed=   -6544  agree
+delta=0.1 E= 100000 n= 845 value=    -82949.4837169 nearest=  -82949 printed=  -82950  DIFFERS
+delta=0.1 E=1000000 n=2672 value=    -877515.158217 nearest= -877515 printed= -877515  agree
+delta=0.5 E=    100 n=  29 value=      286.34763692 nearest=     286 printed=     286  agree
+delta=0.5 E=   1000 n=  90 value=     334.687683915 nearest=     335 printed=     335  agree
+delta=0.5 E=  10000 n= 284 value=    -2577.84676982 nearest=   -2578 printed=   -2578  agree
+delta=0.5 E= 100000 n= 898 value=    -42399.0198494 nearest=  -42399 printed=  -42399  agree
+delta=0.5 E=1000000 n=2839 value=    -476460.533375 nearest= -476461 printed= -476461  agree
+offsets reproducing all ten printed values: [ 68.956187 , 69.127588 )  vs computed 69.143871
+that is log10 B_26 in [ 66.648956 , 66.820357 )
+without the factor 2 of eps_k (offset - log10 2): 68.842841
+means term at delta = 1/10, E = 10^5, log10: -98208.00342
+
+real	1m19.403s
+user	1m10.061s
+sys	0m0.151s

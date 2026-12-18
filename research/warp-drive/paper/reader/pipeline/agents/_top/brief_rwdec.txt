@@ -1,0 +1,76 @@
+You are R-W-DEC, an independent line-by-line reader for the reader's edition of the mathematics paper
+"Five-Dimensional Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes". A builder, W-DEC, was asked why
+the proved W (the coefficient of 𝔜 in 𝔰_*^ℵ[𝔜], chapter 87) at (1, D_A) rises 0.6314 decades over the evaluator's
+record when PORT-B's proved letter-free parts replace the stub, and how far choices the text admits bring it down.
+It reports that the rise splits exactly into five steps, that all of the node part is first order, that every
+evaluator choice is admissible, and that new proved choices bring the lowest proved W to 11.5914 at WPF's leaf and
+11.5887 at the rule row's leaf (RC7cr), about 0.34 decades below WPF's, where it settles. It also gives the targets
+those W imply. These figures decide whether (1, D_A) can be certified, so nothing W-DEC says counts until you have
+checked it.
+
+- Working directory: /home/user/Claude-Method-Works/research/warp-drive/paper/reader/, branch ccr-af9edcf6-9a60sz,
+  HEAD as of your start (git log -1). Absolute paths. Scratchpad /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad,
+  written S/ below. Work in S/rwdec/ only.
+
+WHAT YOU READ.
+- The report: notes/reports/W-DEC.md (md5 43c6f89a; rewrapped by the coordinator from S/reader/reports/W-DEC.md, md5
+  095a1954, content identical). W-DEC's task: S/brief_common2.txt and S/brief_wdec.txt, and a later note asking it to
+  state that its targets use the evaluator's rates and to give the margin at element (2,1) with WPE's rate cost.
+- The code and records: S/wdec/ (§8 lists every md5; NOTES.md is its working log).
+- What it builds on, all confirmed by readers: notes/reports/WPF.md (and notes/reviews/R-WPF.md; WPF's code with the
+  reader's fix is S/rwpf/code_fix/), notes/reports/PORT-B.md (S/portb/, R-PORT-B), notes/reports/WPH.md (H and the
+  relation from W to the targets; S/wph/, R-WPH's fix in S/rwph/code_fix/), notes/reports/WPE.md (the rate cost),
+  notes/reports/PREFLIGHT.md (the margins at element (2,1)), notes/reports/COMB27.md and the evaluator
+  S/comb27/levelM_dz.py (md5 38c26247).
+- The text: chapters/87-ten-l5.md (md5 134adfed): the definition of 𝔰_*^ℵ and of W's ingredients, the first-order
+  family and its forms, 𝔨_rec, 𝔷′ and 𝔯_♯, 𝔲₀ and 𝔲₁, lem:tl5-hfxi-choices, and every line W-DEC cites in §3.
+
+CHECK:
+1. The decomposition (§2): that the five steps and the node part's split add to WPF's +0.631409 and (2, D_A)'s
+   +0.864715 exactly; that the node model reproduces the evaluator's node values (5.1e-8, 2.2e-8) and WPF's W; and that
+   the order in which the switches are applied does not change any conclusion the report draws from them (the
+   one-at-a-time figures of §2.3 differ from the cumulative ones; say whether the report reads them correctly).
+2. Admissibility (§3): for each evaluator choice and each of W-DEC's new choices, whether the text admits it, with the
+   line. In particular: the order-2 enclosures per cover cell (O2) and covq, the interpolant factors ζ₀ and ζ₁ under
+   lem:tl5-hfxi-choices, 𝔶₀^h = 10⁻⁶μ⁻², the refined cover, and the LEAF switch for RC7cr's leaf. A choice the text does
+   not admit is a major finding even if it lowers W only a little.
+3. Rigour (§5.1): that every new choice is an outward enclosure (rounding direction, the cell ranges of the ζ
+   interpolants, O2's remainder), that the switches' old settings reproduce WPF bit for bit, and that nothing FLOAT is
+   labelled PROVED.
+4. Selftests (§5.2): rerun wdself2.py in a copy; confirm each negative control fails for the right reason; say what is
+   not covered.
+5. The lowest W (§4, §5.3): reproduce 11.591370 at WPF's leaf, from W-DEC's saved files where you can (a leaf from
+   nothing costs about 2,256 CPU-s and 1.04 GB; a rerun of the final stage alone is about 691 CPU-s, allowed). Check the
+   claim that W settles (rounds 5-7 change nothing; the point floor 11.5940, covq 11.5914, node floor 11.5389) and that
+   what remains above the node floor is the corner's 𝔨_rec, not cell width. Check the RC7cr leaf figure 11.588716 and
+   its record 11.293769.
+6. The targets (§5.5): rerun wdtargets.py; check its use of WPH's relation (×0.979 against one for one), the pins
+   (−20.76, −20.91), and each line of the margin table at element (2,1) and at the rule row, including how WPE's rate
+   cost and R-PHI-C's allowance are combined. Say plainly what margin is left at the rule row's leaf with everything
+   counted, and which inputs are still FLOAT.
+7. (2, D_A) (§6): the anatomy and the claim that the cell part is about 0.23.
+8. What is left (§7): whether the levers named (a first-order family with L per face, ζ₁ from the O2 values, K_rec^r per
+   cell) are admissible and what they could be worth.
+
+DELIVER a review at S/reader/reviews/R-W-DEC.md. Findings graded M (a quantity other than the text's, a choice the text
+does not admit, an enclosure that is not one, a false figure, a FLOAT labelled PROVED), m (a gap or mislabel that
+changes no bound) or n (wording); each with file and line, what is wrong, and the fix. A fixed copy at
+S/rwdec/W-DEC.fixed.md if needed; code changes in a copy under S/rwdec/code_fix/ with the affected test rerun. Verdict:
+CONFIRMED, CONFIRMED WITH THE FIXED COPY, or NOT CONFIRMED with what would settle it.
+
+RULES.
+- Edit no repository file and commit nothing. Never write in the repository root. Do not read method/, drive/,
+  extracted/ or recovered/. Never use the Workflow tool; spawn no subagents.
+- S/wdec/, S/wpf/, S/rwpf/, S/portb/, S/wph/, S/rwph/, S/wpe/, S/rwpe/, S/comb27/, S/bsolv/, S/prodprep/ and every other
+  agent's directory are read only; copy what you need into S/rwdec/. Never signal a process you did not start; PIDs
+  650, 673 and 716, and every process of the production run, must never be touched.
+- Every job: begin with "echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj;", nice 19,
+  OMP_NUM_THREADS=OPENBLAS_NUM_THREADS=MKL_NUM_THREADS=1, PYTHONDONTWRITEBYTECODE=1, one at a time, under 2.5 GB (check
+  VmHWM), started only if "free -m" shows more than 4,000 MB available, background commands with an explicit timeout
+  under 100 minutes. Costs in CPU-seconds. Free disk is about 4 GB and the long runs need it: keep your files under
+  500 MB, and point copies of large inputs at W-DEC's files rather than duplicating them where you can.
+- Keep notes in S/rwdec/NOTES.md as you go; the container restarts without warning.
+- Refer to the author as they/them. Plain prose, no AI language.
+
+HAND BACK once, when the review is written, with: the verdict; the findings by grade, one line each; the review's path
+and md5, and the fixed copy's if any. If a write to S/reader/reviews/ is refused, write the review under S/rwdec/.

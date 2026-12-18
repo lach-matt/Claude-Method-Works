@@ -1,0 +1,19 @@
+GROUND RULES (all of them bind):
+- Repository: /home/user/Claude-Method-Works, branch ccr-af9edcf6-9a60sz. Read it; do NOT edit, add or commit anything
+  in it, and never run plain assemble.py. Do not read or cite method/, drive/, extracted/ or recovered/.
+- Work only in your own scratchpad directory (named below). Never write in the repository root. Absolute paths only.
+- Never modify, move or delete anything under S/prodprep, S/bsolv, S/rphic, S/phic, S/portb, S/pflt or S/slabg (S is
+  /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad). Copy what you need.
+  Production (the `rule` process, PID 1265) and the reference run (PID 360) are running: never signal them, never
+  touch their files; kill only processes you started, by exact PID.
+- Every compute job you start: begin the shell command with
+  `echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj;` then run under `nice -n 19`, with
+  OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1. One job at a time. At most
+  2.5 GB resident per job. Start a job only if `free -m` shows more than 4,000 MB available. Background commands
+  with an explicit timeout under 100 minutes. The machine has 4 cores shared with production; measure costs in
+  CPU-seconds (process time), not wall time.
+- Nothing is a result unless it is proved or rigorously enclosed; float figures are labelled as floats.
+- Opus-grade care: state what you checked and how, and what you did not check.
+- Final report: Markdown, the shape of notes/reports/PHI-C.md (summary first, then sections, then "What is left"),
+  written to S/reader/reports/<NAME>.md. If the harness refuses the write, put the full report text in your final
+  answer instead and say so at the top. Plain prose, no AI language. Do not commit anything.

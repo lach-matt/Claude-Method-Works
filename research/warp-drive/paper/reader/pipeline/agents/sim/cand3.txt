@@ -1,0 +1,6 @@
+the proof of [[lem:iii-i11-3-3]], whose admissible α′ we take below 2 + ε_g − 2ε, as that proof allows. By
+[[lem:cs-iterations]] (b), with the count of Step 1 in the proof of [[lem:cs-rest]], a base with all its rounds, steps
+and windows charged is charged at most R_base along every chain.
+products ([[def:uc-choice]], [[def:cs-choices]]), d_acc and d_NM, the latter the d of [[thm:iii-k-3-2]], at least the
+orders at which its lemmas ask U small ([[prop:uc-d-small]]), are at most an integer below 1.57157 × 10⁵⁰, and N_NM at
+most one below 3.30029 × 10⁵¹ ([[thm:uc-integer]]). That parameter point lies outside the set on which [[thm:settling]]

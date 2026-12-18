@@ -1,0 +1,183 @@
+{
+ "schema": "WPG1-G/1",
+ "argv": [
+  "--s1",
+  "../data/s1_dump.json",
+  "--K",
+  "3",
+  "--out",
+  "../out/smoke_stub_K3.json",
+  "--compare",
+  "300"
+ ],
+ "started": "2026-12-13T02:49:43Z",
+ "code_md5": {
+  "g1run.py": "5434b3cc6ebd37b61cda2ea1e6bfb186",
+  "m1.py": "d65ebfeeb8b306d031a5bd973787db6c",
+  "fport.py": "c8fd0ca4494190b3e318ecff8c00b702",
+  "weights.py": "22d85cf371b18212e49fe10211d432f8",
+  "vendor/wpp/wpp.py": "616559af6e6bff6787df08a5933a2870",
+  "vendor/wpp/wpp_e2e.py": "30fd2b4b3ff91c6737e1fea875b3f91a",
+  "vendor/wpp/wpp_validate.py": "20fde3a6efc690b4cab66c94024fda4b",
+  "vendor/wpp/lib/aleph.py": "533039ab172ef887d3112653e6c0b87b",
+  "vendor/wpp/lib/ball.py": "379625b6eb9f57ac736cd8fc5f3f0c2c",
+  "vendor/wpp/lib/cg.py": "62a4039663eb18293e5890c73960e5dc",
+  "vendor/wpp/lib/cg2.py": "a5736a32d0b7063220bdc58303dae69d",
+  "vendor/wpp/lib/integrals.py": "bd46f5fdc3f8c621585260df7e3e296a",
+  "vendor/wpp/lib/k3b.py": "e1793a7905cfffa8127a786621322d67",
+  "vendor/wpp/lib/phi.py": "82d0cd910565efdbca802075e59a26c4",
+  "vendor/wpp/lib/provider.py": "1e8ab12f6d903c02e2c92a7fbe857f4e",
+  "vendor/wpp/lib/sg_validate.py": "7698b6af24d37d8a6e8bcfc95b8c40b2",
+  "vendor/wpp/lib/slabg.py": "1b490b284950ce1b3ddd049866498690",
+  "vendor/prov/adapters.py": "9f31d490b1a325e67bbc910c555028ae",
+  "vendor/prov/contract.py": "30ac33e137c85835da7d28420341a5d2",
+  "vendor/prov/rundigest.py": "a50d1114e553c807dffb27e5b4127a7c",
+  "vendor/prov/s1file.py": "3bb6742b8bad8e38a4253a0b0f49868d",
+  "vendor/prov/storeprov.py": "3fa407903b7e16d4c2aa5f4a57b0c172"
+ },
+ "inputs_md5": {
+  "wppdump_s1_-2.0_mu1e-05_sb0.0003_x0.2.npz": "5a7bd812134ffb97380e9f55add234f7",
+  "sgdump_s1_-2.0_mu1e-05_t0.00561258_0.03_sb0.0003_th0.6875_x0.2_s1.npz": "f2f9841fe869d7fde423e26ee570269d",
+  "s1_dump.json": "0baff1171bf4cdbfbe1c0e8edbfa2802",
+  "sup_s1_A_o1.npz": "fe9cfe915111536ca8682addfca02a2b",
+  "pi2_s1_A.npz": "d77e61cace88449666f7f3173558d76f"
+ },
+ "s1_used": {
+  "path": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpg1/data/s1_dump.json",
+  "sha256": "9b9ca592090c2364c97d4671318d3da298e53dec1e4e9f1227c494befe4abea3",
+  "id": "1a1d68d1ff6cb29cdedf3f41cee483e217b8211f74e41b41446047163794322b",
+  "s1": "8586222425339459/73786976294838206464",
+  "s1_hex": "0x1.e811fb19ff643p-14",
+  "s1_repr": "0.00011636501258745998",
+  "source": "evaluator-dump",
+  "run_digest": null,
+  "case": [
+   1,
+   "A"
+  ],
+  "equal_to_dump": true,
+  "dump_k_s1": "0.00011636501258745998",
+  "dumps_k_s1": {
+   "sgdump": "0.00011636501258745998"
+  }
+ },
+ "base": "GridFloatProvider",
+ "base_label": "FLOAT",
+ "case": "(1, D_A)",
+ "K": 3,
+ "f2": "j",
+ "m1": true,
+ "setup_cpu": 0.38662123899999995,
+ "r_w": {
+  "rho": {
+   "R": 1.1924738530216062e+16,
+   "R_hex": "0x1.52ebe4611043fp+53",
+   "o": 202647351.34272498,
+   "i": 174445991.2317886,
+   "nref": [
+    77,
+    126
+   ],
+   "label": "FLOAT",
+   "cells": 1276,
+   "cpu": 24.076201211999997,
+   "builds": 116,
+   "built_cells": 1276
+  },
+  "0": {
+   "R": 1655904742307967.5,
+   "R_hex": "0x1.7882577c9e1fep+50",
+   "o": 36665941.95349196,
+   "i": 15698363.78618165,
+   "nref": [
+    89,
+    148
+   ],
+   "label": "FLOAT",
+   "cells": 1920,
+   "cpu": 24.582751258000002,
+   "builds": 162,
+   "built_cells": 644
+  },
+  "phi": {
+   "R": 54915723246861.484,
+   "R_hex": "0x1.8f908169e86bep+45",
+   "o": 1184707.9762900511,
+   "i": 551879.6718653427,
+   "nref": [
+    160,
+    89
+   ],
+   "label": "FLOAT",
+   "cells": 2200,
+   "cpu": 10.493647662999997,
+   "builds": 70,
+   "built_cells": 280
+  }
+ },
+ "ratio_Rrho_over_Phi": 217.14616188538642,
+ "ratio_R0_over_Phi": 30.153563395026485,
+ "m1_stats": {
+  "cells": 2200,
+  "outside": 0,
+  "nobox": 0,
+  "c0_fall": 0,
+  "extra_served": 0,
+  "extra_fall": 0,
+  "branch_yes": 0,
+  "branch_no": 33000,
+  "branch_open": 0,
+  "j_dominated": 33000,
+  "j_not": 0
+ },
+ "m1_serve": [
+  "zfr",
+  "f2o",
+  "f2i"
+ ],
+ "m1_labels": {
+  "zfr": "PROVED",
+  "f2o": "PROVED",
+  "f2i": "PROVED"
+ },
+ "m1_src": {
+  "sup_s1_A_o1.npz": "fe9cfe915111536ca8682addfca02a2b",
+  "pi2_s1_A.npz": "d77e61cace88449666f7f3173558d76f"
+ },
+ "compare_m1_over_base": {
+  "f2o": {
+   "n": 4500,
+   "min": -0.0002979939650061777,
+   "p05": 8.823413690613263e-05,
+   "median": 0.0004202164761047144,
+   "p95": 0.0012272974864425007,
+   "max": 0.0015637138307181319,
+   "frac_below": 0.0033333333333333335
+  },
+  "f2i": {
+   "n": 4500,
+   "min": 5.970448823809471e-05,
+   "p05": 0.0005265741605603561,
+   "median": 0.0018609311239785801,
+   "p95": 0.0035597245976862614,
+   "max": 0.004216583645442433,
+   "frac_below": 0.0
+  },
+  "zfr": {
+   "n": 4500,
+   "min": 5.013321284034217e-05,
+   "p05": 0.0017145650910135016,
+   "median": 0.011059914640453236,
+   "p95": 0.046146229622646126,
+   "max": 0.053848784524605696,
+   "frac_below": 0.0
+  }
+ },
+ "compare_cpu": 0.09743071900000189,
+ "cpu_total": 59.636989409,
+ "wall_total": 502.6824641227722,
+ "VmHWM_MB": 294,
+ "ru_utime": 59.568339,
+ "ru_maxrss_MB": 294,
+ "finished": "2026-12-13T02:58:05Z"
+}

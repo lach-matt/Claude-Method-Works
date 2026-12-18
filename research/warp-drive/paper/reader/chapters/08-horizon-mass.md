@@ -4,8 +4,9 @@
 
 This chapter proves the three propositions of [[thm:main]] that concern the geometry of the solutions g_λ: the
 curvature boundary x_K = 1 is spacelike ([[prop:boundary-spacelike]]), the outgoing expansion of the round spheres
-has exactly one zero on each column, close to √μ ([[prop:one-zero]]), and the Hawking mass of every round sphere is
-μ(v) up to O(λ²) outside the shell ([[prop:mean-mass]]). Items 6 and 7 of [[thm:main]] are the last two.
+has at most one zero on each column, and exactly one, close to √μ, on each column that crosses √μ by a fixed margin
+([[prop:one-zero]]), and the Hawking mass of every round sphere is μ(v) up to O(λ²) outside the shell
+([[prop:mean-mass]]). Items 6 and 7 of [[thm:main]] are the last two.
 
 ### Notation and the facts used {#sec:horizon-notation}
 

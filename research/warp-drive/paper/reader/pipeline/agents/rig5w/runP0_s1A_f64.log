@@ -1,0 +1,12 @@
+rates (FLOAT placeholder): levelN_s1_34567_-2.0.json, mu 1e-05; phi_max/2 = 10.4144 (exact Phi of these rates, rounded up)
+C_(E,0)(y)^2 in [1.452883874713e-04, 1.452886536785e-04], C_(E,0)(y^h)^2 in [1.452883874713e-04, 1.452886536785e-04] (y0 = 1.000000e+10, y1 = 1.000000e+05, y0h = 1.000000e+10); 51s
+cover: 16384 cells, jets + tier2 + terms 130s; If max 0.3095, Ih max 1.302; branch B (f) on 100.0% of cells
+face tables: 169 candidate forms x (f, h), 256 slabs x 128 thresholds, 31s; 10 forms selected
+level 0: 512 cells (512 computed), W in [2.698158e+12, 7.998955e+12] (gap 1.96), 24 hot; 221s
+level 1: 680 cells (704 computed), W in [3.823217e+12, 6.502654e+12] (gap 0.701), 73 hot; 224s
+level 2: 1191 cells (1288 computed), W in [4.532314e+12, 5.928677e+12] (gap 0.308), 192 hot; 227s
+level 3: 2407 cells (2696 computed), W in [4.981696e+12, 5.788682e+12] (gap 0.162), 659 hot; 232s
+level 4: 5408 cells (6356 computed), W in [4.988082e+12, 5.663840e+12] (gap 0.135), 1708 hot; 239s
+level 5: 13616 cells (16272 computed), W in [4.988082e+12, 5.610667e+12] (gap 0.125), 6204 hot; 251s
+level 6: 54880 cells (63740 computed), W in [5.006199e+12, 5.600604e+12] (gap 0.119), 34487 hot; 304s
+RESULT W_s1_A_mu1e-05_P0_A_y1: sup over D^kappa in [5.006199e+12, 5.600604e+12] (gap 0.119), NOT complete; entry: PROVED for the stated choices: C_P^(0,Pi) = max(g1 C_S^(h,Pi), C_S^(f,Pi)), forms constant per face (per-piece choice of 169 candidates), u0 rule A, y0h = 1 mu^-2; (1 - x^Pi_q)^-1 NOT included; rates: FLOAT placeholder

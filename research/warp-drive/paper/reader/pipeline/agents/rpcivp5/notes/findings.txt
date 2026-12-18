@@ -1,0 +1,14 @@
+F1 arc(a): |dzG|<=C1 inconsistent with pi<=Cr; need C1(r+|q|). (lines 43-50)
+F2 withdrawn (C3 = d_y2 g_z2 is a Cartesian 1-jet quantity).
+F3 arc(c): "is a disc" false (z0 near edge -> annulus); use sup radius.
+F4 tame: delta0<=rho1(p)/4 -> U_{4delta0} outside def; need /16.
+F5 tame: leaves over D_{3delta} from |z0-z(p)|<3delta need U_{6delta}; cite proof.
+F6 tame step 6: D^alpha eta for pure (t,z0) derivs: (H) needs j>=0; line integral unbounded on L^2(disc). MAJOR.
+F6b tame step 1: identification (V)-solution = leaf needs gfrak = dg; applied to Kato paths with gfrak != dg. MAJOR.
+F7 tame step 6 display misses d_z P D^alpha eta; multiplicity beta_e. nit
+F8 approximation: G-invariant approximants, C^5 radius after extension. nit
+F9 item 4 does not occur at the with-T4 base (dd28a9b7/HEAD); rebase. minor
+F10 crosswalk rows from sec:loc-t5-times on: line numbers one too small (18 rows). nit
+F11 loc-t5-past: D not arc-closed off supp xi_A; take union of arcs from supp xi_A. minor
+F12 tangency/separation sentence. nit
+F13 kato-memory: A^mu on [0,T0] in setting; used on [-2m,T0]. minor

@@ -1,0 +1,6 @@
+2026-12-12T17:11:58Z start (12844 MB available): python3 tmp/gfneg.py runs/tB2b_fix_gf4 tmp/gfneg_run code_fix 10.2,7.35,0,16,0.6,11
+baseline rc 0 nprob 0 [] ['042da6c7cdcf7400e995ce37e05b01c0'] ['1e5294a6cd539fb42718318bf71e1f88']
+drop rc 1 nprob 1 ['tmp/gfneg_run/store/L00/c00100.cpf2.npz: written under a WP-GF wpd.py but meta gf_md5 is None, not 1e5294a6cd539fb42718318bf71e1f88'] ['042da6c7cdcf7400e995ce37e05b01c0'] ['None']
+all_other rc 1 nprob 1 ["tmp/gfneg_run/store/L00/c00100.cpf2.npz: written under a WP-GF wpd.py but meta gf_md5 is 'eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee', not 1e5294a6cd539fb42718318bf71e1f88"] ['042da6c7cdcf7400e995ce37e05b01c0'] ['eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee']
+JOB cpu_s 1.1 maxrss_kB 52464 rc 0
+2026-12-12T17:11:59Z end rc=0

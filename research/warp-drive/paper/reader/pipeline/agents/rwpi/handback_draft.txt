@@ -1,0 +1,43 @@
+R-WP-I hand-back (review of WP-I's S5 build). S = /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad
+
+VERDICT: CONFIRMED WITH THE FIXED COPY AND THE FIXED CODE.
+
+I found no M finding. Every enclosure I followed holds, and outward rounding holds throughout; 256 bits is adequate
+(@@R320HB@@). The program computes what Appendix C defines. Of the m findings, three are code and test gaps, fixed in
+S/rwpi/code_fix/ and rerun; the rest are report statements, fixed in S/rwpi/WP-I.fixed.md. None changes a certificate.
+The run procedure is safe beside p1A and s1C_r.
+
+FINDINGS
+M: none.
+m1 s5sum.py l.83-100: p1A records accepted by name and sha only (meta unread); a record of another element, case, mu or kmax would pass. Fixed (meta binding) + N5c-f.
+m2 s5sum.py l.103-128: K not checked; a K=3 file would drop order 4 from B^Xi silently. Fixed + N7a/b.
+m3 s5selftest.py: no control checks how B^rho/B^Xi are formed (breakB passes the original tests: @@BREAKBHB@@). Fixed: P4c.
+m4 report l.491-494: the "message vs records" disagreement is the report's error; message (a) is right (0.797/0.725/0.115 above each element's own factor).
+m5 report l.495-496: rho_1 floor is check (ii)'s single rectangle (crosses 3/2 at rho_1 = 2.653; image of H stays > 3/2 to >= 4.0); fails from 2.8, not 3; a finer cover cannot pass it.
+m6 report l.497-499: B3 = 1.13e-23 is (2,2)'s reference figure (98 % M=124 truncation); 0.174 decade against rho_21 is not an estimate for (2,1).
+m7 report l.241-242: matrix re-check covers nonzero, S1, z000 for the own part only, not all eight sums.
+m8 report l.116 / PROCEDURE l.65: 10^-26.2 underived; the report's own figures give 10^-25.57.
+n1 report 4.3-4.4: 3.7 MB stale (7.9 MB); region_4.json made by s5ovl e0199044 (docstring-only difference).
+n2 PROCEDURE l.22: reduction 60 s vs report 15-30 s.
+n3 lib.sh l.28-31: try_sum ignores gphi's exit status (safe; avoidable core stop).
+n4 lib.sh l.15: S5_MAX_TRIES 12 counts timeouts; under present load an own part needs ~11; set 40.
+n5 s5own.py l.586: config.json non-atomic (recovery: remove it only).
+n6 s5ovl.py l.236 / s5sum log10: float steps not rounded outward, inside the 1e-12 factor.
+n7 report 7: f-margin holds without phi_ij (f_ij >= f).
+n8 report 1.2: program uses sum|c| prod T^(alpha)(1), larger than the text's sum|c^(alpha)|, valid.
+n9 s5sum l.206-207: certificates written in place; until_done takes any existing file as done. Fixed (tmp + replace).
+n10 report 4.1: one of six first-scan candidates died on a float overflow, not on (iii).
+
+SETTLED FIGURES (rho_t = 10^-20.47; rho_ij = rho_t/(2 G^rho_ij); all four records pass the fixed binding)
+(1,1) G^rho <= 10.555642, 2G = 10^1.3245, rho_11 = 10^-21.7945 = 1.605e-22 (sha cb1c89a1..., 2026-12-12 08:54, policy A)
+(1,2) G^rho <= 5.592067, 2G = 10^1.0486, rho_12 = 10^-21.5186 = 3.030e-22 (sha feb6c6dc..., from el_1_2.gf.json)
+(2,1) G^rho <= 100.322537, 2G = 10^2.3024, rho_21 = 10^-22.7724 = 1.689e-23 (sha eafd5887..., from el_2_1.gf.json)
+(2,2) G^rho <= 48.670271, 2G = 10^1.9883, rho_22 = 10^-22.4583 = 3.481e-23 (sha 459bf2eb..., 06:14:11 UTC, from el_2_2.gf.json)
+step.sh gphi reads only store/gphi/el_i_j.npz (each npz's meta names its .gf.json by md5), never the old partial gphi/*.json.
+
+(2,1) MARGIN: own part unmeasured; overlaps add at most ~2.4e-26 (v-strip 6.30e-27 measured@@OVLHB@@; xi-strip 2.41e-26, corner 9.16e-28 from the reference, fixed by p), 2.85 decades below rho_21. With PREFLIGHT's expected B3 ~ 1.2e-24 (estimated): ~1.15 decades at (2,1), ~1.46 at (2,2). The margin is positive while the order<=3 own part stays below ~1.69e-23.
+
+RUN PROCEDURE (after s1C_r): @@PROCHB@@
+
+FILES: review S/reader/reviews/R-WP-I.md md5 @@MD5_REVIEW@@; fixed copy S/rwpi/WP-I.fixed.md md5 @@MD5_FIXED@@;
+code_fix: code.md5 @@MD5_CODEMD5@@, s5sum.py @@MD5_SUM@@, s5selftest.py @@MD5_ST@@ (every other file identical to S/wpi/code).

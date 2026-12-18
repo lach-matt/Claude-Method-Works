@@ -1,0 +1,1 @@
+rc 0 cpu_user 3.04 cpu_sys 0.25 wall 17.9 maxrss_MB 134

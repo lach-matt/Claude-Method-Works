@@ -1,0 +1,17 @@
+diff -r /tmp/claude-0/s/973586964190/scratchpad/fullread/C-NS04/base/23-s04-compactified.md /tmp/claude-0/s/973586964190/scratchpad/fullread/C-NS04/work/23-s04-compactified.md
+2352,2354c2352,2355
+< 𝖧′ ending at α_i, with the same δ, δ_1 and M and the same shrinkings in [[lem:ii-a1-4-2]] (the last paragraph of the
+< proof of [[prop:ii-a1-5-3]]). By [[lem:ii-a1-5-1]] (c) that curve stays close to γ_(α_i), and the sets on which its
+< b_0^((j)) are elliptic contain fixed neighbourhoods of γ_(α_i)([0, t′_(α_i)]); a B_(α_i) microsupported in these serves
+---
+> 𝖧′ ending at α_i, with the same δ, δ_1 and M and the same shrinkings in [[lem:ii-a1-4-2]] (the paragraph on the
+> uniformity in the proof of [[prop:ii-a1-5-3]], and under the second form of (B) the last paragraph of that proof). By
+> [[lem:ii-a1-5-1]] (c) that curve stays close to γ_(α_i), and the sets on which its b_0^((j)) are elliptic contain fixed
+> neighbourhoods of γ_(α_i)([0, t′_(α_i)]); a B_(α_i) microsupported in these serves
+diff -r /tmp/claude-0/s/973586964190/scratchpad/fullread/C-NS04/base/26-s07-energy.md /tmp/claude-0/s/973586964190/scratchpad/fullread/C-NS04/work/26-s07-energy.md
+1262,1263c1262,1263
+< the r-slabs inside Ω_*, by [[prop:ii-c-5-1]] (2), and below {t^♭ = 1} by *The order on the extension region* in
+< [[sec:ii-e-3-2]]; so are constants.
+---
+> the r-slabs, by [[prop:ii-c-5-1]] (2) over Ω_* and by *The order on the extension region* in [[sec:ii-e-3-2]] over
+> {t_* ≥ 1/2} outside Ω_*; so are constants.

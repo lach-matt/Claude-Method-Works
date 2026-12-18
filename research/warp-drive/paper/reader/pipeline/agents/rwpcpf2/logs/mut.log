@@ -1,0 +1,5 @@
+2026-12-12T11:02:59Z start (11896 MB available): python3 -I scripts/mut.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code
+(a) cpfself gram member [[1, 0 +- 0.5]], true 1.25: fixed 1.250000  old-M1 1.693000
+(b) R-WP-CPL model, true 1.309017: fixed 1.309017  old-M1 1.250000
+(c) vertex member with rad 0.05 on (0,0), sampled max of a member 1.809017: bound 1.812311; rad left out of hi 1.762311
+2026-12-12T11:03:00Z end rc=0

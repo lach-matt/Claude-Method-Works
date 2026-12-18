@@ -1,0 +1,18 @@
+2026-12-12T05:45:23Z start (11304 MB available): python3 vcf.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpl4/meas/vcf_neg_q5f.json P1 --xi 2 --mutant drop_q5 --phic fast
+x -0.125: 45.4 CPU-s, Gw [0.008096880351937891, 0.04719051263931806, 0.12964244658839869, 0.33817544237902397, 0.9058214135040809]
+  k 0 (v5): Gmax 0.00809688 / 0.00809688 = 1.0000   Gw 0.00809688 / 0.00809688 = 1.0000   contains
+  k 1 (v5): Gmax 0.0399008 / 0.0445072 = 0.8965   Gw 0.0471905 / 0.0502819 = 0.9385   DOES NOT CONTAIN
+  k 2 (v5): Gmax 0.0806908 / 0.0881719 = 0.9152   Gw 0.129642 / 0.132015 = 0.9820   DOES NOT CONTAIN
+  k 3 (v5): Gmax 0.164925 / 0.174777 = 0.9436   Gw 0.338175 / 0.323618 = 1.0450   DOES NOT CONTAIN
+  k 4 (v4): Gmax 0.333466 / 0.36542 = 0.9126   Gw 0.905821 / 0.859682 = 1.0537   DOES NOT CONTAIN
+NEGATIVE CONTROL (mutant drop_q5, mu 1e-5): REJECTED (good) cpu 45.6 vmhwm 912
+2026-12-12T05:49:24Z end rc=0
+2026-12-12T05:49:24Z start (10240 MB available): python3 vcf.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpl4/meas/vcf_neg_mu7f.json P1 --xi 2 --mu 1e-7 --phic fast
+x -0.125: 45.8 CPU-s, Gw [0.008096880351937891, 0.05363362709630444, 0.14634722104290598, 0.3776539076865135, 0.9857330910412901]
+  k 0 (v5): Gmax 0.00809688 / 0.00809688 = 1.0000   Gw 0.00809688 / 0.00809688 = 1.0000   contains
+  k 1 (v5): Gmax 0.0458672 / 0.0445072 = 1.0306   Gw 0.0536336 / 0.0502819 = 1.0667   contains
+  k 2 (v5): Gmax 0.0925456 / 0.0881719 = 1.0496   Gw 0.146347 / 0.132015 = 1.1086   contains
+  k 3 (v5): Gmax 0.188781 / 0.174777 = 1.0801   Gw 0.377654 / 0.323618 = 1.1670   contains
+  k 4 (v4): Gmax 0.380689 / 0.36542 = 1.0418   Gw 0.985733 / 0.859682 = 1.1466   contains
+NEGATIVE CONTROL (mutant None, mu 1e-7): NOT REJECTED (bad) cpu 46.0 vmhwm 880
+2026-12-12T05:53:38Z end rc=0

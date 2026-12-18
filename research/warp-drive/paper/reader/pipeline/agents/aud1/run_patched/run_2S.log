@@ -1,0 +1,7 @@
+level 0: 4096 cells (4096 computed, 0 dropped as outside), sup |R^| in [19.301082, 29.318783] (gap 0.519; cells 5.969845, point 19.301082), 16 hot, 0 failed; 179s
+level 1: 4206 cells (4222 computed, 2 dropped as outside), sup |R^| in [20.033198, 24.178302] (gap 0.207; cells 17.099678, point 20.033198), 16 hot, 0 failed; 188s
+level 2: 4270 cells (4302 computed, 50 dropped as outside), sup |R^| in [20.354733, 21.788560] (gap 0.0704; cells 19.603119, point 20.354733), 12 hot, 0 failed; 194s
+level 3: 4314 cells (4358 computed, 90 dropped as outside), sup |R^| in [20.408905, 21.055711] (gap 0.0317; cells 19.973214, point 20.408905), 8 hot, 0 failed; 200s
+level 4: 4338 cells (4390 computed, 122 dropped as outside), sup |R^| in [20.474131, 20.696227] (gap 0.0108; cells 20.249599, point 20.474131), 2 hot, 0 failed; 206s
+level 5: 4352 cells (4406 computed, 122 dropped as outside), sup |R^| in [20.538237, 20.675454] (gap 0.00668; cells 20.472202, point 20.538237), 0 hot, 0 failed; 209s
+RESULT aud1p_s2_S_K3_dk: sup |R^| over D^kappa in [20.538237, 20.675454] (gap 0.00668), 4406 cells computed, 209s, complete

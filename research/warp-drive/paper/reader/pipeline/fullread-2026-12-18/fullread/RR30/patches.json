@@ -1,0 +1,14 @@
+[
+ {
+  "id": "RR30-n1",
+  "file": "44-s25-base-points.md",
+  "old": "Its rate is that of ℱ⁻¹(χc_v1), which at\nlevel 1 is α₀ (the piece is σu_((α₀,k)), and c_v1 contributes |σ|^(α₀−1) to it).",
+  "new": "Its rate is that of ℱ⁻¹(χσc_v1), which at\nlevel 1 is α₀ (the piece is σu_((α₀,k)), and σc_v1 is a multiple of |σ|^(α₀−1))."
+ },
+ {
+  "id": "RR30-n2",
+  "file": "44-s25-base-points.md",
+  "old": "is a_ν h_(b,v1)(W) = a_ν(ġ_b(ḃ_W) + h_b(S_W)), with",
+  "new": "is a_ν h_(b,v1)(W) = a_ν ġ_b(ḃ_W), with"
+ }
+]

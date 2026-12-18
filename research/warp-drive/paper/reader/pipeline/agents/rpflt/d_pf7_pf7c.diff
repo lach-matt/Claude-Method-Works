@@ -1,0 +1,32 @@
+223c223,224
+< assert PF_TAU <= {'step', 'tau', 'opt', 'strip'}, PF_TAU
+---
+> assert PF_TAU <= {'step', 'tau', 'opt', 'strip', 'corner', 'tauw'}, PF_TAU
+> PF_W = {}                                                                        # R-PREFLIGHT: (Phi_o, Phi_i, a_o, a_i) of the pair
+353c354
+<     def pf_sf(L3o, L3i):                                                   # PREFLIGHT (item 5): S_F's two face integrals, log
+---
+>     def pf_sf(L3o, L3i, weighted=False):                                                   # PREFLIGHT (item 5): S_F's two face integrals, log
+355a357,362
+>         if weighted and 'tauw' in PF_TAU:                                   # R-PREFLIGHT: the text's phi(tau_1, tau_2)
+>             Po_, Pi_, ao_, ai_ = PF_W['phi']
+>             T1_ = uu[:, None] + KAP * (vv[None, :] - 0.5); T2_ = vv[None, :] + KAP * (uu[:, None] + 10)
+>             ex_ = lambda xs, F, a, T: np.where(T <= xs[-1], np.interp(T, xs, F), F[-1] + a[-1] * (T - xs[-1]))
+>             dph_ = (ex_(uu, Po_, ao_, T1_) + ex_(vv, Pi_, ai_, T2_) - (Po_[:, None] + Pi_[None, :])) / 2
+>             A_ = A_ + dph_; B_ = B_ + dph_
+362c369,373
+<         us_, Bu_ = pf_ext(uu, B_.T, u_end); Bc_ = Bu_.T                       # columns u_i (and u* when 'strip') along v
+---
+>         us_, Bu_ = pf_ext(uu, B_.T, u_end)
+>         if 'corner' in PF_TAU and tau_:                                     # R-PREFLIGHT: rows through the face's corner u* - k(v - 1/2)
+>             i0_ = max(int(np.searchsorted(us_, ust - KAP * (vst_ - 0.5))) - 1, 0)
+>             nus_ = np.unique(np.concatenate([us_, np.arange(us_[i0_], us_[-1], 5e-4)])); Bu_ = pf_interp(us_, Bu_, nus_); us_ = nus_
+>         Bc_ = Bu_.T                       # columns u_i (and u* when 'strip') along v
+2424c2435
+<                 phi = Phio[:, None] + Phii[None, :]
+---
+>                 phi = Phio[:, None] + Phii[None, :]; PF_W['phi'] = (Phio, Phii, a_o, a_i)
+2684c2695
+<                             lSF = -1.5 * math.log(mu) + pf_sf(np.log(np.maximum(e['ao'], 1e-300)).reshape(sh) + lef, np.log(np.maximum(e['ai'], 1e-300)).reshape(sh) + lef)
+---
+>                             lSF = -1.5 * math.log(mu) + pf_sf(np.log(np.maximum(e['ao'], 1e-300)).reshape(sh) + lef, np.log(np.maximum(e['ai'], 1e-300)).reshape(sh) + lef, weighted=True)

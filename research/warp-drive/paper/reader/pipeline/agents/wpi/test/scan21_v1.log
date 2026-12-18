@@ -1,0 +1,11 @@
+  majorant sums R: 457 s
+  majorant sums m: 947 s
+  majorant sums n: 1360 s
+  majorant sums W: 1775 s
+  majorant sums s: 2183 s
+rho (2.3, 2.0, 1.4) failed: Re R not bounded below: 1.61662 - 2.2848
+rho (2.3, 2.4, 1.45) failed: Re R not bounded below: 1.53375 - 1.16972e+11
+rho (2.3, 2.2, 1.45) failed: Re R not bounded below: 1.57209 - 3.70119e+06
+rho (2.0, 2.0, 1.4) failed: math range error
+rho (2.5, 2.0, 1.5) failed: Re R not bounded below: 1.5104 - 3827.9
+rho (2.3, 2.0, 1.6) failed: Re R not bounded below: 1.61662 - 1.37507e+06

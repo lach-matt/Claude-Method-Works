@@ -1,0 +1,5 @@
+2026-12-12T16:19:38Z start (12818 MB available): python3 run/vm.py code/cmpax.py 2 A nodes W:23,29,7;v12:23,0,13 2 12 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpax/cmp/cmpax.jsonl
+W (-0.03341497700767426, 0.8191520442889916, 2.83276944882399e-16) cpu 29.8
+v12 (-0.03341497700767426, -1.0, 0.9510565162951535) cpu 29.6
+[vm] VmHWM 399924 kB, CPU 60.4 s
+2026-12-12T16:20:46Z end rc=0

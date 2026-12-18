@@ -1,0 +1,31 @@
+apply rc=0
+applied lines: 399
+no CONFLICT lines
+APPLIED	extra	W-RW49M2-9	83-localised-data.md
+APPLIED	extra	W-RW49M2-10	83-localised-data.md
+# 78 lists, 399 applied, 0 conflicts, 2 skipped ids; new lines >120: []
+APPLIED	W-NS04-1	23-s04-compactified.md
+APPLIED	W-NS04-2	23-s04-compactified.md
+APPLIED	W-NS04-3	23-s04-compactified.md
+APPLIED	W-NS04-4	23-s04-compactified.md
+APPLIED	W-NS04-5	23-s04-compactified.md
+APPLIED	W-NS04-6	23-s04-compactified.md
+APPLIED	W-NS04-7	23-s04-compactified.md
+APPLIED	W-NS04-8	23-s04-compactified.md
+APPLIED	W-NS04-9	23-s04-compactified.md
+APPLIED	W-NS04-10	25-s06-regularity.md
+APPLIED	W-NS04-11	25-s06-regularity.md
+APPLIED	W-NS04-12	25-s06-regularity.md
+APPLIED	W-NS04-13	26-s07-energy.md
+APPLIED	W-NS04-14	71-explicit-constants.md
+APPLIED	W-NS04-15	71-explicit-constants.md
+APPLIED	W-NS04-16	71-explicit-constants.md
+APPLIED	W-NS04-17	71-explicit-constants.md
+APPLIED	R-W-NS04-1	23-s04-compactified.md
+APPLIED	C-NS04-1	23-s04-compactified.md
+APPLIED	R-W-NS04-2	25-s06-regularity.md
+APPLIED	R-W-NS04-3	26-s07-energy.md
+labels 5511, computations cited 0, problems 0
+assemble rc=0
+lint rc=0
+chapters: 62 file(s), 5511 label(s) defined, 0 hit(s)

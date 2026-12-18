@@ -1,0 +1,116 @@
+**Theorem {#thm:loc-t5}** (Development with further families at the axes.) Let k ≥ 9, m_0 = 6k + 18 and m_1 = 12k + 42,
+let a background on Q1 with margin δ_1 be given, cone data through the axes ([[def:loc-axis-data]]) on {0} × [0, v_1]
+and [0, u_1] × {0}, in the normalised gauge and with nonnegative densities, and further families A = 3, …, N_f
+([[def:loc-t5-family]]) satisfying (F-a), (F-b) and (F-c); fix for each A a compact G-invariant neighbourhood 𝒦_A′ of 𝒦_A
+in N satisfying (F-a) and (F-b). Let ε be the largest size in C^(m_1) of the cone data and of the U_A − ů_A and q_A. (F-b)
+excludes the families that carry density where they are tangent to an edge along an axis generator, as the construction
+cannot treat them there ([[prop:loc-t5-grazing]]); (F-a) excludes density near the circles in which the corner sphere
+meets the axes, where the rays of a crossing family approach its tangency set ([[lem:loc-t5-tubes]]).
+
+A *class solution with the further families* on D × S³, D ⊂ F, is a class solution in the gauge through the axes on D ×
+S³ ([[def:loc-axis-data]]) together with, for each further family, a smooth G-invariant density q_A ≥ 0 on D × S³ and a
+smooth G-invariant phase u_A, null for g with −g⁻¹du_A future directed, defined on a neighbourhood of the union 𝒯_A^g of
+the integral curves of −g⁻¹du_A in D × S³ from 𝒦_A′, such that q_A = 0 off 𝒯_A^g, Ric(g) = q_in dv ⊗ dv + q_out du ⊗ du
++ Σ_A q_A du_A ⊗ du_A and div_g(q_A g⁻¹du_A) = 0; it *induces the data* on the edges of D if g, q_in and q_out induce the
+cone data and u_A = U_A and q_A equals the data on 𝒦_A′ ∩ D × S³. There are ε_0, C, ε_2 > 0, depending only on k, u_1,
+v_1, δ_1, the background, the ů_A and the 𝒦_A′, such that for ε ≤ ε_0:
+
+(a) *Existence.* There is a class solution with the further families on Q1 × S³ that induces the data on {0} × [0, v_1]
+and [0, u_1] × {0}. Its metric, densities and phases are smooth, the axes included.
+
+(b) *Estimate.* Its fields and densities differ from the background's, and its phases u_A from ů_A, by at most Cε in
+C^(k−4), the phases on the neighbourhoods of the 𝒯_A^g.
+
+(c) *Uniqueness.* Let Q1′ := [0, u_1′] × [0, v_1′] ⊂ Q1, u_1′, v_1′ > 0. A class solution with the further families on Q1′
+× S³ that induces the data on the edges of Q1′, and whose fields and densities differ from the background's, and phases
+u_A from ů_A, by at most ε_2 in C^(k−4), equals the solution of (a) on Q1′ × S³, with its densities and, on the
+𝒯_A^g, its phases.
+
+(d) *Localisation.* If the cone data equal the background's and every further density vanishes on {0} × [0, v_K) and
+[0, u_K) × {0}, u_K, v_K > 0, the solution equals the background, with zero further densities, at the points of Q1 × S³
+with u < u_K and v < v_K.
+
+*Proof.* By [[lem:loc-axis-constraints]] (c) and [[lem:loc-t5-jets]] (a), with 2p = m_1, the data extend to N_o and N_i,
+of size at most Cε in C^(m_0), equal to the given ones on the edges of Q1. [[lem:loc-t5-existence]], [[lem:loc-t5-past]]
+and [[lem:loc-t5-constraints]] give a smooth solution of [[eq:class-system]] with N_f families on 𝒯 ⊃ Q1, in the gauge
+D(g) = 0 relative to Ĝ, that induces the data, with the bounds of [[lem:loc-t5-existence]]. [[lem:loc-axis-gauge]], whose
+proof uses the adapted families only, gives the map Ψ onto a set containing Q1 × S³, in whose coordinates the metric has
+the form [[eq:loc-double-null]] with fields smooth through the axes within Cε of the background's in C^(k−4); the
+further phases and densities are carried by Ψ, the curves of −g⁻¹du_A from 𝒦_A′ being those of P_A, and Ψ is the identity
+with its differential on N, so they induce the data. This gives (a) and (b), the densities being nonnegative on Q1 by
+[[lem:loc-t5-constraints]].
+
+(c) Steps (1) and (2) of the proof of [[lem:loc-axis-unique]] apply to the metric and the adapted densities of the
+second solution and give the extension g″ and the wave map Φ; the further families do not enter them. In step (3),
+put also ũ_A := u′_A ∘ Φ⁻¹ and q̃_A := q′_A ∘ Φ⁻¹, u′_A and q′_A the further phases and densities of the second
+solution. The state of g̃ with these families agrees with U, with all derivatives, on N ∩ Φ(Q1′): for the fields and the
+adapted densities by step (3) there, and for the further families by [[lem:loc-t5-jets]] (b) on the crossing sets, Φ
+being the identity with all derivatives on N, as U = Û on P. Apply [[lem:loc-t5-uniqueness]] with Ĝ′ := Ĝ, U_1 the state
+of g̃, R′ := Φ(Q1′) = [0, u_1′] × [0, v_1′] × S³ in the coordinates (ũ, ṽ, ω̃), U_2 := U, and, for each further family,
+𝒦_A″ := the union of the η-neighbourhood of 𝒦_A in N and of the caps within δ_2 of the axes of the A-sections through its
+points within δ_2 of the axes, with η and δ_2 so small that this set lies in the interior of 𝒦_A′ and satisfies the
+conditions there for U_1, for ε and ε_2 small, as these hold with a margin for the background. The phases of A of U_1
+and of U are defined on a neighbourhood of 𝒯_A, the union of the curves of P_1^A in R′ from 𝒦_A″, that of U_1 by the
+hypothesis on 𝒯_A^g and that of U by [[lem:loc-t5-constraints]], for ε and ε_2 small by continuous dependence on the
+field; and both densities vanish off 𝒯_A, being carried by curves from 𝒦_A, which lie in 𝒯_A for ε and ε_2 small. So U =
+U_1 on R′, and step (4) of the proof of [[lem:loc-axis-unique]] concludes, the further phases and densities being carried
+along.
+
+(d) Let 0 < u′ < min(u_K, u_1) and 0 < v′ < min(v_K, v_1). All derivatives across N at the points of {0} × [0, v′] and
+[0, u′] × {0} are the background's ([[lem:loc-axis-jets]] (b), [[lem:loc-t5-jets]] (b)), so Δ and the further Borel
+sums vanish at the points with u < u_K and v < v_K, Δ being supported within 2δ_e of N, and Ĝ = g_e and Û = Ů there. The
+further densities of U vanish on [0, u′] × [0, v′] × S³, the curves from 𝒦_A entering F at points with v ≥ v_K or u ≥
+u_K and keeping that inequality. [[lem:loc-t5-uniqueness]], with U_1 := Ů in the coordinates (u, v, ω), which solves
+[[eq:class-system]] in the gauge relative to g_e = Ĝ there, R′ := [0, u′] × [0, v′] × S³, U_2 := U and 𝒦_A″ := ∅, gives
+U = Ů there, and Ψ is the identity there by the last statement of [[lem:loc-axis-gauge]]. ∎
+
+For N_f = 2 there are no further families, and [[thm:loc-t5]] is [[thm:loc-axis]].
+
+**Proposition {#prop:loc-t5-cut}** (Families tangent to an edge: developments away from the axes concerned.) Let the data
+be as in [[thm:loc-t5]] except that, for the further families of a set 𝒢, (F-a) or (F-b) fails. Let N_c ⊂ N and N_0 ⊂ N_c
+be compact and G-invariant, N_0 in the interior of N_c, such that: (N1) the interior of N_0 contains the tangency sets of
+the families of 𝒢 at the axes near which they carry density, and the corner circles of those axes; (N2) with a point of
+N_o (of N_i), N_c contains the points of larger v (of larger u) on its generator; (N3) every family of 𝒢 satisfies (F-a),
+(F-b) and (F-c) with supp q_A ∖ int N_0 in place of 𝒦_A. Let λ be a smooth G-invariant function with dλ future timelike
+for g_e near Q1 × S³, such that D′ := F ∩ {λ ≤ 0} lies in Q1 × S³, does not meet N_c, and has {λ = 0} ∩ F at a positive
+distance w from the axes. For ε small, depending also on N_0, N_c and λ, with δ_c small depending on the distance from D′
+to N_c:
+
+(a) for every smooth G-invariant χ_c on N, equal to 1 outside N_c and to 0 near N_0, the solution U of the system of
+[[sec:loc-t5-system]] for the data with q_A replaced by χ_c q_A for A ∈ 𝒢, and the constraints solved again, is on D′ a
+class solution with N_f families in the gauge D(g) = 0 relative to Ĝ that induces the given data on D′ ∩ N, and in the
+coordinates Ψ of [[lem:loc-axis-gauge]] it has the form [[eq:loc-double-null]] on Ψ(D′);
+(b) U and Ψ on D′ do not depend on χ_c.
+
+*Proof.* (a) The constraints of [[lem:loc-t5-jets]] (a) change only on the generators through points where χ_c q_A ≠ q_A,
+and only at and beyond them, hence only in N_c, by (N2). The new data are of size at most Cε, satisfy (F-a)–(F-c) by (N1)
+and (N3), and agree with the old ones on N ∖ N_c. Take 𝒦_A′ for A ∈ 𝒢 a neighbourhood of supp q_A ∖ int N_0, the same
+for every χ_c, and ξ_A, ψ_A, t_A built from it, and take δ_♮ ≤ w/4. [[thm:loc-t5]] and its proof give U, a class
+solution on 𝒯 ⊃ D′, and Ψ; D′ ∩ N ⊂ N ∖ N_c, where the data are the given ones. (b) The jets on N at a point outside N_c
+depend only on the data on the generator up to that point ([[lem:loc-cone-jets]], [[lem:loc-t5-jets]] (b)), which lies
+outside N_c by (N2), and the Borel sums at a point within 2δ_e of N hold jets at points of N within 2δ_e of it; so for
+δ_c small Û and Ĝ are the same for two cut-offs χ_c on a neighbourhood 𝒱 of D′, and so is the system there, the closures
+at points of 𝒱 using arcs within C δ_♮ of them. Let U and U′ be the two solutions and z their difference. On P ∩ 𝒱 both
+equal Û ([[lem:loc-t5-past]]). On D′, z satisfies a system of the form of [[lem:loc-t5-energy]], with B_0 := D′ ∩ N, where
+z = 0, and the face {λ = 0}, whose conormal dλ is future timelike for both metrics and positive on their transport
+fields, so that the boundary matrix there is nonnegative. Points of D′ within δ_♮/2 of an axis lie at distance at least
+w/2 from {λ = 0}, and their arcs, within δ_♮ of them, lie in {λ < 0}; near the edges the edge sections are leaves; so the
+sets D′ ∩ {t_A = t} ∩ {τ ≤ s} contain the arcs of U′ of their points near the axes, and [[lem:class-leaf-arc]] (c) bounds
+the non-local terms as in the proof of [[lem:loc-t5-constraints]]. So z = 0 on D′. A past causal curve from a point of D′
+decreases λ and stays in D′ until it meets D′ ∩ N; so the phases u_out, u_in and the angle ω′ of [[lem:loc-axis-gauge]],
+fixed by their values on P ∩ 𝒰^♭ and transported along the curves of P_out, are the same, and so is Ψ. ∎
+
+**Remark {#rem:loc-t5-scope}** (What [[thm:loc-t5]] and [[prop:loc-t5-cut]] do not give.) (i) *Families tangent to an
+edge at an axis.* A further family that carries density where it is tangent to an edge along an axis generator is
+excluded by (F-b); [[prop:loc-t5-grazing]] shows that the construction of this section cannot treat it there in any
+slicing, except possibly where the edge sections are leaves to infinite order only, and that where they are leaves the
+edge is characteristic for the family on an open set. [[prop:loc-t5-cut]] develops such data on regions bounded by a
+spacelike hypersurface that avoid those axes near the points concerned, and shows that the development there does not
+depend on how the data are cut near those points; it gives no uniqueness among other solutions on D′. (ii) *The condition
+(F-a).* It cannot be dropped for a family that crosses an edge near a corner circle, by the remark after
+[[lem:loc-t5-tubes]], as long as the family is carried by cut-offs ξ_A. (iii) *Size.* As in [[rem:loc-axis-scope]] (i),
+the data must be near the background's at the axes, the term in σ_A being estimated on balls about the background.
+(iv) *Regularity.* The data are smooth and small in C^(m_1), and the development is smooth, with the estimate of
+[[thm:loc-axis]] in C^(k−4); smoothness comes from the tame bound [[eq:class-leaf-tame]] through part (c) of
+[[thm:class-kato-memory]].
+

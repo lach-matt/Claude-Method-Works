@@ -1,0 +1,44 @@
+[
+ {
+  "tag": "ab_rc7cr",
+  "sw": {
+   "QTOP": 32,
+   "QLEV": 3,
+   "QTOL": 0.002,
+   "QMAX": 14,
+   "COVER": "o2cov_s1_A_base.npz",
+   "O2": "cov",
+   "SEL1": "own",
+   "SEL0": "pi1",
+   "CANDS": "fine",
+   "ZETA0": "zeta0_t1e-06.npz",
+   "YF": "1e-06",
+   "LEAF": "rc7cr",
+   "ZETA1": "zeta1_o2_rc7cr.npz",
+   "SELFILE": "sel_ab_rc7cr.npz",
+   "FAM1": "L",
+   "LG1": "0.25,0.5,1,2,4,8,16",
+   "JF": 4,
+   "FCANDS": "used",
+   "REFSEL": 1
+  },
+  "nodes": true,
+  "points": true,
+  "ref_steps": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "final_covq": true,
+  "deep_sw": {
+   "QTOL": 0.0005,
+   "QMAX": 30
+  },
+  "final_sw": {
+   "QTOL": 0.0005,
+   "QMAX": 30
+  }
+ }
+]

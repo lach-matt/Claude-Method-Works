@@ -1,0 +1,20 @@
+[
+ {
+  "id": "RR47-m1",
+  "file": "83-localised-data.md",
+  "old": "smooth with nonzero differential on a neighbourhood of the part of\nΣ′ ∪ Σ_τ0 with R ≤ 6, and with",
+  "new": "smooth with nonzero differential on a neighbourhood of the set of points\nwith R ≤ 6 between Σ′ and Σ_τ0, both included,\nand with"
+ },
+ {
+  "id": "RR47-n1",
+  "file": "83-localised-data.md",
+  "old": "region III is {u ≥ u2}, u2 = 7.2, past the outgoing packet, where ψ = ψ_III(v̂) and\nμ = μ3 ∈ [0.8220998, 0.8221253] ([[lem:bg-reduction]] (e), [[thm:bg-margins]] (a)).",
+  "new": "region III is {u ≥ u2}, u2 = 7.2, past the outgoing packet; on its part with v < 3,\nwhich contains its points on Σ_τ0 ([[lem:bg-reduction]] (f), [[lem:margins-region-one]] (c)),\nψ = ψ_III(v̂) and μ = μ3 ∈ [0.8220998, 0.8221253] ([[lem:bg-reduction]] (e), [[thm:bg-margins]] (a))."
+ },
+ {
+  "id": "RR47-n2",
+  "file": "83-localised-data.md",
+  "old": "is hyperbolic exactly where N_κ < 0. In region I, q = 1 and [[eq:racz-kappa]] reduces to\nthe formulas of [[lem:margins-racz]].",
+  "new": "is hyperbolic where N_κ < 0 and, by the argument at the start of\n[[sec:margins]], not hyperbolic where N_κ > 0. In region I, q = 1 and [[eq:racz-kappa]] reduces to\nthe formulas of [[lem:margins-racz]]."
+ }
+]

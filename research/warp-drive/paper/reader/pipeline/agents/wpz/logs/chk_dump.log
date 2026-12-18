@@ -1,0 +1,7 @@
+2026-12-12T03:37:35Z start (12921 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpz/run/vm.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpz/chk/chk_dump.py
+1A {"nodes": 13320, "dump_vs_seed_z": 2.220446049250313e-16, "dump_vs_seed_zb": 4.440892098500626e-16, "dump_vs_approx_z": 0.01672274358545267, "dump_vs_approx_zb": 0.059012861403791805, "R_over_Rs": [0.974114492259717, 1.0000005954723385], "Rs_x_spread": 0.0, "R_x_spread_rel": 0.021800479114753645}
+2A {"nodes": 13320, "dump_vs_seed_z": 2.220446049250313e-16, "dump_vs_seed_zb": 4.440892098500626e-16, "dump_vs_approx_z": 0.0046007293052049425, "dump_vs_approx_zb": 0.016494702587349974, "R_over_Rs": [0.9928542770272236, 1.0000249342064444], "Rs_x_spread": 0.0, "R_x_spread_rel": 0.0031495347861783597}
+1S {"nodes": 26640, "dump_vs_seed_z": 3.3306690738754696e-16, "dump_vs_seed_zb": 8.881784197001252e-16, "dump_vs_approx_z": 0.08312062503673878, "dump_vs_approx_zb": 0.3399020957521962, "R_over_Rs": [0.8440775011304436, 1.0022830047015796], "Rs_x_spread": 0.0, "R_x_spread_rel": 0.09532773701819751}
+2S {"nodes": 26640, "dump_vs_seed_z": 3.3306690738754696e-16, "dump_vs_seed_zb": 7.771561172376096e-16, "dump_vs_approx_z": 0.04167034105618228, "dump_vs_approx_zb": 0.18431646681294156, "R_over_Rs": [0.920220872606174, 1.0001130525054722], "Rs_x_spread": 0.0, "R_x_spread_rel": 0.055349764477443386}
+[vm] VmHWM 65192 kB, CPU 0.6 s
+2026-12-12T03:37:37Z end rc=0

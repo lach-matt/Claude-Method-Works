@@ -1,0 +1,19 @@
+{
+ "before": {
+  "schema": "WPPROV-DIGEST/1",
+  "run": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov/p1Acopy",
+  "digest": "d37aefc588d0a01992fb0be1db99af5d72ba398e3b840e62e1647de1c78c996e",
+  "n_files": 32,
+  "incomplete": []
+ },
+ "after": {
+  "schema": "WPPROV-DIGEST/1",
+  "run": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov/p1Acopy",
+  "digest": "d37aefc588d0a01992fb0be1db99af5d72ba398e3b840e62e1647de1c78c996e",
+  "n_files": 32,
+  "incomplete": []
+ },
+ "output": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov/out/wpf_store_p1A_pt_acct.json",
+ "output_sha256": "995274f3432b041518f7e904c4dab330bf2ea93c8792716609e4d1eff422de4d",
+ "moved": false
+}

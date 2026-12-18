@@ -1,0 +1,39 @@
+blocks 16
+old 1 occurs 1 times; lines 5 -> 7
+old 2 occurs 1 times; lines 4 -> 5
+old 3 occurs 1 times; lines 2 -> 3
+old 4 occurs 1 times; lines 3 -> 4
+old 5 occurs 1 times; lines 1 -> 2
+old 6 occurs 1 times; lines 3 -> 4
+old 7a occurs 1 times; lines 1 -> 1
+old 7b occurs 1 times; lines 2 -> 3
+old 8b occurs 1 times; lines 1 -> 1
+old 8c occurs 1 times; lines 3 -> 3
+old 11a occurs 1 times; lines 1 -> 1
+old 11b occurs 1 times; lines 1 -> 2
+old 11c occurs 1 times; lines 3 -> 3
+old 12 occurs 1 times; lines 3 -> 3
+old 13 occurs 1 times; lines 2 -> 3
+old 14 occurs 1 times; lines 1 -> 4
+inline 8a occurs 1
+inline 9 occurs 1
+inline 10a occurs 1
+inline 10b occurs 1
+problems []
+lem:cs-sharp Lemma 49.107
+lem:uc-small-orders Lemma 49.108
+rem:uc-small-reading Remark 49.109
+prop:uc-d-small Proposition 49.110
+sec:cs-small Section 49.12.7
+eq:cs-sharp (49.51)
+eq:uc-small (49.52)
+eq:uc-small-diff (49.53)
+eq:uc-d-small (49.54)
+source >121: []
+resolved >121: []
+proof src >121: []
+proof resolved >121: []
+proof unresolved: []
+proof forbidden starts: []
+max proof src 121 max proof res 121
+10a line 2453 121 121

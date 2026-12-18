@@ -1,0 +1,42 @@
+{
+ "case": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwph/code_fix/wph/cases/1DA_form_cr1.json",
+ "rows": [
+  {
+   "id": "th0.5",
+   "W_case": 221938169341.96136,
+   "W_moved_by_dec": 0.5431
+  },
+  {
+   "id": "th0.625",
+   "W_case": 203103959781.0499,
+   "W_moved_by_dec": 0.5431
+  },
+  {
+   "id": "th0.6875",
+   "W_case": 198193528799.7442,
+   "W_moved_by_dec": 0.5431
+  },
+  {
+   "id": "th0.75",
+   "W_case": 196684100036.84964,
+   "W_moved_by_dec": 0.5431
+  },
+  {
+   "id": "th0.8125",
+   "W_case": 195213639758.63522,
+   "W_moved_by_dec": 0.5431
+  },
+  {
+   "id": "th0.875",
+   "W_case": 193251525768.20175,
+   "W_moved_by_dec": 0.5431
+  },
+  {
+   "id": "th1.0",
+   "W_case": 170403116824.98404,
+   "W_moved_by_dec": 0.5431
+  }
+ ],
+ "elements": [],
+ "refusals": []
+}

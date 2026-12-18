@@ -81,9 +81,12 @@ exact identities [[lem:iii-i7-2-4]], [[lem:iii-i8-2-4]], [[lem:iii-i9-2-4]] and 
 stated at b₀; their forms at b are [[lem:iii-i15-2-11]], [[lem:s21-motions-at-b]] and [[lem:iii-i9-2-6]] (e), the
 last being the identity [[eq:iii-i15-1-1]]. At b = b₀ the errors vanish and p⃗_(b₀) = 0. The results of [[ch:s19]]
 used at b are their statements at b, [[prop:iii-i2-5-1-b]] (the first item of [[thm:iii-i15-3-1]]); [[ch:s20]] is
-written at b. The results of [[sec:iii-i15-1]] cited here are proved from this chapter's statements at b₀ and from
-[[lem:iii-i7-1-3]] (a), [[lem:iii-i9-2-2]] (a)–(e) and [[lem:iii-i9-2-6]] (e) at b, whose proofs use from that section
-only (P3), (P5) and the choice of [[lem:s25-p6]]; so these citations are not circular.
+written at b. Of [[sec:s25-rows]] this chapter uses the choice of [[lem:s25-p6]] (rows at b, corrections at b₀), the
+identity [[eq:iii-i15-1-1]], which is [[lem:iii-i9-2-6]] (e), proved here, and [[lem:iii-i15-1-2]], proved by
+perturbation from statements at b₀, with (P3) and [[lem:iii-i9-2-2]] (e) at b. The proofs of [[lem:iii-i7-1-3]] (a),
+[[lem:iii-i9-2-2]] (a)–(e) and [[lem:iii-i9-2-6]] (e) at b use, of [[ch:s25a]] and [[ch:s25]], only that choice and (P3)
+and (P5) of [[lem:iii-i15-1-1]], which [[ch:s25a]] proves from nothing after [[ch:s19]]; so these citations are not
+circular.
 
 *The inner radius.* The chapter works on Ω_* = cl_M{t^♭_* ≥ 1} with the b-Sobolev spaces of [[ch:s09]] and the
 forward solutions of [[ch:s19]] and [[ch:s20]], which hold with the inner radius r₀ = r_♭ of [[def:s12-radii]] as a

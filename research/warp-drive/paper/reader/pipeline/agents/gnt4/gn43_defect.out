@@ -1,0 +1,4 @@
+axis 2: d_v d1 at x=0 = -D*(Derivative(a0_0(v), v) - 2*Derivative(s0_0(v), v))/2    (D := d1)
+   value at D = 0: 0
+axis 1: d_v d1 at x=0 = D*(2*Derivative(a0_0(v), v) - Derivative(s0_0(v), v))/2    (D := d1)
+   value at D = 0: 0

@@ -1,0 +1,28 @@
+2026-12-12T16:38:29Z start (12131 MB available): python3 run/vm.py val/myval.py enc 1 val/cells_r1.json val/enc_r1.json
+enc 12 cells cpl 37.3 cpf 210.8 CPU-s
+[vm] VmHWM 825924 kB, CPU 248.4 s
+2026-12-12T16:42:51Z end rc=0
+enc_r1 done
+2026-12-12T16:43:11Z start (12614 MB available): python3 run/vm.py val/myval.py pts 1 val/cells_r1.json val/enc_r1.json val/pts_r1.jsonl 8 W1A_L0,v12_L3,axis+1_L3
+W1A_L0 0 contained worst 1.2541 (H_0) off-diag upper/true max 628.1 Maleph 1.503 cpu 32.7
+W1A_L0 1 contained worst 1.1707 (H_1) off-diag upper/true max 51.55 Maleph 1.366 cpu 30.0
+v12_L3 0 contained worst 1.4205 (FY_1) off-diag upper/true max 6.237 Maleph 9.928 cpu 29.6
+v12_L3 1 contained worst 1.0376 (M_2) off-diag upper/true max 8.841 Maleph 1.241 cpu 29.0
+axis+1_L3 0 contained worst 1.0479 (M_1) off-diag upper/true max 2.903 Maleph 1.111 cpu 29.4
+axis+1_L3 1 contained worst 1.0310 (H_1) off-diag upper/true max 3.355 Maleph 1.097 cpu 31.0
+[vm] VmHWM 360920 kB, CPU 181.8 s
+2026-12-12T16:47:11Z end rc=0
+2026-12-12T16:47:43Z start (12408 MB available): python3 run/vm.py val/onept.py W1A_L0 0
+A_1_0   true 2.283854846 (WP-AX 2.283854846)  upper/true 16.9668 (WP-AX 16.9668)
+A_1_1   true 0.239455014 (WP-AX 0.239455014)  upper/true 2.0755 (WP-AX 2.0755)
+A_2_0   true 14.86023247 (WP-AX 14.86023247)  upper/true 46.5187 (WP-AX 46.5187)
+A_2_1   true 5.00939756 (WP-AX 5.00939756)  upper/true 15.8650 (WP-AX 15.8650)
+A_2_2   true 0.4789100279 (WP-AX 0.4789100279)  upper/true 2.0755 (WP-AX 2.0755)
+A_3_0   true 52.70092473 (WP-AX 52.70092473)  upper/true 387.3272 (WP-AX 387.3272)
+A_3_1   true 46.50527019 (WP-AX 46.50527019)  upper/true 45.3071 (WP-AX 45.3071)
+A_3_2   true 8.176628142 (WP-AX 8.176628142)  upper/true 14.9418 (WP-AX 14.9418)
+A_3_3   true 0.7183650419 (WP-AX 0.7183650419)  upper/true 2.0755 (WP-AX 2.0755)
+Maleph  true 0.1338054077 (WP-AX 0.1338054077)  upper/true 1.4039 (WP-AX 1.4039)
+cpu 32.0
+[vm] VmHWM 241868 kB, CPU 32.1 s
+2026-12-12T16:48:27Z end rc=0

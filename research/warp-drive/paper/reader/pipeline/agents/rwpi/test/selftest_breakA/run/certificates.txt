@@ -1,0 +1,37 @@
+S5 certificates, case db8f4ed963c248eea7e3738388f2fe4e9f34f9eb964e3197abbea2485c43efe1 (digests.txt cbe6c17c81954185c4003ea36d0b876bca6cac7548fe0a9f1ca323c3ee6a46f6), row 1DA, p = 52, (N_t, N_s) = (10, 10), M [12]; mu = 1e-05 (row 1DA (text)); rho_t = 10^-20.47 (argument), f = 10^-20.62 (row 1DA (text))
+element (1,1): box t -1..179/200, sigma -1..179/200; rho [2.3, 2.0, 1.4]; N [16, 16, 18] (5491 nodes); M 2.70e+7; r_s 3.1794, q_R 1.093e-01; H covered by 53130 balls of side 0.08; covering of E_rho1: 484 squares
+   |alpha| = 0: B 8.99e+6 = own 8.99e+6 (interpolant 1.36e-1, tail 8.99e+6) + overlap 1.94e+1
+   |alpha| = 1: B 4.22e+9 = own 4.22e+9 (interpolant 4.41e+0, tail 4.22e+9) + overlap 1.90e+3
+   |alpha| = 2: B 7.24e+11 = own 7.24e+11 (interpolant 1.23e+2, tail 7.24e+11) + overlap 3.47e+5
+   |alpha| = 3: B 8.49e+13 = own 8.49e+13 (interpolant 2.61e+3, tail 8.49e+13) + overlap 1.17e+8
+   |alpha| = 4: B 8.57e+15 = own 8.57e+15 (interpolant 4.24e+4, tail 8.57e+15) + overlap 9.40e+10
+   B^rho = 8.49e+13, B^Xi = 1.34e+7
+   rho_ij = 10^-21.795 (2G^rho = 10^1.3245, p1A el_1_1.npz sha cb1c89a1b597b891): margin -35.72 decades
+   against f = 10^-20.62 (f_ij >= f): margin at least -27.74 decades
+element (1,2): box t -1..179/200, sigma -9/10..9/10; rho [2.3, 2.0, 1.4]; N [16, 16, 18] (5491 nodes); M 6.47e+8; r_s 3.9141, q_R 2.425e-01; H covered by 53130 balls of side 0.08; covering of E_rho1: 484 squares
+   |alpha| = 0: B 2.16e+8 = own 2.16e+8 (interpolant 3.57e-1, tail 2.16e+8) + overlap 1.94e+1
+   |alpha| = 1: B 1.02e+11 = own 1.02e+11 (interpolant 1.25e+1, tail 1.02e+11) + overlap 2.01e+3
+   |alpha| = 2: B 1.74e+13 = own 1.74e+13 (interpolant 3.33e+2, tail 1.74e+13) + overlap 3.84e+5
+   |alpha| = 3: B 2.04e+15 = own 2.04e+15 (interpolant 6.46e+3, tail 2.04e+15) + overlap 1.37e+8
+   |alpha| = 4: B 2.06e+17 = own 2.06e+17 (interpolant 9.43e+4, tail 2.06e+17) + overlap 1.16e+11
+   B^rho = 2.04e+15, B^Xi = 3.20e+8
+   rho_ij = 10^-21.519 (2G^rho = 10^1.0486, p1A el_1_2.npz sha feb6c6dc6cf9dbf9): margin -36.83 decades
+   against f = 10^-20.62 (f_ij >= f): margin at least -29.12 decades
+element (2,1): box t -9/10..449/500, sigma -1..179/200; rho [2.3, 2.0, 1.4]; N [16, 16, 18] (5491 nodes); M 6.36e+10; r_s 1.6166, q_R 2.597e-01; H covered by 10350 balls of side 0.08; covering of E_rho1: 484 squares
+   |alpha| = 0: B 2.12e+10 = own 2.12e+10 (interpolant 6.33e-2, tail 2.12e+10) + overlap 1.05e+1
+   |alpha| = 1: B 9.93e+12 = own 9.93e+12 (interpolant 2.07e+0, tail 9.93e+12) + overlap 1.03e+3
+   |alpha| = 2: B 1.71e+15 = own 1.71e+15 (interpolant 5.80e+1, tail 1.71e+15) + overlap 1.86e+5
+   |alpha| = 3: B 2.01e+17 = own 2.01e+17 (interpolant 1.23e+3, tail 2.01e+17) + overlap 6.22e+7
+   |alpha| = 4: B 2.02e+19 = own 2.02e+19 (interpolant 2.01e+4, tail 2.02e+19) + overlap 4.99e+10
+   B^rho = 2.01e+17, B^Xi = 3.14e+10
+   rho_ij = 10^-22.772 (2G^rho = 10^2.3024, p1A el_2_1.npz sha eafd58870a00965d): margin -40.07 decades
+   against f = 10^-20.62 (f_ij >= f): margin at least -31.12 decades
+element (2,2): box t -9/10..449/500, sigma -9/10..9/10; rho [2.3, 2.0, 1.4]; N [16, 16, 18] (5491 nodes); M 6.85e+14; r_s 2.3217, q_R 5.812e-01; H covered by 10350 balls of side 0.08; covering of E_rho1: 484 squares
+   |alpha| = 0: B 2.28e+14 = own 2.28e+14 (interpolant 2.16e-1, tail 2.28e+14) + overlap 1.05e+1
+   |alpha| = 1: B 1.07e+17 = own 1.07e+17 (interpolant 7.40e+0, tail 1.07e+17) + overlap 1.08e+3
+   |alpha| = 2: B 1.84e+19 = own 1.84e+19 (interpolant 1.99e+2, tail 1.84e+19) + overlap 2.06e+5
+   |alpha| = 3: B 2.16e+21 = own 2.16e+21 (interpolant 3.86e+3, tail 2.16e+21) + overlap 7.26e+7
+   |alpha| = 4: B 2.18e+23 = own 2.18e+23 (interpolant 5.63e+4, tail 2.18e+23) + overlap 6.13e+10
+   B^rho = 2.16e+21, B^Xi = 3.38e+14
+   rho_ij = 10^-22.458 (2G^rho = 10^1.9883, p1A el_2_2.npz sha 459bf2eb6ac40891): margin -43.79 decades
+   against f = 10^-20.62 (f_ij >= f): margin at least -35.15 decades

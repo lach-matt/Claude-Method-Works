@@ -1,0 +1,34 @@
+hierarchy: nA 17 NX 81 K 10 nodes 527; case Nt 37 M 80 MX 88
+element 1 carried values at 293 nodes (cpu 4 s)
+element 2 carried values at 291 nodes (cpu 8 s)
+(1) carried - hierarchy at jetcheck.py's sample (B-SOLV jetcheck_p30.out in brackets):
+   order 4 R: max |carried - hierarchy| = 1.185e-28 (max |a| = 2.12e-33)  [1.18e-28]
+   order 4 W: max |carried - hierarchy| = 1.913e-28 (max |a| = 1.00e-33)  [1.91e-28]
+   order 4 m: max |carried - hierarchy| = 3.061e-28 (max |a| = 8.08e-04)  [3.06e-28]
+   order 4 n: max |carried - hierarchy| = 2.134e-28 (max |a| = 7.81e-02)  [2.13e-28]
+   order 4 s: max |carried - hierarchy| = 1.788e-28 (max |a| = 0.00e+00)  [1.79e-28]
+   order 5 R: max |carried - hierarchy| = 1.019e-26 (max |a| = 6.69e-31)  [1.02e-26]
+   order 5 W: max |carried - hierarchy| = 1.109e-26 (max |a| = 6.70e-03)  [1.11e-26]
+   order 5 m: max |carried - hierarchy| = 5.587e-26 (max |a| = 2.52e-01)  [5.59e-26]
+   order 5 n: max |carried - hierarchy| = 3.425e-26 (max |a| = 5.24e-02)  [3.42e-26]
+   order 5 s: max |carried - hierarchy| = 1.422e-26 (max |a| = 2.19e-02)  [1.42e-26]
+side 0: 30 columns of [17] nodes
+(2) on N0, u in [-10, -2]: max |G^R| = 1.605e-28, max |G^s| = 1.788e-28 (carried, p = 30 integers, blended); hierarchy order 4: max |R| = 7.978e-33, |s| = 0.000e+00, |W| = 3.806e-33
+    first side-0 node: xi = [-9.1049798686640352186 +/- 3.36e-20], xi0 = [-9.1049798686640352186 +/- 3.36e-20]
+(3) corner: max_x |hierarchy a_4(xi0, x) - eq:cone-data rho^N| over m, n = 4.505e-34
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpdn0/code/b9.py", line 452, in <module>
+    main()
+    ~~~~^^
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpdn0/code/b9.py", line 303, in main
+    GR = [carried(r, 'R', 'v0', k) for r in rr]
+          ~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpdn0/code/b9.py", line 217, in carried
+    tot += chi[i]*G[(i, F, kind)][pos[i][r], k]
+                                  ~~~~~~^^^
+KeyError: 509
+
+real	1m14.892s
+user	0m12.116s
+sys	0m0.275s
+exit 1

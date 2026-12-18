@@ -1,0 +1,13 @@
+T0 trace: 0  div: [0, 0, 0]  lap+6T0: Matrix([[0, 0, 0], [0, 0, 0], [0, 0, 0]])
+|T0|^2 pointwise = 9*cos(2*theta)**2/2 + 3/2   |T0|^2 := 3/2
+Scal(unit)= 6  D1Scal= 0
+int D2Scal = -3   (1-k^2/2)|T0|^2 = -3
+|T0|^2 in xx      : 0
+(i) first order: H1 = 0  M_R1 = 0  M_x1 = 0
+[(trK)^2-|K|^2]_2 : 0
+[M_R]_2           : 0
+int [Scal]_2      : 0
+eq:loc-tensor-flux: 0
+(iv) det - R^6 f/(4G): 0
+-2Tm sqrtG check   : 0
+sign (a): 0

@@ -1,0 +1,185 @@
+--- chapters/00-front.md
++++ front/00-front.md
+@@ -19,21 +19,22 @@
+ approximate solution of every order whose powers of λ beat every nonlinear term, a phase-shift identity for the one
+ large coefficient of the linear problem, and the constraints solved outward in r as a parabolic–hyperbolic system. When
+ μ0 > √72 l5², the outgoing expansion of the round spheres has one zero on each column crossing the horizon, converging
+-to it at O(λ), and after the shell every sphere's mass is the limit's to O(λ²). Solutions with the same properties are
+-also constructed from the waves' free data at past null infinity, where they obey the five-dimensional Bondi mass law:
+-their Bondi mass is μ(v) + O(λ) during the shell and the limit's final mass μ_end plus (2/9) λ² A² ∫ env'² + O(λ³)
+-after it. Outside the black hole, the development of a continuation of the data of g_λ beyond a ball settles in the
+-class to Schwarzschild–Tangherlini, and the developments of perturbations without symmetry that are small in Hintz's
+-data class settle to slowly rotating Myers–Perry black holes; the proof carries Hintz's proof of the nonlinear stability
+-of Kerr into five dimensions in full, with linear stability in the gauge of the nonlinear problem as its linearisation.
+-Further, the development of the continued data also reaches inside the black hole after the shell, up to the curvature
+-boundary; the development of g_λ's own data settles without gluing, in a class wider by half-integer orders; the
+-construction extends to two crossing null dusts and to restricted massless Vlasov limits; the constants are stated as
+-far as they are explicit, among them an upper bound for λ0 at a numerical point; for the loss d with which the settling
+-proof applies the Nash–Moser theorem, a lower bound at every point of the set on which settling is proved at which the
+-damping parameter is at least 10⁶, which grows like the inverse square of the gauge parameter and like the square of the
+-damping parameter, so that d is unbounded on that set, and, at a parameter point not shown to lie in it, for one
+-admissible choice of the index sets, weights, orders and inner products, 1.403 × 10²⁰ < d < 1.42556 × 10³⁸; at equality,
+-μ0 = √72 l5², timelike
+-curves of g_λ cross the boundary in a layer whose width tends to zero with λ; and at the physical wavelength 10 l5
+-there is no separation of scales, existence holding where the solution is the seed and on a strip beyond it.
++to it at O(λ); before and after the shell every sphere's mass is the limit's to O(λ²). Solutions with the same
++properties are also constructed from the waves' free data at past null infinity, where they obey the five-dimensional
++Bondi mass law: their Bondi mass is μ(v) + O(λ) during the shell and the limit's final mass μ_end plus
++(2/9) λ² A² ∫ env'² + O(λ³) after it. Outside the black hole, the development of a continuation of the data of g_λ
++beyond a ball settles in the class to Schwarzschild–Tangherlini, and the developments of perturbations without symmetry
++that are small in Hintz's data class settle to slowly rotating Myers–Perry black holes; the proof carries Hintz's proof
++of the nonlinear stability of Kerr into five dimensions in full, with linear stability in the gauge of the nonlinear
++problem as its linearisation. Further, the development of the continued data also reaches inside the black hole after
++the shell, up to the curvature boundary; the development of g_λ's own data settles without gluing, in a class wider by
++half-integer orders; the construction extends to two crossing null dusts and to restricted massless Vlasov limits; the
++constants are stated as far as they are explicit, among them an upper bound for λ0 at a numerical point, and the loss d
++with which the settling proof applies the Nash–Moser theorem is bounded below at every point of the set on which
++settling is proved at which the damping parameter is at least 10⁶, by a bound that grows like the inverse square of the
++gauge parameter and like the square of the damping parameter, so that d is unbounded on that set, while at a parameter
++point not shown to lie in it, for one admissible choice of the index sets, weights, orders and inner products,
++1.403 × 10²⁰ < d < 1.42556 × 10³⁸; at equality, μ0 = √72 l5², timelike curves of g_λ cross the boundary in a layer whose
++width tends to zero with λ; and at the prescribed wavelength 10 l5 there is no separation of scales, existence holding
++where the solution is the seed and, when the ingoing data cone is short enough, on a strip beyond it whose width is not
++estimated.
+--- chapters/01-introduction.md
++++ front/01-introduction.md
+@@ -100,7 +100,7 @@
+   waves on the target (3/2) dψ² + 2 dω² ([[prop:reduction]]), identified, and not used in the proof.
+ - *Gauge.* HL: elliptic (maximal slices, conformally flat). T: generalised wave. LR: double null. Here: the wave-map
+   gauge relative to the limit g0.
+-- *Background.* HL: small, near Minkowski (the smallness condition of Theorem 4.2). T: small, his (2.9), with an
++- *Background.* HL: small, near Minkowski (the smallness condition of their Theorem 4.2). T: small, his (2.9), with an
+   asymptotically planar phase, his (2.10). LR: large and angularly regular, on a double null domain short in one null
+   direction (u̲* ≤ ε, ε depending on the bound C of the data, their Theorem 1.9). Here: five-dimensional Vaidya with
+   a black hole; no smallness of μ0, A or env.
+@@ -156,8 +156,10 @@
+ index sets as the proofs construct them ([[cor:is-lower]]), while d < 1.42556 × 10³⁸ at one admissible choice of the
+ index sets, weights, orders and inner products ([[thm:uc-integer]]). A
+ high-frequency theorem, whose expansion parameter is the wavelength over the curvature length, does not apply at a
+-prescribed wavelength of 10 l5; there existence holds where the solution is the seed and on a strip beyond it whose
+-width is not estimated ([[thm:ten-l5]]). [[ch:scope]] collects these statements.
++prescribed wavelength of 10 l5; there existence holds where the solution is the seed and, when the ingoing data cone is
++short enough, on a strip beyond it whose width is not estimated ([[thm:ten-l5]]); existence on a whole region close to
++an explicit background is reduced to explicit inequalities on the background, its residual and the data, and these are
++established for no background at 10 l5 ([[thm:tl5-hf]], [[rem:tl5-beyond]]). [[ch:scope]] collects these statements.
+ 
+ ### Organisation of the paper {#sec:organisation}
+ 
+--- chapters/03-theorems.md
++++ front/03-theorems.md
+@@ -39,8 +39,9 @@
+    before and after the shell (v ≤ v_start or v ≥ v_end), and ≤ C λ within it ([[prop:mean-mass]]).
+ 
+ The construction fixes some constants explicitly: the order of the energy is k = 6, the approximant used has N = K + 3
+-stages, λ ≤ λ_Ω := min(1, δ0)/10 with δ0 = q0 − a as in [[sec:domain]] (a condition the construction imposes, not a
+-bound below which the theorem holds: that is λ0), and the data are solved in H^s(S³) with s > 3/2 + 4 ([[ch:data]]). λ0
++stages, λ ≤ λ_Ω := min(1, δ0)/10 with δ0 = q0 − a as in [[sec:domain]] (written λ1 in [[eq:lambda-one]], and not the
++threshold λ1 of [[thm:settling]]; a condition the construction imposes, not a bound below which the theorem holds: that
++is λ0), and the data are solved in H^s(S³) with s > 3/2 + 6, by a contraction at the index s − 2 ([[ch:data]]). λ0
+ and C are not evaluated; [[prop:lambda0]] bounds λ0 above at a numerical point. Every constant of the approximant's own
+ estimates is independent of λ, because its profiles are ([[thm:approximant]]). The waves are high-frequency on all of
+ D_T once λ < l5/10: on D_T, x_K = l5² √𝒦 ≤ 1, so the curvature length 𝒦^(−1/4) is at least l5, and λ 𝒦^(1/4) ≤
+@@ -346,8 +347,8 @@
+   wider than (ii)'s by half-integer orders, for every λ below a threshold and with no exceptional set
+   ([[thm:own-data]]).
+ - *The linear solution in two gauges.* In a Regge–Wheeler-type gauge the gauge vector is explicit, and the
+-  perturbation settles to the change of mass on each region r ≤ R, the horizon included, at the linear rate with two
+-  derivatives lost ([[thm:rw-settling]]). In the harmonic gauge a representative exists on the whole domain, induces
++  perturbation settles to the change of mass on each region r_♭ < r ≤ R′, the horizon included, at the linear rate with
++  two derivatives lost ([[thm:rw-settling]]). In the harmonic gauge a representative exists on the whole domain, induces
+   the given data and settles on each region r_♭ < r ≤ R′, the horizon included, to ṁK* + cℒ_(W*)g: the gauge-fixed
+   change of mass ṁK*, ṁ being the mass change of the perturbation, plus a multiple of the pure-gauge solution
+   ℒ_(W*)g of an explicit stationary one-form W*. The rate is t*^(−min(p_0,3/2)+ε) for every ε > 0, where
+@@ -361,12 +362,12 @@
+   that grow like z⁻² and γ_C² ([[thm:ec-lb-proved]]); at a parameter point that is not shown to lie in the proved set,
+   explicit lower bounds ([[thm:loss-d]]) and explicit upper bounds for d and N_NM at one admissible choice of the index
+   sets, weights, orders and inner products ([[thm:uc-integer]]), and at the other damping parameters h = 1/γ_C ∈ (0,
+-  10⁻⁶) with the same gauge parameters, for the index sets as the proofs construct them, lower bounds that are unbounded
+-  near some γ_C ∈ (10⁶, 2 × 10⁶), and, for γ_C ≤ 2.1 × 10¹⁰ outside a set of h of total length below 1.7 × 10⁻¹¹, upper
+-  bounds under a condition decided only at γ_C = 10⁶ ([[thm:tr-transfer]], [[prop:tr-mu-small]]), and the same for the
+-  smaller index sets of that choice ([[thm:tr-flat]], [[prop:tr-flat-lower]]); through the lower
+-  bounds, upper bounds for δ and for the
+-  modulus of the initial family at 2δ (and λ1 < δ); explicit resolvent bounds on five-dimensional Tangherlini
++  10⁻⁶) with the same gauge parameters at which the parameter point is admissible, which is not decided at any of them,
++  for the index sets as the proofs construct them, lower bounds that are unbounded near some γ_C ∈ (10⁶, 2 × 10⁶), and,
++  for γ_C ≤ 2.1 × 10¹⁰ outside a set of h of total length below 1.7 × 10⁻¹¹, upper bounds under a condition decided only
++  at γ_C = 10⁶ ([[thm:tr-transfer]], [[prop:tr-mu-small]]), and the same for the smaller index sets of that choice
++  ([[thm:tr-flat]], [[prop:tr-flat-lower]]); through the lower bounds, upper bounds for δ and for the modulus of the
++  initial family at 2δ (and λ1 < δ); explicit resolvent bounds on five-dimensional Tangherlini
+   ([[ch:resolvent-bounds]]); and where explicit evaluation of λ1 and δ stops ([[ch:explicit-constants]]).
+ - *More families.* Two crossing radial null dusts, one ingoing and one outgoing, with the background, the
+   approximant, the uniform estimate and the data ([[thm:two-dusts]]); Cauchy stability of the class
+@@ -400,7 +401,10 @@
+   [[def:edge-hypotheses]], among them env_C ([[thm:very-edge]], [[cor:edge-envelope]]).
+ - *Physical wavelengths.* An upper bound for λ0 at a numerical point, and an approximate value, which is not proved, of
+   the first stage's mean correction there ([[prop:lambda0]], [[rem:m22-value]]); at the prescribed wavelength 10 l5
+-  there is no separation of scales, and existence holds where the solution is the seed and on a strip beyond it whose
+-  width is not estimated ([[thm:ten-l5]]).
++  there is no separation of scales, and existence holds where the solution is the seed and, when the ingoing data cone
++  is short enough, on a strip beyond it whose width is not estimated ([[thm:ten-l5]]); for data close to an explicit
++  background, existence on a whole region is reduced to explicit inequalities on the background, its residual and the
++  data ([[thm:tl5-hf]], [[thm:tl5-hf4]], and with sharper constants [[thm:tl5-hfaleph4]], [[thm:tl5-hfaleph]]), and
++  these are established for no background at 10 l5 ([[rem:tl5-beyond]]).
+ 
+ [[ch:scope]] collects what is claimed and what is not.
+--- chapters/27-s08-iota-normal.md
++++ front/27-s08-iota-normal.md
+@@ -1093,7 +1093,7 @@
+ weight ρ_cf⁻¹; its contribution is bounded by C‖χ_tfu‖_((−M+1; ·, γ_cf−1, γ_cf−1; 𝖻_♭)), and ρ_cfρ_tfρ_sf^(2δ_♭) ≤
+ h^(2δ_♭) (ρ_tf ≤ ρ_tf^(2δ_♭)). Summing, ‖u‖_(𝐨_♭) ≤ ‖χ_tfu‖_(𝐨_♭) + ‖(1 − χ_tf)u‖_(𝐨_♭) gives [[eq:ii-f-3-16]]. ∎
+ 
+-#### Proof of Proposition 3.1 {#sec:ii-f-3-6}
++#### Proof of [[prop:ii-f-3-1]] {#sec:ii-f-3-6}
+ 
+ *Proof of [[prop:ii-f-3-1]].* By [[lem:ii-f-3-4]] and [[lem:ii-f-3-6]], ‖u‖_𝐨 ≤ C‖Pu‖_(Y_𝐨) + Ch^(δ_♭)‖u‖_𝐨 for u ∈
+ C^∞_c((ι⁺)°), and for h small the last term is absorbed: this is [[eq:ii-f-3-4]] for such u, and by [[lem:ii-f-2-2]] (g)
+@@ -1661,7 +1661,7 @@
+ so its inverse transform ⟨u^♯, ψ⟩_(𝕊³) is a polynomial in v. It vanishes on {v < 0}, so it vanishes identically. As ψ is
+ arbitrary, u^♯ = 0, and u = 0. ∎
+ 
+-#### Proof of Proposition 5.1 {#sec:ii-f-5-6}
++#### Proof of [[prop:ii-f-5-1]] {#sec:ii-f-5-6}
+ 
+ *Proof of [[prop:ii-f-5-1]].* For k = 0, [[lem:ii-f-5-6]] (b) gives the Fredholm property with index 0, and if also Im
+ σ > −1 − β_+, [[lem:ii-f-5-8]] gives a trivial kernel, so [[eq:ii-f-5-2]] is invertible. Let k ≥ 1. By [[lem:ii-f-5-6]]
+--- chapters/63-own-data.md
++++ front/63-own-data.md
+@@ -15,11 +15,11 @@
+ where nothing comes in after the shell ([[sec:own-far-part]]). (2) The tail at r^(−5/2) is computed ([[sec:own-tail]]).
+ (3) The stability theory holds in the half-integer class with the same index sets ([[sec:own-half-class]]). (4) The
+ constants of the construction from past null infinity are polynomial in λ^(−1) at every order, which makes the data of
+-g_λ on ℋ small at every weight that the estimate below uses (Sections [[sec:own-orders]] and [[sec:own-sigma]]). (5)
++g_λ on ℋ small at every weight that the estimate below uses ([[sec:own-orders]] and [[sec:own-sigma]]). (5)
+ After its self-similar terms through r^(−4) are subtracted, g_λ continues to W by one weighted energy estimate at a
+ weight a ∈ (ℓ0 − 1, 3), run on bounded domains of dependence, whose exponents follow from homogeneity under a dilation;
+ the continuation is vacuum, unique in a class of weight below ½, and its data on S lie in the half-integer class with
+-small norm (Sections [[sec:far-homogeneity]], [[sec:cutoff-expansion]], [[sec:own-continuation]] and [[sec:own-vacuum]]).
++small norm ([[sec:far-homogeneity]], [[sec:cutoff-expansion]], [[sec:own-continuation]] and [[sec:own-vacuum]]).
+ The theorem is assembled in [[sec:own-proof]], where the development is placed, off its inner boundary, in the maximal
+ globally hyperbolic development of the data ([[lem:own-maximal]]).
+ 
+--- chapters/83-localised-data.md
++++ front/83-localised-data.md
+@@ -943,7 +943,7 @@
+     Ric(Y, Z) = −(2Ω²)⁻¹ (g(R(L̲, Y)Z, ∂_v) + g(R(∂_v, Y)Z, L̲)) + γ_ϑ⁻¹ g(R(∂_ϑ, Y)Z, ∂_ϑ)
+                 + Σ_i e^(−2ϰ_(i+1)) g(R(K_i, Y)Z, K_i),
+ 
+-the trace in the frame. Lemma [[lem:loc-cone-frame]] gives, by a direct calculation,
++the trace in the frame. [[lem:loc-cone-frame]] gives, by a direct calculation,
+ 
+     e^(−2ϰ_(i+1)) g(R(K_i, ∂_ϑ)∂_ϑ, K_i) = −(∂_ϑ²ϰ_(i+1) + (∂_ϑϰ_(i+1))² − ∂_ϑϰ_1 ∂_ϑϰ_(i+1)) + (γ_ϑ/(2Ω²))(χ_1χ̲_(i+1)
+                                          + χ̲_1χ_(i+1)),
+--- chapters/90-scope.md
++++ front/90-scope.md
+@@ -259,7 +259,10 @@
+ smooth on two stages, to each of which it applies, and the solutions of the stages glue in class C³
+ ([[cor:tl5-cip-staged]]). So the regularity of the data is no obstruction. No existence is claimed beyond the strip: the
+ continuation lemma, which applies stage by stage, needs an a priori estimate on a whole region, the axes included, and a
+-closing condition, and the residual bounds proved hold at points and on boxes of a region not of that form
++closing condition. For solutions close to an explicit background that estimate is proved, under hypotheses that are
++explicit inequalities on the background, its residual and the data, the closing condition among them ([[thm:tl5-hf]],
++[[thm:tl5-hf4]], and with sharper constants [[thm:tl5-hfaleph4]], [[thm:tl5-hfaleph]]); these hypotheses are established
++for no background at 10 l5, the residual bounds proved holding at points and on boxes of a region not of that form
+ ([[lem:tl5-continuation]], [[rem:tl5-beyond]]). Beyond v = 1/2 the shift on the outgoing data cone is the solution of
+ its constraint ([[lem:tl5-cip-shift]]). The size of the constant of a linear estimate on a numerical solution at the
+ first seed, and with it how far the closing condition of the continuation lemma lies from the residual bounds proved, is

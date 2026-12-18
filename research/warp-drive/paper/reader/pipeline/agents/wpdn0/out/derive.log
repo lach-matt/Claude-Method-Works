@@ -1,0 +1,45 @@
+phase A (S3, S4 by component) read from /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpdn0/code/derive_phaseA.pkl
+S3[vv] = -144*J_R_v0_u0_x0/Rs | (3.6): -144*J_R_v0_u0_x0/Rs | agree: True
+S3[vx] = 6*J_s_v0_u0_x0*Rs**4*(us - 1)*(us + 1)/(us**2*(Rs - 1)*(Rs + 1)) | (3.6): 3*J_s_v0_u0_x0*Rs**2*(2 - 2/us**2)/(1 - 1/Rs**2) | agree: True
+CHECK (3.6) constants -144/R_s and 3 R_s^2 e^{-2W_s} against eq:appc-seedform (v-1/2)^4: True
+S4 nonzero components: ['uv', 'ux', 'vv', 'vx', 'xx', '11', '22']
+S4 jets used: ['J_R_v0_u0_x0', 'J_R_v0_u0_x1', 'J_R_v0_u1_x0', 'J_R_v1_u0_x0', 'J_W_v0_u0_x0', 'J_W_v0_u0_x1', 'J_W_v0_u1_x0', 'J_m_v0_u0_x0', 'J_m_v0_u0_x1', 'J_m_v0_u1_x0', 'J_n_v0_u0_x0', 'J_n_v0_u0_x1', 'J_n_v0_u1_x0', 'J_s_v0_u0_x0', 'J_s_v0_u0_x1', 'J_s_v0_u1_x0', 'J_s_v1_u0_x0']
+seed Ricci = 0 at v = 1/2: True
+T = d_v + c d_u Killing for the seed at v = 1/2: True
+Box v at N0 = 3/Rs ; a = Om^2 Box v = 3*us**2*(Rs - 1)*(Rs + 1)/(2*Rs**3*(us - 1)*(us + 1)) ; equals 3 e^{2W}/R_s: True ; equals -(3/2) d_u log R_s: True
+Gamma^u_uu = -2*(Rs + us)*(Rs**2 - Rs*us + us**2)/(Rs**3*us*(us - 1)*(us + 1)) = lambda = d_u log Om^2: True
+Gamma^x_ux = -us**2*(Rs - 1)*(Rs + 1)/(Rs**3*(us - 1)*(us + 1)) = d_uR/R: True
+WARNING: operator LAPN (0, 2) Q_11_x0 has x-denominator Rs**5*us**2*x + Rs**5*us**2 - Rs**5*x - Rs**5
+WARNING: operator LAPN (0, 2) Q_22_x0 has x-denominator Rs**5*us**2*x - Rs**5*us**2 - Rs**5*x + Rs**5
+WARNING: operator LAPN (0, 2) Q_xx_x0 has x-denominator Rs**5*us**2*x**2 - Rs**5*us**2 - Rs**5*x**2 + Rs**5
+WARNING: operator LAPN (1, 2) Q_11_x0 has x-denominator Rs**5*x + Rs**5
+WARNING: operator LAPN (1, 2) Q_22_x0 has x-denominator Rs**5*x - Rs**5
+WARNING: operator LAPN (1, 2) Q_xx_x0 has x-denominator Rs**5*x**2 - Rs**5
+WARNING: operator LAPN (2, 2) Q_11_x0 has x-denominator Rs**2*x + Rs**2
+WARNING: operator LAPN (2, 2) Q_22_x0 has x-denominator Rs**2*x - Rs**2
+WARNING: operator LAPN (2, 2) Q_xx_x0 has x-denominator Rs**4*x**2 - Rs**4
+WARNING: operator LAPN (3, 3) Q_11_x0 has x-denominator Rs**4*x + Rs**4
+WARNING: operator LAPN (3, 3) Q_xx_x0 has x-denominator Rs**2*x + Rs**2
+WARNING: operator LAPN (4, 4) Q_22_x0 has x-denominator Rs**4*x - Rs**4
+WARNING: operator LAPN (4, 4) Q_xx_x0 has x-denominator Rs**2*x - Rs**2
+WARNING: operator DXN (0, 2) Q_uu_x0 has x-denominator 8*us**2*x**2 - 8*us**2
+WARNING: operator DXN (0, 2) Q_uv_x0 has x-denominator 4*x**2 - 4
+WARNING: operator DXN (0, 2) Q_ux_x0 has x-denominator x**2 - 1
+WARNING: operator DXN (0, 2) Q_xx_x0 has x-denominator Rs**3*us**2*x**2 - Rs**3*us**2 - Rs**3*x**2 + Rs**3
+WARNING: operator DXN (1, 2) Q_uv_x0 has x-denominator 8*us**2*x**2 - 8*us**2
+WARNING: operator DXN (1, 2) Q_vv_x0 has x-denominator 4*x**2 - 4
+WARNING: operator DXN (1, 2) Q_vx_x0 has x-denominator x**2 - 1
+WARNING: operator DXN (1, 2) Q_xx_x0 has x-denominator 2*Rs**3*x**2 - 2*Rs**3
+NABLA2 direction 2 done (154 s)
+NABLA2 direction 3 done (154 s)
+NABLA2 direction 4 done (155 s)
+NABLA2 coefficients not polynomial in x involve the inputs: ['Q_11', 'Q_22', 'Q_xx']
+NABLA2 written
+M(E4) components: ['uv', 'ux', 'xx', '11', '22']
+wrote /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpdn0/code/gen_n0.py (201 s)
+['VmHWM:\t   87192 kB']
+
+real	3m27.131s
+user	0m26.857s
+sys	0m0.130s
+exit 0

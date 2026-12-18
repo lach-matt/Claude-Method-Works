@@ -1,0 +1,6 @@
+# Targets for the margins s5sum prints (log10).  The certificates do not depend on them (SCOPE-W): change these and
+# run "step.sh sum" again to re-read the margins, nothing else.  rho_t and f as the text prints them (C:1259).
+# 2 G^rho_ij is not typed here: "step.sh gphi" copies p1A's element records (store/gphi/el_i_j.npz, key Grho) into
+# out/gphi/, and s5sum reads them there (--gphi), each checked against its .sha256 file.
+--rho-t -20.47
+--f -20.62

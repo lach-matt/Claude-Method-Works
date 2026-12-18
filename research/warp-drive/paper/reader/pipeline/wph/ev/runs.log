@@ -1,0 +1,14 @@
+20:00:08 start 1 4 -2.0 1e-05 [avail 8495 MB, timeout 5499]
+20:17:07 chainH.sh (pid 19751) stopped by WPH after its first case started, to run the D* cases first (chainH2.sh); the 1 4 -2.0 run continues to its end
+20:19:07 end 1 4 -2.0 1e-05 (orphaned run finished)
+20:19:32 quick runs done
+20:19:32 start 2 4 -1.1 3e-06 2400 [avail 9215 MB, timeout 5000]
+20:51:33 end 2 4 -1.1 3e-06 2400 rc 0
+20:51:33 start 1 4 -1.1 1e-06 2400 [avail 9510 MB, timeout 3079]
+05:42:41 [2026-12-11 resume] the 2026-12-06 1Ds run (started 20:51:33) was cut off by the stop (log kept as ev/j_s1_-1.1.cut_20261206.log); rerun 1Ds alone via chainH3.sh (cpu2.py: VmHWM polled, cap 2500 MB)
+05:42:46 start 1 4 -1.1 1e-06 2400 [avail 11214 MB, timeout 5700]
+06:01:27 end 1 4 -1.1 1e-06 2400 rc 0
+06:01:28 chain done
+06:02:54 start 2 4 -2.0 3e-05 2400 [avail 9408 MB, timeout 5699]
+06:13:38 end 2 4 -2.0 3e-05 2400 rc 0
+06:13:38 chain done

@@ -798,9 +798,11 @@ g_(t|x|) = m/|x|² + (−f)(2m/(|x|² − m)) = m/|x|² − 2m/|x|² = −m/|x|�
 g_(|x||x|) = 1 + m/|x|² + 2(m/|x|²)(2m/(|x|² − m)) − f(2m/(|x|² − m))² = 1 + m/|x|², the last two terms cancelling as
 f/(|x|² − m) = |x|⁻²; this is [[eq:iii-b-3-4]]. (c) T_m is smooth and bounded, so Φ_m is a diffeomorphism with inverse
 (t, x) ↦ (t + T_m(|x|), x), a time translation by −T_m(2R₁) on {|x| ≤ 2R₁}. In each chart of [[eq:iii-b-2-2]] the lift
-is smooth with smooth inverse: t₀ ↦ t₀ − T_m with T_m ∈ ρC^∞ near ℐ⁺; ρ₀ ↦ ρ₀(1 + ρ₀T_m)⁻¹, ρ_+ ↦ ρ_+(1 − ρ_+T_m)⁻¹,
-ρ_K = t₀⁻¹ ↦ ρ_K(1 − ρ_KT_m)⁻¹, τ ↦ τ − ρT_m, and near ι⁺ ∩ K⁺, ρ_K = |x|/t₀ ↦ ρ_K(1 − ρ_+ρ_KT_m)⁻¹, the other
-coordinates fixed; each factor is 1 + O(ρ) or 1 + O(ρ_K) with ρ ∈ ρ₀ρ_Iρ_+C^∞. So the defining functions are multiplied
+is smooth with smooth inverse: t₀ ↦ t₀ − T_m with T_m ∈ ρC^∞ near ℐ⁺; ρ₀ ↦ ρ₀(1 + ρ₀T_m)⁻¹ and
+ρ_I ↦ ρ_I(1 + ρ₀T_m) near I₀ ∩ ℐ⁺, ρ_+ ↦ ρ_+(1 − ρ_+T_m)⁻¹ and ρ_I ↦ ρ_I(1 − ρ_+T_m) near ℐ⁺ ∩ ι⁺,
+v ↦ v − ρ_+T_m near the interior of ι⁺, ρ_K = t₀⁻¹ ↦ ρ_K(1 − ρ_KT_m)⁻¹, τ ↦ τ − ρT_m, and near ι⁺ ∩ K⁺,
+ρ_K = |x|/t₀ ↦ ρ_K(1 − ρ_+ρ_KT_m)⁻¹, the other coordinates fixed; each factor is 1 + O(ρ) or 1 + O(ρ_K) with
+ρ ∈ ρ₀ρ_Iρ_+C^∞. So the defining functions are multiplied
 by positive smooth functions and the weighted spaces are preserved. On the bundle, Φ_m*dt = dt − T_m′(|x|)x̂ · dx and
 Φ_m*dxⁱ = dxⁱ, with T_m′x̂ⁱ ∈ C^∞(X̄): a smooth bundle map of T*. ∎
 
@@ -1028,8 +1030,9 @@ This section is [Hin26, Section 4] in spacetime dimension 5. Throughout, G_g h :
 
 **Definition {#def:iii-b-6-1}** ([Hin26, Definitions 4.1–4.2] in spacetime dimension 5.) Let c_Υ be a stationary 1-form
 in |x|⁻¹C^∞ with c_Υ = |x|⁻¹dt for large |x|, c_(Υ,H) a stationary 1-form in C_c^∞({|x| < 5R₁}), c_C a stationary
-1-form in |x|⁻¹C^∞ with c_C = |x|⁻¹(dt − v_C d|x|) for large |x|, v_C ∈ (0, 1), all three smooth on
-{|x| ≥ ½r_♭} ∪ ∂X̄ (the domain of [[lem:s11-ks-domain]]), and e_Υ, γ_Υ, γ_(Υ,H), e_C, γ_C ∈ ℝ. For a metric g₀,
+1-form in |x|⁻¹C^∞ with c_C = |x|⁻¹(dt − v_C d|x|) + a_C(|x|) d|x| for large |x|, where a_C ∈ |x|⁻³C^∞,
+v_C ∈ (0, 1), all three smooth on {|x| ≥ ½r_♭} ∪ ∂X̄ (the domain of [[lem:s11-ks-domain]]), and e_Υ, γ_Υ,
+γ_(Υ,H), e_C, γ_C ∈ ℝ. For a metric g₀,
 
     E^Υ_(g₀,∞)h := −γ_Υ(2ι_(g₀⁻¹c_Υ)h − (2/3)(1 − e_Υ) c_Υ tr_(g₀)h),
     E^Υ_(g₀,H)h := γ_(Υ,H)(2ι_(g₀⁻¹c_(Υ,H))h − (2/3) c_(Υ,H) tr_(g₀)h),                                   {#eq:iii-b-6-1}
@@ -1698,7 +1701,7 @@ satisfying
 
 *Step 3, the remainder.* It suffices to show u^♭ ∈ H^(k,α,β)_b, and to do so for k = 0: x∂_x, y∂_y, ∂_q commute with
 x∂_x − y∂_y. With ψ ∈ C_c^∞([0, 1)) equal to 1 on [0, ¾],
-(x∂_x − y∂_y)(ψ(y)u^♭) = ψf^♭ + yψ′(y)(1 − χ(y))u^♭ still lies in H^(0,α,β) and ψu^♭ vanishes near y = 1; and
+(x∂_x − y∂_y)(ψ(y)u^♭) = ψf^♭ − yψ′(y)(1 − χ(y))u^♭ still lies in H^(0,α,β) and ψu^♭ vanishes near y = 1; and
 (1 − ψ)u^♭ ∈ H^(0,α,∞). Multiplication by (xy)^(−α) commutes with x∂_x − y∂_y, so let α = 0 > β. Drop q. The solution
 vanishing near y = 1 is, by integration along the characteristics xy = const,
 

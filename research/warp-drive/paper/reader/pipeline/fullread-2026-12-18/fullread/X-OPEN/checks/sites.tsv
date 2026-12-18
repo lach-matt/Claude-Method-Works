@@ -1,0 +1,100 @@
+chapter	file	base_line	token	meaning	patch	context
+Ch 51	81-class-system.md	269	S_A	set	XOPEN-5	nts of S. Fix δ > 0, closed G-invariant sets S_A ⊂ Σ_τ0 containing supp q̊_A ∩ Σ_τ0 whose
+Ch 51	81-class-system.md	278	S_A	function		(Aug3)   P_A(Θ_A) = ζ_A S_A + (1 − ζ_A) S̊_A,
+Ch 51	81-class-system.md	281	S_A	function		with S_A := −(Θ_A − κ_A1 − κ_A2)² − κ_A1² − κ_A2² − Σ
+Ch 51	81-class-system.md	283	S_A	function		eq:gauge]]), with its gauge vector D(g). ζ_A S_A is smooth, since ζ_A vanishes near the axes.
+Ch 51	81-class-system.md	292	S_A	function		side −|∇²u_A|², which holds ∂p_A; and S_A at an axis point, where κ_A2 is of the order
+Ch 51	81-class-system.md	319	S_A	function		*Proof.* (a) S_A is a polynomial in Θ_A, κ_Ai, q_B and g⁻¹(p_
+Ch 51	81-class-system.md	1156	S_A	set	XOPEN-6	(H2) closed G-invariant sets S_A ⊂ Σ_τ0 containing supp q̊_A ∩ Σ_τ0, whose tu
+Ch 51	81-class-system.md	1160	S_A	set	XOPEN-7	s within ε of ů's, and has supp q_A ∩ Σ_τ0 ⊂ S_A for every A, has a smooth G-invariant develo
+Ch 51	81-class-system.md	1179	S_A	set	XOPEN-8	itially, so supp q_A lies in the tube 𝒯_A of S_A for P_A; the integral curves of P_A from S_A
+Ch 51	81-class-system.md	1179	S_A	set	XOPEN-8	S_A for P_A; the integral curves of P_A from S_A stay within C ε of
+Ch 51	81-class-system.md	1198	S_A	function		audhuri]] ([[prop:class-structure]] (c)), so S_A(ů) =
+Ch 51	81-class-system.md	1201	S_A	function		P_A(δΘ_A) = ζ_A (S_A(U) − S_A(ů)) − (P_A − P̊_A)(□_g̊ ů_A).
+Ch 51	81-class-system.md	1201	S_A	function		P_A(δΘ_A) = ζ_A (S_A(U) − S_A(ů)) − (P_A − P̊_A)(□_g̊ ů_A).
+Ch 51	81-class-system.md	1203	S_A	function		On supp ζ_A, g(K_i, K_i) ≥ c δ², so S_A is a smooth function of (g, dg, p_B, Θ_A, q_
+Ch 51	81-class-system.md	1204	S_A	function		(a)), and ∂^α(ζ_A (S_A(U) − S_A(ů))) is at most C(δ) (𝒩_k + 𝒩_k²) i
+Ch 51	81-class-system.md	1204	S_A	function		(a)), and ∂^α(ζ_A (S_A(U) − S_A(ů))) is at most C(δ) (𝒩_k + 𝒩_k²) in L², the
+Ch 51	81-class-system.md	1268	S_A	set	XOPEN-9	smooth with dů_A ≠ 0 on Ω, with closed sets S_A ⊂ Σ_τ0 whose tubes lie at distance at least
+Ch 51	81-class-system.md	1269	S_A	set	XOPEN-10	the axes: for instance radial eikonals with S_A in an angular band {ϑ1 ≤ ϑ ≤ ϑ2}, 0 < ϑ1 < ϑ
+Ch 51	81-class-system.md	1270	S_A	set	XOPEN-11	ion, within ε of ů's, with supp q_A ∩ Σ_τ0 ⊂ S_A, has its non-round
+Ch 51	81-class-system.md	1288	S_A	set	XOPEN-12	q:class-system]] as long as the tubes of the S_A := supp
+Ch 51	81-class-system.md	2347	S_A	set	XOPEN-13	(H2′) closed G-invariant sets S_A ⊂ Σ_τ0 containing supp q̊_A ∩ Σ_τ0 such that
+Ch 51	81-class-system.md	2352	S_A	set	XOPEN-14	allows it, and in place of supp q_A ∩ Σ_τ0 ⊂ S_A its densities satisfy supp q_A ∩ Σ_τ0 ∩ Ω_U
+Ch 51	81-class-system.md	2352	S_A	set	XOPEN-14	ies satisfy supp q_A ∩ Σ_τ0 ∩ Ω_U ⊂ T_(τ0,U)(S_A)
+Ch 51	81-class-system.md	2355	S_A	set	XOPEN-15	∩ Σ_τ0 ∩ Ω ⊂ S_A of [[thm:class-stability-off-axes]]. The dev
+Ch 51	81-class-system.md	2365	S_A	set	XOPEN-16	T_(τ0,U)(S_A). The points of T_(τ0,U)(S_A) lie within C ε
+Ch 51	81-class-system.md	2365	S_A	set	XOPEN-16	T_(τ0,U)(S_A). The points of T_(τ0,U)(S_A) lie within C ε of S_A, by the bound of [[de
+Ch 51	81-class-system.md	2365	S_A	set	XOPEN-16	he points of T_(τ0,U)(S_A) lie within C ε of S_A, by the bound of [[def:class-adapted]] at τ0
+Ch 51	81-class-system.md	2374	S_A	function		y in the slice joins S_A^ax near the axes to S_A of [[thm:class-stability-off-axes]] away fro
+Ch 51	81-class-system.md	2405	S_A	function		the families present there (Step 6) and ζ_A S_A away from them; the leaves are those of
+Ch 51	81-class-system.md	2502	S_A	set	XOPEN-17	on 𝒯′_A, the tube for P_A in Ω_U of T_(τ0,U)(S_A) ∪ L_A. Here L_A is the set of the points of
+Ch 51	81-class-system.md	2503	S_A	set	XOPEN-18	sets there, that come within δ1 of T_(τ0,U)(S_A) or of 𝒦̊_B ∩
+Ch 51	81-class-system.md	2535	S_A	set	XOPEN-19	the leaf of u_A through a point of T_(τ0,U)(S_A) ∪ L_A, so in L_A; so the
+Ch 51	81-class-system.md	2552	S_in	set	XOPEN-56	he spheres {R = a} and {R = b(τ)} of Ω₂. Let S_in := {v_start − η ≤ v ≤ v_end + η} ∩ Σ_τ0
+Ch 51	81-class-system.md	2553	S_out	set	XOPEN-57	and S_out := {u1 − η ≤ u ≤ u2 + η} ∩ Σ_τ0 with 0 < η <
+Ch 51	81-class-system.md	2555	S_A	set	XOPEN-20	S_A whose tubes avoid neighbourhoods of the poin
+Ch 51	81-class-system.md	2557	S_A	set	XOPEN-21	supp q_A ∩ Σ_τ0 ∩ Ω_U ⊂ T_(τ0,U)(S_A) for every A (Ω_U and T_(τ0,U) as in [[def:c
+Ch 51	81-class-system.md	2562	S_A	set	XOPEN-22	on the supports reads supp q_A ∩ Σ_τ0 ∩ Ω₂ ⊂ S_A ([[def:class-adapted]]).
+Ch 52	82-vlasov.md	991	S_A	set	XOPEN-23	ith Ric(g̊) = Σ_A q̊_A dů_A ⊗ dů_A on Ω. Let S_A ⊂ Σ_τ0 be compact and G-invariant, put
+Ch 52	82-vlasov.md	992	S_A	set	XOPEN-24	P̊_A := g̊⁻¹dů_A, and let the *tube* 𝒯̊_A of S_A be the set of points of Ω on the integral cu
+Ch 52	82-vlasov.md	992	S_A	set	XOPEN-24	nts of Ω on the integral curves of P̊_A from S_A, each
+Ch 52	82-vlasov.md	1004	S_A	set	XOPEN-25	of ů's, and has supp q_A ∩ Σ_τ0 ⊂ int S_A (interior relative to Σ_τ0) for every A, has
+Ch 52	82-vlasov.md	1006	S_A	set	XOPEN-26	du_A future directed, on the tube 𝒯_A of int S_A for u_A (the points of Ω on the integral cur
+Ch 52	82-vlasov.md	1007	S_A	set	XOPEN-27	g⁻¹du_A from int S_A, each followed forward while it stays in Ω),
+Ch 52	82-vlasov.md	1013	S_A	set	XOPEN-28	of the compact set of the (x0, τ) with x0 ∈ S_A whose curve reaches Σ_τ inside Ω under the c
+Ch 52	82-vlasov.md	1024	S_A	function		P̃_A(Θ_A − Θ̊_A) = ζ′_A (S_A − P_A(Θ̊_A)),
+Ch 52	82-vlasov.md	1027	S_A	function		with S_A as in [[eq:class-aug3]]. Where ζ′_A = 1 thes
+Ch 52	82-vlasov.md	1027	S_A	function		), (Aug3) with ζ_A = 1, and (Aug4); and ζ′_A S_A is
+Ch 52	82-vlasov.md	1029	S_A	function		first right side vanishes at ů; P̊_A(Θ̊_A) = S_A(ů) by [[eq:class-raychaudhuri]], since Ric(g
+Ch 52	82-vlasov.md	1047	S_A	set	XOPEN-29	compact set supp q_A ∩ Σ_τ0, inside that of S_A. The integral curves of P̃_A from S_A stay
+Ch 52	82-vlasov.md	1047	S_A	set	XOPEN-29	hat of S_A. The integral curves of P̃_A from S_A stay
+Ch 52	82-vlasov.md	1048	S_A	set	XOPEN-30	within C ε of those of P̊̃_A from S_A, as in Step 3, and these trace 𝒯̊_A, on whic
+Ch 52	82-vlasov.md	1049	S_A	set	XOPEN-31	tube of S_A for P̃_A lies in the interior of {ζ′_A = 1},
+Ch 52	82-vlasov.md	1055	S_A	function		P̃_A(δΘ_A) = ζ′_A (S_A(U) − S_A(ů) − (P_A − P̊_A)(Θ̊_A)),
+Ch 52	82-vlasov.md	1055	S_A	function		P̃_A(δΘ_A) = ζ′_A (S_A(U) − S_A(ů) − (P_A − P̊_A)(Θ̊_A)),
+Ch 52	82-vlasov.md	1063	S_A	set	XOPEN-32	of Ω on the integral curves of P̃_A from int S_A, each
+Ch 52	82-vlasov.md	1066	S_A	set	XOPEN-33	of int S_A. By (ii) it lies in the interior of {ζ′_A =
+Ch 52	82-vlasov.md	1070	S_A	set	XOPEN-34	t by the integral curve of P_A from x0 ∈ int S_A:
+Ch 52	82-vlasov.md	1075	S_A	set	XOPEN-35	future directed, and 𝒯_A is the tube of int S_A for u_A. Let S′_A be compact with supp q_A ∩
+Ch 52	82-vlasov.md	1075	S′_A	set	XOPEN-54	and 𝒯_A is the tube of int S_A for u_A. Let S′_A be compact with supp q_A ∩ Σ_τ0 ⊂
+Ch 52	82-vlasov.md	1076	S_A	set	XOPEN-36	int S′_A and S′_A ⊂ int S_A, and 𝒯′_A ⊂ 𝒯_A its tube; it contains supp q
+Ch 52	82-vlasov.md	1076	S′_A	set	XOPEN-55	int S′_A and S′_A ⊂ int S_A, and 𝒯′_A ⊂ 𝒯_A its tube;
+Ch 52	82-vlasov.md	1076	S′_A	set	XOPEN-55	int S′_A and S′_A ⊂ int S_A, and 𝒯′_A ⊂ 𝒯_A its tube; it conta
+Ch 52	82-vlasov.md	1148	S_A	set	XOPEN-37	_A) := (u_(α_A), (2π/n) q(·, α_A)), the sets S_A := S_(α_A), whose tubes 𝒯̊_A = D_(α_A)(S) li
+Ch 52	82-vlasov.md	1181	S_A	set	XOPEN-38	) ≥ c/2 and dF(P̃_A) ≥ c′/2, and the tube of S_A inside
+Ch 52	82-vlasov.md	1195	S_A	set	XOPEN-39	from S_A stay within C 𝒩 of those of P̊̃_A, which tra
+Ch 52	82-vlasov.md	1196	S_A	set	XOPEN-40	/4 of D_(α_A)(S), so for ε small the tube of S_A for P̃_A lies in the interior
+Ch 52	82-vlasov.md	1247	S_A	set	XOPEN-41	5), the integral curves of the P̃_A from the S_A stay within C (d(D) + C_k n^(−k)) of the tub
+Ch 52	82-vlasov.md	1263	S_A	set	XOPEN-42	⊗ du_A. Put ℓ_A := g0⁻¹du_A. For each A let S_A ⊂ Σ_τ0 ∩ Ω be a compact invariant set with
+Ch 52	82-vlasov.md	1264	S_A	set	XOPEN-43	supp F_A ∩ Σ_τ0 ⊂ int S_A (interior relative to Σ_τ0), let 𝒱_A be the
+Ch 52	82-vlasov.md	1264	S_A	set	XOPEN-43	or relative to Σ_τ0), let 𝒱_A be the tube of S_A for u_A and 𝒯_A ⊂ 𝒱_A that of
+Ch 52	82-vlasov.md	1295	S_A	set	XOPEN-44	off 𝒯_A, a compact subset of the tube of int S_A, which is relatively open in Ω and lies in 𝒱
+Ch 52	82-vlasov.md	1366	S_A	set	XOPEN-45	and vanishing off the tube of int S_A, independent of λ, and apply Sobolev's inequ
+Ch 52	82-vlasov.md	1504	S_A	set	XOPEN-46	S_A := S″_(α_A) and F_A := q_A^(1/2), and (i)–(i
+Ch 52	82-vlasov.md	2040	S_A	set	XOPEN-47	[[eq:omega]], let g0, u_A, F_A and S_A (A = 1, …, n) be as in the setting of [[sec:
+Ch 52	82-vlasov.md	2044	S_𝔨	set	XOPEN-60	S_𝔨 := Σ_τ0 ∩ Ω, so that 𝒱_𝔨 = Ω. Assume (i) for
+Ch 52	82-vlasov.md	2126	S_in	set	XOPEN-58	{R = a} = ∅, and let η, S_in, S_out, the tubes 𝒯̊_in := {v_start − η ≤ v
+Ch 52	82-vlasov.md	2126	S_out	set	XOPEN-58	{R = a} = ∅, and let η, S_in, S_out, the tubes 𝒯̊_in := {v_start − η ≤ v ≤ v_end
+Ch 52	82-vlasov.md	2203	S_A	set	XOPEN-48	ery family, Step 3 with the tube of T_(τ0,U)(S_A), which
+Ch 52	82-vlasov.md	2204	S_A	set	XOPEN-48	is that of S_A here, T_(τ0,U) being the identity by (2), an
+Ch 52	82-vlasov.md	2241	S_A	set	XOPEN-49	the supports is supp q_A ∩ Σ_τ0 ∩ Ω₂ ⊂ S_A (the last paragraph of [[def:class-adapted]]
+Ch 52	82-vlasov.md	2242	S_in	set	XOPEN-59	dial densities are those of g0, supported in S_in and S_out, and the density of
+Ch 52	82-vlasov.md	2242	S_out	set	XOPEN-59	ities are those of g0, supported in S_in and S_out, and the density of
+Ch 52	82-vlasov.md	2243	S_A	set	XOPEN-50	each label lies in its set S_A := S_(α_A), in which supp F lies, off the ax
+Ch 52	82-vlasov.md	2314	S_A	set	XOPEN-51	s densities satisfy supp q_A ∩ Σ_τ0 ∩ Ω₂^𝔡 ⊂ S_A, the radial
+Ch 52	82-vlasov.md	2380	S_A	set	XOPEN-52	proof of [[thm:vlasov]], with the sets S_A := S″_(α_A) of that proof and u_A extended o
+Ch 52	82-vlasov.md	2382	S_𝔨	set	XOPEN-61	δ/2 from the axes for n large. For the pair, S_𝔨 :=
+Ch 53	83-localised-data.md	332	S_A	set	XOPEN-53	is supp q_A ∩ Σ′_L ⊂ S_A for every A. It holds: outside 𝒫_G the densi
+Ch 53	83-localised-data.md	1322	S_A	function		eikonals −v and −u of Ĝ gives P̂_A(Θ̂_A) − S_A(Û) = −E(P̂_A, P̂_A); and (Aug4) is the conse
+Ch 53	83-localised-data.md	2919	S_A	function		P_A(Θ_A) = (1 − ψ_ax) S_A + ψ_ax S_A^ax,
+Ch 53	83-localised-data.md	2922	S_A	function		A ∈ {in, out}, with S_A of (Aug3), κ_A⊥ := κ_A1 near axis 2 and κ_A⊥
+Ch 53	83-localised-data.md	2963	S_A	function		(1 − ψ_ax) S_A(Û) + ψ_ax S_A^ax(Û) = −|∇²v|²_Ĝ − T̂(P̂_A, P
+Ch 53	83-localised-data.md	3031	S_A	function		ht side of [[eq:class-raychaudhuri]] is both S_A and S_A^ax with
+Ch 53	83-localised-data.md	3090	S_A	function		q:class-x]] and [[prop:class-axis]] (d) both S_A and S_A^ax equal −|∇²u_A|² − T(P_A, P_A) at
+Ch 53	83-localised-data.md	3572	S_A	function		P_A(Θ_A) = (1 − ψ_♮) S_A + ψ_♮ S_A^ax,
+Ch 53	83-localised-data.md	3574	S_A	function		with S_A of (Aug3) and S_A^ax of [[eq:loc-axis-closur
+Ch 53	83-localised-data.md	4492	S_A	function		g3) is P_A(Θ_A) = S_A^♮, S_A^♮ := (1 − χ_ax) S_A + χ_ax S_A^ax, with S_A of
+Ch 53	83-localised-data.md	4492	S_A	function		S_A^♮ := (1 − χ_ax) S_A + χ_ax S_A^ax, with S_A of
+Ch 53	83-localised-data.md	4512	S_A	function		S_A(Û) = S_A^ax(Û) wherever both are defined and
+Ch 53	83-localised-data.md	4581	S_A	function		S_A(U′) = S_A^ax(U′) there, the leaves of U′ bei

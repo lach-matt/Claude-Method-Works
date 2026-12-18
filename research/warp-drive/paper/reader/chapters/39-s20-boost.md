@@ -148,12 +148,12 @@ increase C_B, so on a ball of radius at most 1/(2C_B), |B(b) − I| ≤ 1/2, the
 B(b)⁻¹ = Σ_(n≥0)(I − B(b))^n converges, and |B(b)⁻¹| ≤ Σ_(n≥0) 2^(−n) = 2. ∎
 
 **Lemma {#lem:s20-injective}** (The states at b are determined on 𝒦_0.) Let 𝒦_0 and C_f be those of [[lem:s20-rows]]
-and c := (2C_f)⁻¹. Then
+and c_f := (2C_f)⁻¹. Then
 
-    sup_(𝒦_0)|ġ_b(ḃ) + h_b(S)| ≥ c|(ḃ, S)|,        in particular        sup_(𝒦_0)|h_b(S)| ≥ c|S|,
+    sup_(𝒦_0)|ġ_b(ḃ) + h_b(S)| ≥ c_f|(ḃ, S)|,        in particular        sup_(𝒦_0)|h_b(S)| ≥ c_f|S|,
 
 for all b ∈ ℬ̄_*, ḃ ∈ 𝔟_ℂ and S ∈ 𝒮_(1,ℂ). So (ḃ, S) ↦ ġ_b(ḃ) + h_b(S) and S ↦ h_b(S) are injective, uniformly in
-b, and h_b(Ṡ) determines Ṡ, with |Ṡ| ≤ c⁻¹ sup_(𝒦_0)|h_b(Ṡ)|.
+b, and h_b(Ṡ) determines Ṡ, with |Ṡ| ≤ c_f⁻¹ sup_(𝒦_0)|h_b(Ṡ)|.
 
 *Proof.* By [[eq:s20-rows]], (ḃ, S) = B(b)⁻¹r(ġ_b(ḃ) + h_b(S)), so by [[lem:s20-rows]] |(ḃ, S)|
 ≤ 2|r(ġ_b(ḃ) + h_b(S))| ≤ 2C_f sup_(𝒦_0)|ġ_b(ḃ) + h_b(S)|. The second bound is the case ḃ = 0. ∎
@@ -398,7 +398,8 @@ state is χ^H_K h^(≤1)_b(S) ([[def:iii-h-2-1]]), and G_2(0)(S) = Ψ(0, ·)h_b(
 ι⁺-weight ℓ′_+ := min(3/2, α^♯_+) − 4ε and K⁺-weight α_K − 2 (Steps 1–3; u_I is supported near ℐ⁺). Near ℐ⁺,
 χ^H_K = 0, so Lũ = f there, and [[prop:iii-i1-2-1]] with ℓ_+ := min(ℓ′_+, min Re ℰ_+ − ε) gives the ℐ⁺-data
 (⟨ℰ^C_I⟩, ℓ_I). Its hypotheses hold: ℓ_+ ∉ Re π_1ℰ_+, and lowering the a priori weight is free;
-3/2 < ℓ_I < min(a_I + 1/2, ℓ_I^max) by [[eq:iii-i2-5-1]]; ℓ_+ < min(ℓ_I, a_+ + min Re ℰ_+); and ℓ_+ lies below
+3/2 < ℓ_I < min(a_I + 1/2, ℓ_I^max) and ℓ_I ∉ 3/2 + σ_Υ by [[eq:iii-i2-5-1]];
+ℓ_+ < min(ℓ_I, a_+ + min Re ℰ_+); and ℓ_+ lies below
 min Re ℰ_+, so that (ℰ_+, ℓ_+) is the weight ℓ_+, and below min Re ℰ^tot_I = 3/2. As α^♯_+ ≥ min(α_+, 3/2) − ε and
 ε is arbitrary, [[eq:iii-i3-2-1]] holds for every β_+ < min(α_+, 3/2, min Re ℰ_+); Ṡ does not depend on these
 choices, being determined by u.
@@ -1069,9 +1070,9 @@ H^(∞,(ℰ^tot_(ι⁺,ℐ)+2,ℓ_I+1),λ_0+2+ℰ^ι_ind+(0,k),λ_0+ℓ_K(λ_0)�
 definition in [[thm:iii-g2-4-2]], ℰ^gr_K(λ_0) contains the index set of a_s1 ∼ t_*^(−λ_0+1) ([[eq:iii-g2-4-2]]); the
 others are that of a_v1 ∼ t_*^(−λ_0) and λ_0 − μ + j, j ≥ 0, for the roots μ ∈ 𝒲(ℓ_K(λ_0)), which have
 −ℓ_K(λ_0) < Re μ ≤ 0 ([[sec:iii-g2-1]]). As ℓ_K(λ_0) < 1, −1 ∉ 𝒲(ℓ_K(λ_0)), so S^(−1)_1 = 0, the a_s1 and a_v1 terms
-are absent, and the least exponent is in fact ≥ Re λ_0; the bound suffices. (If at a rotating b an a_v1 term is
-present, the bottom of its v1 tower is a_v1 h_(b,v1), with h_(b,v1) ∈ 𝒜³ stationary ([[prop:iii-d2-3-1]]), of
-K⁺-weight Re λ_0 − ε ≥ Re λ_0 − 1; so the bound holds at every b ∈ ℬ̄_*.) So u_(λ_0) has the K⁺-weight
+are absent, and the least exponent is in fact ≥ Re λ_0; the bound suffices. (Were an a_v1 term
+present, the bottom of its v1 tower would be a_v1 h_(b,v1), with h_(b,v1) ∈ 𝒜³ stationary ([[prop:iii-d2-3-1]]), of
+K⁺-weight Re λ_0 − ε ≥ Re λ_0 − 1; so the bound would hold at every b ∈ ℬ̄_* as well.) So u_(λ_0) has the K⁺-weight
 min(Re λ_0 − 1, ℓ_K(λ_0)) − ε > 0 > α_K − 2 for ε < c_K − 2, and the error has the K⁺-weight
 Re λ_0 + ℓ_K(λ_0) − ε = c_K − ε > 2 > α_K.
 
@@ -1230,7 +1231,7 @@ and for 0 < |σ| ≤ c
 
     L̃_b(σ)⁻¹(0, e) = (w_e, 0, 0) − L̃_b(σ)⁻¹(L̂_b(σ)w_e, 0, 0),
 
-whose 𝔟- and 𝒮_1-components are O(|σ|^(1−ε)) and whose first component lies in H^(∞,(3/2−ε,1−ε,0))_b, uniformly
+whose 𝔟- and 𝒮_1-components are O(|σ|^(1−ε)) and whose first component lies in H^(∞,(3/2−ε,1−ε,−ε))_b, uniformly
 for |e| ≤ 1 and b ∈ ℬ̄_*, for every ε > 0.
 
 *Proof.* χ_zf = 1 on supp f*_j for |σ| ≤ c ([[sec:iii-i3-1]]), so r(w_e) = r(ġ_b(e′_1) + h_b(e′_2)) = B(b)e′ = e by
@@ -1241,7 +1242,7 @@ kernel of L_0, so L̂_b(σ)w_e = [L_0, χ_zf](ġ_b(e′_1) + h_b(e′_2)) + (L̂
 in H^(∞,(∞,4−ε,γ))_b for γ < 1 ([[lem:iii-i3-1-1]] (b) and [[lem:iii-i3-1-2]] (a), with a = 2 − ε), with norms bounded
 uniformly for |e| ≤ 1 and b ∈ ℬ̄_*. [[lem:iii-i2-4-2]] with β_scf := 3/2 − ε, β_zf := 1 − 2ε and β_tf := 1 − ε
 (α + 2 = ε ∈ (0, 1)), whose constants are uniform in b ([[prop:iii-i2-5-1-b]]), gives the claim; w_e itself has the
-zf-weight 0 and the tf-weight 2 − ε. ∎
+zf-weight −ε for every ε > 0 ([[lem:iii-i3-1-1]] (a), j = 0) and the tf-weight 2 − ε. ∎
 
 At σ = 0 the identity reads L̃_b(0)⁻¹(0, e) = (ġ_b(e′_1) + h_b(e′_2), 0, 0), e′ = B(b)⁻¹e: row data are answered by
 the nullspace, with no column. At b₀, B(b₀) = I and e′ = e.
@@ -1266,7 +1267,7 @@ so |σ|^(α−3)(1 − Ψ)h_b(S′) is |σ|^(α−2) times O(r⁻²) near zf. At
 ### Extraction of the parameters {#sec:iii-i6-2}
 
 **Proposition {#prop:iii-i6-2-1}** (Extraction of the parameters; [Hin26, Proposition 11.34] in dimension 4 + 1.) Let
-b ∈ ℬ̄_*, α_K ∈ (2, min(a_K, 2 + ε_ind, 5/2)), with ε_ind that of [[prop:iii-g4-5-1]], and let
+b ∈ ℬ̄_*, α_K ∈ (2, min(a_K, 2 + ε_Υ, 5/2)), with ε_Υ the gain at tf of [[prop:iii-g4-5-1]], and let
 f ∈ ⋂_(ε>0) H^(∞,(⟨ℰ^C_I+1⟩′,ℓ_I+1),4−ε,α_K)_b(Ω_*; S²T*)^(•,−) be real, with Ṡ(f) = 0 ([[prop:iii-i4-4-1]] (1)).
 Then the forward solution of Lu = f is
 
@@ -1277,7 +1278,7 @@ for every β_+ < min(3/2, min Re ℰ_+), with ḃ, Ṡ^(0)_1 and ũ depending co
 K⁺, as α_K − 2 > 0.
 
 [Hin26, (11.117)] has a third term χ_K h^(≤4)_(b,s1)(Ṡ^((0,1))_1 log t_*), the logarithmic centre-of-mass motion,
-the ι⁺-weight 1 − ε, and α_K ∈ (2, 2 + ε_K) with ε_K < ε_ind. The cap 5/2 here is used only in Steps 1–2, through
+the ι⁺-weight 1 − ε, and α_K ∈ (2, 2 + ε_K) with ε_K < ε_ind. The cap 5/2 here is used in Steps 1–2, through
 c_K < λ_♯ + 1. [Hin26, (11.116)] also has a second class f_2 with the ι⁺-index set ℰ̃_+ + 2; in dimension 4 + 1 the
 terms of that kind have ι⁺-order 4, so one class suffices, as in [[prop:iii-i5-2-1]].
 
@@ -1344,9 +1345,9 @@ g̃ ∈ H^(∞,(5/2−ε,2−ε,((0,0),α_K−2)))_b, with zf-coefficient F_1. I
 and every ε + j, j ∈ ℕ₀, off the set of the −μ, which is real and discrete), gives û_3^± = χ_zf u_b + χ^♯_tf ũ in
 H^(∞,(3/2−2ε,−ε,−1−ε))_b with
 
-    f̂_4 := g̃ − L̂_b(σ)û_3 ∈ H^(∞,(5/2−ε,2+ε_ind−2ε,((0,0),α_K−2)))_b,                                  {#eq:iii-i6-2-5}
+    f̂_4 := g̃ − L̂_b(σ)û_3 ∈ H^(∞,(5/2−ε,2+ε_Υ−2ε,((0,0),α_K−2)))_b,                                  {#eq:iii-i6-2-5}
 
-with zf-coefficients F_4^± ∈ H^(∞,2+ε_ind−2ε)_b(X), possibly different for the two signs. In u_b
+with zf-coefficients F_4^± ∈ H^(∞,2+ε_Υ−2ε)_b(X), possibly different for the two signs. In u_b
 ([[eq:iii-g4-5-2]]) the term h^(≤3)_(b,s1)(σ, |σ|^(α−3)S′(σ)), S′ := S^(−1)_1, is the only one of zf-weight below
 α − 2; the others carry |σ|^(α−2) or |σ|^(α−2−μ), μ ≤ 0. With Σ_3 := −σ²|σ|^(α−3)S′ of [[lem:iii-i6-1-4]] put
 
@@ -1357,17 +1358,17 @@ zf, and the difference in [[lem:iii-i6-1-4]] has the zf-weight α − 2), and r(
 [[eq:iii-i6-1-2]] and the factor |σ|^(α−2) of the other terms of u_b). Σ_3 = O(|σ|^(1−ε)).
 
 *Step 3.3* (the sub-leading zero energy piece; [Hin26, Step 4]). [[prop:iii-h-3-2]] at the weight with
-α + 2 = ε_ind − 2ε ∈ (0, 1) (ε < ½ε_ind) gives (û_4, b̂_4, Ŝ_4)^± := L̃_b(0)⁻¹(F_4^±, 0, 0), with
-û_4 ∈ H^(∞,ε_ind−2ε)_b(X). As in Step 3.1 (with [[lem:iii-i3-1-1]] and [[lem:iii-i3-1-2]] (a), (b) there, for the
+α + 2 = ε_Υ − 2ε ∈ (0, 1) (ε < ½ε_Υ) gives (û_4, b̂_4, Ŝ_4)^± := L̃_b(0)⁻¹(F_4^±, 0, 0), with
+û_4 ∈ H^(∞,ε_Υ−2ε)_b(X). As in Step 3.1 (with [[lem:iii-i3-1-1]] and [[lem:iii-i3-1-2]] (a), (b) there, for the
 zf-weight γ < 1 and the columns (N, 3 − ε, 1 − ε)),
 
-    f̂_5 := f̂_4 − L̂_b(σ)(χ_zf û_4) − f̂_(b̂_4)(σ) − f̂_(Ŝ_4)(σ) ∈ H^(∞,(5/2−ε,2+ε_ind−2ε,α_K−2))_b,    {#eq:iii-i6-2-7}
+    f̂_5 := f̂_4 − L̂_b(σ)(χ_zf û_4) − f̂_(b̂_4)(σ) − f̂_(Ŝ_4)(σ) ∈ H^(∞,(5/2−ε,2+ε_Υ−2ε,α_K−2))_b,    {#eq:iii-i6-2-7}
 
 the zf-coefficient cancelling by the choice of (û_4, b̂_4, Ŝ_4), and r(χ_zf û_4) = r(û_4) = 0.
 
-*Step 3.4* (the rest; [Hin26, Step 5]). [[lem:iii-i2-4-2]] with β_scf := 3/2 − 2ε, β_tf := ε_ind − 2ε,
-β_zf := α_K − 2 and α + 2 := β_tf − β_zf ∈ (0, 1) (α_K − 2 < ε_ind − 2ε for ε small) gives (û_5, b̂_5, Ŝ_5) :=
-L̃_b(σ)⁻¹(f̂_5, 0, 0) with û_5 ∈ H^(∞,(3/2−3ε,ε_ind−2ε,α_K−2))_b and b̂_5, Ŝ_5 ∈ H^(∞,α_K−2)_b(±(0, c], |dσ/σ|).
+*Step 3.4* (the rest; [Hin26, Step 5]). [[lem:iii-i2-4-2]] with β_scf := 3/2 − 2ε, β_tf := ε_Υ − 2ε,
+β_zf := α_K − 2 and α + 2 := β_tf − β_zf ∈ (0, 1) (α_K − 2 < ε_Υ − 2ε for ε small) gives (û_5, b̂_5, Ŝ_5) :=
+L̃_b(σ)⁻¹(f̂_5, 0, 0) with û_5 ∈ H^(∞,(3/2−3ε,ε_Υ−2ε,α_K−2))_b and b̂_5, Ŝ_5 ∈ H^(∞,α_K−2)_b(±(0, c], |dσ/σ|).
 
 *Step 3.5* (assembly). For 0 < ±σ ≤ c let (U_r, B_r, Σ_r) := L̃_b(σ)⁻¹(0, σr(û′_3)). Then
 
@@ -1391,9 +1392,9 @@ The row term is bounded by [[lem:iii-i6-1-3]] at b. Let E_1, …, E_11 be the ba
 
 and the coefficients e_k(σ) are O(|σ|^(1−ε)) with σ∂_σ-regularity, as r(û′_3) = O(|σ|^(−ε)) (Step 3.2). For each k,
 [[lem:iii-i6-1-3]] with e = E_k (so e′ = B(b)⁻¹E_k, |e′| ≤ 2 by [[lem:s20-rows]]) bounds the 𝔟- and 𝒮_1-components of
-L̃_b(σ)⁻¹(0, E_k) by O(|σ|^(1−ε)) and puts its first component in H^(∞,(3/2−ε,1−ε,0))_b, uniformly in b ∈ ℬ̄_*. So
+L̃_b(σ)⁻¹(0, E_k) by O(|σ|^(1−ε)) and puts its first component in H^(∞,(3/2−ε,1−ε,−ε))_b, uniformly in b ∈ ℬ̄_*. So
 B_r, Σ_r = O(|σ|^(1−ε)) · O(|σ|^(1−ε)) = O(|σ|^(2−2ε)), and, multiplication by e_k(σ) adding 1 − ε to the tf- and
-zf-weights (|σ| = ρ_tf ρ_zf), U_r ∈ H^(∞,(3/2−ε,2−2ε,1−ε))_b ⊂ H^(∞,(3/2−ε,2−2ε,1−2ε))_b, uniformly in b ∈ ℬ̄_*.
+zf-weights (|σ| = ρ_tf ρ_zf), U_r ∈ H^(∞,(3/2−ε,2−2ε,1−2ε))_b, uniformly in b ∈ ℬ̄_*.
 
 Consequently, with all weights for ε small,
 
@@ -1468,4 +1469,5 @@ O(|σ|^(1−ε)), and [[lem:iii-i6-1-3]] shows that the remaining row data are a
 inverse of the matrix B(b) of the rows on the states, with columns O(|σ|^(1−ε)). The identification [[eq:iii-i6-2-8]]
 needs every piece in 𝒳_σ; the conormal piece of [[prop:iii-g4-5-1]]'s solution lies in it for an order family lowered
 near R_out, a radial set where only an upper threshold applies, and the inverses on the two spaces agree, as the kernels
-do not depend on the order ([[lem:iii-i6-1-2]]). The range α_K − 2 < ε_ind is that of [Hin26].
+do not depend on the order ([[lem:iii-i6-1-2]]). The range α_K − 2 < ε_Υ is set by
+the gain ε_Υ at tf of [[prop:iii-g4-5-1]]; the gain of [Hin26, Proposition 9.35] is ε_ind.

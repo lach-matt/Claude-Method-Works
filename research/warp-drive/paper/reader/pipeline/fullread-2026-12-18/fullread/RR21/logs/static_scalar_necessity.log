@@ -1,0 +1,9 @@
+PASS separation: tt, tr, rr proportional to S; t-chi, r-chi to S'; angular = A S gamma + B DDS
+PASS trace-free angular equation is (-1/2) (F^a_a + 2F)
+t-chi: (-d1*m_0*r + d1*r**3 + m_0*ftr(r) + r**2*ftr(r))/(2*r**3)
+t-r  : kappa*ftr(r)/(2*r**2)
+after eliminating f_tr': kappa*ftr(r)/(2*r**2)
+PASS t-odd equations force f_tr = 0 wherever kappa/(2*r**2) != 0
+first-order equations among tt, rr, r-chi, trace: ['rchi']
+first-order equations after elimination: ['rchi', 'elim(tt,rr->trace)', 'elim(tt,trace->rr)', 'elim(rr,trace->tt)']
+PASS with f_tr = 0 and F^a_a = -2F, the rchi and elim(tt,rr->trace) equations are solved uniquely by the flow eq iii-f3-3-1, and every equation holds on it (symbolic kappa)

@@ -1,0 +1,42 @@
+2026-12-12T14:31:59Z start (12466 MB available): scripts/pilot.sh s1x 1 cpf2 1 0 10.2,7.35,0,4,1.7,11
+== 2026-12-12T14:31:59Z pilot s1x wpd v1 (1477e3e6) NAME cpf2 MMAX 1 IMAX 0 SPLIT 10.2,7.35,0,4,1.7,11 module fb70b41cc9df79489f84a386790cdbc2
+extra cpf2: 3 chunks written, 133.8 CPU-s
+[vm] ball      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/ball.py
+[vm] tmk       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/tmk.py
+[vm] bjet      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/bjet.py
+[vm] cells     /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/cells.py
+[vm] cells3    /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/cells3.py
+[vm] che       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/che.py
+[vm] letters   /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/letters.py
+[vm] cpl       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/cpl.py
+[vm] cpf       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/cpf.py
+[vm] cpfp      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/cpfp.py
+[vm] VmHWM 403600 kB, CPU 135.0 s
+addq rc 0
+level 0: 4096 cells, 1024 chunks, 2 complete and consistent
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/vm.py", line 14, in <module>
+    runpy.run_path(sys.argv[0], run_name='__main__')
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen runpy>", line 294, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpdp/wpd.py", line 1197, in <module>
+    elif a.cmd == 'verify': sys.exit(1 if cmd_verify(a) else 0)
+                                          ~~~~~~~~~~^^^
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpdp/wpd.py", line 904, in cmd_verify
+    Z = np.load(fn); ids = Z['id']; meta = json.loads(str(Z['meta']))
+                                                          ~^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/numpy/lib/_npyio_impl.py", line 243, in __getitem__
+    raise KeyError(f"{key} is not a file in the archive") from None
+KeyError: 'meta is not a file in the archive'
+[vm] ball      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpdp/code/eng/ball.py
+[vm] VmHWM 38392 kB, CPU 0.5 s
+verify rc 1
+{"run": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/runs/s1x_v1_cpf2", "name": "cpf2", "chunks": 3, "cells": 16, "leaves": 15, "interior": 1, "inf_values_interior": 6, "values": 192, "isotony": 96, "split_sub_boxes": {"1": 5, "4": 11}, "problems": [], "nprob": 0, "cpu_per_cell": [3.9113413470000005, 10.026268977, 8.1886329184375]}
+cpfcheck2 rc 0
+L00/c00234.cpf2.npz cpu/cell 8.8 interior [1, 0, 0, 0] mhere [0, 1, 1, 1] ns,nt [(1, 1), (2, 2), (2, 2), (2, 2)] F_0_0 ['81.7098', '19.6991', '19.1248', '18.9722'] F_0_0_raw ['81.7098', '19.6991', '19.1248', '18.9722']
+L00/c00494.cpf2.npz cpu/cell 3.9 interior [0, 0, 0, 0] mhere [1, 1, 1, 1] ns,nt [(1, 1), (1, 1), (1, 1), (1, 1)] F_0_0 ['94104', '21014.7', '13520.6', '9612.09'] F_0_0_raw ['94104', '21014.7', '13520.6', '9612.09']
+L01/c00000.cpf2.npz cpu/cell 10.0 interior [0, 0, 0, 0, 0, 0, 0, 0] mhere [1, 1, 1, 1, 1, 1, 1, 1] ns,nt [(1, 2), (1, 2), (1, 2), (1, 2), (2, 2), (2, 2), (2, 2), (2, 2)] F_0_0 ['15.0516', '16.9996', '15.2781', '17.2804', '14.2319', '15.9562', '14.3354', '16.0239'] F_0_0_raw ['15.0516', '16.9996', '15.2781', '17.2804', '14.2319', '15.9562', '14.3354', '16.0239']
+2026-12-12T14:35:04Z end rc=1
+pilot rc 1

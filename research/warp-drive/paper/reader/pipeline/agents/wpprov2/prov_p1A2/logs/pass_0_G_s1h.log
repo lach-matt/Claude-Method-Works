@@ -1,0 +1,5 @@
+start 2026-12-12T23:57:49Z avail 11688MB: python3 wpp_e2e.py ev/wppdump_s1_-2.0_mu1e-05_sb0.0003_x0.2.npz sg/sgdump_s1_-2.0_mu1e-05_t0.00561258_0.03_sb0.0003_th0.6875_x0.2_s1.npz 50
+G s1 used: 6979702996399571/302231454903657293676544 = 2.30939e-08 (0x1.8cc00bdbcf5d3p-26) from /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov2/prov_p1A2/out/pass_0/s1_h_demo.json [sha256 9413267ba0d19d40, id 588fda120eab5dc2, source h-run, H run 57ad86df85f0f6fa]; NOT equal to the dump's k_s1 0.00011636501258745998
+REFUSED G needs SLAB-G's dump at s1 6979702996399571/302231454903657293676544 (2.30939e-08): the sgdump has k_s1 0.00011636501258745998
+CPURUN rc 3 cpu_user 0.3 cpu_sys 0.1 wall 1.9 maxrss_MB 59
+end 2026-12-12T23:57:52Z rc 3

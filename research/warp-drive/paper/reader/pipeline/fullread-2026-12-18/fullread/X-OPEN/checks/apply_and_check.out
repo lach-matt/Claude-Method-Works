@@ -1,0 +1,45 @@
+# applied 61 patches
+$ python3 assemble.py --check
+labels 5511, computations cited 0, problems 0
+$ python3 lint.py --chapters
+chapters: 62 file(s), 5511 label(s) defined, 0 hit(s)
+
+# S_A left in Chapters 51-53 (each must be a base line classified as the function)
+ok  81:278 (base 278) (Aug3)   P_A(Θ_A) = ζ_A S_A + (1 − ζ_A) S̊_A,                                                       {#eq:class-aug3}
+ok  81:281 (base 281) with S_A := −(Θ_A − κ_A1 − κ_A2)² − κ_A1² − κ_A2² − Σ_B q_B g⁻¹(p_A, p_B)², the right side of
+ok  81:283 (base 283) [[eq:gauge]]), with its gauge vector D(g). ζ_A S_A is smooth, since ζ_A vanishes near the axes.
+ok  81:292 (base 292) side −|∇²u_A|², which holds ∂p_A; and S_A at an axis point, where κ_A2 is of the order of ∂p_A ([[prop:class-axis]] (b)).
+ok  81:319 (base 319) *Proof.* (a) S_A is a polynomial in Θ_A, κ_Ai, q_B and g⁻¹(p_A, p_B), and κ_Ai = g⁻¹(p_A, dψ_i) holds dψ_i = ½ d g(K_i,
+ok  81:1198 (base 1198) *Step 6 (δΘ_A).* Where ζ_A ≠ 0, ů satisfies [[eq:class-raychaudhuri]] ([[prop:class-structure]] (c)), so S_A(ů) =
+ok  81:1201 (base 1201) P_A(δΘ_A) = ζ_A (S_A(U) − S_A(ů)) − (P_A − P̊_A)(□_g̊ ů_A).
+ok  81:1203 (base 1203) On supp ζ_A, g(K_i, K_i) ≥ c δ², so S_A is a smooth function of (g, dg, p_B, Θ_A, q_B) there ([[prop:class-augmented]]
+ok  81:1204 (base 1204) (a)), and ∂^α(ζ_A (S_A(U) − S_A(ů))) is at most C(δ) (𝒩_k + 𝒩_k²) in L², the constant carrying a factor δ^(−1−j) from
+ok  81:2375 (base 2374) partition of unity in the slice joins S_A^ax near the axes to S_A of [[thm:class-stability-off-axes]] away from them, so
+ok  81:2406 (base 2405) S_A^ax near the axes for the families present there (Step 6) and ζ_A S_A away from them; the leaves are those of
+# 81: function lines with S_A^ax or S_A^♮ only, untouched: [2371, 2375, 2388, 2389, 2499]
+# 81-class-system.md: 16 changed block(s); 20 line(s) with 𝖲
+ok  82:1024 (base 1024) P̃_A(Θ_A − Θ̊_A) = ζ′_A (S_A − P_A(Θ̊_A)),                                                    {#eq:vlasov-localised}
+ok  82:1027 (base 1027) with S_A as in [[eq:class-aug3]]. Where ζ′_A = 1 these are (Aug2), (Aug3) with ζ_A = 1, and (Aug4); and ζ′_A S_A is
+ok  82:1029 (base 1029) so the first right side vanishes at ů; P̊_A(Θ̊_A) = S_A(ů) by [[eq:class-raychaudhuri]], since Ric(g̊)(P̊_A, P̊_A) =
+ok  82:1055 (base 1055) P̃_A(δΘ_A) = ζ′_A (S_A(U) − S_A(ů) − (P_A − P̊_A)(Θ̊_A)),
+# 82: function lines with S_A^ax or S_A^♮ only, untouched: []
+# 82-vlasov.md: 25 changed block(s); 35 line(s) with 𝖲
+ok  83:1322 (base 1322) eikonals −v and −u of Ĝ gives P̂_A(Θ̂_A) − S_A(Û) = −E(P̂_A, P̂_A); and (Aug4) is the conservation law, P̂_A(q̂_A) + Θ̂_A
+ok  83:2919 (base 2919) P_A(Θ_A) = (1 − ψ_ax) S_A + ψ_ax S_A^ax,
+ok  83:2922 (base 2922) A ∈ {in, out}, with S_A of (Aug3), κ_A⊥ := κ_A1 near axis 2 and κ_A⊥ := κ_A2 near axis 1, and σ_A[U] that of the slice
+ok  83:2963 (base 2963) (1 − ψ_ax) S_A(Û) + ψ_ax S_A^ax(Û) = −|∇²v|²_Ĝ − T̂(P̂_A, P̂_A), respectively with u, off the axes and by continuity at
+ok  83:3031 (base 3031) [[eq:class-x]] and [[prop:class-axis]] (d) the right side of [[eq:class-raychaudhuri]] is both S_A and S_A^ax with
+ok  83:3090 (base 3090) [[eq:class-x]] and [[prop:class-axis]] (d) both S_A and S_A^ax equal −|∇²u_A|² − T(P_A, P_A) at x, u_A the phase; by
+ok  83:3572 (base 3572) P_A(Θ_A) = (1 − ψ_♮) S_A + ψ_♮ S_A^ax,
+ok  83:3574 (base 3574) with S_A of (Aug3) and S_A^ax of [[eq:loc-axis-closure]], its sum running over all families, and σ_A[U](x) the planar
+ok  83:4492 (base 4492) [[sec:class-augmented]], and (Aug3) is P_A(Θ_A) = S_A^♮, S_A^♮ := (1 − χ_ax) S_A + χ_ax S_A^ax, with S_A of
+ok  83:4512 (base 4512) S_A(Û) = S_A^ax(Û) wherever both are defined and the residual of (Aug3) is −E(P̂_A, P̂_A); and (Aug4) is the conservation
+ok  83:4581 (base 4581) S_A(U′) = S_A^ax(U′) there, the leaves of U′ being the level sets of u_A. D solves [[eq:class-gauge-wave]] with B_g T =
+# 83: function lines with S_A^ax or S_A^♮ only, untouched: [2920, 4493]
+# 83-localised-data.md: 1 changed block(s); 1 line(s) with 𝖲
+
+# Chapter 53 lines 3300-4060 unchanged: True ; S_A there: [(3572, 'function'), (3574, 'function')]
+
+# symbols: 𝖲 (U+1D5B2) in base: 0; c_ext in base: 0
+
+RESULT: PASS

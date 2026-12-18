@@ -1,0 +1,38 @@
+[
+ {
+  "id": "RR32-n1",
+  "file": "46-s27-nonlinear.md",
+  "old": "(ii) V := t∂_t + r∂_r is future timelike for g on Ω_(1/2) ∩ {r ≥ R_V};",
+  "new": "(ii) V := t∂_t + r∂_r, with t := t_* + r as in [[sec:ii-b-7]], is future timelike for g on Ω_(1/2) ∩ {r ≥ R_V};"
+ },
+ {
+  "id": "RR32-n2",
+  "file": "46-s27-nonlinear.md",
+  "old": "The first component is defined on Ω_* ∩ {t^♭_* ≤ T̂ + 2} ⊂ 𝒟_(−S,−S⁰), and extended by 0.",
+  "new": "The first component is defined on Ω_* ∩ {t^♭_* ≤ T̂ + 2} ⊂ 𝒟_(−S,−S⁰), and extended by 0; the inclusion\nholds for |S| + |S⁰| small, as t_IVP ≥ t_* ≥ t^♭_* ≥ 1 on Ω_* and t_IVP ≥ 1 + r/4 for r ≥ R_6 ([[eq:s27-f]]),\nwhile φ_(−S,−S⁰) moves t_IVP by at most C(|S| + |S⁰|)r, and not at all on {r ≤ 5R₁}\n([[lem:s27-boost-move]])."
+ },
+ {
+  "id": "RR32-n3",
+  "file": "46-s27-nonlinear.md",
+  "old": "*The two time functions.* Put F(r) := t_IVP − t_* = ψ(r) − ψ_IVP(r). By [[lem:iii-b-3-7]] (b), ψ_IVP = ψ on [r_♭, 5R₁]\nand 0 ≤ ψ_IVP′ ≤ ψ′ beyond, so F ≥ 0, F′ ≥ 0 and F = 0 on [r_♭, 5R₁]; so t_* ≤ t_IVP. For r ≥ R_5 := max(R₃, 3R₁),",
+  "new": "*The two time functions.* Put F(r) := t_IVP − t_* = ψ(r) − ψ_IVP(r). By [[lem:iii-b-3-7]] (b) and its proof,\nψ_IVP = ψ on [r_♭, 5R₁] and 0 ≤ ψ_IVP′ ≤ ψ′ beyond, so F ≥ 0, F′ ≥ 0 and F = 0 on [r_♭, 5R₁]; so t_* ≤ t_IVP.\nFor r ≥ R_5 := max(R₃, 3R₁),"
+ },
+ {
+  "id": "RR32-n3",
+  "file": "46-s27-nonlinear.md",
+  "old": "⊃ supp V(S_w) ([[lem:iii-b-3-7]] (b); ψ′ = 1 − 8m₀|x|⁻² there)",
+  "new": "⊃ supp V(S_w) ([[lem:iii-b-3-7]] (b) and its proof; ψ′ = 1 − 8m₀|x|⁻² there)"
+ },
+ {
+  "id": "RR32-n3",
+  "file": "46-s27-nonlinear.md",
+  "old": "Ω_(ext,r_1) to the past of the first and to the future of the second. For g_(b₀), dt_IVP is past timelike\n([[lem:iii-b-3-7]] (b)), so Σ^IVP is spacelike, and {t_IVP = −ν} is spacelike (after [[prop:iii-k-1-2]]); on the",
+  "new": "Ω_(ext,r_1) to the past of the first and to the future of the second. For g_(b₀), dt_IVP is timelike\n([[lem:iii-b-3-7]] (b)), and past timelike by continuity, as it equals dt_* on {r ≤ 5R₁} ([[lem:ii-b-1-1]]);\nso Σ^IVP is spacelike, and {t_IVP = −ν} is spacelike (after [[prop:iii-k-1-2]]); on the"
+ },
+ {
+  "id": "RR32-n4",
+  "file": "46-s27-nonlinear.md",
+  "old": "≤ C|S⁰|r(q) + C|S|r(p) ≤ C′(|S| + |S⁰|)r(p);",
+  "new": "≤ C|S⁰|r(q) + C|S|r(p) ≤ C(1 + C)(|S| + |S⁰|)r(p);"
+ }
+]

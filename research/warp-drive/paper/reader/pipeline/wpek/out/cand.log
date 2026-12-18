@@ -1,0 +1,23 @@
+1A R1             pts    811 rows   17842 knots [24, 37] kap 0.01/0.01 | node lam 0.998783 | Phi ends 9.2741 + 9.4130 = 18.6871 | a_i strict loc.min 6 | cpu 0.8 (rays 0.0) VmHWM 238
+1A V              pts   3213 rows   70686 knots [24, 37] kap 0.01/0.01 | node lam 0.995660 | Phi ends 9.1829 + 9.5939 = 18.7767 | a_i strict loc.min 3 | cpu 30.6 (rays 29.2) VmHWM 285
+1A L4             pts  12527 rows  275594 knots [24, 37] kap 0.01/0.01 | node lam 0.996507 | Phi ends 9.1073 + 9.6513 = 18.7586 | a_i strict loc.min 3 | cpu 117.6 (rays 113.0) VmHWM 620
+1A V              pts   3213 rows   70686 knots [24, 37] kap 0.01/0.01 | node lam 0.995660 | Phi ends 9.1829 + 9.5939 = 18.7767 | a_i strict loc.min 3 | cpu 30.8 (rays 29.2) VmHWM 286
+1A L4             pts  12527 rows  275594 knots [24, 37] kap 0.01/0.01 | node lam 0.996507 | Phi ends 9.1073 + 9.6513 = 18.7586 | a_i strict loc.min 3 | cpu 123.7 (rays 119.1) VmHWM 621
+1A VL4            pts  15740 rows  346280 knots [24, 37] kap 0.01/0.01 | node lam 0.995566 | Phi ends 9.1884 + 9.5892 = 18.7775 | a_i strict loc.min 3 | cpu 12.4 (rays 0.0) VmHWM 829
+1A V@1.01         pts   3213 rows   70686 knots [24, 37] kap 0.01/0.01 | node lam 0.985802 | Phi ends 9.2747 + 9.6898 = 18.9645 | a_i strict loc.min 3 | cpu 1.4 (rays 0.0) VmHWM 829
+1A VL4@1.01       pts  15740 rows  346280 knots [24, 37] kap 0.01/0.01 | node lam 0.985708 | Phi ends 9.2802 + 9.6851 = 18.9653 | a_i strict loc.min 3 | cpu 14.5 (rays 0.0) VmHWM 829
+1A VL4+ch0.05     pts  15740 rows  346315 knots [24, 37] kap 0.01/0.01 | node lam 0.995739 | Phi ends 9.3433 + 9.6790 = 19.0224 | a_i strict loc.min 1 | cpu 13.2 (rays 0.0) VmHWM 886
+1A V~kc           pts   7109 rows  156398 knots [47, 70] kap 0.01/0.01 | node lam 0.995758 | Phi ends 9.0755 + 9.5282 = 18.6036 | a_i strict loc.min 4 | cpu 72.7 (rays 68.1) VmHWM 886
+1A VL4~kc         pts  19636 rows  431992 knots [47, 70] kap 0.01/0.01 | node lam 0.995724 | Phi ends 9.0791 + 9.5258 = 18.6049 | a_i strict loc.min 4 | cpu 23.1 (rays 0.0) VmHWM 1071
+1A VL4!o          pts  15740 rows  362020 knots [24, 37] kap 0.01/0.01 | node lam 1.088059 | Phi ends 8.1063 + 8.9274 = 17.0337 | a_i strict loc.min 2 | cpu 15.8 (rays 0.0) VmHWM 868
+1A VL4~kc!o       pts  19636 rows  451628 knots [47, 70] kap 0.01/0.01 | node lam 1.086268 | Phi ends 8.0484 + 8.8276 = 16.8759 | a_i strict loc.min 3 | cpu 20.6 (rays 0.0) VmHWM 1074
+1A V!o            pts   3213 rows   73899 knots [24, 37] kap 0.01/0.01 | node lam 1.087667 | Phi ends 8.1057 + 8.9274 = 17.0331 | a_i strict loc.min 2 | cpu 2.4 (rays 0.0) VmHWM 1074
+1A V~kc!t         pts   7109 rows  149289 knots [47, 70] kap 0.01/0.01 | node lam 1.022446 | Phi ends 8.7009 + 9.2460 = 17.9469 | a_i strict loc.min 4 | cpu 117.7 (rays 114.1) VmHWM 416
+   kelley r0 rows 149289 | LP bound 17.94688 | max lam at the points 1.025779, 1022 > 1
+   kelley r1 rows 150311 | LP bound 18.05383 | max lam at the points 1.003969, 324 > 1
+   kelley r2 rows 150635 | LP bound 18.05933 | max lam at the points 1.000190, 177 > 1
+   kelley negative control: rates x 0.999000 (objective 0.999 x bound): max lam 1.001191, 572 points > 1 (PASS)
+1A V~kc!k         pts   7109 rows  150635 knots [47, 70] kap 0.01/0.01 | node lam 1.000059 | Phi ends 8.7732 + 9.2861 = 18.0593 | a_i strict loc.min 4 | cpu 45.0 (rays 0.0) VmHWM 436
+2A VL4~kc         pts  19636 rows  431992 knots [47, 70] kap 0.01/0.01 | node lam 0.993844 | Phi ends 7.2823 + 8.1362 = 15.4185 | a_i strict loc.min 3 | cpu 196.0 (rays 178.7) VmHWM 1055
+1S V~kc           pts  13031 rows  286682 knots [88, 70] kap 0.01/0.01 | node lam 0.991232 | Phi ends 19.7762 + 16.8355 = 36.6118 | a_i strict loc.min 5 | cpu 130.6 (rays 113.2) VmHWM 762
+2S V~kc           pts  13031 rows  286682 knots [88, 70] kap 0.01/0.01 | node lam 0.996900 | Phi ends 13.3119 + 13.2270 = 26.5389 | a_i strict loc.min 8 | cpu 137.2 (rays 110.3) VmHWM 761

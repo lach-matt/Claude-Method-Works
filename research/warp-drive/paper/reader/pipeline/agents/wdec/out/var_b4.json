@@ -1,0 +1,44 @@
+[
+ {
+  "tag": "z0cb",
+  "sw": {
+   "QTOP": 32,
+   "QLEV": 3,
+   "QTOL": 0.002,
+   "QMAX": 14,
+   "COVER": "o2cov_s1_A_base.npz",
+   "O2": "cov",
+   "ZETA1": "zeta1_ev_lJ.npz",
+   "SEL1": "own",
+   "SEL0": "pi1",
+   "CANDS": "fine",
+   "ZETA0": "zeta0_t1e-06.npz",
+   "YF": "1e-06"
+  },
+  "nodes": true,
+  "ref_steps": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "tag": "o2s1s0r",
+  "sw": {
+   "QTOP": 32,
+   "QLEV": 3,
+   "QTOL": 0.002,
+   "QMAX": 14,
+   "O2": "cov",
+   "SEL1": "own",
+   "SEL0": "pi1",
+   "CANDS": "fine"
+  },
+  "nodes": true,
+  "ref_steps": [
+   1,
+   1,
+   1
+  ]
+ }
+]

@@ -1,0 +1,314 @@
+=== python3 supbb.py 2 S 2 16 8 8 0.05 2600 --hot 64  (10:32:57)
+cover 1024 cells 604s; upper quantiles {"DDZmax": [0.5250088307563724, 1.6467281275110652, 6.988625423885447, 24.187669675545184, 79.67977219761238], "zp": [10.830167253379221, 11.840543820674663, 23.166396402011273, 71.26474800905454, 222.7427632618752], "Rcal": [0.32660638068193504, 2.020033408442595, 13.999323328206385, 94.09403601222745, 462.4328561475968], "C1": [0.1443020775307625, 1.0120993181821822, 7.270771341900286, 49.610523892224066, 310.1578829448764], "rsharp": [0.7975148388946328, 5.0525145792615795, 35.37990190263208, 236.15891112492585, 1235.02359524007], "HS": [0.17890029168284424, 1.1885202532926793, 7.987752940398742, 50.93815135480272, 284.3237240544457], "DDT": [0.04609179757639976, 0.26496555854804565, 1.7467614771546551, 8.674741406091334, 30.45494041800968]}
+level 0: 1024 cells (1024 computed), hot 605; DDZmax [15.661, 79.68] zp [40.374, 222.74] Rcal [9.1004, 462.43] C1 [9.2611, 310.16] rsharp [27.462, 1235] HS [17.944, 284.32] DDT [4.6557, 30.455]; 619s
+level 1: 1434 cells (1498 computed), hot 1005; DDZmax [15.661, 41.243] zp [40.374, 109.06] Rcal [9.1004, 124.8] C1 [9.2611, 80.548] rsharp [27.462, 324.25] HS [17.944, 75.845] DDT [4.6557, 13.796]; 969s
+level 2: 1868 cells (1996 computed), hot 1289; DDZmax [16.971, 27.84] zp [42.853, 74.512] Rcal [9.4791, 77.307] C1 [9.3847, 48.517] rsharp [28.343, 200.74] HS [18.379, 46.29] DDT [5.2492, 8.8881]; 1284s
+level 3: 2288 cells (2480 computed), hot 1349; DDZmax [16.971, 27.347] zp [42.853, 66.829] Rcal [9.4791, 55.388] C1 [9.3847, 35.31] rsharp [28.343, 146.09] HS [18.379, 32.593] DDT [5.2492, 7.879]; 1611s
+RESULT sup over D^kappa (seed 2, S): DDZmax in [16.9707, 27.3468] zp in [42.8529, 66.8287] Rcal in [9.47914, 55.3884] C1 in [9.38468, 35.3096] rsharp in [28.343, 146.086] HS in [18.3791, 32.5934] DDT in [5.2492, 7.87903]
+=== exit 0 (10:59:50)
+=== python3 val_o2d.py 1  (10:59:50)
+{
+ "seed": 1,
+ "DZ2_below_lower": [
+  {
+   "point": [
+    -0.14142858982086182,
+    0.20340001583099365,
+    -0.9994999766349792
+   ],
+   "DZ2_program": 1.0278812603009844,
+   "DDZmax": [
+    1.0407864729790655,
+    1.0407864729843554
+   ],
+   "in_DA": true,
+   "in_Dstar": true
+  },
+  {
+   "point": [
+    0.7071428298950195,
+    -0.19440001249313354,
+    0.9800000190734863
+   ],
+   "DZ2_program": 2.0361622406338338,
+   "DDZmax": [
+    2.3519123604793934,
+    2.351912360497308
+   ],
+   "in_DA": false,
+   "in_Dstar": true
+  },
+  {
+   "point": [
+    0.7071428298950195,
+    -0.19440001249313354,
+    0.9994999766349792
+   ],
+   "DZ2_program": 1.78538954649335,
+   "DDZmax": [
+    2.371128687548835,
+    2.371128687564567
+   ],
+   "in_DA": false,
+   "in_Dstar": true
+  }
+ ],
+ "DZmax_lower_above_DZ1": [
+  {
+   "point": [
+    0.7071428298950195,
+    0.20340001583099365,
+    -0.800000011920929
+   ],
+   "lower": 2.2011216147650794,
+   "upper": 2.2011216147752326,
+   "in_DA": false,
+   "in_Dstar": true
+  },
+  {
+   "point": [
+    0.9900000095367432,
+    0.20340001583099365,
+    -0.9994999766349792
+   ],
+   "lower": 2.2831791211564245,
+   "upper": 2.283179121164503,
+   "in_DA": false,
+   "in_Dstar": false
+  },
+  {
+   "point": [
+    0.9900000095367432,
+    0.20340001583099365,
+    -0.9800000190734863
+   ],
+   "lower": 2.28048373803513,
+   "upper": 2.280483738044635,
+   "in_DA": false,
+   "in_Dstar": false
+  },
+  {
+   "point": [
+    0.9900000095367432,
+    0.20340001583099365,
+    -0.800000011920929
+   ],
+   "lower": 2.320989794642651,
+   "upper": 2.3209897946584337,
+   "in_DA": false,
+   "in_Dstar": false
+  },
+  {
+   "point": [
+    0.9900000095367432,
+    0.20340001583099365,
+    -0.5
+   ],
+   "lower": 2.292251091272172,
+   "upper": 2.292251091295325,
+   "in_DA": false,
+   "in_Dstar": false
+  }
+ ],
+ "n_in_DA": 200,
+ "n_in_Dstar": 360
+}
+=== exit 0 (11:02:52)
+=== python3 val_o2d.py 2  (11:02:52)
+{
+ "seed": 2,
+ "DZ2_below_lower": [],
+ "DZmax_lower_above_DZ1": [
+  {
+   "point": [
+    -0.4242857098579407,
+    -0.19440001249313354,
+    0.9800000190734863
+   ],
+   "lower": 1.809784807666949,
+   "upper": 1.809784807670304,
+   "in_DA": true,
+   "in_Dstar": true
+  },
+  {
+   "point": [
+    -0.4242857098579407,
+    -0.19440001249313354,
+    0.9994999766349792
+   ],
+   "lower": 1.8148608456678634,
+   "upper": 1.814860845671231,
+   "in_DA": true,
+   "in_Dstar": true
+  },
+  {
+   "point": [
+    -0.14142858982086182,
+    -0.19440001249313354,
+    0.800000011920929
+   ],
+   "lower": 1.7951421860361332,
+   "upper": 1.7951421860394636,
+   "in_DA": true,
+   "in_Dstar": true
+  },
+  {
+   "point": [
+    -0.14142858982086182,
+    -0.19440001249313354,
+    0.9800000190734863
+   ],
+   "lower": 1.8711647763515165,
+   "upper": 1.8711647763549681,
+   "in_DA": true,
+   "in_Dstar": true
+  },
+  {
+   "point": [
+    -0.14142858982086182,
+    -0.19440001249313354,
+    0.9994999766349792
+   ],
+   "lower": 1.8787459511614257,
+   "upper": 1.8787459511648927,
+   "in_DA": true,
+   "in_Dstar": true
+  },
+  {
+   "point": [
+    0.14142858982086182,
+    -0.19440001249313354,
+    0.800000011920929
+   ],
+   "lower": 1.8085703674228037,
+   "upper": 1.8085703674261766,
+   "in_DA": false,
+   "in_Dstar": true
+  },
+  {
+   "point": [
+    0.14142858982086182,
+    -0.19440001249313354,
+    0.9800000190734863
+   ],
+   "lower": 1.918230554470603,
+   "upper": 1.9182305544741376,
+   "in_DA": false,
+   "in_Dstar": true
+  },
+  {
+   "point": [
+    0.14142858982086182,
+    -0.19440001249313354,
+    0.9994999766349792
+   ],
+   "lower": 1.930225578632223,
+   "upper": 1.9302255786357791,
+   "in_DA": false,
+   "in_Dstar": true
+  },
+  {
+   "point": [
+    0.4242857098579407,
+    -0.19440001249313354,
+    0.800000011920929
+   ],
+   "lower": 1.7987596498879785,
+   "upper": 1.79875964989139,
+   "in_DA": false,
+   "in_Dstar": true
+  },
+  {
+   "point": [
+    0.4242857098579407,
+    -0.19440001249313354,
+    0.9800000190734863
+   ],
+   "lower": 1.946176140832138,
+   "upper": 1.9461761408357472,
+   "in_DA": false,
+   "in_Dstar": true
+  },
+  {
+   "point": [
+    0.4242857098579407,
+    -0.19440001249313354,
+    0.9994999766349792
+   ],
+   "lower": 1.9638806634199544,
+   "upper": 1.963880663423593,
+   "in_DA": false,
+   "in_Dstar": true
+  },
+  {
+   "point": [
+    0.7071428298950195,
+    -0.19440001249313354,
+    0.9800000190734863
+   ],
+   "lower": 1.9529401857520297,
+   "upper": 1.9529401857556554,
+   "in_DA": false,
+   "in_Dstar": true
+  },
+  {
+   "point": [
+    0.7071428298950195,
+    -0.19440001249313354,
+    0.9994999766349792
+   ],
+   "lower": 1.976337237324267,
+   "upper": 1.9763372373279295,
+   "in_DA": false,
+   "in_Dstar": true
+  },
+  {
+   "point": [
+    0.9900000095367432,
+    -0.19440001249313354,
+    0.9800000190734863
+   ],
+   "lower": 1.9435793110990491,
+   "upper": 1.943579311103639,
+   "in_DA": false,
+   "in_Dstar": false
+  },
+  {
+   "point": [
+    0.9900000095367432,
+    -0.19440001249313354,
+    0.9994999766349792
+   ],
+   "lower": 1.9721098598289584,
+   "upper": 1.9721098598336049,
+   "in_DA": false,
+   "in_Dstar": false
+  }
+ ],
+ "n_in_DA": 200,
+ "n_in_Dstar": 360
+}
+=== exit 0 (11:05:41)
+=== python3 bnbW3.py 2 S 3e-06 Pi 8 8 8 0.02 1 --face 64,32,8 --nref 12 --maxcells 60000 --maxbb 4000 --sflat 3e-4 --rule C --Z0 6.7 --y0h 0.003 --tab sup_s2_S_o2.npz  (11:05:41)
+rates (FLOAT placeholder): levelN_s2_34567_-1.1.json, mu 3e-06; phi_max/2 = 14.4245 (exact Phi of these rates, rounded up)
+C_(E,0)(y)^2 in [7.957733407543e-05, 7.957759444628e-05], C_(E,0)(y^h)^2 in [1.308547328817e-04, 1.308549978069e-04] (y0 = 1.111111e+11, y1 = 3.333333e+05, y0h = 3.333333e+08); 0s
+cover: 16024 cells, jets + tier2 + terms 195s; If max 0.2176, Ih max 0.2176; branch B (f) on 100.0% of cells; u0 (upper) min/median/max 2.05/3.56/7.06
+face tables: 169 candidate forms x (f, h), 256 slabs x 128 thresholds, 32s; 21 forms selected
+  refine 0: 16024 cells, 2 hot pieces, 1 hot cells, best piece bound exp(9.3796); 4s
+  refine 1: 16027 cells, 2 hot pieces, 3 hot cells, best piece bound exp(9.3573); 9s
+  refine 2: 16038 cells, 2 hot pieces, 5 hot cells, best piece bound exp(9.3205); 15s
+  refine 3: 16055 cells, 2 hot pieces, 6 hot cells, best piece bound exp(9.2999); 20s
+  refine 4: 16077 cells, 2 hot pieces, 15 hot cells, best piece bound exp(9.2800); 26s
+  refine 5: 16136 cells, 2 hot pieces, 44 hot cells, best piece bound exp(9.2602); 35s
+  refine 6: 16306 cells, 2 hot pieces, 117 hot cells, best piece bound exp(9.2479); 47s
+  refine 7: 16901 cells, 2 hot pieces, 427 hot cells, best piece bound exp(9.2435); 61s
+  refine 8: 19288 cells, 2 hot pieces, 2286 hot cells, best piece bound exp(9.2415); 103s
+  refine 9: 33288 cells, 2 hot pieces, 15044 hot cells, best piece bound exp(9.2402); 317s
+  refined face tables: 33288 cover cells, 321s
+Pi face tables (C_1^Pi n = 1 and Gamma at u0): 33288 cover cells, s_u = 256, 552s; status FLOAT
+level 0: 512 cells (512 computed), W in [5.457264e+08, inf] (gap inf), 512 hot; 1131s
+stop: 4096 cells to compute exceed --maxbb 4000 (the upper bound stands as proved)
+top-cell terms: CSf inf CSh_g1 inf C1 inf C1G inf krec inf entry inf Krecr_p inf z1u_p 26.12 z2u_p 36.23 rsharp_p 19.57
+RESULT W_s2_S_mu3e-06_Pi_CZ6.7_y0.003_r12_G_a1.0_w1e-6 [W FLOAT: formed from FLOAT providers]: sup over D^kappa in [5.457264e+08, inf] (gap inf), NOT complete; entry: FLOAT: entry (1 - x^Pi_q)^-1 max(g1 C_S^(h,Pi), C_S^(f,Pi), C_1^Pi, k_rec^Pi); letter-free parts PROVED for the stated choices (PROVED for the stated choices: C_P^(0,Pi) = max(g1 C_S^(h,Pi), C_S^(f,Pi)), forms constant per face (per-piece choice of 169 candidates), u0 rule C (Z0 = 6.7), y0h = 0.003 mu^-2; (1 - x^Pi_q)^-1 NOT included; face tables refined adaptively (33288 cover cells); u1 rule s_u = 256, u = u0(p), h = 2e-4, lookup sup_s2_S_o2.npz); providers: s1 FLOAT (RIG-LIE §4 cap (s1 = cap iff a proved k3^Xi < K*; no proved k3^Xi)), xpsi FLOAT (G0x's x^z at its s1 (RIG-LIE §4 table), standing for x^psi <= x^z), xpsiq FLOAT (G0x's x^z at its s1, standing for x^psi_q), alphaA FLOAT (stand-in constant 1 (no estimate held)), varpi FLOAT (stand-in constant 1e-06 for varpi' = 6 rho1'^2 + 36 rho2'^2 (Lambda_1, Lambda_2 not held)); rates: FLOAT placeholder
+=== exit 0 (11:24:34)
+=== queue done

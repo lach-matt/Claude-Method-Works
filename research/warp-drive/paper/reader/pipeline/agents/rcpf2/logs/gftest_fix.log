@@ -1,0 +1,51 @@
+2026-12-12T16:49:45Z start (12550 MB available): bash /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rcpf2/scripts/gftest.sh
+== /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpdp/wpd.py (wpdp_wpd_1477e3e6) config.json c870dad1
+extra cpf2: 1 chunks written, 6.8 CPU-s
+[vm] VmHWM 121536 kB, CPU 7.1 s
+addq rc 0; config.json f90d4d5d; extras ['cpf2', 'cpf3', 'cpfm0']
+c00100.cpf2.npz
+c00100.cpf2.npz.sha256
+{"run": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rcpf2/runs/tB2b_gf_fix_wpdp_wpd_1477e3e6", "name": "cpf2", "chunks": 1, "cells": 2, "leaves": 2, "interior": 0, "inf_values_interior": 0, "values": 12, "isotony": 0, "split_sub_boxes": {"1": 2}, "wpd": ["1477e3e67e2d9cec31da0fd2adf4995b"], "gf_md5": ["None"], "problems": [], "nprob": 0, "cpu_per_cell": [3.3360760835, 3.3360760835, 3.3360760835]}
+cpfcheck2 rc 0
+L00/c00100.cpf2.npz n 2 cpu/cell 3.3 interior [0, 0] mhere [0, 0] nsntnx [(1, 1, 1), (1, 1, 1)] wpd 22505157197357.0
+   F_0_0 ['55.0598', '42.3676'] raw ['55.0598', '42.3676'] F_1_0 - meta keys ['background', 'chunk_sha256', 'module_md5', 'name', 'version']
+meta {"version": 1, "name": "cpf2", "module_md5": "c097ac5a65143d1109d0bce12a11d4bf", "background": "prod:7e3031563bce9558462c30329dfc332f3e24cb2069d0ca8a9807a4ffc3f0884f", "chunk_sha256": "ddbf8c2d1b5208f3aee98eb3c4fee2eb883e18f53b5a5863731880e86d8c230d"}
+{'F_0_p_raw': [1.1896323346150142, 0.8761260918429997], 'F_0_p': [1.1896323346150142, 0.8761260918429997], 'F_0_m_raw': [3.64847368438073, 3.3844930429803712], 'F_0_m': [3.64847368438073, 3.3844930429803712], 'F_0_par_raw': [5.400377189843913, 4.849905677390055], 'F_0_par': [5.400377189843913, 4.849905677390055], 'F_0_0_raw': [55.05983675991915, 42.36755130327845], 'F_0_0': [55.05983675991915, 42.36755130327845], 'FD_0_raw': [8.155529102935995, 7.109661742076701], 'FD_0': [8.155529102935995, 7.109661742076701]}
+== /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rcpf2/gf/wpd.py (gf_wpd_15288c29) config.json c870dad1
+extra cpf2: 1 chunks written, 6.0 CPU-s
+[vm] VmHWM 121152 kB, CPU 6.3 s
+addq rc 0; config.json f90d4d5d; extras ['cpf2', 'cpf3', 'cpfm0']
+c00100.cpf2.npz
+c00100.cpf2.npz.sha256
+{"run": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rcpf2/runs/tB2b_gf_fix_gf_wpd_15288c29", "name": "cpf2", "chunks": 1, "cells": 2, "leaves": 2, "interior": 0, "inf_values_interior": 0, "values": 12, "isotony": 0, "split_sub_boxes": {"1": 2}, "wpd": ["15288c29076a7b9c0b2d9ab6a8e4c9fb"], "gf_md5": ["1e5294a6cd539fb42718318bf71e1f88"], "problems": [], "nprob": 0, "cpu_per_cell": [2.9319740074999996, 2.9319740074999996, 2.9319740074999996]}
+cpfcheck2 rc 0
+L00/c00100.cpf2.npz n 2 cpu/cell 2.9 interior [0, 0] mhere [0, 0] nsntnx [(1, 1, 1), (1, 1, 1)] wpd 23263894374250.0
+   F_0_0 ['55.0598', '42.3676'] raw ['55.0598', '42.3676'] F_1_0 - meta keys ['background', 'chunk_sha256', 'gf_md5', 'module_md5', 'name', 'version']
+meta {"version": 1, "name": "cpf2", "module_md5": "c097ac5a65143d1109d0bce12a11d4bf", "gf_md5": "1e5294a6cd539fb42718318bf71e1f88", "background": "prod:7e3031563bce9558462c30329dfc332f3e24cb2069d0ca8a9807a4ffc3f0884f", "chunk_sha256": "ddbf8c2d1b5208f3aee98eb3c4fee2eb883e18f53b5a5863731880e86d8c230d"}
+{'F_0_p_raw': [1.189632334614998, 0.8761260918429797], 'F_0_p': [1.189632334614998, 0.8761260918429797], 'F_0_m_raw': [3.6484736843807095, 3.3844930429803517], 'F_0_m': [3.6484736843807095, 3.3844930429803517], 'F_0_par_raw': [5.400377189843884, 4.849905677390021], 'F_0_par': [5.400377189843884, 4.849905677390021], 'F_0_0_raw': [55.05983675991833, 42.36755130327739], 'F_0_0': [55.05983675991833, 42.36755130327739], 'FD_0_raw': [8.155529102935935, 7.109661742076637], 'FD_0': [8.155529102935935, 7.109661742076637]}
+== /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rcpf2/gf4/wpd.py (gf4_wpd_042da6c7) config.json c870dad1
+extra cpf2: 1 chunks written, 6.8 CPU-s
+[vm] VmHWM 121608 kB, CPU 7.2 s
+addq rc 0; config.json f90d4d5d; extras ['cpf2', 'cpf3', 'cpfm0']
+c00100.cpf2.npz
+c00100.cpf2.npz.sha256
+{"run": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rcpf2/runs/tB2b_gf_fix_gf4_wpd_042da6c7", "name": "cpf2", "chunks": 1, "cells": 2, "leaves": 2, "interior": 0, "inf_values_interior": 0, "values": 12, "isotony": 0, "split_sub_boxes": {"1": 2}, "wpd": ["042da6c7cdcf7400e995ce37e05b01c0"], "gf_md5": ["1e5294a6cd539fb42718318bf71e1f88"], "problems": [], "nprob": 0, "cpu_per_cell": [3.3351647669999998, 3.3351647669999998, 3.3351647669999998]}
+cpfcheck2 rc 0
+L00/c00100.cpf2.npz n 2 cpu/cell 3.3 interior [0, 0] mhere [0, 0] nsntnx [(1, 1, 1), (1, 1, 1)] wpd 4594118151631.0
+   F_0_0 ['55.0598', '42.3676'] raw ['55.0598', '42.3676'] F_1_0 - meta keys ['background', 'chunk_sha256', 'gf_md5', 'module_md5', 'name', 'version']
+meta {"version": 1, "name": "cpf2", "module_md5": "c097ac5a65143d1109d0bce12a11d4bf", "gf_md5": "1e5294a6cd539fb42718318bf71e1f88", "background": "prod:7e3031563bce9558462c30329dfc332f3e24cb2069d0ca8a9807a4ffc3f0884f", "chunk_sha256": "ddbf8c2d1b5208f3aee98eb3c4fee2eb883e18f53b5a5863731880e86d8c230d"}
+{'F_0_p_raw': [1.189632334614998, 0.8761260918429797], 'F_0_p': [1.189632334614998, 0.8761260918429797], 'F_0_m_raw': [3.6484736843807095, 3.3844930429803517], 'F_0_m': [3.6484736843807095, 3.3844930429803517], 'F_0_par_raw': [5.400377189843884, 4.849905677390021], 'F_0_par': [5.400377189843884, 4.849905677390021], 'F_0_0_raw': [55.05983675991833, 42.36755130327739], 'F_0_0': [55.05983675991833, 42.36755130327739], 'FD_0_raw': [8.155529102935935, 7.109661742076637], 'FD_0': [8.155529102935935, 7.109661742076637]}
+== /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rcpf2/gf/wpd_v1_gf.py (gf_wpd_v1_gf_15288c29) config.json c870dad1
+extra cpf2: 1 chunks written, 6.6 CPU-s
+[vm] VmHWM 121908 kB, CPU 7.0 s
+addq rc 0; config.json f90d4d5d; extras ['cpf2', 'cpf3', 'cpfm0']
+c00100.cpf2.npz
+c00100.cpf2.npz.sha256
+{"run": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rcpf2/runs/tB2b_gf_fix_gf_wpd_v1_gf_15288c29", "name": "cpf2", "chunks": 1, "cells": 2, "leaves": 2, "interior": 0, "inf_values_interior": 0, "values": 12, "isotony": 0, "split_sub_boxes": {"1": 2}, "wpd": ["15288c29076a7b9c0b2d9ab6a8e4c9fb"], "gf_md5": ["1e5294a6cd539fb42718318bf71e1f88"], "problems": [], "nprob": 0, "cpu_per_cell": [3.238523269, 3.238523269, 3.238523269]}
+cpfcheck2 rc 0
+L00/c00100.cpf2.npz n 2 cpu/cell 3.2 interior [0, 0] mhere [0, 0] nsntnx [(1, 1, 1), (1, 1, 1)] wpd 23263894374250.0
+   F_0_0 ['55.0598', '42.3676'] raw ['55.0598', '42.3676'] F_1_0 - meta keys ['background', 'chunk_sha256', 'gf_md5', 'module_md5', 'name', 'version']
+meta {"version": 1, "name": "cpf2", "module_md5": "c097ac5a65143d1109d0bce12a11d4bf", "gf_md5": "1e5294a6cd539fb42718318bf71e1f88", "background": "prod:7e3031563bce9558462c30329dfc332f3e24cb2069d0ca8a9807a4ffc3f0884f", "chunk_sha256": "ddbf8c2d1b5208f3aee98eb3c4fee2eb883e18f53b5a5863731880e86d8c230d"}
+{'F_0_p_raw': [1.189632334614998, 0.8761260918429797], 'F_0_p': [1.189632334614998, 0.8761260918429797], 'F_0_m_raw': [3.6484736843807095, 3.3844930429803517], 'F_0_m': [3.6484736843807095, 3.3844930429803517], 'F_0_par_raw': [5.400377189843884, 4.849905677390021], 'F_0_par': [5.400377189843884, 4.849905677390021], 'F_0_0_raw': [55.05983675991833, 42.36755130327739], 'F_0_0': [55.05983675991833, 42.36755130327739], 'FD_0_raw': [8.155529102935935, 7.109661742076637], 'FD_0': [8.155529102935935, 7.109661742076637]}
+JOB cpu_s 29.2 maxrss_kB 121908 rc 0
+2026-12-12T16:50:21Z end rc=0

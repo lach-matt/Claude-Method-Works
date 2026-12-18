@@ -1,0 +1,44 @@
+[
+ {
+  "id": "RR52-m1",
+  "file": "84-equality-layer.md",
+  "old": "𝒮_m and q_m are at most C ε_(i+2m)(v)² by (F2) and the induction hypothesis; ⟨T̂ ĝ_(m+1)⟩ = ⟨(T̂ − T̂_0) ĝ_(m+1)⟩ is at\nmost C ε_(i+2m)(v)² through its coefficients W, χ, μ − μ0 and (a), while its coefficients m_1, φ_1 give, at m = 1,",
+  "new": "𝒮_m and q_m are at most C ε_(i+2m+1)(v)² by (F2) and the induction hypothesis (a mean of an earlier stage may carry\ntwo derivatives, as in the term of 𝒴_m proportional to m_1^(ab) ∂_a ∂_b m_(m−1)); ⟨T̂ ĝ_(m+1)⟩ = ⟨(T̂ − T̂_0) ĝ_(m+1)⟩\nis at most C ε_(i+2m+1)(v)² through its coefficients W, χ, μ − μ0 and (a), while its coefficients m_1, φ_1 give, at\nm = 1,"
+ },
+ {
+  "id": "RR52-m2",
+  "file": "84-equality-layer.md",
+  "old": "So θ⁺_λ has at most one zero, with the signs stated. Nothing in this uses r_q < √μ. (b) is [[prop:eq-seed-region]]: on\nΩ ∩ {v ≤ v_s}, g_λ = g0. (c) With d_h := √μ − r_q ∈ [0, √μ], the identity",
+  "new": "So θ⁺_λ has at most one zero, with the signs stated; and θ⁻_λ ≤ −3/r + C_θ λ < 0 on the columns, by the bound after\n[[eq:theta-plus-close]] and λ ≤ λ_H, so the spheres on which θ⁺_λ < 0 are trapped. Nothing in this uses r_q < √μ.\n(b) is [[prop:eq-seed-region]]: on Ω ∩ {v ≤ v_s}, g_λ = g0. (c) With d_h := √μ − r_q ∈ [0, √μ], the identity"
+ },
+ {
+  "id": "RR52-n1",
+  "file": "84-equality-layer.md",
+  "old": "c_θ |r − √μ| on the column, as (r + √μ)/r ≥ 1. (a) θ⁺_λ ≥ c_θ (r − √μ) − C_θ λ > 0 for r > √μ + C_h λ, and θ⁺_λ ≤\n−c_θ (√μ − r) + C_θ λ < 0 for r < √μ − C_h λ. Near √μ, ∂_r θ⁺_0 = 3/μ at r = √μ, so ∂_r θ⁺_0 ≥ 3/(2μ(v_end)) on a fixed",
+  "new": "c_θ |r − √μ| on the column, strictly for r ≠ √μ, as (r + √μ)/r > 1. (a) θ⁺_λ > c_θ (r − √μ) − C_θ λ ≥ 0 for\nr ≥ √μ + C_h λ, and θ⁺_λ < −c_θ (√μ − r) + C_θ λ ≤ 0 for r ≤ √μ − C_h λ. Near √μ, ∂_r θ⁺_0 = 3/μ at r = √μ, so\n∂_r θ⁺_0 ≥ 3/(2μ(v_end)) on a fixed"
+ },
+ {
+  "id": "RR52-n2",
+  "file": "84-equality-layer.md",
+  "old": "itself) and on those with √μ(v) − r_q(v) ≥ C′ λ, a condition that fails only on a set of v whose width tends to 0 with\nλ; at most one zero, within C_h λ of √μ(v), everywhere.",
+  "new": "itself) and on those that reach across √μ(v) + C_h λ and have √μ(v) − r_q(v) ≥ C′ λ, the latter a condition that\nfails only on a set of v whose width tends to 0 with λ; at most one zero, within C_h λ of √μ(v), everywhere."
+ },
+ {
+  "id": "RR52-n3",
+  "file": "84-equality-layer.md",
+  "old": "**Lemma {#lem:layer-flat}** (Flat-edge bounds of the construction.) Let N ≥ 3, and let H_j (1 ≤ j ≤ N + 1) be the\nprofiles of [[def:layer-profiles]]. For every X ∈ Ω with v := v(X) ≤ v_♯ and every order i:",
+  "new": "**Lemma {#lem:layer-flat}** (Flat-edge bounds of the construction.) Let N ≥ K + 3, as [[prop:exact-correction]]\nrequires for (e), and let H_j (1 ≤ j ≤ N + 1) be the profiles of [[def:layer-profiles]]. For every X ∈ Ω with\nv := v(X) ≤ v_♯ and every order i:"
+ },
+ {
+  "id": "RR52-n4",
+  "file": "84-equality-layer.md",
+  "old": "− D(G(X, u/λ)) = −D(G(X, u/λ)) with invertible coefficient, where D(G(X, u/λ)) = λ^(N−1) [D^(N−1)] + O(λ^N) with\nprofiles weighted by (F2) ([[lem:gauge-hierarchy]]); and G(X, u/λ) − g_app is λ^(N+1) times profiles with an",
+  "new": "− D(G(X, u/λ)) = −D(G(X, u/λ)) with invertible coefficient, where D(G(X, u/λ)) = λ^(N−1) [D^(N−1)] + O(λ^N)\n([[lem:gauge-hierarchy]]), with profiles weighted as in the structural fact (F2) of [[sec:layer-flat]]; and\nG(X, u/λ) − g_app is λ^(N+1) times profiles with an"
+ },
+ {
+  "id": "RR52-n5",
+  "file": "84-equality-layer.md",
+  "old": "H² ⊂ L^∞ in dimension three [[thm:std-bh-embedding]]",
+  "new": "H² ⊂ L^∞ on the closed manifold [[thm:std-bh-manifold]]"
+ }
+]

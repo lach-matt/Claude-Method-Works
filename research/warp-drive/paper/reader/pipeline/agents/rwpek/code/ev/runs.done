@@ -1,0 +1,4 @@
+20:21:21 started 1 4 -2.0 q_dDK 1e-05 _B0 [TH=0.6875 TH2=0.03 SB=3e-4 SPL=0.99 EXTRA=WPE_PHI=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpek/code/r/phi_1A_V0.npz WPE_PHIMODE=tau] avail 11416 MB
+20:21:21 pid 8108 1 4 -2.0 q_dDK_B0
+20:27:05 end 1 4 -2.0 q_dDK_B0 rc 0 peakRSS_MB 1055
+20:27:05 chain done B0

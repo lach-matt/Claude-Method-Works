@@ -1,0 +1,29 @@
+OK   1 faithfulness: edge values and jets of orders 0..12 reproduced exactly, both scales, four generators
+   w1 (K meets S_c, short on both edges), eps_B = 1: 412 nonzero grid values; nonzero corner-box points outside the old set by quadrant: {'Q1': 110, 'Q3': 144, 'Q4': 99}
+   w2 (K on N_o only), eps_B = 1: 144 nonzero grid values, none in a corner box (corner not in K)
+   w3 (K on N_i only), eps_B = 1: 72 nonzero grid values, none in a corner box (corner not in K)
+   w4 (K meets S_c, longer on N_o), eps_B = 1: 500 nonzero grid values; nonzero corner-box points outside the old set by quadrant: {'Q1': 30, 'Q3': 144, 'Q4': 90}
+   w1 (K meets S_c, short on both edges), eps_B = 3/8: 440 nonzero grid values; nonzero corner-box points outside the old set by quadrant: {'Q1': 80, 'Q3': 144, 'Q4': 90}
+   w2 (K on N_o only), eps_B = 3/8: 384 nonzero grid values, none in a corner box (corner not in K)
+   w3 (K on N_i only), eps_B = 3/8: 192 nonzero grid values, none in a corner box (corner not in K)
+   w4 (K meets S_c, longer on N_o), eps_B = 3/8: 832 nonzero grid values; nonzero corner-box points outside the old set by quadrant: {'Q3': 144, 'Q4': 72}
+OK   2 repaired support claim: q_hat != 0 only in B_new (strips + corner box), at delta_e and at eta_A
+OK   3 NEGATIVE CONTROL (gap): q_hat != 0 in F outside the old set: 220 such grid points in Q1, 72 of them off the tube with q_hat < 0, e.g. w1 (K meets S_c, short on both edges), eps_B = 1: q_hat(2/9, 8/9) = -529868.7850; and the old set contains the segment of N_i from the corner point, outside K
+OK   4a perturbing the jets on N_o near v* changes f only at |u| < 2eps, v near v* (first clause, v >= 0): 0 violations
+OK   4b perturbing the jets on N_i near u* changes f only at |v| < 2eps, u near u* (second clause, u >= 0): 0 violations
+   corner jets perturbed, distinct scales: box points off the strips that change, by quadrant: {'Q1': 121, 'Q3': 121, 'Q4': 88}
+   corner jets perturbed, equal scales (CONTROL): box points off the strips that change, by quadrant: {'Q1': 121, 'Q3': 121}
+OK   4c corner jets enter Q1, Q3 and (distinct scales) Q4, never Q2; CONTROL: equal scales cancel them in Q4
+OK   4d at (u, v) = (-1/2, -1/2) the sum holds the corner jets only (third clause); the first clause needs v >= 0: change 6745.0000 from the corner jets alone
+   along (5/8 + t, 2t): q_hat(1/4 .. 3/4) = 321206.8187 .. -148326.6264; q at t = 3 (v = 6, off the tube): -713060.7902 for xi_A, -902830.7818 for xi_B
+OK   5a NEGATIVE CONTROL: with xi admissible for the old set, q != 0 off the tube, and q < 0 for another xi
+OK   5b with xi = 1 near B_new, q = 0 exactly along every characteristic from N \ K (94 start points): 0 nonzero; with xi = 1 on B_new only (not near it) 7 start points pick up the jump of the step that leaves B_new, a discretisation of a xi the text does not allow
+OK   6 eta_A from K', u_ring_A and the background alone serves every K inside K': eta_A = 99/400 (< delta_e = 1)
+OK   6b referee's B_A cap N inside K': the admissible eta shrinks with K (pair-dependent): eta from 0.2505 down to 0.000988
+OK   6c NEGATIVE CONTROL: the segment of length 2 delta_e leaves the crossing set
+OK   7 (delta_c - 2 eta)^2 >= 9 delta_c^2/16 for eta <= delta_c/8, equality only at delta_c/8; q_hat = 0 at the box corner
+OK   7b NEGATIVE CONTROL: eta = delta_c/8 + 1/1000 gives < 9/16
+OK   8 composition with RR49-m2: a box point of supp xi_A in P has rho_i < r_A and v < 0 although m2's condition holds: rho_i(x) = 0.0904 <= r_A = 0.1; psi_A must be 1 near x and 0 at x
+OK   8b the same clash for the old strip point (0, v < 0) over the corner (pre-existing)
+OK   8c CONTROL: with RW49-m1's condition the radius is below every rho_i of the box, and the clash is gone: r_A <= 0.0900
+ALL OK

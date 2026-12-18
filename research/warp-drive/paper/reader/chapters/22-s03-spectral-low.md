@@ -461,7 +461,8 @@ h-weighted L²(|dx|) pairings of [[sec:i-a-7-3]]. Split with χ_∂. For (1 − 
 Near ∂X, [[lem:i-c-2-5]] gives χ_∂u ∈ H_(b,α+2)^(s+1) and χ̃_∂v ∈ H_(b,−α)^(2−s); both sides of the formula are
 continuous in χ_∂u ∈ H_(b,α+2)^(s+1) for fixed v ([[lem:i-c-2-9]] (a), (d)), and for χ_∂u ∈ C_c^∞ the formula is the
 definition of P̂(0)^(*h)v as a distribution; [[lem:i-c-2-2]] (d) gives the density. *Cokernel*: an element of 𝒴_0^*
-annihilating the range annihilates P̂(0)C_c^∞(X̄°), so it solves P̂(0)^(*h)v = 0 and lies in 𝒳_0^*; conversely use
+annihilating the range annihilates P̂(0)φ for every φ ∈ C_c^∞(ℝ⁴)|_X̄, which lies in 𝒳_0, so by [[lem:i-a-6-1]] (d)
+it solves P̂(0)^(*h)v = 0 as a supported distribution and lies in 𝒳_0^*; conversely use
 Green's formula. ∎
 
 #### Proof of (2) {#sec:i-c-3-2}
@@ -759,7 +760,7 @@ as 1 + ℓ(ℓ + 2) = (ℓ + 1)². So u solves the equation if and only if Z sol
 ray {σ̂r̂ : r̂ > 0}, which lies in ℂ ∖ (−∞, 0] for θ ∈ [0, π); in particular f_1 and f_2 are solutions. The equation is
 of second order with smooth coefficients on (0, ∞), so its solutions form a two-dimensional space; f_1 and f_2 are
 independent because on the ray ph z = θ their leading terms e^(±iz) in [DLMF, (10.17.5)–(10.17.6)] are, e^(2iz) not
-tending to a constant. (b) The remainders after the first term in [DLMF, (10.17.5)–(10.17.6)] are O(|z|^(−3/2))
+tending to a constant ≠ 0. (b) The remainders after the first term in [DLMF, (10.17.5)–(10.17.6)] are O(|z|^(−3/2))
 uniformly in closed subsectors; e^(∓iz) z^(1/2) H_ν^(j)(z) is holomorphic on {|ph z| < π/2}, and for real x ≥ 1 the disc
 of radius x/2 about x lies in {|ph z| ≤ π/6}, so Cauchy's estimates give |x^k ∂_x^k(·)| ≤ C_k times the bound on the
 disc, for the remainder of the expansion as well as for each term. As (r̂∂_r̂)^k is a combination of the r̂^i∂^i, i ≤ k,
@@ -920,7 +921,7 @@ J ⊂ ℝ ∖ 0, then 𝗋_ς is admissible with weight α_+ for every σ_0 ∈ 
 𝗋 + α_+ < −½ + S̄ there, so is 𝗋_ς.
 
 (d) (*Orders.*) The norm increases with s, k and 𝗋. For η ∈ [0, 1]:
-(d1) ‖u‖_((s;k),(𝗋,l,q−η),ς) ≤ ‖u‖_((s;k),(𝗋,l,q),ς);
+(d1) ‖u‖_((s;k),(𝗋,l,q−η),ς) ≤ C‖u‖_((s;k),(𝗋,l,q),ς);
 (d2) if u is supported in {ρ ≥ ρ_*}, ‖u‖_((s;k),(𝗋,l,q−η),ς) ≤ C_(ρ_*) ς^η ‖u‖_((s;k),(𝗋,l,q),ς);
 (d3) if u is supported in {ρ ≤ Λς}, ‖u‖_((s;k),(𝗋,l,q),ς) ≤ C_Λ ‖u‖_((s;k),(𝗋,l,q−η),ς).
 
@@ -967,7 +968,8 @@ R_(σ_0,in) = {ξ = −2σ_0, η = 0} and R_out onto Σ^∂_(ςσ_0), R_(ςσ_0,
 the radial sets and quantities on ∂X.
 
 (d) Monotonicity in s, k, 𝗋 holds for each term. (d1): ς^(η−q) ≤ ς^(−q), and the order q − η − l at ztf is weaker
-than q − l. (d2) is (a). (d3): for ς < 1/(2R_∂Λ) the first term vanishes, and on {ρ̂ ≤ Λ}, ρ_ztf ≥ (1 + Λ)⁻¹.
+than q − l, up to the factor e^η that the term k = −1 of [[def:i-c-2-1]] can carry, as the support
+reaches r̂ = 2. (d2) is (a). (d3): for ς < 1/(2R_∂Λ) the first term vanishes, and on {ρ̂ ≤ Λ}, ρ_ztf ≥ (1 + Λ)⁻¹.
 
 (e) The first term and the part near ztf are norms of H^(s+k+m) on both sides. Near sctf it suffices, by induction, to
 take m = 1 and show H^((s;k+1),𝗋) ⊂ H^((s+1;k),𝗋) ([[sec:i-a-4-6]]) on ℝ⁴_x̂, which does not involve ς. Let

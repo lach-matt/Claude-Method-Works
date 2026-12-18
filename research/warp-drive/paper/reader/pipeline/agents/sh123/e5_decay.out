@@ -1,0 +1,18 @@
+R along t    : |c| max 2.36e+00, at i = 12: 1.2e-08, last (i = 24): 4.3e-14; fitted rate 10^-0.774 per degree (rho = 5.94)
+R along sigma: |c| max 2.36e+00, at i = 15: 1.8e-10, last (i = 30): 3.1e-13; fitted rate 10^-0.566 per degree (rho = 3.68)
+R along x    : |c| max 2.36e+00, at i =  8: 3.6e-07, last (i = 15): 2.7e-08; fitted rate 10^-0.439 per degree (rho = 2.75)
+m along t    : |c| max 1.22e-02, at i = 12: 7.1e-09, last (i = 24): 3.1e-13; fitted rate 10^-0.558 per degree (rho = 3.62)
+m along sigma: |c| max 6.52e-03, at i = 15: 4.9e-10, last (i = 30): 6.2e-12; fitted rate 10^-0.544 per degree (rho = 3.50)
+m along x    : |c| max 1.38e-02, at i =  8: 7.0e-07, last (i = 15): 8.5e-10; fitted rate 10^-0.553 per degree (rho = 3.58)
+n along t    : |c| max 4.45e-02, at i = 12: 1.1e-08, last (i = 24): 1.4e-13; fitted rate 10^-0.564 per degree (rho = 3.67)
+n along sigma: |c| max 3.17e-02, at i = 15: 7.2e-10, last (i = 30): 1.9e-12; fitted rate 10^-0.540 per degree (rho = 3.47)
+n along x    : |c| max 4.45e-02, at i =  8: 4.2e-07, last (i = 15): 1.1e-09; fitted rate 10^-0.570 per degree (rho = 3.72)
+W along t    : |c| max 2.06e-01, at i = 12: 8.7e-09, last (i = 24): 3.6e-15; fitted rate 10^-0.627 per degree (rho = 4.24)
+W along sigma: |c| max 2.06e-01, at i = 15: 2.2e-10, last (i = 30): 2.8e-13; fitted rate 10^-0.581 per degree (rho = 3.81)
+W along x    : |c| max 2.06e-01, at i =  8: 3.4e-06, last (i = 15): 1.0e-08; fitted rate 10^-0.482 per degree (rho = 3.04)
+s along t    : |c| max 6.52e-02, at i = 12: 2.4e-08, last (i = 24): 7.6e-14; fitted rate 10^-0.621 per degree (rho = 4.18)
+s along sigma: |c| max 5.74e-02, at i = 15: 4.5e-09, last (i = 30): 6.7e-13; fitted rate 10^-0.554 per degree (rho = 3.58)
+s along x    : |c| max 9.61e-02, at i =  8: 1.0e-05, last (i = 15): 1.4e-08; fitted rate 10^-0.435 per degree (rho = 2.72)
+|C_R - C_3| for R: max 5.33e-05, sum 3.71e-04
+|C_R - C_3| for m: max 9.04e-06, sum 1.65e-04
+|C_R - C_3| for W: max 4.89e-05, sum 2.44e-04

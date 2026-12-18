@@ -1,0 +1,7 @@
+W-L2 s1 used: 8586222425339459/73786976294838206464 = 0.00011636501258745998 (0x1.e811fb19ff643p-14) from /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/r
+Pi face tables (C_1^Pi n = 1 and Gamma at u0): 24921 cover cells, s_u = 0.125, 704s; status FLOAT
+built (new build zeta0_t1e-06_yf1e-06_cvbase) and switched: 24921 cover cells, cpu 214s
+query level 14: {"level": 14, "cells": 3620, "infinite": 0, "entry_txtPi1L2": 537153698656.6837, "entry_Pi1L2": 537216211827.93524}
+start 2026-12-13T07:08:29Z free 9619
+stopped after the query 2026-12-13T07:33:38Z
+end 2026-12-13T07:33:38Z rc 0

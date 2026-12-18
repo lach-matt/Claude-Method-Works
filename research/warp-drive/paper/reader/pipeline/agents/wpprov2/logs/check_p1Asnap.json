@@ -1,0 +1,52 @@
+{
+ "run": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov2/p1Asnap",
+ "about": "production (1, D_A)",
+ "levels": 1,
+ "leaves": 2880,
+ "holes_kept": 0,
+ "holes_dropped_outside": 0,
+ "roles": {},
+ "l4": null,
+ "leaves_meeting_Dk": 2880,
+ "cover": "complete",
+ "census": {
+  "let": {
+   "served": 1368,
+   "missing-leaf": 1512
+  },
+  "cpl": {
+   "missing-leaf": 2880
+  },
+  "cpf": {
+   "missing-leaf": 2880
+  },
+  "ax": {
+   "missing-leaf": 2880
+  },
+  "l4": {
+   "missing-leaf": 2880
+  }
+ },
+ "elements": {
+  "gphi 1_1": "served",
+  "gphi 1_2": "missing-leaf",
+  "gphi 2_1": "missing-leaf",
+  "gphi 2_2": "missing-leaf",
+  "cf 1_1": "missing-leaf",
+  "cf 1_2": "missing-leaf",
+  "cf 2_1": "missing-leaf",
+  "cf 2_2": "missing-leaf"
+ },
+ "engines": {
+  "L00 v1-residue-free wpd 1477e3e6 gf -": "24 chunks: c00000-c00023",
+  "L00 gf wpd 15288c29 gf 1e5294a6": "21 chunks: c00024-c00044"
+ },
+ "engine_refusals": {},
+ "engine_records": {
+  "gphi 1_1": {
+   "gf": null
+  }
+ },
+ "cpu_s": 0.18755177600000003
+}
+CPURUN rc 0 cpu_user 0.3 cpu_sys 0.1 wall 1.6 maxrss_MB 67

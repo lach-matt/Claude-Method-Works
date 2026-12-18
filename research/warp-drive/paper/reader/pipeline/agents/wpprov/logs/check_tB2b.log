@@ -1,0 +1,50 @@
+start 2026-12-12T21:01:34Z avail 11826MB: python3 storeprov.py check /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov/pilot/tB2b --expect tB2
+{
+ "run": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov/pilot/tB2b",
+ "about": "tB2's reduced test background (WP-D's pilot), not the production case",
+ "levels": 1,
+ "leaves": 720,
+ "holes_kept": 0,
+ "holes_dropped_outside": 0,
+ "roles": {
+  "cpl": "cpl",
+  "cpf": "cpf2",
+  "ax": "ax"
+ },
+ "l4": null,
+ "cover": "gap: D^kappa is not inside the store's elements",
+ "census": {
+  "let": {
+   "missing-leaf": 718,
+   "served": 2
+  },
+  "cpl": {
+   "missing-leaf": 718,
+   "served": 2
+  },
+  "cpf": {
+   "missing-leaf": 718,
+   "served": 2
+  },
+  "ax": {
+   "missing-leaf": 718,
+   "served": 2
+  },
+  "l4": {
+   "missing-leaf": 720
+  }
+ },
+ "elements": {
+  "gphi 1_1": "missing-leaf",
+  "gphi 1_2": "missing-leaf",
+  "gphi 2_1": "missing-leaf",
+  "gphi 2_2": "missing-leaf",
+  "cf 1_1": "missing-leaf",
+  "cf 1_2": "missing-leaf",
+  "cf 2_1": "missing-leaf",
+  "cf 2_2": "missing-leaf"
+ },
+ "cpu_s": 0.07697592
+}
+CPURUN rc 0 cpu_user 0.2 cpu_sys 0.0 wall 1.0 maxrss_MB 53
+end 2026-12-12T21:01:35Z rc 0

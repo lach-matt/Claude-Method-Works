@@ -1,0 +1,28 @@
+*Proof.* (a) For X > 0 let T(X) := #{(p, q) ∈ ℕ₀² : p𝔡₀ + q𝔡₁ < X}. The triangle {u, v ≥ 0, u𝔡₀ + v𝔡₁ < X} has area
+X²/(2𝔡₀𝔡₁), and each of its points lies in the unit square with lower left corner (⌊u⌋, ⌊v⌋), a counted point; the
+squares [p, p + 1) × [q, q + 1) of the counted points are disjoint and lie in the triangle with X + 𝔡₀ + 𝔡₁. So
+
+    X²/(2𝔡₀𝔡₁) ≤ T(X) ≤ (X + 𝔡₀ + 𝔡₁)²/(2𝔡₀𝔡₁).
+
+*The part Λ_ℬ.* Let N_ℬ := #(Λ_ℬ ∩ {Re < 3 + ε_+}). By [[prop:is-lambda]], N_ℬ ≤ Σ_(β∈ℬ) T(3 + ε_+ − β). The 26
+rational β < 3 of ℬ (λ_♯, 2 + c and 5/2 + c, which include λ_♯ + 1 = 5/2 + a) give disjoint sets of points, since by
+[[lem:is-offsets]] (c) two of them differ by no non-zero p𝔡₀ + q𝔡₁, and the points of one are distinct; so
+N_ℬ ≥ Σ_(rational β<3) T(3 − β). The 26 numbers 3 − β are 1.4901, 1 − c (c ∈ σ^(2)) and 1/2 − c (c ∈ σ^(3)), with
+Σ (3 − β)² = 14.40589434 and Σ (3 − β) = 17.832; by [[lem:is-offsets]] (b), 1/(2𝔡₀𝔡₁) = 1125001468750.4…. So
+N_ℬ ≥ 14.40589434·1125001468750.4 > 1.62066·10¹³. For the upper bound, ε_+ + 𝔡₀ + 𝔡₁ < 1.69·10⁻⁶ =: ν₀, the two
+irrational β contribute at most 2(0.4901 + ν₀)²/(2𝔡₀𝔡₁), and β = 3 contributes T(ε_+) = 1, as ε_+ < 𝔡₁; so
+N_ℬ ≤ (14.40589434 + 2ν₀·17.832 + 26ν₀² + 2(0.4901 + ν₀)²)·1125001468750.5 + 1 < 1.67472·10¹³.
+
+*The other elements.* By [[prop:is-lambda]], the elements of Λ ∖ Λ_ℬ of real part below 3 + ε_+ are among the
+ι + p𝔡₀ + q𝔡₁ with ι ∈ Z₃ and p𝔡₀ + q𝔡₁ < y_ι + ε_+, so there are at most Σ_(ι∈Z₃) T(y_ι + ε_+) of them, and
+T(y_ι + ε_+) ≤ (y_ι + ν₀)²/(2𝔡₀𝔡₁). Summing over the rows of the tables of [[sec:tab-is]] the upper ends of the
+intervals for y_ι of the proof of [[lem:is-gap-z]], and their squares, a row of the second table counted twice, gives
+S₁ := Σ_(ι∈Z₃) y_ι < 1207.93630800 and S₂ := Σ_(ι∈Z₃) y_ι² < 793.55925810. As Z₃ has 2629 elements, there are at most
+(S₂ + 2ν₀S₁ + 2629ν₀²)·1125001468750.5 < 892,759,924,095,312.22 of them. So
+N_Λ < 16,747,200,000,000 + 892,759,924,095,312.22, and N_Λ, an integer, is at most 909,507,124,095,312.
+For the lower bound let ι ∈ Z₃ be non-real. The numbers ι + p𝔡₀ + q𝔡₁ with p𝔡₀ + q𝔡₁ < y_ι are pairwise distinct
+([[lem:is-offsets]] (c)), lie in Λ ([[prop:is-lambda]]) and are not real, so they do not lie in Λ_ℬ ∩ {Re < 3 + ε_+};
+and they differ from those of every other non-real ι′ ∈ Z₃, as Im ι′ ≠ Im ι: in the second table of [[sec:tab-is]]
+the column b increases with l by more than 2·10⁻²¹, and conjugates have imaginary parts of opposite signs. Summing over
+the rows of the second table the squares of the lower ends of the intervals for y_ι, each twice, gives
+Σ y_ι² > 150.70791670 over the non-real ι ∈ Z₃; so N_Λ ≥ N_ℬ + 150.70791670·1125001468750.4 > 1.85753·10¹⁴.

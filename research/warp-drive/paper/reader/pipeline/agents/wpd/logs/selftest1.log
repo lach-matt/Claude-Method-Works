@@ -1,0 +1,24 @@
+2026-12-11T22:31:33Z start (11890 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpd/wpd.py selftest
+./job.sh: line 10: /usr/bin/time: No such file or directory
+2026-12-11T22:31:33Z end rc=0
+2026-12-11T22:31:39Z start (11889 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpd/wpd.py selftest
+  PASS record roundtrip and checksum
+  PASS negative control: a flipped byte fails the checksum
+  PASS negative control: a file without its .sha256 is not complete
+  PASS children tile the parent on the 2^-24 grid
+  PASS an odd grid width still bisects on the grid
+  PASS negative control: a one-grid-step cell refuses to bisect
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpd/wpd.py", line 701, in <module>
+    elif a.cmd == 'selftest': sys.exit(cmd_selftest(a))
+                                       ~~~~~~~~~~~~^^^
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpd/wpd.py", line 587, in cmd_selftest
+    D = Prov(cfg)
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpd/wpd.py", line 136, in __init__
+    import cells as CL, ball as BL
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpd/code/eng/cells.py", line 15, in <module>
+    import sources as S0
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpd/code/eng/../g0/sources.py", line 5, in <module>
+    from jets import Jet, compose_chart, basis
+ModuleNotFoundError: No module named 'jets'
+2026-12-11T22:31:39Z end rc=1

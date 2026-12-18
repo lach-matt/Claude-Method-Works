@@ -1,0 +1,4 @@
+2026-12-11T23:16:51Z start (11771 MB available): python3 wpd.py init pilot/tB2all --mode prod --case 1A --case-dir ref/tB2 --cfg ref/tB2.cfg --layout 1A --chunk 32 --batch 32 --no-gphi
+case directory bound to the configuration: 6 files carry parameter digest 1d280788290fb734
+init /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpd/pilot/tB2all: mode prod, background prod:7e3031563bce9558462c30329dfc332f3e24cb2069d0ca8a9807a4ffc3f0884f, level 0: 2880 cells kept of 2880, 96 chunks
+2026-12-11T23:16:51Z end rc=0

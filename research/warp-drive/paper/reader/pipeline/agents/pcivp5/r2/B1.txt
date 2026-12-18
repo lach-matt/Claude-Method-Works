@@ -1,0 +1,153 @@
+### Further dust families at the axes {#sec:loc-t5}
+
+[[thm:loc-axis]] develops cone data through the axes with the two dust families adapted to the cones, of phases v and u,
+and with no other ([[rem:loc-axis-scope]] (ii)). This section adds further null dusts, whose phases are not functions of
+u or of v and whose densities may be nonzero where an edge meets an axis. At a point of an axis the gradient of a phase
+of the class lies in the span of du and dv and is null, so it is a multiple of dv or of du: a further family *crosses*
+the edge N_o along its generator in that axis, transversally, and is *tangent* to N_i along its generator there, its rays
+running in N_i, or the reverse ([[lem:loc-t5-dichotomy]]). Cone data with any number of further families that carry
+density only where they cross the edges, and none near the circles in which the corner sphere meets the axes, are
+developed on the whole rectangle, with the regularity, the estimate and the uniqueness of [[thm:loc-axis]]
+([[thm:loc-t5]]). A family that carries density where it is tangent to an edge at an axis is excluded, and the reason is
+proved: no section of that edge by the slice of a time function is a leaf of the family there, while the energy
+estimates of the construction need these sections to be leaves ([[prop:loc-t5-grazing]]). Such families are developed on
+regions that avoid the axes near the points concerned ([[prop:loc-t5-cut]]).
+
+The closure of the Raychaudhuri equation at an axis computes the planar shear at a point from the leaf through it, on the
+arc from the axis to the point ([[sec:loc-axis-leaves]]). In [[sec:loc-axis-reduced]] the slices of the time are unions
+of spheres of the data, which are leaves of both adapted families. For a further family they are not, and we compute its
+leaves on the slices of a time t_A of its own, whose sections of the edge it crosses are its own sections of that edge;
+the evolution time τ is bent near the axes so that every arc used lies in the past of its end point. The forcing term at
+a time then depends on the solution over an interval of earlier times, and the Cauchy problem is solved by
+[[thm:class-kato-memory]].
+
+*The setting.* We keep the setting and the notation of [[sec:loc-axis-reduced]]: a background on Q1 := [0, u_1] × [0,
+v_1] with margin δ_1, with Q^♯, N_o, N_i, N, F, P, S_c and C_* as there; τ0 denotes the time τ of [[eq:loc-axis-time]], in
+the chart (τ0, y), with the numbers δ_c, s*, τ_init and the sets 𝒰^♯ and 𝔗(s) of [[eq:loc-axis-region]], for which Q1 ⊂
+𝔗(s* − 1); Ů, Û and the reference metric Ĝ, built from Δ of [[lem:loc-axis-jets]] (c) with δ_e := δ_c/8, so that Û = Ů
+on {τ0 ≤ τ_0′}, τ_0′ := ln(9δ_c²/16) > τ_init ([[sec:loc-cone-reduced]]); the cut-offs χ and θ, the compact sets 𝒰_2 ⊂
+𝒰_3, the number δ, the radius ρ_- and the balls 𝔅 ⊂ 𝔅′ of the paragraph *The system* there; and 𝔄_χ, F̃ := (1 − θ 1_F)
+𝔄_χ(Û) of [[eq:loc-cone-modified]], with 𝐔_c := 𝐔̊, ϒ, r_0 and A^μ_♭. Let k ≥ 9, m_0 := 6k + 18 and m_1 := 12k + 42 be
+the numbers of [[thm:loc-axis]], and let the cone data through the axes, of size ε in C^(m_1), be extended to N_o and N_i
+by [[lem:loc-axis-constraints]] (c), with the further sources of [[lem:loc-t5-jets]] (a). C and the smallness conditions
+depend only on k, u_1, v_1, δ_1, the background, the background phases of the further families and the numbers fixed
+below in terms of these, and not on ε.
+
+#### Further families and their type at an axis {#sec:loc-t5-families}
+
+**Definition {#def:loc-t5-family}** (Further families.) A *further family* A ∈ {3, …, N_f} consists of a smooth
+G-invariant eikonal ů_A of g_e on a G-invariant neighbourhood 𝒩 of 𝒰_3, with dů_A ≠ 0 and P̊_A := g_e⁻¹p̊_A, p̊_A :=
+−dů_A, future directed, and of data on the edges of Q1: a phase U_A and a density q_A ≥ 0, smooth and G-invariant on
+{0} × [0, v_1] × S³ and on [0, u_1] × {0} × S³, with U_A − ů_A and q_A of size at most ε in C^(m_1). The family *crosses*
+N_o at a point where g_e⁻¹(du, dů_A) ≠ 0, and N_i where g_e⁻¹(dv, dů_A) ≠ 0; these open sets of the edges are its
+*crossing sets*. Let 𝒦_A := supp q_A. The data satisfy:
+
+(F-a) 𝒦_A has positive distance from the circles S_c ∩ axis 1 and S_c ∩ axis 2;
+(F-b) A crosses N_o at every point of 𝒦_A ∩ N_o and N_i at every point of 𝒦_A ∩ N_i;
+(F-c) at every point of S_c at which A crosses both edges, for every j ≥ 1, the j-th u-derivatives of U_A and q_A along
+N_i equal those that [[lem:loc-t5-jets]] (b) determines from the data on N_o, and the j-th v-derivatives along N_o those
+it determines from the data on N_i.
+
+A is of *ingoing type* at axis i if dů_A is a multiple of dv at the points of axis i in 𝒩, and of *outgoing type* if it
+is a multiple of du there. Its *tangency set* at axis i is N_i ∩ axis i ∩ 𝒩 in the first case and N_o ∩ axis i ∩ 𝒩 in the
+second; it contains the corner circle S_c ∩ axis i.
+
+**Lemma {#lem:loc-t5-dichotomy}** (Crossing and tangency at the axes.) Let 𝒩 ∩ axis i be connected. A further family is
+of ingoing type or of outgoing type at axis i. If it is of ingoing type, it crosses N_o at every point of N_o ∩ axis i ∩
+𝒩, and at the points of its tangency set g_e⁻¹(dv, dů_A) = 0, the rays of ů_A through them being the generators of N_i
+in the axis; likewise for outgoing type with the edges exchanged. So, by (F-b), a further family carries density at a
+point where an edge meets an axis only if it crosses that edge there, and its density vanishes on a neighbourhood, in N,
+of its tangency sets.
+
+*Proof.* τ0 and |y| are functions of (u, v) whose differentials are independent ([[sec:loc-axis-reduced]]), so at a point
+of axis i the span of dτ0 and d|y| is that of du and dv, and by [[lem:class-phase-axis]] dů_A lies in it. A null covector
+of that span is a multiple of du or of dv, as g_e⁻¹(du, du) = g_e⁻¹(dv, dv) = 0 and g_e⁻¹(du, dv) ≠ 0. The two lines
+meet only at 0, and dů_A is continuous and nonzero on the connected set 𝒩 ∩ axis i, so it stays on one of them. For
+ingoing type, g_e⁻¹(du, dů_A) = λ g_e⁻¹(du, dv) ≠ 0 at the axis points of N_o, and g_e⁻¹(dv, dů_A) = λ g_e⁻¹(dv, dv) = 0
+at those of N_i; there P̊_A is a multiple of g_e⁻¹dv, which is tangent to the axis and to N_i, and its integral curves
+are the generators of N_i in the axis. For the last claim, 𝒦_A is closed and contains no point of the compact tangency
+set, by (F-b), so it has positive distance from it. ∎
+
+So the tangency sets are where a family meets an edge with the edge's own orientation, the case in which two families
+are not angularly separated at the axis ([[prop:class-separation]] (c)).
+
+**Lemma {#lem:loc-t5-tubes}** (The tubes avoid the tangency sets.) Let A be a further family and 𝒦′ ⊂ N a compact
+G-invariant set that satisfies (F-a) and (F-b). There are a neighbourhood 𝒲 of the tangency sets of A and ε_t > 0 such
+that, for every smooth future causal vector field P within ε_t of P̊_A in C⁰ on 𝒰_3, no integral curve of P from a point
+of 𝒦′ into F meets 𝒲 ∩ F ∩ 𝒰^♯.
+
+*Proof.* Let p lie in the tangency set at axis i, of ingoing type say; then p = (u_p, 0) on the axis. By
+[[lem:loc-t5-dichotomy]] the integral curve of P̊_A through p, followed backwards, is the axis generator of N_i; it
+reaches the corner circle and then points with u < 0 in 𝒰_3, after a parameter length bounded uniformly in p ∈ 𝒰^♯. On
+future causal vectors du and dv are nonnegative, so along a future causal curve u and v do not decrease, a curve that
+starts in F stays in F, and a point x of F lies on a curve from a point of 𝒦′ exactly when the backward curve through
+x leaves F through a point of 𝒦′. By continuous dependence on the initial point and on the field on a compact parameter
+interval, for x near p and P near P̊_A in C⁰ the backward curve through x stays within any given distance of that through
+p until it reaches u < 0; so it leaves F at a point of N near the segment of the axis generator of N_i from p to the
+corner circle, that is at a point of N_i near its axis generator or of N_o near the corner circle. Neither lies in 𝒦′, by
+(F-b) and [[lem:loc-t5-dichotomy]] on N_i and by (F-a) on N_o. Compactness of the tangency set in 𝒰^♯ gives 𝒲 and ε_t. ∎
+
+(F-a) cannot be weakened to the vanishing of the density on the corner circles alone: by the proof above, a family of
+ingoing type at axis i whose density is nonzero at points of N_o arbitrarily close to the corner circle has integral
+curves that come arbitrarily close to its tangency set on N_i.
+
+*Carrying a family near its tube.* For a further family A let 𝒦_A′ be as in [[thm:loc-t5]], a compact G-invariant
+neighbourhood of 𝒦_A in N satisfying (F-a) and (F-b), let 𝒯̊_A be the union of the integral curves of P̊_A in F ∩ 𝒰^♯
+from 𝒦_A′, and let B_A be the set of the points within 2δ_e, in u or in v, of the points of 𝒦_A on the same generator of
+N, which contains the support of the density of the formal state below. Let ξ_A be a smooth G-invariant function,
+supported in the interior of 𝒰_1 and equal to 1 on a neighbourhood of 𝒯̊_A ∪ B_A, whose support meets N only in the
+crossing sets and does not meet the set 𝒲 of [[lem:loc-t5-tubes]] for 𝒦′ := 𝒦_A′, 𝒲 being taken disjoint from B_A, as
+we may, shrinking it. This is possible: 𝒯̊_A ∩ N = 𝒦_A′ ∩ 𝒰^♯, since a curve that leaves N_o into F has u > 0 afterwards
+and one that leaves N_i has v > 0, both being transverse to the edge at the start by (F-b); B_A ∩ N = 𝒦_A; and 𝒯̊_A ∪ B_A is
+compact and disjoint from the tangency sets. In the system below the rows (Aug2)–(Aug4) of family A are multiplied by
+ξ_A and completed by 1 − ξ_A times the first-order form of P̄_A·∂, P̄_A of [[sec:loc-t5-system]], acting on the difference of (p_A, Θ_A, q_A) from that
+of the formal state Û below. Family A enters the other rows only through q_A; the row of q_A is homogeneous in q_A where
+ξ_A < 1, the formal density vanishing there. The phase data of family A near its tangency sets, where the edge is
+characteristic for it and the jets of its phase are not determined by the data ([[prop:loc-t5-grazing]] (a)), are never
+used.
+
+**Lemma {#lem:loc-t5-jets}** (Cone data and jets with further families.) (a) [[lem:loc-axis-constraints]] holds with E
+:= Ric(g) − q_in dv ⊗ dv − q_out du ⊗ du − Σ_A q_A du_A ⊗ du_A, u_A = U_A on the edges, and with q_in + Σ_A q_A (∂_vU_A)²
+in place of q_in in the equation for Y on N_o, q_out + Σ_A q_A (∂_uU_A)² in place of q_out on N_i, and the
+inhomogeneous term −4Ω² γ⁻¹(Σ_A q_A ∂_vU_A dU_A|_(S³)) added in the equation for W, the sums over the further families.
+The extension of its part (c) applies to U_A − ů_A and to q_A, the Borel sums of q_A beyond v_1 and u_1 being multiplied
+by β_A(v − v_1), respectively β_A(u − u_1), with β_A smooth, equal to 1 near 0 and to 0 beyond a length ℓ_A ≤ δ_1 so
+small that (F-a) and (F-b) hold for the extended data with the extended supports; their sizes are then at most Cε in
+C^(m_0).
+
+(b) Near every point of the crossing set of N_o the derivatives ∂_u^j u_A and ∂_u^j q_A on N_o of a class solution with
+the data are determined recursively, as smooth G-invariant functions, by the eikonal equation and the transport (Aug4),
+from the u-derivatives of the fields of order at most j − 1 and the derivatives of the data along N_o, and enter the
+equations of [[lem:loc-axis-jets]] (b) for the derivatives of the fields of order j as inhomogeneous terms, through
+∂_u^(j−1) of the stress. The same holds on N_i with u and v exchanged.
+
+*Proof.* (a) On N_o, du_A(∂_v) = ∂_vU_A and du_A(X) = X(U_A) for X tangent to the spheres, while du(∂_v) = dv(∂_v) =
+du(X) = dv(X) = 0; so Ric(g)(∂_v, ∂_v) − q_in is −(3/Y)(…) of [[eq:loc-axis-cone]] and equals Σ_A q_A (∂_vU_A)² when E
+vanishes, and E(∂_v, X) = 0 adds Σ_A q_A ∂_vU_A X(U_A) to the second line of [[eq:loc-axis-cone]]. The added terms are
+smooth G-invariant functions and 1-forms on the edges, dU_A|_(S³) being a smooth G-invariant 1-form on S³; the equation
+for Y stays linear, with the coefficient (1/3)((1/4)|∂_vγ̂|²_γ̂ + q_in + Σ_A q_A (∂_vU_A)²) of Y, and the equation for W
+gains an inhomogeneous term. So the proofs of (b) and (c) of [[lem:loc-axis-constraints]] apply verbatim, the Gronwall
+bounds of (c) holding with these terms, of size Cε in C^(p−1). The Borel extension of q_A has its support, at each v ≥
+v_1, in the angles of supp q_A ∩ {v = v_1}, as every term of the sum vanishes where all v-derivatives of q_A at v_1 vanish;
+the crossing sets are open and contain the compact set 𝒦_A ∩ {v = v_1}, so for ℓ_A small the extended support lies in
+them and away from S_c. (b) In the double-null form [[eq:loc-double-null]], g^(uu) = g^(ua) = g^(vv) = 0, so on N_o the
+eikonal equation g⁻¹(du_A, du_A) = 0 reads 2g^(uv) ∂_uu_A ∂_vU_A + 2g^(va) ∂_vU_A ∂_aU_A + g^(ab) ∂_aU_A ∂_bU_A = 0,
+linear in ∂_uu_A with the coefficient 2g^(uv) ∂_vU_A = 2g⁻¹(du, du_A), nonzero on the crossing set; ∂_u^(j−1) of it is
+linear in ∂_u^j u_A with the same coefficient, the other terms holding ∂_u^i u_A, i < j, and ∂_u^i of the fields, i ≤ j −
+1. P_A(q_A) + Θ_A q_A = 0 with Θ_A := div_g P_A = □_g(−u_A) is linear in ∂_uq_A with the coefficient P_A^u = g^(uv)
+∂_vU_A ≠ 0; ∂_u^(j−1) of it holds ∂_u^j q_A with this coefficient, ∂_u^i q_A for i < j, ∂_u^i u_A for i ≤ j and ∂_u^i of
+the fields for i ≤ j − 1, as □_g holds no ∂_u² (g^(uu) = 0). In the equations of [[lem:loc-axis-jets]] (b) for the
+fields' derivatives of order j, the stress enters through ∂_u^(j−1)(q_A du_A ⊗ du_A), which holds ∂_u^i q_A, i ≤ j − 1,
+and ∂_u^i u_A, i ≤ j, already determined; it enters 𝔏(0) only, as an inhomogeneous term. By induction on j the recursion
+of [[lem:loc-axis-jets]] (b), with these equations added, determines all derivatives, as smooth G-invariant functions near
+the crossing set, the axis generators included. ∎
+
+Let ζ_A be a smooth G-invariant function on N, supported in the crossing sets and equal to 1 near supp ξ_A ∩ N. The
+fields' derivatives a_j, b_k of [[lem:loc-axis-jets]] (b), now with the further families, and ζ_A times those of u_A − ů_A
+and q_A, are smooth on the edges, and at S_c they agree in the sense of (i) of [[def:loc-cone-data]] by (F-c); the Borel
+sums of [[lem:loc-axis-jets]] (a) and (c), at the scale δ_e of Δ, give the formal state Û with further families: û_A :=
+ů_A plus the sum for u_A − ů_A, p̂_A := −dû_A, Θ̂_A := div_Ĝ P̂_A, P̂_A := Ĝ⁻¹p̂_A, and q̂_A the sum for q_A, supported in B_A,
+as the derivatives of q_A vanish on N ∖ 𝒦_A; Ů carries family A as (p̊_A, div_(g_e) P̊_A, 0). On a neighbourhood of N ∩ {ζ_A = 1}, Ĝ⁻¹(dû_A, dû_A) and P̂_A(q̂_A) + Θ̂_A q̂_A vanish to infinite order on N, and
+the residuals of [[lem:loc-axis-jets]] (c) vanish to infinite order on N with the further stress included. Û = Ů on
+{τ0 ≤ τ_0′}, and ‖Û − Ů‖_(C^(k+3)) ≤ Cε.
+

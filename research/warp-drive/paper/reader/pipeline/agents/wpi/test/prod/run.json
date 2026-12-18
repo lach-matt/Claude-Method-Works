@@ -1,0 +1,8 @@
+{
+ "case": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/prodprep/run_s1A/out/case.txt",
+ "digests": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/prodprep/run_s1A/out/digests.txt",
+ "expect_case": "51bac7e8da23544268f2415448d5a0ff34828dcd1bb3bb6f467b96a3b2d235d3",
+ "expect_digests": "c96e8a09d04d7aa61fb94c008793307c638da091c4cbce5f6fdd275b31e42601",
+ "row": "1DA",
+ "p": 52
+}

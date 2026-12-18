@@ -1,0 +1,268 @@
+{
+ "zfr_bound": "Gram (tier2g.py)",
+ "seed": 2,
+ "dom": "S",
+ "mu": 3e-06,
+ "entry": "Pi",
+ "entry_status": "FLOAT: entry (1 - x^Pi_q)^-1 max(g1 C_S^(h,Pi), C_S^(f,Pi), C_1^Pi, k_rec^Pi); letter-free parts PROVED for the stated choices (PROVED for the stated choices: C_P^(0,Pi) = max(g1 C_S^(h,Pi), C_S^(f,Pi)), forms constant per face (per-piece choice of 169 candidates), u0 rule C (Z0 = 6.7), y0h = 0.003 mu^-2; (1 - x^Pi_q)^-1 NOT included; face tables refined adaptively (33288 cover cells); u1 rule s_u = 256, u = u0(p), h = 2e-4, lookup sup_s2_S_o2.npz); providers: s1 FLOAT (RIG-LIE \u00a74 cap (s1 = cap iff a proved k3^Xi < K*; no proved k3^Xi)), xpsi FLOAT (G0x's x^z at its s1 (RIG-LIE \u00a74 table), standing for x^psi <= x^z), xpsiq FLOAT (G0x's x^z at its s1, standing for x^psi_q), alphaA FLOAT (stand-in constant 1 (no estimate held)), varpi FLOAT (stand-in constant 1e-06 for varpi' = 6 rho1'^2 + 36 rho2'^2 (Lambda_1, Lambda_2 not held))",
+ "rates": "FLOAT placeholder: {\"file\": \"levelN_s2_34567_-1.1.json\", \"mu\": 3e-06}",
+ "phimax_half": 14.424505277102968,
+ "n0": [
+  8,
+  8,
+  8
+ ],
+ "face_grid": [
+  64,
+  32,
+  8
+ ],
+ "K": 3,
+ "tol": 0.02,
+ "levels": [
+  {
+   "level": 0,
+   "cells": 512,
+   "computed": 512,
+   "lower": 545726367.9343113,
+   "upper": Infinity,
+   "gap": Infinity,
+   "hot": 512,
+   "argmax_box": [
+    [
+     -1.0000000596046448,
+     -0.7500000596046448
+    ],
+    [
+     -1.0,
+     -0.75
+    ],
+    [
+     -1.0,
+     -0.75
+    ]
+   ],
+   "point": [
+    -0.8750000596046448,
+    -0.875,
+    -0.875
+   ],
+   "time_s": 1131.116266489029
+  }
+ ],
+ "lower": 545726367.9343113,
+ "upper": Infinity,
+ "gap": Infinity,
+ "done": false,
+ "total_s": 1131.1163766384125,
+ "top_terms": {
+  "CSf": [
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity
+  ],
+  "CSh_g1": [
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity
+  ],
+  "C1": [
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity
+  ],
+  "C1G": [
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity
+  ],
+  "krec": [
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity
+  ],
+  "entry": [
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity
+  ],
+  "Krecr_p": [
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity
+  ],
+  "z1u_p": [
+   22.751598544416954,
+   23.620875550638385,
+   25.592010642217634,
+   25.592010642217634,
+   25.592010642217634,
+   25.51418194390376,
+   23.462028303685305,
+   22.53675699605158,
+   22.818351161968003,
+   23.780055357695893,
+   25.965733078105874,
+   26.1191407072986,
+   26.1191407072986,
+   26.1191407072986,
+   24.25397784855215,
+   23.443676269633322
+  ],
+  "z2u_p": [
+   16.260938554275036,
+   17.980337752732137,
+   22.37556894514414,
+   22.879059158918995,
+   22.879059158918995,
+   22.879059158918995,
+   17.22934970880869,
+   14.21249470597132,
+   25.642511521215468,
+   28.92208066429373,
+   35.728832466269594,
+   36.22661054557806,
+   36.22661054557806,
+   36.22661054557806,
+   30.08637151412832,
+   27.00356157134411
+  ],
+  "rsharp_p": [
+   6.812399178039097,
+   8.613139041585416,
+   13.245125473485535,
+   13.607100986655254,
+   13.607100986655254,
+   13.607100986655254,
+   8.8292358435735,
+   6.673025104971693,
+   10.50578067586543,
+   13.732627730177558,
+   19.56809538670691,
+   19.56809538670691,
+   19.56809538670691,
+   19.37011432834513,
+   13.346023604804008,
+   9.942338048220952
+  ]
+ },
+ "status_providers": {
+  "s1": {
+   "status": "FLOAT",
+   "source": "RIG-LIE \u00a74 cap (s1 = cap iff a proved k3^Xi < K*; no proved k3^Xi)",
+   "up": 5.2066076496e-05
+  },
+  "xpsi": {
+   "status": "FLOAT",
+   "source": "G0x's x^z at its s1 (RIG-LIE \u00a74 table), standing for x^psi <= x^z",
+   "up": 0.8
+  },
+  "xpsiq": {
+   "status": "FLOAT",
+   "source": "G0x's x^z at its s1, standing for x^psi_q",
+   "up": 0.8
+  },
+  "alphaA": {
+   "status": "FLOAT",
+   "source": "stand-in constant 1 (no estimate held)",
+   "up": 1.0
+  },
+  "varpi": {
+   "status": "FLOAT",
+   "source": "stand-in constant 1e-06 for varpi' = 6 rho1'^2 + 36 rho2'^2 (Lambda_1, Lambda_2 not held)",
+   "up": 1e-06
+  }
+ },
+ "W_status": "FLOAT (rates FLOAT placeholder)"
+}

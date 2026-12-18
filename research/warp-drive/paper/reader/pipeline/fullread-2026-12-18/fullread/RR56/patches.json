@@ -1,0 +1,14 @@
+[
+  {
+    "id": "RR56-n1",
+    "file": "87-ten-l5.md",
+    "old": "Z := −G⁻¹(dt)/G⁻¹(dt, dt) satisfies dt(Z) = 1",
+    "new": "Z := G⁻¹(dt)/G⁻¹(dt, dt) satisfies dt(Z) = 1"
+  },
+  {
+    "id": "RR56-n2",
+    "file": "87-ten-l5.md",
+    "old": "let K(c, y) be the future directed null normal of 𝒮_c",
+    "new": "let K(c, y) be the null normal of 𝒮_c"
+  }
+]

@@ -1,0 +1,95 @@
+wscan p70 start 2026-12-13T03:09:12Z; store /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpf1/store/p1A_b; provider md5s {"wpfrun.py": "708dc04bc8179787e89485162629f7c5", "pb/portrun.py": "73617f076ad5cd0e4599156585d915a5", "pb/entry_pi2.py": "00cf51e51fca596e41db6b491f2a2199", "wpf.py": "4fd16db7850157e5f783616fa8306663", "code.md5": "1eed17529ea52e89d727bd8305c99c3a", "storeprov.py": "81e6e73f0442d92250f70f2fade41d7d", "sufix.py": "a6202297ce7c498ee7d6b995ba5e071e", "wscan.py": "39e1771d7d16070a6eb16a37ace7310c"}
+meta: s1 0.00011636501258745998 (the dump k_s1) store digest {'digest': '58ae48a0959506fff3b7f2a3c633e9aed5201de31608619de59379956d1b116e', 'n_files': 75, 'incomplete': 0}
+s1 0.000116365 x^psi 0.000660442 x^psi_q 0.0115641; providers: s1 FLOAT (the evaluator's s1 at the record leaf (k_s1; its letters use HMAX >= s1)); xpsi FLOAT (x R22 at the case's x); xpsiq FLOAT (1 - 1/fx = x R22T3); alphaA FLOAT (store /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpf1/store/p1A_b (production (1, D_A)), hybrid: stub where the store refuses); varpi FLOAT (store /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpf1/store/p1A_b (production (1, D_A)), hybrid: stub where the store refuses); aA1 FLOAT (store /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpf1/store/p1A_b (production (1, D_A)), hybrid: stub where the store refuses); aA7 FLOAT (store /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpf1/store/p1A_b (production (1, D_A)), hybrid: stub where the store refuses)
+C_(E,0)(y)^2 in [1.452883874713e-04, 1.452886536785e-04], C_(E,0)(y^h)^2 in [2.297315987662e-04, 2.297318724734e-04] (y0 = 1.000000e+10, y1 = 1.000000e+05, y0h = 1.000000e+08); 0s
+cover: 16384 cells, jets + tier2 + terms 338s; If max 0.07194, Ih max 0.07194; branch B (f) on 100.0% of cells; u0 (upper) min/median/max 1.12/1.62/2.07
+face tables: 169 candidate forms x (f, h), 256 slabs x 128 thresholds, 52s; 11 forms selected
+  refine 0: 16384 cells, 2 hot pieces, 5 hot cells, best piece bound exp(4.2542); 2s
+  refine 1: 16419 cells, 2 hot pieces, 5 hot cells, best piece bound exp(4.2284); 8s
+  refine 2: 16454 cells, 2 hot pieces, 45 hot cells, best piece bound exp(4.2072); 14s
+  refine 3: 16753 cells, 2 hot pieces, 173 hot cells, best piece bound exp(4.1869); 28s
+  refine 4: 17906 cells, 2 hot pieces, 1030 hot cells, best piece bound exp(4.1743); 64s
+  refine 5: 24928 cells, 2 hot pieces, 6110 hot cells, best piece bound exp(4.1707); 250s
+  refined face tables: 24928 cover cells, 253s
+Pi face tables (C_1^Pi n = 1 and Gamma at u0): 24928 cover cells, s_u = 0.125, 731s; status FLOAT
+EntryAleph built: 24928 cover cells, su (old tables) 0.125, cpu 171s, wall 1393s, VmHWM 423 MB
+bracket (b7, k_dir^Lambda) at s_u = 2: max log10 1.0010; 28 cover cells within 0.3 decades (the seam set)
+ported tables: 11 forms, s_u 0.125 (k_dir) / 0.125 (k_dir^Lambda in the u1 rule), Sigma^Pi proved on 22.0% (k_dir) / 22.0% (k_dir^Lambda) of 24928 cover cells; 14s
+  cinf refine 0: 844 cells, s_rho 4.95709e+10
+  cinf refine 1: 956 cells, s_rho 3.77581e+10
+  cinf refine 2: 1068 cells, s_rho 3.45563e+10
+  cinf refine 3: 1180 cells, s_rho 3.23362e+10
+  cinf refine 4: 1292 cells, s_rho 3.13624e+10
+  cinf refine 5: 1404 cells, s_rho 3.05536e+10
+  cinf refine 6: 1516 cells, s_rho 2.98511e+10
+  cinf refine 7: 1628 cells, s_rho 2.94409e+10
+  cinf refine 8: 1740 cells, s_rho 2.918e+10
+cand auto: su2 0.125 W 4926889489375.928710938 (log10 12.692573) at [[-0.0539, -0.0234], [0.8125, 0.875], [0.9375, 1.0]] seam False; W_seam 1246287039269.7532 W_off 4926889489375.929; CrL2 max 0.002781; inL 0.220; cpu 6.8s
+ported tables: 11 forms, s_u 0.125 (k_dir) / 0.015625 (k_dir^Lambda in the u1 rule), Sigma^Pi proved on 22.0% (k_dir) / 22.0% (k_dir^Lambda) of 24928 cover cells; 15s
+cand 0.015625: su2 0.015625 W 8692608748192.466796875 (log10 12.939150) at [[-0.0844, -0.0234], [0.75, 0.875], [-0.25, -0.125]] seam False; W_seam 2285763159263.3057 W_off 8692608748192.467; CrL2 max 0.007865; inL 0.220; cpu 5.5s
+ported tables: 11 forms, s_u 0.125 (k_dir) / 0.03125 (k_dir^Lambda in the u1 rule), Sigma^Pi proved on 22.0% (k_dir) / 22.0% (k_dir^Lambda) of 24928 cover cells; 16s
+cand 0.03125: su2 0.03125 W 6431693317029.184570312 (log10 12.808325) at [[-0.0844, -0.0234], [0.75, 0.875], [-0.25, -0.125]] seam False; W_seam 1688306505078.733 W_off 6431693317029.185; CrL2 max 0.005561; inL 0.220; cpu 6.2s
+ported tables: 11 forms, s_u 0.125 (k_dir) / 0.0625 (k_dir^Lambda in the u1 rule), Sigma^Pi proved on 22.0% (k_dir) / 22.0% (k_dir^Lambda) of 24928 cover cells; 16s
+cand 0.0625: su2 0.0625 W 5130950477111.292968750 (log10 12.710198) at [[-0.0844, -0.0234], [0.75, 0.875], [-0.25, -0.125]] seam False; W_seam 1342147605620.5383 W_off 5130950477111.293; CrL2 max 0.003932; inL 0.220; cpu 5.6s
+ported tables: 11 forms, s_u 0.125 (k_dir) / 0.125 (k_dir^Lambda in the u1 rule), Sigma^Pi proved on 22.0% (k_dir) / 22.0% (k_dir^Lambda) of 24928 cover cells; 16s
+cand 0.125: su2 0.125 W 4926889489375.928710938 (log10 12.692573) at [[-0.0539, -0.0234], [0.8125, 0.875], [0.9375, 1.0]] seam False; W_seam 1246287039269.7532 W_off 4926889489375.929; CrL2 max 0.002781; inL 0.220; cpu 5.6s
+ported tables: 11 forms, s_u 0.125 (k_dir) / 0.25 (k_dir^Lambda in the u1 rule), Sigma^Pi proved on 22.0% (k_dir) / 22.0% (k_dir^Lambda) of 24928 cover cells; 15s
+cand 0.25: su2 0.25 W 5762197553772.317382812 (log10 12.760588) at [[-0.0539, -0.0234], [0.8125, 0.875], [0.9375, 1.0]] seam False; W_seam 1416992153040.1604 W_off 5762197553772.317; CrL2 max 0.001966; inL 0.220; cpu 5.7s
+ported tables: 11 forms, s_u 0.125 (k_dir) / 0.5 (k_dir^Lambda in the u1 rule), Sigma^Pi proved on 22.0% (k_dir) / 22.0% (k_dir^Lambda) of 24928 cover cells; 16s
+cand 0.5: su2 0.5 W 7548548690925.154296875 (log10 12.877863) at [[-0.0539, -0.0234], [0.8125, 0.875], [0.9375, 1.0]] seam False; W_seam 1856340746157.3687 W_off 7548548690925.154; CrL2 max 0.00139; inL 0.220; cpu 5.8s
+ported tables: 11 forms, s_u 0.125 (k_dir) / 1 (k_dir^Lambda in the u1 rule), Sigma^Pi proved on 22.0% (k_dir) / 22.0% (k_dir^Lambda) of 24928 cover cells; 15s
+cand 1: su2 1 W 10368022852768.314453125 (log10 13.015696) at [[-0.0539, -0.0234], [0.8125, 0.875], [0.9375, 1.0]] seam False; W_seam 2549672821984.6406 W_off 10368022852768.314; CrL2 max 0.0009831; inL 0.220; cpu 5.6s
+ported tables: 11 forms, s_u 0.125 (k_dir) / 2 (k_dir^Lambda in the u1 rule), Sigma^Pi proved on 22.0% (k_dir) / 22.0% (k_dir^Lambda) of 24928 cover cells; 15s
+  cinf refine 0: 844 cells, s_rho 1.24451e+10
+  cinf refine 1: 956 cells, s_rho 9.49187e+09
+  cinf refine 2: 1068 cells, s_rho 8.69142e+09
+  cinf refine 3: 1180 cells, s_rho 8.13638e+09
+  cinf refine 4: 1292 cells, s_rho 7.89294e+09
+  cinf refine 5: 1404 cells, s_rho 7.69074e+09
+  cinf refine 6: 1516 cells, s_rho 7.51511e+09
+  cinf refine 7: 1628 cells, s_rho 7.41257e+09
+  cinf refine 8: 1740 cells, s_rho 7.34733e+09
+cand 2: su2 2 W 14491588755744.242187500 (log10 13.161116) at [[-0.0539, -0.0234], [0.8125, 0.875], [0.9375, 1.0]] seam False; W_seam 3563651930201.5015 W_off 14491588755744.242; CrL2 max 0.0006952; inL 0.220; cpu 7.0s
+ported tables: 11 forms, s_u 0.125 (k_dir) / 4 (k_dir^Lambda in the u1 rule), Sigma^Pi proved on 22.0% (k_dir) / 22.0% (k_dir^Lambda) of 24928 cover cells; 14s
+  cinf refine 0: 844 cells, s_rho 8.82042e+09
+  cinf refine 1: 956 cells, s_rho 6.7322e+09
+  cinf refine 2: 1068 cells, s_rho 6.1662e+09
+  cinf refine 3: 1180 cells, s_rho 5.77372e+09
+  cinf refine 4: 1292 cells, s_rho 5.60159e+09
+  cinf refine 5: 1404 cells, s_rho 5.45861e+09
+  cinf refine 6: 1516 cells, s_rho 5.33442e+09
+  cinf refine 7: 1628 cells, s_rho 5.26192e+09
+  cinf refine 8: 1740 cells, s_rho 5.21579e+09
+cand 4: su2 4 W 20390338818093.703125000 (log10 13.309424) at [[-0.0539, -0.0234], [0.8125, 0.875], [0.9375, 1.0]] seam False; W_seam 5014131993589.609 W_off 20390338818093.703; CrL2 max 0.0004916; inL 0.220; cpu 7.1s
+ported tables: 11 forms, s_u 0.125 (k_dir) / 8 (k_dir^Lambda in the u1 rule), Sigma^Pi proved on 22.0% (k_dir) / 22.0% (k_dir^Lambda) of 24928 cover cells; 16s
+cand 8: su2 8 W 28768982318039.894531250 (log10 13.458924) at [[-0.0539, -0.0234], [0.8125, 0.875], [0.9375, 1.0]] seam False; W_seam 7074403242145.632 W_off 28768982318039.895; CrL2 max 0.0003476; inL 0.220; cpu 5.8s
+ported tables: 11 forms, s_u 0.125 (k_dir) / 16 (k_dir^Lambda in the u1 rule), Sigma^Pi proved on 22.0% (k_dir) / 22.0% (k_dir^Lambda) of 24928 cover cells; 14s
+cand 16: su2 16 W 40640061076324.640625000 (log10 13.608954) at [[-0.0539, -0.0234], [0.8125, 0.875], [0.9375, 1.0]] seam False; W_seam 9993447001849.19 W_off 40640061076324.64; CrL2 max 0.0002458; inL 0.220; cpu 5.8s
+ported tables: 11 forms, s_u 0.125 (k_dir) / 32 (k_dir^Lambda in the u1 rule), Sigma^Pi proved on 22.0% (k_dir) / 22.0% (k_dir^Lambda) of 24928 cover cells; 16s
+cand 32: su2 32 W 57442363899626.843750000 (log10 13.759232) at [[-0.0539, -0.0234], [0.8125, 0.875], [0.9375, 1.0]] seam False; W_seam 14125055472923.203 W_off 57442363899626.84; CrL2 max 0.0001738; inL 0.220; cpu 5.8s
+ported tables: 11 forms, s_u 0.125 (k_dir) / 64 (k_dir^Lambda in the u1 rule), Sigma^Pi proved on 22.0% (k_dir) / 22.0% (k_dir^Lambda) of 24928 cover cells; 17s
+cand 64: su2 64 W 81213849282674.234375000 (log10 13.909630) at [[-0.0539, -0.0234], [0.8125, 0.875], [0.9375, 1.0]] seam False; W_seam 19970353440759.688 W_off 81213849282674.23; CrL2 max 0.0001229; inL 0.220; cpu 5.9s
+ported tables: 11 forms, s_u 0.125 (k_dir) / 128 (k_dir^Lambda in the u1 rule), Sigma^Pi proved on 22.0% (k_dir) / 22.0% (k_dir^Lambda) of 24928 cover cells; 18s
+cand 128: su2 128 W 114838303847177.093750000 (log10 14.060087) at [[-0.0539, -0.0234], [0.8125, 0.875], [0.9375, 1.0]] seam False; W_seam 28238450736798.863 W_off 114838303847177.1; CrL2 max 8.69e-05; inL 0.220; cpu 6.1s
+ported tables: 11 forms, s_u 0.125 (k_dir) / 256 (k_dir^Lambda in the u1 rule), Sigma^Pi proved on 22.0% (k_dir) / 22.0% (k_dir^Lambda) of 24928 cover cells; 18s
+cand 256: su2 256 W 162394994910770.937500000 (log10 14.210573) at [[-0.0539, -0.0234], [0.8125, 0.875], [0.9375, 1.0]] seam False; W_seam 39932420287388.52 W_off 162394994910770.94; CrL2 max 6.144e-05; inL 0.220; cpu 6.1s
+ported tables: 11 forms, s_u 0.125 (k_dir) / 512 (k_dir^Lambda in the u1 rule), Sigma^Pi proved on 22.0% (k_dir) / 22.0% (k_dir^Lambda) of 24928 cover cells; 18s
+cand 512: su2 512 W 229653494262697.781250000 (log10 14.361073) at [[-0.0539, -0.0234], [0.8125, 0.875], [0.9375, 1.0]] seam False; W_seam 56470973020345.29 W_off 229653494262697.78; CrL2 max 4.345e-05; inL 0.220; cpu 6.2s
+ported tables: 11 forms, s_u 0.125 (k_dir) / 1024 (k_dir^Lambda in the u1 rule), Sigma^Pi proved on 22.0% (k_dir) / 22.0% (k_dir^Lambda) of 24928 cover cells; 18s
+cand 1024: su2 1024 W 324773618261816.562500000 (log10 14.511581) at [[-0.0539, -0.0234], [0.8125, 0.875], [0.9375, 1.0]] seam False; W_seam 79860569898704.98 W_off 324773618261816.56; CrL2 max 3.072e-05; inL 0.220; cpu 6.1s
+ported tables: 11 forms, s_u 0.125 (k_dir) / 2048 (k_dir^Lambda in the u1 rule), Sigma^Pi proved on 22.0% (k_dir) / 22.0% (k_dir^Lambda) of 24928 cover cells; 16s
+cand 2048: su2 2048 W 459295370241248.812500000 (log10 14.662092) at [[-0.0539, -0.0234], [0.8125, 0.875], [0.9375, 1.0]] seam False; W_seam 112938844166711.97 W_off 459295370241248.8; CrL2 max 2.172e-05; inL 0.220; cpu 6.3s
+ported tables: 11 forms, s_u 0.125 (k_dir) / 4096 (k_dir^Lambda in the u1 rule), Sigma^Pi proved on 22.0% (k_dir) / 22.0% (k_dir^Lambda) of 24928 cover cells; 18s
+cand 4096: su2 4096 W 649538974380937.250000000 (log10 14.812605) at [[-0.0539, -0.0234], [0.8125, 0.875], [0.9375, 1.0]] seam False; W_seam 159718863180803.84 W_off 649538974380937.2; CrL2 max 1.536e-05; inL 0.220; cpu 6.2s
+ported tables: 11 forms, s_u 0.125 (k_dir) / 4 (k_dir^Lambda in the u1 rule), Sigma^Pi proved on 22.0% (k_dir) / 22.0% (k_dir^Lambda) of 24928 cover cells; 20s
+  cinf refine 0: 848 cells, s_rho 4.84332e+10
+  cinf refine 1: 960 cells, s_rho 3.66104e+10
+  cinf refine 2: 1072 cells, s_rho 3.33028e+10
+  cinf refine 3: 1184 cells, s_rho 3.11385e+10
+  cinf refine 4: 1296 cells, s_rho 3.00773e+10
+  cinf refine 5: 1408 cells, s_rho 2.94036e+10
+  cinf refine 6: 1520 cells, s_rho 2.89237e+10
+  cinf refine 7: 1632 cells, s_rho 2.86324e+10
+  cinf refine 8: 1744 cells, s_rho 2.83865e+10
+cand seam: su2 4 W 14303242593728.445312500 (log10 13.155435) at [[-0.0844, -0.0234], [0.75, 0.875], [-0.25, -0.125]] seam False; W_seam 3705342695296.6396 W_off 14303242593728.445; CrL2 max 0.002374; inL 0.220; cpu 7.8s
+DONE wscan p70 cpu 300s (build 171s) wall 2450s VmHWM 440 MB

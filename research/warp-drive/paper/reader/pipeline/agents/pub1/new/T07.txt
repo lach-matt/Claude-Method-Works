@@ -1,0 +1,130 @@
+#### The elements of Z of real part below 3 {#sec:is-z}
+
+The generator 1 + 𝒵 of [[def:iii-i10-1-1]] puts into Λ the numbers 1 + μ for the indicial roots μ of L̂_b(0) with
+0 < Re μ < 3. At the computational point these numbers are 3 and the ι ∈ Z of [[prop:is-iota]] with Re ι < 4
+([[prop:is-lambda]]), and those with Re ι < 3 give elements of Λ below 3 + ε_+. This subsection locates them, each to
+within 10⁻²¹: the real ones by changes of sign at printed rationals, the non-real ones by the criterion of
+[[lem:is-disc]] at printed centres; the data are the two tables of [[sec:tab-is]]. For l ≥ 1 we write
+𝒫_l := 64·10¹⁸P_l = Σ_(k=0)^6 π_k(κ)ι^k, κ = l(l + 2), with the integer coefficients π_k of [[sec:tab-a-sextic]], and
+𝒫_0 := 102400·10¹²C, so that, by [[eq:s14-c0]] at the computational point,
+
+    𝒫_0(ι) = −102400ι³ − 307198795200ι² − 204794385598692800ι + 409605307200000000.                   {#eq:is-c-int}
+
+**Lemma {#lem:is-disc}** (A simple root in a disc.) Let P be a polynomial, c ∈ ℂ, r > 0, and M ≥ |P″(ι)| for every
+ι with |ι − c| ≤ r. If |P(c)| + Mr²/2 < r|P′(c)|, then P has exactly one root in the open disc |ι − c| < r, and it is
+simple. This holds in particular if |Re P(c)| + |Im P(c)| + Mr²/2 < r max(|Re P′(c)|, |Im P′(c)|).
+
+*Proof.* Put L(ι) := P(c) + P′(c)(ι − c). By Taylor's formula with integral remainder,
+P(ι) − L(ι) = (ι − c)² ∫₀¹ (1 − t)P″(c + t(ι − c)) dt, so |P − L| ≤ Mr²/2 on the circle |ι − c| = r, where the
+modulus of L is at least r|P′(c)| − |P(c)| > Mr²/2. By Rouché's theorem P and L have the same number of roots in the
+open disc, counted with multiplicity, and L has exactly one, c − P(c)/P′(c), as |P(c)| < r|P′(c)|. The last assertion
+follows from the inequalities |w| ≤ |Re w| + |Im w| and |w| ≥ max(|Re w|, |Im w|). ∎
+
+**Lemma {#lem:is-z3}** (The elements of Z of real part below 3.) Let Z be the set of [[prop:is-iota]] and
+Z₃ := {ι ∈ Z : Re ι < 3}.
+
+(a) Every ι ∈ Z with Re ι ≥ 3 has Re ι > 3 + 4.99·10⁻⁶.
+
+(b) Z₃ has 2629 elements, 1269 real and 1360 non-real. For each row (l, j, r) of the first table of [[sec:tab-is]],
+𝒫_l takes values of opposite signs at r and at r + 10⁻²¹, and the interval (r, r + 10⁻²¹) contains exactly one root of
+𝒫_l; for each row (l, a, b) of the second table, the disc |ι − (a + ib)| < 10⁻²¹ contains exactly one root of 𝒫_l,
+and this root is not real. Z₃ consists of these 1269 real roots, these 680 non-real roots and their conjugates.
+
+(c) The first table has one row for l = 0, two for l = 1, three for each 2 ≤ l ≤ 135 and one for each
+136 ≤ l ≤ 999; the second has one row for each 136 ≤ l ≤ 815. Every ι ∈ Z₃ has 2 + 2.932·10⁻⁶ < Re ι < 3 − 1.439·10⁻⁵,
+and every non-real ι ∈ Z₃ has Re ι > 2.514.
+
+*Proof.* *The polynomials.* By [[prop:is-iota]], Z consists of the root of C greater than 2, the roots ι ≠ 2 of real
+part greater than 19/10 of the P_l, l ≥ 1, and the larger roots ι_v of p_(v), l ≥ 2. By [[prop:np-10-54]] (i), (ii) and
+its proof, C has exactly one root of real part greater than 19/10, and each P_l, l ≥ 1, exactly three, counted with
+multiplicity, among them 2 when l = 1.
+
+*The vector type.* By [[lem:s14-vector-distance]], ι_v = (Γ + (l + 1)²)^(1/2) − 499999 with Γ = 250002000000, which
+increases with l. At l = 2, (500002 + 4.99·10⁻⁶)² = 250002000008.9900199… < 250002000009 = Γ + 9; so
+ι_v > 3 + 4.99·10⁻⁶ for every l ≥ 2.
+
+*The rows.* For a row of the first table, 10¹²⁶𝒫_l(r) and 10¹²⁶𝒫_l(r + 10⁻²¹) (10⁶³𝒫_0(r) and 10⁶³𝒫_0(r + 10⁻²¹) when
+l = 0) are integers, and in every row their signs differ; so the interval holds a real root of P_l (of C when l = 0).
+For a row of the second table put c := a + ib. In every row a < 3 and b < 3, so |ι| < 6 on the disc. For 1 ≤ l ≤ 815,
+0 < κ ≤ 665855, and the coefficients of [[sec:tab-a-sextic]] give |π₂(κ)| ≤ 192κ² + 319992327003268κ +
+895982956005094002579 < 1.10914·10²¹, |π₃(κ)| < 127994763015010999375 and |π₄(κ)| < 319994650002515; so on |ι| ≤ 6
+
+    |𝒫_l″(ι)| ≤ 2|π₂(κ)| + 36|π₃(κ)| + 432|π₄(κ)| + 4320|π₅| + 38880|π₆|
+              < 2.2183·10²¹ + 4.6079·10²¹ + 1.4·10¹⁷ + 1.2·10¹² + 3·10⁶ < 7·10²¹.
+
+In [[lem:is-disc]] take the centre c, the radius 10⁻²¹ and M = 7·10²¹, so that Mr²/2 = 3.5·10⁻²¹ there; every row
+satisfies its last condition for 𝒫_l: 10¹³²𝒫_l(c) and 10¹¹⁰𝒫_l′(c) are Gaussian integers, and in every row
+
+    |Re 𝒫_l(c)| + |Im 𝒫_l(c)| + 3.5·10⁻²¹ < 10⁻²¹ max(|Re 𝒫_l′(c)|, |Im 𝒫_l′(c)|).
+
+So the disc holds exactly one root of P_l. As b > 10⁻²¹ the disc lies in {Im ι > 0}, and the root is not real; its
+conjugate is a root in the conjugate disc, P_l having real coefficients.
+
+*Counting.* The intervals and discs of all the rows, with the conjugate discs, are pairwise disjoint: any two numbers
+r of the first table differ by more than 2·10⁻²¹, the numbers b of the second table increase with l by more than
+2·10⁻²¹, and every b exceeds 10⁻²¹. They lie in {2 < Re ι < 3} and do not contain 2. So the roots of different rows are
+distinct, and they are roots of real part greater than 19/10, other than 2: one for l = 0; two for l = 1; three for
+2 ≤ l ≤ 815 (for 136 ≤ l ≤ 815 a real root and a conjugate pair); one for 816 ≤ l ≤ 999. By the counts above, for
+l ≤ 815 every root of C and of P_l of real part greater than 19/10, other than 2, lies in exactly one of these
+intervals and discs.
+
+*The other roots of P_l.* Let l ≥ 816, so that x = hκ ≥ 0.667488. For l ≤ 8365, x ≤ 70, and [[lem:s14-sextic-large]]
+gives the three roots of P_l of real part greater than 19/10 as ι_B, real, and ι_P, ῑ_P, not real ((c) there, as
+x ≥ 0.03). By [[lem:s14-sextic-split]] (v), |Π − Π⁰| < 0.57 on [0, 35], and the convex quadratic Π⁰ is below −79.6
+there, its values at 0 and at 35 being below −79.6 and −423; so Π < 0 on [0, 35]. For x ∈ [0.667488, 4] the row [0.5, 4]
+of [[sec:tab-a-pieces]] gives e_P ≤ 11h, so Re ι_P ≥ a(x) − hΠ(x)/2 − e_P > a(x) − 11h, where
+a(x) − 3 = 3(x − 2/3)/4 ≥ 6.16·10⁻⁴; so Re ι_P > 3 + 6·10⁻⁴. For x ∈ [4, 70], a(x) ≥ 11/2 and
+h|Π(x)|/2 + e_P ≤ h(1990 + 4.17)/2 + 72h < 0.0011, so Re ι_P > 5.49. For x ≥ 1.002, that is l ≥ 1000, (a) there and the
+rows of [[sec:tab-a-pieces]] give ι_B ≥ 2 + x − hc(x) − e_B, which is at least 3.002 − 39.004h > 3.0019 for x ≤ 4, at
+least 6 − 321.1h for 4 ≤ x ≤ 16, and at least 18 − 5184h for 16 ≤ x ≤ 70. For l ≥ 8365, [[cor:t49-right]] gives three
+roots of real part greater than 51. So for 816 ≤ l ≤ 999 the root in the interval of the first table, being real, is
+ι_B, and the two other roots of real part greater than 19/10 have real part greater than 3 + 6·10⁻⁴; for l ≥ 1000 all
+three have real part greater than 3 + 6·10⁻⁴.
+
+*Conclusion.* In every row r + 10⁻²¹ < 3, resp. a + 10⁻²¹ < 3, so the roots of the tables lie in Z₃; every other element
+of Z has real part greater than 3 + 4.99·10⁻⁶, by the last two steps and the vector type. This gives (a) and (b), the
+counts of (b) being those of the rows. (c) is read off the tables: the least r is 2.000002932350446240725, at l = 2; the
+numbers r + 10⁻²¹ and a + 10⁻²¹ are below 2.99998561, the largest being at l = 999; and every a exceeds 2.5141162, the
+least being at l = 136. ∎
+
+#### The set Λ below 3 + ε_+ {#sec:is-lambda}
+
+**Proposition {#prop:is-lambda}** (Λ ∩ {Re ≤ 3 + ε_+}.) Let ℬ be the set of the 29 numbers
+
+    λ_♯,   λ_♯ + 1 + δ′₁,   λ_♯ + 1 + δ₂,   2 + c (c ∈ σ^(2)),   5/2 + c (c ∈ σ^(3)),   3,
+
+let Λ_ℬ be the smallest set, closed under conjugation, that contains the generators of [[def:iii-i10-1-1]] other than
+1 + 𝒵 and satisfies Λ_ℬ + w ⊂ Λ_ℬ for every increment w of that definition, and for ι ∈ Z₃ ([[lem:is-z3]]) put
+y_ι := 3 − Re ι. Then, for ε_+ < δ̄,
+
+    Λ_ℬ ∩ {Re ≤ 3 + ε_+} = {β + p𝔡₀ + q𝔡₁ ≤ 3 + ε_+ : β ∈ ℬ, p, q ∈ ℕ₀},
+    Λ ∩ {Re ≤ 3 + ε_+} = (Λ_ℬ ∩ {Re ≤ 3 + ε_+}) ∪ {ι + p𝔡₀ + q𝔡₁ : ι ∈ Z₃, p, q ∈ ℕ₀, p𝔡₀ + q𝔡₁ ≤ y_ι + ε_+}.
+
+The elements of Λ_ℬ ∩ {Re ≤ 3 + ε_+} are real; ι + p𝔡₀ + q𝔡₁ is real exactly when ι is, and the non-real ones have
+real part greater than 2.514. Every element of Λ of real part at most 2.514 is real, and every element of Λ ∖ Λ_ℬ has
+real part greater than 2 + 2.932·10⁻⁶.
+
+*Proof.* By [[def:iii-i10-1-1]], Λ is the set of the g + w₁ + … + w_s and their conjugates, with g a generator and w_i
+increments; Λ_ℬ is the set of those with g a generator of Λ_ℬ, and their conjugates. Every generator of Λ_ℬ and
+every increment has real part at least λ_♯ > 3/2, resp. 𝔡₁ > 0, so below 3 + ε_+ only such generators below 3 + ε_+
+and increments below 3 + ε_+ − λ_♯ < 1.5 enter, and all of these are real. The generators there: π_1ℰ_++ gives λ_♯
+plus increments ([[prop:is-ci-pp]] (b)); π_1𝒢 = {2} ∪ (2 + π_1ℰ_ind) + ℕ₀ gives 2 plus increments; π_1ℰ^C_I gives
+2 + c, 5/2 + c and 3 ([[prop:is-ci-pp]] (a)); λ_♯ and 3; and 2 + π_1ℰ_col ⊂ π_1𝒢 + ℕ₀. The increments below 1.5 are
+those of [[eq:is-low]] ([[prop:is-ind]], [[prop:is-iota]]) and 1, each a sum of 𝔡₀, 𝔡₁, 1, 1 + δ′₁ and 1 + δ₂. A sum
+with an increment of real part at least 1 added to a generator other than λ_♯ is at least 3, with equality only for
+2 + 1; added to λ_♯ it is λ_♯ + 1, λ_♯ + 1 + δ′₁ or λ_♯ + 1 + δ₂ plus 𝔡₀'s and 𝔡₁'s, and λ_♯ + 1 = 5/2 + a. Two such
+increments give at least λ_♯ + 2. So every element of Λ_ℬ below 3 + ε_+ is β + p𝔡₀ + q𝔡₁ with β ∈ ℬ, and each such sum
+lies in Λ_ℬ.
+
+*The generator 1 + 𝒵.* At the computational point (C1) holds (the proof of [[prop:is-mult]]), and by
+[[prop:iii-f1-2-3]] the indicial roots of L̂_b(0) of real part in (0, 3) are 2 and the ι^C_(·,+) − 1 of real part
+below 3: in its list the other entries after the semicolons are integers at least 3 or numbers 1 + ι^Υ of real part
+greater than 3, the root 3 of □^C at vector type 1 is removed there, and the entries before the semicolons have real
+part at most 0. The ι^C_(·,+) are the elements of Z. So 1 + 𝒵 = {3} ∪ {ι ∈ Z : Re ι < 4}, and 3 ∈ ℬ. Let ι ∈ Z with
+Re ι < 4. If Re ι ≥ 3, then Re ι > 3 + 4.99·10⁻⁶ > 3 + ε_+ ([[lem:is-z3]] (a)), and so is every g + w₁ + … + w_s with
+g = ι. If Re ι < 3, then ι ∈ Z₃ and Re ι > 2 + 2.932·10⁻⁶ ([[lem:is-z3]] (c)); an increment of real part at least 1
+then gives real part greater than 3 + 2.932·10⁻⁶ > 3 + ε_+, and the increments of real part below 1 are 𝔡₀ and 𝔡₁
+([[eq:is-low]], [[prop:is-iota]]). So the sums with g = ι of real part at most 3 + ε_+ are the ι + p𝔡₀ + q𝔡₁ with
+p𝔡₀ + q𝔡₁ ≤ y_ι + ε_+, and each lies in Λ, as 𝔡₀ and 𝔡₁ are increments ([[prop:is-ind]]). Z₃ is closed under
+conjugation, the polynomials having real coefficients, and 𝔡₀ and 𝔡₁ are real; so the conjugates add nothing. The
+statements on real parts follow from [[lem:is-z3]] (a), (c). ∎

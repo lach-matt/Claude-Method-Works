@@ -1,0 +1,123 @@
+12:27:41 encl start s1
+12:53:42 encl end s1 rc 0
+12:53:42 encl start s2
+13:19:53 encl end s2 rc 0
+13:20:35 chainQ start (budget 5700 s from 13:20:35)
+13:20:35 mapcheck s1
+13:22:06 mapcheck s1 rc 1
+13:22:06 mapcheck s2
+13:23:45 mapcheck s2 rc 1
+13:23:45 started 1 4 -2.0 q_dDK 1e-05 _ZSC_ref (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_CSTAR=0.375) levelJ_ref.py f8fc0999 [timeout 5510]
+13:35:29 end 1 4 -2.0 q_dDK_ZSC_ref rc 0
+13:35:29 mapcheck s1
+13:37:15 mapcheck s1 rc 0
+13:37:15 mapcheck s2
+13:39:07 mapcheck s2 rc 0
+13:39:07 started 1 4 -2.0 q_dDK 1e-05 _ZSC_P (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_CSTAR=0.375 DZ_PATCH=dz1,zt,dz2,zfrmax) levelJ_dz.py 2361a70b [timeout 4588]
+13:52:47 end 1 4 -2.0 q_dDK_ZSC_P rc 0
+13:52:47 started 2 4 -2.0 q_dDK 3e-05 _ZSC_ref (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_CSTAR=0.375) levelJ_ref.py f8fc0999 [timeout 3768]
+14:08:40 end 2 4 -2.0 q_dDK_ZSC_ref rc 0
+14:08:40 started 2 4 -2.0 q_dDK 3e-05 _ZSC_P (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_CSTAR=0.375 DZ_PATCH=dz1,zt,dz2,zfrmax) levelJ_dz.py 2361a70b [timeout 2815]
+14:24:08 end 2 4 -2.0 q_dDK_ZSC_P rc 0
+14:24:08 chainQ stop: next needs ~2100 s, 1887 s left (levelJ_ref.py|_ZSC_ref|SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_CSTAR=0.375|1 4 -1.1 1e-06|2100)
+14:24:08 chainQ done
+14:24:27 chainQ2 start (budget 5700 s)
+14:24:28 started 1 4 -1.1 q_dDK 1e-06 _ZSC_ref (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_CSTAR=0.375) levelJ_ref.py f8fc0999 runJ.sh [timeout 5700]
+14:52:30 end 1 4 -1.1 q_dDK_ZSC_ref rc 0
+14:52:30 started 2 4 -1.1 q_dDK 3e-06 _ZSC_ref (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_CSTAR=0.375) levelJ_ref.py f8fc0999 runJ.sh [timeout 4017]
+15:23:03 end 2 4 -1.1 q_dDK_ZSC_ref rc 0
+15:23:04 started 1 4 -1.1 q_dDK 1e-06 _ZSC_P (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_CSTAR=0.375 DZ_PATCH=dz1,zt,dz2,zfrmax) levelJ_dz.py 2361a70b runJ.sh [timeout 2184]
+15:50:20 end 1 4 -1.1 q_dDK_ZSC_P rc 0
+15:50:20 chainQ2 stop (popfit rc 1, 547 s left)
+15:50:20 chainQ2 done
+15:50:24 chainQ2 start (budget 5700 s)
+15:50:25 started 2 4 -1.1 q_dDK 3e-06 _ZSC_P (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_CSTAR=0.375 DZ_PATCH=dz1,zt,dz2,zfrmax) levelJ_dz.py 2361a70b runJ.sh [timeout 5700]
+16:19:49 end 2 4 -1.1 q_dDK_ZSC_P rc 0
+16:19:49 started 2 4 -2.0 q_dDK 3e-05 _ZSC_C (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_CSTAR=0.375 DZ_PATCH=dz1,dz2max,zfrmax) levelJ_dz.py 2361a70b runJ.sh [timeout 3935]
+16:35:42 end 2 4 -2.0 q_dDK_ZSC_C rc 0
+16:35:42 started 1 4 -1.1 q_dDK 1e-06 _ZSC_C (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_CSTAR=0.375 DZ_PATCH=dz1,dz2max,zfrmax) levelJ_dz.py 2361a70b runJ.sh [timeout 2982]
+16:59:48 end 1 4 -1.1 q_dDK_ZSC_C rc 0
+16:59:48 started 1 4 -2.0 q_dDK 1e-05 _ZSC_dz2 (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_CSTAR=0.375 DZ_PATCH=dz2) levelJ_dz.py 2361a70b runJ.sh [timeout 1536]
+17:10:42 end 1 4 -2.0 q_dDK_ZSC_dz2 rc 0
+17:10:42 chainQ2 stop (popfit rc 1, 882 s left)
+17:10:42 chainQ2 done
+17:10:53 chainQ2 start (budget 5700 s)
+17:10:53 started 2 4 -1.1 q_dDK 3e-05,1e-05,3e-06,1e-06 _R24_ref () levelJ_ref.py f8fc0999 runJ.sh [timeout 5700]
+18:00:45 end 2 4 -1.1 q_dDK_R24_ref rc 0
+18:00:45 started 2 4 -1.1 q_dDK 3e-06 _ZSC_C (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_CSTAR=0.375 DZ_PATCH=dz1,dz2max,zfrmax) levelJ_dz.py 2361a70b runJ.sh [timeout 2708]
+18:19:10 end 2 4 -1.1 q_dDK_ZSC_C rc 0
+18:19:11 started 2 4 -2.0 q_dDK 3e-05 _ZSC_dz1 (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_CSTAR=0.375 DZ_PATCH=dz1) levelJ_dz.py 2361a70b runJ.sh [timeout 1603]
+18:30:00 end 2 4 -2.0 q_dDK_ZSC_dz1 rc 0
+18:30:00 chainQ2 stop (popfit rc 1, 953 s left)
+18:30:00 chainQ2 done
+18:30:09 chainQ2 start (budget 5700 s)
+18:30:09 started 2 4 -1.1 q_dDK 3e-05,1e-05,3e-06,1e-06 _R24_P (DZ_PATCH=dz1,zt,dz2,zfrmax) levelJ_dz.py 2361a70b runJ.sh [timeout 5700]
+19:12:42 end 2 4 -1.1 q_dDK_R24_P rc 0
+19:12:42 started 1 4 -2.0 q_dDK 1e-05 _ZSC_zt (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_CSTAR=0.375 DZ_PATCH=zt) levelJ_dz.py 2361a70b runJ.sh [timeout 3147]
+19:23:09 end 1 4 -2.0 q_dDK_ZSC_zt rc 0
+19:23:09 started 1 4 -2.0 q_dDK 1e-05 _ZSC_dz1 (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_CSTAR=0.375 DZ_PATCH=dz1) levelJ_dz.py 2361a70b runJ.sh [timeout 2520]
+19:32:28 end 1 4 -2.0 q_dDK_ZSC_dz1 rc 0
+19:32:29 started 2 4 -2.0 q_dDK 3e-05 _ZSC_dz2 (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_CSTAR=0.375 DZ_PATCH=dz2) levelJ_dz.py 2361a70b runJ.sh [timeout 1961]
+19:43:31 end 2 4 -2.0 q_dDK_ZSC_dz2 rc 0
+19:43:31 started 2 4 -2.0 q_dDK 3e-05 _ZSC_zt (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_CSTAR=0.375 DZ_PATCH=zt) levelJ_dz.py 2361a70b runJ.sh [timeout 1298]
+19:53:26 end 2 4 -2.0 q_dDK_ZSC_zt rc 0
+19:53:26 chainQ2 stop (popfit rc 1, 703 s left)
+19:53:26 chainQ2 done
+19:53:45 chainQ2 start (budget 5700 s)
+19:53:45 started 2 4 -2.0 q_dDK 3e-05 _ZSC_zfrmax (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_CSTAR=0.375 DZ_PATCH=zfrmax) levelJ_dz.py 2361a70b runJ.sh [timeout 5700]
+20:03:33 end 2 4 -2.0 q_dDK_ZSC_zfrmax rc 0
+20:03:33 started 1 4 -1.1 q_dDK 1e-06 _ZSC_dz2 (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_CSTAR=0.375 DZ_PATCH=dz2) levelJ_dz.py 2361a70b runJ.sh [timeout 5112]
+20:21:58 end 1 4 -1.1 q_dDK_ZSC_dz2 rc 0
+20:21:59 started 2 4 -1.1 q_dDK 3e-06 _ZSC_dz2 (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_CSTAR=0.375 DZ_PATCH=dz2) levelJ_dz.py 2361a70b runJ.sh [timeout 4007]
+20:41:29 end 2 4 -1.1 q_dDK_ZSC_dz2 rc 0
+20:41:30 started 1 4 -1.1 q_dDK 1e-06 _ZSC_dz1 (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_CSTAR=0.375 DZ_PATCH=dz1) levelJ_dz.py 2361a70b runJ.sh [timeout 2836]
+20:54:54 end 1 4 -1.1 q_dDK_ZSC_dz1 rc 0
+20:54:54 started 2 4 -1.1 q_dDK 3e-06 _ZSC_dz1 (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_CSTAR=0.375 DZ_PATCH=dz1) levelJ_dz.py 2361a70b runJ.sh [timeout 2031]
+21:08:44 end 2 4 -1.1 q_dDK_ZSC_dz1 rc 0
+21:08:44 chainQ2 stop (popfit rc 1, 1201 s left)
+21:08:44 chainQ2 done
+21:23:48 chainQ3 start (budget 5700 s, pid 3493)
+21:23:49 started 1 4 -1.1 q_dDK 1e-06 _ZSC_PT (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_CSTAR=0.375 DZ_PATCH=dz1pt,ztpt,dz2,zfrmax) levelJ_dz2.py 3264e3f7 runJ.sh [timeout 5700, avail 9012 MB]
+21:42:32 end 1 4 -1.1 q_dDK_ZSC_PT rc 0
+21:42:33 started 2 4 -1.1 q_dDK 3e-06 _ZSC_PT (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_CSTAR=0.375 DZ_PATCH=dz1pt,ztpt,dz2,zfrmax) levelJ_dz2.py 3264e3f7 runJ.sh [timeout 4576, avail 9143 MB]
+22:00:23 end 2 4 -1.1 q_dDK_ZSC_PT rc 0
+22:00:23 started 1 4 -2.0 q_dDK 1e-05 _LZSC_P (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_CSTAR=0.375 DZ_PATCH=dz1,zt,dz2,zfrmax) levelL_dz.py f50425ca runJ.sh [timeout 3505, avail 8496 MB]
+22:10:20 end 1 4 -2.0 q_dDK_LZSC_P rc 0
+22:10:21 started 2 4 -2.0 q_dDK 3e-05 _LZSC_P (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_CSTAR=0.375 DZ_PATCH=dz1,zt,dz2,zfrmax) levelL_dz.py f50425ca runJ.sh [timeout 2908, avail 8365 MB]
+22:21:15 end 2 4 -2.0 q_dDK_LZSC_P rc 0
+22:21:15 started 1 4 -2.0 q_dDK 1e-05 _LZSY_ref (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375) levelL_dz.py f50425ca runJ.sh [timeout 2253, avail 8373 MB]
+22:31:55 end 1 4 -2.0 q_dDK_LZSY_ref rc 0
+22:31:55 started 2 4 -2.0 q_dDK 3e-05 _LZSY_ref (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375) levelL_dz.py f50425ca runJ.sh [timeout 1613, avail 8352 MB]
+22:41:33 end 2 4 -2.0 q_dDK_LZSY_ref rc 0
+22:41:33 started 1 4 -2.0 q_dDK 1e-05 _LZSY_P (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375 DZ_PATCH=dz1,zt,dz2,zfrmax) levelL_dz.py f50425ca runJ.sh [timeout 1035, avail 8412 MB]
+22:51:21 end 1 4 -2.0 q_dDK_LZSY_P rc 0
+22:51:22 chainQ3 stop (popfit rc 1, 447 s left)
+22:51:22 chainQ3 done
+22:51:41 chainQ3 start (budget 5700 s, pid 12164)
+22:51:42 started 2 4 -2.0 q_dDK 3e-05 _LZSY_P (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375 DZ_PATCH=dz1,zt,dz2,zfrmax) levelL_dz.py f50425ca runJ.sh [timeout 5699, avail 8502 MB]
+23:00:57 end 2 4 -2.0 q_dDK_LZSY_P rc 0
+23:00:57 started 1 4 -2.0 q_dDK 1e-05 _ZSC_G (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_CSTAR=0.375 DZ_PATCH=dz1,zt,dz2,zfr) levelJ_dz2.py 3264e3f7 runJ.sh [timeout 5144, avail 8494 MB]
+23:10:05 end 1 4 -2.0 q_dDK_ZSC_G rc 0
+23:10:06 started 2 4 -2.0 q_dDK 3e-05 _ZSC_G (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_CSTAR=0.375 DZ_PATCH=dz1,zt,dz2,zfr) levelJ_dz2.py 3264e3f7 runJ.sh [timeout 4596, avail 7946 MB]
+23:18:54 end 2 4 -2.0 q_dDK_ZSC_G rc 0
+23:18:54 started 1 4 -2.0 q_dDK 1e-05 _JZSY_P (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375 DZ_PATCH=dz1,zt,dz2,zfrmax) levelJ_dz2.py 3264e3f7 runJ.sh [timeout 4067, avail 8448 MB]
+23:27:58 end 1 4 -2.0 q_dDK_JZSY_P rc 0
+23:27:59 started 2 4 -2.0 q_dDK 3e-05 _JZSY_P (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375 DZ_PATCH=dz1,zt,dz2,zfrmax) levelJ_dz2.py 3264e3f7 runJ.sh [timeout 3523, avail 8063 MB]
+23:36:31 end 2 4 -2.0 q_dDK_JZSY_P rc 0
+23:36:32 started 1 4 -1.1 q_dDK 1e-06 _ZSC_PTG (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_CSTAR=0.375 DZ_PATCH=dz1pt,ztpt,dz2,zfr) levelJ_dz2.py 3264e3f7 runJ.sh [timeout 3010, avail 8381 MB]
+23:56:21 end 1 4 -1.1 q_dDK_ZSC_PTG rc 0
+23:56:21 started 2 4 -1.1 q_dDK 3e-06 _ZSC_PTG (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_CSTAR=0.375 DZ_PATCH=dz1pt,ztpt,dz2,zfr) levelJ_dz2.py 3264e3f7 runJ.sh [timeout 1820, avail 8556 MB]
+00:13:19 end 2 4 -1.1 q_dDK_ZSC_PTG rc 0
+00:13:19 chainQ3 stop (popfit rc 1, 802 s left)
+00:13:19 chainQ3 done
+00:13:31 chainQ3 start (budget 5700 s, pid 18337)
+00:13:31 started 1 4 -2.0 q_dDK 1e-05 _ZSC_PT (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_CSTAR=0.375 DZ_PATCH=dz1pt,ztpt,dz2,zfrmax) levelJ_dz2.py 3264e3f7 runJ.sh [timeout 5699, avail 8463 MB]
+00:22:49 end 1 4 -2.0 q_dDK_ZSC_PT rc 0
+00:22:49 started 2 4 -2.0 q_dDK 3e-05 _ZSC_PT (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_CSTAR=0.375 DZ_PATCH=dz1pt,ztpt,dz2,zfrmax) levelJ_dz2.py 3264e3f7 runJ.sh [timeout 5141, avail 8536 MB]
+00:31:59 end 2 4 -2.0 q_dDK_ZSC_PT rc 0
+00:31:59 started 1 4 -2.0 q_dDK 1e-05 _LLA_ref (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375 SK_YT=1 SK_YP=1 SK_X1=2 SK_JNT=1) levelL_dz.py f50425ca runJ.sh [timeout 4591, avail 7944 MB]
+00:40:13 end 1 4 -2.0 q_dDK_LLA_ref rc 0
+00:40:13 started 1 4 -2.0 q_dDK 1e-05 _LLA_P (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375 SK_YT=1 SK_YP=1 SK_X1=2 SK_JNT=1 DZ_PATCH=dz1,zt,dz2,zfrmax) levelL_dz.py f50425ca runJ.sh [timeout 4097, avail 8767 MB]
+00:48:42 end 1 4 -2.0 q_dDK_LLA_P rc 0
+00:48:42 chainQ3 stop (popfit rc 2, 3588 s left)
+00:48:42 chainQ3 done

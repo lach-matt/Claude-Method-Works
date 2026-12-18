@@ -1,0 +1,19 @@
+{
+ "served": {
+  "varpi": 19447
+ },
+ "fell_back": {
+  "alphaA": 24928,
+  "aA1": 24928,
+  "aA7": 24928,
+  "varpi": 5481
+ },
+ "refusals": {
+  "missing-leaf": 30409
+ },
+ "store": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpf1/store/p1A_b",
+ "levels": 1,
+ "leaves": 2880,
+ "label": "FLOAT",
+ "trace": []
+}

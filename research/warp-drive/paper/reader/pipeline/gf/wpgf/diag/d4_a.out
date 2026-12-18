@@ -1,0 +1,2 @@
+
+[run.sh] rc -15 cpu 78.0 s wall 626 s maxrss 167 MB

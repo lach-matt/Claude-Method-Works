@@ -1,0 +1,31 @@
+2026-12-12T16:25:24Z start (12927 MB available): bash /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rcpf2/scripts/gftest.sh
+== /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpdp/wpd.py (wpdp_wpd_1477e3e6) config.json c870dad1
+extra cpf2: 1 chunks written, 8.0 CPU-s
+[vm] VmHWM 120984 kB, CPU 8.5 s
+addq rc 0; config.json aa5fb84e; extras ['cpf2', 'cpf3', 'cpfm0']
+c00100.cpf2.npz
+c00100.cpf2.npz.sha256
+L00/c00100.cpf2.npz n 2 cpu/cell 3.9 interior [0, 0] mhere [0, 0] nsntnx [(1, 1, 1), (1, 1, 1)] wpd 22505157197357.0
+   F_0_0 ['55.0598', '42.3676'] raw ['55.0598', '42.3676'] F_1_0 - meta keys ['background', 'chunk_sha256', 'module_md5', 'name', 'version']
+meta {"version": 1, "name": "cpf2", "module_md5": "fb70b41cc9df79489f84a386790cdbc2", "background": "prod:7e3031563bce9558462c30329dfc332f3e24cb2069d0ca8a9807a4ffc3f0884f", "chunk_sha256": "ddbf8c2d1b5208f3aee98eb3c4fee2eb883e18f53b5a5863731880e86d8c230d"}
+{'F_0_p_raw': [1.1896323346150142, 0.8761260918429997], 'F_0_p': [1.1896323346150142, 0.8761260918429997], 'F_0_m_raw': [3.64847368438073, 3.3844930429803712], 'F_0_m': [3.64847368438073, 3.3844930429803712], 'F_0_par_raw': [5.400377189843913, 4.849905677390055], 'F_0_par': [5.400377189843913, 4.849905677390055], 'F_0_0_raw': [55.05983675991915, 42.36755130327845], 'F_0_0': [55.05983675991915, 42.36755130327845], 'FD_0_raw': [8.155529102935995, 7.109661742076701], 'FD_0': [8.155529102935995, 7.109661742076701]}
+== /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rcpf2/gf/wpd.py (gf_wpd_15288c29) config.json c870dad1
+cpfmod2: the wpd.py running (/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rcpf2/gf/wpd.py, md5 15288c29076a7b9c0b2d9ab6a8e4c9fb) is neither the store's record (acca2d4e2680ffddc422c4ae8370008f) nor one of ['1477e3e67e2d9cec31da0fd2adf4995b', 'c0bb1c5ac64fe0086fdba0b50f4e2675']
+[vm] VmHWM 35404 kB, CPU 0.1 s
+addq rc 1; config.json c870dad1; extras ['cpf3', 'cpfm0']
+== /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rcpf2/gf4/wpd.py (gf4_wpd_042da6c7) config.json c870dad1
+cpfmod2: the wpd.py running (/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rcpf2/gf4/wpd.py, md5 042da6c7cdcf7400e995ce37e05b01c0) is neither the store's record (acca2d4e2680ffddc422c4ae8370008f) nor one of ['1477e3e67e2d9cec31da0fd2adf4995b', 'c0bb1c5ac64fe0086fdba0b50f4e2675']
+[vm] VmHWM 37616 kB, CPU 0.1 s
+addq rc 1; config.json c870dad1; extras ['cpf3', 'cpfm0']
+== /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rcpf2/gf/wpd_v1_gf.py (gf_wpd_v1_gf_15288c29) config.json c870dad1
+extra cpf2: 1 chunks written, 7.2 CPU-s
+[vm] VmHWM 121108 kB, CPU 7.5 s
+addq rc 0; config.json aa5fb84e; extras ['cpf2', 'cpf3', 'cpfm0']
+c00100.cpf2.npz
+c00100.cpf2.npz.sha256
+L00/c00100.cpf2.npz n 2 cpu/cell 3.5 interior [0, 0] mhere [0, 0] nsntnx [(1, 1, 1), (1, 1, 1)] wpd -1.0
+   F_0_0 ['55.0598', '42.3676'] raw ['55.0598', '42.3676'] F_1_0 - meta keys ['background', 'chunk_sha256', 'gf_md5', 'module_md5', 'name', 'version']
+meta {"version": 1, "name": "cpf2", "module_md5": "fb70b41cc9df79489f84a386790cdbc2", "gf_md5": "1e5294a6cd539fb42718318bf71e1f88", "background": "prod:7e3031563bce9558462c30329dfc332f3e24cb2069d0ca8a9807a4ffc3f0884f", "chunk_sha256": "ddbf8c2d1b5208f3aee98eb3c4fee2eb883e18f53b5a5863731880e86d8c230d"}
+{'F_0_p_raw': [1.189632334614998, 0.8761260918429797], 'F_0_p': [1.189632334614998, 0.8761260918429797], 'F_0_m_raw': [3.6484736843807095, 3.3844930429803517], 'F_0_m': [3.6484736843807095, 3.3844930429803517], 'F_0_par_raw': [5.400377189843884, 4.849905677390021], 'F_0_par': [5.400377189843884, 4.849905677390021], 'F_0_0_raw': [55.05983675991833, 42.36755130327739], 'F_0_0': [55.05983675991833, 42.36755130327739], 'FD_0_raw': [8.155529102935935, 7.109661742076637], 'FD_0': [8.155529102935935, 7.109661742076637]}
+JOB cpu_s 16.9 maxrss_kB 121108 rc 0
+2026-12-12T16:25:41Z end rc=0

@@ -1,0 +1,60 @@
+{
+ "EDITS": [
+  [
+   "because 2P + Q = (1 + x)m and P + 2Q = (1 − x)n vanish at x = −1 and x = 1 and b = (1 − x²)s\n([[pending:lem-tl5-cip-axis]]); its form is the double-null form, and the invariances hold for every metric of the\nclass. (b) Each correction is (v − 1/2)^κ times a smooth function, and m, n, s vanish for the seed. (c) is the\ndefinition. ∎",
+   "because 2P + Q = (1 + x)m and P + 2Q = (1 − x)n vanish at x = −1 and x = 1 and b = (1 − x²)s\n([[lem:tl5-cip-fields]], in the coordinates (u, v)); its form is the double-null form, and the invariances hold for\nevery metric of the class. (b) Each correction is (v − 1/2)^κ times a smooth function, and m, n, s vanish for the\nseed. (c) is the definition. ∎"
+  ],
+  [
+   "**Remark {#rem:appc-rhs-origin}** (What the sequence evaluates.) In exact arithmetic, with exact jets of a metric of the\nclass, X_R, X_m, X_n, X_W and X_s are the values of ∂_u∂_vR, ∂_u∂_vm, ∂_u∂_vn, ∂_u∂_vW and ∂_v²s determined by the five\nequations f̃_11 − f̃_xx = 0, f̃_22 − f̃_xx = 0, f̃_xx = 0, f̃_ln = 0 and f̃_lx = 0 of [[eq:appc-regular]], the first two\ndivided by 1 + x and 1 − x, which divide them as polynomials [[pending:appc-evolution-identity]]. This is why a fixed\npoint of the cell maps approximates the solution of the characteristic problem. Neither the definition of ĝ nor its\ncertificate uses it.",
+   "**Remark {#rem:appc-rhs-origin}** (What the sequence evaluates.) The rule follows the characteristic problem through\n(c) of [[def:appc-cell]], whose outputs X_R, X_m, X_n, X_W and X_s stand for ∂_u∂_vR, ∂_u∂_vm, ∂_u∂_vn, ∂_u∂_vW and\n∂_v²s; this is why a fixed point of the cell maps approximates the solution of the characteristic problem. Neither the\ndefinition of ĝ nor its certificate uses it."
+  ],
+  [
+   "defined these are the operations of the binary64 format of the IEEE standard [[pending:ref-ieee-754]], with rounding to",
+   "defined these are the operations of the binary64 format of the IEEE standard [IEEE19], with rounding to"
+  ],
+  [
+   "of the Secure Hash Standard [[pending:ref-fips-180-4]] applied to the sequence of its character numbers, one byte per",
+   "of the Secure Hash Standard [NIST15] applied to the sequence of its character numbers, one byte per"
+  ],
+  [
+   "every quantity that argument uses: the derivatives in (u, v, x) follow by [[eq:tl5-chain]] with the element's chart, and\nthe Lie derivatives of Ric(ĝ) along the commutation fields of the level-K estimate, weighted by μ^(|I|/2), are explicit\ncombinations of these derivatives, of f_ab themselves and of the fields' jets, as [[pending:lem-tl5-f3-residual]] states.\nWith the weight φ of the weighted norm, whose rates are those of [[pending:lem-tl5-l7-rates]], the target of element (i,\nj) is",
+   "every quantity that argument uses: the derivatives in (u, v, x) follow by [[eq:tl5-chain]] with the element's chart, and\nthe Lie derivatives of Ric(ĝ) along the commutation fields of the level-K estimate, weighted by μ^(|I|/2), are bounded\non U_ij by sums of products of the suprema over U_ij of these derivatives with suprema there of explicit functions of\nthe fields' jets and of the point ([[lem:tl5-hf-residual]], whose hypothesis on the f̃_ab holds by\n[[lem:appc-regular]]). With the weight φ of the weighted norm, formed as in [[prop:tl5-hf-linear]] from its admissible\nrates a_o, a_i ([[def:tl5-hf-norm]]; at level four those of [[def:tl5-hf4-constants]] and (b) of [[thm:tl5-hfpsi4]]),\nthe target of element (i, j) is"
+  ],
+  [
+   "    f_ij := f e^(φ_ij/2),   φ_ij := min over U_ij of φ,                                                 {#eq:appc-target}\n\nwhere f is the target of the case ([[sec:appc-outcomes]]); since e^(−φ/2) ≤ e^(−φ_ij/2) on U_ij, a pointwise bound f_ij\non U_ij for every element gives the weighted norm of the residual at most the bound that f gives with φ ≡ 0 on the\nwhole region.",
+   "    f_ij := f e^(φ_ij/2),   φ_ij := min of φ over the points of U_ij in the tilted domain,              {#eq:appc-target}\n\nwhere f is the target of the case ([[sec:appc-outcomes]]) and the tilted domain is that of [[def:tl5-wg-domains]], on\nwhich φ is defined and the weighted norm is taken; an element with no point of U_ij in it needs no target f_ij. Since\ne^(−φ/2) ≤ e^(−φ_ij/2) at the points of U_ij in the tilted domain, a pointwise bound f_ij on U_ij for every element\ngives the weighted norm of the residual at most the bound that f gives with φ ≡ 0 on the whole region."
+  ]
+ ],
+ "REFS": [
+  [
+   "- [IK03] A. Ishibashi, H. Kodama, *Stability of higher-dimensional Schwarzschild black holes*, Prog. Theor. Phys. 110",
+   "- [IEEE19] Microprocessor Standards Committee of the IEEE Computer Society, *IEEE Standard for Floating-Point\n  Arithmetic*, IEEE Std 754-2019 (revision of IEEE Std 754-2008), IEEE, Piscataway, NJ (2019).\n  doi:10.1109/IEEESTD.2019.8766229"
+  ],
+  [
+   "- [Poi02] E. Poisson, *A reformulation of the Barrabès–Israel null-shell formalism*, preprint (2002).",
+   "- [NIST15] National Institute of Standards and Technology, *Secure Hash Standard (SHS)*, Federal Information\n  Processing Standards Publication 180-4, U.S. Department of Commerce, Washington, DC (2015).\n  doi:10.6028/NIST.FIPS.180-4"
+  ]
+ ],
+ "PLACEMENT": [
+  [
+   "- [[pending:lem-tl5-cip-axis]], [[pending:lem-tl5-f3-residual]] and [[pending:lem-tl5-l7-rates]]: as in the draft.\n- [[pending:appc-evolution-identity]] (in [[rem:appc-rhs-origin]]): the identity that the sequence of (c) of\n  [[def:appc-cell]] evaluates, in exact arithmetic, the solution of the five equations named there for the five second\n  derivatives. Neither the definition nor the certificate uses it; it needs a written derivation from [[eq:appc-regular]]\n  (exact divisions by 1 ± x and the solution of a 4 × 4 system of determinant −1/(Ω⁸R)), or the remark can be reduced\n  to its last two sentences.",
+   "- The axis lemma, the residual along the commutation fields and the rates are cited: [[lem:tl5-cip-fields]] and\n  [[lem:tl5-hf-residual]] are new lemmas of chapter 87 (proof file P-APPCPEND, merged with or before this appendix), and\n  the weight with its rates is that of [[prop:tl5-hf-linear]], [[def:tl5-hf-norm]], [[def:tl5-hf4-constants]] and (b) of\n  [[thm:tl5-hfpsi4]]. [[rem:appc-rhs-origin]] is reduced to its last two sentences: the identity it stated has no\n  written derivation of the sequence of (c) itself, and neither the definition nor the certificate uses it."
+  ],
+  [
+   "- [[pending:ref-ieee-754]]: a bibliography entry for the IEEE standard, for example \"[IEEE19] IEEE Standard for\n  Floating-Point Arithmetic, IEEE Std 754-2019\", cited as [IEEE19]. (A title quoted in the references is exempt from the\n  word list of the lint; elsewhere the text says \"binary64 format\" and defines the arithmetic itself.)\n- [[pending:ref-fips-180-4]]: a bibliography entry for the Secure Hash Standard, for example \"[NIST15] National Institute\n  of Standards and Technology, *Secure Hash Standard (SHS)*, Federal Information Processing Standards Publication 180-4\n  (2015)\", added to the references and cited as [NIST15].",
+   "- [IEEE19] and [NIST15] are cited; their entries are added to the references (item 3)."
+  ],
+  [
+   "    rem:appc-rhs-origin\tpaper/reader/proofs/P-APPC2.md@PENDING:693\tP-APPC2, Remark\tthe sequence is the axis-regular evolution system (pending identity); not used",
+   "    rem:appc-rhs-origin\tpaper/reader/proofs/P-APPC2.md@PENDING:693\tP-APPC2, Remark\twhat the outputs of the sequence stand for; not used (the identity with the axis-regular evolution system not stated)"
+  ],
+  [
+   "[[sec:tl5-beyond]] will cite [[app:approximant]] when the continuation theorem is stated; that change belongs to the\nfile that states it.",
+   "[[sec:tl5-beyond]] will cite [[app:approximant]] when the continuation theorem is stated; that change belongs to the\nfile that states it. The appendix cites [[lem:tl5-cip-fields]] and [[lem:tl5-hf-residual]], so the proof file P-APPCPEND\nis merged with or before it, and the bibliography entries [IEEE19] and [NIST15] (report APPC-PEND, section 2.2) are added\nto the references."
+  ],
+  [
+   "    eq:appc-target\tpaper/reader/proofs/P-APPC2.md@PENDING:1213\tP-APPC2, display\tkept from P-APPC",
+   "    eq:appc-target\tpaper/reader/proofs/P-APPC2.md@PENDING:1213\tP-APPC2, display\tkept from P-APPC; the minimum taken over the points of U_ij in the tilted domain, where phi is defined"
+  ]
+ ]
+}

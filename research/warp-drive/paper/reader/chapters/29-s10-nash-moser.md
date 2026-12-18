@@ -242,8 +242,10 @@ hypersurfaces ℐ⁺, ι⁺, K⁺ (forming ℋ_b) and {r = r_0}, {t_* = 1/2} (fo
 r^♯} less its faces at t_* = 1/4 and r = r^♯, where r^♯ ∈ (r_0 − δ_0, r_0) is the radius of [[lem:ii-e-1-2]];
 μ := |dt_* dx|/(t_* ⟨x⟩⁴), a smooth positive b-density ([[cor:ii-f1-1-2]], [[lem:ii-a-8-8]]); w := ρ_I^(a_I) ρ_+^(a_+)
 ρ_K^(a_K) with the defining functions [[eq:ii-f1-1-1]]; t := t^♭ − 1, with t^♭ the time function of [[lem:ii-c-3-2]],
-defined on M′ ∩ {t_* ≥ 1/2} by [[lem:ii-e-1-2]] (iv), and t := −1 on M′ ∩ {t_* < 1/2}. As t^♭ ≤ t_* ([[lem:ii-c-3-2]]
-(b)), t < −c_1 on {t_* < 7/8}, so every function ψ(t) of (T3) is constant there, and t is smooth wherever (T1) asks. The
+defined on M′ ∩ {t_* ≥ 1/2} by [[lem:ii-e-1-2]] (iv), and t := −1 on M′ ∩ {t_* < 1/2}. On M′ ∩ {t_* ≥ 1/2},
+C′ t_* ≤ t^♭ ≤ t_*: the proof of [[lem:ii-c-3-2]] (b) applies there, as r′_0 ≤ C t_*/2 for the constant C ≥ 4(r′_0 + 1)
+of [[lem:ii-e-1-2]] (iv). So t < −c_1 on {t_* < 7/8}, every function ψ(t) of (T3) is constant there, and t is smooth
+wherever (T1) asks. The
 spaces B^k_0 of [[prop:ii-g-3-1]] are then the spaces H^(k,(α_I,α_+,α_K))_b(Ω_*; E)^(•,−) of [[eq:ii-f1-1-2]],
 componentwise and with w adjusted by the factor relating |dt dx| to μ, which is a product of powers of ρ_I, ρ_+, ρ_K
 ([[cor:ii-f1-1-2]]), with equivalent norms: there the quotient is over extensions supported in {t^♭ ≥ 1}, here over all
@@ -1114,9 +1116,9 @@ k(1, 1, 0) ≤ 𝐨_d + (k + ℓ_1)(1, 1, 0) + (0, 0, ν′_1) with ℓ_1 := max
 ⌈(sup 𝖻)_+⌉. ∎
 
 **Proposition {#prop:ii-g1-4-4}** (Resolvent bounds at high frequencies; [Hin26c, Proposition 13.16] in dimension 4 + 1.)
-Assume (H1)–(H8) of [[sec:i-a-1-3]], [[sec:i-b-1-2]] and [[sec:i-b-1-5]], and let C_0 be as in [[thm:i-b-1-3]] (3). Let
-β_scf < 3/2 + S̄, ε ∈ (0, 1), η > 0, δ_1, δ_2 ∈ ℝ, and δ := δ_Γ(−η) ([[eq:i-b-1-4]]). There is ℓ ∈ ℕ₀ such that for
-all k ∈ ℕ₀, P̂⁻¹ : f̂ ↦ (σ ↦ P̂(σ)⁻¹ f̂(σ)) is bounded
+Assume (H1)–(H8) of [[sec:i-a-1-3]], [[sec:i-b-1-2]] and [[sec:i-b-1-5]], and let C_0 ≥ 1 be as in [[thm:i-b-1-3]] (3)
+(enlarged if necessary, which preserves invertibility). Let β_scf < 3/2 + S̄, ε ∈ (0, 1), η > 0, δ_1, δ_2 ∈ ℝ, and
+δ := δ_Γ(−η) ([[eq:i-b-1-4]]). There is ℓ ∈ ℕ₀ such that for all k ∈ ℕ₀, P̂⁻¹ : f̂ ↦ (σ ↦ P̂(σ)⁻¹ f̂(σ)) is bounded
 
     H^(k+⌈kδ⌉+ℓ, β_scf+1, δ_1)_(b+)(±[C_0, ∞) × X̄) → H^(k, β_scf−ε, δ_2)_(b+)(±[C_0, ∞) × X̄),          {#eq:ii-g1-4-4}
 

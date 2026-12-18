@@ -1,0 +1,4 @@
+Beyond the strip of (b), whose width s − 1/2 is not estimated, [[thm:tl5-beyond]] gives at either seed a smooth vacuum
+metric on the tilted domain of {−10 ≤ u ≤ −11/10, 1/2 ≤ v ≤ 7/2} × S³ that induces the seed's data on {v = 1/2} and
+those of [[def:tl5-problem]] on N ∩ {1/2 ≤ v ≤ 7/2}. It is in the wave gauge relative to an explicit background, it is
+not asserted to be a solution in the sense of [[def:tl5-problem]], and [[rem:tl5-beyond]] says what else is not claimed.

@@ -1,0 +1,5 @@
+(iii) N_Λ, k̄_0, l_*, J_* and the admissible ε_K (through (G)) are fixed by the exponents and logarithmic orders of the
+index sets of [[sec:uc-index-sets]] and by the orders of the poles of N_ι⁺(L̄, ·)⁻¹ at real part at most 5. For the
+index sets as constructed and the least ℰ^C_I, (G) holds exactly for ε_K < μ_G, where
+1.64160217197·10⁻¹⁴ < μ_G < 1.64160217198·10⁻¹⁴ ([[thm:is-gap]]); 1.62066·10¹³ < N_Λ < 1.67472·10¹³, k̄_0 = 3 is the
+least admissible bound and J_* = 15,000,015 ([[prop:is-count]]); and l_* = 50 is admissible ([[cor:sp-lstar]]).

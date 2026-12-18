@@ -1,0 +1,115 @@
+start 2026-12-13T05:41:23Z free 9629: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpprov2/w/prov/refine_named.py --selftest /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpprov2/eng /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpprov2/tmp/rn
+{
+ "tests": [
+  {
+   "test": "N1 no DONE.json: refused",
+   "ok": true,
+   "detail": "REFUSED: no DONE.json: the pass is not finished (wpd's own REFINE has not stopped)\n"
+  },
+  {
+   "test": "N2 a claim held: refused",
+   "ok": true,
+   "detail": "REFUSED: claims held (a worker may be running): ['claims/L00/c00001']\n"
+  },
+  {
+   "test": "N3 a cell outside the plans: refused",
+   "ok": true,
+   "detail": "REFUSED: cell (0, 8) is not a cell of the plans\n"
+  },
+  {
+   "test": "N4 a cell named twice: refused",
+   "ok": true,
+   "detail": "REFUSED: cell (0, 3) named twice\n"
+  },
+  {
+   "test": "N5 a wpd.py other than the run's: refused",
+   "ok": true,
+   "detail": "v2/tmp/rn/rn_selftest_14585/wbad/wpd.py has md5 5183f9785a6e1255541b56abe7307d65: neither the run's recorded wpd.py nor one of ['042da6c7cdcf7400e995ce37e05b01c0', '15288c29076a7b9c0b2d9ab6a8e4c9fb']\n"
+  },
+  {
+   "test": "N6 production background without --live: refused",
+   "ok": true,
+   "detail": "/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpprov2/tmp/rn/rn_selftest_14585/mprod is a production store (p1A, production (1, D_A)): refine-named runs there only with --live, by the run's owner\n"
+  },
+  {
+   "test": "N7 a damaged chunk: refused",
+   "ok": true,
+   "detail": "REFUSED: level 0: chunk /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpprov2/tmp/rn/rn_selftest_14585/mdam/store/L00/c00001.npz missing or damaged\n"
+  },
+  {
+   "test": "P1 dry run: 16 children of 2 leaves, nothing written",
+   "ok": true,
+   "detail": "1,\n \"named\": [\n  [\n   0,\n   1\n  ],\n  [\n   0,\n   4\n  ]\n ],\n \"children\": 16,\n \"dropped_outside\": 0,\n \"chunks\": 4,\n \"parents_with_inf_letter\": 0,\n \"wpd\": \"042da6c7cdcf7400e995ce37e05b01c0\",\n \"wpd_why\": \"the run's config engine record\",\n \"program\": \"ef85a4dbe5f19114d3e12e5f5b17cae1\",\n \"dry_run\": true\n}\n"
+  },
+  {
+   "test": "N8 a plan that is not wpd's for its parents: refused",
+   "ok": true,
+   "detail": "plan /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpprov2/tmp/rn/rn_selftest_14585/planbad/L01.npz is not what wpd writes for its parents: box differs\n"
+  },
+  {
+   "test": "P2 the planner's plan written through wpd.write_level (same boxes, parents, pq, chunks)",
+   "ok": true,
+   "detail": "R5, after wpd's own workers have written every chunk of L01 and its REFINE has written a new DONE.json (and WP-L4's L4 jobs, if enabled, have run):\n#   then the provider's tiling check and census (prov/storeprov.py check RUN [--expect NAME]), then precheck.py RUN and a new run digest (rundigest.py)\n"
+  },
+  {
+   "test": "P3 DONE.json set aside, not removed",
+   "ok": true,
+   "detail": "DONE.json.named_L01_20261213T054154Z"
+  },
+  {
+   "test": "P4 wpd next hands out the new level",
+   "ok": true,
+   "detail": "WORK 1 0"
+  },
+  {
+   "test": "P5 undo before any chunk: plan removed, DONE.json back",
+   "ok": true,
+   "detail": "undo: L01 removed, DONE.json restored from DONE.json.named_L01_20261213T054154Z\n"
+  },
+  {
+   "test": "P6 again after the undo",
+   "ok": true,
+   "detail": "on (and WP-L4's L4 jobs, if enabled, have run):\n#   then the provider's tiling check and census (prov/storeprov.py check RUN [--expect NAME]), then precheck.py RUN and a new run digest (rundigest.py)\n"
+  },
+  {
+   "test": "N9 while the named level is unfinished (no DONE.json): refused",
+   "ok": true,
+   "detail": "REFUSED: no DONE.json: the pass is not finished (wpd's own REFINE has not stopped)\n"
+  },
+  {
+   "test": "P7 wpd's REFINE of the named level writes its own DONE.json (level 1), the old one kept aside",
+   "ok": true,
+   "detail": "{'level': 1, 'leaves': 22, 'hot': 0, 'tol': 'thr', 'cases': {'1A': {'k3_upper': 3830.4704617520306, 'hot': 0, 'cells': 18}, '1S': {'k3_upper': 1743.3083597350449, 'hot': 0, 'cells': 22}}, 'time': '202"
+  },
+  {
+   "test": "N10 undo after chunks are written: refused",
+   "ok": true,
+   "detail": "REFUSED: undo: L01 already has chunks; there is no removal of a computed level\n"
+  },
+  {
+   "test": "N11 a refined cell named again: refused (R1)",
+   "ok": true,
+   "detail": "REFUSED: cell (0, 4) is not a leaf (R1)\n"
+  },
+  {
+   "test": "P8 the provider's tiling check accepts the refined store",
+   "ok": true,
+   "detail": "leaves 22"
+  },
+  {
+   "test": "P9 a parent with a +inf stored letter: accepted, children carry pq L2 = +inf",
+   "ok": true,
+   "detail": "R5, after wpd's own workers have written every chunk of L02 and its REFINE has written a new DONE.json (and WP-L4's L4 jobs, if enabled, have run):\n#   then the provider's tiling check and census (prov/storeprov.py check RUN [--expect NAME]), then precheck.py RUN and a new run digest (rundigest.py)\n"
+  },
+  {
+   "test": "P10 R5 lists the addq passes in registration order (cpl, cpf2, ax), not sorted (ax, cpf2, cpl)",
+   "ok": true,
+   "detail": "cpl cpf2 ax"
+  }
+ ],
+ "n": 21,
+ "failed": 0,
+ "all_pass": true
+}
+CPURUN rc 0 cpu_user 8.7 cpu_sys 1.0 wall 66.5 maxrss_MB 56
+end 2026-12-13T05:42:30Z rc 0

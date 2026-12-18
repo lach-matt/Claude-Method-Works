@@ -1,0 +1,720 @@
+--- code_orig/m1.py	2026-12-13 03:06:31.495459007 +0000
++++ code_fix/m1.py	2026-12-13 06:10:55.411329525 +0000
+@@ -93,6 +93,8 @@
+         if c0 is not None:                                       # c0prod table on the same boxes
+             zc = np.load(c0)
+             assert np.array_equal(np.asarray(zc['boxes'], float), b), 'C0 table on other boxes'
++            assert 'src' in zc.files and ("'o1': '%s'" % md5(o1)) in str(zc['src']), \
++                'C0 table made on another order-1 table (R-WP-G1)'
+             self.col['C0_up'] = np.asarray(zc['C0_up'], float)  # NaN where not computed
+             self.src[os.path.basename(c0)] = md5(c0)
+         self.extra = None
+@@ -146,8 +148,11 @@
+         self.extra_names = tuple(table.extra[1]) if table.extra is not None else ()
+         self.label = base.label
+         self.labels = dict(base.labels)
++        # R-WP-G1 m: PROVED only when the x axis is covered by intervals (the store's pieces); at points of x (the stub's
++        # 15 nodes) the served values enclose the forms at those x only, so they are 'computed'
++        self.x_points = all(a_ == b_ for a_, b_ in xs)
+         for k in self.serve:
+-            self.labels[k] = 'PROVED'
++            self.labels[k] = 'computed' if self.x_points else 'PROVED'
+         for k in self.extra_names:
+             self.labels[k] = table.extra[2]
+         if mode == 'unit':
+@@ -157,6 +162,19 @@
+         self.stats = dict(cells=0, outside=0, nobox=0, c0_fall=0, extra_served=0, extra_fall=0, branch_yes=0,
+                           branch_no=0, branch_open=0, j_dominated=0, j_not=0, cpu=0.0)
+ 
++    def effective_labels(self):
++        """R-WP-G1 m: the served names' labels, weakened to the base's where any cell fell back to the base"""
++        L = dict(self.labels)
++        if self.stats['outside'] or self.stats['nobox']:
++            for k in ('f2o', 'f2i', 'zfr'):
++                if k in self.serve:
++                    L[k] = self.base.labels.get(k, self.base.label)
++        if self.stats['c0_fall']:
++            for k in ('f0', 'f1'):
++                if k in self.serve:
++                    L[k] = self.base.labels.get(k, self.base.label)
++        return L
++
+     # ---- interface
+     def names(self):
+         return sorted(set(self.base.names()) | set(self.serve) | set(self.extra_names)
+@@ -257,6 +275,7 @@
+                 for k in self.extra_names:
+                     ex[k][r] = np.where(emask[1], np.max(np.where(emask[0], ev[k][:, None], -np.inf), axis=0), np.nan)
+         self.stats['cells'] += n; self.stats['outside'] += int(out_cell.sum())
++        self.red_last = dict(T0=T0, T1=T1, S0=S0, S1=S1, kap=kap.copy(), nTl=nTl.copy(), nTu=nTu.copy(), zfr=zfr.copy())  # R-WP-G1
+         nob = np.isnan(kap); self.stats['nobox'] += int(nob.sum())
+         good = ~nob
+         o = {}
+--- code_orig/g1run.py	2026-12-13 03:02:04.151349523 +0000
++++ code_fix/g1run.py	2026-12-13 05:51:40.526631659 +0000
+@@ -162,7 +162,7 @@
+         out['ratio_R0_over_Phi'] = res['0']['R'] / res['phi']['R']
+     if not a.no_m1:
+         out['m1_stats'] = dict(mb.stats)
+-        out['m1_serve'] = list(mb.serve); out['m1_labels'] = {k: mb.labels[k] for k in mb.serve}
++        out['m1_serve'] = list(mb.serve); out['m1_labels'] = {k: (mb.effective_labels() if hasattr(mb, 'effective_labels') else mb.labels)[k] for k in mb.serve}  # R-WP-G1
+         out['m1_src'] = T.src
+         t0 = time.process_time()
+         out['compare_m1_over_base'] = compare_cells(mb, base, A1.C, a.compare)
+--- code_orig/selftest.py	2026-12-13 03:02:04.155344628 +0000
++++ code_fix/selftest.py	2026-12-13 05:55:17.519392080 +0000
+@@ -9,6 +9,8 @@
+ HERE = os.path.dirname(os.path.abspath(__file__))
+ sys.path[:0] = [HERE, os.path.join(HERE, 'vendor', 'wpp', 'lib')]
+ import fport as FP, weights as WT, nodes as ND, m1 as M1      # noqa: E402
++import test_fport_exact as TX                                  # noqa: E402  (R-WP-G1)
++import types                                                   # noqa: E402
+ 
+ CHAPTER = '/home/user/Claude-Method-Works/research/warp-drive/paper/reader/chapters/87-ten-l5.md'
+ R = {}
+@@ -52,6 +54,51 @@
+         return None
+ 
+ 
++def mutated_m1(old, new):
++    """R-WP-G1: m1 with one text replaced, executed as a fresh module (for the negative controls)"""
++    src = open(os.path.join(HERE, 'm1.py')).read()
++    assert src.count(old) == 1, old
++    mod = types.ModuleType('m1_mut'); mod.__file__ = os.path.join(HERE, 'm1.py')
++    exec(compile(src.replace(old, new), mod.__file__, 'exec'), mod.__dict__)
++    return mod
++
++
++def box_lookup(M, BT, base, rng, ncell=40, npt=24):
++    """R-WP-G1: cells of 0.02-0.3 in u and v (several order-1 boxes each); per cell and x node, m1's reduced kap0, nT and zfr
++    against the boxes that hold sample points of the cell.  ok iff every bound holds and some cell met several boxes."""
++    from slabg import Domain
++    BT = BT if BT is not None else M.BoxTable()
++    dom = Domain(Fr(-2)); ch = ND.chart()
++    u0 = rng.uniform(-9.7, -2.35, ncell); u1 = np.minimum(u0 + rng.uniform(0.02, 0.3, ncell), -2.0)
++    v0 = rng.uniform(0.5, 3.2, ncell); v1 = np.minimum(v0 + rng.uniform(0.02, 0.3, ncell), 3.5)
++    C = FakeCells(u0, u1, v0, v1)
++    mb = M.M1Provider(base, BT)
++    C.node = np.zeros(ncell, int)
++    mb.cell('zfr', C, np.arange(ncell))
++    red = mb.red_last
++    xg = np.array([p[0] for p in mb.xs])
++    bad = dict(kap=0, nTu=0, nTl=0, zfr=0); multi = 0; pts_used = 0
++    for r in range(ncell):
++        uq = rng.uniform(u0[r], u1[r], npt); vq = rng.uniform(v0[r], v1[r], npt)
++        ins = [k for k in range(npt) if dom.polygon(uq[k], uq[k], vq[k], vq[k])]
++        if not ins:
++            continue
++        P = np.array([[ND.t_of_u(uq[k], ch), ND.s_of_v(vq[k], ch), x] for k in ins for x in xg])
++        idx = ND.boxes_at(BT.b, P)
++        seen = set()
++        for q, bi in enumerate(idx):
++            if len(bi) == 0:
++                continue
++            j = q % len(xg); seen.update(int(x) for x in bi); pts_used += 1
++            bad['kap'] += int(red['kap'][r, j] < BT.col['kap0_up'][bi].max())
++            bad['nTu'] += int(red['nTu'][r, j] < BT.col['nT_up'][bi].max())
++            bad['nTl'] += int(red['nTl'][r, j] > BT.col['nT_lo'][bi].min())
++            bad['zfr'] += int(red['zfr'][r, j] < BT.col['zfr_up'][bi].max())
++        multi += int(len(seen) > 1)
++    return dict(ok=(not any(bad.values())) and multi > 0, cells=ncell, cells_meeting_several_boxes=multi,
++                point_x_pairs=pts_used, misses=bad)
++
++
+ def main():
+     ap = argparse.ArgumentParser(); ap.add_argument('--c0n', type=int, default=12); ap.add_argument('--out')
+     a = ap.parse_args()
+@@ -117,10 +164,15 @@
+     jo, ji = FP.fjpoint(Om, Dw['c'], Dw['zlb'], zl, nn, P['f2'], P['f2'])
+     ej = max(np.max(np.abs(jo - Dw['f2o']) / Dw['f2o']), np.max(np.abs(ji - Dw['f2i']) / Dw['f2i']))
+     rec('S7_port_nodes', e0 < 1e-12 and e1 < 1e-12 and np.all(test > 2) and ej < 1e-12, f0_maxrel=float(e0), f1_maxrel=float(e1),
+-        branch_test_min=float(test.min()), j_maxrel=float(ej), note='f0, f1 consistency (inputs backed out); j-forms with n = min(zb/c, 1)')
++        branch_test_min=float(test.min()), j_maxrel=float(ej), note='fpoint/fjpoint, the float twins, not fport: f0, f1 only reproduce the inputs backed out of them (consistency); j-forms with n = min(zb/c, 1) against the dump. fport itself: S11 (R-WP-G1)')
+     # S8 m1 on small cells around the nodes: upper ends >= the evaluator's values (FLOAT) at the node
+     m = rng.choice(n // sh[2], 600, replace=False)                 # (u, v) node indices
+     iu, iv = m // sh[1], m % sh[1]
++    # R-WP-G1: keep the nodes whose small cell meets D^kappa (a cell outside is served the base's own value: vacuous)
++    from slabg import Domain as _D
++    _dm = _D(Fr(-2))
++    keep = np.array([bool(_dm.polygon(uu[a_] - 1e-6 * abs(uu[a_]), min(uu[a_] + 1e-6 * abs(uu[a_]), -2.0), max(vv[b_] - 1e-6, 0.5), min(vv[b_] + 1e-6, 3.5))) for a_, b_ in zip(iu, iv)])
++    m, iu, iv = m[keep], iu[keep], iv[keep]
+     du = 1e-6 * np.abs(uu[iu]); dv = 1e-6
+     cu0 = uu[iu] - du; cu1 = np.minimum(uu[iu] + du, -2.0); cv0 = np.maximum(vv[iv] - dv, 0.5); cv1 = np.minimum(vv[iv] + dv, 3.5)
+     C = FakeCells(cu0, cu1, cv0, cv1)
+@@ -137,7 +189,12 @@
+         allok &= okk
+         res[k] = dict(ge=float(np.mean(iv_.hi >= ev)), dec_median=float(np.median(np.log10(iv_.hi / ev))),
+                       dec_max=float(np.max(np.log10(iv_.hi / ev))))
+-    rec('S8_m1_cells_ge_eval', allok, cells=len(m), x_nodes=sh[2], per=res, stats=dict(mb.stats))
++    allok &= (mb.stats['outside'] == 0 and mb.stats['nobox'] == 0)
++    rec('S8_m1_cells_ge_eval', allok, cells=len(m), dropped_outside_Dkappa=int((~keep).sum()), x_nodes=sh[2], per=res, stats=dict(mb.stats))
++    # S8b (R-WP-G1) the box lookup on cells that meet several boxes: the reduced table values of each cell bound the values
++    # of every box holding a sample point of the cell (max for upper ends, min for nT's lower end), at every x node
++    r8b = box_lookup(M1, BT, base, np.random.default_rng(8))      # its own generator: S9 and S10 draw as before
++    rec('S8b_m1_box_lookup', r8b['ok'], **{k: v for k, v in r8b.items() if k != 'ok'})
+     # S9 monotonicity: a child cell's upper ends never exceed its parent's; and fport is nondecreasing in kap0, nT, C0
+     q = rng.choice(len(uu) - 1, 40); r_ = rng.choice(len(vv) - 1, 40)
+     pu0, pu1, pv0, pv1 = uu[q], np.minimum(uu[q + 1], -2.0), vv[r_], np.minimum(vv[r_ + 1], 3.5)
+@@ -179,10 +236,21 @@
+     rec('S10_C0_producer', cnt > 0 and worst >= 0, boxes=len(bsel), node_box_pairs=cnt, min_margin=float(worst),
+         looseness_median=float(np.median(loose)), looseness_max=float(np.max(loose)), cpu=cpu_c0, cpu_per_box=cpu_c0 / len(bsel),
+         C1_over_C0_max=float(np.max(r0['C1_up'] / r0['C0_up'])), frame_dev_max=float(np.max(r0['frame_dev'])))
++    # S11 (R-WP-G1) fport and fjport (the interval code m1 runs) against an exact rational transcription of 87:5825-5826,
++    # 6394-6399 and 9238-9244 on 400 argument boxes
++    r11 = TX.check(TX.load(HERE), TX.boxes(400, np.random.default_rng(11)), np.random.default_rng(12))
++    rec('S11_port_exact', r11['ok'], **{k: v for k, v in r11.items() if k != 'ok'})
+     # negative controls (each must FAIL)
+     nc = {}
++    nc['NC1p_port_f0_without_1_over_c'] = bool(TX.check(TX.load(HERE, 'M1_f0_without_1_over_c'), TX.boxes(400, np.random.default_rng(11)),
++                                                      np.random.default_rng(12))['ok'])
++    nc['NC5_m1_nT_up_reduced_by_min'] = bool(box_lookup(mutated_m1("nTu[r] = red(T.col['nT_up'], 'max')", "nTu[r] = red(T.col['nT_up'], 'min')"),
++                                                    BT, base, np.random.default_rng(7))['ok'])
++    nc['NC6_m1_meet_without_t_margin'] = bool(box_lookup(mutated_m1('lo = np.searchsorted(self.t0s, T0 - self.tmaxw - 1e-12, side=\'left\')',
++                                                                    'lo = np.searchsorted(self.t0s, T0, side=\'left\')'),
++                                                     None, base, np.random.default_rng(7))['ok'])
+     bad = (kap_ev + h * (1 / Dw['zlb'] + 1 / Dw['c']))             # f0 without the 1/c on kap0
+-    nc['NC1_f0_without_1_over_c'] = bool(np.all(np.abs(bad - Dw['f0']) / Dw['f0'] < 1e-12))
++    nc['NC1d_dump_f0_without_1_over_c'] = bool(np.all(np.abs(bad - Dw['f0']) / Dw['f0'] < 1e-12))
+     BT2 = M1.BoxTable(); BT2.col['nT_up'] = BT2.col['nT_lo'] * 0.99; BT2.col['nT_lo'] = BT2.col['nT_lo'] * 0.98   # not a bound
+     iv2 = M1.M1Provider(base, BT2).cell('f2o', C, ids)
+     nc['NC2_m1_with_low_nT'] = bool(np.all(iv2.hi >= vals['f2o'][C.node]))
+--- code_orig/rowc.py	2026-12-13 05:09:39.883684030 +0000
++++ code_fix/rowc.py	2026-12-13 06:07:40.855890950 +0000
+@@ -129,23 +129,36 @@
+     if 'phi' not in rw:
+         raise Refused('G output has no Phi row')
+     Phi = float(rw['phi']['R']); glab = rw['phi']['label']
+-    if o.get('base') == 'SlabStore':
+-        glab = weakest(glab, 'MIXED') if glab == 'PROVED' else glab
++    if o.get('base') == 'SlabStore' and glab == 'PROVED':
++        # R-WP-G1: a store run keeps PROVED only when no name fell back to the stub and every m1 name is PROVED
++        fb = (o.get('store_account') or {}).get('fell_back_cell_pieces') or {'?': 1}
++        m1l = o.get('m1_labels') or {'?': 'FLOAT'}
++        if any(int(v) for v in fb.values()) or any(v != 'PROVED' for v in m1l.values()):
++            glab = 'MIXED'
+     crho, lrho = named(a.cinf_rho); c0, l0 = named(a.cinf_0)
+     C = json.load(open(a.case)) if a.case else None
+     out = dict(schema='WPG1-ROWC/1', G=rec, G_K=o.get('K'), G_base=o.get('base'), G_m1=o.get('m1'), s1=o.get('s1_used'),
+                store_digest=sd, theta='0.6875', mu='1e-05', s_flat='0.0003', rows={})
+     out['rows']['Phi'] = dict(hi=exact_dec(Phi), float=Phi, label=glab, src='G r_w(Pho, Phi), K=%s' % o.get('K'),
+                               text=TEXT['R_rho'])
++    # R-WP-G1: R_0 = C_(inf,0) Phi rests on the K_0 condition; its label is at most the condition's (FLOAT unless a
++    # k0check.py file says PROVED for this G output's cells)
++    k0lab, k0src = 'FLOAT', 'measured at the dump nodes only (k0check.py --nodes); not proved on G\'s cells'
++    if getattr(a, 'k0', None):
++        K0 = json.load(open(a.k0))
++        k0lab = K0.get('label', 'FLOAT') if K0.get('G_sha256') == rec['given_sha256'] else 'FLOAT'
++        k0src = '%s (sha256 %s)' % (os.path.abspath(a.k0), _sha(a.k0))
+     for q, c_, l_ in (('R_rho', crho, lrho), ('R_0', c0, l0)):
+         v = mul_up(c_, Phi)
+-        out['rows'][q] = dict(hi=exact_dec(v), float=v, label=weakest(glab, l_), text=TEXT[q],
++        lab = weakest(glab, l_) if q == 'R_rho' else weakest(glab, l_, k0lab)
++        out['rows'][q] = dict(hi=exact_dec(v), float=v, label=lab, text=TEXT[q],
+                               src='sup C_(inf,%s) * Phi with C_(inf,%s) = %r (%s), a named input from F\'s side'
+                                   % (q[2:], q[2:], c_, l_))
+         rn = {'R_rho': 'rho', 'R_0': '0'}[q]
+         if rn in rw:
+             out['rows'][q]['per_cell'] = dict(hi=exact_dec(float(rw[rn]['R'])), float=float(rw[rn]['R']), label=rw[rn]['label'],
+                                               src='G r_w(b_%so, b_%si) with the base\'s per-cell C_(P,%s)^v' % (rn, rn, rn))
++    out['rows']['R_0']['condition_label'] = k0lab; out['rows']['R_0']['condition_src'] = k0src
+     out['rows']['R_0']['condition'] = ("K_0 = C_(P,0)^v k_B, i.e. C_(P,0)^0 k_A <= C_(P,0)^v k_B on D^kappa (at every node of "
+                                        "the WPP dump the ratio is at most 0.66, with the evaluator's k_A)")
+     th = None
+@@ -164,8 +177,11 @@
+ 
+ 
+ def hconv(case, rowc, outfn, store=None, s1=None):
+-    """the hook: set R_rho, R_0 (and carry the four not built) into the rows of a WPH/1 case file at G's theta; every other
+-    row keeps its values (G's inputs are at the dump's theta).  Refuses on a store digest or s1 that differs."""
++    """the hook: set R_rho, R_0 into the rows of a WPH/1 case file at G's theta; the four not built keep the case file's
++    values (the same numbers rowc carries); every other row keeps its values (G's inputs are at the dump's theta).
++    Refuses on a store digest or s1 that differs (only when --store / --s1 are given).  NOTE (R-WP-G1): WP-PROV2's
++    h_conv.py (78dcf05e, line 152) replaces the case file's 'consumers' block with {F, G}, so the 'rowc' entry written
++    here does not survive h_conv and hbind does not bind it; see R-WP-G1's procedure."""
+     C = json.load(open(case)); Rr = json.load(open(rowc))
+     if store:
+         import rundigest
+@@ -189,6 +205,46 @@
+     return rep
+ 
+ 
++def bindcheck(hset, conv, rowc, h=None):
++    """R-WP-G1: what hbind.py does not check for G's rows.  hbind binds F and G (WPP's S_F) only and ignores
++    consumers.rowc, so after `hbind bind CONV ...` this holds that CONV is the file hbind bound, that CONV carries this
++    rowc.json, that rowc read the set's store digest and s1, that the G output rowc read is on disk unchanged, that CONV's
++    rows at G's theta hold rowc's values, and (with h = h_conv's output) that CONV differs from h only there and in
++    consumers.rowc.  Returns a dict; raises Refused on the first failure."""
++    St = json.load(open(hset)); Cv = json.load(open(conv)); Rr = json.load(open(rowc))
++    if (St.get('conv') or {}).get('sha256') != _sha(conv):
++        raise Refused('%s is not the case file the set bound (set: %s)' % (conv, (St.get('conv') or {}).get('sha256')))
++    cr = (Cv.get('consumers') or {}).get('rowc') or {}
++    if cr.get('sha256') != _sha(rowc):
++        raise Refused('the case file carries rowc %s, not %s' % (cr.get('sha256'), _sha(rowc)))
++    sd = (St.get('store') or {}).get('digest')
++    if sd is None or Rr.get('store_digest') != sd:
++        raise Refused('rowc read store %s, the set is bound to %s' % (Rr.get('store_digest'), sd))
++    if Fr(str((Rr.get('s1') or {}).get('s1', '0'))) != Fr(str(St.get('s1'))):
++        raise Refused('rowc s1 %s is not the set\'s s1 %s' % ((Rr.get('s1') or {}).get('s1'), St.get('s1')))
++    g = Rr.get('G') or {}
++    if not g.get('given') or not os.path.exists(g['given']) or _sha(g['given']) != g.get('given_sha256'):
++        raise Refused('the G output rowc read (%s) is missing or changed' % g.get('given'))
++    rows = [r for r in Cv['rows'] if abs(float(r['theta']) - float(Rr['theta'])) <= 1e-12]
++    for r in rows:
++        for q in ('R_rho', 'R_0'):
++            if r.get(q) != dict(value=Rr['rows'][q]['hi'], label=Rr['rows'][q]['label']):
++                raise Refused('row theta %s: %s is %s, not rowc\'s' % (r['theta'], q, r.get(q)))
++    if not rows:
++        raise Refused('no row of the case file is at rowc\'s theta %s' % Rr['theta'])
++    if h is not None:
++        H0 = json.load(open(h)); C2 = json.loads(json.dumps(Cv))
++        C2.get('consumers', {}).pop('rowc', None)
++        for r0, r2 in zip(H0['rows'], C2['rows']):
++            if abs(float(r2['theta']) - float(Rr['theta'])) <= 1e-12:
++                for q in ('R_rho', 'R_0'):
++                    r2[q] = r0.get(q)
++        if C2 != H0:
++            raise Refused('%s differs from %s beyond R_rho, R_0 at theta %s and consumers.rowc' % (conv, h, Rr['theta']))
++    return dict(ok=True, set_id=St.get('set_id'), store_digest=sd, s1=St.get('s1'), rowc_sha256=_sha(rowc),
++                conv_sha256=_sha(conv), rows_at_theta=len(rows))
++
++
+ def selftest():
+     """exact_dec round trip, mul_up >= the exact product, weakest order, hconv sets only G's theta row; one control fails"""
+     import tempfile
+@@ -213,6 +269,53 @@
+     except Refused:
+         ctrl = True
+     ok.append(ctrl)                                               # control: a different s1 must be refused
++    # R-WP-G1: (a) R_0 is not PROVED without a K_0 proof although G and both C_inf are PROVED; (b) a moved store is refused
++    # by assemble and by hconv; (c) the unmoved store passes
++    import rundigest
++    st = os.path.join(d, 'store'); os.makedirs(st)
++    json.dump(dict(run='x'), open(os.path.join(st, 'config.json'), 'w'))
++    D0 = rundigest.store_digest(st)['digest']
++    g = dict(r_w=dict(phi=dict(R=2.0, label='PROVED')), base='SlabStore', K=3, store_before=dict(digest=D0), store_moved=False,
++             s1_used=dict(s1='1/2'), store_account=dict(fell_back_cell_pieces=dict(Lk1=0)), m1_labels=dict(zfr='PROVED'))
++    gf = os.path.join(d, 'g.json'); json.dump(g, open(gf, 'w'))
++    json.dump(dict(s1='1/2'), open(os.path.join(d, 's12.json'), 'w'))
++    ns = argparse.Namespace(G=gf, G_digests=None, s1=os.path.join(d, 's12.json'), store=st, cinf_rho='3:PROVED', cinf_0='5:PROVED',
++                            case=None, out=os.path.join(d, 'rw.json'), k0=None)
++    R0 = assemble(ns)['rows']
++    ok.append(R0['R_rho']['label'] == 'PROVED' and R0['R_0']['label'] == 'FLOAT')       # (a), and (c) passed
++    json.dump(dict(run='y'), open(os.path.join(st, 'config.json'), 'w'))                  # the store moves
++    try:
++        assemble(ns); mv = False
++    except Refused:
++        mv = True
++    ok.append(mv)                                                 # control: assemble on a moved store must be refused
++    try:
++        hconv(os.path.join(d, 'c.json'), os.path.join(d, 'rw.json'), os.path.join(d, 'o3.json'), store=st); mh = False
++    except Refused:
++        mh = True
++    ok.append(mh and not os.path.exists(os.path.join(d, 'o3.json')))   # control: hconv on a moved store, nothing written
++    # R-WP-G1 bindcheck: a set naming the right case file passes; a rowc.json moved by one byte and a set on another
++    # store digest are refused
++    json.dump(dict(run='x'), open(os.path.join(st, 'config.json'), 'w'))                  # the store back as it was
++    rw = assemble(ns)
++    hj = os.path.join(d, 'h.json'); json.dump(dict(rows=case['rows'], consumers=dict(F={}, G={})), open(hj, 'w'))
++    hg = os.path.join(d, 'hg.json'); hconv(hj, os.path.join(d, 'rw.json'), hg, store=st)
++    hs = os.path.join(d, 'hset.json')
++    json.dump(dict(conv=dict(sha256=_sha(hg)), store=dict(digest=D0), s1='1/2', set_id='t'), open(hs, 'w'))
++    try:
++        ok.append(bindcheck(hs, hg, os.path.join(d, 'rw.json'), hj)['ok'])
++    except Refused:
++        ok.append(False)
++    open(os.path.join(d, 'rw.json'), 'a').write(' ')
++    try:
++        bindcheck(hs, hg, os.path.join(d, 'rw.json')); ok.append(False)
++    except Refused:
++        ok.append(True)                                           # control: a changed rowc.json is refused
++    json.dump(dict(conv=dict(sha256=_sha(hg)), store=dict(digest='0' * 64), s1='1/2'), open(hs, 'w'))
++    try:
++        bindcheck(hs, hg, os.path.join(d, 'rw.json')); ok.append(False)
++    except Refused:
++        ok.append(True)                                           # control: a set on another store is refused
+     print('rowc selftest', 'PASS' if all(ok) else 'FAIL', ok)
+     return all(ok)
+ 
+@@ -224,12 +327,24 @@
+     if argv and argv[0] == 'hconv':
+         ap = argparse.ArgumentParser(); ap.add_argument('case'); ap.add_argument('rowc'); ap.add_argument('out')
+         ap.add_argument('--store'); ap.add_argument('--s1'); a = ap.parse_args(argv[1:])
+-        print(json.dumps(hconv(a.case, a.rowc, a.out, a.store, a.s1)))
++        try:
++            print(json.dumps(hconv(a.case, a.rowc, a.out, a.store, a.s1)))
++        except Refused as e:
++            print('REFUSED', e); return 3
++        return 0
++    if argv and argv[0] == 'bindcheck':          # R-WP-G1: rowc.py bindcheck HSET CONV ROWC [--h H_CONV_OUTPUT]
++        ap = argparse.ArgumentParser(); ap.add_argument('hset'); ap.add_argument('conv'); ap.add_argument('rowc')
++        ap.add_argument('--h'); a = ap.parse_args(argv[1:])
++        try:
++            print(json.dumps(bindcheck(a.hset, a.conv, a.rowc, a.h)))
++        except Refused as e:
++            print('REFUSED', e); return 3
+         return 0
+     ap = argparse.ArgumentParser()
+     ap.add_argument('cmd'); ap.add_argument('--G', required=True); ap.add_argument('--G-digests', dest='G_digests')
+     ap.add_argument('--s1'); ap.add_argument('--store'); ap.add_argument('--cinf-rho', dest='cinf_rho', required=True)
+     ap.add_argument('--cinf-0', dest='cinf_0', required=True); ap.add_argument('--case'); ap.add_argument('--out', required=True)
++    ap.add_argument('--k0')     # R-WP-G1: k0check.py's file for this G output; without it R_0's label is at most FLOAT
+     a = ap.parse_args(argv)
+     try:
+         assemble(a)
+--- code_orig/run_g1.sh	2026-12-13 05:09:22.229291541 +0000
++++ code_fix/run_g1.sh	2026-12-13 05:57:54.579373114 +0000
+@@ -13,10 +13,23 @@
+ # Checks, each fatal: code.md5 and data/SOURCE.md5 hold; the s1 file hashes to its sidecar; free memory > 4000 MB;
+ # the store digest is the same before and after G (g1run.py exits 1 otherwise) and rowc/hconv re-read it and refuse on
+ # a different digest or s1.  Outputs in OUTDIR: G1_store_K$K.json (+ .log), rowc.json, case_rowc.json, SHA256SUMS.
++# R-WP-G1 additions (each fatal): STORE must not be, or lie under, LIVE_ROOT (default S/wpdp) nor be the run its own
++# config.json names; EXPECT_DIGEST (the pass digest D_k of WP-PROV2's step 1) must equal the copy's digest, with no
++# incomplete file (ALLOW_NO_DIGEST=1 skips this, for tests only); after G, m1_stats must show outside, nobox, branch_open
++# and j_not 0 and no letter may have fallen back to the stub (ALLOW_FALLBACK=1 records instead of stopping; REQUIRE_L4=1
++# adds Lk4, LR4, H0-H3); CINF_JSON=PATH:SHA256 (WP-F1's cinf_k.json) is checked and recorded; K0=FILE (k0check.py) goes
++# to rowc --k0.  Make the copy with copy_store.sh SRC DEST.
+ set -euo pipefail
+ C=$(cd "$(dirname "$0")" && pwd)
++LIVE_ROOT=$(readlink -m "${LIVE_ROOT:-$C/../../wpdp}")
++for P_ in "$(readlink -m "$1")" "$(readlink -m "$3")"; do        # R-WP-G1: neither read from nor write under the live root
++  case "$P_/" in "$LIVE_ROOT"/*) echo "$P_ lies under the live root $LIVE_ROOT: copy the store first (copy_store.sh)"; exit 2;; esac
++done
+ STORE=$(cd "$1" && pwd); S1=$(readlink -f "$2"); OUT=$(mkdir -p "$3" && cd "$3" && pwd)
+ CR=$4; C0=$5; CASE=$(readlink -f "$6"); C0T=${7:-}; K=${8:-50}
++CRUN=$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1])).get("run",""))' "$STORE/config.json")
++if [ -n "$CRUN" ] && [ -e "$CRUN" ] && [ "$(readlink -f "$CRUN")" = "$STORE" ]; then echo "STORE is the run its config names: not a copy"; exit 2; fi
++ulimit -v 2500000
+ cd "$C"
+ md5sum --quiet -c code.md5
+ (cd ../data && md5sum --quiet -c SOURCE.md5.check)
+@@ -25,11 +38,30 @@
+ echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj
+ export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1
+ date -u +"start %FT%TZ" > "$OUT/run_g1.log"
++DIG=$(python3 -c 'import sys; sys.path.insert(0, "vendor/prov"); import rundigest as r; d = r.store_digest(sys.argv[1]); print(d["digest"], len(d["incomplete"]))' "$STORE")
++echo "store $STORE digest ${DIG% *} incomplete ${DIG#* }" >> "$OUT/run_g1.log"
++if [ "${ALLOW_NO_DIGEST:-0}" != 1 ]; then
++  [ "${DIG#* }" = 0 ] || { echo "the copy holds incomplete files"; exit 2; }
++  [ "${DIG% *}" = "${EXPECT_DIGEST:-none}" ] || { echo "copy digest ${DIG% *} is not EXPECT_DIGEST ${EXPECT_DIGEST:-unset}"; exit 2; }
++fi
++if [ -n "${CINF_JSON:-}" ]; then
++  [ "$(sha256sum "${CINF_JSON%:*}" | cut -d' ' -f1)" = "${CINF_JSON##*:}" ] || { echo "CINF_JSON does not hash to its sha256"; exit 2; }
++  echo "cinf ${CINF_JSON}" >> "$OUT/run_g1.log"
++fi
+ ARGS=(--s1 "$S1" --K "$K" --store "$STORE" --names "${NAMES:-0,phi}" --out "$OUT/G1_store_K$K.json")
+ [ -n "$C0T" ] && ARGS+=(--c0 "$C0T")
+ timeout 5700 nice -n 19 python3 g1run.py "${ARGS[@]}" > "$OUT/G1_store_K$K.log" 2>&1
++python3 - "$OUT/G1_store_K$K.json" "${REQUIRE_L4:-0}" "${ALLOW_FALLBACK:-0}" >> "$OUT/run_g1.log" <<'PY' || exit 4
++import json, sys
++o = json.load(open(sys.argv[1])); st = o.get('m1_stats', {}); fb = o['store_account']['fell_back_cell_pieces']
++L = ['Lk1', 'Lk2', 'Lk3', 'LR0', 'LR1', 'LR2', 'LR3'] + (['Lk4', 'LR4', 'H0', 'H1', 'H2', 'H3'] if sys.argv[2] == '1' else [])
++bad = {k: st.get(k) for k in ('outside', 'nobox', 'branch_open', 'j_not') if st.get(k)}
++bad.update({k: fb.get(k) for k in L if fb.get(k)})
++print('post-G check:', 'clean' if not bad else 'NOT CLEAN %s' % bad, '| m1_labels', o.get('m1_labels'))
++sys.exit(1 if bad and sys.argv[3] != '1' else 0)
++PY
+ nice -n 19 python3 rowc.py assemble --G "$OUT/G1_store_K$K.json" --s1 "$S1" --store "$STORE" \
+-    --cinf-rho "$CR" --cinf-0 "$C0" --case "$CASE" --out "$OUT/rowc.json" >> "$OUT/run_g1.log"
++    --cinf-rho "$CR" --cinf-0 "$C0" --case "$CASE" --out "$OUT/rowc.json" ${K0:+--k0 "$K0"} >> "$OUT/run_g1.log"
+ nice -n 19 python3 rowc.py hconv "$CASE" "$OUT/rowc.json" "$OUT/case_rowc.json" --store "$STORE" --s1 "$S1" >> "$OUT/run_g1.log"
+ (cd "$OUT" && sha256sum G1_store_K$K.json rowc.json case_rowc.json > SHA256SUMS)
+ date -u +"end %FT%TZ" >> "$OUT/run_g1.log"
+--- code_orig/c0table.py	2026-12-13 03:07:06.603246930 +0000
++++ code_fix/c0table.py	2026-12-13 06:10:55.407659497 +0000
+@@ -28,6 +28,8 @@
+     else:
+         T = {k: np.full(N, np.nan) for k in cols}; done = np.zeros(N, bool)
+     src = dict(o1=M1.md5(M1.O1), c0prod=M1.md5(os.path.join(HERE, 'c0prod.py')))
++    if os.path.exists(a.out) and str(z['src']) != str(src):     # R-WP-G1: never extend a table made by other inputs
++        sys.exit('existing table %s was made from %s, not %s: start a new file' % (a.out, z['src'], src))
+     t0 = time.process_time(); k = 0
+     todo = np.nonzero(~done)[0]
+     for s0 in range(0, len(todo), a.batch):
+--- /dev/null	2026-12-12 00:20:48.637918874 +0000
++++ code_fix/test_fport_exact.py	2026-12-13 05:47:01.691342420 +0000
+@@ -0,0 +1,184 @@
++"""R-WP-G1: an exact test of WP-G1's interval port (fport.fport, fport.fjport) against a rational transcription of the
++text, with mutation controls that run the mutated port itself.
++
++    python3 test_fport_exact.py --code DIR [--n 400] [--out FILE.json]
++
++Text transcribed (chapters/87-ten-l5.md, md5 102eaeba):
++  87:5825-5826  f0 = kap0/c + (1/2)|T| C0 (1/zb + 1/c),  f1 = kap0 + (1/2)|T| C0,  f2 = 2 Om (1 + 1/zb + 1/c)^(1/2)
++  87:6394-6399  A = 1/zb + 1/c; where c/zb^2 + 1/zb <= 2: f2o = sqrt2 Om (A(1 + cA))^(1/2), f2i = sqrt2 Om (1/A + c)^(1/2);
++                elsewhere f2o = f2i = f2
++  87:9238-9244  k_o = max(1/c, n/zb), k_i = max(1, (1 - n)/z), f^o = sqrt2 Om k_o s, f^i = sqrt2 Om k_i s,
++                s = (1/k_o + c/k_i)^(1/2); where f^o <= f2o and f^i <= f2i the j-forms are f^o, f^i, elsewhere f2o, f2i;
++                n = min(zb/c, 1) (WP-G1's rule)
++Every quantity is computed exactly in rationals at sample points of each argument box (a square root is compared through
++its square, all quantities being nonnegative); the check is lo <= value <= hi for each of f0, f1, f2, f2o, f2i, f2oj, f2ij
++and that a decided branch cell has the test on the decided side at every sample.  Each mutation is applied to fport.py's
++source text, the mutated module is executed, and the same check must FAIL on it.  stdlib + numpy."""
++import os, sys, json, time, argparse, types
++from fractions import Fraction as Fr
++import numpy as np
++
++MUT = {  # name: (old, new) in fport.py; each must make the exact check fail
++    'M1_f0_without_1_over_c': ('f0 = kap0 / c + h * A', 'f0 = kap0 + h * A'),
++    'M2_h_without_half': ('h = HALF * nT * C0', 'h = nT * C0'),
++    'M3_f2_without_1': ('f2 = TWO * Om * (IV(1.0) + A).sqrt()', 'f2 = TWO * Om * A.sqrt()'),
++    'M4_branch_on_lower_end': ('yes = test.hi <= 2.0', 'yes = test.lo <= 2.0'),
++    'M5_ki_with_zb': ('        ki = _imax(one, m1 / z)\n        ki = IV(np.where(above',
++                      '        ki = _imax(one, m1 / zb)\n        ki = IV(np.where(above'),
++    'M6_dom_on_wrong_ends': ('dom = (fo.hi <= f2o.lo) & (fi.hi <= f2i.lo)', 'dom = (fo.lo <= f2o.hi) & (fi.lo <= f2i.hi)'),
++    'M7_add_not_outward': ('return IV(np.maximum(dn(self.lo + o.lo), 0.0), up(self.hi + o.hi))',
++                           'return IV(np.maximum(self.lo + o.lo, 0.0), self.hi + o.hi)'),
++}
++
++
++def load(code, mut=None):
++    src = open(os.path.join(code, 'fport.py')).read()
++    if mut is not None:
++        old, new = MUT[mut]
++        assert src.count(old) >= 1, '%s: the text to mutate does not occur' % mut
++        src = src.replace(old, new, 1)              # the first occurrence: fport/fjport precede the float twins
++    m = types.ModuleType('fport_t'); m.__file__ = os.path.join(code, 'fport.py')
++    exec(compile(src, m.__file__, 'exec'), m.__dict__)
++    return m
++
++
++def boxes(n, rng):
++    """n argument boxes (lo, hi) per argument, floats; widths from point to 5 % relative"""
++    rel = rng.choice([0.0, 1e-9, 1e-6, 1e-3, 0.05], n)
++    def bx(c):
++        return c * (1 - rel), c * (1 + rel)
++    kap = np.exp(rng.uniform(np.log(0.5), np.log(50.0), n))
++    nT = np.exp(rng.uniform(np.log(0.01), np.log(2.0), n))
++    C0 = np.where(rng.random(n) < 0.1, 0.0, np.exp(rng.uniform(np.log(1e-3), np.log(5.0), n)))
++    zb = np.exp(rng.uniform(np.log(0.003), np.log(3.0), n))                    # both sides of the branch test
++    c = rng.uniform(0.30, 0.499, n)
++    z = zb * np.exp(rng.uniform(0.0, np.log(20.0), n))                         # z >= zb
++    Om = np.exp(rng.uniform(np.log(0.05), np.log(5.0), n))
++    B = {k: bx(v) for k, v in dict(kap=kap, nT=nT, C0=C0, zb=zb, c=c, z=z, Om=Om).items()}
++    # keep z >= zb on the boxes and c < 1/2
++    B['z'] = (np.maximum(B['z'][0], B['zb'][1]), np.maximum(B['z'][1], B['zb'][1]))
++    B['c'] = (B['c'][0], np.minimum(B['c'][1], 0.4999))
++    return B
++
++
++def exact(p):
++    """the text's values at one point p (dict of Fractions); squares for the root forms"""
++    kap, nT, C0, zb, c, z, Om = (p[k] for k in ('kap', 'nT', 'C0', 'zb', 'c', 'z', 'Om'))
++    A = 1 / zb + 1 / c
++    h = Fr(1, 2) * nT * C0
++    f0 = kap / c + h * A
++    f1 = kap + h
++    f2s = 4 * Om * Om * (1 + A)
++    test = c / zb ** 2 + 1 / zb
++    if test <= 2:
++        f2os = 2 * Om * Om * A * (1 + c * A); f2is = 2 * Om * Om * (1 / A + c)
++    else:
++        f2os = f2is = f2s
++    n = min(zb / c, Fr(1))
++    ko = max(1 / c, n / zb); ki = max(Fr(1), (1 - n) / z)
++    ss = 1 / ko + c / ki
++    fos = 2 * Om * Om * ko * ko * ss; fis = 2 * Om * Om * ki * ki * ss
++    if fos <= f2os and fis <= f2is:
++        jos, jis = fos, fis
++    else:
++        jos, jis = f2os, f2is
++    return dict(f0=f0, f1=f1, f2=f2s, f2o=f2os, f2i=f2is, f2oj=jos, f2ij=jis), test
++
++
++SQ = ('f2', 'f2o', 'f2i', 'f2oj', 'f2ij')
++
++
++def check(FP, B, rng, k_pts=8):
++    n = len(B['kap'][0])
++    iv = {k: FP.IV(B[k][0], B[k][1]) for k in B}
++    try:
++        P = FP.fport(iv['kap'], iv['nT'], iv['C0'], iv['zb'], iv['c'], iv['Om'])
++        J = FP.fjport(iv['Om'], iv['c'], iv['zb'], iv['z'], 'zb/c', P['f2o'], P['f2i'])
++    except (AssertionError, ValueError, ZeroDivisionError) as e:
++        return dict(ok=False, error='%s: %s' % (type(e).__name__, e))
++    got = dict(f0=P['f0'], f1=P['f1'], f2=P['f2'], f2o=P['f2o'], f2i=P['f2i'], f2oj=J['f2oj'], f2ij=J['f2ij'])
++    bad = {k: 0 for k in got}; badbr = 0; npts = 0
++    first = None
++    for i in range(n):
++        for q in range(k_pts):
++            p = {}
++            for k in B:
++                lo, hi = B[k][0][i], B[k][1][i]
++                if q == 0:
++                    x = lo
++                elif q == 1:
++                    x = hi
++                else:
++                    x = lo + (hi - lo) * rng.random()
++                p[k] = Fr(float(x))
++            if p['z'] < p['zb']:
++                p['z'] = p['zb']
++            v, test = exact(p)
++            npts += 1
++            br = int(P['branch'][i])
++            if (br == 1 and not test <= 2) or (br == 0 and not test > 2):
++                badbr += 1
++            for k, g in got.items():
++                lo, hi = Fr(float(g.lo[i])), Fr(float(g.hi[i]))
++                ok = (lo * lo <= v[k] <= hi * hi) if k in SQ else (lo <= v[k] <= hi)
++                if not ok:
++                    bad[k] += 1
++                    if first is None:
++                        first = dict(box=i, name=k, lo=float(g.lo[i]), hi=float(g.hi[i]),
++                                     value=float(v[k]) if k not in SQ else float(v[k]) ** 0.5)
++    ok = not any(bad.values()) and badbr == 0
++    return dict(ok=ok, points=npts, misses=bad, branch_misses=badbr, first_miss=first,
++                branch_counts={str(b): int(np.sum(P['branch'] == b)) for b in (-1, 0, 1)},
++                dominated=int(np.sum(J['dominated'])))
++
++
++def point_twin(FP, rng, n=2000):
++    """fpoint/fjpoint (the float twins S7 tests) against the exact values at points: relative error"""
++    B = boxes(n, rng)
++    x = {k: B[k][0] for k in B}
++    P = FP.fpoint(x['kap'], 0 * x['kap'] + x['nT'], x['C0'], x['zb'], x['c'], x['Om'])
++    nn = np.minimum(x['zb'] / x['c'], 1.0)
++    jo, ji = FP.fjpoint(x['Om'], x['c'], x['zb'], x['z'], nn, P['f2o'], P['f2i'])
++    worst = 0.0
++    for i in range(n):
++        p = {k: Fr(float(x[k][i])) for k in x}
++        v, _ = exact(p)
++        for k, g in (('f0', P['f0']), ('f1', P['f1']), ('f2', P['f2']), ('f2oj', jo), ('f2ij', ji)):
++            t = float(v[k]) ** 0.5 if k in SQ else float(v[k])
++            if t > 0:
++                worst = max(worst, abs(float(g[i]) - t) / t)
++    return worst
++
++
++def main():
++    ap = argparse.ArgumentParser(); ap.add_argument('--code', required=True); ap.add_argument('--n', type=int, default=400)
++    ap.add_argument('--out')
++    a = ap.parse_args()
++    t0 = time.process_time()
++    res = {}
++    FP = load(a.code)
++    res['exact_port'] = check(FP, boxes(a.n, np.random.default_rng(11)), np.random.default_rng(12))
++    res['point_twin_maxrel'] = point_twin(FP, np.random.default_rng(13))
++    res['point_twin_ok'] = res['point_twin_maxrel'] < 1e-13
++    print('%-4s exact_port %s' % ('PASS' if res['exact_port']['ok'] else 'FAIL', json.dumps(res['exact_port'])[:400]))
++    print('%-4s point_twin maxrel %.2e' % ('PASS' if res['point_twin_ok'] else 'FAIL', res['point_twin_maxrel']))
++    mut = {}
++    for name in MUT:
++        r = check(load(a.code, name), boxes(a.n, np.random.default_rng(11)), np.random.default_rng(12))
++        mut[name] = dict(caught=not r['ok'], misses=r.get('misses'), branch_misses=r.get('branch_misses'), error=r.get('error'),
++                         first_miss=r.get('first_miss'))
++        print('%-4s %s caught=%s %s' % ('PASS' if not r['ok'] else 'FAIL', name, not r['ok'],
++                                        json.dumps(r.get('misses') or r.get('error'))[:200]))
++    res['mutations'] = mut
++    allp = res['exact_port']['ok'] and res['point_twin_ok'] and all(m['caught'] for m in mut.values())
++    res['all_pass'] = allp; res['cpu'] = time.process_time() - t0; res['code'] = os.path.abspath(a.code)
++    import hashlib
++    res['fport_md5'] = hashlib.md5(open(os.path.join(a.code, 'fport.py'), 'rb').read()).hexdigest()
++    print('ALL PASS' if allp else 'SOME FAIL', 'cpu %.1f' % res['cpu'])
++    if a.out:
++        json.dump(res, open(a.out, 'w'), indent=1, default=float)
++    return 0 if allp else 1
++
++
++if __name__ == '__main__':
++    sys.exit(main())
+--- /dev/null	2026-12-12 00:20:48.637918874 +0000
++++ code_fix/k0check.py	2026-12-13 05:56:46.307852041 +0000
+@@ -0,0 +1,69 @@
++"""R-WP-G1: the K_0 condition C_(P,0)^0 k_A <= C_(P,0)^v k_B that the factored R_0 = sup C_(P,0)^v * Phi rests on.
++
++    python3 k0check.py --nodes [--out FILE.json]
++    python3 k0check.py --G G1OUT.json --kA-up X[:LABEL] [--out FILE.json]
++
++Why a cheap route exists.  WPP forms C_(P,0)^v = fx max(C_(P,0)^0, C_(1,0), krec0) with fx = 1/(1 - xpsiq) >= 1 (wpp.py
++products, 87:6415 with 7969), so C_(P,0)^0 <= C_(P,0)^v at every point, and k_B = max(z, g_1) >= z.  Hence the condition
++holds at every point where k_A <= z, and on all of D^kappa as soon as sup k_A <= inf z.  PORT-B's order-1 table carries a
++lower end of z on every box of the cover, so inf z >= min over the boxes of zfr's lower end (Z_LO below).
++
++--nodes      measures, at the 13,320 evaluator nodes (FLOAT): max k_A, min k_B, the ratio C_(P,0)^0 k_A / (C_(P,0)^v k_B),
++             and Z_LO; labels 'computed'.
++--G --kA-up  given an upper end X of k_A over D^kappa (from a producer of k1mu and xpsi, with its label), checks X <= Z_LO and
++             writes a file rowc.py --k0 accepts for that G output (its sha256 is recorded): label = the weaker of X's label
++             and 'PROVED' (Z_LO and the structural inequality), 'FLOAT' when X > Z_LO.
++stdlib + numpy."""
++import os, sys, json, argparse, hashlib
++import numpy as np
++
++HERE = os.path.dirname(os.path.abspath(__file__))
++DATA = os.path.join(HERE, '..', 'data')
++O1 = os.path.join(DATA, 'sup_s1_A_o1.npz')
++WPPDUMP = os.path.join(DATA, 'wppdump_s1_-2.0_mu1e-05_sb0.0003_x0.2.npz')
++ORDER = ['PROVED', 'CHOICE', 'MIXED', 'computed', 'FLOAT']
++
++
++def sha(fn):
++    return hashlib.sha256(open(fn, 'rb').read()).hexdigest()
++
++
++def z_lo():
++    z = np.load(O1); names = [str(x) for x in z['names']]
++    lo = np.asarray(z['lo'][names.index('zfr')], float)
++    assert not np.any(np.isnan(lo)), 'a box without a lower end of z'
++    return float(lo.min()), int(lo.size)
++
++
++def main():
++    ap = argparse.ArgumentParser(); ap.add_argument('--nodes', action='store_true'); ap.add_argument('--G')
++    ap.add_argument('--kA-up', dest='kA_up'); ap.add_argument('--out')
++    a = ap.parse_args()
++    ZL, nb = z_lo()
++    out = dict(schema='RWPG1-K0/1', Z_LO=ZL, boxes=nb, o1=os.path.basename(O1), o1_sha256=sha(O1))
++    if a.nodes:
++        D = np.load(WPPDUMP)
++        kA, kB = np.asarray(D['d_kA'], float), np.asarray(D['kB'], float)
++        CP0v = np.asarray(D['d_CP0'], float)                # C_(P,0)^v at the nodes (the evaluator's)
++        ratio = None
++        if 'CP00v' in D.files:
++            ratio = float(np.max(np.asarray(D['CP00v'], float) * kA / (CP0v * kB)))
++        out.update(nodes=int(kA.size), kA_max=float(kA.max()), kB_min=float(kB.min()), kA_over_kB_max=float(np.max(kA / kB)),
++                   ratio_max=ratio, kA_max_le_Z_LO=bool(kA.max() <= ZL), margin_dec=float(np.log10(ZL / kA.max())),
++                   label='computed', wppdump_sha256=sha(WPPDUMP))
++    if a.G:
++        v, _, lab = (a.kA_up or '').partition(':')
++        if not v:
++            sys.exit('--G needs --kA-up X[:LABEL]')
++        X = float(v); lab = lab or 'FLOAT'
++        holds = X <= ZL
++        out.update(G=os.path.abspath(a.G), G_sha256=sha(a.G), kA_up=X, kA_up_label=lab, holds=holds,
++                   label=(ORDER[max(ORDER.index(lab if lab in ORDER else 'FLOAT'), 0)] if holds else 'FLOAT'))
++    print(json.dumps(out, indent=1))
++    if a.out:
++        json.dump(out, open(a.out, 'w'), indent=1)
++    return 0
++
++
++if __name__ == '__main__':
++    sys.exit(main())
+--- /dev/null	2026-12-12 00:20:48.637918874 +0000
++++ code_fix/copy_store.sh	2026-12-13 05:57:32.401363487 +0000
+@@ -0,0 +1,26 @@
++#!/bin/bash
++# R-WP-G1: copy a store's complete files for G, reading the source only.
++#
++#   copy_store.sh SRC DEST
++#
++# Copies config.json, levels/L*.npz and every store/**.npz whose sha256 equals its .sha256 sidecar (with the sidecar), as
++# WP-G1's p1Acopy was made by hand.  DEST must not exist.  Nothing is written under SRC, no claim is taken, no file there
++# is opened for writing.  Ends by printing the copy's digest (vendor/prov/rundigest.py), which is path-independent: a
++# faithful copy of the store at digest D_k has digest D_k, and run_g1.sh's EXPECT_DIGEST binds it.
++set -euo pipefail
++C=$(cd "$(dirname "$0")" && pwd)
++SRC=$(cd "$1" && pwd); DEST=$2
++[ -e "$DEST" ] && { echo "DEST $DEST exists"; exit 2; }
++mkdir -p "$DEST/levels" "$DEST/store"
++cp -p "$SRC/config.json" "$DEST/"
++n=0; skip=0
++while IFS= read -r -d '' f; do
++  rel=${f#"$SRC"/}
++  if [ -f "$f.sha256" ] && [ "$(sha256sum "$f" | cut -d' ' -f1)" = "$(cut -d' ' -f1 "$f.sha256")" ]; then
++    mkdir -p "$DEST/$(dirname "$rel")"; cp -p "$f" "$f.sha256" "$DEST/$(dirname "$rel")/"; n=$((n+1))
++  else
++    skip=$((skip+1))
++  fi
++done < <(find "$SRC/levels" "$SRC/store" -name '*.npz' -print0)
++echo "copied $n files with matching sidecars, skipped $skip incomplete"
++python3 "$C/vendor/prov/rundigest.py" "$DEST"

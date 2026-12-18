@@ -1,0 +1,26 @@
+[
+ {
+  "id": "RR36-m1",
+  "file": "chapters/64-rw-gauge.md",
+  "old": "(1/2)(u_(τ_1) − u_0)∫_(r_h)^∞ (V/f)dr < ∞, so the Picard bound of Step 2 gives\nsup|T^aΦ| < ∞ on the strip.",
+  "new": "(1/2)(u_(τ_1) − u_0)∫_(r_h)^∞ (V/f)dr < ∞. The bound of Step 2 grows with 𝒱 and\ndoes not apply on the strip; there the Picard iteration, with the data of T^aΦ on both null lines, has n-th\nincrement at most C(∫∫|𝔠| d𝒰 d𝒱)^n/n!, C fixed by the supremum of the data (the iterated integrals run\nover chains ordered in both 𝒰 and 𝒱), and its limit is T^aΦ by the uniqueness argument of Step 2 on each\nrectangle; so sup|T^aΦ| < ∞ on the strip."
+ },
+ {
+  "id": "RR36-n1",
+  "file": "chapters/65-harmonic-structure.md",
+  "old": "    W* := r⁻²dv − dr/(r(r + r_h)) = r⁻²dt + r_hr⁻³f⁻¹dr\n",
+  "new": "    W* := r⁻²dv − dr/(r(r + r_h)) = r⁻²dt_s + r_hr⁻³f⁻¹dr\n"
+ },
+ {
+  "id": "RR36-n1",
+  "file": "chapters/65-harmonic-structure.md",
+  "old": "the stationary solutions on {r > r_h} are A dt + B dr with A = a_0 + a_2r⁻² and\nB = b_3r⁻³f⁻¹ + b_1rf⁻¹. Boundedness forces b_1 = 0. In the ingoing chart, dt = dv − f⁻¹dr, so the form is",
+  "new": "the stationary solutions on {r > r_h} are A dt_s + B dr with A = a_0 + a_2r⁻² and\nB = b_3r⁻³f⁻¹ + b_1rf⁻¹. Boundedness forces b_1 = 0. In the ingoing chart, dt_s = dv − f⁻¹dr, so the form is"
+ },
+ {
+  "id": "RR36-n1",
+  "file": "chapters/65-harmonic-structure.md",
+  "old": "a_0 = 1, a_2 = 0 gives dt + r_h³r⁻³f⁻¹dr, which equals m₀W* − (∂_v)^♭ as (∂_v)^♭ = (∂_t)^♭ = −f dt = −dt + m₀r⁻²dt.",
+  "new": "a_0 = 1, a_2 = 0 gives dt_s + r_h³r⁻³f⁻¹dr, which equals m₀W* − (∂_v)^♭ as (∂_v)^♭ = −f dt_s = −dt_s + m₀r⁻²dt_s."
+ }
+]

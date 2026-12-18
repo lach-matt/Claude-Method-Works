@@ -1,0 +1,48 @@
+2026-12-12T12:10:38Z start (12427 MB available): python3 run/vm.py code/axself.py
+rec      PASS; control caught (largest relative difference 3.1e-15)
+outward  PASS; control caught 
+scalar   PASS; control caught (largest relative difference 3.3e-16)
+ineq     PASS; control caught (16 points)
+memory   PASS; control caught (cap 100 MB: rc 86; cap 2400 MB: rc 0)
+   control isotony    rc 0 (must be 1)
+   control outward    rc 1 (must be 1)
+   control inputs     rc 1 (must be 1)
+   control meet       rc 1 (must be 1)
+   control binding    rc 1 (must be 1)
+   control parent     rc 1, refused: True
+store    PASS; control NOT CAUGHT (6 controls)
+axself: 5 of 6 pass with their controls caught; 2.1 CPU-s
+[vm] VmHWM 40112 kB, CPU 2.2 s
+2026-12-12T12:10:56Z end rc=1
+2026-12-12T12:11:16Z start (12521 MB available): python3 run/vm.py code/axself.py
+rec      PASS; control caught (largest relative difference 3.1e-15)
+outward  PASS; control caught 
+scalar   PASS; control caught (largest relative difference 3.3e-16)
+ineq     PASS; control caught (16 points)
+memory   PASS; control caught (cap 100 MB: rc 86; cap 2400 MB: rc 0)
+   control isotony    rc 1 (must be 1), problem named: True
+   control outward    rc 1 (must be 1), problem named: True
+   control inputs     rc 1 (must be 1), problem named: True
+   control meet       rc 1 (must be 1), problem named: True
+   control binding    rc 1 (must be 1), problem named: True
+   control parent     rc 1, refused: True
+store    PASS; control caught (6 controls)
+axself: 6 of 6 pass with their controls caught; 2.7 CPU-s
+[vm] VmHWM 40212 kB, CPU 2.9 s
+2026-12-12T12:12:05Z end rc=0
+2026-12-12T15:29:40Z start (12570 MB available): python3 run/vm.py code/axself.py
+rec      PASS; control caught (largest relative difference 3.1e-15)
+outward  PASS; control caught 
+scalar   PASS; control caught (largest relative difference 3.3e-16)
+ineq     PASS; control caught (16 points)
+memory   PASS; control caught (cap 100 MB: rc 86; cap 2400 MB: rc 0)
+   control isotony    rc 1 (must be 1), problem named: True
+   control outward    rc 1 (must be 1), problem named: True
+   control inputs     rc 1 (must be 1), problem named: True
+   control meet       rc 1 (must be 1), problem named: True
+   control binding    rc 1 (must be 1), problem named: True
+   control parent     rc 1, refused: True
+store    PASS; control caught (6 controls)
+axself: 6 of 6 pass with their controls caught; 1.9 CPU-s
+[vm] VmHWM 40412 kB, CPU 2.0 s
+2026-12-12T15:29:49Z end rc=0

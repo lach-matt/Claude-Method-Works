@@ -1,0 +1,344 @@
+[
+ {
+  "id": "XOPEN-5",
+  "file": "81-class-system.md",
+  "old": "S. Fix δ > 0, closed G-invariant sets S_A ⊂ Σ_τ0 containing supp q̊_A ∩ Σ_τ0 whose",
+  "new": "S. Fix δ > 0, closed G-invariant sets 𝖲_A ⊂ Σ_τ0 containing supp q̊_A ∩ Σ_τ0 whose"
+ },
+ {
+  "id": "XOPEN-6",
+  "file": "81-class-system.md",
+  "old": "(H2) closed G-invariant sets S_A ⊂ Σ_τ0 containing supp q̊_A ∩ Σ_τ0,",
+  "new": "(H2) closed G-invariant sets 𝖲_A ⊂ Σ_τ0 containing supp q̊_A ∩ Σ_τ0,"
+ },
+ {
+  "id": "XOPEN-7",
+  "file": "81-class-system.md",
+  "old": "and has supp q_A ∩ Σ_τ0 ⊂ S_A for every A, has a smooth",
+  "new": "and has supp q_A ∩ Σ_τ0 ⊂ 𝖲_A for every A, has a smooth"
+ },
+ {
+  "id": "XOPEN-8",
+  "file": "81-class-system.md",
+  "old": "lies in the tube 𝒯_A of S_A for P_A; the integral curves of P_A from S_A stay within C ε of",
+  "new": "lies in the tube 𝒯_A of 𝖲_A for P_A; the integral curves of P_A from 𝖲_A stay within C ε of"
+ },
+ {
+  "id": "XOPEN-9",
+  "file": "81-class-system.md",
+  "old": "0 on Ω, with closed sets S_A ⊂ Σ_τ0 whose tubes lie at",
+  "new": "0 on Ω, with closed sets 𝖲_A ⊂ Σ_τ0 whose tubes lie at"
+ },
+ {
+  "id": "XOPEN-10",
+  "file": "81-class-system.md",
+  "old": "instance radial eikonals with S_A in an angular band {ϑ1 ≤",
+  "new": "instance radial eikonals with 𝖲_A in an angular band {ϑ1 ≤"
+ },
+ {
+  "id": "XOPEN-11",
+  "file": "81-class-system.md",
+  "old": "ů's, with supp q_A ∩ Σ_τ0 ⊂ S_A, has its non-round",
+  "new": "ů's, with supp q_A ∩ Σ_τ0 ⊂ 𝖲_A, has its non-round"
+ },
+ {
+  "id": "XOPEN-12",
+  "file": "81-class-system.md",
+  "old": "long as the tubes of the S_A := supp",
+  "new": "long as the tubes of the 𝖲_A := supp"
+ },
+ {
+  "id": "XOPEN-13",
+  "file": "81-class-system.md",
+  "old": "closed G-invariant sets S_A ⊂ Σ_τ0 containing supp q̊_A",
+  "new": "closed G-invariant sets 𝖲_A ⊂ Σ_τ0 containing supp q̊_A"
+ },
+ {
+  "id": "XOPEN-14",
+  "file": "81-class-system.md",
+  "old": "place of supp q_A ∩ Σ_τ0 ⊂ S_A its densities satisfy supp q_A ∩ Σ_τ0 ∩ Ω_U ⊂ T_(τ0,U)(S_A)",
+  "new": "place of supp q_A ∩ Σ_τ0 ⊂ 𝖲_A its densities satisfy supp q_A ∩ Σ_τ0 ∩ Ω_U ⊂ T_(τ0,U)(𝖲_A)"
+ },
+ {
+  "id": "XOPEN-15",
+  "file": "81-class-system.md",
+  "old": "∩ Σ_τ0 ∩ Ω ⊂ S_A of [[thm:class-stability-off-axes]].",
+  "new": "∩ Σ_τ0 ∩ Ω ⊂ 𝖲_A of [[thm:class-stability-off-axes]]."
+ },
+ {
+  "id": "XOPEN-16",
+  "file": "81-class-system.md",
+  "old": "T_(τ0,U)(S_A). The points of T_(τ0,U)(S_A) lie within C ε of S_A, by the bound of [[def:class-adapted]] at τ0 and Step 2,\nso the integral curves of P_A from them stay within C ε of 𝒯̊_A, by comparison of ordinary differential equations as\nthere, and 𝒯_A ⊂ {ζ_A = 1} for ε small, ζ_A being the cut-off of Step 6 below, equal to 1 on a neighbourhood of 𝒯̊_A.",
+  "new": "T_(τ0,U)(𝖲_A). The points of T_(τ0,U)(𝖲_A) lie within C ε of 𝖲_A, by the bound of [[def:class-adapted]] at τ0 and\nStep 2, so the integral curves of P_A from them stay within C ε of 𝒯̊_A, by comparison of ordinary differential\nequations as there, and 𝒯_A ⊂ {ζ_A = 1} for ε small, ζ_A being the cut-off of Step 6 below, equal to 1 on a\nneighbourhood of 𝒯̊_A."
+ },
+ {
+  "id": "XOPEN-17",
+  "file": "81-class-system.md",
+  "old": "for P_A in Ω_U of T_(τ0,U)(S_A) ∪ L_A. Here L_A is the",
+  "new": "for P_A in Ω_U of T_(τ0,U)(𝖲_A) ∪ L_A. Here L_A is the"
+ },
+ {
+  "id": "XOPEN-18",
+  "file": "81-class-system.md",
+  "old": "come within δ1 of T_(τ0,U)(S_A) or of 𝒦̊_B ∩",
+  "new": "come within δ1 of T_(τ0,U)(𝖲_A) or of 𝒦̊_B ∩"
+ },
+ {
+  "id": "XOPEN-19",
+  "file": "81-class-system.md",
+  "old": "through a point of T_(τ0,U)(S_A) ∪ L_A, so in L_A; so the",
+  "new": "through a point of T_(τ0,U)(𝖲_A) ∪ L_A, so in L_A; so the"
+ },
+ {
+  "id": "XOPEN-20",
+  "file": "81-class-system.md",
+  "old": "S_A whose tubes avoid neighbourhoods",
+  "new": "𝖲_A whose tubes avoid neighbourhoods"
+ },
+ {
+  "id": "XOPEN-21",
+  "file": "81-class-system.md",
+  "old": "∩ Σ_τ0 ∩ Ω_U ⊂ T_(τ0,U)(S_A) for every A (Ω_U and T_(τ0,U)",
+  "new": "∩ Σ_τ0 ∩ Ω_U ⊂ T_(τ0,U)(𝖲_A) for every A (Ω_U and T_(τ0,U)"
+ },
+ {
+  "id": "XOPEN-22",
+  "file": "81-class-system.md",
+  "old": "reads supp q_A ∩ Σ_τ0 ∩ Ω₂ ⊂ S_A ([[def:class-adapted]]).",
+  "new": "reads supp q_A ∩ Σ_τ0 ∩ Ω₂ ⊂ 𝖲_A ([[def:class-adapted]])."
+ },
+ {
+  "id": "XOPEN-23",
+  "file": "82-vlasov.md",
+  "old": "q̊_A dů_A ⊗ dů_A on Ω. Let S_A ⊂ Σ_τ0 be compact and G-invariant,",
+  "new": "q̊_A dů_A ⊗ dů_A on Ω. Let 𝖲_A ⊂ Σ_τ0 be compact and G-invariant,"
+ },
+ {
+  "id": "XOPEN-24",
+  "file": "82-vlasov.md",
+  "old": "and let the *tube* 𝒯̊_A of S_A be the set of points of Ω on the integral curves of P̊_A from S_A, each",
+  "new": "and let the *tube* 𝒯̊_A of 𝖲_A be the set of points of Ω on the integral curves of P̊_A from 𝖲_A, each"
+ },
+ {
+  "id": "XOPEN-25",
+  "file": "82-vlasov.md",
+  "old": "has supp q_A ∩ Σ_τ0 ⊂ int S_A (interior relative to Σ_τ0)",
+  "new": "has supp q_A ∩ Σ_τ0 ⊂ int 𝖲_A (interior relative to Σ_τ0)"
+ },
+ {
+  "id": "XOPEN-26",
+  "file": "82-vlasov.md",
+  "old": "directed, on the tube 𝒯_A of int S_A for u_A (the points of Ω",
+  "new": "directed, on the tube 𝒯_A of int 𝖲_A for u_A (the points of Ω"
+ },
+ {
+  "id": "XOPEN-27",
+  "file": "82-vlasov.md",
+  "old": "g⁻¹du_A from int S_A, each followed forward while",
+  "new": "g⁻¹du_A from int 𝖲_A, each followed forward while"
+ },
+ {
+  "id": "XOPEN-28",
+  "file": "82-vlasov.md",
+  "old": "of the (x0, τ) with x0 ∈ S_A whose curve reaches Σ_τ",
+  "new": "of the (x0, τ) with x0 ∈ 𝖲_A whose curve reaches Σ_τ"
+ },
+ {
+  "id": "XOPEN-29",
+  "file": "82-vlasov.md",
+  "old": "q_A ∩ Σ_τ0, inside that of S_A. The integral curves of P̃_A from S_A stay",
+  "new": "q_A ∩ Σ_τ0, inside that of 𝖲_A. The integral curves of P̃_A from 𝖲_A stay"
+ },
+ {
+  "id": "XOPEN-30",
+  "file": "82-vlasov.md",
+  "old": "ε of those of P̊̃_A from S_A, as in Step 3, and these",
+  "new": "ε of those of P̊̃_A from 𝖲_A, as in Step 3, and these"
+ },
+ {
+  "id": "XOPEN-31",
+  "file": "82-vlasov.md",
+  "old": "tube of S_A for P̃_A lies in the interior of {ζ′_A",
+  "new": "tube of 𝖲_A for P̃_A lies in the interior of {ζ′_A"
+ },
+ {
+  "id": "XOPEN-32",
+  "file": "82-vlasov.md",
+  "old": "curves of P̃_A from int S_A, each",
+  "new": "curves of P̃_A from int 𝖲_A, each"
+ },
+ {
+  "id": "XOPEN-33",
+  "file": "82-vlasov.md",
+  "old": "of int S_A. By (ii) it lies in the",
+  "new": "of int 𝖲_A. By (ii) it lies in the"
+ },
+ {
+  "id": "XOPEN-34",
+  "file": "82-vlasov.md",
+  "old": "curve of P_A from x0 ∈ int S_A:",
+  "new": "curve of P_A from x0 ∈ int 𝖲_A:"
+ },
+ {
+  "id": "XOPEN-35",
+  "file": "82-vlasov.md",
+  "old": "and 𝒯_A is the tube of int S_A for u_A. Let S′_A be compact",
+  "new": "and 𝒯_A is the tube of int 𝖲_A for u_A. Let S′_A be compact"
+ },
+ {
+  "id": "XOPEN-36",
+  "file": "82-vlasov.md",
+  "old": "int S′_A and S′_A ⊂ int S_A, and 𝒯′_A ⊂ 𝒯_A its tube;",
+  "new": "int S′_A and S′_A ⊂ int 𝖲_A, and 𝒯′_A ⊂ 𝒯_A its tube;"
+ },
+ {
+  "id": "XOPEN-37",
+  "file": "82-vlasov.md",
+  "old": "(2π/n) q(·, α_A)), the sets S_A := S_(α_A), whose tubes",
+  "new": "(2π/n) q(·, α_A)), the sets 𝖲_A := S_(α_A), whose tubes"
+ },
+ {
+  "id": "XOPEN-38",
+  "file": "82-vlasov.md",
+  "old": "≥ c′/2, and the tube of S_A inside",
+  "new": "≥ c′/2, and the tube of 𝖲_A inside"
+ },
+ {
+  "id": "XOPEN-39",
+  "file": "82-vlasov.md",
+  "old": "from S_A stay within C 𝒩 of those",
+  "new": "from 𝖲_A stay within C 𝒩 of those"
+ },
+ {
+  "id": "XOPEN-40",
+  "file": "82-vlasov.md",
+  "old": "for ε small the tube of S_A for P̃_A lies in the interior",
+  "new": "for ε small the tube of 𝖲_A for P̃_A lies in the interior"
+ },
+ {
+  "id": "XOPEN-41",
+  "file": "82-vlasov.md",
+  "old": "curves of the P̃_A from the S_A stay within C (d(D) + C_k",
+  "new": "curves of the P̃_A from the 𝖲_A stay within C (d(D) + C_k"
+ },
+ {
+  "id": "XOPEN-42",
+  "file": "82-vlasov.md",
+  "old": "g0⁻¹du_A. For each A let S_A ⊂ Σ_τ0 ∩ Ω be a compact",
+  "new": "g0⁻¹du_A. For each A let 𝖲_A ⊂ Σ_τ0 ∩ Ω be a compact"
+ },
+ {
+  "id": "XOPEN-43",
+  "file": "82-vlasov.md",
+  "old": "supp F_A ∩ Σ_τ0 ⊂ int S_A (interior relative to Σ_τ0), let 𝒱_A be the tube of S_A for u_A and 𝒯_A ⊂ 𝒱_A that",
+  "new": "supp F_A ∩ Σ_τ0 ⊂ int 𝖲_A (interior relative to Σ_τ0), let 𝒱_A be the tube of 𝖲_A for u_A and 𝒯_A ⊂ 𝒱_A that"
+ },
+ {
+  "id": "XOPEN-44",
+  "file": "82-vlasov.md",
+  "old": "subset of the tube of int S_A, which is relatively open",
+  "new": "subset of the tube of int 𝖲_A, which is relatively open"
+ },
+ {
+  "id": "XOPEN-45",
+  "file": "82-vlasov.md",
+  "old": "vanishing off the tube of int S_A, independent of λ, and apply",
+  "new": "vanishing off the tube of int 𝖲_A, independent of λ, and apply"
+ },
+ {
+  "id": "XOPEN-46",
+  "file": "82-vlasov.md",
+  "old": "S_A := S″_(α_A) and F_A := q_A^(1/2),",
+  "new": "𝖲_A := S″_(α_A) and F_A := q_A^(1/2),"
+ },
+ {
+  "id": "XOPEN-47",
+  "file": "82-vlasov.md",
+  "old": "[[eq:omega]], let g0, u_A, F_A and S_A (A = 1, …, n) be as in the",
+  "new": "[[eq:omega]], let g0, u_A, F_A and 𝖲_A (A = 1, …, n) be as in the"
+ },
+ {
+  "id": "XOPEN-48",
+  "file": "82-vlasov.md",
+  "old": "a fixed n, the domain of dependence and the restarts; and, for every family, Step 3 with the tube of T_(τ0,U)(S_A), which\nis that of S_A here, T_(τ0,U) being the identity by (2), and Step 6 with the cut-off of each family other than the one to\nwhich a boundary B is adapted vanishing on the sets 𝒰_(r_B), r_B ≤ δ_B ≤ δ/4, about the points where B meets an axis,",
+  "new": "a fixed n, the domain of dependence and the restarts; and, for every family, Step 3 with the tube of T_(τ0,U)(𝖲_A),\nwhich is that of 𝖲_A here, T_(τ0,U) being the identity by (2), and Step 6 with the cut-off of each family other than\nthe one to which a boundary B is adapted vanishing on the sets 𝒰_(r_B), r_B ≤ δ_B ≤ δ/4, about the points where B\nmeets an axis,"
+ },
+ {
+  "id": "XOPEN-49",
+  "file": "82-vlasov.md",
+  "old": "is supp q_A ∩ Σ_τ0 ∩ Ω₂ ⊂ S_A (the last paragraph of [[def:class-adapted]],",
+  "new": "is supp q_A ∩ Σ_τ0 ∩ Ω₂ ⊂ 𝖲_A (the last paragraph of [[def:class-adapted]],"
+ },
+ {
+  "id": "XOPEN-50",
+  "file": "82-vlasov.md",
+  "old": "each label lies in its set S_A := S_(α_A), in which supp",
+  "new": "each label lies in its set 𝖲_A := S_(α_A), in which supp"
+ },
+ {
+  "id": "XOPEN-51",
+  "file": "82-vlasov.md",
+  "old": "supp q_A ∩ Σ_τ0 ∩ Ω₂^𝔡 ⊂ S_A, the radial",
+  "new": "supp q_A ∩ Σ_τ0 ∩ Ω₂^𝔡 ⊂ 𝖲_A, the radial"
+ },
+ {
+  "id": "XOPEN-52",
+  "file": "82-vlasov.md",
+  "old": "[[thm:vlasov]], with the sets S_A := S″_(α_A) of that proof",
+  "new": "[[thm:vlasov]], with the sets 𝖲_A := S″_(α_A) of that proof"
+ },
+ {
+  "id": "XOPEN-53",
+  "file": "83-localised-data.md",
+  "old": "is supp q_A ∩ Σ′_L ⊂ S_A for every A. It holds: outside",
+  "new": "is supp q_A ∩ Σ′_L ⊂ 𝖲_A for every A. It holds: outside"
+ },
+ {
+  "id": "XOPEN-54",
+  "file": "82-vlasov.md",
+  "old": "Let S′_A be compact",
+  "new": "Let 𝖲′_A be compact"
+ },
+ {
+  "id": "XOPEN-55",
+  "file": "82-vlasov.md",
+  "old": "int S′_A and S′_A ⊂ int",
+  "new": "int 𝖲′_A and 𝖲′_A ⊂ int"
+ },
+ {
+  "id": "XOPEN-56",
+  "file": "81-class-system.md",
+  "old": "Let S_in := {v_start",
+  "new": "Let 𝖲_in := {v_start"
+ },
+ {
+  "id": "XOPEN-57",
+  "file": "81-class-system.md",
+  "old": "and S_out := {u1 − η",
+  "new": "and 𝖲_out := {u1 − η"
+ },
+ {
+  "id": "XOPEN-58",
+  "file": "82-vlasov.md",
+  "old": "let η, S_in, S_out, the tubes",
+  "new": "let η, 𝖲_in, 𝖲_out, the tubes"
+ },
+ {
+  "id": "XOPEN-59",
+  "file": "82-vlasov.md",
+  "old": "supported in S_in and S_out,",
+  "new": "supported in 𝖲_in and 𝖲_out,"
+ },
+ {
+  "id": "XOPEN-60",
+  "file": "82-vlasov.md",
+  "old": "S_𝔨 := Σ_τ0 ∩ Ω, so that",
+  "new": "𝖲_𝔨 := Σ_τ0 ∩ Ω, so that"
+ },
+ {
+  "id": "XOPEN-61",
+  "file": "82-vlasov.md",
+  "old": "For the pair, S_𝔨 :=",
+  "new": "For the pair, 𝖲_𝔨 :="
+ }
+]

@@ -1,0 +1,22 @@
+K13 Killing on S^3: True
+K13 = x1 d3 - x3 d1 on the embedding: True
+L_K P and D_A L_K P built (2 s)
+LK2 terms 6 (4 s)
+  Z2 direction 2 done (5 s)
+  Z2 direction 3 done (6 s)
+  Z2 direction 4 done (6 s)
+|Z|^2 = |nabla-slash Pi|^2: 8 pairs, all polynomial in x (6 s)
+  NZ2 direction 2 done (10 s)
+  NZ2 direction 3 done (12 s)
+  NZ2 direction 4 done (14 s)
+NZ2 = |nabla-slash Z|^2: 19 pairs, all polynomial in x (27 s)
+|Z|^2 against NABLA2 on the inputs vv, vx: 8 pairs, 0 mismatches
+|nabla-slash DT|_F^2 = 6*(Rs - 1)*(Rs + 1)/Rs**10
+|nabla-slash DT|_F^2 = 6 beta^2, beta = kappa sqrt(c) R_u/(Om R)
+wrote gen_k.py (45 s)
+['VmHWM:\t   74596 kB']
+
+real	0m49.891s
+user	0m7.420s
+sys	0m0.068s
+exit 0

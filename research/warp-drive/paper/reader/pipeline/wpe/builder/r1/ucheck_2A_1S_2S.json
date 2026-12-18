@@ -1,0 +1,116 @@
+{
+ "2A": {
+  "ev_u": {
+   "max_abs_over_pairs": 3.552713678800501e-15,
+   "chosen": {
+    "max_dphi": 3.552713678800501e-15,
+    "min_dphi": 0.0,
+    "dphi_at_top_corner": 3.552713678800501e-15,
+    "phi_top_corner_ref": 15.756809816161013
+   }
+  },
+  "ev_tau": {
+   "max_abs_over_pairs": 0.5908887206116837,
+   "chosen": {
+    "max_dphi": 0.590281907280831,
+    "min_dphi": 5.782425091990471e-16,
+    "dphi_at_top_corner": 0.12307334346900234,
+    "phi_top_corner_ref": 15.756809816161013
+   }
+  },
+  "t_u": {
+   "max_abs_over_pairs": 0.6808834496831171,
+   "chosen": {
+    "max_dphi": 0.19488490965875727,
+    "min_dphi": -0.67765562810599,
+    "dphi_at_top_corner": -0.19798349235845336,
+    "phi_top_corner_ref": 15.756809816161013
+   }
+  },
+  "t_tau": {
+   "max_abs_over_pairs": 0.32499429736856733,
+   "chosen": {
+    "max_dphi": 0.20413026669104362,
+    "min_dphi": -0.3217635742535334,
+    "dphi_at_top_corner": -0.07687524942659074,
+    "phi_top_corner_ref": 15.756809816161013
+   }
+  }
+ },
+ "1S": {
+  "ev_u": {
+   "max_abs_over_pairs": 7.105427357601002e-15,
+   "chosen": {
+    "max_dphi": 3.552713678800501e-15,
+    "min_dphi": -7.105427357601002e-15,
+    "dphi_at_top_corner": -7.105427357601002e-15,
+    "phi_top_corner_ref": 40.17584140735542
+   }
+  },
+  "ev_tau": {
+   "max_abs_over_pairs": 3.6696735947522043,
+   "chosen": {
+    "max_dphi": 3.45923178319061,
+    "min_dphi": -7.105427357601002e-15,
+    "dphi_at_top_corner": -7.105427357601002e-15,
+    "phi_top_corner_ref": 40.17584140735542
+   }
+  },
+  "t_u": {
+   "max_abs_over_pairs": 3.749305841963306,
+   "chosen": {
+    "max_dphi": 4.178745878249653e-16,
+    "min_dphi": -3.564008853206701,
+    "dphi_at_top_corner": -3.564008853206701,
+    "phi_top_corner_ref": 40.17584140735542
+   }
+  },
+  "t_tau": {
+   "max_abs_over_pairs": 3.749305841963306,
+   "chosen": {
+    "max_dphi": 0.2752172980028682,
+    "min_dphi": -3.564008853206701,
+    "dphi_at_top_corner": -3.564008853206701,
+    "phi_top_corner_ref": 40.17584140735542
+   }
+  }
+ },
+ "2S": {
+  "ev_u": {
+   "max_abs_over_pairs": 3.552713678800501e-15,
+   "chosen": {
+    "max_dphi": 3.552713678800501e-15,
+    "min_dphi": -3.552713678800501e-15,
+    "dphi_at_top_corner": 0.0,
+    "phi_top_corner_ref": 28.243584948465568
+   }
+  },
+  "ev_tau": {
+   "max_abs_over_pairs": 1.9811116203741008,
+   "chosen": {
+    "max_dphi": 1.9417803078881768,
+    "min_dphi": 0.0,
+    "dphi_at_top_corner": 0.0,
+    "phi_top_corner_ref": 28.243584948465568
+   }
+  },
+  "t_u": {
+   "max_abs_over_pairs": 2.1155678013616637,
+   "chosen": {
+    "max_dphi": 3.8395397909026596e-16,
+    "min_dphi": -1.925029889954164,
+    "dphi_at_top_corner": -1.5286016457672709,
+    "phi_top_corner_ref": 28.243584948465568
+   }
+  },
+  "t_tau": {
+   "max_abs_over_pairs": 1.5542406360289327,
+   "chosen": {
+    "max_dphi": 0.27346842754469236,
+    "min_dphi": -1.5286016457672709,
+    "dphi_at_top_corner": -1.5286016457672709,
+    "phi_top_corner_ref": 28.243584948465568
+   }
+  }
+ }
+}

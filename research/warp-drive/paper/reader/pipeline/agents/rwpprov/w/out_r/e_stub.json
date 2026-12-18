@@ -1,0 +1,13 @@
+{
+ "case": "1A",
+ "depth": 1,
+ "prov": "stub",
+ "pure": false,
+ "cells": 3233,
+ "max_lam": 0.9970788149732455,
+ "fail": 0,
+ "line": "fix 1A depth 1: 3233 cells, max lam 0.9970788149732, 0 fail, cpu 6.8 s",
+ "label": "FLOAT",
+ "cpu_s": 6.771210367,
+ "VmHWM_MB": 113
+}

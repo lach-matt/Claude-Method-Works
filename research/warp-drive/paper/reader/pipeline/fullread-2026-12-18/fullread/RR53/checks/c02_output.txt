@@ -1,0 +1,32 @@
+curvature checks (mu0 = m^2):
+  R_vrvr + 3 mu0/r^4 = 0
+  vAvB, vArB, ABCD as printed (mu0=1): True
+computed Q vv
+computed Q vr
+computed Q rr
+computed Q v
+computed Q r
+computed Q thth
+computed Q p1p1
+computed Q p2p2
+
+printed rows against the derived ones (mu0 = 1):
+  Qvv  agree
+  Qvr  agree
+  Qrr  agree
+  Qv   agree
+  QS   agree
+  qr   agree
+  qt   agree
+
+rows saved (general mu0 = m^2):
+  Qvv = (2*m**4*(2*m**2*frr(r) + 3*fP(r)) + 5*m**2*r**5*Derivative(fvv(r), r) + 6*m**2*r**4*(frr(r) + 2*fvr(r) + fvv(r)) - 2*m**2*r**2*(5*m**2*frr(r) + 4*m**2*fvr(r) + 3*fP(r)) - r**8*Derivative(fvv(r), (r, 2)) - 3*r**7*Derivative(fvv(r), r) + r**6*(k*fvv(r) + m**2*Derivative(fvv(r), (r, 2))))/(2*r**8)
+  Qvr = (-3*m**2*r**2*(2*frr(r) + 3*fvr(r)) + 2*m**2*(2*m**2*frr(r) + 3*fP(r)) - r**6*Derivative(fvr(r), (r, 2)) - 3*r**5*Derivative(fvr(r), r) + r**4*(k*fvr(r) + m**2*Derivative(fvr(r), (r, 2)) + 3*fvr(r) + 3*fvv(r)) + r**3*(-2*k*fv(r) + m**2*Derivative(fvr(r), r)))/(2*r**6)
+  Qrr = (-r**4*Derivative(frr(r), (r, 2)) - 3*r**3*Derivative(frr(r), r) + r**2*(k*frr(r) + m**2*Derivative(frr(r), (r, 2)) + 6*frr(r) + 6*fvr(r)) - r*(4*k*fr(r) + 3*m**2*Derivative(frr(r), r)) - 6*fP(r))/(2*r**4)
+  Qv = (m**2*r*(2*fvr(r) + Derivative(fv(r), r)) - 4*m**2*fv(r) - r**4*Derivative(fv(r), (r, 2)) - r**3*(2*fvr(r) + 2*fvv(r) + Derivative(fv(r), r)) + r**2*(k*fv(r) + m**2*Derivative(fv(r), (r, 2))))/(2*r**4)
+  Qr = (3*k*r**2*fr(r) - 4*k*r*fS(r) + 3*m**2*r**2*Derivative(fr(r), (r, 2)) + 6*m**2*r*frr(r) - 9*m**2*r*Derivative(fr(r), r) - 15*m**2*fr(r) - 3*r**4*Derivative(fr(r), (r, 2)) - 6*r**3*frr(r) - 6*r**3*fvr(r) - 3*r**3*Derivative(fr(r), r) + 15*r**2*fr(r) + 15*r**2*fv(r) + 6*r*fP(r) + 12*r*fS(r))/(6*r**4)
+  QP = (-m**2*r*(4*k*fr(r) + 9*Derivative(fP(r), r)) - 6*m**2*(2*m**2*frr(r) + fP(r)) - 3*r**4*(2*frr(r) + 4*fvr(r) + 2*fvv(r) + Derivative(fP(r), (r, 2))) + r**3*(4*k*fr(r) + 4*k*fv(r) + 3*Derivative(fP(r), r)) + 3*r**2*(k*fP(r) + 6*m**2*frr(r) + 8*m**2*fvr(r) + m**2*Derivative(fP(r), (r, 2)) + 2*fP(r)))/(6*r**4)
+  QS = (k*r**2*fS(r) + m**2*r**2*Derivative(fS(r), (r, 2)) + 4*m**2*r*fr(r) - 3*m**2*r*Derivative(fS(r), r) + 4*m**2*fS(r) - r**4*Derivative(fS(r), (r, 2)) - 4*r**3*fr(r) - 4*r**3*fv(r) + r**3*Derivative(fS(r), r) - 4*r**2*fS(r))/(2*r**4)
+  qv = (-m**2*fvr(r) + r**3*(Derivative(fvr(r), r) + Derivative(fvv(r), r)) + 3*r**2*(fvr(r) + fvv(r)) - r*(k*fv(r) + m**2*Derivative(fvr(r), r)))/r**3
+  qr = (-2*m**2*frr(r) + r**3*Derivative(frr(r), r) + 6*r**2*(frr(r) + fvr(r)) - r*(2*k*fr(r) + m**2*Derivative(frr(r), r) + 3*Derivative(fP(r), r)))/(2*r**3)
+  qt = (-r*((4*k*fS(r) - 3*m**2*frr(r) + 6*m**2*Derivative(fr(r), r) + 3*fP(r) - 18*fS(r)*tan(theta)**2)*tan(theta)**2 - 6*fS(r))*sin(theta)**3*cos(theta)**3 + 3*(-2*m**2*fr(r)*sin(theta)**4*cos(theta)**2 + r**3*(-frr(r) - 2*fvr(r) + 2*Derivative(fr(r), r) + 2*Derivative(fv(r), r))*sin(theta)**4*cos(theta)**2 + 6*r**2*(fr(r) + fv(r))*sin(theta)**4*cos(theta)**2 + r*(-cos(2*theta) + cos(6*theta))*fS(r)/8 - 2*r*fS(r)*sin(theta)**6 + 2*r*fS(r)*sin(theta)**4*cos(2*theta) - 2*r*fS(r)*sin(theta)**2*cos(theta)**4 + 2*r*fS(r)*sin(theta)**2*cos(2*theta))*tan(theta)**3*cot(theta)**2)/(6*r**3*sin(theta)**3*cos(theta)**3*tan(theta)**2)

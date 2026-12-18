@@ -1,0 +1,21 @@
+[s2] geometry, extras, growth 24 s
+[s2] cached rates: 172
+[s2] u* -2.00 E faces 8 s: kappa {'point_seed_max': 1.069, 'point_seed_med': 1.002, 'face_seed_max': 1.591, 'face_seed_med': 1.122, 'face_opt_CS_max': 1.591, 'face_opt_CS_med': 1.122, 'face_opt_pure_max': 1.591, 'face_opt_pure_med': 1.124, 'face4_max': 1.591, 'face4_med': 1.244, 'edges': 0, 'merged_w4v4_max': 6.044, 'E_w4v4_max': 0.116, 'merged_w4v4_med': 5.117, 'E_w4v4_med': 0.016, 'CS_ratio': -3.697, 'C00_ratio': -4.067}
+[s2] u* -2.00: cap per unit vartheta: Sigma_1 1.034e-02 Sigma_2 1.966e-03; c_* kappa/2 1.89e-03; 12 pairs
+[G0u] A1 False A0 False B1 False B0 False W1 1 W0 1 U1RF True GEN False SFS 1 KAP 1/1 exact True/True
+[s2] u* -2.00 N 6: C1^z/C1^x at x 0.05: -1.41 -1.40 -1.37 -1.34 -1.34 -1.34; share_k 0.94 0.94 0.93 0.93 0.93 0.93; ell 4.11 3.93 3.84 3.78 3.75 3.73; k1z 2.545 2.409 2.340 2.297 2.275 2.261
+[s2] u* -2.00 N 6: E constants 91 s
+[s2] u* -2.00 N 6: G0r brackets 10 s
+[s2] u* -2.00 N 6: G0r C_S^f, C_S^h 15 s: mu 0.0001 t 0.1 rho 1.164 f -0.29 h -0.22; mu 3e-05 t 0.05 rho 1.200 f -0.43 h -0.35; mu 1e-05 t 0.02 rho 1.237 f -0.55 h -0.46; mu 3e-06 t 0.003 rho 1.282 f -0.69 h -0.58; mu 1e-06 t 0.001 rho 1.296 f -0.81 h -0.69; mu 3e-07 t 0.0001 rho 1.310 f -0.94 h -0.82;
+[s2] u* -2.00 N 6 mu 0.0001: rays + LPs 9 s
+[s2] u* -2.00 N 6 mu 0.0001: rule best so far -26.67 (f -26.67 rho -22.22) th 1 t2 0.01 sb 0.0001 mu 0.0001 split 0.999 x 0.156
+[s2] u* -2.00 N 6 mu 3e-05: rays + LPs 11 s
+[s2] u* -2.00 N 6 mu 3e-05: rule best so far -26.31 (f -26.31 rho -23.30) th 1 t2 0.01 sb 0.0001 mu 3e-05 split 0.999 x 0.156
+[s2] u* -2.00 N 6 mu 1e-05: rays + LPs 11 s
+[s2] u* -2.00 N 6 mu 1e-05: rule best so far -26.31 (f -26.31 rho -23.30) th 1 t2 0.01 sb 0.0001 mu 3e-05 split 0.999 x 0.156
+[s2] u* -2.00 N 6 mu 3e-06: rays + LPs 9 s
+[s2] u* -2.00 N 6 mu 3e-06: rule best so far -26.31 (f -26.31 rho -23.30) th 1 t2 0.01 sb 0.0001 mu 3e-05 split 0.999 x 0.156
+[s2] u* -2.00 N 6 mu 1e-06: rays + LPs 10 s
+[s2] u* -2.00 N 6 mu 1e-06: rule best so far -26.31 (f -26.31 rho -23.30) th 1 t2 0.01 sb 0.0001 mu 3e-05 split 0.999 x 0.156
+[s2] u* -2.00 N 6 mu 3e-07: rays + LPs 12 s
+[s2] u* -2.00 N 6 mu 3e-07: rule best so far -26.31 (f -26.31 rho -23.30) th 1 t2 0.01 sb 0.0001 mu 3e-05 split 0.999 x 0.156

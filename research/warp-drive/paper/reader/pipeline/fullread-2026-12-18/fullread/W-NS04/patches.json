@@ -1,0 +1,104 @@
+[
+ {
+  "id": "W-NS04-1",
+  "file": "23-s04-compactified.md",
+  "old": "variable order with 𝖧_f𝗌 ≤ 0 on a neighbourhood of γ([0, T]) in ᵉ³ᵇS*M̃, and let E be elliptic at γ(0). Then there are",
+  "new": "variable order with 𝖧_f𝗌 ≤ 0 on a neighbourhood of γ([0, T]) in ᵉ³ᵇS*M̃, or, in the second form, with 𝖧_f𝗌 ≤ 0 at\nthe points of Char(L) in such a neighbourhood, and let E be elliptic at γ(0). Then there are"
+ },
+ {
+  "id": "W-NS04-2",
+  "file": "23-s04-compactified.md",
+  "old": "And supp φ_E ⊂ {z ≤ −δ/8} misses γ′([0, T]) ⊂ {z > −δ/16}. ∎",
+  "new": "And supp φ_E ⊂ {z ≤ −δ/8} misses γ′([0, T]) ⊂ {z > −δ/16}.\n\n*The second form.* Suppose now that 𝖧_f𝗌 ≤ 0 only at the points of Char(L) in a neighbourhood 𝒩 of γ([0, T]). Put\nℓ_∞ := ρ_∞^mℓ, homogeneous of degree 0, so that Char(L) = {ℓ_∞ = 0}, and F := 𝖧_f𝗄 = 𝖧_f𝗌. As\nH_(ℓ_∞) = ρ_∞^mH_ℓ + ℓH_(ρ_∞^m),\n\n    𝖧 = ρ_∞⁻¹H_(ℓ_∞) − mℓ_∞ρ_∞⁻²H_(ρ_∞),\n\nso in the charts of ρℬ, with coordinates (x, ω) on the cosphere bundle, the coefficients of 𝖧 are at most\nC_ρ(|dℓ_∞| + |ℓ_∞|), dℓ_∞ being the differential in these coordinates and C_ρ depending only on ρ_∞ and the charts.\nIn those charts the coordinate vector fields are, uniformly, bounded combinations of b-vector fields (the proof of\n[[lem:ii-a1-5-1]]), and 𝖧, continuous and nonzero on γ([0, T]), has near each of its points a coefficient bounded\naway from 0 in a local frame of b-vector fields. So on a neighbourhood of γ([0, T]) the largest coefficient of 𝖧 in\nthe charts is at least 2C_ρc_ℓ for some c_ℓ > 0, and there |dℓ_∞| ≥ c_ℓ wherever |ℓ_∞| ≤ c_ℓ, uniformly in the charts\nand up to the faces. Take δ and δ_1 so small that the box with 4δ and 4δ_1 lies in O, in 𝒩 and in that\nneighbourhood; this replaces the condition that the box with 2δ and 2δ_1 lie in the set where 𝖧_f𝗌 ≤ 0. Let 𝖵 be the\nvector field, defined where |dℓ_∞| > c_ℓ/2, that in each chart of ρℬ is the coordinate gradient of ℓ_∞ divided by its\nsquared length, patched with a uniformly smooth partition of unity subordinate to the charts. Then 𝖵ℓ_∞ = 1, the\ncoefficients of 𝖵 are at most C/c_ℓ, and they have d_0 − 1 derivatives bounded in the charts, as ℓ_∞ has d_0. As z\nand y have bounded derivatives in the charts ([[lem:ii-a1-5-2]]), there is d_ℓ > 0 such that a curve of length less\nthan d_ℓ that starts in K_3 := {z ∈ [−3δ, T + 3δ], |y| ≤ 3δ_1} stays in the box with 4δ and 4δ_1. Fix\nη_ℓ ∈ (0, c_ℓ] with Cη_ℓ < c_ℓd_ℓ. For p ∈ K_3 with |ℓ_∞(p)| < η_ℓ, the curve s ↦ exp(−sℓ_∞(p)𝖵)p, s ∈ [0, 1], is\nthen defined, of length less than d_ℓ, with ℓ_∞ = (1 − s)ℓ_∞(p) along it, and its end point lies in Char(L) ∩ 𝒩,\nwhere F ≤ 0. Along it, Hadamard's lemma gives F(p) − F(exp(−ℓ_∞(p)𝖵)p) = ℓ_∞(p) ∫_0^1 (𝖵F)(exp(−sℓ_∞(p)𝖵)p) ds.\nWith ψ as above and ψ_ℓ := ψ(ℓ_∞/η_ℓ), put on K_3, and extend homogeneously of degree 0 as z and y,\n\n    f_−(p) := ψ_ℓ(p)F(exp(−ℓ_∞(p)𝖵)p),     g̃(p) := ψ_ℓ(p) ∫_0^1 (𝖵F)(exp(−sℓ_∞(p)𝖵)p) ds + (1 − ψ_ℓ(p))F(p)/ℓ_∞(p).\n\nThen F = f_− + g̃ℓ_∞ and f_− ≤ 0 on K_3, and |ℓ_∞| ≥ η_ℓ/2 on supp(1 − ψ_ℓ). F has d_0 − 1 derivatives bounded in the\ncharts ([[lem:ii-a1-5-1]] (b)), and so has the flow of 𝖵 for bounded times (Gronwall's inequality, as in\n[[lem:ii-a1-5-1]] (c)); so f_− has d_0 − 1 derivatives and g̃ has d_0 − 2, as the commutant symbols.\n\nIn the proof above put f_− in place of 𝖧_f𝗄 in the last term of Q_ε, and so in λ, and let W be the set where (z, y)\nare defined, ρ_∞ < 1, z ∈ (−3δ, T + 3δ) and |y| < 3δ_1. Everything above then holds, except that the identity for\n𝖧_f(ǎ_ε²) acquires the term 2ǎ_ε²g̃ℓ_∞ log ρ_∞⁻¹. As μρ_∞^m = ρ_∞ and ζ = 1 on supp ǎ_ε, modulo symbols of order −∞\n\n    ςH_ℓ(ǎ_ε²) = −b_ε² − b_(e,ε)² + e_ε² + q_εℓ,     q_ε := ǎ_ε²υ,     υ := 2ζg̃ρ_∞ log ρ_∞⁻¹.\n\nυ does not depend on ε and is bounded in C^((d_0−2))_1 S̃^(−1+δ) for every δ > 0, so q_ε is bounded in the class of\norder 2𝗌 − m + δ, real and scalar. Put Υ_ε := Ǎ_ε^*Op(υ)Ǎ_εL, of order 2𝗌 + δ. By [[prop:ii-a1-2-4]] (b), (c), with\nφ_0ǎ_ε = ǎ_ε, ℓ_f − ℓ Id of order m − 1 and R_L of every order, Op(q_εℓ) − Υ_ε has order 2𝗌 − 1 + δ uniformly in ε.\nSo the paragraphs on the commutator and on positivity give\n\n    ς⟨C_(ǎ_ε)w, w⟩ ≤ −(1/2)‖B_εw‖² + ‖E_εw‖² + Re⟨Op(υ)Ǎ_εLw, Ǎ_εw⟩ + C‖w‖²_(𝗌−1/2+δ),\n\nwhich is [[eq:ii-a1-4-2]] with the term Re⟨Υ_εw, w⟩ = Re⟨Op(υ)Ǎ_εLw, Ǎ_εw⟩ added on its right. [[lem:ii-a1-4-1]]\nholds with this term added in (iii), with two additions to its proof. In Step 1, for fixed ε,\n⟨Op(υ)Ǎ_εLw_t, Ǎ_εw_t⟩ = ⟨Ǎ_εLw_t, Op(υ)^*Ǎ_εw_t⟩ tends to the same expression at v: Op(υ)^* has order −1 + δ ≤ 0,\nand Step 1 shows that Ǎ_εw_t → Ǎ_εv strongly in H^((m−1)/2) and Ǎ_εLw_t → Ǎ_εLv weakly in H^((1−m)/2). In Step 2,\nǍ_ε maps H^(𝗌−1+δ) to H^((m−1)/2−1+δ) and Op(υ)^* maps that space to H^((m−1)/2), uniformly in ε\n([[prop:ii-a1-2-4]] (a), (c)), so by [[eq:ii-a1-4-4]]\n\n    |⟨Op(υ)Ǎ_εLv, Ǎ_εv⟩| ≤ ‖Ǎ_εLv‖_((1−m)/2) ‖Op(υ)^*Ǎ_εv‖_((m−1)/2) ≤ C(‖GLu‖_(𝗌−m+1) + ‖χu‖_(−N))‖v‖_(𝗌−1+δ),\n\nand for δ ≤ 1/2, ‖v‖_(𝗌−1+δ) ≤ C‖v‖_(𝗌−1/2+δ_0) is bounded by (c) of Step 2; so the new term is bounded by the right\nside of [[eq:ii-a1-4-3]], which therefore holds. [[lem:ii-a1-4-2]] uses the hypotheses of [[lem:ii-a1-4-1]] only to\napply it and obtain [[eq:ii-a1-4-3]], at the orders 𝗌_j, for which 𝖧_f𝗌_j = 𝖧_f𝗌; so it holds with (iii) so\nmodified, and the conclusion follows as above. For L′ near L with 𝖧′_f𝗌 ≤ 0 at the points of Char(L′) in 𝒩, the\nlargest coefficient of 𝖧′ on the box with 4δ and 4δ_1 is at least C_ρc_ℓ, so the construction applies to L′, with\nℓ′_∞, 𝖵′ and F′ := 𝖧′_f𝗄 on the same K_3 and with c_ℓ/2 and η_ℓ/2 in place of c_ℓ and η_ℓ; if Char(L′) misses the\nbox with 4δ and 4δ_1, then |ℓ′_∞| ≥ η_ℓ/2 on K_3, so f′_− = 0 and g̃′ = F′/ℓ′_∞. The curve of 𝖧′_f need not lie in\nChar(L′). The bounds of f′_− and g̃′ are uniform, so the same W, ζ, C_z and localisers serve, and the constants depend\nin addition only on c_ℓ, η_ℓ and d_ℓ. ∎"
+ },
+ {
+  "id": "W-NS04-3",
+  "file": "23-s04-compactified.md",
+  "old": "(B) 𝖧𝗌 ≤ 0 on a neighbourhood in ᵉ³ᵇS*M̃ of the union of these backward segments, up to their first entry into\nEll(E).",
+  "new": "(B) 𝖧𝗌 ≤ 0 on a neighbourhood in ᵉ³ᵇS*M̃ of the union of these backward segments, up to their first entry into\nEll(E); or, the second form of (B), 𝖧𝗌 ≤ 0 at the points of Char(L) in such a neighbourhood."
+ },
+ {
+  "id": "W-NS04-4",
+  "file": "23-s04-compactified.md",
+  "old": "that still cover WF′(B) when shrunk slightly.",
+  "new": "that still cover WF′(B) when shrunk slightly. Under the second form of (B), [[prop:ii-a1-5-3]] is used in its second\nform, for L and for L′."
+ },
+ {
+  "id": "W-NS04-5",
+  "file": "23-s04-compactified.md",
+  "old": "So d_0 depends only on m, 𝗌 and N. ∎",
+  "new": "Under the second form of (B), the symbol g̃ of [[prop:ii-a1-5-3]] has d_0 − 2 derivatives, as the commutant symbols,\nand υ, q_ε and q_εℓ have the orders −1 + δ, 2𝗌 − m + δ and 2𝗌 + δ, which join those at which M′ is taken; the count\nis unchanged. So d_0 depends only on m, 𝗌 and N. ∎"
+ },
+ {
+  "id": "W-NS04-6",
+  "file": "23-s04-compactified.md",
+  "old": "segments, the standard form of the hypothesis ([Vas18, Theorem 5.3]; [[prop:i-a-5-2]] (d)).",
+  "new": "segments, the standard form of the hypothesis ([Vas18, Theorem 5.3]; [[prop:i-a-5-2]] (d)), or, in its second form,\nonly at the points of Char(L) in such a neighbourhood; what fails in [Hin26c] is the localisation near WF′(B), not the\nrestriction to Char(L). The orders used with [[thm:ii-a1-5-4]] in [[ch:s06]], [[ch:s07]] and [[ch:s09]] are\nnon-increasing along the future flow on the characteristic set only, so these uses rest on the second form. It is\nalso the form preserved when L is multiplied by a positive function a: H_(aℓ) = aH_ℓ + ℓH_a, so on Char(L) the field\nis only multiplied by a, while off it the term ℓH_a can change the sign of 𝖧𝗌. The example above fails both forms,\nas 𝖧𝗌 > 0 at points of the segment, which lies in Char(L)."
+ },
+ {
+  "id": "W-NS04-7",
+  "file": "23-s04-compactified.md",
+  "old": "When 𝖧𝗌 ≤ 0 on U, the hypotheses of (L4) below therefore hold for (B′, E′, G′)",
+  "new": "When 𝖧𝗌 ≤ 0 on U, or at the points of Char(L) in U, the hypotheses of (L4)\nbelow therefore hold for (B′, E′, G′)"
+ },
+ {
+  "id": "W-NS04-8",
+  "file": "23-s04-compactified.md",
+  "old": "and that 𝖧𝗌 ≤ 0 on a neighbourhood in ᵉ³ᵇS*M̃ of the union T of these backward segments, up\nto their first entry into Ell(E). If χu",
+  "new": "and that 𝖧𝗌 ≤ 0 on a neighbourhood in ᵉ³ᵇS*M̃ of the union T of these backward segments, up\nto their first entry into Ell(E), or, in the second form, at the points of Char(L) in such a neighbourhood.\nIf χu"
+ },
+ {
+  "id": "W-NS04-9",
+  "file": "23-s04-compactified.md",
+  "old": "for which 𝖧′𝗌 ≤ 0 on the same neighbourhood of T; the proof uses the",
+  "new": "for which 𝖧′𝗌 ≤ 0 on the same neighbourhood of T, or, in the\nsecond form, at the points of Char(L′) in it; the proof uses the"
+ },
+ {
+  "id": "W-NS04-10",
+  "file": "25-s06-regularity.md",
+  "old": "provided 𝖧𝗍 ≤ 0 along it and Pu is in H^(𝗍−1) near it;",
+  "new": "provided 𝖧𝗍 ≤ 0 at the points of the characteristic set near it (the\nsecond form of (B)) and Pu is in H^(𝗍−1) near it;"
+ },
+ {
+  "id": "W-NS04-11",
+  "file": "25-s06-regularity.md",
+  "old": "[[prop:ii-d-4-2]], [[thm:ii-a1-3-1]] and [[thm:ii-a1-5-4]]). The flow of P agrees",
+  "new": "[[prop:ii-d-4-2]], [[thm:ii-a1-3-1]] and [[thm:ii-a1-5-4]], whose (B) holds for each such P in its second form, by\n[[prop:ii-c-5-1]] (2), which is stated for every g in its ball). The flow of P agrees"
+ },
+ {
+  "id": "W-NS04-12",
+  "file": "25-s06-regularity.md",
+  "old": "provided 𝖧𝗍 ≤ 0 along it and Pu is in H^((𝗍−1;k)) near it.",
+  "new": "provided 𝖧𝗍 ≤ 0 at the points of the characteristic set near it\nand Pu is in H^((𝗍−1;k)) near it."
+ },
+ {
+  "id": "W-NS04-13",
+  "file": "26-s07-energy.md",
+  "old": "([[thm:ii-a1-5-4]], at the order 𝗌, with 𝖧𝗌 ≤ 0 along the future field) controls ũ at every such point.",
+  "new": "([[thm:ii-a1-5-4]], at the order 𝗌, with ±𝖧𝗌 ≤ 0 on ∂Σ^±, the second form of its (B)) controls ũ at every\nsuch point."
+ },
+ {
+  "id": "W-NS04-14",
+  "file": "71-explicit-constants.md",
+  "old": "localisers, and in the parametrix step q = χ̃ab⁻¹ (−𝗌_j)",
+  "new": "localisers, in the second form of [[prop:ii-a1-5-3]] υ (−1 + δ), q_ε = ǎ²υ (2𝗌_j − m + δ) and q_εℓ (2𝗌_j + δ),\nand in the parametrix step q = χ̃ab⁻¹ (−𝗌_j)"
+ },
+ {
+  "id": "W-NS04-15",
+  "file": "71-explicit-constants.md",
+  "old": "𝗌_j − κ, 𝗌_j − ½ + δ_0, 𝗌_j − m + 1, ±(m − 1)/2, −N, −N − m, −δ, K′, and those of the parametrix iteration from 𝗌_j",
+  "new": "𝗌_j − κ, 𝗌_j − ½ + δ_0, 𝗌_j − 1 + δ, 𝗌_j − m + 1, ±(m − 1)/2, −N, −N − m, −δ, K′, and those of the parametrix\niteration from 𝗌_j"
+ },
+ {
+  "id": "W-NS04-16",
+  "file": "71-explicit-constants.md",
+  "old": "the commutant\nsymbols d_0 − 2, so d_0 − 2 ≥ M′ + 2, that is d_0 ≥ 𝔐(100) + 2);",
+  "new": "the commutant\nsymbols, and under the second form of its (B) the symbol g̃ of [[prop:ii-a1-5-3]], d_0 − 2, so d_0 − 2 ≥ M′ + 2,\nthat is d_0 ≥ 𝔐(100) + 2);"
+ },
+ {
+  "id": "W-NS04-17",
+  "file": "71-explicit-constants.md",
+  "old": "of L), the commutant, commutator and positivity paragraphs of [[prop:ii-a1-5-3]], and *The index* of",
+  "new": "of L), the commutant, commutator and positivity paragraphs of [[prop:ii-a1-5-3]], with its paragraph on the\nsecond form, and *The index* of"
+ }
+]

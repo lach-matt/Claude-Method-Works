@@ -25,7 +25,9 @@ the polynomial det(hN_l(ι)) of [[prop:np-10-12]] (iii) at this point.
     π_1 = −255998991κ² − 3218988513000625κ − 2047993994985531001634,
     π_0 = 64κ³ + 2322999247κ² + 5157998188999183κ + 1536019389993366000000.
 
-*Used in* [[lem:s14-sextic-split]]: these are the coefficients of U + hR₁ + h²R₂ + h³R₃ below at x = hκ, ε₀ = 625/64.
+*Used in* [[lem:s14-sextic-split]], where these are the coefficients of 64·10¹⁸(U + hR₁ + h²R₂ + h³R₃) below at
+x = hκ, ε₀ = 625/64, and in [[sec:s14-exc-shifted]], [[sec:s14-exc-point]], [[cor:t49-right]], [[sec:is-z]],
+[[lem:is-z3]] and [[lem:is-gap-z]].
 
 #### The parts of the sextic {#sec:tab-a-split}
 
@@ -70,7 +72,8 @@ The quotient of W = R₁ + hR₂ + h²R₃ by U in ι, at ε₀ = 625/64, is �
 W − 𝒲U has degree at most 2 in ι, and its coefficient of ι² is −2Λ, with Λ = Λ⁰ + hΛ₁ + h²Λ₂ of
 [[lem:s14-sextic-split]] (v).
 
-*Used in* [[lem:s14-sextic-split]], [[lem:s14-sextic-count]], [[lem:s14-sextic-small]] and [[lem:s14-sextic-large]].
+*Used in* [[lem:s14-sextic-split]], [[lem:s14-sextic-count]], [[lem:s14-sextic-small]], [[lem:s14-sextic-large]],
+[[prop:t49-six]] and [[lem:tr-split]].
 
 #### The expansions near 2 and near 3 {#sec:tab-a-expansions}
 
@@ -167,7 +170,7 @@ In every row hM₀/𝒬_min ≤ ϱ, resp. hM₀/V_min ≤ ϱ, and L_Ξ < 1; in t
 (Im ζ)² = (1715x/8 − x² − 4)/16 and |ζ|² = (8x² + 2195x/8 + 96)/16, each increasing on the intervals used, and, on
 [0.018, 0.5], from the bound 0.40 of [[lem:s14-sextic-split]] (iv).
 
-*Used in* [[lem:s14-sextic-large]] and [[lem:s14-crossings]].
+*Used in* [[lem:s14-sextic-large]], [[lem:s14-crossings]], [[cor:t49-right]] and [[lem:is-z3]].
 
 #### The crossings {#sec:tab-a-crossings}
 
@@ -279,8 +282,9 @@ figures.
 For every row, y lies in (3 − r − 10⁻²¹, 3 − r), resp. (3 − a − 10⁻²¹, 3 − a + 10⁻²¹). Dividing the two ends by the
 bounds for 𝔡₁ and for 𝔡₀/4 of [[lem:is-offsets]] (b) gives the same integer parts n⁺ and n⁻ at both ends, with
 n⁺ − n⁻ ≤ 2; for each integer n with n⁻ < n ≤ n⁺, dividing the ends of the interval for θ_n = y − n𝔡₁ by the bounds for
-ε₀ gives the same integer part p_n − 1; and of the numbers of [[lem:is-reduction]], bounded by the bounds of
-[[lem:is-offsets]] (b), the least is the one at (p, q), it is at least m, and the others exceed m.
+ε₀ := 𝔡₀ − 4𝔡₁ of [[lem:is-offsets]] (b) (not the ε₀ = 625/64 of [[sec:tab-a]]) gives the same integer part p_n − 1;
+and of the numbers of [[lem:is-reduction]], bounded by the bounds of [[lem:is-offsets]] (b), the least is the one at
+(p, q), it is at least m, and the others exceed m.
 
 #### The real roots {#sec:tab-is-real}
 
@@ -3250,7 +3254,7 @@ taken at its right end σ_+. Constants are rounded as in [[sec:tb2-algebraic-row
 
 | [σ_-, σ_+] | l_1 | ν | τ | α ≥ | w_I ≥ | m′ ≥ | M′ ≤ | p_I ≤ | p_∞ ≤ | barrier ≤ | B♯ ≤ |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| [12, 12] | 23 | 5/2 | 73/400 | 83.424 | 4.8284 | 0.010527 | 1.8591 | 0.90948 | 0.92848 | 3.914 | 5.990 |
+| [12, 12] | 23 | 5/2 | 73/400 | 83.425 | 4.8284 | 0.010527 | 1.8591 | 0.90948 | 0.92848 | 3.914 | 5.990 |
 | [24, 24] | 47 | 37/10 | 29/200 | 202.35 | 16.211 | 0.0055726 | 2.7514 | 0.95546 | 0.96537 | 3.827 | 4.097 |
 | [48, 48] | 94 | 53/10 | 21/200 | 570.75 | 49.246 | 0.0029084 | 3.9412 | 0.97754 | 0.98267 | 1.897 | 3.022 |
 | [96, 96] | 190 | 153/20 | 3/40 | 1585.1 | 151.37 | 0.0014458 | 5.6887 | 0.98903 | 0.99157 | 1.885 | 2.252 |
@@ -4878,7 +4882,7 @@ bound is at least, the interval or the number that the rules of [[def:tl5-jets]]
 on the boxes of the second kind the printed integers are the smallest with this property. On the boxes of the first
 kind a printed integer can exceed the smallest by up to ten units, and in parts (d) and (e) of [[sec:tab-d-worked]]
 the printed intervals can be wider, and the printed numbers larger by up to 7 %, than those the rules give, because
-these are formed with the product rule for intervals written as midpoint and radius,
+these are rounded and are formed with the product rule for intervals written as midpoint and radius,
 [m ± r][m′ ± r′] ⊂ [mm′ ± (|m|r′ + |m′|r + rr′)], which contains the endpoint rule.
 
 #### The coefficients {#sec:tab-d-coefficients}
@@ -16563,13 +16567,13 @@ f_ln at c:   1.124e−5   1.255e−5   8.375e−6   3.398e−6   2.192e−5   7.
     sums 1.15e−5 + 4.77e−5; κ_ln(𝔟) ≤ 5.91e−5
 f_nn at c:   2.477e−5   2.883e−5   1.304e−5   6.466e−7   3.645e−5   1.896e−5   2.684e−6   6.090e−6   7.649e−6   1.441e−6
     order 3 on 𝔟:   3.677e2   4.343e1   2.875   3.864   3.320   2.107   5.517e−1   1.278   1.897   1.238
-    sums 2.51e−5 + 2.01e−4; κ_nn(𝔟) ≤ 2.26e−4
+    sums 2.52e−5 + 2.01e−4; κ_nn(𝔟) ≤ 2.26e−4
 f_lx at c:   3.984e−5   7.290e−5   1.098e−4   3.192e−5   1.162e−4   1.641e−4   5.344e−5   3.393e−4   1.314e−4   3.523e−5
     order 3 on 𝔟:   1.167e1   1.634e1   1.053e1   1.307e1   1.651e1   9.915   1.776e1   2.279e1   1.265e1   6.925
     sums 4.15e−5 + 4.31e−5; κ_lx(𝔟) ≤ 8.45e−5
 f_nx at c:   9.765e−6   6.530e−6   1.649e−5   2.378e−6   4.099e−6   2.508e−5   7.408e−6   2.065e−5   1.183e−5   1.311e−5
     order 3 on 𝔟:   3.903e1   1.374e1   1.288e1   4.709   6.169   5.125   9.381e−1   1.910   2.319   1.807
-    sums 9.96e−6 + 3.39e−5; κ_nx(𝔟) ≤ 4.38e−5
+    sums 9.96e−6 + 3.39e−5; κ_nx(𝔟) ≤ 4.39e−5
 f_xx at c:   1.207e−5   4.860e−6   1.692e−6   3.484e−5   2.149e−5   5.277e−5   2.987e−5   1.618e−5   3.997e−5   1.792e−6
     order 3 on 𝔟:   4.052e1   1.566e1   1.654e1   8.162   1.566e1   1.956e1   5.187   9.667   1.526e1   1.284e1
     sums 1.23e−5 + 4.81e−5; κ_xx(𝔟) ≤ 6.04e−5
@@ -16578,6 +16582,6 @@ f_11 at c:   2.081e−5   1.380e−5   1.067e−5   9.949e−6   1.326e−5   4.
     sums 2.11e−5 + 3.68e−5; κ_11(𝔟) ≤ 5.78e−5
 f_22 at c:   2.244e−5   1.793e−5   1.712e−6   1.657e−5   1.239e−5   3.117e−5   2.259e−5   1.815e−5   7.193e−5   4.932e−6
     order 3 on 𝔟:   4.202e1   1.525e1   1.172e1   6.000   8.278   8.148   3.005   4.429   4.051   3.689
-    sums 2.27e−5 + 3.91e−5; κ_22(𝔟) ≤ 6.18e−5
+    sums 2.27e−5 + 3.92e−5; κ_22(𝔟) ≤ 6.18e−5
 
 Hence κ(𝔟) = max_ab κ_ab(𝔟) ≤ 2.99e−4, attained by f_ll.

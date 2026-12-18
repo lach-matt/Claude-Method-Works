@@ -1,0 +1,5 @@
+[job] start 2026-12-12T18:17:19Z avail 12882 MB: python3 -I /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpgf/gfcopy/fix/gf/supersede.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpgf/srun2
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpgf/srun2 level 0: 0 written chunks qualify: []
+  cells 0, original CPU-s 0
+
+[job] end 2026-12-12T18:17:20Z rc 0 cpu 0.5 s wall 1 s VmHWM(maxrss) 49 MB

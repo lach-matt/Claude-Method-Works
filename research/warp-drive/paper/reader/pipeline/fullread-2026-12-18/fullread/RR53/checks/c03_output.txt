@@ -1,0 +1,52 @@
+recursion run (mu0 = m^2); every transport and every datum re-checked
+c_(2,0) and step (5):
+  (Q c1)_S                             agree
+  (q c1)_t                             agree
+  c2 f_r                               agree
+  c2 f_v                               agree
+  c2 f_S                               agree
+  c2 f_vv = 0                          agree
+  c2 f_vr = 0                          agree
+  c2 f_rr = 0                          agree
+  c2 f_P = 0                           agree
+c_(3,0):
+  c3 f_rr                              agree
+  c3 f_vr                              agree
+  c3 f_vv                              agree
+  c3 f_P                               agree
+  c3 trace F f_rr + 2 f_vr + 3 f_P/r^2 agree
+  c3 f_r                               agree
+  c3 f_r = i (q c2)_t                  agree
+  (Q c2)_v                             agree
+  c3 f_v                               agree
+step (6):
+  (Q c3)_vv                            agree
+  (Q c3)_vr                            agree
+  (Q c3)_rr                            agree
+  (q c3)_r                             agree
+  Pol(d_r0 c3)_r = 0                   agree
+  r^(3/2)(Q c3)(L,L) = A w I/(288 r^10 r0^6) agree
+  I has no r^9 term                    agree
+  G' = I/(288 r^10 r0^6)               agree
+  G(r0)                                agree
+  G(1)                                 agree
+  t4                                   agree
+  t1                                   agree
+  t2                                   agree
+  t3                                   agree
+  t4 from the computed Q c3            agree
+  t1+t2+t3+t4 = A w (alpha4 - k beta4) agree
+  1260 identity                        agree
+  c4_vv(sqrt mu0) = A mu0^(-9/4) w (a4 - k b4), mu0 = m^2 agree
+step (7):
+  identity -n - 216 x^9 (366x^2-153x-934) = p * (...): True
+  p(1.80644) = -3.4371740032e-05  < -3e-5: True
+  p(1.80645) = 5.303617225e-05  > 5e-5: True
+  q(1.80644) = -16.0447966624  > -16.04480: True
+  q(1.80645) = -16.033103485  < -16.03310: True
+  -16.04480/420 > -0.038203: True   -16.03310/420 < -0.038174: True
+  -16.03310/420 = -0.03817404761904762
+  rho* = 1.806443932358772377203624969314881456438   (366 rho*^2 - 153 rho* - 934)/420 = -0.038190948795857682767
+  alpha4(rho*)*420/i/216*90720/(...)  check: -8.1790988765710922796e-41
+
+ALL AGREE

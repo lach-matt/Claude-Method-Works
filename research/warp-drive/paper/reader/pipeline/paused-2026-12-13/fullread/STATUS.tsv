@@ -1,0 +1,9 @@
+unit	status	M	m	n	note
+RR54	handed-back 08:17	0	0	3	FINDINGS saved by coordinator; patches apply (old unique)
+PUB-FRONT	handed-back 08:17	0	8	8	fixed copies front/ (diff 01927015); R-PUB-FRONT running
+PUB-REF	handed-back 08:19	0	3	13	copy ref/98-references.fixed.md 9d853b69; IEEE19+NIST15 uncited (to remove); R-PUB-REF running
+RR39	handed-back 08:21	0	1	1	m1 delta_iota<1/2 hypothesis; patches apply; R-RR39 needed
+RR47	handed-back 08:22	0	1	2	m1 thm:loc-bent-slice (b) neighbourhood; patches apply; R2 needed
+RR55	handed-back 08:24	0	0	1	patch applies
+RR34	handed-back 08:28	0	2	1	m1 rows/columns (61:56); m2 r_chi>=1 (61:173,241); R2 needed
+RR01	handed-back 08:31	0	1	1	m1 thm:main item 6 column condition (03:35); n1 lambda1 -> lambda_Omega in 05,06 and out-of-unit 09,85 (check vs PUB-FRONT m4); patches apply; R2 needed

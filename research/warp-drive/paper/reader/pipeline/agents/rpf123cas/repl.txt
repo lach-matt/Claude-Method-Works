@@ -1,0 +1,80 @@
+=M1a
+**Lemma {#lem:tl5-cip-data-extend}** (Extending the data.) Let g_N be data in the gauge on N satisfying
+[[eq:tl5-cip-constraints]]. There are η > 0 and data in the gauge satisfying [[eq:tl5-cip-constraints]] on
+N′ := ([−10, u* + η] × {1/2} × S³) ∪ ({−10} × [1/2, v* + η] × S³) whose restriction to N is g_N.
+
+*Proof.* On N₁ put Ω := (det γ/det γ₀)^(1/6), γ₀ the round metric of the proof of [[lem:tl5-cip-axis]], and
+γ̂ := Ω⁻²γ, so that det γ̂ = det γ₀ in every chart. Then χ_A^B = (∂_vΩ/Ω) δ_A^B + χ̂_A^B, where χ̂_AB := ∂_vγ̂_AB/2 has
+γ̂-trace zero, and by the first line of [[eq:tl5-cip-ricci]]
+Ric(e₄, e₄) = −(3/Ω)(∂_v²Ω − 2∂_vW ∂_vΩ + |χ̂|² Ω/3), with |χ̂|² taken in γ̂. Extend W and γ̂ beyond v = v* by
+[[lem:tl5-cip-extend]] (a), multiply the extended γ̂ by (det γ₀/det γ̂)^(1/3), and let Ω solve
+∂_v²Ω − 2∂_vW ∂_vΩ + |χ̂|² Ω/3 = 0 with its value and first derivative at v = 1/2. It is the given Ω on [1/2, v*], and
+it is positive on [1/2, v* + η] for η > 0 small; put γ := Ω²γ̂ there. Then [[lem:tl5-cip-shift]], with the given b
+and ζ on S, gives b on [1/2, v* + η], by uniqueness the given one on [1/2, v*]. On N₀ extend W and b beyond u = u* in
+the same way and treat γ as on N₁, with u in place of v, in the angular coordinates that are constant along the
+integral curves of e₃ and with γ₀ replaced by the metric of γ on S carried along them: in these coordinates e₃ = ∂_u,
+and Ric(e₃, e₃) has the form of Ric(e₄, e₄). The extension operator acts on u and v alone and the equations are
+G-invariant, so the extended data are G-invariant, and for η small they are in double-null form. ∎
+=M1b
+The conformal factor that the theorem determines from them by the Raychaudhuri equations, with the value 1 and the
+derivatives 0 on S, is the one of γ, as g_N satisfies Ric(e₄, e₄) = 0 on N₁ and Ric(e₃, e₃) = 0 on N₀. We apply the
+theorem to the data on N′ ⊃ N of [[lem:tl5-cip-data-extend]]. Its development is a Lorentzian manifold with boundary
+and corner near the image of N′, smooth up to it as the metric of [[thm:std-cp-rendall]] is on the closed region
+{x¹ ≥ 0, x² ≥ 0}, and contains a future neighbourhood of that image. Extending its metric across the boundary near the
+image of N, in charts by [[lem:tl5-cip-extend]] (a), glued by a partition of unity, gives a metric that is close to the
+given one near the boundary, hence Lorentzian there: this is (M̃, g̃), with M the part of the development in it and ι
+the identification of N with its image. Then (a)–(c) hold, and (d) holds for every open U ⊃ ι(N) small enough: a
+future directed causal curve in U from ι(N) stays on the future side of the two null hypersurfaces, and ι(N) is at
+positive distance from the ends of the image of N′. Its uniqueness is not used.
+=M2
+tangent to N₀, and χ̲ contains e₃γ and ∂_Ab), so they are defined by g_N. For s ∈ (1/2, v*] we put
+D_s := [−10, u*] × [1/2, s] × S³.
+=M2b
+constraints [[eq:tl5-cip-constraints]]. With D_s as in [[def:tl5-cip-data]], call a solution on D_s a smooth
+=M3
+**Theorem {#thm:std-cp-rendall}** ([CP12, Theorem 2.1, p. 5; pp. 3–4].) "Theorem 2.1 (Rendall) Consider two smooth
+hypersurfaces N₁ and N₂ in an (n + 1)-dimensional manifold with transverse intersection along a smooth submanifold S in
+adapted null coordinates. Let γ_AB be a smooth family of Riemannian metrics on N₁ ∪ N₂, continuous at S. Moreover, let
+Ω, ∂₁Ω, ∂₂Ω, f and f_A, A = 3, …, n + 1, be smooth fields on S, where we assume Ω and f to be nowhere vanishing on S.
+Then there exists an open neighbourhood U of S in the region {x¹ ≥ 0, x² ≥ 0}, a unique function Ω on (N₁ ∪ N₂) ∩ U
+and a unique smooth Lorentz metric g_μν on U such that (i) g_μν satisfies the vacuum Einstein equations,
+(ii) ḡ_AB = Ω²γ_AB, (iii) Ω induces the given data on S, g₁₂|_S = f and ζ_A = f_A." In the adapted coordinates
+(p. 3) N₁ is {x¹ = 0} and N₂ is {x² = 0}, "an overbar over a quantity denotes restriction to the initial data surface
+N₁ ∪ N₂", and "Rendall assumes moreover that x² is an affine parameter along the curves {x¹ = 0, x^A = const_A}, and
+that x¹ is an affine parameter along the curves {x² = 0, x^A = const_A}". By (13), p. 4, "Let L and L̲ be two null
+normals to a codimension-two spacelike hypersurface S satisfying g(L, L̲) = −2. Christodoulou […] defines the torsion
+one-form of S by the formula ζ(X) = (1/2) g(∇_X L, L̲)".
+=M4
+of characteristic hypersurfaces intersecting transversally, contains a future neighborhood of the initial data
+=M4new
+The data are those of the theorem the authors recall in their Section 1 (p. 2): "A classical theorem of Rendall [13]
+shows that characteristic initial data for the vacuum Einstein equations on two three-dimensional characteristic
+hypersurfaces intersecting transversally at a submanifold S lead to a vacuum spacetime that covers a future
+neighborhood of S. The result has been extended to higher dimensions in [2]", [2] being [CBCM10]; their proof
+(Section 4, p. 10) is the argument of [CCTW16, Theorem 5.3], which recalls (p. 53) that "in Rendall's scheme the
+starting point is an initial data symmetric tensor field γ = γ_AB(r, x^C)dx^A dx^B which is assumed to form a
+one-parameter family of Riemannian metrics r ↦ γ(r, x^A) on the level sets of r" and that "the characteristic data on
+each of N^± have to be complemented by certain data on N⁺ ∩ N⁻".
+=M5
+cor:tl5-cip-staged and rem:tl5-cip-regularity, none of which is defined elsewhere. It cites only labels that the
+chapters define, and thm:std-cp-rendall, which item 16 adds to [[app:standard-results]]. The results after the
+insertion point in [[ch:ten-l5]], and the entries of [[app:standard-results]] after [[thm:std-ctg-neighbourhood]], are
+renumbered at assembly; no numerical value changes. [[thm:ten-l5]] (b) cites [[cor:tl5-cip-staged]], which comes later
+=M6
+*17. The bibliography.* No new entry: [CP12], [CTG23], [CCTW16], [See64], [BGP] and [CBCM10] are present. The entry
+[CCTW16] (lines 26–28) may receive its volume and the journal's pages, "Dissertationes Math. 515 (2016), 1–67".
+=N2
+connected or empty. Every past inextendible causal curve in 𝒪 from a point of D⁺(Σʲ), the development taken in
+=N2new
+By [[lem:tl5-cip-causal]] (a), along a causal curve near p the coordinates y change by at most a constant times the
+change of u + v, and from a point q near p with τ(q) ≥ T the function u + v decreases by at most τ(q) − T before τ
+reaches T; a past inextendible causal curve from q, which cannot stay in a compact subset of a chart without an end
+point, therefore meets Σ near p, inside Σ₀.
+=N3
+[[lem:tl5-cip-wave]] for (z₁(U₁) ∩ z₂(U₂), G₂). δ vanishes with all derivatives on z₁(𝒜̄ ∩ V_p), which contains
+z₁(Σ′) = z₂(Σ′) for a connected open neighbourhood Σ′ of p in Σ, the image under the isometry z₂ of a hypersurface
+acausal and spacelike for ĝ₂. By [[lem:tl5-cip-wave]], δ = 0 on
+=N5
+on φ1, φ2, and with no term that contains exactly one dφ_i, so it is invariant under G there, and on the whole box by
+continuity; it is in double-null form on {|x| < 1} by (a), and at the axes by continuity, γ being positive
+semi-definite there and nondegenerate, as a vector X tangent to a leaf with γ(X, ·) = 0 has g(X, ·) = 0. ∎

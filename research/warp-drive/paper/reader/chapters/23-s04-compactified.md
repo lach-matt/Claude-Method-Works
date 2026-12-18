@@ -176,7 +176,8 @@ t∂_t = (1 + ρ_K a)⁻¹(V − ρ_K V′) in the first two terms, with the cas
 componentwise plus a term in ρ_K C^∞(End E) (as t∂_t = −ρ_K∂_(ρ_K)), whose commutators with w Diff^m_3b lie in
 ρ_K w Diff^(m−1)_3b. ∎
 
-The field V in [[lem:ii-a-2-2]] can be taken to be t_*∂_(t_*) in the coordinates (t_*, r), which equals (1 − ρ_K)t∂_t.
+The field V in [[lem:ii-a-2-2]] can be taken to be t_*∂_(t_*) in the coordinates (t_*, r), which equals
+(1 − ρ_K)t∂_t near K⁺ and (1 + ρ_K)t∂_t near K⁻.
 
 **Corollary {#cor:ii-a-2-3}** ([Hin26c, Corollary 2.12].) The 3b-commutator b-vector fields, that is, the
 W ∈ 𝒱_b(M̃_0) with [W, V] ∈ 𝒱_3b for all V ∈ 𝒱_3b, span 𝒱_b(M̃_0) over C^∞.
@@ -831,7 +832,7 @@ b-cells up to a uniformly compatible change (S12), and the weight ρ_scf^𝗋 ρ
 ∼ ρ^(l−q)ς^q (ρ_scf ∼ 1, ρ_tf ∼ ρ + ς ∼ ρ, ρ_zf ∼ ς/ρ): this is the first equivalence. Where ς2^k ≥ 1 the scalings are
 ∼ (ς2^k)⁻¹ = r̂⁻¹; under S_ς ([[sec:i-c-6-1]]) the cell at r ∼ 2^k goes to the cell at r̂ = ς2^k with scaling r̂⁻¹, a
 scattering cell of tf near sctf, and the cells at r̂ ≲ 1 go to b-cells of tf near ztf; the weights become
-ρ_sctf^𝗋 ρ_ztf^(q−l) ς^l (ρ_tf ∼ ς there, and ρ_zf/ρ_tf is the ztf weight); and
+ρ_sctf^𝗋 ρ_ztf^(q−l) ς^l (ρ_tf ρ_zf ∼ ς, and ρ_zf is the ztf weight); and
 ‖w‖_(L²(|dx|)) = ς^(−2)‖S_ς w‖_(L²(|dx̂|)), as |dx̂| = ς⁴|dx|. The frequencies match as in [[lem:i-c-6-2]] (c). This
 gives the second equivalence, with ς^(−2−l). ∎
 
@@ -997,10 +998,11 @@ in Ω̄. (2) Apply the first part of (3) to λ(v) := ⟨v, ũ⟩, v ∈ Ḣ^(−
 ‖ũ′‖ ≤ C‖λ‖, the claim. The exchanged case is the same. ∎
 
 **Lemma {#lem:ii-a-7-d}** (Property (D) at a compact boundary.) Let Ω ⊂ M be open, and suppose that ∂Ω is a compact
-smooth hypersurface in M. Then Ω has property (D) for every variable order 𝗌.
+smooth hypersurface in M, Ω lying locally on one side of it. Then Ω has property (D) for every variable
+order 𝗌.
 
 *Proof.* Fix σ; the property is qualitative. Let v ∈ Ḣ^(−𝗌)(Ω̄), and let ψ, ψ′ ∈ C_c^∞(M) equal 1 near ∂Ω, with
-supp ψ′ in the interior of {ψ = 1}.
+supp ψ in the union of the patches chosen below and supp ψ′ in the interior of {ψ = 1}.
 
 *Away from ∂Ω.* Let θ be 1 − ψ′ on Ω and 0 on M ∖ Ω; it is smooth, as ψ′ = 1 near ∂Ω, and θ = 1 on the support of
 (1 − ψ)v. Multiplication by θ is bounded on H^(−𝗌). Take φ_j ∈ C_c^∞(M) tending to (1 − ψ)v in H^(−𝗌) (C_c^∞ is dense,
@@ -1016,12 +1018,13 @@ on C_c^∞ in every H^t, as ϱ̂(εξ) → ϱ̂(0) = 1, hence strongly on H^(−
 C_c^∞ of the part of the patch in Ω, tends to ψ_iv in H^(−𝗌). ∎
 
 For the domains of the forward problems, the spatial domain {r > r_0} ⊂ X̃ has a compact smooth boundary in the
-interior of X̃, so it has property (D) for every order. Pairings of an extendible distribution with an element of
+interior of X̃, on one side of which it lies, so it has property (D) for every order by
+[[lem:ii-a-7-d]]. Pairings of an extendible distribution with an element of
 C_c^∞(Ω) need no property of Ω.
 
 **Proposition {#prop:ii-a-7-4}** ([Hin26c, Proposition 3.18].) In the setting of (S9) with Ω ⊂ X open, the Fourier
 transform in t is an isomorphism (in the extendible case, for Ω with property (D) for 𝗌 at every σ, for instance Ω
-with a compact smooth boundary, [[lem:ii-a-7-d]])
+on one side of a compact smooth boundary, [[lem:ii-a-7-d]])
 
     Ḣ^𝗌_𝒱(ℝ × Ω̄) → L²(ℝ_σ; ⟨τσ⟩^(−𝗌) Ḣ^𝗌_(𝒱̂_σ)(Ω̄))     and     H̄^𝗌_𝒱(ℝ × Ω) → L²(ℝ_σ; ⟨τσ⟩^(−𝗌) H̄^𝗌_(𝒱̂_σ)(Ω)).
 
@@ -1032,7 +1035,16 @@ of Ω, the transform of ũ at σ being an extension of û(σ) but not the minima
 
     ‖u‖²_(H̄^𝗌) ≤ C sup_(‖v‖_(Ḣ^(−𝗌)) = 1) |∫ ⟨û(σ), v̂(σ)⟩ dσ|² ≤ C′ ‖û‖²_(L²(⟨τσ⟩^(−𝗌) H̄^𝗌_(𝒱̂_σ)));
 
-the converse inequality follows by applying (S9) to the minimal extension. ∎
+the converse inequality follows by applying (S9) to the minimal extension. Both maps are onto. In the
+supported case, ℱ⁻¹g for g in the target is supported in ℝ × Ω̄: by Plancherel it pairs to 0 with every test
+function v supported off ℝ × Ω̄, as v̂(σ) is supported off Ω̄ and g(σ) in Ω̄. In the extendible case, for f in the
+target put λ(v) := (2π)⁻¹∫ ⟨v̂(σ), f(σ)⟩ dσ, v ∈ C_c^∞(ℝ × Ω). The integrand pairs v̂(σ) ∈ C_c^∞(Ω), continuous in
+σ, with the distribution f(σ) on Ω, so it is measurable and needs no extension; with the minimal extension of
+f(σ), the first bound of [[lem:ii-a-7-3]] (1) at each σ, the Cauchy–Schwarz inequality and (S9) for −𝗌
+give |λ(v)| ≤ C‖f‖‖v‖_(H^(−𝗌)). Extended to H^(−𝗌)_𝒱(ℝ × X) with the same norm, λ is ⟨·, ũ⟩ for some
+ũ ∈ H^𝗌_𝒱(ℝ × X) with ‖ũ‖ ≤ C‖f‖ ([[lem:ii-a-7-1]] (2), without parameter). By Plancherel,
+∫ ⟨v̂(σ), (ℱũ)(σ) − f(σ)⟩ dσ = 0 for all such v; testing with v = φ(t)ψ(x), φ ∈ C_c^∞(ℝ) and ψ in a countable
+dense subset of C_c^∞(Ω), gives (ℱũ)(σ) = f(σ) on Ω for almost every σ, so u := ũ|_(ℝ×Ω) has û = f. ∎
 
 Hence [[lem:ii-a-5-1]], [[lem:ii-a-5-2]] and [[lem:ii-a-6-2]] hold for supported and extendible distributions. For the
 domain Ω of [[def:ii-a-1-3]], H^𝗌_e3b(Ω)^(•,−) denotes the space of restrictions to {r > r_0} of elements of
@@ -1923,7 +1935,9 @@ Symbols of C^((M))_ν S̃^𝗄 act with exact orders ([[prop:ii-a1-2-4]] (a)), a
 order 𝗄 − κ for this ε, and as v ∈ H^(𝗌−κ), Ǎ_εw_t → Ǎ_εv strongly in H^((m−1)/2). Next, Ǎ_εLw_t = Ǎ_εT_tLv +
 Ǎ_ε[L, T_t]v. The first term tends to Ǎ_εLv in H^((1−m)/2): T_t → I strongly on H^(𝗌−m+1), applied to ΦLu; the part
 with [L, Φ]u is handled as in Step 0, uniformly in t, with Φ_0T_t(I − Φ) and Φ_0T_tL(I − Φ) in place of Φ_0(I − Φ)
-and Φ_0L(I − Φ) ([[prop:ii-a1-2-4]] (e) with the expressions T_t and T_tL, τ_t being bounded in S̃⁰). For the second,
+and Φ_0L(I − Φ) ([[prop:ii-a1-2-4]] (e) with the expressions T_t and T_tL, τ_t being bounded in S̃⁰). It also
+converges: (e) for the expressions T_t − I = Op(τ_t − 1) and (T_t − I)L bounds the differences by the norm of
+τ_t − 1 in S̃^δ, which tends to 0 ([[lem:ii-a1-2-3]] (b)). For the second,
 L and T_t have the constant orders m and 0. So [[prop:ii-a1-2-4]] (d), with a_1 = ℓ_f and a_2 = τ_t bounded in S̃⁰,
 shows that [L, T_t] is bounded of order m − 1, uniformly in t; and it tends to 0 as an operator of order m − 1 + δ,
 since τ_t → 1 in S̃^δ. Hence Ǎ_ε[L, T_t]v is bounded in H^((1−m)/2) uniformly in t and tends to 0 in 𝒟′, so weakly in
@@ -1966,7 +1980,7 @@ The a priori hypothesis Gu ∈ H^(𝗌−κ) is used only for the limits t → 0
 every κ ∈ (0, 1/4], every order 𝗌′ = 𝗌 − τ′ with 0 ≤ τ′ ≤ τ (τ > 0 a constant), and every open U with Γ ⊂ U ⊂ U_0, the
 hypotheses of [[lem:ii-a1-4-1]] hold for (𝗌′, κ), for some localisers Φ_0, Φ_E as there, with K_1, supp φ_0 and
 supp φ_E inside U (near fibre infinity), with e_ε and φ_E supported in a closed set K_E(U) whose intersection with fibre
-infinity lies in U ∖ Γ, and with b_0 elliptic of order 𝗌′ on an open
+infinity lies in U ∖ Γ, with b_ε supported in K_1 for every ε, and with b_0 elliptic of order 𝗌′ on an open
 neighbourhood U′ of Γ: b_0⁻¹ ∈ C^((M))_ν S̃^(−𝗌′) on U′ near fibre infinity. Let G be elliptic on Ū_0. Then there are
 a neighbourhood U_* of Γ and a closed set K_E^* missing Γ such that, for E elliptic on K_E^* and B ∈ C^∞_b Ψ⁰_e3b
 carried by χ and microsupported in U_*, in the strong sense,
@@ -1982,7 +1996,7 @@ auxiliary operator of (R1) of [[sec:ii-a-8-3]] for G and E, with g_j smooth on t
 which the step from ‖G_(j−1)Lu‖ to ‖GLu‖ below and the next step need. Then
 ‖G_ju‖_(𝗌_j) ≤ C(‖B_0^((j))u‖ + ‖χu‖_(−N)). This is the parametrix argument of the proof of [[thm:ii-a1-3-1]], with
 B_0^((j)) = Op(b)Φ_0, b := b_0^((j)) and Φ_0 := Φ_0^((j)), of order 𝗌_j + δ, in place of L, and q := χ̃ab⁻¹ in place of
-χ̃aℓ⁻¹. As φ_0 = 1 on supp b ⊃ U′_j ⊃ supp χ̃, the identity qbφ_0 = χ̃a = a of symbols is exact, so
+χ̃aℓ⁻¹. As φ_0 = 1 near K_1 ⊃ supp b ⊃ U′_j ⊃ supp χ̃, the identity qbφ_0 = χ̃a = a of symbols is exact, so
 
     Op(q)B_0^((j)) − A = (Op(q)Op(b) − Op(qb))Φ_0 + (Op(qb)Φ_0 − Op(qbφ_0)) − R_A
 
@@ -1994,7 +2008,7 @@ conclusion of step j − 1, and gives
 
     ‖B_0^((j))u‖ ≤ C(‖G_(j−1)Lu‖_(𝗌_j−m+1) + ‖Eu‖_(𝗌_j) + ‖G_(j−1)u‖_(𝗌_j−1/2+δ_0) + ‖χu‖_(−N)).
 
-Take δ_0 ≤ 1/4 − κ, which is positive as J > 4τ, so that 𝗌_j − 1/2 + δ_0 ≤ 𝗌_(j−1). [[lem:ii-a1-4-1]] at step j
+As δ_0 ≤ 1/4 and κ < 1/4 (J > 4τ), 𝗌_j − 1/2 + δ_0 = 𝗌_(j−1) + κ + δ_0 − 1/2 ≤ 𝗌_(j−1). [[lem:ii-a1-4-1]] at step j
 applies with G_(j−1) in the role of G, which is elliptic on Ū_(j−1) ⊃ K_1 ∪ supp φ_0 ∪ supp φ_E near fibre infinity,
 and with E, which is elliptic on K_E^* ⊃ K_E(U_(j−1)) ⊃ supp φ_E near fibre infinity. In its bound, for j ≥ 2,
 ‖G_(j−1)Lu‖_(𝗌_j−m+1) ≤ C(‖GLu‖_(𝗌−m+1) + ‖χ_*Lu‖_(−N−m)) by [[lem:ii-a-8-4]] (c), with χ_* of (R2) of [[sec:ii-a-8-3]]
@@ -2073,7 +2087,8 @@ curve that meets the slice once. 𝖧z = 1 and 𝖧y = 0 hold by construction. �
 
 **Proposition {#prop:ii-a1-5-3}** Let ς ∈ {1, −1} and 𝖧_f := ς𝖧 (the forward field). Let γ : [0, T] → ᵉ³ᵇS*M̃ be an
 injective integral curve of 𝖧_f with 𝖧_f ≠ 0 on it (it need not lie in Char(L); the proof does not use it). Let 𝗌 be a
-variable order with 𝖧_f𝗌 ≤ 0 on a neighbourhood of γ([0, T]) in ᵉ³ᵇS*M̃, and let E be elliptic at γ(0). Then there are
+variable order with 𝖧_f𝗌 ≤ 0 on a neighbourhood of γ([0, T]) in ᵉ³ᵇS*M̃, or, in the second form, with 𝖧_f𝗌 ≤ 0 at
+the points of Char(L) in such a neighbourhood, and let E be elliptic at γ(0). Then there are
 B ∈ C^∞_b Ψ⁰_e3b, elliptic on γ([0, T]), and G, both microsupported in any given neighbourhood of γ([0, T]) (near fibre
 infinity, and carried by χ), such that in the strong sense
 
@@ -2195,8 +2210,10 @@ where ‖B_εw‖_(−1/2+δ/2) ≤ C‖w‖_(𝗌−1/2+δ), b_ε being bounded
 
     ς⟨C_(ǎ_ε)w, w⟩ ≤ −(1/2)‖B_εw‖² + ‖E_εw‖² + C‖w‖²_(𝗌−1/2+δ).
 
-This is [[eq:ii-a1-4-2]] for 2^(−1/2)b_ε, e_ε and 2^(1/2)z_ε, with δ_0 := δ. The other hypotheses of [[lem:ii-a1-4-1]]
-hold by the construction, with d_0 large enough that the norms used are among those available: d_0 − 2 ≥ M′ + 2 for the
+This is [[eq:ii-a1-4-2]] for 2^(−1/2)b_ε, e_ε and 2^(1/2)z_ε, with δ_0 := δ; this δ is the loss in the
+orders of the remainders above, taken in (0, 1/4], not the size δ of the box. The other hypotheses of
+[[lem:ii-a1-4-1]] hold by the construction, with d_0 large enough that the norms used are among those available:
+d_0 − 2 ≥ M′ + 2 for the
 M of [[prop:ii-a1-2-4]] at the orders involved and index 1, called M′ here.
 
 *Conclusion.* The hypotheses of [[lem:ii-a1-4-2]] hold with Γ := γ([0, T]). For each U ⊃ Γ shrink δ and δ_1, and the
@@ -2219,7 +2236,69 @@ the box of 𝖧 with 2δ and 2δ_1, which has the properties required above by t
 on the coefficients, the same δ, δ_1 and C_z serve, and so do the same ζ and the same localisers once (z′, y′) is within
 min(δ/16, δ_1/2) of (z, y). Indeed φ_0 and ζ are 1 near the box of 𝖧 with 2δ and 2δ_1. φ_E is 1 near
 {z ∈ [−3δ/2, −δ/4], |y| ≤ 3δ_1/2}, which contains the E-set {z′ ∈ [−δ, −δ/2], |y′| ≤ δ_1} of 𝖧′, as there
-z ∈ (−17δ/16, −7δ/16) and |y| < 3δ_1/2. And supp φ_E ⊂ {z ≤ −δ/8} misses γ′([0, T]) ⊂ {z > −δ/16}. ∎
+z ∈ (−17δ/16, −7δ/16) and |y| < 3δ_1/2. And supp φ_E ⊂ {z ≤ −δ/8} misses γ′([0, T]) ⊂ {z > −δ/16}.
+
+*The second form.* Suppose now that 𝖧_f𝗌 ≤ 0 only at the points of Char(L) in a neighbourhood 𝒩 of γ([0, T]). Put
+ℓ_∞ := ρ_∞^mℓ, homogeneous of degree 0, so that Char(L) = {ℓ_∞ = 0}, and F := 𝖧_f𝗄 = 𝖧_f𝗌. As
+H_(ℓ_∞) = ρ_∞^mH_ℓ + ℓH_(ρ_∞^m),
+
+    𝖧 = ρ_∞⁻¹H_(ℓ_∞) − mℓ_∞ρ_∞⁻²H_(ρ_∞),
+
+so in the charts of ρℬ, with coordinates (x, ω) on the cosphere bundle, the coefficients of 𝖧 are at most
+C_ρ(|dℓ_∞| + |ℓ_∞|), dℓ_∞ being the differential in these coordinates and C_ρ depending only on ρ_∞ and the charts.
+In those charts the coordinate vector fields are, uniformly, bounded combinations of b-vector fields (the proof of
+[[lem:ii-a1-5-1]]), and 𝖧, continuous and nonzero on γ([0, T]), has near each of its points a coefficient bounded
+away from 0 in a local frame of b-vector fields. So on a neighbourhood of γ([0, T]) the largest coefficient of 𝖧 in
+the charts is at least 2C_ρc_ℓ for some c_ℓ > 0, and there |dℓ_∞| ≥ c_ℓ wherever |ℓ_∞| ≤ c_ℓ, uniformly in the charts
+and up to the faces. Take δ and δ_1 so small that the box with 4δ and 4δ_1 lies in O, in 𝒩 and in that
+neighbourhood; this replaces the condition that the box with 2δ and 2δ_1 lie in the set where 𝖧_f𝗌 ≤ 0. Let 𝖵 be the
+vector field, defined where |dℓ_∞| > c_ℓ/2, that in each chart of ρℬ is the coordinate gradient of ℓ_∞ divided by its
+squared length, patched with a uniformly smooth partition of unity subordinate to the charts. Then 𝖵ℓ_∞ = 1, the
+coefficients of 𝖵 are at most C/c_ℓ, and they have d_0 − 1 derivatives bounded in the charts, as ℓ_∞ has d_0. As z
+and y have bounded derivatives in the charts ([[lem:ii-a1-5-2]]), there is d_ℓ > 0 such that a curve of length less
+than d_ℓ that starts in K_3 := {z ∈ [−3δ, T + 3δ], |y| ≤ 3δ_1} stays in the box with 4δ and 4δ_1. Fix
+η_ℓ ∈ (0, c_ℓ] with Cη_ℓ < c_ℓd_ℓ. For p ∈ K_3 with |ℓ_∞(p)| < η_ℓ, the curve s ↦ exp(−sℓ_∞(p)𝖵)p, s ∈ [0, 1], is
+then defined, of length less than d_ℓ, with ℓ_∞ = (1 − s)ℓ_∞(p) along it, and its end point lies in Char(L) ∩ 𝒩,
+where F ≤ 0. Along it, Hadamard's lemma gives F(p) − F(exp(−ℓ_∞(p)𝖵)p) = ℓ_∞(p) ∫_0^1 (𝖵F)(exp(−sℓ_∞(p)𝖵)p) ds.
+With ψ as above and ψ_ℓ := ψ(ℓ_∞/η_ℓ), put on K_3, and extend homogeneously of degree 0 as z and y,
+
+    f_−(p) := ψ_ℓ(p)F(exp(−ℓ_∞(p)𝖵)p),     g̃(p) := ψ_ℓ(p) ∫_0^1 (𝖵F)(exp(−sℓ_∞(p)𝖵)p) ds + (1 − ψ_ℓ(p))F(p)/ℓ_∞(p).
+
+Then F = f_− + g̃ℓ_∞ and f_− ≤ 0 on K_3, and |ℓ_∞| ≥ η_ℓ/2 on supp(1 − ψ_ℓ). F has d_0 − 1 derivatives bounded in the
+charts ([[lem:ii-a1-5-1]] (b)), and so has the flow of 𝖵 for bounded times (Gronwall's inequality, as in
+[[lem:ii-a1-5-1]] (c)); so f_− has d_0 − 1 derivatives and g̃ has d_0 − 2, as the commutant symbols.
+
+In the proof above put f_− in place of 𝖧_f𝗄 in the last term of Q_ε, and so in λ, and let W be the set where (z, y)
+are defined, ρ_∞ < 1, z ∈ (−3δ, T + 3δ) and |y| < 3δ_1. Everything above then holds, except that the identity for
+𝖧_f(ǎ_ε²) acquires the term 2ǎ_ε²g̃ℓ_∞ log ρ_∞⁻¹. As μρ_∞^m = ρ_∞ and ζ = 1 on supp ǎ_ε, modulo symbols of order −∞
+
+    ςH_ℓ(ǎ_ε²) = −b_ε² − b_(e,ε)² + e_ε² + q_εℓ,     q_ε := ǎ_ε²υ,     υ := 2ζg̃ρ_∞ log ρ_∞⁻¹.
+
+υ does not depend on ε and is bounded in C^((d_0−2))_1 S̃^(−1+δ) for every δ > 0, so q_ε is bounded in the class of
+order 2𝗌 − m + δ, real and scalar. Put Υ_ε := Ǎ_ε^*Op(υ)Ǎ_εL, of order 2𝗌 + δ. By [[prop:ii-a1-2-4]] (b), (c), with
+φ_0ǎ_ε = ǎ_ε, ℓ_f − ℓ Id of order m − 1 and R_L of every order, Op(q_εℓ) − Υ_ε has order 2𝗌 − 1 + δ uniformly in ε.
+So the paragraphs on the commutator and on positivity give
+
+    ς⟨C_(ǎ_ε)w, w⟩ ≤ −(1/2)‖B_εw‖² + ‖E_εw‖² + Re⟨Op(υ)Ǎ_εLw, Ǎ_εw⟩ + C‖w‖²_(𝗌−1/2+δ),
+
+which is [[eq:ii-a1-4-2]] with the term Re⟨Υ_εw, w⟩ = Re⟨Op(υ)Ǎ_εLw, Ǎ_εw⟩ added on its right. [[lem:ii-a1-4-1]]
+holds with this term added in (iii), with two additions to its proof. In Step 1, for fixed ε,
+⟨Op(υ)Ǎ_εLw_t, Ǎ_εw_t⟩ = ⟨Ǎ_εLw_t, Op(υ)^*Ǎ_εw_t⟩ tends to the same expression at v: Op(υ)^* has order −1 + δ ≤ 0,
+and Step 1 shows that Ǎ_εw_t → Ǎ_εv strongly in H^((m−1)/2) and Ǎ_εLw_t → Ǎ_εLv weakly in H^((1−m)/2). In Step 2,
+Ǎ_ε maps H^(𝗌−1+δ) to H^((m−1)/2−1+δ) and Op(υ)^* maps that space to H^((m−1)/2), uniformly in ε
+([[prop:ii-a1-2-4]] (a), (c)), so by [[eq:ii-a1-4-4]]
+
+    |⟨Op(υ)Ǎ_εLv, Ǎ_εv⟩| ≤ ‖Ǎ_εLv‖_((1−m)/2) ‖Op(υ)^*Ǎ_εv‖_((m−1)/2) ≤ C(‖GLu‖_(𝗌−m+1) + ‖χu‖_(−N))‖v‖_(𝗌−1+δ),
+
+and for δ ≤ 1/2, ‖v‖_(𝗌−1+δ) ≤ C‖v‖_(𝗌−1/2+δ_0) is bounded by (c) of Step 2; so the new term is bounded by the right
+side of [[eq:ii-a1-4-3]], which therefore holds. [[lem:ii-a1-4-2]] uses the hypotheses of [[lem:ii-a1-4-1]] only to
+apply it and obtain [[eq:ii-a1-4-3]], at the orders 𝗌_j, for which 𝖧_f𝗌_j = 𝖧_f𝗌; so it holds with (iii) so
+modified, and the conclusion follows as above. For L′ near L with 𝖧′_f𝗌 ≤ 0 at the points of Char(L′) in 𝒩, the
+largest coefficient of 𝖧′ on the box with 4δ and 4δ_1 is at least C_ρc_ℓ, so the construction applies to L′, with
+ℓ′_∞, 𝖵′ and F′ := 𝖧′_f𝗄 on the same K_3 and with c_ℓ/2 and η_ℓ/2 in place of c_ℓ and η_ℓ; if Char(L′) misses the
+box with 4δ and 4δ_1, then |ℓ′_∞| ≥ η_ℓ/2 on K_3, so f′_− = 0 and g̃′ = F′/ℓ′_∞. The curve of 𝖧′_f need not lie in
+Char(L′). The bounds of f′_− and g̃′ are uniform, so the same W, ζ, C_z and localisers serve, and the constants depend
+in addition only on c_ℓ, η_ℓ and d_ℓ. ∎
 
 #### The global estimate {#sec:ii-a1-5-3}
 
@@ -2234,7 +2313,7 @@ supp χ disjoint from I⁰ ∪ K⁻ and WF′(B) ⊂ Ell(G). Suppose:
 remaining in Ell(G);
 
 (B) 𝖧𝗌 ≤ 0 on a neighbourhood in ᵉ³ᵇS*M̃ of the union of these backward segments, up to their first entry into
-Ell(E).
+Ell(E); or, the second form of (B), 𝖧𝗌 ≤ 0 at the points of Char(L) in such a neighbourhood.
 
 If χu ∈ H^(−N), GLu ∈ H^(𝗌−m+1) and Eu ∈ H^𝗌, then Bu ∈ H^𝗌 and
 
@@ -2246,8 +2325,10 @@ holds on the same neighbourhood. The proof uses (A) and (B) for L only, and (B) 
 perturbed operator; the perturbed backward curves reach Ell(E) within a slightly larger time, by the continuity of the
 flow in the field ([[lem:ii-a1-5-1]] (c)), as in (O) of [[sec:ii-a-9]].
 
-*Proof.* Let α ∈ WF′(B) ∩ Char(L) and t_α := inf{t ≥ 0 : exp(−t𝖧)α ∈ Ell(E)} ≤ T_0. 𝖧 ≠ 0 along the backward curve,
-for a stationary point outside Ell(E) would never reach it. Take t′_α slightly larger than t_α with
+*Proof.* Let α ∈ WF′(B) ∩ Char(L) and t_α := inf{t ≥ 0 : exp(−t𝖧)α ∈ Ell(E)} ≤ T_0. If α ∈ Ell(E), then
+‖B_αu‖_𝗌 ≤ C(‖Eu‖_𝗌 + ‖χu‖_(−N)) by [[lem:ii-a-8-4]] (c), for any B_α ∈ C^∞_b Ψ⁰_e3b carried by χ, elliptic at α
+and microsupported in Ell(E) ∩ Ell(G); so let α ∉ Ell(E). Then 𝖧 ≠ 0 along the backward curve, for a stationary
+point outside Ell(E) would never reach it. Take t′_α slightly larger than t_α with
 exp(−t′_α𝖧)α ∈ Ell(E). The curve γ_α(t) := exp((t − t′_α)𝖧)α, t ∈ [0, t′_α], is injective, with t′_α taken below the
 infimum of periods if the orbit is periodic. Indeed, a self-intersection would make the orbit periodic with period at
 most t′_α, and then the backward curve would have entered Ell(E) at an earlier time. It lies in Char(L), as ℓ is
@@ -2265,12 +2346,16 @@ C Σ_i ‖B_(α_i)u‖_𝗌 + C‖χu‖_(−N). The strong sense and the unifor
 [[thm:ii-a1-3-1]].
 
 For a small perturbation L′ the same α_i serve. If α_i ∉ Char(L), it lies in Ell(L′) with a comparable bound. If
-α_i ∈ Char(L), [[prop:ii-a1-5-3]], which does not ask its curve to be characteristic, applies to the integral curve of
-𝖧′ ending at α_i, with the same δ, δ_1 and M and the same shrinkings in [[lem:ii-a1-4-2]] (the last paragraph of the
-proof of [[prop:ii-a1-5-3]]). By [[lem:ii-a1-5-1]] (c) that curve stays close to γ_(α_i), and the sets on which its
-b_0^((j)) are elliptic contain fixed neighbourhoods of γ_(α_i)([0, t′_(α_i)]); a B_(α_i) microsupported in these serves
+α_i ∈ Char(L) ∩ Ell(E), its bound, from [[lem:ii-a-8-4]] (c), does not involve L and serves unchanged. If
+α_i ∈ Char(L) ∖ Ell(E), [[prop:ii-a1-5-3]], which does not ask its curve to be characteristic, applies to the
+integral curve of
+𝖧′ ending at α_i, with the same δ, δ_1 and M and the same shrinkings in [[lem:ii-a1-4-2]] (the paragraph on the
+uniformity in the proof of [[prop:ii-a1-5-3]], and under the second form of (B) the last paragraph of that proof). By
+[[lem:ii-a1-5-1]] (c) that curve stays close to γ_(α_i), and the sets on which its b_0^((j)) are elliptic contain fixed
+neighbourhoods of γ_(α_i)([0, t′_(α_i)]); a B_(α_i) microsupported in these serves
 for L′ too. The resulting operators remain jointly elliptic on WF′(B), once the B_(α_i) are chosen elliptic on open sets
-that still cover WF′(B) when shrunk slightly.
+that still cover WF′(B) when shrunk slightly. Under the second form of (B), [[prop:ii-a1-5-3]] is used in its second
+form, for L and for L′.
 
 *The index.* The regularity used is that of [[thm:ii-a1-3-1]], of [[lem:ii-a-8-6]] (a) and of [[prop:ii-a1-5-3]]. In
 the last, d_0 − 2 ≥ M′ + 2, with M′ the number of [[prop:ii-a1-2-4]] for index 1 at the orders 𝗌, 𝗄 = 𝗌 − (m − 1)/2,
@@ -2278,7 +2363,9 @@ m and those of [[lem:ii-a1-4-2]], whose τ, J and κ are fixed by 𝗌 and N (τ
 above 4τ, κ := τ/J); the flow box of [[lem:ii-a1-5-2]] has d_0 − 1 derivatives whatever the curve; [[lem:ii-a1-2-5]]
 and [[lem:ii-a1-2-6]] keep the number of derivatives. The curves γ_α, the localisers, the cut-offs and the operators
 B_α, G_α, B, E, G enter only through [[prop:ii-a1-2-4]] (e) and exact identities of symbols, hence only the constants.
-So d_0 depends only on m, 𝗌 and N. ∎
+Under the second form of (B), the symbol g̃ of [[prop:ii-a1-5-3]] has d_0 − 2 derivatives, as the commutant symbols,
+and υ, q_ε and q_εℓ have the orders −1 + δ, 2𝗌 − m + δ and 2𝗌 + δ, which join those at which M′ is taken; the count
+is unchanged. So d_0 depends only on m, 𝗌 and N. ∎
 
 **Remark {#rem:ii-a1-hypotheses}** (The hypotheses of [[thm:ii-a1-5-4]].) [Hin26c, Proposition 3.24] asks for 𝖧𝗌 ≤ 0
 only "in a neighborhood of WF′_e3b(B) ∩ Char_e3b(L) within Char_e3b(L)" (p. 70). That does not suffice. Take L = D_t in
@@ -2286,7 +2373,13 @@ one unit cell, so that 𝖧 = ∂_t, and 𝗌 = 𝗌(t) equal to s_0 near Ell(E)
 so that 𝖧𝗌 = 0 near WF′(B). Let u = χ(t)v(x), with χ = 1 near the segments and v ∈ H^(s_0) ∖ H^(s_0+ε) microlocally at
 a point of {τ = 0}. Every hypothesis of that statement holds and its right side is finite, but Bu ∉ H^𝗌: propagation
 does not gain regularity. [[thm:ii-a1-5-4]] asks for 𝖧𝗌 ≤ 0 on a neighbourhood in phase space of the whole backward
-segments, the standard form of the hypothesis ([Vas18, Theorem 5.3]; [[prop:i-a-5-2]] (d)). The Hamilton vector field of
+segments, the standard form of the hypothesis ([Vas18, Theorem 5.3]; [[prop:i-a-5-2]] (d)), or, in its second form,
+only at the points of Char(L) in such a neighbourhood; what fails in [Hin26c] is the localisation near WF′(B), not the
+restriction to Char(L). The orders used with [[thm:ii-a1-5-4]] in [[ch:s06]], [[ch:s07]] and [[ch:s09]] are
+non-increasing along the future flow on the characteristic set only, so these uses rest on the second form. It is
+also the form preserved when L is multiplied by a positive function a: H_(aℓ) = aH_ℓ + ℓH_a, so on Char(L) the field
+is only multiplied by a, while off it the term ℓH_a can change the sign of 𝖧𝗌. The example above fails both forms,
+as 𝖧𝗌 > 0 at points of the segment, which lies in Char(L). The Hamilton vector field of
 [Hin26c] is taken on ᵉ³ᵇS*M̃ ([Hin26c, pp. 54 and 71]), which presupposes principal symbols with a continuous extension
 there; so the elements of 𝒫_m are taken classical ([[thm:ii-a1-3-1]] needs no such restriction). [Hin26c, p. 71] takes 𝖧
 continuous on all of ᵉ³ᵇS*M̃ because the coefficients of L_1 vanish at ∂M̃; they vanish at the faces ℐ⁺, ι⁺ and K⁺, which
@@ -2330,7 +2423,8 @@ curve that stays in a fixed compact neighbourhood in U of exp(−[t, t′_α]�
 fixed compact neighbourhood of exp(−t′_α𝖧)α in Ell(E). Finitely many such neighbourhoods cover the compact set T. Their
 union, together with a neighbourhood in Ell(G) of the compact set WF′(B) ∖ U disjoint from Char(L), is U_T. The flow is
 continuous although 𝖧 is only continuous at ∂M̃: its integral curves are unique, and limits of integral curves are
-integral curves ([[lem:ii-a1-5-1]] (c)). When 𝖧𝗌 ≤ 0 on U, the hypotheses of (L4) below therefore hold for (B′, E′, G′)
+integral curves ([[lem:ii-a1-5-1]] (c)). When 𝖧𝗌 ≤ 0 on U, or at the points of Char(L) in U, the hypotheses of (L4)
+below therefore hold for (B′, E′, G′)
 whenever WF′(B′) ⊂ U_T, E′ is elliptic on K_E and G′ is elliptic on K_U ∪ WF′(B′). Below, "slightly larger" and
 "slightly smaller" operators refer to such choices.
 
@@ -2367,12 +2461,14 @@ of Ω̄, which meets ∂M̃ only in ℐ⁺, ι⁺ and K⁺ ([[sec:ii-a-1]]). Ove
 ᵉ³ᵇS*M̃, as the coefficients of L_1 vanish at ℐ⁺, ι⁺ and K⁺ ([Hin26c, p. 71]; [[lem:ii-a1-5-1]]). Suppose that
 WF′(B) ⊂ Ell(G), that the backward integral curves of 𝖧 from WF′(B) ∩ Char(L) reach Ell(E) in uniformly finite time
 while remaining in Ell(G), and that 𝖧𝗌 ≤ 0 on a neighbourhood in ᵉ³ᵇS*M̃ of the union T of these backward segments, up
-to their first entry into Ell(E). If χu ∈ H^(−N), GLu ∈ H^(𝗌−m+1) and Eu ∈ H^𝗌, then Bu ∈ H^𝗌 and
+to their first entry into Ell(E), or, in the second form, at the points of Char(L) in such a neighbourhood.
+If χu ∈ H^(−N), GLu ∈ H^(𝗌−m+1) and Eu ∈ H^𝗌, then Bu ∈ H^𝗌 and
 
     ‖Bu‖_(H^𝗌_e3b) ≤ C(‖GLu‖_(H^(𝗌−m+1)_e3b) + ‖Eu‖_(H^𝗌_e3b) + ‖χu‖_(H^(−N)_e3b)),
 
 with C locally uniform for perturbations of L_0, L_1, L_2 in Diff^m_e3b, C^(d_0,(2δ,δ,δ))_e3b 𝒫_m and
-C^(d_0)_e3b 𝒫_(m−1) with real principal symbols, for which 𝖧′𝗌 ≤ 0 on the same neighbourhood of T; the proof uses the
+C^(d_0)_e3b 𝒫_(m−1) with real principal symbols, for which 𝖧′𝗌 ≤ 0 on the same neighbourhood of T, or, in the
+second form, at the points of Char(L′) in it; the proof uses the
 other hypotheses for L only, and the perturbed backward curves reach Ell(E) within a slightly larger time, by the
 continuity of the flow in the field ([[lem:ii-a1-5-1]] (c)).
 
@@ -2590,7 +2686,8 @@ WF′(B_1) ⊂ Ell(B_2) ([[lem:ii-a-8-4]] (a)). So, by [[lem:ii-a-8-4]] (c),
 
     ‖B_1D^(k−j)u‖_(H^𝗌) ≤ C(‖B_2u‖_((𝗌;k−j)) + ‖χu‖_((𝗌_0;k−j))).                                       {#eq:ii-a-9-8}
 
-Also ‖χD^(k−j)u‖_(H^(𝗌_0)) ≤ C‖χu‖_((𝗌_0;k−j)), as in [[prop:ii-a-9-1]]. This is [[eq:ii-a-9-7]].
+Also ‖χD^(k−j)(χu)‖_(H^(𝗌_0)) ≤ C‖χu‖_((𝗌_0;k−j)), by [[lem:ii-a-8-4]] (a), u having been
+replaced by χu. This is [[eq:ii-a-9-7]].
 
 *The case k > d̃.* If j ≤ d̃, the argument just given bounds the left side by the first line of [[eq:ii-a-9-7]]. If
 j ≥ k − d̃, it bounds it by ‖D^jℓ‖_(C^(d_0)_e3b) ≤ C‖ℓ‖_(C^((d_0;k))) times ‖B_2u‖_((𝗌;d̃)) + ‖χu‖_((𝗌_0;d̃)), the
@@ -2733,7 +2830,8 @@ commutators of the fixed operators with the V_j. Its principal symbol is ℓ Id 
 C^(d_0)-norms bounded by C‖𝐋‖_((d_0;1)). If D bounds the kernel ranges of the operators of 𝒫_m and 𝒫_(m−1), those of
 its operators are at most D + ϵ_ϑ, once and for all: L^((k)) is built from the fixed L_(α_i,ν) at every k. Apply (L4)
 to it, with the cut-off χ_1 := h_♭(χ) of (R3) and with operators chosen as follows. Let T be as at the
-beginning of [[sec:ii-a-9]], and U ⊂ Ell(G) a neighbourhood of T on which 𝖧𝗌 ≤ 0. Apply (O) to U, giving U_T, K_E and
+beginning of [[sec:ii-a-9]], and U ⊂ Ell(G) a neighbourhood of T with 𝖧𝗌 ≤ 0 on U, or, in the
+second form, at the points of Char(L) in U. Apply (O) to U, giving U_T, K_E and
 K_U, and again to U_T ∩ U in place of U, giving U′_T ⊂ U_T, K′_E and K′_U ⊂ U_T. Take B_1 with WF′(B) ⊂ Ell(B_1) and
 WF′(B_1) ⊂ U′_T, E_1 elliptic on K′_E with WF′(E_1) ⊂ Ell(E), and G_1, G_2, G_3 microsupported in U_T, with G_1 elliptic
 on K′_U ∪ WF′(B_1), WF′(G_1) ⊂ Ell(G_2) and WF′(G_2) ⊂ Ell(G_3), all auxiliary operators of (R1) for B, E and G. They

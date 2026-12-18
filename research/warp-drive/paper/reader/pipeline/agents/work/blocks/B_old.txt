@@ -1,0 +1,5 @@
+*Proof.* On 4 + 1 Minkowski space with c = |x|⁻¹(dt − v dr) this is [[prop:np-10-21]] (i): the ∂_(t_*)∂_ρ-coefficient
+is 2 Id, there is no ∂_(t_*) times a tangential derivative, and S̄^C is r/2 times the ∂_(t_*)-coefficient less
+(n − 1)/2 = 3/2. The metric g_b differs from ḡ by ρ²C^∞ ([[prop:iii-b-3-6]]), and c_C from the model's 1-form by
+ρ³C^∞; the differences enter S̃, Q, R and P^C_b as in the proof of [Hin26a, (6.4)], by the same counting
+([[sec:iii-e-1]]). ∎

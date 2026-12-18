@@ -238,9 +238,10 @@ On {|x| ≥ 2R₁}, g_b = Φ_m^* g^KS_b with Φ_m a diffeomorphism ([[lem:iii-b-
 g^KS_b, which is (1, 4) by [[lem:s11-ks-domain]]. On {|x| ≥ ½R₁}, [[prop:iii-b-3-6]] gives smoothness and
 g_b − η ∈ |x|⁻²C^∞, smoothly in b. *The time function.* In the
 coordinates (t_KS, x) = Φ_m(t, x), t_* = t − ψ(|x|) has differential dt_KS − β d|x| with β := ψ′ − T_m′ = 1 −
-χ_∞(ρ)(8m₀ρ⁻² − 2m(ρ² − m)⁻¹), ρ := |x| ([[eq:iii-b-3-3]], [[eq:iii-b-3-6]]). Off supp χ_∞, in particular on [r₀ − 2δ₀,
-2R₁], β = 1. On supp χ_∞ ⊂ [2R₁, ∞), ρ² ≥ 4m₀ and m < 3m₀/2, so (8m₀ − 2m)ρ² − 8m₀m > 20m₀² − 12m₀² > 0, the bracket is
-positive and β < 1; and β ≥ 1 − 8m₀ρ⁻² ≥ −1, with equality only at ρ = 2R₁, where χ_∞ = 0. So β ∈ (−1, 1] on [r₀ − 2δ₀,
+χ_∞(|x|)(8m₀|x|⁻² − 2m(|x|² − m)⁻¹) ([[eq:iii-b-3-3]], [[eq:iii-b-3-6]]). Off supp χ_∞, in particular on [r₀ − 2δ₀,
+2R₁], β = 1. On supp χ_∞ ⊂ [2R₁, ∞), |x|² ≥ 4m₀ and m < 3m₀/2, so (8m₀ − 2m)|x|² − 8m₀m > 20m₀² − 12m₀² > 0, the
+bracket is positive and β < 1; and β ≥ 1 − 8m₀|x|⁻² ≥ −1, with equality only at |x| = 2R₁, where χ_∞ = 0. So
+β ∈ (−1, 1] on [r₀ − 2δ₀,
 ∞), as in the proof of [[lem:iii-b-3-7]] (a), and [[lem:iii-b-3-3]] (e), valid there by [[lem:s11-ks-domain]], makes
 dt_* timelike: g₀₀ < 0. The components of g_b in the frame dt_*, dx^i do not depend on t_*, as t_* − t is a function
 of |x|. The inequality t_* ≤ t of [[lem:iii-b-3-7]] (a) is not claimed on the collar, where ψ < 0.
@@ -363,8 +364,9 @@ every r, for 𝖵 := q_(*,1)⁻¹ H_(G₁) on Σ^♭₁, with q_(*,1) and G₁ t
 ([[lem:vi-a-0-1]] (a)). Here q_(s,1) = 2f⁻¹, so 𝖵_s = (f/2) H_(G^s), and on Γ, 𝖵_s = ¼H_(G^s), as f(r_ph) = ½. Use the
 coordinates (r, ξ, ω, η) on Σ^s, where C is determined by (r, ξ). On Γ the flow is ṙ = ξ̇ = 0, and (ω, η) moves by
 ¼r_ph⁻² H^(𝕊³)_C, the geodesic flow of the round 𝕊³ on the cosphere bundle {|η|² = 4m}, reparametrised by a constant.
-Its orbits are periodic, so De^(s𝖵_s)|_(TΓ) is bounded uniformly in s, and the tangential bound of (K3) holds with
-C_ϵ = C for every ϵ > 0. Normal directions: the linearisation of 𝖵_s at Γ is block triangular. The (δr, δξ)-block is
+Its orbits are closed with one common period, as |η| is fixed on Γ, so the flow on Γ is periodic and
+De^(s𝖵_s)|_(TΓ) is bounded uniformly in s, and the tangential bound of (K3) holds with C_ϵ = C for every ϵ > 0.
+Normal directions: the linearisation of 𝖵_s at Γ is block triangular. The (δr, δξ)-block is
 autonomous, with eigenvalues ±¼ν, ν = 4(2m)^(−1/2), by [[eq:vi-a-3-2]] at z₀ = 1: on ker dφ₂, tangent to Γ_s, dφ₁
 decays forward at the rate ¼ν, and on ker dφ₁, tangent to Γ_u, dφ₂ decays backward. The (δω, δη)-block is driven by
 (δr, δξ), through r and C, which enter the speed of the spray. As the homogeneous tangential solutions are bounded and
@@ -395,7 +397,9 @@ with F = t_s − t_* = r − r_* − T_m + ψ ([[eq:iii-b-3-3]], [[eq:iii-b-3-6]
 and ξ_* = ξ_s − z₀F′ by [[lem:vi-a-0-1]] (a).
 
 **Proposition {#prop:vi-a-5-1}** ((H8) at b₀.) (H8) (a) and (b) hold at b₀ for z₀ ∈ {1, −1}, with
-Γ̄_u = {φ_u = 0} ∩ Σ^s ∩ {r > r_h}, Γ̄_s = {φ_s = 0} ∩ Σ^s ∩ {r > r_h}, and every neighbourhood O ⊂ {r > r_h} of Γ.
+Γ̄_u ∩ {r > r_h} = {φ_u = 0} ∩ Σ^s ∩ {r > r_h}, Γ̄_s = {φ_s = 0} ∩ Σ^s ∩ {r > r_h}, and every neighbourhood
+O ⊂ {r > r_h} of Γ. Inside the horizon Γ̄_u ∩ {r ≤ r_h} = {ξ_* = 0, C = 4m} ∩ {r ≤ r_h}: the branch of {φ_u = 0}
+on which r < r_ph crosses ℋ and continues there.
 
 *Proof.* *Outside the horizon* (static variables). Along 𝖧^♭, ṙ = 2z₀fξ, C is conserved and (fξ)² = 1 − CW(r), so
 the radial motion is that of a particle in the potential CW, which has a single maximum C/(4m) at r_ph and tends to 0
@@ -409,7 +413,8 @@ at r_h and at ∞ ([[prop:np-10-19-iv]]). There are three cases.
 
 In the first two cases the curve meets neither Γ̄_u nor Γ̄_s, and r tends, at each end, to r_h or to ∞. In the third,
 the branches with φ_u = 0 are backward asymptotic to Γ and those with φ_s = 0 are forward asymptotic, by
-[[eq:vi-a-3-2]]. This identifies Γ̄_(u/s) outside the horizon. Inside the horizon no curve tends to Γ, as shown below.
+[[eq:vi-a-3-2]]. This identifies Γ̄_(u/s) outside the horizon. Inside the horizon no curve tends to Γ forward, and
+backward only the continuation of the inner branch of {φ_u = 0} does, as shown below.
 
 *At infinity.* If r → ∞ forward, then (fξ_s)² → 1 and ṙ > 0 give ξ_s → z₀. By [[eq:s12-shift]], ξ_* → 0;
 and |η|/r = C^(1/2) r⁻¹ → 0, as C is conserved. So the curve converges in the scattering phase space ([[sec:i-a-4]]) to
@@ -424,7 +429,11 @@ g⁻¹(dr, ·) = ∂_v + f∂_r = ∂_v is future directed null ([[prop:np-10-19
 future causal velocity γ̇: on the regular root a curve crosses ℋ inward in finite parameter. Inside, dr is timelike
 (G(dr) = f < 0) and ṙ < 0 strictly. On compact subsets of Σ_(z₀) ∩ {r₀ − δ₀ ≤ r ≤ r_h − ϵ}, compactified at fibre
 infinity, ṙ is bounded above by a negative constant, including at fibre infinity by [[prop:vi-a-2-1]] (𝖧r = 2f). So
-the curve reaches {r < r₀ − δ₀} in finite parameter. On the singular root, which near ℋ is the component
+the curve reaches {r < r₀ − δ₀} in finite parameter. With C = 4m the regular root is ξ = 2z₀ for every r, since
+4f − 4 + 4m r⁻² = 0, and it is invariant, since H_(G^(0)_(z₀))ξ = 8m r⁻³ − f′ξ² = 0; on it ṙ = 2u, and on
+{r_h < r < r_ph} it is the inner branch fξ_s = z₀u of {φ_u = 0}. As ψ′ = 1 and T_m′ = 0 on {r < 2R₁}, ξ = ξ_* + 2z₀
+there. A curve inside that tends to Γ backward crosses ℋ, hence on the regular root, and outside lies on that branch;
+so Γ̄_u ∩ {r ≤ r_h} = {ξ_* = 0, C = 4m} ∩ {r ≤ r_h}. On the singular root, which near ℋ is the component
 Σ^(−z₀)_(z₀) inside and the outgoing branch outside, |ξ| → ∞ as r → r_h with C fixed. So η/ξ → 0 and the curve tends
 backward to ∂ℛ₊ ∪ ∂ℛ₋, reaching r_h only asymptotically in the parameter of the rescaled field, ρ_∞ times the future
 field. For the unrescaled future field, |ṙ| → 2 and the curve reaches fibre infinity at a finite parameter; (H8) is
@@ -455,7 +464,8 @@ and |η/ξ| ≤ c C_𝖪^(1/2)|f|. In the rescaled parameter, |dr/ds| = ρ_∞|�
 and |f| = β₀|r − r_h|(1 + O(r − r_h)), so |r − r_h| decays backward exponentially at a rate close to β₀, uniformly on
 𝒰_H. With the cover argument this makes the backward convergence to ∂ℛ_± and to R_(z₀,in) uniform on 𝖪.
 
-(b) Γ̄_u is the union of Γ and the two branches of {φ_u = 0}, on each of which r is monotone. So
+(b) Γ̄_u is the union of Γ, the two branches of {φ_u = 0} and the continuation of the inner one inside ℋ, on each
+of which r is monotone. So
 Γ̄_u ∩ O = {φ_u = 0} ∩ Σ^s ∩ O = Γ_u for every O ⊂ {r > r_h}, and likewise for Γ̄_s. ∎
 
 This is [Hin26c, Proposition 4.24] and the paragraph after [Hin26c, (9.5)], for Tangherlini.
@@ -835,9 +845,9 @@ here the convexity of 𝒬 in w = r⁻² is proved by perturbation from [[eq:vi-
 Fix z₀ ∈ {1, −1}, so E = z₀ and E² = 1. Let I_Γ := ((1.2m₀)^(1/2), (3m₀)^(1/2)), which contains r_ph = (2m₀)^(1/2)
 and lies in (r_h, 7R₁/4), and 𝒲 := {(ω, η) ∈ T*𝕊³ : 3m₀ < |η|²_(𝕊³) < 5m₀}.
 
-**Lemma {#lem:vi-b1-2-1}** (The critical radius.) There is ε_Γ ∈ (0, ε_R] such that for |b − b₀| < ε_Γ: ∂_r²ℛ > 0 on
-Ī_Γ × 𝒲̄; ∂_rℛ(·; ω, η) has a unique zero r_c(ω, η) ∈ I_Γ; and with ℛ_c := ℛ(r_c) and 𝒮 := (ℛ − ℛ_c)/(r − r_c)², the
-functions r_c, ℛ_c on 𝒲̄ and 𝒮 on Ī_Γ × 𝒲̄ are smooth in (b, ·), 𝒮 > 0, and dℛ_c ≠ 0 on
+**Lemma {#lem:vi-b1-2-1}** (The critical radius.) There is ε_Γ ∈ (0, min(ε_R, ε_H)] such that for |b − b₀| < ε_Γ:
+∂_r²ℛ > 0 on Ī_Γ × 𝒲̄; ∂_rℛ(·; ω, η) has a unique zero r_c(ω, η) ∈ I_Γ; and with ℛ_c := ℛ(r_c) and
+𝒮 := (ℛ − ℛ_c)/(r − r_c)², the functions r_c, ℛ_c on 𝒲̄ and 𝒮 on Ī_Γ × 𝒲̄ are smooth in (b, ·), 𝒮 > 0, and dℛ_c ≠ 0 on
 {ℛ_c = 0} ∩ 𝒲̄ ⊂ {3.5m₀ < |η|² < 4.5m₀}. In a frame they depend on (ω, η) only through (Φ, Ψ, 𝔎). At b₀, with
 C = |η|²: r_c² = C/2, ℛ_c = C(m₀ − C/4) and 𝒮 = (r + r_c)².
 

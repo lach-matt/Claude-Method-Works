@@ -1,0 +1,78 @@
+You are R-WPE, an independent line-by-line reader for the reader's edition of the mathematics paper "Five-Dimensional
+Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes". A builder, WPE, has worked on package E of the proved
+evaluation, the admissible rates for (𝔅_N, E_o^N, E_i^N) of def:tl5-hf-rates. It measured the rate test in float on
+the stub inputs and built the per-cell test that will run on WP-D's proved enclosures. Its main claims are these:
+- read as the text reads them, the evaluator's own rates fail at the nodes in three of four cases;
+- rates re-solved as piecewise-linear functions of τ pass at the nodes with almost no slack, but fail between the nodes
+  in every case, so the plan of SCOPE-R's row E (rates from the nodes, tested on cells) cannot work at any refinement;
+- rates fitted on the cells of the cover pass every cell by construction, at a cost in φ and in the targets (at (1, D_A)
+  ϱ falls 0.320 decades at depth 2).
+Your job is to find out whether these claims are true and whether the per-cell test proves the text's condition when
+it is given proved enclosures. Nothing WPE says counts until you have checked it.
+
+- Working directory: /home/user/Claude-Method-Works/research/warp-drive/paper/reader/, branch ccr-af9edcf6-9a60sz,
+  HEAD 874bdc05. Absolute paths. Scratchpad /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad,
+  written S/ below. Work in S/rwpe/ only.
+
+WHAT YOU READ.
+- The report: notes/reports/WPE.md (md5 628e72d0; rewrapped by the coordinator from S/reader/reports/WPE.md, md5
+  ccb0a5f7, content identical). WPE's task: S/brief_common2.txt and S/brief_wpe.txt.
+- The code and records: S/wpe/ (ev/, m/, r1/, r2/, lib/, jr.py, pipe*.sh, jobs.log, NOTES.md); §9 lists every md5.
+- SLAB-G, whose provider interface and machinery WPE uses: notes/reports/SLAB-G.md and notes/reviews/R-SLAB-G.md (the
+  adopted code is R-SLAB-G's fixed copy in S/rslabg/code_fix/; check that S/wpe/lib/ holds byte-identical copies, or
+  say what differs and whether it matters).
+- The evaluator and records: S/comb27/levelM_dz.py (md5 38c26247), notes/reports/COMB27.md. WPE's patched copy is
+  S/wpe/ev/levelM_wpe.py; diff it against the original and check that the patch changes only how the rates enter.
+- The text: chapters/87-ten-l5.md (md5 134adfed): def:tl5-hf-rates and the remark after it (about 3878-3892), every
+  line WPE's §1 cites, and wherever the rates and φ are used downstream.
+- The plan: notes/reports/SCOPE-R.md (§5 row E and the rate margins it gives). The confirmed reports of the other
+  packages: notes/reports/WPF.md, WPH.md, WPP.md, PREFLIGHT.md.
+
+CHECK:
+1. Transcription (§1): the rate condition symbol by symbol against the text. Decide which reading the text requires:
+   at τ with the tilt on D^κ (WPE's), or at (u, v) without the tilt (the evaluator's). Check the claim that a_i is not
+   monotone, so that the remark on nondecreasing rates does not apply, and whether the evaluator's reading is then
+   admissible anywhere in the text. If the text is ambiguous, say what sentence would settle it.
+2. Couplings (§2, §6): the list of what WP-D must hand over (43 upper ends, 27 in the reduced form; 6 lower ends).
+   Check it is complete against the text and that ℳ′, ℱ′, ℋ′, 𝒜^Ξ, 𝒬^Ξ and 𝔮^Ξ are really not needed. Check the three
+   conditions, including that the cover must reach u* and that the evaluator's grid stops 0.023 short in D_A; say
+   whether that shortfall affects any figure the evaluator or the pre-flight has reported.
+3. The per-cell test R2 (§3.4): given outward enclosures on a cell and its leaf pieces, does a pass imply the text's
+   condition at every point of the cell? Check the rounding direction, the handling of the leaf pieces, and that no
+   node value is read in place of a cell value.
+4. Selftests (§4): rerun r2/selftest.py in a copy; confirm each negative control fails for the right reason; say what
+   is not covered.
+5. Node margins (§5.2): rerun step 3 for (1, D_A) and one D* case from WPE's saved evaluator dumps (do not rerun the
+   evaluator unless you must; up to 229 CPU-s and 1.85 GB in D*); confirm the λ_max figures under both readings.
+6. Between the nodes (§5.4): confirm sup λ = 1.049 / 1.093 / 1.146 / 1.176 for R1's rates. WPE says the direction
+   of this result does not depend on the stub, only its size. Test that claim: could the failures be an artefact of
+   how the stub interpolates between nodes? Show where the maximising points lie and why.
+7. R1c (§3.5, §5.6): the linear program on the cells. Confirm R2 passes on every cell, and the φ costs at depths 1 and
+   2. Check the run reported as invalid in §5.6, and the rule that every pair offered to the evaluator must carry the
+   same admissible hat rates. Is that rule right, and is it stated in the text or needed there?
+8. Target costs (§5.5, §5.6): rerun the cheapest evaluator run with the depth-2 rates (or check from saved outputs),
+   and confirm Δf and Δϱ, the claim that in D_A the rule raises x one level, and the cost of the 1 % margin.
+9. Costs and memory (§7): the LP's 2.2 kB per row, the 40,000 cells per 2.5 GB job, and the depth-3 estimate.
+
+DELIVER a review at S/reader/reviews/R-WPE.md. Findings graded M (a quantity other than the text's, a test that does
+not prove what it claims, a false figure, a FLOAT labelled PROVED), m (a gap or mislabel that changes no bound) or n
+(wording); each with file and line, what is wrong, and the fix. A fixed copy at S/rwpe/WPE.fixed.md if needed; code
+changes in a copy under S/rwpe/code_fix/ with the affected test rerun. Verdict: CONFIRMED, CONFIRMED WITH THE FIXED
+COPY, or NOT CONFIRMED with what would settle it.
+
+RULES.
+- Edit no repository file and commit nothing. Never write in the repository root. Do not read method/, drive/,
+  extracted/ or recovered/. Never use the Workflow tool; spawn no subagents.
+- S/wpe/, S/slabg/, S/rslabg/, S/portb/, S/comb27/, S/wdec/, S/wpp/, S/bsolv/, S/prodprep/ and every other agent's
+  directory are read only; copy what you need into S/rwpe/. Never signal a process you did not start; PIDs 650, 673
+  and 716, and every process of the production run, must never be touched.
+- Every job: begin with "echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj;", nice 19,
+  OMP_NUM_THREADS=OPENBLAS_NUM_THREADS=MKL_NUM_THREADS=1, PYTHONDONTWRITEBYTECODE=1, one at a time, under 2.5 GB (check
+  VmHWM; WPE once reached 4.25 GB before it made its jobs blockwise, so pilot any LP or evaluator job first), started
+  only if "free -m" shows more than 4,000 MB available, background commands with an explicit timeout under 100
+  minutes. Costs in CPU-seconds. Free disk is about 4 GB and the long runs need it: keep your files under 300 MB.
+- Keep notes in S/rwpe/NOTES.md as you go; the container restarts without warning.
+- Refer to the author as they/them. Plain prose, no AI language.
+
+HAND BACK once, when the review is written, with: the verdict; the findings by grade, one line each; the review's path
+and md5, and the fixed copy's if any. If a write to S/reader/reviews/ is refused, write the review under S/rwpe/.

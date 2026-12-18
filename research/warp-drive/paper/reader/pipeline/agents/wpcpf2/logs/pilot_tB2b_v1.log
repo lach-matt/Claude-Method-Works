@@ -1,0 +1,29 @@
+2026-12-12T14:29:36Z start (11825 MB available): scripts/pilot.sh tB2b 1 cpf2 3 3 10.2,7.35,0,4,inf,11
+== 2026-12-12T14:29:36Z pilot tB2b wpd v1 (1477e3e6) NAME cpf2 MMAX 3 IMAX 3 SPLIT 10.2,7.35,0,4,inf,11 module fb70b41cc9df79489f84a386790cdbc2
+extra cpf2: 1 chunks written, 97.1 CPU-s
+[vm] ball      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/ball.py
+[vm] tmk       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/tmk.py
+[vm] bjet      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/bjet.py
+[vm] cells     /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/cells.py
+[vm] cells3    /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/cells3.py
+[vm] che       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/che.py
+[vm] letters   /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/letters.py
+[vm] prodbg    /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/prodbg.py
+[vm] cpl       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/cpl.py
+[vm] cpf       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/cpf.py
+[vm] cpfp      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/cpfp.py
+[vm] VmHWM 363600 kB, CPU 97.5 s
+addq rc 0
+level 0: 720 cells, 360 chunks, 1 complete and consistent
+gphi element (2,1): not written
+360 chunk files or gphi elements not written: the summary below is over what is written
+case 1A: over 2 leaf cells meeting D^kappa: K3 <= 4048.17 (L 3791.25, threshold 21332.03), k3^psi <= 5.50314, k3^psi(nu) <= 81.4631  [run not finished: partial]
+verify: 0 problems
+[vm] ball      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpdp/code/eng/ball.py
+[vm] VmHWM 35612 kB, CPU 0.2 s
+verify rc 0
+{"run": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/runs/tB2b_v1_cpf2", "name": "cpf2", "chunks": 1, "cells": 2, "leaves": 2, "interior": 0, "inf_values_interior": 0, "values": 48, "isotony": 0, "split_sub_boxes": {"4": 2}, "problems": [], "nprob": 0, "cpu_per_cell": [48.500702959, 48.500702959, 48.500702959]}
+cpfcheck2 rc 0
+L00/c00100.cpf2.npz cpu/cell 48.5 interior [0, 0] mhere [3, 3] ns,nt [(1, 2), (2, 2)] F_0_0 ['24.4221', '15.4872'] F_0_0_raw ['24.4221', '15.4872']
+2026-12-12T14:31:59Z end rc=0
+pilot rc 0

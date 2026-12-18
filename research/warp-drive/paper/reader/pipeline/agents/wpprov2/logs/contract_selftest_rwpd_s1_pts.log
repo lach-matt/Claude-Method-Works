@@ -1,0 +1,41 @@
+  point path, element (0, 0): 1 points, 226.0 CPU-s
+ok   level 1 of /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov2/rwpd_s1: 8 children; every letter's child/parent <= 1 (stored = min(own, parent))
+ok   child/parent recomputed by hand for L2 (median 0.510707)
+ok   the point values at the children's centres lie at or below the children's stored upper ends (child/point >= 1)
+ok   a damaged chunk is refused [/store/L01/c00000.npz missing or damaged]
+ok   an engine record that differs refuses the point column, the stored ratios still reported
+ok   a run without level 1 is refused [ct_ntm0gon7/run has no level 1]
+level 1: 8 children of 1 parents  ({"cells": 1, "cpu_s": {"(0, 0)": 225.97085116000002}, "label": "FLOAT (engine at the centre, zero width, order 1)"})
+  let:L1           child_over_parent      n   8  min 0.7077  q10 0.7095  q50 0.7518  q90 0.7987  max 0.8013
+  let:L1           child_raw_over_parent  n   8  min 0.7077  q10 0.7095  q50 0.7518  q90 0.7987  max 0.8013
+  let:L1           child_over_point       n   1  min 1.11  q10 1.11  q50 1.11  q90 1.11  max 1.11
+  let:L1           child_raw_over_point   n   1  min 1.11  q10 1.11  q50 1.11  q90 1.11  max 1.11
+  let:L1           parent_over_point      n   1  min 1.542  q10 1.542  q50 1.542  q90 1.542  max 1.542
+  let:L2           child_over_parent      n   8  min 0.4807  q10 0.4814  q50 0.5107  q90 0.5412  max 0.5417
+  let:L2           child_raw_over_parent  n   8  min 0.4807  q10 0.4814  q50 0.5107  q90 0.5412  max 0.5417
+  let:L2           child_over_point       n   1  min 1.118  q10 1.118  q50 1.118  q90 1.118  max 1.118
+  let:L2           child_raw_over_point   n   1  min 1.118  q10 1.118  q50 1.118  q90 1.118  max 1.118
+  let:L2           parent_over_point      n   1  min 2.319  q10 2.319  q50 2.319  q90 2.319  max 2.319
+  let:L3           child_over_parent      n   8  min 0.3292  q10 0.3297  q50 0.3572  q90 0.3851  max 0.3885
+  let:L3           child_raw_over_parent  n   8  min 0.3292  q10 0.3297  q50 0.3572  q90 0.3851  max 0.3885
+  let:L3           child_over_point       n   1  min 1.205  q10 1.205  q50 1.205  q90 1.205  max 1.205
+  let:L3           child_raw_over_point   n   1  min 1.205  q10 1.205  q50 1.205  q90 1.205  max 1.205
+  let:L3           parent_over_point      n   1  min 3.653  q10 3.653  q50 3.653  q90 3.653  max 3.653
+  let:LR0          child_over_parent      n   8  min 0.4469  q10 0.4514  q50 0.66  q90 0.8989  max 0.9019
+  let:LR0          child_raw_over_parent  n   8  min 0.4469  q10 0.4514  q50 0.66  q90 0.8989  max 0.9019
+  let:LR0          child_over_point       n   1  min 1.893  q10 1.893  q50 1.893  q90 1.893  max 1.893
+  let:LR0          parent_over_point      n   1  min 4.235  q10 4.235  q50 4.235  q90 4.235  max 4.235
+  let:LR1          child_over_parent      n   8  min 0.7463  q10 0.7464  q50 0.7935  q90 0.8443  max 0.8443
+  let:LR1          child_raw_over_parent  n   8  min 0.7463  q10 0.7464  q50 0.7935  q90 0.8443  max 0.8443
+  let:LR1          child_over_point       n   1  min 1.125  q10 1.125  q50 1.125  q90 1.125  max 1.125
+  let:LR1          parent_over_point      n   1  min 1.49  q10 1.49  q50 1.49  q90 1.49  max 1.49
+  let:LR2          child_over_parent      n   8  min 0.5605  q10 0.5611  q50 0.5958  q90 0.6321  max 0.6327
+  let:LR2          child_raw_over_parent  n   8  min 0.5605  q10 0.5611  q50 0.5958  q90 0.6321  max 0.6327
+  let:LR2          child_over_point       n   1  min 1.125  q10 1.125  q50 1.125  q90 1.125  max 1.125
+  let:LR2          parent_over_point      n   1  min 2  q10 2  q50 2  q90 2  max 2
+  let:LR3          child_over_parent      n   8  min 0.3749  q10 0.3755  q50 0.4141  q90 0.4534  max 0.4578
+  let:LR3          child_raw_over_parent  n   8  min 0.3749  q10 0.3755  q50 0.4141  q90 0.4534  max 0.4578
+  let:LR3          child_over_point       n   1  min 1.234  q10 1.234  q50 1.234  q90 1.234  max 1.234
+  let:LR3          parent_over_point      n   1  min 3.285  q10 3.285  q50 3.285  q90 3.285  max 3.285
+6 checks, 0 failed
+CPURUN rc 0 cpu_user 225.8 cpu_sys 0.6 wall 1823.5 maxrss_MB 210

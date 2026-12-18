@@ -1,0 +1,41 @@
+cell 992 [[0.2989065647125244, 0.4985690712928772], [0.6840202808380127, 0.8945228457450867], [-1.0, -0.875]]
+   xi [-7.2935, -7.16492] (spread 0.0643, rad 1.92e-15)  u [-2.47071, -2.28756] (spread 0.0916, rad 1.05e-06)  v [1.86667, 2.0375] (spread 0.0854, rad 6.07e-16)
+   chart jets: t [0.298845, 0.498631] (spread 0.0999, rad 6.16e-05)  sigma [0.68402, 0.894523] (spread 0.105, rad 1.18e-15)
+   own G^R value [-0.00137171, -0.000604628] (spread 0.000384, rad 3.17e-07)  max|jet mid| 0.00651 max jet rad 1.16e-05
+   own G^m value [-0.013942, -0.0099393] (spread 0.002, rad 2.52e-06)  max|jet mid| 0.0566 max jet rad 0.00012
+   own G^n value [0.00805487, 0.0194051] (spread 0.00568, rad 1.2e-06)  max|jet mid| 0.0573 max jet rad 4.68e-05
+   own G^W value [0.00298526, 0.00395208] (spread 0.000483, rad 8.12e-07)  max|jet mid| 0.00941 max jet rad 5e-05
+   own G^s value [-0.00804139, -0.00509709] (spread 0.00147, rad 1.04e-06)  max|jet mid| 0.0164 max jet rad 7.51e-05
+   Phi_xi1: s [7.0136, 8.18253] (spread 0.584, rad 2.62e-14) -> Phi value [1, 1] (spread 1e-300, rad 0)
+   Phi_v1: s [-1.27778, 1] (spread 1.14, rad 9.65e-15) -> Phi value [-1.13243e-14, 1] (spread 0.5, rad 0.5)
+   neighbour (1, 1) weight value [-2.22045e-16, 2.22045e-16] (spread 2.22e-16, rad 2.22e-16) max|jet| 0
+      its chart: t [1.98428, 2.19624] (spread 0.106, rad 6.54e-05) sigma [0.68402, 0.894523] (spread 0.105, rad 1.18e-15)
+      G2^R value [-0.00137171, -0.000604628] (spread 0.000384, rad 3.17e-07) ; w*(G2-own) value [-1.40745e-22, 1.40745e-22] (spread 1.41e-22, rad 1.41e-22)
+      G2^m value [-0.0139421, -0.00993925] (spread 0.002, rad 2.58e-06) ; w*(G2-own) value [-1.13408e-21, 1.13408e-21] (spread 1.13e-21, rad 1.13e-21)
+      G2^n value [0.00805485, 0.0194051] (spread 0.00568, rad 1.22e-06) ; w*(G2-own) value [-5.39224e-22, 5.39224e-22] (spread 5.39e-22, rad 5.39e-22)
+      G2^W value [0.00298525, 0.00395208] (spread 0.000483, rad 8.18e-07) ; w*(G2-own) value [-3.61983e-22, 3.61983e-22] (spread 3.62e-22, rad 3.62e-22)
+      G2^s value [-0.00804139, -0.00509709] (spread 0.00147, rad 1.04e-06) ; w*(G2-own) value [-4.61664e-22, 4.61664e-22] (spread 4.62e-22, rad 4.62e-22)
+   neighbour (1, 2) weight value [-2.22045e-16, 2.22045e-16] (spread 2.22e-16, rad 2.22e-16) max|jet| 0
+      its chart: t [1.98428, 2.19624] (spread 0.106, rad 6.54e-05) sigma [-1.01198, -0.81201] (spread 0.1, rad 1.35e-15)
+      G2^R value [-2.11645e+12, 2.1214e+12] (spread 2.12e+12, rad 2.08e+12) ; w*(G2-own) value [-0.000471046, 0.000471046] (spread 0.000471, rad 0.000471)
+      G2^m value [-1.10665e+14, 1.10726e+14] (spread 1.11e+14, rad 1.08e+14) ; w*(G2-own) value [-0.024586, 0.024586] (spread 0.0246, rad 0.0246)
+      G2^n value [-1.2949e+14, 1.29451e+14] (spread 1.29e+14, rad 1.27e+14) ; w*(G2-own) value [-0.0287525, 0.0287525] (spread 0.0288, rad 0.0288)
+      G2^W value [-5.89754e+13, 5.87695e+13] (spread 5.89e+13, rad 5.58e+13) ; w*(G2-own) value [-0.0130952, 0.0130952] (spread 0.0131, rad 0.0131)
+      G2^s value [-0.105314, 0.0921252] (spread 0.0987, rad 0.0965) ; w*(G2-own) value [-2.16948e-17, 2.16948e-17] (spread 2.17e-17, rad 2.17e-17)
+   neighbour (2, 2) weight value [-1.73195e-14, 1] (spread 0.5, rad 0.5) max|jet| 1.11e+04
+      its chart: t [0.298845, 0.498631] (spread 0.0999, rad 6.16e-05) sigma [-1.01198, -0.81201] (spread 0.1, rad 1.35e-15)
+      G2^R value [-0.00137171, -0.000604628] (spread 0.000384, rad 3.17e-07) ; w*(G2-own) value [-6.33656e-07, 6.33656e-07] (spread 6.34e-07, rad 6.34e-07)
+      G2^m value [-0.013942, -0.0099393] (spread 0.002, rad 2.52e-06) ; w*(G2-own) value [-5.04736e-06, 5.04736e-06] (spread 5.05e-06, rad 5.05e-06)
+      G2^n value [0.00805487, 0.0194051] (spread 0.00568, rad 1.2e-06) ; w*(G2-own) value [-2.40676e-06, 2.40676e-06] (spread 2.41e-06, rad 2.41e-06)
+      G2^W value [0.00298526, 0.00395208] (spread 0.000483, rad 8.12e-07) ; w*(G2-own) value [-1.62441e-06, 1.62441e-06] (spread 1.62e-06, rad 1.62e-06)
+      G2^s value [-0.00804139, -0.00509709] (spread 0.00147, rad 1.04e-06) ; w*(G2-own) value [-2.07902e-06, 2.07902e-06] (spread 2.08e-06, rad 2.08e-06)
+   seed R_s [3.08847, 3.36646] (spread 0.139, rad 7.18e-06)  W_s [-0.306259, -0.293418] (spread 0.00642, rad 2.33e-05)  info {'res': 1.5760463070911333e-05, 'width': 0.0041499202102349645}
+   (v-1/2)^4 [3.30388, 5.58805] (spread 1.14, rad 5.32e-05)
+   F R value [3.08079, 3.36536] (spread 0.142, rad 0.00266) ; P value [-0.00184339, -0.000132948] (spread 0.000855, rad 0.000472)
+   F m value [-0.207616, 0.10144] (spread 0.155, rad 0.138) ; P value [-0.0385331, 0.0146518] (spread 0.0266, rad 0.0246)
+   F n value [-0.110053, 0.232139] (spread 0.171, rad 0.161) ; P value [-0.0207001, 0.04816] (spread 0.0344, rad 0.0288)
+   F W value [-0.370053, -0.198781] (spread 0.0856, rad 0.0732) ; P value [-0.0101115, 0.0170489] (spread 0.0136, rad 0.0131)
+   F s value [-0.0428068, -0.0156064] (spread 0.0136, rad 7.5e-05) ; P value [-0.00804347, -0.00509501] (spread 0.00147, rad 3.12e-06)
+   R^2 value [9.45109, 11.3253] (spread 0.937, rad 0.0179)
+   Q value [-0.154335, 0.314242] (spread 0.234, rad 0.22) ; P value [-0.167251, 0.0839795] (spread 0.126, rad 0.119) ; exp(2Q) overflows in tmk.exp where the hull of 2Q passes 709.78
+   41.6 CPU-s

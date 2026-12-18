@@ -1,0 +1,52 @@
+[s2] jets order 9 on 4104 nodes: 125 s
+[s2] pi jets 189 s
+[s2] T done 197 s
+[s2] E13_0 done 204 s
+[s2] E13_1 done 214 s
+[s2] E14_0 done 223 s
+[s2] E14_1 done 229 s
+[s2] E23_0 done 235 s
+[s2] E23_1 done 239 s
+[s2] E24_0 done 244 s
+[s2] E24_1 done 249 s
+[s2] gT_T: s, max, median(|.| > 1e-12 nodes) and max ratio:
+   s=0  max 1.337e+00  median 3.072e-02   ratio at argmax 1.00  median ratio 1.00
+   s=1  max 5.597e+00  median 1.089e-01   ratio at argmax 6.95  median ratio 5.21
+   s=2  max 3.209e+01  median 5.969e-01   ratio at argmax 9.30  median ratio 7.29
+   s=3  max 2.232e+02  median 5.721e+00   ratio at argmax 9.95  median ratio 9.57
+   s=4  max 3.768e+03  median 6.227e+01   ratio at argmax 195.92  median ratio 11.02
+   s=5  max 6.336e+05  median 6.442e+02   ratio at argmax 168.15  median ratio 10.64
+   s=6  max 8.265e+07  median 6.853e+03   ratio at argmax 130.43  median ratio 11.18
+   s=7  max 9.013e+09  median 6.494e+04   ratio at argmax 109.06  median ratio 13.98
+   s=8  max 8.408e+11  median 8.026e+05   ratio at argmax 93.28  median ratio 14.23
+[s2] gT_E: s, max, median(|.| > 1e-12 nodes) and max ratio:
+   s=0  max 7.516e-01  median 2.874e-02   ratio at argmax 1.00  median ratio 1.00
+   s=1  max 3.345e+00  median 8.659e-02   ratio at argmax 10.49  median ratio 3.90
+   s=2  max 1.487e+01  median 3.921e-01   ratio at argmax 6.57  median ratio 5.54
+   s=3  max 8.600e+01  median 2.159e+00   ratio at argmax 9.04  median ratio 6.74
+   s=4  max 6.140e+02  median 1.930e+01   ratio at argmax 9.81  median ratio 8.48
+   s=5  max 2.234e+04  median 2.056e+02   ratio at argmax 210.98  median ratio 9.71
+   s=6  max 3.607e+06  median 2.166e+03   ratio at argmax 161.44  median ratio 9.73
+   s=7  max 4.707e+08  median 2.279e+04   ratio at argmax 130.50  median ratio 9.10
+   s=8  max 5.141e+10  median 2.111e+05   ratio at argmax 109.21  median ratio 11.94
+[s2] gK_T: s, max, median(|.| > 1e-12 nodes) and max ratio:
+   s=0  max 1.337e+00  median 3.072e-02   ratio at argmax 1.00  median ratio 1.00
+   s=1  max 1.565e+00  median 3.158e-02   ratio at argmax 1.66  median ratio 1.08
+   s=2  max 6.261e+00  median 1.161e-01   ratio at argmax 7.98  median ratio 3.83
+   s=3  max 2.383e+01  median 4.805e-01   ratio at argmax 17.37  median ratio 4.52
+   s=4  max 1.491e+02  median 3.233e+00   ratio at argmax 9.18  median ratio 7.69
+   s=5  max 1.122e+03  median 3.169e+01   ratio at argmax 11.16  median ratio 8.30
+   s=6  max 1.029e+04  median 3.368e+02   ratio at argmax 23.03  median ratio 10.40
+   s=7  max 1.597e+05  median 4.201e+03   ratio at argmax 18.54  median ratio 12.75
+   s=8  max 3.507e+06  median 5.929e+04   ratio at argmax 48.90  median ratio 14.97
+[s2] gK_E: s, max, median(|.| > 1e-12 nodes) and max ratio:
+   s=0  max 7.516e-01  median 2.874e-02   ratio at argmax 1.00  median ratio 1.00
+   s=1  max 2.821e+00  median 4.804e-02   ratio at argmax 6.00  median ratio 1.71
+   s=2  max 1.365e+01  median 1.602e-01   ratio at argmax 11.46  median ratio 3.57
+   s=3  max 1.020e+02  median 1.019e+00   ratio at argmax 8.20  median ratio 5.99
+   s=4  max 9.109e+02  median 8.146e+00   ratio at argmax 8.93  median ratio 7.76
+   s=5  max 7.789e+03  median 8.016e+01   ratio at argmax 15.63  median ratio 9.88
+   s=6  max 1.134e+05  median 9.839e+02   ratio at argmax 16.54  median ratio 11.65
+   s=7  max 1.021e+06  median 1.341e+04   ratio at argmax 48.11  median ratio 15.02
+   s=8  max 1.965e+07  median 2.360e+05   ratio at argmax 27.63  median ratio 18.82
+[s2] total 249 s

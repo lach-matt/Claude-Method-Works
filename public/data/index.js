@@ -2,8 +2,8 @@ window.__mi = window.__mi || {}; window.__mi.index = {
  "meta": {
   "title": "The Master Index",
   "subtitle": "Every element on every axis of every index, each value carrying the status the data gives it",
-  "built": "2026-12-05T02:11:18+00:00",
-  "commit": "60c8ce386bb2",
+  "built": "2026-12-18T15:29:39+00:00",
+  "commit": "04d393ac7e05",
   "generator": "tools/webindex.py over tools/populate.py",
   "names_note": "Element names are IUPAC labels for search only; they are not a figure of the index, which carries symbols.",
   "url": "https://lach-matt.github.io/Claude-Method-Works/",
@@ -12,524 +12,560 @@ window.__mi = window.__mi || {}; window.__mi.index = {
    "title": "The Master Index",
    "year": 2026,
    "url": "https://lach-matt.github.io/Claude-Method-Works/",
-   "commit": "60c8ce386bb2",
-   "text": "Lach, M. (2026). The Master Index, edition 60c8ce386bb2. https://lach-matt.github.io/Claude-Method-Works/",
-   "bibtex": "@misc{lach2026_method_index,\n  author = {Lach, M.},\n  title = {The Master Index},\n  year = {2026},\n  howpublished = {\\url{https://lach-matt.github.io/Claude-Method-Works/}},\n  note = {edition 60c8ce386bb2}\n}"
+   "commit": "04d393ac7e05",
+   "text": "Lach, M. (2026). The Master Index, edition 04d393ac7e05. https://lach-matt.github.io/Claude-Method-Works/",
+   "bibtex": "@misc{lach2026_method_index,\n  author = {Lach, M.},\n  title = {The Master Index},\n  year = {2026},\n  howpublished = {\\url{https://lach-matt.github.io/Claude-Method-Works/}},\n  note = {edition 04d393ac7e05}\n}"
   },
   "history": [
    {
     "date": "2026-09-17",
-    "commit": "745414d3",
+    "commit": "745414d31",
     "files": 1,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/745414d310e11b6eed9fd45e4c985f1be5746cab",
     "note": "first page"
    },
    {
     "date": "2026-09-18",
-    "commit": "a4cd621c",
+    "commit": "a4cd621ca",
     "files": 4,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/a4cd621ca4da021e81541072e64cbac98c42de4e",
     "note": "interactive index, first pass"
    },
    {
     "date": "2026-09-18",
-    "commit": "ef7b325d",
+    "commit": "ef7b325d5",
     "files": 125,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/ef7b325d5e5b995bd8f6dbe9a84a007e5fae2138",
     "note": "touch-first site; data as script files; solver suite; coefficient calculator"
    },
    {
     "date": "2026-09-18",
-    "commit": "86276a01",
+    "commit": "86276a015",
     "files": 6,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/86276a0156ea96dafa602250ec6fecc1833dd0fb",
     "note": "the relativistic limit as a seventh mode; the bounds facet"
    },
    {
     "date": "2026-09-18",
-    "commit": "d4152844",
+    "commit": "d41528441",
     "files": 1,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/d41528441103cb380cfa510c1cbc3472a7fd258a",
     "note": "mode 7 asserts both directions, thorium the null-difference control"
    },
    {
     "date": "2026-09-18",
-    "commit": "0360a255",
+    "commit": "0360a2553",
     "files": 1,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/0360a2553588d77d7fc56c72e61cf60d32c2d50e",
     "note": "the Löwdin delivery's reply cited from the store"
    },
    {
     "date": "2026-09-18",
-    "commit": "e9b77f6f",
+    "commit": "e9b77f6fa",
     "files": 125,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/e9b77f6fa39028830e34cf81de03a3e1d0b2ba7d",
     "note": "the Löwdin walk reconstructed beside the paper, at both settings"
    },
    {
     "date": "2026-09-18",
-    "commit": "57557596",
+    "commit": "575575964",
     "files": 122,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/575575964f5eeeef2208e51a95d1f51a0c0ca008",
     "note": "a Hartree-Fock field with non-local exchange, in progress"
    },
    {
     "date": "2026-09-19",
-    "commit": "ab7a3742",
+    "commit": "ab7a3742a",
     "files": 121,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/ab7a3742aaf6bfd10921f4131cfd3093a3cd07f6",
     "note": "the walk in the paper's own Hartree-Fock field, 476 rows"
    },
    {
     "date": "2026-09-19",
-    "commit": "5e559305",
+    "commit": "5e5593054",
     "files": 5,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/5e5593054009768846b3a71edd0a055427a57ff0",
     "note": "the thirty-six cells carry their definitions; helium's placement offered"
    },
    {
     "date": "2026-09-19",
-    "commit": "fc8bcdb8",
+    "commit": "fc8bcdb8e",
     "files": 4,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/fc8bcdb8e459165ac48fea60f18e23174958c542",
     "note": "the lattice in three dimensions: every element its slab, rotatable and zoomable"
    },
    {
     "date": "2026-09-19",
-    "commit": "81bd08ed",
+    "commit": "81bd08ede",
     "files": 5,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/81bd08ede450f54b59a4f9f032b28fb50877a257",
     "note": "particles and binders; references linked by construction; the muon balance as a mode"
    },
    {
     "date": "2026-09-19",
-    "commit": "3f71e96e",
+    "commit": "3f71e96ea",
     "files": 5,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/3f71e96eaf2d796bc3ebe7373fdef021f3e3589e",
     "note": "set like a reference work: type, palette, frame"
    },
    {
     "date": "2026-09-19",
-    "commit": "337b9226",
+    "commit": "337b9226e",
     "files": 2,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/337b9226e1f238708590f97941255bdbd60eda1e",
     "note": "the index's cells drawn as a table, not a grid"
    },
    {
     "date": "2026-09-19",
-    "commit": "3c1abef1",
+    "commit": "3c1abef14",
     "files": 2,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/3c1abef14024112146e92434ea3601485de13998",
     "note": "the lattice drawn as a figure: fitted, grounded, labelled"
    },
    {
     "date": "2026-09-19",
-    "commit": "07f9ff7e",
+    "commit": "07f9ff7eb",
     "files": 2,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/07f9ff7ebe9bd4b4359ba8b325432e1c00528f81",
     "note": "the lattice's cells as nodes"
    },
    {
     "date": "2026-09-19",
-    "commit": "2d0d5e33",
+    "commit": "2d0d5e334",
     "files": 28,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/2d0d5e3340fdf12de1eca5bf013895ce5342149c",
     "note": "the public build: the site cites nothing from the unpublished books"
    },
    {
     "date": "2026-09-19",
-    "commit": "7612e562",
+    "commit": "7612e562b",
     "files": 16,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/7612e562bdb17f87ee6ab4063a453c9a6b394fe5",
     "note": null
    },
    {
     "date": "2026-09-19",
-    "commit": "229a5950",
+    "commit": "229a5950d",
     "files": 6,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/229a5950d6d91c4159953d39f265fdd168bc1fdb",
     "note": null
    },
    {
     "date": "2026-09-19",
-    "commit": "48324891",
+    "commit": "48324891e",
     "files": 4,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/48324891e26ea5276c3adc7729196742f9c8db15",
     "note": null
    },
    {
     "date": "2026-09-19",
-    "commit": "d8fcff59",
+    "commit": "d8fcff592",
     "files": 112,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/d8fcff592773bf6bafd63d39452821373bb1bf30",
     "note": null
    },
    {
     "date": "2026-09-19",
-    "commit": "67e98e09",
+    "commit": "67e98e094",
     "files": 3,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/67e98e094889407af54e034caf2d5c7350c4f018",
     "note": null
    },
    {
     "date": "2026-09-19",
-    "commit": "8a01e280",
+    "commit": "8a01e2806",
     "files": 2,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/8a01e28061beec3499df05a15486420bd587dd38",
     "note": null
    },
    {
     "date": "2026-09-19",
-    "commit": "adbbcd4e",
+    "commit": "adbbcd4e4",
     "files": 2,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/adbbcd4e4bd46f33e99471801e04620ad646d635",
     "note": null
    },
    {
     "date": "2026-09-19",
-    "commit": "327f552f",
+    "commit": "327f552fd",
     "files": 5,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/327f552fda1d85e0225ab37a44ccf9fff5199b71",
     "note": null
    },
    {
     "date": "2026-09-19",
-    "commit": "110e0bde",
+    "commit": "110e0bde1",
     "files": 2,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/110e0bde1799191d5570aa172692863e8491f5b2",
     "note": null
    },
    {
     "date": "2026-09-19",
-    "commit": "8215d646",
+    "commit": "8215d6468",
     "files": 2,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/8215d646876ca45029e281082b191ea4ecfa4c24",
     "note": null
    },
    {
     "date": "2026-09-19",
-    "commit": "de0b829e",
+    "commit": "de0b829ef",
     "files": 3,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/de0b829ef3cb85f2478bae159328c423986c74c4",
     "note": null
    },
    {
     "date": "2026-09-19",
-    "commit": "79e920e0",
+    "commit": "79e920e0f",
     "files": 3,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/79e920e0f57a3e5acfb97709824c4ca9e7cfada2",
     "note": null
    },
    {
     "date": "2026-09-19",
-    "commit": "2cb6bc38",
+    "commit": "2cb6bc38c",
     "files": 5,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/2cb6bc38c01d53ba6dc18a0c0373a64ff393f20c",
     "note": null
    },
    {
     "date": "2026-09-19",
-    "commit": "fdf00d52",
+    "commit": "fdf00d522",
     "files": 2,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/fdf00d522c29fc61abd2389735a10780282b0022",
     "note": null
    },
    {
     "date": "2026-09-19",
-    "commit": "d0021529",
+    "commit": "d0021529a",
     "files": 3,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/d0021529ab9c91b0eb353a2f921b80526196046b",
     "note": null
    },
    {
     "date": "2026-09-19",
-    "commit": "364e85fb",
+    "commit": "364e85fb1",
     "files": 5,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/364e85fb1c264923f8a8675ce4e4bbf631eabfeb",
     "note": null
    },
    {
     "date": "2026-09-19",
-    "commit": "96da0414",
+    "commit": "96da04147",
     "files": 5,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/96da04147973889226a949a1c834aa33cda05b5b",
     "note": null
    },
    {
     "date": "2026-09-19",
-    "commit": "ac7fb317",
+    "commit": "ac7fb3170",
     "files": 2,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/ac7fb3170664b4fcc906621c860a04a3c2e4e53c",
     "note": null
    },
    {
     "date": "2026-09-19",
-    "commit": "a5e4978c",
+    "commit": "a5e4978cf",
     "files": 6,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/a5e4978cf7f775291036af54383a0460245f3bb0",
     "note": null
    },
    {
     "date": "2026-09-20",
-    "commit": "0f3b7742",
+    "commit": "0f3b77423",
     "files": 6,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/0f3b77423895d771d8ae7ac3b584692762f184a8",
     "note": null
    },
    {
     "date": "2026-09-20",
-    "commit": "17332cbe",
+    "commit": "17332cbe4",
     "files": 7,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/17332cbe46269c06b7996f52dce510e5bdba73d3",
     "note": null
    },
    {
     "date": "2026-09-20",
-    "commit": "484bc210",
+    "commit": "484bc2108",
     "files": 6,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/484bc21089322407d05035cb734571cbbdc9b2f9",
     "note": null
    },
    {
     "date": "2026-09-21",
-    "commit": "ab70960f",
+    "commit": "ab70960f3",
     "files": 6,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/ab70960f3b54e7bdd07bdb6c2f37ad1ed27badbe",
     "note": null
    },
    {
     "date": "2026-09-24",
-    "commit": "5f7a034a",
+    "commit": "5f7a034a6",
     "files": 5,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/5f7a034a640eb3b707a9f0402b197e0b039bd430",
     "note": null
    },
    {
     "date": "2026-09-24",
-    "commit": "d7cd27bb",
+    "commit": "d7cd27bbe",
     "files": 59,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/d7cd27bbea11ae560c54fd8b4d2d519a02a8ec21",
     "note": null
    },
    {
     "date": "2026-09-24",
-    "commit": "60ceaf59",
+    "commit": "60ceaf592",
     "files": 6,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/60ceaf592284db2c901348bfeb0b6508ade59836",
     "note": null
    },
    {
     "date": "2026-09-24",
-    "commit": "2ab58bbb",
+    "commit": "2ab58bbbd",
     "files": 5,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/2ab58bbbd2ce1b4559ce747d5cebc02a022a04ef",
     "note": null
    },
    {
     "date": "2026-09-24",
-    "commit": "ff31bc17",
+    "commit": "ff31bc17c",
     "files": 130,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/ff31bc17c5b2e56c70da215766049e19110ff3c5",
     "note": null
    },
    {
     "date": "2026-09-24",
-    "commit": "a8aa7bfe",
+    "commit": "a8aa7bfe3",
     "files": 6,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/a8aa7bfe37d826830df51a279422f2adcbf0d0e6",
     "note": null
    },
    {
     "date": "2026-09-24",
-    "commit": "6bfa080d",
+    "commit": "6bfa080d1",
     "files": 15,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/6bfa080d1214e6a8d3e5db796402ec58028a6623",
     "note": null
    },
    {
     "date": "2026-09-25",
-    "commit": "dded28c6",
+    "commit": "dded28c64",
     "files": 5,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/dded28c64cdb33236059ac8707770bd994df88bb",
     "note": null
    },
    {
     "date": "2026-09-25",
-    "commit": "0b84e59f",
+    "commit": "0b84e59f9",
     "files": 124,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/0b84e59f92607a77aeb4ed259a44bf13cba32e4e",
     "note": null
    },
    {
     "date": "2026-10-16",
-    "commit": "f4a9bfd2",
+    "commit": "f4a9bfd26",
     "files": 4,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/f4a9bfd26425ed0f105f0fb1465d31af7a7575db",
     "note": null
    },
    {
     "date": "2026-10-16",
-    "commit": "730597a4",
+    "commit": "730597a4b",
     "files": 1,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/730597a4b34e5595e1c2adea570878347c1408cd",
     "note": null
    },
    {
     "date": "2026-10-16",
-    "commit": "6fe9c989",
+    "commit": "6fe9c9895",
     "files": 2,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/6fe9c9895d39290646c8a9a37752057fb2984456",
     "note": null
    },
    {
     "date": "2026-10-16",
-    "commit": "9fd08b48",
+    "commit": "9fd08b48e",
     "files": 1,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/9fd08b48e9bf7003d393b82a5a37209bb9272d80",
     "note": null
    },
    {
     "date": "2026-10-16",
-    "commit": "98dea573",
+    "commit": "98dea5736",
     "files": 1,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/98dea57365376a20df48be52e8d018978ac8f4b8",
     "note": null
    },
    {
     "date": "2026-10-16",
-    "commit": "8b2537c4",
+    "commit": "8b2537c49",
     "files": 1,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/8b2537c495b2a525ba375f078cae416a9ec1f6bf",
     "note": null
    },
    {
     "date": "2026-10-16",
-    "commit": "83d55b46",
+    "commit": "83d55b46f",
     "files": 2,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/83d55b46f5c0e1128a4e2cfa10e437a847e47820",
     "note": null
    },
    {
     "date": "2026-10-16",
-    "commit": "433ac527",
+    "commit": "433ac527a",
     "files": 3,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/433ac527a94365f1bb983b6b873151cdbe7bc881",
     "note": null
    },
    {
     "date": "2026-10-16",
-    "commit": "98300bae",
+    "commit": "98300bae9",
     "files": 1,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/98300bae9f4bd3b1fdda5a179f70496332267f12",
     "note": null
    },
    {
     "date": "2026-10-17",
-    "commit": "389c96aa",
+    "commit": "389c96aa4",
     "files": 4,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/389c96aa45e7024be638e3ca7e88eb5775a5849d",
     "note": null
    },
    {
     "date": "2026-10-17",
-    "commit": "14f7d1e0",
+    "commit": "14f7d1e0d",
     "files": 125,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/14f7d1e0df7e7e133f60ddb1345a86347172c3cf",
     "note": null
    },
    {
     "date": "2026-10-18",
-    "commit": "ee4733e8",
+    "commit": "ee4733e83",
     "files": 1,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/ee4733e83048f4f13c77b5d47172c7b257539321",
     "note": null
    },
    {
     "date": "2026-10-18",
-    "commit": "c69bf823",
+    "commit": "c69bf8233",
     "files": 1,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/c69bf82338ae93c888df90bdae90191a1c255fbc",
     "note": null
    },
    {
     "date": "2026-10-18",
-    "commit": "023270b8",
+    "commit": "023270b8e",
     "files": 3,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/023270b8eb2fdbb362816a96fc5455e01440044c",
     "note": null
    },
    {
     "date": "2026-10-18",
-    "commit": "cd4cb75c",
+    "commit": "cd4cb75c5",
     "files": 121,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/cd4cb75c56a45d5936e8634e710807654db43338",
     "note": null
    },
    {
     "date": "2026-12-04",
-    "commit": "21b6952b",
+    "commit": "21b6952b1",
     "files": 8,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/21b6952b12fbef6af81ef4e7a8a0b3c70b2c9e62",
     "note": null
    },
    {
     "date": "2026-12-04",
-    "commit": "f32908d0",
+    "commit": "f32908d0d",
     "files": 6,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/f32908d0dec292c42a3a334155b9f107049ba923",
     "note": null
    },
    {
     "date": "2026-12-04",
-    "commit": "5f65e0ef",
+    "commit": "5f65e0ef1",
     "files": 4,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/5f65e0ef1d001f99a368b859cba121de48add05d",
     "note": null
    },
    {
     "date": "2026-12-04",
-    "commit": "a655b848",
+    "commit": "a655b848f",
     "files": 8,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/a655b848faf648d47a4cbb8481d39a64fafe4810",
     "note": null
    },
    {
     "date": "2026-12-04",
-    "commit": "dfad569d",
+    "commit": "dfad569d6",
     "files": 3,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/dfad569d6df59eeb3f1560f91f97a8b92c73adfc",
     "note": null
    },
    {
     "date": "2026-12-05",
-    "commit": "0ea4f78b",
+    "commit": "0ea4f78ba",
     "files": 4,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/0ea4f78ba825114459d4a002d345125d3b4abb97",
     "note": null
    },
    {
     "date": "2026-12-05",
-    "commit": "60c8ce38",
+    "commit": "60c8ce386",
     "files": 26,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/60c8ce386bb2236aeff6a0c6c01d6b4a021ee164",
+    "note": null
+   },
+   {
+    "date": "2026-12-05",
+    "commit": "0ddf967e7",
+    "files": 7,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/0ddf967e741793b3268edafd31f9e6b99bb454aa",
+    "note": null
+   },
+   {
+    "date": "2026-12-18",
+    "commit": "659fe0bdb",
+    "files": 131,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/659fe0bdb6ed91392fca2eaa302f7b4171c984ef",
+    "note": null
+   },
+   {
+    "date": "2026-12-18",
+    "commit": "93c125681",
+    "files": 3,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/93c1256811e41f5b7823fe5105eac751a608ec11",
+    "note": null
+   },
+   {
+    "date": "2026-12-18",
+    "commit": "ff07f6502",
+    "files": 122,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/ff07f6502c3cbf03cbb2f4d1503c66727d47c1ce",
+    "note": null
+   },
+   {
+    "date": "2026-12-18",
+    "commit": "d1db1aca2",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/d1db1aca2d8100a45571c4a9aedf9ca378fa37a9",
     "note": null
    }
   ]
  },
  "papers": {
   "file": "data/papers.js",
-  "bytes": 1568307,
-  "md5": "7069fcfe1f30370e91c95100436d706a",
+  "bytes": 1604991,
+  "md5": "4261e797e862cc09c738112c22209f7e",
   "protocol": "data/papers.js sets window.__mi.papers, loaded on demand",
   "pages": {
    "list": "data/papers/index.html",
    "sitemap": "sitemap.xml",
-   "count": 17,
+   "count": 18,
+   "chapter_pages": 61,
    "files": [
     {
      "file": "data/papers/index.html",
-     "bytes": 11469,
-     "md5": "e2f36e0b26ee1fcf83db83b10d70e4c0"
+     "bytes": 12201,
+     "md5": "7624126904ca78e7911f0bfed457a73c"
     },
     {
      "file": "data/papers/lowdin/index.html",
@@ -553,73 +589,383 @@ window.__mi = window.__mi || {}; window.__mi.index = {
     },
     {
      "file": "data/papers/closure-law/index.html",
-     "bytes": 96682,
-     "md5": "d7d8b68a7bde8bf49a2364ce6dcd6764"
+     "bytes": 96683,
+     "md5": "f10c0dddbe5267741e2da9c974b0f4b7"
     },
     {
      "file": "data/papers/lattice/index.html",
-     "bytes": 110297,
-     "md5": "6fb21fead3c10125964f2b575ce15335"
+     "bytes": 110298,
+     "md5": "354b2b1fcfa20af289551b985d841ea8"
     },
     {
      "file": "data/papers/bracket/index.html",
-     "bytes": 79149,
-     "md5": "d10fc2a8092d016bce312c8d3bb062dc"
+     "bytes": 79150,
+     "md5": "4973eb23372b0f9d9d1cef77d4c68de6"
     },
     {
      "file": "data/papers/polarisation-ratio/index.html",
-     "bytes": 74790,
-     "md5": "898469b75547c89fe215ba405d16bd82"
+     "bytes": 74791,
+     "md5": "6b8f1f8fee22609a30a2ad7e38fef07e"
     },
     {
      "file": "data/papers/tower/index.html",
-     "bytes": 120420,
-     "md5": "41c2d264c402f18a529314fa3ebc8ecb"
+     "bytes": 120421,
+     "md5": "e64ffbf91884bd486ebc830c6811662c"
     },
     {
      "file": "data/papers/order-recovery/index.html",
-     "bytes": 114516,
-     "md5": "ac91f5acb2033b89e7b705fb976884f5"
+     "bytes": 114517,
+     "md5": "e9c16022641638b824b278acfa1201ae"
     },
     {
      "file": "data/papers/parent-term-wall/index.html",
-     "bytes": 89015,
-     "md5": "4348d5cd5c412ad52de34d789d91031f"
+     "bytes": 89016,
+     "md5": "770e34c1f8bd82029156f510b98e1071"
     },
     {
      "file": "data/papers/chemical-index/index.html",
-     "bytes": 110004,
-     "md5": "b4ff9d933756049f3234d22e1076a554"
+     "bytes": 110005,
+     "md5": "18f827a39232a2a9783c5fa72d327652"
     },
     {
      "file": "data/papers/occupation-law/index.html",
-     "bytes": 88978,
-     "md5": "27babd9acc509bd0009c543cd7ec790c"
+     "bytes": 88979,
+     "md5": "e782d8f256f5959ccfd5e5efda54c2fb"
     },
     {
      "file": "data/papers/closure-beyond/index.html",
-     "bytes": 97650,
-     "md5": "1d5219137996739527b99b9488e2d658"
+     "bytes": 97651,
+     "md5": "05af94cf642edff9591870180e449420"
     },
     {
      "file": "data/papers/everything-is-relative/index.html",
-     "bytes": 62809,
-     "md5": "fd87e2b77a9f2e813b964a138161eee8"
+     "bytes": 62810,
+     "md5": "c4efb367ba8f19a8c168317871fd5ff2"
     },
     {
      "file": "data/papers/constants/index.html",
-     "bytes": 148463,
-     "md5": "35e7473d2181a22265eacf7a80dec906"
+     "bytes": 148464,
+     "md5": "2b1bb592c9eeb7de69d6222fdad90c81"
     },
     {
      "file": "data/papers/pirm/index.html",
-     "bytes": 92947,
-     "md5": "b149e6ca5299fa586c4e6997f24713a9"
+     "bytes": 92948,
+     "md5": "27f5ce17b6eea6c1ea671f5461a16afe"
+    },
+    {
+     "file": "data/papers/vaidya/index.html",
+     "bytes": 17153,
+     "md5": "250fcf0ee3c95b0646faf73ac66c601d"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-1/index.html",
+     "bytes": 21535,
+     "md5": "5d532c6bbce2bdab5792d831e497bb13"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-2/index.html",
+     "bytes": 53266,
+     "md5": "1cca08aa00b200c8e447fec04f211db5"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-3/index.html",
+     "bytes": 40703,
+     "md5": "b7fd7e7a36cd79e89a23f6d9917f77b8"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-4/index.html",
+     "bytes": 43914,
+     "md5": "ee5fca9a5a5c415476641047ec8bfe51"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-5/index.html",
+     "bytes": 18284,
+     "md5": "08b2ba8b2aa50ec3b61b219f53c57d20"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-6/index.html",
+     "bytes": 45477,
+     "md5": "3e3a6a391fc2d5224ac42f5613a85662"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-7/index.html",
+     "bytes": 53568,
+     "md5": "ce19dda9fa81dfc24e694454616209a2"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-8/index.html",
+     "bytes": 49958,
+     "md5": "ca8231192809a9558e5edf8fc617f5e0"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-9/index.html",
+     "bytes": 74719,
+     "md5": "8771e94ef5f591d7e577aca39fb6ea30"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-10/index.html",
+     "bytes": 81301,
+     "md5": "5f2f1a5cf5355b0611d09299b16aa3e7"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-11/index.html",
+     "bytes": 165092,
+     "md5": "926e077e215840adc58db4c63c4fe46b"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-12/index.html",
+     "bytes": 179511,
+     "md5": "dc2829afa442ccc547e09c2b6b9c4e68"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-13/index.html",
+     "bytes": 145381,
+     "md5": "9507c8c732bf411e45e944dd10cd238b"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-14/index.html",
+     "bytes": 281311,
+     "md5": "5f653cdff4a1c1d821c0c38674731daf"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-15/index.html",
+     "bytes": 170632,
+     "md5": "09d605b8c12b9bc8503d2b9626f21e34"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-16/index.html",
+     "bytes": 176833,
+     "md5": "0a031be36a84d54bd375d37b8defe291"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-17/index.html",
+     "bytes": 137253,
+     "md5": "7d872af0b12d2996b2e96609e8f23219"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-18/index.html",
+     "bytes": 180308,
+     "md5": "bce587d4558a083700eb9baf0a9f3252"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-19/index.html",
+     "bytes": 174189,
+     "md5": "861b5234471a12b6067ac943d9f99331"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-20/index.html",
+     "bytes": 145989,
+     "md5": "24e75f1305273387c2df9aa2ace0bb84"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-21/index.html",
+     "bytes": 202598,
+     "md5": "e8e621c735bfedc951b40d32282dfb3f"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-22/index.html",
+     "bytes": 112089,
+     "md5": "156c73fcfd6fe6c4a1ee46362366e933"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-23/index.html",
+     "bytes": 222087,
+     "md5": "ad3e4c6acf5d2f6f5fa74c3eade4f94f"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-24/index.html",
+     "bytes": 440234,
+     "md5": "98d7da8f8d9706a0072d39a92ee5c0fb"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-25/index.html",
+     "bytes": 200036,
+     "md5": "addd9542e78192a0fe8ed4be87c4575a"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-26/index.html",
+     "bytes": 168836,
+     "md5": "0b430f66e603b9c9ea0a8d78e48381c1"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-27/index.html",
+     "bytes": 193126,
+     "md5": "fb560b60ebe8a87f1bbfdbe9cbef5dac"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-28/index.html",
+     "bytes": 105880,
+     "md5": "acb2745218fa1ea86a0f7f9a7e30ce62"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-29/index.html",
+     "bytes": 167992,
+     "md5": "33bbb9ea2fd10e94c45d13ad2f14354c"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-30/index.html",
+     "bytes": 23094,
+     "md5": "9c69cac6a76556d2d795947f84c04714"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-31/index.html",
+     "bytes": 136052,
+     "md5": "7a6681be33eac51aed41eb0a4b25c79b"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-32/index.html",
+     "bytes": 180394,
+     "md5": "6da95717f1987ed24712daa33be00be4"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-33/index.html",
+     "bytes": 184533,
+     "md5": "e8b23b60f7ccd76a7eb7af309a6521da"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-34/index.html",
+     "bytes": 105507,
+     "md5": "d02084de7ea48ec1bbc9a9bb33eb6f38"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-35/index.html",
+     "bytes": 105740,
+     "md5": "b813958a4cafaadeeea8fa6b5e699ce2"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-36/index.html",
+     "bytes": 77788,
+     "md5": "0035c9f279976fb6835ff24c2fbcc5e6"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-37/index.html",
+     "bytes": 181177,
+     "md5": "68490fc3beac42fddf5f5cdaa74c5b25"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-38/index.html",
+     "bytes": 214568,
+     "md5": "4476a435690fa041a4cec1576f50240c"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-39/index.html",
+     "bytes": 82198,
+     "md5": "6c851d5c557e5b465661f8e763e9027b"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-40/index.html",
+     "bytes": 76952,
+     "md5": "d3db0403a5d04c3839fa24678387e580"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-41/index.html",
+     "bytes": 33511,
+     "md5": "3ec341def2ba08bd94340b611cf7fc5d"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-42/index.html",
+     "bytes": 68298,
+     "md5": "2f37387b036774238ad82552a54aab6b"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-43/index.html",
+     "bytes": 59948,
+     "md5": "60db152764d7060c57ffdb3670715c5d"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-44/index.html",
+     "bytes": 210533,
+     "md5": "11ebd25be5b055d3edfea85871b2140d"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-45/index.html",
+     "bytes": 114915,
+     "md5": "43b60bcd4b1f61bdd7bb28ee81b798ff"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-46/index.html",
+     "bytes": 115368,
+     "md5": "46a8bbb86644aa3f88d9abc13741e43b"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-47/index.html",
+     "bytes": 111951,
+     "md5": "e930d82a4c8f459377ba60a179eec185"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-48/index.html",
+     "bytes": 199223,
+     "md5": "8cdf925ba14005e287834cae53fda794"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-49/index.html",
+     "bytes": 673287,
+     "md5": "325c0d74437b1e78d0b377c0bfc3a361"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-50/index.html",
+     "bytes": 132971,
+     "md5": "d71696dfd80511ccff23439659571229"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-51/index.html",
+     "bytes": 262562,
+     "md5": "c4492f441c9af3b5669eca1d8ddad395"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-52/index.html",
+     "bytes": 247069,
+     "md5": "5b730823fd9f5f445fb99f0a54dbc9f6"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-53/index.html",
+     "bytes": 815587,
+     "md5": "eba8515bb7b62b695deeb5a9a57e0ebc"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-54/index.html",
+     "bytes": 130012,
+     "md5": "d99385f57ee99e424069a604464424b4"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-55/index.html",
+     "bytes": 200728,
+     "md5": "2a0d9b2576c92603255bbd1f13c6c843"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-56/index.html",
+     "bytes": 29818,
+     "md5": "091813f6a6417f1c496cc4339c749164"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-57/index.html",
+     "bytes": 1258528,
+     "md5": "c2fe2b40078352c8a85d3dad9bb74e53"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-58/index.html",
+     "bytes": 29618,
+     "md5": "a49d518ecc90d87459ef87594113d4c0"
+    },
+    {
+     "file": "data/papers/vaidya/appendix-a/index.html",
+     "bytes": 138168,
+     "md5": "bc37a9badbd347febf5acf19e097f3b6"
+    },
+    {
+     "file": "data/papers/vaidya/appendix-b/index.html",
+     "bytes": 1953072,
+     "md5": "a7da87e21ffedc73ed1c90b9026d973b"
+    },
+    {
+     "file": "data/papers/vaidya/references/index.html",
+     "bytes": 21574,
+     "md5": "adfc517dd2fb037a32b4765ed6cfe215"
     },
     {
      "file": "sitemap.xml",
-     "bytes": 3695,
-     "md5": "46f760de8678b9bd7a42702d26d6e58a"
+     "bytes": 13416,
+     "md5": "dda174a5e18f05238d48a0c623649a8f"
     },
     {
      "file": "robots.txt",
@@ -759,13 +1105,13 @@ window.__mi = window.__mi || {}; window.__mi.index = {
     "note": "the paper as the author wrote it, from the repository's papers directory rather than the store: no ledger row records its md5, so the md5 is measured at build and the file's last commit is recorded beside it; nothing in it is edited for the site",
     "tree": {
      "path": "papers/method/01-closure-law/PAPER.md",
-     "commit": "049b3590"
+     "commit": "049b3590a"
     },
     "pdf": {
      "file": "papers/closure-law/01-closure-law.pdf",
      "bytes": 362493,
      "md5": "efda0adb9dc02584ae3bb5f43dc23db4",
-     "commit": "049b3590",
+     "commit": "049b3590a",
      "witness": {
       "status": "ok-adopted",
       "md5": "efda0adb9dc02584ae3bb5f43dc23db4",
@@ -794,13 +1140,13 @@ window.__mi = window.__mi || {}; window.__mi.index = {
     "note": "the paper as the author wrote it, from the repository's papers directory rather than the store: no ledger row records its md5, so the md5 is measured at build and the file's last commit is recorded beside it; nothing in it is edited for the site",
     "tree": {
      "path": "papers/method/02-lambda/PAPER.md",
-     "commit": "049b3590"
+     "commit": "049b3590a"
     },
     "pdf": {
      "file": "papers/lattice/02-lambda.pdf",
      "bytes": 809787,
      "md5": "75533f2246e75ef436a7e971e35c0307",
-     "commit": "049b3590",
+     "commit": "049b3590a",
      "witness": {
       "status": "ok-adopted",
       "md5": "75533f2246e75ef436a7e971e35c0307",
@@ -829,13 +1175,13 @@ window.__mi = window.__mi || {}; window.__mi.index = {
     "note": "the paper as the author wrote it, from the repository's papers directory rather than the store: no ledger row records its md5, so the md5 is measured at build and the file's last commit is recorded beside it; nothing in it is edited for the site",
     "tree": {
      "path": "papers/method/03-bracket/PAPER.md",
-     "commit": "2ab58bbb"
+     "commit": "2ab58bbbd"
     },
     "pdf": {
      "file": "papers/bracket/03-bracket.pdf",
      "bytes": 506621,
      "md5": "ac4557a4763ba1ba1a1f42fdc0b317ba",
-     "commit": "2ab58bbb",
+     "commit": "2ab58bbbd",
      "witness": {
       "status": "ok-adopted",
       "md5": "ac4557a4763ba1ba1a1f42fdc0b317ba",
@@ -864,13 +1210,13 @@ window.__mi = window.__mi || {}; window.__mi.index = {
     "note": "the paper as the author wrote it, from the repository's papers directory rather than the store: no ledger row records its md5, so the md5 is measured at build and the file's last commit is recorded beside it; nothing in it is edited for the site",
     "tree": {
      "path": "papers/method/04-seaton/PAPER.md",
-     "commit": "2ab58bbb"
+     "commit": "2ab58bbbd"
     },
     "pdf": {
      "file": "papers/polarisation-ratio/04-seaton.pdf",
      "bytes": 365197,
      "md5": "a1f1352e8f8a11dee2d2734ee8d9b62e",
-     "commit": "2ab58bbb",
+     "commit": "2ab58bbbd",
      "witness": {
       "status": "ok-adopted",
       "md5": "a1f1352e8f8a11dee2d2734ee8d9b62e",
@@ -899,13 +1245,13 @@ window.__mi = window.__mi || {}; window.__mi.index = {
     "note": "the paper as the author wrote it, from the repository's papers directory rather than the store: no ledger row records its md5, so the md5 is measured at build and the file's last commit is recorded beside it; nothing in it is edited for the site",
     "tree": {
      "path": "papers/method/05-tower/PAPER.md",
-     "commit": "049b3590"
+     "commit": "049b3590a"
     },
     "pdf": {
      "file": "papers/tower/05-tower.pdf",
      "bytes": 606017,
      "md5": "b1fca4f6be8027b4da414dba7a94fd17",
-     "commit": "049b3590",
+     "commit": "049b3590a",
      "witness": {
       "status": "ok-adopted",
       "md5": "b1fca4f6be8027b4da414dba7a94fd17",
@@ -934,13 +1280,13 @@ window.__mi = window.__mi || {}; window.__mi.index = {
     "note": "the paper as the author wrote it, from the repository's papers directory rather than the store: no ledger row records its md5, so the md5 is measured at build and the file's last commit is recorded beside it; nothing in it is edited for the site",
     "tree": {
      "path": "papers/method/06-order-recovery/PAPER.md",
-     "commit": "049b3590"
+     "commit": "049b3590a"
     },
     "pdf": {
      "file": "papers/order-recovery/06-order-recovery.pdf",
      "bytes": 527483,
      "md5": "9f65e141cab5d77b75080870d9c96156",
-     "commit": "049b3590",
+     "commit": "049b3590a",
      "witness": {
       "status": "ok-adopted",
       "md5": "9f65e141cab5d77b75080870d9c96156",
@@ -969,13 +1315,13 @@ window.__mi = window.__mi || {}; window.__mi.index = {
     "note": "the paper as the author wrote it, from the repository's papers directory rather than the store: no ledger row records its md5, so the md5 is measured at build and the file's last commit is recorded beside it; nothing in it is edited for the site",
     "tree": {
      "path": "papers/method/07-wall-janet/PAPER.md",
-     "commit": "2ab58bbb"
+     "commit": "2ab58bbbd"
     },
     "pdf": {
      "file": "papers/parent-term-wall/07-wall-janet.pdf",
      "bytes": 540996,
      "md5": "7d9da28b922f3cb88acbc55fb7aa35f4",
-     "commit": "2ab58bbb",
+     "commit": "2ab58bbbd",
      "witness": {
       "status": "ok-adopted",
       "md5": "7d9da28b922f3cb88acbc55fb7aa35f4",
@@ -1004,13 +1350,13 @@ window.__mi = window.__mi || {}; window.__mi.index = {
     "note": "the paper as the author wrote it, from the repository's papers directory rather than the store: no ledger row records its md5, so the md5 is measured at build and the file's last commit is recorded beside it; nothing in it is edited for the site",
     "tree": {
      "path": "papers/method/08-chemical-index/PAPER.md",
-     "commit": "60ceaf59"
+     "commit": "60ceaf592"
     },
     "pdf": {
      "file": "papers/chemical-index/08-chemical-index.pdf",
      "bytes": 426155,
      "md5": "465d6c0eab3e4e5bb06acf9c01f7bd53",
-     "commit": "60ceaf59",
+     "commit": "60ceaf592",
      "witness": {
       "status": "ok-adopted",
       "md5": "465d6c0eab3e4e5bb06acf9c01f7bd53",
@@ -1039,13 +1385,13 @@ window.__mi = window.__mi || {}; window.__mi.index = {
     "note": "the paper as the author wrote it, from the repository's papers directory rather than the store: no ledger row records its md5, so the md5 is measured at build and the file's last commit is recorded beside it; nothing in it is edited for the site",
     "tree": {
      "path": "papers/method/09-occupation-hull/PAPER.md",
-     "commit": "60ceaf59"
+     "commit": "60ceaf592"
     },
     "pdf": {
      "file": "papers/occupation-law/09-occupation-hull.pdf",
      "bytes": 354736,
      "md5": "9d86f90ee094e01c61d6c23f1300e967",
-     "commit": "60ceaf59",
+     "commit": "60ceaf592",
      "witness": {
       "status": "ok-adopted",
       "md5": "9d86f90ee094e01c61d6c23f1300e967",
@@ -1074,13 +1420,13 @@ window.__mi = window.__mi || {}; window.__mi.index = {
     "note": "the paper as the author wrote it, from the repository's papers directory rather than the store: no ledger row records its md5, so the md5 is measured at build and the file's last commit is recorded beside it; nothing in it is edited for the site",
     "tree": {
      "path": "papers/method/10-beyond-the-atom/PAPER.md",
-     "commit": "60ceaf59"
+     "commit": "60ceaf592"
     },
     "pdf": {
      "file": "papers/closure-beyond/10-beyond-the-atom.pdf",
      "bytes": 535900,
      "md5": "cacbcbb131c57a7f029a833f2473e6a7",
-     "commit": "60ceaf59",
+     "commit": "60ceaf592",
      "witness": {
       "status": "ok-adopted",
       "md5": "cacbcbb131c57a7f029a833f2473e6a7",
@@ -1109,13 +1455,13 @@ window.__mi = window.__mi || {}; window.__mi.index = {
     "note": "the paper as the author wrote it, from the repository's research tree rather than the store: no ledger row records its md5, so the md5 is measured at build and the file's last commit is recorded beside it; nothing in it is edited for the site",
     "tree": {
      "path": "research/paper/EVERYTHING-IS-RELATIVE.md",
-     "commit": "6764ffaa"
+     "commit": "6764ffaad"
     },
     "pdf": {
      "file": "papers/everything-is-relative/EVERYTHING-IS-RELATIVE.pdf",
      "bytes": 182149,
      "md5": "b559a0c99193bef851c5f29d465f715f",
-     "commit": "6764ffaa",
+     "commit": "6764ffaad",
      "witness": {
       "status": "ok-adopted",
       "md5": "b559a0c99193bef851c5f29d465f715f",
@@ -1144,13 +1490,13 @@ window.__mi = window.__mi || {}; window.__mi.index = {
     "note": "the paper as seated, from the repository's research tree rather than the store: no ledger row records its md5, so the md5 is measured at build and the file's last commit is recorded beside it; nothing in it is edited for the site",
     "tree": {
      "path": "research/paper/constants26/PAPER.md",
-     "commit": "5e50643d"
+     "commit": "5e50643dc"
     },
     "pdf": {
      "file": "papers/constants/HIERARCHY-OF-THE-26-CONSTANTS.pdf",
      "bytes": 423454,
      "md5": "6633fc16144de1f00a02bad5698b8dd3",
-     "commit": "5e50643d",
+     "commit": "5e50643dc",
      "witness": {
       "status": "ok-adopted",
       "md5": "6633fc16144de1f00a02bad5698b8dd3",
@@ -1179,13 +1525,13 @@ window.__mi = window.__mi || {}; window.__mi.index = {
     "note": "the paper as seated, from the repository's research tree rather than the store: no ledger row records its md5, so the md5 is measured at build and the file's last commit is recorded beside it; nothing in it is edited for the site",
     "tree": {
      "path": "research/paper/pirm/PAPER.md",
-     "commit": "60fbe798"
+     "commit": "60fbe798c"
     },
     "pdf": {
      "file": "papers/pirm/INDEX-AND-LEDGER-OF-POSITIVE-GEOMETRIES.pdf",
      "bytes": 421480,
      "md5": "cc3e886286183e5ae2c74a65486525e7",
-     "commit": "60fbe798",
+     "commit": "60fbe798c",
      "witness": {
       "status": "ok-adopted",
       "md5": "cc3e886286183e5ae2c74a65486525e7",
@@ -1199,6 +1545,50 @@ window.__mi = window.__mi || {}; window.__mi.index = {
     "figures_ok": true,
     "arxiv": 19,
     "doi": 0
+   },
+   {
+    "slug": "vaidya",
+    "title": "Five-Dimensional Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes",
+    "subtitle": "Matthew Lach · Independent Researcher · December 2026",
+    "author": "Lach, M.",
+    "held": true,
+    "page": "papers/vaidya/index.html",
+    "bytes": 10694489,
+    "md5": "96a1e9c62942a99133e51a1fbe7c604c",
+    "md5_recorded": null,
+    "words": 1854090,
+    "note": "the reader's edition as assembled, from the repository's research tree: no ledger row records its md5, so the md5 is measured at build and the file's last commit is recorded beside it; its text is rendered by the edition's own renderer and nothing in it is edited for the site",
+    "tree": {
+     "path": "research/paper/reader/PAPER.md",
+     "commit": "b116d1418"
+    },
+    "pdf": {
+     "file": "papers/vaidya/FIVE-DIMENSIONAL-VAIDYA-READERS-EDITION.pdf",
+     "bytes": 20143726,
+     "md5": "882a35b269c528babb05eb11e981a4b0",
+     "commit": "b116d1418",
+     "release": "the repository's render, at the commit that last changed it; no released copy is held, so none is held against it"
+    },
+    "pdf_note": null,
+    "masked": [],
+    "headings": 3,
+    "figures": 0,
+    "figures_ok": true,
+    "arxiv": 55,
+    "doi": 75,
+    "contents": 73,
+    "edition": {
+     "renderer": "research/paper/reader/render/build_html.py",
+     "renderer_md5": "59a680662da93c7b811810ecb77a20c8",
+     "renderer_commit": "caa9df7de",
+     "pandoc": "3.1.3",
+     "parts": 12,
+     "chapters": 58,
+     "appendices": 2,
+     "references": 1,
+     "protocol": "data/papers/vaidya/<id>.js sets window.__mi.chapter[\"vaidya/<id>\"], loaded when a reader opens that chapter",
+     "note": "rendered by the edition's own renderer, one piece of the source at a time: the front matter, then each chapter, appendix and the references, a Part's heading with the chapter it opens; the PDF is rendered from the same source by the same renderer"
+    }
    }
   ]
  },
@@ -1213,8 +1603,8 @@ window.__mi = window.__mi || {}; window.__mi.index = {
   },
   {
    "file": "data/papers.js",
-   "bytes": 1568307,
-   "md5": "7069fcfe1f30370e91c95100436d706a",
+   "bytes": 1604991,
+   "md5": "4261e797e862cc09c738112c22209f7e",
    "what": "the released papers, rendered"
   },
   {
@@ -1227,79 +1617,89 @@ window.__mi = window.__mi || {}; window.__mi.index = {
    "file": "data/papers/closure-law/01-closure-law.pdf",
    "bytes": 362493,
    "md5": "efda0adb9dc02584ae3bb5f43dc23db4",
-   "what": "The Closure Law of a Finite Index, as a PDF; md5 measured at build, commit 049b3590; byte-identical to the copy the author released to the witness folder"
+   "what": "The Closure Law of a Finite Index, as a PDF; md5 measured at build, commit 049b3590a; byte-identical to the copy the author released to the witness folder"
   },
   {
    "file": "data/papers/lattice/02-lambda.pdf",
    "bytes": 809787,
    "md5": "75533f2246e75ef436a7e971e35c0307",
-   "what": "The Lattice of Subshell Transitions, as a PDF; md5 measured at build, commit 049b3590; byte-identical to the copy the author released to the witness folder"
+   "what": "The Lattice of Subshell Transitions, as a PDF; md5 measured at build, commit 049b3590a; byte-identical to the copy the author released to the witness folder"
   },
   {
    "file": "data/papers/bracket/03-bracket.pdf",
    "bytes": 506621,
    "md5": "ac4557a4763ba1ba1a1f42fdc0b317ba",
-   "what": "The Bracket: a Guarantee on Rydberg Levels, and What It Costs, as a PDF; md5 measured at build, commit 2ab58bbb; byte-identical to the copy the author released to the witness folder"
+   "what": "The Bracket: a Guarantee on Rydberg Levels, and What It Costs, as a PDF; md5 measured at build, commit 2ab58bbbd; byte-identical to the copy the author released to the witness folder"
   },
   {
    "file": "data/papers/polarisation-ratio/04-seaton.pdf",
    "bytes": 365197,
    "md5": "a1f1352e8f8a11dee2d2734ee8d9b62e",
-   "what": "The Domain of the Polarisation Ratio δ₂/δ₀ = −ℓ(ℓ+1)/3: a Necessary Condition from the Core Configuration, Tested on Thirteen Rydberg Series, as a PDF; md5 measured at build, commit 2ab58bbb; byte-identical to the copy the author released to the witness folder"
+   "what": "The Domain of the Polarisation Ratio δ₂/δ₀ = −ℓ(ℓ+1)/3: a Necessary Condition from the Core Configuration, Tested on Thirteen Rydberg Series, as a PDF; md5 measured at build, commit 2ab58bbbd; byte-identical to the copy the author released to the witness folder"
   },
   {
    "file": "data/papers/tower/05-tower.pdf",
    "bytes": 606017,
    "md5": "b1fca4f6be8027b4da414dba7a94fd17",
-   "what": "The Tower over Λ: from Eight Coordinates to Thirteen, as a PDF; md5 measured at build, commit 049b3590; byte-identical to the copy the author released to the witness folder"
+   "what": "The Tower over Λ: from Eight Coordinates to Thirteen, as a PDF; md5 measured at build, commit 049b3590a; byte-identical to the copy the author released to the witness folder"
   },
   {
    "file": "data/papers/order-recovery/06-order-recovery.pdf",
    "bytes": 527483,
    "md5": "9f65e141cab5d77b75080870d9c96156",
-   "what": "Order Recovery and the Reorderability Law, as a PDF; md5 measured at build, commit 049b3590; byte-identical to the copy the author released to the witness folder"
+   "what": "Order Recovery and the Reorderability Law, as a PDF; md5 measured at build, commit 049b3590a; byte-identical to the copy the author released to the witness folder"
   },
   {
    "file": "data/papers/parent-term-wall/07-wall-janet.pdf",
    "bytes": 540996,
    "md5": "7d9da28b922f3cb88acbc55fb7aa35f4",
-   "what": "The Parent-Term Wall and the Cost of a Drawn Coordinate, as a PDF; md5 measured at build, commit 2ab58bbb; byte-identical to the copy the author released to the witness folder"
+   "what": "The Parent-Term Wall and the Cost of a Drawn Coordinate, as a PDF; md5 measured at build, commit 2ab58bbbd; byte-identical to the copy the author released to the witness folder"
   },
   {
    "file": "data/papers/chemical-index/08-chemical-index.pdf",
    "bytes": 426155,
    "md5": "465d6c0eab3e4e5bb06acf9c01f7bd53",
-   "what": "Closing the Chemical Properties: a Classification Index for the Elements, as a PDF; md5 measured at build, commit 60ceaf59; byte-identical to the copy the author released to the witness folder"
+   "what": "Closing the Chemical Properties: a Classification Index for the Elements, as a PDF; md5 measured at build, commit 60ceaf592; byte-identical to the copy the author released to the witness folder"
   },
   {
    "file": "data/papers/occupation-law/09-occupation-hull.pdf",
    "bytes": 354736,
    "md5": "9d86f90ee094e01c61d6c23f1300e967",
-   "what": "An Occupation Law as a Lower Convex Hull, as a PDF; md5 measured at build, commit 60ceaf59; byte-identical to the copy the author released to the witness folder"
+   "what": "An Occupation Law as a Lower Convex Hull, as a PDF; md5 measured at build, commit 60ceaf592; byte-identical to the copy the author released to the witness folder"
   },
   {
    "file": "data/papers/closure-beyond/10-beyond-the-atom.pdf",
    "bytes": 535900,
    "md5": "cacbcbb131c57a7f029a833f2473e6a7",
-   "what": "Closure beyond the Atom: the Defect of an Index, Its Zeros by Theorem, and the Electromagnetic Quotient, as a PDF; md5 measured at build, commit 60ceaf59; byte-identical to the copy the author released to the witness folder"
+   "what": "Closure beyond the Atom: the Defect of an Index, Its Zeros by Theorem, and the Electromagnetic Quotient, as a PDF; md5 measured at build, commit 60ceaf592; byte-identical to the copy the author released to the witness folder"
   },
   {
    "file": "data/papers/everything-is-relative/EVERYTHING-IS-RELATIVE.pdf",
    "bytes": 182149,
    "md5": "b559a0c99193bef851c5f29d465f715f",
-   "what": "Everything Is Relative, as a PDF; md5 measured at build, commit 6764ffaa; byte-identical to the copy the author released to the witness folder"
+   "what": "Everything Is Relative, as a PDF; md5 measured at build, commit 6764ffaad; byte-identical to the copy the author released to the witness folder"
   },
   {
    "file": "data/papers/constants/HIERARCHY-OF-THE-26-CONSTANTS.pdf",
    "bytes": 423454,
    "md5": "6633fc16144de1f00a02bad5698b8dd3",
-   "what": "Dynamical and Law-Deduced Hierarchy of the 26 Dimensionless Fundamental Constants: Dual-Basis Closure, RG Evolution, and UV Consistency Bounds, as a PDF; md5 measured at build, commit 5e50643d; byte-identical to the copy the author released to the witness folder"
+   "what": "Dynamical and Law-Deduced Hierarchy of the 26 Dimensionless Fundamental Constants: Dual-Basis Closure, RG Evolution, and UV Consistency Bounds, as a PDF; md5 measured at build, commit 5e50643dc; byte-identical to the copy the author released to the witness folder"
   },
   {
    "file": "data/papers/pirm/INDEX-AND-LEDGER-OF-POSITIVE-GEOMETRIES.pdf",
    "bytes": 421480,
    "md5": "cc3e886286183e5ae2c74a65486525e7",
-   "what": "A Structural Index and Consistency Ledger of Positive Geometries: Eight Families, Four Checks, Sixteen Graded Pairings, as a PDF; md5 measured at build, commit 60fbe798; byte-identical to the copy the author released to the witness folder"
+   "what": "A Structural Index and Consistency Ledger of Positive Geometries: Eight Families, Four Checks, Sixteen Graded Pairings, as a PDF; md5 measured at build, commit 60fbe798c; byte-identical to the copy the author released to the witness folder"
+  },
+  {
+   "file": "data/papers/vaidya/FIVE-DIMENSIONAL-VAIDYA-READERS-EDITION.pdf",
+   "bytes": 20143726,
+   "md5": "882a35b269c528babb05eb11e981a4b0",
+   "what": "Five-Dimensional Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes, as a PDF; md5 measured at build, commit b116d1418; the repository's render at the commit that last changed it, no released copy held against it"
+  },
+  {
+   "file": "data/papers/vaidya/<id>.js",
+   "what": "Five-Dimensional Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes, one file per chapter, appendix and the references (61), each loaded when a reader opens it; md5 per file in its record's contents"
   },
   {
    "file": "data/particles.js",

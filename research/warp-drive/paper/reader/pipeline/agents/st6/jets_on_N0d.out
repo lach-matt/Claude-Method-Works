@@ -1,0 +1,16 @@
+Ric_uv on N0: 262 terms; 137 contain a first v-jet of R,P,Q,W (or its tangential derivative); second v-jets: []
+   x-derivatives of first v-jets (R,P,Q,W): []
+   number of terms quadratic in transverse jets: 0
+   shift jets present: ['b_v', 'b_vx']
+Ric_11 on N0: 281 terms; 112 contain a first v-jet of R,P,Q,W (or its tangential derivative); second v-jets: []
+   x-derivatives of first v-jets (R,P,Q,W): []
+   number of terms quadratic in transverse jets: 0
+   shift jets present: ['b_v']
+Ric_22 on N0: 281 terms; 112 contain a first v-jet of R,P,Q,W (or its tangential derivative); second v-jets: []
+   x-derivatives of first v-jets (R,P,Q,W): []
+   number of terms quadratic in transverse jets: 0
+   shift jets present: ['b_v']
+Ric_xx on N0: 431 terms; 207 contain a first v-jet of R,P,Q,W (or its tangential derivative); second v-jets: []
+   x-derivatives of first v-jets (R,P,Q,W): []
+   number of terms quadratic in transverse jets: 0
+   shift jets present: ['b_v', 'b_vx']

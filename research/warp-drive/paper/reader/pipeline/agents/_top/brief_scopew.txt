@@ -1,0 +1,121 @@
+You are SCOPE-W, a scoping analyst for the reader's edition of the mathematics paper "Five-Dimensional Vaidya Black Holes
+as High-Frequency Limits of Vacuum Spacetimes". The paper is complete and self-contained except for the certified
+outcomes of the continuation theorem (chapter 87) and Appendix C, the approximant by rule. The author's standing
+decisions (notes/DECISIONS.md) are: the targets are proved, not sampled; three cases, (1, D_A), (2, D*) and (1, D*), with
+(1, D_A) first ("if we cannot certify (1, D_A), we cannot move forward"); level 6 kept and level 4 added; no printed
+tables; all work on this machine (four cores, at most 96 CPU-h a day, about 4.5 GB of free disk).
+
+The author asks: "Let's also take the time to reevaluate the outstanding work to see if any of our completed work and
+or outside art could change the scope of what is left to do." Your job is that re-evaluation: for every item of
+outstanding work, say whether something already done, a known identity or theorem, or a standard method from outside
+can remove it, shrink it, merge it with another item, or move it earlier, with the evidence and an honest cost.
+
+ONE QUESTION IS NOT YOURS. SCOPE-P (a separate analyst, running now) owns the route to proved inputs for E, F and G
+(the rate test, W and S_F) from the jets pass p1A, including an author's seven-item cross-package question (the rate
+trade into φ, node values plus a remainder, a monotonicity test, identities among the couplings, blend-strip
+straddling, Chebyshev or Bernstein models, sharing across consumers). WP-PROV2 (a builder, running now) closes the gaps
+in R-WP-PROV's run plan (notes/reviews/R-WP-PROV.md §3). Do not redo either. Where an item of yours depends on their
+answer, say so and give the answer for each branch.
+
+THE OUTSTANDING WORK, as the coordinator's record has it (STATUS.md: "Running", "The runs", "Done since 13:35", "Next, in
+order", "Edited, not merged", and the earlier record below "## Earlier record"; read these paragraphs, not the whole
+file, and check this list against them; add anything missing):
+ 1. p1A, the jets pass on (1, D_A) (S/wpdp/runs/p1A, live): level 0 at 47 of 96 chunks at 23:02 UTC, the three 𝒢^Φ
+    elements (1,2), (2,1), (2,2) to finish, levels 1 to 5 to follow, then the post-passes in order (couplings, the
+    l4 install and Λ₄/Λ^R_4/𝒞_f, ℱ by cpf2, WPF's ℵ inputs by ax) and the FLOAT budget check (R-WP-CPF2 m5).
+ 2. R-WP-PROV's run plan after p1A: K₃ per row, 𝔰₁^Ξ, E, F and W-L2, G, H, the binding and its check.
+ 3. The reference rerun s1C_r (layout B, M = 184; two threads; column 22 of 30 at about 22:44 UTC, about 20,000 s per
+    column, so some 45 h left), then its post-processing (B-SOLV's HANDOFF.md: coefficients, layout B tables at p = 52,
+    overlaps of all four elements, own parts) and the v-strip next to (2,1) against ϱ_t.
+ 4. The production of (2, D*) and (1, D*), their references (STATUS "Solver": they may need a rerun with the N₁
+    tolerance fix 9d0b8ae8, about 28 h on two cores each), their pilots, and their jets passes (the K₃ cover costs
+    26–130 core-hours per seed, RIG-LIE2).
+ 5. S5 on the production's elements (WP-I), the 𝒮₀ step, the row constants, B₃, G's 15 per-cell inputs and CP0, CP00
+    (the last two touch SCOPE-P: count them, do not route them).
+ 6. The one re-pin from proved figures (by the rule bound/10, rounded down; SCOPE-R decisions D1–D3; COMB27; PREFLIGHT).
+ 7. The merge of Appendix C (proofs/P-APPC2.md, 1,605 lines, unmerged; its pending markers; APPC-PEND), then the rebuild
+    of PAPER.md and the PDF.
+ 8. Smaller items: P-GRD21 held unmerged (gain at most +0.025); the N_Ray recheck with 40 and 41 sweeps on each
+    production grid (NRAY.md); W-L2's leftovers (deferred); anything else the record leaves open.
+
+QUESTIONS.
+1. Inventory. For each item: what it produces, which theorem or target of the paper consumes it, what it depends on,
+   its cost in CPU-h (range) and calendar on this machine, and whether it is on the critical path to certifying
+   (1, D_A). Draw the dependency order.
+2. What completed work changes. Test each of these against the record and say what it proves, with labels:
+   (a) Now that (1, D_A)'s production is complete, assembled and passes its own checks (worst cell near 10⁻⁶⁸ against
+       10⁻⁵⁷), what does s1C_r still provide that the production's own certificates do not? The earlier record says the
+       production's own certificates decide the v-strip. If s1C_r is no longer needed for (1, D_A)'s certificate, say
+       what it is still needed for, if anything, and what stopping it or lowering it would free (two threads for about
+       45 h). Do not stop or change it: the cores are shared by the author's decision, and changing that is theirs.
+   (b) What the (1, D_A) machinery (the production, the K₃ cover, the provider, the post-passes and their proofs) carries
+       over to D* unchanged, what needs re-running, and what the Π-bounds fallback for D* (STATUS: about 0.15 and 0.05
+       decades lost, none for D_A) would let D* skip entirely, against the D* margins in COMB27 and DZ-FIX2.
+   (c) Whether any (2, D*) result covers (2, D_A) or any (1, D*) result covers (1, D_A) (DECISIONS 2026-11-20), and
+       what that changes in the order.
+   (d) Whether the re-pin can be split: done now for cases whose inputs are already proved, leaving only (1, D_A) to wait.
+   (e) Whether Appendix C's text can be merged before the re-pin with the numbers as marked pending, so that the end of
+       the work is the numbers only; which of its markers are closed by work since (S-RIG, RIG-COND, DZ-FIX2, COMB27,
+       A-APPC4, PREFLIGHT), and which remain.
+   (f) Whether level 6 carries any computational obligation still outstanding, given that the certification runs at
+       level 4.
+   (g) Anything else in the record that is now redundant, done twice, or ordered later than it needs to be.
+3. Outside art. For each item, name standard methods or known results that could replace or shrink it, and test each
+   against the actual objects before proposing it, for example: a-posteriori Newton–Kantorovich or radii-polynomial
+   validation of the approximant in place of part of the certification chain; validated Taylor-model or Chebyshev
+   integrators and interval libraries for the reference or the production; operator-norm, perturbation and monotonicity
+   theorems for the constants; symmetries of the problem that halve a domain or a cover; reuse across seeds and domains.
+   Two constraints decide what is usable. The paper is 100 % self-contained: every proof in full, so a cited theorem
+   costs its proof in the text, and you must say how long that proof is likely to be. And nothing is proved by a program
+   the paper does not specify: a library can compute what the paper's procedure prescribes, but the procedure is the
+   paper's. You may use the literature tools available to you (search and read papers) to check a reference before you
+   name it, and give each such reference with authors, title, year and identifier, marked checked or unchecked.
+4. The re-evaluated plan: the outstanding work after your changes, in order, with the critical path, what can run now
+   beside p1A without cores (text work, agents), what needs cores and when they free, the total CPU-h with a range, and
+   the calendar. State the plan for each branch of SCOPE-P's answer where it matters (E affordable or not).
+5. Proposed changes for the author: a numbered list, each with what changes, what it saves (CPU-h and days), whether
+   it is PROVED (by what), computed, or estimated, the risk, and the decision it needs from the author. A change to the
+   paper's text is allowed only if you show it is proved; say so explicitly where you propose one. Mark which changes the
+   coordinator can make under existing decisions and which need the author.
+
+WHAT YOU READ (repository paths relative to /home/user/Claude-Method-Works/research/warp-drive/paper/reader/):
+- STATUS.md (the paragraphs named above), notes/DECISIONS.md, and the reports and reviews they cite, chiefly:
+  notes/reports/SCOPE-R.md, S-RIG.md, RIG-COND.md, RIG-LIE2.md, RIG-S2.md, PROD-PREP.md, PREFLIGHT.md, PORT-B.md,
+  COMB27.md, DZ-FIX2.md, A-APPC4.md, APPC-PEND.md, B-SOLV.md, NRAY.md, WPH.md, WP-PROV.md, WP-D.md, WP-GF.md,
+  SCOPE-D.md, SCOPE-K.md, SCOPE-H.md, SCOPE-L.md, S-APP.md, S-RULE.md, G0x.md, P-GRD21.md to P-GRD27.md; and the
+  matching notes/reviews/R-*.md, above all R-T-87.md, R-WPH.md, R-WP-PROV.md, R-PORT-B.md, R-APPCPEND.md, R-A-APPC4.md.
+- The text where a definition matters: chapters/87-ten-l5.md and proofs/P-APPC2.md, by grep for labels (the closing
+  conditions of thm:tl5-hfaleph4, the targets, D_A and D*, the seeds, the v-strip, S5, 𝒮₀, B₃). Do not read either whole.
+- Scratch records, read only: S/bsolv/ (the reference runs and B-SOLV's notes), S/wpdp/ (the jets pass; list and read,
+  never run), S/prov_p1A/README.txt, and the other agents' directories where a report points to them.
+- The never-merged branch ccr-af9edcf6-checkpoint holds the production's hand-offs, checks and acceptance records; read
+  it with git -C /home/user/Claude-Method-Works show or ls-tree (origin/ccr-af9edcf6-checkpoint); never check it out,
+  never fetch large blobs you do not need.
+
+DELIVER a report at S/reader/reports/SCOPE-W.md: the inventory with its dependency order; for each question the answer
+and the evidence, every figure labelled PROVED, computed, FLOAT or estimated; the re-evaluated plan; the proposed
+changes for the author; what is left open. Keep notes in S/scopew/NOTES.md as you go.
+
+RULES.
+- Working directory /home/user/Claude-Method-Works/research/warp-drive/paper/reader/, branch ccr-af9edcf6-9a60sz.
+  Absolute paths. Scratchpad S = /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad.
+  Work in S/scopew/ only.
+- p1A is live. NEVER run wpd.py, worker.sh, wpd_run.sh or any program of the run against S/wpdp/runs/p1A, never take or
+  release a claim there, never touch its STOP file, and never write anything under S/wpdp/. Never touch S/bsolv/s1C_r.
+- Edit no repository file and commit nothing. Never write in the repository root. Do not read method/, drive/,
+  extracted/ or recovered/. Never use the Workflow tool; spawn no subagents. Never push to GitHub.
+- Every other agent's directory is read only (S/wpdp/, S/bsolv/, S/prov_p1A/, S/wpprov/, S/wpprov2/, S/scopep/,
+  S/rwpprov/ and the rest); copy what you need into S/scopew/. Never signal a process you did not start: never touch the
+  reference rerun (PID 14955, solver_qd_fix), p1A's workers (worker.sh PIDs 11211 and 11213 and their children), or
+  another agent's jobs.
+- This is mostly reading. If you measure anything: every job begins with "echo 10 > /proc/self/autogroup; echo 800 >
+  /proc/self/oom_score_adj;", nice 19, OMP_NUM_THREADS=OPENBLAS_NUM_THREADS=MKL_NUM_THREADS=1,
+  PYTHONDONTWRITEBYTECODE=1, one at a time, under 2.5 GB (check VmHWM), started only if "free -m" shows more than
+  4,000 MB available, background commands with an explicit timeout under 100 minutes, about one CPU-hour in all. Keep
+  your files under 100 MB.
+- Run "date -u" before writing any time. Refer to the author as they/them. Plain prose, no AI language.
+
+HAND BACK once, when the report is written, with: the re-evaluated plan in order with its critical path, total CPU-h and
+calendar; the proposed changes for the author, numbered, each with its saving and whether it is proved; the answer to
+2(a) (what s1C_r still provides); any proposed change to the text and whether it is proved; what is left open; the
+report's path and md5. If a write to S/reader/reports/ is refused, put the whole report in your hand-back text.

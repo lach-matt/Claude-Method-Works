@@ -1,0 +1,16 @@
+[s1] geometry, extras, growth 24 s
+[s1] cached rates: 172
+[s1] u* -2.00 E faces 9 s: kappa {'point_seed_max': 1.161, 'point_seed_med': 1.008, 'face_seed_max': 1.648, 'face_seed_med': 1.131, 'face_opt_CS_max': 1.628, 'face_opt_CS_med': 1.13, 'face_opt_pure_max': 1.635, 'face_opt_pure_med': 1.132, 'face4_max': 1.628, 'face4_med': 1.246, 'edges': 0, 'merged_w4v4_max': 6.043, 'E_w4v4_max': 0.281, 'merged_w4v4_med': 5.118, 'E_w4v4_med': 0.025, 'CS_ratio': -3.625, 'C00_ratio': -4.067}
+[p20] conv theta 0: dominated 1.0000; log10 fo/f2o med -0.942 min -1.200 max -0.381; fi/f2i med -0.739 min -0.849 max -0.582
+[s1] u* -2.00: cap per unit vartheta: Sigma_1 1.034e-02 Sigma_2 1.966e-03; c_* kappa/2 1.89e-03; 12 pairs
+[G0u] A1 True A0 True B1 True B0 True W1 reb W0 reb U1RF True GEN False SFS 1 KAP 1/1 exact False/False
+[s1] u* -2.00 N 6: C1^z/C1^x at x 0.05: -1.34 -1.33 -1.32; share_k 0.94 0.93 0.93; ell 3.99 3.87 3.80; k1z 2.450 2.363 2.310
+[s1] u* -2.00 N 6: E constants 38 s
+[s1] u* -2.00 N 6: G0r brackets 9 s
+[s1] u* -2.00 N 6: G0r C_S^f, C_S^h 8 s: mu 3e-05 t 0.03 rho 1.222 f -0.49 h -0.40; mu 1e-05 t 0.01 rho 1.257 f -0.63 h -0.53; mu 3e-06 t 0.003 rho 1.282 f -0.77 h -0.66;
+[s1] u* -2.00 N 6 mu 3e-05: rays + LPs 10 s
+[s1] u* -2.00 N 6 mu 3e-05: rule best so far -28.80 (f -28.80 rho -23.39) th 1 t2 0.03 sb 0.0001 mu 3e-05 split 0.999 x 0.156
+[s1] u* -2.00 N 6 mu 1e-05: rays + LPs 11 s
+[s1] u* -2.00 N 6 mu 1e-05: rule best so far -28.20 (f -28.20 rho -24.58) th 1 t2 0.03 sb 0.0001 mu 1e-05 split 0.999 x 0.156
+[s1] u* -2.00 N 6 mu 3e-06: rays + LPs 10 s
+[s1] u* -2.00 N 6 mu 3e-06: rule best so far -28.20 (f -28.20 rho -24.58) th 1 t2 0.03 sb 0.0001 mu 1e-05 split 0.999 x 0.156

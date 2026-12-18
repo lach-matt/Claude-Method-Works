@@ -1,0 +1,868 @@
+=== variant def: {}
+build restored from /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wdec/out/build_s1_A_base.pkl (24921 cover cells)
+built and switched: 24921 cover cells, cpu 0s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 1369938890830.4402, "entry_Pi1L2": 1370098322338.9656}
+query level 1: {"level": 1, "cells": 624, "infinite": 0, "entry_txtPi1L2": 989441099846.1925, "entry_Pi1L2": 989556249571.6301}
+query level 2: {"level": 2, "cells": 736, "infinite": 0, "entry_txtPi1L2": 896442695274.0564, "entry_Pi1L2": 896547021979.5543}
+query level 3: {"level": 3, "cells": 848, "infinite": 0, "entry_txtPi1L2": 848199420542.1501, "entry_Pi1L2": 848298132765.0474}
+DONE def log10W 11.928498 (record 11.297089, +0.6314; WP-F +0.0000) levels 4 cpu 3s (query 3s) wall 15s VmHWM 420 MB; at_W {"CSf3": 0.0030449115714230486, "CSh3_g1": 0.0038311570884927873, "C1L2": 0.0032680969674242885, "C1G_Pi1L2": 0.005282604926933734, "krec_Pi1L2": 0.005500175245170676, "entry_txtPi1L2": 0.005564523918286591}
+=== variant q: {"QTOP": 32, "QMAX": 14, "QTOL": 0.002}
+build restored from /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wdec/out/build_s1_A_base.pkl (24921 cover cells)
+built and switched: 24921 cover cells, cpu 0s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 1369938890830.4402, "entry_Pi1L2": 1370098322338.9656}
+query level 1: {"level": 1, "cells": 736, "infinite": 0, "entry_txtPi1L2": 989441099846.1925, "entry_Pi1L2": 989556249571.6301}
+query level 2: {"level": 2, "cells": 960, "infinite": 0, "entry_txtPi1L2": 863507438497.4543, "entry_Pi1L2": 863607932245.361}
+query level 3: {"level": 3, "cells": 1168, "infinite": 0, "entry_txtPi1L2": 797287974560.1643, "entry_Pi1L2": 797380761782.5463}
+query level 4: {"level": 4, "cells": 1380, "infinite": 0, "entry_txtPi1L2": 776812262658.7308, "entry_Pi1L2": 776902666947.3494}
+query level 5: {"level": 5, "cells": 1570, "infinite": 0, "entry_txtPi1L2": 767028659997.0767, "entry_Pi1L2": 767117925684.1552}
+query level 6: {"level": 6, "cells": 1744, "infinite": 0, "entry_txtPi1L2": 759491639296.0149, "entry_Pi1L2": 759580027835.5151}
+query level 7: {"level": 7, "cells": 1908, "infinite": 0, "entry_txtPi1L2": 753754336638.0099, "entry_Pi1L2": 753842057478.5175}
+query level 8: {"level": 8, "cells": 2078, "infinite": 0, "entry_txtPi1L2": 749668420328.9325, "entry_Pi1L2": 749755665656.4042}
+query level 9: {"level": 9, "cells": 2232, "infinite": 0, "entry_txtPi1L2": 746588100364.448, "entry_Pi1L2": 746674987208.7334}
+query level 10: {"level": 10, "cells": 2406, "infinite": 0, "entry_txtPi1L2": 744835626301.708, "entry_Pi1L2": 744922309195.5942}
+query level 11: {"level": 11, "cells": 2560, "infinite": 0, "entry_txtPi1L2": 743202609841.1753, "entry_Pi1L2": 743289102686.9656}
+DONE q log10W 11.871107 (record 11.297089, +0.5740; WP-F -0.0574) levels 12 cpu 5s (query 5s) wall 30s VmHWM 420 MB; at_W {"CSf3": 0.002633578098336606, "CSh3_g1": 0.0033136106461135136, "C1L2": 0.0028707480273780007, "C1G_Pi1L2": 0.0046043159892307835, "krec_Pi1L2": 0.004795416736226091, "entry_txtPi1L2": 0.0048515201675276565}
+=== variant o2: {"QTOP": 32, "QMAX": 14, "QTOL": 0.002, "O2": "cov"}
+build restored from /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wdec/out/build_s1_A_base.pkl (24921 cover cells)
+O2 cov: 9817 of 24921 cover cells inside a source cell (9817 sources); on them frak z' median -0.225 dec, r_sharp median -1.192 dec below the table; 12s
+built and switched: 24921 cover cells, cpu 3s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 1009789252941.6183, "entry_Pi1L2": 1009906770755.7096}
+query level 1: {"level": 1, "cells": 736, "infinite": 0, "entry_txtPi1L2": 649022352016.887, "entry_Pi1L2": 649097884300.3641}
+query level 2: {"level": 2, "cells": 960, "infinite": 0, "entry_txtPi1L2": 613911019558.8517, "entry_Pi1L2": 613982465636.1941}
+query level 3: {"level": 3, "cells": 1168, "infinite": 0, "entry_txtPi1L2": 601268921034.4567, "entry_Pi1L2": 601338895842.6409}
+query level 4: {"level": 4, "cells": 1344, "infinite": 0, "entry_txtPi1L2": 580812974050.2451, "entry_Pi1L2": 580880568224.8785}
+query level 5: {"level": 5, "cells": 1484, "infinite": 0, "entry_txtPi1L2": 563991218060.6034, "entry_Pi1L2": 564056854543.5824}
+query level 6: {"level": 6, "cells": 1672, "infinite": 0, "entry_txtPi1L2": 555458667730.778, "entry_Pi1L2": 555523311207.8794}
+query level 7: {"level": 7, "cells": 1864, "infinite": 0, "entry_txtPi1L2": 553527011724.1954, "entry_Pi1L2": 553591430397.962}
+query level 8: {"level": 8, "cells": 2036, "infinite": 0, "entry_txtPi1L2": 552136902180.9077, "entry_Pi1L2": 552201159075.7345}
+query level 9: {"level": 9, "cells": 2192, "infinite": 0, "entry_txtPi1L2": 550133983174.8822, "entry_Pi1L2": 550198006972.8893}
+query level 10: {"level": 10, "cells": 2372, "infinite": 0, "entry_txtPi1L2": 547458277320.815, "entry_Pi1L2": 547521989724.04126}
+query level 11: {"level": 11, "cells": 2592, "infinite": 0, "entry_txtPi1L2": 540555230685.8906, "entry_Pi1L2": 540618139722.52454}
+query level 12: {"level": 12, "cells": 2780, "infinite": 0, "entry_txtPi1L2": 524381534201.5427, "entry_Pi1L2": 524442560966.7511}
+query level 13: {"level": 13, "cells": 2970, "infinite": 0, "entry_txtPi1L2": 520897173692.4674, "entry_Pi1L2": 520957794952.8347}
+query level 14: {"level": 14, "cells": 3164, "infinite": 0, "entry_txtPi1L2": 519682746067.1989, "entry_Pi1L2": 519743225994.2341}
+DONE o2 log10W 11.715738 (record 11.297089, +0.4186; WP-F -0.2128) levels 15 cpu 8s (query 5s) wall 48s VmHWM 432 MB; at_W {"CSf3": 0.0029140709118797106, "CSh3_g1": 0.0036665312501016054, "C1L2": 0.002178830625947936, "C1G_Pi1L2": 0.003232021192677213, "krec_Pi1L2": 0.0033741010284755652, "entry_txtPi1L2": 0.0037094274143809596}
+=== variant o2s1: {"SEL1": "own", "QTOP": 32, "QMAX": 14, "QTOL": 0.002, "O2": "cov", "CANDS": "fine"}
+build restored from /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wdec/out/build_s1_A_base.pkl (24921 cover cells)
+O2 cov: 9817 of 24921 cover cells inside a source cell (9817 sources); on them frak z' median -0.225 dec, r_sharp median -1.192 dec below the table; 13s
+CANDS fine: 2374 candidate forms (PORT-B 169)
+SEL1 own: 58 first-order forms selected among 2374 (zeroth order keeps 11); 539s
+built and switched: 24921 cover cells, cpu 100s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 800017156183.0677, "entry_Pi1L2": 800110261023.6632}
+query level 1: {"level": 1, "cells": 736, "infinite": 0, "entry_txtPi1L2": 628499346222.0116, "entry_Pi1L2": 628572490067.7305}
+query level 2: {"level": 2, "cells": 960, "infinite": 0, "entry_txtPi1L2": 613911019558.8517, "entry_Pi1L2": 613982465636.1941}
+query level 3: {"level": 3, "cells": 1168, "infinite": 0, "entry_txtPi1L2": 591809902700.2249, "entry_Pi1L2": 591878776681.5237}
+query level 4: {"level": 4, "cells": 1304, "infinite": 0, "entry_txtPi1L2": 577750156955.1464, "entry_Pi1L2": 577817394683.552}
+query level 5: {"level": 5, "cells": 1484, "infinite": 0, "entry_txtPi1L2": 563991218060.6034, "entry_Pi1L2": 564056854543.5824}
+query level 6: {"level": 6, "cells": 1672, "infinite": 0, "entry_txtPi1L2": 555265312064.7146, "entry_Pi1L2": 555329933039.363}
+query level 7: {"level": 7, "cells": 1860, "infinite": 0, "entry_txtPi1L2": 553414040794.9523, "entry_Pi1L2": 553478446321.3254}
+query level 8: {"level": 8, "cells": 2028, "infinite": 0, "entry_txtPi1L2": 552039530033.2609, "entry_Pi1L2": 552103775596.0577}
+query level 9: {"level": 9, "cells": 2176, "infinite": 0, "entry_txtPi1L2": 549724746332.21155, "entry_Pi1L2": 549788722503.8263}
+query level 10: {"level": 10, "cells": 2372, "infinite": 0, "entry_txtPi1L2": 546984397485.3533, "entry_Pi1L2": 547048054739.129}
+query level 11: {"level": 11, "cells": 2566, "infinite": 0, "entry_txtPi1L2": 524381534201.5427, "entry_Pi1L2": 524442560966.7511}
+query level 12: {"level": 12, "cells": 2750, "infinite": 0, "entry_txtPi1L2": 521860510207.4565, "entry_Pi1L2": 521921243579.53534}
+query level 13: {"level": 13, "cells": 2944, "infinite": 0, "entry_txtPi1L2": 519868488674.7179, "entry_Pi1L2": 519928990218.2093}
+query level 14: {"level": 14, "cells": 3134, "infinite": 0, "entry_txtPi1L2": 519023401207.77094, "entry_Pi1L2": 519083804401.20404}
+DONE o2s1 log10W 11.715187 (record 11.297089, +0.4181; WP-F -0.2133) levels 15 cpu 105s (query 4s) wall 586s VmHWM 480 MB; at_W {"CSf3": 0.0029103736991277058, "CSh3_g1": 0.003661879357095764, "C1L2": 0.001530667701838034, "C1G_Pi1L2": 0.0022707696172129446, "krec_Pi1L2": 0.0023710428899308455, "entry_txtPi1L2": 0.0037047210970833347}
+=== variant o2s1s0: {"SEL1": "own", "SEL0": "pi1", "QTOP": 32, "QMAX": 14, "QTOL": 0.002, "O2": "cov", "CANDS": "fine"}
+build restored from /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wdec/out/build_s1_A_base.pkl (24921 cover cells)
+O2 cov: 9817 of 24921 cover cells inside a source cell (9817 sources); on them frak z' median -0.225 dec, r_sharp median -1.192 dec below the table; 12s
+CANDS fine: 2374 candidate forms (PORT-B 169)
+SEL0 pi1: 51 forms selected on If3/Ih3 among 2374; 493s
+SEL1 own: 58 first-order forms selected among 2374 (zeroth order keeps 51); 877s
+built and switched: 24921 cover cells, cpu 190s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 799987679391.6028, "entry_Pi1L2": 800080780801.7319}
+query level 1: {"level": 1, "cells": 736, "infinite": 0, "entry_txtPi1L2": 568369442887.2804, "entry_Pi1L2": 568435588901.7382}
+query level 2: {"level": 2, "cells": 960, "infinite": 0, "entry_txtPi1L2": 518002742582.42334, "entry_Pi1L2": 518063026993.0805}
+query level 3: {"level": 3, "cells": 1128, "infinite": 0, "entry_txtPi1L2": 508561746983.4282, "entry_Pi1L2": 508620932664.6601}
+query level 4: {"level": 4, "cells": 1202, "infinite": 0, "entry_txtPi1L2": 507976404198.0264, "entry_Pi1L2": 508035521757.91077}
+query level 5: {"level": 5, "cells": 1298, "infinite": 0, "entry_txtPi1L2": 507198434869.4599, "entry_Pi1L2": 507257461890.3979}
+DONE o2s1s0 log10W 11.705178 (record 11.297089, +0.4081; WP-F -0.2233) levels 6 cpu 192s (query 2s) wall 895s VmHWM 480 MB; at_W {"CSf3": 0.0025984236827779196, "CSh3_g1": 0.0032693787907048066, "C1L2": 0.0018282578514940851, "C1G_Pi1L2": 0.0028624802713618207, "krec_Pi1L2": 0.0029845529754606586, "entry_txtPi1L2": 0.003307628515071297}
+=== variant o2s1z1: {"SEL1": "own", "QTOP": 32, "QMAX": 14, "QTOL": 0.002, "O2": "cov", "CANDS": "fine", "ZETA1": "zeta1_ev_lJ.npz"}
+build restored from /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wdec/out/build_s1_A_base.pkl (24921 cover cells)
+O2 cov: 9817 of 24921 cover cells inside a source cell (9817 sources); on them frak z' median -0.225 dec, r_sharp median -1.192 dec below the table; 6s
+ZETA1 zeta1 ev_lJ: u1 = zeta1 x PORT-B rule; zeta1 on the cover cells in [0.4532, 0.8963], median spread zhi/zlo 1.0743
+CANDS fine: 2374 candidate forms (PORT-B 169)
+SEL1 own: 62 first-order forms selected among 2374 (zeroth order keeps 11); 381s
+built and switched: 24921 cover cells, cpu 97s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 926628614757.758, "entry_Pi1L2": 926736454456.9463}
+query level 1: {"level": 1, "cells": 736, "infinite": 0, "entry_txtPi1L2": 628499346222.0116, "entry_Pi1L2": 628572490067.7305}
+query level 2: {"level": 2, "cells": 960, "infinite": 0, "entry_txtPi1L2": 613911019558.8517, "entry_Pi1L2": 613982465636.1941}
+query level 3: {"level": 3, "cells": 1168, "infinite": 0, "entry_txtPi1L2": 591809902700.2249, "entry_Pi1L2": 591878776681.5237}
+query level 4: {"level": 4, "cells": 1304, "infinite": 0, "entry_txtPi1L2": 577750156955.1464, "entry_Pi1L2": 577817394683.552}
+query level 5: {"level": 5, "cells": 1484, "infinite": 0, "entry_txtPi1L2": 563991218060.6034, "entry_Pi1L2": 564056854543.5824}
+query level 6: {"level": 6, "cells": 1672, "infinite": 0, "entry_txtPi1L2": 555265312064.7146, "entry_Pi1L2": 555329933039.363}
+query level 7: {"level": 7, "cells": 1860, "infinite": 0, "entry_txtPi1L2": 553414040794.9523, "entry_Pi1L2": 553478446321.3254}
+query level 8: {"level": 8, "cells": 2028, "infinite": 0, "entry_txtPi1L2": 552039530033.2609, "entry_Pi1L2": 552103775596.0577}
+query level 9: {"level": 9, "cells": 2176, "infinite": 0, "entry_txtPi1L2": 549724746332.21155, "entry_Pi1L2": 549788722503.8263}
+query level 10: {"level": 10, "cells": 2372, "infinite": 0, "entry_txtPi1L2": 546984397485.3533, "entry_Pi1L2": 547048054739.129}
+query level 11: {"level": 11, "cells": 2566, "infinite": 0, "entry_txtPi1L2": 524381534201.5427, "entry_Pi1L2": 524442560966.7511}
+query level 12: {"level": 12, "cells": 2750, "infinite": 0, "entry_txtPi1L2": 521860510207.4565, "entry_Pi1L2": 521921243579.53534}
+query level 13: {"level": 13, "cells": 2944, "infinite": 0, "entry_txtPi1L2": 519868488674.7179, "entry_Pi1L2": 519928990218.2093}
+query level 14: {"level": 14, "cells": 3134, "infinite": 0, "entry_txtPi1L2": 519023401207.77094, "entry_Pi1L2": 519083804401.20404}
+DONE o2s1z1 log10W 11.715187 (record 11.297089, +0.4181; WP-F -0.2133) levels 15 cpu 102s (query 4s) wall 416s VmHWM 485 MB; at_W {"CSf3": 0.0029103736991277058, "CSh3_g1": 0.003661879357095764, "C1L2": 0.001418040744786284, "C1G_Pi1L2": 0.0021505381556278483, "krec_Pi1L2": 0.0022435473222389324, "entry_txtPi1L2": 0.0037047210970833347}
+=== variant z0: {"QTOP": 32, "QMAX": 14, "QTOL": 0.002, "ZETA0": "zeta0_t1e-06.npz", "YF": "1e-06"}
+zeroth-order choices: u0 = zeta0 x rule C (zeta0 t=1e-06), y0^h = 1e-06 mu^-2
+C_(E,0)(y)^2 in [1.452883874713e-04, 1.452886536785e-04], C_(E,0)(y^h)^2 in [2.562870488606e-04, 2.562873249265e-04] (y0 = 1.000000e+10, y1 = 1.000000e+05, y0h = 1.000000e+04); 0s
+cover: 16384 cells, jets + tier2 + terms 169s; If max 0.1391, Ih max 0.1256; branch B (f) on 100.0% of cells; u0 (upper) min/median/max 2.78/5.87/14.1
+face tables: 169 candidate forms x (f, h), 256 slabs x 128 thresholds, 25s; 12 forms selected
+  refine 0: 16384 cells, 2 hot pieces, 4 hot cells, best piece bound exp(4.6202); 0s
+  refine 1: 16412 cells, 2 hot pieces, 6 hot cells, best piece bound exp(4.5868); 2s
+  refine 2: 16454 cells, 2 hot pieces, 15 hot cells, best piece bound exp(4.5655); 4s
+  refine 3: 16545 cells, 2 hot pieces, 50 hot cells, best piece bound exp(4.5437); 7s
+  refine 4: 16875 cells, 2 hot pieces, 234 hot cells, best piece bound exp(4.5300); 11s
+  refine 5: 18443 cells, 2 hot pieces, 1139 hot cells, best piece bound exp(4.5228); 34s
+  refine 6: 26170 cells, 2 hot pieces, 6022 hot cells, best piece bound exp(4.5208); 118s
+  refined face tables: 26170 cover cells, 119s
+Pi face tables (C_1^Pi n = 1 and Gamma at u0): 26170 cover cells, s_u = 2, 290s; status FLOAT
+ported tables: 12 forms, s_u 2 (k_dir) / 2 (k_dir^Lambda in the u1 rule), Sigma^Pi proved on 100.0% (k_dir) / 100.0% (k_dir^Lambda) of 26170 cover cells; 12s
+build cached in /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wdec/out/build_s1_A_zeta0_t1e-06_yf1e-06.pkl
+built (new build zeta0_t1e-06_yf1e-06) and switched: 26170 cover cells, cpu 156s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 1403297588139.0132, "entry_Pi1L2": 1403460901884.5273}
+query level 1: {"level": 1, "cells": 736, "infinite": 0, "entry_txtPi1L2": 1001738932177.6893, "entry_Pi1L2": 1001855513107.0831}
+query level 2: {"level": 2, "cells": 960, "infinite": 0, "entry_txtPi1L2": 863405181053.6918, "entry_Pi1L2": 863505662901.0249}
+query level 3: {"level": 3, "cells": 1164, "infinite": 0, "entry_txtPi1L2": 800149492102.2325, "entry_Pi1L2": 800242612343.891}
+query level 4: {"level": 4, "cells": 1350, "infinite": 0, "entry_txtPi1L2": 782644487834.2837, "entry_Pi1L2": 782735570868.8407}
+query level 5: {"level": 5, "cells": 1520, "infinite": 0, "entry_txtPi1L2": 773383296175.5421, "entry_Pi1L2": 773473301405.9963}
+query level 6: {"level": 6, "cells": 1684, "infinite": 0, "entry_txtPi1L2": 766233818022.1827, "entry_Pi1L2": 766322991206.7007}
+query level 7: {"level": 7, "cells": 1846, "infinite": 0, "entry_txtPi1L2": 762311860382.9335, "entry_Pi1L2": 762400577135.6887}
+query level 8: {"level": 8, "cells": 1998, "infinite": 0, "entry_txtPi1L2": 759215748758.1342, "entry_Pi1L2": 759304105189.8925}
+query level 9: {"level": 9, "cells": 2166, "infinite": 0, "entry_txtPi1L2": 756862944315.806, "entry_Pi1L2": 756951026931.5831}
+query level 10: {"level": 10, "cells": 2308, "infinite": 0, "entry_txtPi1L2": 755434113518.2123, "entry_Pi1L2": 755522029848.726}
+query level 11: {"level": 11, "cells": 2476, "infinite": 0, "entry_txtPi1L2": 754596086890.9896, "entry_Pi1L2": 754683905693.1753}
+DONE z0 log10W 11.877715 (record 11.297089, +0.5806; WP-F -0.0508) levels 12 cpu 161s (query 5s) wall 637s VmHWM 629 MB; at_W {"CSf3": 0.0011822836156493918, "CSh3_g1": 0.0015719880989291887, "C1L2": 0.002906366838291491, "C1G_Pi1L2": 0.004676026943545841, "krec_Pi1L2": 0.004868931642935264, "entry_txtPi1L2": 0.004925895153505236}
+=== variant z0all: {"SEL1": "own", "QTOP": 32, "QMAX": 14, "QTOL": 0.002, "O2": "cov", "CANDS": "fine", "ZETA0": "zeta0_t1e-06.npz", "YF": "1e-06", "ZETA1": "zeta1_ev_lJ.npz"}
+zeroth-order choices: u0 = zeta0 x rule C (zeta0 t=1e-06), y0^h = 1e-06 mu^-2
+build restored from /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wdec/out/build_s1_A_zeta0_t1e-06_yf1e-06.pkl (26170 cover cells)
+O2 cov: 10722 of 26170 cover cells inside a source cell (9817 sources); on them frak z' median -0.283 dec, r_sharp median -1.158 dec below the table; 9s
+ZETA1 zeta1 ev_lJ: u1 = zeta1 x PORT-B rule; zeta1 on the cover cells in [0.4532, 0.8963], median spread zhi/zlo 1.0689
+CANDS fine: 2374 candidate forms (PORT-B 169)
+SEL1 own: 59 first-order forms selected among 2374 (zeroth order keeps 12); 436s
+built and switched: 26170 cover cells, cpu 101s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 1161918452267.813, "entry_Pi1L2": 1162053674658.2922}
+query level 1: {"level": 1, "cells": 736, "infinite": 0, "entry_txtPi1L2": 839016149895.7999, "entry_Pi1L2": 839113793382.9293}
+query level 2: {"level": 2, "cells": 960, "infinite": 0, "entry_txtPi1L2": 731865038321.6232, "entry_Pi1L2": 731950211717.2233}
+query level 3: {"level": 3, "cells": 1148, "infinite": 0, "entry_txtPi1L2": 698038524432.1532, "entry_Pi1L2": 698119761146.9468}
+query level 4: {"level": 4, "cells": 1290, "infinite": 0, "entry_txtPi1L2": 688651665963.3357, "entry_Pi1L2": 688731810249.1049}
+query level 5: {"level": 5, "cells": 1388, "infinite": 0, "entry_txtPi1L2": 686435577773.5137, "entry_Pi1L2": 686515464154.1416}
+query level 6: {"level": 6, "cells": 1588, "infinite": 0, "entry_txtPi1L2": 685775491763.5098, "entry_Pi1L2": 685855301324.2816}
+DONE z0all log10W 11.836182 (record 11.297089, +0.5391; WP-F -0.0923) levels 7 cpu 103s (query 2s) wall 457s VmHWM 629 MB; at_W {"CSf3": 0.0011816181673314637, "CSh3_g1": 0.001571103305447837, "C1L2": 0.002625538841716373, "C1G_Pi1L2": 0.004246165338458307, "krec_Pi1L2": 0.004420478640739157, "entry_txtPi1L2": 0.004472195526545399}
+=== variant z0allp: {"SEL1": "own", "SEL0": "pi1", "QTOP": 32, "QMAX": 14, "QTOL": 0.002, "O2": "cov", "CANDS": "fine", "ZETA0": "zeta0_t1e-06.npz", "YF": "1e-06", "ZETA1": "zeta1_ev_lJ.npz"}
+zeroth-order choices: u0 = zeta0 x rule C (zeta0 t=1e-06), y0^h = 1e-06 mu^-2
+build restored from /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wdec/out/build_s1_A_zeta0_t1e-06_yf1e-06.pkl (26170 cover cells)
+O2 cov: 10722 of 26170 cover cells inside a source cell (9817 sources); on them frak z' median -0.283 dec, r_sharp median -1.158 dec below the table; 12s
+ZETA1 zeta1 ev_lJ: u1 = zeta1 x PORT-B rule; zeta1 on the cover cells in [0.4532, 0.8963], median spread zhi/zlo 1.0689
+CANDS fine: 2374 candidate forms (PORT-B 169)
+SEL0 pi1: 55 forms selected on If3/Ih3 among 2374; 354s
+SEL1 own: 59 first-order forms selected among 2374 (zeroth order keeps 55); 696s
+built and switched: 26170 cover cells, cpu 194s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 1161876986838.89, "entry_Pi1L2": 1162012204403.6821}
+query level 1: {"level": 1, "cells": 736, "infinite": 0, "entry_txtPi1L2": 838998821899.1436, "entry_Pi1L2": 839096463369.6658}
+query level 2: {"level": 2, "cells": 960, "infinite": 0, "entry_txtPi1L2": 731849220729.7582, "entry_Pi1L2": 731934392284.5298}
+query level 3: {"level": 3, "cells": 1148, "infinite": 0, "entry_txtPi1L2": 698027929884.5977, "entry_Pi1L2": 698109165366.4131}
+query level 4: {"level": 4, "cells": 1290, "infinite": 0, "entry_txtPi1L2": 688641901414.8599, "entry_Pi1L2": 688722044564.245}
+query level 5: {"level": 5, "cells": 1388, "infinite": 0, "entry_txtPi1L2": 686425074559.9851, "entry_Pi1L2": 686504959718.2642}
+query level 6: {"level": 6, "cells": 1588, "infinite": 0, "entry_txtPi1L2": 685765386564.2299, "entry_Pi1L2": 685845194948.9733}
+DONE z0allp log10W 11.836176 (record 11.297089, +0.5391; WP-F -0.0923) levels 7 cpu 196s (query 2s) wall 713s VmHWM 629 MB; at_W {"CSf3": 0.0010313685071147395, "CSh3_g1": 0.0013663474467315584, "C1L2": 0.002625538841716373, "C1G_Pi1L2": 0.004246165338458307, "krec_Pi1L2": 0.004420413503069302, "entry_txtPi1L2": 0.004472129626804803}
+=== variant defn: {}
+build restored from /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wdec/out/build_s1_A_base.pkl (24921 cover cells)
+built and switched: 24921 cover cells, cpu 0s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 1369938890830.4402, "entry_Pi1L2": 1370098322338.9656}
+query level 1: {"level": 1, "cells": 624, "infinite": 0, "entry_txtPi1L2": 989441099846.1925, "entry_Pi1L2": 989556249571.6301}
+query level 2: {"level": 2, "cells": 736, "infinite": 0, "entry_txtPi1L2": 896442695274.0564, "entry_Pi1L2": 896547021979.5543}
+query level 3: {"level": 3, "cells": 848, "infinite": 0, "entry_txtPi1L2": 848199420542.1501, "entry_Pi1L2": 848298132765.0474}
+nodes: log10 W 11.683421 at node [23, 24, 14] over 12150 inside nodes; {"CSf3": 0.002761176983528565, "CSh3_g1": 0.003474157631475879, "C1L2": 0.0030818900392919992, "C1G_Pi1L2": 0.0051055534078682805, "krec_Pi1L2": 0.005364154844491391}; cpu 4s
+DONE defn log10W 11.928498 (record 11.297089, +0.6314; WP-F +0.0000) levels 4 cpu 7s (query 3s) wall 32s VmHWM 420 MB; at_W {"CSf3": 0.0030449115714230486, "CSh3_g1": 0.0038311570884927873, "C1L2": 0.0032680969674242885, "C1G_Pi1L2": 0.005282604926933734, "krec_Pi1L2": 0.005500175245170676, "entry_txtPi1L2": 0.005564523918286591}
+=== variant z0c2: {"SEL1": "own", "SEL0": "pi1", "QTOP": 32, "QMAX": 14, "QTOL": 0.002, "O2": "cov2", "CANDS": "fine", "ZETA0": "zeta0_t1e-06.npz", "YF": "1e-06", "ZETA1": "zeta1_ev_lJ.npz"}
+zeroth-order choices: u0 = zeta0 x rule C (zeta0 t=1e-06), y0^h = 1e-06 mu^-2
+build restored from /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wdec/out/build_s1_A_zeta0_t1e-06_yf1e-06.pkl (26170 cover cells)
+O2 cov2 (covered by sources): 11022 of 26170 cover cells inside a source cell (9817 sources); on them frak z' median -0.283 dec, r_sharp median -1.157 dec below the table; 43s
+ZETA1 zeta1 ev_lJ: u1 = zeta1 x PORT-B rule; zeta1 on the cover cells in [0.4532, 0.8963], median spread zhi/zlo 1.0689
+CANDS fine: 2374 candidate forms (PORT-B 169)
+SEL0 pi1: 55 forms selected on If3/Ih3 among 2374; 337s
+SEL1 own: 63 first-order forms selected among 2374 (zeroth order keeps 55); 627s
+built and switched: 26170 cover cells, cpu 205s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 1160628150736.5623, "entry_Pi1L2": 1160763222963.6138}
+query level 1: {"level": 1, "cells": 736, "infinite": 0, "entry_txtPi1L2": 829114216226.9458, "entry_Pi1L2": 829210707341.3433}
+query level 2: {"level": 2, "cells": 960, "infinite": 0, "entry_txtPi1L2": 703225461058.6115, "entry_Pi1L2": 703307301421.5944}
+query level 3: {"level": 3, "cells": 1160, "infinite": 0, "entry_txtPi1L2": 681823559953.3854, "entry_Pi1L2": 681902909594.044}
+query level 4: {"level": 4, "cells": 1340, "infinite": 0, "entry_txtPi1L2": 669752880318.3878, "entry_Pi1L2": 669830825190.7926}
+query level 5: {"level": 5, "cells": 1476, "infinite": 0, "entry_txtPi1L2": 668178365447.714, "entry_Pi1L2": 668256127080.3535}
+query level 6: {"level": 6, "cells": 1656, "infinite": 0, "entry_txtPi1L2": 667536305843.1649, "entry_Pi1L2": 667613992753.8353}
+nodes: log10 W 11.629254 at node [23, 24, 12] over 12150 inside nodes; {"CSf3": 0.001078272066331552, "CSh3_g1": 0.0014284848476085704, "C1L2": 0.0027304019239576312, "C1G_Pi1L2": 0.004507201143560662, "krec_Pi1L2": 0.004735160448276079}; cpu 4s
+  refine_ent 0: 26170 cells, 2 hot pieces, 1 hot cells, best piece bound exp(4.2352); 16s
+=== variant z0cb: {"COVER": "o2cov_s1_A_base.npz", "SEL1": "own", "SEL0": "pi1", "QTOP": 32, "QMAX": 14, "QTOL": 0.002, "O2": "cov", "CANDS": "fine", "ZETA0": "zeta0_t1e-06.npz", "YF": "1e-06", "ZETA1": "zeta1_ev_lJ.npz"}
+zeroth-order choices: u0 = zeta0 x rule C (zeta0 t=1e-06), y0^h = 1e-06 mu^-2
+COVER: the 24921 cells of o2cov_s1_A_base.npz, no refinement
+C_(E,0)(y)^2 in [1.452883874713e-04, 1.452886536785e-04], C_(E,0)(y^h)^2 in [2.562870488606e-04, 2.562873249265e-04] (y0 = 1.000000e+10, y1 = 1.000000e+05, y0h = 1.000000e+04); 0s
+cover: 24921 cells, jets + tier2 + terms 158s; If max 0.1284, Ih max 0.1159; branch B (f) on 100.0% of cells; u0 (upper) min/median/max 2.78/8.43/14
+face tables: 169 candidate forms x (f, h), 256 slabs x 128 thresholds, 21s; 14 forms selected
+Pi face tables (C_1^Pi n = 1 and Gamma at u0): 24921 cover cells, s_u = 2, 204s; status FLOAT
+ported tables: 14 forms, s_u 2 (k_dir) / 2 (k_dir^Lambda in the u1 rule), Sigma^Pi proved on 100.0% (k_dir) / 100.0% (k_dir^Lambda) of 24921 cover cells; 8s
+build cached in /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wdec/out/build_s1_A_zeta0_t1e-06_yf1e-06_cvbase.pkl
+O2 cov: 9817 of 24921 cover cells inside a source cell (9817 sources); on them frak z' median -0.225 dec, r_sharp median -1.192 dec below the table; 7s
+ZETA1 zeta1 ev_lJ: u1 = zeta1 x PORT-B rule; zeta1 on the cover cells in [0.4532, 0.8963], median spread zhi/zlo 1.0743
+CANDS fine: 1850 candidate forms (PORT-B 169)
+SEL0 pi1: 63 forms selected on If3/Ih3 among 1850; 231s
+SEL1 own: 65 first-order forms selected among 1850 (zeroth order keeps 63); 439s
+built (new build zeta0_t1e-06_yf1e-06_cvbase) and switched: 24921 cover cells, cpu 284s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 946395875784.0173, "entry_Pi1L2": 946506015968.4797}
+query level 1: {"level": 1, "cells": 736, "infinite": 0, "entry_txtPi1L2": 523689130806.7891, "entry_Pi1L2": 523750076991.091}
+query level 2: {"level": 2, "cells": 960, "infinite": 0, "entry_txtPi1L2": 457010807878.7689, "entry_Pi1L2": 457063994136.1999}
+query level 3: {"level": 3, "cells": 1164, "infinite": 0, "entry_txtPi1L2": 435381803131.3235, "entry_Pi1L2": 435432472236.4363}
+query level 4: {"level": 4, "cells": 1360, "infinite": 0, "entry_txtPi1L2": 424625567974.494, "entry_Pi1L2": 424674985284.5023}
+query level 5: {"level": 5, "cells": 1524, "infinite": 0, "entry_txtPi1L2": 419676268385.51025, "entry_Pi1L2": 419725109703.18427}
+query level 6: {"level": 6, "cells": 1680, "infinite": 0, "entry_txtPi1L2": 416568091156.67633, "entry_Pi1L2": 416616570749.1757}
+query level 7: {"level": 7, "cells": 1834, "infinite": 0, "entry_txtPi1L2": 413913521908.84717, "entry_Pi1L2": 413961692566.41345}
+query level 8: {"level": 8, "cells": 1986, "infinite": 0, "entry_txtPi1L2": 412325169014.56903, "entry_Pi1L2": 412373154821.9207}
+query level 9: {"level": 9, "cells": 2158, "infinite": 0, "entry_txtPi1L2": 411136767092.6966, "entry_Pi1L2": 411184614595.54987}
+query level 10: {"level": 10, "cells": 2332, "infinite": 0, "entry_txtPi1L2": 410052777361.3133, "entry_Pi1L2": 410100498711.008}
+query level 11: {"level": 11, "cells": 2476, "infinite": 0, "entry_txtPi1L2": 409348503528.4334, "entry_Pi1L2": 409396142915.7571}
+nodes: log10 W 11.538899 at node [22, 32, 14] over 12150 inside nodes; {"CSf3": 0.00098182290077624, "CSh3_g1": 0.001305117908092313, "C1L2": 0.0023186735949038287, "C1G_Pi1L2": 0.003720665832516027, "krec_Pi1L2": 0.0038745797089409766}; cpu 5s
+  refine_ent 0: 24921 cells, 2 hot pieces, 8 hot cells, best piece bound exp(3.7882); 18s
+  refine_ent: 24977 cover cells, 44s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 946395875784.0173, "entry_Pi1L2": 946506015968.4797}
+query level 1: {"level": 1, "cells": 736, "infinite": 0, "entry_txtPi1L2": 515972070838.98566, "entry_Pi1L2": 516032118922.99976}
+query level 2: {"level": 2, "cells": 960, "infinite": 0, "entry_txtPi1L2": 452115232659.5227, "entry_Pi1L2": 452167849176.9838}
+query level 3: {"level": 3, "cells": 1168, "infinite": 0, "entry_txtPi1L2": 431884929119.892, "entry_Pi1L2": 431935191263.8604}
+query level 4: {"level": 4, "cells": 1372, "infinite": 0, "entry_txtPi1L2": 420421120708.3215, "entry_Pi1L2": 420470048710.8325}
+query level 5: {"level": 5, "cells": 1540, "infinite": 0, "entry_txtPi1L2": 415493706783.2215, "entry_Pi1L2": 415542061340.42004}
+query level 6: {"level": 6, "cells": 1698, "infinite": 0, "entry_txtPi1L2": 411812722749.377, "entry_Pi1L2": 411860648918.97284}
+query level 7: {"level": 7, "cells": 1864, "infinite": 0, "entry_txtPi1L2": 409250559650.5037, "entry_Pi1L2": 409298187639.26044}
+query level 8: {"level": 8, "cells": 2020, "infinite": 0, "entry_txtPi1L2": 407337217336.5209, "entry_Pi1L2": 407384622653.2639}
+query level 9: {"level": 9, "cells": 2182, "infinite": 0, "entry_txtPi1L2": 405918751156.55725, "entry_Pi1L2": 405965991394.25604}
+query level 10: {"level": 10, "cells": 2346, "infinite": 0, "entry_txtPi1L2": 404724635757.84436, "entry_Pi1L2": 404771737026.1185}
+query level 11: {"level": 11, "cells": 2510, "infinite": 0, "entry_txtPi1L2": 403709462507.8717, "entry_Pi1L2": 403756445631.75006}
+query level 12: {"level": 12, "cells": 2648, "infinite": 0, "entry_txtPi1L2": 403121238582.17975, "entry_Pi1L2": 403168153249.40753}
+REF step 1: cover 24977 cells, log10W 11.605436 (WP-F -0.3231); cpu refine 12s query 5s; at_W {"CSf3": 0.0010172574879287325, "CSh3_g1": 0.0013486780602807952, "C1L2": 0.0016352332251635656, "C1G_Pi1L2": 0.0026242666033688164, "krec_Pi1L2": 0.002732960082500269, "entry_txtPi1L2": 0.0027649340373559926}
+  refine_ent 0: 24977 cells, 2 hot pieces, 50 hot cells, best piece bound exp(3.7737); 14s
+  refine_ent: 25311 cover cells, 33s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 946395875784.0173, "entry_Pi1L2": 946506015968.4797}
+query level 1: {"level": 1, "cells": 736, "infinite": 0, "entry_txtPi1L2": 509201045987.3615, "entry_Pi1L2": 509260306069.28766}
+query level 2: {"level": 2, "cells": 960, "infinite": 0, "entry_txtPi1L2": 450541653157.3137, "entry_Pi1L2": 450594086543.86633}
+query level 3: {"level": 3, "cells": 1168, "infinite": 0, "entry_txtPi1L2": 427237606666.1047, "entry_Pi1L2": 427287327961.4014}
+query level 4: {"level": 4, "cells": 1372, "infinite": 0, "entry_txtPi1L2": 417126608920.19977, "entry_Pi1L2": 417175153512.18945}
+query level 5: {"level": 5, "cells": 1546, "infinite": 0, "entry_txtPi1L2": 412068614868.24664, "entry_Pi1L2": 412116570818.19745}
+query level 6: {"level": 6, "cells": 1718, "infinite": 0, "entry_txtPi1L2": 408329761523.3802, "entry_Pi1L2": 408377282350.9815}
+query level 7: {"level": 7, "cells": 1872, "infinite": 0, "entry_txtPi1L2": 405077289515.3278, "entry_Pi1L2": 405124431824.9367}
+query level 8: {"level": 8, "cells": 2030, "infinite": 0, "entry_txtPi1L2": 402520101878.7995, "entry_Pi1L2": 402566946586.6064}
+query level 9: {"level": 9, "cells": 2182, "infinite": 0, "entry_txtPi1L2": 400940237899.9462, "entry_Pi1L2": 400986898745.46625}
+query level 10: {"level": 10, "cells": 2350, "infinite": 0, "entry_txtPi1L2": 399729646047.1342, "entry_Pi1L2": 399776166005.72375}
+query level 11: {"level": 11, "cells": 2516, "infinite": 0, "entry_txtPi1L2": 398645580766.18567, "entry_Pi1L2": 398691974562.8243}
+query level 12: {"level": 12, "cells": 2662, "infinite": 0, "entry_txtPi1L2": 398014332051.01996, "entry_Pi1L2": 398060652383.8453}
+REF step 2: cover 25311 cells, log10W 11.599899 (WP-F -0.3286); cpu refine 13s query 4s; at_W {"CSf3": 0.0009686276665030073, "CSh3_g1": 0.0012842047346867116, "C1L2": 0.0015406929195271079, "C1G_Pi1L2": 0.002465730873733337, "krec_Pi1L2": 0.002568134939115988, "entry_txtPi1L2": 0.002598180541001098}
+  refine_ent 0: 25311 cells, 2 hot pieces, 246 hot cells, best piece bound exp(3.7601); 13s
+  refine_ent: 26987 cover cells, 62s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 946395875784.0173, "entry_Pi1L2": 946506015968.4797}
+query level 1: {"level": 1, "cells": 736, "infinite": 0, "entry_txtPi1L2": 505702818122.2659, "entry_Pi1L2": 505761671085.48816}
+query level 2: {"level": 2, "cells": 960, "infinite": 0, "entry_txtPi1L2": 448324386016.20605, "entry_Pi1L2": 448376561360.4127}
+query level 3: {"level": 3, "cells": 1172, "infinite": 0, "entry_txtPi1L2": 426319852111.5731, "entry_Pi1L2": 426369466599.921}
+query level 4: {"level": 4, "cells": 1372, "infinite": 0, "entry_txtPi1L2": 416349474406.23047, "entry_Pi1L2": 416397928556.42834}
+query level 5: {"level": 5, "cells": 1556, "infinite": 0, "entry_txtPi1L2": 410592493670.2609, "entry_Pi1L2": 410640277831.3598}
+query level 6: {"level": 6, "cells": 1722, "infinite": 0, "entry_txtPi1L2": 406239486659.493, "entry_Pi1L2": 406286764223.9261}
+query level 7: {"level": 7, "cells": 1886, "infinite": 0, "entry_txtPi1L2": 402795534139.1634, "entry_Pi1L2": 402842410901.3788}
+query level 8: {"level": 8, "cells": 2034, "infinite": 0, "entry_txtPi1L2": 400301736664.6686, "entry_Pi1L2": 400348323202.33746}
+query level 9: {"level": 9, "cells": 2196, "infinite": 0, "entry_txtPi1L2": 398519250152.5255, "entry_Pi1L2": 398565629246.9899}
+query level 10: {"level": 10, "cells": 2358, "infinite": 0, "entry_txtPi1L2": 397397045774.79126, "entry_Pi1L2": 397443294268.73175}
+query level 11: {"level": 11, "cells": 2528, "infinite": 0, "entry_txtPi1L2": 396284249969.61163, "entry_Pi1L2": 396330368957.98425}
+query level 12: {"level": 12, "cells": 2688, "infinite": 0, "entry_txtPi1L2": 395542296270.67633, "entry_Pi1L2": 395588328911.5496}
+query level 13: {"level": 13, "cells": 2836, "infinite": 0, "entry_txtPi1L2": 394997846542.1579, "entry_Pi1L2": 395043815820.7586}
+REF step 3: cover 26987 cells, log10W 11.596595 (WP-F -0.3319); cpu refine 22s query 4s; at_W {"CSf3": 0.0009702780346294536, "CSh3_g1": 0.0012863927896383217, "C1L2": 0.0015300646028709208, "C1G_Pi1L2": 0.0024565377145844116, "krec_Pi1L2": 0.002558238870036828, "entry_txtPi1L2": 0.0025881686939901592}
+nodes: log10 W 11.538899 at node [22, 32, 14] over 12150 inside nodes; {"CSf3": 0.00098182290077624, "CSh3_g1": 0.001305117908092313, "C1L2": 0.0023186735949038287, "C1G_Pi1L2": 0.003720665832516027, "krec_Pi1L2": 0.0038745797089409766}; cpu 4s
+DONE z0cb log10W 11.612093 (record 11.297089, +0.3150; WP-F -0.3164) levels 12 cpu 356s (query 4s) wall 1072s VmHWM 765 MB; at_W {"CSf3": 0.0009681412352416978, "CSh3_g1": 0.0012835598250372398, "C1L2": 0.0015810531761296083, "C1G_Pi1L2": 0.0025335666867482005, "krec_Pi1L2": 0.0026386424393976308, "entry_txtPi1L2": 0.0026695129357425726}
+=== variant o2s1s0r: {"SEL1": "own", "SEL0": "pi1", "QTOP": 32, "QMAX": 14, "QTOL": 0.002, "O2": "cov", "CANDS": "fine"}
+build restored from /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wdec/out/build_s1_A_base.pkl (24921 cover cells)
+O2 cov: 9817 of 24921 cover cells inside a source cell (9817 sources); on them frak z' median -0.225 dec, r_sharp median -1.192 dec below the table; 8s
+CANDS fine: 2374 candidate forms (PORT-B 169)
+SEL0 pi1: 51 forms selected on If3/Ih3 among 2374; 320s
+SEL1 own: 58 first-order forms selected among 2374 (zeroth order keeps 51); 640s
+built and switched: 24921 cover cells, cpu 197s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 799987679391.6028, "entry_Pi1L2": 800080780801.7319}
+query level 1: {"level": 1, "cells": 736, "infinite": 0, "entry_txtPi1L2": 568369442887.2804, "entry_Pi1L2": 568435588901.7382}
+query level 2: {"level": 2, "cells": 960, "infinite": 0, "entry_txtPi1L2": 518002742582.42334, "entry_Pi1L2": 518063026993.0805}
+query level 3: {"level": 3, "cells": 1128, "infinite": 0, "entry_txtPi1L2": 508561746983.4282, "entry_Pi1L2": 508620932664.6601}
+query level 4: {"level": 4, "cells": 1202, "infinite": 0, "entry_txtPi1L2": 507976404198.0264, "entry_Pi1L2": 508035521757.91077}
+query level 5: {"level": 5, "cells": 1298, "infinite": 0, "entry_txtPi1L2": 507198434869.4599, "entry_Pi1L2": 507257461890.3979}
+nodes: log10 W 11.507610 at node [22, 32, 14] over 12150 inside nodes; {"CSf3": 0.0025283000528623823, "CSh3_g1": 0.0031811481030411255, "C1L2": 0.0021642602435405665, "C1G_Pi1L2": 0.003460958979117107, "krec_Pi1L2": 0.0036052473349529658}; cpu 4s
+  refine_ent 0: 24921 cells, 2 hot pieces, 1594 hot cells, best piece bound exp(3.9500); 15s
+  refine_ent: 36063 cover cells, 226s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 799987428083.6803, "entry_Pi1L2": 800080529464.5625}
+query level 1: {"level": 1, "cells": 736, "infinite": 0, "entry_txtPi1L2": 568005193154.3762, "entry_Pi1L2": 568071296777.9764}
+query level 2: {"level": 2, "cells": 960, "infinite": 0, "entry_txtPi1L2": 517670771251.11676, "entry_Pi1L2": 517731017027.4301}
+query level 3: {"level": 3, "cells": 1128, "infinite": 0, "entry_txtPi1L2": 508235826083.172, "entry_Pi1L2": 508294973834.20044}
+query level 4: {"level": 4, "cells": 1202, "infinite": 0, "entry_txtPi1L2": 507650858425.17346, "entry_Pi1L2": 507709938098.51117}
+query level 5: {"level": 5, "cells": 1298, "infinite": 0, "entry_txtPi1L2": 506873387672.17896, "entry_Pi1L2": 506932376864.5939}
+REF step 1: cover 36063 cells, log10W 11.704899 (WP-F -0.2236); cpu refine 73s query 2s; at_W {"CSf3": 0.0025967584364416357, "CSh3_g1": 0.003267283550775603, "C1L2": 0.0018282578514940851, "C1G_Pi1L2": 0.0028624802713618207, "krec_Pi1L2": 0.0029845523089154003, "entry_txtPi1L2": 0.003305508762121454}
+  refine_ent 0: 36063 cells, 2 hot pieces, 11136 hot cells, best piece bound exp(3.9319); 18s
+  refine_ent: 36063 cover cells, 32s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 799987428083.6803, "entry_Pi1L2": 800080529464.5625}
+query level 1: {"level": 1, "cells": 736, "infinite": 0, "entry_txtPi1L2": 568005193154.3762, "entry_Pi1L2": 568071296777.9764}
+query level 2: {"level": 2, "cells": 960, "infinite": 0, "entry_txtPi1L2": 517670771251.11676, "entry_Pi1L2": 517731017027.4301}
+query level 3: {"level": 3, "cells": 1128, "infinite": 0, "entry_txtPi1L2": 508235826083.172, "entry_Pi1L2": 508294973834.20044}
+query level 4: {"level": 4, "cells": 1202, "infinite": 0, "entry_txtPi1L2": 507650858425.17346, "entry_Pi1L2": 507709938098.51117}
+query level 5: {"level": 5, "cells": 1298, "infinite": 0, "entry_txtPi1L2": 506873387672.17896, "entry_Pi1L2": 506932376864.5939}
+REF step 2: cover 36063 cells, log10W 11.704899 (WP-F -0.2236); cpu refine 11s query 2s; at_W {"CSf3": 0.0025967584364416357, "CSh3_g1": 0.003267283550775603, "C1L2": 0.0018282578514940851, "C1G_Pi1L2": 0.0028624802713618207, "krec_Pi1L2": 0.0029845523089154003, "entry_txtPi1L2": 0.003305508762121454}
+  refine_ent 0: 36063 cells, 2 hot pieces, 11136 hot cells, best piece bound exp(3.9319); 20s
+  refine_ent: 36063 cover cells, 35s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 799987428083.6803, "entry_Pi1L2": 800080529464.5625}
+query level 1: {"level": 1, "cells": 736, "infinite": 0, "entry_txtPi1L2": 568005193154.3762, "entry_Pi1L2": 568071296777.9764}
+query level 2: {"level": 2, "cells": 960, "infinite": 0, "entry_txtPi1L2": 517670771251.11676, "entry_Pi1L2": 517731017027.4301}
+query level 3: {"level": 3, "cells": 1128, "infinite": 0, "entry_txtPi1L2": 508235826083.172, "entry_Pi1L2": 508294973834.20044}
+query level 4: {"level": 4, "cells": 1202, "infinite": 0, "entry_txtPi1L2": 507650858425.17346, "entry_Pi1L2": 507709938098.51117}
+query level 5: {"level": 5, "cells": 1298, "infinite": 0, "entry_txtPi1L2": 506873387672.17896, "entry_Pi1L2": 506932376864.5939}
+REF step 3: cover 36063 cells, log10W 11.704899 (WP-F -0.2236); cpu refine 11s query 2s; at_W {"CSf3": 0.0025967584364416357, "CSh3_g1": 0.003267283550775603, "C1L2": 0.0018282578514940851, "C1G_Pi1L2": 0.0028624802713618207, "krec_Pi1L2": 0.0029845523089154003, "entry_txtPi1L2": 0.003305508762121454}
+nodes: log10 W 11.507610 at node [22, 32, 14] over 12150 inside nodes; {"CSf3": 0.0025283000528623823, "CSh3_g1": 0.0031811481030411255, "C1L2": 0.0021642602435405665, "C1G_Pi1L2": 0.003460958979117107, "krec_Pi1L2": 0.0036052473349529658}; cpu 4s
+DONE o2s1s0r log10W 11.705178 (record 11.297089, +0.4081; WP-F -0.2233) levels 6 cpu 308s (query 2s) wall 1008s VmHWM 765 MB; at_W {"CSf3": 0.0025984236827779196, "CSh3_g1": 0.0032693787907048066, "C1L2": 0.0018282578514940851, "C1G_Pi1L2": 0.0028624802713618207, "krec_Pi1L2": 0.0029845529754606586, "entry_txtPi1L2": 0.003307628515071297}
+=== variant defrc: {"LEAF": "rc7cr"}
+build restored from /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wdec/out/build_s1_A_base.pkl (24921 cover cells)
+leaf rc7cr: x 0.17, s1 9.690654422e-05, x^psi 0.000561376, x^psi_q 0.00982948; first-order brackets re-formed (apply re-forms their tables)
+built and switched: 24921 cover cells, cpu 1s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 1362077548437.761, "entry_Pi1L2": 1362209555458.2832}
+query level 1: {"level": 1, "cells": 624, "infinite": 0, "entry_txtPi1L2": 983752742551.7576, "entry_Pi1L2": 983848083869.6023}
+query level 2: {"level": 2, "cells": 736, "infinite": 0, "entry_txtPi1L2": 891289778617.4459, "entry_Pi1L2": 891376158800.595}
+query level 3: {"level": 3, "cells": 848, "infinite": 0, "entry_txtPi1L2": 843323548728.12, "entry_Pi1L2": 843405280219.2025}
+DONE defrc log10W 11.925994 (record 11.297089, +0.6289; WP-F -0.0025) levels 4 cpu 4s (query 3s) wall 11s VmHWM 422 MB; at_W {"CSf3": 0.0030449115714230486, "CSh3_g1": 0.0038311570884927873, "C1L2": 0.0032628886735818065, "C1G_Pi1L2": 0.005260928806382515, "krec_Pi1L2": 0.0054781543190858565, "entry_txtPi1L2": 0.005532536269303846}
+=== variant z0cbn1: {"COVER": "o2cov_s1_A_base.npz", "SEL1": "own", "SEL0": "pi1", "QTOP": 32, "QMAX": 14, "QTOL": 0.002, "O2": "cov", "CANDS": "fine", "ZETA0": "zeta0_t1e-06.npz", "YF": "1e-06"}
+zeroth-order choices: u0 = zeta0 x rule C (zeta0 t=1e-06), y0^h = 1e-06 mu^-2
+build restored from /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wdec/out/build_s1_A_zeta0_t1e-06_yf1e-06_cvbase.pkl (24921 cover cells)
+O2 cov: 9817 of 24921 cover cells inside a source cell (9817 sources); on them frak z' median -0.225 dec, r_sharp median -1.192 dec below the table; 5s
+CANDS fine: 1850 candidate forms (PORT-B 169)
+SEL0 pi1: 63 forms selected on If3/Ih3 among 1850; 191s
+SEL1 own: 64 first-order forms selected among 1850 (zeroth order keeps 63); 436s
+built and switched: 24921 cover cells, cpu 151s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 801023565173.7681, "entry_Pi1L2": 801116787138.7876}
+query level 1: {"level": 1, "cells": 736, "infinite": 0, "entry_txtPi1L2": 552572419572.9463, "entry_Pi1L2": 552636727152.6577}
+query level 2: {"level": 2, "cells": 960, "infinite": 0, "entry_txtPi1L2": 482135053455.2652, "entry_Pi1L2": 482191163636.0914}
+query level 3: {"level": 3, "cells": 1148, "infinite": 0, "entry_txtPi1L2": 451613184308.2457, "entry_Pi1L2": 451665742398.0452}
+query level 4: {"level": 4, "cells": 1300, "infinite": 0, "entry_txtPi1L2": 442827622623.9652, "entry_Pi1L2": 442879158262.79126}
+query level 5: {"level": 5, "cells": 1448, "infinite": 0, "entry_txtPi1L2": 438280617210.7645, "entry_Pi1L2": 438331623675.67114}
+query level 6: {"level": 6, "cells": 1596, "infinite": 0, "entry_txtPi1L2": 435922611772.89703, "entry_Pi1L2": 435973343816.53815}
+query level 7: {"level": 7, "cells": 1758, "infinite": 0, "entry_txtPi1L2": 434231602233.2566, "entry_Pi1L2": 434282137479.651}
+query level 8: {"level": 8, "cells": 1924, "infinite": 0, "entry_txtPi1L2": 433004706444.05225, "entry_Pi1L2": 433055098906.0876}
+query level 9: {"level": 9, "cells": 2064, "infinite": 0, "entry_txtPi1L2": 432044273432.3718, "entry_Pi1L2": 432094554120.6012}
+query level 10: {"level": 10, "cells": 2210, "infinite": 0, "entry_txtPi1L2": 431493525620.71387, "entry_Pi1L2": 431543742213.7086}
+nodes: log10 W 11.475047 at node [22, 32, 14] over 12150 inside nodes; {"CSf3": 0.00098182290077624, "CSh3_g1": 0.001305117908092313, "C1L2": 0.0020230697044818485, "C1G_Pi1L2": 0.003210470866404982, "krec_Pi1L2": 0.0033448154471187454}; cpu 4s
+points: log10 W 11.633104 over 525 points in the top query cells; at [-0.03626835346221924, 0.9466796875, 0.9958984375] {"CSf3": 0.0009640533111177784, "CSh3_g1": 0.0012781400629382174, "C1L2": 0.0016989879393849482, "C1G_Pi1L2": 0.0026588740341407296, "krec_Pi1L2": 0.0027717554708993537}
+  refine_ent 0: 24921 cells, 2 hot pieces, 6 hot cells, best piece bound exp(3.8410); 13s
+  refine_ent: 24963 cover cells, 27s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 801023565173.7681, "entry_Pi1L2": 801116787138.7876}
+query level 1: {"level": 1, "cells": 736, "infinite": 0, "entry_txtPi1L2": 550313962355.8811, "entry_Pi1L2": 550378007099.6052}
+query level 2: {"level": 2, "cells": 960, "infinite": 0, "entry_txtPi1L2": 480164497862.44946, "entry_Pi1L2": 480220378712.8632}
+query level 3: {"level": 3, "cells": 1148, "infinite": 0, "entry_txtPi1L2": 449767384846.7074, "entry_Pi1L2": 449819728125.0329}
+query level 4: {"level": 4, "cells": 1302, "infinite": 0, "entry_txtPi1L2": 441069001489.5388, "entry_Pi1L2": 441120332462.5784}
+query level 5: {"level": 5, "cells": 1456, "infinite": 0, "entry_txtPi1L2": 436890342946.5617, "entry_Pi1L2": 436941187613.35846}
+query level 6: {"level": 6, "cells": 1604, "infinite": 0, "entry_txtPi1L2": 434176861805.25385, "entry_Pi1L2": 434227390681.0364}
+query level 7: {"level": 7, "cells": 1766, "infinite": 0, "entry_txtPi1L2": 432760900914.01794, "entry_Pi1L2": 432811265002.318}
+query level 8: {"level": 8, "cells": 1924, "infinite": 0, "entry_txtPi1L2": 431244261749.43774, "entry_Pi1L2": 431294449333.46344}
+query level 9: {"level": 9, "cells": 2070, "infinite": 0, "entry_txtPi1L2": 430314831466.1973, "entry_Pi1L2": 430364910884.4696}
+query level 10: {"level": 10, "cells": 2218, "infinite": 0, "entry_txtPi1L2": 429745871158.81384, "entry_Pi1L2": 429795884362.3078}
+REF step 1: cover 24963 cells, log10W 11.633212 (WP-F -0.2953); cpu refine 10s query 3s; at_W {"CSf3": 0.0009860553707523234, "CSh3_g1": 0.0013073103521346332, "C1L2": 0.0017135078565050374, "C1G_Pi1L2": 0.0026730578797213886, "krec_Pi1L2": 0.002786909830378746, "entry_txtPi1L2": 0.00281951496415808}
+  refine_ent 0: 24963 cells, 2 hot pieces, 19 hot cells, best piece bound exp(3.8369); 9s
+  refine_ent: 25096 cover cells, 25s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 801023565173.7681, "entry_Pi1L2": 801116787138.7876}
+query level 1: {"level": 1, "cells": 736, "infinite": 0, "entry_txtPi1L2": 547960971517.84033, "entry_Pi1L2": 548024742423.89075}
+query level 2: {"level": 2, "cells": 960, "infinite": 0, "entry_txtPi1L2": 478111459417.8596, "entry_Pi1L2": 478167101338.62585}
+query level 3: {"level": 3, "cells": 1148, "infinite": 0, "entry_txtPi1L2": 447844321783.2964, "entry_Pi1L2": 447896441258.3213}
+query level 4: {"level": 4, "cells": 1310, "infinite": 0, "entry_txtPi1L2": 440065585491.0687, "entry_Pi1L2": 440116799688.0044}
+query level 5: {"level": 5, "cells": 1460, "infinite": 0, "entry_txtPi1L2": 435403482312.4125, "entry_Pi1L2": 435454153940.5171}
+query level 6: {"level": 6, "cells": 1612, "infinite": 0, "entry_txtPi1L2": 432686844968.6209, "entry_Pi1L2": 432737200438.3971}
+query level 7: {"level": 7, "cells": 1766, "infinite": 0, "entry_txtPi1L2": 431012326477.8007, "entry_Pi1L2": 431062487069.5346}
+query level 8: {"level": 8, "cells": 1932, "infinite": 0, "entry_txtPi1L2": 429579454658.3207, "entry_Pi1L2": 429629448494.50275}
+query level 9: {"level": 9, "cells": 2088, "infinite": 0, "entry_txtPi1L2": 428647938900.24243, "entry_Pi1L2": 428697824327.9666}
+query level 10: {"level": 10, "cells": 2232, "infinite": 0, "entry_txtPi1L2": 428007845128.1633, "entry_Pi1L2": 428057656062.6993}
+REF step 2: cover 25096 cells, log10W 11.631452 (WP-F -0.2970); cpu refine 11s query 3s; at_W {"CSf3": 0.0009702780346294536, "CSh3_g1": 0.0012863927896383217, "C1L2": 0.0016994098558075932, "C1G_Pi1L2": 0.0026591190838485186, "krec_Pi1L2": 0.002772031077315525, "entry_txtPi1L2": 0.002804462138819966}
+  refine_ent 0: 25096 cells, 2 hot pieces, 90 hot cells, best piece bound exp(3.8326); 14s
+  refine_ent: 25584 cover cells, 34s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 801023565173.7681, "entry_Pi1L2": 801116787138.7876}
+query level 1: {"level": 1, "cells": 736, "infinite": 0, "entry_txtPi1L2": 547400056088.9894, "entry_Pi1L2": 547463761716.51276}
+query level 2: {"level": 2, "cells": 960, "infinite": 0, "entry_txtPi1L2": 477622047872.9548, "entry_Pi1L2": 477677632836.7126}
+query level 3: {"level": 3, "cells": 1148, "infinite": 0, "entry_txtPi1L2": 447395195745.5131, "entry_Pi1L2": 447447262951.8988}
+query level 4: {"level": 4, "cells": 1310, "infinite": 0, "entry_txtPi1L2": 439877830536.57367, "entry_Pi1L2": 439929022882.85913}
+query level 5: {"level": 5, "cells": 1460, "infinite": 0, "entry_txtPi1L2": 435403482312.4125, "entry_Pi1L2": 435454153940.5171}
+query level 6: {"level": 6, "cells": 1612, "infinite": 0, "entry_txtPi1L2": 432367630412.0766, "entry_Pi1L2": 432417948732.12396}
+query level 7: {"level": 7, "cells": 1766, "infinite": 0, "entry_txtPi1L2": 430571130887.3636, "entry_Pi1L2": 430621240133.3923}
+query level 8: {"level": 8, "cells": 1932, "infinite": 0, "entry_txtPi1L2": 429289849394.77545, "entry_Pi1L2": 429339809527.1154}
+query level 9: {"level": 9, "cells": 2088, "infinite": 0, "entry_txtPi1L2": 428279943066.82965, "entry_Pi1L2": 428329785667.7305}
+query level 10: {"level": 10, "cells": 2236, "infinite": 0, "entry_txtPi1L2": 427642366809.0013, "entry_Pi1L2": 427692135209.6986}
+REF step 3: cover 25584 cells, log10W 11.631081 (WP-F -0.2974); cpu refine 13s query 3s; at_W {"CSf3": 0.0009920725401005943, "CSh3_g1": 0.0013152879039160712, "C1L2": 0.0017404979105262982, "C1G_Pi1L2": 0.0027198484835777395, "krec_Pi1L2": 0.0028354897427087704, "entry_txtPi1L2": 0.0028686632316330192}
+  refine_ent 0: 25584 cells, 2 hot pieces, 385 hot cells, best piece bound exp(3.8316); 15s
+  refine_ent: 28143 cover cells, 67s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 801023565173.7681, "entry_Pi1L2": 801116787138.7876}
+query level 1: {"level": 1, "cells": 736, "infinite": 0, "entry_txtPi1L2": 546289593431.25946, "entry_Pi1L2": 546353169824.7434}
+query level 2: {"level": 2, "cells": 960, "infinite": 0, "entry_txtPi1L2": 476653143726.4532, "entry_Pi1L2": 476708615930.5466}
+query level 3: {"level": 3, "cells": 1148, "infinite": 0, "entry_txtPi1L2": 447395195745.5131, "entry_Pi1L2": 447447262951.8988}
+query level 4: {"level": 4, "cells": 1316, "infinite": 0, "entry_txtPi1L2": 439487192961.6583, "entry_Pi1L2": 439538339846.1073}
+query level 5: {"level": 5, "cells": 1474, "infinite": 0, "entry_txtPi1L2": 434716139820.98285, "entry_Pi1L2": 434766731457.1616}
+query level 6: {"level": 6, "cells": 1616, "infinite": 0, "entry_txtPi1L2": 431727338911.09015, "entry_Pi1L2": 431777582714.9378}
+query level 7: {"level": 7, "cells": 1770, "infinite": 0, "entry_txtPi1L2": 430020571548.30286, "entry_Pi1L2": 430070616721.0312}
+query level 8: {"level": 8, "cells": 1938, "infinite": 0, "entry_txtPi1L2": 428669675769.43555, "entry_Pi1L2": 428719563726.8652}
+query level 9: {"level": 9, "cells": 2102, "infinite": 0, "entry_txtPi1L2": 427535175974.3783, "entry_Pi1L2": 427584931900.3611}
+query level 10: {"level": 10, "cells": 2242, "infinite": 0, "entry_txtPi1L2": 426896416139.7355, "entry_Pi1L2": 426946097727.7718}
+REF step 4: cover 28143 cells, log10W 11.630323 (WP-F -0.2982); cpu refine 24s query 3s; at_W {"CSf3": 0.0009771717268107693, "CSh3_g1": 0.0012955324337398369, "C1L2": 0.0017107575611610539, "C1G_Pi1L2": 0.0026832402067713907, "krec_Pi1L2": 0.002796906338083031, "entry_txtPi1L2": 0.002829628424864386}
+  refine_ent 0: 28143 cells, 2 hot pieces, 2701 hot cells, best piece bound exp(3.8295); 16s
+  refine_ent: 46178 cover cells, 181s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 801023565173.7681, "entry_Pi1L2": 801116787138.7876}
+query level 1: {"level": 1, "cells": 736, "infinite": 0, "entry_txtPi1L2": 546035506768.17737, "entry_Pi1L2": 546099053591.42267}
+query level 2: {"level": 2, "cells": 960, "infinite": 0, "entry_txtPi1L2": 476312156420.8344, "entry_Pi1L2": 476367588941.3179}
+query level 3: {"level": 3, "cells": 1148, "infinite": 0, "entry_txtPi1L2": 447395195745.5131, "entry_Pi1L2": 447447262951.8988}
+query level 4: {"level": 4, "cells": 1316, "infinite": 0, "entry_txtPi1L2": 439340027443.26215, "entry_Pi1L2": 439391157200.8008}
+query level 5: {"level": 5, "cells": 1474, "infinite": 0, "entry_txtPi1L2": 434434555724.5153, "entry_Pi1L2": 434485114590.34375}
+query level 6: {"level": 6, "cells": 1622, "infinite": 0, "entry_txtPi1L2": 431463833221.22253, "entry_Pi1L2": 431514046358.6588}
+query level 7: {"level": 7, "cells": 1774, "infinite": 0, "entry_txtPi1L2": 429568877847.0098, "entry_Pi1L2": 429618870452.2779}
+query level 8: {"level": 8, "cells": 1942, "infinite": 0, "entry_txtPi1L2": 428205441847.1484, "entry_Pi1L2": 428255275777.7049}
+query level 9: {"level": 9, "cells": 2112, "infinite": 0, "entry_txtPi1L2": 427087052910.7899, "entry_Pi1L2": 427136756684.8582}
+query level 10: {"level": 10, "cells": 2246, "infinite": 0, "entry_txtPi1L2": 426359663354.61053, "entry_Pi1L2": 426409282476.13336}
+REF step 5: cover 46178 cells, log10W 11.629776 (WP-F -0.2987); cpu refine 115s query 3s; at_W {"CSf3": 0.0009701287243116478, "CSh3_g1": 0.0012861948343003784, "C1L2": 0.0016926354282014683, "C1G_Pi1L2": 0.00264889302460081, "krec_Pi1L2": 0.0027613564806945557, "entry_txtPi1L2": 0.002793662655973015}
+  refine_ent 0: 46178 cells, 2 hot pieces, 19079 hot cells, best piece bound exp(3.8282); 14s
+  refine_ent: 46178 cover cells, 25s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 801023565173.7681, "entry_Pi1L2": 801116787138.7876}
+query level 1: {"level": 1, "cells": 736, "infinite": 0, "entry_txtPi1L2": 546035506768.17737, "entry_Pi1L2": 546099053591.42267}
+query level 2: {"level": 2, "cells": 960, "infinite": 0, "entry_txtPi1L2": 476312156420.8344, "entry_Pi1L2": 476367588941.3179}
+query level 3: {"level": 3, "cells": 1148, "infinite": 0, "entry_txtPi1L2": 447395195745.5131, "entry_Pi1L2": 447447262951.8988}
+query level 4: {"level": 4, "cells": 1316, "infinite": 0, "entry_txtPi1L2": 439340027443.26215, "entry_Pi1L2": 439391157200.8008}
+query level 5: {"level": 5, "cells": 1474, "infinite": 0, "entry_txtPi1L2": 434434555724.5153, "entry_Pi1L2": 434485114590.34375}
+query level 6: {"level": 6, "cells": 1622, "infinite": 0, "entry_txtPi1L2": 431463833221.22253, "entry_Pi1L2": 431514046358.6588}
+query level 7: {"level": 7, "cells": 1774, "infinite": 0, "entry_txtPi1L2": 429568877847.0098, "entry_Pi1L2": 429618870452.2779}
+query level 8: {"level": 8, "cells": 1942, "infinite": 0, "entry_txtPi1L2": 428205441847.1484, "entry_Pi1L2": 428255275777.7049}
+query level 9: {"level": 9, "cells": 2112, "infinite": 0, "entry_txtPi1L2": 427087052910.7899, "entry_Pi1L2": 427136756684.8582}
+query level 10: {"level": 10, "cells": 2246, "infinite": 0, "entry_txtPi1L2": 426359663354.61053, "entry_Pi1L2": 426409282476.13336}
+REF step 6: cover 46178 cells, log10W 11.629776 (WP-F -0.2987); cpu refine 17s query 4s; at_W {"CSf3": 0.0009701287243116478, "CSh3_g1": 0.0012861948343003784, "C1L2": 0.0016926354282014683, "C1G_Pi1L2": 0.00264889302460081, "krec_Pi1L2": 0.0027613564806945557, "entry_txtPi1L2": 0.002793662655973015}
+  refine_ent 0: 46178 cells, 2 hot pieces, 19079 hot cells, best piece bound exp(3.8282); 15s
+  refine_ent: 46178 cover cells, 23s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 801023565173.7681, "entry_Pi1L2": 801116787138.7876}
+query level 1: {"level": 1, "cells": 736, "infinite": 0, "entry_txtPi1L2": 546035506768.17737, "entry_Pi1L2": 546099053591.42267}
+query level 2: {"level": 2, "cells": 960, "infinite": 0, "entry_txtPi1L2": 476312156420.8344, "entry_Pi1L2": 476367588941.3179}
+query level 3: {"level": 3, "cells": 1148, "infinite": 0, "entry_txtPi1L2": 447395195745.5131, "entry_Pi1L2": 447447262951.8988}
+query level 4: {"level": 4, "cells": 1316, "infinite": 0, "entry_txtPi1L2": 439340027443.26215, "entry_Pi1L2": 439391157200.8008}
+query level 5: {"level": 5, "cells": 1474, "infinite": 0, "entry_txtPi1L2": 434434555724.5153, "entry_Pi1L2": 434485114590.34375}
+query level 6: {"level": 6, "cells": 1622, "infinite": 0, "entry_txtPi1L2": 431463833221.22253, "entry_Pi1L2": 431514046358.6588}
+query level 7: {"level": 7, "cells": 1774, "infinite": 0, "entry_txtPi1L2": 429568877847.0098, "entry_Pi1L2": 429618870452.2779}
+query level 8: {"level": 8, "cells": 1942, "infinite": 0, "entry_txtPi1L2": 428205441847.1484, "entry_Pi1L2": 428255275777.7049}
+query level 9: {"level": 9, "cells": 2112, "infinite": 0, "entry_txtPi1L2": 427087052910.7899, "entry_Pi1L2": 427136756684.8582}
+query level 10: {"level": 10, "cells": 2246, "infinite": 0, "entry_txtPi1L2": 426359663354.61053, "entry_Pi1L2": 426409282476.13336}
+REF step 7: cover 46178 cells, log10W 11.629776 (WP-F -0.2987); cpu refine 18s query 4s; at_W {"CSf3": 0.0009701287243116478, "CSh3_g1": 0.0012861948343003784, "C1L2": 0.0016926354282014683, "C1G_Pi1L2": 0.00264889302460081, "krec_Pi1L2": 0.0027613564806945557, "entry_txtPi1L2": 0.002793662655973015}
+  refine_ent 0: 46178 cells, 2 hot pieces, 19079 hot cells, best piece bound exp(3.8282); 12s
+  refine_ent: 46178 cover cells, 35s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 801023565173.7681, "entry_Pi1L2": 801116787138.7876}
+query level 1: {"level": 1, "cells": 736, "infinite": 0, "entry_txtPi1L2": 546035506768.17737, "entry_Pi1L2": 546099053591.42267}
+query level 2: {"level": 2, "cells": 960, "infinite": 0, "entry_txtPi1L2": 476312156420.8344, "entry_Pi1L2": 476367588941.3179}
+query level 3: {"level": 3, "cells": 1148, "infinite": 0, "entry_txtPi1L2": 447395195745.5131, "entry_Pi1L2": 447447262951.8988}
+query level 4: {"level": 4, "cells": 1316, "infinite": 0, "entry_txtPi1L2": 439340027443.26215, "entry_Pi1L2": 439391157200.8008}
+query level 5: {"level": 5, "cells": 1474, "infinite": 0, "entry_txtPi1L2": 434434555724.5153, "entry_Pi1L2": 434485114590.34375}
+query level 6: {"level": 6, "cells": 1622, "infinite": 0, "entry_txtPi1L2": 431463833221.22253, "entry_Pi1L2": 431514046358.6588}
+query level 7: {"level": 7, "cells": 1774, "infinite": 0, "entry_txtPi1L2": 429568877847.0098, "entry_Pi1L2": 429618870452.2779}
+query level 8: {"level": 8, "cells": 1942, "infinite": 0, "entry_txtPi1L2": 428205441847.1484, "entry_Pi1L2": 428255275777.7049}
+query level 9: {"level": 9, "cells": 2112, "infinite": 0, "entry_txtPi1L2": 427087052910.7899, "entry_Pi1L2": 427136756684.8582}
+query level 10: {"level": 10, "cells": 2246, "infinite": 0, "entry_txtPi1L2": 426359663354.61053, "entry_Pi1L2": 426409282476.13336}
+REF step 8: cover 46178 cells, log10W 11.629776 (WP-F -0.2987); cpu refine 17s query 4s; at_W {"CSf3": 0.0009701287243116478, "CSh3_g1": 0.0012861948343003784, "C1L2": 0.0016926354282014683, "C1G_Pi1L2": 0.00264889302460081, "krec_Pi1L2": 0.0027613564806945557, "entry_txtPi1L2": 0.002793662655973015}
+  refine_ent 0: 46178 cells, 2 hot pieces, 19079 hot cells, best piece bound exp(3.8282); 35s
+  refine_ent: 46178 cover cells, 53s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 801023565173.7681, "entry_Pi1L2": 801116787138.7876}
+query level 1: {"level": 1, "cells": 736, "infinite": 0, "entry_txtPi1L2": 546035506768.17737, "entry_Pi1L2": 546099053591.42267}
+query level 2: {"level": 2, "cells": 960, "infinite": 0, "entry_txtPi1L2": 476312156420.8344, "entry_Pi1L2": 476367588941.3179}
+query level 3: {"level": 3, "cells": 1148, "infinite": 0, "entry_txtPi1L2": 447395195745.5131, "entry_Pi1L2": 447447262951.8988}
+query level 4: {"level": 4, "cells": 1316, "infinite": 0, "entry_txtPi1L2": 439340027443.26215, "entry_Pi1L2": 439391157200.8008}
+query level 5: {"level": 5, "cells": 1474, "infinite": 0, "entry_txtPi1L2": 434434555724.5153, "entry_Pi1L2": 434485114590.34375}
+query level 6: {"level": 6, "cells": 1622, "infinite": 0, "entry_txtPi1L2": 431463833221.22253, "entry_Pi1L2": 431514046358.6588}
+query level 7: {"level": 7, "cells": 1774, "infinite": 0, "entry_txtPi1L2": 429568877847.0098, "entry_Pi1L2": 429618870452.2779}
+query level 8: {"level": 8, "cells": 1942, "infinite": 0, "entry_txtPi1L2": 428205441847.1484, "entry_Pi1L2": 428255275777.7049}
+query level 9: {"level": 9, "cells": 2112, "infinite": 0, "entry_txtPi1L2": 427087052910.7899, "entry_Pi1L2": 427136756684.8582}
+query level 10: {"level": 10, "cells": 2246, "infinite": 0, "entry_txtPi1L2": 426359663354.61053, "entry_Pi1L2": 426409282476.13336}
+REF step 9: cover 46178 cells, log10W 11.629776 (WP-F -0.2987); cpu refine 18s query 4s; at_W {"CSf3": 0.0009701287243116478, "CSh3_g1": 0.0012861948343003784, "C1L2": 0.0016926354282014683, "C1G_Pi1L2": 0.00264889302460081, "krec_Pi1L2": 0.0027613564806945557, "entry_txtPi1L2": 0.002793662655973015}
+  refine_ent 0: 46178 cells, 2 hot pieces, 19079 hot cells, best piece bound exp(3.8282); 25s
+  refine_ent: 46178 cover cells, 54s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 801023565173.7681, "entry_Pi1L2": 801116787138.7876}
+query level 1: {"level": 1, "cells": 736, "infinite": 0, "entry_txtPi1L2": 546035506768.17737, "entry_Pi1L2": 546099053591.42267}
+query level 2: {"level": 2, "cells": 960, "infinite": 0, "entry_txtPi1L2": 476312156420.8344, "entry_Pi1L2": 476367588941.3179}
+query level 3: {"level": 3, "cells": 1148, "infinite": 0, "entry_txtPi1L2": 447395195745.5131, "entry_Pi1L2": 447447262951.8988}
+query level 4: {"level": 4, "cells": 1316, "infinite": 0, "entry_txtPi1L2": 439340027443.26215, "entry_Pi1L2": 439391157200.8008}
+query level 5: {"level": 5, "cells": 1474, "infinite": 0, "entry_txtPi1L2": 434434555724.5153, "entry_Pi1L2": 434485114590.34375}
+query level 6: {"level": 6, "cells": 1622, "infinite": 0, "entry_txtPi1L2": 431463833221.22253, "entry_Pi1L2": 431514046358.6588}
+query level 7: {"level": 7, "cells": 1774, "infinite": 0, "entry_txtPi1L2": 429568877847.0098, "entry_Pi1L2": 429618870452.2779}
+query level 8: {"level": 8, "cells": 1942, "infinite": 0, "entry_txtPi1L2": 428205441847.1484, "entry_Pi1L2": 428255275777.7049}
+query level 9: {"level": 9, "cells": 2112, "infinite": 0, "entry_txtPi1L2": 427087052910.7899, "entry_Pi1L2": 427136756684.8582}
+query level 10: {"level": 10, "cells": 2246, "infinite": 0, "entry_txtPi1L2": 426359663354.61053, "entry_Pi1L2": 426409282476.13336}
+REF step 10: cover 46178 cells, log10W 11.629776 (WP-F -0.2987); cpu refine 17s query 4s; at_W {"CSf3": 0.0009701287243116478, "CSh3_g1": 0.0012861948343003784, "C1L2": 0.0016926354282014683, "C1G_Pi1L2": 0.00264889302460081, "krec_Pi1L2": 0.0027613564806945557, "entry_txtPi1L2": 0.002793662655973015}
+nodes: log10 W 11.475047 at node [22, 32, 14] over 12150 inside nodes; {"CSf3": 0.00098182290077624, "CSh3_g1": 0.001305117908092313, "C1L2": 0.0020230697044818485, "C1G_Pi1L2": 0.003210470866404982, "krec_Pi1L2": 0.0033448154471187454}; cpu 5s
+points: log10 W 11.626718 over 430 points in the top query cells; at [-0.03617296814918518, 0.944140625, 0.983984375] {"CSf3": 0.0009648199327293171, "CSh3_g1": 0.0012791564484259514, "C1L2": 0.001676343147332728, "C1G_Pi1L2": 0.002622543936635663, "krec_Pi1L2": 0.0027339265871235254}
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 796937885638.2329, "entry_Pi1L2": 797030632117.772}
+query level 1: {"level": 1, "cells": 736, "infinite": 0, "entry_txtPi1L2": 542133031186.27563, "entry_Pi1L2": 542196123845.0518}
+query level 2: {"level": 2, "cells": 960, "infinite": 0, "entry_txtPi1L2": 472082968045.18726, "entry_Pi1L2": 472137908378.8388}
+query level 3: {"level": 3, "cells": 1148, "infinite": 0, "entry_txtPi1L2": 442831004945.95233, "entry_Pi1L2": 442882540978.40814}
+query level 4: {"level": 4, "cells": 1312, "infinite": 0, "entry_txtPi1L2": 434558750958.89087, "entry_Pi1L2": 434609324278.3812}
+query level 5: {"level": 5, "cells": 1474, "infinite": 0, "entry_txtPi1L2": 429969939821.6743, "entry_Pi1L2": 430019979101.9554}
+query level 6: {"level": 6, "cells": 1618, "infinite": 0, "entry_txtPi1L2": 426887610577.18475, "entry_Pi1L2": 426937291140.4424}
+query level 7: {"level": 7, "cells": 1774, "infinite": 0, "entry_txtPi1L2": 425173842040.9972, "entry_Pi1L2": 425223323158.34906}
+query level 8: {"level": 8, "cells": 1940, "infinite": 0, "entry_txtPi1L2": 423857089150.3272, "entry_Pi1L2": 423906417025.88043}
+query level 9: {"level": 9, "cells": 2102, "infinite": 0, "entry_txtPi1L2": 422605543589.12335, "entry_Pi1L2": 422654725811.6126}
+query level 10: {"level": 10, "cells": 2246, "infinite": 0, "entry_txtPi1L2": 421929675829.89777, "entry_Pi1L2": 421978779395.8739}
+final covq query: log10W 11.625240 (WP-F -0.3033), 2246 cells, cpu 246s; at_W {"CSf3": 0.0009686276665030073, "CSh3_g1": 0.0012842047346867116, "C1L2": 0.001686345351307825, "C1G_Pi1L2": 0.002639597186162488, "krec_Pi1L2": 0.002722445537990687, "entry_txtPi1L2": 0.002754296479131856}
+DONE z0cbn1 log10W 11.634974 (record 11.297089, +0.3379; WP-F -0.2935) levels 11 cpu 704s (query 3s) wall 1931s VmHWM 762 MB; at_W {"CSf3": 0.0009707548318325213, "CSh3_g1": 0.0012870249264715337, "C1L2": 0.0017148496138709981, "C1G_Pi1L2": 0.0026841235120517257, "krec_Pi1L2": 0.0027980578352183377, "entry_txtPi1L2": 0.0028307933938091267}
+=== variant z0cbR: {"COVER": "o2cov_s1_A_base.npz", "SEL1": "own", "SEL0": "pi1", "QTOP": 32, "QMAX": 14, "QTOL": 0.002, "O2": "cov", "CANDS": "fine", "ZETA0": "zeta0_t1e-06.npz", "YF": "1e-06", "ZETA1": "zeta1_ev_lJ.npz"}
+zeroth-order choices: u0 = zeta0 x rule C (zeta0 t=1e-06), y0^h = 1e-06 mu^-2
+build restored from /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wdec/out/build_s1_A_zeta0_t1e-06_yf1e-06_cvbase.pkl (24921 cover cells)
+O2 cov: 9817 of 24921 cover cells inside a source cell (9817 sources); on them frak z' median -0.225 dec, r_sharp median -1.192 dec below the table; 2s
+ZETA1 zeta1 ev_lJ: u1 = zeta1 x PORT-B rule; zeta1 on the cover cells in [0.4532, 0.8963], median spread zhi/zlo 1.0743
+CANDS fine: 1850 candidate forms (PORT-B 169)
+SEL0 pi1: 63 forms selected on If3/Ih3 among 1850; 210s
+SEL1 own: 65 first-order forms selected among 1850 (zeroth order keeps 63); 477s
+built and switched: 24921 cover cells, cpu 158s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 946395875784.0173, "entry_Pi1L2": 946506015968.4797}
+query level 1: {"level": 1, "cells": 736, "infinite": 0, "entry_txtPi1L2": 523689130806.7891, "entry_Pi1L2": 523750076991.091}
+query level 2: {"level": 2, "cells": 960, "infinite": 0, "entry_txtPi1L2": 457010807878.7689, "entry_Pi1L2": 457063994136.1999}
+query level 3: {"level": 3, "cells": 1164, "infinite": 0, "entry_txtPi1L2": 435381803131.3235, "entry_Pi1L2": 435432472236.4363}
+query level 4: {"level": 4, "cells": 1360, "infinite": 0, "entry_txtPi1L2": 424625567974.494, "entry_Pi1L2": 424674985284.5023}
+query level 5: {"level": 5, "cells": 1524, "infinite": 0, "entry_txtPi1L2": 419676268385.51025, "entry_Pi1L2": 419725109703.18427}
+query level 6: {"level": 6, "cells": 1680, "infinite": 0, "entry_txtPi1L2": 416568091156.67633, "entry_Pi1L2": 416616570749.1757}
+query level 7: {"level": 7, "cells": 1834, "infinite": 0, "entry_txtPi1L2": 413913521908.84717, "entry_Pi1L2": 413961692566.41345}
+query level 8: {"level": 8, "cells": 1986, "infinite": 0, "entry_txtPi1L2": 412325169014.56903, "entry_Pi1L2": 412373154821.9207}
+query level 9: {"level": 9, "cells": 2158, "infinite": 0, "entry_txtPi1L2": 411136767092.6966, "entry_Pi1L2": 411184614595.54987}
+query level 10: {"level": 10, "cells": 2332, "infinite": 0, "entry_txtPi1L2": 410052777361.3133, "entry_Pi1L2": 410100498711.008}
+query level 11: {"level": 11, "cells": 2476, "infinite": 0, "entry_txtPi1L2": 409348503528.4334, "entry_Pi1L2": 409396142915.7571}
+points: log10 W 11.609141 over 530 points in the top query cells; at [-0.03617296814918518, 0.941015625, 0.999609375] {"CSf3": 0.0009644104918676474, "CSh3_g1": 0.0012786136125032186, "C1L2": 0.0015758177677931107, "C1G_Pi1L2": 0.002526572517264762, "krec_Pi1L2": 0.0026313001067404134}
+  refine_ent 0: 24921 cells, 2 hot pieces, 8 hot cells, best piece bound exp(3.7882); 11s
+  refine_ent: 24977 cover cells, 22s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 946395875784.0173, "entry_Pi1L2": 946506015968.4797}
+query level 1: {"level": 1, "cells": 736, "infinite": 0, "entry_txtPi1L2": 515972070838.98566, "entry_Pi1L2": 516032118922.99976}
+query level 2: {"level": 2, "cells": 960, "infinite": 0, "entry_txtPi1L2": 452115232659.5227, "entry_Pi1L2": 452167849176.9838}
+query level 3: {"level": 3, "cells": 1168, "infinite": 0, "entry_txtPi1L2": 431884929119.892, "entry_Pi1L2": 431935191263.8604}
+query level 4: {"level": 4, "cells": 1372, "infinite": 0, "entry_txtPi1L2": 420421120708.3215, "entry_Pi1L2": 420470048710.8325}
+query level 5: {"level": 5, "cells": 1540, "infinite": 0, "entry_txtPi1L2": 415493706783.2215, "entry_Pi1L2": 415542061340.42004}
+query level 6: {"level": 6, "cells": 1698, "infinite": 0, "entry_txtPi1L2": 411812722749.377, "entry_Pi1L2": 411860648918.97284}
+query level 7: {"level": 7, "cells": 1864, "infinite": 0, "entry_txtPi1L2": 409250559650.5037, "entry_Pi1L2": 409298187639.26044}
+query level 8: {"level": 8, "cells": 2020, "infinite": 0, "entry_txtPi1L2": 407337217336.5209, "entry_Pi1L2": 407384622653.2639}
+query level 9: {"level": 9, "cells": 2182, "infinite": 0, "entry_txtPi1L2": 405918751156.55725, "entry_Pi1L2": 405965991394.25604}
+query level 10: {"level": 10, "cells": 2346, "infinite": 0, "entry_txtPi1L2": 404724635757.84436, "entry_Pi1L2": 404771737026.1185}
+query level 11: {"level": 11, "cells": 2510, "infinite": 0, "entry_txtPi1L2": 403709462507.8717, "entry_Pi1L2": 403756445631.75006}
+query level 12: {"level": 12, "cells": 2648, "infinite": 0, "entry_txtPi1L2": 403121238582.17975, "entry_Pi1L2": 403168153249.40753}
+REF step 1: cover 24977 cells, log10W 11.605436 (WP-F -0.3231); cpu refine 12s query 4s; at_W {"CSf3": 0.0010172574879287325, "CSh3_g1": 0.0013486780602807952, "C1L2": 0.0016352332251635656, "C1G_Pi1L2": 0.0026242666033688164, "krec_Pi1L2": 0.002732960082500269, "entry_txtPi1L2": 0.0027649340373559926}
+  refine_ent 0: 24977 cells, 2 hot pieces, 50 hot cells, best piece bound exp(3.7737); 19s
+  refine_ent: 25311 cover cells, 44s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 946395875784.0173, "entry_Pi1L2": 946506015968.4797}
+query level 1: {"level": 1, "cells": 736, "infinite": 0, "entry_txtPi1L2": 509201045987.3615, "entry_Pi1L2": 509260306069.28766}
+query level 2: {"level": 2, "cells": 960, "infinite": 0, "entry_txtPi1L2": 450541653157.3137, "entry_Pi1L2": 450594086543.86633}
+query level 3: {"level": 3, "cells": 1168, "infinite": 0, "entry_txtPi1L2": 427237606666.1047, "entry_Pi1L2": 427287327961.4014}
+query level 4: {"level": 4, "cells": 1372, "infinite": 0, "entry_txtPi1L2": 417126608920.19977, "entry_Pi1L2": 417175153512.18945}
+query level 5: {"level": 5, "cells": 1546, "infinite": 0, "entry_txtPi1L2": 412068614868.24664, "entry_Pi1L2": 412116570818.19745}
+query level 6: {"level": 6, "cells": 1718, "infinite": 0, "entry_txtPi1L2": 408329761523.3802, "entry_Pi1L2": 408377282350.9815}
+query level 7: {"level": 7, "cells": 1872, "infinite": 0, "entry_txtPi1L2": 405077289515.3278, "entry_Pi1L2": 405124431824.9367}
+query level 8: {"level": 8, "cells": 2030, "infinite": 0, "entry_txtPi1L2": 402520101878.7995, "entry_Pi1L2": 402566946586.6064}
+query level 9: {"level": 9, "cells": 2182, "infinite": 0, "entry_txtPi1L2": 400940237899.9462, "entry_Pi1L2": 400986898745.46625}
+query level 10: {"level": 10, "cells": 2350, "infinite": 0, "entry_txtPi1L2": 399729646047.1342, "entry_Pi1L2": 399776166005.72375}
+query level 11: {"level": 11, "cells": 2516, "infinite": 0, "entry_txtPi1L2": 398645580766.18567, "entry_Pi1L2": 398691974562.8243}
+query level 12: {"level": 12, "cells": 2662, "infinite": 0, "entry_txtPi1L2": 398014332051.01996, "entry_Pi1L2": 398060652383.8453}
+REF step 2: cover 25311 cells, log10W 11.599899 (WP-F -0.3286); cpu refine 14s query 4s; at_W {"CSf3": 0.0009686276665030073, "CSh3_g1": 0.0012842047346867116, "C1L2": 0.0015406929195271079, "C1G_Pi1L2": 0.002465730873733337, "krec_Pi1L2": 0.002568134939115988, "entry_txtPi1L2": 0.002598180541001098}
+  refine_ent 0: 25311 cells, 2 hot pieces, 246 hot cells, best piece bound exp(3.7601); 19s
+  refine_ent: 26987 cover cells, 74s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 946395875784.0173, "entry_Pi1L2": 946506015968.4797}
+query level 1: {"level": 1, "cells": 736, "infinite": 0, "entry_txtPi1L2": 505702818122.2659, "entry_Pi1L2": 505761671085.48816}
+query level 2: {"level": 2, "cells": 960, "infinite": 0, "entry_txtPi1L2": 448324386016.20605, "entry_Pi1L2": 448376561360.4127}
+query level 3: {"level": 3, "cells": 1172, "infinite": 0, "entry_txtPi1L2": 426319852111.5731, "entry_Pi1L2": 426369466599.921}
+query level 4: {"level": 4, "cells": 1372, "infinite": 0, "entry_txtPi1L2": 416349474406.23047, "entry_Pi1L2": 416397928556.42834}
+query level 5: {"level": 5, "cells": 1556, "infinite": 0, "entry_txtPi1L2": 410592493670.2609, "entry_Pi1L2": 410640277831.3598}
+query level 6: {"level": 6, "cells": 1722, "infinite": 0, "entry_txtPi1L2": 406239486659.493, "entry_Pi1L2": 406286764223.9261}
+query level 7: {"level": 7, "cells": 1886, "infinite": 0, "entry_txtPi1L2": 402795534139.1634, "entry_Pi1L2": 402842410901.3788}
+query level 8: {"level": 8, "cells": 2034, "infinite": 0, "entry_txtPi1L2": 400301736664.6686, "entry_Pi1L2": 400348323202.33746}
+query level 9: {"level": 9, "cells": 2196, "infinite": 0, "entry_txtPi1L2": 398519250152.5255, "entry_Pi1L2": 398565629246.9899}
+query level 10: {"level": 10, "cells": 2358, "infinite": 0, "entry_txtPi1L2": 397397045774.79126, "entry_Pi1L2": 397443294268.73175}
+query level 11: {"level": 11, "cells": 2528, "infinite": 0, "entry_txtPi1L2": 396284249969.61163, "entry_Pi1L2": 396330368957.98425}
+query level 12: {"level": 12, "cells": 2688, "infinite": 0, "entry_txtPi1L2": 395542296270.67633, "entry_Pi1L2": 395588328911.5496}
+query level 13: {"level": 13, "cells": 2836, "infinite": 0, "entry_txtPi1L2": 394997846542.1579, "entry_Pi1L2": 395043815820.7586}
+REF step 3: cover 26987 cells, log10W 11.596595 (WP-F -0.3319); cpu refine 23s query 5s; at_W {"CSf3": 0.0009702780346294536, "CSh3_g1": 0.0012863927896383217, "C1L2": 0.0015300646028709208, "C1G_Pi1L2": 0.0024565377145844116, "krec_Pi1L2": 0.002558238870036828, "entry_txtPi1L2": 0.0025881686939901592}
+  refine_ent 0: 26987 cells, 2 hot pieces, 1257 hot cells, best piece bound exp(3.7533); 18s
+  refine_ent: 35760 cover cells, 284s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 946395875784.0173, "entry_Pi1L2": 946506015968.4797}
+query level 1: {"level": 1, "cells": 736, "infinite": 0, "entry_txtPi1L2": 504778719368.4415, "entry_Pi1L2": 504837464786.3861}
+query level 2: {"level": 2, "cells": 960, "infinite": 0, "entry_txtPi1L2": 447438589059.15393, "entry_Pi1L2": 447490661315.59076}
+query level 3: {"level": 3, "cells": 1172, "infinite": 0, "entry_txtPi1L2": 425668121689.0999, "entry_Pi1L2": 425717660330.003}
+query level 4: {"level": 4, "cells": 1372, "infinite": 0, "entry_txtPi1L2": 415958662287.66174, "entry_Pi1L2": 416007070955.7101}
+query level 5: {"level": 5, "cells": 1552, "infinite": 0, "entry_txtPi1L2": 409969555344.3502, "entry_Pi1L2": 410017267008.7868}
+query level 6: {"level": 6, "cells": 1722, "infinite": 0, "entry_txtPi1L2": 406014610482.34796, "entry_Pi1L2": 406061861876.01654}
+query level 7: {"level": 7, "cells": 1886, "infinite": 0, "entry_txtPi1L2": 402052228455.5224, "entry_Pi1L2": 402099018712.8964}
+query level 8: {"level": 8, "cells": 2038, "infinite": 0, "entry_txtPi1L2": 399792429039.50287, "entry_Pi1L2": 399838956304.6863}
+query level 9: {"level": 9, "cells": 2200, "infinite": 0, "entry_txtPi1L2": 397980349976.97015, "entry_Pi1L2": 398026666355.0108}
+query level 10: {"level": 10, "cells": 2362, "infinite": 0, "entry_txtPi1L2": 396679454406.81256, "entry_Pi1L2": 396725619388.50653}
+query level 11: {"level": 11, "cells": 2524, "infinite": 0, "entry_txtPi1L2": 395699558870.099, "entry_Pi1L2": 395745609812.9664}
+query level 12: {"level": 12, "cells": 2688, "infinite": 0, "entry_txtPi1L2": 394825309821.9484, "entry_Pi1L2": 394871259020.97485}
+query level 13: {"level": 13, "cells": 2836, "infinite": 0, "entry_txtPi1L2": 394320713697.75586, "entry_Pi1L2": 394366604172.6145}
+REF step 4: cover 35760 cells, log10W 11.595850 (WP-F -0.3326); cpu refine 81s query 5s; at_W {"CSf3": 0.0009687244031532365, "CSh3_g1": 0.0012843329879552669, "C1L2": 0.0015255161035705263, "C1G_Pi1L2": 0.0024493790547897337, "krec_Pi1L2": 0.002550778439421294, "entry_txtPi1L2": 0.002580620980917325}
+  refine_ent 0: 35760 cells, 2 hot pieces, 7640 hot cells, best piece bound exp(3.7515); 27s
+  refine_ent: 35760 cover cells, 49s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 946395875784.0173, "entry_Pi1L2": 946506015968.4797}
+query level 1: {"level": 1, "cells": 736, "infinite": 0, "entry_txtPi1L2": 504778719368.4415, "entry_Pi1L2": 504837464786.3861}
+query level 2: {"level": 2, "cells": 960, "infinite": 0, "entry_txtPi1L2": 447438589059.15393, "entry_Pi1L2": 447490661315.59076}
+query level 3: {"level": 3, "cells": 1172, "infinite": 0, "entry_txtPi1L2": 425668121689.0999, "entry_Pi1L2": 425717660330.003}
+query level 4: {"level": 4, "cells": 1372, "infinite": 0, "entry_txtPi1L2": 415958662287.66174, "entry_Pi1L2": 416007070955.7101}
+query level 5: {"level": 5, "cells": 1552, "infinite": 0, "entry_txtPi1L2": 409969555344.3502, "entry_Pi1L2": 410017267008.7868}
+query level 6: {"level": 6, "cells": 1722, "infinite": 0, "entry_txtPi1L2": 406014610482.34796, "entry_Pi1L2": 406061861876.01654}
+query level 7: {"level": 7, "cells": 1886, "infinite": 0, "entry_txtPi1L2": 402052228455.5224, "entry_Pi1L2": 402099018712.8964}
+query level 8: {"level": 8, "cells": 2038, "infinite": 0, "entry_txtPi1L2": 399792429039.50287, "entry_Pi1L2": 399838956304.6863}
+query level 9: {"level": 9, "cells": 2200, "infinite": 0, "entry_txtPi1L2": 397980349976.97015, "entry_Pi1L2": 398026666355.0108}
+query level 10: {"level": 10, "cells": 2362, "infinite": 0, "entry_txtPi1L2": 396679454406.81256, "entry_Pi1L2": 396725619388.50653}
+query level 11: {"level": 11, "cells": 2524, "infinite": 0, "entry_txtPi1L2": 395699558870.099, "entry_Pi1L2": 395745609812.9664}
+query level 12: {"level": 12, "cells": 2688, "infinite": 0, "entry_txtPi1L2": 394825309821.9484, "entry_Pi1L2": 394871259020.97485}
+query level 13: {"level": 13, "cells": 2836, "infinite": 0, "entry_txtPi1L2": 394320713697.75586, "entry_Pi1L2": 394366604172.6145}
+REF step 5: cover 35760 cells, log10W 11.595850 (WP-F -0.3326); cpu refine 15s query 5s; at_W {"CSf3": 0.0009687244031532365, "CSh3_g1": 0.0012843329879552669, "C1L2": 0.0015255161035705263, "C1G_Pi1L2": 0.0024493790547897337, "krec_Pi1L2": 0.002550778439421294, "entry_txtPi1L2": 0.002580620980917325}
+  refine_ent 0: 35760 cells, 2 hot pieces, 7640 hot cells, best piece bound exp(3.7515); 25s
+  refine_ent: 35760 cover cells, 42s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 946395875784.0173, "entry_Pi1L2": 946506015968.4797}
+query level 1: {"level": 1, "cells": 736, "infinite": 0, "entry_txtPi1L2": 504778719368.4415, "entry_Pi1L2": 504837464786.3861}
+query level 2: {"level": 2, "cells": 960, "infinite": 0, "entry_txtPi1L2": 447438589059.15393, "entry_Pi1L2": 447490661315.59076}
+query level 3: {"level": 3, "cells": 1172, "infinite": 0, "entry_txtPi1L2": 425668121689.0999, "entry_Pi1L2": 425717660330.003}
+query level 4: {"level": 4, "cells": 1372, "infinite": 0, "entry_txtPi1L2": 415958662287.66174, "entry_Pi1L2": 416007070955.7101}
+query level 5: {"level": 5, "cells": 1552, "infinite": 0, "entry_txtPi1L2": 409969555344.3502, "entry_Pi1L2": 410017267008.7868}
+query level 6: {"level": 6, "cells": 1722, "infinite": 0, "entry_txtPi1L2": 406014610482.34796, "entry_Pi1L2": 406061861876.01654}
+query level 7: {"level": 7, "cells": 1886, "infinite": 0, "entry_txtPi1L2": 402052228455.5224, "entry_Pi1L2": 402099018712.8964}
+query level 8: {"level": 8, "cells": 2038, "infinite": 0, "entry_txtPi1L2": 399792429039.50287, "entry_Pi1L2": 399838956304.6863}
+query level 9: {"level": 9, "cells": 2200, "infinite": 0, "entry_txtPi1L2": 397980349976.97015, "entry_Pi1L2": 398026666355.0108}
+query level 10: {"level": 10, "cells": 2362, "infinite": 0, "entry_txtPi1L2": 396679454406.81256, "entry_Pi1L2": 396725619388.50653}
+query level 11: {"level": 11, "cells": 2524, "infinite": 0, "entry_txtPi1L2": 395699558870.099, "entry_Pi1L2": 395745609812.9664}
+query level 12: {"level": 12, "cells": 2688, "infinite": 0, "entry_txtPi1L2": 394825309821.9484, "entry_Pi1L2": 394871259020.97485}
+query level 13: {"level": 13, "cells": 2836, "infinite": 0, "entry_txtPi1L2": 394320713697.75586, "entry_Pi1L2": 394366604172.6145}
+REF step 6: cover 35760 cells, log10W 11.595850 (WP-F -0.3326); cpu refine 14s query 5s; at_W {"CSf3": 0.0009687244031532365, "CSh3_g1": 0.0012843329879552669, "C1L2": 0.0015255161035705263, "C1G_Pi1L2": 0.0024493790547897337, "krec_Pi1L2": 0.002550778439421294, "entry_txtPi1L2": 0.002580620980917325}
+  refine_ent 0: 35760 cells, 2 hot pieces, 7640 hot cells, best piece bound exp(3.7515); 20s
+  refine_ent: 35760 cover cells, 33s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 946395875784.0173, "entry_Pi1L2": 946506015968.4797}
+query level 1: {"level": 1, "cells": 736, "infinite": 0, "entry_txtPi1L2": 504778719368.4415, "entry_Pi1L2": 504837464786.3861}
+query level 2: {"level": 2, "cells": 960, "infinite": 0, "entry_txtPi1L2": 447438589059.15393, "entry_Pi1L2": 447490661315.59076}
+query level 3: {"level": 3, "cells": 1172, "infinite": 0, "entry_txtPi1L2": 425668121689.0999, "entry_Pi1L2": 425717660330.003}
+query level 4: {"level": 4, "cells": 1372, "infinite": 0, "entry_txtPi1L2": 415958662287.66174, "entry_Pi1L2": 416007070955.7101}
+query level 5: {"level": 5, "cells": 1552, "infinite": 0, "entry_txtPi1L2": 409969555344.3502, "entry_Pi1L2": 410017267008.7868}
+query level 6: {"level": 6, "cells": 1722, "infinite": 0, "entry_txtPi1L2": 406014610482.34796, "entry_Pi1L2": 406061861876.01654}
+query level 7: {"level": 7, "cells": 1886, "infinite": 0, "entry_txtPi1L2": 402052228455.5224, "entry_Pi1L2": 402099018712.8964}
+query level 8: {"level": 8, "cells": 2038, "infinite": 0, "entry_txtPi1L2": 399792429039.50287, "entry_Pi1L2": 399838956304.6863}
+query level 9: {"level": 9, "cells": 2200, "infinite": 0, "entry_txtPi1L2": 397980349976.97015, "entry_Pi1L2": 398026666355.0108}
+query level 10: {"level": 10, "cells": 2362, "infinite": 0, "entry_txtPi1L2": 396679454406.81256, "entry_Pi1L2": 396725619388.50653}
+query level 11: {"level": 11, "cells": 2524, "infinite": 0, "entry_txtPi1L2": 395699558870.099, "entry_Pi1L2": 395745609812.9664}
+query level 12: {"level": 12, "cells": 2688, "infinite": 0, "entry_txtPi1L2": 394825309821.9484, "entry_Pi1L2": 394871259020.97485}
+query level 13: {"level": 13, "cells": 2836, "infinite": 0, "entry_txtPi1L2": 394320713697.75586, "entry_Pi1L2": 394366604172.6145}
+REF step 7: cover 35760 cells, log10W 11.595850 (WP-F -0.3326); cpu refine 16s query 5s; at_W {"CSf3": 0.0009687244031532365, "CSh3_g1": 0.0012843329879552669, "C1L2": 0.0015255161035705263, "C1G_Pi1L2": 0.0024493790547897337, "krec_Pi1L2": 0.002550778439421294, "entry_txtPi1L2": 0.002580620980917325}
+points: log10 W 11.594024 over 470 points in the top query cells; at [-0.03626835346221924, 0.9466796875, 0.9998046875] {"CSf3": 0.0009638542118623406, "CSh3_g1": 0.0012778760975205984, "C1L2": 0.001516000500431895, "C1G_Pi1L2": 0.0024324643775397864, "krec_Pi1L2": 0.0025332317649125104}
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 941633312361.1537, "entry_Pi1L2": 941742898285.367}
+query level 1: {"level": 1, "cells": 736, "infinite": 0, "entry_txtPi1L2": 501247573748.35, "entry_Pi1L2": 501305908216.6699}
+query level 2: {"level": 2, "cells": 960, "infinite": 0, "entry_txtPi1L2": 443185500603.91626, "entry_Pi1L2": 443237077892.0645}
+query level 3: {"level": 3, "cells": 1168, "infinite": 0, "entry_txtPi1L2": 421470518073.9462, "entry_Pi1L2": 421519568203.80615}
+query level 4: {"level": 4, "cells": 1372, "infinite": 0, "entry_txtPi1L2": 412108044021.73944, "entry_Pi1L2": 412156004560.39825}
+query level 5: {"level": 5, "cells": 1556, "infinite": 0, "entry_txtPi1L2": 406403734889.45795, "entry_Pi1L2": 406451031568.86273}
+query level 6: {"level": 6, "cells": 1722, "infinite": 0, "entry_txtPi1L2": 401976093362.5289, "entry_Pi1L2": 402022874759.4108}
+query level 7: {"level": 7, "cells": 1886, "infinite": 0, "entry_txtPi1L2": 398336513685.78705, "entry_Pi1L2": 398382871513.6455}
+query level 8: {"level": 8, "cells": 2034, "infinite": 0, "entry_txtPi1L2": 395818092927.8552, "entry_Pi1L2": 395864157665.545}
+query level 9: {"level": 9, "cells": 2196, "infinite": 0, "entry_txtPi1L2": 393877975606.72217, "entry_Pi1L2": 393923814556.3616}
+query level 10: {"level": 10, "cells": 2358, "infinite": 0, "entry_txtPi1L2": 392636249757.7245, "entry_Pi1L2": 392681944197.10394}
+query level 11: {"level": 11, "cells": 2524, "infinite": 0, "entry_txtPi1L2": 391655329075.7704, "entry_Pi1L2": 391700909357.01825}
+query level 12: {"level": 12, "cells": 2678, "infinite": 0, "entry_txtPi1L2": 390820909224.38104, "entry_Pi1L2": 390866392397.0524}
+query level 13: {"level": 13, "cells": 2832, "infinite": 0, "entry_txtPi1L2": 390274576603.26306, "entry_Pi1L2": 390319996194.53345}
+final covq query: log10W 11.591370 (WP-F -0.3371), 2832 cells, cpu 317s; at_W {"CSf3": 0.0009706002822944433, "CSh3_g1": 0.0012868200249852282, "C1L2": 0.001530161736366066, "C1G_Pi1L2": 0.0024555759492540484, "krec_Pi1L2": 0.002530769923790619, "entry_txtPi1L2": 0.0025603783779395268}
+DONE z0cbR log10W 11.612093 (record 11.297089, +0.3150; WP-F -0.3164) levels 12 cpu 691s (query 5s) wall 2068s VmHWM 767 MB; at_W {"CSf3": 0.0009681412352416978, "CSh3_g1": 0.0012835598250372398, "C1L2": 0.0015810531761296083, "C1G_Pi1L2": 0.0025335666867482005, "krec_Pi1L2": 0.0026386424393976308, "entry_txtPi1L2": 0.0026695129357425726}
+=== variant z0cbrc: {"COVER": "o2cov_s1_A_base.npz", "SEL1": "own", "SEL0": "pi1", "QTOP": 32, "QMAX": 14, "LEAF": "rc7cr", "QTOL": 0.002, "O2": "cov", "CANDS": "fine", "ZETA0": "zeta0_t1e-06.npz", "YF": "1e-06", "ZETA1": "zeta1_ev_lJ.npz"}
+zeroth-order choices: u0 = zeta0 x rule C (zeta0 t=1e-06), y0^h = 1e-06 mu^-2
+build restored from /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wdec/out/build_s1_A_zeta0_t1e-06_yf1e-06_cvbase.pkl (24921 cover cells)
+leaf rc7cr: x 0.17, s1 9.690654422e-05, x^psi 0.000561376, x^psi_q 0.00982948; first-order brackets re-formed (apply re-forms their tables)
+O2 cov: 9817 of 24921 cover cells inside a source cell (9817 sources); on them frak z' median -0.225 dec, r_sharp median -1.192 dec below the table; 6s
+ZETA1 zeta1 ev_lJ: u1 = zeta1 x PORT-B rule; zeta1 on the cover cells in [0.4532, 0.8963], median spread zhi/zlo 1.0743
+CANDS fine: 1850 candidate forms (PORT-B 169)
+SEL0 pi1: 63 forms selected on If3/Ih3 among 1850; 162s
+SEL1 own: 65 first-order forms selected among 1850 (zeroth order keeps 63); 342s
+built and switched: 24921 cover cells, cpu 167s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 940441580560.308, "entry_Pi1L2": 940532724336.3488}
+query level 1: {"level": 1, "cells": 736, "infinite": 0, "entry_txtPi1L2": 520502489216.87024, "entry_Pi1L2": 520552934202.8071}
+query level 2: {"level": 2, "cells": 960, "infinite": 0, "entry_txtPi1L2": 454230289033.6003, "entry_Pi1L2": 454274311187.2251}
+query level 3: {"level": 3, "cells": 1164, "infinite": 0, "entry_txtPi1L2": 432638124408.15027, "entry_Pi1L2": 432680053936.93}
+query level 4: {"level": 4, "cells": 1360, "infinite": 0, "entry_txtPi1L2": 422041929513.55054, "entry_Pi1L2": 422082832102.1839}
+query level 5: {"level": 5, "cells": 1524, "infinite": 0, "entry_txtPi1L2": 417123040052.77386, "entry_Pi1L2": 417163465922.63104}
+query level 6: {"level": 6, "cells": 1680, "infinite": 0, "entry_txtPi1L2": 414033780827.6975, "entry_Pi1L2": 414073907299.1053}
+query level 7: {"level": 7, "cells": 1834, "infinite": 0, "entry_txtPi1L2": 411395369680.3559, "entry_Pi1L2": 411435240447.6778}
+query level 8: {"level": 8, "cells": 1982, "infinite": 0, "entry_txtPi1L2": 409805661984.1654, "entry_Pi1L2": 409845378683.4779}
+query level 9: {"level": 9, "cells": 2158, "infinite": 0, "entry_txtPi1L2": 408635330828.73267, "entry_Pi1L2": 408674934104.3058}
+query level 10: {"level": 10, "cells": 2332, "infinite": 0, "entry_txtPi1L2": 407557697694.35, "entry_Pi1L2": 407597196530.09924}
+query level 11: {"level": 11, "cells": 2476, "infinite": 0, "entry_txtPi1L2": 406857916794.01447, "entry_Pi1L2": 406897347809.8428}
+nodes: log10 W 11.536153 at node [22, 32, 14] over 12150 inside nodes; {"CSf3": 0.00098182290077624, "CSh3_g1": 0.001305117908092313, "C1L2": 0.002314308101935529, "C1G_Pi1L2": 0.003703286973219715, "krec_Pi1L2": 0.0038569118456066734}; cpu 4s
+points: log10 W 11.606491 over 480 points in the top query cells; at [-0.03617296814918518, 0.941015625, 0.999609375] {"CSf3": 0.0009644104918676474, "CSh3_g1": 0.0012786136125032186, "C1L2": 0.0015726054786265582, "C1G_Pi1L2": 0.002515365097603326, "krec_Pi1L2": 0.002619880026449119}
+  refine_ent 0: 24921 cells, 2 hot pieces, 8 hot cells, best piece bound exp(3.7838); 9s
+  refine_ent: 24977 cover cells, 19s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 940441580560.308, "entry_Pi1L2": 940532724336.3488}
+query level 1: {"level": 1, "cells": 736, "infinite": 0, "entry_txtPi1L2": 512835129940.10583, "entry_Pi1L2": 512884831836.7417}
+query level 2: {"level": 2, "cells": 960, "infinite": 0, "entry_txtPi1L2": 448910310872.22046, "entry_Pi1L2": 448953817435.1822}
+query level 3: {"level": 3, "cells": 1168, "infinite": 0, "entry_txtPi1L2": 429259813616.3897, "entry_Pi1L2": 429301415733.01697}
+query level 4: {"level": 4, "cells": 1368, "infinite": 0, "entry_txtPi1L2": 417820829710.27155, "entry_Pi1L2": 417861323207.0665}
+query level 5: {"level": 5, "cells": 1540, "infinite": 0, "entry_txtPi1L2": 412967748565.8403, "entry_Pi1L2": 413007771721.73364}
+query level 6: {"level": 6, "cells": 1698, "infinite": 0, "entry_txtPi1L2": 409090061008.158, "entry_Pi1L2": 409129708354.3321}
+query level 7: {"level": 7, "cells": 1864, "infinite": 0, "entry_txtPi1L2": 406741027542.28076, "entry_Pi1L2": 406780447229.67786}
+query level 8: {"level": 8, "cells": 2016, "infinite": 0, "entry_txtPi1L2": 404783437156.4859, "entry_Pi1L2": 404822667122.1784}
+query level 9: {"level": 9, "cells": 2182, "infinite": 0, "entry_txtPi1L2": 403451019430.8666, "entry_Pi1L2": 403490120264.04816}
+query level 10: {"level": 10, "cells": 2340, "infinite": 0, "entry_txtPi1L2": 402238412774.31586, "entry_Pi1L2": 402277396086.5882}
+query level 11: {"level": 11, "cells": 2510, "infinite": 0, "entry_txtPi1L2": 401255197656.2033, "entry_Pi1L2": 401294085679.2622}
+query level 12: {"level": 12, "cells": 2654, "infinite": 0, "entry_txtPi1L2": 400670800097.81354, "entry_Pi1L2": 400709631483.43604}
+REF step 1: cover 24977 cells, log10W 11.602788 (WP-F -0.3257); cpu refine 11s query 4s; at_W {"CSf3": 0.0009683150020139256, "CSh3_g1": 0.0012837902046963629, "C1L2": 0.0015420986591408437, "C1G_Pi1L2": 0.002484741765382546, "krec_Pi1L2": 0.002587238756724618, "entry_txtPi1L2": 0.0026129224233530034}
+  refine_ent 0: 24977 cells, 2 hot pieces, 49 hot cells, best piece bound exp(3.7692); 9s
+  refine_ent: 25304 cover cells, 20s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 940441580560.308, "entry_Pi1L2": 940532724336.3488}
+query level 1: {"level": 1, "cells": 736, "infinite": 0, "entry_txtPi1L2": 506109359511.5238, "entry_Pi1L2": 506158409573.8233}
+query level 2: {"level": 2, "cells": 960, "infinite": 0, "entry_txtPi1L2": 447806705694.27246, "entry_Pi1L2": 447850105300.3054}
+query level 3: {"level": 3, "cells": 1168, "infinite": 0, "entry_txtPi1L2": 424549269747.3499, "entry_Pi1L2": 424590415337.2089}
+query level 4: {"level": 4, "cells": 1372, "infinite": 0, "entry_txtPi1L2": 414502081652.2566, "entry_Pi1L2": 414542253509.4772}
+query level 5: {"level": 5, "cells": 1546, "infinite": 0, "entry_txtPi1L2": 409566842123.76556, "entry_Pi1L2": 409606535677.6278}
+query level 6: {"level": 6, "cells": 1718, "infinite": 0, "entry_txtPi1L2": 405850682338.7591, "entry_Pi1L2": 405890015737.51746}
+query level 7: {"level": 7, "cells": 1872, "infinite": 0, "entry_txtPi1L2": 402592183607.4368, "entry_Pi1L2": 402631201205.7406}
+query level 8: {"level": 8, "cells": 2026, "infinite": 0, "entry_txtPi1L2": 400019818532.9923, "entry_Pi1L2": 400058586828.12714}
+query level 9: {"level": 9, "cells": 2182, "infinite": 0, "entry_txtPi1L2": 398506068308.68994, "entry_Pi1L2": 398544689897.30493}
+query level 10: {"level": 10, "cells": 2350, "infinite": 0, "entry_txtPi1L2": 397288196827.21716, "entry_Pi1L2": 397326700384.67755}
+query level 11: {"level": 11, "cells": 2516, "infinite": 0, "entry_txtPi1L2": 396225502462.95734, "entry_Pi1L2": 396263903028.39874}
+query level 12: {"level": 12, "cells": 2662, "infinite": 0, "entry_txtPi1L2": 395598005970.7267, "entry_Pi1L2": 395636345721.7582}
+REF step 2: cover 25304 cells, log10W 11.597254 (WP-F -0.3312); cpu refine 12s query 4s; at_W {"CSf3": 0.0009686276665030073, "CSh3_g1": 0.0012842047346867116, "C1L2": 0.001537542402262938, "C1G_Pi1L2": 0.002454827899407696, "krec_Pi1L2": 0.002557023393511041, "entry_txtPi1L2": 0.002582407110506322}
+  refine_ent 0: 25304 cells, 2 hot pieces, 245 hot cells, best piece bound exp(3.7557); 8s
+  refine_ent: 26973 cover cells, 36s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 940441580560.308, "entry_Pi1L2": 940532724336.3488}
+query level 1: {"level": 1, "cells": 736, "infinite": 0, "entry_txtPi1L2": 502633473580.94476, "entry_Pi1L2": 502682186774.5058}
+query level 2: {"level": 2, "cells": 960, "infinite": 0, "entry_txtPi1L2": 445635722827.7652, "entry_Pi1L2": 445678912030.9617}
+query level 3: {"level": 3, "cells": 1172, "infinite": 0, "entry_txtPi1L2": 423732787510.3291, "entry_Pi1L2": 423773853970.0479}
+query level 4: {"level": 4, "cells": 1372, "infinite": 0, "entry_txtPi1L2": 413700198405.4444, "entry_Pi1L2": 413740292547.3995}
+query level 5: {"level": 5, "cells": 1556, "infinite": 0, "entry_txtPi1L2": 408158979240.34595, "entry_Pi1L2": 408198536349.859}
+query level 6: {"level": 6, "cells": 1722, "infinite": 0, "entry_txtPi1L2": 403838444541.6774, "entry_Pi1L2": 403877582922.5261}
+query level 7: {"level": 7, "cells": 1886, "infinite": 0, "entry_txtPi1L2": 400442861841.7865, "entry_Pi1L2": 400481671136.5596}
+query level 8: {"level": 8, "cells": 2038, "infinite": 0, "entry_txtPi1L2": 398035610188.7741, "entry_Pi1L2": 398074186182.50006}
+query level 9: {"level": 9, "cells": 2196, "infinite": 0, "entry_txtPi1L2": 396120709876.0454, "entry_Pi1L2": 396159100285.41516}
+query level 10: {"level": 10, "cells": 2354, "infinite": 0, "entry_txtPi1L2": 394979901519.48926, "entry_Pi1L2": 395018181366.3493}
+query level 11: {"level": 11, "cells": 2528, "infinite": 0, "entry_txtPi1L2": 393879175247.7209, "entry_Pi1L2": 393917348416.66406}
+query level 12: {"level": 12, "cells": 2688, "infinite": 0, "entry_txtPi1L2": 393141928385.5131, "entry_Pi1L2": 393180030103.48663}
+query level 13: {"level": 13, "cells": 2836, "infinite": 0, "entry_txtPi1L2": 392600705640.6509, "entry_Pi1L2": 392638754905.5154}
+REF step 3: cover 26973 cells, log10W 11.593951 (WP-F -0.3345); cpu refine 21s query 4s; at_W {"CSf3": 0.0009702780346294536, "CSh3_g1": 0.0012863927896383217, "C1L2": 0.0015269362009960959, "C1G_Pi1L2": 0.0024456817525555096, "krec_Pi1L2": 0.0025471758007849874, "entry_txtPi1L2": 0.0025724617601658967}
+  refine_ent 0: 26973 cells, 2 hot pieces, 1256 hot cells, best piece bound exp(3.7489); 11s
+  refine_ent: 35739 cover cells, 113s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 940441580560.308, "entry_Pi1L2": 940532724336.3488}
+query level 1: {"level": 1, "cells": 736, "infinite": 0, "entry_txtPi1L2": 501715000561.2928, "entry_Pi1L2": 501763624740.18146}
+query level 2: {"level": 2, "cells": 960, "infinite": 0, "entry_txtPi1L2": 444729018256.4705, "entry_Pi1L2": 444772119585.5448}
+query level 3: {"level": 3, "cells": 1172, "infinite": 0, "entry_txtPi1L2": 423022227903.2424, "entry_Pi1L2": 423063225498.41174}
+query level 4: {"level": 4, "cells": 1372, "infinite": 0, "entry_txtPi1L2": 413337504295.3506, "entry_Pi1L2": 413377563286.46655}
+query level 5: {"level": 5, "cells": 1552, "infinite": 0, "entry_txtPi1L2": 407480724185.58887, "entry_Pi1L2": 407520215561.37854}
+query level 6: {"level": 6, "cells": 1718, "infinite": 0, "entry_txtPi1L2": 403497864803.72034, "entry_Pi1L2": 403536970176.965}
+query level 7: {"level": 7, "cells": 1886, "infinite": 0, "entry_txtPi1L2": 399612453470.6948, "entry_Pi1L2": 399651182285.66327}
+query level 8: {"level": 8, "cells": 2038, "infinite": 0, "entry_txtPi1L2": 397308423237.6991, "entry_Pi1L2": 397346928755.421}
+query level 9: {"level": 9, "cells": 2200, "infinite": 0, "entry_txtPi1L2": 395479568020.80237, "entry_Pi1L2": 395517896293.3092}
+query level 10: {"level": 10, "cells": 2354, "infinite": 0, "entry_txtPi1L2": 394258257898.3621, "entry_Pi1L2": 394296467806.4552}
+query level 11: {"level": 11, "cells": 2524, "infinite": 0, "entry_txtPi1L2": 393298287174.6927, "entry_Pi1L2": 393336404046.3246}
+query level 12: {"level": 12, "cells": 2688, "infinite": 0, "entry_txtPi1L2": 392429298374.8261, "entry_Pi1L2": 392467331027.5951}
+query level 13: {"level": 13, "cells": 2832, "infinite": 0, "entry_txtPi1L2": 391912491452.9019, "entry_Pi1L2": 391950474018.84424}
+REF step 4: cover 35739 cells, log10W 11.593189 (WP-F -0.3353); cpu refine 66s query 4s; at_W {"CSf3": 0.0009770772014545477, "CSh3_g1": 0.0012954071122007092, "C1L2": 0.0015287014529995484, "C1G_Pi1L2": 0.002444503040447759, "krec_Pi1L2": 0.0025461168179029573, "entry_txtPi1L2": 0.0025713922647004274}
+  refine_ent 0: 35739 cells, 2 hot pieces, 7673 hot cells, best piece bound exp(3.7471); 13s
+  refine_ent: 35739 cover cells, 24s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 940441580560.308, "entry_Pi1L2": 940532724336.3488}
+query level 1: {"level": 1, "cells": 736, "infinite": 0, "entry_txtPi1L2": 501715000561.2928, "entry_Pi1L2": 501763624740.18146}
+query level 2: {"level": 2, "cells": 960, "infinite": 0, "entry_txtPi1L2": 444729018256.4705, "entry_Pi1L2": 444772119585.5448}
+query level 3: {"level": 3, "cells": 1172, "infinite": 0, "entry_txtPi1L2": 423022227903.2424, "entry_Pi1L2": 423063225498.41174}
+query level 4: {"level": 4, "cells": 1372, "infinite": 0, "entry_txtPi1L2": 413337504295.3506, "entry_Pi1L2": 413377563286.46655}
+query level 5: {"level": 5, "cells": 1552, "infinite": 0, "entry_txtPi1L2": 407480724185.58887, "entry_Pi1L2": 407520215561.37854}
+query level 6: {"level": 6, "cells": 1718, "infinite": 0, "entry_txtPi1L2": 403497864803.72034, "entry_Pi1L2": 403536970176.965}
+query level 7: {"level": 7, "cells": 1886, "infinite": 0, "entry_txtPi1L2": 399612453470.6948, "entry_Pi1L2": 399651182285.66327}
+query level 8: {"level": 8, "cells": 2038, "infinite": 0, "entry_txtPi1L2": 397308423237.6991, "entry_Pi1L2": 397346928755.421}
+query level 9: {"level": 9, "cells": 2200, "infinite": 0, "entry_txtPi1L2": 395479568020.80237, "entry_Pi1L2": 395517896293.3092}
+query level 10: {"level": 10, "cells": 2354, "infinite": 0, "entry_txtPi1L2": 394258257898.3621, "entry_Pi1L2": 394296467806.4552}
+query level 11: {"level": 11, "cells": 2524, "infinite": 0, "entry_txtPi1L2": 393298287174.6927, "entry_Pi1L2": 393336404046.3246}
+query level 12: {"level": 12, "cells": 2688, "infinite": 0, "entry_txtPi1L2": 392429298374.8261, "entry_Pi1L2": 392467331027.5951}
+query level 13: {"level": 13, "cells": 2832, "infinite": 0, "entry_txtPi1L2": 391912491452.9019, "entry_Pi1L2": 391950474018.84424}
+REF step 5: cover 35739 cells, log10W 11.593189 (WP-F -0.3353); cpu refine 13s query 5s; at_W {"CSf3": 0.0009770772014545477, "CSh3_g1": 0.0012954071122007092, "C1L2": 0.0015287014529995484, "C1G_Pi1L2": 0.002444503040447759, "krec_Pi1L2": 0.0025461168179029573, "entry_txtPi1L2": 0.0025713922647004274}
+  refine_ent 0: 35739 cells, 2 hot pieces, 7673 hot cells, best piece bound exp(3.7471); 11s
+  refine_ent: 35739 cover cells, 24s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 940441580560.308, "entry_Pi1L2": 940532724336.3488}
+query level 1: {"level": 1, "cells": 736, "infinite": 0, "entry_txtPi1L2": 501715000561.2928, "entry_Pi1L2": 501763624740.18146}
+query level 2: {"level": 2, "cells": 960, "infinite": 0, "entry_txtPi1L2": 444729018256.4705, "entry_Pi1L2": 444772119585.5448}
+query level 3: {"level": 3, "cells": 1172, "infinite": 0, "entry_txtPi1L2": 423022227903.2424, "entry_Pi1L2": 423063225498.41174}
+query level 4: {"level": 4, "cells": 1372, "infinite": 0, "entry_txtPi1L2": 413337504295.3506, "entry_Pi1L2": 413377563286.46655}
+query level 5: {"level": 5, "cells": 1552, "infinite": 0, "entry_txtPi1L2": 407480724185.58887, "entry_Pi1L2": 407520215561.37854}
+query level 6: {"level": 6, "cells": 1718, "infinite": 0, "entry_txtPi1L2": 403497864803.72034, "entry_Pi1L2": 403536970176.965}
+query level 7: {"level": 7, "cells": 1886, "infinite": 0, "entry_txtPi1L2": 399612453470.6948, "entry_Pi1L2": 399651182285.66327}
+query level 8: {"level": 8, "cells": 2038, "infinite": 0, "entry_txtPi1L2": 397308423237.6991, "entry_Pi1L2": 397346928755.421}
+query level 9: {"level": 9, "cells": 2200, "infinite": 0, "entry_txtPi1L2": 395479568020.80237, "entry_Pi1L2": 395517896293.3092}
+query level 10: {"level": 10, "cells": 2354, "infinite": 0, "entry_txtPi1L2": 394258257898.3621, "entry_Pi1L2": 394296467806.4552}
+query level 11: {"level": 11, "cells": 2524, "infinite": 0, "entry_txtPi1L2": 393298287174.6927, "entry_Pi1L2": 393336404046.3246}
+query level 12: {"level": 12, "cells": 2688, "infinite": 0, "entry_txtPi1L2": 392429298374.8261, "entry_Pi1L2": 392467331027.5951}
+query level 13: {"level": 13, "cells": 2832, "infinite": 0, "entry_txtPi1L2": 391912491452.9019, "entry_Pi1L2": 391950474018.84424}
+REF step 6: cover 35739 cells, log10W 11.593189 (WP-F -0.3353); cpu refine 14s query 5s; at_W {"CSf3": 0.0009770772014545477, "CSh3_g1": 0.0012954071122007092, "C1L2": 0.0015287014529995484, "C1G_Pi1L2": 0.002444503040447759, "krec_Pi1L2": 0.0025461168179029573, "entry_txtPi1L2": 0.0025713922647004274}
+  refine_ent 0: 35739 cells, 2 hot pieces, 7673 hot cells, best piece bound exp(3.7471); 12s
+  refine_ent: 35739 cover cells, 21s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 940441580560.308, "entry_Pi1L2": 940532724336.3488}
+query level 1: {"level": 1, "cells": 736, "infinite": 0, "entry_txtPi1L2": 501715000561.2928, "entry_Pi1L2": 501763624740.18146}
+query level 2: {"level": 2, "cells": 960, "infinite": 0, "entry_txtPi1L2": 444729018256.4705, "entry_Pi1L2": 444772119585.5448}
+query level 3: {"level": 3, "cells": 1172, "infinite": 0, "entry_txtPi1L2": 423022227903.2424, "entry_Pi1L2": 423063225498.41174}
+query level 4: {"level": 4, "cells": 1372, "infinite": 0, "entry_txtPi1L2": 413337504295.3506, "entry_Pi1L2": 413377563286.46655}
+query level 5: {"level": 5, "cells": 1552, "infinite": 0, "entry_txtPi1L2": 407480724185.58887, "entry_Pi1L2": 407520215561.37854}
+query level 6: {"level": 6, "cells": 1718, "infinite": 0, "entry_txtPi1L2": 403497864803.72034, "entry_Pi1L2": 403536970176.965}
+query level 7: {"level": 7, "cells": 1886, "infinite": 0, "entry_txtPi1L2": 399612453470.6948, "entry_Pi1L2": 399651182285.66327}
+query level 8: {"level": 8, "cells": 2038, "infinite": 0, "entry_txtPi1L2": 397308423237.6991, "entry_Pi1L2": 397346928755.421}
+query level 9: {"level": 9, "cells": 2200, "infinite": 0, "entry_txtPi1L2": 395479568020.80237, "entry_Pi1L2": 395517896293.3092}
+query level 10: {"level": 10, "cells": 2354, "infinite": 0, "entry_txtPi1L2": 394258257898.3621, "entry_Pi1L2": 394296467806.4552}
+query level 11: {"level": 11, "cells": 2524, "infinite": 0, "entry_txtPi1L2": 393298287174.6927, "entry_Pi1L2": 393336404046.3246}
+query level 12: {"level": 12, "cells": 2688, "infinite": 0, "entry_txtPi1L2": 392429298374.8261, "entry_Pi1L2": 392467331027.5951}
+query level 13: {"level": 13, "cells": 2832, "infinite": 0, "entry_txtPi1L2": 391912491452.9019, "entry_Pi1L2": 391950474018.84424}
+REF step 7: cover 35739 cells, log10W 11.593189 (WP-F -0.3353); cpu refine 13s query 4s; at_W {"CSf3": 0.0009770772014545477, "CSh3_g1": 0.0012954071122007092, "C1L2": 0.0015287014529995484, "C1G_Pi1L2": 0.002444503040447759, "krec_Pi1L2": 0.0025461168179029573, "entry_txtPi1L2": 0.0025713922647004274}
+nodes: log10 W 11.536153 at node [22, 32, 14] over 12150 inside nodes; {"CSf3": 0.00098182290077624, "CSh3_g1": 0.001305117908092313, "C1L2": 0.002314308101935529, "C1G_Pi1L2": 0.003703286973219715, "krec_Pi1L2": 0.0038569118456066734}; cpu 5s
+points: log10 W 11.591274 over 420 points in the top query cells; at [-0.03626835346221924, 0.9466796875, 0.9978515625] {"CSf3": 0.0009639546596847121, "CSh3_g1": 0.0012780092710541857, "C1L2": 0.0015126467490329117, "C1G_Pi1L2": 0.002421119019713938, "krec_Pi1L2": 0.002521664423872116}
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 935695918458.9854, "entry_Pi1L2": 935786602304.7416}
+query level 1: {"level": 1, "cells": 736, "infinite": 0, "entry_txtPi1L2": 498197121588.4677, "entry_Pi1L2": 498245404828.82294}
+query level 2: {"level": 2, "cells": 960, "infinite": 0, "entry_txtPi1L2": 440488178681.1124, "entry_Pi1L2": 440530869005.2497}
+query level 3: {"level": 3, "cells": 1168, "infinite": 0, "entry_txtPi1L2": 418552278038.2557, "entry_Pi1L2": 418592842424.05}
+query level 4: {"level": 4, "cells": 1372, "infinite": 0, "entry_txtPi1L2": 409500589950.05237, "entry_Pi1L2": 409540277083.02325}
+query level 5: {"level": 5, "cells": 1556, "infinite": 0, "entry_txtPi1L2": 403870321292.8103, "entry_Pi1L2": 403909462763.02423}
+query level 6: {"level": 6, "cells": 1722, "infinite": 0, "entry_txtPi1L2": 399527444744.4896, "entry_Pi1L2": 399566165320.75793}
+query level 7: {"level": 7, "cells": 1886, "infinite": 0, "entry_txtPi1L2": 395909725745.3723, "entry_Pi1L2": 395948095707.01764}
+query level 8: {"level": 8, "cells": 2034, "infinite": 0, "entry_txtPi1L2": 393344419792.15857, "entry_Pi1L2": 393382541134.7762}
+query level 9: {"level": 9, "cells": 2196, "infinite": 0, "entry_txtPi1L2": 391476548342.3508, "entry_Pi1L2": 391514488658.45856}
+query level 10: {"level": 10, "cells": 2358, "infinite": 0, "entry_txtPi1L2": 390244195694.5071, "entry_Pi1L2": 390282016576.00446}
+query level 11: {"level": 11, "cells": 2524, "infinite": 0, "entry_txtPi1L2": 389269085038.2501, "entry_Pi1L2": 389306811415.9856}
+query level 12: {"level": 12, "cells": 2678, "infinite": 0, "entry_txtPi1L2": 388435607651.9741, "entry_Pi1L2": 388473253252.46857}
+query level 13: {"level": 13, "cells": 2832, "infinite": 0, "entry_txtPi1L2": 387896669940.39954, "entry_Pi1L2": 387934263309.2412}
+final covq query: log10W 11.588716 (WP-F -0.3398), 2832 cells, cpu 313s; at_W {"CSf3": 0.0009706002822944433, "CSh3_g1": 0.0012868200249852282, "C1L2": 0.0015270354178684, "C1G_Pi1L2": 0.002444723970500358, "krec_Pi1L2": 0.0025197643861346116, "entry_txtPi1L2": 0.0025447782308396475}
+DONE z0cbrc log10W 11.609443 (record 11.297089, +0.3124; WP-F -0.3191) levels 12 cpu 673s (query 4s) wall 1457s VmHWM 792 MB; at_W {"CSf3": 0.0009681412352416978, "CSh3_g1": 0.0012835598250372398, "C1L2": 0.0015778302146341701, "C1G_Pi1L2": 0.0025223282422133244, "krec_Pi1L2": 0.002627190627699196, "entry_txtPi1L2": 0.0026532708988282775}
+=== variant def2: {}
+build restored from /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wdec/out/build_s2_A_base.pkl (47313 cover cells)
+built and switched: 47313 cover cells, cpu 0s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 72001552740.15898, "entry_Pi1L2": 72005061075.85612}
+query level 1: {"level": 1, "cells": 624, "infinite": 0, "entry_txtPi1L2": 65746677077.795235, "entry_Pi1L2": 65749880639.45998}
+query level 2: {"level": 2, "cells": 736, "infinite": 0, "entry_txtPi1L2": 52536371048.78763, "entry_Pi1L2": 52538930927.27544}
+query level 3: {"level": 3, "cells": 848, "infinite": 0, "entry_txtPi1L2": 51409648112.90385, "entry_Pi1L2": 51412153090.87707}
+nodes: log10 W 10.479910 at node [23, 24, 0] over 12150 inside nodes; {"CSf3": 0.00448722812230451, "CSh3_g1": 0.0054836095047043065, "C1L2": 0.007772600200842492, "C1G_Pi1L2": 0.012780711180611365, "krec_Pi1L2": 0.013725253988711758}; cpu 4s
+DONE def2 log10W 10.711045 (record 9.846329, +0.8647; WP-F -0.0000) levels 4 cpu 7s (query 2s) wall 11s VmHWM 433 MB; at_W {"CSf3": 0.005164502010588195, "CSh3_g1": 0.006400687759129798, "C1L2": 0.009721168046605763, "C1G_Pi1L2": 0.01576044737849125, "krec_Pi1L2": 0.016909321316679094, "entry_txtPi1L2": 0.017240245033371047}
+=== variant q2: {"QTOP": 32, "QMAX": 14, "QTOL": 0.002}
+build restored from /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wdec/out/build_s2_A_base.pkl (47313 cover cells)
+built and switched: 47313 cover cells, cpu 0s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 72001552740.15898, "entry_Pi1L2": 72005061075.85612}
+query level 1: {"level": 1, "cells": 736, "infinite": 0, "entry_txtPi1L2": 53408971793.91196, "entry_Pi1L2": 53411574190.59871}
+query level 2: {"level": 2, "cells": 960, "infinite": 0, "entry_txtPi1L2": 49559801042.34337, "entry_Pi1L2": 49562215884.97555}
+query level 3: {"level": 3, "cells": 1164, "infinite": 0, "entry_txtPi1L2": 45433722047.591606, "entry_Pi1L2": 45435935843.58416}
+query level 4: {"level": 4, "cells": 1328, "infinite": 0, "entry_txtPi1L2": 45178345632.83406, "entry_Pi1L2": 45180546985.39786}
+query level 5: {"level": 5, "cells": 1504, "infinite": 0, "entry_txtPi1L2": 44400425993.08818, "entry_Pi1L2": 44402589440.868835}
+query level 6: {"level": 6, "cells": 1728, "infinite": 0, "entry_txtPi1L2": 43958609754.87273, "entry_Pi1L2": 43960751674.788765}
+query level 7: {"level": 7, "cells": 1932, "infinite": 0, "entry_txtPi1L2": 43662925165.35228, "entry_Pi1L2": 43665052677.79013}
+query level 8: {"level": 8, "cells": 2072, "infinite": 0, "entry_txtPi1L2": 43481521864.7268, "entry_Pi1L2": 43483640538.137566}
+query level 9: {"level": 9, "cells": 2228, "infinite": 0, "entry_txtPi1L2": 43333427338.267746, "entry_Pi1L2": 43335538795.649216}
+query level 10: {"level": 10, "cells": 2408, "infinite": 0, "entry_txtPi1L2": 43225281574.70356, "entry_Pi1L2": 43227387762.59252}
+query level 11: {"level": 11, "cells": 2552, "infinite": 0, "entry_txtPi1L2": 43084778715.02915, "entry_Pi1L2": 43086878056.79911}
+query level 12: {"level": 12, "cells": 2732, "infinite": 0, "entry_txtPi1L2": 42907996567.980896, "entry_Pi1L2": 42910087295.893326}
+query level 13: {"level": 13, "cells": 2916, "infinite": 0, "entry_txtPi1L2": 42709710051.55791, "entry_Pi1L2": 42711791117.79448}
+query level 14: {"level": 14, "cells": 3136, "infinite": 0, "entry_txtPi1L2": 42564535697.18914, "entry_Pi1L2": 42566609689.684235}
+points: log10 W 10.588530 over 950 points in the top query cells; at [-0.040178602933883666, 0.903125, -0.153125] {"CSf3": 0.004383134463685867, "CSh3_g1": 0.005356402026006415, "C1L2": 0.0075037144210885354, "C1G_Pi1L2": 0.01207184893745873, "krec_Pi1L2": 0.012871575911047265}
+DONE q2 log10W 10.629048 (record 9.846329, +0.7827; WP-F -0.0820) levels 15 cpu 6s (query 5s) wall 12s VmHWM 448 MB; at_W {"CSf3": 0.004841843575133972, "CSh3_g1": 0.006145670315802772, "C1L2": 0.009146024833960197, "C1G_Pi1L2": 0.01473938675231009, "krec_Pi1L2": 0.015714516781643883, "entry_txtPi1L2": 0.016022057587215432}
+=== variant q2deep: {"QTOP": 64, "QMAX": 40, "QTOL": 0.001}
+build restored from /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wdec/out/build_s2_A_base.pkl (47313 cover cells)
+built and switched: 47313 cover cells, cpu 0s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 72001552740.15898, "entry_Pi1L2": 72005061075.85612}
+query level 1: {"level": 1, "cells": 960, "infinite": 0, "entry_txtPi1L2": 53408971793.91196, "entry_Pi1L2": 53411574190.59871}
+query level 2: {"level": 2, "cells": 1408, "infinite": 0, "entry_txtPi1L2": 45890759397.11372, "entry_Pi1L2": 45892995462.63224}
+query level 3: {"level": 3, "cells": 1728, "infinite": 0, "entry_txtPi1L2": 44625736445.76106, "entry_Pi1L2": 44627910871.98141}
+query level 4: {"level": 4, "cells": 2156, "infinite": 0, "entry_txtPi1L2": 43662925165.35228, "entry_Pi1L2": 43665052677.79013}
+query level 5: {"level": 5, "cells": 2452, "infinite": 0, "entry_txtPi1L2": 43333427338.267746, "entry_Pi1L2": 43335538795.649216}
+query level 6: {"level": 6, "cells": 2776, "infinite": 0, "entry_txtPi1L2": 43084778715.02915, "entry_Pi1L2": 43086878056.79911}
+query level 7: {"level": 7, "cells": 3140, "infinite": 0, "entry_txtPi1L2": 42709710051.55791, "entry_Pi1L2": 42711791117.79448}
+query level 8: {"level": 8, "cells": 3584, "infinite": 0, "entry_txtPi1L2": 42411478389.43455, "entry_Pi1L2": 42413544924.0847}
+query level 9: {"level": 9, "cells": 3978, "infinite": 0, "entry_txtPi1L2": 41865298546.25499, "entry_Pi1L2": 41867338467.83683}
+query level 10: {"level": 10, "cells": 4248, "infinite": 0, "entry_txtPi1L2": 41708590259.130684, "entry_Pi1L2": 41710622544.97057}
+query level 11: {"level": 11, "cells": 4488, "infinite": 0, "entry_txtPi1L2": 41533177385.755325, "entry_Pi1L2": 41535201124.45669}
+query level 12: {"level": 12, "cells": 4762, "infinite": 0, "entry_txtPi1L2": 41364164520.54643, "entry_Pi1L2": 41366180023.955}
+query level 13: {"level": 13, "cells": 5088, "infinite": 0, "entry_txtPi1L2": 41257679567.63177, "entry_Pi1L2": 41259689882.472206}
+query level 14: {"level": 14, "cells": 5388, "infinite": 0, "entry_txtPi1L2": 41206518461.14011, "entry_Pi1L2": 41208526283.11297}
+query level 15: {"level": 15, "cells": 5740, "infinite": 0, "entry_txtPi1L2": 41159863122.24579, "entry_Pi1L2": 41161868670.89837}
+query level 16: {"level": 16, "cells": 6080, "infinite": 0, "entry_txtPi1L2": 41100768308.26884, "entry_Pi1L2": 41102770977.477325}
+query level 17: {"level": 17, "cells": 6416, "infinite": 0, "entry_txtPi1L2": 41054958853.24373, "entry_Pi1L2": 41056959290.34833}
+query level 18: {"level": 18, "cells": 6720, "infinite": 0, "entry_txtPi1L2": 41026984890.87666, "entry_Pi1L2": 41028983964.92661}
+points: log10 W 10.606428 over 580 points in the top query cells; at [-0.03674522042274475, 0.94453125, -0.85859375] {"CSf3": 0.004363167743832299, "CSh3_g1": 0.005332001729925508, "C1L2": 0.007452499767757905, "C1G_Pi1L2": 0.01198852168678643, "krec_Pi1L2": 0.012769401252826084}
+DONE q2deep log10W 10.613070 (record 9.846329, +0.7667; WP-F -0.0980) levels 19 cpu 11s (query 11s) wall 31s VmHWM 444 MB; at_W {"CSf3": 0.004394614367006778, "CSh3_g1": 0.00537043102235958, "C1L2": 0.007533213274922968, "C1G_Pi1L2": 0.012123943069066842, "krec_Pi1L2": 0.012913271450565816, "entry_txtPi1L2": 0.013165990510251446}

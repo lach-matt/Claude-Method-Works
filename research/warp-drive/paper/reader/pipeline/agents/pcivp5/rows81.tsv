@@ -1,0 +1,8 @@
+lem:class-leaf-arc	P-CIVP5:18	P-CIVP5 Block A1, Lemma (Two states compared along one arc)	new: GN-T5 conditions C2 and C7 (§6.2), one-sided, on arc-closed sets, by the Volterra form and the Hardy average; implies GN-T3 T3-2(b) at order 0
+eq:class-leaf-arc	P-CIVP5:27	P-CIVP5 Block A1, display	pointwise one-sided bound
+lem:class-leaf-tame	P-CIVP5:82	P-CIVP5 Block A1, Lemma (The planar shear on the ball 𝔅′)	new: GN-T5 §2.2 lighter form of lem:class-leaf-differences (a), bound linear in 𝒩_k on the ball 𝔅′
+eq:class-trace	P-CIVP5:125	P-CIVP5 Block A2, display	trace of a space-time Sobolev function on the slices; the extension E_b beyond b
+lem:class-mixed-product	P-CIVP5:137	P-CIVP5 Block A2, Lemma (Products at one time)	new: H^σ1 · H^σ2 ⊂ H^σ on unit cubes; time derivatives of compositions
+lem:class-kato-history	P-CIVP5:161	P-CIVP5 Block A2, Lemma (The linear problem with forcing in a space-time space and a history)	new: the linear step of GN-T5 §2.6 written in full; history matched at t1
+thm:class-kato-memory	P-CIVP5:211	P-CIVP5 Block A2, Theorem (Kato's iteration with memory)	new: GN-T5 condition C1, integrated hypotheses (M0)–(M2), (M1′) in place of (F1)–(F2); S-T5 §4.3 M4 step 3 (contraction on each slice) not used
+rem:class-kato-memory	P-CIVP5:274	P-CIVP5 Block A2, Remark (Why the hypotheses are integrated)	GN-T5 §2.4 mechanism stated without the model; no proof uses it

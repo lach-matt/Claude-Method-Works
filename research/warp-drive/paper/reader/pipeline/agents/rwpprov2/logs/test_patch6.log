@@ -1,0 +1,36 @@
+start 2026-12-13T05:43:11Z free 9368: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpprov2/tools/test_patch6.py
+ok   K1 the same inputs give the same key -- 746d0fac99b42842
+ok   K2 another s1 file gives another key
+ok   K3 pure instead of hybrid gives another key
+ok   K4a an identical copy of the store gives the same key (the digest is of content, not path)
+ok   K4b the store with one chunk no longer complete gives another key -- incomplete 1
+ok   K5 another build tag gives another key
+ok   K6 changed build code gives another key -- code md5s keyed: adapters.py, storeprov.py, wdproved.py, wdrun2.py, wpfrun.py
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpprov2/tools/test_patch6.py", line 70, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpprov2/tools/test_patch6.py", line 54, in main
+    shutil.copy(os.path.join(P, 'out/pass_0/WL2_p1A', f), tmp)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/shutil.py", line 428, in copy
+    copyfile(src, dst, follow_symlinks=follow_symlinks)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/shutil.py", line 260, in copyfile
+    with open(src, 'rb') as fsrc:
+         ~~~~^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpprov2/w/out/pass_0/WL2_p1A/var1_ad_wpf.json'
+CPURUN rc 1 cpu_user 0.3 cpu_sys 0.0 wall 2.8 maxrss_MB 53
+end 2026-12-13T05:43:15Z rc 1
+start 2026-12-13T05:43:25Z free 9334: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpprov2/tools/test_patch6.py
+ok   K1 the same inputs give the same key -- 746d0fac99b42842
+ok   K2 another s1 file gives another key
+ok   K3 pure instead of hybrid gives another key
+ok   K4a an identical copy of the store gives the same key (the digest is of content, not path)
+ok   K4b the store with one chunk no longer complete gives another key -- incomplete 1
+ok   K5 another build tag gives another key
+ok   K6 changed build code gives another key -- code md5s keyed: adapters.py, storeprov.py, wdproved.py, wdrun2.py, wpfrun.py
+ok   R1 WD_PHASE=build without a store-bound cache: refused (exit 3), nothing built -- rc 3: REFUSED WD_PHASE=build needs WD_STORE_CACHE=1 and a store run
+test_patch6: 8 checks, 0 failed
+CPURUN rc 0 cpu_user 1.6 cpu_sys 0.2 wall 12.2 maxrss_MB 183
+end 2026-12-13T05:43:38Z rc 0

@@ -1,0 +1,131 @@
+2026-12-12T04:22:09Z start (12640 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpz/run/vm.py wpz_selftest.py
+PASS  C1 seedr.py functions = prodbg.py lines 596-650 verbatim (prodbg md5 0cb8e30e)
+PASS  negative control: C1 a one-character change of the copy is caught
+PASS  C3 WPE dump (1S) zb = seed-radius zb at all 26640 nodes (max rel 8.9e-16)
+PASS  negative control: C3 the approximant-radius zb does not match the dump (max rel 0.340)
+      (1S node of largest weight change: (t, sigma, x) = (1.000000, 1.000000, 0.994522), R/R_s = 0.84408)
+PASS  C2 seed_jets encloses sources.seed (R, R_u, R_v; to 1e-12 rel. for the float centre) on 2^-20 cells at 3 points
+FAIL  C2 the seed radius jet has d_x R = 0 exactly
+PASS  negative control: C2 the seed radius enclosure does not hold the approximant R at that 1S node
+PASS  C4 covariant div Z (Christoffels) = remark formula for the (u, v) weights at 3 points (1e-14)
+PASS  negative control: C4 old weights: covariant - remark = b d_x zb != 0 at the same points
+PASS  C5 cpl divZ - remark contains 0 for the (u, v) weights (1S, 2^-16): [-3.96e-12, 3.96e-12]
+PASS  negative control: C5 old weights: cpl divZ - remark excludes 0: [-1.1205e-02, -1.1203e-02]
+PASS  C6 fixed cpl bulk enclosures (10 B, Eo_3, Ei_3) hold the fixed bfloat at 27 points (1S, 2^-12)
+PASS  negative control: C6 the same enclosures miss the old weights' floats (3 of 12 miss)
+PASS  C7 new Eo_3, Ei_3 lower ends <= WPE dump at the node of largest weight change (x = 0.995), within 1e-4
+PASS  negative control: C7 the old lower end of Eo_3 lies above the dump value (by 51.5 %)
+PASS  C8 L0 at final3_s1 parameters with the (u, v) weights = final3 stored L0 exactly (u* = -2.00, -1.10)
+PASS  negative control: C8 k_o + 0.01 gives another L0
+PASS  C9 the fixed PORT-B / W-L2 files differ from the originals only in the log R line (10 files)
+PASS  C9 wz.logR('approx') is Rr.log() bit for bit
+PASS  C9 wz.logR('seed') encloses log R_s at the cell centre
+PASS  negative control: C9 the old log R (approximant) does not enclose log R_s there
+PASS  C10 cplmod PIN holds all 21 pinned files (cpl.py a0a5a88b, seedr.py b97e2e71)
+PASS  negative control: C10 a PIN naming the old cpl.py md5 does not hold
+WP-Z selftest: 23 checks, 22 passed
+[vm] VmHWM 835112 kB, CPU 27.0 s
+2026-12-12T04:22:50Z end rc=1
+2026-12-12T04:23:18Z start (12625 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpz/run/vm.py wpz_selftest.py
+PASS  C1 seedr.py functions = prodbg.py lines 596-650 verbatim (prodbg md5 0cb8e30e)
+PASS  negative control: C1 a one-character change of the copy is caught
+PASS  C3 WPE dump (1S) zb = seed-radius zb at all 26640 nodes (max rel 8.9e-16)
+PASS  negative control: C3 the approximant-radius zb does not match the dump (max rel 0.340)
+      (1S node of largest weight change: (t, sigma, x) = (1.000000, 1.000000, 0.994522), R/R_s = 0.84408)
+PASS  C2 seed_jets encloses sources.seed (R, R_u, R_v; to 1e-12 rel. for the float centre) on 2^-20 cells at 3 points
+PASS  C2 the seed radius jet has d_x R = 0 exactly (every coefficient and radius 0)
+PASS  negative control: C2 the approximant R jet has d_x R != 0 on the same cell
+PASS  negative control: C2 the seed radius enclosure does not hold the approximant R at that 1S node
+PASS  C4 covariant div Z (Christoffels) = remark formula for the (u, v) weights at 3 points (1e-14)
+PASS  negative control: C4 old weights: covariant - remark = b d_x zb != 0 at the same points
+PASS  C5 cpl divZ - remark contains 0 for the (u, v) weights (1S, 2^-16): [-3.96e-12, 3.96e-12]
+PASS  negative control: C5 old weights: cpl divZ - remark excludes 0: [-1.1205e-02, -1.1203e-02]
+PASS  C6 fixed cpl bulk enclosures (10 B, Eo_3, Ei_3) hold the fixed bfloat at 27 points (1S, 2^-12)
+PASS  negative control: C6 the same enclosures miss the old weights' floats (3 of 12 miss)
+PASS  C7 new Eo_3, Ei_3 lower ends <= WPE dump at the node of largest weight change (x = 0.995), within 1e-4
+PASS  negative control: C7 the old lower end of Eo_3 lies above the dump value (by 51.5 %)
+PASS  C8 L0 at final3_s1 parameters with the (u, v) weights = final3 stored L0 exactly (u* = -2.00, -1.10)
+PASS  negative control: C8 k_o + 0.01 gives another L0
+PASS  C9 the fixed PORT-B / W-L2 files differ from the originals only in the log R line (10 files)
+PASS  C9 wz.logR('approx') is Rr.log() bit for bit
+PASS  C9 wz.logR('seed') encloses log R_s at the cell centre
+PASS  negative control: C9 the old log R (approximant) does not enclose log R_s there
+PASS  C10 cplmod PIN holds all 21 pinned files (cpl.py a0a5a88b, seedr.py b97e2e71)
+PASS  negative control: C10 a PIN naming the old cpl.py md5 does not hold
+WP-Z selftest: 24 checks, 24 passed
+[vm] VmHWM 827540 kB, CPU 28.6 s
+2026-12-12T04:24:05Z end rc=0
+2026-12-12T07:46:02Z start (11656 MB available): python3 run/vm.py wpz_selftest.py
+PASS  C1 seedr.py functions = prodbg.py lines 596-650 verbatim (prodbg md5 0cb8e30e)
+PASS  negative control: C1 a one-character change of the copy is caught
+PASS  C3 WPE dump (1S) zb = seed-radius zb at all 26640 nodes (max rel 8.9e-16)
+PASS  negative control: C3 the approximant-radius zb does not match the dump (max rel 0.340)
+      (1S node of largest weight change: (t, sigma, x) = (1.000000, 1.000000, 0.994522), R/R_s = 0.84408)
+PASS  C2 seed_jets encloses sources.seed (R, R_u, R_v; to 1e-12 rel. for the float centre) on 2^-20 cells at 3 points
+PASS  C2 the seed radius jet has d_x R = 0 exactly (every coefficient and radius 0)
+PASS  negative control: C2 the approximant R jet has d_x R != 0 on the same cell
+PASS  negative control: C2 the seed radius enclosure does not hold the approximant R at that 1S node
+PASS  C4 covariant div Z (Christoffels) = remark formula for the (u, v) weights at 3 points (1e-14)
+PASS  negative control: C4 old weights: covariant - remark = b d_x zb != 0 at the same points
+PASS  C5 cpl divZ - remark contains 0 for the (u, v) weights (1S, 2^-16): [-3.96e-12, 3.96e-12]
+PASS  negative control: C5 old weights: cpl divZ - remark excludes 0: [-1.1205e-02, -1.1203e-02]
+PASS  C6 fixed cpl bulk enclosures (10 B, Eo_3, Ei_3) hold the fixed bfloat at 27 points (1S, 2^-12)
+PASS  negative control: C6 the same enclosures miss the old weights' floats (3 of 12 miss)
+PASS  C7 new Eo_3, Ei_3 lower ends <= WPE dump at the node of largest weight change (x = 0.995), within 1e-4
+PASS  negative control: C7 the old lower end of Eo_3 lies above the dump value (by 51.5 %)
+PASS  C8 L0 at final3_s1 parameters with the (u, v) weights = final3 stored L0 exactly (u* = -2.00, -1.10)
+PASS  negative control: C8 k_o + 0.01 gives another L0
+PASS  C9 the fixed PORT-B / W-L2 files differ from the originals only in the log R line (10 files)
+PASS  C9 wz.logR('approx') is Rr.log() bit for bit
+PASS  C9 wz.logR('seed') encloses log R_s at the cell centre
+PASS  negative control: C9 the old log R (approximant) does not enclose log R_s there
+PASS  C10 cplmod PIN holds all 21 pinned files (cpl.py a0a5a88b, seedr.py b97e2e71)
+PASS  negative control: C10 a PIN naming the old cpl.py md5 does not hold
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpz/run/vm.py", line 9, in <module>
+    runpy.run_path(sys.argv[0], run_name='__main__')
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen runpy>", line 294, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "wpz_selftest.py", line 249, in <module>
+    ok11 &= n_['at_W_box'] == o_['at_W_box'] and [q['cells'] for q in n_['query_levels']] == [q['cells'] for q in o_['query_levels']] and abs(n_['log10W'] - o_['log10W']) <= 1.1e-6
+                                                                                                                                              ~~~~~~~~~~~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'dict' and 'dict'
+[vm] VmHWM 827892 kB, CPU 28.6 s
+2026-12-12T07:48:23Z end rc=1
+2026-12-12T07:48:38Z start (10605 MB available): python3 run/vm.py wpz_selftest.py
+PASS  C1 seedr.py functions = prodbg.py lines 596-650 verbatim (prodbg md5 0cb8e30e)
+PASS  negative control: C1 a one-character change of the copy is caught
+PASS  C3 WPE dump (1S) zb = seed-radius zb at all 26640 nodes (max rel 8.9e-16)
+PASS  negative control: C3 the approximant-radius zb does not match the dump (max rel 0.340)
+      (1S node of largest weight change: (t, sigma, x) = (1.000000, 1.000000, 0.994522), R/R_s = 0.84408)
+PASS  C2 seed_jets encloses sources.seed (R, R_u, R_v; to 1e-12 rel. for the float centre) on 2^-20 cells at 3 points
+PASS  C2 the seed radius jet has d_x R = 0 exactly (every coefficient and radius 0)
+PASS  negative control: C2 the approximant R jet has d_x R != 0 on the same cell
+PASS  negative control: C2 the seed radius enclosure does not hold the approximant R at that 1S node
+PASS  C4 covariant div Z (Christoffels) = remark formula for the (u, v) weights at 3 points (1e-14)
+PASS  negative control: C4 old weights: covariant - remark = b d_x zb != 0 at the same points
+PASS  C5 cpl divZ - remark contains 0 for the (u, v) weights (1S, 2^-16): [-3.96e-12, 3.96e-12]
+PASS  negative control: C5 old weights: cpl divZ - remark excludes 0: [-1.1205e-02, -1.1203e-02]
+PASS  C6 fixed cpl bulk enclosures (10 B, Eo_3, Ei_3) hold the fixed bfloat at 27 points (1S, 2^-12)
+PASS  negative control: C6 the same enclosures miss the old weights' floats (3 of 12 miss)
+PASS  C7 new Eo_3, Ei_3 lower ends <= WPE dump at the node of largest weight change (x = 0.995), within 1e-4
+PASS  negative control: C7 the old lower end of Eo_3 lies above the dump value (by 51.5 %)
+PASS  C8 L0 at final3_s1 parameters with the (u, v) weights = final3 stored L0 exactly (u* = -2.00, -1.10)
+PASS  negative control: C8 k_o + 0.01 gives another L0
+PASS  C9 the fixed PORT-B / W-L2 files differ from the originals only in the log R line (10 files)
+PASS  C9 wz.logR('approx') is Rr.log() bit for bit
+PASS  C9 wz.logR('seed') encloses log R_s at the cell centre
+PASS  negative control: C9 the old log R (approximant) does not enclose log R_s there
+PASS  C10 cplmod PIN holds all 21 pinned files (cpl.py a0a5a88b, seedr.py b97e2e71)
+PASS  negative control: C10 a PIN naming the old cpl.py md5 does not hold
+PASS  C11 re-run records: WPF same W cell and query-level cell counts, W-L2 same covers, W cell and covq cells; W changes <= 1.1e-6 (WPF), <= 3e-7 (W-L2, every stage)
+PASS  negative control: C11 the same comparison against another case's record fails (WPF 2A vs 1A, W-L2 rc7cr vs wpf)
+PASS  C12 spec_wpz W = rounded-up W of each source (computed: the re-run record; estimated: W-L2 + measured shift)
+PASS  C12 out_wpz.json: W-L2's pins, bindings, A1, F1 and printed margins in all 33 entries (own split, swept)
+PASS  C12 H re-run on the rule row (W 11.402907) reproduces W-L2's pins (-21.05, -21.31), margin 0.6838
+PASS  negative control: C12 the rule row with W + 0.002 decades: pin_rho_t -21.06, below W-L2's -21.05
+WP-Z selftest: 30 checks, 30 passed
+[vm] VmHWM 827692 kB, CPU 28.7 s
+2026-12-12T07:51:07Z end rc=0

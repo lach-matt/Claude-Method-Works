@@ -1,0 +1,14 @@
+equations set up in 104 s
+  diag 50 49 3.418e-06 33 s
+  diag 100 99 1.629e-03 78 s
+  diag 150 149 5.539e-03 134 s
+  diag 200 199 2.075e-02 224 s
+  diag 250 249 5.419e-02 298 s
+  diag 300 253 1.225e-01 367 s
+  diag 350 203 1.978e-01 422 s
+  diag 400 153 2.672e-01 464 s
+  diag 450 103 3.841e-01 485 s
+  diag 500 53 4.931e-01 500 s
+  diag 550 3 1.208e+00 506 s
+run done in 506 s; masked cells 0 of 76585
+written runs/d1_M24_264.npz

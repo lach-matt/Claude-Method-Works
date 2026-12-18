@@ -1,0 +1,27 @@
+12:54:09 start avail 11909: /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wdec/wdrun2.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wdec/out/var2Ab.json
+=== variant q2deep: {"QTOP": 64, "QMAX": 40, "QTOL": 0.001}
+build restored from /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wdec/out/build_s2_A_base.pkl (47313 cover cells)
+built and switched: 47313 cover cells, cpu 0s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 72001552740.15898, "entry_Pi1L2": 72005061075.85612}
+query level 1: {"level": 1, "cells": 960, "infinite": 0, "entry_txtPi1L2": 53408971793.91196, "entry_Pi1L2": 53411574190.59871}
+query level 2: {"level": 2, "cells": 1408, "infinite": 0, "entry_txtPi1L2": 45890759397.11372, "entry_Pi1L2": 45892995462.63224}
+query level 3: {"level": 3, "cells": 1728, "infinite": 0, "entry_txtPi1L2": 44625736445.76106, "entry_Pi1L2": 44627910871.98141}
+query level 4: {"level": 4, "cells": 2156, "infinite": 0, "entry_txtPi1L2": 43662925165.35228, "entry_Pi1L2": 43665052677.79013}
+query level 5: {"level": 5, "cells": 2452, "infinite": 0, "entry_txtPi1L2": 43333427338.267746, "entry_Pi1L2": 43335538795.649216}
+query level 6: {"level": 6, "cells": 2776, "infinite": 0, "entry_txtPi1L2": 43084778715.02915, "entry_Pi1L2": 43086878056.79911}
+query level 7: {"level": 7, "cells": 3140, "infinite": 0, "entry_txtPi1L2": 42709710051.55791, "entry_Pi1L2": 42711791117.79448}
+query level 8: {"level": 8, "cells": 3584, "infinite": 0, "entry_txtPi1L2": 42411478389.43455, "entry_Pi1L2": 42413544924.0847}
+query level 9: {"level": 9, "cells": 3978, "infinite": 0, "entry_txtPi1L2": 41865298546.25499, "entry_Pi1L2": 41867338467.83683}
+query level 10: {"level": 10, "cells": 4248, "infinite": 0, "entry_txtPi1L2": 41708590259.130684, "entry_Pi1L2": 41710622544.97057}
+query level 11: {"level": 11, "cells": 4488, "infinite": 0, "entry_txtPi1L2": 41533177385.755325, "entry_Pi1L2": 41535201124.45669}
+query level 12: {"level": 12, "cells": 4762, "infinite": 0, "entry_txtPi1L2": 41364164520.54643, "entry_Pi1L2": 41366180023.955}
+query level 13: {"level": 13, "cells": 5088, "infinite": 0, "entry_txtPi1L2": 41257679567.63177, "entry_Pi1L2": 41259689882.472206}
+query level 14: {"level": 14, "cells": 5388, "infinite": 0, "entry_txtPi1L2": 41206518461.14011, "entry_Pi1L2": 41208526283.11297}
+query level 15: {"level": 15, "cells": 5740, "infinite": 0, "entry_txtPi1L2": 41159863122.24579, "entry_Pi1L2": 41161868670.89837}
+query level 16: {"level": 16, "cells": 6080, "infinite": 0, "entry_txtPi1L2": 41100768308.26884, "entry_Pi1L2": 41102770977.477325}
+query level 17: {"level": 17, "cells": 6416, "infinite": 0, "entry_txtPi1L2": 41054958853.24373, "entry_Pi1L2": 41056959290.34833}
+query level 18: {"level": 18, "cells": 6720, "infinite": 0, "entry_txtPi1L2": 41026984890.87666, "entry_Pi1L2": 41028983964.92661}
+points: log10 W 10.606428 over 580 points in the top query cells; at [-0.03674522042274475, 0.94453125, -0.85859375] {"CSf3": 0.004363167743832299, "CSh3_g1": 0.005332001729925508, "C1L2": 0.007452499767757905, "C1G_Pi1L2": 0.01198852168678643, "krec_Pi1L2": 0.012769401252826084}
+DONE q2deep log10W 10.613070 (record 9.846329, +0.7667; WP-F -0.0980) levels 19 cpu 11s (query 11s) wall 31s VmHWM 444 MB; at_W {"CSf3": 0.004394614367006778, "CSh3_g1": 0.00537043102235958, "C1L2": 0.007533213274922968, "C1G_Pi1L2": 0.012123943069066842, "krec_Pi1L2": 0.012913271450565816, "entry_txtPi1L2": 0.013165990510251446}
+RUSAGE /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wdec/wdrun2.py cpu 12.0 s wall 33.9 s maxrss 444 MB
+12:54:43 end rc 0

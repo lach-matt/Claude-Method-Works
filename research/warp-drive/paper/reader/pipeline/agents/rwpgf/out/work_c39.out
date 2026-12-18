@@ -1,0 +1,12 @@
+[job] start 2026-12-12T17:59:10Z avail 13058 MB: env OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 python3 -I /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpgf/tree_gf/wpd.py work /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpgf/srun 0 39
+2026-12-12T18:10:32Z L00/c00039 cells 32 cpu 676.3 s (21.13 s/cell) wall 681 s VmHWM 1150 MB failed 0 sha 3651ce93e082aad2
+
+[job] end 2026-12-12T18:10:32Z rc 0 cpu 676.5 s wall 681 s VmHWM(maxrss) 1150 MB
+chunk 39: 32 cells, residue 32; stored failed 0 cpu 744.2 wpd 1477e3e6; new failed 0 cpu 676.3 wpd 15288c29 gf 1e5294a6cd539fb42718318bf71e1f88
+  non-residue cells bit-identical in every array: 0 of 0
+  residue cells bit-identical in every array: 0 of 32
+  residue cells: count new > stored per upper end: none
+  residue cells k3: stored ['1502.62', '1483.4', '1468.46', '1453.33', '1437.76', '1425.16', '1412.65', '1400.9', '1382.38', '1379.33', '1378.35', '1378.05', '1375.77', '1371.6', '1367.18', '1362.67', '1330', '1302.11', '1281.27', '1262.97', '1244.48', '1225.2', '1217.33', '1218.04', '3184.63', '2571.4', '2400.25', '2148.24', '2112.03', '2070.61', '1815.94', '2469.08']
+                    new    ['1502.62', '1483.4', '1468.46', '1453.33', '1437.76', '1425.16', '1412.65', '1400.9', '1382.38', '1379.33', '1378.35', '1378.05', '1375.77', '1371.6', '1367.18', '1362.67', '1329.97', '1302.09', '1281.25', '1262.95', '1244.46', '1225.19', '1217.32', '1218.03', '1264.59', '1255.56', '1247.68', '1240.92', '1233.41', '1225.85', '1218.66', '1212.36']
+  k3 new/stored over residue cells: min 0.397092337 max 1.000000000
+  lev_ arrays: max relative change over residue cells 1

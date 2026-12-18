@@ -1,0 +1,12 @@
+2026-12-12T14:29:36Z selftest ok, pilots start
+2026-12-12T14:31:59Z logs/pilot_tB2b_v1.log rc 0
+2026-12-12T14:35:04Z logs/pilot_s1x_v1.log rc 1
+2026-12-12T14:36:39Z logs/pilot_s1_v1.log rc 0
+2026-12-12T14:39:35Z logs/pilot_s2_v1.log rc 0
+2026-12-12T14:39:58Z logs/pilot_tB2_v1.log rc 0
+2026-12-12T14:40:08Z logs/pilot_tB2b_v4.log rc 0
+2026-12-12T14:41:56Z logs/pilot_s1x_v4.log rc 1
+2026-12-12T14:42:24Z logs/pilot_s1_v4.log rc 0
+2026-12-12T14:43:00Z logs/pilot_s2_v4.log rc 0
+2026-12-12T14:43:07Z logs/pilot_tB2_v4.log rc 0
+2026-12-12T14:43:07Z pilots done

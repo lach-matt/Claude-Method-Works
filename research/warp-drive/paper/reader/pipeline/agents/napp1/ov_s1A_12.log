@@ -1,0 +1,13 @@
+s1A element (1,2) strip xi xi [-8.065, -7.955] v [1.9623, 1.9625]: max_q D_q 1.98e-07, Lambda = 8.372e-05 (R >= 4.74)
+s1A element (1,2) strip xi xi [-8.065, -7.955] v [2.0375, 3.5001]: max_q D_q 1.74e-05, Lambda = 8.680e-02 (R >= 4.69)
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/napp1/overlap.py", line 238, in <module>
+    r = overlap(case, i, j)
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/napp1/overlap.py", line 222, in overlap
+    f = regular_components(X, J, ES, OM2, one=MD(1.0, 1.0))
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/napp1/regform.py", line 41, in regular_components
+    iO = one / OM2
+         ~~~~^~~~~
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/napp1/overlap.py", line 49, in __truediv__
+    raise ZeroDivisionError
+ZeroDivisionError

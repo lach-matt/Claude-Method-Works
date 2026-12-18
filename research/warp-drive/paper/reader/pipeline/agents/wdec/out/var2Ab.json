@@ -1,0 +1,12 @@
+[
+ {
+  "tag": "q2deep",
+  "sw": {
+   "QTOP": 64,
+   "QLEV": 3,
+   "QTOL": 0.001,
+   "QMAX": 40
+  },
+  "points": true
+ }
+]

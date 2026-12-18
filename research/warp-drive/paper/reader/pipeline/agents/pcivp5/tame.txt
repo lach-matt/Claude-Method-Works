@@ -1,0 +1,94 @@
+**Lemma {#lem:class-leaf-tame}** (Tame bounds for the planar shear on past sets.) Let (t, x) be a chart as in
+[[sec:loc-axis-leaves]], I a compact interval of t, p a point of axis 2 with ρ1(p) > 0, and ů a smooth class solution on
+a neighbourhood of I × 𝒰̄_(4δ0)(p) with ∂_z ů_A ≠ 0 on the axis there. For δ ∈ (0, δ0] and j ∈ {1, 4} let 𝒱_j := I ×
+𝒰_(jδ)(p), in the coordinates (t, z, y) of [[lem:class-leaf]]. Let Γ be a smooth G-invariant function on 𝒱_4 with
+∂_tΓ ≥ 1/2, nondecreasing along every curve s ↦ (t, z(s), s y), s ∈ [0, 1], with |z′(s)| ≤ C_L s |y|², C_L the
+constant of [[def:class-adapted]]; for c ∈ ℝ put 𝒟_j := 𝒱_j ∩ {Γ ≤ c}, and let H^n(𝒟_j) be the space of functions on
+𝒟_j with all derivatives in (t, z, y) of order at most n in L². For a G-invariant state path U = (g, p_A, Θ_A) on 𝒟_4
+put W := (g, ∂g, p_A, Θ_A), all derivatives being space-time derivatives, and W̊ that of ů. There are δ ∈ (0, δ0],
+r > 0 and, for every integer n ≥ 0, C_n such that for every U with ‖W − W̊‖_(C^5(𝒟_4)) ≤ r and W − W̊ ∈ H^n(𝒟_4),
+σ_A[U] is defined on 𝒟_1, computed on each slice {t = const}, and
+
+    ‖σ_A[U] − σ_A[ů]‖_(H^n(𝒟_1)) ≤ C_n ‖W − W̊‖_(H^n(𝒟_4)).                                     {#eq:class-leaf-tame}
+
+δ and r depend only on the chart, C_L and bounds of ů on 𝒱_4, C_n also on n, and none of them on c or on Γ beyond its
+two properties. For Γ := t the bound holds on all of 𝒱_1.
+
+*Proof.* Constants C depend only on the quantities named, and on n when it is fixed. As in the proof of
+[[lem:class-leaf-arc]], for r small every U(t) has bounds (M, c) on 𝒰_(4δ0)(p) with M, c independent of U and t; we
+take δ ≤ r_1/4, r_1 of that lemma, so that the leaves exist over 𝔻_(3δ), with |∂_y h| ≤ C|y| and ∂_(z0)h ∈ [1/2, 3/2].
+By density of smooth paths in C^5 ∩ H^n, and as U ↦ σ_A[U] is continuous into L² there ([[lem:class-leaf-arc]] (b)),
+it suffices to treat smooth U.
+
+(1) *The leaf in divergence form.* Fix t and z0. For a function h on a disc of the y-plane let F := z − h(y), ν := the
+γ3-gradient of F divided by its length, a vector field on a neighbourhood of the graph that depends on (y, z) and on
+∂h(y), and √γ := (det γ3)^(1/2) in the coordinates (z, y). The mean curvature of the graph is (√γ)⁻¹ ∂_a(√γ ν^a) at its
+points, ν being the unit normal field of the graphs z = h(y) + const. Let 𝔙^i(y, z, P), i = 1, 2, be √γ ν^i at (z, y)
+with ∂h replaced by P; along the graph ∂_(y_i)[𝔙^i(y, h, ∂h)] = (∂_i(√γ ν^i) + ∂_z(√γ ν^i) ∂_i h)|_(z=h(y)), ∂_z acting at
+fixed ∂h. So the graph has mean curvature H_L[U] exactly when
+
+    div_y V = Φ,      V := 𝔙(y, h, ∂h),      Φ := (√γ H_L[U] − ∂_z(√γ ν^z) + ∂_z(√γ ν^i) ∂_i h)|_(z=h(y)),       (D)
+
+Φ a smooth function Φ_U(y, h, ∂h) of y, h, ∂h and of the values of W at (t, h(y), y). For an invariant state and an
+invariant graph, V is invariant, hence V(y) = v(|y|) y, and its bounded solution of (D) is V = y 𝒜Φ, 𝒜Φ(y) :=
+∫_0^1 s Φ(s y) ds: div(y 𝒜Φ)(y) = ∫_0^1 (d/ds)(s² Φ(s y)) ds = Φ(y), and the radial solutions of div V = 0 on 𝔻 ∖ {0}
+are the multiples of y/|y|², which are unbounded. ∂_P𝔙 = −√γ |dF|⁻¹ (γ3^(ij) − ν^i ν^j) is negative definite
+([[lem:class-leaf]] (b)), so P ↦ 𝔙(y, z, P) has a smooth inverse V ↦ 𝔓(y, z, V) near the values of ů. So the leaf
+through z0 satisfies
+
+    P = 𝔓(y, h_P, y 𝒜Φ_U(·, h_P, P)),      h_P(y) := z0 + ∫_0^1 P(s y) · y ds,      P = ∂h.            (V)
+
+The map defined by the right side of (V) on {P ∈ C(𝔻_(3δ)) : |P(y)| ≤ C_1 |y|} has Lipschitz constant at most C δ in the
+sup norm, every occurrence of P being multiplied by y or integrated against y, and maps the set into itself for C_1
+large and δ small (P = 0 at y = 0 by invariance). So (V) has exactly one solution there; it is invariant, by
+uniqueness, so it solves (D), hence its graph has mean curvature H_L[U] and passes through z0: by [[lem:class-volterra]]
+it is the leaf. The value of the right side of (V) at y holds P and W only at the points s y, s ∈ [0, 1], and at the
+graph points over them: the arc of the leaf from the axis.
+
+(2) *The planar shear.* By [[lem:class-gauss]] (c), k_φ = ν(log |K2|) = ν(log r) + ½ ν(log B3), and ν(log r) =
+ν^i y_i/|y|² = 𝒜Φ/√γ by V = √γ ν^y = y 𝒜Φ. With σ_L = ½ H_L − k_φ ([[eq:class-leaf-volterra]]) and [[eq:class-shear-leaf]],
+whose last term K_Σ(e_r, e_r) − K_Σ(e2, e2) is a smooth function of the point and of ∂h by invariance (as a_⊥ in
+[[eq:class-axis-metric]] is), σ_A[U] at the point (h(y), y) is 𝔖(W(t, h, y), y, h, ∂h, 𝒜Φ) with 𝔖 smooth, and no
+division by |y| occurs.
+
+(3) *The domains.* Let 𝒟̂ be the set of (t, z0, y) with |z0 − z(p)| < 3δ, |y| < 3δ, t ∈ I, whose leaf point Λ(t, z0, y)
+:= (t, h(t, z0, y), y) lies in 𝒟_4. As Γ is nondecreasing along the arcs of the leaves, which satisfy |∂_s h(s y)| ≤
+C_L s |y|², each fibre of 𝒟̂ over (t, z0) is star-shaped in y about 0; and 𝒟̂ = {Γ∘Λ ≤ c} with ∂_t(Γ∘Λ) = ∂_tΓ + ∂_zΓ
+∂_t h ≥ 1/4 for r small, a Lipschitz domain in (t, z0, y) with constants independent of c. Λ maps 𝒟̂ into 𝒟_4 with
+Jacobian ∂_(z0)h ∈ [1/2, 3/2], and Λ(𝒟̂) ⊃ 𝒟_1 for δ small, as in [[lem:class-leaf-arc]] (a). On a star-shaped fibre
+D, for F ∈ L²(D) and j ≥ 0, Minkowski's inequality and ‖F(s ·)‖_(L²(D)) = s⁻¹ ‖F‖_(L²(sD)) ≤ s⁻¹ ‖F‖_(L²(D)) give
+
+    ‖∫_0^1 s^(1+j) F(s ·) ds‖_(L²(D)) ≤ ‖F‖_(L²(D))/(j + 1).                                                  (H)
+
+(4) *Bounds of low order.* Let π := P − P̊ and η := h − h̊ as functions of (t, z0, y) on 𝒟̂, P̊, h̊ those of ů. (V) for
+U and for ů, subtracted, is a fixed-point equation for π with the contraction constant C δ and the inhomogeneous term
+𝔓(y, h̊, y 𝒜Φ_U(·, h̊, P̊)) − 𝔓(y, h̊, y 𝒜Φ_ů(·, h̊, P̊)), which is at most C sup |W − W̊| pointwise; and η = ∫_0^1 π(s y) · y
+ds. So sup |π| + sup |η| ≤ C sup |W − W̊|. Differentiating (V) once or twice in (t, z0, y), the derivatives of π solve
+fixed-point equations of the same form, with the same contraction constant, whose inhomogeneous terms hold derivatives of
+W − W̊ of order at most three and derivatives of (π, η) of lower order; so
+
+    ‖π‖_(C²(𝒟̂)) + ‖η‖_(C²(𝒟̂)) ≤ C_0 ‖W − W̊‖_(C^4(𝒟_4)) ≤ C_0 r.                                         (L)
+
+(5) *Tame products.* By Stein's extension from the Lipschitz domain 𝒟̂ ([[thm:std-sy-extension]]), [[thm:std-gn-moser]]
+(1) and [[lem:class-composition]] (b) hold on 𝒟̂ in the variables (t, z0, y): ‖D^(γ1) F D^(γ2) G‖_(L²(𝒟̂)) ≤ C (‖F‖_∞
+‖G‖_(H^m) + ‖F‖_(H^m) ‖G‖_∞) for |γ1| + |γ2| ≤ m, D the derivatives in (t, z0, y), and ‖Ψ(w) − Ψ(ẘ)‖_(H^m) ≤ C (‖w −
+ẘ‖_(H^m) + ‖w − ẘ‖_∞ ‖ẘ‖_(C^m)) for Ψ smooth, ẘ smooth and ‖w‖_∞ bounded. For F on 𝒟_4 with ‖F‖_(C^1) ≤ 1, by the
+chain rule and as the Jacobian of Λ lies in [1/2, 3/2], ‖F∘Λ‖_(H^m(𝒟̂)) ≤ C (‖F‖_(H^m(𝒟_4)) + ‖F‖_(C^1) (‖η‖_(H^m(𝒟̂))
++ ‖π‖_(H^(m−1)(𝒟̂)))), the derivatives of h̊ being bounded and those of η of order one and two bounded by (L).
+
+(6) *Induction.* Put 𝒩_m := ‖π‖_(H^m(𝒟̂)) + ‖η‖_(H^m(𝒟̂)). We show 𝒩_m ≤ C (‖W − W̊‖_(H^m(𝒟_4)) + 𝒩_(m−1)), 𝒩_(−1) :=
+0. Let |α| = m and apply D^α to (V) and to its version for ů. For a derivative ∂_y^β, ∂_y^β(y 𝒜F) = y ∫_0^1 s^(1+|β|)
+(∂^β F)(s ·) ds + Σ_(e) ∫_0^1 s^(|β|) (∂^(β−e) F)(s ·) ds e, the sum over the unit indices e ≤ β, and derivatives in (t,
+z0) commute with 𝒜; so D^α π = ∂_V𝔓 · y ∫_0^1 s^(1+|β|) (∂_PΦ_U · D^α π + ∂_hΦ_U · D^α η)(s ·) ds + 𝔯_α, where 𝔯_α
+collects the terms of the chain rule in which every factor is a derivative of order below m of π or η, or a derivative of
+order at most m of (W − W̊)∘Λ, multiplied by derivatives of 𝔓, Φ_U and their versions for ů, which are smooth functions
+of bounded arguments. By (H) on each fibre, the first term is at most C δ (‖D^α π‖ + ‖D^α η‖) in L²(𝒟̂); D^α η is ∫_0^1
+D^α[π(s y) · y] ds, at most C δ ‖D^α π‖ + C 𝒩_(m−1) by (H); and by (5), with the undifferentiated factors bounded by (L)
+and r, ‖𝔯_α‖_(L²(𝒟̂)) ≤ C (‖W − W̊‖_(H^m(𝒟_4)) + 𝒩_(m−1) + r 𝒩_m). Summing over |α| ≤ m and absorbing C (δ + r) 𝒩_m for δ
+and r small gives the claim, all terms being finite for smooth U. By induction, 𝒩_n ≤ C_n ‖W − W̊‖_(H^n(𝒟_4)).
+
+(7) *Conclusion.* By (2), σ_A[U]∘Λ − σ_A[ů]∘Λ̊ = 𝔖(W∘Λ, y, h, P, 𝒜Φ_U) − 𝔖(W̊∘Λ̊, y, h̊, P̊, 𝒜Φ_ů), Λ̊ := (t, h̊, y), whose
+H^n(𝒟̂) norm is at most C (‖W − W̊‖_(H^n(𝒟_4)) + 𝒩_n) by (5) and (H), and W̊∘Λ − W̊∘Λ̊ by η. Λ⁻¹ on 𝒟_1 has derivatives that
+are polynomials in those of h and in (∂_(z0)h)⁻¹ ∈ [2/3, 2], bounded tamely in the same way, so composing with it gives
+[[eq:class-leaf-tame]]. ∎
+

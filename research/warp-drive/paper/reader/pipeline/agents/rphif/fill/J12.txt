@@ -1,0 +1,9 @@
+**Why the two differ by ×2.** It is the load on the day, not the kind of site or the batch size. I ran u2's batch of
+15 again under `min` today (`out/J12_u2_mu1_min15.json`): bitwise equal to PHI-F's at every cell, k and number, and 63.6
+CPU-s against 128.4 on 2026-12-06, where the ordinary-site fit gives 65.0. My smaller special-site batches today sit on
+the same fit (u2's three cells 25.3 / 27.0 and b2's three 27.4 / 27.0 against 28.3; b2's four 30.2 / 29.2 against 31.3).
+The same factor appears at the case μ (b2's fast cell 58.6 → 32.9 CPU-s, full 216.9 → 123.5, §5) and in PHI-F's own
+selftest figures (147.8 → 70.7). So 37–39 CPU-hours is the μ = 1 estimate at today's load and about 70 the same estimate
+at 2026-12-06's; the report presents them as special against ordinary sites (n15). The case-μ 290 was fitted on
+2026-12-06, as the report says, and would be nearer 165 if the factor 0.56 held across the run. Peak memory 1,529 MB at 15
+cells, inside the report's 1.34–1.56 GB.

@@ -1,0 +1,31 @@
+### Tables for the roots of the damping polynomials of real part below 3 {#sec:tab-is}
+
+The two tables of this section locate the 2629 elements of real part below 3 of the set Z of [[prop:is-iota]], each to
+within 10⁻²¹, and give the least excess of each above the lattice p𝔡₀ + q𝔡₁. They are used in [[lem:is-z3]],
+[[lem:is-gap-z]], [[thm:is-gap]], [[prop:is-count]] and [[cor:is-flat]].
+
+Throughout, (v, e, h) = (1/2, 1/102400, 10⁻⁶), κ = l(l + 2), 𝒫_l = 64·10¹⁸P_l = Σ_(k=0)^6 π_k(κ)ι^k for l ≥ 1, with
+the integer coefficients π_k of [[sec:tab-a-sextic]], and 𝒫_0 = 102400·10¹²C, the cubic [[eq:is-c-int]]. For a root ι
+of the row, y := 3 − Re ι, n⁺ := ⌊y/𝔡₁⌋, n⁻ := ⌊4y/𝔡₀⌋, and m(y) is the least positive number p𝔡₀ + q𝔡₁ − y with
+p, q ∈ ℕ₀ ([[lem:is-reduction]]). The columns p and q give the pair at which m(y) is attained, p = 0 meaning
+m(y) = (n⁺ + 1)𝔡₁ − y with q = n⁺ + 1, and the column m a lower bound for m(y), rounded down to five significant
+figures.
+
+*Checks.* For a row (l, j, r) of the first table, 10¹²⁶𝒫_l(r) and 10¹²⁶𝒫_l(r + 10⁻²¹) are integers (for l = 0,
+10⁶³𝒫_0(r) and 10⁶³𝒫_0(r + 10⁻²¹)), and their signs differ. For a row (l, a, b) of the second table, with c := a + ib,
+10¹³²𝒫_l(c) and 10¹¹⁰𝒫_l′(c) are Gaussian integers, and
+
+    |Re 𝒫_l(c)| + |Im 𝒫_l(c)| + 3.5·10⁻²¹ < 10⁻²¹ max(|Re 𝒫_l′(c)|, |Im 𝒫_l′(c)|).
+
+For every row, y lies in (3 − r − 10⁻²¹, 3 − r), resp. (3 − a − 10⁻²¹, 3 − a + 10⁻²¹). Dividing the two ends by the
+bounds for 𝔡₁ and for 𝔡₀/4 of [[lem:is-offsets]] (b) gives the same integer parts n⁺ and n⁻ at both ends, with
+n⁺ − n⁻ ≤ 2; for each integer n with n⁻ < n ≤ n⁺, dividing the ends of the interval for θ_n = y − n𝔡₁ by the bounds for
+ε₀ gives the same integer part p_n − 1; and of the numbers of [[lem:is-reduction]], bounded by the bounds of
+[[lem:is-offsets]] (b), the least is the one at (p, q), it is at least m, and the others exceed m.
+
+#### The real roots {#sec:tab-is-real}
+
+*Object.* For each row, the j-th real root, in increasing order, of real part in (2, 3) of P_l (of C for l = 0); it
+lies in (r, r + 10⁻²¹). The rows are those of [[lem:is-z3]] (c). Any two entries of the column r differ by more than
+2·10⁻²¹.
+

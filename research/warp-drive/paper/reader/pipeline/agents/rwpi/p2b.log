@@ -1,0 +1,43 @@
+Sun Dec 13 06:48:40 UTC 2026
+avail 11700 MB; python3 -I -B /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpi/p2b.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpi/code /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpi/test/p2b
+  majorant sums R: 0 s
+  majorant sums m: 0 s
+  majorant sums n: 0 s
+  majorant sums W: 1 s
+  majorant sums s: 1 s
+element (1,2): M = 2.015e+08 at rho = (2.2, 1.8, 1.5) (r_s = 4.018, q_R = 2.086e-01)
+  t-nodes 0..2 of 15: 1 s ({'cpu_s': 8.4, 'VmHWM_MB': 66.6, 'VmRSS_MB': 66.6})
+  t-nodes 3..5 of 15: 1 s ({'cpu_s': 8.7, 'VmHWM_MB': 66.6, 'VmRSS_MB': 66.6})
+  t-nodes 6..8 of 15: 1 s ({'cpu_s': 8.9, 'VmHWM_MB': 66.6, 'VmRSS_MB': 66.6})
+  t-nodes 9..11 of 15: 1 s ({'cpu_s': 9.2, 'VmHWM_MB': 66.6, 'VmRSS_MB': 66.6})
+  t-nodes 12..14 of 15: 1 s ({'cpu_s': 9.5, 'VmHWM_MB': 66.6, 'VmRSS_MB': 66.6})
+  |alpha| = 0: own bound 4.135e+07 (interpolant 3.570e-01, tail 4.135e+07, radius share 4.1e-14)
+  |alpha| = 1: own bound 1.487e+10 (interpolant 1.241e+01, tail 1.487e+10, radius share 2.9e-12)
+  |alpha| = 2: own bound 1.965e+12 (interpolant 3.330e+02, tail 1.965e+12, radius share 1.3e-10)
+  |alpha| = 3: own bound 1.741e+14 (interpolant 6.462e+03, tail 1.741e+14, radius share 4.3e-09)
+  |alpha| = 4: own bound 1.291e+16 (interpolant 9.472e+04, tail 1.291e+16, radius share 1.3e-07)
+element (1,2): M s5 2.015308048892e+08 cert3 2.015308048892e+08 (rel 7.3e-15); bounds: worst rel 6.76e-08 at ('ll', '400', 'main', 1.272857583178754, 1.2728576692470468); s5 below cert3 by at most 0.0e+00; orders [0, 1, 2, 3, 4], components 8
+  majorant sums R: 0 s
+  majorant sums m: 0 s
+  majorant sums n: 0 s
+  majorant sums W: 1 s
+  majorant sums s: 1 s
+element (2,2): M = 7.432e+12 at rho = (2.2, 1.8, 1.5) (r_s = 2.395, q_R = 4.806e-01)
+  t-nodes 0..2 of 15: 2 s ({'cpu_s': 13.1, 'VmHWM_MB': 69.6, 'VmRSS_MB': 69.3})
+  t-nodes 3..5 of 15: 2 s ({'cpu_s': 13.4, 'VmHWM_MB': 69.6, 'VmRSS_MB': 69.3})
+  t-nodes 6..8 of 15: 2 s ({'cpu_s': 13.6, 'VmHWM_MB': 69.6, 'VmRSS_MB': 69.3})
+  t-nodes 9..11 of 15: 1 s ({'cpu_s': 13.9, 'VmHWM_MB': 69.6, 'VmRSS_MB': 69.3})
+  t-nodes 12..14 of 15: 2 s ({'cpu_s': 14.2, 'VmHWM_MB': 69.6, 'VmRSS_MB': 69.3})
+  |alpha| = 0: own bound 1.525e+12 (interpolant 2.152e-01, tail 1.525e+12, radius share 2.6e-14)
+  |alpha| = 1: own bound 5.484e+14 (interpolant 7.395e+00, tail 5.484e+14, radius share 2.0e-12)
+  |alpha| = 2: own bound 7.247e+16 (interpolant 1.991e+02, tail 7.247e+16, radius share 9.0e-11)
+  |alpha| = 3: own bound 6.419e+18 (interpolant 3.864e+03, tail 6.419e+18, radius share 3.1e-09)
+  |alpha| = 4: own bound 4.759e+20 (interpolant 5.652e+04, tail 4.759e+20, radius share 9.7e-08)
+element (2,2): M s5 7.431784225575e+12 cert3 7.431784225575e+12 (rel 1.5e-14); bounds: worst rel 2.66e-07 at ('ll', '400', 'main', 0.2579614060049035, 0.25796147450696005); s5 below cert3 by at most 0.0e+00; orders [0, 1, 2, 3, 4], components 8
+resources {'cpu_s': 14.3, 'VmHWM_MB': 69.6, 'VmRSS_MB': 69.3}
+
+real	1m2.084s
+user	0m14.252s
+sys	0m0.081s
+exit 0
+Sun Dec 13 06:49:42 UTC 2026

@@ -1,0 +1,5 @@
+1A N 4 min: mv 0 | P0-P3 1.15e-09 | Q11 2.17e-11 | sqcO3 0.235 | B4 offdiag 3.23e-12 | Eo4 0 | Ei4 0 | B4 diag -0.0015
+2A N 4 min: mv 0 | P0-P3 2.67e-11 | Q11 1.63e-11 | sqcO3 0.235 | B4 offdiag 4.89e-12 | Eo4 0 | Ei4 0 | B4 diag 0.000621
+1S N 4 min: mv 0 | P0-P3 1.15e-09 | Q11 2.17e-11 | sqcO3 0.177 | B4 offdiag 3.23e-12 | Eo4 0 | Ei4 0 | B4 diag -5.4
+2S N 4 min: mv 0 | P0-P3 2.67e-11 | Q11 1.63e-11 | sqcO3 0.177 | B4 offdiag 4.89e-12 | Eo4 0 | Ei4 0 | B4 diag 0.000621
+sign facts PASS

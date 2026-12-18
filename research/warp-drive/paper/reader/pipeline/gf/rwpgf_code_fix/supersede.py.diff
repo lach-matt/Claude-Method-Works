@@ -1,0 +1,40 @@
+11,12c11,18
+< The engine is the tree above this directory (TREE/code, as gphi_gf.py); its md5s are checked against config.json."""
+< import sys, os, json, time, glob, argparse
+---
+> The engine is the tree above this directory (TREE/code, as gphi_gf.py); its md5s are checked against config.json.
+> 
+> [R-WP-GF code_fix] --all-residue: every written chunk with a residue cell qualifies (no gf_md5), cold ones too, so that
+> no letters of the original blend on a residue cell stay in the store (they can be loose by 2.5x in k3 and more in the
+> letters; the store's letters serve K3, k3^psi and k3^psi(nu) at any constants).  The move copies the chunk and its
+> checksum into superseded_gf/ and checks the copy's sha256 against the store's, writes the ledger row, and only then
+> removes the store's files (checksum first): a crash at any point leaves the original whole somewhere."""
+> import sys, os, json, time, glob, argparse, shutil
+47a54
+>     ap.add_argument('--all-residue', action='store_true', help='[R-WP-GF] every chunk with a residue cell qualifies')
+81c88
+<         if (r & (fail | hot)).any():
+---
+>         if (r & (fail | hot)).any() or (a.all_residue and r.any()):
+106c113
+<             for suf in ('.sha256', ''):            # the checksum first: a chunk without it is not complete, never half-moved
+---
+>             for suf in ('.sha256', ''):
+109,111c116,123
+<             os.replace(src + '.sha256', os.path.join(dst, os.path.basename(src) + '.sha256'))
+<             os.replace(src, os.path.join(dst, os.path.basename(src)))
+<             f.write('%d\t%d\t%s\t%d\t%d\t%d\t%d\t%d\t%.1f\t%s\t%s\t%s\tsupersede.py (WP-GF; gffix %s)\n' % (
+---
+>             # [R-WP-GF] copy both, check, record, then remove from the store (checksum first): never a moment in which
+>             # the original exists only as a store file without its checksum
+>             for suf in ('', '.sha256'):
+>                 tgt = os.path.join(dst, os.path.basename(src) + suf)
+>                 shutil.copy2(src + suf, tgt + '.tmp'); os.replace(tgt + '.tmp', tgt)
+>             if W.sha256(os.path.join(dst, os.path.basename(src))) != r['sha256']:
+>                 raise SystemExit('the copy of %s does not match its sha256: nothing removed' % os.path.basename(src))
+>             f.write('%d\t%d\t%s\t%d\t%d\t%d\t%d\t%d\t%.1f\t%s\t%s\t%s\tsupersede.py (WP-GF, R-WP-GF code_fix; gffix %s)\n' % (
+114c126,127
+<             f.flush()
+---
+>             f.flush(); os.fsync(f.fileno())
+>             os.remove(src + '.sha256'); os.remove(src)

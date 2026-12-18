@@ -1,0 +1,30 @@
+{
+ "case": [
+  1,
+  "A"
+ ],
+ "id": "588fda120eab5dc2b04e8777fef53daca1c24577087ff8a8308c4673f8b9ec6f",
+ "s1": "6979702996399571/302231454903657293676544",
+ "s1_dec": "0.000000023093899999999999422837243935428819252564380803960375487804412841796875",
+ "s1_hex": "0x1.8cc00bdbcf5d3p-26",
+ "s1_repr": "2.30939e-08",
+ "schema": "WPPROV-S1/1",
+ "source": {
+  "argv": [
+   "0.2",
+   "13856468.9",
+   "0.0003",
+   "0.001875",
+   "0.00022499683598199398",
+   "6"
+  ],
+  "h_exact": "230939/10000000000000",
+  "h_md5": "f9c4165bcd35a7f2730c3408ed102fca",
+  "h_path": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwph/code_fix/wph/h.py",
+  "kind": "h-run",
+  "rounding": "binary64-down",
+  "run_digest": "57ad86df85f0f6fa3cd53b8b3fe1706c3211cc7c372b8a8ec655f54154e70f76",
+  "stdout": "s1 = 2.30939e-8  (= 230939/10000000000000)\n",
+  "stdout_sha256": "34efd4adfb268936a233d596e1be8a3f166f72a05d1b76a8ebfd2d19c595b465"
+ }
+}

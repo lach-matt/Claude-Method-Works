@@ -1,0 +1,140 @@
+You are R-WP-Z, an independent line-by-line reader for the reader's edition of the mathematics paper "Five-Dimensional
+Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes". The author ruled on 2026-12-12 that the text stands:
+def:tl5-hf-current makes the energy identity's weights z and z̲ smooth positive functions of (u, v), and the formula for
+div 𝒵 in rem:tl5-hf-blocks (no b̂ ∂_x z̲ term) is exact for such weights. A builder, WP-Z, was asked to carry that
+ruling through every computation that uses the weights (R-WP-CPL's finding M4 had found the proved coupling module
+building them on the approximant's x-dependent R). Its main claims:
+- the weights chosen are the text's own: z = exp(−e_i log R_s − l_v v + l_v/2 + k_i), z̲ = exp(−e_o log R_s − l_u u −
+  10 l_u + k_o) on the seed radius R_s(u, v) of lem:tl5-seed;
+- the float evaluation already used R_s: G0's LP (S/g0/drive0.py 8–13 `weights`, called by final3.py 24 and 43), COMB27's
+  evaluator and every copy WPE, WPE-K, WPF, WPP, WPH, W-DEC and W-L2 ran; WPE's dumps equal the seed weights to
+  8.9·10⁻¹⁶. Only the proved code used the approximant's R (cpl.py, bfloat.py, lfcmp.py, PORT-B's four weight lines and
+  all their copies, W-L2's wdzeta.py and wdingr.py), so R-WP-CPL's statement that cpl.py's weights "are WPE's" was wrong
+  (they differed by up to 8.3 % in z and 34 % in z̲ at (1, D*));
+- R_s is enclosed with a verbatim copy (seedr.py b97e2e71) of prodbg.py's seed_tmk / seed_jets, lines 596–650, the
+  enclosure R-PHI-G reviewed;
+- div 𝒵: FLOAT difference from the remark's formula at most 3.7·10⁻¹⁶; PROVED: on 2⁻¹², 2⁻¹⁶ and 2⁻²⁰ cells cpl.py's
+  own div 𝒵 trace minus the remark's formula contains 0; negative control: with the old weights the difference is
+  exactly b ∂_x z̲, reproduces R-WP-CPL's M4 sizes and excludes 0 in every case;
+- the six parameters per case are unchanged and the LP was not rerun: G0's L0 with the (u, v) weights equals final3's
+  stored L0 exactly in all four cases (FLOAT);
+- rates unchanged (FLOAT): WPE's node margins and R1, R1m, R1c, WPE-K's κ = κ′ = 1/100, V0, V0x, the records, WPH's pins;
+- 𝔅, Ē_o, Ē_i (PROVED enclosures) change and now enclose the evaluator's values (new lower ends 1.3·10⁻⁵ to 6.5·10⁻⁵
+  below them at WPE's nodes; the old lower ends sat above by up to 51.5 % (1S), 22.6 % (2S), 6.3 % (1A), 1.7 % (2A));
+  B_3_3 at WP-CPL's test cells falls by 4.9 % (1S), 0.27 % (1A), 0.12 % (2S), 0.02 % (2A);
+- WPF's W, rerun with the fixed PORT-B (letters FLOAT): +3.5·10⁻¹³, +1.05·10⁻⁶, +3.0·10⁻⁹, −5.8·10⁻¹¹ decades in 1A,
+  2A, 1S, 2S, same query cells and W cell; at six decimals only (2, D_A) changes, 10.711045 → 10.711046;
+- W-L2's lowest W, two finals rerun: +1.02·10⁻⁸ decades (11.402180706, 11.402906106), every earlier stage at most
+  +2.9·10⁻⁷, covers, query cells and W cell unchanged; the other eight finals estimated from the measured shifts;
+  joint run: all 33 entries give W-L2's pins, bindings and margins exactly (FLOAT); the nearest pin 0.0016 decades from
+  its rounding step;
+- fixed files in S/wpz (report §6), each changed only at the weights; cplmod.py 2d86d7dd with the PIN refilled;
+  WP-CPL's selftest 32/32, cplcheck 0 problems, R-WP-CPL's gramtest and coupling-precision checks reproduced, W-L2's
+  zeta1 and covq selftests reproduced, WP-Z's own selftest 30/30 with 13 negative controls;
+- what must be rerun (§7): on the jets pass's long run p1A the coupling module's pass must use the fixed module, and its
+  md5 2d86d7ddae457d524ffc2a8708bc6b09 wherever the module's md5 is named.
+Your job is to find out whether these claims are true and whether the fixed code computes the text's quantities.
+Nothing WP-Z says counts until you have checked it.
+
+- Working directory: /home/user/Claude-Method-Works/research/warp-drive/paper/reader/, branch ccr-af9edcf6-9a60sz,
+  HEAD 6863f7a3. Absolute paths. Scratchpad /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad,
+  written S/ below. Work in S/rwpz/ only.
+
+WHAT YOU READ.
+- The report: notes/reports/WP-Z.md (md5 dfb354d9; the builder's report rewrapped by the coordinator, content identical
+  to S/reader/reports/WP-Z.md 15e10b38). WP-Z's task: S/brief_wpz.txt. Its working log and everything it wrote:
+  S/wpz/ (NOTES.md, wpz_selftest.py, job.sh, fixchain.sh, chk/, run/code, run/ref, run/pilot, addq/, wpf/, wl2/, logs/).
+- The text: chapters/87-ten-l5.md (md5 134adfed): def:tl5-hf-current (about 3753) and the energy identity around it,
+  def:tl5-hf-blocks and rem:tl5-hf-blocks (about 3837–3868), lem:tl5-hf-allocation (about 3891), lem:tl5-seed and
+  eq:tl5-seed-radius (about 512–530), def:tl5-hf-rates and lem:tl5-hfxi-rates (about 10237).
+- What it builds on: notes/reports/WP-CPL.md and notes/reviews/R-WP-CPL.md (M4 above all; R-WP-CPL's fixed code
+  S/rwpcpl/fixrun/code, its checks, and S/cplrun/code, the copy waiting to run on p1A: cpl.py 39db23ad, cplmod.py
+  2367c21d); notes/reports/G0b.md (the six parameters, final3); S/g0/ (drive0.py, final3.py, lemmaF.py, sources.py with
+  seed()); notes/reports/COMB27.md; notes/reports/WPE.md, notes/reviews/R-WPE.md, S/wpe/, S/rwpe/code_fix/;
+  notes/reports/WPE-K.md, notes/reviews/R-WPE-K.md; notes/reports/PORT-B.md, notes/reviews/R-PORT-B.md; notes/reports/
+  WPF.md, notes/reviews/R-WPF.md, S/wpf/; notes/reports/W-L2.md, notes/reviews/R-W-L2.md, S/wl2/, S/rwl2/code_fix;
+  notes/reports/W-DEC.md, notes/reviews/R-W-DEC.md; notes/reports/WPP.md, WPH.md and their reviews; notes/reviews/
+  R-PHI-G.md (the review of prodbg's seed_tmk / seed_jets) and the prodbg.py it reviewed (0cb8e30e, e.g.
+  S/wpdp/code/prodbg.py, read only).
+
+CHECK:
+1. The choice. That z, z̲ on R_s are smooth positive functions of (u, v) on the closure of each case's domain (D_A and
+   D*), that R_s is the text's (eq:tl5-seed-radius, R_s > 1 strictly where used, u* ≤ −1.1), and that ∂_v R_s =
+   f(R_s)/2 and ∂_u R_s = −f(R_s)/f(u) with f(r) = 1 − r⁻² are right (derive them). Whether anything in the text requires
+   the weights to be built on something other than R_s (for example the approximant's R at the boundary, or a
+   continuity with an earlier lemma's weights) — if so, that is an M finding against the choice.
+2. The claim that the float evaluation already used R_s. This overturns a sentence in R-WP-CPL's review, so check it
+   yourself and do not take WP-Z's word: read S/g0/drive0.py and final3.py at the lines named, COMB27's evaluator, and at
+   least WPE's and W-L2's evaluator copies; rerun chk/chk_dump.py or write your own comparison of WPE's dump weights with
+   the seed weights and with the approximant's. If any float site used the approximant's R, list it with what depends on
+   it; that would also contradict "rates unchanged" and "L0 unchanged".
+3. seedr.py: that its functions are prodbg.py 596–650 byte for byte (diff it yourself); that the enclosure is outward
+   (the Newton step's rounding, the interval for R_s, the BJet derivatives) — reread the code rather than rely on
+   R-PHI-G, and say whether R-PHI-G's review covered exactly these lines; what happens near u = −1 and at the edges of
+   each domain's cells (does the Newton step fail safe, with +inf or an exception, rather than return a wrong interval?).
+4. The div 𝒵 check: that chk/divz_ball.py computes cpl.py's own covariant div 𝒵 (not a re-derivation that would agree
+   by construction) and the remark's formula independently; that "contains 0" on 2⁻¹², 2⁻¹⁶, 2⁻²⁰ cells is what it
+   prints; that the negative control's difference is b ∂_x z̲ and matches R-WP-CPL's M4 sizes. Rerun one depth if under
+   about 300 CPU-s.
+5. The parameters: chk/l0.py's comparison of L0 (is it the same L0 the LP optimised, with the same nodes and the same
+   objective?); whether "exactly 0" follows from the float weights being identical (so is a check of plumbing, not of
+   optimality) — say what it does and does not show.
+6. The fixed code, line by line: diff every fixed file in §6 against its original (md5s as listed) and confirm each
+   change is at the weights only; cpl.py's side_quantities with seed_jets (orders of the jets, ∂_x R_s = 0 entering
+   correctly, no x-derivative of the old R left anywhere in the weights or div 𝒵); bfloat.py's weights and divz; the
+   PORT-B wz.logR on the cell's own (u, v); W-L2's wdzeta.py lines 113 and 201 and wdingr.py line 30. Any other site in
+   S's code trees that builds the weights from the approximant's R and is not in WP-Z's inventory (search for log R with
+   e_i or e_o, Eo, Ei, and the parameter files) is an M finding.
+7. The PIN and the module for p1A: that cplmod.py 2d86d7dd's PIN holds exactly the files the module imports (21) at the
+   md5s listed; that cplcheck with the new md5 passes on WP-Z's fixture and fails with the old; that R-WP-CPL's addq
+   recipe works unchanged with D = a copy of S/wpz/run/code (rerun fixchain.sh or its cheapest stage on your own fresh
+   copy of the s1x fixture, not on WP-Z's). Say what a `cplc` extra made with the old module does under cplcheck beside
+   a new `cplb`. Give the exact command lines the coordinator should use on p1A after its DONE.json (D, the md5, the
+   cplcheck call), in the order R-WP-CPL set; another reader, R-WP-L4, is settling the order relative to WP-L4's patch,
+   so do not settle that order yourself, but say whether the fixed module changes anything about it.
+8. The effect figures: spot-check the enclosure changes (chk/enode.py, chk/bcont.py: new lower ends below the
+   evaluator's values, old ones above by the percentages stated), WPF's four reruns against WPF's records
+   (chk/wpfcmp.py, the 10.711045 → 10.711046 rounding), W-L2's two finals (chk/wl2cmp.py) and the joint run
+   (wl2/h/jcmp.py, out_wpz.json). Rerun the cheapest of each that costs under about 300 CPU-s; the W-L2 finals take
+   about 90 minutes of wall time each and must NOT be rerun. Check that every figure is labelled PROVED (with its inputs),
+   computed, FLOAT or estimated correctly, in particular that the eight W-L2 finals and the "two deep-stage W round up by
+   10⁻⁶" are marked estimated.
+9. Where the changed figures are printed: search the reader tree (chapters/, appendices, notes/, STATUS.md; never
+   method/, drive/, extracted/ or recovered/) for 10.711045 and for any other figure WP-Z says changes, and list every
+   site; say for each whether it must change.
+10. The selftest: rerun wpz_selftest.py on a copy in S/rwpz/ (about 29 CPU-s, 828 MB) and confirm 30 of 30; for a sample
+    of its negative controls (at least C2, C5, C9 and C11) confirm the control fails for the right reason, mutating
+    your copy if needed. Rerun WP-CPL's selftest on your copy of the fixed tree (about 35 CPU-s).
+11. What is left (report's last section): whether anything else is missing, in particular whether the choices kept from
+    the old weights (the order-2 cover, W-L2's selection and ζ files, (t, 𝔲₀)) are still valid inputs to a proved bound
+    (validity, not optimality), and whether WP-CPF's ℱ (S/wpcpf, running, read only) indeed does not read z, z̲.
+
+DELIVER a review at S/reader/reviews/R-WP-Z.md. Findings graded M (a quantity other than the text's, a bound that does
+not hold, a test that does not prove what it claims, a false figure, a hazard to other processes or to the store, a
+FLOAT labelled proved, a site left on the old weights), m (a gap or mislabel that changes no bound) or n (wording); each
+with file and line, what is wrong, and the fix. A fixed copy of the report at S/rwpz/WP-Z.fixed.md if needed; code
+changes in a copy under S/rwpz/code_fix/ with md5s, and the affected tests rerun. Verdict: CONFIRMED, CONFIRMED WITH THE
+FIXED COPY (and fixed code), or NOT CONFIRMED with what would settle it. Say plainly which module and md5 the coupling
+pass on p1A must use, and whether R-WP-CPL's review needs a correction recorded beside it.
+
+RULES.
+- Edit no repository file and commit nothing. Never write in the repository root. Do not read method/, drive/,
+  extracted/ or recovered/. Never use the Workflow tool; spawn no subagents. Never push to GitHub.
+- S/wpz/, S/wpdp/, S/wpd/, S/rwpd/, S/wpcpl/, S/rwpcpl/, S/cplrun/, S/wpcpf/, S/wpl4/, S/rwpl4/, S/g0/, S/wpe/, S/rwpe/,
+  S/wpek/, S/rwpek/, S/wpf/, S/wl2/, S/rwl2/, S/wdec/, S/bsolv/ and every other agent's directory are read only; copy
+  what you need into S/rwpz/. Never signal a process you did not start. In particular never touch the reference rerun
+  (PID 14955, solver_qd_fix), the jets pass's workers under S/wpdp/runs/p1A (worker.sh PIDs 15694 and 15696 and their
+  children), or the jobs of WP-CPF and R-WP-L4. NEVER run anything on S/wpdp/runs/p1A or write into S/wpdp/.
+- Every job: begin with "echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj;", nice 19,
+  OMP_NUM_THREADS=OPENBLAS_NUM_THREADS=MKL_NUM_THREADS=1, PYTHONDONTWRITEBYTECODE=1, one at a time, under 2.5 GB (check
+  VmHWM), started only if "free -m" shows more than 4,000 MB available, background commands with an explicit timeout
+  under 100 minutes. The machine is loaded (the reference and the jets pass take most of it), so your jobs run slowly:
+  keep them small. Costs in CPU-seconds. Free disk is about 5 GB and the long runs need it: keep your files under 200 MB.
+- Keep notes in S/rwpz/NOTES.md as you go; the container restarts without warning. Run "date -u" before writing any
+  time.
+- Refer to the author as they/them. Plain prose, no AI language.
+
+HAND BACK once, when the review is written, with: the verdict; the findings by grade, one line each; the module and md5
+the coupling pass on p1A must use and its command lines; the sites where a changed figure is printed; the review's path
+and md5, and the fixed copy's and fixed code's if any. If a write to S/reader/reviews/ is refused, put the whole review
+in your hand-back text instead.

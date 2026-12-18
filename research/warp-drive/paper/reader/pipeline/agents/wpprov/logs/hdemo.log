@@ -1,0 +1,33 @@
+start 2026-12-12T21:34:59Z avail 10820MB: bash hdemo.sh 0.3934239240406896 1.1338505876135052
+== 1. stub: h.py on the case file, and on h_conv's copy with nothing set
+rule row th0.6875, same-floor row th0.625, picked th0.6875: rho_t 10^(-20.47), f 10^(-20.62) [FLOAT]; hypotheses at the targets {'eta_pos': True, 'closing': True, 'closing_margin': True, 's_star_lt_s1': True, 'eta0_lt_s1': True, 's1_cap': True, 's1_x': True}
+rule row th0.6875, same-floor row th0.625, picked th0.6875: rho_t 10^(-20.47), f 10^(-20.62) [FLOAT]; hypotheses at the targets {'eta_pos': True, 'closing': True, 'closing_margin': True, 's_star_lt_s1': True, 'eta0_lt_s1': True, 's1_cap': True, 's1_x': True}
+stub outputs identical: True
+20fbec1cae0a6914b328928c727fc01a  /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov/out/h_1DA_orig.json
+20fbec1cae0a6914b328928c727fc01a  /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov/out/h_1DA_conv0_res.json
+== 2. the p1A copy: K3, G_rho, C_f from the store; W and S_F moved by F's and G's store runs
+{"case": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwph/code_fix/wph/cases/1DA_form_cr1.json", "rows": [{"id": "th0.5", "K3_refused": "missing-leaf: chunk L00/c00029 not written", "W_case": 221938169341.96136, "W_moved_by_dec": 0.3934239240406896, "S_F_case": 43043299893529.1, "S_F_moved_by_dec": 1.1338505876135052}, {"id": "th0.625", "K3_refused": "missing-leaf: chunk L00/c00029 not written", "W_case": 203103959781.0499, "W_moved_by_dec": 0.3934239240406896, "S_F_case": 42977268807497.45, "S_F_moved_by_dec": 1.1338505876135052}, {"id": "th0.6875", "K3_refused": "missing-leaf: chunk L00/c00029 not written", "W_case": 198193528799.7442, "W_moved_by_dec": 0.3934239240406896, "S_F_case": 42960893768231.32, "S_F_moved_by_dec": 1.1338505876135052}, {"id": "th0.75", "K3_refused": "missing-leaf: chunk L00/c00029 not written", "W_case": 196684100036.84964, "W_moved_by_dec": 0.3934239240406896, "S_F_case": 42955976678870.72, "S_F_moved_by_dec": 1.1338505876135052}, {"id": "th0.8125", "K3_refused": "missing-leaf: chunk L00/c00029 not written", "W_case": 195213639758.63522, "W_moved_by_dec": 0.3934239240406896, "S_F_case": 42951064669461.086, "S_F_moved_by_dec": 1.1338505876135052}, {"id": "th0.875", "K3_refused": "missing-leaf: chunk L00/c00029 not written", "W_case": 193251525768.20175, "W_moved_by_dec": 0.3934239240406896, "S_F_case": 39064453932543.09, "S_F_moved_by_dec": 1.1338505876135052}, {"id": "th1.0", "K3_refused": "missing-
+rule row th0.6875, same-floor row th0.625, picked th0.6875: rho_t 10^(-21.33), f 10^(-21.48) [FLOAT]; hypotheses at the targets {'eta_pos': True, 'closing': True, 'closing_margin': True, 's_star_lt_s1': True, 'eta0_lt_s1': True, 's1_cap': True, 's1_x': True}
+== 3. bind both sets
+BOUND set c6ac3d8890683598: store none (stub), s1 8586222425339459/73786976294838206464, row th0.6875, rho_t 10^(-20.47), f 10^(-20.62), eta0# 2.12617012606779915559313e-18, eps# 1.3613954854780234136269e-16
+BOUND set 5e3cd323274582e5: store d37aefc588d0a019, s1 8586222425339459/73786976294838206464, row th0.6875, rho_t 10^(-21.33), f 10^(-21.48), eta0# 2.12617012606779915559313e-18, eps# 1.8818109096275802408112e-17
+== 4. certificates
+stub set c6ac3d8890683598 store none s1 8586222425339459/73786976294838206464 rho_t 3.405651e-21 f_t 2.412681e-21 eta0# 2.12617012606779915559313e-18 eps# 1.3613954854780234136269e-16
+p1A set 5e3cd323274582e5 store d37aefc588d0a019 s1 8586222425339459/73786976294838206464 rho_t 4.707516e-22 f_t 3.334967e-22 eta0# 2.12617012606779915559313e-18 eps# 1.8818109096275802408112e-17
+-- check hset_p1A against cert_at_p1A:
+HOLDS against set 5e3cd323274582e5: rho ok; f ok; eta0 ok; delta_w ok
+   exit 0
+-- check hset_stub against cert_at_stub:
+HOLDS against set c6ac3d8890683598: rho ok; f ok; eta0 ok; delta_w ok
+   exit 0
+-- check hset_p1A against cert_at_stub:
+REFUSED mixed runs: the certificate names set c6ac3d88906835981ddef29949cab3dc45696d76f7f6d1ecd8db921939c80846, these targets are set 5e3cd323274582e54a7af037dab77d41c931f8e5b0d1632d2a53c4720a221267
+   exit 3
+-- check hset_stub against cert_at_p1A:
+REFUSED mixed runs: the certificate names set 5e3cd323274582e54a7af037dab77d41c931f8e5b0d1632d2a53c4720a221267, these targets are set c6ac3d88906835981ddef29949cab3dc45696d76f7f6d1ecd8db921939c80846
+   exit 3
+-- check hset_p1A against cert_stub_reheld:
+FAILS against set 5e3cd323274582e5: rho OVER; f OVER; eta0 ok; delta_w OVER
+   exit 1
+CPURUN rc 0 cpu_user 1.1 cpu_sys 0.1 wall 4.7 maxrss_MB 52
+end 2026-12-12T21:35:04Z rc 0

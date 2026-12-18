@@ -1,0 +1,49 @@
+{
+ "s_rho": 40810261992.379074,
+ "s_rho_log": 24.432199406151877,
+ "s_rho_over_stub": 9.931581634053298,
+ "n_cells": 1740,
+ "finite": 1740,
+ "T_nu": 6.078222484422963,
+ "k2z": 9.197631540248933,
+ "x_z": 0.2,
+ "s1": 0.00011636501258745998,
+ "C1rho_max": 257.76731738960865,
+ "k1_range": [
+  2.886102617584585,
+  8.317662241588009
+ ],
+ "lead_k1_term": 1.0,
+ "s_rho_at": {
+  "box": [
+   [
+    -0.14546900987625122,
+    -0.02339315414428711
+   ],
+   [
+    0.0,
+    0.25
+   ],
+   [
+    0.5,
+    0.75
+   ]
+  ],
+  "C1rho": 252.6972652970253,
+  "k1": 5.3126860092467405,
+  "Kr": 1.64469659241813,
+  "Ksharp_Krec": 2.6004841358305884,
+  "CrL2": 0.0022088178210401556,
+  "I": 62328.63363997283
+ },
+ "labels": {
+  "s1": "FLOAT: the dump's k_s1",
+  "x^z": "FLOAT: the evaluator's design x (k_xl)",
+  "fx": "FLOAT: 1/(1 - x^psi_q), x_fx of F's dump (cells meta /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpf1/prov_p1A/cons/wpf/ev/wpfdump_s1_-2.0_mu1e-05_t0.00561258_0.03_sb0.0003_th0.6875_x0.2_s1.npz) (as F)",
+  "q1": "FLOAT: max over the dump nodes (w_q1); the store holds no q1 (87:4486)",
+  "R^3": "FLOAT: max over the dump nodes (w_R)^3; PORT-B keeps no upper end of R",
+  "k_sharp K_rec": "PROVED bound: c(h) K_rec^r, c(2e-4) = 1.5811330477721746 (sharp_factor); up to 1.58x above k_sharp K_rec",
+  "zp, r_sharp": "the provider table (supbb proved bounds), from the cells file"
+ }
+}
+CPURUN rc 0 cpu_user 0.3 cpu_sys 0.1 wall 2.6 maxrss_MB 112

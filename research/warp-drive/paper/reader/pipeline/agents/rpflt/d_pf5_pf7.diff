@@ -1,0 +1,33 @@
+--- levelM_pf5.py	2026-12-06 06:27:31.534387182 +0000
++++ levelM_pf7.py	2026-12-06 09:52:06.602986141 +0000
+@@ -821,6 +821,12 @@
+     CRS = [float(x) for x in os.environ.get('G0H_CR', '1,0.1,0.01,0.001').split(',')]
+     SPLITS = [float(x) for x in os.environ.get('G0H_SPLIT', '0.5,0.3,0.1,0.03,0.01,0.003,0.001').split(',')]
+     RBEST, RBEST2 = {}, {}
++    PFRONT = []                                                   # PREFLIGHT patch 7
++    def _pf_prune(L_):
++        L_.sort(key=lambda p: (-p[0], -p[1])); o_ = []; b_ = -1e300
++        for p in L_:
++            if p[1] > b_ + 1e-12: o_.append(p); b_ = p[1]
++        return o_
+     XFIX = float(os.environ['G0K_XFIX']) if os.environ.get('G0K_XFIX') else None
+     ZON = os.environ.get('G0L_Z', '1') == '1'                     # thm:tl5-hfz (else thm:tl5-hfy, G0k)
+     REOPT = os.environ.get('G0L_REOPT', '1') == '1'               # also the face weights optimised for C_1^z (per face the better)
+@@ -2790,6 +2796,9 @@
+                                   kk2 = (cr, P['gk'] or '-', P['th'], s_)
+                                   if kk2 not in RBEST2 or mm > RBEST2[kk2][0]:
+                                       RBEST2[kk2] = rec
++                                  if kk == (1.0, '-'):                     # PREFLIGHT patch 7
++                                      PFRONT.append((rec[1], rec[2], rec[5], rec[7], rec[9], rec[11], rec[22], rec[13], rec[21]))
++                                      if len(PFRONT) > 40000: PFRONT[:] = _pf_prune(PFRONT)
+             kb = RBEST.get((1.0, '-'))
+             print('[%s] u* %.2f N %d mu %g: rule best so far %.2f (f %.2f rho %.2f) th %g t2 %g sb %g mu %g split %g x %.3g' % (TAG, ust, N, mu, kb[0], kb[1], kb[2], kb[5], kb[7], kb[9], kb[10], kb[11], kb[21]), flush=True)
+         if SD_DIR or os.environ.get('SD_K1', '0') == '1':
+@@ -2803,6 +2812,7 @@
+     if RULE:
+         row['rule'] = {'%g|%s' % k: v for k, v in RBEST.items()}
+         row['rule_th'] = {'%g|%s|%g|%g' % k: v for k, v in RBEST2.items()}
++        row['pfront'] = _pf_prune(PFRONT)                         # PREFLIGHT patch 7: (lf, lr, th, t2, sb, split, x, s1, xa), log10
+     row['sl'] = dict(env={k_: os.environ.get(k_) for k_ in ('SL_DG', 'SL_AAS', 'SL_AAC', 'SL_SCH', 'SL_K1L2', 'SL_KRS', 'SL_NWF')})
+     if P27_ON:
+         row['p27'] = dict(env={k_: os.environ.get(k_) for k_ in ('P27_S4', 'P27_S2')}, stat=P27STAT)

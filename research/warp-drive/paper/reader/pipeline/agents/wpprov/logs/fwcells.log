@@ -1,0 +1,4 @@
+start 2026-12-12T21:00:34Z avail 10938MB: python3 fwcells.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov/out/wpf_stub/wpfrun_s1_A_cells.npz /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov/out/wpf_store_p1A/wpfrun_s1_A_cells.npz
+{"cells": 848, "W_stub": -1.9299528600955236, "W_store": -1.4228258075686604, "above_stub_W": 483, "within": {"0.01": 8, "0.05": 16, "0.1": 30, "0.2": 58, "0.3": 93}, "keys": ["boxes"]}
+CPURUN rc 0 cpu_user 0.1 cpu_sys 0.0 wall 0.4 maxrss_MB 31
+end 2026-12-12T21:00:35Z rc 0

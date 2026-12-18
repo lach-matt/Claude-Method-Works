@@ -14,7 +14,7 @@ order i, and the chain rule for profiles are those of [[sec:profiles]] ([[eq:sca
 are those fixed in [[sec:profiles]], after [[lem:lorentz-margin]]. All constants below depend on Ω, through a, b(τ0) and
 δ0, and not on λ, and throughout
 
-    0 < λ ≤ λ1 := min(1, δ0)/10.                                                                        {#eq:lambda-one}
+    0 < λ ≤ λ_Ω := min(1, δ0)/10.                                                                       {#eq:lambda-one}
 
 The outer radius is b(τ) = V + 1 − τ + (τ_end − τ), so b' = −2, and b(τ) − a ≥ 1 + δ0 and b(τ) ≤ b(τ0) on [τ0, τ_end]
 ([[lem:domain]] (f)).
@@ -67,7 +67,7 @@ and fix ρ ∈ C_c^∞(B_1) with ρ ≥ 0 and ∫ ρ = 1. The mollifier is
 t (Φ(x) − λ z − x) lies in A(τ), the segment from x to Φ(x) − λz has length at most 3λ, and Φ(x) − λz lies at distance
 at least λ from the boundary of A(τ) near either sphere. The map Φ is a diffeomorphism of A(τ) onto its image, DΦ = I +
 λ E with E bounded with all its derivatives, and the eigenvalues of DΦ lie in [3/10, 1] (radially) and in [2/5, 1 +
-2λ1/a] (angularly). For t ∈ [0, 1] the map x ↦ x + t (Φ(x) − λz − x) has Jacobian eigenvalues at least 3/10 radially
+2λ_Ω/a] (angularly). For t ∈ [0, 1] the map x ↦ x + t (Φ(x) − λz − x) has Jacobian eigenvalues at least 3/10 radially
 and 2/5 angularly.
 
 *Proof.* The length of the segment is |2λ σ x̂ − λ z| ≤ 2λ + λ = 3λ. Near the inner sphere, where |x| − a ≤ (b − a)/3,
@@ -83,9 +83,9 @@ distance to the boundary is at least (b − a)/3 ≥ 1/3 > 3λ, which exceeds th
 the segment lies in A(τ).
 
 The map Φ is radial, r ↦ r + 2λ σ0((r − a)/(b − a)), so DΦ has the radial eigenvalue 1 + 2λ σ0'/(b − a) and three
-angular eigenvalues 1 + 2λσ/r. Since λ/(b − a) ≤ λ1/(1 + δ0) ≤ 1/20 and σ0' ∈ [−7, 0] ([[lem:ramp]]), the radial one
+angular eigenvalues 1 + 2λσ/r. Since λ/(b − a) ≤ λ_Ω/(1 + δ0) ≤ 1/20 and σ0' ∈ [−7, 0] ([[lem:ramp]]), the radial one
 lies in [1 − 14/20, 1] = [3/10, 1]. Since σ < 0 only where r − a > (b − a)/3 ≥ 1/3, so r > 1/3, and |σ| ≤ 1, the angular
-ones are at least 1 − 2λ1/(1/3) ≥ 1 − 3/5 = 2/5, and at most 1 + 2λ1/a. A radial map whose radial and angular
+ones are at least 1 − 2λ_Ω/(1/3) ≥ 1 − 3/5 = 2/5, and at most 1 + 2λ_Ω/a. A radial map whose radial and angular
 eigenvalues are positive is a diffeomorphism onto its image, and DΦ − I = λ E with E built from σ0' , σ, r⁻¹ and their
 derivatives, bounded with all derivatives. For the last claim, the Jacobian of x ↦ x + t (Φ(x) − λz − x) is (1 − t) I +
 t DΦ, with the eigenvalues 1 + t (e − 1), e those of DΦ, which lie between 1 and e. ∎

@@ -1,0 +1,14 @@
+[
+ {
+  "id": "RR04-n1",
+  "file": "research/warp-drive/paper/reader/chapters/20-s01-spectral-bounded.md",
+  "old": "(d) P̂(σ)^(∗h) satisfies (H1)–(H4) as well, with τ₁, S and Q replaced by τ₁, −S^(∗h) and a suitable Q′, and with σ\nreplaced by σ̄. Only its principal symbol and its imaginary part enter below, and they are determined where they are\nused.",
+  "new": "(d) P̂(σ)^(∗h) satisfies (H1)–(H4) as well, with τ₁, S and Q replaced by τ₁, an S′ equal to −S^(∗h) at ∂X and a\nsuitable Q′, and with σ replaced by σ̄. Only its principal symbol and its imaginary part enter below, and they are\ndetermined where they are used."
+ },
+ {
+  "id": "RR04-n2",
+  "file": "research/warp-drive/paper/reader/chapters/20-s01-spectral-bounded.md",
+  "old": "J_ε lies in Ψ^(2𝐬−𝐦), and R_ε in Ψ^(2𝐬−𝟏).",
+  "new": "J_ε is bounded in Ψ^(2𝐬−𝐦), and R_ε in Ψ^(2𝐬−𝟏)."
+ }
+]

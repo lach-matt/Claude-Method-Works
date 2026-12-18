@@ -1,0 +1,16 @@
+PASS A1 V lhat = 1
+PASS A2 pi(p) lies on Char: lhat(pi(p)) = 0
+PASS A3 Hadamard: F - F o pi = lhat * int_0^1 (VF)(exp(-s lhat V)p) ds
+PASS A4 f_- = F o pi <= 0 (it is -(w^2+1)/2)
+PASS A5 F = theta*(F o pi) + gtilde*lhat identically (any cut-off theta)
+PASS A6 the first form fails off Char: F(1, 0) > 0
+   p = ['1.05', '0.1']  lhat = 0.154  F(p) = 0.462  F(pi p) = -0.0004729561
+   p = ['0.2', '0.66']  lhat = -0.0492  F(p) = -0.4612  F(pi p) = -0.33310471
+   p = ['-0.93', '-0.2']  lhat = 0.0007  F(p) = -0.0879  F(pi p) = -0.089906591
+PASS B1 pi(p) lies on Char (|lhat| < 1e-12) at three points with |lhat| < 0.2
+PASS B2 Hadamard formula along the gradient flow (to 1e-8)
+PASS B3 f_- = F o pi <= 0 at those points
+PASS B4 the first form fails on every neighbourhood: F > 0 at lhat = 0.154 and at lhat = 1e-6 (y = 0.1)
+PASS C1 control: dlhat = 0 on Char -> no bounded g with F - g*lhat <= 0 near Char (G = 10, 1e3, 1e6)
+PASS C2 control: F > 0 on Char gives f_- = F o pi > 0 (second form fails)
+12 PASS, 0 FAIL

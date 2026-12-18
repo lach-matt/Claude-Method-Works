@@ -1,0 +1,16 @@
+== d7 (2,1) 992 16:50:14
+   m    constant coefficient [-0.207616, 0.10144] rad 0.138
+   n    constant coefficient [-0.110053, 0.232139] rad 0.161
+   W    constant coefficient [-0.370053, -0.198781] rad 0.0732
+   s    constant coefficient [-0.0428068, -0.0156064] rad 7.5e-05
+   Q jet: largest |coefficient mid| over the jet 0.278, largest rad 3.88e+07
+   Rsq*om          c0 [17.6152, 22.639] rad 0.036
+   Rsq*om*e2Q      c0 [5.77582, 41.4586] rad 15.2
+   /2              c0 [2.88791, 20.7293] rad 7.6
+   sqrt            c0 [-4.23083, 11.1036] rad 7.48
+   Rsq  c0 TMK: |polynomial coefficients| sum 11.3, largest 10.4, rad 0.0179
+   e2Q  c0 TMK: |polynomial coefficients| sum 1.21, largest 1.17, rad 0.669
+   product c0 TMK: centre 23.62, |non-constant coefficients| sum 2.65, rad 15.2
+== end 16:53:44
+
+[run.sh] rc 0 cpu 143.4 s wall 210 s maxrss 395 MB

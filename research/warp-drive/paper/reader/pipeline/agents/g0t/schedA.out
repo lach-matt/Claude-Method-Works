@@ -1,0 +1,17 @@
+18:52:23 started 1 6 -2.0 main  
+18:53:43 started 2 6 -2.0 main  
+18:56:48 started 1 6 -1.1 main  
+18:58:08 started 2 6 -1.1 main  
+19:05:44 started 1 4 -2.0 main  
+19:07:04 started 2 4 -2.0 main  
+19:09:39 started 1 4 -1.1 main  
+19:11:14 started 2 4 -1.1 main  
+19:18:50 started 1 6 -2.0 chk 1e-5 
+19:20:25 started 2 6 -2.0 chk 3e-5 
+19:22:00 started 1 6 -1.1 chk 1e-6 
+19:24:36 started 2 6 -1.1 chk 3e-6 
+19:27:11 started 1 4 -2.0 chk 1e-5 
+19:28:31 started 2 4 -2.0 chk 3e-5 
+19:29:51 started 1 4 -1.1 chk 1e-6 
+19:31:56 started 2 4 -1.1 chk 3e-6 
+19:33:55 jobsA.txt done

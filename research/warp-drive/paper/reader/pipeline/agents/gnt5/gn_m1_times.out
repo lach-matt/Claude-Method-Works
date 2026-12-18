@@ -1,0 +1,66 @@
+(b) paper ellipse, axis 2: max |t_A - (w+ - R0 + a_ax)/2| on C_out = 3.94e-31;  max |t_B - (R0 - a_ax + w-)/2| on C_in = 0
+Lemma A paper ellipse, axis 2: max |t_A(leaf point placed on C_out) - c| = 3.94e-31 (0 means the leaf lies in the face)
+(b) paper ellipse, axis 1: max |t_A - (w+ - R0 + a_ax)/2| on C_out = 3.94e-31;  max |t_B - (R0 - a_ax + w-)/2| on C_in = 3.94e-31
+Lemma A paper ellipse, axis 1: max |t_A(leaf point placed on C_out) - c| = 7.89e-31 (0 means the leaf lies in the face)
+(b) strongly non-round, axis 2: max |t_A - (w+ - R0 + a_ax)/2| on C_out = 1.97e-31;  max |t_B - (R0 - a_ax + w-)/2| on C_in = 0
+Lemma A strongly non-round, axis 2: max |t_A(leaf point placed on C_out) - c| = 3.94e-31 (0 means the leaf lies in the face)
+(b) strongly non-round, axis 1: max |t_A - (w+ - R0 + a_ax)/2| on C_out = 3.94e-31;  max |t_B - (R0 - a_ax + w-)/2| on C_in = 0
+Lemma A strongly non-round, axis 1: max |t_A(leaf point placed on C_out) - c| = 3.94e-31 (0 means the leaf lies in the face)
+
+--- paper ellipse, axis 2 (K = 0): a_ax=0.5, a_perp=0.3333333333333333, K=0.0, delta=0.5
+   z0     min/max d(tau)/d(r^2) on A-leaf   min/max on B-leaf     predicted K+-D/(4z0)   memory A, B at r=delta
+   4.00   -0.004683 -0.004664          +0.004664 +0.004683      -0.004664 +0.004664    -1.168e-03 1.168e-03
+   5.10   -0.002831 -0.002824          +0.002824 +0.002831      -0.002824 +0.002824    -7.068e-04 7.068e-04
+   6.50   -0.001720 -0.001717          +0.001717 +0.001720      -0.001717 +0.001717    -4.296e-04 4.296e-04
+   8.00   -0.001125 -0.001124          +0.001124 +0.001125      -0.001124 +0.001124    -2.812e-04 2.812e-04
+--- paper ellipse, axis 1 (K = 0): a_ax=0.3333333333333333, a_perp=0.5, K=0.0, delta=0.5
+   z0     min/max d(tau)/d(r^2) on A-leaf   min/max on B-leaf     predicted K+-D/(4z0)   memory A, B at r=delta
+   4.00   +0.005863 +0.005896          -0.005896 -0.005863      +0.005896 -0.005896    1.470e-03 -1.470e-03
+   5.10   +0.003688 +0.003702          -0.003702 -0.003688      +0.003702 -0.003702    9.237e-04 -9.237e-04
+   6.50   +0.002311 +0.002317          -0.002317 -0.002311      +0.002317 -0.002317    5.784e-04 -5.784e-04
+   8.00   +0.001544 +0.001547          -0.001547 -0.001544      +0.001547 -0.001547    3.864e-04 -3.864e-04
+--- strongly non-round, axis 2 (K = 0): a_ax=3.0, a_perp=1.0, K=0.0, delta=0.5
+   z0     min/max d(tau)/d(r^2) on A-leaf   min/max on B-leaf     predicted K+-D/(4z0)   memory A, B at r=delta
+   4.50   -0.081188 -0.080808          +0.080808 +0.081188      -0.080808 +0.080808    -2.025e-02 2.025e-02
+   5.10   -0.053986 -0.053720          +0.053720 +0.053986      -0.053720 +0.053720    -1.346e-02 1.346e-02
+   6.50   -0.026844 -0.026756          +0.026756 +0.026844      -0.026756 +0.026756    -6.700e-03 6.700e-03
+   8.00   -0.015658 -0.015625          +0.015625 +0.015658      -0.015625 +0.015625    -3.911e-03 3.911e-03
+--- strongly non-round, axis 1 (K = 0): a_ax=1.0, a_perp=3.0, K=0.0, delta=0.5
+   z0     min/max d(tau)/d(r^2) on A-leaf   min/max on B-leaf     predicted K+-D/(4z0)   memory A, B at r=delta
+   4.00   +0.041666 +0.041667          -0.041667 -0.041666      +0.041667 -0.041667    1.042e-02 -1.042e-02
+   5.10   +0.029916 +0.029936          -0.029936 -0.029916      +0.029936 -0.029936    7.481e-03 -7.481e-03
+   6.50   +0.021198 +0.021220          -0.021220 -0.021198      +0.021220 -0.021220    5.302e-03 -5.302e-03
+   8.00   +0.015607 +0.015625          -0.015625 -0.015607      +0.015625 -0.015625    3.904e-03 -3.904e-03
+
+--- paper ellipse, axis 2 (bent): a_ax=0.5, a_perp=0.3333333333333333, K=0.01, delta=0.5
+   z0     min/max d(tau)/d(r^2) on A-leaf   min/max on B-leaf     predicted K+-D/(4z0)   memory A, B at r=delta
+   4.00   +0.005317 +0.005336          +0.014664 +0.014683      +0.005336 +0.014664    1.332e-03 3.668e-03
+   5.10   +0.007169 +0.007176          +0.012824 +0.012831      +0.007176 +0.012824    1.793e-03 3.207e-03
+   6.50   +0.008280 +0.008283          +0.011717 +0.011720      +0.008283 +0.011717    2.070e-03 2.930e-03
+   8.00   +0.008875 +0.008876          +0.011124 +0.011125      +0.008876 +0.011124    2.219e-03 2.781e-03
+   min normalised slope A: +0.00532, B: +0.01112  -> monotone: True
+(a) paper ellipse, axis 2: eta^-1(dtau,dtau) <= -0.9999 on r<delta (no cut-off); max |grad g| = 0.0082 so eta^-1(dt_A,dt_A) <= -0.9999; with a cut-off chi, need K*delta*(2+2.5) < 1: K*delta*4.5 = 0.022
+--- paper ellipse, axis 1 (bent): a_ax=0.3333333333333333, a_perp=0.5, K=0.01, delta=0.5
+   z0     min/max d(tau)/d(r^2) on A-leaf   min/max on B-leaf     predicted K+-D/(4z0)   memory A, B at r=delta
+   4.00   +0.015863 +0.015896          +0.004104 +0.004137      +0.015896 +0.004104    3.970e-03 1.030e-03
+   5.10   +0.013688 +0.013702          +0.006298 +0.006312      +0.013702 +0.006298    3.424e-03 1.576e-03
+   6.50   +0.012311 +0.012317          +0.007683 +0.007689      +0.012317 +0.007683    3.078e-03 1.922e-03
+   8.00   +0.011544 +0.011547          +0.008453 +0.008456      +0.011547 +0.008453    2.886e-03 2.114e-03
+   min normalised slope A: +0.01154, B: +0.00410  -> monotone: True
+(a) paper ellipse, axis 1: eta^-1(dtau,dtau) <= -0.9999 on r<delta (no cut-off); max |grad g| = 0.0097 so eta^-1(dt_A,dt_A) <= -0.9999; with a cut-off chi, need K*delta*(2+2.5) < 1: K*delta*4.5 = 0.022
+--- strongly non-round, axis 2 (bent): a_ax=3.0, a_perp=1.0, K=0.1, delta=0.5
+   z0     min/max d(tau)/d(r^2) on A-leaf   min/max on B-leaf     predicted K+-D/(4z0)   memory A, B at r=delta
+   4.50   +0.018812 +0.019192          +0.180808 +0.181188      +0.019192 +0.180808    4.748e-03 4.525e-02
+   5.10   +0.046014 +0.046280          +0.153720 +0.153986      +0.046280 +0.153720    1.154e-02 3.846e-02
+   6.50   +0.073156 +0.073244          +0.126756 +0.126844      +0.073244 +0.126756    1.830e-02 3.170e-02
+   8.00   +0.084342 +0.084375          +0.115625 +0.115658      +0.084375 +0.115625    2.109e-02 2.891e-02
+   min normalised slope A: +0.01881, B: +0.11563  -> monotone: True
+(a) strongly non-round, axis 2: eta^-1(dtau,dtau) <= -0.9900 on r<delta (no cut-off); max |grad g| = 0.3146 so eta^-1(dt_A,dt_A) <= -0.9010; with a cut-off chi, need K*delta*(2+2.5) < 1: K*delta*4.5 = 0.225
+--- strongly non-round, axis 1 (bent): a_ax=1.0, a_perp=3.0, K=0.1, delta=0.5
+   z0     min/max d(tau)/d(r^2) on A-leaf   min/max on B-leaf     predicted K+-D/(4z0)   memory A, B at r=delta
+   4.00   +0.141666 +0.141667          +0.058333 +0.058334      +0.141667 +0.058333    3.542e-02 1.458e-02
+   5.10   +0.129916 +0.129936          +0.070064 +0.070084      +0.129936 +0.070064    3.248e-02 1.752e-02
+   6.50   +0.121198 +0.121220          +0.078780 +0.078802      +0.121220 +0.078780    3.030e-02 1.970e-02
+   8.00   +0.115607 +0.115625          +0.084375 +0.084393      +0.115625 +0.084375    2.890e-02 2.110e-02
+   min normalised slope A: +0.11561, B: +0.05833  -> monotone: True
+(a) strongly non-round, axis 1: eta^-1(dtau,dtau) <= -0.9900 on r<delta (no cut-off); max |grad g| = 0.0597 so eta^-1(dt_A,dt_A) <= -0.9964; with a cut-off chi, need K*delta*(2+2.5) < 1: K*delta*4.5 = 0.225

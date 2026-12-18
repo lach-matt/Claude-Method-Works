@@ -69,8 +69,8 @@ u = 0 there. So τ* = τ2. Letting ε → 0 covers {v < v_start}, and continuity
 
 ### Inequalities on the past slices {#sec:past-inequalities}
 
-All constants below depend on P (through a, a1, a2, d0, d1, κ_P) and not on τ or λ, and 0 < λ ≤ min(λ1, d0/20) with
-λ1 := min(1, δ0)/10 as in [[eq:lambda-one]]. With Ω_ab := x_a ∂_b − x_b ∂_a the rotations of R⁴, the scaled norms
+All constants below depend on P (through a, a1, a2, d0, d1, κ_P) and not on τ or λ, and 0 < λ ≤ min(λ_Ω, d0/20) with
+λ_Ω := min(1, δ0)/10 as in [[eq:lambda-one]]. With Ω_ab := x_a ∂_b − x_b ∂_a the rotations of R⁴, the scaled norms
 on A_P(τ) are
 
     |f|_(j,P) := Σ_(i + |β| ≤ j) λ^i ‖∂^i Ω^β f‖,      ‖·‖ the flat L²(A_P(τ)),                         {#eq:past-norms}
@@ -97,7 +97,7 @@ r_in ≥ 1; Cauchy–Schwarz. ∎
 
 **Lemma {#lem:past-mollifier}** (The mollifier on the past slices.) The mollifier [[eq:mollifier]], with
 σ(τ, x) := σ0((|x| − r_in)/(r_out − r_in)) and ρ radial, satisfies (M1)–(M6) of [[lem:mollifier]] on A_P(τ)
-for 0 < λ ≤ min(λ1, d0/20), with constants independent of τ, and commutes with the rotations, hence with T² and both
+for 0 < λ ≤ min(λ_Ω, d0/20), with constants independent of τ, and commutes with the rotations, hence with T² and both
 reflections.
 
 *Proof.* The proof of [[lem:mollifier]] is local at the scale λ and uses only that the annulus has thickness
@@ -295,8 +295,9 @@ E_(q+1/2), so the integral formula puts it in E_(q−1/2), and ℓ Z̃ = −(3/(
 
 **Theorem {#thm:past-approximant}** (The approximant from past null infinity.) For every N the stages of
 [[thm:approximant]] have unique solutions on P with nothing coming in from past null infinity: the energy of each m_m
-on A_P(τ) tends to zero as τ → −∞, and φ_m, χ and ĝ_(m+1) are the transport solutions of [[lem:decay-calculus]] (d)
-that vanish there. They vanish for v ≤ v_start, are T² × Z2 × Z2-invariant, satisfy S g = g ([[lem:quarter-turn]]),
+on A_P(τ) tends to zero as τ → −∞, and φ_m, χ and ĝ_(m+1) are the transport solutions, of (b) of [[lem:stage-system]]
+for φ_m and of [[lem:decay-calculus]] (d) for χ and ĝ_(m+1), that vanish there. They vanish for v ≤ v_start,
+are T² × Z2 × Z2-invariant, satisfy S g = g ([[lem:quarter-turn]]),
 and
 
     W_TT ∈ O_(3/2) (a pure leading term),  χ ∈ O_2,  m_m ∈ L_2,  φ_m ∈ L_1 with ℓφ_m ∈ L_2,  ĝ_(m+1) ∈ O_2.
@@ -373,13 +374,14 @@ The bad terms of the forcing of Ψ̃, r⁻¹ (∂_τ + ∂_r) σ̃ and r⁻² �
 integrable at −∞, and the forcing terms give e, z ≤ A_e t⁻¹, f ≤ A_f and p ≤ A_p t⁻¹ uniformly in n, with the
 constants taken in order. The quantities e and z are fed by f and p through kernels with an extra integrable power, so
 for t ≥ T0, T0 large, [[eq:stage-estimates]] returns their bounds with a factor ½. The quantities f and p are fed by e
-with kernels of size O(1): f ≤ (2/3) C sup t e and p ≤ 2C (A_e + A_f + 1) t⁻¹, so A_f := C′ A_e and A_p := C″(A_e +
+with kernels of size O(1): f ≤ C (sup t e + 1) and p ≤ 2C (A_e + A_f + 1) t⁻¹, so A_f := C′ A_e and A_p := C″(A_e +
 A_f) close. And [1, T0] is a bounded interval, on which Gronwall's inequality applies.
 
 As n → ∞ the solutions converge. The difference of the n-th and the n′-th solves the homogeneous system on P_n with
 data on Σ̂_(τ_n) given by the n′-th remainders there, of sizes C t_n⁻¹ (for e, z, p) and O(1) (for f).
-[[eq:stage-estimates]] without forcing keeps e and z of size C t_n⁻¹, p of size C t^(−1/2) t_n^(−1/2), and f,
-transported with γ = −3/2, of size C (t/t_n)^(3/2) ≤ C t^(3/2) t_n^(−3/2); so the difference tends to zero on every
+[[eq:stage-estimates]] without forcing keeps p of size C t^(−1/2) t_n^(−1/2), z, fed by p, and e, fed by z, of size
+C (t_n⁻¹ + t_n^(−1/2) t⁻¹), and f, transported with γ = −3/2 and fed by e, of size C (t/t_n + t_n^(−1/2)); so the
+difference tends to zero on every
 bounded part of P. The limit solves the stage system on P with the same bounds. A solution with nothing coming in is
 unique, since the difference of two satisfies [[eq:stage-estimates]] without forcing, and its e, z, p and t^(−3/2) f tend
 to zero at −∞, which is what [[lem:past-transport]] with γ = −3/2 needs for f.
@@ -531,7 +533,7 @@ constant, with the following exponents a:
   extra integrable power.
 
 So every integral of a bootstrap quantity returns at most C/(β − 1) times the bound of its line. The data terms and the
-forcing terms λ^(K′) t^(−3/2) together contribute at most B/8 times the bound of each line: 𝒩_P(τ_λ) ≤
+forcing terms λ^(K′) t^(−3/2) together contribute at most one eighth of the bound of each line: 𝒩_P(τ_λ) ≤
 C′ M_F λ^(K′) T_λ^(−1/2) and T_λ^(−1/2) ≤ t^(−1/2) for the H-line; t^(1/2) T_λ^(−1/2) 𝒩_P(τ_λ) ≤ C′ M_F λ^(K′) t^(1/2)
 T_λ⁻¹ for the D0/D1-line; t^(−1/2) T_λ^(1/2) 𝒩_P(τ_λ) ≤ C′ M_F λ^(K′) t^(−1/2) for the D2- and Q′-lines; ∫ λ^(K′)
 t′^(−3/2) ≤ 2 λ^(K′) t^(−1/2) in the H-line and ∫ t′^(1/2) λ^(K′) t′^(−3/2) = λ^(K′) log(T_λ/t) ≤ λ^(K′) (T_λ/t)^β/β in

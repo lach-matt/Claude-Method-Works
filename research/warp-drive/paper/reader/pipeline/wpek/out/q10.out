@@ -1,0 +1,7 @@
+12-11 18:44:33 t_final_full rc 0 cpu_s 98.6 wall 302 VmHWM_MB 279 maxrss_children_MB 279
+12-11 18:49:09 t_final_kelley rc 0 cpu_s 84.8 wall 276 VmHWM_MB 282 maxrss_children_MB 282
+12-11 18:49:27 t_final_wpd rc 0 cpu_s 5.5 wall 18 VmHWM_MB 239 maxrss_children_MB 239
+12-11 19:06:56 kel_2A_d2 rc 0 cpu_s 339.7 wall 1048 VmHWM_MB 785 maxrss_children_MB 785
+12-11 19:06:57 mkphi_2A_K2 rc 0 cpu_s 0.2 wall 1 VmHWM_MB 7 maxrss_children_MB 48
+12-11 19:12:23 mkphic_1S rc 0 cpu_s 0.4 wall 2 VmHWM_MB 65 maxrss_children_MB 66
+12-11 19:22:22 mkphic_2S rc 0 cpu_s 0.4 wall 2 VmHWM_MB 61 maxrss_children_MB 66

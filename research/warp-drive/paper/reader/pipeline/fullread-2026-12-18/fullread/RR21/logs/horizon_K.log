@@ -1,0 +1,3 @@
+nu**5*(c_v*gamma_UH*r_h - nu)*(a_v*gamma_C*r_h + nu - 1)**3*(2*a_v*gamma_C*r_h + nu - 2)*(c_v*gamma_UH*r_h - nu - 1)**3*(2*c_v*gamma_UH*r_h - nu - 2)*(a_v*e_C*gamma_C*r_h - a_v*gamma_C*r_h - nu)
+eq. iii-f2-1-1 confirmed
+exit 0

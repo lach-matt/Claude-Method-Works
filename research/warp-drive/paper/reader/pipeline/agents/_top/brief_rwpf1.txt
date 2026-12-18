@@ -1,0 +1,110 @@
+You are R-WP-F1, an independent line-by-line reader for the reader's edition of the mathematics paper "Five-Dimensional
+Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes". For case (1, D_A), Appendix C's closing chain (H)
+reads upper ends that F must form from the jets pass p1A's store (S/wpdp/runs/p1A, live). A builder, WP-F1, was asked
+to build F's side: the scale s_u of 𝔲₁ (SCOPE-P's builders' list, task 6), and the row constants s_ρ and s_η0
+(87:6314–6315) with F's C_∞ family and C_(1,ϱ), which no program produced on the store. Its main claims:
+- s_u: the W-minimising constant depends on how much of the store is read, 4 on WP-PROV's 46-chunk copy (log10 W
+  11.916035) and 0.125 on the 70 complete chunks taken at 02:54Z (log10 W 12.692573, store digest 58ae48a0…); the choice
+  is therefore made per pass on the complete store; provisional choice s_u = 0.125, frozen in S/wpf1/out/su_choice.json
+  (sha256 75806bf7…); the continuous (seam) form is built and tested but not recommended (no gain on the copy, worse on
+  the 70 chunks); on the 70 chunks Σ^Π holds on 22 % of cover cells against 70 % on the copy; W's maximum lies off the
+  seam at every s_u on both stores;
+- 𝔲₁'s conditions (lem:tl5-hfxi-choices 87:10307, lem:tl5-hfpi-c1 87:10882): positive and continuous on D̄, fixed before
+  the constants are evaluated, each cell's upper ends of 𝔲₁ and 𝔲₁⁻¹ over the closed cell outward-rounded, the same 𝔲₁
+  reaching G's adapter and H through one file bound by its sha256;
+- the C_∞ family: C_((∞,ϱ),ν) = fx·max(C_(1,ϱ)^Π(ν), 4k₁·C_(1,ϱ)^Π + k₂^z), k₁ = K_rec^r(1 + √ν·z′) + √ν·r_♯/(1−𝔰₁),
+  traced in the report's §4.1; s_ρ = 2.918·10¹⁰ on the 70 chunks at s_u = 0.125, FLOAT (PROVED inputs: PORT-B's
+  letter-free part of C_(1,ϱ)^Π, K_rec^r, z′, r_♯; FLOAT inputs: q₁, sup R³, 𝔵^z = 0.2, 𝔰₁, fx), 7.1 times the
+  evaluator stub's 4.109·10⁹ because q₁ and R³ are taken at global maxima rather than the evaluator's joint face maximum;
+- s_η0 cannot be built: nothing produces C_(0,0), C_(0,0)^h or C_(1,0)(ν) (87:4506, 4348, 7962–7972, 6243); C_((∞,0),ν)
+  is stored as +∞ with the reason;
+- selftests: cinf reproduces the evaluator's lrs = 23.52277402354433 and les = 21.00944334771929 exactly from the WPF
+  dump, using the PON t-level 0.3162 ("the first grid value at or above q₃·𝔗_ν"), with five negative controls caught;
+  wscan on the 46-chunk copy gives PORT-B's 12.471567741961694 with provider md5 1eed1752; F's own run through
+  sufix_run with the frozen file gives 12.692572821115485, bit for bit the scan's line;
+- hook points (six), costs, and a run procedure F1-a to F1-d after p1A's DONE.json, the installs, the store digest D_k,
+  K₃, H's s1 file at x_z = 0.2 and the dumps at 𝔰₁^Ξ.
+Your job is to find out whether these claims are true, whether the enclosures hold, and whether the procedure is safe.
+Nothing WP-F1 says counts until you have checked it.
+
+- Working directory: /home/user/Claude-Method-Works/research/warp-drive/paper/reader/, branch ccr-af9edcf6-9a60sz.
+  Absolute paths. Scratchpad /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad,
+  written S/ below. Work in S/rwpf1/ only.
+
+WHAT YOU READ.
+- The report: notes/reports/WP-F1.md (md5 b25e79c6; the builder's report rewrapped by the coordinator, content identical
+  to S/reader/reports/WP-F1.md eff90154). WP-F1's brief: S/brief_wpf1.txt. Everything it wrote: S/wpf1/ (NOTES.md;
+  code/ with sufix.py, wscan.py, cinf.py, sufix_run.py, job1.sh, cpurun.py, old/, code.md5; out/ with out.md5).
+- The text, where a definition matters: chapters/87-ten-l5.md by grep and line range, never whole. At least
+  lem:tl5-hfxi-choices (87:10307), lem:tl5-hfpi-c1 (87:10882), the row constants (87:6314–6315), the C_∞ family and
+  C_(1,ϱ) wherever the report's §4.1 cites them, 𝔵^z (87:6662), and the lines it gives for C_(0,0), C_(0,0)^h, C_(1,0).
+- What F, the provider and the scan rest on, with their readers: notes/reports/WPF.md, W-L2.md, W-DEC.md, PORT-B.md,
+  WP-PROV.md, WP-AX.md, SCOPE-P.md (§3, §7.3), WPH.md (§1.2), and their notes/reviews/R-*.md; the frozen provider
+  S/prov_p1A (README.txt, code.md5); WP-PROV2's work in progress S/wpprov2/ (read NOTES.md first; it is still running
+  and patches the same consumers, so check that WP-F1's hook points and WP-PROV2's patches compose and do not collide).
+- The live run, read only: S/wpdp/runs/p1A/ (config.json, levels/, store/, workers/*.log). You may list it and copy
+  complete chunks (an .npz whose sha256 equals its .sha256) into S/rwpf1/; nothing else.
+
+CHECK:
+1. The choice of s_u against the text. Read lem:tl5-hfxi-choices and lem:tl5-hfpi-c1 and say exactly what they require
+   of 𝔲₁: positivity, continuity, on which closed set, and what "fixed before the constants are evaluated" excludes.
+   Choosing s_u by evaluating W over a finite family and keeping the least: is that admissible under the text, given
+   that every constant downstream is then evaluated with that one 𝔲₁? If the text needs the choice to be made before
+   any constant it bounds is evaluated, say whether a scan is still sound (for example because each candidate's W is a
+   valid bound by itself and the minimum over valid bounds is valid), or whether the scan must be restated. An argument
+   that does not hold is an M finding.
+2. The enclosures of 𝔲₁ and 𝔲₁⁻¹ over closed cells (sufix.py, in full): outward rounding, the constant and seam forms,
+   the Lipschitz constant 0.9375 and the band; the negative control (reading at the cell centre only) and one break of
+   your own in a copy.
+3. The scan (wscan.py, in full). Rerun at least: one line of the 70-chunk scan at s_u = 0.125 and one at s_u = 4 in your
+   own copies of the chunks (WP-F1 measured about 300 CPU-s a scan), and the 46-chunk reproduction of 12.471568 with the
+   provider md5. Then the 22 % against 70 % for Σ^Π: is the drop real (the level-0 store's enclosures looser than the
+   stub's FLOAT values, as R-WP-PROV found for level 0), or an artefact of reading a partial store (for example the
+   provider's hybrid partition, or elements only partly complete)? What does it imply for when s_u can be chosen?
+4. The C_∞ family, s_ρ and C_(1,ϱ) (cinf.py, in full), traced to the text line by line: every factor, every sup, every
+   status label. A FLOAT labelled PROVED, a sup taken over the wrong set, or a factor dropped is an M finding. Say
+   whether the 7.1× gap to the stub can be closed soundly (a per-cell joint face maximum) and at what cost.
+5. The selftests. The reproduction of lrs and les "needs its PON t-level 0.3162": check from the text and from the
+   evaluator's own code that this t-level is the definition and not a value picked to make the numbers agree; if it is
+   picked, the reproduction proves less than claimed. Check that each of the five negative controls fails when the code
+   is broken, and break one yourself.
+6. s_η0: confirm at the cited lines that nothing on the store produces C_(0,0), C_(0,0)^h and C_(1,0)(ν); say what a
+   producer would need, from what, and roughly at what cost, and whether η₀^♯ = min(𝔰₁/2, (r/2)/(R₀ + r_M0),
+   𝔰₁/(4s_η0)) can be bounded without it (for example if the third term never binds).
+7. Hazards. The report records a stray file /dev/null.sha256 written by a test call: find the code that writes
+   PATH.sha256 beside an output path and prove that no path through any program WP-F1 wrote can write beside, or into,
+   anything under S/wpdp/runs/p1A or another agent's directory. Check the install/uninstall patching of
+   portrun.EntryPi3: what happens to other consumers in the same process, on an exception, and with WP-PROV2's patches.
+8. The run procedure F1-a to F1-d step by step as the coordinator will run it: preconditions, exact commands, the
+   bindings (sha256 of the choice, store digest D_k, one 𝔰₁^Ξ from H's s1 file), the checks after each step, what writes
+   where, and how each step is undone. Say what is missing for it to be a matter of running it.
+9. The report's statements of fact about files, md5s, counts and costs, checked against the files.
+
+DELIVER a review at S/reader/reviews/R-WP-F1.md. Findings graded M (a bound or enclosure that does not hold, a test that
+does not prove what it claims, a false figure, a hazard to the store or to other processes, a FLOAT labelled proved, a
+step that could lose or corrupt data), m (a gap or mislabel that changes no bound) or n (wording); each with file and
+line, what is wrong, and the fix. A fixed copy of the report at S/rwpf1/WP-F1.fixed.md if needed; code changes in a copy
+under S/rwpf1/code_fix/ with md5s, and the affected tests rerun. Verdict: CONFIRMED, CONFIRMED WITH THE FIXED COPY (and
+fixed code), or NOT CONFIRMED with what would settle it. Give the run procedure the coordinator should use.
+
+RULES.
+- Edit no repository file and commit nothing; write your review only to S/reader/reviews/ in the scratchpad. Never write
+  in the repository root. Do not read method/, drive/, extracted/ or recovered/. Never use the Workflow tool; spawn no
+  subagents. Never push to GitHub. Never run git fetch.
+- p1A is live. NEVER run wpd.py, worker.sh, wpd_run.sh or any other program against S/wpdp/runs/p1A, never take or
+  release a claim there, never touch its STOP file, and never write anything under S/wpdp/. Never touch S/bsolv/s1C_r.
+- S/wpf1/ and every other agent's directory are read only (S/wpdp/, S/prov_p1A/, S/wpprov2/, S/wpg1/, S/wpi/, S/wpe2/,
+  S/k3dec/, S/wpdn0/, S/wpdn1/ and the rest); copy what you need into S/rwpf1/. Never signal a process you did not
+  start: never touch the reference rerun (PID 14955, solver_qd_fix), p1A's workers (worker.sh PIDs 11211 and 11213 and
+  their children), or another agent's jobs.
+- Every job: begin with "echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj;", nice 19,
+  OMP_NUM_THREADS=OPENBLAS_NUM_THREADS=MKL_NUM_THREADS=1, PYTHONDONTWRITEBYTECODE=1, one at a time, under 2.5 GB (check
+  VmHWM), started only if "free -m" shows more than 4,000 MB available, background commands with an explicit timeout
+  under 100 minutes, about two CPU-hours in all. All four cores are busy and other agents run jobs, so yours run slowly;
+  costs in CPU-seconds. Keep your files under 400 MB. Use one background waiter per job, not several.
+- Keep notes in S/rwpf1/NOTES.md as you go; the container restarts without warning, so the notes must let a fresh
+  instance resume. Run "date -u" before writing any time. Refer to the author as they/them. Plain prose, no AI language.
+
+HAND BACK once, when the review is written, with: the verdict; the findings by grade, one line each; the run procedure
+step by step; the review's path and md5, and the fixed copy's and fixed code's if any. If a write to S/reader/reviews/
+is refused, put the whole review in your hand-back text instead.

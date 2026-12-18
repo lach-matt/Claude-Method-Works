@@ -48,8 +48,8 @@ Both factors are time-1 flows of b-vector fields, φ_(−S) = φ_S⁻¹ and ψ_(
 ### Setting {#sec:iii-k-0}
 
 *The time functions.* t^♭_* is defined on {t_* ≥ ½} ([[lem:ii-c-3-2]], [[lem:ii-e-1-2]] (iv)), with
-C_♭ t_* ≤ t^♭_* ≤ t_* there ([[lem:ii-c-3-2]] (b)); a sublevel set {t^♭_* ≤ c}, c ≥ 1, means the complement of
-{t^♭_* > c}, which lies in {t_* > c}. Ω_* := cl_M{t^♭_* ≥ 1}. Put
+C_♭ t_* ≤ t^♭_* ≤ t_* there ([[lem:ii-c-3-2]] (b), [[lem:ii-e-1-2]] (iv)); a sublevel set {t^♭_* ≤ c}, c ≥ 1,
+means the complement of {t^♭_* > c}, which lies in {t_* > c}. Ω_* := cl_M{t^♭_* ≥ 1}. Put
 
     T̂ := 2/C_♭ ≥ 2,     T_ι := (T̂ + 2)/C_♭,     T_K := max(10, T_ι + 2),
 
@@ -79,8 +79,9 @@ which is g_(b₀,b,−S) when S^(0)_1 = 0. Φ, the data space 𝒟, the class �
 The data space is always written with a sub- or superscript (𝒟_ex, 𝒟^k_ex, 𝒟^∞_ex) below, so that 𝒟 alone denotes the
 region of [[prop:iii-k-1-2]].
 
-*The two time functions.* Put F(r) := t_IVP − t_* = ψ(r) − ψ_IVP(r). By [[lem:iii-b-3-7]] (b), ψ_IVP = ψ on [r_♭, 5R₁]
-and 0 ≤ ψ_IVP′ ≤ ψ′ beyond, so F ≥ 0, F′ ≥ 0 and F = 0 on [r_♭, 5R₁]; so t_* ≤ t_IVP. For r ≥ R_5 := max(R₃, 3R₁),
+*The two time functions.* Put F(r) := t_IVP − t_* = ψ(r) − ψ_IVP(r). By [[lem:iii-b-3-7]] (b) and its proof,
+ψ_IVP = ψ on [r_♭, 5R₁] and 0 ≤ ψ_IVP′ ≤ ψ′ beyond, so F ≥ 0, F′ ≥ 0 and F = 0 on [r_♭, 5R₁]; so t_* ≤ t_IVP.
+For r ≥ R_5 := max(R₃, 3R₁),
 ψ(r) = r − C′ + 8m₀r⁻¹ and ψ_IVP(r) = C″, so F(r) = r − C′ − C″ + 8m₀r⁻¹. As ψ_IVP ≥ 0, C″ ≥ 0. Let
 R_6 := max(R_5, 2(|C′| + C″)); then
 
@@ -140,7 +141,7 @@ X_w = t w·∂_x + (w·x)∂_t ([[lem:iii-b-5-1]]); φ_(−S) is that of V(S_(�
 there χ^♯_IVP ≠ 0, so t_IVP > −|x|/2 ([[sec:iii-b-5]]), and t = t_IVP + ψ_IVP(|x|) ≥ t_IVP as ψ_IVP ≥ 0
 ([[lem:iii-b-3-7]] (b)). So |t| ≤ 10|x| + T′ ≤ C|x| there, |x| ≥ r_♭ being bounded below. With X_w|x| = t S_w(x̂),
 t_IVP = t − ψ_IVP(|x|), and
-0 ≤ ψ_IVP′ ≤ ψ′ ≤ 1 on {|x| ≥ 5R₁} ⊃ supp V(S_w) ([[lem:iii-b-3-7]] (b); ψ′ = 1 − 8m₀|x|⁻² there),
+0 ≤ ψ_IVP′ ≤ ψ′ ≤ 1 on {|x| ≥ 5R₁} ⊃ supp V(S_w) ([[lem:iii-b-3-7]] (b) and its proof; ψ′ = 1 − 8m₀|x|⁻² there),
 
     |V(S_w)|x|| ≤ ½|w||t| ≤ C|w||x|,     |V(S_w)t_IVP| = ½χ_rχ^♯_IVP(1 − χ^♭_K)|w·x − ψ_IVP′ t S_w(x̂)| ≤ C|w||x|
 
@@ -157,7 +158,7 @@ supp Θ ⊂ {|x| ≥ 5R₁}. An integral curve of ±V⁰(S⁰) that moves starts
 it changes |x| and t_IVP by at most ½|w| ≤ |w||x(p)|/(10R₁); this gives both bounds for ψ_(±S⁰). *Composites.* For
 φ_(S,S⁰) = ψ_(S⁰) ∘ φ_S and q := φ_S(p), r(q) ≤ (1 + C|S|)r(p) ≤ (1 + C)r(p), so
 
-    |t_IVP(ψ_(S⁰)(q)) − t_IVP(p)|, |r(ψ_(S⁰)(q)) − r(p)| ≤ C|S⁰|r(q) + C|S|r(p) ≤ C′(|S| + |S⁰|)r(p);
+    |t_IVP(ψ_(S⁰)(q)) − t_IVP(p)|, |r(ψ_(S⁰)(q)) − r(p)| ≤ C|S⁰|r(q) + C|S|r(p) ≤ C(1 + C)(|S| + |S⁰|)r(p);
 
 likewise for φ_(S,S⁰)⁻¹ = φ_(−S) ∘ ψ_(−S⁰). V(S_w) and V⁰(S⁰) vanish on {|x| ≤ 5R₁} (χ_r = 0 there), whose points
 are fixed by the flows; by uniqueness of integral curves no curve starting in {|x| > 5R₁} reaches it. ∎
@@ -284,8 +285,11 @@ and, with the chart [[eq:iii-c-1-2]] of [[ch:s17]] translated in t (g_(b₀) is 
     ρ′_I := (T″ − x¹)/|x|     near infinity,     x¹ = t − |x|.
 
 On 𝒟 near infinity t_* ≤ t^♭_*/C_♭ ≤ (T̂ + 3)/C_♭ ([[lem:ii-c-3-2]] (b)), so x¹ = t_* − C′ + 8m₀|x|⁻¹ ≤ T″ − 1 and
-ρ′_I > 0 there. Fix c ∈ (0, ½] as in [[lem:iv2-2-1]], and R_9 ≥ max(R_5, 4R₁, 4C″); decreasing c, which nothing chosen
-before it depends on, we take c ≤ min(½, 1/R_9).
+ρ′_I > 0 there. Let c_ext ∈ (0, ½] be the constant c of [[lem:iv2-2-1]] with which R_0 was fixed after
+[[lem:iii-c1-1-1]]: R_0, and so r_ext, depends on it, and the steps of the proof of [[thm:iv2-2-4]] taken below on
+Ω_(ext,r_1) are taken with it. Fix R_9 ≥ max(R_5, 4R₁, 4C″) and c ∈ (0, min(c_ext, 1/R_9)]. Nothing chosen before
+depends on this c: it enters through the cover below and in [[sec:iv3-1]], and [[lem:iv2-1-1]], which both use, is
+stated for every c ∈ (0, ½] and r₀ ≥ R_0.
 
 **Lemma {#lem:s27-cover}** (The cover.) Put 𝒮 := 𝒟 ∩ {ρ′_I < c, r ≥ R_9} ∖ Ω_(ext,r_1) and
 𝔒 := 𝒟 ∖ (Ω_(ext,r_1) ∪ 𝒮). Then:
@@ -324,8 +328,9 @@ of 𝔒.
 {ρ′_I = c} is spacelike with {ρ′_I < c} to its future ([[lem:iv2-1-1]] (a) in the translated chart); {t^♭_* = T̂ + 3}
 is spacelike for the metrics named, dt^♭_* being past timelike ([[lem:ii-c-3-2]] (2)); {r = r_♭} is spacelike with dr
 future timelike ([[lem:ii-c-3-2]] (1)); Σ^fut_(r_1) and Σ^past_(r_1) are spacelike ([[lem:iii-c1-1-1]]), with
-Ω_(ext,r_1) to the past of the first and to the future of the second. For g_(b₀), dt_IVP is past timelike
-([[lem:iii-b-3-7]] (b)), so Σ^IVP is spacelike, and {t_IVP = −ν} is spacelike (after [[prop:iii-k-1-2]]); on the
+Ω_(ext,r_1) to the past of the first and to the future of the second. For g_(b₀), dt_IVP is timelike
+([[lem:iii-b-3-7]] (b)), and past timelike by continuity, as it equals dt_* on {r ≤ 5R₁} ([[lem:ii-b-1-1]]);
+so Σ^IVP is spacelike, and {t_IVP = −ν} is spacelike (after [[prop:iii-k-1-2]]); on the
 compact 𝔒 these persist for C⁰-close metrics. The points of 𝔒 with r ≥ r_1 and t_IVP < 0 lie below the past slab
 {−(r − r_1)/12 ≤ t_IVP ≤ 0} of Ω_(ext,r_1), that is to the past of Σ^past_(r_1), and by (b) they have r < R_8. The
 boundary that 𝒮 shares with Ω_(ext,r_1) ∪ 𝔒 lies in {ρ′_I = c} ∪ Σ^fut_(r_1), with 𝒮 to its future; so no past
@@ -627,7 +632,7 @@ M. On Ω_(ext,r_1) the statement is [[lem:s27-translated-exterior]] (c). ∎
 
 #### The curves on Ω^♮ {#sec:iv3-1}
 
-**Lemma {#lem:iv3-1-1}** Let c_♮ ∈ (0, c/4] and r_ext large. (a) {ρ′_I = c_♮} = {t = (1 − c_♮)|x| + T″} is spacelike
+**Lemma {#lem:iv3-1-1}** Let c_♮ ∈ (0, c/4] (r_ext as above). (a) {ρ′_I = c_♮} = {t = (1 − c_♮)|x| + T″} is spacelike
 near infinity, with {ρ′_I < c_♮} to its future. (b) For p ∈ Ω^♮ with ρ′_I(p) < c_♮, the integral curves of
 X′_I := ρ′_I∂_(ρ′_I) and of X′_0 − X′_I through p (the outgoing ray at fixed x¹, and the curve of fixed |x|), followed
 in the direction of increasing ρ′_I, stay in Ω^♮ until they reach {ρ′_I = c_♮}, which they do. (c) 𝔒 does not meet
@@ -700,9 +705,9 @@ the class at every order, one with every norm finite exists, by the proof of [[l
 and on the data on Σ^IVP_(r_1).
 
 *Proof.* As [[thm:iv2-2-4]], with three changes. Its steps on Ω_(ext,r_1) ∩ {t_IVP ≥ 0}, the forward part of Step 1 and
-Steps 2–6, are taken with h extended across Σ^IVP_(r_1) to the past slab by the extension in the normal variable of the
-proof of [[lem:iv1-2-3]], which keeps h small in H^10 of the class; by [[lem:ii-f-1-3]] the forward solution does not
-depend on the extension.
+Steps 2–6, are taken with c_ext as their c (r_1 ≥ R_0) and with h extended across Σ^IVP_(r_1) to the past slab by the
+extension in the normal variable of the proof of [[lem:iv1-2-3]], which keeps h small in H^10 of the class; by
+[[lem:ii-f-1-3]] the forward solution does not depend on the extension.
 
 *The gauge.* On Ω_(ext,r_1), χ^♮_0 = χ_0 ([[lem:iii-k-1-1]] (c)); on 𝒮, χ^♮_0 = 1 = χ_0, as t_IVP ≥ r/4 there
 ([[lem:s27-cover]] (d)); so L = L^(χ_0) on Ω^♮ ∩ 𝒟⁺, and [[cor:iv2-4-1]] applies there, χ_0 = 1 on Ω^♮_(c_♮)
@@ -724,9 +729,15 @@ the set {ρ′_I < c_♮/4} lying near infinity, where ρ′_I is defined ([[lem
 
 (i) On Ω_N ∩ 𝒟⁺, near the interior of I₀: the forward part of [[lem:iv2-2-2]], with the data on Σ^IVP_(r_1).
 
-(ii) Away from ℐ⁺: on Ω_(ext,r_1) ∩ {τ′ ≥ 1/16} ∩ {ρ′_I > c_♮/4} (τ′ = t_IVP/|x| as in [[sec:iv2-0]]), the first step
-of [[lem:iv2-2-3]] ([[prop:iv-4-1]] for the system near the interior of I₀), unchanged; and on the compact set Q, (L)
-of [[sec:s27-local]] for the forward problem, as follows.
+(ii) Away from ℐ⁺: on Ω_(ext,r_1) ∩ {τ′ ≥ 1/16} ∩ {ρ′_I > c_♮/4} (τ′ = t_IVP/|x| as in [[sec:iv2-0]]), Step 3 of the
+proof of [[thm:iv2-2-4]], taken there with c_ext. On Ω_(ext,r_1) ∩ {τ′ ≥ 1/16} it bounds u in H^(k+4,a₀)_b where
+ρ_I > c_ext/4 (by the proof of [[lem:iv2-2-3]]), and u − χ̂_(c_ext)(ρ_I)u in H^((1;k+3),(a₀,2γ₀))_(e,b;b) on
+Ω_(c_ext), each by C(N_(k+4) + |h|_(k+6)N_5). As ρ′_I − ρ_I = (T″ − 2)/|x| = (T″ − 2)ρ₀ρ_I and ρ₀ is bounded on
+Ω_(ext,r_1), ρ_I > c_♮/C where ρ′_I > c_♮/4. Where x_I is bounded below, 𝒱_(e,b) = 𝒱_b and every weight at ℐ⁺ is
+equivalent; so these bounds give u ∈ H^(k+4,a₀)_b on the set above, with the same right side and C depending also on
+c_♮. The first step of [[lem:iv2-2-3]] is not taken with c_♮ in place of c: [[prop:iv-4-1]], with δ of the order of
+c_♮, would ask r_1 above a bound depending on c_♮, which is fixed after r_1. On the compact set Q, (L) of
+[[sec:s27-local]] for the forward problem, as follows.
 
 *Q is of the first kind of [[sec:s27-local]].* Q is closed and lies in {r ≤ 2A}, so it is compact. It contains 𝔒⁺,
 𝒮 ∩ {ρ′_I ≥ c_♮/4} and 𝒟⁺ ∩ {r ≤ R_K + 2}; and Σ^IVP ∩ Q = Σ^IVP ∩ {r ≤ 2A}, the annulus {r_♭ ≤ r ≤ 2A} of Σ^IVP, as
@@ -882,7 +893,7 @@ g = g_(b₀) + h with ‖h‖_(𝒢̃_(1/2)) < ε′_G:
 
 of the proof of [[lem:ii-c-3-2]] are at most C₁ε′_Gρ^ℓ, and those of g⁻¹ − ḡ⁻¹ at most C₁(ε′_G + ρ^(1−ℓ))ρ^ℓ;
 
-(ii) V := t∂_t + r∂_r is future timelike for g on Ω_(1/2) ∩ {r ≥ R_V};
+(ii) V := t∂_t + r∂_r, with t := t_* + r as in [[sec:ii-b-7]], is future timelike for g on Ω_(1/2) ∩ {r ≥ R_V};
 
 (iii) dt^♭_* is past timelike for g on Ω°_(1/2), so t^♭_* is a time function of g there, and dt^♭_*(V) > 0 on
 Ω°_(1/2) ∩ {r ≥ R_V};
@@ -1232,7 +1243,10 @@ with ‖(γ̃, k̃)‖_(H^(k+k′_k)) ≤ s, finite for s ≤ s_k and tending to
 
     Ψ(U) := (χ_−(t^♭_*) h_(−S,−S⁰), 0, 0) + Φ(U).                                                       {#eq:iii-k-2-1}
 
-The first component is defined on Ω_* ∩ {t^♭_* ≤ T̂ + 2} ⊂ 𝒟_(−S,−S⁰), and extended by 0. For S, S⁰ ∈ 𝒮_1 small put
+The first component is defined on Ω_* ∩ {t^♭_* ≤ T̂ + 2} ⊂ 𝒟_(−S,−S⁰), and extended by 0; the inclusion
+holds for |S| + |S⁰| small, as t_IVP ≥ t_* ≥ t^♭_* ≥ 1 on Ω_* and t_IVP ≥ 1 + r/4 for r ≥ R_6 ([[eq:s27-f]]),
+while φ_(−S,−S⁰) moves t_IVP by at most C(|S| + |S⁰|)r, and not at all on {r ≤ 5R₁}
+([[lem:s27-boost-move]]). For S, S⁰ ∈ 𝒮_1 small put
 
     ĝ_(S,S⁰) := φ_(−S,−S⁰)^*g_(b₀),     G_(S,S⁰) := ĝ_(S,S⁰) + h_(−S,−S⁰),
 
@@ -1731,8 +1745,9 @@ for σ ≠ 0, and the invertibility of P^C_b, with (H1)–(H4) and ½ + ϑ_ℋ <
 real part;
 
 (AP3) there is a neighbourhood ℬ(γ_(Υ,H)) of b₀ (depending on 𝗉) such that for every b ∈ ℬ(γ_(Υ,H)) and every σ with
-Im σ ≥ 0, (□^Υ_b)^(σ) is invertible, as a map 𝒳_σ → 𝒴_σ when σ ≠ 0, and as a map 𝒳_0 → 𝒴_0 for every s > 3/2 and every
-α with α + 2 ∈ (0, ι^Υ_(s1,2)) when σ = 0 (the spaces of [[sec:iii-d1-1]]); this is the conclusion of
+Im σ ≥ 0, (□^Υ_b)^(σ) is invertible, as a map 𝒳_σ → 𝒴_σ when σ ≠ 0, and as a map 𝒳_0 → 𝒴_0 for every s > ½ + ϑ_ℋ,
+ϑ_ℋ the horizon threshold of (□^Υ_b)^(·), and every α with α + 2 ∈ (0, ι^Υ_(s1,2)) when σ = 0 (the spaces of
+[[sec:iii-d1-1]]); this is the conclusion of
 [[prop:iii-d1-4-1]];
 
 (AP4) Λ_tf(γ_Υ, e_Υ) < 1 ([[eq:tf-lambda]]), and for every b in a neighbourhood of b₀, (□^C_b)^(·) is tf-admissible
@@ -2001,7 +2016,8 @@ of these and of |x|²: each is a cut-off between an invariant closed set and the
 averaging is used; averaging separately could break the nesting.
 
 (C2) *Gauge 1-forms:* c_Υ, c_(Υ,H), c_C ([[def:iii-b-6-1]], [[sec:iii-e-1]]). They are stationary, lie in |x|⁻¹C^∞ or
-are supported in {|x| < 5R₁}, and equal |x|⁻¹dt or |x|⁻¹(dt − v_C d|x|) for large |x|. The proofs use the forms
+are supported in {|x| < 5R₁}, and for large |x| equal |x|⁻¹dt or |x|⁻¹(dt − v_C d|x|) + a_C(|x|) d|x| with
+a_C ∈ |x|⁻³C^∞. The proofs use the forms
 c_Υ = ζ(|x|)|x|⁻¹dt, c_(Υ,H) = −½χ(|x|)d|x| ([[sec:iii-d2-1]]) and c_C of [[sec:iv4-0]] (that of [[prop:np-10-14]],
 whose coefficients are functions of r), which are O(4)-invariant; no averaging is needed.
 

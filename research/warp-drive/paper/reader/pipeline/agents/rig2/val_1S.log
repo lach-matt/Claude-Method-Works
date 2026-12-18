@@ -1,0 +1,5 @@
+[1S] chart derivatives |a| <= 2 on 36864 cells: 153.7s
+[1S] (u,v,x) jets N=2: 29.5s
+[1S] dS15: 66385 nodes (|x| <= 0.9999900, u <= -1.100000): chart violations 0, jet violations 0; median rel. width chart 3.71e-01 (max over a 6.53e-01)
+   jet median rel widths R: ['2.2e-02', '5.0e-01', '1.3e-02', '1.2e-01', '6.3e-01', '4.8e-01', '1.6e-01', '7.2e-01', '1.4e-01', '4.3e+00']
+exit 0

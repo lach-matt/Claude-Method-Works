@@ -1,0 +1,54 @@
+120a121,153
+> COUPL_PER = [None]   # WPE: the per-order pieces, for the dump
+> _WPE_PHI = {}
+> def wpe_phi(t1, t2, uu, vv, ust):
+>     """WPE R1: phi at the nodes (u_i, v_j) formed from rates given as PL functions (node values on uu and vv, constant outside),
+>     Phi_o(t) = int_(-10)^t a_o, Phi_i(t) = int_(1/2)^t a_i, exactly for the PL rates (in float).  WPE_PHI = npz with pairs and
+>     tao_k, tai_k (the rates that enter phi, i.e. after the division by (1 - t)); WPE_PHIMODE:
+>       'tau'  phi = Phi_o(min(tau1, u*)) + Phi_i(min(tau2, v*))   (the text's phi on D^kappa; clamped on the rest of the rectangle)
+>       'rect' phi = Phi_o(tau1) + Phi_i(tau2), the rates continued constantly beyond u*, v*
+>       'u'    phi = Phi_o(u) + Phi_i(v)   (the evaluator's form with these rates)"""
+>     if 'Z' not in _WPE_PHI:
+>         _WPE_PHI['Z'] = dict(np.load(os.environ['WPE_PHI']))
+>     Z_ = _WPE_PHI['Z']; P_ = Z_['pairs']
+>     k_ = int(np.argmin(np.abs(P_[:, 0] - t1) + np.abs(P_[:, 1] - t2)))
+>     assert abs(P_[k_, 0] - t1) < 1e-12 and abs(P_[k_, 1] - t2) < 1e-12, (t1, t2, P_)
+>     no, ao_ = np.asarray(Z_['nu'], float), np.asarray(Z_['tao_%d' % k_], float)
+>     nv_, ai_ = np.asarray(Z_['nv'], float), np.asarray(Z_['tai_%d' % k_], float)
+>     def F_(nodes, r, start, tau):
+>         cum = np.concatenate([[0.0], np.cumsum(0.5 * (r[1:] + r[:-1]) * np.diff(nodes))])
+>         i = np.clip(np.searchsorted(nodes, tau, side='right') - 1, 0, len(nodes) - 2)
+>         h = nodes[i + 1] - nodes[i]; d = np.clip(tau - nodes[i], 0.0, None)
+>         val = cum[i] + r[i] * d + (r[i + 1] - r[i]) * np.minimum(d, h) ** 2 / (2 * h)
+>         val = np.where(tau > nodes[-1], cum[-1] + r[-1] * (tau - nodes[-1]), val)
+>         val = np.where(tau < nodes[0], r[0] * (tau - nodes[0]), val)
+>         return val + r[0] * (nodes[0] - start)
+>     kap_ = KAP; U2, V2 = np.meshgrid(uu, vv, indexing='ij')
+>     mode = os.environ.get('WPE_PHIMODE', 'tau')
+>     if mode == 'u':
+>         T1, T2 = U2, V2
+>     else:
+>         T1 = U2 + kap_ * (V2 - 0.5); T2 = V2 + kap_ * (U2 + 10)
+>         if mode == 'tau':
+>             T1 = np.minimum(T1, ust); T2 = np.minimum(T2, 3.5)
+>     return F_(no, ao_, -10.0, T1) + F_(nv_, ai_, 0.5, T2)
+172a206
+>     COUPL_PER[0] = per
+1721a1756,1769
+>             if os.environ.get('WPE_DUMP', '0') == '1':                          # WPE: dump the rate inputs and outputs (no change to the run)
+>                 _per = COUPL_PER[0]
+>                 _d = dict(B4=B4, Eo4=Eo4, Ei4=Ei4, O2=geo['O2'], c=geo['c'], C=np.array([[C[j_][jj_] for jj_ in range(N + 1)] for j_ in range(N + 1)]),
+>                           mu=np.array([mu]), THETA=np.array([THETA]), KAP=np.array([KAP]), uu=uu, vv=vv, sh=np.array(sh), RTS=RTS, ar0=ar0,
+>                           ah_o=ah_o, ah_i=ah_i, wu=wu, wv=wv, ust=np.array([ust]), pairs=np.array(PAIRS, float), N=np.array([N]))
+>                 for i_, p_ in enumerate(PAIRS):
+>                     _d['ro_%d' % i_], _d['ri_%d' % i_] = RATES[p_]
+>                 for s_, d_ in enumerate(_per):
+>                     for k_ in ('mv', 'P1', 'P0', 'P2', 'P3', 'Q11', 'cs'):
+>                         _d['%s_%d' % (k_, s_)] = np.broadcast_to(np.asarray(d_[k_], float), np.shape(d_['cs']) + ((4,) if k_ == 'mv' else ())) if np.ndim(d_[k_]) == 0 else d_[k_]
+>                 np.savez_compressed('wpe_%s_%d_%s_%g.npz' % (TAG, N, sys.argv[3], mu), **_d)
+>                 print('[%s] WPE dump written (%d points)' % (TAG, len(geo['O2'])), flush=True)
+>                 if os.environ.get('WPE_EXIT', '0') == '1':
+>                     sys.exit(0)
+2263a2312,2313
+>                 if os.environ.get('WPE_PHI'):                                    # WPE R1: phi from the tau-rates (step 4)
+>                     phi = wpe_phi(t1, t2, uu, vv, ust)

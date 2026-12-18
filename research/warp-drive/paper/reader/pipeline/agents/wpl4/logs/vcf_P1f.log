@@ -1,0 +1,21 @@
+2026-12-12T03:11:30Z start (13078 MB available): python3 vcf.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpl4/meas/vcf_P1f.json P1 --phic fast
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpl4/meas/vcf.py", line 128, in <module>
+    main()
+    ~~~~^^
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpl4/meas/vcf.py", line 54, in main
+    assert hashlib.md5(open(pf, 'rb').read()).hexdigest() == '1871c3b74fdd4bd7de196cbdbe73f8f2'
+                       ~~~~^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpl4/wpl4/wpd4/l4/phic_fast.py'
+2026-12-12T03:11:30Z end rc=1
+2026-12-12T03:39:26Z start (12952 MB available): python3 vcf.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpl4/meas/vcf_P1f.json P1 --phic fast
+x -0.25: 38.1 CPU-s, Gw [0.008029803984952, 0.05255530268164336, 0.14161499484247228, 0.3654490673968982, 0.9736806368697914]
+x -0.1875: 38.3 CPU-s, Gw [0.008068999520636437, 0.053191567362259405, 0.14468325509815158, 0.3758956299880663, 1.0062178186112656]
+x -0.125: 40.6 CPU-s, Gw [0.008096880351937891, 0.053642363290822295, 0.14687733949283238, 0.3839833883631589, 1.0311706394729145]
+  k 0 (v5): Gmax 0.00809688 / 0.00809688 = 1.0000   Gw 0.00809688 / 0.00809688 = 1.0000   contains
+  k 1 (v5): Gmax 0.0458741 / 0.0445072 = 1.0307   Gw 0.0536424 / 0.0502819 = 1.0668   contains
+  k 2 (v5): Gmax 0.0928002 / 0.0881719 = 1.0525   Gw 0.146877 / 0.132015 = 1.1126   contains
+  k 3 (v5): Gmax 0.189753 / 0.174777 = 1.0857   Gw 0.383983 / 0.323618 = 1.1865   contains
+  k 4 (v4): Gmax 0.383731 / 0.36542 = 1.0501   Gw 1.03117 / 0.859682 = 1.1995   contains
+TEST (c) at the case mu: PASS cpu 117.1 vmhwm 880
+2026-12-12T03:41:45Z end rc=0

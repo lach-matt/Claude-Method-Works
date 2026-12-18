@@ -1,0 +1,8 @@
+[
+ {
+  "id": "RR09-n1",
+  "file": "chapters/24-s05-dynamics.md",
+  "old": "of derivatives of order ≤ i of β and of order ≤ i − 1 of 𝒮_Φβ",
+  "new": "of derivatives of order ≤ i − 1 of β and of order ≤ i − 1 of 𝒮_Φβ"
+ }
+]

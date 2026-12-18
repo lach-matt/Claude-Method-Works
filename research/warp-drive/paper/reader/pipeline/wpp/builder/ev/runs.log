@@ -1,0 +1,31 @@
+19:44:54 start 2|-2.0|3e-05|3e-05,1e-4,0.25 avail 10108
+19:47:54 end 2|-2.0|3e-05|3e-05,1e-4,0.25 rc 1
+19:47:54 start 1|-2.0|1e-05|1e-05,3e-4,0.2 avail 9975
+19:51:37 end 1|-2.0|1e-05|1e-05,3e-4,0.2 rc 1
+19:51:37 start 1|-1.1|1e-06|1e-06,1e-3,0.65 avail 9329
+19:53:59 restart after ModuleNotFoundError ceq (copied comb27/ceq.py 4e52c6af into ev/)
+19:53:59 start 2|-2.0|3e-05|3e-05,1e-4,0.25 avail 9253
+20:02:32 chain loop (18113/18115) killed by me: 1500 s per job too short under load ~8; job 1 (cpurun 18128) continues; rest via chain1.sh one per command
+20:03:06 j2/j3 relaunched with a hold-file gate (ev/hold): j2 20729 j3 20730 
+20:19:27 j3 (timeout 20730) killed by me: its outer timeout ran from 20:03 and would cut (1,D*) short; j3 and j4 to be launched each when the one before ends
+20:34:41 hold released (selftest, validate, costs, records for (2,D_A) done)
+20:34:47 start 1|-2.0|1e-05|1e-05,3e-4,0.2 avail 5983 JOBT 3600
+20:51:51 end 1|-2.0|1e-05|1e-05,3e-4,0.2 rc 0
+05:42:29 RESUME 2026-12-11: j3 (1,D*) launched, memguard.sh watching VmHWM (kill own job > 2500 MB)
+05:42:29 start 1|-1.1|1e-06|1e-06,1e-3,0.65 avail 11256 JOBT 4800
+06:01:13 end 1|-1.1|1e-06|1e-06,1e-3,0.65 rc 0
+06:03:17 j4 (2,D*) launched, memguard on
+06:03:17 start 2|-1.1|3e-06|3e-06,1e-4,0.45 avail 9001 JOBT 4800
+06:24:08 end 2|-1.1|3e-06|3e-06,1e-4,0.45 rc 0
+06:24:40 j4 done rc 0 (cpu 216.99+3.59 s, wall 1250.6 s, maxrss 1846 MB, VmHWM 1846); dump wppdump_s2_-1.1_mu3e-06_sb0.0001_x0.45.npz
+06:46:27 start e2e e2e_s2_-2.0_K50 avail 8768
+06:49:42 end e2e e2e_s2_-2.0_K50 rc 241
+06:49:44 e2e pilot (python 23452) killed by me after ~1 min CPU: it used SLAB-G's integrals.py 0111cec2, not R-SLAB-G's fixed bd46f5fd; restarting with the fix
+06:50:01 start e2e e2e_s2_-2.0_K50 avail 9301
+07:37:22 end e2e e2e_s2_-2.0_K50 rc 0
+07:38:22 start e2e e2e_s1_-2.0_K50_SF avail 8937
+08:17:23 end e2e e2e_s1_-2.0_K50_SF rc 0
+08:17:43 start e2e e2e_s1_-1.1_K50_SF avail 10356
+08:42:46 end e2e e2e_s1_-1.1_K50_SF rc 0
+08:43:02 start e2e e2e_s2_-1.1_K50_SF avail 10162
+09:19:07 end e2e e2e_s2_-1.1_K50_SF rc 0

@@ -1,0 +1,5 @@
+start Sun Dec 13 07:28:03 UTC 2026 avail 9645MB: python3 ghatr.py --prep --layout 1A --out /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpdn2/out/hat/prep_1A.pkl
+prep done: 10 blocks, cpu 5.6 s, Psi' <= [26.7320780704418818155924479167 +/- 3.34e-29]
+rusage: exit 0 cpu_user 5.1 s cpu_sys 0.6 s maxrss 286 MB wall 43.2 s
+exit 0
+end Sun Dec 13 07:28:47 UTC 2026 wall 44 s

@@ -1,0 +1,26 @@
+[
+ {
+  "id": "RR31-m1",
+  "file": "45-s26-exterior.md",
+  "old": "Summing over j, the last sum is absorbed for c small. This gives [[eq:iv-3-2]] at k + 1. The statement on\n{x_I ≥ c/2} holds as 𝒱_(e,b) = 𝒱_b there, so [[eq:iv-3-2]] gives one b-derivative more. ∎",
+  "new": "Summing over j, the last sum is absorbed for c small. This gives [[eq:iv-3-2]] at k + 1.\n\n*Every c < c_♯.* The absorptions ask c ≤ c_k, with c_k > 0 depending on k, α₀ and α_I (at k = 0 through\nthe constant of the bulk term). For c_k < c < c_♯, solve first on Ω ∩ {x_I > c_k/2}, which lies away from ℐ⁺:\nits part where ρ is small, depending on c_k, lies in a set {τ ≤ 1 − δ}, δ depending on c_k, where\n[[prop:iv-4-1]] applies, its absorptions using the weight e^(−Λτ) and no smallness of x_I; the rest of it is\ncompact, where the standard energy estimate applies; glued as in [[rem:iv-4-2]], these give the estimate with\nH^(k+1)_b on the left. Then solve on Ω ∩ {x_I < c_k} by the case c ≤ c_k, with Σ_in replaced by\n(Σ_in ∩ {x_I < c_k}) ∪ (Ω ∩ x_I⁻¹(c_k)), spacelike by [[eq:iv-3-1]], the data there entering as sources as in\n[[rem:iv-4-2]]; on the overlap the weights are equivalent. This gives [[eq:iv-3-2]] for every c < c_♯, with C\ndepending on c. The statement on\n{x_I ≥ c/2} holds as 𝒱_(e,b) = 𝒱_b there, so [[eq:iv-3-2]] gives one b-derivative more. ∎"
+ },
+ {
+  "id": "RR31-m1",
+  "file": "45-s26-exterior.md",
+  "old": "[[eq:iv1-2-1]]. At m = 3 the constant depends on ‖h‖_(H⁸) ([Hin23a, (3.54)]). ∎",
+  "new": "[[eq:iv1-2-1]] when Ω ⊂ {x_I < c_m}, c_m > 0 depending on m, k, α₀ and α_I. For a general Ω of [[sec:iv-3]],\nthe estimate near the interior of I₀ for the system, in the tame form of the proof of [[lem:iv2-2-2]], the\nestimate on compact sets and the gluing of [[rem:iv-4-2]] give it on Ω ∩ {x_I > c_m/2}, and the case above gives\nit on Ω ∩ {x_I < c_m}, as in the part *Every c < c_♯* of the proof of [[prop:iv-3-1]], with C depending also on\nc. At m = 3 the constant depends on ‖h‖_(H⁸) ([Hin23a, (3.54)]). ∎"
+ },
+ {
+  "id": "RR31-m2",
+  "file": "45-s26-exterior.md",
+  "old": "α′ ∉ 3/2 + σ_Υ and α′ ∉ Re π₁ℰ₀ (which is not needed if α′ = ℓ_I, by the hypotheses). So",
+  "new": "α′ ∉ 3/2 + σ_Υ and α′ ∉ Re π₁ℰ₀. If α′ = ℓ_I, the first holds by the hypotheses, but the second is not among\nthem: if ℓ_I ∈ Re π₁ℰ₀, run Step 2 with ℓ_I + δ in place of ℓ_I, δ > 0 so small that ℓ_I + δ still satisfies\nthe strict hypotheses on ℓ_I, avoids 3/2 + σ_Υ and Re π₁ℰ₀, and leaves no integer in\n(4(ℓ_I − ℓ^♭_I) + 1, 4(ℓ_I + δ − ℓ^♭_I) + 1); the class at the weight ℓ_I + δ lies in that at ℓ_I\n([[def:s11-b-analysis]] (5): its terms with real part in (ℓ_I, ℓ_I + δ] lie in the remainder at ℓ_I), and the\ncount of repetitions below holds as stated, with ℓ_I + δ reached in place of ℓ_I. So"
+ },
+ {
+  "id": "RR31-n1",
+  "file": "45-s26-exterior.md",
+  "old": "[[prop:iv-3-1]] removes; and the contribution of L̃_g, whose coefficients are O(c^(γ′)) on {x_I < c} for every\nγ′ < min(2 min Re ℱ − 2, 2ℓ_I − 2) by the smallness in [[prop:iv1-1-2]], and which is absorbed for c small, as in\n[[prop:iv-3-1]].",
+  "new": "[[prop:iv-3-1]] removes; and the contribution of L̃_g, whose coefficients are O(c^(γ′)) on {x_I < c} for every\nγ′ < min(1, 2 min Re ℱ − 2, 2ℓ_I − 2) (the 1 from the part in x_IC^∞, the rest by the smallness in\n[[prop:iv1-1-2]]), and which is absorbed for c small, as in [[prop:iv-3-1]]."
+ }
+]

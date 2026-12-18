@@ -1,0 +1,117 @@
+You are R-WP-I, an independent line-by-line reader for the reader's edition of the mathematics paper "Five-Dimensional
+Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes". A builder, WP-I, was asked to build and test S5, the
+certificates of Appendix C (eq:appc-certificate, with lem:appc-analytic and the element sets of def:appc-layouts), on the
+production of case (1, D_A) (layout B, M = 184, p = 52), so that the full run can start the moment the reference rerun
+s1C_r frees two cores (expected late on 2026-12-14). Its report (notes/reports/WP-I.md, md5 53053b79, rewrapped by the
+coordinator from S/reader/reports/WP-I.md 4f79e029) claims:
+- S5 computes, for each element ij of row 1DA (elements 11, 12, 21, 22) and each of the 8 components ab with |α| ≤ K = 4,
+  the certificate B^(ab)_(ij,α) = own part + overlap part: the own part by prop:appc-element-bound on 𝔅, interpolating
+  at Chebyshev–Lobatto nodes, with the tail E_α from lem:appc-analytic and the majorant M on the polyellipse ℰ_ρ, only
+  after checks (i)–(iii) pass; the overlap part the largest Λ of prop:appc-overlap over the element's strips, by region
+  re-expansion at 256 bits, aggregated per strip; then B^ϱ = max over |α| ≤ 3 against ϱ_ij = ϱ_t/(2𝒢^ϱ_ij), 𝒢^ϱ from
+  p1A's records, and B^Ξ = max of μ^(|α|/2)·B over |α| ≤ 4, μ = 1e-5, against f_ij; every output bound to case.txt's
+  digest and to the run record {row, p, NtNs, M};
+- the program S/wpi/code/ (code.md5 b5ed7893, 22 files: s5case 4eee49f0, s5layout 0289a488, s5own a9c12df5, s5ovl
+  a7f01a73, s5sum f9a4cecd, s5guard 091496d8, s5selftest fcd07677, s5mini d7b8d0f8; parts/ with verbatim blocks of
+  B-SOLV's cert3 lines 86–136 and overlapK lines 279–367 checked by md5; reused/ with B-SOLV's cert3, overlapK, certsum
+  and napp1B's cert, majorant, overlap, regform, rep unchanged); row and p are run parameters; all four rows of
+  def:appc-layouts pass the layout rule and agree with B-SOLV;
+- selftest 34/34 (609 s wall, 76.6 CPU-s, VmHWM 69.8 MB), with negative controls refused: a corrupted coefficient, a
+  wrong case digest, an element outside the layout, p = 53, other degrees, no p, row 2DA reading 1DA's outputs, an output
+  bound to p = 53;
+- test measurements: node pass for element (2,1) 61.7 CPU-s per t-node, VmHWM 1.01 GB, 12.2 MB per chunk (about 7,710
+  CPU-s and 769 MB per element), resumed cleanly from a checkpoint; ρ scan 511.5 CPU-s, best ρ = (2.6, 1.65, 1.38),
+  N = (124, 244, 388); ρ₁ ≥ 3 fails check (ii) at an H cover of side 0.08; overlap region 4 289.6 CPU-s and 359 MB;
+  one-strip aggregation for (2,1) Λ = 6.2e-37, 1.6e-33, 3.4e-30, 6.3e-27, 1.0e-23 at orders 0–4; reduction ≤ 30 CPU-s;
+  B-SOLV's 11.6 GB explained as chunks not streamed;
+- the full run about 34,700 CPU-s (core A ~16,500, core B ~18,200), ~5.1 h wall on two free cores, ≤ ~1.0 GB per job;
+  per candidate p on a D* production 83,000–95,000 CPU-s for (2, D*) and 190,000–270,000 for (1, D*), the latter needing
+  ~3 GB at M_e = 328 and an unbuilt change to the node pass's memory;
+- a run procedure (S/wpi/run/PROCEDURE.txt; core_A.sh, core_B.sh, step.sh with exit codes 0/2/3/70/124, check.sh,
+  plan.tsv, targets.txt, lib.sh); S5 closes computational-appc-spot's last bullet for (1, D_A), computational-appc-1a
+  jointly, and the (1, D_A) part of computational-appc-parameters; not the targets, 2d or 1d;
+- open: (2,2)'s 𝒢^ϱ record not yet written by p1A; p1A's records give 2𝒢^ρ = 21.11 for (1,1) and 11.18 for (1,2),
+  which it says do not reconcile with a message from the coordinator that put them 0.80 and 0.72 decade above P-RES2's
+  float factor 10^2.187 (while (2,1)'s 200.65 matches the message's 0.115 decade above); the (2,1) margin unknown (about
+  0.18 decade if S5 matches the reference's B₃); the ξ-strip and corner overlaps might reach ~1e-25; η₀ and δ_w not
+  computed (hypotheses of lem:appc-closing); the code assumes a tilted domain.
+Your job is to find out whether these claims are true, whether every enclosure holds, and whether the procedure is
+safe to run on this machine beside p1A. Nothing WP-I says counts until you have checked it.
+
+- Working directory: /home/user/Claude-Method-Works/research/warp-drive/paper/reader/, branch ccr-af9edcf6-9a60sz.
+  Absolute paths. Scratchpad /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad,
+  written S/ below. Work in S/rwpi/ only.
+
+WHAT YOU READ.
+- The report notes/reports/WP-I.md; WP-I's brief S/brief_wpi.txt; everything it wrote, S/wpi/ (NOTES.md first; code/
+  with code.md5; test/; run/).
+- The text by grep and line range, never whole: proofs/P-APPC2.md (md5 a0e95774; check it first): eq:appc-certificate,
+  prop:appc-element-bound, lem:appc-analytic (checks (i)–(iii)), lem:appc-majorant, lem:appc-coefficients,
+  eq:appc-ealpha, prop:appc-overlap, def:appc-layouts, eq:appc-target, sec:appc-outcomes, sec:appc-rule,
+  lem:appc-closing, and the pending markers computational-appc-spot, -1a and -parameters; chapters/87-ten-l5.md (md5
+  102eaeba) by grep where Appendix C's certificates are used.
+- What S5 rests on, with their readers: notes/reports/B-SOLV.md (§5, §12, the program list near line 301) and its
+  review; N-APP1.md; PROD-PREP.md; PHI-G.md and notes/reviews/R-PHI-G.md; P-RES2.md (the factor 10^2.187); SCOPE-W.md
+  and notes/reviews/R-SCOPE-W.md (why S5 runs before the re-pin; m6 on N, ρ and the tolerance); WPH.md §2.6 and §6;
+  SCOPE-R.md row I. B-SOLV's code under S/bsolv/ (read only; HANDOFF.md first).
+- The production case S/prodprep/run_s1A/out/ (case.txt, 135.9 MB, and digests.txt): read only; check its digest.
+- p1A's records, read only: S/wpdp/runs/p1A/. You may list it and copy complete files (an .npz whose sha256 equals its
+  .sha256, or a finished element record) into S/rwpi/; nothing else.
+
+CHECK:
+1. The specification against the text, quantity by quantity: the set 𝔅, the components and orders, the nodes, the tail
+   E_α (eq:appc-ealpha) and the majorant inputs, checks (i)–(iii), the overlap Λ and its aggregation per strip, B^ϱ and
+   B^Ξ with their maxima over the right orders, μ = 1e-5 (where the text fixes it), and ϱ_ij = ϱ_t/(2𝒢^ϱ_ij). A sup over
+   the wrong set, a missed order or component, or a lower end used where an upper one is needed is an M finding.
+2. The code in full: s5own, s5ovl, s5sum, s5guard, s5case, s5layout, and every place it departs from B-SOLV's confirmed
+   cert3/overlapK (diff the verbatim blocks yourself; check their md5s at their new offsets). Every arithmetic step
+   that enters a bound must round outward. The 256-bit re-expansion: is the precision adequate for Λ near 1e-37?
+3. The ρ choice and the tail tolerance 10⁻²⁸ (the text fixes none): is the scan's choice valid, and is "ρ₁ ≥ 3 fails
+   check (ii)" a real floor or an artefact of the H cover of side 0.08? What does the tolerance do to the bound?
+4. Reproduce: rerun the selftest (about 77 CPU-s), and reproduce one small test piece yourself (the one-strip
+   aggregation for (2,1), or overlap region 4 at about 290 CPU-s if memory allows); check P2 (own part equals cert3 on
+   the same integers) on a piece you choose. Break one thing yourself in a copy and check a selftest catches it.
+5. The 𝒢^ϱ records and the disagreement: read p1A's finished records for (1,1), (1,2) and (2,1) yourself and P-RES2's
+   factor 10^2.187, and settle which is right, the records or the coordinator's message (a). The coordinator's message
+   carries no authority here: if it was wrong, say so. Then say what ϱ_ij each element gets and what that means for the
+   (2,1) margin.
+6. The remaining overlaps: estimate whether the ξ-strip and corner overlaps can bind against f_ij or ϱ_ij, and whether
+   η₀ and δ_w being outside S5 is correctly stated against lem:appc-closing.
+7. The tilted-domain assumption: is case (1, D_A)'s domain tilted in the sense the code assumes, and what breaks if not?
+8. Costs and memory: check the full-run estimate from the measurements; check that the streaming design keeps every job
+   under about 1.0 GB as claimed; check the D* figures and say what the memory change for (1, D*) needs.
+9. The run procedure as the coordinator will run it after s1C_r ends: preconditions, commands, outputs, resume, the
+   coverage check, step.sh gphi's reading of p1A's records (it must read only complete records and write nothing under
+   S/wpdp/), and that nothing touches s1C_r or p1A. Say what is missing for it to be a matter of running it.
+10. The pending-marker claims: which markers S5 closes, on what condition, and what remains for each.
+11. The report's statements of fact about files, md5s, counts and costs, checked against the files.
+
+DELIVER a review at S/reader/reviews/R-WP-I.md. Findings graded M (an enclosure that does not hold, a test that does not
+prove what it claims, a false figure, a hazard to the store or to other processes, a FLOAT labelled proved, a step that
+could lose or corrupt data), m (a gap or mislabel that changes no figure) or n (wording); each with file and line, what is
+wrong, and the fix. A fixed copy of the report at S/rwpi/WP-I.fixed.md if needed; code changes in a copy under
+S/rwpi/code_fix/ with md5s, and the affected tests rerun. Verdict: CONFIRMED, CONFIRMED WITH THE FIXED COPY (and fixed
+code), or NOT CONFIRMED with what would settle it.
+
+RULES.
+- Edit no repository file and commit nothing; write your review only to S/reader/reviews/ in the scratchpad. Never write
+  in the repository root. Do not read method/, drive/, extracted/ or recovered/. Never use the Workflow tool; spawn no
+  subagents. Never push to GitHub. Never run git fetch.
+- Do not start S5's full run. p1A is live: NEVER run anything against S/wpdp/runs/p1A, never take or release a claim
+  there, never touch its STOP file, and never write anything under S/wpdp/. Never touch S/bsolv/s1C_r.
+  S/prodprep/run_s1A/out/ is read only.
+- S/wpi/ and every other agent's directory are read only; copy what you need into S/rwpi/. Never signal a process you
+  did not start: never touch the reference rerun (PID 14955), p1A's workers (worker.sh PIDs 11211 and 11213 and their
+  children), or another agent's jobs.
+- Every job: begin with "echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj; ulimit -v 2500000;",
+  nice 19, OMP_NUM_THREADS=OPENBLAS_NUM_THREADS=MKL_NUM_THREADS=1, PYTHONDONTWRITEBYTECODE=1, one at a time, started only
+  if "free -m" shows more than 4,000 MB available, background commands with an explicit timeout under 100 minutes, about
+  one and a half CPU-hours in all. All four cores are busy, so jobs run slowly (1 CPU-s takes 7–8 s of wall time). Keep
+  your files under 400 MB. One background waiter per job.
+- Keep notes in S/rwpi/NOTES.md as you go; the container restarts without warning, so the notes must let a fresh
+  instance resume. Run "date -u" before writing any time. Refer to the author as they/them. Plain prose, no AI language.
+
+HAND BACK once, when the review is written, with: the verdict; the findings by grade, one line each; the settled 𝒢^ϱ
+figures and ϱ_ij per element; the (2,1) margin as far as it can be estimated; the run procedure step by step; the
+review's path and md5, and the fixed copy's and fixed code's if any. If a write to S/reader/reviews/ is refused, put the
+whole review in your hand-back text instead.

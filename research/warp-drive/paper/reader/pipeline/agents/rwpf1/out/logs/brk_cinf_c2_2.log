@@ -1,0 +1,90 @@
+start 2026-12-13T04:47:04Z avail 9419MB cwd /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpf1/brk_c2: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpf1/brk_c2/cinf.py --selftest
+{
+ "A_lrs": {
+  "got": 23.52277402354433,
+  "want": 23.52277402354433,
+  "ok": true
+ },
+ "B_les": {
+  "got": 21.00944334771929,
+  "want": 21.00944334771929,
+  "ok": true,
+  "note": "lower bracket (C_(1,0)(mu) for C_(1,0)(nu), C_(0,0)^h for max(C_(0,0)^h, C_(0,0))): equal"
+ },
+ "NC_no_tlevel": {
+  "got": 23.28092251899937,
+  "want": 23.52277402354433,
+  "fails": true,
+  "ok": true
+ },
+ "NC_T_mu": {
+  "got": 21.532615350384987,
+  "want": 23.52277402354433,
+  "fails": true,
+  "ok": true
+ },
+ "NC_k1_mu": {
+  "got": 23.19380850012156,
+  "want": 23.52277402354433,
+  "fails": true,
+  "ok": true
+ },
+ "NC_no_k2": {
+  "got": 23.51893396825205,
+  "want": 23.52277402354433,
+  "fails": true,
+  "ok": true
+ },
+ "C_formula_vs_evaluator": {
+  "min_ratio": 1.0000000000000004,
+  "max_ratio": 1.000000000000001,
+  "ok": true
+ },
+ "k1_outward": {
+  "ok": true
+ },
+ "T_mu_is_1": {
+  "got": 1.0000000000000007,
+  "ok": true
+ },
+ "T_nu": {
+  "got": 6.078222484422963,
+  "want": 6.078222484422959,
+  "ok": true
+ },
+ "x_ge_1_refused": {
+  "ok": true
+ },
+ "NC_drop_1mx": {
+  "ok": true,
+  "fails": true
+ },
+ "stub": {
+  "mu": 1e-05,
+  "nu": 0.0003651741272548377,
+  "theta": 0.6875,
+  "T_nu": 6.078222484422959,
+  "q2": 0.04080667603658461,
+  "q3": 0.04080667603658461,
+  "t_level": 0.31622776601683833,
+  "ts": 0.24803205580013213,
+  "t0s": 0.24803205580013213,
+  "fx": 1.0116993859736405,
+  "lrs": 23.52277402354433,
+  "les_lower": 21.00944334771929,
+  "s_rho": 4109140265.4788933,
+  "s_eta0_lower": 332832189.8688625,
+  "q1_sup": 9.196561257738974,
+  "R_sup": 11.732854937446088,
+  "x": 0.2,
+  "s1": 0.00011636501258745998,
+  "k2_eval_max": 9.203463758491425,
+  "dump": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpf/ev/wpfdump_s1_-2.0_mu1e-05_t0.00561258_0.03_sb0.0003_th0.6875_x0.2_s1.npz",
+  "dump_md5": "c0c6756356ce3bd638696b615cf251e4",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpf/ev/levelV_s1_4_-2.0_vq_dDK_WPF.json",
+  "record_md5": "b077fec64a4241ec9a2e5446d1439fd3"
+ },
+ "PASS": true
+}
+CPURUN rc 0 cpu_user 1.0 cpu_sys 0.3 wall 10.6 maxrss_MB 110
+end 2026-12-13T04:47:15Z rc 0

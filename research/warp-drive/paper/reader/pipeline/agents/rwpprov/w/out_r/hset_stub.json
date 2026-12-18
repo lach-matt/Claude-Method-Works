@@ -1,0 +1,33 @@
+{
+ "schema": "WPPROV-HSET/1",
+ "store": null,
+ "inputs": [],
+ "h": {
+  "path": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwph/code_fix/wph/h.py",
+  "md5": "f9c4165bcd35a7f2730c3408ed102fca"
+ },
+ "conv": {
+  "path": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwph/code_fix/wph/cases/1DA_form_cr1.json",
+  "sha256": "21f8fda0647eb3d0f49dc801ce5cd97d2124177df11a4203d2468bbac9588af4"
+ },
+ "hout": {
+  "path": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpprov/w/out_r/h_1DA_orig.json",
+  "sha256": "5c373e6ea2f109c9485aaafee82c952975882d8e993bd34fed9f7af10519c0f0"
+ },
+ "picked_row": "th0.6875",
+ "s1": "8586222425339459/73786976294838206464",
+ "s_flat": "5534023222112865/18446744073709551616",
+ "targets": {
+  "rho_t": "21285319039063660142429/6250000000000000000000000000000000000000000",
+  "f_t": "30158506791248627178697/12500000000000000000000000000000000000000000",
+  "eta0_sharp": "2.12617012606779915559313e-18",
+  "eps_sharp": "1.3613954854780234136269e-16",
+  "pin_rho_t": "-20.47",
+  "pin_f": "-20.62",
+  "label": "FLOAT",
+  "all_hypotheses_hold": true
+ },
+ "elements": [],
+ "s1_used": [],
+ "set_id": "c655647e53e3a13929caf8a0b66c5b1d25ef94b148e89b5db9764f2480ff2c07"
+}

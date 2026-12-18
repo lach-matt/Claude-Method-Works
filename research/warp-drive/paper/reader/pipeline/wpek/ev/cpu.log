@@ -1,0 +1,14 @@
+1 -2.0 1e-05 0.6875 0.03 3e-4 0.99 R1c2p rc 0 cpu_s 113.5 (user 110.9 sys 2.5) wall 232 maxrss_MB 1056
+1 -2.0 1e-05 0.6875 0.03 3e-4 0.99 V0 rc 0 (run as B0, renamed) cpu_s 111.1 (user 108.9 sys 2.2) wall 212 maxrss_MB 1056
+1 -2.0 1e-05 0.6875 0.03 3e-4 0.99 V0x rc 0 (run as B0x, renamed) cpu_s 105.7 (user 103.4 sys 2.3) wall 192 maxrss_MB 1056
+1 -2.0 1e-05 0.6875 0.03 3e-4 0.99 K2 rc 0 cpu_s 112.3 (user 110.0 sys 2.3) wall 263 maxrss_MB 1056
+2 -2.0 3e-05 0.75 0.01 1e-4 0.99 V0 rc 0 cpu_s 114.7 (user 112.1 sys 2.6) wall 384 maxrss_MB 1056
+2 -2.0 3e-05 0.75 0.01 1e-4 0.99 V0x rc 0 cpu_s 106.5 (user 104.1 sys 2.4) wall 334 maxrss_MB 1056
+2 -2.0 3e-05 0.75 0.01 1e-4 0.99 V0c rc 0 cpu_s 111.3 (user 108.7 sys 2.6) wall 344 maxrss_MB 1056
+1 -1.1 1e-06 0.75 0.1 1e-3 0.95 V0 rc 0 cpu_s 194.0 (user 190.3 sys 3.7) wall 616 maxrss_MB 1846
+1 -1.1 1e-06 0.75 0.1 1e-3 0.95 V0x rc 0 cpu_s 202.3 (user 198.7 sys 3.6) wall 607 maxrss_MB 1846
+2 -1.1 3e-06 0.875 0.03 1e-4 0.9 V0 rc 0 cpu_s 196.4 (user 192.6 sys 3.8) wall 586 maxrss_MB 1846
+2 -1.1 3e-06 0.875 0.03 1e-4 0.9 V0x rc 0 cpu_s 204.3 (user 200.3 sys 4.0) wall 637 maxrss_MB 1846
+2 -2.0 3e-05 0.75 0.01 1e-4 0.99 K2 rc 0 cpu_s 106.9 (user 104.7 sys 2.2) wall 324 maxrss_MB 1056
+1 -1.1 1e-06 0.75 0.1 1e-3 0.95 V0c rc 0 cpu_s 200.5 (user 196.6 sys 3.9) wall 597 maxrss_MB 1846
+2 -1.1 3e-06 0.875 0.03 1e-4 0.9 V0c rc 0 cpu_s 208.0 (user 204.0 sys 4.0) wall 597 maxrss_MB 1846

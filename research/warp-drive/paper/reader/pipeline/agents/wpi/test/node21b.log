@@ -1,0 +1,4 @@
+element (2,1): M = 8.317e+08 at rho = (2.6, 1.65, 1.38) (r_s = 1.524, q_R = 1.385e-01)
+  t-nodes 2..3 of 125: 959 s ({'cpu_s': 129.7, 'VmHWM_MB': 1008.1, 'VmRSS_MB': 590.3})
+  t-nodes 4..5 of 125: 975 s ({'cpu_s': 253.0, 'VmHWM_MB': 1013.6, 'VmRSS_MB': 612.8})
+element (2,1): stopped with t-nodes still to do (resume with the same command)

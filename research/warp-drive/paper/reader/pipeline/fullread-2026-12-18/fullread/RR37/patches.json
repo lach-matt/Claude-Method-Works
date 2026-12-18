@@ -1,0 +1,14 @@
+[
+ {
+  "id": "RR37-n1",
+  "file": "chapters/66-harmonic-rate.md",
+  "old": "(b) (*The roots.*) In the Cartesian frame the indicial roots of the scalar type of degree l are\n{−l − 1, −l, 1 − l, l + 1, l + 2, l + 3}, and those of the vector type of degree l are {−l, l + 2}.",
+  "new": "(b) (*The roots.*) In the Cartesian frame the indicial roots of the scalar type of degree l ≥ 1 are\n{−l − 1, −l, 1 − l, l + 1, l + 2, l + 3}, those of degree 0 are {−1, 0, 2, 3}, and those of the vector type of\ndegree l are {−l, l + 2}."
+ },
+ {
+  "id": "RR37-n2",
+  "file": "chapters/66-harmonic-rate.md",
+  "old": "and vanishes on {T < T_2}. At m₀ = 0 it is a dt, with\na(T, r) := χ_on(T)r⁻² + 𝔞(T, r)",
+  "new": "and vanishes on {T < T_2}. At m₀ = 0, with 𝔥 := −2r, it is a\ndt, with a(T, r) := χ_on(T)r⁻² + 𝔞(T, r)"
+ }
+]

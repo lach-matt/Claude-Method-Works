@@ -1,0 +1,23 @@
+ok   level 1 of rwpd_s1: 8 children; every letter's child/parent <= 1 (stored = min(own, parent))
+ok   child/parent recomputed by hand for L2 (median 0.510707)
+     point column not asked (--max-points 0)
+ok   a damaged chunk is refused [/store/L01/c00000.npz missing or damaged]
+ok   an engine record that differs refuses the point column, the stored ratios still reported
+ok   a run without level 1 is refused [ct_grak5ko3/run has no level 1]
+level 1: 8 children of 1 parents  (null)
+  let:L1           child_over_parent      n   8  min 0.7077  q10 0.7095  q50 0.7518  q90 0.7987  max 0.8013
+  let:L1           child_raw_over_parent  n   8  min 0.7077  q10 0.7095  q50 0.7518  q90 0.7987  max 0.8013
+  let:L2           child_over_parent      n   8  min 0.4807  q10 0.4814  q50 0.5107  q90 0.5412  max 0.5417
+  let:L2           child_raw_over_parent  n   8  min 0.4807  q10 0.4814  q50 0.5107  q90 0.5412  max 0.5417
+  let:L3           child_over_parent      n   8  min 0.3292  q10 0.3297  q50 0.3572  q90 0.3851  max 0.3885
+  let:L3           child_raw_over_parent  n   8  min 0.3292  q10 0.3297  q50 0.3572  q90 0.3851  max 0.3885
+  let:LR0          child_over_parent      n   8  min 0.4469  q10 0.4514  q50 0.66  q90 0.8989  max 0.9019
+  let:LR0          child_raw_over_parent  n   8  min 0.4469  q10 0.4514  q50 0.66  q90 0.8989  max 0.9019
+  let:LR1          child_over_parent      n   8  min 0.7463  q10 0.7464  q50 0.7935  q90 0.8443  max 0.8443
+  let:LR1          child_raw_over_parent  n   8  min 0.7463  q10 0.7464  q50 0.7935  q90 0.8443  max 0.8443
+  let:LR2          child_over_parent      n   8  min 0.5605  q10 0.5611  q50 0.5958  q90 0.6321  max 0.6327
+  let:LR2          child_raw_over_parent  n   8  min 0.5605  q10 0.5611  q50 0.5958  q90 0.6321  max 0.6327
+  let:LR3          child_over_parent      n   8  min 0.3749  q10 0.3755  q50 0.4141  q90 0.4534  max 0.4578
+  let:LR3          child_raw_over_parent  n   8  min 0.3749  q10 0.3755  q50 0.4141  q90 0.4534  max 0.4578
+5 checks, 0 failed
+CPURUN rc 0 cpu_user 0.2 cpu_sys 0.1 wall 1.1 maxrss_MB 47

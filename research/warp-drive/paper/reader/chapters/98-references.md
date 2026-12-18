@@ -24,7 +24,7 @@
   Einstein equations in arbitrary dimensions*, Ann. Henri Poincaré 12 (2011), 419–482. doi:10.1007/s00023-011-0076-5
   arXiv:1006.4467v1
 - [CCTW16] A. Cabet, P. T. Chruściel, R. Tagne Wafo, *On the characteristic initial value problem for nonlinear
-  symmetric hyperbolic systems, including Einstein equations*, Dissertationes Math. 515 (2016), 1–67.
+  symmetric hyperbolic systems, including Einstein equations*, Dissertationes Math. 515 (2016), 1–72.
   doi:10.4064/dm732-7-2015 arXiv:1406.3009v2
 - [CD03] P. T. Chruściel, E. Delay, *On mapping properties of the general relativistic constraints operator in weighted
   function spaces, with applications*, Mém. Soc. Math. Fr. (N.S.) 94 (2003), vi+103 pp. doi:10.24033/msmf.407
@@ -37,7 +37,7 @@
 - [CP12] P. T. Chruściel, T.-T. Paetz, *The many ways of the characteristic Cauchy problem*, Class. Quantum Grav. 29
   (2012), 145006. doi:10.1088/0264-9381/29/14/145006 arXiv:1203.4534v2
 - [CTG23] P. T. Chruściel, R. Tagne Wafo, F. Gray, *The "neighborhood theorem" for the general relativistic
-  characteristic Cauchy problem in higher dimensions*, preprint (2023). arXiv:2305.07306v1
+  characteristic Cauchy problem in higher dimension*, preprint (2023). arXiv:2305.07306v1
 - [CYDL03] V. Cardoso, S. Yoshida, O. J. C. Dias, J. P. S. Lemos, *Late-time tails of wave propagation in higher
   dimensional spacetimes*, Phys. Rev. D 68 (2003), 061503. doi:10.1103/PhysRevD.68.061503 arXiv:hep-th/0307122v3
 - [dHUV15] M. de Hoop, G. Uhlmann, A. Vasy, *Diffraction from conormal singularities*, Ann. Sci. Éc. Norm. Supér. (4) 48
@@ -67,7 +67,7 @@
 - [Hin17] P. Hintz, *Resonance expansions for tensor-valued waves on asymptotically Kerr–de Sitter spaces*, J. Spectr.
   Theory 7 (2017), 519–557. doi:10.4171/JST/171 arXiv:1502.03183v2
 - [Hin21] P. Hintz, *Normally hyperbolic trapping on asymptotically stationary spacetimes*, Probab. Math. Phys. 2
-  (2021), 71–126. doi:10.2140/pmp.2021.2.71 arXiv:1811.07843
+  (2021), 71–126. doi:10.2140/pmp.2021.2.71 arXiv:1811.07843v1
 - [Hin23a] P. Hintz, *Exterior stability of Minkowski space in generalized harmonic gauge*, Arch. Ration. Mech. Anal.
   247 (2023), 99. doi:10.1007/s00205-023-01931-3 arXiv:2302.13804v1
 - [Hin23b] P. Hintz, *Gluing small black holes along timelike geodesics I: formal solution*, preprint (2023).
@@ -78,7 +78,7 @@
 - [Hin23e] P. Hintz, *Elliptic parametrices in the 0-calculus of Mazzeo and Melrose*, Pure Appl. Anal. 5 (2023),
   729–766. doi:10.2140/paa.2023.5.729 arXiv:2112.08130v1
 - [Hin24a] P. Hintz, *Gluing small black holes along timelike geodesics II: uniform analysis on glued spacetimes*,
-  preprint (2024). arXiv:2408.06712
+  preprint (2024). arXiv:2408.06712v1
 - [Hin24b] P. Hintz, *Gluing small black holes along timelike geodesics III: construction of true solutions and extreme
   mass ratio mergers*, preprint (2024). arXiv:2408.06715v1
 - [Hin25a] P. Hintz, *An introduction to microlocal analysis*, Grad. Texts in Math. 304, Springer, Cham (2025).
@@ -94,7 +94,7 @@
 - [HL18] C. Huneau, J. Luk, *High-frequency backreaction for the Einstein equations under polarized U(1)-symmetry*, Duke
   Math. J. 167 (2018), 3315–3402. doi:10.1215/00127094-2018-0035 arXiv:1706.09501v1
 - [HL19] C. Huneau, J. Luk, *Trilinear compensated compactness and Burnett's conjecture in general relativity*, Ann.
-  Sci. Éc. Norm. Supér. (4) (2024). doi:10.24033/asens.2577 arXiv:1907.10743v2
+  Sci. Éc. Norm. Supér. (4) 57 (2024), 385–472. doi:10.24033/asens.2577 arXiv:1907.10743v2
 - [HL21] L. He, H. Lindblad, *Masses at null infinity for Einstein's equations in harmonic coordinates*, Pure Appl.
   Math. Q. 20 (2024), 1541–1600. doi:10.4310/pamq.2024.v20.n4.a3 arXiv:2107.01487v2
 - [HL24] C. Huneau, J. Luk, *High-frequency solutions to the Einstein equations*, Class. Quantum Grav. 41 (2024),
@@ -119,7 +119,7 @@
 - [HV20] P. Hintz, A. Vasy, *Stability of Minkowski space and polyhomogeneity of the metric*, Ann. PDE 6 (2020), 2.
   doi:10.1007/s40818-020-0077-0
 - [HV24] P. Hintz, A. Vasy, *Stability of the expanding region of Kerr–de Sitter spacetimes and smoothness at the
-  conformal boundary*, preprint (2024). arXiv:2409.15460
+  conformal boundary*, preprint (2024). arXiv:2409.15460v1
 - [IK03] A. Ishibashi, H. Kodama, *Stability of higher-dimensional Schwarzschild black holes*, Prog. Theor. Phys. 110
   (2003), 901–919. doi:10.1143/PTP.110.901 arXiv:hep-th/0305185v3
 - [Isa68a] R. A. Isaacson, *Gravitational radiation in the limit of high frequency. I. The linear approximation and
@@ -167,7 +167,7 @@
   Ann. Henri Poincaré 17 (2016), 301–329. doi:10.1007/s00023-015-0401-5 arXiv:1309.7591v3
 - [See64] R. T. Seeley, *Extension of C^∞ functions defined in a half space*, Proc. Amer. Math. Soc. 15 (1964), 625–626.
   doi:10.1090/S0002-9939-1964-0165392-8
-- [Shu92] M. A. Shubin, *Spectral theory of elliptic operators on noncompact manifolds*, in: Méthodes semi-classiques,
+- [Shu92] M. A. Shubin, *Spectral theory of elliptic operators on non-compact manifolds*, in: Méthodes semi-classiques,
   Vol. 1 (Nantes, 1991), Astérisque 207 (1992), 35–108.
 - [SR89] X. Saint Raymond, *A simple Nash–Moser implicit function theorem*, Enseign. Math. (2) 35 (1989), 217–226.
 - [SY21] Z. Shi, L. Yao, *New estimates of Rychkov's universal extension operator for Lipschitz domains and some

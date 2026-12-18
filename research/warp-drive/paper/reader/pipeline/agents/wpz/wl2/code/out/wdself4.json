@@ -1,0 +1,33 @@
+{
+ "zeta1": {
+  "cells": 300,
+  "points": 1800,
+  "u1_violations": 0,
+  "u1inv_violations": 0,
+  "control_swapped_u1": 1682,
+  "control_swapped_u1inv": 1759,
+  "zeta_q_range": [
+   0.49129175383396967,
+   0.8651883967381616
+  ],
+  "ok": true,
+  "cpu_s": 28.9,
+  "VmHWM_MB": 545.3984375
+ },
+ "covq": {
+  "cells": 10,
+  "points": 40,
+  "krec_violations": 0,
+  "entry_violations": 0,
+  "krec_formula_wired": true,
+  "o2_below_table_frac": {
+   "z1u": 1.0,
+   "z2u": 1.0,
+   "rsharp": 1.0
+  },
+  "control_zero_z_violations": 12,
+  "ok": true,
+  "cpu_s": 30.7,
+  "VmHWM_MB": 545.3984375
+ }
+}

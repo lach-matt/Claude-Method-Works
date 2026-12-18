@@ -1,0 +1,1 @@
+rc 0 cpu_user 216.39 cpu_sys 3.37 wall 1124.0 maxrss_MB 1846

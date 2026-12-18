@@ -1,0 +1,5 @@
+R11 diff 0  R22 diff 0
+mixed components all zero: True
+conformal wave operator diff 0
+reduction wave diffs 0 0
+ALL OK

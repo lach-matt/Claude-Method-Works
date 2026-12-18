@@ -1,0 +1,13 @@
+14:35:14 started 1 6 -2.0 main  
+14:35:34 started 2 6 -2.0 main  
+14:39:39 started 1 6 -1.1 main  
+14:39:59 started 2 6 -1.1 main  
+14:48:20 started 1 4 -2.0 main  
+14:48:40 started 2 4 -2.0 main  
+14:52:00 started 1 4 -1.1 main  
+14:52:20 started 2 4 -1.1 main  
+14:59:11 started 1 6 -2.0 off 1e-5 
+14:59:31 started 2 6 -2.0 off 3e-5 
+15:00:36 started 1 6 -1.1 off 1e-6 
+15:00:56 started 2 6 -1.1 off 3e-6 
+15:03:07 jobsA.txt done

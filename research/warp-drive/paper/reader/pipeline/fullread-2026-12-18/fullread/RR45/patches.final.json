@@ -1,0 +1,38 @@
+[
+ {
+  "id": "RR45-M1",
+  "file": "81-class-system.md",
+  "old": "Here σ_A[□_g u_A] is computed from U′ := U with Θ_A replaced by □_g u_A = div_g P_A. 𝒩_k(U) controls div_g P_A at the\norder k − 1 only, so U′ lies in the ball 𝔅′ of [[lem:class-leaf-differences]] (b), which bounds the middle term on 𝒰_δ\nby C ‖Δ_A‖_(L²(𝒰_(2δ))), the factor σ_A[Θ_A] + σ_A[□_g u_A] being bounded: the map of [[eq:class-leaf-volterra]] from\nH_L to σ_L is a Hardy-type average. Near an axis the energy of Δ_A is taken on 𝒯′_A, the tube for P_A of T_(τ0,U)(S_A)\n∪ ({ρ2 ≤ δ1} ∩ Σ_τ0 ∩ Ω_U), δ1 > 0 fixed. The axis {ρ2 = 0}, the zero set of K2, is invariant under the flow of P_A,\nsince [P_A, K2] = 0; that flow being Lipschitz on the compact domain, ρ2 grows along it at most by a factor e^(L (τ\n− τ0)), so for 2δ e^(L (τ1 − τ0)) ≤ δ1 every 𝒯′_A ∩ Σ_τ contains the points of {ρ2 < 2δ} near the axis, as the bound on\n𝒰_δ needs. Its lateral boundary is ruled by integral curves of P_A, so the transport has no flux through it. With zero",
+  "new": "Here σ_A[□_g u_A] is computed from U′ := U with Θ_A replaced by □_g u_A = div_g P_A. 𝒩_k(U) controls div_g P_A at the\norder k − 1 only, so U′ lies in the ball 𝔅′ of [[lem:class-leaf-differences]], whose states have bounds (M, c), and the\nfactor σ_A[Θ_A] + σ_A[□_g u_A] of the middle term is bounded on 𝒰_δ by (b) there. By the first paragraph of Step 10 of\nthe proof of [[thm:class-stability-off-axes]], which holds on Ω_U unchanged, p_A = du_A with u_A an eikonal, so\nP_A(u_A) = 0, and near the axis the arcs of U′ lie on the level sets of u_A ([[lem:class-leaf-differences]]). The\nequation above holds where ζ_A = 1 and Step 6 uses S_A^ax alone; where its partition of unity also uses the off-axes\nright side, P_A(Δ_A) is the combination, with the weights of that partition, of the right side above and that of\n[[eq:class-defect]], whose coefficient of Δ_A is bounded there. As ζ_A vanishes near some points of the axes (Step 6),\nthe energy of Δ_A is taken on 𝒯′_A, the tube for P_A of T_(τ0,U)(S_A) ∪ L_A, where L_A is the union of the leaves of u_A\nin Σ_τ0 ∩ Ω_U over the disc {|y| ≤ δ1} that come within δ1 of T_(τ0,U)(S_A), and δ1 > 0 and ε are so small that 𝒯′_A,\nwhich lies within C (δ1 + ε) of 𝒯̊_A, lies in {ζ_A = 1}. The axis {ρ2 = 0}, the zero set of K2, is invariant under the\nflow of P_A, since [P_A, K2] = 0; that flow being Lipschitz on the compact domain, ρ2 changes along it at most by a\nfactor e^(L |τ − τ0|), and it carries level sets of u_A into level sets of u_A. So for 2δ e^(L (τ1 − τ0)) ≤ δ1 it\ncarries the arc of U′ through a point of D := 𝒯′_A ∩ Σ_τ in 𝒰_δ, which lies in Ω_U as in Step 6, into the leaf of u_A in\nΣ_τ0 through a point of T_(τ0,U)(S_A) ∪ L_A with |y| ≤ δ1, a leaf of L_A; so that arc lies in D, and\n[[lem:class-leaf-states]] (c), with U′ in place of U, bounds the middle term on D ∩ 𝒰_δ by C ‖Δ_A‖_(L²(D∩𝒰_(2δ))). The\nlateral boundary of 𝒯′_A is ruled by integral curves of P_A, so the transport has no flux through it. With zero"
+ },
+ {
+  "id": "RR45-m1",
+  "file": "81-class-system.md",
+  "old": "such z0, since its constants are bounds over a neighbourhood of (z0, 0) that hold uniformly. Its proof provides C_1, C_2",
+  "new": "such z0, since its constants are bounds over a neighbourhood of (z0, 0) that hold uniformly; of the metric they need\nonly the C² norms, G being written as in Step 2 of the proof of [[lem:class-leaf-states]] through the components of\nγ3 and their first derivatives, C3 among them. Its proof provides C_1, C_2"
+ },
+ {
+  "id": "RR45-m2",
+  "file": "81-class-system.md",
+  "old": "the derivatives of order at most five of s_X, h_X, ∂_y h_X, 𝔰_X and W_X ∘ Λ_X, of order at most four of ∂_y² h_X and of\norder at most six of g_X ∘ Λ_X are bounded on I × Q̂ by C, and the same derivatives of η, ∂_y η, δs, δ𝔰, ω ∘ Λ_U, ∂_y² η\nand ω_g ∘ Λ_U by C r, which we take at most 1; here the bound ‖W − W̊‖_(C^5) ≤ r replaces [[eq:class-leaf-sup]] and the\nsmallness of 𝒩_k.",
+  "new": "the derivatives of order at most five of s_X, h_X, ∂_y h_X, 𝔰_X and W_X ∘ Λ_X, of order at most four of ∂_y² h_X and of\norder at most five of g_X ∘ Λ_X are bounded on I × Q̂ by C, and the same derivatives of η, ∂_y η, δs, δ𝔰, ω ∘ Λ_U,\n∂_y² η and ω_g ∘ Λ_U by C r, which we take at most 1; here the bound ‖W − W̊‖_(C^5) ≤ r replaces [[eq:class-leaf-sup]]\nand the smallness of 𝒩_k."
+ },
+ {
+  "id": "RR45-n1",
+  "file": "81-class-system.md",
+  "old": "(o) *Step 1.* At an axis point the spatial part of p_V is p_V(∂_z) dz ([[lem:class-phase-axis]]), of γ3-length at least c\n(sup A3)^(−1/2); so |p_V^Σ| ≥ c (sup A3)^(−1/2)/2 on a neighbourhood of the axis whose size depends only on c, r_* and",
+  "new": "(o) *Step 1.* At an axis point the spatial part of the invariant covector p_V is p_V(∂_z) dz (the argument of\n[[lem:class-phase-axis]]), of γ3-length at least c (sup A3)^(−1/2); so |p_V^Σ| ≥ c (sup A3)^(−1/2)/2 on a neighbourhood\nof the axis whose size depends only on c, r_* and"
+ },
+ {
+  "id": "RR45-n2",
+  "file": "81-class-system.md",
+  "old": "here with |∂_z G| ≤ 2C_1 on R. As there, |𝒯p(r)| ≤ C_0 r/2 + C_2 (r_0 + δ_p) δ_p ≤ δ_p and 𝒯 has Lipschitz constant at",
+  "new": "here with |∂_z G| ≤ 2C_1 on R ∩ {r ≤ 1}. As there, |𝒯p(r)| ≤ C_0 r/2 + C_2 (r_0 + δ_p) δ_p ≤ δ_p and 𝒯 has\nLipschitz constant at"
+ },
+ {
+  "id": "RR45-r2-1",
+  "file": "83-localised-data.md",
+  "old": "reaches an axis inside F would need its expansion defect to be estimated on a region that contains a whole\nneighbourhood of the axis on which its cut-off ζ_A equals 1, as in Step 10 of the proof of [[thm:class-stability]],\nwhile ζ_A must vanish near the points where the cones meet the axes. Neither case is treated here, nor are further",
+  "new": "reaches an axis inside F would need its expansion defect to be estimated on a region on which its cut-off ζ_A equals 1\nand which contains, with each of its points near the axis, the arc of the leaf through that point from the axis, as in\nStep 10 of the proof of [[thm:class-stability]], while ζ_A must vanish near the points where the cones meet the axes.\nNeither case is treated here, nor are further"
+ }
+]

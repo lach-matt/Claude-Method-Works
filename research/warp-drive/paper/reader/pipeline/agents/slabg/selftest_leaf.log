@@ -1,0 +1,51 @@
+PASS geometry: exact incidence (every sampled face point lies in a cell of its slab)  {'points': 3631, 'missed': 0, 'negative_control_missed': 15}
+PASS geometry negative control: kap' sign flipped misses face points  {'points': 3631, 'missed': 0, 'negative_control_missed': 15}
+PASS interval arithmetic outward on point intervals
+PASS slab widths sum exactly to u* + 10 and round up  8.9
+PASS S_F e^(0.3u) u*=-2 n=8: upper bound  slack o 1.458e-01 i 1.806e-02 refinements (62, 96)
+PASS S_F e^(0.3u) u*=-2 n=32: upper bound  slack o 3.829e-02 i 1.710e-02 refinements (268, 402)
+PASS S_F e^(0.3u) u*=-2 n=128: upper bound  slack o 1.038e-02 i 3.406e-03 refinements (1066, 1475)
+PASS S_F e^(0.3u) u*=-2 n=512: upper bound  slack o 3.343e-03 i 1.502e-03 refinements (4273, 4241)
+PASS S_F e^(0.3u) u*=-2: slack falls with n  o 1.46e-01 -> 3.34e-03, i 1.81e-02 -> 1.50e-03
+PASS negative control wrong_kappa_sign rejected (bound below the exact value)  relative e^(u) 6.083e-02, e^(-u) -4.077e-02
+PASS control: correct incidence on the same inputs is a bound (correct_refined_512)  relative e^(u) 1.108e-02, e^(-u) 1.206e-02
+PASS negative control wrong_phi_sign rejected (bound below the exact value)  relative e^(u) -6.205e-01, e^(-u) -6.284e-01
+PASS negative control incidence_shift rejected (bound below the exact value)  relative e^(u) -4.222e-01, e^(-u) 2.052e+00
+PASS control: correct incidence on the same inputs is a bound (correct_unrefined_8)  relative e^(u) 5.708e-01, e^(-u) 9.668e-01
+PASS Ball provider u*=-2: S_F a bound, labelled PROVED  slack o 1.038e-02 i 3.406e-03 label PROVED
+PASS Ball provider u*=-2: agrees with the exact-enclosure provider  relative difference 1.11e-15
+PASS S_F e^(0.3u) u*=-11/10 n=8: upper bound  slack o 1.601e-01 i 1.984e-02 refinements (64, 86)
+PASS S_F e^(0.3u) u*=-11/10 n=32: upper bound  slack o 4.149e-02 i 1.954e-02 refinements (279, 383)
+PASS S_F e^(0.3u) u*=-11/10 n=128: upper bound  slack o 1.050e-02 i 3.865e-03 refinements (1110, 1463)
+PASS S_F e^(0.3u) u*=-11/10 n=512: upper bound  slack o 2.694e-03 i 1.613e-03 refinements (4602, 4206)
+PASS S_F e^(0.3u) u*=-11/10: slack falls with n  o 1.60e-01 -> 2.69e-03, i 1.98e-02 -> 1.61e-03
+PASS negative control wrong_kappa_sign rejected (bound below the exact value)  relative e^(u) 6.532e-02, e^(-u) -4.275e-02
+PASS control: correct incidence on the same inputs is a bound (correct_refined_512)  relative e^(u) 9.223e-03, e^(-u) 1.641e-02
+PASS negative control wrong_phi_sign rejected (bound below the exact value)  relative e^(u) -6.153e-01, e^(-u) -6.209e-01
+PASS negative control incidence_shift rejected (bound below the exact value)  relative e^(u) -4.636e-01, e^(-u) 2.447e+00
+PASS control: correct incidence on the same inputs is a bound (correct_unrefined_8)  relative e^(u) 6.318e-01, e^(-u) 1.105e+00
+PASS Ball provider u*=-11/10: S_F a bound, labelled PROVED  slack o 1.050e-02 i 3.865e-03 label PROVED
+PASS Ball provider u*=-11/10: agrees with the exact-enclosure provider  relative difference 1.11e-15
+PASS S_M constant brackets: upper bound  slack 7.550e-15
+PASS S_M options: o-circle wins the tie  256 of 256 slabs
+PASS S_M options: least upper bound chosen (u = 1, form 2)  [(1.0, 2)]
+PASS S-norm closed form u*=-2 e^-phi n=16 depth 0: upper bound  slack o 4.876e-02 i 8.088e-02
+PASS S-norm closed form u*=-2 e^-phi n=64 depth 1: upper bound  slack o 2.553e-02 i 4.176e-02
+PASS S-norm closed form u*=-2 e^-phi n=256 depth 3: upper bound  slack o 8.601e-03 i 1.137e-02
+PASS S-norm u*=-2 e^-phi: slack falls with n and the line depth  o 4.88e-02 -> 8.60e-03, i 8.09e-02 -> 1.14e-02
+PASS S-norm closed form u*=-2 weight 1 n=16 depth 0: upper bound  slack o 1.680e-03 i 9.033e-03
+PASS S-norm closed form u*=-2 weight 1 n=64 depth 1: upper bound  slack o 1.365e-03 i 5.290e-03
+PASS S-norm closed form u*=-2 weight 1 n=1024 depth 3: upper bound  slack o 3.963e-04 i 4.544e-04
+PASS S-norm u*=-2 weight 1: slack falls with n and the line depth  o 1.68e-03 -> 3.96e-04, i 9.03e-03 -> 4.54e-04
+PASS negative control S-norm line heights halved rejected (bound below the exact value)  relative -2.584e-01
+PASS S-norm closed form u*=-11/10 e^-phi n=16 depth 0: upper bound  slack o 4.889e-02 i 8.957e-02
+PASS S-norm closed form u*=-11/10 e^-phi n=64 depth 1: upper bound  slack o 2.557e-02 i 4.605e-02
+PASS S-norm closed form u*=-11/10 e^-phi n=256 depth 3: upper bound  slack o 8.590e-03 i 1.243e-02
+PASS S-norm u*=-11/10 e^-phi: slack falls with n and the line depth  o 4.89e-02 -> 8.59e-03, i 8.96e-02 -> 1.24e-02
+PASS S-norm closed form u*=-11/10 weight 1 n=16 depth 0: upper bound  slack o 1.601e-03 i 1.005e-02
+PASS S-norm closed form u*=-11/10 weight 1 n=64 depth 1: upper bound  slack o 1.250e-03 i 5.677e-03
+PASS S-norm closed form u*=-11/10 weight 1 n=1024 depth 3: upper bound  slack o 3.839e-04 i 4.566e-04
+PASS S-norm u*=-11/10 weight 1: slack falls with n and the line depth  o 1.60e-03 -> 3.84e-04, i 1.00e-02 -> 4.57e-04
+PASS negative control S-norm line heights halved rejected (bound below the exact value)  relative -2.583e-01
+selftest passed in 462.7 s
+rc 0

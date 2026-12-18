@@ -1,0 +1,29 @@
+PASS   S0_text {"failures": [], "md5": "102eaeba528380ac7603eeddbef2c08b"}
+PASS   S1_c {"maxrel": 0.0}
+PASS   S2_T_eq_2sqrtc_Om {"maxrel": 2.444613388248586e-16, "note": "|T| = 2 sqrt(c) Om (87:4562); nX = the evaluator |T|"}
+PASS   S3_weights_seedR {"zlb_maxrel": 5.771787648363121e-16, "zl_maxrel": 2.1377660846443357e-16}
+PASS   S4_weights_box {"points": 200000, "misses": 0}
+FAIL   S5_cover {"volume": 3.906339840577857, "rect": 3.9064272805330984, "tstar": -0.02339317986672543, "points": 20000, "uncovered": 0, "max_boxes_per_point": 1}
+PASS   S6_portb_at_nodes {"nodes": 13320, "nT_in": 1.0, "zfr_up_ge": 1.0, "kap0_up_ge": 1.0, "kap0_margin_dec_median": 0.005490467221524993}
+PASS   S7_port_nodes {"f0_maxrel": 3.327698714038798e-16, "f1_maxrel": 2.1739034912231013e-16, "branch_test_min": 36.519357439521166, "j_maxrel": 4.811213846649277e-16, "note": "f0, f1 consistency (inputs backed out); j-forms with n = min(zb/c, 1)"}
+PASS   S8_m1_cells_ge_eval {"cells": 600, "x_nodes": 15, "per": {"f2o": {"ge": 1.0, "dec_median": 0.000553792197670851, "dec_max": 0.009418593834411492}, "f2i": {"ge": 1.0, "dec_median": 0.0005540755332278615, "dec_max": 0.00941928222807233}, "zfr": {"ge": 1.0, "dec_median": 0.023436769951315925, "dec_max": 0.0661030833864683
+PASS   S9_monotone {"child_minus_parent_max": 0.0, "port_monotone": true}
+PASS   S10_C0_producer {"boxes": 12, "node_box_pairs": 43, "min_margin": 0.03625894817130246, "looseness_median": 1.9740435869108381, "looseness_max": 5.945684425066365, "cpu": 1.4590952150000005, "cpu_per_box": 0.1215912679166667, "C1_over_C0_max": 1.031571616811423, "frame_dev_max": 0.0017848738025083657}
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpg1/code/selftest.py", line 199, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpg1/code/selftest.py", line 182, in main
+    iv2 = M1.M1Provider(base, BT2).cell('f2o', C, ids)
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpg1/code/m1.py", line 186, in cell
+    o = self._forms(C, ids)
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpg1/code/m1.py", line 209, in _forms
+    o = self._forms1(C, ids)
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpg1/code/m1.py", line 272, in _forms1
+    P = FP.fport(kapI, nT, C0I, zbI, cI, Om)
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpg1/code/fport.py", line 107, in fport
+    x._chk()
+    ~~~~~~^^
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpg1/code/fport.py", line 67, in _chk
+    raise ValueError('IV: not a finite nonnegative interval')
+ValueError: IV: not a finite nonnegative interval

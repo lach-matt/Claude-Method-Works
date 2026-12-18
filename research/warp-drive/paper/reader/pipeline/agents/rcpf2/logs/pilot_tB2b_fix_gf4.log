@@ -1,0 +1,31 @@
+2026-12-12T16:58:28Z start (12747 MB available): /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rcpf2/scripts/pilot.sh tB2b /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rcpf2/gf4/wpd.py cpf2 3 0 10.2,7.35,0,16,0.6,11 fix_gf4
+== 2026-12-12T16:58:28Z tB2b wpd 042da6c7 NAME cpf2 MMAX 3 IMAX 0 SPLIT 10.2,7.35,0,16,0.6,11 module c097ac5a65143d1109d0bce12a11d4bf
+config.json before c870dad1
+extra cpf2: 1 chunks written, 81.4 CPU-s
+[vm] ball      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rcpf2/code_fix/eng/ball.py
+[vm] tmk       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rcpf2/code_fix/eng/tmk.py
+[vm] bjet      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rcpf2/code_fix/eng/bjet.py
+[vm] cells     /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rcpf2/code_fix/eng/cells.py
+[vm] cells3    /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rcpf2/code_fix/eng/cells3.py
+[vm] che       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rcpf2/code_fix/eng/che.py
+[vm] letters   /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rcpf2/code_fix/eng/letters.py
+[vm] prodbg    /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rcpf2/code_fix/prodbg.py
+[vm] cpl       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rcpf2/code_fix/cpl.py
+[vm] cpf       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rcpf2/code_fix/cpf.py
+[vm] cpfp      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rcpf2/code_fix/cpfp.py
+[vm] VmHWM 359784 kB, CPU 81.7 s
+addq rc 0
+config.json after f90d4d5d
+gphi element (2,1): not written
+360 chunk files or gphi elements not written: the summary below is over what is written
+case 1A: over 2 leaf cells meeting D^kappa: K3 <= 4048.17 (L 3791.25, threshold 21332.03), k3^psi <= 5.50314, k3^psi(nu) <= 81.4631  [run not finished: partial]
+verify: 0 problems
+[vm] ball      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rcpf2/gf4/code/eng/ball.py
+[vm] VmHWM 38840 kB, CPU 0.2 s
+verify rc 0
+{"run": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rcpf2/runs/tB2b_fix_gf4", "name": "cpf2", "chunks": 1, "cells": 2, "leaves": 2, "interior": 0, "inf_values_interior": 0, "values": 48, "isotony": 0, "split_sub_boxes": {"1": 2}, "wpd": ["042da6c7cdcf7400e995ce37e05b01c0"], "gf_md5": ["1e5294a6cd539fb42718318bf71e1f88"], "problems": [], "nprob": 0, "cpu_per_cell": [40.633762777, 40.633762777, 40.633762777]}
+cpfcheck2 rc 0
+L00/c00100.cpf2.npz n 2 cpu/cell 40.6 interior [0, 0] mhere [3, 3] nsntnx [(1, 1, 1), (1, 1, 1)] wpd 4594118151631.0
+   F_0_0 ['55.0598', '42.3676'] raw ['55.0598', '42.3676'] F_1_0 ['946.2', '693.2'] meta keys ['background', 'chunk_sha256', 'gf_md5', 'module_md5', 'name', 'version']
+JOB cpu_s 82.4 maxrss_kB 359784 rc 0
+2026-12-12T16:59:52Z end rc=0

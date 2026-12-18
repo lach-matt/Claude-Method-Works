@@ -1,0 +1,2 @@
+while ζ_A must vanish near the points where the cones meet the axes. Neither case is treated here, nor are further
+families whose densities avoid the axes. (iii) *Regularity.* The data are smooth and small in C^(m_1); densities that

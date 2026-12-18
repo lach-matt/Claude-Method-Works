@@ -1,0 +1,46 @@
+inverse metric as stated: OK
+det g = -4 Om^4 gam e^{2Ac+2As}: OK
+Ricci computed
+Ric(dv,dv) eq:loc-cone line 1 OK
+Ric(dv,dth) eq:loc-cone line 2 OK
+g(L,L) = 0  g(L,dth) = 0  g(L,dv) = -2*exp(2*w(u, v, theta))
+nabla_L L OK
+nabla_v v OK
+nabla_L v OK
+nabla_v L OK
+nabla_L th OK
+nabla_th L OK
+nabla_v th OK
+nabla_th v OK
+nabla_th th OK
+nabla_L K1 OK
+nabla_K1 L OK
+nabla_v K1 OK
+nabla_K1 v OK
+nabla_th K1 OK
+nabla_K1 th OK
+nabla_K1 K1 OK
+nabla_L K2 OK
+nabla_K2 L OK
+nabla_v K2 OK
+nabla_K2 v OK
+nabla_th K2 OK
+nabla_K2 th OK
+nabla_K2 K2 OK
+nabla_K1 K2 OK
+E(K1K2) = 0 OK
+E(K1L) = 0 OK
+E(K1v) = 0 OK
+E(K1th) = 0 OK
+E(K2L) = 0 OK
+E(K2v) = 0 OK
+E(K2th) = 0 OK
+sqrt|det g| = 2 Om^2 V MISMATCH: -2*exp(k1(u, v, theta) + k2(u, v, theta) + k3(u, v, theta) + 2*w(u, v, theta)) + 2*sqrt(exp(2*k1(u, v, theta) + 2*k2(u, v, theta) + 2*k3(u, v, theta) + 4*w(u, v, theta)))
+box_g formula OK
+E(K1,K1) = -e^{2Ac} box Ac OK
+E(K2,K2) = -e^{2As} box As OK
+E(th,th) OK
+E(L,v) OK
+E(L,th) OK
+E(L,L) OK
+Ric(du,du) on C_in (b=0 there), eq:loc-cone-in OK

@@ -1,0 +1,55 @@
+## 3. What would be needed to draft each candidate
+
+- **S3, the n rule's weight (program only).** lem:tl5-hfj-conv (87:9195–9221) and def:tl5-hfj-constants hold for every
+  continuous 𝔫 with values in [0, 1]; the program's per-point choice is a choice of 𝔫, and only its weight changes
+  (G0V_NW: 0.76 at s1, 0.64 at s2, the i share of S_F). No text. The writer's record should name the weight, as it names
+  0.5 now.
+- **S3′, the n rule without domination (one definition).** The proof of lem:tl5-hfj-conv shows the second inequality of
+  eq:tl5-hfj-conv with (𝔣^o, 𝔣^i) at every point (87:9214–9218), so 𝔣₂^(·,j) may be taken from either pair at any point.
+  The definition (87:9200–9202) would choose by a rule rather than by domination, and the comparison 𝔣₂^(·,j) ≤ 𝔣₂^·
+  (87:9202–9203), with the remark's "for every 𝔫" (87:9102–9105) and thm:tl5-hfj4's last clause, would hold only for the
+  dominated choice. In the program, SL_NWF.
+- **Lemma A (one lemma, three bounds, one constant).**
+  - Text: Lemma A beside lem:tl5-hfxi-couplings (87:10030–10060), with its proof (§1.2: three steps, the counts m′ = 12,
+    7b or |B|, 14). The three family bounds take its form: lem:tl5-hfz-words (a) (87:6667, proof 87:6679–6681),
+    lem:tl5-hfp-words (87:6909, 87:6930) and lem:tl5-hfu-fam (87:7115, 87:7131). The same-level part of α_𝔄 in k₁
+    (87:4486–4487, and α_𝔄^(j,μ) at 87:5641) takes the l² form over Z, which needs ℳ′₀ defined with the Euclidean norm
+    over Z (87:10025–10027).
+  - Program: SL_SCH=2 and SL_K1L2=1 (levelL.py `aAf` at its five call sites and `k1weighted`).
+  - The recursion 𝒜^Ξ itself is unchanged; the lemma splits its diagonal j ℳ′₀ from the rest.
+- **S2, 𝔨_B by the kind of the high factor (a count).** lem:tl5-hfs-products' proof (87:5776–5781) already treats Φ₂ by
+  kind; it would keep 𝔷 for Φ₂ = Ψ_C and take 2 or 1 for the others. That needs 𝔠^♮_n − 𝔠^D_n split by the kind of Φ₂:
+  new sums in lem:tl5-hfs-quadratic (b) and in the program's c2(n, B), which counts by coefficient kind (A: the b₂
+  terms, B: the R terms, C: the b₁b₁ terms, E: the cubic terms), not by Φ₂. Then 𝔓 becomes a sum over the kinds in
+  eq:tl5-hfd-words and in 𝔎^D.
+- **S1, products over the words for every monomial (a new lemma).** The second half of lem:tl5-hfd-words (87:7341–7343)
+  would be replaced by the argument of its first half (87:7345–7359) for each kind of non-type-D monomial: a
+  decomposition of the letters into the subwords of every factor, the expansion terms of ℒ^K D̂h with their own letters,
+  Minkowski over the decompositions, and the high factor in 𝒥_g. Each kind gets its own 𝔠^(·,7), and the comparison
+  𝔠^(·,7) ≤ 7^(n/2) 𝔠^· keeps the theorem's last clause. This is the largest text of the scope: as much as
+  lem:tl5-hfd-words again, and its counts in the program.
+- **The recovery (task 3).** No construction found (§1.3): nothing to draft.
+
+## 4. Obstructions and caveats
+
+- **DZ-FIX.** Every figure here is measured with the present DZ1, ZT, DZ2 and Gram 𝔷, which DZ-FIX is replacing. Exposed:
+  - **S_F's level and S2's ceiling.** 𝔨_B = 𝔷 in S_F is the Gram 𝔷 (zfr = max((nX² + 4DT²)^(1/2), (K_max² + 4DZ1²)^(1/2))),
+    and S2's ceiling (−0.459 / −0.576) is log₁₀ of 𝔷/(1 + 2𝔰_♭) at the peak, so it moves one for one with 𝔷. Through S_F
+    the closing moves, and with it what binds at L4 D_A and every ceiling there (_LF0, _LF5, the S1–S4 prices).
+  - **Lemma A's gains.** DZ1 enters 𝔷 and the coupling rows α_𝔄 (through ℳ′, and 3 max|D̂Z| in k₁); DZ2 enters α_𝔄 and
+    𝔨_rec (𝔷₂^υ). The same-level shares (0.68 / 0.26) and hence the computed gains are DZ-exposed; the factor table of
+    §1.2 is not (it is counts).
+  - **The leads of the recovery entry**, slightly: 𝔨_rec carries 𝔷₁^υ, 𝔷₂^υ (1.6 / 2.3 % of it at D\*), so the leads and the
+    upper figures from them move by about that much.
+
+  Not exposed: K_♯^υ and its ratios (|T|, λ_M and 𝔥 only), the floor argument of §1.3, the counts of Lemma A and the
+  structure of the n rule.
+- **Ceilings are not levers.** b_j → 0, 𝔨_B → 1 + 2𝔰_♭, 𝔨_rec → 0 and S_F → 0 are ceilings: what a lever could reach if it
+  took everything of that kind. S1's and S2's realised fractions are not measured (S2 needs a count the program does not
+  have; S1 is deduced only under the assumption that the other monomials gain as the type-D ones did).
+- **S1 and S2 overlap.** S2's 𝔨_B multiplies S1's word-by-word part; after S1 the part S2 acts on is about 5 % of what it
+  is now, so their ceilings do not add.
+- **The closing response is not linear.** A cut of S_F moves the optimum (x, θ₁, θ₂ and 𝔰_♭ all moved in _LF5 and _LK0),
+  so prices between the measured points (S_F × 1, × 0.5, × 10⁻⁶) are interpolated in log₁₀(S_F + S_M) and labelled deduced.
+- **The one-point measurements.** The term-by-term table and the same-level shares are at K's optimum and at five
+  points; the ceilings are re-optimised runs.

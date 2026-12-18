@@ -1,0 +1,92 @@
+=== python3 kdirL.py selftest  (07:32:06, avail 10864 MB)
+{
+ "monotone": "lambda_max nondecreasing in a11, |b|, a22 (b of either sign)",
+ "neg_mono": "rejected: lambda_min (decreasing in |b|)",
+ "bisection_eq_closed_form": "max rel dev 2.95e-14 over 20000 random inputs",
+ "b_holds": "k_dir^Lambda/k_dir in [0.07313, 0.9994] over 20000 random fields",
+ "wrong_sign_info": "(b) with |T|^-2(1+kap/c) off the diagonal fails at 0 of 20000 fields",
+ "neg_klweight": "tr M^-1 weight violates k_l^Lambda <= k_l at 19991 of 20000 fields (must be > 0)",
+ "neg_a11": "k~_gamma kept in a11 violates (b) at 4128 of 20000 fields (must be > 0)"
+}
+=== exit 0 (07:32:06)
+=== python3 cs3.py  (07:32:06, avail 10843 MB)
+{
+ "monotone": "way 3 (f, h) nondecreasing in its 7 ingredients over 20000 random inputs",
+ "neg_offdiag": "k_(gamma par) without its off-diagonal: rejected at 19945 of 20000 (must be > 0)",
+ "evaluator_lines": "way 3 equals levelM_dz 369-405 (progx.way3, DD2 = d_K^2, L = 0) to 7.8e-15 (f) and 7.8e-15 (h)"
+}
+=== exit 0 (07:32:06)
+=== python3 pi2kap.py  (07:32:06, avail 10843 MB)
+{
+ "selftest_pi2": {
+  "evaluator_pairs": "c0, c1 = levelM_dz 1907 (r = 3) and 2096 (r = 2) with LG = 0, to 4.4e-16",
+  "neg_2r_for_2r2": "first pair with 2 r: rejected at 19555 of 20000",
+  "enclosure": "c0 at random D in [Dlo, Dup] inside its enclosure: 0 misses of 160000 (r = 1..4, both pairs)",
+  "neg_lower_end_as_upper": "the enclosure formed with Dlo for Dup misses 159996 of 160000",
+  "crossing": "c0 of pair 1 < c0 of pair 2 exactly when u > r |D d_gam| (pair 2 has the smaller c1 always)"
+ },
+ "selftest_kap0": {
+  "bound": "kappa_0 <= A |T| + B |DT|, A = (sqrt5 + 1/2) g0^2 = 16.9103611304677, B = 3 + 4.5 sqrt5 = 13.0623058987491: 0 violations in 20000 random fields obeying the three inequalities",
+  "evaluator": "levelM_dz 412 = the definition at the same fields to 0.0e+00",
+  "neg_without_4": "B without the 4 of frak-d <= 4 max|omega|: below the definition at 20000 of 20000 fields at the bound"
+ }
+}
+=== exit 0 (07:32:07)
+=== python3 aleph.py selftest  (07:32:07, avail 10843 MB)
+{
+ "1S": {
+  "addup": "holds (Ball overlap) at n = 0..4, 4000 inputs",
+  "evaluator_contained": "counts, K^D, K^aleph: all 4000 contained; max rel dev of a count 1.28e-15; rel width of K^aleph <= 4.70e-14",
+  "err27": 4.707359860844111e-14,
+  "Kaleph_over_KD": [
+   0.01149328140771965,
+   0.20503532886707543,
+   0.9563330963892644
+  ]
+ },
+ "1A": {
+  "addup": "holds (Ball overlap) at n = 0..4, 4000 inputs",
+  "evaluator_contained": "counts, K^D, K^aleph: all 4000 contained; max rel dev of a count 1.33e-15; rel width of K^aleph <= 4.68e-14",
+  "err27": 6.959020273592083e-14,
+  "Kaleph_over_KD": [
+   0.012343785209782307,
+   0.19352964313775417,
+   0.9653063516999103
+  ]
+ },
+ "2S": {
+  "addup": "holds (Ball overlap) at n = 0..4, 4000 inputs",
+  "evaluator_contained": "counts, K^D, K^aleph: all 4000 contained; max rel dev of a count 1.34e-15; rel width of K^aleph <= 4.67e-14",
+  "err27": 6.68317915367835e-14,
+  "Kaleph_over_KD": [
+   0.013354563400373836,
+   0.17290884203564885,
+   0.9438844978198923
+  ]
+ },
+ "2A": {
+  "addup": "holds (Ball overlap) at n = 0..4, 4000 inputs",
+  "evaluator_contained": "counts, K^D, K^aleph: all 4000 contained; max rel dev of a count 1.44e-15; rel width of K^aleph <= 4.71e-14",
+  "err27": 6.541615370450214e-14,
+  "Kaleph_over_KD": [
+   0.009817580083164053,
+   0.18079009412335517,
+   0.932973404729298
+  ]
+ },
+ "sb0.01": {
+  "addup": "holds (Ball overlap) at n = 0..4, 4000 inputs",
+  "evaluator_contained": "counts, K^D, K^aleph: all 4000 contained; max rel dev of a count 1.33e-15; rel width of K^aleph <= 4.79e-14",
+  "err27": 7.368015928122801e-15,
+  "Kaleph_over_KD": [
+   0.04903395124253372,
+   0.5083447976423802,
+   0.992701949917699
+  ]
+ },
+ "neg_kinds": "c^(o) keeping c^(beta): add-up fails at 8000; beta1 beta1 for (beta1-1)(beta1-1): fails at 16000",
+ "neg_kB": "k_A = k_B = 1e-3 (< 1): K^aleph > K^D at 1609 of 4000 inputs (must be > 0)",
+ "split": "beta1^<= + beta1^> = beta1 - 1 and beta1^> = 0 for b <= a + 2, a, b <= 4"
+}
+=== exit 0 (07:32:24)
+=== queue done

@@ -1,0 +1,12 @@
+15:06:06 start probe1 avail 11408: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/scripts/probe1.py
+['CE0f', 'CE0h', 'FT1', 'FT7', 'FTf', 'FTh', 'Iface', 'Qcover', 'SEL', 'T3', 'W4S', 'Z0', 'b1', 'b1L', 'b1L2', 'b7', 'b7L', 'b7L2', 'bgrid', 'cands', 'cover', 'g1', 'g1lo', 'h', 'inL', 'inP', 'mu', 'mu_up', 'par', 'pstatus', 'rule', 'seed', 'slabs', 'status', 'su', 'su2', 'y0h']
+cover (24921, 3, 2) Iface keys ['Ddg', 'K', 'K_lo', '_bx', 'dg1', 'dg1_lo', 'dgam', 'dgam_lo', 'iR3', 'k0_lo', 'k2j', 'k2p', 'kX', 'kX_lo', 'kdir', 'kdirL', 'rs', 'varpi', 'zp']
+JF 1 pairs B 337626 nk max 11 ni max 5 ni>0 20763
+JF 2 pairs B 672456 nk max 11 ni max 9 ni>0 23385
+JF 4 pairs B 1342522 nk max 11 ni max 17 ni>0 24921
+t2 span quantiles [0.00588104 0.09433455 0.09598004 0.09678741 0.09678741]
+Iface K (per cover cell): finite 24921 min 1.42401 median 1.5189 max 1.70486
+Qcover keys ['BR2', 'D2', 'DU2', 'If', 'If3', 'If3_lo', 'If_lo', 'Ih', 'Ih3', 'Ih3_lo', 'Ih_lo', 'M11', 'M22', 'RXX', 'VQ', 'W3f', 'W3f_lo', 'W3h', 'W3h_lo', 'branchB_f', 'fail', 'iR3', 'k0', 'k2p_valid', 'th3f', 'th3h', 'u0', 'u0c', 'u0k0', 'way3wins_f', 'way3wins_h']
+T3 keys {'FTf3': 14, 'FTh3': 14, 'FT1L': 14, 'FT7L': 14, 'FT1L2': 14, 'FT7L2': 14, 'FTrj': 14, 'FTrP': 14, 'FTrL': 14, 'FTrL2': 14}
+b1L2 [9.32355581e-05 5.06245691e-03 2.60182584e-02] b7L2 [9.84820252e-05 5.38400375e-03 2.75946783e-02]
+TIME cpu_user 0.1 cpu_sys 0.2 wall 1 maxrss_MB 268 rc 0

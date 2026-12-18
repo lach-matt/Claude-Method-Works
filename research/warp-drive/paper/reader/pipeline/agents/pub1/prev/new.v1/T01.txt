@@ -1,0 +1,4 @@
+[[lem:sp-roots]] use the bounds on the offsets that its proof gives. For the index sets as the proofs construct them, Λ
+contains further sums and the elements that the generator 1 + 𝒵 of [[def:iii-i10-1-1]] produces, and (G) holds
+exactly for ε_K < μ_Z ≈ 1.6748·10⁻¹⁷ ([[thm:is-gap]]); on the part of Λ built from the other generators the least
+excess above 3 is μ_G ≈ 1.6416·10⁻¹⁴.

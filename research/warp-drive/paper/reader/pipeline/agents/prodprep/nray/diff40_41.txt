@@ -1,0 +1,5 @@
+field R: 3 differing integers; max |diff| = 16 units of 2^-320 = 7.491e-96 (at row, b, k = (4, 29, 116)); max |G| = 2.329e-04
+field m: 0 differing integers; max |diff| = 0 units of 2^-320 = 0.000e+00 (at row, b, k = None); max |G| = 2.275e-02
+field n: 0 differing integers; max |diff| = 0 units of 2^-320 = 0.000e+00 (at row, b, k = None); max |G| = 1.759e-02
+field W: 0 differing integers; max |diff| = 0 units of 2^-320 = 0.000e+00 (at row, b, k = None); max |G| = 0.000e+00
+rows with differences: 4:1, 7:1, 10:1

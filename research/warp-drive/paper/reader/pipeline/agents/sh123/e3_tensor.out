@@ -1,0 +1,11 @@
+seed on Pi: ||2 Riem.|| on Sym(5): max 5.552; |Riem|_HS max 4.711 (seed check: sqrt(72)/R^4 at min R = 4.711); 2|nabla X|_k/|X| max 3.603; |div X| max 2.18e-15
+   |x|<=1/2  tensor energy: log10 F^2 = 18.87 (r = 0.5, kappa = 1, s1 = 1, s2 = 1; int a_o du = 12.33, int a_i dv = 9.40)
+   all x     tensor energy: log10 F^2 = 18.87 (r = 0.5, kappa = 1, s1 = 1, s2 = 1; int a_o du = 12.33, int a_i dv = 9.40)
+approximant on Pi: ||2 Riem.|| on Sym(5): max 17.374; |Riem|_HS max 17.264 (seed check: sqrt(72)/R^4 at min R = 4.711); 2|nabla X|_k/|X| max 3.603; |div X| max 0.401
+   |x|<=1/2  tensor energy: log10 F^2 = 27.28 (r = 0.5, kappa = 3, s1 = 1, s2 = 3; int a_o du = 20.57, int a_i dv = 10.84)
+   all x     tensor energy: log10 F^2 = 30.70 (r = 0.5, kappa = 3, s1 = 1, s2 = 3; int a_o du = 23.83, int a_i dv = 11.52)
+approximant / seed: ||2 Riem.|| ratio on Pi: max 46.376, median 2.448; at the axes (x = -1+1e-4, 1-1e-4): max 38.636, 46.376
+seed over D = [-10, -1.1] x [1/2, 7/2]: ||2 Riem.|| max 5.674; tensor energy log10 F^2 = 35.80 (int a_o du = 18.96, int a_i dv = 22.25; r = 0.5, kappa = 0.3)
+   seed, v <= 1.6: log10 F^2 = 25.74
+   seed, v <= 2.5: log10 F^2 = 31.18
+   seed, v <= 3.5: log10 F^2 = 35.80

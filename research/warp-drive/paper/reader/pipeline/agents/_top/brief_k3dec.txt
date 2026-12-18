@@ -1,0 +1,63 @@
+You are K3-DEC, an analyst for the reader's edition of the mathematics paper "Five-Dimensional Vaidya Black Holes as
+High-Frequency Limits of Vacuum Spacetimes". Your task prepares a decision the coordinator must take when the jets pass
+p1A writes DONE.json under its present rule (expected about 2026-12-14), before the post-passes start: how K₃ is to be
+settled for case (1, D_A).
+
+Background. The jets pass p1A (S/wpdp/runs/p1A, live; wpd.py 15288c29) builds a cover of outward enclosures and refines a
+leaf only while its k3 exceeds the case's threshold 21,332.03 (rule 'thr', is_hot in wpd.py). The reader of SCOPE-P
+(notes/reviews/R-SCOPE-P.md, M1; the fixed report notes/reports/SCOPE-P.md, §6 and §7.3 tasks 1, 4 and 7) found that
+element (2, 1)'s leaves that are not hot already reach k3 = 6,788.6 at level 0, so the finished store's K₃ is at least
+6,788.6 whatever the seam rows do: 2.47 times the K₃ = 2,749.65 at which the present pins were computed, while RIG-LIE2
+(notes/reports/RIG-LIE2.md) proves K₃ ≥ 3,791 for (1, D_A), so a fall of at least 1.38 times is forced in any case. 𝔰₁
+depends on K₃ and enters ε^♯, η₀^♯ and ϱ^♯ (R-SCOPE-W M2), and by SCOPE-R's slopes keeping K₃ costs about 0.26–0.63
+decades of ϱ (estimated). The two options at DONE.json are: (A) wpd.py's own "retol 0.08" (refine every leaf whose k3
+exceeds 1.08 times the proved floor, cmd_retol and is_hot in wpd.py), extending the post-passes to the new leaves; or
+(B) keep K₃ as the 'thr' rule leaves it and re-choose x (the free parameters) by an evaluator run as SCOPE-R's, accepting
+the loss. There may be intermediate tolerances.
+
+YOUR JOB.
+1. Read K₃ now from every complete chunk of p1A's level 0 (an .npz whose sha256 equals its .sha256; copy them into
+   S/k3dec/ first), all four elements, for case 1A: the distribution of the stored k3 upper ends over leaves that may meet
+   D^κ, by element and by region; the count and CPU of leaves above 1.08 × 3,791, above 1.25 ×, 1.5 ×, 2 ×; where they lie.
+   Check that you reproduce the stored k3 from the stored letters at the run's constants (k3_case in wpd.py), as
+   R-SCOPE-P task 1 asks. If p1A writes level 1 while you work, include it.
+2. Estimate the cost of option (A) and of intermediate tolerances: how many leaves refine at each level, the measured
+   CPU per cell at each level (chunks.log), how fast k3 contracts child against parent (measure it on level 1 if it
+   exists; otherwise from the engine's remainders, saying so), the number of levels to clear, the CPU of the letters and
+   of every post-pass on the new leaves (couplings, L4, cpf2, ax: R-WP-PROV §5 and the post-pass reports give per-cell
+   costs), disk, and calendar on this machine (at most 96 CPU-h a day, less while the reference rerun and S5 hold
+   cores).
+3. Price option (B): the loss in ϱ_t and f at the K₃ that 'thr' leaves, by the evaluator SCOPE-R and PREFLIGHT used
+   (find it in the reports; read only), at the candidate rows of PREFLIGHT's front, and whether the re-pin row S5 will
+   pick still has a margin; say which figures are FLOAT.
+4. Recommend: A, B, or an intermediate tolerance, with the cost and the margin of each, and the exact procedure at
+   DONE.json (R-WP-PROV step 1a: K₃ read only with DONE.json complete and no hot leaf; for retol, wpd's own command, with
+   DONE.json renamed aside by it, and the post-passes extended), including how it interacts with the order of the
+   post-passes (R-WP-GF §8) and with S5's timing.
+
+DELIVER a report at S/reader/reports/K3-DEC.md (each figure labelled PROVED, computed, FLOAT or estimated), your tools
+under S/k3dec/ with md5s, notes in S/k3dec/NOTES.md as you go.
+
+RULES.
+- Working directory /home/user/Claude-Method-Works/research/warp-drive/paper/reader/, branch ccr-af9edcf6-9a60sz.
+  Absolute paths. Scratchpad S = /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad.
+  Work in S/k3dec/ only; write the report to S/reader/reports/.
+- p1A is live. NEVER run wpd.py, worker.sh, wpd_run.sh or any program of the run against S/wpdp/runs/p1A, never take or
+  release a claim there, never touch its STOP file, never write anything under S/wpdp/. You may list its files, read its
+  logs and config, and copy complete chunks into S/k3dec/. Importing wpd.py's functions in your own process to read your
+  copies is allowed. Never touch S/bsolv/s1C_r.
+- Edit no repository file and commit nothing. Never write in the repository root. Do not read method/, drive/,
+  extracted/ or recovered/. Never use the Workflow tool; spawn no subagents. Never push to GitHub. Never run git fetch.
+- Every other agent's directory is read only (S/wpdp/, S/scopep/, S/rscopep/, S/prov_p1A/, S/wpprov2/, S/wpi/, S/rsdata/,
+  S/wpe2/ and the rest). Never signal a process you did not start: never touch the reference rerun (PID 14955,
+  solver_qd_fix), p1A's workers (worker.sh PIDs 11211 and 11213 and their children), or another agent's jobs.
+- Every job: begin with "echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj;", nice 19,
+  OMP_NUM_THREADS=OPENBLAS_NUM_THREADS=MKL_NUM_THREADS=1, PYTHONDONTWRITEBYTECODE=1, one at a time, under 2.5 GB (check
+  VmHWM), started only if "free -m" shows more than 4,000 MB available, background commands with an explicit timeout
+  under 100 minutes, about one CPU-hour in all. Other agents run jobs too: check free memory before each job. Keep your
+  files under 400 MB (the chunks are about 6 MB each).
+- Run "date -u" before writing any time. Refer to the author as they/them. Plain prose, no AI language.
+
+HAND BACK once, when the report is written, with: the K₃ census (largest k3 by element; leaves above each tolerance);
+the cost of each option and its margin; your recommendation and the procedure at DONE.json; what is left open; the
+report's path and md5.

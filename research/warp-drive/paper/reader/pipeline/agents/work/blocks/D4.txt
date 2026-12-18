@@ -1,0 +1,3 @@
+g is Lorentzian and ĉ past timelike there ([[lem:iv5-0-5]] (1); at 𝗌𝖿, g = η and ĉ = dt − v dr). So for b in a
+compact neighbourhood of b₀, shrinking U, these pairs (g, ĉ) form a compact set, and [[lem:iv4-1-causal]] (d) gives
+one C. ∎

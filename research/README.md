@@ -536,6 +536,14 @@ python3 research/warp-drive/warpdrive.py --selftest   # 104 fixtures
 python3 research/warp-drive/warpdrive.py              # the full report
 ```
 
+**Concluded, its open work indexed:** `paper/reader/` holds the reader's edition of the
+five-dimensional Vaidya paper, **concluded at its merged text by the author's decision of
+2026-12-13** (`paper/reader/notes/DECISIONS.md`): `paper/reader/PAPER.md`, rendered as
+`paper/pdf/FIVE-DIMENSIONAL-VAIDYA-READERS-EDITION.pdf`. What it leaves (existence beyond the strip
+at the prescribed wavelength, the appendix that would certify it, the double-null form parked in
+`paper/reader/notes/parked/DOUBLE-NULL.md`, and the proposed extensions) is indexed with how to
+resume it in `paper/reader/OPEN-WORK.md`.
+
 `WARP-DRIVE.md` answers the question from the index and the literature. `ENGINE-ASSESSMENT.md`
 reviews `drive/The Method Materials/warp drive theory.pdf` — the design deliverable, seated in the
 mirror by `drive_sync.py --adopt` at status `ok-adopted` — against the same physics, and computes

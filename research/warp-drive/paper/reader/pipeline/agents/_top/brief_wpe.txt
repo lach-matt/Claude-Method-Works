@@ -1,0 +1,15 @@
+You are WPE, the builder of work package E of SCOPE-R: the rates. SCOPE-R grades this package's risk HIGH: if the per-cell admissibility test fails, the rates (and with them φ, W, the face integrals and every element target) must move, and each 1 % of rate margin costs 0.031–0.059 decades. Your first job is to measure that risk now, in float, before the jets pass exists; your second is to build the proved test. Your directory is S/wpe/.
+
+READ FIRST: notes/reports/SCOPE-R.md §1.1 rows R1–R3 (and T1, T2), §3 (the rates feed φ, which enters W, S_F, S_M, ε and every element target; "the rates must be fixed before any aggregate is final"), §5 row E; S/rig5w/RIG-S3.md and RIG-S3-A2.md (rows R1, R2; phi.py and rigio.lp_rates_tilt: φ exact rational and outward-rounded for PL rates); the text: def:tl5-hf-rates (old 3875), lem:tl5-hf-allocation (old 3891), eq:tl5-hf-bn (old 4265), def:tl5-hfxi-terms (old 10008), lem:tl5-hfxi-couplings (old 10030), lem:tl5-hfxi-rates (old 10193), and lem:tl5-hfxi-choices; the evaluator S/comb27/levelM_dz.py (its LP rates/(1 − t), on u not τ: A-APPC4 1.2, notes/reports/A-APPC4.md if present, else proofs/P-APPC2.md's notes) and COMB27's records.
+
+DO:
+1. Transcribe the admissibility condition for (𝔅_N, E_o^N, E_i^N) completely: 𝔅_N through ℭ^Ξ (ℳ_(m,ϰ), ℱ_(m,ϰ), ℋ_m), Ē_o and Ē_i, the PSD condition or the allocation, and exactly which coupling norms enter at which point, with line numbers in the current chapter.
+2. Find out whether those couplings exist anywhere in code, even as floats (SCOPE-R says R2 is in no code). If not, build them as FLOATS at the evaluator's nodes from the existing jets code (S/rig4l2 has the order-five jets the letters use; S/rig5w has che, cells, bjet, lf3), labelled FLOAT, and say how far that float is from a bound.
+3. Measure, in float, the admissibility margin of the evaluator's rates at every node in all four cases: the least eigenvalue (or the allocation's slack) per node, where it is smallest, and how much the rates would have to move to restore a 1 % margin. Report the node λ_max figures SCOPE-R quotes (0.9995 / 0.998, RIG-S1) against yours.
+4. Build R1: the rates as exact piecewise-linear functions of (τ₁, τ₂) (Fractions), as the text defines them, in place of the evaluator's rates on u; measure in float (through the evaluator, patched in a copy) how far f and ϱ move when φ is formed from the τ-rates, in all four cases.
+5. Build R2 as the proved test: per cell, with coupling enclosures from the provider interface (notes/reports/SLAB-G.md §2.4, S/slabg/provider.py with R-SLAB-G's fixes in S/rslabg/code_fix/), an interval Cholesky or the allocation's test, refining failing cells; with the FLOAT stub it must reproduce step 3's node margins.
+6. Say what WP-D must hand over for R2 (names, shapes, per cell).
+
+SELFTESTS with negative controls (a matrix known not PSD must fail; a planted rate violation must be caught). COSTS per case.
+
+Report name: WPE. In the summary, give the risk plainly: does the rate test pass in float with what margin, and what would it cost the targets if it does not.

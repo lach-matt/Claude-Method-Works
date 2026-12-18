@@ -1,0 +1,18 @@
+Fast (`deep = 2`) against full (`deep` off), both under `r4`, at the three validation cells, case μ, k ≤ 4, from PHI-F's
+JSONs (I recomputed every ratio; PHI-F's `fastfull.py` run on a copy prints the same table):
+
+| cell | fast / full, 𝒢^Φ max, k0..k4 | fast / full, 𝒢^Φ_(k), k0..k4 |
+|---|---|---|
+| u1 vc (S1(2,1), 10⁻⁶) | 1 / 1 / 1.000018 / 1.000051 / 1.000148 | 1 / 1 / 1.000301 / 1.000906 / 1.001952 |
+| u2 vc (S2(1,0), 3 × 10⁻⁶) | 1 / 1 / 1.000189 / 1.000387 / 1.000593 | 1 / 1 / 1.000279 / 1.000901 / 1.002072 |
+| b2 vc = d00 (S2(0,1), chart B) | 1 / 1 / 1.000798 / 1.001845 / 1.003033 | 1 / 1 / 1.001516 / 1.005339 / 1.013074 |
+
+So the loosening is at most 0.30 % on 𝒢^Φ max and 1.31 % on 𝒢^Φ_(k), both at b2, k4, as the report says, and k0 and k1
+are bitwise equal in all three (the corollary: at k ≤ 1 no Ball word enters). I reran b2 both ways
+(`out/J6_b2vc_fast.json`, `J7_b2vc_full.json`): both are bitwise equal to PHI-F's at every k for both numbers. They cost
+32.9 and 123.5 CPU-s today (stage 1's word pass 10.4 against 99.0 CPU-s, stage 2 17.2 against 18.8), against PHI-F's
+58.6 and 216.9 on 2026-12-06: the ratio, ×3.7, is the same on both days, and the absolute cost fell by ×0.56. Peak
+memory 951 and 948 MB. The u1 and u2 "full" figures are the adopted copy's values (PHI-C's `val_s1`, which R-PHI-C
+reproduced, and `val_r2`, which PHI-F's code reproduces bitwise under the old settings, §1); stage2r and `PHIC_ADY` change
+nothing beyond the last place there (§3, Remark 3), so the ratio isolates the Ball words. Fast ≥ full at every k, which
+the lemma does not require. No 2⁻⁴ cell was compared, as the report says.

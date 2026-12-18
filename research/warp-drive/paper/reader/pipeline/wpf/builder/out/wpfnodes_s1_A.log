@@ -1,0 +1,21 @@
+C_(E,0)(y)^2 in [1.452883874713e-04, 1.452886536785e-04], C_(E,0)(y^h)^2 in [2.297315987662e-04, 2.297318724734e-04] (y0 = 1.000000e+10, y1 = 1.000000e+05, y0h = 1.000000e+08); 0s
+cover: 16384 cells, jets + tier2 + terms 212s; If max 0.07194, Ih max 0.07194; branch B (f) on 100.0% of cells; u0 (upper) min/median/max 1.12/1.62/2.07
+face tables: 169 candidate forms x (f, h), 256 slabs x 128 thresholds, 27s; 11 forms selected
+  refine 0: 16384 cells, 2 hot pieces, 5 hot cells, best piece bound exp(4.2542); 1s
+  refine 1: 16419 cells, 2 hot pieces, 5 hot cells, best piece bound exp(4.2284); 5s
+  refine 2: 16454 cells, 2 hot pieces, 44 hot cells, best piece bound exp(4.2071); 8s
+  refine 3: 16746 cells, 2 hot pieces, 171 hot cells, best piece bound exp(4.1872); 17s
+  refine 4: 17889 cells, 2 hot pieces, 1032 hot cells, best piece bound exp(4.1743); 34s
+  refine 5: 24921 cells, 2 hot pieces, 6095 hot cells, best piece bound exp(4.1707); 139s
+  refined face tables: 24921 cover cells, 141s
+Pi face tables (C_1^Pi n = 1 and Gamma at u0): 24921 cover cells, s_u = 2, 392s; status FLOAT
+EntryAleph built: 24921 cover cells, 782s wall
+ported tables: 11 forms, s_u 2 (k_dir) / 2 (k_dir^Lambda in the u1 rule), Sigma^Pi proved on 100.0% (k_dir) / 100.0% (k_dir^Lambda) of 24921 cover cells; 12s
+node stage: 12150 of 13320 nodes provably inside D^kappa, 1000 sampled (seed 11)
+  node batch 0-200 done, cpu 0s, VmHWM 427 MB
+  node batch 200-400 done, cpu 0s, VmHWM 427 MB
+  node batch 400-600 done, cpu 0s, VmHWM 427 MB
+  node batch 600-800 done, cpu 1s, VmHWM 427 MB
+  node batch 800-1000 done, cpu 1s, VmHWM 427 MB
+node stage: {"nodes_inside": 12150, "nodes": 1000, "cpu_s": 0.7323604860000046, "CSf3/x_CSfm": {"n": 1000, "infinite": 0, "l10_min": -1.1849025229477979, "l10_med": -1.0709717454167267, "l10_max": -0.8037166738614102, "above_1": 0.0}, "CSh3/x_CShm": {"n": 1000, "infinite": 0, "l10_min": -1.1098033606358484, "l10_med": -0.9387318648298721, "l10_max": -0.827373903199023, "above_1": 0.0}, "CP0_txt/x_CP0v": {"n": 1000, "infinite": 0, "l10_min": -1.1181430338503757, "l10_med": -0.9470715380443993, "l10_max": -0.8357135764135503, "above_1": 0.0}, "C1L2/x_C1": {"n": 1000, "infinite": 0, "l10_min": -1.3059795629200368, "l10_med": -1.1774452944702043, "l10_max": -0.823369091711326, "above_1": 0.0}, "krec_Pi1L2/x_krec": {"n": 1000, "infinite": 0, "l10_min": -1.2955774533058133, "l10_med": -1.1732181037944995, "l10_max": -0.8200815436459391, "above_1": 0.0}, "entry_txtPi1L2/x_CP": {"n": 1000, "infinite": 0, "l10_min": -1.2663153729446568, "l10_med": -0.9542111668552504, "l10_max": -0.8200815436459389, "above_1": 0.0}, "entry_Pi1L2/x_CP": {"n": 1000, "infinite": 0, "l10_min": -1.2662648333212245, "l10_med": -0.9541606272318179, "l10_max": -0.8200310040225065, "above_1": 0.0}, "evaluator_CP0_vs_T_CP0S*max(G1X*CShm,CSfm)": {"l10_min": 0.0, "l10_max": 0.0, "T_CP0S": 1.0, "G1X": 1.02, "g1_text": 1.0006000000000002}}
+DONE (1, A) cpu 146s wall 798s VmHWM 427 MB

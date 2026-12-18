@@ -1,0 +1,5 @@
+Text that opens a paragraph and goes on,
+- a wrapped line starting with a dash,
+3. a wrapped line starting with a number and a full stop,
+and a line naming lint.py in the text.
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx

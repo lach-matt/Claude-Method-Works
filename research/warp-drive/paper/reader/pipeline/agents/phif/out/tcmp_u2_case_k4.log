@@ -1,0 +1,8 @@
+{"side": "A", "cpu_t": 63.16180692299999, "cpu_r": 29.028148361000007, "prep_t": 33.361254131000045, "prep_r": 12.83259391499999, "box_t": 20.378810078000015, "box_r": 9.990825034999972, "X_t": 7.665465632, "X_r": 5.221284753000006}
+  k1 NB 20 NL 6 max rel |r-t|/t: GJ 0 Gmax 0 Gw 0 | Gmax_t 133.773 Gw_t 174.364
+  k2 NB 42 NL 26 max rel |r-t|/t: GJ 1.57e-16 Gmax 0 Gw 0 | Gmax_t 267.741 Gw_t 538.735
+  k3 NB 72 NL 68 max rel |r-t|/t: GJ 2.13e-16 Gmax 0 Gw 0 | Gmax_t 546.185 Gw_t 1656.84
+  k4 NB 110 NL 140 max rel |r-t|/t: GJ 2.2e-16 Gmax 0 Gw 0 | Gmax_t 1094.18 Gw_t 5173.75
+done 603.5870838165283
+RUSAGE cpu 128.2 s wall 604.7 s maxrss 1164 MB
+EXIT 0 after 605 s

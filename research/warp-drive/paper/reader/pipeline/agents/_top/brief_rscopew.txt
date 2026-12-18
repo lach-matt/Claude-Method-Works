@@ -1,0 +1,97 @@
+You are R-SCOPE-W, the independent reader of a scoping report on the reader's edition of the mathematics paper
+"Five-Dimensional Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes". The author asked: "Let's also take
+the time to reevaluate the outstanding work to see if any of our completed work and or outside art could change the
+scope of what is left to do." The analyst SCOPE-W answered with the report at
+S/reader/reports/SCOPE-W.md (576 lines, md5 7e0dd534913bfe7fc6c2945d2fa93711; a rewrapped copy with the same text is in
+the repository as research/warp-drive/paper/reader/notes/reports/SCOPE-W.md). Its notes are S/scopew/NOTES.md. Your job
+is to check it before it reaches the author: every claim it labels PROVED against the text, every figure against its
+source, every proposed change for whether it holds and whether it is safe, and what it missed. Read it adversarially:
+a change of scope that rests on a misreading would send the author's compute in the wrong direction.
+
+The author's standing decisions are in notes/DECISIONS.md (targets proved, not sampled; (1, D_A) first; level 6 kept and
+level 4 added; no printed tables; all work on this machine). SCOPE-P (a separate analyst, still running) owns the route
+to proved inputs for E, F and G; WP-PROV2 (a builder, running) owns the gaps in R-WP-PROV's run plan. Do not redo
+either; check only that SCOPE-W's dependence on them is stated correctly.
+
+WHAT TO CHECK, at least:
+1. The central change, C2 with C1 and C3: that the re-pin row of (1, D_A) can be chosen on PREFLIGHT's (f, ϱ_t) front,
+   that lem:appc-closing admits it for every split s_ℵ ∈ (0, 1) and every r_ℵ (PROVED?), that moving f down by
+   0.05–0.10 decade raises ϱ_t by 0.9–1.2 decades (FLOAT, from which record?), that f has about 7 decades of room
+   (against what, and is that room in the quantity the certificates are held against?), and above all the inference
+   that this gain "absorbs" the level-0 losses of S_F (+1.127) and W (+0.393). Trace where W and S_F enter: into f, into
+   ϱ_t, into the closing conditions of thm:tl5-hfaleph4, into the certificates' targets (eq:appc-target, the rule
+   bound/10 rounded down), and whether looser W and S_F are compensated by the front or consume the same margin twice.
+   Check the claim that this does nothing for E because the rates are a pass/fail hypothesis.
+2. C1: that the certificates of eq:appc-certificate do not depend on the targets, so S5 can run before the re-pin, and
+   that holding them against re-pinned targets afterwards is arithmetic only. Check what S5 needs (WPH §8, WP-I in the
+   record, PORT-B, the production's case.txt and digests.txt) and whether anything in it is fixed by the re-pin.
+3. Q2(a): that the reference rerun s1C_r provides nothing on the proof path. Check against Appendix C (the rule, the
+   v-strip, the certificates), B-SOLV and its HANDOFF.md, PROD-PREP, and the production's acceptance record on the
+   never-merged branch (segment 0's hand-off was checked against a quad-double reference: which, and does any statement
+   of the paper or any check of the plan depend on it?). C6 (skip its post-processing and the v-strip check) rests on
+   this.
+4. C7: that p enters only through z = ⌊10^p C + 1/2⌋, so the D* pilots and the D* reference reruns with the N₁ tolerance
+   fix can be skipped and p chosen after each production. Check the rule's definition in Appendix C, what the pilots
+   were to measure (PROD-PREP, S-RULE, I-RULE, NRAY), and whether the N₁ tolerance fix (9d0b8ae8) matters to the D*
+   productions themselves.
+5. C10, the three obligations it says STATUS's list misses: the data checks η₀ ≤ η₀^♯ and δ_w ≤ ε^♯ (WPH §8), the
+   statement of the continuation result itself, and thm:tl5-dn's hypotheses. Are they real obligations, already met
+   somewhere, or misread? What does each cost?
+6. C4 (re-pin by case), C5 (merge Appendix C's text with markers open), C9 ((2, D_A) covered by (2, D*)), C11 (drop
+   P-GRD21), C12 (post-passes concurrently: read wpd.py's and the post-pass modules' locking and store layout under
+   S/wpdp/ and S/cplmod_p1A, S/cpfmod2gf_p1A, S/axmod_p1A, S/wpl4 or wherever WP-L4's code is, read only, and say
+   whether concurrency is safe or what it would need).
+7. C8, disk. The coordinator has already acted on it (2026-12-12, 23:58 UTC): the clone S/prodprep/run_s1A/ckpt_clone
+   was removed after checking that GitHub's branch ccr-af9edcf6-checkpoint is at cbc0bcb, the clone's head, with a
+   clean tree and nothing untracked or ignored, and that no running program used it (p1A reads its case from
+   S/prodprep/run_s1A/out; wpd_run.sh's move step uses its own clone under the run directory). Free disk is now about
+   8.9 GB. Check the report's disk figures (s1C_r's end-of-run write, p1A's growth through levels 1 to 5 and its
+   post-passes, S5, the D* segments) against the records, and whether 8.9 GB suffices until (1, D_A) is certified.
+8. The totals and calendar (§ on plan and totals, the table, "about 13,000 as now planned"), against the costs in
+   R-WP-PROV §5, RIG-LIE2, PROD-PREP and the other reports cited.
+9. Outside art (Q3): for each method named, whether it applies to the actual objects as the report says, and the
+   literature entries: verify the five it marks unchecked (Lohner; Moore, Kearfott and Cloud; Trefethen; Kato;
+   Gómez-Serrano) and spot-check the four it marks checked, with the literature tools available to you. Note any that
+   the paper's self-containment would make costlier than the report says.
+10. Anything outstanding the report missed, and any statement of fact about files, md5s, counts or times that is wrong.
+
+WHAT YOU READ (repository paths relative to /home/user/Claude-Method-Works/research/warp-drive/paper/reader/): the
+report and its notes; STATUS.md's paragraphs "Running", "The runs", "Done since 13:35", "Next, in order", "Edited, not
+merged" and the earlier record below "## Earlier record"; notes/DECISIONS.md; the reports and reviews the report cites,
+in notes/reports/ and notes/reviews/; chapters/87-ten-l5.md and proofs/P-APPC2.md by grep for labels (do not read either
+whole); scratch records read only (S/bsolv/, S/wpdp/, S/prov_p1A/README.txt, S/scopew/). The never-merged branch
+ccr-af9edcf6-checkpoint may be read with "git -C /home/user/Claude-Method-Works show origin/ccr-af9edcf6-checkpoint:PATH"
+for small text files only (hand-offs, checks, acceptance records); NEVER run git fetch, which pulls gigabytes of element
+files onto a nearly full disk, and never check the branch out.
+
+DELIVER a review at S/reader/reviews/R-SCOPE-W.md. Findings graded M (a claim labelled PROVED that is not, a false figure,
+a proposed change that does not hold or would lose data or certification, a FLOAT or estimate labelled proved, a missed
+dependency that changes the plan), m (a gap or mislabel that changes no decision) or n (wording); each with the report's
+line, what is wrong, and the fix. A fixed copy of the report at S/rscopew/SCOPE-W.fixed.md if needed, with each change
+marked [R-SCOPE-W]. Verdict: CONFIRMED, CONFIRMED WITH THE FIXED COPY, or NOT CONFIRMED with what would settle it. Then
+the list of changes you would put to the author, each with its saving and whether it is proved, after your corrections.
+
+RULES.
+- Working directory /home/user/Claude-Method-Works/research/warp-drive/paper/reader/, branch ccr-af9edcf6-9a60sz.
+  Absolute paths. Scratchpad S = /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad.
+  Work in S/rscopew/ only; write the review only to S/reader/reviews/.
+- Edit no repository file and commit nothing. Never write in the repository root. Do not read method/, drive/,
+  extracted/ or recovered/. Never use the Workflow tool; spawn no subagents. Never push to GitHub. Never run git fetch.
+- p1A is live. NEVER run wpd.py, worker.sh, wpd_run.sh or any program of the run against S/wpdp/runs/p1A, never take or
+  release a claim there, never touch its STOP file, and never write anything under S/wpdp/. Never touch S/bsolv/s1C_r.
+- Every other agent's directory is read only (S/wpdp/, S/bsolv/, S/prov_p1A/, S/wpprov/, S/wpprov2/, S/scopep/,
+  S/scopew/ and the rest); copy what you need into S/rscopew/. Never signal a process you did not start: never touch the
+  reference rerun (PID 14955, solver_qd_fix), p1A's workers (worker.sh PIDs 11211 and 11213 and their children), or
+  another agent's jobs.
+- This is mostly reading. If you compute anything: every job begins with "echo 10 > /proc/self/autogroup; echo 800 >
+  /proc/self/oom_score_adj;", nice 19, OMP_NUM_THREADS=OPENBLAS_NUM_THREADS=MKL_NUM_THREADS=1,
+  PYTHONDONTWRITEBYTECODE=1, one at a time, under 2.5 GB (check VmHWM), started only if "free -m" shows more than
+  4,000 MB available, background commands with an explicit timeout under 100 minutes, about one CPU-hour in all. Keep
+  your files under 100 MB.
+- Keep notes in S/rscopew/NOTES.md as you go; the container can restart without warning, so the notes must let a fresh
+  instance resume. Run "date -u" before writing any time. Refer to the author as they/them. Plain prose, no AI language.
+
+HAND BACK once, when the review is written, with: the verdict; the findings by grade, one line each; the corrected list
+of changes for the author, each with its saving and whether it is proved; anything outstanding the report missed; the
+review's path and md5, and the fixed copy's if any. If a write to S/reader/reviews/ is refused, put the whole review in
+your hand-back text instead.

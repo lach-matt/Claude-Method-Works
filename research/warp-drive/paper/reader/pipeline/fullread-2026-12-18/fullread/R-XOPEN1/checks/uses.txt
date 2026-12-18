@@ -1,0 +1,52 @@
+# citations of thm:iv3-2-1 / lem:iv3-1-1 (file:line)
+46-s27-nonlinear.md:369
+46-s27-nonlinear.md:382
+46-s27-nonlinear.md:659
+46-s27-nonlinear.md:661
+46-s27-nonlinear.md:662
+46-s27-nonlinear.md:663
+46-s27-nonlinear.md:669
+46-s27-nonlinear.md:744
+46-s27-nonlinear.md:746
+46-s27-nonlinear.md:772
+46-s27-nonlinear.md:806
+46-s27-nonlinear.md:830
+46-s27-nonlinear.md:843
+46-s27-nonlinear.md:845
+46-s27-nonlinear.md:851
+46-s27-nonlinear.md:853
+46-s27-nonlinear.md:867
+46-s27-nonlinear.md:870
+46-s27-nonlinear.md:1222
+46-s27-nonlinear.md:1224
+46-s27-nonlinear.md:1230
+48-s29-linear-stability.md:13
+48-s29-linear-stability.md:184
+48-s29-linear-stability.md:189
+48-s29-linear-stability.md:209
+48-s29-linear-stability.md:219
+48-s29-linear-stability.md:437
+48-s29-linear-stability.md:466
+65-harmonic-structure.md:856
+65-harmonic-structure.md:880
+65-harmonic-structure.md:882
+71-explicit-constants.md:5538
+71-explicit-constants.md:5606
+# front matter, 03-theorems, 90-scope
+00-front.md:0
+03-theorems.md:0
+90-scope.md:0
+# c_ext, c_♮, r_ext, R_9 outside 46
+48-s29-linear-stability.md:61
+65-harmonic-structure.md:843
+65-harmonic-structure.md:883
+71-explicit-constants.md:5492
+71-explicit-constants.md:5498
+71-explicit-constants.md:5499
+71-explicit-constants.md:5564
+71-explicit-constants.md:5652
+# python code-point length of the lines XOPEN-1..4 write
+XOPEN-1 114 ['[', 'Ω', 'd', 's']
+XOPEN-2 117 ['S', 'e', '[']
+XOPEN-3 61 []
+XOPEN-4 116 ['p', 'ρ', 'Ω', 'Ω', 'e', 'c', 'c', '[']

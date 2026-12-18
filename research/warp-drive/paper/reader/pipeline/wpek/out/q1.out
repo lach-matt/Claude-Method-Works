@@ -1,0 +1,5 @@
+12-11 13:50:27 cand_1A_c rc 0 cpu_s 39.3 wall 110 VmHWM_MB 1074 maxrss_children_MB 1074
+12-11 13:51:27 an7_1A_VL4 rc 0 cpu_s 19.2 wall 60 VmHWM_MB 265 maxrss_children_MB 265
+12-11 13:52:28 an7_1A_VL4~kc rc 0 cpu_s 19.3 wall 61 VmHWM_MB 262 maxrss_children_MB 262
+12-11 13:53:12 an7_1A_VL4@1.01 rc 0 cpu_s 18.5 wall 43 VmHWM_MB 265 maxrss_children_MB 265
+12-11 13:54:06 an7_1A_VL4+ch0.05 rc 0 cpu_s 18.8 wall 53 VmHWM_MB 265 maxrss_children_MB 265

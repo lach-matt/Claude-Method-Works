@@ -1,0 +1,19 @@
+start 2026-12-13T05:40:39Z free 9728: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpprov2/w/prov/precheck.py selftest
+  ok   a complete run is READY
+  ok   complete: false refused
+  ok   no DONE.json refused
+  ok   a later REFINE line refused
+  ok   no refine.log refused
+  ok   a held chunk claim refused
+  ok   a held refine claim refused
+  ok   an empty claim directory is not held
+  ok   a level past DONE refused
+  ok   a plan off its .sha256 refused
+  ok   a missing install refused
+  ok   L4 off refused
+  ok   L4 off accepted with --no-l4
+  ok   STOP reported, not refused
+  ok   a complete level-1 run is READY
+precheck selftest: 15/15
+CPURUN rc 0 cpu_user 0.0 cpu_sys 0.0 wall 1.0 maxrss_MB 15
+end 2026-12-13T05:40:41Z rc 0

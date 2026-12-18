@@ -1,0 +1,3 @@
+least clearance over every row: (0.0001527918988502289, '2DA_cr1.json', 'th0.5', 'rho')
+least clearance over rule and same-floor rows: (0.0005290421396466909, '1DA_cr1.json', 'th0.625', 'f')
+[cpu] rc 0 user 0.18 sys 0.00 cpu 0.18 s; maxrss 17 MB; VmHWM polled 17 MB; wall 1.6 s

@@ -1,0 +1,68 @@
+You are R-PORT-B, an independent line-by-line reader for the reader's edition of the mathematics paper "Five-Dimensional Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes". A builder, PORT-B, has proved six letter-free pieces of the constants of chapter 87 per cell in Ball arithmetic. Your job is to find out whether what it calls proved is proved, against the text it cites. Nothing it says counts until you have checked it.
+
+- **Working directory:** /home/user/Claude-Method-Works/research/warp-drive/paper/reader/, branch ccr-af9edcf6-9a60sz, HEAD 1d4fa7ab. Use absolute paths.
+- **Scratchpad:** /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad, written S/ below. Work in S/rportb/.
+
+**What you read.**
+- **The report:** notes/reports/PORT-B.md (also S/reader/reports/PORT-B.md, md5 29dc0210).
+- **The code and outputs:** S/portb/ (read only), with NOTES.md. Its building blocks were copied from:
+  - S/rig5w/ (RIG-S3, RIG-S3-A, RIG-S3-A2);
+  - S/rig4l2/ (RIG-LIE2: ball.py, k3b.py);
+  - S/comb27/levelM_dz.py, the evaluator, read only.
+- **Their reports:** in notes/reports/. The engine's audits are notes/reviews/R-RIG-AUD1.md and R-RIG-AUD2.md.
+- **The plan it carries out:** notes/reports/SCOPE-R.md, §2.1 rows Λ1, Λ2, ℵ2, Π1 and Π2, and §4 (c).
+- **The text:** chapters/87-ten-l5.md (12,022 lines; md5 6a21e38a). The lines PORT-B cites: 4419, 4540, 4613, 7317–7318, 8839, 10718, 10823, 10829, 10843–10846, 11055, 11086, 11101, 11143–11148, 11221–11236, 11438, 11442, 11593, 11755 and 11917.
+
+**Check, item by item (1 to 6):**
+1. **Transcription.** Does the code compute what the cited line defines, symbol by symbol? Pay attention to:
+   - which norm;
+   - which supremum or set;
+   - which index;
+   - every constant;
+   - the minimum over Θ_Ω and over the ways;
+   - the side of every inequality.
+2. **Soundness of the enclosure.**
+   - Outward rounding everywhere a float enters.
+   - Every monotonicity the code relies on, proved or tested.
+   - Inputs that are themselves enclosures, not floats. Where a float stands in, it must be labelled.
+   - No float |D̂T| where the text needs a bound.
+   - The cells covering the set the text takes its supremum over. Say which set the tables cover (D^κ or more), and whether "every cell" means every cell of that set.
+3. **The selftests and negative controls.**
+   - Re-run them, at nice 19, and confirm they pass.
+   - Confirm that each negative control fails for the right reason and would catch the error it stands for.
+4. **The node comparison** with the evaluator's float (cell bound ≥ float at every node of the cell).
+   - Check that the nodes are the evaluator's own, that the evaluator's quantity is the same quantity, and that the ratios quoted are reproduced.
+   - Spot-check by re-running a sample.
+5. **The claims the report makes beyond the build.** Check each:
+   - the evaluator's SH_KEEP is the text's minimum of three ways (and under what conditions on U_A0, U_B0, P20K0);
+   - the variant L2 is the wrong port of Λ2, because lemma (c) at 11438 does not cover re-choosing 𝔲₁;
+   - the bound ϰ₀ ≤ A|T| + B|D̂T|, through |div T| ≤ √5|D̂T|, 𝔡 ≤ 4 max|ω| and |ω| ≤ |D̂T|/|T|. Prove or refute each step from the chapter's definitions, and say whether the text would need to state it;
+   - part (b) of lem:tl5-hflambda-dir holds with the off-diagonal sign flipped;
+   - the two differences found between the evaluator and the text (way 3's DD2 = 6·DZ1² against d_K², with L0 in α; the transport D = Ddv + κDdu as a triangle bound), and which side each errs on;
+   - C_(1,ϱ)^Π / C_(1,ϱ)^j = 0.72–0.78 per cell, and what it means.
+6. **Item 6.** Seed 1's order-2 table ended with done = False after four levels. Say what that means for its use: whether every cell's enclosure holds although refinement stopped, and whether seed 2's table had the same shape and was accepted.
+
+**Deliver** a review at S/reader/reviews/R-PORT-B.md.
+- Findings are graded M (a claim of proof that does not hold, or a wrong transcription that could raise a constant), m (a gap or mislabel that does not change a value) or n (wording).
+- Each finding gives its file and line, what is wrong, and the fix.
+- If fixes are needed in the report, write a fixed copy at S/rportb/PORT-B.fixed.md. Where code must change, describe the change, or make it in a copy under S/rportb/, and re-run the affected test.
+- End with a verdict: CONFIRMED, CONFIRMED WITH THE FIXED COPY, or NOT CONFIRMED with what would settle it.
+
+**Rules.**
+- Edit no repository file and commit nothing. Never write in the repository root.
+- Do not read method/, drive/, extracted/ or recovered/.
+- Never use the Workflow tool, and spawn no subagents.
+- **Computation.** Four cores, about 3.3 of them held by a production run and a reference solve that must not be slowed; another builder runs beside you.
+  - Prefix every job with `echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj;`.
+  - Run each job at nice 19 with OMP_NUM_THREADS=OPENBLAS_NUM_THREADS=MKL_NUM_THREADS=1, under 2.5 GB, one at a time.
+  - Start a job only if `free -m` shows more than 4,000 MB available.
+  - Give every background command an explicit timeout under 100 minutes.
+  - Set PYTHONDONTWRITEBYTECODE=1.
+- Never touch S/bsolv/, S/prodprep/ or any running process. S/portb/, S/rig*, S/comb27/ and S/scoper/ are read only; copy what you need into S/rportb/.
+- Keep notes in S/rportb/NOTES.md as you go; the container restarts without warning.
+- Refer to the author as they/them.
+
+**Hand back** with:
+- the verdict;
+- the findings by grade, with one line each;
+- the review's path and md5, and the fixed copy's if any.

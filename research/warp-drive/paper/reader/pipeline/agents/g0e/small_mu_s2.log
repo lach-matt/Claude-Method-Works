@@ -1,0 +1,10 @@
+[s2] geometry, extras, growth 36 s
+[s2] cached rates: 172
+[s2] u* -1.10 N 6 mu 3e-07 (LP): log F2 12.53 | nat: Mw 35.1 (SF 34.1 SM -) f -69.4 rho -70.5 eta -32.9 s1 2e-17 | natint: Mw 29.2 (SF 28.1 SM -) f -63.6 rho -64.7 eta -27.0 s1 2e-17 | G0b-type 19.6 f -26.0
+[s2] u* -1.10 N 6 mu 1e-07 (LP): log F2 12.30 | nat: Mw 35.7 (SF 34.6 SM -) f -70.8 rho -71.8 eta -32.9 s1 2e-17 | natint: Mw 29.7 (SF 28.7 SM -) f -65.0 rho -66.1 eta -27.0 s1 2e-17 | G0b-type 20.2 f -26.7
+[s2] u* -1.10 N 4 mu 3e-07 (LP): log F2 12.06 | nat: Mw 40.7 (SF 32.0 SM 39.7) f -51.3 rho -51.9 eta -42.0 s1 1e-11 | natint: Mw 31.3 (SF 26.0 SM 30.2) f -45.0 rho -45.6 eta -32.1 s1 1e-11 | G0b-type 18.8 f -24.4
+[s2] u* -1.10 N 4 mu 1e-07 (LP): log F2 11.92 | nat: Mw 41.2 (SF 32.6 SM 40.2) f -52.1 rho -52.8 eta -42.6 s1 1e-11 | natint: Mw 31.7 (SF 26.6 SM 30.7) f -45.9 rho -46.5 eta -32.7 s1 1e-11 | G0b-type 19.4 f -25.0
+[s2] u* -2.00 N 6 mu 3e-07 (LP): log F2 6.50 | nat: Mw 32.3 (SF 31.3 SM -) f -60.1 rho -61.5 eta -30.9 s1 1e-13 | natint: Mw 25.9 (SF 24.9 SM -) f -54.7 rho -56.0 eta -24.6 s1 1e-13 | G0b-type 17.2 f -23.2
+[s2] u* -2.00 N 6 mu 1e-07 (LP): log F2 6.43 | nat: Mw 33.0 (SF 31.9 SM -) f -61.5 rho -62.8 eta -31.6 s1 1e-13 | natint: Mw 26.6 (SF 25.6 SM -) f -56.1 rho -57.4 eta -25.3 s1 1e-13 | G0b-type 17.9 f -23.9
+[s2] u* -2.00 N 4 mu 3e-07 (LP): log F2 6.39 | nat: Mw 33.1 (SF 29.4 SM 32.1) f -43.6 rho -44.7 eta -35.7 s1 2e-09 | natint: Mw 25.2 (SF 23.0 SM 24.1) f -37.9 rho -39.0 eta -27.0 s1 2e-09 | G0b-type 16.6 f -21.7
+[s2] u* -2.00 N 4 mu 1e-07 (LP): log F2 6.35 | nat: Mw 33.8 (SF 30.1 SM 32.7) f -44.5 rho -45.6 eta -36.4 s1 2e-09 | natint: Mw 25.8 (SF 23.7 SM 24.7) f -38.8 rho -39.9 eta -27.7 s1 2e-09 | G0b-type 17.3 f -22.4

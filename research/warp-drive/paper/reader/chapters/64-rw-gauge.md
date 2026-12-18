@@ -1017,8 +1017,11 @@ Step 5 (the data). On Σ_0 ∩ {r ≤ R_H} the solution is smooth on a compact s
 C_0 = Σ_0 ∩ {r ≥ R_H} (u_0 ≤ u_(τ_1)): the rotations act within the mode, so it suffices to take X = T^a. Each T^aΦ
 solves the master equation (T = (𝒱∂_𝒱 − 𝒰∂_𝒰)/r_h is Killing), with data on {𝒱 = 0} and on {𝒰 = 𝒰_1} that are bounded
 (on 𝒰 = 𝒰_1 they are the T^aΦ found below, bounded along the cone). On the strip u_0 ≤ u ≤ u_(τ_1),
-∫∫|𝔠| d𝒰 d𝒱 = (1/4)∫∫V du dv = (1/2)(u_(τ_1) − u_0)∫_(r_h)^∞ (V/f)dr < ∞, so the Picard bound of Step 2 gives
-sup|T^aΦ| < ∞ on the strip. Along u = u_0, integrating 4∂_u∂_vΦ = −VΦ in u,
+∫∫|𝔠| d𝒰 d𝒱 = (1/4)∫∫V du dv = (1/2)(u_(τ_1) − u_0)∫_(r_h)^∞ (V/f)dr < ∞. The bound of Step 2 grows with 𝒱 and
+does not apply on the strip; there the Picard iteration, with the data of T^aΦ on both null lines, has n-th
+increment at most C(∫∫|𝔠| d𝒰 d𝒱)^n/n!, C fixed by the supremum of the data (the iterated integrals run
+over chains ordered in both 𝒰 and 𝒱), and its limit is T^aΦ by the uniqueness argument of Step 2 on each
+rectangle; so sup|T^aΦ| < ∞ on the strip. Along u = u_0, integrating 4∂_u∂_vΦ = −VΦ in u,
 
     ∂_vT^aΦ(u_0, v) = ∂_vT^aΦ(u_(τ_1), v) + (1/4)∫_(u_0)^(u_(τ_1)) VT^aΦ du′;
 

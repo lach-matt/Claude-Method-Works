@@ -1,0 +1,14 @@
+PASS G1 H s = k tauhat
+PASS G2 second form: H s = 0 on Char = {tau = 0}
+PASS G3 first form fails: H s > 0 at (tau, xi) = (1, 1), off Char
+PASS G3b ... and at (tau, xi) = (eps, 1), arbitrarily near Char, H s > 0
+PASS G4 the last term 2(H s) log rho of Q_eps -> -oo along each ray tauhat > 0 (C_z cannot absorb it)
+PASS G5 ell_inf = rho^m ell = tauhat
+PASS G6 split F = f_- + gt ell_inf with f_- = 0, gt = k
+PASS G7 the g-part of H(rho^(-2k)) / rho^(-2k) is -2 gt ell_inf log rho = +2 gt ell_inf log(1/rho), rho > 0
+PASS G8 mu * 2 gt ell_inf log(1/rho) = upsilon * ell with ell_inf = rho^m ell, upsilon = 2 gt rho log(1/rho)
+PASS N1 control s = s0 - k t: first form holds, H s = -k <= 0 everywhere
+PASS N2 control s = s0 + k t (the remark example): H s = k > 0 on Char, both forms fail
+PASS N3 control: for s = s0 - k t the log term -> +oo (favourable), not -oo
+PASS N4 control: the wrong sign in G7 is detected
+13 PASS, 0 FAIL

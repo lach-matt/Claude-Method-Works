@@ -1,0 +1,134 @@
+[
+ {
+  "id": "RR26-M1",
+  "file": "chapters/39-s20-boost.md",
+  "old": "α_K ∈ (2, min(a_K, 2 + ε_ind, 5/2)), with ε_ind that of [[prop:iii-g4-5-1]], and let",
+  "new": "α_K ∈ (2, min(a_K, 2 + ε_Υ, 5/2)), with ε_Υ the gain at tf of [[prop:iii-g4-5-1]], and let"
+ },
+ {
+  "id": "RR26-M1",
+  "file": "chapters/39-s20-boost.md",
+  "old": "H^(∞,(5/2−ε,2+ε_ind−2ε,((0,0),α_K−2)))_b,",
+  "new": "H^(∞,(5/2−ε,2+ε_Υ−2ε,((0,0),α_K−2)))_b,"
+ },
+ {
+  "id": "RR26-M1",
+  "file": "chapters/39-s20-boost.md",
+  "old": "F_4^± ∈ H^(∞,2+ε_ind−2ε)_b(X)",
+  "new": "F_4^± ∈ H^(∞,2+ε_Υ−2ε)_b(X)"
+ },
+ {
+  "id": "RR26-M1",
+  "file": "chapters/39-s20-boost.md",
+  "old": "α + 2 = ε_ind − 2ε ∈ (0, 1) (ε < ½ε_ind)",
+  "new": "α + 2 = ε_Υ − 2ε ∈ (0, 1) (ε < ½ε_Υ)"
+ },
+ {
+  "id": "RR26-M1",
+  "file": "chapters/39-s20-boost.md",
+  "old": "û_4 ∈ H^(∞,ε_ind−2ε)_b(X)",
+  "new": "û_4 ∈ H^(∞,ε_Υ−2ε)_b(X)"
+ },
+ {
+  "id": "RR26-M1",
+  "file": "chapters/39-s20-boost.md",
+  "old": "H^(∞,(5/2−ε,2+ε_ind−2ε,α_K−2))_b,",
+  "new": "H^(∞,(5/2−ε,2+ε_Υ−2ε,α_K−2))_b,"
+ },
+ {
+  "id": "RR26-M1",
+  "file": "chapters/39-s20-boost.md",
+  "old": "β_tf := ε_ind − 2ε,",
+  "new": "β_tf := ε_Υ − 2ε,"
+ },
+ {
+  "id": "RR26-M1",
+  "file": "chapters/39-s20-boost.md",
+  "old": "(α_K − 2 < ε_ind − 2ε for ε small)",
+  "new": "(α_K − 2 < ε_Υ − 2ε for ε small)"
+ },
+ {
+  "id": "RR26-M1",
+  "file": "chapters/39-s20-boost.md",
+  "old": "H^(∞,(3/2−3ε,ε_ind−2ε,α_K−2))_b",
+  "new": "H^(∞,(3/2−3ε,ε_Υ−2ε,α_K−2))_b"
+ },
+ {
+  "id": "RR26-M1",
+  "file": "chapters/39-s20-boost.md",
+  "old": "The range α_K − 2 < ε_ind is that of [Hin26].",
+  "new": "The range α_K − 2 < ε_Υ is set by\nthe gain ε_Υ at tf of [[prop:iii-g4-5-1]]; the gain of [Hin26, Proposition 9.35] is ε_ind."
+ },
+ {
+  "id": "RR26-m1",
+  "file": "chapters/39-s20-boost.md",
+  "old": "whose first component lies in H^(∞,(3/2−ε,1−ε,0))_b",
+  "new": "whose first component lies in H^(∞,(3/2−ε,1−ε,−ε))_b"
+ },
+ {
+  "id": "RR26-m1",
+  "file": "chapters/39-s20-boost.md",
+  "old": "zf-weight 0 and the tf-weight 2 − ε. ∎",
+  "new": "zf-weight −ε for every ε > 0 ([[lem:iii-i3-1-1]] (a), j = 0) and the tf-weight 2 − ε. ∎"
+ },
+ {
+  "id": "RR26-m1",
+  "file": "chapters/39-s20-boost.md",
+  "old": "puts its first component in H^(∞,(3/2−ε,1−ε,0))_b",
+  "new": "puts its first component in H^(∞,(3/2−ε,1−ε,−ε))_b"
+ },
+ {
+  "id": "RR26-m1",
+  "file": "chapters/39-s20-boost.md",
+  "old": "U_r ∈ H^(∞,(3/2−ε,2−2ε,1−ε))_b ⊂ H^(∞,(3/2−ε,2−2ε,1−2ε))_b",
+  "new": "U_r ∈ H^(∞,(3/2−ε,2−2ε,1−2ε))_b"
+ },
+ {
+  "id": "RR26-n1",
+  "file": "chapters/39-s20-boost.md",
+  "old": "and c := (2C_f)⁻¹. Then",
+  "new": "and c_f := (2C_f)⁻¹. Then"
+ },
+ {
+  "id": "RR26-n1",
+  "file": "chapters/39-s20-boost.md",
+  "old": "≥ c|(ḃ, S)|,",
+  "new": "≥ c_f|(ḃ, S)|,"
+ },
+ {
+  "id": "RR26-n1",
+  "file": "chapters/39-s20-boost.md",
+  "old": "≥ c|S|,",
+  "new": "≥ c_f|S|,"
+ },
+ {
+  "id": "RR26-n1",
+  "file": "chapters/39-s20-boost.md",
+  "old": "|Ṡ| ≤ c⁻¹ sup_(𝒦_0)|h_b(Ṡ)|",
+  "new": "|Ṡ| ≤ c_f⁻¹ sup_(𝒦_0)|h_b(Ṡ)|"
+ },
+ {
+  "id": "RR26-n2",
+  "file": "chapters/39-s20-boost.md",
+  "old": "(If at a rotating b an a_v1 term is\npresent, the bottom of its v1 tower is a_v1 h_(b,v1)",
+  "new": "(Were an a_v1 term\npresent, the bottom of its v1 tower would be a_v1 h_(b,v1)"
+ },
+ {
+  "id": "RR26-n2",
+  "file": "chapters/39-s20-boost.md",
+  "old": "so the bound holds at every b ∈ ℬ̄_*.)",
+  "new": "so the bound would hold at every b ∈ ℬ̄_* as well.)"
+ },
+ {
+  "id": "RR26-n3",
+  "file": "chapters/39-s20-boost.md",
+  "old": "3/2 < ℓ_I < min(a_I + 1/2, ℓ_I^max) by [[eq:iii-i2-5-1]]; ℓ_+ < min(ℓ_I, a_+ + min Re ℰ_+); and ℓ_+ lies below",
+  "new": "3/2 < ℓ_I < min(a_I + 1/2, ℓ_I^max) and ℓ_I ∉ 3/2 + σ_Υ by [[eq:iii-i2-5-1]];\nℓ_+ < min(ℓ_I, a_+ + min Re ℰ_+); and ℓ_+ lies below"
+ },
+ {
+  "id": "RR26-r2-1",
+  "file": "chapters/39-s20-boost.md",
+  "old": "The cap 5/2 here is used only in Steps 1–2, through",
+  "new": "The cap 5/2 here is used in Steps 1–2, through"
+ }
+]

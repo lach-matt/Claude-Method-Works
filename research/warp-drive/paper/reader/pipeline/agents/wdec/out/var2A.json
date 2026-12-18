@@ -1,0 +1,17 @@
+[
+ {
+  "tag": "def2",
+  "sw": {},
+  "nodes": true
+ },
+ {
+  "tag": "q2",
+  "sw": {
+   "QTOP": 32,
+   "QLEV": 3,
+   "QTOL": 0.002,
+   "QMAX": 14
+  },
+  "points": true
+ }
+]

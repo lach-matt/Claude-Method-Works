@@ -1,0 +1,131 @@
+SITE-2 — the reader's edition on the author's site, inside the plain-page system main already has
+
+GOAL
+Put the reader's edition of "Five-Dimensional Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes" on
+the site as its eighteenth paper, so that the sitemap the author has ALREADY SUBMITTED to Google lists its pages.
+Build no second sitemap and no new page system: extend the one main has. A first attempt (SITE-1) was stopped because
+it would have duplicated main's system; nothing of it is in the repository.
+
+WHERE THINGS ARE
+- Repository /home/user/Claude-Method-Works, branch ccr-af9edcf6-9a60sz, HEAD 59e0040d: main merged in, clean.
+  The clone is shallow; its boundary commit is 8d51f674 (2026-10-23).
+- The site: tools/webindex.py writes public/data/. Its plain-page system is search_pages, paper_page,
+  papers_list_page, sitemap_xml, robots_txt and the --pages mode (commits 60c8ce38 and 0ddf967e on main). Papers are
+  RESEARCH_PAPERS entries; constants and pirm are the nearest models. papers_block writes data/papers.js (1.57 MB for
+  17 papers). Each paper's plain page and PDF sit in public/data/papers/<slug>/. The live addresses are under
+  SITE_URL = https://lach-matt.github.io/Claude-Method-Works/. public/sitemap.xml has 33 URLs and no lastmod.
+  public/robots.txt and public/google0ea082f8acaf644f.html (Google's ownership file) are live.
+- Read docs/WEB-INDEX.md, docs/SITECHECK.md and CLAUDE.md's paragraph on public/ before you change anything.
+- The paper: P = research/warp-drive/paper/reader/.
+  - P/PAPER.md: 10.6 MB, assembled from the 62 files in P/chapters/. Never run assemble.py.
+  - P/render/build_html.py: the edition's renderer, used for the PDF. It needs pandoc, here 3.1.3.
+  - P/render/preview.py: importable; it builds the live preview.
+  - The PDF: research/warp-drive/paper/pdf/FIVE-DIMENSIONAL-VAIDYA-READERS-EDITION.pdf. 2,454 pages,
+    20,047,528 bytes, md5 1a6341921bcab1e599e2f6065a155931.
+  - The title block prints "**Matthew Lach** · Independent Researcher · December 2026".
+  - Printed numbering: 00 is the front matter; 01–10 are Chapters 1–10; 20–48 are Chapters 11–40 (38a is
+    Chapter 30); 60–66 are 41–47; 70–71 are 48–49; 80–87 are 50–57; 90 is Chapter 58; 95 and 96 are Appendices A
+    and B; 98 is the references. The largest chapter files are 96-tables.md (1.77 MB), 87-ten-l5.md (1.16 MB) and
+    83-localised-data.md (0.74 MB).
+- The paper is under a publication audit, and its text will change when repairs land. Build it so that ONE command
+  regenerates everything from P/PAPER.md. Your build now is provisional; the final one is run after the repairs.
+
+WHAT SITE-1 LEARNED (verify; don't take it on trust)
+- build_html.py cannot be imported: it reads sys.argv and writes its output when loaded. Run it as a subprocess on
+  PAPER.md into a temporary file and take the <body>. Do not edit anything under P/, render/ included.
+- pandoc gives ids like part-i-…, 1-introduction, 11-the-question. A chapter starts at each <h2>. A Part <h1> belongs
+  at the head of the next chapter's file. The front matter (title block and Abstract) is everything before the first
+  Part.
+- The renderer puts an inline print font size in pt on display blocks, so screen CSS must override it (!important,
+  scoped to this paper). Wide pandoc tables need horizontal scrolling.
+- Guard scan of PAPER.md: 3,408 hits of the section-sign pattern, all the paper's own sections; 181 "bundle(s)",
+  mathematical; no "warp". The single "§3.7" sits inside a quotation of Hintz's paper (his Remark 4.9) and is not a
+  citation of the books.
+- Two existing bugs: the three-body abstract shows its raw <div class='abstract'> as text, and the occupation-law
+  paper's opening statement is read as its byline. Fix them only if the fix is small and the selftest pins it; else
+  report them.
+
+REQUIREMENTS
+1. Size. The paper's text does not go into data/papers.js. Its record there carries the title, the byline, the front
+   matter and abstract, the contents (one entry per Part, chapter and appendix: printed label, title, stable id, file,
+   md5), the PDF record and the source md5. The text is one script file per chapter under data/papers/vaidya/, loaded
+   on demand by script-tag injection like the rest of data/, so the page still opens from file://.
+2. Stable addresses. Chapter ids come from the PRINTED labels (for example chapter-12, appendix-a, references), never
+   from pandoc's heading ids. A title edited by the repairs must not move a URL that is already in a sitemap.
+3. The explorer. The Papers dialog shows this paper's contents and loads a chapter on demand. #paper=vaidya and a
+   chapter deep link both work, with back/forward and focus behaving as they do for the other papers. Keep the
+   hand-written changes to public/script.js and style.css minimal and in the house style. It must work at phone
+   width.
+4. The plain pages.
+   - data/papers/vaidya/index.html is the paper's page. It carries the tags paper_page gives: Highwire citation_*
+     with citation_pdf_url pointing at the PDF in the same directory, JSON-LD ScholarlyArticle, OG and canonical.
+     Its body is the title block, the abstract and the contents, each entry linked.
+   - Each chapter, appendix and the references get data/papers/vaidya/<id>/index.html: canonical to itself, a link
+     up to the paper's page, previous and next links, and NO citation_* tags, so that a scholarly index sees one
+     article and not seventy.
+   - The list page gains the paper.
+   - The sitemap gains the paper's page, its PDF and every chapter page.
+   - Report the largest page in bytes. Each must stay under 10 MB.
+5. Rendering. Use the edition's own renderer (requirement 1 of SITE-1's notes), so the site shows what the PDF
+   shows.
+   - Record pandoc's version in the record.
+   - --verify must say plainly when pandoc is missing or its version differs, not report drift.
+   - Check by screenshot, against the PDF, that symbols, tables and display blocks render: Chapter 1, one
+     table-heavy chapter, and a stretch of Appendix B.
+6. The guard. PRIVATE_PATTERNS must pass on every string you ship. The paper's own section numbers and the
+   mathematical "bundle(s)" are this paper's own terms. Allow them for this paper only, through the existing
+   own_terms mechanism, with the narrowest patterns that work. Confirm the Hintz quotation and allow it narrowly. Mask
+   or allow nothing else without reporting it. public_path() applies to every path you print.
+7. The date. The byline prints a month and no day. Main's rule is that a date is never supplied for a paper's text,
+   so: citation_publication_date "2026" (Google Scholar takes the year alone when the day is unknown), JSON-LD
+   datePublished "2026-12", and a selftest check that says so. FIRST_ON_SITE does not apply; it is for papers that
+   print no date, by the author's decision.
+8. The PDF. Copy it into data/papers/vaidya/ the way the other papers' PDFs are copied, and record its bytes and md5.
+   There is no Prints & Proofs release: the author chose release from the repository. The plate and the page
+   therefore say the PDF is the repository's render, at the commit that last changed it. Never claim a witness
+   match.
+9. Sitemap lastmod. Add <lastmod> as a W3C date (YYYY-MM-DD) to each URL whose date is known exactly.
+   - Take the commit date of the last commit touching the URL's source files.
+   - Omit lastmod where that commit is a shallow boundary (listed in .git/shallow) or git cannot say.
+   - Decide and document the rule for the explorer root and the list page.
+   - Add a selftest that validates the sitemap against the sitemaps.org 0.9 protocol: absolute locs under SITE_URL,
+     escaped, unique; at most 50,000 URLs and 50 MB; lastmod format.
+   - robots.txt stays as it is unless something requires a change. The Google ownership file stays byte-identical.
+     Add no Bing file.
+10. Checks.
+   - --selftest gains checks for all of the above, with negative controls: a chapter page carrying citation tags
+     fails; a chapter missing from the sitemap fails; an unstable id fails.
+   - --verify passes.
+   - tools/docfigures.py passes: fix a STALE row only where this change moved its figure.
+   - tools/sitecheck.mjs gains scenarios: open the paper from the Papers dialog; load a chapter; deep link; back and
+     forward; phone width; the plain paper page and one chapter page with no script errors. Run the whole suite with
+     --trace off and report its totals.
+   - Update docs/WEB-INDEX.md, docs/SITECHECK.md and CLAUDE.md's paragraph on public/ (the eighteenth paper, its
+     per-chapter pages, lastmod).
+
+LIMITS
+- Do not commit, push or fetch. Spawn no subagents. Never use the Workflow tool.
+- Touch only: tools/webindex.py; tools/sitecheck.mjs; tools/docfigures.py, only for a pinned figure this change
+  moves; public/ (index.html, script.js and style.css by hand; data/, sitemap.xml and robots.txt generated);
+  docs/WEB-INDEX.md; docs/SITECHECK.md; and CLAUDE.md's paragraph on public/.
+- Never write under P/, method/, drive/, extracted/ or recovered/, and do not read the last four.
+- Other agents are reading P/chapters/ and writing P/pipeline/agents/. Leave both alone. Never signal a process you
+  did not start.
+- Prefix every job with "echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj; ulimit -v 2500000;".
+  Run jobs at nice 19, with OMP_NUM_THREADS=OPENBLAS_NUM_THREADS=MKL_NUM_THREADS=1 and PYTHONDONTWRITEBYTECODE=1.
+  Give background commands an explicit timeout. Start a job only when "free -m" shows more than 3,000 MB available.
+- Disk: about 7.5 GB is free. Keep scratch under 1 GB, in
+  /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/site2/.
+- Keep notes in site2/NOTES.md as you go; the container can restart without warning. Run "date -u" before writing
+  any time. Refer to the author as they/them. Plain prose.
+
+HAND BACK
+Write site2/REPORT.md with:
+- every changed file and its md5;
+- the counts: sitemap URLs before and after, chapter pages, the largest page in bytes, papers.js bytes before and
+  after;
+- each check's result (selftest, --verify, docfigures, sitecheck totals);
+- the screenshots' paths;
+- the exact one command that regenerates everything after the repairs;
+- questions for the author, if any.
+Your final message is at most 300 words.

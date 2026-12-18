@@ -35,7 +35,7 @@ uniform in r_♭; the neighbourhood of b₀ and the thresholds in h may depend o
 The parameter space ℬ, the metrics g_b, b = (m, A), the time function t_*, the boundary defining function ρ = |x|⁻¹
 near ∂X, the bundle E (trivialised by dt_*, dx¹, …, dx⁴) and the Minkowski metric ḡ are those of [[sec:iii-d2-1]].
 With the 1-form modification of [[eq:iii-b-6-2]], for v_C ∈ (0, 1), e_C, γ_C and a stationary c_C ∈ |x|⁻¹C^∞
-equal to |x|⁻¹(dt − v_C d|x|) for large |x|, put
+equal to |x|⁻¹(dt − v_C d|x|) for large |x| up to a term in |x|⁻³C^∞, put
 
     δ*_(g,E_C) := δ*_g + E^C_g,     E^C_g ω = γ_C (2 c_C ⊗_s ω − (2/3)(1 − e_C) g ι_(g⁻¹c_C) ω),
     □^C_b := 2 δ_(g_b) G_(g_b) δ*_(g_b,E_C),                                                              {#eq:iii-e-1-1}
@@ -120,7 +120,7 @@ The 1-form c_C is that of [[prop:np-10-14]] at m = 1 and r_0 = 100, smoothed nea
 [2r_0, 3r_0], so that it is unchanged on [r_0/2, 2r_0] and equals r⁻¹(dt − v_C dr) for r ≥ 3r_0, and rescaled to m₀
 (every condition on it depends on m r_0⁻² and r/r_0 only, by scaling). It is stationary and equals |x|⁻¹(dt − v_C d|x|)
 for large |x| up to O(m₀|x|⁻³) d|x|: [[prop:np-10-14]] states this in the static time, and the
-time t of [[sec:iii-b-3-1]] is the outgoing Kerr–Schild time, whose differential differs from the static one by
+time t of [[sec:iii-b-3-2]] is the outgoing Kerr–Schild time, whose differential differs from the static one by
 O(m₀|x|⁻²) d|x|, which changes |x|⁻¹(dt − v_C d|x|) by O(m₀|x|⁻³) d|x|.
 
 Every result of this chapter that names (v_C, e_C, C_0, γ_C) uses these values, and so do all later chapters; the
@@ -343,9 +343,9 @@ space of dimension D, c a past timelike covector, e ∈ [0, 1), and
 the semiclassical principal symbol of L_(g,c,e,h) in [[eq:s14-lh]] ([Hin26a, Lemma 3.2]).
 
 (i) B is positive definite for e > 0; ℓ(ζ) is B-self-adjoint for every ζ; and the characteristic polynomial of ½ℓ(ζ) is
-(ν − ⟨c, ζ⟩)^(D−2) times ν² − (3 − e)⟨c, ζ⟩ν + 2(1 − e)⟨c, ζ⟩² + eG(c)G(ζ). Hence ℓ(ζ) is negative definite if and only
-if ⟨c, ζ⟩ < 0 and 2(1 − e)⟨c, ζ⟩² + eG(c)G(ζ) > 0. With the trace weight 1 in place of 2/3, the damping symbol has this
-form with e′ = (3e − 1)/2 < 0, for which B is indefinite.
+(ν − ⟨c, ζ⟩)^(D−2) times ν² − (3 − e)⟨c, ζ⟩ν + 2(1 − e)⟨c, ζ⟩² + eG(c)G(ζ). Hence, for e > 0, ℓ(ζ) is negative
+definite if and only if ⟨c, ζ⟩ < 0 and 2(1 − e)⟨c, ζ⟩² + eG(c)G(ζ) > 0. With the trace weight 1 in place of 2/3, the
+damping symbol has this form with e′ = (3e − 1)/2, which is negative for e < 1/3; for such e, B is indefinite.
 
 (ii) (*The bundle map S, and the critical sets on 𝗌𝖿.*) Let g be a Lorentzian metric on a manifold of dimension D, c
 a past timelike 1-form, e ∈ (0, 1), and A := (2ih)⁻¹L_(g,c,e,h) = 2δ_g(c ⊗_s ·) + e dι_(c♯). Let
@@ -387,8 +387,8 @@ which is symmetric in (ω, ω′). Let ζ ∉ ℝc; the case ζ ∈ ℝc follows
 orthogonal to c and ζ, ½ℓ(ζ) = ⟨c, ζ⟩; on span{c, ζ},
 ½ℓ(ζ)c = 2⟨c, ζ⟩c − eG(c)ζ and ½ℓ(ζ)ζ = G(ζ)c + (1 − e)⟨c, ζ⟩ζ, a matrix with trace (3 − e)⟨c, ζ⟩ and determinant
 2(1 − e)⟨c, ζ⟩² + eG(c)G(ζ). The eigenvalues are real, ℓ(ζ) being B-self-adjoint, and all are negative exactly under
-the stated conditions. With the weight 1, [[prop:np-10-12]] (i) replaces e by e′, and B(c, c) = −e′G(c) < 0 while B is
-positive on c^⊥.
+the stated conditions. With the weight 1, [[prop:np-10-12]] (i) replaces e by e′, and
+for e < 1/3, B(c, c) = −e′G(c) < 0 while B is positive on c^⊥.
 
 (ii) *The formula for S.* In index notation, Aω = ∇_μ(M^μω) with (M^μω)_a := −c_aω^μ − c^μω_a + e⟨c, ω⟩δ^μ_a, as
 2δ(c ⊗_s ω)_a = −∇^μ(c_aω_μ + c_μω_a) and e(d⟨c, ω⟩)_a = e∇_μ(⟨c, ω⟩δ^μ_a). For a covector ζ, ζ_μM^μ = −½ℓ(ζ),
@@ -783,7 +783,7 @@ is decreasing on [0, 10] (its vertex is at ρ_K > 51) and positive at ρ_K = 10.
 [[eq:s14-ell]], P_0 := 2δ_gG_gδ*_g, and let the threshold ϑ_ℋ be defined as in [[sec:i-a-1]] ([Hin26c, (5.17)]) with
 the fibre inner product B. At ζ = ξ dr over r = r_h, ξ > 0:
 
-(i) the base component of H_G vanishes and ρ_∞⁻¹H_Gρ_∞ = f′(r_h) = 2/r_h for ρ_∞ = ξ⁻¹, so the factor 1/β_0 in
+(i) the base component of H_G vanishes and ρ_∞⁻¹(ρ_∞H_G)ρ_∞ = f′(r_h) = 2/r_h for ρ_∞ = ξ⁻¹, so the factor 1/β_0 in
 [Hin26c, (5.17)] is r_h/2; (dr)♯ = ∂_t, dr is future null, and a := ⟨c, dr⟩ = c_t(r_h) = (2r_0)⁻¹;
 
 (ii) ρ_∞σ₁((P_0 − P_0^*)/(2i)) is X_s, the B-symmetric part of 2Γ_t, (Γ_t)_k^c = Γ^c_(tk); its eigenvalues are
@@ -1092,7 +1092,7 @@ spherical coordinates,
 
     □^C_b = −2∂_(t_*) ρ(ρ∂_ρ − 3/2 − S̄^C − ρS̃) + P^C_b + Q∂_(t_*) + R∂²_(t_*),                            {#eq:iv4-1-1}
 
-with S̃ smooth, Q ∈ ρ³Diff¹_b, R ∈ ρ²C^∞, P^C_b ∈ ρ²Diff²_b, and S̄^C constant with spectrum
+with S̃ smooth, Q ∈ ρ³Diff¹_b, R ∈ ρ²C^∞, P^C_b ∈ ρ²Diff²_b, and S̄^C independent of t_* and ρ, with spectrum
 γ_C{2(1 − v_C), (1 − e_C)(1 − v_C), 1 − v_C (three times)}, all positive.
 
 *Proof.* On 4 + 1 Minkowski space with c = |x|⁻¹(dt − v dr) this is [[prop:np-10-21]] (i), with S̃, Q and R zero: the
@@ -1925,7 +1925,7 @@ that Θ_η*Θ_η has principal symbol M + η − t_R. The operator ½(T + T*) ha
 ([[prop:np-10-65-a]] (a), (b)). So R := (M + η)I − ½(T + T*) − Θ_η*Θ_η ∈ Ψ⁰_(3b,ħ) has principal symbol 0, and
 R ∈ hΨ^(−1)_(3b,ħ) ([[prop:np-10-65-a]] (b)). Pairing with v,
 
-    (M + η)‖v‖² − Re⟨Tv, v⟩ = ‖C₀v‖² + ⟨Rv, v⟩ ≥ −Ch‖v‖²_(H^(−1/2)_(3b,h)),
+    (M + η)‖v‖² − Re⟨Tv, v⟩ = ‖Θ_ηv‖² + ⟨Rv, v⟩ ≥ −Ch‖v‖²_(H^(−1/2)_(3b,h)),
 
 by [[prop:np-10-65-a]] (d) and the bound of [[lem:ii-a-7-1]] (1), transferred as in the proof of [[lem:iv5-calc-dual]].
 
@@ -2076,9 +2076,10 @@ By [[lem:iv5-0-4]] there is C with C(ρ_sf⁻²ℓ)² + ρ_sf⁻²G > 0 on ³ᵇ
 with J = h²J_0 + h³J_1, J_0 = Im □_g, J_1 = Ch⁻³Re(L_h*ρ_sf⁻²□_h), Q = h²Q_0 + h³Q_1,
 Q_0 = h⁻²Re(□_h + CL_h*ρ_sf⁻²L_h) and Q_1 = −Ch⁻³Im(L_h*ρ_sf⁻²□_h). The memberships J_0 ∈ ρ²Diff¹_3b,
 J_1 ∈ ρ²Diff³_3b, Q_0 ∈ ρ²Diff²_3b and Q_1 ∈ ρ²Diff²_3b follow from [[lem:iv5-0-2]] (d) and the self-adjointness of ℓ.
-1 + iCL_h*ρ_sf⁻² is semiclassically elliptic everywhere, its principal symbol 1 + iCρ⁻²ℓ being invertible (ℓ
-self-adjoint). The symbol j of J is homogeneous of degree 3 and vanishes cubically at o. Near (K⁺)°, ρ_K := t⁻¹, and the
-weight at 𝗌𝖿 and the differential order are dropped.
+1 + iCL_h*ρ_sf⁻² is semiclassically elliptic at finite frequencies, its principal symbol 1 + iCρ⁻²ℓ being invertible
+there (ℓ self-adjoint). It is not elliptic at fibre infinity, where ℓ(ζ) is singular when ⟨c, ζ⟩ = 0, and only its
+ellipticity near o is used. The symbol j of J is homogeneous of degree 3 and vanishes cubically at o. Near (K⁺)°,
+ρ_K := t⁻¹, and the weight at 𝗌𝖿 and the differential order are dropped.
 
 *Commutants near o.* A *cut-off* below is a smooth function χ of one variable with values in [0, 1], equal to 1 on a
 closed interval J, positive on a larger interval I that is open in the range of the variable, and 0 outside I,
@@ -2125,7 +2126,7 @@ and Ell(B_1) ⊃ {|r − r_c| ≤ (60/50)ε_c, ρ_K ≤ 3δ, |ζ| < 2}, then for
 
     ‖B_0ω‖_(ρ_K^(α_K)L²) ≤ C(h⁻¹‖B_1P_hω‖_(ρ_K^(α_K)L²) + ‖Eω‖_(ρ_K^(α_K)L²) + h^N‖χω‖_(ρ_K^(α_K)H^(−N)_(3b,h))).
 
-(2) If B_0, B_1 are as in (1) and Ell(E) ⊃ {|r − r_c| ∈ [(55/50)ε_c, (60/50)ε_c], ρ_K ≤ 2δ, |ζ| < 1}, then
+(2) If B_0, B_1 are as in (1) and Ell(E) ⊃ {|r − r_c| ∈ [(55/50)ε_c, (60/50)ε_c], ρ_K ≤ 3δ, |ζ| < 1}, then
 
     ‖B_0ω‖_(ρ_K^(−α_K)L²) ≤ C(h⁻¹‖B_1P_h*ω‖_(ρ_K^(−α_K)L²) + ‖Eω‖_(ρ_K^(−α_K)L²) + h^N‖χω‖_(ρ_K^(−α_K)H^(−N)_(3b,h))).
 
@@ -2212,8 +2213,13 @@ wave front set of the B_0 of the statement, b_0 is elliptic where the fibre vari
 whose elliptic set contains supp e, and B̃_0𝓛_hω by B_1P_hω, B̃_0 being microsupported in Ell(B_1), each up to
 h^N‖χω‖_(ρ_K^(α_K)H^(−N)_(3b,h)). This gives [Hin26a, (5.33)], with δ := 𝔛⁻¹.
 
-(2) Replace P_h* by 𝓛_h* = iP_h*(1 − iCρ_sf⁻²L_h) = −L_h* + J + iQ and take
-a = ρ_K^(α_K)ψχ_K(𝔛ρ_K)χ_0(𝔛|ζ|). As J and Q are self-adjoint and Im(−L_h*) = Im L_h = hS, the pairing is
+(2) Replace P_h* by 𝓛_h* = iP_h*(1 − iCρ_sf⁻²L_h) = −L_h* + J + iQ, and take a = ρ_K^(α_K)ψχ_K(𝔛ρ_K)χ_0(𝔛|ζ|).
+As 1 − iCρ_sf⁻²L_h stands on the right of P_h*, the argument is run for Zω, where Z, with Schwartz kernel in K × K,
+inverts 1 − iCρ_sf⁻²L_h microlocally near o, where it is elliptic. Then, each up to h^N‖χω‖_(ρ_K^(−α_K)H^(−N)_(3b,h)):
+B̃_0𝓛_h*Zω = iB̃_0P_h*ω; near o, B_0ω = B_0(1 − iCρ_sf⁻²L_h)Zω, whose norm [[prop:np-10-65-a]] (e) bounds by that
+of the quantisation of b_0 applied to Zω; and the quantisation of e applied to Zω is bounded by ‖Eω‖. Away from o,
+[[prop:iv5-1-2]] applies to ω. The same reduction is made wherever 𝓛_h* is paired below. As J and Q are
+self-adjoint and Im(−L_h*) = Im L_h = hS, the pairing is
 
     h⁻¹Im⟨𝓛_h*ω, A²ω⟩ = ⟨𝒞′ω, ω⟩,     𝒞′ = ((i/(2h))[−L_h* + J, A²] + h⁻¹(Im L_h)A²) + h⁻¹AQA + (1/(2h))[A, [A, Q]]
                                                                                                           {#eq:iv5-2-adj}
@@ -2288,7 +2294,7 @@ K := {|s/v − 1| ≤ 3δ_sf, ρ_sf ≤ 3δ}, the following holds for χ, B_0, B
 and all sufficiently small h > 0.
 
 (1) If WF′(B_0) ⊂ {|s/v − 1| ≤ (3/2)δ_sf, ρ_sf ≤ (3/2)δ, |ζ| < 1}, Ell(B_1) ⊃ {|s/v − 1| ≤ 2δ_sf, ρ_sf ≤ 2δ, |ζ| < 2} and
-Ell(E) ⊃ {|s/v − 1| ≤ 2δ_sf, ρ_sf ≤ 2δ, |ζ| < 1} ∖ {|s/v − 1| ≤ (5/4)δ_sf, ρ_sf ≤ (5/4)δ}, then for
+Ell(E) ⊃ {|s/v − 1| ≤ 2δ_sf, ρ_sf ≤ 2δ, |ζ| < 1} ∖ {|s/v − 1| < (5/4)δ_sf, ρ_sf < (5/4)δ}, then for
 every N there is C with
 
     ‖B_0ω‖_(ρ_sf^(α_sf)L²) ≤ C(h⁻¹‖B_1P_hω‖_(ρ_sf^(α_sf+2)L²) + ‖Eω‖_(ρ_sf^(α_sf)L²)
@@ -2844,7 +2850,9 @@ T_0 in R, the same bounds the term β⁰_1 + h²β¹_1 on {τ = T}, which is com
 
 #### Combination: [Hin26a, Theorem 5.2] in dimension 4 + 1 {#sec:iv5-7}
 
-Fix (α_sf, α_K) as in [[lem:iv5-0-5]] and b ∈ U.
+Fix (α_sf, α_K) as in [[lem:iv5-0-5]] and b ∈ U. The proofs of [[prop:iv5-2-1]], [[prop:iv5-3-1]] and
+[[prop:iv5-4-1]] take δ := 𝔛⁻¹ and go through for every larger 𝔛, so each holds for every sufficiently small δ;
+below, each δ is chosen after the quantities that bound it.
 
 **Proposition {#prop:iv5-7-1}** ([Hin26a, Proposition 5.17] in dimension 4 + 1.) For s ≥ 1 there are h_0 > 0 and C such
 that for h ∈ (0, h_0) and ω ∈ H^(s+1,(α_sf,α_K))_(3b,h)(Ω)^(•,−),
@@ -2923,7 +2931,8 @@ and C such that for h ∈ (0, h_0),
 [v(1 + δ_sf), 10]. Their a priori sets are at the sink, by (i), and their 𝗌𝖿-cut-off terms have the good sign. Here
 2δ′ is at most the δ of the sink, and s_3 ≥ v(1 − (5/4)δ_sf).
 
-(iii) [[prop:iv5-3-1]] (2) at ∂K⁺; its E at ρ_K ∈ [(5/4)δ_r, 2δ_r] is covered by (ii).
+(iii) [[prop:iv5-3-1]] (2) at ∂K⁺, with its δ less than δ′/2; its E at ρ_K ∈ [(5/4)δ_r, 2δ_r], ρ_sf ≤ 2δ, is
+covered by (ii).
 
 (iv) [[prop:iv5-5-2]] (a) (2) along K⁺ inward from r′_4 := 2δ_0⁻¹ to r′_1, with r′_3 := δ_0⁻¹ and δ_0 the δ of
 [[prop:iv5-3-1]]; its E at [r′_3, r′_4], where ρ_sf ≤ δ_0, is covered by (iii). Here t_1 ≥ 2/(δ_0δ_r), so that
@@ -2933,7 +2942,8 @@ and C such that for h ∈ (0, h_0),
 
 (vi) [[prop:iv5-5-1]] (2) from Σ^♯ towards r_c; its E near r_♯ is covered by (v).
 
-(vii) [[prop:iv5-2-1]] (2) at r_c; its E at |r − r_c| ∈ [55/50, 60/50]r_c e^(1/2)/v is covered by (iv) and (vi).
+(vii) [[prop:iv5-2-1]] (2) at r_c, with its δ less than 1/(3t_2) for the t_2 of (iv) and of (vi); its E
+at |r − r_c| ∈ [55/50, 60/50]r_c e^(1/2)/v, ρ_K ≤ 3δ, is covered by (iv) and (vi).
 
 At this point a neighbourhood of o over {ρ_K ≤ ε₁} ∪ ({ρ_sf ≤ ε₁} ∩ {s ≤ 10}) ∪ {r ≤ r_♯ + ε_r} is controlled, for some
 ε₁ > 0. Here ρ_K = r/(t + r) globally.
@@ -2979,9 +2989,10 @@ the Hahn–Banach theorem gives
 ω ∈ H^(s,(α_sf,α_K))_(3b,h)(Ω)^(•,−) with P_hω = h²f and the bound [Hin26a, (5.18)]. *s > 0.* Higher regularity follows
 by extension and restriction with the propagation estimates, as in [[prop:iv5-7-1]]. *Uniqueness*, for every
 distribution ω on Ω supported in {t ≥ 0} with P_hω = 0, follows by the classical duality argument. For
-φ ∈ C_c^∞(Ω°), the backward solution ψ of P_h*ψ = φ is smooth, with support in the causal past of supp φ. That set is
-compact, since t decreases and |dr/dt| is bounded along causal curves. It is disjoint from Σ^♯: along past-directed
-causal curves r increases inside {r ≤ r̂} ([[lem:iv5-0-3]] (c)), so r stays above min(min_(supp φ) r, r̂). Pairing the
+φ ∈ C_c^∞(Ω°), the backward solution ψ of P_h*ψ = φ is smooth, with support in the causal past of supp φ. Its part in
+{t ≥ 0} is compact, since t decreases and |dr/dt| is bounded along causal curves. It is disjoint from Σ^♯: along
+past-directed causal curves r increases inside {r ≤ r̂} ([[lem:iv5-0-3]] (c)), so r stays above
+min(min_(supp φ) r, r̂). Pairing the
 extension of ω by zero across X_0 with ψ gives ⟨ω, φ⟩ = ⟨P_hω, ψ⟩ = 0.
 
 (b) By [[lem:iv5-0-2]] (b) the data space is ℋ_data of [[eq:iv5-6-1]], with the density r⁴|dr d𝑔̸| that tensors with

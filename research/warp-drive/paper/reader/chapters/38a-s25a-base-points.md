@@ -200,7 +200,7 @@ For the almost linear bounds, the steps of [[sec:iii-i2-1]]–[[sec:iii-i2-5]] t
   [[rem:iii-h-2-6]] gives these memberships in 𝒜^(q−δ), and the loss δ < ε is absorbed by the ε of [[eq:iii-i2-4-3]].
 - [[prop:iii-i2-5-1]]. Its start is [[thm:iii-i-5-3]] at b ((P1)). The K⁺-gain of (L − L_b)u in [[eq:iii-i-4-2]] holds
   with L_b the base point's operator, as g_0 = g_b near K⁺ ([[lem:iii-i-3-6]]). [[prop:iii-i1-3-1]] for L_b and
-  [[prop:ii-e-3-4]] hold at every b. The holomorphy of F(v), with at most a pole at 0, is [[sec:iii-h1-5]] at b
-  ((P4)). The continuity in (S, h) is that of (P1) at fixed b.
+  [[prop:ii-e-3-4]] hold at every b. The holomorphy of ℱ(∂_(t_*)u_sing), with at most a pole at 0, is
+  [[sec:iii-h1-5]] at b ((P4)). The continuity in (S, h) is that of (P1) at fixed b.
 
 Each supply is uniform on ℬ̄_*, which gives the uniform constants. ∎

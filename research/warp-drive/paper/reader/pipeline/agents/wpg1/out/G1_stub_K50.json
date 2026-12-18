@@ -1,0 +1,183 @@
+{
+ "schema": "WPG1-G/1",
+ "argv": [
+  "--s1",
+  "../data/s1_dump.json",
+  "--K",
+  "50",
+  "--names",
+  "phi,0,rho",
+  "--out",
+  "../out/G1_stub_K50.json"
+ ],
+ "started": "2026-12-13T03:03:19Z",
+ "code_md5": {
+  "g1run.py": "11b429e3de88df4eb96fa375ef80a59c",
+  "m1.py": "d65ebfeeb8b306d031a5bd973787db6c",
+  "fport.py": "c8fd0ca4494190b3e318ecff8c00b702",
+  "weights.py": "22d85cf371b18212e49fe10211d432f8",
+  "vendor/wpp/wpp.py": "616559af6e6bff6787df08a5933a2870",
+  "vendor/wpp/wpp_e2e.py": "30fd2b4b3ff91c6737e1fea875b3f91a",
+  "vendor/wpp/wpp_validate.py": "20fde3a6efc690b4cab66c94024fda4b",
+  "vendor/wpp/lib/aleph.py": "533039ab172ef887d3112653e6c0b87b",
+  "vendor/wpp/lib/ball.py": "379625b6eb9f57ac736cd8fc5f3f0c2c",
+  "vendor/wpp/lib/cg.py": "62a4039663eb18293e5890c73960e5dc",
+  "vendor/wpp/lib/cg2.py": "a5736a32d0b7063220bdc58303dae69d",
+  "vendor/wpp/lib/integrals.py": "bd46f5fdc3f8c621585260df7e3e296a",
+  "vendor/wpp/lib/k3b.py": "e1793a7905cfffa8127a786621322d67",
+  "vendor/wpp/lib/phi.py": "82d0cd910565efdbca802075e59a26c4",
+  "vendor/wpp/lib/provider.py": "1e8ab12f6d903c02e2c92a7fbe857f4e",
+  "vendor/wpp/lib/sg_validate.py": "7698b6af24d37d8a6e8bcfc95b8c40b2",
+  "vendor/wpp/lib/slabg.py": "1b490b284950ce1b3ddd049866498690",
+  "vendor/prov/adapters.py": "9f31d490b1a325e67bbc910c555028ae",
+  "vendor/prov/contract.py": "30ac33e137c85835da7d28420341a5d2",
+  "vendor/prov/rundigest.py": "a50d1114e553c807dffb27e5b4127a7c",
+  "vendor/prov/s1file.py": "3bb6742b8bad8e38a4253a0b0f49868d",
+  "vendor/prov/storeprov.py": "3fa407903b7e16d4c2aa5f4a57b0c172"
+ },
+ "inputs_md5": {
+  "wppdump_s1_-2.0_mu1e-05_sb0.0003_x0.2.npz": "5a7bd812134ffb97380e9f55add234f7",
+  "sgdump_s1_-2.0_mu1e-05_t0.00561258_0.03_sb0.0003_th0.6875_x0.2_s1.npz": "f2f9841fe869d7fde423e26ee570269d",
+  "s1_dump.json": "0baff1171bf4cdbfbe1c0e8edbfa2802",
+  "sup_s1_A_o1.npz": "fe9cfe915111536ca8682addfca02a2b",
+  "pi2_s1_A.npz": "d77e61cace88449666f7f3173558d76f"
+ },
+ "s1_used": {
+  "path": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpg1/data/s1_dump.json",
+  "sha256": "9b9ca592090c2364c97d4671318d3da298e53dec1e4e9f1227c494befe4abea3",
+  "id": "1a1d68d1ff6cb29cdedf3f41cee483e217b8211f74e41b41446047163794322b",
+  "s1": "8586222425339459/73786976294838206464",
+  "s1_hex": "0x1.e811fb19ff643p-14",
+  "s1_repr": "0.00011636501258745998",
+  "source": "evaluator-dump",
+  "run_digest": null,
+  "case": [
+   1,
+   "A"
+  ],
+  "equal_to_dump": true,
+  "dump_k_s1": "0.00011636501258745998",
+  "dumps_k_s1": {
+   "sgdump": "0.00011636501258745998"
+  }
+ },
+ "base": "GridFloatProvider",
+ "base_label": "FLOAT",
+ "case": "(1, D_A)",
+ "K": 50,
+ "f2": "j",
+ "m1": true,
+ "setup_cpu": 0.415994666,
+ "r_w": {
+  "phi": {
+   "R": 45078078628718.18,
+   "R_hex": "0x1.47fc76e91b717p+45",
+   "o": 942993.8655436031,
+   "i": 482500.1445654881,
+   "nref": [
+    1053,
+    575
+   ],
+   "label": "FLOAT",
+   "cells": 4966,
+   "cpu": 158.440821643,
+   "builds": 1032,
+   "built_cells": 4966
+  },
+  "0": {
+   "R": 1101414389003755.1,
+   "R_hex": "0x1.f4dd82b41af59p+49",
+   "o": 25126400.280711234,
+   "i": 9703380.888634557,
+   "nref": [
+    2732,
+    2890
+   ],
+   "label": "FLOAT",
+   "cells": 10156,
+   "cpu": 201.10493690799998,
+   "builds": 1303,
+   "built_cells": 5190
+  },
+  "rho": {
+   "R": 5844027813453832.0,
+   "R_hex": "0x1.4c31cc1e0e008p+52",
+   "o": 104120424.6946102,
+   "i": 80683961.3042669,
+   "nref": [
+    2415,
+    2279
+   ],
+   "label": "FLOAT",
+   "cells": 16295,
+   "cpu": 272.024487787,
+   "builds": 1587,
+   "built_cells": 6139
+  }
+ },
+ "ratio_Rrho_over_Phi": 129.64234482103103,
+ "ratio_R0_over_Phi": 24.433481250952653,
+ "m1_stats": {
+  "cells": 16295,
+  "outside": 0,
+  "nobox": 0,
+  "c0_fall": 0,
+  "extra_served": 0,
+  "extra_fall": 0,
+  "branch_yes": 0,
+  "branch_no": 244425,
+  "branch_open": 0,
+  "j_dominated": 244425,
+  "j_not": 0
+ },
+ "m1_serve": [
+  "zfr",
+  "f2o",
+  "f2i"
+ ],
+ "m1_labels": {
+  "zfr": "PROVED",
+  "f2o": "PROVED",
+  "f2i": "PROVED"
+ },
+ "m1_src": {
+  "sup_s1_A_o1.npz": "fe9cfe915111536ca8682addfca02a2b",
+  "pi2_s1_A.npz": "d77e61cace88449666f7f3173558d76f"
+ },
+ "compare_m1_over_base": {
+  "f2o": {
+   "n": 45000,
+   "min": -0.0033382339620361733,
+   "p05": 0.00021011607213995153,
+   "median": 0.0018562022407067882,
+   "p95": 0.010552330640028314,
+   "max": 0.025445369207648713,
+   "frac_below": 0.0008444444444444444
+  },
+  "f2i": {
+   "n": 45000,
+   "min": -0.002594784171545108,
+   "p05": 0.0006138706563912627,
+   "median": 0.0029919670991527467,
+   "p95": 0.013630157354027889,
+   "max": 0.03158787283406786,
+   "frac_below": 0.00011111111111111112
+  },
+  "zfr": {
+   "n": 45000,
+   "min": 5.013321284034217e-05,
+   "p05": 0.00865394739329029,
+   "median": 0.030041837909380052,
+   "p95": 0.05119875259575755,
+   "max": 0.07889559471205608,
+   "frac_below": 0.0
+  }
+ },
+ "compare_cpu": 0.7308061539999926,
+ "cpu_total": 632.719274596,
+ "wall_total": 5169.063867092133,
+ "VmHWM_MB": 295,
+ "ru_utime": 631.774398,
+ "ru_maxrss_MB": 295,
+ "finished": "2026-12-13T04:29:28Z"
+}

@@ -930,7 +930,7 @@ with δ_Γ(0) < 1/(2(k + 1)) (the case z_0 = −1 being the conjugate one, [[sec
 f(η′) ≤ Cη − 2β_Γη′ for η′ ≥ 0, so γ_+ ≤ Cη/(2β_Γ). f is Lipschitz with constant Q := sup_Γ q^Γ, and
 f(γ_−) − f(γ_+) = ½ν_min, so γ_+ − γ_− ≥ ν_min/(2Q). Hence, by [[eq:i-b-1-4]],
 
-    δ_Γ(−ε) ≤ (γ_+ + ε)/(γ_+ − γ_−) ≤ (2Q/ν_min)(Cη/(2β_Γ) + ε),
+    δ_Γ(−ε) ≤ max(γ_+ + ε, 0)/(γ_+ − γ_−) ≤ (2Q/ν_min)(Cη/(2β_Γ) + ε),
 
 and likewise δ_Γ(0) ≤ (2Q/ν_min)Cη/(2β_Γ). β_Γ, Q and ν_min are continuous and positive on the compact B̄_1 (B1).
 Choose η_k and ε_k accordingly. ∎
@@ -1149,7 +1149,7 @@ statement is not proved here and is not used: the later chapters use only the fa
 ### Forward solutions in the cone near b₀ {#sec:iii-h2-5}
 
 **Corollary {#cor:iii-h2-5-1}** (Forward solutions near b₀; [Hin26, Theorem 11.12] in dimension 4 + 1.)
-[[thm:iii-i-5-3]] holds for every b ∈ B_* in place of b₀. With g_0 := g_(b₀,b,−S), g := g_0 + h and the forward
+[[thm:iii-i-5-3]] holds for every b ∈ B̄_* in place of b₀. With g_0 := g_(b₀,b,−S), g := g_0 + h and the forward
 solution u of L^(g,g_0)u = f, [[eq:iii-i-5-1]]–[[eq:iii-i-5-2]] hold with ε_0, d and C_k independent of b. For k ≥ 1,
 u depends continuously on (b, S, h) in H^(k−1,(β_I−ς,β_+−ς,−3/2−ς))_b(Ω_*; S²T*)^(•,−), for every ς > 0.
 
@@ -1163,7 +1163,7 @@ over Ω_*, which is below η_♭ for |S| and ‖h‖_(𝒳^d) small (d ≥ 3), w
 b ∈ B̄_1 enters.
 
 *Continuity.* Let k ≥ 1. In the notation of the proof of [[thm:iii-i-5-3]], in which h ∈ 𝒳^(k+d+5), let (b_j, S_j, h_j) →
-(b, S, h), with b_j, b ∈ B_*, S_j, S, h_j, h as in the statement and h_j → h in 𝒳^(k+d+5). Put g_(0,j) :=
+(b, S, h), with b_j, b ∈ B̄_*, S_j, S, h_j, h as in the statement and h_j → h in 𝒳^(k+d+5). Put g_(0,j) :=
 g_(b₀,b_j,−S_j), g_j := g_(0,j) + h_j, P_j := 2L^(g_j,g_(0,j)) and P := 2L^(g,g_0), and let f_j := f. These satisfy the
 hypotheses of the continuity statement of [[thm:iii-h2-4-1]]. By (iii) above, P_j is admissible relative to 2L_(b_j) of
 the class that theorem asks, with ‖P_j − 2L_(b_j)‖_((0;d)) < ε′_0 by (B5) and its metric satisfying
@@ -1545,7 +1545,7 @@ F_2 ∈ H^(k,β_ι−ε,β_ι−2ε,((0,0),β_K))_b(M′) (β_K ≠ 0).
 
 *F_1.* As χ_scf vanishes near zf, ℱf_1 = χ_scf ℱf ∈ H^(k+ℓ,(β_I,β_ι,∞))_b. On its support, near tf ∩ scf,
 ρ_scf = ρ/|σ| and ρ_tf = |σ| (the proof of [[lem:iii-a-4-1]]), and near scf° ρ_scf ∼ ρ. Let γ := β_ι − β_I if this is
-not an integer, and γ := β_ι − β_I − ε′ with 0 < ε′ < min(ε, 1 − β_K) if it is (then it is at least 1); so γ ∉ ℕ,
+not an integer, and γ := β_ι − β_I − ε′ with 0 < ε′ < min(ε, 1, 1 − β_K) if it is (then it is at least 1); so γ ∉ ℕ,
 γ ≥ β_ι − β_I − ε and γ ≥ β_K. Then
 
     ℱf_1 = ρ^(β_I)|σ|^γ w,        w ∈ H^(k+ℓ)_b(±[0, 1]_σ × X̄; |dσ/σ| μ_b).

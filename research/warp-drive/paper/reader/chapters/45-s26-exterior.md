@@ -451,7 +451,17 @@ gives, with the weights,
 
     ‖X_ju‖_(H^((1;k))_(e,b;b)) ≤ C(‖X_jf‖_(H^k_b) + Σ_l ‖x_IX_lu‖_(H^((1;k))_(e,b;b))).
 
-Summing over j, the last sum is absorbed for c small. This gives [[eq:iv-3-2]] at k + 1. The statement on
+Summing over j, the last sum is absorbed for c small. This gives [[eq:iv-3-2]] at k + 1.
+
+*Every c < c_♯.* The absorptions ask c ≤ c_k, with c_k > 0 depending on k, α₀ and α_I (at k = 0 through
+the constant of the bulk term). For c_k < c < c_♯, solve first on Ω ∩ {x_I > c_k/2}, which lies away from ℐ⁺:
+its part where ρ is small, depending on c_k, lies in a set {τ ≤ 1 − δ}, δ depending on c_k, where
+[[prop:iv-4-1]] applies, its absorptions using the weight e^(−Λτ) and no smallness of x_I; the rest of it is
+compact, where the standard energy estimate applies; glued as in [[rem:iv-4-2]], these give the estimate with
+H^(k+1)_b on the left. Then solve on Ω ∩ {x_I < c_k} by the case c ≤ c_k, with Σ_in replaced by
+(Σ_in ∩ {x_I < c_k}) ∪ (Ω ∩ x_I⁻¹(c_k)), spacelike by [[eq:iv-3-1]], the data there entering as sources as in
+[[rem:iv-4-2]]; on the overlap the weights are equivalent. This gives [[eq:iv-3-2]] for every c < c_♯, with C
+depending on c. The statement on
 {x_I ≥ c/2} holds as 𝒱_(e,b) = 𝒱_b there, so [[eq:iv-3-2]] gives one b-derivative more. ∎
 
 **Remark {#rem:iv-3-2}** ([Hin23a, Remark 3.18].) In the coordinates (t, |x|), modulo lower-order terms,
@@ -678,8 +688,8 @@ It is positive definite if 4(d_j − α_I)(α₀ − α_I) > κd_j². As d_j ≥
 small. Fix such κ, then ε small. The angular term c_Aρ_Iw²|∇̸u|² is nonnegative and bounds Σ_j|x_IwΘ_ju|²/C, so
 ⟨Qu, u⟩ controls ‖wu‖²_(H¹_(e,b)) modulo two terms: ‖wu‖²_(L²_b), which the Poincaré inequality of the proof of
 [[prop:iv-3-1]] removes; and the contribution of L̃_g, whose coefficients are O(c^(γ′)) on {x_I < c} for every
-γ′ < min(2 min Re ℱ − 2, 2ℓ_I − 2) by the smallness in [[prop:iv1-1-2]], and which is absorbed for c small, as in
-[[prop:iv-3-1]].
+γ′ < min(1, 2 min Re ℱ − 2, 2ℓ_I − 2) (the 1 from the part in x_IC^∞, the rest by the smallness in
+[[prop:iv1-1-2]]), and which is absorbed for c small, as in [[prop:iv-3-1]].
 
 The term (L_g* − L_g)W is that of the first-order part, already counted, plus that of L̃_g. This gives
 
@@ -727,7 +737,11 @@ The first term is absorbed near ℐ⁺, the coefficients decaying at ℐ⁺; the
 the bound of [[eq:iv1-2-1]] at m = 3 for ‖u‖_(H^((1;3))), by ‖ã_i‖_(H^(m+1)) ≤ C‖h‖_(H^(m+3)) (the coefficients are
 rational in at most two b-derivatives of h). Commutators of the X_j preserve Diff^k_(e,b): for X₀, X_I as eb-vector
 fields, and for the rotations by the argument for [[eq:iv-2-3]] ([Hin23a, (3.19a)–(3.19b)]). This proves
-[[eq:iv1-2-1]]. At m = 3 the constant depends on ‖h‖_(H⁸) ([Hin23a, (3.54)]). ∎
+[[eq:iv1-2-1]] when Ω ⊂ {x_I < c_m}, c_m > 0 depending on m, k, α₀ and α_I. For a general Ω of [[sec:iv-3]],
+the estimate near the interior of I₀ for the system, in the tame form of the proof of [[lem:iv2-2-2]], the
+estimate on compact sets and the gluing of [[rem:iv-4-2]] give it on Ω ∩ {x_I > c_m/2}, and the case above gives
+it on Ω ∩ {x_I < c_m}, as in the part *Every c < c_♯* of the proof of [[prop:iv-3-1]], with C depending also on
+c. At m = 3 the constant depends on ‖h‖_(H⁸) ([Hin23a, (3.54)]). ∎
 
 **Lemma {#lem:iv1-2-3}** (Moser estimates on M_♯.) Let s ≥ 0 be an integer, and let Ω be M_♯ or a domain in it whose
 boundary hypersurfaces in the interior are, in the charts of the proof, graphs over coordinate hyperplanes of functions
@@ -1619,7 +1633,12 @@ with coefficients in H^(∞,(ℰ₀,ℓ₀),(ℰ_I^tot,α_I))_b acting on h; by 
 (ℰ_I^tot + ℰ_I^tot − 1, α_I + ν) ⊂ (ℰ_I^C, α_I + ν) for every ν < ½ ([[def:iii-c-3-1]] (3); the weight is
 α_I + 3/2 − 1, with the strict inequality of [[lem:iii-c-2-1]]). At I₀ both lie in (ℰ₀, ℓ₀). Fix ν ∈ (¼, ½) and put
 α′ := min(α_I + ν, ℓ_I), as in [Hin26, Theorem 5.21, Step 2.6]; lower ν slightly if needed so that
-α′ ∉ 3/2 + σ_Υ and α′ ∉ Re π₁ℰ₀ (which is not needed if α′ = ℓ_I, by the hypotheses). So
+α′ ∉ 3/2 + σ_Υ and α′ ∉ Re π₁ℰ₀. If α′ = ℓ_I, the first holds by the hypotheses, but the second is not among
+them: if ℓ_I ∈ Re π₁ℰ₀, run Step 2 with ℓ_I + δ in place of ℓ_I, δ > 0 so small that ℓ_I + δ still satisfies
+the strict hypotheses on ℓ_I, avoids 3/2 + σ_Υ and Re π₁ℰ₀, and leaves no integer in
+(4(ℓ_I − ℓ^♭_I) + 1, 4(ℓ_I + δ − ℓ^♭_I) + 1); the class at the weight ℓ_I + δ lies in that at ℓ_I
+([[def:s11-b-analysis]] (5): its terms with real part in (ℓ_I, ℓ_I + δ] lie in the remainder at ℓ_I), and the
+count of repetitions below holds as stated, with ℓ_I + δ reached in place of ℓ_I. So
 
     f̃ ∈ H^(∞,(ℰ₀,ℓ₀),(ℰ_I^C,α′))_b(U).                                                                {#eq:iii-c1-3-6}
 

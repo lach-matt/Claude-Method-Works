@@ -1,0 +1,174 @@
+2026-12-12T12:10:13Z axtest s1xf start, axmod md5 995444fe66510aab0f526104f014d42d
+2026-12-12T12:10:13Z start (12672 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/mods/cpl/cplcheck.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/pilot/s1xf cpl 2367c21d0bd60956f9c38361cfc93ad9
+cplcheck s1xf cpl: 3 chunks, 16 cells, 0 problems
+2026-12-12T12:10:13Z end rc=0
+2026-12-12T12:10:14Z start (12672 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/mods/cpf/cpfcheck.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/pilot/s1xf cpf 58dc59e4080d7b688c0b69b41508a13d 2 2
+{"run": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/pilot/s1xf", "name": "cpf", "chunks": 3, "cells": 16, "values": 288, "isotony": 144, "problems": [], "nprob": 0, "cpu_per_cell": [11.970436467749998, 15.78974738625, 13.857761180937498]}
+2026-12-12T12:10:14Z end rc=0
+2026-12-12T12:10:14Z start (12739 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/run/vm.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/mods/wpdlike/wpd.py addq /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/pilot/s1xf ax /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/code/axmod.py A
+extra ax: 3 chunks written, 1.0 CPU-s
+[vm] VmHWM 51676 kB, CPU 1.2 s
+2026-12-12T12:10:15Z end rc=0
+2026-12-12T12:10:15Z start (12727 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/run/vm.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/code/axcheck.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/pilot/s1xf ax 995444fe66510aab0f526104f014d42d cpl cpf
+axcheck /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/pilot/s1xf ax: 3 chunks, 16 cells, 0 problems
+[vm] VmHWM 33140 kB, CPU 0.2 s
+2026-12-12T12:10:15Z end rc=0
+2026-12-12T12:10:15Z start (12753 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/mods/wpdlike/wpd.py verify /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/pilot/s1xf
+level 0: 4096 cells, 1024 chunks, 2 complete and consistent
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/mods/wpdlike/wpd.py", line 1197, in <module>
+    elif a.cmd == 'verify': sys.exit(1 if cmd_verify(a) else 0)
+                                          ~~~~~~~~~~^^^
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/mods/wpdlike/wpd.py", line 897, in cmd_verify
+    nch = int(P['nchunk']); okc = 0
+              ~^^^^^^^^^^
+KeyError: 'nchunk'
+2026-12-12T12:10:16Z end rc=1
+2026-12-12T12:10:16Z start (12735 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/run/vm.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/mods/wpdlike/wpd.py addq /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/pilot/s1xf ax /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/code/axmod.py A
+extra ax: 0 chunks written, 0.0 CPU-s
+[vm] VmHWM 48884 kB, CPU 0.3 s
+2026-12-12T12:10:16Z end rc=0
+2026-12-12T12:10:16Z axtest s1xf done
+2026-12-12T12:10:31Z axtest refuse start, axmod md5 995444fe66510aab0f526104f014d42d
+2026-12-12T12:10:31Z start (12680 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/mods/wpdlike/wpd.py addq /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/pilot/s1xf ax /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/code/axmod.py A
+axmod: set WPAX_RUN to the store and WPAX_NAME to the addq NAME
+2026-12-12T12:10:31Z end rc=1
+REFUSE [no env] rc=1 unchanged=yes
+2026-12-12T12:10:31Z start (12661 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/mods/wpdlike/wpd.py addq /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/pilot/s1xf ax /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/code/axmod.py A
+axmod: WPAX_NAME=other but addq is adding ax
+2026-12-12T12:10:31Z end rc=1
+REFUSE [NAME mismatch] rc=1 unchanged=yes
+2026-12-12T12:10:31Z start (12661 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/mods/wpdlike/wpd.py addq /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/pilot/s1xf ax /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/code/axmod.py A
+axmod: WPAX_RUN=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/pilot/s1f but addq is adding to /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/pilot/s1xf
+2026-12-12T12:10:32Z end rc=1
+REFUSE [RUN mismatch] rc=1 unchanged=yes
+2026-12-12T12:10:32Z start (12660 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/mods/wpdlike/wpd.py addq /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/pilot/s1xf ax /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/code/axmod.py A
+axmod: WPAX_NAME must differ from the input names
+2026-12-12T12:10:32Z end rc=1
+REFUSE [NAME = an input name] rc=1 unchanged=yes
+2026-12-12T12:10:32Z start (12668 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/mods/wpdlike/wpd.py addq /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/pilot/s1xf ax /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/code/axmod.py A
+axmod: the store has no cpf extra nope of an accepted md5 (None)
+2026-12-12T12:10:32Z end rc=1
+REFUSE [input not registered] rc=1 unchanged=yes
+2026-12-12T12:10:32Z start (12664 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/mods/wpdlike/wpd.py addq /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/pilot/s1xf ax /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/code/axmod.py A
+axmod: the store has no cpl extra cpf of an accepted md5 (58dc59e4080d7b688c0b69b41508a13d)
+2026-12-12T12:10:32Z end rc=1
+REFUSE [cpl input written by a module not accepted (cpfmod)] rc=1 unchanged=yes
+2026-12-12T12:10:32Z start (12684 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/mods/wpdlike/wpd.py addq /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/pilot/s1xf ax /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/code/axmod.py A
+axmod: the store has no cpf extra cplc of an accepted md5 (2367c21d0bd60956f9c38361cfc93ad9)
+2026-12-12T12:10:32Z end rc=1
+REFUSE [cpf input written by a module not accepted (cplmod)] rc=1 unchanged=yes
+2026-12-12T12:10:32Z start (12683 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/mods/wpdlike/wpd.py addq /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/pilot/s1xf ax /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/code/axmod.py A
+axmod: cpf sidecar /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/pilot/s1xf/store/L00/c00234.cpf0.npz is not bound to this chunk and an accepted module (cpf_mmax < 2; no FD_2; no FY_2)
+2026-12-12T12:10:33Z end rc=1
+REFUSE [cpf input with cpf_mmax 0] rc=1 unchanged=yes
+2026-12-12T12:10:33Z start (12683 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/mods/wpdlike/wpd.py addq /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/pilot/s1xf ax /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/code/axmod.py B
+axmod: the function is A, not B
+2026-12-12T12:10:33Z end rc=1
+REFUSE [function B] rc=1 unchanged=yes
+2026-12-12T12:10:33Z start (12685 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/mods/wpdlike/wpd.py addq /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/pilot/s1xd ax /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/code/axmod.py A
+axmod: cpf sidecar /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/pilot/s1xd/store/L01/c00000.cpf.npz missing or damaged (run the cpf addq first)
+2026-12-12T12:10:33Z end rc=1
+REFUSE [damaged input sidecar (sha256)] rc=1 unchanged=yes
+2026-12-12T12:10:33Z start (12701 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/mods/wpdlike/wpd.py addq /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/pilot/s2 ax2 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/code/axmod.py A
+axmod: the store has no cpl extra cpl of an accepted md5 (None)
+2026-12-12T12:10:33Z end rc=1
+REFUSE [store without inputs] rc=1 unchanged=yes
+2026-12-12T12:10:33Z axtest refuse done
+2026-12-12T13:16:18Z axtest tB2 start, axmod md5 995444fe66510aab0f526104f014d42d
+2026-12-12T13:16:19Z start (10892 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/run/vm.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/mods/wpdlike/wpd.py addq /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/pilot/tB2 cpl /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/mods/cpl/cplmod.py both
+extra cpl: 1 chunks written, 29.6 CPU-s
+[vm] VmHWM 203300 kB, CPU 29.9 s
+2026-12-12T13:18:50Z end rc=0
+2026-12-12T13:18:50Z start (11989 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/mods/cpl/cplcheck.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/pilot/tB2 cpl 2d86d7ddae457d524ffc2a8708bc6b09
+cplcheck tB2 cpl: 1 chunks, 2 cells, 0 problems
+2026-12-12T13:18:51Z end rc=0
+2026-12-12T13:18:51Z start (12002 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/run/vm.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/mods/wpdlike/wpd.py addq /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/pilot/tB2 cpf /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/mods/cpf/cpfmod.py F
+extra cpf: 1 chunks written, 43.3 CPU-s
+[vm] VmHWM 408824 kB, CPU 43.5 s
+2026-12-12T13:22:34Z end rc=0
+2026-12-12T13:22:34Z start (11952 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/mods/cpf/cpfcheck.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/pilot/tB2 cpf 58dc59e4080d7b688c0b69b41508a13d 2 2
+{"run": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/pilot/tB2", "name": "cpf", "chunks": 1, "cells": 2, "values": 36, "isotony": 0, "problems": [], "nprob": 0, "cpu_per_cell": [21.586519696, 21.586519696, 21.586519696]}
+2026-12-12T13:22:35Z end rc=0
+2026-12-12T13:22:35Z start (11913 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/run/vm.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/mods/wpdlike/wpd.py addq /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/pilot/tB2 ax /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/code/axmod.py A
+extra ax: 1 chunks written, 0.1 CPU-s
+[vm] VmHWM 51760 kB, CPU 0.4 s
+2026-12-12T13:22:37Z end rc=0
+2026-12-12T13:22:37Z start (11977 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/run/vm.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/code/axcheck.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/pilot/tB2 ax 995444fe66510aab0f526104f014d42d cpl cpf
+axcheck /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/pilot/tB2 ax: 1 chunks, 2 cells, 0 problems
+[vm] VmHWM 32608 kB, CPU 0.1 s
+2026-12-12T13:22:38Z end rc=0
+2026-12-12T13:22:38Z start (11969 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/mods/wpdlike/wpd.py verify /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/pilot/tB2
+level 0: 720 cells, 360 chunks, 1 complete and consistent
+gphi element (2,1): not written
+360 chunk files or gphi elements not written: the summary below is over what is written
+case 1A: over 2 leaf cells meeting D^kappa: K3 <= 4048.17 (L 3791.25, threshold 21332.03), k3^psi <= 5.50314, k3^psi(nu) <= 81.4631  [run not finished: partial]
+verify: 0 problems
+2026-12-12T13:22:40Z end rc=0
+2026-12-12T13:22:40Z start (11967 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/run/vm.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/mods/wpdlike/wpd.py addq /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/pilot/tB2 ax /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/code/axmod.py A
+extra ax: 0 chunks written, 0.0 CPU-s
+[vm] VmHWM 51480 kB, CPU 0.2 s
+2026-12-12T13:22:41Z end rc=0
+2026-12-12T13:22:41Z axtest tB2 done
+2026-12-12T13:22:41Z axtest s2f start, axmod md5 995444fe66510aab0f526104f014d42d
+2026-12-12T13:22:41Z start (11908 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/run/vm.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/mods/wpdlike/wpd.py addq /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/pilot/s2f cpl /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/mods/cpl/cplmod.py both
+extra cpl: 1 chunks written, 76.9 CPU-s
+[vm] VmHWM 648072 kB, CPU 77.1 s
+2026-12-12T13:29:32Z end rc=0
+2026-12-12T13:29:33Z start (11704 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/mods/cpl/cplcheck.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/pilot/s2f cpl 2d86d7ddae457d524ffc2a8708bc6b09
+cplcheck s2f cpl: 1 chunks, 16 cells, 0 problems
+2026-12-12T13:29:34Z end rc=0
+2026-12-12T13:29:34Z start (11722 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/mods/cpf/cpfcheck.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/pilot/s2f cpf 58dc59e4080d7b688c0b69b41508a13d 2 2
+{"run": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/pilot/s2f", "name": "cpf", "chunks": 1, "cells": 16, "values": 288, "isotony": 0, "problems": [], "nprob": 0, "cpu_per_cell": [11.8675399924375, 11.8675399924375, 11.8675399924375]}
+2026-12-12T13:29:35Z end rc=0
+2026-12-12T13:29:35Z start (11741 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/run/vm.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/mods/wpdlike/wpd.py addq /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/pilot/s2f ax /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/code/axmod.py A
+extra ax: 1 chunks written, 1.0 CPU-s
+[vm] VmHWM 51480 kB, CPU 1.2 s
+2026-12-12T13:29:42Z end rc=0
+2026-12-12T13:29:42Z start (11786 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/run/vm.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/code/axcheck.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/pilot/s2f ax 995444fe66510aab0f526104f014d42d cpl cpf
+axcheck /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/pilot/s2f ax: 1 chunks, 16 cells, 0 problems
+[vm] VmHWM 32920 kB, CPU 0.1 s
+2026-12-12T13:29:43Z end rc=0
+2026-12-12T13:29:43Z start (11773 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/mods/wpdlike/wpd.py verify /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/pilot/s2f
+level 0: 4096 cells, 256 chunks, 1 complete and consistent
+255 chunk files or gphi elements not written: the summary below is over what is written
+case 2A: over 16 leaf cells meeting D^kappa: K3 <= 18593 (L 8614.12, threshold 71110.51), k3^psi <= 17.3635, k3^psi(nu) <= 554.4  [run not finished: partial]
+case 2S: over 16 leaf cells meeting D^kappa: K3 <= 2888.11 (L 12753.06, threshold 30728.58), k3^psi <= 3.44886, k3^psi(nu) <= 18.5662  [run not finished: partial]
+verify: 0 problems
+2026-12-12T13:29:45Z end rc=0
+2026-12-12T13:29:45Z start (11762 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/run/vm.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/mods/wpdlike/wpd.py addq /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/pilot/s2f ax /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/code/axmod.py A
+extra ax: 0 chunks written, 0.0 CPU-s
+[vm] VmHWM 48576 kB, CPU 0.2 s
+2026-12-12T13:29:46Z end rc=0
+2026-12-12T13:29:46Z axtest s2f done
+2026-12-12T13:29:46Z axtest s1f start, axmod md5 995444fe66510aab0f526104f014d42d
+2026-12-12T13:29:46Z start (11752 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/run/vm.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/mods/wpdlike/wpd.py addq /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/pilot/s1f cpl /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/mods/cpl/cplmod.py both
+extra cpl: 2 chunks written, 68.2 CPU-s
+[vm] VmHWM 405316 kB, CPU 68.4 s
+2026-12-12T13:35:33Z end rc=0
+2026-12-12T13:35:33Z start (11300 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/mods/cpl/cplcheck.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/pilot/s1f cpl 2d86d7ddae457d524ffc2a8708bc6b09
+cplcheck s1f cpl: 2 chunks, 8 cells, 0 problems
+2026-12-12T13:35:34Z end rc=0
+2026-12-12T13:35:34Z start (11252 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/mods/cpf/cpfcheck.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/pilot/s1f cpf 58dc59e4080d7b688c0b69b41508a13d 2 2
+{"run": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/pilot/s1f", "name": "cpf", "chunks": 2, "cells": 8, "values": 144, "isotony": 0, "problems": [], "nprob": 0, "cpu_per_cell": [16.576720399750002, 19.03343627275, 17.80507833625]}
+2026-12-12T13:35:35Z end rc=0
+2026-12-12T13:35:36Z start (11136 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/run/vm.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/mods/wpdlike/wpd.py addq /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/pilot/s1f ax /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/code/axmod.py A
+extra ax: 2 chunks written, 1.0 CPU-s
+[vm] VmHWM 51348 kB, CPU 1.2 s
+2026-12-12T13:35:43Z end rc=0
+2026-12-12T13:35:43Z start (11298 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/run/vm.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/code/axcheck.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/pilot/s1f ax 995444fe66510aab0f526104f014d42d cpl cpf
+axcheck /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/pilot/s1f ax: 2 chunks, 8 cells, 0 problems
+[vm] VmHWM 33108 kB, CPU 0.1 s
+2026-12-12T13:35:45Z end rc=0
+2026-12-12T13:35:45Z start (11273 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/mods/wpdlike/wpd.py verify /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/pilot/s1f
+level 0: 4096 cells, 1024 chunks, 2 complete and consistent
+1022 chunk files or gphi elements not written: the summary below is over what is written
+case 1A: over 4 leaf cells meeting D^kappa: K3 <= 5624.45 (L 3791.25, threshold 21332.03), k3^psi <= 5.99657, k3^psi(nu) <= 114.554  [run not finished: partial]
+case 1S: over 8 leaf cells meeting D^kappa: K3 <= 3.27786e+06 (L 6944.90, threshold 9217.45), k3^psi <= 126.047, k3^psi(nu) <= 25398.1  [run not finished: partial]
+verify: 0 problems
+2026-12-12T13:35:47Z end rc=0
+2026-12-12T13:35:47Z start (11299 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/run/vm.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/mods/wpdlike/wpd.py addq /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/pilot/s1f ax /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/code/axmod.py A
+extra ax: 0 chunks written, 0.0 CPU-s
+[vm] VmHWM 48772 kB, CPU 0.2 s
+2026-12-12T13:35:48Z end rc=0
+2026-12-12T13:35:48Z axtest s1f done

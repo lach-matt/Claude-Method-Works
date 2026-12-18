@@ -1,0 +1,36 @@
+ok   eq:ii-a-comm-split
+ok   telescoped comm-split, J=0
+ok   telescoped comm-split, J=1
+ok   telescoped comm-split, J=2
+ok   telescoped comm-split, J=3
+ok   telescoped comm-split, J=4
+ok   (I - R) sum_(j<1) R^j = I - R^1
+ok   (I - R) sum_(j<2) R^j = I - R^2
+ok   (I - R) sum_(j<3) R^j = I - R^3
+ok   (I - R) sum_(j<4) R^j = I - R^4
+ok   (I - R) sum_(j<5) R^j = I - R^5
+ok   lem:ii-a-7-1 B_L - B_R = B_L R2' - R1 B_R (as identity after substitution)
+ok   lem:ii-a-7-1 (2) j-identity
+ok   lem:ii-a-7-1 (1) pairing identity
+ok   (R3): chi V1 V2 u = V1V2(chi u) - V1((V2chi)u) - V2((V1chi)u) + (V2V1chi)u
+ok   z_k z_m = z_k (m > k), (1-z_{3j+1})(1-z_{3j}) = 1-z_{3j+1} for nested cut-offs
+ok   rho_tf rho_zf = varsigma
+ok   rho_tf^l rho_zf^q = varsigma^l rho_zf^(q-l)
+ok   rho_zf = rhat/(1+rhat), the ztf weight
+     (rho_zf/rho_tf)/(ztf weight) = rhat/(varsigma*(rhat + 1))
+ok   (rho_zf/rho_tf)/(ztf weight) is unbounded as varsigma -> 0 at rhat = 1
+     rho_tf/varsigma = (rhat + 1)/rhat
+ok   rho_tf/varsigma is unbounded on the cells rhat <= 1 near ztf (rhat -> 0)
+ok   int <xi>^-2 dxi = pi
+ok   trace constant |u(0)|^2 <= (1/2)||u||_H1^2
+ok   ||e^(-x^2)||_H1^2 = sqrt(2 pi)
+ok   e^(-x^2): |u(0)|^2 = 1 <= ||u||^2/2 = 1.2533
+ok   dist_H1(e^(-x^2), C_c^inf(R minus {0}))^2 >= 2 > 0
+     eps=0.1: ||u - phi_eps||_H1^2 = 23.734086  (>= 2)
+     eps=0.01: ||u - phi_eps||_H1^2 = 239.97258  (>= 2)
+     eps=0.001: ||u - phi_eps||_H1^2 = 2399.9973  (>= 2)
+ALL OK
+
+real	0m4.858s
+user	0m1.359s
+sys	0m0.043s

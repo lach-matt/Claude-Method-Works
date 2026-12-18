@@ -1,0 +1,14 @@
+[
+ {
+  "id": "RRWM2-nonneg-a",
+  "file": "83-localised-data.md",
+  "old": "du_A, in the gauge D(g) = 0 relative to Ĝ, and with q_A ≥ 0 on Q1 for every family.",
+  "new": "du_A, in the gauge D(g) = 0 relative to Ĝ, and with q_A ≥ 0 for every family where u_in ≤ v_1 and u_out ≤ u_1."
+ },
+ {
+  "id": "RRWM2-nonneg-b",
+  "file": "83-localised-data.md",
+  "old": "along each curve keeps the sign of its value on N; a curve that reaches Q1 starts on N ∩ Q1, where the densities are\nnonnegative, u and v not decreasing along it. ∎",
+  "new": "along each curve keeps the sign of its value on N; a curve that reaches a point where u_in ≤ v_1 and u_out ≤ u_1 starts\non N ∩ Q1, where the densities are nonnegative, u_in and u_out, equal there to v and u, not decreasing along it, as\ndu_in(P_A) = −g(P_in, P_A) and du_out(P_A) = −g(P_out, P_A) are nonnegative. ∎"
+ }
+]

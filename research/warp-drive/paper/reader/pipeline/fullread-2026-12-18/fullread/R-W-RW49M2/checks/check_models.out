@@ -1,0 +1,32 @@
+A  RW49-m2: the interior clause forces ℓ < depth, and the slope of β is at least 1/ℓ
+  PASS  the small datum ε t^m b((ϑ − 2t)/t)/M reaching angle t has C^m size ≤ ε for every t (j-th derivative ≤ ε t^(m−j))
+  PASS  ℓ = t/2 admitted and ℓ = t refused by the interior clause, for every depth t (control included)
+  PASS  every cut-off shape has max |β′| ≥ 1/ℓ (mean value theorem, three shapes)
+  PASS  the C¹ size of the extended datum is ≥ a/ℓ = 2a/t, unbounded as t → 0 (doubles per halving)
+  PASS  route 1′: ℓ = min(δ₁, η₂/2) = 1/16 for every depth t, so the slope bound 15/(8ℓ) = 30 is fixed
+  PASS  route 1′: the end point, at distance ≤ ℓ from 𝒦′, is interior to 𝒦^♯; control ℓ = η₂ is not
+B  route 1′: the extended support lies in the interior of 𝒦^♯ (product distance on a grid)
+  PASS  every extended point is within ℓ of its foot (1, w) ∈ 𝒦′ on its generator
+  PASS  so within η₂/2 of 𝒦′ and interior to 𝒦^♯, at every angle, the depth h(w) → 0 at w → 0 not entering
+  PASS  control: ℓ = η₂ is refused
+C  F3 and route 1′'s 𝒦″: the weight κ̄
+  PASS  old 𝒦^♯ = 𝒦′ = [−1, 1]: the point 1 ∈ 𝒦″ is not interior to 𝒦^♯, so no κ̄ exists
+  PASS  new: κ̄ = 1 on 𝒦′ ∪ (extended support within η₂/2), 0 beyond 1 + 3η₂/4 < 1 + η₂, values in [0, 1]
+  PASS  control: an extended support reaching 1 + η₂ leaves no room (1 + η₂ is not interior to 𝒦^♯)
+D  the bootstrap of lem:loc-t5-uniqueness in a transport toy
+  PASS  with θ′ < η/(M + |c|) every P₂ curve from 𝒦⁰ is in the P₁ tube from 𝒦″ on the slab, M = 100 notwithstanding
+  PASS  the old argument's condition |a₂ − a₁| T < η fails at these numbers (it needs smallness everywhere)
+  PASS  control: θ′ = 2η/(M + |c|) lets a curve from the edge of 𝒦⁰ leave the tube from 𝒦″
+  PASS  control: a density on the faces outside 𝒦″ is carried into 𝒯 by a P₂ curve that is no P₁ curve from 𝒦″
+E  n: ∪ against ∩
+  PASS  every point of N lies in the union (so it says nothing)
+  PASS  the intersection is the support set {u ≤ u₁ + ℓ on N_i, v ≤ v₁ + ℓ on N_o}
+  PASS  control: (0, v₁ + 1) is in the union and not in the intersection
+F  (e) W-RR49-2 with RW49-n1 against the steps of lem:loc-cone-borel
+  PASS  at every grid point the sum holds only jets the printed sentence lists
+  PASS  every point the printed sentence (with "v ≥ 0", "u ≥ 0") names lies on N
+  PASS  control: without them the sentence names points (0, v), v < 0, or (u, 0), u < 0, off N
+G  (e) RW49-m1 with F3's larger 𝒦^♯
+  PASS  η₂ = 1/10: the points with u ≤ 0 on the axis have v ≥ 1/10 > 0
+  PASS  η₂ = 1/5: the points with u ≤ 0 on the axis have v ≥ 0 (control: = 0)
+all PASS (24/24)

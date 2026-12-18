@@ -1,0 +1,9 @@
+**Proposition {#prop:iii-f1-3-3}** (tf-admissibility; [Hin26, Proposition 8.6] in dimension 4 + 1.) Assume e_Υ > 0
+and (C1), and fix all parameters but γ_Υ. There is γ_1 > 0 such that for γ_Υ ∈ (0, γ_1) (so that
+z = 4e_Υγ_Υ² ∈ (0, ½]) and every b near b_0, L_b^(·) is tf-admissible ([[def:i-c-5-1]]) with every weight β ∈ (0, 1].
+
+*Proof.* (i) of [[def:i-c-5-1]]: (0, 1] lies in an indicial gap, by [[prop:iii-f1-2-3]] (a), and the gap contains
+(0, β_+) with β_+ > 1. As N_tf depends only on the model, b plays no role. Fix α_+, s ∈ ℤ large, and by
+[[lem:iii-f1-3-2]] orders admissible at once for (2L_b)^(·), (□^C_b)^(·), the operator P̂′ with parameters (0, γ_Υ), and
+the operators P̂_τ with parameters (τγ_C, τγ_Υ), uniformly for γ_Υ ∈ [0, 1] and τ ∈ [0, 1]; by [[thm:i-c-4-3]] (3)
+kernels, annihilators and indices do not depend on these choices or on q with 2 − q in the gap.

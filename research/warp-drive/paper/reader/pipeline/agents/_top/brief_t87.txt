@@ -1,0 +1,70 @@
+You are T-87, a writer for the reader's edition of the mathematics paper "Five-Dimensional Vaidya Black Holes as
+High-Frequency Limits of Vacuum Spacetimes". The paper must be wholly self-contained: every proof in full, explicit
+constants, and only what is proved. Since the last full build (2026-11-20), the builders and readers of the proved
+evaluation of chapter 87's constants (work packages WPF, WPE, WPE-K, WPP, SLAB-G, WPH, W-DEC, W-L2, WP-D, WP-CPL, WP-Z,
+WP-CPF, WP-CPF2, WP-AX, WP-L4, WP-GF, PHI-C, PHI-G, PHI-F, RIG-*, PREFLIGHT, PORT-B and the A-APPC re-pins) have, in
+passing, noted places where the text of chapter 87 or of Appendix C should say something it does not, or says something
+a little differently from what the code had to read it as. None of those has been put into the text. Your job is to
+find every such item, decide for each what the text needs, and draft the exact changes, ready for an independent reader
+and then a merge.
+
+Known examples (find the rest yourself; do not take this list as complete):
+- R-WPP: the reading of 𝔨_B as max(𝔷, 𝔤₁) also needs 𝔨_B ≥ 𝔤₁, which holds at every node (𝔷 ≥ 2.83) but wants one
+  sentence in def:tl5-hfaleph-constants; forming 𝔮 by its bound 𝔮^Ξ wants a clause at the end of (a) of its lemma.
+  WPP also notes that three of its forms are readings rather than quotations (𝔨_B as max(𝔷, 𝔤₁), 𝔮_(jj′) by 𝔮^Ξ, the P3
+  items as the coefficient triples of the proof of thm:tl5-hfaleph4).
+- R-WPE: κ = κ′ = 1/100 is the evaluator's choice while the text leaves κ, κ′ in (0, 1/4]; a remark admits the
+  evaluator's untilted reading for the linear proposition but not for the rate hypothesis; and the rate test as the text
+  states it (at τ, with the tilt, on D^κ) is what the per-cell test checks.
+- WPH: the appendix does not state how the closing's budget is split, so H takes it as an explicit policy.
+- The coordinator's decision, on WPP's finding: the proved evaluation uses the text's 𝔤₁ = 1 + 2𝔰_♭ in every case (the
+  text already says this; check that nothing in the text says otherwise).
+- The author's decision on WP-Z's question (notes/DECISIONS.md): keep the text, with the weights z, z̲ as functions of
+  (u, v), and add no note about it. So the text's own statement stands; propose no remark on it.
+- W-DEC and W-L2: their levers (a) and (d) are constructions the text admits (R-W-L2); check whether the text says
+  plainly that they are admitted, and whether it should.
+- WP-AX: 𝔯₀ ≤ √2 𝔯_♯ is proved term by term (8/3 ≤ 2√2), and for what WPF reads 𝔯₀ enters k₁ only.
+
+WHAT YOU READ (paths relative to /home/user/Claude-Method-Works/research/warp-drive/paper/reader/):
+- WRITER-BRIEF.md and STYLE.md first: they govern the text you draft.
+- notes/reports/ and notes/reviews/ for every report or review dated 2026-11-21 or later (git log -- notes/ gives the
+  dates; STATUS.md summarises each). Search them for what they say about the text: "text", "wants", "should say",
+  "reading", "not quoted", "the text's", "remark", "sentence", "clause", "label", and every chapter label they cite.
+- notes/DECISIONS.md (the author's decisions; they bind you), STATUS.md (the coordinator's record; decisions marked
+  "decided by the coordinator (the author may overrule it)" bind you too unless they conflict with the author's).
+- chapters/87-ten-l5.md (12,077 lines; read the parts you need, by label, never whole) and proofs/P-APPC2.md (Appendix
+  C, confirmed, not merged; edits to it are drafted the same way). Other chapters only where a label points.
+
+DO:
+1. A table of every item found: the source (report or review, line), what it says, the text site (file, label, line),
+   and your disposition: CHANGE (the text needs a change), ALREADY (the text already says it; quote it), or NONE (the
+   text is right as it stands and the code's reading is its own business; say why). Be complete: a missed item is worse
+   than a NONE.
+2. For every CHANGE, the exact edit: the old text quoted verbatim with its line numbers, and the new text, ready to be
+   applied mechanically. Each edit must keep every proof complete and correct, every constant explicit, and claim
+   nothing that is not proved; if a change needs a proof (for instance 𝔨_B ≥ 𝔤₁ at every point the text uses, not only
+   at the evaluator's nodes), give the proof in full in the new text. No change may alter a proved constant, a pinned
+   target or a closing condition; if one would, stop and report it instead of drafting it.
+3. Check each edit against the labels and cross-references it touches (no dangling label, no label defined twice), and
+   against STYLE.md: lines of at most 120 characters, lowercase labels, no file or program names, no code, nothing about
+   how the text was produced.
+
+HAND OVER the draft at S/reader/proofs/T-87.md in the scratchpad (not in the repository; if that write is refused, put
+the whole draft in your hand-back text): the table, then the edits in order of file and line, then a list of what you
+checked. Label any computed figure computed.
+
+RULES.
+- Working directory /home/user/Claude-Method-Works/research/warp-drive/paper/reader/, branch ccr-af9edcf6-9a60sz, HEAD
+  ea00afcd. Absolute paths. Scratchpad S = /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad.
+  Work in S/t87/ and write the draft to S/reader/proofs/T-87.md.
+- Edit no repository file and commit nothing. Never write in the repository root. Do not read method/, drive/,
+  extracted/ or recovered/. Never use the Workflow tool; spawn no subagents. Never push to GitHub. Never run
+  assemble.py.
+- Every other agent's directory is read only. Never signal a process you did not start (the reference rerun PID 14955
+  and the jets pass's workers above all). If you run anything heavier than a grep: "echo 10 > /proc/self/autogroup; echo
+  800 > /proc/self/oom_score_adj;", nice 19, one thread, under 2.5 GB, only with more than 4,000 MB free.
+- Keep notes in S/t87/NOTES.md as you go; the container restarts without warning. Run "date -u" before writing any
+  time. Refer to the author as they/them. Plain prose, no AI language.
+
+HAND BACK once, when the draft is written, with a short summary: how many items were found, how many CHANGE, ALREADY
+and NONE, the edits in one line each, anything you stopped on, and the draft's path and md5.

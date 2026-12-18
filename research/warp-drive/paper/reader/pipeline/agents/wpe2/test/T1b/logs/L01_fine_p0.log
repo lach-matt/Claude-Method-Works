@@ -1,0 +1,4 @@
+== 2026-12-13T07:55:58Z L01 fine part 0/1
+07:58:26 fine L01 chunk 0: 16 boxes, 58.8 CPU-s (3.67 per box), 0 failed, VmHWM 417 MB
+08:00:57 fine L01 chunk 1: 16 boxes, 57.7 CPU-s (3.61 per box), 0 failed, VmHWM 417 MB
+Terminated

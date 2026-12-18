@@ -1,0 +1,11 @@
+{
+ "from_level": 0,
+ "s": 0.88,
+ "failing": [
+  14049
+ ],
+ "stuck": [],
+ "children": 4,
+ "nx": 16,
+ "r2_sha256": "38cb0e2d41180e308f25a0011c8bb35bf0e8de4f3a3953e6a543cafb7e6222d0"
+}

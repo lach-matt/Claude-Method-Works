@@ -1,0 +1,100 @@
+{
+ "zeta_range": {
+  "range_violations": 0,
+  "negative_control_violations": 1621,
+  "ok": true,
+  "cpu_s": 0.21601303699999996
+ },
+ "zeta_boxes": {
+  "cells": 3000,
+  "points": 18000,
+  "violations": 0,
+  "negative_control_violations": 950,
+  "ok": true,
+  "cpu_s": 0.2878931450000001
+ },
+ "zeta0_cells": {
+  "zeta1_rel_dev_If3_Ih3": [
+   6.661338147750939e-16,
+   6.661338147750939e-16
+  ],
+  "zeta1_never_below": true,
+  "none_is_portb": true,
+  "enclosure_violations": 0,
+  "swapped_control_violations": 1440,
+  "cells": 120,
+  "points": 720,
+  "ok": true,
+  "cpu_s": 10.089096238
+ },
+ "o2_cells": {
+  "cells": 24,
+  "points": 96,
+  "violations": {
+   "zp": 0,
+   "rsharp": 0,
+   "z1u": 0,
+   "z2u": 0
+  },
+  "kid_control_violations": {
+   "zp": 12,
+   "rsharp": 0,
+   "z1u": 0,
+   "z2u": 16
+  },
+  "ok": true,
+  "cpu_s": 20.423005427
+ },
+ "o2_contain": {
+  "values": {
+   "zp": [
+    1.0,
+    2.0,
+    Infinity,
+    1.0
+   ],
+   "rsharp": [
+    3.0,
+    4.0,
+    Infinity,
+    3.0
+   ]
+  },
+  "ok": true,
+  "cpu_s": 0.007385671000001537
+ },
+ "o2_cover": {
+  "synthetic": {
+   "zp": [
+    2.0,
+    1.0,
+    Infinity,
+    Infinity
+   ],
+   "rsharp": [
+    4.0,
+    3.0,
+    Infinity,
+    Infinity
+   ]
+  },
+  "self_exact": true,
+  "equals_contain_on_sources": true,
+  "halves_take_parent": true,
+  "widened_control_inf": true,
+  "ok": true,
+  "cpu_s": 5.323401218000001
+ },
+ "cover": {
+  "cells": 24921,
+  "identical_to_base_cover": true,
+  "pairwise_overlap_volume": 0.0,
+  "worst_pair": 0.0,
+  "volume": 3.903754019374901,
+  "dup_control_overlap": 0.00047685764729976654,
+  "drop_control_identical": false,
+  "ok": true,
+  "cpu_s": 62.36586053199999
+ },
+ "all_ok": true
+}

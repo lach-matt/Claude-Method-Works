@@ -57,7 +57,7 @@ is its average over SO(4); d, δ, □ and Υ̇⁰ commute with this average, the
 
 *The 1-form W* and the horizon functional.* Let
 
-    W* := r⁻²dv − dr/(r(r + r_h)) = r⁻²dt + r_hr⁻³f⁻¹dr
+    W* := r⁻²dv − dr/(r(r + r_h)) = r⁻²dt_s + r_hr⁻³f⁻¹dr
 
 ([[eq:iii-d1-2-1]]): smooth on {r > 0} in the ingoing chart, W* ∈ 𝒜², δW* = 0, dW* = 2r⁻³dv ∧ dr and □W* = 0
 ([[sec:iii-d1-2]]). For a 1-form J defined near the horizon sphere put
@@ -99,11 +99,11 @@ gives (δF)_v = r⁻³(∂_vq + f∂_rq), (δF)_r = −r⁻³∂_rq, and no angu
 function of (v, r), □_0φ = −r⁻³(∂_v(r³∂_rφ) + ∂_r(r³(∂_vφ + f∂_rφ))). For Q, δY + (dY)_(vr) = φ + qr⁻³ is constant on
 the sphere, so Q[Y] = r_h³ · 2π²(φ + qr_h⁻³).
 
-By [[prop:np-10-15]] (iii) the stationary solutions on {r > r_h} are A dt + B dr with A = a_0 + a_2r⁻² and
-B = b_3r⁻³f⁻¹ + b_1rf⁻¹. Boundedness forces b_1 = 0. In the ingoing chart, dt = dv − f⁻¹dr, so the form is
+By [[prop:np-10-15]] (iii) the stationary solutions on {r > r_h} are A dt_s + B dr with A = a_0 + a_2r⁻² and
+B = b_3r⁻³f⁻¹ + b_1rf⁻¹. Boundedness forces b_1 = 0. In the ingoing chart, dt_s = dv − f⁻¹dr, so the form is
 A dv + (B − Af⁻¹)dr, and B − Af⁻¹ = (b_3r⁻³ − a_0 − a_2r⁻²)f⁻¹ extends smoothly across r = r_h, where f has a simple
 zero, if and only if b_3 = r_h³(a_0 + a_2r_h⁻²). This leaves a two-dimensional space: a_0 = 0, a_2 = 1 gives W*, and
-a_0 = 1, a_2 = 0 gives dt + r_h³r⁻³f⁻¹dr, which equals m₀W* − (∂_v)^♭ as (∂_v)^♭ = (∂_t)^♭ = −f dt = −dt + m₀r⁻²dt.
+a_0 = 1, a_2 = 0 gives dt_s + r_h³r⁻³f⁻¹dr, which equals m₀W* − (∂_v)^♭ as (∂_v)^♭ = −f dt_s = −dt_s + m₀r⁻²dt_s.
 A solution decays only if a_0 = 0. For W*, a = r⁻² and b = −1/(r(r + r_h)), so a + fb = r⁻² − (r − r_h)r⁻³ =
 r_hr⁻³, φ = 0 and q = r³ · 2r⁻³ = 2. For (∂_v)^♭, a = −f and b = 1, so a + fb = 0, φ = 0 and q = r³f′ = 2m₀. So dψ
 has (φ, q) = (0, 0). Its components are m₀r⁻² + f = 1 and −m₀/(r(r + r_h)) − 1 = F′, so dψ = d(v + F); and

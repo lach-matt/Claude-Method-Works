@@ -1,0 +1,18 @@
+([[rem:is-summary]]). It locates, each to within 10⁻²¹, the 2629 elements of real part below 3 of the set Z of
+[[prop:is-iota]], which enter Λ through the generator 1 + 𝒵 of [[def:iii-i10-1-1]] ([[lem:is-z3]], [[sec:tab-is]]). From
+these it determines Λ ∩ {Re ≤ 3 + ε_+} ([[prop:is-lambda]]); it shows that (G) holds exactly for ε_K < μ_Z, and (G⁺)
+exactly for ε_+ < μ_Z, where μ_Z := ι_* + 356327𝔡₀ + 1116082𝔡₁ − 3, ι_* being a real root of P_390 near 2.1528705,
+satisfies 1.6747856·10⁻¹⁷ < μ_Z < 1.6747859·10⁻¹⁷ ([[lem:is-gap-z]], [[thm:is-gap]]); on the part Λ_ℬ of Λ built
+from the other generators the least excess above 3 is μ_G, with
+
+    1.64160217197·10⁻¹⁴ < μ_G < 1.64160217198·10⁻¹⁴.                                                  {#eq:is-mu}
+
+It gives 1.85753·10¹⁴ < N_Λ ≤ 909,507,124,095,312, k̄_0 = 3 and J_* = 15,000,015 ([[prop:is-count]]), and it raises the
+lower bound for d_acc at every admissible choice of the weights to 1.2250·10²⁷ ([[cor:is-lower]]). Finally it decides
+when ℰ_ind can omit 𝔡₀ ([[thm:is-d0]]): an admissible ℰ_ind that omits 𝔡₀ exists if and only if one explicit family of
+coefficients c_b vanishes at every b near b₀; c_b vanishes at b₀, at every non-rotating b and on the image of ad_(A(b)),
+and this paper does not determine it elsewhere. If c_b vanishes, (G) holds exactly for ε_K < μ♭_Z, where
+3.548125563·10⁻¹⁰ < μ♭_Z < 3.548125564·10⁻¹⁰, so for every ε_K < ε_Υ ([[def:iii-i10-1-3]]), and N_Λ ≤ 3,683,190,611
+([[cor:is-flat]]). Whether an admissible ℰ_ind can omit 𝔡₁ is not decided either. Neither question enters an upper bound
+for the loss d: the index sets as constructed serve with every ε_K < μ_Z, and the two questions decide only whether
+smaller index sets, with a larger ε_K and a smaller N_Λ, are available.

@@ -1,0 +1,10 @@
+2Ds   seed 2 u* -11/10  elements 2  windows [(-6.972, -6.748)]  xi* [-4.6052702 +/- 2.91e-8]  sub-boxes 47 (44 pure, 3 window)  b5 pieces 47  seed and A_c finite: True
+1Ds   seed 1 u* -11/10  elements 3  windows [(-7.685, -7.535), (-6.185, -6.035)]  xi* [-4.6052702 +/- 2.91e-8]  sub-boxes 48 (44 pure, 4 window)  b5 pieces 48  seed and A_c finite: True
+1DA   seed 1 u* -2  elements 2  windows [(-8.065, -7.955)]  xi* [-6.9077563 +/- 2.11e-8]  sub-boxes 24 (22 pure, 2 window)  b5 pieces 24  seed and A_c finite: True
+pilot seed 2 u* -2  elements 2  windows [(-8.065, -7.955)]  xi* [-6.9077563 +/- 2.11e-8]  sub-boxes 25 (23 pure, 2 window)  b5 pieces 25  seed and A_c finite: True
+PREPCHECK DONE
+
+real	0m1.047s
+user	0m0.236s
+sys	0m0.012s
+exit 0

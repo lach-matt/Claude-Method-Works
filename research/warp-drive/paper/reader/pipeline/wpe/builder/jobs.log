@@ -1,0 +1,41 @@
+12-11 05:44:25 test rc 0 cpu_s 0.1 wall 1 VmHWM_MB 8 maxrss_children_MB 97
+12-11 06:19:44 margins 2A rc 0 cpu_s 14.5 wall 79 VmHWM_MB 333 maxrss_children_MB 333
+12-11 06:22:27 margins 1S rc 0 cpu_s 28.9 wall 164 VmHWM_MB 564 maxrss_children_MB 563
+12-11 06:25:13 margins 2S rc 0 cpu_s 29.4 wall 166 VmHWM_MB 564 maxrss_children_MB 564
+12-11 06:25:23 build_r1 2A rc 0 cpu_s 1.4 wall 9 VmHWM_MB 139 maxrss_children_MB 139
+12-11 06:25:37 build_r1 1S rc 0 cpu_s 2.6 wall 14 VmHWM_MB 183 maxrss_children_MB 183
+12-11 06:25:52 build_r1 2S rc 0 cpu_s 2.5 wall 14 VmHWM_MB 183 maxrss_children_MB 183
+12-11 06:25:56 ucheck 2A 1S 2S rc 0 cpu_s 0.6 wall 4 VmHWM_MB 120 maxrss_children_MB 120
+12-11 06:31:02 cdecomp-light 2A rc 0 cpu_s 54.9 wall 306 VmHWM_MB 261 maxrss_children_MB 261
+12-11 06:42:39 cdecomp-light 1S rc 0 cpu_s 120.1 wall 697 VmHWM_MB 436 maxrss_children_MB 436
+12-11 06:52:25 cdecomp-light 2S rc 0 cpu_s 99.7 wall 585 VmHWM_MB 437 maxrss_children_MB 437
+12-11 06:56:49 validate 2A v1,v2,base,pt rc 0 cpu_s 46.2 wall 265 VmHWM_MB 181 maxrss_children_MB 181
+12-11 07:04:40 validate 1S v1,v2,base,pt rc 0 cpu_s 79.0 wall 470 VmHWM_MB 327 maxrss_children_MB 327
+12-11 07:12:46 validate 2S v1,v2,base,pt rc 0 cpu_s 81.7 wall 485 VmHWM_MB 327 maxrss_children_MB 327
+12-11 07:12:46 pipe1 done 2A 1S 2S
+12-11 07:16:49 validate 1A pt rc 0 cpu_s 36.3 wall 244 VmHWM_MB 134 maxrss_children_MB 134
+12-11 07:20:26 r1m pilot 1A SUB 2 rc 0 cpu_s 30.6 wall 195 VmHWM_MB 233 maxrss_children_MB 233
+12-11 07:32:14 r1m 1A 4 1.01 rc 0 cpu_s 118.2 wall 680 VmHWM_MB 633 maxrss_children_MB 633
+12-11 07:42:58 r1m 2A 4 1.01 rc 0 cpu_s 116.6 wall 645 VmHWM_MB 625 maxrss_children_MB 633
+12-11 08:01:54 r1m 1S 4 1.01 rc 0 cpu_s 203.9 wall 1135 VmHWM_MB 1041 maxrss_children_MB 1041
+12-11 08:20:49 r1m 2S 4 1.01 rc 0 cpu_s 203.3 wall 1135 VmHWM_MB 1066 maxrss_children_MB 1066
+12-11 08:20:49 pipe2 done 1A 2A 1S 2S
+12-11 08:24:20 r1c 1A depth 1 rc 0 cpu_s 35.5 wall 198 VmHWM_MB 258 maxrss_children_MB 258
+12-11 08:24:20 pipe4 done depth 1 1A
+12-11 09:22:33 nodecheck 1A 1S rc 0 cpu_s 0.3 wall 2 VmHWM_MB 66 maxrss_children_MB 82
+12-11 09:22:35 ucheck 1A rc 0 cpu_s 0.3 wall 2 VmHWM_MB 65 maxrss_children_MB 68
+12-11 09:25:15 r1c 2A depth 1 rc 0 cpu_s 37.5 wall 160 VmHWM_MB 260 maxrss_children_MB 260
+12-11 09:30:48 r1c 1S depth 1 rc 0 cpu_s 78.6 wall 332 VmHWM_MB 421 maxrss_children_MB 421
+12-11 09:35:54 r1c 2S depth 1 rc 0 cpu_s 73.5 wall 306 VmHWM_MB 395 maxrss_children_MB 394
+12-11 09:35:54 pipe4 done depth 1 2A 1S 2S
+12-11 09:35:54 pipe5 a done
+12-11 09:46:10 r1c 1A depth 2 rc 0 cpu_s 147.9 wall 598 VmHWM_MB 671 maxrss_children_MB 671
+12-11 09:56:49 r1c 2A depth 2 rc 0 cpu_s 152.9 wall 639 VmHWM_MB 691 maxrss_children_MB 691
+12-11 09:56:49 pipe4 done depth 2 1A 2A
+12-11 09:56:49 pipe5 b done
+12-11 10:23:05 r1c 1S depth 2 rc 0 cpu_s 503.0 wall 1562 VmHWM_MB 1340 maxrss_children_MB 1340
+12-11 10:47:40 r1c 2S depth 2 rc 0 cpu_s 474.1 wall 1475 VmHWM_MB 1341 maxrss_children_MB 1341
+12-11 10:47:40 pipe4 done depth 2 1S 2S
+12-11 10:47:40 pipe5 b done
+12-11 11:23:18 pipe5 c done
+12-11 11:57:05 pipe5 d done

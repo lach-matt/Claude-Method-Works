@@ -1,0 +1,110 @@
+{
+ "outermost_letter": {
+  "symA": {
+   "ok": true,
+   "control_failed": true,
+   "info": "31 words from 10 canonical: max rel. midpoint difference 6.8e-16, overlap True; wrong index: 4.88e-01"
+  },
+  "routeA": {
+   "ok": true,
+   "control_failed": true,
+   "info": "compact values: max rel. midpoint difference 4.1e-15, overlap True; upper ends max rel. 1.4e-15; control 7.77e-07"
+  },
+  "symB": {
+   "ok": true,
+   "control_failed": true,
+   "info": "31 words from 10 canonical: max rel. midpoint difference 1.5e-15, overlap True; wrong index: 1.06e+00"
+  },
+  "routeB": {
+   "ok": true,
+   "control_failed": true,
+   "info": "compact values: max rel. midpoint difference 5.4e-15, overlap True; upper ends max rel. 2.6e-15; control 8.23e-07"
+  }
+ },
+ "flip_one_word_len2": {
+  "symA": {
+   "ok": false,
+   "control_failed": true,
+   "info": "31 words from 10 canonical: max rel. midpoint difference 1.9e+00, overlap False; wrong index: 4.88e-01"
+  },
+  "routeA": {
+   "ok": false,
+   "control_failed": true,
+   "info": "compact values: max rel. midpoint difference 2.0e+00, overlap False; upper ends max rel. 4.5e-02; control 2.00e+00"
+  },
+  "symB": {
+   "ok": false,
+   "control_failed": true,
+   "info": "31 words from 10 canonical: max rel. midpoint difference 1.2e+00, overlap False; wrong index: 1.06e+00"
+  },
+  "routeB": {
+   "ok": false,
+   "control_failed": true,
+   "info": "compact values: max rel. midpoint difference 2.0e+00, overlap False; upper ends max rel. 3.1e-02; control 2.00e+00"
+  },
+  "word": [
+   0,
+   3
+  ]
+ },
+ "flip_one_word_len3": {
+  "symA": {
+   "ok": true,
+   "control_failed": true,
+   "info": "31 words from 10 canonical: max rel. midpoint difference 2.1e-16, overlap True; wrong index: 4.88e-01"
+  },
+  "routeA": {
+   "ok": true,
+   "control_failed": true,
+   "info": "compact values: max rel. midpoint difference 4.1e-15, overlap True; upper ends max rel. 1.2e-15; control 7.77e-07"
+  },
+  "symB": {
+   "ok": true,
+   "control_failed": true,
+   "info": "31 words from 10 canonical: max rel. midpoint difference 1.8e-16, overlap True; wrong index: 1.06e+00"
+  },
+  "routeB": {
+   "ok": true,
+   "control_failed": true,
+   "info": "compact values: max rel. midpoint difference 5.4e-15, overlap True; upper ends max rel. 2.6e-15; control 8.23e-07"
+  },
+  "word": []
+ },
+ "flip_one_word_len4": {
+  "symA": {
+   "ok": true,
+   "control_failed": true,
+   "info": "31 words from 10 canonical: max rel. midpoint difference 2.1e-16, overlap True; wrong index: 4.88e-01"
+  },
+  "routeA": {
+   "ok": true,
+   "control_failed": true,
+   "info": "compact values: max rel. midpoint difference 4.1e-15, overlap True; upper ends max rel. 1.2e-15; control 7.77e-07"
+  },
+  "symB": {
+   "ok": true,
+   "control_failed": true,
+   "info": "31 words from 10 canonical: max rel. midpoint difference 1.8e-16, overlap True; wrong index: 1.06e+00"
+  },
+  "routeB": {
+   "ok": true,
+   "control_failed": true,
+   "info": "compact values: max rel. midpoint difference 5.4e-15, overlap True; upper ends max rel. 2.6e-15; control 8.23e-07"
+  },
+  "word": []
+ },
+ "nearest_rounding": {
+  "cover": {
+   "ok": true,
+   "control_failed": true,
+   "info": "320 leaves x counts covered exactly; one left out caught True; inward rounding caught True"
+  }
+ },
+ "inward_rounding": {
+  "cover": {
+   "ok": false,
+   "control_failed": true,
+   "info": "320 leaves x counts covered exactly; one left out caught True; inward rounding caught True"
+  }
+ }
+}

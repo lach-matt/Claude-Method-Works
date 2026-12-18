@@ -1,0 +1,5 @@
+start Sun Dec 13 06:31:06 UTC 2026 avail 10470MB: python3 conv_s2_block.py
+seed2 N40 vs N56, all 61 rows: R 5.4e-60@v=[3.500 Rv 8.4e-60@v=[2.150 s 3.3e-61@v=[3.500 g1u 7.7e-61@v=[3.500 Wu 1.5e-61@v=[3.500 Z 9.3e-60@v=[1.950 bu 8.6e-61@v=[3.500 rho 1.1e-60@v=[3.500
+rusage: exit 0 cpu_user 0.1 s cpu_sys 0.0 s maxrss 27 MB wall 0.4 s
+exit 0
+end Sun Dec 13 06:31:07 UTC 2026 wall 1 s

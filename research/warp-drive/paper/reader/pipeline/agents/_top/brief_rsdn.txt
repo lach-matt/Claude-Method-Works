@@ -1,0 +1,107 @@
+You are R-S-DN, an independent reader for the reader's edition of the mathematics paper "Five-Dimensional Vaidya Black
+Holes as High-Frequency Limits of Vacuum Spacetimes". Chapter 87 (chapters/87-ten-l5.md; it prints as Chapter 57)
+contains thm:tl5-dn, double-null coordinates for a metric close to the background ĝ. The author decided on 2026-12-13
+(notes/DECISIONS.md, that date's entry, item 4) that the double-null form of the continued spacetime is not claimed now,
+but parked: made identifiable and resumable from the repository, by the warp session or by this one, with everything a
+fresh instance needs to take it up. A placeholder stands at notes/parked/DOUBLE-NULL.md.
+
+A scoping analyst, S-DN, wrote the parking document that is to replace it. Its main claims:
+- the statement the form would add: a corollary cor:tl5-beyond-dn after P-CONT's draft theorem thm:tl5-beyond
+  (proofs/P-CONT.md, md5 606cabd5): under the hypothesis that, for each case, the constants of thm:tl5-dn's two families
+  formed for the case's ĝ satisfy its inequalities with ε̄ = ε_𝔰·𝔰_*^ℵ in place of ε, (a) g̃ = (Ψ⁻¹)*g is in the
+  paper's double-null gauge on [−10, u*−η] × [1/2, 7/2−η] × S³, and (b) with the seed below v = 1/2 it is the unique
+  solution of def:tl5-problem on [−10, u*−η] × [0, 7/2−η] × S³, by cor:tl5-cip-staged (c); regions about
+  [−10, −2.08] × [0, 3.42] for D_A and [−10, −1.189] × [0, 3.411] for D*, less 3η₀^in; it would claim two of the four
+  things P-CONT's rem:tl5-beyond disclaims (that the metric solves def:tl5-problem, and joins the seed across v = 1/2),
+  the other two following from the same uniqueness;
+- thirteen obligations D1 to D13 per case, the same in all three cases: D1–D5 and D7 met once the continuation
+  statement's markers close; D6 (a collar of width ρ with R > 0), D8 (a value of ε_*), D9 (the constants L, L₂, Λ₀,
+  Λ₀′, Λ₁, Λ₂, M₁, Ĵ, Ĵ⁻, b_min, b_∞ for both families), D10–D12 (the inequalities, the binding one
+  η₁^in(1 + 2(Ĵ+1)/b_min) ≤ 1/2) and D13 (ε_𝔰 and 𝔰_*^ℵ) new; only 𝔰_*^ℵ comes free, from H's run on the final store;
+  the text leaves unstated that η₀, η₁, η₂ are monotone in ε, any value of ε_*, the collar, and any evaluation of ε_𝔰;
+- the main finding, a FLOAT measurement and not an enclosure: as thm:tl5-dn and lem:tl5-hf-conversions (b) stand, no
+  computation can meet the obligation; the 𝔰_*^ℵ needed is about 10^−16.8 for (1, D_A), 10^−108.8 for (2, D*) and
+  10^−158.7 for (1, D*), against a budget (31/40)·𝔰₁ of about 10^−4.05 and 10^−4.41 (none recorded for (1, D*)); causes
+  ε_𝔰 ≈ 2.7·10⁴ and the Grönwall rate of the ingoing family (the angular velocity of a perturbed ingoing generator
+  growing like Ω̂²/R², the lapse growing toward the horizon at u = −1 near D*'s edge); a time-dependent rate with a
+  weight on the slopes brings the need to about 10^−11.5, 10^−15.8 and 10^−19.2 (measured); a frame form of ε and a
+  time-dependent weight on the angular slope might close (1, D_A) (estimated, undecided);
+- the method and cost (T0 about 1 CPU-hour; T1 4–8 pages of text; T2 10–20 pages; enclosures 2–8 CPU-hours for
+  (1, D_A) and 3–20 per D* case), the storage table A1–A13, and the order of resumption in its §5.
+Your job is to find out whether these claims are true, and whether a fresh instance (the warp session, with no access
+to this session's scratchpad) could resume the work from the document and the repository alone. Nothing S-DN says
+counts until you have checked it.
+
+- Working directory: /home/user/Claude-Method-Works/research/warp-drive/paper/reader/, branch ccr-af9edcf6-9a60sz.
+  Absolute paths. Scratchpad /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad,
+  written S/ below. Work in S/rsdn/ only.
+
+WHAT YOU READ.
+- The document: notes/reports/S-DN-DOUBLE-NULL.md (md5 49d366f9; S-DN's S/sdn/DOUBLE-NULL.md, byte-identical), and
+  S-DN's short report notes/reports/S-DN.md (b4d9085a). S-DN's brief: S/brief_sdn.txt (if absent, its entry in
+  S/briefs.txt). Its notes: S/sdn/NOTES.md. The coordinator has already copied S-DN's code, results and G0's two
+  interpolants (the document's A3 and A4) into notes/parked/dn/ (MD5SUMS checked); work from that copy, or from S/sdn/,
+  read only.
+- The text, by grep and line range, never whole files: chapters/87-ten-l5.md (md5 102eaeba; check it first): all of
+  sec:tl5-dn (thm:tl5-dn, its definitions, eq:tl5-dn-eps, def:tl5-dn-constants, lem:tl5-dn-gronwall, lem:tl5-dn-family,
+  eq:tl5-dn-region, rem:tl5-dn-use), lem:tl5-hf-conversions, cor:tl5-cip-staged, def:tl5-problem, def:tl5-wg-domains,
+  rem:tl5-beyond, and the uses of thm:tl5-dn at about lines 2011, 2549, 3575, 4749–4770 and 5157–5158; proofs/P-CONT.md
+  (thm:tl5-beyond and its new rem:tl5-beyond); proofs/P-APPC2.md where the document cites it.
+- The reports it cites (its A2 row), at least: notes/reports/SCOPE-W.md and notes/reviews/R-SCOPE-W.md (C10), WP-D.md
+  (§5.4, §7, §9), WPH.md, PROD-PREP.md (§4), the G0 reports, rule/README.md.
+
+CHECK:
+1. The corollary. Is it true as stated under its hypothesis, by thm:tl5-dn and cor:tl5-cip-staged (c)? Is each
+   hypothesis of thm:tl5-dn matched to an obligation, with nothing missing? Recompute the regions from the text (u*, η,
+   η₀^in and the domains). Does conclusion (b) really give uniqueness on [−10, u*−η] × [0, 7/2−η] × S³ including the
+   seed, and do the two further disclaimed items follow from it as the document says? Check its relation to
+   P-CONT's draft: labels, placement, and that it does not contradict the draft's remark.
+2. The obligations D1–D13. For each, the line in the text that imposes it and the result or certificate that meets it,
+   case by case. Is "met once the continuation statement's markers close" right for D1–D5 and D7? Are the unstated
+   items (monotonicity in ε, ε_*, the collar, ε_𝔰) really unstated, and is monotonicity true?
+3. The measurement. Read dnconst.py, solve.py, summ.py and sprof.py in full. Check the formulae against
+   def:tl5-dn-constants, lem:tl5-dn-gronwall, lem:tl5-dn-family and lem:tl5-hf-conversions (b), factor by factor, and
+   how the float stand-ins (G0's interpolants, the seed) enter. Rerun at least one case yourself (python3 -I dnconst.py
+   1A g0 24 17 13, about 130 CPU-s, in your own directory; it reads the interpolant from where S-DN's code expects it,
+   so copy as needed) and check its numbers reproduce. Is the shortfall robust: would any reasonable error in the
+   stand-ins move 13 decades for (1, D_A), or 100 for D*? The exponential capped in two D* runs: does the cap bias the
+   figure toward or away from the finding? A FLOAT figure labelled proved, or a finding that does not follow from the
+   measurement, is an M finding.
+4. The sharpenings: check the measured ones (time-dependent rate, slope weight) are measured as said and that the
+   sharpened rate is a valid rate under the text's own lemmas once rewritten; say whether the unmeasured ones (frame form
+   of ε, time-dependent angular weight) are plausible, and what T0 must compute.
+5. The costs (T0, T1, T2, the enclosures through addq) against their sources.
+6. Storage (§4, A1–A13): each artefact exists where the document says, at the md5 it gives; each "scratch only" claim
+   checked with git ls-files; the checkpoint branch head checked with git ls-remote only (NEVER git fetch it; it is
+   about 3 GB). In particular: the document names the fixed wpd.py as S/rwpd/code_fix/wpd.py (md5 1477e3e6), but the
+   jets pass now running uses S/wpdp/wpd.py (md5 15288c29) with S/wpdp/gf/, installed after WP-GF; say which a
+   resumption needs and correct the table. Update A3 and A4 to their repository location notes/parked/dn/. Say what
+   else must be in the repository for the warp session to resume without this session's scratchpad.
+7. The order of resumption (§5): complete, in the right order, each step's precondition stated, and the author's
+   open decisions listed. Could a fresh instance follow it?
+8. Every line reference and md5 in the document, checked against the files by program.
+
+DELIVER a review at S/reader/reviews/R-S-DN.md. Findings graded M (a false claim, a corollary stated stronger than
+thm:tl5-dn gives, a measurement that does not show what is claimed, a storage claim that would leave a resumption
+without something it needs), m (a gap or mislabel that changes no conclusion) or n (wording); each with file and line,
+what is wrong, and the fix. A fixed copy of the document at S/rsdn/DOUBLE-NULL.fixed.md, written to stand at
+notes/parked/DOUBLE-NULL.md (with A3 and A4 at notes/parked/dn/), with every finding applied. Verdict: CONFIRMED,
+CONFIRMED WITH THE FIXED COPY, or NOT CONFIRMED with what would settle it.
+
+RULES.
+- Edit no repository file and commit nothing; write your review only to S/reader/reviews/ in the scratchpad. Never write
+  in the repository root. Do not read method/, drive/, extracted/ or recovered/. Never use the Workflow tool; spawn no
+  subagents. Never push to GitHub. Never run git fetch.
+- Never run anything against S/wpdp/runs/p1A or write anything under S/wpdp/ or S/bsolv/. S/sdn/ and every other
+  agent's directory are read only; copy what you need into S/rsdn/. Never signal a process you did not start.
+- Every job: begin with "echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj; ulimit -v 2500000;",
+  nice 19, OMP_NUM_THREADS=OPENBLAS_NUM_THREADS=MKL_NUM_THREADS=1, PYTHONDONTWRITEBYTECODE=1 (note python3 -I ignores
+  it: run from your own directory and remove any __pycache__ you create), one at a time, started only if "free -m" shows
+  more than 4,000 MB available, background commands with an explicit timeout under 100 minutes, about one CPU-hour in
+  all. All four cores are busy, so jobs run slowly. Keep your files under 100 MB. One background waiter per job.
+- Keep notes in S/rsdn/NOTES.md as you go; the container restarts without warning, so the notes must let a fresh
+  instance resume. Run "date -u" before writing any time. Refer to the author as they/them. Plain prose, no AI language.
+
+HAND BACK once, when the review is written, with: the verdict; the findings by grade, one line each; what must be moved
+into the repository for a resumption without this session's scratchpad; the review's path and md5, and the fixed
+copy's. If a write to S/reader/reviews/ is refused, put the whole review in your hand-back text instead.

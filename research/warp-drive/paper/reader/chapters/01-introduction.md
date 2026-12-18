@@ -53,19 +53,20 @@ the same properties are also constructed from the waves' free data at past null 
 and at past null infinity they obey the five-dimensional Bondi mass law with the prescribed radiation field
 ([[thm:bondi-law]]).
 
-Beyond that domain, and outside the black hole, we prove that in the class the development of a continuation of their
-data beyond a ball about the hole settles at late times to five-dimensional Tangherlini of a nearby mass, and that the
-developments of their perturbations without symmetry that are small in Hintz's data class settle to slowly rotating
-Myers–Perry black holes ([[thm:settling]]). The route is Hintz's proof of the nonlinear stability of Kerr [Hin26],
-carried into five dimensions: every input that depends on the dimension is established at Tangherlini, the class removes
-his boosts, rotations and their gauge modifications, and without it they are restored, with the inputs at every nearby
-Myers–Perry parameter proved by perturbation from Tangherlini, in the manner of [HHV21], and the charges by which the
-gluing at large radius matches the Myers–Perry family determined. The proof is written out in full in spacetime
-dimension n + 1 = 5: his stability paper, the parts of his companion papers [Hin26a, Hin26c, Hin23a] that the route
-uses, and the gluing of [CD03], part by part, from statements of those papers that hold in every dimension. We also
-prove that the development of g_λ's own data settles, with no gluing, in a class wider by half-integer orders, and the
-linear solution's settling in a Regge–Wheeler-type gauge and in harmonic gauge; and we prove the two-dust and
-restricted-Vlasov counterparts, state the constants, and state the scope.
+Beyond that domain, and outside the black hole, we prove that in the class the development of a continuation of the data
+of the solutions of [[thm:main]] beyond a ball about the hole settles at late times to five-dimensional Tangherlini of a
+nearby mass, and that the developments of their perturbations without symmetry that are small in Hintz's data class
+settle to slowly rotating Myers–Perry black holes ([[thm:settling]]). The route is Hintz's proof of the nonlinear
+stability of Kerr [Hin26], carried into five dimensions: every input that depends on the dimension is established at
+Tangherlini, the class removes his boosts, rotations and their gauge modifications, and without it they are restored,
+with the inputs at every nearby Myers–Perry parameter proved by perturbation from Tangherlini, in the manner of [HHV21],
+and the charges by which the gluing at large radius matches the Myers–Perry family determined. The proof is written out
+in full in spacetime dimension n + 1 = 5: his stability paper, the parts of his companion papers [Hin26a, Hin26c,
+Hin23a] that the route uses, and the gluing of [CD03], part by part, from statements of those papers that hold in every
+dimension. We also prove that, for the solutions constructed from past null infinity, the development of their own data
+settles, with no gluing, in a class wider by half-integer orders, and the linear solution's settling in a
+Regge–Wheeler-type gauge and in harmonic gauge; and we prove the two-dust and restricted-Vlasov counterparts, state the
+constants, and state the scope.
 
 The two theorems share their architecture. Both reduce the vacuum equations in the symmetry class to 2+1 gravity
 coupled to free waves with a flat, positive-definite target ([[prop:reduction]]; [HL18] (1.3)); both build an
@@ -100,7 +101,7 @@ Point by point; HL is [HL18], T is [Tou23a], LR is [LR20], and "here" is this pa
   waves on the target (3/2) dψ² + 2 dω² ([[prop:reduction]]), identified, and not used in the proof.
 - *Gauge.* HL: elliptic (maximal slices, conformally flat). T: generalised wave. LR: double null. Here: the wave-map
   gauge relative to the limit g0.
-- *Background.* HL: small, near Minkowski (the smallness condition of Theorem 4.2). T: small, his (2.9), with an
+- *Background.* HL: small, near Minkowski (the smallness condition of their Theorem 4.2). T: small, his (2.9), with an
   asymptotically planar phase, his (2.10). LR: large and angularly regular, on a double null domain short in one null
   direction (u̲* ≤ ε, ε depending on the bound C of the data, their Theorem 1.9). Here: five-dimensional Vaidya with
   a black hole; no smallness of μ0, A or env.
@@ -156,8 +157,13 @@ lie in it, d > 1.403 × 10²⁰ at every admissible choice of the weights ([[thm
 index sets as the proofs construct them ([[cor:is-lower]]), while d < 1.42556 × 10³⁸ at one admissible choice of the
 index sets, weights, orders and inner products ([[thm:uc-integer]]). A
 high-frequency theorem, whose expansion parameter is the wavelength over the curvature length, does not apply at a
-prescribed wavelength of 10 l5; there existence holds where the solution is the seed and on a strip beyond it whose
-width is not estimated ([[thm:ten-l5]]). [[ch:scope]] collects these statements.
+prescribed wavelength of 10 l5. There, at two seeds with one amplitude and one envelope, which is C³ and not C⁴
+([[def:tl5-seeds]]), and with the problem posed on two null cones, existence holds where the solution is the seed and,
+when the ingoing data cone ends at u* < u₀, before an explicit areal radius inside the horizon ([[def:tl5-problem]],
+[[lem:tl5-seed]] (a)), on a strip beyond the seed whose width is not estimated ([[thm:ten-l5]]); for an ingoing data
+cone that ends outside the seed's horizon, u* < −1, existence on a whole region of a solution close to an explicit
+background is reduced to explicit inequalities on the background, its residual and the data, and these are established
+for no background at 10 l5 ([[thm:tl5-hf]], [[rem:tl5-beyond]]). [[ch:scope]] collects these statements.
 
 ### Organisation of the paper {#sec:organisation}
 

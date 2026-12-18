@@ -1,0 +1,39 @@
+== integ 15:24:54
+built /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpgf/ptree and /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpgf/srun (level 0: cells [784, 776] of p1A)
+gf_install -> 1e5294a6cd539fb42718318bf71e1f88
+ProdBackground.cell_jets is gffix cell_jets_gf  rc 0
+neg: a gffix.py with another md5 -> refused (rc 1): gf/gffix.py has md5 9decbda6906f7f180dc60609f653e27c; wpd.py pins 1e5294a6cd539fb42718318bf71e1f88
+    Z = np.load(SR + '/store/L00/c00000.npz'); m = json.loads(str(Z['meta']))
+  File "/usr/local/lib/python3.13/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpgf/srun/store/L00/c00000.npz'
+  File "/usr/local/lib/python3.13/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpgf/srun/store/L00/c00000.gfprobe.npz'
+  element (1,2) mu 1: batch 161/162 (8 cells) 0 CPU-s; 12 s
+  element (1,2) mu 1: batch 162/162 (8 cells) 0 CPU-s; 12 s
+2026-12-12T15:25:09Z gphi/el_1_2 cells 1296 cpu 0.1 s G^rho <= 1.89992 VmHWM 56 MB sha 123bbb3a9115e9e2 [WP-GF fix, gffix 1e5294a6]
+record keys ['GJ_0', 'GJ_1', 'GJ_2', 'GJ_3', 'Grho', 'Gw_0', 'Gw_1', 'Gw_2', 'Gw_3', 'finite', 'grid', 'meta', 'ncells'] Grho 1.8999180793762207 want 1.8999180793762207 gf {'gffix_md5': '1e5294a6cd539fb42718318bf71e1f88', 'provenance': {'whole': 1296}, 'seeded_batches': []}
+verify: 
+chunks.log: 2026-12-12T15:25:09Z gphi/el_1_2 cells 1296 cpu 0.1 s G^rho <= 1.89992 VmHWM 56 MB sha 123bbb3a9115e9e2 [WP-GF fix, gffix 1e5294a6]
+  element (2,2) mu 1: batch 156/162 (8 cells) 0 CPU-s; 11 s
+  element (2,2) mu 1: batch 157/162 (8 cells) 0 CPU-s; 11 s
+  element (2,2) mu 1: batch 158/162 (8 cells) 0 CPU-s; 11 s
+  element (2,2) mu 1: batch 159/162 (8 cells) 0 CPU-s; 12 s
+  element (2,2) mu 1: batch 160/162 (8 cells) 0 CPU-s; 12 s
+  element (2,2) mu 1: batch 161/162 (8 cells) 0 CPU-s; 12 s
+  element (2,2) mu 1: batch 162/162 (8 cells) 0 CPU-s; 12 s
+2026-12-12T15:25:23Z gphi/el_2_2 cells 1296 cpu 595.5 s G^rho <= 5.98533 VmHWM 56 MB sha 635d261eb36d2f12 [WP-GF fix, gffix 1e5294a6]
+  rc 0
+record Grho 5.985320867851448 gf {'seed_mode': 'keep', 'seeded_batches': [0, 1, 2], 'provenance': {'whole': 1272}, 'residue_cells': 1280} seeded batches 0-2 unchanged: True
+verify:  rc 1
+again: gphi element (2,2) already complete rc 0
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpgf/ptree wpd.py md5 15288c29076a7b9c0b2d9ab6a8e4c9fb -> selftest: 34 of 34 passed, 3.0 CPU-s  rc 0
+   failing lines: []
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpgf/ptree_l4 wpd.py md5 042da6c7cdcf7400e995ce37e05b01c0 -> selftest: 65 of 65 passed, 7.6 CPU-s  rc 0
+   failing lines: []
+== end 15:25:44
+
+[run.sh] rc 0 cpu 26.2 s wall 50 s maxrss 79 MB

@@ -1,0 +1,3 @@
+PASS: every component of delta Gamma for h of lem s15-low (b) agrees with the printed list (all unprinted components vanish)
+PASS: delta Gamma^a_{a mu} = 1/2 d_mu tr h
+PASS: for h of lem s15-low (a) the list with S = 1, c = 0 and the S_i, S^i terms dropped is right

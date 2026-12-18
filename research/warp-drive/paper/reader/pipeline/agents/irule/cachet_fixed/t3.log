@@ -1,0 +1,17 @@
+grid (p_xi 3, p_v 4, M 4) built in 0.0 s
+data on N1: 3 rows in 0.0 s
+  cell (1,1): cache file rejected (short or damaged: checksum); the cell is recomputed
+  cell (1,1) max|r| per outer step: 1.98e-03 2.33e-04
+seg 0 diag 2 cells 1: setup 0.0 s, total 0.0 s wall, 0.0 s cpu; per node: 223 us cpu for (N_o, N_i) = (2, 3) [1 threads]
+  so far: c_P = 90.7 us cpu per node per evaluation of P (320-bit), c_I = 1.56 us cpu per node per inner sweep (binary64)
+hand-off of segment 0: digest 4da012dbf88985cee049421f23d7e878aeb6b2434fd969be163f097633d85ec6 (canonical string 29235 bytes; stored 12235 bytes)
+segment 0 done: 1 cells in 0.0 s; element file 150173 bytes
+grid (p_xi 3, p_v 4, M 6) built in 0.0 s
+hand-off of segment 1: digest 7cd3ef244c3ec07e75f9b74e26847114b3b8f45686ef4cbf26562519dc4268e7 (canonical string 40812 bytes; stored 17069 bytes)
+segment 1 done: 0 cells in 0.0 s; element file 45619 bytes
+grid (p_xi 3, p_v 4, M 8) built in 0.0 s
+hand-off of segment 2: digest 1a1addc9827fa26c03950c5ec82a4885f63a15c3c9c9d9f0827cfd2842025ed6 (canonical string 52421 bytes; stored 21954 bytes)
+segment 2 done: 0 cells in 0.0 s; element file 77153 bytes
+grid (p_xi 3, p_v 4, M 4) built in 0.0 s
+data on N1: 3 rows in 0.0 s
+case sha256 7e3031563bce9558462c30329dfc332f3e24cb2069d0ca8a9807a4ffc3f0884f

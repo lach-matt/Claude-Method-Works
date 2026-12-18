@@ -1,0 +1,38 @@
+ok   stub bind: store none, s1 and targets from the picked row
+ok   stub bind: pins (-20.47, -20.62)
+ok   values at the targets hold
+ok   rho above rho_t fails
+ok   a certificate naming another set is refused [mixed runs: the certificate names set 0000000000000000000000000000000000]
+ok   another s1 is refused [s1 8586222425339459/36893488147419103232 is not the set's s1 85862224253]
+ok   a missing value is refused [the certificate states no delta_w: lem:appc-closing needs all four]
+ok   a target raised after binding is refused [the target set does not give its own set_id (altered after binding)]
+ok   an H output not reproduced from its case is refused [H output /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa]
+ok   h_conv with a store writes the provider and consumers blocks
+ok   a store-read case bound without --store is refused [the case file was read from a store: bind it with --store]
+ok   a store-read set with no --input is refused [a store-read set binds F's and G's runs: missing F, G]
+ok   a store-read set with --input F only is refused [a store-read set binds F's and G's runs: missing G]
+ok   a store-read set with no --s1-used is refused [a store-read set binds F's and G's runs: missing s1-used F, s1-used G]
+ok   a store-read set with --s1-used G missing is refused [a store-read set binds F's and G's runs: missing s1-used G]
+ok   h_conv refuses a store that moved during its read and writes no case file
+ok   bound with F and G: the store digest h_conv read, both outputs' sha256 and values in the set
+ok   eps_sharp is bound as eps_bar under the default policy
+ok   an input whose store moved is refused [input G read d7302b0e8802a8fb6e93664cdefeb1077e884eb2b7eff0c4f4f803ad68c]
+ok   an input with rc 1 is refused [input F: the run recorded rc 1, not 0]
+ok   an input other than the run h_conv read W from is refused [input F: /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa]
+ok   an output changed after the run is refused [input F: the output /tmp/claude-0/-home-user-Claude-Method-Works/36602a9]
+ok   a consumer that used another s1 is refused [G was formed with s1 0.0001, not the set's s1 8586222425339459/737869762]
+ok   a typed s1 that is not the s1 the output records is refused [G's output records s1 1/10000, not the set's s1 8586222425339459/7378697]
+ok   a case whose policy delta is not eps_bar is refused (eps_sharp would not be eps_bar) [the case's policy delta is '1e-40': eps_sharp (H's delta budget) is eps_]
+ok   n4: bound from another directory (store, case, H output and digests copied) the set_id is the same
+ok   n4: a changed sha256 changes the set_id
+ok   n4: a changed path does not
+ok   h_conv --s1 fixes the s1 the set is bound with
+ok   binding after the store moved is refused [store moved since h_conv read it: d7302b0e8802a8fb6e93664cdefeb1077e884e]
+ok   a check after the store moved still holds against its own set, with a note
+ok   the stub set's certificate is refused against the store set [mixed runs: the certificate names set f53226fc806ddbee96d807aa9c97d0e15c]
+ok   a file without its .sha256 is named incomplete and leaves the digest unchanged
+ok   a file whose .sha256 disagrees is named incomplete and leaves the digest unchanged
+ok   n2: an empty .sha256 is named incomplete (no crash) and leaves the digest unchanged
+ok   n2: an whitespace-only .sha256 is named incomplete (no crash) and leaves the digest unchanged
+ok   n2: rundigest.py exits 0 on the run with the empty .sha256
+37 checks, 0 failed

@@ -1,0 +1,58 @@
+2026-12-12T02:59:07Z start (13201 MB available): python3 val6.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpl4/meas/val6_s1.json /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpl4/meas/j1_full6_4.npz /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpl4/meas/j1_full6_4.npz --seed 1 --tg=-0.06 --sg=-0.31 --xg=-0.93,-0.81,-0.69,-0.56
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpl4/meas/val6.py", line 244, in <module>
+    main()
+    ~~~~^^
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpl4/meas/val6.py", line 155, in main
+    rp = {'R': reps('R', 4, swap, CH, L6)}
+               ~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpl4/meas/val6.py", line 59, in reps
+    assert set(out) == want, (kind, len(want), len(out))
+           ^^^^^^^^^^^^^^^^
+AssertionError: ('R', 195, 157)
+2026-12-12T03:11:29Z end rc=1
+2026-12-12T03:15:29Z start (13143 MB available): python3 val6.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpl4/meas/val6_s1.json /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpl4/meas/j1_full6_4.npz /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpl4/meas/j1_full6_4.npz --seed 1 --tg=-0.06 --sg=-0.31 --xg=-0.93,-0.81,-0.69,-0.56
+{"cpu_engine": 600.184487621, "cpu_lie5c": 3.466187687999991, "cpu_total": 603.6798182590001, "vmhwm_mb": 277}
+{
+"R": {
+"words": 195,
+"points": 4,
+"max_rel_engine_vs_lie5c": 1.431742931552317e-11,
+"worst": "('R', 0, (2, 1, 2, 1))",
+"lie5c_outside_engine_ball": 0,
+"max_ball_relwidth": 3.956127975762255e-07
+},
+"P": {
+"words": 195,
+"points": 4,
+"max_rel_engine_vs_lie5c": 8.877618597366654e-11,
+"worst": "('P', 1, (1, 1, 1))",
+"lie5c_outside_engine_ball": 0,
+"max_ball_relwidth": 3.026693743407546e-09
+},
+"G1": {
+"words": 195,
+"points": 4,
+"max_rel_engine_vs_lie5c": 8.396483691279407e-12,
+"worst": "('G1', 1, (2, 2, 1))",
+"lie5c_outside_engine_ball": 0,
+"max_ball_relwidth": 3.12206392161178e-08
+},
+"G2": {
+"words": 195,
+"points": 4,
+"max_rel_engine_vs_lie5c": 1.3337981346454086e-11,
+"worst": "('G2', 1, (2, 2, 2))",
+"lie5c_outside_engine_ball": 0,
+"max_ball_relwidth": 4.617136142161139e-07
+},
+"G3": {
+"words": 195,
+"points": 4,
+"max_rel_engine_vs_lie5c": 1.1122874829629364e-11,
+"worst": "('G3', 1, (1, 1, 2))",
+"lie5c_outside_engine_ball": 0,
+"max_ball_relwidth": 4.620535977834187e-07
+}
+}
+2026-12-12T03:27:47Z end rc=0

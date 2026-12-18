@@ -1,0 +1,38 @@
+[
+ {
+  "id": "RR18-M1a",
+  "file": "33-s14-constraint-damping.md",
+  "old": "form with e′ = (3e − 1)/2 < 0, for which B is indefinite.",
+  "new": "form with e′ = (3e − 1)/2, which is negative for e < 1/3; for such e, B is indefinite."
+ },
+ {
+  "id": "RR18-M1b",
+  "file": "33-s14-constraint-damping.md",
+  "old": "replaces e by e′, and B(c, c) = −e′G(c) < 0 while B is\npositive on c^⊥.",
+  "new": "replaces e by e′, and\nfor e < 1/3, B(c, c) = −e′G(c) < 0 while B is positive on c^⊥."
+ },
+ {
+  "id": "RR18-m1",
+  "file": "33-s14-constraint-damping.md",
+  "old": "time t of [[sec:iii-b-3-1]] is the outgoing Kerr–Schild time",
+  "new": "time t of [[sec:iii-b-3-2]] is the outgoing Kerr–Schild time"
+ },
+ {
+  "id": "RR18-m2",
+  "file": "33-s14-constraint-damping.md",
+  "old": "equal to |x|⁻¹(dt − v_C d|x|) for large |x|, put",
+  "new": "equal to |x|⁻¹(dt − v_C d|x|) for large |x| up to a term in |x|⁻³C^∞, put"
+ },
+ {
+  "id": "RR18-n1",
+  "file": "33-s14-constraint-damping.md",
+  "old": "ρ_∞⁻¹H_Gρ_∞ = f′(r_h) = 2/r_h for ρ_∞ = ξ⁻¹",
+  "new": "ρ_∞⁻¹(ρ_∞H_G)ρ_∞ = f′(r_h) = 2/r_h for ρ_∞ = ξ⁻¹"
+ },
+ {
+  "id": "RR18-n2",
+  "file": "33-s14-constraint-damping.md",
+  "old": "and S̄^C constant with spectrum",
+  "new": "and S̄^C independent of t_* and ρ, with spectrum"
+ }
+]

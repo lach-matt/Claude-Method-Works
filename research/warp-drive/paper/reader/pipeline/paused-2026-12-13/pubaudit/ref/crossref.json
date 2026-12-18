@@ -1,0 +1,1299 @@
+{
+ "10.3934/cpaa.2023095": {
+  "title": "The Cauchy problem for a quasilinear system of equations with coupling in the linearization",
+  "authors": "Felipe Angeles; Instituto de Matemáticas, Universidad Nacional Autónoma de México, Circuito exterior s/n, Ciudad Universitaria, Ciudad de México, C. P. 04510, México",
+  "cont": "Communications on Pure and Applied Analysis",
+  "vol": "22",
+  "issue": "10",
+  "page": "2960-2999",
+  "art": null,
+  "year": [
+   2023
+  ],
+  "type": "journal-article",
+  "pub": "American Institute of Mathematical Sciences (AIMS)",
+  "loc": null,
+  "isbn": null
+ },
+ "10.2140/pmp.2021.2.71": {
+  "title": "Normally hyperbolic trapping on asymptotically stationary spacetimes",
+  "authors": "Peter Hintz",
+  "cont": "Probability and Mathematical Physics",
+  "vol": "2",
+  "issue": "1",
+  "page": "71-126",
+  "art": null,
+  "year": [
+   2021,
+   3,
+   16
+  ],
+  "type": "journal-article",
+  "pub": "Mathematical Sciences Publishers",
+  "loc": null,
+  "isbn": null
+ },
+ "10.1090/cams/58": {
+  "title": "Pseudodifferential operators on manifolds with scaled bounded geometry",
+  "authors": "Peter Hintz",
+  "cont": "Communications of the American Mathematical Society",
+  "vol": "6",
+  "issue": "3",
+  "page": "153-243",
+  "art": null,
+  "year": [
+   2026,
+   1,
+   14
+  ],
+  "type": "journal-article",
+  "pub": "American Mathematical Society (AMS)",
+  "loc": null,
+  "isbn": null
+ },
+ "10.1080/03605302.2013.822885": {
+  "title": "The Kato-Ponce Inequality",
+  "authors": "Loukas Grafakos; Seungly Oh",
+  "cont": "Communications in Partial Differential Equations",
+  "vol": "39",
+  "issue": "6",
+  "page": "1128-1157",
+  "art": null,
+  "year": [
+   2014,
+   5
+  ],
+  "type": "journal-article",
+  "pub": "Informa UK Limited",
+  "loc": null,
+  "isbn": null
+ },
+ "10.1215/00127094-2018-0035": {
+  "title": "High-frequency backreaction for the Einstein equations under polarized U(1)-symmetry",
+  "authors": "Cécile Huneau; Jonathan Luk",
+  "cont": "Duke Mathematical Journal",
+  "vol": "167",
+  "issue": "18",
+  "page": "3315-3402",
+  "art": null,
+  "year": [
+   2018,
+   12,
+   1
+  ],
+  "type": "journal-article",
+  "pub": "Duke University Press",
+  "loc": null,
+  "isbn": null
+ },
+ "10.1063/1.528594": {
+  "title": "The high-frequency limit in general relativity",
+  "authors": "Gregory A. Burnett",
+  "cont": "Journal of Mathematical Physics",
+  "vol": "30",
+  "issue": "1",
+  "page": "90-96",
+  "art": null,
+  "year": [
+   1989,
+   1,
+   1
+  ],
+  "type": "journal-article",
+  "pub": "AIP Publishing",
+  "loc": null,
+  "isbn": null
+ },
+ "10.1103/physrevd.68.061503": {
+  "title": "Late-time tails of wave propagation in higher dimensional spacetimes",
+  "authors": "Vitor Cardoso; Shijun Yoshida; Óscar J. C. Dias; José P. S. Lemos",
+  "cont": "Physical Review D",
+  "vol": "68",
+  "issue": "6",
+  "page": null,
+  "art": "061503",
+  "year": [
+   2003,
+   9,
+   29
+  ],
+  "type": "journal-article",
+  "pub": "American Physical Society (APS)",
+  "loc": null,
+  "isbn": null
+ },
+ "10.4310/pamq.2024.v20.n4.a3": {
+  "title": "Masses at null infinity for Einstein's equations in harmonic coordinates",
+  "authors": "Lili He; Hans Lindblad",
+  "cont": "Pure and Applied Mathematics Quarterly",
+  "vol": "20",
+  "issue": "4",
+  "page": "1541-1600",
+  "art": null,
+  "year": [
+   2024
+  ],
+  "type": "journal-article",
+  "pub": "International Press of Boston",
+  "loc": null,
+  "isbn": null
+ },
+ "10.24033/msmf.407": {
+  "title": "On mapping properties of the general relativistic constraints operator in weighted function spaces, with applications",
+  "authors": "Piotr T. Chrusciel; Erwann Delay",
+  "cont": "M&#233;moires de la Soci&#233;t&#233; math&#233;matique de France",
+  "vol": "1",
+  "issue": null,
+  "page": "1-103",
+  "art": null,
+  "year": [
+   2003
+  ],
+  "type": "journal-article",
+  "pub": "Societe Mathematique de France",
+  "loc": null,
+  "isbn": null
+ },
+ "10.1007/s00205-023-01931-3": {
+  "title": "Exterior Stability of Minkowski Space in Generalized Harmonic Gauge",
+  "authors": "Peter Hintz",
+  "cont": "Archive for Rational Mechanics and Analysis",
+  "vol": "247",
+  "issue": "5",
+  "page": null,
+  "art": "99",
+  "year": [
+   2023,
+   9,
+   24
+  ],
+  "type": "journal-article",
+  "pub": "Springer Science and Business Media LLC",
+  "loc": null,
+  "isbn": null
+ },
+ "10.1016/j.jde.2013.12.014": {
+  "title": "A transmission problem for quasi-linear wave equations",
+  "authors": "Lars Andersson; Todd A. Oliynyk",
+  "cont": "Journal of Differential Equations",
+  "vol": "256",
+  "issue": "6",
+  "page": "2023-2078",
+  "art": null,
+  "year": [
+   2014,
+   3
+  ],
+  "type": "journal-article",
+  "pub": "Elsevier BV",
+  "loc": null,
+  "isbn": null
+ },
+ "10.1088/1126-6708/2003/12/041": {
+  "title": "Scalar-gravitational perturbations and quasinormal modes in the five dimensional Schwarzschild black hole",
+  "authors": "Vitor Cardoso; José P. S Lemos; Shijun Yoshida",
+  "cont": "Journal of High Energy Physics",
+  "vol": "2003",
+  "issue": "12",
+  "page": "041-041",
+  "art": null,
+  "year": [
+   2003,
+   12,
+   18
+  ],
+  "type": "journal-article",
+  "pub": "Springer Science and Business Media LLC",
+  "loc": null,
+  "isbn": null
+ },
+ "10.4171/037": {
+  "title": "Wave Equations on Lorentzian Manifolds and Quantization",
+  "authors": "Christian Bär; Nicolas Ginoux; Frank Pfäffle",
+  "cont": "ESI Lectures in Mathematics and Physics",
+  "vol": null,
+  "issue": null,
+  "page": null,
+  "art": null,
+  "year": [
+   2007,
+   3,
+   21
+  ],
+  "type": "monograph",
+  "pub": "EMS Press",
+  "loc": null,
+  "isbn": [
+   "9783037190371",
+   "9783037195376"
+  ]
+ },
+ "10.4064/dm732-7-2015": {
+  "title": "On the characteristic initial value problem for nonlinear symmetric hyperbolic systems, including Einstein equations",
+  "authors": "Aurore Cabet; Piotr T. Chruściel; Roger Tagne Wafo",
+  "cont": "Dissertationes Mathematicae",
+  "vol": null,
+  "issue": null,
+  "page": "1-72",
+  "art": null,
+  "year": [
+   2016
+  ],
+  "type": "journal-article",
+  "pub": "Institute of Mathematics, Polish Academy of Sciences",
+  "loc": null,
+  "isbn": null
+ },
+ "10.3233/asy-241919": {
+  "title": "Strongly hyperbolic quasilinear systems revisited, with applications to relativistic fluid dynamics",
+  "authors": "Marcelo M. Disconzi; Yuanzhen Shao",
+  "cont": "Asymptotic Analysis",
+  "vol": "140",
+  "issue": "3-4",
+  "page": "281-302",
+  "art": null,
+  "year": [
+   2024,
+   11,
+   4
+  ],
+  "type": "journal-article",
+  "pub": "SAGE Publications",
+  "loc": null,
+  "isbn": null
+ },
+ "10.24033/asens.2577": {
+  "title": "Trilinear compensated compactness and Burnett's conjecture in general relativity",
+  "authors": "Cécile HUNEAU; Jonathan LUK",
+  "cont": "Annales Scientifiques de l'École Normale Supérieure",
+  "vol": null,
+  "issue": null,
+  "page": null,
+  "art": null,
+  "year": [
+   2024,
+   4,
+   2
+  ],
+  "type": "journal-article",
+  "pub": "Societe Mathematique de France",
+  "loc": null,
+  "isbn": null
+ },
+ "10.1007/978-3-031-90706-7": {
+  "title": "An Introduction to Microlocal Analysis",
+  "authors": "Peter Hintz",
+  "cont": "Graduate Texts in Mathematics",
+  "vol": null,
+  "issue": null,
+  "page": null,
+  "art": null,
+  "year": [
+   2025
+  ],
+  "type": "book",
+  "pub": "Springer Nature Switzerland",
+  "loc": "Cham",
+  "isbn": [
+   "9783031907050",
+   "9783031907067"
+  ]
+ },
+ "10.1007/s00222-020-01002-4": {
+  "title": "Linear stability of slowly rotating Kerr black holes",
+  "authors": "Dietrich Häfner; Peter Hintz; András Vasy",
+  "cont": "Inventiones mathematicae",
+  "vol": "223",
+  "issue": "3",
+  "page": "1227-1406",
+  "art": null,
+  "year": [
+   2020,
+   10,
+   1
+  ],
+  "type": "journal-article",
+  "pub": "Springer Science and Business Media LLC",
+  "loc": null,
+  "isbn": null
+ },
+ "10.5802/aif.3005": {
+  "title": "Spectral gaps for normally hyperbolic trapping",
+  "authors": "Semyon Dyatlov",
+  "cont": "Annales de l'Institut Fourier",
+  "vol": "66",
+  "issue": "1",
+  "page": "55-82",
+  "art": null,
+  "year": [
+   2016,
+   2,
+   16
+  ],
+  "type": "journal-article",
+  "pub": "MathDoc/Centre Mersenne",
+  "loc": null,
+  "isbn": null
+ },
+ "10.1007/bfb0092042": {
+  "title": "Invariant Manifolds",
+  "authors": "Morris W. Hirsch; Charles C. Pugh; Michael Shub",
+  "cont": "Lecture Notes in Mathematics",
+  "vol": null,
+  "issue": null,
+  "page": null,
+  "art": null,
+  "year": [
+   1977
+  ],
+  "type": "book",
+  "pub": "Springer Berlin Heidelberg",
+  "loc": "Berlin, Heidelberg",
+  "isbn": [
+   "9783540081487",
+   "9783540373827"
+  ]
+ },
+ "10.4171/jems/1544": {
+  "title": "Mode analysis for the linearized Einstein equations on the Kerr metric: the large $\\mathfrak{a}$ case",
+  "authors": "Lars Andersson; Dietrich Häfner; Bernard F. Whiting",
+  "cont": "Journal of the European Mathematical Society",
+  "vol": "28",
+  "issue": "9",
+  "page": "3919-3981",
+  "art": null,
+  "year": [
+   2024,
+   10,
+   4
+  ],
+  "type": "journal-article",
+  "pub": "European Mathematical Society - EMS - Publishing House GmbH",
+  "loc": null,
+  "isbn": null
+ },
+ "10.4310/atmp.2010.v14.n5.a1": {
+  "title": "Stability and decay rates for the five-dimensional Schwarzschild metric under biaxial perturbations",
+  "authors": "Gustav Holzegel",
+  "cont": "Advances in Theoretical and Mathematical Physics",
+  "vol": "14",
+  "issue": "5",
+  "page": "1245-1372",
+  "art": null,
+  "year": [
+   2010
+  ],
+  "type": "journal-article",
+  "pub": "International Press of Boston",
+  "loc": null,
+  "isbn": null
+ },
+ "10.3390/math10030522": {
+  "title": "Sobolev-Slobodeckij Spaces on Compact Manifolds, Revisited",
+  "authors": "Ali Behzadan; Michael Holst",
+  "cont": "Mathematics",
+  "vol": "10",
+  "issue": "3",
+  "page": "522",
+  "art": null,
+  "year": [
+   2022,
+   2,
+   7
+  ],
+  "type": "journal-article",
+  "pub": "MDPI AG",
+  "loc": null,
+  "isbn": null
+ },
+ "10.4171/jst/171": {
+  "title": "Resonance expansions for tensor-valued waves on asymptotically Kerr–de Sitter spaces",
+  "authors": "Peter Hintz",
+  "cont": "Journal of Spectral Theory",
+  "vol": "7",
+  "issue": "2",
+  "page": "519-557",
+  "art": null,
+  "year": [
+   2017,
+   6,
+   5
+  ],
+  "type": "journal-article",
+  "pub": "European Mathematical Society - EMS - Publishing House GmbH",
+  "loc": null,
+  "isbn": null
+ },
+ "10.1007/s11040-015-9176-7": {
+  "title": "Initial Value Problems for Wave Equations on Manifolds",
+  "authors": "Christian Bär; Roger Tagne Wafo",
+  "cont": "Mathematical Physics, Analysis and Geometry",
+  "vol": "18",
+  "issue": "1",
+  "page": null,
+  "art": "7",
+  "year": [
+   2015,
+   2,
+   28
+  ],
+  "type": "journal-article",
+  "pub": "Springer Science and Business Media LLC",
+  "loc": null,
+  "isbn": null
+ },
+ "10.2140/paa.2023.5.729": {
+  "title": "Elliptic parametrices in the 0-calculus of Mazzeo and Melrose",
+  "authors": "Peter Hintz",
+  "cont": "Pure and Applied Analysis",
+  "vol": "5",
+  "issue": "3",
+  "page": "729-766",
+  "art": null,
+  "year": [
+   2023,
+   8,
+   24
+  ],
+  "type": "journal-article",
+  "pub": "Mathematical Sciences Publishers",
+  "loc": null,
+  "isbn": null
+ },
+ "10.1007/s40818-020-00083-x": {
+  "title": "Linear Stability of Higher Dimensional Schwarzschild Spacetimes: Decay of Master Quantities",
+  "authors": "Pei-Ken Hung; Jordan Keller; Mu-Tao Wang",
+  "cont": "Annals of PDE",
+  "vol": "6",
+  "issue": "2",
+  "page": null,
+  "art": "7",
+  "year": [
+   2020,
+   6,
+   27
+  ],
+  "type": "journal-article",
+  "pub": "Springer Science and Business Media LLC",
+  "loc": null,
+  "isbn": null
+ },
+ "10.24033/bsmf.2702": {
+  "title": "Propagation of singularities around a Lagrangian submanifold of radial points",
+  "authors": "Nick Haber; András Vasy",
+  "cont": "Bulletin de la Soci&#233;t&#233; math&#233;matique de France",
+  "vol": "143",
+  "issue": "4",
+  "page": "679-726",
+  "art": null,
+  "year": [
+   2015
+  ],
+  "type": "journal-article",
+  "pub": "Societe Mathematique de France",
+  "loc": null,
+  "isbn": null
+ },
+ "10.1063/1.527513": {
+  "title": "Symmetric tensor spherical harmonics on the N</i>-sphere and their application to the de Sitter group SO(N</i>,1)",
+  "authors": "Atsushi Higuchi",
+  "cont": "Journal of Mathematical Physics",
+  "vol": "28",
+  "issue": "7",
+  "page": "1553-1566",
+  "art": null,
+  "year": [
+   1987,
+   7,
+   1
+  ],
+  "type": "journal-article",
+  "pub": "AIP Publishing",
+  "loc": null,
+  "isbn": null
+ },
+ "10.1088/0264-9381/29/14/145006": {
+  "title": "The many ways of the characteristic Cauchy problem",
+  "authors": "Piotr T Chruściel; Tim-Torben Paetz",
+  "cont": "Classical and Quantum Gravity",
+  "vol": "29",
+  "issue": "14",
+  "page": "145006",
+  "art": null,
+  "year": [
+   2012,
+   6,
+   19
+  ],
+  "type": "journal-article",
+  "pub": "IOP Publishing",
+  "loc": null,
+  "isbn": null
+ },
+ "10.24033/asens.2247": {
+  "title": "Diffraction from conormal singularities",
+  "authors": "Maarten de Hoop; Gunther; András Vasy",
+  "cont": "Annales scientifiques de l'École normale supérieure",
+  "vol": "48",
+  "issue": "2",
+  "page": "351-408",
+  "art": null,
+  "year": [
+   2015
+  ],
+  "type": "journal-article",
+  "pub": "Societe Mathematique de France",
+  "loc": null,
+  "isbn": null
+ },
+ "10.1215/00192082-8591584": {
+  "title": "Elliptic problems and holomorphic functions in Banach spaces",
+  "authors": "Wolfgang Arendt; Manuel Bernhard; Marcel Kreuter",
+  "cont": "Illinois Journal of Mathematics",
+  "vol": "64",
+  "issue": "3",
+  "page": "331-347",
+  "art": null,
+  "year": [
+   2020,
+   9,
+   1
+  ],
+  "type": "journal-article",
+  "pub": "Duke University Press",
+  "loc": null,
+  "isbn": null
+ },
+ "10.1088/1361-6382/ad5487": {
+  "title": "High-frequency solutions to the Einstein equations",
+  "authors": "Cécile Huneau; Jonathan Luk",
+  "cont": "Classical and Quantum Gravity",
+  "vol": "41",
+  "issue": "14",
+  "page": "143002",
+  "art": null,
+  "year": [
+   2024,
+   6,
+   20
+  ],
+  "type": "journal-article",
+  "pub": "IOP Publishing",
+  "loc": null,
+  "isbn": null
+ },
+ "10.1007/bf01213014": {
+  "title": "The boost problem in general relativity",
+  "authors": "D. Christodoulou; N. O'Murchadha",
+  "cont": "Communications in Mathematical Physics",
+  "vol": "80",
+  "issue": "2",
+  "page": "271-300",
+  "art": null,
+  "year": [
+   1981,
+   6
+  ],
+  "type": "journal-article",
+  "pub": "Springer Science and Business Media LLC",
+  "loc": null,
+  "isbn": null
+ },
+ "10.1007/s00023-011-0076-5": {
+  "title": "The Cauchy Problem on a Characteristic Cone for the Einstein Equations in Arbitrary Dimensions",
+  "authors": "Yvonne Choquet-Bruhat; Piotr T. Chruściel; José M. Martín-García",
+  "cont": "Annales Henri Poincaré",
+  "vol": "12",
+  "issue": "3",
+  "page": "419-482",
+  "art": null,
+  "year": [
+   2011,
+   2,
+   9
+  ],
+  "type": "journal-article",
+  "pub": "Springer Science and Business Media LLC",
+  "loc": null,
+  "isbn": null
+ },
+ "10.1007/s00222-024-01240-w": {
+  "title": "Correction to: Linear stability of slowly rotating Kerr black holes",
+  "authors": "Dietrich Häfner; Peter Hintz; András Vasy",
+  "cont": "Inventiones mathematicae",
+  "vol": "236",
+  "issue": "1",
+  "page": "477-481",
+  "art": null,
+  "year": [
+   2024,
+   2,
+   12
+  ],
+  "type": "journal-article",
+  "pub": "Springer Science and Business Media LLC",
+  "loc": null,
+  "isbn": null
+ },
+ "10.1090/gsm/200": {
+  "title": "Mathematical Theory of Scattering Resonances",
+  "authors": "Semyon Dyatlov; Maciej Zworski",
+  "cont": "Graduate Studies in Mathematics",
+  "vol": null,
+  "issue": null,
+  "page": null,
+  "art": null,
+  "year": [
+   2019,
+   9,
+   10
+  ],
+  "type": "monograph",
+  "pub": "American Mathematical Society",
+  "loc": "Providence, Rhode Island",
+  "isbn": [
+   "9781470453138",
+   "9781470453145",
+   "9781470443665"
+  ]
+ },
+ "10.1353/ajm.2015.0033": {
+  "title": "Asymptotics of radiation fields in asymptotically Minkowski space",
+  "authors": "Dean Baskin; András Vasy; Jared Wunsch",
+  "cont": "American Journal of Mathematics",
+  "vol": "137",
+  "issue": "5",
+  "page": "1293-1364",
+  "art": null,
+  "year": [
+   2015,
+   10
+  ],
+  "type": "journal-article",
+  "pub": "Project MUSE",
+  "loc": null,
+  "isbn": null
+ },
+ "10.1090/s0002-9947-1941-0005942-4": {
+  "title": "A refinement of an inequality of the brothers Markoff",
+  "authors": "R. J. Duffin; A. C. Schaeffer",
+  "cont": "Transactions of the American Mathematical Society",
+  "vol": "50",
+  "issue": "3",
+  "page": "517-528",
+  "art": null,
+  "year": [
+   1941
+  ],
+  "type": "journal-article",
+  "pub": "American Mathematical Society (AMS)",
+  "loc": null,
+  "isbn": null
+ },
+ "10.12942/lrr-2008-6": {
+  "title": "Black Holes in Higher Dimensions",
+  "authors": "Roberto Emparan; Harvey S. Reall",
+  "cont": "Living Reviews in Relativity",
+  "vol": "11",
+  "issue": "1",
+  "page": null,
+  "art": "6",
+  "year": [
+   2008,
+   9,
+   8
+  ],
+  "type": "journal-article",
+  "pub": "Springer Science and Business Media LLC",
+  "loc": null,
+  "isbn": null
+ },
+ "10.1090/s0002-9939-1964-0165392-8": {
+  "title": "Extension of 𝐶^{∞} functions defined in a half space",
+  "authors": "R. T. Seeley",
+  "cont": "Proceedings of the American Mathematical Society",
+  "vol": "15",
+  "issue": "4",
+  "page": "625-626",
+  "art": null,
+  "year": [
+   1964,
+   8
+  ],
+  "type": "journal-article",
+  "pub": "American Mathematical Society (AMS)",
+  "loc": null,
+  "isbn": null
+ },
+ "10.1002/mana.202200551": {
+  "title": "On Seeley‐type universal extension operators for the upper half space",
+  "authors": "Haowen Lu; Liding Yao",
+  "cont": "Mathematische Nachrichten",
+  "vol": "297",
+  "issue": "3",
+  "page": "811-832",
+  "art": null,
+  "year": [
+   2023,
+   9,
+   24
+  ],
+  "type": "journal-article",
+  "pub": "Wiley",
+  "loc": null,
+  "isbn": null
+ },
+ "10.1002/mana.202300047": {
+  "title": "New estimates of Rychkov's universal extension operator for Lipschitz domains and some applications",
+  "authors": "Ziming Shi; Liding Yao",
+  "cont": "Mathematische Nachrichten",
+  "vol": "297",
+  "issue": "4",
+  "page": "1407-1443",
+  "art": null,
+  "year": [
+   2023,
+   11,
+   12
+  ],
+  "type": "journal-article",
+  "pub": "Wiley",
+  "loc": null,
+  "isbn": null
+ },
+ "10.1137/1.9781611975949": {
+  "title": "Approximation Theory and Approximation Practice, Extended Edition",
+  "authors": "Lloyd N. Trefethen",
+  "cont": "",
+  "vol": null,
+  "issue": null,
+  "page": null,
+  "art": null,
+  "year": [
+   2019,
+   1
+  ],
+  "type": "book",
+  "pub": "Society for Industrial and Applied Mathematics",
+  "loc": "Philadelphia, PA",
+  "isbn": [
+   "9781611975932",
+   "9781611975949"
+  ]
+ },
+ "10.6028/nist.fips.180-4": {
+  "title": "Secure hash standard",
+  "authors": "National Institute of Standards and Technology (US)",
+  "cont": "",
+  "vol": null,
+  "issue": null,
+  "page": null,
+  "art": null,
+  "year": [
+   2015
+  ],
+  "type": "report",
+  "pub": "National Institute of Standards and Technology (U.S.)",
+  "loc": "Washington, D.C.",
+  "isbn": null
+ },
+ "10.1090/bull/1775": {
+  "title": "Local well-posedness for quasi-linear problems: A primer",
+  "authors": "Mihaela Ifrim; Daniel Tataru",
+  "cont": "Bulletin of the American Mathematical Society",
+  "vol": "60",
+  "issue": "2",
+  "page": "167-194",
+  "art": null,
+  "year": [
+   2022,
+   7,
+   27
+  ],
+  "type": "journal-article",
+  "pub": "American Mathematical Society (AMS)",
+  "loc": null,
+  "isbn": null
+ },
+ "10.1007/s40818-020-0077-0": {
+  "title": "Stability of Minkowski space and polyhomogeneity of the metric",
+  "authors": "Peter Hintz; András Vasy",
+  "cont": "Annals of PDE",
+  "vol": "6",
+  "issue": "1",
+  "page": null,
+  "art": "2",
+  "year": [
+   2020,
+   2,
+   8
+  ],
+  "type": "journal-article",
+  "pub": "Springer Science and Business Media LLC",
+  "loc": null,
+  "isbn": null
+ },
+ "10.1201/9781003072096-5": {
+  "title": "Spectral and Scattering Theory for the Laplacian on Asymptotically Euclidian Spaces",
+  "authors": "Richard B. Melrose",
+  "cont": "Spectral and scattering theory",
+  "vol": null,
+  "issue": null,
+  "page": "85-130",
+  "art": null,
+  "year": [
+   2020,
+   12,
+   17
+  ],
+  "type": "book-chapter",
+  "pub": "CRC Press",
+  "loc": null,
+  "isbn": [
+   "9781003072096"
+  ]
+ },
+ "10.1103/physrev.166.1272": {
+  "title": "Gravitational Radiation in the Limit of High Frequency. II. Nonlinear Terms and the Effective Stress Tensor",
+  "authors": "Richard A. Isaacson",
+  "cont": "Physical Review",
+  "vol": "166",
+  "issue": "5",
+  "page": "1272-1280",
+  "art": null,
+  "year": [
+   1968,
+   2,
+   25
+  ],
+  "type": "journal-article",
+  "pub": "American Physical Society (APS)",
+  "loc": null,
+  "isbn": null
+ },
+ "10.1088/0264-9381/33/1/015014": {
+  "title": "Constraints as evolutionary systems",
+  "authors": "István Rácz",
+  "cont": "Classical and Quantum Gravity",
+  "vol": "33",
+  "issue": "1",
+  "page": "015014",
+  "art": null,
+  "year": [
+   2015,
+   12,
+   14
+  ],
+  "type": "journal-article",
+  "pub": "IOP Publishing",
+  "loc": null,
+  "isbn": null
+ },
+ "10.4310/acta.2018.v220.n1.a1": {
+  "title": "The global non-linear stability of the Kerr–de Sitter family of black holes",
+  "authors": "Peter Hintz; András Vasy",
+  "cont": "Acta Mathematica",
+  "vol": "220",
+  "issue": "1",
+  "page": "1-206",
+  "art": null,
+  "year": [
+   2018
+  ],
+  "type": "journal-article",
+  "pub": "International Press of Boston",
+  "loc": null,
+  "isbn": null
+ },
+ "10.1090/memo/0777": {
+  "title": "Pseudodifferential analysis on conformally compact spaces",
+  "authors": "Robert Lauter",
+  "cont": "Memoirs of the American Mathematical Society",
+  "vol": "163",
+  "issue": "777",
+  "page": null,
+  "art": null,
+  "year": [
+   2003
+  ],
+  "type": "journal-article",
+  "pub": "American Mathematical Society (AMS)",
+  "loc": null,
+  "isbn": null
+ },
+ "10.1080/03605309108820815": {
+  "title": "Elliptic theory of differential edge operators I",
+  "authors": "Mazzeo Rafe",
+  "cont": "Communications in Partial Differential Equations",
+  "vol": "16",
+  "issue": "10",
+  "page": "1615-1664",
+  "art": null,
+  "year": [
+   1991,
+   1
+  ],
+  "type": "journal-article",
+  "pub": "Informa UK Limited",
+  "loc": null,
+  "isbn": null
+ },
+ "10.1103/physrev.166.1263": {
+  "title": "Gravitational Radiation in the Limit of High Frequency. I. The Linear Approximation and Geometrical Optics",
+  "authors": "Richard A. Isaacson",
+  "cont": "Physical Review",
+  "vol": "166",
+  "issue": "5",
+  "page": "1263-1271",
+  "art": null,
+  "year": [
+   1968,
+   2,
+   25
+  ],
+  "type": "journal-article",
+  "pub": "American Physical Society (APS)",
+  "loc": null,
+  "isbn": null
+ },
+ "10.1007/bf00280740": {
+  "title": "The Cauchy problem for quasi-linear symmetric hyperbolic systems",
+  "authors": "Tosio Kato",
+  "cont": "Archive for Rational Mechanics and Analysis",
+  "vol": "58",
+  "issue": "3",
+  "page": "181-205",
+  "art": null,
+  "year": [
+   1975
+  ],
+  "type": "journal-article",
+  "pub": "Springer Science and Business Media LLC",
+  "loc": null,
+  "isbn": null
+ },
+ "10.1007/s00220-023-04715-8": {
+  "title": "High-Frequency Solutions to the Constraint Equations",
+  "authors": "Arthur Touati",
+  "cont": "Communications in Mathematical Physics",
+  "vol": "402",
+  "issue": "1",
+  "page": "97-140",
+  "art": null,
+  "year": [
+   2023,
+   4,
+   29
+  ],
+  "type": "journal-article",
+  "pub": "Springer Science and Business Media LLC",
+  "loc": null,
+  "isbn": null
+ },
+ "10.1201/9781439864609": {
+  "title": "The Atiyah-Patodi-Singer Index Theorem",
+  "authors": "Richard Melrose",
+  "cont": "",
+  "vol": null,
+  "issue": null,
+  "page": null,
+  "art": null,
+  "year": [
+   1993,
+   3,
+   31
+  ],
+  "type": "reference-book",
+  "pub": "A K Peters/CRC Press",
+  "loc": null,
+  "isbn": [
+   "9781439864609"
+  ]
+ },
+ "10.1109/ieeestd.2019.8766229": {
+  "title": "IEEE Standard for Floating-Point Arithmetic",
+  "authors": "",
+  "cont": "",
+  "vol": null,
+  "issue": null,
+  "page": null,
+  "art": null,
+  "year": [
+   null
+  ],
+  "type": "standard",
+  "pub": "IEEE",
+  "loc": "Piscataway, NJ, USA",
+  "isbn": [
+   "9781504459242"
+  ]
+ },
+ "10.1093/imrn/rnv311": {
+  "title": "Global Analysis of Quasilinear Wave Equations on Asymptotically Kerr-de Sitter Spaces",
+  "authors": "Peter Hintz; András Vasy",
+  "cont": "International Mathematics Research Notices",
+  "vol": "2016",
+  "issue": "17",
+  "page": "5355-5426",
+  "art": null,
+  "year": [
+   2015,
+   10,
+   27
+  ],
+  "type": "journal-article",
+  "pub": "Oxford University Press (OUP)",
+  "loc": null,
+  "isbn": null
+ },
+ "10.1016/0022-1236(87)90097-8": {
+  "title": "Meromorphic extension of the resolvent on complete spaces with asymptotically constant negative curvature",
+  "authors": "Rafe R Mazzeo; Richard B Melrose",
+  "cont": "Journal of Functional Analysis",
+  "vol": "75",
+  "issue": "2",
+  "page": "260-310",
+  "art": null,
+  "year": [
+   1987,
+   12
+  ],
+  "type": "journal-article",
+  "pub": "Elsevier BV",
+  "loc": null,
+  "isbn": null
+ },
+ "10.1002/cpa.3160410704": {
+  "title": "Commutator estimates and the euler and navier‐stokes equations",
+  "authors": "Tosio Kato; Gustavo Ponce",
+  "cont": "Communications on Pure and Applied Mathematics",
+  "vol": "41",
+  "issue": "7",
+  "page": "891-907",
+  "art": null,
+  "year": [
+   1988,
+   10
+  ],
+  "type": "journal-article",
+  "pub": "Wiley",
+  "loc": null,
+  "isbn": null
+ },
+ "10.1017/9781108186612.005": {
+  "title": "A Minicourse on Microlocal Analysis for Wave Propagation",
+  "authors": "András Vasy",
+  "cont": "Asymptotic Analysis in General Relativity",
+  "vol": null,
+  "issue": null,
+  "page": "219-374",
+  "art": null,
+  "year": [
+   null
+  ],
+  "type": "book-chapter",
+  "pub": "Cambridge University Press",
+  "loc": null,
+  "isbn": [
+   "9781108186612",
+   "9781316649404"
+  ]
+ },
+ "10.1143/ptp.110.701": {
+  "title": "A Master Equation for Gravitational Perturbations of Maximally Symmetric Black Holes in Higher Dimensions",
+  "authors": "H. Kodama; A. Ishibashi",
+  "cont": "Progress of Theoretical Physics",
+  "vol": "110",
+  "issue": "4",
+  "page": "701-722",
+  "art": null,
+  "year": [
+   2003,
+   10,
+   1
+  ],
+  "type": "journal-article",
+  "pub": "Oxford University Press (OUP)",
+  "loc": null,
+  "isbn": null
+ },
+ "10.1016/0003-4916(86)90186-7": {
+  "title": "Black holes in higher dimensional space-times",
+  "authors": "R.C Myers; M.J Perry",
+  "cont": "Annals of Physics",
+  "vol": "172",
+  "issue": "2",
+  "page": "304-347",
+  "art": null,
+  "year": [
+   1986,
+   12
+  ],
+  "type": "journal-article",
+  "pub": "Elsevier BV",
+  "loc": null,
+  "isbn": null
+ },
+ "10.1143/ptp.110.901": {
+  "title": "Stability of Higher-Dimensional Schwarzschild Black Holes",
+  "authors": "A. Ishibashi; H. Kodama",
+  "cont": "Progress of Theoretical Physics",
+  "vol": "110",
+  "issue": "5",
+  "page": "901-919",
+  "art": null,
+  "year": [
+   2003,
+   11,
+   1
+  ],
+  "type": "journal-article",
+  "pub": "Oxford University Press (OUP)",
+  "loc": null,
+  "isbn": null
+ },
+ "10.1007/978-1-4419-7055-8": {
+  "title": "Partial Differential Equations I",
+  "authors": "Michael E. Taylor",
+  "cont": "Applied Mathematical Sciences",
+  "vol": null,
+  "issue": null,
+  "page": null,
+  "art": null,
+  "year": [
+   2011
+  ],
+  "type": "book",
+  "pub": "Springer New York",
+  "loc": "New York, NY",
+  "isbn": [
+   "9781441970541",
+   "9781441970558"
+  ]
+ },
+ "10.1098/rspa.1990.0009": {
+  "title": "Reduction of the characteristic initial value problem to the Cauchy problem and its applications to the Einstein equations",
+  "authors": "A. D. Rendall",
+  "cont": "Proceedings of the Royal Society of London. A. Mathematical and Physical Sciences",
+  "vol": "427",
+  "issue": "1872",
+  "page": "221-239",
+  "art": null,
+  "year": [
+   1990,
+   1,
+   8
+  ],
+  "type": "journal-article",
+  "pub": "The Royal Society",
+  "loc": null,
+  "isbn": null
+ },
+ "10.1007/s002200000207": {
+  "title": "Semiclassical Estimates¶in Asymptotically Euclidean Scattering",
+  "authors": "András Vasy; Maciej Zworski",
+  "cont": "Communications in Mathematical Physics",
+  "vol": "212",
+  "issue": "1",
+  "page": "205-217",
+  "art": null,
+  "year": [
+   2000,
+   6
+  ],
+  "type": "journal-article",
+  "pub": "Springer Science and Business Media LLC",
+  "loc": null,
+  "isbn": null
+ },
+ "10.1063/1.3429580": {
+  "title": "On asymptotic structure at null infinity in five dimensions",
+  "authors": "Kentaro Tanabe; Norihiro Tanahashi; Tetsuya Shiromizu",
+  "cont": "Journal of Mathematical Physics",
+  "vol": "51",
+  "issue": "6",
+  "page": null,
+  "art": "062502",
+  "year": [
+   2010,
+   6,
+   1
+  ],
+  "type": "journal-article",
+  "pub": "AIP Publishing",
+  "loc": null,
+  "isbn": null
+ },
+ "10.1007/s00023-015-0401-5": {
+  "title": "On the Existence of a Maximal Cauchy Development for the Einstein Equations: a Dezornification",
+  "authors": "Jan Sbierski",
+  "cont": "Annales Henri Poincaré",
+  "vol": "17",
+  "issue": "2",
+  "page": "301-329",
+  "art": null,
+  "year": [
+   2015,
+   2,
+   15
+  ],
+  "type": "journal-article",
+  "pub": "Springer Science and Business Media LLC",
+  "loc": null,
+  "isbn": null
+ },
+ "10.1007/s00220-023-04790-x": {
+  "title": "Geometric Optics Approximation for the Einstein Vacuum Equations",
+  "authors": "Arthur Touati",
+  "cont": "Communications in Mathematical Physics",
+  "vol": "402",
+  "issue": "3",
+  "page": "3109-3200",
+  "art": null,
+  "year": [
+   2023,
+   7,
+   7
+  ],
+  "type": "journal-article",
+  "pub": "Springer Science and Business Media LLC",
+  "loc": null,
+  "isbn": null
+ },
+ "10.1007/s40818-025-00213-3": {
+  "title": "The Reverse Burnett Conjecture for Null Dusts",
+  "authors": "Arthur Touati",
+  "cont": "Annals of PDE",
+  "vol": "11",
+  "issue": "2",
+  "page": null,
+  "art": "22",
+  "year": [
+   2025,
+   7,
+   11
+  ],
+  "type": "journal-article",
+  "pub": "Springer Science and Business Media LLC",
+  "loc": null,
+  "isbn": null
+ },
+ "10.1007/s00222-012-0446-8": {
+  "title": "Microlocal analysis of asymptotically hyperbolic and Kerr-de Sitter spaces (with an appendix by Semyon Dyatlov)",
+  "authors": "András Vasy",
+  "cont": "Inventiones mathematicae",
+  "vol": "194",
+  "issue": "2",
+  "page": "381-513",
+  "art": null,
+  "year": [
+   2013,
+   1,
+   4
+  ],
+  "type": "journal-article",
+  "pub": "Springer Science and Business Media LLC",
+  "loc": null,
+  "isbn": null
+ }
+}

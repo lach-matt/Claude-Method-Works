@@ -1,0 +1,20 @@
+RR47-m1      83-localised-data.md       occ_orig=1 occ_at_apply=1 labels=0 unresolved=[] guard=[]  OK
+RR47-n1      83-localised-data.md       occ_orig=1 occ_at_apply=1 labels=3 unresolved=[] guard=[]  OK
+RR47-n2      83-localised-data.md       occ_orig=1 occ_at_apply=1 labels=3 unresolved=[] guard=[]  OK
+83-localised-data.md: 7 changed line(s), longest 116, over 120: []
+    | ([[lem:margins-region-one]]); region III is {u ≥ u2}, u2 = 7.2, past the outgoing packet; on its part with v < 3,
+    | which contains its points on Σ_τ0 ([[lem:bg-reduction]] (f)), ψ = ψ_III(v̂) and
+    | ([[thm:std-racz-hyperbolic]]) is hyperbolic where N_κ < 0 and, by the argument at the start of
+    | [[sec:margins]], not hyperbolic where N_κ > 0. In region I, q = 1 and [[eq:racz-kappa]] reduces to
+    | phase that is an eikonal of the background, smooth with nonzero differential on a neighbourhood of the set of points
+    | with R ≤ 6 between Σ′ and Σ_τ0, both included,
+    | and with a density ≥ 0 supported in 𝒫. Take (k_i, K^l_l) at R = R2 equal to the background's.
+assemble.py --check: unpatched exit 0, last line: labels 5511, computations cited 0, problems 0
+assemble.py --check: patched   exit 0, last line: labels 5511, computations cited 0, problems 0
+    lines only in patched run: []
+    lines only in unpatched run: []
+lint.py --chapters: unpatched exit 0, last line: chapters: 62 file(s), 5511 label(s) defined, 0 hit(s)
+lint.py --chapters: patched   exit 0, last line: chapters: 62 file(s), 5511 label(s) defined, 0 hit(s)
+    lines only in patched run: []
+    lines only in unpatched run: []
+RR47-referee: 3 patch(es), ALL OK

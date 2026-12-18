@@ -1,0 +1,9 @@
+16:07:23 started 1 4 -2.0 S 3e-05,1e-05,3e-06 G0V_NWD=0.5 G0V_SUF=_w5
+16:07:38 started 2 4 -2.0 S 0.0001,3e-05,1e-05 G0V_NWD=0.5 G0V_SUF=_w5
+16:09:23 started 1 4 -1.1 S 3e-06,1e-06,3e-07 G0V_NWD=0.5 G0V_SUF=_w5
+16:09:48 started 2 4 -1.1 S 3e-05,1e-05,3e-06 G0V_NWD=0.5 G0V_SUF=_w5
+16:13:04 started 1 4 -2.0 PT 3e-05,1e-05,3e-06 G0V_NWD=0.5 G0V_SUF=_w5
+16:13:29 started 2 4 -2.0 PT 0.0001,3e-05,1e-05 G0V_NWD=0.5 G0V_SUF=_w5
+16:15:44 started 1 4 -1.1 PT 3e-06,1e-06,3e-07 G0V_NWD=0.5 G0V_SUF=_w5
+16:16:09 started 2 4 -1.1 PT 3e-05,1e-05,3e-06 G0V_NWD=0.5 G0V_SUF=_w5
+16:20:41 qY4.txt done

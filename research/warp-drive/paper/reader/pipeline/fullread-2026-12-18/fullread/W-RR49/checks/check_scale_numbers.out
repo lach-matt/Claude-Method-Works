@@ -1,0 +1,15 @@
+OK   corner-box minimum factors as (1/4-2t)(7/4-2t)
+OK   corner minimum >= 9/16 on [0,1/2] exactly for t <= 1/8: Interval(0, 1/8)
+OK   edge-strip minimum >= 9/16 for t <= 7/32 (so not binding)
+OK   equality only at t = 1/8, where the cut-off chi(x/eps) vanishes at |x| = 2 eps
+OK   eta = 1/8 dc: (1-2t)^2 >= 9/16
+OK   eta = 1/16 dc: (1-2t)^2 >= 9/16
+OK   eta = 1/64 dc: (1-2t)^2 >= 9/16
+OK   NEGATIVE CONTROL eta = 63/500 dc > delta_e: (1-2t)^2 < 9/16 (support would reach tau0 <= tau0')
+OK   tau_init < tau_0': 1/4 < 9/16
+OK   B_A cap N = K_A + segments of length 2 eta from K_A cap S_c (model)
+OK   the segments are not in K_A (B_A cap N strictly contains K_A when K_A meets S_c)
+OK   the corner box adds nothing on N (it is what makes the support claim true off N)
+OK   NEGATIVE CONTROL: K_A cap S_c empty -> B_A cap N = K_A, no segments
+OK   corner box points with u, v < 0 occur only for the angle whose corner is in K_A
+ALL OK

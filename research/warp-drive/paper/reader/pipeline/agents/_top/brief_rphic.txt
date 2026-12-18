@@ -1,0 +1,65 @@
+You are R-PHI-C, an independent line-by-line reader for the reader's edition of the mathematics paper "Five-Dimensional Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes". A builder, PHI-C, has written code that encloses the numbers 𝒢^Φ of lem:tl5-hfphi-residual in Taylor-model and Ball arithmetic, per cell and per element domain. It validated the code on 15 cells and reports four findings about the float code it replaces. Your job is to find out whether the enclosures are sound and the findings true. Nothing it says counts until you have checked it.
+
+- **Working directory:** /home/user/Claude-Method-Works/research/warp-drive/paper/reader/, branch ccr-af9edcf6-9a60sz, HEAD 4d69c51d. Use absolute paths.
+- **Scratchpad:** /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad, written S/ below. Work in S/rphic/.
+
+**What you read.**
+- **The report:** notes/reports/PHI-C.md (the original is S/reader/reports/PHI-C.md, md5 65b4cf43; the coordinator saved it from the agent's hand-back).
+- **The code:** S/phic/ (read only): phic.py, md5 024b7312; diag.py; vdiag.py; t9.py to t13.py; val.py; the engine in eng/, copied from S/rig4l2/; the float code fl/gres5.py; and NOTES.md.
+- **The float code's own report:** notes/reports/P-RES2.md, with its code in S/pres2/.
+- **The engine's reports and audits:** notes/reports/RIG-LIE.md and RIG-LIE2.md, and notes/reviews/R-RIG-AUD1.md and R-RIG-AUD2.md.
+- **The text:** chapters/87-ten-l5.md (md5 6a21e38a): lem:tl5-hfphi-residual, lines 10509–10596; lem:tl5-hfxi-residual, 10121–10175; the rules for a^U_α, 4040–4057.
+- **The appendix:** proofs/P-APPC2.md (md5 443c510e), lines 1205–1253.
+- **The plan:** notes/reports/SCOPE-R.md, §3 and §5 row C.
+
+**Check:**
+1. **Transcription.** Check §1 of the report symbol by symbol against the text: n_α, p^(i)_γ, c^(q,α)_MN with the sum over U inside the absolute value, z in its three cases, 𝒴, 𝒢^Φ_J, the J = ∅ slots, 𝒢^Φ_(j′) (words added at a point before the supremum), part (c), and P-APPC2's 𝒢^ϱ_ij and V_ℓ. Then check that phic.py computes exactly that. Then check each of the differences D1–D9 against gres5.py, with line numbers, and which side each errs on.
+2. **Soundness.**
+   - Stage 1's words from Taylor-model jets at order 3, and their reduction to first-order models in w.
+   - n_α's bound over the cell's u-range.
+   - p^(i): 32 x-pieces covering all of [−1, 1], including the poles and the 1/(1 ± x) of the top Δ terms.
+   - Stage 2:
+     - is the reduction of the phase torus to [0, π/4]² with the D4 × D4 symmetry and the orbits of the words valid for every word and every term, and is that proved or only tested?
+     - the linearisation of |c| where its sign is fixed;
+     - the quadratic-form bounds;
+     - the columns bounded without phases at weight ≤ 10⁻².
+   - Outward rounding wherever a float enters.
+   - Whether `element_grid` covers the closed U_ij × [−1, 1].
+   - Whether the jets path (order 4 or 5 truncated to 3) is valid as claimed.
+3. **Selftest.** Re-run `phic.py --selftest` at nice 19 (about 4 minutes). Confirm that each negative control fails for the right reason, and say what the selftest does not cover.
+4. **Validation.** Re-run a sample, at least one cell per seed (vcell.py), and reproduce the ratios quoted. Check that the "float" side is gres5's float at the cell's own nodes.
+5. **The four findings.**
+   - F1, that the numbers depend on ĝ, against what SCOPE-R §3 said.
+   - F2, the ×5.8 at μ = 1: re-run vdiag at the seed-1 u* node.
+   - F3, the t-width cliff, and whether its stated cause is plausible.
+   - F4, the frame failing at wide σ and x.
+
+   Then say whether any figure in the repository rests on gres's μ = 1 floats or on its case-μ floats: P-RES2's 0.43–0.62 decades, anything in proofs/P-APPC2.md, SCOPE-R. Say how far each would move, case μ apart from μ = 1.
+6. **The costs.** Check §4's arithmetic and its inputs (cell counts per element, CPU per cell, RIG-LIE2's cover counts). Check the conclusion that 𝒢^Φ belongs in its own batches. Assess the proposed faster path at the case μ (building ℒ^m𝒲_q only for small m where the weights are below 10⁻²): is it sound as a bound, and what would it need?
+
+**Deliver** a review at S/reader/reviews/R-PHI-C.md.
+- Findings are graded M (an enclosure that is not a bound, a wrong transcription that could lower a number, or a finding that is false), m (a gap or mislabel that does not change a bound) or n (wording).
+- Each finding gives its file and line, what is wrong, and the fix.
+- If the report needs fixes, write a fixed copy at S/rphic/PHI-C.fixed.md. Where code must change, describe the change, or make it in a copy under S/rphic/, and re-run the affected test.
+- End with a verdict: CONFIRMED, CONFIRMED WITH THE FIXED COPY, or NOT CONFIRMED with what would settle it.
+
+**Rules.**
+- Edit no repository file and commit nothing. Never write in the repository root.
+- Do not read method/, drive/, extracted/ or recovered/.
+- Never use the Workflow tool, and spawn no subagents.
+- **Computation.** Four cores, about 3.3 of them held by a production run and a reference solve that must not be slowed; other builders run beside you.
+  - Prefix every job with `echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj;`.
+  - Run each job at nice 19 with OMP_NUM_THREADS=OPENBLAS_NUM_THREADS=MKL_NUM_THREADS=1, under 2.5 GB, one at a time.
+  - Start a job only if `free -m` shows more than 4,000 MB available.
+  - Give every background command an explicit timeout under 100 minutes.
+  - Set PYTHONDONTWRITEBYTECODE=1.
+- Never touch S/bsolv/, S/prodprep/ or any running process. S/phic/, S/pres2/, S/rig* and S/scoper/ are read only; copy what you need into S/rphic/.
+- Keep notes in S/rphic/NOTES.md as you go; the container restarts without warning.
+- Refer to the author as they/them.
+
+**Hand back** with:
+- the verdict;
+- the findings by grade, with one line each;
+- the review's path and md5, and the fixed copy's if any.
+
+If a write to S/reader/reviews/ is refused, write the review under S/rphic/ and say where.

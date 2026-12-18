@@ -1,0 +1,22 @@
+**Remark {#rem:is-summary}** (What (IS) gives and what it leaves.) At the computational point, for the index sets as
+constructed: the exponents of real part at most 5 are [[eq:is-ind]], [[prop:is-iota]] and [[prop:is-ci-pp]] (a), with
+logarithmic orders at most 39 for ℰ_ind (attained), 50 for ℰ^ι_ind and 0 for the least ℰ^C_I; those of the least ℰ_++
+below 2λ_♯ are [[prop:is-ci-pp]] (b); above 2λ_♯ they depend on ℰ_+, and none of Λ ∩ {Re ≤ 3 + ε_+}, l_* and k̄_0
+uses them. Every indicial root of L̂_b(0) has multiplicity at most 7, and is simple on [−101, 5] ([[prop:is-mult]]);
+[[def:iii-i10-1-1]] asks l_* to bound them at real part at most 5, a half-plane that contains the roots below −101; for
+these the bound 7 serves, and their exact multiplicities, which are 1 ([[thm:t49-point]]), are not needed. So the
+largest multiplicity M of an indicial root of L̂_b(0) of real part at most 5 satisfies M ≤ 7 ([[prop:iii-f1-2-3]] (b)),
+the largest logarithmic order L of ℰ_ind ∪ ℰ^ι_ind ∪ ℰ^C_I at real part at most 5 satisfies 39 ≤ L ≤ 50, the order 39
+being attained at (5, 39) ∈ ℰ_ind ([[prop:is-logs]], [[prop:is-ci-pp]] (a)), and the part of l_* that (IS) fixes,
+max(L, M) = L, is at most 50: l_* = 50 is admissible for it. (G), (G⁺), N_Λ, k̄_0 and J_* are [[thm:is-gap]] and
+[[prop:is-count]]. The orders of the poles of N_ι⁺(L̄, ·)⁻¹ at real part at most 5, statement (SP) of
+[[rem:uc-missing]], are all 1 ([[cor:sp-lstar]] (a)), so they do not raise l_* above L. The roots ι ∈ Z of
+[[prop:is-iota]] are fixed by the polynomials of [[prop:np-10-12]] and located by [[sec:s14-pa]]; as exponents of
+ℰ^ι_ind they lie above 3, and the 2629 of them of real part below 3 enter Λ through the generator 1 + 𝒵 of
+[[def:iii-i10-1-1]]. They decide (G), (G⁺) and N_Λ: [[lem:is-z3]] locates them to within 10⁻²¹, and [[lem:is-gap-z]]
+gives their least excesses; on the part Λ_ℬ alone (G) would hold for every ε_K < μ_G, and Λ_ℬ has fewer than
+1.67472·10¹³ elements below 3 + ε_+. Two further things are not determined by this paper: the coefficient c_b of
+[[def:is-cb]] at a rotating b, which for index sets that keep 𝔡₁ decides whether ε_K may be taken up to ε_Υ
+([[cor:is-flat]]) or only below μ_Z ([[thm:is-gap]]), and whether an admissible ℰ_ind can omit 𝔡₁. Neither enters an
+upper bound for d: the index sets as constructed serve with every ε_K < μ_Z, and the two decide only whether smaller
+index sets, with a larger ε_K and a smaller N_Λ, are available.

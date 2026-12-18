@@ -1,0 +1,14 @@
+D Ric component (0, 0) on the flow: 0
+D Ric component (0, 1) on the flow: 0
+D Ric component (1, 1) on the flow: 0
+D Ric component (1, 2) on the flow: 0
+D Ric component (2, 2) on the flow: 0
+D Ric component (3, 3) on the flow: 0
+D Ric component (0, 2) on the flow: 0
+eq. iii-f3-3-1: all components of D Ric vanish on the flow
+negative control: a perturbed flow fails, as it should
+eq. iii-f3-3-2 confirmed
+Phi = (Q_Y X - Q_X Y)/(2 k^2 r^(1/2) f' H) confirmed
+f (f Phi')' = V_S Phi holds on the flow
+r^2 V_S -> kappa + 3/4 at infinity confirmed; exponents l + 3/2 and -l - 1/2
+exit 0

@@ -1,0 +1,31 @@
+2026-12-12T01:45:05Z start (12806 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpl/code/val936.py
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpl/code/val936.py", line 12, in <module>
+    pts.append(dict(t=None, X=float(Z['X'][p]), it=int(Z['it'][p]), js=int(Z['js'][p]),
+                                                       ~~~~~~~^^^
+IndexError: too many indices for array: array is 0-dimensional, but 1 were indexed
+2026-12-12T01:45:05Z end rc=1
+2026-12-12T01:45:57Z start (12888 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpl/code/val936.py
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpl/code/val936.py", line 27, in <module>
+    for gid, box, E in cells(L):
+                       ~~~~~^^^
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpl/code/val936.py", line 24, in cells
+    yield gid, Lv['box'][gid], {k: E[k][r] for k in E.files}
+                                   ~~~~^^^
+IndexError: too many indices for array: array is 0-dimensional, but 1 were indexed
+2026-12-12T01:45:57Z end rc=1
+2026-12-12T01:46:03Z start (12884 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpl/code/val936.py
+| level | cell | points | M_0 enclosure | M_0 max at points | M_3 enclosure | M_3 max at points | smallest ratio enclosure / max (quantity) |
+|---|---|---|---|---|---|---|---|
+| 0 | 936 | 8 | 0.31956 | 0.16556 | 738.3 | 8.4289 | 1.3202 (H_0) |
+| 1 | 0 | 1 | 0.17115 | 0.1418 | 35.125 | 6.8482 | 1.1778 (M_0_par) |
+| 1 | 1 | 1 | 0.19752 | 0.16556 | 41.784 | 8.1462 | 1.1585 (M_0_par) |
+| 1 | 2 | 1 | 0.17476 | 0.12014 | 46.164 | 6.811 | 1.2342 (H_1) |
+| 1 | 3 | 1 | 0.19816 | 0.14025 | 53.096 | 8.0887 | 1.2099 (H_1) |
+| 1 | 4 | 1 | 0.16504 | 0.13949 | 13.686 | 7.1197 | 1.1679 (M_0_par) |
+| 1 | 5 | 1 | 0.18882 | 0.16278 | 16.289 | 8.4289 | 1.1476 (M_0_par) |
+| 1 | 6 | 1 | 0.16351 | 0.11959 | 17.172 | 6.9248 | 1.2142 (H_1) |
+| 1 | 7 | 1 | 0.19041 | 0.13983 | 20.298 | 8.131 | 1.1881 (H_1) |
+values below a point: 0
+2026-12-12T01:46:03Z end rc=0

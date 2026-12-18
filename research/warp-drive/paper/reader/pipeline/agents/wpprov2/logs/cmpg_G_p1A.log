@@ -1,0 +1,7 @@
+adopted log sha256 88e84cfdd59e8846 (WP-PROV G.digests.json: 88e84cfdd59e8846)
+steps.-1.wpp.SF_o      new 15.69463915381859 (0x1.f63a7be40580bp+3)  adopted 15.69463915381859  BIT FOR BIT
+steps.-1.wpp.SF_i      new 15.335546470780345 (0x1.eabccbf3c9461p+3)  adopted 15.335546470780345  BIT FOR BIT
+steps.-1.ref.SF_o      new 14.563200166245483 (0x1.d205bc5ae4092p+3)  adopted 14.563200166245483  BIT FOR BIT
+steps.-1.ref.SF_i      new 14.951792891413541 (0x1.de75165da5f75p+3)  adopted 14.951792891413541  BIT FOR BIT
+numeric leaves compared 644, differ 0; only in new 1 (e.g. ['s1_used.case.0']); only in adopted 0 (e.g. [])
+s1_used: {"path": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov2/prov_p1A2/out/pass_0/s1_dump.json", "sha256": "9b9ca592090c2364c97d4671318d3da298e53dec1e4e9f1227c494befe4abea3", "id": "1a1d68d1ff6cb29cdedf3f41cee483e217b8211f74e41b41446047163794322b", "s1": "8586222425339459/73786976294838206464", "s1_hex": "0x1.e811fb19ff643p-14", "s1_repr": "0.00011

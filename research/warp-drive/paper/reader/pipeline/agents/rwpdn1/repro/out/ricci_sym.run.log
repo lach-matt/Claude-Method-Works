@@ -1,0 +1,24 @@
+start Sun Dec 13 05:59:24 UTC 2026 avail 9780MB: python3 ricci_sym.py
+inverse: G*Gi = 1 (symbolic)
+ricci computed in 7.2 s
+symbols done 9.0 s
+E5x u-derivatives: ['g1_u', 'g1_uv', 'g2_u', 'g3_u']
+E51 u-derivatives: ['g1_u', 'g2_u', 'g2_uv', 'g3_u']
+E52 u-derivatives: ['g1_u', 'g2_u', 'g3_u', 'g3_uv']
+E6 u-derivatives: ['W_uv', 'g1_u', 'g1_uv', 'g2_u', 'g2_uv', 'g3_u', 'g3_uv']
+E3 u-derivatives: []
+E1 u-derivatives: []
+E3u u-derivatives: ['W_u', 'W_uv', 'W_uvx', 'W_ux', 'b_uv', 'b_uvv', 'g1_u', 'g1_uv', 'g2_uv', 'g2_uvx', 'g2_ux', 'g3_uv', 'g3_uvx', 'g3_ux']
+line 1 (Ric_vv) residual: 0
+line 3 (Ric_vx) residual: 0
+total 10.3 s
+E5x: 27 terms
+E51: 19 terms
+E52: 19 terms
+E6: 26 terms
+E3: 15 terms
+E1: 9 terms
+E3u: 36 terms
+rusage: exit 0 cpu_user 1.9 s cpu_sys 0.1 s maxrss 67 MB wall 15.2 s
+exit 0
+end Sun Dec 13 05:59:39 UTC 2026 wall 15 s

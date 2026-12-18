@@ -1,0 +1,19 @@
+2026-12-12T05:05:09Z start (9954 MB available): python3 code/prof2.py 1 -0.0625,-0.3125,-0.9375 10 2 4
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf/code/prof2.py", line 14, in <module>
+    F, Ut, Vt, Xt, rho = cpl.jets_rho(bg, bx, 'A', max(5, mm + 3)); log.append(('jets', hwm()))
+                         ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf/code/cpl.py", line 131, in jets_rho
+    F, (Ut, Vt, Xt) = C3.cell_jets_tmk_shared(bg, jb, N)
+                      ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf/code/eng/cells3.py", line 159, in cell_jets_tmk_shared
+    t, s, x = cell_vars(cells)
+              ~~~~~~~~~^^^^^^^
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf/code/eng/cells3.py", line 52, in cell_vars
+    assert np.all(c - h == cells[:, :, 0]) and np.all(c + h == cells[:, :, 1]), 'cell endpoints must give exact centres'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: cell endpoints must give exact centres
+2026-12-12T05:05:12Z end rc=1
+2026-12-12T05:05:19Z start (9697 MB available): python3 code/prof2.py 1 -0.0625,-0.3125,-0.9375 10 2 4
+[["start", [49, 49]], ["jets", [172, 170]], ["frame", [172, 171]], ["rec", [284, 246]], ["bg0", [284, 246]], ["inputs", [359, 359]], ["algebra", [1589, 487]], ["vals", [1589, 481]], ["fam0", [1589, 431]], ["fam1", [1589, 431]], ["fam2", [1589, 443]]]
+2026-12-12T05:10:35Z end rc=0

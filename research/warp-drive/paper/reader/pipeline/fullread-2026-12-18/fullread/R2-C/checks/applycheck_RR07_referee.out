@@ -1,0 +1,12 @@
+RR07-M1a    23-s04-compactified.md     occ=1 maxlen=103 refs=[] unresolved=[] names=[] OK
+RR07-M1b    23-s04-compactified.md     occ=1 maxlen=59 refs=['lem:ii-a-7-d'] unresolved=[] names=[] OK
+RR07-n1     23-s04-compactified.md     occ=1 maxlen=48 refs=[] unresolved=[] names=[] OK
+RR07-n2     23-s04-compactified.md     occ=1 maxlen=43 refs=[] unresolved=[] names=[] OK
+--- 23-s04-compactified.md: lines of the patched file not in the original
+  179  103 The field V in [[lem:ii-a-2-2]] can be taken to be t_*∂_(t_*) in the coordinates (t_*, r), which equals
+  180   48 (1 − ρ_K)t∂_t near K⁺ and (1 + ρ_K)t∂_t near K⁻.
+  835   73 ρ_sctf^𝗋 ρ_ztf^(q−l) ς^l (ρ_tf ρ_zf ∼ ς, and ρ_zf is the ztf weight); and
+ 1001  103 smooth hypersurface in M, Ω lying locally on one side of it. Then Ω has property (D) for every variable
+ 1002    8 order 𝗌.
+ 1026   59 on one side of a compact smooth boundary, [[lem:ii-a-7-d]])
+/tmp/claude-0/s/973586964190/scratchpad/fullread/RR07/patches.json: 4 patches, 0 bad

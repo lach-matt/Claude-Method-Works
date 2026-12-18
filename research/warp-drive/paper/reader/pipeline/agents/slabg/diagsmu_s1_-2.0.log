@@ -1,0 +1,2 @@
+K 50 mix 1.00 dec True: S_M part A +0.1538  part B +0.1511  (334 s, refinements 116175)
+K 50 mix 0.20 dec False: S_M part A +0.0351  part B +0.0575  (136 s, refinements 38134)

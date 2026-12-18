@@ -1,0 +1,34 @@
+2026-12-12T16:50:37Z start (12464 MB available): /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rcpf2/scripts/pilot.sh s1x /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpdp/wpd.py cpf2 1 0 10.2,7.35,0,16,1.5,11 fix_v1
+== 2026-12-12T16:50:37Z s1x wpd 1477e3e6 NAME cpf2 MMAX 1 IMAX 0 SPLIT 10.2,7.35,0,16,1.5,11 module c097ac5a65143d1109d0bce12a11d4bf
+config.json before 0b7d6fd5
+extra cpf2: 3 chunks written, 254.5 CPU-s
+[vm] ball      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rcpf2/code_fix/eng/ball.py
+[vm] tmk       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rcpf2/code_fix/eng/tmk.py
+[vm] bjet      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rcpf2/code_fix/eng/bjet.py
+[vm] cells     /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rcpf2/code_fix/eng/cells.py
+[vm] cells3    /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rcpf2/code_fix/eng/cells3.py
+[vm] che       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rcpf2/code_fix/eng/che.py
+[vm] letters   /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rcpf2/code_fix/eng/letters.py
+[vm] cpl       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rcpf2/code_fix/cpl.py
+[vm] cpf       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rcpf2/code_fix/cpf.py
+[vm] cpfp      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rcpf2/code_fix/cpfp.py
+[vm] VmHWM 415500 kB, CPU 255.9 s
+addq rc 0
+config.json after 3191317e
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpdp/wpd.py", line 897, in cmd_verify
+    nch = int(P['nchunk']); okc = 0
+              ~^^^^^^^^^^
+KeyError: 'nchunk'
+[vm] ball      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpdp/code/eng/ball.py
+[vm] VmHWM 38344 kB, CPU 0.3 s
+verify rc 1
+{"run": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rcpf2/runs/s1x_fix_v1", "name": "cpf2", "chunks": 3, "cells": 16, "leaves": 15, "interior": 1, "inf_values_interior": 6, "values": 192, "isotony": 96, "split_sub_boxes": {"1": 9, "16": 7}, "wpd": ["1477e3e67e2d9cec31da0fd2adf4995b"], "gf_md5": ["None"], "problems": [], "nprob": 0, "cpu_per_cell": [4.706763922499999, 22.10268389225, 15.708682849999999]}
+cpfcheck2 rc 0
+L00/c00234.cpf2.npz n 4 cpu/cell 22.1 interior [1, 0, 0, 0] mhere [0, 1, 1, 1] nsntnx [(1, 1, 1), (4, 4, 1), (4, 4, 1), (4, 4, 1)] wpd 22505157197357.0
+   F_0_0 ['81.7098', '16.6173', '15.9411', '15.5172'] raw ['81.7098', '16.6173', '15.9411', '15.5172'] F_1_0 ['inf', '890.6', '1041', '1252'] meta keys ['background', 'chunk_sha256', 'module_md5', 'name', 'version']
+L00/c00494.cpf2.npz n 4 cpu/cell 4.7 interior [0, 0, 0, 0] mhere [1, 1, 1, 1] nsntnx [(1, 1, 1), (1, 1, 1), (1, 1, 1), (1, 1, 1)] wpd 22505157197357.0
+   F_0_0 ['94104', '21014.7', '13520.6', '9612.09'] raw ['94104', '21014.7', '13520.6', '9612.09'] F_1_0 ['6.067e+06', '1.019e+06', '5.961e+05', '3.913e+05'] meta keys ['background', 'chunk_sha256', 'module_md5', 'name', 'version']
+L01/c00000.cpf2.npz n 8 cpu/cell 18.0 interior [0, 0, 0, 0, 0, 0, 0, 0] mhere [1, 1, 1, 1, 1, 1, 1, 1] nsntnx [(2, 2, 4), (2, 2, 4), (1, 1, 1), (1, 1, 1), (4, 4, 1), (4, 4, 1), (1, 1, 1), (1, 1, 1)] wpd 22505157197357.0
+   F_0_0 ['14.2424', '16.0147', '17.7367', '20.3659', '13.9998', '15.6823', '15.7163', '17.7738'] raw ['14.2424', '16.0147', '17.7367', '20.3659', '13.9998', '15.6823', '15.7163', '17.7738'] F_1_0 ['106.7', '127.2', '124.1', '149', '67.08', '78.09', '76.94', '89.64'] meta keys ['background', 'chunk_sha256', 'module_md5', 'name', 'version']
+JOB cpu_s 256.6 maxrss_kB 415500 rc 0
+2026-12-12T16:55:51Z end rc=0

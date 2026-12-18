@@ -1,0 +1,8 @@
+== regress c00000 15:33:26
+built /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpgf/ptree and /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpgf/srun3 (level 0: cells [0, 1, 2, 3, '...'] of p1A)
+2026-12-12T15:45:50Z L00/c00000 cells 32 cpu 738.1 s (23.06 s/cell) wall 744 s VmHWM 1150 MB failed 0 sha 42ab8c4e0c56d3ad
+  rc 0
+regress c00000 (32 cells, stored wpd_md5 1477e3e67e2d9cec31da0fd2adf4995b) -> patched (wpd_md5 15288c29076a7b9c0b2d9ab6a8e4c9fb, gf_md5 1e5294a6cd539fb42718318bf71e1f88): 41 of 41 arrays bit for bit; differ: []; ids map: True; cpu 738.1 s (stored 579.4 s)
+== end 15:45:51
+
+[run.sh] rc 0 cpu 738.5 s wall 745 s maxrss 1150 MB

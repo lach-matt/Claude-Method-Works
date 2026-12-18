@@ -1,0 +1,12 @@
+start Sun Dec 13 05:11:58 UTC 2026 avail 8818MB: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpdn1/code/xi_tan.py --b6 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpdn1/out/b6_s1A.json --Me 184 --out /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpdn1/out/xi_tan_s1A.json
+{
+ "xi_samples": 1.370481708485041e-47,
+ "dx_interp": 1.3345679625062918e-45,
+ "dx_frame_interp": 2.0778596050801362e-47,
+ "dv_divdiff": 6.423049246810503e-47,
+ "dx_frame_bernstein_interior_upper_est": 4.921534975433261e-46,
+ "dx_markov_upper_est": 4.639902872246955e-43
+}
+rusage: exit 0 cpu_user 0.1 s cpu_sys 0.0 s maxrss 33 MB wall 1.4 s
+exit 0
+end Sun Dec 13 05:12:00 UTC 2026 wall 2 s

@@ -1,0 +1,13 @@
+2026-12-12T02:27:11Z start (12789 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpl/addq/mutants.py
+control: unmodified copy                                               rc=0  cplcheck mut cpl: 3 chunks, 16 cells, 0 problems 
+M_2 and M_2_raw deleted from the L01 sidecar (sha rewritten)           rc=0  cplcheck mut cpl: 3 chunks, 16 cells, 0 problems 
+M_2_raw deleted only                                                   rc=1   | KeyError: 'M_2_raw is not a file in the archive'
+every bulk quantity deleted from the L01 sidecar                       rc=0  cplcheck mut cpl: 3 chunks, 16 cells, 0 problems 
+child M_0 and M_0_raw halved (still within parent)                     rc=0  cplcheck mut cpl: 3 chunks, 16 cells, 0 problems 
+child M_0 and M_0_raw doubled                                          rc=1  cplcheck mut cpl: 3 chunks, 16 cells, 8 problems 
+child M_0 = 1.01 M_0_raw                                               rc=1  cplcheck mut cpl: 3 chunks, 16 cells, 1 problems 
+parents carry an extra key M_9                                         rc=0  cplcheck mut cpl: 3 chunks, 16 cells, 0 problems 
+child carries an extra key M_9 its parent lacks                        rc=1   | KeyError: 'M_9'
+child value changed, sha not rewritten                                 rc=1  cplcheck mut cpl: 2 chunks, 8 cells, 1 problems 
+levels/L01.npz parent changed, its sha256 stale                        rc=1  cplcheck mut cpl: 3 chunks, 8 cells, 8 problems 
+2026-12-12T02:27:15Z end rc=0

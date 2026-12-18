@@ -1,0 +1,2196 @@
+"""G0k: P-GRD8 (absorption with x = s_1^v sup k_3) on the G0j head. G0j: P-GRD7 (C_1^x) on the G0i head. G0i: P-GRD6 (rho coefficient times 8 s_1^v) on the G0h head. G0h: P-GRD5 (fifth sharpening, levels 4 and 6) on the G0g head. G0g: P-GRD4 (fourth sharpening, level 4) on the G0f head. G0f: P-GRD3 (third sharpening) on top of G0e/G0d heads. G0d: the sharpened closing of thm:tl5-hfg / thm:tl5-hf4g (proofs/P-GRD.md) at level N; derived from G0c levelN.py. Original doc: the closing of thm:tl5-hf (proofs/P-HF.md) at level N, evaluated in floating point on G0/G0b's provisional
+approximants (computed), with the couplings bounded from G0b's careful per-letter data and the growth model of
+growthmodel.py (estimates, labelled in the report).  usage: levelN.py SEED NLIST USTARS MUS [scale]"""
+import sys, os, json, time, math, numpy as np
+sys.path.insert(0, '../g0'); sys.path.insert(0, '../g0c'); sys.path.insert(0, '../g0d'); sys.path.insert(0, '../g0e'); sys.path.insert(0, '../g0f'); sys.path.insert(0, '../g0g'); sys.path.insert(0, '../g0h'); sys.path.insert(0, '../g0i'); sys.path.insert(0, '../g0j'); sys.path.insert(0, '../g0k')
+import sources as S, lemmaF as LF, evalapp as EA, drive0 as D0, final as FN
+import pointx as PX, growthmodel as GM, gconst, glob, cg as CG, cg2 as C2
+sys.path.insert(0, '../rig')
+import coupling_rec as CR, rigio as RIO
+RIG_GRID = os.environ.get('RIG_GRID'); RIG_LAM = os.environ.get('RIG_LAM'); RIG_ZF = os.environ.get('RIG_Z')
+RIG_DELTA = float(os.environ.get('RIG_DELTA', '0')); RIG_TILTM = os.environ.get('RIG_TILT', '0'); RIG_TILT = RIG_TILTM in ('1', '2')
+RIG_SAVE = os.environ.get('RIG_SAVE'); RIG_LOADF = os.environ.get('RIG_LOAD'); RIG_ADM = os.environ.get('RIG_ADM', '0') == '1'
+RIG_DZ2 = [None]; RIG_MEXR = [None]; RIG_SV = {}; RIG_DW = float(os.environ.get('RIG_DW', '1'))
+
+SEED = int(sys.argv[1]); NLIST = [int(a) for a in sys.argv[2].split(',')]
+USTARS = [float(a) for a in sys.argv[3].split(',')]; MUS = [float(a) for a in sys.argv[4].split(',')]
+SCALE = float(sys.argv[5]) if len(sys.argv) > 5 else 1.0
+MULT1 = len(sys.argv) > 6 and sys.argv[6] == 'm1'     # G0b's same-level count (one term per word) for the attribution
+TAG = 's%d' % SEED
+APP = {1: '../g0/appC_R528_264_40_48.npz', 2: '../g0/appC2_R528_264_40_48.npz'}[SEED]
+NT, NS, NX = 48, 37, 15
+THETA = 0.01                  # vartheta of def:tl5-hf-constants (rates enter with (1 - theta)^-1)
+KAP = float(os.environ.get('G0H_KAP', '0.01'))   # kappa = kappa' (tilt); fixed by def:tl5-wg-domains; priced only as a formula-level estimate
+DZ1 = {1: 2.19, 2: 1.78}[SEED]  # max_Z |D Z| (G0b gradZ.py, record)
+CS3SQ = 1.0 / 12              # C_(S^3)^2 = sum (n+1)^2/(2 pi^2 (n+1)^4) = 1/12 exactly
+G0C = math.sqrt(5) + 0.25     # frak g_0
+P2, P3 = 2353.0, 11773.0
+SQ = math.sqrt
+FBELL = [1, 1, 3, 13, 75, 541, 4683, 47293, 545835, 7087261, 102247563]
+RTS = np.exp(np.linspace(np.log(1e-4), np.log(1e4), 21))
+
+def frakc(n, Lam, Lk=None):
+    """c_n of eq:tl5-hf-cn, vectorised in Lam.  With Lk (list of order-resolved bounds Lam_k), the graded variant (a
+    lever, not P-HF): a factor carrying k letters is bounded by Lam_(k-1) (one coefficient), Lam_(k-1) Lam_0 (two),
+    (Lam_(k-1) + 1)(Lam_0 + 1)^(k-1) (the expansion of g^-1), and the curvature term by Lam_n."""
+    L = np.asarray(Lam, float)
+    if Lk is None:
+        b1 = lambda k: 1 + (2 ** (k + 1) - 2) * L
+        b2 = lambda k: 1 + (7 / 3) * (4 ** k - 1) * L ** 2
+        bg = lambda k: G0C if k == 0 else FBELL[k] * G0C ** (k + 1) * (L + 1) ** k
+        bH = lambda k: 1.0 if k == 0 else (2 * k + 1) * FBELL[k] * G0C ** (k + 1) * (L + 1) ** k
+    else:
+        L = Lk[n]
+        b1 = lambda k: 1 + (2 ** (k + 1) - 2) * (Lk[k - 1] if k else 0)
+        b2 = lambda k: 1 + (7 / 3) * (4 ** k - 1) * ((Lk[k - 1] * Lk[0]) if k else 0)
+        bg = lambda k: G0C if k == 0 else FBELL[k] * G0C ** (k + 1) * (Lk[k - 1] + 1) * (Lk[0] + 1) ** (k - 1)
+        bH = lambda k: 1.0 if k == 0 else (2 * k + 1) * FBELL[k] * G0C ** (k + 1) * (Lk[k - 1] + 1) * (Lk[0] + 1) ** (k - 1)
+    out = b2(n) - 1
+    for k in range(1, n + 1):
+        out = out + math.comb(n, k) * bH(k) * b2(n - k)
+    out = out + 5 * L * sum(math.comb(n, k) * 2 ** (n - k) * bH(k) for k in range(n + 1))
+    acc = 0.0
+    for k1 in range(n + 1):
+        for k2 in range(n + 1 - k1):
+            for k3 in range(n + 1 - k1 - k2):
+                k4 = n - k1 - k2 - k3
+                mult = math.factorial(n) / (math.factorial(k1) * math.factorial(k2) * math.factorial(k3) * math.factorial(k4))
+                acc = acc + mult * bg(k1) * bg(k2) * b1(k3) * b1(k4)
+    return out + 16 * acc
+
+t0 = time.time()
+Z = np.load(APP); ch = S.Chart(-10.0, -1.1, 0.5, 3.5)
+tg, sg, xg = EA.nodes(NT), EA.nodes(NS), EA.gauss(NX)
+if RIG_GRID:
+    _g = np.load(RIG_GRID + '/grid.npz'); tg, sg, xg = _g['tg'], _g['sg'], _g['xg']; NT, NS, NX = len(tg), len(sg), len(xg)
+    print('[rig] node set %s: %d x %d x %d' % (RIG_GRID, NT, NS, NX), flush=True)
+F, U, V, X = S.approx_from_cheb({k: Z[k] for k in Z.files}, ch, tg, sg, xg, 3)
+geo_all = LF.pointwise(F, U, V, X, N=2, full=True)
+ex_all = PX.extra(F, U, V, X)
+cdb_all = dict(np.load(('../g0/cdb_%s.npz' % TAG) if not RIG_GRID else ('%s/cdb_%s.npz' % (RIG_GRID, TAG))))
+for k_, v_ in np.load(('../g0c/exactm_%s.npz' % TAG) if not RIG_GRID else ('%s/exactm_%s.npz' % (RIG_GRID, TAG))).items():
+    cdb_all['ex_' + k_] = v_       # exact per-letter same-level norms (exactm.py)
+Fs = S.seed(U, V, X, 2)
+SMAX = max(NLIST) + 3
+GQ, GX, _ = GM.to_fine('../g0c/growth_%s.npz' % TAG, tg, sg, xg, SMAX, SCALE)
+RIG_LAMD = None
+if RIG_LAM:
+    _pat, _gr = RIG_LAM.split('|')
+    _lat, _L, _filled = RIO.lattice(_pat, _gr)
+    assert _filled.all(), 'lattice not complete: %d of %d' % (_filled.sum(), _filled.size)
+    _E = RIO.exact_graded(_L)
+    RIG_LAMD = {k_: [RIO.interp_to(_lat, a_, tg, sg, xg) for a_ in v_] for k_, v_ in _E.items() if k_ in ('Lam', 'LR', 'gq', 'gx')}
+    RIG_LAMD['Lam'][0] = 0 * RIG_LAMD['Lam'][1]
+    print('[rig] exact graded quantities from %s (%d lattice nodes)' % (_pat, _filled.size * len(_lat[2])), flush=True)
+RIG_ZD = dict(np.load(RIG_ZF)) if RIG_ZF else None
+RIG_LD = np.load(RIG_LOADF, allow_pickle=True)['d'].item() if RIG_LOADF else None
+RIG_GRESD = None
+RIG_MEXD = None
+if os.environ.get('RIG_MEX'):
+    _mp, _mg = os.environ['RIG_MEX'].split('|'); _M = np.load(_mg); _mt, _ms, _mx = _M['tg'], _M['sg'], _M['xg']
+    _A = {}
+    for _fn in sorted(glob.glob(_mp)):
+        _Z = np.load(_fn); _it, _js = int(_Z['it']), _Z['js']
+        for _k in ('Mp', 'Mm', 'Mpar', 'H', 'Hpr', 'Mpr', 'Mf'):
+            if _k not in _A: _A[_k] = np.full((_Z[_k].shape[0], len(_mt), len(_ms), len(_mx)), np.nan)
+            _A[_k][:, _it, _js] = _Z[_k].reshape(_Z[_k].shape[0], len(_js), len(_mx))
+    assert not any(np.isnan(v_).any() for v_ in _A.values()), 'mexact lattice incomplete'
+    RIG_MEXD = {_k: [RIO.interp_to((_mt, _ms, _mx), np.maximum(_v[_m], 1e-300), tg, sg, xg) for _m in range(_v.shape[0])] for _k, _v in _A.items()}
+    print('[rig] exact leading-coefficient terms from %s' % _mp, flush=True)
+if os.environ.get('RIG_GRES'):
+    _gp, _gg = os.environ['RIG_GRES'].split('|'); _G = np.load(_gg); _gt, _gs = _G['tg'], _G['sg']
+    _Gq = None; _Gm = None; _Uu = np.full((len(_gt), len(_gs)), np.nan)
+    for _fn in sorted(glob.glob(_gp)):
+        _Z = np.load(_fn); _it, _js = int(_Z['it']), _Z['js']; _mus = list(_Z['mus'])
+        if _Gq is None: _Gq = np.full((len(_mus), _Z['Gq'].shape[1], len(_gt), len(_gs)), np.nan); _Gm = np.full((len(_mus), _Z['Gmax'].shape[1], len(_gt), len(_gs)), np.nan)
+        _Gq[:, :, _it, _js] = _Z['Gq'] / (_Z['ric'][None, None, :] / 2 * 7 ** (np.arange(_Z['Gq'].shape[1])[None, :, None] / 2)); _Gm[:, :, _it, _js] = _Z['Gmax']; _Uu[_it, _js] = _Z['U']   # G_j over the program's G_j: interpolated as a ratio
+    assert not np.isnan(_Gq).any(), 'gres lattice incomplete'
+    from scipy.interpolate import RegularGridInterpolator as _RGI
+    _P2 = np.stack(np.meshgrid(np.clip(tg, _gt.min(), _gt.max()), np.clip(sg, _gs.min(), _gs.max()), indexing='ij'), -1).reshape(-1, 2)
+    RIG_GRESD = dict(mus=_mus, Gq={}, Gm1=_Gm[_mus.index(1.0), :4].max(axis=0), Uu=_Uu)
+    for _im, _mu in enumerate(_mus):
+        RIG_GRESD['Gq'][_mu] = [np.repeat(np.exp(_RGI((_gt, _gs), np.log(_Gq[_im, _j]))(_P2)).reshape(len(tg), len(sg))[:, :, None], len(xg), axis=2).ravel() for _j in range(_Gq.shape[1])]
+    print('[rig] residual conversion from %s: G_j at mu %s' % (_gp, _mus), flush=True)
+print('[%s] geometry, extras, growth %.0f s' % (TAG, time.time() - t0), flush=True)
+u = U[:, 0, 0]; v = V[0, :, 0]
+pars = json.load(open('../g0/final3_%s.json' % TAG))
+
+def merge4(B5):
+    """G0's 5-block bulk (+, -, 2, c, 0) -> P-HF's 4 blocks (+, -, par, 0): exact block norms given the sub-blocks"""
+    n = B5.shape[0]; B = np.zeros((n, 4, 4))
+    B[:, 0, 0] = B5[:, 0, 0]; B[:, 1, 1] = B5[:, 1, 1]; B[:, 3, 3] = B5[:, 4, 4]
+    B[:, 2, 2] = np.maximum(B5[:, 2, 2], B5[:, 3, 3])
+    B[:, 0, 1] = B5[:, 0, 1]
+    B[:, 0, 2] = np.hypot(B5[:, 0, 2], B5[:, 0, 3]); B[:, 1, 2] = np.hypot(B5[:, 1, 2], B5[:, 1, 3])
+    B[:, 0, 3] = B5[:, 0, 4]; B[:, 1, 3] = B5[:, 1, 4]; B[:, 2, 3] = np.hypot(B5[:, 2, 4], B5[:, 3, 4])
+    return np.triu(B) + np.triu(B, 1).transpose(0, 2, 1)
+
+COUPL_AL = [None]
+def couplings(N, q, ex, geo, GQr, GXr):
+    """RIG-S1: the program's recursion, isolated in coupling_rec.py (per_order_inputs + recursion)"""
+    per = CR.per_order_inputs(N, q, ex, geo, GQr, GXr, DZ1, RIG_DZ2[0], RIG_MEXR[0])
+    C, qq, a, b, bl, al = CR.recursion(N, per, len(geo['O2']), MULT1)
+    COUPL_AL[0] = al
+    return C, qq, a, b, bl
+
+def bulkN(N, B4, C, mu, geo, cross=True):
+    O2, c = geo['O2'], geo['c']
+    npts = len(O2); M = np.zeros((npts, 4 * (N + 1), 4 * (N + 1)))
+    for j in range(N + 1):
+        M[:, 4 * j:4 * j + 4, 4 * j:4 * j + 4] = B4
+    pre = np.sqrt(c) * O2 ** 1.5
+    O = np.zeros_like(M)
+    for j in range(1, N + 1):
+        for jj in range(j + 1):
+            if jj < j and not cross:
+                continue
+            for sg_ in (0, 1):
+                O[:, 4 * j + sg_, 4 * jj:4 * jj + 4] += (pre * mu ** ((j - jj) / 2))[:, None] * C[j][jj]
+    return (M + O + O.transpose(0, 2, 1)) / (1 - THETA)
+
+def lp_level(Bn, Eo4, Ei4, N, shape, uu, vv):
+    EoN = np.tile(Eo4, (1, N + 1)); EiN = np.tile(Ei4, (1, N + 1))
+    ar = LF.ray_rates(Bn, EoN, EiN, RTS).reshape((len(RTS),) + shape).max(axis=3)
+    return LF.lp_rates(ar, RTS, uu, vv)
+
+def logtrap(ly, x):
+    m = ly.max(); return m + math.log(np.trapezoid(np.exp(ly - m), x))
+
+def logadd(a, b):
+    m = max(a, b); return m + math.log(math.exp(a - m) + math.exp(b - m))
+
+def cummax_v(a3):
+    """a3 (nu, nv, nx): sup over the past part of the outgoing face (v' <= v, all x) at each (u, v)"""
+    return np.maximum.accumulate(a3.max(axis=2), axis=1)
+
+
+# rates cache from G0c (same bulk matrix, same LP): (N, u*, mu) -> (a_o, a_i)
+
+class W7:
+    """hypothetical (P-GRD3 item 3 (i)): each letter on a slot of the Leibniz sums other than the free (energy) factors
+    keeps sqrt(7); the word count 7^(j'/2) is then dropped from g_J (a model, deduced)"""
+    def __init__(self, B): self.B = B
+    def lm(self, k): return 7 ** (k / 2) * self.B.lm(k)
+    def lh(self, k): return 7 ** (k / 2) * self.B.lh(k)
+    def b1(self, k): return 7 ** (k / 2) * self.B.b1(k)
+    def b2(self, k): return 7 ** (k / 2) * self.B.b2(k)
+    def bg(self, k): return 7 ** (k / 2) * self.B.bg(k)
+    def R(self, k): return 7 ** (k / 2) * self.B.R(k)
+
+def _w7(f):
+    return lambda k: 7 ** (k / 2) * f(k)
+def c2pt(n, B):
+    """item 3 (i) model: sqrt(7) per letter on every factor but the energy factor; the energy factor is a None slot
+    (Psi in the energies) and, in the term quadratic in D-hat h, one of the two beta_1 slots (a model, deduced)"""
+    w = _w7
+    return (S_(n, 4, [w(B.lm), None, w(B.lm), w(B.b2)]) - 1 + 5 * S_(n, 5, [w(B.lm), None, w(B.lm), w(B.R), None])
+            + 16 * S_(n, 4, [w(B.lh), w(B.lh), B.b1, w(B.b1)]))
+def c3pt(n, B):
+    w = _w7; bgl = lambda k: B.bg(k) + B.lh(k)
+    return (S_(n, 6, [w(B.bg), None, w(B.lm), None, w(B.lm), w(B.b2)]) - G0C + 5 * S_(n, 7, [w(B.bg), None, w(B.lm), None, w(B.lm), w(B.R), None])
+            + 16 * S_(n, 6, [w(B.bg), None, w(B.lm), w(bgl), B.b1, w(B.b1)]))
+from cg import S as S_
+
+SBLIST = [0.125, 1e-2, 1e-4, 1e-6, 1e-8, 1e-10, 1e-12]
+DIAG = os.environ.get('G0D_DIAG') == '1'
+RC = {}
+for fn in glob.glob('../g0c/levelN_s%d_*.json' % SEED) + []:
+    if '_cs' in fn or '_m1' in fn or 'sc0' in fn:
+        continue
+    try:
+        J = json.load(open(fn))
+    except Exception:
+        continue
+    for us_, rw in J.items():
+        for N_, rows in rw.get('levels', {}).items():
+            for k_, d_ in rows.items():
+                if k_.startswith('x') and 'a_o' in d_:
+                    RC[(int(N_), us_, float(d_['mu']))] = (d_['a_o'], d_['a_i'])
+print('[%s] cached rates: %d' % (TAG, len(RC)), flush=True)
+res = {}
+for ust in USTARS:
+    iu = np.nonzero(u <= ust + 1e-9)[0]; jv = np.arange(len(v))
+    geo = FN.restrict(geo_all, iu, jv); sh = (len(iu), len(jv), NX)
+    sub = lambda d: {k: (val.reshape(U.shape)[np.ix_(iu, jv)].ravel() if isinstance(val, np.ndarray) and val.size == U.size else val) for k, val in d.items()}
+    q, ex = sub(cdb_all), sub(ex_all)
+    GQr = GQ.reshape((GQ.shape[0],) + U.shape)[:, iu][:, :, jv].reshape(GQ.shape[0], -1)
+    GXr = GX.reshape((GX.shape[0],) + U.shape)[:, iu][:, :, jv].reshape(GX.shape[0], -1)
+    rr_ = lambda a_: np.asarray(a_).reshape(U.shape)[np.ix_(iu, jv)].ravel()
+    if RIG_MEXD is not None:
+        RIG_MEXR[0] = {_k: [rr_(a_) for a_ in _v] for _k, _v in RIG_MEXD.items()}
+        _rm = lambda a_, b_: float(np.median(np.log10(np.maximum(a_, 1e-300) / np.maximum(b_, 1e-300))))
+        _rig_mex_rec = dict(m0_vs_exactm=dict(Mp=_rm(RIG_MEXR[0]['Mp'][0], q['ex_mp']), Mpar=_rm(RIG_MEXR[0]['Mpar'][0], q['ex_mpar']), H=_rm(RIG_MEXR[0]['H'][0], q['ex_pi11'])),
+                              max=[{_k: float(np.max(_v[_m])) for _k, _v in RIG_MEXR[0].items()} for _m in range(4)])
+        print('[rig] exact terms: %s' % _rig_mex_rec, flush=True)
+    if RIG_LAMD is not None:
+        GQr = GQr.copy(); GXr = GXr.copy()
+        for s_ in range(min(4, len(RIG_LAMD['gq']))):
+            GQr[s_] = rr_(RIG_LAMD['gq'][s_]); GXr[s_] = rr_(RIG_LAMD['gx'][s_])
+        RIG_LK = [rr_(a_) for a_ in RIG_LAMD['Lam']]; RIG_LR = [rr_(a_) for a_ in RIG_LAMD['LR']]
+    Ur, Vr = U[np.ix_(iu, jv)], V[np.ix_(iu, jv)]
+    Rs = Fs['R'].val[np.ix_(iu, jv)]; Rsv = Fs['R'].deriv_value((0, 1, 0))[np.ix_(iu, jv)]; Rsu = Fs['R'].deriv_value((1, 0, 0))[np.ix_(iu, jv)]
+    p = np.array(pars['%.2f' % ust]['par']) if '%.2f' % ust in pars else np.array(pars['-2.00' if ust < -2 else '-1.20']['par'])
+    zL, zLb = D0.weights(p, Ur, Vr, Rs); k_i, k_o, e_i, e_o, l_v, l_u = p
+    B5, Eo5, Ei5 = LF.assemble(geo, zL.ravel(), zLb.ravel(), (zL * (-e_i * Rsv / Rs - l_v)).ravel(), (zLb * (-e_o * Rsu / Rs - l_u)).ravel(), full=True)
+    B4 = merge4(B5)
+    Eo4 = Eo5[:, [0, 1, 2, 4]]; Ei4 = Ei5[:, [0, 1, 2, 4]]
+    O2, c, nX = geo['O2'], geo['c'], geo['nX']; O = np.sqrt(O2); zl, zlb = zL.ravel(), zLb.ravel()
+    def RIO_interp_nodes(a_, log_):
+        from scipy.interpolate import RegularGridInterpolator as RGI_
+        S_ = RIG_LD['%.2f' % ust]; uu0, vv0, xx0 = S_['uu'], S_['vv'], S_['xx']
+        A_ = np.asarray(a_, float).reshape(len(uu0), len(vv0), len(xx0))
+        f_ = RGI_((uu0, vv0, xx0), np.log(A_) if log_ else A_)
+        P_ = np.stack(np.meshgrid(np.clip(u[iu], uu0.min(), uu0.max()), np.clip(v, vv0.min(), vv0.max()), np.clip(xg, xx0.min(), xx0.max()), indexing='ij'), -1).reshape(-1, 3)
+        r_ = f_(P_)
+        return np.exp(r_) if log_ else r_
+    if RIG_SAVE: RIG_SV.setdefault('%.2f' % ust, {}).update(uu=u[iu].copy(), vv=v.copy(), xx=np.asarray(xg).copy())
+    uu, vv = u[iu], v
+    row = {}
+    if RIG_MEXD is not None: row['rig_mex'] = _rig_mex_rec
+    # geometry for the Sobolev constants (lem:tl5-hf-sobolev, lem:tl5-hf-linfty)
+    R = ex['R']; x = ex['x']; Pp, Qq = ex['P'], ex['Q']; e2z = ex['e2z']; bb = ex['b']; ss = ex['s']
+    du2 = 2 * O2 / c + bb ** 2 * e2z; dv = np.sqrt(2 * c) * O
+    dgam = dv + KAP * np.sqrt(du2); Ddg = ex['Ddv'] + KAP * ex['Ddu']
+    v2 = du2 + dv ** 2 + R ** 2 * (np.exp(-2 * (Pp + Qq)) + np.exp(2 * Pp) + np.exp(2 * Qq))
+    w2 = 2 * (1 + c ** 2) / nX ** 2 + c ** 2 * (1 - x ** 2) * ss ** 2 / (2 * nX ** 2) + R ** -2 * (np.exp(2 * (Pp + Qq)) + np.exp(-2 * Pp) + np.exp(-2 * Qq))
+    kk1 = 3 * np.maximum.reduce([np.ones_like(c), KAP / c, KAP ** 2 * bb ** 2 * e2z / ((c + KAP) * O2)])
+    kk2 = (1 / zlb + np.maximum(1 / c, 1 / KAP)) / (2 * O2)
+    CSface = cummax_v((v2 ** 2 * R ** -3 * ((1 + 8 * Ddg ** 2) / (2 * O2 * zlb) + 2 * kk1)).reshape(sh))
+    CS = np.sqrt(6 * CS3SQ * P2 * w2.reshape(sh) ** 2 * CSface[:, :, None]).ravel()
+    kap0 = (SQ(5) + 0.5) * nX * G0C ** 2 + ex['DT'] + 0.5 * np.abs(ex['divT']) + (SQ(5) + 0.5) * ex['frakd'] * nX
+    Rmax3 = (R ** 3).reshape(sh).max(axis=2)
+    facearea = np.concatenate([np.zeros((sh[0], 1)), np.cumsum(0.5 * (Rmax3[:, 1:] + Rmax3[:, :-1]) * np.diff(vv)[None], axis=1)], axis=1) * 2 * np.pi ** 2
+    Rmin = R.min()
+    CS3R = np.sqrt(gconst.S_of_R(R) / (np.pi ** 2 * R ** 3))
+    KrecG = np.sqrt(np.maximum(4 / nX ** 2, 8 / q['lamM']))
+    CSG = np.sqrt(2) * CS3R * (1 + KrecG + KrecG ** 2) * (1 + np.sqrt(3) / q['lamM']) * np.maximum(1, (2 * O2 * zlb) ** -0.5)
+    lfuG = np.log((O / np.sqrt(c) * CSG).reshape(sh).max(axis=2)); lfvG = np.log((np.sqrt(c) * O * CSG).reshape(sh).max(axis=2))
+    row['levels'] = {}
+    if RIG_ZD is not None:
+        DZ1 = float(max(rr_(RIG_ZD['dZ'][k_]).max() for k_ in range(1, 7))); ZT_RIG = float(rr_(RIG_ZD['dZ'][0]).max())
+        RIG_DZ2[0] = rr_(RIG_ZD['ddZ'].max(axis=0)); ZFR_RIG = rr_(RIG_ZD['zfr'])
+        _Km = ex['R'] * np.maximum.reduce([np.exp(-(ex['P'] + ex['Q'])), np.exp(ex['P']), np.exp(ex['Q'])])
+        row['rig_z'] = dict(DZ1=DZ1, ZT=ZT_RIG, DZ2_max=float(RIG_DZ2[0].max()), DZ2est_max=float((ex['HS'] * np.maximum(geo['nX'], _Km)).max()),
+                            DZ2_over_est_max=float((RIG_DZ2[0] / (ex['HS'] * np.maximum(geo['nX'], _Km))).max()), zfr_max=float(ZFR_RIG.max()))
+        print('[rig] z from jets: %s' % row['rig_z'], flush=True)
+        if os.environ.get('RIG_ZPT', '0') == '1':
+            DZ1 = np.max(np.stack([rr_(RIG_ZD['dZ'][k_]) for k_ in range(1, 7)]), axis=0); ZT_RIG = rr_(RIG_ZD['dZ'][0])
+            row['rig_z']['pointwise'] = True
+
+    # ---------------- G0d: the sharpened constants of P-GRD ----------------
+    Kmax = R * np.maximum.reduce([np.exp(-(Pp + Qq)), np.exp(Pp), np.exp(Qq)])
+    zfr = np.maximum(np.sqrt(nX ** 2 + 4 * ex['DT'] ** 2), np.sqrt(Kmax ** 2 + 4 * DZ1 ** 2))      # frak z
+    if RIG_ZD is not None:
+        row['rig_z']['zfr_over_prog_max'] = float((ZFR_RIG / zfr).max()); zfr = ZFR_RIG
+    CS0sq = 6 * CS3SQ * P2 * w2.reshape(sh) ** 2 * (v2 ** 2).reshape(sh)[:, 0, :].max(axis=1)[:, None, None]
+    C00 = np.sqrt(86 * np.pi ** 2 * CS0sq).ravel()
+    s_th = THETA / ((SQ(2) + 0.5) * np.max(np.maximum((c + KAP) / np.minimum(c, KAP), (1 + KAP * c) / (KAP * c))))
+    cstar = c.min()
+    RIG_THR = os.environ.get('RIG_THR', '0') == '1'
+    if RIG_THR:
+        cfun_ = lambda u_: 0.5 * (1 - 1 / u_ ** 2); cstar_g = cstar; cstar = cfun_(ust); cmax_ = cfun_(-10.0)
+        row['rig_thr'] = dict(cstar_grid=float(cstar_g), cstar=float(cstar), cmax_grid=float(c.max()), cmax=float(cmax_))
+    ric = 2 * SQ(15) * SQ(72) / R ** 4
+    def Snorm(sfun, wt):
+        so = (2 * O2 * sfun).reshape(sh); si = (2 * np.sqrt(c) * O2 * sfun).reshape(sh)
+        Ro = (2 * np.pi ** 2 * R ** 3).reshape(sh).max(axis=2)
+        No = np.sqrt(np.trapezoid(wt * so.max(axis=2) ** 2 * Ro, vv, axis=1)); Ni = np.sqrt(np.trapezoid(wt * si.max(axis=2) ** 2 * Ro, uu, axis=0))
+        return np.trapezoid(No, uu) + np.trapezoid(Ni, vv)
+    one2 = np.ones((sh[0], sh[1]))
+    face = lambda f: f.reshape(sh).max(axis=(1, 2))           # [f]_t over Sigma_1(t, v*)
+    P20TIP = os.environ.get('P20TIP', '0') == '1'      # P-GRD20 check: every past face replaced by its last leaf
+    _lo = (lambda b_: b_) if P20TIP else (lambda b_: 0)
+    P20L = float(os.environ.get('P20L', '0'))
+    _wl = lambda k_, b_, sl_: (-(P20L * (vv[b_] - vv[sl_])) if (P20L > 0 and k_ == 6) else 0.0)
+
+    # ---------------- G0f: the intrinsic Sobolev choice E of P-GRD3 (lem:tl5-hft-leaf, lem:tl5-hft-face) ----------------
+    CE = {2: 0.8942, 3: 3.6375, 4: 15.710}       # C_(E,r)^2, series with tail (ce.py); the file prints the 2j1<3000 sums
+    RS_ = lambda f: np.asarray(f).reshape(sh)
+    DU2 = RS_(du2); DV2 = RS_(2 * c * O2); RXX = RS_(R ** 2 * np.exp(-2 * (Pp + Qq))); BR2 = RS_(bb ** 2 * e2z * R ** 2 * np.exp(-2 * (Pp + Qq)))
+    M11 = RS_(R ** 2 * np.exp(2 * Pp)); M22 = RS_(R ** 2 * np.exp(2 * Qq))
+    SEED1 = RS_(np.log(2 * O2 / (c * R ** 2))); SEED2 = RS_(np.log(2 * c * O2 / R ** 2))
+    P21NL = float(os.environ.get('P21NL', '1')); P21S = os.environ.get('P21S', '0') == '1'; P21PT = os.environ.get('P21PT', '0') == '1'
+    def _ptv(t1a, t2a):
+        aa_ = DU2 / np.exp(t1a); dd_ = RXX; off2_ = BR2 / np.exp(t1a); vq_ = DV2 / np.exp(t2a)
+        hm_ = 0.5 * (aa_ + dd_); disc_ = np.sqrt((0.5 * (aa_ - dd_)) ** 2 + off2_); lo_ = np.maximum(hm_ - disc_, 1e-300)
+        return (np.log(np.maximum(np.maximum(hm_ + disc_, vq_), np.maximum(M11, M22))),
+                np.log(np.minimum(np.minimum(lo_, vq_), np.minimum(M11, M22))))
+    LR2_ = RS_(np.log(R ** 2))
+    LMXS_, LMNS_ = _ptv(SEED1, SEED2); LMXS_ = LMXS_ - LR2_; LMNS_ = LMNS_ - LR2_
+    XG_ = RS_(x)[0, 0, :]
+    P21XM = os.environ.get('P21X', '0'); P21X = P21XM in ('1', '2')
+    D1_ = SEED1 - SEED1.mean(axis=2, keepdims=True); D2_ = SEED2 - SEED2.mean(axis=2, keepdims=True); D3_ = (LR2_ - LR2_.mean(axis=2, keepdims=True)) if P21XM == '1' else 0.0 * LR2_
+    if P21X:
+        LA_ = 0.5 * D1_; LB_ = 0.5 * D2_; LRo_ = 0.5 * D3_
+    else:
+        LA_ = RS_(0.5 * np.log(2 * O2 / c)); LB_ = RS_(0.5 * np.log(2 * c * O2)); LRo_ = RS_(np.log(R))
+    _dx = lambda F_: np.gradient(F_, XG_, axis=2)
+    S1x_ = 4 * (1 - XG_ ** 2); S2x_ = -16 * XG_ * (1 - XG_ ** 2); S3x_ = 16 * (1 + XG_ ** 2)
+    lw2_ = 0.0; lww2_ = 0.0
+    for F_ in (LA_, LB_, LRo_):
+        f1_ = _dx(F_); f2_ = _dx(f1_)
+        lw2_ = lw2_ + S1x_ * f1_ ** 2
+        lww2_ = lww2_ + f2_ ** 2 * S1x_ ** 2 + 2 * f2_ * f1_ * S2x_ + f1_ ** 2 * S3x_
+    LWo_ = np.sqrt(lw2_); LWWo_ = np.sqrt(np.maximum(lww2_, 0.0))
+    def p21fac(r_, mu_, y0f=1.0):
+        y0_ = y0f * mu_ ** -2; y1_ = 1.0 / mu_
+        e_ = np.sqrt(r_ ** 2 * LWo_ ** 2 * (y1_ / y0_ + 4 / y1_) + (r_ * LWWo_ + r_ ** 2 * LWo_ ** 2) ** 2 / y0_)
+        return 1 + e_.max(axis=2)
+    _dg = lambda F_: np.gradient(F_, vv, axis=1) - KAP * np.gradient(F_, uu, axis=0)
+    LGAM_ = np.maximum(0.0, np.maximum.reduce([-_dg(LA_), -_dg(LB_), -_dg(LRo_)]))
+    _q = lambda a_: [float(np.quantile(a_, p_)) for p_ in (0.0, 0.5, 0.9, 1.0)]
+    P21LG = (LGAM_.ravel() if os.environ.get('P21LGPT', '1') == '1' else float(LGAM_.max())) if (P21S or P21X) else 0.0
+    if P21PT:
+        DK_ = None
+        for d1_ in np.arange(-3, 3.001, 0.1):
+            for d2_ in np.arange(-3, 3.001, 0.1):
+                X_, N_ = _ptv(SEED1 + d1_, SEED2 + d2_); D_ = X_ - N_
+                DK_ = D_ if DK_ is None else np.minimum(DK_, D_)
+        DKOPT_ = DK_.ravel()
+        row['p21pt'] = dict(kap_opt=_q(np.exp(0.5 * DK_)), kap_seed=_q(np.exp(0.5 * (LMXS_ - LMNS_))))
+        print('[%s] u* %.2f P21 pt: %s' % (TAG, ust, row['p21pt']), flush=True)
+    row['p21'] = dict(lw=_q(LWo_), lww=_q(LWWo_), lgam=_q(LGAM_), lgam_pos=float((LGAM_ > 1e-12).mean()),
+                      kap_pt=_q(np.exp(0.5 * (LMXS_ - LMNS_))), lmx=_q(LMXS_), lmn=_q(LMNS_),
+                      fac3={'%g' % m_: float(p21fac(3, m_).max()) for m_ in MUS}, fac2={'%g' % m_: float(p21fac(2, m_).max()) for m_ in MUS},
+                      fac2h={'%g|%g' % (m_, t_): float(p21fac(2, m_, t_).max()) for m_ in MUS for t_ in (0.03, 0.01, 0.003, 1e-3)},
+                      dLA_dx=_q(np.abs(_dx(LA_))), dLR_dx=_q(np.abs(_dx(LRo_))), xg=[float(z_) for z_ in XG_])
+    print('[%s] u* %.2f P21 diag: %s' % (TAG, ust, row['p21']), flush=True)
+    def mvals(t1, t2, a, vsl=slice(None), pt=True):
+        if P21S and pt:
+            n_ = np.size(t1); X_ = LMXS_[a][vsl]; N_ = LMNS_[a][vsl]
+            return np.broadcast_to(X_[None], (n_,) + X_.shape), np.broadcast_to(N_[None], (n_,) + N_.shape)
+        if P21X and pt:
+            A2 = np.exp(t1)[:, None, None] * np.exp(D1_[a][vsl])[None]; B2 = np.exp(t2)[:, None, None] * np.exp(D2_[a][vsl])[None]; E3 = np.exp(D3_[a][vsl])[None]
+            aa = DU2[a][vsl][None] / A2; dd = RXX[a][vsl][None] / E3; off2 = BR2[a][vsl][None] / (A2 * E3)
+            vq = DV2[a][vsl][None] / B2; mm1 = M11[a][vsl][None] / E3; mm2 = M22[a][vsl][None] / E3
+            hm = 0.5 * (aa + dd); disc = np.sqrt((0.5 * (aa - dd)) ** 2 + off2)
+            lo = np.maximum(hm - disc, 1e-300)
+            lmax = np.maximum(np.maximum(hm + disc, vq), np.maximum(mm1, mm2))
+            lmin = np.minimum(np.minimum(lo, vq), np.minimum(mm1, mm2))
+            return np.log(lmax), np.log(lmin)
+        A2 = np.exp(t1)[:, None, None]; B2 = np.exp(t2)[:, None, None]
+        aa = DU2[a][vsl][None] / A2; dd = RXX[a][vsl][None]; off2 = BR2[a][vsl][None] / A2
+        vq = DV2[a][vsl][None] / B2; mm1 = M11[a][vsl][None]; mm2 = M22[a][vsl][None]
+        hm = 0.5 * (aa + dd); disc = np.sqrt((0.5 * (aa - dd)) ** 2 + off2)
+        lo = np.maximum(hm - disc, 1e-300)
+        lmax = np.maximum(np.maximum(hm + disc, vq), np.maximum(mm1, mm2))
+        lmin = np.minimum(np.minimum(lo, vq), np.minimum(mm1, mm2))
+        return np.log(lmax), np.log(lmin)
+    GC = np.arange(-6, 6.001, 0.25); GT1, GT2 = [x.ravel() for x in np.meshgrid(GC, GC, indexing='ij')]
+    GF = np.arange(-0.25, 0.2501, 0.05); GF1, GF2 = [x.ravel() for x in np.meshgrid(GF, GF, indexing='ij')]
+    FACE_LAST = [None]                                                       # G0t: the (t1, t2) chosen per face by the last faceopt
+    def faceopt(k, LG, ftype, extra=(), wL=None):
+        """per face Sigma_1(a, b): (alpha, beta, rho = 1) minimising max_x w0(p)^k * sup_face v0^k g; returns per-point
+        log w0^k, per-face log sup v0^k g (and for each extra weight), the log face condition number and edge flags"""
+        nu, nv, nx = sh
+        LW_ = (P20L if k == 6 else 0.0) if wL is None else float(wL)
+        lW = np.zeros(sh); lF = np.zeros((nu, nv)); lFx = [np.zeros((nu, nv)) for _ in extra]; lkf = np.zeros((nu, nv)); edge = 0; TSEL = np.zeros((nu, nv, 2))
+        for a in range(nu):
+            c1 = np.median(SEED1[a]); c2 = np.median(SEED2[a])
+            lmx, lmn = mvals(c1 + GT1, c2 + GT2, a)
+            lw = -(k / 2) * lmn.min(axis=2)
+            if ftype == 'past':
+                lf = (((k / 2) * lmx + LG[a][None]).max(axis=2) if P20TIP else (np.maximum.accumulate(((k / 2) * lmx + LG[a][None]).max(axis=2) + (LW_ * vv[None, :]), axis=1) - (LW_ * vv[None, :])))
+            else:
+                lf = np.broadcast_to(((k / 2) * lmx[:, 0, :] + LG[a][0][None]).max(axis=1)[:, None], lw.shape)
+            ib = np.argmin(lw + lf, axis=0)
+            for b in range(nv):
+                t1 = c1 + GT1[ib[b]] + GF1; t2 = c2 + GT2[ib[b]] + GF2
+                vs = slice(0, b + 1) if ftype == 'past' else slice(None)
+                lmx2, lmn2 = mvals(t1, t2, a)
+                lwb = -(k / 2) * lmn2[:, b, :].min(axis=1)
+                if ftype == 'past':
+                    lfb = ((k / 2) * lmx2[:, _lo(b):b + 1, :] + LG[a][None, _lo(b):b + 1] + np.reshape(-(LW_ * (vv[b] - vv[_lo(b):b + 1])), (1, -1, 1))).max(axis=(1, 2))
+                else:
+                    lfb = ((k / 2) * lmx2[:, 0, :] + LG[a][0][None]).max(axis=1)
+                j = int(np.argmin(lwb + lfb)); TSEL[a, b, 0] = t1[j]; TSEL[a, b, 1] = t2[j]
+                if abs(GT1[ib[b]]) >= 5.99 or abs(GT2[ib[b]]) >= 5.99:
+                    edge += 1
+                lW[a, b] = -(k / 2) * lmn2[j, b, :]
+                lF[a, b] = lfb[j]
+                for e_, LGx in enumerate(extra):
+                    lFx[e_][a, b] = (((k / 2) * lmx2[j, _lo(b):b + 1, :] + LGx[a][_lo(b):b + 1] + np.reshape(-(LW_ * (vv[b] - vv[_lo(b):b + 1])), (-1, 1))).max() if ftype == 'past'
+                                     else ((k / 2) * lmx2[j, 0, :] + LGx[a][0]).max())
+                fs = slice(0, b + 1)
+                lkf[a, b] = 0.5 * (lmx2[j, fs, :].max() - lmn2[j, fs, :].min())
+        FACE_LAST[0] = TSEL
+        return lW.ravel(), lF, lFx, lkf, edge
+    def face4opt():
+        """level 4, face Sigma_1(t, v*): minimise [w0^6 R^1.5]_t [v0^6 R^-3]_t^(1/2) [v0^6 R^-3 max(..)]_t^(1/2), scaled so w0 >= 1"""
+        nu, nv, nx = sh
+        R3 = RS_(R ** -3); R15 = RS_(R ** 1.5); mx3 = RS_(np.maximum(1 + 18 * Ddg ** 2, 2 * dgam ** 2)); mx2 = RS_(np.maximum(1 + 8 * Ddg ** 2, 2 * dgam ** 2))
+        out = {k_: np.zeros(nu) for k_ in ('x3', 'x4', 'mt', 't3', 't2', 'v6', 'v4', 'kf', 't30', 't31')}
+        A30 = RS_(1 + 18 * Ddg ** 2); A31 = RS_(2 * dgam ** 2)
+        out['m_nodes'] = np.zeros(sh); out['v6R3'] = np.zeros(sh)
+        for a in range(nu):
+            c1 = np.median(SEED1[a]); c2 = np.median(SEED2[a])
+            def obj(t1, t2):
+                lmx, lmn = mvals(t1, t2, a, pt=False)
+                o = ((-3 * lmn + np.log(R15[a])[None]).max(axis=(1, 2)) + 0.5 * (3 * lmx + np.log(R3[a])[None]).max(axis=(1, 2))
+                     + 0.5 * (3 * lmx + np.log(R3[a] * mx3[a])[None]).max(axis=(1, 2)))
+                return o, lmx, lmn
+            o, _, _ = obj(c1 + GT1, c2 + GT2); i = int(np.argmin(o))
+            o2, lmx, lmn = obj(c1 + GT1[i] + GF1, c2 + GT2[i] + GF2); j = int(np.argmin(o2))
+            lmx, lmn = lmx[j], lmn[j]
+            sc = lmn.max(); lmx = lmx - sc; lmn = lmn - sc                       # w0 >= 1 on the face
+            out['x3'][a] = np.exp((3 * lmx + np.log(R3[a])).max()); out['x4'][a] = np.exp((4 * lmx + np.log(R3[a])).max())
+            out['mt'][a] = np.exp((-3 * lmn + np.log(R15[a])).max()); out['m_nodes'][a] = np.exp(-3 * lmn + np.log(R15[a])); out['v6R3'][a] = np.exp(3 * lmx + np.log(R3[a]))
+            out['t3'][a] = np.exp((3 * lmx + np.log(R3[a] * mx3[a])).max()); out['t2'][a] = np.exp((2 * lmx + np.log(R3[a] * mx2[a])).max())
+            out['v6'][a] = np.exp(3 * lmx.max()); out['v4'][a] = np.exp(2 * lmx.max()); out['kf'][a] = np.exp(0.5 * (lmx.max() - lmn.min()))
+            out['t30'][a] = np.exp((3 * lmx + np.log(R3[a] * A30[a])).max()); out['t31'][a] = np.exp((3 * lmx + np.log(R3[a] * A31[a])).max())
+        return out
+    def famLM(TS_, k_):
+        """G0v: per face (a, b) its form TS_[a, b]: LM[a, b, q, x] = (k/2) log lmax at the leaf q, LWp[a, b, x] = -(k/2) log lmin at the leaf b"""
+        nu_, nv_, nx_ = sh; LM_ = np.empty((nu_, nv_, nv_, nx_)); LWp_ = np.empty((nu_, nv_, nx_)); ib_ = np.arange(nv_)
+        for a_ in range(nu_):
+            lmx_, lmn_ = mvals(TS_[a_, :, 0], TS_[a_, :, 1], a_)
+            LM_[a_] = (k_ / 2) * lmx_; LWp_[a_] = -(k_ / 2) * lmn_[ib_, ib_, :]
+        return LM_, LWp_
+    t0f = time.time()
+    gS = RS_(np.log(R ** -3 * ((1 + 8 * Ddg ** 2) / (2 * O2 * zlb) + 2 * kk1)))
+    lW_CS, lF_CS, _, lkf_CS, ed1 = faceopt(4, gS, 'past')
+    CS_E = np.sqrt(6 * CE[2] * np.exp(lW_CS + np.repeat(lF_CS[:, :, None], sh[2], axis=2).ravel()))
+    lW_S0, lF_S0, _, _, ed2 = faceopt(4, np.zeros(sh), 'Sa')
+    C00_E = np.sqrt(86 * np.pi ** 2 * 6 * CE[2] * np.exp(lW_S0 + np.repeat(lF_S0[:, :, None], sh[2], axis=2).ravel()))
+    F4 = face4opt()
+    lW_p, lF_p, _, lkf_p, _ = faceopt(4, np.zeros(sh), 'past')
+    # seed condition numbers (computed): pointwise at the point's own seed, and over the face with the seed at its tip
+    lmx_s = []; lkseed = np.zeros(sh)
+    for a in range(sh[0]):
+        for b in range(sh[1]):
+            lmx_, lmn_ = mvals(SEED1[a, b], SEED2[a, b], a, pt=False)
+            lkseed[a, b] = 0.5 * (lmx_[0, b] - lmn_[0, b])
+    lkfseed = np.zeros(sh[:2])
+    for a in range(sh[0]):
+        for b in range(sh[1]):
+            lmx_, lmn_ = mvals(np.array([np.median(SEED1[a, b])]), np.array([np.median(SEED2[a, b])]), a, pt=False)
+            lkfseed[a, b] = 0.5 * (lmx_[0, :b + 1].max() - lmn_[0, :b + 1].min())
+    KAPPA = dict(point_seed_max=float(np.exp(lkseed.max())), point_seed_med=float(np.exp(np.median(lkseed))),
+                 face_seed_max=float(np.exp(lkfseed.max())), face_seed_med=float(np.exp(np.median(lkfseed))),
+                 face_opt_CS_max=float(np.exp(lkf_CS.max())), face_opt_CS_med=float(np.exp(np.median(lkf_CS))), face_opt_pure_max=float(np.exp(lkf_p.max())), face_opt_pure_med=float(np.exp(np.median(lkf_p))),
+                 face4_max=float(F4['kf'].max()), face4_med=float(np.median(F4['kf'])), edges=ed1 + ed2,
+                 merged_w4v4_max=float(np.log10((w2.reshape(sh) ** 2 * cummax_v((v2 ** 2).reshape(sh))[:, :, None]).max())),
+                 E_w4v4_max=float(np.log10(np.exp(lW_p.reshape(sh) + np.repeat(lF_p[:, :, None], sh[2], axis=2)).max())),
+                 merged_w4v4_med=float(np.log10(np.median(w2.reshape(sh) ** 2 * cummax_v((v2 ** 2).reshape(sh))[:, :, None]))),
+                 E_w4v4_med=float(np.log10(np.median(np.exp(lW_p.reshape(sh) + np.repeat(lF_p[:, :, None], sh[2], axis=2))))),
+                 CS_ratio=float(np.log10(np.max(CS_E) / np.max(CS))), C00_ratio=float(np.log10(np.max(C00_E) / np.max(C00))))
+    print('[%s] u* %.2f E faces %.0f s: kappa %s' % (TAG, ust, time.time() - t0f, {k_: round(v_, 3) for k_, v_ in KAPPA.items()}), flush=True)
+    row['kappa'] = KAPPA
+    if os.environ.get('P21DIAG') == '1':
+        print('P21DIAG exit', flush=True); sys.exit(0)
+
+    # ---------------- G0h: P-GRD5 (sec:tl5-hfv) ----------------
+    THETAS = [float(x) for x in os.environ.get('G0H_THETAS', '0,0.25,0.5,0.75,1').split(',')]
+    TH2 = [float(x) for x in os.environ.get('G0H_TH2', '0.003,0.01,0.03,0.1,0.2,0.3,0.5').split(',')]
+    RBUD = [float(x) for x in os.environ.get('G0H_R', '0.01,0.03,0.1,0.2').split(',')]
+    HYPS = os.environ.get('G0H_HYPS', ',nw').split(',')
+    SQ2h = SQ(2) + 0.5
+    c1coef = float((np.minimum(c, KAP) / (c + KAP)).min()) / SQ2h          # cap on Sigma_1 per unit vartheta_1
+    c2coef = float((KAP * c / (1 + KAP * c)).min()) / SQ2h                # cap on Sigma_2 per unit vartheta_2
+    if RIG_THR:                                                           # the infima in closed form (lower bounds of s_(theta,v))
+        c1coef_g, c2coef_g = c1coef, c2coef
+        c1coef = min(min(cmax_, KAP) / (cmax_ + KAP), min(cstar, KAP) / (cstar + KAP)) / SQ2h; c2coef = (KAP * cstar / (1 + KAP * cstar)) / SQ2h
+        row['rig_thr'].update(c1coef_grid=c1coef_g, c1coef=c1coef, c2coef_grid=c2coef_g, c2coef=c2coef)
+    PAIRS = []
+    for t2 in TH2:
+        t1m = max(float(os.environ.get('G0L_T1F', '1e-3')), min(0.95, t2 * c2coef / c1coef))
+        PAIRS.append((t1m, t2)); PAIRS.append((t2, t2))
+    PAIRS = sorted(set(PAIRS))
+    Aco = 1 / zlb + 1 / c
+    f2old = 2 * O * np.sqrt(1 + Aco)
+    f2mask = (c / zlb ** 2 + 1 / zlb) <= 2                                  # lem:tl5-hfv-conv as fixed (c3506861): split only there
+    f2o = np.where(f2mask, SQ(2) * O * np.sqrt(Aco * (1 + c * Aco)), f2old); f2i = np.where(f2mask, SQ(2) * O * np.sqrt(1 / Aco + c), f2old)
+    P20TH = os.environ.get('P20CONV')                     # P-GRD20 check: the conversion through the parts of the densities
+    if P20TH is not None:
+        th_ = float(P20TH)
+        Ao_ = np.maximum(1 / c, th_ / zlb); Ai_ = np.maximum(1.0, (1 - th_) / zl); s_ = np.sqrt(1 / Ao_ + c / Ai_)
+        fo_n = SQ(2) * O * Ao_ * s_; fi_n = SQ(2) * O * Ai_ * s_
+        dom_ = (fo_n <= f2o) & (fi_n <= f2i)
+        print('[p20] conv theta %g: dominated %.4f; log10 fo/f2o med %.3f min %.3f max %.3f; fi/f2i med %.3f min %.3f max %.3f' % (th_, dom_.mean(),
+              np.median(np.log10(fo_n / f2o)), np.log10(fo_n / f2o).min(), np.log10(fo_n / f2o).max(), np.median(np.log10(fi_n / f2i)), np.log10(fi_n / f2i).min(), np.log10(fi_n / f2i).max()), flush=True)
+        f2o = np.where(dom_, fo_n, f2o); f2i = np.where(dom_, fi_n, f2i)
+    G0V_NW = os.environ.get('G0V_NW')                    # G0v: n per point (lem:tl5-hfj-conv), the rule of weight w
+    if G0V_NW is not None:
+        w_ = float(G0V_NW)
+        NG_ = [0.0, 0.005, 0.01, 0.02, 0.03, 0.05, 0.07, 0.1, 0.15, 0.2, 0.25, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0]
+        cand_ = [np.full_like(zl, t_) for t_ in NG_] + [np.clip(zlb / c, 0.0, 1.0)]
+        bestJ_ = np.full_like(zl, np.inf); fo_b = f2o.copy(); fi_b = f2i.copy(); nsel_ = np.full_like(zl, -1.0); f2o0_ = f2o.copy(); f2i0_ = f2i.copy()
+        for n_ in cand_:
+            Ao_ = np.maximum(1 / c, n_ / zlb); Ai_ = np.maximum(1.0, (1 - n_) / zl); s_ = np.sqrt(1 / Ao_ + c / Ai_)
+            fo_n = SQ(2) * O * Ao_ * s_; fi_n = SQ(2) * O * Ai_ * s_
+            dom_ = (fo_n <= f2o) & (fi_n <= f2i)
+            J_ = (1 - w_) * np.log(fo_n / f2o) + w_ * np.log(fi_n / f2i)
+            m_ = dom_ & (J_ < bestJ_)
+            bestJ_ = np.where(m_, J_, bestJ_); fo_b = np.where(m_, fo_n, fo_b); fi_b = np.where(m_, fi_n, fi_b); nsel_ = np.where(m_, n_, nsel_)
+        qq9_ = lambda a_: [float(np.quantile(a_, p_)) for p_ in (0.0, 0.05, 0.25, 0.5, 0.75, 0.95, 1.0)]
+        NREC = dict(w=w_, dom_frac=float((nsel_ >= 0).mean()), n_q=qq9_(np.where(nsel_ >= 0, nsel_, np.nan)[nsel_ >= 0]) if (nsel_ >= 0).any() else None,
+                    fo_fall_q=qq9_(np.log10(fo_b / f2o)), fi_fall_q=qq9_(np.log10(fi_b / f2i)))
+        print('[G0v] n rule w %g: dominated %.4f; n quantiles %s; log10 fo/f2o %s; fi/f2i %s' % (w_, NREC['dom_frac'], NREC['n_q'],
+              ' '.join('%.3f' % z_ for z_ in NREC['fo_fall_q']), ' '.join('%.3f' % z_ for z_ in NREC['fi_fall_q'])), flush=True)
+        f2o = fo_b; f2i = fi_b
+        if RIG_SAVE: RIG_SV.setdefault('%.2f' % ust, {})['n'] = nsel_.copy()
+        if RIG_LD is not None:
+            n_ = np.clip(RIO_interp_nodes(RIG_LD['%.2f' % ust]['n'], False), 0.0, 1.0)
+            Ao_ = np.maximum(1 / c, n_ / zlb); Ai_ = np.maximum(1.0, (1 - n_) / zl); s_ = np.sqrt(1 / Ao_ + c / Ai_)
+            fo_n = SQ(2) * O * Ao_ * s_; fi_n = SQ(2) * O * Ai_ * s_
+            row['rig_n'] = dict(dom_frac=float(((fo_n <= f2o0_) & (fi_n <= f2i0_)).mean()))
+            f2o = fo_n; f2i = fi_n
+    if os.environ.get('G0V_KBSPLIT', '0') == '1':        # G0v price (hypothetical upper figure): every monomial of K^D through D_g alone:
+        # 2 O^2 D_g^2 <= (1/c) e_o + e_i, so the Cauchy-Schwarz pairs with k_o = 1/c and any k_i' in [1, 1/z]; per point the best by the
+        # rule's objective (with the n rule's pair among the candidates), taken where both entries are at most the old pair
+        wS_ = float(G0V_NW) if G0V_NW is not None else 0.0; f2o0_ = SQ(2) * O * np.sqrt(Aco * (1 + c * Aco)) * 0 + np.where(f2mask, SQ(2) * O * np.sqrt(Aco * (1 + c * Aco)), f2old); f2i0_ = np.where(f2mask, SQ(2) * O * np.sqrt(1 / Aco + c), f2old)
+        JS_ = (1 - wS_) * np.log(f2o / f2o0_) + wS_ * np.log(f2i / f2i0_); nS_ = 0
+        for q_ in np.linspace(0.0, 1.0, 21):
+            ki_ = np.maximum(1.0, 1 / zl) ** q_; s_ = np.sqrt(c + c / ki_); fo_s = SQ(2) * O * (1 / c) * s_; fi_s = SQ(2) * O * ki_ * s_
+            dom_s = (fo_s <= f2o0_) & (fi_s <= f2i0_); J_ = (1 - wS_) * np.log(fo_s / f2o0_) + wS_ * np.log(fi_s / f2i0_); m_ = dom_s & (J_ < JS_)
+            JS_ = np.where(m_, J_, JS_); f2o = np.where(m_, fo_s, f2o); f2i = np.where(m_, fi_s, f2i); nS_ = nS_ + int(m_.sum())
+        print('[G0v] k_B split price (w %g): updates %d; log10 fi/f2i_old median %.3f, fo/f2o_old median %.3f' % (wS_, nS_, np.median(np.log10(f2i / f2i0_)), np.median(np.log10(f2o / f2o0_))), flush=True)
+    if G0V_NW is not None: row['nrule'] = NREC
+    row['caps'] = dict(c1coef=c1coef, c2coef=c2coef, cstar_kap_half=float(cstar * KAP / 2), pairs=PAIRS, f2mask_frac=float(f2mask.mean()),
+                       f2o_ratio_max=float(np.log10((f2o / f2old).max())), f2o_ratio_min=float(np.log10((f2o / f2old).min())), f2i_ratio_min=float(np.log10((f2i / f2old).min())))
+    print('[%s] u* %.2f: cap per unit vartheta: Sigma_1 %.3e Sigma_2 %.3e; c_* kappa/2 %.2e; %d pairs' % (TAG, ust, c1coef, c2coef, cstar * KAP / 2, len(PAIRS)), flush=True)
+    RULE = os.environ.get('G0H_RULE') == '1'
+    WSHARP = os.environ.get('G0I_W', '1') == '1'
+    CRS = [float(x) for x in os.environ.get('G0H_CR', '1,0.1,0.01,0.001').split(',')]
+    SPLITS = [float(x) for x in os.environ.get('G0H_SPLIT', '0.5,0.3,0.1,0.03,0.01,0.003,0.001').split(',')]
+    RBEST, RBEST2 = {}, {}
+    XFIX = float(os.environ['G0K_XFIX']) if os.environ.get('G0K_XFIX') else None
+    ZON = os.environ.get('G0L_Z', '1') == '1'                     # thm:tl5-hfz (else thm:tl5-hfy, G0k)
+    REOPT = os.environ.get('G0L_REOPT', '1') == '1'               # also the face weights optimised for C_1^z (per face the better)
+    W301 = os.environ.get('G0L_W301', '0') == '1'                 # hypothetical: sqrt 301 x^z, sqrt 7 only on rho and eta0 parts of krec
+    NL2 = os.environ.get('G0L_NL2', '0') == '1'                   # hypothetical: the nonlinear part absorbed in l2 over the words
+    AAF = float(os.environ.get('G0L_AA', repr(SQ(43 / 2))))       # a_A <= AAF alpha (sqrt(43/2) proved; 1 the hypothetical floor)
+    # ---- G0m: P-GRD10 (sec:tl5-hfp) ----
+    PON = os.environ.get('G0M_P', '1') == '1'
+    SBLIST = [float(x_) for x_ in os.environ['G0M_SB'].split(',')] if os.environ.get('G0M_SB') else SBLIST
+    SHARP = PON and os.environ.get('G0M_SHARP', '1') == '1'       # C^sharp^2 in place of 6 C_(E,r)^2
+    FAM = PON and os.environ.get('G0M_FAM', '1') == '1'           # the seven fields (and the words of each length) as one family
+    SPLITC = PON and os.environ.get('G0M_SPLITC', '1') == '1'     # C_1 = min(C_1^U, C_1^D + C_1^J)
+    ZPR = PON and os.environ.get('G0M_ZP', '1') == '1'            # z' through l2 sums over the fields
+    MU1 = (not PON) or os.environ.get('G0M_MU1', '0') == '1'      # (1 + w'^1/2)^2 in place of (mu^1/2 + w'^1/2)^2 (G0l)
+    TT = PON and os.environ.get('G0M_TT', '1') == '1'             # the factor T(y) on the parts with rho and eta0
+    TLIN = os.environ.get('G0M_TLIN', '0') == '1'                 # reading: the bootstrap's rho/eta0 parts at level 4 under lem:tl5-hfs-linfty
+    SMQ = os.environ.get('G0M_SMQ', '0') == '1'                   # hypothetical: S_M with the weighted constants as well (its E_g part x q)
+    UON = PON and os.environ.get('G0N_U', '1') == '1'             # thm:tl5-hfu (P-GRD11): S_M^u, r_M^u, eps_M^u
+    CAPF = float(os.environ.get('G0N_CAPF', '1'))                 # hypothetical: the cap s_(theta,v) times CAPF
+    YS = [float(s_) for s_ in os.environ.get('G0M_YS', '0,0.25,0.5,0.625,0.75,0.875,1').split(',')] if PON else [0.0]
+    import ceq
+    DON = PON and os.environ.get('G0O_D', '1') == '1'             # lem:tl5-hfd-leaf: C_(E,0)(y) for every rank
+    DWS = PON and os.environ.get('G0O_W', '1') == '1'             # lem:tl5-hfd-words: the type-D monomials summed over the words
+    RK = (lambda r_: 0) if DON else (lambda r_: r_)
+    LON = PON and os.environ.get('G0P_L', '1') == '1'             # thm:tl5-hfe (P-GRD13)
+    U0ON = LON and os.environ.get('G0P_U0', '1') == '1'           # u_0 in C_S
+    U1ON = LON and os.environ.get('G0P_U1', '1') == '1'           # u_1 in the first-order steps
+    UMON = LON and os.environ.get('G0P_UM', '1') == '1'           # u_M in the Y_1 step of S_M
+    RHON = LON and os.environ.get('G0P_RHO', '1') == '1'          # c^rho in epsilon's coefficient of rho
+    UFAM = int(os.environ.get('G0P_U1N', '7'))                    # the family whose bracket sets u_1
+    U1S = float(os.environ.get('G0P_U1S', '1'))                   # u_1 scaled (a check that the pointwise choice is the best)
+    CON1 = LON and os.environ.get('G0Q_Y', '1') == '1'             # lem:tl5-hfc-cont: s_* with Y_c
+    CON2 = LON and os.environ.get('G0Q_G1', '1') == '1'            # lem:tl5-hfc-h: g1 C_S, g1 C_(0,0)
+    KRC1 = float(os.environ.get('G0Q_KRC1', '1'))                  # hypothetical: the term k_sharp K_rec C_1^Gamma of k_rec^p scaled
+    RF_ZERO = LON and os.environ.get('G0R_ZERO', '1') == '1'       # lem:tl5-hff-zero: C_S^f through the shorter words
+    RF_H = LON and os.environ.get('G0R_H', '1') == '1'             # lem:tl5-hff-zero: C_S^h with its own leaf weight y0^h (else y0^h = y0)
+    RF_ROUTE = LON and os.environ.get('G0R_ROUTE', '1') == '1'     # lem:tl5-hff-rho: route (r) at N >= 6, option (b)
+    RF_MPC1 = float(os.environ.get('G0R_MPC1', '1')); RF_MPCS = float(os.environ.get('G0R_MPCS', '1'))   # hypothetical: M_p's parts scaled
+    N17 = LON and os.environ.get('G0S_N17', '1') == '1'             # G0s: P-GRD17 (sec:tl5-hfn) at N >= 6
+    S_C1K = float(os.environ.get('G0S_C1K', '1')); S_KS = float(os.environ.get('G0S_KS', '1')); S_C1E = float(os.environ.get('G0S_C1E', '1'))
+    S_K3S = float(os.environ.get('G0S_K3S', '1')); S_S1M = float(os.environ.get('G0S_S1M', '1')); S_K1W = os.environ.get('G0S_K1W', '0') == '1'
+    _dg = os.environ.get('G0S_DG', '')
+    S_DG = tuple(float(v_) for v_ in _dg.split(',')) if _dg else None   # (t1, t2, x): the full round-17 diagnostic at that pair and level
+    T_FACE = LON and os.environ.get('G0T_FACE', '1') == '1'          # G0t switch 1: K_rec^r at the face points (lem:tl5-hfr-face)
+    T_SPLIT = LON and os.environ.get('G0T_SPLIT', '1') == '1'        # G0t switch 2: the split at p (lem:tl5-hfr-fam, -low, eq:tl5-hfr-krec)
+    T_UFIX = float(os.environ['G0T_UFIX']) if os.environ.get('G0T_UFIX') else None
+    T_UMODE = os.environ.get('G0T_UMODE', 'min')
+    T_UDV = int(os.environ.get('G0T_UDV', '24'))
+    T_CP0S = float(os.environ.get('G0T_CP0S', '1'))                  # hypothetical: C_P^0 scaled wherever it enters (its price)
+    T_UWIDE = os.environ.get('G0T_UWIDE', '0') == '1'                # hypothetical: upsilon in [7^-3, 7^3] at N >= 6 (the price of the range [1/7, 7])
+    T_U1R = os.environ.get('G0T_U1R', '0') == '1'                    # variant: u_1 := (Y/X)^(1/2) of the bracket with index r
+    _ua = os.environ.get('G0U_A', '1'); _ub = os.environ.get('G0U_B', '1')
+    U_A1 = LON and os.environ.get('G0U_A1', _ua) == '1'; U_A0 = LON and os.environ.get('G0U_A0', _ua) == '1'    # G0u route A: transport through the product
+    U_B1 = LON and os.environ.get('G0U_B1', _ub) == '1'; U_B0 = LON and os.environ.get('G0U_B0', _ub) == '1'    # G0u route B: the two parts of the densities
+    U_W1 = os.environ.get('G0U_W1', 'reb'); U_W0 = os.environ.get('G0U_W0', 'reb')
+    U_W1F = None if U_W1 == 'reb' else float(U_W1); U_W0F = None if U_W0 == 'reb' else float(U_W0)
+    U_U1RF = os.environ.get('G0U_U1RF', '1') == '1'
+    U_GEN = os.environ.get('G0U_GEN', '0') == '1'
+    U_SFS = float(os.environ.get('G0U_SFS', '1'))                    # hypothetical: S_F scaled in the closing (its price)
+    U_KAP1 = float(os.environ.get('G0U_KAP1', '1')); U_KAP0 = float(os.environ.get('G0U_KAP0', '1'))   # hypothetical: the per-leaf condition factor
+    U_EXACT = (not U_A1) and (not U_B1) and U_W1F == 1.0 and not U_GEN          # first order exactly G0t's code path
+    U_EXACT0 = (not U_A0) and (not U_B0) and U_W0F == 1.0 and not U_GEN         # zeroth order exactly G0t's code path
+    print('[G0u] A1 %s A0 %s B1 %s B0 %s W1 %s W0 %s U1RF %s GEN %s SFS %g KAP %g/%g exact %s/%s' % (U_A1, U_A0, U_B1, U_B0, U_W1, U_W0, U_U1RF, U_GEN, U_SFS,
+          U_KAP1, U_KAP0, U_EXACT, U_EXACT0), flush=True)
+    assert not (T_SPLIT and S_K1W)
+    TGH = [float(x_) for x_ in os.environ.get('G0R_TGH', '1,0.5,0.3,0.2,0.1,0.05,0.03,0.02,0.01,3e-3,1e-3,1e-4,1e-6,1e-8').split(',')]
+    def rf_u(XS_, D2_, kk1_, m_, t_, cc_, mode):
+        # G0r: the brackets of C_S^f and C_S^h (without R^-3) at one u_0 per point. mode 'mm': u_0 minimising
+        # max(g_f, cc g_h) on a log grid, refined, with the old u_0 and the C_S^f optimum among the candidates;
+        # 'u1': the old u_0 = (Y/X)^(1/2); 'f' / 'h': each bracket at its own optimum (diagnostic only)
+        a1 = XS_; b1 = 8 * D2_ * XS_ + 2 * kk1_
+        W1 = lambda u_: a1 * u_ + b1 / u_
+        W2f = lambda u_: np.maximum(6 * m_ * u_ + (48 * m_ * D2_ + 2 * kk1_) / u_, 7 * m_ * u_ + 56 * m_ * D2_ / u_)
+        W2h = lambda u_: np.maximum(6 * m_ * u_ + (48 * m_ * D2_ + 2 * kk1_) / u_, (6 * m_ + t_ * a1) * u_ + (48 * m_ * D2_ + t_ * b1) / u_)
+        gf = (lambda u_: np.minimum(W1(u_), W2f(u_))) if RF_ZERO else W1
+        gh = (lambda u_: np.minimum(W1(u_), W2h(u_))) if RF_H else W1
+        u1 = np.sqrt(b1 / a1)
+        if mode == 'u1':
+            return u1, gf(u1), gh(u1)
+        obj = {'mm': lambda u_: np.maximum(gf(u_), cc_ * gh(u_)), 'f': gf, 'h': gh}[mode]
+        u2 = np.sqrt((48 * m_ * D2_ + 2 * kk1_) / (6 * m_))
+        best = obj(u1); bl = np.log(u1)
+        o_ = obj(u2); k_ = o_ < best; best = np.where(k_, o_, best); bl = np.where(k_, np.log(u2), bl)
+        lo = np.log(np.minimum(u1, u2)) - 2.0; hi = np.log(np.maximum(u1, u2)) + 2.0; n_ = 121
+        for i_ in range(n_):
+            lu = lo + (hi - lo) * i_ / (n_ - 1); o_ = obj(np.exp(lu)); k_ = o_ < best; best = np.where(k_, o_, best); bl = np.where(k_, lu, bl)
+        st = (hi - lo) / (n_ - 1); bl0 = bl.copy()
+        for i_ in range(41):
+            lu = bl0 + st * (i_ - 20) / 20; o_ = obj(np.exp(lu)); k_ = o_ < best; best = np.where(k_, o_, best); bl = np.where(k_, lu, bl)
+        u_ = np.exp(bl)
+        return u_, gf(u_), gh(u_)
+    def W1old(u_, XS_, D2_, kk1_):
+        return XS_ * u_ + (8 * D2_ * XS_ + 2 * kk1_) / u_
+    def bestface(cands):
+        M_ = np.stack([np.asarray(c_).reshape(sh) for c_ in cands])
+        k_ = np.argmin(M_.max(axis=3), axis=0)
+        return np.take_along_axis(M_, k_[None, :, :, None], axis=0)[0].ravel(), np.bincount(k_.ravel(), minlength=len(cands)) / k_.size
+    CSH = {r_: ceq.C2(RK(r_), 1.0, 1.0, 80000) for r_ in (2, 3, 4)}
+    FR = {r_: (math.sqrt(CSH[r_] / (6 * CE[r_])) if SHARP else 1.0) for r_ in (2, 3, 4)}
+    QY = {}
+    for mu_ in MUS:
+        for s_ in YS:
+            y0_, y1_ = mu_ ** (-2 * s_), mu_ ** (-s_)
+            QY[(mu_, s_)] = (math.sqrt(ceq.C2(RK(2), y0_, y1_, 80000) / CSH[2]), math.sqrt(ceq.C2(RK(3), y0_, y1_, 80000) / CSH[3]),
+                             math.sqrt(ceq.C2(RK(4), y0_, y1_, 80000) / CSH[4]))
+    if P21S or P21X:
+        P21F3 = float(p21fac(3, max(MUS)).max()); P21F2 = float(p21fac(2, max(MUS)).max())
+        CSH = {2: CSH[2] * P21F2 ** 2, 3: CSH[3] * P21F3 ** 2, 4: CSH[4] * P21F3 ** 2}
+        FR = {r_: (math.sqrt(CSH[r_] / (6 * CE[r_])) if SHARP else 1.0) for r_ in (2, 3, 4)}
+        P21HF = lambda t_: float(p21fac(2, max(MUS), t_).max()) / P21F2
+        row['p21f'] = dict(F3=P21F3, F2=P21F2)
+    row['qy'] = {'%g|%g' % k_: v_ for k_, v_ in QY.items()}; row['fr'] = FR
+    ZT = ZT_RIG if RIG_ZD is not None else {1: 1.41, 2: 0.93}[SEED]                                  # sup |nabla T| (G0b gradZ.py); the six rotations at DZ1
+    TLEV = np.exp(np.linspace(math.log(1e-3), math.log(1e4), 57))
+    def tidx(arr, t_):
+        k_ = int(np.searchsorted(TLEV, t_ * (1 - 1e-12)))
+        return arr[k_] if k_ < len(TLEV) else arr[-1] * t_ / TLEV[-1]
+    def tidxl(arr, t_):
+        k_ = int(np.searchsorted(TLEV, t_ * (1 - 1e-12)))
+        return arr[k_] if k_ < len(TLEV) else arr[-1] + math.log(t_ / TLEV[-1])
+    def YQ(mu_, nu_, s_):
+        q2_, q3_ = QY[(mu_, s_)][:2]; y0_, y1_ = mu_ ** (-2 * s_), mu_ ** (-s_)
+        T_ = math.sqrt((nu_ ** 2 * y0_ + 6 * nu_ * y1_ + 36) / 43) if TT else 1.0
+        Tl = math.sqrt((y0_ + 6 * y1_ + 36) / 43) if (TT and TLIN) else T_
+        qm = max(q2_, q3_)
+        return qm, q3_ * Tl, qm * Tl, q3_ * T_, qm * T_
+    for N in NLIST:
+        C, qq, a, b, bl = couplings(N, q, ex, geo, GQr, GXr)
+        if RIG_MEXD is not None:
+            row['rig_mex']['ratio_vs_program'] = {'%d' % k_: v_ for k_, v_ in CR.LAST.items()}
+            print('[rig] exact terms against the program (log10 median, max, sup ratio): %s' % row['rig_mex']['ratio_vs_program'], flush=True)
+        al = COUPL_AL[0]
+        Krec = np.maximum(1 / nX, 1 / np.sqrt(q['lamM']))
+        DZ2 = RIG_DZ2[0] if RIG_ZD is not None else ex['HS'] * np.maximum(nX, Kmax)
+        r0 = (8 / 3) * ex['Rc'] + SQ(2) * ex['C1']
+        K0 = (SQ(3) + 8 / 3) * Krec
+        Kz = K0 * SQ(7) * (3 * DZ1 + 2 * DZ2)
+        alph = [SQ(2) * np.max(np.array(a[:j + 1]), axis=0) for j in range(N)]
+        k1j_old = [1.2 * (K0 + Kz + r0 + (4 / 3) * alph[j]) for j in range(N)]
+        # ---- G0l: P-GRD9 (sec:tl5-hfz) ----
+        HMAX = min(float(cstar * KAP / 2), max(min(t1_ * c1coef, t2_ * c2coef) for (t1_, t2_) in PAIRS))   # >= s1^v in every row
+        if ZON:
+            KS = math.sqrt(1 + (2 + SQ(2) * HMAX) ** 2 / (1 - HMAX) ** 2); FH = 1 / (1 - HMAX)          # k_sharp(h), (1 - h)^-1
+            RS = FH * (2 * ex['Rc'] + ex['C1']); FA = FH; F2 = FH; CRC = 2.0                         # r_sharp/(1 - h); 2 (k2^z)^2
+        else:
+            KS = 1.2 * (SQ(3) + 8 / 3); RS = 1.2 * r0; FA = 1.6; F2 = 1.6; CRC = 8.0
+        KSK = KS * Krec; DZf = SQ(7) * (3 * DZ1 + 2 * DZ2)
+        KT2R = (1 + HMAX / SQ(2)) / (1 - HMAX) ** 2                                     # k_tr^2
+        aT8 = (KS ** 2 - 3 * KT2R) / nX ** 2; bR8 = (KS ** 2 - KT2R) / q['lamM']
+        KRR = np.sqrt((aT8 + bR8) / 2 + np.sqrt((aT8 - bR8) ** 2 / 4 + 3 * KT2R ** 2 / (nX ** 2 * q['lamM'])))    # K_rec^r (closed form)
+        if T_FACE or T_SPLIT:
+            assert ZON and np.all(KRR <= KSK * (1 + 1e-12)), 'K_rec^r > k_sharp K_rec'
+        row.setdefault('krr', {})['%d' % N] = dict(med=float(np.median(KRR / KSK)), min=float((KRR / KSK).min()), max=float((KRR / KSK).max()),
+                                                   T_frac=float((1 / nX >= 1 / np.sqrt(q['lamM'])).mean()), HMAX=HMAX, KS=KS, KT2=KT2R)
+        z1p = 3 * np.sqrt(ZT ** 2 + 6 * DZ1 ** 2) if ZPR else SQ(7) * 3 * DZ1         # frak z_1'
+        z2p = SQ(7) * 2 * DZ2                                                          # frak z_2' (no per-field D^2 Z: the sqrt 7 bound)
+        DZP = np.sqrt(z1p ** 2 + z2p ** 2) if ZPR else DZf                              # frak z'
+        k1j = [KSK * (1 + DZP) + RS + FA * alph[j] for j in range(N)]
+        k1 = k1j[N - 1]
+        q1 = np.max(np.array(b[:N]), axis=0); k2 = F2 * q1
+        xp0 = np.maximum(q['pi_T'], q['pi_E'])
+        rD = np.clip(q['dpi'] / np.maximum(q['pitot'] * GQr[1], 1e-30), 0.3, 3.0)
+        X_ = lambda s: xp0 * GXr[s]
+        Lk = [np.zeros_like(c)]
+        for k in range(1, N + 1):
+            Lk.append(np.maximum(Lk[-1], np.maximum.reduce([X_(k - 1), 1.5 * rD * X_(k), 1.5 * rD ** 2 * X_(k + 1)])))
+        LR = [ex['HS']] + [3 * rD ** 2 * X_(k + 1) + 2 * ex['HS'] * X_(k - 1) for k in range(1, N + 1)]
+        if RIG_LAMD is not None and N == 4:
+            row.setdefault('rig_lam', {})['%d' % N] = dict(Lk_model_max=[float(np.max(a_)) for a_ in Lk], Lk_exact_max=[float(np.max(a_)) for a_ in RIG_LK],
+                LR_model_max=[float(np.max(a_)) for a_ in LR], LR_exact_max=[float(np.max(a_)) for a_ in RIG_LR],
+                ratio_max=[float(np.max(RIG_LK[k_] / np.maximum(Lk[k_], 1e-300))) for k_ in range(1, N + 1)],
+                ratio_med=[float(np.median(RIG_LK[k_] / np.maximum(Lk[k_], 1e-300))) for k_ in range(1, N + 1)])
+            print('[rig] exact Lam: %s' % row['rig_lam']['%d' % N], flush=True)
+            Lk = RIG_LK; LR = RIG_LR
+        L2 = Lk[2]
+        # ---- RIG-LIE2 hook: per-node k3 of the program at one (mu, sb, theta), dumped, then exit ----
+        _c = os.environ['K3N_CASE'].split('|'); _mu, _sb, _th = float(_c[0]), float(_c[1]), float(_c[2])
+        _nu = _mu ** _th; _Bn = C2.Nat(Lk, LR, _sb, _nu)
+        _cs = [C2.c2(n_, _Bn) + _sb * C2.c3(n_, _Bn) for n_ in range(N + 1)]
+        _terms = np.array([_cs[j_] + sum(_nu ** ((j_ - jj_) / 2) * bl[j_][jj_] * (_cs[jj_] + 1) for jj_ in range(j_)) for j_ in range(N)])
+        _k3 = 1.6 * _terms.max(axis=0)
+        _H = np.array([q['ex_pi11'] * GXr[s_] for s_ in range(N)])
+        _out = os.environ['K3N_OUT']
+        np.savez(_out, tg=tg[iu], sg=sg, xg=xg, U=np.broadcast_to(Ur[..., None] if Ur.ndim == 2 else Ur, (len(iu), len(jv), NX)).ravel(),
+                 V=np.broadcast_to(Vr[..., None] if Vr.ndim == 2 else Vr, (len(iu), len(jv), NX)).ravel(), X=np.asarray(ex['x']).ravel(),
+                 Lk=np.array([np.broadcast_to(a_, _k3.shape) for a_ in Lk]), LR=np.array([np.broadcast_to(a_, _k3.shape) for a_ in LR]), H=_H,
+                 bl=np.array([[np.broadcast_to(bl[j_][jj_], _k3.shape) for jj_ in range(N + 1)] for j_ in range(N + 1)]),
+                 cs=np.array([np.broadcast_to(c_, _k3.shape) for c_ in _cs]), terms=_terms, k3=_k3, case=np.array([_mu, _sb, _th]),
+                 lam=np.array(RIG_LAMD is not None), nX=nX, pi_T=q['pi_T'], pi_E=q['pi_E'], dpi=q['dpi'], pitot=q['pitot'], HS=ex['HS'],
+                 GXr=GXr[:N + 2], GQr=GQr[:N + 2], ex_pi11=q['ex_pi11'])
+        print('[k3n] k3 max %.6f at %d; saved %s' % (_k3.max(), int(np.argmax(_k3)), _out), flush=True)
+        sys.exit(0)
+        Mm = lambda m: sum(7 ** j for j in range(m + 2))
+        mP = min(1, N - 4)
+        f0 = kap0 / c + 0.5 * nX * ex['C0'] * (1 / zlb + 1 / c); f1 = kap0 + 0.5 * nX * ex['C0']
+        thl = THETAS if N == 4 else ([1.0] if PON else [0.0, 1.0])   # N >= 6: options (a), (b) of def:tl5-hft-constants (P: (b) only)
+        NUS = sorted(set([mu ** th for mu in MUS for th in thl] + list(MUS)))
+        def k1weighted(nu):
+            sq = math.sqrt(nu); alphm = []
+            for j in range(N):
+                cand = [sum(nu ** ((jp + 1 - jj) / 2) * al[jp][jj] for jj in range(jp + 1)) for jp in range(j + 1)]
+                alphm.append(SQ(2) * np.max(np.array(cand), axis=0))
+            ALM[nu] = alphm[N - 1]; ALM2[nu] = alphm[min(2, N - 1)]
+            return [KSK * (1 + sq * DZP) + sq * RS + FA * alphm[j] for j in range(N)]
+        def k1weighted_old(nu):
+            sq = math.sqrt(nu)
+            return 1.2 * (K0 + sq * Kz + sq * r0 + (4 / 3) * ALM[nu])
+        ALM = {}; ALM2 = {}
+        K1M = {nu: k1weighted(nu) for nu in NUS}
+        K1O = {nu: k1weighted_old(nu) for nu in NUS}
+        L2M = {nu: np.maximum(nu * Lk[1], nu ** 1.5 * Lk[2]) for nu in NUS}
+        P22NL = os.environ.get('P22NL', '0') == '1'; P22F = os.environ.get('P22F', '1') == '1'; P22NLS = float(os.environ.get('P22NLS', '1'))
+        R22 = {}; R22REC = {}; R22Q = {}
+        for mu_ in MUS:
+            rmax_ = 0.0
+            for sb_ in SBLIST:
+                Bm_ = C2.Nat(Lk, LR, sb_, mu_); B0_ = C2.Nat(Lk, LR, sb_, 0.0)
+                csm_ = [C2.c2(n_, Bm_) + sb_ * C2.c3(n_, Bm_) for n_ in range(N + 1)]
+                cs0_ = [C2.c2(n_, B0_) + sb_ * C2.c3(n_, B0_) for n_ in range(N + 1)]
+                g1_ = 1 + 2 * sb_
+                def bgbar_(k_, B_=Bm_, g1_=g1_):
+                    if k_ == 0:
+                        return C2.G0C
+                    acc_ = 0.0
+                    for a_ in C2.compositions(k_):
+                        m_ = math.factorial(k_)
+                        for ai_ in a_:
+                            m_ //= math.factorial(ai_)
+                        p_ = 1.0
+                        for ai_ in a_:
+                            p_ = p_ * B_.L[ai_]
+                        acc_ = acc_ + m_ * g1_ ** (len(a_) + 1) * p_
+                    return acc_
+                cE_ = [(CG.S(n_, 3, [Bm_.lm, Bm_.lm, None]) - 1) + sb_ * (CG.S(n_, 4, [bgbar_, Bm_.lm, Bm_.lm, None]) - C2.G0C) for n_ in range(N + 1)]
+                if P22F:
+                    cb_ = [math.sqrt(mu_) * csm_[n_] + (1 - math.sqrt(mu_)) * cE_[n_] for n_ in range(N + 1)]
+                    partA_ = [1.6 * math.sqrt(mu_) * csm_[j_] for j_ in range(N)]
+                    partB_ = [1.6 * (1 - math.sqrt(mu_)) * cE_[j_] for j_ in range(N)]
+                else:
+                    cb_ = [csm_[n_] - (1 - math.sqrt(mu_)) * cs0_[n_] for n_ in range(N + 1)]
+                    partA_ = [1.6 * math.sqrt(mu_) * cs0_[j_] for j_ in range(N)]
+                    partB_ = [1.6 * (csm_[j_] - cs0_[j_]) for j_ in range(N)]
+                partQ_ = [1.6 * sum(mu_ ** ((j_ - jj_) / 2) * bl[j_][jj_] * (cb_[jj_] + 1) for jj_ in range(j_)) for j_ in range(N)]
+                k3b_ = np.max(np.array([partA_[j_] + partB_[j_] + partQ_[j_] for j_ in range(N)]), axis=0)
+                for th_ in thl:
+                    if N == 4:
+                        nu_ = mu_ ** th_; Bn_ = C2.Nat(Lk, LR, sb_, nu_)
+                        csn_ = [C2.c2(n_, Bn_) + sb_ * C2.c3(n_, Bn_) for n_ in range(N + 1)]
+                        k3c_ = 1.6 * np.max(np.array([csn_[j_] + sum(nu_ ** ((j_ - jj_) / 2) * bl[j_][jj_] * (csn_[jj_] + 1) for jj_ in range(j_)) for j_ in range(N)]), axis=0)
+                    elif th_ == 0.0:
+                        B1_ = C2.Nat(Lk, LR, sb_, 1.0); cs1_ = [C2.c2(n_, B1_) + sb_ * C2.c3(n_, B1_) for n_ in range(N + 1)]
+                        k3c_ = 1.6 * np.max(np.array([cs1_[j_] + sum(bl[j_][jj_] * (cs1_[jj_] + 1) for jj_ in range(j_)) for j_ in range(N)]), axis=0)
+                    else:
+                        k3c_ = 1.6 * np.max(np.array([csm_[j_] + sum(mu_ ** ((j_ - jj_) / 2) * bl[j_][jj_] * (csm_[jj_] + 1) for jj_ in range(j_)) for j_ in range(N)]), axis=0)
+                    rat_ = float(k3b_.max() / k3c_.max()); rmax_ = max(rmax_, rat_)
+                    if N == 4:
+                        cEq_ = [(CG.S(n_, 3, [Bn_.lm, Bn_.lm, None]) - 1) + sb_ * (CG.S(n_, 4, [lambda k_, B_=Bn_: bgbar_(k_, B_), Bn_.lm, Bn_.lm, None]) - C2.G0C) for n_ in range(N + 1)]
+                        cbq_ = [math.sqrt(nu_) * csn_[n_] + (1 - math.sqrt(nu_)) * cEq_[n_] for n_ in range(N + 1)]
+                        k3bq_ = 1.6 * np.max(np.array([cbq_[j_] + sum(nu_ ** ((j_ - jj_) / 2) * bl[j_][jj_] * (cbq_[jj_] + 1) for jj_ in range(j_)) for j_ in range(N)]), axis=0)
+                        rq_ = float(k3bq_.max() / k3c_.max()); R22Q[mu_] = max(R22Q.get(mu_, 0.0), rq_)
+                    ipb_ = int(np.argmax(k3b_)); jb_ = int(np.argmax(np.array([partA_[j_] + partB_[j_] + partQ_[j_] for j_ in range(N)])[:, ipb_]))
+                    R22REC['%g|%g|%g' % (mu_, sb_, th_)] = dict(k3=float(k3c_.max()), k3b=float(k3b_.max()), ratio=rat_, j_at=jb_,
+                        A=float(partA_[jb_][ipb_]), B=float(partB_[jb_][ipb_]), Q=float(partQ_[jb_][ipb_]),
+                        cs0=[float(np.max(c_)) for c_ in cs0_], cE=[float(np.max(c_)) for c_ in cE_], fine=P22F, csm=[float(np.max(c_)) for c_ in csm_],
+                        Qplus1=float(1.6 * sum(mu_ ** ((jb_ - jj_) / 2) * bl[jb_][jj_][ipb_] for jj_ in range(jb_))))
+            R22[mu_] = rmax_
+        row.setdefault('p22', {})['%d' % N] = dict(R22={'%g' % m_: v_ for m_, v_ in R22.items()}, R22Q={'%g' % m_: v_ for m_, v_ in R22Q.items()}, rec=R22REC, on=P22NL, nls=P22NLS)
+        R22T3 = (R22Q if N == 4 else R22)
+        if os.environ.get('G0W_XZ', '0') == '1':                          # G0w: the containment check (x^z for x^psi, x^psi_q)
+            for m__ in list(R22): R22[m__] = 1.0
+            for m__ in list(R22Q): R22Q[m__] = 1.0
+        print('[%s] P22 R22 %s' % (TAG, {'%g' % m_: round(v_, 5) for m_, v_ in R22.items()}), flush=True)
+        R22F = (lambda mu__: P22NLS * (R22[mu__] if P22NL else 1.0))
+        g1f = lambda L2_, k1_: R ** -3 * kk2 * ((1 + 18 * Ddg ** 2) * (1 + 6 * L2_) ** 2 + 4 * dgam ** 2 * (72 * L2_ ** 2 + 8 * (k1_ + 1) ** 2))
+        RSr = lambda f: np.asarray(f).reshape(sh)
+        rep = lambda F2d: np.repeat(F2d[:, :, None], sh[2], axis=2).ravel()
+        t0n = time.time()
+        # P-GRD7 (lem:tl5-hfx-c1): C_1^x^2 = 6 C_E3^2 w0^6 sup v0^6 R^-3 k2 ((1 + 18|D dg|^2)(1 + sqrt(w'))^2 + 4|dg|^2 (2 sqrt43 (k1mu + 1) + sqrt(2 w'))^2)
+        def wpr(mu):
+            return 6 * (2 * mu * Lk[1]) ** 2 + 36 * (4 * mu * Lk[1] + 2 * mu ** 1.5 * Lk[2]) ** 2
+        def g1x(mu, k1_):
+            wp = wpr(mu)
+            return R ** -3 * kk2 * ((1 + 18 * Ddg ** 2) * (1 + np.sqrt(wp)) ** 2 + 4 * dgam ** 2 * (2 * SQ(43) * (k1_ + 1) + np.sqrt(2 * wp)) ** 2)
+        XL = sorted(set([float(s_) for s_ in os.environ.get('G0L_XL', '0,0.005,0.01,0.02,0.03,0.04,0.05,0.06,0.07,0.08,0.09,0.1,0.12,0.14,0.17,0.25').split(',')] + ([XFIX] if XFIX is not None else [])))
+        L2REC = os.environ.get('G0K_L2', '0') == '1'
+        def g1y(mu, k1_, x):
+            wp = wpr(mu)
+            term = (k1_ + 2 * SQ(43) * x) / (1 - x) if L2REC else SQ(43) * (k1_ + 2 * x) / (1 - x)    # lem:tl5-hfy-abs (or the l2 hypothetical)
+            return R ** -3 * kk2 * ((1 + 18 * Ddg ** 2) * (1 + np.sqrt(wp)) ** 2 + 4 * dgam ** 2 * (term + np.sqrt(2 * wp)) ** 2)
+        def ell_z(mu, x, nw):
+            l0 = K1M[mu][N - 1] + (AAF - 1) * FA * ALM[mu]                      # l0: a_A <= AAF alpha_A^(N-1,mu) (lem:tl5-hfz-words (a))
+            if NL2:
+                return (l0 + 2 * SQ(nw) * x) / (1 - x)                           # hypothetical: the nonlinear part absorbed over the words
+            return l0 + SQ(nw) * x * (K1M[mu][N - 1] + 2) / (1 - x)
+        def g1z(mu, x, nw=43):
+            wp = wpr(mu); ell = ell_z(mu, x, nw)
+            return R ** -3 * kk2 * ((1 + 18 * Ddg ** 2) * (1 + np.sqrt(wp)) ** 2 + 2 * dgam ** 2 * (ell + np.sqrt(2 * wp)) ** 2)
+        def g1yold(mu, x):
+            wp = wpr(mu); term = SQ(43) * (K1O[mu] + 2 * x) / (1 - x)
+            return R ** -3 * kk2 * ((1 + 18 * Ddg ** 2) * (1 + np.sqrt(wp)) ** 2 + 4 * dgam ** 2 * (term + np.sqrt(2 * wp)) ** 2)
+        gC1 = (lambda mu, x, nw=43: g1z(mu, x, nw)) if ZON else (lambda mu, x, nw=43: g1y(mu, K1M[mu][N - 1], x))
+        ex1 = [RSr(np.log(g1f(L2M[mu], K1M[mu][N - 1]))) for mu in MUS] + [RSr(np.log(g1x(mu, K1M[mu][N - 1]))) for mu in MUS]
+        YIDX, YIDX3, YIDXo = {}, {}, {}
+        XD = min(XL, key=lambda x_: abs(x_ - 0.05))                               # diagnostic level
+        k2p_ = np.maximum(1 / c, 1 / KAP) / (2 * O2)                                 # frak k2' (lem:tl5-hfp-c1)
+        def lDJ(mu, x, n, s2=1.0, s3=1.0, rf=False):
+            kp = K1M[mu][N - 1]
+            K_ = KSK
+            if rf:                                                            # G0t: k_1^(D,r) = K_rec^r, k_1^r = K_rec^r (1 + mu^1/2 z') + the rest
+                K_ = KRR; kp = kp - KSK * (1 + math.sqrt(mu) * DZP) + KRR * (1 + math.sqrt(mu) * DZP)
+            lD = K_ * (1 + P21NL * R22F(mu) * s2 * SQ(43 * n) * x / (1 - x))
+            lJ = math.sqrt(mu) * (K_ * DZP + RS) + s3 * FA * SQ(43 * n / 2) * ALM[mu] + P21NL * R22F(mu) * s2 * SQ(43 * n) * x * (kp - K_ + 2) / (1 - x)
+            return lD, lJ
+        U1C = {}
+        def u1w(mu, x):                                                  # u_1 := (Y/X)^(1/2) of the bracket of C_1^(U,l)(family UFAM), >= 1
+            if (mu, x) not in U1C:
+                wp = wpr(mu); lD, lJ = lDJ(mu, x, UFAM, rf=(T_FACE and T_U1R)); X_ = (math.sqrt(mu) + np.sqrt(wp)) ** 2
+                Y_ = 18 * Ddg ** 2 * X_ + 2 * dgam ** 2 * (lD + lJ + np.sqrt(2 * wp)) ** 2
+                U1C[(mu, x)] = np.maximum(1.0, U1S * np.sqrt(Y_ / X_))
+            return U1C[(mu, x)]
+        def gUDJ(mu, x, n, s2=1.0, s3=1.0, rf=False):
+            wp = wpr(mu); lD, lJ = lDJ(mu, x, n, s2, s3, rf); m1 = 1.0 if MU1 else math.sqrt(mu)
+            u = u1w(mu, x) if U1ON else 1.0
+            gU = R ** -3 * kk2 * ((u + 18 * Ddg ** 2 / u) * (m1 + np.sqrt(wp)) ** 2 + 2 * dgam ** 2 / u * (lD + lJ + np.sqrt(2 * wp)) ** 2)
+            gD = R ** -3 * k2p_ * (mu * (u + 18 * Ddg ** 2 / u) + 2 * dgam ** 2 / u * lD ** 2)
+            gJ = R ** -3 * kk2 * ((u + 18 * Ddg ** 2 / u) * wp + 2 * dgam ** 2 / u * (lJ + np.sqrt(2 * wp)) ** 2)
+            return gU, gD, gJ
+        k0u_ = 1 / (2 * O2 * (zlb + (KAP * zl if os.environ.get('P20K0', '0') == '1' else 0))); kmu_ = np.maximum(k0u_, k2p_)
+        WOLD = os.environ.get('G0V_WOLD', '0') == '1'; kmuW_ = np.maximum(1 / (2 * O2 * zlb), k2p_) if WOLD else kmu_                       # G0u: frak k_0, frak k_2^a = max(k_0, k_2') (lem:tl5-hfa-face (c))
+        U1N = {}
+        def u1n(mu, x):                                                  # G0u: the weight u_1 of the new constants
+            if (mu, x) not in U1N:
+                if U_W1F is not None:
+                    U1N[(mu, x)] = U_W1F * (u1w(mu, x) if U1ON else 1.0)
+                else:
+                    wp = wpr(mu); lD, lJ = lDJ(mu, x, UFAM, rf=(T_FACE if U_U1RF else (T_FACE and T_U1R))); m1 = 1.0 if MU1 else math.sqrt(mu)
+                    if U_B1:
+                        X_ = (m1 * np.sqrt(k2p_) + np.sqrt(wp * kmuW_)) ** 2; Y_ = dgam ** 2 * (lD * np.sqrt(k2p_) + (lJ + np.sqrt(2 * wp)) * np.sqrt(kmuW_)) ** 2
+                    else:
+                        X_ = (m1 + np.sqrt(wp)) ** 2; Y_ = dgam ** 2 * (lD + lJ + np.sqrt(2 * wp)) ** 2
+                    v_ = np.sqrt(Y_ / X_) if U_A1 else np.sqrt((18 * Ddg ** 2 * X_ + 2 * Y_) / X_)
+                    U1N[(mu, x)] = np.maximum(0.5 if U_A1 else 1.0, U1S * v_)
+            return U1N[(mu, x)]
+        def gNEW(mu, x, n, s2=1.0, s3=1.0, rf=False):
+            # G0u: the first-order integrand with index a (lem:tl5-hfa-c1, eq:tl5-hfa-c1): route B gives one integrand (returned alone),
+            # otherwise (U, D, J) as before; route A changes the transport coefficients
+            if U_EXACT:
+                return gUDJ(mu, x, n, s2, s3, rf)
+            wp = wpr(mu); lD, lJ = lDJ(mu, x, n, s2, s3, rf); m1 = 1.0 if MU1 else math.sqrt(mu)
+            u = u1n(mu, x)
+            cX = ((u + 6 * Ddg) if U_A1 else (u + 18 * Ddg ** 2 / u)) + float(os.environ.get('P20L', '0')) + 6 * P21LG; cY = (1 / u) if U_A1 else (2 / u)
+            if U_B1:
+                gQ = R ** -3 * (cX * (m1 * np.sqrt(k2p_) + np.sqrt(wp * kmu_)) ** 2 + cY * dgam ** 2 * (lD * np.sqrt(k2p_) + (lJ + np.sqrt(2 * wp)) * np.sqrt(kmu_)) ** 2)
+                return gQ, None, None
+            gU = R ** -3 * kk2 * (cX * (m1 + np.sqrt(wp)) ** 2 + cY * dgam ** 2 * (lD + lJ + np.sqrt(2 * wp)) ** 2)
+            gD = R ** -3 * k2p_ * (mu * cX + cY * dgam ** 2 * lD ** 2)
+            gJ = R ** -3 * kk2 * (cX * wp + cY * dgam ** 2 * (lJ + np.sqrt(2 * wp)) ** 2)
+            return gU, gD, gJ
+        NW = ([1, 7] if N == 4 else [1, 7, 49, 343]) if FAM else [1]
+        PIDX = {}
+        if PON:
+            for mu in MUS:
+                for x in XL:
+                    for n in NW:
+                        for kind, g_ in zip('UDJ', gNEW(mu, x, n, rf=T_FACE)):
+                            if g_ is None:                                            # G0u: one integrand; D + J = 2 U, so min(U, D + J) = U
+                                PIDX[(mu, x, n, kind)] = PIDX[(mu, x, n, 'U')]; continue
+                            PIDX[(mu, x, n, kind)] = len(ex1); ex1.append(RSr(np.log(g_)))
+            if not U_EXACT:
+                row.setdefault('u1n', {})['%d' % N] = {'%g' % mu_: dict(med=float(np.median(u1n(mu_, XD))), min=float(np.min(u1n(mu_, XD))), max=float(np.max(u1n(mu_, XD))),
+                                                                        ratio_med=float(np.median(u1n(mu_, XD) / u1w(mu_, XD))), floor_frac=float(np.mean(u1n(mu_, XD) <= 0.5 + 1e-12)))
+                                                      for mu_ in MUS}
+        PIDX2 = {}; C1W2 = {}
+        A2D = {}; XDG6 = {XD, min(XL, key=lambda x_: abs(x_ - float(os.environ.get('G0R_XDG', repr(XD)))))}
+        K16 = os.environ.get('G0R_K16', '0') == '1'
+        XGD = min(XL, key=lambda x_: abs(x_ - S_DG[2])) if S_DG is not None else None
+        OMG = sorted([float(w_) for w_ in os.environ.get('G0R_OMG', '0.8,0.7,0.6,0.55,0.52,0.5,0.48,0.46,0.44,0.42,0.4,0.39,0.378').split(',')], reverse=True)
+        if PON and FAM and (N == 4 or (N >= 6 and N17)):
+            for mu in MUS:
+                tags_ = [(XD, (k_, s_)) for k_ in ('s2', 's3') for s_ in (0.99, 0.5)] + ([(x, ('w', w_)) for x in XL for w_ in OMG] if (K16 if N == 4 else N17) else [])
+                if S_DG is not None and T_SPLIT:                               # G0t: the kinds at the dg level x, at every grid omega (and 1)
+                    tags_ += [(XGD, (k_, w_)) for k_ in ('e2', 'e3') for w_ in OMG + [1.0]]
+                for x, tg_ in tags_:
+                    s2_ = tg_[1] if tg_[0] in ('s2', 'w') else 1.0; s3_ = tg_[1] if tg_[0] in ('s3', 'w') else 1.0
+                    if tg_[0] == 'e2': s2_, s3_ = 0.99 * tg_[1], tg_[1]
+                    if tg_[0] == 'e3': s2_, s3_ = tg_[1], 0.99 * tg_[1]
+                    for kind, g_ in zip('UDJ', gNEW(mu, x, 7, s2_, s3_, rf=T_FACE)):
+                        if g_ is None:
+                            PIDX2[(mu, x, tg_, kind)] = PIDX2[(mu, x, tg_, 'U')]; continue
+                        PIDX2[(mu, x, tg_, kind)] = len(ex1); ex1.append(RSr(np.log(g_)))
+        for mu in MUS:
+            for x in (XL if not PON else [XD]):
+                YIDX[(mu, x)] = len(ex1); ex1.append(RSr(np.log(gC1(mu, x))))
+                if W301:
+                    YIDX3[(mu, x)] = len(ex1); ex1.append(RSr(np.log(gC1(mu, x, 301))))
+            xo = min(0.25, 1.6 * (1 - HMAX) * XD)
+            YIDXo[mu] = len(ex1); ex1.append(RSr(np.log(g1yold(mu, xo))))
+        lW_C1, lF_C1, lFx_C1, lkf_C1, ed3 = faceopt(6, RSr(np.log(g1f(L2, k1))), 'past', ex1)
+        TSW = {0: FACE_LAST[0]}; TS2 = {}
+        C1S = float(os.environ.get('G0I_C1S', '1'))
+        def c1pick(i_, alt):
+            A_ = np.sqrt(6 * CE[3] * np.exp(lW_C1 + rep(lFx_C1[i_])))
+            if alt is None:
+                return A_
+            lWb, lFxb = alt
+            B_ = np.sqrt(6 * CE[3] * np.exp(lWb + rep(lFxb[i_])))
+            m_ = A_.reshape(sh).max(axis=2) <= B_.reshape(sh).max(axis=2)           # per face, the better of the two weight choices
+            return np.where(m_[:, :, None], A_.reshape(sh), B_.reshape(sh)).ravel()
+        ALT = None
+        if (ZON and REOPT) or os.environ.get('G0L_REOPT_OLD') == '1':      # (the latter: the same weight freedom for thm:tl5-hfy, a fair baseline)
+            mref = sorted(MUS)[len(MUS) // 2]
+            lWb, _, lFxb, _, _ = faceopt(6, RSr(np.log(gUDJ(mref, XD, 1)[0] if PON else gC1(mref, XD))), 'past', ex1)   # weights optimised for C_1 itself
+            ALT = (lWb, lFxb); TSW[1] = FACE_LAST[0]
+        C1Y = {k_: C1S * c1pick(i_, ALT) for k_, i_ in YIDX.items()}
+        C1Y3 = {k_: C1S * c1pick(i_, ALT) for k_, i_ in YIDX3.items()}
+        C1Yo = {mu: c1pick(i_, None) for mu, i_ in YIDXo.items()}
+        CSH3 = CSH[3] if SHARP else 6 * CE[3]
+        def parr(i_, alt):
+            if alt is None:
+                return np.sqrt(CSH3 * np.exp(lW_C1 + rep(lFx_C1[i_]))).reshape(sh)
+            return np.sqrt(CSH3 * np.exp(alt[0] + rep(alt[1][i_]))).reshape(sh)
+        def perface(A_, B_):
+            m_ = A_.max(axis=2) <= B_.max(axis=2)
+            return np.where(m_[:, :, None], A_, B_)
+        C1W, SPF, SPU = {}, {}, {}; SEL8 = {}
+        ALTM = {}
+        if LON and REOPT and os.environ.get('G0P_REOM', '1') == '1':
+            for mu_ in MUS:
+                idx_ = sorted(set([PIDX[k_] for k_ in PIDX if k_[0] == mu_] + [PIDX2[k_] for k_ in PIDX2 if k_[0] == mu_]))
+                lWm, _, lFxm, _, _ = faceopt(6, RSr(np.log(gUDJ(mu_, XD, UFAM)[0])), 'past', [ex1[i_] for i_ in idx_])
+                ALTM[mu_] = (lWm, {i_: lFxm[j_] for j_, i_ in enumerate(idx_)}); TS2[mu_] = FACE_LAST[0]
+        if PON:
+            for (mu_, x_, n_, kind) in PIDX:
+                if kind != 'U': continue
+                iU, iD, iJ = PIDX[(mu_, x_, n_, 'U')], PIDX[(mu_, x_, n_, 'D')], PIDX[(mu_, x_, n_, 'J')]
+                U_ = parr(iU, None); DJ_ = parr(iD, None) + parr(iJ, None)
+                if ALT is not None:
+                    U_ = perface(U_, parr(iU, ALT)); DJ_ = perface(DJ_, parr(iD, ALT) + parr(iJ, ALT))   # D and J share one weight choice
+                if mu_ in ALTM:
+                    lWm, lFm = ALTM[mu_]
+                    pm_ = lambda i_: np.sqrt(CSH3 * np.exp(lWm + rep(lFm[i_]))).reshape(sh)
+                    U_ = perface(U_, pm_(iU)); DJ_ = perface(DJ_, pm_(iD) + pm_(iJ))
+                W_ = np.minimum(U_, DJ_) if SPLITC else U_
+                C1W[(mu_, x_, n_)] = C1S * U_KAP1 * W_.ravel()
+                if S_DG is not None and XGD is not None and abs(x_ - XGD) < 1e-12:      # G0t: which weight set and kind give C_1 here
+                    try:
+                        pmz_ = (lambda i_: np.sqrt(CSH3 * np.exp(ALTM[mu_][0] + rep(ALTM[mu_][1][i_]))).reshape(sh)) if mu_ in ALTM else None
+                        cU_ = [parr(iU, None), parr(iU, ALT) if ALT is not None else None, pmz_(iU) if pmz_ else None]
+                        cDJ_ = [parr(iD, None) + parr(iJ, None), (parr(iD, ALT) + parr(iJ, ALT)) if ALT is not None else None, (pmz_(iD) + pmz_(iJ)) if pmz_ else None]
+                        def selseq_(c_):
+                            cur_ = c_[0]; sel_ = np.zeros(sh[:2], int)
+                            for k_ in (1, 2):
+                                if c_[k_] is None: continue
+                                m_ = cur_.max(axis=2) <= c_[k_].max(axis=2); cur_ = np.where(m_[:, :, None], cur_, c_[k_]); sel_ = np.where(m_, sel_, k_)
+                            return sel_, cur_
+                        sU_, UU_ = selseq_(cU_); sDJ_, DD_ = selseq_(cDJ_)
+                        SEL8[(mu_, x_, n_)] = (sU_, sDJ_, ((DD_ < UU_) if SPLITC else np.zeros(sh, bool)).ravel(), (iU, iD, iJ))
+                    except Exception as e_:
+                        SEL8['err'] = repr(e_)
+                SPF[(mu_, x_, n_)] = float((DJ_ < U_).mean()) if SPLITC else 0.0
+                SPU[(mu_, x_, n_)] = (float(np.log10(DJ_.max() / U_.max())), float(np.median(np.log10(DJ_ / U_))), float(np.median(np.log10(np.sqrt(k2p_ / kk2)))))
+            for (mu_, x_, tg_, kind) in PIDX2:                                    # G0r additions: the scaled C_1^(Gamma,l), as C1W
+                if kind != 'U': continue
+                iU, iD, iJ = PIDX2[(mu_, x_, tg_, 'U')], PIDX2[(mu_, x_, tg_, 'D')], PIDX2[(mu_, x_, tg_, 'J')]
+                U_ = parr(iU, None); DJ_ = parr(iD, None) + parr(iJ, None)
+                if ALT is not None:
+                    U_ = perface(U_, parr(iU, ALT)); DJ_ = perface(DJ_, parr(iD, ALT) + parr(iJ, ALT))
+                if mu_ in ALTM:
+                    lWm, lFm = ALTM[mu_]
+                    pm_ = lambda i_: np.sqrt(CSH3 * np.exp(lWm + rep(lFm[i_]))).reshape(sh)
+                    U_ = perface(U_, pm_(iU)); DJ_ = perface(DJ_, pm_(iD) + pm_(iJ))
+                C1W2[(mu_, x_, tg_)] = C1S * U_KAP1 * (np.minimum(U_, DJ_) if SPLITC else U_).ravel()
+                if S_DG is not None and XGD is not None and abs(x_ - XGD) < 1e-12:      # G0t: which weight set and kind give C_1 here
+                    try:
+                        pmz_ = (lambda i_: np.sqrt(CSH3 * np.exp(ALTM[mu_][0] + rep(ALTM[mu_][1][i_]))).reshape(sh)) if mu_ in ALTM else None
+                        cU_ = [parr(iU, None), parr(iU, ALT) if ALT is not None else None, pmz_(iU) if pmz_ else None]
+                        cDJ_ = [parr(iD, None) + parr(iJ, None), (parr(iD, ALT) + parr(iJ, ALT)) if ALT is not None else None, (pmz_(iD) + pmz_(iJ)) if pmz_ else None]
+                        def selseq_(c_):
+                            cur_ = c_[0]; sel_ = np.zeros(sh[:2], int)
+                            for k_ in (1, 2):
+                                if c_[k_] is None: continue
+                                m_ = cur_.max(axis=2) <= c_[k_].max(axis=2); cur_ = np.where(m_[:, :, None], cur_, c_[k_]); sel_ = np.where(m_, sel_, k_)
+                            return sel_, cur_
+                        sU_, UU_ = selseq_(cU_); sDJ_, DD_ = selseq_(cDJ_)
+                        SEL8[(mu_, x_, tg_)] = (sU_, sDJ_, ((DD_ < UU_) if SPLITC else np.zeros(sh, bool)).ravel(), (iU, iD, iJ))
+                    except Exception as e_:
+                        SEL8['err'] = repr(e_)
+        NPT = int(np.prod(sh)); AR8 = np.arange(NPT); OMGA = sorted(OMG)
+        row.setdefault('c1sup', {})['%d' % N] = {'%g|%g|%s' % (k_[0], k_[1], k_[2]): float(np.log10(np.max(v_))) for k_, v_ in C1W.items() if k_[1] in (XD, 0.1, 0.14, 0.17, 0.03, 0.06)}
+        bc8 = lambda a_: np.broadcast_to(a_, (NPT,))
+        nXb, lMb, DZ2b, KSKb, KRRb = bc8(nX), bc8(q['lamM']), bc8(DZ2), bc8(KSK), bc8(KRR)
+        kG1b = np.sqrt(1 / nXb ** 2 + 6 / lMb); OM1 = kG1b / (SQ(7) * bc8(Krec))
+        if T_UFIX is not None:
+            UGR = [T_UFIX]
+        elif N == 4:
+            UGR = [math.exp(k_ * math.log(7) / T_UDV) for k_ in range(-3 * T_UDV, 3 * T_UDV + 1)]       # 7^-3 ... 7^3, 1 included
+        else:
+            UGR = [math.exp(k_ * math.log(7) / T_UDV) for k_ in (range(-T_UDV, T_UDV + 1) if not T_UWIDE else range(-3 * T_UDV, 3 * T_UDV + 1))]   # [1/7, 7] (hypothetical: [7^-3, 7^3])
+        UPRE = []
+        if T_SPLIT and PON and FAM:
+            for ups_ in UGR:
+                kT2_ = KS ** 2 - 3 * (1 - ups_) * KT2R; kR2_ = KS ** 2 + (1 / ups_ - 1) * KT2R
+                Ku_ = np.maximum(math.sqrt(kT2_) / nXb, np.sqrt(kR2_ / lMb)); kGu_ = np.sqrt(kT2_ / nXb ** 2 + 6 * kR2_ / lMb)
+                omu_ = kGu_ / (SQ(7) * Ku_)
+                UPRE.append(dict(u=ups_, K=Ku_, kG=kGu_, om=omu_, iw=np.searchsorted(OMGA, omu_ / (1 + 1e-12), side='left'),
+                                 z1=3 * np.sqrt(kT2_ * ZT ** 2 / nXb ** 2 + 6 * kR2_ * DZ1 ** 2 / lMb), z2=2 * DZ2b * kGu_,
+                                 cap=kGu_ <= KS * kG1b * (1 + 1e-12)))
+            assert max(float(U_['om'].max()) for U_ in UPRE) <= 1 + 1e-9
+        def usplit(mu, x, C1v, CSh_, CSf_, keep=False):
+            # G0t: per point the best upsilon of the grid; N = 4: least k_rec^r ('min') or the same among the upsilon with
+            # k_Gamma^u <= k_sharp k_Gamma ('cap'); N >= 6: least max(k_rec^r(empty), k_rec^r(B)), |B| >= 1
+            ST_ = np.stack([bc8(C1W2[(mu, x, ('w', w_))]) for w_ in OMGA] + [bc8(C1W[(mu, x, 7)])])
+            sq_ = math.sqrt(mu); C1b_, CShb_, CSfb_ = bc8(C1v), bc8(CSh_), bc8(CSf_)
+            best_ = np.full(NPT, np.inf); ib_ = np.zeros(NPT, int); EH_ = np.zeros(NPT); EF_ = np.zeros(NPT); GG_ = np.zeros(NPT); ALL_ = []
+            UPRE_ = UPRE
+            if RIG_LD is not None and ('%g|%g' % (mu, x)) in RIG_LD['%.2f' % ust]['ups']:
+                ups_ = RIO_interp_nodes(RIG_LD['%.2f' % ust]['ups']['%g|%g' % (mu, x)], True)
+                kT2_ = KS ** 2 - 3 * (1 - ups_) * KT2R; kR2_ = KS ** 2 + (1 / ups_ - 1) * KT2R
+                Ku_ = np.maximum(np.sqrt(kT2_) / nXb, np.sqrt(kR2_ / lMb)); kGu_ = np.sqrt(kT2_ / nXb ** 2 + 6 * kR2_ / lMb); omu_ = kGu_ / (SQ(7) * Ku_)
+                UPRE_ = [dict(u=ups_, K=Ku_, kG=kGu_, om=omu_, iw=np.searchsorted(OMGA, omu_ / (1 + 1e-12), side='left'),
+                              z1=3 * np.sqrt(kT2_ * ZT ** 2 / nXb ** 2 + 6 * kR2_ * DZ1 ** 2 / lMb), z2=2 * DZ2b * kGu_, cap=kGu_ <= KS * kG1b * (1 + 1e-12))]
+            for k_, U_ in enumerate(UPRE_):
+                G_ = ST_[U_['iw'], AR8]
+                eh_ = S_KS * (S_C1K * U_['K'] * G_ + U_['z1'] * sq_ * C1b_ + U_['z2'] * mu * CShb_) + mu * RS * CShb_
+                if N == 4:
+                    ef_ = eh_; obj_ = eh_ if T_UMODE == 'min' else np.where(U_['cap'], eh_, np.inf)
+                else:
+                    ef_ = S_KS * (S_C1K * U_['K'] * G_ + U_['z1'] * sq_ * C1b_ + U_['z2'] * mu * CSfb_) + mu * RS * CSfb_
+                    obj_ = np.maximum(eh_, ef_)
+                if keep: ALL_.append(np.where(np.isfinite(obj_), obj_, np.nan))
+                m_ = obj_ < best_
+                best_ = np.where(m_, obj_, best_); ib_ = np.where(m_, k_, ib_); EH_ = np.where(m_, eh_, EH_); EF_ = np.where(m_, ef_, EF_); GG_ = np.where(m_, G_, GG_)
+            assert np.all(np.isfinite(best_))
+            pk_ = lambda f_: np.stack([np.broadcast_to(U_[f_], (NPT,)) for U_ in UPRE_])[ib_, AR8]
+            out_ = dict(obj=best_, eh=EH_, ef=EF_, ib=ib_, G=GG_, K=pk_('K'), kG=pk_('kG'), om=pk_('om'), z1=pk_('z1'), z2=pk_('z2'),
+                        ups=(np.array(UGR)[ib_] if UPRE_ is UPRE else UPRE_[0]['u']), C1v=C1b_, CSh=CShb_, CSf=CSfb_)
+            if RIG_SAVE and N == 4: RIG_SV.setdefault('%.2f' % ust, {}).setdefault('ups', {})['%g|%g' % (mu, x)] = out_['ups'].copy()
+            if keep: out_['ALL'] = np.stack(ALL_)
+            return out_
+        def u18rec(mu, x, r18, entk, d):
+            try:
+                ek_ = bc8(entk); ob_ = r18['obj']; ip_ = int(np.argmax(ob_)); ipk_ = int(np.argmax(ek_)); ib_ = r18['ib']
+                rec_ = dict(ent_over_k_sup=float(np.log10(ob_.max() / ek_.max())), ent_over_k_med=float(np.median(np.log10(ob_ / ek_))),
+                            ent_over_k_max=float((ob_ / ek_).max()), ups_med=float(np.median(r18['ups'])), ups_at_sup=float(r18['ups'][ip_]),
+                            ups_lo_frac=float((ib_ == 0).mean()), ups_hi_frac=float((ib_ == len(UGR) - 1).mean()), ups_one_frac=float((np.abs(r18['ups'] - 1) < 1e-12).mean()),
+                            K_over_KS_at_sup=float(r18['K'][ip_] / KSKb[ip_]), kG_over_KSkG_at_sup=float(r18['kG'][ip_] / (KS * kG1b[ip_])),
+                            om_at_sup=float(r18['om'][ip_]), om1_at_sup=float(OM1[ip_]), KRR_over_KS_at_sup=float(KRRb[ip_] / KSKb[ip_]),
+                            T_leads_at_sup=bool(1 / nXb[ip_] >= 1 / math.sqrt(lMb[ip_])), Tinv_at_sup=float(1 / nXb[ip_]), lmh_at_sup=float(1 / math.sqrt(lMb[ip_])),
+                            ent_over_k_at_ksup=float(ob_[ipk_] / ek_[ipk_]), cap_frac=float(np.mean(r18['kG'] <= KS * kG1b * (1 + 1e-12))))
+                PATT.setdefault(mu, {}).setdefault('n18', {})['%g' % x] = rec_
+                if S_DG is not None and XGD is not None and abs(x - XGD) < 1e-12:
+                    d['n18'] = dict(r18, entk=ek_)
+            except Exception as e_:
+                PATT.setdefault(mu, {})['n18_err'] = repr(e_)
+        def fdiag(mu_, x_, key_, ip_):
+            if not U_EXACT: return None
+            # G0t: the face point where C_1(key) at the point ip_ is attained (its weight set and kind), K_rec^r/(k_sharp K_rec) there,
+            # the share of the bracket carried by k_1 (k_1^D and the k_sharp K_rec part of k_1^p), the bracket term's share, the integrand's fall
+            sel_ = SEL8.get((mu_, x_, key_))
+            if sel_ is None: return None
+            sU_, sDJ_, djm_, (iU_, iD_, iJ_) = sel_
+            a_, b_, i_ = np.unravel_index(ip_, sh)
+            n_, s2_, s3_ = (key_, 1.0, 1.0) if not isinstance(key_, tuple) else (7, key_[1], key_[1])
+            kinds_ = [('D', iD_, int(sDJ_[a_, b_])), ('J', iJ_, int(sDJ_[a_, b_]))] if bool(djm_[ip_]) else [('U', iU_, int(sU_[a_, b_]))]
+            wp_ = bc8(wpr(mu_)); uu_ = bc8(u1w(mu_, x_) if U1ON else 1.0); m1_ = 1.0 if MU1 else math.sqrt(mu_)
+            lDo, lJo = [bc8(z_) for z_ in lDJ(mu_, x_, n_, s2_, s3_, False)]; lDn, lJn = [bc8(z_) for z_ in lDJ(mu_, x_, n_, s2_, s3_, True)]
+            fac_ = 1 + s2_ * SQ(43 * n_) * x_ / (1 - x_); DZPb = bc8(DZP); A1 = bc8(uu_ + 18 * Ddg ** 2 / uu_); A2 = bc8(2 * dgam ** 2 / uu_)
+            out_ = dict(kind=''.join(k_[0] for k_ in kinds_), p=[int(a_), int(b_), int(i_)])
+            for kn_, ie_, st_ in kinds_:
+                TS_ = TSW.get(st_) if st_ < 2 else TS2.get(mu_)
+                lfx_ = {0: lambda j_: lFx_C1[j_][a_, b_], 1: lambda j_: ALT[1][j_][a_, b_], 2: lambda j_: ALTM[mu_][1][j_][a_, b_]}[st_]
+                t1_, t2_ = TS_[a_, b_]
+                lmx_, _ = mvals(np.array([t1_]), np.array([t2_]), a_)
+                val_ = 3 * lmx_[0, :b_ + 1, :] + ex1[ie_].reshape(sh)[a_][:b_ + 1]
+                bq_, iq_ = np.unravel_index(int(np.argmax(val_)), val_.shape); qf_ = int(np.ravel_multi_index((a_, bq_, iq_), sh))
+                kc_o = KSKb[qf_] * (1 + 0 * fac_) ; kz_ = math.sqrt(mu_) * DZPb[qf_] * fac_
+                if kn_ == 'U':
+                    Bo = lDo[qf_] + lJo[qf_] + math.sqrt(2 * wp_[qf_]); Bn = lDn[qf_] + lJn[qf_] + math.sqrt(2 * wp_[qf_])
+                    kco = lDo[qf_] + KSKb[qf_] * kz_; Tw = A1[qf_] * (m1_ + math.sqrt(wp_[qf_])) ** 2
+                elif kn_ == 'D':
+                    Bo = lDo[qf_]; Bn = lDn[qf_]; kco = lDo[qf_]; Tw = mu_ * A1[qf_]
+                else:
+                    Bo = lJo[qf_] + math.sqrt(2 * wp_[qf_]); Bn = lJn[qf_] + math.sqrt(2 * wp_[qf_]); kco = KSKb[qf_] * kz_; Tw = A1[qf_] * wp_[qf_]
+                Tko = A2[qf_] * Bo ** 2; Tkn = A2[qf_] * Bn ** 2
+                out_[kn_] = dict(set=st_, q=[int(a_), int(bq_), int(iq_)], same_point=bool(qf_ == ip_), val_check=float(val_.max() - lfx_(ie_)),
+                                 KRR_over_KS=float(KRRb[qf_] / KSKb[qf_]), k1_share_of_bracket=float(kco / Bo), bracket_share_of_integrand=float(Tko / (Tw + Tko)),
+                                 fall_root=float(0.5 * math.log10((Tw + Tkn) / (Tw + Tko))), T_leads=bool(1 / nXb[qf_] >= 1 / math.sqrt(lMb[qf_])),
+                                 Tinv_over_lmh=float(math.log10(math.sqrt(lMb[qf_]) / nXb[qf_])))
+            return out_
+        ZATT = {}
+        for mu in MUS:
+            wp = wpr(mu); ell = ell_z(mu, XD, 43)
+            Tw = (1 + 18 * Ddg ** 2) * (1 + np.sqrt(wp)) ** 2; Tk = 2 * dgam ** 2 * (ell + np.sqrt(2 * wp)) ** 2; Tk0 = 2 * dgam ** 2 * ell ** 2
+            itg = R ** -3 * kk2 * (Tw + Tk) * v2 ** 3
+            ip = int(np.argmax(itg))
+            ZATT[mu] = dict(C1z_over_C1x_max=float(np.log10(C1Y[(mu, XD)].max() / C1Yo[mu].max())), C1z_over_C1x_med=float(np.median(np.log10(C1Y[(mu, XD)] / C1Yo[mu]))),
+                            C1z_over_CS=float(np.log10(C1Y[(mu, XD)].max() / CS_E.max())), share_k=float(Tk[ip] / (Tw[ip] + Tk[ip])), share_k0=float(Tk0[ip] / (Tw[ip] + Tk[ip])),
+                            ell=float(ell[ip]), ell_max=float(ell.max()), k1z=float(K1M[mu][N - 1][ip]), k1old=float(K1O[mu][ip]), alpha=float(ALM[mu][ip]), alpha_max=float(ALM[mu].max()),
+                            wp=float(wp[ip]), x=XD, KS=KS, FH=FA, HMAX=HMAX,
+                            C1_301_over_43=(float(np.log10(C1Y3[(mu, XD)].max() / C1Y[(mu, XD)].max())) if W301 else None),
+                            reopt_gain=(float(np.log10(C1Y[(mu, XD)].max() / np.sqrt(6 * CE[3] * np.exp(lW_C1 + rep(lFx_C1[YIDX[(mu, XD)]]))).max())) if ALT is not None else None))
+        row.setdefault('zatt', {})['%d' % N] = {'%g' % m: v for m, v in ZATT.items()}
+        print('[%s] u* %.2f N %d: C1^z/C1^x at x %.3g: %s; share_k %s; ell %s; k1z %s' % (TAG, ust, N, XD, ' '.join('%.2f' % ZATT[m]['C1z_over_C1x_max'] for m in MUS),
+              ' '.join('%.2f' % ZATT[m]['share_k'] for m in MUS), ' '.join('%.2f' % ZATT[m]['ell'] for m in MUS), ' '.join('%.3f' % ZATT[m]['k1z'] for m in MUS)), flush=True)
+        C1g_E = np.sqrt(258 * CE[3] * np.exp(lW_C1 + rep(lF_C1)))
+        C1n_E = {mu: np.sqrt(258 * CE[3] * np.exp(lW_C1 + rep(lFx_C1[i]))) for i, mu in enumerate(MUS)}
+        C1x_E = {mu: np.sqrt(6 * CE[3] * np.exp(lW_C1 + rep(lFx_C1[len(MUS) + i]))) for i, mu in enumerate(MUS)}
+        XATT = {}
+        for mu in MUS:
+            wp = wpr(mu); k1_ = K1M[mu][N - 1]
+            Tw = (1 + 18 * Ddg ** 2) * (1 + np.sqrt(wp)) ** 2; Tk = 4 * dgam ** 2 * (2 * SQ(43) * (k1_ + 1) + np.sqrt(2 * wp)) ** 2
+            Tk0 = 4 * dgam ** 2 * (2 * SQ(43) * (k1_ + 1)) ** 2
+            itg = R ** -3 * kk2 * (Tw + Tk) * v2 ** 3
+            ip = int(np.argmax(itg))
+            XATT[mu] = dict(ratio_max=float(np.log10(C1x_E[mu].max() / C1n_E[mu].max())), ratio_med=float(np.median(np.log10(C1x_E[mu] / C1n_E[mu]))),
+                            C1x_over_CS=float(np.log10(C1x_E[mu].max() / CS_E.max())), C1n_over_CS=float(np.log10(C1n_E[mu].max() / CS_E.max())),
+                            share_k=float(Tk[ip] / (Tw[ip] + Tk[ip])), share_k0=float(Tk0[ip] / (Tw[ip] + Tk[ip])), wp=float(wp[ip]), wp_max=float(wp.max()),
+                            k2=float(np.log10(kk2[ip])), k2_z_share=float((1 / zlb[ip]) / (1 / zlb[ip] + max(1 / c[ip], 1 / KAP))),
+                            dgam=float(dgam[ip]), k1=float(k1_[ip]), Ddg=float(Ddg[ip]),
+                            br_sqrt=float(0.5 * np.log10(Tw[ip] + Tk[ip])), k2_sqrt=float(0.5 * np.log10(kk2[ip])))
+        row.setdefault('xatt', {})['%d' % N] = {'%g' % m: v for m, v in XATT.items()}
+        if os.environ.get('G0J_X', '1') == '1':
+            C1n_E = C1x_E                                                     # thm:tl5-hfx: C_1^x in place of C_1^nat everywhere
+        C1S = float(os.environ.get('G0I_C1S', '1'))                       # hypothetical: C_1^E scaled (C_1 against C_S)
+        C1n_E = {mu: C1S * v_ for mu, v_ in C1n_E.items()}; C1g_E = C1S * C1g_E
+        ex2 = [RSr(2 * np.log(1 + 6 * L2M[nu])) for nu in NUS]
+        lW_C10, lF_C10, lFx_C10, _, ed4 = faceopt(6, RSr(2 * np.log(1 + 6 * L2)), 'Sa', ex2)
+        C10g_E = np.sqrt(516 * np.pi ** 2 * CE[3] * np.exp(lW_C10 + rep(lF_C10)))
+        C10n_E = {nu: np.sqrt(516 * np.pi ** 2 * CE[3] * np.exp(lW_C10 + rep(lFx_C10[i]))) for i, nu in enumerate(NUS)}
+        lW_C1r, lF_C1r, _, _, ed5 = faceopt(6, RSr(np.log(R ** -3 * 32 * dgam ** 2 * k2 ** 2)), 'past')
+        C1r_E = np.sqrt(258 * CE[3] * np.exp(lW_C1r + rep(lF_C1r + np.log(np.maximum(facearea, 1e-300)))))
+        print('[%s] u* %.2f N %d: E constants %.0f s' % (TAG, ust, N, time.time() - t0n), flush=True)
+        if os.environ.get('G0V_NPZ') == '1':
+            np.savez_compressed('first_%s_%d_%s%s.npz' % (TAG, N, sys.argv[3], os.environ.get('G0H_TAG', '')), **{('C1W_%g_%g_%d' % k__): v__ for k__, v__ in C1W.items() if k__[1] == XD},
+                                **{('C1W2_%g_%g_%g' % (k__[0], k__[1], k__[2][1])): v__ for k__, v__ in C1W2.items() if k__[1] == XD and k__[2][0] == 'w' and k__[2][1] in (0.95, 0.8, 0.66, 0.5)}, C1r=C1r_E)
+        CSx, C00x, C1rx = CS_E, C00_E, C1r_E * float(os.environ.get('G0K_C1RS', '1')) * U_KAP1     # hypothetical scaling of C_(1,rho) (the delta split)
+        RFS = None
+        G1X = (1 + 2 * max(SBLIST)) if CON2 else 2.0
+        if PON:
+            CSx = CSx * FR[2]; C00x = C00x * FR[2]; C1rx = C1rx * FR[3]
+            if U0ON:                                                      # C_S^l: u_0 := (Y/X)^(1/2), bracket 2 (XY)^(1/2)
+                XS_ = 1 / (2 * O2 * (zlb + (KAP * zl if os.environ.get('P20K0', '0') == '1' else 0))); XSo_ = 1 / (2 * O2 * zlb); XST_ = XSo_ if WOLD else XS_
+                L0V = float(os.environ.get('G0V_L0', '0'))                    # G0v: the zeroth-order forms, weight exp(-L0 (v_b - v)) on v0^4, cost L0 in u_0^a
+                YS_ = 8 * Ddg ** 2 * XST_ + 2 * kk1; U0W = np.sqrt(YS_ / XST_)
+                gSl = R ** -3 * (2 * np.sqrt(XST_ * YS_) + 4 * P21LG * XST_); gSo = R ** -3 * ((1 + 8 * Ddg ** 2 + 4 * P21LG) / (2 * O2 * zlb) + 2 * kk1)
+                RFB = None; RFLN = []; RFIN = {}
+                ONE0 = os.environ.get('G0V_ONE', '0') == '1'; ONE0REC = {}
+                L0G = [float(s__) for s__ in os.environ.get('G0W_L0G', '').split(',') if s__]        # G0w: L0 per face from this grid
+                if L0G:
+                    assert ONE0 and any(abs(L__ - L0V) < 1e-12 for L__ in L0G), 'G0W_L0G needs G0V_ONE=1 and G0V_L0 in the grid'
+                L0X = [L__ for L__ in L0G if abs(L__ - L0V) > 1e-12]; RFLNL = {L__: [] for L__ in L0X}; G0W_EX = [[]]
+                L0ORD = [L0V] + L0X                                              # the candidate blocks: 3 forms at each L0, in this order
+                def fam00(TS_, L_=None):
+                    L_ = L0V if L_ is None else L_
+                    LM_, LWp_ = famLM(TS_, 4)
+                    lF_ = LM_[:, :, 0, :].max(axis=2) - L_ * (vv[None, :] - vv[0])
+                    return np.sqrt(86 * np.pi ** 2 * 6 * CE[2] * np.exp(LWp_ + lF_[:, :, None])).ravel() * FR[2]
+                if RF_ZERO or RF_H:                                           # G0r: lem:tl5-hff-zero
+                    t0z = time.time(); RFB = {}; RFL = []; RFI = {}
+                    m6b = zfr ** 2 * kk2; D2z = Ddg ** 2
+                    assert U_EXACT0 or (RF_ZERO and RF_H)
+                    def rfn_u(uold_, mu_, t_, cc_):
+                        # G0u: the brackets of C_S^(f,a) and C_S^(h,a) (without R^-3) at one u_0 per point: 'reb' minimises max(g_f, cc g_h)
+                        # G0v: u_0^a + L0 (the cost of the zeroth-order forms), and with WOLD the weight from the old k_0, the integrands with k_0^j
+                        mz_ = mu_ * zfr ** 2; d_ = Ddg
+                        def mk_(XSv, kmv, Lv):
+                            al_ = (lambda u_: u_ + 4 * d_ + Lv) if U_A0 else (lambda u_: u_ + 8 * D2z / u_ + Lv)
+                            be_ = (lambda u_: 1 / u_) if U_A0 else (lambda u_: 2 / u_)
+                            if U_B0:
+                                FW_ = lambda u_: np.maximum(al_(u_) * XSv, be_(u_) * kk1)
+                                W2f_ = lambda u_: np.maximum(be_(u_) * kk1 + 6 * mz_ * k2p_ * al_(u_), 7 * mz_ * kmv * al_(u_))
+                                W2h_ = lambda u_: np.maximum(be_(u_) * kk1 + 6 * mz_ * k2p_ * al_(u_), 6 * mz_ * kmv * al_(u_) + t_ * FW_(u_))
+                            else:
+                                FW_ = lambda u_: al_(u_) * XSv + be_(u_) * kk1
+                                W2f_ = lambda u_: np.maximum(be_(u_) * kk1 + 6 * mz_ * kk2 * al_(u_), 7 * mz_ * kk2 * al_(u_))
+                                W2h_ = lambda u_: np.maximum(be_(u_) * kk1 + 6 * mz_ * kk2 * al_(u_), 6 * mz_ * kk2 * al_(u_) + t_ * FW_(u_))
+                            return FW_, (lambda u_: np.minimum(FW_(u_), W2f_(u_))), (lambda u_: np.minimum(FW_(u_), W2h_(u_)))
+                        FW_, gf_, gh_ = mk_(XS_, kmu_, L0V + 4 * P21LG)                       # the integrands (P21: the cost 4 l_gamma)
+                        FWw_, gfw_, ghw_ = mk_(XSo_, kmuW_, 0.0) if WOLD else (FW_, gf_, gh_)   # the weight's objective
+                        if U_W0F is not None:
+                            assert not L0X
+                            u_ = U_W0F * uold_
+                            return u_, gf_(u_), gh_(u_), FW_(u_)
+                        obj_ = lambda u_: np.maximum(gfw_(u_), cc_ * ghw_(u_))
+                        XSc_ = XSo_ if WOLD else XS_; Lc_ = 0.0 if WOLD else L0V
+                        c1_ = (-(2 * d_ + Lc_ / 2) + np.sqrt((2 * d_ + Lc_ / 2) ** 2 + kk1 / XSc_)) if (U_A0 and U_B0) else np.sqrt((kk1 if U_A0 else 2 * kk1 + 8 * D2z * XSc_) / XSc_)
+                        c2_ = np.sqrt(kk1 / (6 * mz_ * (k2p_ if U_B0 else kk2)) * (1.0 if U_A0 else 2.0))
+                        cands_ = [uold_, 0.5 * uold_, c1_, c2_]
+                        best = obj_(cands_[0]); bl = np.log(cands_[0])
+                        for c_ in cands_[1:]:
+                            o_ = obj_(c_); k_ = o_ < best; best = np.where(k_, o_, best); bl = np.where(k_, np.log(c_), bl)
+                        lo = np.log(np.minimum.reduce(cands_)) - 2.5; hi = np.log(np.maximum.reduce(cands_)) + 2.5; n_ = 161
+                        for i_ in range(n_):
+                            lu = lo + (hi - lo) * i_ / (n_ - 1); o_ = obj_(np.exp(lu)); k_ = o_ < best; best = np.where(k_, o_, best); bl = np.where(k_, lu, bl)
+                        st = (hi - lo) / (n_ - 1); bl0 = bl.copy()
+                        for i_ in range(41):
+                            lu = bl0 + st * (i_ - 20) / 20; o_ = obj_(np.exp(lu)); k_ = o_ < best; best = np.where(k_, o_, best); bl = np.where(k_, lu, bl)
+                        u_ = np.exp(bl)
+                        G0W_EX[0] = [(lambda m__: (m__[1](u_), m__[2](u_)))(mk_(XS_, kmu_, L__ + 4 * P21LG)) for L__ in L0X]   # G0w: the other L0 at this u_0
+                        return u_, gf_(u_), gh_(u_), FW_(u_)
+                    rh0 = {mu_: ceq.C2(RK(2), mu_ ** -2, mu_ ** -1, 80000) for mu_ in MUS}
+                    for mu_ in MUS:
+                        _, gfs_, _ = rf_u(XST_, D2z, kk1, mu_ * m6b, 1.0, 1.0, 'f') if RF_ZERO else (None, None, None)
+                        for t_ in (TGH if RF_H else [1.0]):
+                            rho_ = math.sqrt(ceq.C2(RK(2), t_ * mu_ ** -2, mu_ ** -1, 80000) / rh0[mu_]) if RF_H else 1.0
+                            mode_ = 'mm' if (RF_ZERO and RF_H) else 'u1'
+                            u_, gf_, gh_ = rf_u(XST_, D2z, kk1, mu_ * m6b, t_, (G1X * rho_) ** 2, mode_)
+                            dg_ = {}
+                            if mode_ == 'mm':
+                                _, _, ghs_ = rf_u(XST_, D2z, kk1, mu_ * m6b, t_, 1.0, 'h')
+                                dg_ = dict(uf_cost_max=float(0.5 * np.log10((gf_ / gfs_).max())), uf_cost_med=float(0.5 * np.median(np.log10(gf_ / gfs_))),
+                                           uh_cost_max=float(0.5 * np.log10((gh_ / ghs_).max())), uh_cost_med=float(0.5 * np.median(np.log10(gh_ / ghs_))))
+                            RFB[(mu_, t_)] = dict(rho=rho_, u=u_, dg=dg_, w2_frac_f=float((gf_ < W1old(u_, XS_, D2z, kk1) * (1 - 1e-12)).mean()),
+                                                  w2_frac_h=float((gh_ < W1old(u_, XS_, D2z, kk1) * (1 - 1e-12)).mean()))
+                            RFI[(mu_, t_, 'f')] = len(RFL); RFL.append(RSr(np.log(R ** -3 * gf_)))
+                            RFI[(mu_, t_, 'h')] = len(RFL); RFL.append(RSr(np.log(R ** -3 * gh_)))
+                            if not U_EXACT0:                                          # G0u: the brackets with index a, at their own u_0
+                                un_, gfn_, ghn_, fwn_ = rfn_u(u_, mu_, t_, (G1X * rho_) ** 2)
+                                RFIN[(mu_, t_, 'f')] = len(RFLN); RFLN.append(RSr(np.log(R ** -3 * gfn_)))
+                                RFIN[(mu_, t_, 'h')] = len(RFLN); RFLN.append(RSr(np.log(R ** -3 * ghn_)))
+                                for L__, (gfL__, ghL__) in zip(L0X, G0W_EX[0]):
+                                    RFLNL[L__].append(RSr(np.log(R ** -3 * gfL__))); RFLNL[L__].append(RSr(np.log(R ** -3 * ghL__)))
+                                RFB[(mu_, t_)].update(un=un_, uratio_med=float(np.median(un_ / u_)),
+                                                      fw_fall=[float(np.quantile(0.5 * np.log10(fwn_ / W1old(u_, XS_, D2z, kk1)), p_)) for p_ in (0.0, 0.1, 0.5, 0.9, 1.0)])
+                    print('[%s] u* %.2f N %d: G0r brackets %.0f s' % (TAG, ust, N, time.time() - t0z), flush=True)
+                if U_EXACT0 or RFB is None:
+                    RFLN, RFIN, RFOFF = RFL if RFB is not None else [], RFI if RFB is not None else {}, 0
+                else:
+                    RFOFF = len(RFL)
+                lWa_, _, lFa_, _, _ = faceopt(4, RSr(np.log(gSo)), 'past', [RSr(np.log(gSl))] + ((RFL + ([] if U_EXACT0 else RFLN)) if RFB is not None else []), wL=L0V); TSa0_ = FACE_LAST[0]
+                lWn_, lFn_, lFnx_, _, _ = faceopt(4, RSr(np.log(gSl)), 'past', ((RFL + ([] if U_EXACT0 else RFLN)) if RFB is not None else []), wL=L0V); TSn0_ = FACE_LAST[0]
+                FOL = {}
+                for L__ in L0X:                                                  # G0w: the candidate forms searched at each other L0
+                    lWaL_, _, lFaL_, _, _ = faceopt(4, RSr(np.log(gSo)), 'past', RFLNL[L__], wL=L__); TSaL_ = FACE_LAST[0]
+                    lWnL_, _, lFnxL_, _, _ = faceopt(4, RSr(np.log(gSl)), 'past', RFLNL[L__], wL=L__); TSnL_ = FACE_LAST[0]
+                    FOL[L__] = (lWaL_, lFaL_, TSaL_, lWnL_, lFnxL_, TSnL_)
+                CA_ = np.sqrt(6 * CE[2] * np.exp(lWa_ + rep(lFa_[0]))).reshape(sh); CB_ = np.sqrt(6 * CE[2] * np.exp(lWn_ + rep(lFn_))).reshape(sh)
+                m_ = (CA_.max(axis=2) <= CB_.max(axis=2)) | (os.environ.get('G0P_CSNEW', '1') == '0')
+                CSl = np.where(m_[:, :, None], CA_, CB_).ravel() * FR[2]
+                if P21PT:
+                    CSl = np.sqrt(6 * CE[2] * np.exp(2 * DKOPT_) * np.minimum(gSo, gSl)) * FR[2]
+                row.setdefault('u0', {})['%d' % N] = dict(CS_ratio_max=float(np.log10(CSl.max() / CSx.max())), CS_ratio_med=float(np.median(np.log10(CSl / CSx))),
+                                                           u0_med=float(np.median(U0W)), u0_min=float(U0W.min()), u0_max=float(U0W.max()), new_frac=float((~m_).mean()))
+                CSx = CSl
+            if U0ON and RFB is not None:                                     # G0r: C_S^f, C_S^h per mu, the leaf weight of h per mu the best
+                t0z = time.time(); RFS = {}
+                cnd = lambda lW_, lF2d: np.sqrt(6 * CE[2] * np.exp(lW_ + rep(lF2d))) * FR[2]
+                for mu_ in MUS:
+                    tl_ = TGH if RF_H else [1.0]
+                    tr_ = min(tl_, key=lambda t_: abs(math.log(t_) - math.log(1e-4)))
+                    keys_ = [(mu_, t_, k_) for t_ in tl_ for k_ in 'fh']
+                    lWr_, _, lFxr_, _, _ = faceopt(4, RFL[RFI[(mu_, tr_, 'f')]], 'past', [RFL[RFI[k_]] for k_ in keys_] + ([] if U_EXACT0 else [RFLN[RFIN[k_]] for k_ in keys_]), wL=L0V); TSr0_ = FACE_LAST[0]
+                    FOLR = {}
+                    for L__ in L0X:
+                        lWrL_, _, lFxrL_, _, _ = faceopt(4, RFL[RFI[(mu_, tr_, 'f')]], 'past', [RFLNL[L__][RFIN[k_]] for k_ in keys_], wL=L__); FOLR[L__] = (lWrL_, lFxrL_, FACE_LAST[0])
+                    if ONE0:                                                     # G0v: C_(0,0) on S_a at each candidate form of the zeroth-order family
+                        C00c_ = [fam00(T_) for T_ in (TSa0_, TSn0_, TSr0_)] + [fam00(T_, L__) for L__ in L0X for T_ in (FOL[L__][2], FOL[L__][5], FOLR[L__][2])]
+                    best_ = None; bestO_ = None; RO3 = 0 if U_EXACT0 else len(keys_)
+                    for t_ in tl_:
+                        out_ = {}; outO_ = {}
+                        cands0_ = {}
+                        for k_ in 'fh':
+                            i_ = RFIN[(mu_, t_, k_)] + RFOFF; j_ = keys_.index((mu_, t_, k_)) + RO3
+                            cands0_[k_] = [cnd(lWa_, lFa_[1 + i_]), cnd(lWn_, lFnx_[i_]), cnd(lWr_, lFxr_[j_])]
+                            for L__ in L0X:
+                                iL__ = RFIN[(mu_, t_, k_)]; jL__ = keys_.index((mu_, t_, k_))
+                                cands0_[k_] = cands0_[k_] + [cnd(FOL[L__][0], FOL[L__][1][iL__]), cnd(FOL[L__][3], FOL[L__][4][iL__]), cnd(FOLR[L__][0], FOLR[L__][1][jL__])]
+                            if P21PT:
+                                _pv = np.sqrt(6 * CE[2] * np.exp(2 * DKOPT_ + RFLN[RFIN[(mu_, t_, k_)]].ravel())) * FR[2]; cands0_[k_] = [_pv, _pv, _pv]
+                            out_[k_] = bestface(cands0_[k_])
+                            if not U_EXACT0:                                          # G0u: G0t's constants in the same run (for the falls)
+                                i0_ = RFI[(mu_, t_, k_)]; j0_ = keys_.index((mu_, t_, k_))
+                                outO_[k_] = bestface([cnd(lWa_, lFa_[1 + i0_]), cnd(lWn_, lFnx_[i0_]), cnd(lWr_, lFxr_[j0_])])
+                        if ONE0:                                                 # G0v: one family per face for the zeroth-order steps
+                            rhoq_ = RFB[(mu_, t_)]['rho']
+                            Mf_ = np.stack([np.asarray(c_).reshape(sh) for c_ in cands0_['f']]); Mh_ = np.stack([np.asarray(c_).reshape(sh) for c_ in cands0_['h']])
+                            ks_ = np.argmin(np.maximum(G1X * rhoq_ * Mh_, Mf_).max(axis=3), axis=0)
+                            pc_ = {'f': out_['f'][0], 'h': out_['h'][0]}
+                            out_['f'] = (np.take_along_axis(Mf_, ks_[None, :, :, None], axis=0)[0].ravel(), np.bincount(ks_.ravel(), minlength=3) / ks_.size)
+                            out_['h'] = (np.take_along_axis(Mh_, ks_[None, :, :, None], axis=0)[0].ravel(), out_['f'][1])
+                            M0_ = np.stack([np.asarray(c_).reshape(sh) for c_ in C00c_]); C00o_ = np.take_along_axis(M0_, ks_[None, :, :, None], axis=0)[0].ravel()
+                            ONE0REC[(mu_, t_)] = dict(C00=C00o_, f_sup=float(np.log10(out_['f'][0].max() / pc_['f'].max())), h_sup=float(np.log10(out_['h'][0].max() / pc_['h'].max())),
+                                                      cp0_sup=float(np.log10(np.maximum(G1X * rhoq_ * out_['h'][0], out_['f'][0]).max() / np.maximum(G1X * rhoq_ * pc_['h'], pc_['f']).max())),
+                                                      C00_sup=float(np.log10(C00o_.max() / C00x.max())), csel=[float(z_) for z_ in out_['f'][1]])
+                            if L0X:
+                                ONE0REC[(mu_, t_)]['L0frac'] = {'%g' % L__: float((ks_ // 3 == i__).mean()) for i__, L__ in enumerate(L0ORD)}
+                        rho_ = RFB[(mu_, t_)]['rho']
+                        CSf_ = out_['f'][0] if RF_ZERO else CSx.copy()
+                        CSh_ = (rho_ * out_['h'][0] if RF_H else CSx.copy()) * (P21HF(t_) if (P21S or P21X) else 1.0)
+                        sup_ = float(np.maximum(G1X * CSh_, CSf_).max())
+                        key_ = (round(math.log10(sup_), 4), math.log10(CSh_.max()))
+                        if best_ is None or key_ < best_[0]:
+                            best_ = (key_, t_, CSf_, CSh_, rho_, out_['f'][1], out_['h'][1])
+                        if outO_:
+                            CSfO_ = outO_['f'][0]; CShO_ = rho_ * outO_['h'][0]
+                            keyO_ = (round(math.log10(float(np.maximum(G1X * CShO_, CSfO_).max())), 4), math.log10(CShO_.max()))
+                            if bestO_ is None or keyO_ < bestO_[0]:
+                                bestO_ = (keyO_, t_, CSfO_, CShO_)
+                    _, t_, CSf_, CSh_, rho_, wf_, wh_ = best_
+                    C00xm_ = ONE0REC[(mu_, t_)]['C00'] if ONE0 else C00x
+                    RFS[mu_] = dict(CSf=CSf_, CSh=CSh_, C00h=rho_ * C00xm_, C00x=C00xm_, info=dict(
+                        one0=({k__: v__ for k__, v__ in ONE0REC[(mu_, t_)].items() if k__ != 'C00'} if ONE0 else None),
+                        t=t_, rho=rho_, CSf_over_CSl=float(np.log10(CSf_.max() / CSx.max())), CSh_over_CSl=float(np.log10(CSh_.max() / CSx.max())),
+                        CSf_over_CSl_med=float(np.median(np.log10(CSf_ / CSx))), CSh_over_CSl_med=float(np.median(np.log10(CSh_ / CSx))),
+                        CP0_over_gCSl=float(np.log10(np.maximum(G1X * CSh_, CSf_).max() / (G1X * CSx).max())),
+                        hlead_frac=float((G1X * CSh_ >= CSf_).mean()), wsel_f=[float(w_) for w_ in wf_], wsel_h=[float(w_) for w_ in wh_],
+                        rho_all={'%g' % t2_: RFB[(mu_, t2_)]['rho'] for t2_ in tl_}, w2_frac_f=RFB[(mu_, t_)]['w2_frac_f'], w2_frac_h=RFB[(mu_, t_)]['w2_frac_h'],
+                        u0_med=float(np.median(RFB[(mu_, t_)]['u'])), u0_old_med=float(np.median(U0W)), **RFB[(mu_, t_)]['dg']))
+                    try:                                                             # pointwise: the fall of the integrand of C_S (half the bracket's), and log10 X/X'
+                        qq_ = lambda a_: [float(np.quantile(a_, p_)) for p_ in (0.0, 0.1, 0.5, 0.9, 1.0)]
+                        pf_ = 0.5 * (np.log(gSl) - RFL[RFI[(mu_, t_, 'f')]].ravel()) / math.log(10)
+                        ph_ = 0.5 * (np.log(gSl) - RFL[RFI[(mu_, t_, 'h')]].ravel()) / math.log(10) - math.log10(rho_)
+                        RFS[mu_]['info'].update(pt_fall_f=qq_(pf_), pt_fall_h=qq_(ph_), XoXp=qq_(np.log10(XS_ / (6 * mu_ * m6b))),
+                                                YoYp=qq_(np.log10(YS_ / (48 * mu_ * m6b * D2z + 2 * kk1))))
+                    except Exception as e_:
+                        RFS[mu_]['info']['pt_err'] = repr(e_)
+                    if bestO_ is not None:                                            # G0u: C_S^(f,a), C_S^(h,a), C_P^(0,a) against G0t's
+                        try:
+                            _, tO_, CSfO_, CShO_ = bestO_; cpn_ = np.maximum(G1X * CSh_, CSf_); cpo_ = np.maximum(G1X * CShO_, CSfO_)
+                            qq2_ = lambda a_: [float(np.quantile(a_, p_)) for p_ in (0.0, 0.1, 0.5, 0.9, 1.0)]
+                            RFS[mu_]['info'].update(a_tO=tO_, a_CSf_sup=float(np.log10(CSf_.max() / CSfO_.max())), a_CSh_sup=float(np.log10(CSh_.max() / CShO_.max())),
+                                                    a_CP0_sup=float(np.log10(cpn_.max() / cpo_.max())), a_CSf_pt=qq2_(np.log10(CSf_ / CSfO_)), a_CSh_pt=qq2_(np.log10(CSh_ / CShO_)),
+                                                    a_CP0_pt=qq2_(np.log10(cpn_ / cpo_)), a_hlead_frac=float((G1X * CSh_ >= CSf_).mean()), a_hlead_frac_old=float((G1X * CShO_ >= CSfO_).mean()),
+                                                    a_u0n_med=float(np.median(RFB[(mu_, t_)]['un'])), a_uratio_med=RFB[(mu_, t_)]['uratio_med'], a_fw_fall=RFB[(mu_, t_)]['fw_fall'],
+                                                    a_CP0_at_oldsup=float(np.log10(cpn_[int(np.argmax(cpo_))] / cpo_.max())))
+                        except Exception as e_:
+                            RFS[mu_]['info']['a_err'] = repr(e_)
+                row.setdefault('rf', {})['%d' % N] = {'%g' % m_: v_['info'] for m_, v_ in RFS.items()}
+                if os.environ.get('G0V_NPZ') == '1':
+                    np.savez_compressed('zero_%s_%d_%s%s.npz' % (TAG, N, sys.argv[3], os.environ.get('G0H_TAG', '')), **{('%s_%g' % (k__, m_)): v_[k__] for m_, v_ in RFS.items() for k__ in ('CSf', 'CSh')})
+                print('[%s] u* %.2f N %d: G0r C_S^f, C_S^h %.0f s: %s' % (TAG, ust, N, time.time() - t0z, ' '.join(
+                    'mu %g t %g rho %.3f f %+.2f h %+.2f;' % (m_, v_['info']['t'], v_['info']['rho'], v_['info']['CSf_over_CSl'], v_['info']['CSh_over_CSl']) for m_, v_ in RFS.items())), flush=True)
+            CSS_ = float(os.environ.get('G0P_CSS', '1'))
+            if RFS is not None:
+                for v_ in RFS.values():
+                    v_['CSf'] = v_['CSf'] * CSS_ * U_KAP0; v_['CSh'] = v_['CSh'] * CSS_ * U_KAP0 * float(os.environ.get('G0V_CSHS', '1'))
+            CSx = CSx * float(os.environ.get('G0P_CSS', '1'))                # hypothetical: C_S scaled (its lever, priced)
+            C10n_E = {nu: v_ * FR[3] for nu, v_ in C10n_E.items()}; C10g_E = C10g_E * FR[3]
+        if N == 4:
+            P4 = 1 + 12 * 16 + 144 * 256
+            sig_t = 2 * face(k2) * np.sqrt(facearea[:, -1])
+            Om_t = face(2 * O2 * np.sqrt(1 + c / KAP)); kk2t = face(kk2); mt = F4['mt']
+            FQ = dict(px3=12 * CE[3] * FR[3] ** 2 * F4['x3'], px4h=6 * CE[4] * FR[4] ** 2 * F4['x4'], t3=F4['t3'], t2=F4['t2'], v6=F4['v6'], v4=F4['v4'],
+                      t30=F4['t30'], t31=F4['t31'])
+            z1 = 3 * DZ1; z2 = 2 * DZ2
+            if PON:
+                z1 = z1p / SQ(7); z2 = z2p / SQ(7)                                       # so that sqrt7 z1 = z1', sqrt7 z2 = z2'
+        else:
+            fN4 = lambda k1v: k1v * SQ(2 * Mm(N - 4))
+            Csu = 2 * np.maximum.reduce([G1X * CSx, C1g_E, fN4(k1j[N - 4]) * np.maximum(CSx, C1g_E)])
+            Csru = 2 * np.maximum(C1rx, fN4(k1j[N - 4]) * C1rx + k2)
+            Cs0u = 2 * np.maximum.reduce([G1X * C00x, C10g_E, fN4(k1j[N - 4]) * np.maximum(C00x, C10g_E)])
+        ONEF = PON and FAM and os.environ.get('G0V_ONE', '0') == '1'
+        C1RXM, C10NM, C10GM = {}, {}, {}
+        if ONEF:
+            t0v = time.time()
+            LGRID = [float(s_) for s_ in os.environ.get('G0V_LG', '0').split(',')]
+            LSRCH = [float(s_) for s_ in os.environ.get('G0V_LS', '').split(',') if s_]
+            SELW = float(os.environ.get('G0V_SELW', '1'))
+            assert float(os.environ.get('P20L', '0')) == 0.0, 'G0V_ONE takes its L from G0V_LG'
+            nu_, nv_, nx_ = sh
+            QM_ = (np.arange(nv_)[None, :] <= np.arange(nv_)[:, None])[None, :, :, None]       # [b, q]: q <= b
+            DV_ = (vv[:, None] - vv[None, :])[None, :, :, None]                               # v_b - v_q
+            def famF(LM_, g0_, gX_, Lf_, kind_='past'):
+                g0r_ = np.asarray(g0_).reshape(sh)
+                if kind_ == 'past':
+                    if gX_ is None:
+                        T_ = LM_ + np.log(g0r_)[:, None, :, :]
+                    else:
+                        T_ = LM_ + np.log(g0r_[:, None, :, :] + Lf_[:, :, None, None] * np.asarray(gX_).reshape(sh)[:, None, :, :])
+                    T_ = np.where(QM_, T_ - Lf_[:, :, None, None] * DV_, -np.inf)
+                    return T_.max(axis=(2, 3))
+                G_ = np.log(g0r_[:, 0, :])[:, None, :] if gX_ is None else np.log(g0r_[:, 0, :][:, None, :] + Lf_[:, :, None] * np.asarray(gX_).reshape(sh)[:, 0, :][:, None, :])
+                return (LM_[:, :, 0, :] + G_).max(axis=2) - Lf_ * (vv[None, :] - vv[0])
+            def gXof(mu_, kind_):                                       # the coefficient of the cost L: R^-3 times the part with |B|^2
+                wp_ = wpr(mu_); m1_ = 1.0 if MU1 else math.sqrt(mu_)
+                if U_B1 and not U_EXACT:
+                    return R ** -3 * (m1_ * np.sqrt(k2p_) + np.sqrt(wp_ * kmu_)) ** 2
+                return {'U': R ** -3 * kk2 * (m1_ + np.sqrt(wp_)) ** 2, 'D': R ** -3 * k2p_ * mu_, 'J': R ** -3 * kk2 * wp_}[kind_]
+            KI_ = {'U': 0, 'D': 1, 'J': 2}
+            def s23(tg_):
+                s2_ = tg_[1] if tg_[0] in ('s2', 'w') else 1.0; s3_ = tg_[1] if tg_[0] in ('s3', 'w') else 1.0
+                if tg_[0] == 'e2': s2_, s3_ = 0.99 * tg_[1], tg_[1]
+                if tg_[0] == 'e3': s2_, s3_ = tg_[1], 0.99 * tg_[1]
+                return s2_, s3_
+            ONER = {}
+            for mu_ in MUS:
+                gs_ = gNEW(mu_, XD, 7, SELW, SELW, rf=T_FACE) if SELW < 1 else gNEW(mu_, XD, 7, rf=T_FACE)
+                gs0_ = gs_[0]; gsX_ = gXof(mu_, 'U')
+                TSL_ = [TSW[0]] + ([TSW[1]] if 1 in TSW else []) + ([TS2[mu_]] if mu_ in TS2 else [])
+                for Ls_ in LSRCH:
+                    faceopt(6, RSr(np.log(gs0_ + Ls_ * gsX_)), 'past', (), wL=Ls_); TSL_.append(FACE_LAST[0])
+                LMs_ = [famLM(T_, 6) for T_ in TSL_]
+                PHI_ = np.stack([np.stack([LWp_.max(axis=2) + famF(LM_, gs0_, gsX_, np.full((nu_, nv_), L_)) for L_ in LGRID]) for LM_, LWp_ in LMs_])
+                PF_ = PHI_.reshape(-1, nu_, nv_); kk_ = np.argmin(PF_, axis=0); cs_, ls_ = np.unravel_index(kk_, PHI_.shape[:2])
+                Lsel_ = np.array(LGRID)[ls_]
+                LMsel_ = np.empty_like(LMs_[0][0]); LWsel_ = np.empty_like(LMs_[0][1])
+                for c_ in range(len(TSL_)):
+                    m_ = cs_ == c_
+                    LMsel_[m_] = LMs_[c_][0][m_]; LWsel_[m_] = LMs_[c_][1][m_]
+                LWr_ = LWsel_.ravel()
+                val_ = lambda F_: np.sqrt(CSH3 * np.exp(LWr_ + rep(F_))).reshape(sh)
+                rec_ = dict(L_frac={'%g' % L_: float((ls_ == i_).mean()) for i_, L_ in enumerate(LGRID)}, c_frac=[float((cs_ == i_).mean()) for i_ in range(len(TSL_))],
+                            L_med=float(np.median(Lsel_)), ncand=len(TSL_))
+                old1_ = {}
+                for (m__, x_, n_, kind) in list(PIDX):
+                    if m__ != mu_ or kind != 'U': continue
+                    gg_ = gNEW(mu_, x_, n_, rf=T_FACE)
+                    if gg_[1] is None:
+                        W_ = (np.sqrt(CSH3 * np.exp(3 * DKOPT_ + np.log(gg_[0].ravel()))).reshape(sh) if P21PT else val_(famF(LMsel_, gg_[0], gXof(mu_, 'U'), Lsel_)))
+                    else:
+                        U_ = val_(famF(LMsel_, gg_[0], gXof(mu_, 'U'), Lsel_))
+                        DJ_ = val_(famF(LMsel_, gg_[1], gXof(mu_, 'D'), Lsel_)) + val_(famF(LMsel_, gg_[2], gXof(mu_, 'J'), Lsel_))
+                        W_ = np.minimum(U_, DJ_) if SPLITC else U_
+                    old1_[(x_, n_)] = C1W[(mu_, x_, n_)]
+                    C1W[(mu_, x_, n_)] = C1S * U_KAP1 * W_.ravel()
+                old2_ = {}
+                for (m__, x_, tg_, kind) in list(PIDX2):
+                    if m__ != mu_ or kind != 'U': continue
+                    s2_, s3_ = s23(tg_)
+                    gg_ = gNEW(mu_, x_, 7, s2_, s3_, rf=T_FACE)
+                    if gg_[1] is None:
+                        W_ = (np.sqrt(CSH3 * np.exp(3 * DKOPT_ + np.log(gg_[0].ravel()))).reshape(sh) if P21PT else val_(famF(LMsel_, gg_[0], gXof(mu_, 'U'), Lsel_)))
+                    else:
+                        U_ = val_(famF(LMsel_, gg_[0], gXof(mu_, 'U'), Lsel_))
+                        DJ_ = val_(famF(LMsel_, gg_[1], gXof(mu_, 'D'), Lsel_)) + val_(famF(LMsel_, gg_[2], gXof(mu_, 'J'), Lsel_))
+                        W_ = np.minimum(U_, DJ_) if SPLITC else U_
+                    old2_[(x_, tg_)] = C1W2[(mu_, x_, tg_)]
+                    C1W2[(mu_, x_, tg_)] = C1S * U_KAP1 * W_.ravel()
+                Fr_ = famF(LMsel_, R ** -3 * 32 * dgam ** 2 * k2 ** 2, None, Lsel_)
+                C1RXM[mu_] = (np.sqrt(258 * CE[3] * np.exp(LWr_ + rep(Fr_ + np.log(np.maximum(facearea, 1e-300))))) * float(os.environ.get('G0K_C1RS', '1')) * U_KAP1
+                              * (FR[3] if PON else 1.0))
+                C10NM[mu_] = {nu: np.sqrt(516 * np.pi ** 2 * CE[3] * np.exp(LWr_ + rep(famF(LMsel_, (1 + 6 * L2M[nu]) ** 2, None, Lsel_, 'Sa')))) * (FR[3] if PON else 1.0) for nu in NUS}
+                C10GM[mu_] = np.sqrt(516 * np.pi ** 2 * CE[3] * np.exp(LWr_ + rep(famF(LMsel_, (1 + 6 * L2) ** 2, None, Lsel_, 'Sa')))) * (FR[3] if PON else 1.0)
+                lr_ = lambda a_, b_: float(np.log10(np.max(a_) / np.max(b_)))
+                rec_.update(one_over_pc={('%g|%d' % (XD, n_)): lr_(C1W[(mu_, XD, n_)], old1_[(XD, n_)]) for n_ in NW if (XD, n_) in old1_})
+                rec_['one_over_pc'].update({('%g|w%g' % (XD, w_)): lr_(C1W2[(mu_, XD, ('w', w_))], old2_[(XD, ('w', w_))]) for w_ in OMG if (XD, ('w', w_)) in old2_ and w_ in (0.95, 0.8, 0.66, 0.5)})
+                rec_.update(C1r_over_pc=lr_(C1RXM[mu_], C1rx), C10_over_pc=lr_(C10NM[mu_][mu_], C10n_E[mu_]), C10g_over_pc=lr_(C10GM[mu_], C10g_E))
+                ONER['%g' % mu_] = rec_
+                if os.environ.get('G0V_NPZ') == '1':
+                    np.savez_compressed('fam_%s_%d_%s%s_%g.npz' % (TAG, N, sys.argv[3], os.environ.get('G0H_TAG', ''), mu_), Lsel=Lsel_, csel=cs_,
+                                        C1_7=C1W[(mu_, XD, 7)], C1_7pc=old1_[(XD, 7)], C1_1=C1W[(mu_, XD, 1)], C1_1pc=old1_[(XD, 1)], C1r=C1RXM[mu_], C1rpc=C1rx)
+            row.setdefault('onef', {})['%d' % N] = ONER
+            print('[%s] u* %.2f N %d: G0v one family %.0f s: %s' % (TAG, ust, N, time.time() - t0v, ' | '.join('mu %s L %s c %s G %+.3f w.66 %+.3f r %+.3f' % (
+                m_, ' '.join('%s:%.2f' % kv_ for kv_ in r_['L_frac'].items()), ' '.join('%.2f' % z_ for z_ in r_['c_frac']), r_['one_over_pc'].get('%g|7' % XD, float('nan')),
+                r_['one_over_pc'].get('%g|w0.66' % XD, float('nan')), r_['C1r_over_pc']) for m_, r_ in ONER.items())), flush=True)
+        out = {}; PATT = {}
+        for mu in MUS:
+            Bn = bulkN(N, B4, C, mu, geo, True)
+            EoN = np.tile(Eo4, (1, N + 1)); EiN = np.tile(Ei4, (1, N + 1))
+            t0r = time.time()
+            ar0 = (1 - THETA) * LF.ray_rates(Bn, EoN, EiN, RTS).reshape((len(RTS),) + sh).max(axis=3)
+            wu = np.zeros(len(uu)); wu[1:] += np.diff(uu) / 2; wu[:-1] += np.diff(uu) / 2
+            wv = np.zeros(len(vv)); wv[1:] += np.diff(vv) / 2; wv[:-1] += np.diff(vv) / 2
+            RATES = {}
+            ah_o, ah_i, _, _ = LF.lp_rates(ar0, RTS, uu, vv)
+            for (t1, t2) in PAIRS:
+                if abs(t1 - t2) < 1e-12:
+                    RATES[(t1, t2)] = (ah_o / (1 - t1), ah_i / (1 - t2))
+                else:
+                    bo, bi, _, _ = LF.lp_rates(ar0, RTS, uu, vv, wu / (1 - t1), wv / (1 - t2))
+                    RATES[(t1, t2)] = (bo / (1 - t1), bi / (1 - t2))
+            if RIG_TILTM == '1' and RIG_LD is None:                            # RIG-S1: the LP with the rates as functions of (tau1, tau2)
+                for (t1, t2) in PAIRS:
+                    if abs(t1 - t2) < 1e-12:
+                        ao_, ai_ = RIO.lp_rates_tilt(ar0, RTS, uu, vv, ust, vv[-1], KAP, KAP)
+                    else:
+                        ao_, ai_ = RIO.lp_rates_tilt(ar0, RTS, uu, vv, ust, vv[-1], KAP, KAP, wu / (1 - t1), wv / (1 - t2))
+                    RATES[(t1, t2)] = (ao_ / (1 - t1), ai_ / (1 - t2))
+            if RIG_LD is not None:                                            # RIG-S1: the rates fixed in advance, piecewise linear
+                S_ = RIG_LD['%.2f' % ust]
+                for (t1, t2) in PAIRS:
+                    ao_, ai_ = S_['rates']['%g|%g|%g' % (mu, t1, t2)]
+                    RATES[(t1, t2)] = (np.interp(uu, S_['uu'], ao_), np.interp(vv, S_['vv'], ai_))
+            if RIG_SAVE and N == 4:
+                for (t1, t2) in PAIRS:
+                    RIG_SV.setdefault('%.2f' % ust, {}).setdefault('rates', {})['%g|%g|%g' % (mu, t1, t2)] = (RATES[(t1, t2)][0].copy(), RATES[(t1, t2)][1].copy())
+            if RIG_DELTA != 0.0:
+                RATES = {k_: (v_[0] * (1 + RIG_DELTA), v_[1] * (1 + RIG_DELTA)) for k_, v_ in RATES.items()}
+            if RIG_ADM:
+                Braw_ = (1 - THETA) * Bn; adm_ = {}
+                for (t1, t2) in PAIRS:
+                    ao_, ai_ = RATES[(t1, t2)]
+                    Ao_ = np.broadcast_to(((1 - t1) * ao_)[:, None, None], sh).ravel(); Ai_ = np.broadcast_to(((1 - t2) * ai_)[None, :, None], sh).ravel()
+                    lam_ = RIO.admissible_factor(Braw_, EoN, EiN, Ao_, Ai_)
+                    rec_ = dict(nodes=float(lam_.max()), nodes_q99=float(np.quantile(lam_, 0.99)))
+                    if RIG_TILT:
+                        _l, _fo, _fi, ins_, (t1g, t2g), (Fo_, Fi_) = RIO.tilt(uu, vv, ao_, ai_, ust, vv[-1], KAP, KAP, sh)
+                        ro_ = np.interp(t1g, uu, ao_); ri_ = np.interp(t2g, vv, ai_)
+                        Ao2 = np.broadcast_to(((1 - t1) * ro_)[:, :, None], sh).ravel(); Ai2 = np.broadcast_to(((1 - t2) * ri_)[:, :, None], sh).ravel()
+                        lam2_ = RIO.admissible_factor(Braw_, EoN, EiN, Ao2, Ai2)
+                        rec_.update(tilt=float(lam2_[np.broadcast_to(ins_[:, :, None], sh).ravel()].max()))
+                    adm_['%g|%g' % (t1, t2)] = rec_
+                row.setdefault('rig_adm', {})['%g' % mu] = adm_
+                print('[rig] admissibility factor (max over the nodes; <= 1 admissible): %s' % {k_: round(v_['nodes'], 5) for k_, v_ in adm_.items()}, flush=True)
+            print('[%s] u* %.2f N %d mu %g: rays + LPs %.0f s' % (TAG, ust, N, mu, time.time() - t0r), flush=True)
+            sigN = np.sqrt(sum(mu ** j * sum(qq[j][jj] * (7 / mu) ** (jj / 2) for jj in range(j + 1)) ** 2 for j in range(N + 1)))
+            conv_s = Snorm(sigN * ric, one2)
+            if RIG_GRESD is not None:
+                _mk = [m_ for m_ in RIG_GRESD['mus'] if abs(m_ / mu - 1) < 1e-9][0]
+                Gj_ = [rr_(a_) * ric / 2 * 7 ** (j_ / 2) for j_, a_ in enumerate(RIG_GRESD['Gq'][_mk])]       # ratio x the program's G_j at the node
+                Gqq_ = np.sqrt(sum(mu ** j * sum(qq[j][jj] * mu ** (-jj / 2) * 2 * Gj_[jj] for jj in range(j + 1)) ** 2 for j in range(N + 1)))
+                conv_old_ = conv_s; conv_s = Snorm(Gqq_, one2)
+                _inD = RIG_GRESD['Uu'] <= ust + 1e-9; Gm1_ = float(RIG_GRESD['Gm1'][_inD].max())
+                row.setdefault('rig_gres', {})['%g' % mu] = dict(conv_prog=math.log10(conv_old_), conv=math.log10(conv_s), Gmax1=Gm1_, rho_t_factor=math.log10(2 * Gm1_),
+                    G_over_prog_med=[float(np.median(np.log10(2 * Gj_[j_] / (7 ** (j_ / 2) * ric)))) for j_ in range(N + 1)],
+                    G_over_prog_max=[float(np.max(np.log10(2 * Gj_[j_] / (7 ** (j_ / 2) * ric)))) for j_ in range(N + 1)])
+                print('[rig] residual conversion: log10 C_f %.3f (program %.3f); rho_t needs the factor 2 max G_J = 10^%.3f' % (math.log10(conv_s), math.log10(conv_old_), math.log10(2 * Gm1_)), flush=True)
+            if ONEF:                                                            # G0v: the one family's C_(1,rho) and terms on S_a at this mu
+                C1rx = C1RXM[mu]; C10n_E = C10NM[mu]; C10g_E = C10GM[mu]
+            k1m = K1M[mu]; k1mu = k1m[N - 1]; C10m = C10n_E[mu]
+            if RFS is not None and mu in RFS:                                   # G0r: def:tl5-hff-constants
+                CSfm, CShm, C00hm = RFS[mu]['CSf'], RFS[mu]['CSh'], RFS[mu]['C00h']
+            else:
+                CSfm, CShm, C00hm = CSx, CSx, C00x
+            C00xm = RFS[mu]['C00x'] if (RFS is not None and mu in RFS and 'C00x' in RFS[mu]) else C00x
+            CP0v = T_CP0S * np.maximum(G1X * CShm, CSfm); CP00v = np.maximum(G1X * C00hm, C00xm); C00mx = np.maximum(C00hm, C00xm)
+            integ = lambda Fo, Fi: np.trapezoid(face(Fo), uu) + np.trapezoid(Fi.reshape(sh).max(axis=(0, 2)), vv)
+            # ---- the x-dependent constants (lem:tl5-hfy-abs), one set per level x of XL ----
+            XC = {}
+            for x in XL:
+                fx = 1 / (1 - x * (R22T3[mu] if os.environ.get('P22T3', '0') == '1' else 1.0)); C1 = C1W[(mu, x, 1)] if PON else C1Y[(mu, x)]; C1rx_ = C1rx * SQ(CRC / 32) / (1 - x)    # C_(1,rho)^z (k2 = F2 q1 already)
+                if PON:
+                    C1k = C1W[(mu, x, 7)] / SQ(7) if FAM else C1                             # C_1^Gamma/sqrt7 (lem:tl5-hfp-rec)
+                else:
+                    C1k = C1Y3[(mu, x)] / SQ(7) if W301 else C1                             # hypothetical: the seven fields over the words (sqrt 301)
+                d = dict(C1=C1)
+                if N == 4:
+                    C1 = S_C1E * C1                                                  # G0t: the one-word C_1 scaled at level 4 as well (a price)
+                    krec = KSK * SQ(7) * (KRC1 * C1k + z1 * math.sqrt(mu) * C1 + z2 * mu * CShm) + mu * RS * CShm
+                    krecr = KSK * SQ(7) * (1 + z1 * math.sqrt(mu)) * C1rx_
+                    krec0 = KSK * SQ(7) * ((1 + z1 * math.sqrt(mu)) * C10m + z2 * mu * C00hm) + mu * RS * C00hm
+                    if K16 and PON and FAM:                                          # def:tl5-hfk-constants (P-GRD16)
+                        kG = np.sqrt(1 / nX ** 2 + 6 / q['lamM']); omg = kG / (SQ(7) * Krec)
+                        C1kk = C1W[(mu, x, 7)].copy(); wpick = np.ones_like(omg)
+                        for w_ in OMG:                                                 # the smallest grid omega >= omega(p)
+                            m_ = omg <= w_ * (1 + 1e-12); C1kk = np.where(m_, C1W2[(mu, x, ('w', w_))], C1kk); wpick = np.where(m_, w_, wpick)
+                        if S_K1W:                                                      # G0s hypothetical: kind 1 takes omega as well (all three kinds)
+                            C1kk = wpick * C1W[(mu, x, 7)]
+                        z1k = 3 * np.sqrt(ZT ** 2 / nX ** 2 + 6 * DZ1 ** 2 / q['lamM']); z2k = 2 * DZ2 * kG
+                        krec_old16 = krec
+                        krec = KS * (KRC1 * Krec * C1kk + z1k * math.sqrt(mu) * C1 + z2k * mu * CShm) + mu * RS * CShm
+                        krecr = KS * (kG + z1k * math.sqrt(mu)) * C1rx_
+                        krec0 = KS * ((kG + z1k * math.sqrt(mu)) * C10m + z2k * mu * C00hm) + mu * RS * C00hm
+                        if T_SPLIT:                                                    # G0t: P-GRD18 at p, level 4 (eq:tl5-hfr-krec)
+                            krec_k = krec; krecr_k = krecr; krec0_k = krec0            # round 16's (with the face constants in use)
+                            r18 = usplit(mu, x, C1, CShm, CShm, keep=(S_DG is not None and XGD is not None and abs(x - XGD) < 1e-12))
+                            krec = r18['obj']; kGs8, z1s8, z2s8 = r18['kG'], r18['z1'], r18['z2']
+                            krecr = (kGs8 + z1s8 * math.sqrt(mu)) * C1rx_
+                            krec0 = (kGs8 + z1s8 * math.sqrt(mu)) * C10m + z2s8 * mu * C00hm + mu * RS * C00hm
+                            r18.update(krecr=bc8(krecr), krecr_k=bc8(krecr_k), krec0=bc8(krec0), krec0_k=bc8(krec0_k))
+                            u18rec(mu, x, r18, krec_k, d)
+                            try:
+                                PATT[mu]['n18']['%g' % x].update(rho_over_k_sup=float(np.log10(bc8(krecr).max() / bc8(krecr_k).max())),
+                                                                 zero_over_k_sup=float(np.log10(bc8(krec0).max() / bc8(krec0_k).max())),
+                                                                 rho_over_k_max=float((bc8(krecr) / bc8(krecr_k)).max()))
+                            except Exception as e_:
+                                PATT[mu]['n18_err2'] = repr(e_)
+                    if x == XD and PON:
+                        C1z_ = C1Y[(mu, XD)]
+                        krec_z = KS * Krec * SQ(7) * (C1z_ + 3 * DZ1 * math.sqrt(mu) * C1z_ + 2 * DZ2 * mu * CS_E) + mu * RS * CS_E
+                        CPz = fx * np.maximum.reduce([2 * CS_E, C1z_, krec_z]); CPn = fx * np.maximum.reduce([CP0v, C1, krec])
+                        lead = np.argmax(np.array(np.broadcast_arrays(CP0v, C1, krec)), axis=0)
+                        PATT[mu] = dict(PATT.get(mu, {}), u1_med=(float(np.median(u1w(mu, XD))) if U1ON else None), u1_min=(float(u1w(mu, XD).min()) if U1ON else None),
+                                        C1p_over_C1z=float(np.log10(C1.max() / C1z_.max())), C1G_over_s7C1z=float(np.log10(C1k.max() / C1z_.max())),
+                                        C1G_over_s7C1p=float(np.log10(C1k.max() / C1.max())), krec_ratio=float(np.log10(krec.max() / krec_z.max())),
+                                        CP_ratio=float(np.log10(CPn.max() / CPz.max())), CP_ratio_med=float(np.median(np.log10(CPn / CPz))),
+                                        lead_frac=[float((lead == i_).mean()) for i_ in range(3)], krec_over_C1=float(np.log10(krec.max() / C1.max())),
+                                        C1_over_2CS=float(np.log10(C1.max() / CP0v.max())), CP_over_2CS=float(np.log10(CPn.max() / CP0v.max())),
+                                        CP_over_gCSl=float(np.log10(CPn.max() / (G1X * CSx).max())), krec_over_gCSl=float(np.log10(krec.max() / (G1X * CSx).max())),
+                                        split_frac_1=SPF.get((mu, XD, 1)), split_frac_7=SPF.get((mu, XD, 7)), FR=FR, DJ_over_U_1=SPU.get((mu, XD, 1)), DJ_over_U_7=SPU.get((mu, XD, 7)),
+                                        q=[(s_, QY[(mu, s_)]) for s_ in YS], k1p=float(K1M[mu][N - 1].max()), DZP=float(np.max(DZP)), DZf=float(np.max(DZf)))
+                        try:
+                            ip_ = int(np.argmax(krec)); bsh_ = lambda a_: np.broadcast_to(a_, krec.shape).ravel(); pick_ = lambda a_: float(bsh_(a_)[ip_])
+                            tinv_ = 1 / bsh_(nX); lmh_ = 1 / np.sqrt(bsh_(q['lamM'])); KRb_ = bsh_(Krec)
+                            PATT[mu].update(krec_sup=dict(Tinv=float(tinv_[ip_]), lamM_mh=float(lmh_[ip_]), Krec=float(KRb_[ip_]), KS=float(KS), KRC1=KRC1,
+                                                      tC1=pick_(KSK * SQ(7) * KRC1 * C1k), tz1=pick_(KSK * SQ(7) * z1 * math.sqrt(mu) * C1), tz2=pick_(KSK * SQ(7) * z2 * mu * CShm),
+                                                      tRS=pick_(mu * RS * CShm), C1k=pick_(C1k), C1=pick_(C1), gCS=pick_(CP0v), krec=float(bsh_(krec)[ip_]),
+                                                      gCS_sup=float(CP0v.max()), C1_sup=float(C1.max())),
+                                        Krec_T_share=float((tinv_ >= lmh_).mean()), Krec_T_over_rot_med=float(np.median(np.log10(tinv_ / lmh_))),
+                                        Krec_T_over_rot_minmax=(float(np.log10(tinv_ / lmh_).min()), float(np.log10(tinv_ / lmh_).max())),
+                                        Krec_med=float(np.median(KRb_)), Krec_max=float(KRb_.max()))
+                            C7_ = bsh_(C1W[(mu, x, 7)]); c7 = float(C7_[ip_]); kd_ = {}
+                            for k_ in ('s2', 's3'):
+                                for s_ in (0.99, 0.5):
+                                    if (mu, x, (k_, s_)) in C1W2:
+                                        kd_['%s_%g' % (k_, s_)] = float(bsh_(C1W2[(mu, x, (k_, s_))])[ip_]) / c7
+                            if 's2_0.99' in kd_ and 's3_0.99' in kd_:
+                                e2_ = math.log(kd_['s2_0.99']) / math.log(0.99); e3_ = math.log(kd_['s3_0.99']) / math.log(0.99)
+                                kd_.update(share2=e2_, share3=e3_, share1=1 - e2_ - e3_, half2=math.log10(kd_['s2_0.5']), half3=math.log10(kd_['s3_0.5']))
+                            kGp_ = math.sqrt(tinv_[ip_] ** 2 + 6 * lmh_[ip_] ** 2)
+                            kd_.update(C1G=c7, kGamma=kGp_, omega=kGp_ / (SQ(7) * float(KRb_[ip_])))
+                            PATT[mu]['krec_sup']['kinds'] = kd_
+                            if K16:
+                                ipo_ = int(np.argmax(krec_old16))
+                                PATT[mu]['k16'] = dict(krec_over_old=float(np.log10(krec.max() / krec_old16.max())), omega_at_sup=float(bsh_(omg)[ip_]),
+                                                       omega_grid_at_sup=float(bsh_(wpick)[ip_]), omega_at_old_sup=float(bsh_(omg)[ipo_]),
+                                                       C1k_over_KC1G_at_old_sup=float(bsh_(C1kk)[ipo_] / bsh_(C1W[(mu, x, 7)])[ipo_]),
+                                                       omega_med=float(np.median(omg)), omega_min=float(omg.min()), omega_max=float(omg.max()))
+                        except Exception as e_:
+                            PATT[mu]['krec_sup_err'] = repr(e_)
+                    if x == XD and not PON:
+                        lead = np.argmax(np.array([G1X * CSx, C1, krec]), axis=0)
+                        C1o = C1Yo[mu]; xo = min(0.25, 1.6 * (1 - HMAX) * XD)
+                        krec_o = 1.2 * (K0 * SQ(7) * (C1o + z1 * math.sqrt(mu) * C1o + z2 * mu * CSx) + mu * r0 * CSx)
+                        CPo = np.maximum.reduce([G1X * CSx, C1o, krec_o]) / (1 - xo)
+                        CPn = fx * np.maximum.reduce([G1X * CSx, C1, krec])
+                        ZATT[mu].update(CP_ratio_max=float(np.log10(CPn.max() / CPo.max())), CP_ratio_med=float(np.median(np.log10(CPn / CPo))),
+                                        lead_frac=[float((lead == i_).mean()) for i_ in range(3)], krec_over_C1=float(np.log10(krec.max() / C1.max())),
+                                        C1_over_2CS=float(np.log10(C1.max() / (G1X * CSx).max())), CP_over_2CS=float(np.log10(CPn.max() / (G1X * CSx).max())))
+                    d['CP'] = fx * np.maximum.reduce([CP0v, C1, krec]); d['CPr'] = fx * np.maximum(C1rx_, krecr + k2); d['CPr_ab'] = (fx, C1rx_, krecr)
+                    d['ent'] = (CP0v, C1, krec)                                      # G0s: the entries of C_P^v (= s_*'s at N = 4)
+                    d['CP0'] = fx * np.maximum.reduce([CP00v, C10m, krec0]); d['CsW'] = d['CP']
+                    xT2_ = x * (R22[mu] if os.environ.get('P22T2', '0') == '1' else 1.0)
+                    lamt = (face(k1mu) + 2 * xT2_) / (1 - xT2_); lamt2 = (face(k1m[2]) + 2 * xT2_) / (1 - xT2_)
+                    sig_x = face(k2) * np.sqrt(facearea[:, -1]) / (1 - x)
+                    sq = math.sqrt(mu)
+                    w1 = 6 * (2 * sq * Lk[1]) ** 2 + 36 * (4 * sq * Lk[1] + 2 * mu * Lk[2]) ** 2
+                    w2_ = 6 * (7 * sq * Lk[1]) ** 2 + 36 * (14 * sq * Lk[1] + 10 * mu * Lk[1] ** 2 + 7 * mu * Lk[2]) ** 2
+                    w1t, w2t = face(w1), face(w2_)
+                    d['X1'] = np.sqrt(FQ['px3'] * (1 + w1t)); d['X2'] = np.sqrt(FQ['px4h']) * (SQ(602) * lamt + np.sqrt(2 * w2t)); d['X2p'] = np.sqrt(FQ['px4h']) * SQ(602) * sig_x
+                    d['Y1'] = np.sqrt(FQ['t3']) * (1 + 7 * lamt2); d['Y1p'] = 7 * np.sqrt(FQ['t3']) * sig_x
+                    if UON:
+                        lG, lJG = lDJ(mu, x, 7); lGam = face(lG + lJG)                    # [l(V_Gamma)]_t = the k-term of C_1^Gamma
+                        l2 = face(KSK + sq * (KSK * DZP + RS) + FA * SQ(49 / 2) * ALM2[mu] + 7 * x * R22F(mu) * (k1m[2] + 2) / (1 - x))   # [l(V_2)]_t
+                        d['X1u'] = np.sqrt(FQ['px3'] / 2) * (1 + np.sqrt(w1t))                # / q_3
+                        d['X2u'] = np.sqrt(FQ['px4h']) * (lGam + sq * np.sqrt(w2t))            # / q_4
+                        d['X2pu'] = SQ(301) * np.sqrt(FQ['px4h']) * sig_x                       # / (q_4 T (mu/nu)^2)
+                        d['Y1u'] = np.sqrt(mu * FQ['t30'] + FQ['t31'] * l2 ** 2)
+                        d['Y1pu'] = 7 * np.sqrt(FQ['t31']) * sig_x                              # / (mu/nu)^(3/2)
+                        if UMON:                                                                 # Y^l_1: u_M constant on each face, the best of a grid
+                            UG = np.exp(np.linspace(math.log(0.1), math.log(1e5), 49))
+                            vr_ = F4['v6R3'].reshape(sh[0], -1); D2_ = (Ddg ** 2).reshape(sh[0], -1); G2_ = (2 * dgam ** 2).reshape(sh[0], -1)
+                            t30u = np.max(vr_[:, :, None] * (UG[None, None, :] + 18 * D2_[:, :, None] / UG[None, None, :]), axis=1)
+                            t31u = np.max(vr_ * G2_, axis=1)[:, None] / UG[None, :]
+                            obj_ = mu * t30u + t31u * l2[:, None] ** 2; iu_ = np.argmin(obj_, axis=1); ar_ = np.arange(sh[0])
+                            d['Y1u'] = np.sqrt(obj_[ar_, iu_]); d['Y1pu'] = 7 * np.sqrt(t31u[ar_, iu_]) * sig_x
+                            if x == XD:
+                                PATT[mu].update(uM_med=float(np.median(UG[iu_])), uM_min=float(UG[iu_].min()), uM_max=float(UG[iu_].max()),
+                                                Y1l_over_Y1u=float(np.log10((d['Y1u'] / np.sqrt(mu * FQ['t30'] + FQ['t31'] * l2 ** 2)).max())))
+                        if x == XD:
+                            PATT[mu].update(X1u_over_X1=float(np.log10((d['X1u'] / d['X1']).max())), X2u_over_X2=float(np.log10((d['X2u'] / d['X2']).max())),
+                                            Y1u_over_Y1=float(np.log10((d['Y1u'] / d['Y1']).max())), lGam=float(lGam.max()), l2=float(l2.max()),
+                                            lamt_602=float((SQ(602) * lamt).max()), lamt2_7=float((1 + 7 * lamt2).max()), t31_over_t3=float(np.log10((FQ['t31'] / FQ['t3']).max())))
+                    d['CSN'] = {}
+                    for th in thl:
+                        nu = mu ** th; fn = K1M[nu][0] * 4; C10v = C10n_E[nu]
+                        d['CSN'][th] = (fx * np.maximum(C1rx_, fn * C1rx_ + k2), fx * np.maximum.reduce([CP00v, C10v, fn * np.maximum(C00mx, C10v)]))
+                        if PON:
+                            d.setdefault('CSNt', {})[th] = np.array([math.log(4 * nu ** -2 * (fx * np.maximum(t_ * C1rx_, t_ * fn * C1rx_ + k2)).max()) for t_ in TLEV])
+                else:
+                    fct = k1m[mP] * SQ(2 * Mm(mP)); fN = k1m[N - 4] * SQ(2 * Mm(N - 4)); fNu = k1j[N - 4] * SQ(2 * Mm(N - 4))
+                    d['CP'] = fx * np.maximum.reduce([CP0v, C1, fct * np.maximum(CSx, C1)])
+                    d['CPr'] = fx * np.maximum(C1rx_, fct * C1rx_ + k2); d['CPr_ab'] = (fx, C1rx_, fct * C1rx_)
+                    d['CP0'] = fx * np.maximum.reduce([CP00v, C10m, fct * np.maximum(C00mx, C10m)])
+                    d['CsW'] = fx * np.maximum.reduce([CP0v, C1, fN * np.maximum(CSx, C1)])
+                    d['CsrW'] = fx * np.maximum(C1rx_, fN * C1rx_ + k2)
+                    if PON:
+                        if FAM:                                                       # lem:tl5-hfp-low: M_p^(m) in the parts with E_g
+                            MpS = lambda m_: np.sqrt(sum((RF_MPCS * (CShm if b_ == 0 else CSfm)) ** 2 for b_ in range(m_ + 2)))     # C_S part (h at b = 0)
+                            MpC = lambda m_: np.sqrt(sum((RF_MPC1 * C1W[(mu, x, 7 ** b_)]) ** 2 for b_ in range(m_ + 2)))              # C_1 part
+                            Mp = lambda m_: np.sqrt(MpS(m_) ** 2 + MpC(m_) ** 2)
+                            C1e = S_C1E * C1
+                            k1core = KSK * (1 + math.sqrt(mu) * DZP) + math.sqrt(mu) * RS          # k_1 without its coupling part
+                            cpl = lambda m_: (k1m[m_] - k1core) * Mp(m_)                            # (1 - s_1^v)^-1 alpha_A^(m,mu) M_p^(m)
+                            if N17:                                                                 # G0s: def:tl5-hfn-constants (P-GRD17)
+                                kG6 = np.sqrt(1 / nX ** 2 + 6 / q['lamM']); omg6 = kG6 / (SQ(7) * Krec)
+                                C1kl6 = C1W[(mu, x, 7)].copy(); wpk6 = np.ones_like(omg6)
+                                for w_ in OMG:                                                      # the smallest grid omega >= omega(p)
+                                    m_ = omg6 <= w_ * (1 + 1e-12); C1kl6 = np.where(m_, C1W2[(mu, x, ('w', w_))], C1kl6); wpk6 = np.where(m_, w_, wpk6)
+                                C1kB = Krec * C1kl6                                                 # C_1^k(Gamma B), lem:tl5-hfn-fam
+                                z1k6 = 3 * np.sqrt(ZT ** 2 / nX ** 2 + 6 * DZ1 ** 2 / q['lamM']); z2k6 = 2 * DZ2 * kG6
+                                krn = lambda CSb_: S_KS * KS * (S_C1K * C1kB + z1k6 * math.sqrt(mu) * C1e + z2k6 * mu * CSb_) + mu * RS * CSb_
+                                krn_h, krn_f = krn(CShm), krn(CSfm)                                 # B = empty (C_S^h), |B| >= 1 (C_S^f)
+                                if T_SPLIT:                                                         # G0t: P-GRD18 at p, N >= 6 (eq:tl5-hfr-low)
+                                    krnk_ = np.maximum(krn_h, krn_f)
+                                    r18 = usplit(mu, x, C1e, CShm, CSfm, keep=(S_DG is not None and XGD is not None and abs(x - XGD) < 1e-12))
+                                    krn_h, krn_f = r18['eh'], r18['ef']
+                                    u18rec(mu, x, r18, krnk_, d)
+                                    if 'n18' in d:
+                                        d['n18'].update(cpl1=bc8(cpl(mP)), cpl2=bc8(cpl(N - 4)), Mn2k=bc8(krnk_ + cpl(N - 4)))
+                                Mn = lambda m_: (np.maximum(krn_h, krn_f) if m_ >= 1 else krn_h) + cpl(m_)
+                                ent1, ent2 = Mn(mP), Mn(N - 4)
+                            else:
+                                ent1, ent2 = k1m[mP] * Mp(mP), k1m[N - 4] * Mp(N - 4)
+                            d['CP'] = fx * np.maximum.reduce([CP0v, C1e, ent1])
+                            d['CsW'] = fx * np.maximum.reduce([CP0v, C1e, ent2])
+                            d['ent'] = (CP0v, C1e, ent2)                                            # the entries of s_*'s term (m = N - 4)
+                            d['ent1'] = (CP0v, C1e, ent1)                                           # the entries of C_P^v (m = m_P)
+                            if N17:
+                                try:                                                                # G0s: the round-17 diagnostics at this x
+                                    bs_ = np.broadcast(CP0v, C1e, ent1, ent2, Krec, C1kl6).shape
+                                    B_ = lambda a_: np.broadcast_to(a_, bs_).ravel()
+                                    for m_, nm_ in ((mP, 'm1'), (N - 4, 'm2')):
+                                        new_ = B_(Mn(m_)); old_ = B_(k1m[m_] * Mp(m_))
+                                        PATT.setdefault(mu, {}).setdefault('n17', {}).setdefault('%g' % x, {})[nm_] = dict(
+                                            Mn_over_kMp_sup=float(np.log10(new_.max() / old_.max())), Mn_over_kMp_med=float(np.median(np.log10(new_ / old_))),
+                                            Mn_over_kMp_max=float(np.max(new_ / old_)), krn_over_k1core_Mp_max=float(np.max((new_ - B_(cpl(m_))) / B_(k1core * Mp(m_)))),
+                                            coup_share_at_sup=float(B_(cpl(m_))[int(np.argmax(new_))] / new_.max()))
+                                    PATT[mu]['n17']['%g' % x]['C1k_over_KC1l_sup'] = float(np.log10(B_(C1kB).max() / B_(Krec * C1W[(mu, x, 7)]).max()))
+                                    PATT[mu]['n17']['%g' % x]['C1k_over_KC1l_med'] = float(np.median(np.log10(B_(C1kl6) / B_(C1W[(mu, x, 7)]))))
+                                    PATT[mu]['n17']['%g' % x]['h_lead_frac'] = float((B_(krn_h) >= B_(krn_f)).mean())
+                                except Exception as e_:
+                                    PATT.setdefault(mu, {})['n17_err'] = repr(e_)
+                                if S_DG is not None and abs(x - S_DG[2]) < 1e-12:
+                                    d['n17'] = dict(CP0=CP0v, C1=C1e, kMp1=k1m[mP] * Mp(mP), kMp2=k1m[N - 4] * Mp(N - 4), Mn1=ent1, Mn2=ent2,
+                                                    krn_h=krn_h, krn_f=krn_f, cpl1=cpl(mP), cpl2=cpl(N - 4), k1_1=k1m[mP], k1_2=k1m[N - 4], k1core=k1core,
+                                                    KSKr=KS * Krec, Krec=Krec, kG=kG6, omg=omg6, wpk=wpk6, C1kB=C1kB, KC1l=Krec * C1W[(mu, x, 7)], C1l=C1W[(mu, x, 7)],
+                                                    tC1k=S_KS * KS * S_C1K * C1kB, tz1=S_KS * KS * z1k6 * math.sqrt(mu) * C1e,
+                                                    tz2h=S_KS * KS * z2k6 * mu * CShm, tz2f=S_KS * KS * z2k6 * mu * CSfm, tRSh=mu * RS * CShm, tRSf=mu * RS * CSfm,
+                                                    Mp1=Mp(mP), Mp2=Mp(N - 4), MpC2=MpC(N - 4), MpS2=MpS(N - 4), CSh=CShm, CSf=CSfm, z1k=z1k6, z2k=z2k6)
+                        d['CSNt6'] = np.array([math.log(4 * mu ** (-N / 2) * (fx * np.maximum(t_ * C1rx_, t_ * fN * C1rx_ + k2)).max()) for t_ in TLEV])
+                        if x == XD:
+                            _ld6 = np.argmax(np.stack(np.broadcast_arrays(CP0v, C1, d['ent1'][2] if FAM else fct * np.maximum(CSx, C1))), axis=0)
+                            PATT[mu] = dict(PATT.get(mu, {}), CP=float(np.log10(d['CP'].max())), CsW=float(np.log10(d['CsW'].max())), FR=FR, q=[(s_, QY[(mu, s_)]) for s_ in YS],
+                                            lead_frac=[float((_ld6 == i_).mean()) for i_ in range(3)], CP_over_2CS=float(np.log10(d['CP'].max() / CP0v.max())),
+                                            C1_over_2CS=float(np.log10(C1.max() / CP0v.max())), CP_over_gCSl=float(np.log10(d['CP'].max() / (G1X * CSx).max())),
+                                            Mp1_over_C1=float(np.log10((Mp(mP) / C1).max())) if FAM else None, Mp2_over_C1=float(np.log10((Mp(N - 4) / C1).max())) if FAM else None,
+                                            old1=float(np.log10(SQ(2 * Mm(mP)))), old2=float(np.log10(SQ(2 * Mm(N - 4)))),
+                                            split_frac_1=SPF.get((mu, XD, 1)), k1p=float(K1M[mu][N - 1].max()))
+                            if FAM:
+                                try:                                                     # G0r: M_p split into its C_1 and C_S parts
+                                    for m_, nm_ in ((N - 4, 'Mp2'), (mP, 'Mp1')):
+                                        Mt_ = np.broadcast_to(k1m[m_] * Mp(m_), CP0v.shape); ip_ = int(np.argmax(Mt_))
+                                        MC_ = np.broadcast_to(MpC(m_), CP0v.shape); MS_ = np.broadcast_to(MpS(m_), CP0v.shape); MM_ = np.broadcast_to(Mp(m_), CP0v.shape)
+                                        PATT[mu][nm_ + '_split'] = dict(C1share_at_sup=float(MC_[ip_] ** 2 / MM_[ip_] ** 2), CSshare_at_sup=float(MS_[ip_] ** 2 / MM_[ip_] ** 2),
+                                                                        C1_over_M_sup=float(np.log10(MC_.max() / MM_.max())), CS_over_M_sup=float(np.log10(MS_.max() / MM_.max())),
+                                                                        C1share_med=float(np.median(MC_ ** 2 / MM_ ** 2)), C1lead_frac=float((MC_ >= MS_).mean()),
+                                                                        kM_over_CP0=float(np.log10(Mt_.max() / CP0v.max())), kM_over_C1=float(np.log10(Mt_.max() / np.max(C1))))
+                                except Exception as e_:
+                                    PATT[mu]['Mp_split_err'] = repr(e_)
+                        if FAM and x in XDG6:
+                            try:                                                         # G0r additions (2): alpha_A in k_1, C_1({ZB}) against M_p^(2)
+                                a2_ = {}
+                                for m_, nm_, arr_ in ((mP, 'CP', d['CP']), (N - 4, 'CsW', d['CsW'])):
+                                    ip_ = int(np.argmax(np.broadcast_to(arr_, CP0v.shape)))
+                                    k1_ = np.broadcast_to(k1m[m_], CP0v.shape); al_ = k1_ - np.broadcast_to(KSK * (1 + math.sqrt(mu) * DZP) + math.sqrt(mu) * RS, CP0v.shape)
+                                    M2_ = np.broadcast_to(Mp(N - 4), CP0v.shape); C7_ = np.broadcast_to(C1W[(mu, x, 7)], CP0v.shape)
+                                    lead_ = int(np.argmax([float(np.broadcast_to(CP0v, CP0v.shape)[ip_]), float(np.broadcast_to(C1, CP0v.shape)[ip_]), float((k1_ * np.broadcast_to(Mp(m_), CP0v.shape))[ip_])]))
+                                    a2_[nm_] = dict(m=m_, alpha_share=float(al_[ip_] / k1_[ip_]), k1=float(k1_[ip_]), alpha_share_med=float(np.median(al_ / k1_)),
+                                                    C1ZB_over_Mp2=float(np.log10(C7_[ip_] / M2_[ip_])), C1ZB_over_Mp2_sup=float(np.log10(C7_.max() / M2_.max())),
+                                                    C1ZB_over_C1=float(np.log10(C7_[ip_] / np.broadcast_to(C1, CP0v.shape)[ip_])), lead=lead_,
+                                                    Mp_m_over_Mp2=float(np.log10(np.broadcast_to(Mp(m_), CP0v.shape)[ip_] / M2_[ip_])))
+                                A2D.setdefault(mu, {})['%g' % x] = a2_
+                            except Exception as e_:
+                                A2D.setdefault(mu, {})['err'] = repr(e_)
+                    d['CsW0'] = fx * np.maximum.reduce([CP00v, C10m, fN * np.maximum(C00mx, C10m)])
+                    d['Csru'] = fx * np.maximum(C1rx_, fNu * C1rx_ + k2)
+                    d['Cs0u'] = fx * np.maximum.reduce([CP00v, C10g_E, fNu * np.maximum(C00mx, C10g_E)])
+                d['kA'] = (k1mu + 2 * x * (R22[mu] if os.environ.get('P22T2', '0') == '1' else 1.0)) / (1 - x * (R22[mu] if os.environ.get('P22T2', '0') == '1' else 1.0))
+                XC[x] = d
+            if mu in PATT and RFS is not None and mu in RFS:
+                PATT[mu]['rf'] = RFS[mu]['info']
+            if mu in PATT and mu in A2D:
+                PATT[mu]['a2'] = A2D[mu]
+            if N == 4:
+                Y1pp = np.pi * np.sqrt(98 * FQ['v6']); Y2 = np.sqrt(FQ['t2']); Y2pp = np.pi * np.sqrt(686 * FQ['v4'])
+                wS = Om_t * mt * kk2t; wR = Om_t * mt * np.sqrt(kk2t); wE = Om_t * mt
+            # per sb: the x-dependent arrays; per (sb, theta): the scalars
+            PRE = []
+            for sb in SBLIST:
+                g1 = 1 + 2 * sb
+                RFP = {}
+                kB = np.maximum(zfr, g1) * float(os.environ.get('G0V_KBS', '1'))
+                Bm = C2.Nat(Lk, LR, sb, mu)
+                csm = [C2.c2(n, Bm) + sb * C2.c3(n, Bm) for n in range(N + 1)]
+                if RHON:
+                    crho = lambda B_: [CG.S(n, 4, [B_.lm, None, B_.lm, None]) - 1 + sb * (CG.S(n, 6, [B_.bg, None, B_.lm, None, B_.lm, None]) - C2.G0C) for n in range(N + 1)]
+                    crm = crho(Bm)
+                    gxr = np.sqrt(sum(sum(mu ** ((j - jj) / 2) * qq[j][jj] * 7 ** (jj / 2) * (crm[jj] + 1) for jj in range(j + 1)) ** 2 for j in range(N + 1)))
+                    THPl = {}
+                    row.setdefault('crho', {}).setdefault('%d' % N, {})['%g|%g' % (mu, sb)] = [float(np.median(c_)) for c_ in crm]
+                    if RF_ROUTE and N >= 6:                                      # G0r: route (r): S_0[mu^-1.5 g k2 C_P^0], S_0[mu^-1.5 g k2 C_(P,0)^0]
+                        RFP = dict(RFR=Snorm(mu ** -1.5 * gxr * k2 * CP0v, one2), RFE=Snorm(mu ** -1.5 * gxr * k2 * CP00v, one2), CP00sup=float(CP00v.max()),
+                                   CP0sup=float(CP0v.max()))
+                row.setdefault('csm', {}).setdefault('%d' % N, {})['%g|%g' % (mu, sb)] = [[float(np.min(c_)), float(np.median(c_)), float(np.max(c_))] for c_ in csm]
+                GJ = {'': np.sqrt(sum(sum(mu ** ((j - jj) / 2) * qq[j][jj] * 7 ** (jj / 2) * (csm[jj] + 1) for jj in range(j + 1)) ** 2 for j in range(N + 1)))}
+                if 'c9' in HYPS:
+                    GJ['c9'] = np.sqrt(sum(sum(mu ** ((j - jj) / 2) * qq[j][jj] * 7 ** (jj / 2) * (9 * 2 ** jj + 1) for jj in range(j + 1)) ** 2 for j in range(N + 1)))
+                if 'cfl' in HYPS:                                              # the reachable floor of c^nat: its b = 0 terms alone (Lambda = 0)
+                    B0_ = C2.Nat([0 * x_ for x_ in Lk], [0 * x_ for x_ in LR], sb, mu)
+                    cs0 = [C2.c2(n, B0_) + sb * C2.c3(n, B0_) for n in range(N + 1)]
+                    GJ['cfl'] = np.sqrt(sum(sum(mu ** ((j - jj) / 2) * qq[j][jj] * 7 ** (jj / 2) * (cs0[jj] + 1) for jj in range(j + 1)) ** 2 for j in range(N + 1)))
+                if 'nw' in HYPS:
+                    GJ['nw'] = np.sqrt(sum(sum(mu ** ((j - jj) / 2) * qq[j][jj] * (csm[jj] + 1) for jj in range(j + 1)) ** 2 for j in range(N + 1)))
+                if N == 4:
+                    cMq1 = 480 + 96 * g1 * (SQ(5) + 0.25 + SQ(5)) * sb; cMq2 = 4 + 4 * g1 * sb * (2 + g1 * sb)
+                if DWS:
+                    Bm7 = C2.Nat(Lk, LR, sb, 7 * mu)
+                    cD = [16 * sum(m_ * Bm.lh(c_[0]) * Bm.lh(c_[1]) for c_, m_ in CG.comps(n, 4)) for n in range(N + 1)]
+                    cD7 = [16 * sum(m_ * Bm7.lh(c_[0]) * Bm7.lh(c_[1]) * 7 ** (min(c_[2], c_[3]) / 2) * (0 if (N == 4 and c_ == (0, 0, 2, 2)) else 1)
+                                    for c_, m_ in CG.comps(n, 4)) for n in range(N + 1)]
+                    aD = [sum(mu ** ((j - jj) / 2) * qq[j][jj] * cD7[jj] for jj in range(j + 1)) for j in range(N + 1)]
+                    bDw = {'': [sum(mu ** ((j - jj) / 2) * qq[j][jj] * 7 ** (jj / 2) * (csm[jj] - cD[jj] + 1) for jj in range(j + 1)) for j in range(N + 1)],
+                           'nw': [sum(mu ** ((j - jj) / 2) * qq[j][jj] * (csm[jj] - cD[jj] + 1) for jj in range(j + 1)) for j in range(N + 1)]}
+                    row.setdefault('cD', {}).setdefault('%d' % N, {})['%g|%g' % (mu, sb)] = dict(
+                        cD=[float(np.median(c_)) for c_ in cD], cD7=[float(np.median(c_)) for c_ in cD7], csm=[float(np.median(c_)) for c_ in csm])
+                THP = {}
+                for th in thl:
+                    if N == 4:
+                        nu = mu ** th
+                        Bn_ = C2.Nat(Lk, LR, sb, nu)
+                        csn = [C2.c2(n, Bn_) + sb * C2.c3(n, Bn_) for n in range(N + 1)]
+                        k3n_ = 1.6 * np.max(np.array([csn[j] + sum(nu ** ((j - jj) / 2) * bl[j][jj] * (csn[jj] + 1) for jj in range(j)) for j in range(N)]), axis=0)
+                        gRq_ = nu ** -0.5 * np.sqrt(sum(sum(mu ** ((j - th * jj) / 2) * qq[j][jj] * 7 ** (jj / 2) * (csn[jj] + 1) for jj in range(j + 1)) ** 2 for j in range(N + 1)))
+                        THP[th] = (k3n_, gRq_)
+                        if RHON:
+                            crn = crho(Bn_)
+                            THPl[th] = nu ** -0.5 * np.sqrt(sum(sum(mu ** ((j - th * jj) / 2) * qq[j][jj] * 7 ** (jj / 2) * (crn[jj] + 1) for jj in range(j + 1)) ** 2 for j in range(N + 1)))
+                    elif th == 0.0:
+                        B1 = C2.Nat(Lk, LR, sb, 1.0)
+                        cs1 = [C2.c2(n, B1) + sb * C2.c3(n, B1) for n in range(N + 1)]
+                        k3n_ = 1.6 * np.max(np.array([cs1[j] + sum(bl[j][jj] * (cs1[jj] + 1) for jj in range(j)) for j in range(N)]), axis=0)
+                        gR_ = np.sqrt(sum(mu ** j * sum(qq[j][jj] * 7 ** (jj / 2) * (cs1[jj] + 1) for jj in range(j + 1)) ** 2 for j in range(N + 1)))
+                        THP[th] = (k3n_, gR_)
+                    else:
+                        k3n_ = 1.6 * np.max(np.array([csm[j] + sum(mu ** ((j - jj) / 2) * bl[j][jj] * (csm[jj] + 1) for jj in range(j)) for j in range(N)]), axis=0)
+                        THP[th] = (k3n_, None)
+                for gk, gx in GJ.items():
+                    XA = {}
+                    if DWS:
+                        bD = bDw.get(gk, bDw[''])
+                        KDf = lambda Cp, Kk: np.sqrt(sum((aD[j] * Cp + bD[j] * Kk) ** 2 for j in range(N + 1)))    # K^D (def:tl5-hfd-constants)
+                        KDr = np.sqrt(sum((aD[j] + bD[j] * kB) ** 2 for j in range(N + 1)))                  # K^D_rho / C_(P,rho)
+                    for x in XL:
+                        dd = XC[x]
+                        KK = np.maximum(CP0v * dd['kA'], dd['CP'] * kB); KKr = dd['CPr'] * kB; KK0 = np.maximum(CP00v * dd['kA'], dd['CP0'] * kB)
+                        if DWS:
+                            KD = KDf(dd['CP'], KK); KD0 = KDf(dd['CP0'], KK0)
+                            e = dict(ao=f0 * dd['CP'] + f2o * KD, ai=f1 * dd['CP'] + f2i * KD, aoL=f0 * dd['CP'], aiL=f1 * dd['CP'], aoP=f2o * KD, aiP=f2i * KD,
+                                     KKlead=float((CP0v * dd['kA'] >= dd['CP'] * kB).mean()),
+                                     Rrho=mu ** -1.5 * integ((f0 + f2o * KDr) * dd['CPr'], (f1 + f2i * KDr) * dd['CPr']),
+                                     R0=mu ** -1.5 * integ(f0 * dd['CP0'] + f2o * KD0, f1 * dd['CP0'] + f2i * KD0))
+                            if x == XD and gk == '' and mu in PATT:
+                                PATT[mu].setdefault('KD_over_gK', {})['%g' % sb] = float(np.log10(KD.max() / (gx * KK).max()))
+                        else:
+                            e = dict(ao=f0 * dd['CP'] + f2o * gx * KK, ai=f1 * dd['CP'] + f2i * gx * KK,
+                                     Rrho=mu ** -1.5 * integ(f0 * dd['CPr'] + f2o * gx * KKr, f1 * dd['CPr'] + f2i * gx * KKr),
+                                     R0=mu ** -1.5 * integ(f0 * dd['CP0'] + f2o * gx * KK0, f1 * dd['CP0'] + f2i * gx * KK0))
+                        if N == 4:
+                            e['SMint'] = wS * (cMq1 * dd['X1'] * dd['Y1'] + cMq2 * dd['X2'] * Y2)
+                            e['RMRi'] = wR * (cMq1 * dd['X1'] * dd['Y1p'] + cMq2 * dd['X2p'] * Y2)
+                            e['RM0i'] = wR * (cMq1 * dd['X1'] * Y1pp + cMq2 * dd['X2'] * Y2pp)
+                            e['EMi'] = wE * cMq2 * dd['X2p'] * Y2pp
+                            if UON:
+                                e['SMu'] = (wS * cMq1 * dd['X1u'] * dd['Y1u'], wS * cMq2 * dd['X2u'] * Y2)            # x q_3, x q_4
+                                e['RMRu'] = (wR * cMq1 * dd['X1u'] * dd['Y1pu'], wR * cMq2 * dd['X2pu'] * Y2)        # x q_3 (mu/nu)^1.5, x q_4 T (mu/nu)^2
+                                e['RM0u'] = (wR * cMq1 * dd['X1u'] * Y1pp, wR * cMq2 * dd['X2u'] * Y2pp)            # x mu^1.5 q_3, x mu^1.5 q_4
+                                e['EMu'] = wE * cMq2 * dd['X2pu'] * Y2pp                                             # x q_4 T (mu/nu)^2 mu^1.5
+                        if PON:
+                            fx_, a_, b_ = dd['CPr_ab']
+                            Ao = f0 + f2o * (KDr if DWS else gx * kB); Ai = f1 + f2i * (KDr if DWS else gx * kB)
+                            rt_ = []
+                            for t_ in TLEV:
+                                Cr_ = fx_ * np.maximum(t_ * a_, t_ * b_ + k2)
+                                rt_.append(mu ** -1.5 * integ(Ao * Cr_, Ai * Cr_))
+                            e['Rrho'] = np.array(rt_)                                   # C_(P,rho)^p per level of t = q_3 T(y)
+                        XA[x] = e
+                    for th in thl:
+                        k3n, gaux = THP[th]
+                        if N == 4:
+                            nu = mu ** th
+                            conv_r = Snorm(0.25 * np.minimum(gaux, mu ** -0.5 * gx) * k2, one2)
+                            if RHON:
+                                conv_r = Snorm(0.25 * np.minimum(THPl[th], mu ** -0.5 * gxr) * k2, one2)
+                            lrs = {x: math.log(4 * nu ** -2 * XC[x]['CSN'][th][0].max()) for x in XL}; les = {x: math.log(4 * nu ** -2 * XC[x]['CSN'][th][1].max()) for x in XL}
+                        elif th == 0.0:
+                            conv_r = Snorm(0.25 * gaux * k2, one2)
+                            lrs = {x: math.log(4 * XC[x]['Csru'].max()) for x in XL}; les = {x: math.log(4 * XC[x]['Cs0u'].max()) for x in XL}
+                        else:
+                            conv_r = Snorm(0.25 * mu ** -0.5 * (gxr if RHON else gx) * k2, one2)
+                            lrs = {x: math.log(4 * mu ** (-N / 2) * XC[x]['CsrW'].max()) for x in XL}; les = {x: math.log(4 * mu ** (-N / 2) * XC[x]['CsW0'].max()) for x in XL}
+                        if PON:
+                            lrs = {x: (XC[x]['CSNt'][th] if N == 4 else XC[x]['CSNt6']) for x in XL}
+                        s0 = (1 / (2 * S_K3S * k3n.max())) if os.environ.get('G0W_SBF', '0') == '1' else min(sb, 1 / (2 * S_K3S * k3n.max()))
+                        PRE.append(dict(sb=sb, gk=gk, th=th, XA=XA, conv_r=conv_r, s0=s0, lrs=lrs, les=les, k3=float(k3n.max()), nu=mu ** th, **RFP))
+            for (t1, t2) in PAIRS:
+                a_o, a_i = RATES[(t1, t2)]
+                Phio = np.concatenate([[0], np.cumsum(0.5 * (a_o[1:] + a_o[:-1]) * np.diff(uu))])
+                Phii = np.concatenate([[0], np.cumsum(0.5 * (a_i[1:] + a_i[:-1]) * np.diff(vv))])
+                phi = Phio[:, None] + Phii[None, :]
+                lef = (phi / 2)[:, :, None]; ephi_t = phi[:, -1] / 2
+                FO_ = lambda L3_: (L3_ + lef).max(axis=(1, 2)); FI_ = lambda L3_: (L3_ + lef).max(axis=(0, 2))
+                if RIG_TILT:                                                    # RIG-S1: D^kappa, phi(tau1, tau2), tilted faces
+                    lef, FO_, FI_, _ins, _tt, _FF = RIO.tilt(uu, vv, a_o, a_i, ust, vv[-1], KAP, KAP, sh)
+                LSUP = {x: (np.log(XC[x]['CsW']).reshape(sh) - N / 2 * math.log(mu) + lef).max() for x in XL}
+                if mu in PATT:
+                    try:                                                             # G0s: which entry leads s_*'s supremum, by how much
+                        sl_ = {}
+                        for x_ in XL:
+                            en_ = XC[x_].get('ent')
+                            if en_ is None: continue
+                            fxl_ = math.log(1 / (1 - x_)) - N / 2 * math.log(mu)
+                            if '_lent' not in XC[x_]:
+                                XC[x_]['_lent'] = [np.log(np.broadcast_to(a_, np.broadcast(*en_).shape)).reshape(sh) for a_ in en_]
+                            ls_ = [float(((la_ + lef).max() + fxl_) / math.log(10)) for la_ in XC[x_]['_lent']]
+                            o_ = sorted(range(len(ls_)), key=lambda i_: -ls_[i_])
+                            sl_['%g' % x_] = [o_[0], ls_[o_[0]] - ls_[o_[1]]] + ls_
+                        PATT[mu].setdefault('ssup', {})['%g|%g' % (t1, t2)] = sl_
+                    except Exception as e_:
+                        PATT[mu]['ssup_err'] = repr(e_)
+                if S_DG is not None and T_SPLIT and abs(t1 - S_DG[0]) < 1e-12 and abs(t2 - S_DG[1]) < 1e-12 and 'n18' in XC.get(XGD, {}):
+                    try:                                                                 # G0t: the P-GRD18 diagnostic at (pair, x)
+                        G8 = XC[XGD]['n18']; en8 = [bc8(a_) for a_ in XC[XGD]['ent']]
+                        L8 = lambda a_: np.log(bc8(a_)).reshape(sh) + lef
+                        U8 = lambda a_: int(np.ravel_multi_index(np.unravel_index(int(np.nanargmax(a_)), sh), sh))
+                        ipop = U8(L8(np.maximum.reduce(en8))); ipent = U8(L8(en8[2])); ipk = U8(L8(np.maximum.reduce(en8[:2] + [G8['entk']]))) if N == 4 else None
+                        out8 = dict(x=XGD, pair=[t1, t2], mu=mu, UGR=UGR, pts={})
+                        def at8(ip_):
+                            g_ = lambda k_: float(G8[k_][ip_])
+                            iw1_ = int(np.searchsorted(OMGA, OM1[ip_] / (1 + 1e-12), side='left')); w1_ = OMGA[iw1_] if iw1_ < len(OMGA) else 1.0
+                            iws_ = int(np.searchsorted(OMGA, g_('om') / (1 + 1e-12), side='left')); ws_ = OMGA[iws_] if iws_ < len(OMGA) else 1.0
+                            Cw_ = lambda w_: float(bc8(C1W2[(mu, XGD, ('w', w_))] if w_ < 1 else C1W[(mu, XGD, 7)])[ip_])
+                            kinds_ = {}
+                            for nm_, w_ in (('old', w1_), ('new', ws_)):
+                                try:
+                                    e2_ = math.log(float(bc8(C1W2[(mu, XGD, ('e2', w_))])[ip_]) / Cw_(w_)) / math.log(0.99)
+                                    e3_ = math.log(float(bc8(C1W2[(mu, XGD, ('e3', w_))])[ip_]) / Cw_(w_)) / math.log(0.99)
+                                    kinds_[nm_] = dict(w=w_, share1=1 - e2_ - e3_, share2=e2_, share3=e3_)
+                                except Exception as e_:
+                                    kinds_[nm_] = repr(e_)
+                            sq_ = math.sqrt(mu); hl_ = bool(G8['eh'][ip_] >= G8['ef'][ip_]); CSb_ = g_('CSh') if hl_ else g_('CSf')
+                            parts_ = dict(C1u=S_KS * S_C1K * g_('K') * g_('G'), z1=S_KS * g_('z1') * sq_ * g_('C1v'), z2=S_KS * g_('z2') * mu * CSb_, RS=mu * float(bc8(RS)[ip_]) * CSb_)
+                            if N >= 6: parts_['cpl'] = g_('cpl2')
+                            tot_ = sum(parts_.values()); prof_ = None
+                            if 'ALL' in G8:
+                                col_ = G8['ALL'][:, ip_]; i1_ = UGR.index(1.0) if 1.0 in UGR else None
+                                prof_ = {'%.4g' % u_: (float(math.log10(col_[k_] / col_[i1_])) if (i1_ is not None and np.isfinite(col_[k_])) else None) for k_, u_ in enumerate(UGR)}
+                            r_ = dict(Tinv=float(1 / nXb[ip_]), lmh=float(1 / math.sqrt(lMb[ip_])), t=float(nXb[ip_] / math.sqrt(lMb[ip_])), T_leads=bool(1 / nXb[ip_] >= 1 / math.sqrt(lMb[ip_])),
+                                      KRR_over_KS=float(KRRb[ip_] / KSKb[ip_]), ups=g_('ups'), K_over_KS=float(g_('K') / KSKb[ip_]), kG_over_KSkG=float(g_('kG') / (KS * kG1b[ip_])),
+                                      om=g_('om'), om1=float(OM1[ip_]), wgrid=ws_, w1grid=w1_, C1u_over_kC1k=float(g_('K') * g_('G') / (KSKb[ip_] * Cw_(w1_))),
+                                      G_over_Gold=float(g_('G') / Cw_(w1_)), obj_over_k=float(g_('obj') / G8['entk'][ip_]), h_leads=hl_, kinds=kinds_,
+                                      parts_share={k_: v_ / tot_ for k_, v_ in parts_.items()}, profile=prof_,
+                                      entries=[float(a_[ip_]) for a_ in en8], entk=float(G8['entk'][ip_]))
+                            if N >= 6: r_['Mn2_over_Mn2k'] = float(math.log10(en8[2][ip_] / G8['Mn2k'][ip_]))
+                            if N == 4: r_.update(krecr_over_k=float(G8['krecr'][ip_] / G8['krecr_k'][ip_]), krec0_over_k=float(G8['krec0'][ip_] / G8['krec0_k'][ip_]))
+                            try:
+                                r_['face_C1u'] = fdiag(mu, XGD, ('w', ws_) if ws_ < 1 else 7, ip_)
+                                r_['face_C1'] = fdiag(mu, XGD, 1, ip_)
+                            except Exception as e_:
+                                r_['face_err'] = repr(e_)
+                            r_.update(ip=int(ip_), c1n={'%d' % n_: float(bc8(C1W[(mu, XGD, n_)])[ip_]) for n_ in NW}, cp0=float(bc8(CP0v)[ip_]),
+                                      CSh_at=g_('CSh'), CSf_at=g_('CSf'), G_at=g_('G'), K_at=g_('K'), C1u_at=g_('K') * g_('G'))
+                            return r_
+                        out8['pts']['op'] = at8(ipop); out8['pts']['entsup'] = at8(ipent)
+                        if ipk is not None: out8['pts']['op_k'] = at8(ipk)
+                        out8['wsup'] = dict(new=[float(L8(a_).max() / math.log(10)) for a_ in en8], entk=float(L8(G8['entk']).max() / math.log(10)),
+                                            lead=int(np.argmax([float(L8(a_).max()) for a_ in en8])))
+                        fam8 = {}
+                        for n_ in NW:                                                    # at the point holding the (unweighted) sup of each C_1(W)
+                            try:
+                                ipn_ = int(np.argmax(bc8(C1W[(mu, XGD, n_)])))
+                                fam8['%d' % n_] = dict(C1_sup=float(np.log10(bc8(C1W[(mu, XGD, n_)]).max())), face=fdiag(mu, XGD, n_, ipn_),
+                                                       at_op=fdiag(mu, XGD, n_, ipop))
+                            except Exception as e_:
+                                fam8['%d' % n_] = repr(e_)
+                        out8['fam'] = fam8
+                        PATT[mu]['dg18'] = out8
+                        try:                                                             # G0u: the arrays at the dg pair and x
+                            arr_ = dict(lef=np.broadcast_to(lef, sh).ravel(), fxl=np.array([math.log(1 / (1 - XGD)) - N / 2 * math.log(mu)]), x=np.array([XGD]), mu=np.array([mu]),
+                                        pair=np.array([t1, t2]), CP0=bc8(CP0v), entk=bc8(G8['entk']), ip=np.array([ipop, ipent]))
+                            for k_, a_ in enumerate(en8): arr_['ent%d' % k_] = a_
+                            for n_ in NW: arr_['C1_%d' % n_] = bc8(C1W[(mu, XGD, n_)])
+                            for k_ in ('G', 'K', 'ups', 'obj', 'eh', 'ef', 'CSh', 'CSf', 'C1v', 'z1', 'z2', 'om', 'kG'): arr_[k_] = bc8(G8[k_])
+                            np.savez_compressed('dgU_s%d_%d_%.2f%s_%g.npz' % (SEED, N, ust, os.environ.get('G0H_TAG', ''), mu), **arr_)
+                        except Exception as e_:
+                            PATT[mu]['dgU_err'] = repr(e_)
+                    except Exception as e_:
+                        import traceback
+                        PATT[mu]['dg18_err'] = traceback.format_exc()
+                if S_DG is not None and abs(t1 - S_DG[0]) < 1e-12 and abs(t2 - S_DG[1]) < 1e-12:
+                    xg_ = min(XL, key=lambda x_: abs(x_ - S_DG[2]))
+                    G_ = XC[xg_].get('n17')
+                    if G_ is not None:
+                        try:                                                         # G0s: the full round-17 diagnostic at (pair, x)
+                            bs_ = np.broadcast(G_['CP0'], G_['Mn2'], G_['C1kB'], G_['Krec'], G_['kMp2']).shape
+                            A_ = {k_: np.broadcast_to(v_, bs_).reshape(sh) for k_, v_ in G_.items()}
+                            L_ = lambda a_: np.log(a_) + lef
+                            out_ = dict(x=xg_, pair=[t1, t2], mu=mu)
+                            for m_, Mn_, kM_, cp_, k1_, Mp_ in (('m2', 'Mn2', 'kMp2', 'cpl2', 'k1_2', 'Mp2'), ('m1', 'Mn1', 'kMp1', 'cpl1', 'k1_1', 'Mp1')):
+                                Wn_ = L_(A_[Mn_]); Wo_ = L_(A_[kM_]); ipn = np.unravel_index(np.argmax(Wn_), sh); ipo = np.unravel_index(np.argmax(Wo_), sh)
+                                Tn_ = L_(np.maximum.reduce([A_['CP0'], A_['C1'], A_[Mn_]])); ipt = np.unravel_index(np.argmax(Tn_), sh)
+                                at_ = lambda k_, ip_: float(A_[k_][ip_])
+                                hlead_ = bool(A_['krn_h'][ipn] >= A_['krn_f'][ipn])
+                                kr_ = 'h' if hlead_ else 'f'
+                                parts_ = dict(C1k=at_('tC1k', ipn), z1=at_('tz1', ipn), z2=at_('tz2' + kr_, ipn), RS=at_('tRS' + kr_, ipn), cpl=at_(cp_, ipn))
+                                tot_ = sum(parts_.values())
+                                out_[m_] = dict(
+                                    Mn_over_kMp_wsup=float((Wn_.max() - Wo_.max()) / math.log(10)),           # the theta-weighted suprema
+                                    Mn_over_kMp_at_new=float(math.log10(A_[Mn_][ipn] / A_[kM_][ipn])), Mn_over_kMp_at_old=float(math.log10(A_[Mn_][ipo] / A_[kM_][ipo])),
+                                    Mn_over_kMp_usup=float(math.log10(A_[Mn_].max() / A_[kM_].max())),
+                                    s_at_new=float(A_[k1_][ipn] / A_['KSKr'][ipn]), s_at_old=float(A_[k1_][ipo] / A_['KSKr'][ipo]),
+                                    k1core_over_KSKr_at_new=float(A_['k1core'][ipn] / A_['KSKr'][ipn]),
+                                    coup_share_at_new=float(A_[cp_][ipn] / A_[Mn_][ipn]), coup_share_wsup_old=float(A_[cp_][ipo] / A_[kM_][ipo]),
+                                    parts_share={k_: v_ / tot_ for k_, v_ in parts_.items()}, parts_sum_check=float(tot_ / A_[Mn_][ipn]), h_leads_at_sup=hlead_,
+                                    C1k_over_KC1l_at=float(A_['C1kB'][ipn] / A_['KC1l'][ipn]), omega_at=float(A_['omg'][ipn]), wgrid_at=float(A_['wpk'][ipn]),
+                                    Krec_at=float(A_['Krec'][ipn]), kG_at=float(A_['kG'][ipn]), C1l_over_Mp=float(math.log10(A_['C1l'][ipn] / A_[Mp_][ipn])),
+                                    C1k_over_KC1l_wsup=float((L_(A_['C1kB']).max() - L_(A_['KC1l']).max()) / math.log(10)),
+                                    lead_total=int(np.argmax([A_['CP0'][ipt], A_['C1'][ipt], A_[Mn_][ipt]])),
+                                    w_entries=[float(L_(A_[k_]).max() / math.log(10)) for k_ in ('CP0', 'C1', Mn_, kM_)],
+                                    z1k_at=float(A_['z1k'][ipn]), z2k_at=float(A_['z2k'][ipn]),
+                                    MpC2_share_at=float(A_['MpC2'][ipn] ** 2 / A_['Mp2'][ipn] ** 2))
+                            pts_ = {}                                                    # G0s (coordinator): the ratios at the named points
+                            U_ = lambda a_: np.unravel_index(np.argmax(a_), sh)
+                            oCP = np.maximum.reduce([A_['CP0'], A_['C1'], A_['kMp1']]); oCs = np.maximum.reduce([A_['CP0'], A_['C1'], A_['kMp2']])
+                            nCP = np.maximum.reduce([A_['CP0'], A_['C1'], A_['Mn1']]); nCs = np.maximum.reduce([A_['CP0'], A_['C1'], A_['Mn2']])
+                            for pn_, arr_ in (('supCP_old', oCP), ('supkMp1', A_['kMp1']), ('supCsW_old', oCs), ('supkMp2', A_['kMp2']), ('supCP_new', nCP),
+                                              ('supCsW_new', nCs), ('wsupCP_old', L_(oCP)), ('wsupCsW_old', L_(oCs)), ('wsupCsW_new', L_(nCs))):
+                                ip_ = U_(arr_); g_ = lambda k_: float(A_[k_][ip_])
+                                pts_[pn_] = dict(r1=math.log10(g_('Mn1') / g_('kMp1')), r2=math.log10(g_('Mn2') / g_('kMp2')), s1=g_('k1_1') / g_('KSKr'), s2=g_('k1_2') / g_('KSKr'),
+                                                 cpl1=g_('cpl1') / g_('Mn1'), cpl2=g_('cpl2') / g_('Mn2'), C1l_over_Mp2=math.log10(g_('C1l') / g_('Mp2')),
+                                                 C1l_over_Mp1=math.log10(g_('C1l') / g_('Mp1')), Mp1_over_Mp2=math.log10(g_('Mp1') / g_('Mp2')),
+                                                 C1k_over_KC1l=g_('C1kB') / g_('KC1l'), lead_old1=int(np.argmax([g_('CP0'), g_('C1'), g_('kMp1')])),
+                                                 lead_old2=int(np.argmax([g_('CP0'), g_('C1'), g_('kMp2')])), lead_new1=int(np.argmax([g_('CP0'), g_('C1'), g_('Mn1')])),
+                                                 lead_new2=int(np.argmax([g_('CP0'), g_('C1'), g_('Mn2')])), h=bool(g_('krn_h') >= g_('krn_f')),
+                                                 C1_over_Mn2=math.log10(g_('C1') / g_('Mn2')), CP0_over_Mn2=math.log10(g_('CP0') / g_('Mn2')))
+                            out_['points'] = pts_
+                            PATT[mu]['dg17'] = out_
+                        except Exception as e_:
+                            PATT[mu]['dg17_err'] = repr(e_)
+                capv = CAPF * min(t1 * c1coef, t2 * c2coef)
+                CVRS = float(os.environ.get('G0V_CVRS', '1'))
+                cache = {}; cacheU = {}; cacheQ = {}; cacheO = {}
+                for P in PRE:
+                    s1 = S_S1M * min(P['s0'] / 2, cstar * KAP / 2, capv)
+                    capd = dict(s0h=P['s0'] / 2, sbh=P['sb'] / 2, k3h=1 / (4 * S_K3S * P['k3']), cK=cstar * KAP / 2, capv=capv, k3=P['k3'])
+                    XCAP_ = os.environ.get('G0W_XCAP')
+                    xa = min(s1 * P['k3'] * (0.625 / (1 - s1) if ZON else 1.0), 0.25 if XCAP_ is None else float(XCAP_))
+                    if XCAP_ is not None and xa > max(XL) + 1e-12:
+                        continue
+                    assert xa <= max(XL) + 1e-12
+                    xl = min(x for x in XL if x >= xa - 1e-15)
+                    if XFIX is not None:
+                        xl = XFIX
+                    keyS = (P['sb'], P['gk'], xl)
+                    if keyS not in cache:
+                        e = P['XA'][xl]
+                        lSF = -1.5 * math.log(mu) + logadd(logtrap(FO_(np.log(e['ao']).reshape(sh)), uu), logtrap(FI_(np.log(e['ai']).reshape(sh)), vv))
+                        if N == 4:
+                            lSM = -1.5 * math.log(mu) + logtrap(ephi_t + np.log(e['SMint']), uu)
+                            rMr = mu ** -1.5 * math.exp(logtrap(ephi_t + np.log(e['RMRi']), uu))
+                            rM0 = mu ** -1.5 * math.exp(logtrap(ephi_t + np.log(e['RM0i']), uu))
+                            eMc = mu ** -1.5 * math.exp(logtrap(ephi_t + np.log(e['EMi']), uu))
+                            lStot = logadd(lSF, lSM)
+                        else:
+                            lSM = None; rMr = rM0 = eMc = 0.0; lStot = lSF
+                        cache[keyS] = (lSF, lSM, rMr, rM0, eMc, lStot, e['Rrho'], e['R0'])
+                        cacheO[keyS] = ((-1.5 * math.log(mu) + logtrap(FO_(np.log(e['ao']).reshape(sh)), uu)) / math.log(10),
+                                        (-1.5 * math.log(mu) + logtrap(FI_(np.log(e['ai']).reshape(sh)), vv)) / math.log(10))
+                        if 'aoL' in e:
+                            lSFL = -1.5 * math.log(mu) + logadd(logtrap(FO_(np.log(e['aoL']).reshape(sh)), uu), logtrap(FI_(np.log(e['aiL']).reshape(sh)), vv))
+                            lSFP = -1.5 * math.log(mu) + logadd(logtrap(FO_(np.log(e['aoP']).reshape(sh)), uu), logtrap(FI_(np.log(e['aiP']).reshape(sh)), vv))
+                            cacheQ[keyS] = (lSFL, lSFP, e['KKlead'])
+                        if UON:
+                            cacheU[keyS] = e
+                    lSF0, lSM0, rMr, rM0, eMc, lStot0, Rrho0, R00 = cache[keyS]; lSM = lSM0
+                    for s_ in YS:
+                      if PON:
+                        qm_, tb_, t0b_, ts_, t0s_ = YQ(mu, P['nu'], s_)
+                        lSF = lSF0 + math.log(qm_) + math.log(U_SFS); lSMq = (lSM0 + math.log(qm_) if SMQ else lSM0) if lSM0 is not None else None
+                        lSM = lSMq
+                        if UON and N == 4:                                              # S_M^u, r_M^u, eps_M^u (eq:tl5-hfu-constants)
+                            eU = cacheU[keyS]; q2u, q3u, q4u = QY[(mu, s_)]; nu_ = P['nu']; rmn = mu / nu_
+                            Tq = math.sqrt((nu_ ** 2 * mu ** (-2 * s_) + 6 * nu_ * mu ** (-s_) + 36) / 43)
+                            lSM = -1.5 * math.log(mu) + logtrap(ephi_t + np.log(q3u * eU['SMu'][0] + q4u * eU['SMu'][1]), uu)
+                            rMr = mu ** -1.5 * math.exp(logtrap(ephi_t + np.log(q3u * rmn ** 1.5 * eU['RMRu'][0] + q4u * Tq * rmn ** 2 * eU['RMRu'][1]), uu))
+                            rM0 = math.exp(logtrap(ephi_t + np.log(q3u * eU['RM0u'][0] + q4u * eU['RM0u'][1]), uu))
+                            eMc = q4u * Tq * rmn ** 2 * math.exp(logtrap(ephi_t + np.log(eU['EMu']), uu))
+                        lStot = logadd(lSF, lSM) if lSM is not None else lSF
+                        lsupW = LSUP[xl] + math.log(qm_)
+                        Rrho = tidx(Rrho0, tb_); R0 = t0b_ * R00
+                        lrs_ = tidxl(P['lrs'][xl], ts_); les_ = P['les'][xl] + math.log(t0s_)
+                      else:
+                        qm_ = tb_ = 1.0
+                        lSF, lStot, Rrho, R0 = lSF0, lStot0, Rrho0, R00
+                        lsupW = LSUP[xl]; lrs_ = P['lrs'][xl]; les_ = P['les'][xl]
+                      for r in RBUD:
+                          eta_ = 1 - max(t1, t2) - r
+                          if eta_ <= 0.02:
+                              continue
+                          Kc_ = 4 * eta_ ** -1.5 * (1 + eta_ ** -0.5); Ka_ = eta_ ** -0.5 + 1 / eta_
+                          if RIG_DW != 1.0:
+                              Ka_ = RIG_DW * eta_ ** -0.5 + 1 / eta_; Kc_ = 4 * Ka_ / eta_
+                          lclose = math.log(0.1 / Kc_) - lStot
+                          leps_s = math.log(s1 / (4 * Ka_)) - lsupW + (math.log(1 + math.sqrt(0.9)) if CON1 else 0.0)   # Y_c in place of 2A
+                          leps = min(lclose, leps_s)
+                          eta0 = min(0.5 * s1, (r / 2) / (R0 + rM0), s1 / math.exp(les_))
+                          LN = math.log(10)
+                          rt2 = math.log((r / 2) / (Rrho + rMr)); rt3 = math.log(s1) - lrs_
+                          RTR = 'RFR' in P
+                          if RTR:                                                # G0r: route (r) of eq:tl5-hff-routes
+                              Rf_ = P['RFR'] * qm_ / (1 - xl); rt2r = math.log((r / 2) / (Rrho + rMr + Rf_))
+                              cvrr = P['RFE'] * t0b_ / (1 - xl) * eta0
+                              c00r = math.log10(P['CP00sup'] * t0b_ * eta0 / (mu * 0.1 * s1))
+                          for cr in CRS:
+                              for sp in SPLITS:
+                                  lf_ = math.log(sp) + leps - math.log(conv_s)
+                                  cvr = P['conv_r'] * 4 * s1 / (1 - xl) * CVRS          # thm:tl5-hfw with 2k2 -> k2/(1 - x): 2 s1 g k2 -> s1 g k2/(1 - x)
+                                  rt1 = math.log(1 - sp) + leps - math.log(cr * cvr + eMc * eta0)
+                                  lr_ = min(rt1, rt2, rt3); by = int(np.argmin([rt1, rt2, rt3]))
+                                  mm = min(lf_, lr_) / LN
+                                  kk = (cr, P['gk'] or '-')
+                                  com = (math.log10(eta0), P['th'], t1, t2, r, P['sb'], mu, sp, (lclose - leps_s) / LN, s1, eta_)
+                                  tl_ = (xa, xl, (lSF + math.log(8 * SQ(2))) / LN, (lSM / LN if lSM is not None else None), s_, math.log10(qm_), math.log10(tb_),
+                                         ((cacheQ[keyS][0] + math.log(qm_)) / LN, (cacheQ[keyS][1] + math.log(qm_)) / LN, cacheQ[keyS][2]) if keyS in cacheQ else None)
+                                  rfd = dict(route='s', SFoi=cacheO.get(keyS), **capd)
+                                  rfd.update(agg=dict(lsupW=lsupW / LN, lStot=lStot / LN, lSF=lSF / LN, lSM=(lSM / LN if lSM is not None else None), conv=math.log10(conv_s),
+                                                      lclose=lclose / LN, leps_s=leps_s / LN, cvr=math.log10(cr * cvr), Rrho=math.log10(Rrho + rMr), eta0=math.log10(eta0)))
+                                  if RTR:
+                                      rfd.update(Rf=math.log10(Rf_), rrf=math.log10(Rf_) + lr_ / LN, c00=c00r, cvr_r=math.log10(max(cr * cvrr, 1e-300)), Rrho=math.log10(Rrho + rMr))
+                                  rec = (mm, lf_ / LN, lr_ / LN, by) + com + (rt1 / LN, rt2 / LN, rt3 / LN, math.log10(cr * cvr), math.log10(max(eMc * eta0, 1e-300)),
+                                         (math.log(0.5) + lclose - math.log(conv_s)) / LN) + tl_ + (rfd,)
+                                  if (cr, '-s') not in RBEST or mm > RBEST[(cr, '-s')][0]:
+                                      RBEST[(cr, '-s')] = rec
+                                  if RTR:
+                                      rt1r = math.log(1 - sp) + leps - math.log(cr * cvrr + eMc * eta0)
+                                      lrr = min(rt1r, rt2r, rt3); byr = int(np.argmin([rt1r, rt2r, rt3]))
+                                      mmr = min(lf_, lrr) / LN
+                                      recr = (mmr, lf_ / LN, lrr / LN, byr) + com + (rt1r / LN, rt2r / LN, rt3 / LN, math.log10(max(cr * cvrr, 1e-300)), math.log10(max(eMc * eta0, 1e-300)),
+                                              (math.log(0.5) + lclose - math.log(conv_s)) / LN) + tl_ + (dict(route='r', SFoi=cacheO.get(keyS), **capd, Rf=math.log10(Rf_), rrf=math.log10(Rf_) + lrr / LN, c00=c00r,
+                                                                                                     cvr_s=math.log10(cr * cvr), Rrho=math.log10(Rrho + rMr)),)
+                                      if (cr, '-r') not in RBEST or mmr > RBEST[(cr, '-r')][0]:
+                                          RBEST[(cr, '-r')] = recr
+                                      if mmr > mm:
+                                          mm, rec = mmr, recr
+                                  if kk not in RBEST or mm > RBEST[kk][0]:
+                                      RBEST[kk] = rec
+                                  kk2 = (cr, P['gk'] or '-', P['th'], s_)
+                                  if kk2 not in RBEST2 or mm > RBEST2[kk2][0]:
+                                      RBEST2[kk2] = rec
+            kb = RBEST.get((1.0, '-'))
+            print('[%s] u* %.2f N %d mu %g: rule best so far %.2f (f %.2f rho %.2f) th %g t2 %g sb %g mu %g split %g x %.3g' % (TAG, ust, N, mu, kb[0], kb[1], kb[2], kb[5], kb[7], kb[9], kb[10], kb[11], kb[21]), flush=True)
+        row[str(N)] = out
+        row.setdefault('patt', {})['%d' % N] = {'%g' % m: v for m, v in PATT.items()}
+    if RULE:
+        row['rule'] = {'%g|%s' % k: v for k, v in RBEST.items()}
+        row['rule_th'] = {'%g|%s|%g|%g' % k: v for k, v in RBEST2.items()}
+    res['%.2f' % ust] = row
+    if RIG_SAVE: np.savez_compressed(RIG_SAVE, d=np.array(RIG_SV, dtype=object))
+    json.dump(res, open('levelV_%s_%s_%s%s.json' % (TAG, sys.argv[2].replace(',', ''), sys.argv[3].replace(',', '_'), os.environ.get('G0H_TAG', '')), 'w'), default=lambda o_: float(o_) if np.ndim(o_) == 0 else (np.asarray(o_).tolist() if np.size(o_) <= 64 else 'ARRAY%s' % (np.shape(o_),)))

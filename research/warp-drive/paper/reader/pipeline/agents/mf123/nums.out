@@ -1,0 +1,37 @@
+problems [] [] labels 4751 4782
+changed 33 {'cor': 3, 'lem': 1, 'rem': 3, 'sec': 1, 'thm': 25}
+cor:std-moser-product Corollary A.31 -> Corollary A.32
+cor:std-kato-ponce Corollary A.34 -> Corollary A.35
+cor:std-zero-sobolev Corollary A.44 -> Corollary A.45
+lem:tl5-continuation Lemma 57.43 -> Lemma 57.62
+rem:tl5-beyond Remark 57.44 -> Remark 57.63
+rem:tl5-constants Remark 57.45 -> Remark 57.64
+rem:std-sbg-sobolev Remark A.41 -> Remark A.42
+sec:tl5-beyond Section 57.10 -> Section 57.11
+thm:std-myers-perry Theorem A.24 -> Theorem A.25
+thm:std-ki-master Theorem A.25 -> Theorem A.26
+thm:std-hkw-decay Theorem A.26 -> Theorem A.27
+thm:std-bh-embedding Theorem A.27 -> Theorem A.28
+thm:std-bh-manifold Theorem A.28 -> Theorem A.29
+thm:std-bh17-embedding Theorem A.29 -> Theorem A.30
+thm:std-moser-taylor Theorem A.30 -> Theorem A.31
+thm:std-gn-moser Theorem A.32 -> Theorem A.33
+thm:std-kato-ponce Theorem A.33 -> Theorem A.34
+thm:std-seeley Theorem A.35 -> Theorem A.36
+thm:std-ly-extension Theorem A.36 -> Theorem A.37
+thm:std-sy-extension Theorem A.37 -> Theorem A.38
+thm:std-melrose-sc Theorem A.38 -> Theorem A.39
+thm:std-hin17-subprincipal Theorem A.39 -> Theorem A.40
+thm:std-sbg-calculus Theorem A.40 -> Theorem A.41
+thm:std-zero-calculus Theorem A.42 -> Theorem A.43
+thm:std-mazzeo-melrose Theorem A.43 -> Theorem A.44
+thm:std-relative-index Theorem A.45 -> Theorem A.46
+thm:std-analytic-fredholm Theorem A.46 -> Theorem A.47
+thm:std-abk-holomorphy Theorem A.47 -> Theorem A.48
+thm:std-dlmf-hankel Theorem A.48 -> Theorem A.49
+thm:std-dlmf-modified Theorem A.49 -> Theorem A.50
+thm:std-paley-wiener Theorem A.50 -> Theorem A.51
+thm:std-chebyshev Theorem A.51 -> Theorem A.52
+thm:std-duffin-schaeffer Theorem A.52 -> Theorem A.53
+new: [('eq:tl5-cip-form', '(57.30)'), ('eq:tl5-cip-ricci', '(57.31)'), ('eq:tl5-cip-connection', '(57.32)'), ('eq:tl5-cip-constraints', '(57.33)'), ('eq:tl5-cip-shift', '(57.34)'), ('cor:tl5-cip-staged', 'Corollary 57.60'), ('def:tl5-cip-null', 'Definition 57.43'), ('def:tl5-cip-data', 'Definition 57.48'), ('def:tl5-cip-development', 'Definition 57.54'), ('lem:tl5-cip-form', 'Lemma 57.44'), ('lem:tl5-cip-axis', 'Lemma 57.45'), ('lem:tl5-cip-causal', 'Lemma 57.46'), ('lem:tl5-cip-frame', 'Lemma 57.47'), ('lem:tl5-cip-shift', 'Lemma 57.49'), ('lem:tl5-cip-extend', 'Lemma 57.50'), ('lem:tl5-cip-wave', 'Lemma 57.51'), ('lem:tl5-cip-jets', 'Lemma 57.52'), ('lem:tl5-cip-data-extend', 'Lemma 57.55'), ('lem:tl5-cip-dn-form', 'Lemma 57.56'), ('lem:tl5-cip-chart', 'Lemma 57.57'), ('prop:tl5-cip-unique', 'Proposition 57.53'), ('rem:tl5-cip-axes', 'Remark 57.59'), ('rem:tl5-cip-regularity', 'Remark 57.61'), ('sec:tl5-cip', 'Section 57.10'), ('sec:tl5-cip-form', 'Section 57.10.1'), ('sec:tl5-cip-data', 'Section 57.10.2'), ('sec:tl5-cip-uniqueness', 'Section 57.10.3'), ('sec:tl5-cip-existence', 'Section 57.10.4'), ('sec:tl5-cip-staged', 'Section 57.10.5'), ('thm:tl5-cip', 'Theorem 57.58'), ('thm:std-cp-rendall', 'Theorem A.24')]
+gone: []

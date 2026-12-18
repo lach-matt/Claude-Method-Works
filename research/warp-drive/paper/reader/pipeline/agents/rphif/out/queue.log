@@ -1,0 +1,29 @@
+06:22:09 start J2_new_oldsettings_selftest
+06:28:26 done J2_new_oldsettings_selftest: RUSAGE cpu 68.1 s wall 376.5 s maxrss 907 MB EXIT 0 after 377 s 
+06:28:26 start J3_new_defaults_selftest
+06:35:54 done J3_new_defaults_selftest: RUSAGE cpu 79.3 s wall 447.3 s maxrss 621 MB EXIT 0 after 448 s 
+06:35:54 start J4a_u2_mu1
+06:40:45 done J4a_u2_mu1: RUSAGE cpu 52.4 s wall 289.9 s maxrss 599 MB EXIT 0 after 290 s 
+06:40:45 start J4b_b2_mu1
+06:46:38 done J4b_b2_mu1: RUSAGE cpu 59.5 s wall 353.3 s maxrss 736 MB EXIT 0 after 353 s 
+06:46:38 start J5a_b2_s2none
+06:49:27 done J5a_b2_s2none: RUSAGE cpu 27.6 s wall 167.4 s maxrss 599 MB EXIT 0 after 168 s 
+06:49:27 start J5b_b2_s2one
+06:52:07 done J5b_b2_s2one: RUSAGE cpu 27.2 s wall 159.4 s maxrss 483 MB EXIT 0 after 160 s 
+06:52:07 start J6_b2vc_fast
+06:55:06 done J6_b2vc_fast: RUSAGE cpu 32.9 s wall 178.3 s maxrss 951 MB EXIT 0 after 179 s 
+06:55:06 start J7_b2vc_full
+07:07:16 done J7_b2vc_full: RUSAGE cpu 123.5 s wall 729.7 s maxrss 948 MB EXIT 0 after 730 s 
+07:07:16 start J8a_dump_adopt
+07:16:28 done J8a_dump_adopt: RUSAGE cpu 92.2 s wall 551.3 s maxrss 873 MB EXIT 0 after 552 s 
+07:16:28 start J8b_dump_new_old
+07:25:15 done J8b_dump_new_old: RUSAGE cpu 92.1 s wall 526.4 s maxrss 933 MB EXIT 0 after 527 s 
+07:25:15 start J9_counts
+07:25:17 done J9_counts: RUSAGE cpu 0.3 s wall 1.6 s maxrss 50 MB EXIT 0 after 2 s 
+07:25:17 start J10_fix_selftest_new
+07:34:21 done J10_fix_selftest_new: RUSAGE cpu 93.7 s wall 542.7 s maxrss 629 MB EXIT 0 after 544 s 
+07:34:21 start J11_fix_selftest_old
+07:40:30 done J11_fix_selftest_old: RUSAGE cpu 68.7 s wall 368.7 s maxrss 911 MB EXIT 0 after 369 s 
+07:40:30 start J12_u2_mu1_min15
+07:46:43 done J12_u2_mu1_min15: RUSAGE cpu 63.7 s wall 371.6 s maxrss 1529 MB EXIT 0 after 373 s 
+07:46:57 cont: relaunch q.sh

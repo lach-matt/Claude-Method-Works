@@ -1,0 +1,16 @@
+(1) Q in H: True
+(1) r^2 W_S: True
+(2) V_T: True
+(3) DRic component (0, 0) reduces to 0
+(3) DRic component (0, 1) reduces to 0
+(3) DRic component (1, 1) reduces to 0
+(3) DRic component (0, 2) reduces to 0
+(3) DRic component (1, 2) reduces to 0
+(3) DRic component (2, 2) reduces to 0
+(3) DRic component (3, 3) reduces to 0
+(3) DRic component (4, 4) reduces to 0
+(3) DRic component (2, 3) reduces to 0
+(3) DRic component (0, 3) reduces to 0
+(3) scalar reconstruction gives a vacuum solution: True
+(4) rF of lem:rw-coefficients: True
+(4) coefficient of Phi in rF: True

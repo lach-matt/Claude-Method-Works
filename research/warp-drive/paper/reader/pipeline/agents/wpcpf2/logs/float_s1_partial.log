@@ -1,0 +1,3 @@
+2026-12-12T14:53:38Z start (12679 MB available): python3 scripts/floatcheck.py runs/s1_v1_cpf2 cpf2 res/float_s1.json 8
+L00/c00234 id 936 m<=2: 135 checks, 0 fail, smallest U/float 1.613667
+L00/c00234 id 937 m<=2: 135 checks, 0 fail, smallest U/float 1.473304

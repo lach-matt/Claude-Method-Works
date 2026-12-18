@@ -1,0 +1,28 @@
+inverse of the Bondi form: as stated
+Gamma^v_r0: OK
+Gamma^v_r1: OK
+Gamma^v_r2: OK
+Gamma^v_r3: OK
+Gamma^v_r4: OK
+Gamma^th_rr: OK
+Gamma^phi1_rr: OK
+Gamma^phi2_rr: OK
+Gamma^r_rr: OK
+Gamma^1_13 (reflection zero): OK
+Gamma^1_14 (reflection zero): OK
+Gamma^2_13 (reflection zero): OK
+Gamma^2_14 (reflection zero): OK
+Gamma^3_12 (reflection zero): OK
+Gamma^4_12 (reflection zero): OK
+Gamma^r_rth: OK
+Gamma^th_rth: OK
+Gamma^phi1_rphi1: OK
+Gamma^phi2_rphi2: OK
+Gamma^th_rv: OK
+Gamma^v_thth: OK
+Gamma^th_thth: OK
+Gamma^phi1_thphi1: OK
+Gamma^phi2_thphi2: OK
+det g: OK
+R_rr (eq:bondi-ric-rr): OK
+R_rth (eq:bondi-ric-rth): OK

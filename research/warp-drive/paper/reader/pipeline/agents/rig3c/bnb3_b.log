@@ -1,0 +1,5 @@
+point (t, s, x) = (-0.02339315414428711, -0.03190124034881592, 0.9285249710083008): float 3.981904, proved >= 3.981904 (3.9s)
+level 0: 32 cells (32 computed), sup |R^| in [3.98190, 4.04036] (gap 0.0147; RIG-S2-style cells-only lower 3.68768, gap 0.0956), 8 hot; 7.1s
+level 1: 88 cells (96 computed), sup |R^| in [3.98190, 4.00023] (gap 0.0046; RIG-S2-style cells-only lower 3.84855, gap 0.0394), 0 hot; 9.6s
+RESULT K=3 E0=5 TOL=0.005: sup |R^| over the box in [3.98190, 4.00023], gap 0.0046, 96 cells computed, 9.6s total (3.9s of it the point bound)
+JOBEND rc=0 wall=10s maxrss=352MB

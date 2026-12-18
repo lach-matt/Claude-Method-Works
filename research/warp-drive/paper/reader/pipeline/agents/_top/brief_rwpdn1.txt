@@ -1,0 +1,112 @@
+You are R-WP-DN1, an independent line-by-line reader for the reader's edition of the mathematics paper "Five-Dimensional
+Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes". Appendix C's closing lemma (lem:appc-closing in
+proofs/P-APPC2.md) needs, for each case's approximant ĝ, the data checks on the cone N₁ and the wave-gauge conditions
+(X) and (T) of thm:tl5-xt (c). The scoping report S-DATA and its lemmas (notes/reports/S-DATA.md md5 14cc57cf,
+notes/reports/S-DATA-LEMMAS.md 8463185c, both fixed copies; notes/reviews/R-S-DATA.md 1dbe1a68 with its table "The
+builders' tasks, in order") set builders' tasks B4, B6 and B7 on N₁. A builder, WP-DN1, was asked to do them (its brief
+S/brief_wpdn1.txt). Its report (notes/reports/WP-DN1.md, md5 d9fbee8d, rewrapped by the coordinator from
+S/reader/reports/WP-DN1.md 4e0d02b5) claims:
+- B4 and B6 done in full; B7 partly: the left-edge residual jets (k ≤ 4) and ĝ's jets (order ≤ 6 on u = −10) built, but
+  the hierarchy Ξ₁…Ξ₄ by the defect method NOT built (it needs the reduced Ricci operator for the 8-function class split
+  on N₁, giving 𝔞_k, 𝔮₁, q₁ and 𝔉_k; about a day to build);
+- code S/wpdn1/code/ (code.md5 74b147b1, paths relative to S/wpdn1/; outputs bound in out/BINDINGS.tsv, 57 rows):
+  ricci_sym fb9e5ada, xjet e61673ec, dev_n1 7112c01a (Taylor in v, N = 40, h = 0.05, x-jets of order 4), run_dev
+  5908bfa9, dev_selftest 94e009fa, conv_s2.sh be6619b1, ghat 80665ff3, b6 4b32b991, assemble a35dafbb, b7 f1184c88,
+  xi_tan afc887d2, run_case.sh 97d049d0, slice_dev.sh cd74bdeb, job.sh d846b939, rusage 5c88bf1e, bind 1e17c781; B1 is
+  WP-DN0's seed module copied at 03:15 as b1/seed.py f1b599f2;
+- selftests all pass with negative controls detected (ricci_sym against eq:cone-raychaudhuri and eq:tl5-cip-shift,
+  residual 0 symbolically; ghat's block sums and sha256; b6's analytic perturbations, K₁ by formula = by definition, the
+  constants 4.9958022 ≤ 4.996 and 20.847830 ≤ 20.9 PROVED in arb; dev_selftest at amp 0 and 1; b7), rerun after maxima
+  were switched to exact upper bounds;
+- on (1, D_A) (case.txt md5 a9c98c15, 17 x-nodes × 301 v-rows, "computed" = arb at grid points, not an enclosure over
+  N₁): ε₀ 1.61e-47, ε₁ 5.85e-45, K̄₁ 0.0731483 ("the seed's own K₁ at r_s"; hypothesis ≤ 0.11 met), (9.1) left side
+  1.09e-43 with margin 0.0100000 against κ_m = 1/100, Y₁ 4.20e-46 (lem:tl5-xt-gauge (c)'s bound 9.8e-45), ξ₁ 3.7e-44 by
+  the (c) route and 1.57e-45 by definition, max|ξ′| 1.37e-47, (T) 7.3e-44 / 3.2e-45 / 3.6e-47 by three routes, (X)
+  holds, η_H 7.35e-44 / 3.21e-45, the proxy |D̂_ê₃(g′ − ĝ)| 5.72e-45, residual jets 1.24e-43 … 2.55e-33 (k = 0…4), and
+  the u⁺ obligation (R-S-DATA m4) PROVED: u⁺ ∈ (−2, −1) for D_A and (−1.1, −1) for D*;
+- the pilot (FLOAT, tab_30_z.pkl 8b1fa491, 9 × 301): ε₀ 3.85e-26, ε₁ 1.44e-24, the solver's ∂_u against the
+  development's 3.31e-25, (9.1) left side 2.70e-23, η_H 1.83e-23 / 3.87e-24;
+- a slice of 8 extra x-nodes found the 17-node grid under-reading by at most 1.5;
+- B7 estimate only: Ξ₁ ≲ 1.5e-41 … Ξ₅ ≲ 3e-31 if 𝔄_k ≤ 1, 13–21 decades below ε^♯/300 ≈ 6e-20;
+- no finding against the lemmas; findings about the method: (1) 17 nodes do not resolve ĝ in x (x-degree Me = 184), so
+  nothing is PROVED over N₁ (it needs ≥ 185 x-nodes and an analytic tail bound for g′ from a complex-x development);
+  (2) ε₁ is almost all the transverse ê₃ part, ĝ's t-derivative at t₀ = −0.99997; (3) the left-edge jets grow 250–570
+  per order on (1, D_A), Chebyshev end-point growth, in every production case since all start at −1821/200; (4) ε₁
+  needs ∂_u b′, missing from the brief's list and built; (5) the maxima sit at v ≈ 3.3–3.5, where the data are only C³;
+- waiting: the D* cases on their productions (run_case.sh commands written, about 35 CPU-s each); the hierarchy on the
+  operator; a PROVED enclosure over N₁ on a resolved cover (run_dev.py --seed 1 --n 256, about 1.6 CPU-h, prepared).
+Your job is to find out whether these claims are true, whether the labels are right, and what it takes to make the N₁
+side PROVED. Nothing WP-DN1 says counts until you have checked it.
+
+- Working directory: /home/user/Claude-Method-Works/research/warp-drive/paper/reader/, branch ccr-af9edcf6-9a60sz.
+  Absolute paths. Scratchpad /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad,
+  written S/ below. Work in S/rwpdn1/ only.
+
+WHAT YOU READ.
+- The report notes/reports/WP-DN1.md; the brief S/brief_wpdn1.txt; everything WP-DN1 wrote, S/wpdn1/ (NOTES.md first;
+  code/, b1/, out/).
+- S-DATA.md (§3–§4, §7–§8), S-DATA-LEMMAS.md (D6, (7.3), the defect method) and R-S-DATA.md (M3, M4, m3–m6 and the task
+  table) in full.
+- The text by grep and line range, never whole: chapters/87-ten-l5.md (md5 102eaeba; check it first): thm:tl5-xt
+  (c) and its hypotheses, (9.1), lem:tl5-xt-gauge (a) and (c), lem:tl5-xt-rho (b), eq:cone-raychaudhuri,
+  eq:tl5-cip-shift, lem:tl5-cip-jets (b), eq:tl5-wg-transport, the definitions of ε₀, ε₁, K̄₁, Υ, Y₁, ξ₁, η_H, κ_m;
+  proofs/P-APPC2.md (md5 a0e95774): lem:appc-closing and def:appc-layouts.
+- WP-DN0's work, read only and still in progress: S/wpdn0/ (its NOTES.md and its B1 module), to check that WP-DN1's copy
+  b1/seed.py is the version WP-DN0's selftest passed and has not since changed.
+- The production case S/prodprep/run_s1A/out/ (case.txt and digests.txt; read only) and the pilot table it names.
+
+CHECK:
+1. ricci_sym in full against the cited equations: rerun its symbolic selftest; check the metric class and log
+   variables match chapter 87's, and that "residual 0" proves what it says.
+2. The development (dev_n1, xjet, run_dev): the Taylor method in arb, what is and is not enclosed (the truncation is
+   measured, not enclosed), the residual checks on every row, the seed-2 convergence runs. Rerun dev_selftest.
+3. ghat: the reading of case.txt (blocks, sums, sha256) and the collapse of the ξ-direction at t₀; check that t₀ =
+   −0.99997 is the point of ĝ's domain that N₁'s u = −10 maps to under the layout's chart, and that u = −10 is N₁.
+4. b6 and assemble against thm:tl5-xt (c) term by term: ε₀, ε₁ (including ∂_u b′), Υ, Y₁, K₁, ξ′ by the transport,
+   (9.1) and its hypotheses, (X), (T), η_H by R-S-DATA's M3 formula. K̄₁: R-S-DATA m6 asked for K̄₁ evaluated with ĝ's
+   fields; WP-DN1 reports the seed's own K₁ at r_s. Is that the quantity the theorem's hypothesis names? If not, it is an
+   M finding; compute or bound the right one if cheap. Check the two arb constants and the u⁺ proof (PROVED claims must
+   be proofs).
+5. Reproduce: rerun run_case.sh on (1, D_A) (about 35 CPU-s) into S/rwpdn1/ and compare with the outputs; rerun the b6
+   and b7 selftests; break one thing yourself in a copy and check a selftest catches it.
+6. The method findings: (1) is the x-resolution argument right, and what is the cheapest PROVED route over N₁ (x-nodes,
+   complex-x tail, v-Taylor remainder): check the 1.6 CPU-h estimate and what the prepared run would and would not prove;
+   (2) and (3): is the left-edge growth an artefact of evaluating Chebyshev series at the domain's end, and does it
+   threaten the hierarchy or S-DATA's budget ε^♯/300; (5) what C³ at v ≈ 3.3–3.5 does to the Taylor method's error there.
+7. The B7 estimate: check the crude defect form and its numbers; then write what the hierarchy builder needs exactly
+   (the operator, its coefficients, where each comes from in S-DATA-LEMMAS and chapter 87), so the next brief can be
+   written from your review.
+8. The labels: every figure labelled PROVED, computed, FLOAT or estimated as S-DATA defines them; a grid maximum called
+   an enclosure, or an estimate called computed, is an M finding.
+9. The D* commands: will they run unchanged once the productions exist?
+10. The report's statements of fact about files, md5s, counts and costs, checked against the files.
+
+DELIVER a review at S/reader/reviews/R-WP-DN1.md. Findings graded M (an enclosure that does not hold, a test that does
+not prove what it claims, a false figure, a hazard to the store or to other processes, a FLOAT or grid value labelled
+proved, a step that could lose or corrupt data), m (a gap or mislabel that changes no figure) or n (wording); each with
+file and line, what is wrong, and the fix. A fixed copy of the report at S/rwpdn1/WP-DN1.fixed.md if needed; code changes
+in a copy under S/rwpdn1/code_fix/ with md5s, and the affected tests rerun. Verdict: CONFIRMED, CONFIRMED WITH THE FIXED
+COPY (and fixed code), or NOT CONFIRMED with what would settle it.
+
+RULES.
+- Edit no repository file and commit nothing; write your review only to S/reader/reviews/ in the scratchpad. Never write
+  in the repository root. Do not read method/, drive/, extracted/ or recovered/. Never use the Workflow tool; spawn no
+  subagents. Never push to GitHub. Never run git fetch.
+- Do not start the resolved-cover run (run_dev.py --n 256). p1A is live: NEVER run anything against S/wpdp/runs/p1A and
+  never write anything under S/wpdp/. Never touch S/bsolv/s1C_r. S/prodprep/ is read only.
+- S/wpdn1/, S/wpdn0/ and every other agent's directory are read only; copy what you need into S/rwpdn1/. WP-DN0 is still
+  running: do not run its programs or touch its files. Never signal a process you did not start: never touch the
+  reference rerun (PID 14955), p1A's workers (worker.sh PIDs 11211 and 11213 and their children), or another agent's
+  jobs.
+- Every job: begin with "echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj; ulimit -v 2500000;",
+  nice 19, OMP_NUM_THREADS=OPENBLAS_NUM_THREADS=MKL_NUM_THREADS=1, PYTHONDONTWRITEBYTECODE=1, one at a time, started only
+  if "free -m" shows more than 4,000 MB available, background commands with an explicit timeout under 100 minutes, about
+  one and a half CPU-hours in all. All four cores are busy, so jobs run slowly (1 CPU-s takes 7–8 s of wall time). Keep
+  your files under 300 MB. One background waiter per job.
+- Keep notes in S/rwpdn1/NOTES.md as you go; the container restarts without warning, so the notes must let a fresh
+  instance resume. Run "date -u" before writing any time. Refer to the author as they/them. Plain prose, no AI language.
+
+HAND BACK once, when the review is written, with: the verdict; the findings by grade, one line each; the K̄₁ question
+settled; the cheapest PROVED route over N₁ with its cost; what the hierarchy builder needs, in brief; the review's path
+and md5, and the fixed copy's and fixed code's if any. If a write to S/reader/reviews/ is refused, put the whole review in
+your hand-back text instead.

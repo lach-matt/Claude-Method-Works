@@ -1,0 +1,14 @@
+start 2026-12-13T05:53:36Z free 8575: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpprov2/tools/t_bind2.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpprov2/wfix
+ok    A baseline: h_conv + H + hbind bind -> BOUND, row W = 10^F (fixed code, served-values fixture) log10 W 12.321921895, case W log10 11.346232
+ok    B changed output byte after the run: h_conv refuses REFUSED F: the output /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab0
+ok    B2 output changed between h_conv and bind: hbind refuses REFUSED input F: the output /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-2
+ok    C h_conv --s1 other than the outputs' s1: refused REFUSED F was formed with s1 8586222425339459/73786976294838206464, not --s1 1/10000
+ok    C2 hbind --s1-used G another s1: refused REFUSED G was formed with s1 1/10000, not the set's s1 8586222425339459/73786976294838206464
+ok    D rc 1 in F's digests: h_conv refuses REFUSED F: the run recorded rc 1, not 0
+ok    E --F-base with --store refused (fixed: expected) REFUSED with --store, W and S_F are F's and G's own outputs: --F-base/--G-base (the case's hand va
+ok    E2 an unbound base with --store refused (fixed: expected) REFUSED with --store, W and S_F are F's and G's own outputs: --F-base/--G-base (the case's hand va
+ok    F [M] rows W hand-edited to 1000 after h_conv, consumers block intact: hbind REFUSES (fixed) REFUSED the case file is not what h_conv writes from its recorded hand case, this store and these 
+ok    G policy delta 1e-40: hbind refuses (eps_sharp not eps_bar) REFUSED the case's policy delta is '1e-40': eps_sharp (H's delta budget) is eps_bar only under del
+10 checks; summary: T T T T T T T T T T
+CPURUN rc 0 cpu_user 0.8 cpu_sys 0.0 wall 7.2 maxrss_MB 47
+end 2026-12-13T05:53:43Z rc 0

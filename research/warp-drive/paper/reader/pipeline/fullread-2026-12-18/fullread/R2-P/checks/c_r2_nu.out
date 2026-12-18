@@ -1,0 +1,11 @@
+PASS v/sqrt(1-v^2) <= 2v, v in (0,1)  <=>  v in (0, sqrt3/2]  (got Interval.Lopen(0, sqrt(3)/2))
+PASS |z0 + i nu| <= 2  <=>  nu in [0, sqrt3]  (got Interval(0, sqrt(3)))
+PASS max(nu_1, 2v) in [nu_1, sqrt3] on 2000 samples
+PASS case split covered with h < h_1 (5534 first-case, 14430 second-case samples)
+PASS control: v = 19/20, sigma = 1+3i is first case
+PASS control: ... and Im z = 3 > 2v = 1.9 (cover fails, as it must)
+PASS control: ... and 2v = 1.9 > sqrt3, outside the family
+PASS control: nu = 2v = 1/50 < nu_1 = 1/10 is not admissible in (b)
+PASS control: max(nu_1, 2v) = nu_1 is admissible
+PASS control: with v in [0.90, 0.99] the sampler finds 1932 uncovered first-case z (must be > 0)
+ALL PASS

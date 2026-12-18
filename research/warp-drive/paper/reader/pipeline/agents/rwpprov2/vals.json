@@ -1,0 +1,19 @@
+{
+ "F-RERUN": "F on the stub at the dump's 𝔰₁ (`runs/F_stub/`, `logs/F_stub.log`): log₁₀ W[entry_txtΠ₁L²] = 11.928497971430534 (0x1.7db64160b649ap+3), and all 132 numeric leaves equal those of `wpprov/out/wpf_stub/wpfrun_s1_A.json` (d27b5327): bit for bit; F printed the s1 file's line, equal to the dump's k_s1; Σ^Π proved on 100.0 % of 24,928 cover cells; 210.8 CPU-s, VmHWM 409 MB.",
+ "G-RERUN": "G on my copy of WP-PROV2's p1A copy at the dump's 𝔰₁, through drun (`w/out/pass_9/G_rr.json`, md5 aec31c82, `w/logs/pass_9_G_rr.log`): rc 0, store digest d37aefc588d0a019… before and after, not moved; G printed `G s1 used: 8586222425339459/73786976294838206464 … equal to the dump's k_s1`; wpp SF_o = 15.69463915381859, SF_i = 15.335546470780345, ref SF_o = 14.563200166245483, and of the 852 leaves (651 numeric) of WP-PROV2's `G.json` (6d8f5442) the only differences are the two CPU times and the two paths: bit for bit. 502.6 + 1.8 CPU-s, 369 MB.",
+ "WL2-RERUN": "**Rerun.** W-L2's `ad_wpf` variant through the provider on my copy of the p1A copy, hybrid, at the dump's 𝔰₁, with a fresh build and no cache (`tools/wl2_query.sh`, `runs/WL2q/`), stopped by the script once the query's points line was printed: the build printed `W-L2 s1 used: 8586222425339459/73786976294838206464 … equal to the dump's k_s1` and `status FLOAT`, and Σ^Π on 82.6 % of 24,921 cover cells (with the `sqrt` warning of m23); query level 14 entry_txtΠ₁L² = 537153698656.6837, log₁₀ 11.73009857048117 (0x1.775cf7ad6255dp+3), and every query line, levels 0 to 14, and the points line (11.668607 over 800 points) are identical to WP-PROV2's run from its cached build (`prov_p1A2/logs/pass_0_WL2_p1A.log`): bit for bit, and the fresh build reproduces the cached one. Build 214 CPU-s, about 240 CPU-s in all.",
+ "FIGS": "F on the stub (log₁₀ W 11.928497971430534), G on the p1A copy (S_F outer 15.69463915381859, inner 15.335546470780345) and W-L2's query through the provider (11.73009857048117, from a fresh build) are each bit for bit at the dump's 𝔰₁, every numeric leaf compared",
+ "CLAMP": "Untested: `tools/test_clamp.py` written, not run; the F run through the p1A copy with the clamp was stopped before it printed Σ^Π.",
+ "T-DRUN": "untested (`tools/drun_test_fix.sh` written, not run)",
+ "T-HC": "of an earlier version (fixes 1–3): h_conv 19/19, hbind 42/42 (05:53); fixes 4–5 and the rowc binding came after and were not rerun",
+ "T-PRE": "(an earlier version 18/18; the final one not rerun)",
+ "T-RN": "untested",
+ "T-ROWC": "Untested: written after the last test run.",
+ "T-S1": "untested",
+ "T-SELF": "untested",
+ "T-CLAMP": "written, not run",
+ "CLAMP-RUN": "not reached (the run was stopped before it printed Σ^Π); R-WP-F1 expects Σ^Π on every cell, and F's W on the store will move, since the cells over which W is taken change",
+ "COUNTS": "the counts to be measured on the install; I did not reach them",
+ "FIXMD5": "53dcc581dd2773105163e9ca40a33f6a",
+ "NMARK": "23"
+}

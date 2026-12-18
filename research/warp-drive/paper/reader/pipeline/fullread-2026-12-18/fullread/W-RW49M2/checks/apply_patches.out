@@ -1,0 +1,30 @@
+10 patches; base 83 md5 checked by the caller
+RR45-r2-1 region:
+  W-RW49M2-1   base lines 3314-3315
+  W-RW49M2-2   base lines 3379-3382
+  W-RW49M2-3   base lines 3406-3409
+  W-RW49M2-4   base lines 3428-3429
+  W-RW49M2-5   base lines 3562-3562
+  W-RW49M2-6   base lines 3740-3741
+  W-RW49M2-7   base lines 3953-3954
+  W-RW49M2-8   base lines 3965-3965
+  W-RW49M2-9   base lines 4003-4003
+  W-RW49M2-10  base lines 4041-4042
+  RR45-r2-1 occupies base lines 3269-3272; no patch near it
+applying:
+  applied W-RW49M2-1
+  applied W-RW49M2-2
+  applied W-RW49M2-3
+  applied W-RW49M2-4
+  applied W-RW49M2-5
+  applied W-RW49M2-6
+  applied W-RW49M2-7
+  applied W-RW49M2-8
+  applied W-RW49M2-9
+  applied W-RW49M2-10
+check.sh:
+  labels 5511, computations cited 0, problems 0
+  assemble rc=0
+  chapters: 62 file(s), 5511 label(s) defined, 0 hit(s)
+  lint rc=0
+ALL APPLIED AND CLEAN

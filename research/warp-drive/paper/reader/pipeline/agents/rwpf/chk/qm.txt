@@ -1,0 +1,3 @@
+With a copy of the evaluator's `ceq.py` (md5 4e52c6af, `chk/qmchk.py`), C2(0, 1, 1, 80000) = 0.08725074762, and
+(C2(0, μ⁻², μ⁻¹, 80000)/C2(0, 1, 1, 80000))^(1/2) equals the dump's `w_qm_` to the last bit in all four cases:
+0.04080667603658461, 0.05370487798488818, 0.02294717944101358 and 0.03020025525341112.

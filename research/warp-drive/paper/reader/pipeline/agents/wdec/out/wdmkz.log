@@ -1,0 +1,5 @@
+08:59:42 start avail 8707: /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wdec/wdmkz.py z0:1e-06 z1:ev_lJ
+zeta0 t=1e-06 vertex values quantiles [2.431, 2.4987, 2.9545, 4.8536, 7.317] neighbour ratio max (u, v, x): [0.08568450401566907, 0.08092805494664312, 0.022734707980920366]
+zeta1 ev_lJ vertex values quantiles [0.4532, 0.6545, 0.7092, 0.7668, 0.8963] neighbour ratio max (u, v, x): [0.19611760206032425, 0.15789042102402384, 0.10115214831148395]
+RUSAGE /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wdec/wdmkz.py cpu 4.8 s wall 26.6 s maxrss 420 MB
+09:00:09 end rc 0

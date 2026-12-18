@@ -1,0 +1,4 @@
+08:59:01 chain: start selftest (code_fix, 1 A)
+09:00:43 chain: start wpfrun (code_fix, 1 S, QMIN 6, 1000 nodes)
+09:11:55 chain: start qmchk
+09:11:56 chain: done

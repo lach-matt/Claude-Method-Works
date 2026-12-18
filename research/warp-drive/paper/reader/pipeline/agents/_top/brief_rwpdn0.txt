@@ -1,0 +1,119 @@
+You are R-WP-DN0, an independent line-by-line reader for the reader's edition of the mathematics paper "Five-Dimensional
+Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes". Appendix C's closing lemma (lem:appc-closing in
+proofs/P-APPC2.md) needs, for each case's approximant ĝ, the data checks on the cone N₀: η₀ ≤ η₀^♯ and the part of δ_w
+on N₀. The scoping report S-DATA and its lemmas (notes/reports/S-DATA.md md5 14cc57cf, notes/reports/S-DATA-LEMMAS.md
+8463185c, both fixed copies; notes/reviews/R-S-DATA.md 1dbe1a68 with its table "The builders' tasks, in order" and its
+symbol check notes/reviews/R-S-DATA-symbol_check.py) set builders' tasks B1, B3′, B2, B5 and B9 on N₀. A builder, WP-DN0,
+was asked to do them (its brief S/brief_wpdn0.txt). The author has since decided (notes/DECISIONS.md, 2026-12-13) that
+the theorem is certified for (1, D_A) alone: the D* cases are out of scope, so do not check WP-DN0's D* preparation.
+Its report (notes/reports/WP-DN0.md, md5 ed190402ecb181dea3e6d230eb017129) claims:
+- built in S/wpdn0/code/ (code.md5 ec32b717, every file listed): seed.py fbed6588 (B1; the first version f1b599f2, which
+  WP-DN1 copied, cut every python-flint series to 10 terms, the library's default, and is fixed here with the interface
+  unchanged), caseio.py 51d0e798, derive.py d3e31d46, derive2.py 07173f7f and derive3.py f238bc80 writing the generated
+  tables gen_n0.py 3e2cce72, gen_k.py 7202b5a8 and gen_u.py eeeba6e0, tm.py 884270b4 and b3.py 1e506629 (B3′), b2.py
+  255ecd90 (B2), b5.py 10c430a5 (B5), b9.py 490259a0 (B9), pipeline.sh, run.sh, prepcheck.py and bind.py; outputs in
+  S/wpdn0/out/, each bound by md5 to its inputs in out/BINDING.tsv;
+- selftests: B1 36 pass and 0 fail (required values, three seed values inside independent brackets, a manufactured
+  solution in five transport classes, two negative controls failing as they must, series no longer truncated);
+  derive.py checks (3.6) and its constants against sec:appc-rule's normalisation and 4!, the seed's Ricci tensor zero,
+  T Killing and the formula for a; derive2 checks |Z|² against NABLA2 (8 pairs) and |∇̸D̂T|² = 6β²; derive3 checks
+  NABLA2U polynomial in x and equal to NABLA2 (27 pairs); caseio's (1, D_A) corner digests equal digests.txt; b2 checks
+  D1 (1.3) and Ψ_TTTT(S) = 𝔐(E₄) − 4cΩ̂²S₃(S);
+- enclosures labelled "computed" (interval arithmetic, not PROVED), with the weight z left free (no source fixes it):
+  on (1, D_A) (μ = 1e-5) η₀ ≤ 3.02403e-27, set by e₅ at u* = −2; 𝒥₃ ≤ 6.810e-79 + z·5.556e-86; 𝒥₄ ≤ 6.505e-51 +
+  z·2.482e-51; the D5 sum μ³𝒥₃ + μ⁴𝒥₄ ≤ 6.505e-71 + z·2.482e-71; these (1, D_A) bounds come from the truncation of b3's
+  Taylor models (about 1e-28 per sub-box, K = 16, w = 1/20), the polynomial parts of S₄ being 1e-40 to 1e-44; B2's
+  corner values such as Φ₄(S) ≤ 4.85e-46; on the pilot (μ = 3e-5) η₀ ≤ 5.52144e-17 and the D5 sum ≤ 1.528e-43 +
+  z·2.182e-49;
+- B9 on the pilot (FLOAT): its reading of the integers reproduces B-SOLV's jetcheck_p30.out at ten entries to three
+  digits; on N₀ 𝒢^R ≤ 1.605e-28 and 𝒢^s ≤ 1.788e-28; the corner data match eq:cone-data to 4.5e-34; D1's ∂_v³h and
+  D3 (a) with (3.6) agree to 1.1e-56 on vx, and on vv to 1.1e-57 once the hierarchy's float noise in its order-4 R is
+  set to its exact value 0 (4.6e-31 before); route R's S₄ vanishes on the hierarchy's vacuum jets to a relative 1.8e-28;
+  the carried jets' S₄ is at most 0.374 of b3's bound and route R's |Π| at most 0.0213 of b5's;
+- findings against the lemmas: (1) the "about 10⁻³¹" for 𝒢^R and 𝒢^s on the pilot (S-DATA l.33, 93, 337; R-S-DATA l.88,
+  99, 288 and the B9 row) is B-SOLV's figure before rounding to the printed integers; the printed p = 30 tables give
+  about 1.2e-28 (B-SOLV's own report) and the pilot's integers 1.6e-28 to 1.8e-28, so estimates built on it are about
+  three decades low, (1, D_A) being unaffected (its 𝒢 bounds at most 1.6e-48); (2) D5's remark with D3″ (LEMMAS l.325–
+  329) does not bound ∇̸Φ₄ near the poles, the form for |∇̸X|² having 1 ± x denominators in the xx, 11 and 22 components;
+  the regular variables U2 = (X₁₁ − 2X_xx)/(1+x) and U3 = (X₂₂ − 2X_xx)/(1−x) make it polynomial, S₄, 𝔐(E₄) and ∆̸
+  dividing into them exactly, and its code uses them; (3) (3.6), D1 (1.3) and the corrected D3 (c) hold as fixed; (4)
+  the route it chose for |∇̸ℒ_KΠ| (through Z = ∇̸Π, K ∈ {K₁₃, K₁₄, K₂₃, K₂₄}, 4Σ_K taken as 16·max), since D4 and D5
+  name none;
+- cost about 2,040 CPU-s in all; a full case 85 CPU-s on (1, D_A) and 51 on the pilot, B9 25; peak 360 MB;
+- left open: Φ₄ along N₀ against the float jets (needs an order-5 D1 that no source fixes); nothing PROVED; the
+  (1, D_A) bounds could be tightened by many decades with larger K or smaller w.
+Your job is to find out whether these claims are true, whether the labels are right, and what it takes to make the N₀
+side PROVED. Nothing WP-DN0 says counts until you have checked it.
+
+- Working directory: /home/user/Claude-Method-Works/research/warp-drive/paper/reader/, branch ccr-af9edcf6-9a60sz.
+  Absolute paths. Scratchpad /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad,
+  written S/ below. Work in S/rwpdn0/ only.
+
+WHAT YOU READ.
+- The report notes/reports/WP-DN0.md; the brief S/brief_wpdn0.txt; everything WP-DN0 wrote, S/wpdn0/ (NOTES.md first;
+  code/, out/).
+- S-DATA.md (§1.3, §1.4, §3, §7–§8), S-DATA-LEMMAS.md (D1–D5, D3″, (3.4)–(3.6), (4.1)) and R-S-DATA.md (M1–M6, the task
+  table and the B9 row) in full; notes/reviews/R-WP-DN1.md for how the N₁ side was read.
+- The text by grep and line range, never whole: chapters/87-ten-l5.md (md5 102eaeba; check it first): the definitions
+  of η₀ and δ_w and the inequalities that use them, eq:cone-data, the seed's fields (R_s, W_s, Ω̂_s) and lem:tl5-seed;
+  proofs/P-APPC2.md (md5 a0e95774): sec:appc-rule (the normalisation of the integers), eq:appc-seedform,
+  lem:appc-closing, eq:appc-budgets.
+- The production case S/prodprep/run_s1A/out/ (case.txt md5 a9c98c15… and digests.txt; read only), the pilot table
+  tab_30_z.pkl and s2A_hier.bin where WP-DN0's BINDING.tsv names them, and B-SOLV's report it cites for jetcheck_p30.out.
+
+CHECK:
+1. B1 (seed.py) against the chapter and LEMMAS: every coefficient (R_s from G(R) = H(u, 1/2), e^(2W_s), Ω̂_s, λ, F_μν of
+   (3.4), the frame change (0.1), 𝔗₀, 𝓡̂, ‖D̂T‖) and its outward rounding; rerun the selftest; check the series fix
+   (every flint series sets its length explicitly, no other default can truncate silently) and break one thing in a copy
+   to see that the selftest catches it.
+2. derive, derive2 and derive3: what the symbolic derivations prove, whether the generated tables are what the code
+   evaluates (regenerate them in your copy and compare md5s), and the regular variables U2 and U3: is the division exact
+   and does it make |∇̸X|² polynomial at x = ±1? Settle finding (2) against LEMMAS D5 and say whether it is an M finding
+   about the lemma or a fix the lemma already allows.
+3. B3′ (tm.py, b3.py): the Taylor models in interval arithmetic and their remainders, the cover of [−10, u*] × [−1, 1]
+   (every point covered, no sub-box dropped), and whether the "computed" bounds are enclosures over the whole set or
+   grid values; check the first-row integers are read in sec:appc-rule's normalisation.
+4. B2 and B5 against D2, D4, D5 and (4.1) with (3.5) term by term: the initial value with the S₃(S) term, the ∆̸Π source
+   in Φ₄, the words and multiplicities of D4, the sup over u ≤ u*, the D5 sum, and the A + z·B form (is z really free in
+   the sources, and does any bound need z's range?).
+5. B9: rerun it and check its agreements, and finding (1): read B-SOLV's report and the S-DATA and R-S-DATA lines cited,
+   and say whether 1.2e-28 to 1.8e-28 is right for the pilot's printed integers and what it changes in S-DATA's budget
+   or estimates (name every figure built on the 10⁻³¹).
+6. Reproduce: rerun the (1, D_A) pipeline (about 85 CPU-s) and B9 (25 CPU-s) into S/rwpdn0/ and compare with the outputs
+   bit for bit; check BINDING.tsv against the files.
+7. The route to PROVED on N₀: what separates "computed" from PROVED here (the cover, the remainders, the seed's
+   brackets, any float step), what it costs to close, and whether tightening the (1, D_A) bounds (larger K or smaller w)
+   is needed at all against the thresholds as S-DATA §1.6 states them (η₀^♯ ≈ 2.1·10⁻¹⁸ FLOAT, falling with K₃).
+8. The labels: every figure labelled PROVED, computed, FLOAT or estimated as S-DATA defines them; a grid maximum called
+   an enclosure, or an estimate called computed, is an M finding.
+9. The report's statements of fact about files, md5s, counts and costs, checked against the files.
+
+DELIVER a review at S/reader/reviews/R-WP-DN0.md. Findings graded M (an enclosure that does not hold, a test that does
+not prove what it claims, a false figure, a hazard to the store or to other processes, a FLOAT or grid value labelled
+proved, a step that could lose or corrupt data), m (a gap or mislabel that changes no figure) or n (wording); each with
+file and line, what is wrong, and the fix. A fixed copy of the report at S/rwpdn0/WP-DN0.fixed.md if needed; code changes
+in a copy under S/rwpdn0/code_fix/ with md5s, and the affected tests rerun. Verdict: CONFIRMED, CONFIRMED WITH THE FIXED
+COPY (and fixed code), or NOT CONFIRMED with what would settle it.
+
+RULES.
+- Edit no repository file and commit nothing; write your review only to S/reader/reviews/ in the scratchpad. Never write
+  in the repository root. Do not read method/, drive/, extracted/ or recovered/. Never use the Workflow tool; spawn no
+  subagents. Never push to GitHub. Never run git fetch.
+- p1A is live: NEVER run anything against S/wpdp/runs/p1A and never write anything under S/wpdp/. Never touch
+  S/bsolv/s1C_r. S/prodprep/ is read only.
+- S/wpdn0/ and every other agent's directory are read only; copy what you need into S/rwpdn0/. WP-DN2, WP-DN3, WP-F2 and
+  WP-E2 are running: do not run their programs or touch their files. Never signal a process you did not start: never
+  touch the reference rerun (PID 14955), p1A's workers (worker.sh PIDs 11211 and 11213 and their children), or another
+  agent's jobs.
+- Every job: begin with "echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj; ulimit -v 2500000;",
+  nice 19, OMP_NUM_THREADS=OPENBLAS_NUM_THREADS=MKL_NUM_THREADS=1, PYTHONDONTWRITEBYTECODE=1, one at a time, started only
+  if "free -m" shows more than 4,000 MB available, background commands with an explicit timeout under 100 minutes, about
+  one CPU-hour in all. All four cores are busy, so jobs run slowly. Keep your files under 300 MB. One background waiter
+  per job.
+- Keep notes in S/rwpdn0/NOTES.md as you go; the container restarts without warning, so the notes must let a fresh
+  instance resume. Run "date -u" before writing any time. Refer to the author as they/them. Plain prose, no AI language.
+
+HAND BACK once, when the review is written, with: the verdict; the findings by grade, one line each; finding (1) settled
+with the figures it changes; finding (2) settled; the route to PROVED on N₀ with its cost; the review's path and md5, and
+the fixed copy's and fixed code's if any. If a write to S/reader/reviews/ is refused, put the whole review in your
+hand-back text instead.

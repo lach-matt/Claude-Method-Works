@@ -1,0 +1,23 @@
+start 2026-12-13T05:40:37Z free 9570: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpprov2/w/prov/s1file.py selftest
+ok   a dump file gives the dump's binary64 exactly
+ok   the four forms agree (hex 0x1.e811fb19ff643p-14)
+ok   another case is refused [the file is for case [1, 'A'], not [2, 'A']]
+ok   bytes changed under the .sha256 are refused [/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-2]
+ok   a value changed with a fresh .sha256 but the old id is refused [the file does not give its own id (altered after writing)]
+ok   a rational that is no binary64 (1/3) is refused [s1, s1_hex, s1_repr and s1_dec are not one binary64 (1/3)]
+ok   an empty .sha256 is refused [/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-2]
+ok   a missing .sha256 is refused [/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-2]
+ok   H route K3 2750: s1 = 0.00011635 <= H's 2327/20000000 < next binary64; run digest c4ac9e321051
+ok   H route K3 13856468.9: s1 = 2.30939e-08 <= H's 230939/10000000000000 < next binary64; run digest 57ad86df85f0
+ok   an H run record whose stdout was changed is refused [the H run record does not give its own digest]
+ok   one binary64 above the rounded-down value is refused [s1 is not the largest binary64 at or below H's number 2327/20000000]
+ok   arguments that do not give the recorded H run are refused [the H run record does not give its own digest]
+ok   the same with the run digest recomputed is refused (h.s1_choice rerun on the arguments) [h.s1_choice on the recorded arguments does not give 2327/20000000]
+ok   no file: the dump's value, said so
+ok   no file in a pure run is refused [T: a pure run takes s1 from an s1 file (WPPROV_S1), not from the evalu]
+ok   the dump file: equal to the dump
+ok   an H file: another value, marked NOT equal to the dump
+ok   an s1 above the dump's HMAX is refused [T: s1 0.00011635 exceeds the evaluator's HMAX 5.8175e-05: the dump's l]
+19 checks, 0 failed
+CPURUN rc 0 cpu_user 0.2 cpu_sys 0.0 wall 2.1 maxrss_MB 38
+end 2026-12-13T05:40:39Z rc 0

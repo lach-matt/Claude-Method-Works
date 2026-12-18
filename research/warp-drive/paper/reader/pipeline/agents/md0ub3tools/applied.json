@@ -1,0 +1,534 @@
+[
+{
+"name": "T1",
+"file": "71-explicit-constants.md",
+"at": 2911,
+"old": 9,
+"new": 12
+},
+{
+"name": "T2",
+"file": "71-explicit-constants.md",
+"at": 3635,
+"old": 2,
+"new": 4
+},
+{
+"name": "T14",
+"file": "71-explicit-constants.md",
+"at": 3675,
+"old": 2,
+"new": 2
+},
+{
+"name": "T15",
+"file": "71-explicit-constants.md",
+"at": 3686,
+"old": 2,
+"new": 3
+},
+{
+"name": "T3",
+"file": "71-explicit-constants.md",
+"at": 3721,
+"old": 35,
+"new": 234
+},
+{
+"name": "T4",
+"file": "71-explicit-constants.md",
+"at": 3975,
+"old": 5,
+"new": 5
+},
+{
+"name": "T5",
+"file": "71-explicit-constants.md",
+"at": 2419,
+"old": 9,
+"new": 11
+},
+{
+"name": "T13",
+"file": "71-explicit-constants.md",
+"at": 2585,
+"old": 6,
+"new": 8
+},
+{
+"name": "T6",
+"file": "71-explicit-constants.md",
+"at": 2610,
+"old": 5,
+"new": 5
+},
+{
+"name": "T7",
+"file": "71-explicit-constants.md",
+"at": 2631,
+"old": 1,
+"new": 1
+},
+{
+"name": "T8",
+"file": "71-explicit-constants.md",
+"at": 2637,
+"old": 6,
+"new": 6
+},
+{
+"name": "T9",
+"file": "71-explicit-constants.md",
+"at": 2652,
+"old": 3,
+"new": 3
+},
+{
+"name": "T10",
+"file": "71-explicit-constants.md",
+"at": 2673,
+"old": 3,
+"new": 3
+},
+{
+"name": "T11",
+"file": "71-explicit-constants.md",
+"at": 2679,
+"old": 3,
+"new": 5
+},
+{
+"name": "T12",
+"file": "71-explicit-constants.md",
+"at": 2691,
+"old": 16,
+"new": 18
+},
+{
+"name": "T16",
+"file": "71-explicit-constants.md",
+"at": 5800,
+"old": 2,
+"new": 3
+},
+{
+"name": "U1",
+"file": "71-explicit-constants.md",
+"at": 22,
+"old": 7,
+"new": 7
+},
+{
+"name": "U2",
+"file": "71-explicit-constants.md",
+"at": 30,
+"old": 2,
+"new": 3
+},
+{
+"name": "U3",
+"file": "71-explicit-constants.md",
+"at": 41,
+"old": 1,
+"new": 1
+},
+{
+"name": "U3a",
+"file": "71-explicit-constants.md",
+"at": 94,
+"old": 5,
+"new": 6
+},
+{
+"name": "U4",
+"file": "71-explicit-constants.md",
+"at": 1506,
+"old": 3,
+"new": 4
+},
+{
+"name": "U5",
+"file": "71-explicit-constants.md",
+"at": 1514,
+"old": 4,
+"new": 4
+},
+{
+"name": "U6",
+"file": "71-explicit-constants.md",
+"at": 1828,
+"old": 1,
+"new": 1
+},
+{
+"name": "U6a",
+"file": "71-explicit-constants.md",
+"at": 1835,
+"old": 3,
+"new": 3
+},
+{
+"name": "U7",
+"file": "71-explicit-constants.md",
+"at": 2227,
+"old": 11,
+"new": 12
+},
+{
+"name": "U8",
+"file": "71-explicit-constants.md",
+"at": 2240,
+"old": 28,
+"new": 29
+},
+{
+"name": "U9",
+"file": "71-explicit-constants.md",
+"at": 2272,
+"old": 20,
+"new": 22
+},
+{
+"name": "U10",
+"file": "71-explicit-constants.md",
+"at": 2542,
+"old": 2,
+"new": 2
+},
+{
+"name": "U11",
+"file": "71-explicit-constants.md",
+"at": 2621,
+"old": 1,
+"new": 1
+},
+{
+"name": "U12",
+"file": "71-explicit-constants.md",
+"at": 2638,
+"old": 1,
+"new": 1
+},
+{
+"name": "U13",
+"file": "71-explicit-constants.md",
+"at": 2644,
+"old": 6,
+"new": 6
+},
+{
+"name": "U14",
+"file": "71-explicit-constants.md",
+"at": 2659,
+"old": 3,
+"new": 4
+},
+{
+"name": "U15",
+"file": "71-explicit-constants.md",
+"at": 2699,
+"old": 18,
+"new": 16
+},
+{
+"name": "U16",
+"file": "71-explicit-constants.md",
+"at": 2722,
+"old": 1,
+"new": 1
+},
+{
+"name": "U17",
+"file": "71-explicit-constants.md",
+"at": 2728,
+"old": 4,
+"new": 4
+},
+{
+"name": "U18",
+"file": "71-explicit-constants.md",
+"at": 2740,
+"old": 44,
+"new": 44
+},
+{
+"name": "U19",
+"file": "71-explicit-constants.md",
+"at": 2804,
+"old": 34,
+"new": 35
+},
+{
+"name": "U20",
+"file": "71-explicit-constants.md",
+"at": 2840,
+"old": 39,
+"new": 56
+},
+{
+"name": "U21",
+"file": "71-explicit-constants.md",
+"at": 2918,
+"old": 2,
+"new": 2
+},
+{
+"name": "U22",
+"file": "71-explicit-constants.md",
+"at": 3607,
+"old": 1,
+"new": 1
+},
+{
+"name": "U22b",
+"file": "71-explicit-constants.md",
+"at": 3613,
+"old": 2,
+"new": 1
+},
+{
+"name": "U23",
+"file": "71-explicit-constants.md",
+"at": 4626,
+"old": 2,
+"new": 2
+},
+{
+"name": "U24",
+"file": "71-explicit-constants.md",
+"at": 4939,
+"old": 1,
+"new": 1
+},
+{
+"name": "U25",
+"file": "71-explicit-constants.md",
+"at": 5013,
+"old": 2,
+"new": 2
+},
+{
+"name": "U26",
+"file": "71-explicit-constants.md",
+"at": 5096,
+"old": 2,
+"new": 1
+},
+{
+"name": "U27",
+"file": "71-explicit-constants.md",
+"at": 5115,
+"old": 30,
+"new": 29
+},
+{
+"name": "U28",
+"file": "71-explicit-constants.md",
+"at": 5161,
+"old": 1,
+"new": 1
+},
+{
+"name": "U29",
+"file": "71-explicit-constants.md",
+"at": 5176,
+"old": 2,
+"new": 2
+},
+{
+"name": "U30",
+"file": "71-explicit-constants.md",
+"at": 5189,
+"old": 5,
+"new": 3
+},
+{
+"name": "U31",
+"file": "71-explicit-constants.md",
+"at": 5200,
+"old": 2,
+"new": 2
+},
+{
+"name": "U32",
+"file": "71-explicit-constants.md",
+"at": 5206,
+"old": 1,
+"new": 1
+},
+{
+"name": "U33",
+"file": "71-explicit-constants.md",
+"at": 5223,
+"old": 1,
+"new": 1
+},
+{
+"name": "U34",
+"file": "71-explicit-constants.md",
+"at": 5338,
+"old": 6,
+"new": 6
+},
+{
+"name": "U35",
+"file": "71-explicit-constants.md",
+"at": 5350,
+"old": 1,
+"new": 1
+},
+{
+"name": "U36",
+"file": "71-explicit-constants.md",
+"at": 5367,
+"old": 6,
+"new": 6
+},
+{
+"name": "U37",
+"file": "71-explicit-constants.md",
+"at": 5375,
+"old": 1,
+"new": 1
+},
+{
+"name": "U38",
+"file": "71-explicit-constants.md",
+"at": 5386,
+"old": 7,
+"new": 6
+},
+{
+"name": "U39",
+"file": "71-explicit-constants.md",
+"at": 5416,
+"old": 8,
+"new": 7
+},
+{
+"name": "U40",
+"file": "71-explicit-constants.md",
+"at": 5628,
+"old": 10,
+"new": 9
+},
+{
+"name": "U41",
+"file": "71-explicit-constants.md",
+"at": 5718,
+"old": 10,
+"new": 10
+},
+{
+"name": "U41a",
+"file": "71-explicit-constants.md",
+"at": 5744,
+"old": 3,
+"new": 6
+},
+{
+"name": "U42",
+"file": "71-explicit-constants.md",
+"at": 5822,
+"old": 2,
+"new": 1
+},
+{
+"name": "U43a",
+"file": "71-explicit-constants.md",
+"at": 5827,
+"old": 1,
+"new": 2
+},
+{
+"name": "U43",
+"file": "71-explicit-constants.md",
+"at": 5845,
+"old": 2,
+"new": 5
+},
+{
+"name": "U44a",
+"file": "71-explicit-constants.md",
+"at": 6352,
+"old": 1,
+"new": 2
+},
+{
+"name": "U44",
+"file": "71-explicit-constants.md",
+"at": 6359,
+"old": 2,
+"new": 2
+},
+{
+"name": "U45",
+"file": "71-explicit-constants.md",
+"at": 6371,
+"old": 1,
+"new": 2
+},
+{
+"name": "U46",
+"file": "71-explicit-constants.md",
+"at": 6413,
+"old": 13,
+"new": 13
+},
+{
+"name": "U47",
+"file": "71-explicit-constants.md",
+"at": 6449,
+"old": 1,
+"new": 1
+},
+{
+"name": "U48",
+"file": "00-front.md",
+"at": 36,
+"old": 2,
+"new": 2
+},
+{
+"name": "U49",
+"file": "01-introduction.md",
+"at": 155,
+"old": 3,
+"new": 3
+},
+{
+"name": "U50",
+"file": "03-theorems.md",
+"at": 316,
+"old": 4,
+"new": 3
+},
+{
+"name": "U50a",
+"file": "03-theorems.md",
+"at": 362,
+"old": 5,
+"new": 6
+},
+{
+"name": "U51",
+"file": "90-scope.md",
+"at": 73,
+"old": 5,
+"new": 6
+},
+{
+"name": "U52",
+"file": "90-scope.md",
+"at": 80,
+"old": 1,
+"new": 1
+},
+{
+"name": "U53",
+"file": "90-scope.md",
+"at": 83,
+"old": 2,
+"new": 3
+}
+]

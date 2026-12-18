@@ -1,0 +1,10 @@
+eq:own-box-p, psi = phi(v) Y_l, v = t + r:
+  holds for l = 0..4 and p in {3/2, 2, 5/2, 7/3} at a sample point (residual < 1e-25)
+  p = 3/2: 3 - 2p = 0 , p^2 - 2p = -3/4 , p(p+1) = 15/4
+eq:cutoff-ode / the bracket of lem:own-self-similar, F = f(s) Y_l, s = (v - v1)/r, flat:
+  holds for l = 0..4, p in {2, 5/2, 10/3}
+2F1(p+l, p-l-2; p-1/2; s/2) coefficient ratio equals eq:cutoff-weight-recursion: True
+a+b+1 = 2c: True ; ab = p^2-2p-l(l+2): True
+flat recursion: (3-2q) d_v M_2q + (Lap + (q-1)^2 - 2(q-1)) M_2q-2 = 0, and (q-1)^2-2(q-1) = (q - 3)*(q - 1)
+cutoff-recursion at q = p+n+2: 2q-5 = 2*n + 2*p - 1 ; (q-2)(q-4) = (n + p)*(n + p - 2)
+2F1 solves the bracket ODE on [0, 3/2], p in Pi, l <= 8: max residual 1.1373e-36

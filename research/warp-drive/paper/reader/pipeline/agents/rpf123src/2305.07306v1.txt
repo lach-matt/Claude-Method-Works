@@ -1,0 +1,834 @@
+                                            The “neighborhood theorem” for the general
+                                            relativistic characteristic Cauchy problem in
+arXiv:2305.07306v1 [gr-qc] 12 May 2023
+
+
+
+
+                                                           higher dimensions∗
+                                                                         Piotr T. Chruściel†
+                                                                         Roger Tagne Wafo‡
+                                                                           Finnian Gray†
+                                                                            May 15, 2023
+
+
+
+                                         Contents
+
+                                         Contents                                                                             1
+
+                                         1 Introduction                                                                       2
+
+                                         2 Doubly-null systems                                                                3
+                                           2.1 Doubly null frames . . . . . . . . . . . . . . . . . . . . . . . . . .         4
+                                           2.2 The doubly-null decomposition of Weyl-type tensors . . . . . . .               5
+                                           2.3 The equations . . . . . . . . . . . . . . . . . . . . . . . . . . . . .        6
+
+                                         3 Closed subsystems
+                                                                    with symmetric hyperbolic principal part                 6
+                                           3.1 α, (β, Ψ) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .        7
+                                                              
+                                           3.2 (β̊ , Ψ̊) , Φ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .      7
+                                                             
+                                           3.3 (β , Ψ) , α . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .        8
+                                           3.4 (σab , Ψ̊abc , πabcd ) . . . . . . . . . . . . . . . . . . . . . . . . . . .   8
+
+                                         4 The proof                                                                          9
+
+                                         A Bianchi identities                                                                 11
+                                           ∗ Preprint UWThPh-2023-15
+                                           † University of Vienna, Faculty of Physics, Boltzmanngasse 5, A 1090 Vienna
+                                           ‡ Département   de Mathématiques et Informatique, Faculté des Sciences, Université de
+                                         Douala
+
+
+
+
+                                                                                    1
+1 INTRODUCTION                                                                       2
+
+
+B The null frame decomposition of the Bianchi equations in higher
+  dimensions                                                                  11
+  B.1 Rotation coeﬃcients . . . . . . . . . . . . . . . . . . . . . . . . . 11
+  B.2 Bianchi equations . . . . . . . . . . . . . . . . . . . . . . . . . . . 14
+
+References                                                                          16
+
+                                           Abstract
+          We show that the maximal globally hyperbolic solution of the initial-
+       value problem for the higher-dimensional vacuum Einstein equations on
+       two transversally intersecting characteristic hypersurfaces contains a fu-
+       ture neighborhood of the hypersurfaces.
+
+
+1      Introduction
+A classical theorem of Rendall [13] shows that characteristic initial data for the
+vacuum Einstein equations on two three-dimensional characteristic hypersur-
+faces intersecting transversally at a submanifold S lead to a vacuum spacetime
+that covers a future neighborhood of S. The result has been extended to higher
+dimensions in [2]. It has been shown in [8] that the maximal developement of the
+data covers in fact a whole neighborhood of the initial data hypersurfaces when
+S is a sphere, and the same result has been established in [1] for all topologies of
+S. The object of this work is to generalise this result to all higher dimensions.
+    For this we check that the vacuum Einstein equations, possibly with a cos-
+mological constant, can be written in a form to which the results in [1] apply.
+We note that there are at least two avenues of approach here. The ﬁrst is to use
+the usual wave-coordinates reduction of the Einstein equations. There arises,
+however, an apparent diﬃculty, that the estimates developed in [1] are based
+on a doubly-null coordinate system, but the transition to such coordinates from
+harmonic ones can lead to a loss of two derivatives. While this does not al-
+low one to use directly the estimates of [1], a tame version of these together
+with the Nash-Moser iteration scheme can be used to solve the problem. We
+will not provide any details of such an argument here but present instead an
+approach based on Bianchi identities, which has the potential to be useful for
+other future problems. The idea goes back to an observation of Senovilla [15],
+that the Bianchi identities also lead to a symmetric hyperbolic system of equa-
+tions in higher dimensions. It then remains to check that, similarly to the
+four-dimensional problem, these equations can be written in a form to which
+suitable estimates apply. In eﬀect, we show that the Christodoulou-Klainerman
+version [3] of the four-dimensional Newman-Penrose formalism has an obvious
+counterpart in higher dimensions.1 This allows us to prove:
+
+Theorem 1.1 The maximal globally hyperbolic development of smooth initial
+data for vacuum Einstein equations with a (possibly zero) cosmological constant
+    1 Compare [5, 9] and references therein.
+2 DOUBLY-NULL SYSTEMS                                                                     3
+
+
+Λ ∈ R, on two characteristic hypersurfaces intersecting transversally, contains
+a future neighborhood of the initial data hypersurfaces.
+
+   We have formulated the theorem in the smooth category for simplicity, but
+the result remains true in suitable Sobolev spaces, as can be checked by chasing
+various losses of diﬀerentiability in the reformulation of Einstein equations as a
+system to which the estimates of [1] apply.
+   A formal proof of Theorem 1.1 can be found in Section 4. To prove this
+theorem we need the principal part of a subset of the Bianchi equations, pre-
+sented in Appendix A. For future reference we give the full form of all Bianchi
+equations in Appendix B.
+   Once this paper was written we found that the system of equations consid-
+ered here has already been derived in [14] for related purposes (compare [4]).
+An alternative proof of our Theorem 1.1 is given as Theorem A.1 there with
+a minor diﬀerence, namely compactness of the intersection is assumed. In our
+approach this hypothesis is not necessary, using standard domain-of-dependence
+arguments.
+
+
+2       Doubly-null systems
+We will write the vacuum Einstein equations in a form suitable for the estimates
+of [1], namely
+                               Aµ ∂µ f = l.o.t. ,                           (2.1)
+with (xµ = (u, v, xA ), A = 2, . . . , n, where l.o.t. denotes a smooth function of
+f and of the coordinates, and where the coeﬃcients Aµ are allowed to depend
+upon f . For this the ﬁeld f should be written in the form
+                                              
+                                            ϕ
+                                    f=            ,                           (2.2)
+                                            ψ
+
+with
+                                                  
+    u        Auϕϕ   0           v         0    0
+ A =                        and A =                      satisfying Avψψ > 0, Auϕϕ > 0.
+              0     0                     0   Avψψ
+                                                                            (2.3)
+Thus the only non-vanishing components of Au are contained in the block Auϕϕ ,
+and those of Av are contained in the block Avψψ .
+   The key assumption in [1] was the existence of a scalar product h·, ·i so that
+                                            
+                            ∂µ hf1 , Aµ f2 i = l.o.t.                       (2.4)
+
+for all ﬁelds f1 and f2 . This will be the case when the matrices Aµ are symmetric
+with respect to h·, ·i, as assumed in [1]. The main point of this work is to
+establish this.
+2 DOUBLY-NULL SYSTEMS                                                          4
+
+
+2.1       Doubly null frames
+We start by describing our framework. We follow closely the notation and
+presentation in [1], which in turn follows [7].
+   Consider any ﬁeld of vectors ei such that
+                                                        
+                                                0 −2 0
+                    (gij ) := (g(ei , ej )) =  −2 0  0 ,          (2.5)
+                                                0  0 δba
+
+where indices i, j etc. run from 0 to n, while indices a, b etc. run from 2 to n.
+One therefore has
+                                                           
+                                              0   −1/2 0
+                  (g ij ) := g(θi , θj ) =  −1/2  0     0 ,
+                                              0    0    δba
+
+where {θi } is a basis of T ∗ M dual to {ei }. If ui is the usual Lorentzian or-
+thonormal basis of T M ,
+
+                      g(ui , uj ) = ηij = diag(−1, 1, . . . , 1) ,
+
+then a basis {ei } as above can be constructed by setting
+
+                  ea = ua ,     e0 = u0 + u1 ,      e1 = −u0 + u1 .
+
+   We let
+                              S = Vect({e2 , . . . , en }) ,
+where Vect(Ω) denotes the vector space spanned by the elements of the set Ω.
+  For any connection D we deﬁne the connection coeﬃcients Γi j k by the for-
+mula
+                            Γi j k := θj (Dei ek ) ,
+so that
+                                   Dei ek = Γi j k ej .
+The connection D has no torsion if and only if
+
+                              Dei ek − Dek ei = [ei , ek ] ,
+
+and it is metric compatible if and only if
+
+                  Di gjk ≡ (Dei g)(ej , ek ) = −Γijk − Γikj = 0 .           (2.6)
+
+Here and elsewhere,
+                                   Γijk := gjℓ Γi ℓ k .
+2 DOUBLY-NULL SYSTEMS                                                                    5
+
+
+2.2     The doubly-null decomposition of Weyl-type tensors
+Let di jkl be any tensor ﬁeld with the symmetries of the Weyl tensor,
+
+           dijkl = dklij ,   dijkl = −djikl ,    g jk dijkl = 0 ,   di[jkl] = 0 .    (2.7)
+
+We decompose di jkl into its null components, relative to the null pair {e0 , e1 },
+as follows:2
+
+              α(X, Y ) = d(X, e1 , Y, e1 ) , α(X, Y ) = d(X, e0 , Y, e0 ) , (2.8a)
+                       1                              1
+              β(X) = d(X, e1 , e1 , e0 ) , β(X) = d(X, e0 , e1 , e0 ) ,     (2.8b)
+                       2                              2
+                 1                                   1
+              ρ = d(e1 , e0 , e1 , e0 ) , σ(X, Y ) := d(X, Y, e1 , e0 ) ,   (2.8c)
+                 4                                   2
+              Φ(X, Y ) = d(X, e1 , Y, e0 ) ,                                (2.8d)
+              Ψ(X, Y, Z) = d(X, Y, Z, e0 ) , Ψ(X, Y, Z) = d(X, Y, Z, e1 ) , (2.8e)
+              π(V, X, Y, Z) = d(V, X, Y, Z) ,                                       (2.8f)
+
+where V, X, Y and Z are arbitrary vector ﬁelds orthogonal to e0 and e1 . The
+ﬁelds α and α are symmetric and traceless. From (2.8) together with the sym-
+metries of the Weyl tensor one ﬁnds
+
+                    da1b1 = αab ,            da0b0 = αab ,                          (2.9a)
+                    da110 = 2β a ,          da010 = 2βa ,                           (2.9b)
+                     d1010 = 4ρ ,         dab10 = 2σab = 2Φ[ab] ,                   (2.9c)
+                   dabc1 = Ψabc ,            dabc0 = Ψabc ,                         (2.9d)
+                    da1b0 = Φab ,            dabcd = π abcd .                       (2.9e)
+
+   Furthermore,
+                         Φ[ab] = σab ,    Ψ[abc] = Ψ[abc] = 0 ,                     (2.10)
+The vanishing of the traces of the Weyl tensor gives
+
+        trh α = trh α = 0 , ρ = − 12 trh Φ , β c = hab Ψbca , βc = −hab Ψbca ,
+              π c acb ≡ hcd πacbd = Φ(ab) , π ab ab ≡ hac hbd πabcd = −2ρ .         (2.11)
+
+In particular we see that ρ is determined by a double trace of πabcd , and does
+therefore not need to be considered as a separate variable.
+   The following symmetry rules are useful in deriving an explicit form of the
+equations:
+
+ e0 ↔ e1 , α ↔ α , Ψ ↔ Ψ , ρ ↔ ρ , β ↔ −β , Φab ↔ Φba , σab ↔ −σab , (2.12)
+   2 In spacetime dimension four, our e corresponds to e in [1], while e here is denoted by
+                                       0                4               1
+e3 in this last reference.
+3 CLOSED SUBSYSTEMS WITH SYMMETRIC HYPERBOLIC PRINCIPAL PART6
+
+
+2.3     The equations
+Recall the second Bianchi identity for a Levi-Civita connection D,
+
+                     Di Rjkℓm + Dj Rkiℓm + Dk Rijℓm = 0 .                  (2.13)
+
+Contracting i with m one obtains
+
+                        Di Rjkℓ i + Dj Rkℓ − Dk Rjℓ = 0 .                  (2.14)
+
+Inserting into this equation the expression for the Riemann tensor in terms of
+the Weyl and Ricci tensors,
+                                                                
+                   Rjkℓ i = Wjkℓ i + 2 gℓ[j Lk] i − δ i [j Lk]ℓ          (2.15)
+
+where
+                                 1            1
+                       Lij :=       Rij −           Rgij ,                 (2.16)
+                                n−1       2n(n − 1)
+we obtain
+                       Di W i jkℓ = g im Di W mjkℓ ≡ Jjkℓ ,                (2.17)
+where
+                           2(n − 2)             n−2
+                 Jjkℓ :=            D[k Rℓ]j −          gj[ℓ Dk] R .       (2.18)
+                            n−1                n(n − 1)
+Here, and elsewhere, square brackets around a set of ℓ indices denote antisym-
+metrization with a multiplicative factor 1/ℓ!.
+    From now on we assume that we have a solution of the Einstein equations,
+possibly with a cosmological constant Λ 6= 0, thus the Ricci tensor is propor-
+tional to the metric and
+                                   Jjkℓ ≡ 0 .                            (2.19)
+
+
+3     Closed subsystems with symmetric hyperbolic
+      principal part
+The Bianchi identities imply a set of equations for the Weyl tensor, the principal
+part of which is derived in Appendix A. (The full set of equations, the details of
+which are not needed for the proof of Theorem 1.1, are presented in Appendix B.)
+From these equations we can derive a closed system of equations to which the
+estimates of [1] apply. We list and analyse the relevant subsystems in what
+follows.
+    The symbol “l.o.t.” in the equations below denotes polynomials in the rota-
+tion coeﬃcients and the tetrad components of the Weyl tensor, with coeﬃcients
+which are rational functions of the tetrad.
+3 CLOSED SUBSYSTEMS WITH SYMMETRIC HYPERBOLIC PRINCIPAL PART7
+
+                     
+3.1      α, (β, Ψ)
+The coupled system for α , β                 and Ψ reads (Equations (A.2a), (A.1c) and
+(A.1f))
+                    e0 (αab ) =            −e(a (β b) ) − ec (Ψc (ab) ) + l.o.t.,     (3.1a)
+                     e1 (β a ) =           −eb (αa b ) + l.o.t.,                      (3.1b)
+                   e1 (Ψabc ) =            −ea (αbc ) + eb (αac ) + l.o.t. .          (3.1c)
+   Let                                                                     
+                              ϕ                                         βa
+                   f=                  ,    ψ = (αab ) ,    ϕ=                    .    (3.2)
+                              ψ                                        Ψabc
+We consider the scalar product
+                              
+                      ϕ       ϕ̂                             1
+         hf, fˆi ≡ h      ,        i := αab α̂ab + β a β̂ a + Ψabc Ψ̂abc .             (3.3)
+                      ψ       ψ̂                             2
+In order to check symmetric-hyperbolicity we rewrite (3.1) as
+                           e0 (αab )        = −M c ab ec (ϕ) + l.o.t.,                (3.4a)
+                                                     c
+                              e1 (β a )     = −L a ec (ψ) + l.o.t.,                   (3.4b)
+                                                     d
+                          e1 (Ψabc )        = −L abc ed (ψ) + l.o.t. .                (3.4c)
+Since the left-hand side is diagonal, to check the symmetric-hyperbolic character
+of this system it suﬃces to check the symmetry of the symbol of the operator
+−Aa ea appearing on the right-hand side. For k ∈ T ∗ S we can write
+                                                      
+                     ⊥          a           0    M (k)
+                   A (k) := A ka =                       ,                  (3.5)
+                                          L(k)      0
+where the notation should be clear from (3.4). Then
+                                                  
+             ⊥    ˆ           ϕ         ⊥        ϕ̂
+        hf, A (k)f i ≡ h            , A (k)            i
+                              ψ                  ψ̂
+                                                         1                    
+             = αab ka β̂ b + kc Ψ̂c ab + β a kb α̂a b + Ψabc ka α̂bc − kb α̂ac
+                                                          2
+             = αab ka β̂ b + α̂ab ka β b + αab kc Ψ̂c ab + α̂ab kc Ψc ab .             (3.6)
+
+The last line is obviously symmetric under interchange of f and fˆ, which shows
+that the system is indeed symmetric hyperbolic, as desired.
+                      
+3.2      (β̊ , Ψ̊) , Φ
+In order to obtain a symmetric hyperbolic system for all components of the
+Weyl tensor it will be convenient to write a system of equations where some
+ﬁelds appear twice. For this we introduce
+                                  β̊ := β        and        Ψ̊ = Ψ .
+3 CLOSED SUBSYSTEMS WITH SYMMETRIC HYPERBOLIC PRINCIPAL PART8
+
+
+Should one need a direct existence theorem for the solution in the current setting,
+one would need to show that initial data for which β̊ = β initially lead to
+solutions were this equality holds everywhere. However, we do not need an
+existence theorem, but a system of equations where suitable estimates apply.
+Indeed, we start with a solution of the vacuum Einstein equations, deﬁne all the
+ﬁeld as above, and thus the equality β̊ = β hold everywhere. In particular it
+does not matter in the “l.o.t.” terms whether or not β there is taken to be β̊ or
+β. For deﬁniteness we make the latter choice here, though other choices could
+be more convenient for other purposes.
+    We put together Equations (A.1b), (A.1g ) and (A.2b) and obtain the fol-
+lowing closed system
+
+                            e0 (β̊ a ) =      eb (Φa b ) + l.o.t. ,                          (3.7a)
+                       e0 (Ψ̊abc ) =          eb (Φca ) − ea (Φcb ) + l.o.t. ,               (3.7b)
+                                                                c
+                        e1 (Φab ) =           eb (β̊ a ) − ec (Ψ̊ ba ) + l.o.t. .            (3.7c)
+
+Calculations identical to those in Section 3.1 show that the principal part of this
+system is symmetric hyperbolic.
+                        
+3.3       (β , Ψ) , α
+A closed system for β , Ψ and α is given by (A.1d), (A.1f) and (A.2b):
+
+                         e0 (βa ) =          eb (αa b ) + l.o.t. ,                           (3.8a)
+                      e0 (Ψabc ) =           −ea (αbc ) + eb (αac ) + l.o.t. ,               (3.8b)
+                       e1 (αab ) =           e(a (βb) ) − ec Ψc (ab) + l.o.t. .              (3.8c)
+
+This system can be obtained by the symmetry operations (2.12) from the system
+considered in Section 3.1, and symmetric-hyperbolicity easily follows.
+
+3.4      (σab , Ψ̊abc , πabcd )
+We let
+                                             Ψ̊abc := Ψabc                                    (3.9)
+and consider the system of equations (A.3a), (A.3b) and (A.4a) for the ﬁelds
+(σab , Ψ̊abc , πabcd ):
+
+                       e0 (σab ) = ec (Ψ̊ab c ) + l.o.t. ,                                  (3.10a)
+                     e0 (πabcd ) = eb (Ψ̊cda ) − ea (Ψ̊cdb ) + l.o.t. ,                     (3.10b)
+                      e1 (Ψ̊abc ) = ec (σab ) − ed (π d cab ) + l.o.t. ,                    (3.10c)
+
+as well as                                                                       
+                                ϕ                                          σab
+                    f=                  ,   ϕ = (Ψ̊abc ) ,    ψ=                        .    (3.11)
+                                ψ                                         πabcd
+4 THE PROOF                                                                                    9
+
+
+We consider the scalar product
+                                          1                      ˆ
+                    hf, fˆi := σab σ̂ ab + πabcd π̂ abcd + Ψ̊abc Ψ̊abc .                   (3.12)
+                                          2
+As before it suﬃces to check the symmetry of the symbol A⊥ (k) of the operator
+−Aa ea appearing on the right-hand side of (3.10). We ﬁnd
+                                           
+                           ϕ               ϕ̂
+    hf, A⊥ (k)fˆi ≡ h           , A⊥ (k)       i
+                           ψ               ψ̂
+                   ˆ         1         ˆ               
+                                                ˆΨcdb + Ψ̊abc (kc σ̂ ab − kd π̂ d cab )
+         = σ ab kc Ψ̊ab c + π abcd kb Ψ̊cda − ka˚
+                             2
+                   ˆ c                            ˆ
+         = σ kc Ψ̊ab + Ψ̊abc kc σ̂ ab + π abcd kb Ψ̊cda + Ψ̊cda k b π̂ a b cd ,
+              ab
+                                                                                     (3.13)
+
+which is symmetric under interchange of f and fˆ, as desired.
+
+
+4     The proof
+We are ready to pass to the proof of Theorem 1.1, which is essentially a repe-
+tition of the four-dimensional proof in [1]. We verify some possibly-dimension-
+dependent steps of the argument for the convenience of the reader.
+    We will use a set of equations, emphasised by Friedrich (see [6] and references
+therein), for a frame ﬁeld ei = ei µ ∂µ :
+
+               [ep , eq ] = (Γp l q − Γq l p ) el ,                                        (4.1a)
+               ep (Γq i j ) − eq (Γp i j ) − 2 Γk i j Γ[p k q] + 2 Γ[p i |k| Γq] k j
+                                   2                                 2R
+                  = di jpq +              i
+                                         δ[p Rq]j − gj[p Rq] i +                     i
+                                                                              gj[p δq] .   (4.1b)
+                               n−1                                n(n − 1)
+Here the indices i, j, etc. are frame indices running from 0 to n, with Greek
+indices being coordinate indices running over the same range. The ﬁrst equation
+(4.1a) says that Γ has no torsion. This, together with the requirement that
+the Γijk ’s be anti-symmetric in the last two-indices implies that Γ is the Levi-
+Civita connection of g. When dijkl has the symmetries of the Weyl tensor, the
+left-hand-side of (4.1b) is simply the deﬁnition of the curvature tensor of the
+connection Γ, with dijkl being the Weyl tensor, Rij being the Ricci tensor and
+R the Ricci scalar.
+    Next, given a metric g, a standard construction (see, e.g., Section 4 of [1])
+gives a coordinate system (xµ ) ≡ (u, v, xA ), A ∈ {2, . . . , n}, where ∇u and ∇v
+are null, with the vector ﬁelds ei , i = 0, 1, . . . , n, as in (2.5) and of the form
+
+                           e1 = ∂u ,      e0 = e0 v ∂v + e0 A ∂A .                          (4.2)
+
+With this choice of tetrad, (4.1a) becomes an evolution equation for the tetrad
+coeﬃcients ei µ
+                     [e1 , ei ] ≡ ∂u ei µ ∂µ = (Γ1 l i − Γi l 1 ) el .     (4.3)
+4 THE PROOF                                                                                      10
+
+
+By construction, the ∂u ea ’s have no u and v components, which gives the iden-
+tities
+                    0 = (Γ1 1 a − Γa 1 1 ) = (Γ1 0 a − Γa 0 1 ) .         (4.4)
+                                                       | {z }
+                                                                   =0
+Next, ∂u e0 has no ∂u -component, which implies
+                                     0 = Γ1 1 0 −Γ0 1 1 .                                   (4.5)
+                                         | {z }
+                                            =0
+
+Now, the vector ﬁelds ea , a = 2, . . . , n are determined up to rotations in the
+space Vect{e2 , . . . , en }, and we can get rid of part of this freedom by imposing
+                                          Γ1 a b = 0 .                                      (4.6)
+Again by construction, the integral curves of the vector ﬁelds e1 and e0 are null
+geodesics, though not necessarily aﬃnely-parameterised:
+                                De1 e1 ∼ e1 ,     De0 e0 ∼ e0 .                             (4.7)
+In this gauge
+                                     Γ1 a 1 = 0 = Γ0 a 0 .                                  (4.8)
+   The vanishing of the rotation coeﬃcients just listed allows us to get rid of
+the second term in some of the combinations
+                                   e1 (Γq i j ) − eq (Γ1 i j )
+appearing in (4.1b). In this way, we can algebraically determine
+                                   ∂u Γq a 1 and ∂u Γq a b
+in terms of the remaining ﬁelds appearing in (4.1b). Similarly we have
+   e0 (Γq a 0 ) − eq (Γ0 a 0 ) = e0 (Γq a 0 ) ,   e0 (Γq 1 1 ) − eq (Γ0 1 1 ) = e0 (Γq 1 1 ) ,
+which gives ODEs for e0 (Γq a 0 ) and e0 (Γq 1 1 ).
+    Keeping in mind (4.4) and the symmetries of the Γi j k ’s, we conclude that all
+the non-vanishing connection coeﬃcients satisfy ODEs along the integral curves
+of e1 = ∂u or of e0 .
+    The analysis of the Bianchi equations in Section 3 leads in vacuum to the
+following two collections of ﬁelds,
+                        ϕ    = (ei , Γi a b , Γi a 1 , α, β, Ψ, Ψ̊, Φ) ,                    (4.9)
+                        ψ    = (Γi a 0 , Γi 3 1 , α, β,˚ β, Ψ̊, π, σ, Ψ) ,                 (4.10)
+with the gauge conditions just listed,
+                   e1 u = 1 ,     0 = e1 v = e1 A = e0 u = ea u = ea v ,
+                      Γ1 1 a = Γa 1 1 ,    0 = Γ1 a 1 = Γ0 i 0 = Γ1 a b ,                  (4.11)
+to which the argument of the proof of Theorem 5.3 of [1] applies.
+A BIANCHI IDENTITIES                                                              11
+
+
+A     Bianchi identities
+The algebraic and diﬀerential properties of the Riemann tensor of a vacuum
+metric lead to the following equations where, in case of more than one equal-
+ity, one is obtained from the divergence equation and the second from another
+Bianchi identity, keeping in mind the identities (2.11):
+                  e0 (αab )    = −e1 (Φ(ab) ) − 2ec Ψc (ab) + l.o.t. ,         (A.1a)
+                                          b
+                   e0 (β a )   = eb (Φa ) + l.o.t. ,                           (A.1b)
+                                              b
+                   e1 (β a )   = −eb (αa ) + l.o.t. ,                          (A.1c)
+                                          b
+                   e0 (β a )   = eb (αa ) + l.o.t. ,                           (A.1d)
+                e1 (Φ(ab) )    = e0 (αab ) + 2e(a (β b) ) + l.o.t. ,           (A.1e)
+                 e1 (Ψabc )    = −ea (αbc ) + eb (αac ) + l.o.t. ,             (A.1f)
+                 e0 (Ψabc )    = eb (Φca ) − ea (Φcb ) + l.o.t. ,              (A.1g)
+Combining (A.1a) and (A.1e) one ﬁnds
+                   e0 (αab ) =       −e(a (β b) ) − ec Ψc (ab) + l.o.t. ,      (A.2a)
+                 e1 (Φ(ab) ) =       e(a (β b) ) − ec Ψc (ab) + l.o.t. ,       (A.2b)
+
+Similar calculations lead to
+                   e0 (σab )   = ec (Ψab c ) + l.o.t. ,                        (A.3a)
+                 e0 (πabcd )   = eb (Ψcda ) − ea (Ψcdb ) + l.o.t. ,            (A.3b)
+                 e1 (Ψabc )    = −e0 (Ψabc ) − 2ed (π d cab ) + l.o.t.         (A.3c)
+                               = 2ec (σab ) + e0 (Ψabc ) + l.o.t. ,            (A.3d)
+Combining the last two equations we obtain
+                   e1 (Ψabc ) =       ec (σab ) − ed (π d cab ) + l.o.t.       (A.4a)
+
+
+B     The null frame decomposition of the Bianchi
+      equations in higher dimensions
+The aim of this appendix is to present the complete form of the Bianchi equa-
+tions in higher dimension, as relevant for the arguments in the main body of
+this paper. We use a null frame as in Section 2.1. We start with the rotation
+coeﬃcients.
+
+B.1    Rotation coefficients
+The null second fundamental forms of a codimension-two submanifold S are the
+two symmetric tensors on S deﬁned as
+             χ(X, Y ) = g(DX e0 , Y ) ,           χ(X, Y ) = g(DX e1 , Y ) ,    (B.1)
+B   THE NULL FRAME DECOMPOSITION OF THE BIANCHI EQUATIONS IN HIGHER DIMENSIONS12
+
+
+where D is the Levi-Civita connection of (M , g), while X, Y are tangent to S.
+The torsion of S is a 1-form on S, deﬁned for vector ﬁelds X tangent to S by
+the formula
+                              1               1
+                   ζ(X) = − g(DX e1 , e0 ) = g(DX e0 , e1 ) .             (B.2)
+                              2               2
+In the deﬁnitions above it is also assumed that e0 and e1 are normal to S, so
+that S coincides, over S, with the distribution T S of the planes tangent to S.
+(Throughout the indices are raised and lowered with the metric g.)
+    Following3 Klainerman and Nicolò, we use the following labeling of the re-
+maining Newman-Penrose coeﬃcients associated with the frame ﬁelds eα :
+                                 1
+                      ξa    =      g(De0 e0 , ea ) ,                                    (B.3a)
+                                 2
+                                 1
+                      ξa    =      g(De1 e1 , ea ) ,                                   (B.3b)
+                                 2
+                                   1                 1
+                      ηa    =    − g(De1 ea , e0 ) = g(De1 e0 , ea ) ,                  (B.3c)
+                                   2                 2
+                                   1                 1
+                      ηa    =    − g(De0 ea , e1 ) = g(De0 e1 , ea ) ,                 (B.3d)
+                                   2                 2
+                                   1
+                      2ω    =    − g(De0 e1 , e0 ) ,                                    (B.3e)
+                                   2
+                                   1
+                      2ω    =    − g(De1 e0 , e1 ) ,                                    (B.3f)
+                                   2
+                                   1
+                      2υ    =    − g(De1 e1 , e0 ) ,                                   (B.3g)
+                                   2
+                                   1
+                      2υ    =    − g(De0 e0 , e1 ) .                                   (B.3h)
+                                   2
+(The principle that determines which symbols are underlined, and which are
+not, should be clear from Equation (B.5) below: all the terms at the right hand
+side of that equation have a coeﬃcient in front of e0 which is underlined.) The
+above deﬁnitions, together with the properties of the connection coeﬃcients
+  3 The presentation here follows closely the four-dimensional presentation in [1], which itself
+
+was based on that in [7].
+B   THE NULL FRAME DECOMPOSITION OF THE BIANCHI EQUATIONS IN HIGHER DIMENSIONS13
+
+
+Γijk , imply the following :
+                  χab    =      Γab0 = −Γa0b = 2Γa 1 b = −2Γab 1 ,            (B.4a)
+                  χab    =      Γab1 = −Γa1b = 2Γa 0 b = −2Γab 0 ,            (B.4b)
+                                          1
+                   ζa    =      Γa 1 1 = − Γa01 = Γa0 0 ,                     (B.4c)
+                                          2
+                                          1
+                   ζa    =      Γa 0 = − Γa10 = −Γa0 0 ,
+                                   0
+                                                                              (B.4d)
+                                          2
+                                                 1         1
+                   ξa    =      Γ0 a = −Γ0a 1 = Γ0a0 = − Γ00a ,
+                                   1
+                                                                              (B.4e)
+                                                 2         2
+                                                 1         1
+                   ξa    =      Γ1 0 a = −Γ1a 0 = Γ1a1 = − Γ11a ,             (B.4f)
+                                                 2         2
+                                          1        1
+                   ηa    =      Γ1 1 a = − Γ10a = Γ1a0 = −Γ1a 1 ,             (B.4g)
+                                          2        2
+                                          1        1
+                   ηa    =      Γ0 0 a = − Γ01a = Γ0a1 = −Γ0a 0 ,             (B.4h)
+                                          2        2
+                                          1
+                  2ω     =      Γ0 1 1 = − Γ001 = Γ00 0 ,                     (B.4i)
+                                          2
+                                          1
+                  2ω     =      Γ1 0 0 = − Γ110 = Γ11 1 ,                     (B.4j)
+                                          2
+                                          1
+                   2υ    =      Γ1 1 1 = − Γ101 = Γ10 0 ,                     (B.4k)
+                                          2
+                                          1
+                   2υ    =      Γ0 0 0 = − Γ010 = Γ01 1 .                     (B.4l)
+                                          2
+Note that
+                 1                                        1
+       Γµ 0 1 = − Γµ11 = 0 = Γµ1 0          and Γµ 1 0 = − Γµ00 = 0 = Γµ0 1
+                 2                                        2
+The system (B.4) leads to
+                                              1            1
+                        Da eb    =   ∇
+                                     / a eb + χab e1 + χab e0 ,               (B.5a)
+                                              2            2
+                        D1 ea    =   / 1 ea + ηa e1 + ξ a e0 ,
+                                     ∇                                        (B.5b)
+                        D0 ea    =   / 0 ea + η a e0 + ξa e1 ,
+                                     ∇                                        (B.5c)
+                        Da e1    =   χa b eb + ζa e1 ,                        (B.5d)
+                                        b
+                        Da e0    =   χa e b + ζ a e 0 ,                       (B.5e)
+                        D1 e1    =   2ξ a ea + 2υe1 ,                         (B.5f)
+                        D0 e0    =   2ξ a ea + 2υe0 ,                         (B.5g)
+                        D0 e1    =   2ηb eb + 2ωe1 ,                          (B.5h)
+                        D1 e0    =   2η b eb + 2ωe0 .                         (B.5i)
+Here and elsewhere, ∇  / a eb , ∇
+                                / 1 ea and ∇
+                                           / 0 ea are deﬁned as the orthogonal pro-
+jection of the left-hand side of the corresponding equation to S. We stress that
+no simplifying assumptions have been made concerning the nature of the vector
+ﬁelds ea , except for the orthonormality relations (2.5).
+B   THE NULL FRAME DECOMPOSITION OF THE BIANCHI EQUATIONS IN HIGHER DIMENSIONS14
+
+
+B.2    Bianchi equations
+The Bianchi identities, and their contractions in vacuum, provide the following
+set of equations:
+B    THE NULL FRAME DECOMPOSITION OF THE BIANCHI EQUATIONS IN HIGHER DIMENSIONS15
+
+
+
+                                                                                            1
+ ∇
+ / 0 αab     =   −∇/ c Ψc (ab) − ∇
+                                 / (a β b) + ζ c Ψc(ab) − 4η c Ψc(ab) + 4ωαab − 4β (a η b) − tr(χ)Φ(ab)
+                                                                                            2
+                     c           1                  c           cd
+                 +χ (a Φb)c − tr(χ)αab + 2χ (a σb)c + χ πcabd + (ζ (a + 2ζ(a )β b) − ρχab + J(ab)1 , (B.6a)
+                                 2
+                                                                                            1
+ ∇
+ / 1 αab     =   −∇      c
+                   / c Ψ (ab) + ∇/ (a βb) + ζ c Ψc(ab) − 4η c Ψc(ab) + 4ωαab + 4β(a ηb) − tr(χ)Φ(ab)
+                                                                                            2
+                     c            1                   c           cd
+                 +χ (a Φ|c|b) − tr(χ)αab − 2χ (a σb)c + χ πcabd − (2ζ (a + ζ(a )βb) − ρχab + J(ab)0 , (B.6b)
+                                  2
+    ∇
+    / 0βa    =   / b Φa b + (4ω + 2v − tr(χ))β a + χa b βb + 2η b σab − ξ b αab − 2ρη a
+                 ∇
+                 −(ζ b + ζ b − η b )Φab + χbd Ψdab + J01a ,                                          (B.6c)
+    ∇
+    / 1βa    =    / b αb a + (2ζ b − η b )αba − χb a β b − χbd Ψdab + (2ω + 4v − tr(χ))β a
+                 −∇
+                 +(Φab − 2σba )ξ b − 2ρξ a − J11a ,                                                  (B.6d)
+                       b       b     b          b         bd
+    ∇
+    / 0 βa   =   / b αa + (η − 2ζ )αab − χ a βb + χ Ψdab + (2ω + 4v − tr(χ))βa
+                 ∇
+                 −ξ b (Φba + 2σba ) + 2ρξa + J00a ,                                                  (B.6e)
+    ∇
+    / 1 βa   =    / b Φb a + (ζ b + ζ b − η b )Φba + 2η b σab + (4ω + 2v − tr(χ))βa
+                 −∇
+                 −χbd Ψdab + χb a β b + ξ b αba + 2ηa ρ
+                 −J10a                                                                               (B.6f)
+                                                                          1
+ ∇
+ / 0 Φab     =   −∇        / c Ψc ab + 2(ω + v)Φab + 2ξb β a + 2ξ c Ψbca − tr(χ)Φab
+                  / a βb − ∇
+                                                                          2
+                  1
+                 − tr(χ)αab + 2χc [a σb]c + χc a αbc + (ζ c − 2η c )Ψcab
+                  2
+                 +χcd πcabd + ρχab + (2ζ a + ζa − 2η a )βb + Jab0                                    (B.6g)
+                           c              c         c                                       c
+ ∇
+ / 1 Φab     =   −∇
+                  / c Ψ ba + ∇/ b β a + (ζ − 2η )Ψcba + 2(ω + v)Φab − 2ξ a βb + 2ξ Ψacb
+                  1               1
+                 − tr(χ)Φab − tr(χ)αab + χc b αca − χc a σcb + χcd πcbad
+                  2               2
+                 −(ζ b + 2ζb − 2ηb )β a + ρχba − χb c σac + Jba1 ,                                   (B.6h)
+∇
+/ 0 πabcd    =   −∇          / b Ψcda − 2η [a Ψ|cd|b] − 2ξ[a Ψ|cd|b] − 2η[c Ψ|ab|d]
+                  / a Ψcdb + ∇
+                 −2ξ[c Ψ|ab|d] + 2ζ [a Ψ|cd|b] + χa e πbedc − χa[c αd]b − χa[c Φd]b
+                 +χb e πeacd + χb[c αd]a + χb[c Φd]a ,                                               (B.6i)
+∇
+/ 1 πabcd    =   −∇
+                  / a Ψcdb + ∇
+                             / b Ψcda − 2η[a Ψ|cd|b] − 2ξ [a Ψ|cd|b] − 2η[c Ψ|ab|d]
+                 −2ξ [c Ψ|ab|d] + 2ζ[a Ψ|cd|b] + χa e πbedc − χa[c αd]b − χa[c Φ|b|d]
+                 +χb e πeacd + χb[c αd]a + χb[c Φ|a|d] ,                                             (B.6j)
+∇
+/ 0 Ψabc     =   −∇
+                  / a Φcb + ∇/ b Φca − 2η [a Φ|c|b] − 2ξ[a αb]c − 2η c σab
+                 +2ωΨabc + 2η d πabcd + 2ζ [a Φ|c|b] − 2χ[a|c| βb] + 2ζ[a Φ|c|b]
+                 +χb d Ψdac + χa d Ψbdc − χb d Ψcda + χa d Ψcdb ,                                    (B.6k)
+                                                                                        d
+∇
+/ 0 Ψabc     =   −∇         / b αac − 2η [a αb]c − 2ξ[a Φb]c + 2ξc σab + 2vΨabc + 2ξ πabcd
+                  / a αbc + ∇
+                 +4ζ [a αb]c − 2χa d Ψd(bc) + 2χb d Ψd(ac) − 2χb(a βc) + 2χa(b βc) ,                 (B.6l)
+∇
+/ 1 Ψabc     =   −∇         / b αac − 2ξ [a Φ|c|b] − 2η[a αb]c − 2ξ c σab + 2vΨabc + 2ξ d πabcd
+                  / a αbc + ∇
+                 +4ζ[a αb]c − 2χa(b β c) + 2χb(a β c) + 2χb d Ψd(ac) − 2χa d Ψd(bc) ,               (B.6m)
+                                                                                            d
+∇
+/ 1 Ψabc     =   −∇         / b Φac − 2ξ [a αb]c − 2η[a Φb]c + 2ηc σab + 2ωΨabc + 2η πabcd
+                  / a Φbc + ∇
+                 +2ζ[a Φb]c + 2χ[a|c|β b] + 2ζ [a Φb]c
+                 +χb d Ψdac − χa d Ψdbc − χb d Ψcda + χa d Ψcdb                                      (B.6n)
+REFERENCES                                                                                 16
+
+
+and
+
+∇
+/ 1 Ψabc   =   ∇         / d π d cab + 2ωΨabc + 2η d πabcd + (2ηc − ζ c − ζc )σab
+               / c σab − ∇
+               −2ξ [a αb]c − 2η[a Φb]c − χd [d Ψ|ab|c] − χd [a Ψ|dc|b] − χd [d Ψ|ab|c] − χd [a Ψ|dc|b]
+                                      1           1
+               +χc[a βb] + χc[a β b] + χc d Ψabd − χc d Ψabd + Jcab ,                           (B.7a)
+                                      2           2
+∇
+/ 0 Ψabc   =   −∇         / d π cab + 2ωΨabc + 2η d πabcd + (ζ c + ζc − 2ηc )σab
+                / c σab − ∇    d
+
+
+               −2ξ[a αb]c − 2η [a Φ|c|b] − χd [d Ψ|ab|c] − χd [a Ψ|dc|b] − χd [d Ψ|ab|c] − χd [a Ψ|dc|b]
+                                         1              1
+               −χc[a βb] − χc[a β b] − χc d Ψabd + χc d Ψabd + Jcab                             (B.7b)
+                                         2              2
+  e0 (ρ) =     div
+                / β − ρtr(χ) + 4ρ(v + ω) − 2ξ · β + (2η − 2ζ − ζ) · β
+                 1             1            1
+               − αbc χbc + Φcb χbc + J001                                                       (B.7c)
+                 2             2            2                           
+  e1 (ρ) =        / β − trχ ρ + 2ξ · β + 4(ω + υ)ρ + −2η + ζ + 2ζ · β
+               −div
+                 1                     1                    1
+               − hab hce χae αbc + hab hce χae Φbc + J110                                       (B.7d)
+                 2                     2                    2
+ ∇
+ / 0 σce   =   / b Ψce b + (η b − ζ b )Ψceb + χb [c α|b|e] + χb [c Φe]b
+               ∇
+               +(2ω + 2v − tr(χ))σce − ξ b Ψceb − 2η [c βe] − 2ξ[c β e] − J0ce .
+ ∇
+ / 1 σce   =    / b Ψce b + (ζ b − η b )Ψceb + χbd πbdce −χb [c Φ|b|e] − χb [c α|b|e]
+               −∇
+                                               | {z }
+                                                    =0
+                                              b
+               +(2ω + 2v − tr(χ))σce + ξ Ψceb − 2ξ [c βe] − 2η[c β e]
+               +J1ce ,                                                                          (B.7e)
+                                                                   c
+ ∇
+ / 0 σab   =   2 −∇/ [a βb] + (η + ζ)[a βb] − ξ[a β b] + (η + ξ) Ψc[ab]
+                 1             1                         
+               − χ[a c αb]c − χ[a c Φ|c|b] + χ[a c σb]c ,                                       (B.7f)
+                 2             2
+ ∇
+ / 1 σab   =   2 −∇/ [a β b] + (η + ζ)[a β b] − ξ [a βb] + (η + ξ)c Ψc[ab]
+                1            1                       
+               − χ[a c αb]c + χ[a c Φb]c + χ[a c σb]c .                                         (B.7g)
+                2            2
+Note that the right-hand sides of the equations for α, (B.6b), and α, (B.6a),
+are traceless when taking account of the relations (2.11).
+    All equations have been checked with the open source computer algebra
+software Cadabra [10–12].
+
+
+References
+ [1] A. Cabet, P.T. Chruściel, and R. Tagne Wafo, On the characteristic initial
+     value problem for nonlinear symmetric hyperbolic systems, including Ein-
+     stein equations, Dissertationes Math. (Rozprawy Mat.) 515 (2016), 72 pp.,
+     arXiv:1406.3009 [gr-qc]. MR 3528223
+REFERENCES                                                                     17
+
+
+ [2] Y. Choquet-Bruhat, P.T. Chruściel, and J.M. Martín-García, The Cauchy
+     problem on a characteristic cone for the Einstein equations in arbitrary
+     dimensions, Ann. H. Poincaré 12 (2011), 419–482, arXiv:1006.4467 [gr-qc].
+     MR 2785136
+ [3] D. Christodoulou and S. Klainerman, The global nonlinear stability of the
+     Minkowski space, Princeton Mathematical Series, vol. 41, Princeton Uni-
+     versity Press, Princeton, NJ, 1993. MR MR1316662 (95k:83006)
+ [4] S. Collingbourne, The Gregory–Laflamme instability and conservation
+     laws for linearised gravity, Ph.D. thesis, University of Cambridge, 2022,
+     https://api.repository.cam.ac.uk/server/api/core/bitstreams/6a5215f2-5719-4ca4-8f28-7a41
+ [5] M. Durkee, V. Pravda, A. Pravdova, and H.S. Reall, Generalization of
+     the Geroch-Held-Penrose formalism to higher dimensions, Class. Quantum
+     Grav. 27 (2010), 215010, arXiv:1002.4826 [gr-qc].
+ [6] H. Friedrich, Smoothness at null infinity and the structure of initial data,
+     The Einstein Equations and the Large Scale Behavior of Gravitational
+     Fields (P.T. Chruściel and H. Friedrich, eds.), Birkhäuser, Basel, 2004,
+     pp. 121–203, arXiv:gr–qc/0304003.
+ [7] S. Klainerman and F. Nicolò, The evolution problem in general relativity,
+     Progress in Mathematical Physics, vol. 25, Birkhäuser, Boston, MA, 2003.
+     MR 1 946 854
+ [8] J. Luk, On the local existence for the characteristic initial value problem
+     in general relativity, Int. Math. Res. Not. IMRN (2012), 4625–4678. MR
+     2989616
+ [9] M. Ortaggio, V. Pravda, and A. Pravdova, Algebraic classification of higher
+     dimensional spacetimes based on null alignment, Class. Quant. Grav. 30
+     (2013), 013001, arXiv:1211.7289 [gr-qc].
+[10] K. Peeters, A field-theory motivated approach to symbolic computer algebra,
+     Comput. Phys. Commun. 176 (2007), 550–558, arXiv:cs/0608005.
+[11]          , Introducing Cadabra: A Symbolic computer algebra system for field
+       theory problems, (2007), arXiv:hep-th/0701238.
+[12]          , Cadabra2: computer algebra for field theory revisited, Jour. Open
+       Source Softw. 3 (2018), no. 32, 1118.
+[13] A.D. Rendall, The characteristic initial value problem for the Einstein equa-
+     tions, Nonlinear hyperbolic equations and ﬁeld theory (Lake Como, 1990),
+     Pitman Res. Notes Math. Ser., vol. 253, Longman Sci. Tech., Harlow, 1992,
+     pp. 154–163. MR MR1175208 (93j:83010)
+[14] I. Rodnianski and Y. Shlapentokh-Rothman, The asymptotically self-
+     similar regime for the Einstein vacuum equations, Geom. Funct. Anal. 28
+     (2018), 755–878. MR 3816523
+REFERENCES                                                                  18
+
+
+[15] J.M.M. Senovilla, Symmetric hyperbolic systems for a large class of fields
+     in arbitrary dimension, Gen. Rel. Grav. 39 (2007), 361–386. MR 2322655
+

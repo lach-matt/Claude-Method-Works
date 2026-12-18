@@ -1,0 +1,23 @@
+== integ (rebuilt with the plan's checksum) 15:26:48
+built /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpgf/ptree and /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpgf/srun (level 0: cells [784, 776] of p1A)
+2026-12-12T15:32:51Z L00/c00000 cells 2 cpu 319.4 s (159.70 s/cell) wall 362 s VmHWM 417 MB failed 0 sha f46ce6987b228f83
+  rc 0
+record: gf_md5 1e5294a6cd539fb42718318bf71e1f88 wpd_md5 15288c29076a7b9c0b2d9ab6a8e4c9fb failed 0 k3_1A [1060.145589670967, 1113.0848997686187] L1 [0.12909368020240994, 0.44818200469008035] msgs []
+extra gfprobe: 1 chunks written, 17.5 CPU-s
+  rc 0
+addq record: gf_md5 1e5294a6cd539fb42718318bf71e1f88 gf_active [1.0, 1.0] rad_now [0.0003696367899151133, 0.00037287789086855414] rad_off [5546.9537793556665, 1.2108446698320976]
+gphi element (2,2): not written
+3 chunk files or gphi elements not written: the summary below is over what is written
+verify: 0 problems
+chunks.log: 2026-12-12T15:33:18Z gphi/el_1_2 cells 1296 cpu 0.2 s G^rho <= 1.89992 VmHWM 56 MB sha 34e2b666fa0146ce [WP-GF fix, gffix 1e5294a6]
+verify: level 0: 2 cells, 1 chunks, 1 complete and consistent
+gphi element (1,1): not written
+gphi element (1,2): G^rho <= 1.89992 over 1296 cells (mu 1, |J| <= 3), 0 CPU-s
+gphi element (2,1): not written
+gphi element (2,2): G^rho <= 5.98533 over 1296 cells (mu 1, |J| <= 3), 596 CPU-s
+2 chunk files or gphi elements not written: the summary below is over what is written
+verify: 0 problems rc 0
+again: gphi element (2,2) already complete rc 0
+== end 15:33:26
+
+[run.sh] rc 0 cpu 353.3 s wall 398 s maxrss 417 MB

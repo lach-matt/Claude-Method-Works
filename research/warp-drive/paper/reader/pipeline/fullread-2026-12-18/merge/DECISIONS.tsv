@@ -1,0 +1,21 @@
+id	decision	reason
+RR01-r2-1	skip	C-PUB-FRONT: front-c already carries the 00:21 margin wording (m9 as confirmed)
+HIN23A-LOC	skip	RR23-n5 (Definition 3.27) taken instead at 36-s17:1748; both readers agree Prop 3.17 is the scalar energy estimate and Def 3.27 defines the operator; RR23-n6 uses Def 3.27 for the nonlinear operator at 1811 too
+CPF-m4-drop	extra	C-PUB-FRONT section 4: RR01-n1 renames eq:lambda-one to lambda_Omega, so m4 parenthetical at 03:42 is dropped and its pointer kept; paragraph refilled (merge/extra/cpf-m4.json)
+RR32-note	open	R2-H recommends 46-s27:50-51 also cite lem:ii-e-1-2 (iv) once RR14-r2-1 states the bound there; RR32 finished before the note; decide at merge (n)
+RR26-xunit	extra	/tmp/claude-0/s/973586964190/scratchpad/fullread/R2-M/xunit.json (b5cadc0d, 7): eps_ind->eps_g at 42:366,917 43:97,257,390,818; 71:2487 eps<eps_Y/2<1/4 (needs RR26-M1); add as --extra at merge
+RR17-xunit	extra	/tmp/claude-0/s/973586964190/scratchpad/fullread/R2-L/xunit-34.json (07558a06, 2, both id RR17-x1): cor:iii-f2-1-2 neighbourhood depends on delta, delta<s-1/2-theta_L (34:875); graded m
+RR38-dep	note	RR38 final (54c42157) depends on RR05-m1 and RR05-r2-1 being applied (both in RR05 final 2f9cd87a); keep both
+RR48-xunit	extra	R2-V/xunit.json (x1, x2 at 83:1210,1213 in RR47 unit; checked not to overlap RR47 final)
+RR12-repair extra	C-W12/patches.final.json (af6698dc, 12) applied as --extra after all units (so after RR12/patches.final.json); supersedes R-W-RR12/patches.final.json (4e61ea1d); C-W12 CONFIRMED (Ch 18 with 3 wording changes, s01 as is)
+N-S04 extra	N-S04/patches.final.json (7049e9be, n1 s07:722) as --extra after C-W12; R2-AF confirmed; W-NS04 patches to follow it
+RR49-repair extra	R-W-RR49/patches.final.json (03b8f129: W-RR49-1..3 with -2 amended, RW49-m1) as --extra after N-S04; replaces W-RR49/patches.json; RW49-m1 needs RR49 final first (unit, applied earlier)
+RR45-override	OVERRIDES RR45 -> C-X/patches.final.json (5e900a34, 7: M1 rewritten, M1-s6 new, rest unchanged); C-X found a gap at axis points of an adapted boundary; repair to be read by R-CX before final
+RR45-override2	OVERRIDES RR45 -> R-CX/patches.final.json (5142a8f2, 8: C-X set with RR45-M1 wording n1-n4, + RR45-RCX-n5 in 82-vlasov); R-CX CONFIRMED gap and rewrite, n only; coordinator checked the diff (rename E_tau -> T'_A(tau), C(delta_*+eps)<=delta1, two-term sentence, union wording, n5 clause)
+RR32-note	DECIDED 09:49	added per R2-H: 46-s27:51 cites ([[lem:ii-c-3-2]] (b), [[lem:ii-e-1-2]] (iv)), lines 51-52 rewrapped (109, 89 chars); merge/extra/rr32-note.json 855a69d9 as --extra; RR14-r2-1 states the bound in (iv) at 26-s07:166
+N-S04-M1-repair extra	C-NS04/patches.final.json (f3854ff5, 21: W-NS04-1..17, R-W-NS04-1..3 with -3 amended, C-NS04-1) as --extra after N-S04 n1; chain W-NS04 -> R-W-NS04 -> C-NS04 CONFIRMED
+RR44-r2-n1	DECIDED 10:17	sets S_A renamed to sans-serif S_A (U+1D5B2), free in the edition (script S taken 848 times); X-OPEN XOPEN-5..61 incl. optional groups (S'_A, S_in/S_out of cor:class-two-dust, S_k) all taken for consistency; merge/extra/xopen-rename.json a154eb47 (57) applied last; function S_A kept (31 sites); X-OPEN checks: each changed block differs only by the rename
+F-R2O-46	DECIDED 10:34	m, real in step (ii) of thm:iv3-2-1; XOPEN-1..4 (xopen-item1.json 05f4d393) confirmed unchanged by R-XOPEN1 (REVIEW 85ae61cd), in run.sh before the rename
+RW49-m2-repair	extra	C-RWM2/patches.final.json (126a7070, 17: route 1-prime, statement of thm:loc-t5 kept; R-RWM2 set with RWM2-c, RRWM2-d, RRWM2-nonneg-b amended and CRWM2-uprime, -nonneg-c, -cut, -exist new) as --extra after rr32-note; chain W-RW49M2 (route 2) -> R-W-RW49M2 (route 1-prime) -> R-RWM2 -> C-RWM2 CONFIRMED
+N-S06-repair	extra	N-S06/patches.json (5610c7f5, 11) as last --extra; R-NS06 CONFIRMED unchanged (REVIEW 77bc86f0)
+FINAL-MERGE	applied 11:03	run.sh: 81 lists, 478 patches, 0 conflicts, 2 skipped ids; written to chapters/ (57 of 62 files changed); assemble 0 problems, lint --chapters 0, lint --paper 0; PAPER.md 96a1e9c6

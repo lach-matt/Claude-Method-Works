@@ -1,0 +1,8 @@
+fix ghat selftest rc=0
+fix b6 selftest rc=0
+break1 dev_selftest rc=1 (expect nonzero)
+break2 b7 selftest rc=1 (expect nonzero)
+fix run_case on a missing case rc=1 (expect nonzero; no assemble/b7 logs)
+b6_rctest.log
+ricci_e4 rc=0
+done

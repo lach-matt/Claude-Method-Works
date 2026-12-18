@@ -1,0 +1,63 @@
+You are A-APPC4, the writer of an amendment for the reader's edition of the mathematics paper "Five-Dimensional Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes".
+
+- **Working directory:** /home/user/Claude-Method-Works/research/warp-drive/paper/reader/, branch ccr-af9edcf6-9a60sz, HEAD 1d0964c0. Use absolute paths.
+- **Scratchpad:** /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad, written S/ below.
+
+**Context.**
+- **Appendix C** is proofs/P-APPC2.md (md5 e2abed38b657e34bf458ba9435b9e351, 1,510 lines): the certified approximant, defined by a rule. It is confirmed and held unmerged until the production runs fill its pending slots. Its targets were last re-pinned to round 25 (thm:tl5-hfomega4) by A-APPC3 (notes/reports/A-APPC3.md; reader notes/reviews/R-A-APPC3.md, fixed copy adopted at 02d34200). Read both before you start: they show what a re-pin touches and what the reader held it to.
+- **Rounds 26 and 27 are merged** in chapter 87 (12,022 lines, md5 6a21e38a6e4bbb56249271238b9ee6dd): sec:tl5-hflambda (Section 57.42, thm:tl5-hflambda4) and sec:tl5-hfaleph (Section 57.43, thm:tl5-hfaleph4 at 87:11929, rem:tl5-hfaleph-what at 87:11994). Reports notes/reports/P-GRD26.md, P-GRD27.md; reviews notes/reviews/R-P-GRD26.md, R-P-GRD27.md. As stated: thm:tl5-hfaleph4 holds for every choice of options; with the same choice its constants are at most those of thm:tl5-hflambda4, so the hypotheses of thm:tl5-hflambda4 imply its own with the same choice, and through it those of thm:tl5-hfomega4 for every choice and those of thm:tl5-hfpi4 for a choice admissible in products (lem:tl5-hflambda-mixed). rem:tl5-hfaleph-what carries lem:tl5-hfxi-theta over to the ℵ theorems. Check all of this against the chapter; do not rely on this summary.
+- **The proved inputs.** DZ-FIX (notes/reports/DZ-FIX.md) and DZ-FIX2 (notes/reports/DZ-FIX2.md) replaced the evaluator's DZ1, ZT, DZ2 and Gram 𝔷 by proved enclosures, taken at each grid point (the text takes DZ1 and ZT at each point of D^κ). Their caveats: a maximum over grid points of proved point values is not a proved supremum over the set; the approximant's own |D̂T| is used in three places.
+- **The combined evaluation, COMB27** (notes/reports/COMB27.md; records and runners in S/comb27/, read only; `python3 S/comb27/tab27.py` prints the level-four figures): every lever of rounds 26 and 27 and the proved inputs together, at level four in all four cases. Every present pin holds. The new figures, ρ/10 / f/10 rounded down (all in configuration ZSC, the free choice; ZSY no better):
+
+  | case | present pin ϱ_t / f | new, rounded down | full |
+  |---|---|---|---|
+  | (1, D_A) | −20.79 / −21.17 | −20.47 / −20.62 | −20.46780 / −20.61750 |
+  | (2, D*) | −24.88 / −24.92 | −24.70 / −24.70 | −24.69048 / −24.69334 |
+  | (1, D*) | −27.87 / −28.04 | −27.53 / −27.70 | −27.52847 / −27.69710 |
+  | (2, D_A) | −20.14 / −20.18 | −19.41 / −19.53 | −19.40808 / −19.52882 |
+
+  For (2, D*), COMB27 also reports that the same record at the present pins' own choice (θ 0.8125, split 0.95, x 0.8) gives −24.66 / −24.70. Round 24's (2, D*) pair −24.75 / −24.96 is below the new figures in both targets.
+- **The decision this re-pin carries out** (coordinator's, recorded in STATUS): one re-pin of Appendix C, after round 27, from the combined evaluation.
+
+**Your task.**
+1. **Decide, as mathematics, what the appendix pins in each case**, from COMB27's records. A case's ϱ_t and f must come from one choice and one record.
+   - The targets are the closing conditions of thm:tl5-hfaleph4 at a stated choice of options. Say how the choice is defined, reproducibly and in the paper's own terms: Θ_Ω, U_Ω, the choice of options of lem:tl5-hfomega-mixed as the evaluation makes it, the options of sec:tl5-hflambda and sec:tl5-hfaleph that the run uses, and anything else the constants' definition needs. COMB27 §1 lists the switches (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_CSTAR=0.375 SK_YT=1 SK_YP=1 SK_X1=2 SK_JNT=1 P27_S4=1 P27_S2=1 SL_SCH=2 SL_K1L2=1, DZ_PATCH=dz1pt,ztpt,dz2,zfr) and the optimum per case (θ, θ₂, s_b, μ, split, x, r = 0.001, c_r = 1). Map each switch to the text it implements, using P-GRD26.md, P-GRD27.md and their reviews. Nothing about the evaluator's switches goes into the appendix text; only what they mean does.
+   - Confirm each run's c_*: 3/8 in D_A and 21/242 = 0.0867768595 in D* (RIG-S2), as the logs print. COMB27 lists SH_CSTAR=0.375 for every case; find out what the D* runs actually used and say so. If a D* run used 3/8 where 21/242 is required, stop and report it.
+   - (2, D*): choose between the optimum's pair and the pair at the present pins' choice, and decide whether round 24's alternative pair is still needed. It was allowed only because neither pair was looser in both targets.
+   - Check every figure against the records yourself; do not trust the table above blindly.
+2. **Rewrite every site that names round 25's theorem as the source of the targets**, index Ω in that role, or its figures, so that each is true of the new pins:
+   - the table rows of sec:appc-outcomes;
+   - the paragraph under the table, including (2, D_A) and the alternative for (2, D*);
+   - the sentence on 𝒢^Φ: find out whether COMB27's evaluator forms f with the numbers 𝒢^Φ_(j′) of lem:tl5-hfphi-residual (b) or with 7^(j′/2) √15 ρ⁻¹, and keep the sentence true;
+   - the rates sentence citing (b) of the level-four theorem (line 1210 of the appendix): check thm:tl5-hfaleph4 has the corresponding item;
+   - the Placement's parameters item: "10^(−20.79) = 1.6 × 10⁻²¹" and the margin sentence after it;
+   - the Placement's targets item: its sources, the margins ("f is the smaller … by …"), the containment paragraph, and the paragraph on the standing of the evaluation, which must now say what is proved (the four inputs at grid points) and what is not;
+   - the crosswalk row for sec:appc-outcomes;
+   - the PENDING line numbers, recomputed from the {#label} occurrences before '### Placement'.
+   The containment paragraph must say exactly what holds: these targets rest on thm:tl5-hfaleph4 alone, which holds for every choice. Say for which choices and data a later theorem's targets are no stricter, and whether the new pins are looser than the present ones in both targets in every case.
+3. **The parameters of (1, D_A)** (sec:appc-parameters table and the Placement's parameters item). The production of (1, D_A) has measured the iteration's convergence at its production M:
+   - Segment 0 (columns 0–15) ran at (N_o, N_i) = (9, 25). Its median gain per outer step falls from 9.0 decades in column 0 to 7.6 in column 15.
+   - On column 16, rows 0–7, from segment 0's hand-off: about 7 decades per outer step at N_i = 25 and about 9.5 at N_i = 50. The outer step is limited by the inner solve.
+   - Decided (coordinator, 2026-12-06; the author may overrule it): segment 0 stays at (9, 25); segments 1–5 (columns 16–31) run at (9, 50).
+   - The evidence is in S/prodprep/run_s1A/check_00/ (ACCEPTED.md, rmax_00.tsv, conv16_T1.txt, conv16_T2.txt, segcheck.out) and S/prodprep/conv1/ (T1.log, T2.log); all read only.
+   Amend the table so that (1, D_A) carries (9, 25) in segment 0 and (9, 50) in segments 1–5. Check that the rule's definitions already let each segment carry its own counts (P-APPC2 lines 263 and 717–723). Rewrite the Placement's sentence "N_o, N_i are fixed once the iteration's convergence is measured at the production M in every row" truthfully for (1, D_A): what was measured, in which rows and columns, and what was extrapolated. The rule's outcome does not depend on its accuracy (rem:appc-rule). (2, D*) and (1, D*) stay provisional. No configuration digest goes into the appendix text.
+4. **Write the amendment** in a copy, S/appc4/P-APPC2.new.md. No pending marker is filled; the computational slots stay ⟨to be entered⟩.
+5. **Check it** on a scratch tree:
+   - Build the tree with `rm -rf DIR && mkdir -p DIR && git -C /home/user/Claude-Method-Works archive HEAD research/warp-drive/paper/reader | tar -x -C DIR`, with DIR under S/appc4/.
+   - Write the new file's text before '### Placement' as chapters/97-appc-test.md, then run `python3 lint.py --chapters` from that tree's reader directory. Expect only the pending markers, as before; give the count.
+   - Every line ≤ 121 characters, and any line you add or change ≤ 120. Count with Python, not awk.
+   - No wrapped line may start with "+ ", "- ", "* ", "> ", "#", "=" or "|".
+   - Labels stay lowercase.
+   - No file or program names, no code and no AI language in the appendix text (the part before '### Placement').
+6. **Write a report:** the decisions and their reasons; every site changed, old text against new (a unified diff saved at S/appc4/appc4.diff); the new file's md5 and line count; the checks; and anything you could not settle.
+
+**Rules.**
+- Edit no repository file and commit nothing. Never write in the repository root.
+- Do not read method/, drive/, extracted/ or recovered/.
+- Never use the Workflow tool, and spawn no subagents.
+- No heavy computation is needed. If you run anything beyond reading records, prefix it with `echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj;` and run it at nice 19 with OMP_NUM_THREADS=OPENBLAS_NUM_THREADS=MKL_NUM_THREADS=1, under 2 GB.
+- Never touch S/bsolv/, S/prodprep/ (read only), S/comb27/ (read only), S/pgrd27/ (read only), S/dzfix/ (read only), S/rig4l2/, or any running process. Two long runs (a reference solve and the production rule) share the machine.
+- Keep notes in S/appc4/NOTES.md as you go; the container restarts without warning.
+- Refer to the author as they/them.
+
+**Hand back** with the report, also written to S/reader/reports/A-APPC4.md (or put it in the hand-back if that write is refused), and the new file's md5.

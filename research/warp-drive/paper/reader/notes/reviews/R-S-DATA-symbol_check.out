@@ -1,0 +1,10 @@
+S3[u,v] = -24*Z00/Omega2 | predicted -24*Z00/Omega2 | match True
+S3[v,v] = -24*Z22/a1 - 24*Z33/a2 - 24*Z44/a3 | predicted -24*Z22/a1 - 24*Z33/a2 - 24*Z44/a3 | match True
+S3[v,x] = -24*Z02/Omega2 | predicted -24*Z02/Omega2 | match True
+S3[v,y] = -24*Z03/Omega2 | predicted -24*Z03/Omega2 | match True
+S3[v,z] = -24*Z04/Omega2 | predicted -24*Z04/Omega2 | match True
+principal-symbol claim, all components: True
+u = -2.0 R_s = 2.192951479 (r_s/R)^1.5 = 10.101531 c(u) = 0.375
+u = -1.1 R_s = 1.152215788 (r_s/R)^1.5 = 26.523449 c(u) = 0.08677686
+r_s = 10.2475603902  c(-10) = 0.495  4.996*3*e^0.33 = 20.84783
+['VmHWM:\t   76792 kB']

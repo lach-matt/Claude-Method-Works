@@ -1,0 +1,62 @@
+#### Families tangent to an edge, uniqueness and the theorem {#sec:loc-t5-theorem}
+
+**Proposition {#prop:loc-t5-grazing}** (Families tangent to an edge at an axis.) Let A be a further family of ingoing
+type at axis i, x_0 a point of N_i ∩ axis i, and U a class solution near x_0 with N_f families in which the phase u_A of
+family A is defined, equals U_A on N_i and satisfies |du_A − dů_A| < |dů_A| at the points of the axis near x_0. Let ϑ_i
+be the distance on S³ from axis i, and a(u) := ½ ∂²U_A/∂ϑ_i² at the point (u, 0) of the axis generator of N_i.
+
+(a) ∂_uU_A = 0 on N_i ∩ axis i near x_0, and the coefficient 2g⁻¹(dv, du_A) of ∂_vu_A in the eikonal equation on N_i
+vanishes there: N_i is characteristic for family A along its axis generator, and the derivatives of u_A across N_i are
+not determined there as in [[lem:loc-t5-jets]] (b).
+
+(b) Let t be a time function near x_0, Σ its slice through x_0 and S := Σ ∩ N_i. If the restriction of U_A − U_A(x_0) to
+S vanishes at x_0 to a finite order 2j in ϑ_i, as it does with j = 1 when a(u(x_0)) ≠ 0, the level set L of u_A
+in Σ through x_0 meets S near x_0 only at x_0, and L ∖ {x_0} lies near x_0 on one side of N_i; and every neighbourhood of
+x_0 in Σ contains points on that side whose arcs from the axis along the level sets of u_A through them meet the other
+side.
+
+(c) If, for every slice Σ′ of t through a point x′ of N_i ∩ axis i near x_0, the level set of u_A in Σ′ through x′
+contains Σ′ ∩ N_i near x′, then U_A is constant on a neighbourhood of x_0 in N_i, du_A is a multiple of dv there, and the
+rays of family A there are generators of N_i.
+
+The same holds for outgoing type, with N_o, u and v exchanged.
+
+*Proof.* (a) At a point of the axis du_A lies in the span of du and dv and is null ([[lem:loc-t5-dichotomy]]), so it is a
+multiple of du or of dv; dů_A is a multiple of dv, and |du_A − dů_A| < |dů_A| excludes a multiple of du. So ∂_uu_A = 0
+there, and on N_i, where u_A = U_A, ∂_uU_A = 0 on the axis generator. In the double-null form, g^(uu) = g^(ua) = g^(vv) =
+0, so the eikonal equation on N_i reads 2(g^(uv) ∂_uU_A + g^(va) ∂_aU_A) ∂_vu_A + g^(ab) ∂_aU_A ∂_bU_A = 0, and the
+coefficient of ∂_vu_A is 2g⁻¹(dv, du_A). On the axis ∂_aU_A = 0, U_A being G-invariant and so even in ϑ_i, and
+∂_uU_A = 0; so the coefficient vanishes, and ∂_u^(j−1) of the equation does not contain ∂_u^(j−1)∂_vu_A with a nonzero
+factor.
+
+(b) In the coordinates (z, y) of [[lem:class-leaf]] on Σ near x_0 (near axis 2, say), the axis meets N_i and L
+transversally at x_0: its direction ∂_z in Σ is a combination of ∂_u and ∂_v with both coefficients nonzero, t increasing
+with u and with v along the axis, and dv(∂_z) ≠ 0, du_A being a multiple of dv on the axis. So S ∩ M3 and L ∩ M3 are
+graphs z = h_S(y) and z = h_L(y) over a disc, with h_S(0) = h_L(0) = z(x_0), and the level sets of u_A in Σ through the
+axis points z_0 near z(x_0) are graphs z = h(y; z_0) with |h(y; z_0) − h_L(y)| ≤ 2 |z_0 − z(x_0)|, as ∂_(z_0)h → 1 at y =
+0. Parametrise S near x_0 by the point of S³ and write it u = u(x_0) + O(ϑ_i²), S being G-invariant and transverse to the
+generators. By (a), U_A = c_0 + a(u) ϑ_i² + O(ϑ_i⁴), c_0 := u_A(x_0), so on S, U_A − c_0 = a(u(x_0)) ϑ_i² + O(ϑ_i⁴),
+and in general U_A − c_0 = b_j ϑ_i^(2j) + O(ϑ_i^(2j+2)) on S with b_j ≠ 0, U_A being even in ϑ_i. As u_A − c_0 = ∂_zu_A (z
+− h_L(y)) + O((z − h_L)²) near x_0 and ϑ_i is comparable with |y| on S, h_S − h_L has, for small y ≠ 0, the sign of
+b_j/∂_zu_A, and |h_S − h_L| ≥ c_1 |y|^(2j) with c_1 > 0. This is the first claim. Let L lie, off x_0,
+on the side z < h_S, say. For d > 0 small take the axis point z_0 := z(x_0) + d, on the other side. Then h(y; z_0) − h_S(y)
+≤ 2d − c_1 |y|^(2j) < 0 for |y| > (2d/c_1)^(1/(2j)): the level set through z_0 has points on the side of L at radii
+between (2d/c_1)^(1/(2j)) and a fixed r_0, whose arcs from the axis start at z_0, on the other side. As d → 0 these points tend to x_0.
+
+(c) The slices of t through the points x′ of the axis generator near x_0 meet N_i in the level sets of the restriction of
+t to N_i, which has a nonzero derivative along the generators, dt being timelike and the generators null; so these sets
+cover a neighbourhood of x_0 in N_i, each containing its point x′ of the axis. On Σ′ ∩ N_i near x′, U_A = u_A(x′) = c_0,
+by (a). So U_A = c_0 on a neighbourhood of x_0 in N_i, du_A vanishes on the tangent spaces of N_i there, and du_A is a
+multiple of the conormal dv of N_i; g⁻¹du_A is then tangent to the generators. ∎
+
+So (F-b) excludes the families that carry density near a point x_0 of a tangency set because the construction of this
+section, in any slicing, cannot treat them there. At every point x′ of the tangency set near x_0 at which, for the slice
+through x′, the restriction of U_A − U_A(x′) to the edge section vanishes to a finite order, as when a(u(x′)) ≠ 0, the
+arcs of points on one side of the edge arbitrarily near x′ meet the other side by (b), and the estimate of
+[[lem:loc-t5-past]] (on P) or that of [[lem:loc-t5-constraints]] (on F), which needs the slices of the region to contain
+the arcs of their points, fails for family A near x′: the arcs on the other side carry the solution of the other region.
+If all the edge sections near x_0 are leaves, then by (c) the rays of family A run in the edge on an open set, the edge is
+characteristic for the family there, as in (a), and its density there is not free data but must satisfy the transport
+equation along the generators. In the remaining case the restriction vanishes to infinite order at x′ without vanishing
+near it, and the construction is not analysed.
+

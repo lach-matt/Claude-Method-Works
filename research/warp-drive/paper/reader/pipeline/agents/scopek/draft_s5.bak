@@ -1,0 +1,35 @@
+## 5. Files
+
+All under scratchpad/scopek/ (full path /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/scopek/).
+- **Programs.**
+  - `levelJ_f8fc0999.py` (and `levelJ.py`, the same bytes): the writer's program, copied from pgrd25/, untouched.
+  - `mkK.py` (md5 6dfc849d): writes `levelK.py` from `levelJ_f8fc0999.py` by asserted replacements P1–P10:
+    - P1 SK_JNT, the joint 𝔨_dir;
+    - P2 SK_ULO, the lower end of υ at N ≥ 6;
+    - P3 SK_X1, the remainders of 𝔛₁ (1: 𝔨₀^j in place of 𝔨₂^j; 2: the pointwise (𝔨₂′ + ϖ₁ 𝔨₀^j)^(1/2));
+    - P4 SK_YP, the products;
+    - P5 SK_YT, the 𝔜′ test in the text's forms;
+    - P6 the joint ratio at the suprema;
+    - P7 SK_THC, θ per transfer;
+    - P8 a fuller print;
+    - P9 and P10, diagnostics at x = 0.05 (what is left in 𝔛₁𝔜₁; the 𝔜 half's certificate).
+
+    Every SK switch is off by default, and with all of them off levelK.py is levelJ.py (§2.6).
+  - `levelK.py` (md5 84e4181f), with copies of each version a run used: `levelK_f429af9a.py`, `_25e8c952`, `_52c57d10`,
+    `_6da656ac`, `_bd73ecb2`, `_84e4181f`. `runs.done` names the version of every run.
+  - `runK.sh`, `chainK.sh` (`[JT=secs] chainK.sh WAITPID|none "SUF|ENV|S N U MU|PRE" ...`), `prK.py` (`python3 prK.py
+    SUF`: the figure, its gain on the writer's record, what binds, the entries of 𝔰_\*, the SK record), `leafcmp.py`
+    (record against record, every number), `chkjoint.py` (the joint constant against brute force).
+- **Records** (levelV_s{S}_{N}_{U}_vq_dDK{SUF}.json, logs j_s{S}_N{N}_{U}_vq_dDK{SUF}.log):
+  - _ZSY, _ZC: the base checks;
+  - _KJ1: J at L4 s1 D_A, L6 s1 D_A[[KJ1D]];
+  - _KYB: P[[KYB2]];
+  - _KX2: X[[KX22]];
+  - _KTH: Θ;
+  - _KPK: K[[KPK2]];
+  - _KUL: U[[KUL]];
+  - [[KYT]][[KDD]]
+  - the logs _KD: the joint ratio over the lattice at s2 D_A and both D\*;
+  - _KR0: two records from a restricted-grid check that failed (§2.6 of NOTES), used nowhere.
+- **The writer's records**, copied: `p25/` (round 25's _ZSY, _ZSC, _ZC and their logs); `base/` (round 24's _w5s).
+- **Notes**: `NOTES.md`, with every run, PID and finding in order. Drafts of this report: `draft_*.md`.

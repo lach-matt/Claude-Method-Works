@@ -1,0 +1,14 @@
+RIG-S1 remaining queue (launch each with: nohup timeout 5900 ./qchain.sh <PID-of-previous or 0> <parts> &)
+ c: "case 1 -2.0 1e-5 thr,zpt,tilt1,gres,mex,allP,allPd"
+ d: "case 1 -1.1 1e-6 base,lam,mex,zpt,tilt1,thr,allP,ld"   + "case 1 -1.1 1e-6 allPd"
+ e: lam2
+ f: gres2 mex2 zf2
+ g: "case 2 -2.0 3e-5 base,lam,mex,zpt,tilt1,thr,allP,allPd"
+ h: "case 2 -1.1 3e-6 base,lam,mex,zpt,tilt1,thr,allP,allPd"
+ dense (seed 1, D_A, dA2): "dense prep 1" (12 blocks, resumable), "dense zf 1", then
+   ./dense.sh run 1 -2.0 1e-5 node                                      (G0w's choices interpolated, rates PL, nothing else)
+   (allP needs the tau-rates: RIG_LOAD=save_s1_-2.0_1e-5_tilt.npz RIG_TILT=1)
+   ./dense.sh run 1 -2.0 1e-5 allP RIG_LAM='lamexc/s1_sub2*_c*.npz|sub2f.npz' RIG_MEX='mexact/s1_sub2f_c*.npz|sub2f.npz' RIG_ZPT=1 RIG_TILT=2 RIG_THR=1 RIG_GRES='gres/s1_sub2x_c*.npz|sub2x.npz' RIG_ADM=1
+   (RIG_TILT=2 with RIG_LOAD: the saved tau-free rates evaluated at tau; the admissibility factor then measures the margin delta the
+    fixed-in-advance rates need on the dense nodes)
+ dense (seed 1, D*, dS15) and seed 2: the same with RIG_DENSE=dS15 and the saves of those cases.

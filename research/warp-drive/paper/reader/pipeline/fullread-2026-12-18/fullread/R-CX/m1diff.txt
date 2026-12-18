@@ -1,0 +1,81 @@
+--- 
++++ 
+@@ -15,32 +15,36 @@
+-small that 𝒯′_A, which lies within C (δ1 + ε) of 𝒯̊_A and of these sets 𝒦̊_B, lies in {ζ_A = 1}. Its lateral boundary is
+-ruled by integral curves of P_A or lies in that of Ω_U, through which they leave, so the transport has no flux into
+-𝒯′_A, and Δ_A = 0 on 𝒯′_A ∩ Σ_τ0. The axis {ρ2 = 0}, the zero set of K2, is invariant under the flow of P_A, since [P_A,
+-K2] = 0; that flow being Lipschitz on the compact domain, with a constant L that depends only on ů for ε small, ρ2
+-changes along it at most by a factor e^(L |τ − τ0|), and it carries level sets of u_A into level sets of u_A; likewise
+-near axis 1. Take δ_* of Step 6, as that step allows, with 4δ_* e^(L (τ1 − τ0)) ≤ δ1, 8δ_* ≤ δ_B and 4δ_* ≤ r_1, r_1 of
+-[[lem:class-leaf-states]] for the bounds (M, c), and small for what follows; the middle term vanishes at distance δ_* or
+-more from the axes. Let E_τ := 𝒯′_A ∩ Σ_τ. Near a point z_B(τ) of [[def:class-adapted]] at which an adapted component B
+-with A(B) = A meets the axis, let O_B := Σ_τ ∩ Ω_U ∩ 𝒰_(4δ_*), the set 𝒰_(4δ_*) about z_B(τ). The integral curve of P_A
+-through a point x of O_B, followed to the past, stays in Ω_U and meets Σ_τ0 at a point with |y| ≤ δ1 on the leaf of u_A
+-of the value u_A(x), which differs from c_B(τ) by at most C δ_*; the axis point of that leaf lies within C (δ_* + ε) of
+-𝒦̊_B ∩ Σ_τ0, since the integral curve through z_B(τ), at which u_A = c_B(τ), lies within C ε of that of P̊_A through the
+-point of B ∩ Σ_τ on the axis. So O_B ⊂ E_τ. The arc of U through a point of O_B in 𝒰_(2δ_*) lies in 𝒰_(4δ_*)
+-([[lem:class-leaf-states]] (a)) and in Ω_U, by the argument of Step 6 for the leaves of U near B_U, so in O_B. The arc
+-of U′ need not lie in Ω_U there, as B_U is a leaf of U and not a level set of u_A until Δ_A = 0, so we compare σ_A[U]
+-with σ_u along the arcs of U. Let ĥ be the arc of U through x ∈ O_B ∩ 𝒰_(2δ_*), ς := −p_A(∂_r)/p_A(∂_z) at the point (z,
+-(r, 0)), the slope of the level set of u_A through it in Ω_U, w(r) := ς(r, ĥ(r)) and q := ĥ′ − w. The level sets solve
+-(r h′)′ = G_(U′)(r, h, h′), the differential form of [[eq:class-leaf-volterra]] for U′, so (r q)′ = G_U(r, ĥ, ĥ′) −
+-G_(U′)(r, ĥ, w) − r ∂_z ς q along ĥ, with q(0) = 0, |ς| ≤ C r and |∂_z ς| ≤ C. The proof of [[lem:class-leaf-states]]
+-(b), with w in place of the slope of the leaf of U′ from the same axis point and with only its first two terms, then
+-gives [[eq:class-leaf-pointwise]] for σ_A[U](x) − σ_u(x), with f := |Δ_A| on the arc of U, and the proof of (c) gives
+-‖σ_A[U] − σ_u‖_(L²(O_B∩𝒰_(2δ_*))) ≤ C ‖Δ_A‖_(L²(O_B)). A point of E_τ within δ_* of the axis and outside the sets
+-𝒰_(2δ_*) about the points z_B(τ) lies in the set 𝒰_(δ_*) about an axis point p at distance at least 2δ_* from them. The
+-arc of U′ through a point of E_τ ∩ 𝒰_(δ_*) stays within C δ_*² of it in z ([[lem:class-leaf-states]] (a)), so at
+-distance more than δ_*/2 from the points z_B(τ), while B_U meets {|y| < δ_*} within C_L δ_*² + C ε of them; so it meets
+-no adapted boundary of family A, nor, as in Step 6, any other lateral boundary, and σ_A[U′] = σ_u at its points. The
+-integral curve of P_A through a point of that arc, followed to the past, stays in Ω_U and meets Σ_τ0 with |y| ≤ δ1 on
+-the leaf of u_A through a point of T_(τ0,U)(S_A) ∪ L_A, so in L_A; so the arc lies in E_τ, and [[lem:class-leaf-states]]
+-(c), with U′ in place of U and E_τ in place of D, gives ‖σ_A[U] − σ_u‖_(L²(E_τ∩𝒰_(δ_*))) ≤ C ‖Δ_A‖_(L²(E_τ∩𝒰_(2δ_*))).
+-Finitely many of these sets and of the sets O_B cover the points of E_τ within δ_* of the axes, so the middle term is
+-bounded in L²(E_τ) by C ‖Δ_A‖_(L²(E_τ)). With zero data the energy of (D, Δ_A), that of Δ_A taken on the slices E_τ,
+-obeys a linear Gronwall inequality, as before, so Δ_A = 0 on 𝒯′_A, which contains supp q_A (Step 3). ∎
++small that 𝒯′_A, which lies within C (δ1 + ε) of the union of 𝒯̊_A and these sets 𝒦̊_B, lies in {ζ_A = 1}. Its lateral
++boundary is ruled by integral curves of P_A or lies in that of Ω_U, through which they leave, so the transport has no
++flux into 𝒯′_A, and Δ_A = 0 on 𝒯′_A ∩ Σ_τ0. The axis {ρ2 = 0}, the zero set of K2, is invariant under the flow of P_A,
++since [P_A, K2] = 0; that flow being Lipschitz on the compact domain, with a constant L that depends only on ů for ε
++small, ρ2 changes along it at most by a factor e^(L |τ − τ0|), and it carries level sets of u_A into level sets of u_A;
++likewise near axis 1. Take δ_* of Step 6, as that step allows, with 4δ_* e^(L (τ1 − τ0)) ≤ δ1, 8δ_* ≤ δ_B and 4δ_* ≤
++r_1, r_1 of [[lem:class-leaf-states]] for the bounds (M, c), and small for what follows; the middle term vanishes at
++distance δ_* or more from the axes. Let 𝒯′_A(τ) := 𝒯′_A ∩ Σ_τ, the slice of the tube. Near a point z_B(τ) of
++[[def:class-adapted]] at which an adapted component B with A(B) = A meets the axis, let O_B := Σ_τ ∩ Ω_U ∩ 𝒰_(4δ_*), the
++set 𝒰_(4δ_*) about z_B(τ). The integral curve of P_A through a point x of O_B, followed to the past, stays in Ω_U and
++meets Σ_τ0 at a point with |y| ≤ δ1 on the leaf of u_A of the value u_A(x), which differs from c_B(τ) by at most C δ_*;
++the axis point of that leaf lies within C (δ_* + ε) ≤ δ1 of 𝒦̊_B ∩ Σ_τ0, since the integral curve through z_B(τ), at
++which u_A = c_B(τ), lies within C ε of that of P̊_A through the point of B ∩ Σ_τ on the axis. So O_B ⊂ 𝒯′_A(τ). The arc
++of U through a point of O_B in 𝒰_(2δ_*) lies in 𝒰_(4δ_*) ([[lem:class-leaf-states]] (a)) and in Ω_U, by the argument of
++Step 6 for the leaves of U near B_U, so in O_B. The arc of U′ need not lie in Ω_U there, as B_U is a leaf of U and not a
++level set of u_A until Δ_A = 0, so we compare σ_A[U] with σ_u along the arcs of U. Let ĥ be the arc of U through
++x ∈ O_B ∩ 𝒰_(2δ_*), ς := −p_A(∂_r)/p_A(∂_z) at the point (z, (r, 0)), the slope of the level set of u_A through it in
++Ω_U, w(r) := ς(r, ĥ(r)) and q := ĥ′ − w. The level sets solve (r h′)′ = G_(U′)(r, h, h′), the differential form of
++[[eq:class-leaf-volterra]] for U′, so (r q)′ = G_U(r, ĥ, ĥ′) − G_(U′)(r, ĥ, w) − r ∂_z ς q along ĥ, with
++q(0) = 0, |ς| ≤ C r and |∂_z ς| ≤ C. As the level set through x solves (r h′)′ = G_(U′)(r, h, h′) near x,
++[[eq:class-leaf-shear-s]] and its derivation, in which every quantity is a smooth function of s, give σ_u(x) =
++𝔖(x, W_(U′)(x), w(r_x)/r_x), r_x := |y(x)|, as they give σ_A[U](x) = 𝔖(x, W_U(x), ĥ′(r_x)/r_x). So the proof of (b) of
++[[lem:class-leaf-states]], with w in place of the slope of the leaf of U′ from the same axis point, needs only its first
++two terms, both read at x, and gives [[eq:class-leaf-pointwise]] for σ_A[U](x) − σ_u(x), with f := |Δ_A| on the arc of
++U, and the proof of (c) gives ‖σ_A[U] − σ_u‖_(L²(O_B∩𝒰_(2δ_*))) ≤ C ‖Δ_A‖_(L²(O_B)). A point of 𝒯′_A(τ) within δ_* of
++the axis and outside the sets 𝒰_(2δ_*) about the points z_B(τ) lies in the set 𝒰_(δ_*) about an axis point p at distance
++at least 2δ_* from them. The arc of U′ through a point of 𝒯′_A(τ) ∩ 𝒰_(δ_*) stays within C δ_*² of it in z
++([[lem:class-leaf-states]] (a)), so at distance more than δ_*/2 from the points z_B(τ), while B_U meets {|y| < δ_*}
++within C_L δ_*² + C ε of them; so it meets no adapted boundary of family A, nor, as in Step 6, any other lateral
++boundary, and σ_A[U′] = σ_u at its points. The integral curve of P_A through a point of that arc, followed to the past,
++stays in Ω_U and meets Σ_τ0 with |y| ≤ δ1 on the leaf of u_A through a point of T_(τ0,U)(S_A) ∪ L_A, so in L_A; so the
++arc lies in 𝒯′_A(τ), and [[lem:class-leaf-states]] (c), with U′ in place of U and 𝒯′_A(τ) in place of D, gives
++‖σ_A[U] − σ_u‖_(L²(𝒯′_A(τ)∩𝒰_(δ_*))) ≤ C ‖Δ_A‖_(L²(𝒯′_A(τ)∩𝒰_(2δ_*))). Finitely many of these sets and of the sets O_B
++cover the points of 𝒯′_A(τ) within δ_* of the axes, so the middle term is bounded in L²(𝒯′_A(τ)) by
++C ‖Δ_A‖_(L²(𝒯′_A(τ))). With zero data the energy of (D, Δ_A), that of Δ_A taken on the slices 𝒯′_A(τ), obeys a linear
++Gronwall inequality, as before, so Δ_A = 0 on 𝒯′_A, which contains supp q_A (Step 3). ∎
+=== n5
+OLD: which a boundary B is adapted vanishing on the sets 𝒰_(r_B), r_B ≤ δ_B ≤ δ/4, about the points where B meets an axis;
+here the sets 𝒱_B of [[def:class-adapted]] are taken within δ of the axes and δ_B ≤ δ/4 for the δ of (V2), which that
+definition allows, as it fixes both only by conditions of smallness. The cut-offs of the labels, the ζ′_A, vanish within
+δ of the axes, so they meet this, and those of the pair meet it by the packet hypothesis, as in [[cor:class-two-dust]].
+NEW: which a boundary B is adapted vanishing on the sets 𝒰_(r_B), r_B ≤ δ_B ≤ δ/4, about the points where B meets an axis,
+and the cut-off of that family equal to 1 near the set 𝒦̊_B of that step; here the sets 𝒱_B of [[def:class-adapted]] are
+taken within δ of the axes and δ_B ≤ δ/4 for the δ of (V2), which that definition allows, as it fixes both only by
+conditions of smallness. The cut-offs of the labels, the ζ′_A, vanish within δ of the axes, so they meet this, no
+boundary being adapted to a label, and those of the pair meet it by the packet hypothesis, as in [[cor:class-two-dust]].

@@ -1,0 +1,41 @@
+Lemma 2-4: -iota^2 = mu^2 - x^2 - 2ixmu: True
+Lemma 2-4: J(iota) = (1 + mu^2 + Delta) + R: True
+eq 3-5 symbol: sum B_j^dag (2-iota)^j = I(2 - conj iota)^dag: True
+ztf: L^dag_b symbol = J(-conj iota)^dag: True
+ztf: rhat^-2 L^dag_b rhat^2 symbol = J(-conj iota - 2)^dag = I(conj iota + 2)^dag: True
+Prop 5-3: factorisation: True
+Prop 5-3: roots {-l, l+2}: True
+Prop 5-3: no root real part in (0,2) for l = 0..50: True
+Remark (2): r^2 dr = s^-3 rhat^2 drhat: True
+Remark (2): r^3 dr = s^-4 rhat^3 drhat: True
+Def 4-1: rhat^3 drhat = rhat^4 (drhat/rhat): True
+Def 4-1: |rhat^-q u|^2 rhat^4 = |rhat^-(q-2) u|^2: True
+Lemma 6-2 (a): s^-(l+2) s^-(q-l-2) = s^-q: True
+Lemma 6-2 (c): G scaling: True
+Lemma 6-2 (c): R_in {xi=-2 sigma0} maps to {xi=-2 s sigma0}: True
+Theta_+: +cos = 1 - |e^ith - 1|^2/2: True
+Theta_-: -cos = 1 - |e^ith + 1|^2/2: True
+Theta_pm: 1 - (1/2)(1/2)^2 = 7/8: True
+Theta_pm: |cos - 1| <= 1/8 < 1/4 (so Re e^ith in J_pm): True
+Lemma 5-5: (D-k)u conj(v) r^3 - u conj((D-k-3i/r)v) r^3 is a total derivative: True
+Remark (4): theta^* = -theta + n for rho^-n drho/rho: True
+Remark (4): (2i rho theta)^* = 2i rho (theta + 1 - n): True
+Remark (4): conj of 2i rho(theta+1-n) = 2i rho(theta+1-n) - 4: True
+Remark (4): (rho^2 theta^2)^* = rho^2 (theta - n + 2)^2: True
+Remark (4): conj(-rho^2(theta-n+2)^2) has middle -2i rho(2theta-2n+3): True
+Remark (4): the printed middle -2i rho(theta-n+1) is not the expansion: True
+Remark (4): coefficient of rho*theta outside rho^2 Diff_b^2 is -2i: True
+Remark (4): no rho^0 term (the constants -4 and 4 cancel): True
+Lemma 6-3: s^-2 E_sigma term by term: True
+Lemma 6-3: rho/rhohat = s and rho^2/rhohat = s*rho: True
+Lemma 6-5: (sigma d)^3 sigma^2 = 2^3 sigma^2: True
+Lemma 6-5: s^-2 * (s sh)(-i s^3 rhoh^3) = -i sh s^2 rhoh^3: True
+Lemma 6-5: (s sh)^2 (s rhoh)^2 / s^2 = s^2 sh^2 rhoh^2: True
+Lemma 6-5: s^2 rhoh^3 = rhoh^2 * s*rho: True
+S_s isometry factor: dxhat = s^4 dx => norm factor s^2: True
+Lemma 6-3: (rho d_rho)^* = -rho d_rho + 4 for rho^-5 drho: True
+ALL: True
+
+real	0m1.269s
+user	0m1.112s
+sys	0m0.039s

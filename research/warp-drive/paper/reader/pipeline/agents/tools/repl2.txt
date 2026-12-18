@@ -1,0 +1,10 @@
+=== n1 40:586-588
+(2) Let ‖·‖^+_𝒴 be a norm of the same kind as ‖·‖_𝒴 at a larger regularity and a smaller ε, in which the bounds of
+[[lem:iii-i7-2-5]] (c) bound the forward solutions u_1 of the count below at the regularity of ‖·‖_𝒴 plus 2, d being
+large enough for [[lem:iii-i7-3-1]] (c) in it as well. For F ∈ 𝒴, the boost parameters satisfy
+|Ṡ_(h,p⃗)(F) − Ṡ_(0,p⃗_b)(F)| ≤ C(‖h‖ + |p⃗ − p⃗_b|)‖F‖^+_𝒴.
+=== n1alt 40:586-588
+(2) Let ‖·‖^+_𝒴 be a norm of the same kind as ‖·‖_𝒴 at a larger regularity and a smaller ε, in which the bounds of
+[[lem:iii-i7-2-5]] (c) bound the forward solutions u_1 of the count below at the regularity of ‖·‖_𝒴 plus 2, d being
+large enough for [[lem:iii-i7-3-1]] (c) in it as well. For F ∈ 𝒴, Ṡ_(h,p⃗)(F) − Ṡ_(0,p⃗_b)(F) has norm at most
+C(‖h‖ + |p⃗ − p⃗_b|)‖F‖^+_𝒴.

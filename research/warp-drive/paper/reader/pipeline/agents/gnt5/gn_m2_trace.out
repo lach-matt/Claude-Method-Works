@@ -1,0 +1,17 @@
+model: a=1.0, theta=0.5, eps=0.25;  ||V(t)||^2 on every t_A slice = 0.448799
+lam_min     ||Af||^2 on Sigma_tau*    predicted 2 pi theta^2 Phi^2 log(theta rmax/lam_min) + O(1)   sup_tau' ||f||^2_{Sigma_tau'}
+   1e-02        1.44120                   0.31601                                         0.46367
+   1e-03        1.66725                   0.54207                                         0.46367
+   1e-04        1.89331                   0.76812                                         0.46367
+   1e-05        2.11936                   0.99418                                         0.46367
+   1e-06        2.34542                   1.22024                                         0.46367
+
+(ii) slice-wise Hardy: ||A_t V(t)||^2 / ||V(t)||^2 on t_A slices (<= 4: the normalised average has L^2 constant 2; the paper's calA of prop:class-flat-model (b) is half of it, constant 1)
+  lam_min=1e-03: max ratio 2.6582, min ratio 2.5824  -> ||Af||^2_slab <= 2.6582 * eps * c_phi = 0.29825 (bounded in lam_min)
+  lam_min=1e-06: max ratio 2.6583, min ratio 2.5824  -> ||Af||^2_slab <= 2.6583 * eps * c_phi = 0.29826 (bounded in lam_min)
+
+order one: lam_min = N^-1/2; sup_t of N^-1||d_rho V(t)||, N^-1||d_t V(t)|| on t_A slices, and ||Af||^2 on Sigma_tau*
+  N=   1e+02: on tau-slices N^-1 sup||d_t V|| = 0.1046;  N^-1 sup||d_rho V|| = 0.1942,  N^-1 sup||d_t V|| = 0.1074,  ||A V||^2_(Sigma_tau*) = 1.2151  (||d_z A U||^2 = half of it on average over z)
+  N=   1e+04: on tau-slices N^-1 sup||d_t V|| = 0.0780;  N^-1 sup||d_rho V|| = 0.0194,  N^-1 sup||d_t V|| = 0.0914,  ||A V||^2_(Sigma_tau*) = 1.4412  (||d_z A U||^2 = half of it on average over z)
+  N=   1e+06: on tau-slices N^-1 sup||d_t V|| = 0.0846;  N^-1 sup||d_rho V|| = 0.0019,  N^-1 sup||d_t V|| = 0.0956,  ||A V||^2_(Sigma_tau*) = 1.6673  (||d_z A U||^2 = half of it on average over z)
+  N=   1e+08: on tau-slices N^-1 sup||d_t V|| = 0.0917;  N^-1 sup||d_rho V|| = 0.0002,  N^-1 sup||d_t V|| = 0.0857,  ||A V||^2_(Sigma_tau*) = 1.8933  (||d_z A U||^2 = half of it on average over z)

@@ -77,7 +77,7 @@ point, at one admissible choice of smaller index sets, which serve as well ([[th
 of the free orders and inner products, d is at most an integer below 1.42556 × 10³⁸ and N_NM at most one below
 2.99367 × 10³⁹ ([[thm:uc-integer]]). The order of
 the approximant of [[thm:settling]] is K = d_1 + 14 = 22d + 306 + L_P, with L_P ≤ 43 an explicit number of derivatives,
-so that at that point K is at most an integer below 3.13622 × 10³⁹ ([[prop:uc-data-order]]). The
+and at that point K is at most an integer below 3.13622 × 10³⁹ ([[prop:uc-data-order]]). The
 computational point is a point at which the formulas of the proof can be evaluated, and it is not shown to lie in the
 set on which [[thm:settling]] is proved ([[rem:ec-point-outside]]). At the admissible parameter points with the same
 gauge values and other values h ∈ (0, 10⁻⁶) of the damping parameter, and for the index sets as the proofs construct
@@ -143,16 +143,17 @@ by the gluing, not to the continuation of g_λ's own data ([[rem:interior-one-sp
 either construction of g_λ are available only on a bounded part of Hintz's initial surface, since the proofs give no
 threshold uniform in the size of the domain ([[rem:interior-reach]]).
 
-The development of g_λ's own data on Hintz's initial surface settles, with no gluing and with no exceptional set in λ, in
-a data class wider than that of [[thm:settling]] (ii) by half-integer orders ([[thm:own-data]]). The class of (ii) does
-not contain these data: for every amplitude but at most one, the coefficient of r^(−5/2) that g_λ − g0 carries at past
-null infinity after the shell is nonzero for every λ ∈ (0, λ_P] off a set with no accumulation point in (0, λ_P], and it
-reaches the data at spatial infinity ([[ch:own-data]], [[prop:own-tail]]). The constants ε, d_1 and λ_2 depend on the
-class ([[thm:own-data]]); d_1 is explicit in the loss d, and the orders of the approximant that [[thm:own-data]] admits
-exceed a quadratic in d_1 ([[prop:uc-data-order]]). The continuation of g_λ to the past domain of dependence of the far
-part of the initial surface is unique in the wave-map gauge among the continuations within 1/50 of Tangherlini whose
-commuted energies of some weight a_0 ∈ (0, 1/2) stay bounded and whose energy tends to 0 toward past null infinity
-([[prop:own-uniqueness]]); existence is not attempted at a weight a_0 ≤ 1/2 ([[rem:own-low-weight]]).
+For the solutions g_λ of [[thm:past-construction]], the development of their own data on Hintz's initial surface
+settles, with no gluing and with no exceptional set in λ, in a data class wider than that of [[thm:settling]] (ii) by
+half-integer orders ([[thm:own-data]]). The class of (ii) does not contain these data: for every amplitude but at most
+one, the coefficient of r^(−5/2) that g_λ − g0 carries at past null infinity after the shell is nonzero for every λ ∈
+(0, λ_P] off a set with no accumulation point in (0, λ_P], and it reaches the data at spatial infinity ([[ch:own-data]],
+[[prop:own-tail]]). The constants ε, d_1 and λ_2 depend on the class ([[thm:own-data]]); d_1 is explicit in the loss d,
+and the orders of the approximant that [[thm:own-data]] admits exceed a quadratic in d_1 ([[prop:uc-data-order]]). The
+continuation of g_λ to the past domain of dependence of the far part of the initial surface is unique in the wave-map
+gauge among the continuations within 1/50 of Tangherlini whose commuted energies of some weight a_0 ∈ (0, 1/2) stay
+bounded and whose energy tends to 0 toward past null infinity ([[prop:own-uniqueness]]); existence is not attempted at a
+weight a_0 ≤ 1/2 ([[rem:own-low-weight]]).
 
 ### The linear solution in other gauges {#sec:scope-gauges}
 
@@ -259,7 +260,11 @@ contain the axes ([[thm:tl5-cip]], [[prop:tl5-cip-unique]]); the data at 10 l5 a
 smooth on two stages, to each of which it applies, and the solutions of the stages glue in class C³
 ([[cor:tl5-cip-staged]]). So the regularity of the data is no obstruction. No existence is claimed beyond the strip: the
 continuation lemma, which applies stage by stage, needs an a priori estimate on a whole region, the axes included, and a
-closing condition, and the residual bounds proved hold at points and on boxes of a region not of that form
+closing condition. For an ingoing data cone that ends outside the seed's horizon, u* < −1, and solutions close to an
+explicit background, that estimate is proved, under hypotheses that are explicit inequalities on the background, its
+residual and the data, the closing condition among them ([[thm:tl5-hf]], [[thm:tl5-hf4]], and with sharper constants
+[[thm:tl5-hfaleph4]], [[thm:tl5-hfaleph]]); these hypotheses are established for no background at 10 l5, the residual
+bounds proved holding at points and on boxes of a region not of that form
 ([[lem:tl5-continuation]], [[rem:tl5-beyond]]). Beyond v = 1/2 the shift on the outgoing data cone is the solution of
 its constraint ([[lem:tl5-cip-shift]]). The size of the constant of a linear estimate on a numerical solution at the
 first seed, and with it how far the closing condition of the continuation lemma lies from the residual bounds proved, is

@@ -1,0 +1,9 @@
+[job] start 2026-12-12T17:47:50Z avail 13105 MB: python3 -I /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpgf/scripts/letters1.py 784
+cell 784 element [1, 2] chunk 26 pos 0 box [[-0.9999668598175049, -0.6210607886314392], [0.6999492645263672, 0.8999180793762207], [-1.0, -0.875]]; stored k3 inf failed True
+    cell [[-0.9999668598175049, -0.6210607886314392], [0.6999492645263672, 0.8999180793762207], [-1.0, -0.875]] failed: TMK recip: range contains 0
+[orig] failed 1, k3 inf, 53.0 CPU-s; letters {'L1': 'inf', 'L2': 'inf', 'L3': 'inf', 'LR0': 'inf', 'LR1': 'inf', 'LR2': 'inf', 'LR3': 'inf', 'H0': 'inf', 'H1': 'inf', 'H2': 'inf'}
+      stored raw letters {'L1': 'inf', 'L2': 'inf', 'L3': 'inf', 'LR0': 'inf', 'LR1': 'inf', 'LR2': 'inf', 'LR3': 'inf', 'H0': 'inf', 'H1': 'inf', 'H2': 'inf'}
+[fix] failed 0, k3 1060.145589670967, 276.8 CPU-s; letters {'L1': '0.129094', 'L2': '1.72316', 'L3': '17.4579', 'LR0': '0.013123', 'LR1': '0.148454', 'LR2': '1.98485', 'LR3': '20.1531', 'H0': '0.00120305', 'H1': '0.00591885', 'H2': '0.0507926'}
+      stored raw letters {'L1': 'inf', 'L2': 'inf', 'L3': 'inf', 'LR0': 'inf', 'LR1': 'inf', 'LR2': 'inf', 'LR3': 'inf', 'H0': 'inf', 'H1': 'inf', 'H2': 'inf'}
+
+[job] end 2026-12-12T17:53:22Z rc 0 cpu 330.0 s wall 333 s VmHWM(maxrss) 432 MB

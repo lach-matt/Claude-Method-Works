@@ -1,0 +1,3 @@
+2026-12-12T02:22:15Z start (13028 MB available): python3 meas6.py only4 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpl4/meas/j2b_only4_4.json /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpd/pilot/s1/store/L00/c00234.npz --seed 1
+{"mode": "only4", "ncells": 4, "cpu_letters": 1463.0509606619999, "cpu_bg": 0.042312377999999984, "wall": 2209.5189838409424, "vmhwm_mb": 343}
+2026-12-12T02:59:04Z end rc=0

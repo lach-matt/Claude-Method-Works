@@ -1,0 +1,27 @@
+22:24:18 start W_d_wpf avail 12370: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/code/wdrun2.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/code/out/var1_d_wpf.json
+=== variant d_wpf: {"COVER": "o2cov_s1_A_base.npz", "SEL1": "own", "SEL0": "pi1", "QTOP": 32, "QMAX": 14, "LEAF": "wpf_own", "QTOL": 0.002, "O2": "cov", "CANDS": "fine", "ZETA0": "zeta0_t1e-06.npz", "YF": "1e-06", "ZETA1": "zeta1_ev_lJ.npz", "SELFILE": "sel_d_wpf.npz"}
+zeroth-order choices: u0 = zeta0 x rule C (zeta0 t=1e-06), y0^h = 1e-06 mu^-2
+build restored from /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/code/out/build_s1_A_zeta0_t1e-06_yf1e-06_cvbase.pkl (24921 cover cells)
+leaf wpf_own: x 0.2, s1 0.0001163650126, x^psi 0.000338347, x^psi_q 0.00398076; first-order brackets re-formed (apply re-forms their tables)
+O2 cov: 9817 of 24921 cover cells inside a source cell (9817 sources); on them frak z' median -0.225 dec, r_sharp median -1.192 dec below the table; 3s
+ZETA1 zeta1 ev_lJ: u1 = zeta1 x PORT-B rule; zeta1 on the cover cells in [0.4532, 0.8963], median spread zhi/zlo 1.0743
+CANDS fine: 1850 candidate forms (PORT-B 169)
+SELFILE sel_d_wpf.npz: the selections read (SEL)
+SEL1 own: 65 first-order forms selected among 1850 (zeroth order keeps 63); 108s
+SELFILE sel_d_wpf.npz written
+built and switched: 24921 cover cells, cpu 70s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 926644656570.8796, "entry_Pi1L2": 926752498136.9908}
+query level 1: {"level": 1, "cells": 736, "infinite": 0, "entry_txtPi1L2": 513018231100.707, "entry_Pi1L2": 513077935421.1206}
+query level 2: {"level": 2, "cells": 960, "infinite": 0, "entry_txtPi1L2": 447699709037.93524, "entry_Pi1L2": 447751811683.1378}
+query level 3: {"level": 3, "cells": 1164, "infinite": 0, "entry_txtPi1L2": 426282413886.7597, "entry_Pi1L2": 426332024018.1011}
+query level 4: {"level": 4, "cells": 1360, "infinite": 0, "entry_txtPi1L2": 415973823144.10956, "entry_Pi1L2": 416022233576.5564}
+query level 5: {"level": 5, "cells": 1520, "infinite": 0, "entry_txtPi1L2": 411077113284.642, "entry_Pi1L2": 411124953845.0713}
+query level 6: {"level": 6, "cells": 1680, "infinite": 0, "entry_txtPi1L2": 408081406488.38446, "entry_Pi1L2": 408128898412.7856}
+query level 7: {"level": 7, "cells": 1828, "infinite": 0, "entry_txtPi1L2": 405432264548.3599, "entry_Pi1L2": 405479448169.4502}
+query level 8: {"level": 8, "cells": 1982, "infinite": 0, "entry_txtPi1L2": 403913674793.4304, "entry_Pi1L2": 403960681683.2394}
+query level 9: {"level": 9, "cells": 2158, "infinite": 0, "entry_txtPi1L2": 402726863681.2875, "entry_Pi1L2": 402773732451.73413}
+query level 10: {"level": 10, "cells": 2332, "infinite": 0, "entry_txtPi1L2": 401697631181.73816, "entry_Pi1L2": 401744380171.59375}
+query level 11: {"level": 11, "cells": 2476, "infinite": 0, "entry_txtPi1L2": 401008317840.2856, "entry_Pi1L2": 401054986608.8506}
+points: log10 W 11.600201 over 480 points in the top query cells; at [-0.03617296814918518, 0.941015625, 0.999609375] {"CSf3": 0.0009644104918676474, "CSh3_g1": 0.0012786136125032188, "C1L2": 0.001566281746652716, "C1G_Pi1L2": 0.0024933687175518874, "krec_Pi1L2": 0.0025974650121642065}
+DONE d_wpf log10W 11.603153 (record 11.297089, +0.3061; WP-F -0.3253) levels 12 cpu 74s (query 4s) wall 120s VmHWM 491 MB; at_W {"CSf3": 0.0009681412352416978, "CSh3_g1": 0.00128355982503724, "C1L2": 0.0015714854730488298, "C1G_Pi1L2": 0.0025002709708124194, "krec_Pi1L2": 0.0026047133312199636, "entry_txtPi1L2": 0.002615123501338645}
+TIME cpu_user 74.9 cpu_sys 0.3 wall 122 maxrss_MB 491 rc 0

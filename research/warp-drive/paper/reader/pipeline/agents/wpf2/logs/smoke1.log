@@ -1,0 +1,11 @@
+start 2026-12-13T07:20:20Z avail 9298MB: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpf2/tmp/smoke.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpf2/code /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpf2
+bind ok {'digest': '58ae48a0959506fff3b7f2a3c633e9aed5201de31608619de59379956d1b116e', 'n_files': 75, 'incomplete': 0} 0.00011636501258745998 1.0116993859736405 0.6875 0.017414348999999996
+lambda: refused 0; L1 0.4802740645684868..3.80974787103623 L2 3.850541967835067..39.04196069218951; cpu 0.2
+why sample []
+lam2nu min/max 0.00017538366237193075 0.0013912213538666313 argmax slab 247
+n0 tables: cells 4096, cpu 2.2, NT4[0] min/max 24.72 1.103e+04, empty slabs 0
+cover True
+probe 0.9992948872309472
+k1 ratio 0.9999999999999987 0.9999999999999994
+JOBRUN rc=0 cpu_s=4.5 user_s=4.0 sys_s=0.5 maxrss_MB=109 wall_s=32
+end 2026-12-13T07:20:52Z rc=0

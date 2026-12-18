@@ -1,0 +1,9 @@
+PARTIAL (elements 21 only; not the certificate set) S5 certificates, case db8f4ed963c248eea7e3738388f2fe4e9f34f9eb964e3197abbea2485c43efe1 (digests.txt cbe6c17c81954185c4003ea36d0b876bca6cac7548fe0a9f1ca323c3ee6a46f6), row 1DA, p = 52, (N_t, N_s) = (10, 10), M [12]; mu = 1e-05 (row 1DA (text)); rho_t = 10^-20.47 (row 1DA (text)), f = 10^-20.62 (row 1DA (text))
+element (2,1): box t -9/10..449/500, sigma -1..179/200; rho [2.3, 2.0, 1.4]; N [16, 16, 18] (5491 nodes); M 6.36e+10; r_s 1.6166, q_R 2.597e-01; H covered by 10350 balls of side 0.08; covering of E_rho1: 484 squares
+   |alpha| = 0: B 2.12e+10 = own 2.12e+10 (interpolant 6.33e-2, tail 2.12e+10) + overlap 1.05e+1
+   |alpha| = 1: B 9.93e+12 = own 9.93e+12 (interpolant 2.07e+0, tail 9.93e+12) + overlap 1.03e+3
+   |alpha| = 2: B 1.71e+15 = own 1.71e+15 (interpolant 5.80e+1, tail 1.71e+15) + overlap 1.86e+5
+   |alpha| = 3: B 2.01e+17 = own 2.01e+17 (interpolant 1.23e+3, tail 2.01e+17) + overlap 6.22e+7
+   |alpha| = 4: B 2.02e+19 = own 2.02e+19 (interpolant 2.01e+4, tail 2.02e+19) + overlap 4.99e+10
+   B^rho = 1.71e+15, B^Xi = 3.14e+10
+   against f = 10^-20.62 (f_ij >= f): margin at least -31.12 decades

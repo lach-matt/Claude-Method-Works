@@ -1,0 +1,42 @@
+2026-12-12T16:18:00Z start (12563 MB available): python3 run/vm.py mut/runmut.py round
+rec      FAIL; control caught (largest relative difference 4.4e-16)
+outward  FAIL; control caught 
+mutation round: axcheck-style per-cell checks fail on: ['A_2_0', 'A_2_1', 'A_3_0', 'A_3_1', 'A_3_2', 'A_3_3']
+[vm] VmHWM 35780 kB, CPU 1.6 s
+2026-12-12T16:18:02Z end rc=0
+2026-12-12T16:18:02Z start (12534 MB available): python3 run/vm.py mut/runmut.py sq7
+rec      PASS; control caught (largest relative difference 3.1e-15)
+outward  FAIL; control caught 
+mutation sq7: axcheck-style per-cell checks fail on: ['Mp']
+[vm] VmHWM 36000 kB, CPU 2.0 s
+2026-12-12T16:18:05Z end rc=0
+2026-12-12T16:18:05Z start (12415 MB available): python3 run/vm.py mut/runmut.py fp
+rec      PASS; control caught (largest relative difference 3.1e-15)
+outward  FAIL; control caught 
+mutation fp: axcheck-style per-cell checks fail on: ['Fp']
+[vm] VmHWM 35740 kB, CPU 2.3 s
+2026-12-12T16:18:09Z end rc=0
+2026-12-12T16:18:09Z start (12486 MB available): python3 run/vm.py mut/runmut.py noH
+rec      FAIL; control caught (largest relative difference 1.0e+00)
+outward  FAIL; control caught 
+mutation noH: axcheck-style per-cell checks fail on: ['A_2_0', 'A_2_1', 'A_3_0', 'A_3_1', 'A_3_2']
+[vm] VmHWM 35816 kB, CPU 2.1 s
+2026-12-12T16:18:12Z end rc=0
+2026-12-12T16:18:12Z start (12530 MB available): python3 run/vm.py mut/runmut.py hp
+rec      PASS; control caught (largest relative difference 3.1e-15)
+outward  PASS; control caught 
+mutation hp: axcheck-style per-cell checks fail on: ['Hp']
+[vm] VmHWM 35808 kB, CPU 2.5 s
+2026-12-12T16:18:15Z end rc=0
+2026-12-12T16:18:15Z start (12652 MB available): python3 run/vm.py mut/runmut.py maleph
+rec      PASS; control caught (largest relative difference 3.1e-15)
+outward  PASS; control caught 
+mutation maleph: axcheck-style per-cell checks fail on: ['Maleph']
+[vm] VmHWM 35884 kB, CPU 2.2 s
+2026-12-12T16:18:18Z end rc=0
+2026-12-12T17:07:52Z start (12925 MB available): python3 run/vm.py mut/runmut.py fix
+rec      PASS; control caught (largest relative difference 2.7e-15)
+outward  PASS; control caught 
+mutation fix: axcheck-style per-cell checks fail on: nothing
+[vm] VmHWM 35908 kB, CPU 2.8 s
+2026-12-12T17:07:55Z end rc=0

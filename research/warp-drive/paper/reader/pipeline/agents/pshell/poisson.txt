@@ -1,0 +1,3420 @@
+arXiv:gr-qc/0207101v1 25 Jul 2002
+A reformulation of the Barrab`es-Israel null-shell formalism
+Eric Poisson
+Department of Physics, University of Guelph, Guelph, Ontario, Canada N1G 2W1
+(Dated: July 5, 2002)
+We consider a situation in which two metrics are joined at a null hypersurface. It often occurs
+that the union of the two metrics gives rise to a Ricci tensor that contains a term proportional
+to a Dirac δ-function supported on the hypersurface. This singularity is associated with a thin
+distribution of matter on the hypersurface, and following Barrab`es and Israel, we seek to determine
+its stress-energy tensor in terms of the geometric properties of the null hypersurface. While our
+treatment here does not deviate strongly from their previous work, it offers a simplification of the
+computational operations involved in a typical application of the formalism, and it gives rise to a
+stress-energy tensor that possesses a more recognizable phenomenology. Our reformulation of the
+null-shell formalism makes systematic use of the null generators of the singular hypersurface, which
+define a preferred flow to which the flow of matter can be compared. This construction provides
+the stress-energy tensor with a simple characterization in terms of a mass density, a mass current,
+and an isotropic pressure. Our reformulation also involves a family of freely-moving observers that
+intersect the surface layer and perform measurements on it. This construction gives operational
+meaning to the stress-energy tensor by fixing the argument of the δ-function to be proper time as
+measured by these observers.
+I. INTRODUCTION
+Many applications of the general theory of relativity
+involve two metrics being joined at a common boundary,
+a hypersurface that partitions spacetime into two distinct
+regions. It often occurs that the union of the metrics does
+not form a smooth solution to the Einstein field equation,
+even when the metric is continuous at the hypersurface.
+Indeed, a discontinuity in the metric’s transverse deriva-
+tive always produces a singularity in the Riemann ten-
+sor. The singularity, however, is sufficiently mild (it is a
+Dirac δ-function with support on the hypersurface) that
+it yields itself to a sound physical interpretation.
+When the hypersurface is timelike (or spacelike), only
+the Ricci part of the Riemann tensor is singular, and
+the singularity can be associated with a material stress-
+energy tensor supported on the hypersurface. When the
+hypersurface is null, on the other hand, both the Weyl
+and Ricci parts of the Riemann tensor are singular; here
+the singularity in the Ricci tensor can just as well be as-
+sociated with a material stress-energy tensor, while the
+singularity in the Weyl tensor is interpreted as an inde-
+pendent impulsive tidal wave. The material present on
+the hypersurface, which gives rise to a singular Ricci ten-
+sor, is often referred to as a surface layer, or as a thin
+shell. The dynamics of a timelike or null surface layer,
+whose world surface coincides with the singular hyper-
+surface, can be of considerable interest and has been the
+subject of numerous studies.
+The standard formalism to describe the physical prop-
+erties of a timelike (or spacelike) surface layer was pro-
+duced by Israel more than 35 years ago [1]. This practical
+formalism allows for efficient computations of the shell’s
+surface stress-energy tensor in terms of the discontinuity
+of the extrinsic curvature across the hypersurface. The
+Israel formalism has even been implemented as the pack-
+age GRJunction [2] within the computer algebra program
+GrTensorII [3].
+Several extensions of the Israel formalism to the case of
+a null hypersurface were proposed in the following years
+[4, 5, 6, 7, 8, 9], but a definitive treatment had to wait
+the 1991 work of Barrab`es and Israel [10], who produced
+a formulation that was much better suited to practical
+applications. Their formalism was used in several inter-
+esting contexts: to model an exploding white hole [11];
+to speculate on the possible creation of expanding uni-
+verses inside black holes [12]; to calculate the gravita-
+tional signal that accompanies a body’s sudden change
+of multipole moments [13, 14], or its sudden deceleration
+to a complete stop [15, 16]; and to calculate the detection
+of an impulsive null signal by a system of neighbouring
+test particles [17, 18]. A number of additional applica-
+tions were considered by Barrab`es and Hogan in their
+extension of the original Barrab`es-Israel formalism [19],
+which was also extended to the case of scalar-tensor the-
+ories [20, 21] and the Einstein-Cartan theory [22]. The
+formalism has been implemented within the computer
+package GRJunction [23].
+Our purpose with this paper is to present a reformula-
+tion of the Barrab`es-Israel formalism for null surface lay-
+ers. With this new formulation we hope to achieve both
+a simplification of the computational steps involved in a
+typical application of the formalism, and a clarification
+of some of the interpretational aspects of the formalism.
+While the work presented here does not deviate strongly
+from the original Barrab`es-Israel treatment, we believe
+that it will ease and encourage further explorations of the
+physics of null surface layers; as such, our work should
+constitute a useful addition to the existing literature. In
+effect, what we set out to do is to make the Barrab`es-
+Israel formalism more user-friendly, and more amenable
+to straightforward physical interpretation.
+The first key aspect of this reformulation of the null-
+shell formalism is our systematic involvement of the null
+
+2
+generators of the singular hypersurface. The generators
+are used to define a preferred flow on the hypersurface,
+to which the flow of matter on the surface layer can be
+compared. As we shall see, this construction provides the
+surface stress-energy tensor with a simple characteriza-
+tion in terms of a mass density (which represents a flow
+of matter along the null generators), a current density
+(which represents a flow of matter across generators), and
+an isotropic pressure. The surface stress-energy tensor
+therefore comes with a clear and meaningful phenomenol-
+ogy.
+The null generators also provide us with a preferred
+family of intrinsic coordinates on the hypersurface. These
+are adapted to generators, in the sense that two of the
+coordinates serve to label the generators, while the third
+coordinate is the generator’s parameter. The reformula-
+tion makes exclusive use of this family of intrinsic coordi-
+nates. While this represents a restriction of the freedom
+granted by the original treatment of Barrab`es and Israel
+(who allowed for an arbitrary system of intrinsic coordi-
+nates), we shall see that this choice greatly simplifies the
+computational operations that arise in practical applica-
+tions of the formalism. A particularly important aspect
+of this simplification is that once the intrinsic coordinates
+have been constructed, all remaining operations follow a
+simple algorithm. We admit that the explicit construc-
+tion of the preferred coordinates can be a difficult task,
+and that in some cases this might motivate a retreat to
+the original formulation. In many applications, however,
+including the ones considered in this paper, the intrinsic
+coordinates are easily obtained and the remaining oper-
+ations are entirely straightforward.
+The second key aspect of our reformulation is an at-
+tempt to give operational meaning to the δ-function
+structure of the surface layer’s stress-energy tensor. In
+the original treatment, the argument of the δ-function
+is left arbitrary, and as a result the stress-energy ten-
+sor acquires an ambiguity: it is defined up to a mul-
+tiplicative factor that can vary arbitrarily over the hy-
+persurface. Our reformulation does not eliminate this
+ambiguity (which is an unavoidable feature of null hy-
+persurfaces), but it characterizes it in a physical, well-
+motivated way. We introduce, in a neighbourhood of the
+hypersurface, a family of freely-moving observers that in-
+tersect the surface layer and perform measurements on it.
+This family is arbitrary, and it is this arbitrariness that
+now generates the ambiguity associated with the surface
+stress-energy tensor. Once a specific choice of observers
+has been made, however, all traces of ambiguity disap-
+pear. The argument of the δ-function is then fixed to be
+the observer’s proper time, which is set to zero at the
+hypersurface. This choice confers a robust operational
+meaning to the surface stress-energy tensor.
+Our reformulation of the Barrab`es-Israel null-shell for-
+malism is presented in Sec. II of the paper; there we omit
+all derivations and present the formalism as a ready-to-
+use recipe. Derivations of the main results are contained
+in Sec. III. In Sec. IV we examine some issues regarding
+the parameterization of the null generators and their im-
+pact on the physics of null surface layers. Both Secs. III
+and IV can be omitted during a first reading of the paper;
+they contain technical material that are not required in
+practical applications of the formalism. Finally, in Sec. V
+we present four simple applications of the formalism, de-
+signed to illustrate the methods and highlight some as-
+pects of the physics of null surface layers.
+II. NULL-SHELL FORMALISM
+We consider a hypersurface Σ that partitions space-
+time into two regions M
+±
+. In M
+± 
+the metric is g
+±
+αβ
+when expressed in coordinates x
+α
+±
+; as indicated, the co-
+ordinate systems on each side of the hypersurface may be
+different. We assume that the hypersurface is null, and
+our convention is such that M
+− 
+is in the past of Σ, and
+M
++ 
+in its future. We assume also that the hypersur-
+face is singular, in the sense that in a suitable coordinate
+system defined in a local coordinate neighbourhood that
+includes Σ, the Riemann tensor is distributional and con-
+tains a term proportional to a Dirac δ-function supported
+on the hypersurface. In general, both the Weyl and Ricci
+parts of the Riemann tensor are singular. The singular-
+ity in the Ricci tensor can be thought to be produced
+by a material surface layer whose spacetime history coin-
+cides with Σ. We wish to give a characterization of this
+surface layer in terms of a surface stress-energy tensor.
+We shall here have nothing to say about the singularity
+in the Weyl tensor and the interesting physics associated
+with it; for a discussion we refer the reader to the relevant
+literature (for example, see [4, 5, 6, 10, 19]).
+Intrinsic coordinates
+Our formulation of the null-shell formalism is based on
+a preferred family of coordinate systems that are used to
+represent events on the hypersurface; these coordinates
+are adapted to the null generators of Σ. Since the genera-
+tors define a preferred flow on the hypersurface, and since
+the preferred coordinates give the simplest description of
+the generators, this type of intrinsic coordinate system
+will be seen to produce an especially simple description
+of the surface stress-energy tensor.
+The preferred intrinsic coordinates are
+y
+a 
+= (λ, θ
+A
+), (2.1)
+where the lower-case latin index a runs over the values
+(1, 2, 3), while the upper-case index A runs over (2, 3);
+thus y
+1 
+= λ, y
+2 
+= θ
+2
+, and y
+3 
+= θ
+3
+. We assume that the
+coordinates y
+a 
+are the same on both sides of Σ. We take
+λ to be an arbitrary parameter on the null generators
+of the hypersurface, and we use θ
+A 
+to label the genera-
+tors. Thus, to each generator we assign two coordinates
+θ
+A
+, and to each event on a given generator we assign a
+
+3
+third coordinate λ. Changing λ while keeping θ
+A 
+con-
+stant produces a displacement along a single generator;
+changing θ
+A 
+while keeping λ constant produces a dis-
+placement across generators. It is possible to choose λ to
+be an affine parameter on one side of the hypersurface;
+as we shall see in Sec. IV, however, it is in general not
+possible to make λ an affine parameter on both sides of
+Σ. The coordinate system of Eq. (2.1) is not unique, as
+it leaves the freedom of performing an independent repa-
+rameterization of each generator; we shall explore this
+freedom in Sec. IV.
+Tangent vectors
+As seen from M
+±
+, Σ is described by a set of parametric
+relations x
+α
+±
+(y
+a
+), and using these we can introduce tan-
+gent vectors e
+α
+±a 
+= ∂x
+α
+±
+/∂y
+a 
+on each side of the hyper-
+surface. These are naturally segregated into a null vector
+k
+α
+± 
+that is tangent to the generators, and two spacelike
+vectors e
+α
+±A 
+that point in the directions transverse to the
+generators. Explicitly,
+k
+α 
+=
+( 
+∂x
+α
+∂λ
+)
+θ
+A
+≡ e
+α
+λ 
+, e
+α
+A 
+=
+( 
+∂x
+α
+∂θ
+A
+)
+λ
+. (2.2)
+(Here and below, in order to keep the notation simple, we
+refrain from using the “±” label in displayed equations;
+this should not create any confusion.) By construction,
+these vectors satisfy
+k
+α
+k
+α 
+= 0 = k
+α
+e
+α
+A
+. (2.3)
+The remaining inner products
+σ
+AB 
+(λ, θ
+C 
+) ≡ g
+αβ 
+e
+α
+A
+e
+β
+B 
+(2.4)
+do not vanish, and we assume that they are the same on
+both sides of Σ:
+[
+σ
+AB
+] 
+= 0. (2.5)
+We have introduced here the standard notation [A] ≡
+A(M
++
+)|
+Σ 
+− A(M
+−
+)|
+Σ 
+for any scalar quantity A. In the
+first term, A is computed in M
++ 
+and evaluated on Σ;
+in the second term, A is computed in M
+− 
+instead. A
+vanishing [A] means that A is continuous at the hyper-
+surface; a nonzero [A] means that A is discontinuous, and
+[A] gives the jump of A across Σ.
+Intrinsic metric
+It is easy to see that σ
+AB 
+acts as a metric on Σ: A
+displacement on the hypersurface is given by dx
+α
+± 
+=
+k
+α
+± 
+dλ + e
+α
+±A 
+dθ
+A
+, and by virtue of Eqs. (2.3) and (2.4),
+we find
+ds
+2
+Σ 
+= σ
+AB 
+dθ
+A
+dθ
+B 
+(2.6)
+on either side of Σ. The condition (2.5) therefore en-
+sures that the hypersurface possesses a well-defined in-
+trinsic geometry, a central requirement of the null-shell
+formalism. A violation of Eq. (2.5) would indicate that
+the singularity of the hypersurface is of a much stronger
+type than can be handled by distributional techniques,
+and the physical interpretation of such a singular hyper-
+surface would be much more delicate.
+It should be noted that the intrinsic metric of the null
+hypersurface is two-dimensional. This is as it should
+be, as a displacement along a generator necessarily gives
+ds
+2 
+= 0. This property, that the hypersurface metric is
+not merely degenerate but explicitly two-dimensional, is
+a definite advantage. For example, there is no difficulty
+in defining a metric inverse, which we denote σ
+AB 
+, and
+which is the same on both sides of the hypersurface. The
+inverse two-metric satisfies σ
+AC 
+σ
+CB 
+= δ
+A
+C 
+.
+Transverse vector
+The tangent vectors k
+α
+± 
+and e
+α
+±A 
+provide only a par-
+tial basis for the decomposition of vector fields on either
+side of the hypersurface. We now complete the basis by
+adding a transverse null vector N 
+α
+± 
+that satisfies
+N
+α
+N 
+α 
+= 0, N
+α
+k
+α 
+= −1, N
+α
+e
+α
+A 
+= 0. (2.7)
+These four equations give a unique specification of the
+transverse vector. The basis gives us the completeness
+relations
+g
+αβ 
+= −k
+α
+N 
+β 
+− N 
+α
+k
+β 
++ σ
+AB 
+e
+α
+A
+e
+β
+B 
+(2.8)
+for the inverse metric on either side of Σ (in the coor-
+dinates x
+α
+±
+); as was noted above, σ
+AB 
+is the inverse of
+σ
+AB 
+. The completeness relations can be used to decom-
+pose a vector A
+α
+± 
+in the specified basis: A
+α 
+= g
+αβ 
+A
+β 
+=
+(−N 
+β 
+A
+β 
+)k
+α 
++ (−k
+β 
+A
+β 
+)N 
+α 
++ (σ
+AB 
+e
+β
+B 
+A
+β 
+)e
+α
+A
+, where we
+have omitted the ± label for increased clarity.
+Congruence of timelike geodesics
+The first key aspect of our reformulation of the null-
+shell formalism was introduced previously: it is our
+choice of preferred intrinsic coordinates which, as we shall
+see, provides the surface stress-energy tensor with a sim-
+ple description and a clear physical interpretation. The
+second key aspect of our reformulation is the introduction
+of an arbitrary congruence of timelike geodesics that in-
+tersect the null hypersurface. As we shall see, the congru-
+ence will give operational meaning to the distributional
+character of the material stress-energy tensor.
+Each member of the congruence is thought of as the
+world line of a freely-moving observer that intersects the
+surface layer and performs measurements on it. The con-
+gruence then corresponds to a whole family of observers.
+We treat all such families equally and do not attempt to
+
+4
+introduce a preferred set of observers; the congruence is
+therefore completely arbitrary.
+The timelike geodesics are parameterized by proper
+time τ , which is adjusted so that τ = 0 when a geodesic
+intersects Σ; thus, τ < 0 in M
+− 
+and τ > 0 in M
++
+.
+The vector field tangent to the congruence is u
+α
+± 
+and
+is normalized; a displacement along a single geodesic is
+given by dx
+α
+± 
+= u
+α
+± 
+dτ . To ensure that the congruence is
+smooth at the hypersurface, we demand that u
+α
+± 
+be “the
+same” on both sides of Σ. This means that u
+α
+e
+α
+a 
+, the
+tangential projections of the vector field, must be equal
+when evaluated on either side of the hypersurface:
+[
+−u
+α
+k
+α
+] 
+= 0 = 
+[
+u
+α
+e
+α
+A
+]
+. (2.9)
+If, for example, u
+α
+− 
+is specified in M
+−
+, then the three
+conditions of Eq. (2.9) are sufficient (together with the
+geodesic equation) to determine the three independent
+components of u
+α
++ 
+in M
++
+. We note that −u
+α
+N 
+α
+, the
+transverse projection of the vector field, is allowed to be
+discontinuous across Σ.
+The proper-time parameter on the timelike geodesics
+can be viewed as as a scalar field τ (x
+α
+±
+) defined in a
+normal convex neighbourhood of Σ: Select a point x
+α
+±
+off the hypersurface and locate the unique member of
+the congruence that links this point to Σ; the value of the
+scalar field at x
+α
+± 
+is equal to the proper-time parameter of
+this geodesic at that point. The hypersurface Σ can then
+be described by the statement τ (x
+α
+± 
+) = 0, and its normal
+vector k
+±
+α 
+will be proportional to the gradient of τ (x
+α
+±
+)
+evaluated on Σ. It is easy to check that the appropriate
+expression is
+k
+α 
+= −
+(
+−k
+μ
+u
+μ
+) 
+∂τ
+∂x
+α
+∣
+∣
+∣
+∣
+Σ
+. (2.10)
+We recall that the factor −k
+μ
+u
+μ 
+in Eq. (2.10) is contin-
+uous at Σ.
+Transverse curvature
+We have seen that the two-dimensional induced metric
+σ
+AB 
+is necessarily the same on both sides of the hyper-
+surface. In the presence of a surface layer, however, we
+can expect that the metric’s transverse derivative will be
+discontinuous across Σ. In Sec. III we show that informa-
+tion about the metric’s transverse derivative is properly
+encoded in the transverse curvature C
+±
+ab 
+defined by
+C
+ab 
+= −N
+α 
+e
+α
+a;β 
+e
+β
+b 
+= C
+ba
+. (2.11)
+In the presence of a surface layer, this object (which
+transforms as a scalar under transformations of the co-
+ordinates x
+α
+±
+) is discontinuous across Σ: [C
+ab
+] 6 = 0.
+The symmetry of C
+±
+ab 
+follows from the identity e
+α
+a;β 
+e
+β
+b 
+=
+e
+α
+b;β 
+e
+β
+a 
+, which states that each basis vector e
+α
+a 
+is Lie trans-
+ported along any other basis vector. Note that C
+ab 
+is the
+same object that was denoted K
+ab 
+in the original work
+by Barrab`es and Israel [10].
+Surface stress-energy tensor
+The jump in the transverse curvature is directly related
+to the stress-energy tensor of the surface layer. To display
+this relationship we introduce the surface quantities
+μ = − 
+1
+8π 
+σ
+AB 
+[
+C
+AB
+]
+, (2.12)
+j
+A 
+= 
+1
+8π 
+σ
+AB 
+[
+C
+λB
+]
+, (2.13)
+p = − 
+1
+8π
+[
+C
+λλ
+]
+. (2.14)
+We prove in Sec. III that the layer’s surface stress-energy
+tensor is given on either side of the hypersurface by
+S
+αβ 
+= μk
+α
+k
+β 
++ j
+A
+(
+k
+α
+e
+β
+A 
++ e
+α
+A
+k
+β 
+) 
++ p σ
+AB 
+e
+α
+A
+e
+β
+B
+. (2.15)
+In this expression, the first term represents a flow of mat-
+ter along the null generators of the hypersurface, and the
+surface quantity μ therefore represents a mass density.
+The second term represents a flow of matter in the direc-
+tions transverse to the generators, and the surface quanti-
+ties j
+A 
+therefore represent a current density. Finally, the
+surface quantity p clearly represents an isotropic pres-
+sure. The surface layer can therefore be characterized
+by four quantities: a density μ, a current j
+A
+, and an
+isotropic pressure p. This provides the surface stress-
+energy tensor with a transparent physical interpretation.
+As was noted before, this clarity of interpretation comes
+from employing the null generators to define a preferred
+flow on the hypersurface, to which the flow of matter can
+be compared.
+We show in Sec. III that the complete stress-energy
+tensor of the surface layer is given by
+T 
+αβ
+Σ 
+= 
+(
+−k
+μ
+u
+μ
+)
+−1
+S
+αβ 
+δ(τ ). (2.16)
+In this expression, the factor (−k
+μ
+u
+μ
+)
+−1 
+is continuous at
+Σ, and (as was discussed previously) the vector field u
+α
+± 
+is
+tangent to an arbitrary congruence of timelike geodesics
+parameterized by τ . The singular character of the stress-
+energy tensor is revealed by the Dirac δ-function, and
+the congruence of timelike geodesics was introduced for
+the specific purpose of making the argument of the δ-
+function meaningful. Indeed, the fact that it is τ —
+proper time as measured by a family of freely-moving
+observers intersecting the hypersurface — and nothing
+else confers immediate operational meaning to the pref-
+actor (−k
+μ
+u
+μ
+)
+−1
+S
+αβ
+± 
+. This choice of argument therefore
+clarifies the physical meaning of the surface stress-energy
+tensor.
+It is important to note that the presence of the fac-
+tor (−k
+μ
+u
+μ
+)
+−1 
+in front of S
+αβ
+± 
+in Eq. (2.16) implies that
+μ, j
+A
+, and p are not truly the surface quantities that
+would be measured by the freely-moving observers. The
+physically-measured surface quantities are instead given
+by
+μ
+pm 
+= 
+(
+−k
+μ
+u
+μ
+)
+−1
+μ, (2.17)
+
+5
+j
+A
+pm 
+= 
+(
+−k
+μ
+u
+μ
+)
+−1
+j
+A
+, (2.18)
+p
+pm 
+= 
+(
+−k
+μ
+u
+μ
+)
+−1
+p. (2.19)
+It is remarkable that the ambiguity associated with the
+arbitrary choice of congruence is limited to a single mul-
+tiplicative factor. The “bare” quantities μ, j
+A
+, and p are
+independent of this choice, and it is often more conve-
+nient to work in terms of those.
+User manual
+Our reformulation of the Barrab`es-Israel null-shell for-
+malism is now complete. The formalism can be used
+as follows. First, locate the null hypersurface Σ in M
+±
+and construct the intrinsic coordinates y
+a 
+= (λ, θ
+A
+); this
+step is the only nonalgorithmic operation involved in the
+recipe. Second, construct the tangent vectors k
+α
+±
+, e
+α
+±A
+and complete the basis by computing the transverse null
+vector N 
+±
+α 
+. Third, compute the intrinsic metric σ
+AB 
+and
+verify that it is the same on both sides of the hypersur-
+face. Fourth, compute the transverse curvature C
+±
+ab 
+and
+its jump across Σ. Fifth, and finally, compute the surface
+quantities μ, j
+A
+, and p.
+III. DERIVATIONS
+In this section we provide derivations of the main re-
+sults presented in Sec. II, namely Eqs. (2.12)–(2.16). Fol-
+lowing the Appendix of the Barrab`es-Israel paper [10], we
+introduce a suitable coordinate system x
+μ 
+in a coordinate
+neighbourhood that includes the null hypersurface Σ and
+extends into both regions M
+±
+. These coordinates, which
+are distinct from the systems x
+α
+± 
+encountered before, will
+be used for the derivations, but as we saw in Sec. II, the
+final formulation of the null-shell formalism will not refer
+to them.
+Singular part of the Riemann tensor
+In the domain of our suitable coordinate system we
+write the metric as a distribution-valued tensor:
+g
+αβ 
+= g
++
+αβ 
+Θ(τ ) + g
+−
+αβ 
+Θ(−τ ), (3.1)
+where Θ(τ ) is the Heaviside step function and g
+±
+αβ 
+(x
+μ
+)
+is the metric in M
+±
+. To ensure that the metric is well
+defined at τ = 0 we assume that in the coordinates x
+μ
+,
+[g
+αβ 
+] = 0; Eq. (2.5) is compatible with this requirement.
+We also impose [k
+α
+] = [e
+α
+A
+] = [N 
+α
+] = [u
+α
+] = 0, and these
+continuity statements provide a precise meaning to the
+phrase “suitable coordinate system.”
+The metric of Eq. (3.1) generally gives rise to a singular
+Riemann tensor, even when continuity of g
+±
+αβ 
+at τ = 0 is
+enforced; the reason is that the transverse derivative of
+the metric might be discontinuous at the hypersurface.
+To compute the Riemann tensor we use Eq. (2.10) to
+relate the gradient of τ to the null vector k
+α
+. The result
+is
+R
+α
+βγδ 
+= R 
+α
++ βγδ
+Θ(τ ) + R 
+α
+− βγδ
+Θ(−τ ) + R 
+α
+Σ βγδ
+, (3.2)
+where R 
+α
+± βγδ 
+denotes the Riemann tensor in M
+± 
+con-
+structed from g
+±
+αβ 
+, and
+R 
+α
+Σ βγδ 
+= −
+(
+−k
+μ
+u
+μ
+)
+−1
+([
+Γ
+α
+βδ
+]
+k
+γ 
+− 
+[
+Γ
+α
+βγ
+]
+k
+δ
+)
+δ(τ ),
+(3.3)
+is the singular part of the Riemann tensor. Here, [Γ
+α
+βγ 
+]
+denotes the jump in the affine connection across Σ.
+We must now characterize the discontinuous behaviour
+of g
+αβ,γ 
+. The condition [g
+αβ 
+] = 0 guarantees that
+the tangential derivatives of the metric are continuous:
+[g
+αβ,γ 
+]k
+γ 
+= 0 = [g
+αβ,γ 
+] e
+γ
+C 
+. The only possible discontinu-
+ity is therefore in g
+αβ,γ 
+N 
+γ 
+, the transverse derivative of
+the metric. In view of Eq. (2.7) we conclude that there
+exists a tensor field γ
+αβ 
+such that
+[
+g
+αβ,γ
+] 
+= −γ
+αβ 
+k
+γ 
+. (3.4)
+This tensor is given explicitly by γ
+αβ 
+= [g
+αβ,γ 
+]N 
+γ 
+and it
+follows that
+[
+Γ
+α
+βγ
+] 
+= − 
+1
+2
+(
+γ
+α
+β 
+k
+γ 
++ γ
+α
+γ 
+k
+β 
+− γ
+βγ 
+k
+α
+)
+. (3.5)
+Substituting this into Eq. (3.3) gives
+R 
+α
+Σ βγδ 
+= 
+1
+2
+(
+−k
+μ
+u
+μ
+)
+−1
+(
+γ
+α
+δ 
+k
+β 
+k
+γ 
+− γ
+βδ
+k
+α
+k
+γ
+− γ
+α
+γ 
+k
+β 
+k
+δ 
++ γ
+βγ 
+k
+α
+k
+δ
+)
+δ(τ ), (3.6)
+and we see that k
+α 
+and γ
+αβ 
+give a complete characteri-
+zation of the singular part of the Riemann tensor.
+Surface stress-energy tensor
+From Eq. (3.6) we form the singular part of the Ein-
+stein tensor, and the Einstein field equations give us the
+singular part of the stress-energy tensor:
+T 
+αβ
+Σ 
+= 
+(
+−k
+μ
+u
+μ
+)
+−1
+S
+αβ 
+δ(τ ), (3.7)
+where
+S
+αβ 
+= 
+1
+16π
+(
+k
+α
+γ
+β
+μ
+k
+μ 
++k
+β 
+γ
+α
+μ
+k
+μ 
+−γ
+μ
+μ
+k
+α
+k
+β 
+−γ
+μν 
+k
+μ
+k
+ν 
+g
+αβ 
+)
+(3.8)
+is the surface stress-energy tensor of the null shell, up to
+a factor (−k
+μ
+u
+μ
+) that depends on the choice of observers
+making measurements on the shell.
+The expression for the surface stress-energy tensor
+can be simplified if we decompose it into the basis
+(k
+α
+, N 
+α
+, e
+α
+A
+). For this purpose we introduce the projec-
+tions
+γ
+A 
+≡ γ
+αβ 
+e
+α
+A
+k
+β 
+, γ
+AB 
+≡ γ
+αβ 
+e
+α
+A
+e
+β
+B 
+, (3.9)
+
+6
+and we use the completeness relations of Eq. (2.8) to find
+that the vector γ
+α
+μ
+k
+μ 
+admits the decomposition
+γ
+α
+μ
+k
+μ 
+= 
+1
+2
+(
+γ
+μ
+μ 
+− σ
+AB 
+γ
+AB
+)
+k
+α 
+− 
+(
+γ
+μν 
+k
+μ
+k
+ν 
+)
+N 
+α
++ 
+(
+σ
+AB 
+γ
+B
+) 
+e
+α
+A
+. (3.10)
+Substituting this into Eq. (3.8) and involving once more
+the completeness relations, we arrive at our final expres-
+sion for the surface stress-energy tensor:
+S
+αβ 
+= μk
+α
+k
+β 
++ j
+A
+(
+k
+α
+e
+β
+A 
++ e
+α
+A
+k
+β 
+) 
++ p σ
+AB 
+e
+α
+A
+e
+β
+B 
+, (3.11)
+where
+μ ≡ − 
+1
+16π
+(
+σ
+AB 
+γ
+AB
+) 
+(3.12)
+is the surface density,
+j
+A 
+≡ 
+1
+16π
+(
+σ
+AB 
+γ
+B
+) 
+(3.13)
+is the surface current, and
+p ≡ − 
+1
+16π
+(
+γ
+αβ 
+k
+α
+k
+β 
+) 
+(3.14)
+is the isotropic surface pressure.
+The surface stress-energy tensor of Eq. (3.11) is ex-
+pressed in the suitable coordinates x
+μ
+. This is, however,
+a tensorial equation involving vectors (k
+α 
+and e
+α
+A
+) and
+scalars (μ, j
+A
+, and p). This equation can therefore be
+expressed in any coordinate system. In particular, when
+viewed from M
+±
+, the surface stress-energy tensor can
+be expressed in the original coordinates x
+α
+±
+. This means
+that Eq. (3.7) is formally identical to Eq. (2.16), while
+Eq. (3.11) is identical to Eq. (2.15).
+Intrinsic formulation
+The surface quantities of Eqs. (3.12)–(3.14) are con-
+structed from the tensor γ
+αβ 
+which is defined only in the
+suitable coordinates x
+μ
+. As it might be grossly impracti-
+cal to construct such a coordinate system, it is important
+to find an independent way of obtaining these quantities.
+It is at this stage that we introduce the transverse curva-
+ture C
+ab 
+defined by Eq. (2.11). Recalling from Eq. (2.7)
+that N
+α
+e
+α
+a 
+are constants (either zero or minus one), we
+express the transverse curvature as
+C
+ab 
+= N
+α;β 
+e
+α
+a 
+e
+β
+b 
+(3.15)
+and we seek to relate its jump to the surface quantities.
+In the next paragraph we will use the suitable coordinates
+x
+μ 
+to establish the general validity of the scalar relations
+(2.12)–(2.14). This will bring our derivations to a close.
+In the suitable coordinates, the jump in the transverse
+curvature is given by
+[
+C
+ab
+] 
+= 
+[
+N
+α;β
+] 
+e
+α
+a 
+e
+α
+b 
+= −
+[
+Γ
+γ
+αβ
+]
+N
+γ 
+e
+α
+a 
+e
+α
+b
+= 
+1
+2 
+γ
+αβ 
+e
+α
+a 
+e
+α
+b 
+, (3.16)
+where we have used Eq. (3.5) and the fact that k
+α 
+is
+orthogonal to e
+α
+a 
+. We therefore have [C
+λλ
+] = 
+1
+2 
+γ
+αβ 
+k
+α
+k
+β 
+,
+[C
+Aλ
+] = 
+1
+2 
+γ
+αβ 
+e
+α
+A
+k
+β 
+≡ 
+1
+2 
+γ
+A
+, and [C
+AB 
+] = 
+1
+2 
+γ
+αβ 
+e
+α
+A
+e
+β
+B 
+≡
+1
+2 
+γ
+AB 
+, where we have involved Eq. (3.9). Finally, using
+Eqs. (3.12)–(3.14) we find that the surface quantities can
+indeed be expressed as in Eqs. (2.12)–(2.14).
+We have established that the shell’s surface quanti-
+ties can all be computed directly in terms of the induced
+metric σ
+AB 
+and the jump of the transverse curvature C
+ab
+across Σ. This confirms that the suitable coordinates x
+μ
+are not needed in practical applications of the null-shell
+formalism.
+IV. PARAMETERIZATION OF THE NULL
+GENERATORS
+In this section we discuss two technical issues related to
+the parameterization of the null generators of the singular
+hypersurface. In the first subsection we justify a state-
+ment made earlier, that in general λ cannot be an affine
+parameter on both sides of the hypersurface; our presen-
+tation here is based directly on Sec. III of the Barrab`es-
+Israel paper [10], but for completeness we adapt their
+discussion to the notation of this paper. In the second
+subsection we examine the transformation properties of
+the surface quantities under a reparameterization of the
+null generators.
+Affine parameterization of the null generators
+Whether or not λ is an affine parameter can be decided
+by computing κ
+±
+, the “acceleration” of the null vector
+k
+α
+±
+. This is defined on either side of the hypersurface by
+k
+α
+;β 
+k
+β 
+= κk
+α
+, (4.1)
+and λ will be an affine parameter on the M
+± 
+side of Σ
+if κ
+± 
+= 0. According to Eq. (2.7), κ = −N
+α
+k
+α
+;β 
+k
+β 
+=
+−N
+α
+e
+α
+λ;β 
+e
+β
+λ 
+= C
+λλ
+, where we have also used Eqs. (2.2)
+and (2.11). Equation (2.14) then relates the discontinuity
+in the acceleration to the surface pressure:
+[κ] = −8π p. (4.2)
+We conclude that λ can be an affine parameter on both
+sides of Σ only when the surface layer has a vanishing
+surface pressure. When p 6 = 0, on the other hand, λ can
+be chosen to be an affine parameter on one side of the
+hypersurface, but it will not be an affine parameter on
+the other side.
+Additional insight into this matter can be gained from
+Raychaudhuri’s equation,
+dθ
+dλ 
++ 
+1
+2 
+θ
+2 
++ σ
+αβ 
+σ
+αβ 
+= κ θ − 8πT
+αβ 
+k
+α
+k
+β 
+, (4.3)
+which describes the evolution of the congruence of null
+generators [24, 25]; the equation holds on either side of
+
+7
+the hypersurface. Here, θ and σ
+αβ 
+are the expansion and
+shear of the congruence, respectively, and we have set
+the vorticity to zero because the congruence is hypersur-
+face orthogonal. Because it depends only on the intrinsic
+geometry of the hypersurface, the left-hand side of Ray-
+chaudhuri’s equation is necessarily continuous across the
+shell. Continuity of the right-hand side therefore implies
+[κ]θ = 8π
+[
+T
+αβ 
+k
+α
+k
+β 
+]
+. (4.4)
+This relation shows that [κ] 6 = 0 (and therefore p 6 = 0)
+whenever the component T
+αβ 
+k
+α
+k
+β 
+of the stress-energy
+tensor is discontinuous across the shell. We conclude
+that λ cannot be an affine parameter on both sides of Σ
+when [T
+αβ 
+k
+α
+k
+β 
+] 6 = 0. (Notice that this conclusion breaks
+down when θ = 0, that is, when the shell is stationary.)
+Recalling that the expansion θ is equal to the fractional
+rate of change of the congruence’s cross-sectional area,
+we find that with the help of Eq. (4.2), Eq. (4.4) can be
+expressed as −pθ = [T
+αβ 
+k
+α
+k
+β 
+], or
+− p 
+d
+dλ 
+dS = 
+[
+T
+αβ 
+k
+α
+k
+β 
+]
+dS, (4.5)
+where dS is an element of area transverse to the genera-
+tors. This equation has a straightforward interpretation:
+The left-hand side represents the work done on the shell
+as it expands or contracts, while the right-hand side is
+the energy absorbed by the shell from its surroundings;
+Eq. (4.5) therefore states that all of the absorbed energy
+goes into work.
+Reparameterization of the null generators
+We now investigate how a change of parameterization
+affects the surface density μ, surface current j
+A
+, and sur-
+face pressure p of the null shell. Because each generator
+can be reparameterized independently of any other gen-
+erator, we must consider transformations of the form
+λ → 
+¯
+λ(λ, θ
+A
+). (4.6)
+The question before us is: How do the surface quantities
+change under such a transformation?
+To answer this we need to work out how the transfor-
+mation of Eq. (4.6) affects the vectors k
+α
+, e
+α
+A
+, and N 
+α
+.
+We first note that the differential form of Eq. (4.6) is
+d
+¯
+λ = e
+β 
+dλ + c
+A 
+dθ
+A
+, (4.7)
+where
+e
+β 
+≡
+( 
+∂
+¯
+λ
+∂λ
+)
+θ
+A
+, c
+A 
+≡
+( 
+∂
+¯
+λ
+∂θ
+A
+)
+λ
+; (4.8)
+both e
+β 
+and c
+A 
+depend on y
+a 
+= (λ, θ
+A
+), but because they
+depend on the intrinsic coordinates only, we have that
+[e
+β 
+] = 0 = [c
+A
+]. A displacement within the hypersurface
+can then be described either by
+dx
+α 
+= k
+α 
+dλ + e
+α
+A 
+dθ
+A
+, (4.9)
+where k
+α 
+= (∂x
+α
+/∂λ)
+θ
+A 
+and e
+α
+A 
+= (∂x
+α
+/∂θ
+A
+)
+λ
+, or by
+dx
+α 
+= 
+¯
+k
+α 
+d
+¯
+λ + ¯e
+α
+A 
+dθ
+A
+, (4.10)
+where 
+¯
+k
+α 
+= (∂x
+α
+/∂
+¯
+λ)
+θ
+A 
+and ¯e
+α
+A 
+= (∂x
+α
+/∂θ
+A
+)
+¯
+λ
+; these
+relations hold on either side of Σ, in the relevant coordi-
+nate system x
+α
+±
+. Using Eq. (4.7), it is easy to see that
+the tangent vectors transform as
+¯
+k
+α 
+= e
+−β 
+k
+α
+, ¯e
+α
+A 
+= e
+α
+A 
+− c
+A
+e
+−β 
+k
+α 
+(4.11)
+under the reparameterization of Eq. (4.6). It may be
+checked that the new basis vectors satisfy the orthogonal-
+ity relations of Eq. (2.3), and that the induced metric is
+invariant under this transformation: ¯σ
+AB 
+≡ g
+αβ 
+¯e
+α
+A 
+¯e
+β
+B 
+=
+g
+αβ 
+e
+α
+A
+e
+β
+B 
+≡ σ
+AB 
+. To preserve the relations (2.7) we let
+the new transverse null vector be
+¯
+N 
+α 
+= e
+β 
+N 
+α 
++ 
+1
+2 
+c
+A
+c
+A
+e
+−β 
+k
+α 
+− c
+A
+e
+α
+A
+, (4.12)
+where c
+A 
+= σ
+AB 
+c
+B 
+. This ensures that the completeness
+relations of Eq. (2.8) take the same form in the new basis.
+It is a straightforward (but slightly tedious) task to
+compute how the transverse curvature C
+ab 
+changes un-
+der a reparameterization of the generators, and to then
+compute how the surface quantities transform. We find
+¯μ = e
+β 
+μ + 2c
+A
+j
+A 
++ c
+A
+c
+A
+e
+−β 
+p, (4.13)
+¯
+A 
+= j
+A 
++ c
+A
+e
+−β 
+p, (4.14)
+¯p = e
+−β 
+p. (4.15)
+These transformations, together with Eq. (4.11), imply
+that the surface stress-energy tensor becomes 
+¯
+S
+αβ 
+=
+e
+−β 
+S
+αβ 
+. We also have (−
+¯
+k
+μ
+u
+μ
+)
+−1 
+= e
+β 
+(−k
+μ
+u
+μ
+)
+, and
+these results imply that the combination (−k
+μ
+u
+μ
+)
+−1
+S
+αβ
+is invariant under the reparameterization. This, finally,
+establishes the invariance of T 
+αβ
+Σ 
+.
+As a final remark, we note that under the reparame-
+terization of Eq. (4.6), the physically-measured surface
+quantities of Eqs. (2.17)–(2.19) transform as
+¯μ
+pm 
+= e
+2β 
+μ
+pm 
++ 2c
+A
+e
+β 
+j
+A
+pm 
++ c
+A
+c
+A
+p
+pm
+, (4.16)
+¯
+A
+pm 
+= e
+β 
+j
+A
+pm 
++ c
+A
+p
+pm
+, (4.17)
+¯p
+pm 
+= p
+pm
+; (4.18)
+we see in particular that the physically-measured surface
+pressure is an invariant.
+V. APPLICATIONS
+In this section we consider four simple applications of
+the null-shell formalism. Those are designed to illustrate
+the basic methods involved and highlight some aspects
+of the physics of null surface layers.
+
+8
+Imploding spherical shell
+For our first application of the null-shell formalism,
+we look at the gravitational collapse of a thin spherical
+shell. We imagine that the collapse proceeds at the speed
+of light, so that the world surface of the shell coincides
+with a null hypersurface Σ. We take spacetime to be flat
+inside the shell (in M
+−
+), and write the metric there as
+ds
+2
+− 
+= −dt
+2
+− 
++ dr
+2 
++ r
+2 
+dΩ
+2
+, (5.1)
+in terms of spatial coordinates (r, θ, φ) and a time coor-
+dinate t
+−
+. The metric outside the shell (in M
++
+) is the
+Schwarzschild solution,
+ds
+2
++ 
+= −f dt
+2
++ 
++ f 
+−1 
+dr
+2 
++ r
+2 
+dΩ
+2
+, (5.2)
+expressed in the same spatial coordinates but in terms
+of a distinct time t
++
+; we have f = 1 − 2M/r and M
+designates the gravitational mass of the imploding shell.
+As seen from M
+−
+, the null hypersurface is described
+by the equation t
+− 
++ r ≡ v
+− 
+= constant, which implies
+that the induced metric on Σ is given by ds
+2
+Σ 
+= r
+2 
+dΩ
+2
+.
+As see from M
++
+, on the other hand, the hypersurface is
+described by t
++ 
++ r
+∗
+(r) ≡ v
++ 
+= constant, where r
+∗
+(r) =
+∫ 
+f 
+−1 
+dr = r + 2M ln(r/2M − 1), and this gives rise to
+the same induced metric. From these considerations we
+conclude that it was permissible to express the metrics
+of M
+± 
+in terms of the same spatial coordinates (r, θ, φ),
+but that t
++ 
+cannot be equal to t
+−
+. The shell’s intrinsic
+metric is
+σ
+AB 
+dθ
+A
+dθ
+B 
+= λ
+2
+(
+dθ
+2 
++ sin
+2 
+θ dφ
+2
+)
+, (5.3)
+where we have set θ
+A 
+= (θ, φ) and identified −r with the
+parameter λ on the null generators of the hypersurface.
+We shall see that here, λ is an affine parameter on both
+sides of Σ.
+As seen from M
+−
+, the parametric equations x
+α
+− 
+=
+x
+α
+−
+(λ, θ
+A
+) that describe the hypersurface have the explicit
+form t
+− 
+= v
+− 
++ λ, r = −λ, θ = θ, and φ = φ. These
+give us the tangent vectors k
+α
+∂
+α 
+= ∂
+t 
+− ∂
+r 
+, e
+α
+θ 
+∂
+α 
+= ∂
+θ
+,
+and e
+α
+φ 
+∂
+α 
+= ∂
+φ
+, and the basis is completed by the trans-
+verse vector N
+α 
+dx
+α 
+= − 
+1
+2 
+(dt − dr). From all this and
+Eq. (2.11) we find that the nonvanishing components of
+the transverse curvature are
+C
+−
+AB 
+= 
+1
+2r 
+σ
+AB 
+. (5.4)
+The fact that C
+−
+λλ 
+= 0 confirms that λ ≡ −r is an affine
+parameter on the M
+− 
+side of Σ.
+As seen from M
++
+, the parametric equations are t
++ 
+=
+v
++ 
+−r
+∗
+(−λ), r = −λ, θ = θ, and φ = φ. The basis vectors
+are k
+α
+∂
+α 
+= f 
+−1
+∂
+t 
+− ∂
+r
+, e
+α
+θ 
+∂
+α 
+= ∂
+θ 
+, e
+α
+φ 
+∂
+α 
+= ∂
+φ
+, and
+N
+α 
+dx
+α 
+= − 
+1
+2 
+(f dt − dr). The nonvanishing components
+of the transverse curvature are now
+C
++
+AB 
+= 
+f
+2r 
+σ
+AB 
+. (5.5)
+The fact that C
++
+λλ 
+= 0 confirms that λ ≡ −r is an affine
+parameter on the M
++ 
+side of Σ; λ is therefore an affine
+parameter on both sides.
+The angular components of the transverse curva-
+ture are discontinuous across the shell: [C
+AB 
+] =
+−(M/r
+2
+)σ
+AB 
+. According to Eqs. (2.12)–(2.14), this
+means that the shell has a vanishing surface current j
+A
+and a vanishing surface pressure p, but that its surface
+density is
+μ = 
+M
+4πr
+2 
+. (5.6)
+We have therefore obtained the very sensible result that
+the surface density of an imploding null shell is equal
+to its gravitational mass divided by its (ever decreasing)
+surface area. Notice that μ
+pm 
+= μ for observers at rest in
+M
+−
+. Because of the gravitational action of the null shell,
+however, these observers do not remain at rest after cross-
+ing over to the M
++ 
+side: A simple calculation, based on
+Eq. (2.9), reveals that an observer at rest before crossing
+the shell will move according to dr/dτ = −(γ
+2 
+− f )
+1/2 
+af-
+ter crossing the shell; the constant γ varies from observer
+to observer, and is related by γ = 1 − M/r
+Σ 
+to the radius
+r
+Σ 
+at which a given observer crosses the hypersurface.
+Spherical null shells
+In our second application of the null-shell formalism,
+we extend the results of the preceding subsection to a
+situation in which the surface layer is immersed in a gen-
+eral spherically-symmetric spacetime. Our results here
+are identical to those first presented by Barrab`es and
+Israel in Sec. IV of their paper [10]. We adapt their dis-
+cussion to the notation of this paper for completeness, as
+spherically-symmetric situations are of extreme practical
+importance. We assume that the surface layer is either
+expanding or contracting, and we exclude stationary hy-
+persurfaces from our considerations. For a discussion of
+the interesting special case of horizon-straggling shells,
+we refer the reader to the original Barrab`es-Israel work.
+The metric in M
+± 
+is expressed in the general form
+ds
+2 
+= −e
+ψ 
+dw
+(
+f e
+ψ 
+dw + 2ζ dr
+) 
++ r
+2 
+dΩ
+2
+, (5.7)
+where ψ
+± 
+and f
+± 
+are two arbitrary functions of the co-
+ordinates w
+± 
+and r; we also have the parameter ζ = ±1
+whose meaning will be explained shortly. (Notice that
+the same r is used as a coordinate in both regions.) It
+is convenient to introduce the mass functions m
+±
+(w
+±
+, r)
+defined by the relation
+f = 1 − 2m/r. (5.8)
+The hypersurfaces w
+± 
+= constant are null. They are
+expanding (r increases along the generators) if ζ = +1,
+and w
+± 
+(which normally would be denoted u
+±
+) is then
+properly interpreted as a retarded-time coordinate. On
+the other hand, the null hypersurfaces are contracting
+
+9
+(r decreases along the generators) if ζ = −1, and w
+±
+(which normally would be denoted v
+±
+) is then properly
+interpreted as an advanced-time coordinate.
+The boundary between M
+− 
+and M
++ 
+is taken to be
+a particular hypersurface w
+± 
+= constant. According to
+Eq. (5.7), its intrinsic metric is given by
+σ
+AB 
+dθ
+A
+dθ
+B 
+= r
+2
+(dθ
+2 
++ sin
+2 
+θ dφ
+2
+), (5.9)
+which is the same on both sides of Σ. We have identified
+θ
+A 
+with the two angles (θ, φ), and we take λ ≡ ζr to
+be the parameter on the null generators. Notice that λ
+always increases along the generators.
+The parametric equations that describe the hypersur-
+face are w
+± 
+= constant, r = ζλ, θ = θ, and φ = φ. The
+tangent vectors are then
+k
+α
+∂
+α 
+= ζ ∂
+r
+, e
+α
+θ 
+∂
+α 
+= ∂
+θ 
+, e
+α
+φ 
+∂
+α 
+= ∂
+φ 
+(5.10)
+on either side of the hypersurface. The basis is completed
+by the transverse null vector
+N
+α 
+dx
+α 
+= − 
+1
+2
+(
+f e
+ψ 
+dw + 2ζ dr
+)
+. (5.11)
+We may now use Eq. (2.11) to compute the transverse
+curvature. The nonvanishing components are
+C
+λλ 
+≡ κ = ζ 
+∂ψ
+∂r 
+, C
+AB 
+= −ζ 
+f
+2r 
+σ
+AB 
+. (5.12)
+We recall from Sec. IV that κ
+± 
+is the “acceleration” of
+the null vector k
+α
+±
+; from the first equation we therefore
+learn that λ is an affine parameter on the M
+± 
+side of Σ
+when ∂ψ
+±
+/∂r = 0.
+According to Eqs. (2.12)–(2.14) and (5.12), the only
+nonvanishing surface quantities are μ and p. Using
+Eq. (5.8) we find that the mass density is given by
+μ = (−ζ)
+[
+m
+]
+4πr
+2 
+; (5.13)
+this is the difference in the mass function across the shell,
+[m](r), divided by the shell’s surface area, 4πr
+2
+. Assum-
+ing that μ is positive, we see that [m] < 0 if the hyper-
+surface is expanding — the shell removes energy from
+the centre — whereas [m] > 0 if the hypersurface is con-
+tracting — the shell then brings energy to the centre.
+The shell’s surface pressure is given by
+p = (−ζ) 
+1
+8π
+[ 
+∂ψ
+∂r
+]
+. (5.14)
+This result can be related to the first law of thermody-
+namics if we note that [∂ψ/∂r] = 4πr[T
+αβ 
+k
+α
+k
+β 
+] accord-
+ing to the Einstein field equations, and that the expan-
+sion of the null generators is given by θ = k
+α
+;α 
+−κ = 2ξ/r.
+Equation (5.13) is then seen to be equivalent to the state-
+ment pθ = −[T
+αβ 
+k
+α
+k
+β 
+] previously displayed in Eq. (4.5).
+Accreting black hole
+In our third application of the null-shell formalism, we
+consider a nonrotating black hole of mass (M − m) which
+suddenly acquires additional material of mass m and an-
+gular momentum J ≡ aM ≪ M 
+2
+. We describe the ac-
+creting material by a singular stress-energy tensor sup-
+ported on a null hypersurface Σ.
+The spacetime in the future of Σ — in M
++ 
+— is that
+of a slowly rotating black hole of mass M and (small)
+angular momentum aM . We write the metric in M
++ 
+as
+ds
+2
++ 
+= −f dt
+2 
++ f 
+−1 
+dr
+2 
++ r
+2 
+dΩ
+2 
+− 
+4M a
+r 
+sin
+2 
+θ dtdφ,
+(5.15)
+where f = 1 − 2M/r; this is the slow-rotation limit of
+the Kerr metric, and throughout this subsection we will
+work consistently to first order in the small parameter a.
+As seen from M
++
+, the null hypersurface is described by
+v ≡ t + r
+∗ 
+= 0, where r
+∗ 
+= 
+∫ 
+f 
+−1 
+dr = r + 2M ln(r/2M −
+1). In the slow-rotation limit, every surface v = constant
+is null, and it follows that the vector k
+α 
+= g
+αβ 
+(−∂
+β 
+v) is
+normal to Σ and tangent to its null generators. We have
+k
+α
+∂
+α 
+= 
+1
+f 
+∂
+t 
+− ∂
+r 
++ 
+2M a
+r
+3
+f 
+∂
+φ
+, (5.16)
+and from this expression we deduce four important prop-
+erties of the generators. First, the generators are affinely
+parameterized by λ ≡ −r. Second, as measured by in-
+ertial observers at infinity, the generators move with an
+(ever increasing) angular velocity
+dφ
+dt 
+≡ Ω
+generators 
+= 
+2M a
+r
+3 
+. (5.17)
+Third, θ is constant on each generator. And fourth, in-
+tegration of dφ/(−dr) = 2M a/(r
+3
+f ) reveals that
+ψ ≡ φ + 
+a
+r
+(
+1 + 
+r
+2M 
+ln f
+)
+(5.18)
+also is constant on the generators.
+We shall use y
+a 
+= (λ ≡ −r, θ, ψ) as coordinates on Σ,
+as these are well adapted to the generators. Remember-
+ing that dt = −dr/f and dφ = dψ − (2M a/r
+3
+f ) dr on Σ,
+we find that the induced metric is
+σ
+AB 
+dθ
+A
+dθ
+B 
+= r
+2
+(
+dθ
+2 
++ sin
+2 
+θ dψ
+2
+)
+, (5.19)
+and we see that the hypersurface is intrinsically spherical.
+The parametric description of Σ, as seen from M
++
+, is
+x
+α
+(−r, θ, ψ), and from this we form the tangent vectors
+e
+α
+λ 
+= k
+α
+, e
+α
+θ 
+= δ
+α
+θ 
+, and e
+α
+ψ 
+= δ
+α
+φ 
+. The basis is completed
+by the transverse null vector N
+α 
+dx
+α 
+= 
+1
+2 
+(−f dt + dr).
+From Eq. (2.11) we obtain
+C
++
+λψ 
+= 
+3M a
+r
+2 
+sin
+2 
+θ, C
++
+AB 
+= 
+f
+2r 
+σ
+AB 
+(5.20)
+for the nonvanishing components of the transverse cur-
+vature.
+
+10
+The spacetime in the past of Σ — in M
+− 
+— is that
+of a nonrotating black hole of mass (M − m). Here we
+write the metric as
+ds
+2
+− 
+= −F d
+¯
+t 
+2 
++ F 
+−1 
+dr
+2 
++ r
+2
+(
+dθ
+2 
++ sin
+2 
+θ dψ
+2
+)
+, (5.21)
+in terms of a distinct time coordinate ¯t and the angles θ
+and ψ; we also have F ≡ 1 − 2(M − m)/r. This choice of
+angular coordinates reflects the fact that zero-angular-
+momentum observers in M
+− 
+corotate with the shell’s
+null generators; this is a manifestation of the dragging
+of inertial frames. As we shall see presently, this choice
+of coordinates is dictated by continuity of the induced
+metric at Σ.
+The mathematical description of the hypersurface, as
+seen from M
+−
+, is identical to its external description
+provided that we make the substitutions t → 
+¯
+t, φ → ψ,
+M → M − m, and a → 0. According to this, the induced
+metric on Σ is still given by ds
+2
+Σ 
+= r
+2
+(dθ
+2 
++sin
+2 
+θ dψ
+2
+), as
+required. The basis vectors are now k
+α
+∂
+α 
+= F 
+−1
+∂
+¯
+t 
+− ∂
+r 
+,
+e
+α
+θ 
+∂
+α 
+= ∂
+θ 
+, e
+α
+ψ 
+∂
+α 
+= ∂
+ψ 
+, and N
+α 
+dx
+α 
+= 
+1
+2 
+(−F d
+¯
+t + dr).
+This gives us
+C
+−
+AB 
+= 
+F
+2r 
+σ
+AB 
+(5.22)
+for the nonvanishing components of the transverse cur-
+vature.
+The transverse curvature is discontinuous at Σ, and
+Eqs. (2.12)–(2.14) allow us to compute the shell’s surface
+quantities. Because the generators are affinely parame-
+terized by −r on both sides of the hypersurface, we have
+that p = 0 — the shell has a vanishing surface pressure.
+On the other hand, its surface density is given by
+μ = 
+m
+4πr
+2 
+, (5.23)
+the ratio of the shell’s gravitational mass m to its (ever
+decreasing) surface area 4πr
+2
+. Thus far our results are
+virtually identical to those obtained in the first subsec-
+tion. What is new in this context is the presence of a
+surface current j
+A
+, whose nonvanishing component is
+j
+ψ 
+= 
+3M a
+8πr
+4 
+. (5.24)
+This comes from the shell’s rotation, and the fact that
+the situation is not entirely spherically symmetric.
+To better understand the physical significance of the
+surface current, we express the shell’s surface stress-
+energy tensor,
+S
+αβ 
+= μk
+α
+k
+β 
++ j
+ψ 
+(
+k
+α
+e
+β
+ψ 
++ e
+α
+ψ 
+k
+β 
+)
+, (5.25)
+in terms of the vector ℓ
+α 
+≡ k
+α 
++(j
+ψ 
+/μ) e
+α
+ψ 
+. This vector is
+null (in the slow-rotation limit) and has the components
+ℓ
+α
+∂
+α 
+= 
+1
+f 
+∂
+t 
+− ∂
+r 
++ 
+1
+f 
+Ω
+fluid
+∂
+φ 
+(5.26)
+in the coordinates x
+α 
+= (t, r, θ, φ) used in M
++
+; we have
+set
+Ω
+fluid 
+≡ 
+2M a
+r
+3 
++ 
+3M a
+2mr 
+f. (5.27)
+The shell’s surface stress-energy tensor is now given by
+the simple expression
+S
+αβ 
+= μ ℓ
+α
+ℓ
+β 
+, (5.28)
+which corresponds to a pressureless fluid of density μ
+moving with a four-velocity ℓ
+α
+. We see that the fluid is
+moving along null curves (not geodesics!) that do not co-
+incide with the shell’s null generators. This motion across
+generators is created by a mismatch between Ω
+fluid
+, the
+fluid’s angular velocity, and Ω
+generators
+, the angular veloc-
+ity of the generators. The discrepancy is directly related
+to j
+A
+:
+Ω
+relative 
+≡ Ω
+fluid 
+− Ω
+generators 
+= 
+j
+ψ
+μ 
+= 
+3M a
+2mr 
+f. (5.29)
+Notice that the fluid rotates faster than the generators,
+which share their angular velocity with zero-angular-
+momentum observers within M
+−
+. Notice also that
+Ω
+relative 
+decreases to zero as r approaches 2M : the fluid
+ends up corotating with the generators when the shell
+crosses the black-hole horizon.
+The application considered in this subsection is a varia-
+tion of an analysis presented previously by Musgrave and
+Lake [23]. In some respects our discussion is less general
+than theirs: our black hole is initially nonrotating and it
+does not carry an electric charge. In other respects our
+discussion is more general: here the shell’s material is not
+restricted to move along the null generators; as we have
+seen, this generalization leads to interesting phenomena.
+Cosmological phase transition
+In this fourth (and last) application of the formalism,
+we consider an intriguing (but entirely artificial) cosmo-
+logical scenario according to which the universe was ex-
+panding initially in two directions only, but was then
+made to expand isotropically by a sudden explosive event.
+This application is a simplified version of an example pre-
+viously presented by Barrab`es and Hogan [19].
+The M
+− 
+region of spacetime is the one in which the
+universe is expanding in the x and y directions only. Its
+metric is
+ds
+2
+− 
+= −dt
+2 
++ a
+2
+(t)
+(
+dx
+2 
++ dy
+2
+) 
++ dz
+2
+−
+, (5.30)
+and the scale factor is assumed to be given by a(t) ∝
+t
+1/2
+. The cosmological fluid moves with a four-velocity
+u
+α 
+= ∂x
+α
+/∂t, and it has a density and (isotropic) pres-
+sure given by ρ
+− 
+= p
+− 
+= 1/(32πt
+2
+), respectively.
+In the M
++ 
+region of spacetime, the universe expands
+uniformly in all three directions. Here the metric is
+ds
+2
++ 
+= −dt
+2 
++ a
+2
+(t)
+(
+dx
+2 
++ dy
+2 
++ dz
+2
++
+)
+, (5.31)
+
+11
+with the same scale factor a(t) as in M
+−
+, and the
+cosmological fluid has a density and pressure given by
+ρ
++ 
+= 3p
++ 
+= 3/(32πt
+2
+), respectively; this corresponds to
+a radiation-dominated universe.
+The history of the explosive event that changes the
+metric from g
+−
+αβ 
+to g
++
+αβ 
+coincides with a null hypersur-
+face Σ. This surface moves in the positive z
+± 
+direction,
+and as we shall see, it supports a singular stress-energy
+tensor. The “agent” that alters the course of the uni-
+verse’s expansion is therefore a null shell.
+As seen from M
+−
+, the hypersurface is described by
+t = z
+− 
++ constant, and the vector k
+α
+∂
+α 
+= ∂
+t 
++ ∂
+z 
+is
+tangent to the null generators, which are parameterized
+by t. Because k
+α
+;β 
+k
+β 
+= 0, we have that t is an affine
+parameter on this side of the hypersurface. The coordi-
+nates x and y are constant on the generators, and we use
+them, together with t, as intrinsic coordinates on Σ. We
+therefore have y
+a 
+= (t, θ
+A
+), θ
+A 
+= (x, y), and the shell’s
+induced metric is
+σ
+AB 
+dθ
+A
+dθ
+B 
+= a
+2
+(t)(dx
+2 
++ dy
+2
+). (5.32)
+The remaining basis vectors are e
+α
+x 
+∂
+α 
+= ∂
+x
+, e
+α
+y 
+∂
+α 
+= ∂
+y 
+,
+and N
+α 
+dx
+α 
+= − 
+1
+2 
+(dt + dz
+−
+). The nonvanishing compo-
+nents of the transverse curvature are
+C
+−
+AB 
+= 
+1
+4t 
+σ
+AB 
+. (5.33)
+We note that on the M
+− 
+side of Σ, the null generators
+have an expansion given by θ = k
+α
+;α 
+= 1/t, and that
+T
+αβ 
+k
+α
+k
+β 
+= ρ
+− 
++p
+− 
+= 1/(16πt
+2
+), where T 
+αβ 
+is the stress-
+energy tensor of the cosmological fluid.
+As seen from M
++
+, the description of the hypersurface
+is obtained by integrating dt = a(t) dz
++
+, and k
+α
+∂
+α 
+=
+∂
+t 
++ a
+−1
+∂
+z 
+is tangent to the null generators. We note
+that t is not an affine parameter on this side of the
+hypersurface: we have that k
+α
+;β 
+k
+β 
+= (2t)
+−1
+k
+α
+. The
+remaining basis vectors are e
+α
+x 
+∂
+α 
+= ∂
+x
+, e
+α
+y 
+∂
+α 
+= ∂
+y 
+,
+N
+α 
+dx
+α 
+= − 
+1
+2 
+(dt + a dz
++
+), and the nonvanishing com-
+ponents of the transverse curvature are now
+C
++
+tt 
+= 
+1
+2t 
+, C
++
+AB 
+= 
+1
+4t 
+σ
+AB 
+. (5.34)
+On this side of Σ, the generators have an expansion also
+given by θ = 1/t (since continuity of θ is implied by
+continuity of the induced metric), and T
+αβ 
+k
+α
+k
+β 
+= ρ
++ 
++
+p
++ 
+= 1/(8πt
+2
+).
+The fact that t is an affine parameter on one side of
+the hypersurface only tells us that the shell must pos-
+sess a surface pressure. In fact, continuity of C
+AB 
+across
+the hypersurface implies that p is the only nonvanishing
+surface quantity. It is given by
+p = − 
+1
+16πt 
+, (5.35)
+the negative sign indicating that this surface quantity
+would be better described as a tension, not a pres-
+sure. The shell’s surface stress-energy tensor is S
+αβ 
+=
+p σ
+AB 
+e
+α
+A
+e
+α
+B 
+. If we select observers comoving with the
+cosmological fluid as our preferred set of observers, then
+−k
+α
+u
+α 
+= 1 and the full stress-energy tensor of the surface
+layer is given by T 
+αβ
+Σ 
+= S
+αβ 
+δ(t−t
+Σ
+), with t
+Σ 
+denoting the
+time at which a given observer crosses the shell. We see
+that for these observers, −p is the physically-measured
+surface tension.
+Finally, we note that the expressions −p = 1/(16πt),
+θ = 1/t, and [T
+αβ 
+k
+α
+k
+β 
+] = 1/(16πt
+2
+) are compatible
+with the general relation −p θ = [T
+αβ 
+k
+α
+k
+β 
+] presented
+in Eq. (4.5). This shows that the energy released by the
+shell as it expands is absorbed by the cosmological fluid,
+whose density increases by a factor of ρ
++
+/ρ
+− 
+= 3; this
+energy is provided by the shell’s surface tension.
+Acknowledgments
+This work was supported by the Natural Sciences and
+Engineering Research Council of Canada. I am grate-
+ful to Claude Barrab`es and Werner Israel for their com-
+ments, and to Kayll Lake for his encouragement to pub-
+lish this work.
+[1] W. Israel, Nuovo Cimento B 44, 1 (1966); erratum: B
+49, 463.
+[2] P. Musgrave and K. Lake, Class. Quantum Grav. 13,
+1885 (1996).
+[3] GRTensorII was developed by P. Musgrave, D. Pollney,
+and K. Lake. The software and its documentation are
+available free of charge and can be downloaded from the
+web site http://grtensor.phy.queensu.ca/.
+[4] R. Penrose, in General Relativity: Papers in Honour of
+J.L. Synge, edited by L. O’Raifeartaigh (Clarendon, Ox-
+ford, 1972), p. 101.
+[5] A.H. Taub, J. Math. Phys. 21, 1423 (1980).
+[6] I.H. Redmount, Prog. Theor. Phys. 73, 1401 (1985).
+[7] V.A. Berezin, V.A. Kusmin, and I.I. Tkachev, Phys. Rev.
+D 36, 2119 (1987).
+[8] C.J.S. Clarke and T. Dray, Class. Quantum Grav. 4, 265
+(1987).
+[9] C. Barrab`es, Class. Quantum Grav. 6, 581 (1989).
+[10] C. Barrab`es and W. Israel, Phys. Rev. D 43, 1129 (1991).
+[11] C. Barrab`es, P.R. Brady, and E. Poisson, Phys. Rev. D
+47, 2383 (1993).
+[12] C. Barrab`es and V.P. Frolov, Phys. Rev. D 53, 3215
+(1996).
+[13] C. Barrab`es, G.F. Bressange, and P.A. Hogan, Phys. Rev.
+
+12
+D 55, 3477 (1997).
+[14] C. Barrab`es, G.F. Bressange, and P.A. Hogan, Phys. Rev.
+D 56, 2109 (1997).
+[15] C. Barrab`es and P.A. Hogan, Class. Quantum Grav. 17,
+4667 (2000).
+[16] C. Barrab`es and P.A. Hogan, Phys. Lett. A272, 226
+(2000).
+[17] C. Barrab`es and P.A. Hogan, Int. J. Mod. Phys. D 10,
+711 (2001).
+[18] C. Barrab`es and P.A. Hogan, gr-qc/0205114.
+[19] C. Barrab`es and P.A. Hogan, Phys. Rev. D 58, 044013
+(1998).
+[20] C. Barrab`es and G.F. Bressange, Class. Quantum Grav.
+14, 805 (1997).
+[21] G.F. Bressange, Class. Quantum Grav. 15, 225 (1998).
+[22] G.F. Bressange, Class. Quantum Grav. 17, 2509 (2000).
+[23] P. Musgrave and K. Lake, Class. Quantum Grav. 14,
+1285 (1997).
+[24] R.M. Wald, General relativity (University of Chicago
+Press, Chicago, 1984), Chapter 9.
+[25] B. Carter, in General relativity: An Einstein centenary
+survey, edited by S.W. Hawking and W. Israel (Cam-
+bridge University Press, Cambridge, 1979), p. 294.

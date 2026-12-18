@@ -1,0 +1,9 @@
+== mixed batch c00033 15:45:51
+chunk 33: 32 cells, element [1, 2], residue per cell [0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+field shapes {'R': ((20, 56, 32), (56, 32)), 'W': ((20, 56, 32), (56, 32))}
+non-residue cells 8: fixed == original bit for bit on 8
+residue cells 24: centres bit for bit on 24, every radius <= original on 24, radii differ on 24
+RESULT PASS; jets N=5: 270.1 CPU-s original, 192.3 fixed; VmHWM 514 MB
+== end 15:54:42
+
+[run.sh] rc 0 cpu 462.9 s wall 532 s maxrss 514 MB

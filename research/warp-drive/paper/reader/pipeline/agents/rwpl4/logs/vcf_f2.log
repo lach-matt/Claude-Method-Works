@@ -1,0 +1,10 @@
+start 2026-12-12T07:46:53Z avail 10722 MB: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpl4/vx/wl/meas/vcf.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpl4/vx/wl/out/vcf_P1f_x2.json P1 --xi 2 --phic fast
+x -0.125: 43.2 CPU-s, Gw [0.008096880351937891, 0.053642363290822295, 0.14687733949283238, 0.3839833883631589, 1.0311706394729145]
+  k 0 (v5): Gmax 0.00809688 / 0.00809688 = 1.0000   Gw 0.00809688 / 0.00809688 = 1.0000   contains
+  k 1 (v5): Gmax 0.0458741 / 0.0445072 = 1.0307   Gw 0.0536424 / 0.0502819 = 1.0668   contains
+  k 2 (v5): Gmax 0.0928002 / 0.0881719 = 1.0525   Gw 0.146877 / 0.132015 = 1.1126   contains
+  k 3 (v5): Gmax 0.189753 / 0.174777 = 1.0857   Gw 0.383983 / 0.323618 = 1.1865   contains
+  k 4 (v4): Gmax 0.383731 / 0.36542 = 1.0501   Gw 1.03117 / 0.859682 = 1.1995   contains
+TEST (c) at the case mu: PASS cpu 43.4 vmhwm 853
+[run.py] rc 0 cpu 43.7 s (user 40.7 sys 3.0) maxrss 853 MB wall 230 s
+rc 0 end 2026-12-12T07:50:43Z

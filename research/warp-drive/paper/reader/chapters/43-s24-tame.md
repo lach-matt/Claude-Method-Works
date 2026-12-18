@@ -94,7 +94,7 @@ non-increasing in k. Then the spaces E^k_(ε′(ε,k)), k ∈ ℕ₀, form a gra
 input space of the statement at the output loss ε; in a composition the output of one statement is taken in the graded
 input space of the next. For the statements whose proofs choose every margin from the loss the output is to have, ε′
 can be taken independent of k: [[prop:iii-i2-5-1]], [[lem:iii-i6-1-2]]–[[lem:iii-i6-1-4]] and [[prop:iii-i6-2-1]], the
-level-3 loop of [[prop:iii-i11-3-1]] (the margin ε_ind − ε), the levels β_k of [[thm:iii-i14-3-1]], [[lem:iii-j1-1-1]]
+level-3 loop of [[prop:iii-i11-3-1]] (the margin ε_g − ε), the levels β_k of [[thm:iii-i14-3-1]], [[lem:iii-j1-1-1]]
 (η_2 := ε_+ − 3ε, which gives the ι⁺-order 3 + ε_+ − 5ε) and [[cor:ii-g1-4-5]] (β_scf := β′_I + ε); no margin there
 depends on k. For the other statements the independence of k is not shown, and it is not needed: at the exact weights
 of [[sec:iii-j3-1]] the input and the output are taken at the loss 0 for every k ([[cor:iii-j3-6-6]]).
@@ -254,7 +254,7 @@ its own proof, read at the order k:
 - [[cor:iii-f1-3-4]]: N_tf(L̂_b, ±1)⁻¹ has the loss ℓ at every k, as stated. [[thm:iii-g4-3-1]],
   [[prop:iii-g4-4-4]] and [[prop:iii-g4-5-1]] compose it with L̃_b(0)⁻¹ ((e)), cut-offs, a Mellin inversion on a fixed
   vertical line not crossing a root (bounded at each order), and finitely many rounds whose number is fixed by the
-  weights (each raises the order by at least ε_ind − ε): fixed loss.
+  weights (each raises the order by at least ε_g − ε): fixed loss.
 
 - [[prop:iii-i1-2-1]] and [[prop:iii-i1-3-1]]: compositions of (d), of (z − 3/2 − Ā)⁻¹ ((c)) and of L̃ ((b), loss
   max(2, d) with d the order in the background of the bound of (b), its coefficients depending on h);
@@ -387,7 +387,7 @@ is used in its form at b, named in the entry where it differs from the form at b
   [[thm:iii-i11-4-1]] (at a rotating b, [[thm:iii-i11-4-1]] only inside [[lem:iii-i15-2-4]] and [[prop:iii-i15-2-5]],
   the latter with q = 0 being its form there): MOD (L̃_b(0)⁻¹; [[prop:iii-g4-4-4]], [[prop:iii-g4-5-1]];
   [[lem:iii-i2-4-2]]; [[prop:iii-a-4-2]]), BG (the columns), FIN (at a rotating b, the coefficients of
-  [[prop:iii-i15-2-2]] (b)), FWD; steps rising by ε_ind, and the level-3 loop.
+  [[prop:iii-i15-2-2]] (b)), FWD; steps rising by at least ε_g, and the level-3 loop.
 - [[lem:iii-i12-2-1]]–[[lem:iii-i12-2-4]], [[thm:iii-i12-3-1]] (at b, in the forms of [[lem:iii-i15-2-9]] and
   [[cor:iii-i15-2-10]]): FWD, MOD (as in the preceding entry), BG, FIN; pairs removed, finitely many.
 - [[prop:iii-i13-2-1]], [[lem:iii-i13-2-2]], [[lem:iii-i13-2-3]], [[prop:iii-i13-2-4]] (at b, the first three in the
@@ -815,7 +815,7 @@ tf-exponent of real part ≤ 1 + ε_+ (the exponents of E − 1 exceed 1 + ε_+;
 2 − α_τ = 1 − ε_+ ≠ −μ, as both lie within ε_+ < ε_ind of the integer 1 without being integers ([[eq:iii-f1-2-2]]).
 Its proof uses the conditions
 2 − α_τ + j ≠ −μ only for j ≤ ⌊ℓ_zf⌋ = 0. The output is exact at tf and zf: the piece σ³u has tf-weight 2 + ε_+ and
-zf ((0,0), ℓ_3). Later rounds start from tf-weights ≥ 1 + ε_+ + ε_ind − ε, with fixed room above 2 + ε_+ − 1; their α_τ
+zf ((0,0), ℓ_3). Later rounds start from tf-weights ≥ 1 + ε_+ + ε_g − ε, with fixed room above 2 + ε_+ − 1; their α_τ
 may be lowered freely, so their conditions hold off a finite set of α_τ, and their zf-weight ℓ_3 is kept. The final
 zero-energy solve: [[lem:iii-i2-4-2]] with β_zf := ℓ_3 ([[lem:iii-i2-4-2]] puts no condition on β_zf) and
 β_tf − β_zf ∈ (0, 1) gives ḃ_f, S_f ∈ H^(∞,ℓ_3)_b and û_f with zf-weight ℓ_3.

@@ -1,0 +1,58 @@
+chunk ncells residue failed(raw) failed(meta) hot&res hot&nonres res&(failed|hot)
+   0  32   0   0   0   0   0   0
+   1  32   0   0   0   0   0   0
+   2  32   0   0   0   0   8   0
+   3  32   0   0   0   0   0   0
+   4  32   0   0   0   0   8   0
+   5  32   0   0   0   0   0   0
+   6  32   0   0   0   0   8   0
+   7  32   0   0   0   0   0   0
+   8  32   0   0   0   0   8   0
+   9  32   0   0   0   0   0   0
+  10  32   0   0   0   0   0   0
+  11   8   0   0   0   0   8   0
+  12  32   0   0   0   0   0   0
+  13  32   0   0   0   0   0   0
+  14  32   0   0   0   0   8   0
+  15  32   0   0   0   0   0   0
+  16  32   0   0   0   0   8   0
+  17  32   0   0   0   0   0   0
+  18  32   0   0   0   0   8   0
+  19  32   0   0   0   0   0   0
+  20  32   0   0   0   0   8   0
+  21  32   0   0   0   0   0   0
+  22  32   0   0   0   0   0   0
+  23   8   0   0   0   0   8   0
+  24  32  24   0   0   0   8   0
+  25  32  32   0   0   8   0   8
+  26  32  24   8   8   8   8   8
+  27  32  32   0   0   0   0   0
+  28  32  24   8   8  16   8  16
+  29  32  32   0   0   0   0   0
+  30  32  24   8   8  16   8  16
+  31  32  32   0   0   0   0   0
+  32  32  32   8   8  16   0  16
+  33  32  24   0   0   8   8   8
+  34  32  32  32  32  32   0  32
+  35   8   8   8   8   8   0   8
+  36  32  24   0   0   0   8   0
+  37  32  32   0   0   8   0   8
+  38  32  24   8   8   8   8   8
+  39  32  32   0   0   0   0   0
+  40  32  24   8   8  16   8  16
+  41  32  32   0   0   0   0   0
+  42  32  24   8   8  16   8  16
+  43  32  32   0   0   0   0   0
+qualifying (residue cell failed or hot): [25, 26, 28, 30, 32, 33, 34, 35, 37, 38, 40, 42] 12
+residue-bearing written chunks not qualifying: [(24, 24), (27, 32), (29, 32), (31, 32), (36, 24), (39, 32), (41, 32), (43, 32)]
+written cells 1336, hot 312 = residue 160 + non-residue 152; failed 96 (all residue: True)
+hot residue k3 min 7.35e+12
+hot non-residue k3 range 4.262e+04 - 1.848e+07; elements [(np.int64(1), np.int64(1)), (np.int64(1), np.int64(2))]; chunks [2, 4, 6, 8, 11, 14, 16, 18, 20, 23, 24, 26, 28, 30, 33, 36, 38, 40, 42]
+standing residue cells (chunks not superseded): 240, of which may 240; max k3 over may 3184.63
+cold non-residue cells (may): 640, max k3 2472.46; cold residue cells overall (may) max k3 3966.73
+  element (np.int64(1), np.int64(1)) cold may cells 640 max k3 2472.46 (residue 0, max nan)
+  element (np.int64(1), np.int64(2)) cold may cells 384 max k3 3966.73 (residue 384, max 3966.73)
+(1,2) side A: 360 cells, 5 t x 9 s, layout k=9t+s -> chunk 24+k//4, pos 8(k mod 4): True
+(1,2) side B: 360 cells, 5 t x 9 s, layout k=9t+s -> chunk 36+k//4, pos 8(k mod 4): True
+failed cells by chunk: {26: 8, 28: 8, 30: 8, 32: 8, 34: 32, 35: 8, 38: 8, 40: 8, 42: 8}
+sample of 8 hot non-residue cells (chunk, pos, id, k3, elem): [(11, 2, 354, '2.249e+06', (np.int64(1), np.int64(1))), (42, 25, 1297, '4.849e+05', (np.int64(1), np.int64(2))), (6, 16, 208, '7.559e+04', (np.int64(1), np.int64(1))), (20, 25, 641, '3.796e+05', (np.int64(1), np.int64(1))), (8, 30, 286, '5.05e+05', (np.int64(1), np.int64(1))), (36, 6, 1086, '5.709e+04', (np.int64(1), np.int64(2))), (33, 3, 1011, '4.196e+06', (np.int64(1), np.int64(2))), (36, 0, 1080, '2.911e+05', (np.int64(1), np.int64(2)))]

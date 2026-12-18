@@ -1,0 +1,3 @@
+REFS def:tl5-hf4-constants def:tl5-hfaleph-constants def:tl5-hfq-constants def:tl5-hfs-bounds def:tl5-hfv-constants def:tl5-wg-domains eq:appc-budgets eq:appc-split eq:tl5-hf-bn eq:tl5-hf-source eq:tl5-hfaleph-closing4 eq:tl5-hfaleph-kd lem:appc-closing lem:tl5-hf-linfty lem:tl5-hf4-linfty lem:tl5-hfaleph-kinds lem:tl5-hfc-h lem:tl5-hfe-rho lem:tl5-hflambda-mixed lem:tl5-hfomega-mixed lem:tl5-hfomega-transport lem:tl5-hfphi-residual lem:tl5-hft-face lem:tl5-hfxi-choices lem:tl5-hfxi-thresholds pending:computational-appc-targets sec:appc-norm thm:tl5-hfaleph4
+DEFS eq:appc-budgets eq:appc-split lem:appc-closing
+FORBIDDEN []

@@ -1,0 +1,7 @@
+L00: 8 of 8 chunks, 64 of 64 cells, 0.0 CPU-s/cell; still owed at this level 0.0 core-hours
+   1A: 32 cells may meet D^kappa, 1 hot under rule 'thr' (3.1 %), largest k3 upper 45761.79
+   1S: 64 cells may meet D^kappa, 0 hot under rule 'thr' (0.0 %), largest k3 upper 6704.35
+L01: 1 of 1 chunks, 8 of 8 cells, 0.0 CPU-s/cell; still owed at this level 0.0 core-hours
+   1A: 8 cells may meet D^kappa, 0 hot under rule 'thr' (0.0 %), largest k3 upper 16995.56
+   1S: 8 cells may meet D^kappa, 0 hot under rule 'thr' (0.0 %), largest k3 upper 3734.97
+DONE.json present (rule 'thr'): no hot leaf is left

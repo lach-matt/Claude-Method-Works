@@ -1,0 +1,9 @@
+start 2026-12-13T04:46:43Z avail 9003MB cwd /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpf1/breaks/c2: python3 -c import sys; sys.argv=['cinf.py','--selftest']; exec(open('/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpf1/breaks/c2/cinf.py').read())
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import sys; sys.argv=['cinf.py','--selftest']; exec(open('/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpf1/breaks/c2/cinf.py').read())
+                                                   ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 49, in <module>
+NameError: name '__file__' is not defined. Did you mean: '__name__'?
+CPURUN rc 1 cpu_user 0.1 cpu_sys 0.0 wall 1.2 maxrss_MB 31
+end 2026-12-13T04:46:45Z rc 1

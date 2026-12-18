@@ -1,0 +1,42 @@
+== J4a_u2_mu1.json vs t1_u2_mu1.json
+  r4    thin  bitwise True  rel 0.00e+00
+  r4    vc    bitwise False  rel 2.12e-16
+  r4    t4    bitwise False  rel 1.19e-16
+  min   thin  bitwise True  rel 0.00e+00
+  min   vc    bitwise True  rel 0.00e+00
+  min   t4    bitwise False  rel 1.22e-16
+  CPU r4 3 cells 25.3
+  CPU min 3 cells 27.0
+  r4: float 1412.4;3201.5 | thin 1484.8;3680.4 | vc/thin 1.080;1.165 | vc/float 1.136;1.339 | t4/thin 1.496;1.746 | t4/float 1.573;2.007
+  min: float 1412.4;3201.5 | thin 1484.8;3680.4 | vc/thin 1.080;1.163 | vc/float 1.135;1.337 | t4/thin 1.242;1.617 | t4/float 1.306;1.859
+  min/r4 per cell, kmax: {'thin': '1.0000;1.0000', 'vc': '0.9996;0.9978', 't4': '0.8301;0.9261'}
+== J4b_b2_mu1.json vs t1_b2_mu1.json
+  r4    thin  bitwise False  rel 1.86e-16
+  r4    d00   bitwise False  rel 2.01e-16
+  r4    d04   bitwise False  rel 1.50e-16
+  r4    t4    bitwise True  rel 0.00e+00
+  min   thin  bitwise True  rel 0.00e+00
+  min   d00   bitwise False  rel 2.20e-16
+  min   d04   bitwise False  rel 1.59e-16
+  min   t4    bitwise False  rel 1.55e-16
+  CPU r4 4 cells 30.2
+  CPU min 4 cells 29.2
+  r4: float 2.9914;6.2538 | thin 2.4097;5.4442 | d00/thin 1.799;2.830 | d00/float 1.449;2.464 | t4/thin 16.843;62.032 | t4/float 13.568;54.002 | k1 t4/max(d00,d04) 1.811;2.440 | k2 t4/max(d00,d04) 3.415;5.996 | k3 t4/max(d00,d04) 6.784;16.407
+  min: float 2.9914;6.2538 | thin 2.4097;5.4442 | d00/thin 1.660;2.146 | d00/float 1.337;1.868 | t4/thin 2.595;4.207 | t4/float 2.090;3.662 | k1 t4/max(d00,d04) 1.025;1.108 | k2 t4/max(d00,d04) 1.069;1.204 | k3 t4/max(d00,d04) 1.118;1.415
+  min/r4 per cell, kmax: {'thin': '1.0000;1.0000', 'd00': '0.9226;0.7581', 'd04': '0.9346;0.7861', 't4': '0.1541;0.0678'}
+== J5 s2batch None vs 1 (b2, mu 1, k<=3, min):
+  d00 bitwise False [('Gmax', 1, 0.3455054010682987, 0.34550540106829863), ('Gw', 2, 2.021129442594352, 2.0211294425943525)]
+  d01 bitwise False [('Gw', 2, 1.9140678537445028, 1.9140678537445026)]
+  d04 bitwise False [('Gmax', 1, 0.46845961972451483, 0.4684596197245149)]
+  CPU s2batch None: 27.4
+  CPU s2batch 1: 27.0
+  vs PHI-F 15-cell batch d00: None-run bitwise False, rel 2.20e-16
+  vs PHI-F 15-cell batch d01: None-run bitwise True, rel 0.00e+00
+  vs PHI-F 15-cell batch d04: None-run bitwise False, rel 2.20e-16
+== J fast b2 vc: bitwise vs PHI-F True rel 0.00e+00; CPU 32.8
+== J full b2 vc: bitwise vs PHI-F True rel 0.00e+00; CPU 123.3
+  fast/full Gmax 1.000000 1.000000 1.000798 1.001845 1.003033
+  fast/full Gw   1.000000 1.000000 1.001516 1.005339 1.013074
+  k0,k1 bitwise [True, True]
+  fast CPU stage1 W 10.4 A 4.6 stage2 17.2
+  full CPU stage1 W 99.0 A 5.0 stage2 18.8

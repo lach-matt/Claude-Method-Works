@@ -1,0 +1,48 @@
+07:32:30 start avail 9800: /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wdec/wdo2.py 128 top
+{
+ "region": "top",
+ "cells_in_region": 9817,
+ "cover": 24921,
+ "n": 128,
+ "cpu_s": 8.238162516,
+ "cpu_per_cell": 0.06436064465625,
+ "VmHWM_MB": 369.29296875,
+ "zp": {
+  "l10_cell_over_table": [
+   -0.5039464212060962,
+   -0.2267966203077194,
+   -0.08559355668501335
+  ],
+  "cell_up_med": 12.918712030850482,
+  "table_med": 23.263802379325625
+ },
+ "rsharp": {
+  "l10_cell_over_table": [
+   -1.7191462749217608,
+   -1.1180803878784782,
+   -0.7543627432991125
+  ],
+  "cell_up_med": 3.2453695138841776,
+  "table_med": 34.15287733286668
+ },
+ "z1u": {
+  "l10_cell_over_table": [
+   -0.2286519345863314,
+   -0.15085751405409312,
+   -0.11270630146819985
+  ],
+  "cell_up_med": 16.83883276685585,
+  "table_med": 24.293778728286387
+ },
+ "z2u": {
+  "l10_cell_over_table": [
+   -1.1585020705436355,
+   -0.576436812771997,
+   -0.3460837151040188
+  ],
+  "cell_up_med": 11.692164607236034,
+  "table_med": 38.292280889684996
+ }
+}
+RUSAGE /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wdec/wdo2.py cpu 8.6 s wall 49.1 s maxrss 369 MB
+07:33:19 end rc 0

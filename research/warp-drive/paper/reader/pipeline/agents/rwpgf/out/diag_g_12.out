@@ -1,0 +1,38 @@
+[job] start 2026-12-12T17:08:07Z avail 12918 MB: python3 -I /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpgf/scripts/diag_g.py 1 2 128
+element (1,2) grid (9, 9, 8) cell 128 box t [-0.9999668598175049, -0.7894635200500488] sigma [0.6999492645263672, 0.8999180793762207] x [-1.0, -0.875]
+== original blend
+[orig] cell_jets N=3: 23.3 CPU-s; diag {'ncells': 1, 'strip_cells': 1, 't_poly': 15.353712802, 't_blend': 7.882324203000001, 't_seed': 0.0303395799999997}
+   neighbour (1, 1): weight max|centre| 0 max rad 2.22e-16 (value: |c| 0 rad 2.22e-16)
+      KEPT: its chart t' [-1, -0.7894] sigma' [2.486, 2.697]; max|G' jet centre| {'R': '8.98e+18', 'm': '6.54e+18', 'n': '1.64e+19', 'W': '4.93e+19', 's': '2.74e+19'}
+   neighbour (2, 1): weight max|centre| 0 max rad 0 (value: |c| 0 rad 0)  -> dropped/zero
+   neighbour (2, 2): weight max|centre| 0 max rad 0 (value: |c| 0 rad 0)  -> dropped/zero
+   F_R value [-18.6419, 40.8986] rad 29.2
+   F_m value [-20.5017, 20.5014] rad 20.5
+   F_n value [-108.771, 108.771] rad 109
+   F_W value [-21.4097, 20.7202] rad 21.1
+   F_s value [-27.7977, 27.7961] rad 27.8
+   R^2 value hull [-1425.02, 1672.69]  -> recip refuses
+   recip refused: operand hull [-1425.02, 1672.69] (c0 123.84, spread 1549)
+   last pow before it: p = -2.5, input hull [1.53921e+07, 2.025e+07] c0 1.7821e+07, output hull [4.57511e-19, 1.03425e-18] c0 7.45878e-19
+[orig] gphi_cells REFUSED after 67.0 CPU-s: TMK recip: range contains 0
+     phic.py:1069 in gphi_cells: Sd = Side(Fs, Ut[sel], Xt[sel], N, side, mutant=mutant)
+     phic.py:73 in __init__: C = CH.Chart(F, Ut, Xt, N, side=side)
+     che.py:174 in __init__: iR2 = Rsq.recip()
+     bjet.py:169 in recip: f0 = self.c[0]; r0 = f0.recip()
+     diag_g.py:29 in rec_w: return _rec(self)
+     tmk.py:419 in recip: assert np.all((lo > 0) | (hi < 0)), 'TMK recip: range contains 0'
+== fixed blend (gffix.install all)
+[fix] cell_jets N=3: 13.8 CPU-s; diag {'ncells': 1, 'strip_cells': 0, 't_poly': 13.806975754999996, 't_blend': 0.002378613000004748, 't_seed': 0.028479915999994887, 'gf_dropped': 1}
+   neighbour (1, 1): weight max|centre| 0 max rad 2.22e-16 (value: |c| 0 rad 2.22e-16)  -> dropped/zero
+   neighbour (2, 1): weight max|centre| 0 max rad 0 (value: |c| 0 rad 0)  -> dropped/zero
+   neighbour (2, 2): weight max|centre| 0 max rad 0 (value: |c| 0 rad 0)  -> dropped/zero
+   F_R value [10.5273, 11.7294] rad 3.26e-05
+   F_m value [-0.000302586, 5.2421e-05] rad 2.34e-06
+   F_n value [-0.000235177, 6.98656e-05] rad 2.03e-06
+   F_W value [-0.345353, -0.344085] rad 7.14e-06
+   F_s value [-0.00103519, -0.000585516] rad 1.38e-06
+   R^2 value hull [110.101, 137.578]  -> recip ok
+[fix] gphi_cells: 59.8 CPU-s; Gmax per |J| [0.0022405482590333874, 0.008711466385623852, 0.03141325007702978, 0.12415920889234767]
+gffix.residue_cells: residue 1 genuine 0 per neighbour {(1, 1): (1, 0)}
+
+[job] end 2026-12-12T17:10:53Z rc 0 cpu 164.1 s wall 166 s VmHWM(maxrss) 689 MB

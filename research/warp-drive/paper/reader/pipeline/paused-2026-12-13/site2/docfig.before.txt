@@ -1,0 +1,186 @@
+  DOCUMENT FIGURES -- what the repository says about itself, measured
+
+  CLAUDE.md
+      ok     members extracted from the bundles               343
+      ok     drive/ MANIFEST rows                             837
+      ok     drive/ manifest-tree bijection (orphans, both ways) 0
+      ok     drive/ rows with status ok                       819
+      ok     drive/chats/ files (no manifest row)             354
+      ok     drive/PENDING.tsv rows                           4
+      ok     extracted/ source occurrences                    2504
+      ok     extracted/ bodies written                        779
+      ok     extracted/ bodies, MB (1dp)                      57.4
+      ok     recovered/ RECOVERED-TRUNCATED                   23
+      ok     chat conversations                               352
+      ok     chat messages                                    11879
+      ok     artefact names in the two live bundles           1005
+      ok     artefacts HELD                                   813
+      ok     artefacts HELD-VIA-ALIAS                         15
+      ok     artefacts IN-CHAT-BODY                           11
+      ok     artefacts IN-CHAT                                162
+      ok     artefacts ABSENT                                 4
+      ok     BUILD .md files in the manifest                  140
+      ok     BUILD compendia stream, plain name               123
+      ok     BUILD main stream, plain name                    12
+      ok     BUILD compendia lowest / highest                 (9, 179)
+      ok     BUILD main lowest / highest                      (9, 90)
+      ok     figure bundles held                              3
+      ok     __<driveFileId> duplicates                       101
+      ok     tables/ciaaw/ standard atomic weights            84
+      ok     tables/ciaaw/ isotopes in the compositions       289
+
+  docs/LOWDIN-WALK.md
+      ok     LOWDIN-WALK rows                                 476
+      ok     walk lx: entrant = observed gain at c = 137.035999 96
+      ok     walk lx: entrant = observed gain at c = inf      92
+      ok     walk lx: chain configuration identical at c = 137.035999 84
+      ok     walk lx: clause 2 exceptions at c = 137.035999   1
+      ok     walk lx: entrants differing between the settings 7
+      ok     walk lx: of register 1706's eleven, displaced here too 2
+      ok     walk hf: entrant = observed gain at c = 137.035999 94
+      ok     walk hf: entrant = observed gain at c = inf      96
+      ok     walk hf: chain configuration identical at c = 137.035999 70
+      ok     walk hf: chain configuration identical at c = inf 76
+      ok     walk hf: clause 2 exceptions at c = 137.035999   2
+      ok     walk hf: entrants differing between the settings 5
+      ok     walk hf: of register 1706's eleven, displaced here too 1
+      ok     walk: the two fields' entrants differ at c = 137.035999 6
+      ok     walk: rows not converged (three hf rows at c = 137.035999) 3
+
+  docs/WEB-INDEX.md
+      ok     site closure: the thirty-six forbidden by l <= n-1 25
+      ok     site closure: the thirty-six deferred            11
+      ok     site closure: E with helium at group 2 (Register 448) 20
+      ok     site closure: E prices helium's placement at     16
+      ok     site lattice: sites, charge 1..Z by l 0..7 over Z = 1..120 58080
+      ok     site lattice: known cells (measured + exact)     1287
+      ok     site references: arXiv identifiers the corpus prints 53
+      ok     site references: DOIs the corpus prints          7
+      ok     site references: B.1 species mapped to a compilation 26
+      ok     site papers: released papers held                17
+      ok     site papers: slots not yet held                  0
+      ok     site figure data: measured channels the equation figure draws 358
+      ok     site particle indexes: members 30, 250, 292, 10  [30, 250, 292, 10]
+      ok     site particle indexes: cells 26, 66, 184, 9      [26, 66, 184, 9]
+      ok     site spin-4 mesons: 10 members, 9 cells, K4 (K5 on the established states) spin4: 10 spin-4 mesons, 9 cells, K4 (K5 on the established states)
+      ok     site sub-population sweep: 2 hits, exhaustive chains 5, 7, 6, 8, 14, 3 lattices {'hits': 2, 'exhaustive_chains': [5, 7, 6, 8, 14], 'lattices': 3}
+      ok     site nuclear band index: 2,152 members, 121 cells, K2, refusals 27 + 93 + 6; the deformed levels seated, 1,907 on 96 cells at K2 {'members': 2152, 'cells': 121, 'channel': 2, 'refusals': [27, 93, 6], 'census_exact': True, 'deformed': '234 of 234 entries, total, seated: 1907 levels, 96 cells, K2', 'deformed_index': {'members': 1907, 'refused': 56, 'cells': 96, 'cell': {'channel': 2, 'height': 49, 'width': 2}}}
+      ok     site gravity index: 3,663 members of 126 species, 914 cells, K0, 684 relieved, 294 Schwarzschild, E 1,550 with 1,080 forbidden {'members': 3663, 'species': 126, 'rows': 29304, 'cells': 914, 'cell': {'channel': 0, 'height': 19, 'width': 112}, 'forced': 1831, 'vanishes': 423, 'schwarzschild': 294, 'relieved': 684, 'coarsening': {'cells': 26, 'channel': 1}, 'demand': {'E': 1550, 'forbidden': 1080, 'unplaced': 0, 'open': 470, 'undecided': 0}, 'selftest_passed': True}
+      ok     site phonon index: 1,120 site types over 230 space groups, 90 cells, K0, 115 decompositions {'members': 1120, 'space_groups': 230, 'cells': 90, 'cell': {'channel': 0, 'height': 12, 'width': 16}, 'decompositions': 115}
+      ok     site k-point index: 870 stars over 162 space groups, 21 cells, K0, 305 projective {'members': 870, 'space_groups': 162, 'cells': 21, 'cell': {'channel': 0, 'height': 7, 'width': 5}, 'projective': 305}
+      ok     site corepresentation index: 3,529 levels, 13 cells, K0, 309 doubled at k, cases 3138 / 12 / 297 / 82 {'members': 3529, 'cells': 13, 'cell': {'channel': 0, 'height': 6, 'width': 3}, 'doubled_at_k': 309, 'cases': {'a': 3138, 'b': 12, 'c': 297, 'x': 82}}
+      ok     site register: 27 seated indexes on all eight channels {'count': 27, 'occupied': [0, 1, 2, 3, 4, 5, 6, 7], 'all_occupied': True}
+
+  docs/LOWDIN-RECOVERED.md
+      ok     recovered runtime: 28 files, 23 RECOVERED, 3 RECOVERED-REPLAYED, 1 RECOVERED-PARTIAL, 1 STORE {'files': 28, 'RECOVERED': 23, 'RECOVERED-REPLAYED': 3, 'RECOVERED-PARTIAL': 1, 'STORE': 1}
+      ok     recovered runtime: 157 printed windows, 154 reproduced [157, 154]
+      ok     recovered runtime: cinf.py and rt/t7b_hf.py at the sealed digests ['cinf.py', 't7b_hf.py']
+      ok     the repair: the recovered instrument displaces Th, Rf, Ubn; the paper's eleven superseded; 8 of 11 on the restart's side; the reconstruction's five contain the three {'displaced': ['Th', 'Rf', 'Ubn'], 'witnessed': ['Th', 'Rf'], 'restart_holds_observed': 8, 'within': True, 'hf': ['Ce', 'Hf', 'Th', 'Rf', 'Ubn'], 'sides': {'Th': 'departs', 'Rf': 'observed'}}
+      ok     the record's scorer at both settings: 96 of 107 steps at either, 73 and 76 configurations, the step failures swapping Rf for Th {'chain': ['73/107', '96/107'], 'chain_cinf': ['76/107', '96/107'], 'swap': [[104], [90]]}
+
+  docs/WEB-INDEX.md
+      ok     site record walk: the chain to 120, the two restart tables to 108, the chain at c -> inf to 120; the eleven; Th, Rf and Ubn; 96 of 107 {'rows': {'chain': 119, 'restart137': 107, 'restart_cinf': 107, 'chain_cinf': 119}, 'paper': ['Mn', 'Zn', 'Ag', 'Cd', 'Nd', 'Pm', 'Sm', 'Lu', 'Hg', 'Lr', 'Rf'], 'chain_cinf': ['Th', 'Rf', 'Ubn'], 'restart_cinf': ['Nd', 'Pm', 'Sm', 'Th', 'Lr'], 'agree': [96, 107]}
+      ok     site isotope index: 3,558 nuclides on 3,558 cells, K4, cell (4, 295, 18), E = 0, seven refused, the site's own {'members': 3558, 'cells': 3558, 'cell': {'channel': 4, 'height': 295, 'width': 18}, 'closers': ['information', 'statistics'], 'E': 0, 'measured': 2550, 'estimated': 1008, 'refused': 7, 'site_own': True, 'source_ok': True}
+      ok     nested isotopes: 3,557 nuclides over 118 elements, iron 32, none at 119 and 120 [3557, 118, 32, 0, 0]
+
+  docs/ISOTOPES.md
+      ok     isotope instrument: 3,558 rows, height 295, width 18, E 0, 2,550 measured and 1,008 estimated, 62Ni the most bound [3558, 295, 18, 0, 2550, 1008, '62Ni']
+
+  docs/WEB-INDEX.md
+      ok     site nuclides: 3,558 nuclides and 126 species in data/nuclides.js [3558, 126]
+      ok     site bonds: three refusals, no channel empty     {'refusals': 3, 'empty_channels': []}
+      ok     site predictions: 4,919 demanded over 27 indexes, 21 predicting, 2,045 / 36 / 2,740 / 98 {'total_E': 4919, 'predicting': 21, 'complete': 6, 'totals': {'E': 4919, 'forbidden': 2045, 'unplaced': 36, 'open': 2740, 'undecided': 98}}
+      ok     site particle indexes: the accounting 6506 = 5880 + 54 + 572 6506 = 5880 + 54 + 572
+      ok     site particle indexes: 550 charted of 572, 22 unplaced [572, 550, 22]
+      ok     site particle sweep: 142 charts                  142
+      ok     site particle sweep: the seating, baryons (2I, Q3) at K5, 16 cells baryons (2I, Q3) at K5, 16 cells
+      ok     site particle indexes: antimatter 231 of 550     [231, 550]
+      ok     site quasiparticles seated: 168 of twelve Laughlin states, 30 cells, K0 fqh: 168 quasiparticles of 12 Laughlin states, 30 cells, K0
+      ok     site quasiparticles: the bosonic excitations, 15 members, 5 cells, K7 bosonqp: 15 bosonic excitations, 5 cells, K7
+      ok     site quasiparticles: the Read-Rezayi series, 363 primaries, 78 cells, K0 readrezayi: 363 primaries of 11 levels, 78 cells, K0
+      ok     site particles: absent from the public build (None) None
+      ok     site particles: constants of Lambda_phys (--with-particles) 27
+      ok     site particles: the muon window in electron masses (--with-particles) [119, 918]
+
+  docs/PROSE-ONLY.md
+      ok     PROSE-ONLY rows                                  1168
+      ok     PROSE-ONLY conversations                         194
+
+  docs/RETRACTION-AUDIT.md
+      ok     RETRACTION-AUDIT rows                            391
+      ok     LIVE-SUPERSEDED                                  25
+
+  docs/REGISTER-GAPS.md
+      ok     The Register entries                             1661
+      ok     Working Register entries                         119
+      ok     registers seated in both (must be 0)             0
+      ok     numbering gaps                                   132
+      ok     seated in neither register                       13
+
+  docs/HANDOFF-GAP.md
+      ok     handoffs by number, unheld before the recovery   26
+      ok     seated as RECOVERED-BY-NUMBER                    23
+      ok     still held nowhere (all MENTION-ONLY)            3
+
+  CLAUDE.md
+      ok     recovered/ files                                 3173
+      ok     recovered/ ledger rows                           3224
+      ok     recovered/ RECOVERED-BY-WRITE                    768
+
+  docs/GRAPH-FINDINGS.md
+      ok     Lowdin bridge sessions held                      63
+
+  docs/IDCENSUS.md
+      ok     prose-only rulings (Ruling/Docket/W-entry)       0
+
+  CLAUDE.md
+      ok     standing artefacts CLAUDE.md does not name       0
+      ok     seated members needing Python >= 3.12            10
+      ok     .py files that parse under NO available interpreter 6
+
+  README.md
+      ok     mirror headline: files mirrored                  837
+      ok     mirror headline: verified by md5 (ok)            819
+      ok     mirror headline: adopted (ok-adopted)            18
+      ok     files still outstanding                          4
+
+  drive/README.md
+      ok     mirror headline: files mirrored                  837
+      ok     mirror headline: verified by md5 (ok)            819
+      ok     mirror headline: adopted (ok-adopted)            18
+      ok     files still outstanding                          4
+
+  docs/DRIVE-SYNC.md
+      ok     mirror headline: files mirrored                  837
+      ok     mirror headline: verified by md5 (ok)            819
+      ok     mirror headline: adopted (ok-adopted)            18
+      ok     files still outstanding                          4
+
+  docs/POINTERS.md
+      ok     pointer tokens, --roster with-companion          1940
+      ok     findings                                         42
+      ok     RESOLVED                                         1395
+      ok     RESOLVED-HERE                                    438
+      ok     AMBIGUOUS                                        65
+      ok     PARTIAL                                          17
+      ok     PREFIX-ONLY                                      3
+      ok     UNRESOLVED                                       21
+      ok     KIND-MISMATCH                                    1
+
+  docs/ARITH.md
+      ok     claims checked, --roster reader-facing           235
+      ok     AGREE                                            57
+      ok     WITHIN-INPUT-PRECISION                           1
+      ok     DISAGREE (the findings)                          2
+      ok     NOT-BOUND                                        175
+
+  docs/GRAPH-HOSTED.md
+      ok     hosted build, document against record            f4fbeee4-d7cd-4b67-9b01-11f5046c8bcc
+      ok     hosted commit, document against record           3f65d1715b6ffd15e47c9d20fe4ac7a44c91876a
+      ok     hosted nodes, document against record            16201
+      ok     hosted edges, document against record            17673
+      ok     hosted communities, document against record      3725
+      ok     hosted labels_paren, document against record     7971
+      ok     hosted non-code bound stated in prose            True
+
+  all 141 pinned figures still hold.

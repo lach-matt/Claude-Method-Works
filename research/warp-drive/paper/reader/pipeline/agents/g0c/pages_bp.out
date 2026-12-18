@@ -1,0 +1,6 @@
+s1A 2_2 N=6 mu=1e-05 f=1e-30.3 Lphi=11.0: entries 1.33e+06 digits 1.41e+07 (10.6/entry) maxdeg [60, 83, 115] pages 1961
+s2A 2_2 N=6 mu=0.0001 f=1e-27.2 Lphi=10.9: entries 1.17e+06 digits 1.17e+07 (10.0/entry) maxdeg [59, 97, 105] pages 1643
+s2D 2_2 N=6 mu=1e-05 f=1e-32.8 Lphi=15.8: entries 2.64e+06 digits 2.99e+07 (11.3/entry) maxdeg [111, 108, 123] pages 4117
+s1D 3_2 N=6 mu=3e-06 f=1e-38.1 Lphi=23.5: entries 4.82e+06 digits 5.88e+07 (12.2/entry) maxdeg [89, 134, 198] pages 8034
+s1A 2_2 N=6 mu=1e-05 f=1e-16.5 Lphi=11.0: entries 3.58e+05 digits 2.48e+06 (6.9/entry) maxdeg [39, 53, 74] pages 367
+s1A 2_2 N=3 mu=0.001 f=1e-30.3 Lphi=10.1: entries 1.54e+06 digits 1.71e+07 (11.1/entry) maxdeg [64, 88, 121] pages 2359

@@ -1,0 +1,5 @@
+commutator identity residual: 0
+psi_tau residual: 0
+2(psi_v-1) - 4 lam sigma_r: 0
+control (last term dropped) residual nonzero: True
+PASS

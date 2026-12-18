@@ -1,0 +1,20 @@
+[s1] geometry, extras, growth 28 s
+[s1] cached rates: 172
+[s1] u* -2.00 E faces 9 s: kappa {'point_seed_max': 1.161, 'point_seed_med': 1.008, 'face_seed_max': 1.648, 'face_seed_med': 1.131, 'face_opt_CS_max': 1.628, 'face_opt_CS_med': 1.13, 'face_opt_pure_max': 1.635, 'face_opt_pure_med': 1.132, 'face4_max': 1.628, 'face4_med': 1.246, 'edges': 0, 'merged_w4v4_max': 6.043, 'E_w4v4_max': 0.281, 'merged_w4v4_med': 5.118, 'E_w4v4_med': 0.025, 'CS_ratio': -3.625, 'C00_ratio': -4.067}
+[s1] u* -2.00: cap per unit vartheta: Sigma_1 1.034e-02 Sigma_2 1.966e-03; c_* kappa/2 1.89e-03; 12 pairs
+[s1] u* -2.00 N 6: C1^z/C1^x at x 0.05: -1.27 -1.31 -1.32 -1.32 -1.29 -1.27 -1.26; share_k 0.97 0.96 0.94 0.93 0.93 0.93 0.93; ell 6.34 5.16 4.00 3.88 3.80 3.76 3.74; k1z 4.036 3.268 2.461 2.370 2.314 2.285 2.267
+[s1] u* -2.00 N 6: E constants 12 s
+[s1] u* -2.00 N 6 mu 0.0003: rays + LPs 12 s
+[s1] u* -2.00 N 6 mu 0.0003: rule best so far -46.00 (f -45.75 rho -46.00) th 1 t2 0.001 sb 1e-06 mu 0.0003 split 0.01 x 0.00534
+[s1] u* -2.00 N 6 mu 0.0001: rays + LPs 11 s
+[s1] u* -2.00 N 6 mu 0.0001: rule best so far -40.43 (f -40.00 rho -40.43) th 1 t2 0.001 sb 1e-06 mu 0.0001 split 0.01 x 0.00323
+[s1] u* -2.00 N 6 mu 3e-05: rays + LPs 11 s
+[s1] u* -2.00 N 6 mu 3e-05: rule best so far -38.45 (f -37.79 rho -38.45) th 1 t2 0.001 sb 1e-06 mu 3e-05 split 0.01 x 0.00231
+[s1] u* -2.00 N 6 mu 1e-05: rays + LPs 11 s
+[s1] u* -2.00 N 6 mu 1e-05: rule best so far -38.41 (f -37.53 rho -38.41) th 1 t2 0.001 sb 1e-06 mu 1e-05 split 0.01 x 0.00193
+[s1] u* -2.00 N 6 mu 3e-06: rays + LPs 11 s
+[s1] u* -2.00 N 6 mu 3e-06: rule best so far -38.41 (f -37.53 rho -38.41) th 1 t2 0.001 sb 1e-06 mu 1e-05 split 0.01 x 0.00193
+[s1] u* -2.00 N 6 mu 1e-06: rays + LPs 11 s
+[s1] u* -2.00 N 6 mu 1e-06: rule best so far -38.41 (f -37.53 rho -38.41) th 1 t2 0.001 sb 1e-06 mu 1e-05 split 0.01 x 0.00193
+[s1] u* -2.00 N 6 mu 3e-07: rays + LPs 11 s
+[s1] u* -2.00 N 6 mu 3e-07: rule best so far -38.41 (f -37.53 rho -38.41) th 1 t2 0.001 sb 1e-06 mu 1e-05 split 0.01 x 0.00193

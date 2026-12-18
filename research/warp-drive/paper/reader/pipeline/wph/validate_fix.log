@@ -1,0 +1,122 @@
+    admissible: {'rule_admissible': 'th0.6875', 'inadmissible': ['th0.875', 'th1.0'], 's1_repaired': [{'row': 'th0.875', 'ds1_rel': -2.77672967744298e-13, 'dlog10_f': -1.2079226507921703e-13, 'dlog10_rho': -1.2079226507921703e-13, 'pins_same': True, 'x_ok': True}, {'row': 'th1.0', 'ds1_rel': -4.339487125701981e-13, 'dlog10_f': -1.8829382497642655e-13, 'dlog10_rho': -1.8829382497642655e-13, 'pins_same': True, 'x_ok': True}], 'rule_after_repair': 'th0.6875', 'all_admissible_after_repair': True, 'pins_after_repair': ('-20.47', '-20.62'), 'same_floor_after_repair': 'th0.625', 'pins_rule_admissible': ('-20.47', '-20.62'), 'same_floor_admissible': 'th0.625'}
+1DA c_r=1: rule th0.6875 (record th 0.6875) pins ('-20.47', '-20.62') rec ('-20.47', '-20.62') | same-floor th0.625 (record th 0.625) pins ('-20.27', '-20.62') rec ('-20.27', '-20.62') | printed ('-20.47', '-20.62') | OK
+    f0_mm            max |H - record| 7.11e-15  (row th0.625: H -19.619470957860354 record -19.619470957860347)  H - record in [-7.11e-15, 0]
+    f12_cl_minus_s   max |H - record| 3.75e-15  (row th0.6875: H -0.011129294724118629 record -0.011129294724122375)  H - record in [-2.93e-15, 3.75e-15]
+    f14_eta          max |H - record| 0  (row th0.5: H 0.96699999999999997 record 0.96699999999999997)  H - record in [0, 0]
+    f15_rt1          max |H - record| 7.11e-15  (row th1.0: H -20.788980209682933 record -20.788980209682926)  H - record in [-7.11e-15, 0]
+    f16_rt2          max |H - record| 3.55e-15  (row th0.625: H -18.815050335242109 record -18.815050335242105)  H - record in [-3.55e-15, 0]
+    f17_rt3          max |H - record| 1.78e-15  (row th0.625: H -13.847260615028301 record -13.847260615028299)  H - record in [-1.78e-15, 0]
+    f1_log10_f       max |H - record| 7.11e-15  (row th0.625: H -19.619470957860354 record -19.619470957860347)  H - record in [-7.11e-15, 0]
+    f20              max |H - record| 3.55e-15  (row th0.5: H -19.925269824697487 record -19.925269824697484)  H - record in [-3.55e-15, 0]
+    f21_xa           max |H - record| 1.39e-17  (row th0.875: H 0.10000000000000001 record 0.10000000000000002)  H - record in [-1.39e-17, 0]
+    f2_log10_rho     max |H - record| 7.11e-15  (row th1.0: H -20.788980209682933 record -20.788980209682926)  H - record in [-7.11e-15, 0]
+    f3_by            max |H - record| 0  (row th0.5: H 1 record 1)
+    f4_eta0          max |H - record| 3.55e-15  (row th0.6875: H -17.672401988233968 record -17.672401988233965)  H - record in [-3.55e-15, 0]
+    printed-row data {'row': 'th0.6875', 'theta': 0.6875, 'vartheta1': 0.005612575964083292, 'vartheta2': 0.03, 's_b': 0.0003, 'split': 0.99, 'x_z': 0.2, 'r': 0.001, 'mu': 1e-05, 'gap_rho_minus_f': 0.14970032480092144}
+    admissible: {'rule_admissible': 'th0.6875', 'inadmissible': [], 's1_repaired': [], 'rule_after_repair': 'th0.6875', 'all_admissible_after_repair': True, 'pins_after_repair': ('-20.47', '-20.62'), 'same_floor_after_repair': 'th0.75', 'pins_rule_admissible': ('-20.47', '-20.62'), 'same_floor_admissible': 'th0.75'}
+1DA c_r=0.1: rule th0.6875 (record th 0.6875) pins ('-20.47', '-20.62') rec ('-20.47', '-20.62') | same-floor th0.75 (record th 0.75) pins ('-19.99', '-20.62') rec ('-19.99', '-20.62') | printed - | OK
+    f0_mm            max |H - record| 3.55e-15  (row th0.5: H -19.624674340807523 record -19.62467434080752)  H - record in [-3.55e-15, 0]
+    f12_cl_minus_s   max |H - record| 3.75e-15  (row th0.6875: H -0.011129294724118629 record -0.011129294724122375)  H - record in [-1.93e-15, 3.75e-15]
+    f14_eta          max |H - record| 0  (row th0.5: H 0.96699999999999997 record 0.96699999999999997)  H - record in [0, 0]
+    f15_rt1          max |H - record| 3.55e-15  (row th0.5: H -19.240341255749726 record -19.240341255749723)  H - record in [-3.55e-15, 3.55e-15]
+    f16_rt2          max |H - record| 3.55e-15  (row th0.625: H -18.815050335242109 record -18.815050335242105)  H - record in [-3.55e-15, 0]
+    f17_rt3          max |H - record| 1.78e-15  (row th0.625: H -13.847260615028301 record -13.847260615028299)  H - record in [-1.78e-15, 0]
+    f1_log10_f       max |H - record| 7.11e-15  (row th0.8125: H -19.616306272210579 record -19.616306272210572)  H - record in [-7.11e-15, 0]
+    f20              max |H - record| 3.55e-15  (row th0.5: H -19.925269824697487 record -19.925269824697484)  H - record in [-3.55e-15, 3.55e-15]
+    f21_xa           max |H - record| 1.39e-17  (row th0.875: H 0.12 record 0.11999999999999998)  H - record in [0, 1.39e-17]
+    f2_log10_rho     max |H - record| 3.55e-15  (row th0.625: H -19.263123038580559 record -19.263123038580556)  H - record in [-3.55e-15, 3.55e-15]
+    f3_by            max |H - record| 0  (row th0.5: H 1 record 1)
+    f4_eta0          max |H - record| 3.55e-15  (row th0.6875: H -17.672401988233968 record -17.672401988233965)  H - record in [-3.55e-15, 0]
+    printed-row data {'row': 'th0.6875', 'theta': 0.6875, 'vartheta1': 0.005612575964083292, 'vartheta2': 0.03, 's_b': 0.0003, 'split': 0.999, 'x_z': 0.2, 'r': 0.001, 'mu': 1e-05, 'gap_rho_minus_f': 0.14577003116156462}
+    admissible: {'rule_admissible': 'th0.8125', 'inadmissible': ['th0.5', 'th0.6875', 'th0.75', 'th0.875', 'th1.0'], 's1_repaired': [{'row': 'th0.5', 'ds1_rel': -6.843973129076357e-13, 'dlog10_f': -2.984279490192421e-13, 'dlog10_rho': -2.984279490192421e-13, 'pins_same': True, 'x_ok': True}, {'row': 'th0.6875', 'ds1_rel': -1.4212580543839694e-12, 'dlog10_f': -6.181721801112872e-13, 'dlog10_rho': -6.181721801112872e-13, 'pins_same': True, 'x_ok': True}, {'row': 'th0.75', 'ds1_rel': -3.3985974019975856e-12, 'dlog10_f': -1.4743761767022079e-12, 'dlog10_rho': -1.4779288903810084e-12, 'pins_same': True, 'x_ok': True}, {'row': 'th0.875', 'ds1_rel': -1.4380554087641442e-12, 'dlog10_f': -6.252776074688882e-13, 'dlog10_rho': -6.252776074688882e-13, 'pins_same': True, 'x_ok': True}, {'row': 'th1.0', 'ds1_rel': -1.4168678102766639e-12, 'dlog10_f': -6.146194664324867e-13, 'dlog10_rho': -6.181721801112872e-13, 'pins_same': True, 'x_ok': True}], 'rule_after_repair': 'th0.875', 'all_admissible_after_repair': True, 'pins_after_repair': ('-24.70', '-24.70'), 'same_floor_after_repair': 'th0.8125', 'pins_rule_admissible': ('-24.66', '-24.70'), 'same_floor_admissible': 'th0.8125'}
+2Ds c_r=1: rule th0.875 (record th 0.875) pins ('-24.70', '-24.70') rec ('-24.70', '-24.70') | same-floor th0.8125 (record th 0.8125) pins ('-24.66', '-24.70') rec ('-24.66', '-24.70') | printed ('-24.66', '-24.70') | OK
+    f0_mm            max |H - record| 1.07e-14  (row th0.5: H -25.464506208819593 record -25.464506208819582)  H - record in [-1.07e-14, 0]
+    f12_cl_minus_s   max |H - record| 3.55e-15  (row th0.5: H 2.9247010373938238 record 2.9247010373938203)  H - record in [-6.66e-16, 3.55e-15]
+    f14_eta          max |H - record| 0  (row th0.5: H 0.998 record 0.998)  H - record in [0, 0]
+    f15_rt1          max |H - record| 7.11e-15  (row th0.8125: H -23.656157197102015 record -23.656157197102008)  H - record in [-7.11e-15, 0]
+    f16_rt2          max |H - record| 3.55e-15  (row th0.5: H -22.239225182932675 record -22.239225182932671)  H - record in [-3.55e-15, 0]
+    f17_rt3          max |H - record| 3.55e-15  (row th0.5: H -18.078227477446188 record -18.078227477446184)  H - record in [-3.55e-15, 0]
+    f1_log10_f       max |H - record| 1.07e-14  (row th0.5: H -25.464506208819593 record -25.464506208819582)  H - record in [-1.07e-14, 0]
+    f20              max |H - record| 3.55e-15  (row th0.5: H -22.840400655315733 record -22.840400655315729)  H - record in [-3.55e-15, 3.55e-15]
+    f21_xa           max |H - record| 1.11e-16  (row th0.5: H 0.95000000000000007 record 0.95000000000000018)  H - record in [-1.11e-16, 0]
+    f2_log10_rho     max |H - record| 7.11e-15  (row th0.8125: H -23.656157197102015 record -23.656157197102008)  H - record in [-7.11e-15, 0]
+    f3_by            max |H - record| 0  (row th0.5: H 0 record 0)
+    f4_eta0          max |H - record| 3.55e-15  (row th0.5: H -19.860994782024882 record -19.860994782024878)  H - record in [-3.55e-15, 0]
+    printed-row data {'row': 'th0.8125', 'theta': 0.8125, 'vartheta1': 0.0012891613132297334, 'vartheta2': 0.03, 's_b': 0.0001, 'split': 0.95, 'x_z': 0.8, 'r': 0.001, 'mu': 3e-06, 'gap_rho_minus_f': 0.03882152519125981, 'th8125_minus_th875_rho': 0.0343266683464023, 'th875_minus_th8125_f': 0.0016344167539230625}
+    admissible: {'rule_admissible': 'th0.8125', 'inadmissible': ['th0.5', 'th0.6875', 'th0.75'], 's1_repaired': [{'row': 'th0.5', 'ds1_rel': -6.843973129076357e-13, 'dlog10_f': -2.984279490192421e-13, 'dlog10_rho': -2.984279490192421e-13, 'pins_same': True, 'x_ok': True}, {'row': 'th0.6875', 'ds1_rel': -1.4212580543839694e-12, 'dlog10_f': -6.181721801112872e-13, 'dlog10_rho': -6.181721801112872e-13, 'pins_same': True, 'x_ok': True}, {'row': 'th0.75', 'ds1_rel': -3.3985974019975856e-12, 'dlog10_f': -1.4779288903810084e-12, 'dlog10_rho': -1.4779288903810084e-12, 'pins_same': True, 'x_ok': True}], 'rule_after_repair': 'th0.8125', 'all_admissible_after_repair': True, 'pins_after_repair': ('-24.49', '-24.66'), 'same_floor_after_repair': 'th0.875', 'pins_rule_admissible': ('-24.49', '-24.66'), 'same_floor_admissible': 'th0.875'}
+2Ds c_r=0.1: rule th0.8125 (record th 0.8125) pins ('-24.49', '-24.66') rec ('-24.49', '-24.66') | same-floor th0.875 (record th 0.875) pins ('-24.06', '-24.66') rec ('-24.06', '-24.66') | printed - | OK
+    f0_mm            max |H - record| 1.07e-14  (row th0.5: H -25.464506208819593 record -25.464506208819582)  H - record in [-1.07e-14, 0]
+    f12_cl_minus_s   max |H - record| 3.55e-15  (row th0.5: H 2.9247010373938238 record 2.9247010373938203)  H - record in [-6.66e-16, 3.55e-15]
+    f14_eta          max |H - record| 0  (row th0.5: H 0.998 record 0.998)  H - record in [0, 0]
+    f15_rt1          max |H - record| 3.55e-15  (row th0.5: H -23.075203545628881 record -23.075203545628877)  H - record in [-3.55e-15, 0]
+    f16_rt2          max |H - record| 3.55e-15  (row th0.5: H -22.239225182932675 record -22.239225182932671)  H - record in [-3.55e-15, 0]
+    f17_rt3          max |H - record| 3.55e-15  (row th0.5: H -18.078227477446188 record -18.078227477446184)  H - record in [-3.55e-15, 0]
+    f1_log10_f       max |H - record| 1.07e-14  (row th0.5: H -25.464506208819593 record -25.464506208819582)  H - record in [-1.07e-14, 0]
+    f20              max |H - record| 3.55e-15  (row th0.5: H -22.840400655315733 record -22.840400655315729)  H - record in [-3.55e-15, 0]
+    f21_xa           max |H - record| 1.11e-16  (row th0.5: H 0.95000000000000007 record 0.95000000000000018)  H - record in [-1.11e-16, 0]
+    f2_log10_rho     max |H - record| 3.55e-15  (row th0.5: H -23.075203545628881 record -23.075203545628877)  H - record in [-3.55e-15, 0]
+    f3_by            max |H - record| 0  (row th0.5: H 0 record 0)
+    f4_eta0          max |H - record| 3.55e-15  (row th0.5: H -19.860994782024882 record -19.860994782024878)  H - record in [-3.55e-15, 0]
+    printed-row data {'row': 'th0.8125', 'theta': 0.8125, 'vartheta1': 0.0012891613132297334, 'vartheta2': 0.03, 's_b': 0.0003, 'split': 0.99, 'x_z': 0.85, 'r': 0.001, 'mu': 3e-06, 'gap_rho_minus_f': 0.169736331347071}
+    admissible: {'rule_admissible': 'th0.75', 'inadmissible': ['th0.6875'], 's1_repaired': [{'row': 'th0.6875', 'ds1_rel': -2.631273296153039e-13, 'dlog10_f': -1.1368683772161603e-13, 'dlog10_rho': -1.1368683772161603e-13, 'pins_same': True, 'x_ok': True}], 'rule_after_repair': 'th0.75', 'all_admissible_after_repair': True, 'pins_after_repair': ('-27.53', '-27.70'), 'same_floor_after_repair': 'th0.75', 'pins_rule_admissible': ('-27.53', '-27.70'), 'same_floor_admissible': 'th0.75'}
+1Ds c_r=1: rule th0.75 (record th 0.75) pins ('-27.53', '-27.70') rec ('-27.53', '-27.70') | same-floor th0.75 (record th 0.75) pins ('-27.53', '-27.70') rec ('-27.53', '-27.70') | printed ('-27.53', '-27.70') | OK
+    f0_mm            max |H - record| 1.07e-14  (row th0.625: H -26.862475665195916 record -26.862475665195905)  H - record in [-1.07e-14, 0]
+    f12_cl_minus_s   max |H - record| 4.22e-15  (row th0.875: H 0.70746009196716952 record 0.70746009196716531)  H - record in [1.11e-15, 4.22e-15]
+    f14_eta          max |H - record| 0  (row th0.5: H 0.98899999999999999 record 0.98899999999999999)  H - record in [0, 0]
+    f15_rt1          max |H - record| 1.07e-14  (row th0.8125: H -26.700390000113721 record -26.70039000011371)  H - record in [-1.07e-14, 0]
+    f16_rt2          max |H - record| 3.55e-15  (row th0.5: H -24.046787443306638 record -24.046787443306634)  H - record in [-3.55e-15, 0]
+    f17_rt3          max |H - record| 3.55e-15  (row th0.625: H -17.561960310634312 record -17.561960310634309)  H - record in [-3.55e-15, 0]
+    f1_log10_f       max |H - record| 1.07e-14  (row th0.625: H -26.862475665195916 record -26.862475665195905)  H - record in [-1.07e-14, -3.55e-15]
+    f20              max |H - record| 3.55e-15  (row th0.8125: H -26.258813761474148 record -26.258813761474151)  H - record in [-3.55e-15, 3.55e-15]
+    f21_xa           max |H - record| 1.11e-16  (row th0.5: H 0.94999999999999996 record 0.94999999999999984)  H - record in [-1.11e-16, 1.11e-16]
+    f2_log10_rho     max |H - record| 1.07e-14  (row th0.8125: H -26.700390000113721 record -26.70039000011371)  H - record in [-1.07e-14, 0]
+    f3_by            max |H - record| 0  (row th0.5: H 0 record 0)
+    f4_eta0          max |H - record| 3.55e-15  (row th0.625: H -19.924594133993423 record -19.92459413399342)  H - record in [-3.55e-15, 0]
+    printed-row data {'row': 'th0.75', 'theta': 0.75, 'vartheta1': 0.004297204377432445, 'vartheta2': 0.1, 's_b': 0.001, 'split': 0.95, 'x_z': 0.65, 'r': 0.001, 'mu': 1e-06, 'gap_rho_minus_f': 0.1686368255133175}
+    admissible: {'rule_admissible': 'th0.75', 'inadmissible': ['th0.6875'], 's1_repaired': [{'row': 'th0.6875', 'ds1_rel': -4.006406250987811e-12, 'dlog10_f': -1.7408297026122455e-12, 'dlog10_rho': -1.7408297026122455e-12, 'pins_same': True, 'x_ok': True}], 'rule_after_repair': 'th0.75', 'all_admissible_after_repair': True, 'pins_after_repair': ('-27.23', '-27.68'), 'same_floor_after_repair': 'th0.75', 'pins_rule_admissible': ('-27.23', '-27.68'), 'same_floor_admissible': 'th0.75'}
+1Ds c_r=0.1: rule th0.75 (record th 0.75) pins ('-27.23', '-27.68') rec ('-27.23', '-27.68') | same-floor th0.75 (record th 0.75) pins ('-27.23', '-27.68') rec ('-27.23', '-27.68') | printed - | OK
+    f0_mm            max |H - record| 1.07e-14  (row th0.625: H -26.858545371567484 record -26.858545371567473)  H - record in [-1.07e-14, 0]
+    f12_cl_minus_s   max |H - record| 4.22e-15  (row th0.875: H 0.70746009196716952 record 0.70746009196716531)  H - record in [-2.22e-15, 4.22e-15]
+    f14_eta          max |H - record| 0  (row th0.5: H 0.98899999999999999 record 0.98899999999999999)  H - record in [0, 0]
+    f15_rt1          max |H - record| 3.55e-15  (row th0.5: H -26.592722653003065 record -26.592722653003062)  H - record in [-3.55e-15, 3.55e-15]
+    f16_rt2          max |H - record| 3.55e-15  (row th0.5: H -24.046787443306638 record -24.046787443306634)  H - record in [-3.55e-15, -3.55e-15]
+    f17_rt3          max |H - record| 3.55e-15  (row th0.625: H -17.561960310634312 record -17.561960310634309)  H - record in [-3.55e-15, 0]
+    f1_log10_f       max |H - record| 1.07e-14  (row th0.625: H -26.858545371567484 record -26.858545371567473)  H - record in [-1.07e-14, 0]
+    f20              max |H - record| 3.55e-15  (row th0.8125: H -26.217072722571203 record -26.217072722571199)  H - record in [-3.55e-15, 0]
+    f21_xa           max |H - record| 1.11e-16  (row th0.5: H 0.94999999999999996 record 0.94999999999999984)  H - record in [-1.11e-16, 1.11e-16]
+    f2_log10_rho     max |H - record| 3.55e-15  (row th0.5: H -26.592722653003065 record -26.592722653003062)  H - record in [-3.55e-15, 3.55e-15]
+    f3_by            max |H - record| 0  (row th0.5: H 0 record 0)
+    f4_eta0          max |H - record| 3.55e-15  (row th0.625: H -19.924594133993423 record -19.92459413399342)  H - record in [-3.55e-15, 0]
+    printed-row data {'row': 'th0.75', 'theta': 0.75, 'vartheta1': 0.004297204377432445, 'vartheta2': 0.1, 's_b': 0.001, 'split': 0.99, 'x_z': 0.65, 'r': 0.001, 'mu': 1e-06, 'gap_rho_minus_f': 0.45175523011964813}
+    admissible: {'rule_admissible': 'th0.75', 'inadmissible': ['th0.625', 'th0.875', 'th1.0'], 's1_repaired': [{'row': 'th0.625', 'ds1_rel': -1.7367206098083967e-12, 'dlog10_f': 0.0, 'dlog10_rho': 0.0, 'pins_same': True, 'x_ok': True}, {'row': 'th0.875', 'ds1_rel': -3.117557493566328e-14, 'dlog10_f': -1.4210854715202004e-14, 'dlog10_rho': -1.4210854715202004e-14, 'pins_same': True, 'x_ok': True}, {'row': 'th1.0', 'ds1_rel': -1.5524188604689714e-12, 'dlog10_f': -6.750155989720952e-13, 'dlog10_rho': -6.750155989720952e-13, 'pins_same': True, 'x_ok': True}], 'rule_after_repair': 'th0.75', 'all_admissible_after_repair': True, 'pins_after_repair': ('-19.41', '-19.53'), 'same_floor_after_repair': 'th0.75', 'pins_rule_admissible': ('-19.41', '-19.53'), 'same_floor_admissible': 'th0.75'}
+2DA c_r=1: rule th0.75 (record th 0.75) pins ('-19.41', '-19.53') rec ('-19.41', '-19.53') | same-floor th0.75 (record th 0.75) pins ('-19.41', '-19.53') rec ('-19.41', '-19.53') | printed ('-19.41', '-19.53') | OK
+    f0_mm            max |H - record| 7.11e-15  (row th0.625: H -18.547347879308489 record -18.547347879308482)  H - record in [-7.11e-15, 3.55e-15]
+    f12_cl_minus_s   max |H - record| 3.33e-15  (row th0.5: H 0.55238476245050727 record 0.55238476245050394)  H - record in [-7.51e-16, 3.33e-15]
+    f14_eta          max |H - record| 0  (row th0.5: H 0.99399999999999999 record 0.99399999999999999)  H - record in [0, 0]
+    f15_rt1          max |H - record| 7.11e-15  (row th0.5: H -18.999847208101151 record -18.999847208101144)  H - record in [-7.11e-15, 3.55e-15]
+    f16_rt2          max |H - record| 3.55e-15  (row th0.5: H -18.855423159594491 record -18.855423159594487)  H - record in [-3.55e-15, 0]
+    f17_rt3          max |H - record| 1.78e-15  (row th0.625: H -13.744307581701623 record -13.744307581701621)  H - record in [-1.78e-15, 0]
+    f1_log10_f       max |H - record| 7.11e-15  (row th0.625: H -18.547347879308489 record -18.547347879308482)  H - record in [-7.11e-15, 3.55e-15]
+    f20              max |H - record| 3.55e-15  (row th0.75: H -18.825484941702957 record -18.825484941702953)  H - record in [-3.55e-15, 3.55e-15]
+    f21_xa           max |H - record| 5.55e-17  (row th0.6875: H 0.44999999999999996 record 0.4499999999999999)  H - record in [-1.39e-17, 5.55e-17]
+    f2_log10_rho     max |H - record| 7.11e-15  (row th0.5: H -18.999847208101151 record -18.999847208101144)  H - record in [-7.11e-15, 3.55e-15]
+    f3_by            max |H - record| 0  (row th0.5: H 0 record 0)
+    f4_eta0          max |H - record| 3.55e-15  (row th0.625: H -17.532419725197027 record -17.532419725197023)  H - record in [-3.55e-15, 0]
+    printed-row data {'row': 'th0.75', 'theta': 0.75, 'vartheta1': 0.001870858654694431, 'vartheta2': 0.01, 's_b': 0.0001, 'split': 0.99, 'x_z': 0.25, 'r': 0.001, 'mu': 3e-05, 'gap_rho_minus_f': 0.12074404672763706}
+    admissible: {'rule_admissible': 'th0.75', 'inadmissible': ['th0.625', 'th0.875', 'th1.0'], 's1_repaired': [{'row': 'th0.625', 'ds1_rel': -1.7367206098083967e-12, 'dlog10_f': 0.0, 'dlog10_rho': 0.0, 'pins_same': True, 'x_ok': True}, {'row': 'th0.875', 'ds1_rel': -1.954489802853768e-12, 'dlog10_f': 0.0, 'dlog10_rho': 0.0, 'pins_same': True, 'x_ok': True}, {'row': 'th1.0', 'ds1_rel': -1.5524188604689714e-12, 'dlog10_f': -6.750155989720952e-13, 'dlog10_rho': -6.750155989720952e-13, 'pins_same': True, 'x_ok': True}], 'rule_after_repair': 'th0.75', 'all_admissible_after_repair': True, 'pins_after_repair': ('-19.41', '-19.53'), 'same_floor_after_repair': 'th0.8125', 'pins_rule_admissible': ('-19.41', '-19.53'), 'same_floor_admissible': 'th0.8125'}
+2DA c_r=0.1: rule th0.75 (record th 0.75) pins ('-19.41', '-19.53') rec ('-19.41', '-19.53') | same-floor th0.8125 (record th 0.8125) pins ('-19.00', '-19.53') rec ('-19.00', '-19.53') | printed - | OK
+    f0_mm            max |H - record| 7.11e-15  (row th0.625: H -18.543417585680057 record -18.54341758568005)  H - record in [-7.11e-15, 0]
+    f12_cl_minus_s   max |H - record| 3.33e-15  (row th0.5: H 0.55238476245050727 record 0.55238476245050394)  H - record in [-7.51e-16, 3.33e-15]
+    f14_eta          max |H - record| 0  (row th0.5: H 0.99399999999999999 record 0.99399999999999999)  H - record in [0, 0]
+    f15_rt1          max |H - record| 7.11e-15  (row th0.5: H -17.999847208120784 record -17.999847208120777)  H - record in [-7.11e-15, 0]
+    f16_rt2          max |H - record| 3.55e-15  (row th0.5: H -18.855423159594491 record -18.855423159594487)  H - record in [-3.55e-15, 0]
+    f17_rt3          max |H - record| 1.78e-15  (row th0.625: H -13.744307581701623 record -13.744307581701621)  H - record in [-1.78e-15, 0]
+    f1_log10_f       max |H - record| 7.11e-15  (row th0.625: H -18.543417585680057 record -18.54341758568005)  H - record in [-7.11e-15, 0]
+    f20              max |H - record| 3.55e-15  (row th0.75: H -18.825484941702957 record -18.825484941702953)  H - record in [-3.55e-15, 3.55e-15]
+    f21_xa           max |H - record| 5.55e-17  (row th0.6875: H 0.44999999999999996 record 0.4499999999999999)  H - record in [-1.39e-17, 5.55e-17]
+    f2_log10_rho     max |H - record| 3.55e-15  (row th0.5: H -18.855423159594491 record -18.855423159594487)  H - record in [-3.55e-15, 0]
+    f3_by            max |H - record| 0  (row th0.5: H 1 record 1)
+    f4_eta0          max |H - record| 3.55e-15  (row th0.625: H -17.532419725197027 record -17.532419725197023)  H - record in [-3.55e-15, 0]
+    printed-row data {'row': 'th0.75', 'theta': 0.75, 'vartheta1': 0.001870858654694431, 'vartheta2': 0.01, 's_b': 0.0001, 'split': 0.999, 'x_z': 0.25, 'r': 0.001, 'mu': 3e-05, 'gap_rho_minus_f': 0.11681375308178588}
+ALL OK
+[cpu] rc 0 user 0.37 sys 0.01 cpu 0.38 s; maxrss 17 MB; VmHWM polled 17 MB; wall 3.0 s

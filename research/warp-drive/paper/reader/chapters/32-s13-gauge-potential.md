@@ -324,7 +324,7 @@ by |dg| and in the coordinate frame (dv, dr, dy^a), is iξf′(r_h)K, where
         ⎝ 0                 0                    c_vγ_H r_h Id_3 ⎠
 
 (iv) On g_(b_0), with t the static time and t_* := t − r, g⁻¹(dt_*, dt_*) = −(2m_0ρ² − m_0²ρ⁴)/(1 − m_0ρ²), which
-lies in ρ²C^∞; and g − ḡ = m_0ρ²dt² + m_0ρ²(1 − m_0ρ²)⁻¹dr² for ḡ := −dt² + dr² + r²g_𝕊, which is O(ρ²) in the frame
+lies in ρ²C^∞; and g − η = m_0ρ²dt² + m_0ρ²(1 − m_0ρ²)⁻¹dr² for η := −dt² + dr² + r²g_𝕊, which is O(ρ²) in the frame
 (dt, dr, r dx̂).
 
 *Proof.* (i) The first part is [[eq:iii-d-2-1]]. In the null splitting, dt_* = dx̄¹, dt̄ = ½(dx̄⁰ + dx̄¹),
@@ -353,7 +353,7 @@ g⁻¹(c_H, u) = c_v u_r + c_r u_v and ζ_ν = ξδ^r_ν. So the total is
 iξ((f′ + 2γ_H c_v)u_v, 2γ_H c_r u_v + (−f′ + 4γ_H c_v)u_r, 2γ_H c_v u_a), and dividing by f′(r_h) = 2/r_h gives K.
 
 (iv) g⁻¹(dt − dr, dt − dr) = g^tt + g^rr = −f⁻¹ + f = −(1 − f)(1 + f)/f with 1 − f = m_0ρ² and 1 + f = 2 − m_0ρ²;
-and g − ḡ = (1 − f)dt² + (f⁻¹ − 1)dr². ∎
+and g − η = (1 − f)dt² + (f⁻¹ − 1)dr². ∎
 
 At the incoming radial set R_(σ₀,in) of [[eq:i-a-4-6]], the threshold ϑ_in of [[eq:i-a-1-5]] is computed from the
 endomorphism p_in − (S + S^(∗h)) at ∂X; the following proposition gives its structure.
@@ -420,7 +420,7 @@ The subprincipal symbol at N*ℋ_b and β_0 depend continuously on b (the horizo
 smoothly on b, by (Dyn)), so the largest eigenvalue in the fixed inner product is continuous. ∎
 
 On Kerr, [Hin26, footnote 71] gives the threshold 3/2 for γ_(Υ,H) = 0 and a value close to 3/2 for small γ_(Υ,H). In
-dimension 4 + 1 it is the same at γ_(Υ,H) = 0, and for this c_(Υ,H) it is exactly 3/2 for every γ_(Υ,H).
+dimension 4 + 1, at b_0, it is the same at γ_(Υ,H) = 0, and for this c_(Υ,H) it is exactly 3/2 for every γ_(Υ,H).
 
 #### The trapped set {#sec:iii-d-5-2}
 
@@ -1022,8 +1022,9 @@ g = −f dv² + 2dv dr + r²g_𝕊 and |dg| = r³|dv dr dg_𝕊|, and t_* − v 
 *The spaces.* For σ ≠ 0, Im σ ≥ 0: 𝒳_σ, 𝒴_σ of [[eq:i-c-6-4]] (those of [[thm:i-a-7-2]] with the orders of
 [[thm:i-b-1-3]] (3)); at σ = 0: 𝒳_0, 𝒴_0 of [[eq:i-c-3-1]], with the Euclidean density, so that the b-weight of
 H̄_b^(s,α) is α + 2 ([[sec:i-c-1-2]]). By [[sec:iii-d-2]]–[[sec:iii-d-5]], [[sec:iii-d-7]] and (Dyn), every P̂_𝗉, 𝗉 in
-a compact neighbourhood 𝒦 of 𝗉_0 with e_Υ ≥ 0, satisfies (H1)–(H5) with ϑ_ℋ = 1 ([[lem:iii-d-5-1]]), (G) for every α
-with α + 2 ∈ (0, 2) ([[lem:iii-d-4-1]]: (0, 2) lies in the gap (0, ι^Υ_(s1,2)), which is (0, 2) when
+a compact neighbourhood 𝒦 of 𝗉_0 with e_Υ ≥ 0, satisfies (H1)–(H5) with ϑ_ℋ < 2, and ϑ_ℋ = 1 at b_0
+([[lem:iii-d-5-1]]), (G) for every α with α + 2 ∈ (0, 2) ([[lem:iii-d-4-1]]: (0, 2) lies in the gap
+(0, ι^Υ_(s1,2)), which is (0, 2) when
 e_Υγ_Υ² = 0), and (TF) ([[lem:iii-d-7-1]]), and has index 0 at σ ≠ 0 ([[thm:i-b-1-3]] (3) at high frequencies, as in
 [[prop:iii-d-6-1]], and the constancy of the index, [[thm:i-a-7-2]] (3), at bounded ones). We fix such an α and a
 constant s > 5/2; by [[thm:i-c-3-1]] (3)–(4) and [[thm:i-a-7-2]] (3), kernels, annihilators of ranges and
@@ -1241,8 +1242,9 @@ the leading part ρ²dt of W*. ∎
 **Proposition {#prop:iii-d1-4-1}** ([Hin26, Proposition 6.12] in dimension 4 + 1.) Assume (Dyn). There is ϵ_0 > 0
 such that for every γ_(Υ,H) ∈ (0, ϵ_0] there are ϵ_1 > 0 and a neighbourhood ℬ(γ_(Υ,H)) of b_0 such that, for
 b ∈ ℬ(γ_(Υ,H)), e_Υ ∈ [0, ϵ_1] and |γ_Υ| < ϵ_1, (□^Υ_b)^(σ) is invertible for every σ with Im σ ≥ 0: as a map
-𝒳_σ → 𝒴_σ when σ ≠ 0, and when σ = 0 as a map 𝒳_0 → 𝒴_0 for every s > 3/2 and every α with
-α + 2 ∈ (0, ι^Υ_(s1,2)). In particular (□^Υ_b)^(0) has trivial kernel on 𝒜^ϵ(X̄; E) for every ϵ > 0.
+𝒳_σ → 𝒴_σ when σ ≠ 0, and when σ = 0 as a map 𝒳_0 → 𝒴_0 for every s > ½ + ϑ_ℋ, ϑ_ℋ the threshold quantity
+of (□^Υ_b)^(·) (1 at b_0, [[lem:iii-d-5-1]]), and every α with α + 2 ∈ (0, ι^Υ_(s1,2)). In particular
+(□^Υ_b)^(0) has trivial kernel on 𝒜^ϵ(X̄; E) for every ϵ > 0.
 
 *Proof. Step 1: the horizon modification alone, at b_0.* For γ ∈ [0, 1] let 𝗉_γ := (b_0, 0, 0, γ) and
 P̂_γ := P̂_(𝗉_γ), so
@@ -1313,7 +1315,7 @@ for |σ| ≥ C_0 and all 𝗉 in 𝒦. (iii) *The compact middle.* On {c_0(γ) �
 is invertible at each point, and invertibility is open in (σ, 𝗉) ([[thm:i-a-8-1]], as in the proof of
 [[prop:iii-d-6-3]]); finitely many neighbourhoods cover it, giving N_2. On N_1 ∩ N_2 ∩ 𝒦, which contains
 ℬ(γ) × [0, ϵ_1] × (−ϵ_1, ϵ_1) × {γ} for some neighbourhood ℬ(γ) and some ϵ_1 > 0, invertibility holds for every σ. At
-σ = 0 it holds for one pair (s, α), hence for all s > 3/2 and all α with α + 2 in the gap (0, ι^Υ_(s1,2))
+σ = 0 it holds for one pair (s, α), hence for all s > ½ + ϑ_ℋ and all α with α + 2 in the gap (0, ι^Υ_(s1,2))
 ([[thm:i-c-3-1]] (4)); for σ ≠ 0 the kernel and the annihilator of the range do not depend on the admissible orders
 ([[thm:i-a-7-2]] (3)).
 
@@ -1330,13 +1332,13 @@ That needs 𝒜^α ⊂ 𝒳_σ for suitable admissible orders, which [[thm:i-a-7
 
 **Lemma {#lem:iii-d1-5-1}** ([Hin26, Lemma 6.13] in dimension 4 + 1.) Assume (Dyn), and let E_Υ and b be as in
 [[prop:iii-d1-4-1]]. Use an unweighted b-density near ∂X to define L², so that H̄_b^(s,α) here is the space
-H̄_b^(s,α−2) of [[ch:s03]]. (1) For s > 3/2 and α ∈ (0, ι^Υ_(s1,2)),
+H̄_b^(s,α−2) of [[ch:s03]]. (1) For s > ½ + ϑ_ℋ (as in [[prop:iii-d1-4-1]]) and α ∈ (0, ι^Υ_(s1,2)),
 (□^Υ_b)^(0): {u ∈ H̄_b^(s,α) : (□^Υ_b)^(0)u ∈ H̄_b^(s−1,α+2)} → H̄_b^(s−1,α+2) is invertible. (2) If
 f_1 ∈ 𝒜^(2+ℰ)(X̄; E) for an index set ℰ with min Re ℰ > 0, then (□^Υ_b)^(0)⁻¹f_1 ∈ 𝒜^(ℰ′)(X̄; E) for an index set
 ℰ′ with min Re ℰ′ > 0.
 
 *Proof.* (1) With α′ := α − 2, the map is 𝒳_0 → 𝒴_0 of [[eq:i-c-3-1]] with the weight α′, α′ + 2 = α in the gap;
-this is [[prop:iii-d1-4-1]] at σ = 0. The threshold is 3/2 for every γ_(Υ,H) ([[lem:iii-d-5-1]]).
+this is [[prop:iii-d1-4-1]] at σ = 0. At b_0 the threshold is 3/2 for every γ_(Υ,H) ([[lem:iii-d-5-1]]).
 
 (2) Fix α ∈ (0, min(min Re ℰ, ι^Υ_(s1,2))). Then f_1 ∈ H̄_b^(s−1,α+2) for every s (in b-densities
 ρ^(2+z) ∈ H_b^(∞,α+2) near ∂X when Re z > α, and f_1 is smooth up to ∂_♯X). Let u_s be the inverse image given by
@@ -1346,9 +1348,9 @@ u_(s′) = u_s =: u, and u ∈ ⋂_s H̄_b^(s,α): smooth up to ∂_♯X, and of
 χ_1Au = χ_1ρ⁻²f_1 ∈ 𝒜^ℰ ⊂ H_b^(∞,(ℰ,β)) for every β, χ_1 a cut-off near ∂X. [[lem:iii-a-1-4]] then gives
 χ̃_1u ∈ H_b^(∞,(ℰ_β,β)) for every β ∉ Re spec_b(A), where the index set built there from E(α) (the boundary spectrum
 with Re ι > α), ℰ and their shifts by ℕ_0 does not depend on β; call it ℰ′. So u ∈ 𝒜^(ℰ′), and
-min Re ℰ′ ≥ min(α, min Re ℰ) > 0. [[lem:iii-a-1-4]] is stated for scalar operators; its proof uses A only through the
-meromorphy of N(A, ι)⁻¹ with bounds on vertical strips, which hold for the matrix-valued indicial family
-[[eq:i-c-1-3]] by [[lem:i-c-2-4]]; so it applies verbatim on E. The same holds for [[lem:iii-a-1-5]]. ∎
+min Re ℰ′ ≥ min(α, min Re ℰ) > 0. [[lem:iii-a-1-4]] is stated for ℂ^(N_E)-valued b-operators
+([[sec:iii-a-1-1]]), and A is elliptic in that sense, its principal symbol near ∂X being a scalar one times the
+identity; so it applies on E, and so does [[lem:iii-a-1-5]]. ∎
 
 ### Zero energy states from the symmetries of Minkowski space {#sec:iii-d2-1}
 
@@ -1370,7 +1372,7 @@ when e_Υγ_Υ² = 0, so here the modification at infinity is used with e_Υ > 0
 and write □^Υ_b := □^Υ_(g_b,E_Υ). We take c_Υ and c_(Υ,H) invariant under the rotations of x
 (c_Υ = ζ_∞(|x|)|x|⁻¹dt with ζ_∞ = 1 for large |x|, and c_(Υ,H) = −½χ(|x|)d|x|), which [[def:iii-b-6-1]] and
 [[sec:iii-d1-1]] allow. By [[prop:iii-d1-4-1]] and [[lem:iii-d1-5-1]], (□^Υ_b)^(0) is invertible on the b-spaces with
-an unweighted b-density, for every s > 3/2 and every weight in the gap (0, ι^Υ_(s1,2)), and maps 𝒜^(2+ℰ),
+an unweighted b-density, for every s > ½ + ϑ_ℋ and every weight in the gap (0, ι^Υ_(s1,2)), and maps 𝒜^(2+ℰ),
 min Re ℰ > 0, into polyhomogeneous spaces. *All b-spaces from here on use an unweighted b-density near ∂X*, as
 [Hin26, Section 6.5] does.
 
@@ -1498,7 +1500,7 @@ t_*h_(b,s1)(S) + h̆¹_(b,s1)(S) and h_(b,v1)(V) lie in the kernels of D_(g_b)Ri
 
 (3) (*Killing rotations*, [Hin26, Remark 6.17].) If R_V is a Killing field of g_b, then
 ω^(−1)_(b,v1)(V) = g_b(R_V, ·) and h_(b,v1)(V) = 0. At b = (m, 0) this holds for every V ∈ 𝒱_1: six independent
-rotations, where Kerr has three.
+rotations, where Schwarzschild has three.
 
 *Proof.* Throughout, P_b := (□^Υ_b)^(0), and we use two facts. (F1) *If f_1 ∈ 𝒜^(2+ℱ) is smooth on X̄, ℱ an index set
 with min Re ℱ = k ∈ {1, 2} and (k, 0) its only element with real part below k + ε_Υ, then
@@ -1553,11 +1555,12 @@ by S. For general b, by [[eq:iii-d2-2-2]], f_b − f_(b_S) = (P_b − P_(b_S))ω
 α ∈ (2, ι^Υ_(s1,2))). Then, term by term in [[eq:iii-d2-3-5]],
 f̆_b − f̆_(b_S) ∈ ρ⁴C^∞ + H̄_b^(∞,α+1) + 𝒜^((6,0)∪(6+ℰ_ind)) by [[lem:iii-d2-2-1]] (the commutator bound and
 R_b − R_(b_S) ∈ ρ⁵ Diff_b²), and ω̆′_b − ω̆′_(b_S) = −P_b⁻¹((f̆_b − f̆_(b_S)) + (P_b − P_(b_S))ω̆′_(b_S)) lies in
-H̄_b^(∞,α″) for every α″ < 2 ([[lem:iii-d1-5-1]]), so that (δ*_(g_b))^(0) of it is O(ρ^(α″+1)), α″ ∈ (1, 2). So, in
+H̄_b^(∞,α−1) ([[lem:iii-d1-5-1]]; α − 1 ∈ (1, 2) lies in the gap), so that (δ*_(g_b))^(0) of it is O(ρ^α).
+So, in
 the formula for h̆¹, the differences dt_* ⊗_s (ω′_b − ω′_(b_S)),
 ((δ*_(g_b))^(0) − (δ*_(g_m))^(0))ω̆̄¹_s1 ∈ ρ³C^∞, (δ*_(g_b))^(0)(ω̆′_b − ω̆′_(b_S)) and
-((δ*_(g_b))^(0) − (δ*_(g_m))^(0))ω̆′_(b_S) ∈ ρ⁵C^∞ are all O(ρ^(2+ϵ)) for some ϵ > 0, and h̆¹_b and h̆¹_(b_S) have the
-same ρ² term.
+((δ*_(g_b))^(0) − (δ*_(g_m))^(0))ω̆′_(b_S) ∈ 𝒜^((5,0)∪(5+ℰ_ind)) are all O(ρ^(2+ϵ)) for some ϵ > 0, and h̆¹_b and
+h̆¹_(b_S) have the same ρ² term.
 
 *Rotations.* g_m(R_V, ·) = V, since g_m = η + m|x|⁻²(dt − d|x|)² ([[eq:iii-b-3-4]]) and R_V t = R_V|x| = 0; and R_V is
 Killing for the spherically symmetric g_m, so δ*_(g_m)V = 0. By [[eq:iii-d2-2-1]],
@@ -2063,8 +2066,8 @@ and so commutes with the rotations; its indicial family N(A, ι) preserves the t
 exactly off the type τ roots ((E3) of [[sec:iii-a-1-1]], with Π the projection onto the types of f_(m_*)). So w := N(A,
 m_*)⁻¹f_(m_*) is defined, smooth on 𝕊³, of the types of f_(m_*). With χ_∂ the cut-off of [[ch:s03]], u_0 := χ_∂ρ^(m_*)w
 has P_bu_0 = χ_∂ρ^(m_*+2)f_(m_*) + ρ²(A − N(A))(χ_∂ρ^(m_*)w) + (smooth, compactly supported), and A − N(A) ∈ ρ Diff_b²,
-so f_2 := f_1 − P_bu_0 has ρ⁻²f_2 ∈ 𝒜^(ℱ_1) with ℱ_1 ⊂ {Re ≥ m_* + ε_Υ}. [[lem:iii-a-1-5]] (formal solutions; on the
-bundle, by the argument given for [[lem:iii-a-1-4]] in the proof of [[lem:iii-d1-5-1]]) with β = 3 gives u_1 ∈ 𝒜^(ℰ_1)
+so f_2 := f_1 − P_bu_0 has ρ⁻²f_2 ∈ 𝒜^(ℱ_1) with ℱ_1 ⊂ {Re ≥ m_* + ε_Υ}. [[lem:iii-a-1-5]] (formal solutions, for
+ℂ^(N_E)-valued b-operators, [[sec:iii-a-1-1]]) with β = 3 gives u_1 ∈ 𝒜^(ℰ_1)
 near ∂X, ℰ_1 ⊂ {Re ≥ m_* + ε_Υ} (its exponents are those of ℱ_1 plus ℕ_0, with logarithms where they meet roots), such
 that f_3 := f_2 − P_b(χ_∂u_1) is smooth on X̄ with ρ⁻²f_3 ∈ 𝒜^𝒢, 𝒢 ⊂ {Re ≥ 3}. Finally u_2 := P_b⁻¹f_3
 ([[lem:iii-d1-5-1]]): u_2 ∈ ⋂_s H̄_b^(s,α) for every α < ι^Υ_(s1,2), and [[lem:iii-a-1-4]] with α just below

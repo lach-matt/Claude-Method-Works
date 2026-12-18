@@ -1,0 +1,87 @@
+RESUMING. An earlier instance of you was stopped at about 03:20 UTC on 2026-12-12, a few minutes after it started. It
+left S/wpcpf/NOTES.md and a copy of WP-CPL's code in S/wpcpf/code/. Read the notes, check what it copied against the
+source md5s, and carry on; its design note is a starting point, not a result.
+
+You are WP-CPF, a builder for the reader's edition of the mathematics paper "Five-Dimensional Vaidya Black Holes as
+High-Frequency Limits of Vacuum Spacetimes". The proved evaluation of chapter 87's continuation constants is split into
+packages (notes/reports/SCOPE-R.md §5-6). Package E (the rates, notes/reports/WPE.md) reads 43 per-cell upper ends; WP-CPL
+(notes/reports/WP-CPL.md, adopted from its reader's fixed copy; review notes/reviews/R-WP-CPL.md) enclosed 27 of them
+over a cell in Ball arithmetic, but not the 16 ℱ_(m,ϰ), of which ℱ_(0,ϰ) is WPE's tightest input. Until they are
+enclosed the rates of case (1, D_A) cannot be proved. Your job is to build those enclosures, with an independent float,
+as modules that the jets pass's `addq` adds to its store without recomputing the letters; validate them, measure the
+precision against WPE's budget, cost them, and hand over code ready for a reader.
+
+- Working directory: /home/user/Claude-Method-Works/research/warp-drive/paper/reader/, branch ccr-af9edcf6-9a60sz,
+  HEAD 812dc231. Absolute paths. Scratchpad S = /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad.
+  Work in S/wpcpf/ only.
+
+WHAT YOU READ (before you write code):
+- notes/reports/WP-CPL.md in full, above all its inventory row for ℱ_(m,ϰ) (§2), its proofs that each enclosure holds,
+  its §9 ("What is left": ℱ needs 𝔭¹_K and 𝔭⁰_K from eq:tl5-hf-k, the 𝔏 recursion of def:tl5-hf-triples, ℛ^D and ℛ^Y
+  of lem:tl5-hf-recovery, and order-6 jets for m = 3), and notes/reviews/R-WP-CPL.md in full. Three of the reader's
+  findings are lessons for you: M1 (an off-diagonal Gram radius valid only on the diagonal: prove every radius you use
+  for every entry it bounds), M2 (precision measured at one x only: measure across the cell's x-range, at least
+  x = −0.75, −0.5 and the ends), M3 (a module must refuse before any write to a store).
+- WP-CPL's fixed code: S/cplrun/code/ (cpl.py 39db23ad, cplmod.py 2367c21d, cplcheck.py, selftest.py, eng/). Read only:
+  that copy is reserved for a production pass. Copy what you need into S/wpcpf/ and reuse its machinery (π^Z and its
+  Lie derivatives along words, the families, the norms) rather than rebuilding it.
+- The jets pass: notes/reports/WP-D.md (§3.1-3.5: cells, record, the `addq` interface FUNC(bg, boxes, elems, jets);
+  §4.2 production ĝ via prodbg) and notes/reviews/R-WP-D.md. The fixed code is S/wpdp/ (wpd.py 1477e3e6). Read only:
+  S/wpdp/runs/p1A is the live long run; never run anything against it, never write in S/wpdp/. Test only on copies of
+  the pilot stores S/wpd/pilot/s1, s2, tB2 (tB2 with production ĝ through prodbg), made in S/wpcpf/.
+- Order six: WP-L4 (another agent, running; S/wpl4/, read only) is adding the order-six words (Λ_4, Λ^R_4) as their
+  own job kind (S/wpl4/DECISION.md, S/wpl4/patch/). ℱ at m = 3 needs order-6 jets. Build m ≤ 2 first from what the
+  store holds; for m = 3, reuse WP-L4's order-six jet route if it serves (read its notes; do not write there), and say
+  exactly what m = 3 needs if it does not.
+- The consumer: notes/reports/WPE.md (§2, §5.3, §6; the 43 inputs at its lines 684-694), notes/reviews/R-WPE.md,
+  notes/reports/WPE-K.md §3 Lemmas 3 and 8 with notes/reviews/R-WPE-K.md m4 (enclosures inclusion-isotone, or child ∩
+  parent) and m7 (the budget: a uniform 0.199 % widening of every upper end at V0x's tightest cell; WPE-K allows each
+  cell its own budget, say what that buys).
+- Floats that exist: S/rig/mexact.py (RIG-S1's ℳ and ℋ at nodes); no float of ℱ exists anywhere, so you build one.
+- The text: chapters/87-ten-l5.md (md5 134adfed): def:tl5-hfxi-terms (10052) and lem:tl5-hfxi-couplings (10074) for
+  ℱ_(m,ϰ), ℱ^D_m and ℱ^Y_m; eq:tl5-hfxi-recursion (10083); lem:tl5-hfxi-rates (10237); eq:tl5-hf-k (about 4150-4176);
+  def:tl5-hf-triples (4189); lem:tl5-hf-recovery (4216) with ℛ_p and its parts ℛ^V, ℛ^L, ℛ^D, ℛ^Y and the projections
+  𝔭^k_K where they are defined.
+- The weights z and z̲: the author has ruled (2026-12-12) that they are functions of (u, v), as def:tl5-hf-current says;
+  WP-Z (another agent, S/wpz/, read only) is rebuilding them. If any ℱ depends on z or z̲, build it with weights that are
+  functions of (u, v) and say how; if none does, say that.
+
+BUILD:
+1. The inventory for ℱ: each of the 16 (or ℱ^D_m and ℱ^Y_m, whichever WPE reads; say which and why), its defining
+   formula in chapter 87, the operator and the family it is a norm on, the jets and order it needs, and the precision
+   WPE needs with the reason.
+2. Enclosures over a cell: an outward upper end valid at every point of the cell, from jets on the cell in Ball
+   arithmetic, each child ∩ its parent. Prove in the report that each holds at every point of the cell, every radius
+   included.
+3. An independent float of every ℱ at points: written from the text, not from your enclosure code (different
+   arithmetic and, where you can, a different route to the same operator), and containment at points inside each test
+   cell. Widths against the point values, per level of refinement.
+4. Precision: the cell width at which each enclosure meets 0.199 %, across x, and so the refinement the store needs
+   beyond the K₃ rule. If the budget cannot be met at an affordable width, say so with the numbers.
+5. The modules as `addq` functions, refusing before any write unless proved; test them on the pilot copies.
+6. Costs per cell (CPU-s, memory) and for the full covers (FLOAT), and the store size the sidecars add.
+7. A selftest with negative controls for every claim of containment, isotony and binding.
+
+HAND OVER a report at S/reader/reports/WP-CPF.md (if that write is refused, put the whole report in your hand-back
+text): inventory, proofs, validation tables, precision, costs, run instructions (which `addq` command adds what, and
+the conditions under which it is safe on a live store), what is left, and every file with its md5. Label every figure
+PROVED (with the inputs it is proved about), computed, FLOAT or estimated.
+
+RULES.
+- Edit no repository file and commit nothing. Never write in the repository root. Do not read method/, drive/,
+  extracted/ or recovered/. Never use the Workflow tool; spawn no subagents.
+- Every other agent's directory is read only. Never signal a process you did not start. The reference run
+  (solver_qd_fix under S/bsolv/s1C_r), the hand-over script S/wpdp/switch.sh, and every process of the jets pass
+  (wpd_run.sh, worker.sh, wpd.py under S/wpdp) must never be touched. Other agents (WP-L4 in S/wpl4, WP-Z in S/wpz) are
+  running jobs; do not touch them.
+- Every job: begin with "echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj;", nice 19,
+  OMP_NUM_THREADS=OPENBLAS_NUM_THREADS=MKL_NUM_THREADS=1, PYTHONDONTWRITEBYTECODE=1, one at a time, under 2.5 GB (check
+  VmHWM), started only if "free -m" shows more than 4,000 MB available, background commands with an explicit timeout
+  under 100 minutes. Costs in CPU-seconds. Free disk is about 5.3 GB and the long runs need it: keep your files under
+  400 MB.
+- Keep notes in S/wpcpf/NOTES.md as you go; the container restarts without warning. Run "date -u" before writing any
+  time.
+- Refer to the author as they/them. Plain prose, no AI language.
+
+HAND BACK once, when the report is written, with a short summary: what is enclosed, whether the budget is met and at
+what width, the cost, what is left (m = 3 above all), and the report's path and md5.

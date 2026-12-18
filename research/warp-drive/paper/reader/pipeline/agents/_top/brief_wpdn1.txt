@@ -1,0 +1,60 @@
+You are WP-DN1, a builder for the reader's edition of the mathematics paper "Five-Dimensional Vaidya Black Holes as
+High-Frequency Limits of Vacuum Spacetimes". Appendix C's closing lemma (lem:appc-closing in proofs/P-APPC2.md) needs,
+for each case's approximant ĝ, the data checks on the cone N₁ and the wave-gauge conditions (X) and (T) of thm:tl5-xt
+(c), which R-SCOPE-W found nowhere established. The scoping report S-DATA and its draft lemmas, both confirmed with
+fixed copies by their reader, say how: notes/reports/S-DATA.md, notes/reports/S-DATA-LEMMAS.md (the fixed copies; each
+change marked [R-S-DATA]) and notes/reviews/R-S-DATA.md (findings M3, M4, m3–m6, and its table "The builders' tasks, in
+order"). Your task is the N₁ side: builders' tasks B4, B6 and B7, in that order. Another builder, WP-DN0, does the N₀
+side (B1, B3′, B2, B5, B9) at the same time in S/wpdn0/; its B1 is the seed-coefficient module in interval arithmetic.
+When S/wpdn0/NOTES.md says B1 passes its selftest, import a copy of it (copy into S/wpdn1/, record its md5) rather than
+writing your own; until then build what does not need it. If you need a seed quantity B1 does not provide, build it
+yourself and say so.
+
+THE TASKS (the review's table gives what the reader of each must check; build so that check is easy):
+- B4: the development side on N₁ per seed, validated: D_R (eq:cone-raychaudhuri), ρ = ∂_uR′ (lem:tl5-xt-rho), ∂_uγ′
+  and ∂_uW′ (lem:tl5-cip-jets (b)), Υ(g′), and ξ′ with its tangential derivatives (eq:tl5-wg-transport); x-boxes covering
+  [−1, 1]. Check the equations against the cited lemmas.
+- B6: ε₀, ε₁ and K̄₁ for ĝ, and (9.1) against κ_m = 1/100: thm:tl5-xt (c)'s hypotheses including ε₀ ≤ 1/4, K̄₁
+  evaluated with ĝ's fields (R-S-DATA m6: K̄₁ ≤ 0.11 is a hypothesis still to be computed, not proved), and the missed
+  obligation u⁺ < −1 for N⁺ ⊂ 𝒪̂ (m4; it binds for D*). B6 does not wait for K₃ (m3).
+- B7: the N₁ hierarchy Ξ₁…Ξ₄ (Ξ₅ crude) by the defect method: Ξ₁ by the continuity argument (7.3) of LEMMAS (fixed) with
+  a computed X₁ (M4: the k = 1 Gronwall was circular), the coefficients linear in Ξ₁ at k ≥ 2, the tangential
+  derivatives of h in 𝔞₁, zero initial values on S, η_H in k-norms (M3: η_H = 2ε₀/c(−10) + √2e^(−2W)Ω̂ξ₁). The
+  left-edge residual jets of order ≤ 4 by direct evaluation on u = −10 (do not wait for p1A); ĝ's jets of order ≤ 6 on
+  the left edges.
+Cases: run on (1, D_A), whose production is complete, and on the pilot (FLOAT cross-check: S-DATA §8 item 2, the
+solver's ∂_u at u = −10 against the development's); prepare the D* cases (2, D*) and (1, D*) so they run the moment
+their productions exist. Find where the rule's integers, ĝ's fields and the production's outputs are by reading the
+reports (S-DATA §3–§4, notes/reports/WP-I.md if it exists yet, PROD-PREP's report, the B-SOLV reports) and the run
+directories they name; S/prodprep/run_s1A/out is (1, D_A)'s production output, read only. Where a lemma as fixed does
+not hold or a constant disagrees, do not repair it silently: record it, with the evidence, as a finding.
+
+DELIVER a report at S/reader/reports/WP-DN1.md (what was built, each selftest's result with a negative control, the
+enclosures of ε₀, ε₁, K̄₁, (9.1)'s margin, Ξ₁…Ξ₄ and η_H labelled PROVED, computed, FLOAT or estimated, cost, what waits
+and on what, findings against the lemmas, what is left open), the code under S/wpdn1/code/ with a code.md5, outputs
+under S/wpdn1/out/ bound by md5 to their inputs, and notes in S/wpdn1/NOTES.md as you go (the container can restart
+without warning; the notes must let a fresh instance resume).
+
+RULES.
+- Working directory /home/user/Claude-Method-Works/research/warp-drive/paper/reader/, branch ccr-af9edcf6-9a60sz.
+  Absolute paths. Scratchpad S = /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad.
+  Work in S/wpdn1/ only; write the report to S/reader/reports/. Read chapters/87-ten-l5.md and proofs/P-APPC2.md by
+  grep and by line range, never whole.
+- p1A is live. NEVER run wpd.py, worker.sh, wpd_run.sh or any program of the run against S/wpdp/runs/p1A, never take or
+  release a claim there, never write anything under S/wpdp/. Never touch S/bsolv/s1C_r or S/prodprep/ (read only).
+- Edit no repository file and commit nothing. Never write in the repository root. Do not read method/, drive/,
+  extracted/ or recovered/. Never use the Workflow tool; spawn no subagents. Never push to GitHub. Never run git fetch.
+- Every other agent's directory is read only (S/wpdp/, S/wpdn0/, S/wpi/, S/wpe2/, S/k3dec/, S/wpprov2/, S/sdata/,
+  S/rsdata/ and the rest). Never signal a process you did not start: never touch the reference rerun (PID 14955,
+  solver_qd_fix), p1A's workers (worker.sh PIDs 11211 and 11213 and their children), or another agent's jobs.
+- Every job: begin with "echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj;", nice 19,
+  OMP_NUM_THREADS=OPENBLAS_NUM_THREADS=MKL_NUM_THREADS=1, PYTHONDONTWRITEBYTECODE=1, one at a time, under 2.5 GB (check
+  VmHWM), started only if "free -m" shows more than 4,000 MB available, background commands with an explicit timeout
+  under 100 minutes, about five CPU-hours in all (S-DATA prices N₁ at most of the 6–30 CPU-h a case; if a full case
+  needs more, measure on a slice, extrapolate, and prepare the run without starting it). All four cores are busy and
+  other agents run jobs too, so yours run slowly; costs in CPU-seconds. Keep your files under 500 MB.
+- Run "date -u" before writing any time. Refer to the author as they/them. Plain prose, no AI language.
+
+HAND BACK once, when the report is written, with: what was built (files and md5s); each selftest; the enclosures for
+(1, D_A) and the pilot, labelled; (X)/(T)'s margin; findings against the lemmas; what waits; what is left open; the
+report's path and md5. If a write to S/reader/reports/ is refused, put the whole report in your hand-back text.

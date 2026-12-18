@@ -300,7 +300,7 @@ r^(−3) determined by G_3 alone: −(3μ'/2) dv dv from Ric(g0), plus the terms
 (E_(3/2) E_2, or Γ[g0] times E_2). So [[eq:bondi-half]] holds at q = 3, and [[lem:bondi-half-order]] gives
 u = r^(−3/2) G_3 + r^(−2) G_4 + u_4 with every derivative of u_4 in E_(5/2).
 
-*The ℓ-gains at J = 3, by induction on m.* The case m = 1 needs no hypothesis: ℓu_4 is in E_3, hence
+*The ℓ-gains at J = 3, by induction on m.* The case m = 1 needs no hypothesis: ℓu_4 is in E_(7/2), hence
 ℓu_1 = ℓ(r^(−2) G_4) + ℓu_4 is in E_3 and ℓ(g_λ − g0) = ℓ(r^(−3/2) G_3) + ℓu_1 is in E_(5/2), with all derivatives.
 Suppose ℓ^j u_4 is in E_(5/2+j) for j < m. Then ℓ^j (g_λ − g0) is in E_(3/2+j) for j < m, and ℓ^j S̃ is in E_(7/2+j):
 S̃ = F_1 − r^(−3) S_3 is a polynomial in g0, g_λ⁻¹, u, ∂u and ∂²u each of whose terms either is explicit (the terms in
@@ -351,8 +351,8 @@ of the metric induced on {v_B, r_B = const} in the coordinates (ϑ_B, φ1, φ2).
 T² × Z2 × Z2 and equal (v, ϑ, r) for v ≤ v_start. With u expanded to order J by [[eq:bondi-expansion]], they have
 expansions in ς with coefficients smooth in (v, ϑ) and vanishing for v ≤ v_start,
 
-    ů = Σ_{k=2}^{J−2} ς^k ů_k + E_((J−1)/2),     ν = Σ_{k=4}^{J−2} ς^k ν_k + E_((J−1)/2),
-    ρ = Σ_{k=4}^{J−2} ς^k ρ_k + E_((J−1)/2),                                                       {#eq:bondi-shifts}
+    ů = Σ_{k=2}^{J−2} ς^k ů_k + E_((J−1)/2),     ν = Σ_{k=4}^{J} ς^k ν_k + E_((J+1)/2),
+    ρ = Σ_{k=4}^{J} ς^k ρ_k + E_((J+1)/2),                                                         {#eq:bondi-shifts}
 
 whose first coefficients are
 
@@ -448,8 +448,10 @@ transport L_B ϑ_B = 0 reads
     2 ℓ ν = −2 ε(dϑ) − 2 g_λ⁻¹(dů, dϑ) − 2 (ε + g_λ⁻¹ dů)(dν),
 
 where ε(dϑ) = −r^(−2) u(∂_ϑ, ℓ) + E_4 = −r⁻¹ u(e_ϑ, ℓ) + E_4 is in E_3 (e_ϑ := r⁻¹ ∂_ϑ) and
-g_λ⁻¹(dů, dϑ) = r^(−2) ∂_ϑ ů + E_4 is in E_3. So ν expands as in [[eq:bondi-shifts]], the ς^(k+2) coefficient of the
-equation being −k ν_k plus known terms. In terms of the coefficients, −2 ε(dϑ) = 2 Σ_k E_k ς^(k+2) + O(ς⁸),
+g_λ⁻¹(dů, dϑ) = r^(−2) ∂_ϑ ů + E_4 is in E_3. Both are expanded to order ς^(J+2) with remainders in E_((J+3)/2),
+since u is expanded to order ς^J and ů to order ς^(J−2). So ν expands as in [[eq:bondi-shifts]], to order ς^J with
+remainder E_((J+1)/2), the ς^(k+2) coefficient of the equation being −k ν_k plus known terms. In terms of the
+coefficients, −2 ε(dϑ) = 2 Σ_k E_k ς^(k+2) + O(ς⁸),
 −2 g_λ⁻¹(dů, dϑ) = −2 ∂_ϑ ů_2 ς⁶ + O(ς⁷), and the last term is O(ς⁸), since ν = O(ς⁴), ε = O(ς⁴) and dů = O(ς²). As
 E_k = 0 for k ≤ 3 and ů_1 = 0, the coefficients ν_1, ν_2, ν_3 vanish, and at ς⁶, −4 ν_4 = 2 E_4 − 2 ∂_ϑ ů_2 =
 2 E_4 + ∂_ϑ C_4: the value in [[eq:bondi-first]].
@@ -484,7 +486,8 @@ sin²ϑ = sin²ϑ_B (1 − 2 ν_4 cot ϑ_B ς⁴ + O(ς⁵)); the shifts of the 
 
 because div f = ∂_ϑ f + (cot ϑ − tan ϑ) f. With r_B⁶ = r⁶ (1 + 6 ρ_4 ς⁴ + …) the areal condition gives ρ_k = 0 for k ≤ 3
 and 6 ρ_4 = F_4 + G_4 + H_4 − 2 div(ν_4): ρ starts at ς⁴ with the value in [[eq:bondi-first]], the trace of G_4 on the
-sphere plus the Jacobian of the angular shift. The remainder of ρ is algebraic in those of (i)–(ii) and of u.
+sphere plus the Jacobian of the angular shift. The remainder of ρ is algebraic in those of ν and u, which are in
+E_((J+1)/2), and in that of ů multiplied by O(ς³); so ρ expands to order ς^J with remainder E_((J+1)/2).
 
 *(iv) The invariance and the Bondi functions.* The invariance and the values for v ≤ v_start are inherited from the
 construction. The covariant components of [[eq:bondi-form]] in (v_B, r_B, ϑ_B) are g_vv = −e^(2β) W + r_B² S U²,
@@ -492,8 +495,9 @@ g_vr = e^(2β), g_(vϑ) = −r_B² S U, g_(ϑϑ) = r_B² S and g_rr = g_(rϑ) = 
 components gives the identity; so the formulae for β, W, U, S, P1, P2 are the inversion of the (v_B, r_B, ϑ_B) block
 of [[eq:bondi-form]]. To re-express them in (v_B, ϑ_B, ς_B), a coefficient f(v, ϑ) = f(v_B − ů, ϑ_B − ν) is expanded by
 Taylor's formula, ů = O(ς²) and ν = O(ς⁴) shifting the coefficients by two and four half-orders, and
-ς = ς_B (1 + ρ)^(1/2) by four. The expansion to order ς_B^(J−2) with remainders o(ς_B^(J−2)) follows, and the
-r_B-gains of the remainders follow from the ℓ-gains of the ingredients (∂_(r_B) is a combination of ℓ and of E_2
+ς = ς_B (1 + ρ)^(1/2) by four. The expansion to order ς_B^(J−2) with remainders o(ς_B^(J−2)) follows; for W it uses
+the expansion of ρ to order ς^J, since g^{r_B r_B} contains the dv-part r ∂_v ρ of dr_B paired with g_λ^{rv} = 1 + E_2.
+The r_B-gains of the remainders follow from the ℓ-gains of the ingredients (∂_(r_B) is a combination of ℓ and of E_2
 multiples of ∂_v and ∂_ϑ). The (v_B, ϑ_B)-derivatives of the remainders stay o(ς_B^(J−2)), since the remainders lie in
 the classes E_p with all their derivatives, and ∂_(v_B) and ∂_(ϑ_B) are combinations of ∂_v, ∂_ϑ and ℓ with
 coefficients bounded with all their derivatives.
@@ -823,12 +827,12 @@ v ≥ v_end, M(v, ϑ_B) = μ(v_end) + (2/9) λ² A² ∫ env'² + O(λ³) unifor
 p(v) := sin⁴(π(v − ½)/3) on [½, 7/2], extended by zero, in place of the envelope. It is C³ and not C⁴ at v = ½ and
 v = 7/2, where its fourth derivative jumps by 8π⁴/27, so it is not an envelope of [[sec:waves]], and neither
 [[thm:bondi-law]] nor [[rem:bondi-after-shell]] is claimed for it. The coefficient of [[rem:bondi-after-shell]]
-evaluated on it is (2/9) ∫ p'² = 5π²/108 = 0.45693…, since the substitution ξ = π(v − ½)/3 gives
+evaluated on it is (2/9) ∫ p'² = 5π²/108 = 0.456926…, since the substitution ξ = π(v − ½)/3 gives
 ∫ p'² = (16π/3) ∫_0^π sin⁶ξ cos²ξ dξ = (16π/3)(5π/16 − 35π/128) = 5π²/24. In a numerical integration of the vacuum
 equations in the form [[eq:bondi-form]] from the free data [[eq:bondi-p]], with p in place of env, A = 1 and
 the angle sampled at Chebyshev–Lobatto nodes in cos 2ϑ_B, the offset of the node-averaged aspect from μ after the shell,
 divided by λ², was observed to be 0.4589, 0.4577, 0.4568 at λ = 0.05, 0.025, 0.0125 (μ0 = 100 l5²) and 0.4578, 0.4569 at
-λ = 0.025, 0.0125 (μ0 = 1000 l5²), against 5π²/108 = 0.45693…, within 0.05 % at λ = 0.0125. A run at
+λ = 0.025, 0.0125 (μ0 = 1000 l5²), against 5π²/108 = 0.456926…, within 0.05 % at λ = 0.0125. A run at
 λ = 0.00625 (μ0 = 100 l5²), on the grid of the run at λ = 0.0125, which is too coarse for that wavelength, gave 0.4535.
 The values at 1000 l5² reproduce those at 100 l5² to about 10⁻⁴ and are not an independent check. No proof uses this
 observation.

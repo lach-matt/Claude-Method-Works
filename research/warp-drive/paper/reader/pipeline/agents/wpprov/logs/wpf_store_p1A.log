@@ -1,0 +1,27 @@
+start 2026-12-12T20:37:54Z avail 11766MB: env WPPROV_STORE=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov/p1Acopy WPPROV_CASE=1A WPPROV_TRACE=60 WPPROV_ACCT=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov/out/wpf_store_p1A_acct.json python3 wpfrun.py 1 A
+case (1, A) mu 1e-05: s1 (leaf) 0.000116365 (evaluator HMAX 0.000749989, PORT-B stand-in 7.49989e-05), x^psi 0.000660442, x^psi_q 0.0115641; h = 2e-4 >= s1
+chart-cell stub at 200 node boxes reproduces the node values: True
+C_(E,0)(y)^2 in [1.452883874713e-04, 1.452886536785e-04], C_(E,0)(y^h)^2 in [2.297315987662e-04, 2.297318724734e-04] (y0 = 1.000000e+10, y1 = 1.000000e+05, y0h = 1.000000e+08); 0s
+cover: 16384 cells, jets + tier2 + terms 125s; If max 0.07194, Ih max 0.07194; branch B (f) on 100.0% of cells; u0 (upper) min/median/max 1.12/1.62/2.07
+face tables: 169 candidate forms x (f, h), 256 slabs x 128 thresholds, 20s; 11 forms selected
+  refine 0: 16384 cells, 2 hot pieces, 5 hot cells, best piece bound exp(4.2542); 2s
+  refine 1: 16419 cells, 2 hot pieces, 5 hot cells, best piece bound exp(4.2284); 4s
+  refine 2: 16454 cells, 2 hot pieces, 45 hot cells, best piece bound exp(4.2072); 5s
+  refine 3: 16753 cells, 2 hot pieces, 173 hot cells, best piece bound exp(4.1869); 10s
+  refine 4: 17906 cells, 2 hot pieces, 1030 hot cells, best piece bound exp(4.1743); 19s
+  refine 5: 24928 cells, 2 hot pieces, 6110 hot cells, best piece bound exp(4.1707); 86s
+  refined face tables: 24928 cover cells, 87s
+Pi face tables (C_1^Pi n = 1 and Gamma at u0): 24928 cover cells, s_u = 0.125, 272s; status FLOAT
+EntryAleph built: 24928 cover cells, 513s wall
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov/cons/wpf/wpfrun.py:207: RuntimeWarning: invalid value encountered in sqrt
+  return rdn(I['dgam_lo'] ** 2 * (lD * np.sqrt(I['k2p'][1]) + (lJ + np.sqrt(2 * vp)) * np.sqrt(k2j)) ** 2, 16)
+ported tables: 11 forms, s_u 0.125 (k_dir) / 0.25 (k_dir^Lambda in the u1 rule), Sigma^Pi proved on 82.6% (k_dir) / 82.6% (k_dir^Lambda) of 24928 cover cells; 5s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 3389075845160.0225, "entry_txtPi1L": 4750078895589.119, "entry_Pi1L2": 3389470260909.5986, "entry_Pi1L": 4750631702907.027, "entry_txtold": 4765309041239.255, "entry_old": 4765863621019.506}
+query level 1: {"level": 1, "cells": 624, "infinite": 0, "entry_txtPi1L2": 2448051826974.119, "entry_txtPi1L": 3431199438494.2793, "entry_Pi1L2": 2448336727708.2573, "entry_Pi1L": 3431598756526.7783, "entry_txtold": 3442165793148.1885, "entry_old": 3442566387429.196}
+query level 2: {"level": 2, "cells": 736, "infinite": 0, "entry_txtPi1L2": 2217842637399.39, "entry_txtPi1L": 3108507598366.0825, "entry_Pi1L2": 2218100746720.703, "entry_Pi1L": 3108869361988.523, "entry_txtold": 3118450328738.8804, "entry_old": 3118813249481.9146}
+query level 3: {"level": 3, "cells": 848, "infinite": 0, "entry_txtPi1L2": 2098562439338.8884, "entry_txtPi1L": 2941346088926.129, "entry_Pi1L2": 2098806667003.1135, "entry_Pi1L": 2941688398533.6533, "entry_txtold": 2950740211572.2026, "entry_old": 2951083614454.1455}
+cell over evaluator nodes: {"krec_Pi1L2/x_krec": {"cells": 645, "min": 0.20324614201937463, "med": 0.3365124934009305, "max": 2.2605508448436806, "below_1": 605}, "C1L2/x_C1": {"cells": 645, "min": 0.19590399870527525, "med": 0.32569442386924263, "max": 2.2881986629326665, "below_1": 605}, "CP0_txt/x_CP0v": {"cells": 645, "min": 0.10849277638962967, "med": 0.16213112891219525, "max": 0.23693407216080684, "below_1": 645}, "entry_txtPi1L2/x_CP": {"cells": 645, "min": 0.19090347352326417, "med": 0.3316202288558104, "max": 1.9310963868203197, "below_1": 605}}
+W sup: {"entry_txtPi1L2": 12.321921895471224, "entry_txtPi1L": 12.468546128100352, "entry_Pi1L2": 12.321972435094656, "entry_Pi1L": 12.468596667723785, "entry_txtold": 12.469930975122749, "entry_old": 12.46998151474618}
+DONE (1, A) cpu 205s wall 526s VmHWM 437 MB
+CPURUN rc 0 cpu_user 203.9 cpu_sys 1.7 wall 527.1 maxrss_MB 437
+end 2026-12-12T20:46:41Z rc 0

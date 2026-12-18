@@ -1,0 +1,1 @@
+@XZPRICE@	it pays at most log₁₀(1/0.95) = +0.022 at the three level-six cases where the end 0.95 of the program's grid of 𝔵^z binds (deduced; 𝔰₁ is nearly proportional to 𝔵^z there)

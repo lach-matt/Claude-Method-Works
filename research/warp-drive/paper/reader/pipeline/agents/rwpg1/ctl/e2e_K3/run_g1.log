@@ -1,0 +1,35 @@
+start 2026-12-13T05:58:42Z
+store /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpg1/p1Acopy_r digest f10569a9910bec4aa1943af9eb54b74e7e45b912b44060ca4166d5aeee1e33c7 incomplete 0
+post-G check: NOT CLEAN {'Lk1': 8203, 'Lk2': 8203, 'Lk3': 8203, 'LR0': 8203, 'LR1': 8203, 'LR2': 8203, 'LR3': 8203} | m1_labels {'zfr': 'PROVED', 'f2o': 'PROVED', 'f2i': 'PROVED'}
+{
+ "Phi": [
+  "180806499834044128",
+  "FLOAT"
+ ],
+ "R_rho": [
+  "90915464972367167488",
+  "FLOAT"
+ ],
+ "R_0": [
+  "7425963226041665536",
+  "FLOAT"
+ ],
+ "r_Mrho": [
+  "76521669998279.25",
+  "FLOAT"
+ ],
+ "r_M0": [
+  "739577720.48051035404205322265625",
+  "FLOAT"
+ ],
+ "C_rho_eps": [
+  "39.9746030050023222202071337960660457611083984375",
+  "FLOAT"
+ ],
+ "c_epsM": [
+  "52546577.74960513412952423095703125",
+  "FLOAT"
+ ]
+}
+[{"theta": 0.5, "set": []}, {"theta": 0.625, "set": []}, {"theta": 0.6875, "set": ["R_rho", "R_0"]}, {"theta": 0.75, "set": []}, {"theta": 0.8125, "set": []}, {"theta": 0.875, "set": []}, {"theta": 1.0, "set": []}]
+end 2026-12-13T06:03:07Z

@@ -1,0 +1,37 @@
+=== m1a 41:1428-1433
+*Step 6 (the rest).* Every map used is linear and bounded, uniformly for (h, p⃗) small ([[lem:iii-i11-3-2]],
+[[thm:iii-i11-4-1]], [[lem:iii-i12-2-1]]–[[lem:iii-i12-2-4]]), and is applied to the forcing f′ of Step 0, whose size
+is at most C‖F‖, ‖F‖ being the seminorm of 𝒴⁰(α) of large enough regularity at the end of the proof of
+[[thm:iii-i11-4-1]]. Put w_(α′) := min(α′ − 2, λ_♯ − 1), with α′ ∈ (2, 3) the admissible level fixed in that proof:
+‖G(W⃗)‖_(𝒴⁰(α)) and ‖u_0‖_(w_(α′)) are at most C‖F‖ by the bounds there, and ‖(L_(h,p⃗) − L_(b_0))u_0‖_(𝒴⁰(α)) ≤
+C(‖h‖ + |p⃗|)‖u_0‖_(w_(α′)) by the count of Step 0 of the proof of [[lem:iii-i11-3-2]]. Reality: u is real and the
+towers are real (the conjugate of T_ψ(Y) is T_ψ(Ȳ)), so replacing
+=== m1b 41:1459-1461
+(0, w_0]. The bounds at the end of the proof of [[thm:iii-i11-4-1]], which hold for every choice of the seminorms of
+large enough regularity, give |p⃗′_(h,p⃗)(F)|, ‖G(W⃗)‖_(𝒴⁰(α)) and ‖u_0(W⃗)‖_(w) at most C‖F‖, with ‖F‖ a seminorm of
+𝒴⁰(α) of larger regularity, as there; so the three terms are at most C‖F‖, which is the bound of Step 6.
+=== m2a 40:1137-1140
+Moreover (i) p⃗′_(h,p⃗) and F ↦ u are linear, with bounds uniform for (h, p⃗ − p⃗_b) small and b ∈ ℬ̄_*: for each fixed
+seminorm ‖·‖_(α) of the space of [[eq:iii-i8-4-2]] there are a seminorm ‖·‖^+_(𝒴(α)) of 𝒴(α), as in [[sec:iii-i8-1]],
+and C with |p⃗′_(h,p⃗)(F)| + ‖u‖_(α) ≤ C‖F‖^+_(𝒴(α)), d being large for ‖·‖_(α) ([[sec:iii-i8-1]]); (ii) at fixed b,
+if (h_j, p⃗_j) → (0, p⃗_b) and F_j → F in 𝒴(α), then p⃗′_(h_j,p⃗_j)(F_j) → p⃗′_(0,p⃗_b)(F). In compact spatial sets
+u = O(t_*^(−α+2+ε)), almost O(t_*⁻¹) as α → 3.
+=== m2b 40:748-752
+by ‖u‖_(α′). The bounds of [[prop:iii-i8-4-1]] (i) are taken in a second seminorm ‖·‖^+_(𝒴(α)), the same quotient
+norm at a larger regularity and a smaller ε, which depends on the seminorm of the solution bounded and is fixed in the
+proof: its step bounds the solution at a lower level α′ in ‖·‖_(α′) by (i) at α′, so its seminorm of the forcing must
+bound the seminorm of (i) at α′ as well as ‖·‖_(𝒴(α)). For each seminorm that (i) bounds these choices are finitely
+many and are made first; d is then taken so large that the bounds used below hold in them, uniformly for h small:
+those of [[lem:iii-i8-2-6]] (b)–(c) and [[lem:s21-motions-at-b]], and the count of Step 0 of the proof of
+[[lem:iii-i8-3-2]].
+=== m3 40:493-495
+vanishes, and (ḃ, S) ↦ ġ_b(ḃ) + h_b(S) is injective ([[sec:iii-i7-1]]). F_j → F in 𝒴 means convergence in each of
+the finite-regularity spaces on which the bounds of [[lem:iii-i7-2-5]] (c) hold, up to a regularity that d, being
+large, allows; this is what [[lem:iii-i7-3-1]] (c) gives for h → 0 in 𝒳^d. It is not convergence in ‖·‖_𝒴 alone,
+which is the norm of one such space, fixed once and for all: the proof of [[lem:iii-i7-4-1]] reads u_j two orders
+above the norm in which it reads the parameters, and bounds u_j by F_j through a forward solution. For α and α_+ as
+above let
+=== n1 40:586-588
+(2) Let ‖·‖^+_𝒴 be a norm of the same kind as ‖·‖_𝒴, at a larger regularity and a smaller ε, from which the bounds
+of [[lem:iii-i7-2-5]] (c) bound the forward solutions u_1 of the count that follows at the regularity of ‖·‖_𝒴 plus 2,
+d being large enough for [[lem:iii-i7-3-1]] (c) in it as well. For F ∈ 𝒴, |Ṡ_(h,p⃗)(F) − Ṡ_(0,p⃗_b)(F)| ≤ C(‖h‖ + |p⃗ − p⃗_b|)‖F‖^+_𝒴.

@@ -1,0 +1,289 @@
+# WP-L4: Λ_4, Λ^R_4 and 𝒞_f's inputs for the jets pass
+
+WP-L4, 2026-12-12. The work started at 23:51 UTC on 2026-12-11. One instance was stopped at about 03:20 UTC; a second
+resumed it at 03:32 and finished it. Scratch directory: S/wpl4/, where S is
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad.
+
+Labels:
+- **PROVED** (with the inputs it is proved about);
+- **computed** (measured here by a program, with nothing proved about it);
+- **FLOAT** (floating point without enclosure);
+- **estimated** (a model over measured numbers);
+- **read** (taken from another report or file, named).
+
+## 0. Summary
+
+- **Decision.** Λ_4 and Λ^R_4 enter later, through their own claimable job kind `L4 LEV CHUNK`, patched into R-WP-D's
+  fixed wpd.py. There is no version-2 store and no addq. Only level 0 is computed (2,880 cells for (1, D_A)); every finer
+  cell takes its level-0 ancestor's record (child ∩ parent). By default the jobs run only once the letters are DONE, so they
+  never delay K₃. 𝒞_f's inputs are one more 𝒢^Φ job kind, `CF I J`.
+- **Built.**
+  - `l4/letters6.py`: the order-six words, with the outward real-word sums.
+  - The L4 and CF job kinds in wpd.py and worker.sh, with config fields, `enable`, `next` scheduling, verify checks, and
+    27 new selftest checks with negative controls.
+  - All 34 of R-WP-D's checks still pass, line for line.
+- **Costs.**
+  - Λ_4: about [[J4_PERCELL]] CPU-s per cell at batch 32 (estimated from a fit over computed jobs), so about [[J4_L0H]] CPU-h
+    for level 0.
+  - A version-2 store would add +144 to +206 CPU-h to the critical path (estimated).
+  - 𝒞_f with the fast phic: [[CF12_PERCELL]] CPU-s per cell, about [[CF_H]] CPU-h for (1, D_A)'s 5,184 cells; the adopted phic
+    costs about ×4.
+- **Left.** The coordinator has to install the patch and enable it (§9). Finer-level Λ_4 is not computed, by decision. 𝒞_f
+  is validated at one point of one element. Forming 𝒞_f = 2𝒮₀[𝒢^Φ_(j′)(μ)] from the records is package P's step, not
+  built here.
+
+## 1. The decision and its numbers
+
+[[DECISION_BODY]]
+
+## 2. Construction of Λ_4 and Λ^R_4, and why each end is outward
+
+def:tl5-hfg-graded (87:5204, read) asks two things:
+- Λ_k bounds |ℒ^B π^Z|, |ℒ^B Γ′[π^Z]|, |ℒ^B D̂Γ′[π^Z]| and |D̂ℒ^B Γ′[π^Z]| for |B| ≤ k − 1 and Z ∈ Γ, and Λ_k is
+  nondecreasing in k.
+- Λ^R_k bounds |ℒ^B R̂| for |B| = k.
+
+So:
+
+    Λ_4 = max(Λ_3, L4x),  with L4x = the largest of the four |B| = 3 levels (P, G1, G2, G3);
+    Λ^R_4 = the |B| = 4 level of R̂.
+
+Each step is an upper end over the cell.
+
+1. **Jets.** `cells3.cell_jets_tmk_shared(bg, cells, 6)`, the same Taylor-model jets of ĝ that letters.py takes at order 5,
+   here at order 6 (K = 3). Each coefficient is a ball enclosure over the cell (engine: ball.py, tmk.py, unchanged).
+2. **Words.** These are built with letters.py's own calls (che.Chart.lie, cov, gprime, riemann_up), in the same order on the
+   same tensors. P, G1, G2 and G3 words of length 3 carry 4, 5, 6 and 6 derivatives of ĝ, and ℒ^B R̂ with |B| = 4 carries 6;
+   that is why N = 6. The value enclosure over the cell is the jet's order-0 coefficient, and that is what is normed.
+   Only the walk differs from letters.py: the suffix tree of the target words is walked depth first, and a tensor is dropped
+   when its subtree is done. The order of a walk does not change any number, only memory.
+3. **Norms.** `che.Chart.norm2`, then sqrt(upper)·(1 + 4u) + η: letters.py's nval, unchanged. The squared norm's upper
+   end is rounded up, and so is the root.
+4. **Real words.** As in letters.py, by the triangle inequality over the complex expansion (che.expand_abs, exact dyadic
+   coefficients), which holds at every point of the S³ fibre.
+   - For the new levels there are 1,715 real words per Z-kind and 2,401 for R̂, up to 256 complex terms each, over a matrix
+     of 195 columns. (K12 and K34 shorten words, so 38 columns are shorter labels; the 'only4' walker norms them all.)
+   - The sum is one product of a nonnegative matrix with nonnegative word values. In any summation order, the relative
+     rounding of a row is at most γ_(n+1) ≤ 2·10⁻¹³ for n < 700. The factor SAFE4 = 1 + 4·10⁻¹² on the maximum covers this
+     and its own rounding.
+   - A non-finite value gives +inf, never a small number.
+5. **Λ_4 = max(Λ_3, L4x)**, where Λ_3 is the chunk's stored Λ_3, already intersected with its parent. This is allowed because
+   Λ_k is nondecreasing in k and the |B| ≤ 2 words are bounded by Λ_3.
+6. **Child ∩ parent.** A parent's upper end bounds a sup over a set that contains the child, so min(child raw, parent) is an
+   upper end. A level that the run does not compute takes raw = +inf, so it carries its parent's value.
+7. **Failures.** A batch that fails an assertion is halved; a single failing cell gets +inf.
+
+PROVED: given the engine's ball and Taylor-model arithmetic (che, tmk, ball, cells3: WP-D's engine, md5s in config.json), the
+L4 record's L4x, LR4, L4 and lev_<kind>_3 are upper ends over each cell for the background's coefficient table (production
+ĝ in a production run). Section 5 is the test that this holds in fact.
+
+The weights z, z̲ of the energy identity are read nowhere in Λ_4 or Λ^R_4: these are jets of ĝ only.
+
+## 3. The L4 job
+
+- **Config.** `l4 = {levels, batch, N 6, words 'only4', when}`, written by `enable RUN --l4 0` (or by init).
+- **Record.** `store/Lnn/cNNNNN.l4.npz` with its `.sha256`, written atomically, bound to the chunk's sha256 and cell ids.
+  - Fields: L4x_raw, LR4_raw, L4x, LR4, L4, lev_P/G1/G2/G3_3.
+  - Meta: letters6's md5, engine md5s, N, batch, failures, CPU, VmHWM, timing.
+- **Scheduling.** `next` gives `L4 LEV CHUNK` after every letters and 𝒢^ρ job.
+  - With when = 'done' (the default) it gives one only once DONE.json exists.
+  - With 'idle' it gives one whenever no letters or 𝒢^ρ job can be claimed.
+  - A finer level's job waits until its parents have records.
+  - The run is DONE only when every chunk of every level has its L4 record.
+- **verify** checks every record:
+  - checksum, version and background;
+  - binding to the chunk;
+  - computed-or-inherited as the run says;
+  - each end ≤ its raw end and ≤ the parent's;
+  - L4 = max(L3, L4x).
+- **Worker.** The L4 case of worker.sh retries at half the batch on the memory limit (rc 3), up to 3 tries.
+- **Compatibility.** wpd_run.sh releases stale claims of the forms c?????, refine_L??, el_*_* at depth ≤ 2, which covers
+  `l4_Lnn/cNNNNN` and `cf/el_I_J`, so the launcher is unchanged. finish's tar includes store/, so the records are packed.
+
+## 4. 𝒞_f as one more 𝒢^Φ kind
+
+- **What it computes.** 𝒞_f = 2𝒮₀[𝒢^Φ_(j′)(μ)] (87:~10509; row C1 of P-APPC2) takes 𝒢^Φ_(j′) at the case μ per element
+  (lem:tl5-hfphi-residual, 87:10564; 𝒢^q in lem:tl5-hfxi-residual (b)/(c) uses j′ ≤ N = 4).
+- **Job.** `CF I J` runs prodbg.gphi_element_prod unchanged:
+  - at μ = mu_up(case μ), the least binary64 number ≥ the decimal μ. 𝒢^Φ is nondecreasing in μ, and binary64 1e-6 lies
+    below 10⁻⁶, which is why mu_up exists;
+  - with kmax = 4, over the 𝒢^ρ element cover;
+  - checkpointed per batch; each job does `slice` batches (default 8) and returns its worker.
+- **Record.** `store/cf/el_I_J.npz` with GJ_k, Gw_k (= 𝒢^Φ_(k)(V_ℓ), the number C_f's 𝒢^q takes) and Gmax_k for k ≤ 4.
+  - A non-finite value is recorded as +inf; check_cf refuses a NaN.
+  - The meta names μ, the decimal μ, the phic and its md5.
+- **Config.** `cf = {mu, kmax 4, batch, slice, grid, when[, phic 'fast', phic_md5]}`.
+  - `--cf-phic fast` installs R-PHI-F's fixed phic.py (l4/phic_fast.py, md5 1871c3b7…, PHI-F's case-μ path) as the module
+    phic of the CF process only. The 𝒢^ρ jobs keep code/phic.py.
+- **Batch.** The default batch is 12 cells with the fast phic and 2 with the adopted one.
+- **Weights.** The z_(q,α) in 𝒢^Φ are 𝒢^Φ's own weights, from μ, n_α and p^(i)_γ. The energy identity's z, z̲ are not read.
+
+## 5. Validation
+
+### 5.1 Λ_4 and Λ^R_4
+
+Test cells: WP-D's pilot chunk L00/c00234, seed 1 (4 cells, t ∈ [−1/8, 0], s ∈ [−3/8, −1/4], x in four cells of
+[−1, −1/2]). The jets come from the analytic background's coefficient table. The reference is RIG-S1's lie5c:
+- copied unchanged to S/wpl4/ref/lie/ (lie5c.py a2d7f0b1…, sources.py 44b8cb1b…);
+- exact Lie derivatives in other coordinates, float jets from numpy's Chebyshev derivatives;
+- it shares no code with che, bjet or letters6.
+
+**W, word by word, at 4 points (one per cell).**
+- Every one of the 195 order-six labels of each kind (R, P, G1, G2, G3) was checked.
+- The engine's thin-ball midpoint against lie5c: max relative difference 8.9·10⁻¹¹ (computed).
+- lie5c inside every engine ball: 0 outside of 975 × 4 (computed).
+- Ball relative widths ≤ 4.6·10⁻⁷ (computed).
+
+**C, containment, at all 4 cells.**
+- The cell upper end (PROVED, §2) is ≥ the proved lower letter at the points inside: the all-T word, mode 0, lower end
+  (PROVED about the table).
+- It is also ≥ the engine's point uppers and ≥ lie5c's floats.
+- Widths, cell upper over point letter (computed):
+
+  | level | cell upper / point letter |
+  |---|---|
+  | P | 2.13–2.24 |
+  | G1 | 3.64–4.64 |
+  | G2 | 13.6–17.2 |
+  | G3 | 13.5–16.7 |
+  | Λ^R_4 | 11.6–14.5 |
+
+- Cell values (PROVED upper ends): L4x 7,997 / 8,395 / 9,091 / 10,166 and LR4 7,947 / 8,300 / 8,905 / 9,823, against
+  point letters of about 586–591 and 680–688.
+
+[[VAL6_DENSE]]
+
+**Negative controls.**
+- N3b: putting the order-2 levels in place of the order-six ones fails containment at every cell (computed). L2 is 62–73
+  against proved lower L4x letters of 426–478, and LR2 is 63–72 against proved lower LR4 letters of 486–573.
+- The order-3 levels (Λ_3 696–813, Λ^R_3 731–821) do not fail, so they are not a working control. This is recorded as such.
+- [[VAL6_NEG]]
+
+**Agreements (computed).**
+- The 'only4' walk and the 'full6' walk give bitwise-equal L4x, LR4 and lev_*_3 on c00234.
+- letters6's walker at N = 5 ('full5') gives bitwise-equal values to letters.py's stored N = 5 letters on c00234, for all
+  letters and levels. So the walk order changes nothing.
+- The old letters computed from order-6 jets differ from N = 5 by +3.5·10⁻¹⁵ to +3.0·10⁻¹⁴ relative, all larger.
+
+**End to end on production ĝ.**
+- runs/tB2 L00/c00100 (2 cells, tB2's background), the L4 job under wpd4: L4x 5,413.5 / 5,508.3, LR4 5,445.1 / 5,498.6
+  (PROVED upper ends), L3 695.6 / 698.2.
+- verify: 0 problems (computed).
+
+### 5.2 𝒞_f
+
+PHI-G's test (c) at the case μ = 1e-5, on tB2 element (1, 1), point P1, with x-nodes −0.25, −0.1875 and −0.125:
+- Reference: gres5's floats (v5 for k ≤ 3, v4 for k = 4, the sup over the three nodes; FLOAT).
+- Like for like: the production phic takes p as a sup over x ∈ [−1, 1], so vcf passes p_tables_x.
+- Every k ≤ 4 is contained, with both phics (computed):
+
+  | | k0 | k1 | k2 | k3 | k4 |
+  |---|---|---|---|---|---|
+  | Gw / float | 1.0000 | 1.0668 | 1.1126 | 1.1865 | 1.1995 |
+  | Gmax / float | 1.0000 | 1.0307 | 1.0525 | 1.0857 | 1.0501 |
+
+  The k0 margin is +1.08·10⁻⁹.
+- fast / adopted − 1 lies between +3.8·10⁻¹⁵ and +2.2·10⁻⁸ (computed); the fast phic is always the larger.
+
+[[VCF_NEG]]
+
+**End-to-end slices (verify: 0 problems each, computed).**
+- tB2 element (2, 1), adopted phic, batch 1: 191.9 CPU-s, VmHWM 1,071 MB.
+- tB2f, fast phic, batch 1: 44.9 CPU-s, 892 MB.
+- [[CF12]]
+
+## 6. Costs
+
+[[COSTS]]
+
+## 7. Selftest
+
+`python3 wpd.py selftest` on the patched copy prints [[ST5_LINE]].
+- The first 34 lines are R-WP-D's checks. They are identical, line for line, to the fixed copy's own run
+  (logs/st_fixorig.log, 34 of 34).
+- The 27 WP-L4 checks each carry a negative control:
+
+[[ST5_LIST]]
+
+## 8. The patch
+
+The patch is against R-WP-D's fixed code, which is what the long run p1A runs (S/wpdp: wpd.py 1477e3e6…,
+run/worker.sh dfb8bd63…, run/wpd_run.sh 5ddaf2fa…).
+
+[[PATCH]]
+
+code/ and ref/ are unchanged, byte for byte against S/wpd and S/wpdp. wpd_run.sh is unchanged.
+
+## 9. Run instructions (for the coordinator; nothing here was run against p1A)
+
+Write P = S/wpdp and RUN = S/wpdp/runs/p1A. Every step is for the coordinator. WP-L4 ran nothing against p1A.
+
+**A. Before switch.sh starts the workers.** switch.sh runs `wpd_run.sh start $RUN 2` once the reference's column 19 is
+checkpointed.
+1. Keep the fixed v1: `cp $P/wpd.py $P/wpd.py.v1; cp $P/run/worker.sh $P/run/worker.sh.v1`.
+2. Apply the patch. From S:
+   - `patch -p0 < S/wpl4/patch/wpd.py.diff`
+   - `patch -p0 < S/wpl4/patch/worker.sh.diff` (the diffs name wpdp/wpd.py and wpdp/run/worker.sh)
+   - `cp -r S/wpl4/patch/l4 $P/l4`
+
+   Then check `md5sum $P/wpd.py $P/run/worker.sh $P/l4/*` against §8.
+3. `python3 $P/wpd.py selftest` must print "selftest: 61 of 61 passed" (5–6 CPU-s; it writes and removes a wpdst_ temp
+   directory in $P).
+4. `python3 $P/wpd.py enable $RUN --l4 0 --cf --cf-phic fast`. The defaults are --l4-batch 32, --l4-when done, --cf-batch 12,
+   --cf-slice 8 and --cf-when done, and μ = the case μ of k3b.CASES. Leave out `--cf-phic fast` to use WP-D's adopted phic;
+   its default batch is then 2. enable writes config.json, so no worker may be running.
+5. Let switch.sh start the workers as planned.
+
+**B. If the workers are already running.**
+1. `bash $P/run/wpd_run.sh stop $RUN`.
+2. Steps A1–A4.
+3. `cd $P && WPD_AUTOGROUP=0 WPD_NICE=5 bash $P/run/wpd_run.sh resume $RUN 2`.
+
+`work` checks the engine files against config.json with wpd.py excepted. code/ is unchanged and letters6.py and
+phic_fast.py sit outside it, so chunks already written and chunks still to come are unaffected.
+
+**Afterwards.** `python3 $P/wpd.py verify $RUN` reports:
+- "Lambda_4 records (levels computed: [0]): n complete and consistent, m pending";
+- one line per C_f element, and a C_f element's checkpoint while it is partial.
+
+With when = done, both kinds start only after DONE.json. To use the idle tails of the levels as well, enable with
+`--l4-when idle --cf-when idle`. The cost is that a worker can sit in one L4 job (about [[L4JOB_WALL]] of wall time) or one
+CF slice (about [[CFJOB_WALL]]) when the next level's chunks appear.
+
+**Reading the records (package P).**
+- Per leaf cell: store/Lnn/cNNNNN.l4.npz, with fields L4 (= Λ_4) and LR4 (= Λ^R_4), aligned with the chunk's id. +inf means
+  no bound.
+- Per element: store/cf/el_I_J.npz, with Gw_k = 𝒢^Φ_(k)(V_ℓ) for k ≤ 4 at the case μ. Forming 𝒞_f = 2𝒮₀[𝒢^Φ_(j′)(μ)] from
+  these is package P's step.
+
+## 10. What is left
+
+1. **Installing and enabling** the patch in p1A (§9) is the coordinator's step.
+2. **Wall time.** With when = done, the L4 and CF jobs follow the letters. With two workers, level 0's Λ_4 (about [[J4_L0H]]
+   CPU-h) and (1, D_A)'s 𝒞_f inputs (about [[CF_H]] CPU-h with the fast phic) add about [[TAIL_WALL]] h of wall time after
+   DONE (estimated). That can be cut with `when idle` or with a third worker: memory allows it, at about [[L4_MEM32]] for an
+   L4 job of 32 cells and [[CF_MEM12]] for a CF batch of 12.
+3. **Finer-level Λ_4** is not computed, by decision (§1, R3). `enable` refuses to change the levels of a run that already has
+   them. Computing finer levels later would need a new config field or a new run.
+4. **𝒞_f validation scope.** 𝒞_f is validated at one point (P1) of one element of tB2 at μ = 1e-5, with both phics. The
+   other cases' μ (2A 3e-5, 1S 1e-6, 2S 3e-6) and other elements are covered only by mu_up's monotonicity argument and by
+   PHI-C/PHI-G's earlier validation of the same code.
+5. **Which phic.** The fast one is about ×4 cheaper, and agrees with the adopted one to 2.2·10⁻⁸, always larger. It is
+   R-PHI-F's fixed copy of PHI-F's code. The adopted one is WP-D's own copy. The choice is the coordinator's;
+   `enable --cf-phic` records it and check_cf holds every record to it.
+6. **The per-cell costs** at batch 32 (L4) and batch 12 (CF) are extrapolated from jobs of 2–12 cells. Every production
+   record carries its own CPU-s and VmHWM in its meta.
+7. **Width.** Λ_4's width (G2 is 13.6–17.2× the point letter at level 0) is mostly the Taylor model's overestimate over the
+   cell. A tighter model (a higher K, or splitting cells inside the L4 job) was not tried. By R3 it would buy less than 1 % of
+   grq.
+8. **Point validation.** Λ_4 was validated against lie5c on the pilot background (seed 1). On production ĝ only the cell
+   values and verify were checked (tB2 c00100). This is the same split RIG-LIE and WP-D used for the old letters.
+
+## 11. Notes
+
+- The repository HEAD at reading was 5b948d8b (branch ccr-af9edcf6-9a60sz); the brief named 812dc231. Read:
+  chapters/87-ten-l5.md (134adfed…) and proofs/P-APPC2.md (443c510e…). No repository file was edited.
+- Nothing ran against S/wpdp/runs/p1A. Only its level-0 plan was read, for the chunk count and sides. No process of the jets
+  pass, the reference run, switch.sh or another agent was signalled.
+- The earlier instance's queue was chain10 (the brief called it chain9); it was allowed to finish.
+- Files: [[FILES]]

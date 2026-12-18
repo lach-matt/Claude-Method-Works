@@ -1,0 +1,28 @@
+2026-12-12T11:06:45Z start (10807 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/addq/vm.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/t2/code/cpfself.py
+weights  PASS  control caught  theta/U {"Wk": 2.0, "WG": 2.0, "WB": 2.0, "WR": 2.0}; control Wk 10.00
+gram     PASS  control caught  bound 1.250000 >= 1.25; without the off-diagonal radius 1.000000
+gram2    PASS  control caught  R-WP-CPL M1 model: bound 1.309017 >= 1.309017; with the replaced radius 1.250000
+vertex   PASS  control caught  bound 1.762310562561776, sampled max 1.759438958160799; without degree >= 2: 1.512311; centre for vertices: 1.250000
+vertex2  PASS  control caught  bound 1.812311, sampled max of a member 1.809017; remainder left out of hi 1.762311
+meet     PASS  control caught  2000 random pairs; max(raw, parent) exceeds the parent
+pin      PASS  control caught  23 files pinned
+refuse   PASS  control caught  no env: rc 1; NAME mismatch: rc 1; RUN mismatch: rc 1; function not F: rc 1; engine md5: rc 1; MMAX out of range: rc 1; consistent call: rc 0 LOADED
+bind     PASS  control caught  refused: name, md5, background, chunk, settings; bound sidecar accepted
+route    PASS  control caught  max rel. midpoint difference 5.30e-15, overlap True; control 1.00e-06
+containA PASS  control caught  m <= 1, 10 quantities x 3 points; centre agreement 1.3e-11
+phase    PASS  control caught  q = 7 against q = 0: max rel. 8.9e-16 (FLOAT; no control: an invariance)
+reality  PASS  control caught  agreement 1.3e-11; one coefficient x 1.1: 8.54e-02
+containB PASS  control caught  m <= 0, 5 quantities x 3 points; centre agreement 1.1e-11
+{"all_pass": true, "cpu": 81.49657594, "results": {"weights": {"ok": true, "control_failed": true, "info": "theta/U {\"Wk\": 2.0, \"WG\": 2.0, \"WB\": 2.0, \"WR\": 2.0}; control Wk 10.00"}, "gram": {"ok": true, "control_failed": true, "info": "bound 1.250000 >= 1.25; without the off-diagonal radius 1.000000"}, "gram2": {"ok": true, "control_failed": true, "info": "R-WP-CPL M1 model: bound 1.309017 >= 1.309017; with the replaced radius 1.250000"}, "vertex": {"ok": true, "control_failed": true, "info": "bound 1.762310562561776, sampled max 1.759438958160799; without degree >= 2: 1.512311; centre for vertices: 1.250000"}, "vertex2": {"ok": true, "control_failed": true, "info": "bound 1.812311, sampled max of a member 1.809017; remainder left out of hi 1.762311"}, "meet": {"ok": true, "control_failed": true, "info": "2000 random pairs; max(raw, parent) exceeds the parent"}, "pin": {"ok": true, "control_failed": true, "info": "23 files pinned"}, "refuse": {"ok": true, "control_failed": true, "info": "no env: rc 1; NAME mismatch: rc 1; RUN mismatch: rc 1; function not F: rc 1; engine md5: rc 1; MMAX out of range: rc 1; consistent call: rc 0 LOADED"}, "bind": {"ok": true, "control_failed": true, "info": "refused: name, md5, background, chunk, settings; bound sidecar accepted"}, "route": {"ok": true, "control_failed": true, "info": "max rel. midpoint difference 5.30e-15, overlap True; control 1.00e-06"}, "containA": {"ok": true, "control_failed": true, "info": "m <= 1, 10 quantities x 3 points; centre agreement 1.3e-11"}, "phase": {"ok": true, "control_failed": true, "info": "q = 7 against q = 0: max rel. 8.9e-16 (FLOAT; no control: an invariance)"}, "reality": {"ok": true, "control_failed": true, "info": "agreement 1.3e-11; one coefficient x 1.1: 8.54e-02"}, "containB": {"ok": true, "control_failed": true, "info": "m <= 0, 5 quantities x 3 points; centre agreement 1.1e-11"}}}
+[vm] ball      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/t2/code/eng/ball.py
+[vm] tmk       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/t2/code/eng/tmk.py
+[vm] bjet      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/t2/code/eng/bjet.py
+[vm] cells     /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/t2/code/eng/cells.py
+[vm] cells3    /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/t2/code/eng/cells3.py
+[vm] che       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/t2/code/eng/che.py
+[vm] letters   /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/t2/code/eng/letters.py
+[vm] cpl       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/t2/code/cpl.py
+[vm] cpf       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/t2/code/cpf.py
+[vm] cpfp      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/t2/code/cpfp.py
+[vm] VmHWM 346888 kB, CPU 81.8 s
+2026-12-12T11:12:54Z end rc=0

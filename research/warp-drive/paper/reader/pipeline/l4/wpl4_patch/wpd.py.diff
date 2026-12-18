@@ -1,0 +1,884 @@
+--- wpdp/wpd.py
++++ wpdp/wpd.py
+@@ -13,6 +13,23 @@
+   refine RUN LEV        from a complete level, the next level's plan (children of hot cells) or DONE.json
+   verify RUN            every chunk's checksum, coverage of every level, parent intersection, the per-case summary
+   selftest              tests of the code with negative controls (no letters are computed)
++WP-L4 additions (a run without the config fields 'l4' and 'cf' behaves exactly as before; both can be switched on in a
++run that is already going, with its workers stopped: `enable RUN --l4 0 --cf`, then resume):
++  l4 RUN LEV CHUNK      Lambda_4 and Lambda^R_4 of one letters chunk (letters6.py, words of order six, jets of order
++                        6), written beside it as cNNNNN.l4.npz: computed on the levels cfg['l4']['levels'] names, taken
++                        from the parent's record elsewhere, and always intersected with the parent's (child cap parent)
++  cf RUN I J            the inputs of C_f (87:10509, row C1 of P-APPC2): G^Phi_(k), k <= 4, at the case mu, per element
++                        (prodbg.gphi_element_prod unchanged, kmax 4, mu the least binary64 number >= the case's decimal mu)
++  enable RUN [--l4 LEVELS] [--cf [--cf-phic fast [--cf-s2batch S]]] [--l4-when W] [--cf-when W]   switch either on;
++                        --cf-phic fast runs the CF jobs with R-PHI-F's phic (l4/phic_fast.py, PHI-F's case-mu path) in
++                        place of code/phic.py
++letters6.py lives in l4/ beside wpd.py, outside code/: the engine set that config.json records and `work` checks
++(code/eng/*.py, code/*.py) is unchanged by WP-L4, so a run already going keeps passing that check; every l4 record names
++letters6.py's md5 and the engine it ran on, and `l4` refuses an engine that differs from config.json's, as `work` does.
++next gives these jobs ("L4 LEV CHUNK", "CF I J") after every letters and G^rho job: with when = 'done' (the default of
++--l4-when and --cf-when) only once the letters are DONE, so they never delay K3; with when = 'idle' also before, whenever no
++letters or G^rho job can be claimed, which uses the idle tail of each level but can hold a worker in one such job when
++the next level's chunks appear.
+ Record (version 1, one .npz per chunk): box (n,3,2) binary64 on the 2^-24 grid; id, parent, elem; for each letter q the
+ upper end q (intersected with the parent's) and q_raw (this cell's own); lev_<kind>_<m> (letters.py's word levels);
+ k3/psi/psinu per case at the run's constants (a convenience: k3b forms them from the letters); meta (JSON): version,
+@@ -25,10 +42,17 @@
+ for _p in (ENG, CODE):
+     if _p not in sys.path:
+         sys.path.insert(0, _p)
++L4DIR = os.path.join(HERE, 'l4')          # WP-L4: letters6.py (not part of the engine set config.json records)
++PHIC_FAST = os.path.join(L4DIR, 'phic_fast.py')   # WP-L4: R-PHI-F's phic.py (1871c3b7), used by CF jobs only when enabled
++if L4DIR not in sys.path:
++    sys.path.append(L4DIR)
+ import numpy as np
+ 
+ VERSION = 1
+ QN = ['L1', 'L2', 'L3', 'LR0', 'LR1', 'LR2', 'LR3', 'H0', 'H1', 'H2']      # letters, upper ends
++L4N = ['L4x', 'LR4']            # WP-L4: the order-six levels per cell (upper ends); Lambda_4 = max(Lambda_3, L4x)
++L4VERSION = 'l4-1'
++CFVERSION = 'cf-1'
+ G24 = 2.0 ** -24
+ # RIG-LIE2 (read): proved lower bounds L of K3 on the provisional background, at k3b.CASES' constants
+ LREF = {'1A': 3791.25, '2A': 8614.12, '1S': 6944.90, '2S': 12753.06}
+@@ -308,6 +332,154 @@
+     print(line)
+ 
+ 
++# ----------------------------------------------------------------------------------------------- WP-L4: the inputs of C_f
++def mu_up(dec):
++    """the least binary64 number >= the decimal string dec.  G^Phi_J and G^Phi_(j') are nondecreasing in mu: every
++    weight z_(q,alpha) and every n_alpha, p_gamma of lem:tl5-hfphi-residual is a sum of nonnegative powers of mu times
++    mu-free factors, and c^(q,alpha)_MN and rho^-1 do not involve mu.  So phic's bound at mu_up holds at the decimal mu
++    (binary64 1e-6 is BELOW 10^-6, which is why the rounding is needed)."""
++    from fractions import Fraction
++    f = float(dec)
++    if Fraction(f) < Fraction(dec):
++        f = float(np.nextafter(f, np.inf))
++    assert Fraction(f) >= Fraction(dec)
++    return f
++
++
++def case_mu(cfg):
++    """the case mu of the run's case (k3b.CASES, read: 1A 1e-5, 2A 3e-5, 1S 1e-6, 2S 3e-6)"""
++    import k3b as KB
++    cs = cfg['case']
++    return KB.CASES[(cs[0], cs[1])]['mu']
++
++
++def cf_elements(cfg):
++    if cfg['mode'] != 'prod' or not cfg.get('cf'):
++        return []
++    if cfg.get('elements'):
++        return [tuple(int(q) for q in e.split(',')) for e in cfg['elements'].split()]
++    import elements as ELS
++    return [tuple(e) for e in ELS.need_targets(cfg['layout'])]
++
++
++def load_phic_fast(want_md5, s2batch=None):
++    """install l4/phic_fast.py as the module 'phic' of this process, before prodbg imports it (prodbg's dispatcher then
++    serves it exactly as it serves the adopted copy).  Refuses if prodbg or phic is already loaded, or the md5 differs
++    from the one enable recorded.  s2batch (PHI-F's setting for the case-mu run, 1): gphi_cells then runs stage 2 in
++    sub-batches of that many cells unless its caller says otherwise -- prodbg.gphi_element_prod does not pass it, and
++    without it stage 2 holds the whole batch (a 12-cell batch passed 2.4 GB at tB2 element (2,1), 2026-12-12).  Stage 2
++    is cellwise (phic_fast.gphi_cells), so the numbers do not depend on it; memory and cost do."""
++    import importlib.util
++    if 'prodbg' in sys.modules or 'phic' in sys.modules:
++        raise SystemExit('phic or prodbg already loaded in this process: the fast phic cannot be installed')
++    got = md5f(PHIC_FAST)
++    if got != want_md5:
++        raise SystemExit('l4/phic_fast.py has md5 %s, enable recorded %s' % (got, want_md5))
++    spec = importlib.util.spec_from_file_location('phic', PHIC_FAST)
++    m = importlib.util.module_from_spec(spec); sys.modules['phic'] = m
++    spec.loader.exec_module(m)
++    if s2batch:
++        m._gphi_cells_orig = m.gphi_cells
++
++        def gphi_cells(*args, **kw):
++            kw.setdefault('s2batch', int(s2batch))
++            return m._gphi_cells_orig(*args, **kw)
++        gphi_cells.__doc__ = m._gphi_cells_orig.__doc__; gphi_cells.__wrapped__ = m._gphi_cells_orig
++        m.gphi_cells = gphi_cells
++    return m
++
++
++def cmd_cf(run, i, j, gep=None, case=None):
++    """G^Phi_(k), k <= kmax (4), at the case mu, for element (i, j) over the same element cover as G^rho (PHI-C's widths):
++    prodbg.gphi_element_prod unchanged, with mu = mu_up(cfg['cf']['mu']) and kmax = 4; checkpointed per batch in
++    RUN/cf/; one record store/cf/el_I_J.npz with GJ_k, Gw_k (= G^Phi_(k)(V_l) of 87:10594, the number C_f's G^q takes),
++    Gmax_k.  With cf['phic'] == 'fast' (enable --cf-phic fast) l4/phic_fast.py is installed as the module phic of this
++    process before prodbg is imported (load_phic_fast), and the record names it.  gep and case: the selftest's stand-ins for
++    prodbg.gphi_element_prod and the case (None in a run)."""
++    cfg = cfg_load(run); cf = cfg.get('cf')
++    if not cf:
++        raise SystemExit('C_f is not enabled in this run (wpd.py enable RUN --cf)')
++    out = os.path.join(run, 'store', 'cf', 'el_%d_%d.npz' % (i, j))
++    if complete(out):
++        print('cf element (%d,%d) already complete' % (i, j)); return
++    watchdog(MEMLIM, 'cf (%d,%d)' % (i, j))
++    if gep is None:
++        eng_now = engine_md5s()             # as R-WP-D's work: the engine config.json names, wpd.py itself excepted
++        diff = sorted(k for k in set(eng_now) | set(cfg['engine']) if k != 'wpd.py' and eng_now.get(k) != cfg['engine'].get(k))
++        if diff:
++            raise SystemExit('engine files differ from config.json: %s' % ', '.join(diff))
++        if cf.get('phic') == 'fast':
++            load_phic_fast(cf['phic_md5'], s2batch=cf.get('s2batch'))
++        D = Prod(cfg); case = D.load(); PB = D.PB
++        if D.digest() != cfg['background']:
++            raise SystemExit('background digest differs from the run\'s')
++        if cf.get('phic') == 'fast' and PB.PH.__file__ != PHIC_FAST:
++            raise SystemExit('prodbg did not take the fast phic')
++        gep = PB.gphi_element_prod; up6 = PB.up6
++        bg = case.bg(i, j)
++        grid = tuple(cf['grid']) if cf.get('grid') else (tuple(cfg['gphi_grid']) if cfg.get('gphi_grid') else
++                                                         PB.elem_grid(bg, chart=cfg.get('gphi_chart', 'global')))
++    else:
++        grid = tuple(cf['grid']); up6 = repr
++    mu = mu_up(cf['mu']); kmax = int(cf.get('kmax', 4))
++    os.makedirs(os.path.join(run, 'cf'), exist_ok=True)
++    ck = os.path.join(run, 'cf', 'el_%d_%d.json' % (i, j))
++    # one job does at most cf['slice'] new batches and then returns its worker to next, so that an element (about 60
++    # CPU-hours at the case mu with the adopted phic) never holds a worker while letters chunks wait
++    ndone = len(json.load(open(ck))['done']) if os.path.exists(ck) else 0
++    sl = int(cf.get('slice', 0))
++    c0 = time.process_time()
++    r = gep(case, i, j, mu, kmax, grid=grid, batch=int(cf.get('batch', 2)), log=sys.stdout, ckpt=ck,
++            max_batches=(ndone + sl) if sl else None)
++    if not r['complete']:
++        print('cf element (%d,%d): %d of %d cells done (checkpoint %s); the next CF job resumes it; this slice %.1f CPU-s, '
++              'VmHWM %d MB' % (i, j, r['ncells_done'], r['ncells'], ck, time.process_time() - c0, vmhwm()))
++        return
++    arr = dict(grid=np.array(grid), ncells=np.array(r['ncells']))
++    fin = True
++    for k in range(kmax + 1):
++        gj = np.asarray(r[k]['GJ'], float); gw = float(r[k]['Gw']); gm = float(r[k]['Gmax'])
++        fin &= bool(np.isfinite(gw) and np.isfinite(gm))
++        # a value that is not finite (NaN included) is recorded as +inf, an upper end, as the letters records do
++        arr['GJ_%d' % k] = np.where(np.isfinite(gj), gj, np.inf)
++        arr['Gw_%d' % k] = np.array(gw if np.isfinite(gw) else np.inf)
++        arr['Gmax_%d' % k] = np.array(gm if np.isfinite(gm) else np.inf)
++    arr['finite'] = np.array(fin)
++    meta = dict(version=CFVERSION, kind='cf', element=[i, j], mu=mu, mu_decimal=cf['mu'], kmax=kmax, batch=int(cf.get('batch', 2)),
++                phic=cf.get('phic', 'adopted'), s2batch=cf.get('s2batch'), phic_md5=(cf.get('phic_md5') if cf.get('phic') == 'fast' else cfg.get('engine', {}).get('code/phic.py')),
++                background=cfg['background'], engine=engine_md5s(), cpu_s_total=r['cpu'], cpu_s_session=time.process_time() - c0,
++                vmhwm_mb=vmhwm(), gw_up6=[up6(float(arr['Gw_%d' % k])) for k in range(kmax + 1)],
++                written=time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()))
++    arr['meta'] = np.array(json.dumps(meta))
++    os.makedirs(os.path.dirname(out), exist_ok=True)
++    atomic_savez(out, **arr)
++    line = '%s cf/el_%d_%d cells %d cpu %.1f s mu %r G^Phi_(k) <= %s VmHWM %d MB sha %s' % (
++        meta['written'], i, j, r['ncells'], r['cpu'], mu, meta['gw_up6'], meta['vmhwm_mb'], open(out + '.sha256').read().split()[0][:16])
++    with open(os.path.join(run, 'chunks.log'), 'a') as f:
++        f.write(line + '\n')
++    print(line)
++
++
++def check_cf(cfg, fn):
++    """a C_f record: checksum, background, mu at or above the case's decimal mu, kmax 4, every k present; '' if good"""
++    from fractions import Fraction
++    if not complete(fn):
++        return 'CHECKSUM MISMATCH'
++    Z = np.load(fn); m = json.loads(str(Z['meta']))
++    if m.get('version') != CFVERSION or m['background'] != cfg['background']:
++        return 'version or background differs'
++    if m['mu_decimal'] != cfg['cf']['mu'] or Fraction(m['mu']) < Fraction(cfg['cf']['mu']):
++        return 'mu %r is not at or above the case mu %s' % (m['mu'], cfg['cf']['mu'])
++    if m['kmax'] != int(cfg['cf'].get('kmax', 4)) or not all('Gw_%d' % k in Z.files for k in range(m['kmax'] + 1)):
++        return 'kmax %r, the run wants %r' % (m['kmax'], cfg['cf'].get('kmax', 4))
++    if any(np.isnan(np.asarray(Z[q % k], float)).any() for k in range(m['kmax'] + 1) for q in ('GJ_%d', 'Gw_%d', 'Gmax_%d')
++           if q % k in Z.files):
++        return 'a NaN in GJ, Gw or Gmax (each value must be an upper end or +inf)'
++    if m.get('phic', 'adopted') != cfg['cf'].get('phic', 'adopted'):
++        return 'written with the %s phic, the run names the %s one' % (m.get('phic', 'adopted'), cfg['cf'].get('phic', 'adopted'))
++    return ''
++
++
+ # ----------------------------------------------------------------------------------------------- D^kappa flags
+ USTAR = {'A': -2.0, 'S': -1.1}
+ 
+@@ -412,6 +584,7 @@
+     D = domain(cfg)
+     cfg['background'] = D.digest()
+     cfg['engine'] = engine_md5s()
++    apply_enable(cfg, a)                # WP-L4: --l4 / --cf at init (absent: the run is exactly a v1 run)
+     cfg['cases'] = D.cases
+     cfg['lref'] = {c: (a.lref if a.lref else LREF[c]) for c in D.cases}
+     cfg['threshold'] = {c: threshold(c) for c in D.cases}
+@@ -561,6 +734,229 @@
+     print(line)
+ 
+ 
++# ----------------------------------------------------------------------------------------------- WP-L4: Lambda_4, Lambda^R_4
++def l4_name(run, lev, ch):
++    return os.path.join(run, 'store', lname(lev), 'c%05d.l4.npz' % ch)
++
++
++def l4_computed_at(cfg, lev):
++    lv = cfg['l4']['levels']
++    return lv == 'all' or int(lev) in [int(q) for q in lv]
++
++
++def l4_level_values(run, lev):
++    """L4x and LR4 over the plan of a level, from its complete l4 records (nan where none), and which cells have one"""
++    P = load_level(run, lev); n = len(P['box'])
++    vals = {q: np.full(n, np.nan) for q in L4N + ['L4']}; got = np.zeros(n, bool)
++    for c in range(int(P['nchunk'])):
++        fn = l4_name(run, lev, c)
++        if not complete(fn):
++            continue
++        Z = np.load(fn); ids = Z['id']; got[ids] = True
++        for q in L4N + ['L4']:
++            vals[q][ids] = Z[q]
++    return vals, got
++
++
++def l4_parents_ready(run, P, sel, cache):
++    """every parent of the cells sel of plan P has a complete l4 record"""
++    for pl in np.unique(P['plev'][sel]):
++        if pl < 0:
++            continue
++        if pl not in cache:
++            cache[pl] = l4_level_values(run, int(pl))[1]
++        if not cache[pl][P['parent'][sel][P['plev'][sel] == pl]].all():
++            return False
++    return True
++
++
++def mock_l4(bx):
++    """launcher and selftest only: 40 x RIG-LIE2's Lambda_3 and Lambda^R_3 at the (1, D_A) point, times 1 + 16 w"""
++    up = json.load(open(os.path.join(HERE, 'ref', 'finalpts.json')))['1A']['upp']
++    w = np.max(bx[:, :, 1] - bx[:, :, 0], axis=1) / 2
++    return {'L4x': 40.0 * up['L'][2] * (1 + 16 * w), 'LR4': 40.0 * up['LR'][3] * (1 + 16 * w), 'lev': {}}
++
++
++def l4_cells(bg, bx, N, log):
++    """letters6 ('only4': the order-six words only) on a list of cells; a failing list is halved, a failing single cell
++    gets +inf (no bound, never a small number)"""
++    import letters6 as L6
++    try:
++        c0 = time.process_time()
++        lt, tm = L6.cell_letters6(bg, bx, N, 'tmk', words='only4')
++        TIMING.append(dict(n=len(bx), cpu=time.process_time() - c0, jets=tm.get('jets'), total=tm.get('total'), wall_parts=dict(tm)))
++        return lt, 0
++    except AssertionError as ex:
++        if len(bx) == 1:
++            log('    cell %s failed: %s' % (bx[0].tolist(), ex))
++            z = np.full(1, np.inf)
++            return {'L4x': z, 'LR4': z, 'lev': {}}, 1
++        h = len(bx) // 2
++        l1, f1 = l4_cells(bg, bx[:h], N, log); l2, f2 = l4_cells(bg, bx[h:], N, log)
++        lev = {}
++        for k in set(l1['lev']) | set(l2['lev']):
++            lev[k] = np.concatenate([l1['lev'].get(k, np.full(h, np.inf)), l2['lev'].get(k, np.full(len(bx) - h, np.inf))])
++        return dict(L4x=np.concatenate([l1['L4x'], l2['L4x']]), LR4=np.concatenate([l1['LR4'], l2['LR4']]), lev=lev), f1 + f2
++
++
++def cmd_l4(a):
++    """Lambda_4 and Lambda^R_4 of one letters chunk, written beside it (cNNNNN.l4.npz + .sha256, atomically), bound to the
++    chunk's bytes.  Per cell: L4x_raw, LR4_raw (this cell's own order-six levels, +inf where not computed), L4x, LR4 (the
++    raw ends intersected with the parent's record: each is an upper end over the cell, so their minimum is), L4 =
++    max(L3, L4x) with L3 the chunk's stored (already intersected) Lambda_3 -- def:tl5-hfg-graded takes Lambda_4 >=
++    Lambda_3 -- and lev_<kind>_3 (the order-six level of each kind, raw)."""
++    run = os.path.abspath(a.run); lev, ch = int(a.lev), int(a.chunk)
++    cfg = cfg_load(run); L4 = cfg.get('l4')
++    if not L4:
++        sys.exit('Lambda_4 is not enabled in this run (wpd.py enable RUN --l4 LEVELS)')
++    fn = os.path.join(run, 'store', lname(lev), 'c%05d.npz' % ch)
++    out = l4_name(run, lev, ch)
++    if complete(out):
++        print('l4 %s/c%05d already complete' % (lname(lev), ch)); return
++    if not complete(fn):
++        sys.exit('letters chunk %s/c%05d is not written: its Lambda_4 waits for it' % (lname(lev), ch))
++    watchdog(MEMLIM, 'l4 %s/%05d' % (lname(lev), ch))
++    Z = np.load(fn); ids = Z['id']; bx = Z['box']; el = Z['elem']; n = len(ids)
++    PL = load_level(run, lev); zplev = PL['plev'][ids]; zpar = PL['parent'][ids]       # from the plan (the chunk carries them too)
++    par = {q: np.full(n, np.inf) for q in L4N}
++    for pl in np.unique(zplev):
++        if pl < 0:
++            continue
++        m = zplev == pl
++        pv, got = l4_level_values(run, int(pl))
++        pi = zpar[m]
++        if not got[pi].all():
++            sys.exit('Lambda_4 records of parents at level %d are missing: %s/c%05d waits for them' % (pl, lname(lev), ch))
++        for q in L4N:
++            par[q][m] = pv[q][pi]
++    comp = l4_computed_at(cfg, lev)
++    mock = bool(cfg.get('mock') or L4.get('mock'))
++    c0, w0 = time.process_time(), time.time(); msgs = []; nfail = 0
++    raw = {q: np.full(n, np.inf) for q in L4N}; levs = {}
++    B = int(getattr(a, 'batch', 0) or L4.get('batch', 16))
++    if comp and mock:
++        r = mock_l4(bx); msgs.append('MOCK: synthetic Lambda_4, not an enclosure')
++        raw = {q: np.asarray(r[q], float).copy() for q in L4N}
++    elif comp:
++        eng_now = engine_md5s()             # as R-WP-D's work: the letters' engine, wpd.py itself excepted
++        diff = sorted(k for k in set(eng_now) | set(cfg['engine']) if k != 'wpd.py' and eng_now.get(k) != cfg['engine'].get(k))
++        if diff:
++            sys.exit('engine files differ from config.json: %s' % ', '.join(diff))
++        import tmk as TK
++        TK.set_order(cfg['K'])
++        D = domain(cfg)
++        if D.digest() != cfg['background']:
++            sys.exit('background digest %s differs from the run\'s %s' % (D.digest(), cfg['background']))
++        assert np.all(el == el[0]), 'a chunk spans two elements'
++        bg = D.bg(el[0])
++        for b0 in range(0, n, B):
++            lt, f = l4_cells(bg, bx[b0:b0 + B], int(L4.get('N', 6)), msgs.append)
++            nfail += f
++            for q in L4N:
++                raw[q][b0:b0 + B] = lt[q]
++            for kk, v in lt['lev'].items():
++                levs.setdefault('lev_%s_%d' % kk, np.full(n, np.inf))[b0:b0 + B] = v
++    for q in L4N:
++        raw[q][~np.isfinite(raw[q])] = np.inf
++    arr = dict(id=ids.astype(np.int64), box=bx)
++    for q in L4N:
++        arr[q + '_raw'] = raw[q]
++        arr[q] = np.minimum(raw[q], par[q])
++    arr['L4'] = np.maximum(Z['L3'], arr['L4x'])
++    arr.update(levs)
++    cpu = time.process_time() - c0
++    meta = dict(version=L4VERSION, kind='l4', level=lev, chunk=ch, computed=bool(comp), mock=mock,
++                chunk_sha256=open(fn + '.sha256').read().split()[0], background=cfg['background'], engine=engine_md5s(),
++                letters6_md5=md5f(os.path.join(L4DIR, 'letters6.py')), N=int(L4.get('N', 6)), K=cfg['K'], words='only4', ncells=n, batch=B, failed=nfail, cpu_s=cpu,
++                wall_s=time.time() - w0, vmhwm_mb=vmhwm(), host=os.uname().nodename, pid=os.getpid(),
++                written=time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()), msgs=msgs, timing=TIMING)
++    arr['meta'] = np.array(json.dumps(meta))
++    atomic_savez(out, **arr)
++    line = '%s l4 %s/c%05d cells %d %s cpu %.1f s (%.2f s/cell) VmHWM %d MB failed %d sha %s' % (
++        meta['written'], lname(lev), ch, n, 'computed' if comp else 'from the parents', cpu, cpu / n, meta['vmhwm_mb'], nfail,
++        open(out + '.sha256').read().split()[0][:16])
++    with open(os.path.join(run, 'chunks.log'), 'a') as f:
++        f.write(line + '\n')
++    print(line)
++
++
++def apply_enable(cfg, a):
++    """WP-L4's config fields from the options of init or enable (a: --l4 LEVELS, --l4-batch, --l4-when, --cf, --cf-mu,
++    --cf-batch, --cf-slice, --cf-grid, --cf-phic, --cf-when, --l4-mock)"""
++    if getattr(a, 'l4', ''):
++        lv = 'all' if a.l4 == 'all' else sorted(set(int(q) for q in a.l4.split(',')))
++        if lv != 'all' and 0 not in lv:
++            raise SystemExit('--l4 must compute level 0 (every other level can take its parents\' values; level 0 has none)')
++        cfg['l4'] = dict(levels=lv, batch=int(a.l4_batch), N=6, words='only4', mock=bool(getattr(a, 'l4_mock', False)),
++                         when=getattr(a, 'l4_when', 'done'))
++    if getattr(a, 'cf', False):
++        if cfg['mode'] != 'prod':
++            raise SystemExit('C_f\'s inputs are per element of production\'s g-hat: a prod run only')
++        fast = getattr(a, 'cf_phic', 'adopted') == 'fast'
++        # batch 0 (the option's default): 12 cells with the fast phic and stage 2 one cell at a time (PHI-F's case-mu
++        # setting: 30.8 + 31.94 n CPU-s, 1.06-1.09 GB at 15), 2 with the adopted one (PHI-C: 1.14 GB for one cell, +0.44 GB
++        # per cell)
++        cfg['cf'] = dict(mu=a.cf_mu or case_mu(cfg), kmax=4, batch=int(a.cf_batch) or (12 if fast else 2), slice=int(a.cf_slice),
++                         grid=([int(q) for q in a.cf_grid.split(',')] if a.cf_grid else None), when=getattr(a, 'cf_when', 'done'))
++        if getattr(a, 'cf_phic', 'adopted') == 'fast':          # PHI-F's code (R-PHI-F's fixed copy) for this job kind only
++            cfg['cf'].update(phic='fast', phic_md5=md5f(PHIC_FAST), s2batch=int(getattr(a, 'cf_s2batch', 1)) or None)
++    if getattr(a, 'l4', '') or getattr(a, 'cf', False):
++        cfg.setdefault('wpl4', []).append(dict(time=time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()), l4=cfg.get('l4'),
++                                               cf=cfg.get('cf'), engine=engine_md5s(), wpd_md5=md5f(os.path.abspath(__file__)),
++                                               letters6_md5=md5f(os.path.join(L4DIR, 'letters6.py'))))
++    return cfg
++
++
++def cmd_enable(a):
++    """switch Lambda_4 and/or C_f's inputs on in an existing run (stop its workers first; resume after).  Nothing written
++    so far changes: the letters chunks stay as they are and the new records are written beside them."""
++    run = os.path.abspath(a.run); cfg = cfg_load(run)
++    if not (a.l4 or a.cf):
++        raise SystemExit('nothing to enable: --l4 LEVELS and/or --cf')
++    if a.l4 and cfg.get('l4'):
++        raise SystemExit('Lambda_4 is already enabled with %s; records written under it would not match' % cfg['l4'])
++    if a.cf and cfg.get('cf'):
++        raise SystemExit('C_f is already enabled with %s' % cfg['cf'])
++    cfg = apply_enable(cfg, a)
++    atomic_write_bytes(os.path.join(run, 'config.json'), json.dumps(cfg, indent=1).encode())
++    print('enabled in %s: l4 %s, cf %s' % (run, cfg.get('l4'), cfg.get('cf')))
++
++
++def check_l4(run, cfg, lev, c, P, Z, cache):
++    """an l4 record of a complete letters chunk Z: '' if good, 'pending' if not yet written, else the problem"""
++    fn = l4_name(run, lev, c); f = os.path.join(run, 'store', lname(lev), 'c%05d.npz' % c)
++    if not os.path.exists(fn):
++        return 'pending'
++    if not complete(fn):
++        return 'CHECKSUM MISMATCH'
++    E = np.load(fn); m = json.loads(str(E['meta']))
++    if m.get('version') != L4VERSION or m['background'] != cfg['background']:
++        return 'version or background differs'
++    if m['chunk_sha256'] != open(f + '.sha256').read().split()[0] or not np.array_equal(E['id'], Z['id']):
++        return 'not bound to this chunk'
++    if bool(m['computed']) != l4_computed_at(cfg, lev):
++        return 'computed %s, the run says %s' % (m['computed'], l4_computed_at(cfg, lev))
++    for q in L4N:
++        if not np.all(E[q] <= E[q + '_raw']):
++            return '%s above its own raw end' % q
++    zplev = P['plev'][Z['id']]; zpar = P['parent'][Z['id']]
++    for pl in np.unique(zplev):
++        if pl < 0:
++            continue
++        if pl not in cache:
++            cache[pl] = l4_level_values(run, int(pl))
++        pv, got = cache[pl]
++        msk = zplev == pl; pi = zpar[msk]
++        if not got[pi].all():
++            return 'a parent has no l4 record'
++        for q in L4N:
++            if not np.all(E[q][msk] <= pv[q][pi]):
++                return '%s not intersected with the parent' % q
++    if not np.array_equal(E['L4'], np.maximum(Z['L3'], E['L4x'])):
++        return 'L4 is not max(L3, L4x)'
++    return ''
++
++
+ # ----------------------------------------------------------------------------------------------- claims, next, refine
+ def claim(run, name):
+     d = os.path.join(run, 'claims', name)
+@@ -577,6 +973,13 @@
+     return sorted(int(os.path.basename(f)[1:3]) for f in glob.glob(os.path.join(run, 'levels', 'L??.npz')))
+ 
+ 
++def wpl4_gate(cfg, kind, ldone):
++    """WP-L4: may next hand out a job of kind 'l4' or 'cf' now?  when = 'done' (the default, also for a record without
++    the field): only once the letters are DONE (DONE.json), so no letters job ever waits for one; 'idle': whenever no
++    letters or G^rho job can be claimed (next tries those first)"""
++    return (cfg.get(kind) or {}).get('when', 'done') == 'idle' or bool(ldone)
++
++
+ def cmd_next(a):
+     """even workers try G^rho elements first, odd workers the letters first; each falls back to the other kind"""
+     run = os.path.abspath(a.run)
+@@ -584,7 +987,11 @@
+     gels = gphi_elements(cfg)
+     gdone = all(complete(os.path.join(run, 'store', 'gphi', 'el_%d_%d.npz' % e)) for e in gels)
+     ldone = os.path.exists(os.path.join(run, 'DONE.json'))
+-    if ldone and gdone:
++    cels = cf_elements(cfg)                                        # WP-L4: C_f's inputs and Lambda_4 (empty unless enabled)
++    cdone = all(complete(os.path.join(run, 'store', 'cf', 'el_%d_%d.npz' % e)) for e in cels)
++    l4done = not cfg.get('l4') or (ldone and all(complete(l4_name(run, lev, c)) for lev in levels_present(run)
++                                                 for c in range(int(load_level(run, lev)['nchunk']))))
++    if ldone and gdone and cdone and l4done:
+         print('DONE'); return
+ 
+     def next_gphi():
+@@ -610,7 +1017,32 @@
+         if not pending and claim(run, 'refine_%s' % lname(lev)):
+             return 'REFINE %d' % lev
+         return None
++
++    def next_cf():
++        for (i, j) in cels:
++            if complete(os.path.join(run, 'store', 'cf', 'el_%d_%d.npz' % (i, j))):
++                continue
++            if claim(run, 'cf/el_%d_%d' % (i, j)):
++                return 'CF %d %d' % (i, j)
++        return None
++
++    def next_l4():
++        if not cfg.get('l4'):
++            return None
++        cache = {}
++        for lev in levels_present(run):
++            P = load_level(run, lev)
++            for c in range(int(P['nchunk'])):
++                if complete(l4_name(run, lev, c)) or not complete(os.path.join(run, 'store', lname(lev), 'c%05d.npz' % c)):
++                    continue
++                if lev > 0 and not l4_parents_ready(run, P, P['chunk'] == c, cache):
++                    continue
++                if claim(run, 'l4_%s/c%05d' % (lname(lev), c)):
++                    return 'L4 %d %d' % (lev, c)
++        return None
+     order = (next_gphi, next_letters) if int(a.wid) % 2 == 0 else (next_letters, next_gphi)
++    order = order + tuple(f for f, kind in ((next_cf, 'cf'), (next_l4, 'l4')) if wpl4_gate(cfg, kind, ldone))
++    # WP-L4: after every letters and G^rho job; with when 'done' (the default) only once the letters are DONE
+     for f in order:
+         r = f()
+         if r:
+@@ -743,6 +1175,11 @@
+         rate = cpu / cells if cells else float('nan')
+         print('%s: %d of %d chunks, %d of %d cells, %.1f CPU-s/cell; still owed at this level %.1f core-hours' % (
+             lname(lev), done, nch, cells, n, rate, (n - cells) * rate / 3600 if cells else float('nan')))
++        if cfg.get('l4'):
++            n4 = [json.loads(str(np.load(l4_name(run, lev, c))['meta'])) for c in range(nch) if complete(l4_name(run, lev, c))]
++            c4 = sum(m['ncells'] for m in n4 if m['computed']); cp4 = sum(m['cpu_s'] for m in n4 if m['computed'])
++            print('   Lambda_4: %d of %d chunks (%s), %.1f CPU-s/cell where computed' % (
++                len(n4), nch, 'computed' if l4_computed_at(cfg, lev) else 'from the parents', cp4 / c4 if c4 else float('nan')))
+         for cs, (nm, nh, kx) in rep.items():
+             print('   %s: %d cells may meet D^kappa, %d hot under rule %r (%.1f %%), largest k3 upper %.2f' % (
+                 cs, nm, nh, cfg['tol'], 100.0 * nh / nm if nm else 0.0, kx))
+@@ -761,6 +1198,8 @@
+     config.json ('extras'), so verify checks every chunk carries it.  Re-running skips chunks already done (resume)."""
+     import importlib.util, pickle
+     run = os.path.abspath(a.run); cfg = cfg_load(run)
++    if a.name == 'l4':
++        sys.exit('the name l4 is taken by the Lambda_4 records (cNNNNN.l4.npz)')
+     spec = importlib.util.spec_from_file_location('wpd_extra_' + a.name, os.path.abspath(a.module))
+     mod = importlib.util.module_from_spec(spec); spec.loader.exec_module(mod)
+     fn_ = getattr(mod, a.func)
+@@ -888,6 +1327,7 @@
+         print('MOCK RUN: synthetic letters for a launcher test; nothing here is an enclosure')
+     bad = 0; missing = 0; summ = {cs: dict(k3=-np.inf, psi=-np.inf, psinu=-np.inf, cells=0) for cs in cfg['cases']}
+     leaves = []                       # the cover: cells not refined further
++    l4ok = l4pend = 0; l4cache = {}
+     _, MARKS = refined_marks(run, levels_present(run))
+     for lev in levels_present(run):
+         P = load_level(run, lev)
+@@ -909,6 +1349,14 @@
+             pe = check_extras(run, cfg, fn, Z)
+             if pe:
+                 print('  %s/c%05d: extras: %s' % (lname(lev), c, '; '.join(pe))); bad += 1; continue
++            if cfg.get('l4'):
++                s4 = check_l4(run, cfg, lev, c, P, Z, l4cache)
++                if s4 == 'pending':
++                    l4pend += 1
++                elif s4:
++                    print('  %s/c%05d: Lambda_4 record: %s' % (lname(lev), c, s4)); bad += 1; continue
++                else:
++                    l4ok += 1
+             okc += 1
+             lf = ~refined[ids]
+             for cs in cfg['cases']:
+@@ -930,6 +1378,19 @@
+             print('gphi element (%d,%d): background differs' % (i, j)); bad += 1; continue
+         print('gphi element (%d,%d): G^rho <= %s over %d cells (mu 1, |J| <= 3), %.0f CPU-s' % (i, j, meta['grho_up6'],
+               int(Z['ncells']), meta['cpu_s_total']))
++    if cfg.get('l4'):
++        print('Lambda_4 records (levels computed: %s): %d complete and consistent, %d pending%s' % (
++            cfg['l4']['levels'], l4ok, l4pend, '; MOCK values' if cfg['l4'].get('mock') else ''))
++    for (i, j) in cf_elements(cfg):
++        fn = os.path.join(run, 'store', 'cf', 'el_%d_%d.npz' % (i, j))
++        if not os.path.exists(fn):
++            print('cf element (%d,%d): not written' % (i, j)); continue
++        s = check_cf(cfg, fn)
++        if s:
++            print('cf element (%d,%d): %s' % (i, j, s)); bad += 1; continue
++        meta = json.loads(str(np.load(fn)['meta']))
++        print('cf element (%d,%d): G^Phi_(k) <= %s for k = 0..%d over %d cells (mu %r >= %s), %.0f CPU-s' % (
++            i, j, meta['gw_up6'], meta['kmax'], int(np.load(fn)['ncells']), meta['mu'], meta['mu_decimal'], meta['cpu_s_total']))
+     done = os.path.exists(os.path.join(run, 'DONE.json'))
+     if missing:
+         print('%d chunk files or gphi elements not written: the summary below is over what is written' % missing)
+@@ -946,6 +1407,274 @@
+ 
+ 
+ # ----------------------------------------------------------------------------------------------- selftest
++def selftest_wpl4(tmp, chk, D):
++    """WP-L4's checks (no letters computed): letters6's word trees and real-word sums; the l4 job on a synthetic two-level
++    run (mock values), its parent intersection, inheritance, binding, scheduling and DONE; enable; the C_f job with a
++    stand-in for prodbg.gphi_element_prod; mu rounding.  Each claim has its negative control."""
++    import io, contextlib, itertools, shutil
++    import che as CH, letters6 as L6
++    def quiet(f, *args):
++        buf = io.StringIO()
++        with contextlib.redirect_stdout(buf):
++            r = f(*args)
++        return r, buf.getvalue()
++    # A. letters6: the trees of the order-six words, and the real-word sums
++    tR = L6.targets_R(range(4, 5)); tB = L6.targets_Z(range(3, 4))
++    roots, kids = L6.tree(tR | tB)
++    nodes = set(roots) | {c for v in kids.values() for c in v}
++    closed = all((z, w[1:]) in nodes for (z, w) in nodes if w) and all(not r[1] for r in roots) and tR <= nodes and tB <= nodes
++    chk('letters6: the word tree of the order-six targets is suffix-closed (%d R words |w| = 4, %d words |w| = 3)' % (len(tR), len(tB)),
++        closed and len(tR) == 157 and len(tB) == 157)
++    cov = []
++    for sw in (False, True):
++        tRo, tBo = L6.targets_only4(sw)
++        cB = set(L6.real_matrix(3, CH.ZR, sw, None)[1]); cR = set(L6.real_matrix(4, ['T'], sw, None)[1])
++        cov.append((cB <= tBo and cR <= tRo, len(cB), len(cR), len(cB - tB), len(cR - tR)))
++    chk('letters6 only4: the words normed are every column of the two new real-word matrices on both chart sides (%d and %d '
++        'labels); negative control: the words of full length alone miss %d and %d of them (K12, K34 shorten words)'
++        % cov[0][1:5], all(c[0] for c in cov) and all(c[3] > 0 and c[4] > 0 for c in cov))
++    rng = np.random.default_rng(7)
++    for kind, m, zrs in (('P', 3, CH.ZR), ('R', 4, ['T'])):
++        M, labs = L6.real_matrix(m, zrs, False, None)
++        vals = {(kind,) + lab: rng.uniform(0, 1, 3) for lab in labs}
++        got = L6.real_level(kind, m, zrs, vals, False, 3)
++        brute = np.zeros(3)
++        for word in itertools.product(CH.RL, repeat=m):
++            for zr in zrs:
++                s = np.zeros(3)
++                for (c, z, w) in CH.expand_abs(word, zr):
++                    s = s + c * vals[(kind,) + CH.canon(z, w)]
++                brute = np.maximum(brute, s)
++        chk('letters6: the matrix form of the real-word bound of %s (|B| = %d) is >= the term-by-term sum and within 1e-11' % (kind, m),
++            np.all(got >= brute) and np.all(got <= brute * (1 + 1e-11)))
++        V = np.stack([vals[(kind,) + lab] for lab in labs]); rmax = int(np.argmax((M @ V)[:, 0]))
++        lab0 = labs[int(np.argmax(M[rmax] * V[:, 0]))]
++        bad = dict(vals); bad[(kind,) + lab0] = np.zeros(3)
++        chk('negative control: dropping the largest term of the maximal real word lowers the %s bound' % kind,
++            L6.real_level(kind, m, zrs, bad, False, 3)[0] < brute[0])
++    # B. a synthetic two-level run with Lambda_4 on level 0 only (mock values)
++    run = os.path.join(tmp, 'run4'); os.makedirs(os.path.join(run, 'store', 'L00'))
++    g = lambda z: math.floor(z / G24) * G24
++    cfg = dict(version=VERSION, mode='prov', seed=1, nt=16, ns=16, nx=16, K=3, N=5, words='full', chunk=4, batch=4, tol=0.08,
++               maxlev=1, background=D.digest(), engine={}, cases=['1A', '1S'], lref={'1A': LREF['1A'], '1S': LREF['1S']},
++               threshold={'1A': threshold('1A'), '1S': threshold('1S')})
++    atomic_write_bytes(os.path.join(run, 'config.json'), json.dumps(cfg).encode())
++    B0 = np.array([[[g(-0.03) - 2 ** -4, g(-0.03) + 2 ** -4], [-0.375, -0.25], [-1.0, -0.875]]])
++    write_level(run, 0, B0, np.zeros((1, 2), np.int64), -np.ones(1, np.int64), np.full((1, len(QN)), np.inf), cfg, D)
++    P0 = load_level(run, 0)
++    rec = dict(box=B0, elem=np.zeros((1, 2), np.int64), id=np.array([0]), parent=np.array([-1]), plev=np.array([-1]),
++               meta=np.array(json.dumps(dict(version=VERSION, background=cfg['background']))))
++    for q in QN:
++        rec[q] = np.array([2.0]); rec[q + '_raw'] = np.array([2.0])
++    for cs in cfg['cases']:
++        rec['may_' + cs], rec['sure_' + cs] = P0['may_' + cs], P0['sure_' + cs]
++    atomic_savez(os.path.join(run, 'store', 'L00', 'c00000.npz'), **rec)
++    Pk, pidx = bisect(B0)
++    write_level(run, 1, Pk, np.zeros((8, 2), np.int64), pidx, np.full((8, len(QN)), 2.0), cfg, D)
++    P1 = load_level(run, 1)
++    rawv = rng.uniform(1.5, 2.5, 8)
++    os.makedirs(os.path.join(run, 'store', 'L01'))
++    chunks = sorted(set(P1['chunk'].tolist()))
++    def put1(meta_extra=None):
++        for c in chunks:
++            m = P1['chunk'] == c; ids = np.nonzero(m)[0]
++            r = dict(box=P1['box'][m], elem=P1['elem'][m], id=ids, parent=P1['parent'][m], plev=P1['plev'][m],
++                     meta=np.array(json.dumps(dict(version=VERSION, background=cfg['background'], **(meta_extra or {})))))
++            for i, q in enumerate(QN):
++                r[q + '_raw'] = rawv[m]; r[q] = np.minimum(rawv[m], P1['pq'][m, i])
++            for cs in cfg['cases']:
++                r['may_' + cs] = P1['may_' + cs][m]; r['sure_' + cs] = P1['sure_' + cs][m]
++            atomic_savez(os.path.join(run, 'store', 'L01', 'c%05d.npz' % c), **r)
++    put1()
++    atomic_write_bytes(os.path.join(run, 'DONE.json'), b'{"complete": true}')
++    A = lambda **kw: type('A', (), kw)
++    # enable: refuses a level list without 0; then switches Lambda_4 on (mock values)
++    try:
++        quiet(cmd_enable, A(run=run, l4='1', l4_batch=4, l4_mock=True, cf=False)); r0 = False
++    except SystemExit:
++        r0 = True
++    quiet(cmd_enable, A(run=run, l4='0', l4_batch=4, l4_mock=True, cf=False))
++    c4 = cfg_load(run)
++    chk('enable: Lambda_4 switched on in a written run (levels [0]); negative control: a level list without 0 is refused',
++        r0 and c4.get('l4', {}).get('levels') == [0] and 'wpl4' in c4)
++    try:
++        quiet(cmd_enable, A(run=run, l4='0', l4_batch=4, l4_mock=True, cf=False)); r1 = False
++    except SystemExit:
++        r1 = True
++    chk('negative control: enabling Lambda_4 twice is refused', r1)
++    nx = lambda w: quiet(cmd_next, A(run=run, wid=w))[1].strip()
++    # when: the letters not DONE and no letters job claimable (level 1's refine held by another worker): 'done' (the
++    # default enable writes) gives WAIT; 'idle' gives "L4 0 0"
++    os.remove(os.path.join(run, 'DONE.json')); claim(run, 'refine_L01')
++    w_done = nx('1'); c4 = cfg_load(run); dflt = c4['l4'].get('when')
++    c4['l4']['when'] = 'idle'; atomic_write_bytes(os.path.join(run, 'config.json'), json.dumps(c4).encode())
++    w_idle = nx('1')
++    c4['l4']['when'] = 'done'; atomic_write_bytes(os.path.join(run, 'config.json'), json.dumps(c4).encode())
++    shutil.rmtree(os.path.join(run, 'claims'), ignore_errors=True)
++    atomic_write_bytes(os.path.join(run, 'DONE.json'), b'{"complete": true}')
++    chk('next: with the letters not DONE and no letters job claimable, when = %r (enable\'s default) gives %r; negative control: '
++        'when = \'idle\' gives %r' % (dflt, w_done, w_idle), dflt == 'done' and w_done == 'WAIT' and w_idle == 'L4 0 0')
++    n1 = nx('1'); n2 = nx('0')
++    chk('next: with the letters DONE it gives "L4 0 0" first, and WAITs (not "L4 1 c") while level 1\'s parents have no record '
++        '(%r, %r)' % (n1, n2), n1 == 'L4 0 0' and n2 == 'WAIT')
++    quiet(cmd_l4, A(run=run, lev='0', chunk='0', batch=0))
++    shutil.rmtree(os.path.join(run, 'claims', 'l4_L00'), ignore_errors=True)
++    got = []
++    for _ in chunks:
++        s = nx('1'); got.append(s)
++        if s.startswith('L4 '):
++            _, lv, cc = s.split(); quiet(cmd_l4, A(run=run, lev=lv, chunk=cc, batch=0))
++    shutil.rmtree(os.path.join(run, 'claims'), ignore_errors=True)       # a worker releases its claim when its job ends
++    E0 = np.load(l4_name(run, 0, 0)); v1, h1 = l4_level_values(run, 1)
++    inh = h1.all() and np.all(v1['L4x'] == E0['L4x'][0]) and np.all(v1['LR4'] == E0['LR4'][0])
++    E1 = np.load(l4_name(run, 1, chunks[0])); m1 = json.loads(str(E1['meta']))
++    chk('l4: level 0 computed, level 1 takes its parent\'s values (child cap parent with +inf raw ends), L4 = max(L3, L4x) (%s)'
++        % got, inh and not m1['computed'] and np.all(np.isinf(E1['L4x_raw']))
++        and np.array_equal(E1['L4'], np.maximum(np.load(os.path.join(run, 'store', 'L01', 'c%05d.npz' % chunks[0]))['L3'], E1['L4x'])))
++    nb, out = quiet(cmd_verify, A(run=run))
++    chk('verify: every Lambda_4 record complete, bound and consistent (%s)' % [l for l in out.splitlines() if 'Lambda_4' in l],
++        nb == 0 and '%d complete and consistent, 0 pending' % (1 + len(chunks)) in out)
++    chk('next: DONE once the letters, G^rho and every Lambda_4 record are written', nx('0') == 'DONE')
++    f1 = l4_name(run, 1, chunks[-1]); keep = open(f1, 'rb').read(); keep_s = open(f1 + '.sha256', 'rb').read()
++    os.remove(f1); os.remove(f1 + '.sha256')
++    s = nx('1')
++    chk('negative control: one Lambda_4 record missing -> not DONE, that chunk is handed out again (%r)' % s, s == 'L4 1 %d' % chunks[-1])
++    shutil.rmtree(os.path.join(run, 'claims'), ignore_errors=True)
++    open(f1, 'wb').write(keep); open(f1 + '.sha256', 'wb').write(keep_s)
++    # negative controls on the records: not intersected with the parent; L4 not max(L3, L4x); not bound to the chunk
++    E = dict(np.load(f1)); good4 = dict(E)
++    E['L4x_raw'] = E['L4x'] * 1.5; E['L4x'] = E['L4x_raw'].copy(); E['L4'] = np.maximum(E['L4'], E['L4x'])
++    atomic_savez(f1, **E)
++    nb1, o1 = quiet(cmd_verify, A(run=run))
++    E = dict(good4); E['L4'] = E['L4x'] * 0.5
++    atomic_savez(f1, **E)
++    nb2, o2 = quiet(cmd_verify, A(run=run))
++    atomic_savez(f1, **good4)
++    put1(meta_extra=dict(rewritten=1))
++    nb3, o3 = quiet(cmd_verify, A(run=run))
++    chk('negative controls: a record not intersected with its parent, one with L4 below max(L3, L4x), and one whose letters '
++        'chunk was rewritten each fail verify', nb1 > 0 and 'not intersected' in o1 and nb2 > 0 and 'max(L3, L4x)' in o2
++        and nb3 > 0 and 'not bound' in o3)
++    put1()                              # the chunks rewritten again (new bytes): their records are redone from the parents
++    for c in chunks:
++        for f_ in (l4_name(run, 1, c), l4_name(run, 1, c) + '.sha256'):
++            os.remove(f_)
++        quiet(cmd_l4, A(run=run, lev='1', chunk=str(c), batch=0))
++    nb5, o5 = quiet(cmd_verify, A(run=run))
++    c4 = cfg_load(run); c4['l4']['levels'] = 'all'
++    atomic_write_bytes(os.path.join(run, 'config.json'), json.dumps(c4).encode())
++    nb4, o4 = quiet(cmd_verify, A(run=run))
++    chk('negative control: records taken from the parents where the run says "computed" fail verify (they pass under levels [0])',
++        nb5 == 0 and nb4 > 0 and 'computed False' in o4)
++    # C. C_f: mu rounding, the job with a stand-in for gphi_element_prod, slices, the record and its checks
++    from fractions import Fraction
++    chk('mu_up: the binary64 mu is at or above the decimal (1e-6 -> next float up, 1e-5 unchanged); negative control: '
++        'binary64 1e-6 is below 10^-6', Fraction(mu_up('1e-6')) >= Fraction('1e-6') > Fraction(1e-6) and mu_up('1e-5') == 1e-5)
++    run5 = os.path.join(tmp, 'run5'); os.makedirs(run5)
++    cfg5 = dict(version=VERSION, mode='prod', case='1S', elements='2,1', gphi=False, background='prod:selftest', K=3,
++                cf=dict(mu='1e-6', kmax=4, batch=3, slice=1, grid=[1, 1, 1]))
++    atomic_write_bytes(os.path.join(run5, 'config.json'), json.dumps(cfg5).encode())
++    calls = []
++    def gep(case, i, j, mu, kmax, grid=None, batch=None, log=None, ckpt=None, max_batches=None):
++        calls.append(dict(mu=mu, kmax=kmax, batch=batch, grid=grid, max_batches=max_batches))
++        st = json.load(open(ckpt)) if os.path.exists(ckpt) else dict(done={})
++        for nb_ in range(3):
++            if max_batches is not None and nb_ >= max_batches:
++                break
++            st['done'].setdefault(str(nb_), dict(cpu=1.0, Gw=[0.1 * (k + 1) * (nb_ + 1) for k in range(kmax + 1)]))
++        json.dump(st, open(ckpt, 'w'))
++        res = {k: dict(GJ=np.array([max(r['Gw'][k] for r in st['done'].values())]), Gmax=max(r['Gw'][k] for r in st['done'].values()),
++                       Gw=max(r['Gw'][k] for r in st['done'].values())) for k in range(kmax + 1)}
++        res.update(ncells=9, ncells_done=3 * len(st['done']), cpu=sum(r['cpu'] for r in st['done'].values()),
++                   complete=len(st['done']) == 3)
++        return res
++    nx5 = lambda: quiet(cmd_next, A(run=run5, wid='0'))[1].strip()
++    atomic_write_bytes(os.path.join(run5, 'DONE.json'), b'{}')          # the letters are done; C_f is what is left
++    seen = []
++    for _ in range(3):
++        s = nx5(); seen.append(s)
++        quiet(cmd_cf, run5, 2, 1, gep, None)
++        shutil.rmtree(os.path.join(run5, 'claims'), ignore_errors=True)
++    fcf = os.path.join(run5, 'store', 'cf', 'el_2_1.npz')
++    Zc = np.load(fcf); mc = json.loads(str(Zc['meta']))
++    chk('cf: three one-batch slices resume one checkpoint and write one record at mu_up(1e-6), kmax 4 (%s)' % seen,
++        seen == ['CF 2 1'] * 3 and [c['max_batches'] for c in calls] == [1, 2, 3] and all(c['mu'] == mu_up('1e-6') and c['kmax'] == 4
++        for c in calls) and float(Zc['Gw_4']) == 0.1 * 5 * 3 and check_cf(cfg5, fcf) == '' and mc['mu'] == mu_up('1e-6'))
++    chk('next: DONE once the C_f record is written', nx5() == 'DONE')
++    gt = [wpl4_gate(dict(cf=dict(when=w)), 'cf', ld) for w in ('done', 'idle') for ld in (False, True)]
++    chk('the CF gate: when \'done\' (and a record without the field) only once the letters are DONE; negative control: '
++        '\'idle\' also before (%s)' % gt, gt == [False, True, True, True] and not wpl4_gate(dict(cf=dict()), 'cf', False)
++        and wpl4_gate(dict(cf=dict()), 'cf', True))
++    Zd = dict(Zc); md = dict(mc); md['mu'] = 1e-6; Zd['meta'] = np.array(json.dumps(md)); atomic_savez(fcf, **Zd)
++    s1 = check_cf(cfg5, fcf)
++    md = dict(mc); md['kmax'] = 3; Zd['meta'] = np.array(json.dumps(md)); atomic_savez(fcf, **Zd)
++    s2 = check_cf(cfg5, fcf)
++    chk('negative controls: a C_f record at binary64 1e-6 (below the case mu) and one with kmax 3 each fail (%s; %s)' % (s1, s2),
++        'not at or above' in s1 and 'kmax' in s2)
++    # a value phic returns that is not finite is recorded as +inf (an upper end); a record carrying a NaN fails check_cf
++    run5b = os.path.join(tmp, 'run5b'); os.makedirs(run5b)
++    atomic_write_bytes(os.path.join(run5b, 'config.json'), json.dumps(dict(cfg5, cf=dict(cfg5['cf'], slice=0))).encode())
++    def gep_nan(*args, **kw):
++        res = gep(*args, **kw); res[2] = dict(GJ=np.array([np.nan]), Gmax=np.nan, Gw=np.nan); return res
++    quiet(cmd_cf, run5b, 2, 1, gep_nan, None)
++    fnb = os.path.join(run5b, 'store', 'cf', 'el_2_1.npz'); Zb = np.load(fnb)
++    Zn = dict(Zc); Zn['Gw_2'] = np.array(np.nan); Zn['meta'] = np.array(json.dumps(mc)); atomic_savez(fcf, **Zn)
++    s4 = check_cf(cfg5, fcf)
++    chk('cf: a G^Phi that phic returns as NaN is recorded as +inf (Gw_2 = %r, finite = %r) and the record passes check_cf; '
++        'negative control: a record carrying a NaN fails it (%s)' % (float(Zb['Gw_2']), bool(Zb['finite']), s4),
++        float(Zb['Gw_2']) == np.inf and bool(np.all(Zb['GJ_2'] == np.inf)) and float(Zb['Gmax_2']) == np.inf
++        and not bool(Zb['finite']) and check_cf(cfg5, fnb) == '' and 'NaN' in s4)
++    # D. the fast phic (PHI-F's case-mu path, R-PHI-F's fixed copy) as an option of the CF job: enable records it and its md5;
++    # in a fresh process it installs as the module 'phic' before prodbg, which then serves it; a wrong md5 and a second
++    # installation are refused; a record written under the other phic fails check_cf
++    import subprocess
++    from types import SimpleNamespace
++    c6 = apply_enable(dict(cfg5, cf=None), SimpleNamespace(l4='', cf=True, cf_mu='1e-6', cf_batch=2, cf_slice=8, cf_grid='',
++                                                          cf_phic='fast'))
++    c7 = apply_enable(dict(cfg5, cf=None), SimpleNamespace(l4='', cf=True, cf_mu='1e-6', cf_batch=2, cf_slice=8, cf_grid='',
++                                                          cf_phic='adopted'))
++    chk('enable --cf-phic fast records the fast phic and its md5 (%s); the default records none' % c6['cf'].get('phic_md5'),
++        c6['cf'].get('phic') == 'fast' and c6['cf'].get('phic_md5') == md5f(PHIC_FAST) and 'phic' not in c7['cf'])
++    bdef = [apply_enable(dict(cfg5, cf=None), SimpleNamespace(l4='', cf=True, cf_mu='1e-6', cf_batch=0, cf_slice=8, cf_grid='',
++                                                              cf_phic=ph))['cf']['batch'] for ph in ('fast', 'adopted')]
++    chk('enable: --cf-batch 0 (the default) gives 12 cells per batch with the fast phic and 2 with the adopted one (%s); an '
++        'explicit batch is kept (%d)' % (bdef, c6['cf']['batch']), bdef == [12, 2] and c6['cf']['batch'] == 2)
++    code = '\n'.join([
++        'import sys, inspect', 'sys.dont_write_bytecode = True', 'sys.path.insert(0, %r)' % HERE, 'import wpd',
++        'try:', '    wpd.load_phic_fast("0" * 32); print("BAD-MD5-ACCEPTED")',
++        'except SystemExit as e:', '    print("md5-refused", "md5" in str(e))',
++        'm = wpd.load_phic_fast(%r)' % c6['cf']['phic_md5'], 'import prodbg',
++        'print("installed", prodbg.PH is m, m.__file__ == wpd.PHIC_FAST, "deep" in inspect.signature(m.gphi_cells).parameters)',
++        'try:', '    wpd.load_phic_fast(%r); print("SECOND-ACCEPTED")' % c6['cf']['phic_md5'],
++        'except SystemExit as e:', '    print("second-refused", "already loaded" in str(e))'])
++    code2 = '\n'.join([
++        'import sys', 'sys.dont_write_bytecode = True', 'sys.path.insert(0, %r)' % HERE, 'import wpd',
++        'm = wpd.load_phic_fast(%r, s2batch=%r)' % (c6['cf']['phic_md5'], c6['cf'].get('s2batch')), 'import prodbg',
++        'w = hasattr(prodbg.PH.gphi_cells, "__wrapped__") and prodbg.PH is m',
++        'm._gphi_cells_orig = lambda *a, **k: k.get("s2batch", "absent")',
++        'print("s2batch", w, prodbg.PH.gphi_cells(0) if w else "-", prodbg.PH.gphi_cells(0, s2batch=5) if w else "-")'])
++    r2 = subprocess.run([sys.executable, '-c', code2], capture_output=True, text=True, timeout=900)
++    o2 = r2.stdout.split()
++    code3 = code2.replace('s2batch=%r)' % c6['cf'].get('s2batch'), 's2batch=None)')
++    r3 = subprocess.run([sys.executable, '-c', code3], capture_output=True, text=True, timeout=900)
++    o3 = r3.stdout.split()
++    r = subprocess.run([sys.executable, '-c', code], capture_output=True, text=True, timeout=900)
++    o = r.stdout.split()
++    chk('the fast phic installs as "phic" before prodbg in a fresh process and prodbg serves it (%s)' % ' '.join(o[2:6]),
++        r.returncode == 0 and o[2:6] == ['installed', 'True', 'True', 'True'])
++    chk('negative controls: a wrong md5 and a second installation are refused (%s; %s)' % (' '.join(o[0:2]), ' '.join(o[6:8])),
++        o[0:2] == ['md5-refused', 'True'] and o[6:8] == ['second-refused', 'True'])
++    chk('enable --cf-phic fast records s2batch %r (PHI-F\'s case-mu setting) and gphi_cells as prodbg calls it then runs stage 2 '
++        'in sub-batches of 1 unless told otherwise (%s); negative control: installed without it, gphi_cells is phic\'s own (%s)'
++        % (c6['cf'].get('s2batch'), ' '.join(o2[1:4]), ' '.join(o3[1:4])),
++        c6['cf'].get('s2batch') == 1 and r2.returncode == 0 and o2 == ['s2batch', 'True', '1', '5']
++        and o3 == ['s2batch', 'False', '-', '-'])
++    Zd = dict(Zc); Zd['meta'] = np.array(json.dumps(mc)); atomic_savez(fcf, **Zd)
++    s3 = check_cf(dict(cfg5, cf=c6['cf']), fcf)
++    chk('negative control: a C_f record written under the adopted phic fails check_cf in a run naming the fast one (%s); '
++        'it passes in its own run' % s3, 'adopted phic' in s3 and check_cf(cfg5, fcf) == '')
++
++
+ def cmd_selftest(a):
+     import tempfile, shutil
+     ok = []; T0 = time.process_time()
+@@ -1150,6 +1879,7 @@
+             cmd_refine(type('A', (), {'run': run, 'lev': '1'}))
+         chk('negative control: under the threshold rule the same leaves are not hot (DONE, no level 2)',
+             os.path.exists(os.path.join(run, 'DONE.json')) and not os.path.exists(os.path.join(run, 'levels', 'L02.npz')))
++        selftest_wpl4(tmp, chk, D)
+     finally:
+         shutil.rmtree(tmp, ignore_errors=True)
+     print('selftest: %d of %d passed, %.1f CPU-s' % (sum(ok), len(ok), time.process_time() - T0))
+@@ -1174,6 +1904,31 @@
+     p.add_argument('--chart', default='global', choices=['global', 'element'])
+     p.add_argument('--no-gphi', action='store_true'); p.add_argument('--gphi-batch', type=int, default=8)
+     p.add_argument('--gphi-grid', default='', help='tests only: nt,ns,nxh of the G^rho cells (default: PHI-C\'s widths)')
++
++    def wpl4_opts(p):
++        p.add_argument('--l4', default='', help='WP-L4: compute Lambda_4, Lambda^R_4 on these levels ("0", "0,1", "all"); '
++                                                'the other levels take their parents\' records')
++        p.add_argument('--l4-batch', type=int, default=32,
++                       help='cells per letters6 call (default 32: one call per chunk of a run at chunk 32; the cost of a call is '
++                            'mostly fixed, so a larger batch is cheaper per cell; the worker halves it on the memory limit)')
++        p.add_argument('--l4-mock', action='store_true', help=argparse.SUPPRESS)
++        p.add_argument('--l4-when', default='done', choices=['done', 'idle'],
++                       help='done: L4 jobs only once the letters are DONE (they never delay K3); idle: also whenever no letters '
++                            'or G^rho job can be claimed')
++        p.add_argument('--cf', action='store_true', help='WP-L4: C_f\'s inputs (G^Phi_(k), k <= 4, at the case mu) per element')
++        p.add_argument('--cf-mu', default='', help='decimal mu (default: the case mu of k3b.CASES)')
++        p.add_argument('--cf-batch', type=int, default=0, help='cells per batch (default: 12 with --cf-phic fast, 2 with the adopted phic)')
++        p.add_argument('--cf-slice', type=int, default=8)
++        p.add_argument('--cf-grid', default='', help='tests only: nt,ns,nxh of the C_f cells (default: the G^rho cells)')
++        p.add_argument('--cf-phic', default='adopted', choices=['adopted', 'fast'],
++                       help='adopted: code/phic.py (PHI-C, WP-D\'s copy); fast: l4/phic_fast.py (PHI-F\'s case-mu path, R-PHI-F\'s fixed copy)')
++        p.add_argument('--cf-when', default='done', choices=['done', 'idle'], help='as --l4-when, for the CF jobs')
++        p.add_argument('--cf-s2batch', type=int, default=1, help='with --cf-phic fast: stage 2 in sub-batches of this many cells '
++                                                                 '(PHI-F\'s case-mu setting 1; 0 = the whole batch)')
++    wpl4_opts(p)
++    p = sp.add_parser('enable'); p.add_argument('run'); wpl4_opts(p)
++    p = sp.add_parser('l4'); p.add_argument('run'); p.add_argument('lev'); p.add_argument('chunk'); p.add_argument('--batch', type=int, default=0)
++    p = sp.add_parser('cf'); p.add_argument('run'); p.add_argument('i', type=int); p.add_argument('j', type=int)
+     p = sp.add_parser('next'); p.add_argument('run'); p.add_argument('wid', nargs='?', default='0')
+     p = sp.add_parser('work'); p.add_argument('run'); p.add_argument('lev'); p.add_argument('chunk'); p.add_argument('--batch', type=int, default=0)
+     p = sp.add_parser('refine'); p.add_argument('run'); p.add_argument('lev')
+@@ -1199,4 +1954,7 @@
+     elif a.cmd == 'validate': sys.exit(1 if cmd_validate(a) else 0)
+     elif a.cmd == 'progress': cmd_progress(a)
+     elif a.cmd == 'addq': cmd_addq(a)
++    elif a.cmd == 'enable': cmd_enable(a)
++    elif a.cmd == 'l4': cmd_l4(a)
++    elif a.cmd == 'cf': cmd_cf(os.path.abspath(a.run), a.i, a.j)
+     elif a.cmd == 'selftest': sys.exit(cmd_selftest(a))

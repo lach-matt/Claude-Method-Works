@@ -1,0 +1,22 @@
+2026-12-11T22:31:47Z start (11611 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpd/wpd.py selftest
+  PASS record roundtrip and checksum
+  PASS negative control: a flipped byte fails the checksum
+  PASS negative control: a file without its .sha256 is not complete
+  PASS children tile the parent on the 2^-24 grid
+  PASS an odd grid width still bisects on the grid
+  PASS negative control: a one-grid-step cell refuses to bisect
+  PASS seed 1: level 0 tiles [-1.000000, 1.000000] x [-1, 1]^2 on the grid, no cell straddles x = 0
+  PASS seed 1: D^kappa(D_A) cells are D^kappa(D*) cells (2048 of 4096; 4096)
+  PASS seed 2: level 0 tiles [-1.000000, 1.000000] x [-1, 1]^2 on the grid, no cell straddles x = 0
+  PASS seed 2: D^kappa(D_A) cells are D^kappa(D*) cells (2048 of 4096; 4096)
+  PASS the cell at RIG-LIE2's point of L for 1A surely meets D^kappa
+  PASS the cell at RIG-LIE2's point of L for 1S surely meets D^kappa
+  PASS negative control: a cell at t = 0.99 misses D^kappa(D_A)
+  PASS k3 from the record equals k3b.k3 bitwise
+  PASS k3 is nondecreasing in a letter
+  PASS negative control: lowering a letter lowers k3 somewhere
+  PASS children intersected with the parent pass verify (4 raw values above the parent clipped)
+  PASS negative control: children NOT intersected with the parent fail verify (2 chunks)
+  PASS negative control: a damaged chunk fails verify
+selftest: 19 of 19 passed, 0.6 CPU-s
+2026-12-11T22:31:51Z end rc=0

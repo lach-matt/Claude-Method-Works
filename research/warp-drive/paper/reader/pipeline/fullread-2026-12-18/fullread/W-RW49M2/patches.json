@@ -1,0 +1,62 @@
+[
+ {
+  "id": "W-RW49M2-1",
+  "file": "83-localised-data.md",
+  "old": "conditions depend only on k, u_1, v_1, δ_1, the background, the background phases of the further families, the\nsets 𝒦_A′ of [[thm:loc-t5]] and the numbers fixed below in terms of these, and not on ε.",
+  "new": "conditions depend only on k, u_1, v_1, δ_1, the background, the background phases of the further families, the\nsets 𝒦_A′ and the number δ_𝒦 of [[thm:loc-t5]] and the numbers fixed below in terms of these, and not on ε."
+ },
+ {
+  "id": "W-RW49M2-2",
+  "file": "83-localised-data.md",
+  "old": "neighbourhood of 𝒦_A in N satisfying (F-a) and (F-b). Fix δ_2, η_2 > 0 and let 𝒦_A^♯ be the union of 𝒦_A′ and, near each\naxis i at which A crosses an edge, of the caps {ρ_i ≤ 3δ_2} of the sections {ů_A = c} of that edge, the background's\nA-sections, that meet the η_2-neighbourhood of 𝒦_A′ ∩ {ρ_i ≤ 3δ_2} in the edge; for δ_2 and η_2 small it is compact,\nG-invariant and satisfies (F-a) and (F-b), lying near 𝒦_A′. Let 𝒯̊_A be the union of the integral curves of P̊_A in F ∩",
+  "new": "neighbourhood of 𝒦_A in N satisfying (F-a) and (F-b). Fix δ_2, η_2 > 0 and let 𝒦_A^♯ be the union of the set\nof the points of N at distance at most η_2 from 𝒦_A′ and, near each axis i at which A crosses an edge, of the caps\n{ρ_i ≤ 3δ_2} of the sections {ů_A = c} of that edge, the background's A-sections, that meet the η_2-neighbourhood\nof 𝒦_A′ ∩ {ρ_i ≤ 3δ_2} in the edge; for δ_2 and η_2 small it is compact, G-invariant and satisfies (F-a) and (F-b),\nlying near 𝒦_A′, which is compact and satisfies them, the crossing sets being open. Let 𝒯̊_A be the union of the\nintegral curves of P̊_A in F ∩"
+ },
+ {
+  "id": "W-RW49M2-3",
+  "file": "83-localised-data.md",
+  "old": "Borel sums of q_A beyond v_1 and u_1 being multiplied by β_A(v − v_1), respectively β_A(u − u_1), with β_A smooth, equal\nto 1 near 0 and to 0 beyond a length ℓ_A ≤ δ_1 so small that (F-a) and (F-b) hold for the extended data with the\nextended supports, which lie in the interior of 𝒦_A′ and are again denoted 𝒦_A; their sizes are then at most Cε\nin C^(m_0).",
+  "new": "Borel sums of q_A beyond v_1 and u_1 being multiplied by β_A(v − v_1), respectively β_A(u − u_1), with β_A smooth, equal\nto 1 near 0 and to 0 beyond the length ℓ_A := min(δ_1, δ_𝒦/2), δ_𝒦 of [[thm:loc-t5]]. The extended supports lie within\nℓ_A of 𝒦_A, so at distance at least δ_𝒦/2 from N ∖ 𝒦_A′ and in the interior of 𝒦_A′; so they satisfy (F-a) and\n(F-b), as 𝒦_A′ does, and are again denoted 𝒦_A. The extended data are of size at most Cε in C^(m_0)."
+ },
+ {
+  "id": "W-RW49M2-4",
+  "file": "83-localised-data.md",
+  "old": "vanish; the crossing sets are open and contain the compact set 𝒦_A ∩ {v = v_1}, so for ℓ_A small the extended support\nlies in them, away from S_c and, lying within ℓ_A of 𝒦_A, in the interior of 𝒦_A′. (b) In the double-null form",
+  "new": "vanish; so, β_A vanishing beyond ℓ_A, the extended support lies within ℓ_A ≤ δ_𝒦/2 of 𝒦_A. The points of N ∖\n𝒦_A′ are at distance more than δ_𝒦 from 𝒦_A, hence more than δ_𝒦/2 from the extended support, which therefore lies\nin the interior of 𝒦_A′; so (F-a) and (F-b) hold for it as for 𝒦_A′. (b) In the double-null form"
+ },
+ {
+  "id": "W-RW49M2-5",
+  "file": "83-localised-data.md",
+  "old": "the far cuts, as we may, 𝒯̊_A lying in [0, l_u) × [0, l_v) and the supports of the data in {u ≤ u_1 + ℓ_A} ∪ {v ≤ v_1 +",
+  "new": "the far cuts, as we may, 𝒯̊_A lying in [0, l_u) × [0, l_v) and the supports of the data in {u ≤ u_1 + ℓ_A} ∩ {v ≤ v_1 +"
+ },
+ {
+  "id": "W-RW49M2-6",
+  "file": "83-localised-data.md",
+  "old": "𝒦_A′ lies within Cε of the background's section through it, which passes within Cε of x; so for ε small 𝒦_A″ lies, with\na neighbourhood, in 𝒦_A^♯. 𝒦_A″ is cap-closed: with a point y with ρ_i(y) ≤ 2δ_2 it contains the cap {ρ_i ≤ 2δ_2} of the",
+  "new": "𝒦_A′ lies within Cε of the background's section through it, which passes within Cε of x; so for ε small 𝒦_A″ lies, with\na neighbourhood, in 𝒦_A^♯, which contains the points of N within η_2 of 𝒦_A′. 𝒦_A″ is cap-closed: with a point y\nwith ρ_i(y) ≤ 2δ_2 it contains the cap {ρ_i ≤ 2δ_2} of the"
+ },
+ {
+  "id": "W-RW49M2-7",
+  "file": "83-localised-data.md",
+  "old": "([[def:loc-t5-family]]) satisfying (F-a), (F-b) and (F-c); fix for each A a compact G-invariant neighbourhood 𝒦_A′ of\n𝒦_A in N satisfying (F-a) and (F-b). Let ε be the largest size in C^(m_1) of the cone data and of the U_A − ů_A and q_A.",
+  "new": "([[def:loc-t5-family]]) satisfying (F-a), (F-b) and (F-c); fix for each A a compact G-invariant neighbourhood 𝒦_A′ of\n𝒦_A in N satisfying (F-a) and (F-b), and fix δ_𝒦 > 0 such that, for every A, 𝒦_A′ contains the points of N at\ndistance at most δ_𝒦 from 𝒦_A. Let ε be the largest size in C^(m_1) of the cone data and of the U_A − ů_A and q_A."
+ },
+ {
+  "id": "W-RW49M2-8",
+  "file": "83-localised-data.md",
+  "old": "u_1, v_1, δ_1, the background, the ů_A and the 𝒦_A′, such that for ε ≤ ε_0:",
+  "new": "u_1, v_1, δ_1, the background, the ů_A, the 𝒦_A′ and δ_𝒦, such that for ε ≤ ε_0:"
+ },
+ {
+  "id": "W-RW49M2-9",
+  "file": "83-localised-data.md",
+  "old": "𝒦_A″ in the interior of 𝒦_A′, on which U and the state of g̃ agree with all derivatives. The phases of A of U_1 and of U",
+  "new": "𝒦_A″ in the interior of 𝒦_A′, on which U and the state of g̃ agree with all derivatives. 𝒦_A″ lies within η + Cδ_2\nof the G-invariant set 𝒦_A, whose points are at distance at least δ_𝒦/2 from N ∖ 𝒦_A′ ([[lem:loc-t5-jets]] (a));\nso η and δ_2, and with them the smallness conditions on ε and ε_2 here, depend only on δ_𝒦, the 𝒦_A′, the ů_A and\nthe background. The phases of A of U_1 and of U"
+ },
+ {
+  "id": "W-RW49M2-10",
+  "file": "83-localised-data.md",
+  "old": "agree with the old ones on N ∖ N_c. Take 𝒦_A′ for A ∈ 𝒢 a neighbourhood of supp q_A ∖ int N_0, the same for every χ_c,\nand ξ_A, ψ_A, t_A built from it, and take δ_♮ ≤ w/4. [[thm:loc-t5]] and its proof give U, a class solution on 𝒯 ⊃",
+  "new": "agree with the old ones on N ∖ N_c. Take 𝒦_A′ for A ∈ 𝒢 a neighbourhood of supp q_A ∖ int N_0, the same for every χ_c,\nand ξ_A, ψ_A, t_A built from it, and take δ_𝒦 so small that 𝒦_A′ contains, for A ∈ 𝒢, the points of N at distance at\nmost δ_𝒦 from supp q_A ∖ int N_0, which contains supp(χ_c q_A); so 𝒦_A′ and δ_𝒦 serve every χ_c. Take δ_♮ ≤ w/4.\n[[thm:loc-t5]] and its proof give U, a class solution on 𝒯 ⊃"
+ }
+]

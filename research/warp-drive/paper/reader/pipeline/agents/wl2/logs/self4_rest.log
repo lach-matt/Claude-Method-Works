@@ -1,0 +1,7 @@
+15:16:55 start self4_rest avail 11556: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/code/wdself4.py fam1 zeta1 covq leaf
+fam1 {"qcells": 60, "pieces": 159304, "table_below_direct": 0, "deep_sets_value": 22927, "terms2_below_direct": 0, "L_brackets_ge_L0": true, "L4_bracket_rise_median": 0.025232263937647215, "control_deep_at_bi": 22927, "control_decay_at_t2lo": 117554, "control_no_deep": 22927, "control_extra_piece": 0, "L_shares": {"0": 0.2607879638671875, "1": 0.5675430297851562, "4": 0.156402587890625, "16": 0.01526641845703125}, "ok": false, "cpu_s": 43.2, "VmHWM_MB": 495.9140625}
+zeta1 {"cells": 300, "points": 1800, "u1_violations": 0, "u1inv_violations": 0, "control_swapped_u1": 1682, "control_swapped_u1inv": 1759, "zeta_q_range": [0.49129175383396967, 0.8651883967381616], "ok": true, "cpu_s": 24.7, "VmHWM_MB": 546.828125}
+covq {"cells": 10, "points": 40, "krec_violations": 0, "entry_violations": 0, "krec_formula_wired": true, "o2_below_table_frac": {"z1u": 1.0, "z2u": 1.0, "rsharp": 1.0}, "control_zero_z_violations": 12, "ok": true, "cpu_s": 27.5, "VmHWM_MB": 546.828125}
+leaf {"s1": true, "xpsi": true, "xpsiq": true, "b7_by_hand_equal": true, "control_wpf_b7_differs": 24921, "b7_rc7cr_le_wpf": true, "krec_at_leaf_s1_equal": true, "control_wpf_s1_cells_differ": 711, "ok": true, "cpu_s": 26.2, "VmHWM_MB": 552.29296875}
+FAIL
+TIME cpu_user 120.7 cpu_sys 1.2 wall 387 maxrss_MB 552 rc 0

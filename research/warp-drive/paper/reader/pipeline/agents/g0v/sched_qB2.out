@@ -1,0 +1,25 @@
+10:45:05 started 1 4 -2.0 C 3e-05,1e-05,3e-06 G0V_NWD=0.5
+10:45:20 started 2 4 -2.0 C 0.0001,3e-05,1e-05 G0V_NWD=0.5
+10:47:26 started 1 4 -1.1 C 3e-06,1e-06,3e-07 G0V_NWD=0.5
+10:47:51 started 2 4 -1.1 C 3e-05,1e-05,3e-06 G0V_NWD=0.5
+10:51:56 started 1 6 -2.0 C 3e-05,1e-05,3e-06 G0V_NWD=0.5
+10:52:21 started 2 6 -2.0 C 0.0001,3e-05,1e-05 G0V_NWD=0.5
+10:54:46 started 1 6 -1.1 C 3e-06,1e-06,3e-07 G0V_NWD=0.5
+10:55:11 started 2 6 -1.1 C 1e-05,3e-06,1e-06 G0V_NWD=0.5
+10:59:47 started 1 4 -2.0 FC 3e-05,1e-05,3e-06 G0V_NWD=0.5
+11:00:12 started 2 4 -2.0 FC 0.0001,3e-05,1e-05 G0V_NWD=0.5
+11:02:27 started 1 4 -1.1 FC 3e-06,1e-06,3e-07 G0V_NWD=0.5
+11:02:42 started 2 4 -1.1 FC 3e-05,1e-05,3e-06 G0V_NWD=0.5
+11:06:58 started 1 6 -2.0 FC 3e-05,1e-05,3e-06 G0V_NWD=0.5
+11:07:23 started 2 6 -2.0 FC 0.0001,3e-05,1e-05 G0V_NWD=0.5
+11:09:48 started 1 6 -1.1 FC 3e-06,1e-06,3e-07 G0V_NWD=0.5
+11:10:13 started 2 6 -1.1 FC 1e-05,3e-06,1e-06 G0V_NWD=0.5
+11:14:59 started 1 4 -2.0 KC 3e-05,1e-05,3e-06 G0V_NWD=0.5
+11:15:24 started 2 4 -2.0 KC 0.0001,3e-05,1e-05 G0V_NWD=0.5
+11:17:19 started 1 4 -1.1 KC 3e-06,1e-06,3e-07 G0V_NWD=0.5
+11:17:44 started 2 4 -1.1 KC 3e-05,1e-05,3e-06 G0V_NWD=0.5
+11:21:39 started 1 6 -2.0 KC 3e-05,1e-05,3e-06 G0V_NWD=0.5
+11:22:14 started 2 6 -2.0 KC 0.0001,3e-05,1e-05 G0V_NWD=0.5
+11:24:19 started 1 6 -1.1 KC 3e-06,1e-06,3e-07 G0V_NWD=0.5
+11:25:05 started 2 6 -1.1 KC 1e-05,3e-06,1e-06 G0V_NWD=0.5
+11:29:55 qB2.txt done

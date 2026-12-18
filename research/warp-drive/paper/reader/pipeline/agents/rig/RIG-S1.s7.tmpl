@@ -1,0 +1,22 @@
+## RIG-S1.7 The dense node set, (1, D_A) (computed)
+
+**The node set** (`mkgrid2.py`, `dA2/grid.npz`): t on 95 Lobatto nodes (G0w's 48 among them) restricted to u ≤ −2 with u = −2 added
+as a node: 48 t-nodes in D_A against G0w's 24, whose last is u = −2.0228, so G0w's grid never reaches u* = −2; σ on 73 Lobatto nodes
+(G0w's 37 among them); x on G0w's 15 Gauss nodes plus the axes x = ±(1 − 10⁻⁵) (`xeps.py`: every per-node quantity is stable to
+10⁻⁶ as the axis is approached, and one, P₀, breaks at 10⁻⁷ in floating point). 2× in u and v, the axes and u = −2 included:
+48 × 73 × 17 = 59,568 nodes against G0w's 24 × 37 × 15. The per-node data come from the same pipeline as G0w's (`prep_nodes.py`,
+which reproduces G0w's cdb and exactm bit-exactly on G0w's nodes) and the fields from jets (`zfields.py`).
+
+**The choices are fixed in advance** on G0w's grid and carried to the dense nodes as the continuous interpolants of item 5: 𝔫
+multilinear, υ in its split variable, the rates piecewise linear (in u and v for the program; in τ₁, τ₂ with everything on). No
+choice is re-optimised on the dense nodes, so every difference below is sampling. Two pairs, each dense run against the run on
+G0w's grid that made its choices: the program as G0w ran it (G0w's choices, `save_s1_-2.0_1e-5.npz`, against w5base, which the
+loaded choices reproduce bit for bit) and everything on (allP's own choices, `save_s1_-2.0_1e-5_allP.npz`, against w5allPsv).
+
+DENSE-TABLE
+
+DENSE-READ
+
+**Not run** (scripts ready, `RIG-S1.9`): the dense node sets of (2, D_A) (dA2, seed 2) and of D* (`dS15`: 71 × 55 × 17 = 66,385
+nodes, 1.5× in u and v, u* = −1.1 a node), each ≈ 40 minutes of per-node data and two levelS runs; and the local ascent from the
+largest values of each aggregate.

@@ -1,0 +1,1 @@
+1S x1.01: 50239 cells, 753585 pieces | min B diag -2.136, min coupling part 9.88e-324 | delta (Lemma 8, |Mbar|) min 0.009996 | delta with W = |B| + couplings: min 0.009996; pieces with rhoW > rho: 0, max rhoW - rho 2.109e-15 | uniform input widening 0.1990 %: max lambda 0.99624229 | needed (1+d)^5-1 <= 0.009996, i.e. d <= 0.1991 % | cpu 115.5 VmHWM 196

@@ -1,0 +1,33 @@
+2026-12-12T14:22:55Z start (11570 MB available): python3 vm.py code/cpfself2.py
+weights  PASS  control caught  theta/U {"Wk": 2.0, "WG": 2.0, "WB": 2.0, "WR": 2.0}; control Wk 10.00
+gram     PASS  control caught  bound 1.250000 >= 1.25; without the off-diagonal radius 1.000000
+gram2    PASS  control caught  R-WP-CPL M1 model: bound 1.309017 >= 1.309017; with the replaced radius 1.250000
+vertex   PASS  control caught  bound 1.762310562561776, sampled max 1.759438958160799; without degree >= 2: 1.512311; centre for vertices: 1.250000
+vertex2  PASS  control caught  bound 1.812311, sampled max of a member 1.809017; remainder left out of hi 1.762311
+cover    PASS  control caught  320 leaves x counts covered exactly; one left out caught True; inward rounding caught True
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/vm.py", line 14, in <module>
+    runpy.run_path(sys.argv[0], run_name='__main__')
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen runpy>", line 294, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "code/cpfself2.py", line 426, in <module>
+    kept(); t_cover(); t_counts(); t_meet(); t_pin(); t_refuse(); t_bind(); t_interior()
+                       ~~~~~~~~^^
+  File "code/cpfself2.py", line 179, in t_counts
+    w = [float(2 ** rng.integers(-9, -2)) for _ in range(3)]
+               ~~^^~~~~~~~~~~~~~~~~~~~~~
+ValueError: Integers to negative integer powers are not allowed.
+[vm] ball      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/ball.py
+[vm] tmk       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/tmk.py
+[vm] bjet      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/bjet.py
+[vm] cells     /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/cells.py
+[vm] cells3    /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/cells3.py
+[vm] che       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/che.py
+[vm] letters   /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/letters.py
+[vm] cpl       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/cpl.py
+[vm] cpf       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/cpf.py
+[vm] cpfp      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/cpfp.py
+[vm] VmHWM 68404 kB, CPU 3.3 s
+2026-12-12T14:23:01Z end rc=1

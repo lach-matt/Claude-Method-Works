@@ -1,0 +1,32 @@
+G^v_vv: OK
+G^r_vv: OK
+G^r_vr: OK
+angular Christoffels of eq:bondi-gamma-0: OK
+nonzero symbols outside eq:bondi-gamma-0: []
+R_vr (eq:bondi-ric-0): OK
+det gamma_P = c^2 s^2: OK
+R_vv (eq:bondi-ric-0): OK
+R_22 (eq:bondi-ric-0): OK
+R_23 (eq:bondi-ric-0): OK
+R_24 (eq:bondi-ric-0): OK
+R_33 (eq:bondi-ric-0): OK
+R_34 (eq:bondi-ric-0): OK
+R_44 (eq:bondi-ric-0): OK
+Vaidya: R_vr = 0  R_vv = 3*Derivative(mu(v), v)/(2*r**3)
+dG^v_vth: OK
+dG^r_vth: OK
+dG^r_rth: OK
+dG^r_AB = -r^2 (D_A U_B + D_B U_A)/2: OK
+dG^th_vv: OK
+dG^th_vr: OK
+dG^C_AB = -r U^C gamma_AB: OK
+nonzero linear symbols outside eq:bondi-gamma-u: []
+dR_vr: OK
+dR_vv: OK
+dR_22: OK
+dR_23: OK
+dR_24: OK
+dR_33: OK
+dR_34: OK
+dR_44: OK
+EXIT 0

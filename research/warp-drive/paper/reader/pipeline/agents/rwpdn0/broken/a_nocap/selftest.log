@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpdn0/broken/a_nocap/seed.py", line 560, in <module>
+    ok, _ = selftest()
+            ~~~~~~~~^^
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpdn0/broken/a_nocap/seed.py", line 529, in selftest
+    ser = seed_xi_series(xs, 12)
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpdn0/broken/a_nocap/seed.py", line 382, in seed_xi_series
+    assert n <= ctx.cap, ('series cap', ctx.cap, n)
+           ^^^^^^^^^^^^
+AssertionError: ('series cap', 10, 13)
+exit 1

@@ -1,0 +1,103 @@
+You are R-WP-G1, an independent line-by-line reader for the reader's edition of the mathematics paper "Five-Dimensional
+Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes". For case (1, D_A), Appendix C's closing chain reads
+row constants that G must form from the jets pass p1A's store (S/wpdp/runs/p1A, live): R_ρ, R₀, r_Mρ, r_M0, C_ρε,
+c_εM, with η₀^♯ = min(𝔰₁/2, (r/2)/(R₀ + r_M0), 𝔰₁/(4s_η0)). A builder, WP-G1, was asked to build G's side: the m1
+adapter, the 𝔣 port, and the row constants. Its report (notes/reports/WP-G1.md, md5 0dc97a23, rewrapped by the
+coordinator from its hand-back, S/reader/reports/WP-G1.md 0abb174d, because its own write was refused) claims:
+- nothing is PROVED yet: R_ρ and R₀ are built and run end to end but FLOAT, since F's two constants, f0/f1 and the
+  letters are stand-ins; labels PROVED, CHOICE, computed, FLOAT, estimated as it defines them;
+- m1.py (b2c56e4c), an M1Provider with SLAB-G's interface over the stub or WP-PROV2's SlabStore, serving zfr (PROVED,
+  from PORT-B's sup_s1_A_o1.npz fe9cfe91), f2o and f2i (PROVED for the CHOICE of weights), f0 and f1 (PROVED only with
+  the C0 table, not run; FLOAT now), C1, krec, CP0 (hook, FLOAT); box lookup on PORT-B's 19,833 order-1 boxes;
+- fport.py (c8fd0ca4): 𝔣₀ = κ₀/c + ½|T|‖C_(·0)‖(1/z̲ + 1/c), 𝔣₁ = κ₀ + ½|T|‖C_(·0)‖ (87:5825–5826), |T| = 2√c Ω̂
+  (87:4562), the 𝔣₂ branch of lem:tl5-hfv-conv decided per cell by outward bounds of c/z̲² + 1/z̲ ≤ 2 (87:6398),
+  never taken; the j-forms of lem:tl5-hfj-conv (87:9236–9244, closing at 9271–9272) with 𝔫 = min(z̲/c, 1), a CHOICE;
+- the factorisation K^D_ρ = KDf(C_(P,ρ)^v, C_(P,ρ)^v k_B) = C_(P,ρ)^v·K^D(1, k_B) (def:tl5-hfd-constants 7413–7416),
+  giving R_ρ ≤ sup C_(P,ρ)^v·Φ and R₀ ≤ sup C_(P,0)^v·Φ under the K₀ condition C_(P,0)^0 k_A ≤ C_(P,0)^v k_B (measured
+  ≤ 0.66 at every dump node, not proved), with Φ := μ^(−3/2)(∫sup(f0 + f2o K^D(1,k_B)) + ∫sup(f1 + f2i K^D(1,k_B)));
+- values on the stub at K = 50: Φ = 4.50781e13, R_ρ = 2.26667e16 and R₀ = 1.85142e15 with F's stand-ins 502.833 and
+  41.0713 (FLOAT), per-cell R_ρ 5.84403e15 and R₀ 1.10141e15; against the case file's R_rho 1.65172e15 and R_0
+  2.35164e14 at θ = 0.6875; on the level-0 store copy (digest f10569a9, unmoved), per-cell R₀ = 6.56257e17, Φ =
+  3.13047e16, R_ρ = 1.57410e19, R₀ = 1.28573e18, about 600 times the stub, attributed by diag_store.py to the level-0
+  letters in two bands (v ∈ [1.74, 1.87] and [2.13, 2.26], u from −4.6 to −2.0, x pieces in [−0.25, 0.125]), standing
+  about 1.75 decades per order above the stub;
+- r_M0/R₀ below 10⁻⁶ everywhere, so r_M0's FLOAT label moves η₀^♯ by less than one part in a million; r_Mρ, r_M0,
+  C_ρε, c_εM not built (carried from the case file, NOT BUILT), for want of producers of S_M's and S_norm's point
+  functions;
+- selftests S0–S10 and negative controls NC1–NC4 pass (selftest_final.json 062f944a), rowc 7/7 with refusal controls;
+  costs and a post-pass run procedure (§6), tested end to end at K = 3 on the store copy; eight hook points (§4).
+Your job is to find out whether these claims are true, whether every enclosure holds, and whether the procedure is
+safe. Nothing WP-G1 says counts until you have checked it.
+
+- Working directory: /home/user/Claude-Method-Works/research/warp-drive/paper/reader/, branch ccr-af9edcf6-9a60sz.
+  Absolute paths. Scratchpad /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad,
+  written S/ below. Work in S/rwpg1/ only.
+
+WHAT YOU READ.
+- The report notes/reports/WP-G1.md; WP-G1's brief S/brief_wpg1.txt; everything it wrote, S/wpg1/ (NOTES.md first;
+  code/ with code.md5 a49ca925; out/; data/ with SOURCE.md5; vendor/, pb/, g0/; p1Acopy/).
+- The text by grep and line range, never whole: chapters/87-ten-l5.md (md5 102eaeba; check it first): at least
+  87:4562, 4621–4622, 4993–4994, 5824–5837, 6398, 6413–6415, 6486, 7197–7199, 7413–7416, 9236–9244, 9271–9272,
+  11985–11990, lem:tl5-hfv-conv, lem:tl5-hfj-conv, def:tl5-hfd-constants, and wherever R_ρ, R₀, r_M, C_ρε, c_εM and
+  η₀^♯ are defined or used; proofs/P-APPC2.md where the row constants and η₀^♯ enter Appendix C.
+- What G rests on, with their readers: notes/reports/WPP.md, SLAB-G (and its review), PORT-B.md, WP-PROV.md and
+  WP-PROV2.md, WPF.md, WP-F1.md, WP-Z.md, WPH.md, and notes/reviews/R-*.md for each; the provider S/wpprov2/prov_p1A2
+  (code.md5 50e9f35f) and pipeline/README.md.
+- The live run, read only: S/wpdp/runs/p1A/. You may list it and copy complete chunks (an .npz whose sha256 equals its
+  .sha256) into S/rwpg1/; nothing else.
+
+CHECK:
+1. The 𝔣 port (fport.py, in full) against 87:5825–5826, 4562, 6398 and lem:tl5-hfj-conv, factor by factor: Ω̂'s
+  enclosure, ‖C_(·0)‖'s upper end (c0prod.py), the branch test's outward bounds, the j-forms and the domination rule.
+  Is 𝔫 = min(z̲/c, 1) admissible (continuous, in [0, 1], fixed before the constants)? A factor dropped, a sup over the
+  wrong set or a lower end used where an upper one is needed is an M finding.
+2. m1.py in full: the box lookup through the chart t(u), σ = (2v − 4)/3 (a cell met by two boxes must take the worst);
+  the fall-backs and their counting; that every served value is an outward enclosure over the closed cell. Break one
+  thing yourself in a copy (a box missed, an upper end lowered) and check a selftest catches it.
+3. The factorisation: check from def:tl5-hfd-constants and wpp.py (616559af) that KDf is positively homogeneous as
+  claimed, that the split R ≤ sup C·Φ is valid (it is an upper bound, so check the direction), and what the K₀ condition
+  is needed for. Say whether the K₀ condition can be proved cheaply on F's cells, and what fails if it does not hold.
+4. The values: rerun the K = 3 smoke run on the stub (about 60 CPU-s) and check it reproduces smoke_stub_K3.json; check
+  one or two numbers of the K = 50 runs from their outputs. Then the 600×: is diag_store.py's attribution right? Are
+  the two bands where the level-0 letters are loose because of the blend strip (K3-DEC's hot cells, its report
+  notes/reports/K3-DEC.md §2), and will 'thr''s refinement reach them? Estimate, from WP-PROV's and WP-PROV2's
+  contraction figures (child/parent 0.36–0.79 per level), how many levels the bands need before R₀ comes within a
+  factor of a few of the stub, and say what that implies for η₀^♯'s middle term and for the K₃ decision at DONE.json.
+5. The η₀^♯ claim: check r_M0/R₀ < 10⁻⁶ from the case file and the outputs; check that the four constants not built are
+  correctly carried and labelled, and say what producing them needs.
+6. The selftests and controls: each passes and each negative control fails when the code is broken; break one more
+  yourself. rowc's refusal on a different 𝔰₁ and on a moved store digest.
+7. The post-pass procedure (§6) as the coordinator will run it after p1A's DONE.json and the post-passes: preconditions,
+  commands, the bindings (store digest, 𝔰₁ file, case file), checks, writes and undo; it must never point at the live
+  store. Say what is missing for it to be a matter of running it, and how it composes with WP-PROV2's run plan and
+  WP-F1's procedure.
+8. The report's statements of fact about files, md5s, counts and costs, checked against the files.
+
+DELIVER a review at S/reader/reviews/R-WP-G1.md. Findings graded M (an enclosure that does not hold, a test that does not
+prove what it claims, a false figure, a hazard to the store or to other processes, a FLOAT labelled proved, a step that
+could lose or corrupt data), m (a gap or mislabel that changes no figure) or n (wording); each with file and line, what is
+wrong, and the fix. A fixed copy of the report at S/rwpg1/WP-G1.fixed.md if needed; code changes in a copy under
+S/rwpg1/code_fix/ with md5s, and the affected tests rerun. Verdict: CONFIRMED, CONFIRMED WITH THE FIXED COPY (and fixed
+code), or NOT CONFIRMED with what would settle it.
+
+RULES.
+- Edit no repository file and commit nothing; write your review only to S/reader/reviews/ in the scratchpad. Never write
+  in the repository root. Do not read method/, drive/, extracted/ or recovered/. Never use the Workflow tool; spawn no
+  subagents. Never push to GitHub. Never run git fetch.
+- p1A is live. NEVER run anything against S/wpdp/runs/p1A, never take or release a claim there, never touch its STOP
+  file, and never write anything under S/wpdp/. Never touch S/bsolv/s1C_r.
+- S/wpg1/ and every other agent's directory are read only; copy what you need into S/rwpg1/. Never signal a process
+  you did not start: never touch the reference rerun (PID 14955), p1A's workers (worker.sh PIDs 11211 and 11213 and
+  their children), or another agent's jobs.
+- Every job: begin with "echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj; ulimit -v 2500000;",
+  nice 19, OMP_NUM_THREADS=OPENBLAS_NUM_THREADS=MKL_NUM_THREADS=1, PYTHONDONTWRITEBYTECODE=1, one at a time, started only
+  if "free -m" shows more than 4,000 MB available, background commands with an explicit timeout under 100 minutes, about
+  one and a half CPU-hours in all. All four cores are busy, so jobs run slowly (1 CPU-s takes 7–8 s of wall time). Keep
+  your files under 400 MB. One background waiter per job.
+- Keep notes in S/rwpg1/NOTES.md as you go; the container restarts without warning, so the notes must let a fresh
+  instance resume. Run "date -u" before writing any time. Refer to the author as they/them. Plain prose, no AI language.
+
+HAND BACK once, when the review is written, with: the verdict; the findings by grade, one line each; your estimate for
+R₀ after refinement and what it means for η₀^♯ and the K₃ decision; the post-pass procedure step by step; the review's
+path and md5, and the fixed copy's and fixed code's if any. If a write to S/reader/reviews/ is refused, put the whole
+review in your hand-back text instead.

@@ -1,0 +1,4 @@
+start 2026-12-12T06:58:53Z avail 10596 MB: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpl4/tools/eqdrive.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpl4/ptest/wpdp/wpd.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpl4/eq/p 1
+jobs 12: WORK 0 0 | WORK 0 1 | WORK 0 2 | WORK 0 3 | WORK 0 4 | WORK 0 5 | WORK 0 6 | WORK 0 7 | REFINE 0 | WORK 1 0 | REFINE 1 | DONE
+[run.py] rc 0 cpu 6.2 s (user 5.8 sys 0.4) maxrss 56 MB wall 37 s
+rc 0 end 2026-12-12T06:59:30Z

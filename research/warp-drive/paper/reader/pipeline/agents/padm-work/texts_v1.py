@@ -1,0 +1,371 @@
+# New texts for P-ADM. Each item: (key, file, start, end, expect_prefix, new_text, title)
+# Old text = lines start..end (1-based, inclusive) of the current chapter file.
+
+DEF_BLOCK = """**Definition {#def:vi-c-admissible}** (Admissible points of the damping and gauge parameters.) Let
+(v_C, e_C, C_0) := (½, 1/102400, 100), let c_C be the damping 1-form of [[sec:iv4-0]], and let c_Υ = ζ(|x|)|x|⁻¹dt and
+c_(Υ,H) = −½χ(|x|)d|x| be the gauge 1-forms of row u1. For 𝗉 = (h, γ_(Υ,H), e_Υ, γ_Υ) ∈ (0, ∞)⁴ put γ_C := h⁻¹,
+s_C := (1 − e_C)(1 − v_C)γ_C and z_Υ := 4e_Υγ_Υ², and let □^C_b, □^Υ_b and L_b be the operators of [[eq:iii-e-1-1]],
+[[sec:iii-d-1]] and [[eq:iii-f-1-1]] with the damping (c_C, e_C, γ_C) and the gauge modification
+E_Υ = (c_Υ, e_Υ, γ_Υ; c_(Υ,H), γ_(Υ,H)). The point 𝗉 is *admissible* if:
+
+(P0) s_C > 100, e_Υ < 1 and γ_Υ < ¼;
+
+(P1) for every b in a neighbourhood of b₀, □^C_b has the properties (1) and (2) of [[thm:iii-e-1-1]] (mode stability
+for σ ≠ 0; invertibility of P^C_b, with (H1)–(H4) and ½ + ϑ_ℋ < −C_0), and the indicial roots of □^C_b satisfy (C1)
+of [[sec:iii-f1-1]];
+
+(P2) the indicial roots of □^C_b satisfy (C4′) of [[sec:iii-f1-1]]: every non-real one with |ι − 1| ≤ 50 has
+non-integer real part;
+
+(P3) there is a neighbourhood ℬ(γ_(Υ,H)) of b₀ such that for every b ∈ ℬ(γ_(Υ,H)) and every σ with Im σ ≥ 0,
+(□^Υ_b)^(σ) is invertible, as a map 𝒳_σ → 𝒴_σ when σ ≠ 0, and as a map 𝒳_0 → 𝒴_0 for every s > 3/2 and every α with
+α + 2 ∈ (0, ι^Υ_(s1,2)) when σ = 0 (the spaces of [[sec:iii-d1-1]]); this is the conclusion of [[prop:iii-d1-4-1]];
+
+(P4) for every b in a neighbourhood of b₀, L_b^(·) is tf-admissible ([[def:i-c-5-1]]) with every weight β ∈ (0, 1];
+this is the conclusion of [[prop:iii-f1-3-3]].
+
+Each condition is a property of 𝗉 alone, and [[thm:settling]] holds at every admissible point
+([[thm:vi-c-adm-holds]]). By (P0), z_Υ ∈ (0, ¼), so the results of [[ch:s13]] and [[ch:s15]] stated for z ∈ (0, ½]
+apply; 2γ_Υ < ½ < s_C and γ_Υ < ⅜, so γ_Υ < min(½s_C, ⅜) ([[lem:iii-g1-1-1]]); δ_♯ := (1 − e_Υ)γ_Υ lies in (0, ¼);
+and γ_Cv_C = s_C/(1 − e_C) > 100, which is (C5) of [[sec:iii-g2-1]]. (C1) holds for every h ∈ (0, 10⁻⁶]
+([[lem:iv4-1-3]] (a)), and (C1) and (C4) imply (C4′). No condition asks h to lie in the set 𝖧 of
+[[eq:iv4-0-1]], the gauge parameters to lie below the thresholds of [[prop:iii-d1-4-1]], [[lem:iii-d-7-1]] or
+[[prop:iii-f1-3-3]], or z_Υ to avoid the set Z_exc of [[prop:iii-f1-2-3]] (e): the proofs use those requirements only
+through (P1)–(P4), and the simplicity of indicial roots of L̂_b(0) only where (P0) and (C1) give it
+([[prop:iii-f1-2-3]] (g)). [[rem:ec-point-outside]] records which conditions are decided at the computational point.
+
+**Proposition {#prop:vi-c-adm-exist}** (Admissible points exist.) Let h ∈ 𝖧 ([[eq:iv4-0-1]]) and γ_C := h⁻¹; let
+γ_(Υ,H) ∈ (0, ϵ_0], with ϵ_0 of [[prop:iii-d1-4-1]] and its ϵ_1 and ℬ(γ_(Υ,H)) at this γ_(Υ,H); let
+e_Υ ∈ (0, min(ϵ_1, 1)); and let γ_1 be the number of [[prop:iii-f1-3-3]] for these h, γ_(Υ,H) and e_Υ. Then for every
+γ_Υ ∈ (0, min(ϵ_1, γ_1, ¼)) the point (h, γ_(Υ,H), e_Υ, γ_Υ) is admissible, with the neighbourhood ℬ(γ_(Υ,H)) of
+[[prop:iii-d1-4-1]] in (P3). Such points exist, with h, e_Υ and γ_Υ arbitrarily small; they include the points that
+satisfy in addition e_Υ, γ_Υ < ϵ for the ϵ of [[lem:iii-d-7-1]] and 4e_Υγ_Υ² ∉ Z_exc ([[prop:iii-f1-2-3]] (e)).
+
+*Proof.* (P0): h ∈ 𝖧 gives h < 10⁻⁶, so γ_C > 10⁶ and s_C = (1 − e_C)γ_C/2 > 4·10⁵; e_Υ < 1 and γ_Υ < ¼ by the
+choice. (P1) and (P2): at h ∈ 𝖧, [[thm:iii-e-1-1]] holds for every b near b₀ ([[thm:iv4-2-1]],
+[[thm:iv6-4-1]]); its (1) and (2) are those of (P1), and the clauses of its (3) include (C1) and (C4) of
+[[sec:iii-f1-1]], which give (C4′). (P3): (Dyn) holds for b near b₀ ([[thm:vi-a-6-1]], [[thm:vi-b1-5-1]]), and
+γ_(Υ,H) ∈ (0, ϵ_0], e_Υ ∈ [0, ϵ_1] and 0 < γ_Υ < ϵ_1; so [[prop:iii-d1-4-1]] gives the invertibility of (P3) for
+b ∈ ℬ(γ_(Υ,H)), shrunk if necessary so that (Dyn) holds on it. (P4): the hypotheses of [[prop:iii-f1-3-3]] hold, as
+e_Υ > 0, (C1) holds, and every parameter but γ_Υ is fixed, with □^C_b having all the properties of
+[[thm:iii-e-1-1]], (4) included, which its proof uses; so it gives (P4) for γ_Υ ∈ (0, γ_1). Existence:
+𝖧 = (0, h_*) ∖ 𝖹 with h_* > 0 and 𝖹 countable, so 𝖧 contains points arbitrarily close to 0; and ϵ_0, ϵ_1 and γ_1
+are positive, so the conditions on γ_(Υ,H), e_Υ and γ_Υ define non-empty intervals with left end point 0. The
+further conditions of the last sentence are upper bounds on e_Υ and γ_Υ and, at fixed e_Υ, the exclusion from an open
+interval of the countable set {γ > 0 : 4e_Υγ² ∈ Z_exc}, which leaves points. ∎"""
+
+C1_ROW = """**c1.** (v_C, e_C, C_0) = (½, 1/102400, 100), the point at which [[thm:iii-e-1-1]] is proved ([[eq:iv4-0-1]],
+[[sec:iii-k-0]]). Threshold: none."""
+
+A1_ROW = """**a1.** (h, γ_(Υ,H), e_Υ, γ_Υ), with γ_C = h⁻¹: an admissible point ([[def:vi-c-admissible]]), that is (P0)
+s_C > 100, 0 < e_Υ < 1 and 0 < γ_Υ < ¼, with (P1)–(P4): the properties (1)–(2) of [[thm:iii-e-1-1]], (C1) and (C4′) of
+[[sec:iii-f1-1]], and the conclusions of [[prop:iii-d1-4-1]] and [[prop:iii-f1-3-3]] at the point ([[sec:iii-f-1]],
+[[sec:iii-g2-1]], [[sec:iii-i10-1]], [[eq:iii-c-1-1]], [[sec:iii-k-0]]). Threshold: c1, u1; every condition is a
+property of the point alone."""
+
+STEPS = """(1) The damping and the gauge (row a1). (v_C, e_C, C_0) := (½, 1/102400, 100), and an admissible point
+(h, γ_(Υ,H), e_Υ, γ_Υ) of [[def:vi-c-admissible]], γ_C := h⁻¹. Admissible points exist ([[prop:vi-c-adm-exist]]),
+and at each the results of the stability theory hold ([[thm:vi-c-adm-holds]] (1)).
+
+(2) The numbers the point fixes. By (P0), 0 < e_Υ < 1, 0 < γ_Υ < ¼, z_Υ := 4e_Υγ_Υ² ∈ (0, ¼), s_C > 100 and
+γ_Cv_C > 100, which is (C5). The point fixes δ_♯ := (1 − e_Υ)γ_Υ ∈ (0, ¼), the set σ_Υ, the constant ε_Υ of
+[[sec:iii-d2-1]], a constant ε_ind ∈ (0, 1] with [[eq:iii-f1-2-2]] ([[prop:iii-f1-2-3]] (f), under (P2)), and the
+neighbourhood ℬ(γ_(Υ,H)) of (P3). [[prop:iii-d-6-3]] (the invertibility of the spectral family of □^Υ_b for
+σ with |σ| ≥ c_σ) is implied, for every c_σ and b ∈ ℬ(γ_(Υ,H)), by (P3), which gives it for every σ with Im σ ≥ 0; so
+it imposes no further condition."""
+
+THM_BLOCK = """**Theorem {#thm:vi-c-adm-holds}** (The stability theory at an admissible point.) Let 𝗉 = (h, γ_(Υ,H), e_Υ, γ_Υ) be
+an admissible point ([[def:vi-c-admissible]]), with γ_C = h⁻¹, the constants of row c1, the 1-forms of row u1 and the
+neighbourhood ℬ(γ_(Υ,H)) of its condition (P3).
+
+(1) Every result of [[ch:s13]] from [[sec:iii-d2-1]] on, [[lem:iii-d1-5-1]], every result of [[ch:s14]] from
+[[sec:iii-e-2]] to [[sec:iii-e1-3]], and every result of [[ch:s15]] to [[ch:s29]] other than [[prop:iii-f1-3-3]] holds
+at 𝗉, with its proof.
+
+(2) [[thm:vi-c-2-1]] holds with its step (1) made at 𝗉, and [[thm:iii-k-4-3]], [[cor:s27-rate]],
+[[thm:settling-precise]] and [[thm:settling]] hold with the parameters so chosen.
+
+*Proof.* (1) We list every way in which these proofs use the damping and gauge parameters, and show that each is
+available at 𝗉.
+
+*The damping.* (a) The properties (1) and (2) of [[thm:iii-e-1-1]]: in [[prop:iii-f2-3-1]], [[prop:iii-f3-4-1]],
+Step 4 of the proof of [[prop:iii-f4-5-1]] and [[lem:iii-e-2-1]], and through the last in [[prop:iii-e-3-1]] and
+[[prop:iii-e1-3-1]]. These are (P1). (b) The clause (C1): in the list of [[prop:iii-f1-2-3]] and its parts (a)–(d) and
+(g), in [[lem:iii-e-2-1]] (2), in [[thm:iii-g-5-1]], and in the settings of [[ch:s16]], [[sec:iii-f3-1]],
+[[sec:iii-g2-1]] and [[sec:iii-h-1]]. This is in (P1). (c) The clause (C4): only through [[prop:iii-f1-2-3]] (f), which
+assumes only (C4′), that is (P2). (d) The clauses (C2)–(C3) and the condition z_Υ ∉ Z_exc: only through
+[[prop:iii-f1-2-3]] (e), whose conclusion, the simplicity of the roots of L̂_b(0), is used only for roots μ with
+−3 < Re μ ≤ 0: the root 0 in [[lem:iii-f1-2-5]] and [[lem:iii-g1-1-3]] (b), through (c) of [[prop:iii-f1-2-3]]; the
+root −2 at the types s2, v2 and t2 in [[sec:iii-f4-5]]; and the roots of 𝒲(ℓ_K), ℓ_K < ℓ_K^max ≤ 3, in
+[[lem:iii-g2-1-2]], [[thm:iii-g2-3-1]], [[lem:iii-g4-1-1]] (2), [[lem:iii-g4-3-4]], [[thm:iii-g4-3-1]],
+[[prop:iii-g4-5-1]] (through the residues Π_μ) and [[lem:iii-i12-2-3]]. By (c) and (g) of [[prop:iii-f1-2-3]], which
+use only z_Υ ∈ (0, ½] and (C1), every root with real part in [−101, 0] is real and simple at 𝗉, and these proofs
+cite (c), the list or (g) for it. No other proof uses the simplicity of a root of L̂_b(0); those that meet roots of
+real part below −101 or above 1 allow them any finite multiplicity ([[lem:iii-g1-1-3]], [[def:iii-i10-1-1]]).
+(e) The property (4) of [[thm:iii-e-1-1]]: only in Step 4 of the proof of [[prop:iii-f1-3-3]], which is excluded; its
+conclusion is (P4). (f) The inequality s_C > 100: in [[sec:iii-f-1]], [[eq:iii-i1-1-1]], [[sec:iii-c1-0]], [[sec:iv2-0]],
+[[sec:iii-k-0]] and row d2, and through the bound ℓ_I < 3/2 + s_C in [[thm:iii-g1-3-1]], [[eq:iii-g3-1-2]] and
+[[sec:iii-i10-1]]; and (C5), in [[sec:iii-g2-1]] and [[sec:iii-i10-1]]. These follow from (P0). (g) The horizon
+threshold of [[lem:iii-f2-1-1]] and the bound of [[cor:iii-f2-1-2]] hold for every γ_C. (h) The set 𝖧, the thresholds
+h_0 and h_tf, the sets 𝖹, 𝖹₁, 𝖹₂ and 𝖹₃ and the bound h < 10⁻⁶ enter only through [[thm:iii-e-1-1]] and through
+[[prop:np-10-52]] (ii)–(iii), whose conclusions are those of [[prop:iii-f1-2-3]] (e)–(f) at z = 4·10⁻⁶; so only
+through (a)–(f).
+
+*The gauge.* (i) The mode stability of □^Υ_b: in the setting of [[sec:iii-d2-1]] and in [[lem:iii-d1-5-1]] (the
+invertibility of (□^Υ_b)^(0)), in [[prop:iii-f2-3-1]], [[rem:iii-f3-2-3]] and [[prop:iii-f3-4-1]] (kernels of □^Υ),
+and through ℬ(γ_(Υ,H)) in row b2; [[prop:iii-d-6-3]] is implied by it. This is (P3). (j) The tf-admissibility of L_b:
+in [[cor:iii-f1-3-4]], [[prop:iii-g-3-2]], [[sec:iii-g-4-1]], [[lem:iii-g-4-5]], [[thm:iii-g-5-1]], [[sec:iii-h-1]],
+[[thm:iii-h1-1-3]] and [[thm:iii-h2-2-1]]. This is (P4). (k) [[lem:iii-d-7-1]] is used only in the proof of
+[[prop:iii-d1-4-1]] ([[sec:iii-d1-1]]), outside the results of (1). (l) The inequalities 0 < e_Υ < 1 and
+0 < γ_Υ < ¼: in [[eq:iii-c-1-1]], [[prop:np-10-38]], the opening of [[ch:s19]], [[sec:s20-setting]], [[sec:iii-i9-1]],
+[[sec:iii-c1-0]] and row d1; γ_Υ < min(½s_C, ⅜): in [[lem:iii-g1-1-1]], [[thm:iii-g1-3-1]], [[sec:iii-g2-1]],
+[[sec:iii-g3-1]] and [[lem:iii-g3-1-2]]; and z_Υ ∈ (0, ½]: in [[lem:iii-d-4-1]], in the constant ε_Υ of
+[[sec:iii-d2-1]], in (R1)–(R5) of [[sec:iii-d3-1]] with [[prop:np-10-29]] and [[prop:np-10-30]], in
+[[prop:iii-f1-2-3]] and in [[lem:iii-g1-1-3]]. These follow from (P0), as [[def:vi-c-admissible]] records.
+
+*Continuity and the rest.* [[lem:iii-d-5-1]], [[prop:iii-d-6-1]], [[lem:iii-f2-1-1]], [[cor:iii-f2-1-2]],
+[[lem:iii-f1-2-4]] and [[lem:iii-f1-3-2]] hold for parameters in a compact set and are applied with the compact set
+{𝗉}. Every other smallness in [[ch:s18]] to [[ch:s29]] concerns the metric perturbation, the data, neighbourhoods of
+b₀, the thresholds of the Nash–Moser theorem, the cut-off time or the gluing; none of these involves 𝗉 except through
+the numbers s_C, z_Υ, δ_♯, σ_Υ, ε_ind, ε_Υ and Λ and the neighbourhoods of b₀ that 𝗉 fixes.
+
+(2) In [[thm:vi-c-2-1]], steps (0) and (3)–(6) and their thresholds see 𝗉 only through the numbers and the
+neighbourhood of its step (2) and through results that hold at 𝗉 by (1), so its proof applies. [[thm:iii-k-4-3]],
+[[prop:vii-3-2]], [[cor:s27-rate]] and [[cor:vii-2-3]] are results of (1) at the parameters so chosen.
+[[thm:settling-precise]] is proved in [[ch:settling-proof]] from these and from results that do not involve the
+damping and gauge parameters, and [[thm:settling]] is deduced from it there. ∎"""
+
+C4P = """(C4) Every indicial root of □^C_b whose real part is an integer in [3, 51] is real.
+
+(C4′) Every non-real indicial root ι of □^C_b with |ι − 1| ≤ 50 has non-integer real part. Under (C1), (C4) implies
+(C4′): such a root has |Re ι − 1| ≤ 50, so Re ι ≥ 2 by (C1), and Re ι = 2 only at the real root ι = 2; so an integer
+real part would lie in [3, 51], where (C4) would make the root real."""
+
+G_PROOF = """would make ι^C_(·,+) = ι + 1 non-real, with |ι^C_(·,+) − 1| = |ι| ≤ 50 and real part n + 1 ∈ [3, 51], against
+(C4′). The minimum of d(Re ι, ℤ) over this finite set is positive, and ε_ind is any number in (0, 1] not exceeding it.
+
+*(g)* By (d), the entries before the semicolons that come from □^C have real part < −C_0 − 1; this includes the root
+−2 − 2γ_Cv_C at v1, which is ι^C_(v1,≪) − 1 by [[lem:iii-f1-2-2]] and (C1). By (b), the entries after the semicolons
+have real part > 1. So a root with real part in [−C_0 − 1, 0] is one of the following entries, all real
+([[lem:iii-d-4-1]]): at s0, 2 − ι^Υ_(s0,2) and 0; at s1, 2 − ι^Υ_(s1,3), 2 − ι^Υ_(s1,2) and −1; at sl, l ≥ 2, −l,
+2 − ι^Υ_(sl,l+2), 2 − ι^Υ_(sl,l+1) and 2 − l; at v1, −1; at vl, l ≥ 2, −l and 1 − l; at tl, −l. At each type and
+degree these entries are pairwise distinct, by the bounds above: at s0, 2 − ι^Υ_(s0,2) ∈ [−z/3, 0); at s1,
+−5/4 < 2 − ι^Υ_(s1,3) < −1 < −¼ < 2 − ι^Υ_(s1,2) < 0; at sl, the chain of the proof of (e),
+−l − ¼ < 2 − ι^Υ_(sl,l+2) < −l < 1 − l − ¼ < 2 − ι^Υ_(sl,l+1) < 1 − l < 2 − l; and at vl, −l < 1 − l. So each such
+root occurs once in the list of each type and degree at which it is a root. The list gives the zeros of det N_L at
+that type and degree with multiplicity ([[lem:iii-f1-2-1]] and the first paragraph of this proof), so each is a
+simple zero. Only z ∈ (0, ½], (C1) and [[lem:iii-f1-2-2]] were used. ∎"""
+
+REM_EC = """**Remark {#rem:ec-point-outside}** (The computational point and the proved set.) [[thm:settling]] holds at every
+admissible point of the gauge and damping parameters ([[def:vi-c-admissible]], [[thm:vi-c-adm-holds]]); no threshold
+and no exceptional set in that definition excludes h = 10⁻⁶. At the computational point, completed by any
+γ_(Υ,H) > 0, the following hold: (P0), as s_C = 499995.1171875 and e_Υ = γ_Υ = 1/100; in (P1), the clause (C1), by
+[[lem:iv4-1-3]] (a), which covers h = 10⁻⁶, and the hypotheses (H1)–(H4) with ½ + ϑ_ℋ < −C_0 contained in (2) of
+[[thm:iii-e-1-1]], by [[lem:iv4-1-5]] and [[lem:iv4-1-6]]; and (P2), by [[prop:s14-damping-distance]], since the
+indicial roots of □^C_b are the roots of P_l, P_0 and p_(v). The rest is not decided. First, in (P1), the mode
+stability (1) of [[thm:iii-e-1-1]] and the invertibility of P^C_b in its (2), at γ_C = 10⁶ and b near b₀:
+[[thm:iv4-2-1]] proves them only for h below a threshold of [[thm:iv5-7-3]] whose existence is proved and whose
+value is not determined. Second, (P3): the invertibility of (□^Υ_b)^(σ) for every σ with Im σ ≥ 0 at
+(e_Υ, γ_Υ) = (1/100, 1/100), for some γ_(Υ,H) > 0 and every b near b₀, which [[prop:iii-d1-4-1]] gives only below its
+thresholds ϵ_0 and ϵ_1; it follows from its case b = b₀ if σ ↦ (□^Υ_b)^(σ) is tf-admissible for b near b₀ at these
+parameters, as [[lem:iii-d-7-1]] gives below its threshold, by the argument of Step 2 of the proof of
+[[prop:iii-d1-4-1]]. Third, (P4), which [[prop:iii-f1-3-3]] gives only for γ_Υ below its threshold γ_1, and whose
+proof uses besides the tf-admissibility of □^C_b at γ_C = 10⁶ with the weights in (1, 2) ([[thm:iii-e-1-1]] (4)),
+which [[thm:iv6-4-1]] proves only for h below the threshold h_tf of [[thm:iv6-3-1]]. No condition on the simplicity
+of the indicial roots of L̂_b(0) enters: the roots that the proofs use are simple at every z ∈ (0, ½]
+([[prop:iii-f1-2-3]] (g)), and at the computational point every root of real part in [−101, 5] is simple
+([[prop:is-mult]]). So the computational point is a point at which the formulas of the proof can be evaluated, not
+one at which the hypotheses of [[thm:settling]] are shown to hold. Every number of this chapter that depends on the
+point is stated at it. For h ∈ 𝖧 the theorems use only 0 < ε_ind(h) ≤ δ_50 ([[prop:np-10-52]] (iii)), and the lower
+bound of [[thm:loss-d]] uses besides only ε_Υ < 1.46214·10⁻¹⁰, which holds at every h, ε_Υ being fixed by (γ_Υ, e_Υ)
+([[lem:ec-gauge-gap]], [[prop:ec-rounds]])."""
+
+ITEMS = [
+ # chapter 34
+ ("34a", "34-s15-linearised.md", 76, 77, "fixed in [[sec:iv4-0]], for which",
+"""fixed in [[sec:iv4-0]], for which (1 − e_C)(1 − v_C)γ_C > 100 and the constraint propagation operator □^C_b of
+[[eq:iii-e-1-1]] has the properties of [[thm:iii-e-1-1]]. Every result below holds as well, with the same proof, at
+every admissible point of the parameters ([[def:vi-c-admissible]]), except [[prop:iii-f1-3-3]], whose conclusion is
+one of the conditions there ([[thm:vi-c-adm-holds]]). The *linearised gauge-fixed Einstein operator* is""",
+  "[[sec:iii-f-1]], the paragraph that fixes the parameters"),
+ ("34b", "34-s15-linearised.md", 295, 295, "(C4) Every indicial root", C4P,
+  "[[sec:iii-f1-1]], the clause (C4)"),
+ ("34c", "34-s15-linearised.md", 443, 443, "determined by the roots of □^C_b, such that",
+"""determined by the roots of □^C_b, such that for z ∉ Z_exc every root is simple. (f) If (C4′) holds, then for every R > 0""",
+  "[[prop:iii-f1-2-3]] (f), its hypothesis"),
+ ("34d", "34-s15-linearised.md", 454, 454, "ε_ind enters only through",
+"""ε_ind enters only through [[eq:iii-f1-2-2]], never as a number of order one. (g) Every root with real part in
+[−C_0 − 1, 0] is real, and at each type and degree at which it is a root it occurs once in the list, so that it is a
+simple zero of the determinant of the indicial matrix N_L there; this needs neither (C2)–(C3) nor z ∉ Z_exc, and it
+covers the roots with real part in (−3, 0] that [[ch:s16]] and [[ch:s17]] use.""",
+  "[[prop:iii-f1-2-3]], the clause (g) added to the statement"),
+ ("34e", "34-s15-linearised.md", 496, 497, "would make ι^C_(·,+) non-real", G_PROOF,
+  "the proof of [[prop:iii-f1-2-3]], the end of (f) and the proof of (g)"),
+ # chapter 35
+ ("35a", "35-s16-iota-plus.md", 1423, 1426, "g_b, b near b_0, by",
+"""g_b, b near b_0, by [[thm:vi-a-6-1]] and [[thm:vi-b1-5-1]]; the parameters of [[prop:iii-f1-3-3]] with
+γ_Υ < min(½s_C, ⅜) ([[lem:iii-g1-1-1]]); and (C1) of [[sec:iii-f1-1]], with z_Υ = 4e_Υγ_Υ² ∈ (0, ½]. Then every
+indicial root μ of L̂_b(0) with −101 ≤ Re μ ≤ 0 is real and simple ([[prop:iii-f1-2-3]] (g)); the roots used below
+lie in (−3, 0]. We fix""",
+  "[[sec:iii-g2-1]], the standing hypotheses"),
+ ("35b", "35-s16-iota-plus.md", 1435, 1436, "ℓ_K^max = 3. The choice of parameters",
+"""ℓ_K^max = 3. The choice of parameters in [[thm:vi-c-2-1]] satisfies (C5): at every admissible point
+([[def:vi-c-admissible]]) v_C = ½ and s_C > 100, so γ_Cv_C > 100. Without (C5) every statement below holds with
+ℓ_K^max = 2 + 2γ_Cv_C, which still serves every graft at""",
+  "[[sec:iii-g2-1]], the sentence after (C5)"),
+ ("35c", "35-s16-iota-plus.md", 1493, 1494, "determinant has μ as a simple zero",
+"""determinant has μ as a simple zero ([[prop:iii-f1-2-3]] (g), as −3 < μ ≤ 0). So its kernel is one-dimensional for
+each Y in a basis of 𝒴_τ, and depends linearly on Y. The leading term h̄ = ρ^μφ(ω) of the state lies in the kernel.
+Indeed it satisfies""",
+  "the proof of [[lem:iii-g2-1-2]]"),
+ ("35d", "35-s16-iota-plus.md", 1636, 1637, "N(A_0, z)c_(z,J−1) + J∂_zN",
+"""N(A_0, z)c_(z,J−1) + J∂_zN(A_0, z)c_(z,J) = 0. Hence z = −μ for a root μ with α < −Re μ < ℓ_K, so −3 < Re μ ≤ 0
+([[prop:iii-f1-2-3]] (a)), and μ is real and simple ([[prop:iii-f1-2-3]] (g)); so z = z_0. As μ is a simple root,
+∂_zN(A_0, z) maps ker N(A_0, z) injectively into a complement of the range of N(A_0, z). So Jc_(z,J) = 0, J = 0,""",
+  "the proof of [[thm:iii-g2-3-1]], *The lowest term*"),
+ # chapter 36
+ ("36a", "36-s17-null-infinity.md", 1138, 1138, "[[sec:iii-g2-1]]; in particular z_Υ ∉ Z_exc",
+"""[[sec:iii-g2-1]]; in particular every indicial root μ of L̂_b(0) with −101 ≤ Re μ ≤ 0 is real and simple
+([[prop:iii-f1-2-3]] (g)).""",
+  "[[sec:iii-g4-1]], *The operator*"),
+ ("36b", "36-s17-null-infinity.md", 1154, 1155, "û(λ) := ∫ r̂^(−λ)u dr̂/r̂) is N₀(λ)",
+"""û(λ) := ∫ r̂^(−λ)u dr̂/r̂) is N₀(λ) = 𝒩(−λ), its roots are −μ for the roots μ of L̂_b(0), and at each −μ with
+−101 ≤ Re μ ≤ 0 the inverse N₀(λ)⁻¹ has a simple pole whose residue Π_μ has range ker 𝒩(μ).
+(3) N_tf(2L̂_b, ±1) = 2N_tf ([[eq:i-c-4-1]]).""",
+  "[[lem:iii-g4-1-1]] (2), the statement"),
+ ("36c", "36-s17-null-infinity.md", 1162, 1164, "(2) The first statement is the definition.",
+"""(2) The first statement is the definition. A root μ with −101 ≤ Re μ ≤ 0 is simple ([[prop:iii-f1-2-3]] (g)), so on
+each isotypic component (type and harmonic) at which it is a root the determinant of the matrix polynomial 𝒩(λ) has a
+simple zero at μ, and 𝒩(λ)⁻¹ = adj 𝒩(λ)/det 𝒩(λ) has a simple pole with residue adj 𝒩(μ)/(det 𝒩)′(μ). Its range
+lies in ker 𝒩(μ), as 𝒩(μ) adj 𝒩(μ) = 0, and it is non-zero, as the""",
+  "the proof of [[lem:iii-g4-1-1]] (2)"),
+ ("36d", "36-s17-null-infinity.md", 1359, 1360, "continues ℳR meromorphically",
+"""continues ℳR meromorphically to {Re λ < b̃}. In the strip {b < Re λ < b̃}, of width at most 1, the poles are at the
+roots −μ in it, which have −3 < Re μ ≤ 0, as −1 < b < b̃ ≤ w₀ < 3 ([[prop:iii-f1-2-3]] (a)), and so are simple poles
+([[lem:iii-g4-1-1]] (2)), and at the at most one z_j(α) in it, also simple; for D small none is on the""",
+  "the proof of [[lem:iii-g4-3-4]]"),
+ ("36e", "36-s17-null-infinity.md", 1423, 1423, "as each root is simple. ∎",
+"""as each root of 𝒲(w₀) is simple ([[prop:iii-f1-2-3]] (g)). ∎""",
+  "the end of the proof of [[thm:iii-g4-3-1]]"),
+ # chapter 41
+ ("41a", "41-s22-kerr-face.md", 124, 124, "[[thm:iii-g2-4-2]] is no restriction",
+"""[[thm:iii-g2-4-2]] is no restriction, as s_C > 100 ([[sec:iii-f-1]]).""",
+  "[[sec:iii-i10-1]], after (H4)"),
+ ("41b", "41-s22-kerr-face.md", 1204, 1206, "logarithm can occur only where",
+"""logarithm can occur only where a root meets a lower one plus an integer, so the lowest exponent carries none, the roots
+of real part in (a, 1) lying in (−3, 0] ([[prop:iii-f1-2-3]] (a)) and being simple ([[prop:iii-f1-2-3]] (g)). Let μ_0
+be the least real part of an exponent of X, and suppose μ_0 ≤ 0. As the roots of real part μ_0 > −3 are simple, the
+argument of the proof of [[thm:iii-g2-3-1]] (the lowest term) applies: the top logarithm at μ_0""",
+  "the proof of [[lem:iii-i12-2-3]], *The reduction*"),
+ # chapter 42
+ ("42a", "42-s23-augmentation.md", 559, 560, "ℓ_I > 3 + ε_+ ((H4) of",
+"""ℓ_I > 3 + ε_+ ((H4) of [[sec:iii-i10-1]]), and [[eq:iii-g3-1-2]] holds, as s_C > 100 ([[sec:iii-f-1]]). K_ι(λ)
+denotes the order of the pole of [[eq:iii-g3-2-2]] at λ (K(λ) in [[prop:iii-g3-3-7]] and in [[eq:iii-g3-3-6]]). Also
+from""",
+  "the setting of [[ch:s23]] (the paragraph opening with \"Everything of [[sec:iii-i14-1]] is kept\")"),
+ # chapter 46
+ ("46a", "46-s27-nonlinear.md", 89, 93, "*Parameters* ([Hin26, Section 13.1, Step 1]).",
+"""*Parameters* ([Hin26, Section 13.1, Step 1]). The constraint damping E_C has v_C = ½, e_C = 1/102400 and C_0 = 100
+([[eq:iv4-0-1]]), and γ_C = h⁻¹. The gauge modification E_Υ = (c_Υ, e_Υ, γ_Υ; c_(Υ,H), γ_(Υ,H)) has c_Υ and c_(Υ,H)
+as in [[sec:iii-d-1]] and [[lem:iii-d1-3-1]]. The point (h, γ_(Υ,H), e_Υ, γ_Υ) is admissible ([[def:vi-c-admissible]]):
+s_C := (1 − e_C)(1 − v_C)γ_C > 100, 0 < e_Υ < 1 and 0 < γ_Υ < ¼; □^C_b has the properties (1)–(2) of
+[[thm:iii-e-1-1]] and (C1) and (C4′) of [[sec:iii-f1-1]]; □^Υ_b has the mode stability of [[prop:iii-d1-4-1]]; and
+L_b has the tf-admissibility of [[prop:iii-f1-3-3]]. Such points exist: h ∈ 𝖧 ([[eq:iv4-0-1]]) with γ_(Υ,H), e_Υ and
+γ_Υ small enough for those two results ([[prop:vi-c-adm-exist]]). The data index set ℰ_0 and the weight ℓ_0 satisfy""",
+  "[[sec:iii-k-0]], *Parameters*"),
+ ("46b", "46-s27-nonlinear.md", 1703, 1709, "made. m₀ > 0 is fixed",
+"""made. m₀ > 0 is fixed and R₁ := m₀^(1/2). Conditions that only restate a choice made in another row are omitted. The
+constants v_C, e_C and C_0 of the damping are fixed once, in [[eq:iv4-0-1]] (row c1), and γ_C = h⁻¹ is fixed with the
+gauge parameters at an admissible point (row a1); no result varies them, and every result that names them uses that
+point. The class parameter of [[sec:iii-i-1]], the e3b-weight at ℐ⁺ of the admissible operators, is a number in
+(0, ½) fixed once and for all; it carries no threshold and depends on no other choice. [[ch:s19]] writes it ℓ_I as
+well; in the rows below, ℓ_I is the b-weight at ℐ⁺ of the data class of [[thm:iii-c1-3-1]].""",
+  "[[sec:vi-c-1]], the opening paragraph"),
+ ("46c", "46-s27-nonlinear.md", 1710, 1721, "**c1.** (v_C, e_C, C_0)",
+  DEF_BLOCK + "\n\n" + C1_ROW,
+  "[[sec:vi-c-1]], rows c1–c4"),
+ ("46d", "46-s27-nonlinear.md", 1727, 1737, "**u2.** γ_(Υ,H) ∈ (0, ε_0]", A1_ROW,
+  "[[sec:vi-c-1]], rows u2–u5"),
+ ("46e", "46-s27-nonlinear.md", 1741, 1744, "**b2.** b ∈ ℬ(γ_(Υ,H))",
+"""**b2.** b ∈ ℬ(γ_(Υ,H)), the neighbourhood of (P3) of [[def:vi-c-admissible]]; with the low-frequency radius c_0 of
+[[cor:iii-h-4-3]], written c_σ in this section and the next to distinguish it from the constant c_0 of [[sec:iii-k-3]],
+b ∈ ℬ(c_σ) ([[prop:iii-f2-4-1]]) and in the neighbourhood of [[cor:iii-h-4-3]]–[[cor:iii-h-4-4]]; and b near b₀ as
+(P1), (P4) and [[sec:iii-j-1]] ask. Threshold: c1, u1, a1.""",
+  "[[sec:vi-c-1]], row b2"),
+ ("46f", "46-s27-nonlinear.md", 1747, 1747, "condition on ℬ_* there; b4 shrinks it further.",
+"""condition on ℬ_* there; b4 shrinks it further. Threshold: b2, u1, a1.""",
+  "[[sec:vi-c-1]], the threshold of row b3"),
+ ("46g", "46-s27-nonlinear.md", 1763, 1763, "Threshold: u1–u5, d1–d2.",
+"""Threshold: u1, a1, d1–d2.""",
+  "[[sec:vi-c-1]], the threshold of row w1"),
+ ("46h", "46-s27-nonlinear.md", 1770, 1770, "([[thm:iii-c1-3-1]], [[sec:iii-k-0]], (H4) of",
+"""([[thm:iii-c1-3-1]], [[sec:iii-k-0]], (H4) of [[sec:iii-i10-1]]). Threshold: a1.""",
+  "[[sec:vi-c-1]], the threshold of row d1"),
+ ("46i", "46-s27-nonlinear.md", 1776, 1776, "[[prop:iii-i1-3-1]], [[sec:iii-i10-1]]). Threshold: c1–c2",
+"""[[prop:iii-i1-3-1]], [[sec:iii-i10-1]]). Threshold: c1, a1, d1.""",
+  "[[sec:vi-c-1]], the threshold of row d2"),
+ ("46j", "46-s27-nonlinear.md", 1787, 1797, "(1) (v_C, e_C, C_0) := (½, 1/102400, 100) and h ∈ 𝖧", STEPS,
+  "[[thm:vi-c-2-1]], steps (1)–(2)"),
+ ("46k", "46-s27-nonlinear.md", 1821, 1824, "row of [[sec:vi-c-1]] records",
+"""row of [[sec:vi-c-1]] records that no threshold depends on a later choice. In steps (1)–(2) every condition is a
+property of the point (h, γ_(Υ,H), e_Υ, γ_Υ) alone (row a1), every number of step (2) is fixed by it, and the results
+that the later steps use hold at it ([[thm:vi-c-adm-holds]] (1)). The only low-frequency radius that depends on the
+gauge is the c_σ of [[cor:iii-h-4-3]], and it is used only after the gauge is fixed, through [[prop:iii-f2-4-1]],
+whose neighbourhood is then chosen. In step (5), each neighbourhood of rows b2 and""",
+  "the proof of [[thm:vi-c-2-1]]"),
+ ("46l", "46-s27-nonlinear.md", 1830, 1830, "σ ∈ Σ_0, |σ| ≤ c_σ, by [[cor:iii-h-4-3]]",
+  "σ ∈ Σ_0, |σ| ≤ c_σ, by [[cor:iii-h-4-3]]; its neighbourhood is one of row b2, so it holds on ℬ̄_*.\n\n" + THM_BLOCK,
+  "[[sec:vi-c-2]], after the paragraph that follows the proof of [[thm:vi-c-2-1]]"),
+ # chapter 71
+ ("71a", "71-explicit-constants.md", 24, 25, "most one below 3.30029 × 10⁵¹",
+"""most one below 3.30029 × 10⁵¹ ([[thm:uc-integer]]). That parameter point is not shown to lie in the set on which
+[[thm:settling]] is proved ([[rem:ec-point-outside]]), and the bounds bound what this proof's choices produce, not the
+optimal loss. The""",
+  "[[ch:explicit-constants]], the opening paragraph"),
+ ("71b", "71-explicit-constants.md", 49, 57, "**Remark {#rem:ec-point-outside}**", REM_EC,
+  "[[rem:ec-point-outside]]"),
+ ("71c", "71-explicit-constants.md", 4692, 4694, "gauge and damping parameters only below thresholds",
+"""gauge and damping parameters only at admissible points, which it exhibits only below thresholds whose existence it
+proves ([[def:vi-c-admissible]], [[prop:vi-c-adm-exist]]), and the cut-offs and orders of its function spaces only up
+to admissibility, so explicit constants need those choices made with numbers, which this chapter does only at a point
+not shown to lie in the proved set: [[def:ec-point]] for the gauge and damping parameters, and""",
+  "[[rem:ec-not-evaluated]]"),
+ # chapter 70
+ ("70a", "70-resolvent-bounds.md", 1695, 1696, "those parameters. This point lies outside",
+"""those parameters. This point is not shown to lie in the set on which [[thm:settling]] is proved
+([[rem:ec-point-outside]]): γ_C = 10⁶ is not of the form h⁻¹ with h as in [[eq:iv4-0-1]], where h < 10⁻⁶, so
+[[thm:iii-e-1-1]] is not proved there, and (γ_Υ, e_Υ) = (1/100, 1/100) are not shown to lie below the thresholds""",
+  "[[sec:rb-scalar-blocks]], the paragraph that fixes the parameters"),
+ # front matter, chapters 1, 3, 90
+ ("00a", "00-front.md", 32, 37, "far as they are explicit, among them",
+"""far as they are explicit, among them an upper bound for λ0 at a numerical point and, at a parameter point not shown to
+lie in the set on which settling is proved, for one admissible choice of the weights, orders and inner products and the
+index sets as the proofs construct them, 1.2497 × 10²⁴ < d < 1.57157 × 10⁵⁰ for the loss d with which the settling
+proof applies the Nash–Moser theorem; at equality, μ0 = √72 l5², timelike curves of g_λ cross the boundary in a layer
+whose width tends to zero with λ; and at the physical wavelength 10 l5 there is no separation of scales, existence
+holding where the solution is the seed.""",
+  "the front matter, the abstract"),
+ ("01a", "01-introduction.md", 152, 154, "theorem at a point of the gauge and damping parameters outside",
+"""theorem at a point of the gauge and damping parameters not shown to lie in the set on which that theorem is proved:
+there d > 1.2497 × 10²⁴ at every admissible choice of the weights, for the index sets as the proofs construct them,
+and d < 1.57157 × 10⁵⁰ at one admissible choice of the weights, orders and inner products ([[thm:uc-integer]]). A""",
+  "[[sec:introduction-scope]]"),
+ ("03a", "03-theorems.md", 353, 357, "  parameter point that lies outside the proved set",
+"""  parameter point that is not shown to lie in the proved set ([[thm:loss-d]]) and, there, explicit upper bounds for d
+  and N_NM at one admissible choice of the weights, orders and inner products ([[thm:uc-integer]]); through the lower
+  bounds, upper bounds for δ and for the modulus of the initial family at 2δ (and λ1 < δ); explicit resolvent bounds
+  on five-dimensional Tangherlini ([[ch:resolvent-bounds]]); and where explicit evaluation of λ1 and δ stops
+  ([[ch:explicit-constants]]).""",
+  "[[sec:further-results]], the item on the constants"),
+ ("90a", "90-scope.md", 73, 75, "computational point is a point at which",
+"""computational point is a point at which the formulas of the proof can be evaluated, and it is not shown to lie in the
+set on which [[thm:settling]] is proved ([[rem:ec-point-outside]]). No result of [[ch:explicit-constants]] is used in
+the proof of any theorem outside that chapter; the explicit indices of [[prop:ii-a1-2-4]] and [[lem:ii-a-8-5]], which""",
+  "[[sec:scope-constants]]"),
+ ("90b", "90-scope.md", 79, 81, "Explicit values stop upstream",
+"""Explicit values stop upstream of every constant of [[thm:settling]]: the proof fixes the gauge and damping parameters
+only at admissible points, which it exhibits only below thresholds whose existence it proves, and the cut-offs and
+orders of its function spaces only up to admissibility; arguments by contradiction, compactness and defect measures
+give constants without a value; and the""",
+  "[[sec:scope-constants]], the paragraph on explicit values"),
+]
