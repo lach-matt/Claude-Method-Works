@@ -1,10 +1,13 @@
 """Adversarial near-hard / near-degenerate / badly scaled cases for the PR #9 pointwise NEC minimiser (issue #7, CW-033).
-Run from the collaboration repo root at the PR head; mpmath reference (unreliable below ~1e-120 scale, see CW-033)."""
+Run from the collaboration repo root at the PR head; 60-digit mpmath reference on the rescaled problem."""
 import sys, math, random; sys.path.insert(0,"computational")
 import mpmath as mp
 from alcubierre_nec_minimization import minimize_eulerian_null_contraction as M
 mp.mp.dps=60
 def ref(t00,b,A):
+    s=max(1e-300,max(abs(x) for r in A for x in r),max(abs(x) for x in b))
+    return _ref(t00/s,[x/s for x in b],[[x/s for x in r] for r in A])*mp.mpf(s)
+def _ref(t00,b,A):
     """High-precision reference: global min of q over the sphere via eigen + secular eq. in mpmath (with hard case)."""
     Am=mp.matrix([[mp.mpf(A[i][j]) for j in range(3)] for i in range(3)]); bm=mp.matrix([mp.mpf(x) for x in b])
     E,Q=mp.eigsy(Am); lam=[E[i] for i in range(3)]; order=sorted(range(3),key=lambda i:lam[i]); lam=[lam[i] for i in order]
@@ -49,6 +52,10 @@ for k,(sa,sb) in enumerate(((1e150,1e-150),(1e-150,1e150),(1e-200,1e-200),(1e200
     R=rot(40+k); cases.append((f"scale A={sa:g} b={sb:g}",0.0,apply(R,[0.3*sb,-0.2*sb,0.1*sb]),conj(R,[-1.0*sa,0.5*sa,2.0*sa])))
 R=rot(50); cases.append(("A spans 1e-100..1e100",0.0,apply(R,[1.0,1.0,1.0]),conj(R,[1e-100,1.0,1e100])))
 R=rot(51); cases.append(("negative definite, tiny b",5.0,apply(R,[1e-20,0,0]),conj(R,[-3.0,-3.0,-1.0])))
+R=rot(60); cases.append(("b spans 1e-150..1e150",0.0,apply(R,[1e150,1e-150,0.0]),conj(R,[1.0,2.0,3.0])))
+R=rot(61); cases.append(("subnormal A and b",0.0,apply(R,[3e-320,1e-320,0.0]),conj(R,[-4e-320,1e-320,2e-320])))
+R=rot(62); cases.append(("entries near max float",0.0,apply(R,[1e307,0.0,0.0]),conj(R,[-1e308,5e307,1e308])))
+R=rot(63); cases.append(("t00 = 1e300, A,b O(1)",1e300,apply(R,[0.3,0.2,0.1]),conj(R,[1.0,2.0,3.0])))
 bad=0
 for name,t00,b,A in cases:
     try:
