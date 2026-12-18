@@ -17,7 +17,6 @@ Rs = sp.simplify(sum(gi[a, b]*R[a, b] for a in range(n) for b in range(n)))
 Gt = R - Rs*g/2
 nu = sp.Matrix([1, v*f, 0, 0])            # Eulerian normal n^a = (1, -beta^i), beta^x = -v f
 rho = sp.simplify((nu.T*Gt*nu)[0]/(8*sp.pi))
-u = x - v*t
 fy, fz = sp.diff(f, y), sp.diff(f, z)
 target = -v**2*(fy**2 + fz**2)/(32*sp.pi)
 print("rho - target =", sp.simplify(rho - target))
