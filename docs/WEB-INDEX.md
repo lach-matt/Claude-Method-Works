@@ -1529,7 +1529,16 @@ build exits 0 without any of them:
   commit. In a clone of depth 50 the history came back as 1 row where the site carries 63, and
   every research-tree paper was stamped with the commit at the shallow boundary.
   `git fetch --filter=blob:none --unshallow origin main` brings the commits and trees without the
-  blobs — about 5 MB here — and is enough.
+  blobs — about 5 MB here — and is enough. A whole history also lets the sitemap date what a shallow
+  clone cannot: built shallow on 2026-12-18 it gave no `lastmod` to fifteen of the eighteen papers,
+  whose last commits sat at the boundary, and built again unshallow the same day it dated all
+  eighteen, their pages and their PDFs (27 rows gained one), and corrected the reader's edition's
+  renderer commit from the boundary `6e90cd2b` to `caa9df7d`. **Pin the short hash at eight
+  characters.** Git lengthens it with the object count: after the unshallow it printed nine here
+  (about 74,000 objects) where every record the site carries has eight, so the plain pages that
+  print a commit change and the selftest's page check fails. Run the build and its checks with
+  `GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=core.abbrev GIT_CONFIG_VALUE_0=8` in the environment
+  (measured 2026-12-18: with it the selftest passes, 438 of 438, and `--verify` is clean).
 - **The research tree at its pinned commit.** The particle indexes and the two papers read from
   that tree are stamped `27dd39c`, so the build is run with
   `--warp-root <checkout of 27dd39c>/research/warp-drive --warp-commit 27dd39c`.

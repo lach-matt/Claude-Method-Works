@@ -2,8 +2,8 @@ window.__mi = window.__mi || {}; window.__mi.index = {
  "meta": {
   "title": "The Master Index",
   "subtitle": "Every element on every axis of every index, each value carrying the status the data gives it",
-  "built": "2026-12-05T02:11:18+00:00",
-  "commit": "60c8ce386bb2",
+  "built": "2026-12-18T07:59:03+00:00",
+  "commit": "659fe0bdb6ed",
   "generator": "tools/webindex.py over tools/populate.py",
   "names_note": "Element names are IUPAC labels for search only; they are not a figure of the index, which carries symbols.",
   "url": "https://lach-matt.github.io/Claude-Method-Works/",
@@ -12,9 +12,9 @@ window.__mi = window.__mi || {}; window.__mi.index = {
    "title": "The Master Index",
    "year": 2026,
    "url": "https://lach-matt.github.io/Claude-Method-Works/",
-   "commit": "60c8ce386bb2",
-   "text": "Lach, M. (2026). The Master Index, edition 60c8ce386bb2. https://lach-matt.github.io/Claude-Method-Works/",
-   "bibtex": "@misc{lach2026_method_index,\n  author = {Lach, M.},\n  title = {The Master Index},\n  year = {2026},\n  howpublished = {\\url{https://lach-matt.github.io/Claude-Method-Works/}},\n  note = {edition 60c8ce386bb2}\n}"
+   "commit": "659fe0bdb6ed",
+   "text": "Lach, M. (2026). The Master Index, edition 659fe0bdb6ed. https://lach-matt.github.io/Claude-Method-Works/",
+   "bibtex": "@misc{lach2026_method_index,\n  author = {Lach, M.},\n  title = {The Master Index},\n  year = {2026},\n  howpublished = {\\url{https://lach-matt.github.io/Claude-Method-Works/}},\n  note = {edition 659fe0bdb6ed}\n}"
   },
   "history": [
    {
@@ -513,13 +513,27 @@ window.__mi = window.__mi || {}; window.__mi.index = {
     "files": 26,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/60c8ce386bb2236aeff6a0c6c01d6b4a021ee164",
     "note": null
+   },
+   {
+    "date": "2026-12-05",
+    "commit": "0ddf967e",
+    "files": 7,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/0ddf967e741793b3268edafd31f9e6b99bb454aa",
+    "note": null
+   },
+   {
+    "date": "2026-12-18",
+    "commit": "659fe0bd",
+    "files": 131,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/659fe0bdb6ed91392fca2eaa302f7b4171c984ef",
+    "note": null
    }
   ]
  },
  "papers": {
   "file": "data/papers.js",
-  "bytes": 1604338,
-  "md5": "a27c85f7e582031a67da7e3f89aaae16",
+  "bytes": 1604674,
+  "md5": "352cc97f98dfbbd9fad285a9ed8250b7",
   "protocol": "data/papers.js sets window.__mi.papers, loaded on demand",
   "pages": {
    "list": "data/papers/index.html",
@@ -929,8 +943,8 @@ window.__mi = window.__mi || {}; window.__mi.index = {
     },
     {
      "file": "sitemap.xml",
-     "bytes": 12633,
-     "md5": "73d1bbcbb7cd4ec7b6273ccf50939a7b"
+     "bytes": 13416,
+     "md5": "7c53403e6de71fc38032e7ec68e62d19"
     },
     {
      "file": "robots.txt",
@@ -1545,7 +1559,7 @@ window.__mi = window.__mi || {}; window.__mi.index = {
     "edition": {
      "renderer": "research/paper/reader/render/build_html.py",
      "renderer_md5": "59a680662da93c7b811810ecb77a20c8",
-     "renderer_commit": "6e90cd2b",
+     "renderer_commit": "caa9df7d",
      "pandoc": "3.1.3",
      "parts": 12,
      "chapters": 58,
@@ -1555,13 +1569,7 @@ window.__mi = window.__mi || {}; window.__mi.index = {
      "note": "rendered by the edition's own renderer, one piece of the source at a time: the front matter, then each chapter, appendix and the references, a Part's heading with the chapter it opens; the PDF is rendered from the same source by the same renderer"
     }
    }
-  ],
-  "rebuilt": {
-   "paper": "vaidya",
-   "built": "2026-12-18T06:23:11+00:00",
-   "commit": "4cb2204f6fa3",
-   "note": "this paper was rebuilt alone with --paper, its record, chapter files, plain pages and the sitemap with it; every other block of the index is the full build's, whose stamps the index's meta carries"
-  }
+  ]
  },
  "downloads": [
   {
@@ -1574,8 +1582,8 @@ window.__mi = window.__mi || {}; window.__mi.index = {
   },
   {
    "file": "data/papers.js",
-   "bytes": 1604338,
-   "md5": "a27c85f7e582031a67da7e3f89aaae16",
+   "bytes": 1604674,
+   "md5": "352cc97f98dfbbd9fad285a9ed8250b7",
    "what": "the released papers, rendered"
   },
   {
