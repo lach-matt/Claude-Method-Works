@@ -17,5 +17,6 @@ N-S04-M1	R-W-NS04 confirmed with 3 additions; C-NS04 confirming	R-W-NS04 final 1
 RW49-m2	route 1' (statement kept) under reading by R-RWM2; fallback route 2 (W-RW49M2, read)	R-W-RR49 changes confirmed (RR49-M1 CLOSED)
 RR49-M1	CLOSED (confirmed)	R-W-RR49 final 03b8f129 confirmed by R-W-RW49M2 (e)
 N-S04-M1	CLOSED (confirmed)	C-NS04 final f3854ff5 (21) in run.sh
-N-S06	Ch 16 Step 6 (s06:1101) prop:ii-d-3-6 at t_(*,-)=1/2 outside Omega near scri+	tentative m (~70%), pre-existing	N-S06 settling/writing
+N-S06	Ch 16 Step 6 (s06:1101) prop:ii-d-3-6 at t_(*,-)=1/2 outside Omega near scri+	m (real), pre-existing; repair 11 patches (omega_0 gap scale, P^ext collar)	N-S06 patches.json 5610c7f5 in run_trial25.sh; reader R-NS06
 RR44-r2-n	DECIDED	sets renamed to sans-serif S (xopen-rename.json, 57 patches) in run.sh
+RW49-m2	route 1' confirmed by R-RWM2 with 2 m; C-RWM2 confirming (with optional-nonneg and the tubes note)	R-RWM2 final 9651b0da + optional-nonneg 048e6dc3 in run_trial24.sh

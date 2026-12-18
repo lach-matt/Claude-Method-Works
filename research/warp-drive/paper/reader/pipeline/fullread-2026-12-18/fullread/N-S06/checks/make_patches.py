@@ -137,11 +137,12 @@ curves reach {t_* = 1} or {t_*^♭ < 1} or enter V_I ∪ V_(K,out). (P1_k) at or
 controlled at order (𝗌; k) on a neighbourhood V_(I,out) of ∂R_(ℐ⁺,out) ∩ {t_*^♭ ≥ 1}.'''))
 
 # N-S06-10: sec:s06-remarks (1): the restriction of (4) now reads t_(*,-) - omega_0/4.
-P.append(dict(id='N-S06-10', file=S06, old=cut(S06, 1734, 1735, 't_(*,−); [[prop:ii-d-3-6]] (4) restricts it to',
-                                                'The cut-off to the characteristic set localises only'),
+P.append(dict(id='N-S06-10', file=S06, old=cut(S06, 1734, 1736, 't_(*,−); [[prop:ii-d-3-6]] (4) restricts it to',
+                                                'as ξ̂ < 0 occurs there.'),
 new='''t_(*,−); [[prop:ii-d-3-6]] (4) restricts it to {t_*^♭ ≤ t_(*,−) − ω_0/4}. For finite t_(*,+) the proof there needs
 H_G t_* ≥ 0 on the support of the commutant, for the symbol b_+ to be real. The cut-off to the characteristic set
-localises only'''))
+localises only to a neighbourhood of it, and off it, at x_I = 0, 𝖧t_*^♭ = t_* ξ̂ takes negative values, as ξ̂ < 0
+occurs there.'''))
 
 # N-S06-11: Chapter 19, lem:ii-f1-2-1 (b): prop:ii-d-3-6 now also uses the 2 delta' margin of P^ext below t_* = 1.
 P.append(dict(id='N-S06-11', file=S09, old=cut(S09, 1009, 1009, 'at the radial set R = ∂R_(ℐ⁺,out): in [[prop:ii-d-3-6]]',

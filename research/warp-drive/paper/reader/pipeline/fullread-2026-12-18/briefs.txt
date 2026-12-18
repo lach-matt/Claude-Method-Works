@@ -2842,3 +2842,6 @@ review in your hand-back text instead.
 2026-12-18T10:07:22Z C-NS04 CONFIRMED the N-S04 set with 2 n (final f3854ff5 in run.sh; N-S04-M1 CLOSED). Launched N-S06 (a9e931b6) with BRIEF-NS06.md (cb5199c3) for its tentative pre-existing m in Ch 16 Step 6.
 2026-12-18T10:18:00Z X-OPEN: F-R2O-46 is m (step (ii) of thm:iv3-2-1), 4 patches to R-XOPEN1 (a44bef24, brief b5f7c97c); S_A sets renamed to sans-serif S (57 patches) put in run.sh. trial22 clean (460).
 2026-12-18T10:34:38Z R-XOPEN1 confirmed XOPEN-1..4 unchanged; xopen-item1.json in run.sh; F-R2O-46 CLOSED.
+2026-12-18T10:36:02Z Checkpoint commit 24ca47da: fullread + merge state (1609 files, 20 MB; 10202 chapter copies/caches listed in OMITTED.tsv) at reader/pipeline/fullread-2026-12-18/, pushed.
+2026-12-18T10:38:01Z R-RWM2 CONFIRMED route 1' WITH CHANGES (2 m, 1 n; optional-nonneg m); trial24 clean (463). Launched C-RWM2 (ac003e75) with BRIEF-CRWM2.md (1b3636a4).
+2026-12-18T10:41:10Z N-S06 handed back: Ch 16 Step 6 gap real (m); 11 patches 5610c7f5 (omega_0 gap scale, P^ext in the collar below t_*=1); trial25 clean (474). Launched reader R-NS06 (a40438c4) with BRIEF-RNS06.md (b5b80345).
