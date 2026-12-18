@@ -590,7 +590,7 @@ P, which is integrable, and C on Ω. So
 
 (4) *Pointwise.* Along the generator of N_v from r = ∞, where r^(3/2) |Ω^β e_M| → 0, to r(X),
 ‖Ω^β e_M(r, ·)‖_(L²(S³)) ≤ ∫_r^∞ ‖ℓ Ω^β e_M(r′, ·)‖ dr′ ≤ (2 F_v(Ω^β e_M))^(1/2) (∫_r^∞ r′⁻³ dr′)^(1/2), by the
-Cauchy–Schwarz inequality and T(L0, Y) ≥ (1/2)(ℓu)²; and H²(S³) ⊂ L^∞ ([[thm:std-bh-embedding]], as in
+Cauchy–Schwarz inequality and T(L0, Y) ≥ (1/2)(ℓu)²; and H²(S³) ⊂ L^∞ ([[thm:std-bh-manifold]], as in
 [[lem:layer-null-pointwise]]) gives |e_M(X)| ≤ C Σ_(|β|≤2) F_v(Ω^β e_M)^(1/2) ≤ C_M λ sup_(v′≤v(X)) |I_M(v′)|.
 
 (c) b_0 = r^(1/2) T is angular. By (a), b_1 = i H_2^∞/(A env), which lies in 𝔖 ([[lem:layer-profiles-past]] (b)).
@@ -829,10 +829,11 @@ R_X c_(1,0) in 𝔖 without vϑ part ([[prop:layer-linear]] (a)), so Y(n, n) = 0
 
 (iv) By [[lem:constraints-evolution]] at the seed's data, the ρ-equation of the linear system for U^(1) is p ∂_r a − Δ_p
 a + b′·∂_S a + c a + e·(ϖ, q) = −F_ρ, with p = 3r³/(r² + μ0)². On Σ_τ0, r ↦ v = τ0 + r, and ∂_r acts on e^(iv/λ) times an
-amplitude as s on the amplitude. The solution from zero at r = a with this oscillating forcing term is a = −(p s)⁻¹ F_ρ
-plus terms of relative order 1/|s̃| (from Δ_p a, b′·∂_S a, c a and e·(ϖ, q), the last through the J-equations, where ϖ is
-of order (F_J,r + 2r⁻² ∂_ϑ q)/(6 s̃)); the remainder after two terms of this expansion has a forcing term of relative
-order |s̃|⁻², and [[lem:linear-evolution]] on [a, r] makes it O(x^(1/2)/|s̃|) relative. The smooth coefficients p⁻¹
+amplitude as s on the amplitude. The solution from zero at the inner sphere with this oscillating forcing term is
+a = −(p s)⁻¹ F_ρ plus terms of relative order 1/|s̃| (from Δ_p a, b′·∂_S a, c a and e·(ϖ, q), the last through the
+J-equations, where ϖ is of order (F_J,r + 2r⁻² ∂_ϑ q)/(6 s̃)); the remainder after two terms of this expansion has a
+forcing term of relative order |s̃|⁻², and [[lem:linear-evolution]], outward from that sphere, makes it O(x^(1/2)/|s̃|)
+relative. The smooth coefficients p⁻¹
 r^(−7/2) and c_N commute with s⁻¹ up to O(λ) relative, by one integration by parts with [[eq:edge-sinv-parts]]. By
 [[eq:edge-sinv-parts]], s⁻¹(env^(N) − c_N s env^(N−1)) = (1 − c_N) env^(N−1) − (i/λ) s⁻¹ env^(N−1), and by
 [[lem:edge-sinv]] (a) for g := env^(N−1), s⁻¹ env^(N−1) = env^(N−1) (κ_(N−1) + i/λ)⁻¹ (1 + ρ_g), |ρ_g| ≤ C ϵ′. Its
@@ -845,9 +846,9 @@ and |g^(j)| = |env^(N−1+j)| ≤ c_(N−1+j) κ^(N−1+j) env ≤ c 2^(N−1) �
 *At c_N = 1*, Ξ = −i/(T + i) and |Ξ| = (1 + T²)^(−1/2) → 0 for large T, so the errors must be relative to the bracket
 and not to env^(N−1). They are: the two terms of the top family cancel exactly to −(i/λ) s⁻¹ env^(N−1), the
 coefficients 1 and c_N being exact; the next family contributes s⁻¹(φ_1 env^(N−1) + φ_2 s env^(N−2)) with smooth φ_i,
-of size env^(N−1)(λ + 1/κ_(N−2))(1 + O(ϵ′)) against |T + i|⁻¹ env^(N−1) for the bracket, and |T + i|/κ_(N−2) ≤ 2/κ +
-4λ, so it is O(λ + 1/κ) relative for every T; the commutator with c_N′ is O(λ) relative; and the corrections of the
-solve are relative by construction.
+of size env^(N−1)(λ/|T + i| + 1/κ_(N−2))(1 + O(ϵ′)), as |κ_(N−1) + i/λ| = |T + i|/λ, against |T + i|⁻¹ env^(N−1) for
+the bracket, and |T + i|/κ_(N−2) ≤ 2/κ + 4λ, so it is O(λ + 1/κ) relative for every T; the commutator with c_N′ is
+O(λ) relative; and the corrections of the solve are relative by construction.
 
 (v) Write a for a^(1) in this step. At first degree the data that a induces have, in the coordinates (τ, r), the
 components h_rr = a, h_τr = a b and h_ττ = a b², b := dr(β) = m/(1 + m) the seed's shift (g0°_τr = m and γ_rr = 1 + m);
@@ -935,9 +936,10 @@ value of c_N(ρ0), c_N = 1/2 included.
 λ³ A d env, which by [[prop:layer-structure]] (c) is ν(r0) st(v) + λ a₁(r0, v), st := Σ_(k≤N−2) (k + 1)(iλ)^k
 env^(k)/env, a₁ a finite sum of smooth coefficients times λ^k env^(k)/env, so that |a₁| ≤ C and |a₁′| ≤ C(1 + T0 κ^α);
 B_s := −Γ_R i^N Ξ_ex Λ with the exact Ξ_ex := (1 − c_N) − (i/λ) s⁻¹env^(N−1)/env^(N−1), no replacement of s⁻¹ being
-made; and ê the rest, every term of which is O((1/κ + λ)|B_s|) with |∂_v^k ê| ≤ C κ^k (1/κ + λ)|B_s|, k ≤ 2, by the
-proofs of [[lem:edge-constraint]] and [[prop:edge-horizon-value]] (the lower families of F_ρ, the corrections of the
-solve, the commutators with c_N, p and r^(−7/2), the remainder of [[lem:edge-ingoing]] and its forcing term's part).
+made; and ê the rest (here and in [[lem:edge-rho-star]], not the ê of [[eq:edge-sigma]]), every term of which is
+O((1/κ + λ)|B_s|) with |∂_v^k ê| ≤ C κ^k (1/κ + λ)|B_s|, k ≤ 2, by the proofs of [[lem:edge-constraint]] and
+[[prop:edge-horizon-value]] (the lower families of F_ρ, the corrections of the solve, the commutators with c_N, p and
+r^(−7/2), the remainder of [[lem:edge-ingoing]] and its forcing term's part).
 The term ϵ′ |S_U| of [[eq:edge-s]] does not occur, as s⁻¹ is kept.
 
 (2) *Derivatives.* By [[lem:edge-sinv]] (b) for g = env^(N−1), Ξ_ex′ = −c_N′ + (i/λ) ρ_g, and by [[lem:edge-sinv]] (c),
@@ -2044,7 +2046,7 @@ env > 0 and no listed D is below m0, at a dip of a general envelope, the criteri
 
 **Remark {#rem:edge-dips-numbers}** (Numerical observation.) The three terms of step (4) of the proof of
 [[prop:edge-dips]] were evaluated in log10 with unit constants (A = μ0 = 1, every constant of the lemmas 1). At δ = 1/10
-the ratio for the metric of [[thm:main]] was +221, −86, −6544, −82950 and −877515 in log10 at λ = 10^(−10²), …,
+the ratio for the metric of [[thm:main]] was +221, −86, −6544, −82949 and −877515 in log10 at λ = 10^(−10²), …,
 10^(−10⁶), and at δ = 1/2 it was +286, +335, −2578, −42399 and −476461: the decay λ^(0.1) wins only from λ about
 10^(−10⁴) on. The ratios for the metric of [[thm:past-construction]] and of the means were negative throughout. With the
 zero intervals removed, or with the bump heights h_n near λ⁴, the ratio became large. No proof uses these figures.
@@ -2096,7 +2098,7 @@ largest volume of a slice Σ_τ, and C_S the constant of step 7. Put Ĉ_0 := C_e
 
     C_L4 := C_S (Ĉ_0 + Ĉ_1 + Ĉ_2).
 
-(c) λ_P is the least of λ1 and d0/20 ([[sec:past-inequalities]]), of the thresholds of [[prop:far-region]], of
+(c) λ_P is the least of λ_Ω and d0/20 ([[sec:past-inequalities]]), of the thresholds of [[prop:far-region]], of
 [[prop:near-region]] and of the limit, and of the threshold of [[thm:uniform-existence]] with this K applied on Ω in
 [[sec:past-proof]]. Written out with the constants named in those proofs: λ ≤ 1/C in the data bound of
 [[prop:far-region]], C λ ≤ ε_P/2 for the margin of [[lem:past-domain]] (f) under the bootstrap bound there, and λ^(K′−5)
@@ -2122,7 +2124,7 @@ on i, E^(i) ≤ Ĉ_i λ^(N−3−i) ε_(M*)(v1), since λ^(N−1−i) ≤ λ^(N�
 gives |w(X)| ≤ C_S Σ_(i≤2) E^(i) ≤ C_S (Ĉ_0 λ² + Ĉ_1 λ + Ĉ_2) λ^(N−5) ε_(M*)(v1) ≤ C_L4 λ^(N−5) ε_(M*)(v1), as λ ≤ 1.
 
 (c) Each condition listed is the place where the proof named says "for λ small" or "for λ ≤ λ_N", written as the
-inequality it needs; the other steps of those proofs hold for every λ ≤ min(λ1, d0/20). ∎
+inequality it needs; the other steps of those proofs hold for every λ ≤ min(λ_Ω, d0/20). ∎
 
 **Proposition {#prop:edge-lambda-25}** (An upper bound for the threshold of the dips.) For every δ ∈ (0, 1/2] and every
 K ≥ 6, the threshold λ_25(δ) of [[rem:edge-thresholds]], the one the proof of [[prop:edge-dips]] delivers, satisfies

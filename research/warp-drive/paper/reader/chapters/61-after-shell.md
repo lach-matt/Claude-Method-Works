@@ -53,7 +53,7 @@ and the coefficient of dφ1 dφ2 in the quadratic form (1/4)(e^(2B)(σ1² + σ2�
 which vanishes at a point with c s ≠ 0 exactly when B = 0 there. Hence a metric [[eq:after-shell-biaxial]] is of the
 form [[eq:class-metric]] in these coordinates if and only if B ≡ 0, and then it is spherically symmetric.
 
-*Proof.* Write S³ as SU(2) by (z1, z2) ↦ ((z1, −z̄2), (z2, z̄1)), the columns of the matrix. Right multiplication by
+*Proof.* Write S³ as SU(2) by (z1, z2) ↦ ((z1, −z̄2), (z2, z̄1)), the rows of the matrix. Right multiplication by
 diag(e^(it), e^(−it)) multiplies the first column by e^(it), so the diagonal action is a right action and its generator
 ∂_φ1 + ∂_φ2 is a left-invariant vector field. For the metric (1/4)(σ1² + σ2² + σ3²) the frame X1, X2, X3 dual to σ1, σ2,
 σ3 is orthogonal with |X_i| = 1/2; this metric is the round metric dϑ² + c² dφ1² + s² dφ2². The field ∂_φ1 + ∂_φ2
@@ -101,7 +101,7 @@ independent of λ. In the coordinates (t, x) := (τ, x), g0 = g^KS_(μ_end,0) of
 [[thm:main]] is taken at order k ≥ d ([[rem:ue-every-order]]), with K ≥ d + 1, then g_λ − g0 is O(λ) in H^d of the
 slices Σ_τ ∩ {v > v_end}.
 
-(c) If T > r_q(μ_end) − a, a the inner radius of Ω ([[sec:domain]]), then for every τ1 ∈ (v_end − a, τ_end] the whole
+(c) If T > r_q(v_end) − a, a the inner radius of Ω ([[sec:domain]]), then for every τ1 ∈ (v_end − a, τ_end] the whole
 slice Σ_τ1 lies in {v > v_end}, and its inner sphere {r = a} lies inside the horizon {r = √μ_end} of g0.
 
 *Proof.* (a) is [[lem:np-10-50-a]]. Its proof uses three facts. W_TT is proportional to the envelope, which vanishes
@@ -118,8 +118,8 @@ dv = dτ + d|x|, g0 = η + μ_end|x|⁻²(dτ + d|x|)² there, which is g^KS_(μ
 g_λ − g0 − λ m1 = Σ_(j=2)^N λ^j m_j + w on Ω ∩ {v > v_end}, and the m_j are bounded with their first derivatives on the
 compact set Ω. The statement at order k is [[rem:ue-every-order]] (d) with (a).
 
-(c) Write V = v_end + T and r_q(μ) := (√72 μ l5²)^(1/4). As μ(V) = μ_end,
-τ_end = max_(v ≤ V)(v − r_q(v)) ≥ V − r_q(μ_end) = v_end + T − r_q(μ_end) > v_end − a, so the interval (v_end − a, τ_end]
+(c) Write V = v_end + T. As μ = μ_end on v ≥ v_end, r_q(V) = r_q(v_end) = (√72 μ_end l5²)^(1/4), and
+τ_end = max_(v ≤ V)(v − r_q(v)) ≥ V − r_q(V) = v_end + T − r_q(v_end) > v_end − a, so the interval (v_end − a, τ_end]
 is nonempty. For τ1 in it, Σ_τ1 = {a ≤ |x| ≤ b(τ1)} ([[sec:domain]]), and there v = τ1 + r ≥ τ1 + a > v_end. Finally
 a = q0 − δ0 < q0, the seed condition μ0 ≥ √72 l5² gives q0⁴ = √72 μ0 l5² ≤ μ0², that is q0 ≤ √μ0, and
 μ_end = μ0 + (2/9) A² ∫ env² ≥ μ0, so a < √μ_end. ∎
@@ -170,8 +170,8 @@ the size Ξ or the perturbation.
 
 #### The class and its norm {#sec:after-shell-class}
 
-**Definition {#def:after-shell-norm}** (The norm.) Fix r_χ ≥ max(R₃, 4R_i) and χ_c ∈ C^∞(ℝ) with χ_c(r) = 0 for r ≤ r_χ
-and χ_c(r) = 1 for r ≥ 2r_χ. Let 𝒜_d be the set of compositions of at most d of the b-vector fields r∂_r and
+**Definition {#def:after-shell-norm}** (The norm.) Fix r_χ ≥ max(R₃, 4R_i, 1) and χ_c ∈ C^∞(ℝ) with χ_c(r) = 0 for
+r ≤ r_χ and χ_c(r) = 1 for r ≥ 2r_χ. Let 𝒜_d be the set of compositions of at most d of the b-vector fields r∂_r and
 Ω_ij := x^i∂_j − x^j∂_i, the empty composition included. For w on {r > r_χ} put
 
     ‖w‖²_(H^(d,ℓ)_b) := Σ_(A∈𝒜_d) ∫_(r_χ)^∞ ∫_(𝕊³) r^(2ℓ) |Aw|² dω dr/r.
@@ -245,6 +245,7 @@ on {r > r_χ} by [[eq:after-shell-order]], for d ≤ d_1 + 6. Take the coefficie
 
     ‖r^(ℓ0) A h‖²_(L²({r>r_χ}, dr/r dω)) ≤ C² Ξ² 2π² ∫_(r_χ)^∞ r^(2(ℓ0−a)) dr/r = C² Ξ² 2π² r_χ^(2(ℓ0−a)) / (2(a − ℓ0)).
 
+As r_χ ≥ 1, the right side is at most C² Ξ² π²/(a − ℓ0).
 For κ the weight is ℓ0 + 1 and the order a + 1, with the same integral. On {r ≤ 2r_χ}, ‖(h, κ)‖_(H^(d_1)) ≤ C Ξ by
 [[eq:after-shell-order]]. With C_β in place of Ξ the same argument gives every d, so (h, κ) ∈ ℋ^∞. ∎
 

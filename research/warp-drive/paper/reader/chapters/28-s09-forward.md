@@ -149,9 +149,9 @@ of Ñ.
 homogeneity of N_ι⁺(P_0) ([[sec:ii-f-1-2]]), (D_Λ u)(t_*, x) := u(t_*/Λ, x/Λ) satisfies N_ι⁺(P_0) D_Λ u = Λ⁻² D_Λ g.
 D_Λ preserves the spaces H^(s′,2γ)_e near ℐ⁺ at finite times: it maps the edge fields to constant multiples of
 themselves and x_I^(2γ) to Λ^γ x_I^(2γ). So we may replace g by D_Λ g, supported in {T′ ≤ t_* ≤ T′ + 2Λ, 2Λ ≤ r ≤
-3Λ}, T′ := ΛT, with Λ ≥ 1 to be chosen; ũ by D_Λ ũ; and Ñ by its rescaling Ñ_Λ, equal to N_ι⁺(P_0) on {r > Λ/2}. By
+3Λ}, T′ := ΛT, with Λ ≥ 1 to be chosen; ũ by Λ² D_Λ ũ; and Ñ by its rescaling Ñ_Λ, equal to N_ι⁺(P_0) on {r > Λ/2}. By
 the support argument above, ũ vanishes on {t_* < T′} and on {t_* + 2r < T′ + 4Λ}. Let ψ ∈ C^∞(ℝ) vanish on (−∞, 1/2]
-and equal 1 on [1, ∞), ψ̃ ∈ C^∞(ℝ) equal 1 on (−∞, T + 2] and 0 on [T + 3, ∞), and on Ω put
+and equal 1 on [1, ∞), ψ̃ ∈ C^∞(ℝ) equal 1 on (−∞, T + 2] and 0 on [T + 3, ∞), both [0, 1]-valued, and on Ω put
 
     P_Λ := P_0 + ψ(r/Λ) ψ̃(t_*/Λ) (N_ι⁺(P_0) − P_0).
 
@@ -230,10 +230,10 @@ translations in t, strongly continuous on [[eq:ii-f-6-3]] as 𝗌 is dilation-in
 {τ ≤ τ_0/Λ}; then multiply approximations in C_c^∞((0, ∞) × (ι⁺)°) by a cut-off in τ equal to 1 on [0, τ_0/Λ] and
 supported in [0, τ_0). As supp u ⊂ {τ ≤ τ_0} is a closed condition, it suffices to take f ∈ C_c^∞ with supp f ⊂
 [τ_1, τ_−] × 𝒞, 0 < τ_1 < τ_− < τ_0, 𝒞 ⊂ (ι⁺)° compact. Then F(σ) := ℳ(τ⁻² f)(σ) ∈ C_c^∞(𝒞) is entire in σ, and for
-Im σ ≥ −γ_+ and L ∈ ℕ₀, as ℳ((1 + (τD_τ)²)^L g) = (1 + σ²)^L ℳg and |τ^(−iσ)| = τ^(Im σ) ≤ max(τ_−^(Im σ),
-τ_1^(−γ_+)) on the support,
+Im σ ≥ −γ_+ and L ∈ ℕ₀, as ℳ((1 + (τD_τ)²)^L g) = (1 + σ²)^L ℳg and |τ^(−iσ)| = τ^(Im σ) ≤
+(τ_−/τ_1)^(max(γ_+,0)) τ_−^(Im σ) on the support (for Im σ < 0 as τ^(Im σ) ≤ τ_1^(Im σ) and Im σ ≥ −γ_+),
 
-    ‖F(σ)‖_(H^ν) ≤ C_(ν,L) |1 + σ²|^(−L) max(τ_−^(Im σ), τ_1^(−γ_+)).
+    ‖F(σ)‖_(H^ν) ≤ C_(ν,L) |1 + σ²|^(−L) τ_−^(Im σ).
 
 Let φ ∈ C_c^∞((ι⁺)°). By [[cor:ii-f-5-9]], σ ↦ ⟨(ℳu)(σ), φ⟩, defined by [[eq:ii-f-6-6]] with N⁰(σ)⁻¹, is holomorphic
 on {Im σ > max(−γ_I, −1 − β_+)} ⊃ {Im σ ≥ −γ_+}. There is ν_1 with
@@ -253,15 +253,16 @@ C (τ_−/τ)^γ → 0 as γ → ∞. So ⟨u(τ, ·), φ⟩ = 0 for τ > τ_−
 #### A support lemma, and the proof of strong uniqueness {#sec:ii-f-6-5}
 
 *Fixed-σ transforms.* Let m ∈ ℤ and v ∈ H^(m,(a,b,c))_ebe with τ-support in a compact interval [τ_1, τ_2] ⊂ (0, ∞).
-Then σ ↦ (ℳv)(σ) is entire with values in H^(m,(a,c))_(0,b)(ι⁺), and
+Then σ ↦ (ℳv)(σ) is entire with values in H^(m,(a,c))_(0,b)(ι⁺), and, for m ≥ 0 (for m < 0 see below),
 
     ‖(ℳv)(σ)‖_(H^(m,(a,c))_(0,b)) ≤ C ⟨σ⟩^(|m|) max(τ_1^(Im σ), τ_2^(Im σ)) ‖v‖_(H^(m,(a,b,c))_ebe).     {#eq:ii-f-6-7}
 
 Indeed, the spatial fields among [[eq:ii-f-6-1]] (R∂_R, Z_a near cf; v∂_v, √v Z_a near ℐ⁺) are the 0,b-fields of ι⁺ at
 bounded frequency and commute with ℳ, while τ∂_τ and Rτ∂_τ become iσ and iσR. For m ≥ 0, [[eq:ii-f-6-7]] without the
 factor ⟨σ⟩^(|m|) follows from the Cauchy–Schwarz inequality in τ on [τ_1, τ_2]. For m < 0 write v = Σ_(|α|≤|m|)
-V^α v_α with V^α products of the fields [[eq:ii-f-6-1]] and v_α ∈ H^(0,(a,b,c)) supported in a slightly larger compact
-τ-interval, Σ ‖v_α‖ ≤ C‖v‖; the weights commute with the fields up to bounded factors.
+V^α v_α with V^α products of the fields [[eq:ii-f-6-1]] and v_α ∈ H^(0,(a,b,c)) supported in [τ_1/λ, λτ_2]
+for a given λ > 1, Σ ‖v_α‖ ≤ C_λ‖v‖; the weights commute with the fields up to bounded factors. So for m < 0,
+[[eq:ii-f-6-7]] holds with τ_1/λ, λτ_2 in place of τ_1, τ_2 and a constant C_λ, for every λ > 1.
 
 *Comparison of norms at fixed h.* For constant orders and h ∈ (0, 1], the norms of H^((m;a,c,l;𝖻))_((0ħ,cħ,h)) and of
 H^(m,(a,c))_(0,b) are equivalent with constants C h^(−ν) and C⁻¹ h^ν, ν depending on |m|, |a|, |c|, |l| and sup|𝖻|.
@@ -291,8 +292,9 @@ For Im σ ≥ −γ_+, W(σ) ∈ 𝒳^m, and [[prop:ii-f-5-1]] (invertibility on
 and the sf-orders of [[sec:ii-f-3-1]], and [[eq:ii-f-3-4]] gives ‖W(σ)‖_𝐨 ≤ C ‖h² F(σ)‖_(Y_𝐨); with the comparison of
 norms and the compact support of φ in (ι⁺)°, |⟨W(σ), φ⟩| ≤ C h^(−ν) ‖F(σ)‖_(H^(m−1,(2γ_I+2,γ_cf−2))_(0,b)). On the
 compact set {|σ| ≤ √2 h_0⁻¹, Im σ ≥ η_0} use the continuity of [[cor:ii-f-5-9]]. Hence |⟨W(σ), φ⟩| ≤ C ⟨σ⟩^(ν_1)
-T^(−Im σ) for Im σ ≥ η_0. In the strip 0 ≤ Im σ ≤ η_0, which is empty unless γ_+ < 0 and where the families
-[[eq:ii-f-3-2]] and the invertibility are not available, [[eq:ii-f-6-7]] alone gives |⟨W(σ), φ⟩| ≤ C ⟨σ⟩^(|m|)
+T^(−Im σ) for Im σ ≥ η_0. In the strip 0 ≤ Im σ ≤ η_0 (the real line, covered above,
+unless γ_+ < 0), where the families [[eq:ii-f-3-2]] and the invertibility are not available, [[eq:ii-f-6-7]] alone
+gives |⟨W(σ), φ⟩| ≤ C ⟨σ⟩^(|m|)
 τ_2^(Im σ), and τ_2^(Im σ) and T^(−Im σ) are bounded above and below there. Taking ν_1 ≥ |m|,
 
     |⟨W(σ), φ⟩| ≤ C ⟨σ⟩^(ν_1) T^(−Im σ),      Im σ ≥ 0.
@@ -302,8 +304,9 @@ Fourier transform ∫ e^(iσt) ⟨w, φ⟩ dt, as τ^(−iσ) = e^(iσt). It is 
 −log τ_1], it is bounded by C ⟨σ⟩^(ν_1) e^((log τ_1) Im σ) for Im σ ≤ 0 (|e^(iσt)| = e^(−t Im σ), largest at t =
 −log τ_1). With the last bound for Im σ ≥ 0 it is bounded by C ⟨σ⟩^(ν_1) e^(H(Im σ)), H(η) := sup{−tη : t ∈ [log T,
 −log τ_1]}; this is the supporting function of that interval for the transform σ ↦ û(−σ), û(ζ) = ∫ e^(−itζ) u dt. By
-the Paley–Wiener–Schwartz theorem ([[thm:std-paley-wiener]]) the support lies in {t ≥ log T} = {t_* ≥ T}. As φ is
-arbitrary, supp w ⊂ {t_* ≥ T}. ∎
+the Paley–Wiener–Schwartz theorem ([[thm:std-paley-wiener]]) the support lies in {t ≥ log T} = {t_* ≥ T}. For m ≤ 0
+the bound on F(σ) holds only with T/λ for T, λ > 1 (as noted after [[eq:ii-f-6-7]]), and the argument gives
+{t_* ≥ T/λ} for every λ > 1, which is the same. As φ is arbitrary, supp w ⊂ {t_* ≥ T}. ∎
 
 *Proof of [[prop:ii-f-6-2]] (2).* The proof uses only the integer order s″ := ⌊inf 𝗌⌋, and not part (1).
 
@@ -484,7 +487,7 @@ t_* ≤ t_*(p), t ≤ t(p)}, which is compact (r ≤ t(p) − c there) and conta
 #### Finite-time solvability {#sec:ii-f-7-5}
 
 **Lemma {#lem:ii-f-7-5}** (Forward solutions on finite intervals.) Let f be as in [[prop:ii-f-7-4]] (1) and T ≥ τ_0⁻¹.
-There is a unique u on {τ_0⁻¹ ≤ t_* < T}, vanishing near t_* = τ_0⁻¹, with P_+ u = f there and ψ_T u ∈
+There is a unique u on {τ_1⁻¹ < t_* < T}, vanishing on {t_* < τ_0⁻¹}, with P_+ u = f there and ψ_T u ∈
 Ḣ^((𝗌′;k),(2γ_I,γ_+,γ_cf))_(ebe;b) for every ψ_T ∈ C_c^∞((−∞, T)) (a function of t_*), with ‖ψ_T u‖ ≤ C_(T,ψ_T) ‖f‖.
 The same holds for the operators P^ε_+ of [[sec:ii-f-7-6]], ε ∈ (0, τ_0], in place of P_+, with constants independent
 of ε.
@@ -500,7 +503,7 @@ t_(*,0)}. By [[lem:ii-f-7-3]] (a), 𝗌′ = 𝗌_I on {R ≤ 10}, so χf_0 ∈ 
     f_1 := f_0 − P_+(χ^♭ u_cf) = (1 − χ^♭) f_0 − [N_ι, χ^♭](χ u_cf) ∈ Ḣ^((𝗌′−1;k),(2γ_I+2,γ_++2,∞)),
 
 supported in {R ≥ 1} ∩ {t_* ≥ t_(*,0)}, with norm ≤ C‖f_0‖. Next we solve P_+ u_mid = f_1 on {t_* ≤ 2t_(*,0)}. Let ψ,
-ψ̃ ∈ C^∞(ℝ), ψ = 0 on (−∞, 1/2], ψ = 1 on [1, ∞), ψ̃ = 1 on (−∞, 2], ψ̃ = 0 on [3, ∞), and on Ω
+ψ̃ ∈ C^∞(ℝ), ψ = 0 on (−∞, 1/2], ψ = 1 on [1, ∞), ψ̃ = 1 on (−∞, 2], ψ̃ = 0 on [3, ∞), both [0, 1]-valued, and on Ω
 
     P_aux := P_0 + ψ(8r/t_(*,0)) ψ̃(t_*/t_(*,0)) (P_+ − P_0).
 
@@ -549,7 +552,7 @@ others leave every compact subset of {t_* ≥ t_(*,0)} backward. With χ_(t_*) e
 t_* ≥ 2t_(*,0), u_mid := χ_(t_*) u_aux ∈ Ḣ^((𝗌′;k),(2γ_I,∞,∞))_(ebe;b) with norm ≤ C_(t_(*,0)) ‖f_0‖ (near ℐ⁺ by
 [[lem:ii-a-6-1]] and the identification of e3b- and ebe-spaces there), and
 
-    f_2 := f_1 − P_+ u_mid = −[P_+, χ_(t_*)] u_aux
+    f_2 := f_1 − P_+ u_mid = (1 − χ_(t_*)) f_1 − [P_+, χ_(t_*)] u_aux
 
 is supported in {t_* ≥ 3t_(*,0)/2}, with norm ≤ C_(t_(*,0)) ‖f_0‖ in the space of f_0. Thus χ^♭ u_cf + u_mid solves
 P_+ u = f_0 on {t_* < 3t_(*,0)/2}, with an error f_2 supported in {t_* ≥ 3t_(*,0)/2}.
@@ -597,8 +600,8 @@ future causal curves), so this is (√(−ψ_+ψ′_+))² · 2(−𝖧τ̃) ≥ 
     ‖u‖_((𝗌′;k),(2γ_I,γ_+,γ_cf))
         ≤ C (‖P^ε_+ u‖_((𝗌′−1;k),(2γ_I+2,γ_++2,γ_cf−2)) + ‖u‖_((𝗌_(♭,I);k),(2γ_I,γ_+,γ_cf))).            {#eq:ii-f-7-2}
 
-Here P^ε_+ := χ_0(τ/ε) N_ι + (1 − χ_0(τ/ε)) P_+, with χ_0 ∈ C_c^∞([0, 2)) equal to 1 on [0, 1]. This is [Hin26c,
-(10.54)–(10.55)] in dimension 4 + 1.
+Here P^ε_+ := χ_0(τ/ε) N_ι + (1 − χ_0(τ/ε)) P_+, with χ_0 ∈ C_c^∞([0, 2)), 0 ≤ χ_0 ≤ 1, equal to 1 on [0, 1].
+This is [Hin26c, (10.54)–(10.55)] in dimension 4 + 1.
 
 *Proof.* P^ε_+ − P_+ = −χ_0(τ/ε)(P_+ − N_ι), and by [[lem:ii-f-7-2]] (b)
 
@@ -630,7 +633,8 @@ from (ii) and (iii);
 The thresholds hold for 𝗌′ and 𝗌_(♭,I) by [[lem:ii-f-7-3]] (c) (at the incoming sets the a priori order 𝗌_(♭,I) is
 above threshold, at the outgoing sets the target order 𝗌′ is below it), and with γ_I < 3/2 + S̄ at ℐ⁺ ([[prop:ii-d-3-5]]
 and [[prop:ii-d-3-6]] at the weight α_I = γ_I − 2). The flow over ι⁺ is that of [[prop:ii-b-8-1]] (pulled back by
-τ-invariance near cf), and t_* is non-decreasing along the future flow ([[lem:ii-f-7-2]] (c)). So every point of the
+τ-invariance near cf), and t_* is non-decreasing along the future flow ([[lem:ii-f-7-2]] (c), whose proof applies
+to the dual metric G_θ of P^ε_+, θ = 1 − (1 − χ)(1 − χ_0(τ/ε)) ∈ [0, 1]). So every point of the
 characteristic set over [0, τ_0] × ι⁺ is reached, backward along the flow, either from {t_* < τ_0⁻¹}, where u = 0, or
 from one of the radial sets, in the order (iii)–(vi) ([Hin26c, Figure 10.3]). The constants depend on finitely many
 seminorms of P^ε_+ in the class of [[eq:ii-f-7-6]] and on the margins, so they are uniform in ε; τ_0 ≤ τ_2/2 makes the
@@ -667,7 +671,7 @@ C independent of ε ([Hin26c, (10.58)]); the absorbed term is finite because [[l
 order 𝗌′.
 
 *Proof of [[prop:ii-f-7-4]] (1).* Let f be as in [[prop:ii-f-7-4]] (1) and ε < δ_1/2. Let u^ε_ini be the finite-time
-solution of P^ε_+ u = f on {t_* < 2ε⁻¹} ([[lem:ii-f-7-5]] for P^ε_+), and χ_(ε/2) := χ_0(2τ/ε). As P^ε_+ = N_ι on
+solution of P^ε_+ u = f on {t_* < 4ε⁻¹} ([[lem:ii-f-7-5]] for P^ε_+), and χ_(ε/2) := χ_0(2τ/ε). As P^ε_+ = N_ι on
 supp χ_(ε/2) ⊂ {τ ≤ ε},
 
     u^ε := (1 − χ_(ε/2)) u^ε_ini + N_ι⁻¹(χ_(ε/2) f + [N_ι, χ_(ε/2)] u^ε_ini),
@@ -852,8 +856,8 @@ S̄ = inf_(∂X) min Re spec S ([Hin26c, (5.2)]; [[def:ii-c-3-5]] with p̃_1 = 0
 
     Ω_* := cl_M{t^♭ ≥ 1} ⊂ Ω = cl_M{t_* ≥ 1, r ≥ r_0}
 
-([[lem:ii-c-3-2]] (b): C′t_* ≤ t^♭ ≤ t_*). For T > 1 the *slab* Ω_(1,T) := Ω_* ∩ {t^♭ ≤ T} is that of
-[[sec:ii-e-1-1]]. On Ω we use the defining functions of [[sec:ii-a-1]] ([[lem:ii-a-8-8]]),
+([[lem:ii-c-3-2]] (b) and [[lem:ii-e-1-2]] (iv): C′t_* ≤ t^♭ ≤ t_*). For T > 1 the *slab* Ω_(1,T) := Ω_* ∩
+{t^♭ ≤ T} is that of [[sec:ii-e-1-1]]. On Ω we use the defining functions of [[sec:ii-a-1]] ([[lem:ii-a-8-8]]),
 
     x_I² = ρ_I = t_*/(t_* + r),    ρ_+ = (t_* + r)/(t_* r),    ρ_K = r/(t_* + r),    ρ_+ ρ_K = t_*⁻¹,   {#eq:ii-f1-1-1}
 
@@ -1002,7 +1006,8 @@ that inequality only through its consequence
 
     4 Re_(h_I) p_1 − 2 − 4α ≥ 12δ′_I > 0                                                                {#eq:ii-f1-2-3}
 
-at the radial set R = ∂R_(ℐ⁺,out): in [[prop:ii-d-3-6]], where Q_ε ≥ 4(p̄_1 − δ′_I − 1/2 − α_I) = 12δ′_I; in
+at the radial set R = ∂R_(ℐ⁺,out): in [[prop:ii-d-3-6]], where Q_ε ≥ 4(p̄_1 − δ′_I − 1/2 − α_I) = 12δ′_I over Ω
+(and ≥ 8δ′_I with 2δ′_I below t_* = 1, where it uses P^ext); in
 [[lem:ii-e-2-5]], where the coefficient of τ_0² is −2(2α + 1) + 4(p̄_1 − δ′_I) = 12δ′_I; and in [[prop:ii-e-3-2]], where
 4A⁻¹(Re_(h_I) p_1)A − 2 − 4α ≥ 8δ′_I with 2δ′_I. The remaining first-order terms, Im p_1 and p_0, enter those proofs
 without any smallness: they are kept as quadratic forms in the edge derivatives, absorbed by the exponential weight in

@@ -1484,7 +1484,7 @@ p in the charts i and l. For i = 1 the result is ∂_bH · D𝒮_Φβ = Dβ · D
     ∂_bH · D^i𝒮_Φβ = D^iβ[(D_w(Φ_y, Φ_a) + ∂_b(Φ_y, Φ_a)D𝒮_Φβ)^(⊗i)] + R_i,
 
 the term Dβ · ∂_b(Φ_y, Φ_a)D^i𝒮_Φβ being part of ∂_bH · D^i𝒮_Φβ. Here R_i (and −D_wΦ_b at i = 1) is a sum of products
-of derivatives of order ≤ i of β and of order ≤ i − 1 of 𝒮_Φβ, and of derivatives of order ≤ i of Φ (bounded by
+of derivatives of order ≤ i − 1 of β and of order ≤ i − 1 of 𝒮_Φβ, and of derivatives of order ≤ i of Φ (bounded by
 C_T). Every product in R_i contains a factor O(ϵρ(t)): either D^jβ with j ≥ 1; or D^j𝒮_Φβ with 1 ≤ j ≤ i − 1, bounded
 inductively; or a pure w-derivative of Φ_b, which is b D^j_w m^s_τ + D^j_w(Φ_b − Φ⁰_(τ,b)) at b = 𝒮_Φβ = O(ϵρ) by
 (G1) and (T2). In the leading term, |D_w(Φ_y, Φ_a)| ≤ Λ_τ + C_T(δ + ϵ₀)

@@ -2845,3 +2845,5 @@ review in your hand-back text instead.
 2026-12-18T10:36:02Z Checkpoint commit 24ca47da: fullread + merge state (1609 files, 20 MB; 10202 chapter copies/caches listed in OMITTED.tsv) at reader/pipeline/fullread-2026-12-18/, pushed.
 2026-12-18T10:38:01Z R-RWM2 CONFIRMED route 1' WITH CHANGES (2 m, 1 n; optional-nonneg m); trial24 clean (463). Launched C-RWM2 (ac003e75) with BRIEF-CRWM2.md (1b3636a4).
 2026-12-18T10:41:10Z N-S06 handed back: Ch 16 Step 6 gap real (m); 11 patches 5610c7f5 (omega_0 gap scale, P^ext in the collar below t_*=1); trial25 clean (474). Launched reader R-NS06 (a40438c4) with BRIEF-RNS06.md (b5b80345).
+2026-12-18T10:56:29Z R-NS06 CONFIRMED the N-S06 set unchanged (4 optional n); N-S06/patches.json in run.sh; trial26 clean (461); N-S06 CLOSED.
+2026-12-18T11:01:30Z C-RWM2 CONFIRMED route 1' WITH CHANGES (1 m closed, 5 n); final 17 patches 126a7070 in run.sh after rr32-note; trial27 clean (478); RW49-m2 CLOSED.

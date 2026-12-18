@@ -744,7 +744,7 @@ is open in Q and carries the smooth g0, with R > a′, so that the chart X is de
 and positive on future causal vectors at the points of Ω₂ (proof of [[lem:two-dust-domain]]). So S is acausal, and the
 argument of that proof, with [[lem:two-dust-domain]] (d) and (e) in place of [[lem:domain]] (e), gives Ω₂ ⊂ D. ∎
 
-**Theorem {#thm:two-dust-approximant}** (The approximant to every order, two phases.) For every N ≥ 1 and every smooth
+**Theorem {#thm:two-dust-approximant}** (The approximant to every order, two phases.) For every N ≥ 2 and every smooth
 choice of stage data there are two-phase profiles g1, …, g_N, independent of λ, such that g_app = g0 + λ [g1] +
 Σ_(j=2)^N λ^j [g_j] is a two-phase approximant with N stages of order K = N − 1 at every regularity k
 ([[def:two-dust-approximant]]), with
@@ -761,7 +761,8 @@ profile bounded uniformly in λ. Rewriting with the fixed phases v and u, the Ta
 λ^(j−2) φ_j^𝔨, about θ_𝔨 + φ_1^𝔨, as in the proof of [[thm:approximant]], gives profiles g_j(X, θ1, θ2) with the stated
 g1 and a remainder that changes Ric^H by O(λ^(N−1)) in |·|_k. (E1₂) holds because W_𝔨(ℓ_𝔨, ·) = 0 and ⟨g1⟩ = m1. (E2₂)
 holds by the two-phase form of [[lem:phase-shift-symmetry]] (b) with Φ_𝔨 = φ_1^𝔨 + λΦ_𝔨: the coefficient of λ⁰ of
-R[G(·, · + Φ)] is R^(0) of g_app, and it equals ℛ^(0)(X, θ1 + φ_1^in, θ2 + φ_1^out) = 0, since ℛ^(−1) = 0. (E3) holds
+R[G(·, · + Φ)] is R^(0) of g_app, the remainder changing Ric^H by O(λ^(N−1)) ⊂ O(λ) as N ≥ 2, and it
+equals ℛ^(0)(X, θ1 + φ_1^in, θ2 + φ_1^out) = 0, since ℛ^(−1) = 0. (E3) holds
 with K = N − 1. ∎
 
 [[thm:approximant]] is the case W_out = 0.
@@ -1342,7 +1343,9 @@ M[S](g_λ) = μ(S) + λ DM[m1] + O(λ²) + O(|w| + |∂w|). By naturality DM[J* 
 proof of [[prop:mean-mass]]; so DM[m1] = −DM[m1] = 0 by [[lem:two-dust-quarter-turn]] (d), and the remainder is at most
 C λ^(K−4) ≤ C λ². Elsewhere θ^± have no oscillation at order λ⁰ ((ii) of the proof of [[prop:two-dust-one-zero]]) and
 the area none, tr_S W_𝔨 being zero, so M[S](g_app) − μ(S) = O(λ), and the remainder is at most C λ^(K−4). For λ beyond
-the λ* of [[lem:sphere-two-scale]] the bounds hold with a larger C, as in the proof of [[prop:mean-mass]]. ∎
+the λ* of [[lem:sphere-two-scale]] the bounds hold with a larger C, as in the proof of [[prop:mean-mass]], with
+[[lem:two-dust-domain]] (e) in place of [[lem:eigen]] and of ε1 < 3/5: Σ_τ, and so each sphere in it, is spacelike
+for every symmetric g with |g − g0| ≤ ε1 on Ω₂, g_λ among them. ∎
 
 ### Proof of the theorem {#sec:two-dust-proof}
 

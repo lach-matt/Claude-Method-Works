@@ -191,8 +191,8 @@ so that α* is the value at X* of α = A env h r^(−3/2).
 **Proposition {#prop:lambda0-norms}** (ε1 and C_app in three norms.) At the numerical point let g_app = g0 + λ [g1] +
 Σ_(j≥2) λ^j [g_j] be an approximant of [[thm:approximant]], built from any stage data, and let C_app be a number such
 that |g_app − g0| ≤ C_app λ on Ω for every λ in some interval (0, λ̄], λ̄ > 0. Let ε1 > 0 be such that every symmetric
-g̃ with |g̃ − g0| ≤ ε1 on Ω is nondegenerate, as [[lem:lorentz-margin]] requires of it, and let M_22 be the (x2, x2)
-Cartesian component of the mean m1(X*) of g1 at X*. Then:
+g̃ with |g̃ − g0| ≤ ε1 on Ω is nondegenerate (in the operator norm, [[lem:lorentz-margin]] gives this for every
+ε1 < s0), and let M_22 be the (x2, x2) Cartesian component of the mean m1(X*) of g1 at X*. Then:
 
 (i) in the operator norm, ε1 < s0 and C_app ≥ (4/3) α* + |M_22|;
 
@@ -221,7 +221,8 @@ By [[lem:chi-closed-form]], with ζ = 1, h = 1 and v − τ0 = 4, χ(X*, ψ) = �
 −χ* sin 2ψ. And dv = dτ + dx1 at X*, so D = U Uᵀ with U = (1, 1, 0, 0, 0): D_22 = 0 and |D|_F = |U|² = 2.
 
 *(i) and (iii).* The (x2, x2) entry of g1(X*, θ) is M_22 + (4/3) α* cos ψ. It is e2ᵀ g1 e2 for the unit vector e2,
-so it bounds both the operator norm and the largest absolute entry, and its supremum over ψ is |M_22| + (4/3) α*.
+so its absolute value is at most both the operator norm and the largest absolute entry, and the supremum of
+that absolute value over ψ is |M_22| + (4/3) α*.
 
 *(ii).* Write W(ψ) := W_TT(X*, ψ), χ := χ(X*, ψ) and Y(ψ) := g1 at the phase ψ. Since W(ψ + π) = −W(ψ),
 χ(X*, ψ + π) = χ and χ(X*, ψ ± π/2) = −χ, the parallelogram law gives |Y(ψ)|_F² + |Y(ψ + π)|_F² =
@@ -266,7 +267,7 @@ arithmetic above gives (4/3) α* > 12.593167 and B > 16.12696², and 0.0024433 �
 ### The bound on λ0 {#sec:lambda0-bound}
 
 **Proposition {#prop:lambda0}** (An upper bound for λ0.) Let K ≥ 6. At the numerical point, let λ0 > 0 and C be
-numbers with the properties that the proof of [[thm:main]] gives them: for an approximant g_app of [[thm:approximant]]
+numbers with the properties that the proof of [[thm:main]] gives them: for one approximant g_app of [[thm:approximant]]
 with N = K + 3 stages, built from any stage data, and for every λ ∈ (0, λ0], a metric g_λ on Ω (in [[thm:main]], the
 solution) satisfies
 

@@ -15,11 +15,11 @@ dependence W for Tangherlini, bounded by S, by an ingoing null cone ℋ on which
 where nothing comes in after the shell ([[sec:own-far-part]]). (2) The tail at r^(−5/2) is computed ([[sec:own-tail]]).
 (3) The stability theory holds in the half-integer class with the same index sets ([[sec:own-half-class]]). (4) The
 constants of the construction from past null infinity are polynomial in λ^(−1) at every order, which makes the data of
-g_λ on ℋ small at every weight that the estimate below uses (Sections [[sec:own-orders]] and [[sec:own-sigma]]). (5)
+g_λ on ℋ small at every weight that the estimate below uses ([[sec:own-orders]] and [[sec:own-sigma]]). (5)
 After its self-similar terms through r^(−4) are subtracted, g_λ continues to W by one weighted energy estimate at a
 weight a ∈ (ℓ0 − 1, 3), run on bounded domains of dependence, whose exponents follow from homogeneity under a dilation;
 the continuation is vacuum, unique in a class of weight below ½, and its data on S lie in the half-integer class with
-small norm (Sections [[sec:far-homogeneity]], [[sec:cutoff-expansion]], [[sec:own-continuation]] and [[sec:own-vacuum]]).
+small norm ([[sec:far-homogeneity]], [[sec:cutoff-expansion]], [[sec:own-continuation]] and [[sec:own-vacuum]]).
 The theorem is assembled in [[sec:own-proof]], where the development is placed, off its inner boundary, in the maximal
 globally hyperbolic development of the data ([[lem:own-maximal]]).
 
@@ -192,8 +192,8 @@ real zeros of that function. Evaluated numerically, ê_b(1/λ) ≠ 0 at λ = 2�
 3.4 × 10⁻⁸, falling faster than λ⁵ over [2⁻⁷, 2⁻⁵]), and its first zeros are at ω ≈ 3.331, 5.926, 8.399, 10.81,
 spaced about 2.5 apart, as for a zero set of a_1 that is infinite and accumulates only at λ = 0. It does
 not by itself determine the exceptional set of [[prop:own-tail]] (d), which also involves a_3. For the envelope
-sin⁴(π(v − ½)/3), which is C³ but not C^∞ at its ends, |ê(ω)| ω⁵ stays between 17 and 61 for ω = 10, …, 320, so a_1 is of
-order λ⁶ there rather than O(λ^∞). No proof uses these values.
+sin⁴(π(v − ½)/3), which is C³ but not C^∞ at its ends, |ê(ω)| ω⁵ lies between 17 and 61 at ω = 10, 20, 40, …, 320, so
+a_1 is of order λ⁶ there rather than O(λ^∞). No proof uses these values.
 
 ### The stability theory in the half-integer class {#sec:own-half-class}
 
@@ -392,9 +392,9 @@ factors u_J, all but one bounded crudely, the same count gives at most B_J + 1. 
 max(B_J + 1, J − 2), each derivative of S′ costing one more. The energy step of [[lem:bondi-half-order]] is free of λ on
 the far region (its kernel is ‖∂g_λ‖_∞ ≤ C t_P^(−3/2), and ∂(λ[W_TT]) has λ-order 0), [[lem:past-sobolev]] (a) costs two
 orders in ∂_r beyond the energy, and each ℓ-derivative in the transport of [[lem:bondi-half-order]] at most one. So
-B_(J+1) = 2 + max(B_J + 1, J − 2) = B_J + 3, and B_J = 3J − 9. The coefficient S_q of r^(−q) involves the G_k, k ≤ J,
-only; by the same count its λ-order is at most J − 3, and the integral over v costs nothing: G_(J+1) has λ-order
-(J + 1) − 4. ∎
+B_(J+1) = 2 + max(B_J + 1, J − 2): B_4 = 2 + max(0, 1) = 3, and for J ≥ 4, if B_J = 3J − 9, then B_J + 1 ≥ J − 2
+and B_(J+1) = B_J + 3; so B_J = 3J − 9 for J ≥ 4. The coefficient S_q of r^(−q) involves the G_k, k ≤ J, only; by
+the same count its λ-order is at most J − 3, and the integral over v costs nothing: G_(J+1) has λ-order (J + 1) − 4. ∎
 
 **Lemma {#lem:own-means}** (the means at past null infinity). For every stage j ≥ 1 and J ≥ 4 there are smooth tensors
 M_(j,k)(v, x̂), k = 4, …, J, independent of λ and vanishing for v ≤ v_start, with m_j = Σ_(k=4)^J r^(−k/2) M_(j,k) +
@@ -1650,10 +1650,11 @@ the two equations, with g_(T̃) as principal part, −½ g_(T̃)^(ab)∂_a∂_b 
 (Q(g_(T̃))(∂g_(T̃), ∂g_(T̃)) − Q(g_T)(∂g_T, ∂g_T)) ([[eq:own-p-split]]), linear in (ξ, ∂ξ), whose coefficients ∂∂H_T,
 ∂H_T, ∂H_(T̃) give the kernels of [[cor:far-kernels]]. ξ = 0 near ℋ ∩ W_T, where both equal g_λ. On Σ̃_T,
 ξ = h_(R,T̃)(T) − h_(R,T)(T): the second is the cap, and the first is bounded by Step 2 run for g_(T̃) on
-W_(T̃) ∩ {t̃ ≤ T}, whose data are tails: 𝔈[h_(R,T̃)](T) ≤ C(𝔈(T̃) + 𝔉_(k1)(T̃, T) + (∫_(−∞)^T κ_Σ)²) =: ϑ(T), with
+W_(T̃) ∩ {t̃ ≤ T}, whose data are tails: 𝔈[h_(R,T̃)](T) ≤ C(𝔈(T̃) + 𝔉_(k1)(T̃, T) + (∫_(−∞)^T κ_Σ)²), with
 𝔉(T̃, T) ≤ C(λ)|T|^(2a−7) (ℋ ∩ {t̃ ≤ T} lies in r ≥ |T| − C, [[lem:own-n-data]] (iii)), the cap at most
-C(λ, J)|T̃|^(2a−6) and ∫_(−∞)^T κ_Σ ≤ C λ |T|^(a−3). So the energy of ξ on W_T, estimated on the domains D_*(σ)
-of Step 2 with V_* → ∞, is at most C ϑ(T) → 0 as T → −∞, uniformly in T̃ < T: (g_T) is a Cauchy family in the
+C(λ, J)|T̃|^(2a−6) ≤ C(λ, J)|T|^(2a−6) and ∫_(−∞)^T κ_Σ ≤ C λ |T|^(a−3); as |T| ≥ 1, it follows that
+𝔈[h_(R,T̃)](T) ≤ ϑ(T) := C(λ, J)|T|^(2a−6) for every T̃ < T. So the energy of ξ on W_T, estimated on the domains
+D_*(σ) of Step 2 with V_* → ∞, is at most C ϑ(T) → 0 as T → −∞, uniformly in T̃ < T: (g_T) is a Cauchy family in the
 energy of weight a on every W_(T″).
 
 *Convergence.* Let 𝔇 := W ∩ {T″ ≤ t̃ ≤ 0, r ≤ R′}, which is compact and connected and meets ℋ. By Step 4 and the
@@ -1668,7 +1669,11 @@ converges in C^(k_J−3)(𝔇), and so on every compact subset of W. Its limit g
 solves Ric^H(g^(J); g_b0) = 0, equals g_λ on ℋ with its derivatives of order at most k_J − 3, and, with
 h_R^(J) := g^(J) − g_b0 − Σ, has 𝔈_(k1) ≤ ε_B² and 𝔈_k ≤ C_k(λ, J) for k ≤ k_J by lower semicontinuity, satisfies
 [[eq:own-pointwise]] (the g_T satisfy it with constants independent of T, and its derivatives have order at most
-k1 − 2 ≤ k_J − 3), and has E_σ[Γ^α h_R^(J)] ≤ C ϑ(σ) → 0 as σ → −∞ for |α| ≤ k1. G-invariance passes to the limit.
+k1 − 2 ≤ k_J − 2: the bounds on derivatives of order at most k_J − 3 pass to the limit, the convergence being in
+C^(k_J−3), and those on derivatives of order k_J − 2, present only when k_J = k1, hold almost everywhere, as they
+bound the local Lipschitz constants of the derivatives of order k_J − 3 uniformly in T; the bounds with |β| = 0, the
+only ones that [[lem:own-two-continuations]] uses, hold everywhere), and has E_σ[Γ^α h_R^(J)] ≤ C ϑ(σ) → 0 as
+σ → −∞ for |α| ≤ k1. G-invariance passes to the limit.
 
 *The limit does not depend on J.* For J′ ≥ J ≥ 2k1 + 7, g^(J′) = g^(J) by [[lem:cutoff-independence]], which is in
 [[sec:own-vacuum]]; its proof uses only the properties of g^(J) and g^(J′) just listed and
@@ -1814,7 +1819,10 @@ Ric^H(g^(J); g_b0) = 0, equal to g_λ on ℋ with its first derivatives, satisfy
 𝔈_(k1) ≤ ε_B², and with E_σ[Γ^α h_R^(J)] → 0 as σ → −∞ for |α| ≤ k1, h_R^(J) := g^(J) − g_b0 − Σ. Then
 g^(J′) = g^(J) for J′ ≥ J ≥ 2k1 + 7.
 
-*Proof.* Let a_0 ∈ (0, ½). g := g^(J) satisfies the hypotheses of [[lem:own-two-continuations]] on g, as k_J − 3 ≥ 5.
+*Proof.* Let a_0 ∈ (0, ½). g := g^(J) satisfies the hypotheses of [[lem:own-two-continuations]] on g, as k_J − 3 ≥ 5;
+when k_J = k1, the bounds of [[eq:own-pointwise]] on derivatives of order k_J − 2 hold only almost everywhere (Step 5
+of the proof of [[thm:own-continuation]]), but the proof of that lemma uses only the bounds with |β| = 0 of
+[[eq:own-pointwise]], which hold everywhere.
 g′ := g^(J′) is of class C⁵, as k_J′ − 3 ≥ 5, satisfies Ric^H(g′; g_b0) = 0, and equals g_λ on ℋ with its first
 derivatives. With h′ := g′ − g_b0 = Σ + h_R^(J′): |h′| ≤ C λ r⁻² + C_S ε_B r^(−1/2−a) ≤ 1/50 as in Step 1 of the proof
 of [[thm:own-continuation]]; the energies of weight a_0 of the Γ^α h_R^(J′), |α| ≤ 3, are bounded uniformly in σ and

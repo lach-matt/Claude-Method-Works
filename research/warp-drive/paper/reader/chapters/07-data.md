@@ -61,7 +61,7 @@ second derivative of g. Its second-order part is (1/2)(∂_ρ ∂_n D^ρ + g_(n�
     (J, ρ) = (2(−div κ + d tr κ), R − |κ|² + (tr κ)²)                                          {#eq:data-constraint-map}
 
 of [CD03, (2.1), p. 4], with R the scalar curvature of γ; these are the constraint equations in every space dimension.
-By the Gauss and Codazzi equations, (J, ρ) equals 2 G(n, ·), G := Gt(Ric): ρ is its n-component and J its tangential
+By the Gauss and Codazzi equations, (J, ρ) equals 2 Ein(n, ·), Ein := Gt(Ric): ρ is its n-component and J its tangential
 components, up to the sign convention of κ. If D = 0 on the slice, its tangential derivatives vanish there, so ∂D = −n♭
 ⊗ Z there, with n♭ := g(n, ·) and Z := ∂_n D (indeed n♭(n) = −1, so ∂_n D = Z). At D = 0, ∇̂D = ∂D, so
 
@@ -69,7 +69,7 @@ components, up to the sign convention of κ. If D = 0 on the slice, its tangenti
 
 and Gt(S(D))(n, ·) = −(1/2)(n♭(n) Z♭ + g(Z, n) n♭) + (1/2) g(n, Z) n♭ = (1/2) Z♭. Hence on a slice where D = 0,
 
-    2 G(n, ·) = 2 Gt(E)(n, ·) + Z♭,                                                          {#eq:data-constraint-gauge}
+    2 Ein(n, ·) = 2 Gt(E)(n, ·) + Z♭,                                                        {#eq:data-constraint-gauge}
 
 and for a solution of Ric^H(g) = 0 with D = 0 on the slice the constraints hold there exactly when ∂_n D = 0 there.
 
@@ -128,7 +128,7 @@ not depend on λ, so its wave operator is g0's). Every other term vanishes by th
 system for (⟨D^(m)⟩, Z) closes without loss exactly as the stage equations do ([[lem:stage-system]]: the mean in
 H^(s+1), Z in H^s; the energy inequality of [[lem:energy]] and the transport estimate of [[lem:transport]]; the
 transport curves reach Σ inside Ω by [[lem:domain]] (d)), so ⟨D^(m)⟩ = 0 and Z = 0: the hypothesis at m + 1. Then
-D(g_app) = λ^(N−1) [D^(N−1)] + O(λ^N) with bounded profiles, and 2 G(g_app)(n, ·) = 2 Gt(E)(n, ·) + 2 Gt(S(D))(n, ·)
+D(g_app) = λ^(N−1) [D^(N−1)] + O(λ^N) with bounded profiles, and 2 Ein(g_app)(n, ·) = 2 Gt(E)(n, ·) + 2 Gt(S(D))(n, ·)
 with S(D) of first order in D: the scaled norm of the second term is at most C λ⁻¹ λ^(N−1), and of the first at most C
 λ^(N−1), by (E3). ∎
 
@@ -176,7 +176,7 @@ too: the tangential ones by (F1), the normal one of the mean by (F2) at order m 
 For m = 1, 2 the same holds directly: D^(0) = 0, and for m = 2 the order-0 transport, with ∂_θ D^(1) = 0 on Σ by (F1),
 gives ∂_θ D^(1) = 0 on Ω, and the normal derivative of ⟨D^(1)⟩ vanishes on Σ by (F2) at order 1. The tangential
 derivatives of D^(m) vanish by (F1), and the phase part λ⁻¹ (du) ∂_θ D^(m+1) of the derivatives has mean zero. So the
-order-m mean of 2 G(g_app)(n, ·) on Σ is ∂_n ⟨D^(m)⟩, the order-m mean of [[eq:data-constraint-gauge]], the E-part
+order-m mean of 2 Ein(g_app)(n, ·) on Σ is ∂_n ⟨D^(m)⟩, the order-m mean of [[eq:data-constraint-gauge]], the E-part
 having mean zero (after stage m, ℛ^(i) = 0 for i < m and ℛ^(m) = −(1/2) e_(m+1) ∂_θ² W, of mean zero): (F2) at order m
 is the order-m mean of the constraint equations. That is
 
@@ -349,7 +349,7 @@ coefficients measurable in r for which M_s below is finite,
 
 with ∂_S the first-order angular derivatives, Δ_p a second-order angular operator, elliptic on each sphere with
 ellipticity constant at least δ_e > 0, p ≥ p0 > 0, and an invertible symmetrizer 𝒮 with 𝒮 A0 ≥ A00 > 0 and 𝒮 A^B
-symmetric, with zero data at r = a. For s > 3/2 + 2 there is a unique solution, and
+symmetric, with zero data at r = a. For an integer s > 3/2 + 2 there is a unique solution, and
 
     sup_r (‖α‖_(H^(s+1)) + ‖(ϖ, q)‖_(H^s)) + ‖α‖_(L² H^(s+2)) ≤ C (‖F_ρ‖_(L² H^s) + ‖F_J‖_(L² H^s)),
 
@@ -359,8 +359,8 @@ norms on the spheres S³, with C depending only on s, b1 − a, p0, δ_e, A00 an
            + ∫_a^(b1) ‖∂_r (𝒮 A0)‖_(L^∞) dr,
 
 and increasing in M_s; no other r-derivative of a coefficient enters. Write ‖U‖_(X_s) for the left side of the bound plus
-‖∂_r α‖_(L² H^s). The bound is tame: at an index s″ > s, with ‖U‖_(s″; [a, r]) the left side at index s″ on [a, r] and
-m_(s″)(r) the norms at index s″ of the coefficients at r (those of M_(s″), without the supremum),
+‖∂_r α‖_(L² H^s). The bound is tame: at an integer index s″ > s, with ‖U‖_(s″; [a, r]) the left side at index s″ on
+[a, r] and m_(s″)(r) the norms at index s″ of the coefficients at r (those of M_(s″), without the supremum),
 
     ‖U‖_(s″; [a, r]) ≤ C (‖F‖_(L²((a, r); H^(s″))) + ∫_a^r m_(s″)(r′) ω_s(r′) dr′ + ‖m_(s″) ω_∞‖_(L²(a, r))),
 
@@ -450,7 +450,7 @@ frozen at U_i, as is the whole coefficient f of ∂_r α in the J-equation, f(γ
 multiplying ∂_r α_(i+1). (It depends on α and on (ϖ, q), so the terms q_ϑ ∂_r α and α ∂_r α of J's remainder are not
 left among the forcing terms; in the contraction the extra forcing term (f(U_i) − f(U_(i−1))) ∂_r α_i is at most C
 λ^(N−2) ‖U_i − U_(i−1)‖_(X_(s_1)) in L² H^(s_1).) Its forcing terms are −𝒞(γ, κ) and the remaining terms, at least
-quadratic and evaluated at U_i. Fix s_1 > 3/2 + 4 and s := s_1 + 2. At U = 0 the coefficients are those of
+quadratic and evaluated at U_i. Fix an integer s_1 > 3/2 + 4 and s := s_1 + 2. At U = 0 the coefficients are those of
 [[lem:constraints-evolution]]; frozen at U_i they change by at most C λ⁻¹ ‖U_i‖_X, ∂_r α_i entering M_s only through ∫
 ‖∂_r (𝒮 A0)‖_(L^∞) dr ≤ C (1 + ‖U_i‖_(X_(s_1))). So while ‖U_i‖_(X_s) ≤ 2 C_0 λ^(N−2), the hypotheses of
 [[lem:linear-evolution]] hold at the indices s_1 and s with constants independent of λ, for λ small and N ≥ 4.

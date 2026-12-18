@@ -177,8 +177,8 @@ du_α(𝔫) = ±|d(u_α|Σ_τ0)|, and g⁻¹du_α is future directed exactly whe
 
 In [HL25, (1.2), p. 2] the labels are the initial directions themselves: u_α↾Σ0 = x¹ cos α + x² sin α, so β0 = α.
 
-**Lemma {#lem:vlasov-axis-stress}** (The stress at an axis.) Let T be a smooth symmetric 2-tensor field on a
-neighbourhood of a point x0 of the axis {ρ2 = 0}, invariant under the rotations of the (x3, x4)-plane and under x4 ↦
+**Lemma {#lem:vlasov-axis-stress}** (The stress at an axis.) Let T be a smooth symmetric 2-tensor field near a
+point x0 of the axis {ρ2 = 0} with r(x0) > 0, invariant under the rotations of the (x3, x4)-plane and under x4 ↦
 −x4. For ρ2 > 0 put e_ρ := ρ2⁻¹(x3 ∂_3 + x4 ∂_4) and e_φ := ρ2⁻¹(x3 ∂_4 − x4 ∂_3). Then T(e_ρ, e_φ) = 0 and
 
     T(e_ρ, e_ρ) − T(e_φ, e_φ) = O(ρ2²).
@@ -209,8 +209,9 @@ up to terms O(e^(−c/ρ2²)), the sum of two Gaussian integrals ∫ e^(−t²/�
 so T(e_ρ, e_ρ) = (2π)⁻¹ ρ2⁻¹ (√π ρ2³ + O(ρ2⁵)). So at an axis a restricted field with smooth stress is zero, or, in the
 limit, two radial dusts along the axis.
 
-**Lemma {#lem:vlasov-axis-phases}** (Invariant null phases at an axis.) Let u be an invariant function and x0 a point of
-the axis {ρ2 = 0} with r(x0) > 0. Then du(x0) ∈ span(dτ, dr). If u is null at x0 and du(x0) ≠ 0, then du(x0) lies on
+**Lemma {#lem:vlasov-axis-phases}** (Invariant null phases at an axis.) Let x0 be a point of the axis {ρ2 = 0} with
+r(x0) > 0 and u an invariant function differentiable at x0 in the chart X. Then du(x0) ∈ span(dτ, dr). If u is null at
+x0 and du(x0) ≠ 0, then du(x0) lies on
 one of the two null lines of the Lorentzian plane span(dτ, dr) at x0, and two invariant null phases on the same line
 have g⁻¹(du_A, du_B) = 0 at x0. So among the null dusts present at an axis point at most two, one on each line (one
 ingoing and one outgoing), are pairwise separated.
@@ -380,7 +381,7 @@ n directions 2πA/n on the flat orbit space with unit energies the least mixed s
 n²(1 − cos(2π/n)) → 2π².
 
 Pairwise separation is not enough for the scheme of [[thm:vlasov-n-approximant]]. At stage m its residual carries the
-harmonics e^(i j·θ) with |j|₁ ≤ m + 2, and a harmonic with two or more nonzero entries is removed by division by
+harmonics e^(i j·θ) with |j|₁ ≤ 2(m + 2), and a harmonic with two or more nonzero entries is removed by division by
 
     Q_j := g⁻¹(𝔎_j, 𝔎_j),      𝔎_j := Σ_A j_A ν_A du_A,                                           {#eq:vlasov-symbol}
 
@@ -987,8 +988,8 @@ where they hold.
 
 **Lemma {#lem:vlasov-local-stability}** (Families eikonal only near their tubes.) Let Ω be admissible for g̊, fix an
 integer k ≥ 6, δ > 0 and N_f ≥ 1, and let g̊ and, for A = 1, …, N_f, ů_A and q̊_A ≥ 0 be smooth and G-invariant on a
-neighbourhood of Ω, with Ric(g̊) = Σ_A q̊_A dů_A ⊗ dů_A on Ω. Let S_A ⊂ Σ_τ0 be compact and G-invariant, put
-P̊_A := g̊⁻¹dů_A, and let the *tube* 𝒯̊_A of S_A be the set of points of Ω on the integral curves of P̊_A from S_A, each
+neighbourhood of Ω, with Ric(g̊) = Σ_A q̊_A dů_A ⊗ dů_A on Ω. Let 𝖲_A ⊂ Σ_τ0 be compact and G-invariant, put
+P̊_A := g̊⁻¹dů_A, and let the *tube* 𝒯̊_A of 𝖲_A be the set of points of Ω on the integral curves of P̊_A from 𝖲_A, each
 followed forward while it stays in Ω. Assume:
 
 (H1′) ů_A is an eikonal of g̊, with P̊_A future directed, on a G-invariant neighbourhood 𝒱̊_A of 𝒯̊_A in Ω, and q̊_A
@@ -1000,16 +1001,16 @@ A datum on Σ_τ0, as in [[sec:class-off-axes]], lies within ε of ů's if [[eq:
 derivatives only, ∂_τ w among the first derivatives and the family norms taken on 𝒱̊_A ∩ Σ_τ0, is at most ε; its covector
 p_A is the one defined there, on 𝒱̊_A ∩ Σ_τ0, with spatial part ∂_x u_A and the root of g⁻¹(p_A, p_A) = 0 near that of
 dů_A. Then there are ε, C > 0 such that every datum that satisfies the constraints and the gauge condition, lies within ε
-of ů's, and has supp q_A ∩ Σ_τ0 ⊂ int S_A (interior relative to Σ_τ0) for every A, has a smooth G-invariant development
+of ů's, and has supp q_A ∩ Σ_τ0 ⊂ int 𝖲_A (interior relative to Σ_τ0) for every A, has a smooth G-invariant development
 (g, u_A, q_A) on Ω in the gauge D(g) = 0 relative to g̊, with these properties. Each u_A is a smooth G-invariant eikonal
-of g, with g⁻¹du_A future directed, on the tube 𝒯_A of int S_A for u_A (the points of Ω on the integral curves of
-g⁻¹du_A from int S_A, each followed forward while it stays in Ω), which is relatively open in Ω and lies within C ε of
+of g, with g⁻¹du_A future directed, on the tube 𝒯_A of int 𝖲_A for u_A (the points of Ω on the integral curves of
+g⁻¹du_A from int 𝖲_A, each followed forward while it stays in Ω), which is relatively open in Ω and lies within C ε of
 𝒯̊_A; q_A vanishes off the tube of supp q_A ∩ Σ_τ0, a compact subset of 𝒯_A; Ric(g) = Σ_A q_A du_A ⊗ du_A and
 div_g(q_A g⁻¹du_A) = 0 on Ω, each term extended by zero off 𝒯_A; and 𝒩_k ≤ C ε on [τ0, τ1], with the family norms of
 [[eq:class-energy]] taken on 𝒯_A ∩ Σ_τ, p_A := du_A and Θ_A := □_g u_A.
 
 *Proof.* 𝒯̊_A is compact: on 𝒱̊_A the field P̊_A is future null, so τ increases along its integral curves, and 𝒯̊_A is
-the image of the compact set of the (x0, τ) with x0 ∈ S_A whose curve reaches Σ_τ inside Ω under the continuous map to
+the image of the compact set of the (x0, τ) with x0 ∈ 𝖲_A whose curve reaches Σ_τ inside Ω under the continuous map to
 the point reached. Shrinking 𝒱̊_A, we may assume that it lies at distance at least δ from the axes and that its closure
 lies in the set of (H1′). Fix a G-invariant smooth ζ′_A on a neighbourhood of Ω with 0 ≤ ζ′_A ≤ 1, equal to 1 on a
 neighbourhood of 𝒯̊_A and to 0 off 𝒱̊_A (a cut-off averaged over the compact group G). Put p̊_A := dů_A,
@@ -1043,9 +1044,9 @@ P̃_A(τ) ≥ c/2 and dF(P̃_A) ≥ c′/2 for ε small. The proof of [[lem:clas
 P(τ) ≥ c_P and |P| + |∂P| ≤ c_P⁻¹ and dF(P) ≥ 0 on the lateral boundary, so it applies to P̃_A. In Step 3, by the third
 equation, q_A vanishes along every integral curve of P̃_A on which it vanishes initially; every point of Ω lies on such
 a curve from Σ_τ0, followed backward inside Ω, P̃_A pointing out of Ω at its lateral boundary; so supp q_A lies in the
-tube for P̃_A of the compact set supp q_A ∩ Σ_τ0, inside that of S_A. The integral curves of P̃_A from S_A stay
-within C ε of those of P̊̃_A from S_A, as in Step 3, and these trace 𝒯̊_A, on which P̊̃_A = P̊_A; so for ε small the
-tube of S_A for P̃_A lies in the interior of {ζ′_A = 1}, where P̃_A = P_A. In Steps 5–7, since ů solves
+tube for P̃_A of the compact set supp q_A ∩ Σ_τ0, inside that of 𝖲_A. The integral curves of P̃_A from 𝖲_A stay
+within C ε of those of P̊̃_A from 𝖲_A, as in Step 3, and these trace 𝒯̊_A, on which P̊̃_A = P̊_A; so for ε small the
+tube of 𝖲_A for P̃_A lies in the interior of {ζ′_A = 1}, where P̃_A = P_A. In Steps 5–7, since ů solves
 [[eq:vlasov-localised]], the equations for the differences are those of Steps 5–7 there multiplied by ζ′_A, with P̃_A
 on the left:
 
@@ -1059,20 +1060,20 @@ of those steps hold, with constants depending also on ζ′_A. In Step 9 the tra
 P̃_A^τ ≥ c/2 of ∂_τ (the cut-off on p_A there keeping it so), the boundary matrix of a transport at a conormal ν is
 ν(P̃_A), positive at ů on the lateral boundary, and ζ′_A and T_g are G-invariant, G fixing τ.
 
-(iii) *Step 10 on the tubes.* Let 𝒯_A be the set of points of Ω on the integral curves of P̃_A from int S_A, each
+(iii) *Step 10 on the tubes.* Let 𝒯_A be the set of points of Ω on the integral curves of P̃_A from int 𝖲_A, each
 followed forward while it stays in Ω. It is relatively open in Ω: P̃_A is transverse to the slices and points out of Ω
 at its lateral boundary, so the curve through a point of Ω near one of 𝒯_A, followed backward, meets Σ_τ0 near a point
-of int S_A. By (ii) it lies in the interior of {ζ′_A = 1}, where P̃_A = P_A and [[eq:vlasov-localised]] is
+of int 𝖲_A. By (ii) it lies in the interior of {ζ′_A = 1}, where P̃_A = P_A and [[eq:vlasov-localised]] is
 (Aug2)–(Aug4). On Σ_τ0 ∩ 𝒯_A the data are the datum's, so ν_A := g⁻¹(p_A, p_A) vanishes there; ν_A is constant along
 the integral curves of P_A in 𝒯_A ([[prop:class-augmented]] (b)), so ν_A = 0 on 𝒯_A, and dν_A = 0 there. As in Step
 10, dp_A = 0 on Σ_τ0 ∩ 𝒯_A; by [[prop:class-augmented]] (b), i_(P_A) dp_A = 0 and ℒ_(P_A) dp_A = 0 on 𝒯_A, so
-dp_A = 0 on 𝒯_A. Let Φ(x0, t) be the point reached at the parameter t by the integral curve of P_A from x0 ∈ int S_A:
+dp_A = 0 on 𝒯_A. Let Φ(x0, t) be the point reached at the parameter t by the integral curve of P_A from x0 ∈ int 𝖲_A:
 Φ is a smooth bijection onto 𝒯_A with invertible differential, integral curves not meeting and τ increasing along them.
 Define u_A on 𝒯_A by u_A(Φ(x0, t)) := u_A^D(x0), u_A^D the datum's function. The pull-back Φ*p_A is closed, and its
 dt-component is p_A(P_A) = ν_A ∘ Φ = 0, so its dx0-components do not depend on t; at t = 0 they are the spatial
 derivatives of u_A^D. Hence Φ*p_A = d(u_A ∘ Φ), and p_A = du_A on 𝒯_A: u_A is a smooth G-invariant eikonal of g there,
-with g⁻¹du_A = P_A future directed, and 𝒯_A is the tube of int S_A for u_A. Let S′_A be compact with supp q_A ∩ Σ_τ0 ⊂
-int S′_A and S′_A ⊂ int S_A, and 𝒯′_A ⊂ 𝒯_A its tube; it contains supp q_A, by (ii). The rest of Step 10 holds with
+with g⁻¹du_A = P_A future directed, and 𝒯_A is the tube of int 𝖲_A for u_A. Let 𝖲′_A be compact with supp q_A ∩ Σ_τ0 ⊂
+int 𝖲′_A and 𝖲′_A ⊂ int 𝖲_A, and 𝒯′_A ⊂ 𝒯_A its tube; it contains supp q_A, by (ii). The rest of Step 10 holds with
 𝒯′_A in place of 𝒯_A there. Indeed (Aug2) and (Aug4) hold on the relatively open 𝒯_A, which contains supp q_A, q_A
 vanishes on the relatively open Ω ∖ supp q_A, and ν_A = 0 on 𝒯_A; so, by [[prop:class-augmented]] (c),
 div_g T = −Σ_A Δ_A q_A p_A and tr_g T = 0 on Ω, and B_g T = Σ_A Δ_A q_A p_A. [[eq:class-defect]] holds on 𝒯′_A, where
@@ -1144,7 +1145,7 @@ C d(D) + C_k n^(−k) on 𝒱̊_A ∩ Σ_τ0 for the sets 𝒱̊_A below, unifor
 roots for the corrected metric.
 
 *Evolution.* Take as reference the sampled continuum ů: the metric g, in the gauge relative to g itself, with the
-families (ů_A, q̊_A) := (u_(α_A), (2π/n) q(·, α_A)), the sets S_A := S_(α_A), whose tubes 𝒯̊_A = D_(α_A)(S) lie at
+families (ů_A, q̊_A) := (u_(α_A), (2π/n) q(·, α_A)), the sets 𝖲_A := S_(α_A), whose tubes 𝒯̊_A = D_(α_A)(S) lie at
 distance at least 2δ from the axes by (V2), and Ω, admissible for g by (Ω). The neighbourhood 𝒲 of (V1) contains the
 compact 𝒟(S) and is open in Ω × S¹, so it contains the set of the (x, α) at distance less than some ρ_* > 0 from 𝒟(S);
 fix a G-invariant ζ′ smooth on Ω × S¹, 0 ≤ ζ′ ≤ 1, equal to 1 at distance at most ρ_*/4 from 𝒟(S) and to 0 at distance at
@@ -1177,7 +1178,7 @@ sampled families, the sets 𝒱̊_A and the cut-offs ζ′_A come from functions
 norms are bounded as in (5). (4) The residuals add C_k n^(−k) to the right side.
 
 (5) *Each family alone.* The weighted norm does not bound one family uniformly in n: with it equal to ε, one family may
-carry (n/2π)^(1/2) ε. Step 1, Step 3 (the bounds P̃_A(τ) ≥ c/2 and dF(P̃_A) ≥ c′/2, and the tube of S_A inside
+carry (n/2π)^(1/2) ε. Step 1, Step 3 (the bounds P̃_A(τ) ≥ c/2 and dF(P̃_A) ≥ c′/2, and the tube of 𝖲_A inside
 {ζ′_A = 1}), the products of Steps 4–7 and the comparison of integral curves below use each family's sup norms. So put,
 on Σ_τ,
 
@@ -1191,8 +1192,8 @@ in (ii) of the proof of [[lem:vlasov-local-stability]] hold for every family, wi
 Indeed P̊̃_A(τ) ≥ c and dF(P̊̃_A) ≥ c′ hold with c and c′ independent of A, P̊̃_A being continuous in (x, α_A) on the
 compact Ω × S¹; |P̃_A − P̊̃_A| ≤ C 𝒩 on Ω, so P̃_A(τ) ≥ c/2, dF(P̃_A) ≥ c′/2 and |P̃_A| + |∂P̃_A| ≤ C, and the transport
 estimate of Steps 5–7 holds along P̃_A with a constant independent of A; Θ_A is bounded; the integral curves of P̃_A
-from S_A stay within C 𝒩 of those of P̊̃_A, which trace 𝒯̊_A = D_(α_A)(S), the fields being Lipschitz uniformly in A;
-and ζ′_A = 1 at the points of Ω within ρ_*/4 of D_(α_A)(S), so for ε small the tube of S_A for P̃_A lies in the interior
+from 𝖲_A stay within C 𝒩 of those of P̊̃_A, which trace 𝒯̊_A = D_(α_A)(S), the fields being Lipschitz uniformly in A;
+and ζ′_A = 1 at the points of Ω within ρ_*/4 of D_(α_A)(S), so for ε small the tube of 𝖲_A for P̃_A lies in the interior
 of {ζ′_A = 1} for every A. The equations of family A, [[eq:vlasov-localised]] differenced as in (ii) there, involve the
 metric and the unknowns of family A, and meet the other families only through the Ricci term of the second one, bounded
 as in (2). So Steps 5–7 for family A alone give, uniformly in A,
@@ -1243,7 +1244,7 @@ of that theorem, at a fixed n. At τ0, and by the bootstrap wherever the solutio
 and it is smooth and invariant, as in Step 9 there.
 
 And (iii) there, D_n satisfying the constraints and the gauge condition, gives the eikonals u_A on the tubes 𝒯_A and the
-equations stated. By (5), the integral curves of the P̃_A from the S_A stay within C (d(D) + C_k n^(−k)) of the tubes of
+equations stated. By (5), the integral curves of the P̃_A from the 𝖲_A stay within C (d(D) + C_k n^(−k)) of the tubes of
 ů, so (V2) keeps the families off the axes. At the order m′ ≥ m the inequalities of Step 8 and of (5) are linear in the
 norms of order m′, with coefficients bounded by the norm of order m (Step 9 of that proof) and uniform in n by (1)–(5),
 which gives the clause on m′, with the data step at the index 2m′. On 𝒯_A, p_A = du_A and Θ_A = □5 u_A by (iii), so the
@@ -1259,8 +1260,8 @@ below 0.02 for n = 4, 8, 16. No proof uses these values.
 ### The high-frequency step with n families {#sec:vlasov-n}
 
 In this section g0 is a smooth class metric on Ω, and u_A and F_A ≥ 0 (A = 1, …, n) are smooth invariant functions on Ω
-with Ric(g0) = Σ_A F_A² du_A ⊗ du_A. Put ℓ_A := g0⁻¹du_A. For each A let S_A ⊂ Σ_τ0 ∩ Ω be a compact invariant set with
-supp F_A ∩ Σ_τ0 ⊂ int S_A (interior relative to Σ_τ0), let 𝒱_A be the tube of S_A for u_A and 𝒯_A ⊂ 𝒱_A that of
+with Ric(g0) = Σ_A F_A² du_A ⊗ du_A. Put ℓ_A := g0⁻¹du_A. For each A let 𝖲_A ⊂ Σ_τ0 ∩ Ω be a compact invariant set with
+supp F_A ∩ Σ_τ0 ⊂ int 𝖲_A (interior relative to Σ_τ0), let 𝒱_A be the tube of 𝖲_A for u_A and 𝒯_A ⊂ 𝒱_A that of
 supp F_A ∩ Σ_τ0, the *support* of family A ([[def:vlasov-label]]). We assume that u_A is an eikonal of g0, with ℓ_A
 future directed, on a neighbourhood of 𝒱_A, and that F_A is transported by [[eq:vlasov-amplitude]] and vanishes off 𝒯_A;
 and:
@@ -1291,7 +1292,7 @@ corrections carrying none; by induction on the stage it vanishes off 𝒯_A. The
 transported along ℓ_A with such right sides and with data vanishing off supp F_A ∩ Σ_τ0, so they vanish on the integral
 curves from points of Σ_τ0 ∖ supp F_A, that is off 𝒯_A; and the mixed harmonics are quotients of such terms by Q_j,
 pointwise. (c) Hence the phase corrections of family A, φ_A and Ψ_A enter every other equation only multiplied by
-profiles that vanish off 𝒯_A, a compact subset of the tube of int S_A, which is relatively open in Ω and lies in 𝒱_A.
+profiles that vanish off 𝒯_A, a compact subset of the tube of int 𝖲_A, which is relatively open in Ω and lies in 𝒱_A.
 These products, extended by zero, are smooth on Ω, and the norms of φ_A and Ψ_A are taken on 𝒱_A ∩ Σ_τ. The
 contraction s_A(h) := h(ℓ_A, ℓ_A), and the ℓ_A ⊗ ℓ_A component of the equation for h, use ℓ_A = g0⁻¹du_A on the whole
 of Ω.
@@ -1301,7 +1302,7 @@ m* satisfies |Q_j| ≥ 2 ν_B1 ν_B2 c* on the overlaps, c* := c − m* Ē²/Λ 
 the two-dust theorem with one transport and one phase per family, the mixed symbols bounded below on every harmonic
 used; we list what changes from two families to n.
 
-**Theorem {#thm:vlasov-n-approximant}** (The approximant with n phases.) Under (i)–(iv), for every N ≥ 1 and every
+**Theorem {#thm:vlasov-n-approximant}** (The approximant with n phases.) Under (i)–(iv), for every N ≥ 2 and every
 smooth choice of stage data, those of the pure harmonics of family A vanishing off supp F_A ∩ Σ_τ0 for every A, there
 are profiles g_1, …, g_N in (X, θ_1, …, θ_n), independent of λ, such that g_app = g0 + λ [g_1] + Σ_(l=2)^N λ^l [g_l],
 with the phases θ_A = ν_A u_A/λ, is an n-phase approximant with N stages of order K = N − 1 at every regularity k, in
@@ -1362,7 +1363,7 @@ through the bounded maps φ ↦ 𝒫([Y_B(ℓ_A, ℓ_A)] φ) of [[eq:mollifier-m
 zero off 𝒯_B and the result restricted to 𝒱_A; on slabs of a length independent of the data the coupled map is a
 contraction in the norms on the 𝒱_A ∩ Σ_τ, by (v) (a), and Picard's theorem gives the decomposition. For the bounds of
 Step 1 of [[thm:two-dust-uniform]] on φ_A Y_A, write it as (χ_A φ_A) Y_A with χ_A a smooth cut-off equal to 1 on 𝒯_A
-and vanishing off the tube of int S_A, independent of λ, and apply Sobolev's inequality to χ_A φ_A on Σ_τ.
+and vanishing off the tube of int 𝖲_A, independent of λ, and apply Sobolev's inequality to χ_A φ_A on Σ_τ.
 
 (2) *The term of order λ⁻¹.* The part of order λ⁻¹ of the linearisation is ½ λ⁻¹ Σ_A s_A(h) G2^A, linear in the waves,
 as in (L1) of [[lem:two-dust-facts]].
@@ -1435,7 +1436,7 @@ has no torus components), hence of the form [h]; the second and mixed harmonics 
 [[lem:vlasov-leaf-curvature]], p, P, A0, A^B and 𝒮 are of class 𝔓, with parts of order λ⁰ those of the data (γ0, κ0)
 of g0. The signs: at (γ0, κ0) and α = 0, p > 0 by (V3), P = γ0^(rr) Π0^(AB) is positive definite, and 𝒮A0 > 0 with
 𝒮A^C symmetric by [[lem:vlasov-symmetrizer]]; by continuity in α these hold with constants p0, δ_e, A00 for |α| ≤ η0,
-and for λ ≤ λ1 the terms λ[h] change them by at most half.
+and for λ small enough the terms λ[h] change them by at most half.
 
 *The correction.* Take k := 18 in [[prop:vlasov-scaled-correction]]. Since 𝒞(γ, κ) = λ^(N−2)[h], ε := sup_r
 ‖𝒞(γ, κ)‖_(18) ≤ C λ^(N−2) by (C0), and ε ≤ η λ⁴ for λ ≤ λ0, as N − 2 > 4. So there is a smooth U with zero data at
@@ -1500,7 +1501,7 @@ covector of every family is within C_k n^(−k) in C¹ of the continuum's du_(α
 reflections, with supp q ∩ (Σ_τ0 × S¹) ⊂ int S″, S″ ⊂ int S′ and S′ ⊂ int S (the points at distance at least ρ′,
 respectively 2ρ′, from the complement of int S, for the distance of the chart and that of S¹, which G preserves, with ρ′
 small, will do). Fix an odd n ≥ n0, enlarged if necessary, and check the setting of [[sec:vlasov-n]] for g^(n), with
-S_A := S″_(α_A) and F_A := q_A^(1/2), and (i)–(iv). The tube 𝒱_A of S″_(α_A) for u_A is a compact subset of 𝒰_A, which
+𝖲_A := S″_(α_A) and F_A := q_A^(1/2), and (i)–(iv). The tube 𝒱_A of S″_(α_A) for u_A is a compact subset of 𝒰_A, which
 is relatively open in Ω, so u_A is an eikonal near 𝒱_A; it is extended to a smooth invariant function on Ω by a cut-off
 equal to 1 near 𝒱_A and vanishing off 𝒰_A. F_A is transported, and vanishes off the tube of supp F_A ∩ Σ_τ0 ⊂ int
 S″_(α_A), by [[prop:vlasov-uniform-n]] and (iii) below. Rays are compared as follows: the ray of u_A for g^(n) and that
@@ -1547,8 +1548,8 @@ For each odd n ≥ n0 choose λ_n ≤ λ0(n) such that:
    n, by non-stationary phase: du_A ≠ 0 on the support, so e^(i k ν_A u_A/λ) = (λ/(i k ν_A |du_A|²_E)) du_A·∂ e^(i k ν_A
    u_A/λ) with the Euclidean norm of the chart, and one integration by parts gains λ;
 3. ‖Σ_A ν_A du_A ⊗ [∂_(θ_A) W_A]‖²_(L²) ≤ Σ_A ‖ν_A du_A ⊗ [∂_(θ_A) W_A]‖²_(L²) + 1. The cross terms of distinct families
-   have the phases ν_A u_A ± ν_B u_B, with d(ν_A u_A ± ν_B u_B) ≠ 0, since du_A, du_B are null and not parallel on the
-   overlaps by (ii′); they tend to zero as λ → 0 at fixed n, by non-stationary phase.
+   have the phases k ν_A u_A ± k′ ν_B u_B, k, k′ ∈ {1, 2}, with nonzero differentials, since du_A, du_B are null and
+   not parallel on the overlaps by (ii′); they tend to zero as λ → 0 at fixed n, by non-stationary phase.
 
 The diagonal terms are at most C Σ_A ∫ |du_A|²_E (F_A² + F_A⁴), and F_A² = (2π/n) q(·, α_A) + O(n^(−k)) on the tubes by
 [[prop:vlasov-uniform-n]]; so they are at most C Σ_A (2π/n) ∫ q(·, α_A) |du_(α_A)|²_E + C/n + O(n^(1−k)), and the sum is
@@ -1704,8 +1705,9 @@ r² dϑ² there. For |α| < 0.7 put k(α) := 3 sin α and
 
 Since f/r² = (r² − 1)/r⁴ ≤ 1/4, with equality at r² = 2 only, and k² < 9 sin² 0.7 < 3.74 < 4, the square root is smooth
 and positive on r > 1. We extend u to a smooth invariant function on Ω × S¹ that agrees with [[eq:vlasov-witness]] on
-{r ≥ 2} × [−0.65, 0.65]; only its values on a neighbourhood in Ω × S¹ of the (x, α) with x in the tubes of the set S
-below, in r ≥ 2.64 and |α| ≤ 0.6, enter.
+{r ≥ 2, |ϑ − π/4| ≤ 0.6} × [−0.65, 0.65], which stays off the axes, where ϑ is not differentiable in x; only its values
+on a neighbourhood in Ω × S¹ of the (x, α) with x in the tubes of the set S below, in r ≥ 2.64, |ϑ − π/4| ≤ 0.5775
+and |α| ≤ 0.6, enter.
 
 **Proposition {#prop:vlasov-nonempty}** (The theorem is not vacuous.) Let g0 be Tangherlini of mass 1 in the chart of
 [[sec:background]] with μ ≡ 1, and Ω the domain with τ0 = 0, τ_end = 3, a = 4/5 and V = 5. Let F0 ≥ 0 be a smooth
@@ -1750,8 +1752,9 @@ for the orbit part (1 + 𝔪) dr² + r² dϑ² of γ, its angle β0 from the out
 which decreases on r² > 2 + √5 and is > 0.249 on [2.64, 3.36]. There |𝔗| ≤ 1.7 · 1.0694/(2.64 · 0.8485) < 0.82, since
 𝔪 > 0.0885 there, so cos²β0 = (1 + 𝔗²)⁻¹ > 0.59; and dk/dα = 3 cos α ≥ 3 cos 0.6 > 2.47. Hence ∂_α β0 = cos²β0 ∂_k 𝔗
 dk/dα > 0.59 · 0.249 · 2.47 > 0.36 =: b_* on S, and β0(x, ·) is increasing, so injective: the field is labelled by
-initial direction. The tubes of S lie in r ≥ 2.64, so u is an eikonal in each label, with ℓ_α future directed, on the
-neighbourhood ({r > 2} × (−0.65, 0.65)) ∩ (Ω × S¹) of 𝒟(S).
+initial direction. The tubes of S lie in r ≥ 2.64, and in |ϑ − π/4| ≤ 0.18 + 0.3975 = 0.5775 by (V2) below, so u is an
+eikonal in each label, with ℓ_α future directed, on the neighbourhood ({r > 2, |ϑ − π/4| < 0.6} × (−0.65, 0.65))
+∩ (Ω × S¹) of 𝒟(S).
 
 *(V2).* A ray from S̃ is in Ω only while r ≤ b(τ) = 9 − 2τ, and r ≥ 2.64 + 0.56 τ on it, so only for τ ≤ 6.36/2.56 <
 2.49. Over that time |ϑ − ϑ0| ≤ ∫_0^2.49 1.7 (2.64 + 0.56 s)⁻² ds = (1.7/0.56)(1/2.64 − 1/4.0344) < 0.3975. So on the
@@ -2034,11 +2037,11 @@ coefficients that are bounded with all their derivatives on compact sets. On the
 σ_i = 0, the generators being shear-free, and a = 2 Θ_h = 2 L(R)/R is the coefficient of [[lem:two-dust-commutator]].
 
 **Proposition {#prop:vlasov-radial-step}** (The high-frequency step with a radial pair.) Let Ω be a domain of the type
-[[eq:omega]], let g0, u_A, F_A and S_A (A = 1, …, n) be as in the setting of [[sec:vlasov-n]], with Ric(g0) =
+[[eq:omega]], let g0, u_A, F_A and 𝖲_A (A = 1, …, n) be as in the setting of [[sec:vlasov-n]], with Ric(g0) =
 Σ_A F_A² du_A ⊗ du_A + Σ_𝔨 F_𝔨² dϕ_𝔨 ⊗ dϕ_𝔨 in place of its equation, and let (ϕ_𝔨, F_𝔨), 𝔨 ∈ {in, out}, the *radial
 pair*, be two further families: ϕ_𝔨 an eikonal of g0 on the whole of Ω with g0⁻¹dϕ_𝔨 future directed (after the sign
 change of [[def:vlasov-label]] where needed), F_𝔨 smooth, of either sign, and transported by [[eq:vlasov-amplitude]], and
-S_𝔨 := Σ_τ0 ∩ Ω, so that 𝒱_𝔨 = Ω. Assume (i) for all n + 2 families; (ii′) for every pair among them, with the
+𝖲_𝔨 := Σ_τ0 ∩ Ω, so that 𝒱_𝔨 = Ω. Assume (i) for all n + 2 families; (ii′) for every pair among them, with the
 frequencies of all n + 2 families in the hierarchy of (ii′); (iii) and (iv) for the n families; (V3) on Σ_τ0; and
 
 - (iii′) the wave of family 𝔨 is the wave of [[def:vlasov-radial-wave]] at its frequency with a parallel polarisation
@@ -2120,7 +2123,7 @@ the amplitudes F_in := A env(v)/(√3 R^(3/2)) and F_out := A₂ env₂(ϕ_out)/
 sign, as env and env₂ are). They are transported by [[eq:vlasov-amplitude]]: ℓ_𝔨(ϕ_𝔨) = 0, ℓ_𝔨(R^(−3/2)) = −(3/2)
 R^(−5/2) ℓ_𝔨(R), and □5 ϕ_𝔨 = 3 ℓ_𝔨(R)/R by the formula for □_(g0) in the proof of [[lem:two-dust-commutator]], so 2
 ℓ_𝔨(F_𝔨) + (□5 ϕ_𝔨) F_𝔨 = 0. Assume that the outgoing packet does not reach the inner sphere, {u1 ≤ ϕ_out ≤ u2} ∩ Ω₂ ∩
-{R = a} = ∅, and let η, S_in, S_out, the tubes 𝒯̊_in := {v_start − η ≤ v ≤ v_end + η} ∩ Ω₂ and 𝒯̊_out := {u1 − η ≤ ϕ_out
+{R = a} = ∅, and let η, 𝖲_in, 𝖲_out, the tubes 𝒯̊_in := {v_start − η ≤ v ≤ v_end + η} ∩ Ω₂ and 𝒯̊_out := {u1 − η ≤ ϕ_out
 ≤ u2 + η} ∩ Ω₂ and the adapted lateral boundaries be those of [[cor:class-two-dust]]. A *field for g0* is a smooth
 invariant function F ≥ 0 on (Σ_τ0 ∩ Ω₂) × S¹, labels u, a smooth invariant function on Ω₂ × S¹, and a compact set S ⊂
 (Σ_τ0 ∩ Ω₂) × S¹, each S_α invariant under T² and both reflections, with supp F ⊂ int S, such that (V1) and (V2) hold for
@@ -2197,12 +2200,14 @@ points where the inner boundary meets an axis only the ingoing family has tubes,
 most the outgoing family. The changes that the proof of [[thm:class-stability]] makes to that of
 [[thm:class-stability-off-axes]] are these: for the pair, the right side S^ax_𝔨 of its Raychaudhuri equations near the
 axes, the leaves of [[lem:class-leaf-differences]] and Step 10; for the domain, the adapted boundaries and, in Step 9 at
-a fixed n, the domain of dependence and the restarts; and, for every family, Step 3 with the tube of T_(τ0,U)(S_A), which
-is that of S_A here, T_(τ0,U) being the identity by (2), and Step 6 with the cut-off of each family other than the one to
-which a boundary B is adapted vanishing on the sets 𝒰_(r_B), r_B ≤ δ_B ≤ δ/4, about the points where B meets an axis;
-here the sets 𝒱_B of [[def:class-adapted]] are taken within δ of the axes and δ_B ≤ δ/4 for the δ of (V2), which that
-definition allows, as it fixes both only by conditions of smallness. The cut-offs of the labels, the ζ′_A, vanish within
-δ of the axes, so they meet this, and those of the pair meet it by the packet hypothesis, as in [[cor:class-two-dust]].
+a fixed n, the domain of dependence and the restarts; and, for every family, Step 3 with the tube of T_(τ0,U)(𝖲_A),
+which is that of 𝖲_A here, T_(τ0,U) being the identity by (2), and Step 6 with the cut-off of each family other than
+the one to which a boundary B is adapted vanishing on the sets 𝒰_(r_B), r_B ≤ δ_B ≤ δ/4, about the points where B
+meets an axis,
+and the cut-off of that family equal to 1 near the set 𝒦̊_B of that step; here the sets 𝒱_B of [[def:class-adapted]] are
+taken within δ of the axes and δ_B ≤ δ/4 for the δ of (V2), which that definition allows, as it fixes both only by
+conditions of smallness. The cut-offs of the labels, the ζ′_A, vanish within δ of the axes, so they meet this, no
+boundary being adapted to a label, and those of the pair meet it by the packet hypothesis, as in [[cor:class-two-dust]].
 The localisation of the labels does not meet the other changes. Their cut-offs vanish within δ of the axes, and the
 adapted boundaries differ from those of Ω₂ only there, the maps T_(τ,U) of [[def:class-adapted]] being the identity off
 the sets 𝒱_B, which lie within δ of the axes. Their transport fields, with the cut-offs that the proofs of
@@ -2234,9 +2239,9 @@ alone, uniformly in n, as in the statement of [[prop:vlasov-uniform-n]].
 reference on Σ_τ0, so the normalisation of the phases by constants is trivial and the normalised radial phases take the
 values c_B(τ0) of [[cor:class-two-dust]] on {R = a} and on {R = b(τ0)}. So the leaves of the pair on Σ_τ0 are the
 spheres, the map T_(τ0,U) of [[def:class-adapted]] is the identity, a datum on Σ_τ0 ∩ Ω₂ suffices, and the condition on
-the supports is supp q_A ∩ Σ_τ0 ∩ Ω₂ ⊂ S_A (the last paragraph of [[def:class-adapted]], the last sentence of
-[[cor:class-two-dust]]). It holds: the radial densities are those of g0, supported in S_in and S_out, and the density of
-each label lies in its set S_A := S_(α_A), in which supp F lies, off the axes. The metric data are corrected by
+the supports is supp q_A ∩ Σ_τ0 ∩ Ω₂ ⊂ 𝖲_A (the last paragraph of [[def:class-adapted]], the last sentence of
+[[cor:class-two-dust]]). It holds: the radial densities are those of g0, supported in 𝖲_in and 𝖲_out, and the density of
+each label lies in its set 𝖲_A := S_(α_A), in which supp F lies, off the axes. The metric data are corrected by
 [[prop:vlasov-scaled-correction]] with λ = 1 and no phases. Its 𝔉(0) is minus the constraint stress of the field, of size
 ε² in every norm ‖·‖_(j), since the data of g0 satisfy the constraints with the stress of the pair (for the n-dust data,
 add the quadrature error of [[lem:vlasov-trapezoid]]); the signs hold by (V3) for the round slice of g0, whose spheres
@@ -2307,7 +2312,7 @@ enters Ω_ε^𝔡, and one that leaves Ω_ε^𝔡 never returns. (H2′) of [[th
 [[prop:vlasov-scaled-correction]] as in (2), with 𝔉(0) a quadrature error of [[lem:vlasov-trapezoid]]. Its radial phases
 are those of g_ε, equal to those of g0 on Σ_τ0, and its label phases are those of g_ε, so its normalised radial phases
 take the values c_B(τ0) of the adapted boundaries of Ω₂^𝔡 there, T_(τ0,·) is the identity and the datum on Σ_τ0 ∩ Ω₂^𝔡
-suffices (the last paragraph of [[def:class-adapted]]); its densities satisfy supp q_A ∩ Σ_τ0 ∩ Ω₂^𝔡 ⊂ S_A, the radial
+suffices (the last paragraph of [[def:class-adapted]]); its densities satisfy supp q_A ∩ Σ_τ0 ∩ Ω₂^𝔡 ⊂ 𝖲_A, the radial
 ones being those of g_ε, equal to those of g0 on Σ_τ0, and those of the labels lying in the sets S_(α_A). We apply
 [[prop:vlasov-uniform-n]] with the reference (g_ε, ε F^ε, u^ε), its radial pair and the domain Ω_ε^𝔡, and d = 0, its
 proof changed as in (1) of part (a), with g_ε and Ω_ε^𝔡 in place of g0 and Ω₂. It gives the developments g^(n) on their
@@ -2373,9 +2378,9 @@ of rays, the absolute value of g^(n)⁻¹(dϕ_in^(n), dϕ_out^(n)) is at least c
 Λ = Λ(n) is chosen as there.
 
 *The setting of [[sec:vlasov-n]], (iii), (iv), (iii′) and (vi).* The setting holds for the labels of g^(n) as in the
-proof of [[thm:vlasov]], with the sets S_A := S″_(α_A) of that proof and u_A extended off its tube by a cut-off, which
+proof of [[thm:vlasov]], with the sets 𝖲_A := S″_(α_A) of that proof and u_A extended off its tube by a cut-off, which
 changes neither Ric(g^(n)) nor [[eq:vlasov-amplitude]]; their waves are those of that proof, and their sets 𝒱_A lie
-within C n^(−k) of D_(α_A)(S) for g_ε, hence at distance at least δ/2 from the axes for n large. For the pair, S_𝔨 :=
+within C n^(−k) of D_(α_A)(S) for g_ε, hence at distance at least δ/2 from the axes for n large. For the pair, 𝖲_𝔨 :=
 Σ_τ0 ∩ Ω₂′ and 𝒱_𝔨 = Ω₂′, ϕ_𝔨^(n) is an eikonal of g^(n) on the whole of Ω₂′ ([[prop:vlasov-radial-background]] (b)),
 and ϕ_𝔨^(n) = ϕ_𝔨 on Σ_τ0, functions of R = r with nonzero derivative, since dv(∂_R) = 1 and dϕ_out(∂_R) < 0 on Σ_τ0
 (proof of [[cor:class-two-dust]]: dϕ_out(∂_R) = (1 − R_v)/R_u with R_v ≤ ½, and R_u < 0 by
@@ -2394,8 +2399,9 @@ C¹ norm of g^(n)), and ν_𝔨³ c_𝔨 ≤ C F_𝔨² as for the labels; so th
 
 *The diagonal.* It is that of the proof of [[thm:vlasov]], with the n + 2 families and Ω₂′ in place of Ω. The two
 radial terms add at most C to ‖Σ ν du ⊗ [∂_θ W]‖²_(L²), independently of n; the cross terms between a radial family and
-any other family have the phases ν ϕ_𝔨 ± ν′ u′, with nonzero differentials, the covectors being null and not parallel on
-the overlaps by (ii′), and they tend to zero at fixed n by non-stationary phase. With [[prop:vlasov-radial-background]]
+any other family have the phases k ν ϕ_𝔨 ± k′ ν′ u′, k, k′ ∈ {1, 2}, with nonzero differentials, the covectors being
+null and not parallel on the overlaps by (ii′), and they tend to zero at fixed n by non-stationary phase. With
+[[prop:vlasov-radial-background]]
 (b), |g_i − g_ε| ≤ 1/n_i + C_k n_i^(−k) and |∫ η_j · (∂g_i − ∂g_ε)| ≤ 1/n_i + C_k n_i^(−k) ‖η_j‖_(L¹) for g_i :=
 g^(n_i)_(λ_(n_i)), and ‖∂g_i‖_(L²) is bounded independently of i. So g_i → g_ε uniformly and ∂g_i ⇀ ∂g_ε weakly in
 L²(Ω₂′); each g_i is smooth, vacuum and invariant under T² and both reflections. ∎

@@ -259,7 +259,7 @@ are 2(v + 1)ρ_∞, 2v(v + 2) and 2(v + 1)η̂ plus a term quadratic in η̂ (fr
 (c) On Σ_0 over (−2, 0), ξ ≠ 0 (else η = 0 too), and 𝖧v = ±ρ_∞ · 2v(v + 2)ξ = 2v(v + 2). Backward, v increases and is
 bounded by 0; if its limit were v_1 < 0, then 𝖧v ≤ −c < 0 near v_1 would contradict the boundedness of the backward
 time. So v → 0, and then |η̂|² = −v(v + 2) → 0 on Σ_0, so the curve tends to {v = 0, η̂ = 0} = ∂ℛ_+ ∪ ∂ℛ_−. Forward,
-𝖧v ≤ −c(v_0) < 0 on {v ≤ v_0}, v_0 < 0, so v reaches every value in (−2, v_0). ∎
+𝖧v ≤ −c(v′, v_0) < 0 on {v′ ≤ v ≤ v_0} for −2 < v′ < v_0 < 0, so v reaches every value in (−2, v_0). ∎
 
 **Lemma {#lem:iii-g-2-2}** (Radial estimate at the light cone.) Let 𝒟 ⊂ ℂ be compact, δ > 0, 𝔥 as in
 [[lem:iii-g-1-4]], and 𝔐 a first-order differential operator on a neighbourhood of {v = 0}, with smooth coefficients,
@@ -706,9 +706,9 @@ variables p = 0 is (1 − w²)t² + 2wt − (1 + L²) = 0, whose positive root i
 H_pv in (c). On Σ_− over {v > 0} with L > 0, the curve stays in the compact set {0 < v ≤ v_max(L)} while t stays
 bounded, and ξ̃ increases strictly. It cannot stay in a compact subset of {v > 0} at bounded t for all time (there
 H_pξ̃ ≥ c > 0, and ξ̃ is bounded), so it leaves through v → 0. There the only points of Σ_− are at t ≤ 1/v → ∞ with
-a = 1 − vt → 0 (the branch near t = 1/(v + 2) lies over v < 0 backwards, by the sign of H_pv there, and is the
-incoming part); in the rescaled coordinates (ρ_∞, v, η̂) = (t⁻¹, v, η/t) → (0, 0, 0), that is to ∂ℛ_−. The turning
-point is unique: at a critical point of v over {v > 0}, ξ = −w/(w² − 1), so (v + 1)ξ + 1 = −1/(w² − 1),
+a = 1 − vt → 0 (the branch through t = (1 + L²)/2 at v = 0 lies over v < 0 backwards, by the sign of H_pv there,
+and is the incoming part); in the rescaled coordinates (ρ_∞, v, η̂) = (t⁻¹, v, η/t) → (0, 0, 0), that is to ∂ℛ_−.
+The turning point is unique: at a critical point of v over {v > 0}, ξ = −w/(w² − 1), so (v + 1)ξ + 1 = −1/(w² − 1),
 H_pξ = −2ξ((v + 1)ξ + 1) = −2w/(w² − 1)², and
 
     H_p²v = 2(2(v + 1)ξ + 1)H_pv + 2v(v + 2)H_pξ = 2(w² − 1)H_pξ = −4(v + 1)/(v(v + 2)) < 0;
@@ -748,9 +748,9 @@ b_out + α_+ < −½ + S̄ − ε_0 (here S̄ = min spec S̄ = 0 and ε_0 > 0 is
 R_(cf,1,in) and R_(cf,out). Let f_1 ∈ C^∞(ℝ) be non-increasing with f_1 = 1 on (−∞, −2 + δ′] and f_1 = 0 on [−δ′, ∞);
 f_2 ∈ C_c^∞(ℝ) with 0 ≤ f_2 ≤ 1, f_2 = 1 on [0, L_0²] and f_2 = 0 on [4L_0², ∞); ψ a smooth compactly supported function
 on the finite-frequency semiclassical phase space over sf (including the faces of [[ch:s08]] over R = 0), with
-0 ≤ ψ ≤ 1, equal to 1 on a neighbourhood of 𝒞 := Σ ∩ supp(f_1(ξ̃)f_2(|η|²)), which is compact; and g ∈ C^∞(ℝ)
-non-increasing with g = 1 on (−∞, −¼] and g = 0 on [−⅛, ∞). Here ξ̃, |η|² and the functions below are defined in the
-frame of N_sf over {v < 4}, pulled back to the frame of P on {½ ≤ R ≤ 1} by the fibre translation of
+0 ≤ ψ ≤ 1, equal to 1 on a neighbourhood of 𝒞 := Σ ∩ supp(f_1(ξ̃)f_2(|η|²)) ∩ {v ≥ −½}, which is compact; and
+g ∈ C^∞(ℝ) non-increasing with g = 1 on (−∞, −¼] and g = 0 on [−⅛, ∞). Here ξ̃, |η|² and the functions below are
+defined in the frame of N_sf over {v < 4}, pulled back to the frame of P on {½ ≤ R ≤ 1} by the fibre translation of
 [[sec:iii-g-4-1]], and over {R < ½} expressed in the variables of [[ch:s08]] ([[lem:iii-g-4-1]] (e)). Put
 
     𝖻 := b_out + (b_in − b_out)(1 − (1 − g(v))(1 − Φ)),   Φ := ψ f_1(ξ̃) f_2(|η|²)   (z_0 = 1),           {#eq:iii-g-4-2}
@@ -764,7 +764,7 @@ order admissible at σ_0 = ±1 with weight α_+ in the sense of [[sec:i-a-1-4]],
 restriction of its order to F_K.
 
 *Proof.* *Compactness of 𝒞.* In the cone region Σ is compact over sf ([[sec:ii-f-1-3]]: |ξ_cħ| and |η_cħ| are bounded
-on {G_(ι,1) = 0}). Over {v ≤ 0}, f_1 ≠ 0 excludes Σ_+ (there a ≤ 0, so ξ̃ ≥ 0), and on Σ_− with L ≤ 2L_0,
+on {G_(ι,1) = 0}). Over {−½ ≤ v ≤ 0}, f_1 ≠ 0 excludes Σ_+ (there a ≤ 0, so ξ̃ ≥ 0), and on Σ_− with L ≤ 2L_0,
 [[lem:iii-g-4-1]] (c) bounds t. Over {0 < v ≤ 1}, on Σ_− write c := vt ∈ [0, 1], so a = 1 − c
 and |η|² = t² − (1 − t − c)² = (1 − c)(2t − 1 + c); f_1(ξ̃) ≠ 0 gives (v + 2)(1 − c) ≥ δ′, so 1 − c ≥ δ′/3
 and |η|² ≥ (δ′/3)(2t − 1), and f_2 ≠ 0 bounds t. Over {1 ≤ v < 4}, t ≤ 1/v ≤ 1.
@@ -773,25 +773,28 @@ and |η|² ≥ (δ′/3)(2t − 1), and f_2 ≠ 0 bounds t. Over {1 ≤ v < 4}, 
 near −2 and |η|² = R²|η_cħ|² is near 0, and ψ = 1, so 𝖻 = b_in.
 
 *The factor g.* Over {v ≤ −¼}, g = 1 and 𝖻 = b_in. Over {v ≥ −⅛}, g = 0 and 𝖻 = b_out + (b_in − b_out)Φ, treated
-below. Near fibre infinity Φ = 0 (ψ = 0), and on a neighbourhood of Σ_+ ∩ {v ≤ 0}, Φ = 0 (ξ̃ ≥ 0 there, so f_1 = 0 on
-{ξ̃ > −δ′}); there 𝖻 = b_out + (b_in − b_out)g(v) is non-increasing in v. On a neighbourhood of Σ_− over
-{−¼ < v < −⅛}, H_pv > 0 ([[lem:iii-g-4-1]] (c)), and
+below. Near fibre infinity Φ = 0 (ψ = 0), and on a neighbourhood of Σ_+ ∩ {−½ ≤ v ≤ 0}, Φ = 0 (ξ̃ ≥ 0 there, so
+f_1 = 0 on {ξ̃ > −δ′}); there 𝖻 = b_out + (b_in − b_out)g(v) is non-increasing in v, and over {v < −½}, 𝖻 = b_in.
+On a neighbourhood of Σ_− over {−¼ < v < −⅛}, H_pv > 0 ([[lem:iii-g-4-1]] (c)), and
 
     H_p(1 − (1 − g)(1 − Φ)) = g′(v)(H_pv)(1 − Φ) + (1 − g)H_pΦ ≤ 0,
 
 as g′ ≤ 0, 0 ≤ Φ ≤ 1 and H_pΦ ≤ 0 (below).
 
-*Monotonicity of Φ.* H_pΦ = ψf_2f_1′(ξ̃)H_pξ̃ + f_1f_2H_pψ, as H_p|η|² = 0 identically on {v < 4}
-([[lem:iii-g-4-1]] (b)) and, in the cone region, {G_(ι,1), R²|η_cħ|²} = {v²p, |η|²} = 0 likewise. The second term
-vanishes on a neighbourhood of Σ: supp dψ ∩ supp(f_1(ξ̃)f_2(|η|²)) is compact, as ψ has compact support, and does not
-meet Σ, as ψ = 1 near 𝒞. For the first, f_1′ ≤ 0, and H_pξ̃ > 0 on
-𝒞′ := Σ ∩ supp f_1′(ξ̃) ∩ supp f_2(|η|²), a compact set: over {v < 4} by [[lem:iii-g-4-1]] (b), as η ≠ 0 on 𝒞′
-(there ξ̃ ∈ [−2 + δ′, −δ′], while ξ̃ ∈ {−2, 0} where η = 0); over the cone region by [[lem:iii-g-4-1]] (e), as
-−ξ_cħ = −ξ̃/(1 + 2R) ≥ δ′/(1 + 2R) and ξ̃ + 2 ≥ δ′, so 𝖧ξ̃ ≥ 2δ′²/(1 + 2R). By continuity H_pξ̃ > 0 on a
-neighbourhood O′ of 𝒞′. The compact set (supp ψ ∩ supp f_1′(ξ̃) ∩ supp f_2(|η|²)) ∖ O′ does not meet Σ, so on a
-neighbourhood of Σ the first term is ≤ 0.
+*Monotonicity of Φ.* Its sign is needed only near Σ over {v > −½}, as 𝖻 = b_in over {v ≤ −¼}.
+H_pΦ = ψf_2f_1′(ξ̃)H_pξ̃ + f_1f_2H_pψ, as H_p|η|² = 0 identically on {v < 4} ([[lem:iii-g-4-1]] (b)) and, in the
+cone region, {G_(ι,1), R²|η_cħ|²} = {v²p, |η|²} = 0 likewise. The second term vanishes on a neighbourhood of
+Σ ∩ {v > −½}: supp dψ ∩ supp(f_1(ξ̃)f_2(|η|²)) is compact, as ψ has compact support, and does not meet
+Σ ∩ {v ≥ −½}, as ψ = 1 near 𝒞. For the first, f_1′ ≤ 0, and H_pξ̃ > 0 on
+𝒞′ := Σ ∩ supp f_1′(ξ̃) ∩ supp f_2(|η|²) ∩ {v ≥ −½}, a compact set: over {v < 4} by [[lem:iii-g-4-1]] (b), as
+η ≠ 0 on 𝒞′ (there ξ̃ ∈ [−2 + δ′, −δ′], while ξ̃ ∈ {−2, 0} where η = 0); over the cone region by
+[[lem:iii-g-4-1]] (e), as −ξ_cħ = −ξ̃/(1 + 2R) ≥ δ′/(1 + 2R) and ξ̃ + 2 ≥ δ′, so 𝖧ξ̃ ≥ 2δ′²/(1 + 2R). By
+continuity H_pξ̃ > 0 on a neighbourhood O′ of 𝒞′. The compact set
+(supp ψ ∩ supp f_1′(ξ̃) ∩ supp f_2(|η|²) ∩ {v ≥ −½}) ∖ O′ does not meet Σ, so on a neighbourhood of Σ ∩ {v > −½}
+the first term is ≤ 0.
 
-*The face F_K.* At R = 0, |η|² = 0, and on a neighbourhood of Σ ∩ F_K, ψ = 1, so
+*The face F_K.* At R = 0, |η|² = 0, and on a neighbourhood of Σ ∩ F_K, Φ = f_1(ξ̃), as ψ = 1 near the points
+of 𝒞 and f_1(ξ̃) = 0 near the others; so
 𝖻 = b_out + (b_in − b_out)f_1(ξ_cħ). This is non-increasing along the boundary flow on a neighbourhood of Σ ∩ F_K,
 since at R = 0, 𝖧ξ_cħ = 2|η_cħ|² ≥ 0 everywhere ([[eq:ii-f-3-12]]), as [[eq:i-b-4-4]] requires (g = 0 there); and it is
 constant near R_in (ξ_cħ = −2) and R_out (ξ_cħ = 0), with the thresholds there, which are those of [[eq:ii-f-1-17]] at
@@ -1271,7 +1274,7 @@ c v^z(log v)^k corresponds to the principal part −k! c (ζ − z)^(−k−1) a
 ℳ(χv^z)(ζ) = −(ζ − z)⁻¹ + (an entire function).
 
 (c) *The v^ν-coefficient vanishes on 𝒪.* Let ν_0 ∈ 𝒪. Choose r ∈ (0, ½) smaller than the distance from ν_0 to
-3/2 + σ_S + ℕ_0, and let |ν − ν_0| < r/2. Inside the circle ∂D_r(ν_0) := {|ζ − ν_0| = r}, the only singularity of
+Λ_0, and let |ν − ν_0| < r/2. Inside the circle ∂D_r(ν_0) := {|ζ − ν_0| = r}, the only singularity of
 ℳ(χh(ν)) is at ζ = ν. It is at most simple: in [[eq:iii-g1-3-6]] at ζ = ν, ℳ(χh(ν))(ν − 1) is finite, because
 ν − 1 ∉ ν + ℕ_0 and ν − 1 ∉ 3/2 + σ_S + ℕ_0, as ν_0 ∈ 𝒪. So
 
@@ -1556,7 +1559,8 @@ starting at h̄¹_v1, of degree −1 ([[eq:iii-d2-3-4]], [[prop:iii-d3-3-1]] (2)
 
 for the s1 chain from m = 2 and for the v1 chain from m = 1 (the earlier terms being omitted).
 
-*Proof.* Under the dilations (t_*, x) ↦ (st_*, sx), t_*^(k−i)h̆^i has leading degree k − μ for every i (for s1,
+*Proof.* Under the dilations (t_*, x) ↦ (st_*, sx), acting on coefficients, a term t_*^jρ^aφ(ω) has degree j − a
+(the opposite sign to the degree μ − i in ρ used above), so t_*^(k−i)h̆^i has leading degree k − μ for every i (for s1,
 k − 1 for i ≥ 2 and k − 3 for i = 0, 1; for v1, k for i ≥ 1 and k − 3 for i = 0). L̄ is homogeneous of degree −2.
 L_b − L̄ = −½g_b^(00)∂_(t_*)² + ½Q_b∂_(t_*) + ½R_b ([[eq:iii-f-2-3]]) lowers the degree by at least 2, and the
 corrections h̆^i_b − χh̄̆^i lower it by min Re ℰ_ind > 0. So the top-degree part of

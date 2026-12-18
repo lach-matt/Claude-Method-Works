@@ -219,11 +219,13 @@ boundary, and every sphere of the column above it is untrapped.
 θ⁺_λ has exactly one zero.
 
 *Proof.* By [[eq:round-expansions]], θ⁺_0 = 3(r² − μ)/(r(r² + μ)), so |θ⁺_0(r)| = 3 |r − √μ| (r + √μ)/(r(r² + μ)) ≥
-c_θ |r − √μ| on the column, as (r + √μ)/r ≥ 1. (a) θ⁺_λ ≥ c_θ (r − √μ) − C_θ λ > 0 for r > √μ + C_h λ, and θ⁺_λ ≤
-−c_θ (√μ − r) + C_θ λ < 0 for r < √μ − C_h λ. Near √μ, ∂_r θ⁺_0 = 3/μ at r = √μ, so ∂_r θ⁺_0 ≥ 3/(2μ(v_end)) on a fixed
+c_θ |r − √μ| on the column, strictly for r ≠ √μ, as (r + √μ)/r > 1. (a) θ⁺_λ > c_θ (r − √μ) − C_θ λ ≥ 0 for
+r ≥ √μ + C_h λ, and θ⁺_λ < −c_θ (√μ − r) + C_θ λ ≤ 0 for r ≤ √μ − C_h λ. Near √μ, ∂_r θ⁺_0 = 3/μ at r = √μ, so
+∂_r θ⁺_0 ≥ 3/(2μ(v_end)) on a fixed
 neighbourhood of √μ, which contains [√μ − C_h λ, √μ + C_h λ] for λ small; there ∂_r θ⁺_λ ≥ 3/(2μ(v_end)) − C_θ λ > 0.
-So θ⁺_λ has at most one zero, with the signs stated. Nothing in this uses r_q < √μ. (b) is [[prop:eq-seed-region]]: on
-Ω ∩ {v ≤ v_s}, g_λ = g0. (c) With d_h := √μ − r_q ∈ [0, √μ], the identity
+So θ⁺_λ has at most one zero, with the signs stated; and θ⁻_λ ≤ −3/r + C_θ λ < 0 on the columns, by the bound after
+[[eq:theta-plus-close]] and λ ≤ λ_H, so the spheres on which θ⁺_λ < 0 are trapped. Nothing in this uses r_q < √μ.
+(b) is [[prop:eq-seed-region]]: on Ω ∩ {v ≤ v_s}, g_λ = g0. (c) With d_h := √μ − r_q ∈ [0, √μ], the identity
 
     −θ⁺_0(r_q) − 3 d_h/μ = 3 d_h² (μ + √μ r_q + r_q²)/(μ r_q (μ + r_q²))
 
@@ -232,8 +234,9 @@ d_h (μ + √μ r_q + r_q²). The right side is nonnegative, so θ⁺_λ(r_q) �
 while θ⁺_λ > 0 at √μ + C_h λ; the intermediate value theorem and (a) give exactly one zero. ∎
 
 So at equality item 6 of [[thm:main]] holds in this form: exactly one zero on the columns with v ≤ v_s (at the boundary
-itself) and on those with √μ(v) − r_q(v) ≥ C′ λ, a condition that fails only on a set of v whose width tends to 0 with
-λ; at most one zero, within C_h λ of √μ(v), everywhere.
+itself) and on those that reach across √μ(v) + C_h λ and have √μ(v) − r_q(v) ≥ C′ λ, the latter a condition
+that fails for v > v_s only on a set of v whose width tends to 0 with λ; at most one zero, within C_h λ of
+√μ(v), everywhere.
 
 ### The layer: setting {#sec:layer-setting}
 
@@ -607,7 +610,7 @@ so ‖∂_θ⁻¹‖ ≤ π, and ‖Π_osc‖ ≤ 2. Hence ‖𝓜‖ ≤ C by t
 Ω^β products of the rotations Ω_ab := x_a ∂_b − x_b ∂_a, C_N depending on a and b(τ0) only.
 
 *Proof.* In (v, r, ω), γ_Y runs in N_v from r(Y) ≥ a to r_Σ := v − τ0, and the rotations commute with ℓ = ∂_r. On the
-unit S³, |u(r, ·)|_∞ ≤ C Σ_(|β|≤2) ‖Ω^β u(r, ·)‖_(L²(S³)): H² ⊂ L^∞ in dimension three [[thm:std-bh-embedding]], the
+unit S³, |u(r, ·)|_∞ ≤ C Σ_(|β|≤2) ‖Ω^β u(r, ·)‖_(L²(S³)): H² ⊂ L^∞ on the closed manifold [[thm:std-bh-manifold]], the
 rotations spanning every tangent space. And ‖Ω^β u(r, ·)‖ ≤ ‖Ω^β u(r_Σ, ·)‖ + ∫_r^(r_Σ) ‖ℓ Ω^β u(r′, ·)‖ dr′ ≤
 C sup |Ω^β u|_(r_Σ) + (r_Σ − a)^(1/2) a^(−3/2) (∫∫ (ℓ Ω^β u)² r′³ dr′ dω)^(1/2), and the last double integral is at
 most 2 F_v(Ω^β u) by the formula for T(L0, Y). ∎
@@ -616,8 +619,9 @@ The flux through N_v controls exactly the derivatives tangent to N_v, which is w
 Sobolev inequality on the spheres need; the slices Σ_τ ∩ Ω_v = {a ≤ r ≤ v − τ} are arbitrarily thin as v − τ ↓ a,
 and no Sobolev inequality on them is used.
 
-**Lemma {#lem:layer-flat}** (Flat-edge bounds of the construction.) Let N ≥ 3, and let H_j (1 ≤ j ≤ N + 1) be the
-profiles of [[def:layer-profiles]]. For every X ∈ Ω with v := v(X) ≤ v_♯ and every order i:
+**Lemma {#lem:layer-flat}** (Flat-edge bounds of the construction.) Let N ≥ K + 3, as [[prop:exact-correction]]
+requires for (e), and let H_j (1 ≤ j ≤ N + 1) be the profiles of [[def:layer-profiles]]. For every X ∈ Ω with
+v := v(X) ≤ v_♯ and every order i:
 
 (a) *oscillating, degree one:* |∂^i_(X,θ) ĝ_j(X)| ≤ C ε_(i+2j−2)(v), 1 ≤ j ≤ N + 1;
 
@@ -665,8 +669,10 @@ cost i + 2m = i + 2(m + 1) − 2.
 
 *(b).* m_m solves [[eq:stage-system]] (a), a wave equation with g0's principal part. Commute with ∂^α (|α| ≤ i) and Ω^β
 (|β| ≤ 2; the rotations are Killing for g0 and commute with □̃, which acts on Cartesian components). The forcing terms
-𝒮_m and q_m are at most C ε_(i+2m)(v)² by (F2) and the induction hypothesis; ⟨T̂ ĝ_(m+1)⟩ = ⟨(T̂ − T̂_0) ĝ_(m+1)⟩ is at
-most C ε_(i+2m)(v)² through its coefficients W, χ, μ − μ0 and (a), while its coefficients m_1, φ_1 give, at m = 1,
+𝒮_m and q_m are at most C ε_(i+2m+1)(v)² by (F2) and the induction hypothesis (a mean of an earlier stage may carry
+two derivatives, as in the term of 𝒴_m proportional to m_1^(ab) ∂_a ∂_b m_(m−1)); ⟨T̂ ĝ_(m+1)⟩ = ⟨(T̂ − T̂_0) ĝ_(m+1)⟩
+is at most C ε_(i+2m+1)(v)² through its coefficients W, χ, μ − μ0 and (a), while its coefficients m_1, φ_1 give, at
+m = 1,
 terms linear in the stage's own unknowns and, at m ≥ 2, terms of size ε²·ε; ⟨𝒲_φ(φ_m)⟩ is linear in dφ_m. The data on
 Σ_τ0 ∩ Ω_v are (m_m)_(τ·) = 0 and those of (e); the energy of ∂^α Ω^β m_m involves them at order i + 1, of cost
 i + 1 + 2m. Apply [[lem:layer-energy-null]] to ∂^α Ω^β m_m on Ω_(v′) for each v′ ≤ v, together with
@@ -799,8 +805,9 @@ q ≤ 3, bounded by step 3; and the term |∂^i Ric^H(g_app)| is at most C λ^(N
 **5. The data.** On Σ_τ0 ∩ R = {a ≤ r ≤ v1 − τ0}, by the construction of [[sec:data-proof]]: the difference of g_λ from
 G(X, u/λ) has spatial part α dr ⊗ dr, components (τ ·) algebraic in α and the shift, and a τ-derivative of its spatial
 part that is a combination of U and its tangential derivatives; the τ-derivatives of its (τ ·) components solve D(g_λ)
-− D(G(X, u/λ)) = −D(G(X, u/λ)) with invertible coefficient, where D(G(X, u/λ)) = λ^(N−1) [D^(N−1)] + O(λ^N) with
-profiles weighted by (F2) ([[lem:gauge-hierarchy]]); and G(X, u/λ) − g_app is λ^(N+1) times profiles with an
+− D(G(X, u/λ)) = −D(G(X, u/λ)) with invertible coefficient, where D(G(X, u/λ)) = λ^(N−1) [D^(N−1)] + O(λ^N)
+([[lem:gauge-hierarchy]]), with profiles weighted as in the structural fact (F2) of [[sec:layer-flat]]; and
+G(X, u/λ) − g_app is λ^(N+1) times profiles with an
 oscillating factor. The higher τ-derivatives on Σ_τ0 follow from [[eq:layer-w-equation]] solved for ∂_τ² (g_λ^(ττ) ≠ 0),
 whose coefficients are bounded by step 3. With [[lem:layer-flat]] (e), |∂^p w| ≤ C λ^(N−2−p) ε_(M*)(v1) on Σ_τ0 ∩ R for
 p ≤ 3, so that

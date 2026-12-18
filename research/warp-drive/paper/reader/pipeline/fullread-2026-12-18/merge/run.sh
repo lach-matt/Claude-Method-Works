@@ -13,5 +13,7 @@ exec python3 /tmp/claude-0/s/973586964190/scratchpad/merge/apply_all.py "${1:-/t
   --extra /tmp/claude-0/s/973586964190/scratchpad/fullread/C-NS04/patches.final.json \
   --extra /tmp/claude-0/s/973586964190/scratchpad/fullread/R-W-RR49/patches.final.json \
   --extra /tmp/claude-0/s/973586964190/scratchpad/merge/extra/rr32-note.json \
+  --extra /tmp/claude-0/s/973586964190/scratchpad/fullread/C-RWM2/patches.final.json \
   --extra /tmp/claude-0/s/973586964190/scratchpad/merge/extra/xopen-item1.json \
-  --extra /tmp/claude-0/s/973586964190/scratchpad/merge/extra/xopen-rename.json
+  --extra /tmp/claude-0/s/973586964190/scratchpad/merge/extra/xopen-rename.json \
+  --extra /tmp/claude-0/s/973586964190/scratchpad/fullread/N-S06/patches.json

@@ -199,8 +199,8 @@ are identified as in [[prop:iii-i10-3-1]] at b, by [[lem:iii-i10-2-1]] (c) at b 
 
 (b) The proof of [[lem:iii-i11-2-3]] at b is unchanged except that the v1 tower
 T_(v1,b)(σ) = Σ_i (−iσ)^i h̆^i_(b,v1)(Y) has h̆^0_(b,v1) = h_(b,v1) ≠ 0. Its contribution with c_v1 is a piece of type
-(b) of [[lem:iii-i12-2-1]], a tower with polyhomogeneous coefficient. Its rate is that of ℱ⁻¹(χc_v1), which at
-level 1 is α₀ (the piece is σu_((α₀,k)), and c_v1 contributes |σ|^(α₀−1) to it). The level-2 count is that of
+(b) of [[lem:iii-i12-2-1]], a tower with polyhomogeneous coefficient. Its rate is that of ℱ⁻¹(χσc_v1), which at
+level 1 is α₀ (the piece is σu_((α₀,k)), and σc_v1 is a multiple of |σ|^(α₀−1)). The level-2 count is that of
 [[prop:iii-i11-3-1]], with the rate lowered by 1.
 
 (c) As stated. ∎
@@ -477,7 +477,7 @@ coefficient a_ν W. So C^rot = 0 is [[eq:iii-i15-2-2]] (with the sign of the der
 [[thm:iii-i14-3-1]] satisfies the level conditions and [[eq:iii-i15-2-2]], so it is the point 𝒫_K. ∎
 
 **Remark {#rem:iii-i15-2-6}** (Uniqueness at b.) At a rotating b, the p⃗′ of [[prop:iii-i15-2-5]] is unique only
-together with [[eq:iii-i15-2-2]]. The bottom of m_ν(W), ν ∈ 𝒩_rot, is a_ν h_(b,v1)(W) = a_ν(ġ_b(ḃ_W) + h_b(S_W)), with
+together with [[eq:iii-i15-2-2]]. The bottom of m_ν(W), ν ∈ 𝒩_rot, is a_ν h_(b,v1)(W) = a_ν ġ_b(ḃ_W), with
 coefficients O(|b − b₀||W|) ([[rem:iii-i15-1-2]]). The K⁺-expansion does not separate it from the b- and S-rows, so
 the conditions u ∈ 𝒵_(β_k) alone are not shown to fix W′^rot. The results that use [[prop:iii-i15-2-5]] use only the
 constructed map F ↦ (p⃗′, q′, h′) and its uniqueness together with [[eq:iii-i15-2-2]]:

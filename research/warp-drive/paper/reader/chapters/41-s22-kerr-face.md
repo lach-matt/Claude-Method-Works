@@ -1134,7 +1134,8 @@ T_ψ(σ)Y := Σ_(j≤k_μ) (−iσ)^j h̆^((μ),j)_(b,τ)(Y), so that ℱ(T_ψ(a
 (it grows like r^(j−μ)), independent of b, the Myers–Perry corrections being smaller by min Re ℰ_ind > 0. For the
 boosts h_(b,s1) ∈ 𝒜³ and h̆¹_(b,s1) ∈ 𝒜² ([[sec:iii-h-2]]), and h̆^j_(b,s1), j ≥ 2, has the leading order ρ^(1−j). For
 the rotations h̆^j_(b,v1), j ≥ 1, has the leading order ρ^(−j), and h_(b,v1) ∈ 𝒜³ vanishes when b = b_0. We write
-d_ψ := μ for the rows other than the boosts and rotations, d_v1 := 0, and d_s1 := 1 for h^(≤k)_(b,s1), k ≥ 2. Then for
+d_ψ := μ for the rows other than the boosts and rotations, d_ψ := 0 for the rotations and d_ψ := 1 for the boosts
+(h^(≤k)_(b,s1), k ≥ 2); these are not the shifts d_τ of the rows, for which d_s1 = −1. Then for
 a = t_*^(−z) the leading part of T_ψ(a) is homogeneous of degree −z − d_ψ in (t_*, r), so that its K⁺-rate is z (for
 v1, z when h_(b,v1) ≠ 0 and z + 1 when h_(b,v1) = 0) and its order at ι⁺ is z + d_ψ; for h^(≤1)_(b,s1)(a) the order at
 ι⁺ is z + 3.

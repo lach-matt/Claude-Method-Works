@@ -131,9 +131,9 @@ operators of the later chapters, on the Schwarzschild–Tangherlini metric and t
 dynamics in (H3)–(H4) is verified in [[ch:s12]], and the horizon threshold ϑ_ℋ of [[sec:i-a-1-4]] is evaluated where
 each operator is studied ([[ch:s13]], [[ch:s14]]).
 
-(d) P̂(σ)^(∗h) satisfies (H1)–(H4) as well, with τ₁, S and Q replaced by τ₁, −S^(∗h) and a suitable Q′, and with σ
-replaced by σ̄. Only its principal symbol and its imaginary part enter below, and they are determined where they are
-used.
+(d) P̂(σ)^(∗h) satisfies (H1)–(H4) as well, with τ₁, S and Q replaced by τ₁, an S′ equal to −S^(∗h) at ∂X and a
+suitable Q′, and with σ replaced by σ̄. Only its principal symbol and its imaginary part enter below, and they are
+determined where they are used.
 
 #### Orders and thresholds {#sec:i-a-1-4}
 
@@ -469,7 +469,7 @@ with K₁ closed and U open in the boundary of phase space, and let G ∈ Ψ^(0,
 The operators in [[eq:i-a-3-1]] are as follows. B_ε is bounded in Ψ^𝐬, lies in Ψ^(𝐬−κ𝟏) for each ε, and converges to
 B₀ in Ψ^(𝐬+δ𝟏) for every δ > 0. Ǎ_ε = Z_εB_ε + Y_ε, with Z_ε bounded in Ψ^(−½(𝐦−𝟏)) and Y_ε bounded in Ψ^(𝐤−𝟏).
 ⟨F_εw, w⟩_h ≥ −C_F‖w‖²_(−𝐌) for every Schwartz w (F_ε is never paired with u itself, so it may have any order). E_ε
-is bounded in Ψ^𝐬 and lies in Ψ^(𝐬−κ𝟏) for each ε, J_ε lies in Ψ^(2𝐬−𝐦), and R_ε in Ψ^(2𝐬−𝟏). All of these are
+is bounded in Ψ^𝐬 and lies in Ψ^(𝐬−κ𝟏) for each ε, J_ε is bounded in Ψ^(2𝐬−𝐦), and R_ε in Ψ^(2𝐬−𝟏). All of these are
 microsupported in K₁ uniformly, E_ε in a closed set K_E, and J_ε in a closed set K_J ⊂ Ell(P).
 
 Let E ∈ Ψ^(0,0) be elliptic on K_E. Then there is C such that for every u ∈ H^(−𝐌) with Gu ∈ H^(𝐬−κ𝟏),
@@ -1096,7 +1096,8 @@ a constant, L of order ½𝐦 and WF′(K′) ∩ W̄ = ∅ for a neighbourhood 
 
 (c) γ : [0, t₁] → F ∩ {p = 0} is an integral curve of 𝖧_f, injective, with 𝖧_f ≠ 0 on it, and γ([0, t₁]) ⊂ Λ.
 
-(d) 𝐬 is an order whose component 𝗄_F on F satisfies 𝖧_f𝗄_F ≤ 0 near γ.
+(d) 𝐬 is an order whose component 𝗄_F on F satisfies 𝖧_f𝗄_F ≤ 0 near γ, or only on F ∩ {p = 0} near γ when
+d(w⁻¹p)|_F ≠ 0 on γ for a weight w > 0 of order 𝐦.
 
 Let E ∈ Ψ^(0,0) be elliptic at γ(0). Then there are B, elliptic on γ([0, t₁]), and G, both microsupported in any given
 neighbourhood of γ([0, t₁]), such that in the strong sense
@@ -1160,7 +1161,18 @@ R_ε bounded in Ψ^(2𝐬−𝟏). The orders are right: μϱ^(−2𝗄) is the 
 z_ε := μ^(−1/2)Q̃_ε^(−1/2), of order −½(𝐦 − 𝟏). B₀ is elliptic on γ([0, t₁]), where χ_s = χ_e = ψ_y = 1. The factor
 (𝖧_f𝗄) log ϱ makes b_ε bounded only in Ψ^(𝐬+δ𝟏) for every δ > 0, while z_ε stays bounded since Q_ε ≥ C_z; this is the
 case of [[rem:i-a-3-3]]. There is no threshold, so [[lem:i-a-3-2]] runs from 𝐬₀ = 𝐬 − τ𝟏 with τ large, giving
-[[eq:i-a-5-1]] with ‖Gu‖_(𝐬₀) ≤ ‖u‖_(−𝐌). ∎
+[[eq:i-a-5-1]] with ‖Gu‖_(𝐬₀) ≤ ‖u‖_(−𝐌).
+
+*If (d) holds on {p = 0} only.* Let p̂ := w⁻¹p. Taking δ and δ₁ smaller, there is a smooth retraction π of O
+onto O ∩ {p̂ = 0}, and Hadamard's lemma gives 𝖧_f𝗄 = f_− + g̃p̂ on O, with f_− := (𝖧_f𝗄) ∘ π ≤ 0 and g̃ smooth
+and real; extend both off F as z and y are extended. With f_− in place of 𝖧_f𝗄 in Q_ε and Λ_ϱ, all of the above
+holds, except that μ[𝖧_f(ǎ_ε²) + 2ǎ_ε²p′] = −b_ε² − b_(e,ε)² + e_ε² + q_εp, with q_ε := 2μǎ_ε²g̃w⁻¹ log ϱ⁻¹ a
+scalar symbol bounded in S^(2𝐬−𝐦+δ𝟏) for every δ > 0. Let T_ε := ½(Op(q_ε)P + (Op(q_ε)P)^(∗h)). Its principal
+symbol is q_εp Id, since P − P_R = iP_I and [Op(q_ε), P_I] is of lower order. So T_ε is added on the right of
+[[eq:i-a-3-1]], and in Step 2 of [[lem:i-a-3-1]], ⟨T_εv, v⟩ = Re⟨ΦPu, Op(q_ε)^(∗h)v⟩ up to a term bounded by
+C‖u‖²_(−𝐌) (Step 0). As Op(q_ε)^(∗h) maps H^(𝐬−𝟏+δ𝟏) to H^(−𝐬+𝐦−𝟏), for δ ≤ ½ the modulus of ⟨T_εv, v⟩
+is at most C(‖GPu‖²_(𝐬−𝐦+𝟏) + ‖v‖²_(𝐬−κ𝟏) + ‖u‖²_(−𝐌)), which (e) of that proof, read with [[rem:i-a-3-3]],
+covers; the limit t → 0 is taken as for the first term in Step 1. ∎
 
 **Remark {#rem:i-a-5-2-uses}** (The two uses of [[prop:i-a-5-2]].) (i) At fibre infinity over X̃°: P = P̂(σ), p = G₀,
 𝖵 = ρ_∞H_(G₀), ε_f = ± on ∂Σ₀^±, P_I = P_I^sub ∈ Ψ¹, and c = 0; the order is s_c, constant (O1).
@@ -1170,7 +1182,9 @@ P_I^sub = P_I^(0) ∈ Ψ^(1,−1) and P_I^abs = σ₁Re_h T. Then ε₀P_I^abs =
 symbol −2ε₀ξ is positive on Σ^∂_(σ₀) ∖ R_out (there ε₀ξ < 0 by [[lem:i-a-4-5]]). So (b) holds on any neighbourhood W
 of a compact subset of Σ^∂_(σ₀) ∖ R_out on which −2ε₀ξ > 0, by [[lem:i-a-2-3]]. For the adjoint P̂(σ)^(∗h), use the
 backward field −𝖧_f: then P_I^abs becomes −σ₁Re_h T, and (−ε₀)(−σ₁Re_h T) = −σ₁K again. Condition (d) for the adjoint
-asks for monotonicity along −𝖧_f of the dual order, which is minus the order: the same condition.
+asks for monotonicity along −𝖧_f of the dual order, which is minus the order: the same condition. (O2) gives
+(d) in its second form: Σ^∂_(σ₀) lies at finite frequencies, and the fibre differential 2(σ₀ + ξ) dξ + 2η·dη of
+g_(σ₀) vanishes only at ξ = −σ₀, η = 0, where g_(σ₀) = −σ₀² ≠ 0.
 
 ### The artificial boundary {#sec:i-a-6}
 

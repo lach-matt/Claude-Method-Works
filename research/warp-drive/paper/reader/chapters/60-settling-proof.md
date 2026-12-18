@@ -171,7 +171,7 @@ for g0 is the one displayed in [[sec:vii-0]]. Finally ∂_θg1 = 0 on Ω_>, so w
 
 **Lemma {#lem:vii-1-1}** (After the shell.) Let Ω′ be a domain of the form [[eq:omega]], with constants (T′, δ′_0) and
 the τ0 of [[thm:main]], and let J ≥ 2 be an integer. Put K := J + 4 and N := K + 3, and let g_λ be the solution of
-[[thm:main]] on Ω′ with these orders. There are C_J and λ_1 > 0, depending on Ω′ and J, such that for 0 < λ ≤ λ_1, on
+[[thm:main]] on Ω′ with these orders. There are C_J and λ_J > 0, depending on Ω′ and J, such that for 0 < λ ≤ λ_J, on
 Ω′_+ = Ω′ ∩ {v ≥ v_end + 1}, g_λ is G-invariant and vacuum, and its Cartesian components satisfy
 
     |∂^j(g_λ − g^KS_(μ_end,0))| ≤ C_J λ     (j ≤ J),                                                    {#eq:vii-1-1}
@@ -180,8 +180,8 @@ with ∂^j any j derivatives in (τ, x), and g^KS_(μ_end,0) = η + (μ_end/r²)
 
 *Proof.* *The order.* [[thm:main]] builds g_λ by [[thm:uniform-existence]] from the approximant of [[thm:approximant]]
 with N = K + 3 stages and the data of [[thm:data]]. By [[rem:ue-every-order]] with its energy order k taken equal to
-K ≥ 6, whose inputs (E3) and (E4) hold at every order for this approximant and these data, there are M and λ_1 > 0
-such that 𝒩_K(τ) ≤ Mλ^K on [τ0, τ′_end] for 0 < λ ≤ λ_1, 𝒩_K being the quantity [[eq:ue-energy]] at order k = K.
+K ≥ 6, whose inputs (E3) and (E4) hold at every order for this approximant and these data, there are M and λ_J > 0
+such that 𝒩_K(τ) ≤ Mλ^K on [τ0, τ′_end] for 0 < λ ≤ λ_J, 𝒩_K being the quantity [[eq:ue-energy]] at order k = K.
 Since 𝒩_K contains ‖h‖ and λ^i‖∂^i∂h‖ for i ≤ K, the L²(Σ_τ) norms satisfy
 
     ‖h(τ)‖ ≤ Mλ^K,     ‖∂^i∂h(τ)‖ ≤ Mλ^(K−i)     (i ≤ K).

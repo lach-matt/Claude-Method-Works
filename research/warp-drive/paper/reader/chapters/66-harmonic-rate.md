@@ -343,8 +343,8 @@ bounded on {r ≥ r_♭}. Fix T_2 so large that {T ≥ T_2} ⊂ {t^♭_* ≥ T̂
 
 Then:
 
-(a) u_ex is smooth on {r ≥ r_♭}, spherically symmetric, and vanishes on {T < T_2}. At m₀ = 0 it is a dt, with
-a(T, r) := χ_on(T)r⁻² + 𝔞(T, r) = ∫χ_on′(s)a_0(t − s, r) ds: the flat field of a charge switched on along χ_on.
+(a) u_ex is smooth on {r ≥ r_♭}, spherically symmetric, and vanishes on {T < T_2}. At m₀ = 0, with 𝔥 := −2r, it is a
+dt, with a(T, r) := χ_on(T)r⁻² + 𝔞(T, r) = ∫χ_on′(s)a_0(t − s, r) ds: the flat field of a charge switched on along χ_on.
 
 (b) f_ex has ℐ⁺-order 4, ι⁺-order 6 and K⁺-order 3, with b-regularity, and vanishes on {t^♭_* < T̂}. So it lies in the
 space of [[eq:gd-r7-1]], the condition on the charge aside, for every α_K < 3, γ_+ < 3 and w_I < 4, and in
@@ -788,8 +788,9 @@ c functions of r, P̂(0)ω = E_vS dv + E_rS dr + E_θ dS with
 and δω = −r⁻³[(r³a)′ + (r³fb)′ − k_l²rc]S. On ω = ϖY, Y ∈ 𝒱_l, ϖ a function of r and Λ_l := (l + 1)²,
 P̂(0)ω = −r⁻²[r(rfϖ′)′ − Λ_lϖ]Y. The types do not couple.
 
-(b) (*The roots.*) In the Cartesian frame the indicial roots of the scalar type of degree l are
-{−l − 1, −l, 1 − l, l + 1, l + 2, l + 3}, and those of the vector type of degree l are {−l, l + 2}.
+(b) (*The roots.*) In the Cartesian frame the indicial roots of the scalar type of degree l ≥ 1 are
+{−l − 1, −l, 1 − l, l + 1, l + 2, l + 3}, those of degree 0 are {−1, 0, 2, 3}, and those of the vector type of
+degree l are {−l, l + 2}.
 
 (c) (*The gap.*) Let Π_∂ be the action of Π on C^∞(𝕊³; ℂ⁵), and spec^Π_b := {ι : ker I(ι) ∩ ran Π_∂ ≠ 0}. Then
 spec^Π_b ⊂ (−∞, −1] ∪ [3, ∞), so (−1, 3) is an indicial gap of the restricted operator, for both projections and

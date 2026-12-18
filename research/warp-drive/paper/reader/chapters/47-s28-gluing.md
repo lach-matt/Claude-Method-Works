@@ -146,7 +146,8 @@ Cauchy as ϱ → ∞, and [[eq:v-1-3]] follows. (a): for two such data sets, |�
 ∮_(S_ϱ) 𝔟_X(O*h, O*K) = ∮_(S_ϱ) 𝔟_(O·X)(h, K), and S_ϱ is invariant. ∎
 
 The normalisation is that of a linear flux. In ADM units (Newton's constant equal to one) the energy is 𝔔_(e₀)/16π and
-the momentum −𝔔_(e_l)/16π, as −2(K − (tr K)δ) is −2 times the momentum density, and similarly for the others. Only 𝔔
+the momentum 𝔔_(e_l)/16π, as ρ and J, with K as in [[eq:v-0-2]], are 16π times the energy and momentum
+densities, and similarly for the others. Only 𝔔
 is used below.
 
 **Lemma {#lem:v-1-4}** (Scaling.) For R > 0 and data (g, K) on Γ(R, 4R), define 𝒮_R(g, K) on Γ(1, 4) by
@@ -262,7 +263,8 @@ With ∂_iH = −2Hx̂_i/r and ∂_ix̂_j = (δ_ij − x̂_ix̂_j)/r,
     tr δK = (H/r)(4 − n)x̂_k + O(r⁻⁵) = O(r⁻⁵).
 
 For e_l, 𝔟 = −2(δK_lj x̂_j − x̂_l tr δK) dS = −2mr⁻³(2x̂_lx̂_k + δ_lk) dS + O(r⁻⁵) dS, whose integral tends to
-−2m(π² + 2π²)δ_lk. So a₁₁ = −6π²m; in ADM units the momentum per unit rapidity is the energy.
+−2m(π² + 2π²)δ_lk. So a₁₁ = −6π²m; in ADM units the momentum is −w times the energy to first order,
+the black hole moving with velocity −(tanh|w|)w/|w|.
 
 *c_J.* At A = 0, r_A = |x| + O(|A|²) and H_(m,A) = H + O(|A|²), as Π, F_A, tr A² and det A are even in A; and
 ℓ_A = (r²I − A²)⁻¹(rI + A)x · dx = x̂ · dx + r⁻²(Ax) · dx + O(|A|²) ([[lem:iii-b-3-1]] (a): 𝖬/Π = (r²I − A²)⁻¹). So
@@ -275,7 +277,8 @@ the derivative in the direction A = W_ab is δ𝔤 = H(k₀ ⊗ ξ_A + ξ_A ⊗ 
 For e_(a′b′) = (W′x, 0) with W′ := W_(a′b′), as (W′x) · x̂ = 0, 𝔟 = −2δK(W′x, x̂) dS =
 −4mr⁻⁵(Ax) · (W′x) dS + O(r⁻⁵) dS. On S_ϱ, (Ax) · (W′x) = ϱ²(Aω) · (W′ω) and dS = ϱ³dω, so the integral tends to
 −4m∫_(𝕊³) ωᵀAᵀW′ω dω = −2π²m tr(AᵀW′), using ∫ ω_iω_j = (π²/2)δ_ij. As tr(W_abᵀW_(a′b′)) = 2δ_aa′δ_bb′,
-c_J = −4π²m; in ADM units the angular momentum is (πm/4)A_ab, two thirds of the mass per unit spin.
+c_J = −4π²m; in ADM units the angular momentum 𝔔_(e_ab)/16π is −(πm/4)A_ab, two thirds of the mass per unit
+spin in size.
 
 So D𝔮(p_m) is as stated, with m in place of m₀: c_E = 6π², a₁₁ = a₂₂ = −6π²m, a₁₂ = 0 and c_J = −4π²m. Its determinant
 is c_E (a₁₁a₂₂ − a₁₂a₂₁)⁴ c_J⁶ = 6π²(6π²m)⁸(4π²m)⁶ ≠ 0. ∎
@@ -290,7 +293,7 @@ the block (∂𝔔_(e′_l)/∂w_k) zero to the accuracy of the quadrature. No p
 
 [[prop:v-2-3]] is proved near Tangherlini only, which is the case the gluing needs; the global form of the equivalent
 of [CD03, Proposition F.1] for the Myers–Perry family is not used. In ADM units its values are: energy 3πm/8, momentum
-per unit rapidity equal to the energy, angular momentum πm/4 per unit spin, centre of mass shifted by the translation.
+−w times the energy, angular momentum πm/4 per unit spin in size, centre of mass at −c, to first order in (A, w, c).
 
 ### The gluing {#sec:v-3}
 

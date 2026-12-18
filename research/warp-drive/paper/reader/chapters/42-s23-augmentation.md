@@ -342,7 +342,8 @@ h^(0)(ḃ) ∈ 𝒜^𝒢, [[lem:iii-i7-2-2]]), giving the plain weight ≥ 2 + �
 which are increments of Λ. The conormal parts of ∂_b h_(b,rem)(q) are the b-derivatives of T_(ψ,b)(Y^c_ψ) for the rows
 with μ_ψ ∈ (−1, 0] (Step 4 of the proof of [[thm:iii-i12-3-1]]), of ι⁺-order (3 + η_2 + η_E)− by [[lem:iii-i14-2-1]]
 (the leading terms do not depend on b, and the corrections lie η_E further), which L maps to the weight (5 + η_2 +
-η_E)− > w_+ ([[sec:iii-i14-1]]); and those of S_rem, b_rem, of ι⁺-order (α + 3)−. The terms quadratic in h_rem are as in
+η_E)− > w_+ ([[sec:iii-i14-1]]); and those of S_rem, b_rem, of ι⁺-order (α + 1)− (the proof of
+[[lem:iii-i14-2-2]] (a)), which L maps to the weight (α + 3)− > w_+. The terms quadratic in h_rem are as in
 [[lem:iii-i14-2-3]]. ∎
 
 **Lemma {#lem:iii-i14-2-5}** (Sources of order α−; the losses.) [[prop:iii-i11-3-1]], [[lem:iii-i11-3-2]] and
@@ -363,11 +364,12 @@ admissibility. For ε < ε̄ the constructions do not depend on ε. The zero-ene
 and δ are fixed; the rounds of the loop at level 3 stop when τ > α − 2; and ε enters only the weights in which their
 outputs are estimated. The pairs removed in [[lem:iii-i12-2-4]] with β = α − ε are those of real part below α − ε̄, and
 the exponents dropped in its Step 2 have zero coefficients. The construction at level 3 depends on ε also through the
-weights τ_i(ε) = 1 + η_2 + iε_ind − (2 + i)ε, the switch α_τ = min(τ, 2 − δ) (δ fixed independent of ε), the order μ_3 =
+weights τ_i(ε) = 1 + η_2 + iε_g − (2 + i)ε, the switch α_τ = min(τ, 2 − δ) (δ fixed independent of ε), the order μ_3 =
 τ − ε of the expansions recorded in the zero-energy solve, and the lowering of τ in Step 4 of the proof of
 [[prop:iii-i11-3-1]]. We take ε̄ so small that, for ε < ε̄, none of these crosses an exponent at hand, a root, or a
-value excluded in [[prop:iii-g4-5-1]]: each is affine in ε with nonzero slope, so it crosses each of the finitely many
-thresholds at most once. [[prop:iii-g4-5-1]] solves [[eq:iii-g4-5-3]] by Mellin inversion on Re λ = α_τ − 2 − j, and
+value excluded in [[prop:iii-g4-5-1]]: each is affine in ε with nonzero slope, except the switch, the minimum of such
+a function and a constant; so each is monotone in ε and crosses each of the finitely many thresholds at most once.
+[[prop:iii-g4-5-1]] solves [[eq:iii-g4-5-3]] by Mellin inversion on Re λ = α_τ − 2 − j, and
 moving that line without crossing a root does not change the solution; the recorded expansions and the switch are then
 the same for every ε < ε̄. So the pieces, the coefficients of [[eq:iii-i12-3-1]] and ũ are the same for every ε < ε̄,
 and the estimates hold for each. ∎
@@ -914,7 +916,7 @@ their ι⁺-order α_τ + 2 ≥ 3 + ε_+ − 5ε (Step 2 (viii) of the proof of 
 [[sec:iii-i12-1]] as the ι⁺-order of the pieces at level 3 minus d_ψ. With τ_3 = 1 + ε_+ − 5ε these give the ι⁺-order
 3 + ε_+ − 5ε and w_ψ = 3 + ε_+ − 5ε − d_ψ, for every small ε; the polyhomogeneous parts are unchanged below 3 + ε_+,
 there being no exponent in [3 + η^0_2, 3 + ε_+]. The independence of the decomposition from ε is [[lem:iii-i14-2-5]],
-whose parameters at level 3 now are τ_i(ε) = 1 + ε_+ + iε_ind − (5 + i)ε, stable in the same way. [[thm:iii-i14-3-1]]
+whose parameters at level 3 now are τ_i(ε) = 1 + ε_+ + iε_g − (5 + i)ε, stable in the same way. [[thm:iii-i14-3-1]]
 takes its ι⁺-orders from [[thm:iii-i12-3-1]] (Step 4 of its proof), and its intermediate levels do not enter h′, q′. So
 h′ has (ℰ_♯, (3 + ε_+)−) at ι⁺, and q′ ∈ 𝒬^∞_J: its polyhomogeneous parts are those of [[def:iii-i14-1-1]] (exponents
 below 3 + ε_+ − d_ψ), and its conormal parts Ṡ_rem, ḃ_rem and Y^c_ψ (ψ ∈ ℛ′_0 only, Step 4 of the proof of

@@ -352,7 +352,7 @@ interior nodes |G| ≤ 4.3 × 10⁻⁹ (first seed) and |G| ≤ 2.7 × 10⁻⁸ 
 with e = 5 × 10⁻¹¹, and at the interior nodes already with e = 10⁻⁹. The entries ε_k are the row maxima of |G|
 rounded up to two significant digits. The smallest margin ε_k − max_l |G(r_k, x_l)| exceeds 1.3 × 10⁻¹⁴ at the
 first seed (k = 19) and 1.6 × 10⁻¹⁴ at the second (k = 32), so every ε_k is confirmed with e = 3 × 10⁻¹⁵, that
-is, with G₁ and F to about fourteen significant digits. The data allow this, by the previous paragraph. Two node
+is, with G₁ and F to about fourteen decimals. The data allow this, by the previous paragraph. Two node
 values of each seed, one at an end node and one where G₁ and F are largest, are printed as checkpoints with the tables
 of [[sec:cone-table-n1]] and [[sec:cone-table-n2]]. ∎
 
@@ -2330,7 +2330,7 @@ symmetric 2-tensor g′ whose components in the coordinates (u, v, y) of 𝒬 di
 𝒲_ε := (−2ε, ε) × B_(r₀/2) with Ric^W(g) = F on 𝒲_ε, with g and its first partial derivatives equal to those of G on
 𝒲_ε ∩ {τ = −ε}, and with the components of g − G in the coordinates (u, v, y) at most η″ on 𝒲_ε.
 
-*Proof.* (i) *The chart.* Z := −G⁻¹(dt)/G⁻¹(dt, dt) satisfies dt(Z) = 1 and is G-orthogonal to the levels of t, which
+*Proof.* (i) *The chart.* Z := G⁻¹(dt)/G⁻¹(dt, dt) satisfies dt(Z) = 1 and is G-orthogonal to the levels of t, which
 are spacelike. Take a chart z of the level {t = t(q)} near q with z(q) = 0 and transport it along the flow of Z: in
 the resulting coordinates (τ, z), ∂_τ = Z, so G(∂_τ, ∂_a) = 0, G_ττ = G(Z, Z) < 0 and (G_ab) is positive definite.
 Choose r₀ > 0 so small that K₀ lies in the chart, and c₀ > 0 with −G^(ττ) ≥ 2c₀ and G^(ab) ξ_a ξ_b ≥ 2c₀ |ξ|² on
@@ -2391,7 +2391,7 @@ taken in {u > −10}, and then {ṽ < 1/2} = U ∩ {v < 1/2} and {ṽ = 1/2} = U
 *Proof.* Let v_q := v(q) and, for c near −10, 𝒮_c := {u = c, v = v_q} near q. At q, G is positive semidefinite on
 T_qN₁ with kernel ∂_v, so it is positive definite on the tangent space of the leaf; hence the 𝒮_c are spacelike near
 q. At each of their points the G-orthogonal complement of T𝒮_c is a timelike 2-plane containing two null lines, which
-depend smoothly on the point; let K(c, y) be the future directed null normal of 𝒮_c with dv(K) = 1 that equals ∂_v at
+depend smoothly on the point; let K(c, y) be the null normal of 𝒮_c with dv(K) = 1 that equals ∂_v at
 points of 𝒮_(−10) ⊂ N₁, where ∂_v is a null normal. Let Θ(c, λ, y) := exp_((c, v_q, y))(λ K(c, y)). At
 (−10, 0, y(q)), dΘ maps ∂_c, ∂_λ and ∂_(y^A) to ∂_u, ∂_v and ∂_A, so Θ is a diffeomorphism of a neighbourhood of that
 point onto a neighbourhood U of q; put ũ := c ∘ Θ⁻¹. For c = −10 the curves λ ↦ Θ(−10, λ, y) are null geodesics
@@ -4347,10 +4347,8 @@ let S_a := {a} × {1/2} × S³, the leaf of N₀ in which the face Σ₁(a, b) b
     C_S(p)² := 6 C_(S³)² 𝔭₂ 𝔴(p)⁴ sup_(Σ₁(a,b)) 𝔳⁴ R⁻³ ((1 + 8|D̂∂_γ|²)/(2Ω̂² z̲) + 2𝔨₁),                 {#eq:tl5-hf-cs}
     C_(S,0)(p)² := 6 C_(S³)² 𝔭₂ 𝔴(p)⁴ sup_(S_a) 𝔳⁴;
 
-the last term is zero if A = 0 on N₀ ∩ Q(a, b).
-
 where 𝔭₂ := 2353, ∂_γ := ∂_v − κ′ ∂_u, |D̂∂_γ| is the norm of the (1, 1)-tensor D̂∂_γ, and 𝔨₁ := 3 max(1, κ′/c, κ′² b̂²
-e^(2ζ)/((c + κ′) Ω̂²)).
+e^(2ζ)/((c + κ′) Ω̂²)). The last term is zero if A = 0 on N₀ ∩ Q(a, b).
 
 *Proof.* For ω ∈ S³ let γ_ω(v) := (a − κ′(v − 1/2), v, ω), 1/2 ≤ v ≤ v_p; its (u, v)-image is the face Σ₁(a, b) in the
 (u, v)-plane, from N₀ to p, since dτ₂/dv = 1 − κκ′ > 0 along it, and its velocity is ∂_γ. For a function f on Q(a, b) put
@@ -4359,8 +4357,9 @@ e^(2ζ)/((c + κ′) Ω̂²)).
 𝔈(A_(VV′))(1/2) + ∫ ∂_v 𝔈 dv ≤ 𝔈(A_(VV′))(1/2) + ∫_(1/2)^(v_p) (𝔈(A_(VV′)) + 𝔈(∂_γ A_(VV′))) dv, by 2|f ∂_γ f| ≤ f² +
 (∂_γ f)²; here ∂_γ commutes with the K and with the index actions, so ∂_γ(K′K A_(VV′)) = K′K((ℒ_(∂_γ)A)_(VV′)).
 By [[lem:tl5-hf-components]] with r = 2, |K(B_e)| ≤ |(ℒ_K B)_e| + 2|B_e| and |K′K(B_e)| ≤ |(ℒ_(K′)ℒ_K B)_e| + 2|(ℒ_K
-B)_e| + 2|(ℒ_(K′)B)_e| + 4|B_e|; squaring with (x + y + z + w)² ≤ 4(x² + y² + z² + w²) and summing over the six K and the
-36 pairs gives Σ_(VV′) 𝔈-integrand of B_(VV′) ≤ 𝔭₂ Σ_(|J|≤2) |ℒ^J B|²_e, with 𝔭₂ = 1 + 12·4 + 144·16. Apply this to B = A
+B)_e| + 2|(ℒ_(K′)B)_e| + 4|B_e|; squaring with (x + y)² ≤ 2(x² + y²) and (x + y + z + w)² ≤ 4(x² + y² + z² + w²)
+and summing over the six K and the 36 pairs gives Σ_(VV′) 𝔈-integrand of B_(VV′) ≤ 𝔭₂ Σ_(|J|≤2) |ℒ^J B|²_e,
+with 𝔭₂ = 1 + 12·4 + 144·16. Apply this to B = A
 and to B = ℒ_(∂_γ)A, using ℒ_(∂_γ) ℒ^J = ℒ^J ℒ_(∂_γ), |B|_e ≤ 𝔳² |B|, and ℒ_(∂_γ)B = D̂_(∂_γ)B + B(D̂∂_γ ·, ·) + B(·,
 D̂∂_γ ·), so that |B|² + |ℒ_(∂_γ)B|² ≤ (1 + 8|D̂∂_γ|²)|B|² + 2|D̂_(∂_γ)B|². With ∂_γ = ê₄ − κ′ê₃ + κ′b̂ ∂_x, |D̂_(∂_γ)B|²
 ≤ 3(cΩ̂²|w₊|² + κ′²(Ω̂²/c)|w₋|² + κ′² b̂² e^(2ζ) |∇̸B|²) ≤ 𝔨₁ (e_o[B] + κ′ e_i[B]), and |B|² ≤ (e_o[B] + κ′ e_i[B])/(2Ω̂²
@@ -6268,7 +6267,10 @@ and η₀(p), which gives k₁^(N−4,μ) and k₁^(N−4,ν); the part with η�
 of D̂Ψ_B, on S_a, a coefficient of the remainder of ℒ^J D̂Ψ_B carrying a ≤ 2 letters is at most Λ_a ≤ ν^(−(|B|+3)/2)
 ν^((1+a)/2) Λ_a ≤ ν^(−(|B|+3)/2) Λ₂^ν, which gives r_Φ times the constant C_(1,0) formed with ν. Here 𝔫_Φ = 0 unless
 Φ = D̂²Ψ_B, and then 𝔫_Φ is the nonlinear part, whose factor Φ′ of largest order is a low
-quantity with a_(Φ′) ≤ μ^(b/2) a_Φ and r_(Φ′) ≤ ν^(b/2) r_Φ, b the letters on the background factors. With t :=
+quantity with a_(Φ′) ≤ μ^(b/2) a_Φ and r_(Φ′) ≤ ν^(b/2) r_Φ, b the number of letters on the
+background factors; in a term multiplied by a coupling 𝔔_BJ, J ≠ B, where |J| < |B|, the order
+of Φ′ is at most |J| − b + 2, and these bounds hold with the further factors μ^((|B|−|J|)/2)
+and ν^((|B|−|J|)/2), which the couplings carry in k₃^♮(μ) and k₃^♮(ν). With t :=
 max_Φ |Φ(p)|/(a_Φ 𝔈 + r_Φ ℜ), [[eq:tl5-hfs-sum]] gives 𝔫_Φ ≤ t 𝔰 (k₃^♮(μ) a_Φ 𝔈 + k₃^♮(ν) r_Φ ℜ) ≤ (t/2)(a_Φ 𝔈 + r_Φ ℜ);
 so t ≤ 1 + t/2, t ≤ 2, and max_Φ a_Φ ≤ μ^(−N/2), max_Φ r_Φ ≤ ν^(−N/2) give [[eq:tl5-hfq-small]].
 
@@ -11788,7 +11790,7 @@ type D is bounded with 𝔓 = max(𝔨_A 𝔰_P⁰, 𝔨_B 𝔰_P), and those of
 μ² |D̂²h|, whose bound at a point is the only one with nonlinear terms, so the only one with a factor of absorption, and
 the only one with the recovery entry 𝔨_rec ([[lem:tl5-hfv-rec]], [[lem:tl5-hfpsi-point]]). The chosen factor Φ₁ is a
 second derivative only in the monomials Ψ_(I₂) D̂²h of the first sum of 𝔠^(2♮)_n with |I₂| ≥ N − 1; every other monomial
-needs only the quantities of orders zero and one, which their linear bounds bound with C_P⁰ and C₁ and no factor. The
+needs only the values and the first derivatives, which their linear bounds bound with C_P⁰ and C₁ and no factor. The
 count is split as well, by the kinds of the two factors: two values, Φ₂ a first derivative with the factor 1, and Φ₂ a
 value Ψ_C with the factor 𝔷, where [[lem:tl5-hfs-products]] gives each the larger 𝔓 ([[lem:tl5-hfaleph-kinds]]). In the
 recovery of a word C the couplings of the level of C are terms of one commutator acting on the first derivatives of the
@@ -11974,8 +11976,8 @@ with index ℵ are the constants with index Λ formed, first, with α_𝔄^(j,ν
 𝔐_r^(m), in the forms in which these enter the constants with index Λ, and in every constant formed from these: for N =
 4 among them 𝔨_A, the first-order constants, 𝔨_rec, C_P^v, 𝔎, 𝔎^D, S_F, S_M, 𝔯 and 𝔰_*, and for N ≥ 6 the first-order
 constants, the 𝔨_rec(B) and 𝔐^(m), C_(∞,μ)^(m), C_P^♮, 𝔎, 𝔎^D, S_F, 𝔯 and 𝔰_*. They are formed, second, for N = 4, with
-𝔎^ℵ in place of 𝔎^D wherever it enters, where, with C_P⁰ and C₁ the entries of C_P^v that bound the quantities of orders
-zero and one, without the factor in front of its maximum, C_P′ := max(C_P⁰, C₁), 𝔎′ := max(C_P⁰ 𝔨_A, C_P′ 𝔨_B), the
+𝔎^ℵ in place of 𝔎^D wherever it enters, where, with C_P⁰ and C₁ the entries of C_P^v that bound the values and the first
+derivatives, without the factor in front of its maximum, C_P′ := max(C_P⁰, C₁), 𝔎′ := max(C_P⁰ 𝔨_A, C_P′ 𝔨_B), the
 counts of [[lem:tl5-hfaleph-kinds]] and 𝔠^(D,7) of [[lem:tl5-hfd-words]],
 
     𝔎^ℵ := (Σ_(j≤N) (Σ_(j′≤j) μ^((j−j′)/2) 𝔮_(jj′) (𝔠^(D,7)_(j′)(μ) C_P′ + 7^(j′/2) (𝔠^(β)_(j′)(μ) 𝔎
@@ -12021,8 +12023,8 @@ the constants formed from these bounds are formed in the same way for all values
 *The products.* In Step 2 of the proof of [[prop:tl5-hfs-bootstrap]], in the form of the proof of [[thm:tl5-hfd]], the
 family over |I| = j of the nonlinear terms other than 𝔑^M_I is bounded by [[eq:tl5-hfaleph-words]] in place of
 [[eq:tl5-hfd-words]]: its norm is at most μ^(−j/2) Σ_(j′≤j) μ^((j−j′)/2) 𝔮_(jj′) (𝔠^(D,7)_(j′)(μ) 𝔰_P′ + 7^(j′/2)
-(𝔓^ℵ_(j′)(μ) + 𝔓′)) μ^(−3/2) 𝒥_g plus the part with ϱ that the proof uses. In Step 3, at each point, the quantities of
-orders zero and one are bounded by the zeroth- and first-order steps, which have no nonlinear terms and so take no
+(𝔓^ℵ_(j′)(μ) + 𝔓′)) μ^(−3/2) 𝒥_g plus the part with ϱ that the proof uses. In Step 3, at each point, the values and
+the first derivatives are bounded by the zeroth- and first-order steps, which have no nonlinear terms and so take no
 factor of absorption ([[lem:tl5-hfpsi-point]]): 𝔰_P⁰ ≤ C_P⁰ e^(φ/2) Y_s + C_(P,0)⁰ η₀, as in the proof of
 [[thm:tl5-hff]], and 𝔰_P′ ≤ C_P′ e^(φ/2) Y_s + C_(P,ϱ) ϱ + C_(P,0) η₀, the parts with ϱ and η₀ of these steps being at
 most those of 𝔰_P; so, as 𝔎₀ = max(C_(P,0)⁰ 𝔨_A, C_(P,0) 𝔨_B) and 𝔨_B ≥ 1, 𝔓′ ≤ 𝔎′ e^(φ/2) Y_s + 𝔎_ϱ ϱ + 𝔎₀ η₀, 𝔨_B 𝔰_P⁰
@@ -12065,8 +12067,8 @@ the proof of [[thm:tl5-hfaleph4]], with no products, the constants with index Λ
 **Remark {#rem:tl5-hfaleph-what}** (What changes.) At level four the bound of the products over the words of one length
 takes, for every monomial, the factor of Φ₂ and the quantity of Φ₁ of its kind, where [[lem:tl5-hfs-products]] takes the
 larger 𝔓 for all of them and [[lem:tl5-hfd-words]] the quantity 𝔰_P for those of type D. Of the count 𝔠^♮_n − 𝔠^D_n only
-𝔠^(β)_n, at most 1 + 8μ^(1/2) λ^♮₁, has Φ₁ a second derivative and needs 𝔓; the others need the quantities of orders
-zero and one, which carry neither the second derivative nor the recovery entry 𝔨_rec, so C_P′ ≤ C_P^v takes the place of
+𝔠^(β)_n, at most 1 + 8μ^(1/2) λ^♮₁, has Φ₁ a second derivative and needs 𝔓; the others need the values and the first
+derivatives, which carry neither the second derivative nor the recovery entry 𝔨_rec, so C_P′ ≤ C_P^v takes the place of
 C_P^v there and in the monomials of type D, whose count 𝔠^(D,7) is the largest part of the count. Of the monomials of
 the third sum with one factor D̂Ψ_K and the other a value, those whose value is of order at most |K| + 1 have Φ₂ = D̂Ψ_K
 with the factor 1 and Φ₁ a value, and the others Φ₂ a value with the factor 𝔷; and the monomials with two values take

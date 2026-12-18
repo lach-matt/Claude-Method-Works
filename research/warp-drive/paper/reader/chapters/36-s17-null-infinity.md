@@ -1399,7 +1399,8 @@ H^(∞,c)_b with c < i − μ, and i − μ > b + 1 ≥ b̃. This gives [[eq:iii
 these parts of type (ii), in 𝔉_D.
 
 *The last step.* If b̃ = w₀, then b + 1 > w₀ (as b + 1 ≥ w₀ and b + 1 ≠ w₀), so Φ, and with it ℳR, is meromorphic on
-{Re λ < b + 1}, which contains {Re λ ≤ w(α)} for D small. Shift the contour instead to {Re λ = w(α)}, which depends on
+{Re λ < w(α)}, as G is holomorphic there and w(α) < b + 1 for D small, and ℳ(r̂^(2−α)a′) has the bounds of
+(M1) up to {Re λ = w(α)}. Shift the contour instead to {Re λ = w(α)}, which depends on
 α: for D small no root lies near it (w₀ ≠ −μ), and the z_j with j < ℓ_zf have Re z_j ≤ w(α) − δ_ℓ,
 δ_ℓ := ℓ_zf − max{j ∈ ℕ₀ : j < ℓ_zf} > 0. With λ = ζ + 2 − α,
 r̂^(α−2)R̃ = (1/(2πi)) ∫_(Re ζ=ℓ_zf) r̂^ζ ℳR(ζ + 2 − α) dζ, an integral over a fixed line of an integrand holomorphic in
@@ -1732,7 +1733,8 @@ x¹ := t − r, the coordinate fields ∂₀, ∂₁ of (x⁰, x¹, ω) as in [[
 is the splitting [[eq:iii-c-1-6]] with the summands in the order (00, 01, 0a, 11, 1a, tr, tf), numbered 1 to 7 in this
 section: the slot coordinates are U₀₀ = U(∂₀, ∂₀), U₀₁, the tangential part U_(0a) of U(∂₀, ·), U₁₁, U_(1a), the
 coordinate t_U := tr̸U/(n − 1) of r²g̸, and the trace-free tangential part. The modified operators of [Hin23a,
-Definition 2.2, (2.4)–(2.5)] are, with c_C = c_Υ = r⁻¹dt near infinity,
+Definition 2.2, (2.4)–(2.5)] are, with c_C = c_Υ = r⁻¹dt near infinity and γ_C, γ_Υ real parameters as there
+(where γ_Υ < 0: in this section they are those of [Hin23a], not those of [[sec:iii-f-1]] and [[eq:iii-c-1-1]]),
 
     δ^*_(η,E_C) := δ^*_η + γ_C(2c_C ⊗_s (·) − η ι_(η⁻¹c_C)(·)),     δ_(η,E_Υ) := δ_η + γ_Υ(2ι_(η⁻¹c_Υ) − c_Υ tr_η).
 
@@ -1745,7 +1747,7 @@ c := dt,
 The b-structure is that of [Hin23a, Section 3]: with the Tangherlini metric g_m of mass m in dimension 4 + 1 (the
 Schwarzschild metric of mass m in dimension 3 + 1) and its tortoise coordinate r*, x⁰ := t + r*, x¹ := t − r*,
 ρ₀ := 1/(r* − t), ρ_I := (r* − t)/r and x_I := ρ_I^(1/2); on Minkowski space r* = r. The conjugated operator of
-[Hin23a, Proposition 3.17] is L := 2ρ_Iρ^(−(2+k))P′ρ^k, ρ := r⁻¹, with P′ the linearisation of the gauge-fixed
+[Hin23a, Definition 3.27] is L := 2ρ_Iρ^(−(2+k))P′ρ^k, ρ := r⁻¹, with P′ the linearisation of the gauge-fixed
 Einstein operator P.
 
 **Proposition {#prop:np-10-64}** (The dimension in [Hin23a, Section 3].) For n = 3 and n = 4:
@@ -1756,7 +1758,7 @@ f := 1 − m/r², the tortoise coordinate r* := r + (√m/2)log((r − √m)/(r 
 
     r* − r = −Σ_(j≥0) m^(j+1)r^(−(2j+1))/(2j + 1) = −m/r − m²/(3r³) − m³/(5r⁵) − …,                       {#eq:s17-rstar}
 
-a series in 1/r without the logarithm of the Schwarzschild coordinate r* = r + 2m log(r − 2m) of [Hin23a, (1.1)].
+a series in 1/r without the logarithm of the Schwarzschild coordinate r* = r + 2m log(r − 2m) of [Hin23a, (3.4)].
 
 (2) On Minkowski space, with ρ₀ = 1/(r − t) and ρ_I = (r − t)/r, ρ₀^(n+1)ρ_I^n|dη| = |(dρ₀/ρ₀)(dρ_I/ρ_I)dg̸| exactly.
 So μ_b := ρ₀^(n+1)ρ_I^n|dg_m| is ρ₀⁴ρ_I³|dg_m| at n = 3 ([Hin23a, proof of Proposition 3.17, p. 16]) and
@@ -1808,7 +1810,8 @@ Notation 3.22]: H^l_b ⊂ L^∞ for l ≥ 3); the least integer above (dim M −
 Lemma 3.33], is 2 at n = 3 and 3 at n = 4.
 
 (7) Let P(g) := Ric(g) − δ^*_(η,E_C)Υ(g; η), Υ(g; η)_m := g_(mq)g^(ab)(Γ(g)^q_(ab) − Γ(η)^q_(ab)), the operator of
-[Hin23a, (3.30)] but for its γ_Υ term, which is linear in g − η and so has no part bilinear in the perturbation. For g
+[Hin23a, Definition 3.27] but for its γ_Υ term, which is linear in g − η and so has no part bilinear in the
+perturbation. For g
 := η + r^(−k)h + r^(−k)f(x¹)U, with h one of the frame components
 h_(ab) = χ(x¹)T_(ab) or h₁₁ = ζ(x¹) and U a frame component of size 1, let L₂(h, u) be the part of 2r^(k+1)P(g) (in
 frame components) bilinear in (h, u), u := f U, in which both derivatives fall on the profiles χ, ζ, f. Then, with T̂
@@ -1819,7 +1822,8 @@ the frame components of T:
 - U = (dx⁰)², h₁₁ = ζ, output 11: L₂ = 4r^(1−k)ζ″f, with no term ζ′f′.
 
 These are the entries A(7, 1) (on ∂₁u) and B(7, 1) (on u), A(4, 7) and B(4, 1) of [Hin23a, Proposition 3.29] in this
-normalisation. At n = 3 they are independent of r, and they are twice the entries printed there, A(7, 1) = 2∂₁h_(ab),
+normalisation. At n = 3 they are independent of r, and they are twice the entries printed there, the B entries
+times ρ₀ (the operator L of [Hin23a] is ρ₀⁻¹ · 2r²P′r⁻¹ at n = 3, with A acting through ρ₀⁻¹∂₁), A(7, 1) = 2∂₁h_(ab),
 B(7, 1) = 2ρ₀⁻¹∂₁²h_(ab), A(4, 7) = −½∂₁h_(ab) and B(4, 1) = 2ρ₀⁻¹∂₁²h₁₁, the entry A(4, 7), which maps the trace-free
 block to the 11-block, being read as acting by contraction, −½∂₁h_(ab)u^(ab) with |T|² = 2. At n = 4 they are the same
 numbers times r^(1−k) = r^(−1/2). Each is linear in h.

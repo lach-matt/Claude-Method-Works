@@ -302,7 +302,7 @@ for ∂^j_σ.
 (d) [[cor:iii-f1-3-4]]: its loss is at least ℓ_tf := max(⌈sup 𝗋 − 𝗋_out⌉, ⌈(s − 1)_+⌉) + max(⌈𝗋_out − inf 𝗋⌉,
 ⌈(−s)_+⌉), for the orders (s, 𝗋) of its proof at each ϵ it takes, with 𝗋_out = β_sctf − 2 − ϵ/2; and ℓ_tf ≥ 1.
 
-(e) [[thm:iii-g1-3-1]] (2), at a spectral parameter ϰ with Re ϰ < ℓ_I: with δ_ι > 0 the small number δ of Step 5 of
+(e) [[thm:iii-g1-3-1]] (2), at a spectral parameter ϰ with Re ϰ < ℓ_I: with δ_ι ∈ (0, ½) the small number δ of Step 5 of
 its proof,
 
     d_ι(ϰ) = 6 + ⌈max(0, Re ϰ − 2 + δ_ι)⌉ + ⌈max(0, Re ϰ − 3/2) + δ_ι⌉ + 2⌈ℓ_I − Re ϰ⌉.                {#eq:ec-iota-loss}
@@ -1036,9 +1036,9 @@ The first group vanishes as one of a_1, a_2, and then also its V_α, is scalar. 
 symbol of i[Op(a_1), Op(a_2)] in the chart α, which is H_(a_1)a_2 by (S5) (entrywise when one symbol is a matrix). So
 t_α has terms of grade at least 2 only: μ := 𝗆_1 + 𝗆_2 − 2, B_G := 2T + 2. Counts for the products: R = 5T + 2,
 B = 4T + 8, J_R = 6T + 3, 2K ≤ 6T + 4, J_C = 7T + 3; remainders at most 23T + 25, 10T + 12, 16T + 12, 31T + 25; main
-K(T, 2T + 2) + (J_C − 1) + 2(J_R − 1) ≤ (15T + 26) + (7T + 2) + (12T + 4) = 34T + 32 [3,431]. For Op(H_(a_1)a_2):
+K(T, 2T + 2) + (J_C − 1) + 2(J_R − 1) ≤ (15T + 26) + (7T + 2) + (12T + 4) = 34T + 32 [3,432]. For Op(H_(a_1)a_2):
 R = 5T + 3, B = 4T + 8, J_R = 7T + 5, counts at most 27T + 33, 11T + 15, 18T + 17 and 29T + 35, each including the
-derivative taken by H. So (d) holds with 34T + 32 [3,431] ≤ M + 1 derivatives.
+derivative taken by H. So (d) holds with 34T + 32 [3,432] ≤ M + 1 derivatives.
 
 *(e).* Write B_i = Op(b_i) + R_i with supp b_i ⊂ K_i and R_i ∈ Ψ̃^(−∞) ([[sec:ii-a1-1-2]]), and expand the expression
 into products. A product containing R_1 or R_2 is a product of at most six operators, R_i of every order and the others
@@ -1049,7 +1049,7 @@ the chart α, and one of a term of s^α(b_2), which vanishes outside K_2, both a
 t_α = 0. So the operator is E of [[eq:fwd-product]], bounded from H^𝗍 to H^(T+N) ⊂ H^(𝗍+N): it has order −N. The counts
 are largest for r = 6 and S = 2T: R = 8T [800], B = 7T + 6 [706], J_R = 9T + 1 [901], 2K ≤ 9T + 2 [902],
 J_C = 14T + 1 [1,401]. By [[eq:fwd-ecount]]: 2J_R + B + 𝔢(10T + 7) = 35T + 16 [3,516]; 16T + 8 [1,608]; 25T + 6
-[2,506]; (J_C + B) + 4(J_C − 1) + 2(J_R − 1) = 95T + 7 [9,507]; J_C + B + 𝔢(19T + 7) + 2(J_R − 1) ≤ 58T + 16 [5,815].
+[2,506]; (J_C + B) + 4(J_C − 1) + 2(J_R − 1) = 95T + 7 [9,507]; J_C + B + 𝔢(19T + 7) + 2(J_R − 1) ≤ 58T + 16 [5,816].
 So (e) holds with 95T + 7 [9,507] derivatives. No auxiliary symbol y and no commutator expansion is needed: the
 operators B_1, B_2 enter only the constants, through their symbols and the sets K_1, K_2.
 
@@ -1106,8 +1106,10 @@ G_(i+1)E_A(I − G_(i+2)), at most four factors, N ≤ s⁺ + N + |m| + 1, at �
 (D5) [[thm:ii-a1-5-4]] at (m, 𝗌, N), with [[prop:ii-a1-5-3]], [[lem:ii-a1-4-1]], [[lem:ii-a1-4-2]], [[lem:ii-a1-2-6]]:
 τ := max(1, s⁺ + N), 𝗌_j ∈ [s⁻ − τ, s⁺], σ_* := max(|s⁻ − τ|, |s⁺|), K′ := ⌈σ_*⌉ + m + 2. Symbols ǎ (order
 𝗌_j − (m − 1)/2), b_ε, e_ε (𝗌_j + δ), b_ε², H_ℓ(ǎ²), φ_0b_ε²φ_0 (2𝗌_j + 2δ), ℓ_f (m), z_ε, λ_+, λ_+z_ε, τ_t,
-localisers, and in the parametrix step q = χ̃ab⁻¹ (−𝗌_j): orders in [−2σ_* − m − 1, 2σ_* + m + 1]. Sobolev orders
-𝗌_j − κ, 𝗌_j − ½ + δ_0, 𝗌_j − m + 1, ±(m − 1)/2, −N, −N − m, −δ, K′, and those of the parametrix iteration from 𝗌_j
+localisers, in the second form of [[prop:ii-a1-5-3]] υ (−1 + δ), q_ε = ǎ²υ (2𝗌_j − m + δ) and q_εℓ (2𝗌_j + δ),
+and in the parametrix step q = χ̃ab⁻¹ (−𝗌_j): orders in [−2σ_* − m − 1, 2σ_* + m + 1]. Sobolev orders
+𝗌_j − κ, 𝗌_j − ½ + δ_0, 𝗌_j − 1 + δ, 𝗌_j − m + 1, ±(m − 1)/2, −N, −N − m, −δ, K′, and those of the parametrix
+iteration from 𝗌_j
 down to −N − σ_* − 1: all in [−σ_* − N − m − 2, K′]. (e): Φ_0L(I − Φ), Φ_0T_t(I − Φ), Φ_0T_tL(I − Φ) and those of the
 parametrix step, at most four factors, N ≤ s⁺ + N + σ_* + m + 2. (f): the expressions (F1)–(F4) of [[lem:fwd-box]],
 at most five factors. With (D4) at (m, 𝗌, N) and (D3) (a) at (−N, m, N). Condition 2σ_* + m + 1 ≤ 100,
@@ -1126,7 +1128,8 @@ these results depends on k, on the auxiliary operators, on the cut-offs or on th
 *Proof.* The lists are read from the proofs cited: for (D4) the steps *One step*, *Localisation* and *Iteration* of
 [[thm:ii-a1-3-1]] with 𝗋 = 0, 𝗋′ = 𝗌 − j/2, δ = ½; for (D5) the steps 0–3 of [[lem:ii-a1-4-1]], the iteration of
 [[lem:ii-a1-4-2]] over 𝗌_j = 𝗌 − τ + jκ with its parametrix step (q := χ̃ab⁻¹, B_0^((j)) of order 𝗌_j + δ in place
-of L), the commutant, commutator and positivity paragraphs of [[prop:ii-a1-5-3]], and *The index* of
+of L), the commutant, commutator and positivity paragraphs of [[prop:ii-a1-5-3]], with its paragraph on the
+second form, and *The index* of
 [[thm:ii-a1-5-4]], whose τ is max(1, s⁺ + N); for (D6)–(D11) the first sentences of their proofs, which take maxima.
 The ranges follow from the orders listed, as 𝗌_j and 𝗌 − j/2 have values in [s⁻ − τ, s⁺], resp.
 [s⁻ − s⁺ − N − 1, s⁺]. In (D2) the case (e) applies by [[sec:ii-a1-1-2]] (proof of [[prop:fwd-calculus]]). ∎
@@ -1225,7 +1228,8 @@ index is the larger of 𝔐(100) plus its increment and the indices of the sites
 [[prop:fwd-calculus]] (index M + 2 = 𝔐(100) for [[prop:ii-a1-2-4]], d_0 = 𝔐(100) for [[lem:ii-a-8-5]]) at orders that
 satisfy (B1)–(B5). The increments, site by site: (D1)–(D4), (D6), (D8)–(D11) have increment 0 (they take maxima);
 (D5) has 2 ([[thm:ii-a1-5-4]], *The index*: the flow box of [[lem:ii-a1-5-2]] has d_0 − 1 derivatives, the commutant
-symbols d_0 − 2, so d_0 − 2 ≥ M′ + 2, that is d_0 ≥ 𝔐(100) + 2); (D7) has 0 beyond (D5); (R) has 1; (Γ) has 4; (Sl),
+symbols, and under the second form of its (B) the symbol g̃ of [[prop:ii-a1-5-3]], d_0 − 2, so d_0 − 2 ≥ M′ + 2,
+that is d_0 ≥ 𝔐(100) + 2); (D7) has 0 beyond (D5); (R) has 1; (Γ) has 4; (Sl),
 through [[prop:ii-e-3-2]], has 2; (Tm), (St) and [[prop:ii-e-5-6]] (b) have 2 (d_0 ≥ d_1 + 2, d_1 = 𝔐(100) being the
 index of (D8)); (G), (I), (B), (Sv), (W), (Sb), (K), (E), (T), (U), (F) have 0. Increments do not add along a chain:
 (D5), (R), (Γ) and (Sl) raise the regularity required of the symbols they quantize, and (Tm), (St) the regularity of the
@@ -2484,10 +2488,10 @@ with ℓ_scf := 3/2 − ε, as [[lem:ec-tf-loss]] takes it: in Step 3.2 of the p
 of the proof of [[lem:iii-i8-3-2]], at level 1 of the proof of [[prop:iii-i11-3-1]], and at levels 2 and 3 there and in
 [[prop:iii-i13-2-1]] and [[prop:iii-j3-4-3]], whose forcings keep the scf-order 5/2 − ε of Step 0
 ([[lem:iii-i11-2-2]]), which allows ℓ_scf := 3/2 − ε there. In each of them ε is a loss that the proof takes small, and
-the bounds on it there give ε < ¼: ε < ½ε_g < ¼ in [[lem:iii-i8-3-2]], 2ε < ε_+ − η_2 in [[sec:iii-i11-1]], and
-5ε ≤ 5ε_1 < ε_+ in [[sec:iii-j2-1]], with ε_+ < δ_♯ < ¼ ([[eq:iii-i9-1-1]]). So β_sctf = 3/2 − ε ∈ (1, 3/2) at every
-application; and an application at another sctf-weight in [1, 3/2), such as the weight 3/2 − 2ε of the level-3
-solution, has ℓ = 1 as well, by the first part of the proof. ∎
+the bounds on it there give ε < ¼: ε < ½ε_Υ < ¼ in [[prop:iii-i6-2-1]], ε < ½ε_g < ¼ in [[lem:iii-i8-3-2]],
+2ε < ε_+ − η_2 in [[sec:iii-i11-1]], and 5ε ≤ 5ε_1 < ε_+ in [[sec:iii-j2-1]], with ε_+ < δ_♯ < ¼ ([[eq:iii-i9-1-1]]).
+So β_sctf = 3/2 − ε ∈ (1, 3/2) at every application; and an application at another sctf-weight in [1, 3/2), such as
+the weight 3/2 − 2ε of the level-3 solution, has ℓ = 1 as well, by the first part of the proof. ∎
 
 #### The order of the background terms {#sec:uc-dbg}
 
@@ -3725,7 +3729,9 @@ and at every b with A = 0, and c_(m,OAOᵀ)(OȦOᵀ) = c_(m,A)(Ȧ) for O ∈ SO(
 rotating b. With the memberships of ω̇_b(0, ·) and ġ^Υ_b(0, ·) read relative to the order 1, index sets that omit 𝔡₀
 serve whatever c_b is ([[thm:is-flat-serves]]).
 
-*Proof.* (b) The translations, boosts and their towers are odd, the rotations, ω̇_b, the time translation and its tower,
+*Proof.* Below, N(A, ·) and Aω̇ refer to the operator A of [[lem:is-typed]], ad_A to the matrix A of b = (m, A),
+and m in (b) to a leading order. (b) The translations, boosts and their towers are odd, the rotations, ω̇_b, the
+time translation and its tower,
 and ġ^Υ_b even ([[lem:iii-i15-1-1]] (P3); ω̄_s1 and ω̆̄¹_s1 are odd, V, ω_s0 and W̄ even, ∂_bg_b is even as φ fixes
 every g_b); each class construction has the parity of its type. By [[lem:is-typed]] with ½(1 ± φ), an odd construction
 meets only roots of odd types, so not 2 + 𝔡₀ (type s0, [[lem:is-roots]] (b)); its exponents congruent to 𝔡₀ do not
@@ -3984,7 +3990,7 @@ there by the bounds of [[lem:is-offsets]] (b) gives in every row a number above 
 of the second table, where y lies in (0.1313982198300303806313, 0.1313982198300303806333) and n⁺ = 394194, which
 gives μ♭_Z with the bounds stated. As μ♭_Z < μ♭, the least excess of Λ over the windows is μ♭_Z, which gives both
 equivalences. *N_Λ.* Each β ∈ ℬ♭ (the 26 rational β < 3, λ_♯ + 1 + 𝔡₀, λ_♯ + 1 + 2𝔡₀, λ_♯ + 1 + δ′₁, λ_♯ + 1 + δ₂
-and 3) contributes ⌊(3 − β)/𝔡₁⌋ + 1 points, as no point lies in [3, 3 + ε_+); the sets of the first 28 and of β = 3
+and 3) contributes ⌊(3 − β)/𝔡₁⌋ + 1 points, as no point lies in (3, 3 + ε_+); the sets of the first 28 and of β = 3
 are pairwise disjoint by [[lem:is-offsets]] (c); the sums without and with λ_♯ + 1 + δ′₁ and λ_♯ + 1 + δ₂ give
 56,436,656 and 59,377,257. Each ι ∈ Z₃ contributes the n⁺ + 1 points ι + q𝔡₁, 0 ≤ q ≤ n⁺, as ε_+ < μ♭_Z; the sum of the
 n⁺ + 1 over Z₃ is 3,623,813,354, and over its 1360 non-real elements 1,227,124,256, whose points are not real and
@@ -5633,7 +5639,7 @@ which exceeds d_1 + 14; so the orders K that [[thm:own-data]] admits are the int
 (ℓ0 − 1, 3) ⊂ (2, 3), k1 + 4 + (4k1 + 35)(k1 + 2)/3 < K*(a, M, k1) < k1 + 4 + (4k1 + 35)(k1 + 3).
 
 (d) At the computational point, with the choices of [[def:uc-choice]] and [[def:cs-choices]], J ≤ 8; so L_P ≤ 39 in the
-class of [[eq:vii-0-1]] and L_P ≤ 44 in the class ℰ_0^½. With D_NM of [[thm:uc-integer]],
+class of [[eq:vii-0-1]] and L_P ≤ 44 in the class ℰ_0^½. In the first class, with D_NM of [[thm:uc-integer]],
 
     K ≤ 22D_NM + 345
       = 3,136,219,596,789,292,205,972,468,737,074,811,160,325 < 3.13622·10³⁹,
@@ -6284,7 +6290,7 @@ the roots of P_l with l ≤ 142 lie in |ι − 1| < 2 ([[lem:tr-c-v]] (a), [[lem
 above 51, or ι_P(l, h) or its conjugate, and Re ι_P ∈ [3, 3 + ε_Υ) would put h in 𝖩 (the case n = 3 of
 [[def:tr-exceptional]] (c)). For the lower bound: ι₁ > 2 + 7·10⁻⁵; the roots of P_1 other than 2 exceed 2 + 3e;
 ι₂(h) − 2 > (40/13)h(1 − 5·10⁴h); the roots of P_l, 3 ≤ l ≤ 122, exceed 2 + 3.1h; for l ≥ 123,
-ι_B > min(2 + x/2, 2 + x − 1/100) ≥ 2 + 7687h, and the other two roots of real part greater than 19/10 have real part
+ι_B > max(2 + x/2, 2 + x − 1/100) ≥ 2 + 7687h, and the other two roots of real part greater than 19/10 have real part
 above 2.1; ι_v(l, h) > 3; and the roots with hκ > 70 have real part at least 3 + ε_Υ ([[lem:tr-c-v]], [[lem:tr-small]],
 [[lem:tr-large]], (R_h)). The least of these bounds is that of ι₂(h), and (40/13)h(1 − 5·10⁴h) increases on (0, 10⁻⁶]
 and exceeds 1.4646·10⁻¹⁰ at h_m. The non-real roots: those of C, of p_(v) and of the P_l with l ≤ 122 concerned are

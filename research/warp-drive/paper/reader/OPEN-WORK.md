@@ -178,6 +178,9 @@ Done on 2026-12-13, once the agents had handed back or been stopped and the runs
 - `pipeline/paused-2026-12-13/` (commit c30274f1): the publication audit and the referee's full re-read as they stood
   when the author paused the session at the weekly usage limit, with their briefs and the stopped agents' transcripts;
   the work resumed from it on 2026-12-18.
+- `pipeline/fullread-2026-12-18/`: the full re-read and its repairs, completed on 2026-12-18. It holds every unit's
+  findings and patch lists, the readers' reviews, the merge script that rewrote `chapters/` and every merge decision;
+  its `README.md` describes it. The optional n notes the readers left without a patch are in their reviews.
 
 ## 5. How to resume
 

@@ -193,7 +193,8 @@ constructions there are local at ∂_♯X and do not see h). For k ∈ ℕ_0, le
 (H1)–(H8). Let α_+ ∈ ℝ, z_0 ∈ {1, −1}, s > ½ + ϑ_ℋ, and let 𝗋, 𝖻 be admissible for z_0, the first with weight α_+.
 Write 𝐨 := (s, 𝗋 + α_+, 𝖻) and 𝐨′ := (s − 1, 𝗋 + α_+ + 1, 𝖻).
 
-(1) (High-energy estimates, I.) For ν ≥ 0 there are C, h_0 > 0 such that for z ∈ z_0 + i[0, ν] and h ∈ (0, h_0),
+(1) (High-energy estimates, I.) For ν ∈ [0, √3] (so that |z| ≤ 2) there are C, h_0 > 0 such that for
+z ∈ z_0 + i[0, ν] and h ∈ (0, h_0),
 
     ‖u‖_(H̄_h^𝐨) ≤ C h⁻² ‖P_(h,z) u‖_(H̄_h^(𝐨′)),
     ‖v‖_(Ḣ_h^(−𝐨′)) ≤ C h⁻² ‖P_(h,z)^(*h) v‖_(Ḣ_h^(−𝐨)),                                                {#eq:i-b-1-6}
@@ -203,9 +204,9 @@ for u ∈ H̄_h^𝐨 with P_(h,z) u ∈ H̄_h^(𝐨′), and v ∈ Ḣ_h^(−�
 (2) (High-energy estimates, II.) For ν′ > 0, [[eq:i-b-1-6]] holds for |z| ∈ [½, 2], Im z ≥ ν′ and h ∈ (0, h_0), for
 every decay order 𝗋 constant near R_out with 𝗋 + α_+ < −½ + S̄ there, and every constant 𝖻.
 
-(3) (Invertibility.) There is C_0 such that P̂(σ) : 𝒳_σ → 𝒴_σ ([[thm:i-a-7-2]]) is invertible for every σ with
-Im σ ≥ 0 and |σ| ≥ C_0, the orders at σ being those of (1) or (2) read at h = |Re σ|⁻¹, resp. h = |σ|⁻¹
-([[sec:i-b-8-4]]).
+(3) (Invertibility.) Fix ν′ ∈ (0, √3/2] in (2). There is C_0 such that P̂(σ) : 𝒳_σ → 𝒴_σ ([[thm:i-a-7-2]]) is
+invertible for every σ with Im σ ≥ 0 and |σ| ≥ C_0, the orders at σ being those of (1) read at h = |Re σ|⁻¹ if
+Im σ < ν′|σ|, and those of (2) read at h = |σ|⁻¹ otherwise ([[sec:i-b-8-4]]).
 
 (4) (Smaller losses; b-regularity.) For z, h_0 as in (1) or (2), k ∈ ℕ_0 and ϵ > 0 there is C with
 
@@ -225,7 +226,8 @@ half of (1), and (1)–(2) follow. Both signs of z_0 are treated together: estim
 rescaled.
 
 **Remark {#rem:i-b-relation}** (Relation to [Hin26c, Theorem 9.16].) The statement differs from [Hin26c, Theorem 9.16] in
-dimension 4 + 1 in three points. The regularity order is constant ([[rem:i-a-1-1]]). The orders are required to be
+dimension 4 + 1 in four points. Part (1) takes ν ≤ √3, so that z stays in the family of [[sec:i-b-1-3]].
+The regularity order is constant ([[rem:i-a-1-1]]). The orders are required to be
 monotone on a neighbourhood of the characteristic set, not on it alone, because the weight log(1/h) multiplies 𝖧𝖻 on
 the whole support of a commutant ([[prop:i-b-4-5]]). And γ_± are the exact thresholds [[eq:i-b-1-4]], with γ_− < 0
 assumed in (H7). The value of γ_− in [Hin26c, (9.80)] divides by 2β_Γ = min_Γ q. For Im σ < 0, which the interpolation
@@ -874,7 +876,9 @@ h^(J/4) ≤ 1.
 The admissibility of [[sec:i-b-1-4]] is used through [[eq:i-b-4-4]]: it requires the monotonicity on a
 *neighbourhood* U_0 of the curves along which we propagate (for 𝗋, a neighbourhood within the face over ∂X), not only
 on the characteristic set. A logarithmic weight log(1/h) multiplies 𝖧𝖻, so a positive value of 𝖧𝖻 off the
-characteristic set but on the support of a commutant could not be absorbed. [[sec:i-b-1-4]] is stated in this form.
+characteristic set but on the support of a commutant could not be absorbed by the commutator alone (one bounded
+by a multiple of the symbol of P can be, through P itself, as in the proof of [[prop:i-a-5-2]]). [[sec:i-b-1-4]]
+is stated in this form.
 
 ### Radial estimates {#sec:i-b-5}
 
@@ -1028,8 +1032,8 @@ same condition. [[lem:i-b-5-1]] gives [[eq:i-b-5-4]] and [[eq:i-b-5-5]]. ∎
 
 #### The incoming radial set {#sec:i-b-5-3}
 
-**Proposition {#prop:i-b-5-3}** (Cf. [[prop:i-a-4-6]].) Let z_0 ∈ {1, −1}, ν_1 > 0 and Z_in := z_0 + i[0, ν_1]. Let
-𝗋, 𝖻 be constant near R_(z_0,in), with 𝗋 > ½(−1 + ϑ_in) there, the fibre inner product chosen as in (O3) of
+**Proposition {#prop:i-b-5-3}** (Cf. [[prop:i-a-4-6]].) Let z_0 ∈ {1, −1}, ν_1 ∈ (0, √3] and Z_in := z_0 + i[0, ν_1].
+Let 𝗋, 𝖻 be constant near R_(z_0,in), with 𝗋 > ½(−1 + ϑ_in) there, the fibre inner product chosen as in (O3) of
 [[def:i-a-admissible]]. Then there are neighbourhoods U_* ⊂ U_0 of R_(z_0,in) at finite frequencies and a compact
 K_E ⊂ Ū_0 ∖ R_(z_0,in) such that [[eq:i-b-5-4]] holds for z ∈ Z_in with 𝐨 = (s, 𝗋, 𝖻), and [[eq:i-b-5-5]] holds with
 𝐨* = (s*, −𝗋 − 1, 𝖻*) for any s* and any 𝖻* constant near R_(z_0,in).
@@ -1207,7 +1211,7 @@ O(h^∞) smoothing terms.
 (b) P_Q := QPQ⁻¹ = P + hX, where X = X(z) := h⁻¹[Q, P]Q⁻¹ ∈ Ψ^(−∞) is microsupported in supp ψ_Γ and holomorphic in z.
 
 (c) Where ψ_Γ = 1, the symbol of h⁻¹ Im P_Q (standard inner product) at z_0 is q p_1^(h_Γ) q⁻¹; at z ∈ z_0 + i[0, ν′]
-the symbols of h⁻¹ Im P_Q and h⁻¹ Im P change by the same scalar and, for P_Q, by O(Im z) more. As conjugation preserves
+the symbols of h⁻¹ Im P_Q and h⁻¹ Im P change by the same scalar up to O(Im z). As conjugation preserves
 eigenvalues, [[eq:i-b-1-4]] is the same for P in h_Γ and for P_Q in the standard inner product.
 
 (d) If B_1, E_1, G_1 ∈ Ψ^0 and ‖B_1w‖ ≤ C(h^(−a)‖G_1𝐏_Q w‖ + h^(−c)‖E_1w‖ + h^M‖w‖_(−M)) for all w, where
@@ -1229,7 +1233,8 @@ principal symbol G_z Id of P commutes with q; P is polynomial in z and Q does no
 B has symbol q*q = b̃, equal to b where ψ_Γ = 1. At z_0, P − B⁻¹P*B = B⁻¹[B, Re P] + i(Im P + B⁻¹(Im P)B); as b
 commutes with G Id, h⁻¹[B, Re P] has symbol −i{b, G} + [b, r] = iH_G b + [b, r], and dividing by 2ih gives
 p_1^(h_Γ) as the symbol of h⁻¹ Im_B P (a scalar part of r drops out of [b, r]). For z ≠ z_0, h⁻¹ Im P changes by
-h⁻¹ Op_h(Im G_z), a scalar, and X(z) − X(z_0) = O(Im z) in Ψ^(−∞).
+h⁻¹ Op_h(Im G_z), a scalar, plus (Im z)(Re_h T − h⁻¹Op_h(τ_1)), which is O(Im z) and of order 0, and
+X(z) − X(z_0) = O(Im z) in Ψ^(−∞).
 
 (d) P_Q Q = QP and P_Q*(Q*)⁻¹ = (Q*)⁻¹P*; take w := Q^♭u and use ‖Q^♭u‖_(−M) ≤ C‖u‖_(−M) and the ellipticity of
 Q^♭. ∎
@@ -1567,7 +1572,7 @@ k(w) := cosh((π/2)(x − a)) cos((π/2)(y − ½))/cos(π/4), x := Re w; k ≥ 
 sides. So u − v − Λk/cosh((π/2)L) ≤ 0 on ∂ℛ (u − v ≤ 0 on the horizontal sides and ≤ Λ on the vertical ones), hence on
 ℛ by the maximum principle. For |x − a| ≤ L/2, k/cosh((π/2)L) ≤ √2 cosh((π/4)L)/cosh((π/2)L) ≤ 2√2 e^(−πL/4). ∎
 
-**Proposition {#prop:i-b-6-7}** (Cf. [Hin26c, Lemma 9.33].) Let γ_− < β < γ_+ < β′. There is h_0 such that for
+**Proposition {#prop:i-b-6-7}** (Cf. [Hin26c, Lemma 9.33].) Let γ_− < β < β′ with β′ > γ_+. There is h_0 such that for
 z ∈ z_0 + i[hβ, hβ′] and h < h_0, P′_(h,z) : H_h^((2,0,0)) → L² is invertible, and
 
     ‖(P′_(h,z))⁻¹‖_(L²→L²) ≤ C h^(−1−(β′−Im(z/h))/(β′−β)).                                              {#eq:i-b-6-11}
@@ -1639,8 +1644,9 @@ v := (P′)⁻¹f_u − (P′ − iz_0Q̃)⁻¹f_u satisfies P′v = −iz_0Q̃(
 
 Summing (i) and (ii) gives [[eq:i-b-6-12]]. ∎
 
-**Lemma {#lem:i-b-6-9}** (Direction of propagation.) Let 𝐏″ be P′ − iz_0Q̃ (or its adjoint, with forward replaced by
-backward) with ‖(𝐏″)⁻¹‖ ≤ Ch⁻¹. Let X ∈ Ψ^0 be microsupported in a compact K_X ⊂ T*X̃°, and let ϖ ∉ K_X not lie in the
+**Lemma {#lem:i-b-6-9}** (Direction of propagation.) Let 𝐏″ be P′ − iz_0Q̃ or its adjoint, V being the field
+of [[sec:i-b-6-1]] for 𝐏″ (the past field for the adjoint), with ‖(𝐏″)⁻¹‖ ≤ Ch⁻¹. Let X ∈ Ψ^0 be microsupported
+in a compact K_X ⊂ T*X̃°, and let ϖ ∉ K_X not lie in the
 closure of the forward V-flowout of K_X ∩ Σ_(z_0) inside Γ(ε_Γ). Then there is B_ϖ elliptic at ϖ with
 ‖B_ϖ(𝐏″)⁻¹Xf‖ ≤ C_Mh^M‖f‖_(−M𝟏).
 
@@ -1787,7 +1793,7 @@ P_(h,z)u ∈ H̄_h^(𝐨′), with δ := δ_Γ(Im(z/h) − ϵ),
 
     ‖u‖_(H̄_h^𝐨) ≤ C h^(−1−δ) ‖P_(h,z) u‖_(H̄_h^(𝐨′)).                                                  {#eq:i-b-8-1}
 
-(b) For ν ≥ ν_1, [[eq:i-b-8-1]] holds for z ∈ z_0 + i[ν_1, ν] with δ = 0.
+(b) For ν ∈ [ν_1, √3], [[eq:i-b-8-1]] holds for z ∈ z_0 + i[ν_1, ν] with δ = 0.
 
 (c) In the setting of [[thm:i-b-1-3]] (2), [[eq:i-b-8-1]] holds with δ = 0.
 
@@ -1868,7 +1874,8 @@ and in (2) the loss is h⁻¹. ∎
 
 #### Invertibility {#sec:i-b-8-4}
 
-*Proof of [[thm:i-b-1-3]] (3).* Let σ with Im σ ≥ 0 and |σ| ≥ C_0. If Im σ ≥ ν′|σ|, put h := |σ|⁻¹ and z := hσ,
+*Proof of [[thm:i-b-1-3]] (3).* As ν′ ≤ √3/2, √(1 − ν′²) ≥ ½. Let σ with Im σ ≥ 0 and |σ| ≥ C_0.
+If Im σ ≥ ν′|σ|, put h := |σ|⁻¹ and z := hσ,
 so |z| = 1 and Im z ≥ ν′ (part (2)). Otherwise |Re σ| ≥ |σ|√(1 − ν′²) and Im σ < ν′|σ| ≤ 2ν′|Re σ|; put
 h := |Re σ|⁻¹, z := hσ ∈ z_0 + i[0, 2ν′] with z_0 = sgn Re σ (part (1) with ν := 2ν′). In both cases h < h_0 for C_0
 large. At this fixed h, H_h^𝐨 is the space H^(s,(𝗋+α_+)_h) of [[ch:s01]] with 𝗋_h(x, ξ) := 𝗋(x, hξ), up to an
@@ -1953,8 +1960,8 @@ thresholds, c_0 in [[prop:i-b-4-5]], ν_min, β_Γ, c_Γ and the thresholds γ_�
 in the chains of [[sec:i-b-8]], and the constants of [[prop:i-b-7-1]]. Each depends continuously on b, by (H5)–(H8),
 and the constructions (flow boxes by [[lem:i-b-4-3]] with b among the parameters; the commutants; the absorbing
 operator of [[sec:i-b-6-5]], with Γ(δ) defined through φ_(u/s), which depend continuously on b) can be made with b in a
-neighbourhood of each b_0; by compactness of ℬ, finitely many suffice. The two arguments by contradiction
-([[prop:i-b-6-4]] and the absorption in part (a) of the proof of [[prop:i-b-6-7]]) are run with sequences
+neighbourhood of each b_0; by compactness of ℬ, finitely many suffice. The argument by contradiction
+of [[prop:i-b-6-4]], on which part (a) of the proof of [[prop:i-b-6-7]] rests, is run with sequences
 (h_j, z_j, b_j), b_j → b_∞ after passing to a subsequence, every operator of the argument (the B, E, G, the
 quantisations Φ, N_u, J_u of Step 1 of the proof of [[prop:i-b-6-4]], and the cut-offs) being built from the data of
 b_j, which converge in C^∞ to those of b_∞ by (H5)–(H8). So [[eq:i-b-6-8]] holds with remainders O(h) uniformly in j,

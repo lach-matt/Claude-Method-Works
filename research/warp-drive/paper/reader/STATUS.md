@@ -1,5 +1,26 @@
 # Chapter status (coordinator's record; not part of the paper)
 
+**Full re-read and repairs applied (2026-12-18, 11:03 UTC).** Before the edition went on the author's site it was read
+again in full: the publication audits of the front matter and the references, and the referee's re-read in 67 units
+(RR01–RR67) with 32 second readers. Every repair went through a writer and an independent reader, and through a
+confirming reader wherever the reader changed it. The repairs that needed new argument:
+- RR12-M1 (Chapter 18, the sign of b₊ on a neighbourhood);
+- RR45-M1 (Chapter 51, lem:class-leaf-states at axis points);
+- N-S04-M1 (Chapter 14, the neighbourhood sign for (B), and its uses);
+- RR49-M1 and RW49-m2 (Chapter 53, thm:loc-t5, the statement kept);
+- N-S06 (Chapter 16, Step 6 below t_* = 1, inherited from [Hin26c]);
+- F-R2O-46 (Chapter 38, step (ii) of thm:iv3-2-1).
+
+Chapter 49's count stands at d = 20,180. The record is pipeline/fullread-2026-12-18/: its README.md, STATUS.tsv (every
+hand-back), REPAIRS.tsv, FLAGS.tsv and merge/DECISIONS.tsv (every merge decision). The merge, merge/run.sh:
+- 81 lists and 478 patches, 0 conflicts, 2 ids skipped by decision;
+- written to chapters/, changing 57 of the 62 files (1,347 lines in, 827 out);
+- assemble.py: 0 problems, 5,511 labels; lint.py --chapters and --paper: 0 hits; PAPER.md md5 96a1e9c6;
+- the PDF rendered at 2,461 A4 pages with no element over the measure
+  (pdf/FIVE-DIMENSIONAL-VAIDYA-READERS-EDITION.pdf, md5 882a35b2).
+
+The optional n notes the readers left without a patch are in their reviews (R-NS06, C-RWM2, C-NS04, R-RWM2).
+
 **Concluded (2026-12-13, 07:39 UTC).** The author concluded the edition at its merged text (notes/DECISIONS.md, the
 entry of that date): the commission is met and the warp work needs nothing beyond it (notes/reports/WARP-553.md). The
 edition is the chapters and appendices A and B as merged; Appendix C (proofs/P-APPC2.md), the beyond-the-seed theorem

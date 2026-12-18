@@ -12,31 +12,34 @@ smallness is needed even for local existence. We prove a five-dimensional counte
 metrics with a T² isometry and both reflections, the Einstein equations reduce exactly to 2+1 gravity coupled to two
 free waves with the flat, positive-definite target (3/2) dψ² + 2 dω². The background is five-dimensional Vaidya, a black
 hole of mass μ0 grown by an ingoing shell, on a domain from before the shell reaches the hole to the surface, inside or
-on the horizon, where the curvature reaches a fixed scale l5. For every amplitude A > 0 and every smooth compactly
-supported envelope env, with no smallness of either, we construct T²-symmetric vacuum metrics g_λ on that domain, of
-wavelength λ ≤ λ0, with |g_λ − g0| ≤ Cλ, ∂g_λ bounded and ∂g_λ → ∂g0 weakly but not strongly, where g0 is Vaidya with
-dμ/dv = (2/9) A² env², the null dust of Isaacson's flux. The proof uses the wave-map gauge relative to the limit, an
-approximate solution of every order whose powers of λ beat every nonlinear term, a phase-shift identity for the one
-large coefficient of the linear problem, and the constraints solved outward in r as a parabolic–hyperbolic system. When
-μ0 > √72 l5², the outgoing expansion of the round spheres has one zero on each column crossing the horizon, converging
-to it at O(λ), and after the shell every sphere's mass is the limit's to O(λ²). Solutions with the same properties are
-also constructed from the waves' free data at past null infinity, where they obey the five-dimensional Bondi mass law:
-their Bondi mass is μ(v) + O(λ) during the shell and the limit's final mass μ_end plus (2/9) λ² A² ∫ env'² + O(λ³)
-after it. Outside the black hole, the development of a continuation of the data of g_λ beyond a ball settles in the
-class to Schwarzschild–Tangherlini, and the developments of perturbations without symmetry that are small in Hintz's
-data class settle to slowly rotating Myers–Perry black holes; the proof carries Hintz's proof of the nonlinear stability
-of Kerr into five dimensions in full, with linear stability in the gauge of the nonlinear problem as its linearisation.
-Further, the development of the continued data also reaches inside the black hole after the shell, up to the curvature
-boundary; the development of g_λ's own data settles without gluing, in a class wider by half-integer orders; the
-construction extends to two crossing null dusts and to restricted massless Vlasov limits; the constants are stated as
-far as they are explicit, among them an upper bound for λ0 at a numerical point; for the loss d with which the settling
-proof applies the Nash–Moser theorem, a lower bound at every point of the set on which settling is proved at which the
-damping parameter is at least 10⁶, which grows like the inverse square of the gauge parameter and like the square of the
-damping parameter, so that d is unbounded on that set, and, at a parameter point not shown to lie in it, for one
+on the horizon, where the curvature reaches a fixed scale l5. For every amplitude A > 0 and every nonzero smooth
+compactly supported envelope env, with no smallness of either, we construct T²-symmetric vacuum metrics g_λ on that
+domain, of wavelength λ ≤ λ0, with |g_λ − g0| ≤ Cλ, ∂g_λ bounded and ∂g_λ → ∂g0 weakly but not strongly, where g0 is
+Vaidya with dμ/dv = (2/9) A² env², the null dust of Isaacson's flux. The proof uses the wave-map gauge relative to the
+limit, an approximate solution of every order whose powers of λ beat every nonlinear term, a phase-shift identity for
+the one large coefficient of the linear problem, and the constraints solved outward in r as a parabolic–hyperbolic
+system. When μ0 > √72 l5², the outgoing expansion of the round spheres has one zero on each column crossing the horizon
+by a fixed margin, converging to the horizon at O(λ). Before and after the shell every sphere's mass is the limit's to
+O(λ²). Solutions with the same properties are also constructed from the waves' free data at past null infinity, where
+they obey the five-dimensional Bondi mass law: their Bondi mass is μ(v) + O(λ) during the shell and the limit's final
+mass μ_end plus (2/9) λ² A² ∫ env'² + O(λ³) after it. Outside the black hole, the development of a continuation of the
+data of g_λ beyond a ball settles in the class to Schwarzschild–Tangherlini, and the developments of perturbations
+without symmetry that are small in Hintz's data class settle to slowly rotating Myers–Perry black holes; the proof
+carries Hintz's proof of the nonlinear stability of Kerr into five dimensions in full, with linear stability in the
+gauge of the nonlinear problem as its linearisation. Further, the development of the continued data also reaches inside
+the black hole after the shell, up to the curvature boundary; for the solutions constructed from past null infinity, the
+development of their own data settles without gluing, in a class wider by half-integer orders; the construction extends
+to two crossing null dusts and to restricted massless Vlasov limits; the constants are stated as far as they are
+explicit, among them an upper bound for λ0 at a numerical point, and the loss d with which the settling proof applies
+the Nash–Moser theorem is bounded below at every point of the set on which settling is proved at which the damping
+parameter is at least 10⁶, by a bound that grows like the inverse square of the gauge parameter and like the square of
+the damping parameter, so that d is unbounded on that set, while at a parameter point not shown to lie in it, for one
 admissible choice of the index sets, weights, orders and inner products, 1.403 × 10²⁰ < d < 1.42556 × 10³⁸; at equality,
-μ0 = √72 l5², timelike
-curves of g_λ cross the boundary in a layer whose width tends to zero with λ; and at the physical wavelength 10 l5
-there is no separation of scales, existence holding where the solution is the seed and on a strip beyond it.
+μ0 = √72 l5², timelike curves of g_λ cross the boundary in a layer whose width tends to zero with λ; and at the
+prescribed wavelength 10 l5, at two seed masses with one amplitude and one envelope, which is C³ and not C⁴, there is no
+separation of scales, and the problem posed on two null cones has a solution where the solution is the seed and, when
+the ingoing cone ends before an explicit areal radius inside the horizon, on a strip beyond the seed whose width is not
+estimated.
 
 # Part I. Introduction and statements
 
@@ -93,19 +96,20 @@ the same properties are also constructed from the waves' free data at past null 
 and at past null infinity they obey the five-dimensional Bondi mass law with the prescribed radiation field
 (Theorem 3.8).
 
-Beyond that domain, and outside the black hole, we prove that in the class the development of a continuation of their
-data beyond a ball about the hole settles at late times to five-dimensional Tangherlini of a nearby mass, and that the
-developments of their perturbations without symmetry that are small in Hintz's data class settle to slowly rotating
-Myers–Perry black holes (Theorem 3.9). The route is Hintz's proof of the nonlinear stability of Kerr [Hin26],
-carried into five dimensions: every input that depends on the dimension is established at Tangherlini, the class removes
-his boosts, rotations and their gauge modifications, and without it they are restored, with the inputs at every nearby
-Myers–Perry parameter proved by perturbation from Tangherlini, in the manner of [HHV21], and the charges by which the
-gluing at large radius matches the Myers–Perry family determined. The proof is written out in full in spacetime
-dimension n + 1 = 5: his stability paper, the parts of his companion papers [Hin26a, Hin26c, Hin23a] that the route
-uses, and the gluing of [CD03], part by part, from statements of those papers that hold in every dimension. We also
-prove that the development of g_λ's own data settles, with no gluing, in a class wider by half-integer orders, and the
-linear solution's settling in a Regge–Wheeler-type gauge and in harmonic gauge; and we prove the two-dust and
-restricted-Vlasov counterparts, state the constants, and state the scope.
+Beyond that domain, and outside the black hole, we prove that in the class the development of a continuation of the data
+of the solutions of Theorem 3.1 beyond a ball about the hole settles at late times to five-dimensional Tangherlini of a
+nearby mass, and that the developments of their perturbations without symmetry that are small in Hintz's data class
+settle to slowly rotating Myers–Perry black holes (Theorem 3.9). The route is Hintz's proof of the nonlinear
+stability of Kerr [Hin26], carried into five dimensions: every input that depends on the dimension is established at
+Tangherlini, the class removes his boosts, rotations and their gauge modifications, and without it they are restored,
+with the inputs at every nearby Myers–Perry parameter proved by perturbation from Tangherlini, in the manner of [HHV21],
+and the charges by which the gluing at large radius matches the Myers–Perry family determined. The proof is written out
+in full in spacetime dimension n + 1 = 5: his stability paper, the parts of his companion papers [Hin26a, Hin26c,
+Hin23a] that the route uses, and the gluing of [CD03], part by part, from statements of those papers that hold in every
+dimension. We also prove that, for the solutions constructed from past null infinity, the development of their own data
+settles, with no gluing, in a class wider by half-integer orders, and the linear solution's settling in a
+Regge–Wheeler-type gauge and in harmonic gauge; and we prove the two-dust and restricted-Vlasov counterparts, state the
+constants, and state the scope.
 
 The two theorems share their architecture. Both reduce the vacuum equations in the symmetry class to 2+1 gravity
 coupled to free waves with a flat, positive-definite target (Proposition 2.3; [HL18] (1.3)); both build an
@@ -140,7 +144,7 @@ Point by point; HL is [HL18], T is [Tou23a], LR is [LR20], and "here" is this pa
   waves on the target (3/2) dψ² + 2 dω² (Proposition 2.3), identified, and not used in the proof.
 - *Gauge.* HL: elliptic (maximal slices, conformally flat). T: generalised wave. LR: double null. Here: the wave-map
   gauge relative to the limit g0.
-- *Background.* HL: small, near Minkowski (the smallness condition of Theorem 4.2). T: small, his (2.9), with an
+- *Background.* HL: small, near Minkowski (the smallness condition of their Theorem 4.2). T: small, his (2.9), with an
   asymptotically planar phase, his (2.10). LR: large and angularly regular, on a double null domain short in one null
   direction (u̲* ≤ ε, ε depending on the bound C of the data, their Theorem 1.9). Here: five-dimensional Vaidya with
   a black hole; no smallness of μ0, A or env.
@@ -196,8 +200,13 @@ lie in it, d > 1.403 × 10²⁰ at every admissible choice of the weights (Theor
 index sets as the proofs construct them (Corollary 49.85), while d < 1.42556 × 10³⁸ at one admissible choice of the
 index sets, weights, orders and inner products (Theorem 49.67). A
 high-frequency theorem, whose expansion parameter is the wavelength over the curvature length, does not apply at a
-prescribed wavelength of 10 l5; there existence holds where the solution is the seed and on a strip beyond it whose
-width is not estimated (Theorem 57.18). Chapter 58 collects these statements.
+prescribed wavelength of 10 l5. There, at two seeds with one amplitude and one envelope, which is C³ and not C⁴
+(Definition 57.1), and with the problem posed on two null cones, existence holds where the solution is the seed and,
+when the ingoing data cone ends at u* < u₀, before an explicit areal radius inside the horizon (Definition 57.17,
+Lemma 57.16 (a)), on a strip beyond the seed whose width is not estimated (Theorem 57.18); for an ingoing data
+cone that ends outside the seed's horizon, u* < −1, existence on a whole region of a solution close to an explicit
+background is reduced to explicit inequalities on the background, its residual and the data, and these are established
+for no background at 10 l5 (Theorem 57.147, Remark 57.106). Chapter 58 collects these statements.
 
 ### 1.7 Organisation of the paper
 
@@ -878,18 +887,19 @@ C, depending on (l5, μ0, A, env, T, τ0, K) and the inner radius a of Ω, and n
    of g_λ on Σ_τ0 and |g − g0| ≤ ε1 on Ω, ε1 the number fixed in Section 2.5.
 6. *The spheres' horizon.* If μ0 > √72 l5² and λ ≤ λ_H (Proposition 3.4), the outgoing expansion of the spheres
    {v, r = const} has at most one zero on each column (v and the angles fixed), exactly one within C λ of √μ(v) on the
-   columns that reach across it, the spheres with r ≤ √μ(v) − C λ being trapped and those with r ≥ √μ(v) + C λ
-   untrapped: no inner zero, and the zero converges to √μ at O(λ) (Proposition 3.4).
+   columns with √μ(v) ≤ v − τ0 − δ1, δ1 > 0 as in Proposition 3.4, the spheres with r ≤ √μ(v) − C λ being
+   trapped and those with r ≥ √μ(v) + C λ untrapped: no inner zero, and the zero converges to √μ at O(λ)
+   (Proposition 3.4).
 7. *Mean mass.* For every sphere S_(v,r) in D_T ∩ {τ ≥ τ0}, its Hawking mass satisfies |M[S](g_λ) − μ(v)| ≤ C λ²
    before and after the shell (v ≤ v_start or v ≥ v_end), and ≤ C λ within it (Proposition 3.5).
 
 The construction fixes some constants explicitly: the order of the energy is k = 6, the approximant used has N = K + 3
-stages, λ ≤ λ_Ω := min(1, δ0)/10 with δ0 = q0 − a as in Section 2.3 (a condition the construction imposes, not a
-bound below which the theorem holds: that is λ0), and the data are solved in H^s(S³) with s > 3/2 + 4 (Chapter 7). λ0
-and C are not evaluated; Proposition 56.8 bounds λ0 above at a numerical point. Every constant of the approximant's own
-estimates is independent of λ, because its profiles are (Theorem 4.11). The waves are high-frequency on all of
-D_T once λ < l5/10: on D_T, x_K = l5² √𝒦 ≤ 1, so the curvature length 𝒦^(−1/4) is at least l5, and λ 𝒦^(1/4) ≤
-λ/l5 < 1/10.
+stages, λ ≤ λ_Ω := min(1, δ0)/10 ((5.1)) with δ0 = q0 − a as in Section 2.3 (a condition the construction
+imposes, not a bound below which the theorem holds: that is λ0), and the data are solved in H^s(S³) with s > 3/2 + 6, by
+a contraction at the index s − 2 (Chapter 7). λ0 and C are not evaluated; Proposition 56.8 bounds λ0 above at a
+numerical point. Every constant of the approximant's own estimates is independent of λ, because its profiles are
+(Theorem 4.11). The waves are high-frequency on all of D_T once λ < l5/10: on D_T, x_K = l5² √𝒦 ≤ 1, so the
+curvature length 𝒦^(−1/4) is at least l5, and λ 𝒦^(1/4) ≤ λ/l5 < 1/10.
 
 **Remark 3.2** (the regularity of the envelope). The hypothesis env ∈ C_c^∞ is used as it
 stands: Definition 4.3 asks every profile to be bounded with all its derivatives, and g_λ and the profiles are
@@ -1187,12 +1197,12 @@ The remaining chapters prove the following; each is stated in full where it is p
   (Proposition 43.2). Glued to g_λ, taken just before Σ^IVP, along the part of Σ^IVP between r_♭ and R, where the two
   induce the same data, it forms one smooth vacuum spacetime, for λ small; and the two developments of those data have a
   maximal common globally hyperbolic development that contains a neighbourhood of that part, how far it reaches being
-  left open (Lemma 43.5). The development of g_λ's own data settles, with no gluing, in a data class
-  wider than (ii)'s by half-integer orders, for every λ below a threshold and with no exceptional set
-  (Theorem 44.1).
+  left open (Lemma 43.5). For the solutions g_λ of Theorem 3.7, the development of
+  their own data settles, with no gluing, in a data class wider than (ii)'s by half-integer orders, for every λ below a
+  threshold and with no exceptional set (Theorem 44.1).
 - *The linear solution in two gauges.* In a Regge–Wheeler-type gauge the gauge vector is explicit, and the
-  perturbation settles to the change of mass on each region r ≤ R, the horizon included, at the linear rate with two
-  derivatives lost (Theorem 45.7). In the harmonic gauge a representative exists on the whole domain, induces
+  perturbation settles to the change of mass on each region r_♭ < r ≤ R′, the horizon included, at the linear rate with
+  two derivatives lost (Theorem 45.7). In the harmonic gauge a representative exists on the whole domain, induces
   the given data and settles on each region r_♭ < r ≤ R′, the horizon included, to ṁK* + cℒ_(W*)g: the gauge-fixed
   change of mass ṁK*, ṁ being the mass change of the perturbation, plus a multiple of the pure-gauge solution
   ℒ_(W*)g of an explicit stationary one-form W*. The rate is t*^(−min(p_0,3/2)+ε) for every ε > 0, where
@@ -1206,12 +1216,12 @@ The remaining chapters prove the following; each is stated in full where it is p
   that grow like z⁻² and γ_C² (Theorem 49.38); at a parameter point that is not shown to lie in the proved set,
   explicit lower bounds (Theorem 49.32) and explicit upper bounds for d and N_NM at one admissible choice of the index
   sets, weights, orders and inner products (Theorem 49.67), and at the other damping parameters h = 1/γ_C ∈ (0,
-  10⁻⁶) with the same gauge parameters, for the index sets as the proofs construct them, lower bounds that are unbounded
-  near some γ_C ∈ (10⁶, 2 × 10⁶), and, for γ_C ≤ 2.1 × 10¹⁰ outside a set of h of total length below 1.7 × 10⁻¹¹, upper
-  bounds under a condition decided only at γ_C = 10⁶ (Theorem 49.134, Proposition 49.148), and the same for the
-  smaller index sets of that choice (Theorem 49.152, Proposition 49.153); through the lower
-  bounds, upper bounds for δ and for the
-  modulus of the initial family at 2δ (and λ1 < δ); explicit resolvent bounds on five-dimensional Tangherlini
+  10⁻⁶) with the same gauge parameters at which the parameter point is admissible, which is not decided at any of them,
+  for the index sets as the proofs construct them, lower bounds that are unbounded near some γ_C ∈ (10⁶, 2 × 10⁶), and,
+  for γ_C ≤ 2.1 × 10¹⁰ outside a set of h of total length below 1.7 × 10⁻¹¹, upper bounds under a condition decided only
+  at γ_C = 10⁶ (Theorem 49.134, Proposition 49.148), and the same for the smaller index sets of that choice
+  (Theorem 49.152, Proposition 49.153); through the lower bounds, upper bounds for δ and for the modulus of the
+  initial family at 2δ (and λ1 < δ); explicit resolvent bounds on five-dimensional Tangherlini
   (Chapter 48); and where explicit evaluation of λ1 and δ stops (Chapter 49).
 - *More families.* Two crossing radial null dusts, one ingoing and one outgoing, with the background, the
   approximant, the uniform estimate and the data (Theorem 50.2); Cauchy stability of the class
@@ -1244,9 +1254,15 @@ The remaining chapters prove the following; each is stated in full where it is p
   the layer the character of the boundary is decided column by column for envelopes with the edge hypotheses of
   Definition 55.1, among them env_C (Theorem 55.22, Corollary 55.29).
 - *Physical wavelengths.* An upper bound for λ0 at a numerical point, and an approximate value, which is not proved, of
-  the first stage's mean correction there (Proposition 56.8, Remark 56.9); at the prescribed wavelength 10 l5
-  there is no separation of scales, and existence holds where the solution is the seed and on a strip beyond it whose
-  width is not estimated (Theorem 57.18).
+  the first stage's mean correction there (Proposition 56.8, Remark 56.9); at the prescribed wavelength 10 l5, at
+  two seeds with one amplitude and one envelope, which is C³ and not C⁴ (Definition 57.1), there is no separation of
+  scales, and, the problem being posed on two null cones, existence holds where the solution is the seed and, when the
+  ingoing data cone ends at u* < u₀, before an explicit areal radius inside the horizon (Definition 57.17,
+  Lemma 57.16 (a)), on a strip beyond the seed whose width is not estimated (Theorem 57.18); for an ingoing data
+  cone that ends outside the seed's horizon, u* < −1, and data close to an explicit background, existence on a whole
+  region is reduced to explicit inequalities on the background, its residual and the data (Theorem 57.147,
+  Theorem 57.157, and with sharper constants Theorem 57.339, Theorem 57.340), and these are established for
+  no background at 10 l5 (Remark 57.106).
 
 Chapter 58 collects what is claimed and what is not.
 
@@ -1766,7 +1782,7 @@ order i, and the chain rule for profiles are those of Section 2.5 ((2.10)); and 
 are those fixed in Section 2.5, after Lemma 2.8. All constants below depend on Ω, through a, b(τ0) and
 δ0, and not on λ, and throughout
 
-    0 < λ ≤ λ1 := min(1, δ0)/10.    (5.1)
+    0 < λ ≤ λ_Ω := min(1, δ0)/10.    (5.1)
 
 The outer radius is b(τ) = V + 1 − τ + (τ_end − τ), so b' = −2, and b(τ) − a ≥ 1 + δ0 and b(τ) ≤ b(τ0) on [τ0, τ_end]
 (Lemma 2.6 (f)).
@@ -1819,7 +1835,7 @@ and fix ρ ∈ C_c^∞(B_1) with ρ ≥ 0 and ∫ ρ = 1. The mollifier is
 t (Φ(x) − λ z − x) lies in A(τ), the segment from x to Φ(x) − λz has length at most 3λ, and Φ(x) − λz lies at distance
 at least λ from the boundary of A(τ) near either sphere. The map Φ is a diffeomorphism of A(τ) onto its image, DΦ = I +
 λ E with E bounded with all its derivatives, and the eigenvalues of DΦ lie in [3/10, 1] (radially) and in [2/5, 1 +
-2λ1/a] (angularly). For t ∈ [0, 1] the map x ↦ x + t (Φ(x) − λz − x) has Jacobian eigenvalues at least 3/10 radially
+2λ_Ω/a] (angularly). For t ∈ [0, 1] the map x ↦ x + t (Φ(x) − λz − x) has Jacobian eigenvalues at least 3/10 radially
 and 2/5 angularly.
 
 *Proof.* The length of the segment is |2λ σ x̂ − λ z| ≤ 2λ + λ = 3λ. Near the inner sphere, where |x| − a ≤ (b − a)/3,
@@ -1835,9 +1851,9 @@ distance to the boundary is at least (b − a)/3 ≥ 1/3 > 3λ, which exceeds th
 the segment lies in A(τ).
 
 The map Φ is radial, r ↦ r + 2λ σ0((r − a)/(b − a)), so DΦ has the radial eigenvalue 1 + 2λ σ0'/(b − a) and three
-angular eigenvalues 1 + 2λσ/r. Since λ/(b − a) ≤ λ1/(1 + δ0) ≤ 1/20 and σ0' ∈ [−7, 0] (Lemma 5.2), the radial one
+angular eigenvalues 1 + 2λσ/r. Since λ/(b − a) ≤ λ_Ω/(1 + δ0) ≤ 1/20 and σ0' ∈ [−7, 0] (Lemma 5.2), the radial one
 lies in [1 − 14/20, 1] = [3/10, 1]. Since σ < 0 only where r − a > (b − a)/3 ≥ 1/3, so r > 1/3, and |σ| ≤ 1, the angular
-ones are at least 1 − 2λ1/(1/3) ≥ 1 − 3/5 = 2/5, and at most 1 + 2λ1/a. A radial map whose radial and angular
+ones are at least 1 − 2λ_Ω/(1/3) ≥ 1 − 3/5 = 2/5, and at most 1 + 2λ_Ω/a. A radial map whose radial and angular
 eigenvalues are positive is a diffeomorphism onto its image, and DΦ − I = λ E with E built from σ0' , σ, r⁻¹ and their
 derivatives, bounded with all derivatives. For the last claim, the Jacobian of x ↦ x + t (Φ(x) − λz − x) is (1 − t) I +
 t DΦ, with the eigenvalues 1 + t (e − 1), e those of DΦ, which lie between 1 and e. ∎
@@ -1947,7 +1963,7 @@ entering only through the first term. The domain Ω of (2.8), its slices Σ_τ =
 (∂_a v) [∂_θ f] + [∂_a f] are those of Section 2.5. The number ε1, with 0 < ε1 < min(s0, μ0/a² − 1), is the one
 fixed in Section 2.5, after Lemma 2.8: every g̃ with |g̃ − g0| ≤ ε1 on Ω is Lorentzian with |g̃⁻¹| ≤
 (s0 − ε1)⁻¹ (Lemma 2.8) and satisfies the conclusions of Lemma 2.6 (e) (Lemma 2.7). All
-constants below depend on Ω and not on λ, and 0 < λ ≤ λ1
+constants below depend on Ω and not on λ, and 0 < λ ≤ λ_Ω
 := min(1, δ0)/10 ((5.1)). The inequalities on the slices used below are the Sobolev and product bounds of
 Lemma 5.1, the compactly supported mollifier 𝒫 adapted to the annuli with its properties (M1)–(M6)
 (Lemma 5.4), the energy inequality (5.10) of Lemma 5.5 for −(1/2) g̃^(ab) ∂_a ∂_b u = f with |g̃ −
@@ -2442,7 +2458,7 @@ second derivative of g. Its second-order part is (1/2)(∂_ρ ∂_n D^ρ + g_(n�
     (J, ρ) = (2(−div κ + d tr κ), R − |κ|² + (tr κ)²)    (7.2)
 
 of [CD03, (2.1), p. 4], with R the scalar curvature of γ; these are the constraint equations in every space dimension.
-By the Gauss and Codazzi equations, (J, ρ) equals 2 G(n, ·), G := Gt(Ric): ρ is its n-component and J its tangential
+By the Gauss and Codazzi equations, (J, ρ) equals 2 Ein(n, ·), Ein := Gt(Ric): ρ is its n-component and J its tangential
 components, up to the sign convention of κ. If D = 0 on the slice, its tangential derivatives vanish there, so ∂D = −n♭
 ⊗ Z there, with n♭ := g(n, ·) and Z := ∂_n D (indeed n♭(n) = −1, so ∂_n D = Z). At D = 0, ∇̂D = ∂D, so
 
@@ -2450,7 +2466,7 @@ components, up to the sign convention of κ. If D = 0 on the slice, its tangenti
 
 and Gt(S(D))(n, ·) = −(1/2)(n♭(n) Z♭ + g(Z, n) n♭) + (1/2) g(n, Z) n♭ = (1/2) Z♭. Hence on a slice where D = 0,
 
-    2 G(n, ·) = 2 Gt(E)(n, ·) + Z♭,    (7.3)
+    2 Ein(n, ·) = 2 Gt(E)(n, ·) + Z♭,    (7.3)
 
 and for a solution of Ric^H(g) = 0 with D = 0 on the slice the constraints hold there exactly when ∂_n D = 0 there.
 
@@ -2509,7 +2525,7 @@ not depend on λ, so its wave operator is g0's). Every other term vanishes by th
 system for (⟨D^(m)⟩, Z) closes without loss exactly as the stage equations do (Lemma 4.10: the mean in
 H^(s+1), Z in H^s; the energy inequality of Lemma 5.5 and the transport estimate of Lemma 5.6; the
 transport curves reach Σ inside Ω by Lemma 2.6 (d)), so ⟨D^(m)⟩ = 0 and Z = 0: the hypothesis at m + 1. Then
-D(g_app) = λ^(N−1) [D^(N−1)] + O(λ^N) with bounded profiles, and 2 G(g_app)(n, ·) = 2 Gt(E)(n, ·) + 2 Gt(S(D))(n, ·)
+D(g_app) = λ^(N−1) [D^(N−1)] + O(λ^N) with bounded profiles, and 2 Ein(g_app)(n, ·) = 2 Gt(E)(n, ·) + 2 Gt(S(D))(n, ·)
 with S(D) of first order in D: the scaled norm of the second term is at most C λ⁻¹ λ^(N−1), and of the first at most C
 λ^(N−1), by (E3). ∎
 
@@ -2557,7 +2573,7 @@ too: the tangential ones by (F1), the normal one of the mean by (F2) at order m 
 For m = 1, 2 the same holds directly: D^(0) = 0, and for m = 2 the order-0 transport, with ∂_θ D^(1) = 0 on Σ by (F1),
 gives ∂_θ D^(1) = 0 on Ω, and the normal derivative of ⟨D^(1)⟩ vanishes on Σ by (F2) at order 1. The tangential
 derivatives of D^(m) vanish by (F1), and the phase part λ⁻¹ (du) ∂_θ D^(m+1) of the derivatives has mean zero. So the
-order-m mean of 2 G(g_app)(n, ·) on Σ is ∂_n ⟨D^(m)⟩, the order-m mean of (7.3), the E-part
+order-m mean of 2 Ein(g_app)(n, ·) on Σ is ∂_n ⟨D^(m)⟩, the order-m mean of (7.3), the E-part
 having mean zero (after stage m, ℛ^(i) = 0 for i < m and ℛ^(m) = −(1/2) e_(m+1) ∂_θ² W, of mean zero): (F2) at order m
 is the order-m mean of the constraint equations. That is
 
@@ -2730,7 +2746,7 @@ coefficients measurable in r for which M_s below is finite,
 
 with ∂_S the first-order angular derivatives, Δ_p a second-order angular operator, elliptic on each sphere with
 ellipticity constant at least δ_e > 0, p ≥ p0 > 0, and an invertible symmetrizer 𝒮 with 𝒮 A0 ≥ A00 > 0 and 𝒮 A^B
-symmetric, with zero data at r = a. For s > 3/2 + 2 there is a unique solution, and
+symmetric, with zero data at r = a. For an integer s > 3/2 + 2 there is a unique solution, and
 
     sup_r (‖α‖_(H^(s+1)) + ‖(ϖ, q)‖_(H^s)) + ‖α‖_(L² H^(s+2)) ≤ C (‖F_ρ‖_(L² H^s) + ‖F_J‖_(L² H^s)),
 
@@ -2740,8 +2756,8 @@ norms on the spheres S³, with C depending only on s, b1 − a, p0, δ_e, A00 an
            + ∫_a^(b1) ‖∂_r (𝒮 A0)‖_(L^∞) dr,
 
 and increasing in M_s; no other r-derivative of a coefficient enters. Write ‖U‖_(X_s) for the left side of the bound plus
-‖∂_r α‖_(L² H^s). The bound is tame: at an index s″ > s, with ‖U‖_(s″; [a, r]) the left side at index s″ on [a, r] and
-m_(s″)(r) the norms at index s″ of the coefficients at r (those of M_(s″), without the supremum),
+‖∂_r α‖_(L² H^s). The bound is tame: at an integer index s″ > s, with ‖U‖_(s″; [a, r]) the left side at index s″ on
+[a, r] and m_(s″)(r) the norms at index s″ of the coefficients at r (those of M_(s″), without the supremum),
 
     ‖U‖_(s″; [a, r]) ≤ C (‖F‖_(L²((a, r); H^(s″))) + ∫_a^r m_(s″)(r′) ω_s(r′) dr′ + ‖m_(s″) ω_∞‖_(L²(a, r))),
 
@@ -2831,7 +2847,7 @@ frozen at U_i, as is the whole coefficient f of ∂_r α in the J-equation, f(γ
 multiplying ∂_r α_(i+1). (It depends on α and on (ϖ, q), so the terms q_ϑ ∂_r α and α ∂_r α of J's remainder are not
 left among the forcing terms; in the contraction the extra forcing term (f(U_i) − f(U_(i−1))) ∂_r α_i is at most C
 λ^(N−2) ‖U_i − U_(i−1)‖_(X_(s_1)) in L² H^(s_1).) Its forcing terms are −𝒞(γ, κ) and the remaining terms, at least
-quadratic and evaluated at U_i. Fix s_1 > 3/2 + 4 and s := s_1 + 2. At U = 0 the coefficients are those of
+quadratic and evaluated at U_i. Fix an integer s_1 > 3/2 + 4 and s := s_1 + 2. At U = 0 the coefficients are those of
 Lemma 7.5; frozen at U_i they change by at most C λ⁻¹ ‖U_i‖_X, ∂_r α_i entering M_s only through ∫
 ‖∂_r (𝒮 A0)‖_(L^∞) dr ≤ C (1 + ‖U_i‖_(X_(s_1))). So while ‖U_i‖_(X_s) ≤ 2 C_0 λ^(N−2), the hypotheses of
 Lemma 7.6 hold at the indices s_1 and s with constants independent of λ, for λ small and N ≥ 4.
@@ -2916,8 +2932,9 @@ Lemma 3.6; the proof is in Section 3.2.
 
 This chapter proves the three propositions of Theorem 3.1 that concern the geometry of the solutions g_λ: the
 curvature boundary x_K = 1 is spacelike (Proposition 3.3), the outgoing expansion of the round spheres
-has exactly one zero on each column, close to √μ (Proposition 3.4), and the Hawking mass of every round sphere is
-μ(v) up to O(λ²) outside the shell (Proposition 3.5). Items 6 and 7 of Theorem 3.1 are the last two.
+has at most one zero on each column, and exactly one, close to √μ, on each column that crosses √μ by a fixed margin
+(Proposition 3.4), and the Hawking mass of every round sphere is μ(v) up to O(λ²) outside the shell
+(Proposition 3.5). Items 6 and 7 of Theorem 3.1 are the last two.
 
 ### 8.1 Notation and the facts used
 
@@ -3495,8 +3512,8 @@ u = 0 there. So τ* = τ2. Letting ε → 0 covers {v < v_start}, and continuity
 
 ### 9.2 Inequalities on the past slices
 
-All constants below depend on P (through a, a1, a2, d0, d1, κ_P) and not on τ or λ, and 0 < λ ≤ min(λ1, d0/20) with
-λ1 := min(1, δ0)/10 as in (5.1). With Ω_ab := x_a ∂_b − x_b ∂_a the rotations of R⁴, the scaled norms
+All constants below depend on P (through a, a1, a2, d0, d1, κ_P) and not on τ or λ, and 0 < λ ≤ min(λ_Ω, d0/20) with
+λ_Ω := min(1, δ0)/10 as in (5.1). With Ω_ab := x_a ∂_b − x_b ∂_a the rotations of R⁴, the scaled norms
 on A_P(τ) are
 
     |f|_(j,P) := Σ_(i + |β| ≤ j) λ^i ‖∂^i Ω^β f‖,      ‖·‖ the flat L²(A_P(τ)),    (9.2)
@@ -3523,7 +3540,7 @@ r_in ≥ 1; Cauchy–Schwarz. ∎
 
 **Lemma 9.4** (The mollifier on the past slices.) The mollifier (5.3), with
 σ(τ, x) := σ0((|x| − r_in)/(r_out − r_in)) and ρ radial, satisfies (M1)–(M6) of Lemma 5.4 on A_P(τ)
-for 0 < λ ≤ min(λ1, d0/20), with constants independent of τ, and commutes with the rotations, hence with T² and both
+for 0 < λ ≤ min(λ_Ω, d0/20), with constants independent of τ, and commutes with the rotations, hence with T² and both
 reflections.
 
 *Proof.* The proof of Lemma 5.4 is local at the scale λ and uses only that the annulus has thickness
@@ -3721,8 +3738,9 @@ E_(q+1/2), so the integral formula puts it in E_(q−1/2), and ℓ Z̃ = −(3/(
 
 **Theorem 9.10** (The approximant from past null infinity.) For every N the stages of
 Theorem 4.11 have unique solutions on P with nothing coming in from past null infinity: the energy of each m_m
-on A_P(τ) tends to zero as τ → −∞, and φ_m, χ and ĝ_(m+1) are the transport solutions of Lemma 9.9 (d)
-that vanish there. They vanish for v ≤ v_start, are T² × Z2 × Z2-invariant, satisfy S g = g (Lemma 8.6),
+on A_P(τ) tends to zero as τ → −∞, and φ_m, χ and ĝ_(m+1) are the transport solutions, of (b) of Lemma 4.10
+for φ_m and of Lemma 9.9 (d) for χ and ĝ_(m+1), that vanish there. They vanish for v ≤ v_start,
+are T² × Z2 × Z2-invariant, satisfy S g = g (Lemma 8.6),
 and
 
     W_TT ∈ O_(3/2) (a pure leading term),  χ ∈ O_2,  m_m ∈ L_2,  φ_m ∈ L_1 with ℓφ_m ∈ L_2,  ĝ_(m+1) ∈ O_2.
@@ -3799,13 +3817,14 @@ The bad terms of the forcing of Ψ̃, r⁻¹ (∂_τ + ∂_r) σ̃ and r⁻² �
 integrable at −∞, and the forcing terms give e, z ≤ A_e t⁻¹, f ≤ A_f and p ≤ A_p t⁻¹ uniformly in n, with the
 constants taken in order. The quantities e and z are fed by f and p through kernels with an extra integrable power, so
 for t ≥ T0, T0 large, (9.8) returns their bounds with a factor ½. The quantities f and p are fed by e
-with kernels of size O(1): f ≤ (2/3) C sup t e and p ≤ 2C (A_e + A_f + 1) t⁻¹, so A_f := C′ A_e and A_p := C″(A_e +
+with kernels of size O(1): f ≤ C (sup t e + 1) and p ≤ 2C (A_e + A_f + 1) t⁻¹, so A_f := C′ A_e and A_p := C″(A_e +
 A_f) close. And [1, T0] is a bounded interval, on which Gronwall's inequality applies.
 
 As n → ∞ the solutions converge. The difference of the n-th and the n′-th solves the homogeneous system on P_n with
 data on Σ̂_(τ_n) given by the n′-th remainders there, of sizes C t_n⁻¹ (for e, z, p) and O(1) (for f).
-(9.8) without forcing keeps e and z of size C t_n⁻¹, p of size C t^(−1/2) t_n^(−1/2), and f,
-transported with γ = −3/2, of size C (t/t_n)^(3/2) ≤ C t^(3/2) t_n^(−3/2); so the difference tends to zero on every
+(9.8) without forcing keeps p of size C t^(−1/2) t_n^(−1/2), z, fed by p, and e, fed by z, of size
+C (t_n⁻¹ + t_n^(−1/2) t⁻¹), and f, transported with γ = −3/2 and fed by e, of size C (t/t_n + t_n^(−1/2)); so the
+difference tends to zero on every
 bounded part of P. The limit solves the stage system on P with the same bounds. A solution with nothing coming in is
 unique, since the difference of two satisfies (9.8) without forcing, and its e, z, p and t^(−3/2) f tend
 to zero at −∞, which is what Lemma 9.7 with γ = −3/2 needs for f.
@@ -3957,7 +3976,7 @@ constant, with the following exponents a:
   extra integrable power.
 
 So every integral of a bootstrap quantity returns at most C/(β − 1) times the bound of its line. The data terms and the
-forcing terms λ^(K′) t^(−3/2) together contribute at most B/8 times the bound of each line: 𝒩_P(τ_λ) ≤
+forcing terms λ^(K′) t^(−3/2) together contribute at most one eighth of the bound of each line: 𝒩_P(τ_λ) ≤
 C′ M_F λ^(K′) T_λ^(−1/2) and T_λ^(−1/2) ≤ t^(−1/2) for the H-line; t^(1/2) T_λ^(−1/2) 𝒩_P(τ_λ) ≤ C′ M_F λ^(K′) t^(1/2)
 T_λ⁻¹ for the D0/D1-line; t^(−1/2) T_λ^(1/2) 𝒩_P(τ_λ) ≤ C′ M_F λ^(K′) t^(−1/2) for the D2- and Q′-lines; ∫ λ^(K′)
 t′^(−3/2) ≤ 2 λ^(K′) t^(−1/2) in the H-line and ∫ t′^(1/2) λ^(K′) t′^(−3/2) = λ^(K′) log(T_λ/t) ≤ λ^(K′) (T_λ/t)^β/β in
@@ -4459,7 +4478,7 @@ r^(−3) determined by G_3 alone: −(3μ'/2) dv dv from Ric(g0), plus the terms
 (E_(3/2) E_2, or Γ[g0] times E_2). So (10.6) holds at q = 3, and Lemma 10.3 gives
 u = r^(−3/2) G_3 + r^(−2) G_4 + u_4 with every derivative of u_4 in E_(5/2).
 
-*The ℓ-gains at J = 3, by induction on m.* The case m = 1 needs no hypothesis: ℓu_4 is in E_3, hence
+*The ℓ-gains at J = 3, by induction on m.* The case m = 1 needs no hypothesis: ℓu_4 is in E_(7/2), hence
 ℓu_1 = ℓ(r^(−2) G_4) + ℓu_4 is in E_3 and ℓ(g_λ − g0) = ℓ(r^(−3/2) G_3) + ℓu_1 is in E_(5/2), with all derivatives.
 Suppose ℓ^j u_4 is in E_(5/2+j) for j < m. Then ℓ^j (g_λ − g0) is in E_(3/2+j) for j < m, and ℓ^j S̃ is in E_(7/2+j):
 S̃ = F_1 − r^(−3) S_3 is a polynomial in g0, g_λ⁻¹, u, ∂u and ∂²u each of whose terms either is explicit (the terms in
@@ -4510,8 +4529,8 @@ of the metric induced on {v_B, r_B = const} in the coordinates (ϑ_B, φ1, φ2).
 T² × Z2 × Z2 and equal (v, ϑ, r) for v ≤ v_start. With u expanded to order J by (10.8), they have
 expansions in ς with coefficients smooth in (v, ϑ) and vanishing for v ≤ v_start,
 
-    ů = Σ_{k=2}^{J−2} ς^k ů_k + E_((J−1)/2),     ν = Σ_{k=4}^{J−2} ς^k ν_k + E_((J−1)/2),
-    ρ = Σ_{k=4}^{J−2} ς^k ρ_k + E_((J−1)/2),    (10.10)
+    ů = Σ_{k=2}^{J−2} ς^k ů_k + E_((J−1)/2),     ν = Σ_{k=4}^{J} ς^k ν_k + E_((J+1)/2),
+    ρ = Σ_{k=4}^{J} ς^k ρ_k + E_((J+1)/2),    (10.10)
 
 whose first coefficients are
 
@@ -4607,8 +4626,10 @@ transport L_B ϑ_B = 0 reads
     2 ℓ ν = −2 ε(dϑ) − 2 g_λ⁻¹(dů, dϑ) − 2 (ε + g_λ⁻¹ dů)(dν),
 
 where ε(dϑ) = −r^(−2) u(∂_ϑ, ℓ) + E_4 = −r⁻¹ u(e_ϑ, ℓ) + E_4 is in E_3 (e_ϑ := r⁻¹ ∂_ϑ) and
-g_λ⁻¹(dů, dϑ) = r^(−2) ∂_ϑ ů + E_4 is in E_3. So ν expands as in (10.10), the ς^(k+2) coefficient of the
-equation being −k ν_k plus known terms. In terms of the coefficients, −2 ε(dϑ) = 2 Σ_k E_k ς^(k+2) + O(ς⁸),
+g_λ⁻¹(dů, dϑ) = r^(−2) ∂_ϑ ů + E_4 is in E_3. Both are expanded to order ς^(J+2) with remainders in E_((J+3)/2),
+since u is expanded to order ς^J and ů to order ς^(J−2). So ν expands as in (10.10), to order ς^J with
+remainder E_((J+1)/2), the ς^(k+2) coefficient of the equation being −k ν_k plus known terms. In terms of the
+coefficients, −2 ε(dϑ) = 2 Σ_k E_k ς^(k+2) + O(ς⁸),
 −2 g_λ⁻¹(dů, dϑ) = −2 ∂_ϑ ů_2 ς⁶ + O(ς⁷), and the last term is O(ς⁸), since ν = O(ς⁴), ε = O(ς⁴) and dů = O(ς²). As
 E_k = 0 for k ≤ 3 and ů_1 = 0, the coefficients ν_1, ν_2, ν_3 vanish, and at ς⁶, −4 ν_4 = 2 E_4 − 2 ∂_ϑ ů_2 =
 2 E_4 + ∂_ϑ C_4: the value in (10.11).
@@ -4643,7 +4664,8 @@ sin²ϑ = sin²ϑ_B (1 − 2 ν_4 cot ϑ_B ς⁴ + O(ς⁵)); the shifts of the 
 
 because div f = ∂_ϑ f + (cot ϑ − tan ϑ) f. With r_B⁶ = r⁶ (1 + 6 ρ_4 ς⁴ + …) the areal condition gives ρ_k = 0 for k ≤ 3
 and 6 ρ_4 = F_4 + G_4 + H_4 − 2 div(ν_4): ρ starts at ς⁴ with the value in (10.11), the trace of G_4 on the
-sphere plus the Jacobian of the angular shift. The remainder of ρ is algebraic in those of (i)–(ii) and of u.
+sphere plus the Jacobian of the angular shift. The remainder of ρ is algebraic in those of ν and u, which are in
+E_((J+1)/2), and in that of ů multiplied by O(ς³); so ρ expands to order ς^J with remainder E_((J+1)/2).
 
 *(iv) The invariance and the Bondi functions.* The invariance and the values for v ≤ v_start are inherited from the
 construction. The covariant components of (3.3) in (v_B, r_B, ϑ_B) are g_vv = −e^(2β) W + r_B² S U²,
@@ -4651,8 +4673,9 @@ g_vr = e^(2β), g_(vϑ) = −r_B² S U, g_(ϑϑ) = r_B² S and g_rr = g_(rϑ) = 
 components gives the identity; so the formulae for β, W, U, S, P1, P2 are the inversion of the (v_B, r_B, ϑ_B) block
 of (3.3). To re-express them in (v_B, ϑ_B, ς_B), a coefficient f(v, ϑ) = f(v_B − ů, ϑ_B − ν) is expanded by
 Taylor's formula, ů = O(ς²) and ν = O(ς⁴) shifting the coefficients by two and four half-orders, and
-ς = ς_B (1 + ρ)^(1/2) by four. The expansion to order ς_B^(J−2) with remainders o(ς_B^(J−2)) follows, and the
-r_B-gains of the remainders follow from the ℓ-gains of the ingredients (∂_(r_B) is a combination of ℓ and of E_2
+ς = ς_B (1 + ρ)^(1/2) by four. The expansion to order ς_B^(J−2) with remainders o(ς_B^(J−2)) follows; for W it uses
+the expansion of ρ to order ς^J, since g^{r_B r_B} contains the dv-part r ∂_v ρ of dr_B paired with g_λ^{rv} = 1 + E_2.
+The r_B-gains of the remainders follow from the ℓ-gains of the ingredients (∂_(r_B) is a combination of ℓ and of E_2
 multiples of ∂_v and ∂_ϑ). The (v_B, ϑ_B)-derivatives of the remainders stay o(ς_B^(J−2)), since the remainders lie in
 the classes E_p with all their derivatives, and ∂_(v_B) and ∂_(ϑ_B) are combinations of ∂_v, ∂_ϑ and ℓ with
 coefficients bounded with all their derivatives.
@@ -4982,12 +5005,12 @@ v ≥ v_end, M(v, ϑ_B) = μ(v_end) + (2/9) λ² A² ∫ env'² + O(λ³) unifor
 p(v) := sin⁴(π(v − ½)/3) on [½, 7/2], extended by zero, in place of the envelope. It is C³ and not C⁴ at v = ½ and
 v = 7/2, where its fourth derivative jumps by 8π⁴/27, so it is not an envelope of Section 2.6, and neither
 Theorem 3.8 nor Remark 10.12 is claimed for it. The coefficient of Remark 10.12
-evaluated on it is (2/9) ∫ p'² = 5π²/108 = 0.45693…, since the substitution ξ = π(v − ½)/3 gives
+evaluated on it is (2/9) ∫ p'² = 5π²/108 = 0.456926…, since the substitution ξ = π(v − ½)/3 gives
 ∫ p'² = (16π/3) ∫_0^π sin⁶ξ cos²ξ dξ = (16π/3)(5π/16 − 35π/128) = 5π²/24. In a numerical integration of the vacuum
 equations in the form (3.3) from the free data (10.23), with p in place of env, A = 1 and
 the angle sampled at Chebyshev–Lobatto nodes in cos 2ϑ_B, the offset of the node-averaged aspect from μ after the shell,
 divided by λ², was observed to be 0.4589, 0.4577, 0.4568 at λ = 0.05, 0.025, 0.0125 (μ0 = 100 l5²) and 0.4578, 0.4569 at
-λ = 0.025, 0.0125 (μ0 = 1000 l5²), against 5π²/108 = 0.45693…, within 0.05 % at λ = 0.0125. A run at
+λ = 0.025, 0.0125 (μ0 = 1000 l5²), against 5π²/108 = 0.456926…, within 0.05 % at λ = 0.0125. A run at
 λ = 0.00625 (μ0 = 100 l5²), on the grid of the run at λ = 0.0125, which is too coarse for that wavelength, gave 0.4535.
 The values at 1000 l5² reproduce those at 100 l5² to about 10⁻⁴ and are not an independent check. No proof uses this
 observation.
@@ -5130,9 +5153,9 @@ operators of the later chapters, on the Schwarzschild–Tangherlini metric and t
 dynamics in (H3)–(H4) is verified in Chapter 22, and the horizon threshold ϑ_ℋ of Section 11.1.4 is evaluated where
 each operator is studied (Chapter 23, Chapter 24).
 
-(d) P̂(σ)^(∗h) satisfies (H1)–(H4) as well, with τ₁, S and Q replaced by τ₁, −S^(∗h) and a suitable Q′, and with σ
-replaced by σ̄. Only its principal symbol and its imaginary part enter below, and they are determined where they are
-used.
+(d) P̂(σ)^(∗h) satisfies (H1)–(H4) as well, with τ₁, S and Q replaced by τ₁, an S′ equal to −S^(∗h) at ∂X and a
+suitable Q′, and with σ replaced by σ̄. Only its principal symbol and its imaginary part enter below, and they are
+determined where they are used.
 
 #### 11.1.4 Orders and thresholds
 
@@ -5468,7 +5491,7 @@ with K₁ closed and U open in the boundary of phase space, and let G ∈ Ψ^(0,
 The operators in (11.6) are as follows. B_ε is bounded in Ψ^𝐬, lies in Ψ^(𝐬−κ𝟏) for each ε, and converges to
 B₀ in Ψ^(𝐬+δ𝟏) for every δ > 0. Ǎ_ε = Z_εB_ε + Y_ε, with Z_ε bounded in Ψ^(−½(𝐦−𝟏)) and Y_ε bounded in Ψ^(𝐤−𝟏).
 ⟨F_εw, w⟩_h ≥ −C_F‖w‖²_(−𝐌) for every Schwartz w (F_ε is never paired with u itself, so it may have any order). E_ε
-is bounded in Ψ^𝐬 and lies in Ψ^(𝐬−κ𝟏) for each ε, J_ε lies in Ψ^(2𝐬−𝐦), and R_ε in Ψ^(2𝐬−𝟏). All of these are
+is bounded in Ψ^𝐬 and lies in Ψ^(𝐬−κ𝟏) for each ε, J_ε is bounded in Ψ^(2𝐬−𝐦), and R_ε in Ψ^(2𝐬−𝟏). All of these are
 microsupported in K₁ uniformly, E_ε in a closed set K_E, and J_ε in a closed set K_J ⊂ Ell(P).
 
 Let E ∈ Ψ^(0,0) be elliptic on K_E. Then there is C such that for every u ∈ H^(−𝐌) with Gu ∈ H^(𝐬−κ𝟏),
@@ -6095,7 +6118,8 @@ a constant, L of order ½𝐦 and WF′(K′) ∩ W̄ = ∅ for a neighbourhood 
 
 (c) γ : [0, t₁] → F ∩ {p = 0} is an integral curve of 𝖧_f, injective, with 𝖧_f ≠ 0 on it, and γ([0, t₁]) ⊂ Λ.
 
-(d) 𝐬 is an order whose component 𝗄_F on F satisfies 𝖧_f𝗄_F ≤ 0 near γ.
+(d) 𝐬 is an order whose component 𝗄_F on F satisfies 𝖧_f𝗄_F ≤ 0 near γ, or only on F ∩ {p = 0} near γ when
+d(w⁻¹p)|_F ≠ 0 on γ for a weight w > 0 of order 𝐦.
 
 Let E ∈ Ψ^(0,0) be elliptic at γ(0). Then there are B, elliptic on γ([0, t₁]), and G, both microsupported in any given
 neighbourhood of γ([0, t₁]), such that in the strong sense
@@ -6159,7 +6183,18 @@ R_ε bounded in Ψ^(2𝐬−𝟏). The orders are right: μϱ^(−2𝗄) is the 
 z_ε := μ^(−1/2)Q̃_ε^(−1/2), of order −½(𝐦 − 𝟏). B₀ is elliptic on γ([0, t₁]), where χ_s = χ_e = ψ_y = 1. The factor
 (𝖧_f𝗄) log ϱ makes b_ε bounded only in Ψ^(𝐬+δ𝟏) for every δ > 0, while z_ε stays bounded since Q_ε ≥ C_z; this is the
 case of Remark 11.10. There is no threshold, so Lemma 11.9 runs from 𝐬₀ = 𝐬 − τ𝟏 with τ large, giving
-(11.27) with ‖Gu‖_(𝐬₀) ≤ ‖u‖_(−𝐌). ∎
+(11.27) with ‖Gu‖_(𝐬₀) ≤ ‖u‖_(−𝐌).
+
+*If (d) holds on {p = 0} only.* Let p̂ := w⁻¹p. Taking δ and δ₁ smaller, there is a smooth retraction π of O
+onto O ∩ {p̂ = 0}, and Hadamard's lemma gives 𝖧_f𝗄 = f_− + g̃p̂ on O, with f_− := (𝖧_f𝗄) ∘ π ≤ 0 and g̃ smooth
+and real; extend both off F as z and y are extended. With f_− in place of 𝖧_f𝗄 in Q_ε and Λ_ϱ, all of the above
+holds, except that μ[𝖧_f(ǎ_ε²) + 2ǎ_ε²p′] = −b_ε² − b_(e,ε)² + e_ε² + q_εp, with q_ε := 2μǎ_ε²g̃w⁻¹ log ϱ⁻¹ a
+scalar symbol bounded in S^(2𝐬−𝐦+δ𝟏) for every δ > 0. Let T_ε := ½(Op(q_ε)P + (Op(q_ε)P)^(∗h)). Its principal
+symbol is q_εp Id, since P − P_R = iP_I and [Op(q_ε), P_I] is of lower order. So T_ε is added on the right of
+(11.6), and in Step 2 of Lemma 11.8, ⟨T_εv, v⟩ = Re⟨ΦPu, Op(q_ε)^(∗h)v⟩ up to a term bounded by
+C‖u‖²_(−𝐌) (Step 0). As Op(q_ε)^(∗h) maps H^(𝐬−𝟏+δ𝟏) to H^(−𝐬+𝐦−𝟏), for δ ≤ ½ the modulus of ⟨T_εv, v⟩
+is at most C(‖GPu‖²_(𝐬−𝐦+𝟏) + ‖v‖²_(𝐬−κ𝟏) + ‖u‖²_(−𝐌)), which (e) of that proof, read with Remark 11.10,
+covers; the limit t → 0 is taken as for the first term in Step 1. ∎
 
 **Remark 11.26** (The two uses of Proposition 11.25.) (i) At fibre infinity over X̃°: P = P̂(σ), p = G₀,
 𝖵 = ρ_∞H_(G₀), ε_f = ± on ∂Σ₀^±, P_I = P_I^sub ∈ Ψ¹, and c = 0; the order is s_c, constant (O1).
@@ -6169,7 +6204,9 @@ P_I^sub = P_I^(0) ∈ Ψ^(1,−1) and P_I^abs = σ₁Re_h T. Then ε₀P_I^abs =
 symbol −2ε₀ξ is positive on Σ^∂_(σ₀) ∖ R_out (there ε₀ξ < 0 by Lemma 11.17). So (b) holds on any neighbourhood W
 of a compact subset of Σ^∂_(σ₀) ∖ R_out on which −2ε₀ξ > 0, by Lemma 11.6. For the adjoint P̂(σ)^(∗h), use the
 backward field −𝖧_f: then P_I^abs becomes −σ₁Re_h T, and (−ε₀)(−σ₁Re_h T) = −σ₁K again. Condition (d) for the adjoint
-asks for monotonicity along −𝖧_f of the dual order, which is minus the order: the same condition.
+asks for monotonicity along −𝖧_f of the dual order, which is minus the order: the same condition. (O2) gives
+(d) in its second form: Σ^∂_(σ₀) lies at finite frequencies, and the fibre differential 2(σ₀ + ξ) dξ + 2η·dη of
+g_(σ₀) vanishes only at ξ = −σ₀, η = 0, where g_(σ₀) = −σ₀² ≠ 0.
 
 ### 11.6 The artificial boundary
 
@@ -6911,7 +6948,8 @@ constructions there are local at ∂_♯X and do not see h). For k ∈ ℕ_0, le
 (H1)–(H8). Let α_+ ∈ ℝ, z_0 ∈ {1, −1}, s > ½ + ϑ_ℋ, and let 𝗋, 𝖻 be admissible for z_0, the first with weight α_+.
 Write 𝐨 := (s, 𝗋 + α_+, 𝖻) and 𝐨′ := (s − 1, 𝗋 + α_+ + 1, 𝖻).
 
-(1) (High-energy estimates, I.) For ν ≥ 0 there are C, h_0 > 0 such that for z ∈ z_0 + i[0, ν] and h ∈ (0, h_0),
+(1) (High-energy estimates, I.) For ν ∈ [0, √3] (so that |z| ≤ 2) there are C, h_0 > 0 such that for
+z ∈ z_0 + i[0, ν] and h ∈ (0, h_0),
 
     ‖u‖_(H̄_h^𝐨) ≤ C h⁻² ‖P_(h,z) u‖_(H̄_h^(𝐨′)),
     ‖v‖_(Ḣ_h^(−𝐨′)) ≤ C h⁻² ‖P_(h,z)^(*h) v‖_(Ḣ_h^(−𝐨)),    (12.6)
@@ -6921,9 +6959,9 @@ for u ∈ H̄_h^𝐨 with P_(h,z) u ∈ H̄_h^(𝐨′), and v ∈ Ḣ_h^(−�
 (2) (High-energy estimates, II.) For ν′ > 0, (12.6) holds for |z| ∈ [½, 2], Im z ≥ ν′ and h ∈ (0, h_0), for
 every decay order 𝗋 constant near R_out with 𝗋 + α_+ < −½ + S̄ there, and every constant 𝖻.
 
-(3) (Invertibility.) There is C_0 such that P̂(σ) : 𝒳_σ → 𝒴_σ (Theorem 11.33) is invertible for every σ with
-Im σ ≥ 0 and |σ| ≥ C_0, the orders at σ being those of (1) or (2) read at h = |Re σ|⁻¹, resp. h = |σ|⁻¹
-(Section 12.8.4).
+(3) (Invertibility.) Fix ν′ ∈ (0, √3/2] in (2). There is C_0 such that P̂(σ) : 𝒳_σ → 𝒴_σ (Theorem 11.33) is
+invertible for every σ with Im σ ≥ 0 and |σ| ≥ C_0, the orders at σ being those of (1) read at h = |Re σ|⁻¹ if
+Im σ < ν′|σ|, and those of (2) read at h = |σ|⁻¹ otherwise (Section 12.8.4).
 
 (4) (Smaller losses; b-regularity.) For z, h_0 as in (1) or (2), k ∈ ℕ_0 and ϵ > 0 there is C with
 
@@ -6943,7 +6981,8 @@ half of (1), and (1)–(2) follow. Both signs of z_0 are treated together: estim
 rescaled.
 
 **Remark 12.4** (Relation to [Hin26c, Theorem 9.16].) The statement differs from [Hin26c, Theorem 9.16] in
-dimension 4 + 1 in three points. The regularity order is constant (Remark 11.3). The orders are required to be
+dimension 4 + 1 in four points. Part (1) takes ν ≤ √3, so that z stays in the family of Section 12.1.3.
+The regularity order is constant (Remark 11.3). The orders are required to be
 monotone on a neighbourhood of the characteristic set, not on it alone, because the weight log(1/h) multiplies 𝖧𝖻 on
 the whole support of a commutant (Proposition 12.25). And γ_± are the exact thresholds (12.4), with γ_− < 0
 assumed in (H7). The value of γ_− in [Hin26c, (9.80)] divides by 2β_Γ = min_Γ q. For Im σ < 0, which the interpolation
@@ -7592,7 +7631,9 @@ h^(J/4) ≤ 1.
 The admissibility of Section 12.1.4 is used through (12.22): it requires the monotonicity on a
 *neighbourhood* U_0 of the curves along which we propagate (for 𝗋, a neighbourhood within the face over ∂X), not only
 on the characteristic set. A logarithmic weight log(1/h) multiplies 𝖧𝖻, so a positive value of 𝖧𝖻 off the
-characteristic set but on the support of a commutant could not be absorbed. Section 12.1.4 is stated in this form.
+characteristic set but on the support of a commutant could not be absorbed by the commutator alone (one bounded
+by a multiple of the symbol of P can be, through P itself, as in the proof of Proposition 11.25). Section 12.1.4
+is stated in this form.
 
 ### 12.5 Radial estimates
 
@@ -7746,8 +7787,8 @@ same condition. Lemma 12.29 gives (12.27) and (12.28). ∎
 
 #### 12.5.3 The incoming radial set
 
-**Proposition 12.31** (Cf. Proposition 11.18.) Let z_0 ∈ {1, −1}, ν_1 > 0 and Z_in := z_0 + i[0, ν_1]. Let
-𝗋, 𝖻 be constant near R_(z_0,in), with 𝗋 > ½(−1 + ϑ_in) there, the fibre inner product chosen as in (O3) of
+**Proposition 12.31** (Cf. Proposition 11.18.) Let z_0 ∈ {1, −1}, ν_1 ∈ (0, √3] and Z_in := z_0 + i[0, ν_1].
+Let 𝗋, 𝖻 be constant near R_(z_0,in), with 𝗋 > ½(−1 + ϑ_in) there, the fibre inner product chosen as in (O3) of
 Definition 11.2. Then there are neighbourhoods U_* ⊂ U_0 of R_(z_0,in) at finite frequencies and a compact
 K_E ⊂ Ū_0 ∖ R_(z_0,in) such that (12.27) holds for z ∈ Z_in with 𝐨 = (s, 𝗋, 𝖻), and (12.28) holds with
 𝐨* = (s*, −𝗋 − 1, 𝖻*) for any s* and any 𝖻* constant near R_(z_0,in).
@@ -7925,7 +7966,7 @@ O(h^∞) smoothing terms.
 (b) P_Q := QPQ⁻¹ = P + hX, where X = X(z) := h⁻¹[Q, P]Q⁻¹ ∈ Ψ^(−∞) is microsupported in supp ψ_Γ and holomorphic in z.
 
 (c) Where ψ_Γ = 1, the symbol of h⁻¹ Im P_Q (standard inner product) at z_0 is q p_1^(h_Γ) q⁻¹; at z ∈ z_0 + i[0, ν′]
-the symbols of h⁻¹ Im P_Q and h⁻¹ Im P change by the same scalar and, for P_Q, by O(Im z) more. As conjugation preserves
+the symbols of h⁻¹ Im P_Q and h⁻¹ Im P change by the same scalar up to O(Im z). As conjugation preserves
 eigenvalues, (12.4) is the same for P in h_Γ and for P_Q in the standard inner product.
 
 (d) If B_1, E_1, G_1 ∈ Ψ^0 and ‖B_1w‖ ≤ C(h^(−a)‖G_1𝐏_Q w‖ + h^(−c)‖E_1w‖ + h^M‖w‖_(−M)) for all w, where
@@ -7947,7 +7988,8 @@ principal symbol G_z Id of P commutes with q; P is polynomial in z and Q does no
 B has symbol q*q = b̃, equal to b where ψ_Γ = 1. At z_0, P − B⁻¹P*B = B⁻¹[B, Re P] + i(Im P + B⁻¹(Im P)B); as b
 commutes with G Id, h⁻¹[B, Re P] has symbol −i{b, G} + [b, r] = iH_G b + [b, r], and dividing by 2ih gives
 p_1^(h_Γ) as the symbol of h⁻¹ Im_B P (a scalar part of r drops out of [b, r]). For z ≠ z_0, h⁻¹ Im P changes by
-h⁻¹ Op_h(Im G_z), a scalar, and X(z) − X(z_0) = O(Im z) in Ψ^(−∞).
+h⁻¹ Op_h(Im G_z), a scalar, plus (Im z)(Re_h T − h⁻¹Op_h(τ_1)), which is O(Im z) and of order 0, and
+X(z) − X(z_0) = O(Im z) in Ψ^(−∞).
 
 (d) P_Q Q = QP and P_Q*(Q*)⁻¹ = (Q*)⁻¹P*; take w := Q^♭u and use ‖Q^♭u‖_(−M) ≤ C‖u‖_(−M) and the ellipticity of
 Q^♭. ∎
@@ -8285,7 +8327,7 @@ k(w) := cosh((π/2)(x − a)) cos((π/2)(y − ½))/cos(π/4), x := Re w; k ≥ 
 sides. So u − v − Λk/cosh((π/2)L) ≤ 0 on ∂ℛ (u − v ≤ 0 on the horizontal sides and ≤ Λ on the vertical ones), hence on
 ℛ by the maximum principle. For |x − a| ≤ L/2, k/cosh((π/2)L) ≤ √2 cosh((π/4)L)/cosh((π/2)L) ≤ 2√2 e^(−πL/4). ∎
 
-**Proposition 12.43** (Cf. [Hin26c, Lemma 9.33].) Let γ_− < β < γ_+ < β′. There is h_0 such that for
+**Proposition 12.43** (Cf. [Hin26c, Lemma 9.33].) Let γ_− < β < β′ with β′ > γ_+. There is h_0 such that for
 z ∈ z_0 + i[hβ, hβ′] and h < h_0, P′_(h,z) : H_h^((2,0,0)) → L² is invertible, and
 
     ‖(P′_(h,z))⁻¹‖_(L²→L²) ≤ C h^(−1−(β′−Im(z/h))/(β′−β)).    (12.46)
@@ -8357,8 +8399,9 @@ v := (P′)⁻¹f_u − (P′ − iz_0Q̃)⁻¹f_u satisfies P′v = −iz_0Q̃(
 
 Summing (i) and (ii) gives (12.48). ∎
 
-**Lemma 12.45** (Direction of propagation.) Let 𝐏″ be P′ − iz_0Q̃ (or its adjoint, with forward replaced by
-backward) with ‖(𝐏″)⁻¹‖ ≤ Ch⁻¹. Let X ∈ Ψ^0 be microsupported in a compact K_X ⊂ T*X̃°, and let ϖ ∉ K_X not lie in the
+**Lemma 12.45** (Direction of propagation.) Let 𝐏″ be P′ − iz_0Q̃ or its adjoint, V being the field
+of Section 12.6.2 for 𝐏″ (the past field for the adjoint), with ‖(𝐏″)⁻¹‖ ≤ Ch⁻¹. Let X ∈ Ψ^0 be microsupported
+in a compact K_X ⊂ T*X̃°, and let ϖ ∉ K_X not lie in the
 closure of the forward V-flowout of K_X ∩ Σ_(z_0) inside Γ(ε_Γ). Then there is B_ϖ elliptic at ϖ with
 ‖B_ϖ(𝐏″)⁻¹Xf‖ ≤ C_Mh^M‖f‖_(−M𝟏).
 
@@ -8505,7 +8548,7 @@ P_(h,z)u ∈ H̄_h^(𝐨′), with δ := δ_Γ(Im(z/h) − ϵ),
 
     ‖u‖_(H̄_h^𝐨) ≤ C h^(−1−δ) ‖P_(h,z) u‖_(H̄_h^(𝐨′)).    (12.52)
 
-(b) For ν ≥ ν_1, (12.52) holds for z ∈ z_0 + i[ν_1, ν] with δ = 0.
+(b) For ν ∈ [ν_1, √3], (12.52) holds for z ∈ z_0 + i[ν_1, ν] with δ = 0.
 
 (c) In the setting of Theorem 12.2 (2), (12.52) holds with δ = 0.
 
@@ -8586,7 +8629,8 @@ and in (2) the loss is h⁻¹. ∎
 
 #### 12.8.4 Invertibility
 
-*Proof of Theorem 12.2 (3).* Let σ with Im σ ≥ 0 and |σ| ≥ C_0. If Im σ ≥ ν′|σ|, put h := |σ|⁻¹ and z := hσ,
+*Proof of Theorem 12.2 (3).* As ν′ ≤ √3/2, √(1 − ν′²) ≥ ½. Let σ with Im σ ≥ 0 and |σ| ≥ C_0.
+If Im σ ≥ ν′|σ|, put h := |σ|⁻¹ and z := hσ,
 so |z| = 1 and Im z ≥ ν′ (part (2)). Otherwise |Re σ| ≥ |σ|√(1 − ν′²) and Im σ < ν′|σ| ≤ 2ν′|Re σ|; put
 h := |Re σ|⁻¹, z := hσ ∈ z_0 + i[0, 2ν′] with z_0 = sgn Re σ (part (1) with ν := 2ν′). In both cases h < h_0 for C_0
 large. At this fixed h, H_h^𝐨 is the space H^(s,(𝗋+α_+)_h) of Chapter 11 with 𝗋_h(x, ξ) := 𝗋(x, hξ), up to an
@@ -8671,8 +8715,8 @@ thresholds, c_0 in Proposition 12.25, ν_min, β_Γ, c_Γ and the thresholds γ_
 in the chains of Section 12.8, and the constants of Proposition 12.46. Each depends continuously on b, by (H5)–(H8),
 and the constructions (flow boxes by Lemma 12.23 with b among the parameters; the commutants; the absorbing
 operator of Section 12.6.6, with Γ(δ) defined through φ_(u/s), which depend continuously on b) can be made with b in a
-neighbourhood of each b_0; by compactness of ℬ, finitely many suffice. The two arguments by contradiction
-(Proposition 12.40 and the absorption in part (a) of the proof of Proposition 12.43) are run with sequences
+neighbourhood of each b_0; by compactness of ℬ, finitely many suffice. The argument by contradiction
+of Proposition 12.40, on which part (a) of the proof of Proposition 12.43 rests, is run with sequences
 (h_j, z_j, b_j), b_j → b_∞ after passing to a subsequence, every operator of the argument (the B, E, G, the
 quantisations Φ, N_u, J_u of Step 1 of the proof of Proposition 12.40, and the cut-offs) being built from the data of
 b_j, which converge in C^∞ to those of b_∞ by (H5)–(H8). So (12.43) holds with remainders O(h) uniformly in j,
@@ -9170,7 +9214,8 @@ h-weighted L²(|dx|) pairings of Section 11.7.3. Split with χ_∂. For (1 − �
 Near ∂X, Lemma 13.6 gives χ_∂u ∈ H_(b,α+2)^(s+1) and χ̃_∂v ∈ H_(b,−α)^(2−s); both sides of the formula are
 continuous in χ_∂u ∈ H_(b,α+2)^(s+1) for fixed v (Lemma 13.10 (a), (d)), and for χ_∂u ∈ C_c^∞ the formula is the
 definition of P̂(0)^(*h)v as a distribution; Lemma 13.3 (d) gives the density. *Cokernel*: an element of 𝒴_0^*
-annihilating the range annihilates P̂(0)C_c^∞(X̄°), so it solves P̂(0)^(*h)v = 0 and lies in 𝒳_0^*; conversely use
+annihilating the range annihilates P̂(0)φ for every φ ∈ C_c^∞(ℝ⁴)|_X̄, which lies in 𝒳_0, so by Lemma 11.27 (d)
+it solves P̂(0)^(*h)v = 0 as a supported distribution and lies in 𝒳_0^*; conversely use
 Green's formula. ∎
 
 #### 13.3.2 Proof of (2)
@@ -9468,7 +9513,7 @@ as 1 + ℓ(ℓ + 2) = (ℓ + 1)². So u solves the equation if and only if Z sol
 ray {σ̂r̂ : r̂ > 0}, which lies in ℂ ∖ (−∞, 0] for θ ∈ [0, π); in particular f_1 and f_2 are solutions. The equation is
 of second order with smooth coefficients on (0, ∞), so its solutions form a two-dimensional space; f_1 and f_2 are
 independent because on the ray ph z = θ their leading terms e^(±iz) in [DLMF, (10.17.5)–(10.17.6)] are, e^(2iz) not
-tending to a constant. (b) The remainders after the first term in [DLMF, (10.17.5)–(10.17.6)] are O(|z|^(−3/2))
+tending to a constant ≠ 0. (b) The remainders after the first term in [DLMF, (10.17.5)–(10.17.6)] are O(|z|^(−3/2))
 uniformly in closed subsectors; e^(∓iz) z^(1/2) H_ν^(j)(z) is holomorphic on {|ph z| < π/2}, and for real x ≥ 1 the disc
 of radius x/2 about x lies in {|ph z| ≤ π/6}, so Cauchy's estimates give |x^k ∂_x^k(·)| ≤ C_k times the bound on the
 disc, for the remainder of the expansion as well as for each term. As (r̂∂_r̂)^k is a combination of the r̂^i∂^i, i ≤ k,
@@ -9629,7 +9674,7 @@ J ⊂ ℝ ∖ 0, then 𝗋_ς is admissible with weight α_+ for every σ_0 ∈ 
 𝗋 + α_+ < −½ + S̄ there, so is 𝗋_ς.
 
 (d) (*Orders.*) The norm increases with s, k and 𝗋. For η ∈ [0, 1]:
-(d1) ‖u‖_((s;k),(𝗋,l,q−η),ς) ≤ ‖u‖_((s;k),(𝗋,l,q),ς);
+(d1) ‖u‖_((s;k),(𝗋,l,q−η),ς) ≤ C‖u‖_((s;k),(𝗋,l,q),ς);
 (d2) if u is supported in {ρ ≥ ρ_*}, ‖u‖_((s;k),(𝗋,l,q−η),ς) ≤ C_(ρ_*) ς^η ‖u‖_((s;k),(𝗋,l,q),ς);
 (d3) if u is supported in {ρ ≤ Λς}, ‖u‖_((s;k),(𝗋,l,q),ς) ≤ C_Λ ‖u‖_((s;k),(𝗋,l,q−η),ς).
 
@@ -9676,7 +9721,8 @@ Section 11.1.4 for 𝗋 at σ_0 is (O2) for 𝗋_ς at ςσ_0 (sgn ςσ_0 = sgn 
 the radial sets and quantities on ∂X.
 
 (d) Monotonicity in s, k, 𝗋 holds for each term. (d1): ς^(η−q) ≤ ς^(−q), and the order q − η − l at ztf is weaker
-than q − l. (d2) is (a). (d3): for ς < 1/(2R_∂Λ) the first term vanishes, and on {ρ̂ ≤ Λ}, ρ_ztf ≥ (1 + Λ)⁻¹.
+than q − l, up to the factor e^η that the term k = −1 of Definition 13.2 can carry, as the support
+reaches r̂ = 2. (d2) is (a). (d3): for ς < 1/(2R_∂Λ) the first term vanishes, and on {ρ̂ ≤ Λ}, ρ_ztf ≥ (1 + Λ)⁻¹.
 
 (e) The first term and the part near ztf are norms of H^(s+k+m) on both sides. Near sctf it suffices, by induction, to
 take m = 1 and show H^((s;k+1),𝗋) ⊂ H^((s+1;k),𝗋) (Section 11.4.6) on ℝ⁴_x̂, which does not involve ς. Let
@@ -10312,7 +10358,8 @@ t∂_t = (1 + ρ_K a)⁻¹(V − ρ_K V′) in the first two terms, with the cas
 componentwise plus a term in ρ_K C^∞(End E) (as t∂_t = −ρ_K∂_(ρ_K)), whose commutators with w Diff^m_3b lie in
 ρ_K w Diff^(m−1)_3b. ∎
 
-The field V in Lemma 14.5 can be taken to be t_*∂_(t_*) in the coordinates (t_*, r), which equals (1 − ρ_K)t∂_t.
+The field V in Lemma 14.5 can be taken to be t_*∂_(t_*) in the coordinates (t_*, r), which equals
+(1 − ρ_K)t∂_t near K⁺ and (1 + ρ_K)t∂_t near K⁻.
 
 **Corollary 14.6** ([Hin26c, Corollary 2.12].) The 3b-commutator b-vector fields, that is, the
 W ∈ 𝒱_b(M̃_0) with [W, V] ∈ 𝒱_3b for all V ∈ 𝒱_3b, span 𝒱_b(M̃_0) over C^∞.
@@ -10967,7 +11014,7 @@ b-cells up to a uniformly compatible change (S12), and the weight ρ_scf^𝗋 ρ
 ∼ ρ^(l−q)ς^q (ρ_scf ∼ 1, ρ_tf ∼ ρ + ς ∼ ρ, ρ_zf ∼ ς/ρ): this is the first equivalence. Where ς2^k ≥ 1 the scalings are
 ∼ (ς2^k)⁻¹ = r̂⁻¹; under S_ς (Section 13.6.1) the cell at r ∼ 2^k goes to the cell at r̂ = ς2^k with scaling r̂⁻¹, a
 scattering cell of tf near sctf, and the cells at r̂ ≲ 1 go to b-cells of tf near ztf; the weights become
-ρ_sctf^𝗋 ρ_ztf^(q−l) ς^l (ρ_tf ∼ ς there, and ρ_zf/ρ_tf is the ztf weight); and
+ρ_sctf^𝗋 ρ_ztf^(q−l) ς^l (ρ_tf ρ_zf ∼ ς, and ρ_zf is the ztf weight); and
 ‖w‖_(L²(|dx|)) = ς^(−2)‖S_ς w‖_(L²(|dx̂|)), as |dx̂| = ς⁴|dx|. The frequencies match as in Lemma 13.23 (c). This
 gives the second equivalence, with ς^(−2−l). ∎
 
@@ -11133,10 +11180,11 @@ in Ω̄. (2) Apply the first part of (3) to λ(v) := ⟨v, ũ⟩, v ∈ Ḣ^(−
 ‖ũ′‖ ≤ C‖λ‖, the claim. The exchanged case is the same. ∎
 
 **Lemma 14.25** (Property (D) at a compact boundary.) Let Ω ⊂ M be open, and suppose that ∂Ω is a compact
-smooth hypersurface in M. Then Ω has property (D) for every variable order 𝗌.
+smooth hypersurface in M, Ω lying locally on one side of it. Then Ω has property (D) for every variable
+order 𝗌.
 
 *Proof.* Fix σ; the property is qualitative. Let v ∈ Ḣ^(−𝗌)(Ω̄), and let ψ, ψ′ ∈ C_c^∞(M) equal 1 near ∂Ω, with
-supp ψ′ in the interior of {ψ = 1}.
+supp ψ in the union of the patches chosen below and supp ψ′ in the interior of {ψ = 1}.
 
 *Away from ∂Ω.* Let θ be 1 − ψ′ on Ω and 0 on M ∖ Ω; it is smooth, as ψ′ = 1 near ∂Ω, and θ = 1 on the support of
 (1 − ψ)v. Multiplication by θ is bounded on H^(−𝗌). Take φ_j ∈ C_c^∞(M) tending to (1 − ψ)v in H^(−𝗌) (C_c^∞ is dense,
@@ -11152,12 +11200,13 @@ on C_c^∞ in every H^t, as ϱ̂(εξ) → ϱ̂(0) = 1, hence strongly on H^(−
 C_c^∞ of the part of the patch in Ω, tends to ψ_iv in H^(−𝗌). ∎
 
 For the domains of the forward problems, the spatial domain {r > r_0} ⊂ X̃ has a compact smooth boundary in the
-interior of X̃, so it has property (D) for every order. Pairings of an extendible distribution with an element of
+interior of X̃, on one side of which it lies, so it has property (D) for every order by
+Lemma 14.25. Pairings of an extendible distribution with an element of
 C_c^∞(Ω) need no property of Ω.
 
 **Proposition 14.26** ([Hin26c, Proposition 3.18].) In the setting of (S9) with Ω ⊂ X open, the Fourier
 transform in t is an isomorphism (in the extendible case, for Ω with property (D) for 𝗌 at every σ, for instance Ω
-with a compact smooth boundary, Lemma 14.25)
+on one side of a compact smooth boundary, Lemma 14.25)
 
     Ḣ^𝗌_𝒱(ℝ × Ω̄) → L²(ℝ_σ; ⟨τσ⟩^(−𝗌) Ḣ^𝗌_(𝒱̂_σ)(Ω̄))     and     H̄^𝗌_𝒱(ℝ × Ω) → L²(ℝ_σ; ⟨τσ⟩^(−𝗌) H̄^𝗌_(𝒱̂_σ)(Ω)).
 
@@ -11168,7 +11217,16 @@ of Ω, the transform of ũ at σ being an extension of û(σ) but not the minima
 
     ‖u‖²_(H̄^𝗌) ≤ C sup_(‖v‖_(Ḣ^(−𝗌)) = 1) |∫ ⟨û(σ), v̂(σ)⟩ dσ|² ≤ C′ ‖û‖²_(L²(⟨τσ⟩^(−𝗌) H̄^𝗌_(𝒱̂_σ)));
 
-the converse inequality follows by applying (S9) to the minimal extension. ∎
+the converse inequality follows by applying (S9) to the minimal extension. Both maps are onto. In the
+supported case, ℱ⁻¹g for g in the target is supported in ℝ × Ω̄: by Plancherel it pairs to 0 with every test
+function v supported off ℝ × Ω̄, as v̂(σ) is supported off Ω̄ and g(σ) in Ω̄. In the extendible case, for f in the
+target put λ(v) := (2π)⁻¹∫ ⟨v̂(σ), f(σ)⟩ dσ, v ∈ C_c^∞(ℝ × Ω). The integrand pairs v̂(σ) ∈ C_c^∞(Ω), continuous in
+σ, with the distribution f(σ) on Ω, so it is measurable and needs no extension; with the minimal extension of
+f(σ), the first bound of Lemma 14.24 (1) at each σ, the Cauchy–Schwarz inequality and (S9) for −𝗌
+give |λ(v)| ≤ C‖f‖‖v‖_(H^(−𝗌)). Extended to H^(−𝗌)_𝒱(ℝ × X) with the same norm, λ is ⟨·, ũ⟩ for some
+ũ ∈ H^𝗌_𝒱(ℝ × X) with ‖ũ‖ ≤ C‖f‖ (Lemma 14.22 (2), without parameter). By Plancherel,
+∫ ⟨v̂(σ), (ℱũ)(σ) − f(σ)⟩ dσ = 0 for all such v; testing with v = φ(t)ψ(x), φ ∈ C_c^∞(ℝ) and ψ in a countable
+dense subset of C_c^∞(Ω), gives (ℱũ)(σ) = f(σ) on Ω for almost every σ, so u := ũ|_(ℝ×Ω) has û = f. ∎
 
 Hence Lemma 14.17, Lemma 14.18 and Lemma 14.21 hold for supported and extendible distributions. For the
 domain Ω of Definition 14.3, H^𝗌_e3b(Ω)^(•,−) denotes the space of restrictions to {r > r_0} of elements of
@@ -12059,7 +12117,9 @@ Symbols of C^((M))_ν S̃^𝗄 act with exact orders (Proposition 14.41 (a)), an
 order 𝗄 − κ for this ε, and as v ∈ H^(𝗌−κ), Ǎ_εw_t → Ǎ_εv strongly in H^((m−1)/2). Next, Ǎ_εLw_t = Ǎ_εT_tLv +
 Ǎ_ε[L, T_t]v. The first term tends to Ǎ_εLv in H^((1−m)/2): T_t → I strongly on H^(𝗌−m+1), applied to ΦLu; the part
 with [L, Φ]u is handled as in Step 0, uniformly in t, with Φ_0T_t(I − Φ) and Φ_0T_tL(I − Φ) in place of Φ_0(I − Φ)
-and Φ_0L(I − Φ) (Proposition 14.41 (e) with the expressions T_t and T_tL, τ_t being bounded in S̃⁰). For the second,
+and Φ_0L(I − Φ) (Proposition 14.41 (e) with the expressions T_t and T_tL, τ_t being bounded in S̃⁰). It also
+converges: (e) for the expressions T_t − I = Op(τ_t − 1) and (T_t − I)L bounds the differences by the norm of
+τ_t − 1 in S̃^δ, which tends to 0 (Lemma 14.40 (b)). For the second,
 L and T_t have the constant orders m and 0. So Proposition 14.41 (d), with a_1 = ℓ_f and a_2 = τ_t bounded in S̃⁰,
 shows that [L, T_t] is bounded of order m − 1, uniformly in t; and it tends to 0 as an operator of order m − 1 + δ,
 since τ_t → 1 in S̃^δ. Hence Ǎ_ε[L, T_t]v is bounded in H^((1−m)/2) uniformly in t and tends to 0 in 𝒟′, so weakly in
@@ -12102,7 +12162,7 @@ The a priori hypothesis Gu ∈ H^(𝗌−κ) is used only for the limits t → 0
 every κ ∈ (0, 1/4], every order 𝗌′ = 𝗌 − τ′ with 0 ≤ τ′ ≤ τ (τ > 0 a constant), and every open U with Γ ⊂ U ⊂ U_0, the
 hypotheses of Lemma 14.45 hold for (𝗌′, κ), for some localisers Φ_0, Φ_E as there, with K_1, supp φ_0 and
 supp φ_E inside U (near fibre infinity), with e_ε and φ_E supported in a closed set K_E(U) whose intersection with fibre
-infinity lies in U ∖ Γ, and with b_0 elliptic of order 𝗌′ on an open
+infinity lies in U ∖ Γ, with b_ε supported in K_1 for every ε, and with b_0 elliptic of order 𝗌′ on an open
 neighbourhood U′ of Γ: b_0⁻¹ ∈ C^((M))_ν S̃^(−𝗌′) on U′ near fibre infinity. Let G be elliptic on Ū_0. Then there are
 a neighbourhood U_* of Γ and a closed set K_E^* missing Γ such that, for E elliptic on K_E^* and B ∈ C^∞_b Ψ⁰_e3b
 carried by χ and microsupported in U_*, in the strong sense,
@@ -12118,7 +12178,7 @@ auxiliary operator of (R1) of Section 14.8.3 for G and E, with g_j smooth on the
 which the step from ‖G_(j−1)Lu‖ to ‖GLu‖ below and the next step need. Then
 ‖G_ju‖_(𝗌_j) ≤ C(‖B_0^((j))u‖ + ‖χu‖_(−N)). This is the parametrix argument of the proof of Theorem 14.44, with
 B_0^((j)) = Op(b)Φ_0, b := b_0^((j)) and Φ_0 := Φ_0^((j)), of order 𝗌_j + δ, in place of L, and q := χ̃ab⁻¹ in place of
-χ̃aℓ⁻¹. As φ_0 = 1 on supp b ⊃ U′_j ⊃ supp χ̃, the identity qbφ_0 = χ̃a = a of symbols is exact, so
+χ̃aℓ⁻¹. As φ_0 = 1 near K_1 ⊃ supp b ⊃ U′_j ⊃ supp χ̃, the identity qbφ_0 = χ̃a = a of symbols is exact, so
 
     Op(q)B_0^((j)) − A = (Op(q)Op(b) − Op(qb))Φ_0 + (Op(qb)Φ_0 − Op(qbφ_0)) − R_A
 
@@ -12130,7 +12190,7 @@ conclusion of step j − 1, and gives
 
     ‖B_0^((j))u‖ ≤ C(‖G_(j−1)Lu‖_(𝗌_j−m+1) + ‖Eu‖_(𝗌_j) + ‖G_(j−1)u‖_(𝗌_j−1/2+δ_0) + ‖χu‖_(−N)).
 
-Take δ_0 ≤ 1/4 − κ, which is positive as J > 4τ, so that 𝗌_j − 1/2 + δ_0 ≤ 𝗌_(j−1). Lemma 14.45 at step j
+As δ_0 ≤ 1/4 and κ < 1/4 (J > 4τ), 𝗌_j − 1/2 + δ_0 = 𝗌_(j−1) + κ + δ_0 − 1/2 ≤ 𝗌_(j−1). Lemma 14.45 at step j
 applies with G_(j−1) in the role of G, which is elliptic on Ū_(j−1) ⊃ K_1 ∪ supp φ_0 ∪ supp φ_E near fibre infinity,
 and with E, which is elliptic on K_E^* ⊃ K_E(U_(j−1)) ⊃ supp φ_E near fibre infinity. In its bound, for j ≥ 2,
 ‖G_(j−1)Lu‖_(𝗌_j−m+1) ≤ C(‖GLu‖_(𝗌−m+1) + ‖χ_*Lu‖_(−N−m)) by Lemma 14.30 (c), with χ_* of (R2) of Section 14.8.3
@@ -12209,7 +12269,8 @@ curve that meets the slice once. 𝖧z = 1 and 𝖧y = 0 hold by construction. �
 
 **Proposition 14.49** Let ς ∈ {1, −1} and 𝖧_f := ς𝖧 (the forward field). Let γ : [0, T] → ᵉ³ᵇS*M̃ be an
 injective integral curve of 𝖧_f with 𝖧_f ≠ 0 on it (it need not lie in Char(L); the proof does not use it). Let 𝗌 be a
-variable order with 𝖧_f𝗌 ≤ 0 on a neighbourhood of γ([0, T]) in ᵉ³ᵇS*M̃, and let E be elliptic at γ(0). Then there are
+variable order with 𝖧_f𝗌 ≤ 0 on a neighbourhood of γ([0, T]) in ᵉ³ᵇS*M̃, or, in the second form, with 𝖧_f𝗌 ≤ 0 at
+the points of Char(L) in such a neighbourhood, and let E be elliptic at γ(0). Then there are
 B ∈ C^∞_b Ψ⁰_e3b, elliptic on γ([0, T]), and G, both microsupported in any given neighbourhood of γ([0, T]) (near fibre
 infinity, and carried by χ), such that in the strong sense
 
@@ -12331,8 +12392,10 @@ where ‖B_εw‖_(−1/2+δ/2) ≤ C‖w‖_(𝗌−1/2+δ), b_ε being bounded
 
     ς⟨C_(ǎ_ε)w, w⟩ ≤ −(1/2)‖B_εw‖² + ‖E_εw‖² + C‖w‖²_(𝗌−1/2+δ).
 
-This is (14.16) for 2^(−1/2)b_ε, e_ε and 2^(1/2)z_ε, with δ_0 := δ. The other hypotheses of Lemma 14.45
-hold by the construction, with d_0 large enough that the norms used are among those available: d_0 − 2 ≥ M′ + 2 for the
+This is (14.16) for 2^(−1/2)b_ε, e_ε and 2^(1/2)z_ε, with δ_0 := δ; this δ is the loss in the
+orders of the remainders above, taken in (0, 1/4], not the size δ of the box. The other hypotheses of
+Lemma 14.45 hold by the construction, with d_0 large enough that the norms used are among those available:
+d_0 − 2 ≥ M′ + 2 for the
 M of Proposition 14.41 at the orders involved and index 1, called M′ here.
 
 *Conclusion.* The hypotheses of Lemma 14.46 hold with Γ := γ([0, T]). For each U ⊃ Γ shrink δ and δ_1, and the
@@ -12355,7 +12418,69 @@ the box of 𝖧 with 2δ and 2δ_1, which has the properties required above by t
 on the coefficients, the same δ, δ_1 and C_z serve, and so do the same ζ and the same localisers once (z′, y′) is within
 min(δ/16, δ_1/2) of (z, y). Indeed φ_0 and ζ are 1 near the box of 𝖧 with 2δ and 2δ_1. φ_E is 1 near
 {z ∈ [−3δ/2, −δ/4], |y| ≤ 3δ_1/2}, which contains the E-set {z′ ∈ [−δ, −δ/2], |y′| ≤ δ_1} of 𝖧′, as there
-z ∈ (−17δ/16, −7δ/16) and |y| < 3δ_1/2. And supp φ_E ⊂ {z ≤ −δ/8} misses γ′([0, T]) ⊂ {z > −δ/16}. ∎
+z ∈ (−17δ/16, −7δ/16) and |y| < 3δ_1/2. And supp φ_E ⊂ {z ≤ −δ/8} misses γ′([0, T]) ⊂ {z > −δ/16}.
+
+*The second form.* Suppose now that 𝖧_f𝗌 ≤ 0 only at the points of Char(L) in a neighbourhood 𝒩 of γ([0, T]). Put
+ℓ_∞ := ρ_∞^mℓ, homogeneous of degree 0, so that Char(L) = {ℓ_∞ = 0}, and F := 𝖧_f𝗄 = 𝖧_f𝗌. As
+H_(ℓ_∞) = ρ_∞^mH_ℓ + ℓH_(ρ_∞^m),
+
+    𝖧 = ρ_∞⁻¹H_(ℓ_∞) − mℓ_∞ρ_∞⁻²H_(ρ_∞),
+
+so in the charts of ρℬ, with coordinates (x, ω) on the cosphere bundle, the coefficients of 𝖧 are at most
+C_ρ(|dℓ_∞| + |ℓ_∞|), dℓ_∞ being the differential in these coordinates and C_ρ depending only on ρ_∞ and the charts.
+In those charts the coordinate vector fields are, uniformly, bounded combinations of b-vector fields (the proof of
+Lemma 14.47), and 𝖧, continuous and nonzero on γ([0, T]), has near each of its points a coefficient bounded
+away from 0 in a local frame of b-vector fields. So on a neighbourhood of γ([0, T]) the largest coefficient of 𝖧 in
+the charts is at least 2C_ρc_ℓ for some c_ℓ > 0, and there |dℓ_∞| ≥ c_ℓ wherever |ℓ_∞| ≤ c_ℓ, uniformly in the charts
+and up to the faces. Take δ and δ_1 so small that the box with 4δ and 4δ_1 lies in O, in 𝒩 and in that
+neighbourhood; this replaces the condition that the box with 2δ and 2δ_1 lie in the set where 𝖧_f𝗌 ≤ 0. Let 𝖵 be the
+vector field, defined where |dℓ_∞| > c_ℓ/2, that in each chart of ρℬ is the coordinate gradient of ℓ_∞ divided by its
+squared length, patched with a uniformly smooth partition of unity subordinate to the charts. Then 𝖵ℓ_∞ = 1, the
+coefficients of 𝖵 are at most C/c_ℓ, and they have d_0 − 1 derivatives bounded in the charts, as ℓ_∞ has d_0. As z
+and y have bounded derivatives in the charts (Lemma 14.48), there is d_ℓ > 0 such that a curve of length less
+than d_ℓ that starts in K_3 := {z ∈ [−3δ, T + 3δ], |y| ≤ 3δ_1} stays in the box with 4δ and 4δ_1. Fix
+η_ℓ ∈ (0, c_ℓ] with Cη_ℓ < c_ℓd_ℓ. For p ∈ K_3 with |ℓ_∞(p)| < η_ℓ, the curve s ↦ exp(−sℓ_∞(p)𝖵)p, s ∈ [0, 1], is
+then defined, of length less than d_ℓ, with ℓ_∞ = (1 − s)ℓ_∞(p) along it, and its end point lies in Char(L) ∩ 𝒩,
+where F ≤ 0. Along it, Hadamard's lemma gives F(p) − F(exp(−ℓ_∞(p)𝖵)p) = ℓ_∞(p) ∫_0^1 (𝖵F)(exp(−sℓ_∞(p)𝖵)p) ds.
+With ψ as above and ψ_ℓ := ψ(ℓ_∞/η_ℓ), put on K_3, and extend homogeneously of degree 0 as z and y,
+
+    f_−(p) := ψ_ℓ(p)F(exp(−ℓ_∞(p)𝖵)p),     g̃(p) := ψ_ℓ(p) ∫_0^1 (𝖵F)(exp(−sℓ_∞(p)𝖵)p) ds + (1 − ψ_ℓ(p))F(p)/ℓ_∞(p).
+
+Then F = f_− + g̃ℓ_∞ and f_− ≤ 0 on K_3, and |ℓ_∞| ≥ η_ℓ/2 on supp(1 − ψ_ℓ). F has d_0 − 1 derivatives bounded in the
+charts (Lemma 14.47 (b)), and so has the flow of 𝖵 for bounded times (Gronwall's inequality, as in
+Lemma 14.47 (c)); so f_− has d_0 − 1 derivatives and g̃ has d_0 − 2, as the commutant symbols.
+
+In the proof above put f_− in place of 𝖧_f𝗄 in the last term of Q_ε, and so in λ, and let W be the set where (z, y)
+are defined, ρ_∞ < 1, z ∈ (−3δ, T + 3δ) and |y| < 3δ_1. Everything above then holds, except that the identity for
+𝖧_f(ǎ_ε²) acquires the term 2ǎ_ε²g̃ℓ_∞ log ρ_∞⁻¹. As μρ_∞^m = ρ_∞ and ζ = 1 on supp ǎ_ε, modulo symbols of order −∞
+
+    ςH_ℓ(ǎ_ε²) = −b_ε² − b_(e,ε)² + e_ε² + q_εℓ,     q_ε := ǎ_ε²υ,     υ := 2ζg̃ρ_∞ log ρ_∞⁻¹.
+
+υ does not depend on ε and is bounded in C^((d_0−2))_1 S̃^(−1+δ) for every δ > 0, so q_ε is bounded in the class of
+order 2𝗌 − m + δ, real and scalar. Put Υ_ε := Ǎ_ε^*Op(υ)Ǎ_εL, of order 2𝗌 + δ. By Proposition 14.41 (b), (c), with
+φ_0ǎ_ε = ǎ_ε, ℓ_f − ℓ Id of order m − 1 and R_L of every order, Op(q_εℓ) − Υ_ε has order 2𝗌 − 1 + δ uniformly in ε.
+So the paragraphs on the commutator and on positivity give
+
+    ς⟨C_(ǎ_ε)w, w⟩ ≤ −(1/2)‖B_εw‖² + ‖E_εw‖² + Re⟨Op(υ)Ǎ_εLw, Ǎ_εw⟩ + C‖w‖²_(𝗌−1/2+δ),
+
+which is (14.16) with the term Re⟨Υ_εw, w⟩ = Re⟨Op(υ)Ǎ_εLw, Ǎ_εw⟩ added on its right. Lemma 14.45
+holds with this term added in (iii), with two additions to its proof. In Step 1, for fixed ε,
+⟨Op(υ)Ǎ_εLw_t, Ǎ_εw_t⟩ = ⟨Ǎ_εLw_t, Op(υ)^*Ǎ_εw_t⟩ tends to the same expression at v: Op(υ)^* has order −1 + δ ≤ 0,
+and Step 1 shows that Ǎ_εw_t → Ǎ_εv strongly in H^((m−1)/2) and Ǎ_εLw_t → Ǎ_εLv weakly in H^((1−m)/2). In Step 2,
+Ǎ_ε maps H^(𝗌−1+δ) to H^((m−1)/2−1+δ) and Op(υ)^* maps that space to H^((m−1)/2), uniformly in ε
+(Proposition 14.41 (a), (c)), so by (14.18)
+
+    |⟨Op(υ)Ǎ_εLv, Ǎ_εv⟩| ≤ ‖Ǎ_εLv‖_((1−m)/2) ‖Op(υ)^*Ǎ_εv‖_((m−1)/2) ≤ C(‖GLu‖_(𝗌−m+1) + ‖χu‖_(−N))‖v‖_(𝗌−1+δ),
+
+and for δ ≤ 1/2, ‖v‖_(𝗌−1+δ) ≤ C‖v‖_(𝗌−1/2+δ_0) is bounded by (c) of Step 2; so the new term is bounded by the right
+side of (14.17), which therefore holds. Lemma 14.46 uses the hypotheses of Lemma 14.45 only to
+apply it and obtain (14.17), at the orders 𝗌_j, for which 𝖧_f𝗌_j = 𝖧_f𝗌; so it holds with (iii) so
+modified, and the conclusion follows as above. For L′ near L with 𝖧′_f𝗌 ≤ 0 at the points of Char(L′) in 𝒩, the
+largest coefficient of 𝖧′ on the box with 4δ and 4δ_1 is at least C_ρc_ℓ, so the construction applies to L′, with
+ℓ′_∞, 𝖵′ and F′ := 𝖧′_f𝗄 on the same K_3 and with c_ℓ/2 and η_ℓ/2 in place of c_ℓ and η_ℓ; if Char(L′) misses the
+box with 4δ and 4δ_1, then |ℓ′_∞| ≥ η_ℓ/2 on K_3, so f′_− = 0 and g̃′ = F′/ℓ′_∞. The curve of 𝖧′_f need not lie in
+Char(L′). The bounds of f′_− and g̃′ are uniform, so the same W, ζ, C_z and localisers serve, and the constants depend
+in addition only on c_ℓ, η_ℓ and d_ℓ. ∎
 
 #### 14.13.3 The global estimate
 
@@ -12370,7 +12495,7 @@ supp χ disjoint from I⁰ ∪ K⁻ and WF′(B) ⊂ Ell(G). Suppose:
 remaining in Ell(G);
 
 (B) 𝖧𝗌 ≤ 0 on a neighbourhood in ᵉ³ᵇS*M̃ of the union of these backward segments, up to their first entry into
-Ell(E).
+Ell(E); or, the second form of (B), 𝖧𝗌 ≤ 0 at the points of Char(L) in such a neighbourhood.
 
 If χu ∈ H^(−N), GLu ∈ H^(𝗌−m+1) and Eu ∈ H^𝗌, then Bu ∈ H^𝗌 and
 
@@ -12382,8 +12507,10 @@ holds on the same neighbourhood. The proof uses (A) and (B) for L only, and (B) 
 perturbed operator; the perturbed backward curves reach Ell(E) within a slightly larger time, by the continuity of the
 flow in the field (Lemma 14.47 (c)), as in (O) of Section 14.14.
 
-*Proof.* Let α ∈ WF′(B) ∩ Char(L) and t_α := inf{t ≥ 0 : exp(−t𝖧)α ∈ Ell(E)} ≤ T_0. 𝖧 ≠ 0 along the backward curve,
-for a stationary point outside Ell(E) would never reach it. Take t′_α slightly larger than t_α with
+*Proof.* Let α ∈ WF′(B) ∩ Char(L) and t_α := inf{t ≥ 0 : exp(−t𝖧)α ∈ Ell(E)} ≤ T_0. If α ∈ Ell(E), then
+‖B_αu‖_𝗌 ≤ C(‖Eu‖_𝗌 + ‖χu‖_(−N)) by Lemma 14.30 (c), for any B_α ∈ C^∞_b Ψ⁰_e3b carried by χ, elliptic at α
+and microsupported in Ell(E) ∩ Ell(G); so let α ∉ Ell(E). Then 𝖧 ≠ 0 along the backward curve, for a stationary
+point outside Ell(E) would never reach it. Take t′_α slightly larger than t_α with
 exp(−t′_α𝖧)α ∈ Ell(E). The curve γ_α(t) := exp((t − t′_α)𝖧)α, t ∈ [0, t′_α], is injective, with t′_α taken below the
 infimum of periods if the orbit is periodic. Indeed, a self-intersection would make the orbit periodic with period at
 most t′_α, and then the backward curve would have entered Ell(E) at an earlier time. It lies in Char(L), as ℓ is
@@ -12401,12 +12528,16 @@ C Σ_i ‖B_(α_i)u‖_𝗌 + C‖χu‖_(−N). The strong sense and the unifor
 Theorem 14.44.
 
 For a small perturbation L′ the same α_i serve. If α_i ∉ Char(L), it lies in Ell(L′) with a comparable bound. If
-α_i ∈ Char(L), Proposition 14.49, which does not ask its curve to be characteristic, applies to the integral curve of
-𝖧′ ending at α_i, with the same δ, δ_1 and M and the same shrinkings in Lemma 14.46 (the last paragraph of the
-proof of Proposition 14.49). By Lemma 14.47 (c) that curve stays close to γ_(α_i), and the sets on which its
-b_0^((j)) are elliptic contain fixed neighbourhoods of γ_(α_i)([0, t′_(α_i)]); a B_(α_i) microsupported in these serves
+α_i ∈ Char(L) ∩ Ell(E), its bound, from Lemma 14.30 (c), does not involve L and serves unchanged. If
+α_i ∈ Char(L) ∖ Ell(E), Proposition 14.49, which does not ask its curve to be characteristic, applies to the
+integral curve of
+𝖧′ ending at α_i, with the same δ, δ_1 and M and the same shrinkings in Lemma 14.46 (the paragraph on the
+uniformity in the proof of Proposition 14.49, and under the second form of (B) the last paragraph of that proof). By
+Lemma 14.47 (c) that curve stays close to γ_(α_i), and the sets on which its b_0^((j)) are elliptic contain fixed
+neighbourhoods of γ_(α_i)([0, t′_(α_i)]); a B_(α_i) microsupported in these serves
 for L′ too. The resulting operators remain jointly elliptic on WF′(B), once the B_(α_i) are chosen elliptic on open sets
-that still cover WF′(B) when shrunk slightly.
+that still cover WF′(B) when shrunk slightly. Under the second form of (B), Proposition 14.49 is used in its second
+form, for L and for L′.
 
 *The index.* The regularity used is that of Theorem 14.44, of Lemma 14.32 (a) and of Proposition 14.49. In
 the last, d_0 − 2 ≥ M′ + 2, with M′ the number of Proposition 14.41 for index 1 at the orders 𝗌, 𝗄 = 𝗌 − (m − 1)/2,
@@ -12414,7 +12545,9 @@ m and those of Lemma 14.46, whose τ, J and κ are fixed by 𝗌 and N (τ := ma
 above 4τ, κ := τ/J); the flow box of Lemma 14.48 has d_0 − 1 derivatives whatever the curve; Lemma 14.42
 and Lemma 14.43 keep the number of derivatives. The curves γ_α, the localisers, the cut-offs and the operators
 B_α, G_α, B, E, G enter only through Proposition 14.41 (e) and exact identities of symbols, hence only the constants.
-So d_0 depends only on m, 𝗌 and N. ∎
+Under the second form of (B), the symbol g̃ of Proposition 14.49 has d_0 − 2 derivatives, as the commutant symbols,
+and υ, q_ε and q_εℓ have the orders −1 + δ, 2𝗌 − m + δ and 2𝗌 + δ, which join those at which M′ is taken; the count
+is unchanged. So d_0 depends only on m, 𝗌 and N. ∎
 
 **Remark 14.51** (The hypotheses of Theorem 14.50.) [Hin26c, Proposition 3.24] asks for 𝖧𝗌 ≤ 0
 only "in a neighborhood of WF′_e3b(B) ∩ Char_e3b(L) within Char_e3b(L)" (p. 70). That does not suffice. Take L = D_t in
@@ -12422,7 +12555,13 @@ one unit cell, so that 𝖧 = ∂_t, and 𝗌 = 𝗌(t) equal to s_0 near Ell(E)
 so that 𝖧𝗌 = 0 near WF′(B). Let u = χ(t)v(x), with χ = 1 near the segments and v ∈ H^(s_0) ∖ H^(s_0+ε) microlocally at
 a point of {τ = 0}. Every hypothesis of that statement holds and its right side is finite, but Bu ∉ H^𝗌: propagation
 does not gain regularity. Theorem 14.50 asks for 𝖧𝗌 ≤ 0 on a neighbourhood in phase space of the whole backward
-segments, the standard form of the hypothesis ([Vas18, Theorem 5.3]; Proposition 11.25 (d)). The Hamilton vector field of
+segments, the standard form of the hypothesis ([Vas18, Theorem 5.3]; Proposition 11.25 (d)), or, in its second form,
+only at the points of Char(L) in such a neighbourhood; what fails in [Hin26c] is the localisation near WF′(B), not the
+restriction to Char(L). The orders used with Theorem 14.50 in Chapter 16, Chapter 17 and Chapter 19 are
+non-increasing along the future flow on the characteristic set only, so these uses rest on the second form. It is
+also the form preserved when L is multiplied by a positive function a: H_(aℓ) = aH_ℓ + ℓH_a, so on Char(L) the field
+is only multiplied by a, while off it the term ℓH_a can change the sign of 𝖧𝗌. The example above fails both forms,
+as 𝖧𝗌 > 0 at points of the segment, which lies in Char(L). The Hamilton vector field of
 [Hin26c] is taken on ᵉ³ᵇS*M̃ ([Hin26c, pp. 54 and 71]), which presupposes principal symbols with a continuous extension
 there; so the elements of 𝒫_m are taken classical (Theorem 14.44 needs no such restriction). [Hin26c, p. 71] takes 𝖧
 continuous on all of ᵉ³ᵇS*M̃ because the coefficients of L_1 vanish at ∂M̃; they vanish at the faces ℐ⁺, ι⁺ and K⁺, which
@@ -12466,7 +12605,8 @@ curve that stays in a fixed compact neighbourhood in U of exp(−[t, t′_α]�
 fixed compact neighbourhood of exp(−t′_α𝖧)α in Ell(E). Finitely many such neighbourhoods cover the compact set T. Their
 union, together with a neighbourhood in Ell(G) of the compact set WF′(B) ∖ U disjoint from Char(L), is U_T. The flow is
 continuous although 𝖧 is only continuous at ∂M̃: its integral curves are unique, and limits of integral curves are
-integral curves (Lemma 14.47 (c)). When 𝖧𝗌 ≤ 0 on U, the hypotheses of (L4) below therefore hold for (B′, E′, G′)
+integral curves (Lemma 14.47 (c)). When 𝖧𝗌 ≤ 0 on U, or at the points of Char(L) in U, the hypotheses of (L4)
+below therefore hold for (B′, E′, G′)
 whenever WF′(B′) ⊂ U_T, E′ is elliptic on K_E and G′ is elliptic on K_U ∪ WF′(B′). Below, "slightly larger" and
 "slightly smaller" operators refer to such choices.
 
@@ -12503,12 +12643,14 @@ of Ω̄, which meets ∂M̃ only in ℐ⁺, ι⁺ and K⁺ (Section 14.1). Over 
 ᵉ³ᵇS*M̃, as the coefficients of L_1 vanish at ℐ⁺, ι⁺ and K⁺ ([Hin26c, p. 71]; Lemma 14.47). Suppose that
 WF′(B) ⊂ Ell(G), that the backward integral curves of 𝖧 from WF′(B) ∩ Char(L) reach Ell(E) in uniformly finite time
 while remaining in Ell(G), and that 𝖧𝗌 ≤ 0 on a neighbourhood in ᵉ³ᵇS*M̃ of the union T of these backward segments, up
-to their first entry into Ell(E). If χu ∈ H^(−N), GLu ∈ H^(𝗌−m+1) and Eu ∈ H^𝗌, then Bu ∈ H^𝗌 and
+to their first entry into Ell(E), or, in the second form, at the points of Char(L) in such a neighbourhood.
+If χu ∈ H^(−N), GLu ∈ H^(𝗌−m+1) and Eu ∈ H^𝗌, then Bu ∈ H^𝗌 and
 
     ‖Bu‖_(H^𝗌_e3b) ≤ C(‖GLu‖_(H^(𝗌−m+1)_e3b) + ‖Eu‖_(H^𝗌_e3b) + ‖χu‖_(H^(−N)_e3b)),
 
 with C locally uniform for perturbations of L_0, L_1, L_2 in Diff^m_e3b, C^(d_0,(2δ,δ,δ))_e3b 𝒫_m and
-C^(d_0)_e3b 𝒫_(m−1) with real principal symbols, for which 𝖧′𝗌 ≤ 0 on the same neighbourhood of T; the proof uses the
+C^(d_0)_e3b 𝒫_(m−1) with real principal symbols, for which 𝖧′𝗌 ≤ 0 on the same neighbourhood of T, or, in the
+second form, at the points of Char(L′) in it; the proof uses the
 other hypotheses for L only, and the perturbed backward curves reach Ell(E) within a slightly larger time, by the
 continuity of the flow in the field (Lemma 14.47 (c)).
 
@@ -12726,7 +12868,8 @@ WF′(B_1) ⊂ Ell(B_2) (Lemma 14.30 (a)). So, by Lemma 14.30 (c),
 
     ‖B_1D^(k−j)u‖_(H^𝗌) ≤ C(‖B_2u‖_((𝗌;k−j)) + ‖χu‖_((𝗌_0;k−j))).    (14.28)
 
-Also ‖χD^(k−j)u‖_(H^(𝗌_0)) ≤ C‖χu‖_((𝗌_0;k−j)), as in Proposition 14.52. This is (14.27).
+Also ‖χD^(k−j)(χu)‖_(H^(𝗌_0)) ≤ C‖χu‖_((𝗌_0;k−j)), by Lemma 14.30 (a), u having been
+replaced by χu. This is (14.27).
 
 *The case k > d̃.* If j ≤ d̃, the argument just given bounds the left side by the first line of (14.27). If
 j ≥ k − d̃, it bounds it by ‖D^jℓ‖_(C^(d_0)_e3b) ≤ C‖ℓ‖_(C^((d_0;k))) times ‖B_2u‖_((𝗌;d̃)) + ‖χu‖_((𝗌_0;d̃)), the
@@ -12869,7 +13012,8 @@ commutators of the fixed operators with the V_j. Its principal symbol is ℓ Id 
 C^(d_0)-norms bounded by C‖𝐋‖_((d_0;1)). If D bounds the kernel ranges of the operators of 𝒫_m and 𝒫_(m−1), those of
 its operators are at most D + ϵ_ϑ, once and for all: L^((k)) is built from the fixed L_(α_i,ν) at every k. Apply (L4)
 to it, with the cut-off χ_1 := h_♭(χ) of (R3) and with operators chosen as follows. Let T be as at the
-beginning of Section 14.14, and U ⊂ Ell(G) a neighbourhood of T on which 𝖧𝗌 ≤ 0. Apply (O) to U, giving U_T, K_E and
+beginning of Section 14.14, and U ⊂ Ell(G) a neighbourhood of T with 𝖧𝗌 ≤ 0 on U, or, in the
+second form, at the points of Char(L) in U. Apply (O) to U, giving U_T, K_E and
 K_U, and again to U_T ∩ U in place of U, giving U′_T ⊂ U_T, K′_E and K′_U ⊂ U_T. Take B_1 with WF′(B) ⊂ Ell(B_1) and
 WF′(B_1) ⊂ U′_T, E_1 elliptic on K′_E with WF′(E_1) ⊂ Ell(E), and G_1, G_2, G_3 microsupported in U_T, with G_1 elliptic
 on K′_U ∪ WF′(B_1), WF′(G_1) ⊂ Ell(G_2) and WF′(G_2) ⊂ Ell(G_3), all auxiliary operators of (R1) for B, E and G. They
@@ -14393,7 +14537,7 @@ p in the charts i and l. For i = 1 the result is ∂_bH · D𝒮_Φβ = Dβ · D
     ∂_bH · D^i𝒮_Φβ = D^iβ[(D_w(Φ_y, Φ_a) + ∂_b(Φ_y, Φ_a)D𝒮_Φβ)^(⊗i)] + R_i,
 
 the term Dβ · ∂_b(Φ_y, Φ_a)D^i𝒮_Φβ being part of ∂_bH · D^i𝒮_Φβ. Here R_i (and −D_wΦ_b at i = 1) is a sum of products
-of derivatives of order ≤ i of β and of order ≤ i − 1 of 𝒮_Φβ, and of derivatives of order ≤ i of Φ (bounded by
+of derivatives of order ≤ i − 1 of β and of order ≤ i − 1 of 𝒮_Φβ, and of derivatives of order ≤ i of Φ (bounded by
 C_T). Every product in R_i contains a factor O(ϵρ(t)): either D^jβ with j ≥ 1; or D^j𝒮_Φβ with 1 ≤ j ≤ i − 1, bounded
 inductively; or a pure w-derivative of Φ_b, which is b D^j_w m^s_τ + D^j_w(Φ_b − Φ⁰_(τ,b)) at b = 𝒮_Φβ = O(ϵρ) by
 (G1) and (T2). In the leading term, |D_w(Φ_y, Φ_a)| ≤ Λ_τ + C_T(δ + ϵ₀)
@@ -15172,56 +15316,74 @@ U ∩ {ρ_+ ≥ (4𝔐)⁻¹}. So the set of (6) misses R ⊂ ι⁺, its base pr
 small, and E can be chosen elliptic on it with Schwartz kernel in (K ∖ ι⁺)², as (4) requires. The pattern gives
 (16.16). ∎
 
-**Proposition 16.14** (The outgoing radial set over ℐ⁺.) Let t_(*,−) ∈ ℝ. There are B, E, G with (1)
-operator wave front sets in any fixed neighbourhood of ∂R_(ℐ⁺,out) ∩ {t_*^♭ ≥ t_(*,−) − ½}; (2) Schwartz kernels in
-K × K for any fixed compact neighbourhood K ⊂ M̃ of cl(ℐ⁺ ∩ {t_* ≥ t_(*,−) − ½}); (3) B elliptic at ∂R_(ℐ⁺,out) ∩
-{t_*^♭ ≥ t_(*,−)}; (4) WF′(E) ∩ ∂R_(ℐ⁺,out) ⊂ {t_*^♭ ≤ t_(*,−) − ¼}; such that for all constants s > s_0 and α_I,
-α_+ with
+**Proposition 16.14** (The outgoing radial set over ℐ⁺.) Let t_(*,−) ∈ ℝ and ω_0 ∈ (0, 1]. There are B,
+E, G with (1) operator wave front sets in any fixed neighbourhood of ∂R_(ℐ⁺,out) ∩ {t_*^♭ ≥ t_(*,−) − ω_0/2}; (2)
+Schwartz kernels in K × K for any fixed compact neighbourhood K ⊂ M̃ of cl(ℐ⁺ ∩ {t_* ≥ t_(*,−) − ω_0/2}); (3) B
+elliptic at ∂R_(ℐ⁺,out) ∩ {t_*^♭ ≥ t_(*,−)}; (4) WF′(E) ∩ ∂R_(ℐ⁺,out) ⊂ {t_*^♭ ≤ t_(*,−) − ω_0/4}; such that for all
+constants s > s_0 and α_I, α_+ with
 
     α_I < −½ + p̄_1    (16.17)
 
-(p̄_1 of Definition 15.38, for P), (16.16) holds in the strong sense, for P = P_0 and every P with ε_P small.
+(p̄_1 of Definition 15.38, for P) and with t_(*,−) − ω_0/2 > 1 − η_0, η_0 ∈ (0, ½] being such that Lemma 17.2
+(iii) holds with it for the fibre inner product h_I of the proof, and with P standing for P^ext of Lemma 17.2
+below t_* = 1, (16.16) holds in the strong sense, for P = P_0 and every P with ε_P small.
 
 This is [Hin26c, Proposition 7.9] in dimension 4 + 1, with t_(*,+) = ∞ and with property (4) in the form stated (see
-Section 16.13).
+Section 16.13). The scale ω_0 of the time cut-off and the condition on t_(*,−) are added here: with them
+t_(*,−) can be taken at 1, the commutant staying where P^ext is given with the margin of the threshold.
 
 *Proof.* W′, ℓ, ρ, 𝖧, w as in Proposition 16.13. Let δ′ := ¼(p̄_1 − ½ − α_I) > 0, and let h_I be a smooth fibre inner
 product near cl(ℐ⁺ ∩ Ω) with Re_(h_I) p_1 ≥ p̄_1 − δ′ there. It is constructed as in Lemma 15.30: p_1 is continuous
 on the compact closure of ℐ⁺ ∩ Ω (with p̃_1 ∈ ρ_+^(ℓ_+) C_b tending to 0 at ι⁺), so Jordan scalings at points,
-continuity and a smooth partition of unity apply verbatim; h_I is extended independently of x_I. A is its frame. At R
-:= ∂R_(ℐ⁺,out) = {x_I = 0, ξ̂ = 0, η̂ = 0}, over all of ℐ⁺, 𝖧 = 0; ρ⁻¹𝖧ρ = 0, x_I⁻¹𝖧x_I = −1, ρ_+⁻¹𝖧ρ_+ = −ξ̂ = 0
-((15.16)); and 𝔭′ = −2 Re_(h_I) p_1 (Lemma 16.12). So at R
+continuity and a smooth partition of unity apply verbatim; h_I is extended independently of x_I. It is the h_I of
+(17.2) for this δ′, and A is its frame. Below t_* = 1 the operator is P^ext: near ℐ⁺ at t_* ∈ [½, 1] it has
+the normal form (17.1) (Lemma 17.2 (iii)), which at bounded times is that of Lemma 15.37 (proof of
+Lemma 17.1), and P^ext − P_0 is bounded by P − P_0 (its (ii)). So (15.16), Lemma 15.41 and
+Lemma 16.12, whose proofs use only these, hold for P^ext there, and Re_(h_I) p_1 ≥ p̄_1 − 2δ′ for
+t_* ∈ [1 − η_0, 1] (its (iii)). At R := ∂R_(ℐ⁺,out) = {x_I = 0, ξ̂ = 0, η̂ = 0}, over all of ℐ⁺, 𝖧 = 0; ρ⁻¹𝖧ρ = 0,
+x_I⁻¹𝖧x_I = −1, ρ_+⁻¹𝖧ρ_+ = −ξ̂ = 0 ((15.16)); and 𝔭′ = −2 Re_(h_I) p_1 (Lemma 16.12). So at R over
+{t_* ≥ 1 − η_0}
 
-    Q_ε = 4A⁻¹(Re_(h_I) p_1)A − 2 + 2·2α_I·(−1) ≥ 4(p̄_1 − δ′ − ½ − α_I) = 12δ′ =: 2c > 0,
+    Q_ε = 4A⁻¹(Re_(h_I) p_1)A − 2 + 2·2α_I·(−1) ≥ 4(p̄_1 − 2δ′ − ½ − α_I) = 8δ′ =: 2c > 0,
 
-by (16.17), independently of s_ε; near R, ρ⁻¹𝖧ρ is small as before.
+by (16.17) (over Ω, with δ′ in place of 2δ′, it is ≥ 12δ′), independently of s_ε; near R, ρ⁻¹𝖧ρ is small as
+before. No other part of R enters: supp Ψ lies in {t_*^♭ ≥ t_(*,−) − 7ω_0/16} (below), where t_* ≥ t_*^♭ > 1 − η_0
+(Lemma 15.35 (b), Lemma 17.2 (iv)), and the Schwartz kernels are taken in K × K with K ⊂ {t_* > 1 − η_0},
+as (2) allows.
 
 Put q := ξ̂² + |η̂|² and fix η_t ∈ C^∞(ℝ) with η_t = 0 on (−∞, −½], η_t = 1 on [−¼, ∞), η_t′ ≥ 0 and
-(η_t η_t′)^(1/2) smooth. The pattern (6) is applied with Γ the closure of R ∩ {t_*^♭ ≥ t_(*,−) − ⅜} in the compactified
-bundle, which is compact, and with U_0 inside the neighbourhood of (1). Given an open U with Γ ⊂ U ⊂ U_0, take
-λ ∈ (0, ⅛] and ψ_− := η_t((t_*^♭ − t_(*,−) + ⅜)/λ), which equals 1 for t_*^♭ ≥ t_(*,−) − ⅜ − λ/4, and put
-Ψ := ψ(𝔐_Σ ρ²ℓ) ψ(𝔐_R q) ψ(𝔐x_I) ψ_−, with λ small and 𝔐_Σ, 𝔐_R, 𝔐 large, so that supp Ψ lies in U near fibre
-infinity. On the characteristic set over ℐ⁺, with |η̂|² = ½ξ̂(2 − ξ̂),
+(η_t η_t′)^(1/2) smooth. The pattern (6) is applied with Γ the closure of R ∩ {t_*^♭ ≥ t_(*,−) − 3ω_0/8} in the
+compactified bundle, which is compact, and with U_0 inside the neighbourhood of (1). Given an open U with
+Γ ⊂ U ⊂ U_0, take λ ∈ (0, ω_0/8] and ψ_− := η_t((t_*^♭ − t_(*,−) + 3ω_0/8)/λ), which equals 1 for
+t_*^♭ ≥ t_(*,−) − 3ω_0/8 − λ/4, and put Ψ := ψ(𝔐_Σ ρ²ℓ) ψ(𝔐_R q) ψ(𝔐x_I) ψ_−, with λ small and 𝔐_Σ, 𝔐_R, 𝔐 large,
+so that supp Ψ lies in U near fibre infinity. On the characteristic set over ℐ⁺, with |η̂|² = ½ξ̂(2 − ξ̂),
 
     𝖧^0 q = −4ξ̂|η̂|² + 2(ξ̂ − 1)|η̂|² = −2(2 − ξ̂)ξ̂² − 2(1 − ξ̂)|η̂|² ≤ −q     for |ξ̂| ≤ ½,
 
 and off it, as in Proposition 16.13, 𝖧q ≤ −(4𝔐_R)⁻¹ on supp ψ′(𝔐_R q) within the support of the other factors. Near
 R, x_I⁻¹𝖧x_I ≤ −½. So ψ(𝔐_R q) and ψ(𝔐x_I) give +e*e terms, supported in {q ≥ (2𝔐_R)⁻¹} and {x_I ≥ (2𝔐)⁻¹}, both
 disjoint from R; ψ(𝔐_Σ ρ²ℓ) gives j_ε ℓ. The factor ψ_− gives 2λ⁻¹ η_t η_t′ 𝖧t_*^♭ · (other factors)², with η_t, η_t′
-evaluated at (t_*^♭ − t_(*,−) + ⅜)/λ. Whatever its sign, with C_t := 1 + sup|𝖧t_*^♭| over the support, it is
+evaluated at (t_*^♭ − t_(*,−) + 3ω_0/8)/λ. Whatever its sign, with C_t := 1 + sup|𝖧t_*^♭| over the support, it is
 e_−*e_− − b′_−*b′_− with e_−² := 2λ⁻¹ C_t η_t η_t′ (⋯)² and b′_−² := 2λ⁻¹ (C_t − 𝖧t_*^♭) η_t η_t′ (⋯)², both smooth
-squares, supported in {t_*^♭ ∈ [t_(*,−) − ⅜ − λ/2, t_(*,−) − ⅜ − λ/4]}. The localiser φ_E of the pattern (6) is taken
-supported, near fibre infinity, in U ∩ ({q ≥ (4𝔐_R)⁻¹} ∪ {x_I ≥ (4𝔐)⁻¹} ∪ {t_*^♭ ∈ [t_(*,−) − ⅜ − 3λ/4,
-t_(*,−) − ⅜ − λ/8]}). On R, q = x_I = 0, so the set of (6) meets R only where t_*^♭ ≤ t_(*,−) − ⅜ − λ/8; it misses Γ,
-as Lemma 16.5 requires, and its part off the last set has a neighbourhood that misses R. So E, elliptic on the
-union of these sets over the finitely many U of the iteration, can be chosen with WF′(E) ∩ R ⊂ {t_*^♭ ≤ t_(*,−) − ¼},
-which is (4); B is elliptic at Γ ⊃ R ∩ {t_*^♭ ≥ t_(*,−)}, which is (3). On the characteristic set over Ω°,
-𝖧t_*^♭ > 0 (Lemma 15.35 (2)), and e_− is the a priori term at earlier times; off it the sign of 𝖧t_*^♭ is not
-used. The pattern gives (16.16). Here supp Ψ is not compact in t_*^♭, but it is compact in M̃, its closure
-meeting ℐ⁺ ∩ ι⁺, where (15.16) holds uniformly. ∎
+squares, supported in {t_*^♭ ∈ [t_(*,−) − 3ω_0/8 − λ/2, t_(*,−) − 3ω_0/8 − λ/4]}. The localiser φ_E of the pattern
+(6) is taken supported, near fibre infinity, in U ∩ ({q ≥ (4𝔐_R)⁻¹} ∪ {x_I ≥ (4𝔐)⁻¹} ∪
+{t_*^♭ ∈ [t_(*,−) − 3ω_0/8 − 3λ/4, t_(*,−) − 3ω_0/8 − λ/8]}). On R, q = x_I = 0, so the set of (6) meets R only where
+t_*^♭ ≤ t_(*,−) − 3ω_0/8 − λ/8; it misses Γ, as Lemma 16.5 requires, and its part off the last set has a
+neighbourhood that misses R. So E, elliptic on the union of these sets over the finitely many U of the iteration, can
+be chosen with WF′(E) ∩ R ⊂ {t_*^♭ ≤ t_(*,−) − ω_0/4}, which is (4); B is elliptic at Γ ⊃ R ∩ {t_*^♭ ≥ t_(*,−)},
+which is (3). On the characteristic set over Ω°, 𝖧t_*^♭ > 0 (Lemma 15.35 (2)), and e_− is the a priori term at
+earlier times; off it, and below t_* = 1, the sign of 𝖧t_*^♭ is not used. The pattern gives (16.16). Here
+supp Ψ is not compact in t_*^♭, but it is compact in M̃, its closure meeting ℐ⁺ ∩ ι⁺, where (15.16) holds
+uniformly. ∎
 
-In both uses below, t_(*,−) ≤ ½. The kernel of E near its e_−-set can then be supported in {t_*^♭ < 1}², where the u of
-Theorem 16.2 vanishes, so that this part of ‖Eu‖ is zero. [Hin26c, Proposition 7.9] states the estimate for t_* ∈
+In both uses below, t_(*,−) = 1 and ω_0 = η_0/2, which the condition t_(*,−) − ω_0/2 > 1 − η_0 allows. The
+commutant then lies in {t_*^♭ ≥ 1 − 7η_0/32}: over Ω_* above {t_*^♭ = 1}, and below it in the collar of
+Lemma 17.2, where P^ext is given with the margin used above and u = 0. The e_−-set lies in
+{t_*^♭ ≤ 1 − 3η_0/16}. Quantise the part of E for it with Schwartz kernel within η_0/32 of the diagonal in t_*,
+which changes E by an operator of order −∞ with kernel in K × K, absorbed by the term ‖χ̃u‖; with K so close to ℐ⁺
+at these times that |t_*^♭ − t_*| < η_0/32 there (t_*^♭ = t_* over ℐ⁺, Lemma 15.35 (a)), its kernel lies in
+{t_* < 1 − η_0/8}² ⊂ {t_*^♭ < 1}², where the u of Theorem 16.2 vanishes, so that this part of ‖Eu‖ is zero.
+[Hin26c, Proposition 7.9] states the estimate for t_* ∈
 [t_(*,−), t_(*,+)] with t_(*,+) ≤ ∞. For finite t_(*,+) its proof uses H_G t_* ≥ 0 on the support of the commutant,
 which fails off the characteristic set near R: at x_I = 0, 𝖧t_*^♭ = t_* ξ̂, and ξ̂ < 0 occurs there. The case t_(*,+) <
 ∞ serves in [Hin26c] only for control near R at finite times, in Step 1 of its proof of Proposition 7.1, which
@@ -15372,7 +15534,8 @@ Op(x)Λ_ε − Op(xφ_ε) and Λ_εOp(x) − Op(φ_εx) are uniformly of order �
 expression T of order μ in the sense of Proposition 14.41 (f), [Λ_ε, T] is uniformly of order μ − 1, φ_ε being bounded
 in S̃⁰ with index 0; this is used without comment.
 
-(d) Half steps. Let J_0 := 5, the number of steps that Lemma 14.46 takes for τ = 1 with κ ≤ ¼. For δ_2 ∈ (0,
+(d) Half steps. Let J_0 := 5, the least integer above 4τ for τ = 1, the number of steps
+Lemma 14.46 takes, with step τ/J_0 = ⅕ < ¼ (not the regulariser exponent κ := 2 of (c)). For δ_2 ∈ (0,
 2^(−J_0−6) δ_1], so that 2^(J_0+4) δ_2 ≤ δ_1/4, let 𝒜(δ_2) := U(2^(J_0+2) δ_2) ∩ ({|ϕ^u| ≥ δ_2/16} ∪ {ρ_K ≥
 δ_2/16}), a closed set disjoint from Γ^u_(K⁺) by Lemma 16.16 (a). As U(δ) lies in the interior of U(2δ) for δ ≤
 δ_U (Lemma 16.16 (a) and its proof), an operator elliptic on U(2^(J_0+3) δ_2) can be microsupported in
@@ -15700,10 +15863,16 @@ Section 16.4 prove the same estimates.
 
 Three facts are used throughout. (P1) *Propagation.* Theorem 14.50, for L and with the weights put into the
 operator as in Section 16.1.2: control at order 𝗍 on an open set V gives control at order 𝗍 at every ϖ whose
-backward 𝖧-curve enters V in finite time, provided 𝖧𝗍 ≤ 0 along it and Pu is in H^(𝗍−1) near it; for a compact set of
+backward 𝖧-curve enters V in finite time, provided 𝖧𝗍 ≤ 0 at the points of the characteristic set near it (the
+second form of (B)) and Pu is in H^(𝗍−1) near it; for a compact set of
 such ϖ the entrance times are bounded, the flow being continuous on the compactified bundle. The orders 𝗌 and 𝗌 + 1
 are non-increasing along the future flow on ∂Σ⁺ for P (Proposition 15.43 (2)). (P2) *Initial surface.* As u = 0 in
-{t_*^♭ < 1}, u is controlled at every order there. (P3) *Dynamics.* Over M° every backward curve in ∂Σ⁺ reaches
+{t_*^♭ < 1}, u is controlled at every order there. A backward segment of (P1) that ends there crosses
+{t_*^♭ = 1}, and a neighbourhood of it leaves Ω_*, near ℐ⁺ also Ω, where P is not given. There P is replaced by
+P^ext of Lemma 17.2: it agrees with P on Ω, so that P^ext u = Pu, u being supported in Ω_*, and t_*^♭
+decreases along its backward flow across the collar below {t_*^♭ = 1} (its (iv)). The orders 𝗌 and 𝗌 + 1 are
+continued by their own formula (15.32), which keeps the sign of (P1) on {t_* ≥ 1/2} (*The order on the
+extension region* in Section 17.3.2). (P3) *Dynamics.* Over M° every backward curve in ∂Σ⁺ reaches
 {t_*^♭ = 1} at a finite parameter (Proposition 15.42); over ∂M the curves are those of P_0 (Lemma 15.41), described
 by Proposition 15.18, whose table we use with its notation R_ℋ, R^I_in, R^K_in, Γ_K, R^K_out, R^I_out.
 
@@ -15747,14 +15916,16 @@ the unstable manifold of ∂R_(∂K⁺,out) over ι⁺ (Lemma 15.9 (4)), so by t
 V_I. Over M°, it reaches {t_*^♭ < 1}. (P1) at order 𝗌 bounds ‖Eu‖_𝗌, and u is controlled at order 𝗌 on a neighbourhood
 V_(K,out) of ∂R_(∂K⁺,out).
 
-*Step 6: ∂R_(ℐ⁺,out).* Proposition 16.14 with t_(*,−) := ½, the orders (𝗌, 𝗌_0), constant near ∂R_(ℐ⁺,out)
-(Proposition 15.43 (5)), and (16.17) from (16.3). Its B is elliptic on ∂R_(ℐ⁺,out) ∩ {t_*^♭ ≥ ½},
-which contains all of it over Ω_*. The part of E from the cut-off ψ_− has kernel in {t_*^♭ < 1}², where u = 0 (the
-paragraph after Proposition 16.14). The rest of E is microsupported in a punctured neighbourhood of ∂R_(ℐ⁺,out). Let ϖ
-be a point of it in ∂Σ⁺. Over (ℐ⁺)°, its curve reaches {t_* = 1} backward (first row of the table). Over ℐ⁺ ∩ ι⁺ it is
-of type (R^I_in, R^I_out), and over (ι⁺)° of type (R^I_in, ·) or (R^K_out, R^I_out); it enters V_I ∪ V_(K,out). Over
-M°, it reaches {t_*^♭ < 1}. (P1) at order 𝗌 bounds ‖Eu‖_𝗌, and u is controlled at order 𝗌 on a neighbourhood V_(I,out)
-of ∂R_(ℐ⁺,out) ∩ {t_*^♭ ≥ ½}.
+*Step 6: ∂R_(ℐ⁺,out).* Proposition 16.14 with t_(*,−) := 1 and ω_0 := η_0/2, η_0 as in its condition for the α_I
+of (16.3), the orders (𝗌, 𝗌_0), constant near ∂R_(ℐ⁺,out) (Proposition 15.43 (5), and below t_* = 1 as
+continued in (P2)), and (16.17) from (16.3). Below t_* = 1 its operator is P^ext, and P^ext u = Pu
+(P2). Its B is elliptic on ∂R_(ℐ⁺,out) ∩ {t_*^♭ ≥ 1}, which is all of it over Ω_*. The part of E from the cut-off ψ_−
+has kernel in {t_*^♭ < 1}², where u = 0 (the paragraph after Proposition 16.14). The rest of E is microsupported in a
+punctured neighbourhood of ∂R_(ℐ⁺,out). Let ϖ be a point of it in ∂Σ⁺. Over (ℐ⁺)°, it lies in {t_* < 1}, where u = 0,
+or its curve reaches {t_* = 1} backward (first row of the table). Over ℐ⁺ ∩ ι⁺ it is of type (R^I_in, R^I_out), and
+over (ι⁺)° of type (R^I_in, ·) or (R^K_out, R^I_out); it enters V_I ∪ V_(K,out). Over M°, it reaches {t_*^♭ < 1}.
+(P1) at order 𝗌 bounds ‖Eu‖_𝗌, and u is controlled at order 𝗌 on a neighbourhood V_(I,out) of
+∂R_(ℐ⁺,out) ∩ {t_*^♭ ≥ 1}.
 
 *Conclusion.* Let ϖ ∈ ∂Σ⁺ over supp χ. If ϖ lies over M° or over ℐ⁺ at finite t_*, it is controlled at order 𝗌 by Step
 1 when ϖ ∉ 𝒱_out, with t^♯ > t_*^♭(ϖ), and by Step 6 when ϖ ∈ V_(I,out), choosing 𝒱_out inside V_(I,out). If ϖ lies
@@ -15766,7 +15937,8 @@ jointly elliptic there, and the elliptic estimate (Lemma 14.30 (c)), with the a 
 ‖u‖_(𝗌_0), gives (16.4), in the strong sense since every step propagates regularity.
 
 *Uniformity.* Each estimate used holds uniformly for P with ε_P small (Proposition 16.9–Proposition 16.14,
-Proposition 16.17, Theorem 14.44 and Theorem 14.50). The flow of P agrees with that of P_0 over ∂M, and over
+Proposition 16.17, Theorem 14.44 and Theorem 14.50, whose (B) holds for each such P in its second form, by
+Proposition 15.43 (2), which is stated for every g in its ball). The flow of P agrees with that of P_0 over ∂M, and over
 M° it differs by O(ε_P) in C¹ (Lemma 15.41 (a)), so the finitely many backward segments used above, which enter
 open sets in bounded times, have nearby segments for P with the same properties. d_0 is the largest of those required
 by the steps, at the orders 𝗌_0, 𝗌 and 𝗌 + 1. With Remark 16.3 this proves Theorem 16.2. ∎
@@ -15935,8 +16107,9 @@ In the estimates below, the operators B, E, G of an estimate of Section 16.3–S
 (1)–(4) listed there (wave front sets in a given neighbourhood, Schwartz kernels in a given set, B elliptic at Γ, and a
 condition on E). A finite union of closed sets each satisfying (4) satisfies (4); and an operator elliptic on such a
 union, with wave front set in a small neighbourhood of it, can be chosen to satisfy (4) again; for Proposition 16.14 it
-satisfies (4) with t_(*,−) + δ′ in place of t_(*,−), for any δ′ > 0, and since t_(*,−) is arbitrary there, starting the
-inductions below from t_(*,−) − kδ′ gives (4) as stated at the order k. We use this without comment.
+satisfies (4) with t_(*,−) + δ′ in place of t_(*,−), for any δ′ > 0, and since t_(*,−) may be lowered there by less
+than the room its condition leaves (3η_0/4 in Step 6 of Section 16.12), starting the inductions below from
+t_(*,−) − kδ′, with kδ′ less than that room, gives (4) as stated at the order k. We use this without comment.
 
 *The estimate for systems.* We say (E_𝔩) holds for a family on U_0 if, for every k ≥ 1, every neighbourhood U ⊂ U_0 of
 Γ and every χ̃ as in Lemma 16.20, there are B_k, E_k, G_k with properties (1)–(4), wave front sets in U and B_k
@@ -16120,7 +16293,9 @@ This is the analogue of [Hin26c, Propositions 7.8–7.9] in [Hin26c, Section 7.2
 *Proof.* Lemma 16.21–Lemma 16.23 with 𝔩 = 0, the family 𝒳_I and Lemma 16.24;
 ‖GLu‖_((s−1;k),(2α_I,α_+)) and ‖GPu‖_((s−1;k),(2α_I+2,α_++2)) are equivalent up to a microlocal error, W being a weight.
 The thresholds ((16.15) and (16.17)) concern the weights only and are unchanged by Lemma 16.24
-(d). ∎
+(d). Below t_* = 1, where Proposition 16.14 uses P^ext, Lemma 16.24 holds for P^ext: the proof of its (b) uses
+only the normal form of Lemma 15.37 with coefficients of class (d_0; k), which P^ext has at t_* ∈ [½, 1] by
+Lemma 17.2 (ii)–(iii), as in Lemma 17.16. ∎
 
 ### 16.9 The horizon
 
@@ -16294,7 +16469,8 @@ with 𝗍 ≤ 𝗌 + 1, and its tame version, Proposition 14.59, tamely.
 (P1_k) *Propagation.* Proposition 14.53, and its tame version Proposition 14.60, replace Theorem 14.50 in (P1) of
 Section 16.5. Their hypotheses on the flow, on the orders and on B, E, G are those of Theorem 14.50, which (P1)
 uses, and they give: control at order (𝗍; k) on V gives control at order (𝗍; k) at every ϖ whose backward 𝖧-curve
-enters V in finite time, provided 𝖧𝗍 ≤ 0 along it and Pu is in H^((𝗍−1;k)) near it. The weights are put into the
+enters V in finite time, provided 𝖧𝗍 ≤ 0 at the points of the characteristic set near it
+and Pu is in H^((𝗍−1;k)) near it. The weights are put into the
 operator as for k = 0 (Section 16.1.2): the conjugation by a weight w adds to L terms whose coefficients are those of
 L times the functions w⁻¹Vw and w⁻¹VV′w, V, V′ ∈ 𝒱_e3b, which are smooth with smooth b-derivatives
 (Section 16.6), so the conjugated operator has the form (14.22) at the regularity (d_0; k).
@@ -16333,12 +16509,12 @@ the order 𝗌. Its E has WF′(E) ∩ ∂W_out = ∅, and by Step 5 of Section 
 V_K ∪ V_Γ ∪ V_I or reach {t_*^♭ < 1}. (P1_k) at order (𝗌; k) bounds ‖Eu‖_(𝗌;k), and u is controlled at order (𝗌; k)
 on a neighbourhood V_(K,out) of ∂R_(∂K⁺,out).
 
-*Step 6: ∂R_(ℐ⁺,out).* Proposition 16.25 (for Proposition 16.14), with t_(*,−) := ½, the orders (𝗌, 𝗌_0) and
-(16.17) from (16.3). By its property (4), WF′(E) ∩ ∂R_(ℐ⁺,out) lies over {t_*^♭ ≤ ½}, where u = 0,
-and (P2) controls u at every order near it. The rest of WF′(E) lies in a punctured neighbourhood of ∂R_(ℐ⁺,out), from
-which, by Step 6 of Section 16.5, the backward curves reach {t_* = 1} or {t_*^♭ < 1} or enter V_I ∪ V_(K,out).
-(P1_k) at order (𝗌; k) bounds ‖Eu‖_(𝗌;k), and u is controlled at order (𝗌; k) on a neighbourhood V_(I,out) of
-∂R_(ℐ⁺,out) ∩ {t_*^♭ ≥ ½}.
+*Step 6: ∂R_(ℐ⁺,out).* Proposition 16.25 (for Proposition 16.14), with t_(*,−) := 1, ω_0 := η_0/2 and P^ext below
+t_* = 1, as in Step 6 of Section 16.5, the orders (𝗌, 𝗌_0) and (16.17) from (16.3). By its property
+(4), WF′(E) ∩ ∂R_(ℐ⁺,out) lies over {t_*^♭ ≤ 1 − η_0/8}, where u = 0, and (P2) controls u at every order near it. The
+rest of WF′(E) lies in a punctured neighbourhood of ∂R_(ℐ⁺,out), from which, by Step 6 of Section 16.5, the backward
+curves reach {t_* = 1} or {t_*^♭ < 1} or enter V_I ∪ V_(K,out). (P1_k) at order (𝗌; k) bounds ‖Eu‖_(𝗌;k), and u is
+controlled at order (𝗌; k) on a neighbourhood V_(I,out) of ∂R_(ℐ⁺,out) ∩ {t_*^♭ ≥ 1}.
 
 *Conclusion.* As in Section 16.5, every point of ∂Σ⁺ over supp χ has a neighbourhood on which u is controlled at
 order (𝗌; k), by Step 1 or Step 6, or by (P1_k) at order (𝗌; k) from one of the sets of Steps 2–6 or from {t_*^♭ < 1};
@@ -16378,9 +16554,10 @@ for in the proofs given here.
 (1) In [Hin26c, Proposition 7.9] the time cut-offs ψ_− = η(𝔐(t_(*,−) − t_*)) and ψ_+ = η(𝔐(t_* − t_(*,+))) have their
 arguments reversed: with η = 0 on (−∞, −½] and η = 1 on [0, ∞) they equal 1 before t_(*,−) and after t_(*,+). Its
 property (4), WF′(E) ∩ ∂R_(ℐ⁺,out) = ∅, does not hold as stated, as the term e_− lies on ∂R_(ℐ⁺,out) near t_* =
-t_(*,−); Proposition 16.14 (4) restricts it to {t_*^♭ ≤ t_(*,−) − ¼}. For finite t_(*,+) the proof there needs H_G t_*
-≥ 0 on the support of the commutant, for the symbol b_+ to be real. The cut-off to the characteristic set localises only
-to a neighbourhood of it, and off it, at x_I = 0, 𝖧t_*^♭ = t_* ξ̂ takes negative values, as ξ̂ < 0 occurs there.
+t_(*,−); Proposition 16.14 (4) restricts it to {t_*^♭ ≤ t_(*,−) − ω_0/4}. For finite t_(*,+) the proof there needs
+H_G t_* ≥ 0 on the support of the commutant, for the symbol b_+ to be real. The cut-off to the characteristic set
+localises only to a neighbourhood of it, and off it, at x_I = 0, 𝖧t_*^♭ = t_* ξ̂ takes negative values, as ξ̂ < 0
+occurs there.
 Proposition 16.14 is therefore stated for t_(*,+) = ∞ only. The case of finite t_(*,+) serves in Step 1 of the proof of
 [Hin26c, Proposition 7.1], and Section 16.5 does without it: finite times are controlled away from ∂R_(ℐ⁺,out), and
 Step 6 controls all of it at once.
@@ -16588,8 +16765,9 @@ by a constant times those of P − P_0;
 (iii) near ℐ⁺, P^ext has the form (17.1) with the data p_0, p̃_1 extended to t_* ∈ [1/2, 1], and
 (17.2) holds for t_* ∈ [1 − η_0, 1] with 2δ′ in place of δ′, for some η_0 > 0;
 
-(iv) t^♭ extends to {r ≥ r^♯, t_* ≥ 1/2}, and for ε_P small there is δ_♮ > 0 such that, after shrinking η_0 (we take
-η_0 ≤ 1/2): dt^♭ is past timelike for the metric of P^ext on the region Ω⁻_*, the union of {t^♭ ≥ 1, r ≥ r^♯} and of
+(iv) t^♭ extends to {r ≥ r^♯, t_* ≥ 1/2}, with C′t_* ≤ t^♭ ≤ t_* there, and for ε_P small there is δ_♮ > 0 such that,
+after shrinking η_0 (we take η_0 ≤ 1/2): dt^♭ is past timelike for the metric of P^ext on the region Ω⁻_*, the union of
+{t^♭ ≥ 1, r ≥ r^♯} and of
 the collar {1 − η_0 ≤ t^♭ ≤ 1} below its face {t^♭ = 1} (in the collar coordinates of Section 17.1.5), which lies in
 {t_* > 1/2}; and dr is future timelike on Ω⁻_* ∩ {r^♯ ≤ r ≤ r^♮ + δ_♮}.
 
@@ -16607,6 +16785,8 @@ what is used below. On {t_* ≥ 1/2} it is defined by the gluing formulae of the
 constant C there taken ≥ 4(r′_0 + 1), so that the overlap {r′_0 + 1 ≤ r ≤ C t_*/2} of the regions being glued is
 non-empty for every t_* ≥ 1/2; the formulae make sense for t_* > 0. In particular t^♭ = t_*(1 − (t_*/r)^(ℓ_I)) near ℐ⁺
 (Lemma 15.35 (a)) and t^♭ = C′(t_* + r′_0) for r ≤ r′_0 − 1 (Lemma 15.35 (c)), on all of {t_* ≥ 1/2}.
+The bound C′t_* ≤ t^♭ ≤ t_* of Lemma 15.35 (b) holds there too: its proof applies, the step
+C′(t_* + r′_0 + r) ≤ t_* on {r ≤ C t_*/2} needing only r′_0 ≤ C t_*/2, and r′_0 < C/4 ≤ C t_*/2 for t_* ≥ 1/2.
 
 *dr.* By Lemma 15.35 (1) with h = 0, dr is future timelike for g_0 on {r_0 ≤ r ≤ r^♮}; g_0 is stationary and the
 range of x is compact, so by continuity this holds on {r^♯ ≤ r ≤ r^♮ + δ_♮} for r^♯ close to r_0 and δ_♮ small, and for
@@ -16620,7 +16800,7 @@ applies with larger constants. On the rest of {t^♭ ≤ T}, namely {x_I ≥ c, 
 t_* (and t_* ≤ T/C′ on {t^♭ ≤ T} ∩ Ω by Lemma 15.35 (b)), dt^♭ is past timelike on Ω_* with a margin, hence on a
 neighbourhood, by continuity.
 
-*The collar.* Near the face {t^♭ = 1}, which lies in {t_* ≥ 1} by Lemma 15.35 (b), dt^♭ is past timelike, so the
+*The collar.* Near the face {t^♭ = 1}, which lies in {t_* ≥ 1} as t^♭ ≤ t_*, dt^♭ is past timelike, so the
 field Z/(−Z t^♭) of Section 17.1.5 is defined there; its flow from the face for times at most η_0 sweeps the collar,
 which for η_0 small lies in the neighbourhood just obtained and in {t_* > 1/2}: near ℐ⁺ the flow is translation in t_*
 by at most 2η_0, and elsewhere at bounded times it stays in a compact set. ∎
@@ -16956,7 +17136,7 @@ We use the eb-coordinates of Section 15.7 near ℐ⁺: ρ_+ = t_*⁻¹, x′_I =
 x′_I^(2ℓ_I) has bounded eb-derivatives of every order, so functions of F are admissible factors of a commutant.
 
 **Lemma 17.11** (A time function adapted to R.) Let t̄ > 1. There are κ, x_0 > 0 and C, depending on t̄,
-such that on U_F := {|ξ̂| ≤ 1/2, x′_I ≤ x_0, 1/2 ≤ t_* ≤ t̄} in ^(eb)S*M, for P with ε_P ≤ 1,
+such that on U_F := {|ξ̂| ≤ 1/2, |η̂| ≤ 1/2, x′_I ≤ x_0, 1/2 ≤ t_* ≤ t̄} in ^(eb)S*M, for P with ε_P ≤ 1,
 
     𝖧F = h_F − t_* ρ² ℓ,     h_F = t_* ((1/2) ξ̂² + |η̂|² + (1/4) x′_I² ξ̂²) + x′_I^(2ℓ_I) h̃_F,     h̃_F ≥ (1/2) κ ℓ_I,
     (17.7)
@@ -16974,7 +17154,7 @@ Put d := ℓ − Ḡ_eb; by (15.30) and Lemma 15.41 (a), d ∈ x′_I^(2ℓ_I) C
 
     𝖧t_* = t_* ((1/2) ξ̂² + |η̂|² + (1/4) x′_I² ξ̂²) − t_* ρ² ℓ + t_* (ρ² d − ρ ∂_σ d),
 
-and the last term is x′_I^(2ℓ_I) times a function bounded by C_d t_* on the cosphere bundle. By (15.16) and
+and the last term is x′_I^(2ℓ_I) times a function bounded by C_d t_* on U_F. By (15.16) and
 (15.30), x′_I⁻¹ 𝖧x′_I = ξ̂ − 1 + O(x′_I^(2ℓ_I)), so 𝖧(x′_I^(2ℓ_I)) = 2ℓ_I x′_I^(2ℓ_I)(ξ̂ − 1 + O(x′_I^(2ℓ_I))).
 Therefore (17.7) holds with
 
@@ -17030,7 +17210,7 @@ Given U with Γ ⊂ U ⊂ U_0, take λ ∈ (0, ω_0/4], and let the commutant be
 
 η_t as in Proposition 16.14. As η_t = 0 on (−∞, −1/2], η_t = 1 on [−1/4, ∞) and η_t′ ≠ 0 only on (−1/2, −1/4), the
 time factors equal 1 on Γ and vanish unless T_− − λ/2 ≤ F ≤ t_+ + λ/2, resp. t_− − λ/2 ≤ F ≤ T_+ + λ/2. For
-𝔐_R ≥ 4 and 𝔐 ≥ x_1⁻¹, on supp ψ(𝔐_R q) ψ(𝔐 x′_I) we have |ξ̂| ≤ 1/2, x′_I ≤ x_1 and
+𝔐_R ≥ 4 and 𝔐 ≥ x_1⁻¹, on supp ψ(𝔐_R q) ψ(𝔐 x′_I) we have |ξ̂| ≤ 1/2, |η̂| ≤ 1/2, x′_I ≤ x_1 and
 0 ≤ t_* − F = κ x′_I^(2ℓ_I) ≤ ω_0/8, so that supp Ψ lies in U_F ∩ {t_− − 3ω_0/8 ≤ t_* ≤ t_+ + ω_0/2}, which is compact.
 On R, q = x′_I = 0, F = t_* and ℓ = 0, R lying in the characteristic set; so Ψ = 1 on Γ ⊃ R_([t_−,t_+]). The closed sets
 supp ψ(𝔐_Σ ρ²ℓ) ψ(𝔐_R q) ψ(𝔐 x′_I) ψ_−(F) ψ_+(F) at fibre infinity decrease, as λ → 0 and 𝔐_Σ, 𝔐_R, 𝔐 → ∞, to the
@@ -17074,7 +17254,8 @@ Im_h P* = −Im_h P), so (16.9) gives
 At R, ρ⁻¹𝖧ρ = 0, 𝔭′ = −2 Re_(h_I) p_1 (Lemma 16.12), 𝖧 log W′ = 2x′_I⁻¹ 𝖧x′_I + 2ρ_+⁻¹ 𝖧ρ_+ = −2 and
 𝖧 log w* = −2α* = 2α + 2 ((15.16)). So Q*_ε = 4A⁻¹(Re_(h_I) p_1)A + 2 − 4α − 4, the same quantity as Q_ε in
 (17.8), and positive; near R the term with ρ⁻¹𝖧ρ is small, as in Section 16.3. Now the localisers enter
-with the opposite sign. As 𝖧q ≤ −q and 𝖧x′_I ≤ −x′_I/2 near R (Proposition 16.14), the factors ψ(𝔐_R q) and
+with the opposite sign. As 𝖧q ≤ −(4𝔐_R)⁻¹ on supp ψ′(𝔐_R q) within the support of the other factors (on the
+characteristic set 𝖧q ≤ −q) and 𝖧x′_I ≤ −x′_I/2 near R (Proposition 16.14), the factors ψ(𝔐_R q) and
 ψ(𝔐 x′_I) give −b′*b′ terms: for −𝖧 the set R is a radial source, and no error term arises from them.
 ψ(𝔐_Σ ρ²ℓ) gives j_ε ℓ. Of the time factors, ψ_− gives −b′*b′ and ψ_+ gives +e_+*e_+, supported where
 T_+ + λ/4 < F < T_+ + λ/2, hence in {t_* > t_+ + ω_0/4}, as t_* ≥ F; this is E_+. The localiser φ_E is taken
@@ -17137,19 +17318,20 @@ The constants are uniform for ε_P small, with d_0 depending only on the orders.
 Let U_2 be the union of the interior of Ω_2 relative to its final faces and of {t^♭ < T_0}, near the slab. On U_2,
 Pũ = f: U_2 is the open set to which the spaces of Ω_2 restrict, and this is what Pu ∈ H^(𝗌−1,2α+2)(Ω_2)^(•,−) means. So
 for operators with Schwartz kernels in U_2 × U_2 the microlocal estimates below see Pũ only through f. Let ω_0 be as
-below; fix a cut-off χ_1 equal to 1 near Ω_1 and supported in U_2 ∩ {t^♭ > T_0 − ω_0/2}, and let all operators be
+below, and T_1 the final time of Ω_1; fix a cut-off χ_1 equal to 1 near Ω_1 and supported in
+U_2 ∩ {T_0 − ω_0/2 < t^♭ < T_1 + δ/2}, and let all operators be
 carried by such cut-offs. We control ũ microlocally at order 𝗌 at every point of ^(e3b)S*M over supp χ_1 (a compact
 set in the compactified bundle).
 
 Off the characteristic set we use the elliptic estimate (Theorem 14.44). On it over M°: by Proposition 15.42 and
 Lemma 17.2 (iv), the backward curve reaches {t^♭ < T_0}, where ũ = 0, in finite time, and stays in
-{r > r_0 − δ}, as dr is future timelike near {r = r_0}, so that r cannot decrease along a backward curve there.
-Propagation (Theorem 14.50, at the order 𝗌, with 𝖧𝗌 ≤ 0) controls ũ there. Over ℐ⁺ off R: the curves of
+U_2, as dr is future timelike near {r = r_0}, so that r cannot decrease along a backward curve there.
+Propagation (Theorem 14.50, at the order 𝗌, with ±𝖧𝗌 ≤ 0 on ∂Σ^±) controls ũ there. Over ℐ⁺ off R: the curves of
 Lemma 15.16 (1) (i), (iii) reach {t_* < T_0} backward (below t_* = 1 the flow over ℐ⁺ is still given by
 (15.17), the normal form of P^ext being that of P_0 there); propagation applies as before. At
 R_([T_0, T_1+δ/2]) we use Proposition 17.12, (17.8), with
 
-    t_− := T_0 − ω_0/2,     t_+ := T_1 + δ/2,     ω_0 := min(δ/2, η_0/4),
+    t_− := T_0 − ω_0/2,     t_+ := T_1 + δ/2,     ω_0 := min(δ/4, η_0/4),
 
 at the constant value of 𝗌 near R. Its E_− quantises e_−, whose symbol is supported in {t_* ≤ t_−} (proof of
 Proposition 17.12), and its Schwartz kernel lies in 𝒦 × 𝒦, which does not place it in {t^♭ < T_0}². So quantise e_−
@@ -17677,8 +17859,10 @@ with bounded coefficients. Lemma 17.6 in the reverse direction, with the weight 
 
 #### 17.5.3 Solvability, uniqueness and continuation
 
-A **slab order on an r-slab** is 𝗌 ∈ C^∞(^(e3b)S*M) with ±𝖧𝗌 ≤ 0 on ∂Σ^± over it. Admissible order functions are slab
-orders on the r-slabs inside Ω_*, by Proposition 15.43 (2); so are constants.
+A **slab order on an r-slab** is 𝗌 ∈ C^∞(^(e3b)S*M) with ±𝖧𝗌 ≤ 0 on ∂Σ^± over it and near its initial
+faces, across which the backward curves of Lemma 17.22 leave it. Admissible order functions are slab orders on
+the r-slabs, by Proposition 15.43 (2) over Ω_* and by *The order on the extension region* in Section 17.3.2 over
+{t_* ≥ 1/2} outside Ω_*; so are constants.
 
 **Lemma 17.21** (The flow in the interior.) There is c > 0 such that, over
 {r^♯ ≤ r ≤ r^♮ + δ_♮} ∩ {t^♭ ≥ 1 − η_0}, up to K⁺ and for ε_P small, 𝖧r ≤ −c on ∂Σ^+ and 𝖧r ≥ c on ∂Σ^−. So r
@@ -17709,7 +17893,8 @@ H^(𝗌−1,α_K)(Ω_2)^(•,−) means Pũ = f on U_2 := M° ∩ {r > a′}, wh
 the characteristic set use the elliptic estimate (Theorem 14.44). On it, by Lemma 17.21, the backward curve
 from any point over supp χ_1 has r increasing at a rate at least c, so within parameter time (b − a′ + 1)/c it reaches
 {r > b} or, earlier, {t^♭ < T_0}, where ũ = 0, staying in {r > (a + a′)/2}; this holds also over K⁺. Propagation
-(Theorem 14.50, at the order 𝗌, with 𝖧𝗌 ≤ 0 along the future field) controls ũ at every such point. Finitely many
+(Theorem 14.50, at the order 𝗌, with ±𝖧𝗌 ≤ 0 on ∂Σ^±, the second form of its (B)) controls ũ at every
+such point. Finitely many
 of these operators are jointly elliptic over supp χ_1, and Lemma 14.30 (c) gives
 
     ‖χ_1 ũ‖_𝗌 ≤ C (‖χ_1′ f‖_(𝗌−1) + ‖χ_1′ ũ‖_(𝗌_0))
@@ -17812,8 +17997,9 @@ there, there is d ∈ ℕ, depending only on 𝗌, such that for all k and P of 
 
 with the spaces of (17.19), the superscript marking the norm on Ω^K_([a⁺,b]), and C_k depending on P only
 through a bound for ε_(P,d). Here ε_(P,k) may be the norm of P − P_0 over Ω^K_([a,b]) alone: on the room below
-{r = a} used in the proof, P is replaced by the operator whose coefficients are the Seeley extensions across {r = a}
-of those on Ω^K_([a,b]) (as in Lemma 17.2), which agrees with P on the r-slab.
+{r = a} used in the proof, P is replaced by P_0 plus the operator whose coefficients are the Seeley extensions
+across {r = a} of those of P − P_0 on Ω^K_([a,b]) (as in Lemma 17.2); it agrees with P on the r-slab and
+differs from P_0 below it by O(ε_P), so that dr stays timelike there (Lemma 17.2 (iv)).
 
 This is [Hin26c, Propositions 8.12 and 8.13] in dimension 4 + 1.
 
@@ -18148,9 +18334,9 @@ time frequency ∓1 ([Hin26c, Section 10.1.1]). Its radial sets are
     R_(cf,±1,in) := {R = 0, ξ_cħ = ∓2, η_cħ = 0},    R_(cf,out) := {R = 0, ξ_cħ = 0, η_cħ = 0},    (18.15)
 
 all over sf. At z = 1: on {x_I = 0}, G_(ι,1)/x_I² = ½(ξ − 1)² − ½ + |η|²; its Hamilton field in the coordinates (x_I, ω;
-ξ, η) is
+ξ, η), divided by h, is
 
-    𝖧_I := H_(x_I⁻²G_(ι,1)) = (ξ − 1)(x_I∂_(x_I) + η·∂_η) − 2|η|²∂_ξ + x_I H_(|η|²)
+    𝖧_I := h⁻¹H_(x_I⁻²G_(ι,1)) = (ξ − 1)(x_I∂_(x_I) + η·∂_η) − 2|η|²∂_ξ + x_I H_(|η|²)
            at x_I = 0 to first order,    (18.16)
 
 with H_(|η|²) = 2η·∂_ω at the centre of normal coordinates ([Hin26c, Section 10.1.2]; the evaluation is that of
@@ -18176,7 +18362,8 @@ to positive factors), runs from R_(cf,out), now a source, to the sink R_(ℐ⁺,
 [Hin26c, Section 10.1.1] (by pull-back along the identifications above) it induces a differential order 𝗌_(0,b) on
 ^(0,b)S*ι⁺, a differential order 𝗌_(0ħ,cħ) at fibre infinity of the semiclassical phase space, and semiclassical orders
 𝖻_± on the face sf for σ → ±∞ ([Hin26c, (10.12)–(10.13)]). By Proposition 15.43 and Definition 15.29, pulled back: 𝖻_±
-is non-increasing along the future flow over sf, constant near the radial sets (18.15), and
+is non-increasing along the future flow on the characteristic set of G_(ι,±1) over sf (off it no sign is
+assumed), constant near the radial sets (18.15), and
 
     𝖻_± + α_+ > ½(−1 + ϑ_in) at R_(cf,±1,in),    𝖻_± + α_+ < −½ + S̄ at R_(cf,out),    (18.18)
 
@@ -18327,15 +18514,16 @@ uniformly in h. (c) P_(ι,h,z) ∈ ρ_0f²ρ_cf⁻²Diff²_(𝒱_ħ), with coeff
 and h ∈ (0, 1].
 
 *Proof.* (a) On U_(2,jk±), ρ_K ∈ (2^(−j−2), 2^(−j+2)), so h/(h + 2^(−j)) and ρ_sf agree up to a factor in [¼, 4]. On
-U_(3,jk±) the largest scaling is h, and ρ_K ∈ [½, 1] there, so h ≤ 2ρ_sf ≤ 2h; likewise on the interior cells. (b) Note
+U_(3,jk±) the largest scaling is h, and ρ_K ∈ [½, 1] there, so h ≤ 2ρ_sf ≤ 4h; likewise on the interior cells. (b) Note
 ρ_cf = ρ_K/(h + ρ_K) ∈ [0, 1]. Then ρ_K∂_(ρ_K) log ρ_tf = ρ_cf, ρ_K∂_(ρ_K) log ρ_cf = 1 − ρ_cf, ρ_K∂_(ρ_K) log ρ_sf =
 −ρ_cf and ρ_K∂_(ρ_K)ρ_cf = ρ_cf(1 − ρ_cf), so every derivative of the logarithms of these functions along C^∞_b𝒱_b(ι⁺)
 is a polynomial in ρ_cf with coefficients bounded uniformly in h; log ρ_0f is log x_I plus a smooth function near ℐ⁺,
 and x_I∂_(x_I) log x_I = 1. So Ww/w ∈ C^∞_uni uniformly for each of these w and every W in the coefficient Lie algebra.
 (c) Near ι⁺ ∩ K⁺ (where we may use R in place of ρ_K, the two being smooth multiples of each other) put V_1 := (h/(h +
 R))R∂_R and V_ω := (h/(h + R))∂_ω. Then hR∂_R = (h + R)V_1, R⁻¹(h + R) = ρ_cf⁻¹ and R⁻¹h = ρ_sfρ_cf⁻¹ up to smooth
-positive factors, and V_1(h + R) = ρ_sfR; so in (18.13), R⁻¹(iz + hR∂_R) ∈ ρ_cf⁻¹Diff¹_(𝒱_ħ), hR∂_R + h(c +
-S_0) ∈ Diff¹_(𝒱_ħ) and h²R⁻²P⁽⁰⁾(0, ω, −R∂_R, ∂_ω) ∈ ρ_cf⁻²Diff²_(𝒱_ħ). Near ι⁺ ∩ ℐ⁺, (18.12) is x_I² times a
+positive factors, and V_1(h + R) = ρ_sfR; so in (18.13), hR∂_R + h(c + S_0) = (h + R)(V_1 + ρ_sf(c + S_0))
+and R⁻¹(iz + hR∂_R)(h + R) = ρ_cf⁻¹(iz + (h + R)V_1) + h ∈ ρ_cf⁻¹Diff¹_(𝒱_ħ), so the first term lies in
+ρ_cf⁻¹Diff²_(𝒱_ħ), and h²R⁻²P⁽⁰⁾(0, ω, −R∂_R, ∂_ω) ∈ ρ_cf⁻²Diff²_(𝒱_ħ). Near ι⁺ ∩ ℐ⁺, (18.12) is x_I² times a
 polynomial of degree 2 in hx_I∂_(x_I), hx_I∂_ω with coefficients bounded uniformly (h²x_I²(x_I∂_(x_I))² =
 x_I²(hx_I∂_(x_I))², h²x_I²∂_ω² = (hx_I∂_ω)², h²x_I²∂_ω = hx_I·hx_I∂_ω). ∎
 
@@ -18538,8 +18726,10 @@ replaced by this statement, which is checked in Section 18.3.2.
 proofs of Proposition 12.25 and Lemma 12.29, the term 2(𝗋 + ½)ς𝖧 log⟨x⟩ of β becomes 2Σ_F k_Fς𝖧 log ρ_F⁻¹ + 2𝖻_𝐤ς𝖧
 log ρ_sf⁻¹ (the sum over 0f, cf, tf), smooth near 𝒫_ι by (D6); the weights a, c, l are constants, so the term (𝖧𝗋)
 log⟨x⟩ and the nonnegative term built from it in the proof of Proposition 12.25 are absent; and log(1/h) is log ρ_sf⁻¹,
-so the nonnegative term built from 𝖻 there becomes −2χ̃(ς𝖧𝖻) log ρ_sf⁻¹ ≥ 0, which satisfies the hypotheses of
-Lemma 18.8 (e).
+so the nonnegative term built from 𝖻 there is built as the one from the decay order: ς𝖧𝖻 is smooth near 𝒫_ι and ≤ 0 on
+U_0 ⊂ 𝒫_ι, so ς𝖧𝖻 ≤ C_bρ_sf on Ū_1, and κ_b := 2χ̃(C_bρ_sf − ς𝖧𝖻) log ρ_sf⁻¹ ≥ 0 satisfies the hypotheses of
+Lemma 18.8 (e), the rest 2χ̃C_bρ_sf log ρ_sf⁻¹ being bounded and part of β. Proposition 18.11 applies the same
+device to a part of ς𝖧_z𝖻 only.
 
 (D8) The principal symbol G_(ι,z) of P_(ι,h,z) is affine in z ((18.14)), so the field of Re G_(ι,z) depends
 only on Re z: 𝖧_z = 𝖧_(Re z) in (12.19), and the term c_b of Proposition 12.25 vanishes.
@@ -18628,9 +18818,19 @@ lowered orders is the hypothesis on J. ∎
 
 **Proposition 18.11** (Propagation; Proposition 12.25, Corollary 12.26 and Remark 12.27.) Let ς be a sign,
 z_* ∈ Z, and γ : [−T, 0] → 𝒫_ι an integral curve of ς𝖧_(z_*), at finite frequencies, on which 𝖧_(z_*) ≠ 0, where 𝖧_z :=
-w_(𝐦−𝐞)⁻¹H_(Re(c_zG_(ι,z))). Let U_0 be a neighbourhood of γ([−T, 0]) on which ς𝖧_z𝖻 ≤ 0 for z ∈ Z. Suppose Im 𝐏 =
-ε_♭(𝒫_1 − ℓ𝒜) as in (D3) with either |ℓ| ≤ Ch (then ℓ𝒜 ∈ Ψ^(𝐦−𝐞), as h ≤ 2ρ_sf, and is part of 𝒫_1), or (A) of
-Proposition 18.10 on U_0, or (B) of Proposition 18.10 on U_0. Then for every neighbourhood W of γ(−T) there are a
+w_(𝐦−𝐞)⁻¹H_(Re(c_zG_(ι,z))). Let U_0 ⊂ 𝒫_ι be a neighbourhood of
+γ([−T, 0]) with compact closure at finite frequencies on which, for z ∈ Z, the *monotonicity condition*
+
+    ς𝖧_z𝖻 ≤ g_z Re(λ_zw_𝐦⁻¹𝐠_z) + ℓr_z
+
+holds, where 𝐠_z is the principal symbol of 𝐏, λ_z ∈ ℂ, g_z and r_z are real and smooth near Ū_0, all continuous
+in z, and ℓ is as below; r_z = 0 unless |ℓ| ≤ Ch, or (B) holds with M̃ real and scalar, Ū_0 lies over a compact
+subset of (ι⁺)° and r_z = Σ_(j,k) c_jM̃_(jk) Im σ(W_k) with c_j real, smooth near Ū_0 and continuous in z. (For
+g_z = r_z = 0 the condition is ς𝖧_z𝖻 ≤ 0.) Suppose Im 𝐏 =
+ε_♭(𝒫_1 − ℓ𝒜) as in (D3) with either |ℓ| ≤ Ch (then ℓ𝒜 ∈ Ψ^(𝐦−𝐞) microlocally at finite
+frequencies, as h ≤ 2ρ_sf, also when 𝒜 ∈ Ψ^𝐦 is of second order, and is part of 𝒫_1 there, U_0 being taken at
+finite frequencies), or (A) of Proposition 18.10 on U_0, or (B) of Proposition 18.10 on U_0. Then for every
+neighbourhood W of γ(−T) there are a
 neighbourhood Z_0 of z_* in Z, a neighbourhood U_* of γ(0) and a compact K_E ⊂ W such that for all J, K, B_*
 microsupported in U_*, E′ elliptic on K_E, G elliptic on Ū_0, z ∈ Z_0, h < h_0 and u ∈ C^∞_c((ι⁺)°),
 
@@ -18640,7 +18840,34 @@ microsupported in U_*, E′ elliptic on K_E, G elliptic on Ū_0, z ∈ Z_0, h < 
 (a) for |ℓ| ≤ Ch and (b) for case (B). In case (A) the hypothesis ε_♭ςq̂_(z_*) > 0 of Proposition 12.25 is the positivity
 in (A). By (D8), 𝖧_z depends on z only through Re z when c_z = 1; when c_z = z⁻¹ it is a polynomial in Re z⁻¹ and Im
 z⁻¹, smooth in z, and the flow boxes of Lemma 12.23 are taken with the parameter (Re z, Im z), as there. The
-monotonicity is needed for 𝖻 only, the weights being constant (D7). ∎
+monotonicity is needed for 𝖻 only, the weights being constant (D7). It enters through the term
+2(ς𝖧_z𝖻) log ρ_sf⁻¹ of the factor multiplying w_(2𝐨)φ² in the principal symbol of ςC. Write ς𝖧_z𝖻 = f_z +
+g_z Re(λ_zw_𝐦⁻¹𝐠_z) + ℓr_z, so that f_z ≤ 0 on U_0, and let χ̃ and U_1 be as in the proof of Proposition 12.25.
+(1) f_z is smooth near 𝒫_ι and ≤ 0 on U_0 ⊂ {ρ_sf = 0}, so f_z ≤ C_fρ_sf on Ū_1, uniformly in z. As for the decay
+order in that proof, 2χ̃f_z log ρ_sf⁻¹ = −κ_b + 2χ̃C_fρ_sf log ρ_sf⁻¹ with κ_b := 2χ̃(C_fρ_sf − f_z) log ρ_sf⁻¹ ≥ 0,
+which satisfies the hypotheses of Lemma 18.8 (e); the last term is bounded (ρ_sf log ρ_sf⁻¹ ≤ e⁻¹) and is
+part of β. (2) Let q := 2w_(2𝐨)w_𝐦⁻¹φ²g_z log ρ_sf⁻¹, which lies in S^(2𝐨−𝐦+ϵ𝐞) for every ϵ > 0, and T :=
+½(Op(q)λ_z𝐏 + (Op(q)λ_z𝐏)*). By Lemma 18.8 (b) the principal symbol of T is q Re(λ_z𝐠_z), the part of the
+term above that comes from g_z, so T is one more term of the decomposition of ςC, with an error of the class of
+the remainders, and the identity for ‖Bu‖² in the proof of Lemma 12.19 has the further term ⟨Tu, u⟩. It is
+bounded as follows. Op(q)* maps H^(𝐨−(1−ϵ)𝐞) to H^(−𝐨+𝐦−𝐞), so by Lemma 18.8 (a), (c) and (h), with G
+elliptic on Ū_0 and ϵ ≤ ½,
+
+    ⟨Tu, u⟩ = Re⟨λ_z𝐏u, Op(q)*u⟩ ≤ C‖G𝐏u‖²_(𝐨−𝐦+𝐞) + C‖Gu‖²_(𝐨−½𝐞) + C‖u‖²_(𝐨−K𝐞):
+
+the term ‖G𝐏u‖_(𝐨−𝐦+𝐞) of (18.25) has one 𝐞 to spare, and the logarithm uses ϵ of it. (3) If |ℓ| ≤ Ch,
+then |2ℓr_z log ρ_sf⁻¹| ≤ 4C|r_z|ρ_sf log ρ_sf⁻¹ (h ≤ 2ρ_sf) is bounded and is part of β. In case (B), Ū_0 lies
+over a compact subset of (ι⁺)°, where only the sf order matters and w_(𝐦−𝐞) ≍ ρ_sf at finite frequencies. As
+w_(2𝐨) = w_(𝐦−𝐞)w_𝐤² (D6), the part 2ℓw_(2𝐨)φ²r_z log ρ_sf⁻¹ = 2ℓǎ²Σ_(j,k)d_jM̃_(jk) Im σ(W_k), with d_j :=
+χ̃w_(𝐦−𝐞)c_j log ρ_sf⁻¹, is the principal symbol of T_r := 2ℓ Re Σ_(j,k)(D_jǍ)*M̃_(jk)W_kǍ, D_j := Op(id_j),
+which lies in Ψ^(−(1−ϵ)𝐞) there. By the Cauchy–Schwarz inequality for the form M̃ ≥ 0,
+
+    ⟨T_ru, u⟩ ≤ ℓΣ_(j,k)⟨M̃_(jk)W_kǍu, W_jǍu⟩ + ℓΣ_(j,k)⟨M̃_(jk)D_kǍu, D_jǍu⟩.
+
+The first sum is at most ½⟨F_Bu, u⟩, where F_B := 2ℓǍ(𝒜 − 𝒜_1)Ǎ is the absorbing term of case (B), which enters
+ςC with the sign − and has ⟨F_Bu, u⟩ ≥ 2ℓΣ_(j,k)⟨M̃_(jk)W_kǍu, W_jǍu⟩ (Remark 12.27 (b)); so ½F_B is left,
+with its sign. The second sum is ⟨R_Du, u⟩ with R_D ∈ Ψ^(2𝐨−𝐞+2ϵ𝐞), a remainder of the class of
+Proposition 18.9. Nothing in (1)–(3) depends on the order, so the iteration (D5) and the chaining are unchanged. ∎
 
 **Proposition 18.12** (Elliptic estimate; Proposition 12.22.) If K_0 ⊂ 𝒫_ι is compact, w_𝐦⁻¹c_zG_(ι,z) is
 bounded away from 0 on K_0 for z ∈ Z, WF′(B) ⊂ K_0 and G is elliptic on K_0, then ‖Bu‖_𝐨 ≤ C(‖G𝐏u‖_(𝐨−𝐦) + ‖u‖_(𝐨−K𝐞)),
@@ -18686,7 +18913,7 @@ H^(𝗌′−2,(2γ_I+2,γ_cf−2))_(0,b)(ι⁺) is invertible (for fixed h thes
 **Remark 18.14** [Hin26c, Proposition 10.6 (2)] is stated for all |z| ∈ [½, 2] with Im z ≥ −hγ_+, with
 𝖻 = 𝖻_± where |z ∓ 1| ≤ ½ and 𝖻 "an arbitrary constant otherwise". The argument given there does not reach that
 statement. 𝖻_± is adapted to the radial sets of the real part at Re z = ±1, (18.15); for real z ≠ ±1 these sets
-lie at ξ_cħ = ∓2z, where 𝖻_± need be neither constant nor monotone (the order adapted there is 𝖻_± dilated by z, by the
+lie at ξ_cħ = −2z, where 𝖻_± need be neither constant nor monotone (the order adapted there is 𝖻_± dilated by z, by the
 scaling P_(ι,h,z) = z²P_(ι,h/z,1), z > 0). And a constant order must satisfy the threshold at R_(cf,out), which for Im z
 ≥ ν is, for the flow on the zero section, a source; see Lemma 18.16 (R4). The families (18.27) keep Re z =
 ±1 near the real axis and cover every σ; this is what Section 19.1 uses.
@@ -18744,7 +18971,7 @@ With V_1 := (h/(h + R))R∂_R and V_a := (h/(h + R))Z_a, Z_a the six rotation fi
 and M̃ = diag((1 + 2R)ρ_cf⁻², ρ_cf⁻², …) ≥ 0, modulo terms in which a derivative falls on a coefficient or on the matrix
 of 𝔢 (in W_j*); these are first-order operators with an extra factor ρ_sf, in Ψ^(𝐦−𝐞), with symbols linear in (ξ_cħ,
 η_cħ). The other two terms are h times first-order semiclassical operators, also linear in the fibre variables at the
-level 𝐦 − 𝐞 (the term −2h²R⁻¹R∂_R(c + S_0) = −2ĥR(1 + ĥ)iV_1(…) even vanishes at R = 0), plus zeroth-order terms in
+level 𝐦 − 𝐞 (the term −2h²R⁻¹R∂_R(c + S_0) = −2ĥR(1 + ĥ)V_1(…) even vanishes at R = 0), plus zeroth-order terms in
 Ψ^(𝐦−2𝐞). The real part of all this is 𝒜′. Near ℐ⁺ the same holds with (18.12): h²x_I²[−½(x_I∂_(x_I))² +
 x_I²(−¼(x_I∂_(x_I))² + Δ)] is a sum of squares of hx_I∂_(x_I), hx_IZ_a with the factors x_I²(½ + ¼x_I²), x_I².
 
@@ -18844,7 +19071,8 @@ positive by (18.26). [Hin26c, Section 10.1.2] has the total −4x_I^(−4γ_I)(�
 
 (R2) ϱ = x_I, p = x_I²g with g := −ξ + Re(z⁻¹)(½ξ² + |η|² + ¼x_I²ξ²), Λ = {x_I = 0, ξ = η = 0}, and β_ϱ = ∂_ξg → −1: a
 ϱ-sink. (ii): by (18.31) and Lemma 18.15 (c), Im P̃ = (𝒫̃_1 − ℓ𝒜′) − ℓΣ W_j*M̃_(jk)W_k with ℓ := Im z/|z|²:
-case (B) when ℓ ≥ 0; when ℓ < 0, |ℓ| ≤ hγ_+ and ℓ𝒜 is part of 𝒫_1, its symbol (ℓ/h)ϖ·½ξ² + … vanishing at Λ. In both
+case (B) when ℓ ≥ 0; when ℓ < 0, |ℓ| ≤ hγ_+ and ℓ𝒜 is part of 𝒫_1 near Λ (at finite frequencies, as in
+Proposition 18.11), its symbol (ℓ/h)ϖ·½ξ² + … vanishing at Λ. In both
 cases ℓ𝒜′ lies in Ψ^(𝐦−𝐞) with symbol vanishing at Λ. (iii): |x_I⁻²z⁻¹G_(ι,z)| ≥ |g|, and ϕ := ξ² + |η|². At x_I = 0,
 𝖧 = ∂_ξg(x_I∂_(x_I) + η·∂_η) − (η·∂_ηg + 2g)∂_ξ by (18.34), and 𝖧ϕ = −4ξ Re(z⁻¹)|η|² − 4ξg + 2∂_ξg|η|² =
 −2|η|² + O(|ξ||η|²) − 4ξg. From ξ = Re(z⁻¹)(½ξ² + |η|²) − g, |ξ| ≤ C(|η|² + |g|) near Λ (Re(z⁻¹) ∈ [−½, 1]), so 𝖧ϕ ≤
@@ -18911,10 +19139,23 @@ quadratic in (ξ, η)). The curves from R_(cf,1,in) to R_(cf,out) lie in F_K. Fo
 Re(z⁻¹G_(ι,z)) on o_sf is the same, 2R∂_R, resp. −x_I∂_(x_I), since the quadratic part does not contribute there.
 
 (c) *Propagation.* Along curves in Σ_1 ∖ o_sf use Proposition 18.11 for 𝐏 = P, ς = +1: for y ≤ hν_1 with |ℓ| ≤ Ch (the
-term −yQ_1 in 𝒫_1), for y ∈ [hν_1, ν] with (A), ℓ = y and 𝒜 = Q_1, as q > 0 there; 𝖻_+ is non-increasing along 𝖧 on a
-neighbourhood of these curves by (18.18) (Definition 15.29 (1) pulled back). Along o_sf use Proposition 18.11
-for 𝐏 = P̃, ς = +1, with (B) for Im z ≥ 0 and |ℓ| ≤ Ch for Im z < 0 (Lemma 18.16, the proof of (R2)); 𝖻_+ is
-non-increasing along 𝖧 = 2R∂_R on o_sf (the same flow as at z = 1), and 𝖻_mid is constant.
+term −yQ_1 in 𝒫_1), for y ∈ [hν_1, ν] with (A), ℓ = y and 𝒜 = Q_1, as q > 0 there. Along o_sf use Proposition 18.11
+for 𝐏 = P̃, ς = +1, with (B) for Im z ≥ 0 and |ℓ| ≤ Ch for Im z < 0 (Lemma 18.16, the proof of (R2)), on
+segments of o_sf over compact subsets of (ι⁺)°. 𝖻_mid is constant. For 𝖻_+, (18.18) (Definition 15.29 (1)
+pulled back) gives 𝖧𝖻_+ ≤ 0 on Σ_1 only, 𝖧 being the field of G_(ι,1); the monotonicity condition of
+Proposition 18.11 holds as follows. Over sf at finite frequencies, G_(ι,1) = −σ(Q_1) + σ(𝒜) (Lemma 18.15 (c)), and
+p̂ := w_𝐦⁻¹G_(ι,1) is in each fibre a positive function times 2ξ_cħ + σ(𝒜) near F_K and times −ξ + x_I⁻²σ(𝒜) near F_I
+(where G_(ι,1) itself vanishes in the fibre at x_I = 0): a linear form that is not 0 plus a positive definite form,
+whose fibre differential vanishes only at its minimum, where it is negative. So p̂ is a defining function of Σ_1 there.
+For a smooth retraction π of a neighbourhood of Σ_1 onto Σ_1, Hadamard's lemma gives 𝖧𝖻_+ − (𝖧𝖻_+)∘π = g p̂ with g
+smooth, and (𝖧𝖻_+)∘π ≤ 0, so 𝖧𝖻_+ ≤ g p̂ near Σ_1. For 𝐏 = P, Re G_(ι,z) = G_(ι,1) (Re z = 1), so 𝖧_z = 𝖧 and the
+condition holds with g_z = g, λ_z = 1 and r_z = 0. For 𝐏 = P̃ and z = 1 + iy (also for y ∈ [ν, 1] in (e)),
+Re z⁻¹ − 1 = −yℓ gives Re(z⁻¹G_(ι,z)) = G_(ι,1) − yℓσ(𝒜), so 𝖧_z𝖻_+ = 𝖧𝖻_+ + ℓr_z with r_z := −yw_(𝐦−𝐞)⁻¹H_(σ(𝒜))𝖻_+,
+and Re(zw_𝐦⁻¹z⁻¹G_(ι,z)) = p̂: the condition holds with g_z = g and λ_z = z. As σ(𝒜) vanishes to second order on o_sf,
+r_z vanishes there; over a compact subset of (ι⁺)° the symbols Im σ(W_k) of the fields of Lemma 18.15 (c) span the
+fibre-linear functions (R∂_R and the Z_a span the tangent space, as in Section 18.4.1) and M̃ is diagonal, scalar and
+positive, so Hadamard's lemma gives r_z = Σ_(j,k) c_jM̃_(jk) Im σ(W_k) with c_j smooth, as (B) requires; for Im z < 0
+any r_z is allowed. On o_sf itself 𝖧_z = 𝖧 = 2R∂_R, the same flow as at z = 1.
 
 (d) *Assembly for y ≤ ν.* Cover the compact set Σ_1 over sf by finitely many open sets in which (18.24) or
 (18.25) holds, in this order. (1) A neighbourhood U_1 of R_(ℐ⁺,1,in), by (R1), with no control term. (2) For
@@ -18937,7 +19178,8 @@ give them on neighbourhoods of each z_* in the compact set {1 + iy : 0 ≤ y ≤
 are covered by the case |ℓ| ≤ Ch near y = 0).
 
 (e) *Assembly for Im z ≥ ν and on 𝒵^i.* The characteristic set is o_sf: (R4) at R_(cf,out) with its K_E in the elliptic
-set, Proposition 18.11 for P̃ with (B) along o_sf, (R2) at R_(ℐ⁺,out), and the elliptic estimate elsewhere, uniformly
+set, Proposition 18.11 for P̃ with (B) along o_sf (its monotonicity condition as in (c)), (R2) at R_(ℐ⁺,out),
+and the elliptic estimate elsewhere, uniformly
 for z in the compact sets {1 + iy : ν ≤ y ≤ 1} and 𝒵^i.
 
 Finally ‖u‖_(𝐨−K𝐞) ≤ ‖u‖_((−M;…;𝖻−1/4)) for K ≥ max(M + sup 𝗌′, ¼). ∎
@@ -18977,8 +19219,9 @@ uniformly in σ̂ in each family.
 same fibre variables, and at R = 0 the symbol (18.14) is 2σ̂ξ + ξ² + |η|², the boundary symbol of
 Lemma 12.21 at σ = σ̂. So for σ̂ = ±1 + iy the real part of the symbol is that at σ_0 = ±1, and 𝗋 is a decay order
 admissible at σ_0 = ±1 with weight α_+ in the sense of Section 11.1.4: non-increasing along the boundary flow (the
-restriction to F_K of the flow over sf) and constant near R_in, R_out with the thresholds 𝗋 + α_+ > ½(−1 + ϑ_in), 𝗋 +
-α_+ < −½ + S̄, which are (18.18) at F_K. *Fredholm estimates.* The proof of Theorem 13.14 (1) with σ̂ in
+restriction to F_K of the flow over sf) on its characteristic set, which is what (O2) of Definition 11.2 asks,
+and constant near R_in, R_out with the thresholds 𝗋 + α_+ > ½(−1 + ϑ_in), 𝗋 + α_+ < −½ + S̄, which are (18.18)
+at F_K. *Fredholm estimates.* The proof of Theorem 13.14 (1) with σ̂ in
 place of e^(iθ): near sctf it uses Theorem 11.33 (1), which applies with I = {±1}, ν = 1 and the order pair (s, 𝗋),
 admissible for σ_0 = ±1, to σ = ±1 + iy; near ztf Lemma 13.6–Lemma 13.7, which hold for σ̂ in compact sets; in
 the interior, ellipticity. So (13.14)–(13.15) hold uniformly for y ∈ [0, 1]. For σ̂ ∈ 𝒵^i, Im σ̂ = 1 and
@@ -19034,9 +19277,10 @@ are the b-weights (q − 4, 𝗋 + α_+ + 3) = (γ_cf − 2, 𝗋 − γ_cf + 1)
 *From N_tf to P.* N_tf(σ̂)χ_tfu = χ_tfPu + [P, χ_tf]u − (P − N_tf(z))χ_tfu + (N_tf(σ̂) − N_tf(z))χ_tfu. (1)
 ‖χ_tfPu‖_(Y_♭) ≤ C‖Pu‖_(Y_𝐨), as Y_♭ has lower orders. (2) By (18.39), P − N_tf(z) ∈ ρ_tfρ_cf⁻¹Diff²_(𝒱_ħ), so
 its contribution is bounded by C‖χ_tfu‖_((−M; ·, γ_cf−1, γ_cf−1; 𝖻_♭+1)). On supp χ_tf, ρ_tf < ρ_sf, so
-ρ_tfρ_sf^(2δ_♭−1) = ρ_tf^(2δ_♭)ρ_tf^(1−2δ_♭)ρ_sf^(2δ_♭−1) ≤ (ρ_tfρ_sf)^(2δ_♭) = h^(2δ_♭), and ρ_cf ≤ 1; the weight of
-this norm divided by that of 𝐨 is ρ_cfρ_tfρ_sf^(2δ_♭−1) ≤ h^(2δ_♭), and, as for m_h above, the contribution is bounded
-by Ch^(2δ_♭)‖u‖_𝐨. (3) χ_tf = 1 near cf, and the derivatives of χ_tf along 𝒱_ħ = ρ_sfC^∞_b𝒱_b are ρ_sf times bounded
+ρ_tfρ_sf^(2δ_♭−1) = ρ_tf^(2δ_♭)(ρ_tf/ρ_sf)^(1−2δ_♭) ≤ ρ_tf^(2δ_♭) ≤ (ρ_tfρ_sf)^(δ_♭) = h^(δ_♭), as ρ_tf² < ρ_tfρ_sf,
+and ρ_cf ≤ 1; the weight of this norm divided by that of 𝐨 is ρ_cfρ_tfρ_sf^(2δ_♭−1) ≤ h^(δ_♭), and, as for m_h above,
+the contribution is bounded by Ch^(δ_♭)‖u‖_𝐨. (3) χ_tf = 1 near cf, and the derivatives of χ_tf along
+𝒱_ħ = ρ_sfC^∞_b𝒱_b are ρ_sf times bounded
 functions supported where ρ_tf ∈ [½, 1] (there ρ_sf ≤ 2h) or ρ_tf/ρ_sf ∈ [½, 1] (there ρ_sf² ≤ 2h). So [P, χ_tf] ∈
 ρ_sfDiff¹_(𝒱_ħ) with coefficients supported there and vanishing near cf, and its contribution is at most
 C‖ρ_sf^(2δ_♭)χ̃u‖_((−M;…;𝖻)) ≤ C(2h)^(δ_♭)‖u‖_𝐨, χ̃ a cut-off to that support. (4) If Im z < 0, N_tf(σ̂) − N_tf(z) = −i
@@ -19044,7 +19288,7 @@ Im z ∂_zN_tf with |Im z| ≤ γ_+h = γ_+ρ_tfρ_sf and ∂_zN_tf = −2iR̂�
 weight ρ_cf⁻¹; its contribution is bounded by C‖χ_tfu‖_((−M+1; ·, γ_cf−1, γ_cf−1; 𝖻_♭)), and ρ_cfρ_tfρ_sf^(2δ_♭) ≤
 h^(2δ_♭) (ρ_tf ≤ ρ_tf^(2δ_♭)). Summing, ‖u‖_(𝐨_♭) ≤ ‖χ_tfu‖_(𝐨_♭) + ‖(1 − χ_tf)u‖_(𝐨_♭) gives (18.41). ∎
 
-#### 18.3.6 Proof of Proposition 3.1
+#### 18.3.6 Proof of Proposition 18.13
 
 *Proof of Proposition 18.13.* By Lemma 18.17 and Lemma 18.19, ‖u‖_𝐨 ≤ C‖Pu‖_(Y_𝐨) + Ch^(δ_♭)‖u‖_𝐨 for u ∈
 C^∞_c((ι⁺)°), and for h small the last term is absorbed: this is (18.29) for such u, and by Lemma 18.8 (g)
@@ -19059,8 +19303,11 @@ infinity, and Lemma 18.8 (g) at the two orders, with a microlocal partition of u
 
 Every radial estimate of Lemma 18.16 holds for 𝐏* (ε_♭ = −1) with ς ↦ −ς at the dual order: the dual of the order 𝐤
 of (D3) is −𝐤, so κ̃ ↦ −κ̃, while β_ϱ ↦ −β_ϱ and ςε_♭ is unchanged; so 𝒯 is the same, and sources and sinks (in ϱ and in
-ϕ) are interchanged. The absorbing terms keep their sign (ε_♭ς unchanged); the dual sf order −𝖻 − 1 is non-increasing
-along −𝖧. So the assembly runs backwards: from R_(ℐ⁺,out) (now a source), along o_sf and Σ_1 ∖ o_sf backwards, to
+ϕ) are interchanged. The absorbing terms keep their sign (ε_♭ς unchanged); the dual sf order −𝖻 − 1
+meets the monotonicity condition of Proposition 18.11 for ς = −1 with the g_z and r_z of (c) in the proof of
+Lemma 18.17 and with λ_z replaced by its conjugate, as −𝖧_z(−𝖻 − 1) = 𝖧_z𝖻 and the principal symbol of 𝐏* is
+the conjugate of that of 𝐏. So the assembly runs backwards: from R_(ℐ⁺,out) (now a source), along o_sf and
+Σ_1 ∖ o_sf backwards, to
 R_(cf,out), R_(cf,1,in) and R_(ℐ⁺,1,in); at the saddles the roles of ϱ and ϕ interchange, and the control sets are the
 unstable manifolds, reached from the earlier steps. In Step 2 the second estimate of (18.40) replaces the
 first, with [P*, χ_tf] and P* − N_tf(z)* bounded as before; Y_♭ and 𝐨_♭ are replaced by their duals shifted in the same
@@ -19612,7 +19859,7 @@ converse of Theorem 13.14 (5)); near ztf, (1 − φ_∞)w^♭_± ∈ 𝒜^(−β
 so its inverse transform ⟨u^♯, ψ⟩_(𝕊³) is a polynomial in v. It vanishes on {v < 0}, so it vanishes identically. As ψ is
 arbitrary, u^♯ = 0, and u = 0. ∎
 
-#### 18.5.6 Proof of Proposition 5.1
+#### 18.5.6 Proof of Proposition 18.25
 
 *Proof of Proposition 18.25.* For k = 0, Lemma 18.31 (b) gives the Fredholm property with index 0, and if also Im
 σ > −1 − β_+, Lemma 18.33 gives a trivial kernel, so (18.49) is invertible. Let k ≥ 1. By Lemma 18.31
@@ -19781,9 +20028,9 @@ of Ñ.
 homogeneity of N_ι⁺(P_0) (Section 18.1.2), (D_Λ u)(t_*, x) := u(t_*/Λ, x/Λ) satisfies N_ι⁺(P_0) D_Λ u = Λ⁻² D_Λ g.
 D_Λ preserves the spaces H^(s′,2γ)_e near ℐ⁺ at finite times: it maps the edge fields to constant multiples of
 themselves and x_I^(2γ) to Λ^γ x_I^(2γ). So we may replace g by D_Λ g, supported in {T′ ≤ t_* ≤ T′ + 2Λ, 2Λ ≤ r ≤
-3Λ}, T′ := ΛT, with Λ ≥ 1 to be chosen; ũ by D_Λ ũ; and Ñ by its rescaling Ñ_Λ, equal to N_ι⁺(P_0) on {r > Λ/2}. By
+3Λ}, T′ := ΛT, with Λ ≥ 1 to be chosen; ũ by Λ² D_Λ ũ; and Ñ by its rescaling Ñ_Λ, equal to N_ι⁺(P_0) on {r > Λ/2}. By
 the support argument above, ũ vanishes on {t_* < T′} and on {t_* + 2r < T′ + 4Λ}. Let ψ ∈ C^∞(ℝ) vanish on (−∞, 1/2]
-and equal 1 on [1, ∞), ψ̃ ∈ C^∞(ℝ) equal 1 on (−∞, T + 2] and 0 on [T + 3, ∞), and on Ω put
+and equal 1 on [1, ∞), ψ̃ ∈ C^∞(ℝ) equal 1 on (−∞, T + 2] and 0 on [T + 3, ∞), both [0, 1]-valued, and on Ω put
 
     P_Λ := P_0 + ψ(r/Λ) ψ̃(t_*/Λ) (N_ι⁺(P_0) − P_0).
 
@@ -19862,10 +20109,10 @@ translations in t, strongly continuous on (19.3) as 𝗌 is dilation-invariant, 
 {τ ≤ τ_0/Λ}; then multiply approximations in C_c^∞((0, ∞) × (ι⁺)°) by a cut-off in τ equal to 1 on [0, τ_0/Λ] and
 supported in [0, τ_0). As supp u ⊂ {τ ≤ τ_0} is a closed condition, it suffices to take f ∈ C_c^∞ with supp f ⊂
 [τ_1, τ_−] × 𝒞, 0 < τ_1 < τ_− < τ_0, 𝒞 ⊂ (ι⁺)° compact. Then F(σ) := ℳ(τ⁻² f)(σ) ∈ C_c^∞(𝒞) is entire in σ, and for
-Im σ ≥ −γ_+ and L ∈ ℕ₀, as ℳ((1 + (τD_τ)²)^L g) = (1 + σ²)^L ℳg and |τ^(−iσ)| = τ^(Im σ) ≤ max(τ_−^(Im σ),
-τ_1^(−γ_+)) on the support,
+Im σ ≥ −γ_+ and L ∈ ℕ₀, as ℳ((1 + (τD_τ)²)^L g) = (1 + σ²)^L ℳg and |τ^(−iσ)| = τ^(Im σ) ≤
+(τ_−/τ_1)^(max(γ_+,0)) τ_−^(Im σ) on the support (for Im σ < 0 as τ^(Im σ) ≤ τ_1^(Im σ) and Im σ ≥ −γ_+),
 
-    ‖F(σ)‖_(H^ν) ≤ C_(ν,L) |1 + σ²|^(−L) max(τ_−^(Im σ), τ_1^(−γ_+)).
+    ‖F(σ)‖_(H^ν) ≤ C_(ν,L) |1 + σ²|^(−L) τ_−^(Im σ).
 
 Let φ ∈ C_c^∞((ι⁺)°). By Corollary 18.34, σ ↦ ⟨(ℳu)(σ), φ⟩, defined by (19.6) with N⁰(σ)⁻¹, is holomorphic
 on {Im σ > max(−γ_I, −1 − β_+)} ⊃ {Im σ ≥ −γ_+}. There is ν_1 with
@@ -19885,15 +20132,16 @@ C (τ_−/τ)^γ → 0 as γ → ∞. So ⟨u(τ, ·), φ⟩ = 0 for τ > τ_−
 #### 19.1.5 A support lemma, and the proof of strong uniqueness
 
 *Fixed-σ transforms.* Let m ∈ ℤ and v ∈ H^(m,(a,b,c))_ebe with τ-support in a compact interval [τ_1, τ_2] ⊂ (0, ∞).
-Then σ ↦ (ℳv)(σ) is entire with values in H^(m,(a,c))_(0,b)(ι⁺), and
+Then σ ↦ (ℳv)(σ) is entire with values in H^(m,(a,c))_(0,b)(ι⁺), and, for m ≥ 0 (for m < 0 see below),
 
     ‖(ℳv)(σ)‖_(H^(m,(a,c))_(0,b)) ≤ C ⟨σ⟩^(|m|) max(τ_1^(Im σ), τ_2^(Im σ)) ‖v‖_(H^(m,(a,b,c))_ebe).    (19.7)
 
 Indeed, the spatial fields among (19.1) (R∂_R, Z_a near cf; v∂_v, √v Z_a near ℐ⁺) are the 0,b-fields of ι⁺ at
 bounded frequency and commute with ℳ, while τ∂_τ and Rτ∂_τ become iσ and iσR. For m ≥ 0, (19.7) without the
 factor ⟨σ⟩^(|m|) follows from the Cauchy–Schwarz inequality in τ on [τ_1, τ_2]. For m < 0 write v = Σ_(|α|≤|m|)
-V^α v_α with V^α products of the fields (19.1) and v_α ∈ H^(0,(a,b,c)) supported in a slightly larger compact
-τ-interval, Σ ‖v_α‖ ≤ C‖v‖; the weights commute with the fields up to bounded factors.
+V^α v_α with V^α products of the fields (19.1) and v_α ∈ H^(0,(a,b,c)) supported in [τ_1/λ, λτ_2]
+for a given λ > 1, Σ ‖v_α‖ ≤ C_λ‖v‖; the weights commute with the fields up to bounded factors. So for m < 0,
+(19.7) holds with τ_1/λ, λτ_2 in place of τ_1, τ_2 and a constant C_λ, for every λ > 1.
 
 *Comparison of norms at fixed h.* For constant orders and h ∈ (0, 1], the norms of H^((m;a,c,l;𝖻))_((0ħ,cħ,h)) and of
 H^(m,(a,c))_(0,b) are equivalent with constants C h^(−ν) and C⁻¹ h^ν, ν depending on |m|, |a|, |c|, |l| and sup|𝖻|.
@@ -19923,8 +20171,9 @@ For Im σ ≥ −γ_+, W(σ) ∈ 𝒳^m, and Proposition 18.25 (invertibility on
 and the sf-orders of Section 18.3.1, and (18.29) gives ‖W(σ)‖_𝐨 ≤ C ‖h² F(σ)‖_(Y_𝐨); with the comparison of
 norms and the compact support of φ in (ι⁺)°, |⟨W(σ), φ⟩| ≤ C h^(−ν) ‖F(σ)‖_(H^(m−1,(2γ_I+2,γ_cf−2))_(0,b)). On the
 compact set {|σ| ≤ √2 h_0⁻¹, Im σ ≥ η_0} use the continuity of Corollary 18.34. Hence |⟨W(σ), φ⟩| ≤ C ⟨σ⟩^(ν_1)
-T^(−Im σ) for Im σ ≥ η_0. In the strip 0 ≤ Im σ ≤ η_0, which is empty unless γ_+ < 0 and where the families
-(18.27) and the invertibility are not available, (19.7) alone gives |⟨W(σ), φ⟩| ≤ C ⟨σ⟩^(|m|)
+T^(−Im σ) for Im σ ≥ η_0. In the strip 0 ≤ Im σ ≤ η_0 (the real line, covered above,
+unless γ_+ < 0), where the families (18.27) and the invertibility are not available, (19.7) alone
+gives |⟨W(σ), φ⟩| ≤ C ⟨σ⟩^(|m|)
 τ_2^(Im σ), and τ_2^(Im σ) and T^(−Im σ) are bounded above and below there. Taking ν_1 ≥ |m|,
 
     |⟨W(σ), φ⟩| ≤ C ⟨σ⟩^(ν_1) T^(−Im σ),      Im σ ≥ 0.
@@ -19934,8 +20183,9 @@ Fourier transform ∫ e^(iσt) ⟨w, φ⟩ dt, as τ^(−iσ) = e^(iσt). It is 
 −log τ_1], it is bounded by C ⟨σ⟩^(ν_1) e^((log τ_1) Im σ) for Im σ ≤ 0 (|e^(iσt)| = e^(−t Im σ), largest at t =
 −log τ_1). With the last bound for Im σ ≥ 0 it is bounded by C ⟨σ⟩^(ν_1) e^(H(Im σ)), H(η) := sup{−tη : t ∈ [log T,
 −log τ_1]}; this is the supporting function of that interval for the transform σ ↦ û(−σ), û(ζ) = ∫ e^(−itζ) u dt. By
-the Paley–Wiener–Schwartz theorem (Theorem A.51) the support lies in {t ≥ log T} = {t_* ≥ T}. As φ is
-arbitrary, supp w ⊂ {t_* ≥ T}. ∎
+the Paley–Wiener–Schwartz theorem (Theorem A.51) the support lies in {t ≥ log T} = {t_* ≥ T}. For m ≤ 0
+the bound on F(σ) holds only with T/λ for T, λ > 1 (as noted after (19.7)), and the argument gives
+{t_* ≥ T/λ} for every λ > 1, which is the same. As φ is arbitrary, supp w ⊂ {t_* ≥ T}. ∎
 
 *Proof of Proposition 19.2 (2).* The proof uses only the integer order s″ := ⌊inf 𝗌⌋, and not part (1).
 
@@ -20116,7 +20366,7 @@ Lemma 18.4 gives ū = 0, so ũ = 0 on {t_* < t_(*,0) + μ/2}. ∎
 #### 19.2.5 Finite-time solvability
 
 **Lemma 19.9** (Forward solutions on finite intervals.) Let f be as in Proposition 19.8 (1) and T ≥ τ_0⁻¹.
-There is a unique u on {τ_0⁻¹ ≤ t_* < T}, vanishing near t_* = τ_0⁻¹, with P_+ u = f there and ψ_T u ∈
+There is a unique u on {τ_1⁻¹ < t_* < T}, vanishing on {t_* < τ_0⁻¹}, with P_+ u = f there and ψ_T u ∈
 Ḣ^((𝗌′;k),(2γ_I,γ_+,γ_cf))_(ebe;b) for every ψ_T ∈ C_c^∞((−∞, T)) (a function of t_*), with ‖ψ_T u‖ ≤ C_(T,ψ_T) ‖f‖.
 The same holds for the operators P^ε_+ of Section 19.2.6, ε ∈ (0, τ_0], in place of P_+, with constants independent
 of ε.
@@ -20132,7 +20382,7 @@ Proposition 19.2 (1) gives the forward solution u_cf of N_ι u_cf = χf_0, with 
     f_1 := f_0 − P_+(χ^♭ u_cf) = (1 − χ^♭) f_0 − [N_ι, χ^♭](χ u_cf) ∈ Ḣ^((𝗌′−1;k),(2γ_I+2,γ_++2,∞)),
 
 supported in {R ≥ 1} ∩ {t_* ≥ t_(*,0)}, with norm ≤ C‖f_0‖. Next we solve P_+ u_mid = f_1 on {t_* ≤ 2t_(*,0)}. Let ψ,
-ψ̃ ∈ C^∞(ℝ), ψ = 0 on (−∞, 1/2], ψ = 1 on [1, ∞), ψ̃ = 1 on (−∞, 2], ψ̃ = 0 on [3, ∞), and on Ω
+ψ̃ ∈ C^∞(ℝ), ψ = 0 on (−∞, 1/2], ψ = 1 on [1, ∞), ψ̃ = 1 on (−∞, 2], ψ̃ = 0 on [3, ∞), both [0, 1]-valued, and on Ω
 
     P_aux := P_0 + ψ(8r/t_(*,0)) ψ̃(t_*/t_(*,0)) (P_+ − P_0).
 
@@ -20181,7 +20431,7 @@ others leave every compact subset of {t_* ≥ t_(*,0)} backward. With χ_(t_*) e
 t_* ≥ 2t_(*,0), u_mid := χ_(t_*) u_aux ∈ Ḣ^((𝗌′;k),(2γ_I,∞,∞))_(ebe;b) with norm ≤ C_(t_(*,0)) ‖f_0‖ (near ℐ⁺ by
 Lemma 14.20 and the identification of e3b- and ebe-spaces there), and
 
-    f_2 := f_1 − P_+ u_mid = −[P_+, χ_(t_*)] u_aux
+    f_2 := f_1 − P_+ u_mid = (1 − χ_(t_*)) f_1 − [P_+, χ_(t_*)] u_aux
 
 is supported in {t_* ≥ 3t_(*,0)/2}, with norm ≤ C_(t_(*,0)) ‖f_0‖ in the space of f_0. Thus χ^♭ u_cf + u_mid solves
 P_+ u = f_0 on {t_* < 3t_(*,0)/2}, with an error f_2 supported in {t_* ≥ 3t_(*,0)/2}.
@@ -20229,8 +20479,8 @@ future causal curves), so this is (√(−ψ_+ψ′_+))² · 2(−𝖧τ̃) ≥ 
     ‖u‖_((𝗌′;k),(2γ_I,γ_+,γ_cf))
         ≤ C (‖P^ε_+ u‖_((𝗌′−1;k),(2γ_I+2,γ_++2,γ_cf−2)) + ‖u‖_((𝗌_(♭,I);k),(2γ_I,γ_+,γ_cf))).    (19.9)
 
-Here P^ε_+ := χ_0(τ/ε) N_ι + (1 − χ_0(τ/ε)) P_+, with χ_0 ∈ C_c^∞([0, 2)) equal to 1 on [0, 1]. This is [Hin26c,
-(10.54)–(10.55)] in dimension 4 + 1.
+Here P^ε_+ := χ_0(τ/ε) N_ι + (1 − χ_0(τ/ε)) P_+, with χ_0 ∈ C_c^∞([0, 2)), 0 ≤ χ_0 ≤ 1, equal to 1 on [0, 1].
+This is [Hin26c, (10.54)–(10.55)] in dimension 4 + 1.
 
 *Proof.* P^ε_+ − P_+ = −χ_0(τ/ε)(P_+ − N_ι), and by Lemma 19.6 (b)
 
@@ -20262,7 +20512,8 @@ from (ii) and (iii);
 The thresholds hold for 𝗌′ and 𝗌_(♭,I) by Lemma 19.7 (c) (at the incoming sets the a priori order 𝗌_(♭,I) is
 above threshold, at the outgoing sets the target order 𝗌′ is below it), and with γ_I < 3/2 + S̄ at ℐ⁺ (Proposition 16.13
 and Proposition 16.14 at the weight α_I = γ_I − 2). The flow over ι⁺ is that of Proposition 15.18 (pulled back by
-τ-invariance near cf), and t_* is non-decreasing along the future flow (Lemma 19.6 (c)). So every point of the
+τ-invariance near cf), and t_* is non-decreasing along the future flow (Lemma 19.6 (c), whose proof applies
+to the dual metric G_θ of P^ε_+, θ = 1 − (1 − χ)(1 − χ_0(τ/ε)) ∈ [0, 1]). So every point of the
 characteristic set over [0, τ_0] × ι⁺ is reached, backward along the flow, either from {t_* < τ_0⁻¹}, where u = 0, or
 from one of the radial sets, in the order (iii)–(vi) ([Hin26c, Figure 10.3]). The constants depend on finitely many
 seminorms of P^ε_+ in the class of (19.10) and on the margins, so they are uniform in ε; τ_0 ≤ τ_2/2 makes the
@@ -20299,7 +20550,7 @@ C independent of ε ([Hin26c, (10.58)]); the absorbed term is finite because Lem
 order 𝗌′.
 
 *Proof of Proposition 19.8 (1).* Let f be as in Proposition 19.8 (1) and ε < δ_1/2. Let u^ε_ini be the finite-time
-solution of P^ε_+ u = f on {t_* < 2ε⁻¹} (Lemma 19.9 for P^ε_+), and χ_(ε/2) := χ_0(2τ/ε). As P^ε_+ = N_ι on
+solution of P^ε_+ u = f on {t_* < 4ε⁻¹} (Lemma 19.9 for P^ε_+), and χ_(ε/2) := χ_0(2τ/ε). As P^ε_+ = N_ι on
 supp χ_(ε/2) ⊂ {τ ≤ ε},
 
     u^ε := (1 − χ_(ε/2)) u^ε_ini + N_ι⁻¹(χ_(ε/2) f + [N_ι, χ_(ε/2)] u^ε_ini),
@@ -20484,8 +20735,8 @@ Lemma 15.35, defined on Ω° and, by Lemma 17.2 (iv), on {r ≥ r^♯, t_* ≥ 1
 
     Ω_* := cl_M{t^♭ ≥ 1} ⊂ Ω = cl_M{t_* ≥ 1, r ≥ r_0}
 
-(Lemma 15.35 (b): C′t_* ≤ t^♭ ≤ t_*). For T > 1 the *slab* Ω_(1,T) := Ω_* ∩ {t^♭ ≤ T} is that of
-Section 17.1.1. On Ω we use the defining functions of Section 14.1 (Lemma 14.34),
+(Lemma 15.35 (b) and Lemma 17.2 (iv): C′t_* ≤ t^♭ ≤ t_*). For T > 1 the *slab* Ω_(1,T) := Ω_* ∩
+{t^♭ ≤ T} is that of Section 17.1.1. On Ω we use the defining functions of Section 14.1 (Lemma 14.34),
 
     x_I² = ρ_I = t_*/(t_* + r),    ρ_+ = (t_* + r)/(t_* r),    ρ_K = r/(t_* + r),    ρ_+ ρ_K = t_*⁻¹,    (19.20)
 
@@ -20634,7 +20885,8 @@ that inequality only through its consequence
 
     4 Re_(h_I) p_1 − 2 − 4α ≥ 12δ′_I > 0    (19.30)
 
-at the radial set R = ∂R_(ℐ⁺,out): in Proposition 16.14, where Q_ε ≥ 4(p̄_1 − δ′_I − 1/2 − α_I) = 12δ′_I; in
+at the radial set R = ∂R_(ℐ⁺,out): in Proposition 16.14, where Q_ε ≥ 4(p̄_1 − δ′_I − 1/2 − α_I) = 12δ′_I over Ω
+(and ≥ 8δ′_I with 2δ′_I below t_* = 1, where it uses P^ext); in
 Lemma 17.8, where the coefficient of τ_0² is −2(2α + 1) + 4(p̄_1 − δ′_I) = 12δ′_I; and in Proposition 17.12, where
 4A⁻¹(Re_(h_I) p_1)A − 2 − 4α ≥ 8δ′_I with 2δ′_I. The remaining first-order terms, Im p_1 and p_0, enter those proofs
 without any smallness: they are kept as quadratic forms in the edge derivatives, absorbed by the exponential weight in
@@ -21740,8 +21992,10 @@ hypersurfaces ℐ⁺, ι⁺, K⁺ (forming ℋ_b) and {r = r_0}, {t_* = 1/2} (fo
 r^♯} less its faces at t_* = 1/4 and r = r^♯, where r^♯ ∈ (r_0 − δ_0, r_0) is the radius of Lemma 17.2;
 μ := |dt_* dx|/(t_* ⟨x⟩⁴), a smooth positive b-density (Corollary 19.15, Lemma 14.34); w := ρ_I^(a_I) ρ_+^(a_+)
 ρ_K^(a_K) with the defining functions (19.20); t := t^♭ − 1, with t^♭ the time function of Lemma 15.35,
-defined on M′ ∩ {t_* ≥ 1/2} by Lemma 17.2 (iv), and t := −1 on M′ ∩ {t_* < 1/2}. As t^♭ ≤ t_* (Lemma 15.35
-(b)), t < −c_1 on {t_* < 7/8}, so every function ψ(t) of (T3) is constant there, and t is smooth wherever (T1) asks. The
+defined on M′ ∩ {t_* ≥ 1/2} by Lemma 17.2 (iv), and t := −1 on M′ ∩ {t_* < 1/2}. On M′ ∩ {t_* ≥ 1/2},
+C′ t_* ≤ t^♭ ≤ t_*: the proof of Lemma 15.35 (b) applies there, as r′_0 ≤ C t_*/2 for the constant C ≥ 4(r′_0 + 1)
+of Lemma 17.2 (iv). So t < −c_1 on {t_* < 7/8}, every function ψ(t) of (T3) is constant there, and t is smooth
+wherever (T1) asks. The
 spaces B^k_0 of Proposition 20.4 are then the spaces H^(k,(α_I,α_+,α_K))_b(Ω_*; E)^(•,−) of (19.21),
 componentwise and with w adjusted by the factor relating |dt dx| to μ, which is a product of powers of ρ_I, ρ_+, ρ_K
 (Corollary 19.15), with equivalent norms: there the quotient is over extensions supported in {t^♭ ≥ 1}, here over all
@@ -22612,9 +22866,9 @@ k(1, 1, 0) ≤ 𝐨_d + (k + ℓ_1)(1, 1, 0) + (0, 0, ν′_1) with ℓ_1 := max
 ⌈(sup 𝖻)_+⌉. ∎
 
 **Proposition 20.26** (Resolvent bounds at high frequencies; [Hin26c, Proposition 13.16] in dimension 4 + 1.)
-Assume (H1)–(H8) of Section 11.1.3, Section 12.1.2 and Section 12.1.5, and let C_0 be as in Theorem 12.2 (3). Let
-β_scf < 3/2 + S̄, ε ∈ (0, 1), η > 0, δ_1, δ_2 ∈ ℝ, and δ := δ_Γ(−η) ((12.4)). There is ℓ ∈ ℕ₀ such that for
-all k ∈ ℕ₀, P̂⁻¹ : f̂ ↦ (σ ↦ P̂(σ)⁻¹ f̂(σ)) is bounded
+Assume (H1)–(H8) of Section 11.1.3, Section 12.1.2 and Section 12.1.5, and let C_0 ≥ 1 be as in Theorem 12.2 (3)
+(enlarged if necessary, which preserves invertibility). Let β_scf < 3/2 + S̄, ε ∈ (0, 1), η > 0, δ_1, δ_2 ∈ ℝ, and
+δ := δ_Γ(−η) ((12.4)). There is ℓ ∈ ℕ₀ such that for all k ∈ ℕ₀, P̂⁻¹ : f̂ ↦ (σ ↦ P̂(σ)⁻¹ f̂(σ)) is bounded
 
     H^(k+⌈kδ⌉+ℓ, β_scf+1, δ_1)_(b+)(±[C_0, ∞) × X̄) → H^(k, β_scf−ε, δ_2)_(b+)(±[C_0, ∞) × X̄),    (20.26)
 
@@ -23785,9 +24039,11 @@ g_(t|x|) = m/|x|² + (−f)(2m/(|x|² − m)) = m/|x|² − 2m/|x|² = −m/|x|�
 g_(|x||x|) = 1 + m/|x|² + 2(m/|x|²)(2m/(|x|² − m)) − f(2m/(|x|² − m))² = 1 + m/|x|², the last two terms cancelling as
 f/(|x|² − m) = |x|⁻²; this is (21.28). (c) T_m is smooth and bounded, so Φ_m is a diffeomorphism with inverse
 (t, x) ↦ (t + T_m(|x|), x), a time translation by −T_m(2R₁) on {|x| ≤ 2R₁}. In each chart of (21.23) the lift
-is smooth with smooth inverse: t₀ ↦ t₀ − T_m with T_m ∈ ρC^∞ near ℐ⁺; ρ₀ ↦ ρ₀(1 + ρ₀T_m)⁻¹, ρ_+ ↦ ρ_+(1 − ρ_+T_m)⁻¹,
-ρ_K = t₀⁻¹ ↦ ρ_K(1 − ρ_KT_m)⁻¹, τ ↦ τ − ρT_m, and near ι⁺ ∩ K⁺, ρ_K = |x|/t₀ ↦ ρ_K(1 − ρ_+ρ_KT_m)⁻¹, the other
-coordinates fixed; each factor is 1 + O(ρ) or 1 + O(ρ_K) with ρ ∈ ρ₀ρ_Iρ_+C^∞. So the defining functions are multiplied
+is smooth with smooth inverse: t₀ ↦ t₀ − T_m with T_m ∈ ρC^∞ near ℐ⁺; ρ₀ ↦ ρ₀(1 + ρ₀T_m)⁻¹ and
+ρ_I ↦ ρ_I(1 + ρ₀T_m) near I₀ ∩ ℐ⁺, ρ_+ ↦ ρ_+(1 − ρ_+T_m)⁻¹ and ρ_I ↦ ρ_I(1 − ρ_+T_m) near ℐ⁺ ∩ ι⁺,
+v ↦ v − ρ_+T_m near the interior of ι⁺, ρ_K = t₀⁻¹ ↦ ρ_K(1 − ρ_KT_m)⁻¹, τ ↦ τ − ρT_m, and near ι⁺ ∩ K⁺,
+ρ_K = |x|/t₀ ↦ ρ_K(1 − ρ_+ρ_KT_m)⁻¹, the other coordinates fixed; each factor is 1 + O(ρ) or 1 + O(ρ_K) with
+ρ ∈ ρ₀ρ_Iρ_+C^∞. So the defining functions are multiplied
 by positive smooth functions and the weighted spaces are preserved. On the bundle, Φ_m*dt = dt − T_m′(|x|)x̂ · dx and
 Φ_m*dxⁱ = dxⁱ, with T_m′x̂ⁱ ∈ C^∞(X̄): a smooth bundle map of T*. ∎
 
@@ -24015,8 +24271,9 @@ This section is [Hin26, Section 4] in spacetime dimension 5. Throughout, G_g h :
 
 **Definition 21.28** ([Hin26, Definitions 4.1–4.2] in spacetime dimension 5.) Let c_Υ be a stationary 1-form
 in |x|⁻¹C^∞ with c_Υ = |x|⁻¹dt for large |x|, c_(Υ,H) a stationary 1-form in C_c^∞({|x| < 5R₁}), c_C a stationary
-1-form in |x|⁻¹C^∞ with c_C = |x|⁻¹(dt − v_C d|x|) for large |x|, v_C ∈ (0, 1), all three smooth on
-{|x| ≥ ½r_♭} ∪ ∂X̄ (the domain of Lemma 21.19), and e_Υ, γ_Υ, γ_(Υ,H), e_C, γ_C ∈ ℝ. For a metric g₀,
+1-form in |x|⁻¹C^∞ with c_C = |x|⁻¹(dt − v_C d|x|) + a_C(|x|) d|x| for large |x|, where a_C ∈ |x|⁻³C^∞,
+v_C ∈ (0, 1), all three smooth on {|x| ≥ ½r_♭} ∪ ∂X̄ (the domain of Lemma 21.19), and e_Υ, γ_Υ,
+γ_(Υ,H), e_C, γ_C ∈ ℝ. For a metric g₀,
 
     E^Υ_(g₀,∞)h := −γ_Υ(2ι_(g₀⁻¹c_Υ)h − (2/3)(1 − e_Υ) c_Υ tr_(g₀)h),
     E^Υ_(g₀,H)h := γ_(Υ,H)(2ι_(g₀⁻¹c_(Υ,H))h − (2/3) c_(Υ,H) tr_(g₀)h),    (21.41)
@@ -24685,7 +24942,7 @@ satisfying
 
 *Step 3, the remainder.* It suffices to show u^♭ ∈ H^(k,α,β)_b, and to do so for k = 0: x∂_x, y∂_y, ∂_q commute with
 x∂_x − y∂_y. With ψ ∈ C_c^∞([0, 1)) equal to 1 on [0, ¾],
-(x∂_x − y∂_y)(ψ(y)u^♭) = ψf^♭ + yψ′(y)(1 − χ(y))u^♭ still lies in H^(0,α,β) and ψu^♭ vanishes near y = 1; and
+(x∂_x − y∂_y)(ψ(y)u^♭) = ψf^♭ − yψ′(y)(1 − χ(y))u^♭ still lies in H^(0,α,β) and ψu^♭ vanishes near y = 1; and
 (1 − ψ)u^♭ ∈ H^(0,α,∞). Multiplication by (xy)^(−α) commutes with x∂_x − y∂_y, so let α = 0 > β. Drop q. The solution
 vanishing near y = 1 is, by integration along the characteristics xy = const,
 
@@ -25188,9 +25445,10 @@ On {|x| ≥ 2R₁}, g_b = Φ_m^* g^KS_b with Φ_m a diffeomorphism (Lemma 21.20 
 g^KS_b, which is (1, 4) by Lemma 21.19. On {|x| ≥ ½R₁}, Proposition 21.21 gives smoothness and
 g_b − η ∈ |x|⁻²C^∞, smoothly in b. *The time function.* In the
 coordinates (t_KS, x) = Φ_m(t, x), t_* = t − ψ(|x|) has differential dt_KS − β d|x| with β := ψ′ − T_m′ = 1 −
-χ_∞(ρ)(8m₀ρ⁻² − 2m(ρ² − m)⁻¹), ρ := |x| ((21.27), (21.30)). Off supp χ_∞, in particular on [r₀ − 2δ₀,
-2R₁], β = 1. On supp χ_∞ ⊂ [2R₁, ∞), ρ² ≥ 4m₀ and m < 3m₀/2, so (8m₀ − 2m)ρ² − 8m₀m > 20m₀² − 12m₀² > 0, the bracket is
-positive and β < 1; and β ≥ 1 − 8m₀ρ⁻² ≥ −1, with equality only at ρ = 2R₁, where χ_∞ = 0. So β ∈ (−1, 1] on [r₀ − 2δ₀,
+χ_∞(|x|)(8m₀|x|⁻² − 2m(|x|² − m)⁻¹) ((21.27), (21.30)). Off supp χ_∞, in particular on [r₀ − 2δ₀,
+2R₁], β = 1. On supp χ_∞ ⊂ [2R₁, ∞), |x|² ≥ 4m₀ and m < 3m₀/2, so (8m₀ − 2m)|x|² − 8m₀m > 20m₀² − 12m₀² > 0, the
+bracket is positive and β < 1; and β ≥ 1 − 8m₀|x|⁻² ≥ −1, with equality only at |x| = 2R₁, where χ_∞ = 0. So
+β ∈ (−1, 1] on [r₀ − 2δ₀,
 ∞), as in the proof of Lemma 21.22 (a), and Lemma 21.16 (e), valid there by Lemma 21.19, makes
 dt_* timelike: g₀₀ < 0. The components of g_b in the frame dt_*, dx^i do not depend on t_*, as t_* − t is a function
 of |x|. The inequality t_* ≤ t of Lemma 21.22 (a) is not claimed on the collar, where ψ < 0.
@@ -25313,8 +25571,9 @@ every r, for 𝖵 := q_(*,1)⁻¹ H_(G₁) on Σ^♭₁, with q_(*,1) and G₁ t
 (Lemma 22.2 (a)). Here q_(s,1) = 2f⁻¹, so 𝖵_s = (f/2) H_(G^s), and on Γ, 𝖵_s = ¼H_(G^s), as f(r_ph) = ½. Use the
 coordinates (r, ξ, ω, η) on Σ^s, where C is determined by (r, ξ). On Γ the flow is ṙ = ξ̇ = 0, and (ω, η) moves by
 ¼r_ph⁻² H^(𝕊³)_C, the geodesic flow of the round 𝕊³ on the cosphere bundle {|η|² = 4m}, reparametrised by a constant.
-Its orbits are periodic, so De^(s𝖵_s)|_(TΓ) is bounded uniformly in s, and the tangential bound of (K3) holds with
-C_ϵ = C for every ϵ > 0. Normal directions: the linearisation of 𝖵_s at Γ is block triangular. The (δr, δξ)-block is
+Its orbits are closed with one common period, as |η| is fixed on Γ, so the flow on Γ is periodic and
+De^(s𝖵_s)|_(TΓ) is bounded uniformly in s, and the tangential bound of (K3) holds with C_ϵ = C for every ϵ > 0.
+Normal directions: the linearisation of 𝖵_s at Γ is block triangular. The (δr, δξ)-block is
 autonomous, with eigenvalues ±¼ν, ν = 4(2m)^(−1/2), by (22.8) at z₀ = 1: on ker dφ₂, tangent to Γ_s, dφ₁
 decays forward at the rate ¼ν, and on ker dφ₁, tangent to Γ_u, dφ₂ decays backward. The (δω, δη)-block is driven by
 (δr, δξ), through r and C, which enter the speed of the spray. As the homogeneous tangential solutions are bounded and
@@ -25345,7 +25604,9 @@ with F = t_s − t_* = r − r_* − T_m + ψ ((21.27), (21.30)), so that on {r 
 and ξ_* = ξ_s − z₀F′ by Lemma 22.2 (a).
 
 **Proposition 22.10** ((H8) at b₀.) (H8) (a) and (b) hold at b₀ for z₀ ∈ {1, −1}, with
-Γ̄_u = {φ_u = 0} ∩ Σ^s ∩ {r > r_h}, Γ̄_s = {φ_s = 0} ∩ Σ^s ∩ {r > r_h}, and every neighbourhood O ⊂ {r > r_h} of Γ.
+Γ̄_u ∩ {r > r_h} = {φ_u = 0} ∩ Σ^s ∩ {r > r_h}, Γ̄_s = {φ_s = 0} ∩ Σ^s ∩ {r > r_h}, and every neighbourhood
+O ⊂ {r > r_h} of Γ. Inside the horizon Γ̄_u ∩ {r ≤ r_h} = {ξ_* = 0, C = 4m} ∩ {r ≤ r_h}: the branch of {φ_u = 0}
+on which r < r_ph crosses ℋ and continues there.
 
 *Proof.* *Outside the horizon* (static variables). Along 𝖧^♭, ṙ = 2z₀fξ, C is conserved and (fξ)² = 1 − CW(r), so
 the radial motion is that of a particle in the potential CW, which has a single maximum C/(4m) at r_ph and tends to 0
@@ -25359,7 +25620,8 @@ at r_h and at ∞ (Proposition 22.3). There are three cases.
 
 In the first two cases the curve meets neither Γ̄_u nor Γ̄_s, and r tends, at each end, to r_h or to ∞. In the third,
 the branches with φ_u = 0 are backward asymptotic to Γ and those with φ_s = 0 are forward asymptotic, by
-(22.8). This identifies Γ̄_(u/s) outside the horizon. Inside the horizon no curve tends to Γ, as shown below.
+(22.8). This identifies Γ̄_(u/s) outside the horizon. Inside the horizon no curve tends to Γ forward, and
+backward only the continuation of the inner branch of {φ_u = 0} does, as shown below.
 
 *At infinity.* If r → ∞ forward, then (fξ_s)² → 1 and ṙ > 0 give ξ_s → z₀. By (22.9), ξ_* → 0;
 and |η|/r = C^(1/2) r⁻¹ → 0, as C is conserved. So the curve converges in the scattering phase space (Section 11.4) to
@@ -25374,7 +25636,11 @@ g⁻¹(dr, ·) = ∂_v + f∂_r = ∂_v is future directed null (Proposition 22.
 future causal velocity γ̇: on the regular root a curve crosses ℋ inward in finite parameter. Inside, dr is timelike
 (G(dr) = f < 0) and ṙ < 0 strictly. On compact subsets of Σ_(z₀) ∩ {r₀ − δ₀ ≤ r ≤ r_h − ϵ}, compactified at fibre
 infinity, ṙ is bounded above by a negative constant, including at fibre infinity by Proposition 22.7 (𝖧r = 2f). So
-the curve reaches {r < r₀ − δ₀} in finite parameter. On the singular root, which near ℋ is the component
+the curve reaches {r < r₀ − δ₀} in finite parameter. With C = 4m the regular root is ξ = 2z₀ for every r, since
+4f − 4 + 4m r⁻² = 0, and it is invariant, since H_(G^(0)_(z₀))ξ = 8m r⁻³ − f′ξ² = 0; on it ṙ = 2u, and on
+{r_h < r < r_ph} it is the inner branch fξ_s = z₀u of {φ_u = 0}. As ψ′ = 1 and T_m′ = 0 on {r < 2R₁}, ξ = ξ_* + 2z₀
+there. A curve inside that tends to Γ backward crosses ℋ, hence on the regular root, and outside lies on that branch;
+so Γ̄_u ∩ {r ≤ r_h} = {ξ_* = 0, C = 4m} ∩ {r ≤ r_h}. On the singular root, which near ℋ is the component
 Σ^(−z₀)_(z₀) inside and the outgoing branch outside, |ξ| → ∞ as r → r_h with C fixed. So η/ξ → 0 and the curve tends
 backward to ∂ℛ₊ ∪ ∂ℛ₋, reaching r_h only asymptotically in the parameter of the rescaled field, ρ_∞ times the future
 field. For the unrescaled future field, |ṙ| → 2 and the curve reaches fibre infinity at a finite parameter; (H8) is
@@ -25405,7 +25671,8 @@ and |η/ξ| ≤ c C_𝖪^(1/2)|f|. In the rescaled parameter, |dr/ds| = ρ_∞|�
 and |f| = β₀|r − r_h|(1 + O(r − r_h)), so |r − r_h| decays backward exponentially at a rate close to β₀, uniformly on
 𝒰_H. With the cover argument this makes the backward convergence to ∂ℛ_± and to R_(z₀,in) uniform on 𝖪.
 
-(b) Γ̄_u is the union of Γ and the two branches of {φ_u = 0}, on each of which r is monotone. So
+(b) Γ̄_u is the union of Γ, the two branches of {φ_u = 0} and the continuation of the inner one inside ℋ, on each
+of which r is monotone. So
 Γ̄_u ∩ O = {φ_u = 0} ∩ Σ^s ∩ O = Γ_u for every O ⊂ {r > r_h}, and likewise for Γ̄_s. ∎
 
 This is [Hin26c, Proposition 4.24] and the paragraph after [Hin26c, (9.5)], for Tangherlini.
@@ -25785,9 +26052,9 @@ here the convexity of 𝒬 in w = r⁻² is proved by perturbation from (22.18),
 Fix z₀ ∈ {1, −1}, so E = z₀ and E² = 1. Let I_Γ := ((1.2m₀)^(1/2), (3m₀)^(1/2)), which contains r_ph = (2m₀)^(1/2)
 and lies in (r_h, 7R₁/4), and 𝒲 := {(ω, η) ∈ T*𝕊³ : 3m₀ < |η|²_(𝕊³) < 5m₀}.
 
-**Lemma 22.23** (The critical radius.) There is ε_Γ ∈ (0, ε_R] such that for |b − b₀| < ε_Γ: ∂_r²ℛ > 0 on
-Ī_Γ × 𝒲̄; ∂_rℛ(·; ω, η) has a unique zero r_c(ω, η) ∈ I_Γ; and with ℛ_c := ℛ(r_c) and 𝒮 := (ℛ − ℛ_c)/(r − r_c)², the
-functions r_c, ℛ_c on 𝒲̄ and 𝒮 on Ī_Γ × 𝒲̄ are smooth in (b, ·), 𝒮 > 0, and dℛ_c ≠ 0 on
+**Lemma 22.23** (The critical radius.) There is ε_Γ ∈ (0, min(ε_R, ε_H)] such that for |b − b₀| < ε_Γ:
+∂_r²ℛ > 0 on Ī_Γ × 𝒲̄; ∂_rℛ(·; ω, η) has a unique zero r_c(ω, η) ∈ I_Γ; and with ℛ_c := ℛ(r_c) and
+𝒮 := (ℛ − ℛ_c)/(r − r_c)², the functions r_c, ℛ_c on 𝒲̄ and 𝒮 on Ī_Γ × 𝒲̄ are smooth in (b, ·), 𝒮 > 0, and dℛ_c ≠ 0 on
 {ℛ_c = 0} ∩ 𝒲̄ ⊂ {3.5m₀ < |η|² < 4.5m₀}. In a frame they depend on (ω, η) only through (Φ, Ψ, 𝔎). At b₀, with
 C = |η|²: r_c² = C/2, ℛ_c = C(m₀ − C/4) and 𝒮 = (r + r_c)².
 
@@ -26425,7 +26692,7 @@ by |dg| and in the coordinate frame (dv, dr, dy^a), is iξf′(r_h)K, where
         ⎝ 0                 0                    c_vγ_H r_h Id_3 ⎠
 
 (iv) On g_(b_0), with t the static time and t_* := t − r, g⁻¹(dt_*, dt_*) = −(2m_0ρ² − m_0²ρ⁴)/(1 − m_0ρ²), which
-lies in ρ²C^∞; and g − ḡ = m_0ρ²dt² + m_0ρ²(1 − m_0ρ²)⁻¹dr² for ḡ := −dt² + dr² + r²g_𝕊, which is O(ρ²) in the frame
+lies in ρ²C^∞; and g − η = m_0ρ²dt² + m_0ρ²(1 − m_0ρ²)⁻¹dr² for η := −dt² + dr² + r²g_𝕊, which is O(ρ²) in the frame
 (dt, dr, r dx̂).
 
 *Proof.* (i) The first part is (23.2). In the null splitting, dt_* = dx̄¹, dt̄ = ½(dx̄⁰ + dx̄¹),
@@ -26454,7 +26721,7 @@ g⁻¹(c_H, u) = c_v u_r + c_r u_v and ζ_ν = ξδ^r_ν. So the total is
 iξ((f′ + 2γ_H c_v)u_v, 2γ_H c_r u_v + (−f′ + 4γ_H c_v)u_r, 2γ_H c_v u_a), and dividing by f′(r_h) = 2/r_h gives K.
 
 (iv) g⁻¹(dt − dr, dt − dr) = g^tt + g^rr = −f⁻¹ + f = −(1 − f)(1 + f)/f with 1 − f = m_0ρ² and 1 + f = 2 − m_0ρ²;
-and g − ḡ = (1 − f)dt² + (f⁻¹ − 1)dr². ∎
+and g − η = (1 − f)dt² + (f⁻¹ − 1)dr². ∎
 
 At the incoming radial set R_(σ₀,in) of (11.17), the threshold ϑ_in of (11.5) is computed from the
 endomorphism p_in − (S + S^(∗h)) at ∂X; the following proposition gives its structure.
@@ -26521,7 +26788,7 @@ The subprincipal symbol at N*ℋ_b and β_0 depend continuously on b (the horizo
 smoothly on b, by (Dyn)), so the largest eigenvalue in the fixed inner product is continuous. ∎
 
 On Kerr, [Hin26, footnote 71] gives the threshold 3/2 for γ_(Υ,H) = 0 and a value close to 3/2 for small γ_(Υ,H). In
-dimension 4 + 1 it is the same at γ_(Υ,H) = 0, and for this c_(Υ,H) it is exactly 3/2 for every γ_(Υ,H).
+dimension 4 + 1, at b_0, it is the same at γ_(Υ,H) = 0, and for this c_(Υ,H) it is exactly 3/2 for every γ_(Υ,H).
 
 #### 23.5.2 The trapped set
 
@@ -27123,8 +27390,9 @@ g = −f dv² + 2dv dr + r²g_𝕊 and |dg| = r³|dv dr dg_𝕊|, and t_* − v 
 *The spaces.* For σ ≠ 0, Im σ ≥ 0: 𝒳_σ, 𝒴_σ of (13.22) (those of Theorem 11.33 with the orders of
 Theorem 12.2 (3)); at σ = 0: 𝒳_0, 𝒴_0 of (13.7), with the Euclidean density, so that the b-weight of
 H̄_b^(s,α) is α + 2 (Section 13.1.2). By Section 23.2–Section 23.5, Section 23.7 and (Dyn), every P̂_𝗉, 𝗉 in
-a compact neighbourhood 𝒦 of 𝗉_0 with e_Υ ≥ 0, satisfies (H1)–(H5) with ϑ_ℋ = 1 (Lemma 23.7), (G) for every α
-with α + 2 ∈ (0, 2) (Lemma 23.3: (0, 2) lies in the gap (0, ι^Υ_(s1,2)), which is (0, 2) when
+a compact neighbourhood 𝒦 of 𝗉_0 with e_Υ ≥ 0, satisfies (H1)–(H5) with ϑ_ℋ < 2, and ϑ_ℋ = 1 at b_0
+(Lemma 23.7), (G) for every α with α + 2 ∈ (0, 2) (Lemma 23.3: (0, 2) lies in the gap
+(0, ι^Υ_(s1,2)), which is (0, 2) when
 e_Υγ_Υ² = 0), and (TF) (Lemma 23.20), and has index 0 at σ ≠ 0 (Theorem 12.2 (3) at high frequencies, as in
 Proposition 23.15, and the constancy of the index, Theorem 11.33 (3), at bounded ones). We fix such an α and a
 constant s > 5/2; by Theorem 13.11 (3)–(4) and Theorem 11.33 (3), kernels, annihilators of ranges and
@@ -27342,8 +27610,9 @@ the leading part ρ²dt of W*. ∎
 **Proposition 23.28** ([Hin26, Proposition 6.12] in dimension 4 + 1.) Assume (Dyn). There is ϵ_0 > 0
 such that for every γ_(Υ,H) ∈ (0, ϵ_0] there are ϵ_1 > 0 and a neighbourhood ℬ(γ_(Υ,H)) of b_0 such that, for
 b ∈ ℬ(γ_(Υ,H)), e_Υ ∈ [0, ϵ_1] and |γ_Υ| < ϵ_1, (□^Υ_b)^(σ) is invertible for every σ with Im σ ≥ 0: as a map
-𝒳_σ → 𝒴_σ when σ ≠ 0, and when σ = 0 as a map 𝒳_0 → 𝒴_0 for every s > 3/2 and every α with
-α + 2 ∈ (0, ι^Υ_(s1,2)). In particular (□^Υ_b)^(0) has trivial kernel on 𝒜^ϵ(X̄; E) for every ϵ > 0.
+𝒳_σ → 𝒴_σ when σ ≠ 0, and when σ = 0 as a map 𝒳_0 → 𝒴_0 for every s > ½ + ϑ_ℋ, ϑ_ℋ the threshold quantity
+of (□^Υ_b)^(·) (1 at b_0, Lemma 23.7), and every α with α + 2 ∈ (0, ι^Υ_(s1,2)). In particular
+(□^Υ_b)^(0) has trivial kernel on 𝒜^ϵ(X̄; E) for every ϵ > 0.
 
 *Proof. Step 1: the horizon modification alone, at b_0.* For γ ∈ [0, 1] let 𝗉_γ := (b_0, 0, 0, γ) and
 P̂_γ := P̂_(𝗉_γ), so
@@ -27414,7 +27683,7 @@ for |σ| ≥ C_0 and all 𝗉 in 𝒦. (iii) *The compact middle.* On {c_0(γ) �
 is invertible at each point, and invertibility is open in (σ, 𝗉) (Theorem 11.38, as in the proof of
 Proposition 23.18); finitely many neighbourhoods cover it, giving N_2. On N_1 ∩ N_2 ∩ 𝒦, which contains
 ℬ(γ) × [0, ϵ_1] × (−ϵ_1, ϵ_1) × {γ} for some neighbourhood ℬ(γ) and some ϵ_1 > 0, invertibility holds for every σ. At
-σ = 0 it holds for one pair (s, α), hence for all s > 3/2 and all α with α + 2 in the gap (0, ι^Υ_(s1,2))
+σ = 0 it holds for one pair (s, α), hence for all s > ½ + ϑ_ℋ and all α with α + 2 in the gap (0, ι^Υ_(s1,2))
 (Theorem 13.11 (4)); for σ ≠ 0 the kernel and the annihilator of the range do not depend on the admissible orders
 (Theorem 11.33 (3)).
 
@@ -27431,13 +27700,13 @@ That needs 𝒜^α ⊂ 𝒳_σ for suitable admissible orders, which Theorem 11.
 
 **Lemma 23.29** ([Hin26, Lemma 6.13] in dimension 4 + 1.) Assume (Dyn), and let E_Υ and b be as in
 Proposition 23.28. Use an unweighted b-density near ∂X to define L², so that H̄_b^(s,α) here is the space
-H̄_b^(s,α−2) of Chapter 13. (1) For s > 3/2 and α ∈ (0, ι^Υ_(s1,2)),
+H̄_b^(s,α−2) of Chapter 13. (1) For s > ½ + ϑ_ℋ (as in Proposition 23.28) and α ∈ (0, ι^Υ_(s1,2)),
 (□^Υ_b)^(0): {u ∈ H̄_b^(s,α) : (□^Υ_b)^(0)u ∈ H̄_b^(s−1,α+2)} → H̄_b^(s−1,α+2) is invertible. (2) If
 f_1 ∈ 𝒜^(2+ℰ)(X̄; E) for an index set ℰ with min Re ℰ > 0, then (□^Υ_b)^(0)⁻¹f_1 ∈ 𝒜^(ℰ′)(X̄; E) for an index set
 ℰ′ with min Re ℰ′ > 0.
 
 *Proof.* (1) With α′ := α − 2, the map is 𝒳_0 → 𝒴_0 of (13.7) with the weight α′, α′ + 2 = α in the gap;
-this is Proposition 23.28 at σ = 0. The threshold is 3/2 for every γ_(Υ,H) (Lemma 23.7).
+this is Proposition 23.28 at σ = 0. At b_0 the threshold is 3/2 for every γ_(Υ,H) (Lemma 23.7).
 
 (2) Fix α ∈ (0, min(min Re ℰ, ι^Υ_(s1,2))). Then f_1 ∈ H̄_b^(s−1,α+2) for every s (in b-densities
 ρ^(2+z) ∈ H_b^(∞,α+2) near ∂X when Re z > α, and f_1 is smooth up to ∂_♯X). Let u_s be the inverse image given by
@@ -27447,9 +27716,9 @@ u_(s′) = u_s =: u, and u ∈ ⋂_s H̄_b^(s,α): smooth up to ∂_♯X, and of
 χ_1Au = χ_1ρ⁻²f_1 ∈ 𝒜^ℰ ⊂ H_b^(∞,(ℰ,β)) for every β, χ_1 a cut-off near ∂X. Lemma 21.35 then gives
 χ̃_1u ∈ H_b^(∞,(ℰ_β,β)) for every β ∉ Re spec_b(A), where the index set built there from E(α) (the boundary spectrum
 with Re ι > α), ℰ and their shifts by ℕ_0 does not depend on β; call it ℰ′. So u ∈ 𝒜^(ℰ′), and
-min Re ℰ′ ≥ min(α, min Re ℰ) > 0. Lemma 21.35 is stated for scalar operators; its proof uses A only through the
-meromorphy of N(A, ι)⁻¹ with bounds on vertical strips, which hold for the matrix-valued indicial family
-(13.3) by Lemma 13.5; so it applies verbatim on E. The same holds for Lemma 21.36. ∎
+min Re ℰ′ ≥ min(α, min Re ℰ) > 0. Lemma 21.35 is stated for ℂ^(N_E)-valued b-operators
+(Section 21.9.1), and A is elliptic in that sense, its principal symbol near ∂X being a scalar one times the
+identity; so it applies on E, and so does Lemma 21.36. ∎
 
 ### 23.14 Zero energy states from the symmetries of Minkowski space
 
@@ -27471,7 +27740,7 @@ Proposition 23.28, so that
 and write □^Υ_b := □^Υ_(g_b,E_Υ). We take c_Υ and c_(Υ,H) invariant under the rotations of x
 (c_Υ = ζ_∞(|x|)|x|⁻¹dt with ζ_∞ = 1 for large |x|, and c_(Υ,H) = −½χ(|x|)d|x|), which Definition 21.28 and
 Section 23.9 allow. By Proposition 23.28 and Lemma 23.29, (□^Υ_b)^(0) is invertible on the b-spaces with
-an unweighted b-density, for every s > 3/2 and every weight in the gap (0, ι^Υ_(s1,2)), and maps 𝒜^(2+ℰ),
+an unweighted b-density, for every s > ½ + ϑ_ℋ and every weight in the gap (0, ι^Υ_(s1,2)), and maps 𝒜^(2+ℰ),
 min Re ℰ > 0, into polyhomogeneous spaces. *All b-spaces from here on use an unweighted b-density near ∂X*, as
 [Hin26, Section 6.5] does.
 
@@ -27599,7 +27868,7 @@ t_*h_(b,s1)(S) + h̆¹_(b,s1)(S) and h_(b,v1)(V) lie in the kernels of D_(g_b)Ri
 
 (3) (*Killing rotations*, [Hin26, Remark 6.17].) If R_V is a Killing field of g_b, then
 ω^(−1)_(b,v1)(V) = g_b(R_V, ·) and h_(b,v1)(V) = 0. At b = (m, 0) this holds for every V ∈ 𝒱_1: six independent
-rotations, where Kerr has three.
+rotations, where Schwarzschild has three.
 
 *Proof.* Throughout, P_b := (□^Υ_b)^(0), and we use two facts. (F1) *If f_1 ∈ 𝒜^(2+ℱ) is smooth on X̄, ℱ an index set
 with min Re ℱ = k ∈ {1, 2} and (k, 0) its only element with real part below k + ε_Υ, then
@@ -27654,11 +27923,12 @@ by S. For general b, by (23.26), f_b − f_(b_S) = (P_b − P_(b_S))ω̄_s1 ∈ 
 α ∈ (2, ι^Υ_(s1,2))). Then, term by term in (23.32),
 f̆_b − f̆_(b_S) ∈ ρ⁴C^∞ + H̄_b^(∞,α+1) + 𝒜^((6,0)∪(6+ℰ_ind)) by Lemma 23.30 (the commutator bound and
 R_b − R_(b_S) ∈ ρ⁵ Diff_b²), and ω̆′_b − ω̆′_(b_S) = −P_b⁻¹((f̆_b − f̆_(b_S)) + (P_b − P_(b_S))ω̆′_(b_S)) lies in
-H̄_b^(∞,α″) for every α″ < 2 (Lemma 23.29), so that (δ*_(g_b))^(0) of it is O(ρ^(α″+1)), α″ ∈ (1, 2). So, in
+H̄_b^(∞,α−1) (Lemma 23.29; α − 1 ∈ (1, 2) lies in the gap), so that (δ*_(g_b))^(0) of it is O(ρ^α).
+So, in
 the formula for h̆¹, the differences dt_* ⊗_s (ω′_b − ω′_(b_S)),
 ((δ*_(g_b))^(0) − (δ*_(g_m))^(0))ω̆̄¹_s1 ∈ ρ³C^∞, (δ*_(g_b))^(0)(ω̆′_b − ω̆′_(b_S)) and
-((δ*_(g_b))^(0) − (δ*_(g_m))^(0))ω̆′_(b_S) ∈ ρ⁵C^∞ are all O(ρ^(2+ϵ)) for some ϵ > 0, and h̆¹_b and h̆¹_(b_S) have the
-same ρ² term.
+((δ*_(g_b))^(0) − (δ*_(g_m))^(0))ω̆′_(b_S) ∈ 𝒜^((5,0)∪(5+ℰ_ind)) are all O(ρ^(2+ϵ)) for some ϵ > 0, and h̆¹_b and
+h̆¹_(b_S) have the same ρ² term.
 
 *Rotations.* g_m(R_V, ·) = V, since g_m = η + m|x|⁻²(dt − d|x|)² ((21.28)) and R_V t = R_V|x| = 0; and R_V is
 Killing for the spherically symmetric g_m, so δ*_(g_m)V = 0. By (23.25),
@@ -28164,8 +28434,8 @@ and so commutes with the rotations; its indicial family N(A, ι) preserves the t
 exactly off the type τ roots ((E3) of Section 21.9.1, with Π the projection onto the types of f_(m_*)). So w := N(A,
 m_*)⁻¹f_(m_*) is defined, smooth on 𝕊³, of the types of f_(m_*). With χ_∂ the cut-off of Chapter 13, u_0 := χ_∂ρ^(m_*)w
 has P_bu_0 = χ_∂ρ^(m_*+2)f_(m_*) + ρ²(A − N(A))(χ_∂ρ^(m_*)w) + (smooth, compactly supported), and A − N(A) ∈ ρ Diff_b²,
-so f_2 := f_1 − P_bu_0 has ρ⁻²f_2 ∈ 𝒜^(ℱ_1) with ℱ_1 ⊂ {Re ≥ m_* + ε_Υ}. Lemma 21.36 (formal solutions; on the
-bundle, by the argument given for Lemma 21.35 in the proof of Lemma 23.29) with β = 3 gives u_1 ∈ 𝒜^(ℰ_1)
+so f_2 := f_1 − P_bu_0 has ρ⁻²f_2 ∈ 𝒜^(ℱ_1) with ℱ_1 ⊂ {Re ≥ m_* + ε_Υ}. Lemma 21.36 (formal solutions, for
+ℂ^(N_E)-valued b-operators, Section 21.9.1) with β = 3 gives u_1 ∈ 𝒜^(ℰ_1)
 near ∂X, ℰ_1 ⊂ {Re ≥ m_* + ε_Υ} (its exponents are those of ℱ_1 plus ℕ_0, with logarithms where they meet roots), such
 that f_3 := f_2 − P_b(χ_∂u_1) is smooth on X̄ with ρ⁻²f_3 ∈ 𝒜^𝒢, 𝒢 ⊂ {Re ≥ 3}. Finally u_2 := P_b⁻¹f_3
 (Lemma 23.29): u_2 ∈ ⋂_s H̄_b^(s,α) for every α < ι^Υ_(s1,2), and Lemma 21.35 with α just below
@@ -28338,7 +28608,7 @@ uniform in r_♭; the neighbourhood of b₀ and the thresholds in h may depend o
 The parameter space ℬ, the metrics g_b, b = (m, A), the time function t_*, the boundary defining function ρ = |x|⁻¹
 near ∂X, the bundle E (trivialised by dt_*, dx¹, …, dx⁴) and the Minkowski metric ḡ are those of Section 23.14.
 With the 1-form modification of (21.42), for v_C ∈ (0, 1), e_C, γ_C and a stationary c_C ∈ |x|⁻¹C^∞
-equal to |x|⁻¹(dt − v_C d|x|) for large |x|, put
+equal to |x|⁻¹(dt − v_C d|x|) for large |x| up to a term in |x|⁻³C^∞, put
 
     δ*_(g,E_C) := δ*_g + E^C_g,     E^C_g ω = γ_C (2 c_C ⊗_s ω − (2/3)(1 − e_C) g ι_(g⁻¹c_C) ω),
     □^C_b := 2 δ_(g_b) G_(g_b) δ*_(g_b,E_C),    (24.1)
@@ -28423,7 +28693,7 @@ Proposition 24.10 (b), with ε small enough that (i) and (ii) of that propositio
 [2r_0, 3r_0], so that it is unchanged on [r_0/2, 2r_0] and equals r⁻¹(dt − v_C dr) for r ≥ 3r_0, and rescaled to m₀
 (every condition on it depends on m r_0⁻² and r/r_0 only, by scaling). It is stationary and equals |x|⁻¹(dt − v_C d|x|)
 for large |x| up to O(m₀|x|⁻³) d|x|: Proposition 24.10 states this in the static time, and the
-time t of Section 21.5.1 is the outgoing Kerr–Schild time, whose differential differs from the static one by
+time t of Section 21.5.2 is the outgoing Kerr–Schild time, whose differential differs from the static one by
 O(m₀|x|⁻²) d|x|, which changes |x|⁻¹(dt − v_C d|x|) by O(m₀|x|⁻³) d|x|.
 
 Every result of this chapter that names (v_C, e_C, C_0, γ_C) uses these values, and so do all later chapters; the
@@ -28646,9 +28916,9 @@ space of dimension D, c a past timelike covector, e ∈ [0, 1), and
 the semiclassical principal symbol of L_(g,c,e,h) in (24.3) ([Hin26a, Lemma 3.2]).
 
 (i) B is positive definite for e > 0; ℓ(ζ) is B-self-adjoint for every ζ; and the characteristic polynomial of ½ℓ(ζ) is
-(ν − ⟨c, ζ⟩)^(D−2) times ν² − (3 − e)⟨c, ζ⟩ν + 2(1 − e)⟨c, ζ⟩² + eG(c)G(ζ). Hence ℓ(ζ) is negative definite if and only
-if ⟨c, ζ⟩ < 0 and 2(1 − e)⟨c, ζ⟩² + eG(c)G(ζ) > 0. With the trace weight 1 in place of 2/3, the damping symbol has this
-form with e′ = (3e − 1)/2 < 0, for which B is indefinite.
+(ν − ⟨c, ζ⟩)^(D−2) times ν² − (3 − e)⟨c, ζ⟩ν + 2(1 − e)⟨c, ζ⟩² + eG(c)G(ζ). Hence, for e > 0, ℓ(ζ) is negative
+definite if and only if ⟨c, ζ⟩ < 0 and 2(1 − e)⟨c, ζ⟩² + eG(c)G(ζ) > 0. With the trace weight 1 in place of 2/3, the
+damping symbol has this form with e′ = (3e − 1)/2, which is negative for e < 1/3; for such e, B is indefinite.
 
 (ii) (*The bundle map S, and the critical sets on 𝗌𝖿.*) Let g be a Lorentzian metric on a manifold of dimension D, c
 a past timelike 1-form, e ∈ (0, 1), and A := (2ih)⁻¹L_(g,c,e,h) = 2δ_g(c ⊗_s ·) + e dι_(c♯). Let
@@ -28690,8 +28960,8 @@ which is symmetric in (ω, ω′). Let ζ ∉ ℝc; the case ζ ∈ ℝc follows
 orthogonal to c and ζ, ½ℓ(ζ) = ⟨c, ζ⟩; on span{c, ζ},
 ½ℓ(ζ)c = 2⟨c, ζ⟩c − eG(c)ζ and ½ℓ(ζ)ζ = G(ζ)c + (1 − e)⟨c, ζ⟩ζ, a matrix with trace (3 − e)⟨c, ζ⟩ and determinant
 2(1 − e)⟨c, ζ⟩² + eG(c)G(ζ). The eigenvalues are real, ℓ(ζ) being B-self-adjoint, and all are negative exactly under
-the stated conditions. With the weight 1, Proposition 24.3 (i) replaces e by e′, and B(c, c) = −e′G(c) < 0 while B is
-positive on c^⊥.
+the stated conditions. With the weight 1, Proposition 24.3 (i) replaces e by e′, and
+for e < 1/3, B(c, c) = −e′G(c) < 0 while B is positive on c^⊥.
 
 (ii) *The formula for S.* In index notation, Aω = ∇_μ(M^μω) with (M^μω)_a := −c_aω^μ − c^μω_a + e⟨c, ω⟩δ^μ_a, as
 2δ(c ⊗_s ω)_a = −∇^μ(c_aω_μ + c_μω_a) and e(d⟨c, ω⟩)_a = e∇_μ(⟨c, ω⟩δ^μ_a). For a covector ζ, ζ_μM^μ = −½ℓ(ζ),
@@ -29086,7 +29356,7 @@ Proposition 24.10 rescaled to m (so that c = (2r_0)⁻¹(dt + (v/2)dr) near the 
 (24.10), P_0 := 2δ_gG_gδ*_g, and let the threshold ϑ_ℋ be defined as in Section 11.1 ([Hin26c, (5.17)]) with
 the fibre inner product B. At ζ = ξ dr over r = r_h, ξ > 0:
 
-(i) the base component of H_G vanishes and ρ_∞⁻¹H_Gρ_∞ = f′(r_h) = 2/r_h for ρ_∞ = ξ⁻¹, so the factor 1/β_0 in
+(i) the base component of H_G vanishes and ρ_∞⁻¹(ρ_∞H_G)ρ_∞ = f′(r_h) = 2/r_h for ρ_∞ = ξ⁻¹, so the factor 1/β_0 in
 [Hin26c, (5.17)] is r_h/2; (dr)♯ = ∂_t, dr is future null, and a := ⟨c, dr⟩ = c_t(r_h) = (2r_0)⁻¹;
 
 (ii) ρ_∞σ₁((P_0 − P_0^*)/(2i)) is X_s, the B-symmetric part of 2Γ_t, (Γ_t)_k^c = Γ^c_(tk); its eigenvalues are
@@ -29395,7 +29665,7 @@ spherical coordinates,
 
     □^C_b = −2∂_(t_*) ρ(ρ∂_ρ − 3/2 − S̄^C − ρS̃) + P^C_b + Q∂_(t_*) + R∂²_(t_*),    (24.24)
 
-with S̃ smooth, Q ∈ ρ³Diff¹_b, R ∈ ρ²C^∞, P^C_b ∈ ρ²Diff²_b, and S̄^C constant with spectrum
+with S̃ smooth, Q ∈ ρ³Diff¹_b, R ∈ ρ²C^∞, P^C_b ∈ ρ²Diff²_b, and S̄^C independent of t_* and ρ, with spectrum
 γ_C{2(1 − v_C), (1 − e_C)(1 − v_C), 1 − v_C (three times)}, all positive.
 
 *Proof.* On 4 + 1 Minkowski space with c = |x|⁻¹(dt − v dr) this is Proposition 24.12 (i), with S̃, Q and R zero: the
@@ -30228,7 +30498,7 @@ that Θ_η*Θ_η has principal symbol M + η − t_R. The operator ½(T + T*) ha
 (Proposition 24.39 (a), (b)). So R := (M + η)I − ½(T + T*) − Θ_η*Θ_η ∈ Ψ⁰_(3b,ħ) has principal symbol 0, and
 R ∈ hΨ^(−1)_(3b,ħ) (Proposition 24.39 (b)). Pairing with v,
 
-    (M + η)‖v‖² − Re⟨Tv, v⟩ = ‖C₀v‖² + ⟨Rv, v⟩ ≥ −Ch‖v‖²_(H^(−1/2)_(3b,h)),
+    (M + η)‖v‖² − Re⟨Tv, v⟩ = ‖Θ_ηv‖² + ⟨Rv, v⟩ ≥ −Ch‖v‖²_(H^(−1/2)_(3b,h)),
 
 by Proposition 24.39 (d) and the bound of Lemma 14.22 (1), transferred as in the proof of Lemma 24.37.
 
@@ -30379,9 +30649,10 @@ By Lemma 24.30 there is C with C(ρ_sf⁻²ℓ)² + ρ_sf⁻²G > 0 on ³ᵇT*_�
 with J = h²J_0 + h³J_1, J_0 = Im □_g, J_1 = Ch⁻³Re(L_h*ρ_sf⁻²□_h), Q = h²Q_0 + h³Q_1,
 Q_0 = h⁻²Re(□_h + CL_h*ρ_sf⁻²L_h) and Q_1 = −Ch⁻³Im(L_h*ρ_sf⁻²□_h). The memberships J_0 ∈ ρ²Diff¹_3b,
 J_1 ∈ ρ²Diff³_3b, Q_0 ∈ ρ²Diff²_3b and Q_1 ∈ ρ²Diff²_3b follow from Lemma 24.28 (d) and the self-adjointness of ℓ.
-1 + iCL_h*ρ_sf⁻² is semiclassically elliptic everywhere, its principal symbol 1 + iCρ⁻²ℓ being invertible (ℓ
-self-adjoint). The symbol j of J is homogeneous of degree 3 and vanishes cubically at o. Near (K⁺)°, ρ_K := t⁻¹, and the
-weight at 𝗌𝖿 and the differential order are dropped.
+1 + iCL_h*ρ_sf⁻² is semiclassically elliptic at finite frequencies, its principal symbol 1 + iCρ⁻²ℓ being invertible
+there (ℓ self-adjoint). It is not elliptic at fibre infinity, where ℓ(ζ) is singular when ⟨c, ζ⟩ = 0, and only its
+ellipticity near o is used. The symbol j of J is homogeneous of degree 3 and vanishes cubically at o. Near (K⁺)°,
+ρ_K := t⁻¹, and the weight at 𝗌𝖿 and the differential order are dropped.
 
 *Commutants near o.* A *cut-off* below is a smooth function χ of one variable with values in [0, 1], equal to 1 on a
 closed interval J, positive on a larger interval I that is open in the range of the variable, and 0 outside I,
@@ -30428,7 +30699,7 @@ and Ell(B_1) ⊃ {|r − r_c| ≤ (60/50)ε_c, ρ_K ≤ 3δ, |ζ| < 2}, then for
 
     ‖B_0ω‖_(ρ_K^(α_K)L²) ≤ C(h⁻¹‖B_1P_hω‖_(ρ_K^(α_K)L²) + ‖Eω‖_(ρ_K^(α_K)L²) + h^N‖χω‖_(ρ_K^(α_K)H^(−N)_(3b,h))).
 
-(2) If B_0, B_1 are as in (1) and Ell(E) ⊃ {|r − r_c| ∈ [(55/50)ε_c, (60/50)ε_c], ρ_K ≤ 2δ, |ζ| < 1}, then
+(2) If B_0, B_1 are as in (1) and Ell(E) ⊃ {|r − r_c| ∈ [(55/50)ε_c, (60/50)ε_c], ρ_K ≤ 3δ, |ζ| < 1}, then
 
     ‖B_0ω‖_(ρ_K^(−α_K)L²) ≤ C(h⁻¹‖B_1P_h*ω‖_(ρ_K^(−α_K)L²) + ‖Eω‖_(ρ_K^(−α_K)L²) + h^N‖χω‖_(ρ_K^(−α_K)H^(−N)_(3b,h))).
 
@@ -30515,8 +30786,13 @@ Proposition 24.43 applies where it has length at least 𝔛⁻¹. The quantisati
 whose elliptic set contains supp e, and B̃_0𝓛_hω by B_1P_hω, B̃_0 being microsupported in Ell(B_1), each up to
 h^N‖χω‖_(ρ_K^(α_K)H^(−N)_(3b,h)). This gives [Hin26a, (5.33)], with δ := 𝔛⁻¹.
 
-(2) Replace P_h* by 𝓛_h* = iP_h*(1 − iCρ_sf⁻²L_h) = −L_h* + J + iQ and take
-a = ρ_K^(α_K)ψχ_K(𝔛ρ_K)χ_0(𝔛|ζ|). As J and Q are self-adjoint and Im(−L_h*) = Im L_h = hS, the pairing is
+(2) Replace P_h* by 𝓛_h* = iP_h*(1 − iCρ_sf⁻²L_h) = −L_h* + J + iQ, and take a = ρ_K^(α_K)ψχ_K(𝔛ρ_K)χ_0(𝔛|ζ|).
+As 1 − iCρ_sf⁻²L_h stands on the right of P_h*, the argument is run for Zω, where Z, with Schwartz kernel in K × K,
+inverts 1 − iCρ_sf⁻²L_h microlocally near o, where it is elliptic. Then, each up to h^N‖χω‖_(ρ_K^(−α_K)H^(−N)_(3b,h)):
+B̃_0𝓛_h*Zω = iB̃_0P_h*ω; near o, B_0ω = B_0(1 − iCρ_sf⁻²L_h)Zω, whose norm Proposition 24.39 (e) bounds by that
+of the quantisation of b_0 applied to Zω; and the quantisation of e applied to Zω is bounded by ‖Eω‖. Away from o,
+Proposition 24.43 applies to ω. The same reduction is made wherever 𝓛_h* is paired below. As J and Q are
+self-adjoint and Im(−L_h*) = Im L_h = hS, the pairing is
 
     h⁻¹Im⟨𝓛_h*ω, A²ω⟩ = ⟨𝒞′ω, ω⟩,     𝒞′ = ((i/(2h))[−L_h* + J, A²] + h⁻¹(Im L_h)A²) + h⁻¹AQA + (1/(2h))[A, [A, Q]]
     (24.35)
@@ -30591,7 +30867,7 @@ K := {|s/v − 1| ≤ 3δ_sf, ρ_sf ≤ 3δ}, the following holds for χ, B_0, B
 and all sufficiently small h > 0.
 
 (1) If WF′(B_0) ⊂ {|s/v − 1| ≤ (3/2)δ_sf, ρ_sf ≤ (3/2)δ, |ζ| < 1}, Ell(B_1) ⊃ {|s/v − 1| ≤ 2δ_sf, ρ_sf ≤ 2δ, |ζ| < 2} and
-Ell(E) ⊃ {|s/v − 1| ≤ 2δ_sf, ρ_sf ≤ 2δ, |ζ| < 1} ∖ {|s/v − 1| ≤ (5/4)δ_sf, ρ_sf ≤ (5/4)δ}, then for
+Ell(E) ⊃ {|s/v − 1| ≤ 2δ_sf, ρ_sf ≤ 2δ, |ζ| < 1} ∖ {|s/v − 1| < (5/4)δ_sf, ρ_sf < (5/4)δ}, then for
 every N there is C with
 
     ‖B_0ω‖_(ρ_sf^(α_sf)L²) ≤ C(h⁻¹‖B_1P_hω‖_(ρ_sf^(α_sf+2)L²) + ‖Eω‖_(ρ_sf^(α_sf)L²)
@@ -31147,7 +31423,9 @@ T_0 in R, the same bounds the term β⁰_1 + h²β¹_1 on {τ = T}, which is com
 
 #### 24.6.9 Combination: [Hin26a, Theorem 5.2] in dimension 4 + 1
 
-Fix (α_sf, α_K) as in Lemma 24.31 and b ∈ U.
+Fix (α_sf, α_K) as in Lemma 24.31 and b ∈ U. The proofs of Proposition 24.46, Proposition 24.47 and
+Proposition 24.48 take δ := 𝔛⁻¹ and go through for every larger 𝔛, so each holds for every sufficiently small δ;
+below, each δ is chosen after the quantities that bound it.
 
 **Proposition 24.57** ([Hin26a, Proposition 5.17] in dimension 4 + 1.) For s ≥ 1 there are h_0 > 0 and C such
 that for h ∈ (0, h_0) and ω ∈ H^(s+1,(α_sf,α_K))_(3b,h)(Ω)^(•,−),
@@ -31226,7 +31504,8 @@ and C such that for h ∈ (0, h_0),
 [v(1 + δ_sf), 10]. Their a priori sets are at the sink, by (i), and their 𝗌𝖿-cut-off terms have the good sign. Here
 2δ′ is at most the δ of the sink, and s_3 ≥ v(1 − (5/4)δ_sf).
 
-(iii) Proposition 24.47 (2) at ∂K⁺; its E at ρ_K ∈ [(5/4)δ_r, 2δ_r] is covered by (ii).
+(iii) Proposition 24.47 (2) at ∂K⁺, with its δ less than δ′/2; its E at ρ_K ∈ [(5/4)δ_r, 2δ_r], ρ_sf ≤ 2δ, is
+covered by (ii).
 
 (iv) Proposition 24.50 (a) (2) along K⁺ inward from r′_4 := 2δ_0⁻¹ to r′_1, with r′_3 := δ_0⁻¹ and δ_0 the δ of
 Proposition 24.47; its E at [r′_3, r′_4], where ρ_sf ≤ δ_0, is covered by (iii). Here t_1 ≥ 2/(δ_0δ_r), so that
@@ -31236,7 +31515,8 @@ Proposition 24.47; its E at [r′_3, r′_4], where ρ_sf ≤ δ_0, is covered b
 
 (vi) Proposition 24.49 (2) from Σ^♯ towards r_c; its E near r_♯ is covered by (v).
 
-(vii) Proposition 24.46 (2) at r_c; its E at |r − r_c| ∈ [55/50, 60/50]r_c e^(1/2)/v is covered by (iv) and (vi).
+(vii) Proposition 24.46 (2) at r_c, with its δ less than 1/(3t_2) for the t_2 of (iv) and of (vi); its E
+at |r − r_c| ∈ [55/50, 60/50]r_c e^(1/2)/v, ρ_K ≤ 3δ, is covered by (iv) and (vi).
 
 At this point a neighbourhood of o over {ρ_K ≤ ε₁} ∪ ({ρ_sf ≤ ε₁} ∩ {s ≤ 10}) ∪ {r ≤ r_♯ + ε_r} is controlled, for some
 ε₁ > 0. Here ρ_K = r/(t + r) globally.
@@ -31282,9 +31562,10 @@ the Hahn–Banach theorem gives
 ω ∈ H^(s,(α_sf,α_K))_(3b,h)(Ω)^(•,−) with P_hω = h²f and the bound [Hin26a, (5.18)]. *s > 0.* Higher regularity follows
 by extension and restriction with the propagation estimates, as in Proposition 24.57. *Uniqueness*, for every
 distribution ω on Ω supported in {t ≥ 0} with P_hω = 0, follows by the classical duality argument. For
-φ ∈ C_c^∞(Ω°), the backward solution ψ of P_h*ψ = φ is smooth, with support in the causal past of supp φ. That set is
-compact, since t decreases and |dr/dt| is bounded along causal curves. It is disjoint from Σ^♯: along past-directed
-causal curves r increases inside {r ≤ r̂} (Lemma 24.29 (c)), so r stays above min(min_(supp φ) r, r̂). Pairing the
+φ ∈ C_c^∞(Ω°), the backward solution ψ of P_h*ψ = φ is smooth, with support in the causal past of supp φ. Its part in
+{t ≥ 0} is compact, since t decreases and |dr/dt| is bounded along causal curves. It is disjoint from Σ^♯: along
+past-directed causal curves r increases inside {r ≤ r̂} (Lemma 24.29 (c)), so r stays above
+min(min_(supp φ) r, r̂). Pairing the
 extension of ω by zero across X_0 with ψ gives ⟨ω, φ⟩ = ⟨P_hω, ψ⟩ = 0.
 
 (b) By Lemma 24.28 (b) the data space is ℋ_data of (24.42), with the density r⁴|dr d𝑔̸| that tensors with
@@ -33665,8 +33946,9 @@ occurs only as the root 0 at s0 and as 2 − l at l = 2; every other entry there
 *(e) Simplicity.* Within the roots that do not come from □^C the entries of each type are distinct by the bounds: they
 lie in pairwise disjoint intervals, for instance at sl,
 −l − ¼ < 2 − ι^Υ_(sl,l+2) < −l < 1 − l − ¼ < 2 − ι^Υ_(sl,l+1) < 1 − l < 2 − l, and on the other side
-l + 2 < 1 + ι^Υ_(sl,l+1) < l + 9/4 < l + 3 < 1 + ι^Υ_(sl,l+2) < l + 13/4 < l + 4 (at z = 0 the first and third pairs
-would meet, which is why z > 0 is assumed). The roots from □^C are distinct among themselves by (C2), and at v1 the
+l + 2 < 1 + ι^Υ_(sl,l+1) < l + 9/4 < l + 3 < 1 + ι^Υ_(sl,l+2) < l + 13/4 < l + 4 (at z = 0, 2 − ι^Υ_(sl,l+2)
+would meet −l and 1 + ι^Υ_(sl,l+1) would meet l + 2, which is why z > 0 is assumed).
+The roots from □^C are distinct among themselves by (C2), and at v1 the
 four are distinct as γ_C v_C > 0. A root from □^C equals an integer entry of its type exactly when □^C has a root at
 that integer plus 1: at scalar type l the integer entries are −l, 2 − l, l + 2, l + 4 (with 0, 2, 4 at s0 and −1, 3, 5
 at s1), so these coincidences are the points of (C3) (the root 2 of □^C at s0 and s1 being the one D removes); at
@@ -33993,8 +34275,9 @@ y := c_v γ_(Υ,H) r_h. At N*ℋ, ζ = ξ dr, the subprincipal symbol of 2L_(b_0
 So the threshold quantity ϑ_ℋ of Section 11.1, in a suitable fibre inner product, is any number above
 ϑ_L := max{0, 1 − x, 2 − 2x, −(1 − e_C)x, y, y − 1, 2y − 2}, and the regularity condition is s > ½ + ϑ_L. With the
 choice c_(Υ,H) = −½χ dr of Section 23.9 (y = 0), x = a_v γ_C r_h > 0, and e_C ∈ (0, 1) makes −(1 − e_C)x < 0; so
-ϑ_L = max(0, 2 − 2x): it is 0 when a_v γ_C r_h ≥ 1, and below 2 always; 2, the threshold s > 5/2 of [Hin26, footnote
-78], is its value without the damping (γ_C = 0). For every δ > 0 there is a neighbourhood of b_0 (and of the
+ϑ_L = max(0, 2 − 2x): it is 0 when a_v γ_C r_h ≥ 1, and below 2 always; 2 is its value without the
+damping (γ_C = 0), which gives the s > 5/2 of [Hin26, footnote 78], stated there for γ_(Υ,H) = 0.
+For every δ > 0 there is a neighbourhood of b_0 (and of the
 modification parameters, in a compact set) on which ϑ_ℋ < ϑ_L + δ in a fixed fibre inner product.
 
 *Proof.* *The terms.* Only the first-order part of 2L_(b_0) = □ + 2E^C δG + 2δ*_(E_C) E^Υ G + 2R ((25.2))
@@ -34053,12 +34336,14 @@ the background's 2, 1, 1, 1, 0 lowered by x · (2, 1, 1, 1, 1 − e_C), and the 
 background's −2, −1, −1, −1, 0 raised by y · (2, 1, 1, 1, 1); the other five are 0. The value of x is fixed with c_C in
 Section 24.2; the regularity s is chosen accordingly, once.
 
-**Corollary 25.15** (The hypotheses of the spectral theory.) For b near b_0 and the parameters of
-Section 25.5, L_b^(·) satisfies, with (Dyn), the hypotheses (H1)–(H5) of Section 11.1, with ϑ_ℋ < ϑ_L + δ, and
+**Corollary 25.15** (The hypotheses of the spectral theory.) Let δ > 0. For b in a neighbourhood
+of b_0 that depends on δ, and the parameters of Section 25.5, L_b^(·) satisfies, with (Dyn), the
+hypotheses (H1)–(H5) of Section 11.1, with ϑ_ℋ < ϑ_L + δ, and
 (H6)–(H7) of Chapter 12: (H1), (H2) and the operator part of (H6) by Lemma 25.1, the threshold at infinity by
 (25.6) (min spec S̄ = 0), (H7) by Proposition 25.3, and the horizon by Lemma 25.14, the remaining
 items concerning the metric alone and holding as for □^Υ_b (Section 23.2–Section 23.5). Hence, for
-s > ½ + ϑ_L and admissible orders: L_b^(σ) : 𝒳_σ → 𝒴_σ is Fredholm of index 0 for σ ≠ 0, Im σ ≥ 0 (Theorem 11.33 (3),
+s > ½ + ϑ_L, with δ < s − ½ − ϑ_L, so that the neighbourhood depends on s, and admissible orders:
+L_b^(σ) : 𝒳_σ → 𝒴_σ is Fredholm of index 0 for σ ≠ 0, Im σ ≥ 0 (Theorem 11.33 (3),
 Theorem 12.2 (3)); there is C_hf with L_b^(σ) invertible for |σ| ≥ C_hf, Im σ ≥ 0 (Theorem 12.2, as
 Proposition 23.15 for □^Υ_b); and the constants and the openness of invertibility are uniform in b (Theorem 11.38).
 The same holds for P′, whose horizon matrix is (25.15) at x = 0.
@@ -34978,7 +35263,7 @@ orthonormal) and 2π²m Id_(𝔰𝔬(4)) (the E_ij being orthonormal). ∎
 
 The values of [Hin26] ([Hin24b]'s normalisation 2L, and dt for the s0 dual state) are −16πṁ_K, −16πm_K(q · ȧ) and
 8πm_K(q · c), m_K the Kerr mass; in each dimension the three are ∓8π times the mass and angular momentum and 4π times the
-mass times the centre of mass, in the normalisations used.
+mass times the centre of mass, with L normalised as here; in the normalisation 2L of [Hin26] they are twice these.
 
 ### 25.20 [Hin26, Lemma 8.15] in dimension 4 + 1
 
@@ -35131,8 +35416,9 @@ Proposition 25.6 it is not (the roots there with real part ≤ 0 are −2, 2 −
 
 *Remarks on [Hin26].* (a) [Hin26, (8.25)], L* = G ∘ D Ric ∘ G − …, uses G² = Id, which holds in dimension 3 + 1 only;
 in dimension 4 + 1 it is (25.25), with G⁻¹ = Id − ⅓g tr, and the inclusion G δ* ker(□^C)* ⊂ ker L* holds as
-there. (b) The threshold s > 5/2 of [Hin26, footnote 78] is that of the operator without constraint damping;
-Lemma 25.14 gives the threshold with it. (c) In the proof of [Hin26, Proposition 8.14], the printed
+there. (b) [Hin26, footnote 78] takes s > 5/2, stated there for γ_(Υ,H) = 0; here this is the threshold
+without constraint damping, and Lemma 25.14 gives the lower threshold with it.
+(c) In the proof of [Hin26, Proposition 8.14], the printed
 "−8πm a(V_1) = v_b" has the sign reversed against [Hin26, (8.33)], and [Hin26, (8.35)] prints the scalar type 1
 functional where the vector type 1 functional is meant.
 
@@ -35397,7 +35683,7 @@ are 2(v + 1)ρ_∞, 2v(v + 2) and 2(v + 1)η̂ plus a term quadratic in η̂ (fr
 (c) On Σ_0 over (−2, 0), ξ ≠ 0 (else η = 0 too), and 𝖧v = ±ρ_∞ · 2v(v + 2)ξ = 2v(v + 2). Backward, v increases and is
 bounded by 0; if its limit were v_1 < 0, then 𝖧v ≤ −c < 0 near v_1 would contradict the boundedness of the backward
 time. So v → 0, and then |η̂|² = −v(v + 2) → 0 on Σ_0, so the curve tends to {v = 0, η̂ = 0} = ∂ℛ_+ ∪ ∂ℛ_−. Forward,
-𝖧v ≤ −c(v_0) < 0 on {v ≤ v_0}, v_0 < 0, so v reaches every value in (−2, v_0). ∎
+𝖧v ≤ −c(v′, v_0) < 0 on {v′ ≤ v ≤ v_0} for −2 < v′ < v_0 < 0, so v reaches every value in (−2, v_0). ∎
 
 **Lemma 26.7** (Radial estimate at the light cone.) Let 𝒟 ⊂ ℂ be compact, δ > 0, 𝔥 as in
 Lemma 26.5, and 𝔐 a first-order differential operator on a neighbourhood of {v = 0}, with smooth coefficients,
@@ -35844,9 +36130,9 @@ variables p = 0 is (1 − w²)t² + 2wt − (1 + L²) = 0, whose positive root i
 H_pv in (c). On Σ_− over {v > 0} with L > 0, the curve stays in the compact set {0 < v ≤ v_max(L)} while t stays
 bounded, and ξ̃ increases strictly. It cannot stay in a compact subset of {v > 0} at bounded t for all time (there
 H_pξ̃ ≥ c > 0, and ξ̃ is bounded), so it leaves through v → 0. There the only points of Σ_− are at t ≤ 1/v → ∞ with
-a = 1 − vt → 0 (the branch near t = 1/(v + 2) lies over v < 0 backwards, by the sign of H_pv there, and is the
-incoming part); in the rescaled coordinates (ρ_∞, v, η̂) = (t⁻¹, v, η/t) → (0, 0, 0), that is to ∂ℛ_−. The turning
-point is unique: at a critical point of v over {v > 0}, ξ = −w/(w² − 1), so (v + 1)ξ + 1 = −1/(w² − 1),
+a = 1 − vt → 0 (the branch through t = (1 + L²)/2 at v = 0 lies over v < 0 backwards, by the sign of H_pv there,
+and is the incoming part); in the rescaled coordinates (ρ_∞, v, η̂) = (t⁻¹, v, η/t) → (0, 0, 0), that is to ∂ℛ_−.
+The turning point is unique: at a critical point of v over {v > 0}, ξ = −w/(w² − 1), so (v + 1)ξ + 1 = −1/(w² − 1),
 H_pξ = −2ξ((v + 1)ξ + 1) = −2w/(w² − 1)², and
 
     H_p²v = 2(2(v + 1)ξ + 1)H_pv + 2v(v + 2)H_pξ = 2(w² − 1)H_pξ = −4(v + 1)/(v(v + 2)) < 0;
@@ -35886,9 +36172,9 @@ b_out + α_+ < −½ + S̄ − ε_0 (here S̄ = min spec S̄ = 0 and ε_0 > 0 is
 R_(cf,1,in) and R_(cf,out). Let f_1 ∈ C^∞(ℝ) be non-increasing with f_1 = 1 on (−∞, −2 + δ′] and f_1 = 0 on [−δ′, ∞);
 f_2 ∈ C_c^∞(ℝ) with 0 ≤ f_2 ≤ 1, f_2 = 1 on [0, L_0²] and f_2 = 0 on [4L_0², ∞); ψ a smooth compactly supported function
 on the finite-frequency semiclassical phase space over sf (including the faces of Chapter 18 over R = 0), with
-0 ≤ ψ ≤ 1, equal to 1 on a neighbourhood of 𝒞 := Σ ∩ supp(f_1(ξ̃)f_2(|η|²)), which is compact; and g ∈ C^∞(ℝ)
-non-increasing with g = 1 on (−∞, −¼] and g = 0 on [−⅛, ∞). Here ξ̃, |η|² and the functions below are defined in the
-frame of N_sf over {v < 4}, pulled back to the frame of P on {½ ≤ R ≤ 1} by the fibre translation of
+0 ≤ ψ ≤ 1, equal to 1 on a neighbourhood of 𝒞 := Σ ∩ supp(f_1(ξ̃)f_2(|η|²)) ∩ {v ≥ −½}, which is compact; and
+g ∈ C^∞(ℝ) non-increasing with g = 1 on (−∞, −¼] and g = 0 on [−⅛, ∞). Here ξ̃, |η|² and the functions below are
+defined in the frame of N_sf over {v < 4}, pulled back to the frame of P on {½ ≤ R ≤ 1} by the fibre translation of
 Section 26.4.1, and over {R < ½} expressed in the variables of Chapter 18 (Lemma 26.15 (e)). Put
 
     𝖻 := b_out + (b_in − b_out)(1 − (1 − g(v))(1 − Φ)),   Φ := ψ f_1(ξ̃) f_2(|η|²)   (z_0 = 1),    (26.22)
@@ -35902,7 +36188,7 @@ order admissible at σ_0 = ±1 with weight α_+ in the sense of Section 11.1.4, 
 restriction of its order to F_K.
 
 *Proof.* *Compactness of 𝒞.* In the cone region Σ is compact over sf (Section 18.1.3: |ξ_cħ| and |η_cħ| are bounded
-on {G_(ι,1) = 0}). Over {v ≤ 0}, f_1 ≠ 0 excludes Σ_+ (there a ≤ 0, so ξ̃ ≥ 0), and on Σ_− with L ≤ 2L_0,
+on {G_(ι,1) = 0}). Over {−½ ≤ v ≤ 0}, f_1 ≠ 0 excludes Σ_+ (there a ≤ 0, so ξ̃ ≥ 0), and on Σ_− with L ≤ 2L_0,
 Lemma 26.15 (c) bounds t. Over {0 < v ≤ 1}, on Σ_− write c := vt ∈ [0, 1], so a = 1 − c
 and |η|² = t² − (1 − t − c)² = (1 − c)(2t − 1 + c); f_1(ξ̃) ≠ 0 gives (v + 2)(1 − c) ≥ δ′, so 1 − c ≥ δ′/3
 and |η|² ≥ (δ′/3)(2t − 1), and f_2 ≠ 0 bounds t. Over {1 ≤ v < 4}, t ≤ 1/v ≤ 1.
@@ -35911,25 +36197,28 @@ and |η|² ≥ (δ′/3)(2t − 1), and f_2 ≠ 0 bounds t. Over {1 ≤ v < 4}, 
 near −2 and |η|² = R²|η_cħ|² is near 0, and ψ = 1, so 𝖻 = b_in.
 
 *The factor g.* Over {v ≤ −¼}, g = 1 and 𝖻 = b_in. Over {v ≥ −⅛}, g = 0 and 𝖻 = b_out + (b_in − b_out)Φ, treated
-below. Near fibre infinity Φ = 0 (ψ = 0), and on a neighbourhood of Σ_+ ∩ {v ≤ 0}, Φ = 0 (ξ̃ ≥ 0 there, so f_1 = 0 on
-{ξ̃ > −δ′}); there 𝖻 = b_out + (b_in − b_out)g(v) is non-increasing in v. On a neighbourhood of Σ_− over
-{−¼ < v < −⅛}, H_pv > 0 (Lemma 26.15 (c)), and
+below. Near fibre infinity Φ = 0 (ψ = 0), and on a neighbourhood of Σ_+ ∩ {−½ ≤ v ≤ 0}, Φ = 0 (ξ̃ ≥ 0 there, so
+f_1 = 0 on {ξ̃ > −δ′}); there 𝖻 = b_out + (b_in − b_out)g(v) is non-increasing in v, and over {v < −½}, 𝖻 = b_in.
+On a neighbourhood of Σ_− over {−¼ < v < −⅛}, H_pv > 0 (Lemma 26.15 (c)), and
 
     H_p(1 − (1 − g)(1 − Φ)) = g′(v)(H_pv)(1 − Φ) + (1 − g)H_pΦ ≤ 0,
 
 as g′ ≤ 0, 0 ≤ Φ ≤ 1 and H_pΦ ≤ 0 (below).
 
-*Monotonicity of Φ.* H_pΦ = ψf_2f_1′(ξ̃)H_pξ̃ + f_1f_2H_pψ, as H_p|η|² = 0 identically on {v < 4}
-(Lemma 26.15 (b)) and, in the cone region, {G_(ι,1), R²|η_cħ|²} = {v²p, |η|²} = 0 likewise. The second term
-vanishes on a neighbourhood of Σ: supp dψ ∩ supp(f_1(ξ̃)f_2(|η|²)) is compact, as ψ has compact support, and does not
-meet Σ, as ψ = 1 near 𝒞. For the first, f_1′ ≤ 0, and H_pξ̃ > 0 on
-𝒞′ := Σ ∩ supp f_1′(ξ̃) ∩ supp f_2(|η|²), a compact set: over {v < 4} by Lemma 26.15 (b), as η ≠ 0 on 𝒞′
-(there ξ̃ ∈ [−2 + δ′, −δ′], while ξ̃ ∈ {−2, 0} where η = 0); over the cone region by Lemma 26.15 (e), as
-−ξ_cħ = −ξ̃/(1 + 2R) ≥ δ′/(1 + 2R) and ξ̃ + 2 ≥ δ′, so 𝖧ξ̃ ≥ 2δ′²/(1 + 2R). By continuity H_pξ̃ > 0 on a
-neighbourhood O′ of 𝒞′. The compact set (supp ψ ∩ supp f_1′(ξ̃) ∩ supp f_2(|η|²)) ∖ O′ does not meet Σ, so on a
-neighbourhood of Σ the first term is ≤ 0.
+*Monotonicity of Φ.* Its sign is needed only near Σ over {v > −½}, as 𝖻 = b_in over {v ≤ −¼}.
+H_pΦ = ψf_2f_1′(ξ̃)H_pξ̃ + f_1f_2H_pψ, as H_p|η|² = 0 identically on {v < 4} (Lemma 26.15 (b)) and, in the
+cone region, {G_(ι,1), R²|η_cħ|²} = {v²p, |η|²} = 0 likewise. The second term vanishes on a neighbourhood of
+Σ ∩ {v > −½}: supp dψ ∩ supp(f_1(ξ̃)f_2(|η|²)) is compact, as ψ has compact support, and does not meet
+Σ ∩ {v ≥ −½}, as ψ = 1 near 𝒞. For the first, f_1′ ≤ 0, and H_pξ̃ > 0 on
+𝒞′ := Σ ∩ supp f_1′(ξ̃) ∩ supp f_2(|η|²) ∩ {v ≥ −½}, a compact set: over {v < 4} by Lemma 26.15 (b), as
+η ≠ 0 on 𝒞′ (there ξ̃ ∈ [−2 + δ′, −δ′], while ξ̃ ∈ {−2, 0} where η = 0); over the cone region by
+Lemma 26.15 (e), as −ξ_cħ = −ξ̃/(1 + 2R) ≥ δ′/(1 + 2R) and ξ̃ + 2 ≥ δ′, so 𝖧ξ̃ ≥ 2δ′²/(1 + 2R). By
+continuity H_pξ̃ > 0 on a neighbourhood O′ of 𝒞′. The compact set
+(supp ψ ∩ supp f_1′(ξ̃) ∩ supp f_2(|η|²) ∩ {v ≥ −½}) ∖ O′ does not meet Σ, so on a neighbourhood of Σ ∩ {v > −½}
+the first term is ≤ 0.
 
-*The face F_K.* At R = 0, |η|² = 0, and on a neighbourhood of Σ ∩ F_K, ψ = 1, so
+*The face F_K.* At R = 0, |η|² = 0, and on a neighbourhood of Σ ∩ F_K, Φ = f_1(ξ̃), as ψ = 1 near the points
+of 𝒞 and f_1(ξ̃) = 0 near the others; so
 𝖻 = b_out + (b_in − b_out)f_1(ξ_cħ). This is non-increasing along the boundary flow on a neighbourhood of Σ ∩ F_K,
 since at R = 0, 𝖧ξ_cħ = 2|η_cħ|² ≥ 0 everywhere ((18.37)), as (12.22) requires (g = 0 there); and it is
 constant near R_in (ξ_cħ = −2) and R_out (ξ_cħ = 0), with the thresholds there, which are those of (18.18) at
@@ -36409,7 +36698,7 @@ c v^z(log v)^k corresponds to the principal part −k! c (ζ − z)^(−k−1) a
 ℳ(χv^z)(ζ) = −(ζ − z)⁻¹ + (an entire function).
 
 (c) *The v^ν-coefficient vanishes on 𝒪.* Let ν_0 ∈ 𝒪. Choose r ∈ (0, ½) smaller than the distance from ν_0 to
-3/2 + σ_S + ℕ_0, and let |ν − ν_0| < r/2. Inside the circle ∂D_r(ν_0) := {|ζ − ν_0| = r}, the only singularity of
+Λ_0, and let |ν − ν_0| < r/2. Inside the circle ∂D_r(ν_0) := {|ζ − ν_0| = r}, the only singularity of
 ℳ(χh(ν)) is at ζ = ν. It is at most simple: in (26.39) at ζ = ν, ℳ(χh(ν))(ν − 1) is finite, because
 ν − 1 ∉ ν + ℕ_0 and ν − 1 ∉ 3/2 + σ_S + ℕ_0, as ν_0 ∈ 𝒪. So
 
@@ -36694,7 +36983,8 @@ starting at h̄¹_v1, of degree −1 ((23.31), Proposition 23.38 (2)–(3)).
 
 for the s1 chain from m = 2 and for the v1 chain from m = 1 (the earlier terms being omitted).
 
-*Proof.* Under the dilations (t_*, x) ↦ (st_*, sx), t_*^(k−i)h̆^i has leading degree k − μ for every i (for s1,
+*Proof.* Under the dilations (t_*, x) ↦ (st_*, sx), acting on coefficients, a term t_*^jρ^aφ(ω) has degree j − a
+(the opposite sign to the degree μ − i in ρ used above), so t_*^(k−i)h̆^i has leading degree k − μ for every i (for s1,
 k − 1 for i ≥ 2 and k − 3 for i = 0, 1; for v1, k for i ≥ 1 and k − 3 for i = 0). L̄ is homogeneous of degree −2.
 L_b − L̄ = −½g_b^(00)∂_(t_*)² + ½Q_b∂_(t_*) + ½R_b ((25.5)) lowers the degree by at least 2, and the
 corrections h̆^i_b − χh̄̆^i lower it by min Re ℰ_ind > 0. So the top-degree part of
@@ -38347,7 +38637,8 @@ H^(∞,c)_b with c < i − μ, and i − μ > b + 1 ≥ b̃. This gives (27.45) 
 these parts of type (ii), in 𝔉_D.
 
 *The last step.* If b̃ = w₀, then b + 1 > w₀ (as b + 1 ≥ w₀ and b + 1 ≠ w₀), so Φ, and with it ℳR, is meromorphic on
-{Re λ < b + 1}, which contains {Re λ ≤ w(α)} for D small. Shift the contour instead to {Re λ = w(α)}, which depends on
+{Re λ < w(α)}, as G is holomorphic there and w(α) < b + 1 for D small, and ℳ(r̂^(2−α)a′) has the bounds of
+(M1) up to {Re λ = w(α)}. Shift the contour instead to {Re λ = w(α)}, which depends on
 α: for D small no root lies near it (w₀ ≠ −μ), and the z_j with j < ℓ_zf have Re z_j ≤ w(α) − δ_ℓ,
 δ_ℓ := ℓ_zf − max{j ∈ ℕ₀ : j < ℓ_zf} > 0. With λ = ζ + 2 − α,
 r̂^(α−2)R̃ = (1/(2πi)) ∫_(Re ζ=ℓ_zf) r̂^ζ ℳR(ζ + 2 − α) dζ, an integral over a fixed line of an integrand holomorphic in
@@ -38680,7 +38971,8 @@ x¹ := t − r, the coordinate fields ∂₀, ∂₁ of (x⁰, x¹, ω) as in (2
 is the splitting (27.6) with the summands in the order (00, 01, 0a, 11, 1a, tr, tf), numbered 1 to 7 in this
 section: the slot coordinates are U₀₀ = U(∂₀, ∂₀), U₀₁, the tangential part U_(0a) of U(∂₀, ·), U₁₁, U_(1a), the
 coordinate t_U := tr̸U/(n − 1) of r²g̸, and the trace-free tangential part. The modified operators of [Hin23a,
-Definition 2.2, (2.4)–(2.5)] are, with c_C = c_Υ = r⁻¹dt near infinity,
+Definition 2.2, (2.4)–(2.5)] are, with c_C = c_Υ = r⁻¹dt near infinity and γ_C, γ_Υ real parameters as there
+(where γ_Υ < 0: in this section they are those of [Hin23a], not those of Section 25.1 and (27.1)),
 
     δ^*_(η,E_C) := δ^*_η + γ_C(2c_C ⊗_s (·) − η ι_(η⁻¹c_C)(·)),     δ_(η,E_Υ) := δ_η + γ_Υ(2ι_(η⁻¹c_Υ) − c_Υ tr_η).
 
@@ -38693,7 +38985,7 @@ c := dt,
 The b-structure is that of [Hin23a, Section 3]: with the Tangherlini metric g_m of mass m in dimension 4 + 1 (the
 Schwarzschild metric of mass m in dimension 3 + 1) and its tortoise coordinate r*, x⁰ := t + r*, x¹ := t − r*,
 ρ₀ := 1/(r* − t), ρ_I := (r* − t)/r and x_I := ρ_I^(1/2); on Minkowski space r* = r. The conjugated operator of
-[Hin23a, Proposition 3.17] is L := 2ρ_Iρ^(−(2+k))P′ρ^k, ρ := r⁻¹, with P′ the linearisation of the gauge-fixed
+[Hin23a, Definition 3.27] is L := 2ρ_Iρ^(−(2+k))P′ρ^k, ρ := r⁻¹, with P′ the linearisation of the gauge-fixed
 Einstein operator P.
 
 **Proposition 27.59** (The dimension in [Hin23a, Section 3].) For n = 3 and n = 4:
@@ -38704,7 +38996,7 @@ f := 1 − m/r², the tortoise coordinate r* := r + (√m/2)log((r − √m)/(r 
 
     r* − r = −Σ_(j≥0) m^(j+1)r^(−(2j+1))/(2j + 1) = −m/r − m²/(3r³) − m³/(5r⁵) − …,    (27.62)
 
-a series in 1/r without the logarithm of the Schwarzschild coordinate r* = r + 2m log(r − 2m) of [Hin23a, (1.1)].
+a series in 1/r without the logarithm of the Schwarzschild coordinate r* = r + 2m log(r − 2m) of [Hin23a, (3.4)].
 
 (2) On Minkowski space, with ρ₀ = 1/(r − t) and ρ_I = (r − t)/r, ρ₀^(n+1)ρ_I^n|dη| = |(dρ₀/ρ₀)(dρ_I/ρ_I)dg̸| exactly.
 So μ_b := ρ₀^(n+1)ρ_I^n|dg_m| is ρ₀⁴ρ_I³|dg_m| at n = 3 ([Hin23a, proof of Proposition 3.17, p. 16]) and
@@ -38756,7 +39048,8 @@ Notation 3.22]: H^l_b ⊂ L^∞ for l ≥ 3); the least integer above (dim M −
 Lemma 3.33], is 2 at n = 3 and 3 at n = 4.
 
 (7) Let P(g) := Ric(g) − δ^*_(η,E_C)Υ(g; η), Υ(g; η)_m := g_(mq)g^(ab)(Γ(g)^q_(ab) − Γ(η)^q_(ab)), the operator of
-[Hin23a, (3.30)] but for its γ_Υ term, which is linear in g − η and so has no part bilinear in the perturbation. For g
+[Hin23a, Definition 3.27] but for its γ_Υ term, which is linear in g − η and so has no part bilinear in the
+perturbation. For g
 := η + r^(−k)h + r^(−k)f(x¹)U, with h one of the frame components
 h_(ab) = χ(x¹)T_(ab) or h₁₁ = ζ(x¹) and U a frame component of size 1, let L₂(h, u) be the part of 2r^(k+1)P(g) (in
 frame components) bilinear in (h, u), u := f U, in which both derivatives fall on the profiles χ, ζ, f. Then, with T̂
@@ -38767,7 +39060,8 @@ the frame components of T:
 - U = (dx⁰)², h₁₁ = ζ, output 11: L₂ = 4r^(1−k)ζ″f, with no term ζ′f′.
 
 These are the entries A(7, 1) (on ∂₁u) and B(7, 1) (on u), A(4, 7) and B(4, 1) of [Hin23a, Proposition 3.29] in this
-normalisation. At n = 3 they are independent of r, and they are twice the entries printed there, A(7, 1) = 2∂₁h_(ab),
+normalisation. At n = 3 they are independent of r, and they are twice the entries printed there, the B entries
+times ρ₀ (the operator L of [Hin23a] is ρ₀⁻¹ · 2r²P′r⁻¹ at n = 3, with A acting through ρ₀⁻¹∂₁), A(7, 1) = 2∂₁h_(ab),
 B(7, 1) = 2ρ₀⁻¹∂₁²h_(ab), A(4, 7) = −½∂₁h_(ab) and B(4, 1) = 2ρ₀⁻¹∂₁²h₁₁, the entry A(4, 7), which maps the trace-free
 block to the 11-block, being read as acting by contraction, −½∂₁h_(ab)u^(ab) with |T|² = 2. At n = 4 they are the same
 numbers times r^(1−k) = r^(−1/2). Each is linear in h.
@@ -39934,7 +40228,7 @@ kernel depends on (t_* − t′_*, x, x′), so Op(a) commutes with t_*-translat
 with them and have kernel ranges that add. Take a := ⟨ζ⟩^𝗌, A := Op(a) and Q_0 := Op(a⁻¹). Then Q_0A = I − R_1 with
 R_1 ∈ Ψ̃^(−(1−2δ))_3b translation-invariant (the calculus with variable orders loses δ > 0 in the remainder). With
 d′(1 − 2δ) ≥ d, Q := Σ_(j<d′) R_1^j Q_0 gives QA = I − R_1^(d′) =: I − R, and I = QA + R = (Q + RQ)A + R², so
-Q′ := Q + RQ. All of these are translation-invariant, with kernel range at most 4d′(1 + ν_1)ν_1⟨x⟩ ≤ ν_0⟨x⟩ for ν_1
+Q′ := Q + RQ. All of these are translation-invariant, with kernel range below ((1 + ν_1)^(4d′) − 1)⟨x⟩ ≤ ν_0⟨x⟩ for ν_1
 small (compositions add ranges, with ⟨x′⟩ ≤ (1 + ν_1)⟨x⟩ on them). For the weights w = ρ_sf^β ρ_K^γ, w⁻¹Aw has kernel
 K_A(z, z′)w(z′)/w(z), and on the support of the kernel w(z′)/w(z) is smooth and bounded with bounded scaled
 derivatives, as the logarithmic 3b-derivatives of ρ_sf and ρ_K are bounded: an operator of the same class. ∎
@@ -41001,7 +41295,7 @@ with δ_Γ(0) < 1/(2(k + 1)) (the case z_0 = −1 being the conjugate one, Secti
 f(η′) ≤ Cη − 2β_Γη′ for η′ ≥ 0, so γ_+ ≤ Cη/(2β_Γ). f is Lipschitz with constant Q := sup_Γ q^Γ, and
 f(γ_−) − f(γ_+) = ½ν_min, so γ_+ − γ_− ≥ ν_min/(2Q). Hence, by (12.4),
 
-    δ_Γ(−ε) ≤ (γ_+ + ε)/(γ_+ − γ_−) ≤ (2Q/ν_min)(Cη/(2β_Γ) + ε),
+    δ_Γ(−ε) ≤ max(γ_+ + ε, 0)/(γ_+ − γ_−) ≤ (2Q/ν_min)(Cη/(2β_Γ) + ε),
 
 and likewise δ_Γ(0) ≤ (2Q/ν_min)Cη/(2β_Γ). β_Γ, Q and ν_min are continuous and positive on the compact B̄_1 (B1).
 Choose η_k and ε_k accordingly. ∎
@@ -41220,7 +41514,7 @@ statement is not proved here and is not used: the later chapters use only the fa
 ### 29.11 Forward solutions in the cone near b₀
 
 **Corollary 29.25** (Forward solutions near b₀; [Hin26, Theorem 11.12] in dimension 4 + 1.)
-Theorem 29.17 holds for every b ∈ B_* in place of b₀. With g_0 := g_(b₀,b,−S), g := g_0 + h and the forward
+Theorem 29.17 holds for every b ∈ B̄_* in place of b₀. With g_0 := g_(b₀,b,−S), g := g_0 + h and the forward
 solution u of L^(g,g_0)u = f, (29.18)–(29.19) hold with ε_0, d and C_k independent of b. For k ≥ 1,
 u depends continuously on (b, S, h) in H^(k−1,(β_I−ς,β_+−ς,−3/2−ς))_b(Ω_*; S²T*)^(•,−), for every ς > 0.
 
@@ -41234,7 +41528,7 @@ over Ω_*, which is below η_♭ for |S| and ‖h‖_(𝒳^d) small (d ≥ 3), w
 b ∈ B̄_1 enters.
 
 *Continuity.* Let k ≥ 1. In the notation of the proof of Theorem 29.17, in which h ∈ 𝒳^(k+d+5), let (b_j, S_j, h_j) →
-(b, S, h), with b_j, b ∈ B_*, S_j, S, h_j, h as in the statement and h_j → h in 𝒳^(k+d+5). Put g_(0,j) :=
+(b, S, h), with b_j, b ∈ B̄_*, S_j, S, h_j, h as in the statement and h_j → h in 𝒳^(k+d+5). Put g_(0,j) :=
 g_(b₀,b_j,−S_j), g_j := g_(0,j) + h_j, P_j := 2L^(g_j,g_(0,j)) and P := 2L^(g,g_0), and let f_j := f. These satisfy the
 hypotheses of the continuity statement of Theorem 29.24. By (iii) above, P_j is admissible relative to 2L_(b_j) of
 the class that theorem asks, with ‖P_j − 2L_(b_j)‖_((0;d)) < ε′_0 by (B5) and its metric satisfying
@@ -41616,7 +41910,7 @@ F_2 ∈ H^(k,β_ι−ε,β_ι−2ε,((0,0),β_K))_b(M′) (β_K ≠ 0).
 
 *F_1.* As χ_scf vanishes near zf, ℱf_1 = χ_scf ℱf ∈ H^(k+ℓ,(β_I,β_ι,∞))_b. On its support, near tf ∩ scf,
 ρ_scf = ρ/|σ| and ρ_tf = |σ| (the proof of Lemma 21.44), and near scf° ρ_scf ∼ ρ. Let γ := β_ι − β_I if this is
-not an integer, and γ := β_ι − β_I − ε′ with 0 < ε′ < min(ε, 1 − β_K) if it is (then it is at least 1); so γ ∉ ℕ,
+not an integer, and γ := β_ι − β_I − ε′ with 0 < ε′ < min(ε, 1, 1 − β_K) if it is (then it is at least 1); so γ ∉ ℕ,
 γ ≥ β_ι − β_I − ε and γ ≥ β_K. Then
 
     ℱf_1 = ρ^(β_I)|σ|^γ w,        w ∈ H^(k+ℓ)_b(±[0, 1]_σ × X̄; |dσ/σ| μ_b).
@@ -42085,8 +42379,8 @@ For the almost linear bounds, the steps of Section 29.15–Section 29.19 that us
   Remark 28.6 gives these memberships in 𝒜^(q−δ), and the loss δ < ε is absorbed by the ε of (29.42).
 - Proposition 29.35. Its start is Theorem 29.17 at b ((P1)). The K⁺-gain of (L − L_b)u in (29.15) holds
   with L_b the base point's operator, as g_0 = g_b near K⁺ (Lemma 29.11). Proposition 29.29 for L_b and
-  Proposition 17.14 hold at every b. The holomorphy of F(v), with at most a pole at 0, is Section 28.10 at b
-  ((P4)). The continuity in (S, h) is that of (P1) at fixed b.
+  Proposition 17.14 hold at every b. The holomorphy of ℱ(∂_(t_*)u_sing), with at most a pole at 0, is
+  Section 28.10 at b ((P4)). The continuity in (S, h) is that of (P1) at fixed b.
 
 Each supply is uniform on ℬ̄_*, which gives the uniform constants. ∎
 
@@ -42240,12 +42534,12 @@ increase C_B, so on a ball of radius at most 1/(2C_B), |B(b) − I| ≤ 1/2, the
 B(b)⁻¹ = Σ_(n≥0)(I − B(b))^n converges, and |B(b)⁻¹| ≤ Σ_(n≥0) 2^(−n) = 2. ∎
 
 **Lemma 31.2** (The states at b are determined on 𝒦_0.) Let 𝒦_0 and C_f be those of Lemma 31.1
-and c := (2C_f)⁻¹. Then
+and c_f := (2C_f)⁻¹. Then
 
-    sup_(𝒦_0)|ġ_b(ḃ) + h_b(S)| ≥ c|(ḃ, S)|,        in particular        sup_(𝒦_0)|h_b(S)| ≥ c|S|,
+    sup_(𝒦_0)|ġ_b(ḃ) + h_b(S)| ≥ c_f|(ḃ, S)|,        in particular        sup_(𝒦_0)|h_b(S)| ≥ c_f|S|,
 
 for all b ∈ ℬ̄_*, ḃ ∈ 𝔟_ℂ and S ∈ 𝒮_(1,ℂ). So (ḃ, S) ↦ ġ_b(ḃ) + h_b(S) and S ↦ h_b(S) are injective, uniformly in
-b, and h_b(Ṡ) determines Ṡ, with |Ṡ| ≤ c⁻¹ sup_(𝒦_0)|h_b(Ṡ)|.
+b, and h_b(Ṡ) determines Ṡ, with |Ṡ| ≤ c_f⁻¹ sup_(𝒦_0)|h_b(Ṡ)|.
 
 *Proof.* By (31.1), (ḃ, S) = B(b)⁻¹r(ġ_b(ḃ) + h_b(S)), so by Lemma 31.1 |(ḃ, S)|
 ≤ 2|r(ġ_b(ḃ) + h_b(S))| ≤ 2C_f sup_(𝒦_0)|ġ_b(ḃ) + h_b(S)|. The second bound is the case ḃ = 0. ∎
@@ -42490,7 +42784,8 @@ state is χ^H_K h^(≤1)_b(S) (Definition 28.1), and G_2(0)(S) = Ψ(0, ·)h_b(S)
 ι⁺-weight ℓ′_+ := min(3/2, α^♯_+) − 4ε and K⁺-weight α_K − 2 (Steps 1–3; u_I is supported near ℐ⁺). Near ℐ⁺,
 χ^H_K = 0, so Lũ = f there, and Proposition 29.27 with ℓ_+ := min(ℓ′_+, min Re ℰ_+ − ε) gives the ℐ⁺-data
 (⟨ℰ^C_I⟩, ℓ_I). Its hypotheses hold: ℓ_+ ∉ Re π_1ℰ_+, and lowering the a priori weight is free;
-3/2 < ℓ_I < min(a_I + 1/2, ℓ_I^max) by (29.43); ℓ_+ < min(ℓ_I, a_+ + min Re ℰ_+); and ℓ_+ lies below
+3/2 < ℓ_I < min(a_I + 1/2, ℓ_I^max) and ℓ_I ∉ 3/2 + σ_Υ by (29.43);
+ℓ_+ < min(ℓ_I, a_+ + min Re ℰ_+); and ℓ_+ lies below
 min Re ℰ_+, so that (ℰ_+, ℓ_+) is the weight ℓ_+, and below min Re ℰ^tot_I = 3/2. As α^♯_+ ≥ min(α_+, 3/2) − ε and
 ε is arbitrary, (31.2) holds for every β_+ < min(α_+, 3/2, min Re ℰ_+); Ṡ does not depend on these
 choices, being determined by u.
@@ -43161,9 +43456,9 @@ H^(∞,(ℰ^tot_(ι⁺,ℐ)+2,ℓ_I+1),λ_0+2+ℰ^ι_ind+(0,k),λ_0+ℓ_K(λ_0)�
 definition in Theorem 26.42, ℰ^gr_K(λ_0) contains the index set of a_s1 ∼ t_*^(−λ_0+1) ((26.54)); the
 others are that of a_v1 ∼ t_*^(−λ_0) and λ_0 − μ + j, j ≥ 0, for the roots μ ∈ 𝒲(ℓ_K(λ_0)), which have
 −ℓ_K(λ_0) < Re μ ≤ 0 (Section 26.10). As ℓ_K(λ_0) < 1, −1 ∉ 𝒲(ℓ_K(λ_0)), so S^(−1)_1 = 0, the a_s1 and a_v1 terms
-are absent, and the least exponent is in fact ≥ Re λ_0; the bound suffices. (If at a rotating b an a_v1 term is
-present, the bottom of its v1 tower is a_v1 h_(b,v1), with h_(b,v1) ∈ 𝒜³ stationary (Proposition 23.32), of
-K⁺-weight Re λ_0 − ε ≥ Re λ_0 − 1; so the bound holds at every b ∈ ℬ̄_*.) So u_(λ_0) has the K⁺-weight
+are absent, and the least exponent is in fact ≥ Re λ_0; the bound suffices. (Were an a_v1 term
+present, the bottom of its v1 tower would be a_v1 h_(b,v1), with h_(b,v1) ∈ 𝒜³ stationary (Proposition 23.32), of
+K⁺-weight Re λ_0 − ε ≥ Re λ_0 − 1; so the bound would hold at every b ∈ ℬ̄_* as well.) So u_(λ_0) has the K⁺-weight
 min(Re λ_0 − 1, ℓ_K(λ_0)) − ε > 0 > α_K − 2 for ε < c_K − 2, and the error has the K⁺-weight
 Re λ_0 + ℓ_K(λ_0) − ε = c_K − ε > 2 > α_K.
 
@@ -43322,7 +43617,7 @@ and for 0 < |σ| ≤ c
 
     L̃_b(σ)⁻¹(0, e) = (w_e, 0, 0) − L̃_b(σ)⁻¹(L̂_b(σ)w_e, 0, 0),
 
-whose 𝔟- and 𝒮_1-components are O(|σ|^(1−ε)) and whose first component lies in H^(∞,(3/2−ε,1−ε,0))_b, uniformly
+whose 𝔟- and 𝒮_1-components are O(|σ|^(1−ε)) and whose first component lies in H^(∞,(3/2−ε,1−ε,−ε))_b, uniformly
 for |e| ≤ 1 and b ∈ ℬ̄_*, for every ε > 0.
 
 *Proof.* χ_zf = 1 on supp f*_j for |σ| ≤ c (Section 31.2), so r(w_e) = r(ġ_b(e′_1) + h_b(e′_2)) = B(b)e′ = e by
@@ -43333,7 +43628,7 @@ kernel of L_0, so L̂_b(σ)w_e = [L_0, χ_zf](ġ_b(e′_1) + h_b(e′_2)) + (L̂
 in H^(∞,(∞,4−ε,γ))_b for γ < 1 (Lemma 31.3 (b) and Lemma 31.4 (a), with a = 2 − ε), with norms bounded
 uniformly for |e| ≤ 1 and b ∈ ℬ̄_*. Lemma 29.33 with β_scf := 3/2 − ε, β_zf := 1 − 2ε and β_tf := 1 − ε
 (α + 2 = ε ∈ (0, 1)), whose constants are uniform in b (Proposition 30.5), gives the claim; w_e itself has the
-zf-weight 0 and the tf-weight 2 − ε. ∎
+zf-weight −ε for every ε > 0 (Lemma 31.3 (a), j = 0) and the tf-weight 2 − ε. ∎
 
 At σ = 0 the identity reads L̃_b(0)⁻¹(0, e) = (ġ_b(e′_1) + h_b(e′_2), 0, 0), e′ = B(b)⁻¹e: row data are answered by
 the nullspace, with no column. At b₀, B(b₀) = I and e′ = e.
@@ -43358,7 +43653,7 @@ so |σ|^(α−3)(1 − Ψ)h_b(S′) is |σ|^(α−2) times O(r⁻²) near zf. At
 ### 31.11 Extraction of the parameters
 
 **Proposition 31.27** (Extraction of the parameters; [Hin26, Proposition 11.34] in dimension 4 + 1.) Let
-b ∈ ℬ̄_*, α_K ∈ (2, min(a_K, 2 + ε_ind, 5/2)), with ε_ind that of Proposition 27.58, and let
+b ∈ ℬ̄_*, α_K ∈ (2, min(a_K, 2 + ε_Υ, 5/2)), with ε_Υ the gain at tf of Proposition 27.58, and let
 f ∈ ⋂_(ε>0) H^(∞,(⟨ℰ^C_I+1⟩′,ℓ_I+1),4−ε,α_K)_b(Ω_*; S²T*)^(•,−) be real, with Ṡ(f) = 0 (Proposition 31.16 (1)).
 Then the forward solution of Lu = f is
 
@@ -43369,7 +43664,7 @@ for every β_+ < min(3/2, min Re ℰ_+), with ḃ, Ṡ^(0)_1 and ũ depending co
 K⁺, as α_K − 2 > 0.
 
 [Hin26, (11.117)] has a third term χ_K h^(≤4)_(b,s1)(Ṡ^((0,1))_1 log t_*), the logarithmic centre-of-mass motion,
-the ι⁺-weight 1 − ε, and α_K ∈ (2, 2 + ε_K) with ε_K < ε_ind. The cap 5/2 here is used only in Steps 1–2, through
+the ι⁺-weight 1 − ε, and α_K ∈ (2, 2 + ε_K) with ε_K < ε_ind. The cap 5/2 here is used in Steps 1–2, through
 c_K < λ_♯ + 1. [Hin26, (11.116)] also has a second class f_2 with the ι⁺-index set ℰ̃_+ + 2; in dimension 4 + 1 the
 terms of that kind have ι⁺-order 4, so one class suffices, as in Proposition 31.21.
 
@@ -43436,9 +43731,9 @@ Proposition 28.8 at the next order, which would need α + 2 = −ε. Proposition
 and every ε + j, j ∈ ℕ₀, off the set of the −μ, which is real and discrete), gives û_3^± = χ_zf u_b + χ^♯_tf ũ in
 H^(∞,(3/2−2ε,−ε,−1−ε))_b with
 
-    f̂_4 := g̃ − L̂_b(σ)û_3 ∈ H^(∞,(5/2−ε,2+ε_ind−2ε,((0,0),α_K−2)))_b,    (31.44)
+    f̂_4 := g̃ − L̂_b(σ)û_3 ∈ H^(∞,(5/2−ε,2+ε_Υ−2ε,((0,0),α_K−2)))_b,    (31.44)
 
-with zf-coefficients F_4^± ∈ H^(∞,2+ε_ind−2ε)_b(X), possibly different for the two signs. In u_b
+with zf-coefficients F_4^± ∈ H^(∞,2+ε_Υ−2ε)_b(X), possibly different for the two signs. In u_b
 ((27.56)) the term h^(≤3)_(b,s1)(σ, |σ|^(α−3)S′(σ)), S′ := S^(−1)_1, is the only one of zf-weight below
 α − 2; the others carry |σ|^(α−2) or |σ|^(α−2−μ), μ ≤ 0. With Σ_3 := −σ²|σ|^(α−3)S′ of Lemma 31.26 put
 
@@ -43449,17 +43744,17 @@ zf, and the difference in Lemma 31.26 has the zf-weight α − 2), and r(û′_3
 (31.39) and the factor |σ|^(α−2) of the other terms of u_b). Σ_3 = O(|σ|^(1−ε)).
 
 *Step 3.3* (the sub-leading zero energy piece; [Hin26, Step 4]). Proposition 28.8 at the weight with
-α + 2 = ε_ind − 2ε ∈ (0, 1) (ε < ½ε_ind) gives (û_4, b̂_4, Ŝ_4)^± := L̃_b(0)⁻¹(F_4^±, 0, 0), with
-û_4 ∈ H^(∞,ε_ind−2ε)_b(X). As in Step 3.1 (with Lemma 31.3 and Lemma 31.4 (a), (b) there, for the
+α + 2 = ε_Υ − 2ε ∈ (0, 1) (ε < ½ε_Υ) gives (û_4, b̂_4, Ŝ_4)^± := L̃_b(0)⁻¹(F_4^±, 0, 0), with
+û_4 ∈ H^(∞,ε_Υ−2ε)_b(X). As in Step 3.1 (with Lemma 31.3 and Lemma 31.4 (a), (b) there, for the
 zf-weight γ < 1 and the columns (N, 3 − ε, 1 − ε)),
 
-    f̂_5 := f̂_4 − L̂_b(σ)(χ_zf û_4) − f̂_(b̂_4)(σ) − f̂_(Ŝ_4)(σ) ∈ H^(∞,(5/2−ε,2+ε_ind−2ε,α_K−2))_b,    (31.46)
+    f̂_5 := f̂_4 − L̂_b(σ)(χ_zf û_4) − f̂_(b̂_4)(σ) − f̂_(Ŝ_4)(σ) ∈ H^(∞,(5/2−ε,2+ε_Υ−2ε,α_K−2))_b,    (31.46)
 
 the zf-coefficient cancelling by the choice of (û_4, b̂_4, Ŝ_4), and r(χ_zf û_4) = r(û_4) = 0.
 
-*Step 3.4* (the rest; [Hin26, Step 5]). Lemma 29.33 with β_scf := 3/2 − 2ε, β_tf := ε_ind − 2ε,
-β_zf := α_K − 2 and α + 2 := β_tf − β_zf ∈ (0, 1) (α_K − 2 < ε_ind − 2ε for ε small) gives (û_5, b̂_5, Ŝ_5) :=
-L̃_b(σ)⁻¹(f̂_5, 0, 0) with û_5 ∈ H^(∞,(3/2−3ε,ε_ind−2ε,α_K−2))_b and b̂_5, Ŝ_5 ∈ H^(∞,α_K−2)_b(±(0, c], |dσ/σ|).
+*Step 3.4* (the rest; [Hin26, Step 5]). Lemma 29.33 with β_scf := 3/2 − 2ε, β_tf := ε_Υ − 2ε,
+β_zf := α_K − 2 and α + 2 := β_tf − β_zf ∈ (0, 1) (α_K − 2 < ε_Υ − 2ε for ε small) gives (û_5, b̂_5, Ŝ_5) :=
+L̃_b(σ)⁻¹(f̂_5, 0, 0) with û_5 ∈ H^(∞,(3/2−3ε,ε_Υ−2ε,α_K−2))_b and b̂_5, Ŝ_5 ∈ H^(∞,α_K−2)_b(±(0, c], |dσ/σ|).
 
 *Step 3.5* (assembly). For 0 < ±σ ≤ c let (U_r, B_r, Σ_r) := L̃_b(σ)⁻¹(0, σr(û′_3)). Then
 
@@ -43483,9 +43778,9 @@ Lemma 31.1, and write σr(û′_3(σ)) = Σ_k e_k(σ)E_k. Then
 
 and the coefficients e_k(σ) are O(|σ|^(1−ε)) with σ∂_σ-regularity, as r(û′_3) = O(|σ|^(−ε)) (Step 3.2). For each k,
 Lemma 31.25 with e = E_k (so e′ = B(b)⁻¹E_k, |e′| ≤ 2 by Lemma 31.1) bounds the 𝔟- and 𝒮_1-components of
-L̃_b(σ)⁻¹(0, E_k) by O(|σ|^(1−ε)) and puts its first component in H^(∞,(3/2−ε,1−ε,0))_b, uniformly in b ∈ ℬ̄_*. So
+L̃_b(σ)⁻¹(0, E_k) by O(|σ|^(1−ε)) and puts its first component in H^(∞,(3/2−ε,1−ε,−ε))_b, uniformly in b ∈ ℬ̄_*. So
 B_r, Σ_r = O(|σ|^(1−ε)) · O(|σ|^(1−ε)) = O(|σ|^(2−2ε)), and, multiplication by e_k(σ) adding 1 − ε to the tf- and
-zf-weights (|σ| = ρ_tf ρ_zf), U_r ∈ H^(∞,(3/2−ε,2−2ε,1−ε))_b ⊂ H^(∞,(3/2−ε,2−2ε,1−2ε))_b, uniformly in b ∈ ℬ̄_*.
+zf-weights (|σ| = ρ_tf ρ_zf), U_r ∈ H^(∞,(3/2−ε,2−2ε,1−2ε))_b, uniformly in b ∈ ℬ̄_*.
 
 Consequently, with all weights for ε small,
 
@@ -43560,7 +43855,8 @@ O(|σ|^(1−ε)), and Lemma 31.25 shows that the remaining row data are answered
 inverse of the matrix B(b) of the rows on the states, with columns O(|σ|^(1−ε)). The identification (31.47)
 needs every piece in 𝒳_σ; the conormal piece of Proposition 27.58's solution lies in it for an order family lowered
 near R_out, a radial set where only an upper threshold applies, and the inverses on the two spaces agree, as the kernels
-do not depend on the order (Lemma 31.24). The range α_K − 2 < ε_ind is that of [Hin26].
+do not depend on the order (Lemma 31.24). The range α_K − 2 < ε_Υ is set by
+the gain ε_Υ at tf of Proposition 27.58; the gain of [Hin26, Proposition 9.35] is ε_ind.
 
 ## 32. Undoing the parameter changes, centre-of-mass motions and corrections of the fourth kind
 
@@ -43645,9 +43941,12 @@ exact identities Lemma 32.8, Lemma 32.22, Lemma 32.34 and Lemma 32.36 (c), which
 stated at b₀; their forms at b are Lemma 32.11, Lemma 32.25 and Lemma 32.36 (e), the
 last being the identity (36.1). At b = b₀ the errors vanish and p⃗_(b₀) = 0. The results of Chapter 29
 used at b are their statements at b, Proposition 30.5 (the first item of Theorem 36.10); Chapter 31 is
-written at b. The results of Section 30.1 cited here are proved from this chapter's statements at b₀ and from
-Lemma 32.4 (a), Lemma 32.32 (a)–(e) and Lemma 32.36 (e) at b, whose proofs use from that section
-only (P3), (P5) and the choice of Lemma 36.1; so these citations are not circular.
+written at b. Of Section 36.1 this chapter uses the choice of Lemma 36.1 (rows at b, corrections at b₀), the
+identity (36.1), which is Lemma 32.36 (e), proved here, and Lemma 36.3, proved by
+perturbation from statements at b₀, with (P3) and Lemma 32.32 (e) at b. The proofs of Lemma 32.4 (a),
+Lemma 32.32 (a)–(e) and Lemma 32.36 (e) at b use, of Chapter 30 and Chapter 36, only that choice and (P3)
+and (P5) of Lemma 30.2, which Chapter 30 proves from nothing after Chapter 29; so these citations are not
+circular.
 
 *The inner radius.* The chapter works on Ω_* = cl_M{t^♭_* ≥ 1} with the b-Sobolev spaces of Chapter 19 and the
 forward solutions of Chapter 29 and Chapter 31, which hold with the inner radius r₀ = r_♭ of Definition 22.1 as a
@@ -46415,7 +46714,8 @@ Section 26.11 and Lemma 30.2 (P3), h̆^((μ),j)_(b,τ) is polyhomogeneous at ∂
 (it grows like r^(j−μ)), independent of b, the Myers–Perry corrections being smaller by min Re ℰ_ind > 0. For the
 boosts h_(b,s1) ∈ 𝒜³ and h̆¹_(b,s1) ∈ 𝒜² (Section 28.2), and h̆^j_(b,s1), j ≥ 2, has the leading order ρ^(1−j). For
 the rotations h̆^j_(b,v1), j ≥ 1, has the leading order ρ^(−j), and h_(b,v1) ∈ 𝒜³ vanishes when b = b_0. We write
-d_ψ := μ for the rows other than the boosts and rotations, d_v1 := 0, and d_s1 := 1 for h^(≤k)_(b,s1), k ≥ 2. Then for
+d_ψ := μ for the rows other than the boosts and rotations, d_ψ := 0 for the rotations and d_ψ := 1 for the boosts
+(h^(≤k)_(b,s1), k ≥ 2); these are not the shifts d_τ of the rows, for which d_s1 = −1. Then for
 a = t_*^(−z) the leading part of T_ψ(a) is homogeneous of degree −z − d_ψ in (t_*, r), so that its K⁺-rate is z (for
 v1, z when h_(b,v1) ≠ 0 and z + 1 when h_(b,v1) = 0) and its order at ι⁺ is z + d_ψ; for h^(≤1)_(b,s1)(a) the order at
 ι⁺ is z + 3.
@@ -47449,7 +47749,8 @@ h^(0)(ḃ) ∈ 𝒜^𝒢, Lemma 32.6), giving the plain weight ≥ 2 + λ_♯ + 
 which are increments of Λ. The conormal parts of ∂_b h_(b,rem)(q) are the b-derivatives of T_(ψ,b)(Y^c_ψ) for the rows
 with μ_ψ ∈ (−1, 0] (Step 4 of the proof of Theorem 33.25), of ι⁺-order (3 + η_2 + η_E)− by Lemma 34.4
 (the leading terms do not depend on b, and the corrections lie η_E further), which L maps to the weight (5 + η_2 +
-η_E)− > w_+ (Section 34.1); and those of S_rem, b_rem, of ι⁺-order (α + 3)−. The terms quadratic in h_rem are as in
+η_E)− > w_+ (Section 34.1); and those of S_rem, b_rem, of ι⁺-order (α + 1)− (the proof of
+Lemma 34.5 (a)), which L maps to the weight (α + 3)− > w_+. The terms quadratic in h_rem are as in
 Lemma 34.6. ∎
 
 **Lemma 34.8** (Sources of order α−; the losses.) Proposition 33.16, Lemma 33.17 and
@@ -47470,11 +47771,12 @@ Proposition 27.58 and the inversion at the last level are applied to the same so
 and δ are fixed; the rounds of the loop at level 3 stop when τ > α − 2; and ε enters only the weights in which their
 outputs are estimated. The pairs removed in Lemma 33.24 with β = α − ε are those of real part below α − ε̄, and
 the exponents dropped in its Step 2 have zero coefficients. The construction at level 3 depends on ε also through the
-weights τ_i(ε) = 1 + η_2 + iε_ind − (2 + i)ε, the switch α_τ = min(τ, 2 − δ) (δ fixed independent of ε), the order μ_3 =
+weights τ_i(ε) = 1 + η_2 + iε_g − (2 + i)ε, the switch α_τ = min(τ, 2 − δ) (δ fixed independent of ε), the order μ_3 =
 τ − ε of the expansions recorded in the zero-energy solve, and the lowering of τ in Step 4 of the proof of
 Proposition 33.16. We take ε̄ so small that, for ε < ε̄, none of these crosses an exponent at hand, a root, or a
-value excluded in Proposition 27.58: each is affine in ε with nonzero slope, so it crosses each of the finitely many
-thresholds at most once. Proposition 27.58 solves (27.57) by Mellin inversion on Re λ = α_τ − 2 − j, and
+value excluded in Proposition 27.58: each is affine in ε with nonzero slope, except the switch, the minimum of such
+a function and a constant; so each is monotone in ε and crosses each of the finitely many thresholds at most once.
+Proposition 27.58 solves (27.57) by Mellin inversion on Re λ = α_τ − 2 − j, and
 moving that line without crossing a root does not change the solution; the recorded expansions and the switch are then
 the same for every ε < ε̄. So the pieces, the coefficients of (33.19) and ũ are the same for every ε < ε̄,
 and the estimates hold for each. ∎
@@ -48021,7 +48323,7 @@ their ι⁺-order α_τ + 2 ≥ 3 + ε_+ − 5ε (Step 2 (viii) of the proof of 
 Section 33.9 as the ι⁺-order of the pieces at level 3 minus d_ψ. With τ_3 = 1 + ε_+ − 5ε these give the ι⁺-order
 3 + ε_+ − 5ε and w_ψ = 3 + ε_+ − 5ε − d_ψ, for every small ε; the polyhomogeneous parts are unchanged below 3 + ε_+,
 there being no exponent in [3 + η^0_2, 3 + ε_+]. The independence of the decomposition from ε is Lemma 34.8,
-whose parameters at level 3 now are τ_i(ε) = 1 + ε_+ + iε_ind − (5 + i)ε, stable in the same way. Theorem 34.9
+whose parameters at level 3 now are τ_i(ε) = 1 + ε_+ + iε_g − (5 + i)ε, stable in the same way. Theorem 34.9
 takes its ι⁺-orders from Theorem 33.25 (Step 4 of its proof), and its intermediate levels do not enter h′, q′. So
 h′ has (ℰ_♯, (3 + ε_+)−) at ι⁺, and q′ ∈ 𝒬^∞_J: its polyhomogeneous parts are those of Definition 34.1 (exponents
 below 3 + ε_+ − d_ψ), and its conormal parts Ṡ_rem, ḃ_rem and Y^c_ψ (ψ ∈ ℛ′_0 only, Step 4 of the proof of
@@ -48250,7 +48552,7 @@ non-increasing in k. Then the spaces E^k_(ε′(ε,k)), k ∈ ℕ₀, form a gra
 input space of the statement at the output loss ε; in a composition the output of one statement is taken in the graded
 input space of the next. For the statements whose proofs choose every margin from the loss the output is to have, ε′
 can be taken independent of k: Proposition 29.35, Lemma 31.24–Lemma 31.26 and Proposition 31.27, the
-level-3 loop of Proposition 33.16 (the margin ε_ind − ε), the levels β_k of Theorem 34.9, Lemma 34.23
+level-3 loop of Proposition 33.16 (the margin ε_g − ε), the levels β_k of Theorem 34.9, Lemma 34.23
 (η_2 := ε_+ − 3ε, which gives the ι⁺-order 3 + ε_+ − 5ε) and Corollary 20.27 (β_scf := β′_I + ε); no margin there
 depends on k. For the other statements the independence of k is not shown, and it is not needed: at the exact weights
 of Section 35.5 the input and the output are taken at the loss 0 for every k (Corollary 35.33).
@@ -48410,7 +48712,7 @@ its own proof, read at the order k:
 - Corollary 25.13: N_tf(L̂_b, ±1)⁻¹ has the loss ℓ at every k, as stated. Theorem 27.46,
   Proposition 27.55 and Proposition 27.58 compose it with L̃_b(0)⁻¹ ((e)), cut-offs, a Mellin inversion on a fixed
   vertical line not crossing a root (bounded at each order), and finitely many rounds whose number is fixed by the
-  weights (each raises the order by at least ε_ind − ε): fixed loss.
+  weights (each raises the order by at least ε_g − ε): fixed loss.
 
 - Proposition 29.27 and Proposition 29.29: compositions of (d), of (z − 3/2 − Ā)⁻¹ ((c)) and of L̃ ((b), loss
   max(2, d) with d the order in the background of the bound of (b), its coefficients depending on h);
@@ -48543,7 +48845,7 @@ is used in its form at b, named in the entry where it differs from the form at b
   Theorem 33.19 (at a rotating b, Theorem 33.19 only inside Lemma 36.7 and Proposition 36.8,
   the latter with q = 0 being its form there): MOD (L̃_b(0)⁻¹; Proposition 27.55, Proposition 27.58;
   Lemma 29.33; Proposition 21.45), BG (the columns), FIN (at a rotating b, the coefficients of
-  Proposition 36.5 (b)), FWD; steps rising by ε_ind, and the level-3 loop.
+  Proposition 36.5 (b)), FWD; steps rising by at least ε_g, and the level-3 loop.
 - Lemma 33.21–Lemma 33.24, Theorem 33.25 (at b, in the forms of Lemma 33.33 and
   Corollary 33.34): FWD, MOD (as in the preceding entry), BG, FIN; pairs removed, finitely many.
 - Proposition 33.29, Lemma 33.30, Lemma 33.31, Proposition 33.32 (at b, the first three in the
@@ -48971,7 +49273,7 @@ tf-exponent of real part ≤ 1 + ε_+ (the exponents of E − 1 exceed 1 + ε_+;
 2 − α_τ = 1 − ε_+ ≠ −μ, as both lie within ε_+ < ε_ind of the integer 1 without being integers ((25.10)).
 Its proof uses the conditions
 2 − α_τ + j ≠ −μ only for j ≤ ⌊ℓ_zf⌋ = 0. The output is exact at tf and zf: the piece σ³u has tf-weight 2 + ε_+ and
-zf ((0,0), ℓ_3). Later rounds start from tf-weights ≥ 1 + ε_+ + ε_ind − ε, with fixed room above 2 + ε_+ − 1; their α_τ
+zf ((0,0), ℓ_3). Later rounds start from tf-weights ≥ 1 + ε_+ + ε_g − ε, with fixed room above 2 + ε_+ − 1; their α_τ
 may be lowered freely, so their conditions hold off a finite set of α_τ, and their zf-weight ℓ_3 is kept. The final
 zero-energy solve: Lemma 29.33 with β_zf := ℓ_3 (Lemma 29.33 puts no condition on β_zf) and
 β_tf − β_zf ∈ (0, 1) gives ḃ_f, S_f ∈ H^(∞,ℓ_3)_b and û_f with zf-weight ℓ_3.
@@ -49478,8 +49780,8 @@ are identified as in Proposition 33.8 at b, by Lemma 33.4 (c) at b (P3).
 
 (b) The proof of Lemma 33.13 at b is unchanged except that the v1 tower
 T_(v1,b)(σ) = Σ_i (−iσ)^i h̆^i_(b,v1)(Y) has h̆^0_(b,v1) = h_(b,v1) ≠ 0. Its contribution with c_v1 is a piece of type
-(b) of Lemma 33.21, a tower with polyhomogeneous coefficient. Its rate is that of ℱ⁻¹(χc_v1), which at
-level 1 is α₀ (the piece is σu_((α₀,k)), and c_v1 contributes |σ|^(α₀−1) to it). The level-2 count is that of
+(b) of Lemma 33.21, a tower with polyhomogeneous coefficient. Its rate is that of ℱ⁻¹(χσc_v1), which at
+level 1 is α₀ (the piece is σu_((α₀,k)), and σc_v1 is a multiple of |σ|^(α₀−1)). The level-2 count is that of
 Proposition 33.16, with the rate lowered by 1.
 
 (c) As stated. ∎
@@ -49756,7 +50058,7 @@ coefficient a_ν W. So C^rot = 0 is (36.3) (with the sign of the derivative −i
 Theorem 34.9 satisfies the level conditions and (36.3), so it is the point 𝒫_K. ∎
 
 **Remark 36.9** (Uniqueness at b.) At a rotating b, the p⃗′ of Proposition 36.8 is unique only
-together with (36.3). The bottom of m_ν(W), ν ∈ 𝒩_rot, is a_ν h_(b,v1)(W) = a_ν(ġ_b(ḃ_W) + h_b(S_W)), with
+together with (36.3). The bottom of m_ν(W), ν ∈ 𝒩_rot, is a_ν h_(b,v1)(W) = a_ν ġ_b(ḃ_W), with
 coefficients O(|b − b₀||W|) (Lemma 30.4). The K⁺-expansion does not separate it from the b- and S-rows, so
 the conditions u ∈ 𝒵_(β_k) alone are not shown to fix W′^rot. The results that use Proposition 36.8 use only the
 constructed map F ↦ (p⃗′, q′, h′) and its uniqueness together with (36.3):
@@ -50467,7 +50769,17 @@ gives, with the weights,
 
     ‖X_ju‖_(H^((1;k))_(e,b;b)) ≤ C(‖X_jf‖_(H^k_b) + Σ_l ‖x_IX_lu‖_(H^((1;k))_(e,b;b))).
 
-Summing over j, the last sum is absorbed for c small. This gives (37.8) at k + 1. The statement on
+Summing over j, the last sum is absorbed for c small. This gives (37.8) at k + 1.
+
+*Every c < c_♯.* The absorptions ask c ≤ c_k, with c_k > 0 depending on k, α₀ and α_I (at k = 0 through
+the constant of the bulk term). For c_k < c < c_♯, solve first on Ω ∩ {x_I > c_k/2}, which lies away from ℐ⁺:
+its part where ρ is small, depending on c_k, lies in a set {τ ≤ 1 − δ}, δ depending on c_k, where
+Proposition 37.10 applies, its absorptions using the weight e^(−Λτ) and no smallness of x_I; the rest of it is
+compact, where the standard energy estimate applies; glued as in Remark 37.11, these give the estimate with
+H^(k+1)_b on the left. Then solve on Ω ∩ {x_I < c_k} by the case c ≤ c_k, with Σ_in replaced by
+(Σ_in ∩ {x_I < c_k}) ∪ (Ω ∩ x_I⁻¹(c_k)), spacelike by (37.7), the data there entering as sources as in
+Remark 37.11; on the overlap the weights are equivalent. This gives (37.8) for every c < c_♯, with C
+depending on c. The statement on
 {x_I ≥ c/2} holds as 𝒱_(e,b) = 𝒱_b there, so (37.8) gives one b-derivative more. ∎
 
 **Remark 37.9** ([Hin23a, Remark 3.18].) In the coordinates (t, |x|), modulo lower-order terms,
@@ -50694,8 +51006,8 @@ It is positive definite if 4(d_j − α_I)(α₀ − α_I) > κd_j². As d_j ≥
 small. Fix such κ, then ε small. The angular term c_Aρ_Iw²|∇̸u|² is nonnegative and bounds Σ_j|x_IwΘ_ju|²/C, so
 ⟨Qu, u⟩ controls ‖wu‖²_(H¹_(e,b)) modulo two terms: ‖wu‖²_(L²_b), which the Poincaré inequality of the proof of
 Proposition 37.8 removes; and the contribution of L̃_g, whose coefficients are O(c^(γ′)) on {x_I < c} for every
-γ′ < min(2 min Re ℱ − 2, 2ℓ_I − 2) by the smallness in Proposition 37.13, and which is absorbed for c small, as in
-Proposition 37.8.
+γ′ < min(1, 2 min Re ℱ − 2, 2ℓ_I − 2) (the 1 from the part in x_IC^∞, the rest by the smallness in
+Proposition 37.13), and which is absorbed for c small, as in Proposition 37.8.
 
 The term (L_g* − L_g)W is that of the first-order part, already counted, plus that of L̃_g. This gives
 
@@ -50743,7 +51055,11 @@ The first term is absorbed near ℐ⁺, the coefficients decaying at ℐ⁺; the
 the bound of (37.13) at m = 3 for ‖u‖_(H^((1;3))), by ‖ã_i‖_(H^(m+1)) ≤ C‖h‖_(H^(m+3)) (the coefficients are
 rational in at most two b-derivatives of h). Commutators of the X_j preserve Diff^k_(e,b): for X₀, X_I as eb-vector
 fields, and for the rotations by the argument for (37.6) ([Hin23a, (3.19a)–(3.19b)]). This proves
-(37.13). At m = 3 the constant depends on ‖h‖_(H⁸) ([Hin23a, (3.54)]). ∎
+(37.13) when Ω ⊂ {x_I < c_m}, c_m > 0 depending on m, k, α₀ and α_I. For a general Ω of Section 37.6,
+the estimate near the interior of I₀ for the system, in the tame form of the proof of Lemma 37.24, the
+estimate on compact sets and the gluing of Remark 37.11 give it on Ω ∩ {x_I > c_m/2}, and the case above gives
+it on Ω ∩ {x_I < c_m}, as in the part *Every c < c_♯* of the proof of Proposition 37.8, with C depending also on
+c. At m = 3 the constant depends on ‖h‖_(H⁸) ([Hin23a, (3.54)]). ∎
 
 **Lemma 37.17** (Moser estimates on M_♯.) Let s ≥ 0 be an integer, and let Ω be M_♯ or a domain in it whose
 boundary hypersurfaces in the interior are, in the charts of the proof, graphs over coordinate hyperplanes of functions
@@ -51635,7 +51951,12 @@ with coefficients in H^(∞,(ℰ₀,ℓ₀),(ℰ_I^tot,α_I))_b acting on h; by 
 (ℰ_I^tot + ℰ_I^tot − 1, α_I + ν) ⊂ (ℰ_I^C, α_I + ν) for every ν < ½ (Definition 27.6 (3); the weight is
 α_I + 3/2 − 1, with the strict inequality of Lemma 27.5). At I₀ both lie in (ℰ₀, ℓ₀). Fix ν ∈ (¼, ½) and put
 α′ := min(α_I + ν, ℓ_I), as in [Hin26, Theorem 5.21, Step 2.6]; lower ν slightly if needed so that
-α′ ∉ 3/2 + σ_Υ and α′ ∉ Re π₁ℰ₀ (which is not needed if α′ = ℓ_I, by the hypotheses). So
+α′ ∉ 3/2 + σ_Υ and α′ ∉ Re π₁ℰ₀. If α′ = ℓ_I, the first holds by the hypotheses, but the second is not among
+them: if ℓ_I ∈ Re π₁ℰ₀, run Step 2 with ℓ_I + δ in place of ℓ_I, δ > 0 so small that ℓ_I + δ still satisfies
+the strict hypotheses on ℓ_I, avoids 3/2 + σ_Υ and Re π₁ℰ₀, and leaves no integer in
+(4(ℓ_I − ℓ^♭_I) + 1, 4(ℓ_I + δ − ℓ^♭_I) + 1); the class at the weight ℓ_I + δ lies in that at ℓ_I
+(Definition 21.31 (5): its terms with real part in (ℓ_I, ℓ_I + δ] lie in the remainder at ℓ_I), and the
+count of repetitions below holds as stated, with ℓ_I + δ reached in place of ℓ_I. So
 
     f̃ ∈ H^(∞,(ℰ₀,ℓ₀),(ℰ_I^C,α′))_b(U).    (37.43)
 
@@ -51988,8 +52309,8 @@ Lemma 32.2 (a)), so φ_(S,S⁰)⁻¹ = φ_(−S) ∘ ψ_(−S⁰).
 ### 38.1 Setting
 
 *The time functions.* t^♭_* is defined on {t_* ≥ ½} (Lemma 15.35, Lemma 17.2 (iv)), with
-C_♭ t_* ≤ t^♭_* ≤ t_* there (Lemma 15.35 (b)); a sublevel set {t^♭_* ≤ c}, c ≥ 1, means the complement of
-{t^♭_* > c}, which lies in {t_* > c}. Ω_* := cl_M{t^♭_* ≥ 1}. Put
+C_♭ t_* ≤ t^♭_* ≤ t_* there (Lemma 15.35 (b), Lemma 17.2 (iv)); a sublevel set {t^♭_* ≤ c}, c ≥ 1,
+means the complement of {t^♭_* > c}, which lies in {t_* > c}. Ω_* := cl_M{t^♭_* ≥ 1}. Put
 
     T̂ := 2/C_♭ ≥ 2,     T_ι := (T̂ + 2)/C_♭,     T_K := max(10, T_ι + 2),
 
@@ -52019,8 +52340,9 @@ Definition 34.13 and Theorem 34.20, and 𝒟_ex, ℱ_ex, 𝒳_(J,ex), 𝒬_ex ar
 The data space is always written with a sub- or superscript (𝒟_ex, 𝒟^k_ex, 𝒟^∞_ex) below, so that 𝒟 alone denotes the
 region of Proposition 38.4.
 
-*The two time functions.* Put F(r) := t_IVP − t_* = ψ(r) − ψ_IVP(r). By Lemma 21.22 (b), ψ_IVP = ψ on [r_♭, 5R₁]
-and 0 ≤ ψ_IVP′ ≤ ψ′ beyond, so F ≥ 0, F′ ≥ 0 and F = 0 on [r_♭, 5R₁]; so t_* ≤ t_IVP. For r ≥ R_5 := max(R₃, 3R₁),
+*The two time functions.* Put F(r) := t_IVP − t_* = ψ(r) − ψ_IVP(r). By Lemma 21.22 (b) and its proof,
+ψ_IVP = ψ on [r_♭, 5R₁] and 0 ≤ ψ_IVP′ ≤ ψ′ beyond, so F ≥ 0, F′ ≥ 0 and F = 0 on [r_♭, 5R₁]; so t_* ≤ t_IVP.
+For r ≥ R_5 := max(R₃, 3R₁),
 ψ(r) = r − C′ + 8m₀r⁻¹ and ψ_IVP(r) = C″, so F(r) = r − C′ − C″ + 8m₀r⁻¹. As ψ_IVP ≥ 0, C″ ≥ 0. Let
 R_6 := max(R_5, 2(|C′| + C″)); then
 
@@ -52080,7 +52402,7 @@ X_w = t w·∂_x + (w·x)∂_t (Lemma 21.26); φ_(−S) is that of V(S_(−w)) =
 there χ^♯_IVP ≠ 0, so t_IVP > −|x|/2 (Section 21.7), and t = t_IVP + ψ_IVP(|x|) ≥ t_IVP as ψ_IVP ≥ 0
 (Lemma 21.22 (b)). So |t| ≤ 10|x| + T′ ≤ C|x| there, |x| ≥ r_♭ being bounded below. With X_w|x| = t S_w(x̂),
 t_IVP = t − ψ_IVP(|x|), and
-0 ≤ ψ_IVP′ ≤ ψ′ ≤ 1 on {|x| ≥ 5R₁} ⊃ supp V(S_w) (Lemma 21.22 (b); ψ′ = 1 − 8m₀|x|⁻² there),
+0 ≤ ψ_IVP′ ≤ ψ′ ≤ 1 on {|x| ≥ 5R₁} ⊃ supp V(S_w) (Lemma 21.22 (b) and its proof; ψ′ = 1 − 8m₀|x|⁻² there),
 
     |V(S_w)|x|| ≤ ½|w||t| ≤ C|w||x|,     |V(S_w)t_IVP| = ½χ_rχ^♯_IVP(1 − χ^♭_K)|w·x − ψ_IVP′ t S_w(x̂)| ≤ C|w||x|
 
@@ -52097,7 +52419,7 @@ supp Θ ⊂ {|x| ≥ 5R₁}. An integral curve of ±V⁰(S⁰) that moves starts
 it changes |x| and t_IVP by at most ½|w| ≤ |w||x(p)|/(10R₁); this gives both bounds for ψ_(±S⁰). *Composites.* For
 φ_(S,S⁰) = ψ_(S⁰) ∘ φ_S and q := φ_S(p), r(q) ≤ (1 + C|S|)r(p) ≤ (1 + C)r(p), so
 
-    |t_IVP(ψ_(S⁰)(q)) − t_IVP(p)|, |r(ψ_(S⁰)(q)) − r(p)| ≤ C|S⁰|r(q) + C|S|r(p) ≤ C′(|S| + |S⁰|)r(p);
+    |t_IVP(ψ_(S⁰)(q)) − t_IVP(p)|, |r(ψ_(S⁰)(q)) − r(p)| ≤ C|S⁰|r(q) + C|S|r(p) ≤ C(1 + C)(|S| + |S⁰|)r(p);
 
 likewise for φ_(S,S⁰)⁻¹ = φ_(−S) ∘ ψ_(−S⁰). V(S_w) and V⁰(S⁰) vanish on {|x| ≤ 5R₁} (χ_r = 0 there), whose points
 are fixed by the flows; by uniqueness of integral curves no curve starting in {|x| > 5R₁} reaches it. ∎
@@ -52224,8 +52546,11 @@ and, with the chart (27.2) of Chapter 27 translated in t (g_(b₀) is stationary
     ρ′_I := (T″ − x¹)/|x|     near infinity,     x¹ = t − |x|.
 
 On 𝒟 near infinity t_* ≤ t^♭_*/C_♭ ≤ (T̂ + 3)/C_♭ (Lemma 15.35 (b)), so x¹ = t_* − C′ + 8m₀|x|⁻¹ ≤ T″ − 1 and
-ρ′_I > 0 there. Fix c ∈ (0, ½] as in Lemma 37.23, and R_9 ≥ max(R_5, 4R₁, 4C″); decreasing c, which nothing chosen
-before it depends on, we take c ≤ min(½, 1/R_9).
+ρ′_I > 0 there. Let c_ext ∈ (0, ½] be the constant c of Lemma 37.23 with which R_0 was fixed after
+Lemma 37.1: R_0, and so r_ext, depends on it, and the steps of the proof of Theorem 37.27 taken below on
+Ω_(ext,r_1) are taken with it. Fix R_9 ≥ max(R_5, 4R₁, 4C″) and c ∈ (0, min(c_ext, 1/R_9)]. Nothing chosen before
+depends on this c: it enters through the cover below and in Section 38.2.4, and Lemma 37.20, which both use, is
+stated for every c ∈ (0, ½] and r₀ ≥ R_0.
 
 **Lemma 38.5** (The cover.) Put 𝒮 := 𝒟 ∩ {ρ′_I < c, r ≥ R_9} ∖ Ω_(ext,r_1) and
 𝔒 := 𝒟 ∖ (Ω_(ext,r_1) ∪ 𝒮). Then:
@@ -52264,8 +52589,9 @@ of 𝔒.
 {ρ′_I = c} is spacelike with {ρ′_I < c} to its future (Lemma 37.20 (a) in the translated chart); {t^♭_* = T̂ + 3}
 is spacelike for the metrics named, dt^♭_* being past timelike (Lemma 15.35 (2)); {r = r_♭} is spacelike with dr
 future timelike (Lemma 15.35 (1)); Σ^fut_(r_1) and Σ^past_(r_1) are spacelike (Lemma 37.1), with
-Ω_(ext,r_1) to the past of the first and to the future of the second. For g_(b₀), dt_IVP is past timelike
-(Lemma 21.22 (b)), so Σ^IVP is spacelike, and {t_IVP = −ν} is spacelike (after Proposition 38.4); on the
+Ω_(ext,r_1) to the past of the first and to the future of the second. For g_(b₀), dt_IVP is timelike
+(Lemma 21.22 (b)), and past timelike by continuity, as it equals dt_* on {r ≤ 5R₁} (Lemma 15.2);
+so Σ^IVP is spacelike, and {t_IVP = −ν} is spacelike (after Proposition 38.4); on the
 compact 𝔒 these persist for C⁰-close metrics. The points of 𝔒 with r ≥ r_1 and t_IVP < 0 lie below the past slab
 {−(r − r_1)/12 ≤ t_IVP ≤ 0} of Ω_(ext,r_1), that is to the past of Σ^past_(r_1), and by (b) they have r < R_8. The
 boundary that 𝒮 shares with Ω_(ext,r_1) ∪ 𝔒 lies in {ρ′_I = c} ∪ Σ^fut_(r_1), with 𝒮 to its future; so no past
@@ -52567,7 +52893,7 @@ M. On Ω_(ext,r_1) the statement is Lemma 38.3 (c). ∎
 
 #### 38.2.4 The curves on Ω^♮
 
-**Lemma 38.8** Let c_♮ ∈ (0, c/4] and r_ext large. (a) {ρ′_I = c_♮} = {t = (1 − c_♮)|x| + T″} is spacelike
+**Lemma 38.8** Let c_♮ ∈ (0, c/4] (r_ext as above). (a) {ρ′_I = c_♮} = {t = (1 − c_♮)|x| + T″} is spacelike
 near infinity, with {ρ′_I < c_♮} to its future. (b) For p ∈ Ω^♮ with ρ′_I(p) < c_♮, the integral curves of
 X′_I := ρ′_I∂_(ρ′_I) and of X′_0 − X′_I through p (the outgoing ray at fixed x¹, and the curve of fixed |x|), followed
 in the direction of increasing ρ′_I, stay in Ω^♮ until they reach {ρ′_I = c_♮}, which they do. (c) 𝔒 does not meet
@@ -52640,9 +52966,9 @@ Lemma 37.21 (b) on Ω^♮_(c_♮), Section 38.2.4), and the left side may be rep
 and on the data on Σ^IVP_(r_1).
 
 *Proof.* As Theorem 37.27, with three changes. Its steps on Ω_(ext,r_1) ∩ {t_IVP ≥ 0}, the forward part of Step 1 and
-Steps 2–6, are taken with h extended across Σ^IVP_(r_1) to the past slab by the extension in the normal variable of the
-proof of Lemma 37.17, which keeps h small in H^10 of the class; by Lemma 18.4 the forward solution does not
-depend on the extension.
+Steps 2–6, are taken with c_ext as their c (r_1 ≥ R_0) and with h extended across Σ^IVP_(r_1) to the past slab by the
+extension in the normal variable of the proof of Lemma 37.17, which keeps h small in H^10 of the class; by
+Lemma 18.4 the forward solution does not depend on the extension.
 
 *The gauge.* On Ω_(ext,r_1), χ^♮_0 = χ_0 (Lemma 38.1 (c)); on 𝒮, χ^♮_0 = 1 = χ_0, as t_IVP ≥ r/4 there
 (Lemma 38.5 (d)); so L = L^(χ_0) on Ω^♮ ∩ 𝒟⁺, and Corollary 37.35 applies there, χ_0 = 1 on Ω^♮_(c_♮)
@@ -52664,9 +52990,15 @@ the set {ρ′_I < c_♮/4} lying near infinity, where ρ′_I is defined (Lemma
 
 (i) On Ω_N ∩ 𝒟⁺, near the interior of I₀: the forward part of Lemma 37.24, with the data on Σ^IVP_(r_1).
 
-(ii) Away from ℐ⁺: on Ω_(ext,r_1) ∩ {τ′ ≥ 1/16} ∩ {ρ′_I > c_♮/4} (τ′ = t_IVP/|x| as in Section 37.11), the first step
-of Lemma 37.25 (Proposition 37.10 for the system near the interior of I₀), unchanged; and on the compact set Q, (L)
-of Section 38.2.2 for the forward problem, as follows.
+(ii) Away from ℐ⁺: on Ω_(ext,r_1) ∩ {τ′ ≥ 1/16} ∩ {ρ′_I > c_♮/4} (τ′ = t_IVP/|x| as in Section 37.11), Step 3 of the
+proof of Theorem 37.27, taken there with c_ext. On Ω_(ext,r_1) ∩ {τ′ ≥ 1/16} it bounds u in H^(k+4,a₀)_b where
+ρ_I > c_ext/4 (by the proof of Lemma 37.25), and u − χ̂_(c_ext)(ρ_I)u in H^((1;k+3),(a₀,2γ₀))_(e,b;b) on
+Ω_(c_ext), each by C(N_(k+4) + |h|_(k+6)N_5). As ρ′_I − ρ_I = (T″ − 2)/|x| = (T″ − 2)ρ₀ρ_I and ρ₀ is bounded on
+Ω_(ext,r_1), ρ_I > c_♮/C where ρ′_I > c_♮/4. Where x_I is bounded below, 𝒱_(e,b) = 𝒱_b and every weight at ℐ⁺ is
+equivalent; so these bounds give u ∈ H^(k+4,a₀)_b on the set above, with the same right side and C depending also on
+c_♮. The first step of Lemma 37.25 is not taken with c_♮ in place of c: Proposition 37.10, with δ of the order of
+c_♮, would ask r_1 above a bound depending on c_♮, which is fixed after r_1. On the compact set Q, (L) of
+Section 38.2.2 for the forward problem, as follows.
 
 *Q is of the first kind of Section 38.2.2.* Q is closed and lies in {r ≤ 2A}, so it is compact. It contains 𝔒⁺,
 𝒮 ∩ {ρ′_I ≥ c_♮/4} and 𝒟⁺ ∩ {r ≤ R_K + 2}; and Σ^IVP ∩ Q = Σ^IVP ∩ {r ≤ 2A}, the annulus {r_♭ ≤ r ≤ 2A} of Σ^IVP, as
@@ -52822,7 +53154,7 @@ g = g_(b₀) + h with ‖h‖_(𝒢̃_(1/2)) < ε′_G:
 
 of the proof of Lemma 15.35 are at most C₁ε′_Gρ^ℓ, and those of g⁻¹ − ḡ⁻¹ at most C₁(ε′_G + ρ^(1−ℓ))ρ^ℓ;
 
-(ii) V := t∂_t + r∂_r is future timelike for g on Ω_(1/2) ∩ {r ≥ R_V};
+(ii) V := t∂_t + r∂_r, with t := t_* + r as in Section 15.7, is future timelike for g on Ω_(1/2) ∩ {r ≥ R_V};
 
 (iii) dt^♭_* is past timelike for g on Ω°_(1/2), so t^♭_* is a time function of g there, and dt^♭_*(V) > 0 on
 Ω°_(1/2) ∩ {r ≥ R_V};
@@ -53172,7 +53504,10 @@ with ‖(γ̃, k̃)‖_(H^(k+k′_k)) ≤ s, finite for s ≤ s_k and tending to
 
     Ψ(U) := (χ_−(t^♭_*) h_(−S,−S⁰), 0, 0) + Φ(U).    (38.11)
 
-The first component is defined on Ω_* ∩ {t^♭_* ≤ T̂ + 2} ⊂ 𝒟_(−S,−S⁰), and extended by 0. For S, S⁰ ∈ 𝒮_1 small put
+The first component is defined on Ω_* ∩ {t^♭_* ≤ T̂ + 2} ⊂ 𝒟_(−S,−S⁰), and extended by 0; the inclusion
+holds for |S| + |S⁰| small, as t_IVP ≥ t_* ≥ t^♭_* ≥ 1 on Ω_* and t_IVP ≥ 1 + r/4 for r ≥ R_6 ((38.2)),
+while φ_(−S,−S⁰) moves t_IVP by at most C(|S| + |S⁰|)r, and not at all on {r ≤ 5R₁}
+(Lemma 38.2). For S, S⁰ ∈ 𝒮_1 small put
 
     ĝ_(S,S⁰) := φ_(−S,−S⁰)^*g_(b₀),     G_(S,S⁰) := ĝ_(S,S⁰) + h_(−S,−S⁰),
 
@@ -53671,8 +54006,9 @@ for σ ≠ 0, and the invertibility of P^C_b, with (H1)–(H4) and ½ + ϑ_ℋ <
 real part;
 
 (AP3) there is a neighbourhood ℬ(γ_(Υ,H)) of b₀ (depending on 𝗉) such that for every b ∈ ℬ(γ_(Υ,H)) and every σ with
-Im σ ≥ 0, (□^Υ_b)^(σ) is invertible, as a map 𝒳_σ → 𝒴_σ when σ ≠ 0, and as a map 𝒳_0 → 𝒴_0 for every s > 3/2 and every
-α with α + 2 ∈ (0, ι^Υ_(s1,2)) when σ = 0 (the spaces of Section 23.9); this is the conclusion of
+Im σ ≥ 0, (□^Υ_b)^(σ) is invertible, as a map 𝒳_σ → 𝒴_σ when σ ≠ 0, and as a map 𝒳_0 → 𝒴_0 for every s > ½ + ϑ_ℋ,
+ϑ_ℋ the horizon threshold of (□^Υ_b)^(·), and every α with α + 2 ∈ (0, ι^Υ_(s1,2)) when σ = 0 (the spaces of
+Section 23.9); this is the conclusion of
 Proposition 23.28;
 
 (AP4) Λ_tf(γ_Υ, e_Υ) < 1 ((23.17)), and for every b in a neighbourhood of b₀, (□^C_b)^(·) is tf-admissible
@@ -53941,7 +54277,8 @@ of these and of |x|²: each is a cut-off between an invariant closed set and the
 averaging is used; averaging separately could break the nesting.
 
 (C2) *Gauge 1-forms:* c_Υ, c_(Υ,H), c_C (Definition 21.28, Section 24.1). They are stationary, lie in |x|⁻¹C^∞ or
-are supported in {|x| < 5R₁}, and equal |x|⁻¹dt or |x|⁻¹(dt − v_C d|x|) for large |x|. The proofs use the forms
+are supported in {|x| < 5R₁}, and for large |x| equal |x|⁻¹dt or |x|⁻¹(dt − v_C d|x|) + a_C(|x|) d|x| with
+a_C ∈ |x|⁻³C^∞. The proofs use the forms
 c_Υ = ζ(|x|)|x|⁻¹dt, c_(Υ,H) = −½χ(|x|)d|x| (Section 23.14) and c_C of Section 24.2 (that of Proposition 24.10,
 whose coefficients are functions of r), which are O(4)-invariant; no averaging is needed.
 
@@ -54259,7 +54596,8 @@ Cauchy as ϱ → ∞, and (39.7) follows. (a): for two such data sets, |𝔔_X(1
 ∮_(S_ϱ) 𝔟_X(O*h, O*K) = ∮_(S_ϱ) 𝔟_(O·X)(h, K), and S_ϱ is invariant. ∎
 
 The normalisation is that of a linear flux. In ADM units (Newton's constant equal to one) the energy is 𝔔_(e₀)/16π and
-the momentum −𝔔_(e_l)/16π, as −2(K − (tr K)δ) is −2 times the momentum density, and similarly for the others. Only 𝔔
+the momentum 𝔔_(e_l)/16π, as ρ and J, with K as in (39.2), are 16π times the energy and momentum
+densities, and similarly for the others. Only 𝔔
 is used below.
 
 **Lemma 39.4** (Scaling.) For R > 0 and data (g, K) on Γ(R, 4R), define 𝒮_R(g, K) on Γ(1, 4) by
@@ -54375,7 +54713,8 @@ With ∂_iH = −2Hx̂_i/r and ∂_ix̂_j = (δ_ij − x̂_ix̂_j)/r,
     tr δK = (H/r)(4 − n)x̂_k + O(r⁻⁵) = O(r⁻⁵).
 
 For e_l, 𝔟 = −2(δK_lj x̂_j − x̂_l tr δK) dS = −2mr⁻³(2x̂_lx̂_k + δ_lk) dS + O(r⁻⁵) dS, whose integral tends to
-−2m(π² + 2π²)δ_lk. So a₁₁ = −6π²m; in ADM units the momentum per unit rapidity is the energy.
+−2m(π² + 2π²)δ_lk. So a₁₁ = −6π²m; in ADM units the momentum is −w times the energy to first order,
+the black hole moving with velocity −(tanh|w|)w/|w|.
 
 *c_J.* At A = 0, r_A = |x| + O(|A|²) and H_(m,A) = H + O(|A|²), as Π, F_A, tr A² and det A are even in A; and
 ℓ_A = (r²I − A²)⁻¹(rI + A)x · dx = x̂ · dx + r⁻²(Ax) · dx + O(|A|²) (Lemma 21.14 (a): 𝖬/Π = (r²I − A²)⁻¹). So
@@ -54388,7 +54727,8 @@ the derivative in the direction A = W_ab is δ𝔤 = H(k₀ ⊗ ξ_A + ξ_A ⊗ 
 For e_(a′b′) = (W′x, 0) with W′ := W_(a′b′), as (W′x) · x̂ = 0, 𝔟 = −2δK(W′x, x̂) dS =
 −4mr⁻⁵(Ax) · (W′x) dS + O(r⁻⁵) dS. On S_ϱ, (Ax) · (W′x) = ϱ²(Aω) · (W′ω) and dS = ϱ³dω, so the integral tends to
 −4m∫_(𝕊³) ωᵀAᵀW′ω dω = −2π²m tr(AᵀW′), using ∫ ω_iω_j = (π²/2)δ_ij. As tr(W_abᵀW_(a′b′)) = 2δ_aa′δ_bb′,
-c_J = −4π²m; in ADM units the angular momentum is (πm/4)A_ab, two thirds of the mass per unit spin.
+c_J = −4π²m; in ADM units the angular momentum 𝔔_(e_ab)/16π is −(πm/4)A_ab, two thirds of the mass per unit
+spin in size.
 
 So D𝔮(p_m) is as stated, with m in place of m₀: c_E = 6π², a₁₁ = a₂₂ = −6π²m, a₁₂ = 0 and c_J = −4π²m. Its determinant
 is c_E (a₁₁a₂₂ − a₁₂a₂₁)⁴ c_J⁶ = 6π²(6π²m)⁸(4π²m)⁶ ≠ 0. ∎
@@ -54403,7 +54743,7 @@ the block (∂𝔔_(e′_l)/∂w_k) zero to the accuracy of the quadrature. No p
 
 Proposition 39.7 is proved near Tangherlini only, which is the case the gluing needs; the global form of the equivalent
 of [CD03, Proposition F.1] for the Myers–Perry family is not used. In ADM units its values are: energy 3πm/8, momentum
-per unit rapidity equal to the energy, angular momentum πm/4 per unit spin, centre of mass shifted by the translation.
+−w times the energy, angular momentum πm/4 per unit spin in size, centre of mass at −c, to first order in (A, w, c).
 
 ### 39.4 The gluing
 
@@ -55898,7 +56238,7 @@ for g0 is the one displayed in Section 41.1. Finally ∂_θg1 = 0 on Ω_>, so w 
 
 **Lemma 41.3** (After the shell.) Let Ω′ be a domain of the form (2.8), with constants (T′, δ′_0) and
 the τ0 of Theorem 3.1, and let J ≥ 2 be an integer. Put K := J + 4 and N := K + 3, and let g_λ be the solution of
-Theorem 3.1 on Ω′ with these orders. There are C_J and λ_1 > 0, depending on Ω′ and J, such that for 0 < λ ≤ λ_1, on
+Theorem 3.1 on Ω′ with these orders. There are C_J and λ_J > 0, depending on Ω′ and J, such that for 0 < λ ≤ λ_J, on
 Ω′_+ = Ω′ ∩ {v ≥ v_end + 1}, g_λ is G-invariant and vacuum, and its Cartesian components satisfy
 
     |∂^j(g_λ − g^KS_(μ_end,0))| ≤ C_J λ     (j ≤ J),    (41.2)
@@ -55907,8 +56247,8 @@ with ∂^j any j derivatives in (τ, x), and g^KS_(μ_end,0) = η + (μ_end/r²)
 
 *Proof.* *The order.* Theorem 3.1 builds g_λ by Theorem 6.1 from the approximant of Theorem 4.11
 with N = K + 3 stages and the data of Theorem 7.1. By Remark 6.6 with its energy order k taken equal to
-K ≥ 6, whose inputs (E3) and (E4) hold at every order for this approximant and these data, there are M and λ_1 > 0
-such that 𝒩_K(τ) ≤ Mλ^K on [τ0, τ′_end] for 0 < λ ≤ λ_1, 𝒩_K being the quantity (6.7) at order k = K.
+K ≥ 6, whose inputs (E3) and (E4) hold at every order for this approximant and these data, there are M and λ_J > 0
+such that 𝒩_K(τ) ≤ Mλ^K on [τ0, τ′_end] for 0 < λ ≤ λ_J, 𝒩_K being the quantity (6.7) at order k = K.
 Since 𝒩_K contains ‖h‖ and λ^i‖∂^i∂h‖ for i ≤ K, the L²(Σ_τ) norms satisfy
 
     ‖h(τ)‖ ≤ Mλ^K,     ‖∂^i∂h(τ)‖ ≤ Mλ^(K−i)     (i ≤ K).
@@ -56123,7 +56463,7 @@ and the coefficient of dφ1 dφ2 in the quadratic form (1/4)(e^(2B)(σ1² + σ2�
 which vanishes at a point with c s ≠ 0 exactly when B = 0 there. Hence a metric (42.1) is of the
 form (2.1) in these coordinates if and only if B ≡ 0, and then it is spherically symmetric.
 
-*Proof.* Write S³ as SU(2) by (z1, z2) ↦ ((z1, −z̄2), (z2, z̄1)), the columns of the matrix. Right multiplication by
+*Proof.* Write S³ as SU(2) by (z1, z2) ↦ ((z1, −z̄2), (z2, z̄1)), the rows of the matrix. Right multiplication by
 diag(e^(it), e^(−it)) multiplies the first column by e^(it), so the diagonal action is a right action and its generator
 ∂_φ1 + ∂_φ2 is a left-invariant vector field. For the metric (1/4)(σ1² + σ2² + σ3²) the frame X1, X2, X3 dual to σ1, σ2,
 σ3 is orthogonal with |X_i| = 1/2; this metric is the round metric dϑ² + c² dφ1² + s² dφ2². The field ∂_φ1 + ∂_φ2
@@ -56171,7 +56511,7 @@ independent of λ. In the coordinates (t, x) := (τ, x), g0 = g^KS_(μ_end,0) of
 Theorem 3.1 is taken at order k ≥ d (Remark 6.6), with K ≥ d + 1, then g_λ − g0 is O(λ) in H^d of the
 slices Σ_τ ∩ {v > v_end}.
 
-(c) If T > r_q(μ_end) − a, a the inner radius of Ω (Section 2.3), then for every τ1 ∈ (v_end − a, τ_end] the whole
+(c) If T > r_q(v_end) − a, a the inner radius of Ω (Section 2.3), then for every τ1 ∈ (v_end − a, τ_end] the whole
 slice Σ_τ1 lies in {v > v_end}, and its inner sphere {r = a} lies inside the horizon {r = √μ_end} of g0.
 
 *Proof.* (a) is Lemma 41.2. Its proof uses three facts. W_TT is proportional to the envelope, which vanishes
@@ -56188,8 +56528,8 @@ dv = dτ + d|x|, g0 = η + μ_end|x|⁻²(dτ + d|x|)² there, which is g^KS_(μ
 g_λ − g0 − λ m1 = Σ_(j=2)^N λ^j m_j + w on Ω ∩ {v > v_end}, and the m_j are bounded with their first derivatives on the
 compact set Ω. The statement at order k is Remark 6.6 (d) with (a).
 
-(c) Write V = v_end + T and r_q(μ) := (√72 μ l5²)^(1/4). As μ(V) = μ_end,
-τ_end = max_(v ≤ V)(v − r_q(v)) ≥ V − r_q(μ_end) = v_end + T − r_q(μ_end) > v_end − a, so the interval (v_end − a, τ_end]
+(c) Write V = v_end + T. As μ = μ_end on v ≥ v_end, r_q(V) = r_q(v_end) = (√72 μ_end l5²)^(1/4), and
+τ_end = max_(v ≤ V)(v − r_q(v)) ≥ V − r_q(V) = v_end + T − r_q(v_end) > v_end − a, so the interval (v_end − a, τ_end]
 is nonempty. For τ1 in it, Σ_τ1 = {a ≤ |x| ≤ b(τ1)} (Section 2.3), and there v = τ1 + r ≥ τ1 + a > v_end. Finally
 a = q0 − δ0 < q0, the seed condition μ0 ≥ √72 l5² gives q0⁴ = √72 μ0 l5² ≤ μ0², that is q0 ≤ √μ0, and
 μ_end = μ0 + (2/9) A² ∫ env² ≥ μ0, so a < √μ_end. ∎
@@ -56240,8 +56580,8 @@ the size Ξ or the perturbation.
 
 #### 42.4.1 The class and its norm
 
-**Definition 42.3** (The norm.) Fix r_χ ≥ max(R₃, 4R_i) and χ_c ∈ C^∞(ℝ) with χ_c(r) = 0 for r ≤ r_χ
-and χ_c(r) = 1 for r ≥ 2r_χ. Let 𝒜_d be the set of compositions of at most d of the b-vector fields r∂_r and
+**Definition 42.3** (The norm.) Fix r_χ ≥ max(R₃, 4R_i, 1) and χ_c ∈ C^∞(ℝ) with χ_c(r) = 0 for
+r ≤ r_χ and χ_c(r) = 1 for r ≥ 2r_χ. Let 𝒜_d be the set of compositions of at most d of the b-vector fields r∂_r and
 Ω_ij := x^i∂_j − x^j∂_i, the empty composition included. For w on {r > r_χ} put
 
     ‖w‖²_(H^(d,ℓ)_b) := Σ_(A∈𝒜_d) ∫_(r_χ)^∞ ∫_(𝕊³) r^(2ℓ) |Aw|² dω dr/r.
@@ -56315,6 +56655,7 @@ on {r > r_χ} by (42.7), for d ≤ d_1 + 6. Take the coefficients zero, so ũ = 
 
     ‖r^(ℓ0) A h‖²_(L²({r>r_χ}, dr/r dω)) ≤ C² Ξ² 2π² ∫_(r_χ)^∞ r^(2(ℓ0−a)) dr/r = C² Ξ² 2π² r_χ^(2(ℓ0−a)) / (2(a − ℓ0)).
 
+As r_χ ≥ 1, the right side is at most C² Ξ² π²/(a − ℓ0).
 For κ the weight is ℓ0 + 1 and the order a + 1, with the same integral. On {r ≤ 2r_χ}, ‖(h, κ)‖_(H^(d_1)) ≤ C Ξ by
 (42.7). With C_β in place of Ξ the same argument gives every d, so (h, κ) ∈ ℋ^∞. ∎
 
@@ -57371,11 +57712,11 @@ dependence W for Tangherlini, bounded by S, by an ingoing null cone ℋ on which
 where nothing comes in after the shell (Section 44.1). (2) The tail at r^(−5/2) is computed (Section 44.2).
 (3) The stability theory holds in the half-integer class with the same index sets (Section 44.3). (4) The
 constants of the construction from past null infinity are polynomial in λ^(−1) at every order, which makes the data of
-g_λ on ℋ small at every weight that the estimate below uses (Sections Section 44.4 and Section 44.5). (5)
+g_λ on ℋ small at every weight that the estimate below uses (Section 44.4 and Section 44.5). (5)
 After its self-similar terms through r^(−4) are subtracted, g_λ continues to W by one weighted energy estimate at a
 weight a ∈ (ℓ0 − 1, 3), run on bounded domains of dependence, whose exponents follow from homogeneity under a dilation;
 the continuation is vacuum, unique in a class of weight below ½, and its data on S lie in the half-integer class with
-small norm (Sections Section 44.6, Section 44.7, Section 44.8 and Section 44.9).
+small norm (Section 44.6, Section 44.7, Section 44.8 and Section 44.9).
 The theorem is assembled in Section 44.10, where the development is placed, off its inner boundary, in the maximal
 globally hyperbolic development of the data (Lemma 44.51).
 
@@ -57548,8 +57889,8 @@ real zeros of that function. Evaluated numerically, ê_b(1/λ) ≠ 0 at λ = 2�
 3.4 × 10⁻⁸, falling faster than λ⁵ over [2⁻⁷, 2⁻⁵]), and its first zeros are at ω ≈ 3.331, 5.926, 8.399, 10.81,
 spaced about 2.5 apart, as for a zero set of a_1 that is infinite and accumulates only at λ = 0. It does
 not by itself determine the exceptional set of Proposition 44.3 (d), which also involves a_3. For the envelope
-sin⁴(π(v − ½)/3), which is C³ but not C^∞ at its ends, |ê(ω)| ω⁵ stays between 17 and 61 for ω = 10, …, 320, so a_1 is of
-order λ⁶ there rather than O(λ^∞). No proof uses these values.
+sin⁴(π(v − ½)/3), which is C³ but not C^∞ at its ends, |ê(ω)| ω⁵ lies between 17 and 61 at ω = 10, 20, 40, …, 320, so
+a_1 is of order λ⁶ there rather than O(λ^∞). No proof uses these values.
 
 ### 44.3 The stability theory in the half-integer class
 
@@ -57748,9 +58089,9 @@ factors u_J, all but one bounded crudely, the same count gives at most B_J + 1. 
 max(B_J + 1, J − 2), each derivative of S′ costing one more. The energy step of Lemma 10.3 is free of λ on
 the far region (its kernel is ‖∂g_λ‖_∞ ≤ C t_P^(−3/2), and ∂(λ[W_TT]) has λ-order 0), Lemma 9.3 (a) costs two
 orders in ∂_r beyond the energy, and each ℓ-derivative in the transport of Lemma 10.3 at most one. So
-B_(J+1) = 2 + max(B_J + 1, J − 2) = B_J + 3, and B_J = 3J − 9. The coefficient S_q of r^(−q) involves the G_k, k ≤ J,
-only; by the same count its λ-order is at most J − 3, and the integral over v costs nothing: G_(J+1) has λ-order
-(J + 1) − 4. ∎
+B_(J+1) = 2 + max(B_J + 1, J − 2): B_4 = 2 + max(0, 1) = 3, and for J ≥ 4, if B_J = 3J − 9, then B_J + 1 ≥ J − 2
+and B_(J+1) = B_J + 3; so B_J = 3J − 9 for J ≥ 4. The coefficient S_q of r^(−q) involves the G_k, k ≤ J, only; by
+the same count its λ-order is at most J − 3, and the integral over v costs nothing: G_(J+1) has λ-order (J + 1) − 4. ∎
 
 **Lemma 44.15** (the means at past null infinity). For every stage j ≥ 1 and J ≥ 4 there are smooth tensors
 M_(j,k)(v, x̂), k = 4, …, J, independent of λ and vanishing for v ≤ v_start, with m_j = Σ_(k=4)^J r^(−k/2) M_(j,k) +
@@ -59006,10 +59347,11 @@ the two equations, with g_(T̃) as principal part, −½ g_(T̃)^(ab)∂_a∂_b 
 (Q(g_(T̃))(∂g_(T̃), ∂g_(T̃)) − Q(g_T)(∂g_T, ∂g_T)) ((44.31)), linear in (ξ, ∂ξ), whose coefficients ∂∂H_T,
 ∂H_T, ∂H_(T̃) give the kernels of Corollary 44.41. ξ = 0 near ℋ ∩ W_T, where both equal g_λ. On Σ̃_T,
 ξ = h_(R,T̃)(T) − h_(R,T)(T): the second is the cap, and the first is bounded by Step 2 run for g_(T̃) on
-W_(T̃) ∩ {t̃ ≤ T}, whose data are tails: 𝔈[h_(R,T̃)](T) ≤ C(𝔈(T̃) + 𝔉_(k1)(T̃, T) + (∫_(−∞)^T κ_Σ)²) =: ϑ(T), with
+W_(T̃) ∩ {t̃ ≤ T}, whose data are tails: 𝔈[h_(R,T̃)](T) ≤ C(𝔈(T̃) + 𝔉_(k1)(T̃, T) + (∫_(−∞)^T κ_Σ)²), with
 𝔉(T̃, T) ≤ C(λ)|T|^(2a−7) (ℋ ∩ {t̃ ≤ T} lies in r ≥ |T| − C, Lemma 44.21 (iii)), the cap at most
-C(λ, J)|T̃|^(2a−6) and ∫_(−∞)^T κ_Σ ≤ C λ |T|^(a−3). So the energy of ξ on W_T, estimated on the domains D_*(σ)
-of Step 2 with V_* → ∞, is at most C ϑ(T) → 0 as T → −∞, uniformly in T̃ < T: (g_T) is a Cauchy family in the
+C(λ, J)|T̃|^(2a−6) ≤ C(λ, J)|T|^(2a−6) and ∫_(−∞)^T κ_Σ ≤ C λ |T|^(a−3); as |T| ≥ 1, it follows that
+𝔈[h_(R,T̃)](T) ≤ ϑ(T) := C(λ, J)|T|^(2a−6) for every T̃ < T. So the energy of ξ on W_T, estimated on the domains
+D_*(σ) of Step 2 with V_* → ∞, is at most C ϑ(T) → 0 as T → −∞, uniformly in T̃ < T: (g_T) is a Cauchy family in the
 energy of weight a on every W_(T″).
 
 *Convergence.* Let 𝔇 := W ∩ {T″ ≤ t̃ ≤ 0, r ≤ R′}, which is compact and connected and meets ℋ. By Step 4 and the
@@ -59024,7 +59366,11 @@ converges in C^(k_J−3)(𝔇), and so on every compact subset of W. Its limit g
 solves Ric^H(g^(J); g_b0) = 0, equals g_λ on ℋ with its derivatives of order at most k_J − 3, and, with
 h_R^(J) := g^(J) − g_b0 − Σ, has 𝔈_(k1) ≤ ε_B² and 𝔈_k ≤ C_k(λ, J) for k ≤ k_J by lower semicontinuity, satisfies
 (44.55) (the g_T satisfy it with constants independent of T, and its derivatives have order at most
-k1 − 2 ≤ k_J − 3), and has E_σ[Γ^α h_R^(J)] ≤ C ϑ(σ) → 0 as σ → −∞ for |α| ≤ k1. G-invariance passes to the limit.
+k1 − 2 ≤ k_J − 2: the bounds on derivatives of order at most k_J − 3 pass to the limit, the convergence being in
+C^(k_J−3), and those on derivatives of order k_J − 2, present only when k_J = k1, hold almost everywhere, as they
+bound the local Lipschitz constants of the derivatives of order k_J − 3 uniformly in T; the bounds with |β| = 0, the
+only ones that Lemma 44.46 uses, hold everywhere), and has E_σ[Γ^α h_R^(J)] ≤ C ϑ(σ) → 0 as
+σ → −∞ for |α| ≤ k1. G-invariance passes to the limit.
 
 *The limit does not depend on J.* For J′ ≥ J ≥ 2k1 + 7, g^(J′) = g^(J) by Lemma 44.47, which is in
 Section 44.9; its proof uses only the properties of g^(J) and g^(J′) just listed and
@@ -59170,7 +59516,10 @@ Ric^H(g^(J); g_b0) = 0, equal to g_λ on ℋ with its first derivatives, satisfy
 𝔈_(k1) ≤ ε_B², and with E_σ[Γ^α h_R^(J)] → 0 as σ → −∞ for |α| ≤ k1, h_R^(J) := g^(J) − g_b0 − Σ. Then
 g^(J′) = g^(J) for J′ ≥ J ≥ 2k1 + 7.
 
-*Proof.* Let a_0 ∈ (0, ½). g := g^(J) satisfies the hypotheses of Lemma 44.46 on g, as k_J − 3 ≥ 5.
+*Proof.* Let a_0 ∈ (0, ½). g := g^(J) satisfies the hypotheses of Lemma 44.46 on g, as k_J − 3 ≥ 5;
+when k_J = k1, the bounds of (44.55) on derivatives of order k_J − 2 hold only almost everywhere (Step 5
+of the proof of Theorem 44.44), but the proof of that lemma uses only the bounds with |β| = 0 of
+(44.55), which hold everywhere.
 g′ := g^(J′) is of class C⁵, as k_J′ − 3 ≥ 5, satisfies Ric^H(g′; g_b0) = 0, and equals g_λ on ℋ with its first
 derivatives. With h′ := g′ − g_b0 = Σ + h_R^(J′): |h′| ≤ C λ r⁻² + C_S ε_B r^(−1/2−a) ≤ 1/50 as in Step 1 of the proof
 of Theorem 44.44; the energies of weight a_0 of the Γ^α h_R^(J′), |α| ≤ 3, are bounded uniformly in σ and
@@ -60408,8 +60757,11 @@ Step 5 (the data). On Σ_0 ∩ {r ≤ R_H} the solution is smooth on a compact s
 C_0 = Σ_0 ∩ {r ≥ R_H} (u_0 ≤ u_(τ_1)): the rotations act within the mode, so it suffices to take X = T^a. Each T^aΦ
 solves the master equation (T = (𝒱∂_𝒱 − 𝒰∂_𝒰)/r_h is Killing), with data on {𝒱 = 0} and on {𝒰 = 𝒰_1} that are bounded
 (on 𝒰 = 𝒰_1 they are the T^aΦ found below, bounded along the cone). On the strip u_0 ≤ u ≤ u_(τ_1),
-∫∫|𝔠| d𝒰 d𝒱 = (1/4)∫∫V du dv = (1/2)(u_(τ_1) − u_0)∫_(r_h)^∞ (V/f)dr < ∞, so the Picard bound of Step 2 gives
-sup|T^aΦ| < ∞ on the strip. Along u = u_0, integrating 4∂_u∂_vΦ = −VΦ in u,
+∫∫|𝔠| d𝒰 d𝒱 = (1/4)∫∫V du dv = (1/2)(u_(τ_1) − u_0)∫_(r_h)^∞ (V/f)dr < ∞. The bound of Step 2 grows with 𝒱 and
+does not apply on the strip; there the Picard iteration, with the data of T^aΦ on both null lines, has n-th
+increment at most C(∫∫|𝔠| d𝒰 d𝒱)^n/n!, C fixed by the supremum of the data (the iterated integrals run
+over chains ordered in both 𝒰 and 𝒱), and its limit is T^aΦ by the uniqueness argument of Step 2 on each
+rectangle; so sup|T^aΦ| < ∞ on the strip. Along u = u_0, integrating 4∂_u∂_vΦ = −VΦ in u,
 
     ∂_vT^aΦ(u_0, v) = ∂_vT^aΦ(u_(τ_1), v) + (1/4)∫_(u_0)^(u_(τ_1)) VT^aΦ du′;
 
@@ -60597,7 +60949,7 @@ is its average over SO(4); d, δ, □ and Υ̇⁰ commute with this average, the
 
 *The 1-form W* and the horizon functional.* Let
 
-    W* := r⁻²dv − dr/(r(r + r_h)) = r⁻²dt + r_hr⁻³f⁻¹dr
+    W* := r⁻²dv − dr/(r(r + r_h)) = r⁻²dt_s + r_hr⁻³f⁻¹dr
 
 ((23.21)): smooth on {r > 0} in the ingoing chart, W* ∈ 𝒜², δW* = 0, dW* = 2r⁻³dv ∧ dr and □W* = 0
 (Section 23.10). For a 1-form J defined near the horizon sphere put
@@ -60639,11 +60991,11 @@ gives (δF)_v = r⁻³(∂_vq + f∂_rq), (δF)_r = −r⁻³∂_rq, and no angu
 function of (v, r), □_0φ = −r⁻³(∂_v(r³∂_rφ) + ∂_r(r³(∂_vφ + f∂_rφ))). For Q, δY + (dY)_(vr) = φ + qr⁻³ is constant on
 the sphere, so Q[Y] = r_h³ · 2π²(φ + qr_h⁻³).
 
-By Proposition 23.27 (iii) the stationary solutions on {r > r_h} are A dt + B dr with A = a_0 + a_2r⁻² and
-B = b_3r⁻³f⁻¹ + b_1rf⁻¹. Boundedness forces b_1 = 0. In the ingoing chart, dt = dv − f⁻¹dr, so the form is
+By Proposition 23.27 (iii) the stationary solutions on {r > r_h} are A dt_s + B dr with A = a_0 + a_2r⁻² and
+B = b_3r⁻³f⁻¹ + b_1rf⁻¹. Boundedness forces b_1 = 0. In the ingoing chart, dt_s = dv − f⁻¹dr, so the form is
 A dv + (B − Af⁻¹)dr, and B − Af⁻¹ = (b_3r⁻³ − a_0 − a_2r⁻²)f⁻¹ extends smoothly across r = r_h, where f has a simple
 zero, if and only if b_3 = r_h³(a_0 + a_2r_h⁻²). This leaves a two-dimensional space: a_0 = 0, a_2 = 1 gives W*, and
-a_0 = 1, a_2 = 0 gives dt + r_h³r⁻³f⁻¹dr, which equals m₀W* − (∂_v)^♭ as (∂_v)^♭ = (∂_t)^♭ = −f dt = −dt + m₀r⁻²dt.
+a_0 = 1, a_2 = 0 gives dt_s + r_h³r⁻³f⁻¹dr, which equals m₀W* − (∂_v)^♭ as (∂_v)^♭ = −f dt_s = −dt_s + m₀r⁻²dt_s.
 A solution decays only if a_0 = 0. For W*, a = r⁻² and b = −1/(r(r + r_h)), so a + fb = r⁻² − (r − r_h)r⁻³ =
 r_hr⁻³, φ = 0 and q = r³ · 2r⁻³ = 2. For (∂_v)^♭, a = −f and b = 1, so a + fb = 0, φ = 0 and q = r³f′ = 2m₀. So dψ
 has (φ, q) = (0, 0). Its components are m₀r⁻² + f = 1 and −m₀/(r(r + r_h)) − 1 = F′, so dψ = d(v + F); and
@@ -62054,8 +62406,8 @@ bounded on {r ≥ r_♭}. Fix T_2 so large that {T ≥ T_2} ⊂ {t^♭_* ≥ T̂
 
 Then:
 
-(a) u_ex is smooth on {r ≥ r_♭}, spherically symmetric, and vanishes on {T < T_2}. At m₀ = 0 it is a dt, with
-a(T, r) := χ_on(T)r⁻² + 𝔞(T, r) = ∫χ_on′(s)a_0(t − s, r) ds: the flat field of a charge switched on along χ_on.
+(a) u_ex is smooth on {r ≥ r_♭}, spherically symmetric, and vanishes on {T < T_2}. At m₀ = 0, with 𝔥 := −2r, it is a
+dt, with a(T, r) := χ_on(T)r⁻² + 𝔞(T, r) = ∫χ_on′(s)a_0(t − s, r) ds: the flat field of a charge switched on along χ_on.
 
 (b) f_ex has ℐ⁺-order 4, ι⁺-order 6 and K⁺-order 3, with b-regularity, and vanishes on {t^♭_* < T̂}. So it lies in the
 space of (47.6), the condition on the charge aside, for every α_K < 3, γ_+ < 3 and w_I < 4, and in
@@ -62499,8 +62851,9 @@ c functions of r, P̂(0)ω = E_vS dv + E_rS dr + E_θ dS with
 and δω = −r⁻³[(r³a)′ + (r³fb)′ − k_l²rc]S. On ω = ϖY, Y ∈ 𝒱_l, ϖ a function of r and Λ_l := (l + 1)²,
 P̂(0)ω = −r⁻²[r(rfϖ′)′ − Λ_lϖ]Y. The types do not couple.
 
-(b) (*The roots.*) In the Cartesian frame the indicial roots of the scalar type of degree l are
-{−l − 1, −l, 1 − l, l + 1, l + 2, l + 3}, and those of the vector type of degree l are {−l, l + 2}.
+(b) (*The roots.*) In the Cartesian frame the indicial roots of the scalar type of degree l ≥ 1 are
+{−l − 1, −l, 1 − l, l + 1, l + 2, l + 3}, those of degree 0 are {−1, 0, 2, 3}, and those of the vector type of
+degree l are {−l, l + 2}.
 
 (c) (*The gap.*) Let Π_∂ be the action of Π on C^∞(𝕊³; ℂ⁵), and spec^Π_b := {ι : ker I(ι) ∩ ran Π_∂ ≠ 0}. Then
 spec^Π_b ⊂ (−∞, −1] ∪ [3, ∞), so (−1, 3) is an indicial gap of the restricted operator, for both projections and
@@ -63756,8 +64109,8 @@ Proposition 48.21 and Corollary 48.22 (b) prove. No proof uses these values.
 
 At b_0 we take the 1-forms c_Υ, c_(Υ,H) and c_C that enter L_(b_0) to be combinations of dt and dr with coefficients
 depending on r alone. This is a choice: Definition 21.28 fixes c_Υ and c_C only for large r, as r⁻¹dt and
-r⁻¹(dt − v_C dr), and c_(Υ,H) only through its support; the choices c_(Υ,H) = −½χ(r)dr of Section 23.9 and c_C of
-Section 24.2, built from (24.15), are of this form.
+r⁻¹(dt − v_C dr) + a_C(r) dr, and c_(Υ,H) only through its support; the choices c_(Υ,H) = −½χ(r)dr of
+Section 23.9 and c_C of Section 24.2, built from (24.15), are of this form.
 
 **Lemma 48.24** (The scalar spectral family.) Let □ = δd = −∇^μ∇_μ act on functions on g_(b_0) (the
 operator □_0 of Chapter 23), and let □̂(σ) := e^(iσt_*)□e^(−iσt_*) be its spectral family, acting on stationary
@@ -64428,8 +64781,10 @@ for h < h_1 := min(h_c, (4C)^(−1/M), (4CC_K)⁻¹).
 
 (c) In the proof of Theorem 12.2 (3) (Section 12.8.4), let C be the largest of the constants of the display
 (12.53) before absorption in the proof of Proposition 12.49, in its parts (a)–(c) (with δ = 0 in (b) and
-(c)), h_c the least of their thresholds, C_K the constant of the absorption step (12.54) there, h_1 as in
-(b), and C_0 := h_1⁻¹(1 − ν′²)^(−1/2), where ν′ ∈ (0, 1) is the constant of Theorem 12.2 (2) used in
+(c), and in (b) with ν := max(ν_1, 2ν′), ν_1 being that of its part (a)), for z_0 = 1 and z_0 = −1 and the orders
+of Section 12.8.4, so that they cover every z there, with one M that the absorption step (12.54) allows
+for all these orders, h_c the least of their thresholds, C_K the largest of the constants of that step, h_1 as in
+(b), and C_0 := h_1⁻¹(1 − ν′²)^(−1/2), where ν′ ∈ (0, √3/2] is the constant of Theorem 12.2 (2) used in
 Section 12.8.4. Then for Im σ ≥ 0 and |σ| ≥ C_0, with h = h(σ) and z = hσ as in Section 12.8.4, ‖·‖_𝐨 and ‖·‖_(𝐨′)
 the semiclassical norms at that h, and δ ∈ [0, 1] the loss of (12.52) at z,
 
@@ -65289,7 +65644,7 @@ for ∂^j_σ.
 (d) Corollary 25.13: its loss is at least ℓ_tf := max(⌈sup 𝗋 − 𝗋_out⌉, ⌈(s − 1)_+⌉) + max(⌈𝗋_out − inf 𝗋⌉,
 ⌈(−s)_+⌉), for the orders (s, 𝗋) of its proof at each ϵ it takes, with 𝗋_out = β_sctf − 2 − ϵ/2; and ℓ_tf ≥ 1.
 
-(e) Theorem 26.27 (2), at a spectral parameter ϰ with Re ϰ < ℓ_I: with δ_ι > 0 the small number δ of Step 5 of
+(e) Theorem 26.27 (2), at a spectral parameter ϰ with Re ϰ < ℓ_I: with δ_ι ∈ (0, ½) the small number δ of Step 5 of
 its proof,
 
     d_ι(ϰ) = 6 + ⌈max(0, Re ϰ − 2 + δ_ι)⌉ + ⌈max(0, Re ϰ − 3/2) + δ_ι⌉ + 2⌈ℓ_I − Re ϰ⌉.    (49.5)
@@ -66023,9 +66378,9 @@ The first group vanishes as one of a_1, a_2, and then also its V_α, is scalar. 
 symbol of i[Op(a_1), Op(a_2)] in the chart α, which is H_(a_1)a_2 by (S5) (entrywise when one symbol is a matrix). So
 t_α has terms of grade at least 2 only: μ := 𝗆_1 + 𝗆_2 − 2, B_G := 2T + 2. Counts for the products: R = 5T + 2,
 B = 4T + 8, J_R = 6T + 3, 2K ≤ 6T + 4, J_C = 7T + 3; remainders at most 23T + 25, 10T + 12, 16T + 12, 31T + 25; main
-K(T, 2T + 2) + (J_C − 1) + 2(J_R − 1) ≤ (15T + 26) + (7T + 2) + (12T + 4) = 34T + 32 [3,431]. For Op(H_(a_1)a_2):
+K(T, 2T + 2) + (J_C − 1) + 2(J_R − 1) ≤ (15T + 26) + (7T + 2) + (12T + 4) = 34T + 32 [3,432]. For Op(H_(a_1)a_2):
 R = 5T + 3, B = 4T + 8, J_R = 7T + 5, counts at most 27T + 33, 11T + 15, 18T + 17 and 29T + 35, each including the
-derivative taken by H. So (d) holds with 34T + 32 [3,431] ≤ M + 1 derivatives.
+derivative taken by H. So (d) holds with 34T + 32 [3,432] ≤ M + 1 derivatives.
 
 *(e).* Write B_i = Op(b_i) + R_i with supp b_i ⊂ K_i and R_i ∈ Ψ̃^(−∞) (Section 14.9.2), and expand the expression
 into products. A product containing R_1 or R_2 is a product of at most six operators, R_i of every order and the others
@@ -66036,7 +66391,7 @@ the chart α, and one of a term of s^α(b_2), which vanishes outside K_2, both a
 t_α = 0. So the operator is E of (49.18), bounded from H^𝗍 to H^(T+N) ⊂ H^(𝗍+N): it has order −N. The counts
 are largest for r = 6 and S = 2T: R = 8T [800], B = 7T + 6 [706], J_R = 9T + 1 [901], 2K ≤ 9T + 2 [902],
 J_C = 14T + 1 [1,401]. By (49.19): 2J_R + B + 𝔢(10T + 7) = 35T + 16 [3,516]; 16T + 8 [1,608]; 25T + 6
-[2,506]; (J_C + B) + 4(J_C − 1) + 2(J_R − 1) = 95T + 7 [9,507]; J_C + B + 𝔢(19T + 7) + 2(J_R − 1) ≤ 58T + 16 [5,815].
+[2,506]; (J_C + B) + 4(J_C − 1) + 2(J_R − 1) = 95T + 7 [9,507]; J_C + B + 𝔢(19T + 7) + 2(J_R − 1) ≤ 58T + 16 [5,816].
 So (e) holds with 95T + 7 [9,507] derivatives. No auxiliary symbol y and no commutator expansion is needed: the
 operators B_1, B_2 enter only the constants, through their symbols and the sets K_1, K_2.
 
@@ -66093,8 +66448,10 @@ G_(i+1)E_A(I − G_(i+2)), at most four factors, N ≤ s⁺ + N + |m| + 1, at �
 (D5) Theorem 14.50 at (m, 𝗌, N), with Proposition 14.49, Lemma 14.45, Lemma 14.46, Lemma 14.43:
 τ := max(1, s⁺ + N), 𝗌_j ∈ [s⁻ − τ, s⁺], σ_* := max(|s⁻ − τ|, |s⁺|), K′ := ⌈σ_*⌉ + m + 2. Symbols ǎ (order
 𝗌_j − (m − 1)/2), b_ε, e_ε (𝗌_j + δ), b_ε², H_ℓ(ǎ²), φ_0b_ε²φ_0 (2𝗌_j + 2δ), ℓ_f (m), z_ε, λ_+, λ_+z_ε, τ_t,
-localisers, and in the parametrix step q = χ̃ab⁻¹ (−𝗌_j): orders in [−2σ_* − m − 1, 2σ_* + m + 1]. Sobolev orders
-𝗌_j − κ, 𝗌_j − ½ + δ_0, 𝗌_j − m + 1, ±(m − 1)/2, −N, −N − m, −δ, K′, and those of the parametrix iteration from 𝗌_j
+localisers, in the second form of Proposition 14.49 υ (−1 + δ), q_ε = ǎ²υ (2𝗌_j − m + δ) and q_εℓ (2𝗌_j + δ),
+and in the parametrix step q = χ̃ab⁻¹ (−𝗌_j): orders in [−2σ_* − m − 1, 2σ_* + m + 1]. Sobolev orders
+𝗌_j − κ, 𝗌_j − ½ + δ_0, 𝗌_j − 1 + δ, 𝗌_j − m + 1, ±(m − 1)/2, −N, −N − m, −δ, K′, and those of the parametrix
+iteration from 𝗌_j
 down to −N − σ_* − 1: all in [−σ_* − N − m − 2, K′]. (e): Φ_0L(I − Φ), Φ_0T_t(I − Φ), Φ_0T_tL(I − Φ) and those of the
 parametrix step, at most four factors, N ≤ s⁺ + N + σ_* + m + 2. (f): the expressions (F1)–(F4) of Lemma 49.23,
 at most five factors. With (D4) at (m, 𝗌, N) and (D3) (a) at (−N, m, N). Condition 2σ_* + m + 1 ≤ 100,
@@ -66113,7 +66470,8 @@ these results depends on k, on the auxiliary operators, on the cut-offs or on th
 *Proof.* The lists are read from the proofs cited: for (D4) the steps *One step*, *Localisation* and *Iteration* of
 Theorem 14.44 with 𝗋 = 0, 𝗋′ = 𝗌 − j/2, δ = ½; for (D5) the steps 0–3 of Lemma 14.45, the iteration of
 Lemma 14.46 over 𝗌_j = 𝗌 − τ + jκ with its parametrix step (q := χ̃ab⁻¹, B_0^((j)) of order 𝗌_j + δ in place
-of L), the commutant, commutator and positivity paragraphs of Proposition 14.49, and *The index* of
+of L), the commutant, commutator and positivity paragraphs of Proposition 14.49, with its paragraph on the
+second form, and *The index* of
 Theorem 14.50, whose τ is max(1, s⁺ + N); for (D6)–(D11) the first sentences of their proofs, which take maxima.
 The ranges follow from the orders listed, as 𝗌_j and 𝗌 − j/2 have values in [s⁻ − τ, s⁺], resp.
 [s⁻ − s⁺ − N − 1, s⁺]. In (D2) the case (e) applies by Section 14.9.2 (proof of Proposition 49.21). ∎
@@ -66212,7 +66570,8 @@ index is the larger of 𝔐(100) plus its increment and the indices of the sites
 Proposition 49.21 (index M + 2 = 𝔐(100) for Proposition 14.41, d_0 = 𝔐(100) for Lemma 14.31) at orders that
 satisfy (B1)–(B5). The increments, site by site: (D1)–(D4), (D6), (D8)–(D11) have increment 0 (they take maxima);
 (D5) has 2 (Theorem 14.50, *The index*: the flow box of Lemma 14.48 has d_0 − 1 derivatives, the commutant
-symbols d_0 − 2, so d_0 − 2 ≥ M′ + 2, that is d_0 ≥ 𝔐(100) + 2); (D7) has 0 beyond (D5); (R) has 1; (Γ) has 4; (Sl),
+symbols, and under the second form of its (B) the symbol g̃ of Proposition 14.49, d_0 − 2, so d_0 − 2 ≥ M′ + 2,
+that is d_0 ≥ 𝔐(100) + 2); (D7) has 0 beyond (D5); (R) has 1; (Γ) has 4; (Sl),
 through Proposition 17.12, has 2; (Tm), (St) and Proposition 17.25 (b) have 2 (d_0 ≥ d_1 + 2, d_1 = 𝔐(100) being the
 index of (D8)); (G), (I), (B), (Sv), (W), (Sb), (K), (E), (T), (U), (F) have 0. Increments do not add along a chain:
 (D5), (R), (Γ) and (Sl) raise the regularity required of the symbols they quantize, and (Tm), (St) the regularity of the
@@ -67471,10 +67830,10 @@ with ℓ_scf := 3/2 − ε, as Lemma 49.45 takes it: in Step 3.2 of the proof of
 of the proof of Lemma 32.27, at level 1 of the proof of Proposition 33.16, and at levels 2 and 3 there and in
 Proposition 33.29 and Proposition 35.23, whose forcings keep the scf-order 5/2 − ε of Step 0
 (Lemma 33.12), which allows ℓ_scf := 3/2 − ε there. In each of them ε is a loss that the proof takes small, and
-the bounds on it there give ε < ¼: ε < ½ε_g < ¼ in Lemma 32.27, 2ε < ε_+ − η_2 in Section 33.5, and
-5ε ≤ 5ε_1 < ε_+ in Section 35.1, with ε_+ < δ_♯ < ¼ ((32.27)). So β_sctf = 3/2 − ε ∈ (1, 3/2) at every
-application; and an application at another sctf-weight in [1, 3/2), such as the weight 3/2 − 2ε of the level-3
-solution, has ℓ = 1 as well, by the first part of the proof. ∎
+the bounds on it there give ε < ¼: ε < ½ε_Υ < ¼ in Proposition 31.27, ε < ½ε_g < ¼ in Lemma 32.27,
+2ε < ε_+ − η_2 in Section 33.5, and 5ε ≤ 5ε_1 < ε_+ in Section 35.1, with ε_+ < δ_♯ < ¼ ((32.27)).
+So β_sctf = 3/2 − ε ∈ (1, 3/2) at every application; and an application at another sctf-weight in [1, 3/2), such as
+the weight 3/2 − 2ε of the level-3 solution, has ℓ = 1 as well, by the first part of the proof. ∎
 
 #### 49.10.3 The order of the background terms
 
@@ -68712,7 +69071,9 @@ and at every b with A = 0, and c_(m,OAOᵀ)(OȦOᵀ) = c_(m,A)(Ȧ) for O ∈ SO(
 rotating b. With the memberships of ω̇_b(0, ·) and ġ^Υ_b(0, ·) read relative to the order 1, index sets that omit 𝔡₀
 serve whatever c_b is (Theorem 49.96).
 
-*Proof.* (b) The translations, boosts and their towers are odd, the rotations, ω̇_b, the time translation and its tower,
+*Proof.* Below, N(A, ·) and Aω̇ refer to the operator A of Lemma 49.87, ad_A to the matrix A of b = (m, A),
+and m in (b) to a leading order. (b) The translations, boosts and their towers are odd, the rotations, ω̇_b, the
+time translation and its tower,
 and ġ^Υ_b even (Lemma 30.2 (P3); ω̄_s1 and ω̆̄¹_s1 are odd, V, ω_s0 and W̄ even, ∂_bg_b is even as φ fixes
 every g_b); each class construction has the parity of its type. By Lemma 49.87 with ½(1 ± φ), an odd construction
 meets only roots of odd types, so not 2 + 𝔡₀ (type s0, Lemma 49.71 (b)); its exponents congruent to 𝔡₀ do not
@@ -68971,7 +69332,7 @@ there by the bounds of Lemma 49.72 (b) gives in every row a number above 4.2406�
 of the second table, where y lies in (0.1313982198300303806313, 0.1313982198300303806333) and n⁺ = 394194, which
 gives μ♭_Z with the bounds stated. As μ♭_Z < μ♭, the least excess of Λ over the windows is μ♭_Z, which gives both
 equivalences. *N_Λ.* Each β ∈ ℬ♭ (the 26 rational β < 3, λ_♯ + 1 + 𝔡₀, λ_♯ + 1 + 2𝔡₀, λ_♯ + 1 + δ′₁, λ_♯ + 1 + δ₂
-and 3) contributes ⌊(3 − β)/𝔡₁⌋ + 1 points, as no point lies in [3, 3 + ε_+); the sets of the first 28 and of β = 3
+and 3) contributes ⌊(3 − β)/𝔡₁⌋ + 1 points, as no point lies in (3, 3 + ε_+); the sets of the first 28 and of β = 3
 are pairwise disjoint by Lemma 49.72 (c); the sums without and with λ_♯ + 1 + δ′₁ and λ_♯ + 1 + δ₂ give
 56,436,656 and 59,377,257. Each ι ∈ Z₃ contributes the n⁺ + 1 points ι + q𝔡₁, 0 ≤ q ≤ n⁺, as ε_+ < μ♭_Z; the sum of the
 n⁺ + 1 over Z₃ is 3,623,813,354, and over its 1360 non-real elements 1,227,124,256, whose points are not real and
@@ -70620,7 +70981,7 @@ which exceeds d_1 + 14; so the orders K that Theorem 44.1 admits are the integer
 (ℓ0 − 1, 3) ⊂ (2, 3), k1 + 4 + (4k1 + 35)(k1 + 2)/3 < K*(a, M, k1) < k1 + 4 + (4k1 + 35)(k1 + 3).
 
 (d) At the computational point, with the choices of Definition 49.60 and Definition 49.115, J ≤ 8; so L_P ≤ 39 in the
-class of (38.15) and L_P ≤ 44 in the class ℰ_0^½. With D_NM of Theorem 49.67,
+class of (38.15) and L_P ≤ 44 in the class ℰ_0^½. In the first class, with D_NM of Theorem 49.67,
 
     K ≤ 22D_NM + 345
       = 3,136,219,596,789,292,205,972,468,737,074,811,160,325 < 3.13622·10³⁹,
@@ -71271,7 +71632,7 @@ the roots of P_l with l ≤ 142 lie in |ι − 1| < 2 (Lemma 49.137 (a), Lemma 4
 above 51, or ι_P(l, h) or its conjugate, and Re ι_P ∈ [3, 3 + ε_Υ) would put h in 𝖩 (the case n = 3 of
 Definition 49.133 (c)). For the lower bound: ι₁ > 2 + 7·10⁻⁵; the roots of P_1 other than 2 exceed 2 + 3e;
 ι₂(h) − 2 > (40/13)h(1 − 5·10⁴h); the roots of P_l, 3 ≤ l ≤ 122, exceed 2 + 3.1h; for l ≥ 123,
-ι_B > min(2 + x/2, 2 + x − 1/100) ≥ 2 + 7687h, and the other two roots of real part greater than 19/10 have real part
+ι_B > max(2 + x/2, 2 + x − 1/100) ≥ 2 + 7687h, and the other two roots of real part greater than 19/10 have real part
 above 2.1; ι_v(l, h) > 3; and the roots with hκ > 70 have real part at least 3 + ε_Υ (Lemma 49.137, Lemma 49.138,
 Lemma 49.139, (R_h)). The least of these bounds is that of ι₂(h), and (40/13)h(1 − 5·10⁴h) increases on (0, 10⁻⁶]
 and exceeds 1.4646·10⁻¹⁰ at h_m. The non-real roots: those of C, of p_(v) and of the P_l with l ≤ 122 concerned are
@@ -72563,7 +72924,7 @@ Proposition 50.6 (d)), so Ω₂ ⊂ Q_(a′); on Ω₂, u > u0, as 𝒞_out ∩ 
 and positive on future causal vectors at the points of Ω₂ (proof of Lemma 50.8). So S is acausal, and the
 argument of that proof, with Lemma 50.8 (d) and (e) in place of Lemma 2.6 (e), gives Ω₂ ⊂ D. ∎
 
-**Theorem 50.18** (The approximant to every order, two phases.) For every N ≥ 1 and every smooth
+**Theorem 50.18** (The approximant to every order, two phases.) For every N ≥ 2 and every smooth
 choice of stage data there are two-phase profiles g1, …, g_N, independent of λ, such that g_app = g0 + λ [g1] +
 Σ_(j=2)^N λ^j [g_j] is a two-phase approximant with N stages of order K = N − 1 at every regularity k
 (Definition 50.12), with
@@ -72580,7 +72941,8 @@ profile bounded uniformly in λ. Rewriting with the fixed phases v and u, the Ta
 λ^(j−2) φ_j^𝔨, about θ_𝔨 + φ_1^𝔨, as in the proof of Theorem 4.11, gives profiles g_j(X, θ1, θ2) with the stated
 g1 and a remainder that changes Ric^H by O(λ^(N−1)) in |·|_k. (E1₂) holds because W_𝔨(ℓ_𝔨, ·) = 0 and ⟨g1⟩ = m1. (E2₂)
 holds by the two-phase form of Lemma 4.2 (b) with Φ_𝔨 = φ_1^𝔨 + λΦ_𝔨: the coefficient of λ⁰ of
-R[G(·, · + Φ)] is R^(0) of g_app, and it equals ℛ^(0)(X, θ1 + φ_1^in, θ2 + φ_1^out) = 0, since ℛ^(−1) = 0. (E3) holds
+R[G(·, · + Φ)] is R^(0) of g_app, the remainder changing Ric^H by O(λ^(N−1)) ⊂ O(λ) as N ≥ 2, and it
+equals ℛ^(0)(X, θ1 + φ_1^in, θ2 + φ_1^out) = 0, since ℛ^(−1) = 0. (E3) holds
 with K = N − 1. ∎
 
 Theorem 4.11 is the case W_out = 0.
@@ -73161,7 +73523,9 @@ M[S](g_λ) = μ(S) + λ DM[m1] + O(λ²) + O(|w| + |∂w|). By naturality DM[J* 
 proof of Proposition 3.5; so DM[m1] = −DM[m1] = 0 by Lemma 50.28 (d), and the remainder is at most
 C λ^(K−4) ≤ C λ². Elsewhere θ^± have no oscillation at order λ⁰ ((ii) of the proof of Proposition 50.27) and
 the area none, tr_S W_𝔨 being zero, so M[S](g_app) − μ(S) = O(λ), and the remainder is at most C λ^(K−4). For λ beyond
-the λ* of Lemma 8.3 the bounds hold with a larger C, as in the proof of Proposition 3.5. ∎
+the λ* of Lemma 8.3 the bounds hold with a larger C, as in the proof of Proposition 3.5, with
+Lemma 50.8 (e) in place of Lemma 2.7 and of ε1 < 3/5: Σ_τ, and so each sphere in it, is spacelike
+for every symmetric g with |g − g0| ≤ ε1 on Ω₂, g_λ among them. ∎
 
 ### 50.8 Proof of the theorem
 
@@ -73462,7 +73826,7 @@ dů_A ≠ 0 on Ω. Replacing ů_A by −ů_A where needed (which changes nothing
 is future directed: it is null and nonzero, hence never tangent to the spacelike Σ_τ, so its time orientation is
 constant on the connected Ω. For a closed
 set S ⊂ Σ_τ0 and a vector field P on Ω transverse to the slices, the *tube* of S is the union of the integral curves
-of P in Ω through the points of S. Fix δ > 0, closed G-invariant sets S_A ⊂ Σ_τ0 containing supp q̊_A ∩ Σ_τ0 whose
+of P in Ω through the points of S. Fix δ > 0, closed G-invariant sets 𝖲_A ⊂ Σ_τ0 containing supp q̊_A ∩ Σ_τ0 whose
 tubes 𝒯̊_A for P̊_A lie at distance at least 2δ from the axes, and G-invariant cut-offs ζ_A ∈ C^∞, equal to 1 on a
 neighbourhood of 𝒯̊_A and to 0 within distance δ of the axes. Put S̊_A := P̊_A(□_g̊ ů_A), a fixed smooth function on Ω.
 
@@ -74095,16 +74459,17 @@ u on [a, b] and to u′ on [b, c] lies in 𝒳^σ([a, c]): its distributional de
 ones, since those of order j − 1 are continuous at b. *Extension beyond b.* For an integer N ≥ 1 let c_1, …, c_N solve
 Σ_l c_l (−1/l)^i = 1, 0 ≤ i ≤ N − 1, a Vandermonde system with the distinct nodes −1/l, and for b − a ≥ m > 0 and t ∈
 (b, b + m] put (E_b u)(t) := Σ_l c_l u(b − (t − b)/l), and E_b u := u on [a, b]. Each term takes the values of u on [b −
-m, b]; its j-th derivative is l^(−j) (∂_t^j u)(b − (t − b)/l); so for N = σ + 1, E_b maps 𝒳^σ([a, b]) into 𝒳^σ([a, b +
-m]) with ⟦E_b u⟧_(σ,[a,b+m]) ≤ C_E ⟦u⟧_(σ,[a,b]), C_E := Σ_l |c_l|, the derivatives of order at most σ − 1 matching at
-b, and, the substitution t ↦ b − (t − b)/l multiplying L² norms by l^(1/2), ‖E_b u‖_(H^σ([b,b+m])) ≤ C_E′
-‖u‖_(H^σ([b−m,b])) and ‖E_b u‖_(L²([b,b+m]×R^d)) ≤ C_E′ ‖u‖_(L²([b−m,b]×R^d)), C_E′ := Σ_l |c_l| l^(1/2).
+m, b]; its j-th derivative is (−1/l)^j (∂_t^j u)(b − (t − b)/l); so for N = σ + 1, E_b maps 𝒳^σ([a, b]) into 𝒳^σ([a, b +
+m]) with ⟦E_b u⟧_(σ,[a,b+m]) ≤ C_X ⟦u⟧_(σ,[a,b]), C_X := Σ_l |c_l|, the derivatives of order at most σ − 1 matching at
+b, and, the substitution t ↦ b − (t − b)/l multiplying L² norms by l^(1/2), ‖E_b u‖_(H^σ([b,b+m])) ≤ C_X′
+‖u‖_(H^σ([b−m,b])) and ‖E_b u‖_(L²([b,b+m]×R^d)) ≤ C_X′ ‖u‖_(L²([b−m,b]×R^d)), C_X′ := Σ_l |c_l| l^(1/2).
 
 **Lemma 51.18** (Products at one time.) Let σ1, σ2 ≥ σ ≥ 0 be integers with σ1 + σ2 − σ > d/2.
 
 (a) ‖f g‖_(H^σ) ≤ C ‖f‖_(H^(σ1)) ‖g‖_(H^(σ2)), C depending only on d, σ1, σ2.
 
-(b) Let Φ be as in Lemma 51.11, v ∈ 𝒳^s(J) with ⟦v⟧_(s,J) ≤ 𝔐, and 0 ≤ a ≤ s − 1. At every t ∈ J, ∂_t^a
+(b) Let Φ be as in Lemma 51.11, v ∈ 𝒳^s(J) with ⟦v⟧_(s,J) ≤ 𝔐, and 0 ≤ a ≤ s. At every t ∈ J (at almost
+every t if a = s), ∂_t^a
 [Φ(t, ·, v(t))] = (∂_t^a Φ)(t, ·, v(t)) + R_a(t) with ‖R_a(t)‖_(H^(s−a)) ≤ C(𝔐), R_0 := 0, and multiplication by (∂_t^a
 Φ)(t, ·, v(t)) is bounded on H^σ, σ ≤ s, with norm at most C(𝔐); R_a depends only on ∂_t^i v, i ≤ a, and its bound on
 bounds of these.
@@ -74120,14 +74485,15 @@ inequality on each cube and summation give ‖FG‖² ≤ Σ_Q C ‖F‖²_(H^α
 (b) By the chain rule ∂_t^a [Φ(t, x, v)] − (∂_t^a Φ)(t, x, v) is a sum, with coefficients depending on a, of terms
 (∂_t^(a0) ∂_u^l Φ)(t, x, v)[∂_t^(a1) v, …, ∂_t^(al) v] with l ≥ 1, every a_i ≥ 1 and a0 + a1 + … + al = a. The product
 of the l factors lies in H^(s−a1−…−al) ⊂ H^(s−a) by (a) applied l − 1 times, as (s − a1) + (s − a2) − (s − a1 − a2) =
-s > d/2 and s − a ≥ 1, with the bound C 𝔐^l. A function Ψ(t, x, v) with Ψ smooth as Φ multiplies H^σ, σ ≤ s, with norm
+s > d/2 and s − a ≥ 0, with the bound C 𝔐^l. A function Ψ(t, x, v) with Ψ smooth as Φ multiplies H^σ, σ ≤ s, with norm
 at most C(𝔐): Ψ(t, x, 0) has bounded derivatives of every order, and ‖Ψ(t, ·, v) − Ψ(t, ·, 0)‖_(H^s) ≤ C(𝔐) by
 Lemma 51.11 (b), so (a) with σ1 = s and σ2 = σ applies to it. ∎
 
 **Lemma 51.19** (The linear problem with forcing in a space-time space and a history.) Let m > 0,
 J_− := [t1 − m, t1], J := [t1, t2] and J_+ := [t1 − m, t2], with t2 − t1 ≤ T0. Let v ∈ 𝒳^s(J_+) with ⟦v⟧_(s,J_+) ≤ 𝔐,
 𝐀^μ := A^μ(t, x, v), f ∈ H^s(J_+), and w̄ ∈ 𝒳^s(J_−) a solution of 𝐀^0 ∂_t w̄ + 𝐀^j ∂_j w̄ = f on J_−. There is exactly
-one w ∈ C(J_+; L²) equal to w̄ on J_− that solves 𝐀^0 ∂_t w + 𝐀^j ∂_j w = f on J_+ with ∂_t w ∈ C(J_+; L²). It lies in
+one w ∈ C(J_+; L²) equal to w̄ on J_− that solves 𝐀^0 ∂_t w + 𝐀^j ∂_j w = f on J_+ with ∂_t w ∈ C(J_+; L²)
+and w(t) ∈ H¹ for every t. It lies in
 𝒳^s(J_+), and for t ∈ J, with E_s of Lemma 51.12:
 
 (i) E_s(t; w)^(1/2) ≤ e^(C(t−t1)) (E_s(t1; w)^(1/2) + C (t − t1)^(1/2) ‖f‖_(H^s([t1,t]))), C depending on d, s, c0, 𝔐
@@ -74198,7 +74564,7 @@ C δ.
 
 Then, for ε0 small, the solution of (b) with the history h := u_* lies in H^σ([−2m, T0]) for every σ.
 
-(d) (A part solved by integration.) Let the unknown split as u = (u_0, u′) ∈ R^(m_0) × R^(m−m_0), let A^0 = diag(I,
+(d) (A part solved by integration.) Let the unknown split as u = (u_0, u′) with u_0 ∈ R^(m_0), let A^0 = diag(I,
 A′^0) and A^j = diag(0, A′^j), with A′^μ depending on (t, x, u), and let the rows of F(u) for u_0 be Πu′ for every path,
 Π a constant matrix, so that the equations for u_0 read ∂_t u_0 = Πu′. In the proofs of (a) and (c) replace the linear
 step by the *split step*: given v and the history h, w′ is the solution of Lemma 51.19 for the rows for
@@ -74215,8 +74581,8 @@ problem with the coefficients at u and the forcing term F(u) − F(ũ) − (A^μ
 inequality and (M2), e(t) := ‖z(t)‖² satisfies e(t) ≤ C (t − t1) ∫_(t1)^t (L² + C) e for t ≥ t1, so e = 0.
 
 *Existence.* Let u be a solution on [−m, t1] with ⟦u − u_*⟧_(s,[−2m,t1]) ≤ η ρ, η to be fixed, and h := u. Put u^0 :=
-u_* + E_(t1)(h − u_*) on [−2m, t1 + m], with E_(t1) the extension beyond t1 (N = s + 1), so that ⟦u^0 − u_*⟧_s ≤ C_E η ρ
-≤ ρ/2 for η ≤ 1/(2C_E), and let J := [t1, t1 + T], T ≤ min(T*, T0 − t1). For n ≥ 0 let u^(n+1) := h on [−2m, t1] and, on
+u_* + E_(t1)(h − u_*) on [−2m, t1 + m], with E_(t1) the extension beyond t1 (N = s + 1), so that ⟦u^0 − u_*⟧_s ≤ C_X η ρ
+≤ ρ/2 for η ≤ 1/(2C_X), and let J := [t1, t1 + T], T ≤ min(T*, T0 − t1). For n ≥ 0 let u^(n+1) := h on [−2m, t1] and, on
 J, the solution of Lemma 51.19 with v := u^n, f := F(u^n) on [t1 − m, t1 + T] and w̄ := h on [t1 − m,
 t1]; by (M0), F(u^n) = F(h) on [−m, t1], so w̄ solves the linear equation there. Suppose u^n ∈ 𝒫_(t1+T), u^n = h on
 [−2m, t1]. Then u^(n+1) ∈ 𝒳^s([−2m, t1 + T]) by Lemma 51.19, and w := u^(n+1) − u_* solves on J the
@@ -74247,9 +74613,9 @@ solution on [−m, t1 + T*] given by the first part agrees with u on [−2m, T2)
 Let τ1 < τ2 < T_m with τ2 − τ1 ≤ θ, θ ≤ m to be fixed, and z := u − u_*. z solves the linear problem with coefficients
 at u and the forcing term f_z := F(u) − F(u_*) − R − (A^μ(u) − A^μ(u_*)) ∂_μ u_*, and ‖f_z‖_(H^s([τ1,τ])) ≤ C
 (‖z‖_(H^s([τ1−m,τ])) + ‖R‖_(H^s([τ1,τ]))) by (M1′) and Lemma 51.18 at each time. Put X(τ) :=
-⟦z⟧_(s,[−2m,τ]); then ‖z‖_(H^s([τ1−m,τ])) ≤ (2m)^(1/2) X(τ). By the two equations, f_z + R = A^μ(u) ∂_μ z on [τ1 − m,
-τ1], so, as in (a), ‖∂_t^i f_z(τ1)‖_(H^(s−1−i)) ≤ C (X(τ1) + ‖R‖_(H^s([−m,T0]))) for i ≤ s − 1, by (51.17)
-for R. Then (i)–(iii) give, for almost every τ ∈ [τ1, τ2],
+⟦z⟧_(s,[−2m,τ]); then ‖z‖_(H^s([τ1−m,τ])) ≤ (2m)^(1/2) X(τ). By the two equations, f_z = A^μ(u) ∂_μ z on [τ1 − m,
+τ1], so, as in (a), ‖∂_t^i f_z(τ1)‖_(H^(s−1−i)) ≤ C X(τ1) for i ≤ s − 1.
+Then (i)–(iii) give, for almost every τ ∈ [τ1, τ2],
 
     Σ_(j≤s) ‖∂_t^j z(τ)‖_(H^(s−j)) ≤ B′ (X(τ1) + θ^(1/2) X(τ2) + ‖R‖_(H^s([−m,T0]))),
 
@@ -74301,11 +74667,12 @@ T0]), u ∈ H^σ([−2m, T0]).
 (d) A solution reproduces itself under the split step: on [t1, t̄] its rows for u′ are the linear equation of w′ with v
 := u, and its rows for u_0 give u_0(t) = u_0(t1) + ∫_(t1)^t Πu′. *(a), uniqueness*, uses (M2) for two solutions, which
 lie in 𝒞, and is unchanged. *(a), existence.* Take u^0 from (C4), in place of u_* + E_(t1)(h − u_*), with C_𝒞 in place
-of C_E, and the split step; the iterates lie in 𝒞 by (C2), and on [t1 − m, t1] the history h′ solves the linear rows for
+of C_X, and the split step; the iterates lie in 𝒞 by (C2), and on [t1 − m, t1] the history h′ solves the linear rows for
 u′, as F′(u^n) = F′(h) there by (M0). The rows for u′ form a system of the kind of Section 51.5 with A′^0 ≥ c0 I,
 so w′ − u′_* is bounded as w − u_* is in the proof of (a). By (C1), ∂_t^j (w_0 − u_(*0)) = Π ∂_t^(j−1) (w′ − u′_*) for j
 ≥ 1, and ‖(w_0 − u_(*0))(t)‖_(H^s) ≤ ‖(h_0 − u_(*0))(t1)‖_(H^s) + T |Π| sup_J ‖w′ − u′_*‖_(H^s); so ⟦w_0 − u_(*0)⟧_(s,J)
-≤ η ρ + (1 + T) |Π| ⟦w′ − u′_*⟧_(s,J), and the choice of η and T* in (a), with B replaced by (2 + |Π|) B, gives u^(n+1)
+≤ η ρ + (1 + T) |Π| ⟦w′ − u′_*⟧_(s,J), and the choice of η and T* in (a), with B replaced by (2 + (1 + m) |Π|) B
+(as T ≤ T* ≤ m), gives u^(n+1)
 ∈ 𝒫_(t1+T). In the contraction, δ_0^(n+1) = ∫_(t1)^t Π δ′^(n+1), so sup_J ‖δ_0^(n+1)‖ ≤ T |Π| sup_J ‖δ′^(n+1)‖, and
 δ′^(n+1) is bounded through the rows for u′ as there, the forcing term holding the whole δ^n through (M2). The limit
 lies in 𝒞, by (C3), and solves both groups of rows. *(b)* uses the hypotheses for the solution only. *(c).* The global
@@ -74346,11 +74713,11 @@ only and with ∂_τ w included among the first derivatives, is at most ε.
 Let Ω be admissible for g̊ and ů = (g̊, ů_A, q̊_A) a class solution of (51.1) on a neighbourhood of Ω with
 
 (H1) every ů_A smooth on Ω with dů_A ≠ 0 there (no caustic on Ω), and
-(H2) closed G-invariant sets S_A ⊂ Σ_τ0 containing supp q̊_A ∩ Σ_τ0, whose tubes 𝒯̊_A for P̊_A lie at distance at
+(H2) closed G-invariant sets 𝖲_A ⊂ Σ_τ0 containing supp q̊_A ∩ Σ_τ0, whose tubes 𝒯̊_A for P̊_A lie at distance at
 least 2δ from the axes.
 
 Then there are ε, ε2 > 0 and C such that every datum on Σ_τ0 that satisfies the constraints and the gauge condition,
-lies within ε of ů's, and has supp q_A ∩ Σ_τ0 ⊂ S_A for every A, has a smooth G-invariant development on Ω solving
+lies within ε of ů's, and has supp q_A ∩ Σ_τ0 ⊂ 𝖲_A for every A, has a smooth G-invariant development on Ω solving
 (51.1) in the gauge D(g) = 0 relative to g̊, with 𝒩_k ≤ C ε on [τ0, τ1], p_A = du_A and Θ_A = □_g u_A on
 supp q_A, and supp q_A within C ε of 𝒯̊_A; and it is the only smooth G-invariant development on Ω in that gauge,
 with that datum, whose norm 𝒩_(k−1), computed with p_A := du_A and Θ_A := □_g u_A, is at most ε2 on [τ0, τ1]. No
@@ -74358,7 +74725,7 @@ smallness of ů or of the families is assumed; ε, ε2 and C depend on ů, Ω, N
 
 *Proof.* We follow the steps of Section 6.4 and Section 6.5.
 
-*Step 1 (Sobolev).* On Σ_τ, ‖∂^i U − ∂^i ů‖_(L^∞) ≤ C 𝒩_k for the first-order variables U = (w, ∂w, δp_A, δΘ_A, δq_A)
+*Step 1 (Sobolev).* On Σ_τ, ‖∂^i V‖_(L^∞) ≤ C 𝒩_k for the first-order differences V := (w, ∂w, δp_A, δΘ_A, δq_A)
 and i ≤ k − 3, by the Sobolev inequality of Lemma 5.1 (with λ = 1). Products and compositions of the unknowns are
 estimated in H^k(Σ_τ) by Moser's estimate and the composition estimate after a uniform extension
 (Theorem A.38, Corollary A.32 (1), Lemma 51.11).
@@ -74369,7 +74736,7 @@ estimated in H^k(Σ_τ) by Moser's estimate and the composition estimate after a
 *Step 3 (bootstrap).* Suppose 𝒩_k ≤ 2C_* ε on [τ0, τ*] ⊂ [τ0, τ1], with C_* fixed in Step 8. For ε small, |g − g̊| ≤
 ε1 on Ω ∩ {τ ≤ τ*}, so (a)–(c) of Definition 51.7 hold for g; every P_A is null, future directed and transverse
 to Σ_τ, with P_A(τ) bounded below; by (Aug4), q_A vanishes along every integral curve of P_A on which it vanishes
-initially, so supp q_A lies in the tube 𝒯_A of S_A for P_A; the integral curves of P_A from S_A stay within C ε of
+initially, so supp q_A lies in the tube 𝒯_A of 𝖲_A for P_A; the integral curves of P_A from 𝖲_A stay within C ε of
 𝒯̊_A, by comparison of ordinary differential equations on the compact Ω, hence 𝒯_A ⊂ {ζ_A = 1}; and Θ_A stays
 bounded.
 
@@ -74458,9 +74825,9 @@ the transport has no flux through it. Its value at τ0 is 0, so D = 0 and Δ_A =
 
 **Corollary 51.23** (Non-round families on the seed.) Let g̊ be g0 of (2.3) with μ ≡ μ0
 ≥ √72 l5², the seed, on the domain Ω of (2.8), with q̊_A = 0, and let ů_A be finitely many phases in the class
-that are eikonals of g̊, smooth with dů_A ≠ 0 on Ω, with closed sets S_A ⊂ Σ_τ0 whose tubes lie at distance at least 2δ
-from the axes: for instance radial eikonals with S_A in an angular band {ϑ1 ≤ ϑ ≤ ϑ2}, 0 < ϑ1 < ϑ2 < π/2. Then every
-datum satisfying the constraints and the gauge condition, within ε of ů's, with supp q_A ∩ Σ_τ0 ⊂ S_A, has its non-round
+that are eikonals of g̊, smooth with dů_A ≠ 0 on Ω, with closed sets 𝖲_A ⊂ Σ_τ0 whose tubes lie at distance at least 2δ
+from the axes: for instance radial eikonals with 𝖲_A in an angular band {ϑ1 ≤ ϑ ≤ ϑ2}, 0 < ϑ1 < ϑ2 < π/2. Then every
+datum satisfying the constraints and the gauge condition, within ε of ů's, with supp q_A ∩ Σ_τ0 ⊂ 𝖲_A, has its non-round
 Einstein–null-dust development on the whole of Ω, within C ε of the seed.
 
 *Proof.* (H1) and (H2) hold, and Ω is admissible for g̊ by Lemma 2.6; apply Theorem 51.22. ∎
@@ -74478,7 +74845,7 @@ gauge condition, with densities vanishing within 2δ of the axes, and let Ω be 
 g̃ whose Cauchy data on Σ_τ0 are those of the datum. With g̃ in place of g̊ in the gauge of (Aug1), ζ_A equal to 1 on
 the points at distance at least 2δ from the axes, S̊_A replaced by any fixed smooth function, and p_A on Σ_τ0 the root
 of g⁻¹(p_A, p_A) = 0 with spatial part ∂_x u_A for which P_A is future directed, the augmented system has a solution on
-Ω ∩ {τ ≤ τ0 + T}, T > 0 depending on the datum, which solves (51.1) as long as the tubes of the S_A := supp
+Ω ∩ {τ ≤ τ0 + T}, T > 0 depending on the datum, which solves (51.1) as long as the tubes of the 𝖲_A := supp
 q_A ∩ Σ_τ0 stay in {ζ_A = 1}.
 
 *Proof.* Step 9, with g̃ in place of g̊ and the datum, constant in τ, as the reference path u_*, gives the solution for
@@ -74874,7 +75241,8 @@ are at most C (r + |q|); the same holds for the function 𝔖 of Step 6, which i
 *Step 3 (One leaf).* Put δ_p := min(1, 1/(8C_2)) and r_0 := min(1, r_2/2, δ_p/C_0, 1/(8C_2), 1/(4C_1),
 (r_2/C_0)^(1/2)). For |z0 − z(p)| ≤ r_2/2 consider the map 𝒯 of the proof of Lemma 51.29 on {p ∈ C([0, r_0])
 : sup |p| ≤ δ_p}, which uses of G only G(0, z, q) = −γ_zz q³/γ_22 and bounds of the form (51.30),
-here with |∂_z G| ≤ 2C_1 on R. As there, |𝒯p(r)| ≤ C_0 r/2 + C_2 (r_0 + δ_p) δ_p ≤ δ_p and 𝒯 has Lipschitz constant at
+here with |∂_z G| ≤ 2C_1 on R ∩ {r ≤ 1}. As there, |𝒯p(r)| ≤ C_0 r/2 + C_2 (r_0 + δ_p) δ_p ≤ δ_p and 𝒯 has
+Lipschitz constant at
 most C_1 r_0 + C_2 (r_0 + δ_p) ≤ 1/2; its fixed point is the leaf on [0, r_0], with |h′(r)| ≤ C_0 r ≤ 1 and |h(r) − z0|
 ≤ C_0 r²/2 ≤ r_2/2, so that it stays in R, and that proof gives its uniqueness among the C¹ solutions with h(0) = z0.
 
@@ -75258,12 +75626,15 @@ involved. For a solution of the class system with Θ_A = □_g u_A they are the 
 a_L(r, z, q) − E_L(r, z, q) as in the proof of Lemma 51.29, with H := H_L[V] in (o), so that a leaf solves r
 h′(r) = ∫_0^r G(ρ, h(ρ), h′(ρ)) dρ.
 
-(o) *Step 1.* At an axis point the spatial part of p_V is p_V(∂_z) dz (Lemma 51.1), of γ3-length at least c
-(sup A3)^(−1/2); so |p_V^Σ| ≥ c (sup A3)^(−1/2)/2 on a neighbourhood of the axis whose size depends only on c, r_* and
+(o) *Step 1.* At an axis point the spatial part of the invariant covector p_V is p_V(∂_z) dz (the argument of
+Lemma 51.1), of γ3-length at least c (sup A3)^(−1/2); so |p_V^Σ| ≥ c (sup A3)^(−1/2)/2 on a neighbourhood
+of the axis whose size depends only on c, r_* and
 the C¹ bounds, and there H_L[V] is C¹, with H and its first derivatives bounded in terms of c, the C² norms of g_V (which
 bound n, K_Σ, κ_A1 and γ3 with its first two derivatives) and the C¹ norms of p_V and Θ_V. Lemma 51.29 applies
 at every z0 with |z0 − z(p)| ≤ r_1, r_1 ≤ r_*/2 depending only on these bounds and r_*, with one r0 and one C_0 for all
-such z0, since its constants are bounds over a neighbourhood of (z0, 0) that hold uniformly. Its proof provides C_1, C_2
+such z0, since its constants are bounds over a neighbourhood of (z0, 0) that hold uniformly; of the metric they need
+only the C² norms, G being written as in Step 2 of the proof of Lemma 51.32 through the components of
+γ3 and their first derivatives, C3 among them. Its proof provides C_1, C_2
 and δ_p with |∂_z G| ≤ C_1, |∂_q G| ≤ C_2 (r + |q|), C_2 (r0 + δ_p) ≤ 1/4, C_1 r0 ≤ 1/2 and C_0 r0 ≤ δ_p, and it
 gives |h′| ≤ C_0 r ≤ δ_p on [0, r0].
 
@@ -75395,9 +75766,9 @@ W̊‖_(C^5) ≤ C_S r, which we do, r being decreased.
 linear equation whose map has norm at most 1/2, as in Step 7 of the proof of Lemma 51.32, with an
 inhomogeneous term holding derivatives of order at most five of W_X and derivatives of s_X and h_X of lower order. So
 the derivatives of order at most five of s_X, h_X, ∂_y h_X, 𝔰_X and W_X ∘ Λ_X, of order at most four of ∂_y² h_X and of
-order at most six of g_X ∘ Λ_X are bounded on I × Q̂ by C, and the same derivatives of η, ∂_y η, δs, δ𝔰, ω ∘ Λ_U, ∂_y² η
-and ω_g ∘ Λ_U by C r, which we take at most 1; here the bound ‖W − W̊‖_(C^5) ≤ r replaces (51.33) and the
-smallness of 𝒩_k.
+order at most five of g_X ∘ Λ_X are bounded on I × Q̂ by C, and the same derivatives of η, ∂_y η, δs, δ𝔰, ω ∘ Λ_U,
+∂_y² η and ω_g ∘ Λ_U by C r, which we take at most 1; here the bound ‖W − W̊‖_(C^5) ≤ r replaces (51.33)
+and the smallness of 𝒩_k.
 
 (iii) *Rule (P).* A factor that carries a ≤ 4 derivatives is bounded pointwise by (ii). Otherwise a ≥ 5 and, as a ≤ n/2,
 n ≥ 10; the factor is then bounded pointwise by Sobolev's embedding H³ ⊂ L^∞ on the bounded Lipschitz domains I × Q̂, I
@@ -75533,15 +75904,15 @@ the adapted domain nor the development, and a condition on Σ_τ0 ∩ Ω_U is th
 **Theorem 51.38** (Cauchy stability of the class Einstein–null-dust system.) The conclusion of
 Theorem 51.22 holds, on the adapted domain, with (H2) replaced by
 
-(H2′) closed G-invariant sets S_A ⊂ Σ_τ0 containing supp q̊_A ∩ Σ_τ0 such that, where a lateral boundary component B
+(H2′) closed G-invariant sets 𝖲_A ⊂ Σ_τ0 containing supp q̊_A ∩ Σ_τ0 such that, where a lateral boundary component B
 of Ω meets an axis, the tubes 𝒯̊_(A′) meeting a neighbourhood of that point all belong to one family A = A(B), and B is
 adapted to that family there (Definition 51.37) if there are such tubes.
 
 The dusts may reach the axes. The datum is given on the set W_0 of Definition 51.37, or on Σ_τ0 ∩ Ω where that
-definition allows it, and in place of supp q_A ∩ Σ_τ0 ⊂ S_A its densities satisfy supp q_A ∩ Σ_τ0 ∩ Ω_U ⊂ T_(τ0,U)(S_A)
+definition allows it, and in place of supp q_A ∩ Σ_τ0 ⊂ 𝖲_A its densities satisfy supp q_A ∩ Σ_τ0 ∩ Ω_U ⊂ T_(τ0,U)(𝖲_A)
 for every A, a condition on the first slice of the adapted domain, with Σ_τ0 ∩ Ω_U and T_(τ0,U) of Definition 51.37,
 which depend only on the datum. When T_(τ0,U) is the identity, as for a datum on Σ_τ0 ∩ Ω, it is the condition supp q_A
-∩ Σ_τ0 ∩ Ω ⊂ S_A of Theorem 51.22. The development lies on its own adapted domain, whose lateral
+∩ Σ_τ0 ∩ Ω ⊂ 𝖲_A of Theorem 51.22. The development lies on its own adapted domain, whose lateral
 boundaries depend on the solution through u_A and stay spacelike with the domain to their past, these being open
 conditions; the uniqueness is among the smooth G-invariant developments, each on its own adapted domain, in the gauge
 D(g) = 0 relative to g̊ with 𝒩_(k−1) ≤ ε2. No smallness of ů or of the families is assumed; ε, ε2 and C depend on ů, Ω,
@@ -75551,9 +75922,10 @@ which a lateral boundary meets an axis, (H2′) puts no condition there.
 *Proof.* The proof of Theorem 51.22 holds with the following changes.
 
 *Step 3.* By (Aug4), supp q_A lies in the tube 𝒯_A, for P_A in Ω_U, of supp q_A ∩ Σ_τ0 ∩ Ω_U, hence in that of
-T_(τ0,U)(S_A). The points of T_(τ0,U)(S_A) lie within C ε of S_A, by the bound of Definition 51.37 at τ0 and Step 2,
-so the integral curves of P_A from them stay within C ε of 𝒯̊_A, by comparison of ordinary differential equations as
-there, and 𝒯_A ⊂ {ζ_A = 1} for ε small, ζ_A being the cut-off of Step 6 below, equal to 1 on a neighbourhood of 𝒯̊_A.
+T_(τ0,U)(𝖲_A). The points of T_(τ0,U)(𝖲_A) lie within C ε of 𝖲_A, by the bound of Definition 51.37 at τ0 and
+Step 2, so the integral curves of P_A from them stay within C ε of 𝒯̊_A, by comparison of ordinary differential
+equations as there, and 𝒯_A ⊂ {ζ_A = 1} for ε small, ζ_A being the cut-off of Step 6 below, equal to 1 on a
+neighbourhood of 𝒯̊_A.
 
 *Step 6, near an axis.* Write the right side of the Raychaudhuri equation of family A by (51.20) as
 
@@ -75566,8 +75938,14 @@ for family A no cut-off ζ_A is needed at the axes. Lemma 51.33 (a) gives ‖∂
 ζ_(A′) = 0 on the sets 𝒰_(r_B) about the points where B meets an axis, with r_B ∈ (0, δ_B] fixed (δ_B of
 Definition 51.37), and still ζ_(A′) = 1 on a neighbourhood of 𝒯̊_(A′); this is possible because (H2′) puts no tube
 of A′ near those points, which form a compact set. Every ζ_(A′) vanishes likewise near the points where a component that
-is not adapted meets an axis, and in Step 10 the energy of Δ_(A′) is taken on a set inside {ζ_(A′) = 1} that is a union
-of leaves of u_(A′). By (H2′) the leaves used at points of the domain lie in its closure. Take the partition of unity so
+is not adapted meets an axis, and in Step 10 the energy of Δ_(A′) is taken on a set inside {ζ_(A′) = 1} that contains,
+with each of its points near the axes, the arc used there. For an adapted component B and A = A(B) let 𝒦̊_B be the set
+swept by the integral curves of P̊_A through the points at which B meets the axes, followed to the past until Σ_τ0. They
+run in the axes, which the flow of P̊_A keeps, and in Ω (Definition 51.7 (c)), so they meet no other lateral
+boundary component, a future causal vector at one pointing out of Ω (Definition 51.7 (b)). So the compact set
+𝒦̊_B lies at a positive distance from the other components, and ζ_A = 1 also on a neighbourhood of 𝒦̊_B, each r_(B′)
+being taken so small that no set 𝒰_(r_(B′)) about a point of another component B′ meets it. By (H2′) the leaves used at
+points of the domain lie in its closure. Take the partition of unity so
 that, where ζ_A ≠ 0, S_A^ax is used only within distance δ_* of the axes, with δ_* ≤ min_B r_B fixed below. At a point x
 where S_A^ax is used, ζ_A(x) ≠ 0 and |y(x)| < δ_*, and σ_A needs the leaf through x over the disc {|y| ≤ |y(x)|}
 ((51.25)), which lies within 2 C_L |y(x)|² ≤ δ_*/4 of x in z, as 8 C_L δ_* ≤ 8 C_L δ_B ≤ 1
@@ -75671,15 +76049,56 @@ u_A it returns the true leaves of u_A, hence the true σ_A. So near an axis Δ_A
 
     P_A(Δ_A) = −½ Δ_A (Θ_A + div_g P_A − 2κ_A1) − ½ (σ_A[Θ_A]² − σ_A[□_g u_A]²) + g(∇_(P_A) D, P_A) + L(P_A, P_A).
 
-Here σ_A[□_g u_A] is computed from U′ := U with Θ_A replaced by □_g u_A = div_g P_A. 𝒩_k(U) controls div_g P_A at the
-order k − 1 only, so U′ lies in the ball 𝔅′ of Lemma 51.33 (b), which bounds the middle term on 𝒰_δ
-by C ‖Δ_A‖_(L²(𝒰_(2δ))), the factor σ_A[Θ_A] + σ_A[□_g u_A] being bounded: the map of (51.25) from
-H_L to σ_L is a Hardy-type average. Near an axis the energy of Δ_A is taken on 𝒯′_A, the tube for P_A of T_(τ0,U)(S_A)
-∪ ({ρ2 ≤ δ1} ∩ Σ_τ0 ∩ Ω_U), δ1 > 0 fixed. The axis {ρ2 = 0}, the zero set of K2, is invariant under the flow of P_A,
-since [P_A, K2] = 0; that flow being Lipschitz on the compact domain, ρ2 grows along it at most by a factor e^(L (τ
-− τ0)), so for 2δ e^(L (τ1 − τ0)) ≤ δ1 every 𝒯′_A ∩ Σ_τ contains the points of {ρ2 < 2δ} near the axis, as the bound on
-𝒰_δ needs. Its lateral boundary is ruled by integral curves of P_A, so the transport has no flux through it. With zero
-data the energy of (D, Δ_A) obeys a linear Gronwall inequality, as before, so Δ_A = 0. ∎
+By the first paragraph of Step 10 of the proof of Theorem 51.22, which holds on Ω_U unchanged, p_A =
+du_A on Ω_U with u_A an eikonal, so P_A(u_A) = 0. In the equation above σ_A[□_g u_A] is the planar shear σ_u of the
+level sets of u_A in the slice, at each point that of the level set through it ((51.22)). Let U′ := U
+with Θ_A replaced by □_g u_A = div_g P_A; 𝒩_k(U) controls div_g P_A at the order k − 1 only, so U′ lies in the ball 𝔅′
+of Lemma 51.33, whose states have bounds (M, c). Where the arc of U′ through a point lies in Ω_U away
+from its lateral boundary, it lies on the level set of u_A through the point, which solves (51.25)
+for U′ there, by the uniqueness in Lemma 51.29, and σ_u = σ_A[U′] at the point. The factor σ_A[Θ_A] + σ_u of
+the middle term is bounded, by Lemma 51.32 (a) and the C¹ bounds of p_A. The equation above holds where
+ζ_A = 1 and Step 6 uses S_A^ax alone; where its partition of unity also uses the off-axes right side, P_A(Δ_A) is the
+combination, with the weights of that partition, of the right side above and that of (51.9), whose
+coefficient of Δ_A is bounded there. As ζ_A vanishes near some points of the axes (Step 6), the energy of Δ_A is taken
+on 𝒯′_A, the tube for P_A in Ω_U of T_(τ0,U)(𝖲_A) ∪ L_A. Here L_A is the set of the points of Σ_τ0 ∩ Ω_U on the leaves
+of u_A over the disc {|y| ≤ δ1}, the graphs of its level sets there, that come within δ1 of T_(τ0,U)(𝖲_A) or of 𝒦̊_B ∩
+Σ_τ0 for an adapted component B with A(B) = A (Step 6); δ1 > 0 depends only on ů and the cut-offs, and δ1 and ε are so
+small that 𝒯′_A, which lies within C (δ1 + ε) of the union of 𝒯̊_A and these sets 𝒦̊_B, lies in {ζ_A = 1}. Its lateral
+boundary is ruled by integral curves of P_A or lies in that of Ω_U, through which they leave, so the transport has no
+flux into 𝒯′_A, and Δ_A = 0 on 𝒯′_A ∩ Σ_τ0. The axis {ρ2 = 0}, the zero set of K2, is invariant under the flow of P_A,
+since [P_A, K2] = 0; that flow being Lipschitz on the compact domain, with a constant L that depends only on ů for ε
+small, ρ2 changes along it at most by a factor e^(L |τ − τ0|), and it carries level sets of u_A into level sets of u_A;
+likewise near axis 1. Take δ_* of Step 6, as that step allows, with 4δ_* e^(L (τ1 − τ0)) ≤ δ1, 8δ_* ≤ δ_B and 4δ_* ≤
+r_1, r_1 of Lemma 51.32 for the bounds (M, c), and small for what follows; the middle term vanishes at
+distance δ_* or more from the axes. Let 𝒯′_A(τ) := 𝒯′_A ∩ Σ_τ, the slice of the tube. Near a point z_B(τ) of
+Definition 51.37 at which an adapted component B with A(B) = A meets the axis, let O_B := Σ_τ ∩ Ω_U ∩ 𝒰_(4δ_*), the
+set 𝒰_(4δ_*) about z_B(τ). The integral curve of P_A through a point x of O_B, followed to the past, stays in Ω_U and
+meets Σ_τ0 at a point with |y| ≤ δ1 on the leaf of u_A of the value u_A(x), which differs from c_B(τ) by at most C δ_*;
+the axis point of that leaf lies within C (δ_* + ε) ≤ δ1 of 𝒦̊_B ∩ Σ_τ0, since the integral curve through z_B(τ), at
+which u_A = c_B(τ), lies within C ε of that of P̊_A through the point of B ∩ Σ_τ on the axis. So O_B ⊂ 𝒯′_A(τ). The arc
+of U through a point of O_B in 𝒰_(2δ_*) lies in 𝒰_(4δ_*) (Lemma 51.32 (a)) and in Ω_U, by the argument of
+Step 6 for the leaves of U near B_U, so in O_B. The arc of U′ need not lie in Ω_U there, as B_U is a leaf of U and not a
+level set of u_A until Δ_A = 0, so we compare σ_A[U] with σ_u along the arcs of U. Let ĥ be the arc of U through
+x ∈ O_B ∩ 𝒰_(2δ_*), ς := −p_A(∂_r)/p_A(∂_z) at the point (z, (r, 0)), the slope of the level set of u_A through it in
+Ω_U, w(r) := ς(r, ĥ(r)) and q := ĥ′ − w. The level sets solve (r h′)′ = G_(U′)(r, h, h′), the differential form of
+(51.25) for U′, so (r q)′ = G_U(r, ĥ, ĥ′) − G_(U′)(r, ĥ, w) − r ∂_z ς q along ĥ, with
+q(0) = 0, |ς| ≤ C r and |∂_z ς| ≤ C. As the level set through x solves (r h′)′ = G_(U′)(r, h, h′) near x,
+(51.31) and its derivation, in which every quantity is a smooth function of s, give σ_u(x) =
+𝔖(x, W_(U′)(x), w(r_x)/r_x), r_x := |y(x)|, as they give σ_A[U](x) = 𝔖(x, W_U(x), ĥ′(r_x)/r_x). So the proof of (b) of
+Lemma 51.32, with w in place of the slope of the leaf of U′ from the same axis point, needs only its first
+two terms, both read at x, and gives (51.27) for σ_A[U](x) − σ_u(x), with f := |Δ_A| on the arc of
+U, and the proof of (c) gives ‖σ_A[U] − σ_u‖_(L²(O_B∩𝒰_(2δ_*))) ≤ C ‖Δ_A‖_(L²(O_B)). A point of 𝒯′_A(τ) within δ_* of
+the axis and outside the sets 𝒰_(2δ_*) about the points z_B(τ) lies in the set 𝒰_(δ_*) about an axis point p at distance
+at least 2δ_* from them. The arc of U′ through a point of 𝒯′_A(τ) ∩ 𝒰_(δ_*) stays within C δ_*² of it in z
+(Lemma 51.32 (a)), so at distance more than δ_*/2 from the points z_B(τ), while B_U meets {|y| < δ_*}
+within C_L δ_*² + C ε of them; so it meets no adapted boundary of family A, nor, as in Step 6, any other lateral
+boundary, and σ_A[U′] = σ_u at its points. The integral curve of P_A through a point of that arc, followed to the past,
+stays in Ω_U and meets Σ_τ0 with |y| ≤ δ1 on the leaf of u_A through a point of T_(τ0,U)(𝖲_A) ∪ L_A, so in L_A; so the
+arc lies in 𝒯′_A(τ), and Lemma 51.32 (c), with U′ in place of U and 𝒯′_A(τ) in place of D, gives
+‖σ_A[U] − σ_u‖_(L²(𝒯′_A(τ)∩𝒰_(δ_*))) ≤ C ‖Δ_A‖_(L²(𝒯′_A(τ)∩𝒰_(2δ_*))). Finitely many of these sets and of the sets O_B
+cover the points of 𝒯′_A(τ) within δ_* of the axes, so the middle term is bounded in L²(𝒯′_A(τ)) by
+C ‖Δ_A‖_(L²(𝒯′_A(τ))). With zero data the energy of (D, Δ_A), that of Δ_A taken on the slices 𝒯′_A(τ), obeys a linear
+Gronwall inequality, as before, so Δ_A = 0 on 𝒯′_A, which contains supp q_A (Step 3). ∎
 
 **Corollary 51.39** (The two-dust background with non-round perturbations.) Let ů be the two-dust
 background of Proposition 50.6 on Ω₂ (Lemma 50.8), with the ingoing family v, density 𝒜/R³,
@@ -75691,17 +76110,17 @@ axes the leaf {v_ε − τ = a} of the ingoing phase v_ε of the solution;
 - *outer:* the boundary B_U for B = {R = b(τ)}, the outgoing family and c_B(τ) := U_b(τ), the value of the
 background's outgoing phase on {R = b(τ)}, near the axes the leaf {u_ε = U_b(τ)} of the outgoing phase u_ε.
 
-For the background both are the spheres {R = a} and {R = b(τ)} of Ω₂. Let S_in := {v_start − η ≤ v ≤ v_end + η} ∩ Σ_τ0
-and S_out := {u1 − η ≤ u ≤ u2 + η} ∩ Σ_τ0 with 0 < η < 1 so small that {u1 − η ≤ u ≤ u2 + η} ∩ Ω₂ does not meet {R = a},
+For the background both are the spheres {R = a} and {R = b(τ)} of Ω₂. Let 𝖲_in := {v_start − η ≤ v ≤ v_end + η} ∩ Σ_τ0
+and 𝖲_out := {u1 − η ≤ u ≤ u2 + η} ∩ Σ_τ0 with 0 < η < 1 so small that {u1 − η ≤ u ≤ u2 + η} ∩ Ω₂ does not meet {R = a},
 and let ů_A, A = 3, …, N_f, be further phases in the class, eikonals of ů without caustics on Ω₂, with q̊_A = 0 and sets
-S_A whose tubes avoid neighbourhoods of the points where the lateral boundaries meet the axes. Then every datum on the
+𝖲_A whose tubes avoid neighbourhoods of the points where the lateral boundaries meet the axes. Then every datum on the
 set W_0 of Definition 51.37 that satisfies the constraints and the gauge condition, lies within ε of ů's and has
-supp q_A ∩ Σ_τ0 ∩ Ω_U ⊂ T_(τ0,U)(S_A) for every A (Ω_U and T_(τ0,U) as in Definition 51.37) has its
+supp q_A ∩ Σ_τ0 ∩ Ω_U ⊂ T_(τ0,U)(𝖲_A) for every A (Ω_U and T_(τ0,U) as in Definition 51.37) has its
 Einstein–null-dust development on the whole adapted domain, in the gauge D(g) = 0 relative to the metric of ů and unique
 there as in Theorem 51.38, within C ε of ů. The datum may be non-round, and it carries the further families
 with small densities. If in the sets 𝒰_(2δ_B) of Definition 51.37 its normalised ingoing phase is τ0 + a on {R = a}
 and its normalised outgoing phase is U_b(τ0) on {R = b(τ0)}, then T_(τ0,U) is the identity, a datum on Σ_τ0 ∩ Ω₂
-suffices, and the condition on the supports reads supp q_A ∩ Σ_τ0 ∩ Ω₂ ⊂ S_A (Definition 51.37).
+suffices, and the condition on the supports reads supp q_A ∩ Σ_τ0 ∩ Ω₂ ⊂ 𝖲_A (Definition 51.37).
 
 *Proof.* v and u are double-null coordinates of ů, smooth on Ω₂ with dv, du ≠ 0 (Proposition 50.6), so (H1)
 holds. On Σ_τ, v = τ + R, so {R = a} = {v − τ = a}; and u is constant on the spheres and strictly decreasing in R along
@@ -75910,8 +76329,8 @@ du_α(𝔫) = ±|d(u_α|Σ_τ0)|, and g⁻¹du_α is future directed exactly whe
 
 In [HL25, (1.2), p. 2] the labels are the initial directions themselves: u_α↾Σ0 = x¹ cos α + x² sin α, so β0 = α.
 
-**Lemma 52.6** (The stress at an axis.) Let T be a smooth symmetric 2-tensor field on a
-neighbourhood of a point x0 of the axis {ρ2 = 0}, invariant under the rotations of the (x3, x4)-plane and under x4 ↦
+**Lemma 52.6** (The stress at an axis.) Let T be a smooth symmetric 2-tensor field near a
+point x0 of the axis {ρ2 = 0} with r(x0) > 0, invariant under the rotations of the (x3, x4)-plane and under x4 ↦
 −x4. For ρ2 > 0 put e_ρ := ρ2⁻¹(x3 ∂_3 + x4 ∂_4) and e_φ := ρ2⁻¹(x3 ∂_4 − x4 ∂_3). Then T(e_ρ, e_φ) = 0 and
 
     T(e_ρ, e_ρ) − T(e_φ, e_φ) = O(ρ2²).
@@ -75942,8 +76361,9 @@ up to terms O(e^(−c/ρ2²)), the sum of two Gaussian integrals ∫ e^(−t²/�
 so T(e_ρ, e_ρ) = (2π)⁻¹ ρ2⁻¹ (√π ρ2³ + O(ρ2⁵)). So at an axis a restricted field with smooth stress is zero, or, in the
 limit, two radial dusts along the axis.
 
-**Lemma 52.8** (Invariant null phases at an axis.) Let u be an invariant function and x0 a point of
-the axis {ρ2 = 0} with r(x0) > 0. Then du(x0) ∈ span(dτ, dr). If u is null at x0 and du(x0) ≠ 0, then du(x0) lies on
+**Lemma 52.8** (Invariant null phases at an axis.) Let x0 be a point of the axis {ρ2 = 0} with
+r(x0) > 0 and u an invariant function differentiable at x0 in the chart X. Then du(x0) ∈ span(dτ, dr). If u is null at
+x0 and du(x0) ≠ 0, then du(x0) lies on
 one of the two null lines of the Lorentzian plane span(dτ, dr) at x0, and two invariant null phases on the same line
 have g⁻¹(du_A, du_B) = 0 at x0. So among the null dusts present at an axis point at most two, one on each line (one
 ingoing and one outgoing), are pairwise separated.
@@ -76113,7 +76533,7 @@ n directions 2πA/n on the flat orbit space with unit energies the least mixed s
 n²(1 − cos(2π/n)) → 2π².
 
 Pairwise separation is not enough for the scheme of Theorem 52.33. At stage m its residual carries the
-harmonics e^(i j·θ) with |j|₁ ≤ m + 2, and a harmonic with two or more nonzero entries is removed by division by
+harmonics e^(i j·θ) with |j|₁ ≤ 2(m + 2), and a harmonic with two or more nonzero entries is removed by division by
 
     Q_j := g⁻¹(𝔎_j, 𝔎_j),      𝔎_j := Σ_A j_A ν_A du_A,    (52.8)
 
@@ -76720,8 +77140,8 @@ where they hold.
 
 **Lemma 52.30** (Families eikonal only near their tubes.) Let Ω be admissible for g̊, fix an
 integer k ≥ 6, δ > 0 and N_f ≥ 1, and let g̊ and, for A = 1, …, N_f, ů_A and q̊_A ≥ 0 be smooth and G-invariant on a
-neighbourhood of Ω, with Ric(g̊) = Σ_A q̊_A dů_A ⊗ dů_A on Ω. Let S_A ⊂ Σ_τ0 be compact and G-invariant, put
-P̊_A := g̊⁻¹dů_A, and let the *tube* 𝒯̊_A of S_A be the set of points of Ω on the integral curves of P̊_A from S_A, each
+neighbourhood of Ω, with Ric(g̊) = Σ_A q̊_A dů_A ⊗ dů_A on Ω. Let 𝖲_A ⊂ Σ_τ0 be compact and G-invariant, put
+P̊_A := g̊⁻¹dů_A, and let the *tube* 𝒯̊_A of 𝖲_A be the set of points of Ω on the integral curves of P̊_A from 𝖲_A, each
 followed forward while it stays in Ω. Assume:
 
 (H1′) ů_A is an eikonal of g̊, with P̊_A future directed, on a G-invariant neighbourhood 𝒱̊_A of 𝒯̊_A in Ω, and q̊_A
@@ -76733,16 +77153,16 @@ A datum on Σ_τ0, as in Section 51.6, lies within ε of ů's if (51.18) at τ0,
 derivatives only, ∂_τ w among the first derivatives and the family norms taken on 𝒱̊_A ∩ Σ_τ0, is at most ε; its covector
 p_A is the one defined there, on 𝒱̊_A ∩ Σ_τ0, with spatial part ∂_x u_A and the root of g⁻¹(p_A, p_A) = 0 near that of
 dů_A. Then there are ε, C > 0 such that every datum that satisfies the constraints and the gauge condition, lies within ε
-of ů's, and has supp q_A ∩ Σ_τ0 ⊂ int S_A (interior relative to Σ_τ0) for every A, has a smooth G-invariant development
+of ů's, and has supp q_A ∩ Σ_τ0 ⊂ int 𝖲_A (interior relative to Σ_τ0) for every A, has a smooth G-invariant development
 (g, u_A, q_A) on Ω in the gauge D(g) = 0 relative to g̊, with these properties. Each u_A is a smooth G-invariant eikonal
-of g, with g⁻¹du_A future directed, on the tube 𝒯_A of int S_A for u_A (the points of Ω on the integral curves of
-g⁻¹du_A from int S_A, each followed forward while it stays in Ω), which is relatively open in Ω and lies within C ε of
+of g, with g⁻¹du_A future directed, on the tube 𝒯_A of int 𝖲_A for u_A (the points of Ω on the integral curves of
+g⁻¹du_A from int 𝖲_A, each followed forward while it stays in Ω), which is relatively open in Ω and lies within C ε of
 𝒯̊_A; q_A vanishes off the tube of supp q_A ∩ Σ_τ0, a compact subset of 𝒯_A; Ric(g) = Σ_A q_A du_A ⊗ du_A and
 div_g(q_A g⁻¹du_A) = 0 on Ω, each term extended by zero off 𝒯_A; and 𝒩_k ≤ C ε on [τ0, τ1], with the family norms of
 (51.18) taken on 𝒯_A ∩ Σ_τ, p_A := du_A and Θ_A := □_g u_A.
 
 *Proof.* 𝒯̊_A is compact: on 𝒱̊_A the field P̊_A is future null, so τ increases along its integral curves, and 𝒯̊_A is
-the image of the compact set of the (x0, τ) with x0 ∈ S_A whose curve reaches Σ_τ inside Ω under the continuous map to
+the image of the compact set of the (x0, τ) with x0 ∈ 𝖲_A whose curve reaches Σ_τ inside Ω under the continuous map to
 the point reached. Shrinking 𝒱̊_A, we may assume that it lies at distance at least δ from the axes and that its closure
 lies in the set of (H1′). Fix a G-invariant smooth ζ′_A on a neighbourhood of Ω with 0 ≤ ζ′_A ≤ 1, equal to 1 on a
 neighbourhood of 𝒯̊_A and to 0 off 𝒱̊_A (a cut-off averaged over the compact group G). Put p̊_A := dů_A,
@@ -76776,9 +77196,9 @@ P̃_A(τ) ≥ c/2 and dF(P̃_A) ≥ c′/2 for ε small. The proof of Lemma 51.1
 P(τ) ≥ c_P and |P| + |∂P| ≤ c_P⁻¹ and dF(P) ≥ 0 on the lateral boundary, so it applies to P̃_A. In Step 3, by the third
 equation, q_A vanishes along every integral curve of P̃_A on which it vanishes initially; every point of Ω lies on such
 a curve from Σ_τ0, followed backward inside Ω, P̃_A pointing out of Ω at its lateral boundary; so supp q_A lies in the
-tube for P̃_A of the compact set supp q_A ∩ Σ_τ0, inside that of S_A. The integral curves of P̃_A from S_A stay
-within C ε of those of P̊̃_A from S_A, as in Step 3, and these trace 𝒯̊_A, on which P̊̃_A = P̊_A; so for ε small the
-tube of S_A for P̃_A lies in the interior of {ζ′_A = 1}, where P̃_A = P_A. In Steps 5–7, since ů solves
+tube for P̃_A of the compact set supp q_A ∩ Σ_τ0, inside that of 𝖲_A. The integral curves of P̃_A from 𝖲_A stay
+within C ε of those of P̊̃_A from 𝖲_A, as in Step 3, and these trace 𝒯̊_A, on which P̊̃_A = P̊_A; so for ε small the
+tube of 𝖲_A for P̃_A lies in the interior of {ζ′_A = 1}, where P̃_A = P_A. In Steps 5–7, since ů solves
 (52.25), the equations for the differences are those of Steps 5–7 there multiplied by ζ′_A, with P̃_A
 on the left:
 
@@ -76792,20 +77212,20 @@ of those steps hold, with constants depending also on ζ′_A. In Step 9 the tra
 P̃_A^τ ≥ c/2 of ∂_τ (the cut-off on p_A there keeping it so), the boundary matrix of a transport at a conormal ν is
 ν(P̃_A), positive at ů on the lateral boundary, and ζ′_A and T_g are G-invariant, G fixing τ.
 
-(iii) *Step 10 on the tubes.* Let 𝒯_A be the set of points of Ω on the integral curves of P̃_A from int S_A, each
+(iii) *Step 10 on the tubes.* Let 𝒯_A be the set of points of Ω on the integral curves of P̃_A from int 𝖲_A, each
 followed forward while it stays in Ω. It is relatively open in Ω: P̃_A is transverse to the slices and points out of Ω
 at its lateral boundary, so the curve through a point of Ω near one of 𝒯_A, followed backward, meets Σ_τ0 near a point
-of int S_A. By (ii) it lies in the interior of {ζ′_A = 1}, where P̃_A = P_A and (52.25) is
+of int 𝖲_A. By (ii) it lies in the interior of {ζ′_A = 1}, where P̃_A = P_A and (52.25) is
 (Aug2)–(Aug4). On Σ_τ0 ∩ 𝒯_A the data are the datum's, so ν_A := g⁻¹(p_A, p_A) vanishes there; ν_A is constant along
 the integral curves of P_A in 𝒯_A (Proposition 51.8 (b)), so ν_A = 0 on 𝒯_A, and dν_A = 0 there. As in Step
 10, dp_A = 0 on Σ_τ0 ∩ 𝒯_A; by Proposition 51.8 (b), i_(P_A) dp_A = 0 and ℒ_(P_A) dp_A = 0 on 𝒯_A, so
-dp_A = 0 on 𝒯_A. Let Φ(x0, t) be the point reached at the parameter t by the integral curve of P_A from x0 ∈ int S_A:
+dp_A = 0 on 𝒯_A. Let Φ(x0, t) be the point reached at the parameter t by the integral curve of P_A from x0 ∈ int 𝖲_A:
 Φ is a smooth bijection onto 𝒯_A with invertible differential, integral curves not meeting and τ increasing along them.
 Define u_A on 𝒯_A by u_A(Φ(x0, t)) := u_A^D(x0), u_A^D the datum's function. The pull-back Φ*p_A is closed, and its
 dt-component is p_A(P_A) = ν_A ∘ Φ = 0, so its dx0-components do not depend on t; at t = 0 they are the spatial
 derivatives of u_A^D. Hence Φ*p_A = d(u_A ∘ Φ), and p_A = du_A on 𝒯_A: u_A is a smooth G-invariant eikonal of g there,
-with g⁻¹du_A = P_A future directed, and 𝒯_A is the tube of int S_A for u_A. Let S′_A be compact with supp q_A ∩ Σ_τ0 ⊂
-int S′_A and S′_A ⊂ int S_A, and 𝒯′_A ⊂ 𝒯_A its tube; it contains supp q_A, by (ii). The rest of Step 10 holds with
+with g⁻¹du_A = P_A future directed, and 𝒯_A is the tube of int 𝖲_A for u_A. Let 𝖲′_A be compact with supp q_A ∩ Σ_τ0 ⊂
+int 𝖲′_A and 𝖲′_A ⊂ int 𝖲_A, and 𝒯′_A ⊂ 𝒯_A its tube; it contains supp q_A, by (ii). The rest of Step 10 holds with
 𝒯′_A in place of 𝒯_A there. Indeed (Aug2) and (Aug4) hold on the relatively open 𝒯_A, which contains supp q_A, q_A
 vanishes on the relatively open Ω ∖ supp q_A, and ν_A = 0 on 𝒯_A; so, by Proposition 51.8 (c),
 div_g T = −Σ_A Δ_A q_A p_A and tr_g T = 0 on Ω, and B_g T = Σ_A Δ_A q_A p_A. (51.9) holds on 𝒯′_A, where
@@ -76877,7 +77297,7 @@ C d(D) + C_k n^(−k) on 𝒱̊_A ∩ Σ_τ0 for the sets 𝒱̊_A below, unifor
 roots for the corrected metric.
 
 *Evolution.* Take as reference the sampled continuum ů: the metric g, in the gauge relative to g itself, with the
-families (ů_A, q̊_A) := (u_(α_A), (2π/n) q(·, α_A)), the sets S_A := S_(α_A), whose tubes 𝒯̊_A = D_(α_A)(S) lie at
+families (ů_A, q̊_A) := (u_(α_A), (2π/n) q(·, α_A)), the sets 𝖲_A := S_(α_A), whose tubes 𝒯̊_A = D_(α_A)(S) lie at
 distance at least 2δ from the axes by (V2), and Ω, admissible for g by (Ω). The neighbourhood 𝒲 of (V1) contains the
 compact 𝒟(S) and is open in Ω × S¹, so it contains the set of the (x, α) at distance less than some ρ_* > 0 from 𝒟(S);
 fix a G-invariant ζ′ smooth on Ω × S¹, 0 ≤ ζ′ ≤ 1, equal to 1 at distance at most ρ_*/4 from 𝒟(S) and to 0 at distance at
@@ -76910,7 +77330,7 @@ sampled families, the sets 𝒱̊_A and the cut-offs ζ′_A come from functions
 norms are bounded as in (5). (4) The residuals add C_k n^(−k) to the right side.
 
 (5) *Each family alone.* The weighted norm does not bound one family uniformly in n: with it equal to ε, one family may
-carry (n/2π)^(1/2) ε. Step 1, Step 3 (the bounds P̃_A(τ) ≥ c/2 and dF(P̃_A) ≥ c′/2, and the tube of S_A inside
+carry (n/2π)^(1/2) ε. Step 1, Step 3 (the bounds P̃_A(τ) ≥ c/2 and dF(P̃_A) ≥ c′/2, and the tube of 𝖲_A inside
 {ζ′_A = 1}), the products of Steps 4–7 and the comparison of integral curves below use each family's sup norms. So put,
 on Σ_τ,
 
@@ -76924,8 +77344,8 @@ in (ii) of the proof of Lemma 52.30 hold for every family, with constants indepe
 Indeed P̊̃_A(τ) ≥ c and dF(P̊̃_A) ≥ c′ hold with c and c′ independent of A, P̊̃_A being continuous in (x, α_A) on the
 compact Ω × S¹; |P̃_A − P̊̃_A| ≤ C 𝒩 on Ω, so P̃_A(τ) ≥ c/2, dF(P̃_A) ≥ c′/2 and |P̃_A| + |∂P̃_A| ≤ C, and the transport
 estimate of Steps 5–7 holds along P̃_A with a constant independent of A; Θ_A is bounded; the integral curves of P̃_A
-from S_A stay within C 𝒩 of those of P̊̃_A, which trace 𝒯̊_A = D_(α_A)(S), the fields being Lipschitz uniformly in A;
-and ζ′_A = 1 at the points of Ω within ρ_*/4 of D_(α_A)(S), so for ε small the tube of S_A for P̃_A lies in the interior
+from 𝖲_A stay within C 𝒩 of those of P̊̃_A, which trace 𝒯̊_A = D_(α_A)(S), the fields being Lipschitz uniformly in A;
+and ζ′_A = 1 at the points of Ω within ρ_*/4 of D_(α_A)(S), so for ε small the tube of 𝖲_A for P̃_A lies in the interior
 of {ζ′_A = 1} for every A. The equations of family A, (52.25) differenced as in (ii) there, involve the
 metric and the unknowns of family A, and meet the other families only through the Ricci term of the second one, bounded
 as in (2). So Steps 5–7 for family A alone give, uniformly in A,
@@ -76976,7 +77396,7 @@ of that theorem, at a fixed n. At τ0, and by the bootstrap wherever the solutio
 and it is smooth and invariant, as in Step 9 there.
 
 And (iii) there, D_n satisfying the constraints and the gauge condition, gives the eikonals u_A on the tubes 𝒯_A and the
-equations stated. By (5), the integral curves of the P̃_A from the S_A stay within C (d(D) + C_k n^(−k)) of the tubes of
+equations stated. By (5), the integral curves of the P̃_A from the 𝖲_A stay within C (d(D) + C_k n^(−k)) of the tubes of
 ů, so (V2) keeps the families off the axes. At the order m′ ≥ m the inequalities of Step 8 and of (5) are linear in the
 norms of order m′, with coefficients bounded by the norm of order m (Step 9 of that proof) and uniform in n by (1)–(5),
 which gives the clause on m′, with the data step at the index 2m′. On 𝒯_A, p_A = du_A and Θ_A = □5 u_A by (iii), so the
@@ -76992,8 +77412,8 @@ below 0.02 for n = 4, 8, 16. No proof uses these values.
 ### 52.8 The high-frequency step with n families
 
 In this section g0 is a smooth class metric on Ω, and u_A and F_A ≥ 0 (A = 1, …, n) are smooth invariant functions on Ω
-with Ric(g0) = Σ_A F_A² du_A ⊗ du_A. Put ℓ_A := g0⁻¹du_A. For each A let S_A ⊂ Σ_τ0 ∩ Ω be a compact invariant set with
-supp F_A ∩ Σ_τ0 ⊂ int S_A (interior relative to Σ_τ0), let 𝒱_A be the tube of S_A for u_A and 𝒯_A ⊂ 𝒱_A that of
+with Ric(g0) = Σ_A F_A² du_A ⊗ du_A. Put ℓ_A := g0⁻¹du_A. For each A let 𝖲_A ⊂ Σ_τ0 ∩ Ω be a compact invariant set with
+supp F_A ∩ Σ_τ0 ⊂ int 𝖲_A (interior relative to Σ_τ0), let 𝒱_A be the tube of 𝖲_A for u_A and 𝒯_A ⊂ 𝒱_A that of
 supp F_A ∩ Σ_τ0, the *support* of family A (Definition 52.5). We assume that u_A is an eikonal of g0, with ℓ_A
 future directed, on a neighbourhood of 𝒱_A, and that F_A is transported by (52.5) and vanishes off 𝒯_A;
 and:
@@ -77024,7 +77444,7 @@ corrections carrying none; by induction on the stage it vanishes off 𝒯_A. The
 transported along ℓ_A with such right sides and with data vanishing off supp F_A ∩ Σ_τ0, so they vanish on the integral
 curves from points of Σ_τ0 ∖ supp F_A, that is off 𝒯_A; and the mixed harmonics are quotients of such terms by Q_j,
 pointwise. (c) Hence the phase corrections of family A, φ_A and Ψ_A enter every other equation only multiplied by
-profiles that vanish off 𝒯_A, a compact subset of the tube of int S_A, which is relatively open in Ω and lies in 𝒱_A.
+profiles that vanish off 𝒯_A, a compact subset of the tube of int 𝖲_A, which is relatively open in Ω and lies in 𝒱_A.
 These products, extended by zero, are smooth on Ω, and the norms of φ_A and Ψ_A are taken on 𝒱_A ∩ Σ_τ. The
 contraction s_A(h) := h(ℓ_A, ℓ_A), and the ℓ_A ⊗ ℓ_A component of the equation for h, use ℓ_A = g0⁻¹du_A on the whole
 of Ω.
@@ -77034,7 +77454,7 @@ m* satisfies |Q_j| ≥ 2 ν_B1 ν_B2 c* on the overlaps, c* := c − m* Ē²/Λ 
 the two-dust theorem with one transport and one phase per family, the mixed symbols bounded below on every harmonic
 used; we list what changes from two families to n.
 
-**Theorem 52.33** (The approximant with n phases.) Under (i)–(iv), for every N ≥ 1 and every
+**Theorem 52.33** (The approximant with n phases.) Under (i)–(iv), for every N ≥ 2 and every
 smooth choice of stage data, those of the pure harmonics of family A vanishing off supp F_A ∩ Σ_τ0 for every A, there
 are profiles g_1, …, g_N in (X, θ_1, …, θ_n), independent of λ, such that g_app = g0 + λ [g_1] + Σ_(l=2)^N λ^l [g_l],
 with the phases θ_A = ν_A u_A/λ, is an n-phase approximant with N stages of order K = N − 1 at every regularity k, in
@@ -77095,7 +77515,7 @@ through the bounded maps φ ↦ 𝒫([Y_B(ℓ_A, ℓ_A)] φ) of (5.4), the produ
 zero off 𝒯_B and the result restricted to 𝒱_A; on slabs of a length independent of the data the coupled map is a
 contraction in the norms on the 𝒱_A ∩ Σ_τ, by (v) (a), and Picard's theorem gives the decomposition. For the bounds of
 Step 1 of Theorem 50.19 on φ_A Y_A, write it as (χ_A φ_A) Y_A with χ_A a smooth cut-off equal to 1 on 𝒯_A
-and vanishing off the tube of int S_A, independent of λ, and apply Sobolev's inequality to χ_A φ_A on Σ_τ.
+and vanishing off the tube of int 𝖲_A, independent of λ, and apply Sobolev's inequality to χ_A φ_A on Σ_τ.
 
 (2) *The term of order λ⁻¹.* The part of order λ⁻¹ of the linearisation is ½ λ⁻¹ Σ_A s_A(h) G2^A, linear in the waves,
 as in (L1) of Lemma 50.20.
@@ -77168,7 +77588,7 @@ Lemma 52.21 (a). So f and g̃ are of class 𝔏 and 𝔉(0) = 𝒞(γ, κ). By
 Lemma 52.22, p, P, A0, A^B and 𝒮 are of class 𝔓, with parts of order λ⁰ those of the data (γ0, κ0)
 of g0. The signs: at (γ0, κ0) and α = 0, p > 0 by (V3), P = γ0^(rr) Π0^(AB) is positive definite, and 𝒮A0 > 0 with
 𝒮A^C symmetric by Lemma 52.26; by continuity in α these hold with constants p0, δ_e, A00 for |α| ≤ η0,
-and for λ ≤ λ1 the terms λ[h] change them by at most half.
+and for λ small enough the terms λ[h] change them by at most half.
 
 *The correction.* Take k := 18 in Proposition 52.28. Since 𝒞(γ, κ) = λ^(N−2)[h], ε := sup_r
 ‖𝒞(γ, κ)‖_(18) ≤ C λ^(N−2) by (C0), and ε ≤ η λ⁴ for λ ≤ λ0, as N − 2 > 4. So there is a smooth U with zero data at
@@ -77233,7 +77653,7 @@ covector of every family is within C_k n^(−k) in C¹ of the continuum's du_(α
 reflections, with supp q ∩ (Σ_τ0 × S¹) ⊂ int S″, S″ ⊂ int S′ and S′ ⊂ int S (the points at distance at least ρ′,
 respectively 2ρ′, from the complement of int S, for the distance of the chart and that of S¹, which G preserves, with ρ′
 small, will do). Fix an odd n ≥ n0, enlarged if necessary, and check the setting of Section 52.8 for g^(n), with
-S_A := S″_(α_A) and F_A := q_A^(1/2), and (i)–(iv). The tube 𝒱_A of S″_(α_A) for u_A is a compact subset of 𝒰_A, which
+𝖲_A := S″_(α_A) and F_A := q_A^(1/2), and (i)–(iv). The tube 𝒱_A of S″_(α_A) for u_A is a compact subset of 𝒰_A, which
 is relatively open in Ω, so u_A is an eikonal near 𝒱_A; it is extended to a smooth invariant function on Ω by a cut-off
 equal to 1 near 𝒱_A and vanishing off 𝒰_A. F_A is transported, and vanishes off the tube of supp F_A ∩ Σ_τ0 ⊂ int
 S″_(α_A), by Proposition 52.31 and (iii) below. Rays are compared as follows: the ray of u_A for g^(n) and that
@@ -77280,8 +77700,8 @@ For each odd n ≥ n0 choose λ_n ≤ λ0(n) such that:
    n, by non-stationary phase: du_A ≠ 0 on the support, so e^(i k ν_A u_A/λ) = (λ/(i k ν_A |du_A|²_E)) du_A·∂ e^(i k ν_A
    u_A/λ) with the Euclidean norm of the chart, and one integration by parts gains λ;
 3. ‖Σ_A ν_A du_A ⊗ [∂_(θ_A) W_A]‖²_(L²) ≤ Σ_A ‖ν_A du_A ⊗ [∂_(θ_A) W_A]‖²_(L²) + 1. The cross terms of distinct families
-   have the phases ν_A u_A ± ν_B u_B, with d(ν_A u_A ± ν_B u_B) ≠ 0, since du_A, du_B are null and not parallel on the
-   overlaps by (ii′); they tend to zero as λ → 0 at fixed n, by non-stationary phase.
+   have the phases k ν_A u_A ± k′ ν_B u_B, k, k′ ∈ {1, 2}, with nonzero differentials, since du_A, du_B are null and
+   not parallel on the overlaps by (ii′); they tend to zero as λ → 0 at fixed n, by non-stationary phase.
 
 The diagonal terms are at most C Σ_A ∫ |du_A|²_E (F_A² + F_A⁴), and F_A² = (2π/n) q(·, α_A) + O(n^(−k)) on the tubes by
 Proposition 52.31; so they are at most C Σ_A (2π/n) ∫ q(·, α_A) |du_(α_A)|²_E + C/n + O(n^(1−k)), and the sum is
@@ -77437,8 +77857,9 @@ r² dϑ² there. For |α| < 0.7 put k(α) := 3 sin α and
 
 Since f/r² = (r² − 1)/r⁴ ≤ 1/4, with equality at r² = 2 only, and k² < 9 sin² 0.7 < 3.74 < 4, the square root is smooth
 and positive on r > 1. We extend u to a smooth invariant function on Ω × S¹ that agrees with (52.29) on
-{r ≥ 2} × [−0.65, 0.65]; only its values on a neighbourhood in Ω × S¹ of the (x, α) with x in the tubes of the set S
-below, in r ≥ 2.64 and |α| ≤ 0.6, enter.
+{r ≥ 2, |ϑ − π/4| ≤ 0.6} × [−0.65, 0.65], which stays off the axes, where ϑ is not differentiable in x; only its values
+on a neighbourhood in Ω × S¹ of the (x, α) with x in the tubes of the set S below, in r ≥ 2.64, |ϑ − π/4| ≤ 0.5775
+and |α| ≤ 0.6, enter.
 
 **Proposition 52.40** (The theorem is not vacuous.) Let g0 be Tangherlini of mass 1 in the chart of
 Section 2.2 with μ ≡ 1, and Ω the domain with τ0 = 0, τ_end = 3, a = 4/5 and V = 5. Let F0 ≥ 0 be a smooth
@@ -77483,8 +77904,9 @@ for the orbit part (1 + 𝔪) dr² + r² dϑ² of γ, its angle β0 from the out
 which decreases on r² > 2 + √5 and is > 0.249 on [2.64, 3.36]. There |𝔗| ≤ 1.7 · 1.0694/(2.64 · 0.8485) < 0.82, since
 𝔪 > 0.0885 there, so cos²β0 = (1 + 𝔗²)⁻¹ > 0.59; and dk/dα = 3 cos α ≥ 3 cos 0.6 > 2.47. Hence ∂_α β0 = cos²β0 ∂_k 𝔗
 dk/dα > 0.59 · 0.249 · 2.47 > 0.36 =: b_* on S, and β0(x, ·) is increasing, so injective: the field is labelled by
-initial direction. The tubes of S lie in r ≥ 2.64, so u is an eikonal in each label, with ℓ_α future directed, on the
-neighbourhood ({r > 2} × (−0.65, 0.65)) ∩ (Ω × S¹) of 𝒟(S).
+initial direction. The tubes of S lie in r ≥ 2.64, and in |ϑ − π/4| ≤ 0.18 + 0.3975 = 0.5775 by (V2) below, so u is an
+eikonal in each label, with ℓ_α future directed, on the neighbourhood ({r > 2, |ϑ − π/4| < 0.6} × (−0.65, 0.65))
+∩ (Ω × S¹) of 𝒟(S).
 
 *(V2).* A ray from S̃ is in Ω only while r ≤ b(τ) = 9 − 2τ, and r ≥ 2.64 + 0.56 τ on it, so only for τ ≤ 6.36/2.56 <
 2.49. Over that time |ϑ − ϑ0| ≤ ∫_0^2.49 1.7 (2.64 + 0.56 s)⁻² ds = (1.7/0.56)(1/2.64 − 1/4.0344) < 0.3975. So on the
@@ -77767,11 +78189,11 @@ coefficients that are bounded with all their derivatives on compact sets. On the
 σ_i = 0, the generators being shear-free, and a = 2 Θ_h = 2 L(R)/R is the coefficient of Lemma 50.11.
 
 **Proposition 52.47** (The high-frequency step with a radial pair.) Let Ω be a domain of the type
-(2.8), let g0, u_A, F_A and S_A (A = 1, …, n) be as in the setting of Section 52.8, with Ric(g0) =
+(2.8), let g0, u_A, F_A and 𝖲_A (A = 1, …, n) be as in the setting of Section 52.8, with Ric(g0) =
 Σ_A F_A² du_A ⊗ du_A + Σ_𝔨 F_𝔨² dϕ_𝔨 ⊗ dϕ_𝔨 in place of its equation, and let (ϕ_𝔨, F_𝔨), 𝔨 ∈ {in, out}, the *radial
 pair*, be two further families: ϕ_𝔨 an eikonal of g0 on the whole of Ω with g0⁻¹dϕ_𝔨 future directed (after the sign
 change of Definition 52.5 where needed), F_𝔨 smooth, of either sign, and transported by (52.5), and
-S_𝔨 := Σ_τ0 ∩ Ω, so that 𝒱_𝔨 = Ω. Assume (i) for all n + 2 families; (ii′) for every pair among them, with the
+𝖲_𝔨 := Σ_τ0 ∩ Ω, so that 𝒱_𝔨 = Ω. Assume (i) for all n + 2 families; (ii′) for every pair among them, with the
 frequencies of all n + 2 families in the hierarchy of (ii′); (iii) and (iv) for the n families; (V3) on Σ_τ0; and
 
 - (iii′) the wave of family 𝔨 is the wave of Definition 52.42 at its frequency with a parallel polarisation
@@ -77853,7 +78275,7 @@ the amplitudes F_in := A env(v)/(√3 R^(3/2)) and F_out := A₂ env₂(ϕ_out)/
 sign, as env and env₂ are). They are transported by (52.5): ℓ_𝔨(ϕ_𝔨) = 0, ℓ_𝔨(R^(−3/2)) = −(3/2)
 R^(−5/2) ℓ_𝔨(R), and □5 ϕ_𝔨 = 3 ℓ_𝔨(R)/R by the formula for □_(g0) in the proof of Lemma 50.11, so 2
 ℓ_𝔨(F_𝔨) + (□5 ϕ_𝔨) F_𝔨 = 0. Assume that the outgoing packet does not reach the inner sphere, {u1 ≤ ϕ_out ≤ u2} ∩ Ω₂ ∩
-{R = a} = ∅, and let η, S_in, S_out, the tubes 𝒯̊_in := {v_start − η ≤ v ≤ v_end + η} ∩ Ω₂ and 𝒯̊_out := {u1 − η ≤ ϕ_out
+{R = a} = ∅, and let η, 𝖲_in, 𝖲_out, the tubes 𝒯̊_in := {v_start − η ≤ v ≤ v_end + η} ∩ Ω₂ and 𝒯̊_out := {u1 − η ≤ ϕ_out
 ≤ u2 + η} ∩ Ω₂ and the adapted lateral boundaries be those of Corollary 51.39. A *field for g0* is a smooth
 invariant function F ≥ 0 on (Σ_τ0 ∩ Ω₂) × S¹, labels u, a smooth invariant function on Ω₂ × S¹, and a compact set S ⊂
 (Σ_τ0 ∩ Ω₂) × S¹, each S_α invariant under T² and both reflections, with supp F ⊂ int S, such that (V1) and (V2) hold for
@@ -77930,12 +78352,14 @@ points where the inner boundary meets an axis only the ingoing family has tubes,
 most the outgoing family. The changes that the proof of Theorem 51.38 makes to that of
 Theorem 51.22 are these: for the pair, the right side S^ax_𝔨 of its Raychaudhuri equations near the
 axes, the leaves of Lemma 51.33 and Step 10; for the domain, the adapted boundaries and, in Step 9 at
-a fixed n, the domain of dependence and the restarts; and, for every family, Step 3 with the tube of T_(τ0,U)(S_A), which
-is that of S_A here, T_(τ0,U) being the identity by (2), and Step 6 with the cut-off of each family other than the one to
-which a boundary B is adapted vanishing on the sets 𝒰_(r_B), r_B ≤ δ_B ≤ δ/4, about the points where B meets an axis;
-here the sets 𝒱_B of Definition 51.37 are taken within δ of the axes and δ_B ≤ δ/4 for the δ of (V2), which that
-definition allows, as it fixes both only by conditions of smallness. The cut-offs of the labels, the ζ′_A, vanish within
-δ of the axes, so they meet this, and those of the pair meet it by the packet hypothesis, as in Corollary 51.39.
+a fixed n, the domain of dependence and the restarts; and, for every family, Step 3 with the tube of T_(τ0,U)(𝖲_A),
+which is that of 𝖲_A here, T_(τ0,U) being the identity by (2), and Step 6 with the cut-off of each family other than
+the one to which a boundary B is adapted vanishing on the sets 𝒰_(r_B), r_B ≤ δ_B ≤ δ/4, about the points where B
+meets an axis,
+and the cut-off of that family equal to 1 near the set 𝒦̊_B of that step; here the sets 𝒱_B of Definition 51.37 are
+taken within δ of the axes and δ_B ≤ δ/4 for the δ of (V2), which that definition allows, as it fixes both only by
+conditions of smallness. The cut-offs of the labels, the ζ′_A, vanish within δ of the axes, so they meet this, no
+boundary being adapted to a label, and those of the pair meet it by the packet hypothesis, as in Corollary 51.39.
 The localisation of the labels does not meet the other changes. Their cut-offs vanish within δ of the axes, and the
 adapted boundaries differ from those of Ω₂ only there, the maps T_(τ,U) of Definition 51.37 being the identity off
 the sets 𝒱_B, which lie within δ of the axes. Their transport fields, with the cut-offs that the proofs of
@@ -77967,9 +78391,9 @@ alone, uniformly in n, as in the statement of Proposition 52.31.
 reference on Σ_τ0, so the normalisation of the phases by constants is trivial and the normalised radial phases take the
 values c_B(τ0) of Corollary 51.39 on {R = a} and on {R = b(τ0)}. So the leaves of the pair on Σ_τ0 are the
 spheres, the map T_(τ0,U) of Definition 51.37 is the identity, a datum on Σ_τ0 ∩ Ω₂ suffices, and the condition on
-the supports is supp q_A ∩ Σ_τ0 ∩ Ω₂ ⊂ S_A (the last paragraph of Definition 51.37, the last sentence of
-Corollary 51.39). It holds: the radial densities are those of g0, supported in S_in and S_out, and the density of
-each label lies in its set S_A := S_(α_A), in which supp F lies, off the axes. The metric data are corrected by
+the supports is supp q_A ∩ Σ_τ0 ∩ Ω₂ ⊂ 𝖲_A (the last paragraph of Definition 51.37, the last sentence of
+Corollary 51.39). It holds: the radial densities are those of g0, supported in 𝖲_in and 𝖲_out, and the density of
+each label lies in its set 𝖲_A := S_(α_A), in which supp F lies, off the axes. The metric data are corrected by
 Proposition 52.28 with λ = 1 and no phases. Its 𝔉(0) is minus the constraint stress of the field, of size
 ε² in every norm ‖·‖_(j), since the data of g0 satisfy the constraints with the stress of the pair (for the n-dust data,
 add the quadrature error of Lemma 52.29); the signs hold by (V3) for the round slice of g0, whose spheres
@@ -78040,7 +78464,7 @@ enters Ω_ε^𝔡, and one that leaves Ω_ε^𝔡 never returns. (H2′) of Theo
 Proposition 52.28 as in (2), with 𝔉(0) a quadrature error of Lemma 52.29. Its radial phases
 are those of g_ε, equal to those of g0 on Σ_τ0, and its label phases are those of g_ε, so its normalised radial phases
 take the values c_B(τ0) of the adapted boundaries of Ω₂^𝔡 there, T_(τ0,·) is the identity and the datum on Σ_τ0 ∩ Ω₂^𝔡
-suffices (the last paragraph of Definition 51.37); its densities satisfy supp q_A ∩ Σ_τ0 ∩ Ω₂^𝔡 ⊂ S_A, the radial
+suffices (the last paragraph of Definition 51.37); its densities satisfy supp q_A ∩ Σ_τ0 ∩ Ω₂^𝔡 ⊂ 𝖲_A, the radial
 ones being those of g_ε, equal to those of g0 on Σ_τ0, and those of the labels lying in the sets S_(α_A). We apply
 Proposition 52.31 with the reference (g_ε, ε F^ε, u^ε), its radial pair and the domain Ω_ε^𝔡, and d = 0, its
 proof changed as in (1) of part (a), with g_ε and Ω_ε^𝔡 in place of g0 and Ω₂. It gives the developments g^(n) on their
@@ -78106,9 +78530,9 @@ of rays, the absolute value of g^(n)⁻¹(dϕ_in^(n), dϕ_out^(n)) is at least c
 Λ = Λ(n) is chosen as there.
 
 *The setting of Section 52.8, (iii), (iv), (iii′) and (vi).* The setting holds for the labels of g^(n) as in the
-proof of Theorem 52.10, with the sets S_A := S″_(α_A) of that proof and u_A extended off its tube by a cut-off, which
+proof of Theorem 52.10, with the sets 𝖲_A := S″_(α_A) of that proof and u_A extended off its tube by a cut-off, which
 changes neither Ric(g^(n)) nor (52.5); their waves are those of that proof, and their sets 𝒱_A lie
-within C n^(−k) of D_(α_A)(S) for g_ε, hence at distance at least δ/2 from the axes for n large. For the pair, S_𝔨 :=
+within C n^(−k) of D_(α_A)(S) for g_ε, hence at distance at least δ/2 from the axes for n large. For the pair, 𝖲_𝔨 :=
 Σ_τ0 ∩ Ω₂′ and 𝒱_𝔨 = Ω₂′, ϕ_𝔨^(n) is an eikonal of g^(n) on the whole of Ω₂′ (Proposition 52.49 (b)),
 and ϕ_𝔨^(n) = ϕ_𝔨 on Σ_τ0, functions of R = r with nonzero derivative, since dv(∂_R) = 1 and dϕ_out(∂_R) < 0 on Σ_τ0
 (proof of Corollary 51.39: dϕ_out(∂_R) = (1 − R_v)/R_u with R_v ≤ ½, and R_u < 0 by
@@ -78127,8 +78551,9 @@ C¹ norm of g^(n)), and ν_𝔨³ c_𝔨 ≤ C F_𝔨² as for the labels; so th
 
 *The diagonal.* It is that of the proof of Theorem 52.10, with the n + 2 families and Ω₂′ in place of Ω. The two
 radial terms add at most C to ‖Σ ν du ⊗ [∂_θ W]‖²_(L²), independently of n; the cross terms between a radial family and
-any other family have the phases ν ϕ_𝔨 ± ν′ u′, with nonzero differentials, the covectors being null and not parallel on
-the overlaps by (ii′), and they tend to zero at fixed n by non-stationary phase. With Proposition 52.49
+any other family have the phases k ν ϕ_𝔨 ± k′ ν′ u′, k, k′ ∈ {1, 2}, with nonzero differentials, the covectors being
+null and not parallel on the overlaps by (ii′), and they tend to zero at fixed n by non-stationary phase. With
+Proposition 52.49
 (b), |g_i − g_ε| ≤ 1/n_i + C_k n_i^(−k) and |∫ η_j · (∂g_i − ∂g_ε)| ≤ 1/n_i + C_k n_i^(−k) ‖η_j‖_(L¹) for g_i :=
 g^(n_i)_(λ_(n_i)), and ‖∂g_i‖_(L²) is bounded independently of i. So g_i → g_ε uniformly and ∂g_i ⇀ ∂g_ε weakly in
 L²(Ω₂′); each g_i is smooth, vacuum and invariant under T² and both reflections. ∎
@@ -78189,8 +78614,9 @@ characteristic data of Section 53.16.1: e^(2σ) = 1/2 on the cones 𝒞_out = {u
 shell 𝒜(v) = 3.6 b(v; 3, 4.5) on 𝒞_out, the outgoing packet ℬ(u) = 1.7 b(u; 5.7, 7.2) on 𝒞_in, and at the corner
 R = 5, R_u = −0.47, R_v = 1/2 and mass 3/2. In the chart (v̂, R) of (53.89) it reads g0 = −q² f dv̂² + 2q
 dv̂ dR + R² dΩ₃², q := e^ψ, f = 1 − μ/R². Region I is {u ≤ u1}, u1 = 5.7, where ψ = 0 and g0 is ingoing Vaidya
-(Lemma 53.145); region III is {u ≥ u2}, u2 = 7.2, past the outgoing packet, where ψ = ψ_III(v̂) and
-μ = μ3 ∈ [0.8220998, 0.8221253] (Lemma 53.129 (e), Theorem 53.139 (a)).
+(Lemma 53.145); region III is {u ≥ u2}, u2 = 7.2, past the outgoing packet; on its part with v < 3,
+which contains its points on Σ_τ0 (Lemma 53.129 (f), Lemma 53.145 (c)),
+ψ = ψ_III(v̂) and μ = μ3 ∈ [0.8220998, 0.8221253] (Lemma 53.129 (e), Theorem 53.139 (a)).
 
 *The background as two-dust data.* g0 is the background of Definition 50.1, written in the normalisation
 e^(2σ) = 1/2 of the cones, which Lemma 50.7 (b) allows; its advanced time is v̂. The parameters
@@ -78292,7 +78718,8 @@ chart becomes −f dv² + 2 dv dR + R² dΩ₃². In (53.2), ψ_R = 0, f_v̂ = 0
 form. ∎
 
 On Σ_τ0 every point has qf < 1 (Section 53.1), so K^l_l < 0 there and Rácz's split
-(Theorem A.15) is hyperbolic exactly where N_κ < 0. In region I, q = 1 and (53.2) reduces to
+(Theorem A.15) is hyperbolic where N_κ < 0 and, by the argument at the start of
+Section 53.17, not hyperbolic where N_κ > 0. In region I, q = 1 and (53.2) reduces to
 the formulas of Lemma 53.148.
 
 **Proposition 53.2** (The band.) Rácz's split, for the foliation of Σ_τ0 by the round spheres, is
@@ -78319,8 +78746,9 @@ Proposition 53.144 and Σ′ := {v̂ − R − φ(R) = τ0, 0.70 ≤ R ≤ b(τ0
 π/2 − ϑ1}. Take invariant free data ([Rac16, (4.28)], quoted in Theorem A.15) on Σ′ equal to the
 background's outside 𝒫 and ε-close to them in C^∞, whose matter part e, p_i is that of null dust: of the background's
 two families, with their phases and with densities ≥ 0, and of any number of further families, each with an invariant
-phase that is an eikonal of the background, smooth with nonzero differential on a neighbourhood of the part of
-Σ′ ∪ Σ_τ0 with R ≤ 6, and with a density ≥ 0 supported in 𝒫. Take (k_i, K^l_l) at R = R2 equal to the background's.
+phase that is an eikonal of the background, smooth with nonzero differential on a neighbourhood of the set of points
+with R ≤ 6 between Σ′ and Σ_τ0, both included,
+and with a density ≥ 0 supported in 𝒫. Take (k_i, K^l_l) at R = R2 equal to the background's.
 For ε small the system (4.16), (3.2) of [Rac16] has a unique solution on 0.70 ≤ R ≤ R2. The data it determines, extended
 by the background's data for R ≥ R2, satisfy the constraints on Σ′, and equal the background's outside the domain of
 influence, for that system, of 𝒫. There is c_* > 0, depending only on R2, such that this domain lies in the set of
@@ -78470,7 +78898,7 @@ the normalisation in Definition 51.37 vanish, and at the points of B ∩ Σ′ i
 about the points of B on the axes, for a component B adapted to a family A, the datum's phase of A is ů_A, which equals
 c_B(0) there. By the last paragraph of Definition 51.37, T_(0,U) is the identity and a datum on Σ′_L suffices; the
 constraints and the gauge condition are required on Σ′_L, and the condition on the supports in Theorem 51.38
-is supp q_A ∩ Σ′_L ⊂ S_A for every A. It holds: outside 𝒫_G the densities of the background's families are the
+is supp q_A ∩ Σ′_L ⊂ 𝖲_A for every A. It holds: outside 𝒫_G the densities of the background's families are the
 background's, and those of the further families vanish. The sets 𝒱_B may be taken in {R < 0.8} for the inner component
 and in {R > 5.9} for the outer one, whose spheres have R ≥ 6 − 2δ1 ≥ 5.98. Each T_(s,U) is a diffeomorphism equal to the
 identity outside them, so it maps their union onto itself, and the adapted domain Ω_U of the development agrees with Ω_L
@@ -79087,7 +79515,7 @@ For E(∂_ϑ, ∂_ϑ) and E(L̲, ∂_v) we use R(X, Y)Z := ∇_X∇_Y Z − ∇_
     Ric(Y, Z) = −(2Ω²)⁻¹ (g(R(L̲, Y)Z, ∂_v) + g(R(∂_v, Y)Z, L̲)) + γ_ϑ⁻¹ g(R(∂_ϑ, Y)Z, ∂_ϑ)
                 + Σ_i e^(−2ϰ_(i+1)) g(R(K_i, Y)Z, K_i),
 
-the trace in the frame. Lemma Lemma 53.13 gives, by a direct calculation,
+the trace in the frame. Lemma 53.13 gives, by a direct calculation,
 
     e^(−2ϰ_(i+1)) g(R(K_i, ∂_ϑ)∂_ϑ, K_i) = −(∂_ϑ²ϰ_(i+1) + (∂_ϑϰ_(i+1))² − ∂_ϑϰ_1 ∂_ϑϰ_(i+1)) + (γ_ϑ/(2Ω²))(χ_1χ̲_(i+1)
                                          + χ̲_1χ_(i+1)),
@@ -79351,10 +79779,12 @@ field ∂_τ = ½((u + δ_c)∂_u + (v + δ_c)∂_v) is future timelike for g_e 
 On 𝒰, min(u + δ_c, v + δ_c) ≤ √c_+ ≤ δ_1/4 and u + δ_c ≥ δ_c²/(4(l_v + 2δ_1)), so 𝒰 is a compact subset of the interior
 of 𝒮 inside the chart. Its boundary consists of Σ_init ∩ 𝒰, of a piece of {τ = τ_+} and of pieces of the two far cuts,
 with conormals dτ, du + κdv and dv + κdu; g_e⁻¹ of each with itself is negative (g_e^(uv) = −e^(−2σ_e) is the only entry
-of g_e⁻¹ pairing du, dv), uniformly on 𝒰, so these pieces are spacelike, with 𝒰 to their past, for g_e and for every
-Lorentzian metric close enough to g_e in C⁰. Every metric of the form (53.7) has g^(uu) = g^(vv) = 0 and
+of g_e⁻¹ pairing du, dv), uniformly on 𝒰, so these pieces are spacelike, with 𝒰 to the future of Σ_init ∩ 𝒰 and to
+the past of the other pieces, for g_e and for every Lorentzian metric close enough to g_e in C⁰. Every metric of
+the form (53.7) has g^(uu) = g^(vv) = 0 and
 g^(uv) < 0, so dτ, du + κdv and dv + κdu are timelike for it and positive on ∂_τ; so these pieces are also spacelike,
-with 𝒰 to their past, for every Lorentzian metric close enough in C⁰ to Ĝ below, which case (II) uses. On 𝒰, 2C_* e^(τ/2)
+with 𝒰 on the same sides, for every Lorentzian metric close enough in C⁰ to Ĝ below, which case (II) uses.
+On 𝒰, 2C_* e^(τ/2)
 ≤ 2C_*√c_+ ≤ η/2, and the corner sphere S_c, where τ = 2 ln δ_c, lies in 𝒰, with F ∩ 𝒰 ⊂ {τ ≥ 2 ln δ_c}.
 
 In case (I) put δ_* := √c_+/2 and take δ_c so small also that δ_c(l_u + l_v + 1) ≤ c_+/2; then the set G_* of
@@ -80286,7 +80716,7 @@ Lemma 53.33, a linear equation whose coefficients are given by the induced funct
 the corner is e3β + e^(−α)∂_ϑb, given by the functions on N_i. On N_i, α, β, b, ϖ̲, q_out, Ψ, Ψ_3, Ψ′_1 are given by
 the induced functions, and η and χ solve (F5) and (F4) along the integral curves of e3, with Ric_31 = M_31 and
 Ric_11 = M_11, linear transport equations with initial values at u = u_c given by the functions on N_o (η = ζ + e1α
-and χ = e4β there). Each integral curve of D_3 = ∂_u + b∂_ϑ in N_i starts on the corner circle, so these values are
+and χ = e4β there). Each integral curve of D_3 = ∂_u + b∂_ϑ in N_i starts on the corner sphere, so these values are
 determined.
 
 (b) (iii) is (a) for g and the data, together with Proposition 53.34 (a); the values at u = 0 or v = 0 used in
@@ -80487,7 +80917,7 @@ derivatives are bounded on 𝒯 × [η0, π/2 − η0] and the change of angle h
 given by Proposition 53.37 for this Λ and κ := η0, and L := σ/2.
 
 *The corner step.* Let 𝒬 = [u_c, u_c + l_u] × [v_c, v_c + l_v] ⊂ 𝒯 with l_u, l_v ≤ σ and edges N_o, N_i, and assume: F
-is geometric to first order at the points of the corner circle {(u_c, v_c)} × (0, π/2); N_o × (0, π/2) is contained in
+is geometric to first order at the points of the corner segment {(u_c, v_c)} × (0, π/2); N_o × (0, π/2) is contained in
 a set on which F is geometric, or u_c = 0; and N_i × (0, π/2) is contained in a set on which F is geometric, or v_c =
 0. We show that F is geometric on 𝒬 × (0, π/2). On N_o take the functions Ω, γ_ϑ, b, A_c, A_s, q_in formed from F, and
 on N_i the functions Ω, γ_ϑ, b, A_c, A_s, q_out. Where an edge lies in 𝒞_out or 𝒞_in these are the cone data (Step 3),
@@ -80925,7 +81355,8 @@ tangent to it, so θ_S = −tr_(TS)∇²v = □_Ĝ(−v) = div_Ĝ P̂_in = Θ̂_
 (ii), over every disc on which a sphere meets M3 in a graph, the spheres are the leaves. ∎
 
 **Lemma 53.46** (The planar shear on unions of arcs of leaves.) In a chart as above, let ů be a smooth
-class solution near Σ_s, and let δ, the balls 𝔅 ⊂ 𝔅′ and C_L be those of Lemma 51.33 and
+G-invariant state near Σ_s, for instance a class solution, and let δ, the balls 𝔅 ⊂ 𝔅′ and C_L be those of
+Lemma 51.33 and
 Definition 51.37 for ů at a point p of axis 2 with ρ1(p) > 0, δ decreased, depending only on 𝔅′ and the chart, so
 that 8C_Lδ ≤ 1, that ξ ∈ [1/2, 2] in step (1) of the proof, and that the A-leaves of the states of 𝔅′ through the
 points of the axis within 2δ of p are graphs over 𝔻_(2δ). Let U, U′ ∈ 𝔅′ be states on Σ_s, U including ∂g among its
@@ -81029,18 +81460,21 @@ Then: (1) Q1 ⊂ 𝔗(s* − 1), the terms in β vanishing on Q1; and 𝔗(s*) �
 the chart: on it v + δ_c ≤ l_v + δ_1, so τ ≥ τ_init gives u + δ_c ≥ e^(τ_init − 2M)/(l_v + δ_1), and likewise v + δ_c
 is bounded below. Its boundary consists of pieces of Σ_init, of Σ_(s*) and of the two far cuts, with the conormals dτ,
 du + κdv and dv + κdu, timelike and positive on future causal vectors for g_e, for every metric of the form
-(53.7) and for the Lorentzian metrics C⁰-close to g_e; so these pieces are spacelike, with 𝒰^♯ to their
-past. (3) Every slice of 𝒰^♯, of P ∩ 𝒰^♯ and of 𝔗(s) is a union of spheres {(u, v)} × S³, these sets being defined by
+(53.7) and for the Lorentzian metrics C⁰-close to g_e; so these pieces are spacelike, with 𝒰^♯ to the
+future of Σ_init and to the past of the other pieces. (3) Every slice of 𝒰^♯, of P ∩ 𝒰^♯ and of 𝔗(s) is a union of
+spheres {(u, v)} × S³, these sets being defined by
 conditions on (u, v); for s > τ_c the slice of 𝔗(s*) in Σ_s is bounded by S_o(s) and S_i(s) only. Every time that is a
 function of (u, v), increasing in both, has (3) and the property of Lemma 53.45 (i); the choice
 (53.38) makes 𝔗(s*), whose slices are bounded by sections of the two cones only, contain the whole of Q1
 while meeting the cones only where the data are given.
 
 *The system.* In case (I) of Section 53.4.4 take Δ of Lemma 53.44 (c) with δ_e := δ_c/8, extended
-by 0 to Q^♯, smoothly, as it vanishes outside {|u| ≤ 2δ_e} ∪ {|v| ≤ 2δ_e} and 2δ_e < δ_1, so that Δ vanishes near
-Σ_init, where (u + δ_c)(v + δ_c) ≤ δ_c²/4 as the terms in β are nonnegative; χ := χ_𝒰, with no factor χ_ϑ, equal to 1
+by 0 to Q^♯, smoothly, as it vanishes outside {|u| ≤ 2δ_e, v ≥ −2δ_e} ∪ {|v| ≤ 2δ_e, u ≥ 0} and 2δ_e < δ_1, so
+that Δ vanishes near Σ_init, where (u + δ_c)(v + δ_c) ≤ δ_c²/4 as the terms in β are nonnegative; χ := χ_𝒰, with no
+factor χ_ϑ, equal to 1
 on a neighbourhood 𝒰_1 of 𝒰^♯ and supported in a compact set 𝒰_2 in the interior of Q^♯ in the chart; θ equal to 1 on a
-neighbourhood of 𝒰^♯ and supported in 𝒰_1; and Ů, Û, 𝐔_c := 𝐔̊, ϒ and A^μ_♭ as there. Let 𝒰_3 be a compact
+neighbourhood of 𝒰^♯ and supported in 𝒰_1; and Ů, Û, 𝐔_c := 𝐔̊, ϒ and A^μ_♭ as there, with
+χ_♭ supported in Q^♯ in place of 𝒮. Let 𝒰_3 be a compact
 neighbourhood of 𝒰_2 in the interior of Q^♯ in the chart, and ρ_- the least value of |y| on 𝒰_3. By compactness, as in
 step (4) of the proof of Lemma 53.4, there are δ ∈ (0, ρ_-/4] and balls 𝔅 ⊂ 𝔅′ about Ů for which
 Lemma 51.33, for both families, and Lemma 53.46 hold near every point p ∈ 𝒰_2 of an axis
@@ -81378,7 +81812,8 @@ most Cε in C^(m_1). So the cone data are cone data through the axes in the norm
 C^(m_1), with nonnegative densities, and Theorem 53.41 applies. ∎
 
 **Remark 53.57** (What the constants depend on.) Lemma 53.45 and Lemma 53.46
-use no smallness: the constant of (53.37) depends only on the ball 𝔅′ about a solution, that is on bounds
+use no smallness: the constant of (53.37) depends only on the ball 𝔅′ about a smooth state,
+that is on bounds
 of the states in C² and on the lower bound of |p_A(∂_z)| at the axis, and on the chart, and not on the set O.
 Lemma 53.53 uses no smallness of either solution, only the leaf constants of the first one near the
 times up to which the two agree. Lemma 53.44 uses no smallness except for the Lorentzian character of Ĝ, and
@@ -81400,9 +81835,10 @@ smallness. (ii) *Further families.* Only the two families
 adapted to the double-null gauge are treated. A further family with a density at a point where a cone meets an axis
 would need the sections of that cone by the slices to be among its leaves, which for a solution, whose leaves are the
 level sets of its phase (Lemma 51.33), requires its phase to be constant on them; one whose density
-reaches an axis inside F would need its expansion defect to be estimated on a region that contains a whole
-neighbourhood of the axis on which its cut-off ζ_A equals 1, as in Step 10 of the proof of Theorem 51.38,
-while ζ_A must vanish near the points where the cones meet the axes. Neither case is treated here, nor are further
+reaches an axis inside F would need its expansion defect to be estimated on a region on which its cut-off ζ_A equals 1
+and which contains, with each of its points near the axis, the arc of the leaf through that point from the axis, as in
+Step 10 of the proof of Theorem 51.38, while ζ_A must vanish near the points where the cones meet the axes.
+Neither case is treated here, nor are further
 families whose densities avoid the axes; Section 53.7 treats them, with a closure time for each further family and
 an evolution time bent near the axes, when each carries density only where it crosses a cone and none near the circles
 in which the corner sphere meets the axes (Theorem 53.73), and shows that this construction does not apply to a
@@ -81444,8 +81880,8 @@ on {τ0 ≤ τ_0′}, τ_0′ := ln(9δ_c²/16) > τ_init (Section 53.4.4); the 
 𝔄_χ(Û) of (53.19), with 𝐔_c := 𝐔̊, ϒ, r_0 and A^μ_♭. Let k ≥ 9, m_0 := 6k + 18 and m_1 := 12k + 42 be
 the numbers of Theorem 53.41, and let the cone data through the axes, of size ε in C^(m_1), be extended to N_o and
 N_i by Lemma 53.43 (c), with the further sources of Lemma 53.62 (a). C and the smallness
-conditions depend only on k, u_1, v_1, δ_1, the background, the background phases of the further families and the
-numbers fixed below in terms of these, and not on ε.
+conditions depend only on k, u_1, v_1, δ_1, the background, the background phases of the further families, the
+sets 𝒦_A′ of Theorem 53.73 and the numbers fixed below in terms of these, and not on ε.
 
 #### 53.7.1 Further families and their type at an axis
 
@@ -81509,17 +81945,24 @@ above, a family of ingoing type at axis i whose density is nonzero at points of 
 circle has integral curves that come arbitrarily close to its tangency set on N_i.
 
 *Carrying a family near its tube.* For a further family A let 𝒦_A′ be as in Theorem 53.73, a compact G-invariant
-neighbourhood of 𝒦_A in N satisfying (F-a) and (F-b). Fix δ_2, η_2 > 0 and let 𝒦_A^♯ be the union of 𝒦_A′ and, near each
-axis i at which A crosses an edge, of the caps {ρ_i ≤ 3δ_2} of the sections {ů_A = c} of that edge, the background's
-A-sections, that meet the η_2-neighbourhood of 𝒦_A′ ∩ {ρ_i ≤ 3δ_2} in the edge; for δ_2 and η_2 small it is compact,
-G-invariant and satisfies (F-a) and (F-b), lying near 𝒦_A′. Let 𝒯̊_A be the union of the integral curves of P̊_A in F ∩
-𝒰^♯ from 𝒦_A^♯, and let B_A be the set of the points within 2δ_e, in u or in v, of the points of 𝒦_A on the same
-generator of N, which contains the support of the density of the formal state below. Let ξ_A be a smooth G-invariant
-function, supported in the interior of 𝒰_1 and equal to 1 on a neighbourhood of 𝒯̊_A ∪ B_A, whose support meets N only
-in the crossing sets and does not meet the set 𝒲 of Lemma 53.61 for 𝒦′ := 𝒦_A^♯, 𝒲 being taken disjoint from
-B_A, as we may, shrinking it. This is possible: 𝒯̊_A ∩ N = 𝒦_A^♯ ∩ 𝒰^♯, since a curve that leaves N_o into F has u > 0
-afterwards and one that leaves N_i has v > 0, both being transverse to the edge at the start by (F-b); B_A ∩ N = 𝒦_A;
-and 𝒯̊_A ∪ B_A is compact and disjoint from the tangency sets. In the system below the rows (Aug2)–(Aug4) of family A
+neighbourhood of 𝒦_A in N satisfying (F-a) and (F-b). Fix δ_2, η_2 > 0 and let 𝒦_A^♯ be the union of the set
+of the points of N at distance at most η_2 from 𝒦_A′ and, near each axis i at which A crosses an edge, of the caps
+{ρ_i ≤ 3δ_2} of the sections {ů_A = c} of that edge, the background's A-sections, that meet the η_2-neighbourhood
+of 𝒦_A′ ∩ {ρ_i ≤ 3δ_2} in the edge; for δ_2 and η_2 small it is compact, G-invariant and satisfies (F-a) and (F-b),
+lying near 𝒦_A′, which is compact and satisfies them, the crossing sets being open. Let 𝒯̊_A be the union of the
+integral curves of P̊_A in F ∩
+𝒰^♯ from 𝒦_A^♯. Fix η_A ∈ (0, δ_e] so small that A crosses N_o at (0, v, ω) and N_i at (u, 0, ω) for u, v ∈ [0, 2η_A]
+whenever (0, 0, ω) ∈ 𝒦_A′, as we may, the crossing sets being open and containing the compact set 𝒦_A′ ∩ S_c by (F-b);
+η_A depends only on 𝒦_A′, ů_A and the background. Let B_A be the set of the points (u, v, ω) with |u| ≤ 2η_A and (0, v,
+ω) ∈ 𝒦_A, with u ≥ 0, |v| ≤ 2η_A and (u, 0, ω) ∈ 𝒦_A, or with |u|, |v| ≤ 2η_A and (0, 0, ω) ∈ 𝒦_A, which contains the
+support of the density of the formal state below. Let ξ_A be a smooth G-invariant function, supported in the interior of
+𝒰_1 and equal to 1 on a neighbourhood of 𝒯̊_A ∪ B_A, whose support meets N only in the crossing sets and does not meet
+the set 𝒲 of Lemma 53.61 for 𝒦′ := 𝒦_A^♯, 𝒲 being taken disjoint from B_A, as we may, shrinking it. This is
+possible: 𝒯̊_A ∩ N = 𝒦_A^♯ ∩ 𝒰^♯, since a curve that leaves N_o into F has u > 0 afterwards and one that leaves N_i has
+v > 0, both being transverse to the edge at the start by (F-b); B_A ∩ N is 𝒦_A together with the segments {0} × [0,
+2η_A] × {ω} and [0, 2η_A] × {0} × {ω} of the generators through the points (0, 0, ω) of 𝒦_A ∩ S_c, so it is compact,
+satisfies (F-b) by the choice of η_A, and satisfies (F-a), as it meets S_c only in 𝒦_A; and 𝒯̊_A ∪ B_A is compact and
+disjoint from the tangency sets. In the system below the rows (Aug2)–(Aug4) of family A
 are multiplied by ξ_A and completed by 1 − ξ_A times the first-order form of P̄_A·∂, P̄_A of Section 53.7.3,
 acting on the difference of (p_A, Θ_A, q_A) from that of the formal state Û below. Family A enters the other rows only
 through q_A; the row of q_A is homogeneous in q_A where ξ_A < 1, the formal density vanishing there. The phase data of
@@ -81532,8 +81975,10 @@ the data (Proposition 53.71 (a)), are never used.
 term 4Ω² γ⁻¹(Σ_A q_A ∂_vU_A dU_A|_(S³)) added to the right side of the equation for ∂_vW in its proof, 𝔯 being that of
 its part (a), the sums over the further families. The extension of its part (c) applies to U_A − ů_A and to q_A, the
 Borel sums of q_A beyond v_1 and u_1 being multiplied by β_A(v − v_1), respectively β_A(u − u_1), with β_A smooth, equal
-to 1 near 0 and to 0 beyond a length ℓ_A ≤ δ_1 so small that (F-a) and (F-b) hold for the extended data with the
-extended supports; their sizes are then at most Cε in C^(m_0).
+to 1 near 0 and to 0 beyond the length ℓ_A := min(δ_1, η_2/2), η_2 being the number fixed with 𝒦_A^♯ above. Every point
+of the extended supports lies within ℓ_A of a point of the given ones on its generator, hence in the interior of 𝒦_A^♯,
+which contains the points of N within η_2 of 𝒦_A′; so they satisfy (F-a) and (F-b), as 𝒦_A^♯ does, and are again denoted
+𝒦_A. They need not lie in 𝒦_A′. The extended data are of size at most Cε in C^(m_0).
 
 (b) Near every point of the crossing set of N_o the derivatives ∂_u^j u_A and ∂_u^j q_A on N_o of a class solution with
 the data are determined recursively, as smooth G-invariant functions, by the eikonal equation and the transport (Aug4),
@@ -81543,22 +81988,26 @@ equations of Lemma 53.44 (b) for the derivatives of the fields of order j as inh
 differences from the background's of the derivatives of order j of the fields, of u_A and of q_A are at most C_j ε, for
 the extended data of size at most Cε in C^(m_0). The same holds on N_i with u and v exchanged.
 
-*Proof.* (a) On N_o, du_A(∂_v) = ∂_vU_A and du_A(X) = X(U_A) for X tangent to the spheres, while du(∂_v) = dv(∂_v) =
-du(X) = dv(X) = 0; so Ric(g)(∂_v, ∂_v) − q_in is −(3/Y)(…) of (53.34) and equals Σ_A q_A (∂_vU_A)² when E
+*Proof.* (a) On N_o, du_A(∂_v) = ∂_vU_A and du_A(X) = X(U_A) for X tangent to the spheres, while dv(∂_v) = 1 and
+du(∂_v) = du(X) = dv(X) = 0; so Ric(g)(∂_v, ∂_v) − q_in is −(3/Y)(…) of (53.34) and equals Σ_A q_A
+(∂_vU_A)² when E
 vanishes, and E(∂_v, X) = 0 adds Σ_A q_A ∂_vU_A X(U_A) to the second line of (53.34). The added terms are
 smooth G-invariant functions and 1-forms on the edges, dU_A|_(S³) being a smooth G-invariant 1-form on S³; the equation
 for Y stays linear, with the coefficient (1/3)((1/4)|∂_vγ̂|²_γ̂ + q_in + Σ_A q_A (∂_vU_A)²) of Y, and the equation for W
 gains an inhomogeneous term. So the proofs of (b) and (c) of Lemma 53.43 apply verbatim, the Gronwall
 bounds of (c) holding with these terms, of size Cε in C^(p−1). The Borel extension of q_A has its support, at each v ≥
 v_1, in the angles of supp q_A ∩ {v = v_1}, as every term of the sum vanishes where all v-derivatives of q_A at v_1
-vanish; the crossing sets are open and contain the compact set 𝒦_A ∩ {v = v_1}, so for ℓ_A small the extended support
-lies in them and away from S_c. (b) In the double-null form (53.7), g^(uu) = g^(ua) = g^(vv) = 0, so on
+vanish; so, β_A vanishing beyond ℓ_A, the extended support lies on the generators of the points of 𝒦_A ∩ {v = v_1},
+within ℓ_A ≤ η_2/2 of these points of 𝒦_A′, hence in the interior of 𝒦_A^♯ and away from S_c, and (F-a) and (F-b) hold
+for it as for 𝒦_A^♯. So β_A, and with it C, is fixed in terms of δ_1, the 𝒦_A′, the ů_A and the background. (b) In the
+double-null form
+(53.7), g^(uu) = g^(ua) = g^(vv) = 0, so on
 N_o the eikonal equation g⁻¹(du_A, du_A) = 0 reads 2g^(uv) ∂_uu_A ∂_vU_A + 2g^(va) ∂_vU_A ∂_aU_A + g^(ab) ∂_aU_A
 ∂_bU_A = 0, linear in ∂_uu_A with the coefficient 2g^(uv) ∂_vU_A = 2g⁻¹(du, du_A), nonzero on the crossing set;
 ∂_u^(j−1) of it is linear in ∂_u^j u_A with the same coefficient, the other terms holding ∂_u^i u_A, i < j, and ∂_u^i of
 the fields, i ≤ j − 1. P_A(q_A) + Θ_A q_A = 0 with Θ_A := div_g P_A = □_g(−u_A) is linear in ∂_uq_A with the coefficient
-P_A^u = g^(uv) ∂_vU_A ≠ 0; ∂_u^(j−1) of it holds ∂_u^j q_A with this coefficient, ∂_u^i q_A for i < j, ∂_u^i u_A for i ≤
-j and ∂_u^i of the fields for i ≤ j, as □_g holds no ∂_u² (g^(uu) = 0) and holds the first u-derivatives of the metric
+P_A^u = −g^(uv) ∂_vU_A ≠ 0; ∂_u^(j−1) of it holds ∂_u^j q_A with this coefficient, ∂_u^i q_A for i < j, ∂_u^i u_A for i
+≤ j and ∂_u^i of the fields for i ≤ j, as □_g holds no ∂_u² (g^(uu) = 0) and holds the first u-derivatives of the metric
 in the coefficient of ∂_vu_A; so ∂_u^j q_A is determined after the fields' derivatives of order j. In the equations of
 Lemma 53.44 (b) for the fields' derivatives of order j, the stress enters through ∂_u^(j−1)(q_A du_A ⊗ du_A),
 which holds ∂_u^i q_A, i ≤ j − 1, and ∂_u^i u_A, i ≤ j, already determined; it enters 𝔏(0) only, as an inhomogeneous
@@ -81576,15 +82025,18 @@ the same equations. As m_0 − 5j − 3 ≥ m_0 − 5(j + 1), the bounds hold at
 for j ≤ k + 3, this gives the derivatives of order j ≤ k + 3 in C^(k+3−j), which Lemma 53.44 (c) uses for ‖Û −
 Ů‖_(C^(k+3)) ≤ Cε. ∎
 
-Let ζ_A be a smooth G-invariant function on N, supported in the crossing sets and equal to 1 near supp ξ_A ∩ N. The
-fields' derivatives a_j, b_k of Lemma 53.44 (b), now with the further families, and ζ_A times those of u_A −
-ů_A and q_A, are smooth on the edges, and at S_c they agree in the sense of (i) of Definition 53.11 by (F-c); the
-Borel sums of Lemma 53.44 (a) and (c), at the scale δ_e of Δ, give the formal state Û with further families:
-û_A := ů_A plus the sum for u_A − ů_A, p̂_A := −dû_A, Θ̂_A := div_Ĝ P̂_A, P̂_A := Ĝ⁻¹p̂_A, and q̂_A the sum for q_A,
-supported in B_A, as the derivatives of q_A vanish on N ∖ 𝒦_A; Ů carries family A as (p̊_A, div_(g_e) P̊_A, 0). On a
-neighbourhood of N ∩ {ζ_A = 1}, Ĝ⁻¹(dû_A, dû_A) and P̂_A(q̂_A) + Θ̂_A q̂_A vanish to infinite order on N, and the
-residuals of Lemma 53.44 (c) vanish to infinite order on N with the further stress included. Û = Ů on {τ0 ≤
-τ_0′}, and ‖Û − Ů‖_(C^(k+3)) ≤ Cε.
+Let ζ_A be a smooth G-invariant function on N, supported in the crossing sets and equal to 1 near supp ξ_A ∩ N, and
+constant along the generators of N near S_c, as we may. The fields' derivatives a_j, b_k of Lemma 53.44 (b),
+now with the further families, and ζ_A times those of u_A − ů_A and q_A, are smooth on the edges, and at S_c they
+satisfy (i) of Lemma 53.16 by (F-c), ζ_A being constant along the generators there; the
+Borel sums of Lemma 53.44 (a) and (c), at the scale δ_e of Δ and, for q_A, at the scale η_A, give the formal
+state Û with further families: û_A := ů_A plus the sum for u_A − ů_A, p̂_A := −dû_A, Θ̂_A := div_Ĝ P̂_A, P̂_A :=
+Ĝ⁻¹p̂_A, and q̂_A the sum for q_A, supported in B_A, as the derivatives of q_A vanish on N ∖ 𝒦_A and, by the proof of
+Lemma 53.15 with ε_B := η_A, the sum at (u, v, ω) holds only the jets at the point (0, v, ω) of N if |u| <
+2η_A and v ≥ 0, at the point (u, 0, ω) of N if |v| < 2η_A and u ≥ 0, and at (0, 0, ω) if |u|, |v| < 2η_A; Ů carries
+family A as (p̊_A, div_(g_e) P̊_A, 0). On a neighbourhood of N ∩ {ζ_A = 1}, Ĝ⁻¹(dû_A, dû_A) and P̂_A(q̂_A) + Θ̂_A q̂_A
+vanish to infinite order on N, and the residuals of Lemma 53.44 (c) vanish to infinite order on N with the
+further stress included. Û = Ů on {τ0 ≤ τ_0′}, as η_A ≤ δ_e, and ‖Û − Ů‖_(C^(k+3)) ≤ Cε.
 
 #### 53.7.2 A closure time for each family
 
@@ -81593,13 +82045,15 @@ and 0 on [1, ∞), and put T_o(v) := τ0(0, v) and T_i(u) := τ0(u, 0), the rest
 increasing. A further family A is *carried near axis i* if supp ξ_A meets {ρ_i ≤ δ}. Let A be carried near axis i and of
 ingoing type there. By Lemma 53.60, ∂_vů_A ≠ 0 on N_o ∩ axis i ∩ 𝒩, and U_A is within Cε of ů_A in C¹ on
 the extended edge; so near the axis-i generator of N_o the sections {U_A = c} of N_o, its *A-sections*, are the graphs
-v = V_A(c, ω) of smooth G-invariant functions. Fix v_A > 0 such that supp ξ_A ∩ N_o ∩ {ρ_i ≤ δ} lies in {v ≥ 2v_A}
-(Lemma 53.61 and the choice of ξ_A). Then g_A := T_o(v) − T_o(V_A(U_A(v, ω), ω_i)), ω_i a point of S³ in axis
-i, on which nothing depends by invariance, is a smooth G-invariant function on N_o ∩ {v ≥ v_A} near the axis-i
+v = V_A(c, ω) of smooth G-invariant functions. Fix r_A ∈ (0, δ] and v_A > 0 such that the points of supp ξ_A with u ≤ 0
+and ρ_i ≤ r_A lie in {v ≥ 2v_A}, as we may, supp ξ_A being compact and, chosen near enough to 𝒯̊_A ∪ B_A, meeting axis i
+∩ {u ≤ 0} only where v > 0, as 𝒯̊_A ∪ B_A does by (F-a) for 𝒦_A^♯. Then g_A := T_o(v) − T_o(V_A(U_A(v, ω), ω_i)), ω_i a
+point of S³ in axis i, on which nothing depends by invariance, is a smooth G-invariant function on N_o ∩ {v ≥ v_A} near
+the axis-i
 generator, zero on it; by Taylor's formula, as before (51.19), g_A = Ĝ_A ρ_i² with Ĝ_A smooth and
 G-invariant, and we extend Ĝ_A to a neighbourhood of 𝒰_3 near axis i as a function of (v, ω), independent of u. Let ψ_A
 be a smooth function of (u, v) with values in [0, 1], equal to 1 on a neighbourhood of the points (u, v) of supp ξ_A ∩
-{ρ_i ≤ δ} with u ≤ 2u_A, and to 0 for v ≤ v_A and for u ≥ 3u_A, where u_A > 0 is fixed so small that this is possible.
+{ρ_i ≤ r_A} with u ≤ 2u_A, and to 0 for v ≤ v_A and for u ≥ 3u_A, where u_A > 0 is fixed so small that this is possible.
 For outgoing type the same holds with N_i, U_A(u, ω), T_i and the roles of u and v exchanged. For the adapted families
 put t_in := t_out := τ0, and for a further family
 
@@ -81608,9 +82062,9 @@ put t_in := t_out := τ0, and for a further family
 the first sum over the axes near which A is carried, ψ_A^(i), Ĝ_A^(i) the functions above for axis i.
 
 **Lemma 53.63** (The closure times and the evolution time.) Let K := 2 + max_(A,i) sup |Ĝ̊_A^(i)|, the
-supremum over supp ψ_A^(i) ∩ 𝒰_3 ∩ {ρ_i ≤ δ}, Ĝ̊_A^(i) the function Ĝ_A^(i) formed with ů_A in place of U_A; for ε
+supremum over supp ψ_A^(i) ∩ 𝒰_3 ∩ {ρ_i ≤ r_A}, Ĝ̊_A^(i) the function Ĝ_A^(i) formed with ů_A in place of U_A; for ε
 small |Ĝ_A^(i) − Ĝ̊_A^(i)| ≤ 1 there, and K ≥ 1 + sup |Ĝ_A^(i)|, the C¹ norms of Ĝ_A^(i) being bounded independently of
-ε. There are δ_* ∈ (0, δ/2] and ε_1 > 0 such that:
+ε. There are δ_* ∈ (0, δ/2] with δ_* ≤ r_A for every A, and ε_1 > 0 such that:
 
 (a) on 𝒰_3, τ and every t_A are time functions for every Lorentzian metric within ε_1 of g_e in C⁰; (τ, y) and every
 (t_A, y) are charts, their coordinate fields ∂_τ and ∂_(t_A) being positive multiples of the field ∂_(τ0) of the chart
@@ -81652,9 +82106,10 @@ transversally, as dU_A does not vanish along the axis generator in the direction
 z = h_S(y) with h_S smooth, and p̂_A(∂_z) ≠ 0 there, dû_A being near the axis a multiple of du or dv and ∂_z, the
 direction of the axis in the slice, a combination of ∂_u and ∂_v with both coefficients nonzero, as t_A increases with u
 and v along the axis. û_A = U_A on the edge, constant on S by Lemma 53.63 (b), so p̂_A vanishes on TS. On S,
-where ζ_A = 1, û_A is null for Ĝ to infinite order and ∇²û_A(P̂_A, ·) = ½ d(Ĝ⁻¹(dû_A, dû_A)) vanishes, so TS, spacelike,
-orthogonal to the null P̂_A and not containing it, is a screen, and as in the proof of Lemma 53.45 (iii),
-θ_S = −tr_(TS) ∇²(−û_A) = □_Ĝ(−û_A) = Θ̂_A. By Lemma 53.45 (ii), S ∩ M3 is Û's A-leaf over the disc on which
+where ζ_A = 1, û_A is null for Ĝ to infinite order and ∇²û_A(P̂_A, ·) = −½ d(Ĝ⁻¹(dû_A, dû_A)) vanishes, so TS,
+spacelike, orthogonal to the null P̂_A and not containing it, is a screen, and as in the proof of Lemma 53.45
+(iii),
+θ_S = −tr_(TS) ∇²û_A = □_Ĝ(−û_A) = Θ̂_A. By Lemma 53.45 (ii), S ∩ M3 is Û's A-leaf over the disc on which
 it is a graph. The leaves foliate a neighbourhood of the axis point (Lemma 51.32 (a)) and do not cross, so
 a leaf that meets one side of S near it stays on that side. ∎
 
@@ -81667,16 +82122,18 @@ Lemma 51.32 holds for it with r_1 ≥ 4δ′, its leaves satisfy |h′(r)| ≤ C
 holds in the charts (t_A, y) and (τ0, y), with W̊ := Ů, intervals I of length between 1 and L_I := s* − τ_init + 3m_* +
 3, δ := δ′ ≤ δ_1 and r ≥ ρ′. Fix δ_♮ ∈ (0, δ′] such that: (i) δ_♮ ≤ r_L of Lemma 53.63 (c) for this C_L; (ii)
 for every further family A and axis i, the points of supp ξ_A within δ_♮ of axis i near which ψ_A^(i) ≠ 1 lie at
-distance more than 2C_L δ_♮² from N in (u, v), which is possible as ψ_A^(i) = 1 near the points of supp ξ_A ∩ {ρ_i ≤ δ}
-with u ≤ 2u_A (or v ≤ 2v_A) and supp ξ_A does not meet 𝒲; (iii) δ_♮ e^(L(s*−τ_c)) ≤ δ_2, with L − 1 a Lipschitz constant
+distance more than 2C_L δ_♮² from N in (u, v), which is possible as ψ_A^(i) = 1 near the points of supp ξ_A ∩ {ρ_i ≤
+r_A} with u ≤ 2u_A (or v ≤ 2v_A) and supp ξ_A does not meet 𝒲; (iii) δ_♮ e^(L(s*−τ_c)) ≤ δ_2, with L − 1 a Lipschitz
+constant
 of the flows of the fields P̊_A on 𝒰_3; (iv) the points of N within 2δ_♮ of supp ξ_A lie in {ζ_A = 1}, possible by
 compactness as ζ_A = 1 on a neighbourhood of supp ξ_A ∩ N. Let ψ_♮ := ψ_♮0(ρ1) + ψ_♮0(ρ2), ψ_♮0 ∈ C^∞(ℝ) equal to 1 on
 [0, δ_♮/4] and to 0 on [δ_♮/2, ∞); it is smooth and G-invariant on 𝒰_3, the sets {ρ1 ≤ δ_♮/2} and {ρ2 ≤ δ_♮/2} being
 disjoint there. Let 𝒰^♭ := {(u, v) : u, v > −δ_c, τ_init ≤ τ ≤ s*, u + κv ≤ l_u + δ_1/2, v + κu ≤ l_v + δ_1/2}. For δ_*
 small it lies in the interior of 𝒰_1, its boundary consists of pieces of {τ = τ_init}, of {τ = s*} and of the far cuts,
-spacelike with 𝒰^♭ to their past as in (2) of Section 53.6.3, and F ∩ 𝒰^♭ = 𝒯 := F ∩ {τ ≤ s*} ⊂ 𝔗(s*), which
-contains Q1 by Lemma 53.63 (d), as τ ≥ τ0 ≥ τ_c > τ_init on F. We take ξ_A supported at positive distance from
-the far cuts, as we may, 𝒯̊_A lying in [0, l_u) × [0, l_v) and the supports of the data in {u ≤ u_1 + ℓ_A} ∪ {v ≤ v_1 +
+spacelike, with 𝒰^♭ to the future of the first and to the past of the others, as in (2) of Section 53.6.3, and
+F ∩ 𝒰^♭ = 𝒯 := F ∩ {τ ≤ s*} ⊂ 𝔗(s*), which contains Q1 by Lemma 53.63 (d), as τ ≥ τ0 ≥ τ_c > τ_init on F. We
+take ξ_A supported at positive distance from
+the far cuts, as we may, 𝒯̊_A lying in [0, l_u) × [0, l_v) and the supports of the data in {u ≤ u_1 + ℓ_A} ∩ {v ≤ v_1 +
 ℓ_A}.
 
 *The system.* For G-invariant states U = (g, p_A, Θ_A, q_A), A ∈ {in, out, 3, …, N_f}, let 𝒜^♮(U) = 0 be (Aug1), (Aug2)
@@ -81756,7 +82213,7 @@ difference of the states holding that of the first derivatives of the metrics, w
 bound of the extension, this gives (M2). ∎
 
 **Lemma 53.66** (The residual.) (a) 𝔄_χ(Û) = F̃ on P, and F̃ is smooth and supported in supp χ.
-(b) R := 𝔄_χ(Ů) − F̃ is smooth, supported in supp χ, zero on {τ0 ≤ τ_0′}, and ‖R‖_(H^k(J)) ≤ C ε for every interval J of
+(b) R := 𝔄_χ(Ů) − F̃ is smooth, supported in supp χ, zero on {τ ≤ τ_0′}, and ‖R‖_(H^k(J)) ≤ C ε for every interval J of
 times of length at most s* − τ_init + 2m_* + 2, H^k(J) the space-time norm of Section 51.5.
 
 *Proof.* (a) On P, θ 1_F = 0. F̃ = 𝔄_χ(Û) − θ 1_F 𝔄_χ(Û), and θ 1_F 𝔄_χ(Û) is smooth if 𝒜^♮(Û), which equals 𝔄_χ(Û) on
@@ -81770,9 +82227,10 @@ N. x lies near the edge that A crosses at axis i, at a point where (b) of Lemma 
 near the tangency sets; the slice {t_A = t_A(x)} meets that edge near x in an A-section S. Let W be the state (Ĝ, p̂_A,
 θ_A) on the slice, θ_A(y) the expansion θ_S of Lemma 53.45 (ii) for the level set of û_A through y in the
 slice. By Lemma 53.45 (ii) the level sets of û_A near the axis are W's A-leaves; S is one of them. Since
-∇²û_A(P̂_A, ·) = ½ d(Ĝ⁻¹(dû_A, dû_A)), the difference Θ̂_A − θ_A = □_Ĝ(−û_A) − θ_A is a smooth function of (Ĝ, ∂Ĝ, dû_A,
-∇²û_A) vanishing where Ĝ⁻¹(dû_A, dû_A) and its differential vanish, hence O(d^N) for every N near N ∩ {ζ_A = 1}. The
-level set through x lies within C d(x) of S, hence of N, and so does its arc; Lemma 51.32 (b) with U := W
+∇²û_A(P̂_A, ·) = −½ d(Ĝ⁻¹(dû_A, dû_A)), the difference Θ̂_A − θ_A = □_Ĝ(−û_A) − θ_A is a smooth function of (Ĝ, ∂Ĝ,
+dû_A, ∇²û_A) vanishing where Ĝ⁻¹(dû_A, dû_A) and its differential vanish, hence O(d^N) for every N near N ∩ {ζ_A = 1}.
+The level set through x lies within C d(x) of S, hence of N, and so does its arc; Lemma 51.32 (b) with U
+:= W
 and U′ := Û, W and Û having the same metric and p_A, gives |σ_A[Û](x) − σ(û_A)(x)| ≤ C_N d(x)^N, σ(û_A) := σ_A[W] the
 planar shear of the level sets of û_A. For û_A the identities of Proposition 51.5 (b) and (c), with
 (51.20), hold up to smooth functions vanishing where Ĝ⁻¹(dû_A, dû_A) and its differential vanish, so the
@@ -81780,8 +82238,9 @@ closure row of A at Û with σ(û_A) in place of σ_A is −E(P̂_A, P̂_A) up t
 N. It is smooth on a two-sided neighbourhood of N, Û being smooth and its leaves depending smoothly on the point and on
 t_A (Lemma 51.32 (a)), and a smooth function that is O(d^N) for every N vanishes to infinite order on N,
 by Taylor's formula across N.
-(b) R = (𝔄_χ(Ů) − 𝔄_χ(Û)) + θ 1_F 𝔄_χ(Û). On {τ0 ≤ τ_0′}, Û = Ů, the arcs used there lying in {τ ≤ τ(x)} ⊂ {τ0 ≤ τ_0′},
-and θ 1_F = 0; so R = 0 there. The local part of the first term is bounded in C^k by C ‖Û − Ů‖_(C^(k+1)) ≤ C ε; its
+(b) R = (𝔄_χ(Ů) − 𝔄_χ(Û)) + θ 1_F 𝔄_χ(Û). On {τ ≤ τ_0′}, which lies in {τ0 ≤ τ_0′} as τ ≥ τ0, Û = Ů, the arcs used there
+lying in {τ ≤ τ(x)} ⊂ {τ ≤ τ_0′}, and θ 1_F = 0; so R = 0 there. The local part of the first term is bounded in C^k by C
+‖Û − Ů‖_(C^(k+1)) ≤ C ε; its
 terms in σ_A, which hold σ_A only through σ_A², are bounded in H^k by C ε by Lemma 51.36, with W the family
 of states of Û and W̊ that of Ů, on the compact support. On F ∩ supp θ, 𝔄_χ(Û) = (𝔄_χ(Û) − 𝔄_χ(Ů)) + 𝔄_χ(Ů), where
 𝔄_χ(Ů) is the residual of (Aug1) for the reference Ĝ in place of g_e, at most C ε in C^k, Ů solving the background's
@@ -81795,7 +82254,7 @@ derivatives of order at most k − 3 of 𝐔 − 𝐔̊ are at most C ε. For ev
 F ∩ 𝒰^♭ from 𝒦_A^♯ lie in {ξ_A = 1}.
 
 *Proof.* The history Z := 0 on [τ_init − 2m, τ_init], a path of 𝒞, is a solution there, F(0) = −R vanishing on {τ ≤
-τ_init} ⊂ {τ0 ≤ τ_0′}. Theorem 51.20 (b) and (d), with (M0)–(M2) and (M1′) on 𝒞 by Lemma 53.65
+τ_init} ⊂ {τ ≤ τ_0′}. Theorem 51.20 (b) and (d), with (M0)–(M2) and (M1′) on 𝒞 by Lemma 53.65
 and δ := ‖R‖_(H^k([τ_init−m,s*])) ≤ C ε by Lemma 53.66, gives a solution Z ∈ 𝒞 on [τ_init, s*] with ⟦Z⟧_k ≤
 C ε; by (c) and (d) of that theorem, with (M1_σ) and R = 0 on [τ_init − m, τ_init], Z lies in H^σ([τ_init − 2m, s*] ×
 ℝ⁴) for every σ, so it is smooth by the Sobolev inequality in the five variables. As Z ∈ 𝒞, g_τ = ∂_τ g and g_a = ∂_a g.
@@ -81803,8 +82262,8 @@ The rows of (c) of Lemma 53.18 hold at τ_init, where 𝐔 = 𝐔̊. The system 
 and τ and the cut-offs being invariant, and the image of the solution under an element of G is a solution with the same
 history; by the uniqueness of Theorem 51.20 (a) it is the solution. The pointwise bounds follow by
 Lemma 5.1 on the slices. With them P_A is within C ε of P̊_A in C⁰, so for ε small the integral curves from
-𝒦_A^♯ ⊃ 𝒦_A′ stay in the neighbourhood of 𝒯̊_A on which ξ_A = 1, by continuous dependence on the field, and they avoid 𝒲
-by Lemma 53.61. ∎
+𝒦_A^♯ ⊃ 𝒦_A′ stay in the neighbourhood of 𝒯̊_A on which ξ_A = 1, by continuous dependence on the field, and so avoid 𝒲,
+as supp ξ_A does. ∎
 
 Below U denotes this solution, (g, p_A, Θ_A, q_A) its components and P_A := g⁻¹p_A.
 
@@ -81848,13 +82307,15 @@ and Θ_A = div_g P_A for the adapted families, and on 𝒯_A for every further f
 G-invariant functions u_in, u_out on 𝒰′ := (P ∩ 𝒰^♭) ∪ 𝒯 and u_A on a neighbourhood of 𝒯_A with p_in = −du_in, p_out =
 −du_out, p_A = −du_A, u_in = v and u_out = u on P ∩ 𝒰^♭ and u_A = û_A on N near 𝒦_A^♯; q_A vanishes on 𝒯 ∖ 𝒯_A; and (g,
 u_in, u_out, u_A, q_in, q_out, q_A) solves (51.1) with N_f families on 𝒯, with Ric(g) = Σ_A q_A du_A ⊗
-du_A, in the gauge D(g) = 0 relative to Ĝ, and with q_A ≥ 0 on Q1 for every family.
+du_A, in the gauge D(g) = 0 relative to Ĝ, and with q_A ≥ 0 for every family where u_in ≤ v_1 and u_out ≤ u_1.
 
-*Proof.* *The sets.* Near each axis i at which A crosses an edge, let 𝒦_A″ consist of 𝒦_A′ and of the caps {ρ_i ≤ 2δ_2}
-of the A-sections {U_A = c} of that edge that meet 𝒦_A′ ∩ {ρ_i ≤ 2δ_2}. A point of the A-section through a point x of
-𝒦_A′ lies within Cε of the background's section through it, which passes within Cε of x; so for ε small 𝒦_A″ lies, with
-a neighbourhood, in 𝒦_A^♯. 𝒦_A″ is cap-closed: with a point y with ρ_i(y) ≤ 2δ_2 it contains the cap {ρ_i ≤ 2δ_2} of the
-A-section through y, which is the cap of a section meeting 𝒦_A′ when y lies in such a cap. By Lemma 53.69 the
+*Proof.* *The sets.* Near each axis i at which A crosses an edge, let 𝒦_A″ consist of 𝒦_A′ ∪ 𝒦_A and of the caps
+{ρ_i ≤ 2δ_2} of the A-sections {U_A = c} of that edge that meet (𝒦_A′ ∪ 𝒦_A) ∩ {ρ_i ≤ 2δ_2}; 𝒦_A, the extended support
+of Lemma 53.62 (a), lies within η_2/2 of 𝒦_A′ along the generators. A point of the A-section through a point x
+of 𝒦_A′ ∪ 𝒦_A lies within Cε of the background's section through it, which passes within Cε of x; so for ε small 𝒦_A″
+lies, with a neighbourhood, in 𝒦_A^♯, which contains the points of N within η_2 of 𝒦_A′. 𝒦_A″ is cap-closed: with a
+point y with ρ_i(y) ≤ 2δ_2 it contains the cap {ρ_i ≤ 2δ_2} of the A-section through y, which is the cap of a section
+meeting 𝒦_A′ ∪ 𝒦_A when y lies in such a cap. By Lemma 53.69 the
 quantities below vanish, with all their derivatives, on N ∩ 𝒰^♭, as they do for Û, on N ∩ {ζ_A = 1} ⊃ 𝒦_A^♯ for a
 further family. Every point of 𝒯 lies on an integral curve of P_A that, followed backwards, stays in 𝒯 until it reaches
 N: τ decreases along it at a rate bounded below, and it cannot leave 𝒯 through its slice in {τ = s*}; for a point of the
@@ -81873,8 +82334,8 @@ and supported in the interior of 𝒦_A^♯. Let κ_A be constant along the inte
 points on 𝒦_A^♯, and 0 on 𝒯 ∖ 𝒯_A^♯. It is smooth: the flow of P_A from the crossing set, to which P_A is transverse, is
 a diffeomorphism onto its image, and the curves from the compact set supp κ̄_A, in the interior of 𝒦_A^♯, form a compact
 subset of 𝒯 in the interior of 𝒯_A^♯ relative to 𝒯. P_A(κ_A) = 0, κ_A = 1 on 𝒯_A, and supp κ_A ⊂ 𝒯_A^♯. For an adapted
-family put κ_A := 1. *The gauge and the expansions.* Let U′ be U with each Θ_A replaced by div_g P_A = □_g(−u_A) on
-𝒯_A^♯. For an eikonal u_A the level sets of u_A in a slice of t_A, near an axis, are leaves of U′, by
+family put κ_A := 1. *The gauge and the expansions.* Let U′ be U with each Θ_A replaced by div_g P_A, which is □_g(−u_A)
+on 𝒯_A^♯. For an eikonal u_A the level sets of u_A in a slice of t_A, near an axis, are leaves of U′, by
 Lemma 53.45 (ii): p_A vanishes on them, and their expansion is □_g(−u_A), as in the proof of its part (iii).
 For s ≤ s* and t let D_(A,t,s) be the union of the arcs of U′, in the slice {t_A = t}, through the points of supp κ_A ∩
 {τ ≤ s} in that slice within δ_♮/2 of an axis. The arc of such a point x lies in {τ ≤ τ(x)} by Lemma 53.63 (c);
@@ -81907,8 +82368,10 @@ Lemma 53.23. *The densities.* The row of q_A is ξ_A (P_A(q_A) + Θ_A q_A) + (1 
 0, and q̂_A vanishes where ξ_A < 1, its support lying in the interior of {ξ_A = 1}; so q_A is transported along the
 integral curves of ξ_A P_A + (1 − ξ_A) P̄_A, which on 𝒯 start on N, homogeneously, and vanishes along those that do not
 start in 𝒦_A, where q_A = q̂_A = 0 on N. The curves from 𝒦_A lie in 𝒯_A, where ξ_A = 1. So q_A vanishes on 𝒯 ∖ 𝒯_A, and
-along each curve keeps the sign of its value on N; a curve that reaches Q1 starts on N ∩ Q1, where the densities are
-nonnegative, u and v not decreasing along it. ∎
+along each curve keeps the sign of its value on N; a curve on which q_A does not vanish is one of P_A, and if it reaches
+a point where u_in ≤ v_1 and u_out ≤ u_1 it starts on N ∩ Q1, where the densities are nonnegative, u_in and u_out, equal
+there to v and u, not decreasing along it, as du_in(P_A) = −g(P_in, P_A) and du_out(P_A) = −g(P_out, P_A) are
+nonnegative. ∎
 
 #### 53.7.5 Families tangent to an edge, uniqueness and the theorem
 
@@ -81937,8 +82400,7 @@ a multiple of du or of dv; dů_A is a multiple of dv, and |du_A − dů_A| < |d�
 there, and on N_i, where u_A = U_A, ∂_uU_A = 0 on the axis generator. In the double-null form, g^(uu) = g^(ua) =
 g^(vv) = 0, so the eikonal equation on N_i reads 2(g^(uv) ∂_uU_A + g^(va) ∂_aU_A) ∂_vu_A + g^(ab) ∂_aU_A ∂_bU_A = 0, and
 the coefficient of ∂_vu_A is 2g⁻¹(dv, du_A). On the axis ∂_aU_A = 0, U_A being G-invariant and so even in ϑ_i, and
-∂_uU_A = 0; so the coefficient vanishes, and ∂_u^(j−1) of the equation does not contain ∂_u^(j−1)∂_vu_A with a nonzero
-factor.
+∂_uU_A = 0; so the coefficient vanishes, and ∂_v^(j−1) of the equation does not contain ∂_v^j u_A with a nonzero factor.
 
 (b) In the coordinates (z, y) of Lemma 51.28 on Σ near x_0 (near axis 2, say), the axis meets N_i and L
 transversally at x_0: its direction ∂_z in Σ is a combination of ∂_u and ∂_v with both coefficients nonzero, t
@@ -81984,10 +82446,12 @@ circles in which {ũ = ṽ = 0} meets the axes, and which contains, with each of
 cap within δ_2 of that axis of the section of the face by the level set of the phase of A of U_1 through the point; let
 𝒯_A be the union of the integral curves of P_1^A in R′ from 𝒦_A″, let 𝒦_A^+ be a compact G-invariant neighbourhood of
 𝒦_A″ in the past faces on which family A of U_1 crosses the face it lies in, let the phases of A of U_1 and U_2 be
-defined on a neighbourhood of the union of the integral curves of P_1^A in R′ from 𝒦_A^+, and let the densities of A of
-both vanish on R′ ∖ 𝒯_A. If U_2 and U_1 agree, with all their derivatives, on the past faces, the components of each
-further family A only on 𝒦_A^+, then U_2 = U_1 on R′, the components of each further family A on 𝒯_A. No smallness of
-U_1, of U_2 or of U_2 − U_1 is assumed.
+defined on a neighbourhood of the union of the integral curves of P_1^A in R′ from 𝒦_A^+, let the density of A of U_1
+vanish on R′ ∖ 𝒯_A, and let that of U_2 vanish on the past faces off a compact set 𝒦_A^0 in the interior of 𝒦_A″
+relative to the faces, the phase of A of U_2 being defined on a neighbourhood of the support of its density in R′. If
+U_2 and U_1 agree, with all their derivatives, on the past faces, the components of each further family A only on 𝒦_A^+,
+then U_2 = U_1 on R′, the components of each further family A on 𝒯_A, and the density of A of U_2 vanishes on R′ ∖ 𝒯_A.
+No smallness of U_1, of U_2 or of U_2 − U_1 is assumed.
 
 *Proof.* *Times.* Let μ and x := e^(ṽ−μũ) ω̃ be as in the proof of Lemma 53.53. For an integer N ≥ 1 put
 Φ_N := (ũ/a)^N + (ṽ/b)^N + (ũ + ṽ)/(N(a + b)); its derivatives in ũ and ṽ are positive near R′, so dΦ_N is timelike for
@@ -82056,12 +82520,23 @@ difference z of the first-order variables of U_2 and U_1, for a further family o
 and the weight κ_A, as in the proof of Lemma 53.70, where W − U_1 = z on the slab and 0 on 𝒦_(s_*),
 with |σ_A| ≤ C and Fubini's theorem in the charts (t_A^N, x), gives ∫_(𝒟_s) κ_A |𝔫_A|² ≤ C ∫_(𝒟_s) κ_A |z|², 𝔫_A the
 term of the rows of family A, and κ_A ≤ 1. Multiply the rows of family A by κ_A: as P_1^A(κ_A) = 0 and these rows are
-transports along P_1^A at U_1, the divergence identity gains no term in dκ_A and no lateral boundary enters; the
-densities of A of both vanish off 𝒯_A, where κ_A = 1, so family A enters the other rows only through terms bounded by
-κ_A^(1/2) |z|. The boundary of 𝒟 consists of the slice {τ^N = s_*} and pieces of the past faces, where z = 0 (B_0), and
+transports along P_1^A at U_1, the divergence identity gains no term in dκ_A and no lateral boundary enters. The
+densities of A of both vanish on 𝒦_(s_*) ∪ 𝒟 off 𝒯_A, where κ_A = 1: that of U_1 by hypothesis. Let q be that of U_2 and
+w a point of 𝒦_(s_*) ∪ 𝒟 with q(w) ≠ 0. As P_2^A(q) + Θ_2^A q = 0, q does not vanish on the integral curve of P_2^A
+through w in R′, on which the phase of A of U_2 is defined and P_2^A is future null for g_2. Followed backwards from a
+point of 𝒦_(s_*), where g_2 = g_1, the curve stays in 𝒦_(s_*), τ^N, a time function for g_1, decreasing along it at a
+rate bounded below, until it reaches the past faces, at a point y of 𝒦_A^0. The curve of P_1^A from y lies in the union
+𝒯_A^0 of the integral curves of P_1^A in R′ from 𝒦_A^0, which lies with a neighbourhood in R′ in 𝒯_A, where κ_A = 1, as
+the compact set 𝒦_A^0 lies in the interior of 𝒦_A″ relative to the faces, where P_1^A crosses them; as P_2^A = P_1^A on
+supp κ_A ∩ 𝒦_(s_*), the two curves agree from y to w, by uniqueness of integral curves, and w ∈ 𝒯_A^0. From a point w of
+𝒟, as g_2 is within Cθ^(k+1) of g_1 there, the curve reaches 𝒦_(s_*) or 𝒦_A^0 after a parameter of at most Cθ′, at a
+point of 𝒯_A^0; so w lies within Cθ′ of the compact set 𝒯_A^0 and, for θ small, in 𝒯_A. So family A enters the other
+rows only through terms bounded by κ_A^(1/2) |z|. The boundary of 𝒟 consists of the slice {τ^N = s_*} and pieces of the
+past faces, where z = 0 (B_0), and
 of the slices {τ^N = s}, spacelike for g_1. The proof of Lemma 53.68, with the weights κ_A on the rows of the
 further families, gives z = 0 on 𝒟, on supp κ_A for a further family, against the definition of s_*. So s_* = 1, and
-U_2 = U_1 on T_N for every N, hence on R′ ∩ {ũ < a, ṽ < b}, and on R′ by continuity. ∎
+U_2 = U_1 on T_N for every N, hence on R′ ∩ {ũ < a, ṽ < b}, and on R′ by continuity. By the above with s_* = 1, the
+density of A of U_2 vanishes on T_N ∖ 𝒯_A for every N, hence on R′ ∖ 𝒯_A, 𝒯_A being closed. ∎
 
 **Theorem 53.73** (Development with further families at the axes.) Let k ≥ 9, m_0 = 6k + 18 and m_1 = 12k + 42,
 let a background on Q1 with margin δ_1 be given, cone data through the axes (Definition 53.42) on {0} × [0, v_1]
@@ -82103,8 +82578,11 @@ whose proof uses the adapted families only, with 𝒯 and the 𝒰′ of Lemma 5
 𝒰′, Q1 ⊂ {τ ≤ s* − ½} lying at positive distance from the slice of 𝒯 in {τ = s*}, gives the map Ψ onto a set containing
 Q1 × S³, in whose coordinates the metric has the form (53.7) with fields smooth through the axes within
 Cε of the background's in C^(k−4); the further phases and densities are carried by Ψ, the curves of −g⁻¹du_A from 𝒦_A′
-being those of P_A, and Ψ is the identity with its differential on N, so they induce the data. This gives (a) and (b),
-the densities being nonnegative on Q1 by Lemma 53.70.
+being those of P_A, and q_A vanishes off these curves in Q1 × S³: it is carried by the curves from 𝒦_A (the proof of
+Lemma 53.70), and one from a point of 𝒦_A outside 𝒦_A′, where v > v_1 or u > u_1, keeps u_in > v_1 or
+u_out > u_1, du_in(P_A) = −g(P_in, P_A) and du_out(P_A) being nonnegative. Ψ is the identity with its differential on N,
+so they induce the data. This gives (a) and (b),
+the densities being nonnegative on Q1 by Lemma 53.70, as Ψ = (u_out, u_in, ω′).
 
 (c) Steps (1) and (2) of the proof of Lemma 53.54 apply to the metric and the adapted densities of the
 second solution and give the extension g″ and the wave map Φ; the further families do not enter them. In step (3), put
@@ -82112,24 +82590,36 @@ also ũ_A := u′_A ∘ Φ⁻¹ and q̃_A := q′_A ∘ Φ⁻¹, u′_A and q′
 The state of g̃ with these families agrees with U, with all derivatives, on N ∩ Φ(Q1′): for the fields and the adapted
 densities by step (3) there, and for the further families by Lemma 53.62 (b) on the crossing sets, Φ being the
 identity with all derivatives on N, as U = Û on P. Apply Lemma 53.72 with Ĝ′ := Ĝ, U_1 the state of g̃, R′
-:= Φ(Q1′) = [0, u_1′] × [0, v_1′] × S³ in the coordinates (ũ, ṽ, ω̃), U_2 := U, and, for each further family, 𝒦_A″ :=
-the union of the η-neighbourhood of 𝒦_A in N and of the caps within δ_2 of the axes of the A-sections through its points
-within δ_2 of the axes, with η and δ_2 so small that this set lies in the interior of 𝒦_A′ and satisfies the conditions
-there for U_1, for ε and ε_2 small, as these hold with a margin for the background, and 𝒦_A^+ a compact neighbourhood of
-𝒦_A″ in the interior of 𝒦_A′, on which U and the state of g̃ agree with all derivatives. The phases of A of U_1 and of U
-are defined on a neighbourhood of the union of the curves of P_1^A in R′ from 𝒦_A^+, that of U_1 by the hypothesis on
-𝒯_A^g and that of U by Lemma 53.70, for ε and ε_2 small by continuous dependence on the field; and both
-densities vanish off 𝒯_A, being carried by curves from 𝒦_A, which lie in 𝒯_A for ε and ε_2 small. So U = U_1 on R′, and
-step (4) of the proof of Lemma 53.54 concludes, the further phases and densities being carried along.
+:= Φ(Q1′) = [0, u_1′] × [0, v_1′] × S³ in the coordinates (ũ, ṽ, ω̃), U_2 the U′ of the proof of
+Lemma 53.70, the state U with each Θ_A replaced by div_g P_A, and, for each further family, 𝒦_A^0 := 𝒦_A
+∩ R′, the part of 𝒦_A in the past faces, which lies in the interior of 𝒦_A′ as these faces lie in the edges of Q1, 𝒦_A″
+:= the union of the η-neighbourhood of 𝒦_A^0 in the past faces and of the caps within δ_3 of the axes of the A-sections
+of U_1 through its points within δ_3 of the axes (δ_3 in place of the δ_2 there), and 𝒦_A^+ a compact neighbourhood of
+𝒦_A″ in the past faces lying in the interior of 𝒦_A′, on which U and the state of g̃ agree with all derivatives. U_2 has
+the metric, phases and densities of U, so solves (51.1) as U does; it has Θ_A = div_g P_A, which the lemma
+assumes wherever its phase of A is defined and that proof gives for U only where κ_A = 1; and it agrees with U, with all
+derivatives, on N near 𝒦_A^♯ ⊃ 𝒦_A^+, where Θ_A − div_g P_A vanishes with all its derivatives. For ε and ε_2 small,
+depending only on 𝒦_A′, the ů_A and the background, family A of U_1 crosses the faces on 𝒦_A′, as the background's does
+with a margin by (F-b), and the caps within δ_3 of the axes of its sections through points within δ_3 of the axes lie
+within Cδ_3 of these points; so for η and δ_3 small 𝒦_A″ lies in the interior of 𝒦_A′ and satisfies the conditions there
+for U_1, (F-a) holding for 𝒦_A′. η and δ_3 may depend on how deep 𝒦_A^0 lies in 𝒦_A′, but they enter only
+Lemma 53.72, which assumes no smallness. The phases of A of U_1 and of U are defined on a neighbourhood of
+the union of the curves of P_1^A in R′ from 𝒦_A^+, that of U_1 by the hypothesis on 𝒯_A^g and that of U by
+Lemma 53.70, on the curves of P_A from 𝒦_A^♯, which contains the points of N within η_2 of 𝒦_A′, for ε
+and ε_2 small depending on η_2, by continuous dependence on the field. The density of U_1 vanishes off 𝒯_A, being
+carried by the curves of P_1^A from 𝒦_A′ and vanishing on 𝒦_A′ ∖ 𝒦_A; that of U vanishes on the past faces off 𝒦_A^0,
+and the phase of U is defined near its support, which lies in the 𝒯_A of Lemma 53.70. So U_2 = U_1 on R′,
+with the densities, U having the metric, phases and densities of U_2, and step (4) of the proof of
+Lemma 53.54 concludes, the further phases and densities being carried along.
 
 (d) Let 0 < u′ < min(u_K, u_1) and 0 < v′ < min(v_K, v_1). All derivatives across N at the points of {0} × [0, v′] and
 [0, u′] × {0} are the background's (Lemma 53.44 (b), Lemma 53.62 (b)), so Δ and the Borel sums of the
 further densities vanish at the points with u < u_K and v < v_K, Δ being supported within 2δ_e of N, and Ĝ = g_e there
-and Û = Ů there except in the phases of the further families. The further densities of U vanish on [0, u′] × [0, v′] ×
-S³, the curves from 𝒦_A entering F at points with v ≥ v_K or u ≥ u_K and keeping that inequality.
-Lemma 53.72, with U_1 := Ů in the coordinates (u, v, ω), which solves (51.1) in the gauge
-relative to g_e = Ĝ there, R′ := [0, u′] × [0, v′] × S³, U_2 := U and 𝒦_A″ := ∅, gives U = Ů there, and Ψ is the
-identity there by the last statement of Lemma 53.52. ∎
+and Û = Ů there except in the phases of the further families. The further densities of U vanish on the past faces of R′
+:= [0, u′] × [0, v′] × S³, as the data do there. Lemma 53.72, with U_1 := Ů in the coordinates (u, v, ω),
+which solves (51.1) in the gauge relative to g_e = Ĝ there, U_2 the U′ of the proof of
+Lemma 53.70, as in (c), and 𝒦_A″ := ∅, gives U = Ů there, the further densities of U vanishing on R′, and
+Ψ is the identity there by the last statement of Lemma 53.52. ∎
 
 For N_f = 2 there are no further families, and Theorem 53.73 is Theorem 53.41.
 
@@ -82155,8 +82645,11 @@ q_A, and only at and beyond them, hence only in N_c, by (N2). The new data are o
 C^(m_1) norm of χ_c, satisfy (F-a) and (F-b) by (N1) and (N3), and (F-c) by (N3) and (N4), χ_c being locally constant at
 the points of S_c where a family of 𝒢 crosses both edges, which lie outside N_c or in the interior of N_0; and they
 agree with the old ones on N ∖ N_c. Take 𝒦_A′ for A ∈ 𝒢 a neighbourhood of supp q_A ∖ int N_0, the same for every χ_c,
-and ξ_A, ψ_A, t_A built from it, and take δ_♮ ≤ w/4. Theorem 53.73 and its proof give U, a class solution on 𝒯 ⊃
-D′, and Ψ; D′ ∩ N ⊂ N ∖ N_c, where the data are the given ones. (b) The jets on N at a point outside N_c depend only on
+and ξ_A, ψ_A, t_A built from it, and take δ_♮ ≤ w/4. Theorem 53.73 and its proof give U, a solution of
+(51.1) on 𝒯 ⊃ D′, and Ψ; D′ ∩ N ⊂ N ∖ N_c, where the data are the given ones. Its densities are nonnegative
+on D′: they keep their sign along the curves of the P_A that carry them (the proof of Lemma 53.70), and
+such a curve, followed backwards from a point of D′, decreases λ, dλ being future timelike for g, so it stays in D′
+until it meets D′ ∩ N, where the densities are the given ones. (b) The jets on N at a point outside N_c depend only on
 the data on the generator up to that point (Lemma 53.16, Lemma 53.62 (b)), which lies outside N_c by
 (N2), and the Borel sums at a point within 2δ_e of N hold jets at points of N within 2δ_e of it; so for δ_c small Û and
 Ĝ are the same for two cut-offs χ_c on a neighbourhood 𝒱 of D′, and so is the system there, the closures at points of 𝒱
@@ -82892,8 +83385,9 @@ sign at the corner (0, v_η), nonnegative where v ≤ λ_v.
 *Step 3 (Their norms near the corner).* By Lemma 53.78 (iv), applied to the development on [0, w] × [0, V −
 η/2], the u-derivatives at u = 0 of the functions on N_η are a_j(v_η), so their derivatives ∇̊^i ∂_u^j at S_η with i + j
 ≤ 2m + 8 are bounded by K′, whatever η. Apply Lemma 53.79 (d) to N_η, and then (b) of that lemma, at the
-order m + 3, to the free functions on N_η, with L = L(η) < ∞ a bound for their derivatives ∇̊^i ∂_u^(m+4), i ≤ m + 3, on
-[0, w] × S³ and a = a(η) ≤ min(w, 1/2, 1/(1 + L)) so small that γ ≥ (κ_0/2) γ̊ on [0, a]: the free functions on [0, a]
+order m + 3, to the free functions on N_η, with L = L(η) < ∞ a bound for the derivatives ∇̊^i ∂_u^(m+4), i ≤ m + 3, of
+all the functions of N_η on [0, w] × S³ and a = a(η) ≤ min(w, 1/2, 1/(1 + L)) so small that γ ≥ (κ_0/2) γ̊ on [0, a]:
+the free functions on [0, a]
 have extensions to [0, 1] with C^(m+3) norms at most C_(m+3)(K″ + 1), and by the estimate of (b) all the functions on [0,
 a] have C^(m+3) norms at most C_(m+3)(K″ + 1). Part (c) then gives cone data of any sign on [0, a + ℓ′] × {v_η}, equal to
 those of N_η on [0, a], of size at most Λ_c in C^m and κ_c-nondegenerate. Neither w nor a is bounded below as η → 0.
@@ -82958,8 +83452,10 @@ edge of Q, lie in D_max, and the maximal development induces cone data on them. 
 Lemma 53.79 (d), and extend both by its parts (b) and (c), at the order m + 3, with L for the bounds of
 (b), which is possible as their lengths are at most 2η ≤ 1/(2(1 + L)): this gives cone data on edges of length at least
 ℓ″ > 0, of size at most Λ″ in C^m and κ″-nondegenerate, ℓ″, Λ″, κ″ depending only on k, K_1 and κ, equal to the induced
-data on the given edges. Proposition 53.81 gives a class solution in double-null form on [a_R − η, a_R − η + σ″]
-× [b_R − η, b_R − η + σ″] × S³ that induces them; its restriction to the relatively open part [a_R − η,
+data on the given edges after the change of angle. Proposition 53.81 gives a class solution in double-null form
+on [a_R − η, a_R − η + σ″] × [b_R − η, b_R − η + σ″] × S³ that induces them, and, undoing the change of angle, which
+does not depend on v, one that induces the data of the maximal development on the given edges; its restriction to the
+relatively open part [a_R − η,
 a_R − η + σ″) × [b_R − η, b_R − η + σ″) of that square is a class solution in double-null form on a past set relative to
 the corner (a_R − η, b_R − η), relatively open in the rectangle spanned by the extended edges, whose lengths are at least
 ℓ″ ≥ 3σ″, as in the proof of Corollary 53.83. Put 𝒬 := ([a_R − η, a_R + ε) × [b_R − η, b_R + ε)) ∩ Q, which
@@ -82969,8 +83465,10 @@ maximal development and the corner solution induce the same data; so by Proposit
 and to that relatively open part, the two agree on D_max ∩ 𝒬 ∩ {u < λ_u, v < λ_v}, and by continuity on D_max ∩ 𝒬. Then
 D_max ∪ 𝒬 is a past set: for (u, v) ∈ 𝒬, [0, u] × [0, b_R − η] ⊂ [0, a_R + ε] × [0, b_R − η/2], [0, a_R − η] × [0,
 v] ⊂ [0, a_R − η/2] × [0, b_R + ε], and [a_R − η, u] × [b_R − η, v] ⊂ 𝒬. It is relatively open in Q, the points of 𝒬 with
-u = a_R − η or v = b_R − η lying in D_max, and it carries a class solution in double-null form that induces the data, so
-it lies in D_max; and it contains (a_R, b_R). D_max is relatively open, so it contains a relative neighbourhood of the
+u = a_R − η or v = b_R − η lying in D_max, and it carries a class solution in double-null form that induces the data,
+the densities of the corner solution being nonnegative on 𝒬, whose edges lie in D_max, as in Step 5 of the proof of
+Proposition 53.84; so it lies in D_max; and it contains (a_R, b_R). D_max is relatively open, so it contains a
+relative neighbourhood of the
 compact R. ∎
 
 So D_max = Q, or near a point of its boundary in Q the derivatives of total order at most 12k + 46 of the metric
@@ -83313,7 +83811,7 @@ point. When b vanishes near the axes, the integral curves of L̲ = ∂_u + b ∂
 solutions of dϑ/du = b(u, c_k, ϑ), b being bounded, continuous and smooth in ϑ, are defined for all u in the leaf, do not
 reach the axes, and through every point of the leaf off the axes passes one of them that starts at u = 0.
 
-(b) By (53.46) off the leaves, Ric(∂_ϑ, ∂_ϑ) = Ric(K_i, K_i) = 0 on each closed cell, so the left side
+(b) As in (a), dv and du vanish on ∂_ϑ and K_i, so Ric(∂_ϑ, ∂_ϑ) = Ric(K_i, K_i) = 0 on each closed cell; the left side
 of (53.49) vanishes on both sides of {v = c_k}. On its right side Ω²𝒱 and 𝔞 are continuous across the
 leaf, 𝔞 containing only derivatives along ∂_ϑ; [L̲∂_v𝒱] = L̲[∂_v𝒱] and [(∂_ϑ b) ∂_v𝒱] = (∂_ϑ b)[∂_v𝒱]; [∂_ϑ(𝒱 ∂_v
 b)] = ∂_ϑ(𝒱[∂_v b]) = 0; and [(∂_v b)²] = [∂_v b](∂_v b(c_k⁺) + ∂_v b(c_k⁻)) = 0. So L̲[∂_v𝒱] + (∂_ϑ b)[∂_v𝒱] = 0, which
@@ -84942,7 +85440,12 @@ For a scalar mode, H_KI > 0, f > 0, 27m/(2k²) > 0 and 6k²m/(R³H_KI²) > 0, an
 equality exactly when Φ_M = 0, that is ℓ = 0 and (A, F) = 0: the mode is gauge. A tensor mode on the static slice is
 Theorem 53.117 with G = 1/f and Y_s = 0, where −Q = (2π)²|T|²∫(R³Π² + R³f(∂_RH)² + (k_T² + 2)RH²) dR > 0 unless H =
 Π = 0. The l = 0 part is gauge and contributes 0 (Lemma 53.123 (d)). So Q ≤ 0, and Q = 0 exactly when
-every mode is gauge, that is when δ is gauge. ∎
+every mode is gauge, that is when δ is gauge: on each sphere R = const the h_(R·) part and the (D̂D̂ − (1/3)γ̂Δ̂)
+parts of h|_(S³) and k|_(S³) have potentials (Lemma 53.114 (a)), smooth by the bounds of Lemma 45.2 (d)
+with ∂_R and the rotations applied, zero on every sphere on which δ is zero, and with harmonic components, up to
+powers of R, the b, e and z of the modes. So the fields X and ψ_g n of Lemma 53.123 (a), summed over
+the modes, are smooth; minus their sum, added to the generator of (d), generates δ, vanishes beyond supp δ and is a
+constant multiple of N_s n = ξ on its inner side. ∎
 
 ### 53.15 The sign of the charge
 
@@ -84964,7 +85467,9 @@ On Σ_τ0, {f < 0} is the part {0.70 ≤ R < √μ3} of the seed region, √μ3 
 
 *Proof.* (a) is Corollary 53.112 and Theorem 53.113; (b) is Theorem 53.119; (c) is Theorem 53.125
 with Proposition 53.108 (a). The last statement: on the seed region, in region III, f = 1 − μ3/R², and √μ3 lies
-in the stated interval by Theorem 53.139 (a). ∎
+in the stated interval by Theorem 53.139 (a). Elsewhere on Σ_τ0, f > 0: on the rest of region III, as R > 1.861 >
+√μ3; at the points with R_u2 < R < R_*, which lie in the packet (proof of Proposition 53.137), by Proposition 53.135; and
+for R ≥ R_*, in region I, as μ ≤ 3.6059 < R_*² (Lemma 53.145 (a), (c)). ∎
 
 The sets {f < 0} and {f > 0} are where the round spheres are trapped and where they are not; nothing above uses the
 event horizon. In the class, −Q on a static slice is the sum over the even harmonics of the energies of Kodama and
@@ -86290,11 +86795,13 @@ boundary, and every sphere of the column above it is untrapped.
 θ⁺_λ has exactly one zero.
 
 *Proof.* By (8.6), θ⁺_0 = 3(r² − μ)/(r(r² + μ)), so |θ⁺_0(r)| = 3 |r − √μ| (r + √μ)/(r(r² + μ)) ≥
-c_θ |r − √μ| on the column, as (r + √μ)/r ≥ 1. (a) θ⁺_λ ≥ c_θ (r − √μ) − C_θ λ > 0 for r > √μ + C_h λ, and θ⁺_λ ≤
-−c_θ (√μ − r) + C_θ λ < 0 for r < √μ − C_h λ. Near √μ, ∂_r θ⁺_0 = 3/μ at r = √μ, so ∂_r θ⁺_0 ≥ 3/(2μ(v_end)) on a fixed
+c_θ |r − √μ| on the column, strictly for r ≠ √μ, as (r + √μ)/r > 1. (a) θ⁺_λ > c_θ (r − √μ) − C_θ λ ≥ 0 for
+r ≥ √μ + C_h λ, and θ⁺_λ < −c_θ (√μ − r) + C_θ λ ≤ 0 for r ≤ √μ − C_h λ. Near √μ, ∂_r θ⁺_0 = 3/μ at r = √μ, so
+∂_r θ⁺_0 ≥ 3/(2μ(v_end)) on a fixed
 neighbourhood of √μ, which contains [√μ − C_h λ, √μ + C_h λ] for λ small; there ∂_r θ⁺_λ ≥ 3/(2μ(v_end)) − C_θ λ > 0.
-So θ⁺_λ has at most one zero, with the signs stated. Nothing in this uses r_q < √μ. (b) is Proposition 54.2: on
-Ω ∩ {v ≤ v_s}, g_λ = g0. (c) With d_h := √μ − r_q ∈ [0, √μ], the identity
+So θ⁺_λ has at most one zero, with the signs stated; and θ⁻_λ ≤ −3/r + C_θ λ < 0 on the columns, by the bound after
+(8.9) and λ ≤ λ_H, so the spheres on which θ⁺_λ < 0 are trapped. Nothing in this uses r_q < √μ.
+(b) is Proposition 54.2: on Ω ∩ {v ≤ v_s}, g_λ = g0. (c) With d_h := √μ − r_q ∈ [0, √μ], the identity
 
     −θ⁺_0(r_q) − 3 d_h/μ = 3 d_h² (μ + √μ r_q + r_q²)/(μ r_q (μ + r_q²))
 
@@ -86303,8 +86810,9 @@ d_h (μ + √μ r_q + r_q²). The right side is nonnegative, so θ⁺_λ(r_q) �
 while θ⁺_λ > 0 at √μ + C_h λ; the intermediate value theorem and (a) give exactly one zero. ∎
 
 So at equality item 6 of Theorem 3.1 holds in this form: exactly one zero on the columns with v ≤ v_s (at the boundary
-itself) and on those with √μ(v) − r_q(v) ≥ C′ λ, a condition that fails only on a set of v whose width tends to 0 with
-λ; at most one zero, within C_h λ of √μ(v), everywhere.
+itself) and on those that reach across √μ(v) + C_h λ and have √μ(v) − r_q(v) ≥ C′ λ, the latter a condition
+that fails for v > v_s only on a set of v whose width tends to 0 with λ; at most one zero, within C_h λ of
+√μ(v), everywhere.
 
 ### 54.5 The layer: setting
 
@@ -86678,7 +87186,7 @@ so ‖∂_θ⁻¹‖ ≤ π, and ‖Π_osc‖ ≤ 2. Hence ‖𝓜‖ ≤ C by t
 Ω^β products of the rotations Ω_ab := x_a ∂_b − x_b ∂_a, C_N depending on a and b(τ0) only.
 
 *Proof.* In (v, r, ω), γ_Y runs in N_v from r(Y) ≥ a to r_Σ := v − τ0, and the rotations commute with ℓ = ∂_r. On the
-unit S³, |u(r, ·)|_∞ ≤ C Σ_(|β|≤2) ‖Ω^β u(r, ·)‖_(L²(S³)): H² ⊂ L^∞ in dimension three Theorem A.28, the
+unit S³, |u(r, ·)|_∞ ≤ C Σ_(|β|≤2) ‖Ω^β u(r, ·)‖_(L²(S³)): H² ⊂ L^∞ on the closed manifold Theorem A.29, the
 rotations spanning every tangent space. And ‖Ω^β u(r, ·)‖ ≤ ‖Ω^β u(r_Σ, ·)‖ + ∫_r^(r_Σ) ‖ℓ Ω^β u(r′, ·)‖ dr′ ≤
 C sup |Ω^β u|_(r_Σ) + (r_Σ − a)^(1/2) a^(−3/2) (∫∫ (ℓ Ω^β u)² r′³ dr′ dω)^(1/2), and the last double integral is at
 most 2 F_v(Ω^β u) by the formula for T(L0, Y). ∎
@@ -86687,8 +87195,9 @@ The flux through N_v controls exactly the derivatives tangent to N_v, which is w
 Sobolev inequality on the spheres need; the slices Σ_τ ∩ Ω_v = {a ≤ r ≤ v − τ} are arbitrarily thin as v − τ ↓ a,
 and no Sobolev inequality on them is used.
 
-**Lemma 54.18** (Flat-edge bounds of the construction.) Let N ≥ 3, and let H_j (1 ≤ j ≤ N + 1) be the
-profiles of Definition 54.11. For every X ∈ Ω with v := v(X) ≤ v_♯ and every order i:
+**Lemma 54.18** (Flat-edge bounds of the construction.) Let N ≥ K + 3, as Proposition 7.7
+requires for (e), and let H_j (1 ≤ j ≤ N + 1) be the profiles of Definition 54.11. For every X ∈ Ω with
+v := v(X) ≤ v_♯ and every order i:
 
 (a) *oscillating, degree one:* |∂^i_(X,θ) ĝ_j(X)| ≤ C ε_(i+2j−2)(v), 1 ≤ j ≤ N + 1;
 
@@ -86736,8 +87245,10 @@ cost i + 2m = i + 2(m + 1) − 2.
 
 *(b).* m_m solves (4.14) (a), a wave equation with g0's principal part. Commute with ∂^α (|α| ≤ i) and Ω^β
 (|β| ≤ 2; the rotations are Killing for g0 and commute with □̃, which acts on Cartesian components). The forcing terms
-𝒮_m and q_m are at most C ε_(i+2m)(v)² by (F2) and the induction hypothesis; ⟨T̂ ĝ_(m+1)⟩ = ⟨(T̂ − T̂_0) ĝ_(m+1)⟩ is at
-most C ε_(i+2m)(v)² through its coefficients W, χ, μ − μ0 and (a), while its coefficients m_1, φ_1 give, at m = 1,
+𝒮_m and q_m are at most C ε_(i+2m+1)(v)² by (F2) and the induction hypothesis (a mean of an earlier stage may carry
+two derivatives, as in the term of 𝒴_m proportional to m_1^(ab) ∂_a ∂_b m_(m−1)); ⟨T̂ ĝ_(m+1)⟩ = ⟨(T̂ − T̂_0) ĝ_(m+1)⟩
+is at most C ε_(i+2m+1)(v)² through its coefficients W, χ, μ − μ0 and (a), while its coefficients m_1, φ_1 give, at
+m = 1,
 terms linear in the stage's own unknowns and, at m ≥ 2, terms of size ε²·ε; ⟨𝒲_φ(φ_m)⟩ is linear in dφ_m. The data on
 Σ_τ0 ∩ Ω_v are (m_m)_(τ·) = 0 and those of (e); the energy of ∂^α Ω^β m_m involves them at order i + 1, of cost
 i + 1 + 2m. Apply Lemma 54.15 to ∂^α Ω^β m_m on Ω_(v′) for each v′ ≤ v, together with
@@ -86870,8 +87381,9 @@ q ≤ 3, bounded by step 3; and the term |∂^i Ric^H(g_app)| is at most C λ^(N
 **5. The data.** On Σ_τ0 ∩ R = {a ≤ r ≤ v1 − τ0}, by the construction of Section 7.5: the difference of g_λ from
 G(X, u/λ) has spatial part α dr ⊗ dr, components (τ ·) algebraic in α and the shift, and a τ-derivative of its spatial
 part that is a combination of U and its tangential derivatives; the τ-derivatives of its (τ ·) components solve D(g_λ)
-− D(G(X, u/λ)) = −D(G(X, u/λ)) with invertible coefficient, where D(G(X, u/λ)) = λ^(N−1) [D^(N−1)] + O(λ^N) with
-profiles weighted by (F2) (Lemma 7.3); and G(X, u/λ) − g_app is λ^(N+1) times profiles with an
+− D(G(X, u/λ)) = −D(G(X, u/λ)) with invertible coefficient, where D(G(X, u/λ)) = λ^(N−1) [D^(N−1)] + O(λ^N)
+(Lemma 7.3), with profiles weighted as in the structural fact (F2) of Section 54.8; and
+G(X, u/λ) − g_app is λ^(N+1) times profiles with an
 oscillating factor. The higher τ-derivatives on Σ_τ0 follow from (54.25) solved for ∂_τ² (g_λ^(ττ) ≠ 0),
 whose coefficients are bounded by step 3. With Lemma 54.18 (e), |∂^p w| ≤ C λ^(N−2−p) ε_(M*)(v1) on Σ_τ0 ∩ R for
 p ≤ 3, so that
@@ -88097,7 +88609,7 @@ P, which is integrable, and C on Ω. So
 
 (4) *Pointwise.* Along the generator of N_v from r = ∞, where r^(3/2) |Ω^β e_M| → 0, to r(X),
 ‖Ω^β e_M(r, ·)‖_(L²(S³)) ≤ ∫_r^∞ ‖ℓ Ω^β e_M(r′, ·)‖ dr′ ≤ (2 F_v(Ω^β e_M))^(1/2) (∫_r^∞ r′⁻³ dr′)^(1/2), by the
-Cauchy–Schwarz inequality and T(L0, Y) ≥ (1/2)(ℓu)²; and H²(S³) ⊂ L^∞ (Theorem A.28, as in
+Cauchy–Schwarz inequality and T(L0, Y) ≥ (1/2)(ℓu)²; and H²(S³) ⊂ L^∞ (Theorem A.29, as in
 Lemma 54.17) gives |e_M(X)| ≤ C Σ_(|β|≤2) F_v(Ω^β e_M)^(1/2) ≤ C_M λ sup_(v′≤v(X)) |I_M(v′)|.
 
 (c) b_0 = r^(1/2) T is angular. By (a), b_1 = i H_2^∞/(A env), which lies in 𝔖 (Lemma 54.30 (b)).
@@ -88336,10 +88848,11 @@ R_X c_(1,0) in 𝔖 without vϑ part (Proposition 54.12 (a)), so Y(n, n) = 0 and
 
 (iv) By Lemma 7.5 at the seed's data, the ρ-equation of the linear system for U^(1) is p ∂_r a − Δ_p
 a + b′·∂_S a + c a + e·(ϖ, q) = −F_ρ, with p = 3r³/(r² + μ0)². On Σ_τ0, r ↦ v = τ0 + r, and ∂_r acts on e^(iv/λ) times an
-amplitude as s on the amplitude. The solution from zero at r = a with this oscillating forcing term is a = −(p s)⁻¹ F_ρ
-plus terms of relative order 1/|s̃| (from Δ_p a, b′·∂_S a, c a and e·(ϖ, q), the last through the J-equations, where ϖ is
-of order (F_J,r + 2r⁻² ∂_ϑ q)/(6 s̃)); the remainder after two terms of this expansion has a forcing term of relative
-order |s̃|⁻², and Lemma 7.6 on [a, r] makes it O(x^(1/2)/|s̃|) relative. The smooth coefficients p⁻¹
+amplitude as s on the amplitude. The solution from zero at the inner sphere with this oscillating forcing term is
+a = −(p s)⁻¹ F_ρ plus terms of relative order 1/|s̃| (from Δ_p a, b′·∂_S a, c a and e·(ϖ, q), the last through the
+J-equations, where ϖ is of order (F_J,r + 2r⁻² ∂_ϑ q)/(6 s̃)); the remainder after two terms of this expansion has a
+forcing term of relative order |s̃|⁻², and Lemma 7.6, outward from that sphere, makes it O(x^(1/2)/|s̃|)
+relative. The smooth coefficients p⁻¹
 r^(−7/2) and c_N commute with s⁻¹ up to O(λ) relative, by one integration by parts with (55.2). By
 (55.2), s⁻¹(env^(N) − c_N s env^(N−1)) = (1 − c_N) env^(N−1) − (i/λ) s⁻¹ env^(N−1), and by
 Lemma 55.4 (a) for g := env^(N−1), s⁻¹ env^(N−1) = env^(N−1) (κ_(N−1) + i/λ)⁻¹ (1 + ρ_g), |ρ_g| ≤ C ϵ′. Its
@@ -88352,9 +88865,9 @@ and |g^(j)| = |env^(N−1+j)| ≤ c_(N−1+j) κ^(N−1+j) env ≤ c 2^(N−1) �
 *At c_N = 1*, Ξ = −i/(T + i) and |Ξ| = (1 + T²)^(−1/2) → 0 for large T, so the errors must be relative to the bracket
 and not to env^(N−1). They are: the two terms of the top family cancel exactly to −(i/λ) s⁻¹ env^(N−1), the
 coefficients 1 and c_N being exact; the next family contributes s⁻¹(φ_1 env^(N−1) + φ_2 s env^(N−2)) with smooth φ_i,
-of size env^(N−1)(λ + 1/κ_(N−2))(1 + O(ϵ′)) against |T + i|⁻¹ env^(N−1) for the bracket, and |T + i|/κ_(N−2) ≤ 2/κ +
-4λ, so it is O(λ + 1/κ) relative for every T; the commutator with c_N′ is O(λ) relative; and the corrections of the
-solve are relative by construction.
+of size env^(N−1)(λ/|T + i| + 1/κ_(N−2))(1 + O(ϵ′)), as |κ_(N−1) + i/λ| = |T + i|/λ, against |T + i|⁻¹ env^(N−1) for
+the bracket, and |T + i|/κ_(N−2) ≤ 2/κ + 4λ, so it is O(λ + 1/κ) relative for every T; the commutator with c_N′ is
+O(λ) relative; and the corrections of the solve are relative by construction.
 
 (v) Write a for a^(1) in this step. At first degree the data that a induces have, in the coordinates (τ, r), the
 components h_rr = a, h_τr = a b and h_ττ = a b², b := dr(β) = m/(1 + m) the seed's shift (g0°_τr = m and γ_rr = 1 + m);
@@ -88442,9 +88955,10 @@ value of c_N(ρ0), c_N = 1/2 included.
 λ³ A d env, which by Proposition 54.36 (c) is ν(r0) st(v) + λ a₁(r0, v), st := Σ_(k≤N−2) (k + 1)(iλ)^k
 env^(k)/env, a₁ a finite sum of smooth coefficients times λ^k env^(k)/env, so that |a₁| ≤ C and |a₁′| ≤ C(1 + T0 κ^α);
 B_s := −Γ_R i^N Ξ_ex Λ with the exact Ξ_ex := (1 − c_N) − (i/λ) s⁻¹env^(N−1)/env^(N−1), no replacement of s⁻¹ being
-made; and ê the rest, every term of which is O((1/κ + λ)|B_s|) with |∂_v^k ê| ≤ C κ^k (1/κ + λ)|B_s|, k ≤ 2, by the
-proofs of Lemma 55.16 and Proposition 55.17 (the lower families of F_ρ, the corrections of the
-solve, the commutators with c_N, p and r^(−7/2), the remainder of Lemma 55.15 and its forcing term's part).
+made; and ê the rest (here and in Lemma 55.20, not the ê of (55.18)), every term of which is
+O((1/κ + λ)|B_s|) with |∂_v^k ê| ≤ C κ^k (1/κ + λ)|B_s|, k ≤ 2, by the proofs of Lemma 55.16 and
+Proposition 55.17 (the lower families of F_ρ, the corrections of the solve, the commutators with c_N, p and
+r^(−7/2), the remainder of Lemma 55.15 and its forcing term's part).
 The term ϵ′ |S_U| of (55.17) does not occur, as s⁻¹ is kept.
 
 (2) *Derivatives.* By Lemma 55.4 (b) for g = env^(N−1), Ξ_ex′ = −c_N′ + (i/λ) ρ_g, and by Lemma 55.4 (c),
@@ -89551,7 +90065,7 @@ env > 0 and no listed D is below m0, at a dip of a general envelope, the criteri
 
 **Remark 55.47** (Numerical observation.) The three terms of step (4) of the proof of
 Proposition 55.45 were evaluated in log10 with unit constants (A = μ0 = 1, every constant of the lemmas 1). At δ = 1/10
-the ratio for the metric of Theorem 3.1 was +221, −86, −6544, −82950 and −877515 in log10 at λ = 10^(−10²), …,
+the ratio for the metric of Theorem 3.1 was +221, −86, −6544, −82949 and −877515 in log10 at λ = 10^(−10²), …,
 10^(−10⁶), and at δ = 1/2 it was +286, +335, −2578, −42399 and −476461: the decay λ^(0.1) wins only from λ about
 10^(−10⁴) on. The ratios for the metric of Theorem 3.7 and of the means were negative throughout. With the
 zero intervals removed, or with the bump heights h_n near λ⁴, the ratio became large. No proof uses these figures.
@@ -89603,7 +90117,7 @@ largest volume of a slice Σ_τ, and C_S the constant of step 7. Put Ĉ_0 := C_e
 
     C_L4 := C_S (Ĉ_0 + Ĉ_1 + Ĉ_2).
 
-(c) λ_P is the least of λ1 and d0/20 (Section 9.2), of the thresholds of Proposition 9.11, of
+(c) λ_P is the least of λ_Ω and d0/20 (Section 9.2), of the thresholds of Proposition 9.11, of
 Proposition 9.12 and of the limit, and of the threshold of Theorem 6.1 with this K applied on Ω in
 Section 9.5. Written out with the constants named in those proofs: λ ≤ 1/C in the data bound of
 Proposition 9.11, C λ ≤ ε_P/2 for the margin of Lemma 9.1 (f) under the bootstrap bound there, and λ^(K′−5)
@@ -89629,7 +90143,7 @@ on i, E^(i) ≤ Ĉ_i λ^(N−3−i) ε_(M*)(v1), since λ^(N−1−i) ≤ λ^(N�
 gives |w(X)| ≤ C_S Σ_(i≤2) E^(i) ≤ C_S (Ĉ_0 λ² + Ĉ_1 λ + Ĉ_2) λ^(N−5) ε_(M*)(v1) ≤ C_L4 λ^(N−5) ε_(M*)(v1), as λ ≤ 1.
 
 (c) Each condition listed is the place where the proof named says "for λ small" or "for λ ≤ λ_N", written as the
-inequality it needs; the other steps of those proofs hold for every λ ≤ min(λ1, d0/20). ∎
+inequality it needs; the other steps of those proofs hold for every λ ≤ min(λ_Ω, d0/20). ∎
 
 **Proposition 55.50** (An upper bound for the threshold of the dips.) For every δ ∈ (0, 1/2] and every
 K ≥ 6, the threshold λ_25(δ) of Remark 55.48, the one the proof of Proposition 55.45 delivers, satisfies
@@ -89858,8 +90372,8 @@ so that α* is the value at X* of α = A env h r^(−3/2).
 **Proposition 56.6** (ε1 and C_app in three norms.) At the numerical point let g_app = g0 + λ [g1] +
 Σ_(j≥2) λ^j [g_j] be an approximant of Theorem 4.11, built from any stage data, and let C_app be a number such
 that |g_app − g0| ≤ C_app λ on Ω for every λ in some interval (0, λ̄], λ̄ > 0. Let ε1 > 0 be such that every symmetric
-g̃ with |g̃ − g0| ≤ ε1 on Ω is nondegenerate, as Lemma 2.8 requires of it, and let M_22 be the (x2, x2)
-Cartesian component of the mean m1(X*) of g1 at X*. Then:
+g̃ with |g̃ − g0| ≤ ε1 on Ω is nondegenerate (in the operator norm, Lemma 2.8 gives this for every
+ε1 < s0), and let M_22 be the (x2, x2) Cartesian component of the mean m1(X*) of g1 at X*. Then:
 
 (i) in the operator norm, ε1 < s0 and C_app ≥ (4/3) α* + |M_22|;
 
@@ -89888,7 +90402,8 @@ By Lemma 56.5, with ζ = 1, h = 1 and v − τ0 = 4, χ(X*, ψ) = −(1/3) c_e²
 −χ* sin 2ψ. And dv = dτ + dx1 at X*, so D = U Uᵀ with U = (1, 1, 0, 0, 0): D_22 = 0 and |D|_F = |U|² = 2.
 
 *(i) and (iii).* The (x2, x2) entry of g1(X*, θ) is M_22 + (4/3) α* cos ψ. It is e2ᵀ g1 e2 for the unit vector e2,
-so it bounds both the operator norm and the largest absolute entry, and its supremum over ψ is |M_22| + (4/3) α*.
+so its absolute value is at most both the operator norm and the largest absolute entry, and the supremum of
+that absolute value over ψ is |M_22| + (4/3) α*.
 
 *(ii).* Write W(ψ) := W_TT(X*, ψ), χ := χ(X*, ψ) and Y(ψ) := g1 at the phase ψ. Since W(ψ + π) = −W(ψ),
 χ(X*, ψ + π) = χ and χ(X*, ψ ± π/2) = −χ, the parallelogram law gives |Y(ψ)|_F² + |Y(ψ + π)|_F² =
@@ -89933,7 +90448,7 @@ arithmetic above gives (4/3) α* > 12.593167 and B > 16.12696², and 0.0024433 �
 ### 56.6 The bound on λ0
 
 **Proposition 56.8** (An upper bound for λ0.) Let K ≥ 6. At the numerical point, let λ0 > 0 and C be
-numbers with the properties that the proof of Theorem 3.1 gives them: for an approximant g_app of Theorem 4.11
+numbers with the properties that the proof of Theorem 3.1 gives them: for one approximant g_app of Theorem 4.11
 with N = K + 3 stages, built from any stage data, and for every λ ∈ (0, λ0], a metric g_λ on Ω (in Theorem 3.1, the
 solution) satisfies
 
@@ -90337,7 +90852,7 @@ interior nodes |G| ≤ 4.3 × 10⁻⁹ (first seed) and |G| ≤ 2.7 × 10⁻⁸ 
 with e = 5 × 10⁻¹¹, and at the interior nodes already with e = 10⁻⁹. The entries ε_k are the row maxima of |G|
 rounded up to two significant digits. The smallest margin ε_k − max_l |G(r_k, x_l)| exceeds 1.3 × 10⁻¹⁴ at the
 first seed (k = 19) and 1.6 × 10⁻¹⁴ at the second (k = 32), so every ε_k is confirmed with e = 3 × 10⁻¹⁵, that
-is, with G₁ and F to about fourteen significant digits. The data allow this, by the previous paragraph. Two node
+is, with G₁ and F to about fourteen decimals. The data allow this, by the previous paragraph. Two node
 values of each seed, one at an end node and one where G₁ and F are largest, are printed as checkpoints with the tables
 of Section B.9.4 and Section B.9.5. ∎
 
@@ -92315,7 +92830,7 @@ symmetric 2-tensor g′ whose components in the coordinates (u, v, y) of 𝒬 di
 𝒲_ε := (−2ε, ε) × B_(r₀/2) with Ric^W(g) = F on 𝒲_ε, with g and its first partial derivatives equal to those of G on
 𝒲_ε ∩ {τ = −ε}, and with the components of g − G in the coordinates (u, v, y) at most η″ on 𝒲_ε.
 
-*Proof.* (i) *The chart.* Z := −G⁻¹(dt)/G⁻¹(dt, dt) satisfies dt(Z) = 1 and is G-orthogonal to the levels of t, which
+*Proof.* (i) *The chart.* Z := G⁻¹(dt)/G⁻¹(dt, dt) satisfies dt(Z) = 1 and is G-orthogonal to the levels of t, which
 are spacelike. Take a chart z of the level {t = t(q)} near q with z(q) = 0 and transport it along the flow of Z: in
 the resulting coordinates (τ, z), ∂_τ = Z, so G(∂_τ, ∂_a) = 0, G_ττ = G(Z, Z) < 0 and (G_ab) is positive definite.
 Choose r₀ > 0 so small that K₀ lies in the chart, and c₀ > 0 with −G^(ττ) ≥ 2c₀ and G^(ab) ξ_a ξ_b ≥ 2c₀ |ξ|² on
@@ -92376,7 +92891,7 @@ taken in {u > −10}, and then {ṽ < 1/2} = U ∩ {v < 1/2} and {ṽ = 1/2} = U
 *Proof.* Let v_q := v(q) and, for c near −10, 𝒮_c := {u = c, v = v_q} near q. At q, G is positive semidefinite on
 T_qN₁ with kernel ∂_v, so it is positive definite on the tangent space of the leaf; hence the 𝒮_c are spacelike near
 q. At each of their points the G-orthogonal complement of T𝒮_c is a timelike 2-plane containing two null lines, which
-depend smoothly on the point; let K(c, y) be the future directed null normal of 𝒮_c with dv(K) = 1 that equals ∂_v at
+depend smoothly on the point; let K(c, y) be the null normal of 𝒮_c with dv(K) = 1 that equals ∂_v at
 points of 𝒮_(−10) ⊂ N₁, where ∂_v is a null normal. Let Θ(c, λ, y) := exp_((c, v_q, y))(λ K(c, y)). At
 (−10, 0, y(q)), dΘ maps ∂_c, ∂_λ and ∂_(y^A) to ∂_u, ∂_v and ∂_A, so Θ is a diffeomorphism of a neighbourhood of that
 point onto a neighbourhood U of q; put ũ := c ∘ Θ⁻¹. For c = −10 the curves λ ↦ Θ(−10, λ, y) are null geodesics
@@ -94332,10 +94847,8 @@ let S_a := {a} × {1/2} × S³, the leaf of N₀ in which the face Σ₁(a, b) b
     C_S(p)² := 6 C_(S³)² 𝔭₂ 𝔴(p)⁴ sup_(Σ₁(a,b)) 𝔳⁴ R⁻³ ((1 + 8|D̂∂_γ|²)/(2Ω̂² z̲) + 2𝔨₁),    (57.81)
     C_(S,0)(p)² := 6 C_(S³)² 𝔭₂ 𝔴(p)⁴ sup_(S_a) 𝔳⁴;
 
-the last term is zero if A = 0 on N₀ ∩ Q(a, b).
-
 where 𝔭₂ := 2353, ∂_γ := ∂_v − κ′ ∂_u, |D̂∂_γ| is the norm of the (1, 1)-tensor D̂∂_γ, and 𝔨₁ := 3 max(1, κ′/c, κ′² b̂²
-e^(2ζ)/((c + κ′) Ω̂²)).
+e^(2ζ)/((c + κ′) Ω̂²)). The last term is zero if A = 0 on N₀ ∩ Q(a, b).
 
 *Proof.* For ω ∈ S³ let γ_ω(v) := (a − κ′(v − 1/2), v, ω), 1/2 ≤ v ≤ v_p; its (u, v)-image is the face Σ₁(a, b) in the
 (u, v)-plane, from N₀ to p, since dτ₂/dv = 1 − κκ′ > 0 along it, and its velocity is ∂_γ. For a function f on Q(a, b) put
@@ -94344,8 +94857,9 @@ e^(2ζ)/((c + κ′) Ω̂²)).
 𝔈(A_(VV′))(1/2) + ∫ ∂_v 𝔈 dv ≤ 𝔈(A_(VV′))(1/2) + ∫_(1/2)^(v_p) (𝔈(A_(VV′)) + 𝔈(∂_γ A_(VV′))) dv, by 2|f ∂_γ f| ≤ f² +
 (∂_γ f)²; here ∂_γ commutes with the K and with the index actions, so ∂_γ(K′K A_(VV′)) = K′K((ℒ_(∂_γ)A)_(VV′)).
 By Lemma 57.135 with r = 2, |K(B_e)| ≤ |(ℒ_K B)_e| + 2|B_e| and |K′K(B_e)| ≤ |(ℒ_(K′)ℒ_K B)_e| + 2|(ℒ_K
-B)_e| + 2|(ℒ_(K′)B)_e| + 4|B_e|; squaring with (x + y + z + w)² ≤ 4(x² + y² + z² + w²) and summing over the six K and the
-36 pairs gives Σ_(VV′) 𝔈-integrand of B_(VV′) ≤ 𝔭₂ Σ_(|J|≤2) |ℒ^J B|²_e, with 𝔭₂ = 1 + 12·4 + 144·16. Apply this to B = A
+B)_e| + 2|(ℒ_(K′)B)_e| + 4|B_e|; squaring with (x + y)² ≤ 2(x² + y²) and (x + y + z + w)² ≤ 4(x² + y² + z² + w²)
+and summing over the six K and the 36 pairs gives Σ_(VV′) 𝔈-integrand of B_(VV′) ≤ 𝔭₂ Σ_(|J|≤2) |ℒ^J B|²_e,
+with 𝔭₂ = 1 + 12·4 + 144·16. Apply this to B = A
 and to B = ℒ_(∂_γ)A, using ℒ_(∂_γ) ℒ^J = ℒ^J ℒ_(∂_γ), |B|_e ≤ 𝔳² |B|, and ℒ_(∂_γ)B = D̂_(∂_γ)B + B(D̂∂_γ ·, ·) + B(·,
 D̂∂_γ ·), so that |B|² + |ℒ_(∂_γ)B|² ≤ (1 + 8|D̂∂_γ|²)|B|² + 2|D̂_(∂_γ)B|². With ∂_γ = ê₄ − κ′ê₃ + κ′b̂ ∂_x, |D̂_(∂_γ)B|²
 ≤ 3(cΩ̂²|w₊|² + κ′²(Ω̂²/c)|w₋|² + κ′² b̂² e^(2ζ) |∇̸B|²) ≤ 𝔨₁ (e_o[B] + κ′ e_i[B]), and |B|² ≤ (e_o[B] + κ′ e_i[B])/(2Ω̂²
@@ -96253,7 +96767,10 @@ and η₀(p), which gives k₁^(N−4,μ) and k₁^(N−4,ν); the part with η�
 of D̂Ψ_B, on S_a, a coefficient of the remainder of ℒ^J D̂Ψ_B carrying a ≤ 2 letters is at most Λ_a ≤ ν^(−(|B|+3)/2)
 ν^((1+a)/2) Λ_a ≤ ν^(−(|B|+3)/2) Λ₂^ν, which gives r_Φ times the constant C_(1,0) formed with ν. Here 𝔫_Φ = 0 unless
 Φ = D̂²Ψ_B, and then 𝔫_Φ is the nonlinear part, whose factor Φ′ of largest order is a low
-quantity with a_(Φ′) ≤ μ^(b/2) a_Φ and r_(Φ′) ≤ ν^(b/2) r_Φ, b the letters on the background factors. With t :=
+quantity with a_(Φ′) ≤ μ^(b/2) a_Φ and r_(Φ′) ≤ ν^(b/2) r_Φ, b the number of letters on the
+background factors; in a term multiplied by a coupling 𝔔_BJ, J ≠ B, where |J| < |B|, the order
+of Φ′ is at most |J| − b + 2, and these bounds hold with the further factors μ^((|B|−|J|)/2)
+and ν^((|B|−|J|)/2), which the couplings carry in k₃^♮(μ) and k₃^♮(ν). With t :=
 max_Φ |Φ(p)|/(a_Φ 𝔈 + r_Φ ℜ), (57.116) gives 𝔫_Φ ≤ t 𝔰 (k₃^♮(μ) a_Φ 𝔈 + k₃^♮(ν) r_Φ ℜ) ≤ (t/2)(a_Φ 𝔈 + r_Φ ℜ);
 so t ≤ 1 + t/2, t ≤ 2, and max_Φ a_Φ ≤ μ^(−N/2), max_Φ r_Φ ≤ ν^(−N/2) give (57.138).
 
@@ -101773,7 +102290,7 @@ type D is bounded with 𝔓 = max(𝔨_A 𝔰_P⁰, 𝔨_B 𝔰_P), and those of
 μ² |D̂²h|, whose bound at a point is the only one with nonlinear terms, so the only one with a factor of absorption, and
 the only one with the recovery entry 𝔨_rec (Lemma 57.197, Lemma 57.286). The chosen factor Φ₁ is a
 second derivative only in the monomials Ψ_(I₂) D̂²h of the first sum of 𝔠^(2♮)_n with |I₂| ≥ N − 1; every other monomial
-needs only the quantities of orders zero and one, which their linear bounds bound with C_P⁰ and C₁ and no factor. The
+needs only the values and the first derivatives, which their linear bounds bound with C_P⁰ and C₁ and no factor. The
 count is split as well, by the kinds of the two factors: two values, Φ₂ a first derivative with the factor 1, and Φ₂ a
 value Ψ_C with the factor 𝔷, where Lemma 57.172 gives each the larger 𝔓 (Lemma 57.336). In the
 recovery of a word C the couplings of the level of C are terms of one commutator acting on the first derivatives of the
@@ -101959,8 +102476,8 @@ with index ℵ are the constants with index Λ formed, first, with α_𝔄^(j,ν
 𝔐_r^(m), in the forms in which these enter the constants with index Λ, and in every constant formed from these: for N =
 4 among them 𝔨_A, the first-order constants, 𝔨_rec, C_P^v, 𝔎, 𝔎^D, S_F, S_M, 𝔯 and 𝔰_*, and for N ≥ 6 the first-order
 constants, the 𝔨_rec(B) and 𝔐^(m), C_(∞,μ)^(m), C_P^♮, 𝔎, 𝔎^D, S_F, 𝔯 and 𝔰_*. They are formed, second, for N = 4, with
-𝔎^ℵ in place of 𝔎^D wherever it enters, where, with C_P⁰ and C₁ the entries of C_P^v that bound the quantities of orders
-zero and one, without the factor in front of its maximum, C_P′ := max(C_P⁰, C₁), 𝔎′ := max(C_P⁰ 𝔨_A, C_P′ 𝔨_B), the
+𝔎^ℵ in place of 𝔎^D wherever it enters, where, with C_P⁰ and C₁ the entries of C_P^v that bound the values and the first
+derivatives, without the factor in front of its maximum, C_P′ := max(C_P⁰, C₁), 𝔎′ := max(C_P⁰ 𝔨_A, C_P′ 𝔨_B), the
 counts of Lemma 57.336 and 𝔠^(D,7) of Lemma 57.233,
 
     𝔎^ℵ := (Σ_(j≤N) (Σ_(j′≤j) μ^((j−j′)/2) 𝔮_(jj′) (𝔠^(D,7)_(j′)(μ) C_P′ + 7^(j′/2) (𝔠^(β)_(j′)(μ) 𝔎
@@ -102006,8 +102523,8 @@ the constants formed from these bounds are formed in the same way for all values
 *The products.* In Step 2 of the proof of Proposition 57.175, in the form of the proof of Theorem 57.235, the
 family over |I| = j of the nonlinear terms other than 𝔑^M_I is bounded by (57.243) in place of
 (57.163): its norm is at most μ^(−j/2) Σ_(j′≤j) μ^((j−j′)/2) 𝔮_(jj′) (𝔠^(D,7)_(j′)(μ) 𝔰_P′ + 7^(j′/2)
-(𝔓^ℵ_(j′)(μ) + 𝔓′)) μ^(−3/2) 𝒥_g plus the part with ϱ that the proof uses. In Step 3, at each point, the quantities of
-orders zero and one are bounded by the zeroth- and first-order steps, which have no nonlinear terms and so take no
+(𝔓^ℵ_(j′)(μ) + 𝔓′)) μ^(−3/2) 𝒥_g plus the part with ϱ that the proof uses. In Step 3, at each point, the values and
+the first derivatives are bounded by the zeroth- and first-order steps, which have no nonlinear terms and so take no
 factor of absorption (Lemma 57.286): 𝔰_P⁰ ≤ C_P⁰ e^(φ/2) Y_s + C_(P,0)⁰ η₀, as in the proof of
 Theorem 57.250, and 𝔰_P′ ≤ C_P′ e^(φ/2) Y_s + C_(P,ϱ) ϱ + C_(P,0) η₀, the parts with ϱ and η₀ of these steps being at
 most those of 𝔰_P; so, as 𝔎₀ = max(C_(P,0)⁰ 𝔨_A, C_(P,0) 𝔨_B) and 𝔨_B ≥ 1, 𝔓′ ≤ 𝔎′ e^(φ/2) Y_s + 𝔎_ϱ ϱ + 𝔎₀ η₀, 𝔨_B 𝔰_P⁰
@@ -102050,8 +102567,8 @@ the proof of Theorem 57.339, with no products, the constants with index Λ being
 **Remark 57.341** (What changes.) At level four the bound of the products over the words of one length
 takes, for every monomial, the factor of Φ₂ and the quantity of Φ₁ of its kind, where Lemma 57.172 takes the
 larger 𝔓 for all of them and Lemma 57.233 the quantity 𝔰_P for those of type D. Of the count 𝔠^♮_n − 𝔠^D_n only
-𝔠^(β)_n, at most 1 + 8μ^(1/2) λ^♮₁, has Φ₁ a second derivative and needs 𝔓; the others need the quantities of orders
-zero and one, which carry neither the second derivative nor the recovery entry 𝔨_rec, so C_P′ ≤ C_P^v takes the place of
+𝔠^(β)_n, at most 1 + 8μ^(1/2) λ^♮₁, has Φ₁ a second derivative and needs 𝔓; the others need the values and the first
+derivatives, which carry neither the second derivative nor the recovery entry 𝔨_rec, so C_P′ ≤ C_P^v takes the place of
 C_P^v there and in the monomials of type D, whose count 𝔠^(D,7) is the largest part of the count. Of the monomials of
 the third sum with one factor D̂Ψ_K and the other a value, those whose value is of order at most |K| + 1 have Φ₂ = D̂Ψ_K
 with the factor 1 and Φ₁ a value, and the others Φ₂ a value with the factor 𝔷; and the monomials with two values take
@@ -102156,7 +102673,7 @@ point, at one admissible choice of smaller index sets, which serve as well (Theo
 of the free orders and inner products, d is at most an integer below 1.42556 × 10³⁸ and N_NM at most one below
 2.99367 × 10³⁹ (Theorem 49.67). The order of
 the approximant of Theorem 3.9 is K = d_1 + 14 = 22d + 306 + L_P, with L_P ≤ 43 an explicit number of derivatives,
-so that at that point K is at most an integer below 3.13622 × 10³⁹ (Proposition 49.131). The
+and at that point K is at most an integer below 3.13622 × 10³⁹ (Proposition 49.131). The
 computational point is a point at which the formulas of the proof can be evaluated, and it is not shown to lie in the
 set on which Theorem 3.9 is proved (Remark 49.2). At the admissible parameter points with the same
 gauge values and other values h ∈ (0, 10⁻⁶) of the damping parameter, and for the index sets as the proofs construct
@@ -102222,16 +102739,17 @@ by the gluing, not to the continuation of g_λ's own data (Remark 43.6). At a fi
 either construction of g_λ are available only on a bounded part of Hintz's initial surface, since the proofs give no
 threshold uniform in the size of the domain (Remark 43.8).
 
-The development of g_λ's own data on Hintz's initial surface settles, with no gluing and with no exceptional set in λ, in
-a data class wider than that of Theorem 3.9 (ii) by half-integer orders (Theorem 44.1). The class of (ii) does
-not contain these data: for every amplitude but at most one, the coefficient of r^(−5/2) that g_λ − g0 carries at past
-null infinity after the shell is nonzero for every λ ∈ (0, λ_P] off a set with no accumulation point in (0, λ_P], and it
-reaches the data at spatial infinity (Chapter 44, Proposition 44.3). The constants ε, d_1 and λ_2 depend on the
-class (Theorem 44.1); d_1 is explicit in the loss d, and the orders of the approximant that Theorem 44.1 admits
-exceed a quadratic in d_1 (Proposition 49.131). The continuation of g_λ to the past domain of dependence of the far
-part of the initial surface is unique in the wave-map gauge among the continuations within 1/50 of Tangherlini whose
-commuted energies of some weight a_0 ∈ (0, 1/2) stay bounded and whose energy tends to 0 toward past null infinity
-(Proposition 44.48); existence is not attempted at a weight a_0 ≤ 1/2 (Remark 44.49).
+For the solutions g_λ of Theorem 3.7, the development of their own data on Hintz's initial surface
+settles, with no gluing and with no exceptional set in λ, in a data class wider than that of Theorem 3.9 (ii) by
+half-integer orders (Theorem 44.1). The class of (ii) does not contain these data: for every amplitude but at most
+one, the coefficient of r^(−5/2) that g_λ − g0 carries at past null infinity after the shell is nonzero for every λ ∈
+(0, λ_P] off a set with no accumulation point in (0, λ_P], and it reaches the data at spatial infinity (Chapter 44,
+Proposition 44.3). The constants ε, d_1 and λ_2 depend on the class (Theorem 44.1); d_1 is explicit in the loss d,
+and the orders of the approximant that Theorem 44.1 admits exceed a quadratic in d_1 (Proposition 49.131). The
+continuation of g_λ to the past domain of dependence of the far part of the initial surface is unique in the wave-map
+gauge among the continuations within 1/50 of Tangherlini whose commuted energies of some weight a_0 ∈ (0, 1/2) stay
+bounded and whose energy tends to 0 toward past null infinity (Proposition 44.48); existence is not attempted at a
+weight a_0 ≤ 1/2 (Remark 44.49).
 
 ### 58.4 The linear solution in other gauges
 
@@ -102338,7 +102856,11 @@ contain the axes (Theorem 57.59, Proposition 57.54); the data at 10 l5 are C³ a
 smooth on two stages, to each of which it applies, and the solutions of the stages glue in class C³
 (Corollary 57.61). So the regularity of the data is no obstruction. No existence is claimed beyond the strip: the
 continuation lemma, which applies stage by stage, needs an a priori estimate on a whole region, the axes included, and a
-closing condition, and the residual bounds proved hold at points and on boxes of a region not of that form
+closing condition. For an ingoing data cone that ends outside the seed's horizon, u* < −1, and solutions close to an
+explicit background, that estimate is proved, under hypotheses that are explicit inequalities on the background, its
+residual and the data, the closing condition among them (Theorem 57.147, Theorem 57.157, and with sharper constants
+Theorem 57.339, Theorem 57.340); these hypotheses are established for no background at 10 l5, the residual
+bounds proved holding at points and on boxes of a region not of that form
 (Lemma 57.105, Remark 57.106). Beyond v = 1/2 the shift on the outgoing data cone is the solution of
 its constraint (Lemma 57.50). The size of the constant of a linear estimate on a numerical solution at the
 first seed, and with it how far the closing condition of the continuation lemma lies from the residual bounds proved, is
@@ -103835,7 +104357,9 @@ the polynomial det(hN_l(ι)) of Proposition 24.3 (iii) at this point.
     π_1 = −255998991κ² − 3218988513000625κ − 2047993994985531001634,
     π_0 = 64κ³ + 2322999247κ² + 5157998188999183κ + 1536019389993366000000.
 
-*Used in* Lemma 24.87: these are the coefficients of U + hR₁ + h²R₂ + h³R₃ below at x = hκ, ε₀ = 625/64.
+*Used in* Lemma 24.87, where these are the coefficients of 64·10¹⁸(U + hR₁ + h²R₂ + h³R₃) below at
+x = hκ, ε₀ = 625/64, and in Section 24.15.1, Section 24.15.2, Corollary 24.104, Section 49.11.5,
+Lemma 49.80 and Lemma 49.83.
 
 #### B.1.2 The parts of the sextic
 
@@ -103880,7 +104404,8 @@ The quotient of W = R₁ + hR₂ + h²R₃ by U in ι, at ε₀ = 625/64, is �
 W − 𝒲U has degree at most 2 in ι, and its coefficient of ι² is −2Λ, with Λ = Λ⁰ + hΛ₁ + h²Λ₂ of
 Lemma 24.87 (v).
 
-*Used in* Lemma 24.87, Lemma 24.90, Lemma 24.92 and Lemma 24.93.
+*Used in* Lemma 24.87, Lemma 24.90, Lemma 24.92, Lemma 24.93,
+Proposition 24.105 and Lemma 49.136.
 
 #### B.1.3 The expansions near 2 and near 3
 
@@ -103977,7 +104502,7 @@ In every row hM₀/𝒬_min ≤ ϱ, resp. hM₀/V_min ≤ ϱ, and L_Ξ < 1; in t
 (Im ζ)² = (1715x/8 − x² − 4)/16 and |ζ|² = (8x² + 2195x/8 + 96)/16, each increasing on the intervals used, and, on
 [0.018, 0.5], from the bound 0.40 of Lemma 24.87 (iv).
 
-*Used in* Lemma 24.93 and Lemma 24.94.
+*Used in* Lemma 24.93, Lemma 24.94, Corollary 24.104 and Lemma 49.80.
 
 #### B.1.5 The crossings
 
@@ -104089,8 +104614,9 @@ figures.
 For every row, y lies in (3 − r − 10⁻²¹, 3 − r), resp. (3 − a − 10⁻²¹, 3 − a + 10⁻²¹). Dividing the two ends by the
 bounds for 𝔡₁ and for 𝔡₀/4 of Lemma 49.72 (b) gives the same integer parts n⁺ and n⁻ at both ends, with
 n⁺ − n⁻ ≤ 2; for each integer n with n⁻ < n ≤ n⁺, dividing the ends of the interval for θ_n = y − n𝔡₁ by the bounds for
-ε₀ gives the same integer part p_n − 1; and of the numbers of Lemma 49.82, bounded by the bounds of
-Lemma 49.72 (b), the least is the one at (p, q), it is at least m, and the others exceed m.
+ε₀ := 𝔡₀ − 4𝔡₁ of Lemma 49.72 (b) (not the ε₀ = 625/64 of Section B.1) gives the same integer part p_n − 1;
+and of the numbers of Lemma 49.82, bounded by the bounds of Lemma 49.72 (b), the least is the one at
+(p, q), it is at least m, and the others exceed m.
 
 #### B.2.1 The real roots
 
@@ -107060,7 +107586,7 @@ taken at its right end σ_+. Constants are rounded as in Section B.6.3.
 
 | [σ_-, σ_+] | l_1 | ν | τ | α ≥ | w_I ≥ | m′ ≥ | M′ ≤ | p_I ≤ | p_∞ ≤ | barrier ≤ | B♯ ≤ |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| [12, 12] | 23 | 5/2 | 73/400 | 83.424 | 4.8284 | 0.010527 | 1.8591 | 0.90948 | 0.92848 | 3.914 | 5.990 |
+| [12, 12] | 23 | 5/2 | 73/400 | 83.425 | 4.8284 | 0.010527 | 1.8591 | 0.90948 | 0.92848 | 3.914 | 5.990 |
 | [24, 24] | 47 | 37/10 | 29/200 | 202.35 | 16.211 | 0.0055726 | 2.7514 | 0.95546 | 0.96537 | 3.827 | 4.097 |
 | [48, 48] | 94 | 53/10 | 21/200 | 570.75 | 49.246 | 0.0029084 | 3.9412 | 0.97754 | 0.98267 | 1.897 | 3.022 |
 | [96, 96] | 190 | 153/20 | 3/40 | 1585.1 | 151.37 | 0.0014458 | 5.6887 | 0.98903 | 0.99157 | 1.885 | 2.252 |
@@ -108688,7 +109214,7 @@ Section 57.9.2, with the intervals J^F_γ and the constants Λ^F_γ of Lemma 57.
 on the boxes of the second kind the printed integers are the smallest with this property. On the boxes of the first
 kind a printed integer can exceed the smallest by up to ten units, and in parts (d) and (e) of Section B.10.5
 the printed intervals can be wider, and the printed numbers larger by up to 7 %, than those the rules give, because
-these are formed with the product rule for intervals written as midpoint and radius,
+these are rounded and are formed with the product rule for intervals written as midpoint and radius,
 [m ± r][m′ ± r′] ⊂ [mm′ ± (|m|r′ + |m′|r + rr′)], which contains the endpoint rule.
 
 #### B.10.1 The coefficients
@@ -120373,13 +120899,13 @@ f_ln at c:   1.124e−5   1.255e−5   8.375e−6   3.398e−6   2.192e−5   7.
     sums 1.15e−5 + 4.77e−5; κ_ln(𝔟) ≤ 5.91e−5
 f_nn at c:   2.477e−5   2.883e−5   1.304e−5   6.466e−7   3.645e−5   1.896e−5   2.684e−6   6.090e−6   7.649e−6   1.441e−6
     order 3 on 𝔟:   3.677e2   4.343e1   2.875   3.864   3.320   2.107   5.517e−1   1.278   1.897   1.238
-    sums 2.51e−5 + 2.01e−4; κ_nn(𝔟) ≤ 2.26e−4
+    sums 2.52e−5 + 2.01e−4; κ_nn(𝔟) ≤ 2.26e−4
 f_lx at c:   3.984e−5   7.290e−5   1.098e−4   3.192e−5   1.162e−4   1.641e−4   5.344e−5   3.393e−4   1.314e−4   3.523e−5
     order 3 on 𝔟:   1.167e1   1.634e1   1.053e1   1.307e1   1.651e1   9.915   1.776e1   2.279e1   1.265e1   6.925
     sums 4.15e−5 + 4.31e−5; κ_lx(𝔟) ≤ 8.45e−5
 f_nx at c:   9.765e−6   6.530e−6   1.649e−5   2.378e−6   4.099e−6   2.508e−5   7.408e−6   2.065e−5   1.183e−5   1.311e−5
     order 3 on 𝔟:   3.903e1   1.374e1   1.288e1   4.709   6.169   5.125   9.381e−1   1.910   2.319   1.807
-    sums 9.96e−6 + 3.39e−5; κ_nx(𝔟) ≤ 4.38e−5
+    sums 9.96e−6 + 3.39e−5; κ_nx(𝔟) ≤ 4.39e−5
 f_xx at c:   1.207e−5   4.860e−6   1.692e−6   3.484e−5   2.149e−5   5.277e−5   2.987e−5   1.618e−5   3.997e−5   1.792e−6
     order 3 on 𝔟:   4.052e1   1.566e1   1.654e1   8.162   1.566e1   1.956e1   5.187   9.667   1.526e1   1.284e1
     sums 1.23e−5 + 4.81e−5; κ_xx(𝔟) ≤ 6.04e−5
@@ -120388,7 +120914,7 @@ f_11 at c:   2.081e−5   1.380e−5   1.067e−5   9.949e−6   1.326e−5   4.
     sums 2.11e−5 + 3.68e−5; κ_11(𝔟) ≤ 5.78e−5
 f_22 at c:   2.244e−5   1.793e−5   1.712e−6   1.657e−5   1.239e−5   3.117e−5   2.259e−5   1.815e−5   7.193e−5   4.932e−6
     order 3 on 𝔟:   4.202e1   1.525e1   1.172e1   6.000   8.278   8.148   3.005   4.429   4.051   3.689
-    sums 2.27e−5 + 3.91e−5; κ_22(𝔟) ≤ 6.18e−5
+    sums 2.27e−5 + 3.92e−5; κ_22(𝔟) ≤ 6.18e−5
 
 Hence κ(𝔟) = max_ab κ_ab(𝔟) ≤ 2.99e−4, attained by f_ll.
 
@@ -120418,7 +120944,7 @@ Hence κ(𝔟) = max_ab κ_ab(𝔟) ≤ 2.99e−4, attained by f_ll.
   Einstein equations in arbitrary dimensions*, Ann. Henri Poincaré 12 (2011), 419–482. doi:10.1007/s00023-011-0076-5
   arXiv:1006.4467v1
 - [CCTW16] A. Cabet, P. T. Chruściel, R. Tagne Wafo, *On the characteristic initial value problem for nonlinear
-  symmetric hyperbolic systems, including Einstein equations*, Dissertationes Math. 515 (2016), 1–67.
+  symmetric hyperbolic systems, including Einstein equations*, Dissertationes Math. 515 (2016), 1–72.
   doi:10.4064/dm732-7-2015 arXiv:1406.3009v2
 - [CD03] P. T. Chruściel, E. Delay, *On mapping properties of the general relativistic constraints operator in weighted
   function spaces, with applications*, Mém. Soc. Math. Fr. (N.S.) 94 (2003), vi+103 pp. doi:10.24033/msmf.407
@@ -120431,7 +120957,7 @@ Hence κ(𝔟) = max_ab κ_ab(𝔟) ≤ 2.99e−4, attained by f_ll.
 - [CP12] P. T. Chruściel, T.-T. Paetz, *The many ways of the characteristic Cauchy problem*, Class. Quantum Grav. 29
   (2012), 145006. doi:10.1088/0264-9381/29/14/145006 arXiv:1203.4534v2
 - [CTG23] P. T. Chruściel, R. Tagne Wafo, F. Gray, *The "neighborhood theorem" for the general relativistic
-  characteristic Cauchy problem in higher dimensions*, preprint (2023). arXiv:2305.07306v1
+  characteristic Cauchy problem in higher dimension*, preprint (2023). arXiv:2305.07306v1
 - [CYDL03] V. Cardoso, S. Yoshida, O. J. C. Dias, J. P. S. Lemos, *Late-time tails of wave propagation in higher
   dimensional spacetimes*, Phys. Rev. D 68 (2003), 061503. doi:10.1103/PhysRevD.68.061503 arXiv:hep-th/0307122v3
 - [dHUV15] M. de Hoop, G. Uhlmann, A. Vasy, *Diffraction from conormal singularities*, Ann. Sci. Éc. Norm. Supér. (4) 48
@@ -120461,7 +120987,7 @@ Hence κ(𝔟) = max_ab κ_ab(𝔟) ≤ 2.99e−4, attained by f_ll.
 - [Hin17] P. Hintz, *Resonance expansions for tensor-valued waves on asymptotically Kerr–de Sitter spaces*, J. Spectr.
   Theory 7 (2017), 519–557. doi:10.4171/JST/171 arXiv:1502.03183v2
 - [Hin21] P. Hintz, *Normally hyperbolic trapping on asymptotically stationary spacetimes*, Probab. Math. Phys. 2
-  (2021), 71–126. doi:10.2140/pmp.2021.2.71 arXiv:1811.07843
+  (2021), 71–126. doi:10.2140/pmp.2021.2.71 arXiv:1811.07843v1
 - [Hin23a] P. Hintz, *Exterior stability of Minkowski space in generalized harmonic gauge*, Arch. Ration. Mech. Anal.
   247 (2023), 99. doi:10.1007/s00205-023-01931-3 arXiv:2302.13804v1
 - [Hin23b] P. Hintz, *Gluing small black holes along timelike geodesics I: formal solution*, preprint (2023).
@@ -120472,7 +120998,7 @@ Hence κ(𝔟) = max_ab κ_ab(𝔟) ≤ 2.99e−4, attained by f_ll.
 - [Hin23e] P. Hintz, *Elliptic parametrices in the 0-calculus of Mazzeo and Melrose*, Pure Appl. Anal. 5 (2023),
   729–766. doi:10.2140/paa.2023.5.729 arXiv:2112.08130v1
 - [Hin24a] P. Hintz, *Gluing small black holes along timelike geodesics II: uniform analysis on glued spacetimes*,
-  preprint (2024). arXiv:2408.06712
+  preprint (2024). arXiv:2408.06712v1
 - [Hin24b] P. Hintz, *Gluing small black holes along timelike geodesics III: construction of true solutions and extreme
   mass ratio mergers*, preprint (2024). arXiv:2408.06715v1
 - [Hin25a] P. Hintz, *An introduction to microlocal analysis*, Grad. Texts in Math. 304, Springer, Cham (2025).
@@ -120488,7 +121014,7 @@ Hence κ(𝔟) = max_ab κ_ab(𝔟) ≤ 2.99e−4, attained by f_ll.
 - [HL18] C. Huneau, J. Luk, *High-frequency backreaction for the Einstein equations under polarized U(1)-symmetry*, Duke
   Math. J. 167 (2018), 3315–3402. doi:10.1215/00127094-2018-0035 arXiv:1706.09501v1
 - [HL19] C. Huneau, J. Luk, *Trilinear compensated compactness and Burnett's conjecture in general relativity*, Ann.
-  Sci. Éc. Norm. Supér. (4) (2024). doi:10.24033/asens.2577 arXiv:1907.10743v2
+  Sci. Éc. Norm. Supér. (4) 57 (2024), 385–472. doi:10.24033/asens.2577 arXiv:1907.10743v2
 - [HL21] L. He, H. Lindblad, *Masses at null infinity for Einstein's equations in harmonic coordinates*, Pure Appl.
   Math. Q. 20 (2024), 1541–1600. doi:10.4310/pamq.2024.v20.n4.a3 arXiv:2107.01487v2
 - [HL24] C. Huneau, J. Luk, *High-frequency solutions to the Einstein equations*, Class. Quantum Grav. 41 (2024),
@@ -120513,10 +121039,7 @@ Hence κ(𝔟) = max_ab κ_ab(𝔟) ≤ 2.99e−4, attained by f_ll.
 - [HV20] P. Hintz, A. Vasy, *Stability of Minkowski space and polyhomogeneity of the metric*, Ann. PDE 6 (2020), 2.
   doi:10.1007/s40818-020-0077-0
 - [HV24] P. Hintz, A. Vasy, *Stability of the expanding region of Kerr–de Sitter spacetimes and smoothness at the
-  conformal boundary*, preprint (2024). arXiv:2409.15460
-- [IEEE19] Microprocessor Standards Committee of the IEEE Computer Society, *IEEE Standard for Floating-Point
-  Arithmetic*, IEEE Std 754-2019 (revision of IEEE Std 754-2008), IEEE, Piscataway, NJ (2019).
-  doi:10.1109/IEEESTD.2019.8766229
+  conformal boundary*, preprint (2024). arXiv:2409.15460v1
 - [IK03] A. Ishibashi, H. Kodama, *Stability of higher-dimensional Schwarzschild black holes*, Prog. Theor. Phys. 110
   (2003), 901–919. doi:10.1143/PTP.110.901 arXiv:hep-th/0305185v3
 - [Isa68a] R. A. Isaacson, *Gravitational radiation in the limit of high frequency. I. The linear approximation and
@@ -120551,9 +121074,6 @@ Hence κ(𝔟) = max_ab κ_ab(𝔟) ≤ 2.99e−4, attained by f_ll.
   constant negative curvature*, J. Funct. Anal. 75 (1987), 260–310. doi:10.1016/0022-1236(87)90097-8
 - [MP86] R. C. Myers, M. J. Perry, *Black holes in higher dimensional space-times*, Ann. Physics 172 (1986), 304–347.
   doi:10.1016/0003-4916(86)90186-7
-- [NIST15] National Institute of Standards and Technology, *Secure Hash Standard (SHS)*, Federal Information
-  Processing Standards Publication 180-4, U.S. Department of Commerce, Washington, DC (2015).
-  doi:10.6028/NIST.FIPS.180-4
 - [Poi02] E. Poisson, *A reformulation of the Barrabès–Israel null-shell formalism*, preprint (2002).
   arXiv:gr-qc/0207101v1
 - [Rac16] I. Rácz, *Constraints as evolutionary systems*, Class. Quantum Grav. 33 (2016), 015014.
@@ -120567,7 +121087,7 @@ Hence κ(𝔟) = max_ab κ_ab(𝔟) ≤ 2.99e−4, attained by f_ll.
   Ann. Henri Poincaré 17 (2016), 301–329. doi:10.1007/s00023-015-0401-5 arXiv:1309.7591v3
 - [See64] R. T. Seeley, *Extension of C^∞ functions defined in a half space*, Proc. Amer. Math. Soc. 15 (1964), 625–626.
   doi:10.1090/S0002-9939-1964-0165392-8
-- [Shu92] M. A. Shubin, *Spectral theory of elliptic operators on noncompact manifolds*, in: Méthodes semi-classiques,
+- [Shu92] M. A. Shubin, *Spectral theory of elliptic operators on non-compact manifolds*, in: Méthodes semi-classiques,
   Vol. 1 (Nantes, 1991), Astérisque 207 (1992), 35–108.
 - [SR89] X. Saint Raymond, *A simple Nash–Moser implicit function theorem*, Enseign. Math. (2) 35 (1989), 217–226.
 - [SY21] Z. Shi, L. Yao, *New estimates of Rychkov's universal extension operator for Lipschitz domains and some

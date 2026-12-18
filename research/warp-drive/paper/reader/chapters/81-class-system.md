@@ -266,7 +266,7 @@ dů_A ≠ 0 on Ω. Replacing ů_A by −ů_A where needed (which changes nothing
 is future directed: it is null and nonzero, hence never tangent to the spacelike Σ_τ, so its time orientation is
 constant on the connected Ω. For a closed
 set S ⊂ Σ_τ0 and a vector field P on Ω transverse to the slices, the *tube* of S is the union of the integral curves
-of P in Ω through the points of S. Fix δ > 0, closed G-invariant sets S_A ⊂ Σ_τ0 containing supp q̊_A ∩ Σ_τ0 whose
+of P in Ω through the points of S. Fix δ > 0, closed G-invariant sets 𝖲_A ⊂ Σ_τ0 containing supp q̊_A ∩ Σ_τ0 whose
 tubes 𝒯̊_A for P̊_A lie at distance at least 2δ from the axes, and G-invariant cut-offs ζ_A ∈ C^∞, equal to 1 on a
 neighbourhood of 𝒯̊_A and to 0 within distance δ of the axes. Put S̊_A := P̊_A(□_g̊ ů_A), a fixed smooth function on Ω.
 
@@ -899,16 +899,17 @@ u on [a, b] and to u′ on [b, c] lies in 𝒳^σ([a, c]): its distributional de
 ones, since those of order j − 1 are continuous at b. *Extension beyond b.* For an integer N ≥ 1 let c_1, …, c_N solve
 Σ_l c_l (−1/l)^i = 1, 0 ≤ i ≤ N − 1, a Vandermonde system with the distinct nodes −1/l, and for b − a ≥ m > 0 and t ∈
 (b, b + m] put (E_b u)(t) := Σ_l c_l u(b − (t − b)/l), and E_b u := u on [a, b]. Each term takes the values of u on [b −
-m, b]; its j-th derivative is l^(−j) (∂_t^j u)(b − (t − b)/l); so for N = σ + 1, E_b maps 𝒳^σ([a, b]) into 𝒳^σ([a, b +
-m]) with ⟦E_b u⟧_(σ,[a,b+m]) ≤ C_E ⟦u⟧_(σ,[a,b]), C_E := Σ_l |c_l|, the derivatives of order at most σ − 1 matching at
-b, and, the substitution t ↦ b − (t − b)/l multiplying L² norms by l^(1/2), ‖E_b u‖_(H^σ([b,b+m])) ≤ C_E′
-‖u‖_(H^σ([b−m,b])) and ‖E_b u‖_(L²([b,b+m]×R^d)) ≤ C_E′ ‖u‖_(L²([b−m,b]×R^d)), C_E′ := Σ_l |c_l| l^(1/2).
+m, b]; its j-th derivative is (−1/l)^j (∂_t^j u)(b − (t − b)/l); so for N = σ + 1, E_b maps 𝒳^σ([a, b]) into 𝒳^σ([a, b +
+m]) with ⟦E_b u⟧_(σ,[a,b+m]) ≤ C_X ⟦u⟧_(σ,[a,b]), C_X := Σ_l |c_l|, the derivatives of order at most σ − 1 matching at
+b, and, the substitution t ↦ b − (t − b)/l multiplying L² norms by l^(1/2), ‖E_b u‖_(H^σ([b,b+m])) ≤ C_X′
+‖u‖_(H^σ([b−m,b])) and ‖E_b u‖_(L²([b,b+m]×R^d)) ≤ C_X′ ‖u‖_(L²([b−m,b]×R^d)), C_X′ := Σ_l |c_l| l^(1/2).
 
 **Lemma {#lem:class-mixed-product}** (Products at one time.) Let σ1, σ2 ≥ σ ≥ 0 be integers with σ1 + σ2 − σ > d/2.
 
 (a) ‖f g‖_(H^σ) ≤ C ‖f‖_(H^(σ1)) ‖g‖_(H^(σ2)), C depending only on d, σ1, σ2.
 
-(b) Let Φ be as in [[lem:class-composition]], v ∈ 𝒳^s(J) with ⟦v⟧_(s,J) ≤ 𝔐, and 0 ≤ a ≤ s − 1. At every t ∈ J, ∂_t^a
+(b) Let Φ be as in [[lem:class-composition]], v ∈ 𝒳^s(J) with ⟦v⟧_(s,J) ≤ 𝔐, and 0 ≤ a ≤ s. At every t ∈ J (at almost
+every t if a = s), ∂_t^a
 [Φ(t, ·, v(t))] = (∂_t^a Φ)(t, ·, v(t)) + R_a(t) with ‖R_a(t)‖_(H^(s−a)) ≤ C(𝔐), R_0 := 0, and multiplication by (∂_t^a
 Φ)(t, ·, v(t)) is bounded on H^σ, σ ≤ s, with norm at most C(𝔐); R_a depends only on ∂_t^i v, i ≤ a, and its bound on
 bounds of these.
@@ -924,14 +925,15 @@ inequality on each cube and summation give ‖FG‖² ≤ Σ_Q C ‖F‖²_(H^α
 (b) By the chain rule ∂_t^a [Φ(t, x, v)] − (∂_t^a Φ)(t, x, v) is a sum, with coefficients depending on a, of terms
 (∂_t^(a0) ∂_u^l Φ)(t, x, v)[∂_t^(a1) v, …, ∂_t^(al) v] with l ≥ 1, every a_i ≥ 1 and a0 + a1 + … + al = a. The product
 of the l factors lies in H^(s−a1−…−al) ⊂ H^(s−a) by (a) applied l − 1 times, as (s − a1) + (s − a2) − (s − a1 − a2) =
-s > d/2 and s − a ≥ 1, with the bound C 𝔐^l. A function Ψ(t, x, v) with Ψ smooth as Φ multiplies H^σ, σ ≤ s, with norm
+s > d/2 and s − a ≥ 0, with the bound C 𝔐^l. A function Ψ(t, x, v) with Ψ smooth as Φ multiplies H^σ, σ ≤ s, with norm
 at most C(𝔐): Ψ(t, x, 0) has bounded derivatives of every order, and ‖Ψ(t, ·, v) − Ψ(t, ·, 0)‖_(H^s) ≤ C(𝔐) by
 [[lem:class-composition]] (b), so (a) with σ1 = s and σ2 = σ applies to it. ∎
 
 **Lemma {#lem:class-kato-history}** (The linear problem with forcing in a space-time space and a history.) Let m > 0,
 J_− := [t1 − m, t1], J := [t1, t2] and J_+ := [t1 − m, t2], with t2 − t1 ≤ T0. Let v ∈ 𝒳^s(J_+) with ⟦v⟧_(s,J_+) ≤ 𝔐,
 𝐀^μ := A^μ(t, x, v), f ∈ H^s(J_+), and w̄ ∈ 𝒳^s(J_−) a solution of 𝐀^0 ∂_t w̄ + 𝐀^j ∂_j w̄ = f on J_−. There is exactly
-one w ∈ C(J_+; L²) equal to w̄ on J_− that solves 𝐀^0 ∂_t w + 𝐀^j ∂_j w = f on J_+ with ∂_t w ∈ C(J_+; L²). It lies in
+one w ∈ C(J_+; L²) equal to w̄ on J_− that solves 𝐀^0 ∂_t w + 𝐀^j ∂_j w = f on J_+ with ∂_t w ∈ C(J_+; L²)
+and w(t) ∈ H¹ for every t. It lies in
 𝒳^s(J_+), and for t ∈ J, with E_s of [[lem:class-kato-linear]]:
 
 (i) E_s(t; w)^(1/2) ≤ e^(C(t−t1)) (E_s(t1; w)^(1/2) + C (t − t1)^(1/2) ‖f‖_(H^s([t1,t]))), C depending on d, s, c0, 𝔐
@@ -1002,7 +1004,7 @@ C δ.
 
 Then, for ε0 small, the solution of (b) with the history h := u_* lies in H^σ([−2m, T0]) for every σ.
 
-(d) (A part solved by integration.) Let the unknown split as u = (u_0, u′) ∈ R^(m_0) × R^(m−m_0), let A^0 = diag(I,
+(d) (A part solved by integration.) Let the unknown split as u = (u_0, u′) with u_0 ∈ R^(m_0), let A^0 = diag(I,
 A′^0) and A^j = diag(0, A′^j), with A′^μ depending on (t, x, u), and let the rows of F(u) for u_0 be Πu′ for every path,
 Π a constant matrix, so that the equations for u_0 read ∂_t u_0 = Πu′. In the proofs of (a) and (c) replace the linear
 step by the *split step*: given v and the history h, w′ is the solution of [[lem:class-kato-history]] for the rows for
@@ -1019,8 +1021,8 @@ problem with the coefficients at u and the forcing term F(u) − F(ũ) − (A^μ
 inequality and (M2), e(t) := ‖z(t)‖² satisfies e(t) ≤ C (t − t1) ∫_(t1)^t (L² + C) e for t ≥ t1, so e = 0.
 
 *Existence.* Let u be a solution on [−m, t1] with ⟦u − u_*⟧_(s,[−2m,t1]) ≤ η ρ, η to be fixed, and h := u. Put u^0 :=
-u_* + E_(t1)(h − u_*) on [−2m, t1 + m], with E_(t1) the extension beyond t1 (N = s + 1), so that ⟦u^0 − u_*⟧_s ≤ C_E η ρ
-≤ ρ/2 for η ≤ 1/(2C_E), and let J := [t1, t1 + T], T ≤ min(T*, T0 − t1). For n ≥ 0 let u^(n+1) := h on [−2m, t1] and, on
+u_* + E_(t1)(h − u_*) on [−2m, t1 + m], with E_(t1) the extension beyond t1 (N = s + 1), so that ⟦u^0 − u_*⟧_s ≤ C_X η ρ
+≤ ρ/2 for η ≤ 1/(2C_X), and let J := [t1, t1 + T], T ≤ min(T*, T0 − t1). For n ≥ 0 let u^(n+1) := h on [−2m, t1] and, on
 J, the solution of [[lem:class-kato-history]] with v := u^n, f := F(u^n) on [t1 − m, t1 + T] and w̄ := h on [t1 − m,
 t1]; by (M0), F(u^n) = F(h) on [−m, t1], so w̄ solves the linear equation there. Suppose u^n ∈ 𝒫_(t1+T), u^n = h on
 [−2m, t1]. Then u^(n+1) ∈ 𝒳^s([−2m, t1 + T]) by [[lem:class-kato-history]], and w := u^(n+1) − u_* solves on J the
@@ -1051,9 +1053,9 @@ solution on [−m, t1 + T*] given by the first part agrees with u on [−2m, T2)
 Let τ1 < τ2 < T_m with τ2 − τ1 ≤ θ, θ ≤ m to be fixed, and z := u − u_*. z solves the linear problem with coefficients
 at u and the forcing term f_z := F(u) − F(u_*) − R − (A^μ(u) − A^μ(u_*)) ∂_μ u_*, and ‖f_z‖_(H^s([τ1,τ])) ≤ C
 (‖z‖_(H^s([τ1−m,τ])) + ‖R‖_(H^s([τ1,τ]))) by (M1′) and [[lem:class-mixed-product]] at each time. Put X(τ) :=
-⟦z⟧_(s,[−2m,τ]); then ‖z‖_(H^s([τ1−m,τ])) ≤ (2m)^(1/2) X(τ). By the two equations, f_z + R = A^μ(u) ∂_μ z on [τ1 − m,
-τ1], so, as in (a), ‖∂_t^i f_z(τ1)‖_(H^(s−1−i)) ≤ C (X(τ1) + ‖R‖_(H^s([−m,T0]))) for i ≤ s − 1, by [[eq:class-trace]]
-for R. Then (i)–(iii) give, for almost every τ ∈ [τ1, τ2],
+⟦z⟧_(s,[−2m,τ]); then ‖z‖_(H^s([τ1−m,τ])) ≤ (2m)^(1/2) X(τ). By the two equations, f_z = A^μ(u) ∂_μ z on [τ1 − m,
+τ1], so, as in (a), ‖∂_t^i f_z(τ1)‖_(H^(s−1−i)) ≤ C X(τ1) for i ≤ s − 1.
+Then (i)–(iii) give, for almost every τ ∈ [τ1, τ2],
 
     Σ_(j≤s) ‖∂_t^j z(τ)‖_(H^(s−j)) ≤ B′ (X(τ1) + θ^(1/2) X(τ2) + ‖R‖_(H^s([−m,T0]))),
 
@@ -1105,11 +1107,12 @@ T0]), u ∈ H^σ([−2m, T0]).
 (d) A solution reproduces itself under the split step: on [t1, t̄] its rows for u′ are the linear equation of w′ with v
 := u, and its rows for u_0 give u_0(t) = u_0(t1) + ∫_(t1)^t Πu′. *(a), uniqueness*, uses (M2) for two solutions, which
 lie in 𝒞, and is unchanged. *(a), existence.* Take u^0 from (C4), in place of u_* + E_(t1)(h − u_*), with C_𝒞 in place
-of C_E, and the split step; the iterates lie in 𝒞 by (C2), and on [t1 − m, t1] the history h′ solves the linear rows for
+of C_X, and the split step; the iterates lie in 𝒞 by (C2), and on [t1 − m, t1] the history h′ solves the linear rows for
 u′, as F′(u^n) = F′(h) there by (M0). The rows for u′ form a system of the kind of [[sec:class-kato]] with A′^0 ≥ c0 I,
 so w′ − u′_* is bounded as w − u_* is in the proof of (a). By (C1), ∂_t^j (w_0 − u_(*0)) = Π ∂_t^(j−1) (w′ − u′_*) for j
 ≥ 1, and ‖(w_0 − u_(*0))(t)‖_(H^s) ≤ ‖(h_0 − u_(*0))(t1)‖_(H^s) + T |Π| sup_J ‖w′ − u′_*‖_(H^s); so ⟦w_0 − u_(*0)⟧_(s,J)
-≤ η ρ + (1 + T) |Π| ⟦w′ − u′_*⟧_(s,J), and the choice of η and T* in (a), with B replaced by (2 + |Π|) B, gives u^(n+1)
+≤ η ρ + (1 + T) |Π| ⟦w′ − u′_*⟧_(s,J), and the choice of η and T* in (a), with B replaced by (2 + (1 + m) |Π|) B
+(as T ≤ T* ≤ m), gives u^(n+1)
 ∈ 𝒫_(t1+T). In the contraction, δ_0^(n+1) = ∫_(t1)^t Π δ′^(n+1), so sup_J ‖δ_0^(n+1)‖ ≤ T |Π| sup_J ‖δ′^(n+1)‖, and
 δ′^(n+1) is bounded through the rows for u′ as there, the forcing term holding the whole δ^n through (M2). The limit
 lies in 𝒞, by (C3), and solves both groups of rows. *(b)* uses the hypotheses for the solution only. *(c).* The global
@@ -1150,11 +1153,11 @@ only and with ∂_τ w included among the first derivatives, is at most ε.
 Let Ω be admissible for g̊ and ů = (g̊, ů_A, q̊_A) a class solution of [[eq:class-system]] on a neighbourhood of Ω with
 
 (H1) every ů_A smooth on Ω with dů_A ≠ 0 there (no caustic on Ω), and
-(H2) closed G-invariant sets S_A ⊂ Σ_τ0 containing supp q̊_A ∩ Σ_τ0, whose tubes 𝒯̊_A for P̊_A lie at distance at
+(H2) closed G-invariant sets 𝖲_A ⊂ Σ_τ0 containing supp q̊_A ∩ Σ_τ0, whose tubes 𝒯̊_A for P̊_A lie at distance at
 least 2δ from the axes.
 
 Then there are ε, ε2 > 0 and C such that every datum on Σ_τ0 that satisfies the constraints and the gauge condition,
-lies within ε of ů's, and has supp q_A ∩ Σ_τ0 ⊂ S_A for every A, has a smooth G-invariant development on Ω solving
+lies within ε of ů's, and has supp q_A ∩ Σ_τ0 ⊂ 𝖲_A for every A, has a smooth G-invariant development on Ω solving
 [[eq:class-system]] in the gauge D(g) = 0 relative to g̊, with 𝒩_k ≤ C ε on [τ0, τ1], p_A = du_A and Θ_A = □_g u_A on
 supp q_A, and supp q_A within C ε of 𝒯̊_A; and it is the only smooth G-invariant development on Ω in that gauge,
 with that datum, whose norm 𝒩_(k−1), computed with p_A := du_A and Θ_A := □_g u_A, is at most ε2 on [τ0, τ1]. No
@@ -1162,7 +1165,7 @@ smallness of ů or of the families is assumed; ε, ε2 and C depend on ů, Ω, N
 
 *Proof.* We follow the steps of [[sec:ue-bootstrap]] and [[sec:ue-existence]].
 
-*Step 1 (Sobolev).* On Σ_τ, ‖∂^i U − ∂^i ů‖_(L^∞) ≤ C 𝒩_k for the first-order variables U = (w, ∂w, δp_A, δΘ_A, δq_A)
+*Step 1 (Sobolev).* On Σ_τ, ‖∂^i V‖_(L^∞) ≤ C 𝒩_k for the first-order differences V := (w, ∂w, δp_A, δΘ_A, δq_A)
 and i ≤ k − 3, by the Sobolev inequality of [[lem:sobolev]] (with λ = 1). Products and compositions of the unknowns are
 estimated in H^k(Σ_τ) by Moser's estimate and the composition estimate after a uniform extension
 ([[thm:std-sy-extension]], [[cor:std-moser-product]] (1), [[lem:class-composition]]).
@@ -1173,7 +1176,7 @@ estimated in H^k(Σ_τ) by Moser's estimate and the composition estimate after a
 *Step 3 (bootstrap).* Suppose 𝒩_k ≤ 2C_* ε on [τ0, τ*] ⊂ [τ0, τ1], with C_* fixed in Step 8. For ε small, |g − g̊| ≤
 ε1 on Ω ∩ {τ ≤ τ*}, so (a)–(c) of [[def:class-admissible]] hold for g; every P_A is null, future directed and transverse
 to Σ_τ, with P_A(τ) bounded below; by (Aug4), q_A vanishes along every integral curve of P_A on which it vanishes
-initially, so supp q_A lies in the tube 𝒯_A of S_A for P_A; the integral curves of P_A from S_A stay within C ε of
+initially, so supp q_A lies in the tube 𝒯_A of 𝖲_A for P_A; the integral curves of P_A from 𝖲_A stay within C ε of
 𝒯̊_A, by comparison of ordinary differential equations on the compact Ω, hence 𝒯_A ⊂ {ζ_A = 1}; and Θ_A stays
 bounded.
 
@@ -1262,9 +1265,9 @@ the transport has no flux through it. Its value at τ0 is 0, so D = 0 and Δ_A =
 
 **Corollary {#cor:class-seed-families}** (Non-round families on the seed.) Let g̊ be g0 of [[eq:background]] with μ ≡ μ0
 ≥ √72 l5², the seed, on the domain Ω of [[eq:omega]], with q̊_A = 0, and let ů_A be finitely many phases in the class
-that are eikonals of g̊, smooth with dů_A ≠ 0 on Ω, with closed sets S_A ⊂ Σ_τ0 whose tubes lie at distance at least 2δ
-from the axes: for instance radial eikonals with S_A in an angular band {ϑ1 ≤ ϑ ≤ ϑ2}, 0 < ϑ1 < ϑ2 < π/2. Then every
-datum satisfying the constraints and the gauge condition, within ε of ů's, with supp q_A ∩ Σ_τ0 ⊂ S_A, has its non-round
+that are eikonals of g̊, smooth with dů_A ≠ 0 on Ω, with closed sets 𝖲_A ⊂ Σ_τ0 whose tubes lie at distance at least 2δ
+from the axes: for instance radial eikonals with 𝖲_A in an angular band {ϑ1 ≤ ϑ ≤ ϑ2}, 0 < ϑ1 < ϑ2 < π/2. Then every
+datum satisfying the constraints and the gauge condition, within ε of ů's, with supp q_A ∩ Σ_τ0 ⊂ 𝖲_A, has its non-round
 Einstein–null-dust development on the whole of Ω, within C ε of the seed.
 
 *Proof.* (H1) and (H2) hold, and Ω is admissible for g̊ by [[lem:domain]]; apply [[thm:class-stability-off-axes]]. ∎
@@ -1282,7 +1285,7 @@ gauge condition, with densities vanishing within 2δ of the axes, and let Ω be 
 g̃ whose Cauchy data on Σ_τ0 are those of the datum. With g̃ in place of g̊ in the gauge of (Aug1), ζ_A equal to 1 on
 the points at distance at least 2δ from the axes, S̊_A replaced by any fixed smooth function, and p_A on Σ_τ0 the root
 of g⁻¹(p_A, p_A) = 0 with spatial part ∂_x u_A for which P_A is future directed, the augmented system has a solution on
-Ω ∩ {τ ≤ τ0 + T}, T > 0 depending on the datum, which solves [[eq:class-system]] as long as the tubes of the S_A := supp
+Ω ∩ {τ ≤ τ0 + T}, T > 0 depending on the datum, which solves [[eq:class-system]] as long as the tubes of the 𝖲_A := supp
 q_A ∩ Σ_τ0 stay in {ζ_A = 1}.
 
 *Proof.* Step 9, with g̃ in place of g̊ and the datum, constant in τ, as the reference path u_*, gives the solution for
@@ -1678,7 +1681,8 @@ are at most C (r + |q|); the same holds for the function 𝔖 of Step 6, which i
 *Step 3 (One leaf).* Put δ_p := min(1, 1/(8C_2)) and r_0 := min(1, r_2/2, δ_p/C_0, 1/(8C_2), 1/(4C_1),
 (r_2/C_0)^(1/2)). For |z0 − z(p)| ≤ r_2/2 consider the map 𝒯 of the proof of [[lem:class-volterra]] on {p ∈ C([0, r_0])
 : sup |p| ≤ δ_p}, which uses of G only G(0, z, q) = −γ_zz q³/γ_22 and bounds of the form [[eq:class-leaf-g-bounds]],
-here with |∂_z G| ≤ 2C_1 on R. As there, |𝒯p(r)| ≤ C_0 r/2 + C_2 (r_0 + δ_p) δ_p ≤ δ_p and 𝒯 has Lipschitz constant at
+here with |∂_z G| ≤ 2C_1 on R ∩ {r ≤ 1}. As there, |𝒯p(r)| ≤ C_0 r/2 + C_2 (r_0 + δ_p) δ_p ≤ δ_p and 𝒯 has
+Lipschitz constant at
 most C_1 r_0 + C_2 (r_0 + δ_p) ≤ 1/2; its fixed point is the leaf on [0, r_0], with |h′(r)| ≤ C_0 r ≤ 1 and |h(r) − z0|
 ≤ C_0 r²/2 ≤ r_2/2, so that it stays in R, and that proof gives its uniqueness among the C¹ solutions with h(0) = z0.
 
@@ -2062,12 +2066,15 @@ involved. For a solution of the class system with Θ_A = □_g u_A they are the 
 a_L(r, z, q) − E_L(r, z, q) as in the proof of [[lem:class-volterra]], with H := H_L[V] in (o), so that a leaf solves r
 h′(r) = ∫_0^r G(ρ, h(ρ), h′(ρ)) dρ.
 
-(o) *Step 1.* At an axis point the spatial part of p_V is p_V(∂_z) dz ([[lem:class-phase-axis]]), of γ3-length at least c
-(sup A3)^(−1/2); so |p_V^Σ| ≥ c (sup A3)^(−1/2)/2 on a neighbourhood of the axis whose size depends only on c, r_* and
+(o) *Step 1.* At an axis point the spatial part of the invariant covector p_V is p_V(∂_z) dz (the argument of
+[[lem:class-phase-axis]]), of γ3-length at least c (sup A3)^(−1/2); so |p_V^Σ| ≥ c (sup A3)^(−1/2)/2 on a neighbourhood
+of the axis whose size depends only on c, r_* and
 the C¹ bounds, and there H_L[V] is C¹, with H and its first derivatives bounded in terms of c, the C² norms of g_V (which
 bound n, K_Σ, κ_A1 and γ3 with its first two derivatives) and the C¹ norms of p_V and Θ_V. [[lem:class-volterra]] applies
 at every z0 with |z0 − z(p)| ≤ r_1, r_1 ≤ r_*/2 depending only on these bounds and r_*, with one r0 and one C_0 for all
-such z0, since its constants are bounds over a neighbourhood of (z0, 0) that hold uniformly. Its proof provides C_1, C_2
+such z0, since its constants are bounds over a neighbourhood of (z0, 0) that hold uniformly; of the metric they need
+only the C² norms, G being written as in Step 2 of the proof of [[lem:class-leaf-states]] through the components of
+γ3 and their first derivatives, C3 among them. Its proof provides C_1, C_2
 and δ_p with |∂_z G| ≤ C_1, |∂_q G| ≤ C_2 (r + |q|), C_2 (r0 + δ_p) ≤ 1/4, C_1 r0 ≤ 1/2 and C_0 r0 ≤ δ_p, and it
 gives |h′| ≤ C_0 r ≤ δ_p on [0, r0].
 
@@ -2199,9 +2206,9 @@ W̊‖_(C^5) ≤ C_S r, which we do, r being decreased.
 linear equation whose map has norm at most 1/2, as in Step 7 of the proof of [[lem:class-leaf-states]], with an
 inhomogeneous term holding derivatives of order at most five of W_X and derivatives of s_X and h_X of lower order. So
 the derivatives of order at most five of s_X, h_X, ∂_y h_X, 𝔰_X and W_X ∘ Λ_X, of order at most four of ∂_y² h_X and of
-order at most six of g_X ∘ Λ_X are bounded on I × Q̂ by C, and the same derivatives of η, ∂_y η, δs, δ𝔰, ω ∘ Λ_U, ∂_y² η
-and ω_g ∘ Λ_U by C r, which we take at most 1; here the bound ‖W − W̊‖_(C^5) ≤ r replaces [[eq:class-leaf-sup]] and the
-smallness of 𝒩_k.
+order at most five of g_X ∘ Λ_X are bounded on I × Q̂ by C, and the same derivatives of η, ∂_y η, δs, δ𝔰, ω ∘ Λ_U,
+∂_y² η and ω_g ∘ Λ_U by C r, which we take at most 1; here the bound ‖W − W̊‖_(C^5) ≤ r replaces [[eq:class-leaf-sup]]
+and the smallness of 𝒩_k.
 
 (iii) *Rule (P).* A factor that carries a ≤ 4 derivatives is bounded pointwise by (ii). Otherwise a ≥ 5 and, as a ≤ n/2,
 n ≥ 10; the factor is then bounded pointwise by Sobolev's embedding H³ ⊂ L^∞ on the bounded Lipschitz domains I × Q̂, I
@@ -2337,15 +2344,15 @@ the adapted domain nor the development, and a condition on Σ_τ0 ∩ Ω_U is th
 **Theorem {#thm:class-stability}** (Cauchy stability of the class Einstein–null-dust system.) The conclusion of
 [[thm:class-stability-off-axes]] holds, on the adapted domain, with (H2) replaced by
 
-(H2′) closed G-invariant sets S_A ⊂ Σ_τ0 containing supp q̊_A ∩ Σ_τ0 such that, where a lateral boundary component B
+(H2′) closed G-invariant sets 𝖲_A ⊂ Σ_τ0 containing supp q̊_A ∩ Σ_τ0 such that, where a lateral boundary component B
 of Ω meets an axis, the tubes 𝒯̊_(A′) meeting a neighbourhood of that point all belong to one family A = A(B), and B is
 adapted to that family there ([[def:class-adapted]]) if there are such tubes.
 
 The dusts may reach the axes. The datum is given on the set W_0 of [[def:class-adapted]], or on Σ_τ0 ∩ Ω where that
-definition allows it, and in place of supp q_A ∩ Σ_τ0 ⊂ S_A its densities satisfy supp q_A ∩ Σ_τ0 ∩ Ω_U ⊂ T_(τ0,U)(S_A)
+definition allows it, and in place of supp q_A ∩ Σ_τ0 ⊂ 𝖲_A its densities satisfy supp q_A ∩ Σ_τ0 ∩ Ω_U ⊂ T_(τ0,U)(𝖲_A)
 for every A, a condition on the first slice of the adapted domain, with Σ_τ0 ∩ Ω_U and T_(τ0,U) of [[def:class-adapted]],
 which depend only on the datum. When T_(τ0,U) is the identity, as for a datum on Σ_τ0 ∩ Ω, it is the condition supp q_A
-∩ Σ_τ0 ∩ Ω ⊂ S_A of [[thm:class-stability-off-axes]]. The development lies on its own adapted domain, whose lateral
+∩ Σ_τ0 ∩ Ω ⊂ 𝖲_A of [[thm:class-stability-off-axes]]. The development lies on its own adapted domain, whose lateral
 boundaries depend on the solution through u_A and stay spacelike with the domain to their past, these being open
 conditions; the uniqueness is among the smooth G-invariant developments, each on its own adapted domain, in the gauge
 D(g) = 0 relative to g̊ with 𝒩_(k−1) ≤ ε2. No smallness of ů or of the families is assumed; ε, ε2 and C depend on ů, Ω,
@@ -2355,9 +2362,10 @@ which a lateral boundary meets an axis, (H2′) puts no condition there.
 *Proof.* The proof of [[thm:class-stability-off-axes]] holds with the following changes.
 
 *Step 3.* By (Aug4), supp q_A lies in the tube 𝒯_A, for P_A in Ω_U, of supp q_A ∩ Σ_τ0 ∩ Ω_U, hence in that of
-T_(τ0,U)(S_A). The points of T_(τ0,U)(S_A) lie within C ε of S_A, by the bound of [[def:class-adapted]] at τ0 and Step 2,
-so the integral curves of P_A from them stay within C ε of 𝒯̊_A, by comparison of ordinary differential equations as
-there, and 𝒯_A ⊂ {ζ_A = 1} for ε small, ζ_A being the cut-off of Step 6 below, equal to 1 on a neighbourhood of 𝒯̊_A.
+T_(τ0,U)(𝖲_A). The points of T_(τ0,U)(𝖲_A) lie within C ε of 𝖲_A, by the bound of [[def:class-adapted]] at τ0 and
+Step 2, so the integral curves of P_A from them stay within C ε of 𝒯̊_A, by comparison of ordinary differential
+equations as there, and 𝒯_A ⊂ {ζ_A = 1} for ε small, ζ_A being the cut-off of Step 6 below, equal to 1 on a
+neighbourhood of 𝒯̊_A.
 
 *Step 6, near an axis.* Write the right side of the Raychaudhuri equation of family A by [[eq:class-x]] as
 
@@ -2370,8 +2378,14 @@ for family A no cut-off ζ_A is needed at the axes. [[lem:class-leaf-differences
 ζ_(A′) = 0 on the sets 𝒰_(r_B) about the points where B meets an axis, with r_B ∈ (0, δ_B] fixed (δ_B of
 [[def:class-adapted]]), and still ζ_(A′) = 1 on a neighbourhood of 𝒯̊_(A′); this is possible because (H2′) puts no tube
 of A′ near those points, which form a compact set. Every ζ_(A′) vanishes likewise near the points where a component that
-is not adapted meets an axis, and in Step 10 the energy of Δ_(A′) is taken on a set inside {ζ_(A′) = 1} that is a union
-of leaves of u_(A′). By (H2′) the leaves used at points of the domain lie in its closure. Take the partition of unity so
+is not adapted meets an axis, and in Step 10 the energy of Δ_(A′) is taken on a set inside {ζ_(A′) = 1} that contains,
+with each of its points near the axes, the arc used there. For an adapted component B and A = A(B) let 𝒦̊_B be the set
+swept by the integral curves of P̊_A through the points at which B meets the axes, followed to the past until Σ_τ0. They
+run in the axes, which the flow of P̊_A keeps, and in Ω ([[def:class-admissible]] (c)), so they meet no other lateral
+boundary component, a future causal vector at one pointing out of Ω ([[def:class-admissible]] (b)). So the compact set
+𝒦̊_B lies at a positive distance from the other components, and ζ_A = 1 also on a neighbourhood of 𝒦̊_B, each r_(B′)
+being taken so small that no set 𝒰_(r_(B′)) about a point of another component B′ meets it. By (H2′) the leaves used at
+points of the domain lie in its closure. Take the partition of unity so
 that, where ζ_A ≠ 0, S_A^ax is used only within distance δ_* of the axes, with δ_* ≤ min_B r_B fixed below. At a point x
 where S_A^ax is used, ζ_A(x) ≠ 0 and |y(x)| < δ_*, and σ_A needs the leaf through x over the disc {|y| ≤ |y(x)|}
 ([[eq:class-leaf-volterra]]), which lies within 2 C_L |y(x)|² ≤ δ_*/4 of x in z, as 8 C_L δ_* ≤ 8 C_L δ_B ≤ 1
@@ -2475,15 +2489,56 @@ u_A it returns the true leaves of u_A, hence the true σ_A. So near an axis Δ_A
 
     P_A(Δ_A) = −½ Δ_A (Θ_A + div_g P_A − 2κ_A1) − ½ (σ_A[Θ_A]² − σ_A[□_g u_A]²) + g(∇_(P_A) D, P_A) + L(P_A, P_A).
 
-Here σ_A[□_g u_A] is computed from U′ := U with Θ_A replaced by □_g u_A = div_g P_A. 𝒩_k(U) controls div_g P_A at the
-order k − 1 only, so U′ lies in the ball 𝔅′ of [[lem:class-leaf-differences]] (b), which bounds the middle term on 𝒰_δ
-by C ‖Δ_A‖_(L²(𝒰_(2δ))), the factor σ_A[Θ_A] + σ_A[□_g u_A] being bounded: the map of [[eq:class-leaf-volterra]] from
-H_L to σ_L is a Hardy-type average. Near an axis the energy of Δ_A is taken on 𝒯′_A, the tube for P_A of T_(τ0,U)(S_A)
-∪ ({ρ2 ≤ δ1} ∩ Σ_τ0 ∩ Ω_U), δ1 > 0 fixed. The axis {ρ2 = 0}, the zero set of K2, is invariant under the flow of P_A,
-since [P_A, K2] = 0; that flow being Lipschitz on the compact domain, ρ2 grows along it at most by a factor e^(L (τ
-− τ0)), so for 2δ e^(L (τ1 − τ0)) ≤ δ1 every 𝒯′_A ∩ Σ_τ contains the points of {ρ2 < 2δ} near the axis, as the bound on
-𝒰_δ needs. Its lateral boundary is ruled by integral curves of P_A, so the transport has no flux through it. With zero
-data the energy of (D, Δ_A) obeys a linear Gronwall inequality, as before, so Δ_A = 0. ∎
+By the first paragraph of Step 10 of the proof of [[thm:class-stability-off-axes]], which holds on Ω_U unchanged, p_A =
+du_A on Ω_U with u_A an eikonal, so P_A(u_A) = 0. In the equation above σ_A[□_g u_A] is the planar shear σ_u of the
+level sets of u_A in the slice, at each point that of the level set through it ([[eq:class-shear-leaf]]). Let U′ := U
+with Θ_A replaced by □_g u_A = div_g P_A; 𝒩_k(U) controls div_g P_A at the order k − 1 only, so U′ lies in the ball 𝔅′
+of [[lem:class-leaf-differences]], whose states have bounds (M, c). Where the arc of U′ through a point lies in Ω_U away
+from its lateral boundary, it lies on the level set of u_A through the point, which solves [[eq:class-leaf-volterra]]
+for U′ there, by the uniqueness in [[lem:class-volterra]], and σ_u = σ_A[U′] at the point. The factor σ_A[Θ_A] + σ_u of
+the middle term is bounded, by [[lem:class-leaf-states]] (a) and the C¹ bounds of p_A. The equation above holds where
+ζ_A = 1 and Step 6 uses S_A^ax alone; where its partition of unity also uses the off-axes right side, P_A(Δ_A) is the
+combination, with the weights of that partition, of the right side above and that of [[eq:class-defect]], whose
+coefficient of Δ_A is bounded there. As ζ_A vanishes near some points of the axes (Step 6), the energy of Δ_A is taken
+on 𝒯′_A, the tube for P_A in Ω_U of T_(τ0,U)(𝖲_A) ∪ L_A. Here L_A is the set of the points of Σ_τ0 ∩ Ω_U on the leaves
+of u_A over the disc {|y| ≤ δ1}, the graphs of its level sets there, that come within δ1 of T_(τ0,U)(𝖲_A) or of 𝒦̊_B ∩
+Σ_τ0 for an adapted component B with A(B) = A (Step 6); δ1 > 0 depends only on ů and the cut-offs, and δ1 and ε are so
+small that 𝒯′_A, which lies within C (δ1 + ε) of the union of 𝒯̊_A and these sets 𝒦̊_B, lies in {ζ_A = 1}. Its lateral
+boundary is ruled by integral curves of P_A or lies in that of Ω_U, through which they leave, so the transport has no
+flux into 𝒯′_A, and Δ_A = 0 on 𝒯′_A ∩ Σ_τ0. The axis {ρ2 = 0}, the zero set of K2, is invariant under the flow of P_A,
+since [P_A, K2] = 0; that flow being Lipschitz on the compact domain, with a constant L that depends only on ů for ε
+small, ρ2 changes along it at most by a factor e^(L |τ − τ0|), and it carries level sets of u_A into level sets of u_A;
+likewise near axis 1. Take δ_* of Step 6, as that step allows, with 4δ_* e^(L (τ1 − τ0)) ≤ δ1, 8δ_* ≤ δ_B and 4δ_* ≤
+r_1, r_1 of [[lem:class-leaf-states]] for the bounds (M, c), and small for what follows; the middle term vanishes at
+distance δ_* or more from the axes. Let 𝒯′_A(τ) := 𝒯′_A ∩ Σ_τ, the slice of the tube. Near a point z_B(τ) of
+[[def:class-adapted]] at which an adapted component B with A(B) = A meets the axis, let O_B := Σ_τ ∩ Ω_U ∩ 𝒰_(4δ_*), the
+set 𝒰_(4δ_*) about z_B(τ). The integral curve of P_A through a point x of O_B, followed to the past, stays in Ω_U and
+meets Σ_τ0 at a point with |y| ≤ δ1 on the leaf of u_A of the value u_A(x), which differs from c_B(τ) by at most C δ_*;
+the axis point of that leaf lies within C (δ_* + ε) ≤ δ1 of 𝒦̊_B ∩ Σ_τ0, since the integral curve through z_B(τ), at
+which u_A = c_B(τ), lies within C ε of that of P̊_A through the point of B ∩ Σ_τ on the axis. So O_B ⊂ 𝒯′_A(τ). The arc
+of U through a point of O_B in 𝒰_(2δ_*) lies in 𝒰_(4δ_*) ([[lem:class-leaf-states]] (a)) and in Ω_U, by the argument of
+Step 6 for the leaves of U near B_U, so in O_B. The arc of U′ need not lie in Ω_U there, as B_U is a leaf of U and not a
+level set of u_A until Δ_A = 0, so we compare σ_A[U] with σ_u along the arcs of U. Let ĥ be the arc of U through
+x ∈ O_B ∩ 𝒰_(2δ_*), ς := −p_A(∂_r)/p_A(∂_z) at the point (z, (r, 0)), the slope of the level set of u_A through it in
+Ω_U, w(r) := ς(r, ĥ(r)) and q := ĥ′ − w. The level sets solve (r h′)′ = G_(U′)(r, h, h′), the differential form of
+[[eq:class-leaf-volterra]] for U′, so (r q)′ = G_U(r, ĥ, ĥ′) − G_(U′)(r, ĥ, w) − r ∂_z ς q along ĥ, with
+q(0) = 0, |ς| ≤ C r and |∂_z ς| ≤ C. As the level set through x solves (r h′)′ = G_(U′)(r, h, h′) near x,
+[[eq:class-leaf-shear-s]] and its derivation, in which every quantity is a smooth function of s, give σ_u(x) =
+𝔖(x, W_(U′)(x), w(r_x)/r_x), r_x := |y(x)|, as they give σ_A[U](x) = 𝔖(x, W_U(x), ĥ′(r_x)/r_x). So the proof of (b) of
+[[lem:class-leaf-states]], with w in place of the slope of the leaf of U′ from the same axis point, needs only its first
+two terms, both read at x, and gives [[eq:class-leaf-pointwise]] for σ_A[U](x) − σ_u(x), with f := |Δ_A| on the arc of
+U, and the proof of (c) gives ‖σ_A[U] − σ_u‖_(L²(O_B∩𝒰_(2δ_*))) ≤ C ‖Δ_A‖_(L²(O_B)). A point of 𝒯′_A(τ) within δ_* of
+the axis and outside the sets 𝒰_(2δ_*) about the points z_B(τ) lies in the set 𝒰_(δ_*) about an axis point p at distance
+at least 2δ_* from them. The arc of U′ through a point of 𝒯′_A(τ) ∩ 𝒰_(δ_*) stays within C δ_*² of it in z
+([[lem:class-leaf-states]] (a)), so at distance more than δ_*/2 from the points z_B(τ), while B_U meets {|y| < δ_*}
+within C_L δ_*² + C ε of them; so it meets no adapted boundary of family A, nor, as in Step 6, any other lateral
+boundary, and σ_A[U′] = σ_u at its points. The integral curve of P_A through a point of that arc, followed to the past,
+stays in Ω_U and meets Σ_τ0 with |y| ≤ δ1 on the leaf of u_A through a point of T_(τ0,U)(𝖲_A) ∪ L_A, so in L_A; so the
+arc lies in 𝒯′_A(τ), and [[lem:class-leaf-states]] (c), with U′ in place of U and 𝒯′_A(τ) in place of D, gives
+‖σ_A[U] − σ_u‖_(L²(𝒯′_A(τ)∩𝒰_(δ_*))) ≤ C ‖Δ_A‖_(L²(𝒯′_A(τ)∩𝒰_(2δ_*))). Finitely many of these sets and of the sets O_B
+cover the points of 𝒯′_A(τ) within δ_* of the axes, so the middle term is bounded in L²(𝒯′_A(τ)) by
+C ‖Δ_A‖_(L²(𝒯′_A(τ))). With zero data the energy of (D, Δ_A), that of Δ_A taken on the slices 𝒯′_A(τ), obeys a linear
+Gronwall inequality, as before, so Δ_A = 0 on 𝒯′_A, which contains supp q_A (Step 3). ∎
 
 **Corollary {#cor:class-two-dust}** (The two-dust background with non-round perturbations.) Let ů be the two-dust
 background of [[prop:two-dust-background]] on Ω₂ ([[lem:two-dust-domain]]), with the ingoing family v, density 𝒜/R³,
@@ -2495,17 +2550,17 @@ axes the leaf {v_ε − τ = a} of the ingoing phase v_ε of the solution;
 - *outer:* the boundary B_U for B = {R = b(τ)}, the outgoing family and c_B(τ) := U_b(τ), the value of the
 background's outgoing phase on {R = b(τ)}, near the axes the leaf {u_ε = U_b(τ)} of the outgoing phase u_ε.
 
-For the background both are the spheres {R = a} and {R = b(τ)} of Ω₂. Let S_in := {v_start − η ≤ v ≤ v_end + η} ∩ Σ_τ0
-and S_out := {u1 − η ≤ u ≤ u2 + η} ∩ Σ_τ0 with 0 < η < 1 so small that {u1 − η ≤ u ≤ u2 + η} ∩ Ω₂ does not meet {R = a},
+For the background both are the spheres {R = a} and {R = b(τ)} of Ω₂. Let 𝖲_in := {v_start − η ≤ v ≤ v_end + η} ∩ Σ_τ0
+and 𝖲_out := {u1 − η ≤ u ≤ u2 + η} ∩ Σ_τ0 with 0 < η < 1 so small that {u1 − η ≤ u ≤ u2 + η} ∩ Ω₂ does not meet {R = a},
 and let ů_A, A = 3, …, N_f, be further phases in the class, eikonals of ů without caustics on Ω₂, with q̊_A = 0 and sets
-S_A whose tubes avoid neighbourhoods of the points where the lateral boundaries meet the axes. Then every datum on the
+𝖲_A whose tubes avoid neighbourhoods of the points where the lateral boundaries meet the axes. Then every datum on the
 set W_0 of [[def:class-adapted]] that satisfies the constraints and the gauge condition, lies within ε of ů's and has
-supp q_A ∩ Σ_τ0 ∩ Ω_U ⊂ T_(τ0,U)(S_A) for every A (Ω_U and T_(τ0,U) as in [[def:class-adapted]]) has its
+supp q_A ∩ Σ_τ0 ∩ Ω_U ⊂ T_(τ0,U)(𝖲_A) for every A (Ω_U and T_(τ0,U) as in [[def:class-adapted]]) has its
 Einstein–null-dust development on the whole adapted domain, in the gauge D(g) = 0 relative to the metric of ů and unique
 there as in [[thm:class-stability]], within C ε of ů. The datum may be non-round, and it carries the further families
 with small densities. If in the sets 𝒰_(2δ_B) of [[def:class-adapted]] its normalised ingoing phase is τ0 + a on {R = a}
 and its normalised outgoing phase is U_b(τ0) on {R = b(τ0)}, then T_(τ0,U) is the identity, a datum on Σ_τ0 ∩ Ω₂
-suffices, and the condition on the supports reads supp q_A ∩ Σ_τ0 ∩ Ω₂ ⊂ S_A ([[def:class-adapted]]).
+suffices, and the condition on the supports reads supp q_A ∩ Σ_τ0 ∩ Ω₂ ⊂ 𝖲_A ([[def:class-adapted]]).
 
 *Proof.* v and u are double-null coordinates of ů, smooth on Ω₂ with dv, du ≠ 0 ([[prop:two-dust-background]]), so (H1)
 holds. On Σ_τ, v = τ + R, so {R = a} = {v − τ = a}; and u is constant on the spheres and strictly decreasing in R along

@@ -33,18 +33,19 @@ C, depending on (l5, μ0, A, env, T, τ0, K) and the inner radius a of Ω, and n
    of g_λ on Σ_τ0 and |g − g0| ≤ ε1 on Ω, ε1 the number fixed in [[sec:profiles]].
 6. *The spheres' horizon.* If μ0 > √72 l5² and λ ≤ λ_H ([[prop:one-zero]]), the outgoing expansion of the spheres
    {v, r = const} has at most one zero on each column (v and the angles fixed), exactly one within C λ of √μ(v) on the
-   columns that reach across it, the spheres with r ≤ √μ(v) − C λ being trapped and those with r ≥ √μ(v) + C λ
-   untrapped: no inner zero, and the zero converges to √μ at O(λ) ([[prop:one-zero]]).
+   columns with √μ(v) ≤ v − τ0 − δ1, δ1 > 0 as in [[prop:one-zero]], the spheres with r ≤ √μ(v) − C λ being
+   trapped and those with r ≥ √μ(v) + C λ untrapped: no inner zero, and the zero converges to √μ at O(λ)
+   ([[prop:one-zero]]).
 7. *Mean mass.* For every sphere S_(v,r) in D_T ∩ {τ ≥ τ0}, its Hawking mass satisfies |M[S](g_λ) − μ(v)| ≤ C λ²
    before and after the shell (v ≤ v_start or v ≥ v_end), and ≤ C λ within it ([[prop:mean-mass]]).
 
 The construction fixes some constants explicitly: the order of the energy is k = 6, the approximant used has N = K + 3
-stages, λ ≤ λ_Ω := min(1, δ0)/10 with δ0 = q0 − a as in [[sec:domain]] (a condition the construction imposes, not a
-bound below which the theorem holds: that is λ0), and the data are solved in H^s(S³) with s > 3/2 + 4 ([[ch:data]]). λ0
-and C are not evaluated; [[prop:lambda0]] bounds λ0 above at a numerical point. Every constant of the approximant's own
-estimates is independent of λ, because its profiles are ([[thm:approximant]]). The waves are high-frequency on all of
-D_T once λ < l5/10: on D_T, x_K = l5² √𝒦 ≤ 1, so the curvature length 𝒦^(−1/4) is at least l5, and λ 𝒦^(1/4) ≤
-λ/l5 < 1/10.
+stages, λ ≤ λ_Ω := min(1, δ0)/10 ([[eq:lambda-one]]) with δ0 = q0 − a as in [[sec:domain]] (a condition the construction
+imposes, not a bound below which the theorem holds: that is λ0), and the data are solved in H^s(S³) with s > 3/2 + 6, by
+a contraction at the index s − 2 ([[ch:data]]). λ0 and C are not evaluated; [[prop:lambda0]] bounds λ0 above at a
+numerical point. Every constant of the approximant's own estimates is independent of λ, because its profiles are
+([[thm:approximant]]). The waves are high-frequency on all of D_T once λ < l5/10: on D_T, x_K = l5² √𝒦 ≤ 1, so the
+curvature length 𝒦^(−1/4) is at least l5, and λ 𝒦^(1/4) ≤ λ/l5 < 1/10.
 
 **Remark {#rem:envelope-regularity}** (the regularity of the envelope). The hypothesis env ∈ C_c^∞ is used as it
 stands: [[def:approximant]] asks every profile to be bounded with all its derivatives, and g_λ and the profiles are
@@ -342,12 +343,12 @@ The remaining chapters prove the following; each is stated in full where it is p
   ([[prop:interior]]). Glued to g_λ, taken just before Σ^IVP, along the part of Σ^IVP between r_♭ and R, where the two
   induce the same data, it forms one smooth vacuum spacetime, for λ small; and the two developments of those data have a
   maximal common globally hyperbolic development that contains a neighbourhood of that part, how far it reaches being
-  left open ([[lem:interior-one-spacetime]]). The development of g_λ's own data settles, with no gluing, in a data class
-  wider than (ii)'s by half-integer orders, for every λ below a threshold and with no exceptional set
-  ([[thm:own-data]]).
+  left open ([[lem:interior-one-spacetime]]). For the solutions g_λ of [[thm:past-construction]], the development of
+  their own data settles, with no gluing, in a data class wider than (ii)'s by half-integer orders, for every λ below a
+  threshold and with no exceptional set ([[thm:own-data]]).
 - *The linear solution in two gauges.* In a Regge–Wheeler-type gauge the gauge vector is explicit, and the
-  perturbation settles to the change of mass on each region r ≤ R, the horizon included, at the linear rate with two
-  derivatives lost ([[thm:rw-settling]]). In the harmonic gauge a representative exists on the whole domain, induces
+  perturbation settles to the change of mass on each region r_♭ < r ≤ R′, the horizon included, at the linear rate with
+  two derivatives lost ([[thm:rw-settling]]). In the harmonic gauge a representative exists on the whole domain, induces
   the given data and settles on each region r_♭ < r ≤ R′, the horizon included, to ṁK* + cℒ_(W*)g: the gauge-fixed
   change of mass ṁK*, ṁ being the mass change of the perturbation, plus a multiple of the pure-gauge solution
   ℒ_(W*)g of an explicit stationary one-form W*. The rate is t*^(−min(p_0,3/2)+ε) for every ε > 0, where
@@ -361,12 +362,12 @@ The remaining chapters prove the following; each is stated in full where it is p
   that grow like z⁻² and γ_C² ([[thm:ec-lb-proved]]); at a parameter point that is not shown to lie in the proved set,
   explicit lower bounds ([[thm:loss-d]]) and explicit upper bounds for d and N_NM at one admissible choice of the index
   sets, weights, orders and inner products ([[thm:uc-integer]]), and at the other damping parameters h = 1/γ_C ∈ (0,
-  10⁻⁶) with the same gauge parameters, for the index sets as the proofs construct them, lower bounds that are unbounded
-  near some γ_C ∈ (10⁶, 2 × 10⁶), and, for γ_C ≤ 2.1 × 10¹⁰ outside a set of h of total length below 1.7 × 10⁻¹¹, upper
-  bounds under a condition decided only at γ_C = 10⁶ ([[thm:tr-transfer]], [[prop:tr-mu-small]]), and the same for the
-  smaller index sets of that choice ([[thm:tr-flat]], [[prop:tr-flat-lower]]); through the lower
-  bounds, upper bounds for δ and for the
-  modulus of the initial family at 2δ (and λ1 < δ); explicit resolvent bounds on five-dimensional Tangherlini
+  10⁻⁶) with the same gauge parameters at which the parameter point is admissible, which is not decided at any of them,
+  for the index sets as the proofs construct them, lower bounds that are unbounded near some γ_C ∈ (10⁶, 2 × 10⁶), and,
+  for γ_C ≤ 2.1 × 10¹⁰ outside a set of h of total length below 1.7 × 10⁻¹¹, upper bounds under a condition decided only
+  at γ_C = 10⁶ ([[thm:tr-transfer]], [[prop:tr-mu-small]]), and the same for the smaller index sets of that choice
+  ([[thm:tr-flat]], [[prop:tr-flat-lower]]); through the lower bounds, upper bounds for δ and for the modulus of the
+  initial family at 2δ (and λ1 < δ); explicit resolvent bounds on five-dimensional Tangherlini
   ([[ch:resolvent-bounds]]); and where explicit evaluation of λ1 and δ stops ([[ch:explicit-constants]]).
 - *More families.* Two crossing radial null dusts, one ingoing and one outgoing, with the background, the
   approximant, the uniform estimate and the data ([[thm:two-dusts]]); Cauchy stability of the class
@@ -399,8 +400,14 @@ The remaining chapters prove the following; each is stated in full where it is p
   the layer the character of the boundary is decided column by column for envelopes with the edge hypotheses of
   [[def:edge-hypotheses]], among them env_C ([[thm:very-edge]], [[cor:edge-envelope]]).
 - *Physical wavelengths.* An upper bound for λ0 at a numerical point, and an approximate value, which is not proved, of
-  the first stage's mean correction there ([[prop:lambda0]], [[rem:m22-value]]); at the prescribed wavelength 10 l5
-  there is no separation of scales, and existence holds where the solution is the seed and on a strip beyond it whose
-  width is not estimated ([[thm:ten-l5]]).
+  the first stage's mean correction there ([[prop:lambda0]], [[rem:m22-value]]); at the prescribed wavelength 10 l5, at
+  two seeds with one amplitude and one envelope, which is C³ and not C⁴ ([[def:tl5-seeds]]), there is no separation of
+  scales, and, the problem being posed on two null cones, existence holds where the solution is the seed and, when the
+  ingoing data cone ends at u* < u₀, before an explicit areal radius inside the horizon ([[def:tl5-problem]],
+  [[lem:tl5-seed]] (a)), on a strip beyond the seed whose width is not estimated ([[thm:ten-l5]]); for an ingoing data
+  cone that ends outside the seed's horizon, u* < −1, and data close to an explicit background, existence on a whole
+  region is reduced to explicit inequalities on the background, its residual and the data ([[thm:tl5-hf]],
+  [[thm:tl5-hf4]], and with sharper constants [[thm:tl5-hfaleph4]], [[thm:tl5-hfaleph]]), and these are established for
+  no background at 10 l5 ([[rem:tl5-beyond]]).
 
 [[ch:scope]] collects what is claimed and what is not.

@@ -8,7 +8,7 @@ Usage: apply_all.py WORKDIR [--skip ID ...] [--only-units RR01,RR02] [--extra fi
 """
 import json, os, sys, shutil, hashlib
 S = '/tmp/claude-0/s/973586964190/scratchpad'
-P = '/home/user/Claude-Method-Works/research/warp-drive/paper/reader/chapters'
+P = os.environ.get('MERGE_SRC', '/home/user/Claude-Method-Works/research/warp-drive/paper/reader/chapters')  # the source chapters
 args = sys.argv[1:]
 work = args.pop(0)
 skip, extra, only = set(), [], None

@@ -1032,7 +1032,7 @@ kernel depends on (t_* − t′_*, x, x′), so Op(a) commutes with t_*-translat
 with them and have kernel ranges that add. Take a := ⟨ζ⟩^𝗌, A := Op(a) and Q_0 := Op(a⁻¹). Then Q_0A = I − R_1 with
 R_1 ∈ Ψ̃^(−(1−2δ))_3b translation-invariant (the calculus with variable orders loses δ > 0 in the remainder). With
 d′(1 − 2δ) ≥ d, Q := Σ_(j<d′) R_1^j Q_0 gives QA = I − R_1^(d′) =: I − R, and I = QA + R = (Q + RQ)A + R², so
-Q′ := Q + RQ. All of these are translation-invariant, with kernel range at most 4d′(1 + ν_1)ν_1⟨x⟩ ≤ ν_0⟨x⟩ for ν_1
+Q′ := Q + RQ. All of these are translation-invariant, with kernel range below ((1 + ν_1)^(4d′) − 1)⟨x⟩ ≤ ν_0⟨x⟩ for ν_1
 small (compositions add ranges, with ⟨x′⟩ ≤ (1 + ν_1)⟨x⟩ on them). For the weights w = ρ_sf^β ρ_K^γ, w⁻¹Aw has kernel
 K_A(z, z′)w(z′)/w(z), and on the support of the kernel w(z′)/w(z) is smooth and bounded with bounded scaled
 derivatives, as the logarithmic 3b-derivatives of ρ_sf and ρ_K are bounded: an operator of the same class. ∎

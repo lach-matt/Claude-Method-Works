@@ -1,0 +1,45 @@
+# grep over the trial-25 tree for [[prop:ii-d-3-6]] and [[prop:ii-d1-3-2]], and for t_(*,-), V_(I,out), sec:s06-remarks
+25-s06-regularity.md:311:[[lem:ii-d-2-2]] give the estimate for ũ with Γ := R (in [[prop:ii-d-3-6]], the part of R named there) and
+25-s06-regularity.md:592:i-d-3-7}** (First-order perturbations.) [[prop:ii-d-3-1]]–[[prop:ii-d-3-6]] hold for P + P̃, with P̃ a
+25-s06-regularity.md:695:ition 7.10] in dimension 4 + 1. Against [[prop:ii-d-3-1]]–[[prop:ii-d-3-6]] the estimate loses
+25-s06-regularity.md:1119:*Step 6: ∂R_(ℐ⁺,out).* [[prop:ii-d-3-6]] with t_(*,−) := 1 and ω_0 := η_0/2,
+25-s06-regularity.md:1123:kernel in {t_*^♭ < 1}², where u = 0 (the paragraph after [[prop:ii-d-3-6]]). The rest of E is microsupported in a
+25-s06-regularity.md:1139: holds uniformly for P with ε_P small ([[prop:ii-d-3-1]]–[[prop:ii-d-3-6]],
+25-s06-regularity.md:1309:eighbourhood of it, can be chosen to satisfy (4) again; for [[prop:ii-d-3-6]] it
+25-s06-regularity.md:1410:of [[prop:ii-d-3-1]]–[[prop:ii-d-3-6]] and [[prop:ii-d-4-2]], with the fibre i
+25-s06-regularity.md:1438::= W⁻¹P, as in [[prop:ii-d-3-5]] and [[prop:ii-d-3-6]]. Put
+25-s06-regularity.md:1481:al sets at ℐ⁺ with b-regularity.) [[prop:ii-d-3-5]] and [[prop:ii-d-3-6]]
+25-s06-regularity.md:1496:(d). Below t_* = 1, where [[prop:ii-d-3-6]] uses P^ext, [[lem:ii-d1-3-1]] holds for
+25-s06-regularity.md:1681:[[prop:ii-d-3-6]] and [[prop:ii-d-4-2]] are replaced by [
+25-s06-regularity.md:1682:[[prop:ii-d1-3-2]], [[prop:ii-d1-3-2]] and [[prop:ii-d1-6-2]]. Each is used wi
+25-s06-regularity.md:1691:the horizon and ∂R_(ℐ⁺,in,+).* [[prop:ii-d1-4-2]] and [[prop:ii-d1-3-2]] (for [[prop:ii-d-3-5]]), with the
+25-s06-regularity.md:1712:*Step 6: ∂R_(ℐ⁺,out).* [[prop:ii-d1-3-2]] (for [[prop:ii-d-3-6]]), with t_(*,−) := 1, ω_0 := η_0/2 a
+25-s06-regularity.md:1725:ch estimate used holds uniformly for P with ε_(P,k) small: [[prop:ii-d1-3-2]], [[prop:ii-d1-4-2]],
+25-s06-regularity.md:1757:t_(*,−); [[prop:ii-d-3-6]] (4) restricts it to {t_*^♭ ≤ t_(*,�
+25-s06-regularity.md:1761:[[prop:ii-d-3-6]] is therefore stated for t_(*,+) = ∞ o
+25-s06-regularity.md:1768:[[prop:ii-d-3-6]]).
+26-s07-energy.md:20:paragraph after [[prop:ii-d-3-6]]); the second it leaves to the reader. [
+26-s07-energy.md:127:Let δ′ > 0. As in [[lem:ii-c-2-5]] (and the proof of [[prop:ii-d-3-6]]) there is a smooth fibre inner product
+26-s07-energy.md:529: := ρ H_ℓ ([[eq:ii-b-7-3]]), as in [[prop:ii-d-3-5]] and [[prop:ii-d-3-6]]. For
+26-s07-energy.md:566:characteristic set near R (the paragraph after [[prop:ii-d-3-6]]).
+26-s07-energy.md:587:with χ̃ as in [[prop:ii-d-3-6]] and the norms of H^(·,(2β,0))_(e3b) n
+26-s07-energy.md:589:[[eq:ii-e-3-2]] is the sink estimate of [[prop:ii-d-3-6]] localised to t_* ≤ t_+, with no error
+26-s07-energy.md:609:η_t as in [[prop:ii-d-3-6]]. As η_t = 0 on (−∞, −1/2], η_t 
+26-s07-energy.md:621:−2s) φ_ε² (−Ψ² Q_ε + 𝖧(Ψ²)), and at R, as in [[prop:ii-d-3-6]],
+26-s07-energy.md:626:ρ²ℓ), ψ(𝔐_R q) and ψ(𝔐 x′_I) contribute as in [[prop:ii-d-3-6]]: j_ε ℓ, and +e*e terms supported in
+26-s07-energy.md:656: set 𝖧q ≤ −q) and 𝖧x′_I ≤ −x′_I/2 near R ([[prop:ii-d-3-6]]), the factors ψ(𝔐_R q) and
+26-s07-energy.md:764:t_*, as is done for E after [[prop:ii-d-3-6]]; this changes E_+ by an operator of ord
+26-s07-energy.md:838:characteristic set (the paragraph after [[prop:ii-d-3-6]]); [[prop:ii-e-3-2]] replaces it. [Hin26
+28-s09-forward.md:621:ℐ⁺,in,+), the radial saddle estimate [[prop:ii-d-3-5]] ([[prop:ii-d1-3-2]]), where P^ε_+ = P_0 (on
+28-s09-forward.md:631:(vi) at R_(ℐ⁺,out), the radial sink estimate [[prop:ii-d-3-6]] ([[prop:ii-d1-3-2]]).
+28-s09-forward.md:635:and [[prop:ii-d-3-6]] at the weight α_I = γ_I − 2). The f
+28-s09-forward.md:1004:δ′_I := (p̄_1 − 1/2 − α)/4 ([[prop:ii-d-3-6]]; [[eq:ii-e-1-2]], with [[lem:ii-e-1-2]]
+28-s09-forward.md:1009:at the radial set R = ∂R_(ℐ⁺,out): in [[prop:ii-d-3-6]], where Q_ε ≥ 4(p̄_1 − δ′_I −
+28-s09-forward.md:1857:proof of [[prop:ii-d-3-6]], functions of t^♭ with bounded deriva
+38-s19-forward-cone.md:1035:([[prop:ii-d-3-5]]–[[prop:ii-d-3-6]]), propagation estimates and the slab es
+71-explicit-constants.md:1146:], [[prop:ii-d-3-2]], [[prop:ii-d-3-3]], [[prop:ii-d-3-5]], [[prop:ii-d-3-6]]
+71-explicit-constants.md:1163: + 2). Used at (12, 8, 0), (11, 8, 1), (−10, −13, 0) by [[prop:ii-d1-3-2]],
+
+25-s06-regularity.md:25
+25-s06-regularity.md:3
+25-s06-regularity.md:5
