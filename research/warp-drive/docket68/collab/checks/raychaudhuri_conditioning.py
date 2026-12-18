@@ -40,7 +40,8 @@ for h in (0.1, 0.05, 0.025):
     print(f"h={h:5}: max Raychaudhuri residual {rR.max():.2e} "
           f"(nearest sample to a root {dist[rR.argmax()]:.3f});"
           f" away from roots (>0.5) {rR[far].max():.2e};  max Jacobi residual |J''-HJ| {rJ.max():.2e}")
-print("relative residual (residual / max(|theta'|, theta^2/2, sigma^2, omega^2, |Rkk|)), excluding samples within m*h of a root:")
+print("relative residual (residual / max(|theta'|, theta^2/2, sigma^2, omega^2, |Rkk|)),"
+      " excluding samples within m*h of a root:")
 for h in (0.1, 0.05, 0.025):
     lam = np.arange(0.0, 16.0 + 1e-12, h)
     S = [sample(l) for l in lam]
