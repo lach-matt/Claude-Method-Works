@@ -1,0 +1,14 @@
+[
+ {
+  "id": "RR15-m1",
+  "file": "30-s11-myers-perry.md",
+  "old": "ρ₀ ↦ ρ₀(1 + ρ₀T_m)⁻¹, ρ_+ ↦ ρ_+(1 − ρ_+T_m)⁻¹,\nρ_K = t₀⁻¹ ↦ ρ_K(1 − ρ_KT_m)⁻¹, τ ↦ τ − ρT_m, and near ι⁺ ∩ K⁺, ρ_K = |x|/t₀ ↦ ρ_K(1 − ρ_+ρ_KT_m)⁻¹, the other\ncoordinates fixed; each factor is 1 + O(ρ) or 1 + O(ρ_K) with ρ ∈ ρ₀ρ_Iρ_+C^∞. So the defining functions are multiplied",
+  "new": "ρ₀ ↦ ρ₀(1 + ρ₀T_m)⁻¹ and\nρ_I ↦ ρ_I(1 + ρ₀T_m) near I₀ ∩ ℐ⁺, ρ_+ ↦ ρ_+(1 − ρ_+T_m)⁻¹ and ρ_I ↦ ρ_I(1 − ρ_+T_m) near ℐ⁺ ∩ ι⁺,\nv ↦ v − ρ_+T_m near the interior of ι⁺, ρ_K = t₀⁻¹ ↦ ρ_K(1 − ρ_KT_m)⁻¹, τ ↦ τ − ρT_m, and near ι⁺ ∩ K⁺,\nρ_K = |x|/t₀ ↦ ρ_K(1 − ρ_+ρ_KT_m)⁻¹, the other coordinates fixed; each factor is 1 + O(ρ) or 1 + O(ρ_K) with\nρ ∈ ρ₀ρ_Iρ_+C^∞. So the defining functions are multiplied"
+ },
+ {
+  "id": "RR15-n1",
+  "file": "30-s11-myers-perry.md",
+  "old": "ψf^♭ + yψ′(y)(1 − χ(y))u^♭",
+  "new": "ψf^♭ − yψ′(y)(1 − χ(y))u^♭"
+ }
+]

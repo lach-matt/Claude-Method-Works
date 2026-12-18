@@ -1,0 +1,16 @@
+static Scal = 0
+Gamma^R_RR + vs/(R f) = 0   Gamma^R_thth + R f = 0
+Ric_RR + 3vs/(R^2 f) = 0   Ric_thth - vs = 0
+eq:loc-scal-exact residual = 0
+j=1 k2=8 ||S||^2=1/6: mom R 0, mom th 0, |k|^2 0, trk 0, C(A,F) 0, E_V 0
+j=2 k2=24 ||S||^2=1/10: mom R 0, mom th 0, |k|^2 0, trk 0, C(A,F) 0, E_V 0
+j=3 k2=48 ||S||^2=1/14: mom R 0, mom th 0, |k|^2 0, trk 0, C(A,F) 0, E_V 0
+eq:loc-z-identity: 0
+e_K on m_th = 0  : 0
+e_K on constraint: 0
+((2vs-1)/(R^2H))' : 0
+6H^2+18(...)-6k2m: 0
+Z map: m_th = 0  m_R = 0
+(ln(vs/f^2))' + 2(1+vs)/(Rf) = 0
+C(c vs/f^2, 0), k2=0 = 0
+w_psi form       : 0

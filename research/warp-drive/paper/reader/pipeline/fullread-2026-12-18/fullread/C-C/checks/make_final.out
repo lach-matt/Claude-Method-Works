@@ -1,0 +1,18 @@
+input md5 432bd4ac7c44f1aafe229d2a43856727
+101 the converse inequality follows by applying (S9) to the minimal extension. Both maps are onto. In the
+108 supported case, ℱ⁻¹g for g in the target is supported in ℝ × Ω̄: by Plancherel it pairs to 0 with every test
+114 function v supported off ℝ × Ω̄, as v̂(σ) is supported off Ω̄ and g(σ) in Ω̄. In the extendible case, for f in the
+114 target put λ(v) := (2π)⁻¹∫ ⟨v̂(σ), f(σ)⟩ dσ, v ∈ C_c^∞(ℝ × Ω). The integrand pairs v̂(σ) ∈ C_c^∞(Ω), continuous in
+109 σ, with the distribution f(σ) on Ω, so it is measurable and needs no extension; with the minimal extension of
+102 f(σ), the first bound of [[lem:ii-a-7-3]] (1) at each σ, the Cauchy–Schwarz inequality and (S9) for −𝗌
+100 give |λ(v)| ≤ C‖f‖‖v‖_(H^(−𝗌)). Extended to H^(−𝗌)_𝒱(ℝ × X) with the same norm, λ is ⟨·, ũ⟩ for some
+90 ũ ∈ H^𝗌_𝒱(ℝ × X) with ‖ũ‖ ≤ C‖f‖ ([[lem:ii-a-7-1]] (2), without parameter). By Plancherel,
+109 ∫ ⟨v̂(σ), (ℱũ)(σ) − f(σ)⟩ dσ = 0 for all such v; testing with v = φ(t)ψ(x), φ ∈ C_c^∞(ℝ) and ψ in a countable
+101 dense subset of C_c^∞(Ω), gives (ℱũ)(σ) = f(σ) on Ω for almost every σ, so u := ũ|_(ℝ×Ω) has û = f. ∎
+written /tmp/claude-0/s/973586964190/scratchpad/fullread/C-C/patches.final.json 2776014e97f285305a5af900dcdab76b
+RR07-M1a unchanged
+RR07-M1b unchanged
+RR07-n1 unchanged
+RR07-n2 unchanged
+RR07-r2-1 CHANGED
+RR07-r2-2 unchanged

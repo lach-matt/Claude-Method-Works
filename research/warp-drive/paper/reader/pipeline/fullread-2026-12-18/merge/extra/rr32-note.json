@@ -1,0 +1,8 @@
+[
+ {
+  "id": "RR32-note",
+  "file": "46-s27-nonlinear.md",
+  "old": "C_♭ t_* ≤ t^♭_* ≤ t_* there ([[lem:ii-c-3-2]] (b)); a sublevel set {t^♭_* ≤ c}, c ≥ 1, means the complement of\n{t^♭_* > c}, which lies in {t_* > c}. Ω_* := cl_M{t^♭_* ≥ 1}. Put",
+  "new": "C_♭ t_* ≤ t^♭_* ≤ t_* there ([[lem:ii-c-3-2]] (b), [[lem:ii-e-1-2]] (iv)); a sublevel set {t^♭_* ≤ c}, c ≥ 1,\nmeans the complement of {t^♭_* > c}, which lies in {t_* > c}. Ω_* := cl_M{t^♭_* ≥ 1}. Put"
+ }
+]

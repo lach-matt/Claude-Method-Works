@@ -1,0 +1,10 @@
+  absent        refused=True expected=True OK
+  doubled       refused=True expected=True OK
+  long          refused=True expected=True OK
+  wrapped-dash  refused=True expected=True OK
+  wrapped-num   refused=True expected=True OK
+  file-name     refused=True expected=True OK
+  program       refused=True expected=True OK
+  good-120      refused=False expected=False OK
+  good          refused=False expected=False OK
+SELFTEST OK

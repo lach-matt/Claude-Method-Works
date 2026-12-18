@@ -1,0 +1,8 @@
+[
+ {
+  "id": "RR24-n1",
+  "file": "37-s18-augmented.md",
+  "old": "kernel range at most 4d′(1 + ν_1)ν_1⟨x⟩ ≤ ν_0⟨x⟩",
+  "new": "kernel range below ((1 + ν_1)^(4d′) − 1)⟨x⟩ ≤ ν_0⟨x⟩"
+ }
+]

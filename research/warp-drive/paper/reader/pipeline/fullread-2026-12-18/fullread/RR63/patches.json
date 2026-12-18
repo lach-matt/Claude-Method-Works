@@ -1,0 +1,26 @@
+[
+ {
+  "id": "RR63-n1",
+  "file": "96-tables.md",
+  "old": "n⁺ − n⁻ ≤ 2; for each integer n with n⁻ < n ≤ n⁺, dividing the ends of the interval for θ_n = y − n𝔡₁ by the bounds for\nε₀ gives the same integer part p_n − 1; and of the numbers of [[lem:is-reduction]], bounded by the bounds of\n[[lem:is-offsets]] (b), the least is the one at (p, q), it is at least m, and the others exceed m.",
+  "new": "n⁺ − n⁻ ≤ 2; for each integer n with n⁻ < n ≤ n⁺, dividing the ends of the interval for θ_n = y − n𝔡₁ by the bounds for\nε₀ := 𝔡₀ − 4𝔡₁ of [[lem:is-offsets]] (b) (not the ε₀ = 625/64 of [[sec:tab-a]]) gives the same integer part p_n − 1;\nand of the numbers of [[lem:is-reduction]], bounded by the bounds of [[lem:is-offsets]] (b), the least is the one at\n(p, q), it is at least m, and the others exceed m."
+ },
+ {
+  "id": "RR63-n2",
+  "file": "96-tables.md",
+  "old": "*Used in* [[lem:s14-sextic-split]]: these are the coefficients of U + hR₁ + h²R₂ + h³R₃ below at x = hκ, ε₀ = 625/64.",
+  "new": "*Used in* [[lem:s14-sextic-split]], where these are the coefficients of 64·10¹⁸(U + hR₁ + h²R₂ + h³R₃) below at\nx = hκ, ε₀ = 625/64, and in [[sec:s14-exc-shifted]], [[sec:s14-exc-point]], [[cor:t49-right]], [[sec:is-z]],\n[[lem:is-z3]] and [[lem:is-gap-z]]."
+ },
+ {
+  "id": "RR63-n3a",
+  "file": "96-tables.md",
+  "old": "*Used in* [[lem:s14-sextic-split]], [[lem:s14-sextic-count]], [[lem:s14-sextic-small]] and [[lem:s14-sextic-large]].",
+  "new": "*Used in* [[lem:s14-sextic-split]], [[lem:s14-sextic-count]], [[lem:s14-sextic-small]], [[lem:s14-sextic-large]],\n[[prop:t49-six]] and [[lem:tr-split]]."
+ },
+ {
+  "id": "RR63-n3b",
+  "file": "96-tables.md",
+  "old": "*Used in* [[lem:s14-sextic-large]] and [[lem:s14-crossings]].",
+  "new": "*Used in* [[lem:s14-sextic-large]], [[lem:s14-crossings]], [[cor:t49-right]] and [[lem:is-z3]]."
+ }
+]

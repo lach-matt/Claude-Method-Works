@@ -1,0 +1,22 @@
+Christoffels done 0.7s
+D done 0.7s
+Ric^H done 2.6s
+R^(-1) = 0 checked 2.6s
+<R^(0)> checked 2.7s
+<R^(1)>_vv = 0   (difference from stated: 0)
+<R^(1)>_vr = 0   (difference from stated: 0)
+<R^(1)>_vt = -A**2*E(v)**2*H(t)**2*sin(2*t)/(6*r**3)   (difference from stated: 5*A**2*E(v)**2*H(t)**2*sin(2*t)/(18*r**3))
+<R^(1)>_vx1 = 0   (difference from stated: 0)
+<R^(1)>_vx2 = 0   (difference from stated: 0)
+<R^(1)>_rr = 0   (difference from stated: 0)
+<R^(1)>_rt = 0   (difference from stated: 0)
+<R^(1)>_rx1 = 0   (difference from stated: 0)
+<R^(1)>_rx2 = 0   (difference from stated: 0)
+<R^(1)>_tt = 0   (difference from stated: 0)
+<R^(1)>_tx1 = 0   (difference from stated: 0)
+<R^(1)>_tx2 = 0   (difference from stated: 0)
+<R^(1)>_x1x1 = 0   (difference from stated: 0)
+<R^(1)>_x1x2 = 0   (difference from stated: 0)
+<R^(1)>_x2x2 = 0   (difference from stated: 0)
+total 3.5s
+FAIL

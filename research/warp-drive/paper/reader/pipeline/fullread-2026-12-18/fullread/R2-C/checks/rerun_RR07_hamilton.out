@@ -1,0 +1,17 @@
+OK   3b H_p applied to ts 
+OK   3b H_p applied to r 
+OK   3b H_p applied to w 
+OK   3b H_p applied to s3 
+OK   3b H_p applied to x3 
+OK   3b H_p applied to e3 
+OK   eb H_p applied to rho 
+OK   eb H_p applied to x 
+OK   eb H_p applied to w 
+OK   eb H_p applied to se 
+OK   eb H_p applied to xe 
+OK   eb H_p applied to ee 
+ALL OK
+
+real	0m0.394s
+user	0m0.359s
+sys	0m0.020s

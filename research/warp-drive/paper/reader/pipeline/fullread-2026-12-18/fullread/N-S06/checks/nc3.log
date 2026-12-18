@@ -1,0 +1,5 @@
+RULE	2	START	- a wrapped line starting with a dash,
+RULE	3	START	3. a wrapped line starting with a number and a full stop,
+RULE	4	CODE	and a line naming lint.py in the text.
+RULE	5	LONG 121	xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+# rule hits: 4

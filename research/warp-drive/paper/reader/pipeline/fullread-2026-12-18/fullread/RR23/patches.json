@@ -1,0 +1,38 @@
+[
+ {
+  "id": "RR23-n1",
+  "file": "research/warp-drive/paper/reader/chapters/36-s17-null-infinity.md",
+  "old": "so Φ, and with it ℳR, is meromorphic on\n{Re λ < b + 1}, which contains {Re λ ≤ w(α)} for D small. Shift the contour instead to {Re λ = w(α)}, which depends on",
+  "new": "so Φ, and with it ℳR, is meromorphic on\n{Re λ < w(α)}, as G is holomorphic there and w(α) < b + 1 for D small, and ℳ(r̂^(2−α)a′) has the bounds of\n(M1) up to {Re λ = w(α)}. Shift the contour instead to {Re λ = w(α)}, which depends on"
+ },
+ {
+  "id": "RR23-n2",
+  "file": "research/warp-drive/paper/reader/chapters/36-s17-null-infinity.md",
+  "old": "normalisation. At n = 3 they are independent of r, and they are twice the entries printed there, A(7, 1) = 2∂₁h_(ab),",
+  "new": "normalisation. At n = 3 they are independent of r, and they are twice the entries printed there, the B entries\ntimes ρ₀ (the operator L of [Hin23a] is ρ₀⁻¹ · 2r²P′r⁻¹ at n = 3, with A acting through ρ₀⁻¹∂₁), A(7, 1) = 2∂₁h_(ab),"
+ },
+ {
+  "id": "RR23-n3",
+  "file": "research/warp-drive/paper/reader/chapters/36-s17-null-infinity.md",
+  "old": "r* = r + 2m log(r − 2m) of [Hin23a, (1.1)].",
+  "new": "r* = r + 2m log(r − 2m) of [Hin23a, (3.4)]."
+ },
+ {
+  "id": "RR23-n4",
+  "file": "research/warp-drive/paper/reader/chapters/36-s17-null-infinity.md",
+  "old": "Definition 2.2, (2.4)–(2.5)] are, with c_C = c_Υ = r⁻¹dt near infinity,",
+  "new": "Definition 2.2, (2.4)–(2.5)] are, with c_C = c_Υ = r⁻¹dt near infinity and γ_C, γ_Υ real parameters as there\n(where γ_Υ < 0: in this section they are those of [Hin23a], not those of [[sec:iii-f-1]] and [[eq:iii-c-1-1]]),"
+ },
+ {
+  "id": "RR23-n5",
+  "file": "research/warp-drive/paper/reader/chapters/36-s17-null-infinity.md",
+  "old": "[Hin23a, Proposition 3.17] is L := 2ρ_Iρ^(−(2+k))P′ρ^k,",
+  "new": "[Hin23a, Definition 3.27] is L := 2ρ_Iρ^(−(2+k))P′ρ^k,"
+ },
+ {
+  "id": "RR23-n6",
+  "file": "research/warp-drive/paper/reader/chapters/36-s17-null-infinity.md",
+  "old": "[Hin23a, (3.30)] but for its γ_Υ term, which is linear in g − η and so has no part bilinear in the perturbation. For g",
+  "new": "[Hin23a, Definition 3.27] but for its γ_Υ term, which is linear in g − η and so has no part bilinear in the\nperturbation. For g"
+ }
+]

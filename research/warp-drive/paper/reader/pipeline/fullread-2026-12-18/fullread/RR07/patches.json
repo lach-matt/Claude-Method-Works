@@ -1,0 +1,26 @@
+[
+ {
+  "id": "RR07-M1a",
+  "file": "23-s04-compactified.md",
+  "old": "smooth hypersurface in M. Then Ω has property (D) for every variable order 𝗌.",
+  "new": "smooth hypersurface in M, Ω lying locally on one side of it. Then Ω has property (D) for every variable\norder 𝗌."
+ },
+ {
+  "id": "RR07-M1b",
+  "file": "23-s04-compactified.md",
+  "old": "with a compact smooth boundary, [[lem:ii-a-7-d]])",
+  "new": "on one side of a compact smooth boundary, [[lem:ii-a-7-d]])"
+ },
+ {
+  "id": "RR07-n1",
+  "file": "23-s04-compactified.md",
+  "old": "in the coordinates (t_*, r), which equals (1 − ρ_K)t∂_t.",
+  "new": "in the coordinates (t_*, r), which equals\n(1 − ρ_K)t∂_t near K⁺ and (1 + ρ_K)t∂_t near K⁻."
+ },
+ {
+  "id": "RR07-n2",
+  "file": "23-s04-compactified.md",
+  "old": "(ρ_tf ∼ ς there, and ρ_zf/ρ_tf is the ztf weight)",
+  "new": "(ρ_tf ρ_zf ∼ ς, and ρ_zf is the ztf weight)"
+ }
+]

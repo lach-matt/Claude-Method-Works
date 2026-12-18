@@ -1,0 +1,14 @@
+[
+ {
+  "id": "RR48-x1",
+  "file": "83-localised-data.md",
+  "old": "so these pieces are spacelike, with 𝒰 to their past, for g_e and for every\nLorentzian metric close enough to g_e in C⁰. Every metric of the form [[eq:loc-double-null]] has g^(uu) = g^(vv) = 0 and",
+  "new": "so these pieces are spacelike, with 𝒰 to the future of Σ_init ∩ 𝒰 and to\nthe past of the other pieces, for g_e and for every Lorentzian metric close enough to g_e in C⁰. Every metric of\nthe form [[eq:loc-double-null]] has g^(uu) = g^(vv) = 0 and"
+ },
+ {
+  "id": "RR48-x2",
+  "file": "83-localised-data.md",
+  "old": "so these pieces are also spacelike,\nwith 𝒰 to their past, for every Lorentzian metric close enough in C⁰ to Ĝ below, which case (II) uses. On 𝒰, 2C_* e^(τ/2)",
+  "new": "so these pieces are also spacelike,\nwith 𝒰 on the same sides, for every Lorentzian metric close enough in C⁰ to Ĝ below, which case (II) uses.\nOn 𝒰, 2C_* e^(τ/2)"
+ }
+]

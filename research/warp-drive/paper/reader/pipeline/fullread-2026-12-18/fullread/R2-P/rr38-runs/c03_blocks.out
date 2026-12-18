@@ -1,0 +1,41 @@
+OK   det N^y_0 changes sign on (1.00007474375, 1.00007474385): 52.768975, -22.230503
+   root at l=0: 1.00007474382036  degree 8
+   roots with Re in (1, root]: [1.00007474382035912314550924771]
+   roots within 1e-6 of 1: []
+OK   det N^y_2 changes sign on (1.00000293235, 1.00000293245): 4293.7726, -957915.66
+   root at l=2: 1.00000293235045  degree 14
+   roots with Re in (1, root]: [1.00000293235044624072554691285]
+   roots within 1e-6 of 1: []
+OK   det N^y_4 changes sign on (1.00001692235, 1.00001692245): 44123661.0, -1.549477e+8
+   root at l=4: 1.00001692237216  degree 14
+   roots with Re in (1, root]: [1.00001692237216474153064930498]
+   roots within 1e-6 of 1: []
+OK   l.1787-1790 C: sums 1.40715e-10, -5.92805e-11 (printed 1.4071e-10..., -5.9280e-11...)
+OK      tail bound C
+OK      sums dominate the tail C
+OK   l.1787-1790 P2: sums 1.6963e-16, -3.78434e-14 (printed 1.6962e-16..., -3.7843e-14...)
+OK      tail bound P2
+OK      sums dominate the tail P2
+OK   l.1787-1790 P4: sums 1.79295e-14, -6.29626e-14 (printed 1.7929e-14..., -6.2962e-14...)
+OK      tail bound P4
+OK      sums dominate the tail P4
+OK   l.2025-2045 l=0, beta=1: |Nw|=6.9900879e+8 (<6.99009e8), |w|=1.5734963e+14 (>1.57349e14), quotient=3.1412458e-6 (<3.14128e-6)
+OK      printed norms give 3.1412672e-6 < 3.14128e-6; factor 1.4142136 > 1.41421
+OK   l.2025-2045 l=2, beta=1: |Nw|=2.2060788e+9 (<2.20608e9), |w|=2.6646855e+15 (>2.66468e15), quotient=2.6180327e-7 (<2.61805e-7)
+OK      printed norms give 2.6180458e-7 < 2.61805e-7; factor 3.1622777 > 3.16227
+OK   l.2025-2045 l=4, beta=1: |Nw|=1.5597609e+10 (<1.55977e10), |w|=2.0454103e+15 (>2.04541e15), quotient=1.4955155e-6 (<1.49554e-6)
+OK      printed norms give 1.4955272e-6 < 1.49554e-6; factor 5.0990195 > 5.09901
+OK   l.2025-2045 l=0, beta=1/2: |Nw|=3.8008923e+8 (<3.80090e8), |w|=1.6665965e+10 (>1.66659e10), quotient=0.020398588 (<0.0203988)
+OK      printed norms give 0.020398781 < 0.0203988; factor 1.118034 > 1.11803
+OK   l.2025-2045 l=2, beta=1/2: |Nw|=9.7127475e+8 (<9.71275e8), |w|=2.1525492e+10 (>2.15254e10), quotient=0.014836045 (<0.0148362)
+OK      printed norms give 0.014836119 < 0.0148362; factor 3.0413813 > 3.04138
+OK   l.2025-2045 l=4, beta=1/2: |Nw|=1.0515971e+9 (<1.05160e9), |w|=1.7361649e+10 (>1.73616e10), quotient=0.012053904 (<0.0120540)
+OK      printed norms give 0.01205399 < 0.0120540; factor 5.0249378 > 5.02493
+OK   l.2047 1/2.6181e-7 = 3819563.805813376112447958443145792750468
+OK   l.1927 scalar model value at l=0
+OK   l.1927 scalar model value at l=1
+OK   l.1927 scalar model value at l=2
+OK   l.1927 scalar model value at l=5
+OK   l.1927 scalar model value at l=100
+OK   l.2066/2104 M_33(1/2) = -19992
+done

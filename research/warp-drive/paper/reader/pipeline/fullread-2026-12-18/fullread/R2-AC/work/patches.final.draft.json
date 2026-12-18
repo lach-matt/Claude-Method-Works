@@ -1,0 +1,14 @@
+[
+ {
+  "id": "RR51-m1",
+  "file": "83-localised-data.md",
+  "old": "every mode is gauge, that is when δ is gauge. ∎",
+  "new": "every mode is gauge, that is when δ is gauge: on each sphere R = const the h_(R·) part and the (D̂D̂ − (1/3)γ̂Δ̂)\nparts of h|_(S³) and k|_(S³) have potentials ([[lem:loc-harmonics]] (a)), smooth by the bounds of [[lem:gd-1-2]] (d)\nwith ∂_R and the rotations applied, zero on every sphere on which δ is zero, and with harmonic components, up to\npowers of R, the b, e and z of the modes. So the fields X and ψ_g n of [[lem:loc-scalar-reduction]] (a), summed over\nthe modes, are smooth; minus their sum, added to the generator of (d), generates δ, vanishes beyond supp δ and is a\nconstant multiple of N_s n = ξ on its inner side. ∎"
+ },
+ {
+  "id": "RR51-r2-1",
+  "file": "83-localised-data.md",
+  "old": "in the stated interval by [[thm:bg-margins]] (a). ∎",
+  "new": "in the stated interval by [[thm:bg-margins]] (a). Elsewhere on Σ_τ0, f > 0: on the rest of region III, as R > 1.861 >\n√μ3; at the points with R_u2 < R < R_*, which lie in the packet (proof of [[prop:bg-slice]]), by [[prop:bg-rays]]; and\nfor R ≥ R_*, in region I, as μ ≤ 3.6059 < R_*² ([[lem:margins-region-one]] (a), (c)). ∎"
+ }
+]

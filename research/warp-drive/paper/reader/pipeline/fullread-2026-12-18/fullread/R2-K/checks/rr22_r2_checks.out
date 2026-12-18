@@ -1,0 +1,16 @@
+OK  m1: on Sigma_- at v = -2 + eps: t = 1/eps + L^2/2 + O(eps), xi~ = -2 - L^2 eps + O(eps^2), so f_1(xi~) = 1, t unbounded
+OK  m1: incoming ray in Sigma with xi~ = -2; in Sigma_+ over v < -2, in Sigma_- over (-2, 0): C reaches every v < 0
+OK  m1: on Sigma_+ a <= 0 <= b; over v < -2 this gives xi~ in [-2, 0], so the proof's "a <= 0, so xi~ >= 0" needs v >= -2
+OK  m1: on Sigma at v = -3/2, L = 1: H_p xi~ = 2(v+1)|eta|^2 = -1 < 0 (the monotonicity claim of the proof needs v > -1)
+OK  m1 repair: on Sigma_- over [-1/2, 0], t <= (1 + L^2)/(2w) <= 1 + L^2: bounded for L <= 2 L_0
+OK  m1 repair: over (0, 1], |eta|^2 = t^2 - (1 - t - c)^2 = (1 - c)(2t - 1 + c), as the proof writes
+OK  m1 repair: on Sigma over v >= -1/2, H_p xi~ = 2(v+1)|eta|^2 >= |eta|^2 (eta != 0 on C', where xi~ in [-2+d', -d'])
+OK  m1 (sampled, orientation): sup |xi| on Sigma cap {xi~ <= -d'} cap {L <= 2} is 39.328 over [-1/2, 4) (proof bound 60.5), 1e+06 over (-2, -1/2)
+OK  n1: sup of 2v(v+2) over (-2, v_0] is 0 (not a negative constant); on [v_1, v_0], v_1 > -2, it is negative
+OK  n3: t_*^(k-i) rho^(mu-i) has dilation degree k - mu; read with "degree mu - i" for rho^(mu-i) it would be k + mu - 2i
+OK  n4: lower branch of Sigma_- at v -> 0+ is t -> (1 + L^2)/2, at distance L^2/2 from 1/(v + 2): not near it for L > 0
+done
+
+real	0m3.924s
+user	0m1.902s
+sys	0m0.092s

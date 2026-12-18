@@ -1,0 +1,128 @@
+[
+ {
+  "id": "RR49-m1",
+  "file": "chapters/83-localised-data.md",
+  "old": "Let ζ_A be a smooth G-invariant function on N, supported in the crossing sets and equal to 1 near supp ξ_A ∩ N. The\nfields' derivatives a_j, b_k of [[lem:loc-axis-jets]] (b), now with the further families, and ζ_A times those of u_A −\nů_A and q_A, are smooth on the edges, and at S_c they agree in the sense of (i) of [[def:loc-cone-data]] by (F-c); the",
+  "new": "Let ζ_A be a smooth G-invariant function on N, supported in the crossing sets and equal to 1 near supp ξ_A ∩ N, and\nconstant along the generators of N near S_c, as we may. The fields' derivatives a_j, b_k of [[lem:loc-axis-jets]] (b),\nnow with the further families, and ζ_A times those of u_A − ů_A and q_A, are smooth on the edges, and at S_c they\nsatisfy (i) of [[lem:loc-cone-jets]] by (F-c), ζ_A being constant along the generators there; the"
+ },
+ {
+  "id": "RR49-m2",
+  "file": "chapters/83-localised-data.md",
+  "old": "v = V_A(c, ω) of smooth G-invariant functions. Fix v_A > 0 such that supp ξ_A ∩ N_o ∩ {ρ_i ≤ δ} lies in {v ≥ 2v_A}\n([[lem:loc-t5-tubes]] and the choice of ξ_A). Then g_A := T_o(v) − T_o(V_A(U_A(v, ω), ω_i)), ω_i a point of S³ in axis\ni, on which nothing depends by invariance, is a smooth G-invariant function on N_o ∩ {v ≥ v_A} near the axis-i",
+  "new": "v = V_A(c, ω) of smooth G-invariant functions. Fix r_A ∈ (0, δ] and v_A > 0 such that supp ξ_A ∩ N_o ∩ {ρ_i ≤ r_A} lies\nin {v ≥ 2v_A}, as we may, supp ξ_A ∩ N being compact and disjoint from 𝒲, a neighbourhood of the corner circle S_c ∩\naxis i ([[lem:loc-t5-tubes]] and the choice of ξ_A). Then g_A := T_o(v) − T_o(V_A(U_A(v, ω), ω_i)), ω_i a point of S³ in\naxis i, on which nothing depends by invariance, is a smooth G-invariant function on N_o ∩ {v ≥ v_A} near the axis-i"
+ },
+ {
+  "id": "RR49-m2",
+  "file": "chapters/83-localised-data.md",
+  "old": "be a smooth function of (u, v) with values in [0, 1], equal to 1 on a neighbourhood of the points (u, v) of supp ξ_A ∩\n{ρ_i ≤ δ} with u ≤ 2u_A, and to 0 for v ≤ v_A and for u ≥ 3u_A, where u_A > 0 is fixed so small that this is possible.",
+  "new": "be a smooth function of (u, v) with values in [0, 1], equal to 1 on a neighbourhood of the points (u, v) of supp ξ_A ∩\n{ρ_i ≤ r_A} with u ≤ 2u_A, and to 0 for v ≤ v_A and for u ≥ 3u_A, where u_A > 0 is fixed so small that this is possible."
+ },
+ {
+  "id": "RR49-m2",
+  "file": "chapters/83-localised-data.md",
+  "old": "ε. There are δ_* ∈ (0, δ/2] and ε_1 > 0 such that:",
+  "new": "ε. There are δ_* ∈ (0, δ/2] with δ_* ≤ r_A for every A, and ε_1 > 0 such that:"
+ },
+ {
+  "id": "RR49-m2",
+  "file": "chapters/83-localised-data.md",
+  "old": "distance more than 2C_L δ_♮² from N in (u, v), which is possible as ψ_A^(i) = 1 near the points of supp ξ_A ∩ {ρ_i ≤ δ}\nwith u ≤ 2u_A (or v ≤ 2v_A) and supp ξ_A does not meet 𝒲; (iii) δ_♮ e^(L(s*−τ_c)) ≤ δ_2, with L − 1 a Lipschitz constant",
+  "new": "distance more than 2C_L δ_♮² from N in (u, v), which is possible as ψ_A^(i) = 1 near the points of supp ξ_A ∩ {ρ_i ≤\nr_A} with u ≤ 2u_A (or v ≤ 2v_A) and supp ξ_A does not meet 𝒲; (iii) δ_♮ e^(L(s*−τ_c)) ≤ δ_2, with L − 1 a Lipschitz\nconstant"
+ },
+ {
+  "id": "RR49-m3",
+  "file": "chapters/83-localised-data.md",
+  "old": "(b) R := 𝔄_χ(Ů) − F̃ is smooth, supported in supp χ, zero on {τ0 ≤ τ_0′}, and ‖R‖_(H^k(J)) ≤ C ε for every interval J of",
+  "new": "(b) R := 𝔄_χ(Ů) − F̃ is smooth, supported in supp χ, zero on {τ ≤ τ_0′}, and ‖R‖_(H^k(J)) ≤ C ε for every interval J of"
+ },
+ {
+  "id": "RR49-m3",
+  "file": "chapters/83-localised-data.md",
+  "old": "(b) R = (𝔄_χ(Ů) − 𝔄_χ(Û)) + θ 1_F 𝔄_χ(Û). On {τ0 ≤ τ_0′}, Û = Ů, the arcs used there lying in {τ ≤ τ(x)} ⊂ {τ0 ≤ τ_0′},\nand θ 1_F = 0; so R = 0 there. The local part of the first term is bounded in C^k by C ‖Û − Ů‖_(C^(k+1)) ≤ C ε; its",
+  "new": "(b) R = (𝔄_χ(Ů) − 𝔄_χ(Û)) + θ 1_F 𝔄_χ(Û). On {τ ≤ τ_0′}, which lies in {τ0 ≤ τ_0′} as τ ≥ τ0, Û = Ů, the arcs used there\nlying in {τ ≤ τ(x)} ⊂ {τ ≤ τ_0′}, and θ 1_F = 0; so R = 0 there. The local part of the first term is bounded in C^k by C\n‖Û − Ů‖_(C^(k+1)) ≤ C ε; its"
+ },
+ {
+  "id": "RR49-m3",
+  "file": "chapters/83-localised-data.md",
+  "old": "τ_init} ⊂ {τ0 ≤ τ_0′}. [[thm:class-kato-memory]] (b) and (d), with (M0)–(M2) and (M1′) on 𝒞 by [[lem:loc-t5-forcing]]",
+  "new": "τ_init} ⊂ {τ ≤ τ_0′}. [[thm:class-kato-memory]] (b) and (d), with (M0)–(M2) and (M1′) on 𝒞 by [[lem:loc-t5-forcing]]"
+ },
+ {
+  "id": "RR49-m4",
+  "file": "chapters/83-localised-data.md",
+  "old": "ℓ″ > 0, of size at most Λ″ in C^m and κ″-nondegenerate, ℓ″, Λ″, κ″ depending only on k, K_1 and κ, equal to the induced\ndata on the given edges. [[prop:civp-axes-corner]] gives a class solution in double-null form on [a_R − η, a_R − η + σ″]\n× [b_R − η, b_R − η + σ″] × S³ that induces them; its restriction to the relatively open part [a_R − η,",
+  "new": "ℓ″ > 0, of size at most Λ″ in C^m and κ″-nondegenerate, ℓ″, Λ″, κ″ depending only on k, K_1 and κ, equal to the induced\ndata on the given edges after the change of angle. [[prop:civp-axes-corner]] gives a class solution in double-null form\non [a_R − η, a_R − η + σ″] × [b_R − η, b_R − η + σ″] × S³ that induces them, and, undoing the change of angle, which\ndoes not depend on v, one that induces the data of the maximal development on the given edges; its restriction to the\nrelatively open part [a_R − η,"
+ },
+ {
+  "id": "RR49-n1",
+  "file": "chapters/83-localised-data.md",
+  "old": "*Proof.* (a) On N_o, du_A(∂_v) = ∂_vU_A and du_A(X) = X(U_A) for X tangent to the spheres, while du(∂_v) = dv(∂_v) =\ndu(X) = dv(X) = 0; so Ric(g)(∂_v, ∂_v) − q_in is −(3/Y)(…) of [[eq:loc-axis-cone]] and equals Σ_A q_A (∂_vU_A)² when E",
+  "new": "*Proof.* (a) On N_o, du_A(∂_v) = ∂_vU_A and du_A(X) = X(U_A) for X tangent to the spheres, while dv(∂_v) = 1 and\ndu(∂_v) = du(X) = dv(X) = 0; so Ric(g)(∂_v, ∂_v) − q_in is −(3/Y)(…) of [[eq:loc-axis-cone]] and equals Σ_A q_A\n(∂_vU_A)² when E"
+ },
+ {
+  "id": "RR49-n2",
+  "file": "chapters/83-localised-data.md",
+  "old": "P_A^u = g^(uv) ∂_vU_A ≠ 0; ∂_u^(j−1) of it holds ∂_u^j q_A with this coefficient, ∂_u^i q_A for i < j, ∂_u^i u_A for i ≤\nj and ∂_u^i of the fields for i ≤ j, as □_g holds no ∂_u² (g^(uu) = 0) and holds the first u-derivatives of the metric\nin the coefficient of ∂_vu_A; so ∂_u^j q_A is determined after the fields' derivatives of order j. In the equations of",
+  "new": "P_A^u = −g^(uv) ∂_vU_A ≠ 0; ∂_u^(j−1) of it holds ∂_u^j q_A with this coefficient, ∂_u^i q_A for i < j, ∂_u^i u_A for i\n≤ j and ∂_u^i of the fields for i ≤ j, as □_g holds no ∂_u² (g^(uu) = 0) and holds the first u-derivatives of the metric\nin the coefficient of ∂_vu_A; so ∂_u^j q_A is determined after the fields' derivatives of order j. In the equations of"
+ },
+ {
+  "id": "RR49-n3",
+  "file": "chapters/83-localised-data.md",
+  "old": "where ζ_A = 1, û_A is null for Ĝ to infinite order and ∇²û_A(P̂_A, ·) = ½ d(Ĝ⁻¹(dû_A, dû_A)) vanishes, so TS, spacelike,\northogonal to the null P̂_A and not containing it, is a screen, and as in the proof of [[lem:loc-axis-leaf]] (iii),",
+  "new": "where ζ_A = 1, û_A is null for Ĝ to infinite order and ∇²û_A(P̂_A, ·) = −½ d(Ĝ⁻¹(dû_A, dû_A)) vanishes, so TS,\nspacelike, orthogonal to the null P̂_A and not containing it, is a screen, and as in the proof of [[lem:loc-axis-leaf]]\n(iii),"
+ },
+ {
+  "id": "RR49-n3",
+  "file": "chapters/83-localised-data.md",
+  "old": "∇²û_A(P̂_A, ·) = ½ d(Ĝ⁻¹(dû_A, dû_A)), the difference Θ̂_A − θ_A = □_Ĝ(−û_A) − θ_A is a smooth function of (Ĝ, ∂Ĝ, dû_A,\n∇²û_A) vanishing where Ĝ⁻¹(dû_A, dû_A) and its differential vanish, hence O(d^N) for every N near N ∩ {ζ_A = 1}. The\nlevel set through x lies within C d(x) of S, hence of N, and so does its arc; [[lem:class-leaf-states]] (b) with U := W",
+  "new": "∇²û_A(P̂_A, ·) = −½ d(Ĝ⁻¹(dû_A, dû_A)), the difference Θ̂_A − θ_A = □_Ĝ(−û_A) − θ_A is a smooth function of (Ĝ, ∂Ĝ,\ndû_A, ∇²û_A) vanishing where Ĝ⁻¹(dû_A, dû_A) and its differential vanish, hence O(d^N) for every N near N ∩ {ζ_A = 1}.\nThe level set through x lies within C d(x) of S, hence of N, and so does its arc; [[lem:class-leaf-states]] (b) with U\n:= W"
+ },
+ {
+  "id": "RR49-n4",
+  "file": "chapters/83-localised-data.md",
+  "old": "θ_S = −tr_(TS) ∇²(−û_A) = □_Ĝ(−û_A) = Θ̂_A. By [[lem:loc-axis-leaf]] (ii), S ∩ M3 is Û's A-leaf over the disc on which",
+  "new": "θ_S = −tr_(TS) ∇²û_A = □_Ĝ(−û_A) = Θ̂_A. By [[lem:loc-axis-leaf]] (ii), S ∩ M3 is Û's A-leaf over the disc on which"
+ },
+ {
+  "id": "RR49-n5",
+  "file": "chapters/83-localised-data.md",
+  "old": "spacelike with 𝒰^♭ to their past as in (2) of [[sec:loc-axis-reduced]], and F ∩ 𝒰^♭ = 𝒯 := F ∩ {τ ≤ s*} ⊂ 𝔗(s*), which\ncontains Q1 by [[lem:loc-t5-times]] (d), as τ ≥ τ0 ≥ τ_c > τ_init on F. We take ξ_A supported at positive distance from",
+  "new": "spacelike, with 𝒰^♭ to the future of the first and to the past of the others, as in (2) of [[sec:loc-axis-reduced]], and\nF ∩ 𝒰^♭ = 𝒯 := F ∩ {τ ≤ s*} ⊂ 𝔗(s*), which contains Q1 by [[lem:loc-t5-times]] (d), as τ ≥ τ0 ≥ τ_c > τ_init on F. We\ntake ξ_A supported at positive distance from"
+ },
+ {
+  "id": "RR49-n6",
+  "file": "chapters/83-localised-data.md",
+  "old": "∂_uU_A = 0; so the coefficient vanishes, and ∂_u^(j−1) of the equation does not contain ∂_u^(j−1)∂_vu_A with a nonzero\nfactor.",
+  "new": "∂_uU_A = 0; so the coefficient vanishes, and ∂_v^(j−1) of the equation does not contain ∂_v^j u_A with a nonzero factor."
+ },
+ {
+  "id": "RR49-n7",
+  "file": "chapters/83-localised-data.md",
+  "old": "order m + 3, to the free functions on N_η, with L = L(η) < ∞ a bound for their derivatives ∇̊^i ∂_u^(m+4), i ≤ m + 3, on\n[0, w] × S³ and a = a(η) ≤ min(w, 1/2, 1/(1 + L)) so small that γ ≥ (κ_0/2) γ̊ on [0, a]: the free functions on [0, a]",
+  "new": "order m + 3, to the free functions on N_η, with L = L(η) < ∞ a bound for the derivatives ∇̊^i ∂_u^(m+4), i ≤ m + 3, of\nall the functions of N_η on [0, w] × S³ and a = a(η) ≤ min(w, 1/2, 1/(1 + L)) so small that γ ≥ (κ_0/2) γ̊ on [0, a]:\nthe free functions on [0, a]"
+ },
+ {
+  "id": "RR49-r2-1",
+  "file": "chapters/83-localised-data.md",
+  "old": "supremum over supp ψ_A^(i) ∩ 𝒰_3 ∩ {ρ_i ≤ δ}, Ĝ̊_A^(i) the function",
+  "new": "supremum over supp ψ_A^(i) ∩ 𝒰_3 ∩ {ρ_i ≤ r_A}, Ĝ̊_A^(i) the function"
+ },
+ {
+  "id": "RR49-r2-2",
+  "file": "chapters/83-localised-data.md",
+  "old": "to 1 near 0 and to 0 beyond a length ℓ_A ≤ δ_1 so small that (F-a) and (F-b) hold for the extended data with the\nextended supports; their sizes are then at most Cε in C^(m_0).",
+  "new": "to 1 near 0 and to 0 beyond a length ℓ_A ≤ δ_1 so small that (F-a) and (F-b) hold for the extended data with the\nextended supports, which lie in the interior of 𝒦_A′ and are again denoted 𝒦_A; their sizes are then at most Cε\nin C^(m_0)."
+ },
+ {
+  "id": "RR49-r2-2",
+  "file": "chapters/83-localised-data.md",
+  "old": "vanish; the crossing sets are open and contain the compact set 𝒦_A ∩ {v = v_1}, so for ℓ_A small the extended support\nlies in them and away from S_c. (b) In the double-null form [[eq:loc-double-null]], g^(uu) = g^(ua) = g^(vv) = 0, so on",
+  "new": "vanish; the crossing sets are open and contain the compact set 𝒦_A ∩ {v = v_1}, so for ℓ_A small the extended support\nlies in them, away from S_c and, lying within ℓ_A of 𝒦_A, in the interior of 𝒦_A′. (b) In the double-null form\n[[eq:loc-double-null]], g^(uu) = g^(ua) = g^(vv) = 0, so on"
+ },
+ {
+  "id": "RR49-r2-4",
+  "file": "chapters/83-localised-data.md",
+  "old": "u = a_R − η or v = b_R − η lying in D_max, and it carries a class solution in double-null form that induces the data, so\nit lies in D_max; and it contains (a_R, b_R). D_max is relatively open, so it contains a relative neighbourhood of the",
+  "new": "u = a_R − η or v = b_R − η lying in D_max, and it carries a class solution in double-null form that induces the data,\nthe densities of the corner solution being nonnegative on 𝒬, whose edges lie in D_max, as in Step 5 of the proof of\n[[prop:civp-axes-faces]]; so it lies in D_max; and it contains (a_R, b_R). D_max is relatively open, so it contains a\nrelative neighbourhood of the"
+ }
+]

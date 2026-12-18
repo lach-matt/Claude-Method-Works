@@ -1,0 +1,32 @@
+[
+ {
+  "id": "RR25-m1",
+  "file": "chapters/38-s19-forward-cone.md",
+  "old": "holds for every b ∈ B_* in place of b₀",
+  "new": "holds for every b ∈ B̄_* in place of b₀"
+ },
+ {
+  "id": "RR25-m1",
+  "file": "chapters/38-s19-forward-cone.md",
+  "old": "with b_j, b ∈ B_*, S_j",
+  "new": "with b_j, b ∈ B̄_*, S_j"
+ },
+ {
+  "id": "RR25-n1",
+  "file": "chapters/38-s19-forward-cone.md",
+  "old": "δ_Γ(−ε) ≤ (γ_+ + ε)/(γ_+ − γ_−) ≤",
+  "new": "δ_Γ(−ε) ≤ max(γ_+ + ε, 0)/(γ_+ − γ_−) ≤"
+ },
+ {
+  "id": "RR25-n2",
+  "file": "chapters/38-s19-forward-cone.md",
+  "old": "0 < ε′ < min(ε, 1 − β_K)",
+  "new": "0 < ε′ < min(ε, 1, 1 − β_K)"
+ },
+ {
+  "id": "RR25-n3",
+  "file": "chapters/38a-s25a-base-points.md",
+  "old": "  [[prop:ii-e-3-4]] hold at every b. The holomorphy of F(v), with at most a pole at 0, is [[sec:iii-h1-5]] at b\n  ((P4)). The continuity in (S, h) is that of (P1) at fixed b.",
+  "new": "  [[prop:ii-e-3-4]] hold at every b. The holomorphy of ℱ(∂_(t_*)u_sing), with at most a pole at 0, is\n  [[sec:iii-h1-5]] at b ((P4)). The continuity in (S, h) is that of (P1) at fixed b."
+ }
+]

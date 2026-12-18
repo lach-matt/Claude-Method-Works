@@ -1,0 +1,49 @@
+Lemma 5-4 (b): c_j and O(r^-5/2) remainder, nu=1: True
+Lemma 5-4 (b): c_j and O(r^-5/2) remainder, nu=2: True
+Lemma 5-4 (b): c_j and O(r^-5/2) remainder, nu=3: True
+Lemma 5-4 (b): c_j and O(r^-5/2) remainder, nu=5: True
+Lemma 5-4 (c): |f_1| e^(r sin th) -> 0, nu=1: True
+Lemma 5-4 (c): |f_2| r^(3/2) e^(-r sin th) -> (2/pi)^(1/2), nu=1: True
+Lemma 5-4 (c): |f_1| e^(r sin th) -> 0, nu=2: True
+Lemma 5-4 (c): |f_2| r^(3/2) e^(-r sin th) -> (2/pi)^(1/2), nu=2: True
+Lemma 5-4 (d): small-r size of f_j, nu=1: True
+Lemma 5-4 (d): small-r size of f_j, nu=1: True
+Lemma 5-4 (d): small-r size of f_j, nu=2: True
+Lemma 5-4 (d): small-r size of f_j, nu=2: True
+Lemma 5-4 (d): small-r size of f_j, nu=3: True
+Lemma 5-4 (d): small-r size of f_j, nu=3: True
+Remark sharp: z H_1^(1)(z) -> -2i/pi: True
+Remark sharp: sup_(0,2] r|H_1^(1)(r)| finite: True
+Lemma 5-4 (a): radial equation, l=0, theta=0.0: True
+Lemma 5-4 (a): radial equation, l=0, theta=0.0: True
+Lemma 5-4 (a): radial equation, l=0, theta=0.7: True
+Lemma 5-4 (a): radial equation, l=0, theta=0.7: True
+Lemma 5-4 (a): radial equation, l=0, theta=2.5: True
+Lemma 5-4 (a): radial equation, l=0, theta=2.5: True
+Lemma 5-4 (a): radial equation, l=1, theta=0.0: True
+Lemma 5-4 (a): radial equation, l=1, theta=0.0: True
+Lemma 5-4 (a): radial equation, l=1, theta=0.7: True
+Lemma 5-4 (a): radial equation, l=1, theta=0.7: True
+Lemma 5-4 (a): radial equation, l=1, theta=2.5: True
+Lemma 5-4 (a): radial equation, l=1, theta=2.5: True
+Lemma 5-4 (a): radial equation, l=3, theta=0.0: True
+Lemma 5-4 (a): radial equation, l=3, theta=0.0: True
+Lemma 5-4 (a): radial equation, l=3, theta=0.7: True
+Lemma 5-4 (a): radial equation, l=3, theta=0.7: True
+Lemma 5-4 (a): radial equation, l=3, theta=2.5: True
+Lemma 5-4 (a): radial equation, l=3, theta=2.5: True
+Lemma 5-4 (a): |e^(2iz)| -> 0 on ph z = 0.3 (so 'not tending to a constant' fails): True
+Lemma 5-4 (a): |e^(2iz)| -> 0 on ph z = 1.5 (so 'not tending to a constant' fails): True
+Cor 5-2: |e^(i theta_1) - 1| = 1/2: True
+Cor 5-2: theta_1 < pi/4 and theta_1/2 > 0: True
+   theta_1 = 0.505360510284  pi/4 = 0.785398163397
+Lemma 5-4 (b): max |ph| on disc |z - x| <= x/2 is pi/6: True
+(K1)(i) Peetre inequality on random samples: True
+(K1)(ii) <kappa eta>^s <= max(kappa,1/kappa)^|s| <eta>^s on random samples: True
+Lemma 6-2 (d1): floor(-log 2) = -1 (a piece with k < 0 is present): True
+Lemma 6-2 (d1): e^{2(c-eta)k} > e^{2ck} at k = -1: True
+ALL: True
+
+real	0m7.895s
+user	0m6.486s
+sys	0m0.018s

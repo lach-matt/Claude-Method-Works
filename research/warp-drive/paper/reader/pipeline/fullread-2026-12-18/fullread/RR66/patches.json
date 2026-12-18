@@ -1,0 +1,26 @@
+[
+ {
+  "id": "RR66-n1",
+  "file": "96-tables.md",
+  "old": "these are formed with the product rule for intervals written as midpoint and radius,",
+  "new": "these are rounded and are formed with the product rule for intervals written as midpoint and radius,"
+ },
+ {
+  "id": "RR66-n2a",
+  "file": "96-tables.md",
+  "old": "sums 2.51e−5 + 2.01e−4; κ_nn(𝔟) ≤ 2.26e−4",
+  "new": "sums 2.52e−5 + 2.01e−4; κ_nn(𝔟) ≤ 2.26e−4"
+ },
+ {
+  "id": "RR66-n2b",
+  "file": "96-tables.md",
+  "old": "sums 9.96e−6 + 3.39e−5; κ_nx(𝔟) ≤ 4.38e−5",
+  "new": "sums 9.96e−6 + 3.39e−5; κ_nx(𝔟) ≤ 4.39e−5"
+ },
+ {
+  "id": "RR66-n2c",
+  "file": "96-tables.md",
+  "old": "sums 2.27e−5 + 3.91e−5; κ_22(𝔟) ≤ 6.18e−5",
+  "new": "sums 2.27e−5 + 3.92e−5; κ_22(𝔟) ≤ 6.18e−5"
+ }
+]

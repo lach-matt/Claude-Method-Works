@@ -1,0 +1,56 @@
+[
+ {
+  "id": "RR19-m1",
+  "file": "33-s14-constraint-damping.md",
+  "old": "1 + iCL_h*ρ_sf⁻² is semiclassically elliptic everywhere, its principal symbol 1 + iCρ⁻²ℓ being invertible (ℓ\nself-adjoint). The symbol j of J is homogeneous of degree 3 and vanishes cubically at o. Near (K⁺)°, ρ_K := t⁻¹, and the\nweight at 𝗌𝖿 and the differential order are dropped.",
+  "new": "1 + iCL_h*ρ_sf⁻² is semiclassically elliptic at finite frequencies, its principal symbol 1 + iCρ⁻²ℓ being invertible\nthere (ℓ self-adjoint). It is not elliptic at fibre infinity, where ℓ(ζ) is singular when ⟨c, ζ⟩ = 0, and only its\nellipticity near o is used. The symbol j of J is homogeneous of degree 3 and vanishes cubically at o. Near (K⁺)°,\nρ_K := t⁻¹, and the weight at 𝗌𝖿 and the differential order are dropped."
+ },
+ {
+  "id": "RR19-m2",
+  "file": "33-s14-constraint-damping.md",
+  "old": "(2) Replace P_h* by 𝓛_h* = iP_h*(1 − iCρ_sf⁻²L_h) = −L_h* + J + iQ and take\na = ρ_K^(α_K)ψχ_K(𝔛ρ_K)χ_0(𝔛|ζ|). As J and Q are self-adjoint and Im(−L_h*) = Im L_h = hS, the pairing is",
+  "new": "(2) Replace P_h* by 𝓛_h* = iP_h*(1 − iCρ_sf⁻²L_h) = −L_h* + J + iQ, and take a = ρ_K^(α_K)ψχ_K(𝔛ρ_K)χ_0(𝔛|ζ|).\nAs 1 − iCρ_sf⁻²L_h stands on the right of P_h*, the argument is run for Zω, where Z, with Schwartz kernel in K × K,\ninverts 1 − iCρ_sf⁻²L_h microlocally near o, where it is elliptic. Then, each up to h^N‖χω‖_(ρ_K^(−α_K)H^(−N)_(3b,h)):\nB̃_0𝓛_h*Zω = iB̃_0P_h*ω; near o, B_0ω = B_0(1 − iCρ_sf⁻²L_h)Zω, whose norm [[prop:np-10-65-a]] (e) bounds by that\nof the quantisation of b_0 applied to Zω; and the quantisation of e applied to Zω is bounded by ‖Eω‖. Away from o,\n[[prop:iv5-1-2]] applies to ω. The same reduction is made wherever 𝓛_h* is paired below. As J and Q are\nself-adjoint and Im(−L_h*) = Im L_h = hS, the pairing is"
+ },
+ {
+  "id": "RR19-m3",
+  "file": "33-s14-constraint-damping.md",
+  "old": "(2) If B_0, B_1 are as in (1) and Ell(E) ⊃ {|r − r_c| ∈ [(55/50)ε_c, (60/50)ε_c], ρ_K ≤ 2δ, |ζ| < 1}, then",
+  "new": "(2) If B_0, B_1 are as in (1) and Ell(E) ⊃ {|r − r_c| ∈ [(55/50)ε_c, (60/50)ε_c], ρ_K ≤ 3δ, |ζ| < 1}, then"
+ },
+ {
+  "id": "RR19-m4a",
+  "file": "33-s14-constraint-damping.md",
+  "old": "Fix (α_sf, α_K) as in [[lem:iv5-0-5]] and b ∈ U.",
+  "new": "Fix (α_sf, α_K) as in [[lem:iv5-0-5]] and b ∈ U. The proofs of [[prop:iv5-2-1]], [[prop:iv5-3-1]] and\n[[prop:iv5-4-1]] take δ := 𝔛⁻¹ and go through for every larger 𝔛, so each holds for every sufficiently small δ;\nbelow, each δ is chosen after the quantities that bound it."
+ },
+ {
+  "id": "RR19-m4b",
+  "file": "33-s14-constraint-damping.md",
+  "old": "(iii) [[prop:iv5-3-1]] (2) at ∂K⁺; its E at ρ_K ∈ [(5/4)δ_r, 2δ_r] is covered by (ii).",
+  "new": "(iii) [[prop:iv5-3-1]] (2) at ∂K⁺, with its δ less than δ′/2; its E at ρ_K ∈ [(5/4)δ_r, 2δ_r], ρ_sf ≤ 2δ, is\ncovered by (ii)."
+ },
+ {
+  "id": "RR19-m4c",
+  "file": "33-s14-constraint-damping.md",
+  "old": "(vii) [[prop:iv5-2-1]] (2) at r_c; its E at |r − r_c| ∈ [55/50, 60/50]r_c e^(1/2)/v is covered by (iv) and (vi).",
+  "new": "(vii) [[prop:iv5-2-1]] (2) at r_c, with its δ less than 1/(3t_2) for the t_2 of (iv) and of (vi); its E\nat |r − r_c| ∈ [55/50, 60/50]r_c e^(1/2)/v, ρ_K ≤ 3δ, is covered by (iv) and (vi)."
+ },
+ {
+  "id": "RR19-n1",
+  "file": "33-s14-constraint-damping.md",
+  "old": "‖C₀v‖² + ⟨Rv, v⟩",
+  "new": "‖Θ_ηv‖² + ⟨Rv, v⟩"
+ },
+ {
+  "id": "RR19-n2",
+  "file": "33-s14-constraint-damping.md",
+  "old": "∖ {|s/v − 1| ≤ (5/4)δ_sf, ρ_sf ≤ (5/4)δ}, then for",
+  "new": "∖ {|s/v − 1| < (5/4)δ_sf, ρ_sf < (5/4)δ}, then for"
+ },
+ {
+  "id": "RR19-n3",
+  "file": "33-s14-constraint-damping.md",
+  "old": "with support in the causal past of supp φ. That set is\ncompact, since t decreases and |dr/dt| is bounded along causal curves. It is disjoint from Σ^♯: along past-directed\ncausal curves r increases inside {r ≤ r̂} ([[lem:iv5-0-3]] (c)), so r stays above min(min_(supp φ) r, r̂). Pairing the",
+  "new": "with support in the causal past of supp φ. Its part in\n{t ≥ 0} is compact, since t decreases and |dr/dt| is bounded along causal curves. It is disjoint from Σ^♯: along\npast-directed causal curves r increases inside {r ≤ r̂} ([[lem:iv5-0-3]] (c)), so r stays above\nmin(min_(supp φ) r, r̂). Pairing the"
+ }
+]

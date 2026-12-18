@@ -1,0 +1,14 @@
+[
+ {
+  "id": "RR57-n1",
+  "file": "87-ten-l5.md",
+  "old": "the last term is zero if A = 0 on N₀ ∩ Q(a, b).\n\nwhere 𝔭₂ := 2353, ∂_γ := ∂_v − κ′ ∂_u, |D̂∂_γ| is the norm of the (1, 1)-tensor D̂∂_γ, and 𝔨₁ := 3 max(1, κ′/c, κ′² b̂²\ne^(2ζ)/((c + κ′) Ω̂²)).",
+  "new": "where 𝔭₂ := 2353, ∂_γ := ∂_v − κ′ ∂_u, |D̂∂_γ| is the norm of the (1, 1)-tensor D̂∂_γ, and 𝔨₁ := 3 max(1, κ′/c, κ′² b̂²\ne^(2ζ)/((c + κ′) Ω̂²)). The last term is zero if A = 0 on N₀ ∩ Q(a, b)."
+ },
+ {
+  "id": "RR57-n2",
+  "file": "87-ten-l5.md",
+  "old": "squaring with (x + y + z + w)² ≤ 4(x² + y² + z² + w²) and summing over the six K and the\n36 pairs gives Σ_(VV′) 𝔈-integrand of B_(VV′) ≤ 𝔭₂ Σ_(|J|≤2) |ℒ^J B|²_e, with 𝔭₂ = 1 + 12·4 + 144·16. Apply this to B = A",
+  "new": "squaring with (x + y)² ≤ 2(x² + y²) and (x + y + z + w)² ≤ 4(x² + y² + z² + w²)\nand summing over the six K and the 36 pairs gives Σ_(VV′) 𝔈-integrand of B_(VV′) ≤ 𝔭₂ Σ_(|J|≤2) |ℒ^J B|²_e,\nwith 𝔭₂ = 1 + 12·4 + 144·16. Apply this to B = A"
+ }
+]

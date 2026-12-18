@@ -1,0 +1,14 @@
+[
+ {
+  "id": "RR17-x1",
+  "file": "34-s15-linearised.md",
+  "old": "For b near b_0 and the parameters of\n[[sec:iii-f1-1]], L_b^(·) satisfies, with (Dyn), the hypotheses (H1)–(H5) of [[sec:i-a-1]], with ϑ_ℋ < ϑ_L + δ, and",
+  "new": "Let δ > 0. For b in a neighbourhood\nof b_0 that depends on δ, and the parameters of [[sec:iii-f1-1]], L_b^(·) satisfies, with (Dyn), the\nhypotheses (H1)–(H5) of [[sec:i-a-1]], with ϑ_ℋ < ϑ_L + δ, and"
+ },
+ {
+  "id": "RR17-x1",
+  "file": "34-s15-linearised.md",
+  "old": "Hence, for\ns > ½ + ϑ_L and admissible orders: L_b^(σ)",
+  "new": "Hence, for\ns > ½ + ϑ_L, with δ < s − ½ − ϑ_L, so that the neighbourhood depends on s, and admissible orders:\nL_b^(σ)"
+ }
+]

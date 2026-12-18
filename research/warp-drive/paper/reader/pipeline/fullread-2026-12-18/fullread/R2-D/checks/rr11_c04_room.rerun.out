@@ -1,0 +1,10 @@
+delta=1/8 printed  min(delta/2, eta0/4): w=1/16  room(a)=0  room(b)=0  t_- - w >= 1-eta0 (a): True  (b): True  E_- kernel ok: True
+delta=1/8 repaired min(delta/4, eta0/4): w=1/32  room(a)=1/32  room(b)=1/32  t_- - w >= 1-eta0 (a): True  (b): True  E_- kernel ok: True
+delta=1/4 printed  min(delta/2, eta0/4): w=1/8  room(a)=0  room(b)=0  t_- - w >= 1-eta0 (a): True  (b): True  E_- kernel ok: True
+delta=1/4 repaired min(delta/4, eta0/4): w=1/16  room(a)=1/16  room(b)=1/16  t_- - w >= 1-eta0 (a): True  (b): True  E_- kernel ok: True
+delta=1/32 printed  min(delta/2, eta0/4): w=1/64  room(a)=0  room(b)=0  t_- - w >= 1-eta0 (a): True  (b): True  E_- kernel ok: True
+delta=1/32 repaired min(delta/4, eta0/4): w=1/128  room(a)=1/128  room(b)=1/128  t_- - w >= 1-eta0 (a): True  (b): True  E_- kernel ok: True
+delta=1 printed  min(delta/2, eta0/4): w=1/8  room(a)=3/8  room(b)=3/8  t_- - w >= 1-eta0 (a): True  (b): n/a  E_- kernel ok: True
+delta=1 repaired min(delta/4, eta0/4): w=1/8  room(a)=3/8  room(b)=3/8  t_- - w >= 1-eta0 (a): True  (b): n/a  E_- kernel ok: True
+printed rule: room is 0 whenever delta <= eta0/2 (both (a) and (b)); repaired rule leaves delta/4.
+EXIT 0 (0 s)

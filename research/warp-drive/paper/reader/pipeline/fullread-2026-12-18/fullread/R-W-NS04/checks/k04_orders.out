@@ -1,0 +1,21 @@
+PASS O1 order of q_eps = a^2 upsilon is 2s - m + delta
+PASS O2 order of q_eps ell is 2s + delta
+PASS O3 order of Upsilon_eps = A* Op(upsilon) A L is 2s + delta
+PASS O4 Op(q_eps ell) - Upsilon_eps: q_eps (ell_f - ell) has order 2s - 1 + delta
+PASS O5 an operator of order 2s - 1 + delta pairs within C||w||^2_(s - 1/2 + delta)
+PASS O6 Step 2 mapping: (s - 1 + delta) - kk = (m-1)/2 - 1 + delta
+PASS O7 Step 2 mapping: ((m-1)/2 - 1 + delta) - (-1 + delta) = (m-1)/2
+PASS O8 pairing H^((1-m)/2) x H^((m-1)/2) is the L^2 duality
+PASS O9 absorption at delta = 1/100, delta_0 = 1/100
+PASS O9 absorption at delta = 1/100, delta_0 = 1/4
+PASS O9 absorption at delta = 1/4, delta_0 = 1/100
+PASS O9 absorption at delta = 1/4, delta_0 = 1/4
+PASS O10 order of Op(upsilon)* is <= 0 for delta <= 1/4
+PASS O11 mu rho^m = rho for mu = rho^(-(m-1))
+PASS O12 lam^(-1) log lam / lam^(-1+delta) -> 0 for delta > 0
+PASS N12 control: lam^(-1) log lam / lam^(-1) -> oo (not order -1)
+PASS O13 perturbed length bound (eta/2)(C/(c/2)) = C eta / c
+PASS N1 control: FINDINGS order 2kk - m + delta equals 2s - m + delta only at m = 1
+PASS N2 control: delta = 1 is not absorbed for delta_0 <= 1/4
+PASS N3 control: an order-0 upsilon (dropping rho log) would give Upsilon of order 2s + 1, not absorbed
+20 PASS, 0 FAIL

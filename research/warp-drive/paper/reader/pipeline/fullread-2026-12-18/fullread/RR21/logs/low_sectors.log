@@ -1,0 +1,13 @@
+(a) tr and ij components confirmed
+(b) component (0, 1) difference: 0
+(b) component (1, 2) difference: 0
+(b) component (0, 2) difference: 0
+(b) component (1, 1) difference: 0
+(b) component (2, 2) difference: 0
+(b) all five components confirmed
+cor (b): a, c and the determinant confirmed
+cor (b): angular and ti reductions, Q1 + Q2 confirmed
+cor (b): sigma = 0 rr and angular forms confirmed; difference 3 m0 b
+(c) Einstein tensor and its linearisation confirmed
+cor (c) confirmed
+exit 0

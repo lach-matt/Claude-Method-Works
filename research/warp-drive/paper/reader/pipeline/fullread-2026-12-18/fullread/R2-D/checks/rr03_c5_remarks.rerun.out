@@ -1,0 +1,27 @@
+OK   rem:bondi-after-shell decomposition of c^4 D_c^2 + s^4 D_s^2 
+OK   rem:bondi-after-shell O_1 = d/dv[...] + (lam^2/4)(env env'' - env'^2) cos(2v/lam) 
+OK   D_c D_s identity 
+OK   p^(0)(1/2) = 0 
+OK   p^(0)(7/2) = 0 
+OK   p^(1)(1/2) = 0 
+OK   p^(1)(7/2) = 0 
+OK   p^(2)(1/2) = 0 
+OK   p^(2)(7/2) = 0 
+OK   p^(3)(1/2) = 0 
+OK   p^(3)(7/2) = 0 
+OK   |jump of p^(4)| at 1/2 = 8 pi^4/27 8*pi**4/27
+OK   |jump of p^(4)| at 7/2 = 8 pi^4/27 8*pi**4/27
+OK   int p'^2 = 5 pi^2/24 
+OK   int_0^pi sin^6 cos^2 = 5pi/16 - 35pi/128 
+OK   (16 pi/3)(5pi/16 - 35pi/128) = 5pi^2/24 
+OK   (2/9) int p'^2 = 5 pi^2/108 
+     5 pi^2/108 = 0.45692612968006289902
+OK   5 pi^2/108 rounds to 0.45693 at five places
+NOTE digits of 5 pi^2/108 begin 0.45692 - the printed "0.45693…" is rounded, not truncated (finding RR03-n2)
+     observed 0.4589 relative offset 0.4320 %
+     observed 0.4577 relative offset 0.1694 %
+     observed 0.4568 relative offset 0.0276 %
+     observed 0.4578 relative offset 0.1912 %
+     observed 0.4569 relative offset 0.0057 %
+OK   within 0.05 % at lambda = 0.0125 (0.4568)
+EXIT 0

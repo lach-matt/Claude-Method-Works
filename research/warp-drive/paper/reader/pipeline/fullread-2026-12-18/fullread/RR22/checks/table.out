@@ -1,0 +1,6 @@
+OK  class-root ranges (-1/4,0), (-5/4,-1), (-9/4,-2) and s0 root in [-z/3, 0)
+OK  m_0 of rows 2, 5, 6, 8-11 equal the class ranges K of the no-resonance proposition
+OK  k_mu >= 2 + mu, k_mu <= m_0 in every row; s1/v1 reach kappa + 3
+OK  -mu + k_mu - 1 >= 1 > ell_K - 2
+OK  window arithmetic 4 + eps_K - kappa_sharp < 3
+OK  row 8 range [-z/3, 0) inside (-1/4, 0) for z <= 1/2

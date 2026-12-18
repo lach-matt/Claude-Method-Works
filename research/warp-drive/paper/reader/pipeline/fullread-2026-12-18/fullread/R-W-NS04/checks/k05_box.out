@@ -1,0 +1,22 @@
+PASS B (G),(B) (2, s+1, 13): tau = 25, sigma = 34, K' = 38; printed values agree; all orders in the box
+PASS B (G),(B) (2, s, 13): tau = 24, sigma = 34, K' = 38; printed values agree; all orders in the box
+PASS B (Sv) s Step 2 (2, s, 11): tau = 22, sigma = 32, K' = 36; printed values agree; all orders in the box
+PASS B (Sv) s Step 4 (2, s, 12): tau = 23, sigma = 33, K' = 37; printed values agree; all orders in the box
+PASS B (Sv) s Step 3 (2, 13, 0): tau = 13, sigma = 13, K' = 17; printed values agree; all orders in the box
+PASS B (Sv) (i) (2, 2, 9): tau = 11, sigma = 9, K' = 13; printed values agree; all orders in the box
+PASS B (Sv) (i) (2, 2, 11): tau = 13, sigma = 11, K' = 15; printed values agree; all orders in the box
+PASS B (Sv) (i) (2, 2, 12): tau = 14, sigma = 12, K' = 16; printed values agree; all orders in the box
+PASS B (Sv) (i) (2, 2, 13): tau = 15, sigma = 13, K' = 17; printed values agree; all orders in the box
+PASS B (Sv) s+2 Step 2 (2, s+2, 9): tau = 22, sigma = 30, K' = 34; printed values agree; all orders in the box
+PASS B (Sv) s+2 Step 4 (2, s+2, 10): tau = 23, sigma = 31, K' = 35; printed values agree; all orders in the box
+PASS B (Sv) s+2 Step 3 (2, 11, 0): tau = 11, sigma = 11, K' = 15; printed values agree; all orders in the box
+PASS B (R) (12, 8): tau = 4, sigma = 12 <= 13; all orders in the box
+PASS B (R) (-10, -13): tau = 3, sigma = 13 <= 13; all orders in the box
+PASS B* sigma_* <= 34 gives [-71, 71], [-51, 38] and N <= 63 at (2, s+1, 13)
+PASS D1 M(100) = 20,100 and D_0 <= M(100) + 4 = 20,104
+PASS D2 d = 20,104 + 49 + 10 + 11 + 1 + 5 = 20,180
+PASS D3 the (D5) increment stays 2 (g-tilde has d_0 - 2, as the commutant symbols); max increment 4, at (Gamma)
+PASS N1 control: sigma_* = 35 (s- = -10, tau = 25) breaks the box
+PASS N2 control: a wrong order 2 s_j + m + 1 + delta for q_eps ell would leave [-71, 71]
+PASS N3 control: the Sobolev order s_j - 1 + delta at sigma_* = 34, N = 13 if N were 16 would leave [-51, 38]
+21 PASS, 0 FAIL

@@ -1,0 +1,44 @@
+[
+ {
+  "id": "RR16M1a",
+  "file": "31-s12-mp-dynamics.md",
+  "old": "Γ̄_u = {φ_u = 0} ∩ Σ^s ∩ {r > r_h}, Γ̄_s = {φ_s = 0} ∩ Σ^s ∩ {r > r_h}, and every neighbourhood O ⊂ {r > r_h} of Γ.",
+  "new": "Γ̄_u ∩ {r > r_h} = {φ_u = 0} ∩ Σ^s ∩ {r > r_h}, Γ̄_s = {φ_s = 0} ∩ Σ^s ∩ {r > r_h}, and every neighbourhood\nO ⊂ {r > r_h} of Γ. Inside the horizon Γ̄_u ∩ {r ≤ r_h} = {ξ_* = 0, C = 4m} ∩ {r ≤ r_h}: the branch of {φ_u = 0}\non which r < r_ph crosses ℋ and continues there."
+ },
+ {
+  "id": "RR16M1b",
+  "file": "31-s12-mp-dynamics.md",
+  "old": "Inside the horizon no curve tends to Γ, as shown below.",
+  "new": "Inside the horizon no curve tends to Γ forward, and\nbackward only the continuation of the inner branch of {φ_u = 0} does, as shown below."
+ },
+ {
+  "id": "RR16M1c",
+  "file": "31-s12-mp-dynamics.md",
+  "old": "the curve reaches {r < r₀ − δ₀} in finite parameter. On the singular root, which near ℋ is the component",
+  "new": "the curve reaches {r < r₀ − δ₀} in finite parameter. With C = 4m the regular root is ξ = 2z₀ for every r, since\n4f − 4 + 4m r⁻² = 0, and it is invariant, since H_(G^(0)_(z₀))ξ = 8m r⁻³ − f′ξ² = 0; on it ṙ = 2u, and on\n{r_h < r < r_ph} it is the inner branch fξ_s = z₀u of {φ_u = 0}. As ψ′ = 1 and T_m′ = 0 on {r < 2R₁}, ξ = ξ_* + 2z₀\nthere. A curve inside that tends to Γ backward crosses ℋ, hence on the regular root, and outside lies on that branch;\nso Γ̄_u ∩ {r ≤ r_h} = {ξ_* = 0, C = 4m} ∩ {r ≤ r_h}. On the singular root, which near ℋ is the component"
+ },
+ {
+  "id": "RR16M1d",
+  "file": "31-s12-mp-dynamics.md",
+  "old": "(b) Γ̄_u is the union of Γ and the two branches of {φ_u = 0}, on each of which r is monotone. So",
+  "new": "(b) Γ̄_u is the union of Γ, the two branches of {φ_u = 0} and the continuation of the inner one inside ℋ, on each\nof which r is monotone. So"
+ },
+ {
+  "id": "RR16n1",
+  "file": "31-s12-mp-dynamics.md",
+  "old": "χ_∞(ρ)(8m₀ρ⁻² − 2m(ρ² − m)⁻¹), ρ := |x| ([[eq:iii-b-3-3]], [[eq:iii-b-3-6]]). Off supp χ_∞, in particular on [r₀ − 2δ₀,\n2R₁], β = 1. On supp χ_∞ ⊂ [2R₁, ∞), ρ² ≥ 4m₀ and m < 3m₀/2, so (8m₀ − 2m)ρ² − 8m₀m > 20m₀² − 12m₀² > 0, the bracket is\npositive and β < 1; and β ≥ 1 − 8m₀ρ⁻² ≥ −1, with equality only at ρ = 2R₁, where χ_∞ = 0. So β ∈ (−1, 1] on [r₀ − 2δ₀,",
+  "new": "χ_∞(|x|)(8m₀|x|⁻² − 2m(|x|² − m)⁻¹) ([[eq:iii-b-3-3]], [[eq:iii-b-3-6]]). Off supp χ_∞, in particular on [r₀ − 2δ₀,\n2R₁], β = 1. On supp χ_∞ ⊂ [2R₁, ∞), |x|² ≥ 4m₀ and m < 3m₀/2, so (8m₀ − 2m)|x|² − 8m₀m > 20m₀² − 12m₀² > 0, the\nbracket is positive and β < 1; and β ≥ 1 − 8m₀|x|⁻² ≥ −1, with equality only at |x| = 2R₁, where χ_∞ = 0. So\nβ ∈ (−1, 1] on [r₀ − 2δ₀,"
+ },
+ {
+  "id": "RR16n2",
+  "file": "31-s12-mp-dynamics.md",
+  "old": "**Lemma {#lem:vi-b1-2-1}** (The critical radius.) There is ε_Γ ∈ (0, ε_R] such that for |b − b₀| < ε_Γ: ∂_r²ℛ > 0 on\nĪ_Γ × 𝒲̄; ∂_rℛ(·; ω, η) has a unique zero r_c(ω, η) ∈ I_Γ; and with ℛ_c := ℛ(r_c) and 𝒮 := (ℛ − ℛ_c)/(r − r_c)², the\nfunctions r_c, ℛ_c on 𝒲̄ and 𝒮 on Ī_Γ × 𝒲̄ are smooth in (b, ·), 𝒮 > 0, and dℛ_c ≠ 0 on",
+  "new": "**Lemma {#lem:vi-b1-2-1}** (The critical radius.) There is ε_Γ ∈ (0, min(ε_R, ε_H)] such that for |b − b₀| < ε_Γ:\n∂_r²ℛ > 0 on Ī_Γ × 𝒲̄; ∂_rℛ(·; ω, η) has a unique zero r_c(ω, η) ∈ I_Γ; and with ℛ_c := ℛ(r_c) and\n𝒮 := (ℛ − ℛ_c)/(r − r_c)², the functions r_c, ℛ_c on 𝒲̄ and 𝒮 on Ī_Γ × 𝒲̄ are smooth in (b, ·), 𝒮 > 0, and dℛ_c ≠ 0 on"
+ },
+ {
+  "id": "RR16n3",
+  "file": "31-s12-mp-dynamics.md",
+  "old": "Its orbits are periodic, so De^(s𝖵_s)|_(TΓ) is bounded uniformly in s, and the tangential bound of (K3) holds with\nC_ϵ = C for every ϵ > 0. Normal directions: the linearisation of 𝖵_s at Γ is block triangular. The (δr, δξ)-block is",
+  "new": "Its orbits are closed with one common period, as |η| is fixed on Γ, so the flow on Γ is periodic and\nDe^(s𝖵_s)|_(TΓ) is bounded uniformly in s, and the tangential bound of (K3) holds with C_ϵ = C for every ϵ > 0.\nNormal directions: the linearisation of 𝖵_s at Γ is block triangular. The (δr, δξ)-block is"
+ }
+]

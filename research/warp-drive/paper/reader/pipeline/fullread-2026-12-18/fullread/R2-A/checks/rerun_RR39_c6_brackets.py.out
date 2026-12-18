@@ -1,0 +1,6 @@
+line 1039: 34T + 32 [3,431], but the expression at T = 100 is 3432
+line 1041: 34T + 32 [3,431], but the expression at T = 100 is 3432
+line 1052: 58T + 16 [5,815], but the expression at T = 100 is 5816
+(e) last remainder at T = 100: 5815  bound 58T + 16 = 5816
+    at T = 101: 5874  bound = 5874
+exit 0

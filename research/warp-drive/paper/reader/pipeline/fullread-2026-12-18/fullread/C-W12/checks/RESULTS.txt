@@ -1,0 +1,130 @@
+== c01_symbols.py
+PASS (a) F_K: G_z = -z sigma(Q_1) + sigma(A)
+PASS (a) F_I: G_z = -z sigma(Q_1) + sigma(A)
+PASS (a) charts agree on the overlap
+PASS (b) Re z^-1 - 1 = -y l
+PASS (b) Im z^-1 = -l
+PASS (b) F_K: Re(z^-1 G_z) = G_1 - y l sigma(A)
+PASS (b) F_K: Re(z (z^-1 G_z)) = G_1
+PASS (b) F_K: Im(z^-1 G_z) = -l sigma(A)
+PASS (b) F_I: Re(z^-1 G_z) = G_1 - y l sigma(A)
+PASS (b) F_I: Re(z (z^-1 G_z)) = G_1
+PASS (b) F_I: Im(z^-1 G_z) = -l sigma(A)
+PASS (c) F_K: one fibre critical point
+PASS (c) F_K: value there = -1/(1+2R) < 0 for R >= 0
+PASS (c) F_I: x^-2 G has one fibre critical point
+PASS (c) F_I: value there = -1/(2+x^2) < 0
+PASS (c) F_I: x^-2 sigma(A) positive definite (Hessian)
+PASS (c) NEGATIVE CONTROL: G_(iota,1) itself vanishes identically in the fibre at x_I = 0
+PASS (c) NEGATIVE CONTROL: indefinite form, critical point lies on its zero set
+PASS (d) the field annihilates G_1 (tangent to Sigma_1)
+PASS (d) H b_k = H b_0 + g p-hat
+PASS (d) at R=1, xi=1e-3, eta=0 (off Sigma_1, near o_sf): g p-hat > 0, so H b_k > 0 when b_0 is constant
+    value of H b_k there for b_0 constant, k = 1: 2009009/500000000 = 0.00401801800000000
+PASS (e) one fibre critical point, at xi = -sigma0, eta = 0
+PASS (e) value there = -sigma0^2
+PASS (e) NEGATIVE CONTROL: at sigma0 = 0 the critical point is characteristic (g = 0 there)
+PASS (e2) sigma = 1: one fibre critical point, at xi = sigma, where G = -1
+PASS (e2) sigma = 1: G = g_sigma with xi -> -xi
+PASS (e2) sigma = -1: one fibre critical point, at xi = sigma, where G = -1
+PASS (e2) sigma = -1: G = g_sigma with xi -> -xi
+RESULT OK
+== c02_forms.py
+PASS (a) <Ma,a> + <Mb,b> - 2<Ma,b> = <M(a-b),a-b>
+PASS (a) NEGATIVE CONTROL: indefinite M violates the inequality
+PASS (b) real M: symbol of D^* M W is d M zeta = d M Im sigma(W)
+PASS (b) NEGATIVE CONTROL: M = i m gives a purely imaginary symbol (Re part 0, not d M Im sigma(W))
+PASS (c) positive diagonal M: c = M^-T a solves sum c_j M_jk = a_k
+PASS (c) NEGATIVE CONTROL: singular M cannot represent zeta_3
+PASS (d) rho log(1/rho) has one critical point, rho = 1/e
+PASS (d) its value there is 1/e and the endpoint value at rho = 1 is 0
+PASS (d) h/(h+rho_K) - h/2 = h(2 - h - rho_K)/(2(h+rho_K)) >= 0 for h, rho_K <= 1
+PASS (e) device (1): C rho - f = (x - rho/2)^2 + rho/4 + (19/4) rho^2 >= 0 for rho >= 0
+PASS (e) NEGATIVE CONTROL: f(0,0) = 1 > 0, so f <= C rho fails as rho -> 0 at x = 0
+PASS (f) F - F(pi) = phat * g-tilde with g-tilde smooth
+PASS (g) Op(q)^*: H^(o-(1-eps)e) -> H^(-o+m-e)
+PASS (g) (D6): (m - e) + 2k = 2o
+PASS (g) s01: Op(q_eps)^*h: H^(s-1+delta 1) -> H^(-s+m-1)
+PASS (g) R_D: sf order of 2k - 2(1-eps)e equals that of 2o - e + 2 eps e (m has sf order 0)
+PASS (g) remainder class: 2o - e + 2 eps e <= 2o - (1/2)e + eps e in the sf order for eps <= 1/2
+RESULT OK
+== build_patches.py (rebuild, compare)
+rebuild: same file
+== apply_cw12.py
+negative controls: refused as expected
+RR12      RR12-m1     27-s08-iota-normal.md        OK
+RR12      RR12-m2     27-s08-iota-normal.md        OK
+RR12      RR12-m3a    27-s08-iota-normal.md        OK
+RR12      RR12-m3b    27-s08-iota-normal.md        OK
+RR12      RR12-n1     27-s08-iota-normal.md        OK
+RR12      RR12-n2     27-s08-iota-normal.md        OK
+RR12      RR12-n3     27-s08-iota-normal.md        OK
+RR12      RR12-n4     27-s08-iota-normal.md        OK
+C-W12     W-RR12-1    27-s08-iota-normal.md        OK
+C-W12     W-RR12-2    27-s08-iota-normal.md        OK
+C-W12     W-RR12-3    27-s08-iota-normal.md        OK
+C-W12     W-RR12-4    27-s08-iota-normal.md        OK
+C-W12     W-RR12-5    27-s08-iota-normal.md        OK
+C-W12     W-RR12-6    27-s08-iota-normal.md        OK
+C-W12     RW12-s01-1  20-s01-spectral-bounded.md   OK
+C-W12     RW12-s01-2  20-s01-spectral-bounded.md   OK
+C-W12     RW12-s01-3  20-s01-spectral-bounded.md   OK
+C-W12     RW12-s02-1  21-s02-spectral-high.md      OK
+C-W12     C-W12-1     27-s08-iota-normal.md        OK
+C-W12     C-W12-2     27-s08-iota-normal.md        OK
+bad 0
+== chkpatch
+W-RR12-1     27-s08-iota-normal.md        occ=1 long=[] OK
+W-RR12-2     27-s08-iota-normal.md        occ=1 long=[] OK
+W-RR12-3     27-s08-iota-normal.md        occ=1 long=[] OK
+W-RR12-4     27-s08-iota-normal.md        occ=1 long=[] OK
+W-RR12-5     27-s08-iota-normal.md        occ=1 long=[] OK
+W-RR12-6     27-s08-iota-normal.md        occ=1 long=[] OK
+RW12-s01-1   20-s01-spectral-bounded.md   occ=1 long=[] OK
+RW12-s01-2   20-s01-spectral-bounded.md   occ=1 long=[] OK
+RW12-s01-3   20-s01-spectral-bounded.md   occ=1 long=[] OK
+RW12-s02-1   21-s02-spectral-high.md      occ=1 long=[] OK
+C-W12-1      27-s08-iota-normal.md        occ=1 long=[] OK
+C-W12-2      27-s08-iota-normal.md        occ=1 long=[] OK
+../patches.final.json: 12 patches, 0 bad
+== overlap.py
+[repo] RR12 set: 8 patches, failures []
+[repo] second set: 12 patches, failures []
+[front-c] RR12 set: 8 patches, failures []
+[front-c] second set: 12 patches, failures []
+
+fullread/RR04/patches.json RR04-n1 20-s01-spectral-bounded.md: pending
+fullread/RR04/patches.json RR04-n2 20-s01-spectral-bounded.md: pending
+fullread/RR05/patches.json RR05-m1 21-s02-spectral-high.md: pending
+fullread/RR05/patches.json RR05-m1 21-s02-spectral-high.md: pending
+fullread/RR05/patches.json RR05-m1 21-s02-spectral-high.md: pending
+fullread/RR05/patches.json RR05-m2 21-s02-spectral-high.md: pending
+fullread/RR05/patches.json RR05-m3 21-s02-spectral-high.md: pending
+fullread/RR05/patches.json RR05-m3 21-s02-spectral-high.md: pending
+fullread/RR05/patches.json RR05-m4 21-s02-spectral-high.md: pending
+fullread/RR05/patches.json RR05-n1 21-s02-spectral-high.md: pending
+fullread/RR05/patches.json RR05-n1 21-s02-spectral-high.md: pending
+fullread/RR05/patches.json RR05-n2 21-s02-spectral-high.md: pending
+fullread/RR05/patches.final.json RR05-m1 21-s02-spectral-high.md: pending
+fullread/RR05/patches.final.json RR05-m1 21-s02-spectral-high.md: pending
+fullread/RR05/patches.final.json RR05-m1 21-s02-spectral-high.md: pending
+fullread/RR05/patches.final.json RR05-m2 21-s02-spectral-high.md: pending
+fullread/RR05/patches.final.json RR05-m2 21-s02-spectral-high.md: pending
+fullread/RR05/patches.final.json RR05-m3 21-s02-spectral-high.md: pending
+fullread/RR05/patches.final.json RR05-m4 21-s02-spectral-high.md: pending
+fullread/RR05/patches.final.json RR05-n1 21-s02-spectral-high.md: pending
+fullread/RR05/patches.final.json RR05-n1 21-s02-spectral-high.md: pending
+fullread/RR05/patches.final.json RR05-n2 21-s02-spectral-high.md: pending
+fullread/RR05/patches.final.json RR05-r2-2 21-s02-spectral-high.md: pending
+
+span intersections with pending foreign patches: none
+foreign-then-ours failures: [] [] []
+ours-then-foreign failures: [] [] []
+both orders give the same text: True
+negative control (overlapping fabricated patch detected): True
+RESULT OK
+== assemble/lint (python3.11) on the patched copy
+labels 5511, computations cited 0, problems 0
+chapters: 62 file(s), 5511 label(s) defined, 0 hit(s)
+== versions
+python 3.13.18 sympy 1.14.0

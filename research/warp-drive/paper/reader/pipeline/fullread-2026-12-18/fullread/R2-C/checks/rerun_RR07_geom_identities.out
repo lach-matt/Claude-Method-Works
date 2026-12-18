@@ -1,0 +1,49 @@
+OK   rho_+ rho_K = 1/t_* 
+OK   x_I^2 rho_+ = 1/r 
+OK   x_I^2 rho_+ rho_K = 1/(t_*+r) 
+OK   x_I^8 rho_+^5 rho_K = 1/(t_* r^4) 
+OK   dim 3+1: x_I^6 rho_+^4 rho_K = 1/(t_* r^3) 
+OK   -rho_+ d_rho_+ = t d_t + r d_r (K+ iota+) 
+OK   -rho_K d_rho_K = t d_t (K+ iota+) 
+OK   r d_t = -rho_K^2 d_rho_K 
+OK   r d_r = rho_K d_K - rho_+ d_P 
+OK   -rho_+ d_rho_+ = t d_t + r d_r (I+ iota+) 
+OK   rho_I d_I - rho_+ d_+ = (t-r) d_t 
+OK   -rho_I d_rho_I = r(d_t + d_r) 
+OK   [r d_r, r d_t] = r d_t (t-comp) 
+OK   [r d_r, r d_t] = r d_t (r-comp) 
+OK   [t d_t, r d_t] = -r d_t 
+OK   [t d_t, r d_r] = 0 
+OK   t_* d_t_* = (1 - r/t) t d_t 
+OK   near K-: t_* d_t_* = (1 + rho_K) t d_t (so (1 - rho_K) is K+ only) 
+OK   dt_* coefficient of drho_+ 
+OK   dt_* coefficient of dx_I 
+OK   dr coeff drho_+ 
+OK   dr coeff dx_I 
+OK   d_t_* rho-comp = rho_+*(-rho_+) 
+OK   d_t_* x-comp = rho_+ (1/2) x_I 
+OK   d_r rho-comp = 0 
+OK   d_r x-comp = -(1/2) rho_+ x_I^2 * x_I 
+OK   gbar (A,A) 
+OK   gbar (A,B) 
+OK   gbar (B,B) 
+OK   gbar angular 
+OK   eb block nondegenerate (det = -1) 
+OK   x_I dx0 A-coeff 
+OK   x_I dx0 B-coeff 
+OK   x_I^-1 dx1 A-coeff 
+OK   x_I^-1 dx1 B-coeff 
+OK   r dw = rho^-1 x^-1 * x^-1 dw 
+OK   x_I^-1 dt_* , x_I dr span: x_I dr A 
+OK   x_I dr B 
+OK   r/(t-r) = (r/t)/(1-r/t) 
+OK   t=0 iff rho_I(1-2rho_0)=1: identity rho_I(1-2rho_0) = 1 - t/r 
+OK   r d_t* = -R(R d_R + tau d_tau) 
+OK   r d_r = R d_R 
+OK   tau v = 1/r 
+OK   1/v = (r/t)/(1-r/t) 
+ALL OK
+
+real	0m1.294s
+user	0m1.166s
+sys	0m0.043s

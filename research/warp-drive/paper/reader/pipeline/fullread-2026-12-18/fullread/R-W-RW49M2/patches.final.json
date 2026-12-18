@@ -1,0 +1,62 @@
+[
+ {
+  "id": "W-RW49M2-2",
+  "file": "83-localised-data.md",
+  "old": "neighbourhood of 𝒦_A in N satisfying (F-a) and (F-b). Fix δ_2, η_2 > 0 and let 𝒦_A^♯ be the union of 𝒦_A′ and, near each\naxis i at which A crosses an edge, of the caps {ρ_i ≤ 3δ_2} of the sections {ů_A = c} of that edge, the background's\nA-sections, that meet the η_2-neighbourhood of 𝒦_A′ ∩ {ρ_i ≤ 3δ_2} in the edge; for δ_2 and η_2 small it is compact,\nG-invariant and satisfies (F-a) and (F-b), lying near 𝒦_A′. Let 𝒯̊_A be the union of the integral curves of P̊_A in F ∩",
+  "new": "neighbourhood of 𝒦_A in N satisfying (F-a) and (F-b). Fix δ_2, η_2 > 0 and let 𝒦_A^♯ be the union of the set\nof the points of N at distance at most η_2 from 𝒦_A′ and, near each axis i at which A crosses an edge, of the caps\n{ρ_i ≤ 3δ_2} of the sections {ů_A = c} of that edge, the background's A-sections, that meet the η_2-neighbourhood\nof 𝒦_A′ ∩ {ρ_i ≤ 3δ_2} in the edge; for δ_2 and η_2 small it is compact, G-invariant and satisfies (F-a) and (F-b),\nlying near 𝒦_A′, which is compact and satisfies them, the crossing sets being open. Let 𝒯̊_A be the union of the\nintegral curves of P̊_A in F ∩"
+ },
+ {
+  "id": "RWM2-jets-a",
+  "file": "83-localised-data.md",
+  "old": "to 1 near 0 and to 0 beyond a length ℓ_A ≤ δ_1 so small that (F-a) and (F-b) hold for the extended data with the\nextended supports, which lie in the interior of 𝒦_A′ and are again denoted 𝒦_A; their sizes are then at most Cε\nin C^(m_0).",
+  "new": "to 1 near 0 and to 0 beyond the length ℓ_A := min(δ_1, η_2/2), η_2 being the number fixed with 𝒦_A^♯ above. Every point\nof the extended supports lies within ℓ_A of a point of the given ones on its generator, hence in the interior of 𝒦_A^♯,\nwhich contains the points of N within η_2 of 𝒦_A′; so they satisfy (F-a) and (F-b), as 𝒦_A^♯ does, and are again denoted\n𝒦_A. They need not lie in 𝒦_A′. The extended data are of size at most Cε in C^(m_0)."
+ },
+ {
+  "id": "RWM2-jets-proof",
+  "file": "83-localised-data.md",
+  "old": "vanish; the crossing sets are open and contain the compact set 𝒦_A ∩ {v = v_1}, so for ℓ_A small the extended support\nlies in them, away from S_c and, lying within ℓ_A of 𝒦_A, in the interior of 𝒦_A′. (b) In the double-null form",
+  "new": "vanish; so, β_A vanishing beyond ℓ_A, the extended support lies on the generators of the points of 𝒦_A ∩ {v = v_1},\nwithin ℓ_A ≤ η_2/2 of these points of 𝒦_A′, hence in the interior of 𝒦_A^♯ and away from S_c, and (F-a) and (F-b) hold\nfor it as for 𝒦_A^♯. So β_A, and with it C, is fixed in terms of δ_1, the 𝒦_A′, the ů_A and the background. (b) In the\ndouble-null form"
+ },
+ {
+  "id": "W-RW49M2-5",
+  "file": "83-localised-data.md",
+  "old": "the far cuts, as we may, 𝒯̊_A lying in [0, l_u) × [0, l_v) and the supports of the data in {u ≤ u_1 + ℓ_A} ∪ {v ≤ v_1 +",
+  "new": "the far cuts, as we may, 𝒯̊_A lying in [0, l_u) × [0, l_v) and the supports of the data in {u ≤ u_1 + ℓ_A} ∩ {v ≤ v_1 +"
+ },
+ {
+  "id": "RWM2-sets",
+  "file": "83-localised-data.md",
+  "old": "*Proof.* *The sets.* Near each axis i at which A crosses an edge, let 𝒦_A″ consist of 𝒦_A′ and of the caps {ρ_i ≤ 2δ_2}\nof the A-sections {U_A = c} of that edge that meet 𝒦_A′ ∩ {ρ_i ≤ 2δ_2}. A point of the A-section through a point x of\n𝒦_A′ lies within Cε of the background's section through it, which passes within Cε of x; so for ε small 𝒦_A″ lies, with\na neighbourhood, in 𝒦_A^♯. 𝒦_A″ is cap-closed: with a point y with ρ_i(y) ≤ 2δ_2 it contains the cap {ρ_i ≤ 2δ_2} of the\nA-section through y, which is the cap of a section meeting 𝒦_A′ when y lies in such a cap.",
+  "new": "*Proof.* *The sets.* Near each axis i at which A crosses an edge, let 𝒦_A″ consist of 𝒦_A′ ∪ 𝒦_A and of the caps\n{ρ_i ≤ 2δ_2} of the A-sections {U_A = c} of that edge that meet (𝒦_A′ ∪ 𝒦_A) ∩ {ρ_i ≤ 2δ_2}; 𝒦_A, the extended support\nof [[lem:loc-t5-jets]] (a), lies within η_2/2 of 𝒦_A′ along the generators. A point of the A-section through a point x\nof 𝒦_A′ ∪ 𝒦_A lies within Cε of the background's section through it, which passes within Cε of x; so for ε small 𝒦_A″\nlies, with a neighbourhood, in 𝒦_A^♯, which contains the points of N within η_2 of 𝒦_A′. 𝒦_A″ is cap-closed: with a\npoint y with ρ_i(y) ≤ 2δ_2 it contains the cap {ρ_i ≤ 2δ_2} of the A-section through y, which is the cap of a section\nmeeting 𝒦_A′ ∪ 𝒦_A when y lies in such a cap."
+ },
+ {
+  "id": "RWM2-lem-hyp",
+  "file": "83-localised-data.md",
+  "old": "defined on a neighbourhood of the union of the integral curves of P_1^A in R′ from 𝒦_A^+, and let the densities of A of\nboth vanish on R′ ∖ 𝒯_A. If U_2 and U_1 agree, with all their derivatives, on the past faces, the components of each\nfurther family A only on 𝒦_A^+, then U_2 = U_1 on R′, the components of each further family A on 𝒯_A. No smallness of\nU_1, of U_2 or of U_2 − U_1 is assumed.",
+  "new": "defined on a neighbourhood of the union of the integral curves of P_1^A in R′ from 𝒦_A^+, let the density of A of U_1\nvanish on R′ ∖ 𝒯_A, and let that of U_2 vanish on the past faces off a compact set 𝒦_A^0 in the interior of 𝒦_A″\nrelative to the faces, the phase of A of U_2 being defined on a neighbourhood of the support of its density in R′. If\nU_2 and U_1 agree, with all their derivatives, on the past faces, the components of each further family A only on 𝒦_A^+,\nthen U_2 = U_1 on R′, the components of each further family A on 𝒯_A, and the density of A of U_2 vanishes on R′ ∖ 𝒯_A.\nNo smallness of U_1, of U_2 or of U_2 − U_1 is assumed."
+ },
+ {
+  "id": "RWM2-lem-boot",
+  "file": "83-localised-data.md",
+  "old": "transports along P_1^A at U_1, the divergence identity gains no term in dκ_A and no lateral boundary enters; the\ndensities of A of both vanish off 𝒯_A, where κ_A = 1, so family A enters the other rows only through terms bounded by\nκ_A^(1/2) |z|.",
+  "new": "transports along P_1^A at U_1, the divergence identity gains no term in dκ_A and no lateral boundary enters. The\ndensities of A of both vanish on 𝒦_(s_*) ∪ 𝒟 off 𝒯_A, where κ_A = 1: that of U_1 by hypothesis. Let q be that of U_2 and\nw a point of 𝒦_(s_*) ∪ 𝒟 with q(w) ≠ 0. As P_2^A(q) + Θ_2^A q = 0, q does not vanish on the integral curve of P_2^A\nthrough w in R′, on which the phase of A of U_2 is defined and P_2^A is future null for g_2. Followed backwards from a\npoint of 𝒦_(s_*), where g_2 = g_1, the curve stays in 𝒦_(s_*), τ^N, a time function for g_1, decreasing along it at a\nrate bounded below, until it reaches the past faces, at a point y of 𝒦_A^0. The curve of P_1^A from y lies in the union\n𝒯_A^0 of the integral curves of P_1^A in R′ from 𝒦_A^0, which lies with a neighbourhood in R′ in 𝒯_A, where κ_A = 1, as\n𝒦_A^0 lies in the interior of 𝒦_A″ relative to the faces; as P_2^A = P_1^A on supp κ_A ∩ 𝒦_(s_*), the two curves agree\nfrom y to w, by uniqueness of integral curves, and w ∈ 𝒯_A^0. From a point w of 𝒟, as g_2 is within Cθ^(k+1) of g_1\nthere, the curve reaches 𝒦_(s_*) or 𝒦_A^0 after a parameter of at most Cθ′, at a point of 𝒯_A^0; so w lies within Cθ′ of\nthe compact set 𝒯_A^0 and, for θ small, in 𝒯_A. So family A enters the other rows only through terms bounded by\nκ_A^(1/2) |z|."
+ },
+ {
+  "id": "RWM2-lem-end",
+  "file": "83-localised-data.md",
+  "old": "U_2 = U_1 on T_N for every N, hence on R′ ∩ {ũ < a, ṽ < b}, and on R′ by continuity. ∎",
+  "new": "U_2 = U_1 on T_N for every N, hence on R′ ∩ {ũ < a, ṽ < b}, and on R′ by continuity. By the above with s_* = 1, the\ndensity of A of U_2 vanishes on T_N ∖ 𝒯_A for every N, hence on R′ ∖ 𝒯_A, 𝒯_A being closed. ∎"
+ },
+ {
+  "id": "RWM2-a",
+  "file": "83-localised-data.md",
+  "old": "Cε of the background's in C^(k−4); the further phases and densities are carried by Ψ, the curves of −g⁻¹du_A from 𝒦_A′\nbeing those of P_A, and Ψ is the identity with its differential on N, so they induce the data. This gives (a) and (b),",
+  "new": "Cε of the background's in C^(k−4); the further phases and densities are carried by Ψ, the curves of −g⁻¹du_A from 𝒦_A′\nbeing those of P_A, and q_A vanishes off these curves in Q1 × S³: it is carried by the curves from 𝒦_A (the proof of\n[[lem:loc-t5-constraints]]), and one from a point of 𝒦_A outside 𝒦_A′, where v > v_1 or u > u_1, keeps u_in > v_1 or\nu_out > u_1, du_in(P_A) = −g(P_in, P_A) and du_out(P_A) being nonnegative. Ψ is the identity with its differential on N,\nso they induce the data. This gives (a) and (b),"
+ },
+ {
+  "id": "RWM2-c",
+  "file": "83-localised-data.md",
+  "old": ":= Φ(Q1′) = [0, u_1′] × [0, v_1′] × S³ in the coordinates (ũ, ṽ, ω̃), U_2 := U, and, for each further family, 𝒦_A″ :=\nthe union of the η-neighbourhood of 𝒦_A in N and of the caps within δ_2 of the axes of the A-sections through its points\nwithin δ_2 of the axes, with η and δ_2 so small that this set lies in the interior of 𝒦_A′ and satisfies the conditions\nthere for U_1, for ε and ε_2 small, as these hold with a margin for the background, and 𝒦_A^+ a compact neighbourhood of\n𝒦_A″ in the interior of 𝒦_A′, on which U and the state of g̃ agree with all derivatives. The phases of A of U_1 and of U\nare defined on a neighbourhood of the union of the curves of P_1^A in R′ from 𝒦_A^+, that of U_1 by the hypothesis on\n𝒯_A^g and that of U by [[lem:loc-t5-constraints]], for ε and ε_2 small by continuous dependence on the field; and both\ndensities vanish off 𝒯_A, being carried by curves from 𝒦_A, which lie in 𝒯_A for ε and ε_2 small. So U = U_1 on R′, and\nstep (4) of the proof of [[lem:loc-axis-unique]] concludes, the further phases and densities being carried along.",
+  "new": ":= Φ(Q1′) = [0, u_1′] × [0, v_1′] × S³ in the coordinates (ũ, ṽ, ω̃), U_2 := U, and, for each further family, 𝒦_A^0 :=\n𝒦_A ∩ R′, the part of 𝒦_A in the past faces, 𝒦_A″ := the union of the η-neighbourhood of 𝒦_A^0 in the past faces and of\nthe caps within δ_3 of the axes of the A-sections of U_1 through its points within δ_3 of the axes (δ_3 in place of the\nδ_2 there), and 𝒦_A^+ a compact neighbourhood of 𝒦_A″ in the past faces lying in the interior of 𝒦_A′, on which U and\nthe state of g̃ agree with all derivatives. For ε and ε_2 small, depending only on 𝒦_A′, the ů_A and the background,\nfamily A of U_1 crosses the faces on 𝒦_A′, as the background's does with a margin by (F-b), and the caps within δ_3 of\nthe axes of its sections through points within δ_3 of the axes lie within Cδ_3 of these points; so for η and δ_3 small\n𝒦_A″ lies in the interior of 𝒦_A′ and satisfies the conditions there for U_1, (F-a) holding for 𝒦_A′. η and δ_3 may\ndepend on how deep 𝒦_A lies in 𝒦_A′, but they enter only [[lem:loc-t5-uniqueness]], which assumes no smallness. The\nphases of A of U_1 and of U are defined on a neighbourhood of the union of the curves of P_1^A in R′ from 𝒦_A^+, that of\nU_1 by the hypothesis on 𝒯_A^g and that of U by [[lem:loc-t5-constraints]], on the curves of P_A from 𝒦_A^♯, which\ncontains the points of N within η_2 of 𝒦_A′, for ε and ε_2 small depending on η_2, by continuous dependence on the\nfield. The density of U_1 vanishes off 𝒯_A, being carried by the curves of P_1^A from 𝒦_A′ and vanishing on 𝒦_A′ ∖ 𝒦_A;\nthat of U vanishes on the past faces off 𝒦_A^0, and the phase of U is defined near its support, which lies in the 𝒯_A of\n[[lem:loc-t5-constraints]]. So U = U_1 on R′, with the densities, and step (4) of the proof of [[lem:loc-axis-unique]]\nconcludes, the further phases and densities being carried along."
+ }
+]

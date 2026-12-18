@@ -1,0 +1,48 @@
+ok        h_P' = (kappa/4) t^(-5/4)
+ok        h_P'' = (5/4) h_P'/t
+ok        g0^{-1}(dv,dv) = 0
+ok        g0^{-1}(dv,dtau) = -1
+ok        g0^{-1}(dPhi_B,dPhi_B) = -2h' - h'^2 (1 + mu/r^2)
+ok        eq:wave-operator-vr agrees with the Cartesian operator
+ok        (tau,v) form of the operator (lem:past-commutator) agrees
+ok        control: dropping -2 d_r L0 is detected
+ok        Psi transport (c0 = 2) identity
+ok        control: sign of the 3 r^-2 d_r phi term
+ok        eq:psi-prime-transport bookkeeping (L0 X absorbed)
+ok        (c): box(r^-p F) = (3-2p) r^(-p-1) F' + r^(-p-2)[(1-mu/r^2)p(p+1) - 3p - c]F
+ok        (c): r^(3/2) F is annihilated by ell + 3/(2r)
+ok        (d): (ell + 3/(2r))(r^(1-q) A) = (5/2 - q) r^(-q) A
+ok        (d): logarithm at q = 5/2
+ok        (d): integral formula gives -r^(1-q)/(q - 5/2) for f = r^-q
+ok        stage 0: (ell + 3/(2r))(r^-2 a) = -1/2 r^-3 a
+ok        stage m: -1/2 box(r^-2 M) = r^-3 M'/2 + r^-4 (bounded) M, so r^-3 S_(m,3) + E_4 when M' = 2 S_(m,3)
+ok        stage m: ell(-1/2 r^-1 M) = 1/2 r^-2 M
+ok        stage m: (ell + 3/(2r))(-2 r^-2 K) = r^-3 K
+ok        classes: r^(-3/2) int_r^oo r'^(3/2) r'^(-7/2) = r^(-5/2)
+ok        int_t^oo t'^(-3/2) = 2 t^(-1/2)
+ok        int_t^oo t'^(-5/2) = (2/3) t^(-3/2)
+ok        far region: lambda^-1 * 2 T^(-1/2) = 2 at T = lambda^-2
+ok        near region: int_t^oo t'^(-1-s) = t^(-s)/s
+ok        near region: nonlinear exponent lambda^-5 (lambda^(-2b-1))^2 = lambda^(-7-4b)
+ok        exponents: K'-8-4b0 >= 1, K'-2b0-1 >= K+2, K'-2b0 >= K+3, 2K'-5 > K'
+ok        near region: d/dx (x^b/b - log x) = (x^b - 1)/x
+ok        near region: x^b/b - log x = 1/b at x = 1
+ok        radial eigenvalue lower bound 1 - 2*7/20 = 3/10
+ok        angular |2 lambda sigma / r| <= 2/10 = 1/5
+ok        f-line: data part is (t/t_n)^(3/2) f_n, forcing part 2 C A_e (t/t_n)(1 - (t/t_n)^(1/2))
+ok        the forcing part is not O((t/t_n)^(3/2)) as t_n -> oo: ratio -> oo
+ok        example: forcing of L2 size eps gives ||psi|| ~ 2 eps r sqrt(d), i.e. ~ t/t_n for eps = 1/t_n (not (t/t_n)^(3/2))
+ok        (a): a^2 + ab + b^2 = 3(c^4 Dc^2 + s^4 Ds^2 - c^2 s^2 Dc Ds)
+ok        (a): (4/3)(A h/3)^2 (a^2+ab+b^2) = (4/9) A^2 h^2 (...)
+ok        h^2 (c^4 + s^4) = 1
+ok        <h^2 c^4> = 1/2
+ok        <h^2 s^4> = 1/2
+ok        <h^2 c^2 s^2> = pi/4 - 1/2
+ok        (b): S^3 mean by quadrature in the Hopf angle = (2/9) A^2 (Dc^2 + Ds^2 + (1 - pi/2) Dc Ds), |diff| = 0.0
+ok        (b): Dc^2 + Ds^2 = env^2 + lam^2 env'^2
+ok        (b): Dc Ds = 1/2 (lam^2 env'^2 - env^2) sin(2v/lam) + lam env env' cos(2v/lam)
+ok        (c): d/dv(boundary terms) + (lam^2/4)(env'^2 - env env'') sin(2v/lam) = oscillating bracket
+ok        control: (c) with env'^2 + env env'' in the last term fails
+ok        (c): (lam^2/4) int (env'^2 - env env'') sin(2v/lam) / lam^3 bounded: 0.166, 0.4284, -0.1057
+ok        amplitude (2/9)(lam/4) = lam/18
+PASS

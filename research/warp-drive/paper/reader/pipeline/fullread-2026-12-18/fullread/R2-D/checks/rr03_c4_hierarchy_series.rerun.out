@@ -1,0 +1,38 @@
+Part A: R_rr prec 20  R_rth prec 16
+  R_rr s^5: -3*b1(v, theta)
+  R_rr s^6: -6*b2(v, theta)
+  R_rr s^7: -9*b3(v, theta)
+  R_rr s^8: -12*b4(v, theta)
+  R_rr s^9: -15*b5(v, theta)
+  R_rr s^10: -9*(4*b6(v, theta) + p3(v, theta)**2 + p3(v, theta)*q3(v, theta) + q3(v, theta)**2)/2
+  R_rth s^1: 7*u1(v, theta)/8
+  R_rth s^2: -3*(b1(v, theta)*u1(v, theta) - u2(v, theta))/2
+  R_rth s^3: (10*b1(v, theta)**2*u1(v, theta) - 20*b1(v, theta)*u2(v, theta) - 10*b2(v, theta)*u1(v, theta) + 15*u3(v, theta) + 28*Derivative(b1(v, theta), theta))/8
+  R_rth s^4: (-2*b1(v, theta)**3*u1(v, theta) + 6*b1(v, theta)**2*u2(v, theta) + 6*b1(v, theta)*b2(v, theta)*u1(v, theta) - 9*b1(v, theta)*u3(v, theta) - 6*b2(v, theta)*u2(v, theta) - 3*b3(v, theta)*u1(v, theta) - 3*p3(v, theta)*u1(v, theta) - 3*q3(v, theta)*u1(v, theta) + 6*u4(v, theta) + 12*Derivative(b2(v, theta), theta))/3
+  R_rth s^5: (2*b1(v, theta)**4*u1(v, theta)*sin(theta)*cos(theta) - 8*b1(v, theta)**3*u2(v, theta)*sin(theta)*cos(theta) - 12*b1(v, theta)**2*b2(v, theta)*u1(v, theta)*sin(theta)*cos(theta) + 18*b1(v, theta)**2*u3(v, theta)*sin(theta)*cos(theta) + 24*b1(v, theta)*b2(v, theta)*u2(v, theta)*sin(theta)*cos(theta) + 12*b1(v, theta)*b3(v, theta)*u1(v, theta)*sin(theta)*cos(theta) + 12*b1(v, theta)*p3(v, theta)*u1(v, theta)*sin(theta)*cos(theta) + 12*b1(v, theta)*q3(v, theta)*u1(v, theta)*sin(theta)*cos(theta) - 24*b1(v, theta)*u4(v, theta)*sin(theta)*cos(theta) + 6*b2(v, theta)**2*u1(v, theta)*sin(theta)*cos(theta) - 18*b2(v, theta)*u3(v, theta)*sin(theta)*cos(theta) - 12*b3(v, theta)*u2(v, theta)*sin(theta)*cos(theta) - 6*b4(v, theta)*u1(v, theta)*sin(theta)*cos(theta) - 12*p3(v, theta)*u2(v, theta)*sin(theta)*cos(theta) - 24*p3(v, theta)*sin(theta)**2 + 12*p3(v, theta)*cos(theta)**2 - 6*p4(v, theta)*u1(v, theta)*sin(theta)*cos(theta) - 12*q3(v, theta)*u2(v, theta)*sin(theta)*cos(theta) - 12*q3(v, theta)*sin(theta)**2 + 24*q3(v, theta)*cos(theta)**2 - 6*q4(v, theta)*u1(v, theta)*sin(theta)*cos(theta) + 15*u5(v, theta)*sin(theta)*cos(theta) + 36*sin(theta)*cos(theta)*Derivative(b3(v, theta), theta) + 12*sin(theta)*cos(theta)*Derivative(p3(v, theta), theta) + 12*sin(theta)*cos(theta)*Derivative(q3(v, theta), theta))/(8*sin(theta)*cos(theta))
+  R_rth s^6: (-2*b1(v, theta)**5*u1(v, theta)*sin(theta)*cos(theta) + 10*b1(v, theta)**4*u2(v, theta)*sin(theta)*cos(theta) + 20*b1(v, theta)**3*b2(v, theta)*u1(v, theta)*sin(theta)*cos(theta) - 30*b1(v, theta)**3*u3(v, theta)*sin(theta)*cos(theta) - 60*b1(v, theta)**2*b2(v, theta)*u2(v, theta)*sin(theta)*cos(theta) - 30*b1(v, theta)**2*b3(v, theta)*u1(v, theta)*sin(theta)*cos(theta) - 30*b1(v, theta)**2*p3(v, theta)*u1(v, theta)*sin(theta)*cos(theta) - 30*b1(v, theta)**2*q3(v, theta)*u1(v, theta)*sin(theta)*cos(theta) + 60*b1(v, theta)**2*u4(v, theta)*sin(theta)*cos(theta) - 30*b1(v, theta)*b2(v, theta)**2*u1(v, theta)*sin(theta)*cos(theta) + 90*b1(v, theta)*b2(v, theta)*u3(v, theta)*sin(theta)*cos(theta) + 60*b1(v, theta)*b3(v, theta)*u2(v, theta)*sin(theta)*cos(theta) + 30*b1(v, theta)*b4(v, theta)*u1(v, theta)*sin(theta)*cos(theta) + 60*b1(v, theta)*p3(v, theta)*u2(v, theta)*sin(theta)*cos(theta) + 30*b1(v, theta)*p4(v, theta)*u1(v, theta)*sin(theta)*cos(theta) + 60*b1(v, theta)*q3(v, theta)*u2(v, theta)*sin(theta)*cos(theta) + 30*b1(v, theta)*q4(v, theta)*u1(v, theta)*sin(theta)*cos(theta) - 75*b1(v, theta)*u5(v, theta)*sin(theta)*cos(theta) + 30*b2(v, theta)**2*u2(v, theta)*sin(theta)*cos(theta) + 30*b2(v, theta)*b3(v, theta)*u1(v, theta)*sin(theta)*cos(theta) + 30*b2(v, theta)*p3(v, theta)*u1(v, theta)*sin(theta)*cos(theta) + 30*b2(v, theta)*q3(v, theta)*u1(v, theta)*sin(theta)*cos(theta) - 60*b2(v, theta)*u4(v, theta)*sin(theta)*cos(theta) - 45*b3(v, theta)*u3(v, theta)*sin(theta)*cos(theta) - 30*b4(v, theta)*u2(v, theta)*sin(theta)*cos(theta) - 15*b5(v, theta)*u1(v, theta)*sin(theta)*cos(theta) - 45*p3(v, theta)*u3(v, theta)*sin(theta)*cos(theta) - 30*p4(v, theta)*u2(v, theta)*sin(theta)*cos(theta) - 120*p4(v, theta)*sin(theta)**2 + 60*p4(v, theta)*cos(theta)**2 - 15*p5(v, theta)*u1(v, theta)*sin(theta)*cos(theta) - 45*q3(v, theta)*u3(v, theta)*sin(theta)*cos(theta) - 30*q4(v, theta)*u2(v, theta)*sin(theta)*cos(theta) - 60*q4(v, theta)*sin(theta)**2 + 120*q4(v, theta)*cos(theta)**2 - 15*q5(v, theta)*u1(v, theta)*sin(theta)*cos(theta) + 45*u6(v, theta)*sin(theta)*cos(theta) + 150*sin(theta)*cos(theta)*Derivative(b4(v, theta), theta) + 60*sin(theta)*cos(theta)*Derivative(p4(v, theta), theta) + 60*sin(theta)*cos(theta)*Derivative(q4(v, theta), theta))/(30*sin(theta)*cos(theta))
+(0): b1, b2, u1, u2 = [0, 0, 0, 0]
+(i): b3..b6 = [0, 0, 0, -(p3(v, theta)**2 + p3(v, theta)*q3(v, theta) + q3(v, theta)**2)/4] ; b6 + (p^2+pq+q^2)/4 = 0
+(ii): u3, u4 = 0 0
+      u5 - stated = 0  ; u6 - stated = 0
+      R_rth s^5 - displayed = 0  ; s^6 - displayed = 0
+Part B: R_vr prec 16
+  R_vr s^5: 3*w1(v, theta)/8
+  R_vr s^6: w2(v, theta)/2
+  R_vr s^7: (-2*u5(v, theta)*sin(theta)**2 + 2*u5(v, theta)*cos(theta)**2 + 3*w3(v, theta)*sin(theta)*cos(theta) + 2*sin(theta)*cos(theta)*Derivative(u5(v, theta), theta))/(8*sin(theta)*cos(theta))
+(iii): w1, w2 = 0 0 ; w3 + (2/3) div u5 = 0
+(iv): R_22 prec 12: {1: 0, 2: -Derivative(p4(v, theta), v) - Derivative(q4(v, theta), v)}
+(iv): R_33 prec 12: {1: 0, 2: cos(theta)**2*Derivative(p4(v, theta), v)}
+(iv): R_44 prec 12: {1: 0, 2: sin(theta)**2*Derivative(q4(v, theta), v)}
+(iv): R_23 prec 999998: {}
+(iv): R_24 prec 999998: {}
+(iv): R_34 prec 999998: {}
+(v): R_vv prec 14
+  R_vv s^3: 0
+  R_vv s^4: 0
+  R_vv s^5: -(-sin(theta)**2*sin(2*theta) + 2*sin(theta)*sin(2*theta)*cos(theta)*tan(theta) - 2*sin(theta)*cos(theta) + sin(2*theta)*cos(theta)**2)*Derivative(u5(v, theta), v)/(sin(theta)*sin(2*theta)*cos(theta))
+  R_vv s^6: -(-2*sin(theta)**2*Derivative(u6(v, theta), v) + 4*sin(theta)*cos(theta)*Derivative(p3(v, theta), v)**2 + 4*sin(theta)*cos(theta)*Derivative(p3(v, theta), v)*Derivative(q3(v, theta), v) + 4*sin(theta)*cos(theta)*Derivative(q3(v, theta), v)**2 + 3*sin(theta)*cos(theta)*Derivative(w4(v, theta), v) + 2*sin(theta)*cos(theta)*Derivative(u6(v, theta), theta, v) + 2*cos(theta)**2*Derivative(u6(v, theta), v))/(2*sin(theta)*cos(theta))
+(v): d_v M - right side of eq:bondi-law-div (M = -w4) = 0
+(v): R_vv s^5 after (iii) = 0
+     R_vv s^5 - displayed = 0 ; s^6 - displayed = 0
+c4 EXIT 0 (873 s)

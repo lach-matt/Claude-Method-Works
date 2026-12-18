@@ -1,0 +1,44 @@
+[
+ {
+  "id": "RR26-x1",
+  "file": "chapters/42-s23-augmentation.md",
+  "old": "τ_i(ε) = 1 + η_2 + iε_ind − (2 + i)ε",
+  "new": "τ_i(ε) = 1 + η_2 + iε_g − (2 + i)ε"
+ },
+ {
+  "id": "RR26-x2",
+  "file": "chapters/42-s23-augmentation.md",
+  "old": "τ_i(ε) = 1 + ε_+ + iε_ind − (5 + i)ε",
+  "new": "τ_i(ε) = 1 + ε_+ + iε_g − (5 + i)ε"
+ },
+ {
+  "id": "RR26-x3",
+  "file": "chapters/43-s24-tame.md",
+  "old": "(the margin ε_ind − ε)",
+  "new": "(the margin ε_g − ε)"
+ },
+ {
+  "id": "RR26-x4",
+  "file": "chapters/43-s24-tame.md",
+  "old": "each raises the order by at least ε_ind − ε",
+  "new": "each raises the order by at least ε_g − ε"
+ },
+ {
+  "id": "RR26-x5",
+  "file": "chapters/43-s24-tame.md",
+  "old": "steps rising by ε_ind, and the level-3 loop",
+  "new": "steps rising by at least ε_g, and the level-3 loop"
+ },
+ {
+  "id": "RR26-x6",
+  "file": "chapters/43-s24-tame.md",
+  "old": "tf-weights ≥ 1 + ε_+ + ε_ind − ε",
+  "new": "tf-weights ≥ 1 + ε_+ + ε_g − ε"
+ },
+ {
+  "id": "RR26-x7",
+  "file": "chapters/71-explicit-constants.md",
+  "old": "the bounds on it there give ε < ¼: ε < ½ε_g < ¼ in [[lem:iii-i8-3-2]], 2ε < ε_+ − η_2 in [[sec:iii-i11-1]], and\n5ε ≤ 5ε_1 < ε_+ in [[sec:iii-j2-1]], with ε_+ < δ_♯ < ¼ ([[eq:iii-i9-1-1]]). So β_sctf = 3/2 − ε ∈ (1, 3/2) at every\napplication; and an application at another sctf-weight in [1, 3/2), such as the weight 3/2 − 2ε of the level-3\nsolution, has ℓ = 1 as well, by the first part of the proof. ∎",
+  "new": "the bounds on it there give ε < ¼: ε < ½ε_Υ < ¼ in [[prop:iii-i6-2-1]], ε < ½ε_g < ¼ in [[lem:iii-i8-3-2]],\n2ε < ε_+ − η_2 in [[sec:iii-i11-1]], and 5ε ≤ 5ε_1 < ε_+ in [[sec:iii-j2-1]], with ε_+ < δ_♯ < ¼ ([[eq:iii-i9-1-1]]).\nSo β_sctf = 3/2 − ε ∈ (1, 3/2) at every application; and an application at another sctf-weight in [1, 3/2), such as\nthe weight 3/2 − 2ε of the level-3 solution, has ℓ = 1 as well, by the first part of the proof. ∎"
+ }
+]

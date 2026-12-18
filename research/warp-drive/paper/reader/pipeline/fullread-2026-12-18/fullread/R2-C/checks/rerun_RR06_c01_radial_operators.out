@@ -1,0 +1,13 @@
+Delta_e = rho^2(-(rho d)^2 + 2 rho d + Delta_S): True
+indicial roots of Delta_e: [-l, l + 2] True
+r^3 |dr| = rho^-4 |drho/rho|: True
+conjugation formula: True
+N_tf(s) = Delta_e - 2is(d_r + 3/(2r)): True
+Bessel substitution, order l+1: True
+1 + l(l+2) = (l+1)^2: True
+I(2 - conj iota)^dagger expansion (eq:i-c-3-5): True
+iota = 2 - conj(mu)  =>  2 - conj(iota) = mu: True
+
+real	0m1.056s
+user	0m0.656s
+sys	0m0.038s

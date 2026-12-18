@@ -1,0 +1,11 @@
+ok      z-line: C int s^-3/2 (t_n/s)^(1/2) t_n^-1 ds = C t_n^-1/2 (1/t - 1/t_n)
+ok      ... and t_n * that is unbounded as t_n -> oo at fixed t (so z is not O(1/t_n))
+ok      ... while sqrt(t_n) * that stays bounded (z is O(t_n^-1/2 / t))
+   corrected: O(1) couplings [('e', 'f'), ('e', 'p'), ('f', 'p'), ('p', 'z')]; undominated []; cycle False
+ok      corrected sizes close (no undominated term, O(1) couplings acyclic)
+   as printed: O(1) couplings [('e', 'p'), ('f', 'p')]; undominated [('f', 'e', (Fraction(-1, 1), Fraction(1, 1))), ('z', 'p', (Fraction(-1, 2), Fraction(-1, 1)))]; cycle False
+ok      control: the sizes as printed do not close (must fail to close)
+   referee patch: O(1) couplings [('e', 'f'), ('e', 'p'), ('f', 'p')]; undominated [('z', 'p', (Fraction(-1, 2), Fraction(-1, 1)))]; cycle False
+ok      the sizes of the referee's patch (f ~ t/t_n, e and z ~ 1/t_n) do not close either
+ok      each corrected size -> 0 as t_n -> oo at fixed t
+PASS

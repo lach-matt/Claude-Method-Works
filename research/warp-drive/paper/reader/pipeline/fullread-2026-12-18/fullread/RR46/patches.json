@@ -1,0 +1,38 @@
+[
+ {
+  "id": "RR46-m1",
+  "file": "82-vlasov.md",
+  "old": "{r ≥ 2} × [−0.65, 0.65]; only its values on a neighbourhood in Ω × S¹ of the (x, α) with x in the tubes of the set S",
+  "new": "{r ≥ 2, |ϑ − π/4| ≤ 0.6} × [−0.65, 0.65], where ϑ, and so u, is smooth; only its values on a neighbourhood in Ω × S¹\nof the (x, α) with x in the tubes of the set S"
+ },
+ {
+  "id": "RR46-m1b",
+  "file": "82-vlasov.md",
+  "old": "neighbourhood ({r > 2} × (−0.65, 0.65)) ∩ (Ω × S¹) of 𝒟(S).",
+  "new": "neighbourhood ({r > 2, |ϑ − π/4| < 0.6} × (−0.65, 0.65)) ∩ (Ω × S¹) of 𝒟(S), in which |ϑ − π/4| ≤ 0.5775\nby the bound on ϑ in (V2) below."
+ },
+ {
+  "id": "RR46-n1",
+  "file": "82-vlasov.md",
+  "old": "harmonics e^(i j·θ) with |j|₁ ≤ m + 2, and a harmonic",
+  "new": "harmonics e^(i j·θ) with |j|₁ ≤ 2(m + 2), and a harmonic"
+ },
+ {
+  "id": "RR46-n2",
+  "file": "82-vlasov.md",
+  "old": "   have the phases ν_A u_A ± ν_B u_B, with d(ν_A u_A ± ν_B u_B) ≠ 0, since du_A, du_B are null and not parallel on the\n   overlaps by (ii′); they tend to zero as λ → 0 at fixed n, by non-stationary phase.",
+  "new": "   have the phases k ν_A u_A ± k′ ν_B u_B, k, k′ ∈ {1, 2}, with nonzero differentials, since du_A, du_B are null and\n   not parallel on the overlaps by (ii′); they tend to zero as λ → 0 at fixed n, by non-stationary phase."
+ },
+ {
+  "id": "RR46-n3",
+  "file": "82-vlasov.md",
+  "old": "any other family have the phases ν ϕ_𝔨 ± ν′ u′, with nonzero differentials, the covectors being null and not parallel on\nthe overlaps by (ii′), and they tend to zero at fixed n by non-stationary phase. With [[prop:vlasov-radial-background]]",
+  "new": "any other family have the phases k ν ϕ_𝔨 ± k′ ν′ u′, k, k′ ∈ {1, 2}, with nonzero differentials, the covectors being\nnull and not parallel on the overlaps by (ii′), and they tend to zero at fixed n by non-stationary phase. With\n[[prop:vlasov-radial-background]]"
+ },
+ {
+  "id": "RR46-n4",
+  "file": "82-vlasov.md",
+  "old": "symmetric 2-tensor field on a\nneighbourhood of a point x0 of the axis {ρ2 = 0}, invariant",
+  "new": "symmetric 2-tensor field near a\npoint x0 of the axis {ρ2 = 0} with r(x0) > 0, invariant"
+ }
+]

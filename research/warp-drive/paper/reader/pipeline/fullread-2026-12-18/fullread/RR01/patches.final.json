@@ -1,0 +1,74 @@
+[
+ {
+  "id": "RR01-m1",
+  "file": "03-theorems.md",
+  "old": "columns that reach across it, the spheres with r ≤ √μ(v) − C λ being trapped and those with r ≥ √μ(v) + C λ\n   untrapped: no inner zero, and the zero converges to √μ at O(λ) ([[prop:one-zero]]).",
+  "new": "columns with √μ(v) ≤ v − τ0 − δ1, δ1 > 0 as in [[prop:one-zero]], the spheres with r ≤ √μ(v) − C λ being\n   trapped and those with r ≥ √μ(v) + C λ untrapped: no inner zero, and the zero converges to √μ at O(λ)\n   ([[prop:one-zero]])."
+ },
+ {
+  "id": "RR01-n1",
+  "file": "05-inequalities.md",
+  "old": "    0 < λ ≤ λ1 := min(1, δ0)/10. ",
+  "new": "    0 < λ ≤ λ_Ω := min(1, δ0)/10."
+ },
+ {
+  "id": "RR01-n1",
+  "file": "05-inequalities.md",
+  "old": "2λ1/a] (angularly).",
+  "new": "2λ_Ω/a] (angularly)."
+ },
+ {
+  "id": "RR01-n1",
+  "file": "05-inequalities.md",
+  "old": "λ/(b − a) ≤ λ1/(1 + δ0) ≤ 1/20",
+  "new": "λ/(b − a) ≤ λ_Ω/(1 + δ0) ≤ 1/20"
+ },
+ {
+  "id": "RR01-n1",
+  "file": "05-inequalities.md",
+  "old": "ones are at least 1 − 2λ1/(1/3) ≥ 1 − 3/5 = 2/5, and at most 1 + 2λ1/a.",
+  "new": "ones are at least 1 − 2λ_Ω/(1/3) ≥ 1 − 3/5 = 2/5, and at most 1 + 2λ_Ω/a."
+ },
+ {
+  "id": "RR01-n1",
+  "file": "06-uniform-existence.md",
+  "old": "and 0 < λ ≤ λ1\n:= min(1, δ0)/10 ([[eq:lambda-one]])",
+  "new": "and 0 < λ ≤ λ_Ω\n:= min(1, δ0)/10 ([[eq:lambda-one]])"
+ },
+ {
+  "id": "RR01-n1",
+  "file": "09-past-construction.md",
+  "old": "and 0 < λ ≤ min(λ1, d0/20) with\nλ1 := min(1, δ0)/10 as in [[eq:lambda-one]].",
+  "new": "and 0 < λ ≤ min(λ_Ω, d0/20) with\nλ_Ω := min(1, δ0)/10 as in [[eq:lambda-one]]."
+ },
+ {
+  "id": "RR01-n1",
+  "file": "09-past-construction.md",
+  "old": "for 0 < λ ≤ min(λ1, d0/20), with constants independent of τ,",
+  "new": "for 0 < λ ≤ min(λ_Ω, d0/20), with constants independent of τ,"
+ },
+ {
+  "id": "RR01-n1",
+  "file": "85-equality-edge.md",
+  "old": "(c) λ_P is the least of λ1 and d0/20",
+  "new": "(c) λ_P is the least of λ_Ω and d0/20"
+ },
+ {
+  "id": "RR01-n1",
+  "file": "85-equality-edge.md",
+  "old": "hold for every λ ≤ min(λ1, d0/20). ∎",
+  "new": "hold for every λ ≤ min(λ_Ω, d0/20). ∎"
+ },
+ {
+  "id": "RR01-r2-1",
+  "file": "00-front.md",
+  "old": "has one zero on each column crossing the horizon, converging\nto it at O(λ)",
+  "new": "has one zero on each column that crosses the horizon by a\nfixed margin, converging to the horizon\nat O(λ)"
+ },
+ {
+  "id": "RR01-r2-2",
+  "file": "82-vlasov.md",
+  "old": "and for λ ≤ λ1 the terms λ[h] change them by at most half.",
+  "new": "and for λ small enough the terms λ[h] change them by at most half."
+ }
+]

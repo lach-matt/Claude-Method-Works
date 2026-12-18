@@ -1,0 +1,7 @@
+PASS A1 H = rho^-1 H_(l_inf) - m l_inf rho^-2 H_rho (generic l, rho, m)
+PASS A2 on Char (l = 0): H = rho^-1 H_(l_inf)
+PASS A3 control: the opposite sign of the correction term fails
+   worst ratio |H| / (|d l_inf| + |l_inf|) = 1.9999
+PASS B1 |H| <= C(|d l_inf| + |l_inf|) on S* with C = 10 (2000 random points)
+PASS C1 control: radial point, induced field 0 on S* though d l_inf = 1 there
+5 PASS, 0 FAIL

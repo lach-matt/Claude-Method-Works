@@ -1,0 +1,21 @@
+RR12-M1	W-RR12	lem:ii-f-3-4 (c)/(e), prop:ii-f-3-1: b+ sign on a neighbourhood, not just on dSigma
+RR07-m1	R2-C	prop:ii-a-7-4 isomorphism, onto step (short)
+RR07-r2-1	C-C	prop:ii-a-7-4 onto by duality (R2-C new text, 90%)	CONFIRMED WITH CHANGES 2776014e
+RR12-M1	W-RR12 done	route B, patches ce6039d3 (6); reader R-W-RR12 next; s01 prop:i-a-5-2 (d) same-kind gap reported
+RR12-M1	C-W12 confirming	R-W-RR12 final 4e61ea1d (10) after RR12 final 91d4e7cb; s01 M closed at ~75%; N-S04 checks thm:ii-a1-5-4 uses
+RR49-M1	Ch 53 83:3372-3381,3437-3440,3762-3765	q^_A not supported in B_A when K_A meets S_c	W-RR49 done (2e224de8, ~90%); R2-Z confirmed REPAIR NEEDED; R-W-RR49 reading
+RR44-r2-n	Ch 51 81:269/281, Ch 52	S_A names both the support sets and the (Aug3) function; rename across chapters	open (n); decide at merge
+N-S04-M1	Ch 14 thm:ii-a1-5-4 uses in Ch 16/17/19 (7 sites), Ch 49 (D5)	neighbourhood sign for (B) not established; constructed orders fine	W-NS04 writing; R2-AF testing
+RR12-M1	CLOSED (confirmed)	C-W12 CONFIRM 4ff33a2d; patches.final af6698dc (12) in run.sh as --extra; Ch 18 ~88%, s01 ~85%, later uses ~90%
+RR49-M1	REPAIR CONFIRMED by reader	R-W-RR49 final 03b8f129 in run.sh; confirm step to cover RW49-m1/n1 with the RW49-m2 repair
+RW49-m2	Ch 53 RR49-r2-2, thm:loc-t5 dependence clause	l_A (and C) depend on depth of K_A in K_A' via r2-2's interior clause; repair: choose l_A from K_A' alone (E_A), or widen dependence list	W-RW49M2 to write
+RR45-M1	C-X rewrite, reader R-CX	C-X final 5e900a34 via OVERRIDES; R-CX reading (residual: near-B bound reuses first two terms of lem:class-leaf-states (b))
+N-S04-M1	W-NS04 written, reader R-W-NS04	patches 973cbfd0 (17) tested in run_trialNS.sh only, not yet in run.sh
+RW49-m2	W-RW49M2 written (route 2, statement change), reader R-W-RW49M2	patches 23d69903 (10) tested in run_trial16.sh only; F2, F3, n found by writer; 03-theorems 380-390 and 90-scope 212-230 summaries to check
+RR45-M1	CLOSED (confirmed)	R-CX final 5142a8f2 (8) via OVERRIDES RR45; n-only changes checked by coordinator
+N-S04-M1	R-W-NS04 confirmed with 3 additions; C-NS04 confirming	R-W-NS04 final 167e3196 (20) in run_trial18.sh
+RW49-m2	route 1' (statement kept) under reading by R-RWM2; fallback route 2 (W-RW49M2, read)	R-W-RR49 changes confirmed (RR49-M1 CLOSED)
+RR49-M1	CLOSED (confirmed)	R-W-RR49 final 03b8f129 confirmed by R-W-RW49M2 (e)
+N-S04-M1	CLOSED (confirmed)	C-NS04 final f3854ff5 (21) in run.sh
+N-S06	Ch 16 Step 6 (s06:1101) prop:ii-d-3-6 at t_(*,-)=1/2 outside Omega near scri+	tentative m (~70%), pre-existing	N-S06 settling/writing
+RR44-r2-n	DECIDED	sets renamed to sans-serif S (xopen-rename.json, 57 patches) in run.sh

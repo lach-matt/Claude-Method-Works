@@ -1,0 +1,26 @@
+[
+ {
+  "id": "RR61-n1",
+  "file": "87-ten-l5.md",
+  "old": "needs only the quantities of orders zero and one, which",
+  "new": "needs only the values and the first derivatives, which"
+ },
+ {
+  "id": "RR61-n1",
+  "file": "87-ten-l5.md",
+  "old": "bound the quantities of orders\nzero and one, without the factor",
+  "new": "bound the values and the first\nderivatives, without the factor"
+ },
+ {
+  "id": "RR61-n1",
+  "file": "87-ten-l5.md",
+  "old": "the quantities of\norders zero and one are bounded",
+  "new": "the values and\nthe first derivatives are bounded"
+ },
+ {
+  "id": "RR61-n1",
+  "file": "87-ten-l5.md",
+  "old": "the others need the quantities of orders\nzero and one, which carry neither",
+  "new": "the others need the values and the first\nderivatives, which carry neither"
+ }
+]

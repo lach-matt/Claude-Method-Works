@@ -1,0 +1,32 @@
+[
+ {
+  "id": "RR48m1",
+  "file": "83-localised-data.md",
+  "old": "let ů be a smooth\nclass solution near Σ_s, and let δ, the balls 𝔅 ⊂ 𝔅′ and C_L be those of [[lem:class-leaf-differences]] and",
+  "new": "let ů be a smooth\nG-invariant state near Σ_s whose p_A are minus the differentials of null phases and whose Θ_A are div P_A,\nfor instance a class solution, and let δ, the balls 𝔅 ⊂ 𝔅′ and C_L be those of [[lem:class-leaf-differences]] and"
+ },
+ {
+  "id": "RR48n1",
+  "file": "83-localised-data.md",
+  "old": "of the corner circle {(u_c, v_c)} × (0, π/2)",
+  "new": "of the corner segment {(u_c, v_c)} × (0, π/2)"
+ },
+ {
+  "id": "RR48n2",
+  "file": "83-localised-data.md",
+  "old": "[[eq:loc-double-null]] and for the Lorentzian metrics C⁰-close to g_e; so these pieces are spacelike, with 𝒰^♯ to their\npast. (3) Every slice of 𝒰^♯, of P ∩ 𝒰^♯ and of 𝔗(s) is a union of spheres {(u, v)} × S³, these sets being defined by",
+  "new": "[[eq:loc-double-null]] and for the Lorentzian metrics C⁰-close to g_e; so these pieces are spacelike, with 𝒰^♯ to the\nfuture of Σ_init and to the past of the other pieces. (3) Every slice of 𝒰^♯, of P ∩ 𝒰^♯ and of 𝔗(s) is a union of\nspheres {(u, v)} × S³, these sets being defined by"
+ },
+ {
+  "id": "RR48n3",
+  "file": "83-localised-data.md",
+  "old": "by 0 to Q^♯, smoothly, as it vanishes outside {|u| ≤ 2δ_e} ∪ {|v| ≤ 2δ_e} and 2δ_e < δ_1, so that Δ vanishes near\nΣ_init, where (u + δ_c)(v + δ_c) ≤ δ_c²/4 as the terms in β are nonnegative; χ := χ_𝒰, with no factor χ_ϑ, equal to 1",
+  "new": "by 0 to Q^♯, smoothly, as it vanishes outside {|u| ≤ 2δ_e, v ≥ −2δ_e} ∪ {|v| ≤ 2δ_e, u ≥ 0} and 2δ_e < δ_1, so\nthat Δ vanishes near Σ_init, where (u + δ_c)(v + δ_c) ≤ δ_c²/4 as the terms in β are nonnegative; χ := χ_𝒰, with no\nfactor χ_ϑ, equal to 1"
+ },
+ {
+  "id": "RR48n4",
+  "file": "83-localised-data.md",
+  "old": "neighbourhood of 𝒰^♯ and supported in 𝒰_1; and Ů, Û, 𝐔_c := 𝐔̊, ϒ and A^μ_♭ as there. Let 𝒰_3 be a compact",
+  "new": "neighbourhood of 𝒰^♯ and supported in 𝒰_1; and Ů, Û, 𝐔_c := 𝐔̊, ϒ and A^μ_♭ as there, with\nχ_♭ supported in Q^♯ in place of 𝒮. Let 𝒰_3 be a compact"
+ }
+]

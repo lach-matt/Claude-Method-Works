@@ -1,0 +1,25 @@
+W*_r = -1/(r(r+r_h)): True
+box W* = 0: True  delta W* = 0: True
+(d_v)^flat = -f dt: True
+dpsi = dv - P dr: True
+F' = -P: True
+box_0 psi = 0: True
+(a) N(r_h) = 0: True
+(a) rA -> 1/2: 1/2  rB -> -1/4: -1/4
+(b) delta W** = 0: True
+(b) r^3 (dW**)_vr = v + r_h/2: True
+(b) box W** = r^-3 dv: True
+(b) Upsilon^0(Kbar) = r^-3 dv: True
+(c) eq:np-10-2-k: True
+(c) stationary: True
+(c) no pole or logarithm at r = r_h in eq:np-10-2-k: True
+(c) Upsilon^0(K*) = 0: True
+(c) L_W* g != 0: True
+g^-1(dpsi,dpsi) = -(r^4+r^2r_h^2+r_h^4)/r^4: True
+r^3 f K_Xi' = numerator: True
+box_0 Xi = 0: True
+    (zero decided numerically at 40 digits)
+S stationary: True
+S_vv -> -1/m0: True
+L_(v d_v^flat) g = 2 dv (x)_s d_v^flat: True
+growing part of the gauge vector: True

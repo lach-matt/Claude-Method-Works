@@ -1,0 +1,12 @@
+PASS A0 prefactor of the bracket is abar^2
+PASS A1 D(abar^2) equals the printed bracket (eq. after the commutant)
+PASS A2 control: flipped log sign does not match
+PASS B1 mu*H_f(abar^2) = [bracket with f] + abar^2*ups*ell, ups = 2 g rho log(1/rho)
+PASS B2 order of q_eps: 2k - 1 = 2s - m
+PASS B3 order of q_eps*ell: 2s - m + m = 2s
+PASS B4 control: ups with rho^m (order 2k - m + delta) fails for generic m
+PASS B5 control: ... and agrees only at m = 1
+PASS B6 control: dropping mu breaks the identity for generic m
+PASS B7 lambda = 2 f log rho >= 0 at f = -1/3, rho = 1/7
+PASS B8 control: lambda < 0 at f = +1/3, rho = 1/7 (sign of f fails)
+11 PASS, 0 FAIL

@@ -1,0 +1,8 @@
+I_phi = 0.133086120845   log10 B_26 = 66.83664009   sup|phi^(26)| = 6.8623133e+66
+offset log10(27/I_phi) + log10 B_26 = 69.143871
+delta = 0.1 : E=100: 221 (printed 221), E=1000: -86 (printed -86), E=10000: -6544 (printed -6544), E=100000: -82949 (printed -82950), E=1000000: -877515 (printed -877515)
+delta = 0.5 : E=100: 286 (printed 286), E=1000: 335 (printed 335), E=10000: -2578 (printed -2578), E=100000: -42399 (printed -42399), E=1000000: -476461 (printed -476461)
+
+real	0m8.761s
+user	0m7.850s
+sys	0m0.055s

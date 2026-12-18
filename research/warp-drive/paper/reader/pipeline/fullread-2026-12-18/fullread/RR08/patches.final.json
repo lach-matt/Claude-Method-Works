@@ -1,0 +1,50 @@
+[
+ {
+  "id": "RR08-M1",
+  "file": "23-s04-compactified.md",
+  "old": "infinity lies in U ∖ Γ, and with b_0 elliptic of order 𝗌′ on an open",
+  "new": "infinity lies in U ∖ Γ, with b_ε supported in K_1 for every ε, and with b_0 elliptic of order 𝗌′ on an open"
+ },
+ {
+  "id": "RR08-M1",
+  "file": "23-s04-compactified.md",
+  "old": "As φ_0 = 1 on supp b ⊃ U′_j ⊃ supp χ̃, the identity",
+  "new": "As φ_0 = 1 near K_1 ⊃ supp b ⊃ U′_j ⊃ supp χ̃, the identity"
+ },
+ {
+  "id": "RR08-m1",
+  "file": "23-s04-compactified.md",
+  "old": "τ_t being bounded in S̃⁰). For the second,\n",
+  "new": "τ_t being bounded in S̃⁰). It also\nconverges: (e) for the expressions T_t − I = Op(τ_t − 1) and (T_t − I)L bounds the differences by the norm of\nτ_t − 1 in S̃^δ, which tends to 0 ([[lem:ii-a1-2-3]] (b)). For the second,\n"
+ },
+ {
+  "id": "RR08-m2",
+  "file": "23-s04-compactified.md",
+  "old": "𝖧 ≠ 0 along the backward curve,\nfor a stationary point outside Ell(E) would never reach it.",
+  "new": "If α ∈ Ell(E), then\n‖B_αu‖_𝗌 ≤ C(‖Eu‖_𝗌 + ‖χu‖_(−N)) by [[lem:ii-a-8-4]] (c), for any B_α ∈ C^∞_b Ψ⁰_e3b carried by χ, elliptic at α\nand microsupported in Ell(E) ∩ Ell(G); so let α ∉ Ell(E). Then 𝖧 ≠ 0 along the backward curve, for a stationary\npoint outside Ell(E) would never reach it."
+ },
+ {
+  "id": "RR08-n1",
+  "file": "23-s04-compactified.md",
+  "old": "Take δ_0 ≤ 1/4 − κ, which is positive as J > 4τ, so that 𝗌_j − 1/2 + δ_0 ≤ 𝗌_(j−1).",
+  "new": "As δ_0 ≤ 1/4 and κ < 1/4 (J > 4τ), 𝗌_j − 1/2 + δ_0 = 𝗌_(j−1) + κ + δ_0 − 1/2 ≤ 𝗌_(j−1)."
+ },
+ {
+  "id": "RR08-n2",
+  "file": "23-s04-compactified.md",
+  "old": "Also ‖χD^(k−j)u‖_(H^(𝗌_0)) ≤ C‖χu‖_((𝗌_0;k−j)), as in [[prop:ii-a-9-1]].",
+  "new": "Also ‖χD^(k−j)(χu)‖_(H^(𝗌_0)) ≤ C‖χu‖_((𝗌_0;k−j)), by [[lem:ii-a-8-4]] (a), u having been\nreplaced by χu."
+ },
+ {
+  "id": "RR08-n3",
+  "file": "23-s04-compactified.md",
+  "old": "with δ_0 := δ. The other hypotheses of [[lem:ii-a1-4-1]]\nhold by the construction, with d_0 large enough that the norms used are among those available: d_0 − 2 ≥ M′ + 2 for the",
+  "new": "with δ_0 := δ; this δ is the loss in the\norders of the remainders above, taken in (0, 1/4], not the size δ of the box. The other hypotheses of\n[[lem:ii-a1-4-1]] hold by the construction, with d_0 large enough that the norms used are among those available:\nd_0 − 2 ≥ M′ + 2 for the"
+ },
+ {
+  "id": "RR08-r2-1",
+  "file": "23-s04-compactified.md",
+  "old": "If\nα_i ∈ Char(L), [[prop:ii-a1-5-3]], which does not ask its curve to be characteristic, applies to the integral curve of",
+  "new": "If\nα_i ∈ Char(L) ∩ Ell(E), its bound, from [[lem:ii-a-8-4]] (c), does not involve L and serves unchanged. If\nα_i ∈ Char(L) ∖ Ell(E), [[prop:ii-a1-5-3]], which does not ask its curve to be characteristic, applies to the\nintegral curve of"
+ }
+]

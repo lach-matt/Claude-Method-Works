@@ -1,0 +1,80 @@
+[
+ {
+  "id": "RR13-m1",
+  "file": "28-s09-forward.md",
+  "old": "≤ max(τ_−^(Im σ),\nτ_1^(−γ_+)) on the support,\n\n    ‖F(σ)‖_(H^ν) ≤ C_(ν,L) |1 + σ²|^(−L) max(τ_−^(Im σ), τ_1^(−γ_+)).",
+  "new": "≤\n(τ_−/τ_1)^(max(γ_+,0)) τ_−^(Im σ) on the support (for Im σ < 0 as τ^(Im σ) ≤ τ_1^(Im σ) and Im σ ≥ −γ_+),\n\n    ‖F(σ)‖_(H^ν) ≤ C_(ν,L) |1 + σ²|^(−L) τ_−^(Im σ)."
+ },
+ {
+  "id": "RR13-m2",
+  "file": "28-s09-forward.md",
+  "old": "Then σ ↦ (ℳv)(σ) is entire with values in H^(m,(a,c))_(0,b)(ι⁺), and",
+  "new": "Then σ ↦ (ℳv)(σ) is entire with values in H^(m,(a,c))_(0,b)(ι⁺), and, for m ≥ 0 (for m < 0 see below),"
+ },
+ {
+  "id": "RR13-m2",
+  "file": "28-s09-forward.md",
+  "old": "supported in a slightly larger compact\nτ-interval, Σ ‖v_α‖ ≤ C‖v‖; the weights commute with the fields up to bounded factors.",
+  "new": "supported in [τ_1/λ, λτ_2]\nfor a given λ > 1, Σ ‖v_α‖ ≤ C_λ‖v‖; the weights commute with the fields up to bounded factors. So for m < 0,\n[[eq:ii-f-6-7]] holds with τ_1/λ, λτ_2 in place of τ_1, τ_2 and a constant C_λ, for every λ > 1."
+ },
+ {
+  "id": "RR13-m2",
+  "file": "28-s09-forward.md",
+  "old": "the support lies in {t ≥ log T} = {t_* ≥ T}. As φ is\narbitrary, supp w ⊂ {t_* ≥ T}. ∎",
+  "new": "the support lies in {t ≥ log T} = {t_* ≥ T}. For m ≤ 0\nthe bound on F(σ) holds only with T/λ for T, λ > 1 (as noted after [[eq:ii-f-6-7]]), and the argument gives\n{t_* ≥ T/λ} for every λ > 1, which is the same. As φ is arbitrary, supp w ⊂ {t_* ≥ T}. ∎"
+ },
+ {
+  "id": "RR13-m3",
+  "file": "28-s09-forward.md",
+  "old": "There is a unique u on {τ_0⁻¹ ≤ t_* < T}, vanishing near t_* = τ_0⁻¹, with P_+ u = f there",
+  "new": "There is a unique u on {τ_1⁻¹ < t_* < T}, vanishing on {t_* < τ_0⁻¹}, with P_+ u = f there"
+ },
+ {
+  "id": "RR13-m4",
+  "file": "28-s09-forward.md",
+  "old": "    f_2 := f_1 − P_+ u_mid = −[P_+, χ_(t_*)] u_aux",
+  "new": "    f_2 := f_1 − P_+ u_mid = (1 − χ_(t_*)) f_1 − [P_+, χ_(t_*)] u_aux"
+ },
+ {
+  "id": "RR13-m5",
+  "file": "28-s09-forward.md",
+  "old": "with χ_0 ∈ C_c^∞([0, 2)) equal to 1 on [0, 1]. This is [Hin26c,\n(10.54)–(10.55)] in dimension 4 + 1.",
+  "new": "with χ_0 ∈ C_c^∞([0, 2)), 0 ≤ χ_0 ≤ 1, equal to 1 on [0, 1].\nThis is [Hin26c, (10.54)–(10.55)] in dimension 4 + 1."
+ },
+ {
+  "id": "RR13-m5",
+  "file": "28-s09-forward.md",
+  "old": "τ-invariance near cf), and t_* is non-decreasing along the future flow ([[lem:ii-f-7-2]] (c)). So every point of the",
+  "new": "τ-invariance near cf), and t_* is non-decreasing along the future flow ([[lem:ii-f-7-2]] (c), whose proof applies\nto the dual metric G_θ of P^ε_+, θ = 1 − (1 − χ)(1 − χ_0(τ/ε)) ∈ [0, 1]). So every point of the"
+ },
+ {
+  "id": "RR13-n1",
+  "file": "28-s09-forward.md",
+  "old": "ũ by D_Λ ũ;",
+  "new": "ũ by Λ² D_Λ ũ;"
+ },
+ {
+  "id": "RR13-n2",
+  "file": "28-s09-forward.md",
+  "old": "ψ̃ ∈ C^∞(ℝ) equal 1 on (−∞, T + 2] and 0 on [T + 3, ∞), and on Ω put",
+  "new": "ψ̃ ∈ C^∞(ℝ) equal 1 on (−∞, T + 2] and 0 on [T + 3, ∞), both [0, 1]-valued, and on Ω put"
+ },
+ {
+  "id": "RR13-n2",
+  "file": "28-s09-forward.md",
+  "old": "ψ̃ = 1 on (−∞, 2], ψ̃ = 0 on [3, ∞), and on Ω",
+  "new": "ψ̃ = 1 on (−∞, 2], ψ̃ = 0 on [3, ∞), both [0, 1]-valued, and on Ω"
+ },
+ {
+  "id": "RR13-n3",
+  "file": "28-s09-forward.md",
+  "old": "In the strip 0 ≤ Im σ ≤ η_0, which is empty unless γ_+ < 0 and where the families\n[[eq:ii-f-3-2]] and the invertibility are not available, [[eq:ii-f-6-7]] alone gives",
+  "new": "In the strip 0 ≤ Im σ ≤ η_0 (the real line, covered above,\nunless γ_+ < 0), where the families [[eq:ii-f-3-2]] and the invertibility are not available, [[eq:ii-f-6-7]] alone\ngives"
+ },
+ {
+  "id": "RR13-n4",
+  "file": "28-s09-forward.md",
+  "old": "solution of P^ε_+ u = f on {t_* < 2ε⁻¹}",
+  "new": "solution of P^ε_+ u = f on {t_* < 4ε⁻¹}"
+ }
+]

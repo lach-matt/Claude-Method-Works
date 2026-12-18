@@ -1,0 +1,32 @@
+[
+ {
+  "id": "RR35-m1",
+  "file": "63-own-data.md",
+  "old": "[[eq:own-pointwise]] (the g_T satisfy it with constants independent of T, and its derivatives have order at most\nk1 − 2 ≤ k_J − 3), and has E_σ[Γ^α h_R^(J)] ≤ C ϑ(σ) → 0 as σ → −∞ for |α| ≤ k1. G-invariance passes to the limit.",
+  "new": "[[eq:own-pointwise]] (the g_T satisfy it with constants independent of T, and its derivatives have order at most\nk1 − 2 ≤ k_J − 2: the bounds on derivatives of order at most k_J − 3 pass to the limit, the convergence being in\nC^(k_J−3), and those on derivatives of order k_J − 2, present only when k_J = k1, hold almost everywhere, as they\nbound the local Lipschitz constants of the derivatives of order k_J − 3 uniformly in T; the bounds with |β| = 0, the\nonly ones that [[lem:own-two-continuations]] uses, hold everywhere), and has E_σ[Γ^α h_R^(J)] ≤ C ϑ(σ) → 0 as\nσ → −∞ for |α| ≤ k1. G-invariance passes to the limit."
+ },
+ {
+  "id": "RR35-n1",
+  "file": "63-own-data.md",
+  "old": "B_(J+1) = 2 + max(B_J + 1, J − 2) = B_J + 3, and B_J = 3J − 9. The coefficient S_q of r^(−q) involves the G_k, k ≤ J,\nonly; by the same count its λ-order is at most J − 3, and the integral over v costs nothing: G_(J+1) has λ-order\n(J + 1) − 4. ∎",
+  "new": "B_(J+1) = 2 + max(B_J + 1, J − 2): B_4 = 2 + max(0, 1) = 3, and for J ≥ 4, if B_J = 3J − 9, then B_J + 1 ≥ J − 2\nand B_(J+1) = B_J + 3; so B_J = 3J − 9 for J ≥ 4. The coefficient S_q of r^(−q) involves the G_k, k ≤ J, only; by\nthe same count its λ-order is at most J − 3, and the integral over v costs nothing: G_(J+1) has λ-order (J + 1) − 4. ∎"
+ },
+ {
+  "id": "RR35-n2",
+  "file": "63-own-data.md",
+  "old": "sin⁴(π(v − ½)/3), which is C³ but not C^∞ at its ends, |ê(ω)| ω⁵ stays between 17 and 61 for ω = 10, …, 320, so a_1 is of\norder λ⁶ there rather than O(λ^∞). No proof uses these values.",
+  "new": "sin⁴(π(v − ½)/3), which is C³ but not C^∞ at its ends, |ê(ω)| ω⁵ lies between 17 and 61 at ω = 10, 20, 40, …, 320, so\na_1 is of order λ⁶ there rather than O(λ^∞). No proof uses these values."
+ },
+ {
+  "id": "RR35-r2-1",
+  "file": "63-own-data.md",
+  "old": "*Proof.* Let a_0 ∈ (0, ½). g := g^(J) satisfies the hypotheses of [[lem:own-two-continuations]] on g, as k_J − 3 ≥ 5.\n",
+  "new": "*Proof.* Let a_0 ∈ (0, ½). g := g^(J) satisfies the hypotheses of [[lem:own-two-continuations]] on g, as k_J − 3 ≥ 5;\nwhen k_J = k1, the bounds of [[eq:own-pointwise]] on derivatives of order k_J − 2 hold only almost everywhere (Step 5\nof the proof of [[thm:own-continuation]]), but the proof of that lemma uses only the bounds with |β| = 0 of\n[[eq:own-pointwise]], which hold everywhere.\n"
+ },
+ {
+  "id": "RR35-r2-2",
+  "file": "63-own-data.md",
+  "old": "W_(T̃) ∩ {t̃ ≤ T}, whose data are tails: 𝔈[h_(R,T̃)](T) ≤ C(𝔈(T̃) + 𝔉_(k1)(T̃, T) + (∫_(−∞)^T κ_Σ)²) =: ϑ(T), with\n𝔉(T̃, T) ≤ C(λ)|T|^(2a−7) (ℋ ∩ {t̃ ≤ T} lies in r ≥ |T| − C, [[lem:own-n-data]] (iii)), the cap at most\nC(λ, J)|T̃|^(2a−6) and ∫_(−∞)^T κ_Σ ≤ C λ |T|^(a−3). So the energy of ξ on W_T, estimated on the domains D_*(σ)\nof Step 2 with V_* → ∞, is at most C ϑ(T) → 0 as T → −∞, uniformly in T̃ < T: (g_T) is a Cauchy family in the\n",
+  "new": "W_(T̃) ∩ {t̃ ≤ T}, whose data are tails: 𝔈[h_(R,T̃)](T) ≤ C(𝔈(T̃) + 𝔉_(k1)(T̃, T) + (∫_(−∞)^T κ_Σ)²), with\n𝔉(T̃, T) ≤ C(λ)|T|^(2a−7) (ℋ ∩ {t̃ ≤ T} lies in r ≥ |T| − C, [[lem:own-n-data]] (iii)), the cap at most\nC(λ, J)|T̃|^(2a−6) ≤ C(λ, J)|T|^(2a−6) and ∫_(−∞)^T κ_Σ ≤ C λ |T|^(a−3); as |T| ≥ 1, it follows that\n𝔈[h_(R,T̃)](T) ≤ ϑ(T) := C(λ, J)|T|^(2a−6) for every T̃ < T. So the energy of ξ on W_T, estimated on the domains\nD_*(σ) of Step 2 with V_* → ∞, is at most C ϑ(T) → 0 as T → −∞, uniformly in T̃ < T: (g_T) is a Cauchy family in the\n"
+ }
+]

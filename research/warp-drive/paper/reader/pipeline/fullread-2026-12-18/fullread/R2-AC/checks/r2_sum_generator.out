@@ -1,0 +1,9 @@
+summed generator      : (0, True, [0, 0])
+control: no Re'/2 term: (-Derivative(T(R, theta), R, theta)/2 + Derivative(T(R, theta), theta)/R, True)
+control: sign of B    : (2*Derivative(B(R, theta), theta), True)
+control: sign of theta: (Derivative(T(R, theta), R, theta) - 2*Derivative(T(R, theta), theta)/R, False)
+k_psi tf part + tf_op(Pk) == 0 : (True, [])
+control psi = +Pk             : False
+mode: X^R - alpha~ S  : 0
+mode: X^th - beta~ dS : 0
+Ric angular block / gamma^: [mu/R**2, mu/R**2, mu/R**2]  Ric_RR: -3*mu/(R**2*(R**2 - mu))

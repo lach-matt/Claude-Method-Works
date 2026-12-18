@@ -1,0 +1,4 @@
+remainder (should be O(x^4) Diff^2_e): x**5*(-x*Derivative(f(t_s, x), (x, 2)) + 3*Derivative(f(t_s, x), x))/4
+eta**2*x**4 + x**2*xi*z
+eta**2*x**4 + x**4*xi**2/4 + x**2*xi*z
+EXIT 0 (1 s)

@@ -1,0 +1,27 @@
+OK   F(d_t u) = -i sigma uhat 
+OK   F(t u) = -i d_sigma uhat 
+OK   F(t d_t u) = -(1 + sigma d_sigma) uhat 
+OK   e^{i s t} (r d_t) e^{-i s t} = -i sigma r 
+OK   M(tau d_tau w) = -i zeta M w 
+OK   (M u)(zeta + i beta) = (M w)(zeta) for u = tau^beta w 
+OK   tau^{i sigma} with tau = 2^{-t} 
+OK   dtau/tau = -(log 2) dt 
+OK   varrho^{i sigma} = e^{-i sigma t} = e^{lambda t}, lambda=-i sigma 
+OK   Re(-i sigma) = Im sigma 
+OK   ||S_c w||^2 = c^4 ||w||^2 on R^4 
+OK   fourier of f o D^-1 = |D| fhat(D eta) 
+OK   ||f o D^-1||^2_{H^s} = |det D| ||<D^-1 eta>^s fhat||^2 (s=2) 
+OK   c/2 - Lam*eps = 31c/64 
+OK   31/64 > 1/4 
+OK   8 eps = c/(8 Lam) 
+OK   c/8 - Lam*eps = c/8 - c/64 
+OK   c/8 - c/64 = 7c/64 > c/16 
+OK   c/8 - Lam * (c/(8 Lam)) = 0 (initial part keeps theta > 0) 
+OK   int_0^oo (1+z^2)^-3 z^4 dz finite (= 3 pi/16) 
+OK   int_0^oo (1+z^2)^-3 z^3 dz finite (= 1/4) 
+OK   |dx| = r^4 |dr/r dw| 
+ALL OK
+
+real	0m12.063s
+user	0m5.172s
+sys	0m0.035s

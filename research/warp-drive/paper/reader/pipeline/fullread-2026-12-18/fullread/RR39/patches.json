@@ -1,0 +1,26 @@
+[
+ {
+  "id": "RR39-m1",
+  "file": "71-explicit-constants.md",
+  "old": "with δ_ι > 0 the small number δ of Step 5 of",
+  "new": "with δ_ι ∈ (0, ½) the small number δ of Step 5 of"
+ },
+ {
+  "id": "RR39-n1",
+  "file": "71-explicit-constants.md",
+  "old": "(12T + 4) = 34T + 32 [3,431]",
+  "new": "(12T + 4) = 34T + 32 [3,432]"
+ },
+ {
+  "id": "RR39-n1",
+  "file": "71-explicit-constants.md",
+  "old": "So (d) holds with 34T + 32 [3,431] ≤ M + 1 derivatives.",
+  "new": "So (d) holds with 34T + 32 [3,432] ≤ M + 1 derivatives."
+ },
+ {
+  "id": "RR39-n1",
+  "file": "71-explicit-constants.md",
+  "old": "+ 2(J_R − 1) ≤ 58T + 16 [5,815].",
+  "new": "+ 2(J_R − 1) ≤ 58T + 16 [5,816]."
+ }
+]

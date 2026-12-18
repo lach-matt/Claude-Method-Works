@@ -1,0 +1,26 @@
+[
+ {
+  "id": "XOPEN-1",
+  "file": "46-s27-nonlinear.md",
+  "old": "ρ′_I > 0 there. Fix c ∈ (0, ½] as in [[lem:iv2-2-1]], and R_9 ≥ max(R_5, 4R₁, 4C″); decreasing c, which nothing chosen\nbefore it depends on, we take c ≤ min(½, 1/R_9).",
+  "new": "ρ′_I > 0 there. Let c_ext ∈ (0, ½] be the constant c of [[lem:iv2-2-1]] with which R_0 was fixed after\n[[lem:iii-c1-1-1]]: R_0, and so r_ext, depends on it, and the steps of the proof of [[thm:iv2-2-4]] taken below on\nΩ_(ext,r_1) are taken with it. Fix R_9 ≥ max(R_5, 4R₁, 4C″) and c ∈ (0, min(c_ext, 1/R_9)]. Nothing chosen before\ndepends on this c: it enters through the cover below and in [[sec:iv3-1]], and [[lem:iv2-1-1]], which both use, is\nstated for every c ∈ (0, ½] and r₀ ≥ R_0."
+ },
+ {
+  "id": "XOPEN-2",
+  "file": "46-s27-nonlinear.md",
+  "old": "the forward part of Step 1 and\nSteps 2–6, are taken with h extended across Σ^IVP_(r_1) to the past slab by the extension in the normal variable of the\nproof of [[lem:iv1-2-3]], which keeps h small in H^10 of the class; by [[lem:ii-f-1-3]] the forward solution does not\ndepend on the extension.",
+  "new": "the forward part of Step 1 and\nSteps 2–6, are taken with c_ext as their c (r_1 ≥ R_0) and with h extended across Σ^IVP_(r_1) to the past slab by the\nextension in the normal variable of the proof of [[lem:iv1-2-3]], which keeps h small in H^10 of the class; by\n[[lem:ii-f-1-3]] the forward solution does not depend on the extension."
+ },
+ {
+  "id": "XOPEN-3",
+  "file": "46-s27-nonlinear.md",
+  "old": "**Lemma {#lem:iv3-1-1}** Let c_♮ ∈ (0, c/4] and r_ext large.",
+  "new": "**Lemma {#lem:iv3-1-1}** Let c_♮ ∈ (0, c/4] (r_ext as above)."
+ },
+ {
+  "id": "XOPEN-4",
+  "file": "46-s27-nonlinear.md",
+  "old": "(ii) Away from ℐ⁺: on Ω_(ext,r_1) ∩ {τ′ ≥ 1/16} ∩ {ρ′_I > c_♮/4} (τ′ = t_IVP/|x| as in [[sec:iv2-0]]), the first step\nof [[lem:iv2-2-3]] ([[prop:iv-4-1]] for the system near the interior of I₀), unchanged; and on the compact set Q, (L)\nof [[sec:s27-local]] for the forward problem, as follows.",
+  "new": "(ii) Away from ℐ⁺: on Ω_(ext,r_1) ∩ {τ′ ≥ 1/16} ∩ {ρ′_I > c_♮/4} (τ′ = t_IVP/|x| as in [[sec:iv2-0]]), Step 3 of the\nproof of [[thm:iv2-2-4]], taken there with c_ext. On Ω_(ext,r_1) ∩ {τ′ ≥ 1/16} it bounds u in H^(k+4,a₀)_b where\nρ_I > c_ext/4 (by the proof of [[lem:iv2-2-3]]), and u − χ̂_(c_ext)(ρ_I)u in H^((1;k+3),(a₀,2γ₀))_(e,b;b) on\nΩ_(c_ext), each by C(N_(k+4) + |h|_(k+6)N_5). As ρ′_I − ρ_I = (T″ − 2)/|x| = (T″ − 2)ρ₀ρ_I and ρ₀ is bounded on\nΩ_(ext,r_1), ρ_I > c_♮/C where ρ′_I > c_♮/4. Where x_I is bounded below, 𝒱_(e,b) = 𝒱_b and every weight at ℐ⁺ is\nequivalent; so these bounds give u ∈ H^(k+4,a₀)_b on the set above, with the same right side and C depending also on\nc_♮. The first step of [[lem:iv2-2-3]] is not taken with c_♮ in place of c: [[prop:iv-4-1]], with δ of the order of\nc_♮, would ask r_1 above a bound depending on c_♮, which is fixed after r_1. On the compact set Q, (L) of\n[[sec:s27-local]] for the forward problem, as follows."
+ }
+]

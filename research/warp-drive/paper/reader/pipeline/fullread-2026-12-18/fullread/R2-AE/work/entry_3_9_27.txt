@@ -1,0 +1,34 @@
+kind 2 point (p,q,r)=(3,9,27): t=-17/24 sigma=-5/24 x=0.993980908340246
+J^R_0 lower end = 3.257222874
+  f_ll in [1.79308420848e-7, 2.08448623685e-7]  width 2.91402e-8  max|I|/u = 2.08448623685
+  f_ln in [-3.0060317202e-8, -2.21860224393e-8]  width 7.87429e-9  max|I|/u = 0.30060317202
+  f_nn in [-8.68270527301e-8, -8.64862575741e-8]  width 3.40795e-10  max|I|/u = 0.868270527301
+  f_lx in [-1.84378298697e-8, -1.69546019814e-8]  width 1.48323e-9  max|I|/u = 0.184378298697
+  f_nx in [-1.18265937067e-9, -9.77491632315e-10]  width 2.05168e-10  max|I|/u = 0.0118265937067
+  f_xx in [-2.99883422412e-7, -2.97047418101e-7]  width 2.836e-9  max|I|/u = 2.99883422412
+  f_11 in [-1.60340324836e-7, -1.55770435783e-7]  width 4.56989e-9  max|I|/u = 1.60340324836
+  f_22 in [-2.98536362928e-7, -2.95723187607e-7]  width 2.81318e-9  max|I|/u = 2.98536362928
+max over ab of max|I|/u = 2.99883422412 ; smallest integer v = 3
+
+--- variant xfloat2 (x enclosed by a float64 interval, 2 ulps each side, as in the referee run)
+x enclosure width 4.4409e-16
+kind 2 point (p,q,r)=(3,9,27): t=-17/24 sigma=-5/24 x=0.993980908340246
+J^R_0 lower end = 3.257222874
+  f_ll in [1.79308420011e-7, 2.08448624521e-7]  width 2.91402e-8  max|I|/u = 2.08448624521
+  f_ln in [-3.00603219201e-8, -2.21860177212e-8]  width 7.8743e-9  max|I|/u = 0.300603219201
+  f_nn in [-8.68270530976e-8, -8.64862572066e-8]  width 3.40796e-10  max|I|/u = 0.868270530976
+  f_lx in [-1.84389035787e-8, -1.69535282724e-8]  width 1.48538e-9  max|I|/u = 0.184389035787
+  f_nx in [-1.18519500314e-9, -9.74955999842e-10]  width 2.10239e-10  max|I|/u = 0.0118519500314
+  f_xx in [-3.00036954082e-7, -2.96893886431e-7]  width 3.14307e-9  max|I|/u = 3.00036954082
+  f_11 in [-1.60340512235e-7, -1.55770248384e-7]  width 4.57026e-9  max|I|/u = 1.60340512235
+  f_22 in [-2.98689897094e-7, -2.95569653442e-7]  width 3.12024e-9  max|I|/u = 2.98689897094
+max over ab of max|I|/u = 3.00036954082 ; smallest integer v = 4
+
+--- variant squares-as-ranges
+max over ab of max|I|/u = 2.99883422412 ; smallest integer v = 3
+--- variant collected
+max over ab of max|I|/u = 2.99883422412 ; smallest integer v = 3
+--- variant xhw1.6e-16
+max over ab of max|I|/u = 2.9999405364 ; smallest integer v = 3
+--- variant xhw1.7e-16
+max over ab of max|I|/u = 3.00000968091 ; smallest integer v = 4
