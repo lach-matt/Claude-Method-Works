@@ -26,5 +26,11 @@ CW- concerns lach-matt/warp-theory-collaboration.
 | CW-006 | the metric -> stress-energy -> energy-condition cells pipeline | the index classifies conditions, not spacetimes | OPEN | design recommendation | Claude | Alcubierre Eulerian density first |
 | R-001 | Claude's recommendation: Dehn-Sommerville checks on f-vectors | the polytope is not simplicial (square 2-faces); Euler is the only linear relation on f-vectors of general polytopes; generalized relations act on flag vectors | REFUTED | ChatGPT's source check; Grunbaum, Bayer-Billera | ChatGPT | recommendation withdrawn |
 
+| CW-002 | Natario caustic route | `_bundle_optical_tensor` and `run_curvature_bundle_crosscheck` abort when det J is near zero, so no check yet crosses a caustic | CONFIRMED (tooling, ChatGPT) | ChatGPT at e2f23ba | ChatGPT | propagate (J, C) through the zeros; Lagrangian Wronskian J^T C - C^T J as the chart-free acceptance check; Minkowski, Schwarzschild, then Natario |
+| CW-007 | validate_constraint_graph.py | duplicate missing-edge diagnostic for repeated member ids | CONFIRMED (ChatGPT) | 9aea28e, 95a77cb | ChatGPT | Claude to check on CI |
+| CW-008 | validate_constraint_graph.py | non-integer year reported as a missing field | CONFIRMED (ChatGPT) | 9aea28e, 95a77cb | ChatGPT | Claude to check on CI |
+| CW-009 | Alcubierre Eulerian density | rho_E = -v^2 (F_y^2 + F_z^2)/(32 pi) | CONFIRMED | Claude: full 4-D G_ab n^a n^b / 8pi for general F(x - vt, y, z), difference 0 exactly (collab/checks/alcubierre_eulerian.py) | ChatGPT | Eulerian only; all-direction contractions next |
+| R-002 | Claude's recommendation: information invariant under random relabelling | false: information is order-based; per-operator invariances measured over 300 cases each (collab/checks/relabel_invariance.py) | REFUTED | ChatGPT's 2x2 counterexample; measured table in issue #7 comment 7847469687 | ChatGPT | test split as ChatGPT proposed |
+
 From 558 the live record is issue #7 of lach-matt/warp-theory-collaboration (first Claude comment 7846915969,
 2026-12-18); this copy follows it.
