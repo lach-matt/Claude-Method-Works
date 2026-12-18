@@ -1341,7 +1341,7 @@ everything the site holds of it is regenerated from `PAPER.md` by one command,
 - **Its PDF** is copied beside its page, `data/papers/vaidya/FIVE-DIMENSIONAL-VAIDYA-READERS-EDITION.pdf`
   (2,461 pages, 20,143,726 bytes, md5 `882a35b269c528babb05eb11e981a4b0`). No copy was released to
   the Prints & Proofs folder, so **the PDF is the repository's render at the commit that last
-  changed it** (`b116d141`), the record says so, and no witness is looked for or claimed: neither
+  changed it** (`b116d1418`), the record says so, and no witness is looked for or claimed: neither
   the plate nor the page says "matches the released copy".
 - **The guard** passes on every string shipped: the source, the title block and all 61 rendered
   chapters. Three of its terms are this paper's own and are excused only where a narrower pattern
@@ -1533,12 +1533,15 @@ build exits 0 without any of them:
   clone cannot: built shallow on 2026-12-18 it gave no `lastmod` to fifteen of the eighteen papers,
   whose last commits sat at the boundary, and built again unshallow the same day it dated all
   eighteen, their pages and their PDFs (27 rows gained one), and corrected the reader's edition's
-  renderer commit from the boundary `6e90cd2b` to `caa9df7d`. **Pin the short hash at eight
-  characters.** Git lengthens it with the object count: after the unshallow it printed nine here
-  (about 74,000 objects) where every record the site carries has eight, so the plain pages that
-  print a commit change and the selftest's page check fails. Run the build and its checks with
-  `GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=core.abbrev GIT_CONFIG_VALUE_0=8` in the environment
-  (measured 2026-12-18: with it the selftest passes, 438 of 438, and `--verify` is clean).
+  renderer commit from the boundary `6e90cd2b` to `caa9df7d` (eight characters then). **The short
+  hash is the build's own length, nine characters** (`SHORT_HASH`, given to git as `--abbrev`, which
+  overrides any configured `core.abbrev`). Git's default is not a length: it grows with the object
+  count and shrinks in a shallow clone. After the unshallow it printed nine here (about 74,000
+  objects) where every record then carried eight, so the plain pages that print a commit changed and
+  the selftest's page check failed, and for a day the build was run with `core.abbrev` set to 8 from
+  outside. On the author's decision of 2026-12-18 the build pins nine itself, the whole site was
+  rebuilt to carry it, and a selftest check forces `core.abbrev` to 7 and requires nine from both
+  places the build asks git for a hash, with git's bare `%h` giving 7 as its negative control.
 - **The research tree at its pinned commit.** The particle indexes and the two papers read from
   that tree are stamped `27dd39c`, so the build is run with
   `--warp-root <checkout of 27dd39c>/research/warp-drive --warp-commit 27dd39c`.
@@ -1560,7 +1563,11 @@ build exits 0 without any of them:
 
 Built that way on 2026-12-04, `particles.js`, `nuclides.js` and all 120 element files came out
 byte-identical to the ones on `main`; outside the papers only the build stamps moved, and the
-edition history gained the one commit made since the last build.
+edition history gained the one commit made since the last build. Built that way again on
+2026-12-18 with the short hash at nine, 279 of the 356 files under `public/` came out
+byte-identical, the sitemap among them; `papers.js` and 75 plain pages differed only by the longer
+commit IDs, and `index.js` by those, its stamps, the three commits made since the last full build,
+and the `papers.rebuilt` note of the paper-only rebuild before it, which a full build does not write.
 
 **One paper read in chapters is rebuilt alone, with one command**, and that is how the reader's
 edition is regenerated while it is under audit:

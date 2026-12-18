@@ -1246,11 +1246,18 @@ EDITION_NOTES = {
 }
 
 
+# Every short commit hash the build records is this long. Git's own default is not a length: it
+# grows with the object count (nine here at about 74,000 objects, where the records once carried
+# eight) and shrinks in a shallow clone, so a record and a later build disagreed with nothing changed.
+# --abbrev overrides any configured core.abbrev; git still lengthens a hash that would be ambiguous.
+SHORT_HASH = 9
+
+
 def _git_history():
     """The commits that changed the site, oldest first: date, short hash and
     the number of files each touched under public/ or the generator."""
     try:
-        out = subprocess.run(["git", "log", "--date=short", "--format=%H%x09%h%x09%ad", "--",
+        out = subprocess.run(["git", "log", "--abbrev=%d" % SHORT_HASH, "--date=short", "--format=%H%x09%h%x09%ad", "--",
                               "public/", "tools/webindex.py"],
                              cwd=REPO, capture_output=True, text=True, check=True)
     except Exception:  # noqa: BLE001 -- provenance is best effort
@@ -1717,9 +1724,9 @@ def paper_downloads(papers):
 
 
 def _git_last_commit(rel):
-    """The short hash of the last commit that touched `rel`, or None."""
+    """The short hash (SHORT_HASH characters) of the last commit that touched `rel`, or None."""
     try:
-        return subprocess.run(["git", "log", "-1", "--format=%h", "--", rel], cwd=REPO,
+        return subprocess.run(["git", "log", "-1", "--abbrev=%d" % SHORT_HASH, "--format=%h", "--", rel], cwd=REPO,
                               capture_output=True, text=True, check=True).stdout.strip() or None
     except Exception:  # noqa: BLE001 -- not a git checkout
         return None
@@ -6255,6 +6262,24 @@ def selftest(warp_root=WARP_ROOT):
     if iso:
         check("isotopes: the site's own index, 3,558 on 3,558 cells at (4, 295, 18), E = 0, the table the ledger's own", (iso["members"], iso["cells"], iso["cell"], iso["E"], iso["site_own"], iso["source_ok"], iso["refused"]), (3558, 3558, {"channel": 4, "height": 295, "width": 18}, 0, True, True, 7))
     check("meta: the edition history is carried, oldest first, every row with a date", all(r["date"] for r in index["meta"]["history"]) and len(index["meta"]["history"]) >= 1, True)
+    # the short hash is the build's own length, whatever git is configured to: with core.abbrev forced to 7 both
+    # places the build asks git for one still give SHORT_HASH, git's bare %h gives 7 (the negative control), and the
+    # history the last build wrote carries that length too, so a record and a rebuild cannot disagree on it
+    _saved = {k: os.environ.get(k) for k in ("GIT_CONFIG_COUNT", "GIT_CONFIG_KEY_0", "GIT_CONFIG_VALUE_0")}
+    try:
+        os.environ.update(GIT_CONFIG_COUNT="1", GIT_CONFIG_KEY_0="core.abbrev", GIT_CONFIG_VALUE_0="7")
+        _forced = (len(_git_last_commit("tools/webindex.py") or ""), sorted({len(r["commit"]) for r in _git_history()}))
+        _bare = subprocess.run(["git", "log", "-1", "--format=%h", "--", "tools/webindex.py"], cwd=REPO,
+                               capture_output=True, text=True).stdout.strip()
+    finally:
+        for _k, _v in _saved.items():
+            if _v is None:
+                os.environ.pop(_k, None)
+            else:
+                os.environ[_k] = _v
+    _written = ((read_index(OUT) or {}).get("meta") or {}).get("history") or []
+    check("meta: every short hash is %d characters with git told 7; bare %%h is 7 (negative control); the written history %d" % (SHORT_HASH, SHORT_HASH),
+          (_forced, len(_bare), sorted({len(r["commit"]) for r in _written})), ((SHORT_HASH, [SHORT_HASH]), 7, [SHORT_HASH]))
     t = index["totals"]
     check("elements populated (LW1-ground.py)", t["populated"], 108)
     check("elements CSV-only (Z = 109 to 120)", t["csv_only"], 12)
