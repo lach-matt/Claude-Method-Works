@@ -59,7 +59,9 @@ edition and is indexed below.
 - **What remains, in order** (the full dependency map is `notes/reports/SCOPE-W.md` §1, the reader's fixed copy; the
   costs are in `notes/reports/SCOPE-P.md` and `notes/reports/I-RULE.md`):
   1. the jets pass on the case (store `S/wpdp/runs/p1A`, code `pipeline/wpd/`), to DONE.json: level 0 done at 06:48 UTC
-     on 2026-12-13, level 1 (80 chunks of 32 cells, about 12 minutes each on two workers) at chunk 7 of 80 at 07:36 UTC;
+     on 2026-12-13; level 1 (80 chunks of 32 cells, about 12 minutes each on two workers) stopped at 08:03 UTC by its
+     STOP file on the author's decision, chunks 0–11 of 80 done and no claim left open; the store and the frozen modules
+     it ran with are on the checkpoint branch (§4.2, `scratch/wpdp-p1A/`, whose README says how to resume);
      the K₃ decision at DONE.json by K3-DEC's rule B, with the rule and procedure of its reader's fixed copy, §6–§7
      (`notes/reports/K3-DEC.md`; `notes/reviews/R-K3-DEC.md`, partial: the rule does not wait for s_η0, which enters
      only the data check 2a);
@@ -72,14 +74,17 @@ edition and is indexed below.
      and its run plan, the review's §11 in phases A to C, replace them (`notes/reviews/R-WP-PROV2.md`, the fixed copy
      adopted as `notes/reports/WP-PROV2.md`);
   4. S5 on the case's elements (`notes/reports/WP-I.md`, confirmed; margins ϱ_ij = 10^−21.79, −21.52, −22.77, −22.46),
-     once the reference run frees its cores;
+     on cores the stopped reference run no longer holds (§2.3);
   5. the data checks on N₀ and N₁ (`notes/reports/WP-DN0.md`: η₀ ≤ 3.02 × 10⁻²⁷ computed, not proved; R-WP-DN0, partial,
      found no M against it and corrected S-DATA's 10⁻³¹ to 1.2–1.8 × 10⁻²⁸, `notes/reviews/R-WP-DN0.md`; WP-DN1
      confirmed; WP-DN2, the validated development over N₁, built with nothing yet proved, a full run about 3.7 CPU-h at
      K = 4, `notes/reports/WP-DN2.md`; WP-DN3, the hierarchy Ξ₁…Ξ₄, its operator checks written and not run, no Ξ_k,
      `notes/reports/WP-DN3.md`);
   6. E, F, G and H at (1, D_A): E's enclosures (WP-E2: the vertex bound and E's per-cell driver; census about 430,000
-     fine and 17,800 coarse boxes, of the order of 900 CPU-h before refinement, central estimate 1,100–1,400 CPU-h); F
+     fine and 17,800 coarse boxes, of the order of 900 CPU-h before refinement, central estimate 1,100–1,400 CPU-h;
+     stopped at 08:00 UTC on 2026-12-13, partial, with the vertex bound proved, one cell through the whole pipeline and
+     level 1 half-way; report `pipeline/agents/reader/reports/WP-E2.md`, md5 7f5f2f03, its code, runs and resume notes
+     in `pipeline/agents/wpe2/`); F
      (`notes/reports/WP-F1.md`, confirmed with fixed code: s_ρ = 3.586 × 10¹⁰ in floating point, 8.7 times the stub
      4.109 × 10⁹, a gap not closable soundly today, the cheapest narrowing an upper end of R per cell in PORT-B; WP-F2,
      the producer of s_η0 on N₀, built and selftested with no value yet, a full run 150–300 CPU-s,
@@ -92,10 +97,13 @@ edition and is indexed below.
 
 ### 2.3 The reference rerun s1C_r
 
-Layout B, M = 184, fixed N₁ (`pipeline/ref-cfg/`, `solver/` at 9d0b8ae8); not on the proof path (SCOPE-W item 3). At
-07:36 UTC on 2026-12-13: 23 of 30 columns done with a checkpoint after each, about 20,000 s a column on two threads, so
-about 39 h left. Its post-processing and the v-strip check against ϱ_t were dropped by the coordinator (SCOPE-W C6).
-Directory `S/bsolv/s1C_r`; it resumes from `s1C.ckpt`.
+Layout B, M = 184, fixed N₁ (`pipeline/ref-cfg/`, `solver/` at 9d0b8ae8); not on the proof path (SCOPE-W item 3).
+Stopped on the author's decision at 09:45 UTC on 2026-12-13, between checkpoints, with 23 of 30 columns done (690
+cells) and the checkpoint after column 23 intact; what it had computed of column 24 is lost. About 20,000 s a column
+on two threads, so about 39 h left. Its post-processing and the v-strip check against ϱ_t were dropped by the
+coordinator (SCOPE-W C6). The run directory (configuration, log, `s1C.ckpt`) and the solver binary that ran it are on
+the checkpoint branch as one tar in 22 parts (`scratch/s1C_r/`, §4.2 and §4.3); restore it, restart the solver in
+`s1C_r/` with `s1C.cfg`, and it resumes from `s1C.ckpt`.
 
 ### 2.4 The double-null form of the continued spacetime
 
@@ -143,17 +151,30 @@ decides otherwise.
 
 ### 4.2 On the checkpoint branch
 
-`ccr-af9edcf6-checkpoint`, never merged, head cbc0bcb6 at the time of writing: production segments 0–5 of (1, D_A) with
-their hand-offs, checks and element files in 95 MB parts; the assembled case in parts; the session's earlier saved state
-(5de4ed47). It holds about 3 GB, so never fetch it into a working repository: clone it apart, with `git clone
+`ccr-af9edcf6-checkpoint`, never merged, head f101921a at the time of writing (cbc0bcb6 before the stopped runs were
+added, §4.3): production segments 0–5 of (1, D_A) with their hand-offs, checks and element files in 95 MB parts; the
+assembled case in parts; the session's earlier saved state (5de4ed47); the stopped runs (§4.3). It holds about 5.6 GB,
+so never fetch it into a working repository: clone it apart, with `git clone
 --filter=blob:none --no-checkout --single-branch --branch ccr-af9edcf6-checkpoint`, and check out only the paths a step
 needs.
 
 ### 4.3 What is added at the conclusion
 
-To be completed when the agents have handed back and the runs are stopped at a checkpoint: the agents' working
-directories (code, notes and the resume notes each was asked to write) into `pipeline/`, and the run states (the
-jets-pass store, the reference run's checkpoint) onto the checkpoint branch, each listed here with its md5.
+Done on 2026-12-13, once the agents had handed back or been stopped and the runs had stopped at a checkpoint:
+
+- `pipeline/agents/`: the agents' working directories, in a second and a third pass (commits bc805427, c76b2880):
+  11,797 files, 361,879,842 bytes, each copied, never moved, and checked against `MD5SUMS`; every other scratch file is
+  named in `LARGE.tsv` (kept elsewhere, chiefly the stores below) or in `EXCLUDED.tsv` (byte-identical to a tracked
+  file or to a version in the branch's history). Its `README.md` and `INVENTORY.tsv` describe each directory.
+- On the checkpoint branch, `scratch/wpdp-p1A/` (commit 878c0ff): the jets-pass store at its stop with the frozen
+  modules it ran with, one tar of 470,784,000 bytes in 5 parts, md5 6cb00df5e305b20fc62c0e07d765121c, with
+  `parts.sha256`, `LISTING.txt` and a README on resuming.
+- On the checkpoint branch, `scratch/s1C_r/` (commit f101921a): the reference run at its column-23 checkpoint and the
+  solver binary, one tar of 2,105,815,040 bytes in 22 parts, md5 e09292385bd68925326107edcc7f77a0, with
+  `parts.sha256`, `LISTING.txt` and a README on restoring and restarting.
+- `pipeline/paused-2026-12-13/` (commit c30274f1): the publication audit and the referee's full re-read as they stood
+  when the author paused the session at the weekly usage limit, with their briefs and the stopped agents' transcripts;
+  the work resumed from it on 2026-12-18.
 
 ## 5. How to resume
 
