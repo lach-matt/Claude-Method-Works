@@ -97,6 +97,22 @@ question, criterion and stop, its result deciding whether the next one runs.
 Asked whether seed 1 on D* should be computed and certified too (under the rule it is a question of cost, not of reach),
 the author: "Yes, include it". So all three cases are certified: seed 1 on D_A and on D*, seed 2 on D*.
 
+## 2026-12-18: the title is the author's, kept as published
+
+The commission leaves titles to the author (../INSTRUCTIONS-N1STAR-AND-HL-RESPONSE.md §9: "titles are the author's"),
+and on 2026-10-24 the title was left to be reconsidered when the work was finished (docket68/n1star/N1STAR-LOG.md,
+D111). Told on 2026-12-18 that no entry recorded it as confirmed, the author wrote, at about 15:50 UTC (verbatim):
+
+> "Keep the title as it is and record it"
+
+The title is therefore the author's decision, as the edition is published:
+- title: "Five-Dimensional Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes";
+- subtitle: "Large data, T² symmetry, and settling to Schwarzschild–Tangherlini";
+- byline: Matthew Lach, Independent Researcher, December 2026.
+
+It stands so in STYLE.md, in PAPER.md's title block (md5 96a1e9c6), in the PDF and on the site. No text changes, so
+nothing is rebuilt.
+
 ## 2026-12-13: published on the author's site after a full audit; the three runs stopped
 
 The author wrote, on 2026-12-13 at about 07:52 UTC (verbatim):

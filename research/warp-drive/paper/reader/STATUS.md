@@ -1,5 +1,9 @@
 # Chapter status (coordinator's record; not part of the paper)
 
+**Title kept (2026-12-18, 15:50 UTC).** The author confirmed the title as published, "Five-Dimensional Vaidya Black
+Holes as High-Frequency Limits of Vacuum Spacetimes", with its subtitle, and asked that it be recorded
+(notes/DECISIONS.md, the entry of that date). No text changes.
+
 **Full re-read and repairs applied (2026-12-18, 11:03 UTC).** Before the edition went on the author's site it was read
 again in full: the publication audits of the front matter and the references, and the referee's re-read in 67 units
 (RR01–RR67) with 32 second readers. Every repair went through a writer and an independent reader, and through a
