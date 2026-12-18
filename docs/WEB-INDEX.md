@@ -1146,7 +1146,7 @@ the image handler resolves each against the paper's own directory, copies it to
 research-tree papers had every image replaced by a placeholder, and that branch of the handler
 still does so for a paper without `own_figures`. The PDF beside each, in `papers/method/pdf/`, is the
 review render and is offered as a download with its md5. The card's note names the papers directory
-as the origin (`origin`). The selftest asserts the seventeen in order, that every one of the ten
+as the origin (`origin`). The selftest asserts the eighteen in order, that every one of the ten
 carries every figure it cites and its PDF, and that the guard measures zero book citations in each;
 the guard's name map (`PUBLIC_NAMES`) carries each paper's path so that the path the site prints
 resolves to the paper's short name and not to a file name.
@@ -1298,6 +1298,66 @@ wide and each table scrolls in its `.tbl-wrap`, as that wrapper was written to d
 seen it, because the page itself never scrolled sideways — the dialog did. The click-through now
 measures the dialog (`docs/SITECHECK.md`).
 
+**The reader's edition of the five-dimensional Vaidya paper is the eighteenth** (`RESEARCH_PAPERS`:
+`research/warp-drive/paper/reader/PAPER.md`, slug `vaidya`, put on the site 2026-12-18): *Five-Dimensional
+Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes*, by **Matthew Lach** · Independent
+Researcher · December 2026. It is **provisional**: the paper is under a publication audit, so
+everything the site holds of it is regenerated from `PAPER.md` by one command,
+`python3.11 tools/webindex.py --paper vaidya` (below), and is never edited by hand.
+
+- **It is read a chapter at a time.** The text is 10.6 MB, 1.84 million words, nearly eight times
+  all the other papers together, so it does not go into `data/papers.js`. Its record there carries the
+  title, the byline, the title block and abstract (`html`, 4 KB), the PDF's record, the source's md5,
+  and the **contents**: one entry per Part, chapter and appendix and the references (12 + 58 + 2 + 1
+  = 73), each with its printed label, its title, its address, its file, the file's bytes and md5,
+  and its plain page. The record is 35 KB. Each chapter, appendix and the references is a file of
+  its own, `data/papers/vaidya/<id>.js` (61 files, 12.1 MB), which sets
+  `window.__mi.chapter["vaidya/<id>"]` and is loaded when a reader opens that page, by a `<script>`
+  element the reader adds — the protocol of every other data file, so it works from `file://`. A
+  Part has no file: its heading heads the file of the chapter it opens. The largest file is
+  Appendix B's, 1.99 MB.
+- **Its addresses come from the printed labels, never from pandoc's ids** (`edition_id`):
+  `chapter-12`, `appendix-a`, `part-v`, `references`. A title can be edited without moving an
+  address; renumbering a chapter moves its address, as it moves its printed number.
+  `edition_ids_stable` refuses a contents whose ids are not of that form, repeat one, or differ from
+  the label's, and the build stops on it.
+- **The explorer** shows the title block, the abstract and the contents at `#paper=vaidya`, and a
+  chapter at `#paper=vaidya/<id>` (a Part's address opens the chapter it opens; an address the
+  contents do not hold says so over the title block and keeps its address, as an unknown paper
+  does). The contents mark the page shown; buttons before and after the text step to the pages either
+  side. Moving between pages inside the dialog keeps the paper's one history entry in step, as
+  moving between papers does, so Back closes the paper onto the explorer as it does for every
+  paper and Forward reopens it on the page the reader left; an address typed or followed is an entry
+  of its own, so Back and Forward step between two chapters reached that way. Focus goes to the
+  dialog's body when a chapter has loaded.
+- **It is rendered by the edition's own renderer**, `research/warp-drive/paper/reader/render/build_html.py`,
+  the program that renders the PDF's HTML, with **pandoc 3.1.3**. The renderer reads a source and
+  writes a page; the build runs it as a program, once on the title block and once on each chapter
+  (its Part heading with it), and takes each page's `<body>`. One pandoc run over the whole text
+  needs more than 2.5 GB and was stopped; a chapter at a time the largest, Appendix B, takes 2.8 s
+  and 342 MB, and the whole paper about 45 s. The pieces are cut at the Part, chapter, appendix and
+  references headings and join to the source byte for byte (`edition_split`, asserted). The record
+  carries pandoc's version, the renderer's path, md5 and last commit.
+- **Its PDF** is copied beside its page, `data/papers/vaidya/FIVE-DIMENSIONAL-VAIDYA-READERS-EDITION.pdf`
+  (2,454 pages, 20,047,528 bytes, md5 `1a6341921bcab1e599e2f6065a155931`). No copy was released to
+  the Prints & Proofs folder, so **the PDF is the repository's render at the commit that last
+  changed it** (`0c1823e4`), the record says so, and no witness is looked for or claimed: neither
+  the plate nor the page says "matches the released copy".
+- **The guard** passes on every string shipped: the source, the title block and all 61 rendered
+  chapters. Three of its terms are this paper's own and are excused only where a narrower pattern
+  beside each matches (`own_terms`, which `unexcused_hits` reads as a map from the blunt pattern to
+  the narrow one): its numbered sections, `Section 14.3` with a capital S and one space, its own and
+  those of the works it cites (3,408); the mathematical bundles (vector, cotangent, cosphere,
+  compactified; 181), for which no narrower pattern than the word itself was found, so that one is
+  excused wherever it stands in this paper's text; and one section sign, `§3.7`, inside its
+  quotation of Hintz's Remark 4.9 ("the discussion in §3.7 applies with only straightforward
+  notational modifications"), which cites his paper and not the books. A lower-case "section 4", a
+  section sign anywhere else, and every other pattern still hit (negative controls in the selftest).
+  Nothing is masked.
+- **Its date.** Its byline prints the month, December 2026, and no day. A page gives Scholar the
+  year, `citation_publication_date` "2026", and JSON-LD the month, `datePublished` "2026-12";
+  no day is supplied. `FIRST_ON_SITE` does not apply to it.
+
 **Figures from the data.** The *Figures* dialog draws five figures in the browser, as SVG, from
 `index.js` when it opens — no image, no typed number, each caption naming its block and status,
 each downloadable as SVG stamped with the edition: the channel equation against every measured
@@ -1343,7 +1403,10 @@ head carries
 - `citation_title` and `citation_author`, the title of the record and the name the paper's own
   title block prints (asserted per paper in the selftest);
 - `citation_publication_date`, **the date the paper's byline prints** — the paragraph of its title
-  block that names the author. Fourteen print one. Three print none (the Löwdin paper, the
+  block that names the author, written as a scholarly index reads it: the day, or the year alone
+  where the byline prints only a month (the reader's edition, "December 2026", gives "2026"; its
+  JSON-LD carries the month, "2026-12"; a day it does not print is never supplied). Fifteen print one.
+  Three print none (the Löwdin paper, the
   three-body paper and the index paper); a date printed elsewhere in a text is not taken for one,
   and the generator does not make one up. Scholar asks for a date, so by the author's decision of
   2026-12-05 the page of each of those three carries **the day the paper first went onto the
@@ -1353,17 +1416,31 @@ head carries
   the name a scholarly index has for the day a paper went online; the page's footer and the list
   say what the date is; the paper's text is not touched; and a date its byline came to print
   would take its place;
-- `citation_pdf_url`, for the fourteen that carry a PDF — not for the two that have none, and not
+- `citation_pdf_url`, for the fifteen that carry a PDF — not for the two that have none, and not
   for the index paper, whose PDF is withheld, which the page's footer says with what was masked;
 - a description (the paper's standfirst, else the first paragraph of its abstract, cut at a word
   to 300 characters with the cut marked), Open Graph tags, a canonical link naming the page's own
   address, and one JSON-LD `ScholarlyArticle` block, which is data for an indexer and the only
   `script` element on the page.
 
-**Three more files make them reachable.** `data/papers/index.html` lists all seventeen with
+**A paper read in chapters has a page per chapter too.** The reader's edition's own page,
+`data/papers/vaidya/index.html`, is the one a scholarly index reads: the tags above, its PDF beside
+it, and a body of the title block, the abstract and the contents, every entry linked. Each of its
+chapters, appendices and the references has a page of its own, `data/papers/vaidya/<id>/index.html`
+(61 pages): its text as the explorer shows it, a canonical link naming itself, a link up to the
+paper's page and links to the pages before and after it (`rel="up"`, `"prev"`, `"next"`, above and
+below the text), Open Graph tags and a description, and **no `citation_*` tag and no script at all**,
+not even JSON-LD — the paper is one article, and a chapter's page is a page a reader lands on, not a
+second article for an index to list. Its footer names the paper it belongs to, the renderer and
+pandoc's version, and the source's and the file's md5. The largest is Appendix B's, 1,952,783 bytes;
+every plain file must be under 10 MB (asserted). `edition_page_faults` holds all of it, and the
+selftest's negative controls give it a chapter page carrying a citation tag, one carrying a script,
+and one missing.
+
+**Three more files make them reachable.** `data/papers/index.html` lists all eighteen with
 byline, description and plain links. `sitemap.xml`, at the site's root, names the explorer, the
-list, every page and every PDF — 33 addresses, no `lastmod`, since the build knows no date a page
-last changed that it could state honestly. `robots.txt` names the sitemap; **it is inert where the
+list, every page, every PDF and every chapter's page — 96 addresses (33 before the reader's
+edition). `robots.txt` names the sitemap; **it is inert where the
 site is served today**, because a crawler reads that file only at the root of a host and
 `lach-matt.github.io/Claude-Method-Works/` is not one. It says so in its own comment and takes
 effect when the site has a domain of its own. `index.html` links the list in its markup (the
@@ -1371,14 +1448,39 @@ Papers dialog's head, "Papers as pages"), where a crawler that runs no script fi
 its own address as canonical; each paper's reader view links its plain page, and each plain page
 links back to itself in the explorer.
 
+**The sitemap's `lastmod`.** An address carries `<lastmod>` only where the build can state the day
+exactly: the date, in UTC and as a W3C date (YYYY-MM-DD), of the last commit that touched the files
+the address is made from (`source_lastmod`). A paper's page is made from its text and its PDF (it
+states the PDF's bytes and md5), and the reader's edition's from its renderer too; a chapter's page
+from the text and the renderer; a PDF from itself. The generator's own furniture is not counted: a
+date dates the content, not the template around it. The day is omitted where git cannot say: no
+checkout; a source whose bytes are not the ones the record was built from; a source changed since
+its last commit or never committed; and a last commit that is a **shallow clone's boundary**, listed
+in `.git/shallow` (read at build, not hard-coded), since such a commit appears to add every file it
+holds and its date is the clone's horizon, not the file's. **The explorer and the list carry none**:
+each is made from every paper's record, the hand-written page and the generator, and no single
+commit dates what a reader is served at either. The dates are kept in each record (`lastmod`:
+`page`, `text`, `pdf`), so the sitemap stays a function of `data/papers.js`. Built in this
+session's shallow clone, 67 addresses carry one: the reader's edition's page, PDF and 61 chapter
+pages (2026-12-13), and the twenty-six constants and positive-geometry papers' pages and PDFs
+(2026-12-04, 2026-12-05); in this clone the last commit of each of the other fifteen papers' sources is
+the boundary, so they carry none until a build in a full clone dates them. `sitemap_faults` holds
+the sitemap to the sitemaps.org 0.9 protocol — UTF-8, the `urlset` namespace, absolute addresses
+under `SITE_URL`, entity-escaped, each once and under 2,048 characters, a W3C `lastmod`, at most
+50,000 addresses and 50 MB — and `sitemap_coverage` against the records, dates and all; the selftest
+gives each negative controls (a relative address, one outside the site, one twice, an unescaped
+ampersand, a lastmod that is not a W3C date, 50,001 addresses, a chapter's page left out). The
+robots file is unchanged; the Google ownership file is untouched.
+
 **They are generated, and checked like the rest.** A build writes them (`write_search_pages`), and
-removes a page left for a paper the site no longer holds. `--pages` rewrites them from
+removes a page left for a paper the site no longer holds, and a chapter's page for a chapter a
+paper no longer has. `--pages` rewrites them from
 `data/papers.js` as it stands, with no build — a way to restore them, not to change them, since
 `data/index.js` records each file's md5 and a change to the generator's part of a page therefore
 needs a build. `--verify` re-derives every one from `data/papers.js`
 and holds the file on disk against it byte for byte and against the md5 the index records
 (`papers.pages`), and names a stray page. The selftest's `pages:` fixtures pin the tags per paper
-— the date map, the fourteen PDF addresses, the three that print no date and the day each carries
+— the date map, the fifteen PDF addresses, the three that print no date and the day each carries
 — and that the page's own furniture
 passes the public-build guard; `tools/sitecheck.mjs`'s `pages` suite opens them in a browser with
 scripting off. Every link in a paper's text is a whole address (asserted), which is why the text
@@ -1436,6 +1538,11 @@ build exits 0 without any of them:
   the instruments read `recovered/` and `extracted/` beside their own directory. A build from this
   checkout's own tree instead gives the same `particles.js` but for that one stamp, so the option
   keeps a record, not a result.
+- **pandoc 3.1.3 on the path**, for the reader's edition, whose renderer runs it. Without it a build
+  stops on that paper. `--verify` renders the paper again from its source and compares it with the
+  chapter files byte for byte only where the pandoc on the path is the version the record names;
+  where pandoc is missing or another version it says so plainly, `NOT RENDERED`, checks the chapter
+  files against their recorded md5s only, and does not report drift.
 - **Python 3.11.** `sum` over floats has been compensated since 3.12, and under 3.13 one fixture's
   last digit moves (`fixtures.equation_report.by_l[1].rms`, 0.1956628448548384 to
   0.19566284485483842). Nothing else in the data differs, and the selftest passes under either;
@@ -1445,6 +1552,23 @@ build exits 0 without any of them:
 Built that way on 2026-12-04, `particles.js`, `nuclides.js` and all 120 element files came out
 byte-identical to the ones on `main`; outside the papers only the build stamps moved, and the
 edition history gained the one commit made since the last build.
+
+**One paper read in chapters is rebuilt alone, with one command**, and that is how the reader's
+edition is regenerated while it is under audit:
+
+    python3.11 tools/webindex.py --paper vaidya
+
+It reads `research/warp-drive/paper/reader/PAPER.md` and nothing else of the paper, renders it,
+writes its 61 chapter files and removes any it no longer has, copies its PDF, rebuilds its record
+in `data/papers.js` in its place, rewrites every plain page, the list and the sitemap, and replaces
+the papers block and the papers' downloads in `data/index.js`, keeping every other record and every
+other block of the index exactly as the last full build wrote them (`index.js` round-trips byte for
+byte through the JSON it is written from). The index's own stamps (`built`, `commit`, `history`)
+stay the full build's; `papers.rebuilt` records the rebuild, its time and commit. It is the route in
+a shallow clone, where a full build would restamp every research-tree paper with the boundary commit
+(above): built so on 2026-12-18 it took 41 s, and no other paper's page changed. A change to the
+source shows in `--verify` as `STALE`, with this command as the remedy. The command never runs the
+edition's `assemble.py`, which writes `PAPER.md`; the paper's own tree is read and never written.
 
 ## Navigation
 

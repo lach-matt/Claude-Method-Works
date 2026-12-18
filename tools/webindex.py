@@ -28,6 +28,8 @@ so the manifest carries both the .js file's md5 and the payload's.
     python3 tools/webindex.py --verify      # public/data/ against the sources
     python3 tools/webindex.py --pages       # the papers' plain pages, the sitemap and the
                                             # robots file again from data/papers.js, no build
+    python3 tools/webindex.py --paper vaidya  # one paper read in chapters rebuilt from its
+                                            # source, every other block of data/ kept
 
 NOTHING HERE IS COMPUTED TWICE. Every number the site shows is populate.py's,
 which imports LW1-ground.py and tower-2.py by path and R from cypher.py, per
@@ -70,6 +72,8 @@ import os
 import re
 import subprocess
 import sys
+import tempfile
+from html import unescape as _unescape
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TOOLS = os.path.join(REPO, "tools")
@@ -196,17 +200,51 @@ PUBLIC_NAMES = {"LOWDIN-WALK.tsv": "the walk table", "SCORE.tsv": "the scorer ta
                 "EVERYTHING-IS-RELATIVE.md": "the everything-is-relative paper",
                 "constants26/PAPER.md": "the twenty-six constants paper",
                 "pirm/PAPER.md": "the positive-geometry index paper",
+                "reader/PAPER.md": "the five-dimensional Vaidya paper (reader's edition)",
                 }
+
+
+def _guard_text(text):
+    """A string as the guard reads it: the names it may print replaced by the titles they stand for."""
+    t = text
+    for fn, title in list(PUBLIC_PAPERS.items()) + list(PUBLIC_NAMES.items()):
+        t = t.replace(fn, title)
+    return t
 
 
 def private_hits(text):
     """The private patterns a string matches, with the paper titles allowed."""
     if not isinstance(text, str):
         return []
-    t = text
-    for fn, title in list(PUBLIC_PAPERS.items()) + list(PUBLIC_NAMES.items()):
-        t = t.replace(fn, title)
+    t = _guard_text(text)
     return [rx.pattern for rx in _PRIVATE_RX if rx.search(t)]
+
+
+def unexcused_hits(text, own):
+    """The private patterns a paper's text hits that its own terms do not excuse. `own` maps a pattern of
+    PRIVATE_PATTERNS to a narrower one, and the pattern is excused only where every one of its matches lies
+    inside a match of the narrower: a paper's own section numbers, say, and not every string the blunt
+    pattern would also take. (A paper whose own_terms is a set excuses each pattern wherever it matches.)"""
+    if not isinstance(text, str):
+        return []
+    t = _guard_text(text)
+    out = []
+    for rx in _PRIVATE_RX:
+        hits = [m.span() for m in rx.finditer(t)]
+        if not hits:
+            continue
+        narrow = own.get(rx.pattern) if isinstance(own, dict) else (rx.pattern if rx.pattern in (own or ()) else None)
+        if narrow is None:
+            out.append(rx.pattern)
+            continue
+        spans = [m.span() for m in re.finditer(narrow, t)]
+        starts = [a for a, _b in spans]
+        for s, e in hits:
+            k = bisect.bisect_right(starts, s) - 1
+            if k < 0 or spans[k][1] < e:
+                out.append(rx.pattern)
+                break
+    return out
 
 
 def private_strings(obj, path="index", out=None, limit=40):
@@ -1165,6 +1203,24 @@ RESEARCH_PAPERS = {
         "pdf": "research/warp-drive/paper/pdf/INDEX-AND-LEDGER-OF-POSITIVE-GEOMETRIES.pdf", "from_repo": True, "own_figures": True,
         "lead": "the paper as seated",
     },
+    # the reader's edition of Five-Dimensional Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes
+    # (2026-12-13), put on the site from the repository: no copy went to the Prints & Proofs folder, so its
+    # PDF is the repository's render, at the commit that last changed it, and no witness is looked for or
+    # claimed (release: repository). 10.6 MB of text in 58 chapters, two appendices and the
+    # references: it is read in chapters (edition_record), each rendered by the edition's own renderer. Its
+    # own terms are three, each excused only where the narrower pattern beside it matches: its numbered
+    # sections ("Section 14.3", its own and those of the works it cites; capital S, one space -- the 3,408
+    # hits), the mathematical "bundle(s)" (vector, cotangent, cosphere bundles; 181), and one section sign,
+    # "§3.7", inside its quotation of Hintz's Remark 4.9, which cites his paper and not the books
+    "research/warp-drive/paper/reader/PAPER.md": {
+        "slug": "vaidya", "short": "the five-dimensional Vaidya paper (reader's edition)",
+        "pdf": "research/warp-drive/paper/pdf/FIVE-DIMENSIONAL-VAIDYA-READERS-EDITION.pdf", "from_repo": True,
+        "release": "repository", "lead": "the reader's edition as assembled",
+        "edition": {"renderer": "research/warp-drive/paper/reader/render/build_html.py"},
+        "own_terms": {r"\b[Ss]ections?\s+\d": r"\bSections?\s\d+(?:\.\d+)*",
+                      r"\bbundles?\b": r"\bbundles?\b",
+                      r"§\s?\d": r"the discussion in §3\.7 applies with only straightforward notational modifications"},
+    },
 }
 # the edition history the site shows: the commits that changed public/ or the
 # generator, each with a note written for the site (the commit subjects are
@@ -1508,6 +1564,9 @@ def papers_block(out_dir=OUT, write=True, log=print, warp_root=None):
             continue
         with open(path, "rb") as fh:
             raw = fh.read()
+        if spec.get("edition"):
+            papers.append(edition_record(rel, spec, path, raw, out_dir, write, log, wr))
+            continue
         text = raw.decode("utf-8")
         masked_by = {}
         for frm, to, kind in spec.get("mask", []):
@@ -1608,24 +1667,53 @@ def papers_block(out_dir=OUT, write=True, log=print, warp_root=None):
         })
     for slot in PAPER_SLOTS:
         papers.append(dict(slot, author=SITE_AUTHOR))
-    blob = (PAPERS_PREFIX + json.dumps(papers, ensure_ascii=False, allow_nan=False) + WRAP_SUFFIX).encode("utf-8")
-    pages = search_pages(papers)
+    for p in papers:
+        if p.get("held"):
+            p["lastmod"] = paper_lastmod(p)
+    return papers_summary(papers, out_dir, write, log)
+
+
+def papers_summary(papers, out_dir=OUT, write=True, log=print):
+    """The records as data/papers.js carries them (a key that opens with an underscore rides with the record in
+    memory and is never shipped) and the plain pages made from them, written where `write`; returns the block
+    data/index.js records of them."""
+    blob = (PAPERS_PREFIX + json.dumps([{k: v for k, v in p.items() if not k.startswith("_")} for p in papers],
+                                       ensure_ascii=False, allow_nan=False) + WRAP_SUFFIX).encode("utf-8")
+    pages = search_pages(papers, out_dir)
     if write:
         with open(os.path.join(out_dir, PAPERS_JS), "wb") as fh:
             fh.write(blob)
-        write_search_pages(papers, out_dir, log)
+        write_search_pages(papers, out_dir, log, pages)
     summary = [{k: p.get(k) for k in ("slug", "title", "subtitle", "author", "held", "page", "bytes", "md5",
                                         "md5_recorded", "words", "note", "tree", "pdf", "pdf_note", "masked")}
                | {"headings": len(p.get("headings", [])), "figures": len(p.get("figures", [])),
                   "figures_ok": all(f.get("ok") for f in p.get("figures", []) if f.get("held")),
                   "arxiv": len(p.get("arxiv", [])), "doi": len(p.get("doi", []))}
+               | ({"contents": len(p["contents"]), "edition": p.get("edition")} if p.get("contents") else {})
                for p in papers]
     return {"file": "data/" + PAPERS_JS, "bytes": len(blob), "md5": hashlib.md5(blob).hexdigest(),
             "protocol": "data/papers.js sets window.__mi.papers, loaded on demand",
             # the plain pages: each held paper at an address of its own, the list that links them and the sitemap
             "pages": {"list": PAGES_LIST, "sitemap": SITEMAP, "count": sum(1 for p in papers if p.get("held")),
+                      "chapter_pages": sum(1 for p in papers if p.get("contents") for e in p["contents"] if e["kind"] != "part"),
                       "files": [{"file": rel, "bytes": len(b), "md5": hashlib.md5(b).hexdigest()} for rel, b in pages.items()]},
             "papers": summary}
+
+
+def paper_downloads(papers):
+    """What data/index.js lists as downloads of the papers block `papers` (papers_summary's): data/papers.js,
+    each PDF with its md5, and for a paper read in chapters the pattern of its chapter files, whose md5s its
+    contents record."""
+    return [{"file": papers["file"], "bytes": papers["bytes"], "md5": papers["md5"], "what": "the released papers, rendered"},
+            *[{"file": "data/" + p["pdf"]["file"], "bytes": p["pdf"]["bytes"], "md5": p["pdf"]["md5"],
+               "what": "%s, as a PDF; md5 measured at build, commit %s%s" % (p["title"], p["pdf"].get("commit") or "?",
+                                                                            "; byte-identical to the copy the author released to the witness folder" if (p["pdf"].get("witness") or {}).get("match") else
+                                                                            "; the repository's render at the commit that last changed it, no released copy held against it" if p["pdf"].get("release") else "")}
+              for p in papers["papers"] if p.get("pdf")],
+            *[{"file": "data/%s/%s/<id>.js" % (PAGES_DIR, p["slug"]),
+               "what": "%s, one file per chapter, appendix and the references (%d), each loaded when a reader opens it; md5 per file in "
+                       "its record's contents" % (p["title"], sum(p["edition"][k] for k in ("chapters", "appendices", "references")))}
+              for p in papers["papers"] if p.get("contents")]]
 
 
 def _git_last_commit(rel):
@@ -1691,6 +1779,358 @@ def _paper_byline(text):
     return None
 
 
+# --- a paper read in chapters: the reader's edition -----------------------------------------------
+# The reader's edition of the five-dimensional Vaidya paper is 10.6 MB of text, 2,454 pages in print, where
+# data/papers.js carried 1.57 MB for the seventeen papers before it. Its record there therefore holds the
+# title block, the abstract and the contents alone, and its text is one script file per chapter under
+# data/papers/<slug>/, loaded when a reader opens that chapter by the protocol the rest of data/ uses (a
+# <script src>, so the page still opens from file://):
+#
+#     window.__mi = window.__mi || {}; (window.__mi.chapter = window.__mi.chapter || {})["vaidya/chapter-12"] = {...};
+#
+# Each chapter, appendix and the references is also a plain page of its own, data/papers/<slug>/<id>/,
+# beside the paper's page, which alone carries the bibliographic tags (a scholarly index is to see one
+# article, not seventy).
+#
+# The text is rendered by the edition's own renderer, so that the site shows what the PDF shows. That
+# renderer does its work when it is loaded, so it is run as a program, once per piece of the source: the
+# front matter, then each chapter with the heading of the Part it opens. A piece is a run of whole lines cut
+# before a heading at the margin, where no code span or display block is open, and every step of the
+# renderer but pandoc's numbering of repeated heading identifiers is local to a block, so the pieces render
+# as the whole does. (Rendered whole, pandoc needs more memory than a build may take: it was refused at
+# 2.5 GB.) Addresses come from the printed labels -- chapter-12, appendix-a, references, part-v -- and never
+# from pandoc's identifiers or a title, so a title a repair edits moves no address a sitemap already holds.
+EDITION_PREFIX = "window.__mi = window.__mi || {}; (window.__mi.chapter = window.__mi.chapter || {})[%s] = "
+_ED_HEADS = (("part", re.compile(r"^# Part ([IVXLC]+)\. (\S.*?)\s*$")),
+             ("chapter", re.compile(r"^## ([1-9]\d*)\. (\S.*?)\s*$")),
+             ("appendix", re.compile(r"^## Appendix ([A-Z])\. (\S.*?)\s*$")),
+             ("references", re.compile(r"^## (References)\s*$")))
+_ED_ID = re.compile(r"\A(?:part-[ivxlc]+|chapter-[1-9]\d*|appendix-[a-z]|references)\Z")
+
+
+def edition_id(kind, label):
+    """The address of a contents entry, read from its printed label alone: "Part V" is part-v, "12" is
+    chapter-12, "Appendix A" is appendix-a and "References" is references."""
+    if kind == "chapter":
+        return "chapter-" + label
+    if kind == "references":
+        return "references"
+    return kind + "-" + label.split()[-1].lower()
+
+
+def edition_name(e):
+    """How the site names a contents entry: "Chapter 12. The spectral family …", "Appendix A. Results …",
+    "Part V. The stability theory, I …", "References"."""
+    if e["kind"] == "references":
+        return e["label"]
+    return "%s. %s" % ("Chapter " + e["label"] if e["kind"] == "chapter" else e["label"], e["title"])
+
+
+def edition_ids_stable(contents):
+    """What is wrong with a paper's contents as addresses, [] when nothing is: every id of the printed-label
+    form, equal to the one its label gives, and none repeated."""
+    bad = []
+    seen = set()
+    for e in contents:
+        want = edition_id(e["kind"], e["label"])
+        if not _ED_ID.match(e["id"] or "") or e["id"] != want:
+            bad.append("%s: id %r, its label %r gives %r" % (e["kind"], e["id"], e["label"], want))
+        if e["id"] in seen:
+            bad.append("%s: id %r repeated" % (e["kind"], e["id"]))
+        seen.add(e["id"])
+    return bad
+
+
+def edition_split(text):
+    """The edition's source cut where the site cuts it: the front matter (the title block and the abstract,
+    everything before the first Part) and one piece per chapter, appendix and the references, a Part's
+    heading at the head of the piece of the chapter it opens. Each piece names its kind, its printed label
+    and title, and the Part it opens; the pieces joined are the source, byte for byte."""
+    lines = text.split("\n")
+    heads = []
+    for i, ln in enumerate(lines):
+        for kind, rx in _ED_HEADS:
+            m = rx.match(ln)
+            if m:
+                heads.append((i, kind, m))
+                break
+    pieces, part = [], None
+    for i, kind, m in heads:
+        if kind == "part":
+            if part is not None:
+                raise ValueError("line %d: a Part that opens no chapter" % (part[0] + 1))
+            part = (i, "Part " + m.group(1), m.group(2))
+            continue
+        label = {"chapter": m.group(1), "appendix": "Appendix " + m.group(1), "references": "References"}[kind]
+        pieces.append({"kind": kind, "label": label, "title": m.group(2) if kind != "references" else "References",
+                       "start": part[0] if part else i, "opens": {"label": part[1], "title": part[2]} if part else None})
+        part = None
+    if part is not None:
+        raise ValueError("line %d: a Part that opens no chapter" % (part[0] + 1))
+    if not pieces:
+        raise ValueError("no chapter heading: the source is not cut into chapters")
+    for k, c in enumerate(pieces):
+        c["md"] = "\n".join(lines[c["start"]:pieces[k + 1]["start"] if k + 1 < len(pieces) else len(lines)])
+    front = "\n".join(lines[:pieces[0]["start"]])
+    if "\n".join([front] + [c["md"] for c in pieces]) != text:
+        raise ValueError("the pieces do not join to the source")
+    return front, pieces
+
+
+def pandoc_version():
+    """The version of the pandoc on the path, as it prints it ("3.1.3"); None where there is none."""
+    try:
+        out = subprocess.run(["pandoc", "--version"], capture_output=True, text=True, check=True).stdout
+    except (OSError, subprocess.CalledProcessError):
+        return None
+    m = re.match(r"pandoc(?:\.exe)? (\S+)", out)
+    return m.group(1) if m else None
+
+
+def edition_render(pieces, renderer):
+    """Each piece of the source through the edition's renderer, run as a program on a temporary copy: the
+    <body> of each page it writes, in order. The renderer reads its source and writes its page, nothing else."""
+    out = []
+    with tempfile.TemporaryDirectory(prefix="edition-") as td:
+        for k, md in enumerate(pieces):
+            src, dst = os.path.join(td, "%03d.md" % k), os.path.join(td, "%03d.html" % k)
+            with open(src, "w", encoding="utf-8", newline="") as fh:
+                fh.write(md)
+            r = subprocess.run([sys.executable, renderer, src, dst], cwd=td, capture_output=True, text=True)
+            if r.returncode:
+                raise RuntimeError("the edition's renderer failed on piece %d: %s" % (k, (r.stderr.strip().split("\n") or ["?"])[-1]))
+            with open(dst, encoding="utf-8") as fh:
+                doc = fh.read()
+            m = re.search(r"<body>(.*)</body></html>\s*\Z", doc, re.S)
+            if not m:
+                raise RuntimeError("the edition's renderer wrote no <body> for piece %d" % k)
+            out.append(m.group(1))
+    return out
+
+
+def edition_blob(slug, cid, payload):
+    """A chapter's script file: its payload in the wrapper the page reads, keyed by "<slug>/<id>"."""
+    return ((EDITION_PREFIX % json.dumps("%s/%s" % (slug, cid))) + json.dumps(payload, ensure_ascii=False, allow_nan=False)
+            + WRAP_SUFFIX).encode("utf-8")
+
+
+def edition_unwrap(blob, slug, cid):
+    """A chapter's payload back out of its script file, or None where the file is not one."""
+    text = blob.decode("utf-8") if isinstance(blob, bytes) else blob
+    pre = EDITION_PREFIX % json.dumps("%s/%s" % (slug, cid))
+    if not (text.startswith(pre) and text.endswith(WRAP_SUFFIX)):
+        return None
+    return json.loads(text[len(pre):-len(WRAP_SUFFIX)])
+
+
+def _headings_of(html):
+    return [{"level": int(m.group(1)), "text": _text_of(m.group(3)), "id": m.group(2)}
+            for m in re.finditer(r'<h([1-6]) id="([^"]*)">(.*?)</h\1>', html, re.S)]
+
+
+def _ed_heading_title(html, kind, label, fallback):
+    """A contents entry's title as its rendered heading prints it (the Part's <h1>, else the piece's first <h2>),
+    the printed label before it taken off; the title the source heading gives where the render prints another."""
+    m = re.search(r"<h1\b[^>]*>(.*?)</h1>" if kind == "part" else r"<h2\b[^>]*>(.*?)</h2>", html, re.S)
+    if not m:
+        return fallback
+    t = re.sub(r"\s+", " ", _unescape(re.sub(r"<[^>]+>", "", m.group(1)))).strip()
+    lead = {"part": label + ". ", "chapter": label + ". ", "appendix": label + ". ", "references": ""}[kind]
+    if kind == "references":
+        return t or fallback
+    return t[len(lead):] if t.startswith(lead) and len(t) > len(lead) else fallback
+
+
+def edition_record(rel, spec, path, raw, out_dir=OUT, write=True, log=print, wr=None):
+    """A paper read in chapters, as its record in data/papers.js and its chapter files: the front matter and
+    abstract as the record's html, the contents (one entry per Part, chapter, appendix and the references:
+    printed label, title, address, file and md5), the PDF, the source md5, and the renderer and pandoc that
+    made the text. The chapter texts ride in "_chapters" for the plain pages and are never shipped in the record."""
+    text = raw.decode("utf-8")
+    slug, ed = spec["slug"], spec["edition"]
+    renderer = os.path.join(REPO, ed["renderer"])
+    pv = pandoc_version()
+    if pv is None:
+        raise RuntimeError("pandoc is not on the path, and the edition's renderer needs it to build %s" % spec["short"])
+    front_md, pieces = edition_split(text)
+    bodies = edition_render([front_md] + [c["md"] for c in pieces], renderer)
+    front = bodies[0]
+    pdir = "%s/%s" % (PAGES_DIR, slug)
+    contents, texts, files = [], {}, {}
+    part = None
+    for c, html in zip(pieces, bodies[1:]):
+        cid = edition_id(c["kind"], c["label"])
+        title = _ed_heading_title(html, c["kind"], c["label"], c["title"])
+        blob = edition_blob(slug, cid, {"paper": slug, "id": cid, "kind": c["kind"], "label": c["label"], "title": title, "html": html})
+        files[cid + ".js"] = blob
+        where = {"file": "%s/%s.js" % (pdir, cid), "bytes": len(blob), "md5": hashlib.md5(blob).hexdigest(),
+                 "page": "%s/%s/%s" % (pdir, cid, PAGE_NAME)}
+        if c["opens"]:
+            part = edition_id("part", c["opens"]["label"])
+            e = {"kind": "part", "label": c["opens"]["label"],
+                 "title": _ed_heading_title(html, "part", c["opens"]["label"], c["opens"]["title"]), "id": part, "opens": cid}
+            contents.append(dict(e, name=edition_name(e), **where))
+        e = {"kind": c["kind"], "label": c["label"], "title": title, "id": cid, "part": part if c["kind"] == "chapter" else None}
+        contents.append(dict(e, name=edition_name(e), **where))
+        texts[cid] = html
+    bad = edition_ids_stable(contents)
+    if bad:
+        raise ValueError("%s: its contents are not stable addresses: %s" % (spec["short"], "; ".join(bad)))
+    if write:
+        d = os.path.join(out_dir, PAGES_DIR, slug)
+        os.makedirs(d, exist_ok=True)
+        for f in sorted(os.listdir(d)):
+            if f.endswith(".js") and f not in files:
+                os.remove(os.path.join(d, f))
+                log("  %s: removed %s, a chapter file the paper no longer has" % (pdir, f))
+        for f, blob in files.items():
+            with open(os.path.join(d, f), "wb") as fh:
+                fh.write(blob)
+    pdf = None
+    if spec.get("pdf") and os.path.isfile(research_path(spec["pdf"], wr)):
+        with open(research_path(spec["pdf"], wr), "rb") as fh:
+            pblob = fh.read()
+        prel = "%s/%s" % (pdir, os.path.basename(spec["pdf"]))
+        if write:
+            pd = os.path.join(out_dir, PAGES_DIR, slug)
+            for f in sorted(os.listdir(pd)):
+                if f.lower().endswith(".pdf") and f != os.path.basename(spec["pdf"]):
+                    os.remove(os.path.join(pd, f))
+                    log("  %s: removed %s, a PDF this paper no longer carries" % (pdir, f))
+            with open(os.path.join(out_dir, prel), "wb") as fh:
+                fh.write(pblob)
+        # put on the site from the repository: the PDF is the repository's render at the commit that last
+        # changed it, and no copy released elsewhere is looked for or claimed
+        pdf = {"file": prel, "bytes": len(pblob), "md5": hashlib.md5(pblob).hexdigest(), "commit": research_commit(spec["pdf"], wr),
+               "release": "the repository's render, at the commit that last changed it; no released copy is held, "
+                          "so none is held against it"}
+    with open(renderer, "rb") as fh:
+        rblob = fh.read()
+    own = spec.get("own_terms") or {}
+    hits = private_hits(text)
+    # the guard over the source and over every string the render ships, each with this paper's own terms
+    left = sorted(set(unexcused_hits(text, own)).union(*(unexcused_hits(h, own) for h in [front] + list(texts.values()))),
+                  key=PRIVATE_PATTERNS.index)
+    h1 = next((h for h in _headings_of(front) if h["level"] == 1), None)
+    n = collections.Counter(e["kind"] for e in contents)
+    return {
+        "slug": slug, "short": spec["short"],
+        "title": (h1 or {}).get("text") or spec["short"],
+        "subtitle": _paper_byline(text),
+        "author": SITE_AUTHOR,
+        "held": True,
+        "page": "%s/%s" % (pdir, PAGE_NAME),
+        "bytes": len(raw), "md5": hashlib.md5(raw).hexdigest(),
+        "md5_recorded": None,
+        "tree": {"path": public_path(rel), "commit": research_commit(rel, wr)},
+        "words": len(text.split()),
+        "headings": _headings_of(front),
+        "figures": [],
+        "arxiv": sorted({m.group(1) for m in ARXIV_NEW.finditer(text)} | {m.group(1) for m in ARXIV_OLD.finditer(text)}),
+        "doi": sorted({m.group(1).rstrip(".") for m in DOI_RX.finditer(text)}),
+        "pdf": pdf, "pdf_note": None,
+        "masked": [],
+        "html": front,
+        "contents": contents,
+        "edition": {"renderer": public_path(ed["renderer"]), "renderer_md5": hashlib.md5(rblob).hexdigest(),
+                    "renderer_commit": research_commit(ed["renderer"], wr), "pandoc": pv,
+                    "parts": n["part"], "chapters": n["chapter"], "appendices": n["appendix"], "references": n["references"],
+                    "protocol": "data/%s/<id>.js sets window.__mi.chapter[\"%s/<id>\"], loaded when a reader opens that chapter" % (pdir, slug),
+                    "note": "rendered by the edition's own renderer, one piece of the source at a time: the front matter, then each "
+                            "chapter, appendix and the references, a Part's heading with the chapter it opens; the PDF is rendered "
+                            "from the same source by the same renderer"},
+        "book_citations": left,
+        "own_section_marks": [],
+        "own_terms": [h for h in hits if h not in left],
+        "note": spec.get("lead", "the paper as the author wrote it") + ", from the repository's research tree: no ledger row records its md5, "
+                "so the md5 is measured at build and the file's last commit is recorded beside it; its text is rendered by the edition's own "
+                "renderer and nothing in it is edited for the site",
+        "_chapters": texts,
+    }
+
+
+# --- when a page last changed: the sitemap's lastmod ----------------------------------------------------
+# A URL of the sitemap carries <lastmod> only where the build can state the day exactly: the date (UTC, as a
+# W3C date, YYYY-MM-DD) of the last commit that touched the files the URL is made from. A paper's page is
+# made from its text and its PDF (it states the PDF's bytes and md5), and a paper read in chapters from its
+# renderer too; a chapter's page from the text and the renderer; a PDF from itself. The generator's own
+# furniture is not counted: a page's lastmod dates its content, not the template around it. The day is
+# omitted where git cannot say: no checkout; a source whose bytes are not the ones the record was built from
+# (changed since the build, or read from another tree in another form); a source changed since its last
+# commit or never committed (the commit that will carry it is not yet made); and a last commit that is a
+# shallow clone's boundary (listed in its shallow file: that commit appears to add every file it holds, so
+# its date is the clone's horizon and not the file's). The explorer's root and the list of papers carry
+# none: each is made from every paper's record, the hand-written page and the generator, and no single
+# commit a build can read dates what a reader is served at either. The dates are recorded in each paper's
+# record ("lastmod"), so the sitemap stays a function of the records, as every plain page is.
+_W3C_DATE = re.compile(r"\A\d{4}-(?:0[1-9]|1[0-2])-(?:0[1-9]|[12]\d|3[01])\Z")
+_SHALLOW = {}
+
+
+def shallow_commits():
+    """The boundary commits of a shallow clone, from its shallow file; empty for a full clone."""
+    if "set" not in _SHALLOW:
+        try:
+            f = subprocess.run(["git", "rev-parse", "--git-path", "shallow"], cwd=REPO, capture_output=True, text=True, check=True).stdout.strip()
+            f = f if os.path.isabs(f) else os.path.join(REPO, f)
+            with open(f, encoding="ascii") as fh:
+                _SHALLOW["set"] = {ln.strip() for ln in fh if ln.strip()}
+        except (OSError, subprocess.CalledProcessError):
+            _SHALLOW["set"] = set()
+    return _SHALLOW["set"]
+
+
+def source_lastmod(rels, md5s=None):
+    """The W3C date of the last commit that touched any of `rels` (paths from the repository's root), or None
+    where git cannot say it exactly (see above). `md5s`, where given, are the md5s of the bytes the record was
+    built from, one per path (None: not checked)."""
+    if not rels or not all(os.path.isfile(os.path.join(REPO, r)) for r in rels):
+        return None
+    for r, m in zip(rels, md5s or [None] * len(rels)):
+        if m and _md5(os.path.join(REPO, r)) != m:
+            return None
+    try:
+        if subprocess.run(["git", "status", "--porcelain", "--"] + list(rels), cwd=REPO, capture_output=True, text=True, check=True).stdout.strip():
+            return None
+        out = subprocess.run(["git", "log", "-1", "--format=%H %ct", "--"] + list(rels), cwd=REPO, capture_output=True, text=True, check=True).stdout.split()
+    except (OSError, subprocess.CalledProcessError):
+        return None
+    if len(out) != 2 or out[0] in shallow_commits():
+        return None
+    return _dt.datetime.fromtimestamp(int(out[1]), _dt.timezone.utc).strftime("%Y-%m-%d")
+
+
+def _paper_sources(slug):
+    """Where a paper's text, PDF and renderer sit in the repository (paths from its root; None where it has none)."""
+    for fn, sl in PAPER_SLUGS.items():
+        if sl == slug:
+            return {"text": os.path.relpath(os.path.join(MEMBERS, fn), REPO), "pdf": None, "renderer": None}
+    for rel, spec in RESEARCH_PAPERS.items():
+        if spec["slug"] == slug:
+            return {"text": rel, "pdf": spec.get("pdf"), "renderer": (spec.get("edition") or {}).get("renderer")}
+    return None
+
+
+def paper_lastmod(p):
+    """A held paper's dates for the sitemap, each a W3C date or None: "page", its own page (its text, its PDF
+    and its renderer); "text", the pages of its chapters (its text and its renderer); "pdf", its PDF. Each
+    source is held against the md5 the record carries for it."""
+    src = _paper_sources(p["slug"])
+    if src is None or not p.get("held"):
+        return {"page": None, "text": None, "pdf": None}
+    text, tm = [src["text"]], [p.get("md5")]
+    if src["renderer"]:
+        text.append(src["renderer"])
+        tm.append((p.get("edition") or {}).get("renderer_md5"))
+    out = {"text": source_lastmod(text, tm), "pdf": None}
+    if p.get("pdf") and src["pdf"]:
+        out["pdf"] = source_lastmod([src["pdf"]], [p["pdf"]["md5"]])
+        out["page"] = source_lastmod(text + [src["pdf"]], tm + [p["pdf"]["md5"]])
+    else:
+        out["page"] = out["text"]
+    return {k: out[k] for k in ("page", "text", "pdf")}
+
+
 # --- the papers as plain pages a search engine can read ------------------------
 # The explorer is one page: a paper opens in a dialog at an address that differs only after the
 # '#', which a search engine does not read as a page of its own, and its text sits in
@@ -1712,6 +2152,8 @@ SITE_FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">\n'
               '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">\n')
 _MONTHS = ("January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December")
 _DATE_RX = re.compile(r"\b(\d{1,2}) (%s) (\d{4})\b" % "|".join(_MONTHS))
+# a byline that prints a month and a year and no day ("December 2026"): the date is that month, and no day is supplied
+_MONTH_RX = re.compile(r"\b(%s) (\d{4})\b" % "|".join(_MONTHS))
 DESCRIPTION_CHARS = 300
 _PARA_RX = re.compile(r"<p(?: [^>]*)?>(.*?)</p>", re.S)
 # Three papers print no date in their byline, and a scholarly index asks for one. The author's decision of
@@ -1736,7 +2178,19 @@ def first_on_site(slug):
 
 
 def _day(d):
-    return "%d %s %d" % (d[2], _MONTHS[d[1] - 1], d[0])
+    """A date as the pages print it: "5 December 2026", or "December 2026" where the paper prints no day."""
+    return "%d %s %d" % (d[2], _MONTHS[d[1] - 1], d[0]) if d[2] else "%s %d" % (_MONTHS[d[1] - 1], d[0])
+
+
+def _citation_date(d):
+    """A date as citation_publication_date gives it: "2026/12/5", or the year alone where the paper prints no
+    day -- Google Scholar takes a year by itself, and a day the paper does not print is never supplied."""
+    return "%d/%d/%d" % d if d[2] else "%d" % d[0]
+
+
+def _ld_date(d):
+    """A date as JSON-LD's datePublished gives it (ISO 8601): "2026-12-05", or the month alone, "2026-12"."""
+    return "%04d-%02d-%02d" % d if d[2] else "%04d-%02d" % d[:2]
 
 
 def _text_of(fragment):
@@ -1759,8 +2213,9 @@ def _clip(t, n=DESCRIPTION_CHARS):
 
 def paper_page_meta(p):
     """What a paper's page says of it in its head, each read from the paper's own render. The date is the
-    one its byline prints -- the paragraph of its title block that names the author -- and None where it
-    prints none: a date is never supplied for a paper's text. `site_date` is the day the paper first went onto
+    one its byline prints -- the paragraph of its title block that names the author -- as (year, month, day),
+    with the day None where the byline prints a month and a year alone, and None where it prints none: a
+    date, or a day, is never supplied for a paper's text. `site_date` is the day the paper first went onto
     the site, given only for a paper that prints no date and only where the author has decided the page
     carries it (FIRST_ON_SITE). The description is its standfirst (the paragraph of
     the title block set bold from end to end), else the first paragraph under its Abstract heading, else
@@ -1774,8 +2229,11 @@ def paper_page_meta(p):
         if SITE_AUTHOR_NAME in t:
             names_author = True
             m = _DATE_RX.search(t)
+            mm = None if m else _MONTH_RX.search(t)
             if m:
                 date = (int(m.group(3)), _MONTHS.index(m.group(2)) + 1, int(m.group(1)))
+            elif mm:
+                date = (int(mm.group(2)), _MONTHS.index(mm.group(1)) + 1, None)
             break
     desc = None
     for q in paras:
@@ -1832,8 +2290,8 @@ def paper_page(p):
           "isPartOf": {"@type": "WebSite", "name": SITE_TITLE, "url": SITE_URL}}
     dated = meta["date"] or meta["site_date"]
     if dated:
-        tags.append('<meta name="citation_publication_date" content="%d/%d/%d">' % dated)
-        ld["datePublished"] = "%04d-%02d-%02d" % dated
+        tags.append('<meta name="citation_publication_date" content="%s">' % _citation_date(dated))
+        ld["datePublished"] = _ld_date(dated)
     if meta["site_date"]:      # the same day under the name a scholarly index gives the date a paper went online
         tags.append('<meta name="citation_online_date" content="%d/%d/%d">' % meta["site_date"])
     if pdf:
@@ -1857,23 +2315,32 @@ def paper_page(p):
     if pdf:
         foot.append('PDF: <a href="%s">%s</a>, %s bytes, md5 <span class="mono">%s</span>%s.'
                     % (_attr(pdf_name), html_escape(pdf_name), "{:,}".format(pdf["bytes"]), pdf["md5"],
-                       ", the same file as the copy the author released" if (pdf.get("witness") or {}).get("match") else ""))
+                       ", the same file as the copy the author released" if (pdf.get("witness") or {}).get("match") else
+                       ', the repository\'s render at the commit that last changed it, <span class="mono">%s</span>; no released copy '
+                       'is held, so none is held against it' % html_escape(pdf["commit"] or "?")
+                       if pdf.get("release") else ""))
+    if p.get("edition"):
+        foot.append("The text is rendered by the edition's own renderer with pandoc %s, the renderer that renders the PDF, and is "
+                    "read here a chapter at a time: each chapter, appendix and the references has a page of its own, linked above."
+                    % html_escape(p["edition"]["pandoc"]))
     if p.get("pdf_note"):
         foot.append("PDF withheld: %s." % html_escape(p["pdf_note"]))
     if p.get("masked"):
         foot.append("Masked at build: %s. Each site carries a visible mark, because this site cites nothing from the "
                     "unpublished books; nothing else in the text is edited."
                     % ", ".join("%d × %s" % (m["count"], html_escape(m["kind"])) for m in p["masked"]))
-    foot.append('This page is the paper as the site holds it, written as a plain page so that it can be read and found '
+    foot.append('This page is %s as the site holds it, written as a plain page so that it can be read and found '
                 'without the explorer: the md5 of its source text is <span class="mono">%s</span>%s.'
-                % (p["md5"], ', from the research tree at commit <span class="mono">%s</span>' % html_escape(p["tree"]["commit"])
+                % ("the paper's title block, abstract and contents" if p.get("contents") else "the paper", p["md5"], ', from the research tree at commit <span class="mono">%s</span>' % html_escape(p["tree"]["commit"])
                    if (p.get("tree") or {}).get("commit") else ""))
     # a figure's address in the record is from the site's root; the page stands beside its figures
     body = p["html"].replace('src="data/%s/%s/' % (PAGES_DIR, slug), 'src="')
+    if p.get("contents"):
+        body += "\n" + edition_contents_html(p, lambda e: "%s/%s" % (e["id"] if e["kind"] != "part" else e["opens"], PAGE_NAME))
     return (_page_open("%s · %s" % (p["title"], SITE_TITLE), meta["description"], url, "\n".join(tags) + "\n" + _ld(ld), up)
             + '<header class="plain-head"><a class="plain-brand" href="%sindex.html">%s</a>'
               '<nav aria-label="This paper">%s</nav></header>\n' % (up, html_escape(SITE_TITLE), "".join(nav))
-            + '<main class="plain-main">\n<article class="paper">\n%s\n</article>\n' % body
+            + '<main class="plain-main">\n<article class="paper%s">\n%s\n</article>\n' % (" paper-edition" if p.get("contents") else "", body)
             + '<footer class="plain-foot">%s</footer>\n</main>\n</body>\n</html>\n' % "".join("<p>%s</p>" % f for f in foot)).encode("utf-8")
 
 
@@ -1887,6 +2354,9 @@ def papers_list_page(papers):
         by = SITE_AUTHOR_NAME + (" · " + _day(m["date"]) if m["date"] else " · on this site from " + _day(m["site_date"]) if m["site_date"] else "")
         here = p["page"][len(PAGES_DIR) + 1:]
         links = ['<a href="%s">Read</a>' % _attr(here)]
+        if p.get("contents"):    # a paper read in chapters: its page carries the abstract and the contents, linked
+            links[0] += " (the abstract and the contents; each of its %d chapters, appendices and references on a page of its own)" % sum(
+                1 for e in p["contents"] if e["kind"] != "part")
         if p.get("pdf"):
             links.append('<a href="%s">PDF</a>' % _attr(p["pdf"]["file"][len(PAGES_DIR) + 1:]))
         items.append('<li><h2><a href="%s">%s</a></h2><p class="plain-by">%s</p>%s<p class="plain-links">%s</p></li>'
@@ -1904,16 +2374,233 @@ def papers_list_page(papers):
             + '<ol class="plain-list">\n%s\n</ol>\n</main>\n</body>\n</html>\n' % "\n".join(items)).encode("utf-8")
 
 
-def sitemap_xml(papers):
-    """Every address a search engine should know: the explorer, the list, each paper's page and each PDF."""
-    locs = [SITE_URL, _page_url(PAGES_LIST)]
+def edition_contents_html(p, href):
+    """The contents of a paper read in chapters as a list of links: each Part with the chapters it holds, then
+    the appendices and the references. `href(entry)` gives an entry's address from where the list stands; a
+    Part links to the chapter it opens."""
+    out, in_part = [], False
+    for e in p["contents"]:
+        if e["kind"] == "part":
+            if in_part:
+                out.append("</ol></li>")
+            out.append('<li class="ed-part"><a href="%s">%s</a><ol>' % (_attr(href(e)), html_escape(e["name"])))
+            in_part = True
+            continue
+        if in_part and e["kind"] != "chapter":
+            out.append("</ol></li>")
+            in_part = False
+        out.append('<li><a href="%s">%s</a></li>' % (_attr(href(e)), html_escape(e["name"])))
+    if in_part:
+        out.append("</ol></li>")
+    return '<nav class="ed-contents" aria-label="Contents">\n<h2>Contents</h2>\n<ol>\n%s\n</ol>\n</nav>' % "\n".join(out)
+
+
+def edition_texts(p, out_dir=OUT):
+    """The rendered text of each chapter, appendix and the references of a paper read in chapters, by id: the
+    build's own where it holds them, else read back out of the chapter files, each held against the md5 its
+    contents entry records. ValueError names a file that is missing or not the one recorded."""
+    if p.get("_chapters"):
+        return p["_chapters"]
+    out = {}
+    for e in p["contents"]:
+        if e["kind"] == "part":
+            continue
+        f = os.path.join(out_dir, e["file"])
+        if not os.path.isfile(f):
+            raise ValueError("data/%s is missing" % e["file"])
+        with open(f, "rb") as fh:
+            blob = fh.read()
+        if hashlib.md5(blob).hexdigest() != e["md5"]:
+            raise ValueError("data/%s is not the file its record names (md5 %s, recorded %s)" % (e["file"], hashlib.md5(blob).hexdigest(), e["md5"]))
+        c = edition_unwrap(blob, p["slug"], e["id"])
+        if c is None or c.get("id") != e["id"]:
+            raise ValueError("data/%s is not the chapter file of %s/%s" % (e["file"], p["slug"], e["id"]))
+        out[e["id"]] = c["html"]
+    return out
+
+
+def edition_steps(p):
+    """The pages of a paper read in chapters in reading order, each with the one before and the one after it:
+    (entry, previous, next). Before the first chapter is the paper's own page, which holds the abstract and the
+    contents (previous None); after the references, nothing."""
+    chs = [e for e in p["contents"] if e["kind"] != "part"]
+    return [(e, chs[k - 1] if k else None, chs[k + 1] if k + 1 < len(chs) else None) for k, e in enumerate(chs)]
+
+
+def edition_chapter_page(p, e, prv, nxt, html):
+    """One chapter, appendix or the references of a paper read in chapters, as a plain page of its own beside
+    the paper's page: its text, a link up to the paper's page, the pages before and after it, and the address it
+    names as canonical. It carries no bibliographic tag and no JSON-LD: the paper is one article, and its page is
+    the one a scholarly index reads."""
+    meta = paper_page_meta(p)
+    url = _page_url("data/" + e["page"])
+    up = "../../../../"
+    pdf = p.get("pdf")
+    first = next((_text_of(q) for q in _PARA_RX.findall(html) if len(_text_of(q)) >= 60), None)
+    desc = _clip(first) if first else "%s of %s, by %s." % (e["name"], p["title"], SITE_AUTHOR_NAME)
+    head = ['<meta property="og:type" content="website">', '<meta property="og:site_name" content="%s">' % _attr(SITE_TITLE),
+            '<meta property="og:title" content="%s">' % _attr("%s · %s" % (e["name"], p["title"])),
+            '<meta property="og:url" content="%s">' % _attr(url), '<meta property="og:description" content="%s">' % _attr(desc)]
+    back = ('<a rel="prev" href="../%s/%s">← %s</a>' % (_attr(prv["id"]), PAGE_NAME, html_escape(prv["name"])) if prv else
+            '<a rel="prev" href="../%s">← The title, abstract and contents</a>' % PAGE_NAME)
+    fwd = '<a rel="next" href="../%s/%s">%s →</a>' % (_attr(nxt["id"]), PAGE_NAME, html_escape(nxt["name"])) if nxt else ""
+    steps = '<nav class="ed-steps" aria-label="Pages of this paper">%s<a rel="up" href="../%s">Contents</a>%s</nav>' % (back, PAGE_NAME, fwd)
+    nav = ['<a rel="up" href="../%s">The paper</a>' % PAGE_NAME, '<a href="../../%s">All papers</a>' % PAGE_NAME]
+    if pdf:
+        nav.append('<a href="../%s">PDF</a>' % _attr(os.path.basename(pdf["file"])))
+    nav.append('<a href="%sindex.html#paper=%s/%s">Open in the explorer</a>' % (up, p["slug"], e["id"]))
+    n = sum(1 for x in p["contents"] if x["kind"] != "part")
+    what = {"chapter": "Chapter " + e["label"], "appendix": e["label"], "references": "The references"}[e["kind"]]
+    foot = ['%s of <a rel="up" href="../%s">%s</a>, by %s%s: one of the %d pages that carry the paper\'s text, each a chapter, an appendix '
+            'or the references. The paper\'s own page carries its title, its abstract, its contents and its PDF.'
+            % (html_escape(what), PAGE_NAME, html_escape(p["title"]), html_escape(SITE_AUTHOR_NAME),
+               ", " + _day(meta["date"]) if meta["date"] else "", n),
+            'The text is rendered by the edition\'s own renderer with pandoc %s, the renderer that renders the PDF; nothing in it is '
+            'edited for the site. The md5 of the paper\'s source text is <span class="mono">%s</span>%s, and of this page\'s text file '
+            '<span class="mono">%s</span>.'
+            % (html_escape(p["edition"]["pandoc"]), p["md5"], ', from the research tree at commit <span class="mono">%s</span>' % html_escape(p["tree"]["commit"])
+               if (p.get("tree") or {}).get("commit") else "", e["md5"])]
+    return (_page_open("%s · %s · %s" % (e["name"], p["title"], SITE_TITLE), desc, url, "\n".join(head) + "\n", up)
+            + '<header class="plain-head"><a class="plain-brand" href="%sindex.html">%s</a>'
+              '<nav aria-label="This page">%s</nav></header>\n' % (up, html_escape(SITE_TITLE), "".join(nav))
+            + '<main class="plain-main">\n%s\n<article class="paper paper-edition">\n%s\n</article>\n%s\n' % (steps, html, steps)
+            + '<footer class="plain-foot">%s</footer>\n</main>\n</body>\n</html>\n' % "".join("<p>%s</p>" % f for f in foot)).encode("utf-8")
+
+
+def _xml_escape(t):
+    return html_escape(t).replace('"', "&quot;").replace("'", "&apos;")
+
+
+def sitemap_urls(papers):
+    """Every address a search engine should know, each with the day it last changed where the build knows it
+    exactly (else None): the explorer and the list, which are never dated (see the lastmod note above); then,
+    for each held paper, its page, its PDF, and the page of each chapter, appendix and its references."""
+    out = [(SITE_URL, None), (_page_url(PAGES_LIST), None)]
     for p in papers:
-        if p.get("held"):
-            locs.append(_page_url("data/" + p["page"]))
-            if p.get("pdf"):
-                locs.append(_page_url("data/" + p["pdf"]["file"]))
+        if not p.get("held"):
+            continue
+        lm = p.get("lastmod") or {}
+        out.append((_page_url("data/" + p["page"]), lm.get("page")))
+        if p.get("pdf"):
+            out.append((_page_url("data/" + p["pdf"]["file"]), lm.get("pdf")))
+        out += [(_page_url("data/" + e["page"]), lm.get("text")) for e, _a, _b in (edition_steps(p) if p.get("contents") else [])]
+    return out
+
+
+def sitemap_xml(papers):
+    """The sitemap (the sitemaps.org 0.9 protocol): every address of sitemap_urls(), with <lastmod> where it is known."""
     return ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-            + "".join("<url><loc>%s</loc></url>\n" % html_escape(u) for u in locs) + "</urlset>\n").encode("utf-8")
+            + "".join("<url><loc>%s</loc>%s</url>\n" % (_xml_escape(u), "<lastmod>%s</lastmod>" % d if d else "")
+                      for u, d in sitemap_urls(papers)) + "</urlset>\n").encode("utf-8")
+
+
+SITEMAP_NS = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
+SITEMAP_MAX_URLS, SITEMAP_MAX_BYTES = 50000, 50 * 1024 * 1024
+
+
+def sitemap_faults(blob):
+    """What is wrong with a sitemap by the sitemaps.org 0.9 protocol, [] when nothing is: UTF-8 and well-formed,
+    a <urlset> in the protocol's namespace holding only <url> elements, each with one <loc> that is an absolute
+    address under the site's own, written entity-escaped, shorter than 2,048 characters and listed once, and a
+    <lastmod> only as a W3C date (YYYY-MM-DD); at most 50,000 addresses and 50 MB."""
+    import xml.etree.ElementTree as ET
+    faults = []
+    if len(blob) > SITEMAP_MAX_BYTES:
+        faults.append("%d bytes, over the protocol's 50 MB" % len(blob))
+    try:
+        text = blob.decode("utf-8")
+        root = ET.fromstring(blob)
+    except (UnicodeDecodeError, ET.ParseError) as ex:
+        return faults + ["not well-formed UTF-8 XML: %s" % ex]
+    if not text.startswith('<?xml version="1.0" encoding="UTF-8"?>'):
+        faults.append("no XML declaration naming UTF-8")
+    if root.tag != SITEMAP_NS + "urlset":
+        faults.append("the root is %s, not a urlset in the 0.9 namespace" % root.tag)
+    if len(root) > SITEMAP_MAX_URLS:
+        faults.append("%d addresses, over the protocol's 50,000" % len(root))
+    seen = set()
+    for u in root:
+        if u.tag != SITEMAP_NS + "url":
+            faults.append("an element %s where only <url> may stand" % u.tag)
+            continue
+        locs = [c.text or "" for c in u if c.tag == SITEMAP_NS + "loc"]
+        if len(locs) != 1:
+            faults.append("a <url> with %d <loc> elements" % len(locs))
+            continue
+        loc = locs[0]
+        if not loc.startswith(SITE_URL) or loc != loc.strip() or re.search(r"\s", loc):
+            faults.append("%r is not an absolute address under %s" % (loc, SITE_URL))
+        if len(loc) >= 2048:
+            faults.append("%s is 2,048 characters or longer" % loc[:60])
+        if loc in seen:
+            faults.append("%s is listed twice" % loc)
+        seen.add(loc)
+        for c in u:
+            if c.tag == SITEMAP_NS + "lastmod":
+                if not _W3C_DATE.match(c.text or ""):
+                    faults.append("the lastmod %r of %s is not a W3C date (YYYY-MM-DD)" % (c.text, loc))
+            elif c.tag not in (SITEMAP_NS + "loc", SITEMAP_NS + "changefreq", SITEMAP_NS + "priority"):
+                faults.append("%s carries an element %s the protocol does not define" % (loc, c.tag))
+    for raw in re.findall(r"<loc>(.*?)</loc>", text, re.S):
+        if re.search(r"&(?!(?:amp|apos|quot|lt|gt);)|['\"<>]", raw):
+            faults.append("%s is not entity-escaped" % raw)
+    return faults
+
+
+def sitemap_coverage(blob, papers):
+    """The sitemap held against the records: (missing, extra, misdated) -- the addresses sitemap_urls() names
+    that it lacks, those it names that sitemap_urls() does not, and those whose lastmod is not the record's."""
+    import xml.etree.ElementTree as ET
+    got = {}
+    for u in ET.fromstring(blob):
+        loc = next((c.text for c in u if c.tag == SITEMAP_NS + "loc"), None)
+        got[loc] = next((c.text for c in u if c.tag == SITEMAP_NS + "lastmod"), None)
+    want = dict(sitemap_urls(papers))
+    return (sorted(set(want) - set(got)), sorted(set(got) - set(want)),
+            sorted(u for u in set(want) & set(got) if want[u] != got[u]))
+
+
+def edition_page_faults(p, pages):
+    """What is wrong with the plain pages of a paper read in chapters, [] when nothing is: its own page carries
+    the bibliographic tags, its PDF in its own directory and a link to every page of its contents; every chapter,
+    appendix and the references has a page of its own that names itself as canonical, links up to the paper's
+    page and to the pages before and after it, and carries no bibliographic tag and no script at all."""
+    faults = []
+    rel = "data/" + p["page"]
+    own = pages.get(rel)
+    own = own.decode("utf-8") if isinstance(own, bytes) else own
+    if not own:
+        return ["%s: the paper's page is missing" % rel]
+    for name in ("citation_title", "citation_author", "citation_publication_date"):
+        if '<meta name="%s"' % name not in own:
+            faults.append("%s: no %s" % (rel, name))
+    if p.get("pdf") and '<meta name="citation_pdf_url" content="%s">' % _attr(_page_url("data/" + p["pdf"]["file"])) not in own:
+        faults.append("%s: no citation_pdf_url naming the PDF beside it" % rel)
+    if own.count('<script type="application/ld+json">') != 1 or own.count("<script") != 1:
+        faults.append("%s: not exactly one script element, its JSON-LD" % rel)
+    for e, prv, nxt in edition_steps(p):
+        crel = "data/" + e["page"]
+        if 'href="%s/%s"' % (e["id"], PAGE_NAME) not in own:
+            faults.append("%s: no link to %s" % (rel, e["id"]))
+        t = pages.get(crel)
+        t = t.decode("utf-8") if isinstance(t, bytes) else t
+        if not t:
+            faults.append("%s: missing" % crel)
+            continue
+        if re.search(r'<meta name="citation_', t):
+            faults.append("%s: carries a bibliographic tag" % crel)
+        if "<script" in t:
+            faults.append("%s: carries a script element" % crel)
+        if t.count('<link rel="canonical"') != 1 or '<link rel="canonical" href="%s">' % _attr(_page_url(crel)) not in t:
+            faults.append("%s: does not name itself as canonical" % crel)
+        if '<a rel="up" href="../%s">' % PAGE_NAME not in t:
+            faults.append("%s: no link up to the paper's page" % crel)
+        want_prev = '<a rel="prev" href="../%s/%s">' % (prv["id"], PAGE_NAME) if prv else '<a rel="prev" href="../%s">' % PAGE_NAME
+        if want_prev not in t:
+            faults.append("%s: no link to the page before it" % crel)
+        if (nxt and '<a rel="next" href="../%s/%s">' % (nxt["id"], PAGE_NAME) not in t) or (not nxt and 'rel="next"' in t):
+            faults.append("%s: its link to the page after it is wrong" % crel)
+    return faults
 
 
 def robots_txt():
@@ -1922,13 +2609,19 @@ def robots_txt():
             "User-agent: *\nAllow: /\n\nSitemap: %s\n" % (SITE_URL, _page_url(SITEMAP))).encode("utf-8")
 
 
-def search_pages(papers):
-    """Every plain file, by its path from the site's root, as bytes: a page per held paper, the list,
-    the sitemap and the robots file. A function of the paper records alone."""
+def search_pages(papers, out_dir=OUT):
+    """Every plain file, by its path from the site's root, as bytes: a page per held paper and, for a paper read
+    in chapters, a page per chapter, appendix and its references; the list, the sitemap and the robots file. A
+    function of the paper records alone, and of the chapter files the records name (read from out_dir, each held
+    against its recorded md5, where the records are read back rather than built)."""
     out = {PAGES_LIST: papers_list_page(papers)}
     for p in papers:
         if p.get("held"):
             out["data/" + p["page"]] = paper_page(p)
+            if p.get("contents"):
+                texts = edition_texts(p, out_dir)
+                for e, prv, nxt in edition_steps(p):
+                    out["data/" + e["page"]] = edition_chapter_page(p, e, prv, nxt, texts[e["id"]])
     out[SITEMAP] = sitemap_xml(papers)
     out[ROBOTS] = robots_txt()
     return out
@@ -1944,8 +2637,23 @@ def _page_dest(rel, out_dir):
     return None
 
 
-def write_search_pages(papers, out_dir=OUT, log=print):
-    pages = search_pages(papers)
+def stray_pages(pages, out_dir=OUT):
+    """Plain pages on disk that the records do not make: a paper's page for a paper the site no longer holds,
+    and a chapter's page (a directory named as a contents address) a paper no longer has. Paths from data/."""
+    out = []
+    pdir = os.path.join(out_dir, PAGES_DIR)
+    for slug in sorted(os.listdir(pdir)) if os.path.isdir(pdir) else []:
+        sd = os.path.join(pdir, slug)
+        if os.path.isfile(os.path.join(sd, PAGE_NAME)) and "data/%s/%s/%s" % (PAGES_DIR, slug, PAGE_NAME) not in pages:
+            out.append("%s/%s/%s" % (PAGES_DIR, slug, PAGE_NAME))
+        for sub in sorted(os.listdir(sd)) if os.path.isdir(sd) else []:
+            if _ED_ID.match(sub) and os.path.isfile(os.path.join(sd, sub, PAGE_NAME)) and "data/%s/%s/%s/%s" % (PAGES_DIR, slug, sub, PAGE_NAME) not in pages:
+                out.append("%s/%s/%s/%s" % (PAGES_DIR, slug, sub, PAGE_NAME))
+    return out
+
+
+def write_search_pages(papers, out_dir=OUT, log=print, pages=None):
+    pages = search_pages(papers, out_dir) if pages is None else pages
     for rel, blob in pages.items():
         dest = _page_dest(rel, out_dir)
         if dest is None:
@@ -1954,13 +2662,14 @@ def write_search_pages(papers, out_dir=OUT, log=print):
         os.makedirs(os.path.dirname(dest), exist_ok=True)
         with open(dest, "wb") as fh:
             fh.write(blob)
-    # a page left for a paper the site no longer holds is generated output this build does not write
-    pdir = os.path.join(out_dir, PAGES_DIR)
-    for slug in sorted(os.listdir(pdir)) if os.path.isdir(pdir) else []:
-        f = os.path.join(pdir, slug, PAGE_NAME)
-        if os.path.isfile(f) and "data/%s/%s/%s" % (PAGES_DIR, slug, PAGE_NAME) not in pages:
-            os.remove(f)
-            log("  papers/%s: removed its plain page, a paper the site no longer holds" % slug)
+    # a page left for a paper the site no longer holds, or for a chapter a paper no longer has, is generated
+    # output this build does not write
+    for rel in stray_pages(pages, out_dir):
+        os.remove(os.path.join(out_dir, rel))
+        if rel.count("/") == 3:     # a chapter's page stands alone in its directory, which goes with it
+            with contextlib.suppress(OSError):
+                os.rmdir(os.path.dirname(os.path.join(out_dir, rel)))
+        log("  %s: removed, a plain page the records no longer make" % rel)
     return pages
 
 
@@ -4762,11 +5471,7 @@ def build(spectra, out_dir=OUT, write=True, log=print, with_particles=False, war
         "downloads": [d for d in [
             {"file": "data/index.js", "what": "the index: layout, closure, lattice, references, instruments, fixtures, manifest"},
             {"file": "data/elements/<Z>.js", "what": "one element's record, every ion and channel, with statuses; md5 per file in the manifest"},
-            {"file": papers["file"], "bytes": papers["bytes"], "md5": papers["md5"], "what": "the released papers, rendered"},
-            *[{"file": "data/" + p["pdf"]["file"], "bytes": p["pdf"]["bytes"], "md5": p["pdf"]["md5"],
-               "what": "%s, as a PDF; md5 measured at build, commit %s%s" % (p["title"], p["pdf"].get("commit") or "?",
-                                                                            "; byte-identical to the copy the author released to the witness folder" if (p["pdf"].get("witness") or {}).get("match") else "")}
-              for p in papers["papers"] if p.get("pdf")],
+            *paper_downloads(papers),
             {"file": pindex["file"], "bytes": pindex["bytes"], "md5": pindex["md5"], "what": "the particle indexes: 572 members of the PDG 2026 table with their coordinates and statuses, the nuclear band levels, the gravity index and the register"} if pindex else None,
             {"file": nuclides["file"], "bytes": nuclides["bytes"], "md5": nuclides["md5"], "what": "the nuclides of AME2020 Table I with the banked levels, and the CIAAW standard atomic weights and isotopic compositions: what the gravity and builder modes compute over"} if nuclides else None,
             walk_copy,
@@ -5133,9 +5838,9 @@ def selftest(warp_root=WARP_ROOT):
             check("quasiparticles: 230 space groups, 32 point groups, 73 arithmetic classes",
                   [pfull["quasiparticles"]["no_table"][k] for k in ("space_groups", "point_groups", "arithmetic_classes")], [230, 32, 73])
     pp = index["papers"]["papers"]
-    SITE_PAPERS = ["lowdin", "three-body", "languages", "indexes"] + ["closure-law", "lattice", "bracket", "polarisation-ratio", "tower", "order-recovery", "parent-term-wall", "chemical-index", "occupation-law", "closure-beyond"] + ["everything-is-relative"] + ["constants"] + ["pirm"]
-    check("papers: the seventeen papers the site reads, in order", [p["slug"] for p in pp], SITE_PAPERS)
-    check("papers: all seventeen are held", [p["held"] for p in pp], [True] * 17)
+    SITE_PAPERS = ["lowdin", "three-body", "languages", "indexes"] + ["closure-law", "lattice", "bracket", "polarisation-ratio", "tower", "order-recovery", "parent-term-wall", "chemical-index", "occupation-law", "closure-beyond"] + ["everything-is-relative"] + ["constants"] + ["pirm"] + ["vaidya"]
+    check("papers: the eighteen papers the site reads, in order", [p["slug"] for p in pp], SITE_PAPERS)
+    check("papers: all eighteen are held", [p["held"] for p in pp], [True] * 18)
     for q in pp[4:14]:
         check("papers: %s carries every figure it cites from its own directory, and its PDF with an md5" % q["slug"],
               (q["figures"] > 0, q["figures_ok"], bool(q["pdf"] and q["pdf"]["md5"]), q["masked"]), (True, True, True, []))
@@ -5253,7 +5958,7 @@ def selftest(warp_root=WARP_ROOT):
         check("papers: its card says what the text is -- the paper as seated -- and not that the author wrote it so; every other research-tree paper keeps the author's lead",
               (c26_full["note"].startswith("the paper as seated, from the repository's research tree rather than the store"),
                "as the author wrote it" in c26_full["note"],
-               all(p["note"].startswith("the paper as the author wrote it") for p in full_papers if p["slug"] not in ("constants", "pirm") and p.get("tree"))),
+               all(p["note"].startswith("the paper as the author wrote it") for p in full_papers if p["slug"] not in ("constants", "pirm", "vaidya") and p.get("tree"))),
               (True, False, True))
     pirm_full = next((p for p in full_papers if p["slug"] == "pirm"), None)
     if pirm_full:
@@ -5279,6 +5984,72 @@ def selftest(warp_root=WARP_ROOT):
         check("papers: its card says the paper as seated, as the twenty-six constants paper's does",
               (pirm_full["note"].startswith("the paper as seated, from the repository's research tree rather than the store"), "as the author wrote it" in pirm_full["note"]),
               (True, False))
+    # the eighteenth: the reader's edition of the five-dimensional Vaidya paper, 10.6 MB of text read in chapters:
+    # its record carries the title block, abstract and contents and no chapter's text; each chapter, appendix and
+    # the references is a file of its own, rendered by the edition's renderer, named by its printed label
+    vd = pp[17]
+    vd_full = next((p for p in full_papers if p["slug"] == "vaidya"), None)
+    vd_src, vd_pdf = "research/warp-drive/paper/reader/PAPER.md", "research/warp-drive/paper/pdf/FIVE-DIMENSIONAL-VAIDYA-READERS-EDITION.pdf"
+    vd_raw = open(os.path.join(REPO, vd_src), "rb").read()
+    check("papers: the reader's edition is read from the research tree with its last commit and its md5, under its own title and byline",
+          (vd["tree"]["path"], vd["tree"]["commit"], vd["md5"], vd["title"], vd["subtitle"], vd["held"]),
+          ("research/paper/reader/PAPER.md", _git_last_commit(vd_src), hashlib.md5(vd_raw).hexdigest(),
+           "Five-Dimensional Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes", "Matthew Lach · Independent Researcher · December 2026", True))
+    vd_front, vd_pieces = edition_split(vd_raw.decode("utf-8"))
+    check("papers: its source cuts into 12 Parts, 58 chapters, two appendices and the references, and the pieces join to the source byte for byte",
+          (sum(1 for c in vd_pieces if c["opens"]), [sum(1 for c in vd_pieces if c["kind"] == k) for k in ("chapter", "appendix", "references")],
+           ("\n".join([vd_front] + [c["md"] for c in vd_pieces])).encode("utf-8") == vd_raw),
+          (12, [58, 2, 1], True))
+    if vd_full:
+        vc = vd_full["contents"]
+        check("papers: its contents are one entry per Part, chapter and appendix and the references, each with its printed label, title, address, file and md5",
+              ([sum(1 for e in vc if e["kind"] == k) for k in ("part", "chapter", "appendix", "references")], vd["contents"],
+               all(e["label"] and e["title"] and e["id"] and e["file"] and len(e["md5"]) == 32 for e in vc),
+               (vd_full["edition"]["parts"], vd_full["edition"]["chapters"], vd_full["edition"]["appendices"], vd_full["edition"]["references"])),
+              ([12, 58, 2, 1], 73, True, (12, 58, 2, 1)))
+        check("papers: every address is the one its printed label gives -- chapter-12, appendix-a, part-v, references -- and none is pandoc's",
+              (edition_ids_stable(vc), [e["id"] for e in vc if e["label"] in ("12", "Appendix A", "Part V", "References")]),
+              ([], ["part-v", "chapter-12", "appendix-a", "references"]))
+        moved = [dict(e, title=e["title"] + ", retitled") for e in vc]
+        check("papers: a title edited moves no address; an address taken from a title, a repeated one or a renumbered label is refused (negative controls)",
+              (edition_ids_stable(moved), bool(edition_ids_stable([dict(vc[1], id="introduction")])), bool(edition_ids_stable([vc[1], vc[1]])),
+               bool(edition_ids_stable([dict(vc[1], label="2")])), edition_id("chapter", "12"), edition_id("appendix", "Appendix A"), edition_id("part", "Part V")),
+              ([], True, True, True, "chapter-12", "appendix-a", "part-v"))
+        vd_files = {e["file"]: e["md5"] for e in vc}
+        check("papers: the record carries no chapter's text -- it is under 64 KB -- and each of the 61 chapter files holds its recorded md5",
+              (len(json.dumps(vd_full, ensure_ascii=False).encode("utf-8")) < 65536, len(vd_files),
+               [f for f, m in vd_files.items() if not os.path.isfile(os.path.join(OUT, f)) or _md5(os.path.join(OUT, f)) != m]),
+              (True, 61, []))
+        vd_pmd5 = hashlib.md5(open(os.path.join(REPO, vd_pdf), "rb").read()).hexdigest()
+        check("papers: its PDF is the file beside its page, the repository's render at the commit that last changed it, and no witness is claimed",
+              (vd_full["pdf"]["file"], vd_full["pdf"]["bytes"], vd_full["pdf"]["md5"], vd_pmd5, vd_full["pdf"]["commit"], "witness" in vd_full["pdf"],
+               vd_full["pdf"]["release"].startswith("the repository's render, at the commit that last changed it")),
+              ("papers/vaidya/FIVE-DIMENSIONAL-VAIDYA-READERS-EDITION.pdf", 20047528, "1a6341921bcab1e599e2f6065a155931", "1a6341921bcab1e599e2f6065a155931",
+               _git_last_commit(vd_pdf), False, True))
+        vd_own = RESEARCH_PAPERS[vd_src]["own_terms"]
+        check("papers: its card says what the text is -- the reader's edition as assembled -- and not that the author wrote it so",
+              (vd_full["note"].startswith("the reader's edition as assembled, from the repository's research tree"), "as the author wrote it" in vd_full["note"]), (True, False))
+        check("papers: the renderer and pandoc are recorded, and the renderer's md5 is the file's",
+              (vd_full["edition"]["renderer"], vd_full["edition"]["renderer_md5"], vd_full["edition"]["pandoc"]),
+              ("research/paper/reader/render/build_html.py", _md5(os.path.join(REPO, "research/warp-drive/paper/reader/render/build_html.py")), "3.1.3"))
+        check("papers: it cites nothing from the books once its own terms are excused -- its numbered sections, the mathematical bundles and the section sign in its quotation of Hintz",
+              (vd_full["book_citations"], sorted(vd_own), unexcused_hits(vd_raw.decode("utf-8"), vd_own)),
+              ([], sorted([r"\b[Ss]ections?\s+\d", r"\bbundles?\b", r"§\s?\d"]), []))
+        check("papers: its terms are excused narrowly: a lower-case section, a section sign outside the quotation and a member's name still hit (negative controls)",
+              (unexcused_hits("as in section 4 of the record", vd_own), unexcused_hits("see §4.2 of the volume", vd_own), unexcused_hits("see Section 4.2 and the bundle", vd_own),
+               unexcused_hits("Hintz: the discussion in §3.7 applies with only straightforward notational modifications", vd_own), unexcused_hits("as LW1-ground.py prints", vd_own)),
+              ([r"\b[Ss]ections?\s+\d"], [r"§\s?\d"], [], [], [r"LW1-"]))
+        vd_rend = subprocess.run(["git", "log", "-1", "--format=%H", "--", "research/warp-drive/paper/reader/render/build_html.py"], cwd=REPO, capture_output=True, text=True).stdout.strip()
+        vd_rdate = source_lastmod(["research/warp-drive/paper/reader/render/build_html.py"])
+        saved = dict(_SHALLOW)
+        _SHALLOW["set"] = {vd_rend}
+        vd_bound = source_lastmod(["research/warp-drive/paper/reader/render/build_html.py"])
+        _SHALLOW.clear()
+        _SHALLOW.update(saved)
+        check("papers: a source whose last commit is a shallow clone's boundary is undated, as is one whose bytes are not the record's; its page, PDF and chapters are dated by their own last commits (negative controls)",
+              (vd_rdate is None, vd_rend in shallow_commits(), vd_bound, source_lastmod([vd_src], ["0" * 32]), vd_full["lastmod"],
+               all(v is None or _W3C_DATE.match(v) for v in vd_full["lastmod"].values())),
+              (vd_rend in shallow_commits(), vd_rend in shallow_commits(), None, None, paper_lastmod(vd_full), True))
     # the papers as plain pages: each a second serialisation of its record, at an address of its own, with the
     # tags a scholarly index reads. Checked on the records as data/papers.js holds them
     held_papers = [q for q in full_papers if q.get("held")]
@@ -5287,6 +6058,7 @@ def selftest(warp_root=WARP_ROOT):
         pages = search_pages(full_papers)
         txt = {rel: b.decode("utf-8") for rel, b in pages.items()}
         ppage = {q["slug"]: txt["data/" + q["page"]] for q in held_papers}
+        chapter_pages = {"data/" + e["page"] for q in held_papers for e in q.get("contents", []) if e["kind"] != "part"}
         pmeta = {q["slug"]: paper_page_meta(q) for q in held_papers}
         home = open(os.path.join(REPO, "public", "index.html"), encoding="utf-8").read()
 
@@ -5297,7 +6069,7 @@ def selftest(warp_root=WARP_ROOT):
             return json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', t, re.S).group(1).replace("<\\/", "</"))
         check("pages: every held paper has a plain page in the directory of its PDF and figures, the list links each once in the papers' order, and the index records every file with its md5",
               (len(ppage), re.findall(r'<li><h2><a href="([^"]+)">', txt[PAGES_LIST]), sorted((f["file"], f["md5"]) for f in index["papers"]["pages"]["files"])),
-              (17, ["%s/%s" % (q["slug"], PAGE_NAME) for q in held_papers], sorted((rel, hashlib.md5(b).hexdigest()) for rel, b in pages.items())))
+              (18, ["%s/%s" % (q["slug"], PAGE_NAME) for q in held_papers], sorted((rel, hashlib.md5(b).hexdigest()) for rel, b in pages.items())))
         check("pages: a page's citation title is its paper's title, and its one author the name the paper's own title block prints",
               [q["slug"] for q in held_papers if not (tag(q["slug"], "citation_title") == [_attr(q["title"])] and tag(q["slug"], "citation_author") == [SITE_AUTHOR_NAME] and pmeta[q["slug"]]["names_author"])], [])
         check("pages: the date is the one the paper's byline prints, written as a scholarly index reads it; the three papers that print none carry the day each first went onto the site",
@@ -5305,7 +6077,7 @@ def selftest(warp_root=WARP_ROOT):
               {"lowdin": "2026/9/19", "three-body": "2026/9/19", "languages": "2026/9/12", "indexes": "2026/9/20", "closure-law": "2026/9/24", "lattice": "2026/9/24",
                "bracket": "2026/9/24", "polarisation-ratio": "2026/9/24", "tower": "2026/9/24", "order-recovery": "2026/9/24",
                "parent-term-wall": "2026/9/24", "chemical-index": "2026/9/24", "occupation-law": "2026/9/24", "closure-beyond": "2026/9/24",
-               "everything-is-relative": "2026/10/16", "constants": "2026/12/4", "pirm": "2026/12/4"})
+               "everything-is-relative": "2026/10/16", "constants": "2026/12/4", "pirm": "2026/12/4", "vaidya": "2026"})
         check("pages: exactly those three say so: each prints no date of its own, carries the same day as the date it went online, and states in its footer and in the list what that date is; no other page does",
               (sorted(q["slug"] for q in held_papers if tag(q["slug"], "citation_online_date")), [s for s in FIRST_ON_SITE if pmeta[s]["date"]],
                [s for s in FIRST_ON_SITE if not (tag(s, "citation_online_date") == tag(s, "citation_publication_date") == ["%d/%d/%d" % FIRST_ON_SITE[s]]
@@ -5321,11 +6093,11 @@ def selftest(warp_root=WARP_ROOT):
         check("pages: a PDF is named only where the paper carries one, by its absolute address in the page's own directory, and the file there has the recorded md5",
               ([q["slug"] for q in held_papers if tag(q["slug"], "citation_pdf_url") != ([SITE_URL + "data/" + q["pdf"]["file"]] if q.get("pdf") else [])],
                [q["slug"] for q in held_papers if q.get("pdf") and (os.path.dirname(q["pdf"]["file"]) != os.path.dirname(q["page"]) or _md5(os.path.join(OUT, q["pdf"]["file"])) != q["pdf"]["md5"])],
-               sum(1 for q in held_papers if q.get("pdf"))), ([], [], 14))
+               sum(1 for q in held_papers if q.get("pdf"))), ([], [], 15))
         check("pages: no page runs a script: the one script element of each is its JSON-LD, which parses and gives the paper's title, its author, its own address, and a date exactly where the page has one",
-              ([rel for rel, t in txt.items() if t.count("<script") != (1 if rel.endswith(".html") else 0)],
+              ([rel for rel, t in txt.items() if t.count("<script") != (1 if rel.endswith(".html") and rel not in chapter_pages else 0)],
                [q["slug"] for q in held_papers if not (lambda d: d["name"] == q["title"] and d["author"]["name"] == SITE_AUTHOR_NAME and d["url"] == SITE_URL + "data/" + q["page"]
-                                                       and d.get("datePublished") == (lambda t: "%04d-%02d-%02d" % t if t else None)(pmeta[q["slug"]]["date"] or pmeta[q["slug"]]["site_date"]))(ld_of(ppage[q["slug"]]))]), ([], []))
+                                                       and d.get("datePublished") == (lambda t: _ld_date(t) if t else None)(pmeta[q["slug"]]["date"] or pmeta[q["slug"]]["site_date"]))(ld_of(ppage[q["slug"]]))]), ([], []))
         check("pages: each page names its own address as canonical, has a description of at most %d characters and a cut one is marked, and addresses every figure beside itself, where the file is" % DESCRIPTION_CHARS,
               ([q["slug"] for q in held_papers if '<link rel="canonical" href="%sdata/%s">' % (SITE_URL, q["page"]) not in ppage[q["slug"]]],
                [q["slug"] for q in held_papers if not (pmeta[q["slug"]]["description"] and len(pmeta[q["slug"]]["description"]) <= DESCRIPTION_CHARS + 1)],
@@ -5336,13 +6108,60 @@ def selftest(warp_root=WARP_ROOT):
         check("pages: every link in a paper's text is a whole address, so it leads from the plain page where it leads from the explorer",
               [q["slug"] for q in held_papers if any(not re.match(r"https?://|mailto:", h) for h in re.findall(r'<a\b[^>]*?href="([^"]*)"', q["html"]))], [])
         check("pages: outside the paper's own text a page cites nothing from the books, the list cites nothing, and no page names the tree",
-              ([q["slug"] for q in held_papers if private_hits(paper_page(dict(q, html="")).decode("utf-8"))], private_hits(txt[PAGES_LIST]),
+              ([q["slug"] for q in held_papers if private_hits(re.sub(r'<nav class="ed-contents".*?</nav>', "", paper_page(dict(q, html="")).decode("utf-8"), flags=re.S))], private_hits(txt[PAGES_LIST]),
                [rel for rel, t in txt.items() if re.search(r"(?i)\bwarp\b|warp-drive", t)]), ([], [], []))
+        own_of = {sp["slug"]: sp.get("own_terms") or {} for sp in RESEARCH_PAPERS.values()}
+        check("pages: a chapter's page, outside its text, passes the guard with its paper's own terms excused as narrowly as in the text -- its head, its steps and its footer -- and a register named in its footer still hits (negative control)",
+              ([rel for q in held_papers if q.get("contents") for rel in sorted(chapter_pages) if rel.startswith("data/" + os.path.dirname(q["page"]) + "/")
+                and unexcused_hits(re.sub(r"<article\b.*?</article>", "", txt[rel], flags=re.S), own_of.get(q["slug"], {}))],
+               [unexcused_hits(re.sub(r"<article\b.*?</article>", "", txt[rel].replace("</footer>", "register 1706</footer>"), flags=re.S), own_of.get(q["slug"], {}))
+                for q in held_papers if q.get("contents") for rel in sorted(chapter_pages)[:1]]),
+              ([], [[r"\b[Rr]egisters?\s+\d"]]))
         locs = [e.text for e in ET.fromstring(pages[SITEMAP]).iter("{http://www.sitemaps.org/schemas/sitemap/0.9}loc")]
-        check("pages: the sitemap is well-formed and names the explorer, the list, every page and every PDF, each once, each under the site's address and none needing an escape",
-              (locs == [SITE_URL, SITE_URL + PAGES_LIST] + [u for q in held_papers for u in [SITE_URL + "data/" + q["page"]] + ([SITE_URL + "data/" + q["pdf"]["file"]] if q.get("pdf") else [])],
+        check("pages: the sitemap is well-formed and names the explorer, the list, every page, every PDF and every chapter's page, each once, each under the site's address and none needing an escape",
+              (locs == [SITE_URL, SITE_URL + PAGES_LIST] + [u for q in held_papers for u in [SITE_URL + "data/" + q["page"]] + ([SITE_URL + "data/" + q["pdf"]["file"]] if q.get("pdf") else [])
+                                                            + [SITE_URL + "data/" + e["page"] for e in q.get("contents", []) if e["kind"] != "part"]],
                len(locs), len(set(locs)), all(re.fullmatch(r"[A-Za-z0-9:/._-]+", u) and u.startswith(SITE_URL) for u in locs),
-               ("Sitemap: %s%s" % (SITE_URL, SITEMAP)) in pages[ROBOTS].decode("utf-8")), (True, 33, 33, True, True))
+               ("Sitemap: %s%s" % (SITE_URL, SITEMAP)) in pages[ROBOTS].decode("utf-8")), (True, 96, 96, True, True))
+        # a paper read in chapters: its page is the one a scholarly index reads, and each chapter's page is a page
+        # a reader lands on, never a second article
+        vq = next((q for q in held_papers if q.get("contents")), None)
+        if vq:
+            c12 = "data/%s/chapter-12/%s" % (os.path.dirname(vq["page"]), PAGE_NAME)
+            check("pages: the reader's edition has its own page with the bibliographic tags, and each of its 61 chapters, appendices and references a page of its own, canonical to itself, linked up, before and after, with no bibliographic tag and no script",
+                  (edition_page_faults(vq, pages), len(chapter_pages), len(chapter_pages & set(pages)), c12 in pages), ([], 61, 61, True))
+            bad = dict(pages, **{c12: pages[c12].replace(b"<head>", b'<head>\n<meta name="citation_title" content="x">', 1)})
+            nos = dict(pages, **{c12: pages[c12].replace(b"</body>", b"<script>1</script></body>", 1)})
+            lost = {rel: b for rel, b in pages.items() if rel != c12}
+            check("pages: a chapter's page that carries a bibliographic tag or a script, or is missing, fails (negative controls)",
+                  ([f for f in edition_page_faults(vq, bad) if "bibliographic tag" in f], [f for f in edition_page_faults(vq, nos) if "script" in f], edition_page_faults(vq, lost)),
+                  (["%s: carries a bibliographic tag" % c12], ["%s: carries a script element" % c12], ["%s: missing" % c12]))
+            check("pages: its own page says 2026 to a scholarly index and 2026-12 to JSON-LD -- its byline prints the month, and no day is supplied -- and it is not dated by the day it went online",
+                  (tag(vq["slug"], "citation_publication_date"), ld_of(ppage[vq["slug"]]).get("datePublished"), pmeta[vq["slug"]]["date"], pmeta[vq["slug"]]["site_date"],
+                   vq["slug"] in FIRST_ON_SITE, tag(vq["slug"], "citation_online_date")),
+                  (["2026"], "2026-12", (2026, 12, None), None, False, []))
+            check("pages: the largest plain file is under 10 MB", max(len(b) for b in pages.values()) < 10 * 1024 * 1024, True)
+        sm = pages[SITEMAP]
+        check("pages: the sitemap holds to the sitemaps.org 0.9 protocol, and names what the records name, each with the record's lastmod",
+              (sitemap_faults(sm), sitemap_coverage(sm, full_papers)), ([], ([], [], [])))
+        check("pages: the explorer and the list carry no lastmod; every other address is dated exactly where its record is",
+              (sitemap_urls(full_papers)[:2], [u for u, d in sitemap_urls(full_papers) if d and not _W3C_DATE.match(d)],
+               sum(1 for _u, d in sitemap_urls(full_papers) if d) == sm.count(b"<lastmod>")),
+              ([(SITE_URL, None), (SITE_URL + PAGES_LIST, None)], [], True))
+        if vq:
+            c12u = (SITE_URL + c12).encode("utf-8")
+            first = re.search(rb"<url>.*?</url>\n", sm).group(0)
+            many = (b'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+                    + b"".join(b"<url><loc>%sp%d</loc></url>\n" % (SITE_URL.encode("utf-8"), k) for k in range(SITEMAP_MAX_URLS + 1)) + b"</urlset>\n")
+            check("pages: a sitemap missing a chapter's page, naming a relative address, one outside the site, one twice, an unescaped ampersand, a lastmod not a W3C date, or 50,001 addresses, fails (negative controls)",
+                  (sitemap_coverage(re.sub(rb"<url><loc>" + re.escape(c12u) + rb"</loc>.*?</url>\n", b"", sm), full_papers)[0],
+                   [bool(sitemap_faults(x)) for x in (sm.replace(b"<loc>" + SITE_URL.encode("utf-8"), b"<loc>", 1),
+                                                      sm.replace(b"<loc>" + SITE_URL.encode("utf-8"), b"<loc>https://example.org/", 1),
+                                                      sm.replace(first, first + first, 1),
+                                                      sm.replace(b"index.html</loc>", b"index.html?a&b</loc>", 1),
+                                                      sm.replace(b"</loc></url>", b"</loc><lastmod>13/12/2026</lastmod></url>", 1),
+                                                      many)]),
+                  ([SITE_URL + c12], [True] * 6))
         check("pages: on disk every plain file is the one data/papers.js makes, byte for byte",
               [rel for rel, b in pages.items() if not (_page_dest(rel, OUT) and os.path.isfile(_page_dest(rel, OUT)) and open(_page_dest(rel, OUT), "rb").read() == b)], [])
         check("pages: the explorer's own page links the list in its markup, where a crawler that runs no script finds it, names its own address as canonical, and asks for the fonts the plain pages ask for",
@@ -5848,6 +6667,83 @@ def read_index(out_dir=OUT):
     return None if text is None else json.loads(text)
 
 
+def _edition_spec(slug):
+    """The source path and the spec of a paper read in chapters, or (None, None)."""
+    return next(((rel, spec) for rel, spec in RESEARCH_PAPERS.items() if spec["slug"] == slug and spec.get("edition")), (None, None))
+
+
+def verify_edition(q, out_dir=OUT):
+    """A paper read in chapters against its record and its source: every chapter file the record names, held
+    against its md5, and none the record does not name; the source and the renderer against the md5s the record
+    carries; and, where pandoc is the version the record names, the text rendered again from the source and held
+    against the files byte for byte. Where pandoc is missing or another version, it says so and does not render:
+    another version may set the same source differently, which would be no drift of the site's. Returns the
+    number of faults."""
+    bad = 0
+    d = os.path.join(out_dir, PAGES_DIR, q["slug"])
+    named = {os.path.basename(e["file"]) for e in q["contents"]}
+    stray = sorted(f for f in (os.listdir(d) if os.path.isdir(d) else []) if f.endswith(".js") and f not in named)
+    for f in stray:
+        bad += 1
+        print("  STRAY CHAPTER FILE %s/%s: not in the paper's contents" % (os.path.relpath(d, out_dir), f))
+    held = {}
+    for e, _p, _n in edition_steps(q):
+        f = os.path.join(out_dir, e["file"])
+        got = open(f, "rb").read() if os.path.isfile(f) else None
+        if got is None or hashlib.md5(got).hexdigest() != e["md5"]:
+            bad += 1
+            print("  CHAPTER FILE data/%s  %s" % (e["file"], "missing" if got is None else "md5 %s, the record names %s" % (hashlib.md5(got).hexdigest(), e["md5"])))
+            continue
+        c = edition_unwrap(got, q["slug"], e["id"])
+        if c is None:
+            bad += 1
+            print("  CHAPTER FILE data/%s  not a chapter file of %s/%s" % (e["file"], q["slug"], e["id"]))
+            continue
+        held[e["id"]] = c["html"]
+    n = len(edition_steps(q))
+    print("  %-52s %d of %d chapter files as recorded" % ("data/%s/%s/<id>.js" % (PAGES_DIR, q["slug"]), len(held), n))
+    rel, spec = _edition_spec(q["slug"])
+    if rel is None:
+        bad += 1
+        print("  %s: no source names this paper as read in chapters" % q["slug"])
+        return bad
+    src, renderer = research_path(rel, None), os.path.join(REPO, spec["edition"]["renderer"])
+    stale = []
+    if not os.path.isfile(src) or _md5(src) != q["md5"]:
+        stale.append("its source text (%s) has changed since the build" % public_path(rel))
+    if not os.path.isfile(renderer) or _md5(renderer) != q["edition"]["renderer_md5"]:
+        stale.append("the edition's renderer has changed since the build")
+    if stale:
+        bad += 1
+        print("  STALE %s: %s; rebuild it with  python3.11 tools/webindex.py --paper %s" % (q["slug"], " and ".join(stale), q["slug"]))
+        return bad
+    pv, want = pandoc_version(), q["edition"]["pandoc"]
+    if pv is None:
+        print("  NOT RENDERED %s: pandoc is not on the path, so the text was not rendered again from its source; the record "
+              "names pandoc %s, and the chapter files were checked against their recorded md5s only" % (q["slug"], want))
+        return bad
+    if pv != want:
+        print("  NOT RENDERED %s: pandoc %s is on the path and the text was rendered with pandoc %s; another version may set "
+              "the same source differently, so it was not rendered again, and the chapter files were checked against their "
+              "recorded md5s only" % (q["slug"], pv, want))
+        return bad
+    with open(src, "rb") as fh:
+        front_md, pieces = edition_split(fh.read().decode("utf-8"))
+    bodies = edition_render([front_md] + [c["md"] for c in pieces], renderer)
+    drift = [] if bodies[0] == q["html"] else ["the front matter"]
+    ids = [edition_id(c["kind"], c["label"]) for c in pieces]
+    if ids != [e["id"] for e, _p, _n in edition_steps(q)]:
+        drift.append("the contents")
+    drift += [i for i, b in zip(ids, bodies[1:]) if i in held and held[i] != b]
+    if drift:
+        bad += 1
+        print("  RENDER DRIFT %s: rendered again from its source with pandoc %s, %s differ%s from what the site carries"
+              % (q["slug"], pv, ", ".join(drift[:6]) + (" and %d more" % (len(drift) - 6) if len(drift) > 6 else ""), "s" if len(drift) == 1 else ""))
+    else:
+        print("  %-52s ok (rendered again from its source with pandoc %s: the same, byte for byte)" % (public_path(rel), pv))
+    return bad
+
+
 def verify(out_dir=OUT):
     """public/data/ against the sources: every element .js file's md5 against
     the manifest, the payload inside each wrapper against its own md5, and the
@@ -5930,13 +6826,23 @@ def verify(out_dir=OUT):
             bad += 1
             print("  MISMATCH %s  index %s  on disk %s" % (pb["file"], pb["md5"], got))
     full = read_papers(out_dir)
+    pages = None
     if pb.get("pages") is None:
         print("  no plain pages recorded: an index written before the papers had pages of their own")
     elif full is None:
         bad += 1
         print("  %s is not readable, so the plain pages cannot be checked against it" % PAPERS_JS)
     else:
-        pages = search_pages(full)
+        for q in full:
+            if q.get("contents"):
+                bad += verify_edition(q, out_dir)
+        try:
+            pages = search_pages(full, out_dir)
+        except ValueError as ex:
+            pages = None
+            bad += 1
+            print("  PLAIN PAGES not checked: %s" % ex)
+    if pages is not None:
         recorded = {f["file"]: f["md5"] for f in pb["pages"]["files"]}
         wrong = 0
         for rel, blob in pages.items():
@@ -5951,16 +6857,64 @@ def verify(out_dir=OUT):
         for rel in sorted(set(recorded) - set(pages)):
             wrong += 1
             print("  PLAIN PAGE %s  recorded in the index and not made by data/papers.js" % rel)
-        pdir = os.path.join(out_dir, PAGES_DIR)
-        for slug in sorted(os.listdir(pdir)) if os.path.isdir(pdir) else []:
-            if os.path.isfile(os.path.join(pdir, slug, PAGE_NAME)) and "data/%s/%s/%s" % (PAGES_DIR, slug, PAGE_NAME) not in pages:
-                wrong += 1
-                print("  STRAY PAGE papers/%s/%s: a page for a paper the site does not hold" % (slug, PAGE_NAME))
+        for rel in stray_pages(pages, out_dir):
+            wrong += 1
+            print("  STRAY PAGE %s: a plain page the records do not make" % rel)
+        sm = _page_dest(SITEMAP, out_dir)
+        if sm and os.path.isfile(sm):
+            with open(sm, "rb") as fh:
+                for f in sitemap_faults(fh.read()):
+                    wrong += 1
+                    print("  SITEMAP %s" % f)
         bad += wrong
-        print("plain pages: %d files (a page for each of %d papers, the list, the sitemap, the robots file)  wrong: %d"
-              % (len(pages), pb["pages"]["count"], wrong))
+        print("plain pages: %d files (a page for each of %d papers, %d chapter pages, the list, the sitemap, the robots file)  wrong: %d"
+              % (len(pages), pb["pages"]["count"], pb["pages"].get("chapter_pages", 0), wrong))
     print("VERIFY OK" if bad == 0 else "VERIFY FAILED")
     return 0 if bad == 0 else 1
+
+
+def rebuild_paper(slug, out_dir=OUT, log=print):
+    """--paper SLUG: one paper read in chapters, rebuilt from its source and nothing else -- its chapter files,
+    its PDF, its record in data/papers.js, every plain page, the sitemap, and the papers block and the papers'
+    downloads in data/index.js -- with every other record and every other block of the index kept as the last
+    full build wrote them, byte for byte. It is how such a paper is rebuilt when its text changes, and where a
+    full build cannot be run as the site was built (a shallow clone: see "What a rebuild needs" in
+    docs/WEB-INDEX.md). The index's own stamps (built, commit, history) stay the full build's; the papers block
+    records the rebuild beside them. Returns an exit status."""
+    rel, spec = _edition_spec(slug)
+    if rel is None:
+        print("--paper takes a paper read in chapters: %s" % ", ".join(sp["slug"] for sp in RESEARCH_PAPERS.values() if sp.get("edition")))
+        return 2
+    full, index = read_papers(out_dir), read_index(out_dir)
+    if full is None or index is None or not index.get("papers"):
+        print("no %s and %s to rebuild the paper into -- run a full build first" % (os.path.join(out_dir, PAPERS_JS), os.path.join(out_dir, "index.js")))
+        return 1
+    path = research_path(rel, None)
+    with open(path, "rb") as fh:
+        raw = fh.read()
+    rec = edition_record(rel, spec, path, raw, out_dir, True, log, None)
+    order = [PAPER_SLUGS[fn] for fn in PUBLIC_PAPERS] + [sp["slug"] for sp in RESEARCH_PAPERS.values()] + [sl["slug"] for sl in PAPER_SLOTS]
+    full = sorted([q for q in full if q["slug"] != slug] + [rec], key=lambda q: order.index(q["slug"]) if q["slug"] in order else len(order))
+    for q in full:
+        if q.get("held"):
+            q["lastmod"] = paper_lastmod(q)
+    block = papers_summary(full, out_dir, True, log)
+    block["rebuilt"] = {"paper": slug, "built": _dt.datetime.now(_dt.timezone.utc).isoformat(timespec="seconds"), "commit": _git_head(),
+                        "note": "this paper was rebuilt alone with --paper, its record, chapter files, plain pages and the sitemap with it; "
+                                "every other block of the index is the full build's, whose stamps the index's meta carries"}
+    old = index.get("downloads", [])
+    at = next((k for k, d in enumerate(old) if d["file"] == "data/" + PAPERS_JS), len(old))
+    keep = [d for d in old if not (d["file"] == "data/" + PAPERS_JS or d["file"].startswith("data/%s/" % PAGES_DIR))]
+    index["downloads"] = keep[:at] + paper_downloads(block) + keep[at:]
+    index["papers"] = block
+    index = public_obj(index)
+    with open(os.path.join(out_dir, "index.js"), "w", encoding="utf-8") as fh:
+        fh.write(wrap_index(json.dumps(index, ensure_ascii=False, indent=1, allow_nan=False)))
+    n = rec["edition"]
+    log("rebuilt %s from %s (md5 %s): %d parts, %d chapters, %d appendices and the references, rendered with pandoc %s; "
+        "data/papers.js %d bytes, %d plain files" % (slug, public_path(rel), rec["md5"], n["parts"], n["chapters"], n["appendices"], n["pandoc"],
+                                                      block["bytes"], len(block["pages"]["files"])))
+    return 0
 
 
 def main(argv=None):
@@ -5980,6 +6934,9 @@ def main(argv=None):
     ap.add_argument("--pages", action="store_true",
                     help="write the papers' plain pages, the list, the sitemap and the robots file again from "
                          "data/papers.js as it stands, without a build (a build writes them too)")
+    ap.add_argument("--paper", metavar="SLUG",
+                    help="rebuild one paper read in chapters from its source (its chapter files, its record, every plain page "
+                         "and the sitemap), keeping every other block of data/ as the last full build wrote it")
     args = ap.parse_args(argv)
     global WARP_COMMIT
     WARP_COMMIT = args.warp_commit
@@ -5987,6 +6944,8 @@ def main(argv=None):
         return selftest(args.warp_root)
     if args.verify:
         return verify(args.out)
+    if args.paper:
+        return rebuild_paper(args.paper, args.out)
     if args.pages:
         full = read_papers(args.out)
         if full is None or any(q.get("held") and not q.get("page") for q in full):

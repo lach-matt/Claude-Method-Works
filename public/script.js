@@ -3561,7 +3561,8 @@ const WALK_FIELD_LABEL = { hf: 'Hartree–Fock, non-local exchange (the paper\'s
     if (window.__mi && window.__mi.papers) { state.papers = window.__mi.papers; return Promise.resolve(state.papers); }
     return new Promise((resolve, reject) => {
       const sc = document.createElement('script');
-      sc.src = `${DATA}papers.js${dataVersion()}`; sc.async = true;
+      const pv = (state.index.papers || {}).md5;   // its own md5: a papers block rebuilt alone (--paper) keeps the index's commit
+      sc.src = `${DATA}papers.js${pv && location.protocol !== 'file:' ? `?v=${pv.slice(0, 12)}` : dataVersion()}`; sc.async = true;
       sc.onload = () => { sc.remove(); if (window.__mi && window.__mi.papers) { state.papers = window.__mi.papers; resolve(state.papers); } else reject(new Error('data/papers.js loaded but set no window.__mi.papers')); };
       sc.onerror = () => { sc.remove(); reject(new Error('data/papers.js could not be loaded; it is written by python3 tools/webindex.py')); };
       document.head.appendChild(sc);
@@ -3635,7 +3636,10 @@ const WALK_FIELD_LABEL = { hf: 'Hartree–Fock, non-local exchange (the paper\'s
         }));
         return;
       }
-      const pp = papers.find((x) => x.slug === slug);
+      // "<paper>/<id>" names a chapter, appendix or the references of a paper read in chapters
+      const [ps, sub] = slug.split('/');
+      const pp = papers.find((x) => x.slug === ps);
+      if (pp && pp.held && pp.contents) { renderEdition(host, pp, sub || null); return; }
       if (!pp || !pp.held) {
         state.paperSlug = null;
         host.innerHTML = `<div class="paper-head"><button type="button" class="ghost" data-act="papers-back">← all papers</button></div><p class="note">no paper named “${esc(slug)}” is held.</p>`;
@@ -3659,6 +3663,56 @@ const WALK_FIELD_LABEL = { hf: 'Hartree–Fock, non-local exchange (the paper\'s
       host.querySelector('[data-act="paper-cite"]').addEventListener('click', (ev) => { ev.preventDefault(); alertLine(host, paperCite(pp)); });
       host.scrollTop = 0;
     }).catch((err) => { host.innerHTML = `<p class="note">${esc(err.message)}</p>`; });
+  }
+  // a paper read in chapters (its record carries `contents`): data/papers.js holds its title block, abstract and
+  // contents, and each chapter, appendix and the references is a script file of its own, data/papers/<paper>/<id>.js,
+  // loaded when a reader opens it. Its address is #paper=<paper>/<id>, a Part's address its first chapter's
+  function chapterFile(pp, e) {
+    const key = `${pp.slug}/${e.id}`;
+    const got = () => window.__mi && window.__mi.chapter && window.__mi.chapter[key];
+    if (got()) return Promise.resolve(got());
+    return new Promise((resolve, reject) => {
+      const sc = document.createElement('script');
+      sc.src = `${DATA}${e.file}${location.protocol !== 'file:' ? `?v=${e.md5.slice(0, 12)}` : ''}`; sc.async = true;
+      sc.onload = () => { sc.remove(); if (got()) resolve(got()); else reject(new Error(`data/${e.file} loaded but set no chapter`)); };
+      sc.onerror = () => { sc.remove(); reject(new Error(`data/${e.file} could not be loaded; it is written by python3 tools/webindex.py`)); };
+      document.head.appendChild(sc);
+    });
+  }
+  function renderEdition(host, pp, want) {
+    const steps = pp.contents.filter((x) => x.kind !== 'part');
+    let e = want ? pp.contents.find((x) => x.id === want) || null : null;
+    if (e && e.kind === 'part') e = steps.find((x) => x.id === e.opens) || null;
+    const k = e ? steps.indexOf(e) : -1, prev = k > 0 ? steps[k - 1] : null, next = k >= 0 && k + 1 < steps.length ? steps[k + 1] : null;
+    const here = e ? `${pp.slug}/${e.id}` : want ? `${pp.slug}/${want}` : pp.slug;   // an unknown page keeps its address, as an unknown paper does
+    state.paperSlug = here;
+    if ($('#dlg-papers').open) paperAddress(here);
+    const plain = e ? e.page : pp.page;
+    const step = (x, cls, text) => `<button type="button" class="ghost ${cls}" data-ch="${esc(x ? x.id : '')}">${esc(text)}</button>`;
+    const stepsNav = e ? `<nav class="ed-steps" aria-label="Pages of this paper">${prev ? step(prev, 'ed-prev', '← ' + prev.name) : step(null, 'ed-prev', '← The title, abstract and contents')}${next ? step(next, 'ed-next', next.name + ' →') : ''}</nav>` : '';
+    host.innerHTML = `<div class="paper-head"><button type="button" class="ghost" data-act="papers-back">← all papers</button>
+        <span class="note">${esc(pp.author || '')} · md5 <span class="mono">${esc((pp.md5 || '').slice(0, 12))}</span> ${badge('READ', 'the paper\'s own text, rendered at build by the edition\'s own renderer')}</span></div>
+      <div class="paper-layout">
+        <nav class="paper-toc" aria-label="Contents">${pp.contents.map((x) => `<a href="#paper=${esc(pp.slug)}/${esc(x.kind === 'part' ? x.opens : x.id)}" data-ch="${esc(x.kind === 'part' ? x.opens : x.id)}" class="${x.kind === 'part' ? 'toc-part' : x.part ? 'toc-3' : 'toc-2'}${e && x.id === e.id ? ' is-current' : ''}"${e && x.id === e.id ? ' aria-current="page"' : ''}>${esc(x.name)}</a>`).join('')}
+          <div class="note" style="margin-top:10px">${steps.length} pages: ${pp.edition.chapters} chapters in ${pp.edition.parts} parts, ${pp.edition.appendices} appendices and the references, each loaded when it is opened; rendered by the edition's own renderer with pandoc ${esc(pp.edition.pandoc)}, the renderer of the PDF</div>
+          <div class="note" style="margin-top:6px"><a href="#" data-act="paper-cite">cite this paper</a> · <a href="${DATA}${esc(plain)}" title="this page of the paper as a plain page, at an address of its own, which a search engine can read">plain page</a>${pp.pdf ? ` · <a href="${DATA}${esc(pp.pdf.file)}" target="_blank" rel="noopener" title="md5 ${esc(pp.pdf.md5)}">PDF</a> <span class="note" title="${esc(pp.pdf.release || '')}">the repository's render at <span class="mono">${esc(pp.pdf.commit || '?')}</span></span>` : ''}${pp.tree ? `<div class="note" style="margin-top:6px">from the research tree, commit <span class="mono">${esc(pp.tree.commit || '?')}</span>; no ledger row, md5 measured at build</div>` : ''}</div>
+        </nav>
+        <div>${stepsNav}<article class="paper paper-edition" id="paper-article">${e ? `<p class="note">loading ${esc(e.name)}…</p>` : `${pp.html}${want ? `<p class="note">No page named “${esc(want)}” is in this paper's contents.</p>` : ''}<p class="note">The text is read a page at a time: choose a chapter from the contents, or <a href="#paper=${esc(pp.slug)}/${esc(steps[0].id)}" data-ch="${esc(steps[0].id)}">begin with ${esc(steps[0].name)}</a>.</p>`}</article>${stepsNav}</div>
+      </div>`;
+    const go = (id) => renderPapers(id ? `${pp.slug}/${id}` : pp.slug);
+    host.querySelector('[data-act="papers-back"]').addEventListener('click', () => renderPapers());
+    host.querySelectorAll('[data-ch]').forEach((a) => a.addEventListener('click', (ev) => { ev.preventDefault(); go(a.dataset.ch); }));
+    host.querySelector('[data-act="paper-cite"]').addEventListener('click', (ev) => { ev.preventDefault(); alertLine(host, paperCite(pp)); });
+    const cur = host.querySelector('.paper-toc .is-current');
+    if (cur) cur.scrollIntoView({ block: 'nearest' });
+    host.scrollTop = 0;
+    if (!e) return;
+    chapterFile(pp, e).then((c) => {
+      if (state.paperSlug !== here || !host.contains(host.querySelector('#paper-article'))) return;
+      host.querySelector('#paper-article').innerHTML = c.html;
+      host.scrollTop = 0;
+      if (!document.activeElement || document.activeElement === document.body) focusPapers();
+    }).catch((err) => { if (state.paperSlug === here) host.querySelector('#paper-article').innerHTML = `<p class="note">${esc(err.message)}</p>`; });
   }
   function alertLine(host, text) {
     let box = host.querySelector('.cite-box');

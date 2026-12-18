@@ -518,18 +518,19 @@ window.__mi = window.__mi || {}; window.__mi.index = {
  },
  "papers": {
   "file": "data/papers.js",
-  "bytes": 1568307,
-  "md5": "7069fcfe1f30370e91c95100436d706a",
+  "bytes": 1604338,
+  "md5": "a27c85f7e582031a67da7e3f89aaae16",
   "protocol": "data/papers.js sets window.__mi.papers, loaded on demand",
   "pages": {
    "list": "data/papers/index.html",
    "sitemap": "sitemap.xml",
-   "count": 17,
+   "count": 18,
+   "chapter_pages": 61,
    "files": [
     {
      "file": "data/papers/index.html",
-     "bytes": 11469,
-     "md5": "e2f36e0b26ee1fcf83db83b10d70e4c0"
+     "bytes": 12201,
+     "md5": "7624126904ca78e7911f0bfed457a73c"
     },
     {
      "file": "data/papers/lowdin/index.html",
@@ -617,9 +618,319 @@ window.__mi = window.__mi || {}; window.__mi.index = {
      "md5": "b149e6ca5299fa586c4e6997f24713a9"
     },
     {
+     "file": "data/papers/vaidya/index.html",
+     "bytes": 16804,
+     "md5": "6eb6dd39d094b8a2b326ccf7a36707c0"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-1/index.html",
+     "bytes": 20838,
+     "md5": "a74b00c0e10ff3d171120a807a4b58ea"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-2/index.html",
+     "bytes": 53265,
+     "md5": "d22268c31ffc9afccba1d62f66735ae5"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-3/index.html",
+     "bytes": 39799,
+     "md5": "e8d06057407fd95edb9ce6da1f283f37"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-4/index.html",
+     "bytes": 43913,
+     "md5": "6ef285d4d0a5b6a7098c0c1de1bb3767"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-5/index.html",
+     "bytes": 18273,
+     "md5": "9f36cdfbfce40fd213595aa3863e4a39"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-6/index.html",
+     "bytes": 45474,
+     "md5": "d9e01c57ec7b08bc9fd5591e4f6e346b"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-7/index.html",
+     "bytes": 53527,
+     "md5": "bac68fd2dbf12591b2ba291df1bdc984"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-8/index.html",
+     "bytes": 49881,
+     "md5": "18b7fcf6332707fb5102c3e35c1db0c9"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-9/index.html",
+     "bytes": 74611,
+     "md5": "0cf0b9ee41b807c7a6676d8fe2ae96cb"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-10/index.html",
+     "bytes": 80886,
+     "md5": "6a65d4631c5838ae7b2247c2e06248c2"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-11/index.html",
+     "bytes": 163334,
+     "md5": "ed661998594964322bff5e64f7a13a3f"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-12/index.html",
+     "bytes": 179023,
+     "md5": "9b4cdfaf1433b6e909c56ab27764c79a"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-13/index.html",
+     "bytes": 145147,
+     "md5": "c088e53200e2c0da31c1fb6544ea3ae9"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-14/index.html",
+     "bytes": 270955,
+     "md5": "9204b1d64d27c2e9ddffb4dc1716906f"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-15/index.html",
+     "bytes": 170625,
+     "md5": "0d439746a8de2238935ec8cae788d75c"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-16/index.html",
+     "bytes": 173325,
+     "md5": "c33199ae86032e9f910b445e3e6a40c1"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-17/index.html",
+     "bytes": 136441,
+     "md5": "28f58b29e42aab5e4429afe653eadec4"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-18/index.html",
+     "bytes": 173496,
+     "md5": "be0a6c2807a634e5dca6b6c128fc2164"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-19/index.html",
+     "bytes": 173491,
+     "md5": "75b4e6cbc13e1fd33f013083856c854b"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-20/index.html",
+     "bytes": 145785,
+     "md5": "969db7fcf71ab07ac169ce2072992ad2"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-21/index.html",
+     "bytes": 202394,
+     "md5": "de97e45c43913611ef9748bc46f3a52b"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-22/index.html",
+     "bytes": 111140,
+     "md5": "a53fa838df5d9f6ceb4d2580d00e8275"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-23/index.html",
+     "bytes": 221981,
+     "md5": "440aca4f611010097ed4c26f24c32943"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-24/index.html",
+     "bytes": 438938,
+     "md5": "1f94e8798346f056e3f598eae16aff58"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-25/index.html",
+     "bytes": 199745,
+     "md5": "9ffcf326fd177e82e577503719655f53"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-26/index.html",
+     "bytes": 168286,
+     "md5": "5cdc479df780928059eb23f5465bfd12"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-27/index.html",
+     "bytes": 192726,
+     "md5": "756cdd20bbb37eb7f407d97738054f27"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-28/index.html",
+     "bytes": 105874,
+     "md5": "ca6a12a2ebcd25ef0fdfce4d7e46e749"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-29/index.html",
+     "bytes": 167930,
+     "md5": "c3939e68a64aa07e8ab0777cc5340c08"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-30/index.html",
+     "bytes": 23077,
+     "md5": "17fa74476badcb2f7642bae48740e84c"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-31/index.html",
+     "bytes": 135924,
+     "md5": "f40726787dedc382a52c080adcbcb620"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-32/index.html",
+     "bytes": 180166,
+     "md5": "6d47cddb1ebdb7fa2de0fc6aa2deb06f"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-33/index.html",
+     "bytes": 184436,
+     "md5": "94b442c36c01990f398dc4f58a322e6e"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-34/index.html",
+     "bytes": 105341,
+     "md5": "0487cb7d48fab51b0e9a974e93c2fd34"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-35/index.html",
+     "bytes": 105738,
+     "md5": "6ec74f7dfcc5b1221aee1b945f4fdc7e"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-36/index.html",
+     "bytes": 77796,
+     "md5": "a0e9f955695717ec3f838d2379267e83"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-37/index.html",
+     "bytes": 179164,
+     "md5": "3d40561d224054a0de362aa677e57fb0"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-38/index.html",
+     "bytes": 212937,
+     "md5": "5284501157f5c24214a6fbb30e90817b"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-39/index.html",
+     "bytes": 82083,
+     "md5": "fbf57943757ab006eca7d60a6306fe33"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-40/index.html",
+     "bytes": 76951,
+     "md5": "2a9394a1f12f434844b2c20d8aba6c86"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-41/index.html",
+     "bytes": 33510,
+     "md5": "cd1730a808b39dacbb1ee62519a4e309"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-42/index.html",
+     "bytes": 68207,
+     "md5": "64099e56f63b1b9bf6db4cc554a3190e"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-43/index.html",
+     "bytes": 59947,
+     "md5": "421e6d9473159049d86f5b5df83c4724"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-44/index.html",
+     "bytes": 209643,
+     "md5": "0bf58347295c83524b7f8f884f2ddbf1"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-45/index.html",
+     "bytes": 114559,
+     "md5": "4bd97e6326aa1aab37a00e876a60597e"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-46/index.html",
+     "bytes": 115367,
+     "md5": "4e224e9bfe487400bbbfbc02bf317330"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-47/index.html",
+     "bytes": 111884,
+     "md5": "bf0ce65b39450aa13293bd733b09fe0d"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-48/index.html",
+     "bytes": 198971,
+     "md5": "f9812bb92b1eb9fa3cfdc52ad12ba01a"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-49/index.html",
+     "bytes": 672780,
+     "md5": "829f581ba133546af3f559ce9c9fa196"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-50/index.html",
+     "bytes": 132720,
+     "md5": "46c1ed0bb89b8cd913d82f699e24b415"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-51/index.html",
+     "bytes": 256382,
+     "md5": "5cc0593a4c3ff3dc3e9a215e7f4a130d"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-52/index.html",
+     "bytes": 246509,
+     "md5": "8ecaea1860244483ab05bad4ebd84ee6"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-53/index.html",
+     "bytes": 807642,
+     "md5": "dee58a70b4df8e90ae6307a1e20ac18c"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-54/index.html",
+     "bytes": 129551,
+     "md5": "00b1e24a3b79d23ce8ef77165dcb846d"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-55/index.html",
+     "bytes": 200600,
+     "md5": "7a191145f670da405d3d4a6ec21f28b5"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-56/index.html",
+     "bytes": 29735,
+     "md5": "93324fb186a5822ab629b4744bb131d8"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-57/index.html",
+     "bytes": 1258258,
+     "md5": "982b028f3accd82fc84b84ca67e9599b"
+    },
+    {
+     "file": "data/papers/vaidya/chapter-58/index.html",
+     "bytes": 29154,
+     "md5": "0abf2a058816f3a05fa1ca6ea31597e9"
+    },
+    {
+     "file": "data/papers/vaidya/appendix-a/index.html",
+     "bytes": 138167,
+     "md5": "0191ab21b40bdca7864c769557a0ea8f"
+    },
+    {
+     "file": "data/papers/vaidya/appendix-b/index.html",
+     "bytes": 1952783,
+     "md5": "e49ddbbba19e3fdbf72ba8c5ed267a47"
+    },
+    {
+     "file": "data/papers/vaidya/references/index.html",
+     "bytes": 22046,
+     "md5": "ce38aa2ac0baa7d69aacd6c7e2c0001f"
+    },
+    {
      "file": "sitemap.xml",
-     "bytes": 3695,
-     "md5": "46f760de8678b9bd7a42702d26d6e58a"
+     "bytes": 12633,
+     "md5": "73d1bbcbb7cd4ec7b6273ccf50939a7b"
     },
     {
      "file": "robots.txt",
@@ -1199,8 +1510,58 @@ window.__mi = window.__mi || {}; window.__mi.index = {
     "figures_ok": true,
     "arxiv": 19,
     "doi": 0
+   },
+   {
+    "slug": "vaidya",
+    "title": "Five-Dimensional Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes",
+    "subtitle": "Matthew Lach · Independent Researcher · December 2026",
+    "author": "Lach, M.",
+    "held": true,
+    "page": "papers/vaidya/index.html",
+    "bytes": 10643319,
+    "md5": "c20dcebef59a146fb1bcb7bf357dbc70",
+    "md5_recorded": null,
+    "words": 1844571,
+    "note": "the reader's edition as assembled, from the repository's research tree: no ledger row records its md5, so the md5 is measured at build and the file's last commit is recorded beside it; its text is rendered by the edition's own renderer and nothing in it is edited for the site",
+    "tree": {
+     "path": "research/paper/reader/PAPER.md",
+     "commit": "2441a1bb"
+    },
+    "pdf": {
+     "file": "papers/vaidya/FIVE-DIMENSIONAL-VAIDYA-READERS-EDITION.pdf",
+     "bytes": 20047528,
+     "md5": "1a6341921bcab1e599e2f6065a155931",
+     "commit": "0c1823e4",
+     "release": "the repository's render, at the commit that last changed it; no released copy is held, so none is held against it"
+    },
+    "pdf_note": null,
+    "masked": [],
+    "headings": 3,
+    "figures": 0,
+    "figures_ok": true,
+    "arxiv": 55,
+    "doi": 77,
+    "contents": 73,
+    "edition": {
+     "renderer": "research/paper/reader/render/build_html.py",
+     "renderer_md5": "59a680662da93c7b811810ecb77a20c8",
+     "renderer_commit": "6e90cd2b",
+     "pandoc": "3.1.3",
+     "parts": 12,
+     "chapters": 58,
+     "appendices": 2,
+     "references": 1,
+     "protocol": "data/papers/vaidya/<id>.js sets window.__mi.chapter[\"vaidya/<id>\"], loaded when a reader opens that chapter",
+     "note": "rendered by the edition's own renderer, one piece of the source at a time: the front matter, then each chapter, appendix and the references, a Part's heading with the chapter it opens; the PDF is rendered from the same source by the same renderer"
+    }
    }
-  ]
+  ],
+  "rebuilt": {
+   "paper": "vaidya",
+   "built": "2026-12-18T06:23:11+00:00",
+   "commit": "4cb2204f6fa3",
+   "note": "this paper was rebuilt alone with --paper, its record, chapter files, plain pages and the sitemap with it; every other block of the index is the full build's, whose stamps the index's meta carries"
+  }
  },
  "downloads": [
   {
@@ -1213,8 +1574,8 @@ window.__mi = window.__mi || {}; window.__mi.index = {
   },
   {
    "file": "data/papers.js",
-   "bytes": 1568307,
-   "md5": "7069fcfe1f30370e91c95100436d706a",
+   "bytes": 1604338,
+   "md5": "a27c85f7e582031a67da7e3f89aaae16",
    "what": "the released papers, rendered"
   },
   {
@@ -1300,6 +1661,16 @@ window.__mi = window.__mi || {}; window.__mi.index = {
    "bytes": 421480,
    "md5": "cc3e886286183e5ae2c74a65486525e7",
    "what": "A Structural Index and Consistency Ledger of Positive Geometries: Eight Families, Four Checks, Sixteen Graded Pairings, as a PDF; md5 measured at build, commit 60fbe798; byte-identical to the copy the author released to the witness folder"
+  },
+  {
+   "file": "data/papers/vaidya/FIVE-DIMENSIONAL-VAIDYA-READERS-EDITION.pdf",
+   "bytes": 20047528,
+   "md5": "1a6341921bcab1e599e2f6065a155931",
+   "what": "Five-Dimensional Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes, as a PDF; md5 measured at build, commit 0c1823e4; the repository's render at the commit that last changed it, no released copy held against it"
+  },
+  {
+   "file": "data/papers/vaidya/<id>.js",
+   "what": "Five-Dimensional Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes, one file per chapter, appendix and the references (61), each loaded when a reader opens it; md5 per file in its record's contents"
   },
   {
    "file": "data/particles.js",

@@ -573,6 +573,26 @@ body.plain { font-size: 15px; }
 .plain-list p { margin: 0 0 6px; }
 .plain-by { color: var(--muted); font-size: 12.5px; }
 .plain-list .plain-links { font-size: 13px; margin-bottom: 0; }
+/* a paper read in chapters (the reader's edition): its text is set by the edition's own renderer, which writes a
+   print size in pt on each display block; on screen a block keeps one size and scrolls sideways, as a wide table
+   does, and the faces the renderer sets accented letters in are asked for first where a reader has them */
+.paper-edition pre, .paper-edition pre.eq { font-family: 'DejaVu Sans Mono', 'Liberation Mono', var(--font-mono); font-size: 12.5px !important; line-height: 1.45; white-space: pre; }
+.paper-edition pre code { font: inherit; background: none; padding: 0; }
+.paper-edition table { display: block; max-width: 100%; overflow-x: auto; border-collapse: collapse; margin: 12px 0; }
+.paper-edition th, .paper-edition td { border-bottom: 1px solid var(--line); padding: 4px 10px 4px 0; text-align: left; vertical-align: top; }
+.paper-edition th { border-bottom-color: var(--line-strong); font-weight: 500; }
+.paper-edition .cm { font-family: FreeSerif, serif; }
+.paper-edition .cmm { font-family: 'Liberation Mono', FreeMono, monospace; }
+.paper-edition h1 { margin-top: 8px; }
+.paper-toc a.toc-part { font-weight: 600; margin-top: 6px; }
+.paper-toc a.is-current { color: var(--accent); font-weight: 600; }
+.ed-steps { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 6px 14px; margin: 10px 0 14px; font-size: 13px; }
+.ed-steps a, .ed-steps button { max-width: 100%; text-align: left; }
+.ed-steps .ed-next, .ed-steps a[rel="next"] { margin-left: auto; text-align: right; }
+.ed-contents ol { padding-left: 0; list-style: none; margin: 0 0 10px; }
+.ed-contents ol ol { padding-left: 18px; margin: 2px 0 8px; }
+.ed-contents li { margin: 3px 0; }
+.ed-contents li.ed-part > a { font-weight: 600; }
 .dlg-head .dlg-pages { margin-left: auto; margin-right: 14px; font-size: 12.5px; white-space: nowrap; }
 .fig-missing { color: var(--muted); font-style: italic; }
 .cite-box { border: 1px solid var(--line); border-left: 3px solid var(--accent); border-radius: 4px; padding: 8px 12px; margin: 8px 0 12px; font-size: 12.5px; word-break: break-word; background: var(--surface-2, transparent); }
