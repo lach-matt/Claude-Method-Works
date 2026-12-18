@@ -53,6 +53,9 @@ edition and is indexed below.
 - **Text.** `proofs/P-APPC2.md` (1,605 lines, md5 a0e95774), confirmed (last re-pin A-APPC4, `notes/reports/A-APPC4.md`,
   `notes/reviews/R-A-APPC4.md`) and not merged. Targets pinned to round 27: ϱ_t / f = 10^(−20.47) / 10^(−20.62) for (1,
   D_A); the other cases' rows are in STATUS.md, "Edited, not merged".
+- **Its two references.** The publication audit of 2026-12-18 removed [IEEE19] and [NIST15] from the references,
+  since no merged chapter cites them. `proofs/P-APPC2.md` cites both (lines 714 and 872, and its line 1502 asks for
+  the entries), so merging it must restore the two entries as they stood before that audit.
 - **The rule and its build.** `rule/` (the rule's C++ build) and `solver/` (the quad-double reference solver) are in the
   repository. Production of (1, D_A) is complete: segments 0–5, accepted, and the assembled case `case.txt` (135.9 MB,
   sha256 51bac7e8…) passing its own verification, all on the checkpoint branch (§4.2).
