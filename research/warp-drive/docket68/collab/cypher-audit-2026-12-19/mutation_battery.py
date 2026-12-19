@@ -1,0 +1,153 @@
+import sys, os, subprocess, shutil
+os.environ["PYTHONDONTWRITEBYTECODE"] = "1"
+P = "computational/cypher.py"; orig = open(P).read()
+M = [
+ ('order: phi uses y[j] < a',
+  '(y[i] for y in X if y[j] <= a), default=None',
+  '(y[i] for y in X if y[j] < a), default=None'),
+ ('order: accept x_i >= phi',
+  'if p is None or x[i] > p:',
+  'if p is None or x[i] < p:'),
+ ('order: drop None check',
+  'if p is None or x[i] > p:',
+  'if p is not None and x[i] > p:'),
+ ('order: skip j loop (only i<j)',
+  '            for j in range(D):\n                if i == j:\n                    continue\n                p = phi',
+  '            for j in range(i + 1, D):\n                p = phi'),
+ ('order: d<2 guard to d<1',
+  'if ix.d < 2:\n        return None, "R needs',
+  'if ix.d < 1:\n        return None, "R needs'),
+ ('stats: d<=k guard to d<k',
+  'if ix.d <= k:',
+  'if ix.d < k:'),
+ ('stats: subsets of size k-1',
+  'subsets = list(itertools.combinations(range(ix.d), k))',
+  'subsets = list(itertools.combinations(range(ix.d), max(1, k - 1)))'),
+ ('stats: any instead of all',
+  'if all(tuple(x[i] for i in S) in seen[S] for S in subsets)}',
+  'if any(tuple(x[i] for i in S) in seen[S] for S in subsets)}'),
+ ('geometry: hull pop on < 0',
+  'while len(lower) >= 2 and cross(lower[-2], lower[-1], p) <= 0:',
+  'while len(lower) >= 2 and cross(lower[-2], lower[-1], p) < 0:'),
+ ('geometry: in_hull sign flip',
+  'if (b[0] - a[0]) * (p[1] - a[1]) - (b[1] - a[1]) * (p[0] - a[0]) < 0:',
+  'if (b[0] - a[0]) * (p[1] - a[1]) - (b[1] - a[1]) * (p[0] - a[0]) > 0:'),
+ ('geometry: segment bbox removed',
+  'return min(x1, x2) <= p[0] <= max(x1, x2) and min(y1, y2) <= p[1] <= max(y1, y2)',
+  'return True'),
+ ('geometry: single point always inside',
+  'if len(H) == 1:\n        return p == H[0]',
+  'if len(H) == 1:\n        return True'),
+ ('algebra: join only',
+  '                if mn not in S and mn not in new:',
+  '                if False:'),
+ ('algebra: meet only',
+  '                if mx not in S and mx not in new:',
+  '                if False:'),
+ ('information: seed = all of X',
+  '        if sup != x:\n            seed.append(x)',
+  '        seed.append(x)'),
+ ('information: meet closure',
+  'z = tuple(map(max, x, L[b]))',
+  'z = tuple(map(min, x, L[b]))'),
+ ('information: minimal elements not seeded',
+  '        if not below:\n            seed.append(x)\n            continue',
+  '        if not below:\n            continue'),
+ ('run: drop extensivity check',
+  '            if not set(ix.cells) <= out:',
+  '            if False:'),
+ ('run: agree uses len only',
+  'agree = len({frozenset(v) for v in measured.values()}) == 1',
+  'agree = len({len(v) for v in measured.values()}) == 1'),
+ ('run: langclose as agree only',
+  '"langclose_holds": None if agree is None or all_zero is None else (agree == all_zero),',
+  '"langclose_holds": None if agree is None or all_zero is None else agree,'),
+ ('run: degenerate d<k',
+  'degenerate = ix.d <= opts.get("statistics_order", 2)',
+  'degenerate = ix.d < opts.get("statistics_order", 2)'),
+ ('run: singleton >=1',
+  '"singleton_ok": (len(ix.outputs) == 1) if ix.outputs_declared else None,',
+  '"singleton_ok": (len(ix.outputs) >= 1) if ix.outputs_declared else None,'),
+ ('run: singleton status >=1',
+  '("PASS" if len(ix.outputs) == 1 else "FAIL")),',
+  '("PASS" if len(ix.outputs) >= 1 else "FAIL")),'),
+ ('run: NOT_RUN declared -> SILENT',
+  'verdicts.append(Verdict(lang, NOT_RUN, DECLARED,\n                                        note="no witness declar'
+  'ed',
+  'verdicts.append(Verdict(lang, SILENT, DECLARED,\n                                        note="no witness declare'
+  'd'),
+ ('run: KEY detection off',
+  '            if lang == "information":',
+  '            if False:'),
+ ('report: key criterion values>=cells-1',
+  'if r["values"] == len(ix.cells) and len(ix.cells) > 1]',
+  'if r["values"] >= len(ix.cells) - 1 and len(ix.cells) > 1]'),
+ ('coord_report: adds_nothing inverted',
+  '"adds_nothing": len(kept) == len(ix.cells),',
+  '"adds_nothing": len(kept) != len(ix.cells),'),
+ ('Index: duplicate cells not collapsed warning',
+  '            self.warnings.append(f"{len(raw) - len(self.cells)} duplicate cells collapsed")',
+  '            pass'),
+ ('Index: inferred order reversed',
+  '                    order = sorted(vals, key=numeric_key)',
+  '                    order = sorted(vals, key=numeric_key, reverse=True)'),
+ ('Index: declared order ignored',
+  '            if name_i in vo:\n                order = list(vo[name_i])',
+  '            if False:\n                order = list(vo[name_i])'),
+ ('Index: alphabets from raw codes count',
+  '        self.box = 1\n        for a in self.alphabets:\n            self.box *= len(a)',
+  '        self.box = 1\n        for a in self.alphabets:\n            self.box *= len(a) + 0'),
+ ('budget: ambient > to >=',
+  '    if ix.box > budget:',
+  '    if ix.box >= budget:'),
+ ('budget: work estimate ignored',
+  '    if estimate > budget:',
+  '    if False:'),
+ ('budget: structure ignored',
+  '    if count > budget:',
+  '    if False:'),
+ ('budget: algebra cell cap ignored',
+  '        if len(S) > budget:\n            raise ValueError(\n                f"sublattice closure exceeded',
+  '        if False:\n            raise ValueError(\n                f"sublattice closure exceeded'),
+ ('positive_option accepts bool',
+  'if isinstance(value, bool) or not isinstance(value, int) or value < 1:',
+  'if not isinstance(value, int) or value < 1:'),
+ ('json: bool accepted',
+  'if isinstance(value, bool) or not isinstance(value, (str, int, float)):',
+  'if not isinstance(value, (str, int, float)):'),
+ ('json: nan accepted',
+  'if isinstance(value, float) and not math.isfinite(value):',
+  'if False:'),
+ ('json: unknown fields accepted',
+  '        if unknown:\n            raise ValueError(f"unknown fields in',
+  '        if False:\n            raise ValueError(f"unknown fields in'),
+ ('json: legacy warning dropped',
+  '            ix.warnings.append(\n                f"legacy unversioned',
+  '            [].append(\n                f"legacy unversioned'),
+ ('tsv: comment rows kept',
+  'rows = [r for r in rows if r and not r[0].startswith("#")]',
+  'rows = [r for r in rows if r]'),
+]
+def suite():
+    out = []
+    r = subprocess.run([sys.executable, "-m", "unittest", "test_cypher", "test_necindex_metadata"],
+                       cwd="computational", capture_output=True, text=True)
+    out.append("unit:" + ("OK" if r.returncode == 0 else "FAIL"))
+    r = subprocess.run([sys.executable, "computational/cypher.py", "--selftest"], capture_output=True, text=True)
+    out.append("cypher-self:" + ("OK" if r.returncode == 0 else "FAIL"))
+    r = subprocess.run([sys.executable, "computational/necindex.py", "--selftest"], capture_output=True, text=True)
+    out.append("nec-self:" + ("OK" if r.returncode == 0 else "FAIL"))
+    return out
+def clean():
+    for root, dirs, _ in os.walk("."):
+        if "__pycache__" in dirs: shutil.rmtree(os.path.join(root, "__pycache__"))
+clean(); print("baseline:", suite())
+surv = []
+for name, old, new in M:
+    if orig.count(old) != 1: print("SKIP (anchor count", orig.count(old), "):", name); continue
+    open(P, "w").write(orig.replace(old, new)); clean()
+    res = suite(); killed = any("FAIL" in x for x in res)
+    print(("killed  " if killed else "SURVIVED"), name, res)
+    if not killed: surv.append(name)
+open(P, "w").write(orig); clean()
+print("\nsurvivors:", len(surv), "of", len(M)); [print("  -", s) for s in surv]
