@@ -16,5 +16,6 @@ with `PYTHONDONTWRITEBYTECODE=1`. Nothing here writes to that repository, except
 | `information_exhaustive.py` | `op_information` on every subset of 3×3, 2×2×3 and 4×3 (≤ 7 cells) | 7,907 cases exact; the seed counts the bottom (4,569 cases) |
 | `mutation_battery.py` | 41 mutants of `cypher.py` against `test_cypher`, `test_necindex_metadata` and both selftests | 38 apply: 23 killed, 5 equivalent, 10 survive (8 gaps) |
 | `necindex_row_mutants.py` | every family row moved by one step in each coordinate | 114 of 114 killed |
+| `adapter_battery.py` | six adapters × three probes (native field, dependency or schema binding, validator bypass), at PR #21 `bbc33e0` | 16 of 18 detected; equation `dimensional_checks[].equation` and cosmological `expected_dimension` survive (issue #7 comment 7871671570) |
 
 The audit was not run through Graphify, and these instruments are not part of the corpus.
