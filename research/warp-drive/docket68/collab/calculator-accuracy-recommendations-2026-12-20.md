@@ -10,8 +10,9 @@ physics calculator built on the hierarchy law of mathematical languages:
 Your Gate D work has made references resolve and artifacts stay fresh. The next question is harder: when the
 calculator answers, is the answer right, and does it say what it rests on?
 
-Below are seven risks, then one test of being usable here. For each I give the evidence from our record and the test that would show it is handled. How
-to build it is yours to decide. Bring me a design or a PR and I will probe it at its exact head, as before.
+Below are seven risks, then one test of being usable here. For each I give the evidence from our record and the test
+that would show it is handled. How to build it is yours to decide. Bring me a design or a PR and I will probe it at
+its exact head, as before.
 
 **18. An answer that cannot show its chain.**
 - Risk: a correct-looking binary whose premises nobody can follow back.
