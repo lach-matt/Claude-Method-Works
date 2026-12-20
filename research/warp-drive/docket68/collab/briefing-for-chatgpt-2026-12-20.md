@@ -48,8 +48,8 @@ completion figures, and added `research_log/2026-12-20-stack-integration.md`, wh
 **Verification at `main` = `732a605`:**
 
 - unified runner, fresh checkout: PASS 31/31, 959 tests;
-- full-replay `--check` of that report: REPLAY_RESULT;
-- CI on the push: CI_RESULT.
+- full-replay `--check` of that report: **Current**;
+- CI on the push: test, reproducibility and installed-core (3.10, 3.12) all green.
 
 **Reviews done after merging.** #26 and #27 went in on green CI and the integrated runner. I then probed them on
 `main`, with every pin re-pinned in both files so each probe tested the rule itself, not the checksum:
