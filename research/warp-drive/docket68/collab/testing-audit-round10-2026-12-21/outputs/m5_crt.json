@@ -1,0 +1,61 @@
+{
+ "keyed": {
+  "unanimous": 0,
+  "gate_true": 0
+ },
+ "lattice": {
+  "lawful": 60,
+  "box": 900
+ },
+ "every_fourth": {
+  "rows": 45,
+  "unanimous": 336,
+  "gate_true": 7,
+  "gate_true_violating": [],
+  "held_out_recalled": 7,
+  "held_out": 15,
+  "refusals": {
+   "lattice": 329
+  }
+ },
+ "every_second": {
+  "rows": 30,
+  "unanimous": 126,
+  "gate_true": 0,
+  "gate_true_violating": [],
+  "held_out_recalled": 0,
+  "held_out": 30,
+  "refusals": {
+   "lattice": 126
+  }
+ },
+ "one_in_eight": {
+  "rows": 52,
+  "unanimous": 374,
+  "gate_true": 3,
+  "gate_true_violating": [],
+  "held_out_recalled": 3,
+  "held_out": 8,
+  "refusals": {
+   "lattice": 371
+  }
+ },
+ "held_example": [
+  [
+   0,
+   15
+  ],
+  "UNDECIDED",
+  null,
+  null
+ ],
+ "off_lattice_example": [
+  [
+   0,
+   1
+  ],
+  "UNDECIDED",
+  null,
+  null
+ ]
+}

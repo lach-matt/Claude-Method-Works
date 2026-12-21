@@ -1,0 +1,33 @@
+{
+ "rows": 25,
+ "decimal_round_trip": true,
+ "gate": {
+  "box": 225,
+  "unanimous": 11,
+  "gate_true": 0,
+  "gate_true_violating": 0,
+  "held_out_recalled": 0,
+  "held_out": 5,
+  "refusals": {
+   "affine": 11
+  }
+ },
+ "held_out_census": {
+  "('UNDECIDED', None)": 5
+ },
+ "off_by_1e-22": [
+  "UNDECIDED",
+  null,
+  "The exact rows do not demand the candidate, but other admissible rows could."
+ ],
+ "held_example": [
+  [
+   7.2213155119335e-11,
+   1.0,
+   7.2213155119335e-11
+  ],
+  "UNDECIDED",
+  null,
+  null
+ ]
+}
