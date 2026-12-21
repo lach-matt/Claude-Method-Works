@@ -60,3 +60,17 @@ saved outputs are in [`outputs/`](outputs/).
   sets the budget as `options.closure_pair_budget`, and the binding's command line has no such flag.
 - **The decision.** It is a correct refusal, so no answer is wrong. Raising the budget to 4 × 10⁸ moves the stop
   to the geometry operator's work budget, after 96 s.
+
+### R4-3 — Low. A `true` does not say what it leaves open
+
+- **The census.** With all 90 realisable Cauchy–Schwarz triples as rows, 46 cells are unanimous and all 46 pass
+  the gate. None violates Cauchy–Schwarz. All 46 violate Lagrange's identity, so no pair of integer vectors
+  produces any of them. An example is (0, 1, 2): |u|² = 1 and |v|² = 2 force u·v = ±1. (`d3_cauchy`)
+- **Why the gate passes them.** "|u|²|v|² − (u·v)² is a perfect square" is not a polynomial, a congruence or a
+  linear inequality. Round 2 drew this boundary: a `true` is relative to a class of laws, and no finite class can
+  hold every law.
+- **The gap.** The trace's `binary_meaning` for `false` ends "This says nothing about whether the candidate
+  exists." The meaning for `true` names the class it checked, but does not say that a law outside it can still
+  exclude the candidate, or that existence is not assessed. That is stated only in the top-level
+  `existence: NOT-ASSESSED` field and in the round 2 log. A reader of the meaning alone would take these 46 as
+  demanded cells. They are cells no integer vectors can produce.
