@@ -1,0 +1,49 @@
+{
+ "rydberg_prediction_m": "6.564696063498e-07",
+ "prediction vs vacuum line": [
+  "CONDITIONAL",
+  "ABOVE",
+  [],
+  {
+   "value": "m",
+   "threshold": "m"
+  }
+ ],
+ "prediction vs air line, same declared conventions": [
+  "CONDITIONAL",
+  "ABOVE",
+  [],
+  {
+   "value": "m",
+   "threshold": "m"
+  }
+ ],
+ "vacuum vs air line, same quantity in two media": [
+  "CONDITIONAL",
+  "ABOVE",
+  [],
+  {
+   "value": "m",
+   "threshold": "m"
+  }
+ ],
+ "nanometres refused": [
+  "input_refused",
+  "unexpected operand fields or unit"
+ ],
+ "wavenumber unit": [
+  "input_refused",
+  "unexpected operand fields or unit"
+ ],
+ "profile fields": [
+  "metric_signature",
+  "curvature_sign",
+  "stress_sign",
+  "index_order",
+  "G_normalization"
+ ],
+ "can a medium be declared": [
+  "input_refused",
+  "incomplete convention declarations"
+ ]
+}
