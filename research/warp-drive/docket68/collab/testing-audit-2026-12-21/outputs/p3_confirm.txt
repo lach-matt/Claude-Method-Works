@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "/tmp/claude-0/s/274122499401/scratchpad/p35/p3_confirm.py", line 9, in <module>
+    t = time.time(); r = B.evaluate(full, list(c))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/claude-0/s/274122499401/scratchpad/waud/computational/cypher_binding.py", line 252, in evaluate
+    full = closures(binding, saturation)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/claude-0/s/274122499401/scratchpad/waud/computational/cypher_binding.py", line 188, in closures
+    report, sets = cypher._measure(ix, ROSTER, binding["options"])
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/claude-0/s/274122499401/scratchpad/waud/computational/cypher.py", line 676, in _measure
+    out, note = fn(ix, opts)
+                ^^^^^^^^^^^^
+  File "/tmp/claude-0/s/274122499401/scratchpad/waud/computational/cypher.py", line 432, in op_algebra
+    raise ValueError(
+ValueError: algebra closure estimated coordinate work exceeds 50000000; completed estimate 0, next round 364552656; raise --closure-pair-budget

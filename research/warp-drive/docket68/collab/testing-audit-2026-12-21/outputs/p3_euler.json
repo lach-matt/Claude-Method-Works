@@ -1,0 +1,104 @@
+{
+ "solids": 63,
+ "distinct_rows": 49,
+ "rank": {
+  "box": 11025,
+  "euler_cells": 278,
+  "realisable_unobserved": 85,
+  "true": 11,
+  "true_violating_euler": 11,
+  "true_realisable": 0,
+  "true_euler_not_steinitz": 0,
+  "examples_violating": [
+   [
+    6,
+    9,
+    6
+   ],
+   [
+    8,
+    12,
+    8
+   ],
+   [
+    10,
+    15,
+    10
+   ],
+   [
+    10,
+    18,
+    12
+   ],
+   [
+    12,
+    18,
+    12
+   ],
+   [
+    14,
+    21,
+    14
+   ]
+  ],
+  "examples_realisable": [],
+  "admits_by_language": {
+   "algebra": 756,
+   "geometry": 888,
+   "information": 148,
+   "order": 756,
+   "statistics": 24
+  },
+  "seconds": 0.5
+ },
+ "dense": {
+  "box": 22747,
+  "euler_cells": 526,
+  "realisable_unobserved": 213,
+  "true": 11,
+  "true_violating_euler": 11,
+  "true_realisable": 0,
+  "true_euler_not_steinitz": 0,
+  "examples_violating": [
+   [
+    6,
+    9,
+    6
+   ],
+   [
+    8,
+    12,
+    8
+   ],
+   [
+    10,
+    15,
+    10
+   ],
+   [
+    10,
+    18,
+    12
+   ],
+   [
+    12,
+    18,
+    12
+   ],
+   [
+    14,
+    21,
+    14
+   ]
+  ],
+  "examples_realisable": [],
+  "admits_by_language": {
+   "algebra": 756,
+   "geometry": 878,
+   "information": 148,
+   "order": 756,
+   "statistics": 24
+  },
+  "seconds": 0.6
+ }
+}

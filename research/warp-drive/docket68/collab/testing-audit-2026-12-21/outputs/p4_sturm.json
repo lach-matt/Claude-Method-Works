@@ -1,0 +1,1041 @@
+{
+  "assumptions": [
+    {
+      "check": "MATCH",
+      "requirement": "ray.dimension",
+      "text": "Four spacetime dimensions"
+    },
+    {
+      "check": "MATCH",
+      "requirement": "ray.affine",
+      "text": "Affine null parameter"
+    },
+    {
+      "check": "UNCHECKED",
+      "requirement": null,
+      "text": "Optical tensor decomposition convention stated"
+    },
+    {
+      "check": "MATCH",
+      "requirement": "ray.connection",
+      "text": "Levi-Civita connection (torsion-free metric geometry)"
+    },
+    {
+      "check": "UNCHECKED",
+      "requirement": null,
+      "text": "For hypersurface-orthogonal null congruences, twist vanishes; the registered expression retains twist for a general null congruence."
+    }
+  ],
+  "binary": null,
+  "claim_evaluation": "NOT-RUN",
+  "conflicts": [],
+  "contracts": [
+    {
+      "citation_links": [
+        {
+          "owner": "eq.raychaudhuri.null",
+          "ref": "work:speziale-2018-arxiv-1808.00952",
+          "work_id": "speziale-2018-arxiv-1808.00952"
+        },
+        {
+          "owner": "eq.raychaudhuri.null",
+          "ref": "work:ciambelli-freidel-leigh-2023-arxiv-2309.03932",
+          "work_id": "ciambelli-freidel-leigh-2023-arxiv-2309.03932"
+        },
+        {
+          "owner": "eq.raychaudhuri.null",
+          "ref": "work:raychaudhuri-1955-doi-10.1103-physrev.98.1123",
+          "work_id": "raychaudhuri-1955-doi-10.1103-physrev.98.1123"
+        },
+        {
+          "owner": "eq.raychaudhuri.null",
+          "ref": "work:sachs-1961-doi-10.1098-rspa.1961.0202",
+          "work_id": "sachs-1961-doi-10.1098-rspa.1961.0202"
+        }
+      ],
+      "claim": "focusing.raychaudhuri",
+      "equation": "eq.raychaudhuri.null",
+      "graph_link": {
+        "from": "eq.raychaudhuri.null",
+        "to": "focusing.raychaudhuri",
+        "type": "formalizes"
+      },
+      "graph_node": {
+        "audit_refs": [
+          "docket67:audit:raychaudhuri-jacobi-null-focusing",
+          "work:speziale-2018-arxiv-1808.00952",
+          "work:ciambelli-freidel-leigh-2023-arxiv-2309.03932",
+          "work:raychaudhuri-1955-doi-10.1103-physrev.98.1123",
+          "work:sachs-1961-doi-10.1098-rspa.1961.0202"
+        ],
+        "id": "focusing.raychaudhuri",
+        "label": "Null Raychaudhuri equation",
+        "provenance": "external identity",
+        "scope": "Four-dimensional Levi-Civita null-geodesic congruence: affine form dθ/dλ = −θ²/2 − σ_abσ^ab + ω_abω^ab − R_ab k^a k^b. Twist vanishes for hypersurface-orthogonal null generators. In d dimensions the expansion coefficient is 1/(d−2). Curvature-sign convention and exact source mapping must be pinned before numerical use.",
+        "status": "exact_with_geometric_conditions",
+        "type": "identity"
+      },
+      "id": "claim.focusing.raychaudhuri",
+      "inherited": [
+        "docket67:audit:raychaudhuri-jacobi-null-focusing"
+      ],
+      "requirements": [
+        {
+          "category": "hypothesis",
+          "check": "MATCH",
+          "condition": "The coefficient 1/2 is used only for four spacetime dimensions; in d dimensions it is 1/(d−2).",
+          "conflicts": [],
+          "coordinate": "focusing.raychaudhuri",
+          "expected": {
+            "dimensions": 4
+          },
+          "id": "ray.dimension",
+          "missing": [],
+          "status": "open",
+          "verification": "Record the spacetime dimension of the candidate geometry and match the coefficient to its transverse screen dimension."
+        },
+        {
+          "category": "hypothesis",
+          "check": "MATCH",
+          "condition": "The connection is Levi-Civita; torsion or non-metricity requires a generalized optical equation.",
+          "conflicts": [],
+          "coordinate": "focusing.raychaudhuri",
+          "expected": {
+            "levi_civita": true
+          },
+          "id": "ray.connection",
+          "missing": [],
+          "status": "open",
+          "verification": "Inspect the model's connection definition and establish metric compatibility and zero torsion, or select the appropriate generalized identity."
+        },
+        {
+          "category": "hypothesis",
+          "check": "MATCH",
+          "condition": "The null tangent field generates geodesics; otherwise acceleration/non-geodesic terms must be retained.",
+          "conflicts": [],
+          "coordinate": "focusing.raychaudhuri",
+          "expected": {
+            "geodesic": true,
+            "null_tangent": true
+          },
+          "id": "ray.geodesic",
+          "missing": [],
+          "status": "open",
+          "verification": "Compute k^a∇_a k^b and identify whether it is zero or proportional to k^b; record any non-geodesic acceleration."
+        },
+        {
+          "category": "hypothesis",
+          "check": "MATCH",
+          "condition": "The displayed derivative is affine-parametrized; non-affinity contributes an additional term.",
+          "conflicts": [],
+          "coordinate": "focusing.raychaudhuri",
+          "expected": {
+            "affine": true
+          },
+          "id": "ray.affine",
+          "missing": [],
+          "status": "open",
+          "verification": "Verify k^a∇_a k^b=0 for the chosen parameter, or derive and retain the inaffinity contribution."
+        },
+        {
+          "category": "mathematical_input",
+          "check": "UNCHECKED",
+          "condition": "Expansion, shear and twist use a consistent screen-space projection and contraction convention.",
+          "conflicts": [],
+          "coordinate": "focusing.raychaudhuri",
+          "expected": {},
+          "id": "ray.optical",
+          "missing": [],
+          "status": "open",
+          "verification": "Construct the auxiliary null vector/screen projector and derive the optical tensor decomposition for the actual metric."
+        },
+        {
+          "category": "hypothesis",
+          "check": "UNCHECKED",
+          "condition": "The twist term is retained unless hypersurface orthogonality is established.",
+          "conflicts": [],
+          "coordinate": "focusing.raychaudhuri",
+          "expected": {},
+          "id": "ray.twist",
+          "missing": [],
+          "status": "open",
+          "verification": "Test Frobenius' condition k_[a∇_b k_c]=0 (or its equivalent for the congruence); only then set twist to zero."
+        },
+        {
+          "category": "verification",
+          "check": "UNCHECKED",
+          "condition": "The Ricci contraction sign matches the model's Riemann/Ricci convention.",
+          "conflicts": [],
+          "coordinate": "symbol.ricci_tensor",
+          "expected": {},
+          "id": "ray.curvature",
+          "missing": [],
+          "status": "open",
+          "verification": "Pin the Riemann commutator convention in the source and model, derive the Ricci contraction sign, and compare a known metric."
+        }
+      ],
+      "scope": "Four-dimensional torsion-free null-geodesic congruence identity.",
+      "sources": []
+    },
+    {
+      "citation_links": [],
+      "claim": "focusing.scalar_reduction",
+      "equation": "eq.raychaudhuri.null",
+      "graph_link": {
+        "from": "focusing.scalar_reduction",
+        "to": "focusing.raychaudhuri",
+        "type": "approximates"
+      },
+      "graph_node": {
+        "audit_refs": [
+          "docket67:audit:raychaudhuri-jacobi-null-focusing"
+        ],
+        "id": "focusing.scalar_reduction",
+        "label": "Reduced scalar equation u''=−q u",
+        "provenance": "model reduction",
+        "scope": "Only after stated reduction/neglect of shear and other terms; not the full null congruence equation.",
+        "status": "approximation",
+        "type": "approximation"
+      },
+      "id": "claim.focusing.scalar_reduction",
+      "inherited": [
+        "docket67:audit:raychaudhuri-jacobi-null-focusing"
+      ],
+      "requirements": [
+        {
+          "any_true": [
+            "twist_zero",
+            "twist_included_in_q"
+          ],
+          "category": "hypothesis",
+          "check": "MATCH",
+          "condition": "Twist is zero or its contribution is explicitly included in q.",
+          "conflicts": [],
+          "coordinate": "focusing.scalar_reduction",
+          "expected": {},
+          "id": "scalar.twist",
+          "missing": [
+            "twist_included_in_q"
+          ],
+          "status": "open",
+          "verification": "Derive twist from the candidate congruence and show it vanishes or include its signed contribution in the reduced coefficient."
+        },
+        {
+          "any_true": [
+            "shear_zero",
+            "shear_included_in_q"
+          ],
+          "category": "hypothesis",
+          "check": "MATCH",
+          "condition": "Shear is zero or its contribution is explicitly included in q.",
+          "conflicts": [],
+          "coordinate": "focusing.weyl_sachs",
+          "expected": {},
+          "id": "scalar.shear",
+          "missing": [
+            "shear_included_in_q"
+          ],
+          "status": "open",
+          "verification": "Compute the screen-space shear tensor and contraction; do not discard Weyl-sourced shear without proof."
+        },
+        {
+          "category": "verification",
+          "check": "UNCHECKED",
+          "condition": "The independent variable and affine normalization are consistent with the second derivative in u''.",
+          "conflicts": [],
+          "coordinate": "focusing.scalar_reduction",
+          "expected": {},
+          "id": "scalar.parameter",
+          "missing": [],
+          "status": "open",
+          "verification": "Derive the transformation from affine parameter to the scalar ODE variable and track all rescaling terms."
+        },
+        {
+          "category": "derivation",
+          "check": "UNCHECKED",
+          "condition": "The substitution between expansion θ and scalar u is explicit and nonsingular on the interval.",
+          "conflicts": [],
+          "coordinate": "focusing.scalar_reduction",
+          "expected": {},
+          "id": "scalar.transformation",
+          "missing": [],
+          "status": "open",
+          "verification": "State and differentiate the substitution (commonly θ=(d−2)u'/u in d dimensions) and identify zeros/caustics and domain."
+        },
+        {
+          "category": "derivation",
+          "check": "UNCHECKED",
+          "condition": "The coefficient q is derived from the Ricci term and any retained optical terms with consistent signs and units.",
+          "conflicts": [],
+          "coordinate": "focusing.scalar_reduction",
+          "expected": {},
+          "id": "scalar.q",
+          "missing": [],
+          "status": "open",
+          "verification": "Derive q from the full optical equation in the declared curvature convention; run dimensional and sign checks."
+        }
+      ],
+      "scope": "Reduced scalar equation u''=−q u derived from null-congruence focusing.",
+      "sources": []
+    },
+    {
+      "citation_links": [],
+      "claim": "focusing.sturm_threshold",
+      "equation": "eq.raychaudhuri.null",
+      "graph_link": {
+        "from": "focusing.sturm_threshold",
+        "to": "focusing.raychaudhuri",
+        "type": "requires_assumption"
+      },
+      "graph_node": {
+        "audit_refs": [
+          "docket67:audit:sturm-comparison-theorem"
+        ],
+        "id": "focusing.sturm_threshold",
+        "label": "Proposed Sturm-to-null-stress focusing threshold",
+        "provenance": "audit NAMED-NOT-READ; threshold unverified",
+        "scope": "T_kk ≥ πc⁴/(4Gl²) requires exact coefficient mapping, affine normalization, shear treatment, interval and units; not a universal local bound.",
+        "status": "unverified",
+        "type": "hypothesis"
+      },
+      "id": "claim.focusing.sturm_threshold",
+      "inherited": [
+        "docket67:audit:sturm-comparison-theorem"
+      ],
+      "requirements": [
+        {
+          "category": "derivation",
+          "check": "UNCHECKED",
+          "condition": "The scalar Sturm equation is derived from the full congruence equation under verified optical assumptions.",
+          "conflicts": [],
+          "coordinate": "focusing.scalar_reduction",
+          "expected": {},
+          "id": "sturm.reduction",
+          "missing": [],
+          "status": "open",
+          "verification": "Link every reduction step to verified twist, shear, parameter and q conditions; preserve omitted terms as bounds if not zero."
+        },
+        {
+          "category": "mathematical_input",
+          "check": "UNCHECKED",
+          "condition": "The comparison interval and boundary/zero conditions are stated.",
+          "conflicts": [],
+          "coordinate": "focusing.sturm_threshold",
+          "expected": {},
+          "id": "sturm.interval",
+          "missing": [],
+          "status": "open",
+          "verification": "Specify interval endpoints, regularity, boundary values and the Sturm comparison theorem actually invoked."
+        },
+        {
+          "category": "verification",
+          "check": "UNCHECKED",
+          "condition": "Affine normalization, geometric length l, and units are mutually consistent.",
+          "conflicts": [],
+          "coordinate": "focusing.sturm_threshold",
+          "expected": {},
+          "id": "sturm.normalization",
+          "missing": [],
+          "status": "open",
+          "verification": "Trace affine rescalings and convert every term to one unit system; verify the proposed coefficient is invariant or state its normalization dependence."
+        },
+        {
+          "category": "hypothesis",
+          "check": "UNCHECKED",
+          "condition": "The conversion from R_kk to T_kk uses a stated gravitational field equation and matter convention.",
+          "conflicts": [],
+          "coordinate": "gravity.sem_classical",
+          "expected": {},
+          "id": "sturm.einstein",
+          "missing": [],
+          "status": "open",
+          "verification": "Record the applicable Einstein or semiclassical Einstein equation, cosmological terms, and sign/normalization conventions before replacing curvature with stress energy."
+        }
+      ],
+      "scope": "Proposed Sturm-comparison threshold T_kk ≥ πc⁴/(4Gl²).",
+      "sources": []
+    }
+  ],
+  "conventions": [
+    {
+      "compatibility": {
+        "G_normalization": "UNVERIFIED",
+        "curvature_sign": "UNVERIFIED",
+        "index_order": "UNVERIFIED",
+        "metric_signature": "UNVERIFIED",
+        "stress_sign": "UNVERIFIED",
+        "units": "UNVERIFIED"
+      },
+      "conversion": "NONE",
+      "equation": "eq.semiclassical.einstein",
+      "local_checks": {
+        "dimensional_checks": "Natural units hbar=c=1. Treat the left-hand Einstein tensor as Riemann curvature scale L^-2; Newton constant G_N has dimension L^2; stress-energy density T has dimension L^-4. This is a dimensional check of the conventional semiclassical equation, not proof that omitted counterterms or model-specific terms are absent.",
+        "tensor_index_checks": "Abstract indices mu,nu are covariant free indices on both sides. The expectation value does not alter tensor rank."
+      },
+      "requirement": {
+        "category": "verification",
+        "depends_on_coordinates": [
+          "gravity.sem_classical"
+        ],
+        "description": "Pin metric signature, Riemann/Ricci sign convention, gravitational action normalization, units and placement of curvature counterterms.",
+        "id": "eq.semiclassical.einstein.convention_map",
+        "kind": "equation_verification",
+        "status": "open",
+        "verification": "The equation's conventions are explicitly mapped to the selected source and the model's action; no convention is inferred from notation alone."
+      },
+      "source_ids": []
+    },
+    {
+      "compatibility": {
+        "G_normalization": "UNVERIFIED",
+        "curvature_sign": "UNVERIFIED",
+        "index_order": "UNVERIFIED",
+        "metric_signature": "UNVERIFIED",
+        "stress_sign": "UNVERIFIED",
+        "units": "UNVERIFIED"
+      },
+      "conversion": "NONE",
+      "equation": "eq.nec",
+      "local_checks": {
+        "dimensional_checks": "Coordinates have length dimension and k^a=dx^a/dlambda is dimensionless when affine parameter lambda has length dimension. The zero on the right is dimension-neutral.",
+        "tensor_index_checks": "The contraction T_ab k^a k^b is scalar; a and b are dummy indices, each paired once down and once up."
+      },
+      "requirement": {
+        "category": "verification",
+        "depends_on_coordinates": [
+          "energy.nec"
+        ],
+        "description": "Fix stress-tensor sign convention, metric signature, and whether the null vector is normalized or affine-parametrized.",
+        "id": "eq.nec.convention_map",
+        "kind": "equation_verification",
+        "status": "open",
+        "verification": "The chosen conventions are stated and the contraction's sign meaning is checked against the source."
+      },
+      "source_ids": []
+    },
+    {
+      "compatibility": {
+        "G_normalization": "UNVERIFIED",
+        "curvature_sign": "UNVERIFIED",
+        "index_order": "UNVERIFIED",
+        "metric_signature": "UNVERIFIED",
+        "stress_sign": "UNVERIFIED",
+        "units": "UNVERIFIED"
+      },
+      "conversion": "NONE",
+      "equation": "eq.raychaudhuri.null",
+      "local_checks": {
+        "dimensional_checks": "Affine parameter lambda has length dimension; theta, shear and twist have L^-1; Ricci curvature has L^-2; k is dimensionless. This checks dimensions only, not signs, factors, optical decomposition, or geometric hypotheses.",
+        "tensor_index_checks": "Every displayed term in the scalar evolution equation is scalar. Repeated a,b are dummy indices paired once down and once up in each contraction."
+      },
+      "requirement": {
+        "category": "verification",
+        "depends_on_coordinates": [
+          "focusing.raychaudhuri"
+        ],
+        "description": "Pin signature, Riemann/Ricci convention, affine parameter orientation, optical-tensor decomposition, and screen-space metric.",
+        "id": "eq.raychaudhuri.null.convention_map",
+        "kind": "equation_verification",
+        "status": "open",
+        "verification": "A convention table explains the signs of Ricci, shear and twist terms and the normalization of the affine tangent."
+      },
+      "source_ids": [
+        "speziale-2018-arxiv-1808.00952",
+        "ciambelli-freidel-leigh-2023-arxiv-2309.03932",
+        "raychaudhuri-1955-doi-10.1103-physrev.98.1123",
+        "sachs-1961-doi-10.1098-rspa.1961.0202"
+      ]
+    }
+  ],
+  "decision": "INCOMPLETE",
+  "decision_scope": "eq.raychaudhuri.null",
+  "equation": {
+    "assumptions": [
+      "Four spacetime dimensions",
+      "Affine null parameter",
+      "Optical tensor decomposition convention stated",
+      "Levi-Civita connection (torsion-free metric geometry)",
+      "For hypersurface-orthogonal null congruences, twist vanishes; the registered expression retains twist for a general null congruence."
+    ],
+    "coordinate": "focusing.raychaudhuri",
+    "expression": "\\frac{d\\theta}{d\\lambda}=-\\frac{1}{2}\\theta^2-\\sigma_{ab}\\sigma^{ab}+\\omega_{ab}\\omega^{ab}-R_{ab}k^ak^b",
+    "id": "eq.raychaudhuri.null",
+    "label": "Four-dimensional null Raychaudhuri equation",
+    "provenance": "research/typed-constraint-graph.v0.1.json: focusing.raychaudhuri scope; verify signature and optical-tensor conventions before numerical use.",
+    "source_comparison_status": "partially_source_pinned_convention_audit_open",
+    "source_evidence": [
+      {
+        "conventions": "The paper states mostly-plus spacetime signature. The explicit Riemann-tensor commutator convention was not independently pinned from the retrieved passage; keep curvature-sign mapping open.",
+        "identifier": "arXiv:1808.00952",
+        "limitation": "This is a directly read metric section of a paper whose wider subject is torsion; it is not the original 1955/1961 source.",
+        "locator": "Section 2.2, Eqs. (23)-(25); Appendix A, Eqs. (A.6)-(A.7)",
+        "retrieval_status": "directly_read_relevant_section",
+        "scope": "Section 2 treats metric (Levi-Civita) null geodesic congruences before the paper turns to torsion. Eq. (25) gives D theta = -1/2 theta^2 - sigma^2 + omega^2 - R_munu l^mu l^nu + k theta. Here D is differentiation along l and k is the inaffinity; affine parametrization sets k=0.",
+        "source_id": "speziale-2018-arxiv-1808.00952",
+        "url": "https://arxiv.org/abs/1808.00952",
+        "work": "Simone Speziale, Raychaudhuri and optical equations for null geodesic congruences with torsion"
+      },
+      {
+        "conventions": "The null generator has inaffinity kappa; the affine case sets kappa=0. The bulk Einstein-Hilbert action uses c=1. Section 2 initially specializes to four dimensions but notes the d>=3 extension.",
+        "identifier": "arXiv:2309.03932",
+        "limitation": "This is a null-hypersurface constraint and must not be conflated with the general congruence equation containing a twist term.",
+        "locator": "Section 2.2, Eqs. (7)-(9); Section 3.3, Eq. (77)",
+        "retrieval_status": "directly_read_relevant_section",
+        "scope": "Null-hypersurface constraint. In four dimensions, Eq. (7) is (L_l + theta)[theta] = mu theta - sigma_a^b sigma_b^a - R_ll, with mu = kappa + theta/2. For d spacetime dimensions, the paper gives mu = kappa + (d-3)/(d-2) theta. Rearrangement yields L_l theta = kappa theta - theta^2/(d-2) - sigma^2 - R_ll. Twist is absent in this hypersurface formulation.",
+        "source_id": "ciambelli-freidel-leigh-2023-arxiv-2309.03932",
+        "url": "https://arxiv.org/abs/2309.03932",
+        "work": "Luca Ciambelli, Laurent Freidel and Robert G. Leigh, Null Raychaudhuri: Canonical Structure and the Dressing Time"
+      },
+      {
+        "conventions": "Not established from the abstract/metadata.",
+        "identifier": "doi:10.1103/PhysRev.98.1123",
+        "limitation": "APS full-text PDF endpoint returned HTTP 401 Authorization Required. Do not label the paper read or source-verified.",
+        "locator": "Publisher abstract/metadata page; published 15 May 1955, Vol. 98, Issue 4, pp. 1123-1126",
+        "retrieval_status": "metadata_only",
+        "scope": "Publisher metadata and abstract inspected; the original paper's equation and derivation have not been read.",
+        "source_id": "raychaudhuri-1955-doi-10.1103-physrev.98.1123",
+        "url": "https://journals.aps.org/pr/abstract/10.1103/PhysRev.98.1123",
+        "work": "Amalkumar Raychaudhuri, Relativistic Cosmology. I, Physical Review 98 (1955), 1123"
+      },
+      {
+        "conventions": "Not established from the abstract/metadata.",
+        "identifier": "doi:10.1098/rspa.1961.0202",
+        "limitation": "PDF route redirected to the purchase/abstract page; no full-text equation or derivation was accessed.",
+        "locator": "Publisher abstract/metadata page; Vol. 264, Issue 1318, pp. 309-338; published 21 November 1961",
+        "retrieval_status": "metadata_only",
+        "scope": "Publisher metadata and abstract inspected; the publisher states that the text is available only via PDF and available to purchase.",
+        "source_id": "sachs-1961-doi-10.1098-rspa.1961.0202",
+        "url": "https://royalsocietypublishing.org/doi/10.1098/rspa.1961.0202",
+        "work": "R. Sachs, Gravitational waves in general relativity. VI. The outgoing radiation condition, Proceedings of the Royal Society A 264 (1961), 309-338"
+      }
+    ],
+    "source_scope_note": "The registered expression is the 4D affine, torsion-free, general-null-congruence identity. The hypersurface-orthogonal specialization has omega_ab=0 and agrees with the corresponding 4D null-hypersurface equation after setting kappa=0. Full curvature-sign convention mapping remains open.",
+    "status": "indexed_identity_convention_check_required",
+    "symbol_bindings": [
+      {
+        "definition_coordinate": "symbol.differential_operator",
+        "role": "Derivative variable and affine parameter normalization must be explicit.",
+        "status": "open",
+        "token": "d"
+      },
+      {
+        "definition_coordinate": "symbol.expansion",
+        "role": "Expansion convention and congruence definition pending.",
+        "status": "open",
+        "token": "\\theta"
+      },
+      {
+        "definition_coordinate": "symbol.affine_parameter",
+        "role": "Affine parameter normalization pending.",
+        "status": "open",
+        "token": "\\lambda"
+      },
+      {
+        "definition_coordinate": "symbol.shear",
+        "role": "Screen-space contraction convention pending.",
+        "status": "open",
+        "token": "\\sigma"
+      },
+      {
+        "definition_coordinate": "symbol.tensor_index",
+        "role": "Abstract spacetime index convention pending.",
+        "status": "open",
+        "token": "a"
+      },
+      {
+        "definition_coordinate": "symbol.tensor_index",
+        "role": "Abstract spacetime index convention pending.",
+        "status": "open",
+        "token": "b"
+      },
+      {
+        "definition_coordinate": "symbol.twist",
+        "role": "Twist sign/contraction convention pending.",
+        "status": "open",
+        "token": "\\omega"
+      },
+      {
+        "definition_coordinate": "symbol.ricci_tensor",
+        "role": "Riemann/Ricci sign convention pending.",
+        "status": "open",
+        "token": "R"
+      },
+      {
+        "definition_coordinate": "symbol.null_tangent",
+        "role": "Null tangent, affine geodesic and normalization details pending.",
+        "status": "open",
+        "token": "k"
+      }
+    ],
+    "verification_requirements": [
+      {
+        "category": "source",
+        "depends_on_coordinates": [
+          "focusing.raychaudhuri"
+        ],
+        "description": "Verify the exact null Raychaudhuri identity against a primary geometric source, including every coefficient and sign.",
+        "id": "eq.raychaudhuri.null.source_fidelity",
+        "kind": "equation_verification",
+        "status": "open",
+        "verification": "A source/version/locator is pinned and the complete expression is compared under explicitly matched conventions."
+      },
+      {
+        "category": "verification",
+        "depends_on_coordinates": [
+          "focusing.raychaudhuri"
+        ],
+        "description": "Pin signature, Riemann/Ricci convention, affine parameter orientation, optical-tensor decomposition, and screen-space metric.",
+        "id": "eq.raychaudhuri.null.convention_map",
+        "kind": "equation_verification",
+        "status": "open",
+        "verification": "A convention table explains the signs of Ricci, shear and twist terms and the normalization of the affine tangent."
+      },
+      {
+        "category": "hypothesis",
+        "depends_on_coordinates": [
+          "focusing.raychaudhuri"
+        ],
+        "description": "Propagate four-dimensionality, null geodesic, affine parametrization and optical-decomposition assumptions to all dependent focusing claims.",
+        "id": "eq.raychaudhuri.null.hypothesis_propagation",
+        "kind": "equation_verification",
+        "status": "open",
+        "verification": "Each dependent claim lists the assumptions it uses; twist-free specialization is recorded only when hypersurface orthogonality is established."
+      },
+      {
+        "category": "mathematical_input",
+        "depends_on_coordinates": [
+          "symbol.tensor_index"
+        ],
+        "description": "Check shear and twist contractions, Ricci contraction, and free/dummy index balance.",
+        "id": "eq.raychaudhuri.null.tensor_index_audit",
+        "kind": "equation_verification",
+        "status": "open",
+        "verification": "Every dummy index appears exactly twice with opposite variance and no free indices remain in scalar evolution terms."
+      }
+    ]
+  },
+  "equation_node": {
+    "id": "eq.raychaudhuri.null",
+    "label": "Four-dimensional null Raychaudhuri equation",
+    "provenance": "research/equation-registry.v0.1.json; focusing.raychaudhuri coordinate",
+    "scope": "Four spacetime dimensions, affine null parameter, optical-tensor decomposition and signature conventions stated.",
+    "status": "indexed_identity_convention_check_required",
+    "type": "equation"
+  },
+  "evaluation": "NOT-RUN",
+  "evidence_limits": {
+    "cell_binding": "MISSING",
+    "citations": {
+      "claim.focusing.raychaudhuri": [],
+      "claim.focusing.scalar_reduction": [],
+      "claim.focusing.sturm_threshold": [],
+      "eq.raychaudhuri.null": [
+        {
+          "edition": "UNPINNED_PREPRINT",
+          "graph_status": "directly_read_relevant_section",
+          "location_state": "DISCOVERED",
+          "revision": null,
+          "version": "version.speziale-2018-arxiv-1808.00952",
+          "work": "speziale-2018-arxiv-1808.00952"
+        },
+        {
+          "edition": "UNPINNED_PREPRINT",
+          "graph_status": "directly_read_relevant_section",
+          "location_state": "DISCOVERED",
+          "revision": null,
+          "version": "version.ciambelli-freidel-leigh-2023-arxiv-2309.03932",
+          "work": "ciambelli-freidel-leigh-2023-arxiv-2309.03932"
+        },
+        {
+          "edition": "version_of_record",
+          "graph_status": "metadata_only",
+          "location_state": "DISCOVERED",
+          "revision": null,
+          "version": "version.raychaudhuri-1955-doi-10.1103-physrev.98.1123",
+          "work": "raychaudhuri-1955-doi-10.1103-physrev.98.1123"
+        },
+        {
+          "edition": "version_of_record",
+          "graph_status": "metadata_only",
+          "location_state": "DISCOVERED",
+          "revision": null,
+          "version": "version.sachs-1961-doi-10.1098-rspa.1961.0202",
+          "work": "sachs-1961-doi-10.1098-rspa.1961.0202"
+        }
+      ]
+    },
+    "inherited": {
+      "docket67:audit:raychaudhuri-jacobi-null-focusing": {
+        "basis": "shard",
+        "grade": "NARROWED",
+        "owners": [
+          "claim.focusing.raychaudhuri",
+          "claim.focusing.scalar_reduction"
+        ],
+        "read_status": "READ-VIA-RESTATEMENT"
+      },
+      "docket67:audit:sturm-comparison-theorem": {
+        "basis": "shard",
+        "grade": "NARROWED",
+        "owners": [
+          "claim.focusing.sturm_threshold"
+        ],
+        "read_status": "NAMED-NOT-READ"
+      }
+    },
+    "inherited_authority": "UNVERIFIED, NOT SEATED",
+    "requirements": [
+      {
+        "id": "ray.dimension",
+        "owner": "claim.focusing.raychaudhuri",
+        "status": "open"
+      },
+      {
+        "id": "ray.connection",
+        "owner": "claim.focusing.raychaudhuri",
+        "status": "open"
+      },
+      {
+        "id": "ray.geodesic",
+        "owner": "claim.focusing.raychaudhuri",
+        "status": "open"
+      },
+      {
+        "id": "ray.affine",
+        "owner": "claim.focusing.raychaudhuri",
+        "status": "open"
+      },
+      {
+        "id": "ray.optical",
+        "owner": "claim.focusing.raychaudhuri",
+        "status": "open"
+      },
+      {
+        "id": "ray.twist",
+        "owner": "claim.focusing.raychaudhuri",
+        "status": "open"
+      },
+      {
+        "id": "ray.curvature",
+        "owner": "claim.focusing.raychaudhuri",
+        "status": "open"
+      },
+      {
+        "id": "scalar.twist",
+        "owner": "claim.focusing.scalar_reduction",
+        "status": "open"
+      },
+      {
+        "id": "scalar.shear",
+        "owner": "claim.focusing.scalar_reduction",
+        "status": "open"
+      },
+      {
+        "id": "scalar.parameter",
+        "owner": "claim.focusing.scalar_reduction",
+        "status": "open"
+      },
+      {
+        "id": "scalar.transformation",
+        "owner": "claim.focusing.scalar_reduction",
+        "status": "open"
+      },
+      {
+        "id": "scalar.q",
+        "owner": "claim.focusing.scalar_reduction",
+        "status": "open"
+      },
+      {
+        "id": "sturm.reduction",
+        "owner": "claim.focusing.sturm_threshold",
+        "status": "open"
+      },
+      {
+        "id": "sturm.interval",
+        "owner": "claim.focusing.sturm_threshold",
+        "status": "open"
+      },
+      {
+        "id": "sturm.normalization",
+        "owner": "claim.focusing.sturm_threshold",
+        "status": "open"
+      },
+      {
+        "id": "sturm.einstein",
+        "owner": "claim.focusing.sturm_threshold",
+        "status": "open"
+      },
+      {
+        "id": "eq.raychaudhuri.null.source_fidelity",
+        "owner": "eq.raychaudhuri.null",
+        "status": "open"
+      },
+      {
+        "id": "eq.raychaudhuri.null.convention_map",
+        "owner": "eq.raychaudhuri.null",
+        "status": "open"
+      },
+      {
+        "id": "eq.raychaudhuri.null.hypothesis_propagation",
+        "owner": "eq.raychaudhuri.null",
+        "status": "open"
+      },
+      {
+        "id": "eq.raychaudhuri.null.tensor_index_audit",
+        "owner": "eq.raychaudhuri.null",
+        "status": "open"
+      }
+    ],
+    "source_comparison": "partially_source_pinned_convention_audit_open",
+    "status": "UNVERIFIED",
+    "symbols": [
+      "d",
+      "\\theta",
+      "\\lambda",
+      "\\sigma",
+      "a",
+      "b",
+      "\\omega",
+      "R",
+      "k"
+    ],
+    "unchecked_assumptions": [
+      "Optical tensor decomposition convention stated",
+      "For hypersurface-orthogonal null congruences, twist vanishes; the registered expression retains twist for a general null congruence."
+    ]
+  },
+  "hierarchy_reference": {
+    "path": "theory/hierarchy-law-reconstruction.md",
+    "sha256": "a6e433a53fbe9e8625632e824f13bb8f1c56536aa97824b4bb7dfa00470ded6f"
+  },
+  "inherited": {
+    "docket67:audit:raychaudhuri-jacobi-null-focusing": {
+      "audit": "NARROWED",
+      "audit_read_status": "READ-VIA-RESTATEMENT",
+      "basis": "shard",
+      "final": "NARROWED",
+      "key": "raychaudhuri-jacobi-null-focusing",
+      "read_status": "READ-VIA-RESTATEMENT",
+      "reaudit_read_status": "-",
+      "routes": {
+        "audits": "https://github.com/lach-matt/Claude-Method-Works/blob/d3062af07a0dc1147bb7977297f11d77f43176a1/research/warp-drive/docket67-raw/audits/raychaudhuri-jacobi-null-focusing.json"
+      }
+    },
+    "docket67:audit:sturm-comparison-theorem": {
+      "audit": "NARROWED",
+      "audit_read_status": "NAMED-NOT-READ",
+      "basis": "shard",
+      "final": "NARROWED",
+      "key": "sturm-comparison-theorem",
+      "read_status": "NAMED-NOT-READ",
+      "reaudit_read_status": "-",
+      "routes": {
+        "audits": "https://github.com/lach-matt/Claude-Method-Works/blob/d3062af07a0dc1147bb7977297f11d77f43176a1/research/warp-drive/docket67-raw/audits/sturm-comparison-theorem.json"
+      }
+    }
+  },
+  "inherited_authority": "UNVERIFIED, NOT SEATED",
+  "notice_coverage": {
+    "absence_of_notices": "UNVERIFIED",
+    "as_of": "2026-12-20",
+    "basis": "OFFLINE_MANUAL",
+    "external_check": "NOT-RUN"
+  },
+  "question": {
+    "contract": "claim.focusing.sturm_threshold",
+    "facts": {
+      "affine": true,
+      "dimensions": 4,
+      "geodesic": true,
+      "levi_civita": true,
+      "null_tangent": true,
+      "shear_zero": true,
+      "twist_zero": true
+    }
+  },
+  "reason": "Unverified requirements and conventions",
+  "revision": "b14100a795f4d3d7da7392ec827f382a088aa7ef",
+  "schema": "question-preflight/0.3",
+  "source_combination": "REFUSED",
+  "source_notices": {},
+  "sources": [
+    {
+      "evidence": {
+        "conventions": "The paper states mostly-plus spacetime signature. The explicit Riemann-tensor commutator convention was not independently pinned from the retrieved passage; keep curvature-sign mapping open.",
+        "identifier": "arXiv:1808.00952",
+        "limitation": "This is a directly read metric section of a paper whose wider subject is torsion; it is not the original 1955/1961 source.",
+        "locator": "Section 2.2, Eqs. (23)-(25); Appendix A, Eqs. (A.6)-(A.7)",
+        "retrieval_status": "directly_read_relevant_section",
+        "scope": "Section 2 treats metric (Levi-Civita) null geodesic congruences before the paper turns to torsion. Eq. (25) gives D theta = -1/2 theta^2 - sigma^2 + omega^2 - R_munu l^mu l^nu + k theta. Here D is differentiation along l and k is the inaffinity; affine parametrization sets k=0.",
+        "source_id": "speziale-2018-arxiv-1808.00952",
+        "url": "https://arxiv.org/abs/1808.00952",
+        "work": "Simone Speziale, Raychaudhuri and optical equations for null geodesic congruences with torsion"
+      },
+      "graph_status": "directly_read_relevant_section",
+      "location": {
+        "format": "abs",
+        "host": "arxiv.org",
+        "id": "location.abs.speziale-2018-arxiv-1808.00952",
+        "license": null,
+        "retrieved_on": null,
+        "state": "DISCOVERED",
+        "url": "https://arxiv.org/abs/1808.00952",
+        "version": "version.speziale-2018-arxiv-1808.00952"
+      },
+      "version": {
+        "id": "version.speziale-2018-arxiv-1808.00952",
+        "identifier": "arxiv:1808.00952",
+        "issued_on": null,
+        "kind": "preprint",
+        "revision": null,
+        "submitted_month": "2018-08",
+        "work": "speziale-2018-arxiv-1808.00952"
+      },
+      "work": {
+        "authors": [
+          "Simone Speziale"
+        ],
+        "id": "speziale-2018-arxiv-1808.00952",
+        "identifier": "arxiv:1808.00952",
+        "markdown_anchor": null,
+        "publisher": null,
+        "title": "Raychaudhuri and optical equations for null geodesic congruences with torsion",
+        "year": 2018
+      }
+    },
+    {
+      "evidence": {
+        "conventions": "The null generator has inaffinity kappa; the affine case sets kappa=0. The bulk Einstein-Hilbert action uses c=1. Section 2 initially specializes to four dimensions but notes the d>=3 extension.",
+        "identifier": "arXiv:2309.03932",
+        "limitation": "This is a null-hypersurface constraint and must not be conflated with the general congruence equation containing a twist term.",
+        "locator": "Section 2.2, Eqs. (7)-(9); Section 3.3, Eq. (77)",
+        "retrieval_status": "directly_read_relevant_section",
+        "scope": "Null-hypersurface constraint. In four dimensions, Eq. (7) is (L_l + theta)[theta] = mu theta - sigma_a^b sigma_b^a - R_ll, with mu = kappa + theta/2. For d spacetime dimensions, the paper gives mu = kappa + (d-3)/(d-2) theta. Rearrangement yields L_l theta = kappa theta - theta^2/(d-2) - sigma^2 - R_ll. Twist is absent in this hypersurface formulation.",
+        "source_id": "ciambelli-freidel-leigh-2023-arxiv-2309.03932",
+        "url": "https://arxiv.org/abs/2309.03932",
+        "work": "Luca Ciambelli, Laurent Freidel and Robert G. Leigh, Null Raychaudhuri: Canonical Structure and the Dressing Time"
+      },
+      "graph_status": "directly_read_relevant_section",
+      "location": {
+        "format": "abs",
+        "host": "arxiv.org",
+        "id": "location.abs.ciambelli-freidel-leigh-2023-arxiv-2309.03932",
+        "license": null,
+        "retrieved_on": null,
+        "state": "DISCOVERED",
+        "url": "https://arxiv.org/abs/2309.03932",
+        "version": "version.ciambelli-freidel-leigh-2023-arxiv-2309.03932"
+      },
+      "version": {
+        "id": "version.ciambelli-freidel-leigh-2023-arxiv-2309.03932",
+        "identifier": "arxiv:2309.03932",
+        "issued_on": null,
+        "kind": "preprint",
+        "revision": null,
+        "submitted_month": "2023-09",
+        "work": "ciambelli-freidel-leigh-2023-arxiv-2309.03932"
+      },
+      "work": {
+        "authors": [
+          "Luca Ciambelli",
+          "Laurent Freidel",
+          "Robert G. Leigh"
+        ],
+        "id": "ciambelli-freidel-leigh-2023-arxiv-2309.03932",
+        "identifier": "arxiv:2309.03932",
+        "markdown_anchor": null,
+        "publisher": null,
+        "title": "Null Raychaudhuri: Canonical Structure and the Dressing Time",
+        "year": 2023
+      }
+    },
+    {
+      "evidence": {
+        "conventions": "Not established from the abstract/metadata.",
+        "identifier": "doi:10.1103/PhysRev.98.1123",
+        "limitation": "APS full-text PDF endpoint returned HTTP 401 Authorization Required. Do not label the paper read or source-verified.",
+        "locator": "Publisher abstract/metadata page; published 15 May 1955, Vol. 98, Issue 4, pp. 1123-1126",
+        "retrieval_status": "metadata_only",
+        "scope": "Publisher metadata and abstract inspected; the original paper's equation and derivation have not been read.",
+        "source_id": "raychaudhuri-1955-doi-10.1103-physrev.98.1123",
+        "url": "https://journals.aps.org/pr/abstract/10.1103/PhysRev.98.1123",
+        "work": "Amalkumar Raychaudhuri, Relativistic Cosmology. I, Physical Review 98 (1955), 1123"
+      },
+      "graph_status": "metadata_only",
+      "location": {
+        "format": "doi",
+        "host": "doi.org",
+        "id": "location.doi.raychaudhuri-1955-doi-10.1103-physrev.98.1123",
+        "license": null,
+        "retrieved_on": null,
+        "state": "DISCOVERED",
+        "url": "https://doi.org/10.1103/physrev.98.1123",
+        "version": "version.raychaudhuri-1955-doi-10.1103-physrev.98.1123"
+      },
+      "version": {
+        "id": "version.raychaudhuri-1955-doi-10.1103-physrev.98.1123",
+        "identifier": "doi:10.1103/physrev.98.1123",
+        "issued_on": null,
+        "kind": "version_of_record",
+        "publication_year": 1955,
+        "revision": null,
+        "work": "raychaudhuri-1955-doi-10.1103-physrev.98.1123"
+      },
+      "work": {
+        "authors": [
+          "Amalkumar Raychaudhuri"
+        ],
+        "id": "raychaudhuri-1955-doi-10.1103-physrev.98.1123",
+        "identifier": "doi:10.1103/physrev.98.1123",
+        "markdown_anchor": null,
+        "publisher": null,
+        "title": "Relativistic Cosmology. I",
+        "year": 1955
+      }
+    },
+    {
+      "evidence": {
+        "conventions": "Not established from the abstract/metadata.",
+        "identifier": "doi:10.1098/rspa.1961.0202",
+        "limitation": "PDF route redirected to the purchase/abstract page; no full-text equation or derivation was accessed.",
+        "locator": "Publisher abstract/metadata page; Vol. 264, Issue 1318, pp. 309-338; published 21 November 1961",
+        "retrieval_status": "metadata_only",
+        "scope": "Publisher metadata and abstract inspected; the publisher states that the text is available only via PDF and available to purchase.",
+        "source_id": "sachs-1961-doi-10.1098-rspa.1961.0202",
+        "url": "https://royalsocietypublishing.org/doi/10.1098/rspa.1961.0202",
+        "work": "R. Sachs, Gravitational waves in general relativity. VI. The outgoing radiation condition, Proceedings of the Royal Society A 264 (1961), 309-338"
+      },
+      "graph_status": "metadata_only",
+      "location": {
+        "format": "doi",
+        "host": "doi.org",
+        "id": "location.doi.sachs-1961-doi-10.1098-rspa.1961.0202",
+        "license": null,
+        "retrieved_on": null,
+        "state": "DISCOVERED",
+        "url": "https://doi.org/10.1098/rspa.1961.0202",
+        "version": "version.sachs-1961-doi-10.1098-rspa.1961.0202"
+      },
+      "version": {
+        "id": "version.sachs-1961-doi-10.1098-rspa.1961.0202",
+        "identifier": "doi:10.1098/rspa.1961.0202",
+        "issued_on": null,
+        "kind": "version_of_record",
+        "publication_year": 1961,
+        "revision": null,
+        "work": "sachs-1961-doi-10.1098-rspa.1961.0202"
+      },
+      "work": {
+        "authors": [
+          "R. Sachs"
+        ],
+        "id": "sachs-1961-doi-10.1098-rspa.1961.0202",
+        "identifier": "doi:10.1098/rspa.1961.0202",
+        "markdown_anchor": null,
+        "publisher": null,
+        "title": "Gravitational waves in general relativity. VI. The outgoing radiation condition",
+        "year": 1961
+      }
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+ "binding": {
+  "fresh_exit": 3,
+  "unchanged": {
+   "exit": 3,
+   "accepted": true,
+   "expected_accept": true,
+   "ok": true
+  },
+  "keys reordered": {
+   "exit": 3,
+   "accepted": true,
+   "expected_accept": true,
+   "ok": true
+  },
+  "binary set true": {
+   "exit": 2,
+   "accepted": false,
+   "expected_accept": false,
+   "ok": true
+  },
+  "binary set false": {
+   "exit": 2,
+   "accepted": false,
+   "expected_accept": false,
+   "ok": true
+  },
+  "decision changed": {
+   "exit": 2,
+   "accepted": false,
+   "expected_accept": false,
+   "ok": true
+  },
+  "key added": {
+   "exit": 2,
+   "accepted": false,
+   "expected_accept": false,
+   "ok": true
+  },
+  "key removed": {
+   "exit": 2,
+   "accepted": false,
+   "expected_accept": false,
+   "ok": true
+  },
+  "reason padded": {
+   "exit": 2,
+   "accepted": false,
+   "expected_accept": false,
+   "ok": true
+  },
+  "candidate ints as floats": {
+   "exit": 2,
+   "accepted": false,
+   "expected_accept": false,
+   "ok": true
+  },
+  "duplicate binary key": {
+   "exit": 2,
+   "accepted": false,
+   "expected_accept": false,
+   "ok": true
+  }
+ },
+ "periodic-cell": {
+  "fresh_exit": 0,
+  "unchanged": {
+   "exit": 0,
+   "accepted": true,
+   "expected_accept": true,
+   "ok": true
+  },
+  "keys reordered": {
+   "exit": 0,
+   "accepted": true,
+   "expected_accept": true,
+   "ok": true
+  },
+  "binary set true": {
+   "exit": 2,
+   "accepted": false,
+   "expected_accept": false,
+   "ok": true
+  },
+  "binary set false": {
+   "exit": 0,
+   "accepted": true,
+   "expected_accept": false,
+   "ok": false
+  },
+  "decision changed": {
+   "exit": 0,
+   "accepted": true,
+   "expected_accept": false,
+   "ok": false
+  },
+  "key added": {
+   "exit": 2,
+   "accepted": false,
+   "expected_accept": false,
+   "ok": true
+  },
+  "key removed": {
+   "exit": 2,
+   "accepted": false,
+   "expected_accept": false,
+   "ok": true
+  },
+  "reason padded": {
+   "exit": 2,
+   "accepted": false,
+   "expected_accept": false,
+   "ok": true
+  },
+  "question candidate as floats": {
+   "exit": 2,
+   "accepted": false,
+   "expected_accept": false,
+   "ok": true
+  },
+  "duplicate binary key": {
+   "exit": 2,
+   "accepted": false,
+   "expected_accept": false,
+   "ok": true
+  }
+ },
+ "preflight": {
+  "fresh_exit": 3,
+  "unchanged": {
+   "exit": 3,
+   "accepted": true,
+   "expected_accept": true,
+   "ok": true
+  },
+  "keys reordered": {
+   "exit": 3,
+   "accepted": true,
+   "expected_accept": true,
+   "ok": true
+  },
+  "binary set true": {
+   "exit": 2,
+   "accepted": false,
+   "expected_accept": false,
+   "ok": true
+  },
+  "binary set false": {
+   "exit": 2,
+   "accepted": false,
+   "expected_accept": false,
+   "ok": true
+  },
+  "decision changed": {
+   "exit": 2,
+   "accepted": false,
+   "expected_accept": false,
+   "ok": true
+  },
+  "key added": {
+   "exit": 2,
+   "accepted": false,
+   "expected_accept": false,
+   "ok": true
+  },
+  "key removed": {
+   "exit": 2,
+   "accepted": false,
+   "expected_accept": false,
+   "ok": true
+  },
+  "reason padded": {
+   "exit": 2,
+   "accepted": false,
+   "expected_accept": false,
+   "ok": true
+  },
+  "fact true as 1": {
+   "exit": 2,
+   "accepted": false,
+   "expected_accept": false,
+   "ok": true
+  },
+  "duplicate binary key": {
+   "exit": 2,
+   "accepted": false,
+   "expected_accept": false,
+   "ok": true
+  }
+ }
+}

@@ -1,0 +1,154 @@
+{
+ "eq.nec all declared": {
+  "decision": "INCOMPLETE",
+  "binary": null,
+  "decision_scope": "eq.nec",
+  "reason": "No verified evaluation binding",
+  "claim_evaluation": "NOT-RUN"
+ },
+ "eq.nec timelike k": {
+  "decision": "REFUSED",
+  "binary": null,
+  "decision_scope": "eq.nec",
+  "reason": "Outside the recorded scope",
+  "claim_evaluation": "NOT-RUN"
+ },
+ "eq.nec none": {
+  "decision": "INCOMPLETE",
+  "binary": null,
+  "decision_scope": "eq.nec",
+  "reason": "No verified evaluation binding",
+  "claim_evaluation": "NOT-RUN"
+ },
+ "eq.nec unknown fact": [
+  "input_refused",
+  "unknown declaration for this equation"
+ ],
+ "casimir_T_kk_Pa": "-0.0017335010",
+ "quantity_compare": {
+  "normal direction vs 0": [
+   "EXACT",
+   "BELOW",
+   [],
+   null,
+   "LITERALS_ONLY"
+  ],
+  "transverse direction (exactly 0) vs 0": [
+   "EXACT",
+   "EQUAL",
+   [],
+   null,
+   "LITERALS_ONLY"
+  ],
+  "-0 vs 0": [
+   "EXACT",
+   "EQUAL",
+   [],
+   null,
+   "LITERALS_ONLY"
+  ],
+  "conventions on both, equal": [
+   "EXACT",
+   "BELOW",
+   [],
+   null,
+   "LITERALS_ONLY"
+  ],
+  "conventions differ in stress sign": [
+   "REFUSED",
+   null,
+   [
+    "stress_sign"
+   ],
+   null,
+   "LITERALS_ONLY"
+  ],
+  "conventions on one side only": [
+   "REFUSED",
+   null,
+   [
+    "missing_conventions"
+   ],
+   null,
+   "LITERALS_ONLY"
+  ],
+  "conventions omitted on both": [
+   "EXACT",
+   "BELOW",
+   [],
+   null,
+   "LITERALS_ONLY"
+  ],
+  "same law, value in J/m^3": [
+   "input_refused",
+   "unexpected operand fields or unit"
+  ],
+  "Pa against J (dimension mismatch)": [
+   "REFUSED",
+   null,
+   [
+    "unit"
+   ],
+   null,
+   "LITERALS_ONLY"
+  ],
+  "scientific notation": [
+   "input_refused",
+   "expected a plain decimal string with at most 96 digits per part"
+  ],
+  "unicode minus": [
+   "input_refused",
+   "expected a plain decimal string with at most 96 digits per part"
+  ],
+  "97 fractional digits": [
+   "input_refused",
+   "expected a plain decimal string with at most 96 digits per part"
+  ],
+  "1/3 truncated to 96 digits vs 0.333...": [
+   "EXACT",
+   "ABOVE",
+   [],
+   null,
+   "LITERALS_ONLY"
+  ]
+ },
+ "bibliography_versions": 37,
+ "pinned_versions": 8,
+ "measurement_cases": {
+  "1-sigma error, 1.5 sigma below zero": [
+   "CONDITIONAL",
+   "BELOW",
+   [],
+   "Disjoint intervals under the supplied bounds and conventions"
+  ],
+  "error touching zero": [
+   "UNDECIDED",
+   null,
+   [],
+   "Uncertainty intervals overlap or touch"
+  ],
+  "two editions": [
+   "REFUSED",
+   null,
+   [
+    "different_editions"
+   ],
+   "Incompatible inputs or a source notice"
+  ],
+  "same edition both": [
+   "CONDITIONAL",
+   "BELOW",
+   [],
+   "Disjoint intervals under the supplied bounds and conventions"
+  ],
+  "zero error": [
+   "input_refused",
+   "measurement requires a positive absolute error bound and locator"
+  ],
+  "negative error": [
+   "input_refused",
+   "measurement requires a positive absolute error bound and locator"
+  ]
+ },
+ "measurement_version_used": "version.source.riccati.beck_malham2013"
+}

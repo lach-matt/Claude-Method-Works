@@ -1,0 +1,135 @@
+{
+ "mirror_pairs_differ": 18,
+ "spin_flip_pairs_differ": 22,
+ "m_reflection_pairs_differ": 14,
+ "reversed_order_changes": 18,
+ "reversed_order_examples": [
+  [
+   [
+    1,
+    0,
+    0,
+    -1
+   ],
+   [
+    "UNDECIDED",
+    null
+   ],
+   [
+    "CONDITIONAL",
+    false
+   ]
+  ],
+  [
+   [
+    1,
+    0,
+    0,
+    1
+   ],
+   [
+    "CONDITIONAL",
+    false
+   ],
+   [
+    "UNDECIDED",
+    null
+   ]
+  ],
+  [
+   [
+    2,
+    0,
+    0,
+    -1
+   ],
+   [
+    "UNDECIDED",
+    null
+   ],
+   [
+    "CONDITIONAL",
+    true
+   ]
+  ],
+  [
+   [
+    2,
+    0,
+    0,
+    1
+   ],
+   [
+    "CONDITIONAL",
+    true
+   ],
+   [
+    "UNDECIDED",
+    null
+   ]
+  ],
+  [
+   [
+    2,
+    1,
+    -1,
+    -1
+   ],
+   [
+    "UNDECIDED",
+    null
+   ],
+   [
+    "CONDITIONAL",
+    true
+   ]
+  ],
+  [
+   [
+    2,
+    1,
+    1,
+    1
+   ],
+   [
+    "CONDITIONAL",
+    true
+   ],
+   [
+    "UNDECIDED",
+    null
+   ]
+  ]
+ ],
+ "permutation_changes": {
+  "nlms": 0,
+  "nlsm": 0,
+  "nmls": 0,
+  "nmsl": 0,
+  "nslm": 0,
+  "nsml": 0,
+  "lnms": 0,
+  "lnsm": 0,
+  "lmns": 0,
+  "lmsn": 0,
+  "lsnm": 0,
+  "lsmn": 0,
+  "mnls": 0,
+  "mnsl": 0,
+  "mlns": 0,
+  "mlsn": 0,
+  "msnl": 0,
+  "msln": 0,
+  "snlm": 0,
+  "snml": 0,
+  "slnm": 0,
+  "slmn": 0,
+  "smnl": 0,
+  "smln": 0
+ },
+ "base_census": {
+  "('UNDECIDED', None)": 15,
+  "('CONDITIONAL', False)": 3,
+  "('CONDITIONAL', True)": 42
+ }
+}
