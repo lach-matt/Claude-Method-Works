@@ -31,5 +31,6 @@ o2 = dict(order, lam2=sorted(order["lam2"] + [off[2]]))
 r = B.evaluate(spec(tuple(o2), o2, list(itertools.product(*o2.values())), known), list(off))
 out["off_by_1e-22"] = [r["decision"], r["binary"], str(r.get("reason"))[:160]]
 r = B.evaluate(spec(tuple(order), order, list(itertools.product(*order.values())), known), list(held[0]))
-out["held_example"] = [held[0], r["decision"], r["binary"], (r.get("invariants") or {}).get("affine", {}).get("statement")]
+affine = (r.get("invariants") or {}).get("affine", {})
+out["held_example"] = [held[0], r["decision"], r["binary"], affine.get("statement")]
 print(json.dumps(out, indent=1, default=str))

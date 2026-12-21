@@ -26,28 +26,37 @@ saved outputs are in [`outputs/`](outputs/).
 
 ## Finding
 
-### R10-1 — Medium. A rational value can be stated only as a string, and a string is held to its rank
+### R10-1 — Low. The refusal of a long float advises a string, which the binding ranks rather than reads
 
 - **The path.** The binding reads a coordinate as numbers only when every value is an int or a float. A float
   with more than 15 significant digits is refused, and the refusal says to "give it as an integer or a string".
-  A Python `Fraction` is refused too. So 4/3 can be stated only as the string `"4/3"`.
-- **The encoding.** A string coordinate is encoded by its rank in the declared order. The invariant gate then
-  holds a candidate to the polynomial equations, congruences and inequalities of the ranks, not of the values.
-- **The effect.** On the Landé law with g as reduced fractions, the gate certified 4 `true` answers, and all 4
-  give the wrong g. The rank order here was the text sort of the strings, so a careful user who declares the
-  fractions in numeric order sees fewer: 2 `true` answers, and both are wrong. Under that order, (L, S, J) =
-  (2, 3/2, 3/2) is certified with g = 4/3, where the law gives 6/5, and (2, 3/2, 5/2) with g = 6/5, where it
-  gives 48/35. (`m1_lande`, `x10_strings`)
-- **What the trace says.** Its `encoding` field shows `g: rank`. But the binary's meaning, and the condition on
-  the gate, speak of "every polynomial equation of the exact rows … in the declared coordinates". Neither says
-  that the gate held g to ranks. The trace carries no warning.
-- **Where it does not bite.**
-  - Evenly spaced values written as strings keep their invariants, since the rank is then an affine image of the
-    value. Round 2's two shells as strings: 0 wrong `true` answers, the same as the numbers.
-  - Hardy–Weinberg as strings: no candidate is demanded either way.
-  - The same law stated in scaled integers is safe: 0 wrong `true` answers. (`m1_lande` part A)
-- **Why earlier rounds missed it.** Rounds 1 to 9 always stated a law's values as integers or finite decimals.
-  No law needed a value that a finite decimal cannot write.
+  A Python `Fraction` is refused too. So 4/3 can be stated only as the string `"4/3"`, or by scaling the
+  coordinate to integers.
+- **The encoding.** A string coordinate is encoded by its rank in the declared order, not read as the number it
+  spells. The invariant gate then holds a candidate to the invariants of the ranks.
+- **What the trace says.** Its `encoding` field shows `g: rank`. The conditions speak of "every polynomial
+  equation of the exact rows … in the declared coordinates", and none of them says that a coordinate was held
+  to its ranks.
+- **Quantified.** The advice is wrong in what it implies: a string does not keep the value. But no wrong `true`
+  in this round is caused by ranks under a correct order.
+  - **Landé, g as strings in numeric order.** At the automatic degree, 2 `true` answers, and both give the wrong
+    g. For example, (L, S, J) = (2, 3/2, 3/2) is certified with g = 4/3, where the law gives 6/5. The same 2
+    appear when g is read exactly, so ranks are not their cause. (`x10_strings`, `m1b_degree`)
+  - **The cause is the degree.** The law in (a, b, c, g) is cubic, since g multiplies c(c+2). With 4 coordinates
+    and 31 rows, the gate chooses degree 2, the largest whose monomials the rows can fix, and the trace states
+    it. Declared at degree 3, the gate refuses both, under ranks and under exact values alike: 0 `true`.
+    (`m1b_degree`) A law above the checked degree is the documented limit, recorded since round 2.
+  - **Under a text order.** With the strings sorted as text, which misstates the order, ranks give 4 wrong
+    `true` answers where exact values give 3.
+  - **Fifteen small laws.** z = xy, x² + y, x + y, x² − y² and (x + y)², each over evenly spaced, uneven and
+    prime value sets, were stated in integers and again as strings in numeric order. Ranks and values gave the
+    same decisions in all 15: no `true` and no violator either way. (`x10b_rank_vs_value`)
+  - **Round 2's two shells and Hardy–Weinberg as strings.** The same decisions as the numbers. (`x10_strings`)
+  - **The law in scaled integers.** G = 2c(c+2)g: 0 wrong `true` answers. (`m1_lande` part A)
+- **Consequence.** A user who follows the advice loses the value without being told, and nothing in the
+  conditions names the ranked coordinate. The repair is to the message and the trace, not to the decisions.
+- **First reading, corrected.** This audit first rated R10-1 medium, crediting the 4 wrong `true` answers to
+  ranks. That was before the gate was asked at the law's own degree. The record above replaces it.
 
 ## What passed
 
@@ -73,4 +82,6 @@ saved outputs are in [`outputs/`](outputs/).
 ## Disposition
 
 R10-1 is a repair to make, so under item 601 the loop continues: repair, then a round 11 on five principles not
-used before.
+used before. The repair corrects the advice and names ranked coordinates in the trace. Reading a spelled number
+such as "4/3" exactly was tried and set aside: it changes the encoding of every numeric string, and on this
+round's measurements it changes no decision.
