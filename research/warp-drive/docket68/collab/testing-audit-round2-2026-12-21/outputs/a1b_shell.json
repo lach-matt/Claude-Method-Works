@@ -1,0 +1,129 @@
+{
+ "rows": 24,
+ "box": 121,
+ "unanimous": 38,
+ "unanimous_violating": 38,
+ "gate_true": 12,
+ "gate_true_violating": 12,
+ "examples": [
+  [
+   -4,
+   5
+  ],
+  [
+   -3,
+   0
+  ],
+  [
+   -3,
+   12
+  ],
+  [
+   0,
+   -3
+  ],
+  [
+   0,
+   3
+  ],
+  [
+   3,
+   0
+  ],
+  [
+   3,
+   12
+  ],
+  [
+   4,
+   5
+  ]
+ ],
+ "refusals": {
+  "lattice": 26
+ },
+ "evaluator_fixed": {
+  "('CONDITIONAL', True, 'DEMANDED_BY_EXACT_ROWS')": 12
+ },
+ "evaluator_fixed_true": [
+  [
+   -4,
+   5
+  ],
+  [
+   -3,
+   0
+  ],
+  [
+   -3,
+   12
+  ],
+  [
+   0,
+   -3
+  ],
+  [
+   0,
+   3
+  ],
+  [
+   3,
+   0
+  ],
+  [
+   3,
+   12
+  ],
+  [
+   4,
+   5
+  ],
+  [
+   5,
+   -4
+  ],
+  [
+   5,
+   4
+  ],
+  [
+   12,
+   -3
+  ],
+  [
+   12,
+   3
+  ]
+ ],
+ "evaluator_orientation_free": {
+  "('UNDECIDED', None, None)": 8,
+  "('CONDITIONAL', True, 'DEMANDED_BY_EXACT_ROWS')": 4
+ },
+ "evaluator_orientation_free_true": [
+  [
+   -3,
+   0
+  ],
+  [
+   0,
+   -3
+  ],
+  [
+   0,
+   3
+  ],
+  [
+   3,
+   0
+  ]
+ ],
+ "squares": {
+  "rows": 8,
+  "unanimous": 6,
+  "gate_true": 0,
+  "gate_true_violating": 0,
+  "refusals": {
+   "lattice": 6
+  }
+ }
+}

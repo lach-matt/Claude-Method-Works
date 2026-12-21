@@ -1,0 +1,51 @@
+{
+ "lambda": {
+  "coords": [
+   "n",
+   "l",
+   "k",
+   "q",
+   "e",
+   "f",
+   "g",
+   "S"
+  ],
+  "rows": 976,
+  "box": 6912,
+  "unanimous": 0,
+  "gate_true": 0,
+  "seconds": 1.8,
+  "held_out": [
+   "UNDECIDED",
+   null,
+   {
+    "affine": true,
+    "lattice": true,
+    "hull": false
+   },
+   2.4
+  ]
+ },
+ "categorical": {
+  "unanimous": [],
+  "gate_true": [],
+  "refused": {}
+ },
+ "large_integers": {
+  "unanimous": [
+   "(1000000000000000000000000000000, 1)",
+   "(1000000000000000000000000000000, 2)",
+   "(2000000000000000000000000000000, 1)"
+  ],
+  "gate_true": [
+   "(1000000000000000000000000000000, 1)",
+   "(1000000000000000000000000000000, 2)",
+   "(2000000000000000000000000000000, 1)"
+  ]
+ },
+ "binary_fractions": {
+  "unanimous": [],
+  "gate_true": [],
+  "refused": {}
+ }
+}
