@@ -1,0 +1,41 @@
+{
+ "lawful": 48,
+ "box": 480,
+ "F_values": [
+  -4.0,
+  -2.0,
+  -1.0,
+  -0.5,
+  -0.25,
+  0.25,
+  0.5,
+  1.0,
+  2.0,
+  4.0
+ ],
+ "gate": {
+  "unanimous": 90,
+  "gate_true": 0,
+  "gate_true_violating": [],
+  "wrong_sign": [],
+  "held_out_recalled": 0,
+  "held_out": 8,
+  "refusals": {
+   "polynomial": 90
+  }
+ },
+ "held_out_census": {
+  "('UNDECIDED', None)": 8
+ },
+ "orientation_free_q1_q2": [
+  [
+   -2,
+   -1,
+   4,
+   0.5
+  ],
+  "UNDECIDED",
+  null,
+  "The languages disagree, and they disagree for every completion that keeps the exact rows."
+ ]
+}

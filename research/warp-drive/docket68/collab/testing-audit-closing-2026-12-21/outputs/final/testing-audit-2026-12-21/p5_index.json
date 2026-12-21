@@ -1,0 +1,82 @@
+{
+ "family_rows": 19,
+ "cells": 18,
+ "box": 576,
+ "implications_vs_coordinate_order": {
+  "stronger above weaker": 4,
+  "stronger below weaker": 5,
+  "incomparable": 1
+ },
+ "demanded": {},
+ "admits_by_language": {
+  "algebra": 238,
+  "geometry": 12,
+  "information": 190,
+  "order": 238,
+  "statistics": 0
+ },
+ "reverse_M": {
+  "demanded": 0,
+  "changed": 0,
+  "admits_changed": {
+   "algebra": 174,
+   "geometry": 0,
+   "information": 166,
+   "order": 174,
+   "statistics": 0
+  }
+ },
+ "reverse_V": {
+  "demanded": 0,
+  "changed": 0,
+  "admits_changed": {
+   "algebra": 254,
+   "geometry": 0,
+   "information": 206,
+   "order": 254,
+   "statistics": 0
+  }
+ },
+ "reverse_T": {
+  "demanded": 0,
+  "changed": 0,
+  "admits_changed": {
+   "algebra": 182,
+   "geometry": 0,
+   "information": 148,
+   "order": 182,
+   "statistics": 0
+  }
+ },
+ "reverse_B": {
+  "demanded": 0,
+  "changed": 0,
+  "admits_changed": {
+   "algebra": 128,
+   "geometry": 0,
+   "information": 125,
+   "order": 128,
+   "statistics": 0
+  }
+ },
+ "held_out_demanded": {
+  "NEC": false,
+  "semiclassical-NEC": false,
+  "QNEC": false,
+  "SNEC": false,
+  "ANEC": false,
+  "semiclassical-ANEC": false,
+  "AANEC": false,
+  "semiclassical-AANEC": false,
+  "WEC": false,
+  "semiclassical-WEC": true,
+  "QEI-Fewster-Osterbrink": false,
+  "causal-quadratic": false,
+  "DEC": false,
+  "BV-effective-NEC": false,
+  "BV-effective-ANEC": false,
+  "Einstein-NEC": false,
+  "NCC": false,
+  "SEC": false
+ }
+}

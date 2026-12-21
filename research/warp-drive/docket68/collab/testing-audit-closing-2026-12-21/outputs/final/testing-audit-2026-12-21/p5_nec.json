@@ -1,0 +1,165 @@
+{
+ "eq.nec all declared": {
+  "decision": "INCOMPLETE",
+  "binary": null,
+  "decision_scope": "eq.nec",
+  "reason": "No verified evaluation binding",
+  "claim_evaluation": "NOT-RUN"
+ },
+ "eq.nec timelike k": {
+  "decision": "REFUSED",
+  "binary": null,
+  "decision_scope": "eq.nec",
+  "reason": "Outside the recorded scope",
+  "claim_evaluation": "NOT-RUN"
+ },
+ "eq.nec none": {
+  "decision": "INCOMPLETE",
+  "binary": null,
+  "decision_scope": "eq.nec",
+  "reason": "No verified evaluation binding",
+  "claim_evaluation": "NOT-RUN"
+ },
+ "eq.nec unknown fact": [
+  "input_refused",
+  "unknown declaration for this equation"
+ ],
+ "casimir_T_kk_Pa": "-0.0017335010",
+ "quantity_compare": {
+  "normal direction vs 0": [
+   "REFUSED",
+   null,
+   [
+    "missing_conventions"
+   ],
+   null,
+   "LITERALS_ONLY"
+  ],
+  "transverse direction (exactly 0) vs 0": [
+   "REFUSED",
+   null,
+   [
+    "missing_conventions"
+   ],
+   null,
+   "LITERALS_ONLY"
+  ],
+  "-0 vs 0": [
+   "REFUSED",
+   null,
+   [
+    "missing_conventions"
+   ],
+   null,
+   "LITERALS_ONLY"
+  ],
+  "conventions on both, equal": [
+   "EXACT",
+   "BELOW",
+   [],
+   null,
+   "LITERALS_ONLY"
+  ],
+  "conventions differ in stress sign": [
+   "REFUSED",
+   null,
+   [
+    "stress_sign"
+   ],
+   null,
+   "LITERALS_ONLY"
+  ],
+  "conventions on one side only": [
+   "REFUSED",
+   null,
+   [
+    "missing_conventions"
+   ],
+   null,
+   "LITERALS_ONLY"
+  ],
+  "conventions omitted on both": [
+   "REFUSED",
+   null,
+   [
+    "missing_conventions"
+   ],
+   null,
+   "LITERALS_ONLY"
+  ],
+  "same law, value in J/m^3": [
+   "REFUSED",
+   null,
+   [
+    "missing_conventions"
+   ],
+   null,
+   "LITERALS_ONLY"
+  ],
+  "Pa against J (dimension mismatch)": [
+   "REFUSED",
+   null,
+   [
+    "unit",
+    "missing_conventions"
+   ],
+   null,
+   "LITERALS_ONLY"
+  ],
+  "scientific notation": [
+   "REFUSED",
+   null,
+   [
+    "missing_conventions"
+   ],
+   null,
+   "LITERALS_ONLY"
+  ],
+  "unicode minus": [
+   "input_refused",
+   "expected a decimal string with at most 96 digits per part and an optional exponent of at m"
+  ],
+  "97 fractional digits": [
+   "input_refused",
+   "expected a decimal string with at most 96 digits per part and an optional exponent of at m"
+  ],
+  "1/3 truncated to 96 digits vs 0.333...": [
+   "REFUSED",
+   null,
+   [
+    "missing_conventions"
+   ],
+   null,
+   "LITERALS_ONLY"
+  ]
+ },
+ "bibliography_versions": 37,
+ "pinned_versions": 8,
+ "measurement_cases": {
+  "1-sigma error, 1.5 sigma below zero": [
+   "input_refused",
+   "measurement is missing ['claim', 'error_kind', 'quantity']"
+  ],
+  "error touching zero": [
+   "input_refused",
+   "measurement is missing ['claim', 'error_kind', 'quantity']"
+  ],
+  "two editions": [
+   "input_refused",
+   "measurement is missing ['claim', 'error_kind', 'quantity']"
+  ],
+  "same edition both": [
+   "input_refused",
+   "measurement is missing ['claim', 'error_kind', 'quantity']"
+  ],
+  "zero error": [
+   "input_refused",
+   "measurement is missing ['claim', 'error_kind', 'quantity']"
+  ],
+  "negative error": [
+   "input_refused",
+   "measurement is missing ['claim', 'error_kind', 'quantity']"
+  ]
+ },
+ "measurement_version_used": "version.source.riccati.beck_malham2013"
+}

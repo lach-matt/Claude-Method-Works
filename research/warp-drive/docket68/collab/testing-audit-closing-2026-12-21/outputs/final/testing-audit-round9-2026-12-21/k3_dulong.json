@@ -1,0 +1,33 @@
+{
+ "copper 24.44 J/(mol K)": [
+  "CONDITIONAL",
+  "BELOW",
+  []
+ ],
+ "copper 24.44 J mol^-1 K^-1": [
+  "CONDITIONAL",
+  "BELOW",
+  []
+ ],
+ "copper 24.44 J K^-1 mol^-1": [
+  "CONDITIONAL",
+  "BELOW",
+  []
+ ],
+ "copper 24.44 W s/(mol K)": [
+  "CONDITIONAL",
+  "BELOW",
+  []
+ ],
+ "copper 24.44 kg m^2/(s^2 mol K)": [
+  "REFUSED",
+  null,
+  [
+   "unit"
+  ]
+ ],
+ "copper 24.44 J/mol/K": [
+  "input_refused",
+  "unit 'J/mol/K' is not a product of SI symbols with integer exponents, such as m/"
+ ]
+}

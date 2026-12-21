@@ -1,0 +1,23 @@
+{
+ "rows": 18,
+ "raw": {
+  "box": 4608,
+  "unanimous": 0,
+  "unanimous_violating": 0,
+  "gate_true": 0,
+  "gate_true_violating": 0,
+  "gate_true_lawful": 0,
+  "gate_refusals_by_check": {},
+  "examples_true_violating": []
+ },
+ "squares": {
+  "box": 4608,
+  "unanimous": 0,
+  "unanimous_violating": 0,
+  "gate_true": 0,
+  "gate_true_violating": 0,
+  "gate_true_lawful": 0,
+  "gate_refusals_by_check": {},
+  "examples_true_violating": []
+ }
+}

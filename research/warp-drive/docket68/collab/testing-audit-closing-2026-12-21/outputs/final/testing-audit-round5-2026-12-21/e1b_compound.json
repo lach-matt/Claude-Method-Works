@@ -1,0 +1,118 @@
+{
+ "stated": 28,
+ "of": 28,
+ "units": {
+  "area": [
+   "m^2",
+   "m^2"
+  ],
+  "volume": [
+   "m^3",
+   "m^3"
+  ],
+  "mass density": [
+   "kg/m^3",
+   "kg/m^3"
+  ],
+  "momentum": [
+   "kg m/s",
+   "kg m/s"
+  ],
+  "action, h": [
+   "J s",
+   "J s"
+  ],
+  "angular momentum": [
+   "kg m^2/s",
+   "kg m^2/s"
+  ],
+  "electric field": [
+   "V/m",
+   "V/m"
+  ],
+  "magnetic field strength": [
+   "A/m",
+   "A/m"
+  ],
+  "current density": [
+   "A/m^2",
+   "A/m^2"
+  ],
+  "molar mass": [
+   "kg/mol",
+   "kg/mol"
+  ],
+  "concentration": [
+   "mol/m^3",
+   "mol/m^3"
+  ],
+  "entropy": [
+   "J/K",
+   "J/K"
+  ],
+  "specific heat capacity": [
+   "J/(kg K)",
+   "J/(kg K)"
+  ],
+  "thermal conductivity": [
+   "W/(m K)",
+   "W/(m K)"
+  ],
+  "dynamic viscosity": [
+   "Pa s",
+   "Pa s"
+  ],
+  "surface tension": [
+   "N/m",
+   "N/m"
+  ],
+  "irradiance": [
+   "W/m^2",
+   "W/m^2"
+  ],
+  "permittivity": [
+   "F/m",
+   "F/m"
+  ],
+  "permeability": [
+   "H/m",
+   "H/m"
+  ],
+  "the gravitational constant": [
+   "m^3/(kg s^2)",
+   "m^3/(kg s^2)"
+  ],
+  "angular acceleration": [
+   "rad/s^2",
+   "rad/s^2"
+  ],
+  "charge density": [
+   "C/m^3",
+   "C/m^3"
+  ],
+  "kinematic viscosity": [
+   "m^2/s",
+   "m^2/s"
+  ],
+  "torque": [
+   "N m",
+   "N m"
+  ],
+  "energy density": [
+   "J/m^3",
+   "Pa"
+  ],
+  "speed": [
+   "m/s",
+   "m/s"
+  ],
+  "acceleration": [
+   "m/s^2",
+   "m/s^2"
+  ],
+  "wavenumber": [
+   "m^-1",
+   "m^-1"
+  ]
+ }
+}

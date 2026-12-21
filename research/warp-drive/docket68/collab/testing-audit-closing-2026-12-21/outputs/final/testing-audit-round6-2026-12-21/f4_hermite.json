@@ -1,0 +1,18 @@
+{
+ "lattice_gate": {
+  "trials": 400,
+  "agreement": {
+   "(False, False)": 266,
+   "(True, True)": 134
+  },
+  "disagreements": []
+ },
+ "lattice_brute_force": {
+  "(False, False)": 135,
+  "(True, True)": 15
+ },
+ "affine_gate": {
+  "(True, True)": 108,
+  "(False, False)": 192
+ }
+}

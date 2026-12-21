@@ -1,0 +1,14 @@
+{
+ "box": 1936,
+ "rows": 84,
+ "gate": {
+  "unanimous": 268,
+  "unanimous_violating": 268,
+  "gate_true": 0,
+  "gate_true_violating": 0,
+  "violating_examples": [],
+  "refusals": {
+   "polynomial": 268
+  }
+ }
+}

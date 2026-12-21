@@ -1,0 +1,58 @@
+{
+ "box": 75,
+ "fermat_a^5_mod_5": {
+  "rows": 15,
+  "unanimous": 20,
+  "unanimous_violating": 20,
+  "gate_true": 0,
+  "gate_true_violating": 0,
+  "violating_examples": [],
+  "refusals": {
+   "polynomial": 20
+  },
+  "held_out": {
+   "('UNDECIDED', None)": 15
+  },
+  "lattice_for_(2,1)": "NOT-RUN"
+ },
+ "residue_a^2_mod_5": {
+  "rows": 15,
+  "unanimous": 8,
+  "unanimous_violating": 8,
+  "gate_true": 8,
+  "gate_true_violating": 8,
+  "violating_examples": [
+   [
+    4,
+    4
+   ],
+   [
+    5,
+    1
+   ],
+   [
+    5,
+    4
+   ],
+   [
+    6,
+    4
+   ],
+   [
+    9,
+    4
+   ],
+   [
+    10,
+    1
+   ]
+  ],
+  "refusals": {},
+  "held_out": {
+   "('UNDECIDED', None)": 15
+  },
+  "lattice_for_(2,1)": {
+   "holds": true
+  }
+ }
+}

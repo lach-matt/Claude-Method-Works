@@ -1,0 +1,88 @@
+{
+ "eta_vs_zero": [
+  "UNDECIDED",
+  null,
+  [],
+  [
+   "-21/5000000000000000",
+   "3/2500000000000000"
+  ],
+  "CLAIM-QUANTITY-MATCHED; SOURCE-TEXT-NOT-RECHECKED"
+ ],
+ "eta_vs_zero_reversed": [
+  "UNDECIDED",
+  null,
+  [],
+  [
+   "0",
+   "0"
+  ],
+  "CLAIM-QUANTITY-MATCHED; SOURCE-TEXT-NOT-RECHECKED"
+ ],
+ "eta_vs_1e-14": [
+  "CONDITIONAL",
+  "BELOW",
+  [],
+  [
+   "-21/5000000000000000",
+   "3/2500000000000000"
+  ],
+  "CLAIM-QUANTITY-MATCHED; SOURCE-TEXT-NOT-RECHECKED"
+ ],
+ "eta_vs_-1e-14": [
+  "CONDITIONAL",
+  "ABOVE",
+  [],
+  [
+   "-21/5000000000000000",
+   "3/2500000000000000"
+  ],
+  "CLAIM-QUANTITY-MATCHED; SOURCE-TEXT-NOT-RECHECKED"
+ ],
+ "coverage_2_not_stated": [
+  "input_refused",
+  "the claim record does not state this measurement: it differs in ['coverage_factor']"
+ ],
+ "value_respelled": [
+  "UNDECIDED",
+  null,
+  [],
+  [
+   "-21/5000000000000000",
+   "3/2500000000000000"
+  ],
+  "CLAIM-QUANTITY-MATCHED; SOURCE-TEXT-NOT-RECHECKED"
+ ],
+ "stat_only_not_stated": [
+  "input_refused",
+  "the claim record does not state this measurement: it differs in ['absolute_error']"
+ ],
+ "two_error_components": [
+  "input_refused",
+  "expected a decimal string with at most 96 digits per part and an optional exponent of at m"
+ ],
+ "wrong_locator": [
+  "input_refused",
+  "the claim record's edition or locator differs from the measurement's"
+ ],
+ "bound_kind_not_stated": [
+  "input_refused",
+  "the claim record does not state this measurement: it differs in ['error_kind', 'coverage_f"
+ ],
+ "claim_without_quantity": [
+  "input_refused",
+  "the claim record states no quantity, so it cannot attribute a measurement"
+ ],
+ "source_notice": [
+  "REFUSED",
+  null,
+  [
+   "source_notice"
+  ],
+  [
+   "-21/5000000000000000",
+   "3/2500000000000000"
+  ],
+  "CLAIM-QUANTITY-MATCHED; SOURCE-TEXT-NOT-RECHECKED"
+ ]
+}

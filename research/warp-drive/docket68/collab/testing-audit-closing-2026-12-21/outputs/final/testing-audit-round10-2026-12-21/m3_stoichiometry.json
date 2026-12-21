@@ -1,0 +1,43 @@
+{
+ "methane": {
+  "box": 2025,
+  "lawful": 5,
+  "rows": 3,
+  "unanimous": 0,
+  "gate_true": [],
+  "gate_true_violating": [],
+  "lawful_recalled": 0,
+  "lawful_unobserved": 2,
+  "refusals": {}
+ },
+ "methane_one_row": {
+  "box": 2025,
+  "lawful": 5,
+  "rows": 2,
+  "unanimous": 0,
+  "gate_true": [],
+  "gate_true_violating": [],
+  "lawful_recalled": 0,
+  "lawful_unobserved": 3,
+  "refusals": {}
+ },
+ "methane_midpoint": [
+  "UNDECIDED",
+  null,
+  "The exact rows do not demand the candidate, but other admissible rows could."
+ ],
+ "peroxide": {
+  "box": 1225,
+  "lawful": 13,
+  "rows": 6,
+  "unanimous": 0,
+  "gate_true": [],
+  "gate_true_violating": [],
+  "lawful_recalled": 0,
+  "lawful_unobserved": 7,
+  "refusals": {}
+ },
+ "peroxide_held_out": {
+  "('UNDECIDED', None)": 2
+ }
+}

@@ -1,0 +1,125 @@
+{
+ "claim.focusing.raychaudhuri": {
+  "assignments": 243,
+  "tally": {
+   "('INCOMPLETE', 'eq.raychaudhuri.null')": 32,
+   "('REFUSED', 'eq.raychaudhuri.null')": 184,
+   "('input_refused', 'inconsistent question: affine=true requires geodesic=true')": 27
+  },
+  "mismatches": 0,
+  "examples": [],
+  "seconds": 0.4
+ },
+ "claim.focusing.scalar_reduction": {
+  "assignments": 19683,
+  "tally": {
+   "('INCOMPLETE', 'eq.raychaudhuri.null')": 2048,
+   "('REFUSED', 'claim.focusing.scalar_reduction')": 544,
+   "('REFUSED', 'eq.raychaudhuri.null')": 14904,
+   "('input_refused', 'inconsistent question: affine=true requires geodesic=true')": 2187
+  },
+  "mismatches": 0,
+  "examples": [],
+  "seconds": 35.6
+ },
+ "claim.focusing.sturm_threshold": {
+  "assignments": 19683,
+  "tally": {
+   "('INCOMPLETE', 'eq.raychaudhuri.null')": 2048,
+   "('REFUSED', 'claim.focusing.scalar_reduction')": 544,
+   "('REFUSED', 'eq.raychaudhuri.null')": 14904,
+   "('input_refused', 'inconsistent question: affine=true requires geodesic=true')": 2187
+  },
+  "mismatches": 0,
+  "examples": [],
+  "seconds": 37.5
+ },
+ "claim.warp.natario.null_optics": {
+  "assignments": 243,
+  "tally": {
+   "('INCOMPLETE', 'eq.raychaudhuri.null')": 32,
+   "('REFUSED', 'eq.raychaudhuri.null')": 184,
+   "('input_refused', 'inconsistent question: affine=true requires geodesic=true')": 27
+  },
+  "mismatches": 0,
+  "examples": [],
+  "seconds": 0.5
+ },
+ "probes": {
+  "dimensions 4.0": [
+   "input_refused",
+   "incorrect type for dimensions"
+  ],
+  "dimensions True": [
+   "input_refused",
+   "incorrect type for dimensions"
+  ],
+  "dimensions '4'": [
+   "input_refused",
+   "incorrect type for dimensions"
+  ],
+  "affine 1": [
+   "input_refused",
+   "incorrect type for affine"
+  ],
+  "dimensions 3": [
+   "REFUSED",
+   [
+    "ray.dimension"
+   ],
+   null
+  ],
+  "dimensions -4": [
+   "REFUSED",
+   [
+    "ray.dimension"
+   ],
+   null
+  ],
+  "dimensions 10**100": [
+   "REFUSED",
+   [
+    "ray.dimension"
+   ],
+   null
+  ],
+  "unknown fact nec": [
+   "input_refused",
+   "unsupported fact or malformed facts"
+  ],
+  "unknown fact theta0": [
+   "input_refused",
+   "unsupported fact or malformed facts"
+  ],
+  "twist on base chain": [
+   "input_refused",
+   "unsupported fact or malformed facts"
+  ],
+  "null_tangent false, affine true": [
+   "REFUSED",
+   [
+    "ray.geodesic"
+   ],
+   null
+  ],
+  "levi_civita false only": [
+   "REFUSED",
+   [
+    "ray.connection"
+   ],
+   null
+  ]
+ },
+ "contract 'claim.focusing.Raychaudhuri'": [
+  "input_refused",
+  "unsupported contract"
+ ],
+ "contract ' claim.focusing.raychaudhuri'": [
+  "input_refused",
+  "unsupported contract"
+ ],
+ "contract 'eq.raychaudhuri.null'": [
+  "input_refused",
+  "unsupported contract"
+ ]
+}

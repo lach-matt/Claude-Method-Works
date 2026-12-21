@@ -1,0 +1,75 @@
+{
+ "rows": 13,
+ "held_out": 3,
+ "box": 18720,
+ "unanimous": 0,
+ "degree_automatic": {
+  "degree_used": null,
+  "gate_true": 0,
+  "breaks_euclid": 0,
+  "breaks_pythagoras": 0,
+  "held_out_recalled": 0,
+  "examples": []
+ },
+ "degree_1": {
+  "degree_used": null,
+  "gate_true": 0,
+  "breaks_euclid": 0,
+  "breaks_pythagoras": 0,
+  "held_out_recalled": 0,
+  "examples": []
+ },
+ "degree_2": {
+  "degree_used": null,
+  "gate_true": 0,
+  "breaks_euclid": 0,
+  "breaks_pythagoras": 0,
+  "held_out_recalled": 0,
+  "examples": []
+ },
+ "gate_alone_degree_automatic": {
+  "degree_used": 1,
+  "passing": 4,
+  "passing_off_law": 4,
+  "passing_off_pythagoras": 4,
+  "held_out_passing": 0,
+  "examples_off_law": [
+   [
+    2,
+    3,
+    -5,
+    8,
+    17
+   ],
+   [
+    2,
+    3,
+    -5,
+    12,
+    17
+   ],
+   [
+    3,
+    2,
+    5,
+    8,
+    17
+   ],
+   [
+    3,
+    2,
+    5,
+    12,
+    17
+   ]
+  ]
+ },
+ "gate_alone_degree_2": {
+  "degree_used": 2,
+  "passing": 0,
+  "passing_off_law": 0,
+  "passing_off_pythagoras": 0,
+  "held_out_passing": 0,
+  "examples_off_law": []
+ }
+}

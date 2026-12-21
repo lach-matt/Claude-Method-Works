@@ -1,0 +1,27 @@
+{
+ "box": 343,
+ "lawful": 106,
+ "all_lawful_rows": {
+  "unanimous": 69,
+  "unanimous_violating": 69,
+  "gate_true": 0,
+  "gate_true_violating": 0,
+  "refusals": {
+   "lattice": 69
+  }
+ },
+ "small_rows": {
+  "rows": 14,
+  "unanimous": 5,
+  "gate_true": [],
+  "gate_true_violating": 0,
+  "refusals": {
+   "lattice": 5
+  }
+ },
+ "held_out": {
+  "('UNDECIDED', None)": 65,
+  "('CONDITIONAL', True)": 41
+ },
+ "exchange_asymmetry": 0
+}

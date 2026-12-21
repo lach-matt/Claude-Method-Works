@@ -1,0 +1,19 @@
+{
+ "hull_gate": {
+  "trials": 300,
+  "agreement": {
+   "(False, False)": 289,
+   "(True, True)": 11
+  },
+  "disagreements": []
+ },
+ "geometry_operator": {
+  "trials": 150,
+  "differences": 0,
+  "example": null,
+  "hull_cells_outside_the_observed_values": 250
+ },
+ "linear_law_interpolation": {
+  "('CONDITIONAL', False, ('a', 'b'))": 9
+ }
+}

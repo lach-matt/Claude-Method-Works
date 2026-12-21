@@ -1,0 +1,39 @@
+{
+ "box": 224,
+ "allowed": 60,
+ "forbidden": 164,
+ "shell_counts": {
+  "1": 2,
+  "2": 8,
+  "3": 18,
+  "4": 32
+ },
+ "A_true_forbidden": 0,
+ "A_true_forbidden_examples": [],
+ "A_admits_by_language_forbidden": {
+  "algebra": 40,
+  "geometry": 0,
+  "information": 0,
+  "order": 40,
+  "statistics": 0
+ },
+ "A_evaluate_forbidden": {
+  "('UNDECIDED', None, None)": 164
+ },
+ "A_seconds": 20.0,
+ "B_lawful_holdout": {
+  "('UNDECIDED', None, None)": 19,
+  "('CONDITIONAL', True, 'DEMANDED_BY_EXACT_ROWS')": 41
+ },
+ "B_false_on_lawful": [],
+ "B_false_count": 0,
+ "B2_lawful_holdout_box": {
+  "('UNDECIDED', None, None)": 19,
+  "('CONDITIONAL', True, 'DEMANDED_BY_EXACT_ROWS')": 41
+ },
+ "D_rows": 28,
+ "D_true_n4_lawful": 0,
+ "D_true_n4_forbidden": 0,
+ "D_true_other": 0,
+ "D_true_other_forbidden": 0
+}

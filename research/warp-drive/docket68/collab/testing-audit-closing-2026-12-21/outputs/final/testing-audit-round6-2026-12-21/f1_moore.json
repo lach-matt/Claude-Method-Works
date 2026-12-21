@@ -1,0 +1,26 @@
+{
+ "3_coords_4_values": {
+  "trials": 150,
+  "broken": {},
+  "examples": {},
+  "idempotence_sample": {
+   "algebra idempotent=True": 50,
+   "geometry idempotent=True": 50,
+   "information idempotent=True": 50,
+   "order idempotent=True": 50,
+   "statistics idempotent=True": 50
+  }
+ },
+ "4_coords_3_values": {
+  "trials": 100,
+  "broken": {},
+  "examples": {},
+  "idempotence_sample": {
+   "algebra idempotent=True": 34,
+   "geometry idempotent=True": 34,
+   "information idempotent=True": 34,
+   "order idempotent=True": 34,
+   "statistics idempotent=True": 34
+  }
+ }
+}

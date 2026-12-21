@@ -1,0 +1,114 @@
+{
+ "eq.nec": {
+  "assignments": 27,
+  "tally": {
+   "INCOMPLETE": 8,
+   "REFUSED": 19
+  },
+  "mismatches": 0,
+  "examples": []
+ },
+ "eq.semiclassical.einstein": {
+  "assignments": 729,
+  "tally": {
+   "INCOMPLETE": 64,
+   "REFUSED": 665
+  },
+  "mismatches": 0,
+  "examples": []
+ },
+ "primordial.psi.wave_equation": {
+  "assignments": 9,
+  "tally": {
+   "INCOMPLETE": 4,
+   "REFUSED": 5
+  },
+  "mismatches": 0,
+  "examples": []
+ },
+ "primordial.psi.conformal_metric": {
+  "assignments": 27,
+  "tally": {
+   "INCOMPLETE": 8,
+   "REFUSED": 19
+  },
+  "mismatches": 0,
+  "examples": []
+ },
+ "primordial.psi.pixel_operator.local_biharmonic": {
+  "assignments": 729,
+  "tally": {
+   "INCOMPLETE": 64,
+   "REFUSED": 665
+  },
+  "mismatches": 0,
+  "examples": []
+ },
+ "semiclassical_assumptions": [
+  "Specified quantum state",
+  "Renormalization prescription and gravitational counterterms",
+  "Semiclassical self-consistency",
+  "Hadamard state, so that the renormalized expectation value is finite and locally covariant",
+  "Covariantly conserved renormalized stress tensor, as the contracted Bianchi identity requires (Wald's conservation axiom)"
+ ],
+ "mentions Hadamard": 4,
+ "mentions conservation": 4,
+ "mentions conserved": 4,
+ "mentions Bianchi": 2,
+ "mentions Wald": 2,
+ "mentions divergence": 0,
+ "mentions nabla": 0,
+ "mentions renormaliz": 13,
+ "mentions counterterm": 10,
+ "mentions self-consisten": 4,
+ "mentions 8\\\\pi G": 0,
+ "mentions Lambda": 0,
+ "mentions cosmological": 0,
+ "primordial.psi.wave_equation related_tasks": 5,
+ "primordial.psi.wave_equation registry": "GRAPH_ONLY",
+ "primordial.psi.wave_equation decision": [
+  "INCOMPLETE",
+  null,
+  "No verified evaluation binding"
+ ],
+ "primordial.psi.conformal_metric related_tasks": 4,
+ "primordial.psi.conformal_metric registry": "GRAPH_ONLY",
+ "primordial.psi.conformal_metric decision": [
+  "INCOMPLETE",
+  null,
+  "No verified evaluation binding"
+ ],
+ "primordial.psi.pixel_operator.local_biharmonic related_tasks": 5,
+ "primordial.psi.pixel_operator.local_biharmonic registry": "GRAPH_ONLY",
+ "primordial.psi.pixel_operator.local_biharmonic decision": [
+  "INCOMPLETE",
+  null,
+  "No verified evaluation binding"
+ ],
+ "probes": {
+  "eq.semiclassical.einstein {'state_specified': 1}": [
+   "input_refused",
+   "incorrect type for state_specified"
+  ],
+  "eq.semiclassical.einstein {'state_specified': 'true'}": [
+   "input_refused",
+   "incorrect type for state_specified"
+  ],
+  "eq.semiclassical.einstein {'hadamard_state': True}": [
+   "INCOMPLETE",
+   null
+  ],
+  "primordial.psi.wave_equation {'dimensions': 4.0}": [
+   "input_refused",
+   "incorrect type for dimensions"
+  ],
+  "primordial.psi.pixel_operator.local_biharmonic {'signature': '- + + +'}": [
+   "REFUSED",
+   null
+  ],
+  "primordial.psi.pixel_operator.local_biharmonic {'positive_dimensionless_gamma': None}": [
+   "input_refused",
+   "incorrect type for positive_dimensionless_gamma"
+  ]
+ }
+}

@@ -1,0 +1,177 @@
+{
+ "decays": 30,
+ "distinct_rows": 8,
+ "box": 45,
+ "lawful": 9,
+ "unobserved_lawful": [
+  [
+   -2,
+   -1,
+   -1
+  ]
+ ],
+ "true_total": 5,
+ "true_violating": [
+  [
+   -1,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   1
+  ],
+  [
+   0,
+   1,
+   0
+  ],
+  [
+   0,
+   1,
+   1
+  ],
+  [
+   1,
+   1,
+   1
+  ]
+ ],
+ "true_lawful": [],
+ "admits_violating_by_language": {
+  "algebra": 10,
+  "geometry": 8,
+  "information": 5,
+  "order": 10,
+  "statistics": 8
+ },
+ "evaluate_box": {
+  "('lawful', 'UNDECIDED', None)": 1,
+  "('violating', 'UNDECIDED', None)": 36
+ },
+ "law_population_holdout": {
+  "('UNDECIDED', None, None)": 6,
+  "('CONDITIONAL', False, 'SATURATED_EXCLUSION')": 3
+ },
+ "law_population_false": [
+  [
+   0,
+   -1,
+   1
+  ],
+  [
+   0,
+   1,
+   -1
+  ],
+  [
+   2,
+   1,
+   1
+  ]
+ ],
+ "true_set_changes_under_reversed_orders": 8,
+ "true_set_not_closed_under_C": [
+  [
+   -1,
+   -1,
+   -1
+  ],
+  [
+   -1,
+   0,
+   0
+  ],
+  [
+   0,
+   -1,
+   -1
+  ],
+  [
+   0,
+   -1,
+   0
+  ],
+  [
+   0,
+   0,
+   -1
+  ],
+  [
+   0,
+   0,
+   1
+  ],
+  [
+   0,
+   1,
+   0
+  ],
+  [
+   0,
+   1,
+   1
+  ],
+  [
+   1,
+   0,
+   0
+  ],
+  [
+   1,
+   1,
+   1
+  ]
+ ],
+ "four_body": {
+  "box": 81,
+  "lawful": 19,
+  "true_violating_from_all_lawful": 26,
+  "admits_violating_by_language": {
+   "algebra": 62,
+   "geometry": 62,
+   "information": 26,
+   "order": 62,
+   "statistics": 62
+  },
+  "examples": [
+   [
+    -1,
+    0,
+    0,
+    0
+   ],
+   [
+    -1,
+    1,
+    0,
+    1
+   ],
+   [
+    -1,
+    1,
+    1,
+    0
+   ],
+   [
+    -1,
+    1,
+    1,
+    1
+   ],
+   [
+    0,
+    -1,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    -1,
+    0
+   ]
+  ]
+ }
+}

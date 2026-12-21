@@ -1,0 +1,16 @@
+{
+ "box": 784,
+ "e1_transitions": 54,
+ "state_pairs": 256,
+ "unanimous": 0,
+ "unanimous_violating": 0,
+ "gate_true": 0,
+ "gate_true_violating": 0,
+ "gate_refusals_by_check": {},
+ "laporte_violations_refused_by": {},
+ "held_out_sample": {
+  "('UNDECIDED', None)": 9
+ },
+ "held_out_sample_size": 9,
+ "mirror_pairs_in_sample_differ": 0
+}

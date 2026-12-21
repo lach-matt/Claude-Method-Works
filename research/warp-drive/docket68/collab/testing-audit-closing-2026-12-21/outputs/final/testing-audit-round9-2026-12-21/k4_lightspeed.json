@@ -1,0 +1,30 @@
+{
+ "m/s": [
+  "CONDITIONAL",
+  "BELOW",
+  [],
+  "CLAIM-QUANTITY-MATCHED; SOURCE-TEXT-NOT-RECHECKED"
+ ],
+ "m s^-1": [
+  "CONDITIONAL",
+  "BELOW",
+  [],
+  "CLAIM-QUANTITY-MATCHED; SOURCE-TEXT-NOT-RECHECKED"
+ ],
+ "s^-1 m": [
+  "CONDITIONAL",
+  "BELOW",
+  [],
+  "CLAIM-QUANTITY-MATCHED; SOURCE-TEXT-NOT-RECHECKED"
+ ],
+ "m/s^1": [
+  "CONDITIONAL",
+  "BELOW",
+  [],
+  "CLAIM-QUANTITY-MATCHED; SOURCE-TEXT-NOT-RECHECKED"
+ ],
+ "k = 2": [
+  "input_refused",
+  "the claim record does not state this measurement: it differs in ['coverage_factor']"
+ ]
+}

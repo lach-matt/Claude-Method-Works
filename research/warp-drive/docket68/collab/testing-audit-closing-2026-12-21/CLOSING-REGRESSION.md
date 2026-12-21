@@ -81,3 +81,25 @@ repair that a later round made. No principle that held when its round was audite
 
 C-1 is a repair to make, so under item 601 the loop does not end here. It is repaired on its own branch. A round 10
 audit on five principles not used before then tests that head.
+
+## Final re-run, after round 11
+
+C-1 was repaired in #47, round 10 found R10-1, repaired in #48, and round 11 found nothing. Every script of
+rounds 1 to 11 was then run once more on the final tree.
+
+**Tree:** `d38e04c`, whose tree `972988b` is the tree of `main` at `24520d1` once #48 merged.
+
+**Reproduction:**
+- Rounds 1 to 9 are compared with this record's first re-run (`outputs/rerun/`). Rounds 10 and 11 are compared
+  with their own saved outputs.
+- The outputs are in `outputs/final/`, and `scripts/final_diff.py` makes the comparison.
+
+**Result.** 73 scripts ran, with no errors.
+- **Unchanged.** 65 outputs reproduce exactly.
+- **Changed.** The other 8 differ in 26 refusal messages, and in nothing else:
+  - 24 are the closing repair's messages, which name the missing field, the refused unit or the differing claim
+    field. For example, round 2's Bell fixture now reads `measurement is missing ['quantity']`.
+  - 2 are round 10's advice for a long float, in `x2_robust` and `m1_lande`.
+- **No decision changed.**
+
+No defect was found, so the loop of item 601 ends here.
