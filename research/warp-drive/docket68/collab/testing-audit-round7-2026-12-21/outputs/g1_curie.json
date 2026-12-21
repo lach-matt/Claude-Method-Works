@@ -1,0 +1,32 @@
+{
+ "angular_momentum": {
+  "cells": 125,
+  "rows": 21,
+  "decisions": {
+   "('CONDITIONAL', True, 'EXTENSIVITY')": 21,
+   "('UNDECIDED', None, None)": 103,
+   "('CONDITIONAL', True, 'DEMANDED_BY_EXACT_ROWS')": 1
+  },
+  "permutation (0, 2, 1)": 0,
+  "permutation (1, 0, 2)": 0,
+  "permutation (1, 2, 0)": 0,
+  "permutation (2, 0, 1)": 0,
+  "permutation (2, 1, 0)": 0,
+  "relabel 3v+7": 0
+ },
+ "triangle": {
+  "cells": 125,
+  "rows": 33,
+  "decisions": {
+   "('CONDITIONAL', True, 'EXTENSIVITY')": 33,
+   "('UNDECIDED', None, None)": 76,
+   "('CONDITIONAL', True, 'DEMANDED_BY_EXACT_ROWS')": 16
+  },
+  "permutation (0, 2, 1)": 0,
+  "permutation (1, 0, 2)": 0,
+  "permutation (1, 2, 0)": 0,
+  "permutation (2, 0, 1)": 0,
+  "permutation (2, 1, 0)": 0,
+  "relabel 3v+7": 0
+ }
+}

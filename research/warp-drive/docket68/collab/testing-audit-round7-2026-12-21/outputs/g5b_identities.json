@@ -1,0 +1,33 @@
+{
+ "identities_held": {
+  "W = J/s": false,
+  "W = V A": false,
+  "C = A s": false,
+  "V = W/A": false,
+  "ohm = V/A": false,
+  "S = A/V": false,
+  "F = C/V": false,
+  "Wb = V s": false,
+  "T = Wb/m^2": false,
+  "H = Wb/A": false,
+  "Pa = N/m^2": true,
+  "lx = lm/m^2": false,
+  "kat = mol/s": false,
+  "W ohm = V^2": false,
+  "W ohm/K^2 = V^2/K^2": false,
+  "J = W s": false,
+  "J = C V": false
+ },
+ "kinds_kept_apart": {
+  "J | N m": true,
+  "Hz | s^-1": true,
+  "Bq | s^-1": true,
+  "rad/s | Hz": true,
+  "Gy | Sv": true,
+  "J | kg m^2/s^2": true,
+  "degC | K": true,
+  "rad | 1": true
+ },
+ "held": 1,
+ "of": 17
+}
