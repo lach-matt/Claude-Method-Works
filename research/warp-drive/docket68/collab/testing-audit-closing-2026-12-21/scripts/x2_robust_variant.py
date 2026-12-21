@@ -13,15 +13,18 @@ cand, passed, failed = gate_true(coords, order, rows)
 out["lambda"].update({"unanimous": len(cand), "gate_true": len(passed), "seconds": round(time.time() - t, 1)})
 held = rows[len(rows) // 2]
 t = time.time()
-r = B.evaluate(spec(coords, order, list(itertools.product(*order.values()))[:0] + rows, [x for x in rows if x != held]), list(held))
+r = B.evaluate(spec(coords, order, list(itertools.product(*order.values()))[:0] + rows,
+                    [x for x in rows if x != held]), list(held))
 out["lambda"]["held_out"] = (r["decision"], r["binary"], r.get("invariants") and
-                             {k: (v if isinstance(v, str) else v.get("holds")) for k, v in r["invariants"].items() if k != "encoding"},
+                             {k: (v if isinstance(v, str) else v.get("holds"))
+                              for k, v in r["invariants"].items() if k != "encoding"},
                              round(time.time() - t, 1))
 # Categorical coordinates are ranked; a rank relation is not a law of the values.
 order = {"block": ["s", "p", "d", "f"], "n": [1, 2, 3, 4]}
 rows = [("s", 1), ("s", 2), ("p", 2), ("s", 3), ("p", 3), ("d", 3), ("s", 4), ("p", 4), ("d", 4)]
 cand, passed, failed = gate_true(("block", "n"), order, rows, {"statistics_order": 1})
-out["categorical"] = {"unanimous": sorted(cand), "gate_true": sorted(passed), "refused": {str(k): v for k, v in failed.items()}}
+out["categorical"] = {"unanimous": sorted(cand), "gate_true": sorted(passed),
+                      "refused": {str(k): v for k, v in failed.items()}}
 # Large integers and long decimals in the gate.
 order = {"x": [0, 10 ** 30, 2 * 10 ** 30], "y": [0, 1, 2]}
 rows = [(0, 0), (2 * 10 ** 30, 0), (0, 2), (2 * 10 ** 30, 2), (10 ** 30, 0), (0, 1)]
