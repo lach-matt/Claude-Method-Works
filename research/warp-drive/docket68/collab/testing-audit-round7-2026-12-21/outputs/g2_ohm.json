@@ -1,0 +1,9 @@
+{
+ "box": 120,
+ "lawful": 12,
+ "decisions": {
+  "('CONDITIONAL', True)": 24,
+  "('UNDECIDED', None)": 336
+ },
+ "broken": {}
+}

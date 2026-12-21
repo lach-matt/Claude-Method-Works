@@ -1,0 +1,73 @@
+{
+ "L in W ohm/K^2 vs L in W ohm/K^2": [
+  "UNDECIDED",
+  null,
+  [],
+  {
+   "value": "W ohm/K^2",
+   "threshold": "W ohm/K^2"
+  }
+ ],
+ "L in W ohm K^-2 vs L in W ohm/K^2": [
+  "UNDECIDED",
+  null,
+  [],
+  {
+   "value": "W ohm/K^2",
+   "threshold": "W ohm/K^2"
+  }
+ ],
+ "L in V^2/K^2 vs L in W ohm/K^2": [
+  "REFUSED",
+  null,
+  [
+   "unit"
+  ],
+  {
+   "value": "V^2/K^2",
+   "threshold": "W ohm/K^2"
+  }
+ ],
+ "L in V^2 K^-2 vs L in W ohm/K^2": [
+  "REFUSED",
+  null,
+  [
+   "unit"
+  ],
+  {
+   "value": "V^2/K^2",
+   "threshold": "W ohm/K^2"
+  }
+ ],
+ "L in W/(S K^2) vs L in W ohm/K^2": [
+  "REFUSED",
+  null,
+  [
+   "unit"
+  ],
+  {
+   "value": "W/(S K^2)",
+   "threshold": "W ohm/K^2"
+  }
+ ],
+ "L in J ohm/(s K^2) vs L in W ohm/K^2": [
+  "REFUSED",
+  null,
+  [
+   "unit"
+  ],
+  {
+   "value": "J ohm/(s K^2)",
+   "threshold": "W ohm/K^2"
+  }
+ ],
+ "copper vs L, same spelling": [
+  "CONDITIONAL",
+  "BELOW",
+  [],
+  {
+   "value": "W ohm/K^2",
+   "threshold": "W ohm/K^2"
+  }
+ ]
+}

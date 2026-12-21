@@ -1,0 +1,38 @@
+{
+ "box": 49,
+ "rows": 7,
+ "gate": {
+  "unanimous": 0,
+  "unanimous_violating": 0,
+  "gate_true": 0,
+  "gate_true_violating": 0,
+  "refusals": {}
+ },
+ "held_out_first_row": [
+  "UNDECIDED",
+  null,
+  null
+ ],
+ "gate_on_(2.898, 2000)": {
+  "holds": false,
+  "encoding": {
+   "lam": "decimal",
+   "T": "value"
+  },
+  "polynomial": {
+   "degree": 2,
+   "mode": "auto",
+   "monomials": 6,
+   "holds": false,
+   "coefficients": {
+    "1": -2898,
+    "lam*T": 1
+   },
+   "statement": "1*lam*T = 2898"
+  },
+  "affine": {
+   "holds": true,
+   "dimension": 2
+  }
+ }
+}
