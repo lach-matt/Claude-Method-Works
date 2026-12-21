@@ -1,0 +1,53 @@
+{
+ "lawful": 21,
+ "rows": 16,
+ "box": 189,
+ "unanimous": 9,
+ "gate_true": 3,
+ "gate_true_violating": [
+  [
+   64,
+   4,
+   8
+  ],
+  [
+   128,
+   2,
+   64
+  ],
+  [
+   128,
+   5,
+   8
+  ]
+ ],
+ "held_out_recalled": 0,
+ "held_out": 5,
+ "refusals": {
+  "hull": 6
+ },
+ "held_out_census": {
+  "('UNDECIDED', None)": 5
+ },
+ "example": [
+  [
+   64,
+   4,
+   8
+  ],
+  false,
+  "CONDITIONAL",
+  true,
+  "Every language demands the candidate from the exact rows, and it satisfies every polynomial invariant of those rows up to the stated degree, every congruence and every linear inequality. A law outside that class can still exclude it, and this says nothing about whether the candidate exists."
+ ],
+ "log_coordinates": {
+  "unanimous": 9,
+  "gate_true": 0,
+  "gate_true_violating": [],
+  "held_out_recalled": 0,
+  "held_out": 5,
+  "refusals": {
+   "affine": 9
+  }
+ }
+}

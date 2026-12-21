@@ -1,0 +1,23 @@
+{
+ "lawful": 55,
+ "rows": 42,
+ "box": 1000,
+ "unanimous": 25,
+ "gate_true": 0,
+ "gate_true_violating": [],
+ "held_out_recalled": 0,
+ "held_out": 13,
+ "refusals": {
+  "affine": 25
+ },
+ "example": [
+  [
+   15,
+   60,
+   105
+  ],
+  "UNDECIDED",
+  null,
+  null
+ ]
+}

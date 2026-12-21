@@ -1,0 +1,30 @@
+{
+ "lawful": 9,
+ "rows": 8,
+ "box": 45,
+ "decimal_round_trip": true,
+ "unanimous": 2,
+ "gate_true": 0,
+ "gate_true_violating": [],
+ "held_out_recalled": 0,
+ "refusals": {
+  "lattice": 1,
+  "hull": 1
+ },
+ "volume_L_vs_m3": [
+  "input_refused",
+  "unit 'L' is not a product of SI symbols with integer exponents, such as m/s or kg m^2 s^-2; prefixes are not read"
+ ],
+ "300 K vs 26.85 degC": [
+  "REFUSED",
+  null,
+  [
+   "unit"
+  ]
+ ],
+ "300 K vs 300 K": [
+  "EXACT",
+  "EQUAL",
+  []
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "lawful": 27,
+ "rows": 21,
+ "box": 351,
+ "unanimous": 12,
+ "unanimous_violating": 11,
+ "degree_automatic": {
+  "degree_used": 2,
+  "gate_true": 1,
+  "gate_true_violating": [],
+  "held_out_recalled": 1,
+  "gate_alone_passing": 3,
+  "gate_alone_off_law": 0
+ },
+ "degree_3": {
+  "degree_used": 3,
+  "gate_true": 0,
+  "gate_true_violating": [],
+  "held_out_recalled": 0,
+  "gate_alone_passing": 0,
+  "gate_alone_off_law": 0
+ }
+}
