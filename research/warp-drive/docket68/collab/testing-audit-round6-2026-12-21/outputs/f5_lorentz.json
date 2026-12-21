@@ -1,0 +1,32 @@
+{
+ "box": 605,
+ "rows": 37,
+ "gate": {
+  "unanimous": 8,
+  "unanimous_violating": 8,
+  "gate_true": 0,
+  "gate_true_violating": 0,
+  "refusals": {
+   "polynomial": 8
+  }
+ },
+ "fixed": {
+  "held_out": {
+   "('UNDECIDED', None)": 37
+  },
+  "false_on_lawful": []
+ },
+ "orientation_free_t_x": {
+  "held_out": {
+   "('UNDECIDED', None)": 37
+  },
+  "false_on_lawful": []
+ },
+ "quarter_rows": {
+  "rows": 10,
+  "unanimous": 0,
+  "gate_true": 0,
+  "gate_true_violating": [],
+  "refusals": {}
+ }
+}
