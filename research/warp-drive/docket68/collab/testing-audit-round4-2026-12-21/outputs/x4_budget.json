@@ -1,0 +1,19 @@
+{
+ "box": 5625,
+ "lawful": 297,
+ "50000000": [
+  "ValueError",
+  "algebra closure estimated coordinate work exceeds 50000000; completed estimate 527472, next round 52516332; raise --closure-pair-budget",
+  0.2
+ ],
+ "100000000": [
+  "ValueError",
+  "algebra closure estimated coordinate work exceeds 100000000; completed estimate 53043804, next round 189810000; raise --closure-pair-budget",
+  4.6
+ ],
+ "400000000": [
+  "ValueError",
+  "geometry operator estimated work is 475621680; operator_work_budget is 250000000; raise --operator-work-budget",
+  80.4
+ ]
+}

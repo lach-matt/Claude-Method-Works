@@ -74,3 +74,65 @@ saved outputs are in [`outputs/`](outputs/).
   exclude the candidate, or that existence is not assessed. That is stated only in the top-level
   `existence: NOT-ASSESSED` field and in the round 2 log. A reader of the meaning alone would take these 46 as
   demanded cells. They are cells no integer vectors can produce.
+
+## What passed
+
+- **Elastic collision, equal masses.** The box has 625 cells and the law 45. All 120 unanimous candidates violate
+  the law, and the affine gate refuses all 120. Holding out each lawful collision gives 45 `UNDECIDED`, and no
+  `false`. The perfectly inelastic outcome (1, −1) → (0, 0), which conserves momentum and not energy, is
+  `UNDECIDED`. (`d1_collision`)
+- **Elastic collision, masses as coordinates.** With velocities from −1 to 1, the box has 729 cells and the law 99
+  rows. All 216 unanimous candidates violate a conservation law. 180 are refused by the affine gate and 36 by the
+  polynomial gate at the automatic degree of 3, which is the degree of the energy law. That includes the 4 that
+  conserve momentum only. (`d1_collision`)
+- **The triangle inequality, population the whole box.** Asked against all 175 lawful rows, the 168 unlawful
+  triples give 168 `UNDECIDED`. Holding out each lawful triple gives 110 `true`, all lawful, and 65 `UNDECIDED`.
+  From the 45 rows of perimeter 8 or less, the 190 larger cells give 0 `true`. From the 111 strict triangles, the
+  64 degenerate ones give 0 `false`. No answer is wrong. (`d2_triangle`)
+- **The triangle inequality, population the lawful set.** From the 45 small rows, the 130 other lawful triples
+  give 127 `UNDECIDED` and 3 `false`: (0, 6, 6), (6, 0, 6) and (6, 6, 0), the degenerate corners of the box.
+  An independent exact hull test confirms that each has a 2-D shadow outside the hull of the other lawful cells.
+  Geometry, which admits a cell only when every shadow lies in that hull, therefore cannot admit them. (`d2b_false`)
+- **Cauchy–Schwarz.** No violator of the inequality is certified. 42 violators asked directly give 42
+  `UNDECIDED`, and the 46 cells the gate passes all satisfy it. The convex hull is sound here because the law's
+  region is a convex cone. Holding out each realisable triple gives 45 `true`, all realisable, and 45
+  `UNDECIDED`, with no `false`. (`d3_cauchy`)
+- **Carnot's theorem.** (`d5_carnot`)
+  - An engine claiming 0.42 ± 0.01 against the bound 2/5 is `CONDITIONAL ABOVE`. 0.35 ± 0.01 is `BELOW`, and the
+    reversible engine is `EXACT EQUAL`.
+  - An interval touching the bound is `UNDECIDED`, and so is one overlapping it.
+  - The bound 1/3, enclosed as 0.3333333 ± 10⁻⁷, is `UNDECIDED` against 0.3333334. Degrees Celsius are refused, not
+    converted.
+  - A temperature scale declared on one side only, or differently on the two, is refused under the round 3 rule.
+  - Exponents of ±999 stay exact.
+- **Units already refused.** `rad/s`, `Bq`, `J s`, `degC` and every prefixed unit are input errors, never
+  converted. (`d4_planck`, `d5_carnot`)
+
+## Not a defect
+
+- **The three `false` answers on lawful triangles.** A `false` says that no admissible rows other than the
+  candidate can demand it, and its meaning adds that it "says nothing about whether the candidate exists". The
+  degenerate corners are extreme points of the declared population, so nothing else demands them. That is what
+  `false` asserts. (`d2b_false`)
+- **No `false` with the whole box as population.** The saturation of the whole box admits every cell, so a
+  `false` cannot arise. That is the rule from round 1: a missing row cannot establish `false` without a narrower
+  declared population.
+- **Recall.** No held-out collision outcome is predicted. These `UNDECIDED` answers withhold, and none of them is
+  wrong.
+- **A truncated 1/3 given as an exact literal.** 0.3333333 with no error is `EXACT BELOW` 0.3333334. A literal is
+  exact by definition, so the input is the caller's error. The bounded form is the remedy, and it is `UNDECIDED`.
+
+## Summary
+
+- **Answers checked:** 905 decisions through the evaluator, 382 unanimous candidates through the gate, and 23
+  quantity comparisons.
+- **Binary answers:**
+  - No `true` breaks the principle under test.
+  - 46 `true` answers break Lagrange's identity, a law outside the checked class (R4-3).
+  - No `false` contradicts its stated meaning.
+- **Quantity answers:** 3 comparisons are decided where the SI forbids the identity they rest on (R4-1).
+- **Findings:**
+  - R4-1, medium: the unit aliases decide comparisons the SI forbids, with a 2π error and torque equal to energy.
+  - R4-2, low: a budget refusal names an engine flag the binding does not have.
+  - R4-3, low: a `true` does not say that a law outside its class can still exclude the candidate.
+- **Repairs:** none yet. They follow in the collaboration repo under item 601.

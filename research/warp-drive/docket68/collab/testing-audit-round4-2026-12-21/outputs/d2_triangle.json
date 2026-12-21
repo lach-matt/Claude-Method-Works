@@ -1,0 +1,45 @@
+{
+ "box": 343,
+ "lawful": 175,
+ "strict": 111,
+ "degenerate": 64,
+ "all_lawful_rows": {
+  "unanimous": 0,
+  "gate_true": 0
+ },
+ "unlawful_vs_all_rows": {
+  "decisions": {
+   "lawful=False UNDECIDED None": 168
+  },
+  "wrong_count": 0,
+  "wrong": [],
+  "asked": 168
+ },
+ "lawful_held_out": {
+  "decisions": {
+   "lawful=True CONDITIONAL True": 110,
+   "lawful=True UNDECIDED None": 65
+  },
+  "wrong_count": 0,
+  "wrong": [],
+  "asked": 175
+ },
+ "from_perimeter_8": {
+  "decisions": {
+   "lawful=False UNDECIDED None": 60,
+   "lawful=True UNDECIDED None": 130
+  },
+  "wrong_count": 0,
+  "wrong": [],
+  "asked": 190,
+  "rows": 45
+ },
+ "degenerate_from_strict_rows": {
+  "decisions": {
+   "lawful=True UNDECIDED None": 64
+  },
+  "wrong_count": 0,
+  "wrong": [],
+  "asked": 64
+ }
+}
