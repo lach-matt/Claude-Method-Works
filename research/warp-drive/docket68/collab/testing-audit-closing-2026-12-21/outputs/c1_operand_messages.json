@@ -1,0 +1,92 @@
+{
+ "control: valid measurement": [
+  "answered",
+  "CONDITIONAL",
+  "BELOW"
+ ],
+ "measurement without quantity": [
+  "input_refused",
+  "unexpected operand fields or unit"
+ ],
+ "measurement without error_kind": [
+  "input_refused",
+  "unexpected operand fields or unit"
+ ],
+ "measurement without claim": [
+  "input_refused",
+  "unexpected operand fields or unit"
+ ],
+ "measurement without conventions": [
+  "input_refused",
+  "unexpected operand fields or unit"
+ ],
+ "standard error without coverage_factor": [
+  "input_refused",
+  "unexpected operand fields or unit"
+ ],
+ "bound error with a coverage_factor": [
+  "input_refused",
+  "unexpected operand fields or unit"
+ ],
+ "measurement with an extra field": [
+  "input_refused",
+  "unexpected operand fields or unit"
+ ],
+ "literal with an extra field": [
+  "input_refused",
+  "unexpected operand fields or unit"
+ ],
+ "literal with error_kind": [
+  "input_refused",
+  "unexpected operand fields or unit"
+ ],
+ "unit not a string": [
+  "input_refused",
+  "unexpected operand fields or unit"
+ ],
+ "unknown unit": [
+  "input_refused",
+  "unexpected operand fields or unit"
+ ],
+ "malformed unit": [
+  "input_refused",
+  "unexpected operand fields or unit"
+ ],
+ "unit with a bad exponent": [
+  "input_refused",
+  "unexpected operand fields or unit"
+ ],
+ "claim_match": {
+  "claim: another quantity name": [
+   "input_refused",
+   "the claim record does not state this measurement"
+  ],
+  "claim: another unit": [
+   "input_refused",
+   "the claim record does not state this measurement"
+  ],
+  "claim: another value": [
+   "input_refused",
+   "the claim record does not state this measurement"
+  ],
+  "claim: another error": [
+   "input_refused",
+   "the claim record does not state this measurement"
+  ],
+  "claim: another error kind": [
+   "input_refused",
+   "the claim record does not state this measurement"
+  ],
+  "claim: another coverage factor": [
+   "input_refused",
+   "the claim record does not state this measurement"
+  ]
+ },
+ "summary": {
+  "faults": 13,
+  "generic_message": 13,
+  "specific_message": 0,
+  "claim_mismatches": 6,
+  "distinct_claim_messages": 1
+ }
+}

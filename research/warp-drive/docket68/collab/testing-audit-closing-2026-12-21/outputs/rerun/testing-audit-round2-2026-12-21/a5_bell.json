@@ -1,0 +1,101 @@
+{
+ "tsirelson_50_digits": "2.8284271247461900976033774484193961571393437507538",
+ "S=2 vs classical bound 2 (literals, no conventions)": [
+  "EXACT",
+  "EQUAL",
+  [],
+  {
+   "kind": "exact"
+  }
+ ],
+ "Tsirelson exact 10-digit literal vs 2.8284271247": [
+  "EXACT",
+  "EQUAL",
+  [],
+  {
+   "kind": "exact"
+  }
+ ],
+ "Tsirelson bounded 1e-10 vs 2.8284271247": [
+  "UNDECIDED",
+  null,
+  [],
+  {
+   "kind": "bound"
+  }
+ ],
+ "Tsirelson bounded vs 2.83": [
+  "CONDITIONAL",
+  "BELOW",
+  [],
+  {
+   "kind": "bound"
+  }
+ ],
+ "Aspect S, k=1, vs Tsirelson (bounded)": [
+  "input_refused",
+  "unexpected operand fields or unit"
+ ],
+ "Aspect S, k=1, vs classical 2": [
+  "input_refused",
+  "unexpected operand fields or unit"
+ ],
+ "Aspect S, k=3, vs Tsirelson (bounded)": [
+  "input_refused",
+  "unexpected operand fields or unit"
+ ],
+ "Aspect S, k=3, vs classical 2": [
+  "input_refused",
+  "unexpected operand fields or unit"
+ ],
+ "Aspect S, k=8, vs Tsirelson (bounded)": [
+  "input_refused",
+  "unexpected operand fields or unit"
+ ],
+ "Aspect S, k=8, vs classical 2": [
+  "input_refused",
+  "unexpected operand fields or unit"
+ ],
+ "Aspect S, k=9, vs Tsirelson (bounded)": [
+  "input_refused",
+  "unexpected operand fields or unit"
+ ],
+ "Aspect S, k=9, vs classical 2": [
+  "input_refused",
+  "unexpected operand fields or unit"
+ ],
+ "Aspect S, k=10, vs Tsirelson (bounded)": [
+  "input_refused",
+  "unexpected operand fields or unit"
+ ],
+ "Aspect S, k=10, vs classical 2": [
+  "input_refused",
+  "unexpected operand fields or unit"
+ ],
+ "Aspect S vs classical 2 without conventions on the bound": [
+  "input_refused",
+  "unexpected operand fields or unit"
+ ],
+ "claim used for the Aspect value": "Section 2 chooses a divergence-free shift so the timelike Eulerian volume expansion vanishes.",
+ "claims available": [
+  "claim.local-solutions",
+  "claim.shift",
+  "claim.block-evolution",
+  "claim.riccati"
+ ],
+ "any claim accepts any dimensionless value": [
+  "input_refused",
+  "input_refused",
+  "input_refused",
+  "input_refused"
+ ],
+ "negative S, |S| semantics": [
+  "input_refused",
+  "unexpected operand fields or unit"
+ ],
+ "exponent forms": [
+  "EQUAL",
+  "EQUAL",
+  "EQUAL"
+ ]
+}

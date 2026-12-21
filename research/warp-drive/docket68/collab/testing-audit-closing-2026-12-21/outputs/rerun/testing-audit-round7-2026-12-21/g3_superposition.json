@@ -1,0 +1,21 @@
+{
+ "box": 625,
+ "lawful": 15,
+ "rows": 6,
+ "gate": {
+  "unanimous": 1,
+  "unanimous_violating": 1,
+  "gate_true": 0,
+  "gate_true_violating": 0,
+  "refusals": {
+   "affine": 1
+  }
+ },
+ "superpositions": {
+  "asked": 9,
+  "all_lawful": true,
+  "decisions": {
+   "('UNDECIDED', None)": 9
+  }
+ }
+}

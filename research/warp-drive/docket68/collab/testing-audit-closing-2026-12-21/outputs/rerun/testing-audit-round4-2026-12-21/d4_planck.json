@@ -1,0 +1,138 @@
+{
+ "units": [
+  "1",
+  "rad",
+  "sr",
+  "Hz",
+  "N",
+  "Pa",
+  "J",
+  "W",
+  "C",
+  "V",
+  "F",
+  "ohm",
+  "S",
+  "Wb",
+  "T",
+  "H",
+  "degC",
+  "lm",
+  "lx",
+  "Bq",
+  "Gy",
+  "Sv",
+  "kat",
+  "kg",
+  "m",
+  "A",
+  "s",
+  "K",
+  "mol",
+  "cd"
+ ],
+ "aliases": {
+  "J/m^3": "Pa",
+  "N/m^2": "Pa",
+  "kg/(m s^2)": "Pa"
+ },
+ "omega_in_s^-1_vs_f_in_Hz": [
+  "REFUSED",
+  null,
+  [
+   "unit"
+  ],
+  {
+   "value": "s^-1",
+   "threshold": "Hz"
+  }
+ ],
+ "omega_in_1/s_vs_f_in_Hz": [
+  "REFUSED",
+  null,
+  [
+   "unit"
+  ],
+  {
+   "value": "s^-1",
+   "threshold": "Hz"
+  }
+ ],
+ "omega_in_rad/s": [
+  "REFUSED",
+  null,
+  [
+   "unit"
+  ],
+  {
+   "value": "rad/s",
+   "threshold": "Hz"
+  }
+ ],
+ "f_in_s^-1_vs_f_in_Hz": [
+  "REFUSED",
+  null,
+  [
+   "unit"
+  ],
+  {
+   "value": "s^-1",
+   "threshold": "Hz"
+  }
+ ],
+ "activity_in_Bq": [
+  "REFUSED",
+  null,
+  [
+   "unit"
+  ],
+  {
+   "value": "Bq",
+   "threshold": "Hz"
+  }
+ ],
+ "torque_N_m_vs_energy_J": [
+  "REFUSED",
+  null,
+  [
+   "unit"
+  ],
+  {
+   "value": "N m",
+   "threshold": "J"
+  }
+ ],
+ "declared_kind_angular_vs_cycle": [
+  "REFUSED",
+  null,
+  [
+   "unit",
+   "domain_convention:frequency_kind"
+  ],
+  {
+   "value": "s^-1",
+   "threshold": "Hz"
+  }
+ ],
+ "declared_kind_one_sided": [
+  "REFUSED",
+  null,
+  [
+   "unit",
+   "undeclared_domain_convention:frequency_kind"
+  ],
+  {
+   "value": "s^-1",
+   "threshold": "Hz"
+  }
+ ],
+ "planck_constant_J_s": [
+  "EXACT",
+  "EQUAL",
+  [],
+  {
+   "value": "J s",
+   "threshold": "J s"
+  }
+ ]
+}

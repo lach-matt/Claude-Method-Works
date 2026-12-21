@@ -1,0 +1,28 @@
+{
+ "population": 175,
+ "rows": 45,
+ "asked": 130,
+ "decisions": {
+  "('UNDECIDED', None, None)": 127,
+  "('CONDITIONAL', False, 'SATURATED_EXCLUSION')": 3
+ },
+ "false": [
+  [
+   0,
+   6,
+   6
+  ],
+  [
+   6,
+   0,
+   6
+  ],
+  [
+   6,
+   6,
+   0
+  ]
+ ],
+ "false_without_an_outside_shadow": [],
+ "true_unlawful": []
+}

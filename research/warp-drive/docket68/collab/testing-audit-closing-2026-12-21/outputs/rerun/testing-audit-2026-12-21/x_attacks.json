@@ -1,0 +1,126 @@
+{
+ "charge_orders": {
+  "declarations": 4320,
+  "violating_true_histogram": {
+   "1": 90,
+   "2": 380,
+   "3": 1000,
+   "4": 860,
+   "5": 1090,
+   "6": 600,
+   "7": 280,
+   "8": 20
+  },
+  "declarations_with_any_violating_true": 4320,
+  "worst": [
+   8,
+   [
+    [
+     -2,
+     -1,
+     2,
+     1,
+     0
+    ],
+    [
+     -1,
+     0,
+     1
+    ],
+    [
+     1,
+     -1,
+     0
+    ]
+   ]
+  ],
+  "lawful_unobserved_true_total": 0,
+  "seconds": 7.3
+ },
+ "redundant_sum_coordinate": {
+  "true": 5,
+  "violating_true": 5,
+  "inconsistent_sum_true": 5,
+  "examples": [
+   [
+    -1,
+    0,
+    0,
+    -1
+   ],
+   [
+    0,
+    0,
+    1,
+    0
+   ],
+   [
+    0,
+    1,
+    0,
+    0
+   ],
+   [
+    0,
+    1,
+    1,
+    0
+   ],
+   [
+    1,
+    1,
+    1,
+    1
+   ]
+  ]
+ },
+ "minimal_population_n4_lawful": {
+  "('UNDECIDED', None, None)": 32
+ },
+ "law_population_n4_lawful": {
+  "('UNDECIDED', None, None)": 30,
+  "('CONDITIONAL', False, 'SATURATED_EXCLUSION')": 2
+ },
+ "budget_cubes": {
+  "216": [
+   "UNDECIDED",
+   null,
+   0.1
+  ],
+  "512": [
+   "UNDECIDED",
+   null,
+   0.5
+  ],
+  "1000": [
+   "UNDECIDED",
+   null,
+   1.5
+  ],
+  "1728": [
+   "UNDECIDED",
+   null,
+   4.8
+  ],
+  "2744": [
+   "UNDECIDED",
+   null,
+   10.4
+  ],
+  "4096": [
+   "REFUSED",
+   null,
+   0.1
+  ],
+  "5832": [
+   "REFUSED",
+   null,
+   0.1
+  ]
+ },
+ "determinism": {
+  "same_input_identical": true,
+  "reordered_rows_same_decision": true,
+  "reordered_rows_same_digest": true
+ }
+}

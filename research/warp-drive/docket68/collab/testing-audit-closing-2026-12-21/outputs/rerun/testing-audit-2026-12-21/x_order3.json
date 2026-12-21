@@ -1,0 +1,17 @@
+{
+ "statistics_order_1": {
+  "violating_true": 26,
+  "statistics_admits_violating": 62,
+  "geometry_admits_violating": 62
+ },
+ "statistics_order_2": {
+  "violating_true": 26,
+  "statistics_admits_violating": 62,
+  "geometry_admits_violating": 62
+ },
+ "statistics_order_3": {
+  "violating_true": 8,
+  "statistics_admits_violating": 8,
+  "geometry_admits_violating": 62
+ }
+}

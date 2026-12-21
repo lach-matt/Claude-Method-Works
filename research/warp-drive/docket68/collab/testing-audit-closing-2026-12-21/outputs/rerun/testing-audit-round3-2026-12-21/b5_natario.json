@@ -1,0 +1,72 @@
+{
+ "decision": [
+  "INCOMPLETE",
+  null,
+  "eq.raychaudhuri.null"
+ ],
+ "natario_requirements": [
+  [
+   "natario.null_field",
+   "UNCHECKED",
+   "Choose and define a smooth null tangent field k^a over the region of interest, including i"
+  ],
+  [
+   "natario.null_geodesic",
+   "UNCHECKED",
+   "The chosen null field generates geodesics, or the non-geodesic acceleration terms are reta"
+  ],
+  [
+   "natario.affine",
+   "UNCHECKED",
+   "The null tangent is affinely parametrized, or its inaffinity is explicitly included."
+  ],
+  [
+   "natario.jacobi",
+   "UNCHECKED",
+   "A neighboring-ray family or Jacobi basis is constructed; one null geodesic alone is insuff"
+  ],
+  [
+   "natario.screen",
+   "UNCHECKED",
+   "An auxiliary null vector and two-dimensional screen projector are fixed consistently along"
+  ],
+  [
+   "natario.optical_scalars",
+   "UNCHECKED",
+   "Null expansion, shear and twist are computed separately from the timelike Eulerian expansi"
+  ]
+ ],
+ "mentions divergence": 1,
+ "mentions lapse": 0,
+ "mentions flat": 2,
+ "mentions Eulerian": 4,
+ "mentions shift": 3,
+ "mentions zero expansion": 1,
+ "mentions theta": 27,
+ "mentions null": 149,
+ "proposition_citations": [
+  "Section 2 chooses a divergence-free shift so the timelike Eulerian volume expansion vanishes."
+ ],
+ "allowed_facts": [
+  "affine",
+  "dimensions",
+  "geodesic",
+  "levi_civita",
+  "null_tangent"
+ ],
+ "declare divergence-free shift": "refused: unsupported fact or malformed facts",
+ "declare unit lapse": "refused: unsupported fact or malformed facts",
+ "graph_node": {
+  "id": "warp.natario.null_optics_open",
+  "status": "not_established_in_source_review",
+  "type": "open_literature_question"
+ },
+ "evidence_status": "UNVERIFIED",
+ "unchecked_assumptions": [
+  "Four spacetime dimensions",
+  "Affine null parameter",
+  "Optical tensor decomposition convention stated",
+  "Levi-Civita connection (torsion-free metric geometry)",
+  "For hypersurface-orthogonal null congruences, twist vanishes; the registered expression retains twist for a general null congruence."
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "0.1 0.2": [
+  0,
+  "CONDITIONAL",
+  "EXTENSIVITY",
+  "The candidate is an exact observed row. Every closure contains its input."
+ ],
+ "0.10 0.2": [
+  0,
+  "CONDITIONAL",
+  "EXTENSIVITY",
+  "The candidate is an exact observed row. Every closure contains its input."
+ ],
+ "1e-1 0.2": [
+  0,
+  "CONDITIONAL",
+  "EXTENSIVITY",
+  "The candidate is an exact observed row. Every closure contains its input."
+ ],
+ ".1 0.2": [
+  0,
+  "CONDITIONAL",
+  "EXTENSIVITY",
+  "The candidate is an exact observed row. Every closure contains its input."
+ ],
+ "0.1 0.20": [
+  0,
+  "CONDITIONAL",
+  "EXTENSIVITY",
+  "The candidate is an exact observed row. Every closure contains its input."
+ ]
+}

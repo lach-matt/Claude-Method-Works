@@ -1,0 +1,35 @@
+{
+ "lambda_auto_degree": [
+  2,
+  "auto"
+ ],
+ "lambda_gate_on_held_out": [
+  false,
+  {
+   "affine": true,
+   "polynomial": true,
+   "lattice": true,
+   "hull": false
+  },
+  0.31
+ ],
+ "lambda9": {
+  "coords": 9,
+  "rows": 1654,
+  "box": 27648,
+  "auto_degree": [
+   2,
+   "auto"
+  ],
+  "gate_on_held_out": [
+   true,
+   {
+    "affine": true,
+    "polynomial": true,
+    "lattice": true,
+    "hull": true
+   },
+   1.52
+  ]
+ }
+}

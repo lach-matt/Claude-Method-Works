@@ -1,0 +1,203 @@
+{
+ "accepted_units": [
+  "1",
+  "rad",
+  "sr",
+  "Hz",
+  "N",
+  "Pa",
+  "J",
+  "W",
+  "C",
+  "V",
+  "F",
+  "ohm",
+  "S",
+  "Wb",
+  "T",
+  "H",
+  "degC",
+  "lm",
+  "lx",
+  "Bq",
+  "Gy",
+  "Sv",
+  "kat",
+  "kg",
+  "m",
+  "A",
+  "s",
+  "K",
+  "mol",
+  "cd"
+ ],
+ "aliases": {
+  "J/m^3": "Pa",
+  "N/m^2": "Pa",
+  "kg/(m s^2)": "Pa"
+ },
+ "special_names": {
+  "rad": [
+   "plane angle",
+   "EXACT"
+  ],
+  "sr": [
+   "solid angle",
+   "EXACT"
+  ],
+  "Hz": [
+   "frequency",
+   "EXACT"
+  ],
+  "N": [
+   "force",
+   "EXACT"
+  ],
+  "Pa": [
+   "pressure",
+   "EXACT"
+  ],
+  "J": [
+   "energy",
+   "EXACT"
+  ],
+  "W": [
+   "power",
+   "EXACT"
+  ],
+  "C": [
+   "electric charge",
+   "EXACT"
+  ],
+  "V": [
+   "electric potential difference",
+   "EXACT"
+  ],
+  "F": [
+   "capacitance",
+   "EXACT"
+  ],
+  "ohm": [
+   "electric resistance",
+   "EXACT"
+  ],
+  "S": [
+   "electric conductance",
+   "EXACT"
+  ],
+  "Wb": [
+   "magnetic flux",
+   "EXACT"
+  ],
+  "T": [
+   "magnetic flux density",
+   "EXACT"
+  ],
+  "H": [
+   "inductance",
+   "EXACT"
+  ],
+  "degC": [
+   "Celsius temperature",
+   "EXACT"
+  ],
+  "lm": [
+   "luminous flux",
+   "EXACT"
+  ],
+  "lx": [
+   "illuminance",
+   "EXACT"
+  ],
+  "Bq": [
+   "activity",
+   "EXACT"
+  ],
+  "Gy": [
+   "absorbed dose",
+   "EXACT"
+  ],
+  "Sv": [
+   "dose equivalent",
+   "EXACT"
+  ],
+  "kat": [
+   "catalytic activity",
+   "EXACT"
+  ]
+ },
+ "special_names_accepted": 22,
+ "base_units_accepted": 7,
+ "cross_dimension": {
+  "J vs Pa": [
+   "REFUSED",
+   null,
+   [
+    "unit"
+   ]
+  ],
+  "m vs s": [
+   "REFUSED",
+   null,
+   [
+    "unit"
+   ]
+  ],
+  "kg vs m": [
+   "REFUSED",
+   null,
+   [
+    "unit"
+   ]
+  ],
+  "K vs J": [
+   "REFUSED",
+   null,
+   [
+    "unit"
+   ]
+  ],
+  "Hz vs m^-1": [
+   "REFUSED",
+   null,
+   [
+    "unit"
+   ]
+  ],
+  "m/s vs m/s^2": [
+   "REFUSED",
+   null,
+   [
+    "unit"
+   ]
+  ],
+  "1 vs m": [
+   "REFUSED",
+   null,
+   [
+    "unit"
+   ]
+  ],
+  "A vs mol": [
+   "REFUSED",
+   null,
+   [
+    "unit"
+   ]
+  ],
+  "Pa vs J/m^3": [
+   "EXACT",
+   "EQUAL",
+   []
+  ]
+ },
+ "base_spellings": {
+  "kg m/s^2": "EXACT",
+  "kg m s^-2": "EXACT",
+  "J/s": "EXACT",
+  "A s": "EXACT",
+  "W/A": "EXACT",
+  "kg m^2 s^-2": "EXACT",
+  "N/m^2": "EXACT"
+ }
+}

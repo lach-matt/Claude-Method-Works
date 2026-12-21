@@ -1,0 +1,91 @@
+{
+ "equal_masses": {
+  "box": 625,
+  "lawful": 45,
+  "unanimous": 120,
+  "unanimous_violating": 120,
+  "unanimous_momentum_only": 0,
+  "gate_true": 0,
+  "gate_true_violating": 0,
+  "refusals": {
+   "affine": 120
+  },
+  "held_out_lawful": {
+   "('UNDECIDED', None)": 45
+  },
+  "perfectly_inelastic_1_-1_0_0": [
+   "UNDECIDED",
+   null,
+   null
+  ]
+ },
+ "masses_v_-1_to_1": {
+  "box": 729,
+  "lawful": 99,
+  "unanimous": 216,
+  "unanimous_violating": 216,
+  "unanimous_momentum_only": 4,
+  "gate_true": 0,
+  "gate_true_violating": 0,
+  "refusals": {
+   "affine": 180,
+   "polynomial": 36
+  },
+  "seconds": 3.0
+ },
+ "masses_v_-2_to_2": {
+  "box": 5625,
+  "lawful": 297,
+  "library_call": "ValueError: algebra closure estimated coordinate work exceeds 50000000; completed estimate 527472, next round 52516332; raise options.closure_pair_budget in the binding",
+  "cli": {
+   "exit": 2,
+   "output": {
+    "basis": null,
+    "binary": null,
+    "binary_meaning": null,
+    "binding": "audit",
+    "binding_sha256": "81710ffaa98a5aa19e6cb18b1ed59ee80a8a20a80f435159ab6f261a26e0ebfa",
+    "candidate": [
+     1,
+     1,
+     1,
+     -1,
+     0,
+     0
+    ],
+    "conditions": [
+     "The predicate is closure membership without the candidate's own row.",
+     "A false binary says no other admissible rows can demand the candidate. It does not say the candidate is absent.",
+     "False rests on saturation of the declared population and on the proved monotonicity of the pinned engine. It covers every completion and every removal inside that population, for this edition only.",
+     "True rests on the exact rows, which are taken as correct. Removal witnesses are single rows only and are not exhaustive.",
+     "Uncertain rows never support a true binary and cannot change a false one.",
+     "Every language reads the same rows. Agreement among them is not independent support.",
+     "A true must also satisfy every polynomial equation of the exact rows up to the degree stated in its trace, every integer congruence and every linear inequality, in the declared coordinates. A law of higher degree, or a non-polynomial law, is not checked.",
+     "The direction of each coordinate's declared order is taken as meaningful unless the coordinate is declared orientation-free.",
+     "No binary assesses existence. A true or false states closure membership only."
+    ],
+    "decision": "REFUSED",
+    "engine_sha256": "5dfaaebd16fdb780b1c847db62933ec817712e4d7668e45b5d5dab22f3fefa5b",
+    "existence": "NOT-ASSESSED",
+    "invariant_degree": null,
+    "notice_coverage": {
+     "absence_of_notices": "UNVERIFIED",
+     "basis": "OFFLINE_MANUAL",
+     "external_check": "NOT-RUN"
+    },
+    "options": {
+     "statistics_order": 2
+    },
+    "orientation_free": [],
+    "predicate": "demanded-by-other-rows",
+    "reason": "The engine stopped at a budget: algebra closure estimated coordinate work exceeds 50000000; completed estimate 527472, next round 52516332; raise options.closure_pair_budget in the binding.",
+    "references": {
+     "monotonicity": "research_log/2026-12-21-periodic-coverage.md#monotonicity"
+    },
+    "roster": "33.1",
+    "schema": "cypher-binding-result/0.3"
+   }
+  },
+  "seconds": 0.5
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "3_coords_4_values": {
+  "trials": 150,
+  "differences": {
+   "algebra differs": 0,
+   "information differs": 0
+  },
+  "birkhoff": {
+   "information regenerates the sublattice": 150
+  },
+  "examples": {}
+ },
+ "4_coords_3_values": {
+  "trials": 100,
+  "differences": {
+   "algebra differs": 0,
+   "information differs": 0
+  },
+  "birkhoff": {
+   "information regenerates the sublattice": 100
+  },
+  "examples": {}
+ }
+}

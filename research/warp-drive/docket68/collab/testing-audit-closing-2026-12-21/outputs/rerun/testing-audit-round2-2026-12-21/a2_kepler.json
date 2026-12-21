@@ -1,0 +1,12 @@
+{
+ "planets": 8,
+ "box": 64,
+ "unanimous": [],
+ "gate_true": [],
+ "gate_true_violating": [],
+ "gate_refusals": {},
+ "log_unanimous": 0,
+ "log_gate_true": [],
+ "log_refusals": {},
+ "float_encoding": "387/1000"
+}

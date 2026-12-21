@@ -1,0 +1,21 @@
+{
+ "box": 150,
+ "rows": 7,
+ "gate": {
+  "unanimous": 0,
+  "unanimous_violating": 0,
+  "gate_true": 0,
+  "gate_true_violating": 0,
+  "refusals": {}
+ },
+ "beyond_the_rows": {
+  "decisions": {
+   "('CONDITIONAL', False)": 3
+  },
+  "reasons": {
+   "(9, 64)": "No language admits the candidate, even from every other admissible position. Its value of Z, f occurs in no other admissible position, and every closure stays w",
+   "(10, 81)": "No language admits the candidate, even from every other admissible position. Its value of Z, f occurs in no other admissible position, and every closure stays w",
+   "(11, 100)": "No language admits the candidate, even from every other admissible position. Its value of Z, f occurs in no other admissible position, and every closure stays w"
+  }
+ }
+}

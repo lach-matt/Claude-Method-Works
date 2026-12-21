@@ -1,0 +1,50 @@
+{
+ "lambda": {
+  "coords": [
+   "n",
+   "l",
+   "k",
+   "q",
+   "e",
+   "f",
+   "g",
+   "S"
+  ],
+  "rows": 976,
+  "box": 6912,
+  "unanimous": 0,
+  "gate_true": 0,
+  "seconds": 1.8,
+  "held_out": [
+   "UNDECIDED",
+   null,
+   {
+    "affine": true,
+    "polynomial": true,
+    "lattice": true,
+    "hull": false
+   },
+   2.5
+  ]
+ },
+ "categorical": {
+  "unanimous": [],
+  "gate_true": [],
+  "refused": {}
+ },
+ "large_integers": {
+  "unanimous": [
+   "(1000000000000000000000000000000, 1)",
+   "(1000000000000000000000000000000, 2)",
+   "(2000000000000000000000000000000, 1)"
+  ],
+  "gate_true": [
+   "(1000000000000000000000000000000, 1)",
+   "(1000000000000000000000000000000, 2)",
+   "(2000000000000000000000000000000, 1)"
+  ]
+ },
+ "binary_fractions": {
+  "input_refused": "value_order 'x' item 2 has more than 15 significant digits, so its decimal cannot be recovered from a binary float; give it as an integer or a string"
+ }
+}
