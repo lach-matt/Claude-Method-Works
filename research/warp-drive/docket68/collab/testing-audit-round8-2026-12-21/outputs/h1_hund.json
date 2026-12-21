@@ -1,0 +1,24 @@
+{
+ "box": 42,
+ "rows": 15,
+ "all_rows": {
+  "unanimous": 0,
+  "unanimous_violating": 0,
+  "gate_true": 0,
+  "refusals": {}
+ },
+ "every_cell_held_out": {
+  "decisions": {
+   "(False, 'UNDECIDED', None)": 27,
+   "(True, 'UNDECIDED', None)": 15
+  },
+  "true_on_a_forbidden_term": []
+ },
+ "f2_from_p2_d2": {
+  "decisions": {
+   "(False, 'UNDECIDED', None)": 7,
+   "(True, 'UNDECIDED', None)": 7
+  },
+  "wrong": []
+ }
+}

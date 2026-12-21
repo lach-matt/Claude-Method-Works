@@ -1,0 +1,14 @@
+{
+ "box": 2401,
+ "rows": 49,
+ "series_identity_holds": true,
+ "gate": {
+  "unanimous": 31,
+  "unanimous_violating": 31,
+  "gate_true": 0,
+  "gate_true_violating": 0,
+  "refusals": {
+   "polynomial": 31
+  }
+ }
+}

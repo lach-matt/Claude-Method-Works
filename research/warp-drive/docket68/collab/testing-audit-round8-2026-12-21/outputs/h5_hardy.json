@@ -1,0 +1,12 @@
+{
+ "box": 726,
+ "rows": 11,
+ "rows_lawful_read_as_decimals": true,
+ "gate": {
+  "unanimous": 0,
+  "unanimous_violating": 0,
+  "gate_true": 0,
+  "gate_true_violating": 0,
+  "refusals": {}
+ }
+}

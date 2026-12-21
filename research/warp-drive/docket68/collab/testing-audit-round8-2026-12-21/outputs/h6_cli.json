@@ -1,0 +1,32 @@
+{
+ "0.1 0.2": [
+  0,
+  "CONDITIONAL",
+  "EXTENSIVITY",
+  "The candidate is an exact observed row. Every closure contains its input."
+ ],
+ "0.10 0.2": [
+  2,
+  "REFUSED",
+  null,
+  "'p' value '0.10' does not name exactly one declared value"
+ ],
+ "1e-1 0.2": [
+  2,
+  "REFUSED",
+  null,
+  "'p' value '1e-1' does not name exactly one declared value"
+ ],
+ ".1 0.2": [
+  2,
+  "REFUSED",
+  null,
+  "'p' value '.1' does not name exactly one declared value"
+ ],
+ "0.1 0.20": [
+  2,
+  "REFUSED",
+  null,
+  "'q' value '0.20' does not name exactly one declared value"
+ ]
+}
