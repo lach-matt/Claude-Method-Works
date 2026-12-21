@@ -1,0 +1,19 @@
+{
+ "box": 216,
+ "rows": 54,
+ "all_rows": {
+  "unanimous": 0,
+  "unanimous_violating": 0,
+  "gate_true": 0,
+  "gate_true_violating": 0,
+  "refusals": {}
+ },
+ "from_indices_up_to_3": {
+  "rows": 16,
+  "unanimous": 0,
+  "unanimous_violating": 0,
+  "gate_true": 0,
+  "gate_true_violating": 0,
+  "refusals": {}
+ }
+}

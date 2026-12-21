@@ -1,0 +1,80 @@
+{
+ "product 1.0e-34 J s vs hbar/2 J s": [
+  "CONDITIONAL",
+  "ABOVE",
+  [],
+  {
+   "value": "J s",
+   "threshold": "J s"
+  }
+ ],
+ "product 1.0e-34 s J vs hbar/2 J s": [
+  "CONDITIONAL",
+  "ABOVE",
+  [],
+  {
+   "value": "J s",
+   "threshold": "J s"
+  }
+ ],
+ "product 1.0e-34 kg m^2/s vs hbar/2 J s": [
+  "REFUSED",
+  null,
+  [
+   "unit"
+  ],
+  {
+   "value": "kg m^2/s",
+   "threshold": "J s"
+  }
+ ],
+ "product 1.0e-34 kg m^2 s^-1 vs hbar/2 J s": [
+  "REFUSED",
+  null,
+  [
+   "unit"
+  ],
+  {
+   "value": "kg m^2/s",
+   "threshold": "J s"
+  }
+ ],
+ "product 1.0e-34 N m s vs hbar/2 J s": [
+  "REFUSED",
+  null,
+  [
+   "unit"
+  ],
+  {
+   "value": "N m s",
+   "threshold": "J s"
+  }
+ ],
+ "product 1.0e-34 W s^2 vs hbar/2 J s": [
+  "CONDITIONAL",
+  "ABOVE",
+  [],
+  {
+   "value": "W s^2",
+   "threshold": "J s"
+  }
+ ],
+ "product below the bound, J s": [
+  "CONDITIONAL",
+  "BELOW",
+  [],
+  {
+   "value": "J s",
+   "threshold": "J s"
+  }
+ ],
+ "minimum-uncertainty state, J s": [
+  "UNDECIDED",
+  null,
+  [],
+  {
+   "value": "J s",
+   "threshold": "J s"
+  }
+ ]
+}
