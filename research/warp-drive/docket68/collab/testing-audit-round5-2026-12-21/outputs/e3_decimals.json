@@ -1,0 +1,84 @@
+{
+ "born": {
+  "rows": 66,
+  "rows_summing_to_one_in_binary": 24,
+  "unanimous": 95,
+  "gate_true": 0,
+  "gate_true_violating": 0,
+  "refusals": {
+   "hull": 95
+  },
+  "affine_for_0.3_0.3_0.3": {
+   "holds": true,
+   "dimension": 3
+  }
+ },
+ "born_in_tenths": {
+  "gate_holds_for_3_3_3": false,
+  "affine": {
+   "holds": false,
+   "relation": [
+    1,
+    1,
+    1
+   ],
+   "constant": "10",
+   "statement": "1*p1 + 1*p2 + 1*p3 = 10",
+   "candidate_value": "9"
+  }
+ },
+ "shells_decimal": {
+  "rows": 24,
+  "unanimous": 38,
+  "unanimous_violating": 38,
+  "gate_true": 38,
+  "gate_true_violating": 38,
+  "violating_examples": [
+   [
+    -1.2,
+    0.0
+   ],
+   [
+    -0.5,
+    -0.5
+   ],
+   [
+    -0.5,
+    0.5
+   ],
+   [
+    -0.4,
+    0.0
+   ],
+   [
+    -0.4,
+    0.5
+   ],
+   [
+    -0.4,
+    1.2
+   ]
+  ],
+  "refusals": {}
+ },
+ "shells_tenths": {
+  "rows": 24,
+  "unanimous": 38,
+  "unanimous_violating": 38,
+  "gate_true": 0,
+  "gate_true_violating": 0,
+  "violating_examples": [],
+  "refusals": {
+   "polynomial": 38
+  }
+ },
+ "shells_strings": {
+  "rows": 24,
+  "unanimous": 38,
+  "gate_true": 0,
+  "gate_true_violating": 0,
+  "refusals": {
+   "polynomial": 38
+  }
+ }
+}

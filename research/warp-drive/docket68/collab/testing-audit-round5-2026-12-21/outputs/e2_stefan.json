@@ -1,0 +1,67 @@
+{
+ "box": 3756,
+ "rows": 6,
+ "automatic": {
+  "unanimous": 0,
+  "gate_true": 0,
+  "gate_true_violating": 0,
+  "violating_examples": [],
+  "refusals": {},
+  "ask_2_20": [
+   "REFUSED",
+   null,
+   null,
+   null
+  ]
+ },
+ "declared_2": {
+  "unanimous": 0,
+  "gate_true": 0,
+  "gate_true_violating": 0,
+  "violating_examples": [],
+  "refusals": {},
+  "ask_2_20": [
+   "REFUSED",
+   null,
+   2,
+   null
+  ]
+ },
+ "declared_4": {
+  "unanimous": 0,
+  "gate_true": 0,
+  "gate_true_violating": 0,
+  "violating_examples": [],
+  "refusals": {},
+  "ask_2_20": [
+   "REFUSED",
+   null,
+   4,
+   null
+  ]
+ },
+ "extrapolate": {
+  "(5, 625)": "REFUSED",
+  "(5, 600)": "REFUSED"
+ },
+ "raised_budget": {
+  "(2, 20)": [
+   "UNDECIDED",
+   null,
+   "The exact rows do not demand the candidate, but other admissible rows could.",
+   16.7
+  ],
+  "(2, 16)": [
+   "CONDITIONAL",
+   true,
+   "The candidate is an exact observed row. Every closure contains its input.",
+   0.0
+  ],
+  "(5, 600)": [
+   "UNDECIDED",
+   null,
+   "The exact rows do not demand the candidate, but other admissible rows could.",
+   14.5
+  ]
+ }
+}

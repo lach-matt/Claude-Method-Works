@@ -10,7 +10,7 @@ def spec(coords, order, population, rows, opts=None, free=None):
          "value_order": {c: list(v) for c, v in order.items()},
          "population": {"cells": [list(c) for c in population], "source": "p"},
          "rows": [{"cell": list(c), "source": "r"} for c in rows], "roster": "33.1",
-         "options": opts or {"statistics_order": 2}, "sources": {"p": dict(SRC), "r": dict(SRC)}}
+         "options": opts or {"statistics_order": min(2, len(coords) - 1)}, "sources": {"p": dict(SRC), "r": dict(SRC)}}
     if free:
         s["orientation_free"] = list(free)
     return s

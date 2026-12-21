@@ -1,0 +1,196 @@
+{
+ "accepted_units": [
+  "1",
+  "m",
+  "s",
+  "kg",
+  "K",
+  "A",
+  "mol",
+  "cd",
+  "Hz",
+  "rad/s",
+  "s^-1",
+  "J",
+  "N m",
+  "kg m^2/s^2",
+  "Pa",
+  "m/s",
+  "m/s^2",
+  "m^-1",
+  "rad/m"
+ ],
+ "aliases": {
+  "J/m^3": "Pa",
+  "N/m^2": "Pa",
+  "kg/(m s^2)": "Pa",
+  "1/s": "s^-1",
+  "m s^-1": "m/s",
+  "m s^-2": "m/s^2",
+  "1/m": "m^-1"
+ },
+ "special_names": {
+  "rad": [
+   "plane angle",
+   "input_refused"
+  ],
+  "sr": [
+   "solid angle",
+   "input_refused"
+  ],
+  "Hz": [
+   "frequency",
+   "EXACT"
+  ],
+  "N": [
+   "force",
+   "input_refused"
+  ],
+  "Pa": [
+   "pressure",
+   "EXACT"
+  ],
+  "J": [
+   "energy",
+   "EXACT"
+  ],
+  "W": [
+   "power",
+   "input_refused"
+  ],
+  "C": [
+   "electric charge",
+   "input_refused"
+  ],
+  "V": [
+   "electric potential difference",
+   "input_refused"
+  ],
+  "F": [
+   "capacitance",
+   "input_refused"
+  ],
+  "ohm": [
+   "electric resistance",
+   "input_refused"
+  ],
+  "S": [
+   "electric conductance",
+   "input_refused"
+  ],
+  "Wb": [
+   "magnetic flux",
+   "input_refused"
+  ],
+  "T": [
+   "magnetic flux density",
+   "input_refused"
+  ],
+  "H": [
+   "inductance",
+   "input_refused"
+  ],
+  "degC": [
+   "Celsius temperature",
+   "input_refused"
+  ],
+  "lm": [
+   "luminous flux",
+   "input_refused"
+  ],
+  "lx": [
+   "illuminance",
+   "input_refused"
+  ],
+  "Bq": [
+   "activity",
+   "input_refused"
+  ],
+  "Gy": [
+   "absorbed dose",
+   "input_refused"
+  ],
+  "Sv": [
+   "dose equivalent",
+   "input_refused"
+  ],
+  "kat": [
+   "catalytic activity",
+   "input_refused"
+  ]
+ },
+ "special_names_accepted": 3,
+ "base_units_accepted": 7,
+ "cross_dimension": {
+  "J vs Pa": [
+   "REFUSED",
+   null,
+   [
+    "unit"
+   ]
+  ],
+  "m vs s": [
+   "REFUSED",
+   null,
+   [
+    "unit"
+   ]
+  ],
+  "kg vs m": [
+   "REFUSED",
+   null,
+   [
+    "unit"
+   ]
+  ],
+  "K vs J": [
+   "REFUSED",
+   null,
+   [
+    "unit"
+   ]
+  ],
+  "Hz vs m^-1": [
+   "REFUSED",
+   null,
+   [
+    "unit"
+   ]
+  ],
+  "m/s vs m/s^2": [
+   "REFUSED",
+   null,
+   [
+    "unit"
+   ]
+  ],
+  "1 vs m": [
+   "REFUSED",
+   null,
+   [
+    "unit"
+   ]
+  ],
+  "A vs mol": [
+   "REFUSED",
+   null,
+   [
+    "unit"
+   ]
+  ],
+  "Pa vs J/m^3": [
+   "EXACT",
+   "EQUAL",
+   []
+  ]
+ },
+ "base_spellings": {
+  "kg m/s^2": "input_refused",
+  "kg m s^-2": "input_refused",
+  "J/s": "input_refused",
+  "A s": "input_refused",
+  "W/A": "input_refused",
+  "kg m^2 s^-2": "input_refused",
+  "N/m^2": "EXACT"
+ }
+}

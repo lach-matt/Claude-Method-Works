@@ -41,4 +41,13 @@ for name, degree in (("automatic", None), ("declared_2", 2), ("declared_4", 4)):
 small = rows[:-1]
 s = spec(tuple(order), order, box, small)
 out["extrapolate"] = {str(c): B.evaluate(s, list(c))["decision"] for c in ((5, 625), (5, 600))}
+# With the budget raised, as the refusal says.
+import time
+raised = spec(tuple(order), order, box, rows, {"statistics_order": 1, "closure_pair_budget": 10 ** 9,
+                                                "operator_work_budget": 10 ** 9})
+for c in ((2, 20), (2, 16), (5, 600)):
+    t = time.time()
+    r = B.evaluate(raised, list(c))
+    out.setdefault("raised_budget", {})[str(c)] = [r["decision"], r["binary"], (r.get("reason") or "")[:120],
+                                                   round(time.time() - t, 1)]
 print(json.dumps(out, indent=1, default=str))
