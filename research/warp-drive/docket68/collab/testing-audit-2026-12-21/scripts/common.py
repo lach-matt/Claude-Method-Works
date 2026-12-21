@@ -1,7 +1,8 @@
 """Shared audit helpers. Read-only use of the program at the audit worktree."""
-import itertools, json, sys, time
+import itertools, json, os, sys, time
 from pathlib import Path
-ROOT = Path("/tmp/claude-0/s/274122499401/scratchpad/waud")
+# The audited checkout; AUDIT_ROOT points the same scripts at a later revision.
+ROOT = Path(os.environ.get("AUDIT_ROOT", "/tmp/claude-0/s/274122499401/scratchpad/waud"))
 sys.path.insert(0, str(ROOT))
 from computational import cypher, cypher_binding as B  # noqa: E402
 

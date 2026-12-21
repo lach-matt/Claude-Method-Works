@@ -1,6 +1,6 @@
 """Principle 5b: the energy-condition index against the Hawking-Ellis hierarchy."""
 import itertools, json, sys, collections
-sys.path.insert(0, "/tmp/claude-0/s/274122499401/scratchpad/waud")
+sys.path.insert(0, __import__("os").environ.get("AUDIT_ROOT", "/tmp/claude-0/s/274122499401/scratchpad/waud"))
 from common import B, spec, demanded
 from computational import necindex as N
 names = {tuple(r[1:7]): r[0] for r in N.FAMILY}

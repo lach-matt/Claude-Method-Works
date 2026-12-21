@@ -1,7 +1,7 @@
 """Replay tampering across the three commands that accept --verify-trace."""
 import json, subprocess, sys, copy, tempfile
 from pathlib import Path
-ROOT = "/tmp/claude-0/s/274122499401/scratchpad/waud"
+ROOT = __import__("os").environ.get("AUDIT_ROOT", "/tmp/claude-0/s/274122499401/scratchpad/waud")
 ENV = {"PYTHONDONTWRITEBYTECODE": "1", "PATH": "/usr/bin:/bin"}
 def run(args):
     r = subprocess.run([sys.executable, "-m", *args], cwd=ROOT, capture_output=True, text=True, env=ENV)

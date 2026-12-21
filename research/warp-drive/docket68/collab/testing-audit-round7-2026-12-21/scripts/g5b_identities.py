@@ -11,11 +11,15 @@ PAIRS = [("W", "J/s"), ("W", "V A"), ("C", "A s"), ("V", "W/A"), ("ohm", "V/A"),
 # Pairs the SI keeps apart by kind, which must stay apart.
 APART = [("J", "N m"), ("Hz", "s^-1"), ("Bq", "s^-1"), ("rad/s", "Hz"), ("Gy", "Sv"), ("J", "kg m^2/s^2"),
          ("degC", "K"), ("rad", "1")]
+C = {k: v[0] for k, v in N.PROFILES.items()}
 def same(a, b):
+    """Through the comparison a caller makes: one unit when no unit conflict is reported."""
     try:
-        return N._unit(a) == N._unit(b)
+        r = N.compare({"value": {"kind": "literal", "value": "1", "unit": a, "conventions": dict(C)},
+                       "threshold": {"kind": "literal", "value": "1", "unit": b, "conventions": dict(C)}}, {})
     except ValueError:
         return None
+    return "unit" not in r["conflicts"]
 out = {"identities_held": {f"{a} = {b}": same(a, b) for a, b in PAIRS},
        "kinds_kept_apart": {f"{a} | {b}": same(a, b) is False for a, b in APART}}
 out["held"] = sum(v is True for v in out["identities_held"].values())

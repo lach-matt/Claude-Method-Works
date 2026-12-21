@@ -2,7 +2,7 @@
 import json, sys
 from fractions import Fraction
 from decimal import Decimal, getcontext
-sys.path.insert(0, "/tmp/claude-0/s/274122499401/scratchpad/waud")
+sys.path.insert(0, __import__("os").environ.get("AUDIT_ROOT", "/tmp/claude-0/s/274122499401/scratchpad/waud"))
 from computational import question_preflight as Q
 cached = Q._read(Q.ROOT); Q._read = lambda root: cached
 out = {}
