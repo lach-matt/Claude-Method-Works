@@ -51,8 +51,14 @@ saved outputs are in [`outputs/`](outputs/).
   neither can rad, sr, °C, Bq, Gy or Sv. All seven base units are accepted. (`e1_dimensions`)
 - **The base spellings.** `kg m/s^2`, `J/s`, `A s` and `W/A` are refused too. That refusal is right: a base-unit
   spelling with no named unit to compare with has nothing to identify.
-- **Why it matters.** The program compares quantities for a physics calculator. Force, power, charge and potential
-  are among the commonest quantities it would be asked to compare.
+- **Compound units.** The cause is a fixed list of unit strings, and it reaches past the named units. Of 28 common
+  derived quantities, 5 can be stated: torque, energy density, speed, acceleration and wavenumber. Most of the
+  rest are refused:
+  - area, volume, density and momentum;
+  - Planck's J s, and the electric and magnetic field strengths;
+  - molar mass, entropy, viscosity and the gravitational constant's m³/(kg s²). (`e1b_compound`)
+- **Why it matters.** The program compares quantities for a physics calculator. Force, power, charge, potential,
+  area and density are among the commonest quantities it would be asked to compare.
 
 ## What passed
 
@@ -91,9 +97,9 @@ outside that class can still exclude the candidate. (`e4_fermat`)
 - **Answers checked:**
   - 237 gated candidates;
   - 38 evaluator decisions;
-  - 57 quantity comparisons.
+  - 57 quantity comparisons, and 28 unit spellings.
 - **Findings:**
   - R5-1, critical: decimal coordinates lose the exact gate's relations, giving 38 wrong `true` answers on a law
     that round 2's repair refuses in integers.
-  - R5-2, medium: 19 of the 22 named SI units cannot be stated.
+  - R5-2, medium: 19 of the 22 named SI units cannot be stated, and 23 of 28 common compound units.
 - **Repairs:** none yet. They follow in the collaboration repo under item 601.
