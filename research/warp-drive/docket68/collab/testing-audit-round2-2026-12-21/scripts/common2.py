@@ -26,6 +26,6 @@ def gate_true(coords, order, rows, opts=None):
     passed, failed = set(), {}
     for c in cand:
         ok, rep = B.invariants(parsed, [tuple(r) for r in rows], c)
-        (passed.add(c) if ok else failed.__setitem__(c, next(k for k in ("affine", "lattice", "hull")
-                                                              if isinstance(rep[k], dict) and not rep[k]["holds"])))
+        (passed.add(c) if ok else failed.__setitem__(c, next(k for k in ("affine", "polynomial", "lattice", "hull")
+                                                              if isinstance(rep.get(k), dict) and not rep[k]["holds"])))
     return cand, passed, failed

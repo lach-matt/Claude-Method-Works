@@ -1,0 +1,50 @@
+{
+ "equal_masses": {
+  "box": 625,
+  "lawful": 45,
+  "unanimous": 120,
+  "unanimous_violating": 120,
+  "unanimous_momentum_only": 0,
+  "gate_true": 0,
+  "gate_true_violating": 0,
+  "refusals": {
+   "affine": 120
+  },
+  "held_out_lawful": {
+   "('UNDECIDED', None)": 45
+  },
+  "perfectly_inelastic_1_-1_0_0": [
+   "UNDECIDED",
+   null,
+   null
+  ]
+ },
+ "masses_v_-1_to_1": {
+  "box": 729,
+  "lawful": 99,
+  "unanimous": 216,
+  "unanimous_violating": 216,
+  "unanimous_momentum_only": 4,
+  "gate_true": 0,
+  "gate_true_violating": 0,
+  "refusals": {
+   "affine": 180,
+   "polynomial": 36
+  },
+  "seconds": 3.5
+ },
+ "masses_v_-2_to_2": {
+  "box": 5625,
+  "lawful": 297,
+  "library_call": "ValueError: algebra closure estimated coordinate work exceeds 50000000; completed estimate 527472, next round 52516332; raise --closure-pair-budget",
+  "cli": {
+   "exit": 2,
+   "output": {
+    "binary": null,
+    "decision": "REFUSED",
+    "reason": "algebra closure estimated coordinate work exceeds 50000000; completed estimate 527472, next round 52516332; raise --closure-pair-budget"
+   }
+  },
+  "seconds": 0.3
+ }
+}

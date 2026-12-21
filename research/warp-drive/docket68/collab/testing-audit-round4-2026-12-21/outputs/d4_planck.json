@@ -1,0 +1,100 @@
+{
+ "units": [
+  "1",
+  "m",
+  "s",
+  "kg",
+  "K",
+  "A",
+  "mol",
+  "cd",
+  "Hz",
+  "J",
+  "Pa",
+  "m/s",
+  "m/s^2",
+  "m^-1"
+ ],
+ "aliases": {
+  "J/m^3": "Pa",
+  "N/m^2": "Pa",
+  "kg/(m s^2)": "Pa",
+  "1/s": "Hz",
+  "s^-1": "Hz",
+  "kg m^2/s^2": "J",
+  "N m": "J",
+  "m s^-1": "m/s",
+  "m s^-2": "m/s^2",
+  "1/m": "m^-1"
+ },
+ "omega_in_s^-1_vs_f_in_Hz": [
+  "CONDITIONAL",
+  "ABOVE",
+  [],
+  {
+   "value": "Hz",
+   "threshold": "Hz"
+  }
+ ],
+ "omega_in_1/s_vs_f_in_Hz": [
+  "CONDITIONAL",
+  "ABOVE",
+  [],
+  {
+   "value": "Hz",
+   "threshold": "Hz"
+  }
+ ],
+ "omega_in_rad/s": [
+  "input_refused",
+  "unexpected operand fields or unit"
+ ],
+ "f_in_s^-1_vs_f_in_Hz": [
+  "EXACT",
+  "EQUAL",
+  [],
+  {
+   "value": "Hz",
+   "threshold": "Hz"
+  }
+ ],
+ "activity_in_Bq": [
+  "input_refused",
+  "unexpected operand fields or unit"
+ ],
+ "torque_N_m_vs_energy_J": [
+  "EXACT",
+  "EQUAL",
+  [],
+  {
+   "value": "J",
+   "threshold": "J"
+  }
+ ],
+ "declared_kind_angular_vs_cycle": [
+  "REFUSED",
+  null,
+  [
+   "domain_convention:frequency_kind"
+  ],
+  {
+   "value": "Hz",
+   "threshold": "Hz"
+  }
+ ],
+ "declared_kind_one_sided": [
+  "REFUSED",
+  null,
+  [
+   "undeclared_domain_convention:frequency_kind"
+  ],
+  {
+   "value": "Hz",
+   "threshold": "Hz"
+  }
+ ],
+ "planck_constant_J_s": [
+  "input_refused",
+  "unexpected operand fields or unit"
+ ]
+}
