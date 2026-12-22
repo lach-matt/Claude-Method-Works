@@ -1,0 +1,130 @@
+# Which record outside sources verify, and why they differ (item 619)
+
+M, 619: "Before we change anything. T1 - Which record was verified by outside sources, if both were verified, why do
+they differ? Remember that the cypher program is supposed to be a precision tool. We must make sure anything we
+integrate into it must be verified."
+
+Nothing in the theorem changed. 618's restatement was withdrawn from the files and is held as a patch, and T2's draft is
+set aside. This note records what was re-verified on 2026-12-22, against the primary sources, for the three sets of
+values T1 compared:
+
+- **the paper's Table 1**, `paper/constants26/check.py` DATA;
+- **the record's table**, `address26` A2;
+- **the run's inputs**, the inputs of `qb_baez` and `ell_higgs`, from `p2_offset` V1-V2.
+
+## The answer
+
+Both records were verified at outside sources when they were made, and every value checked again today matches its
+source. They differ because they come from different editions, measurements or determinations. Neither carries an error
+of transcription.
+
+### Masses (record's table and paper): agree
+
+The same edition. The record's capture `captures/PDG-2026.tsv` names PDG's own files, and the files scikit-hep's
+`particle` 1.0.1 ships from PyPI hash to the same md5:
+
+| file | md5 |
+|---|---|
+| `mass_width_2026.txt` | `e96a23be061430adc72d5b2ea5a93764` |
+| `particle2026.csv` | `b6f460a16e4cd93a5cc721f3aee1d6c2` |
+
+The first file was "generated on 11-May-2026 by the Berkeley Particle Data Group from the Review of Particle Physics
+database". It prints m_H 125.13 ± 0.11, m_t 172.60 ± 0.27, m_W 80.362 ± 0.008 GeV, and the paper's other masses.
+
+### Higgs mass: the run against both records
+
+| run | record's table, paper | why |
+|---|---|---|
+| 125.09 ± 0.24 | 125.13 ± 0.11 | the run's is a measurement, not a PDG average |
+
+The run's value is ATLAS+CMS Run 1, arXiv:1503.07589: "m_H = 125.09 ± 0.21 (stat.) ± 0.11 (syst.) GeV". The board
+re-read it today. It is M's figure, and the input of the stability papers the run is calibrated on. PDG 2024 prints
+125.20 ± 0.11 (`mass_width_2024.mcd` of `particle` 0.25.4, md5 `c98c429456c398279b8ce8fcdffcbdcf`).
+
+### Top mass: the run against both records
+
+| run | record's table, paper | why |
+|---|---|---|
+| 172.57 ± 0.29 | 172.60 ± 0.27 | PDG 2024 against PDG 2026; both files re-read |
+
+### W mass: in the run only
+
+| run | PDG 2024 | PDG 2026 |
+|---|---|---|
+| 80.384 | 80.369 ± 0.013 | 80.362 ± 0.008 |
+
+m_W is not one of the 26, but it enters the run. The run's 80.384 is Buttazzo et al.'s 2013 input and matches neither
+edition; it is 2.8 σ from 2026's value.
+
+### α_s: two determinations, both verified
+
+| world average | electroweak fit |
+|---|---|
+| 0.1180 ± 0.0009 | 0.1187 ± 0.0017 |
+
+- **The world average** is in the run and the paper. PDG 2024 eq. (9.25) and PDG 2026 both print it.
+- **The electroweak fit** is in the record's table. PDG 2024 section 10 prints it as "from the global fit". It is one
+  subfield of the evidence that enters the world average, not a rival value.
+
+### CKM: two editions, both verified
+
+| entry | record's table, PDG 2024 eq. (12.28) | paper, PDG 2026 eq. (12.28) |
+|---|---|---|
+| sin θ₁₂ | 0.22501 | 0.22517 |
+| sin θ₁₃ | 0.003732 | 0.003763 |
+| sin θ₂₃ | 0.04183 | 0.04189 |
+| δ | 1.147 | 1.154 |
+
+Both were read from PDG's reviews today. Each shift is under 0.4 σ.
+
+### PMNS: two determinations, both verified
+
+| entry | record's table, NuFIT 6.0 with SK-atm and IC24 | paper, PDG 2026 summary table |
+|---|---|---|
+| sin²θ₁₂ | 0.308 | 0.307 ± 0.012 |
+| sin²θ₂₃ | 0.470 | 0.533 ± 0.018 |
+| sin²θ₁₃ | 0.02215 | 0.0217 ± 0.0007 |
+| δ | 212° | 1.21 π |
+
+- **NuFIT's values** are reprinted in PDG 2026's own review table (sin²θ₁₂ 3.08e-1, sin²θ₂₃ 4.70e-1).
+- **sin²θ₂₃ sits in opposite octants** in the two. The review says why: "There is no statistically significant
+  preference for the octact of θ23 in any of the analysis."
+- **What this is:** a real ambiguity in the data, not a disagreement between the records.
+
+### Electroweak couplings: scheme
+
+The record holds PDG 2024's MS-bar α̂(M_Z) and ŝ² = 0.23129, which PDG 2024 section 10 prints as "the SM best fit".
+The paper holds Huang and Zhou's full-Standard-Model g′ and g. The two differ by 0.1-0.2 %, the difference between
+schemes; the paper itself notes 0.23145 against PDG's 0.23140 without decoupling.
+
+### Cosmological entry: one source, two precisions
+
+Both are Planck 2018:
+
+| | H₀ | matter or Λ | |
+|---|---|---|---|
+| record | 67.4 | Ω_m 0.315 | the abstract's rounding |
+| paper | 67.36 | Ω_Λ 0.6847 | the full table |
+
+They differ by 0.16 %.
+
+## What the precision tool needs
+
+Each value in the run is verified, but the run's set is not. It joins three epochs: m_H of 2015, m_t of 2024 and m_W
+of 2013. At one edition, PDG 2026 for all four inputs, all verified above, the quartic's zero is 3.533e10 GeV and the
+floor is ℓ_H = 0.667 nm. The floor's own spread at that edition, one input at a time:
+
+| input, ±1σ | ℓ_H runs |
+|---|---|
+| α_s ± 0.0009 | 0.017 to 13.9 nm |
+| m_t ± 0.27 GeV | 0.035 to 8.8 nm |
+| m_H ± 0.11 GeV | 0.35 to 1.24 nm |
+| m_W ± 0.008 GeV | 0.665 to 0.669 nm |
+
+So the difference T1 found, 0.611 against 0.661 nm, is a few per cent, deep inside a spread of three decades.
+- **The precise statement** is not a three-figure floor. It is the central value at one named edition, with its band.
+- **The theorem is safe:** no row depends on the floor's third figure, since every row holds across the window.
+- **The cypher program:** the vacuum-energy binding's measure-term table, merged as collaboration PR #49, carries the
+  window as [6.11e-10, 1.3964e-05] m, the floor at the run's mixed inputs. No decision moves with it. The class
+  boundary that decides is 2.02 μm, and the floor appears only in a locator's text. But under 619 it should carry one
+  edition and its band.
