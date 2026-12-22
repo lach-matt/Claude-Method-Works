@@ -193,6 +193,10 @@ physics. Whether the measure term is the whole of our dark energy is a further c
 carries no offset (`lemmas/ell_cocycle.py` C6 (1)). That condition is no coordinate of the index, and the program
 cannot decide it.
 
+Version 4 and the paper's table are integrated into the collaboration's cypher program (M's standing rule, item
+614) as `index.vacuum-energy-mechanisms`: PR #49, merged at main 295c7fa, tree identical to the tested head,
+acceptance 32/32 (`collab/HANDOFF-LEDGER.md` CW-124).
+
 ## 7. Limits
 
 - The coding is the board's, unreviewed by M's choice at 609; row 9 is coded from abstracts.

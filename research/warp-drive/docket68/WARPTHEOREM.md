@@ -834,6 +834,11 @@ moves: the theorem holds for every ℓ in the window.
   2. Every bulk field counts, with its sign. The bulk graviton is not computed.
   3. The delta row needs care, by the authors' own note.
   4. The three thin directions of 612 stay below about 6 l₅.
+- **Integrated into the cypher program (your 614 standing rule).** The binding (version 4) and the paper's table
+  are in the collaboration's program as `index.vacuum-energy-mechanisms`, with a validator that reproduces the table
+  and replays the four candidates, and ten tests: PR #49, merged at main 295c7fa (tree identical to the tested head),
+  acceptance 32/32, CI green (`collab/HANDOFF-LEDGER.md` CW-124). There your hypothesis is true by extensivity, its
+  cell being the measure term's own row. The open condition, no classical offset, is no coordinate of the index.
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and
