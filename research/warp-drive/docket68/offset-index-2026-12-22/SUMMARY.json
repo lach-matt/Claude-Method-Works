@@ -1,0 +1,173 @@
+{
+ "binding": "OFFSET-INDEX.binding.json",
+ "engine_checkout": "295c7fa99b5c2288336254f9c05d63a6a56a61a5",
+ "engine_sha256": "5dfaaebd16fdb780b1c847db62933ec817712e4d7668e45b5d5dab22f3fefa5b",
+ "monotone_pin": "5dfaaebd16fdb780b1c847db62933ec817712e4d7668e45b5d5dab22f3fefa5b",
+ "candidates": {
+  "Q2b": {
+   "cell": [
+    1,
+    0,
+    "ours",
+    "kept_ratio",
+    -2
+   ],
+   "decision": "CONDITIONAL",
+   "binary": true,
+   "basis": "EXTENSIVITY",
+   "reason": "The candidate is an exact observed row. Every closure contains its input.",
+   "admits": null,
+   "uncertain_sources": null,
+   "missing_pairs_in_exact_rows": []
+  },
+  "U2b": {
+   "cell": [
+    1,
+    0,
+    "ours",
+    "kept_ratio",
+    0
+   ],
+   "decision": "UNDECIDED",
+   "binary": null,
+   "basis": null,
+   "reason": "The languages disagree, and they disagree for every completion that keeps the exact rows.",
+   "admits": {
+    "exact_rows": [
+     "algebra",
+     "information",
+     "order"
+    ],
+    "all_rows": [
+     "algebra",
+     "information",
+     "order"
+    ],
+    "saturation": [
+     "algebra",
+     "geometry",
+     "information",
+     "order",
+     "statistics"
+    ]
+   },
+   "uncertain_sources": [
+    "p2_as_2x",
+    "p2_as_x"
+   ],
+   "missing_pairs_in_exact_rows": [
+    "b2_steps=1 & content_log2=0"
+   ]
+  },
+  "M2b": {
+   "cell": [
+    1,
+    0,
+    "ours",
+    "measure_term",
+    0
+   ],
+   "decision": "UNDECIDED",
+   "binary": null,
+   "basis": null,
+   "reason": "The exact rows do not demand the candidate, but other admissible rows could.",
+   "admits": {
+    "exact_rows": [],
+    "all_rows": [],
+    "saturation": [
+     "algebra",
+     "geometry",
+     "information",
+     "order",
+     "statistics"
+    ]
+   },
+   "uncertain_sources": [
+    "p2_as_2x",
+    "p2_as_x"
+   ],
+   "missing_pairs_in_exact_rows": [
+    "b2_steps=1 & offset_rule=measure_term",
+    "b2_steps=1 & content_log2=0",
+    "p2_thirds=0 & offset_rule=measure_term",
+    "law=ours & offset_rule=measure_term",
+    "offset_rule=measure_term & content_log2=0"
+   ]
+  },
+  "P2ours": {
+   "cell": [
+    0,
+    0,
+    "ours",
+    "junction",
+    0
+   ],
+   "decision": "UNDECIDED",
+   "binary": null,
+   "basis": null,
+   "reason": "The exact rows do not demand the candidate, but other admissible rows could.",
+   "admits": {
+    "exact_rows": [],
+    "all_rows": [],
+    "saturation": [
+     "algebra",
+     "geometry",
+     "information",
+     "order",
+     "statistics"
+    ]
+   },
+   "uncertain_sources": [
+    "p2_as_2x",
+    "p2_as_x"
+   ],
+   "missing_pairs_in_exact_rows": [
+    "b2_steps=0 & offset_rule=junction",
+    "p2_thirds=0 & offset_rule=junction",
+    "law=ours & offset_rule=junction",
+    "offset_rule=junction & content_log2=0"
+   ]
+  },
+  "P2x": {
+   "cell": [
+    0,
+    0,
+    "ours",
+    "junction",
+    3
+   ],
+   "decision": "UNDECIDED",
+   "binary": null,
+   "basis": null,
+   "reason": "The exact rows do not demand the candidate, but other admissible rows could.",
+   "admits": {
+    "exact_rows": [],
+    "all_rows": [],
+    "saturation": [
+     "algebra",
+     "geometry",
+     "information",
+     "order",
+     "statistics"
+    ]
+   },
+   "uncertain_sources": [
+    "p2_as_2x"
+   ],
+   "missing_pairs_in_exact_rows": [
+    "b2_steps=0 & offset_rule=junction",
+    "b2_steps=0 & content_log2=3",
+    "p2_thirds=0 & offset_rule=junction",
+    "p2_thirds=0 & content_log2=3",
+    "law=ours & offset_rule=junction",
+    "law=ours & content_log2=3",
+    "offset_rule=junction & content_log2=3"
+   ]
+  }
+ },
+ "census": {
+  "CONDITIONAL True": 24,
+  "UNDECIDED None": 360
+ },
+ "demanded_cells": []
+}

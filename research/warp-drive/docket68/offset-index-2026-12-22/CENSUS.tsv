@@ -1,0 +1,385 @@
+cell	observed	decision	binary	basis	admits_exact	admits_all
+0 0 ours measured -2		UNDECIDED	None	None	algebra,order	algebra,order
+0 0 ours measured 0	row	CONDITIONAL	True	EXTENSIVITY		
+0 0 ours measured 3		UNDECIDED	None	None		
+0 0 ours measured 4		UNDECIDED	None	None		
+0 0 ours kept_ratio -2		UNDECIDED	None	None	algebra,order	algebra,order
+0 0 ours kept_ratio 0		UNDECIDED	None	None	algebra,geometry,order,statistics	algebra,geometry,order,statistics
+0 0 ours kept_ratio 3		UNDECIDED	None	None		geometry
+0 0 ours kept_ratio 4		UNDECIDED	None	None		
+0 0 ours junction -2		UNDECIDED	None	None		
+0 0 ours junction 0		UNDECIDED	None	None		
+0 0 ours junction 3	row	UNDECIDED	None	None		
+0 0 ours junction 4	row	UNDECIDED	None	None		
+0 0 ours measure_term -2		UNDECIDED	None	None		
+0 0 ours measure_term 0		UNDECIDED	None	None		
+0 0 ours measure_term 3		UNDECIDED	None	None		
+0 0 ours measure_term 4		UNDECIDED	None	None		
+0 0 min measured -2		UNDECIDED	None	None		
+0 0 min measured 0		UNDECIDED	None	None		
+0 0 min measured 3		UNDECIDED	None	None		
+0 0 min measured 4		UNDECIDED	None	None		
+0 0 min kept_ratio -2		UNDECIDED	None	None	algebra,order	algebra,order
+0 0 min kept_ratio 0	row	CONDITIONAL	True	EXTENSIVITY		
+0 0 min kept_ratio 3		UNDECIDED	None	None		geometry
+0 0 min kept_ratio 4		UNDECIDED	None	None		
+0 0 min junction -2		UNDECIDED	None	None		
+0 0 min junction 0		UNDECIDED	None	None		
+0 0 min junction 3		UNDECIDED	None	None		algebra,information,order
+0 0 min junction 4		UNDECIDED	None	None		algebra,information,order
+0 0 min measure_term -2		UNDECIDED	None	None		
+0 0 min measure_term 0		UNDECIDED	None	None		
+0 0 min measure_term 3		UNDECIDED	None	None		
+0 0 min measure_term 4		UNDECIDED	None	None		
+0 0 mirror measured -2		UNDECIDED	None	None		
+0 0 mirror measured 0		UNDECIDED	None	None		
+0 0 mirror measured 3		UNDECIDED	None	None		
+0 0 mirror measured 4		UNDECIDED	None	None		
+0 0 mirror kept_ratio -2		UNDECIDED	None	None	algebra,order	algebra,order
+0 0 mirror kept_ratio 0	row	CONDITIONAL	True	EXTENSIVITY		
+0 0 mirror kept_ratio 3		UNDECIDED	None	None		
+0 0 mirror kept_ratio 4		UNDECIDED	None	None		
+0 0 mirror junction -2		UNDECIDED	None	None		
+0 0 mirror junction 0		UNDECIDED	None	None		
+0 0 mirror junction 3		UNDECIDED	None	None		algebra,information,order
+0 0 mirror junction 4		UNDECIDED	None	None		algebra,information,order
+0 0 mirror measure_term -2		UNDECIDED	None	None		
+0 0 mirror measure_term 0		UNDECIDED	None	None		
+0 0 mirror measure_term 3		UNDECIDED	None	None		
+0 0 mirror measure_term 4		UNDECIDED	None	None		
+0 1 ours measured -2		UNDECIDED	None	None		
+0 1 ours measured 0		UNDECIDED	None	None		
+0 1 ours measured 3		UNDECIDED	None	None		
+0 1 ours measured 4		UNDECIDED	None	None		
+0 1 ours kept_ratio -2		UNDECIDED	None	None	algebra,order	algebra,order
+0 1 ours kept_ratio 0	row	CONDITIONAL	True	EXTENSIVITY		
+0 1 ours kept_ratio 3		UNDECIDED	None	None		geometry
+0 1 ours kept_ratio 4		UNDECIDED	None	None		
+0 1 ours junction -2		UNDECIDED	None	None		
+0 1 ours junction 0		UNDECIDED	None	None		
+0 1 ours junction 3		UNDECIDED	None	None		algebra,information,order
+0 1 ours junction 4		UNDECIDED	None	None		algebra,information,order
+0 1 ours measure_term -2		UNDECIDED	None	None		
+0 1 ours measure_term 0		UNDECIDED	None	None		
+0 1 ours measure_term 3		UNDECIDED	None	None		
+0 1 ours measure_term 4		UNDECIDED	None	None		
+0 1 min measured -2		UNDECIDED	None	None		
+0 1 min measured 0		UNDECIDED	None	None		
+0 1 min measured 3		UNDECIDED	None	None		
+0 1 min measured 4		UNDECIDED	None	None		
+0 1 min kept_ratio -2		UNDECIDED	None	None	algebra,order	algebra,order
+0 1 min kept_ratio 0	row	CONDITIONAL	True	EXTENSIVITY		
+0 1 min kept_ratio 3		UNDECIDED	None	None		geometry
+0 1 min kept_ratio 4		UNDECIDED	None	None		
+0 1 min junction -2		UNDECIDED	None	None		
+0 1 min junction 0		UNDECIDED	None	None		
+0 1 min junction 3		UNDECIDED	None	None		algebra,information,order
+0 1 min junction 4		UNDECIDED	None	None		algebra,information,order
+0 1 min measure_term -2		UNDECIDED	None	None		
+0 1 min measure_term 0		UNDECIDED	None	None		
+0 1 min measure_term 3		UNDECIDED	None	None		
+0 1 min measure_term 4		UNDECIDED	None	None		
+0 1 mirror measured -2		UNDECIDED	None	None		
+0 1 mirror measured 0		UNDECIDED	None	None		
+0 1 mirror measured 3		UNDECIDED	None	None		
+0 1 mirror measured 4		UNDECIDED	None	None		
+0 1 mirror kept_ratio -2		UNDECIDED	None	None	algebra,order	algebra,order
+0 1 mirror kept_ratio 0	row	CONDITIONAL	True	EXTENSIVITY		
+0 1 mirror kept_ratio 3		UNDECIDED	None	None		
+0 1 mirror kept_ratio 4		UNDECIDED	None	None		
+0 1 mirror junction -2		UNDECIDED	None	None		
+0 1 mirror junction 0		UNDECIDED	None	None		
+0 1 mirror junction 3		UNDECIDED	None	None		algebra,information,order
+0 1 mirror junction 4		UNDECIDED	None	None		algebra,information,order
+0 1 mirror measure_term -2		UNDECIDED	None	None		
+0 1 mirror measure_term 0		UNDECIDED	None	None		
+0 1 mirror measure_term 3		UNDECIDED	None	None		
+0 1 mirror measure_term 4		UNDECIDED	None	None		
+0 2 ours measured -2		UNDECIDED	None	None		
+0 2 ours measured 0		UNDECIDED	None	None		
+0 2 ours measured 3		UNDECIDED	None	None		
+0 2 ours measured 4		UNDECIDED	None	None		
+0 2 ours kept_ratio -2		UNDECIDED	None	None	algebra,order	algebra,order
+0 2 ours kept_ratio 0	row	CONDITIONAL	True	EXTENSIVITY		
+0 2 ours kept_ratio 3		UNDECIDED	None	None		
+0 2 ours kept_ratio 4		UNDECIDED	None	None		
+0 2 ours junction -2		UNDECIDED	None	None		
+0 2 ours junction 0		UNDECIDED	None	None		
+0 2 ours junction 3		UNDECIDED	None	None		algebra,information,order
+0 2 ours junction 4		UNDECIDED	None	None		algebra,information,order
+0 2 ours measure_term -2		UNDECIDED	None	None		
+0 2 ours measure_term 0		UNDECIDED	None	None		
+0 2 ours measure_term 3		UNDECIDED	None	None		
+0 2 ours measure_term 4		UNDECIDED	None	None		
+0 2 min measured -2		UNDECIDED	None	None		
+0 2 min measured 0		UNDECIDED	None	None		
+0 2 min measured 3		UNDECIDED	None	None		
+0 2 min measured 4		UNDECIDED	None	None		
+0 2 min kept_ratio -2		UNDECIDED	None	None	algebra,order	algebra,order
+0 2 min kept_ratio 0	row	CONDITIONAL	True	EXTENSIVITY		
+0 2 min kept_ratio 3		UNDECIDED	None	None		
+0 2 min kept_ratio 4		UNDECIDED	None	None		
+0 2 min junction -2		UNDECIDED	None	None		
+0 2 min junction 0		UNDECIDED	None	None		
+0 2 min junction 3		UNDECIDED	None	None		algebra,information,order
+0 2 min junction 4		UNDECIDED	None	None		algebra,information,order
+0 2 min measure_term -2		UNDECIDED	None	None		
+0 2 min measure_term 0		UNDECIDED	None	None		
+0 2 min measure_term 3		UNDECIDED	None	None		
+0 2 min measure_term 4		UNDECIDED	None	None		
+0 2 mirror measured -2		UNDECIDED	None	None		
+0 2 mirror measured 0		UNDECIDED	None	None		
+0 2 mirror measured 3		UNDECIDED	None	None		
+0 2 mirror measured 4		UNDECIDED	None	None		
+0 2 mirror kept_ratio -2		UNDECIDED	None	None	algebra,order	algebra,order
+0 2 mirror kept_ratio 0	row	CONDITIONAL	True	EXTENSIVITY		
+0 2 mirror kept_ratio 3		UNDECIDED	None	None		
+0 2 mirror kept_ratio 4		UNDECIDED	None	None		
+0 2 mirror junction -2		UNDECIDED	None	None		
+0 2 mirror junction 0		UNDECIDED	None	None		
+0 2 mirror junction 3		UNDECIDED	None	None		algebra,information,order
+0 2 mirror junction 4		UNDECIDED	None	None		algebra,information,order
+0 2 mirror measure_term -2		UNDECIDED	None	None		
+0 2 mirror measure_term 0		UNDECIDED	None	None		
+0 2 mirror measure_term 3		UNDECIDED	None	None		
+0 2 mirror measure_term 4		UNDECIDED	None	None		
+0 3 ours measured -2		UNDECIDED	None	None		
+0 3 ours measured 0		UNDECIDED	None	None		
+0 3 ours measured 3		UNDECIDED	None	None		
+0 3 ours measured 4		UNDECIDED	None	None		
+0 3 ours kept_ratio -2		UNDECIDED	None	None	algebra,order	algebra,order
+0 3 ours kept_ratio 0	row	CONDITIONAL	True	EXTENSIVITY		
+0 3 ours kept_ratio 3		UNDECIDED	None	None		
+0 3 ours kept_ratio 4		UNDECIDED	None	None		
+0 3 ours junction -2		UNDECIDED	None	None		
+0 3 ours junction 0		UNDECIDED	None	None		
+0 3 ours junction 3		UNDECIDED	None	None		algebra,information,order
+0 3 ours junction 4		UNDECIDED	None	None		algebra,information,order
+0 3 ours measure_term -2		UNDECIDED	None	None		
+0 3 ours measure_term 0		UNDECIDED	None	None		
+0 3 ours measure_term 3		UNDECIDED	None	None		
+0 3 ours measure_term 4		UNDECIDED	None	None		
+0 3 min measured -2		UNDECIDED	None	None		
+0 3 min measured 0		UNDECIDED	None	None		
+0 3 min measured 3		UNDECIDED	None	None		
+0 3 min measured 4		UNDECIDED	None	None		
+0 3 min kept_ratio -2		UNDECIDED	None	None	algebra,order	algebra,order
+0 3 min kept_ratio 0	row	CONDITIONAL	True	EXTENSIVITY		
+0 3 min kept_ratio 3		UNDECIDED	None	None		
+0 3 min kept_ratio 4		UNDECIDED	None	None		
+0 3 min junction -2		UNDECIDED	None	None		
+0 3 min junction 0		UNDECIDED	None	None		
+0 3 min junction 3		UNDECIDED	None	None		algebra,information,order
+0 3 min junction 4		UNDECIDED	None	None		algebra,information,order
+0 3 min measure_term -2		UNDECIDED	None	None		
+0 3 min measure_term 0		UNDECIDED	None	None		
+0 3 min measure_term 3		UNDECIDED	None	None		
+0 3 min measure_term 4		UNDECIDED	None	None		
+0 3 mirror measured -2		UNDECIDED	None	None		
+0 3 mirror measured 0		UNDECIDED	None	None		
+0 3 mirror measured 3		UNDECIDED	None	None		
+0 3 mirror measured 4		UNDECIDED	None	None		
+0 3 mirror kept_ratio -2		UNDECIDED	None	None	algebra,order	algebra,order
+0 3 mirror kept_ratio 0	row	CONDITIONAL	True	EXTENSIVITY		
+0 3 mirror kept_ratio 3		UNDECIDED	None	None		
+0 3 mirror kept_ratio 4		UNDECIDED	None	None		
+0 3 mirror junction -2		UNDECIDED	None	None		
+0 3 mirror junction 0		UNDECIDED	None	None		
+0 3 mirror junction 3		UNDECIDED	None	None		algebra,information,order
+0 3 mirror junction 4		UNDECIDED	None	None		algebra,information,order
+0 3 mirror measure_term -2		UNDECIDED	None	None		
+0 3 mirror measure_term 0		UNDECIDED	None	None		
+0 3 mirror measure_term 3		UNDECIDED	None	None		
+0 3 mirror measure_term 4		UNDECIDED	None	None		
+1 0 ours measured -2		UNDECIDED	None	None		
+1 0 ours measured 0		UNDECIDED	None	None		
+1 0 ours measured 3		UNDECIDED	None	None		
+1 0 ours measured 4		UNDECIDED	None	None		
+1 0 ours kept_ratio -2	row	CONDITIONAL	True	EXTENSIVITY		
+1 0 ours kept_ratio 0		UNDECIDED	None	None	algebra,information,order	algebra,information,order
+1 0 ours kept_ratio 3		UNDECIDED	None	None		
+1 0 ours kept_ratio 4		UNDECIDED	None	None		
+1 0 ours junction -2		UNDECIDED	None	None		
+1 0 ours junction 0		UNDECIDED	None	None		
+1 0 ours junction 3		UNDECIDED	None	None		algebra,information,order
+1 0 ours junction 4		UNDECIDED	None	None		algebra,information,order
+1 0 ours measure_term -2		UNDECIDED	None	None		
+1 0 ours measure_term 0		UNDECIDED	None	None		
+1 0 ours measure_term 3		UNDECIDED	None	None		
+1 0 ours measure_term 4		UNDECIDED	None	None		
+1 0 min measured -2		UNDECIDED	None	None		
+1 0 min measured 0		UNDECIDED	None	None		
+1 0 min measured 3		UNDECIDED	None	None		
+1 0 min measured 4		UNDECIDED	None	None		
+1 0 min kept_ratio -2	row	CONDITIONAL	True	EXTENSIVITY		
+1 0 min kept_ratio 0		UNDECIDED	None	None	algebra,information,order	algebra,information,order
+1 0 min kept_ratio 3		UNDECIDED	None	None		
+1 0 min kept_ratio 4		UNDECIDED	None	None		
+1 0 min junction -2		UNDECIDED	None	None		
+1 0 min junction 0		UNDECIDED	None	None		
+1 0 min junction 3		UNDECIDED	None	None		algebra,information,order
+1 0 min junction 4		UNDECIDED	None	None		algebra,information,order
+1 0 min measure_term -2		UNDECIDED	None	None		
+1 0 min measure_term 0		UNDECIDED	None	None		
+1 0 min measure_term 3		UNDECIDED	None	None		
+1 0 min measure_term 4		UNDECIDED	None	None		
+1 0 mirror measured -2		UNDECIDED	None	None		
+1 0 mirror measured 0		UNDECIDED	None	None		
+1 0 mirror measured 3		UNDECIDED	None	None		
+1 0 mirror measured 4		UNDECIDED	None	None		
+1 0 mirror kept_ratio -2	row	CONDITIONAL	True	EXTENSIVITY		
+1 0 mirror kept_ratio 0		UNDECIDED	None	None	algebra,information,order	algebra,information,order
+1 0 mirror kept_ratio 3		UNDECIDED	None	None		
+1 0 mirror kept_ratio 4		UNDECIDED	None	None		
+1 0 mirror junction -2		UNDECIDED	None	None		
+1 0 mirror junction 0		UNDECIDED	None	None		
+1 0 mirror junction 3		UNDECIDED	None	None		algebra,information,order
+1 0 mirror junction 4		UNDECIDED	None	None		algebra,information,order
+1 0 mirror measure_term -2		UNDECIDED	None	None		
+1 0 mirror measure_term 0		UNDECIDED	None	None		
+1 0 mirror measure_term 3		UNDECIDED	None	None		
+1 0 mirror measure_term 4		UNDECIDED	None	None		
+1 1 ours measured -2		UNDECIDED	None	None		
+1 1 ours measured 0		UNDECIDED	None	None		
+1 1 ours measured 3		UNDECIDED	None	None		
+1 1 ours measured 4		UNDECIDED	None	None		
+1 1 ours kept_ratio -2	row	CONDITIONAL	True	EXTENSIVITY		
+1 1 ours kept_ratio 0		UNDECIDED	None	None	algebra,information,order	algebra,information,order
+1 1 ours kept_ratio 3		UNDECIDED	None	None		
+1 1 ours kept_ratio 4		UNDECIDED	None	None		
+1 1 ours junction -2		UNDECIDED	None	None		
+1 1 ours junction 0		UNDECIDED	None	None		
+1 1 ours junction 3		UNDECIDED	None	None		algebra,information,order
+1 1 ours junction 4		UNDECIDED	None	None		algebra,information,order
+1 1 ours measure_term -2		UNDECIDED	None	None		
+1 1 ours measure_term 0		UNDECIDED	None	None		
+1 1 ours measure_term 3		UNDECIDED	None	None		
+1 1 ours measure_term 4		UNDECIDED	None	None		
+1 1 min measured -2		UNDECIDED	None	None		
+1 1 min measured 0		UNDECIDED	None	None		
+1 1 min measured 3		UNDECIDED	None	None		
+1 1 min measured 4		UNDECIDED	None	None		
+1 1 min kept_ratio -2	row	CONDITIONAL	True	EXTENSIVITY		
+1 1 min kept_ratio 0		UNDECIDED	None	None	algebra,information,order	algebra,information,order
+1 1 min kept_ratio 3		UNDECIDED	None	None		
+1 1 min kept_ratio 4		UNDECIDED	None	None		
+1 1 min junction -2		UNDECIDED	None	None		
+1 1 min junction 0		UNDECIDED	None	None		
+1 1 min junction 3		UNDECIDED	None	None		algebra,information,order
+1 1 min junction 4		UNDECIDED	None	None		algebra,information,order
+1 1 min measure_term -2		UNDECIDED	None	None		
+1 1 min measure_term 0		UNDECIDED	None	None		
+1 1 min measure_term 3		UNDECIDED	None	None		
+1 1 min measure_term 4		UNDECIDED	None	None		
+1 1 mirror measured -2		UNDECIDED	None	None		
+1 1 mirror measured 0		UNDECIDED	None	None		
+1 1 mirror measured 3		UNDECIDED	None	None		
+1 1 mirror measured 4		UNDECIDED	None	None		
+1 1 mirror kept_ratio -2	row	CONDITIONAL	True	EXTENSIVITY		
+1 1 mirror kept_ratio 0		UNDECIDED	None	None	algebra,information,order	algebra,information,order
+1 1 mirror kept_ratio 3		UNDECIDED	None	None		
+1 1 mirror kept_ratio 4		UNDECIDED	None	None		
+1 1 mirror junction -2		UNDECIDED	None	None		
+1 1 mirror junction 0		UNDECIDED	None	None		
+1 1 mirror junction 3		UNDECIDED	None	None		algebra,information,order
+1 1 mirror junction 4		UNDECIDED	None	None		algebra,information,order
+1 1 mirror measure_term -2		UNDECIDED	None	None		
+1 1 mirror measure_term 0		UNDECIDED	None	None		
+1 1 mirror measure_term 3		UNDECIDED	None	None		
+1 1 mirror measure_term 4		UNDECIDED	None	None		
+1 2 ours measured -2		UNDECIDED	None	None		
+1 2 ours measured 0		UNDECIDED	None	None		
+1 2 ours measured 3		UNDECIDED	None	None		
+1 2 ours measured 4		UNDECIDED	None	None		
+1 2 ours kept_ratio -2	row	CONDITIONAL	True	EXTENSIVITY		
+1 2 ours kept_ratio 0		UNDECIDED	None	None	algebra,information,order	algebra,information,order
+1 2 ours kept_ratio 3		UNDECIDED	None	None		
+1 2 ours kept_ratio 4		UNDECIDED	None	None		
+1 2 ours junction -2		UNDECIDED	None	None		
+1 2 ours junction 0		UNDECIDED	None	None		
+1 2 ours junction 3		UNDECIDED	None	None		algebra,information,order
+1 2 ours junction 4		UNDECIDED	None	None		algebra,information,order
+1 2 ours measure_term -2		UNDECIDED	None	None		
+1 2 ours measure_term 0		UNDECIDED	None	None		
+1 2 ours measure_term 3		UNDECIDED	None	None		
+1 2 ours measure_term 4		UNDECIDED	None	None		
+1 2 min measured -2		UNDECIDED	None	None		
+1 2 min measured 0		UNDECIDED	None	None		
+1 2 min measured 3		UNDECIDED	None	None		
+1 2 min measured 4		UNDECIDED	None	None		
+1 2 min kept_ratio -2	row	CONDITIONAL	True	EXTENSIVITY		
+1 2 min kept_ratio 0		UNDECIDED	None	None	algebra,information,order	algebra,information,order
+1 2 min kept_ratio 3		UNDECIDED	None	None		
+1 2 min kept_ratio 4		UNDECIDED	None	None		
+1 2 min junction -2		UNDECIDED	None	None		
+1 2 min junction 0		UNDECIDED	None	None		
+1 2 min junction 3		UNDECIDED	None	None		algebra,information,order
+1 2 min junction 4		UNDECIDED	None	None		algebra,information,order
+1 2 min measure_term -2		UNDECIDED	None	None		
+1 2 min measure_term 0		UNDECIDED	None	None		
+1 2 min measure_term 3		UNDECIDED	None	None		
+1 2 min measure_term 4		UNDECIDED	None	None		
+1 2 mirror measured -2		UNDECIDED	None	None		
+1 2 mirror measured 0		UNDECIDED	None	None		
+1 2 mirror measured 3		UNDECIDED	None	None		
+1 2 mirror measured 4		UNDECIDED	None	None		
+1 2 mirror kept_ratio -2	row	CONDITIONAL	True	EXTENSIVITY		
+1 2 mirror kept_ratio 0		UNDECIDED	None	None	algebra,information,order	algebra,information,order
+1 2 mirror kept_ratio 3		UNDECIDED	None	None		
+1 2 mirror kept_ratio 4		UNDECIDED	None	None		
+1 2 mirror junction -2		UNDECIDED	None	None		
+1 2 mirror junction 0		UNDECIDED	None	None		
+1 2 mirror junction 3		UNDECIDED	None	None		algebra,information,order
+1 2 mirror junction 4		UNDECIDED	None	None		algebra,information,order
+1 2 mirror measure_term -2		UNDECIDED	None	None		
+1 2 mirror measure_term 0		UNDECIDED	None	None		
+1 2 mirror measure_term 3		UNDECIDED	None	None		
+1 2 mirror measure_term 4		UNDECIDED	None	None		
+1 3 ours measured -2		UNDECIDED	None	None		
+1 3 ours measured 0		UNDECIDED	None	None		
+1 3 ours measured 3		UNDECIDED	None	None		
+1 3 ours measured 4		UNDECIDED	None	None		
+1 3 ours kept_ratio -2	row	CONDITIONAL	True	EXTENSIVITY		
+1 3 ours kept_ratio 0		UNDECIDED	None	None	algebra,information,order	algebra,information,order
+1 3 ours kept_ratio 3		UNDECIDED	None	None		
+1 3 ours kept_ratio 4		UNDECIDED	None	None		
+1 3 ours junction -2		UNDECIDED	None	None		
+1 3 ours junction 0		UNDECIDED	None	None		
+1 3 ours junction 3		UNDECIDED	None	None		algebra,information,order
+1 3 ours junction 4		UNDECIDED	None	None		algebra,information,order
+1 3 ours measure_term -2		UNDECIDED	None	None		
+1 3 ours measure_term 0		UNDECIDED	None	None		
+1 3 ours measure_term 3		UNDECIDED	None	None		
+1 3 ours measure_term 4		UNDECIDED	None	None		
+1 3 min measured -2		UNDECIDED	None	None		
+1 3 min measured 0		UNDECIDED	None	None		
+1 3 min measured 3		UNDECIDED	None	None		
+1 3 min measured 4		UNDECIDED	None	None		
+1 3 min kept_ratio -2	row	CONDITIONAL	True	EXTENSIVITY		
+1 3 min kept_ratio 0		UNDECIDED	None	None	algebra,information,order	algebra,information,order
+1 3 min kept_ratio 3		UNDECIDED	None	None		
+1 3 min kept_ratio 4		UNDECIDED	None	None		
+1 3 min junction -2		UNDECIDED	None	None		
+1 3 min junction 0		UNDECIDED	None	None		
+1 3 min junction 3		UNDECIDED	None	None		algebra,information,order
+1 3 min junction 4		UNDECIDED	None	None		algebra,information,order
+1 3 min measure_term -2		UNDECIDED	None	None		
+1 3 min measure_term 0		UNDECIDED	None	None		
+1 3 min measure_term 3		UNDECIDED	None	None		
+1 3 min measure_term 4		UNDECIDED	None	None		
+1 3 mirror measured -2		UNDECIDED	None	None		
+1 3 mirror measured 0		UNDECIDED	None	None		
+1 3 mirror measured 3		UNDECIDED	None	None		
+1 3 mirror measured 4		UNDECIDED	None	None		
+1 3 mirror kept_ratio -2	row	CONDITIONAL	True	EXTENSIVITY		
+1 3 mirror kept_ratio 0		UNDECIDED	None	None	algebra,information,order	algebra,information,order
+1 3 mirror kept_ratio 3		UNDECIDED	None	None		
+1 3 mirror kept_ratio 4		UNDECIDED	None	None		
+1 3 mirror junction -2		UNDECIDED	None	None		
+1 3 mirror junction 0		UNDECIDED	None	None		
+1 3 mirror junction 3		UNDECIDED	None	None		algebra,information,order
+1 3 mirror junction 4		UNDECIDED	None	None		algebra,information,order
+1 3 mirror measure_term -2		UNDECIDED	None	None		
+1 3 mirror measure_term 0		UNDECIDED	None	None		
+1 3 mirror measure_term 3		UNDECIDED	None	None		
+1 3 mirror measure_term 4		UNDECIDED	None	None		

@@ -1,0 +1,52 @@
+{
+ "Q2b": {
+  "cell": [
+   1,
+   0,
+   "ours",
+   "kept_ratio",
+   -2
+  ],
+  "meaning": "control: the 2b row itself (one 2b step, a quarter)"
+ },
+ "U2b": {
+  "cell": [
+   1,
+   0,
+   "ours",
+   "kept_ratio",
+   0
+  ],
+  "meaning": "2b with our content under the kept ratio"
+ },
+ "M2b": {
+  "cell": [
+   1,
+   0,
+   "ours",
+   "measure_term",
+   0
+  ],
+  "meaning": "2b's offset its own measure term, our content (O5)"
+ },
+ "P2ours": {
+  "cell": [
+   0,
+   0,
+   "ours",
+   "junction",
+   0
+  ],
+  "meaning": "position 2's side carrying our field content"
+ },
+ "P2x": {
+  "cell": [
+   0,
+   0,
+   "ours",
+   "junction",
+   3
+  ],
+  "meaning": "position 2 read as x: eight times our content"
+ }
+}

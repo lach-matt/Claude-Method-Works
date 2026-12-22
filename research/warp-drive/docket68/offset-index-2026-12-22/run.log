@@ -1,0 +1,8 @@
+Q2b  CONDITIONAL  True  null
+U2b  UNDECIDED  None  {"exact_rows": ["algebra", "information", "order"], "all_rows": ["algebra", "information", "order"], "saturation": ["algebra", "geometry", "information", "order", "statistics"]}
+M2b  UNDECIDED  None  {"exact_rows": [], "all_rows": [], "saturation": ["algebra", "geometry", "information", "order", "statistics"]}
+P2ours  UNDECIDED  None  {"exact_rows": [], "all_rows": [], "saturation": ["algebra", "geometry", "information", "order", "statistics"]}
+P2x  UNDECIDED  None  {"exact_rows": [], "all_rows": [], "saturation": ["algebra", "geometry", "information", "order", "statistics"]}
+census {'CONDITIONAL True': 24, 'UNDECIDED None': 360}
+demanded by the exact rows: []
+rc=0
