@@ -17,6 +17,7 @@ through the paper's own check; deduced where marked; not verified by a separate 
      with alpha^2 = 1 and range 88.1 um, is excluded.  Lee et al. 2020 exclude it above 38.6 um and Kapner et al. 2007
      above 56 um; at 88.1 um the 2020 limit is alpha^2 < 0.099 (the paper's reading of the published curve).  At 621
      the two ranges were re-read in the two abstracts (verified); the 0.099 was not (Fig. 5 prints it in no words).
+     At 622 it and the 2.40 were reproduced from the dissertation's Table 11.4 (t3_powerlaw_top K2): verified.
   J3 (computed) The record's tie at coefficient 1 is excluded too, by another term.  ell = lam L_DE; at lam = 1 it is
      88.1 um, 6.3 times the window's top, 13.964 um (lam_top = 0.1585), the bound the one-plane correction's power law
      sets (b6p_scale S4, Adelberger et al.; verified at 621: Table I's k = 3, 1.3e-4 at 68 %, and MK eq. (41)).

@@ -166,3 +166,21 @@ figure is in the cypher program, and neither goes into it until the PDF is re-re
 **A confidence the comparison mixes.** The Yukawa limits are 95 %. The window's top is 68 %, Table I's only level.
 The odd scalar's 14.86 μm lies 6.4 % above that top, so its exclusion is a 68 % one. T3, which refits the 2020 data
 for k = 3, is where a 95 % top would come from.
+
+## 622: the curve's figures, and T3's sources
+
+The two figures 621 could not re-read are now verified against a primary source. J. G. Lee's dissertation (University
+of Washington 2020, *A Fourier-Bessel Test of the Gravitational Inverse-Square Law*, ResearchWorks, read through the
+alphaXiv connector; not downloaded, so no md5) prints the 2020 fit as Table 11.4: α* ± σ_α and |α₉₅| at 66 ranges
+from 5 μm to 8.9 mm.
+
+| figure | the paper's reading of Fig. 5 | from Table 11.4 (log-log interpolation) | verdict |
+|---|---|---|---|
+| strength 1 crossing | 38.57 μm | 38.63 μm (the PRL prints 38.6) | verified |
+| \|α₉₅\| at 88.1 μm | 0.0991 | 0.0992 | verified |
+| \|α₉₅\| at 30.9 μm | 2.4032 | 2.414 | verified |
+
+The table agrees with the PRL wherever both print: χ² = 274.99 with ν = 285, P = 0.654, the best Yukawa Δχ² = 3.3
+at λ = 7.1 μm. T3's other sources: the PRL's supplement is paywalled here (HTTP 401), and the review of Murata,
+Fujiie and Suzuki (arXiv:2605.18212v2) gives power-law limits only as "illustrative reconstructions" from point-mass
+approximations, which its authors distinguish from confidence limits. Neither is used for a bound.

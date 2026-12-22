@@ -960,6 +960,23 @@ its reading of coefficient 1 as excluded. No register row moves.
   Yukawa limits are 95 %, the top 68 %. The odd scalar is 6.4 % over the top, so its exclusion holds at 68 % only;
   a 95 % top is T3's.
 
+**Item 622, T3: the 2020 data against the window's top** (`lemmas/t3_powerlaw_top.py` K0–K5, selftest 6/6, mutants
+3/3). T3 asks whether Lee et al. 2020 sharpen the window's top, which the one-plane power law sets at 13.964 μm from
+Adelberger et al.'s 68 % bound. They cannot. No row moves.
+- **The fit that exists (READ).** No power-law fit of the 2020 data is published. The PRL prints Yukawa limits only,
+  and its supplement is paywalled here. A 2026 review gives power-law limits only as point-mass reconstructions, not
+  confidence limits. Lee's dissertation prints the fit itself, α* ± σ_α at 66 ranges (Table 11.4). It reproduces the
+  PRL's 38.6 μm, and it verifies the curve's 0.099 and 2.40 that 621 could not re-read.
+- **The floor (computed).** A power law is a sum of Yukawa terms, (1 mm/r)² = ∫ λ⁻³ e^(−r/λ) dλ. So the data's
+  sensitivity to it is at best ∫ λ⁻³/σ_α dλ, whatever the correlations between ranges: σ(β₃) ≥ 1.58e-4.
+- **What it decides (deduced).** That is looser than the 2007 data's 1.3e-4. A top from the 2020 data alone is at
+  least 15.4 μm at 1σ, or 21.5 μm at 1.96σ, so the window's top stays 13.964 μm. Combined with 2007's fit, the 68 %
+  top could fall no lower than 12.3 μm, if 2007's bound is its 1σ about zero. So Casimir's 7.43 μm, the pair's 8.24
+  μm and the Majorana fermion's 11.35 μm stay inside however the two combine. Only "two" (13.50 μm) and the odd
+  scalar (14.86 μm) could move.
+- **What is left.** A 95 % top needs a power-law fit of the data themselves. The 2020 torques are printed (95 runs);
+  a refit needs the Fourier-Bessel model of both test masses as well. The cypher program's window is unchanged.
+
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and
 withdraws its own word "free": ℓ is not yet fixed, which is a statement about the board, not the theory. No runs.
