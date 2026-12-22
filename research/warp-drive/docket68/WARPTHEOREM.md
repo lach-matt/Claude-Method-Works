@@ -928,9 +928,9 @@ moves; no row's status does.
   again; its mutant `mixed_inputs` restores the old set and is caught. `settle_large` E3 (4.2e-18) and `g0_small` Z6
   (6.1e-13) follow. 618's restatement at mixed inputs is superseded.
 
-**Item 620, T2: the tie's length against the paper's 88.1 μm** (`lemmas/t2_vacuum_length.py` J0–J5, selftest 6/6,
-mutants 2/2). T2 compares the dark-energy tie with the hierarchy paper's vacuum length and its reading of coefficient
-1 as excluded. No register row moves.
+**Item 620, T2: the tie's length against the paper's 88.1 μm** (`lemmas/t2_vacuum_length.py` J0–J6, selftest 7/7,
+mutants 2/2; sources verified at 621). T2 compares the dark-energy tie with the hierarchy paper's vacuum length and
+its reading of coefficient 1 as excluded. No register row moves.
 - **One length (computed).** The paper's vacuum range, ħ/(ρ_Λ^(1/4) c) = 88.11 μm, and the record's L_DE =
   (ħc/ρ_Λc²)^(1/4) = 88.10 μm are one definition, 0.02 % apart by the density's rounding (`verify-619`). The paper's
   other convention, 39.4 μm, drops the 8π the record's ρ_Λ carries.
@@ -947,6 +947,14 @@ mutants 2/2). T2 compares the dark-energy tie with the hierarchy paper's vacuum 
   power law; whether newer data sharpen it is T3.
 - **For you (not applied).** The statement quotes the tie at Casimir's 7.43 μm without naming the coefficient. Since
   614 the geometry's own coefficient gives 8.24 to 13.50 μm inside the window.
+- **The sources (verified, 621; `verify-619/VERIFY-SOURCES.md`, section 621).** Each was re-read at its source:
+  - Lee's 38.6 μm and Kapner's 56 μm and 85 μm, from their abstracts;
+  - Adelberger's β₃ ≤ 1.3e-4 at 68 % (Table I) and Maartens–Koyama eq. (41), which together set the top;
+  - Planck 2018's H₀ and Ω_Λ, giving L_DE = 88.11 μm (87.5 to 88.7 μm at 1σ).
+  The curve's 0.099 and 2.40 are the paper's reading of a figure: they were not re-read (arxiv.org is refused here) and
+  nothing rests on them. The 38.6 μm alone puts every candidate inside the allowed region (J6). One qualifier: the
+  Yukawa limits are 95 %, the top 68 %. The odd scalar is 6.4 % over the top, so its exclusion holds at 68 % only;
+  a 95 % top is T3's.
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and

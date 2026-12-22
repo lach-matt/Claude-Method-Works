@@ -15,25 +15,33 @@ through the paper's own check; deduced where marked; not verified by a separate 
      use it (its rho_L carries 8 pi G).
   J2 (READ, through the paper) The paper's reading of coefficient 1: a field of gravitational strength, a Yukawa term
      with alpha^2 = 1 and range 88.1 um, is excluded.  Lee et al. 2020 exclude it above 38.6 um and Kapner et al. 2007
-     above 56 um; at 88.1 um the 2020 limit is alpha^2 < 0.099 (the paper's reading of the published curve).
+     above 56 um; at 88.1 um the 2020 limit is alpha^2 < 0.099 (the paper's reading of the published curve).  At 621
+     the two ranges were re-read in the two abstracts (verified); the 0.099 was not (Fig. 5 prints it in no words).
   J3 (computed) The record's tie at coefficient 1 is excluded too, by another term.  ell = lam L_DE; at lam = 1 it is
      88.1 um, 6.3 times the window's top, 13.964 um (lam_top = 0.1585), the bound the one-plane correction's power law
-     sets (b6p_scale S4, Adelberger et al.).  The record's coefficients all sit an order of magnitude lower:
+     sets (b6p_scale S4, Adelberger et al.; verified at 621: Table I's k = 3, 1.3e-4 at 68 %, and MK eq. (41)).
+     The record's coefficients all sit an order of magnitude lower:
        - Casimir's parallel-plate lam_C = 0.0843, 7.43 um (ell_de D3, the statement's dark-energy tie);
        - the measure term (ell_cocycle C4): the even-and-odd pair 0.0936, 8.24 um; a Majorana fermion 0.1288, 11.35
          um; two 0.1532, 13.50 um; inside the window;
        - an odd scalar alone 0.1687, 14.86 um, above the top: the one candidate the window excludes.
   J4 (computed; READ through the paper) The paper's exclusion does not reach the record's coefficients.  Every
      candidate length lies below 30.9 um, where the 2020 curve's first vertex already allows alpha^2 up to 2.40; the
-     published crossing of strength 1 is 38.6 um.  So were the bulk's correction a Yukawa term of strength 1 and range
-     ell, the torsion balance would not exclude any of them.  The bound that binds them is the window's top, a power
-     law; whether the 2020 data sharpen it is T3.
+     published crossing of strength 1 is 38.6 um, and that alone, verified in the abstract, carries the conclusion
+     (J6); the vertex is the paper's reading, not re-read here.  So were the bulk's correction a Yukawa term of
+     strength 1 and range ell, the torsion balance would not exclude any of them.  The bound that binds them is the
+     window's top, a power law; whether the 2020 data sharpen it is T3.
   J5 (deduced) What it decides.  No row moves.  The paper's 88.1 um is the record's L_DE, the tie's scale at
      coefficient 1.  Both exclude coefficient 1, the paper by a Yukawa limit and the record by the power-law window,
      and the two exclusions agree.  The record's coefficients are calculable since 614, and each lies inside the window
      except the odd scalar's.  One note for M, not applied: the statement quotes the dark-energy tie at Casimir's 7.43
      um, the parallel-plate coefficient (ell_de D3); since 614 the geometry's own coefficient gives 8.24 to 13.50 um
      inside the window, and the statement does not yet say which coefficient its 7.43 um uses.
+  J6 (verified, 621) What T2 rests on, each re-read at its source (verify-619/VERIFY-SOURCES.md, section 621): every
+     candidate length lies below Lee's 38.6 um, so strength 1 is allowed at all of them; the window's top is
+     sqrt(1.5 beta_3) mm at Adelberger's 68 % beta_3 = 1.3e-4; and L_DE is Planck 2018's.  The comparison mixes two
+     confidences: the Yukawa limits are 95 %, the top 68 %, and the odd scalar's 14.86 um lies 6.4 % above that top,
+     so its exclusion is a 68 % one.  A 95 % top is T3's (the 2020 data refitted for k = 3).
 
 Imports the paper's check.py and ell_cocycle.py (and through it ell_de.py and p2_gravity.py) by path.
 python3 t2_vacuum_length.py [--selftest | --mutants]
@@ -54,6 +62,8 @@ RULINGS = os.path.join(D68, "M-RULINGS-2026-10-03.md")
 MUT = {}
 WORDS = ((551, "Let us assign all 4 to task when the project here is resumed"), (618, "continue with T2"))
 ELL_TOP = 13.964e-6                       # the window's top (ell_fix X2; b6p_scale S4)
+LEE_ABS = 38.6e-6                         # Lee et al. 2020, abstract: verified 621
+BETA3_68 = 1.3e-4                         # Adelberger et al. 2007, Table I, k = 3, 68 %: verified 621
 _MOD = {}
 
 
@@ -152,6 +162,10 @@ def checks(o):
     add("J4 every candidate but coefficient 1 lies below the 2020 curve's first vertex, where alpha^2 < 2.40 > 1",
         all(v["ell"] * 1e6 < p["first"][0] for k, v in c.items() if k != "one") and p["first"][1] > 1
         and c["one"]["ell"] > p["lee_cross"])
+    add("J6 verified figures alone: every candidate below 38.6 um; top sqrt(1.5 beta_3) mm; odd scalar 6.4 % over",
+        all(v["ell"] < LEE_ABS for k, v in c.items() if k != "one")
+        and abs(math.sqrt(1.5 * BETA3_68) * 1e-3 / ELL_TOP - 1) < 1e-4
+        and "%.3f" % (c["D"]["ell"] / ELL_TOP) == "1.064")
     return res
 
 

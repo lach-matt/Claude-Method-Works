@@ -128,3 +128,41 @@ So the difference T1 found, 0.611 against 0.661 nm, is a few per cent, deep insi
   window as [6.11e-10, 1.3964e-05] m, the floor at the run's mixed inputs. No decision moves with it. The class
   boundary that decides is 2.02 μm, and the floor appears only in a locator's text. But under 619 it should carry one
   edition and its band.
+
+## 621: T2's outside inputs
+
+Item 621, "Continue with T2". Under 619, T2's outside inputs were re-read at their sources before T2 is reported, on
+2026-12-22, through the Parallel fetch connector (arxiv.org itself is refused by the proxy here).
+
+| input | T2 uses | verdict |
+|---|---|---|
+| Lee et al. 2020, arXiv:2002.11761, abstract | strength 1 excluded above 38.6 μm, 95 % | verified |
+| Kapner et al. 2007, arXiv:hep-ph/0611184, abstract | above 56 μm, 95 %; λ_d ≈ 85 μm | verified |
+| Adelberger et al. 2007, hep-ph/0611223v3, (18), Table I | k = 3, \|β₃\| ≤ 1.3e-4, 68 % | verified |
+| Maartens, Koyama, arXiv:1004.3962v2, eq. (41) | V = GM/r (1 + 2ℓ²/3r²) | verified |
+| Planck 2018 VI, arXiv:1807.06209v4, (14), (15) | H₀ 67.36 ± 0.54, Ω_Λ 0.6847 ± 0.0073 | verified |
+| Lee et al. 2020, Fig. 5, lower panel | 0.099 at 88.1 μm; 2.40 at 30.9 μm | **not re-read here** |
+
+What each source prints, as fetched:
+- Lee 2020: "limiting with 95% confidence any gravitational-strength Yukawa interactions to ranges < 38.6 μm".
+- Kapner 2007: "the inverse-square law holds (|α| ≤ 1) down to a length scale λ = 56 μm"; "λ_d ... ≈ 85 μm".
+- Adelberger 2007: "TABLE I: 68% confidence laboratory constraints on power-law potentials ... 3 1.3 × 10⁻⁴".
+- Maartens, Koyama: "V(r) ≈ GM/r (1 + 2ℓ²/3r²), (41)", for r ≫ ℓ on one RS brane.
+- Planck 2018: "H₀ = (67.36 ± 0.54)" (14) and "Ω_Λ = 0.6847 ± 0.0073" (15), "68 %, TT,TE,EE+lowE+lensing".
+- Lee 2020, Fig. 5: a curve, printed in no words.
+
+Computed from the verified figures (CODATA 2018 G, ħ, c): ρ_Λ = 5.2447e-10 J/m³, so L_DE = (ħc/ρ_Λ)^(1/4) =
+88.11 μm and ρ_Λ^(1/4) = 2.239 meV, 87.53 to 88.71 μm across Planck's 1σ. Kapner's 3.8 keV/cm³ gives 84.9 μm, their
+85 μm: the same length at an older density. The window's top √(1.5 β₃) mm = 13.964 μm (MK (41) set equal to (18) at
+k = 3).
+
+**The one figure not re-read.** The curve's figures are the paper's own reading of Fig. 5's vector paths
+(`source/readcurve.py`, arXiv:2002.11761v1, md5 ae249dcc6ea6fcc355e8851ed107b61d), tested by its crossings: 38.57 μm
+against the printed 38.6, 55.55 μm against the printed 56. The PDF is not held here, and arxiv.org is refused, so the
+md5 and the reading could not be repeated. Nothing in T2's result rests on them. That the record's lengths, 7.43 to
+14.86 μm, are not excluded at strength 1 follows from the abstract alone (ranges below 38.6 μm are allowed). Neither
+figure is in the cypher program, and neither goes into it until the PDF is re-read.
+
+**A confidence the comparison mixes.** The Yukawa limits are 95 %. The window's top is 68 %, Table I's only level.
+The odd scalar's 14.86 μm lies 6.4 % above that top, so its exclusion is a 68 % one. T3, which refits the 2020 data
+for k = 3, is where a 95 % top would come from.
