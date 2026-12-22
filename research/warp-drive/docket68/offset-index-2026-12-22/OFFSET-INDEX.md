@@ -64,7 +64,8 @@ The binding, its validator and tests, and the fifteen works went into the collab
 fourteen works in the bibliography index and the graph, and Casimir 1948 in the literature note only, because it has
 no DOI or arXiv identifier. Its log is `research_log/2026-12-22-offset-index-and-works.md` there. The change is
 PR #50 of lach-matt/warp-theory-collaboration, merged at main 0edb11e with a tree identical to the tested head
-2edb60a: acceptance 33/33, 1,108 unit tests, CI green on the PR (`../collab/HANDOFF-LEDGER.md` CW-125).
+2edb60a: acceptance 33/33, 1,108 unit tests, CI green on the PR (`../collab/HANDOFF-LEDGER.md` CW-125). GitHub
+did not start main's own push run, on the first attempt or a re-run, citing the account's billing.
 
 Limits:
 

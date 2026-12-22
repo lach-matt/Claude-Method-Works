@@ -868,10 +868,12 @@ to agree. No register row moves.
 - **Integrated into the cypher program (your 614 and 616).** The index is in the collaboration's program as
   `index.offset-index`, a five-coordinate binding over the 384-cell box. It has 24 exact unit-cell rows and position
   2's two readings as uncertain rows. A validator recomputes every row from the three rules, and there are ten
-  tests. Merged as PR #50 at main 0edb11e (tree identical to the tested head), acceptance 33/33, CI green
-  (`collab/HANDOFF-LEDGER.md` CW-125). The program's census finds 24 true, exactly the rows, and 360 undecided.
-  Our content on a 2b cell is admitted by algebra, information and order and refused by geometry and statistics:
-  the 4^−i rule, seen from inside the program. The fifteen works went in with it:
+  tests. Merged as PR #50 at main 0edb11e (tree identical to the tested head), acceptance 33/33, CI green on the
+  PR head (`collab/HANDOFF-LEDGER.md` CW-125). GitHub did not start main's own push run, twice: the account's
+  payments or spending limit, which only you can settle in its billing settings. The program's census finds 24
+  true, exactly the rows, and 360 undecided. Our content on a 2b cell is admitted by algebra, information and
+  order and refused by geometry and statistics: the 4^−i rule, seen from inside the program. The fifteen works
+  went in with it:
   - fourteen are in its bibliography index and graph;
   - Casimir 1948 is in the literature note only, having no DOI or arXiv identifier;
   - two errors in the working list, the Naylor–Sasaki DOI and the Cognola–Elizalde–Zerbini title, were corrected
