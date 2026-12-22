@@ -1298,6 +1298,9 @@ _MD_INLINE = [
     (re.compile(r"\[([^\]]+)\]\(((?:https?://|mailto:|#|\.{0,2}/)[^)\s]+)\)"), lambda m, ctx: '<a href="%s" target="_blank" rel="noopener noreferrer">%s</a>' % (m.group(2), m.group(1))),
     (re.compile(r"`([^`]+)`"), lambda m, ctx: "<code>%s</code>" % m.group(1)),
     (re.compile(r"\*\*\*(.+?)\*\*\*"), lambda m, ctx: "<b><i>%s</i></b>" % m.group(1)),
+    # ***Label.** text*: a bold label opening an italic run, as the Löwdin paper sets its captions, nested as
+    # GitHub nests it. The two rules below read it as <b><i>Label.</b> text</i>, which no parser nests as written
+    (re.compile(r"\*\*\*(.+?)\*\*(?!\*)(.+?)(?<![\s*])\*(?![\w*])"), lambda m, ctx: "<i><b>%s</b>%s</i>" % (m.group(1), m.group(2))),
     (re.compile(r"\*\*(.+?)\*\*"), lambda m, ctx: "<b>%s</b>" % m.group(1)),
     (re.compile(r"(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?![\w*])"), lambda m, ctx: "<i>%s</i>" % m.group(1)),
 ]
@@ -1359,6 +1362,67 @@ def _table_cells(row):
 
 # the longest cell a column may hold, as text, and still be set on one line (md_to_html)
 PROSE_CELL = 40
+
+# A paper's figure, as the papers write one: an image in a paragraph of its own with its caption the paragraph
+# under it, the one that opens "Figure N" or "Fig. N" (plain, bold, italic or both), or the caption after the
+# image in the image's own paragraph. Set as <figure> with the caption its <figcaption>, which is what it is,
+# and an image the paper gives no alt text takes its caption as alt, cut as a page's description is cut: the
+# image and the text that says what it shows, as Bing's guidelines ask ("alt text", "captions", "semantic HTML
+# elements"). Until 2026-12-22 none of the 61 images on the papers' pages sat in a <figure> and 51 had an empty
+# alt. A list of figures, an item each (a label, the image, its caption), fills each image's alt from its item.
+# A paper that writes its caption as the image's alt text, as pandoc reads one (![**Figure 1.** caption](f.png)
+# alone in its paragraph: the closure-beyond paper's four), has that text set as the caption too: its PDF prints
+# it, and the site had shown it to no reader. An alt that is a bare label ("Figure 1b") is not a caption
+_FIG_LABEL = r"(?:<[bi]>)*\s*Fig(?:ure|\.)\s*\d"
+_FIG_IMGS = re.compile(r"\A<p>((?:<img [^>]*>\s*)+)</p>\Z")
+_FIG_CAP = re.compile(r"\A<p>(%s.*)</p>\Z" % _FIG_LABEL, re.S)
+_FIG_ONE = re.compile(r"\A<p>((?:<img [^>]*>\s*)+)(%s.*)</p>\Z" % _FIG_LABEL, re.S)
+_FIG_ALT = re.compile(r'\A<p>(<img [^>]*\balt="(Fig(?:ure|\.)\s*\d+[a-z]?\.?)( [^"]*[^"\s][^"]*)"[^>]*>)</p>\Z')
+# the figures so set over every page, the selftest's count: measured at the build of 2026-12-22
+PAGE_FIGURES = 57
+
+
+def _alt_from(fragment, caption):
+    return fragment.replace(' alt=""', ' alt="%s"' % _attr(_clip(_text_of(caption))))
+
+
+def _figures(blocks):
+    """md_to_html's blocks with each figure set as one, as the note above says."""
+    out, i = [], 0
+    while i < len(blocks):
+        b = blocks[i]
+        one, imgs = _FIG_ONE.match(b), _FIG_IMGS.match(b)
+        cap = _FIG_CAP.match(blocks[i + 1]) if imgs and i + 1 < len(blocks) else None
+        if one or cap:
+            im, c = (one.group(1), one.group(2)) if one else (imgs.group(1), cap.group(1))
+            out.append("<figure>%s<figcaption>%s</figcaption></figure>" % (_alt_from(im.strip(), c), c.strip()))
+            i += 1 if one else 2
+            continue
+        alone = _FIG_ALT.match(b)
+        if alone:
+            out.append("<figure>%s<figcaption><b>%s</b>%s</figcaption></figure>" % alone.groups())
+            i += 1
+            continue
+        if b.startswith(("<ul>", "<ol>")):
+            b = re.sub(r"<li>(.*?)</li>", lambda m: "<li>%s</li>" % (
+                _alt_from(m.group(1), re.sub(r"<img [^>]*>", "", m.group(1)))
+                if re.match(_FIG_LABEL, m.group(1)) and m.group(1).count("<img ") == 1 else m.group(1)), b, flags=re.S)
+        out.append(b)
+        i += 1
+    return out
+
+
+# A title's subtitle, as two papers write one: the heading straight under the title and two or more levels
+# below it ("# Title", then "### Subtitle"). As a heading it skips a level of the page's outline, an <h1> and
+# then an <h3>, which Bing's guidelines ask a page not to do ("logical <H1> – <H6> heading hierarchy"), and it
+# heads no section. So the two are set as the title's <hgroup>, the subtitle a paragraph in it keeping its
+# id: the paper's headings still name it, and its contents still link to it
+_SUBTITLE = re.compile(r"\A(\s*<h1\b[^>]*>.*?</h1>)\s*<h([3-6])( id=\"[^\"]*\")?>(.*?)</h\2>", re.S)
+
+
+def _subtitle(html):
+    return _SUBTITLE.sub(lambda m: '<hgroup>%s\n<p class="subtitle"%s>%s</p></hgroup>' % (m.group(1).strip(), m.group(3) or "", m.group(4)),
+                         html, count=1)
 
 
 def md_to_html(text, ctx):
@@ -1466,7 +1530,7 @@ def md_to_html(text, ctx):
         para.append(ln)
         i += 1
     flush()
-    return "\n".join(out), headings
+    return _subtitle("\n".join(_figures(out))), headings
 
 
 def _ledger_figure(name, archive_hint):
@@ -1961,7 +2025,9 @@ def edition_record(rel, spec, path, raw, out_dir=OUT, write=True, log=print, wr=
         raise RuntimeError("pandoc is not on the path, and the edition's renderer needs it to build %s" % spec["short"])
     front_md, pieces = edition_split(text)
     bodies = edition_render([front_md] + [c["md"] for c in pieces], renderer)
-    front = bodies[0]
+    # the title block as the renderer sets it, its subtitle in the title's <hgroup> (_subtitle); its headings
+    # are read from the render itself, so that they name the subtitle as the other papers' headings do
+    front = _subtitle(bodies[0])
     pdir = "%s/%s" % (PAGES_DIR, slug)
     contents, texts, files = [], {}, {}
     part = None
@@ -2018,7 +2084,7 @@ def edition_record(rel, spec, path, raw, out_dir=OUT, write=True, log=print, wr=
     # the guard over the source and over every string the render ships, each with this paper's own terms
     left = sorted(set(unexcused_hits(text, own)).union(*(unexcused_hits(h, own) for h in [front] + list(texts.values()))),
                   key=PRIVATE_PATTERNS.index)
-    h1 = next((h for h in _headings_of(front) if h["level"] == 1), None)
+    h1 = next((h for h in _headings_of(bodies[0]) if h["level"] == 1), None)
     n = collections.Counter(e["kind"] for e in contents)
     return {
         "slug": slug, "short": spec["short"],
@@ -2031,7 +2097,7 @@ def edition_record(rel, spec, path, raw, out_dir=OUT, write=True, log=print, wr=
         "md5_recorded": None,
         "tree": {"path": public_path(rel), "commit": research_commit(rel, wr)},
         "words": len(text.split()),
-        "headings": _headings_of(front),
+        "headings": _headings_of(bodies[0]),
         "figures": [],
         "arxiv": sorted({m.group(1) for m in ARXIV_NEW.finditer(text)} | {m.group(1) for m in ARXIV_OLD.finditer(text)}),
         "doi": sorted({m.group(1).rstrip(".") for m in DOI_RX.finditer(text)}),
@@ -6195,10 +6261,22 @@ def selftest(warp_root=WARP_ROOT):
               ([rel for rel, t in html_pages.items() if len(re.findall(r"<h1\b", t)) != 1],
                [rel for rel, t in html_pages.items() if not DESCRIPTION_MIN <= len(desc_of(t)) <= DESCRIPTION_CHARS], len(html_pages)),
               ([], [], len(chapter_pages) + len(held_papers) + 2))
+        # What Bing's guidelines ask of a page's structure besides (2026-12-22): an outline of headings that skips no level
+        # going down, and alt text on every image, each figure set with its caption. Every page, the explorer's among them
+        def skipped(t):
+            lv = [int(x) for x in re.findall(r"<h([1-6])\b", t[t.find("<body"):])]
+            return [(a, b) for a, b in zip(lv, lv[1:]) if b > a + 1]
+        no_alt = lambda t: re.findall(r'<img\b(?![^>]*\balt="[^"]+")[^>]*>', t)
+        check("pages: no page skips a heading level going down, every image carries alt text, and every figure its caption; "
+              "an <h3> under the <h1>, an empty alt and an image with none fail (negative controls)",
+              ([rel for rel, t in html_pages.items() if skipped(t)], [rel for rel, t in html_pages.items() if no_alt(t)],
+               sum(t.count("<figure>") for t in html_pages.values()), sum(t.count("<figcaption>") for t in html_pages.values()),
+               skipped("<body><h1>T</h1><h3>S</h3>"), len(no_alt('<img src="a.png" alt=""><img src="b.png">'))),
+              ([], [], PAGE_FIGURES, PAGE_FIGURES, [(1, 3)], 2))
         check("pages: on disk every plain file is the one data/papers.js makes, byte for byte",
               [rel for rel, b in pages.items() if not (_page_dest(rel, OUT) and os.path.isfile(_page_dest(rel, OUT)) and open(_page_dest(rel, OUT), "rb").read() == b)], [])
-        check("pages: the explorer's own page links the list in its markup, where a crawler that runs no script finds it, names its own address as canonical, and asks for the fonts the plain pages ask for",
-              ('href="%s"' % PAGES_LIST in home, '<link rel="canonical" href="%s">' % SITE_URL in home, SITE_FONTS in home), (True, True, True))
+        check("pages: the explorer's own page links the list in its header, where a crawler that runs no script finds it and not only in a closed dialog, names its own address as canonical, and asks for the fonts the plain pages ask for",
+              (bool(re.search(r'<header id="topbar">(?:(?!</header>).)*<a [^>]*href="%s"' % re.escape(PAGES_LIST), home, re.S)), '<link rel="canonical" href="%s">' % SITE_URL in home, SITE_FONTS in home), (True, True, True))
         check("pages: a paper that prints no date and is not in the table gets none whatever else its text dates, and a description is cut at a word and marked",
               (paper_page_meta({"html": "<h1>T</h1>\n<p><b>%s</b> — Independent</p>\n<hr>\n<p>Received 3 March 2021.</p>" % SITE_AUTHOR_NAME})["date"],
                paper_page_meta({"html": "<h1>T</h1>\n<p><b>%s</b></p>\n<p>%s · 3 March 2021</p>\n<hr>" % ("word " * 80, SITE_AUTHOR_NAME)})),
@@ -6241,6 +6319,25 @@ def selftest(warp_root=WARP_ROOT):
           [[8], [6, 2, 4, 3]])
     check("papers: an identifier inside a link's target is left to the link: one anchor, its URL whole",
           [_md_inline(t, {"img": lambda a, b: ""}).count("<a ") for t in ("[Deser](https://arxiv.org/abs/gr-qc/0411023v3)", "[Deser](https://arxiv.org/abs/gr-qc/0411023)", "see gr-qc/0411023v3", "doi:10.1007/JHEP02(2016)020.", "X ⊆ cl[L](X); cl[b](X) = X")], [1, 1, 1, 1, 0])
+    check("papers: a figure is set as <figure> with its caption, the caption a paragraph of its own or the image's, and an image with no "
+          "alt text takes its caption; an image with no caption, or a caption the paper gives no label, is left; a caption written as alt text is shown, a bare label is not; a list of figures fills "
+          "each item's alt; a subtitle two levels under the title is set in its <hgroup>, one level under it is not; ***Label.** text* nests",
+          (_figures(['<p><img src="a.png" alt=""></p>', '<p><b>Figure 1.</b> A cat &amp; a "dog".</p>', '<p>Text.</p>']),
+           _figures(['<p><img src="b.png" alt="B"> <i>Figure 2. A bird.</i></p>']),
+           _figures(['<p><img src="c.png" alt=""></p>', '<p>Text.</p>']),
+           _figures(['<p><img src="d.png" alt=""></p>', '<p><i>(b) The same.</i></p>']),
+           _figures(['<p><img src="f.png" alt="Figure 5. A cow &amp; a calf." loading="lazy"></p>', '<p><img src="g.png" alt="Figure 1b"></p>']),
+           _figures(['<ul><li>Fig. 3 <img src="e.png" alt=""> — a fish.</li><li>plain</li></ul>']),
+           _subtitle('<h1 id="t">T</h1>\n<h3 id="s">S</h3>\n<h2 id="x">X</h2>'), _subtitle('<h1 id="t">T</h1>\n<h2 id="s">S</h2>'),
+           _md_inline("***Figure 1.** (a) The chain.*", {"img": lambda a, b: ""})),
+          (['<figure><img src="a.png" alt="Figure 1. A cat &amp; a &quot;dog&quot;."><figcaption><b>Figure 1.</b> A cat &amp; a "dog".</figcaption></figure>', '<p>Text.</p>'],
+           ['<figure><img src="b.png" alt="B"><figcaption><i>Figure 2. A bird.</i></figcaption></figure>'],
+           ['<p><img src="c.png" alt=""></p>', '<p>Text.</p>'],
+           ['<p><img src="d.png" alt=""></p>', '<p><i>(b) The same.</i></p>'],
+           ['<figure><img src="f.png" alt="Figure 5. A cow &amp; a calf." loading="lazy"><figcaption><b>Figure 5.</b> A cow &amp; a calf.</figcaption></figure>', '<p><img src="g.png" alt="Figure 1b"></p>'],
+           ['<ul><li>Fig. 3 <img src="e.png" alt="Fig. 3 — a fish."> — a fish.</li><li>plain</li></ul>'],
+           '<hgroup><h1 id="t">T</h1>\n<p class="subtitle" id="s">S</p></hgroup>\n<h2 id="x">X</h2>', '<h1 id="t">T</h1>\n<h2 id="s">S</h2>',
+           "<i><b>Figure 1.</b> (a) The chain.</i>"))
     check("papers: a header that is not flat key: value lines is not taken as front matter, and the text renders whole",
           (_front_matter("---\ntitle: x\n- y\n---\nbody\n"), _front_matter("---\ntitle: \"a \\\"b\\\"\"\nauthor: 'c''d'\n---\nbody\n"), _front_matter("no header\n")),
           (({}, "---\ntitle: x\n- y\n---\nbody\n"), ({"title": 'a "b"', "author": "c'd"}, "body\n"), ({}, "no header\n")))
@@ -6781,7 +6878,7 @@ def verify_edition(q, out_dir=OUT):
     with open(src, "rb") as fh:
         front_md, pieces = edition_split(fh.read().decode("utf-8"))
     bodies = edition_render([front_md] + [c["md"] for c in pieces], renderer)
-    drift = [] if bodies[0] == q["html"] else ["the front matter"]
+    drift = [] if _subtitle(bodies[0]) == q["html"] else ["the front matter"]
     ids = [edition_id(c["kind"], c["label"]) for c in pieces]
     if ids != [e["id"] for e, _p, _n in edition_steps(q)]:
         drift.append("the contents")

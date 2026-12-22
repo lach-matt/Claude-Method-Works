@@ -1518,12 +1518,60 @@ Both are now within it: the explorer's hand-written description is 157 character
 or a chapter's is cut to 160. The same audit run over every page for what the report counts as an
 error found **49 chapter pages with no `<h1>`**, an error Bing had not yet reached; each now has
 one (above). The selftest holds every page, the explorer's among them, to one `<h1>` and a
-description of 25 to 160 characters. Three things the report counts as warnings or notices are
+description of 25 to 160 characters. Two things the report counts as warnings or notices are
 measured and left, each because changing it changes what a page is: 70 titles over 70 characters
-(a page's title names the paper, and six of the eighteen paper titles are longer than that alone), 35 pages
-over 125 KB of HTML (a paper's or a chapter's text on one page; Appendix B's is 1.95 MB), and 51
-of the 61 figures with an empty `alt` (each captioned in the paragraph after it, which is the
-paper's own text; an `alt` would have to repeat the caption or be written for the site).
+(a page's title names the paper, and six of the eighteen paper titles are longer than that alone) and 35 pages
+over 125 KB of HTML (a paper's or a chapter's text on one page; Appendix B's is 1.95 MB). A third,
+51 of the 61 figures with an empty `alt`, was left that morning as well, and repaired the same day
+when the site was read against Bing's guidelines (below).
+
+**What Bing's guidelines ask, 2026-12-22.** The Bing Webmaster Guidelines
+(`bing.com/webmasters/help/webmaster-guidelines-30fba23a`) were read against the site the same day,
+one guideline at a time, and the audit run over all 81 plain pages and the explorer's own.
+**Met as the site was built:** the sitemap lists only canonical addresses (every one of the 81 pages
+names itself as canonical, and the 15 PDFs have no other address), every address it lists is reached
+from the explorer by plain `<a href>` links, it dates what the build can date exactly, and Pages
+sends an `ETag` and a `Last-Modified` with every file; no page carries `noindex`, `nosnippet`,
+`noarchive`, `nocache` or `data-nosnippet`; no two pages share a title or a description; every
+page's structured data names an author, a headline and a date its visible text prints; and no
+address has moved, so there is no redirect to make, and one removed would answer 404. **Repaired,
+three faults and one beside them.** (1) *The explorer's only crawlable link to the papers sat in a
+closed dialog*: its header's Papers control was a button, and the one `<a href>` on the page, to
+the plain list, was inside the Papers dialog, which a crawler reads as hidden. The control is now
+that link: a click opens the dialog as before, a click with a modifier key opens the list, and a
+crawler follows it from the header. The selftest now requires the link inside the header.
+(2) *No figure was marked as one*: none of the 61 images on the papers' pages sat in a `<figure>`,
+and 51 had an empty `alt`. The renderer now sets each image with the caption the paper prints under
+it (the paragraph that opens "Figure N" or "Fig. N", or the rest of the image's own paragraph) as a
+`<figure>` and its `<figcaption>`, and an image the paper gives no `alt` takes its caption as `alt`,
+cut at 160 characters as a description is (`_figures`); a list of figures, an item each, fills each
+item's `alt` from its item. The closure-beyond paper writes its four captions as the images' `alt`
+text, as pandoc reads a caption (`![**Figure 1.** …](…)` alone in its paragraph): its PDF prints
+them, and the site had shown them to no reader, so they are now each figure's caption too. Nothing
+else in the text changes: only the elements that carry it. 57 of the 61 images are now figures with
+their captions, three more are items of the three-body paper's list of figures, every image on every
+page has `alt` text, and the one left as it was is the Löwdin paper's Figure 1b, whose `alt` is the
+paper's own label and whose caption, under it, opens "(b)". (3) *Two pages skipped a
+heading level*: the index paper and the reader's edition both write "# Title" and then "### Subtitle",
+an `<h1>` followed by an `<h3>`. The pair is now the title's `<hgroup>`, the subtitle a paragraph in
+it keeping its id, so the contents still link to it (`_subtitle`); a subtitle one level under its
+title is left as the heading it is. The beside: the Löwdin paper's captions, written `***Figure 1.**
+text*`, rendered as `<b><i>Figure 1.</b> text</i>`, mis-nested; they now nest as GitHub nests them,
+`<i><b>Figure 1.</b> text</i>`. The selftest holds every page to an outline that skips no level, an
+`alt` on every image and a caption on every figure, with negative controls, and the site check
+holds a paper's figures and the index paper's subtitle in a browser. **Not done, and why.**
+*IndexNow* (guidelines 2, 4, 9 and 19), which tells Bing at once when an address is added, changed
+or removed: it needs a key file served from the site and a request to `api.indexnow.org` after each
+deploy, and this session's network refuses both `api.indexnow.org` and `www.bing.com`, so it could
+run only in the Pages workflow or from another machine. It is left for the author to decide; until
+then Bing reads the sitemap's `lastmod`, and Bing Webmaster Tools' URL Submission takes addresses by
+hand. *The explorer's own content is drawn by script* (guideline 8): the element table and the
+indexes are rendered in the browser, and a crawler that runs no script reads the page's controls and
+dialogs. The papers, the site's text, each have their plain page; a page per element would be a new
+part of the site, over a hundred generated pages, which the guidelines' "automatically generated
+content at scale" also weighs against, and it is not built. *Each PDF beside its page* (guideline 6,
+one content at one address): a paper's PDF is the copy the author released, the file a scholarly
+index reads through `citation_pdf_url`, and it stays in the sitemap beside its page.
 
 **Three render defects were found and repaired while these pages were built**, each of which the
 dialog had shown too: a paragraph a paper wraps in `<div class='abstract'>` printed its tags as

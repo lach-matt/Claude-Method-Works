@@ -68,7 +68,7 @@ boot or element load and reports it on the console only, so console errors count
 the harness itself turns away from another host (the fonts). Each scenario has three minutes; one
 that stops responding is reported as failed and the run goes on.
 
-## What it checks — 44 scenarios, 276 checks
+## What it checks — 44 scenarios, 280 checks
 
 Each scenario runs in fresh browser contexts, closed when it ends, so one cannot leak into the next;
 a scenario that throws is reported as a failure and the run goes on.
@@ -151,7 +151,9 @@ a scenario that throws is reported as a failure and the run goes on.
   paper opens from the list at an address of its own, which it names as canonical; its head carries
   the title, the author, the date its byline prints, a description, and its PDF by an absolute
   address in the page's own directory, where it is served whole; its text is the explorer's text
-  word for word; its three figures are served from beside it at the sizes the paper records; its one
+  word for word; its three figures are served from beside it at the sizes the paper records, each set
+as a `<figure>` with its caption and `alt` text, and the index paper's subtitle sits in its title's
+`<hgroup>`, so that its outline skips no level ("What Bing's guidelines ask"); its one
   script element is the JSON-LD block; its links lead to the list, the PDF and itself in the
   explorer; and nothing scrolls sideways, a wide table scrolling in its own frame. The Löwdin
   paper prints no date: its page carries the day it first went onto the site, as its date and as
