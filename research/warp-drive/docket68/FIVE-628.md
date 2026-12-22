@@ -1,0 +1,205 @@
+# The four theorized steps and the one free number: where each stands, and the routes (item 628)
+
+M, 628: "Before we touch What the story still needs explained, we are going to address the four things the record
+names as unproven, and the one free number, which may alter what the story needs to explain".
+
+This is the board's survey, not yet a result. For each of the five it gives:
+- what the record names as theorized;
+- what has changed since the record last looked, which is the N1* session's work merged on main and not yet carried
+  here, plus outside work read today;
+- the routes;
+- the first step;
+- what settling it would change in the story.
+
+Outside sources marked READ were read at source today (alphaXiv); those marked "to read" are named and not yet read.
+Nothing here moves a row.
+
+## 1. σ, the one free number
+
+**What the record says.** Every condition on ℓ is an inequality (380): ℓ_H = 0.667 nm ≤ ℓ ≤ 10.607 μm. Your 606-608
+point the way: ℓ is to be fixed by an observable primordial relation, the pixel of a universe and the primordial
+quantum gravity field's wavelength, and the primordial field's vacuum energy is likely the dark energy. Item 614
+made the tie's coefficient calculable from the measure term of the bulk's fields. It did so under four conditions,
+one of them that every bulk field counts. The bulk graviton was not computed.
+
+**New since.**
+- The window's top stands. Murata, Fujiie and Suzuki's 2026 review of short-range tests (arXiv:2605.18212v2, READ)
+  keeps HUST 2020 as the tightest tabletop bound near 10 μm. For the n = 2 power law, which is the form of the warped
+  correction 2ℓ²/(3r²), it gives Λ < 11 μm. Nothing newer is tighter.
+- No computation of the bulk graviton's measure term on a de Sitter brane in AdS₅ was found. The searches turned up
+  the conformal scalar (Naylor and Sasaki, hep-th/0205277), conformal and massive scalars (Elizalde, Nojiri, Odintsov
+  and Ogushi, hep-th/0209242) and MNSS's conformal fields; none of them does the graviton.
+
+**Route A, the one the board can compute.**
+1. The bulk's law is Einstein's exactly (B8), so the only bulk quantum field is the graviton. It is the primordial
+   gravity field of your 587-588 and 606.
+2. Under your 608, the vacuum energy is the dark energy: no classical offset. Then the graviton's measure term is
+   all of δσ, which fixes λ in δσ = λ⁴ħc/ℓ⁴, and so ℓ.
+3. The computation: the graviton's five transverse-traceless polarizations are massless, minimally coupled fields in
+   AdS₅ with the brane's boundary condition. Their c4 follows by MNSS's zeta-function method, extended from conformal
+   to minimal coupling, with the gauge and ghost modes accounted.
+4. Either result is decisive:
+   - ℓ inside the window: a derived ℓ, and every second and joule of the trip fixed;
+   - ℓ outside: your 608 reading fails at one loop.
+
+**Route B, observation.** New experiments at a few microns (Stanford's optomechanical sensor at 6 μm,
+arXiv:2412.13167; microscale torsion resonators, arXiv:2406.13020; both to read) could lower the top or see the
+deviation. Not the board's to run; they are the check on route A's ℓ.
+
+**First step.** Read MNSS's method for a non-conformal coupling, and the graviton's mode decomposition on a dS
+brane. Then build `ell_graviton.py`, with MNSS's own scalar row as its control.
+
+**In the story.** Every trip time and energy; the size of QB's curvature; whether the Higgs floor binds.
+
+## 2. QB, the quantum bounce
+
+**What the record says** (BOUNCE-PROOF.md section 4):
+- (a) quantum mechanics at Planckian curvature;
+- (b) the minisuperspace off symmetry (BKL);
+- (c) the clock and the unitary extension;
+- (d) the place's naturalness.
+
+QB is COMPUTED-THEORIZED, and 16 rows are PROVED on QB.
+
+**New since (READ today).** Gielen and Menéndez-Pidal show that singularity resolution, and unitarity itself,
+depend on the choice of clock: "Singularity resolution depends on the clock" (arXiv:2005.05357), then 2109.02660 and
+2205.15387.
+- The record's bounce uses the bulk's own clock, conjugate to its cosmological constant (the unimodular clock of
+  2409.03006 and the PRL of 2025).
+- In other clocks the same models can recollapse instead of bouncing.
+- Recent interior work continues the line: 2502.10104, 2508.20794, 2605.01576 (a relational Kantowski-Sachs bounce,
+  2026), 2510.13175. All to read.
+
+So (c) is a live risk, not a formality.
+
+**Routes.**
+- **(c), computable now.** Run `bounce_qm`'s five-dimensional interior under the alternative clocks that literature
+  uses, and across the whole L5 family of unitary extensions. Record which give the reflection into the white hole of
+  equal mass. If all do, (c) is discharged. If some do not, the bounce rests on a named clock, the bulk's. That
+  connects to your 612: every cell carries its own time.
+- **(b).** Five-dimensional vacuum is generically oscillatory near a spacelike singularity (Demaret, Henneaux and
+  Spindel 1985, to read). Compute whether the record's class (the T²-mirror class, cohomogeneity two) suppresses the
+  oscillation, from the Kasner exponents its interior reaches.
+- **(d).** 538 showed every part the rows take holds wherever the bounce sits well inside the horizon (P6). What is
+  left is a statement about effective field theory's coefficients, and it bears on no row. It can be shown to carry
+  nothing, or kept named.
+- **(a).** Irreducible: no tested theory reaches that curvature. The most the board can add is robustness: the same
+  reflection in independent quantum programmes (the unimodular one, loop quantum cosmology's effective dynamics, the
+  relational one of 2605.01576).
+
+**First step.** The clock scan, (c).
+
+**In the story.** Whether the crossing ends in position 2's white hole at all.
+
+## 3. SOURCE, the passage at the physical wavelength
+
+**What the record says** (SOURCE-PROOF.md section 7):
+- the passage through the seed's interior at λ_P;
+- the floor's constant (the hoop criterion);
+- linear adiabatic scattering;
+- the second order taken monochromatic;
+- copper rates not READ;
+- Theorem M's last repairs not read.
+
+**New since: the N1* session's work, merged on main, not yet carried here.**
+- **Theorem M is PROVED** (N1STAR-PROOF.md section 11, D632). Its repairs were read by the fourteenth and fifteenth
+  verifiers, and two later findings were answered and read. The record's sixth item is closed.
+- **CERTIFY-10L5-RESULT.md** (2026-11-13):
+  - the second zero is not a second marginally trapped surface (deduced), agreeing with 545;
+  - the data cone's Raychaudhuri constraint is certified (Arb), a first step;
+  - **no existence theorem reaches beyond the region where the solution is the seed.** The obstruction is
+    mathematical: the record's formulation has a Jordan block in its principal symbol, so no linear estimate with
+    explicit constants exists for it, and no residual can close a Newton-Kantorovich argument;
+  - **past v ≈ 1.9 the computed fields violate the Raychaudhuri constraint by the size of its own terms** (converged
+    at second order). They approximate no vacuum solution there.
+- The hoop criterion fails on a Randall-Sundrum brane: highly elongated matter forms marginal surfaces there
+  (Nakamura, Nakao and Mishima, gr-qc/0302058, READ). The floor's constant must be argued in five dimensions, not
+  borrowed from four.
+
+**Routes.**
+1. Carry the N1* findings into SOURCE-PROOF section 7. The list shortens by one (Theorem M), and the passage's
+   obstruction is named exactly.
+2. **Reformulate.** A strongly hyperbolic formulation in the class, the generalized harmonic gauge with constraint
+   damping (the N1* session's `wavegauge5`, W1-W5), has linear estimates in principle. Evolve through the late region
+   at λ_P until converged. Then make the a-posteriori existence argument with explicit constants and a certified
+   residual. This is long work, of the N1* session's kind.
+3. The small items: the five-dimensional hoop constant (Ida and Nakao's hyperhoop, to read), the copper rates READ,
+   and the second order beyond monochromatic (computable).
+
+**First step.** Route 1, with your approval to carry, then route 3.
+
+**In the story.** How the emitter forms the corridor.
+
+## 4. I3, the island formula with a massless graviton
+
+**What the record says** (I3-PROOF.md section 4): contested for a massless graviton, citing Geng and Karch and
+Laddha, Prabhu, Raju and Shrivastava.
+
+**New since (READ today).** The question is live in both directions, and our own setting has an argument of its own.
+- Krishnan, "Critical Islands" (arXiv:2007.06551) works in the critical Randall-Sundrum II braneworld, our class,
+  where the graviton is massless. He argues that islands exist there (black funnels; checked in a three-dimensional
+  example), and notes that Geng and Karch's objection "does not arise here".
+- Antonini, Chen, Maxfield and Penington, "An apologia for islands" (arXiv:2506.04311, 2025), give islands with
+  massless gravitons: radiation at null infinity, and radiation inside a gravitating spacetime. Their Page curve is
+  observable.
+- Against: Geng et al. (arXiv:2107.03390); "Making the Case for Massive Islands" (2509.22775, 2025); "Seeing Page
+  Curves with Blinders On" (2602.06543, 2026), which answers the apologia. To read.
+
+**Routes.**
+1. Restate I3's contested line at the current state of the debate, with Krishnan for our setting.
+2. **Re-pose I3 on both readings.** I3 needs our universe's evolution to be unitary, nothing to cross, and the end to
+   hold at most 176 bits. Compute each on the island reading (computed already) and on the
+   holography-of-information reading (information outside throughout; no Page curve for the full algebra).
+   - If both give I3's conclusion, its theorized step reduces to unitarity itself, which QB already postulates (418,
+     491).
+   - I3 would then rest on QB, and the theorem would carry one premise fewer.
+
+**First step.** Route 2: `i3_info` with the second reading.
+
+**In the story.** What leaves our universe after the trip, and whether it carries the information.
+
+## 5. SETTLEs and SETTLEa, the threshold's reach
+
+**What the record says** (604). The reader's edition proves the settling for λ ≤ λ1 < 4.5e-13, against the record's
+0.1 and 0.20-0.76: "more than 11 orders of magnitude".
+
+**New since: the N1* session, not yet carried.**
+- **CONSTANTS5.md (certified): log₁₀ δ < −7.666e16 and λ1 < δ.** The gap is about 10¹⁷ orders of magnitude, not 11.
+  604's figure stands only as a weaker true bound.
+- d ≤ 1.79e16 + 1.06e8 c, on hypotheses H1-H4, a conditional bound. λ0 is constructive and has no number yet
+  (LOSS-D.md, EFFECTIVE-CONSTANTS.md).
+- **SETTLE-GLAM5.md**: g_λ's own data carry a half-order tail r^(−5/2) that Part VII's class excludes. The reader's
+  edition answers it. Its Theorem 44.1 proves that the development of g_λ's own data settles, with no gluing, in a
+  class wider by half-integer orders (Definition 43.11), for every λ below a threshold and with no exceptional set
+  (paper/reader/PAPER.md:1197-1202). The class question is closed, and the threshold is the same kind of number.
+- Outside: no quantitative nonlinear stability threshold exists for Schwarzschild or Kerr either. DHRT, Klainerman and
+  Szeftel, and Hintz all give smallness without a number. This is the field's frontier, not a gap peculiar to us.
+
+**Routes.**
+1. Carry these findings: restate SETTLEs's and SETTLEa's reach, and cite Theorem 44.1 for g_λ's own data.
+2. **Ask what the theorem needs from settling.** O3s and O3 need the face to stand through the write and the life, a
+   finite time. Linear decay is proved for every type (O3gs, N1*'s Proposition 10.1). If a finite-time stability
+   argument with explicit constants covers that span, the theorem's need is met without the asymptotic statement.
+   Then SETTLEs supports the theorem rather than carries it. That is computable as a bound.
+3. A new proof with explicit constants, or a computer-assisted one. Both wait on mathematics that does not yet exist.
+
+**First step.** Route 1 with your approval; then route 2.
+
+**In the story.** Whether the corridor stays as described for as long as the trip takes.
+
+## The order proposed
+
+1. **σ first.** One computation, the bulk graviton's measure term, may fix ℓ on your own 608 reading and the record's
+   vacuum bulk. It changes every figure of the story and QB's curvature.
+2. **I3 second.** Re-posed on both readings, it may fold into QB's unitarity, one premise fewer.
+3. **QB third.** The clock scan, a real risk the literature raises.
+4. **SOURCE fourth.** Carry the N1* findings now; the reformulation is long work.
+5. **The settling threshold last.** Carry the corrected reach; then what the theorem needs in finite time.
+
+**Ready to carry, on your approval.** Four record corrections from the N1* session and today's reading:
+- Theorem M proved;
+- the settling reach restated at log₁₀ δ < −7.666e16;
+- CERTIFY-10L5's findings into SOURCE-PROOF;
+- I3's contested line brought to the current debate.
+
+Each moves no status.
